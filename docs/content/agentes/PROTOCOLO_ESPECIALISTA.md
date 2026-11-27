@@ -23,3 +23,46 @@ Dados mutáveis ficam em arquivos — nunca copiados para as instruções dos ag
 - Não traduzir questões de Português/Inglês/Espanhol nem textos jurídicos de modo que destrua o conteúdo avaliado.
 - Qualidade acima de quantidade: correta não pode ser sistematicamente a mais longa; distratores plausíveis; explicação que ensina e justifica as erradas, **citando o conteúdo da alternativa, não a posição** (A/B/ordinais quebram se reordenar).
 - Responder sempre em português.
+
+## Lições da auditoria das 1049 rejeições (2026-11-27) — valem para autoria e revisão
+Detalhe: `docs/content/AUDITORIA_REJEICOES.md`. Causas dominantes: fonte não verificada (386), dificuldade inflada (220), distratores fracos (97), viés de tamanho (86), enchimento (59), tópico fora da matriz (43).
+**Autoria**
+- Escreva uma questão por vez, a partir de um objetivo de aprendizagem do tópico: enunciado claro, relevante, uma única resposta defensável. Varie a estrutura (caso, afirmação a julgar, cálculo, interpretação, lacuna) em vez de repetir um molde.
+- Distratores plausíveis, baseados em erros reais de aluno, sem "sempre/nunca/apenas" gratuitos e sem pistas gramaticais ou de tamanho. Não cure o viés de tamanho criando o inverso (correta sempre a mais curta) nem equilibrando letras artificialmente em grupos pequenos.
+- Explicação que ensina: o raciocínio da correta e por que cada errada falha, citando o **conteúdo** da alternativa, nunca a posição (A/B/"a segunda"). **Proibido** encher com frases genéricas ("Revise o dispositivo…", "Resposta correta: …", "Compare sempre…") — explicação curta e correta vale mais.
+- Dificuldade honesta: `dificil` exige mais de um passo ou integração de conceitos; recordar dispositivo/fórmula direta é `facil`/`medio`. Na dúvida, rebaixe.
+- Tópico só da matriz (`ctx.py`; matérias existentes: nomes exatos do inventário + `topicos_extra` de `curriculum.json`). Categoria só as da matéria. Enunciado ≥ 40 caracteres e autocontido; sem "todas as anteriores".
+- Referências normativas: use apenas fontes de `curriculum/fontes_normativas.json` e dispositivos que você **abriu** na fonte oficial (WebFetch) ou que constam no dossiê da matéria. Citação de memória nunca é apresentada como verificada; sem acesso à fonte, descarte a questão. `fonte_verificada` não é campo do autor.
+**Revisão**
+- Revisor pedagógico **não tem acesso web**: reporte `fonte_verificada=null` (não "true de memória" nem "false" por ausência de ferramenta) e `fonte_nota` honesta. A verificação de fontes é tarefa própria (`revisao_fontes`, com WebFetch) e `ingest-review`/`ingest-fontes` a consomem.
+- Rejeitar só pelo defeito real; liste motivos objetivos (campo, trecho, correção sugerida). Dificuldade, enchimento e explicação posicional são corrigíveis: classifique como `ajustar`, não como erro de gabarito.
+- Reparo: edite o mínimo; se enunciado, alternativas e gabarito ficam idênticos a resolução cega anterior continua válida (herança determinística por `herdar-resolucao`); qualquer mudança nesses campos exige nova resolução cega.
+
+## Autocorreção obrigatória antes de entregar autoria/reparo (2026-11-27, após o lote-0006)
+**Por que as mesmas falhas voltavam:** o protocolo só pedia cuidado e o SCHEMA ainda sugeria uma cota 30/45/25 de dificuldade (o lote-0006 rotulou 23% como `dificil` e 90% delas foram rebaixadas). Agora há um gate mecânico e exemplos.
+1. Termine o rascunho, rode `python tool/content/pipeline/autocheck.py <seu_arquivo.jsonl>` e **corrija cada alerta** (ou justifique em `registro/correcoes.jsonl` por que o alerta não vale). Só entregue com a lista vazia. O autocheck é triagem do autor: **não aprova** nada; a revisão independente continua obrigatória.
+2. Releia cada questão como o aluno: a resposta aparece só por comprimento, absolutos ou linguagem? Há duas defensáveis? O enunciado se sustenta sem o dossiê?
+3. Dificuldade **não tem cota**. Classifique pelo raciocínio exigido; um lote 100% fácil/médio é aceitável, difícil forçado não.
+
+### Exemplos (originais; padrão, não modelo para copiar)
+**Dificuldade**
+- ✗ `dificil`: "Segundo o art. 6º, VIII, do CDC, a inversão do ônus da prova depende de…" → recordação de dispositivo = `facil`.
+- ✓ `facil` boa: pergunta direta sobre um conceito central, com distratores que confundem conceitos próximos. Fácil não é questão ruim.
+- ✓ `medio`: aplicar uma regra a um caso curto (uma etapa de raciocínio).
+- ✓ `dificil`: cálculo em 3 etapas com dado distrator, ou caso em que duas normas/teorias parecem aplicáveis e o aluno precisa escolher e justificar; a explicação mostra os passos.
+**Distratores**
+- ✗ "Nunca ocorre, pois o direito é absoluto e sempre prevalece." (absoluto + caricato: elimina-se sem saber o conteúdo).
+- ✓ erro real de aluno: trocar competência concorrente por privativa; usar juros simples em vez de compostos; confundir causa com consequência; aplicar a regra no sentido inverso.
+**Tamanho/forma**
+- ✗ correta com 154 caracteres e as demais com 100–113; ou distratores que "explicam o próprio erro" (revela que são erradas).
+- ✓ quatro alternativas de extensão e estrutura parecidas, no mesmo nível de detalhe; se a correta precisa de ressalva, os distratores também têm.
+**Explicação**
+- ✗ "A alternativa B está correta porque… as demais estão erradas." (posicional, sem ensinar).
+- ✓ "Está correta a que afirma que o prazo corre do conhecimento do dano, pois… A que fixa o prazo na data do ato erra ao ignorar…; a que exige dolo confunde…". Ensina o conteúdo, uma frase por distrator, sem enchimento.
+**Categoria**: matéria normativa cuja questão depende de número/texto literal de dispositivo é `concurso` apenas; `enem`/`vestibular` só se o enunciado puder ser resolvido por interpretação sem decorar o texto legal.
+
+### Fontes e verificação de segunda mão (auditor-legislacao e qualquer verificação)
+- **Dossiê é pista, não prova.** Seu conteúdo foi lido por resumo de modelo. Para `fonte_verificada=true` é preciso, **nesta tarefa**: (a) identificar a fonte original (URL oficial cadastrada); (b) abrir o dispositivo exato (páginas longas truncam: leia por offset até o dispositivo); (c) conferir **vigência** (revogação/alteração, ex.: "(Revogado)", lei posterior) e data da conferência; (d) conferir que o dispositivo **sustenta a resposta** e a explicação (não só existe). Faltou qualquer item → `false`/`null` e `fonte_nota` com a limitação (ex.: "un.org 403; só dossiê").
+- Referência incompleta (caput sem §, inciso sem caput, jurisprudência não aberta) → `null` e sugestão de correção na nota; jurisprudência (STJ/STF) só verificada se a página do tribunal foi aberta.
+- Marcação por bloco ("30/30 true") é suspeita por si: justifique por questão.
+- Matérias jurídicas/contábeis continuam com **revisão humana especializada obrigatória**; nenhum gate foi flexibilizado.

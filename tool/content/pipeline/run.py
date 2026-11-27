@@ -113,6 +113,10 @@ def cmd_ingest_resolution(lote):
 
 def cmd_ingest_review(lote):
     qs = load(lote); fontes = qc.fontes_texto_oficial(); cont = collections.Counter()
+    rf = collections.defaultdict(list)  # verificação de fontes COM web (tarefa revisao_fontes): o revisor pedagógico não tem WebFetch
+    for f in glob.glob(os.path.join(bdir(lote), "revisao_reforcada", "*.jsonl")):
+        for x in read_jsonl(f):
+            if "id" in x and "fonte_verificada" in x: rf[x["id"]].append(x)
     for f in glob.glob(os.path.join(bdir(lote), "revisao", "*_revisao.jsonl")):
         for r in read_jsonl(f):
             q = qs.get(r["id"])
@@ -123,7 +127,9 @@ def cmd_ingest_review(lote):
             if (r.get("qualidade_explicacao") or 0) < 3 or r.get("distratores") == "fracos":
                 rejeitar(q, "revisao_pedagogica", "explicacao_ou_distratores_abaixo_do_minimo"); cont["rejeitada"] += 1; continue
             normativa = q["materia"] in qc.NORMATIVAS
-            if normativa and r.get("fonte_verificada") is not True:
+            web_ok = any(x.get("fonte_verificada") is True for x in rf.get(q["id"], []))
+            if web_ok and r.get("fonte_verificada") is not True: q["revisao"]["fonte_verificada"] = True; q["revisao"]["fonte_nota"] = "[verificação web posterior] " + str((rf[q["id"]][-1].get("nota") or ""))[:200]
+            if normativa and not web_ok and r.get("fonte_verificada") is not True:
                 rejeitar(q, "verificacao_fontes", "sem_referencia_verificada"); cont["rejeitada"] += 1; continue
             mover(q, "aprovada_validacao_automatizada", "revisao_pedagogica")
             if q["materia"] in qc.ESPECIALISTA: mover(q, "revisao_especializada_pendente", "politica_juridica_contabil"); cont["especialista"] += 1
@@ -174,16 +180,16 @@ def cmd_report(lote=None):
          f"- Total único potencial no catálogo se tudo for autorizado: {inv['totais']['questoes']} + {est['publicavel']} (+ {est['revisao_especializada_pendente']} após revisão humana).\n",
          "## Por matéria (novas, estado atual)\n", "| Matéria | publicável | espec. pendente | rejeitada | outras |", "|---|---:|---:|---:|---:|"]
     pm = collections.defaultdict(collections.Counter)
-    for q in allq: pm[q["materia"]][q["estado"]] += 1
+    for q in allq: pm[q.get("materia") or "(sem matéria: linha inválida)"][q["estado"]] += 1
     for m, c in sorted(pm.items()): L.append(f"| {m} | {c['publicavel']} | {c['revisao_especializada_pendente']} | {c['rejeitada']} | {sum(c.values()) - c['publicavel'] - c['revisao_especializada_pendente'] - c['rejeitada']} |")
     L += ["\n## Por categoria (questões únicas; uma questão em 2 categorias aparece nas duas linhas mas conta 1 no total)\n", "| Categoria | publicável | espec. pendente |", "|---|---:|---:|"]
     for cat in qc.CATEGORIAS:
-        L.append(f"| {cat} | {sum(1 for q in allq if cat in q['categorias'] and q['estado'] == 'publicavel')} | {sum(1 for q in allq if cat in q['categorias'] and q['estado'] == 'revisao_especializada_pendente')} |")
+        L.append(f"| {cat} | {sum(1 for q in allq if cat in q.get('categorias', []) and q['estado'] == 'publicavel')} | {sum(1 for q in allq if cat in q.get('categorias', []) and q['estado'] == 'revisao_especializada_pendente')} |")
     L += ["\n## Por dificuldade (publicável + espec. pendente)\n", "| Dificuldade | n |", "|---|---:|"]
     ok = [q for q in allq if q["estado"] in ("publicavel", "revisao_especializada_pendente")]
-    for d in qc.DIFICULDADES: L.append(f"| {d} | {sum(1 for q in ok if q['dificuldade'] == d)} |")
+    for d in qc.DIFICULDADES: L.append(f"| {d} | {sum(1 for q in ok if q.get('dificuldade') == d)} |")
     L += ["\n## Por origem\n", "| Origem | n |", "|---|---:|", f"| legado_nao_registrado | {inv['totais']['questoes']} |"]
-    for o in qc.ORIGENS: L.append(f"| {o} | {sum(1 for q in allq if q['origem'] == o)} |")
+    for o in qc.ORIGENS: L.append(f"| {o} | {sum(1 for q in allq if q.get('origem') == o)} |")
     L += ["\n## Motivos de rejeição (etapa)\n", "| Etapa | n |", "|---|---:|"]
     mot = collections.Counter(m.split(":")[0] for q in allq if q["estado"] == "rejeitada" for m in q.get("motivos", [])[:1])
     for k, n in mot.most_common(): L.append(f"| {k} | {n} |")
@@ -191,8 +197,73 @@ def cmd_report(lote=None):
     open(os.path.join(ROOT, "docs", "content", "COBERTURA.md"), "w", encoding="utf-8", newline="\n").write("\n".join(L)); print("report: docs/content/COBERTURA.md")
 
 
+def backup_estado(lote):
+    """Preserva a versão anterior do estado antes de qualquer reprocessamento (batches/<lote>/versoes/)."""
+    import shutil
+    d = os.path.join(bdir(lote), "versoes"); os.makedirs(d, exist_ok=True)
+    dst = os.path.join(d, f"questoes.{datetime.datetime.now():%Y%m%d-%H%M%S}.jsonl"); shutil.copyfile(estado_path(lote), dst); return dst
+
+
+def cmd_reabrir(lote):
+    """Reabre (sem regenerar) rejeições SÓ estruturais que passam a ser válidas (matriz/fonte/categoria corrigidas). Preserva id, hash e histórico.
+    Depois: dedupe -> blind-export -> resolução cega -> revisão (as etapas de IA continuam obrigatórias)."""
+    qs = load(lote); mats = qc.carregar_curriculo(); fontes = qc.fontes_texto_oficial(); n = 0; ainda = collections.Counter()
+    cand = [q for q in qs.values() if q["estado"] == "rejeitada" and q["historico"][-1].get("etapa") == "validacao_estrutural"
+            and all(m.startswith("validacao_estrutural:") for m in q.get("motivos", []))]
+    if cand: print("backup:", backup_estado(lote))
+    for q in cand:
+        e, w = qc.estrutura(q, mats, fontes)
+        if not e: e, _ = qc.verificar_calculo(q)
+        if e: ainda[e[0]] += 1; continue
+        q["motivos_anteriores"] = q.get("motivos", []); q["motivos"] = []; q["avisos"] = w
+        q["gabarito_mais_longa"] = qc.gabarito_mais_longa(q); q["expira_em"] = qc.expira_em(q)
+        mover(q, "aguardando_revisao", "reaberta_estrutura_corrigida"); n += 1
+    save(lote, qs); print(f"reabrir: {n} reabertas; ainda inválidas: {dict(ainda)}")
+
+
+def cmd_herdar_resolucao(lote):
+    """Reparo com `reparo_de` cujo enunciado, alternativas e gabarito são IDÊNTICOS ao original (já com resolução independente correta): a resolução cega continua
+    válida para esta versão e é herdada (comparação determinística, não declaração do agente). Qualquer mudança nesses campos exige nova resolução cega."""
+    qs = load(lote); n = 0
+    for q in qs.values():
+        o = qs.get(q.get("reparo_de"))
+        if q["estado"] != "aguardando_revisao" or not o or not o.get("resolucao_ok"): continue
+        if (q["enunciado"], q["alternativas"], q["gabarito"]) != (o["enunciado"], o["alternativas"], o["gabarito"]): continue
+        q["resolucao"] = o["resolucao"]; q["resolucao_ok"] = True; q["resolucao_herdada_de"] = o["id"]
+        mover(q, "em_revisao", "resolucao_herdada_de_" + o["id"]); n += 1
+    save(lote, qs); print(f"herdar-resolucao: {n} herdadas (seguem para revisão pedagógica independente)")
+
+
+def cmd_ingest_fontes(lote):
+    """Fecha a lacuna do pipeline: `revisao_reforcada/*.jsonl` (tarefa revisao_fontes com WebFetch) nunca era lida por ingest-review.
+    Só considera rejeição por `verificacao_fontes` com parecer pedagógico aprovado, resolução correta e verificação POSTERIOR fonte_verificada=true.
+    Sem --aplicar apenas grava a proposta (state/proposta_ingest_fontes_<lote>.json). Com --aplicar -> revisao_especializada_pendente (humano continua obrigatório)."""
+    aplicar = "--aplicar" in sys.argv; qs = load(lote); rf = {}
+    for f in glob.glob(os.path.join(qc.CONTENT, "batches", "*", "revisao_reforcada", "*.jsonl")):
+        for r in read_jsonl(f):
+            if "id" in r and "fonte_verificada" in r: rf.setdefault(r["id"], []).append(r)
+    prop = []
+    for q in qs.values():
+        r = q.get("revisao") or {}
+        if q["estado"] != "rejeitada" or q["historico"][-1].get("etapa") != "verificacao_fontes" or not q.get("resolucao_ok"): continue
+        if r.get("parecer") != "aprovado" or (r.get("qualidade_explicacao") or 0) < 3 or r.get("distratores") == "fracos": continue
+        v = [x for x in rf.get(q["id"], []) if x.get("fonte_verificada") is True]
+        if v: prop.append({"id": q["id"], "materia": q["materia"], "nota": (v[-1].get("nota") or v[-1].get("fonte_nota") or "")[:240]})
+    p = os.path.join(qc.CONTENT, "state", f"proposta_ingest_fontes_{lote}.json"); json.dump(prop, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if aplicar and prop:
+        print("backup:", backup_estado(lote)); ids = {x["id"]: x["nota"] for x in prop}
+        for i, nota in ids.items():
+            q = qs[i]; q["revisao"]["fonte_verificada"] = True; q["revisao"]["fonte_nota"] = "[ingest-fontes] " + nota
+            q["motivos_anteriores"] = q.get("motivos", []); q["motivos"] = []
+            mover(q, "aprovada_validacao_automatizada", "verificacao_fontes_reingerida")
+            if q["materia"] in qc.ESPECIALISTA: mover(q, "revisao_especializada_pendente", "politica_juridica_contabil")
+            else: mover(q, "publicavel", "gates_concluidos")
+        save(lote, qs)
+    print(f"ingest-fontes: {len(prop)} elegíveis ({'APLICADO' if aplicar else 'proposta apenas; use --aplicar'}) -> {p}")
+
+
 CMDS = {"ingest": cmd_ingest, "dedupe": cmd_dedupe, "blind-export": cmd_blind_export, "ingest-resolution": cmd_ingest_resolution,
-        "ingest-review": cmd_ingest_review, "status": cmd_status, "export-sql": cmd_export_sql, "report": cmd_report}
+        "ingest-review": cmd_ingest_review, "reabrir": cmd_reabrir, "herdar-resolucao": cmd_herdar_resolucao, "ingest-fontes": cmd_ingest_fontes, "status": cmd_status, "export-sql": cmd_export_sql, "report": cmd_report}
 
 if __name__ == "__main__":
     if len(sys.argv) < 2 or sys.argv[1] not in CMDS: sys.exit(__doc__)

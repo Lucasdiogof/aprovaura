@@ -1,0 +1,18 @@
+{
+    "_nota":  "Teto global ACUMULADO do ciclo promocional (credito US$ 98,18, expira 19/12/2026); independe do mes civil. Teto efetivo = teto*(1-margem). consumo_externo_usd: o DONO deve informar o gasto ja feito/compartilhado (Console, outras chaves); null bloqueia a execucao.",
+    "teto_global_usd":  100,
+    "teto_mensal_console_usd":  90.0,
+    "margem":  0.05,
+    "consumo_externo_usd":  5,
+    "saldo_nao_pago_usd":  0,
+    "teto_lote_usd":  {
+                          "padrao":  15.0,
+                          "lote-0001":  3.0,
+                          "lote-0002":  55,
+                          "lote-0003":  5.0,
+                          "lote-0004":  5.0,
+                          "lote-0005":  70,
+                          "lote-0006":  50
+                      },
+    "concorrencia":  3
+}

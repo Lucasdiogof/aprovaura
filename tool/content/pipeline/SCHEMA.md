@@ -15,7 +15,7 @@ O pipeline (`python tool/content/pipeline/run.py ...`) é quem muda `estado`; **
 | `dificuldade` | `facil` \| `medio` \| `dificil` |
 | `enunciado` | texto completo e autocontido (mín. 40 caracteres), texto simples, sem HTML, sem imagem/figura/gráfico ("na figura abaixo"). Se precisar de dados, coloque a tabela em texto |
 | `alternativas` | exatamente 4 strings (A–D), distintas, plausíveis, de tamanho parecido |
-| `gabarito` | índice 0–3 da correta. Varie: A/B/C/D ≈ 25% cada no lote |
+| `gabarito` | índice 0–3 da correta. Sem padrão previsível; o equilíbrio A–D só se confere em conjuntos grandes (≥100). **Não force** quotas por letra em grupos pequenos |
 | `explicacao` | ensina o raciocínio e diz **por que cada alternativa errada está errada** (mín. 200 caracteres) |
 | `origem` | `autoral` (criada do zero) ou `autoral_baseada_em_referencias` (criada a partir do estudo de fonte oficial). **Nunca** copie/parafraseie prova, banco comercial ou questão de banca; nunca atribua a banca/instituição/ano |
 | `referencias` | lista de `{"fonte": "<id de curriculum/sources.json>", "citacao": "art. 5º, LXVIII, CF/88"}`. **Obrigatória** para Direito, Legislação, Ética, Licitações, LDB, AFO/Contab. Pública, Redação Oficial, Saúde/SUS: sem citação exata e verificável a questão será rejeitada |
@@ -27,12 +27,12 @@ O pipeline (`python tool/content/pipeline/run.py ...`) é quem muda `estado`; **
 
 ## Regras de qualidade (controles automáticos e revisão)
 - Uma única resposta correta defensável; sem "todas as anteriores"/"nenhuma das anteriores"/"A e B".
-- **A correta não pode ser sistematicamente a mais longa** (o acervo antigo tem esse vício em 62%): faça distratores tão longos e específicos quanto a correta; em cada área a correta deve ser a mais longa em no máximo ~30% das questões.
+- **O tamanho da alternativa não pode denunciar a correta** (o acervo antigo tem a correta mais longa em 62%): distratores tão específicos e detalhados quanto a correta. A meta é ausência de pista, **não** um percentual: não faça a correta sistematicamente a mais curta (viés inverso) nem encurte/estique texto só para equilibrar; reescreva as alternativas pelo conteúdo.
 - Distratores baseados em erros reais de aluno; sem pegadinha de redação.
 - Enunciado sem dado ambíguo; números coerentes; unidades explícitas.
 - Conteúdo mutável (lei, súmula, índice, atualidade): só se tiver certeza do estado em `data_referencia`; no jurídico prefira dispositivos estáveis. **Não invente artigo, inciso, súmula, tema de repercussão geral ou número de lei.** Na dúvida, descarte a questão.
 - Linguagem: português do Brasil com acentuação correta; sem marcas, nomes de pessoas reais em situações difamatórias, nem conteúdo sensível gratuito.
-- Dificuldade sugerida do lote: ~30% fácil, ~45% médio, ~25% difícil (sem forçar).
+- Dificuldade: por mérito, SEM cota (a distribuição 30/45/25 foi removida: induzia a rotular `dificil` o que era recordação). `dificil` exige várias etapas/integração; ver PROTOCOLO_ESPECIALISTA.
 - Não use o nome de nenhuma banca, instituição ou prova real no enunciado.
 
 ## Resolução independente (cega)

@@ -27,9 +27,9 @@ def main(slug):
     for f in glob.glob(os.path.join(C, "batches", "*", "estado", "questoes.jsonl")):
         for l in open(f, encoding="utf-8"):
             q = json.loads(l)
-            if q["materia"] != slug: continue
-            est[q["estado"]] += 1; por_t[(q["topico"], q["estado"])] += 1
-            if q["estado"] in ("publicavel", "revisao_especializada_pendente"): dif[q["dificuldade"]] += 1
+            if q.get("materia") != slug: continue
+            est[q["estado"]] += 1; por_t[(q.get("topico"), q["estado"])] += 1
+            if q["estado"] in ("publicavel", "revisao_especializada_pendente"): dif[q.get("dificuldade")] += 1
             if q["estado"] == "rejeitada": mot.update(m[:80] for m in q.get("motivos", [])[:1])
     print(f"\nLotes (estado atual): {dict(est) or 'nenhuma questão nova ainda'}")
     if dif: print(f"Dificuldade (publicável + espec. pendente): {dict(dif)}")

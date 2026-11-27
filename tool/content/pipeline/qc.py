@@ -50,7 +50,7 @@ def carregar_curriculo():
         os.path.join(CONTENT, "state", "inventory_topics_l1.json")) else {}
     mats = {}
     for slug, v in c["existentes"].items():
-        mats[slug] = dict(categorias=set(v["categorias"]), topicos={f"{slug}.{t[0]}" for t in l1.get(slug, {}).get("tops", [])}, existente=True)
+        mats[slug] = dict(categorias=set(v["categorias"]), topicos={f"{slug}.{t[0]}" for t in l1.get(slug, {}).get("tops", [])} | {f"{slug}.{x['id']}" for x in v.get("topicos_extra", [])}, existente=True)
     for m in c["novas"]:
         if m["decisao"].startswith("incluir"):
             mats[m["slug"]] = dict(categorias=set(m["categorias"]), topicos={t["id"] for t in m["topicos"]}, existente=False)

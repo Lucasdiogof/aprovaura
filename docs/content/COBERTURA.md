@@ -5,101 +5,127 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-27. **Planeja
 ## Totais únicos
 
 - Acervo ativo hoje (produção, 2026-11-27): **2609** questões (legado; sem classificação por categoria; origem 'legado não registrado').
-- Questões novas produzidas nos lotes: **960** (únicas por id).
-- Aprovadas e publicáveis (todos os gates, ficam em staging): **177**.
-- Aprovadas na validação automatizada, **revisão especializada humana pendente**: **89**.
-- Rejeitadas: **47** · em andamento (rascunho/aguardando/em revisão): **647** · desatualizadas: 0.
-- Total único potencial no catálogo se tudo for autorizado: 2609 + 177 (+ 89 após revisão humana).
+- Questões novas produzidas nos lotes: **3825** (únicas por id).
+- Aprovadas e publicáveis (todos os gates, ficam em staging): **1634**.
+- Aprovadas na validação automatizada, **revisão especializada humana pendente**: **532**.
+- Rejeitadas: **1538** · em andamento (rascunho/aguardando/em revisão): **121** · desatualizadas: 0.
+- Total único potencial no catálogo se tudo for autorizado: 2609 + 1634 (+ 532 após revisão humana).
 
 ## Por matéria (novas, estado atual)
 
 | Matéria | publicável | espec. pendente | rejeitada | outras |
 |---|---:|---:|---:|---:|
-| adm_geral | 6 | 0 | 0 | 12 |
-| adm_publica | 5 | 0 | 0 | 12 |
-| afo | 0 | 4 | 1 | 15 |
-| arquivologia | 2 | 0 | 6 | 7 |
-| artes | 4 | 0 | 0 | 7 |
-| atualidades | 4 | 0 | 1 | 12 |
-| banco_dados | 5 | 0 | 1 | 16 |
-| biologia | 7 | 0 | 3 | 15 |
-| contabilidade_geral | 5 | 0 | 1 | 16 |
-| contabilidade_publica | 0 | 4 | 0 | 14 |
-| didatica | 0 | 0 | 0 | 11 |
-| dir_administrativo | 0 | 11 | 0 | 20 |
-| dir_ambiental | 0 | 1 | 2 | 0 |
-| dir_civil | 0 | 6 | 1 | 14 |
-| dir_constitucional | 0 | 9 | 2 | 20 |
-| dir_consumidor | 0 | 3 | 1 | 0 |
-| dir_penal | 0 | 8 | 1 | 14 |
-| dir_proc_civil | 0 | 6 | 1 | 13 |
-| dir_proc_penal | 0 | 6 | 1 | 12 |
-| dir_trabalho | 0 | 7 | 0 | 13 |
-| dir_tributario | 0 | 7 | 0 | 14 |
-| direitos_humanos | 0 | 2 | 1 | 0 |
-| economia | 4 | 0 | 2 | 22 |
-| educacao_financeira | 4 | 0 | 0 | 0 |
-| educacao_fisica | 2 | 0 | 1 | 7 |
-| espanhol | 5 | 0 | 0 | 10 |
-| estatistica | 8 | 0 | 2 | 23 |
-| etica_servico_publico | 0 | 4 | 0 | 10 |
-| filosofia | 4 | 0 | 1 | 8 |
-| fisica | 10 | 0 | 1 | 14 |
-| geografia | 7 | 0 | 0 | 16 |
-| gestao_pessoas | 0 | 0 | 0 | 10 |
-| gestao_projetos | 2 | 0 | 1 | 10 |
-| governanca_controle | 0 | 0 | 0 | 8 |
-| historia | 8 | 0 | 0 | 17 |
-| informatica | 3 | 0 | 0 | 23 |
-| ingles | 5 | 0 | 2 | 11 |
-| legislacao_educacional | 0 | 3 | 2 | 10 |
-| licitacoes_contratos | 0 | 6 | 0 | 12 |
-| literatura | 5 | 0 | 0 | 10 |
-| logica_programacao | 3 | 0 | 2 | 14 |
-| matematica | 10 | 0 | 2 | 15 |
-| matematica_financeira | 9 | 0 | 1 | 22 |
-| pedagogia | 5 | 0 | 0 | 12 |
-| portugues | 12 | 0 | 2 | 12 |
-| quimica | 7 | 0 | 3 | 15 |
-| raciocinio_logico | 11 | 0 | 1 | 23 |
-| redacao_oficial | 0 | 2 | 1 | 11 |
-| redes | 5 | 0 | 0 | 15 |
-| seguranca_informacao | 5 | 0 | 0 | 22 |
-| sociologia | 5 | 0 | 0 | 8 |
+| (sem matéria: linha inválida) | 0 | 0 | 27 | 0 |
+| adm_geral | 15 | 0 | 6 | 0 |
+| adm_materiais | 35 | 0 | 19 | 0 |
+| adm_publica | 61 | 0 | 44 | 0 |
+| afo | 0 | 15 | 7 | 0 |
+| arquitetura_computadores | 30 | 0 | 29 | 0 |
+| arquivologia | 5 | 0 | 13 | 0 |
+| artes | 55 | 0 | 52 | 5 |
+| atualidades | 12 | 0 | 5 | 3 |
+| auditoria | 34 | 0 | 18 | 0 |
+| banco_dados | 20 | 0 | 3 | 0 |
+| biologia | 19 | 0 | 9 | 0 |
+| ciencia_dados_ia | 34 | 0 | 19 | 0 |
+| computacao_nuvem | 27 | 0 | 34 | 0 |
+| conhecimentos_bancarios | 28 | 0 | 12 | 0 |
+| contabilidade_custos | 26 | 0 | 14 | 10 |
+| contabilidade_geral | 16 | 0 | 11 | 0 |
+| contabilidade_publica | 0 | 14 | 6 | 0 |
+| didatica | 62 | 0 | 42 | 0 |
+| dir_administrativo | 0 | 26 | 10 | 0 |
+| dir_ambiental | 0 | 43 | 56 | 0 |
+| dir_civil | 0 | 19 | 3 | 0 |
+| dir_constitucional | 0 | 23 | 13 | 0 |
+| dir_consumidor | 0 | 40 | 60 | 0 |
+| dir_eleitoral | 0 | 19 | 21 | 9 |
+| dir_empresarial | 0 | 21 | 19 | 11 |
+| dir_internacional_publico | 0 | 0 | 40 | 0 |
+| dir_penal | 0 | 20 | 5 | 0 |
+| dir_previdenciario | 0 | 29 | 11 | 7 |
+| dir_proc_civil | 0 | 17 | 3 | 0 |
+| dir_proc_penal | 0 | 15 | 6 | 0 |
+| dir_proc_trabalho | 0 | 2 | 38 | 0 |
+| dir_trabalho | 0 | 16 | 4 | 0 |
+| dir_tributario | 0 | 18 | 2 | 2 |
+| direitos_humanos | 0 | 39 | 66 | 0 |
+| economia | 78 | 0 | 40 | 0 |
+| educacao_financeira | 60 | 0 | 27 | 0 |
+| educacao_fisica | 61 | 0 | 38 | 0 |
+| educacao_inclusiva | 0 | 32 | 23 | 0 |
+| engenharia_software | 29 | 0 | 32 | 0 |
+| espanhol | 13 | 0 | 4 | 0 |
+| estatistica | 28 | 0 | 6 | 0 |
+| etica_servico_publico | 0 | 11 | 6 | 0 |
+| filosofia | 68 | 0 | 24 | 0 |
+| fisica | 18 | 0 | 15 | 0 |
+| geografia | 16 | 0 | 14 | 0 |
+| gestao_escolar | 0 | 25 | 15 | 13 |
+| gestao_pessoas | 61 | 0 | 44 | 0 |
+| gestao_processos_qualidade | 16 | 0 | 29 | 17 |
+| gestao_projetos | 62 | 0 | 41 | 0 |
+| governanca_controle | 55 | 0 | 50 | 0 |
+| governanca_ti | 23 | 0 | 45 | 0 |
+| historia | 20 | 0 | 5 | 5 |
+| informatica | 19 | 0 | 14 | 0 |
+| ingles | 13 | 0 | 8 | 0 |
+| legislacao_educacional | 0 | 8 | 8 | 1 |
+| legislacao_especifica | 0 | 36 | 11 | 0 |
+| licitacoes_contratos | 0 | 14 | 8 | 0 |
+| literatura | 66 | 0 | 33 | 0 |
+| logica_programacao | 14 | 0 | 7 | 0 |
+| logistica | 25 | 0 | 14 | 13 |
+| matematica | 102 | 0 | 27 | 0 |
+| matematica_financeira | 28 | 0 | 7 | 0 |
+| pedagogia | 12 | 0 | 10 | 0 |
+| politicas_publicas | 18 | 0 | 20 | 18 |
+| portugues | 22 | 0 | 8 | 1 |
+| psicologia_educacao | 28 | 0 | 30 | 0 |
+| quimica | 17 | 0 | 13 | 0 |
+| raciocinio_logico | 30 | 0 | 9 | 0 |
+| redacao | 19 | 0 | 21 | 0 |
+| redacao_oficial | 0 | 2 | 12 | 0 |
+| redes | 18 | 0 | 4 | 0 |
+| saude_publica_sus | 0 | 28 | 24 | 0 |
+| seguranca_informacao | 24 | 0 | 3 | 3 |
+| sistemas_operacionais | 31 | 0 | 26 | 0 |
+| sociologia | 61 | 0 | 36 | 3 |
 
 ## Por categoria (questões únicas; uma questão em 2 categorias aparece nas duas linhas mas conta 1 no total)
 
 | Categoria | publicável | espec. pendente |
 |---|---:|---:|
-| enem | 108 | 0 |
-| vestibular | 105 | 0 |
-| concurso | 110 | 89 |
+| enem | 703 | 44 |
+| vestibular | 627 | 0 |
+| concurso | 1141 | 532 |
 
 ## Por dificuldade (publicável + espec. pendente)
 
 | Dificuldade | n |
 |---|---:|
-| facil | 79 |
-| medio | 132 |
-| dificil | 55 |
+| facil | 811 |
+| medio | 1166 |
+| dificil | 189 |
 
 ## Por origem
 
 | Origem | n |
 |---|---:|
 | legado_nao_registrado | 2609 |
-| autoral | 576 |
-| autoral_baseada_em_referencias | 384 |
+| autoral | 2514 |
+| autoral_baseada_em_referencias | 1170 |
 | oficial_autorizada | 0 |
 
 ## Motivos de rejeição (etapa)
 
 | Etapa | n |
 |---|---:|
-| revisao_pedagogica | 30 |
-| validacao_estrutural | 15 |
-| resolucao_independente | 1 |
-| deduplicacao | 1 |
+| revisao_pedagogica | 1172 |
+| validacao_estrutural | 234 |
+| verificacao_fontes | 93 |
+| resolucao_independente | 36 |
+| deduplicacao | 3 |
 
 ## Metas (ver MATRIZ_CURRICULAR.md)
 

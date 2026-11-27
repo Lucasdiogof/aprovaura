@@ -1,0 +1,36 @@
+{
+ "data": "2026-11-27",
+ "escopo": [
+  "recuperacao lote-0002/0005",
+  "lote-0006 (15 materias x 60)",
+  "teoria e trilhas"
+ ],
+ "meta_prevista": {
+  "lote-0006": 900,
+  "recuperacao_itens": 511,
+  "reabertas": 46,
+  "ingest_fontes_existentes": 134
+ },
+ "especialistas": "esp-<slug>",
+ "validadores": [
+  "valida-gabaritos",
+  "auditor-legislacao",
+  "revisor-pedagogico"
+ ],
+ "ordem": [
+  "rc*-ingfontes",
+  "rc*-fontes",
+  "rc*-rec",
+  "rc*-cadeia",
+  "0006-dossie",
+  "0006-prod",
+  "0006-cadeia",
+  "T-rev",
+  "T-compl",
+  "T-trilha"
+ ],
+ "criterios_aceite": "resolucao cega correta + revisao independente; normativas -> revisao_especializada_pendente",
+ "custo_estimado_usd": 81.31,
+ "pior_caso_usd": 188.24,
+ "estado": "preparado_nao_executado"
+}

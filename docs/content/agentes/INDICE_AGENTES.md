@@ -106,3 +106,6 @@ Total: **75 especialistas de matéria** + **10 transversais**.
 | `esp-educacao_inclusiva` | Educação Inclusiva | Concursos | nova |
 | `esp-gestao_escolar` | Gestão Escolar | Concursos | nova |
 | `esp-saude_publica_sus` | Saúde Pública e SUS | Concursos | nova |
+
+## Atualização 2026-11-27
+Protocolo comum ganhou "Lições da auditoria das 1049 rejeições". Revisor pedagógico não tem web (`fonte_verificada=null`); verificação de fontes é tarefa `revisao_fontes` (auditor-legislacao, WebFetch). Novos tipos de tarefa: `recuperacao`, `teoria_compl`, `revisao_teoria`, `fontes_dossie`, `ingest_fontes`, `herdar_resolucao`. Matriz de fontes: `tool/content/curriculum/fontes_normativas.json`.
