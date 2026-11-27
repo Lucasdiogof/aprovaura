@@ -1,0 +1,47 @@
+{"id": "L5-rc0005-arquitetura_computadores_rec1-002", "resposta": 3, "confianca": "alta", "ambigua": false, "comentario": "-37: 37=00100101, inverte 11011010, +1 = 11011011."}
+{"id": "L5-rc0005-arquitetura_computadores_rec1-003", "resposta": 0, "confianca": "alta", "ambigua": false, "comentario": "0,1 e 0,2 tem expansao binaria periodica, arredondada na mantissa."}
+{"id": "L5-rc0005-arquitetura_computadores_rec1-004", "resposta": 3, "confianca": "alta", "ambigua": false, "comentario": "2^10=1024>=1000, 2^9=512<1000: 10 bits."}
+{"id": "L5-rc0005-arquitetura_computadores_rec1-005", "resposta": 3, "confianca": "alta", "ambigua": false, "comentario": "UTF-8: 1 byte p/ ASCII, 2-4 p/ demais."}
+{"id": "L5-rc0005-arquitetura_computadores_rec1-007", "resposta": 1, "confianca": "alta", "ambigua": false, "comentario": "22<<2 = 88, sem overflow em 8 bits."}
+{"id": "L5-rc0005-arquitetura_computadores_rec1-009", "resposta": 2, "confianca": "alta", "ambigua": false, "comentario": "Predicao de desvios mitiga hazards de controle; forwarding trata dados."}
+{"id": "L5-rc0005-arquitetura_computadores_rec1-010", "resposta": 2, "confianca": "alta", "ambigua": false, "comentario": "16KiB/64B=256 linhas: 8 indice + 6 offset; tag=32-14=18."}
+{"id": "L5-rc0005-arquitetura_computadores_rec1-011", "resposta": 1, "confianca": "alta", "ambigua": false, "comentario": "RISC: formato regular e load/store."}
+{"id": "L5-rc0005-arquitetura_computadores_rec1-012", "resposta": 0, "confianca": "alta", "ambigua": false, "comentario": "2^32/2^12=2^20=1.048.576."}
+{"id": "L5-rc0005-arquitetura_computadores_rec1-013", "resposta": 3, "confianca": "alta", "ambigua": false, "comentario": "Acesso sequencial: localidade espacial (bloco)."}
+{"id": "L5-rc0005-arquitetura_computadores_rec1-014", "resposta": 0, "confianca": "alta", "ambigua": false, "comentario": "Polling: espera ocupada consome CPU."}
+{"id": "L5-rc0005-arquitetura_computadores_rec1-015", "resposta": 3, "confianca": "alta", "ambigua": false, "comentario": "Seriais ponto a ponto: pares diferenciais, alta frequencia sem skew; a alt. 1 descreve paralelo."}
+{"id": "L5-rc0005-arquitetura_computadores_rec1-016", "resposta": 2, "confianca": "alta", "ambigua": false, "comentario": "7200rpm=8,33ms/volta; meia volta=4,17ms."}
+{"id": "L5-rc0005-arquitetura_computadores_rec1-018", "resposta": 3, "confianca": "alta", "ambigua": false, "comentario": "Numero do vetor indexa tabela de vetores de interrupcao."}
+{"id": "L5-rc0005-auditoria_rec1-001", "resposta": 3, "confianca": "alta", "ambigua": false, "comentario": "Metas, economia, resultados: auditoria operacional."}
+{"id": "L5-rc0005-auditoria_rec1-002", "resposta": 0, "confianca": "alta", "ambigua": false, "comentario": "Interna integra a entidade e avalia governanca, riscos e controles."}
+{"id": "L5-rc0005-auditoria_rec1-003", "resposta": 0, "confianca": "alta", "ambigua": false, "comentario": "Conformidade ok, efetividade comprometida: operacional."}
+{"id": "L5-rc0005-auditoria_rec1-004", "resposta": 2, "confianca": "alta", "ambigua": false, "comentario": "Subordinacao a area auditada ameaca independencia/objetividade."}
+{"id": "L5-rc0005-auditoria_rec1-005", "resposta": 0, "confianca": "alta", "ambigua": false, "comentario": "Pressao por metas + baixa supervisao: risco de fraude; testar lancamentos manuais."}
+{"id": "L5-rc0005-auditoria_rec1-006", "resposta": 2, "confianca": "alta", "ambigua": false, "comentario": "Planejamento iterativo: rever risco e ajustar procedimentos."}
+{"id": "L5-rc0005-auditoria_rec1-007", "resposta": 2, "confianca": "alta", "ambigua": false, "comentario": "Investigar e corroborar variacao inexplicavel."}
+{"id": "L5-rc0005-auditoria_rec1-008", "resposta": 2, "confianca": "alta", "ambigua": false, "comentario": "Risco de amostragem: conclusao da amostra difere da populacao."}
+{"id": "L5-rc0005-auditoria_rec1-009", "resposta": 0, "confianca": "alta", "ambigua": false, "comentario": "Matriz de achados: criterio, condicao, causa, efeito."}
+{"id": "L5-rc0005-auditoria_rec1-010", "resposta": 2, "confianca": "alta", "ambigua": false, "comentario": "Recomendacoes atacam causas e dirigem-se a quem pode implementar."}
+{"id": "L5-rc0005-auditoria_rec1-011", "resposta": 1, "confianca": "alta", "ambigua": false, "comentario": "Impede o evento: preventivo."}
+{"id": "L5-rc0005-auditoria_rec1-012", "resposta": 1, "confianca": "alta", "ambigua": false, "comentario": "Reconciliacao independente: detectivo e segregacao."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-001", "resposta": 0, "confianca": "alta", "ambigua": false, "comentario": "Email por navegador: SaaS."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-002", "resposta": 0, "confianca": "alta", "ambigua": false, "comentario": "IaaS->SaaS: provedor assume mais camadas; cliente fica com dados, identidades e configuracao."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-003", "resposta": 3, "confianca": "alta", "ambigua": false, "comentario": "Serverless/FaaS."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-004", "resposta": 2, "confianca": "alta", "ambigua": false, "comentario": "Multicloud."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-005", "resposta": 1, "confianca": "alta", "ambigua": false, "comentario": "Cliente IaaS: patch do SO e controle de acesso."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-006", "resposta": 3, "confianca": "alta", "ambigua": false, "comentario": "Lift-and-shift legado com SO/bibliotecas: IaaS."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-007", "resposta": 0, "confianca": "alta", "ambigua": false, "comentario": "Definicao NIST de broad network access."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-008", "resposta": 2, "confianca": "alta", "ambigua": false, "comentario": "Escalabilidade = crescer; elasticidade = ajuste dinamico para mais e menos."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-009", "resposta": 0, "confianca": "alta", "ambigua": false, "comentario": "Lock-in: custo/dificuldade de migrar."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-010", "resposta": 3, "confianca": "alta", "ambigua": false, "comentario": "Hipervisor."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-011", "resposta": 0, "confianca": "alta", "ambigua": false, "comentario": "Tipo 1 roda direto no hardware."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-012", "resposta": 2, "confianca": "alta", "ambigua": false, "comentario": "Conteineres compartilham kernel; VM tem SO proprio."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-013", "resposta": 3, "confianca": "alta", "ambigua": false, "comentario": "Imagem: pacote imutavel em camadas."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-014", "resposta": 1, "confianca": "alta", "ambigua": false, "comentario": "Camada gravavel efemera; usar volumes."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-015", "resposta": 3, "confianca": "alta", "ambigua": false, "comentario": "Imagens confiaveis, privilegio minimo, atualizacao."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-016", "resposta": 0, "confianca": "alta", "ambigua": false, "comentario": "Consolidacao de cargas."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-017", "resposta": 2, "confianca": "alta", "ambigua": false, "comentario": "Snapshot: ponto no tempo, nao e backup."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-018", "resposta": 1, "confianca": "alta", "ambigua": false, "comentario": "Live migration: VM em execucao com minima interrupcao."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-019", "resposta": 1, "confianca": "alta", "ambigua": false, "comentario": "Mesmo artefato em todos os ambientes."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-020", "resposta": 0, "confianca": "alta", "ambigua": false, "comentario": "VMs/microVMs dao fronteira de hipervisor."}
+{"id": "L5-rc0005-computacao_nuvem_rec1-021", "resposta": 2, "confianca": "alta", "ambigua": false, "comentario": "Conteineres (alt. 0 VMs e menos especifica)."}
