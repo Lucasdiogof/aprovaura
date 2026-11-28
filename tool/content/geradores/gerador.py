@@ -126,6 +126,12 @@ FAMILIAS = {
 
 from familias_v2 import FAMILIAS_V2  # noqa: E402
 FAMILIAS.update(FAMILIAS_V2)
+from familias_v3 import FAMILIAS_V3  # noqa: E402
+FAMILIAS.update(FAMILIAS_V3)
+from familias_v4 import FAMILIAS_V4  # noqa: E402
+FAMILIAS.update(FAMILIAS_V4)
+from familias_v5 import FAMILIAS_V5  # noqa: E402
+FAMILIAS.update(FAMILIAS_V5)
 
 
 def montar(nome, rng, pos=None):

@@ -33,11 +33,11 @@
  },
  "velocidade_media": {
   "status": "certificada",
-  "hash_codigo": "739e4bf3ba90",
+  "hash_codigo": "c14acc17aad9",
+  "esquema_hash": 2,
   "parecer": "certificar",
-  "capacidade": "baixa",
-  "pendencias": [],
-  "esquema_hash": 2
+  "capacidade": "Média harmônica ponderada vs média aritmética; contas conferidas (45; 74,12; 80; 38,18; 98,18; 108); distratores deriváveis. Rótulo 'soma de v·t' é só a distância total, aceitável.",
+  "pendencias": []
  },
  "molaridade": {
   "status": "ajustada_aguardando_nova_revisao",
@@ -114,40 +114,35 @@
  },
  "energia_eletrica": {
   "status": "certificada",
-  "hash_codigo": "498c4d64b2c3",
+  "hash_codigo": "bc654f9ccd4e",
+  "esquema_hash": 2,
   "parecer": "certificar",
-  "capacidade": "media",
-  "pendencias": [],
-  "esquema_hash": 2
+  "capacidade": "Conversão W-kW, horas e dias; distratores todos deriváveis e distintos; baixa variação apenas.",
+  "pendencias": []
  },
  "diluicao": {
   "status": "certificada",
-  "hash_codigo": "9401a6bd4ba6",
+  "hash_codigo": "0f995d7d7ae2",
+  "esquema_hash": 2,
   "parecer": "certificar",
-  "capacidade": "media",
-  "pendencias": [],
-  "esquema_hash": 2
+  "capacidade": "C1V1=C2V2; distratores (volume de água, fator x V final, metade, mol, f+1) todos deriváveis e corretos.",
+  "pendencias": []
  },
  "ph_estequiometria": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
-  "parecer": "ajustar",
-  "capacidade": "baixa",
-  "pendencias": [
-   "Sanado: Ca(OH)2 removido; agora Ba(OH)2 (soluvel) e concentracoes ate 0,01 mol/L.",
-   "Restante: dificuldade 'dificil' continua superestimada (aplicacao direta de pH com fator 2).",
-   "'Dado: log 2 = 0,30' e irrelevante quando 2c vale 0,01 ou 0,001 (c=0,005 ou 0,0005), servindo de ruido.",
-   "Apenas 16 enunciados distintos (4 c x 2 tipos x 2 contextos); resposta previsivel.",
-   "Premissa de ionizacao total do H2SO4 irreal na 2a etapa, mas declarada."
-  ]
+  "status": "certificada",
+  "hash_codigo": "45ea3c8becca",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "2 abordagens (H2SO4 -> pH; Ba(OH)2 -> pOH/pH), baixa variacao",
+  "pendencias": []
  },
  "depreciacao": {
   "status": "certificada",
-  "hash_codigo": "2f68c5fd9feb",
+  "hash_codigo": "37e6469641c1",
+  "esquema_hash": 2,
   "parecer": "certificar",
-  "capacidade": "media",
-  "pendencias": [],
-  "esquema_hash": 2
+  "capacidade": "Depreciacao linear anual e valor contabil apos n anos, com valor residual.",
+  "pendencias": []
  },
  "ponto_equilibrio": {
   "status": "certificada",
@@ -212,5 +207,586 @@
   "capacidade": "baixa",
   "pendencias": [],
   "esquema_hash": 2
+ },
+ "eq_1grau": {
+  "status": "certificada",
+  "hash_codigo": "2892d03385e7",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "~170 enunciados distintos (72 corrida + 96 locadoras); 2 abordagens",
+  "pendencias": []
+ },
+ "geometria_plana": {
+  "status": "certificada",
+  "hash_codigo": "638a4fb0327c",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "~75 enunciados (15 retangulo + 48 trapezio + 12 coroa); 3 abordagens",
+  "pendencias": []
+ },
+ "pitagoras_trig": {
+  "status": "certificada",
+  "hash_codigo": "c90c1dd77a7a",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "3 abordagens (cateto da escada, distancia do pe, seno da rampa)",
+  "pendencias": []
+ },
+ "conjuntos": {
+  "status": "certificada",
+  "hash_codigo": "0e8070eb97b2",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "3 abordagens (uniao, nenhum, apenas um)",
+  "pendencias": []
+ },
+ "hidrostatica": {
+  "status": "certificada",
+  "hash_codigo": "cb3e842cc15a",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "2 abordagens (pressao p=rho g h, empuxo)",
+  "pendencias": []
+ },
+ "estequiometria": {
+  "status": "certificada",
+  "hash_codigo": "ffe3b5cde884",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "2 abordagens (massa-massa, com rendimento)",
+  "pendencias": []
+ },
+ "inflacao": {
+  "status": "certificada",
+  "hash_codigo": "eb610a40403d",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "1 abordagem (ganho real), baixa variacao",
+  "pendencias": []
+ },
+ "sistemas_numericos": {
+  "status": "certificada",
+  "hash_codigo": "3827e0d9fa74",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "3 abordagens (hex->dec, octal->dec, AND bit a bit)",
+  "pendencias": []
+ },
+ "redes_hosts": {
+  "status": "certificada",
+  "hash_codigo": "551572919828",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina relação prefixo/bits de host e sub-redes (2^k, 2^n-2); distratores reproduzem erros reais (não descontar, 1 bit a mais/menos, dividir 254, somar bits). 6/6 conferidas à mão.",
+  "pendencias": []
+ },
+ "inequacao": {
+  "status": "certificada",
+  "hash_codigo": "f40509169928",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Modela inequação do 1º grau com taxa fixa e escolha do maior inteiro; distratores (arredondar para cima, ignorar taxa, não dividir) reproduzem valores exatos. 6/6 conferidas.",
+  "pendencias": []
+ },
+ "funcao_quadratica": {
+  "status": "certificada",
+  "hash_codigo": "8f3a980d2e53",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "media (vértice e valor máximo, contexto único)",
+  "pendencias": []
+ },
+ "binomial": {
+  "status": "certificada",
+  "hash_codigo": "df3ff711fed7",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "media (n e k variados, só moeda honesta)",
+  "pendencias": []
+ },
+ "lentes": {
+  "status": "certificada",
+  "hash_codigo": "f0086ba0ad93",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "1 abordagem (equacao de Gauss, lente convergente, imagem real)",
+  "pendencias": []
+ },
+ "queda_livre": {
+  "status": "certificada",
+  "hash_codigo": "5de86ef0d6d5",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "2 abordagens (tempo de queda, velocidade final)",
+  "pendencias": []
+ },
+ "mistura_solucoes": {
+  "status": "certificada",
+  "hash_codigo": "e44bea8989f5",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "1 abordagem (media ponderada de concentracoes), baixa variacao",
+  "pendencias": []
+ },
+ "recursao": {
+  "status": "certificada",
+  "hash_codigo": "69ddccee53be",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "baixa a media (3 funções, n variável)",
+  "pendencias": []
+ },
+ "dre": {
+  "status": "certificada",
+  "hash_codigo": "780cf6885007",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "2 abordagens (lucro bruto, resultado operacional)",
+  "pendencias": []
+ },
+ "vpl": {
+  "status": "certificada",
+  "hash_codigo": "b74bfa8a73bc",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "1 abordagem (VPL com retorno unico em 2 anos), baixa variacao",
+  "pendencias": []
+ },
+ "armazenamento": {
+  "status": "certificada",
+  "hash_codigo": "9a9934fe9d26",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "1 abordagem (conversao GB->MB e divisao), baixa variacao",
+  "pendencias": []
+ },
+ "sistema_2x2": {
+  "status": "certificada",
+  "hash_codigo": "83eced47fa44",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "1 abordagem (sistema ingressos inteira/meia; varia valores e o tipo perguntado) - baixa",
+  "pendencias": []
+ },
+ "progressoes": {
+  "status": "certificada",
+  "hash_codigo": "206e60e412a0",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "4 abordagens (termo geral PA, termo PG, soma PA em depósitos); boa",
+  "pendencias": []
+ },
+ "dinamica": {
+  "status": "certificada",
+  "hash_codigo": "b9e226b46027",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "2 abordagens (F=m.a; aceleração com atrito) - baixa a media",
+  "pendencias": []
+ },
+ "circuitos": {
+  "status": "certificada",
+  "hash_codigo": "22021c7d3199",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "2 abordagens (paralelo de 2 resistores; corrente em série) - media",
+  "pendencias": []
+ },
+ "taxas_equivalentes": {
+  "status": "certificada",
+  "hash_codigo": "d5d040017e1f",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "media (anual-mensal e mensal-anual)",
+  "pendencias": []
+ },
+ "oferta_demanda": {
+  "status": "certificada",
+  "hash_codigo": "183532d87192",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "media (quantidade e preço de equilíbrio)",
+  "pendencias": []
+ },
+ "vetores": {
+  "status": "certificada",
+  "hash_codigo": "03d06e20f136",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "1 abordagem (soma em laço com índices 0-based) - baixa",
+  "pendencias": []
+ },
+ "margem_contribuicao": {
+  "status": "certificada",
+  "hash_codigo": "0886d5734570",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "media (resultado e MC unitária)",
+  "pendencias": []
+ },
+ "geometria_espacial": {
+  "status": "certificada",
+  "hash_codigo": "521c7d36f57b",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "3 abordagens (volume paralelepípedo em litros; cilindro; razão de volume de cubo) - media; questões 3 e 4 quase duplicadas",
+  "pendencias": []
+ },
+ "escala_proporcao": {
+  "status": "certificada",
+  "hash_codigo": "fd174d093ffc",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "2 abordagens (receita proporcional; escala de mapa) - media",
+  "pendencias": []
+ },
+ "regressao": {
+  "status": "certificada",
+  "hash_codigo": "2a9f071a8759",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "media (previsão direta e inversa)",
+  "pendencias": []
+ },
+ "ondulatoria": {
+  "status": "certificada",
+  "hash_codigo": "3202f7c183be",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "3 abordagens (v=λf, λ=v/f, período em ms) - media",
+  "pendencias": []
+ },
+ "equilibrio_kc": {
+  "status": "certificada",
+  "hash_codigo": "802dbd1eaae8",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Cálculo de Kc com coeficiente 2; distratores (sem expoente, razão invertida, soma no denominador) reproduzem exatamente os valores. 6/6 conferidas.",
+  "pendencias": []
+ },
+ "massa_molar": {
+  "status": "certificada",
+  "hash_codigo": "370918ad4255",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "1 abordagem (massa molar a partir da fórmula) - baixa",
+  "pendencias": []
+ },
+ "estoque_custo": {
+  "status": "certificada",
+  "hash_codigo": "1d2bc9f242e9",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "2 abordagens (PEPS; custo médio ponderado) - media",
+  "pendencias": []
+ },
+ "pib": {
+  "status": "certificada",
+  "hash_codigo": "6381883c53c4",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "1 abordagem (PIB pela despesa) - baixa",
+  "pendencias": []
+ },
+ "tabela_verdade": {
+  "status": "certificada",
+  "hash_codigo": "76b0ad7b5d5d",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "3 abordagens (nº de linhas; linhas verdadeiras na disjunção; na conjunção) - media",
+  "pendencias": []
+ },
+ "funcao_afim": {
+  "status": "certificada",
+  "hash_codigo": "d5c1c2a1c2e0",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "media (dois tipos de pergunta, parâmetros variados)",
+  "pendencias": []
+ },
+ "matriz": {
+  "status": "certificada",
+  "hash_codigo": "7251bda61b74",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "2 abordagens (determinante 2x2; elemento do produto)",
+  "pendencias": []
+ },
+ "trabalho_energia": {
+  "status": "certificada",
+  "hash_codigo": "c8ea3f017370",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "3 abordagens (W=F.d; potencia media; energia cinetica)",
+  "pendencias": []
+ },
+ "gases": {
+  "status": "certificada",
+  "hash_codigo": "f8b72d3c201c",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "2 abordagens (Boyle; Charles com kelvin)",
+  "pendencias": []
+ },
+ "amortizacao_sac": {
+  "status": "certificada",
+  "hash_codigo": "6e44489a93c3",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "2 abordagens (saldo devedor; valor da parcela k)",
+  "pendencias": []
+ },
+ "tabela_frequencia": {
+  "status": "certificada",
+  "hash_codigo": "cbbf3817d205",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "3 abordagens (media ponderada; moda; percentual)",
+  "pendencias": []
+ },
+ "sql_agregacao": {
+  "status": "certificada",
+  "hash_codigo": "7b9d921cad0c",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "4 abordagens (SUM, AVG, COUNT, MAX com WHERE)",
+  "pendencias": []
+ },
+ "liquidez": {
+  "status": "certificada",
+  "hash_codigo": "d31f5b8eb968",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "3 abordagens (liquidez corrente; CCL; liquidez seca)",
+  "pendencias": []
+ },
+ "geometria_analitica": {
+  "status": "certificada",
+  "hash_codigo": "0e68ca0793cc",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "3 abordagens (coef. angular; distancia; ponto medio)",
+  "pendencias": []
+ },
+ "prob_condicional": {
+  "status": "certificada",
+  "hash_codigo": "e8a033f566d7",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "1 abordagem (P(menino|pratica) em tabela 2x2)",
+  "pendencias": []
+ },
+ "amostragem": {
+  "status": "certificada",
+  "hash_codigo": "689e97411756",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "1 abordagem (estratificada proporcional); obs: 'escola' com Ensino Superior e levemente atipico, nao e erro",
+  "pendencias": []
+ },
+ "calorimetria": {
+  "status": "certificada",
+  "hash_codigo": "3e3ba9dea0d5",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "media (mistura e Q=mcΔT)",
+  "pendencias": []
+ },
+ "termoquimica": {
+  "status": "certificada",
+  "hash_codigo": "7be902a4cfd6",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "1 abordagem (|dH| = H produtos - H reagentes)",
+  "pendencias": []
+ },
+ "mendel": {
+  "status": "certificada",
+  "hash_codigo": "cc05a8eba227",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "3 abordagens (recessivo; dominante; heterozigoto em Aa x Aa)",
+  "pendencias": []
+ },
+ "equacao_patrimonial": {
+  "status": "certificada",
+  "hash_codigo": "cce7bed93309",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "2 abordagens (PL = A - P; novo PL apos lucro)",
+  "pendencias": []
+ },
+ "comparacao_investimentos": {
+  "status": "certificada",
+  "hash_codigo": "97f96a536f83",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "1 abordagem (simples 10% sempre vence composto menor; baixa variacao)",
+  "pendencias": []
+ },
+ "tempo_download": {
+  "status": "certificada",
+  "hash_codigo": "0cb0a4aabd68",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "media (poucas combinações MB/Mbps)",
+  "pendencias": []
+ },
+ "trigonometria_triangulo": {
+  "status": "certificada",
+  "hash_codigo": "bb7a999385e9",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Seno/cosseno/tangente em triângulo retângulo; gabaritos e distratores (fatores 0,87 e 0,71) reproduzem exatamente.",
+  "pendencias": []
+ },
+ "mmc_mdc": {
+  "status": "certificada",
+  "hash_codigo": "88760dd0ada7",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Distinção MMC x MDC em contextos reais; distratores (MDC/MMC trocados, soma, produto) conferem.",
+  "pendencias": []
+ },
+ "hardy_weinberg": {
+  "status": "certificada",
+  "hash_codigo": "ee768b9f80c0",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Aplica p², 2pq, q² em contagens; distratores deriváveis e distintos; baixa variação apenas.",
+  "pendencias": []
+ },
+ "desconto_racional": {
+  "status": "certificada",
+  "hash_codigo": "a9303b6203a3",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Distingue desconto racional, comercial e composto; valores conferidos (inclui composto 1,05^n e 1,04^6, 1,03^6).",
+  "pendencias": []
+ },
+ "laco_contagem": {
+  "status": "certificada",
+  "hash_codigo": "9e44d7b7a27a",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Rastreamento de laços (soma 1..n e dobros até limite); off-by-one bem explorado e valores corretos.",
+  "pendencias": []
+ },
+ "planilha": {
+  "status": "ajustada_aguardando_nova_revisao",
+  "hash_codigo": null,
+  "esquema_hash": 2,
+  "parecer": "ajustar",
+  "capacidade": "SOMA/MÉDIA e erros típicos (maior valor, omissão de célula, divisor errado); demais questões corretas.",
+  "pendencias": [
+   "Q21: distrator '18,2' deveria ser 73/4 = 18,25 (arredondamento inconsistente: 18,3 ou 18,25); não reproduz exatamente o erro descrito."
+  ]
+ },
+ "polinomio": {
+  "status": "certificada",
+  "hash_codigo": "94a66c1b568f",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Avaliar valor numerico de polinomio de grau 2; distingue erros de expoente e de substituicao.",
+  "pendencias": []
+ },
+ "probabilidade_basica": {
+  "status": "certificada",
+  "hash_codigo": "4cb5b3675aa1",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Probabilidade simples em urna; todos os distratores (+1 favorável, complementar, metade) reproduzem exatamente.",
+  "pendencias": []
+ },
+ "espelhos": {
+  "status": "certificada",
+  "hash_codigo": "f4324af6dbf6",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Distancia focal (f=R/2) e equacao de Gauss em espelho concavo.",
+  "pendencias": []
+ },
+ "series_pagamentos": {
+  "status": "certificada",
+  "hash_codigo": "182a5942f24a",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Valor presente de série postecipada; fatores (5,6014; 5,7955; 2,7232; 2,8839) e distratores (soma, VF, perpetuidade) conferem.",
+  "pendencias": []
+ },
+ "complexidade": {
+  "status": "certificada",
+  "hash_codigo": "03121c241538",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Contagem de operacoes em laco simples/aninhado e pior caso da busca binaria.",
+  "pendencias": []
+ },
+ "dispersao": {
+  "status": "certificada",
+  "hash_codigo": "78f5c10945da",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Amplitude e variancia populacional; distingue DP, variancia amostral e desvio medio.",
+  "pendencias": []
+ },
+ "combinatoria_arranjo": {
+  "status": "certificada",
+  "hash_codigo": "f9940ac7ddf2",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Distinguir combinacao, arranjo e permutacao.",
+  "pendencias": []
+ },
+ "mu_mruv": {
+  "status": "ajustada_aguardando_nova_revisao",
+  "hash_codigo": null,
+  "esquema_hash": 2,
+  "parecer": "ajustar",
+  "capacidade": "Conversão km/h para m/s e MRU/MRUV; cálculo correto, só o contexto precisa de realismo.",
+  "pendencias": [
+   "Contexto irreal: ciclista a 90 km/h (Q43) e 108 km/h (Q45, Q48) é fisicamente implausível; 60 km/h (Q44, Q46) também é extremo. Trocar por carro/moto/trem ou reduzir para ~18-36 km/h.",
+   "Matemática e distratores corretos."
+  ]
+ },
+ "estrutura_atomica": {
+  "status": "certificada",
+  "hash_codigo": "5a38a3d26aac",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Nêutrons (A-Z) e elétrons de íons; Ca2+, O2-, Cl- reais e distratores conferem.",
+  "pendencias": []
+ },
+ "balanca_comercial": {
+  "status": "certificada",
+  "hash_codigo": "ef8692832057",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Calcular saldo da balanca comercial (superavit).",
+  "pendencias": []
+ },
+ "variacao_percentual": {
+  "status": "certificada",
+  "hash_codigo": "14175f1cff18",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Calcular valor inicial a partir de aumento percentual (fator de multiplicacao inverso).",
+  "pendencias": []
+ },
+ "sequencia_padrao": {
+  "status": "certificada",
+  "hash_codigo": "70a2b648675b",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Identificar PA, PG e quadrados perfeitos.",
+  "pendencias": []
+ },
+ "leitura_grafico": {
+  "status": "certificada",
+  "hash_codigo": "34b910e34884",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Calcular variacao percentual entre dois anos a partir de dados de grafico.",
+  "pendencias": []
  }
 }

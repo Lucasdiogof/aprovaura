@@ -1,17 +1,106 @@
-# Geradores determinísticos por família (protocolo)
-Código: `tool/content/geradores/` (`gerador.py` 7 famílias, `familias_v2.py` 19, `certificar.py`, `test_gerador.py`). Nada é publicado; saída entra no pipeline como autoria do lote.
+# Geradores determinísticos: famílias, certificação e capacidade
 
-## Contrato de uma família
-Função `fam_*(rng)` que sorteia parâmetros e FORMULAÇÕES distintas, calcula a resposta, devolve distratores derivados de erros reais de aprendizagem (`(valor, erro)`), passos da resolução e `verificacao.codigo` (recálculo independente executado no teste e na promoção). Registro em `FAMILIAS = {nome: (matéria, tópico, categorias, função)}`; objetivo pedagógico = enunciados + erros; dificuldade declarada por família.
-Famílias hoje: juros simples/compostos, desconto comercial, percentual sucessivo, regra de três composta, média ponderada, mediana, desvio padrão, probabilidade (urna), combinatória/arranjo, MRU/MRUV, energia elétrica, molaridade, diluição, pH (estequiometria), depreciação, ponto de equilíbrio, binário, laço (simples e condicional), SQL (contagem), elasticidade, multiplicador keynesiano, PA, MMC.
+Gerado por `tool/content/geradores/gerar_doc_familias.py`. Capacidade = enunciados distintos em 300 sementes (limite inferior). Certificada = revisão pedagógica independente por IA + conferência computacional; NÃO é revisão humana.
 
-## Ciclo de revisão por família
-1. Testes (`python test_gerador.py`): 400 sementes por família — 4 alternativas distintas, uma só correta recalculada, explicação sem referência posicional, gabarito em todas as posições, ≥6 enunciados distintos, tópico coerente.
-2. Revisão independente de lógica e pedagogia por família (IA, não o autor): `docs/content/geradores_revisao_familias.jsonl` (1ª rodada: 17 certificar/9 ajustar) e `..._v2.jsonl` (2ª: 6 certificar/3 ajustar).
-3. Amostra independente das QUESTÕES geradas (3 por família): `tool/content/geradores/amostra_revisada_lote0007.jsonl` — 47 aprovadas/29 ajustar; todos os gabaritos recalculados conferem; o que falhou foi realismo, enunciado e distrator, não conta.
-4. `certificar.py registrar` grava o hash do código revisado; QUALQUER edição da função tira a certificação. `certificar.py aplicar <lote> <amostra> --sim` promove só famílias certificadas com amostra 100% aprovada; marca `familia_certificada:<nome>@<hash>`, `resolucao.metodo=verificacao_computacional`, `revisao.parecer=aprovado_por_familia` (distinguíveis das autorais).
-5. Dedupe/qc continuam valendo (não foram enfraquecidos): ~30% das geradas são barradas por similaridade — o dedupe é o limitador real de capacidade; mais formulações > mais parâmetros.
+| família | matéria | tópico | estado | capacidade (300 sem.) |
+|---|---|---|---|---|
+| sistemas_numericos | arquitetura_computadores | arquitetura_computadores.representacao_numerica | certificada | 29 |
+| sql_agregacao | banco_dados | banco_dados.sql_basico | certificada | 300 |
+| sql_contagem | banco_dados | banco_dados.sql_basico | certificada | 94 |
+| hardy_weinberg | biologia | biologia.Evolução | certificada | 32 |
+| mendel | biologia | biologia.Leis de Mendel e padrões de herança | certificada | 15 |
+| margem_contribuicao | contabilidade_custos | contabilidade_custos.custeio_absorcao_variavel | certificada | 129 |
+| ponto_equilibrio | contabilidade_custos | contabilidade_custos.ponto_equilibrio | certificada | 90 |
+| depreciacao | contabilidade_geral | contabilidade_geral.depreciacao_ativos | certificada | 99 |
+| dre | contabilidade_geral | contabilidade_geral.demonstracoes | certificada | 92 |
+| equacao_patrimonial | contabilidade_geral | contabilidade_geral.patrimonio_equacao | certificada | 58 |
+| estoque_custo | contabilidade_geral | contabilidade_geral.estoques_inventario | certificada | 44 |
+| liquidez | contabilidade_geral | contabilidade_geral.analise_balancos | certificada | 180 |
+| balanca_comercial | economia | economia.setor_externo | certificada | 15 |
+| elasticidade | economia | economia.oferta_demanda | certificada | 87 |
+| multiplicador | economia | economia.politica_monetaria_fiscal | certificada | 24 |
+| oferta_demanda | economia | economia.oferta_demanda | certificada | 178 |
+| pib | economia | economia.contas_nacionais | certificada | 161 |
+| amostragem | estatistica | estatistica.amostragem_inferencia | certificada | 14 |
+| binomial | estatistica | estatistica.distribuicoes | certificada | 35 |
+| desvio_padrao | estatistica | estatistica.dispersao | certificada | 282 |
+| dispersao | estatistica | estatistica.dispersao | certificada | 12 |
+| leitura_grafico | estatistica | estatistica.leitura_graficos | certificada | 235 |
+| media_ponderada | estatistica | estatistica.media_mediana_moda | certificada | 298 |
+| mediana | estatistica | estatistica.media_mediana_moda | certificada | 300 |
+| prob_condicional | estatistica | estatistica.probabilidade_condicional | certificada | 213 |
+| prob_urna | estatistica | estatistica.probabilidade_basica | certificada | 24 |
+| regressao | estatistica | estatistica.correlacao_regressao | certificada | 126 |
+| tabela_frequencia | estatistica | estatistica.leitura_graficos | certificada | 294 |
+| calorimetria | fisica | fisica.Termologia e Termodinâmica | certificada | 40 |
+| circuitos | fisica | fisica.Eletricidade | certificada | 23 |
+| dinamica | fisica | fisica.Dinâmica | certificada | 76 |
+| energia_eletrica | fisica | fisica.Eletricidade | certificada | 160 |
+| espelhos | fisica | fisica.Espelhos esféricos | certificada | 20 |
+| hidrostatica | fisica | fisica.Fluidos | certificada | 16 |
+| lentes | fisica | fisica.Lentes | certificada | 65 |
+| mruv | fisica | fisica.Cinemática | certificada | 158 |
+| mu_mruv | fisica | fisica.Cinemática | ajustada_aguardando_nova_revisao | 39 |
+| ondulatoria | fisica | fisica.Ondulatória | certificada | 43 |
+| queda_livre | fisica | fisica.Cinemática | certificada | 14 |
+| trabalho_energia | fisica | fisica.Trabalho e energia | certificada | 48 |
+| velocidade_media | fisica | fisica.Cinemática | certificada | 49 |
+| armazenamento | informatica | informatica.hardware_software | certificada | 23 |
+| planilha | informatica | informatica.planilhas | ajustada_aguardando_nova_revisao | 300 |
+| tempo_download | informatica | informatica.internet_navegadores | certificada | 25 |
+| binario | logica_programacao | logica_programacao.variaveis_tipos | certificada | 197 |
+| complexidade | logica_programacao | logica_programacao.complexidade | certificada | 9 |
+| laco_condicional | logica_programacao | logica_programacao.estruturas_controle | certificada | 24 |
+| laco_contagem | logica_programacao | logica_programacao.estruturas_controle | certificada | 16 |
+| laco_repeticao | logica_programacao | logica_programacao.estruturas_controle | certificada | 36 |
+| recursao | logica_programacao | logica_programacao.funcoes_recursao | certificada | 10 |
+| vetores | logica_programacao | logica_programacao.estruturas_dados | certificada | 300 |
+| combinatoria_arranjo | matematica | matematica.Análise combinatória | certificada | 19 |
+| conjuntos | matematica | matematica.Conjuntos | certificada | 169 |
+| eq_1grau | matematica | matematica.Equações | certificada | 134 |
+| escala_proporcao | matematica | matematica.Razão, proporção e porcentagem | certificada | 39 |
+| funcao_afim | matematica | matematica.Funções | certificada | 120 |
+| funcao_quadratica | matematica | matematica.Funções | certificada | 32 |
+| geometria_analitica | matematica | matematica.Geometria analítica | certificada | 281 |
+| geometria_espacial | matematica | matematica.Geometria espacial | certificada | 34 |
+| geometria_plana | matematica | matematica.Geometria plana | certificada | 63 |
+| inequacao | matematica | matematica.Inequações | certificada | 122 |
+| matriz | matematica | matematica.Conteúdos avançados | certificada | 279 |
+| mmc_mdc | matematica | matematica.Divisibilidade | certificada | 16 |
+| mmc_periodos | matematica | matematica.Divisibilidade | certificada | 12 |
+| pitagoras_trig | matematica | matematica.Trigonometria | certificada | 22 |
+| polinomio | matematica | matematica.Polinômios | certificada | 226 |
+| probabilidade_basica | matematica | matematica.Probabilidade | certificada | 13 |
+| progressoes | matematica | matematica.Sequências e progressões | certificada | 78 |
+| regra_tres_composta | matematica | matematica.Razão, proporção e porcentagem | certificada | 289 |
+| sistema_2x2 | matematica | matematica.Sistemas de equações | certificada | 87 |
+| trigonometria_triangulo | matematica | matematica.Trigonometria | certificada | 15 |
+| amortizacao_sac | matematica_financeira | matematica_financeira.sistemas_amortizacao | certificada | 107 |
+| comparacao_investimentos | matematica_financeira | matematica_financeira.juros_compostos | certificada | 9 |
+| desconto_comercial | matematica_financeira | matematica_financeira.descontos | certificada | 59 |
+| desconto_racional | matematica_financeira | matematica_financeira.descontos | certificada | 16 |
+| inflacao | matematica_financeira | matematica_financeira.porcentagem_variacao | certificada | 22 |
+| juros_compostos | matematica_financeira | matematica_financeira.juros_compostos | certificada | 82 |
+| juros_simples | matematica_financeira | matematica_financeira.juros_simples | certificada | 190 |
+| percentual_sucessivo | matematica_financeira | matematica_financeira.porcentagem_variacao | certificada | 142 |
+| series_pagamentos | matematica_financeira | matematica_financeira.series_pagamentos | certificada | 27 |
+| taxas_equivalentes | matematica_financeira | matematica_financeira.taxas_equivalentes | certificada | 14 |
+| variacao_percentual | matematica_financeira | matematica_financeira.porcentagem_variacao | certificada | 14 |
+| vpl | matematica_financeira | matematica_financeira.vpl_tir | certificada | 18 |
+| diluicao | quimica | quimica.Soluções | certificada | 52 |
+| equilibrio_kc | quimica | quimica.Físico-Química | certificada | 12 |
+| estequiometria | quimica | quimica.Estequiometria | certificada | 51 |
+| estrutura_atomica | quimica | quimica.Estrutura atômica | certificada | 13 |
+| gases | quimica | quimica.Físico-Química | certificada | 36 |
+| massa_molar | quimica | quimica.Estequiometria | certificada | 9 |
+| mistura_solucoes | quimica | quimica.Soluções | certificada | 12 |
+| molaridade | quimica | quimica.Soluções | ajustada_aguardando_nova_revisao | 95 |
+| ph_estequiometria | quimica | quimica.Físico-Química | certificada | 16 |
+| termoquimica | quimica | quimica.Físico-Química | certificada | 16 |
+| comb_arranjo | raciocinio_logico | raciocinio_logico.analise_combinatoria | certificada | 20 |
+| pa_fileiras | raciocinio_logico | raciocinio_logico.sequencias_padroes | certificada | 106 |
+| sequencia_padrao | raciocinio_logico | raciocinio_logico.sequencias_padroes | certificada | 52 |
+| tabela_verdade | raciocinio_logico | raciocinio_logico.tabela_verdade | certificada | 14 |
+| redes_hosts | redes | redes.enderecamento_ip | certificada | 12 |
 
-## Limites honestos
-Validação matemática do código ≠ validação pedagógica: realismo, ambiguidade e adequação de nível só aparecem na revisão humana/IA. Revisão por IA não é humana. Famílias sem recertificação não promovem questões. Capacidade de enunciados distintos ≠ capacidade de questões únicas após o dedupe.
-Pendentes de recertificação: molaridade, mediana, ph_estequiometria (reprovadas na amostra v2) e laco_repeticao, percentual_sucessivo, regra_tres_composta, prob_urna (corrigidas após a amostra).
+Famílias: **98** · por estado: {'certificada': 95, 'ajustada_aguardando_nova_revisao': 3} · capacidade somada (300 sem.): 8417

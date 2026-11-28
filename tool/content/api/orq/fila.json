@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-27T23:15:12",
+ "atualizado_em": "2026-11-28T00:39:57",
  "tarefas": [
   {
    "agente": "auditor-legislacao",
@@ -32933,7 +32933,10 @@
   {
    "agente": "esp-conhecimentos_bancarios",
    "area": "rc10_g1",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-28T00:39:57",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -32947,11 +32950,34 @@
    "entradas": [
     "tool/content/batches/lote-0005/recuperacao/rc10_g1_pendentes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.461,
+   "execucoes": [
+    {
+     "em": "2026-11-28T00:35:49",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-28T00:39:57",
+     "evento": "entregue",
+     "linhas": 9,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-28T00:39:57",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "rc10-0005-g1-recup",
    "lote": "lote-0005",
    "materia": "conhecimentos_bancarios",
+   "modo": "assinatura",
    "objetivo": "recuperar 16 rejeitadas atuais (grupo 1) sem regenerar do zero",
    "orcamento_usd": 0.65,
    "prioridade": 2,
@@ -32960,9 +32986,16 @@
     "tool/content/batches/lote-0005/autoria/rc10_g1.jsonl",
     "tool/content/batches/lote-0005/recuperacao/rc10_g1_descartes.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "recuperacao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "descartes": 7,
+    "em": "2026-11-28T00:39:57",
+    "linhas": 9,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
