@@ -62,8 +62,9 @@ def fam_escala_proporcao(r):
     if r.choice([0, 1]):
         esc = r.choice([100000, 250000, 500000, 1000000]); cm = r.choice([4, 6, 8, 12]); km = cm * esc / 100000
         return dict(enunciado=f"Em um mapa com escala 1:{BR(esc, 0)}, a distância entre duas cidades é {cm} cm. Qual é a distância real, em quilômetros? (1 km = 100.000 cm)", correta=km, fmt=_fm("km"),
-            distratores=[(cm * esc / 1000, "converteu centímetros em quilômetros dividindo por 1.000 (confundiu com metros)"), (cm * esc, "informou a distância em centímetros, sem converter"), (cm * esc / 10000, "errou uma casa decimal na conversão (dividiu por 10.000 em vez de 100.000)")], passos=f"{cm}·{BR(esc, 0)} = {BR(cm * esc, 0)} cm = {N(km)} km.", dificuldade="medio", codigo=f"esc={esc}; cm={cm}\ncorreta=cm*esc/100000\nvalores=[VALS]")
+            distratores=[(cm * esc / 1000, "converteu centímetros em quilômetros dividindo por 1.000 em vez de 100.000"), (cm * esc, "informou a distância em centímetros, sem converter"), (cm * esc / 10000, "errou uma casa decimal na conversão (dividiu por 10.000 em vez de 100.000)")], passos=f"{cm}·{BR(esc, 0)} = {BR(cm * esc, 0)} cm = {N(km)} km.", dificuldade="medio", codigo=f"esc={esc}; cm={cm}\ncorreta=cm*esc/100000\nvalores=[VALS]")
     p = r.choice([4, 6, 8]); f = r.choice([300, 450, 600]); n = r.choice([10, 14, 16]); g = f // 3 * 1  # g de farinha por pessoa: f/p
+    while n == p * p: n = r.choice([10, 14, 16, 18])
     por = f / p; tot = por * n
     return dict(enunciado=f"Uma receita para {p} pessoas usa {BR(f, 0)} g de farinha. Quantos gramas são necessários para {n} pessoas, mantendo a proporção?", correta=tot, fmt=_fm("g"),
         distratores=[(f + n, "somou o número de pessoas à quantidade de farinha"), (round(f * p / n, 2), "inverteu a proporção (regra de três inversa indevida)"), (f * n, "multiplicou a quantidade pela nova quantidade de pessoas")], passos=f"{BR(f, 0)}/{p} = {N(por)} g por pessoa; {N(por)}·{n} = {N(tot)} g.", dificuldade="facil", codigo=f"p={p}; f={f}; n={n}\ncorreta=f/p*n\nvalores=[VALS]")

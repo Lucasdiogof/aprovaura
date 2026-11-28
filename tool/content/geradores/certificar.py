@@ -34,7 +34,7 @@ def registrar(path):
         if n not in G.FAMILIAS: continue
         reg[n] = {"status": "certificada" if r["parecer"] == "certificar" else "ajustada_aguardando_nova_revisao", "hash_codigo": hash_familia(n) if r["parecer"] == "certificar" else None, "esquema_hash": 2,
                   "parecer": r["parecer"], "capacidade": r.get("capacidade_pedagogica"), "pendencias": r.get("problemas", []) if r["parecer"] != "certificar" else []}
-    json.dump(reg, open(REG, "w", encoding="utf-8"), ensure_ascii=False, indent=1); print(collections.Counter(v["status"] for v in reg.values()))
+    json.dump(reg, open(REG, "w", encoding="utf-8"), ensure_ascii=False, indent=1); sincronizar()
 
 
 def migrar_hash():
@@ -62,6 +62,17 @@ def auditar(lote, sim):
 
 def certificada(nome, reg):
     r = reg.get(nome); return bool(r and r["status"] == "certificada" and r["hash_codigo"] == hash_familia(nome))
+
+
+def sincronizar():
+    """Certificação com hash inválido (família editada depois da revisão) deixa de constar como válida: status explícito, sem hash."""
+    reg = json.load(open(REG, encoding="utf-8")); inval = []
+    for nome, r in reg.items():
+        if r["status"] == "certificada" and (nome not in G.FAMILIAS or r["hash_codigo"] != hash_familia(nome)):
+            r["status"] = "invalidada_hash"; r["hash_invalido_anterior"] = r.get("hash_codigo"); r["hash_codigo"] = None; inval.append(nome)
+    json.dump(reg, open(REG, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    efetivas = [n for n in G.FAMILIAS if certificada(n, reg)]
+    print({"certificadas_validas": len(efetivas), "invalidadas_agora": inval, "sem_certificacao": sorted(n for n in G.FAMILIAS if n not in efetivas)})
 
 
 def aplicar(lote, amostra, sim):
@@ -93,6 +104,7 @@ def aplicar(lote, amostra, sim):
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[:1] == ["registrar"]: registrar(a[1])
+    elif a[:1] == ["sincronizar"]: sincronizar()
     elif a[:1] == ["migrar"]: migrar_hash()
     elif a[:1] == ["auditar"]: auditar(a[1], "--sim" in a)
     elif a[:1] == ["aplicar"]: aplicar(a[1], a[2], "--sim" in a)

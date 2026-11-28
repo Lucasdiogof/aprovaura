@@ -240,7 +240,7 @@ def fam_tabela_frequencia(r):
     xs = [0, 1, 2, 3, 4]
     while True:
         fs = [r.choice([2, 4, 5, 6, 8, 9]) for _ in xs]
-        if fs.count(max(fs)) == 1: break
+        if fs.count(max(fs)) == 1 and fs.count(min(fs)) == 1: break
     tot = sum(fs); soma = sum(x * f for x, f in zip(xs, fs)); media = soma / tot; moda = xs[fs.index(max(fs))]
     tab = "; ".join(f"{x} {'filho' if x == 1 else 'filhos'}: {f} famílias" for x, f in zip(xs, fs)); t = r.choice(["media", "pct", "moda"])
     if t == "media":

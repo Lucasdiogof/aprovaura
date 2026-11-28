@@ -150,13 +150,13 @@ def fam_carga_ligacoes(r):
     # nome, fórmula, ligações simples, átomos, elétrons de valência totais, elétrons de valência do átomo central, descrição
     el = r.choice([("água", "H₂O", 2, 3, 8, 6, "duas ligações simples O–H"), ("amônia", "NH₃", 3, 4, 8, 5, "três ligações simples N–H"), ("propano", "C₃H₈", 10, 11, 20, 4, "oito ligações C–H e duas C–C"),
                    ("etano", "C₂H₆", 7, 8, 14, 4, "seis ligações C–H e uma C–C"), ("cloreto de hidrogênio", "HCl", 1, 2, 8, 7, "uma ligação simples H–Cl")])
-    nome, f, k, at, vt, vc, desc = el
-    cand = [(at, "contou os átomos da molécula em vez das ligações"), (2 * k, "contou os elétrons compartilhados (2 por ligação) em vez das ligações"), (vt, "informou o total de elétrons de valência da molécula"), (vc, "informou os elétrons de valência do átomo central")]
+    nome, f, k, at, vt, vc, desc = el; nh = {"H₂O": 2, "NH₃": 3, "C₃H₈": 8, "C₂H₆": 6, "HCl": 1}[f]
+    cand = [(at, "contou os átomos da molécula em vez das ligações"), (2 * k, "contou os elétrons compartilhados (2 por ligação) em vez das ligações"), (vt, "informou o total de elétrons de valência da molécula"), (vt // 2, "contou os pares de elétrons da molécula, incluindo os não ligantes"), (nh, "contou apenas as ligações com hidrogênio")]
     dis = []; usados = {k}
     for v, e in cand:
         if v not in usados: dis.append((v, e)); usados.add(v)
     dis = dis[:3]
-    return D(f"Quantas ligações covalentes simples existem em uma molécula de {nome} ({f})?", k, N, dis, f"{f} tem {desc}: {k} ligações.", "facil", f"k={k}\ncorreta=k\nvalores=[VALS]")
+    return D(f"Quantas ligações covalentes simples existem em uma molécula de {nome} ({f})?", k, N, dis, f"{f} tem {desc}: {k} {'ligação' if k == 1 else 'ligações'}.", "facil", f"k={k}\ncorreta=k\nvalores=[VALS]")
 
 
 def fam_matematica_fracoes(r):

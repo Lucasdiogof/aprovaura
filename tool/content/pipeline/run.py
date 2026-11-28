@@ -37,7 +37,29 @@ def load(lote): return {q["id"]: q for q in read_jsonl(estado_path(lote))}
 def save(lote, qs): write_jsonl(estado_path(lote), sorted(qs.values(), key=lambda q: q["id"]))
 
 
+def bloquear_infra(q):
+    """Infraestrutura indisponível ≠ falha da questão: estado próprio, sem motivo de rejeição, histórico explicativo."""
+    mover(q, "bloqueado_infra", "validacao_estrutural"); q["historico"][-1]["nota"] = "sandbox_indisponivel; retomar com 'run.py retomar-infra'"
+
+
+def cmd_retomar_infra(lote):
+    """Revalida (só o que depende do sandbox) as questões bloqueadas por infraestrutura. Chamado automaticamente por ingest/dedupe/status."""
+    qs = load(lote); bl = [q for q in qs.values() if q["estado"] == "bloqueado_infra"]
+    if not bl: return 0
+    if not qc.docker_disponivel(): print(f"retomar-infra: sandbox ainda indisponível; {len(bl)} questões preservadas em 'bloqueado_infra'"); return 0
+    ok = rej = 0
+    for q in sorted(bl, key=lambda x: x["id"]):
+        e, _ = qc.verificar_calculo(q)
+        if e == [qc.INFRA]: break
+        q["gabarito_mais_longa"] = qc.gabarito_mais_longa(q) if not e else None; q["expira_em"] = qc.expira_em(q) if not e else None
+        if e: rejeitar(q, "validacao_estrutural", e); rej += 1
+        else: mover(q, "aguardando_revisao", "validacao_estrutural"); q["historico"][-1]["nota"] = "retomada_apos_infra"; ok += 1
+    save(lote, qs); print(f"retomar-infra: {ok} liberadas, {rej} rejeitadas por falha computacional da questão"); return ok + rej
+
+
 def cmd_ingest(lote):
+    cmd_retomar_infra(lote); infra_ok = qc.docker_disponivel()
+    if not infra_ok: print("AVISO preflight: sandbox (Docker) indisponível; questões novas ficam em 'bloqueado_infra' (nada é rejeitado por isso)")
     qs = load(lote); mats = qc.carregar_curriculo(); fontes = qc.fontes_texto_oficial(); novos = alt = 0
     for f in sorted(glob.glob(os.path.join(bdir(lote), "autoria", "*.jsonl"))):
         area = os.path.basename(f)[:-6]
@@ -53,8 +75,12 @@ def cmd_ingest(lote):
             if not q.get("id"): continue
             e, w = qc.estrutura(q, mats, fontes)
             if not e:
-                e2, _ = qc.verificar_calculo(q); e += e2
-            q["avisos"] = w; q["gabarito_mais_longa"] = qc.gabarito_mais_longa(q) if not e else None
+                e2 = [] if not infra_ok else qc.verificar_calculo(q)[0]
+                if not infra_ok or e2 == [qc.INFRA]: e2 = [qc.INFRA]
+                e += e2
+            q["avisos"] = w
+            if e == [qc.INFRA]: bloquear_infra(q); qs[q["id"]] = q; continue  # preserva a questão; retoma quando o sandbox voltar
+            q["gabarito_mais_longa"] = qc.gabarito_mais_longa(q) if not e else None
             q["expira_em"] = qc.expira_em(q) if not e else None
             if e: rejeitar(q, "validacao_estrutural", e)
             else: mover(q, "aguardando_revisao", "validacao_estrutural")
@@ -71,7 +97,7 @@ def acervo_index():
 
 
 def cmd_dedupe(lote):
-    qs = load(lote); ix, tem = acervo_index()
+    cmd_retomar_infra(lote); qs = load(lote); ix, tem = acervo_index()
     if not tem: print("AVISO: state/existing_questions.jsonl ausente (rode fetch_existing.py); dedupe só dentro do lote/lotes anteriores")
     for other in sorted(glob.glob(os.path.join(qc.CONTENT, "batches", "*", "estado", "questoes.jsonl"))):  # outros lotes: já aceitos
         if os.path.dirname(os.path.dirname(other)) == bdir(lote): continue
@@ -79,7 +105,7 @@ def cmd_dedupe(lote):
             if r["estado"] != "rejeitada": ix.add("lote:" + r["id"], r["enunciado"], r["alternativas"])
     n = 0
     for q in sorted(qs.values(), key=lambda x: x["id"]):
-        if q["estado"] == "rejeitada" or q.get("dedupe_ok") == q["hash"]: continue
+        if q["estado"] in ("rejeitada", "bloqueado_infra") or q.get("dedupe_ok") == q["hash"]: continue
         hit, s, tipo = ix.query(q["enunciado"], q["alternativas"], skip="lote:" + q["id"])
         if hit:
             n += 1; rejeitar(q, "deduplicacao", f"{tipo}:{hit}:{s:.2f}")
@@ -138,7 +164,7 @@ def cmd_ingest_review(lote):
 
 
 def cmd_status(lote):
-    qs = load(lote); c = collections.Counter((q["area"], q["estado"]) for q in qs.values())
+    cmd_retomar_infra(lote); qs = load(lote); c = collections.Counter((q["area"], q["estado"]) for q in qs.values())
     est = collections.Counter(q["estado"] for q in qs.values()); print("estados:", dict(est))
     for a in sorted({k[0] for k in c}): print(f"  {a}: " + ", ".join(f"{e}={n}" for (aa, e), n in sorted(c.items()) if aa == a))
     for a in sorted({q["area"] for q in qs.values()}):
@@ -262,7 +288,7 @@ def cmd_ingest_fontes(lote):
     print(f"ingest-fontes: {len(prop)} elegíveis ({'APLICADO' if aplicar else 'proposta apenas; use --aplicar'}) -> {p}")
 
 
-CMDS = {"ingest": cmd_ingest, "dedupe": cmd_dedupe, "blind-export": cmd_blind_export, "ingest-resolution": cmd_ingest_resolution,
+CMDS = {"retomar-infra": cmd_retomar_infra, "ingest": cmd_ingest, "dedupe": cmd_dedupe, "blind-export": cmd_blind_export, "ingest-resolution": cmd_ingest_resolution,
         "ingest-review": cmd_ingest_review, "reabrir": cmd_reabrir, "herdar-resolucao": cmd_herdar_resolucao, "ingest-fontes": cmd_ingest_fontes, "status": cmd_status, "export-sql": cmd_export_sql, "report": cmd_report}
 
 if __name__ == "__main__":

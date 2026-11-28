@@ -21,3 +21,12 @@
 - Toda amostra de revisão exige `minha_resposta` e `calculo` específico; validar com `validar_reauditoria.py` antes de `certificar.py aplicar`.
 - Agente que falhe em usar a ferramenta autorizada não deve improvisar script; o resultado é descartado.
 - Nenhum controle de segurança foi desabilitado ou contornado.
+
+## Conciliação das questões sinalizadas
+A reauditoria sinalizou **3** questões, não 4: `L8-gerador_a-1214` (escala_proporcao), `L9-gerador_a-1642` (tabela_frequencia), `L9-gerador_a-2412` (ligacoes_covalentes). A menção a "quatro" num resumo intermediário foi erro de contagem (1+2=3; g1 0 e g2 0). As 3 famílias foram corrigidas, revistas às cegas com evidência (rc5–rc8) e recertificadas; as 69 questões antigas dessas famílias seguem `desatualizada` (regeneradas pela família corrigida no lote-0010).
+
+## Incidente de infraestrutura (Docker) e correção do pipeline
+- Causa: com o Docker Desktop fechado, o ingest do lote-0010 rejeitou 1.248 questões por "verificacao_erro_execucao" (falha de infraestrutura tratada como falha da questão). Nenhum arquivo gerado foi perdido.
+- Correção (`qc.py`, `run.py`, `test_infra.py`): preflight `qc.docker_disponivel()` antes do ingest; estado próprio `bloqueado_infra` (sem motivo de rejeição); retomada automática (`retomar-infra`, também chamada por ingest/dedupe/status); marcas de indisponibilidade ampliadas; falhas computacionais reais continuam rejeitando; dedupe ignora bloqueadas. 4 testes de regressão novos.
+- Certificações: `certificar.py sincronizar` (chamado por `registrar`) marca `invalidada_hash` e relatórios só contam `certificada(...)` com hash atual; `aplicar` já exigia hash atual. Resultado: `prob_urna` invalidada; `auditar --sim` retirou 38 promoções antigas (lote-0007: 32; lote-0008 ponto_equilibrio: 6) geradas por versões anteriores de famílias.
+- Achado: a família nova `sql_agregacao` (v7) sobrescrevia a existente (v3) no dicionário; renomeada `sql_filtro_agregacao` e a certificação da v3 restaurada (hash das 55 questões promovidas confere). Passa a haver verificação de nome duplicado.

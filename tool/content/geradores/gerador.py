@@ -132,6 +132,9 @@ from familias_v5 import FAMILIAS_V5  # noqa: E402
 FAMILIAS.update(FAMILIAS_V5)
 from familias_v6 import FAMILIAS_V6  # noqa: E402
 FAMILIAS.update(FAMILIAS_V6)
+from familias_v7 import FAMILIAS_V7  # noqa: E402
+assert not (set(FAMILIAS) & set(FAMILIAS_V7)), 'nome de familia duplicado: ' + str(set(FAMILIAS) & set(FAMILIAS_V7))
+FAMILIAS.update(FAMILIAS_V7)
 
 
 def montar(nome, rng, pos=None):

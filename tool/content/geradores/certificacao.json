@@ -80,11 +80,12 @@
   "pendencias": []
  },
  "prob_urna": {
-  "status": "certificada",
-  "hash_codigo": "be99bb9090a1",
+  "status": "invalidada_hash",
+  "hash_codigo": null,
   "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": []
+  "pendencias": [],
+  "hash_invalido_anterior": "be99bb9090a1"
  },
  "comb_arranjo": {
   "status": "certificada",
@@ -432,10 +433,10 @@
  },
  "escala_proporcao": {
   "status": "certificada",
-  "hash_codigo": "fd174d093ffc",
+  "hash_codigo": "c9662a36c96f",
   "esquema_hash": 2,
   "parecer": "certificar",
-  "capacidade": "2 abordagens (receita proporcional; escala de mapa) - media",
+  "capacidade": "Escala de mapa e proporção em receitas.",
   "pendencias": []
  },
  "regressao": {
@@ -536,10 +537,10 @@
  },
  "tabela_frequencia": {
   "status": "certificada",
-  "hash_codigo": "cbbf3817d205",
+  "hash_codigo": "c5448e55276f",
   "esquema_hash": 2,
   "parecer": "certificar",
-  "capacidade": "3 abordagens (media ponderada; moda; percentual)",
+  "capacidade": "Média ponderada, moda e percentual a partir de tabela de frequências.",
   "pendencias": []
  },
  "sql_agregacao": {
@@ -815,22 +816,19 @@
   "pendencias": []
  },
  "gravitacao": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "5b9d04b3ce4a",
   "esquema_hash": 2,
-  "parecer": "ajustar",
-  "capacidade": "Peso P=m·g e lei do inverso do quadrado da distância; as questões 3 e 4 (distância 4d e 3d) estão corretas.",
-  "pendencias": [
-   "Nas questões de peso, o distrator 'multiplicou pelo fator em vez de dividir' não reproduz o valor: 1.600 N = 400·(10/5)², 2.800 N = 175·16, 3.000 N = 120·25, 1.000 N = 250·4, ou seja, P·(gTerra/g)², não uma multiplicação/divisão simples; a descrição do erro é inconsistente com o valor.",
-   "A explicação cita gravidade da Terra (10 m/s²) que não consta no enunciado."
-  ]
+  "parecer": "certificar",
+  "capacidade": "Lei da gravitação: variação com a distância e a massa, aceleração gravitacional.",
+  "pendencias": []
  },
  "ligacoes_covalentes": {
   "status": "certificada",
-  "hash_codigo": "d2af1d238415",
+  "hash_codigo": "914aa4db62d9",
   "esquema_hash": 2,
   "parecer": "certificar",
-  "capacidade": "Contagem de ligações simples; nível fácil.",
+  "capacidade": "Contagem de ligações covalentes simples em moléculas comuns.",
   "pendencias": []
  },
  "potenciacao": {
@@ -890,13 +888,59 @@
   "pendencias": []
  },
  "fracoes": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "8fecee3bf00c",
   "esquema_hash": 2,
-  "parecer": "ajustar",
-  "capacidade": "Soma de frações com denominadores diferentes e fração de quantia; demais questões têm distratores exatos (soma de num./den., produto, subtração).",
-  "pendencias": [
-   "Q1 (1/3+1/3): o distrator 0,500 é descrito como 'subtraiu as frações', mas 1/3−1/3=0, não 0,500; valor não derivável do erro descrito."
-  ]
+  "parecer": "certificar",
+  "capacidade": "Soma, comparação e operações com frações.",
+  "pendencias": []
+ },
+ "rendimento_real": {
+  "status": "certificada",
+  "hash_codigo": "bdbc6910de01",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Rendimento real por deflação (Fisher).",
+  "pendencias": []
+ },
+ "somase_planilha": {
+  "status": "certificada",
+  "hash_codigo": "2c0770cdfc46",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "SOMASE e CONT.SE em planilha.",
+  "pendencias": []
+ },
+ "juros_capital_inicial": {
+  "status": "certificada",
+  "hash_codigo": "f1b87efede90",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Valor presente a juros compostos.",
+  "pendencias": []
+ },
+ "elasticidade_preco": {
+  "status": "certificada",
+  "hash_codigo": "32f19851353b",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Elasticidade-preço da demanda a partir de variações percentuais.",
+  "pendencias": []
+ },
+ "juros_taxa_implicita": {
+  "status": "certificada",
+  "hash_codigo": "af7b210b6387",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Taxa mensal implícita em juros compostos (2 e 3 períodos). Quase-duplicidade por razão repetida tratada pelo dedupe.",
+  "pendencias": []
+ },
+ "codigo_laco": {
+  "status": "certificada",
+  "hash_codigo": "bfbd87c82064",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Interpretação de laço com passo (soma de progressão). Quase-duplicidade tratada pelo dedupe.",
+  "pendencias": []
  }
 }

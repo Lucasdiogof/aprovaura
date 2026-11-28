@@ -4,8 +4,9 @@ import hashlib, json, os, re, subprocess, sys, tempfile, unicodedata
 
 D = os.path.dirname(os.path.abspath(__file__))
 CONTENT = os.path.abspath(os.path.join(D, ".."))
+INFRA = "infra:sandbox_indisponivel"  # falha de infraestrutura: nunca rejeita a questão
 ESTADOS = ("rascunho", "aguardando_revisao", "em_revisao", "aprovada_validacao_automatizada",
-           "revisao_especializada_pendente", "rejeitada", "desatualizada", "publicavel")
+           "revisao_especializada_pendente", "rejeitada", "desatualizada", "publicavel", "bloqueado_infra")
 CATEGORIAS = ("enem", "vestibular", "concurso")
 DIFICULDADES = ("facil", "medio", "dificil")
 ORIGENS = ("autoral", "autoral_baseada_em_referencias", "oficial_autorizada")
@@ -149,9 +150,20 @@ def _rodar_sandbox(codigo, timeout):
         return None, "", "timeout"
     except FileNotFoundError:
         return -1, "", "sandbox_indisponivel"
-    if r.returncode == 125 or "Unable to find image" in r.stderr or "Cannot connect" in r.stderr:
+    if r.returncode == 125 or any(m in r.stderr for m in _INFRA_MARCAS):
         return -1, "", "sandbox_indisponivel"
     return r.returncode, r.stdout, r.stderr
+
+
+_INFRA_MARCAS = ("Unable to find image", "Cannot connect", "failed to connect to the docker", "error during connect", "docker daemon", "dockerDesktopLinuxEngine", "docker API")
+
+
+def docker_disponivel(timeout=15):
+    """Preflight: o sandbox responde? (infraestrutura, não é falha da questão). AURA_SANDBOX=local dispensa o Docker."""
+    if os.environ.get("AURA_SANDBOX") == "local": return True
+    try: r = subprocess.run(["docker", "image", "inspect", "aura-verif"], capture_output=True, timeout=timeout)
+    except (FileNotFoundError, subprocess.TimeoutExpired): return False
+    return r.returncode == 0
 
 
 _WRAP_STDIN = _WRAP.replace('json.load(open(sys.argv[1], encoding="utf-8"))', 'json.load(sys.stdin)')
@@ -173,7 +185,7 @@ def verificar_calculo(q, timeout=30):
     else:
         rc, out, err = _rodar_sandbox(v["codigo"], timeout)
         if rc is None: return ["verificacao_timeout"], []
-        if rc == -1: return ["verificacao_sandbox_indisponivel"], []
+        if rc == -1: return [INFRA], []
     if rc != 0: return ["verificacao_erro_execucao:" + (err.strip().splitlines() or ["?"])[-1][:120]], []
     try: idx = json.loads(out.strip().splitlines()[-1])
     except Exception: return ["verificacao_saida_invalida"], []
