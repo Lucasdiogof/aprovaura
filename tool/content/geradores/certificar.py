@@ -19,7 +19,7 @@ def hash_familia(nome): return hashlib.sha256(inspect.getsource(G.FAMILIAS[nome]
 
 
 def registrar(path):
-    reg = {}
+    reg = json.load(open(REG, encoding="utf-8")) if os.path.exists(REG) else {}  # mescla: revisões novas atualizam só as famílias que citam
     for l in open(path, encoding="utf-8"):
         if not l.strip(): continue
         r = json.loads(l); n = r["familia"]

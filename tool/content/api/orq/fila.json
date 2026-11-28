@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-27T21:42:30",
+ "atualizado_em": "2026-11-27T21:46:06",
  "tarefas": [
   {
    "agente": "auditor-legislacao",
@@ -32070,6 +32070,71 @@
     "autoria": false,
     "em": "2026-11-27T21:30:47",
     "linhas": 18,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "rc0002b",
+   "checkpoint": {
+    "em": "2026-11-27T21:46:06",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [
+    "tool/content/batches/lote-0002/resolucao/rc0002b_cego.jsonl"
+   ],
+   "estado": "concluida",
+   "estimativa_usd": 0.218,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:43:31",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:46:06",
+     "evento": "entregue",
+     "linhas": 131,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:46:06",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "0002-rc0002b-cega",
+   "lote": "lote-0002",
+   "materia": null,
+   "modo": "assinatura",
+   "objetivo": "resolver cegamente 131 questões reabertas (origem corrigida) do lote-0002",
+   "orcamento_usd": 1.99,
+   "prioridade": 3,
+   "qtd": 131,
+   "saidas": [
+    "tool/content/batches/lote-0002/resolucao/rc0002b_respostas.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "resolucao_cega",
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-27T21:46:06",
+    "linhas": 131,
     "ok": true,
     "pedagogica": false
    }

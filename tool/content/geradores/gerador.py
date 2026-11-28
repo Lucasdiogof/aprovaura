@@ -81,7 +81,7 @@ def fam_velocidade_media(r):
 
 
 def fam_molaridade(r):
-    sub = r.choice([("cloreto de sódio", 58.5), ("glicose", 180.0), ("hidróxido de sódio", 40.0), ("sacarose", 342.0), ("carbonato de cálcio", 100.0)])
+    sub = r.choice([("cloreto de sódio", 58.5), ("glicose", 180.0), ("hidróxido de sódio", 40.0), ("sacarose", 342.0)])
     while True:  # massa com no máx. 2 casas: a molaridade do enunciado é EXATA, sem arredondamento escondido
         V = r.choice([0.25, 0.5, 1.0, 2.0]); M = r.choice([0.1, 0.2, 0.25, 0.4, 0.5, 0.8, 1.5]); m = sub[1] * M * V
         if abs(m * 100 - round(m * 100)) < 1e-9 and m >= 1: break
@@ -102,15 +102,15 @@ def _trace(a, b, step, k):
 
 
 def fam_laco(r):
-    a = r.choice([1, 2, 3]); step = r.choice([1, 2]); b = a + step * r.choice([4, 5, 6]); k = r.choice([2, 3]); s = _trace(a, b, step, k)
-    cod = f"soma = 0\npara i de {a} até {b - 1} com passo {step}:\n    soma = soma + i * {k}\nescreva(soma)"
-    return dict(enunciado=f"Considere o pseudocódigo abaixo, em que o laço percorre i de {a} até {b - 1} (inclusive) com passo {step}.\n\n{cod}\n\nQual valor é escrito ao final da execução?",
+    a = r.choice([1, 2, 3]); step = r.choice([1, 2]); n = r.choice([4, 5, 6]); L = a + step * (n - 1); k = r.choice([2, 3]); s = _trace(a, L + 1, step, k)  # L é percorrido (limite inclusivo)
+    cod = f"soma = 0\npara i de {a} até {L} com passo {step}:\n    soma = soma + i * {k}\nescreva(soma)"
+    return dict(enunciado=f"Considere o pseudocódigo abaixo; o laço percorre i de {a} até {L}, inclusive, com passo {step}.\n\n{cod}\n\nQual valor é escrito ao final da execução?",
         correta=s, fmt=lambda v: str(v),
-        distratores=[(_trace(a, b + step, step, k), "incluiu mais uma iteração (tratou o limite como se o valor de parada também fosse percorrido)"),
-                     (_trace(a, b, step, 1), "ignorou o multiplicador do corpo do laço (somou apenas os valores de i)"),
-                     (_trace(a + step, b, step, k), "começou o laço uma iteração depois do valor inicial")],
-        passos=f"O laço executa i = {', '.join(str(i) for i in range(a, b, step))}; a soma de i·{k} resulta em {s}.", dificuldade="facil",
-        codigo=f"s=0\nfor i in range({a},{b},{step}):\n    s+=i*{k}\ncorreta=s\nvalores=[VALS]")
+        distratores=[(_trace(a, L, step, k), "tratou o limite como exclusivo e deixou de somar o último valor de i"),
+                     (_trace(a, L + 1, step, 1), "ignorou o multiplicador do corpo do laço (somou apenas os valores de i)"),
+                     (_trace(a + step, L + 1, step, k), "começou o laço uma iteração depois do valor inicial")],
+        passos=f"O laço executa i = {', '.join(str(i) for i in range(a, L + 1, step))}; a soma de i·{k} resulta em {s}.", dificuldade="facil",
+        codigo=f"s=0\nfor i in range({a},{L + 1},{step}):\n    s+=i*{k}\ncorreta=s\nvalores=[VALS]")
 
 
 # slug, tópico, categorias, função

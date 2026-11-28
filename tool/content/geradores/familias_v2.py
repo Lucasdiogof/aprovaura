@@ -31,8 +31,11 @@ def fam_juros_simples(r):
 
 
 def fam_percentual_sucessivo(r):
-    P = r.choice([80, 120, 150, 200, 250, 400]); a = r.choice([10, 20, 25, 30, 40]); b = r.choice([10, 15, 20, 25]); V = P * (1 + a / 100) * (1 - b / 100)
-    if r.choice([0, 1]):
+    sal = r.choice([0, 1])
+    while True:  # valor final com no máx. 2 casas (sem arredondamento escondido)
+        P = r.choice([1500, 1800, 2000, 2400, 3000] if sal else [80, 120, 150, 200, 240, 400]); a = r.choice([10, 20, 25, 30, 40]); b = r.choice([10, 15, 20, 25]); V = P * (1 + a / 100) * (1 - b / 100)
+        if abs(V * 100 - round(V * 100)) < 1e-6: break
+    if not sal:
         txt = f"Um produto custa R$ {BR(P, 0)}. A loja o remarca com aumento de {a}% e, na semana seguinte, anuncia um desconto de {b}% sobre o preço já remarcado. Qual é o preço final?"
     else:
         txt = f"O salário de R$ {BR(P, 0)} de um funcionário recebe reajuste de {a}% e, depois, um desconto de {b}% sobre o valor reajustado (contribuição). Qual é o valor final?"
@@ -49,9 +52,9 @@ def fam_regra_tres_composta(r):
     obj = r.choice([("máquinas", "peças"), ("impressoras", "páginas"), ("costureiras", "camisas")])
     txt = f"{m1} {obj[0]} idênticas produzem {p1} {obj[1]} em {h1} horas de funcionamento. Nas mesmas condições, quantas {obj[1]} {m2} dessas {obj[0]} produzem em {h2} horas?"
     return dict(enunciado=txt, correta=x, fmt=N, distratores=[
-        (round(p1 * (m1 / m2) * (h2 / h1), 2), "inverteu a proporção do número de máquinas (mais máquinas produzem mais, não menos)"),
-        (round(p1 * (m2 / m1) * (h1 / h2), 2), "inverteu a proporção das horas (mais horas produzem mais, não menos)"),
-        (round(p1 * m2 / m1, 2), "considerou só a variação do número de máquinas e ignorou a mudança no tempo")],
+        (round(p1 * (m1 / m2) * (h2 / h1)), "inverteu a proporção do número de máquinas (mais máquinas produzem mais, não menos)"),
+        (round(p1 * (m2 / m1) * (h1 / h2)), "inverteu a proporção das horas (mais horas produzem mais, não menos)"),
+        (round(p1 * m2 / m1), "considerou só a variação do número de máquinas e ignorou a mudança no tempo")],
         passos=f"Produção por máquina-hora = {p1}/({m1}·{h1}) = {q}; resultado = {q}·{m2}·{h2} = {x}.", dificuldade="medio",
         codigo=f"p1={p1}; m1={m1}; h1={h1}; m2={m2}; h2={h2}\ncorreta=p1/(m1*h1)*m2*h2\nvalores=[VALS]")
 
@@ -65,7 +68,7 @@ def fam_prob_urna(r):
     return dict(enunciado=txt, correta=round(P, 2), fmt=lambda v: BR(v) + "%", distratores=[
         (round((a / n) ** 2 * 100, 2), "tratou a segunda retirada como se houvesse reposição (mesma probabilidade nas duas)"),
         (round((a / n + (a - 1) / (n - 1)) * 100, 2), "somou as probabilidades em vez de multiplicá-las (eventos em sequência pedem o produto)"),
-        (round(a / n * (n - a) / (n - 1) * 100, 2), "calculou a probabilidade de uma vermelha e uma não vermelha")],
+        (round(a / n * (n - a) / (n - 1) * 100, 2), "calculou a probabilidade de um elemento do tipo pedido e outro de tipo diferente")],
         passos=f"P = ({a}/{n})·({a - 1}/{n - 1}) = {BR(P)}%.", dificuldade="medio",
         codigo=f"n={n}; a={a}\ncorreta=round(a/n*(a-1)/(n-1)*100,2)\nvalores=[VALS]")
 
@@ -83,9 +86,9 @@ def fam_comb_arranjo(r):
 
 
 def fam_mediana(r):
-    n = r.choice([5, 6, 7, 8]); xs = r.sample(range(2, 40), n); s = sorted(xs); par = n % 2 == 0; med = (s[n // 2 - 1] + s[n // 2]) / 2 if par else float(s[n // 2]); m = sum(xs) / n
-    txt = r.choice([f"As idades, em anos, de {n} atletas de uma equipe são, na ordem de inscrição: {', '.join(map(str, xs))}. Qual é a mediana dessas idades?",
-                    f"Os tempos (em minutos) de {n} corredores foram registrados na ordem em que foram cronometrados: {', '.join(map(str, xs))}. Qual é a mediana desses tempos?"])
+    ctxm = r.choice([0, 1]); n = r.choice([5, 6, 7, 8]); xs = r.sample(range(18, 36) if ctxm == 0 else range(20, 45), n); s = sorted(xs); par = n % 2 == 0; med = (s[n // 2 - 1] + s[n // 2]) / 2 if par else float(s[n // 2]); m = sum(xs) / n
+    txt = (f"As idades, em anos, de {n} atletas de uma equipe são, na ordem de inscrição: {', '.join(map(str, xs))}. Qual é a mediana dessas idades?" if ctxm == 0 else
+           f"Os tempos (em minutos) de {n} corredores em uma prova de 5 km foram registrados na ordem em que foram cronometrados: {', '.join(map(str, xs))}. Qual é a mediana desses tempos?")
     return dict(enunciado=txt, correta=med, fmt=lambda v: BR(v, 1), distratores=[
         (round(m, 1), "calculou a média aritmética em vez da mediana"),
         (((xs[n // 2 - 1] + xs[n // 2]) / 2 if par else float(xs[n // 2])), "tomou o(s) valor(es) central(is) da lista na ordem dada, sem ordená-la antes"),
@@ -140,11 +143,11 @@ def fam_ph_estequiometria(r):
         p = round(h, 2)
         return dict(enunciado=f"Considere o pH {ctx} de ácido sulfúrico (H₂SO₄) {BR(c, 4)} mol/L a 25 °C, admitindo ionização total nas duas etapas. Dado: log 2 = 0,30. Qual é o pH?", correta=p, fmt=lambda v: BR(v, 2), distratores=[
             (round(-math.log10(c), 2), "considerou [H⁺] igual à concentração do ácido, esquecendo que cada mol libera 2 mol de H⁺"), (round(14 - p, 2), "calculou o pOH e o tomou como pH"), (round(-math.log10(c / 2), 2), "dividiu a concentração por 2 em vez de multiplicar")],
-            passos=f"[H⁺] = 2·{BR(c, 4)} = {BR(2 * c, 4)} mol/L; pH = −log[H⁺] = {BR(p, 2)}.", dificuldade="dificil", codigo=f"import math\nc={c}\ncorreta=round(-math.log10(2*c),2)\nvalores=[VALS]")
+            passos=f"[H⁺] = 2·{BR(c, 4)} = {BR(2 * c, 4)} mol/L; pH = −log[H⁺] = {BR(p, 2)}.", dificuldade="medio", codigo=f"import math\nc={c}\ncorreta=round(-math.log10(2*c),2)\nvalores=[VALS]")
     p = round(14 - h, 2)
     return dict(enunciado=f"Considere o pH {ctx} de hidróxido de bário (Ba(OH)₂) {BR(c, 4)} mol/L a 25 °C, admitindo dissociação total. Dado: log 2 = 0,30. Qual é o pH?", correta=p, fmt=lambda v: BR(v, 2), distratores=[
         (round(14 + math.log10(c), 2), "considerou [OH⁻] igual à concentração da base, esquecendo que cada mol libera 2 mol de OH⁻"), (round(h, 2), "calculou o pOH e o tomou como pH"), (round(14 + math.log10(c / 2), 2), "dividiu a concentração por 2 em vez de multiplicar")],
-        passos=f"[OH⁻] = 2·{BR(c, 4)} = {BR(2 * c, 4)} mol/L; pOH = {BR(h, 2)}; pH = 14 − pOH = {BR(p, 2)}.", dificuldade="dificil", codigo=f"import math\nc={c}\ncorreta=round(14+math.log10(2*c),2)\nvalores=[VALS]")
+        passos=f"[OH⁻] = 2·{BR(c, 4)} = {BR(2 * c, 4)} mol/L; pOH = {BR(h, 2)}; pH = 14 − pOH = {BR(p, 2)}.", dificuldade="medio", codigo=f"import math\nc={c}\ncorreta=round(14+math.log10(2*c),2)\nvalores=[VALS]")
 
 
 def fam_depreciacao(r):

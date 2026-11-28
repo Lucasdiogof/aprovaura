@@ -38,13 +38,12 @@
   "status": "ajustada_aguardando_nova_revisao",
   "hash_codigo": null,
   "parecer": "ajustar",
-  "capacidade": "baixa",
+  "capacidade": "media",
   "pendencias": [
-   "M só assume {k, k/2}: com V=0,25 M=k; V=0,5 M=k/2; V=2 M=k/2. Variedade baixa e resposta previsível (36 combinações).",
-   "m é arredondada a 2 casas (NaCl: 14,625 -> 14,62/14,63), então a molaridade exata é 0,9997 etc. e é exibida como 1,000: leve inconsistência para quem conferir com a massa do enunciado.",
-   "Distrator 'não converteu mL em L' vale M/1000 e, com M=0,5, pode virar '0,000' ou '0,001' (valor degenerado/colado entre distratores).",
-   "Distratores m/V e m·MM/V têm ordem de grandeza muito diferente da correta (eliminação por magnitude).",
-   "Ca. 3 mol/L de sacarose/glicose em 250 mL é fisicamente limite (solubilidade); realismo duvidoso para k=3."
+   "Sanado: massa exata com ate 2 casas (loop com checagem) e M agora varia em 7 valores; distrator mL/L degenerado nao existe mais.",
+   "Novo/restante: 'carbonato de cálcio' e praticamente insoluvel (ex.: 40 g em 500 mL no item L7-gerador_c-041); realismo quimico falho.",
+   "Com V=1,0 os distratores n e n*V coincidem com a resposta (descartados/retentados, gasto de sorteio).",
+   "Distratores g/L ficam com ordem de grandeza muito maior (eliminaveis por magnitude)."
   ]
  },
  "laco_repeticao": {
@@ -83,15 +82,11 @@
   "pendencias": []
  },
  "comb_arranjo": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
-  "parecer": "ajustar",
+  "status": "certificada",
+  "hash_codigo": "e66ef4c487cf",
+  "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": [
-   "passos genérico ('aplica-se o que corresponde ao enunciado'): não justifica por que ordem importa ou não, o ponto pedagógico central.",
-   "Distrator n·k não corresponde a erro real típico.",
-   "Apenas 2 formulações e 10 combinações n,k."
-  ]
+  "pendencias": []
  },
  "mediana": {
   "status": "ajustada_aguardando_nova_revisao",
@@ -99,31 +94,24 @@
   "parecer": "ajustar",
   "capacidade": "media",
   "pendencias": [
-   "Formulação 2: 'tempos registrados na ordem de chegada' implica lista já ordenada crescente, mas os valores são aleatórios: contradição semântica e invalida o distrator 'não ordenou'.",
-   "Distrator 'valores centrais sem ordenar' pode coincidir com a correta ou com outro distrator em alguns sorteios (filtro apenas retenta).",
-   "n só 6 ou 8 (sempre par): nunca treina mediana de n ímpar."
+   "Sanado: texto 'na ordem em que foram cronometrados' e n agora inclui impares (5-8).",
+   "Novo/restante: valores sorteados em range(2,40) geram atletas de 6 anos na mesma equipe de adultos de 35 e corredores com 6 e 39 minutos na mesma prova (realismo).",
+   "Distrator 'valores centrais sem ordenar' pode coincidir com a resposta ou outro distrator (retentativa)."
   ]
  },
  "mruv": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
-  "parecer": "ajustar",
+  "status": "certificada",
+  "hash_codigo": "cbabda187e9b",
+  "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": [
-   "Concordância: 'Um moto' (moto é feminino) -> erro de português.",
-   "Realismo: ciclista com a=5 m/s² e v chegando a 50 m/s (180 km/h) é fisicamente absurdo; automóvel/moto a 2–5 m/s² por até 8 s é ok.",
-   "Distrator (v0+at)/2 rotulado 'velocidade média' é erro razoável apenas se for (v0+v)/2; ok mas fraco."
-  ]
+  "pendencias": []
  },
  "energia_eletrica": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
-  "parecer": "ajustar",
+  "status": "certificada",
+  "hash_codigo": "6b2d0d04bfa6",
+  "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": [
-   "passos exibe horas arredondadas (20 min -> '0,33 h'): 4,50 kW · 0,33 h · 30 = 44,55 mas a correta é 45,00 kWh; quem conferir a explicação encontra inconsistência (chuveiro 20 min).",
-   "Distrator 'esqueceu W->kW' vale 1000x a correta e 'minutos como horas' vale 60x: eliminação por magnitude."
-  ]
+  "pendencias": []
  },
  "diluicao": {
   "status": "certificada",
@@ -138,10 +126,11 @@
   "parecer": "ajustar",
   "capacidade": "baixa",
   "pendencias": [
-   "Ca(OH)2 0,05 mol/L (k=1) excede a solubilidade (~0,02 mol/L a 25 °C): 'base totalmente dissociada' nessa concentração é irreal; k=1 base deve ser removido.",
-   "Apenas 6 enunciados distintos (k × ácido/base): a deduplicação barra rapidamente e a resposta é sempre k ou 14−k, previsível.",
-   "H2SO4: ionização total nas duas etapas é premissa do enunciado (ok), mas na realidade a 2ª etapa é parcial; a premissa deve permanecer explícita.",
-   "Dificuldade 'dificil' superestimada: é aplicação direta de pH=−log[H+] com fator 2."
+   "Sanado: Ca(OH)2 removido; agora Ba(OH)2 (soluvel) e concentracoes ate 0,01 mol/L.",
+   "Restante: dificuldade 'dificil' continua superestimada (aplicacao direta de pH com fator 2).",
+   "'Dado: log 2 = 0,30' e irrelevante quando 2c vale 0,01 ou 0,001 (c=0,005 ou 0,0005), servindo de ruido.",
+   "Apenas 16 enunciados distintos (4 c x 2 tipos x 2 contextos); resposta previsivel.",
+   "Premissa de ionizacao total do H2SO4 irreal na 2a etapa, mas declarada."
   ]
  },
  "depreciacao": {
@@ -159,15 +148,11 @@
   "pendencias": []
  },
  "binario": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
-  "parecer": "ajustar",
-  "capacidade": "baixa",
-  "pendencias": [
-   "Tópico 'informatica.hardware_software' não corresponde a representação numérica/sistemas de numeração (desalinhado).",
-   "'contagem' (2^n) e 'maximo' (2^n−1) são pares espelhados: a correta de uma é distrator da outra, e no mesmo lote uma dá a pista da outra.",
-   "Pouca variedade: 3 formulações, nb 6–8; 'maximo' marcada 'medio' é basicamente facil."
-  ]
+  "status": "certificada",
+  "hash_codigo": "308d8bbd3f29",
+  "parecer": "certificar",
+  "capacidade": "media",
+  "pendencias": []
  },
  "laco_condicional": {
   "status": "certificada",
@@ -191,26 +176,18 @@
   "pendencias": []
  },
  "multiplicador": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
-  "parecer": "ajustar",
+  "status": "certificada",
+  "hash_codigo": "9c50e7f37f29",
+  "parecer": "certificar",
   "capacidade": "baixa",
-  "pendencias": [
-   "'economia fechada e sem governo na tributação' é redação contraditória/obscura quando o enunciado fala de gastos do governo; deveria ser 'sem tributos e sem comércio exterior'.",
-   "Para 'investimentos privados' o passos usa 'dG' (variável de gasto): rótulo imprecisamente igual.",
-   "Formato 'R$ 500,00 milhões' estranho (duas casas decimais com milhões)."
-  ]
+  "pendencias": []
  },
  "pa_fileiras": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
-  "parecer": "ajustar",
+  "status": "certificada",
+  "hash_codigo": "58ccadd71ee3",
+  "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": [
-   "Distrator a1·d^(n−1) gera números enormes (até ~10^11) e é eliminável apenas por magnitude; não é erro típico nesse contexto.",
-   "Dois distratores do termo (n e n−2) são quase idênticos conceitualmente (erro de contagem de razões).",
-   "Variante 'soma' fica como dificuldade medio, adequado; resposta sempre inteira, ok."
-  ]
+  "pendencias": []
  },
  "mmc_periodos": {
   "status": "certificada",

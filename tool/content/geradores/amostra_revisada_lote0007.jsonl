@@ -1,0 +1,76 @@
+{"id":"L7-gerador_c-156","familia":"binario","parecer":"aprovado","motivos":["obs: conta e distratores (XOR 43, OR 59) conferem; distrator 'dobrou o primeiro operando' e pouco realista; topico variaveis_tipos e um encaixe frouxo para sistemas de numeracao"]}
+{"id":"L7-gerador_c-160","familia":"binario","parecer":"aprovado","motivos":["obs: 141+76=217, XOR 193, OR 205 conferem; mesmas observacoes de topico e distrator fraco"]}
+{"id":"L7-gerador_c-154","familia":"binario","parecer":"aprovado","motivos":["obs: 2^6=64 correto e unico; distratores 12 e 36 fracos mas nao corretos"]}
+{"id":"L7-gerador_c-090","familia":"comb_arranjo","parecer":"aprovado","motivos":["C(8,3)=56, A=336, 8^3=512, CR=C(10,3)=120 conferem"]}
+{"id":"L7-gerador_c-089","familia":"comb_arranjo","parecer":"aprovado","motivos":["A(9,2)=72, C=36, 81, CR=C(10,2)=45 conferem"]}
+{"id":"L7-gerador_c-092","familia":"comb_arranjo","parecer":"aprovado","motivos":["A(6,3)=120, C=20, 216, CR=C(8,3)=56 conferem"]}
+{"id":"L7-gerador_c-139","familia":"depreciacao","parecer":"aprovado","motivos":["16.875/ano, acumulada em 4 anos 67.500, contabil 82.500 conferem"]}
+{"id":"L7-gerador_c-137","familia":"depreciacao","parecer":"aprovado","motivos":["(120.000-24.000)/8=12.000 confere"]}
+{"id":"L7-gerador_c-140","familia":"depreciacao","parecer":"aprovado","motivos":["(150.000-15.000)/5=27.000 confere"]}
+{"id":"L7-gerador_c-011","familia":"desconto_comercial","parecer":"aprovado","motivos":["1.800*0,05*4=360; liquido 1.440; racional 1.500 confere"]}
+{"id":"L7-gerador_c-010","familia":"desconto_comercial","parecer":"aprovado","motivos":["liquido 2.640; racional 2.678,57 confere"]}
+{"id":"L7-gerador_c-009","familia":"desconto_comercial","parecer":"aprovado","motivos":["liquido 3.420; racional 3.629,03 confere"]}
+{"id":"L7-gerador_c-025","familia":"desvio_padrao","parecer":"aprovado","motivos":["soma dos quadrados 77,2; sigma 3,93; amostral 4,39 conferem"]}
+{"id":"L7-gerador_c-029","familia":"desvio_padrao","parecer":"aprovado","motivos":["soma 41,2; sigma 2,87; amostral 3,21 conferem"]}
+{"id":"L7-gerador_c-028","familia":"desvio_padrao","parecer":"aprovado","motivos":["soma 101,2; sigma 4,50; amostral 5,03 conferem"]}
+{"id":"L7-gerador_c-124","familia":"diluicao","parecer":"aprovado","motivos":["V2=1,0*200/0,2=1000 mL confere; convencao de volumes aditivos e padrao escolar"]}
+{"id":"L7-gerador_c-127","familia":"diluicao","parecer":"aprovado","motivos":["V2=400 mL confere"]}
+{"id":"L7-gerador_c-126","familia":"diluicao","parecer":"aprovado","motivos":["V2=500, agua=400 confere"]}
+{"id":"L7-gerador_c-180","familia":"elasticidade","parecer":"aprovado","motivos":["30%/25%=1,20 confere; obs: 'sobe de R$ 50 para R$ 62,50' mistura formatos, cosmetico"]}
+{"id":"L7-gerador_c-177","familia":"elasticidade","parecer":"aprovado","motivos":["40%/20%=2,00 confere; obs: formatacao 'R$ 50' vs 'R$ 60,00'"]}
+{"id":"L7-gerador_c-179","familia":"elasticidade","parecer":"aprovado","motivos":["50%/25%=2,00 confere"]}
+{"id":"L7-gerador_c-119","familia":"energia_eletrica","parecer":"aprovado","motivos":["4,5 kW*(20/60)*26=39 kWh confere; distratores 39.000 e 2.340 eliminaveis por magnitude (obs)"]}
+{"id":"L7-gerador_c-113","familia":"energia_eletrica","parecer":"aprovado","motivos":["2 kW*0,75 h*30=45 kWh confere"]}
+{"id":"L7-gerador_c-117","familia":"energia_eletrica","parecer":"aprovado","motivos":["30 kWh*0,80=24,00 confere"]}
+{"id":"L7-gerador_c-001","familia":"juros_compostos","parecer":"aprovado","motivos":["2.000*1,05^6=2.680,19; n+1=2.814,20 conferem"]}
+{"id":"L7-gerador_c-002","familia":"juros_compostos","parecer":"aprovado","motivos":["5.000*1,03^6=5.970,26; n+1=6.149,37 conferem"]}
+{"id":"L7-gerador_c-005","familia":"juros_compostos","parecer":"aprovado","motivos":["3.000*1,04^6=3.795,96; n+1=3.947,80 conferem"]}
+{"id":"L7-gerador_c-057","familia":"juros_simples","parecer":"aprovado","motivos":["J=720; composto 795,96 confere"]}
+{"id":"L7-gerador_c-063","familia":"juros_simples","parecer":"aprovado","motivos":["J=1.200; composto 1.326,60 confere"]}
+{"id":"L7-gerador_c-060","familia":"juros_simples","parecer":"aprovado","motivos":["J=4.000; composto 5.031,16 confere"]}
+{"id":"L7-gerador_c-162","familia":"laco_condicional","parecer":"aprovado","motivos":["5+10+15=30; total 171; complemento 141 conferem; obs: indentacao do pseudocodigo depende de preservar espacos no JSON"]}
+{"id":"L7-gerador_c-161","familia":"laco_condicional","parecer":"aprovado","motivos":["4+8+12=24; total 119; complemento 95 conferem"]}
+{"id":"L7-gerador_c-056","familia":"laco_repeticao","parecer":"ajustar","motivos":["gabarito 48 correto, mas distrator 75 inclui i=9, valor alem do limite 8; explicacao ('valor de parada tambem percorrido') nao descreve esse erro e o distrator e pouco plausivel"]}
+{"id":"L7-gerador_c-051","familia":"laco_repeticao","parecer":"ajustar","motivos":["gabarito 40 correto; distrator 60 inclui i=10, alem do limite 9; explicacao imprecisa e distrator implausivel"]}
+{"id":"L7-gerador_c-053","familia":"laco_repeticao","parecer":"ajustar","motivos":["gabarito 72 correto; distrator 105 inclui i=11, alem do limite 10; explicacao imprecisa e distrator implausivel"]}
+{"id":"L7-gerador_c-018","familia":"media_ponderada","parecer":"aprovado","motivos":["610/10=61 confere; obs: escala 0-100 nao declarada"]}
+{"id":"L7-gerador_c-022","familia":"media_ponderada","parecer":"aprovado","motivos":["775/10=77,5 confere"]}
+{"id":"L7-gerador_c-019","familia":"media_ponderada","parecer":"aprovado","motivos":["780/10=78 confere"]}
+{"id":"L7-gerador_c-104","familia":"mediana","parecer":"ajustar","motivos":["gabarito 21 correto, mas realismo: 5 corredores com tempos de 6 a 39 minutos na mesma prova e incoerente"]}
+{"id":"L7-gerador_c-097","familia":"mediana","parecer":"ajustar","motivos":["gabarito 26,0 correto; realismo: atletas da mesma equipe com 10 e 39 anos (faixa 2-39 do gerador)"]}
+{"id":"L7-gerador_c-102","familia":"mediana","parecer":"ajustar","motivos":["gabarito 30 correto; realismo: atleta de 6 anos na mesma equipe de um de 35"]}
+{"id":"L7-gerador_c-201","familia":"mmc_periodos","parecer":"aprovado","motivos":["MMC(6,8)=24 confere"]}
+{"id":"L7-gerador_c-204","familia":"mmc_periodos","parecer":"aprovado","motivos":["MMC(20,30)=60 confere"]}
+{"id":"L7-gerador_c-203","familia":"mmc_periodos","parecer":"aprovado","motivos":["MMC(9,12)=36 confere"]}
+{"id":"L7-gerador_c-045","familia":"molaridade","parecer":"aprovado","motivos":["15/40=0,375 mol; /0,25=1,5 mol/L confere"]}
+{"id":"L7-gerador_c-046","familia":"molaridade","parecer":"aprovado","motivos":["136,8/342=0,4 mol; 0,8 mol/L confere; massa de sacarose plausivel"]}
+{"id":"L7-gerador_c-041","familia":"molaridade","parecer":"ajustar","motivos":["conta correta (0,8 mol/L), mas realismo quimico: 40 g de CaCO3 nao se dissolvem em 500 mL (praticamente insoluvel); substituir por soluto soluvel ou excluir CaCO3 da familia"]}
+{"id":"L7-gerador_c-112","familia":"mruv","parecer":"aprovado","motivos":["5+2*6=17 m/s confere; obs: distrator 8,50 fracionario denuncia erro por formato"]}
+{"id":"L7-gerador_c-107","familia":"mruv","parecer":"aprovado","motivos":["5*4+2*16/2=36 m confere"]}
+{"id":"L7-gerador_c-110","familia":"mruv","parecer":"aprovado","motivos":["4+2*5=14 m/s confere; obs: trem a 2 m/s2 e alto mas aceitavel"]}
+{"id":"L7-gerador_c-185","familia":"multiplicador","parecer":"aprovado","motivos":["1/0,4*200=500 confere; distratores 333,33, 300 conferem"]}
+{"id":"L7-gerador_c-187","familia":"multiplicador","parecer":"aprovado","motivos":["5*500=2.500 confere"]}
+{"id":"L7-gerador_c-193","familia":"pa_fileiras","parecer":"aprovado","motivos":["10+7*2=24 confere"]}
+{"id":"L7-gerador_c-198","familia":"pa_fileiras","parecer":"aprovado","motivos":["a12=54; S=384 confere"]}
+{"id":"L7-gerador_c-197","familia":"pa_fileiras","parecer":"aprovado","motivos":["a8=48; S=272 confere"]}
+{"id":"L7-gerador_c-069","familia":"percentual_sucessivo","parecer":"aprovado","motivos":["200*1,1*0,8=176 confere"]}
+{"id":"L7-gerador_c-065","familia":"percentual_sucessivo","parecer":"ajustar","motivos":["valor exato 265,625: gabarito exibido como 265,62 (truncamento/arredondamento bancario); quem arredonda 265,63 nao acha alternativa","realismo: salario de R$ 250 irreal","'(contribuicao)' vago como justificativa do desconto"]}
+{"id":"L7-gerador_c-068","familia":"percentual_sucessivo","parecer":"ajustar","motivos":["gabarito 90 correto, mas salario de R$ 80 irreal e '(contribuicao)' vago; usar base em escala de salario ou contexto de produto"]}
+{"id":"L7-gerador_c-134","familia":"ph_estequiometria","parecer":"ajustar","motivos":["gabarito 12,30 correto e unico; dificuldade 'dificil' superestimada (aplicacao direta de pOH com fator 2 e log 2 dado); reclassificar para medio"]}
+{"id":"L7-gerador_c-129","familia":"ph_estequiometria","parecer":"ajustar","motivos":["pH 2,70 correto sob a premissa declarada de ionizacao total; dificuldade 'dificil' superestimada; premissa irreal para a 2a etapa do H2SO4 (declarada, ok)"]}
+{"id":"L7-gerador_c-131","familia":"ph_estequiometria","parecer":"ajustar","motivos":["pH 11,30 correto; dificuldade 'dificil' superestimada; reclassificar para medio"]}
+{"id":"L7-gerador_c-145","familia":"ponto_equilibrio","parecer":"aprovado","motivos":["2.000/(40-30)=200 confere"]}
+{"id":"L7-gerador_c-146","familia":"ponto_equilibrio","parecer":"aprovado","motivos":["2.000/10=200 confere"]}
+{"id":"L7-gerador_c-151","familia":"ponto_equilibrio","parecer":"aprovado","motivos":["3.000/15=200; receita 11.000 confere"]}
+{"id":"L7-gerador_c-081","familia":"prob_urna","parecer":"aprovado","motivos":["4/10*3/9=13,33% confere"]}
+{"id":"L7-gerador_c-082","familia":"prob_urna","parecer":"ajustar","motivos":["gabarito 5,71% correto, mas a explicacao do distrator 20,95% fala em 'uma vermelha e uma nao vermelha' num enunciado sobre pecas defeituosas (texto incoerente)"]}
+{"id":"L7-gerador_c-084","familia":"prob_urna","parecer":"aprovado","motivos":["3/15*2/14=2,86% confere"]}
+{"id":"L7-gerador_c-079","familia":"regra_tres_composta","parecer":"ajustar","motivos":["gabarito 120 correto; distratores 853,33 e 187,50 sao nao inteiros e absurdos para 'camisas', eliminaveis por formato"]}
+{"id":"L7-gerador_c-076","familia":"regra_tres_composta","parecer":"ajustar","motivos":["gabarito 120 correto; distrator 213,33 nao inteiro para unidades discretas, eliminavel por formato"]}
+{"id":"L7-gerador_c-073","familia":"regra_tres_composta","parecer":"aprovado","motivos":["10*8*4=320 confere; distratores inteiros"]}
+{"id":"L7-gerador_c-170","familia":"sql_contagem","parecer":"aprovado","motivos":["GROUP BY retorna 4 linhas; confere"]}
+{"id":"L7-gerador_c-171","familia":"sql_contagem","parecer":"aprovado","motivos":["produto cartesiano 10*4=40 confere"]}
+{"id":"L7-gerador_c-173","familia":"sql_contagem","parecer":"aprovado","motivos":["15+12-3=24 confere"]}
+{"id":"L7-gerador_c-039","familia":"velocidade_media","parecer":"aprovado","motivos":["360/9=40 km/h confere"]}
+{"id":"L7-gerador_c-033","familia":"velocidade_media","parecer":"aprovado","motivos":["480/8=60 km/h confere"]}
+{"id":"L7-gerador_c-035","familia":"velocidade_media","parecer":"aprovado","motivos":["240/5=48 km/h confere"]}
