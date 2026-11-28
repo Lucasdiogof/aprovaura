@@ -40,6 +40,13 @@ def ler(norma, art, par=None, inc=None, ali=None, forcar=False):
     os.makedirs(pasta, exist_ok=True); json.dump(ev, open(arq, "w", encoding="utf-8"), ensure_ascii=False, indent=1); return ev
 
 
+def dudh(citacao):
+    """DUDH (art. 1-30) do cache local `cache/onu_dudh` (tradução institucional UNICEF Brasil; não é o texto original da ONU)."""
+    m = re.search(r"DUDH|Declara[çc][ãa]o Universal", citacao, re.I) and re.search(r"art(?:igo)?s?\.?\s*(\d+)", citacao, re.I)
+    p = os.path.join(CACHE, "onu_dudh", f"art_{m.group(1)}.json") if m else None
+    return json.load(open(p, encoding="utf-8")) if p and os.path.exists(p) else None
+
+
 def consultas(citacao):
     """Extrai (artigo, parágrafo, inciso) da citação livre; devolve só o 1º artigo e o 1º inciso isolado (faixas 'I a V' ficam só com o artigo)."""
     m = re.search(r"art(?:igo)?s?\.?\s*(\d+)", citacao, re.I)
@@ -58,6 +65,8 @@ def verificar(paths):
             q = json.loads(l)
             for rf in q.get("referencias") or []:
                 norma = NORMAS.get(rf.get("fonte")); cit = rf.get("citacao", "")
+                d = dudh(cit) if rf.get("fonte") == "onu-oea-tratados" else None
+                if d: res.append({"id": q["id"], "fonte": rf["fonte"], "citacao": cit[:80], "status": "ok_traducao_institucional", "sha256": d["texto_sha256"], "texto_curto": d["texto"][:160]}); continue
                 if not norma: res.append({"id": q["id"], "fonte": rf.get("fonte"), "citacao": cit[:80], "status": "sem_leitor_local"}); continue
                 c = consultas(cit)
                 if not c: res.append({"id": q["id"], "fonte": rf["fonte"], "citacao": cit[:80], "status": "citacao_nao_interpretada"}); continue
