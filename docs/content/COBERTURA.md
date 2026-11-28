@@ -6,8 +6,8 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-27. **Planeja
 
 Uma questão com várias versões (cadeia `reparo_de`) conta UMA vez, pela versão atual. Gerada por `tool/content/pipeline/canonica.py`.
 
-- **2.993 questões únicas** nos lotes do pipeline (3.959 versões; 966 versões antigas substituídas; 860 linhagens reescritas).
-- Aprovadas na versão atual: **2.249** (1.696 publicáveis + 553 aguardando revisão humana especializada). Rejeitadas na versão atual: **599**. Em aberto: **145**. **Publicadas em produção: 0.**
+- **3.375 questões únicas** nos lotes do pipeline (4.341 versões; 966 versões antigas substituídas; 860 linhagens reescritas).
+- Aprovadas na versão atual: **2.574** (1.960 publicáveis + 614 aguardando revisão humana especializada). Rejeitadas na versão atual: **649**. Em aberto: **41**. **Publicadas em produção: 0.**
 - Os números "3959"/"1565" abaixo contam VERSÕES (uma questão com 3 versões aparece 3 vezes) — não use como total de questões.
 
 ## Totais por versão (legado do relatório)

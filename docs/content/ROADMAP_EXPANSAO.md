@@ -1,5 +1,8 @@
 # Roadmap — Grande expansão do acervo educacional (progresso REAL)
 
+> **Totais canônicos (27/11, ver `CONTAGEM_CANONICA.md`):** 3375 questões únicas, 2574 aprovadas na versão atual (1960 publicáveis + 614 aguardando revisão humana), 649 rejeitadas, 41 em aberto; 0 publicadas. Meta: 20.000 únicas em 75 matérias (faltam ~17426 aprovadas, contando só o pipeline).
+
+
 Legenda: ✅ concluído e verificado · 🟡 parcial · ⬜ não iniciado. Planejado ≠ concluído. Atualizado em 2026-11-27 (após a 1ª fila do orquestrador e a auditoria das rejeições).
 
 | # | Etapa | Estado | Evidência / verificação |
