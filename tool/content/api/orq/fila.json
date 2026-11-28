@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-27T21:34:28",
+ "atualizado_em": "2026-11-27T21:37:15",
  "tarefas": [
   {
    "agente": "auditor-legislacao",
@@ -23235,11 +23235,19 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 0.211,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:36:26",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "T-economia-trilha",
    "lote": "lote-0006",
    "materia": "economia",
+   "modo": "assinatura",
    "objetivo": "trilha de aprendizagem de economia (ordem, pré-requisitos, tópicos da matriz)",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -23247,7 +23255,7 @@
    "saidas": [
     "tool/content/curriculum/trilhas/economia.json"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "trilha",
    "validacao": null
   },
@@ -23329,11 +23337,19 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 0.211,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:36:26",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "T-educacao_financeira-trilha",
    "lote": "lote-0006",
    "materia": "educacao_financeira",
+   "modo": "assinatura",
    "objetivo": "trilha de aprendizagem de educacao_financeira (ordem, pré-requisitos, tópicos da matriz)",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -23341,7 +23357,7 @@
    "saidas": [
     "tool/content/curriculum/trilhas/educacao_financeira.json"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "trilha",
    "validacao": null
   },
@@ -23423,11 +23439,19 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 0.211,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:36:26",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "T-dir_ambiental-trilha",
    "lote": "lote-0006",
    "materia": "dir_ambiental",
+   "modo": "assinatura",
    "objetivo": "trilha de aprendizagem de dir_ambiental (ordem, pré-requisitos, tópicos da matriz)",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -23435,7 +23459,7 @@
    "saidas": [
     "tool/content/curriculum/trilhas/dir_ambiental.json"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "trilha",
    "validacao": null
   },
@@ -23517,11 +23541,19 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 0.211,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:36:26",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "T-direitos_humanos-trilha",
    "lote": "lote-0006",
    "materia": "direitos_humanos",
+   "modo": "assinatura",
    "objetivo": "trilha de aprendizagem de direitos_humanos (ordem, pré-requisitos, tópicos da matriz)",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -23529,14 +23561,17 @@
    "saidas": [
     "tool/content/curriculum/trilhas/direitos_humanos.json"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "trilha",
    "validacao": null
   },
   {
    "agente": "esp-dir_consumidor",
    "area": "dir_consumidor",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:37:15",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -23548,11 +23583,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.344,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:34:41",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:37:15",
+     "evento": "entregue",
+     "linhas": 6,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:37:15",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "T-dir_consumidor-compl",
    "lote": "lote-0006",
    "materia": "dir_consumidor",
+   "modo": "assinatura",
    "objetivo": "2 exemplos resolvidos, 2 resumos e 2 erros comuns de dir_consumidor",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -23560,9 +23618,15 @@
    "saidas": [
     "tool/content/batches/lote-0006/autoria/dir_consumidor_teoria_compl.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "teoria_compl",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:37:15",
+    "linhas": 6,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-dir_consumidor",
@@ -23579,11 +23643,19 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 0.211,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:36:26",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "T-dir_consumidor-trilha",
    "lote": "lote-0006",
    "materia": "dir_consumidor",
+   "modo": "assinatura",
    "objetivo": "trilha de aprendizagem de dir_consumidor (ordem, pré-requisitos, tópicos da matriz)",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -23591,7 +23663,7 @@
    "saidas": [
     "tool/content/curriculum/trilhas/dir_consumidor.json"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "trilha",
    "validacao": null
   },
@@ -23673,11 +23745,19 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 0.211,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:36:26",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "T-artes-trilha",
    "lote": "lote-0006",
    "materia": "artes",
+   "modo": "assinatura",
    "objetivo": "trilha de aprendizagem de artes (ordem, pré-requisitos, tópicos da matriz)",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -23685,14 +23765,17 @@
    "saidas": [
     "tool/content/curriculum/trilhas/artes.json"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "trilha",
    "validacao": null
   },
   {
    "agente": "esp-educacao_fisica",
    "area": "educacao_fisica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:37:14",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -23704,11 +23787,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.344,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:34:41",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:37:14",
+     "evento": "entregue",
+     "linhas": 6,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:37:14",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "T-educacao_fisica-compl",
    "lote": "lote-0006",
    "materia": "educacao_fisica",
+   "modo": "assinatura",
    "objetivo": "2 exemplos resolvidos, 2 resumos e 2 erros comuns de educacao_fisica",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -23716,9 +23822,15 @@
    "saidas": [
     "tool/content/batches/lote-0006/autoria/educacao_fisica_teoria_compl.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "teoria_compl",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:37:14",
+    "linhas": 6,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-educacao_fisica",
@@ -23735,11 +23847,19 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 0.211,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:36:26",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "T-educacao_fisica-trilha",
    "lote": "lote-0006",
    "materia": "educacao_fisica",
+   "modo": "assinatura",
    "objetivo": "trilha de aprendizagem de educacao_fisica (ordem, pré-requisitos, tópicos da matriz)",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -23747,7 +23867,7 @@
    "saidas": [
     "tool/content/curriculum/trilhas/educacao_fisica.json"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "trilha",
    "validacao": null
   },
@@ -23829,11 +23949,19 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 0.211,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:36:26",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "T-filosofia-trilha",
    "lote": "lote-0006",
    "materia": "filosofia",
+   "modo": "assinatura",
    "objetivo": "trilha de aprendizagem de filosofia (ordem, pré-requisitos, tópicos da matriz)",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -23841,7 +23969,7 @@
    "saidas": [
     "tool/content/curriculum/trilhas/filosofia.json"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "trilha",
    "validacao": null
   },
@@ -23923,11 +24051,19 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 0.211,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:36:26",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "T-sociologia-trilha",
    "lote": "lote-0006",
    "materia": "sociologia",
+   "modo": "assinatura",
    "objetivo": "trilha de aprendizagem de sociologia (ordem, pré-requisitos, tópicos da matriz)",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -23935,7 +24071,7 @@
    "saidas": [
     "tool/content/curriculum/trilhas/sociologia.json"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "trilha",
    "validacao": null
   },
@@ -24017,11 +24153,19 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 0.211,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:36:26",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "T-literatura-trilha",
    "lote": "lote-0006",
    "materia": "literatura",
+   "modo": "assinatura",
    "objetivo": "trilha de aprendizagem de literatura (ordem, pré-requisitos, tópicos da matriz)",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -24029,14 +24173,17 @@
    "saidas": [
     "tool/content/curriculum/trilhas/literatura.json"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "trilha",
    "validacao": null
   },
   {
    "agente": "esp-governanca_controle",
    "area": "governanca_controle",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:37:15",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -24048,11 +24195,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.344,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:34:41",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:37:15",
+     "evento": "entregue",
+     "linhas": 6,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:37:15",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "T-governanca_controle-compl",
    "lote": "lote-0006",
    "materia": "governanca_controle",
+   "modo": "assinatura",
    "objetivo": "2 exemplos resolvidos, 2 resumos e 2 erros comuns de governanca_controle",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -24060,9 +24230,15 @@
    "saidas": [
     "tool/content/batches/lote-0006/autoria/governanca_controle_teoria_compl.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "teoria_compl",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:37:15",
+    "linhas": 6,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-governanca_controle",
@@ -24079,11 +24255,19 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 0.211,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:36:26",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "T-governanca_controle-trilha",
    "lote": "lote-0006",
    "materia": "governanca_controle",
+   "modo": "assinatura",
    "objetivo": "trilha de aprendizagem de governanca_controle (ordem, pré-requisitos, tópicos da matriz)",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -24091,14 +24275,17 @@
    "saidas": [
     "tool/content/curriculum/trilhas/governanca_controle.json"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "trilha",
    "validacao": null
   },
   {
    "agente": "esp-gestao_pessoas",
    "area": "gestao_pessoas",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:37:15",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -24110,11 +24297,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.344,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:34:41",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:37:15",
+     "evento": "entregue",
+     "linhas": 6,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:37:15",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "T-gestao_pessoas-compl",
    "lote": "lote-0006",
    "materia": "gestao_pessoas",
+   "modo": "assinatura",
    "objetivo": "2 exemplos resolvidos, 2 resumos e 2 erros comuns de gestao_pessoas",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -24122,9 +24332,15 @@
    "saidas": [
     "tool/content/batches/lote-0006/autoria/gestao_pessoas_teoria_compl.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "teoria_compl",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:37:15",
+    "linhas": 6,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-gestao_pessoas",
@@ -24141,11 +24357,19 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 0.211,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:36:26",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "T-gestao_pessoas-trilha",
    "lote": "lote-0006",
    "materia": "gestao_pessoas",
+   "modo": "assinatura",
    "objetivo": "trilha de aprendizagem de gestao_pessoas (ordem, pré-requisitos, tópicos da matriz)",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -24153,14 +24377,17 @@
    "saidas": [
     "tool/content/curriculum/trilhas/gestao_pessoas.json"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "trilha",
    "validacao": null
   },
   {
    "agente": "esp-gestao_projetos",
    "area": "gestao_projetos",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:37:15",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -24172,11 +24399,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.344,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:34:41",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:37:15",
+     "evento": "entregue",
+     "linhas": 6,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:37:15",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "T-gestao_projetos-compl",
    "lote": "lote-0006",
    "materia": "gestao_projetos",
+   "modo": "assinatura",
    "objetivo": "2 exemplos resolvidos, 2 resumos e 2 erros comuns de gestao_projetos",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -24184,9 +24434,15 @@
    "saidas": [
     "tool/content/batches/lote-0006/autoria/gestao_projetos_teoria_compl.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "teoria_compl",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:37:15",
+    "linhas": 6,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-gestao_projetos",
@@ -24203,11 +24459,19 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 0.211,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:36:26",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "T-gestao_projetos-trilha",
    "lote": "lote-0006",
    "materia": "gestao_projetos",
+   "modo": "assinatura",
    "objetivo": "trilha de aprendizagem de gestao_projetos (ordem, pré-requisitos, tópicos da matriz)",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -24215,14 +24479,17 @@
    "saidas": [
     "tool/content/curriculum/trilhas/gestao_projetos.json"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "trilha",
    "validacao": null
   },
   {
    "agente": "esp-didatica",
    "area": "didatica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:37:15",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -24234,11 +24501,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.344,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:34:41",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:37:15",
+     "evento": "entregue",
+     "linhas": 6,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:37:15",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "T-didatica-compl",
    "lote": "lote-0006",
    "materia": "didatica",
+   "modo": "assinatura",
    "objetivo": "2 exemplos resolvidos, 2 resumos e 2 erros comuns de didatica",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -24246,9 +24536,15 @@
    "saidas": [
     "tool/content/batches/lote-0006/autoria/didatica_teoria_compl.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "teoria_compl",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:37:15",
+    "linhas": 6,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-didatica",
@@ -24265,11 +24561,19 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 0.211,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:36:26",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "T-didatica-trilha",
    "lote": "lote-0006",
    "materia": "didatica",
+   "modo": "assinatura",
    "objetivo": "trilha de aprendizagem de didatica (ordem, pré-requisitos, tópicos da matriz)",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -24277,14 +24581,17 @@
    "saidas": [
     "tool/content/curriculum/trilhas/didatica.json"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "trilha",
    "validacao": null
   },
   {
    "agente": "esp-adm_publica",
    "area": "adm_publica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:37:15",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -24296,11 +24603,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.344,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:34:41",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:37:15",
+     "evento": "entregue",
+     "linhas": 6,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:37:15",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "T-adm_publica-compl",
    "lote": "lote-0006",
    "materia": "adm_publica",
+   "modo": "assinatura",
    "objetivo": "2 exemplos resolvidos, 2 resumos e 2 erros comuns de adm_publica",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -24308,9 +24638,15 @@
    "saidas": [
     "tool/content/batches/lote-0006/autoria/adm_publica_teoria_compl.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "teoria_compl",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:37:15",
+    "linhas": 6,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-adm_publica",
@@ -24327,11 +24663,19 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 0.211,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:36:08",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "T-adm_publica-trilha",
    "lote": "lote-0006",
    "materia": "adm_publica",
+   "modo": "assinatura",
    "objetivo": "trilha de aprendizagem de adm_publica (ordem, pré-requisitos, tópicos da matriz)",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -24339,7 +24683,7 @@
    "saidas": [
     "tool/content/curriculum/trilhas/adm_publica.json"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "trilha",
    "validacao": null
   },
