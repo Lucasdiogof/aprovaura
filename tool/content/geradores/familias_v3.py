@@ -251,7 +251,7 @@ def fam_tabela_frequencia(r):
             distratores=[(max(fs), "informou a maior frequência em vez do valor que a possui"), (round(media), "informou a média arredondada em vez da moda"), (xs[fs.index(min(fs))], "informou o valor menos frequente")], passos=f"A maior frequência é {max(fs)}, do valor {moda}; a moda é {moda}.", dificuldade="facil", codigo=f"xs={xs}; fs={fs}\ncorreta=xs[fs.index(max(fs))]\nvalores=[VALS]")
     k = r.choice([0, 1, 2, 3, 4]); f = fs[k]; pct = f / tot * 100
     return dict(enunciado=f"Uma pesquisa com {tot} famílias registrou o número de filhos: {tab}. Qual é o percentual de famílias com exatamente {k} {'filho' if k == 1 else 'filhos'}?", correta=round(pct, 2), fmt=lambda v: BR(v) + "%",
-        distratores=[(float(f), "informou a frequência absoluta como se fosse percentual"), (round(f / (tot - fs[0]) * 100, 2), "dividiu pelo total de famílias com filhos, excluindo as sem filhos"), (round(f / max(fs) * 100, 2), "dividiu pela maior frequência em vez do total")], passos=f"{f}/{tot} = {BR(pct / 100, 4)} → {BR(pct)}%.", dificuldade="facil", codigo=f"fs={fs}; k={k}\ncorreta=round(fs[k]/sum(fs)*100,2)\nvalores=[VALS]")
+        distratores=[(float(f), "informou a frequência absoluta como se fosse percentual"), (round(f / (tot - f) * 100, 2), "dividiu pelo número das demais famílias em vez do total"), (round(f / max(fs) * 100, 2), "dividiu pela maior frequência em vez do total")], passos=f"{f}/{tot} = {BR(pct / 100, 4)} → {BR(pct)}%.", dificuldade="facil", codigo=f"fs={fs}; k={k}\ncorreta=round(fs[k]/sum(fs)*100,2)\nvalores=[VALS]")
 
 
 # ---------- Computação ----------

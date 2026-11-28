@@ -147,13 +147,16 @@ def fam_magnetismo(r):
 
 
 def fam_carga_ligacoes(r):
-    el = r.choice([("água", "H₂O", 2, 1, 8), ("amônia", "NH₃", 3, 1, 5), ("metano", "CH₄", 4, 1, 4), ("etano", "C₂H₆", 7, 1, 0), ("cloreto de hidrogênio", "HCl", 1, 1, 0)])
-    nome, f, lig, _, __ = el
-    bits = {"C₂H₆": (7, "seis ligações C–H e uma C–C"), "HCl": (1, "uma ligação simples H–Cl"), "H₂O": (2, "duas ligações simples O–H"), "NH₃": (3, "três ligações simples N–H"), "CH₄": (4, "quatro ligações simples C–H")}
-    if f not in bits:
-        return D("Quantas ligações covalentes (contando cada ligação dupla como uma ligação dupla, isto é, 2 ligações) o carbono faz no CO₂ (O=C=O)?", 4, N, [(2, "contou cada ligação dupla como uma só"), (3, "somou uma ligação extra"), (1, "considerou apenas uma ligação")], "Duas ligações duplas C=O: 2 × 2 = 4 ligações covalentes do carbono.", "facil", "correta=2*2\nvalores=[VALS]")
-    k, desc = bits[f]
-    return D(f"Quantas ligações covalentes simples existem em uma molécula de {nome} ({f})?", k, N, [(k + 1, "contou uma ligação a mais"), (k - 1, "contou uma ligação a menos"), (2 * k, "contou duas vezes cada ligação")], f"{f} tem {desc}: {k} ligações.", "facil", f"k={k}\ncorreta=k\nvalores=[VALS]")
+    # nome, fórmula, ligações simples, átomos, elétrons de valência totais, elétrons de valência do átomo central, descrição
+    el = r.choice([("água", "H₂O", 2, 3, 8, 6, "duas ligações simples O–H"), ("amônia", "NH₃", 3, 4, 8, 5, "três ligações simples N–H"), ("propano", "C₃H₈", 10, 11, 20, 4, "oito ligações C–H e duas C–C"),
+                   ("etano", "C₂H₆", 7, 8, 14, 4, "seis ligações C–H e uma C–C"), ("cloreto de hidrogênio", "HCl", 1, 2, 8, 7, "uma ligação simples H–Cl")])
+    nome, f, k, at, vt, vc, desc = el
+    cand = [(at, "contou os átomos da molécula em vez das ligações"), (2 * k, "contou os elétrons compartilhados (2 por ligação) em vez das ligações"), (vt, "informou o total de elétrons de valência da molécula"), (vc, "informou os elétrons de valência do átomo central")]
+    dis = []; usados = {k}
+    for v, e in cand:
+        if v not in usados: dis.append((v, e)); usados.add(v)
+    dis = dis[:3]
+    return D(f"Quantas ligações covalentes simples existem em uma molécula de {nome} ({f})?", k, N, dis, f"{f} tem {desc}: {k} ligações.", "facil", f"k={k}\ncorreta=k\nvalores=[VALS]")
 
 
 def fam_matematica_fracoes(r):

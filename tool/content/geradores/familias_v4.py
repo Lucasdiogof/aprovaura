@@ -62,7 +62,7 @@ def fam_escala_proporcao(r):
     if r.choice([0, 1]):
         esc = r.choice([100000, 250000, 500000, 1000000]); cm = r.choice([4, 6, 8, 12]); km = cm * esc / 100000
         return dict(enunciado=f"Em um mapa com escala 1:{BR(esc, 0)}, a distância entre duas cidades é {cm} cm. Qual é a distância real, em quilômetros? (1 km = 100.000 cm)", correta=km, fmt=_fm("km"),
-            distratores=[(cm * esc / 1000, "converteu centímetros em quilômetros dividindo por 1.000 (confundiu com metros)"), (cm * esc, "informou a distância em centímetros, sem converter"), (round(cm / esc * 100000, 6), "dividiu em vez de multiplicar pela escala")], passos=f"{cm}·{BR(esc, 0)} = {BR(cm * esc, 0)} cm = {N(km)} km.", dificuldade="medio", codigo=f"esc={esc}; cm={cm}\ncorreta=cm*esc/100000\nvalores=[VALS]")
+            distratores=[(cm * esc / 1000, "converteu centímetros em quilômetros dividindo por 1.000 (confundiu com metros)"), (cm * esc, "informou a distância em centímetros, sem converter"), (cm * esc / 10000, "errou uma casa decimal na conversão (dividiu por 10.000 em vez de 100.000)")], passos=f"{cm}·{BR(esc, 0)} = {BR(cm * esc, 0)} cm = {N(km)} km.", dificuldade="medio", codigo=f"esc={esc}; cm={cm}\ncorreta=cm*esc/100000\nvalores=[VALS]")
     p = r.choice([4, 6, 8]); f = r.choice([300, 450, 600]); n = r.choice([10, 14, 16]); g = f // 3 * 1  # g de farinha por pessoa: f/p
     por = f / p; tot = por * n
     return dict(enunciado=f"Uma receita para {p} pessoas usa {BR(f, 0)} g de farinha. Quantos gramas são necessários para {n} pessoas, mantendo a proporção?", correta=tot, fmt=_fm("g"),
