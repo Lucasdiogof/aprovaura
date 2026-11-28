@@ -42,3 +42,16 @@ O schema atual exige 4 alternativas e `gabarito` 0–3. Para itens oficiais (ENE
 
 ## 7. Efeito colateral útil
 A triagem de tarefas agrupadas olhava só a 1ª área e pulava as demais; corrigido em `itens_elegiveis` (reabriu a cega/revisão do grupo g1 do rc0006b). Pendências equivalentes nos lotes 0002 e 0005 estão registradas no checkpoint.
+
+## 8. Origem do custo fixo (medido em 27/11, fase 2)
+Baseline com a instrução "responda OK, sem ferramentas" (tokens do subagente, `metricas/consumo_agentes.jsonl`):
+
+| tipo de agente | tokens com contexto vazio |
+|---|---|
+| `general-purpose` (todas as ferramentas, MCPs e skills da sessão) | **78.038** |
+| `claude-token-agent` (7 ferramentas: Read, Grep, Glob, WebFetch, WebSearch, Write, Edit) | **29.123** |
+
+Diferença ≈ **49 mil tokens por agente** = definições de ferramentas/MCPs/skills (e lista de ferramentas adiadas) que `general-purpose` herda e um agente com `tools:` restrito não herda. O restante (~29 mil) é o prompt de sistema do harness + CLAUDE.md global (6,7 KB ≈ 1,9 mil tokens); o projeto não tem CLAUDE.md. Os ~90 mil medidos antes = 78 mil de base + ~10–13 mil de arquivos que a tarefa lia (arquivo do agente, protocolo, schema).
+Peso local de documentos (aprox. 3,6 bytes/token): PROTOCOLO_ESPECIALISTA 2,6 mil · SCHEMA 1,8 mil · `curriculum.json` **25 mil (não carregar: usar `ctx.py`, ~2 mil/matéria)** · dossiês 9,5 mil · cada `esp-*.md` ~1 mil. As 85 definições somam ~81 mil tokens, mas só a do agente chamado é lida.
+**Decisão:** tarefas só de leitura/escrita (cega, revisão, teoria) passam a usar agente de ferramentas restritas (hoje `claude-token-agent`, sem Bash/MCP) e contexto montado por código (`ctx.py` → `CTX.txt`; worklist unificada `ITENS.jsonl`) em vez de ler matriz/estado inteiros. Tarefas que exigem Bash (autoria com `autocheck`, cálculo em Python, `leis-mcp`) continuam em `general-purpose`.
+Resultados reais com agente restrito + tarefas agrupadas: teoria 4 matérias/24 itens = 65,5 mil tokens; resolução cega 112 q = 84,5 mil (**754 tokens/q** vs 2.975); revisão pedagógica 117 q = 130,4 mil (**1.115 tokens/q** vs 3.401). Ressalva de qualidade: no grupo de 117 o revisor aprovou 114 (97%), taxa acima da média histórica — amostra independente de conferência é recomendada; a cega sem Python faz contas à mão (divergências aparecem no ingest).
