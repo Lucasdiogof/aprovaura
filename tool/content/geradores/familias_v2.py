@@ -136,18 +136,18 @@ def fam_diluicao(r):
 
 
 def fam_ph_estequiometria(r):
-    c = r.choice([0.0005, 0.001, 0.005, 0.01]); ac = r.choice([True, False]); L2 = 0.30
-    h = -(math.log10(2 * c)); pot = h  # -log(2c)
-    ctx = r.choice(["de uma amostra", "de uma solução preparada em laboratório"])
+    c = r.choice([0.0001, 0.001, 0.01, 0.1]); ac = r.choice([True, False]); L2 = 0.30
+    k = round(-math.log10(c)); h = -(math.log10(2 * c)); pot = h  # -log(2c)
+    ctx = r.choice(["uma amostra", "uma solução preparada em laboratório"]); dado = " Dado: log 2 = 0,30."  # c é potência de 10: todo valor/distrator usa só log 2
     if ac:
         p = round(h, 2)
-        return dict(enunciado=f"Considere o pH {ctx} de ácido sulfúrico (H₂SO₄) {BR(c, 4)} mol/L a 25 °C, admitindo ionização total nas duas etapas. Dado: log 2 = 0,30. Qual é o pH?", correta=p, fmt=lambda v: BR(v, 2), distratores=[
+        return dict(enunciado=f"Considere {ctx} de ácido sulfúrico (H₂SO₄) {BR(c, 4)} mol/L a 25 °C, admitindo ionização total nas duas etapas.{dado} Qual é o pH da solução?", correta=p, fmt=lambda v: BR(v, 2), distratores=[
             (round(-math.log10(c), 2), "considerou [H⁺] igual à concentração do ácido, esquecendo que cada mol libera 2 mol de H⁺"), (round(14 - p, 2), "calculou o pOH e o tomou como pH"), (round(-math.log10(c / 2), 2), "dividiu a concentração por 2 em vez de multiplicar")],
-            passos=f"[H⁺] = 2·{BR(c, 4)} = {BR(2 * c, 4)} mol/L; pH = −log[H⁺] = {BR(p, 2)}.", dificuldade="medio", codigo=f"import math\nc={c}\ncorreta=round(-math.log10(2*c),2)\nvalores=[VALS]")
+            passos=f"[H⁺] = 2·{BR(c, 4)} = {BR(2 * c, 4)} mol/L; como [H⁺] = 2·10^−{k}, pH = {k} − log 2 = {k} − 0,30 = {BR(p, 2)}.", dificuldade="medio", codigo=f"import math\nc={c}\ncorreta=round(-math.log10(2*c),2)\nvalores=[VALS]")
     p = round(14 - h, 2)
-    return dict(enunciado=f"Considere o pH {ctx} de hidróxido de bário (Ba(OH)₂) {BR(c, 4)} mol/L a 25 °C, admitindo dissociação total. Dado: log 2 = 0,30. Qual é o pH?", correta=p, fmt=lambda v: BR(v, 2), distratores=[
+    return dict(enunciado=f"Considere {ctx} de hidróxido de bário (Ba(OH)₂) {BR(c, 4)} mol/L a 25 °C, admitindo dissociação total.{dado} Qual é o pH da solução?", correta=p, fmt=lambda v: BR(v, 2), distratores=[
         (round(14 + math.log10(c), 2), "considerou [OH⁻] igual à concentração da base, esquecendo que cada mol libera 2 mol de OH⁻"), (round(h, 2), "calculou o pOH e o tomou como pH"), (round(14 + math.log10(c / 2), 2), "dividiu a concentração por 2 em vez de multiplicar")],
-        passos=f"[OH⁻] = 2·{BR(c, 4)} = {BR(2 * c, 4)} mol/L; pOH = {BR(h, 2)}; pH = 14 − pOH = {BR(p, 2)}.", dificuldade="medio", codigo=f"import math\nc={c}\ncorreta=round(14+math.log10(2*c),2)\nvalores=[VALS]")
+        passos=f"[OH⁻] = 2·{BR(c, 4)} = {BR(2 * c, 4)} mol/L; como [OH⁻] = 2·10^−{k}, pOH = {k} − log 2 = {k} − 0,30 = {BR(h, 2)}; pH = 14 − pOH = {BR(p, 2)}.", dificuldade="medio", codigo=f"import math\nc={c}\ncorreta=round(14+math.log10(2*c),2)\nvalores=[VALS]")
 
 
 def fam_depreciacao(r):

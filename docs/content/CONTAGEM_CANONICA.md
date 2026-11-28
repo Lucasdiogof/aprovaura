@@ -4,21 +4,21 @@ Uma questão com várias versões conta uma vez, pela versão atual, com UM esta
 
 | métrica | valor |
 |---|---|
-| linhas registradas | 4341 |
+| linhas registradas | 4534 |
 | nao questoes fora da contagem | 75 |
-| versoes de questoes | 4266 |
+| versoes de questoes | 4459 |
 | linhagens | 3302 |
-| versoes antigas substituidas | 964 |
-| linhagens reescritas | 858 |
+| versoes antigas substituidas | 1157 |
+| linhagens reescritas | 943 |
 | retiradas desatualizadas | 111 |
 | duplicadas entre atuais | 9 |
 | duplicadas do acervo legado | 0 |
 | questoes unicas | 3182 |
-| publicavel | 1960 |
-| aguardando revisao humana | 614 |
-| rejeitadas versao atual | 567 |
+| publicavel | 2070 |
+| aguardando revisao humana | 617 |
+| rejeitadas versao atual | 454 |
 | em aberto | 41 |
-| aprovadas versao atual | 2574 |
+| aprovadas versao atual | 2687 |
 | publicadas em producao | 0 |
 
 ## Por lote (lote da versão atual)
@@ -29,7 +29,7 @@ Uma questão com várias versões conta uma vez, pela versão atual, com UM esta
 | lote-0002 | 434 | 161 | 59 | 0 |
 | lote-0003 | 41 | 0 | 9 | 0 |
 | lote-0004 | 38 | 0 | 12 | 0 |
-| lote-0005 | 460 | 227 | 269 | 0 |
+| lote-0005 | 570 | 230 | 156 | 0 |
 | lote-0006 | 704 | 137 | 59 | 0 |
 | lote-0007 | 106 | 0 | 120 | 41 |
 
@@ -59,30 +59,30 @@ Uma questão com várias versões conta uma vez, pela versão atual, com UM esta
 | quimica | 29 | 0 | 17 | 10 | 56 |
 | fisica | 40 | 0 | 13 | 0 | 53 |
 | logica_programacao | 23 | 0 | 20 | 5 | 48 |
-| contabilidade_custos | 44 | 0 | 4 | 0 | 48 |
-| adm_materiais | 35 | 0 | 5 | 0 | 40 |
-| arquitetura_computadores | 30 | 0 | 10 | 0 | 40 |
-| auditoria | 34 | 0 | 6 | 0 | 40 |
-| ciencia_dados_ia | 34 | 0 | 6 | 0 | 40 |
-| computacao_nuvem | 27 | 0 | 13 | 0 | 40 |
-| conhecimentos_bancarios | 28 | 0 | 12 | 0 | 40 |
+| contabilidade_custos | 47 | 0 | 1 | 0 | 48 |
+| adm_materiais | 38 | 0 | 2 | 0 | 40 |
+| arquitetura_computadores | 35 | 0 | 5 | 0 | 40 |
+| auditoria | 40 | 0 | 0 | 0 | 40 |
+| ciencia_dados_ia | 38 | 0 | 2 | 0 | 40 |
+| computacao_nuvem | 40 | 0 | 0 | 0 | 40 |
+| conhecimentos_bancarios | 38 | 0 | 2 | 0 | 40 |
 | dir_eleitoral | 0 | 24 | 16 | 0 | 40 |
 | dir_empresarial | 0 | 32 | 8 | 0 | 40 |
 | dir_internacional_publico | 0 | 0 | 40 | 0 | 40 |
 | dir_previdenciario | 0 | 36 | 4 | 0 | 40 |
 | dir_proc_trabalho | 0 | 2 | 38 | 0 | 40 |
 | educacao_inclusiva | 0 | 32 | 8 | 0 | 40 |
-| engenharia_software | 29 | 0 | 11 | 0 | 40 |
+| engenharia_software | 40 | 0 | 0 | 0 | 40 |
 | gestao_escolar | 0 | 37 | 3 | 0 | 40 |
-| governanca_ti | 23 | 0 | 17 | 0 | 40 |
+| governanca_ti | 35 | 0 | 5 | 0 | 40 |
 | legislacao_especifica | 0 | 36 | 4 | 0 | 40 |
-| psicologia_educacao | 28 | 0 | 12 | 0 | 40 |
-| redacao | 19 | 0 | 21 | 0 | 40 |
-| saude_publica_sus | 0 | 28 | 12 | 0 | 40 |
-| sistemas_operacionais | 31 | 0 | 9 | 0 | 40 |
-| gestao_processos_qualidade | 32 | 0 | 7 | 0 | 39 |
+| psicologia_educacao | 40 | 0 | 0 | 0 | 40 |
+| redacao | 38 | 0 | 2 | 0 | 40 |
+| saude_publica_sus | 0 | 31 | 9 | 0 | 40 |
+| sistemas_operacionais | 40 | 0 | 0 | 0 | 40 |
+| gestao_processos_qualidade | 34 | 0 | 5 | 0 | 39 |
 | logistica | 38 | 0 | 1 | 0 | 39 |
-| politicas_publicas | 36 | 0 | 2 | 0 | 38 |
+| politicas_publicas | 37 | 0 | 1 | 0 | 38 |
 | contabilidade_geral | 29 | 0 | 3 | 0 | 32 |
 | banco_dados | 25 | 0 | 7 | 0 | 32 |
 | dir_constitucional | 0 | 28 | 3 | 0 | 31 |

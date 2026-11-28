@@ -15,7 +15,15 @@ REG = os.path.join(AQUI, "certificacao.json")
 import gerador as G  # noqa: E402
 
 
-def hash_familia(nome): return hashlib.sha256(inspect.getsource(G.FAMILIAS[nome][3]).encode("utf-8")).hexdigest()[:12]
+def hash_antigo(nome): return hashlib.sha256(inspect.getsource(G.FAMILIAS[nome][3]).encode("utf-8")).hexdigest()[:12]
+
+
+def hash_familia(nome):
+    """Cobre a função da família, o registro (matéria/tópico/categorias), o montador (distratores, explicação, verificação, dedupe interno) e os formatadores:
+    qualquer alteração relevante invalida a certificação."""
+    f = G.FAMILIAS[nome]; V = sys.modules["familias_v2"]
+    partes = [inspect.getsource(f[3]), json.dumps(f[:3], ensure_ascii=False), inspect.getsource(G.montar), inspect.getsource(G.gerar)] + [inspect.getsource(x) for x in (G.BR, V.BR, V.N, V.RS)]
+    return hashlib.sha256(chr(10).join(partes).encode("utf-8")).hexdigest()[:12]
 
 
 def registrar(path):
@@ -24,9 +32,32 @@ def registrar(path):
         if not l.strip(): continue
         r = json.loads(l); n = r["familia"]
         if n not in G.FAMILIAS: continue
-        reg[n] = {"status": "certificada" if r["parecer"] == "certificar" else "ajustada_aguardando_nova_revisao", "hash_codigo": hash_familia(n) if r["parecer"] == "certificar" else None,
+        reg[n] = {"status": "certificada" if r["parecer"] == "certificar" else "ajustada_aguardando_nova_revisao", "hash_codigo": hash_familia(n) if r["parecer"] == "certificar" else None, "esquema_hash": 2,
                   "parecer": r["parecer"], "capacidade": r.get("capacidade_pedagogica"), "pendencias": r.get("problemas", []) if r["parecer"] != "certificar" else []}
     json.dump(reg, open(REG, "w", encoding="utf-8"), ensure_ascii=False, indent=1); print(collections.Counter(v["status"] for v in reg.values()))
+
+
+def migrar_hash():
+    """Uma vez: famílias certificadas cujo código da função NÃO mudou desde a revisão passam ao hash novo (mais abrangente) sem nova revisão."""
+    reg = json.load(open(REG, encoding="utf-8")); n = 0
+    for nome, r in reg.items():
+        if nome in G.FAMILIAS and r["status"] == "certificada" and r["hash_codigo"] == hash_antigo(nome): r["hash_codigo"] = hash_familia(nome); r["esquema_hash"] = 2; n += 1
+    json.dump(reg, open(REG, "w", encoding="utf-8"), ensure_ascii=False, indent=1); print("migradas", n)
+
+
+def auditar(lote, sim):
+    """Questões promovidas por família que perdeu a certificação (hash mudou) saem de `publicavel`/aprovada: viram `desatualizada` (retiradas; regerar com a família certificada)."""
+    import run
+    reg = json.load(open(REG, encoding="utf-8")); qs = run.load(lote); n = collections.Counter()
+    for q in qs.values():
+        for t in q.get("tags", []):
+            if t.startswith("familia_certificada:"):
+                fam, h = t.split(":", 1)[1].split("@")
+                if q["estado"] in ("publicavel", "aprovada_validacao_automatizada") and not (fam in G.FAMILIAS and certificada(fam, reg) and reg[fam]["hash_codigo"] == h):
+                    n[fam] += 1
+                    if sim: run.mover(q, "desatualizada", "auditoria_certificacao", "familia perdeu a certificacao (codigo alterado)")
+    if sim: run.save(lote, qs)
+    print(dict(n) or "nenhuma questao a retirar", "APLICADO" if sim else "(simulação)")
 
 
 def certificada(nome, reg):
@@ -62,5 +93,7 @@ def aplicar(lote, amostra, sim):
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[:1] == ["registrar"]: registrar(a[1])
+    elif a[:1] == ["migrar"]: migrar_hash()
+    elif a[:1] == ["auditar"]: auditar(a[1], "--sim" in a)
     elif a[:1] == ["aplicar"]: aplicar(a[1], a[2], "--sim" in a)
     else: print(__doc__)

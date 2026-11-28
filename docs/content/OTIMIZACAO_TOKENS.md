@@ -70,3 +70,15 @@ Não se testou 150 itens nem se mediu perda de qualidade por tamanho: a diferen�
 
 ## 10. Geradores determinísticos v2 (ver `GERADORES_FAMILIAS.md`)
 26 famílias (7 + 19), 2–3 formulações cada, custo marginal de tokens por questão = 0; custo de IA só na revisão por família (78 mil tokens) e na amostra (118 mil tokens/76 questões). Das 208 geradas: 106 promovidas a `publicavel` por família certificada + amostra aprovada; as demais aguardam correção/recertificação de 7 famílias.
+
+## 11. Por que os 75 agentes `esp-*` não aparecem, e agente restrito com execução local
+- Os `esp-*` (8 ferramentas, inclusive Bash) vivem em `aura/.claude/agents`. O Claude Code só carrega agentes de projeto se o diretório de **início da sessão** for `aura`; esta sessão começou na pasta pai (`AndroidStudioProjects`), por isso só aparecem os tipos globais (`claude-token-agent` etc.). Não se alterou configuração global nem se reiniciou a sessão.
+- Efeito prático: o especialista é emulado por **protocolo + contexto por matéria** no prompt (arquivos `orq/tmp/REGRAS_*.md` e worklists), sobre o `claude-token-agent` (7 ferramentas, ~29 mil tokens fixos contra ~78 mil do general-purpose).
+- Agente restrito + uma ferramenta de execução local: o conjunto de ferramentas de um tipo de agente é fixo na sua definição (frontmatter); não há parâmetro de chamada que adicione só o Bash a outro tipo. A opção suportada é criar/ajustar um agente de projeto com `tools: Read, Grep, Glob, Write, Edit, Bash` (os `esp-*` já fazem isso). **Não medido**: exigiria iniciar a sessão em `aura`; o custo esperado é o do restrito mais a definição do Bash (pequena). Fica como teste da próxima sessão iniciada em `aura`. Enquanto isso, a execução local (autocheck, dedupe, validações) roda **no orquestrador**, sem custo de agente.
+
+## 12. Certificação por família: hash abrangente e auditoria
+O hash da certificação cobre a função da família, seu registro (matéria/tópico/categorias), `montar`, `gerar` e os formatadores (BR/N/RS). Qualquer mudança nesses invalida a certificação (`certificar.py auditar` retira as promovidas; `migrar` só reescreve o hash de famílias cujo código da função não mudou). Tags das 106 promovidas migradas ao esquema novo; auditoria: nenhuma questão a retirar.
+
+## 13. Grupos adaptativos (diretriz)
+Tamanho por tarefa, não fixo: ~60–100 itens para jurídicas/contábeis com texto literal de lei; até ~130 para questões curtas e de cálculo; menos de 60 quando há fontes extensas. 130 itens chegaram a ~165 mil tokens na sessão (perto do limite), portanto 130 não é teto-alvo. Não há experimento controlado: comparar tamanhos exige amostras equivalentes; a aprovação alta isolada não é evidência de qualidade (usar também prompt crítico, texto literal e amostragem por família).
+

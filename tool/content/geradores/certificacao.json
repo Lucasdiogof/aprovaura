@@ -1,38 +1,43 @@
 {
  "juros_compostos": {
   "status": "certificada",
-  "hash_codigo": "1cc9e421909a",
+  "hash_codigo": "ab558413c17b",
   "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": []
+  "pendencias": [],
+  "esquema_hash": 2
  },
  "desconto_comercial": {
   "status": "certificada",
-  "hash_codigo": "81499a45d1db",
+  "hash_codigo": "59bd783eb526",
   "parecer": "certificar",
   "capacidade": "baixa",
-  "pendencias": []
+  "pendencias": [],
+  "esquema_hash": 2
  },
  "media_ponderada": {
   "status": "certificada",
-  "hash_codigo": "2597e605347e",
+  "hash_codigo": "6ac49c6f160c",
   "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": []
+  "pendencias": [],
+  "esquema_hash": 2
  },
  "desvio_padrao": {
   "status": "certificada",
-  "hash_codigo": "72c382ef72fb",
+  "hash_codigo": "5ef4f1fa607e",
   "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": []
+  "pendencias": [],
+  "esquema_hash": 2
  },
  "velocidade_media": {
   "status": "certificada",
-  "hash_codigo": "643d3be31c30",
+  "hash_codigo": "739e4bf3ba90",
   "parecer": "certificar",
   "capacidade": "baixa",
-  "pendencias": []
+  "pendencias": [],
+  "esquema_hash": 2
  },
  "molaridade": {
   "status": "ajustada_aguardando_nova_revisao",
@@ -43,7 +48,8 @@
    "Sanado: massa exata com ate 2 casas (loop com checagem) e M agora varia em 7 valores; distrator mL/L degenerado nao existe mais.",
    "Novo/restante: 'carbonato de cálcio' e praticamente insoluvel (ex.: 40 g em 500 mL no item L7-gerador_c-041); realismo quimico falho.",
    "Com V=1,0 os distratores n e n*V coincidem com a resposta (descartados/retentados, gasto de sorteio).",
-   "Distratores g/L ficam com ordem de grandeza muito maior (eliminaveis por magnitude)."
+   "Distratores g/L ficam com ordem de grandeza muito maior (eliminaveis por magnitude).",
+   "ENCERRADA (27/11): 3 rodadas de revisao sem certificar; distratores em mol/L dependem de dados fora do enunciado. Redesenhar a familia (ex.: dar duas substancias no enunciado) antes de nova revisao."
   ]
  },
  "laco_repeticao": {
@@ -55,10 +61,11 @@
  },
  "juros_simples": {
   "status": "certificada",
-  "hash_codigo": "60fc4c22c176",
+  "hash_codigo": "8052da57cf54",
   "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": []
+  "pendencias": [],
+  "esquema_hash": 2
  },
  "percentual_sucessivo": {
   "status": "certificada",
@@ -83,42 +90,43 @@
  },
  "comb_arranjo": {
   "status": "certificada",
-  "hash_codigo": "e66ef4c487cf",
+  "hash_codigo": "863c5a2aad15",
   "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": []
+  "pendencias": [],
+  "esquema_hash": 2
  },
  "mediana": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
-  "parecer": "ajustar",
-  "capacidade": "media",
-  "pendencias": [
-   "Sanado: texto 'na ordem em que foram cronometrados' e n agora inclui impares (5-8).",
-   "Novo/restante: valores sorteados em range(2,40) geram atletas de 6 anos na mesma equipe de adultos de 35 e corredores com 6 e 39 minutos na mesma prova (realismo).",
-   "Distrator 'valores centrais sem ordenar' pode coincidir com a resposta ou outro distrator (retentativa)."
-  ]
+  "status": "certificada",
+  "hash_codigo": "834e13bcc5a4",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Apenas 8 formatos de enunciado (2 contextos x n=5..8); numericamente milhares de variantes, mas conceitualmente 1 padrao; recomendavel limitar a ~30-40 por familia.",
+  "pendencias": []
  },
  "mruv": {
   "status": "certificada",
-  "hash_codigo": "cbabda187e9b",
+  "hash_codigo": "508610451858",
   "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": []
+  "pendencias": [],
+  "esquema_hash": 2
  },
  "energia_eletrica": {
   "status": "certificada",
-  "hash_codigo": "6b2d0d04bfa6",
+  "hash_codigo": "498c4d64b2c3",
   "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": []
+  "pendencias": [],
+  "esquema_hash": 2
  },
  "diluicao": {
   "status": "certificada",
-  "hash_codigo": "5d9700ea05d2",
+  "hash_codigo": "9401a6bd4ba6",
   "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": []
+  "pendencias": [],
+  "esquema_hash": 2
  },
  "ph_estequiometria": {
   "status": "ajustada_aguardando_nova_revisao",
@@ -135,65 +143,74 @@
  },
  "depreciacao": {
   "status": "certificada",
-  "hash_codigo": "f858136fd163",
+  "hash_codigo": "2f68c5fd9feb",
   "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": []
+  "pendencias": [],
+  "esquema_hash": 2
  },
  "ponto_equilibrio": {
   "status": "certificada",
-  "hash_codigo": "015a9971027a",
+  "hash_codigo": "e524bfeda617",
   "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": []
+  "pendencias": [],
+  "esquema_hash": 2
  },
  "binario": {
   "status": "certificada",
-  "hash_codigo": "308d8bbd3f29",
+  "hash_codigo": "da55bd9dc51f",
   "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": []
+  "pendencias": [],
+  "esquema_hash": 2
  },
  "laco_condicional": {
   "status": "certificada",
-  "hash_codigo": "20b8e60913cf",
+  "hash_codigo": "dbf379e25621",
   "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": []
+  "pendencias": [],
+  "esquema_hash": 2
  },
  "sql_contagem": {
   "status": "certificada",
-  "hash_codigo": "15ffc1ed96e6",
+  "hash_codigo": "3ee258424f59",
   "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": []
+  "pendencias": [],
+  "esquema_hash": 2
  },
  "elasticidade": {
   "status": "certificada",
-  "hash_codigo": "eeb879dace02",
+  "hash_codigo": "49e7ca081c31",
   "parecer": "certificar",
   "capacidade": "baixa",
-  "pendencias": []
+  "pendencias": [],
+  "esquema_hash": 2
  },
  "multiplicador": {
   "status": "certificada",
-  "hash_codigo": "9c50e7f37f29",
+  "hash_codigo": "c922e7b457ac",
   "parecer": "certificar",
   "capacidade": "baixa",
-  "pendencias": []
+  "pendencias": [],
+  "esquema_hash": 2
  },
  "pa_fileiras": {
   "status": "certificada",
-  "hash_codigo": "58ccadd71ee3",
+  "hash_codigo": "fd4e08795aa7",
   "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": []
+  "pendencias": [],
+  "esquema_hash": 2
  },
  "mmc_periodos": {
   "status": "certificada",
-  "hash_codigo": "ac546c4558be",
+  "hash_codigo": "d19651652bf5",
   "parecer": "certificar",
   "capacidade": "baixa",
-  "pendencias": []
+  "pendencias": [],
+  "esquema_hash": 2
  }
 }

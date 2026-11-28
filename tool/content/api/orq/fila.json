@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-27T21:46:06",
+ "atualizado_em": "2026-11-27T23:00:33",
  "tarefas": [
   {
    "agente": "auditor-legislacao",
@@ -32135,6 +32135,596 @@
     "autoria": false,
     "em": "2026-11-27T21:46:06",
     "linhas": 131,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "esp-adm_materiais",
+   "area": "rc9_g1",
+   "checkpoint": {
+    "em": "2026-11-27T22:56:17",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [
+    "tool/content/batches/lote-0005/recuperacao/rc9_g1_pendentes.jsonl"
+   ],
+   "estado": "concluida",
+   "estimativa_usd": 1.069,
+   "execucoes": [
+    {
+     "em": "2026-11-27T22:49:08",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T22:56:17",
+     "evento": "entregue",
+     "linhas": 68,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T22:56:17",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "rc9-0005-g1-recup",
+   "lote": "lote-0005",
+   "materia": "adm_materiais",
+   "modo": "assinatura",
+   "objetivo": "recuperar 70 rejeitadas atuais (grupo 1) sem regenerar do zero",
+   "orcamento_usd": 1.77,
+   "prioridade": 2,
+   "qtd": 70,
+   "saidas": [
+    "tool/content/batches/lote-0005/autoria/rc9_g1.jsonl",
+    "tool/content/batches/lote-0005/recuperacao/rc9_g1_descartes.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "recuperacao",
+   "validacao": {
+    "autoria": true,
+    "descartes": 2,
+    "em": "2026-11-27T22:56:17",
+    "linhas": 68,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "esp-dir_proc_trabalho",
+   "area": "rc9_g2",
+   "checkpoint": {
+    "em": "2026-11-27T22:56:59",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [
+    "tool/content/batches/lote-0005/recuperacao/rc9_g2_pendentes.jsonl"
+   ],
+   "estado": "concluida",
+   "estimativa_usd": 1.069,
+   "execucoes": [
+    {
+     "em": "2026-11-27T22:49:08",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T22:56:59",
+     "evento": "entregue",
+     "linhas": 70,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T22:56:59",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "rc9-0005-g2-recup",
+   "lote": "lote-0005",
+   "materia": "dir_proc_trabalho",
+   "modo": "assinatura",
+   "objetivo": "recuperar 70 rejeitadas atuais (grupo 2) sem regenerar do zero",
+   "orcamento_usd": 1.77,
+   "prioridade": 2,
+   "qtd": 70,
+   "saidas": [
+    "tool/content/batches/lote-0005/autoria/rc9_g2.jsonl",
+    "tool/content/batches/lote-0005/recuperacao/rc9_g2_descartes.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "recuperacao",
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T22:56:59",
+    "linhas": 70,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "esp-redacao",
+   "area": "rc9_g3",
+   "checkpoint": {
+    "em": "2026-11-27T22:54:34",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [
+    "tool/content/batches/lote-0005/recuperacao/rc9_g3_pendentes.jsonl"
+   ],
+   "estado": "concluida",
+   "estimativa_usd": 0.922,
+   "execucoes": [
+    {
+     "em": "2026-11-27T22:49:08",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T22:54:34",
+     "evento": "entregue",
+     "linhas": 55,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T22:54:34",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "rc9-0005-g3-recup",
+   "lote": "lote-0005",
+   "materia": "redacao",
+   "modo": "assinatura",
+   "objetivo": "recuperar 57 rejeitadas atuais (grupo 3) sem regenerar do zero",
+   "orcamento_usd": 1.5,
+   "prioridade": 2,
+   "qtd": 57,
+   "saidas": [
+    "tool/content/batches/lote-0005/autoria/rc9_g3.jsonl",
+    "tool/content/batches/lote-0005/recuperacao/rc9_g3_descartes.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "recuperacao",
+   "validacao": {
+    "autoria": true,
+    "descartes": 2,
+    "em": "2026-11-27T22:54:34",
+    "linhas": 55,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "rc9_g1",
+   "checkpoint": {
+    "em": "2026-11-27T22:58:08",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [
+    "tool/content/batches/lote-0005/resolucao/rc9_g1_cego.jsonl"
+   ],
+   "estado": "concluida",
+   "estimativa_usd": 0.131,
+   "execucoes": [
+    {
+     "em": "2026-11-27T22:57:21",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T22:58:08",
+     "evento": "entregue",
+     "linhas": 63,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T22:58:08",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "rc9-0005-g1-cega",
+   "lote": "lote-0005",
+   "materia": "multi",
+   "modo": "assinatura",
+   "objetivo": "resolver cegamente grupo 1 das recuperadas rc9",
+   "orcamento_usd": 1.12,
+   "prioridade": 2,
+   "qtd": 63,
+   "saidas": [
+    "tool/content/batches/lote-0005/resolucao/rc9_g1_respostas.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "resolucao_cega",
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-27T22:58:08",
+    "linhas": 63,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "rc9_g2",
+   "checkpoint": {
+    "em": "2026-11-27T22:58:13",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [
+    "tool/content/batches/lote-0005/resolucao/rc9_g2_cego.jsonl"
+   ],
+   "estado": "concluida",
+   "estimativa_usd": 0.137,
+   "execucoes": [
+    {
+     "em": "2026-11-27T22:57:21",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T22:58:13",
+     "evento": "entregue",
+     "linhas": 68,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T22:58:13",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "rc9-0005-g2-cega",
+   "lote": "lote-0005",
+   "materia": "multi",
+   "modo": "assinatura",
+   "objetivo": "resolver cegamente grupo 2 das recuperadas rc9",
+   "orcamento_usd": 1.19,
+   "prioridade": 2,
+   "qtd": 68,
+   "saidas": [
+    "tool/content/batches/lote-0005/resolucao/rc9_g2_respostas.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "resolucao_cega",
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-27T22:58:13",
+    "linhas": 68,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "rc9_g3",
+   "checkpoint": {
+    "em": "2026-11-27T22:57:56",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [
+    "tool/content/batches/lote-0005/resolucao/rc9_g3_cego.jsonl"
+   ],
+   "estado": "concluida",
+   "estimativa_usd": 0.104,
+   "execucoes": [
+    {
+     "em": "2026-11-27T22:57:21",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T22:57:56",
+     "evento": "entregue",
+     "linhas": 42,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T22:57:56",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "rc9-0005-g3-cega",
+   "lote": "lote-0005",
+   "materia": "multi",
+   "modo": "assinatura",
+   "objetivo": "resolver cegamente grupo 3 das recuperadas rc9",
+   "orcamento_usd": 0.85,
+   "prioridade": 2,
+   "qtd": 42,
+   "saidas": [
+    "tool/content/batches/lote-0005/resolucao/rc9_g3_respostas.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "resolucao_cega",
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-27T22:57:56",
+    "linhas": 42,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "rc9_rev1",
+   "checkpoint": {
+    "em": "2026-11-27T23:00:24",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [
+    "tool/content/batches/lote-0005/revisao/rc9_rev1_itens.jsonl"
+   ],
+   "estado": "concluida",
+   "estimativa_usd": 0.365,
+   "execucoes": [
+    {
+     "em": "2026-11-27T22:58:35",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T23:00:24",
+     "evento": "entregue",
+     "linhas": 61,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T23:00:24",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "rc9-0005-rev1",
+   "lote": "lote-0005",
+   "materia": "multi",
+   "modo": "assinatura",
+   "objetivo": "revisão independente grupo 1 (61 itens)",
+   "orcamento_usd": 1.16,
+   "prioridade": 2,
+   "qtd": 61,
+   "saidas": [
+    "tool/content/batches/lote-0005/revisao/rc9_rev1_revisao.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "revisao_pedagogica",
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-27T23:00:24",
+    "linhas": 61,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "rc9_rev2",
+   "checkpoint": {
+    "em": "2026-11-27T23:00:33",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [
+    "tool/content/batches/lote-0005/revisao/rc9_rev2_itens.jsonl"
+   ],
+   "estado": "concluida",
+   "estimativa_usd": 0.365,
+   "execucoes": [
+    {
+     "em": "2026-11-27T22:58:35",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T23:00:33",
+     "evento": "entregue",
+     "linhas": 61,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T23:00:33",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "rc9-0005-rev2",
+   "lote": "lote-0005",
+   "materia": "multi",
+   "modo": "assinatura",
+   "objetivo": "revisão independente grupo 2 (61 itens)",
+   "orcamento_usd": 1.16,
+   "prioridade": 2,
+   "qtd": 61,
+   "saidas": [
+    "tool/content/batches/lote-0005/revisao/rc9_rev2_revisao.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "revisao_pedagogica",
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-27T23:00:33",
+    "linhas": 61,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "rc9_rev3",
+   "checkpoint": {
+    "em": "2026-11-27T23:00:24",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [
+    "tool/content/batches/lote-0005/revisao/rc9_rev3_itens.jsonl"
+   ],
+   "estado": "concluida",
+   "estimativa_usd": 0.365,
+   "execucoes": [
+    {
+     "em": "2026-11-27T22:58:35",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T23:00:24",
+     "evento": "entregue",
+     "linhas": 61,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T23:00:24",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "rc9-0005-rev3",
+   "lote": "lote-0005",
+   "materia": "multi",
+   "modo": "assinatura",
+   "objetivo": "revisão independente grupo 3 (61 itens)",
+   "orcamento_usd": 1.16,
+   "prioridade": 2,
+   "qtd": 61,
+   "saidas": [
+    "tool/content/batches/lote-0005/revisao/rc9_rev3_revisao.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "revisao_pedagogica",
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-27T23:00:24",
+    "linhas": 61,
     "ok": true,
     "pedagogica": false
    }

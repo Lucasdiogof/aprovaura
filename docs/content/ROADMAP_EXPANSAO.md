@@ -1,6 +1,6 @@
 # Roadmap — Grande expansão do acervo educacional (progresso REAL)
 
-> <!-- TOTAIS-CANONICOS -->**Totais canônicos (27/11; ver `CONTAGEM_CANONICA.md`):** 3.182 questões únicas = 1.960 publicáveis + 614 aguardando revisão humana + 567 rejeitadas + 41 em aberto (111 retiradas por família modificada, 9 duplicadas e 75 linhas não-questão ficam fora). Aprovadas na versão atual: 2.574. **Publicadas em produção: 0.** Meta: 20.000 únicas em 75 matérias.<!-- /TOTAIS-CANONICOS -->
+> <!-- TOTAIS-CANONICOS -->**Totais canônicos (27/11; ver `CONTAGEM_CANONICA.md`):** 3.182 questões únicas = 2.070 publicáveis + 617 aguardando revisão humana + 454 rejeitadas + 41 em aberto (111 retiradas por família modificada, 9 duplicadas e 75 linhas não-questão ficam fora). Aprovadas na versão atual: 2.687. **Publicadas em produção: 0.** Meta: 20.000 únicas em 75 matérias.<!-- /TOTAIS-CANONICOS -->
 
 
 
