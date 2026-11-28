@@ -8,7 +8,7 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-27. **Planeja
 
 Uma questão com várias versões (cadeia `reparo_de`) conta UMA vez, pela versão atual. Gerada por `tool/content/pipeline/canonica.py`.
 
-<!-- TOTAIS-CANONICOS -->**Totais canônicos (28/11; ver `CONTAGEM_CANONICA.md`):** 3.141 questões únicas = 2.123 publicáveis + 631 aguardando revisão humana + 387 rejeitadas + 0 em aberto (152 retiradas por família modificada, 9 duplicadas e 117 linhas não-questão ficam fora). Aprovadas na versão atual: 2.754. **Publicadas em produção: 0.** Meta: 20.000 únicas em 75 matérias.<!-- /TOTAIS-CANONICOS -->
+<!-- TOTAIS-CANONICOS -->**Totais canônicos (28/11; ver `CONTAGEM_CANONICA.md`):** 4.501 questões únicas = 3.476 publicáveis + 631 aguardando revisão humana + 326 rejeitadas + 68 em aberto (152 retiradas por família modificada, 17 duplicadas e 117 linhas não-questão ficam fora). Aprovadas na versão atual: 4.107. **Publicadas em produção: 0.** Meta: 20.000 únicas em 75 matérias.<!-- /TOTAIS-CANONICOS -->
 
 - Os números "3959"/"1565" abaixo contam VERSÕES (uma questão com 3 versões aparece 3 vezes) — não use como total de questões.
 

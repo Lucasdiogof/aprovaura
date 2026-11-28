@@ -82,3 +82,10 @@ O hash da certificação cobre a função da família, seu registro (matéria/t�
 ## 13. Grupos adaptativos (diretriz)
 Tamanho por tarefa, não fixo: ~60–100 itens para jurídicas/contábeis com texto literal de lei; até ~130 para questões curtas e de cálculo; menos de 60 quando há fontes extensas. 130 itens chegaram a ~165 mil tokens na sessão (perto do limite), portanto 130 não é teto-alvo. Não há experimento controlado: comparar tamanhos exige amostras equivalentes; a aprovação alta isolada não é evidência de qualidade (usar também prompt crítico, texto literal e amostragem por família).
 
+
+## 14. Ciclo 28/11: geradores em escala (medido)
+- Revisão independente por GRUPOS de 6–9 famílias × 6 amostras (≈50–85 mil tokens por agente restrito): 112 famílias certificáveis em ≈1,0 M tokens de agentes (consumo por tarefa em `api/metricas/consumo_agentes.jsonl`; tarefas sem medição constam como "desconhecido").
+- Lote gerado por família certificada = 0 tokens de autoria; custo de IA = 1 revisão de amostra por família (1–2 itens do próprio lote) + correções de família. Lote-0008: 804 promovidas; lote-0009: 549 promovidas (o dedupe semântico rejeita quase-duplicatas; capacidade das famílias de baixa variação já esgotada).
+- Contagem canônica agora separa `rejeitadas_por_duplicidade_semantica` (quase-duplicatas geradas; NÃO são questões únicas) das rejeitadas pedagógicas.
+- Lição: capacidade por família é o gargalo, não o custo de revisão. Próximo ganho = ampliar faixas/abordagens das famílias com <30 variações (ver `GERADORES_FAMILIAS.md`), não gerar mais lotes das mesmas.
+- Sessões futuras: iniciar no diretório `aura` para que os agentes `esp-*` carreguem (sessão atual não reiniciada).

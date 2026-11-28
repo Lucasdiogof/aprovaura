@@ -81,18 +81,16 @@ def fam_velocidade_media(r):
 
 
 def fam_molaridade(r):
-    SUBS = [("cloreto de sódio", 58.5), ("glicose", 180.0), ("hidróxido de sódio", 40.0), ("sacarose", 342.0)]; sub = r.choice(SUBS)
-    while True:  # massa com no máx. 2 casas: a molaridade do enunciado é EXATA, sem arredondamento escondido
-        V = r.choice([0.25, 0.5, 1.0, 2.0]); M = r.choice([0.1, 0.2, 0.25, 0.4, 0.5, 0.8, 1.5]); m = sub[1] * M * V
-        if abs(m * 100 - round(m * 100)) < 1e-9 and m >= 1: break
-    m = round(m, 2); outras = [x for x in SUBS if x != sub]; r.shuffle(outras)
-    return dict(enunciado=f"Dissolvem-se {BR(m)} g de {sub[0]} (massa molar {BR(sub[1], 1)} g/mol) em água suficiente para completar {BR(V * 1000, 0)} mL de solução. Qual é a concentração em quantidade de matéria (mol/L) da solução?",
-        correta=round(M, 3), fmt=lambda v: BR(v, 3) + " mol/L",
-        distratores=[(round(V / (m / sub[1]), 3), "inverteu a razão, dividindo o volume pela quantidade de matéria (M = V ÷ n)"),
-                     (round(m / outras[0][1] / V, 3), f"usou a massa molar de outra substância ({outras[0][0]}, {BR(outras[0][1], 1)} g/mol) em vez da do soluto"),
-                     (round(m / outras[1][1] / V, 3), f"usou a massa molar de outra substância ({outras[1][0]}, {BR(outras[1][1], 1)} g/mol) em vez da do soluto")],
-        passos=f"n = m/MM = {BR(m)}/{BR(sub[1], 1)} = {BR(m / sub[1], 3)} mol; M = n/V = {BR(m / sub[1], 3)}/{BR(V, 2)} = {BR(M, 3)} mol/L.", dificuldade="facil",
-        codigo=f"m={m}; MM={sub[1]}; V={V}\ncorreta=round(m/MM/V,3)\nvalores=[VALS]")
+    SUBS = [("cloreto de sódio", 58.5), ("glicose", 180.0), ("hidróxido de sódio", 40.0), ("sacarose", 342.0)]; nome, MM = r.choice(SUBS)
+    while True:  # massa exata, com no máx. 2 casas
+        V = r.choice([0.25, 0.5, 1.0, 2.0]); M = r.choice([0.1, 0.2, 0.25, 0.4, 0.5, 1.0]); m = MM * M * V
+        if all(abs(x * 100 - round(x * 100)) < 1e-9 for x in (m, MM * M, MM * V, m * V)) and m >= 1: break
+    m = round(m, 2)
+    return dict(enunciado=f"Deseja-se preparar {BR(V * 1000, 0)} mL de uma solução de {nome} com concentração de {BR(M, 2)} mol/L (massa molar: {BR(MM, 1)} g/mol). Que massa de {nome}, em gramas, deve ser dissolvida?",
+        correta=m, fmt=lambda v: BR(v, 2) + " g",
+        distratores=[(round(MM * M, 2), "calculou a massa de 1 L de solução, sem considerar o volume a preparar"), (round(m * V, 2), "multiplicou a massa correta pelo volume mais uma vez"), (round(MM * V, 2), "multiplicou a massa molar pelo volume, esquecendo a concentração")],
+        passos=f"n = M·V = {BR(M, 2)}·{BR(V, 2)} = {BR(M * V, 3)} mol; m = n·MM = {BR(M * V, 3)}·{BR(MM, 1)} = {BR(m, 2)} g.", dificuldade="facil",
+        codigo=f"MM={MM}; M={M}; V={V}\ncorreta=round(M*V*MM,2)\nvalores=[VALS]")
 
 
 def _trace(a, b, step, k):
@@ -132,6 +130,8 @@ from familias_v4 import FAMILIAS_V4  # noqa: E402
 FAMILIAS.update(FAMILIAS_V4)
 from familias_v5 import FAMILIAS_V5  # noqa: E402
 FAMILIAS.update(FAMILIAS_V5)
+from familias_v6 import FAMILIAS_V6  # noqa: E402
+FAMILIAS.update(FAMILIAS_V6)
 
 
 def montar(nome, rng, pos=None):

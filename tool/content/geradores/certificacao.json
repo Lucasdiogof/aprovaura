@@ -40,23 +40,19 @@
   "pendencias": []
  },
  "molaridade": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
-  "parecer": "ajustar",
-  "capacidade": "media",
-  "pendencias": [
-   "Sanado: massa exata com ate 2 casas (loop com checagem) e M agora varia em 7 valores; distrator mL/L degenerado nao existe mais.",
-   "Novo/restante: 'carbonato de cálcio' e praticamente insoluvel (ex.: 40 g em 500 mL no item L7-gerador_c-041); realismo quimico falho.",
-   "Com V=1,0 os distratores n e n*V coincidem com a resposta (descartados/retentados, gasto de sorteio).",
-   "Distratores g/L ficam com ordem de grandeza muito maior (eliminaveis por magnitude).",
-   "ENCERRADA (27/11): 3 rodadas de revisao sem certificar; distratores em mol/L dependem de dados fora do enunciado. Redesenhar a familia (ex.: dar duas substancias no enunciado) antes de nova revisao."
-  ]
+  "status": "certificada",
+  "hash_codigo": "3e26e6e181b3",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Preparo de solução: m = M·V·MM; distratores exatos (massa de 1 L, ×V extra, MM×V).",
+  "pendencias": []
  },
  "laco_repeticao": {
   "status": "certificada",
-  "hash_codigo": "88e8a54898d5",
+  "hash_codigo": "f6929e8607fb",
+  "esquema_hash": 2,
   "parecer": "certificar",
-  "capacidade": "baixa",
+  "capacidade": "Rastreio de laço com passo, limite inclusivo e corpo com multiplicador; distratores (limite exclusivo, sem multiplicador, início deslocado) reproduzem exatamente os valores.",
   "pendencias": []
  },
  "juros_simples": {
@@ -69,16 +65,18 @@
  },
  "percentual_sucessivo": {
   "status": "certificada",
-  "hash_codigo": "6e8118c88bcc",
+  "hash_codigo": "497543a169ce",
+  "esquema_hash": 2,
   "parecer": "certificar",
-  "capacidade": "media",
+  "capacidade": "Boa: foca no erro de somar/subtrair percentuais sucessivos.",
   "pendencias": []
  },
  "regra_tres_composta": {
   "status": "certificada",
-  "hash_codigo": "6e41f1ceaedc",
+  "hash_codigo": "9cc5e71277a0",
+  "esquema_hash": 2,
   "parecer": "certificar",
-  "capacidade": "media",
+  "capacidade": "Regra de três composta com grandezas diretamente proporcionais; distratores exatos (inversão de proporções, ignorar tempo).",
   "pendencias": []
  },
  "prob_urna": {
@@ -146,11 +144,11 @@
  },
  "ponto_equilibrio": {
   "status": "certificada",
-  "hash_codigo": "e524bfeda617",
+  "hash_codigo": "303396d37a4c",
+  "esquema_hash": 2,
   "parecer": "certificar",
-  "capacidade": "media",
-  "pendencias": [],
-  "esquema_hash": 2
+  "capacidade": "Calcular ponto de equilíbrio contábil via margem de contribuição; distratores derivam exatamente (FC/preço, FC/CV, FC/(preço+CV)).",
+  "pendencias": []
  },
  "binario": {
   "status": "certificada",
@@ -258,10 +256,10 @@
  },
  "inflacao": {
   "status": "certificada",
-  "hash_codigo": "eb610a40403d",
+  "hash_codigo": "66b74378ec9e",
   "esquema_hash": 2,
   "parecer": "certificar",
-  "capacidade": "1 abordagem (ganho real), baixa variacao",
+  "capacidade": "Deflacionar valor e calcular ganho real por razão de fatores; os 4 distratores de cada questão reproduzem exatamente erros típicos (subtração de taxas, multiplicação, não subtrair 1).",
   "pendencias": []
  },
  "sistemas_numericos": {
@@ -410,10 +408,10 @@
  },
  "vetores": {
   "status": "certificada",
-  "hash_codigo": "03d06e20f136",
+  "hash_codigo": "64f861e897b6",
   "esquema_hash": 2,
   "parecer": "certificar",
-  "capacidade": "1 abordagem (soma em laço com índices 0-based) - baixa",
+  "capacidade": "Rastreio de laço com índices inclusivos e filtro condicional; distratores todos reproduzíveis (off-by-one, deslocamento, soma total, >= vs >, complemento, contagem).",
   "pendencias": []
  },
  "margem_contribuicao": {
@@ -673,14 +671,12 @@
   "pendencias": []
  },
  "planilha": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "f4f8bda5d279",
   "esquema_hash": 2,
-  "parecer": "ajustar",
-  "capacidade": "SOMA/MÉDIA e erros típicos (maior valor, omissão de célula, divisor errado); demais questões corretas.",
-  "pendencias": [
-   "Q21: distrator '18,2' deveria ser 73/4 = 18,25 (arredondamento inconsistente: 18,3 ou 18,25); não reproduz exatamente o erro descrito."
-  ]
+  "parecer": "certificar",
+  "capacidade": "MÉDIA, SOMA e CONT.SE com distratores derivados dos dados (soma, máximo, divisão por 4, omissão da 1ª célula, contagem complementar); gabarito único em todas.",
+  "pendencias": []
  },
  "polinomio": {
   "status": "certificada",
@@ -739,15 +735,12 @@
   "pendencias": []
  },
  "mu_mruv": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "8964342477ce",
   "esquema_hash": 2,
-  "parecer": "ajustar",
-  "capacidade": "Conversão km/h para m/s e MRU/MRUV; cálculo correto, só o contexto precisa de realismo.",
-  "pendencias": [
-   "Contexto irreal: ciclista a 90 km/h (Q43) e 108 km/h (Q45, Q48) é fisicamente implausível; 60 km/h (Q44, Q46) também é extremo. Trocar por carro/moto/trem ou reduzir para ~18-36 km/h.",
-   "Matemática e distratores corretos."
-  ]
+  "parecer": "certificar",
+  "capacidade": "Conversão km/h para m/s e v=v0+at; distratores reproduzem exatamente os erros descritos (sem conversão, x3,6, t ao quadrado, soma, produto).",
+  "pendencias": []
  },
  "estrutura_atomica": {
   "status": "certificada",
@@ -775,7 +768,7 @@
  },
  "sequencia_padrao": {
   "status": "certificada",
-  "hash_codigo": "70a2b648675b",
+  "hash_codigo": "27318a873b4b",
   "esquema_hash": 2,
   "parecer": "certificar",
   "capacidade": "Identificar PA, PG e quadrados perfeitos.",
@@ -788,5 +781,122 @@
   "parecer": "certificar",
   "capacidade": "Calcular variacao percentual entre dois anos a partir de dados de grafico.",
   "pendencias": []
+ },
+ "afo_resultado": {
+  "status": "certificada",
+  "hash_codigo": "162f00f21863",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Distingue resultado primário de nominal.",
+  "pendencias": []
+ },
+ "poupanca_meta": {
+  "status": "certificada",
+  "hash_codigo": "51fcc3681cfa",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Básica (divisão/multiplicação), adequada ao nível fácil.",
+  "pendencias": []
+ },
+ "escalonamento_fcfs": {
+  "status": "certificada",
+  "hash_codigo": "b123deaab3f1",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Boa: separa tempo de espera de turnaround.",
+  "pendencias": []
+ },
+ "valor_agregado": {
+  "status": "certificada",
+  "hash_codigo": "22222616bbbc",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Boa para IDP/IDC e interpretação de EV, PV e AC.",
+  "pendencias": []
+ },
+ "gravitacao": {
+  "status": "ajustada_aguardando_nova_revisao",
+  "hash_codigo": null,
+  "esquema_hash": 2,
+  "parecer": "ajustar",
+  "capacidade": "Peso P=m·g e lei do inverso do quadrado da distância; as questões 3 e 4 (distância 4d e 3d) estão corretas.",
+  "pendencias": [
+   "Nas questões de peso, o distrator 'multiplicou pelo fator em vez de dividir' não reproduz o valor: 1.600 N = 400·(10/5)², 2.800 N = 175·16, 3.000 N = 120·25, 1.000 N = 250·4, ou seja, P·(gTerra/g)², não uma multiplicação/divisão simples; a descrição do erro é inconsistente com o valor.",
+   "A explicação cita gravidade da Terra (10 m/s²) que não consta no enunciado."
+  ]
+ },
+ "ligacoes_covalentes": {
+  "status": "certificada",
+  "hash_codigo": "d2af1d238415",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Contagem de ligações simples; nível fácil.",
+  "pendencias": []
+ },
+ "potenciacao": {
+  "status": "certificada",
+  "hash_codigo": "c8ce36375913",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Propriedades de potências (produto e quociente de mesma base); distratores exatos (expoente ±1, multiplicar expoentes, subtrair potências).",
+  "pendencias": []
+ },
+ "custeio_absorcao": {
+  "status": "certificada",
+  "hash_codigo": "c83ee6897465",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Diferencia custeio variável de por absorção; distratores derivam exatamente dos dados.",
+  "pendencias": []
+ },
+ "credito_rotativo": {
+  "status": "certificada",
+  "hash_codigo": "863dac02786c",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Juros compostos no rotativo; contrasta juros simples, montante x juros e 1 mês.",
+  "pendencias": []
+ },
+ "sql_join": {
+  "status": "certificada",
+  "hash_codigo": "1a730aaff336",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Cardinalidade de CROSS, INNER e LEFT JOIN com premissas de chave explícitas.",
+  "pendencias": []
+ },
+ "cronograma_cpm": {
+  "status": "certificada",
+  "hash_codigo": "aae5bcbbfb90",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Caminho crítico em rede com caminhos paralelos; distratores derivam dos dados.",
+  "pendencias": []
+ },
+ "mitose_meiose": {
+  "status": "certificada",
+  "hash_codigo": "f1a97c16e8ed",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Ploidia dos gametas, rendimento da espermatogênese e crescimento exponencial na mitose.",
+  "pendencias": []
+ },
+ "magnetismo": {
+  "status": "certificada",
+  "hash_codigo": "e01431a90426",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Força magnética F=BiL e F=qvB; distratores por omissão de fator, todos exatos.",
+  "pendencias": []
+ },
+ "fracoes": {
+  "status": "ajustada_aguardando_nova_revisao",
+  "hash_codigo": null,
+  "esquema_hash": 2,
+  "parecer": "ajustar",
+  "capacidade": "Soma de frações com denominadores diferentes e fração de quantia; demais questões têm distratores exatos (soma de num./den., produto, subtração).",
+  "pendencias": [
+   "Q1 (1/3+1/3): o distrator 0,500 é descrito como 'subtraiu as frações', mas 1/3−1/3=0, não 0,500; valor não derivável do erro descrito."
+  ]
  }
 }

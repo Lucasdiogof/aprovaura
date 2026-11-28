@@ -55,6 +55,8 @@ def contar(rows, leg=None):
     atual = {r: max([i for i in ids if not filhos.get(i)] or ids) for r, ids in lin.items()}
     retiradas = [a for a in atual.values() if reais[a]["estado"] == "desatualizada"]
     vivas = [a for a in atual.values() if reais[a]["estado"] != "desatualizada"]
+    dup_sem = [a for a in vivas if reais[a]["estado"] == "rejeitada" and any("deduplicacao" in str(m) for m in reais[a].get("motivos") or [])]  # quase-duplicata de outra questão: não é questão única
+    vivas = [a for a in vivas if a not in set(dup_sem)]
     por_txt = collections.defaultdict(list)
     for a in vivas: por_txt[norm(reais[a]["enunciado"])].append(a)
     unicas, dup_interna, dup_legado = [], 0, 0
@@ -66,7 +68,7 @@ def contar(rows, leg=None):
         q = reais[a]; g = GRUPO.get(q["estado"], "em_aberto"); est[g] += 1; por_mat[q.get("materia", "?")][g] += 1; por_lote[q["_lote"]][g] += 1
     tot = {"linhas_registradas": len(rows), "nao_questoes_fora_da_contagem": len(nao_q), "versoes_de_questoes": len(reais), "linhagens": len(lin),
            "versoes_antigas_substituidas": len(reais) - len(lin), "linhagens_reescritas": sum(1 for ids in lin.values() if len(ids) > 1),
-           "retiradas_desatualizadas": len(retiradas), "duplicadas_entre_atuais": dup_interna, "duplicadas_do_acervo_legado": dup_legado,
+           "retiradas_desatualizadas": len(retiradas), "rejeitadas_por_duplicidade_semantica": len(dup_sem), "duplicadas_entre_atuais": dup_interna, "duplicadas_do_acervo_legado": dup_legado,
            "questoes_unicas": len(unicas), "publicavel": est["publicavel"], "aguardando_revisao_humana": est["humana_pendente"], "rejeitadas_versao_atual": est["rejeitada"],
            "em_aberto": est["em_aberto"], "aprovadas_versao_atual": est["publicavel"] + est["humana_pendente"], "publicadas_em_producao": 0}
     return tot, est, por_mat, por_lote

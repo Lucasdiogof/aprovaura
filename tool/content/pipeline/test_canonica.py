@@ -21,7 +21,7 @@ class T(unittest.TestCase):
     def test_base_real_fecha_a_conta(self):
         t, *_ = c.contar(c.carregar())
         self.assertEqual(t["publicavel"] + t["aguardando_revisao_humana"] + t["rejeitadas_versao_atual"] + t["em_aberto"], t["questoes_unicas"])
-        self.assertEqual(t["questoes_unicas"] + t["retiradas_desatualizadas"] + t["duplicadas_entre_atuais"] + t["duplicadas_do_acervo_legado"], t["linhagens"])
+        self.assertEqual(t["questoes_unicas"] + t["rejeitadas_por_duplicidade_semantica"] + t["retiradas_desatualizadas"] + t["duplicadas_entre_atuais"] + t["duplicadas_do_acervo_legado"], t["linhagens"])
         self.assertEqual(t["versoes_de_questoes"] + t["nao_questoes_fora_da_contagem"], t["linhas_registradas"])
 
 

@@ -41,7 +41,7 @@ def fam_percentual_sucessivo(r):
         txt = f"O salário de R$ {BR(P, 0)} de um funcionário recebe reajuste de {a}% e, depois, um desconto de {b}% sobre o valor reajustado (contribuição). Qual é o valor final?"
     return dict(enunciado=txt, correta=round(V, 2), fmt=RS, distratores=[
         (round(P * (1 + (a - b) / 100), 2), "subtraiu os percentuais (aumento − desconto) e aplicou sobre o valor original, ignorando que o desconto incide sobre o valor já reajustado"),
-        (round(P * (1 + a / 100) / (1 + b / 100), 2), "dividiu pelo fator de desconto em vez de multiplicar por (1 − taxa)"),
+        (round(P * (1 + a / 100) / (1 + b / 100), 2), "dividiu por (1 + taxa de desconto) em vez de multiplicar por (1 − taxa)"),
         (round(P * (1 - b / 100), 2), "aplicou só o desconto e esqueceu o aumento anterior")],
         passos=f"Valor final = P·(1 + {a}%)·(1 − {b}%) = {BR(P, 0)}·{BR(1 + a / 100, 2)}·{BR(1 - b / 100, 2)} = {BR(V)}.", dificuldade="medio",
         codigo=f"P={P}; a={a}/100; b={b}/100\ncorreta=round(P*(1+a)*(1-b),2)\nvalores=[VALS]")
@@ -49,13 +49,15 @@ def fam_percentual_sucessivo(r):
 
 def fam_regra_tres_composta(r):
     q = r.choice([10, 12, 15, 20]); m1, m2 = r.sample([2, 3, 4, 5, 6, 8], 2); h1, h2 = r.sample([2, 3, 4, 5, 6], 2); p1 = q * m1 * h1; x = q * m2 * h2
+    while not all(abs(v - round(v)) < 1e-9 for v in (p1 * (m1 / m2) * (h2 / h1), p1 * (m2 / m1) * (h1 / h2), p1 * m2 / m1)):
+        q = r.choice([10, 12, 15, 20, 24, 30, 60]); m1, m2 = r.sample([2, 3, 4, 5, 6, 8], 2); h1, h2 = r.sample([2, 3, 4, 5, 6], 2); p1 = q * m1 * h1; x = q * m2 * h2
     obj = r.choice([("máquinas", "peças"), ("impressoras", "páginas"), ("costureiras", "camisas")])
-    txt = f"{m1} {obj[0]} idênticas produzem {p1} {obj[1]} em {h1} horas de funcionamento. Nas mesmas condições, quantas {obj[1]} {m2} dessas {obj[0]} produzem em {h2} horas?"
+    txt = f"{m1} {obj[0]} idênticas produzem {p1} {obj[1]} em {h1} horas de trabalho. Nas mesmas condições, quantas {obj[1]} {m2} dessas {obj[0]} produzem em {h2} horas?"
     return dict(enunciado=txt, correta=x, fmt=N, distratores=[
         (round(p1 * (m1 / m2) * (h2 / h1)), "inverteu a proporção do número de máquinas (mais máquinas produzem mais, não menos)"),
         (round(p1 * (m2 / m1) * (h1 / h2)), "inverteu a proporção das horas (mais horas produzem mais, não menos)"),
         (round(p1 * m2 / m1), "considerou só a variação do número de máquinas e ignorou a mudança no tempo")],
-        passos=f"Produção por máquina-hora = {p1}/({m1}·{h1}) = {q}; resultado = {q}·{m2}·{h2} = {x}.", dificuldade="medio",
+        passos=f"Produção por unidade e por hora = {p1}/({m1}·{h1}) = {q}; resultado = {q}·{m2}·{h2} = {x}.", dificuldade="medio",
         codigo=f"p1={p1}; m1={m1}; h1={h1}; m2={m2}; h2={h2}\ncorreta=p1/(m1*h1)*m2*h2\nvalores=[VALS]")
 
 

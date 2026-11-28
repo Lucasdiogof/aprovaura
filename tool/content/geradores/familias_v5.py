@@ -263,7 +263,7 @@ FAMILIAS_V5 = {
     "variacao_percentual": ("matematica_financeira", "matematica_financeira.porcentagem_variacao", ["enem", "concurso"], fam_variacao_percentual),
     "laco_contagem": ("logica_programacao", "logica_programacao.estruturas_controle", ["concurso"], fam_la_contagem),
     "complexidade": ("logica_programacao", "logica_programacao.complexidade", ["concurso"], fam_complexidade),
-    "sequencia_padrao": ("raciocinio_logico", "raciocinio_logico.sequencias_padroes", ["concurso", "enem"], fam_sequencia_padrao),
+    "sequencia_padrao": ("raciocinio_logico", "raciocinio_logico.sequencias_padroes", ["concurso"], fam_sequencia_padrao),
     "planilha": ("informatica", "informatica.planilhas", ["concurso"], fam_planilha),
     "dispersao": ("estatistica", "estatistica.dispersao", ["enem", "concurso"], fam_dispersao),
     "leitura_grafico": ("estatistica", "estatistica.leitura_graficos", ["enem", "concurso"], fam_leitura_grafico),
