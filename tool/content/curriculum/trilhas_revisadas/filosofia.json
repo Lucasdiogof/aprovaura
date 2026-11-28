@@ -1,0 +1,336 @@
+{
+ "materia": "filosofia",
+ "versao": 1,
+ "status": "revisada_ia_pendente_humana",
+ "revisao": {
+  "parecer": "ajustado",
+  "mudancas": [
+   "Ética e moral (fundamental) movida para após Sócrates, onde seu prerequisito já está satisfeito",
+   "Maquiavel e Contratualistas movidos para antes de Kant; Kant antes de Teorias éticas",
+   "reordenação; prerequisitos só apontam para etapas anteriores"
+  ]
+ },
+ "etapas": [
+  {
+   "ordem": 1,
+   "topico": "filosofia.O que é filosofia",
+   "nivel": "fundamental",
+   "objetivo": "Compreender a natureza e o método da filosofia.",
+   "subtopicos": [
+    "admiração e dúvida",
+    "reflexão crítica",
+    "áreas da filosofia",
+    "filosofia e ciência"
+   ],
+   "prerequisitos": [],
+   "estimativa_horas": 3
+  },
+  {
+   "ordem": 2,
+   "topico": "filosofia.Mito e logos",
+   "nivel": "fundamental",
+   "objetivo": "Distinguir explicação mítica e racional.",
+   "subtopicos": [
+    "pensamento mítico",
+    "surgimento da razão",
+    "passagem do mito ao logos",
+    "contexto grego"
+   ],
+   "prerequisitos": [
+    "filosofia.O que é filosofia"
+   ],
+   "estimativa_horas": 3
+  },
+  {
+   "ordem": 3,
+   "topico": "filosofia.Pré-socráticos",
+   "nivel": "fundamental",
+   "objetivo": "Conhecer as primeiras investigações sobre a natureza.",
+   "subtopicos": [
+    "physis e arché",
+    "devir e permanência",
+    "escolas jônica e eleata",
+    "cosmologia"
+   ],
+   "prerequisitos": [
+    "filosofia.Mito e logos"
+   ],
+   "estimativa_horas": 3
+  },
+  {
+   "ordem": 4,
+   "topico": "filosofia.Sócrates e os sofistas",
+   "nivel": "fundamental",
+   "objetivo": "Contrastar o método socrático e a sofística.",
+   "subtopicos": [
+    "virada antropológica",
+    "maiêutica e ironia",
+    "retórica",
+    "relativismo"
+   ],
+   "prerequisitos": [
+    "filosofia.Pré-socráticos"
+   ],
+   "estimativa_horas": 3
+  },
+  {
+   "ordem": 5,
+   "topico": "filosofia.Ética e moral",
+   "nivel": "fundamental",
+   "objetivo": "Distinguir ética e moral e seus problemas.",
+   "subtopicos": [
+    "valores e normas",
+    "liberdade e responsabilidade",
+    "relativismo moral",
+    "dilemas morais"
+   ],
+   "prerequisitos": [
+    "filosofia.Sócrates e os sofistas"
+   ],
+   "estimativa_horas": 3
+  },
+  {
+   "ordem": 6,
+   "topico": "filosofia.Platão",
+   "nivel": "intermediario",
+   "objetivo": "Compreender a teoria das ideias e a filosofia política platônica.",
+   "subtopicos": [
+    "mundo sensível e inteligível",
+    "alegoria da caverna",
+    "alma",
+    "cidade ideal"
+   ],
+   "prerequisitos": [
+    "filosofia.Sócrates e os sofistas"
+   ],
+   "estimativa_horas": 4
+  },
+  {
+   "ordem": 7,
+   "topico": "filosofia.Aristóteles",
+   "nivel": "intermediario",
+   "objetivo": "Compreender a lógica, a metafísica e a ética aristotélicas.",
+   "subtopicos": [
+    "substância, matéria e forma",
+    "causas",
+    "ética da virtude",
+    "política"
+   ],
+   "prerequisitos": [
+    "filosofia.Platão"
+   ],
+   "estimativa_horas": 4
+  },
+  {
+   "ordem": 8,
+   "topico": "filosofia.Escolas helenísticas",
+   "nivel": "intermediario",
+   "objetivo": "Comparar as escolas éticas do período helenístico.",
+   "subtopicos": [
+    "epicurismo",
+    "estoicismo",
+    "ceticismo",
+    "busca da tranquilidade"
+   ],
+   "prerequisitos": [
+    "filosofia.Aristóteles"
+   ],
+   "estimativa_horas": 3
+  },
+  {
+   "ordem": 9,
+   "topico": "filosofia.Filosofia medieval",
+   "nivel": "intermediario",
+   "objetivo": "Entender a relação entre fé e razão no medievo.",
+   "subtopicos": [
+    "fé e razão",
+    "patrística",
+    "escolástica",
+    "problema dos universais"
+   ],
+   "prerequisitos": [
+    "filosofia.Escolas helenísticas"
+   ],
+   "estimativa_horas": 4
+  },
+  {
+   "ordem": 10,
+   "topico": "filosofia.Lógica e argumentação",
+   "nivel": "intermediario",
+   "objetivo": "Avaliar argumentos e reconhecer falácias.",
+   "subtopicos": [
+    "proposições e argumentos",
+    "dedução e indução",
+    "validade e verdade",
+    "falácias"
+   ],
+   "prerequisitos": [
+    "filosofia.Aristóteles"
+   ],
+   "estimativa_horas": 4
+  },
+  {
+   "ordem": 11,
+   "topico": "filosofia.Racionalismo",
+   "nivel": "intermediario",
+   "objetivo": "Compreender o racionalismo moderno.",
+   "subtopicos": [
+    "dúvida metódica",
+    "ideias inatas",
+    "cogito",
+    "razão como fonte do saber"
+   ],
+   "prerequisitos": [
+    "filosofia.Filosofia medieval"
+   ],
+   "estimativa_horas": 3
+  },
+  {
+   "ordem": 12,
+   "topico": "filosofia.Empirismo",
+   "nivel": "intermediario",
+   "objetivo": "Compreender o empirismo e a crítica às ideias inatas.",
+   "subtopicos": [
+    "experiência como origem do conhecimento",
+    "tabula rasa",
+    "causalidade",
+    "ceticismo empirista"
+   ],
+   "prerequisitos": [
+    "filosofia.Racionalismo"
+   ],
+   "estimativa_horas": 3
+  },
+  {
+   "ordem": 13,
+   "topico": "filosofia.Teoria do conhecimento",
+   "nivel": "intermediario",
+   "objetivo": "Analisar possibilidades e limites do conhecimento.",
+   "subtopicos": [
+    "dogmatismo e ceticismo",
+    "verdade",
+    "racionalismo e empirismo",
+    "critérios de justificação"
+   ],
+   "prerequisitos": [
+    "filosofia.Racionalismo",
+    "filosofia.Empirismo"
+   ],
+   "estimativa_horas": 4
+  },
+  {
+   "ordem": 14,
+   "topico": "filosofia.Maquiavel e o poder",
+   "nivel": "intermediario",
+   "objetivo": "Compreender a autonomia da política em Maquiavel.",
+   "subtopicos": [
+    "virtù e fortuna",
+    "realismo político",
+    "separação entre política e moral",
+    "conquista e manutenção do poder"
+   ],
+   "prerequisitos": [
+    "filosofia.Ética e moral"
+   ],
+   "estimativa_horas": 3
+  },
+  {
+   "ordem": 15,
+   "topico": "filosofia.Contratualistas",
+   "nivel": "intermediario",
+   "objetivo": "Comparar teorias do contrato social.",
+   "subtopicos": [
+    "estado de natureza",
+    "contrato social",
+    "soberania",
+    "legitimidade do poder"
+   ],
+   "prerequisitos": [
+    "filosofia.Maquiavel e o poder"
+   ],
+   "estimativa_horas": 4
+  },
+  {
+   "ordem": 16,
+   "topico": "filosofia.Kant e o Iluminismo",
+   "nivel": "avancado",
+   "objetivo": "Compreender a síntese crítica kantiana e o ideal iluminista.",
+   "subtopicos": [
+    "Iluminismo e autonomia",
+    "fenômeno e coisa em si",
+    "revolução copernicana",
+    "imperativo categórico"
+   ],
+   "prerequisitos": [
+    "filosofia.Teoria do conhecimento"
+   ],
+   "estimativa_horas": 5
+  },
+  {
+   "ordem": 17,
+   "topico": "filosofia.Teorias éticas",
+   "nivel": "avancado",
+   "objetivo": "Comparar as principais teorias éticas.",
+   "subtopicos": [
+    "ética das virtudes",
+    "deontologia",
+    "utilitarismo",
+    "ética do discurso"
+   ],
+   "prerequisitos": [
+    "filosofia.Ética e moral",
+    "filosofia.Kant e o Iluminismo"
+   ],
+   "estimativa_horas": 4
+  },
+  {
+   "ordem": 18,
+   "topico": "filosofia.Nietzsche",
+   "nivel": "avancado",
+   "objetivo": "Compreender a crítica nietzschiana à moral e à cultura.",
+   "subtopicos": [
+    "apolíneo e dionisíaco",
+    "genealogia da moral",
+    "morte de Deus",
+    "vontade de potência"
+   ],
+   "prerequisitos": [
+    "filosofia.Teorias éticas"
+   ],
+   "estimativa_horas": 4
+  },
+  {
+   "ordem": 19,
+   "topico": "filosofia.Existencialismo",
+   "nivel": "avancado",
+   "objetivo": "Entender liberdade e responsabilidade na filosofia existencial.",
+   "subtopicos": [
+    "existência precede a essência",
+    "liberdade e angústia",
+    "má-fé",
+    "absurdo"
+   ],
+   "prerequisitos": [
+    "filosofia.Nietzsche"
+   ],
+   "estimativa_horas": 4
+  },
+  {
+   "ordem": 20,
+   "topico": "filosofia.Escola de Frankfurt",
+   "nivel": "avancado",
+   "objetivo": "Analisar a teoria crítica da sociedade.",
+   "subtopicos": [
+    "teoria crítica",
+    "razão instrumental",
+    "indústria cultural",
+    "emancipação"
+   ],
+   "prerequisitos": [
+    "filosofia.Kant e o Iluminismo",
+    "filosofia.Existencialismo"
+   ],
+   "estimativa_horas": 4
+  }
+ ]
+}
