@@ -1,13 +1,15 @@
 # Cobertura do acervo (atualizável)
 
+
+
 Gerado por `python tool/content/pipeline/run.py report` em 2026-11-27. **Planejado ≠ concluído**: só `publicavel` conta como aprovada; nada foi publicado a usuários.
 
 ## Contagem canônica (usar esta; detalhes em `CONTAGEM_CANONICA.md`)
 
 Uma questão com várias versões (cadeia `reparo_de`) conta UMA vez, pela versão atual. Gerada por `tool/content/pipeline/canonica.py`.
 
-- **3.375 questões únicas** nos lotes do pipeline (4.341 versões; 966 versões antigas substituídas; 860 linhagens reescritas).
-- Aprovadas na versão atual: **2.574** (1.960 publicáveis + 614 aguardando revisão humana especializada). Rejeitadas na versão atual: **649**. Em aberto: **41**. **Publicadas em produção: 0.**
+<!-- TOTAIS-CANONICOS -->**Totais canônicos (27/11; ver `CONTAGEM_CANONICA.md`):** 3.182 questões únicas = 1.960 publicáveis + 614 aguardando revisão humana + 567 rejeitadas + 41 em aberto (111 retiradas por família modificada, 9 duplicadas e 75 linhas não-questão ficam fora). Aprovadas na versão atual: 2.574. **Publicadas em produção: 0.** Meta: 20.000 únicas em 75 matérias.<!-- /TOTAIS-CANONICOS -->
+
 - Os números "3959"/"1565" abaixo contam VERSÕES (uma questão com 3 versões aparece 3 vezes) — não use como total de questões.
 
 ## Totais por versão (legado do relatório)
