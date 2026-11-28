@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-27T21:37:15",
+ "atualizado_em": "2026-11-27T21:42:30",
  "tarefas": [
   {
    "agente": "auditor-legislacao",
@@ -23223,7 +23223,10 @@
   {
    "agente": "esp-economia",
    "area": "economia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:42:28",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -23235,13 +23238,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 0.211,
    "execucoes": [
     {
      "em": "2026-11-27T21:36:26",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:42:28",
+     "evento": "entregue",
+     "linhas": 1,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:42:28",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "T-economia-trilha",
@@ -23257,7 +23275,13 @@
    ],
    "tentativas": 1,
    "tipo": "trilha",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:42:28",
+    "linhas": 1,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-educacao_financeira",
@@ -23325,7 +23349,10 @@
   {
    "agente": "esp-educacao_financeira",
    "area": "educacao_financeira",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:42:28",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -23337,13 +23364,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 0.211,
    "execucoes": [
     {
      "em": "2026-11-27T21:36:26",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:42:28",
+     "evento": "entregue",
+     "linhas": 1,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:42:28",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "T-educacao_financeira-trilha",
@@ -23359,7 +23401,13 @@
    ],
    "tentativas": 1,
    "tipo": "trilha",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:42:28",
+    "linhas": 1,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-dir_ambiental",
@@ -23427,7 +23475,10 @@
   {
    "agente": "esp-dir_ambiental",
    "area": "dir_ambiental",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:42:28",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -23439,13 +23490,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 0.211,
    "execucoes": [
     {
      "em": "2026-11-27T21:36:26",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:42:28",
+     "evento": "entregue",
+     "linhas": 1,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:42:28",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "T-dir_ambiental-trilha",
@@ -23461,7 +23527,13 @@
    ],
    "tentativas": 1,
    "tipo": "trilha",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:42:28",
+    "linhas": 1,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-direitos_humanos",
@@ -23529,7 +23601,10 @@
   {
    "agente": "esp-direitos_humanos",
    "area": "direitos_humanos",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:42:29",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -23541,13 +23616,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 0.211,
    "execucoes": [
     {
      "em": "2026-11-27T21:36:26",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:42:29",
+     "evento": "entregue",
+     "linhas": 1,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:42:29",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "T-direitos_humanos-trilha",
@@ -23563,7 +23653,13 @@
    ],
    "tentativas": 1,
    "tipo": "trilha",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:42:29",
+    "linhas": 1,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-dir_consumidor",
@@ -23631,7 +23727,10 @@
   {
    "agente": "esp-dir_consumidor",
    "area": "dir_consumidor",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:42:29",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -23643,13 +23742,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 0.211,
    "execucoes": [
     {
      "em": "2026-11-27T21:36:26",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:42:29",
+     "evento": "entregue",
+     "linhas": 1,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:42:29",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "T-dir_consumidor-trilha",
@@ -23665,7 +23779,13 @@
    ],
    "tentativas": 1,
    "tipo": "trilha",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:42:29",
+    "linhas": 1,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-artes",
@@ -23733,7 +23853,10 @@
   {
    "agente": "esp-artes",
    "area": "artes",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:42:29",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -23745,13 +23868,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 0.211,
    "execucoes": [
     {
      "em": "2026-11-27T21:36:26",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:42:29",
+     "evento": "entregue",
+     "linhas": 1,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:42:29",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "T-artes-trilha",
@@ -23767,7 +23905,13 @@
    ],
    "tentativas": 1,
    "tipo": "trilha",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:42:29",
+    "linhas": 1,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-educacao_fisica",
@@ -23835,7 +23979,10 @@
   {
    "agente": "esp-educacao_fisica",
    "area": "educacao_fisica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:42:29",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -23847,13 +23994,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 0.211,
    "execucoes": [
     {
      "em": "2026-11-27T21:36:26",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:42:29",
+     "evento": "entregue",
+     "linhas": 1,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:42:29",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "T-educacao_fisica-trilha",
@@ -23869,7 +24031,13 @@
    ],
    "tentativas": 1,
    "tipo": "trilha",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:42:29",
+    "linhas": 1,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-filosofia",
@@ -23937,7 +24105,10 @@
   {
    "agente": "esp-filosofia",
    "area": "filosofia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:42:29",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -23949,13 +24120,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 0.211,
    "execucoes": [
     {
      "em": "2026-11-27T21:36:26",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:42:29",
+     "evento": "entregue",
+     "linhas": 1,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:42:29",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "T-filosofia-trilha",
@@ -23971,7 +24157,13 @@
    ],
    "tentativas": 1,
    "tipo": "trilha",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:42:29",
+    "linhas": 1,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-sociologia",
@@ -24039,7 +24231,10 @@
   {
    "agente": "esp-sociologia",
    "area": "sociologia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:42:29",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -24051,13 +24246,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 0.211,
    "execucoes": [
     {
      "em": "2026-11-27T21:36:26",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:42:29",
+     "evento": "entregue",
+     "linhas": 1,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:42:29",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "T-sociologia-trilha",
@@ -24073,7 +24283,13 @@
    ],
    "tentativas": 1,
    "tipo": "trilha",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:42:29",
+    "linhas": 1,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-literatura",
@@ -24141,7 +24357,10 @@
   {
    "agente": "esp-literatura",
    "area": "literatura",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:42:29",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -24153,13 +24372,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 0.211,
    "execucoes": [
     {
      "em": "2026-11-27T21:36:26",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:42:29",
+     "evento": "entregue",
+     "linhas": 1,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:42:29",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "T-literatura-trilha",
@@ -24175,7 +24409,13 @@
    ],
    "tentativas": 1,
    "tipo": "trilha",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:42:29",
+    "linhas": 1,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-governanca_controle",
@@ -24243,7 +24483,10 @@
   {
    "agente": "esp-governanca_controle",
    "area": "governanca_controle",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:42:30",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -24255,13 +24498,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 0.211,
    "execucoes": [
     {
      "em": "2026-11-27T21:36:26",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:42:30",
+     "evento": "entregue",
+     "linhas": 1,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:42:30",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "T-governanca_controle-trilha",
@@ -24277,7 +24535,13 @@
    ],
    "tentativas": 1,
    "tipo": "trilha",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:42:30",
+    "linhas": 1,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-gestao_pessoas",
@@ -24345,7 +24609,10 @@
   {
    "agente": "esp-gestao_pessoas",
    "area": "gestao_pessoas",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:42:30",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -24357,13 +24624,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 0.211,
    "execucoes": [
     {
      "em": "2026-11-27T21:36:26",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:42:30",
+     "evento": "entregue",
+     "linhas": 1,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:42:30",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "T-gestao_pessoas-trilha",
@@ -24379,7 +24661,13 @@
    ],
    "tentativas": 1,
    "tipo": "trilha",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:42:30",
+    "linhas": 1,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-gestao_projetos",
@@ -24447,7 +24735,10 @@
   {
    "agente": "esp-gestao_projetos",
    "area": "gestao_projetos",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:42:30",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -24459,13 +24750,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 0.211,
    "execucoes": [
     {
      "em": "2026-11-27T21:36:26",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:42:30",
+     "evento": "entregue",
+     "linhas": 1,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:42:30",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "T-gestao_projetos-trilha",
@@ -24481,7 +24787,13 @@
    ],
    "tentativas": 1,
    "tipo": "trilha",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:42:30",
+    "linhas": 1,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-didatica",
@@ -24549,7 +24861,10 @@
   {
    "agente": "esp-didatica",
    "area": "didatica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:42:30",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -24561,13 +24876,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 0.211,
    "execucoes": [
     {
      "em": "2026-11-27T21:36:26",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:42:30",
+     "evento": "entregue",
+     "linhas": 1,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:42:30",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "T-didatica-trilha",
@@ -24583,7 +24913,13 @@
    ],
    "tentativas": 1,
    "tipo": "trilha",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:42:30",
+    "linhas": 1,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-adm_publica",
@@ -24651,7 +24987,10 @@
   {
    "agente": "esp-adm_publica",
    "area": "adm_publica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:42:30",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -24663,13 +25002,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 0.211,
    "execucoes": [
     {
      "em": "2026-11-27T21:36:08",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:42:30",
+     "evento": "entregue",
+     "linhas": 1,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:42:30",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "T-adm_publica-trilha",
@@ -24685,7 +25039,13 @@
    ],
    "tentativas": 1,
    "tipo": "trilha",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:42:30",
+    "linhas": 1,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-adm_materiais",

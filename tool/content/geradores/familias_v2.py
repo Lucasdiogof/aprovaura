@@ -77,25 +77,25 @@ def fam_comb_arranjo(r):
     else:
         cargos = {2: "presidente e vice-presidente", 3: "presidente, secretário e tesoureiro"}[k]
         txt = f"De um grupo de {n} pessoas, devem ser escolhidas {k} para ocupar os cargos de {cargos}, cada pessoa em um cargo. De quantas maneiras isso pode ser feito?"; c, d1, why = perm(n, k), comb(n, k), "contou combinações (ordem irrelevante), mas cargos diferentes tornam a ordem relevante"
-    return dict(enunciado=txt, correta=c, fmt=N, distratores=[(d1, why), (n ** k, "permitiu repetir a mesma pessoa em mais de uma vaga"), (n * k, "multiplicou n por k em vez de contar as escolhas sucessivas")],
-        passos=f"C({n},{k}) = {comb(n, k)} e A({n},{k}) = {perm(n, k)}; aplica-se o que corresponde ao enunciado: {c}.", dificuldade="medio",
+    return dict(enunciado=txt, correta=c, fmt=N, distratores=[(d1, why), (n ** k, "permitiu repetir a mesma pessoa em mais de uma vaga"), (comb(n + k - 1, k), "usou combinação com repetição, que permite escolher a mesma pessoa mais de uma vez")],
+        passos=(f"Todos têm a mesma função, logo a ordem da escolha não importa: C({n},{k}) = {c}." if c == comb(n, k) else f"Cada pessoa ocupa um cargo diferente, logo a ordem importa: A({n},{k}) = {c}."), dificuldade="medio",
         codigo=f"from math import comb, perm\nn={n}; k={k}\ncorreta={'comb' if c == comb(n, k) else 'perm'}(n,k)\nvalores=[VALS]")
 
 
 def fam_mediana(r):
-    n = r.choice([6, 8]); xs = r.sample(range(2, 40), n); s = sorted(xs); med = (s[n // 2 - 1] + s[n // 2]) / 2; m = sum(xs) / n
+    n = r.choice([5, 6, 7, 8]); xs = r.sample(range(2, 40), n); s = sorted(xs); par = n % 2 == 0; med = (s[n // 2 - 1] + s[n // 2]) / 2 if par else float(s[n // 2]); m = sum(xs) / n
     txt = r.choice([f"As idades, em anos, de {n} atletas de uma equipe são, na ordem de inscrição: {', '.join(map(str, xs))}. Qual é a mediana dessas idades?",
-                    f"Os tempos (em minutos) de {n} corredores foram registrados na ordem de chegada ao posto de medição: {', '.join(map(str, xs))}. Qual é a mediana desses tempos?"])
+                    f"Os tempos (em minutos) de {n} corredores foram registrados na ordem em que foram cronometrados: {', '.join(map(str, xs))}. Qual é a mediana desses tempos?"])
     return dict(enunciado=txt, correta=med, fmt=lambda v: BR(v, 1), distratores=[
         (round(m, 1), "calculou a média aritmética em vez da mediana"),
-        ((xs[n // 2 - 1] + xs[n // 2]) / 2, "tomou os dois valores centrais da lista sem ordená-la antes"),
-        (float(s[n // 2]), "usou só o valor central superior, sem tirar a média dos dois centrais (n é par)")],
-        passos=f"Ordenando: {', '.join(map(str, s))}. Como n = {n} é par, mediana = média dos dois centrais = {BR(med, 1)}.", dificuldade="facil",
-        codigo=f"x={xs}\ns=sorted(x); n=len(s)\ncorreta=(s[n//2-1]+s[n//2])/2\nvalores=[VALS]")
+        (((xs[n // 2 - 1] + xs[n // 2]) / 2 if par else float(xs[n // 2])), "tomou o(s) valor(es) central(is) da lista na ordem dada, sem ordená-la antes"),
+        ((float(s[n // 2]) if par else float(s[n // 2 - 1])), "usou só o valor central superior, sem tirar a média dos dois centrais (n é par)" if par else "escolheu um valor vizinho ao central da lista ordenada")],
+        passos=f"Ordenando: {', '.join(map(str, s))}. " + (f"Como n = {n} é par, mediana = média dos dois centrais = {BR(med, 1)}." if par else f"Como n = {n} é ímpar, mediana = valor central = {BR(med, 1)}."), dificuldade="facil",
+        codigo=f"x={xs}\ns=sorted(x); n=len(s)\ncorreta=(s[n//2-1]+s[n//2])/2 if n%2==0 else float(s[n//2])\nvalores=[VALS]")
 
 
 def fam_mruv(r):
-    v0 = r.choice([2, 4, 5, 10]); a = r.choice([2, 3, 4, 5]); t = r.choice([4, 5, 6, 8]); obj = r.choice(["automóvel", "ciclista", "moto"])
+    v0 = r.choice([2, 4, 5, 10]); a = r.choice([2, 3, 4]); t = r.choice([4, 5, 6]); obj = r.choice(["automóvel", "caminhão", "trem"])
     if r.choice(["v", "d"]) == "v":
         v = v0 + a * t
         return dict(enunciado=f"Um {obj} move-se em linha reta com velocidade de {v0} m/s e passa a acelerar uniformemente a {a} m/s². Qual é a sua velocidade, em m/s, {t} s depois?",
@@ -113,11 +113,11 @@ def fam_energia_eletrica(r):
     if r.choice(["kwh", "custo"]) == "kwh":
         return dict(enunciado=f"Um {ap[0]} de {ap[1]} W é usado {ap[2]} minutos por dia durante {d} dias no mês. Qual é o consumo mensal de energia, em kWh?", correta=round(kwh, 2), fmt=lambda v: BR(v) + " kWh", distratores=[
             (round(ap[1] / 1000 * ap[2] * d, 2), "usou os minutos como se fossem horas"), (round(ap[1] * ap[2] / 60 * d, 2), "esqueceu de converter watts em quilowatts"), (round(ap[1] / 1000 * ap[2] / 60, 2), "calculou só o consumo de um dia")],
-            passos=f"E = P·t = {BR(ap[1] / 1000, 2)} kW · {BR(ap[2] / 60, 2)} h · {d} dias = {BR(kwh)} kWh.", dificuldade="medio", codigo=f"P={ap[1]}; m={ap[2]}; d={d}\ncorreta=round(P/1000*m/60*d,2)\nvalores=[VALS]")
+            passos=f"E = P·t = {BR(ap[1] / 1000, 2)} kW · ({ap[2]}/60) h · {d} dias = {BR(kwh)} kWh.", dificuldade="medio", codigo=f"P={ap[1]}; m={ap[2]}; d={d}\ncorreta=round(P/1000*m/60*d,2)\nvalores=[VALS]")
     c = kwh * tar
     return dict(enunciado=f"Um {ap[0]} de {ap[1]} W é usado {ap[2]} minutos por dia durante {d} dias no mês. Com a tarifa de R$ {BR(tar)} por kWh, qual é o custo mensal desse uso?", correta=round(c, 2), fmt=RS, distratores=[
         (round(ap[1] / 1000 * ap[2] * d * tar, 2), "usou os minutos como se fossem horas"), (round(ap[1] * ap[2] / 60 * d * tar, 2), "esqueceu de converter watts em quilowatts"), (round(ap[1] / 1000 * ap[2] / 60 * tar, 2), "calculou só o custo de um dia")],
-        passos=f"Consumo = {BR(ap[1] / 1000, 2)} kW · {BR(ap[2] / 60, 2)} h · {d} = {BR(kwh)} kWh; custo = {BR(kwh)} · {BR(tar)} = {BR(c)}.", dificuldade="medio", codigo=f"P={ap[1]}; m={ap[2]}; d={d}; t={tar}\ncorreta=round(P/1000*m/60*d*t,2)\nvalores=[VALS]")
+        passos=f"Consumo = {BR(ap[1] / 1000, 2)} kW · ({ap[2]}/60) h · {d} = {BR(kwh)} kWh; custo = {BR(kwh)} · {BR(tar)} = {BR(c)}.", dificuldade="medio", codigo=f"P={ap[1]}; m={ap[2]}; d={d}; t={tar}\ncorreta=round(P/1000*m/60*d*t,2)\nvalores=[VALS]")
 
 
 def fam_diluicao(r):
@@ -133,16 +133,18 @@ def fam_diluicao(r):
 
 
 def fam_ph_estequiometria(r):
-    k = r.choice([1, 2, 3]); c = 5 * 10 ** -(k + 1)
-    if r.choice(["acido", "base"]) == "acido":
-        p = float(k)
-        return dict(enunciado=f"Uma solução aquosa de ácido sulfúrico (H₂SO₄, ácido forte e totalmente ionizado nas duas etapas) tem concentração {BR(c, k + 2)} mol/L a 25 °C. Qual é o pH da solução?", correta=p, fmt=lambda v: BR(v, 2), distratores=[
-            (round(-math.log10(c), 2), "considerou [H⁺] igual à concentração do ácido, esquecendo que cada mol libera 2 mol de H⁺"), (14 - p, "calculou o pOH e o tomou como pH"), (round(-math.log10(c / 2), 2), "dividiu a concentração por 2 em vez de multiplicar")],
-            passos=f"[H⁺] = 2·{BR(c, k + 2)} = 10^-{k} mol/L; pH = −log[H⁺] = {k}.", dificuldade="dificil", codigo=f"import math\nc={c}\ncorreta=round(-math.log10(2*c),2)\nvalores=[VALS]")
-    p = float(14 - k)
-    return dict(enunciado=f"Uma solução aquosa de hidróxido de cálcio (Ca(OH)₂, base forte e totalmente dissociada) tem concentração {BR(c, k + 2)} mol/L a 25 °C. Qual é o pH da solução?", correta=p, fmt=lambda v: BR(v, 2), distratores=[
-        (round(14 + math.log10(c), 2), "considerou [OH⁻] igual à concentração da base, esquecendo que cada mol libera 2 mol de OH⁻"), (float(k), "calculou o pOH e o tomou como pH"), (round(14 + math.log10(c / 2), 2), "dividiu a concentração por 2 em vez de multiplicar")],
-        passos=f"[OH⁻] = 2·{BR(c, k + 2)} = 10^-{k} mol/L; pOH = {k}; pH = 14 − {k} = {14 - k}.", dificuldade="dificil", codigo=f"import math\nc={c}\ncorreta=round(14+math.log10(2*c),2)\nvalores=[VALS]")
+    c = r.choice([0.0005, 0.001, 0.005, 0.01]); ac = r.choice([True, False]); L2 = 0.30
+    h = -(math.log10(2 * c)); pot = h  # -log(2c)
+    ctx = r.choice(["de uma amostra", "de uma solução preparada em laboratório"])
+    if ac:
+        p = round(h, 2)
+        return dict(enunciado=f"Considere o pH {ctx} de ácido sulfúrico (H₂SO₄) {BR(c, 4)} mol/L a 25 °C, admitindo ionização total nas duas etapas. Dado: log 2 = 0,30. Qual é o pH?", correta=p, fmt=lambda v: BR(v, 2), distratores=[
+            (round(-math.log10(c), 2), "considerou [H⁺] igual à concentração do ácido, esquecendo que cada mol libera 2 mol de H⁺"), (round(14 - p, 2), "calculou o pOH e o tomou como pH"), (round(-math.log10(c / 2), 2), "dividiu a concentração por 2 em vez de multiplicar")],
+            passos=f"[H⁺] = 2·{BR(c, 4)} = {BR(2 * c, 4)} mol/L; pH = −log[H⁺] = {BR(p, 2)}.", dificuldade="dificil", codigo=f"import math\nc={c}\ncorreta=round(-math.log10(2*c),2)\nvalores=[VALS]")
+    p = round(14 - h, 2)
+    return dict(enunciado=f"Considere o pH {ctx} de hidróxido de bário (Ba(OH)₂) {BR(c, 4)} mol/L a 25 °C, admitindo dissociação total. Dado: log 2 = 0,30. Qual é o pH?", correta=p, fmt=lambda v: BR(v, 2), distratores=[
+        (round(14 + math.log10(c), 2), "considerou [OH⁻] igual à concentração da base, esquecendo que cada mol libera 2 mol de OH⁻"), (round(h, 2), "calculou o pOH e o tomou como pH"), (round(14 + math.log10(c / 2), 2), "dividiu a concentração por 2 em vez de multiplicar")],
+        passos=f"[OH⁻] = 2·{BR(c, 4)} = {BR(2 * c, 4)} mol/L; pOH = {BR(h, 2)}; pH = 14 − pOH = {BR(p, 2)}.", dificuldade="dificil", codigo=f"import math\nc={c}\ncorreta=round(14+math.log10(2*c),2)\nvalores=[VALS]")
 
 
 def fam_depreciacao(r):
@@ -169,7 +171,7 @@ def fam_ponto_equilibrio(r):
 
 
 def fam_binario(r):
-    f = r.choice(["conv", "contagem", "maximo"]); nb = r.choice([6, 7, 8])
+    f = r.choice(["conv", "contagem", "soma"]); nb = r.choice([6, 7, 8])
     if f == "conv":
         while True:
             b = "1" + "".join(r.choice("01") for _ in range(nb - 1))
@@ -180,8 +182,11 @@ def fam_binario(r):
     if f == "contagem":
         return dict(enunciado=f"Quantos valores distintos podem ser representados por um registrador de {nb} bits (sem sinal, incluindo o zero)?", correta=2 ** nb, fmt=N, distratores=[(2 ** nb - 1, "informou o maior valor representável, não a quantidade de valores"), (nb * nb, "elevou o número de bits ao quadrado em vez de usar 2 elevado a n"), (2 * nb, "multiplicou o número de bits por 2")],
             passos=f"Cada bit tem 2 estados: 2^{nb} = {2 ** nb} combinações.", dificuldade="facil", codigo=f"n={nb}\ncorreta=2**n\nvalores=[VALS]")
-    return dict(enunciado=f"Qual é o maior número inteiro sem sinal que pode ser armazenado em {nb} bits?", correta=2 ** nb - 1, fmt=N, distratores=[(2 ** nb, "informou a quantidade de combinações, esquecendo que o zero ocupa uma delas"), (2 ** (nb - 1) - 1, "aplicou a regra de inteiros com sinal (um bit reservado ao sinal)"), (nb * nb - 1, "elevou o número de bits ao quadrado")],
-        passos=f"Maior valor = 2^{nb} − 1 = {2 ** nb - 1}.", dificuldade="medio", codigo=f"n={nb}\ncorreta=2**n-1\nvalores=[VALS]")
+    x = "1" + "".join(r.choice("01") for _ in range(nb - 2)) + "1"; y = "1" + "".join(r.choice("01") for _ in range(nb - 3)) + "0"
+    X, Y = int(x, 2), int(y, 2)
+    return dict(enunciado=f"Qual é, em decimal, o resultado da soma dos números binários {x} e {y}?", correta=X + Y, fmt=N,
+        distratores=[(X ^ Y, "somou bit a bit sem propagar o vai-um (resultado de XOR)"), (X | Y, "combinou os bits com OU em vez de somar os valores"), (X * 2 if X != Y else X + Y + 1, "dobrou o primeiro operando")],
+        passos=f"{x}₂ = {X} e {y}₂ = {Y}; a soma vale {X + Y}.", dificuldade="medio", codigo=f"x='{x}'; y='{y}'\ncorreta=int(x,2)+int(y,2)\nvalores=[VALS]")
 
 
 def fam_laco_condicional(r):
@@ -221,17 +226,17 @@ def fam_elasticidade(r):
 
 def fam_multiplicador(r):
     c = r.choice([0.6, 0.75, 0.8, 0.9]); m = 1 / (1 - c); dG = r.choice([100, 200, 500]); ctx = r.choice(["os gastos do governo", "os investimentos privados"])
-    return dict(enunciado=f"Em uma economia fechada e sem governo na tributação, a propensão marginal a consumir é {BR(c)}. Se {ctx} aumentam em R$ {BR(dG, 0)} milhões, em quanto aumenta a renda de equilíbrio, em milhões de reais, segundo o multiplicador keynesiano simples?",
-        correta=round(m * dG, 2), fmt=lambda v: "R$ " + BR(v) + " milhões", distratores=[
+    return dict(enunciado=f"Em uma economia sem tributos e sem comércio exterior, a propensão marginal a consumir é {BR(c)}. Se {ctx} aumentam em R$ {BR(dG, 0)} milhões, em quanto aumenta a renda de equilíbrio, em milhões de reais, segundo o multiplicador keynesiano simples?",
+        correta=round(m * dG, 2), fmt=lambda v: "R$ " + N(v) + " milhões", distratores=[
             (round(dG / c, 2), "usou 1/c em vez de 1/(1 − c)"), (round(c / (1 - c) * dG, 2), "usou c/(1 − c) (multiplicador da variação do consumo, não da renda)"), (float(dG), "supôs que a renda sobe apenas o valor do aumento inicial, sem efeito multiplicador")],
-        passos=f"Multiplicador = 1/(1 − c) = 1/{BR(1 - c)} = {BR(m)}; ΔY = {BR(m)}·{dG} = {BR(m * dG)}.", dificuldade="medio", codigo=f"c={c}; dG={dG}\ncorreta=round(dG/(1-c),2)\nvalores=[VALS]")
+        passos=f"Multiplicador = 1/(1 − c) = 1/{BR(1 - c)} = {BR(m)}; variação da renda = {BR(m)}·{dG} = {BR(m * dG)} milhões.", dificuldade="medio", codigo=f"c={c}; dG={dG}\ncorreta=round(dG/(1-c),2)\nvalores=[VALS]")
 
 
 def fam_pa(r):
     a1 = r.choice([10, 12, 15, 20]); d = r.choice([2, 3, 4, 5]); n = r.choice([8, 10, 12, 15]); an = a1 + (n - 1) * d
     if r.choice(["termo", "soma"]) == "termo":
         return dict(enunciado=f"Em um auditório, a primeira fileira tem {a1} poltronas e cada fileira seguinte tem {d} poltronas a mais que a anterior. Quantas poltronas tem a {n}ª fileira?", correta=an, fmt=N, distratores=[
-            (a1 + n * d, "somou n·r em vez de (n − 1)·r (contou uma diferença a mais)"), (a1 + (n - 2) * d, "usou n − 2 diferenças"), (a1 * d ** (n - 1), "tratou a sequência como progressão geométrica")],
+            (a1 + n * d, "somou n·r em vez de (n − 1)·r (contou uma diferença a mais)"), (a1 + (n - 2) * d, "usou n − 2 diferenças"), (n * d, "multiplicou o número da fileira pela razão, esquecendo o primeiro termo")],
             passos=f"a_n = a_1 + (n − 1)·r = {a1} + {n - 1}·{d} = {an}.", dificuldade="facil", codigo=f"a1={a1}; r={d}; n={n}\ncorreta=a1+(n-1)*r\nvalores=[VALS]")
     S = n * (a1 + an) // 2
     return dict(enunciado=f"Em um auditório, a primeira fileira tem {a1} poltronas e cada fileira seguinte tem {d} poltronas a mais que a anterior. Quantas poltronas há no total em {n} fileiras?", correta=S, fmt=N, distratores=[
@@ -261,11 +266,11 @@ FAMILIAS_V2 = {
     "ph_estequiometria": ("quimica", "quimica.Físico-Química", ["vestibular"], fam_ph_estequiometria),
     "depreciacao": ("contabilidade_geral", "contabilidade_geral.depreciacao_ativos", ["concurso"], fam_depreciacao),
     "ponto_equilibrio": ("contabilidade_custos", "contabilidade_custos.ponto_equilibrio", ["concurso"], fam_ponto_equilibrio),
-    "binario": ("informatica", "informatica.hardware_software", ["concurso"], fam_binario),
+    "binario": ("logica_programacao", "logica_programacao.variaveis_tipos", ["concurso"], fam_binario),
     "laco_condicional": ("logica_programacao", "logica_programacao.estruturas_controle", ["concurso"], fam_laco_condicional),
     "sql_contagem": ("banco_dados", "banco_dados.sql_basico", ["concurso"], fam_sql_contagem),
     "elasticidade": ("economia", "economia.oferta_demanda", ["enem", "vestibular", "concurso"], fam_elasticidade),
     "multiplicador": ("economia", "economia.politica_monetaria_fiscal", ["concurso"], fam_multiplicador),
-    "pa_fileiras": ("raciocinio_logico", "raciocinio_logico.sequencias_padroes", ["concurso", "enem"], fam_pa),
+    "pa_fileiras": ("raciocinio_logico", "raciocinio_logico.sequencias_padroes", ["concurso"], fam_pa),
     "mmc_periodos": ("matematica", M + "Divisibilidade", ["enem", "vestibular", "concurso"], fam_mmc),
 }

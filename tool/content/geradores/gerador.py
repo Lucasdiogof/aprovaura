@@ -13,6 +13,8 @@ from fractions import Fraction
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 BR = lambda v, d=2: f"{v:,.{d}f}".replace(",", "X").replace(".", ",").replace("X", ".")
 MAX_TENT = 200
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pipeline"))
+from qc import MUTAVEIS  # noqa: E402  (matérias que exigem data_referencia)
 
 
 def fam_juros_compostos(r):
@@ -79,13 +81,16 @@ def fam_velocidade_media(r):
 
 
 def fam_molaridade(r):
-    sub = r.choice([("cloreto de sódio", 58.5), ("glicose", 180.0), ("hidróxido de sódio", 40.0), ("sacarose", 342.0)]); V = r.choice([0.25, 0.5, 2.0]); k = r.choice([1, 2, 3])
-    m = round(sub[1] * k * (V if V >= 0.5 else 0.5) / 2, 2); M = m / (sub[1] * V)
+    sub = r.choice([("cloreto de sódio", 58.5), ("glicose", 180.0), ("hidróxido de sódio", 40.0), ("sacarose", 342.0), ("carbonato de cálcio", 100.0)])
+    while True:  # massa com no máx. 2 casas: a molaridade do enunciado é EXATA, sem arredondamento escondido
+        V = r.choice([0.25, 0.5, 1.0, 2.0]); M = r.choice([0.1, 0.2, 0.25, 0.4, 0.5, 0.8, 1.5]); m = sub[1] * M * V
+        if abs(m * 100 - round(m * 100)) < 1e-9 and m >= 1: break
+    m = round(m, 2)
     return dict(enunciado=f"Dissolvem-se {BR(m)} g de {sub[0]} (massa molar {BR(sub[1], 1)} g/mol) em água suficiente para completar {BR(V * 1000, 0)} mL de solução. Qual é a concentração em quantidade de matéria (mol/L) da solução?",
         correta=round(M, 3), fmt=lambda v: BR(v, 3) + " mol/L",
         distratores=[(round(m / V, 3), "calculou a concentração comum (g/L) e não dividiu pela massa molar para chegar a mol/L"),
-                     (round(m / (sub[1] * V * 1000), 3), "usou o volume em mL sem converter para litros"),
-                     (round(m * sub[1] / V, 3), "multiplicou pela massa molar em vez de dividir (mol = massa ÷ massa molar)")],
+                     (round(m / sub[1], 3), "calculou a quantidade de matéria (mol) e esqueceu de dividir pelo volume da solução"),
+                     (round(m / sub[1] * V, 3), "multiplicou a quantidade de matéria pelo volume em vez de dividir (M = n ÷ V)")],
         passos=f"n = m/MM = {BR(m)}/{BR(sub[1], 1)} = {BR(m / sub[1], 3)} mol; M = n/V = {BR(m / sub[1], 3)}/{BR(V, 2)} = {BR(M, 3)} mol/L.", dificuldade="medio",
         codigo=f"m={m}; MM={sub[1]}; V={V}\ncorreta=round(m/MM/V,3)\nvalores=[VALS]")
 
@@ -135,7 +140,7 @@ def montar(nome, rng, pos=None):
                 f"Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.")
         cod = s["codigo"].replace("VALS", ", ".join(repr(x) for x in lista)) + "\n"
         return dict(materia=mat, topico=top, categorias=cats, dificuldade=s["dificuldade"], enunciado=s["enunciado"], alternativas=alt, gabarito=g,
-                    explicacao=expl, origem="autoral", verificacao={"tipo": "python", "codigo": cod}, tags=["gerador:" + nome, "familia_status:nao_certificada"])
+                    explicacao=expl, origem="autoral", **({"data_referencia": __import__("time").strftime("%Y-%m-%d")} if mat in MUTAVEIS else {}), verificacao={"tipo": "python", "codigo": cod}, tags=["gerador:" + nome, "familia_status:nao_certificada"])
     raise RuntimeError("sem parametros validos para " + nome)
 
 
