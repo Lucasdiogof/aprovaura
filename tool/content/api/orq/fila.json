@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-27T21:16:34",
+ "atualizado_em": "2026-11-27T21:34:28",
  "tarefas": [
   {
    "agente": "auditor-legislacao",
@@ -1150,8 +1150,8 @@
    "agente": "valida-gabaritos",
    "area": "educ_redoficial_reparo",
    "checkpoint": {
-    "em": "2026-11-27T16:06:07",
-    "nota": "nenhuma questão elegível em educ_redoficial_reparo (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+    "em": "2026-11-27T21:28:58",
+    "nota": "coberta pela tarefa 0002-pend-cega (19 questões sem resolução, export único)"
    },
    "consumo": {
     "cache_create": 0,
@@ -1170,6 +1170,18 @@
    ],
    "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.206,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:28:25",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:28:57",
+     "evento": "solta",
+     "modo": "assinatura"
+    }
+   ],
    "historico_estados": [
     {
      "checkpoint_anterior": {
@@ -1179,11 +1191,42 @@
      "em": "2026-11-27T16:06:07",
      "nota": "nenhuma questão elegível em educ_redoficial_reparo (todas rejeitadas no ingest/etapa anterior); nada a resolver",
      "para": "sem_itens_elegiveis"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T16:06:07",
+      "nota": "nenhuma questão elegível em educ_redoficial_reparo (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+     },
+     "de": "sem_itens_elegiveis",
+     "em": "2026-11-27T21:28:20",
+     "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:28:20",
+      "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-27T21:28:57",
+     "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:28:57",
+      "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)"
+     },
+     "de": "pendente",
+     "em": "2026-11-27T21:28:58",
+     "nota": "coberta pela tarefa 0002-pend-cega (19 questões sem resolução, export único)",
+     "para": "sem_itens_elegiveis"
     }
    ],
    "id": "0002-educ_redoficial_reparo-cega",
    "lote": "lote-0002",
    "materia": "educ_redoficial_reparo",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 1 questões de educ_redoficial_reparo",
    "orcamento_usd": 0.5,
    "prioridade": 1,
@@ -1191,7 +1234,7 @@
    "saidas": [
     "tool/content/batches/lote-0002/resolucao/educ_redoficial_reparo_0002c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
    "validacao": {
     "linhas": 0,
@@ -10017,8 +10060,8 @@
    "agente": "valida-gabaritos",
    "area": "adm_geral_rec1",
    "checkpoint": {
-    "em": "2026-11-27T17:56:33",
-    "nota": "nenhuma questão elegível em adm_geral_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+    "em": "2026-11-27T21:28:58",
+    "nota": "coberta pela tarefa 0002-pend-cega (19 questões sem resolução, export único)"
    },
    "consumo": {
     "cache_create": 0,
@@ -10056,6 +10099,36 @@
      "em": "2026-11-27T17:56:33",
      "nota": "nenhuma questão elegível em adm_geral_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver",
      "para": "sem_itens_elegiveis"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T17:56:33",
+      "nota": "nenhuma questão elegível em adm_geral_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+     },
+     "de": "sem_itens_elegiveis",
+     "em": "2026-11-27T21:28:20",
+     "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:28:20",
+      "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)"
+     },
+     "de": "pendente",
+     "em": "2026-11-27T21:28:25",
+     "nota": "entrada cega ausente (há questões elegíveis ou área desconhecida: rode blind-export/confira o nome)",
+     "para": "falha"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:28:25",
+      "nota": "entrada cega ausente (há questões elegíveis ou área desconhecida: rode blind-export/confira o nome)"
+     },
+     "de": "falha",
+     "em": "2026-11-27T21:28:58",
+     "nota": "coberta pela tarefa 0002-pend-cega (19 questões sem resolução, export único)",
+     "para": "sem_itens_elegiveis"
     }
    ],
    "id": "rc0002-g1-cega",
@@ -10081,8 +10154,8 @@
    "agente": "valida-gabaritos",
    "area": "dir_constitucional_rec1",
    "checkpoint": {
-    "em": "2026-11-27T17:56:33",
-    "nota": "nenhuma questão elegível em dir_constitucional_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+    "em": "2026-11-27T21:28:58",
+    "nota": "coberta pela tarefa 0002-pend-cega (19 questões sem resolução, export único)"
    },
    "consumo": {
     "cache_create": 0,
@@ -10121,6 +10194,36 @@
      "em": "2026-11-27T17:56:33",
      "nota": "nenhuma questão elegível em dir_constitucional_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver",
      "para": "sem_itens_elegiveis"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T17:56:33",
+      "nota": "nenhuma questão elegível em dir_constitucional_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+     },
+     "de": "sem_itens_elegiveis",
+     "em": "2026-11-27T21:28:20",
+     "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:28:20",
+      "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)"
+     },
+     "de": "pendente",
+     "em": "2026-11-27T21:28:25",
+     "nota": "entrada cega ausente (há questões elegíveis ou área desconhecida: rode blind-export/confira o nome)",
+     "para": "falha"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:28:25",
+      "nota": "entrada cega ausente (há questões elegíveis ou área desconhecida: rode blind-export/confira o nome)"
+     },
+     "de": "falha",
+     "em": "2026-11-27T21:28:58",
+     "nota": "coberta pela tarefa 0002-pend-cega (19 questões sem resolução, export único)",
+     "para": "sem_itens_elegiveis"
     }
    ],
    "id": "rc0002-g2-cega",
@@ -10146,8 +10249,8 @@
    "agente": "valida-gabaritos",
    "area": "gestao_pessoas_rec1",
    "checkpoint": {
-    "em": "2026-11-27T17:56:33",
-    "nota": "nenhuma questão elegível em gestao_pessoas_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+    "em": "2026-11-27T21:28:58",
+    "nota": "coberta pela tarefa 0002-pend-cega (19 questões sem resolução, export único)"
    },
    "consumo": {
     "cache_create": 0,
@@ -10185,6 +10288,36 @@
      "em": "2026-11-27T17:56:33",
      "nota": "nenhuma questão elegível em gestao_pessoas_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver",
      "para": "sem_itens_elegiveis"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T17:56:33",
+      "nota": "nenhuma questão elegível em gestao_pessoas_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+     },
+     "de": "sem_itens_elegiveis",
+     "em": "2026-11-27T21:28:20",
+     "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:28:20",
+      "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)"
+     },
+     "de": "pendente",
+     "em": "2026-11-27T21:28:25",
+     "nota": "entrada cega ausente (há questões elegíveis ou área desconhecida: rode blind-export/confira o nome)",
+     "para": "falha"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:28:25",
+      "nota": "entrada cega ausente (há questões elegíveis ou área desconhecida: rode blind-export/confira o nome)"
+     },
+     "de": "falha",
+     "em": "2026-11-27T21:28:58",
+     "nota": "coberta pela tarefa 0002-pend-cega (19 questões sem resolução, export único)",
+     "para": "sem_itens_elegiveis"
     }
    ],
    "id": "rc0002-g3-cega",
@@ -10210,8 +10343,8 @@
    "agente": "valida-gabaritos",
    "area": "portugues_rec1",
    "checkpoint": {
-    "em": "2026-11-27T17:56:33",
-    "nota": "nenhuma questão elegível em portugues_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+    "em": "2026-11-27T21:28:58",
+    "nota": "coberta pela tarefa 0002-pend-cega (19 questões sem resolução, export único)"
    },
    "consumo": {
     "cache_create": 0,
@@ -10244,6 +10377,36 @@
      "de": "pendente",
      "em": "2026-11-27T17:56:33",
      "nota": "nenhuma questão elegível em portugues_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver",
+     "para": "sem_itens_elegiveis"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T17:56:33",
+      "nota": "nenhuma questão elegível em portugues_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+     },
+     "de": "sem_itens_elegiveis",
+     "em": "2026-11-27T21:28:20",
+     "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:28:20",
+      "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)"
+     },
+     "de": "pendente",
+     "em": "2026-11-27T21:28:25",
+     "nota": "entrada cega ausente (há questões elegíveis ou área desconhecida: rode blind-export/confira o nome)",
+     "para": "falha"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:28:25",
+      "nota": "entrada cega ausente (há questões elegíveis ou área desconhecida: rode blind-export/confira o nome)"
+     },
+     "de": "falha",
+     "em": "2026-11-27T21:28:58",
+     "nota": "coberta pela tarefa 0002-pend-cega (19 questões sem resolução, export único)",
      "para": "sem_itens_elegiveis"
     }
    ],
@@ -10945,8 +11108,8 @@
    "agente": "revisor-pedagogico",
    "area": "adm_geral_rec1",
    "checkpoint": {
-    "em": "2026-11-27T17:57:13",
-    "nota": "nenhuma questão elegível em adm_geral_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+    "em": "2026-11-27T21:34:28",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
    },
    "consumo": {
     "cache_create": 0,
@@ -10976,8 +11139,21 @@
     "tool/content/batches/lote-0002/autoria/dir_civil_rec1.jsonl",
     "tool/content/batches/lote-0002/estado/questoes.jsonl"
    ],
-   "estado": "sem_itens_elegiveis",
+   "estado": "concluida",
    "estimativa_usd": 0.309,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:31:12",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:34:28",
+     "evento": "entregue",
+     "linhas": 19,
+     "modo": "assinatura"
+    }
+   ],
    "historico_estados": [
     {
      "checkpoint_anterior": null,
@@ -10985,11 +11161,32 @@
      "em": "2026-11-27T17:57:13",
      "nota": "nenhuma questão elegível em adm_geral_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver",
      "para": "sem_itens_elegiveis"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T17:57:13",
+      "nota": "nenhuma questão elegível em adm_geral_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+     },
+     "de": "sem_itens_elegiveis",
+     "em": "2026-11-27T21:28:20",
+     "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:28:20",
+      "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-27T21:34:28",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "rc0002-g1-rev",
    "lote": "lote-0002",
    "materia": "adm_geral",
+   "modo": "assinatura",
    "objetivo": "revisão independente de 13 áreas: adm_geral_rec1, adm_publica_rec1, afo_rec1, arquivologia_rec1, artes_rec1, atualidades_rec1, banco_dados_rec1, biologia_rec1, contabilidade_geral_rec1, contabilidade_publica_rec1, didatica_rec1, dir_administrativo_rec1, dir_civil_rec1",
    "orcamento_usd": 0.95,
    "prioridade": 2,
@@ -10997,21 +11194,22 @@
    "saidas": [
     "tool/content/batches/lote-0002/revisao/g1_rc0002_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
    "validacao": {
-    "linhas": 0,
+    "autoria": false,
+    "em": "2026-11-27T21:34:28",
+    "linhas": 19,
     "ok": true,
-    "pedagogica": false,
-    "sem_itens": true
+    "pedagogica": false
    }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "dir_constitucional_rec1",
    "checkpoint": {
-    "em": "2026-11-27T17:57:13",
-    "nota": "nenhuma questão elegível em dir_constitucional_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+    "em": "2026-11-27T21:31:23",
+    "nota": "coberta por rc0005-g3-rev / rc0002-g1-rev (worklist unificada grupo-rev1)"
    },
    "consumo": {
     "cache_create": 0,
@@ -11044,6 +11242,18 @@
    ],
    "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.324,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:31:12",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:31:22",
+     "evento": "solta",
+     "modo": "assinatura"
+    }
+   ],
    "historico_estados": [
     {
      "checkpoint_anterior": null,
@@ -11051,11 +11261,42 @@
      "em": "2026-11-27T17:57:13",
      "nota": "nenhuma questão elegível em dir_constitucional_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver",
      "para": "sem_itens_elegiveis"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T17:57:13",
+      "nota": "nenhuma questão elegível em dir_constitucional_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+     },
+     "de": "sem_itens_elegiveis",
+     "em": "2026-11-27T21:28:20",
+     "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:28:20",
+      "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-27T21:31:22",
+     "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:31:22",
+      "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)"
+     },
+     "de": "pendente",
+     "em": "2026-11-27T21:31:23",
+     "nota": "coberta por rc0005-g3-rev / rc0002-g1-rev (worklist unificada grupo-rev1)",
+     "para": "sem_itens_elegiveis"
     }
    ],
    "id": "rc0002-g2-rev",
    "lote": "lote-0002",
    "materia": "dir_constitucional",
+   "modo": "assinatura",
    "objetivo": "revisão independente de 14 áreas: dir_constitucional_rec1, dir_penal_rec1, dir_proc_civil_rec1, dir_proc_penal_rec1, dir_trabalho_rec1, dir_tributario_rec1, economia_rec1, educacao_fisica_rec1, espanhol_rec1, estatistica_rec1, etica_servico_publico_rec1, filosofia_rec1, fisica_rec1, geografia_rec1",
    "orcamento_usd": 1.0,
    "prioridade": 2,
@@ -11063,7 +11304,7 @@
    "saidas": [
     "tool/content/batches/lote-0002/revisao/g2_rc0002_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
    "validacao": {
     "linhas": 0,
@@ -11141,8 +11382,8 @@
    "agente": "revisor-pedagogico",
    "area": "portugues_rec1",
    "checkpoint": {
-    "em": "2026-11-27T17:57:13",
-    "nota": "nenhuma questão elegível em portugues_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+    "em": "2026-11-27T21:31:23",
+    "nota": "coberta por rc0005-g3-rev / rc0002-g1-rev (worklist unificada grupo-rev1)"
    },
    "consumo": {
     "cache_create": 0,
@@ -11170,6 +11411,18 @@
    ],
    "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.251,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:31:12",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:31:22",
+     "evento": "solta",
+     "modo": "assinatura"
+    }
+   ],
    "historico_estados": [
     {
      "checkpoint_anterior": null,
@@ -11177,11 +11430,42 @@
      "em": "2026-11-27T17:57:13",
      "nota": "nenhuma questão elegível em portugues_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver",
      "para": "sem_itens_elegiveis"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T17:57:13",
+      "nota": "nenhuma questão elegível em portugues_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+     },
+     "de": "sem_itens_elegiveis",
+     "em": "2026-11-27T21:28:20",
+     "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:28:20",
+      "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-27T21:31:22",
+     "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:31:22",
+      "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)"
+     },
+     "de": "pendente",
+     "em": "2026-11-27T21:31:23",
+     "nota": "coberta por rc0005-g3-rev / rc0002-g1-rev (worklist unificada grupo-rev1)",
+     "para": "sem_itens_elegiveis"
     }
    ],
    "id": "rc0002-g4-rev",
    "lote": "lote-0002",
    "materia": "portugues",
+   "modo": "assinatura",
    "objetivo": "revisão independente de 9 áreas: portugues_rec1, quimica_rec1, raciocinio_logico_rec1, redacao_oficial_rec1, redes_rec1, seguranca_informacao_rec1, sociologia_rec1, educ_redoficial_reparo, linguagens_ex_reparo",
    "orcamento_usd": 0.73,
    "prioridade": 2,
@@ -11189,7 +11473,7 @@
    "saidas": [
     "tool/content/batches/lote-0002/revisao/g4_rc0002_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
    "validacao": {
     "linhas": 0,
@@ -12978,8 +13262,8 @@
    "agente": "valida-gabaritos",
    "area": "contabilidade_custos_rec1",
    "checkpoint": {
-    "em": "2026-11-27T17:37:31",
-    "nota": "nenhuma questão elegível em contabilidade_custos_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+    "em": "2026-11-27T21:30:47",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
    },
    "consumo": {
     "cache_create": 0,
@@ -13000,8 +13284,21 @@
     "tool/content/batches/lote-0005/resolucao/dir_internacional_publico_rec1_cego.jsonl",
     "tool/content/batches/lote-0005/resolucao/dir_previdenciario_rec1_cego.jsonl"
    ],
-   "estado": "sem_itens_elegiveis",
+   "estado": "concluida",
    "estimativa_usd": 0.105,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:28:25",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:30:47",
+     "evento": "entregue",
+     "linhas": 36,
+     "modo": "assinatura"
+    }
+   ],
    "historico_estados": [
     {
      "checkpoint_anterior": null,
@@ -13009,11 +13306,32 @@
      "em": "2026-11-27T17:37:31",
      "nota": "nenhuma questão elegível em contabilidade_custos_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver",
      "para": "sem_itens_elegiveis"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T17:37:31",
+      "nota": "nenhuma questão elegível em contabilidade_custos_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+     },
+     "de": "sem_itens_elegiveis",
+     "em": "2026-11-27T21:28:20",
+     "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:28:20",
+      "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-27T21:30:47",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "rc0005-g3-cega",
    "lote": "lote-0005",
    "materia": "contabilidade_custos",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 5 áreas: contabilidade_custos_rec1, dir_eleitoral_rec1, dir_empresarial_rec1, dir_internacional_publico_rec1, dir_previdenciario_rec1",
    "orcamento_usd": 0.87,
    "prioridade": 2,
@@ -13021,13 +13339,14 @@
    "saidas": [
     "tool/content/batches/lote-0005/resolucao/g3_rc0005_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
    "validacao": {
-    "linhas": 0,
+    "autoria": false,
+    "em": "2026-11-27T21:30:47",
+    "linhas": 36,
     "ok": true,
-    "pedagogica": false,
-    "sem_itens": true
+    "pedagogica": false
    }
   },
   {
@@ -13121,8 +13440,8 @@
    "agente": "valida-gabaritos",
    "area": "gestao_escolar_rec1",
    "checkpoint": {
-    "em": "2026-11-27T17:37:31",
-    "nota": "nenhuma questão elegível em gestao_escolar_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+    "em": "2026-11-27T21:30:47",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
    },
    "consumo": {
     "cache_create": 0,
@@ -13140,8 +13459,21 @@
     "tool/content/batches/lote-0005/resolucao/gestao_escolar_rec1_cego.jsonl",
     "tool/content/batches/lote-0005/resolucao/gestao_processos_qualidade_rec1_cego.jsonl"
    ],
-   "estado": "sem_itens_elegiveis",
+   "estado": "concluida",
    "estimativa_usd": 0.099,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:28:25",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:30:47",
+     "evento": "entregue",
+     "linhas": 30,
+     "modo": "assinatura"
+    }
+   ],
    "historico_estados": [
     {
      "checkpoint_anterior": null,
@@ -13149,11 +13481,32 @@
      "em": "2026-11-27T17:37:31",
      "nota": "nenhuma questão elegível em gestao_escolar_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver",
      "para": "sem_itens_elegiveis"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T17:37:31",
+      "nota": "nenhuma questão elegível em gestao_escolar_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+     },
+     "de": "sem_itens_elegiveis",
+     "em": "2026-11-27T21:28:20",
+     "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:28:20",
+      "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-27T21:30:47",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "rc0005-g5-cega",
    "lote": "lote-0005",
    "materia": "gestao_escolar",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 2 áreas: gestao_escolar_rec1, gestao_processos_qualidade_rec1",
    "orcamento_usd": 0.8,
    "prioridade": 2,
@@ -13161,13 +13514,14 @@
    "saidas": [
     "tool/content/batches/lote-0005/resolucao/g5_rc0005_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
    "validacao": {
-    "linhas": 0,
+    "autoria": false,
+    "em": "2026-11-27T21:30:47",
+    "linhas": 30,
     "ok": true,
-    "pedagogica": false,
-    "sem_itens": true
+    "pedagogica": false
    }
   },
   {
@@ -13217,8 +13571,8 @@
    "agente": "valida-gabaritos",
    "area": "logistica_rec1",
    "checkpoint": {
-    "em": "2026-11-27T17:37:45",
-    "nota": "nenhuma questão elegível em logistica_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+    "em": "2026-11-27T21:30:47",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
    },
    "consumo": {
     "cache_create": 0,
@@ -13236,8 +13590,21 @@
     "tool/content/batches/lote-0005/resolucao/logistica_rec1_cego.jsonl",
     "tool/content/batches/lote-0005/resolucao/politicas_publicas_rec1_cego.jsonl"
    ],
-   "estado": "sem_itens_elegiveis",
+   "estado": "concluida",
    "estimativa_usd": 0.094,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:28:25",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:30:47",
+     "evento": "entregue",
+     "linhas": 31,
+     "modo": "assinatura"
+    }
+   ],
    "historico_estados": [
     {
      "checkpoint_anterior": null,
@@ -13245,11 +13612,32 @@
      "em": "2026-11-27T17:37:45",
      "nota": "nenhuma questão elegível em logistica_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver",
      "para": "sem_itens_elegiveis"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T17:37:45",
+      "nota": "nenhuma questão elegível em logistica_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+     },
+     "de": "sem_itens_elegiveis",
+     "em": "2026-11-27T21:28:20",
+     "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:28:20",
+      "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-27T21:30:47",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "rc0005-g7-cega",
    "lote": "lote-0005",
    "materia": "logistica",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 2 áreas: logistica_rec1, politicas_publicas_rec1",
    "orcamento_usd": 0.75,
    "prioridade": 2,
@@ -13257,13 +13645,14 @@
    "saidas": [
     "tool/content/batches/lote-0005/resolucao/g7_rc0005_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
    "validacao": {
-    "linhas": 0,
+    "autoria": false,
+    "em": "2026-11-27T21:30:47",
+    "linhas": 31,
     "ok": true,
-    "pedagogica": false,
-    "sem_itens": true
+    "pedagogica": false
    }
   },
   {
@@ -13936,8 +14325,8 @@
    "agente": "revisor-pedagogico",
    "area": "contabilidade_custos_rec1",
    "checkpoint": {
-    "em": "2026-11-27T19:09:22",
-    "nota": "nenhuma questão elegível em contabilidade_custos_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+    "em": "2026-11-27T21:34:28",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
    },
    "consumo": {
     "cache_create": 0,
@@ -13959,8 +14348,21 @@
     "tool/content/batches/lote-0005/autoria/dir_previdenciario_rec1.jsonl",
     "tool/content/batches/lote-0005/estado/questoes.jsonl"
    ],
-   "estado": "sem_itens_elegiveis",
+   "estado": "concluida",
    "estimativa_usd": 0.298,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:31:11",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:34:28",
+     "evento": "entregue",
+     "linhas": 98,
+     "modo": "assinatura"
+    }
+   ],
    "historico_estados": [
     {
      "checkpoint_anterior": null,
@@ -13968,11 +14370,32 @@
      "em": "2026-11-27T19:09:22",
      "nota": "nenhuma questão elegível em contabilidade_custos_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver",
      "para": "sem_itens_elegiveis"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T19:09:22",
+      "nota": "nenhuma questão elegível em contabilidade_custos_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+     },
+     "de": "sem_itens_elegiveis",
+     "em": "2026-11-27T21:28:20",
+     "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:28:20",
+      "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-27T21:34:28",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "rc0005-g3-rev",
    "lote": "lote-0005",
    "materia": "contabilidade_custos",
+   "modo": "assinatura",
    "objetivo": "revisão independente de 5 áreas: contabilidade_custos_rec1, dir_eleitoral_rec1, dir_empresarial_rec1, dir_internacional_publico_rec1, dir_previdenciario_rec1",
    "orcamento_usd": 0.91,
    "prioridade": 2,
@@ -13980,13 +14403,14 @@
    "saidas": [
     "tool/content/batches/lote-0005/revisao/g3_rc0005_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
    "validacao": {
-    "linhas": 0,
+    "autoria": false,
+    "em": "2026-11-27T21:34:28",
+    "linhas": 98,
     "ok": true,
-    "pedagogica": false,
-    "sem_itens": true
+    "pedagogica": false
    }
   },
   {
@@ -14063,8 +14487,8 @@
    "agente": "revisor-pedagogico",
    "area": "gestao_escolar_rec1",
    "checkpoint": {
-    "em": "2026-11-27T19:09:22",
-    "nota": "nenhuma questão elegível em gestao_escolar_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+    "em": "2026-11-27T21:31:23",
+    "nota": "coberta por rc0005-g3-rev / rc0002-g1-rev (worklist unificada grupo-rev1)"
    },
    "consumo": {
     "cache_create": 0,
@@ -14085,6 +14509,18 @@
    ],
    "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.28,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:31:11",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:31:22",
+     "evento": "solta",
+     "modo": "assinatura"
+    }
+   ],
    "historico_estados": [
     {
      "checkpoint_anterior": null,
@@ -14092,11 +14528,42 @@
      "em": "2026-11-27T19:09:22",
      "nota": "nenhuma questão elegível em gestao_escolar_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver",
      "para": "sem_itens_elegiveis"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T19:09:22",
+      "nota": "nenhuma questão elegível em gestao_escolar_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+     },
+     "de": "sem_itens_elegiveis",
+     "em": "2026-11-27T21:28:20",
+     "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:28:20",
+      "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-27T21:31:22",
+     "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:31:22",
+      "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)"
+     },
+     "de": "pendente",
+     "em": "2026-11-27T21:31:23",
+     "nota": "coberta por rc0005-g3-rev / rc0002-g1-rev (worklist unificada grupo-rev1)",
+     "para": "sem_itens_elegiveis"
     }
    ],
    "id": "rc0005-g5-rev",
    "lote": "lote-0005",
    "materia": "gestao_escolar",
+   "modo": "assinatura",
    "objetivo": "revisão independente de 2 áreas: gestao_escolar_rec1, gestao_processos_qualidade_rec1",
    "orcamento_usd": 0.84,
    "prioridade": 2,
@@ -14104,7 +14571,7 @@
    "saidas": [
     "tool/content/batches/lote-0005/revisao/g5_rc0005_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
    "validacao": {
     "linhas": 0,
@@ -14187,8 +14654,8 @@
    "agente": "revisor-pedagogico",
    "area": "logistica_rec1",
    "checkpoint": {
-    "em": "2026-11-27T19:09:22",
-    "nota": "nenhuma questão elegível em logistica_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+    "em": "2026-11-27T21:31:23",
+    "nota": "coberta por rc0005-g3-rev / rc0002-g1-rev (worklist unificada grupo-rev1)"
    },
    "consumo": {
     "cache_create": 0,
@@ -14209,6 +14676,18 @@
    ],
    "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.265,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:31:11",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:31:22",
+     "evento": "solta",
+     "modo": "assinatura"
+    }
+   ],
    "historico_estados": [
     {
      "checkpoint_anterior": null,
@@ -14216,11 +14695,42 @@
      "em": "2026-11-27T19:09:22",
      "nota": "nenhuma questão elegível em logistica_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver",
      "para": "sem_itens_elegiveis"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T19:09:22",
+      "nota": "nenhuma questão elegível em logistica_rec1 (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+     },
+     "de": "sem_itens_elegiveis",
+     "em": "2026-11-27T21:28:20",
+     "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:28:20",
+      "nota": "reaberta: triagem corrigida (itens_elegiveis por área agrupada)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-27T21:31:22",
+     "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-27T21:31:22",
+      "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)"
+     },
+     "de": "pendente",
+     "em": "2026-11-27T21:31:23",
+     "nota": "coberta por rc0005-g3-rev / rc0002-g1-rev (worklist unificada grupo-rev1)",
+     "para": "sem_itens_elegiveis"
     }
    ],
    "id": "rc0005-g7-rev",
    "lote": "lote-0005",
    "materia": "logistica",
+   "modo": "assinatura",
    "objetivo": "revisão independente de 2 áreas: logistica_rec1, politicas_publicas_rec1",
    "orcamento_usd": 0.78,
    "prioridade": 2,
@@ -14228,7 +14738,7 @@
    "saidas": [
     "tool/content/batches/lote-0005/revisao/g7_rc0005_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
    "validacao": {
     "linhas": 0,
@@ -23088,7 +23598,10 @@
   {
    "agente": "esp-artes",
    "area": "artes",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:30:44",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -23100,11 +23613,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.344,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:27:23",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:30:44",
+     "evento": "entregue",
+     "linhas": 6,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:30:44",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "T-artes-compl",
    "lote": "lote-0006",
    "materia": "artes",
+   "modo": "assinatura",
    "objetivo": "2 exemplos resolvidos, 2 resumos e 2 erros comuns de artes",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -23112,9 +23648,15 @@
    "saidas": [
     "tool/content/batches/lote-0006/autoria/artes_teoria_compl.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "teoria_compl",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:30:44",
+    "linhas": 6,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-artes",
@@ -23212,7 +23754,10 @@
   {
    "agente": "esp-filosofia",
    "area": "filosofia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:30:46",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -23224,11 +23769,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.344,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:27:23",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:30:46",
+     "evento": "entregue",
+     "linhas": 6,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:30:46",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "T-filosofia-compl",
    "lote": "lote-0006",
    "materia": "filosofia",
+   "modo": "assinatura",
    "objetivo": "2 exemplos resolvidos, 2 resumos e 2 erros comuns de filosofia",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -23236,9 +23804,15 @@
    "saidas": [
     "tool/content/batches/lote-0006/autoria/filosofia_teoria_compl.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "teoria_compl",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:30:46",
+    "linhas": 6,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-filosofia",
@@ -23274,7 +23848,10 @@
   {
    "agente": "esp-sociologia",
    "area": "sociologia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:30:47",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -23286,11 +23863,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.344,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:27:23",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:30:47",
+     "evento": "entregue",
+     "linhas": 6,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:30:47",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "T-sociologia-compl",
    "lote": "lote-0006",
    "materia": "sociologia",
+   "modo": "assinatura",
    "objetivo": "2 exemplos resolvidos, 2 resumos e 2 erros comuns de sociologia",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -23298,9 +23898,15 @@
    "saidas": [
     "tool/content/batches/lote-0006/autoria/sociologia_teoria_compl.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "teoria_compl",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:30:47",
+    "linhas": 6,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-sociologia",
@@ -23336,7 +23942,10 @@
   {
    "agente": "esp-literatura",
    "area": "literatura",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-27T21:30:47",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -23348,11 +23957,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.344,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:27:23",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:30:47",
+     "evento": "entregue",
+     "linhas": 6,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:30:47",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "T-literatura-compl",
    "lote": "lote-0006",
    "materia": "literatura",
+   "modo": "assinatura",
    "objetivo": "2 exemplos resolvidos, 2 resumos e 2 erros comuns de literatura",
    "orcamento_usd": 0.5,
    "prioridade": 8,
@@ -23360,9 +23992,15 @@
    "saidas": [
     "tool/content/batches/lote-0006/autoria/literatura_teoria_compl.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "teoria_compl",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-27T21:30:47",
+    "linhas": 6,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-literatura",
@@ -30663,6 +31301,71 @@
     "autoria": false,
     "em": "2026-11-27T21:14:13",
     "linhas": 3,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "pend0002",
+   "checkpoint": {
+    "em": "2026-11-27T21:30:47",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [
+    "tool/content/batches/lote-0002/resolucao/pend0002_cego.jsonl"
+   ],
+   "estado": "concluida",
+   "estimativa_usd": 0.074,
+   "execucoes": [
+    {
+     "em": "2026-11-27T21:28:51",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-27T21:30:47",
+     "evento": "entregue",
+     "linhas": 18,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-27T21:30:47",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "0002-pend-cega",
+   "lote": "lote-0002",
+   "materia": null,
+   "modo": "assinatura",
+   "objetivo": "resolver cegamente 19 questões pendentes do lote-0002 (historia, artes, atualidades, seguranca, sociologia, tributario, reparos)",
+   "orcamento_usd": 0.56,
+   "prioridade": 3,
+   "qtd": 19,
+   "saidas": [
+    "tool/content/batches/lote-0002/resolucao/pend0002_respostas.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "resolucao_cega",
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-27T21:30:47",
+    "linhas": 18,
     "ok": true,
     "pedagogica": false
    }

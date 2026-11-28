@@ -119,6 +119,9 @@ FAMILIAS = {
     "laco_repeticao": ("logica_programacao", "logica_programacao.estruturas_controle", ["concurso"], fam_laco),
 }
 
+from familias_v2 import FAMILIAS_V2  # noqa: E402
+FAMILIAS.update(FAMILIAS_V2)
+
 
 def montar(nome, rng, pos=None):
     mat, top, cats, fn = FAMILIAS[nome]
@@ -132,7 +135,7 @@ def montar(nome, rng, pos=None):
                 f"Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.")
         cod = s["codigo"].replace("VALS", ", ".join(repr(x) for x in lista)) + "\n"
         return dict(materia=mat, topico=top, categorias=cats, dificuldade=s["dificuldade"], enunciado=s["enunciado"], alternativas=alt, gabarito=g,
-                    explicacao=expl, origem="autoral", verificacao={"tipo": "python", "codigo": cod}, tags=["gerador:" + nome])
+                    explicacao=expl, origem="autoral", verificacao={"tipo": "python", "codigo": cod}, tags=["gerador:" + nome, "familia_status:nao_certificada"])
     raise RuntimeError("sem parametros validos para " + nome)
 
 
