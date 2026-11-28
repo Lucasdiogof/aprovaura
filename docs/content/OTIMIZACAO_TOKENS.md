@@ -55,3 +55,18 @@ Diferença ≈ **49 mil tokens por agente** = definições de ferramentas/MCPs/s
 Peso local de documentos (aprox. 3,6 bytes/token): PROTOCOLO_ESPECIALISTA 2,6 mil · SCHEMA 1,8 mil · `curriculum.json` **25 mil (não carregar: usar `ctx.py`, ~2 mil/matéria)** · dossiês 9,5 mil · cada `esp-*.md` ~1 mil. As 85 definições somam ~81 mil tokens, mas só a do agente chamado é lida.
 **Decisão:** tarefas só de leitura/escrita (cega, revisão, teoria) passam a usar agente de ferramentas restritas (hoje `claude-token-agent`, sem Bash/MCP) e contexto montado por código (`ctx.py` → `CTX.txt`; worklist unificada `ITENS.jsonl`) em vez de ler matriz/estado inteiros. Tarefas que exigem Bash (autoria com `autocheck`, cálculo em Python, `leis-mcp`) continuam em `general-purpose`.
 Resultados reais com agente restrito + tarefas agrupadas: teoria 4 matérias/24 itens = 65,5 mil tokens; resolução cega 112 q = 84,5 mil (**754 tokens/q** vs 2.975); revisão pedagógica 117 q = 130,4 mil (**1.115 tokens/q** vs 3.401). Ressalva de qualidade: no grupo de 117 o revisor aprovou 114 (97%), taxa acima da média histórica — amostra independente de conferência é recomendada; a cega sem Python faz contas à mão (divergências aparecem no ingest).
+
+## 9. Tamanho de grupo (medido; amostras diferentes, não é experimento controlado)
+| tarefa | itens por agente | tokens/item | observação de qualidade |
+|---|---|---|---|
+| cega, 1 tarefa/agente (antes) | ~33 | 2.975 | — |
+| cega, 2 tarefas/agente | 36–44 | 2.365–2.912 | — |
+| cega, agente restrito | 112 | 754 | 186/186 concordaram no ingest |
+| cega, agente restrito | 131 | 815 | 131/131 concordaram, todas "alta": sinal fraco (reparos preservam gabarito) |
+| revisão, 1 tarefa/agente (antes) | ~37 | 3.401 | — |
+| revisão, agente restrito | 117 | 1.115 | 97% aprovadas (suspeita de leniência) |
+| revisão, agente restrito, prompt crítico + texto literal da lei | 131 | 1.261 | 85% aprovadas, 10 fontes verificadas com texto lido |
+Não se testou 150 itens nem se mediu perda de qualidade por tamanho: a diferença de aprovação (97% → 85%) veio mais do prompt (checklist crítico + texto literal do dispositivo) que do tamanho. Recomendação provisória: 100–130 itens por agente de ferramentas restritas, com lista de verificação explícita e amostra independente de conferência; acima disso o ganho marginal é pequeno (o custo fixo já é ~29 mil). Contexto de uma sessão de 130 itens chegou a ~165 mil tokens: limite prático antes de 150–200.
+
+## 10. Geradores determinísticos v2 (ver `GERADORES_FAMILIAS.md`)
+26 famílias (7 + 19), 2–3 formulações cada, custo marginal de tokens por questão = 0; custo de IA só na revisão por família (78 mil tokens) e na amostra (118 mil tokens/76 questões). Das 208 geradas: 106 promovidas a `publicavel` por família certificada + amostra aprovada; as demais aguardam correção/recertificação de 7 famílias.
