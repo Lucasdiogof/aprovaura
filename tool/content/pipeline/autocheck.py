@@ -44,7 +44,7 @@ def main(paths):
     ruim = 0
     for p in paths:
         rows = [json.loads(l) for l in open(p, encoding="utf-8") if l.strip()]; dif = collections.Counter(r.get("dificuldade") for r in rows)
-        longest = sum(1 for r in rows if len(r.get("alternativas") or []) == 4 and isinstance(r.get("gabarito"), int) and 0 <= r["gabarito"] < 4 and len(r["alternativas"][r["gabarito"]]) == max(map(len, r["alternativas"])))
+        longest = sum(1 for r in rows if len(r.get("alternativas") or []) == 4 and isinstance(r.get("gabarito"), int) and 0 <= r["gabarito"] < 4 and len(r["alternativas"][r["gabarito"]]) == max(map(len, r["alternativas"])) and sorted(map(len, r["alternativas"]))[-1] > sorted(map(len, r["alternativas"]))[-2])
         pos = collections.Counter(r.get("gabarito") for r in rows)
         print(f"{os.path.basename(p)}: {len(rows)} questões · dificuldade {dict(dif)} · gabarito {[pos.get(i, 0) for i in range(4)]} · correta mais longa em {longest * 100 // max(1, len(rows))}%")
         if rows and longest / len(rows) > 0.35: print("  ALERTA arquivo: correta é a mais longa em >35% — reequilibre"); ruim += 1

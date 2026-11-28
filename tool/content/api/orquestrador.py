@@ -272,7 +272,9 @@ def validar_saida(t):
 def itens_elegiveis(t):
     """Nº de questões da área aptas à etapa da tarefa; None se não dá para saber (sem estado ou área ausente dele)."""
     p = os.path.join(CONTENT, "batches", t["lote"], "estado", "questoes.jsonl")
-    rows = [q for q in (json.loads(l) for l in open(p, encoding="utf-8") if l.strip()) if q.get("area") == t["area"]] if os.path.exists(p) else []
+    # tarefa agrupada cobre várias áreas (uma por arquivo de autoria/cego nas entradas): olhar só t["area"] pulava as demais
+    areas = {t["area"]} | {re.sub(r"(_cego)?\.jsonl$", "", os.path.basename(e)) for e in t.get("entradas", []) if "/autoria/" in e.replace("\\", "/") or e.endswith("_cego.jsonl")}
+    rows = [q for q in (json.loads(l) for l in open(p, encoding="utf-8") if l.strip()) if q.get("area") in areas] if os.path.exists(p) else []
     if not rows: return None
     if t["tipo"] == "resolucao_cega": return sum(q["estado"] in ("aguardando_revisao", "em_revisao") for q in rows)
     return sum(q["estado"] == "em_revisao" and bool(q.get("resolucao_ok")) for q in rows)

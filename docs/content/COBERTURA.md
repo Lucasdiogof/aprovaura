@@ -5,11 +5,11 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-27. **Planeja
 ## Totais únicos
 
 - Acervo ativo hoje (produção, 2026-11-27): **2609** questões (legado; sem classificação por categoria; origem 'legado não registrado').
-- Questões novas produzidas nos lotes: **3825** (únicas por id).
-- Aprovadas e publicáveis (todos os gates, ficam em staging): **1634**.
-- Aprovadas na validação automatizada, **revisão especializada humana pendente**: **532**.
-- Rejeitadas: **1538** · em andamento (rascunho/aguardando/em revisão): **121** · desatualizadas: 0.
-- Total único potencial no catálogo se tudo for autorizado: 2609 + 1634 (+ 532 após revisão humana).
+- Questões novas produzidas nos lotes: **3959** (únicas por id).
+- Aprovadas e publicáveis (todos os gates, ficam em staging): **1696**.
+- Aprovadas na validação automatizada, **revisão especializada humana pendente**: **553**.
+- Rejeitadas: **1565** · em andamento (rascunho/aguardando/em revisão): **145** · desatualizadas: 0.
+- Total único potencial no catálogo se tudo for autorizado: 2609 + 1696 (+ 553 após revisão humana).
 
 ## Por matéria (novas, estado atual)
 
@@ -18,11 +18,11 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-27. **Planeja
 | (sem matéria: linha inválida) | 0 | 0 | 27 | 0 |
 | adm_geral | 15 | 0 | 6 | 0 |
 | adm_materiais | 35 | 0 | 19 | 0 |
-| adm_publica | 61 | 0 | 44 | 0 |
+| adm_publica | 68 | 0 | 44 | 0 |
 | afo | 0 | 15 | 7 | 0 |
 | arquitetura_computadores | 30 | 0 | 29 | 0 |
 | arquivologia | 5 | 0 | 13 | 0 |
-| artes | 55 | 0 | 52 | 5 |
+| artes | 65 | 0 | 53 | 5 |
 | atualidades | 12 | 0 | 5 | 3 |
 | auditoria | 34 | 0 | 18 | 0 |
 | banco_dados | 20 | 0 | 3 | 0 |
@@ -33,12 +33,12 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-27. **Planeja
 | contabilidade_custos | 26 | 0 | 14 | 10 |
 | contabilidade_geral | 16 | 0 | 11 | 0 |
 | contabilidade_publica | 0 | 14 | 6 | 0 |
-| didatica | 62 | 0 | 42 | 0 |
+| didatica | 66 | 0 | 43 | 0 |
 | dir_administrativo | 0 | 26 | 10 | 0 |
-| dir_ambiental | 0 | 43 | 56 | 0 |
+| dir_ambiental | 0 | 49 | 58 | 0 |
 | dir_civil | 0 | 19 | 3 | 0 |
 | dir_constitucional | 0 | 23 | 13 | 0 |
-| dir_consumidor | 0 | 40 | 60 | 0 |
+| dir_consumidor | 0 | 52 | 63 | 0 |
 | dir_eleitoral | 0 | 19 | 21 | 9 |
 | dir_empresarial | 0 | 21 | 19 | 11 |
 | dir_internacional_publico | 0 | 0 | 40 | 0 |
@@ -49,23 +49,23 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-27. **Planeja
 | dir_proc_trabalho | 0 | 2 | 38 | 0 |
 | dir_trabalho | 0 | 16 | 4 | 0 |
 | dir_tributario | 0 | 18 | 2 | 2 |
-| direitos_humanos | 0 | 39 | 66 | 0 |
-| economia | 78 | 0 | 40 | 0 |
-| educacao_financeira | 60 | 0 | 27 | 0 |
-| educacao_fisica | 61 | 0 | 38 | 0 |
+| direitos_humanos | 0 | 42 | 80 | 0 |
+| economia | 79 | 0 | 42 | 0 |
+| educacao_financeira | 63 | 0 | 27 | 0 |
+| educacao_fisica | 66 | 0 | 38 | 0 |
 | educacao_inclusiva | 0 | 32 | 23 | 0 |
 | engenharia_software | 29 | 0 | 32 | 0 |
 | espanhol | 13 | 0 | 4 | 0 |
-| estatistica | 28 | 0 | 6 | 0 |
+| estatistica | 28 | 0 | 6 | 8 |
 | etica_servico_publico | 0 | 11 | 6 | 0 |
-| filosofia | 68 | 0 | 24 | 0 |
-| fisica | 18 | 0 | 15 | 0 |
+| filosofia | 69 | 0 | 24 | 0 |
+| fisica | 18 | 0 | 17 | 2 |
 | geografia | 16 | 0 | 14 | 0 |
 | gestao_escolar | 0 | 25 | 15 | 13 |
-| gestao_pessoas | 61 | 0 | 44 | 0 |
+| gestao_pessoas | 68 | 0 | 44 | 0 |
 | gestao_processos_qualidade | 16 | 0 | 29 | 17 |
-| gestao_projetos | 62 | 0 | 41 | 0 |
-| governanca_controle | 55 | 0 | 50 | 0 |
+| gestao_projetos | 66 | 0 | 41 | 0 |
+| governanca_controle | 63 | 0 | 50 | 0 |
 | governanca_ti | 23 | 0 | 45 | 0 |
 | historia | 20 | 0 | 5 | 5 |
 | informatica | 19 | 0 | 14 | 0 |
@@ -73,16 +73,16 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-27. **Planeja
 | legislacao_educacional | 0 | 8 | 8 | 1 |
 | legislacao_especifica | 0 | 36 | 11 | 0 |
 | licitacoes_contratos | 0 | 14 | 8 | 0 |
-| literatura | 66 | 0 | 33 | 0 |
-| logica_programacao | 14 | 0 | 7 | 0 |
+| literatura | 72 | 0 | 33 | 0 |
+| logica_programacao | 14 | 0 | 7 | 4 |
 | logistica | 25 | 0 | 14 | 13 |
 | matematica | 102 | 0 | 27 | 0 |
-| matematica_financeira | 28 | 0 | 7 | 0 |
+| matematica_financeira | 28 | 0 | 8 | 7 |
 | pedagogia | 12 | 0 | 10 | 0 |
 | politicas_publicas | 18 | 0 | 20 | 18 |
 | portugues | 22 | 0 | 8 | 1 |
 | psicologia_educacao | 28 | 0 | 30 | 0 |
-| quimica | 17 | 0 | 13 | 0 |
+| quimica | 17 | 0 | 14 | 3 |
 | raciocinio_logico | 30 | 0 | 9 | 0 |
 | redacao | 19 | 0 | 21 | 0 |
 | redacao_oficial | 0 | 2 | 12 | 0 |
@@ -90,22 +90,22 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-27. **Planeja
 | saude_publica_sus | 0 | 28 | 24 | 0 |
 | seguranca_informacao | 24 | 0 | 3 | 3 |
 | sistemas_operacionais | 31 | 0 | 26 | 0 |
-| sociologia | 61 | 0 | 36 | 3 |
+| sociologia | 67 | 0 | 36 | 3 |
 
 ## Por categoria (questões únicas; uma questão em 2 categorias aparece nas duas linhas mas conta 1 no total)
 
 | Categoria | publicável | espec. pendente |
 |---|---:|---:|
-| enem | 703 | 44 |
-| vestibular | 627 | 0 |
-| concurso | 1141 | 532 |
+| enem | 734 | 44 |
+| vestibular | 656 | 0 |
+| concurso | 1174 | 553 |
 
 ## Por dificuldade (publicável + espec. pendente)
 
 | Dificuldade | n |
 |---|---:|
-| facil | 811 |
-| medio | 1166 |
+| facil | 873 |
+| medio | 1187 |
 | dificil | 189 |
 
 ## Por origem
@@ -113,19 +113,19 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-27. **Planeja
 | Origem | n |
 |---|---:|
 | legado_nao_registrado | 2609 |
-| autoral | 2514 |
-| autoral_baseada_em_referencias | 1170 |
+| autoral | 2625 |
+| autoral_baseada_em_referencias | 1193 |
 | oficial_autorizada | 0 |
 
 ## Motivos de rejeição (etapa)
 
 | Etapa | n |
 |---|---:|
-| revisao_pedagogica | 1172 |
+| revisao_pedagogica | 1184 |
 | validacao_estrutural | 234 |
-| verificacao_fontes | 93 |
+| verificacao_fontes | 104 |
 | resolucao_independente | 36 |
-| deduplicacao | 3 |
+| deduplicacao | 7 |
 
 ## Metas (ver MATRIZ_CURRICULAR.md)
 

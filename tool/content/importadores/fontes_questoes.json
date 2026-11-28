@@ -1,0 +1,15 @@
+{
+  "_nota": "Registro de licenças (pesquisa de 27/11/2026, docs/content/pesquisa/FONTES_QUESTOES_LICENCAS.md). Não é parecer jurídico. uso_comercial_autorizado só vira true com autorização escrita arquivada em autorizacao_ref.",
+  "fontes": {
+    "api-enem-dev":   {"url": "https://api.enem.dev/v1", "codigo": "GPL-2.0", "dados": "alegado domínio público (sem licença formal)", "uso": "referencia_estudo", "uso_comercial_autorizado": false, "autorizacao_ref": null},
+    "enem-data":      {"url": "https://github.com/Vestibular-data/enem_data", "codigo": "nao_declarada", "dados": "alegado domínio público", "uso": "referencia_estudo", "uso_comercial_autorizado": false, "autorizacao_ref": null},
+    "bancodequestoes":{"url": "https://github.com/beatrizmilz/BancoDeQuestoes", "codigo": "-", "dados": "CC BY-NC-SA 4.0", "uso": "proibido_comercial", "uso_comercial_autorizado": false, "autorizacao_ref": null},
+    "vestibulares-etl":{"url": "https://github.com/pedrofernando0/vestibulares-etl", "codigo": "MIT", "dados": "nenhum", "uso": "sem_dados", "uso_comercial_autorizado": false, "autorizacao_ref": null},
+    "enemhub":        {"url": "https://platform.enemhub.com.br/", "codigo": "-", "dados": "contrato pago; titularidade dos itens permanece com terceiros", "uso": "incerto_contratual", "uso_comercial_autorizado": false, "autorizacao_ref": null},
+    "apidasquestoes": {"url": "https://www.apidasquestoes.com.br/", "codigo": "-", "dados": "licença do serviço; sem lastro de origem", "uso": "incerto", "uso_comercial_autorizado": false, "autorizacao_ref": null},
+    "qapi-otunac":    {"url": "https://qapi.otunac.com/", "codigo": "-", "dados": "termos não obtidos", "uso": "incerto", "uso_comercial_autorizado": false, "autorizacao_ref": null},
+    "quest-api":      {"url": "https://quest.api.br/", "codigo": "-", "dados": "termos não vistos", "uso": "incerto", "uso_comercial_autorizado": false, "autorizacao_ref": null},
+    "hf-maritaca-enem":{"url": "https://huggingface.co/datasets/maritaca-ai/enem", "codigo": "-", "dados": "Apache-2.0 só na embalagem; conteúdo é do INEP", "uso": "referencia_estudo", "uso_comercial_autorizado": false, "autorizacao_ref": null},
+    "inep":           {"url": "https://www.gov.br/inep/", "codigo": "-", "dados": "site CC BY-ND 3.0 BR (sem derivações)", "uso": "incerto_pedir_autorizacao", "uso_comercial_autorizado": false, "autorizacao_ref": null}
+  }
+}

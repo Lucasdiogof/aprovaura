@@ -14,6 +14,10 @@ def main(lote):
     for q in s.values():
         if q["estado"] == "rejeitada" and not q.get("origem") and any("campo_ausente:origem" in m for m in q.get("motivos", [])):
             o = (outros.get(q.get("reparo_de")) or {}).get("origem"); q["origem"] = o if o in ("autoral", "autoral_baseada_em_referencias") else "autoral"; n += 1
+        # data_referencia perdida na recuperação: herda a da original (mesmo conteúdo conferido; não inventa data)
+        if q["estado"] == "rejeitada" and not q.get("data_referencia") and any("sem_data_referencia" in m for m in q.get("motivos", [])):
+            d = (outros.get(q.get("reparo_de")) or {}).get("data_referencia")
+            if d: q["data_referencia"] = d; n += 1
     run.save(lote, s); print(f"origem preenchida em {n} questões; reabrindo as estruturalmente válidas"); run.cmd_reabrir(lote)
 
 if __name__ == "__main__": main(sys.argv[1])

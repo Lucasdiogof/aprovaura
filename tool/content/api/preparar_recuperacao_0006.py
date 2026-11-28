@@ -11,7 +11,9 @@ from preparar_rodada import jl, wjl, rel, B
 sys.path.insert(0, os.path.join(O.CONTENT, "pipeline")); import qc
 
 GRAVAR = "--gravar" in sys.argv; PORGRUPO = int(sys.argv[sys.argv.index("--porgrupo") + 1]) if "--porgrupo" in sys.argv else 25
-LOTE, P = "lote-0006", "rc0006"
+LOTE = "lote-0006"
+# 2º passe: --passe2 repara só as versões recuperadas (têm `reparo_de`) que o rc0006 ainda rejeitou; ids/áreas novos (rc0006b, *_rb<n>)
+PASSE2 = "--passe2" in sys.argv; P = "rc0006b" if PASSE2 else "rc0006"
 CAMPOS = ("id", "materia", "topico", "categorias", "dificuldade", "enunciado", "alternativas", "gabarito", "explicacao", "referencias", "data_referencia", "verificacao", "resolucao")
 
 
@@ -30,14 +32,14 @@ def main():
         return t["id"]
     estado = jl(B(LOTE, "estado", "questoes.jsonl")); por = collections.defaultdict(list)
     for q in estado:
-        if q["estado"] == "rejeitada": por[q["materia"]].append(q)
+        if q["estado"] == "rejeitada" and (not PASSE2 or (q.get("reparo_de") and str(q["id"]).startswith("L6-rc0006-"))): por[q["materia"]].append(q)
     faltam = set(); recs = []; areas = {}
     for m, qs in sorted(por.items()):
         a = f"esp-{m}"
         if not O.agente_existe(a): faltam.add(a)
         qs.sort(key=lambda q: q["id"])
         for k in range(0, len(qs), PORGRUPO):
-            ch = qs[k:k + PORGRUPO]; n = k // PORGRUPO + 1; area = f"{m}_rec{n}"; pend = B(LOTE, "recuperacao", f"{m}_p{n}.jsonl")
+            ch = qs[k:k + PORGRUPO]; n = k // PORGRUPO + 1; area = f"{m}_{'rb' if PASSE2 else 'rec'}{n}"; pend = B(LOTE, "recuperacao", f"{area}_pendentes.jsonl" if PASSE2 else f"{m}_p{n}.jsonl")
             rows = []
             for q in ch:
                 g, nota = grupo(q)
