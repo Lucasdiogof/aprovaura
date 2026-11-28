@@ -904,12 +904,13 @@
   "pendencias": []
  },
  "somase_planilha": {
-  "status": "certificada",
-  "hash_codigo": "2c0770cdfc46",
+  "status": "invalidada_hash",
+  "hash_codigo": null,
   "esquema_hash": 2,
   "parecer": "certificar",
   "capacidade": "SOMASE e CONT.SE em planilha.",
-  "pendencias": []
+  "pendencias": [],
+  "hash_invalido_anterior": "2c0770cdfc46"
  },
  "juros_capital_inicial": {
   "status": "certificada",
@@ -920,12 +921,13 @@
   "pendencias": []
  },
  "elasticidade_preco": {
-  "status": "certificada",
-  "hash_codigo": "32f19851353b",
+  "status": "invalidada_hash",
+  "hash_codigo": null,
   "esquema_hash": 2,
   "parecer": "certificar",
   "capacidade": "Elasticidade-preço da demanda a partir de variações percentuais.",
-  "pendencias": []
+  "pendencias": [],
+  "hash_invalido_anterior": "32f19851353b"
  },
  "juros_taxa_implicita": {
   "status": "certificada",

@@ -8,6 +8,7 @@ Gerado por `tool/content/geradores/gerar_doc_familias.py`. Capacidade = enunciad
 | sistemas_numericos | arquitetura_computadores | arquitetura_computadores.representacao_numerica | certificada | 29 |
 | sql_agregacao | banco_dados | banco_dados.sql_basico | certificada | 300 |
 | sql_contagem | banco_dados | banco_dados.sql_basico | certificada | 94 |
+| sql_filtro_agregacao | banco_dados | banco_dados.sql_basico | nao_registrada | 300 |
 | sql_join | banco_dados | banco_dados.sql_basico | certificada | 47 |
 | hardy_weinberg | biologia | biologia.Evolução | certificada | 32 |
 | mendel | biologia | biologia.Leis de Mendel e padrões de herança | certificada | 15 |
@@ -22,6 +23,7 @@ Gerado por `tool/content/geradores/gerar_doc_familias.py`. Capacidade = enunciad
 | liquidez | contabilidade_geral | contabilidade_geral.analise_balancos | certificada | 180 |
 | balanca_comercial | economia | economia.setor_externo | certificada | 15 |
 | elasticidade | economia | economia.oferta_demanda | certificada | 87 |
+| elasticidade_preco | economia | economia.oferta_demanda | invalidada_hash | 171 |
 | multiplicador | economia | economia.politica_monetaria_fiscal | certificada | 24 |
 | oferta_demanda | economia | economia.oferta_demanda | certificada | 178 |
 | pib | economia | economia.contas_nacionais | certificada | 161 |
@@ -35,15 +37,16 @@ Gerado por `tool/content/geradores/gerar_doc_familias.py`. Capacidade = enunciad
 | media_ponderada | estatistica | estatistica.media_mediana_moda | certificada | 298 |
 | mediana | estatistica | estatistica.media_mediana_moda | certificada | 300 |
 | prob_condicional | estatistica | estatistica.probabilidade_condicional | certificada | 213 |
-| prob_urna | estatistica | estatistica.probabilidade_basica | certificada | 24 |
+| prob_urna | estatistica | estatistica.probabilidade_basica | invalidada_hash | 24 |
 | regressao | estatistica | estatistica.correlacao_regressao | certificada | 126 |
-| tabela_frequencia | estatistica | estatistica.leitura_graficos | certificada | 294 |
+| regressao_reta | estatistica | estatistica.correlacao_regressao | nao_registrada | 252 |
+| tabela_frequencia | estatistica | estatistica.leitura_graficos | certificada | 296 |
 | calorimetria | fisica | fisica.Termologia e Termodinâmica | certificada | 40 |
 | circuitos | fisica | fisica.Eletricidade | certificada | 23 |
 | dinamica | fisica | fisica.Dinâmica | certificada | 76 |
 | energia_eletrica | fisica | fisica.Eletricidade | certificada | 160 |
 | espelhos | fisica | fisica.Espelhos esféricos | certificada | 20 |
-| gravitacao | fisica | fisica.Gravitação | ajustada_aguardando_nova_revisao | 14 |
+| gravitacao | fisica | fisica.Gravitação | certificada | 14 |
 | hidrostatica | fisica | fisica.Fluidos | certificada | 16 |
 | lentes | fisica | fisica.Lentes | certificada | 65 |
 | magnetismo | fisica | fisica.Magnetismo e Eletromagnetismo | certificada | 55 |
@@ -57,8 +60,10 @@ Gerado por `tool/content/geradores/gerar_doc_familias.py`. Capacidade = enunciad
 | valor_agregado | gestao_projetos | gestao_projetos.escopo_prazo_custo | certificada | 36 |
 | armazenamento | informatica | informatica.hardware_software | certificada | 23 |
 | planilha | informatica | informatica.planilhas | certificada | 300 |
+| somase_planilha | informatica | informatica.planilhas | invalidada_hash | 300 |
 | tempo_download | informatica | informatica.internet_navegadores | certificada | 25 |
 | binario | logica_programacao | logica_programacao.variaveis_tipos | certificada | 197 |
+| codigo_laco | logica_programacao | logica_programacao.estruturas_controle | certificada | 242 |
 | complexidade | logica_programacao | logica_programacao.complexidade | certificada | 9 |
 | laco_condicional | logica_programacao | logica_programacao.estruturas_controle | certificada | 24 |
 | laco_contagem | logica_programacao | logica_programacao.estruturas_controle | certificada | 16 |
@@ -68,8 +73,8 @@ Gerado por `tool/content/geradores/gerar_doc_familias.py`. Capacidade = enunciad
 | combinatoria_arranjo | matematica | matematica.Análise combinatória | certificada | 19 |
 | conjuntos | matematica | matematica.Conjuntos | certificada | 169 |
 | eq_1grau | matematica | matematica.Equações | certificada | 134 |
-| escala_proporcao | matematica | matematica.Razão, proporção e porcentagem | certificada | 39 |
-| fracoes | matematica | matematica.Frações | ajustada_aguardando_nova_revisao | 37 |
+| escala_proporcao | matematica | matematica.Razão, proporção e porcentagem | certificada | 43 |
+| fracoes | matematica | matematica.Frações | certificada | 37 |
 | funcao_afim | matematica | matematica.Funções | certificada | 120 |
 | funcao_quadratica | matematica | matematica.Funções | certificada | 32 |
 | geometria_analitica | matematica | matematica.Geometria analítica | certificada | 281 |
@@ -92,9 +97,12 @@ Gerado por `tool/content/geradores/gerar_doc_familias.py`. Capacidade = enunciad
 | desconto_comercial | matematica_financeira | matematica_financeira.descontos | certificada | 59 |
 | desconto_racional | matematica_financeira | matematica_financeira.descontos | certificada | 16 |
 | inflacao | matematica_financeira | matematica_financeira.porcentagem_variacao | certificada | 22 |
+| juros_capital_inicial | matematica_financeira | matematica_financeira.juros_compostos | certificada | 189 |
 | juros_compostos | matematica_financeira | matematica_financeira.juros_compostos | certificada | 82 |
 | juros_simples | matematica_financeira | matematica_financeira.juros_simples | certificada | 190 |
+| juros_taxa_implicita | matematica_financeira | matematica_financeira.juros_compostos | certificada | 194 |
 | percentual_sucessivo | matematica_financeira | matematica_financeira.porcentagem_variacao | certificada | 142 |
+| rendimento_real | matematica_financeira | matematica_financeira.porcentagem_variacao | certificada | 144 |
 | series_pagamentos | matematica_financeira | matematica_financeira.series_pagamentos | certificada | 27 |
 | taxas_equivalentes | matematica_financeira | matematica_financeira.taxas_equivalentes | certificada | 14 |
 | variacao_percentual | matematica_financeira | matematica_financeira.porcentagem_variacao | certificada | 14 |
@@ -104,7 +112,7 @@ Gerado por `tool/content/geradores/gerar_doc_familias.py`. Capacidade = enunciad
 | estequiometria | quimica | quimica.Estequiometria | certificada | 51 |
 | estrutura_atomica | quimica | quimica.Estrutura atômica | certificada | 13 |
 | gases | quimica | quimica.Físico-Química | certificada | 36 |
-| ligacoes_covalentes | quimica | quimica.Ligações e Estrutura | certificada | 4 |
+| ligacoes_covalentes | quimica | quimica.Ligações e Estrutura | certificada | 5 |
 | massa_molar | quimica | quimica.Estequiometria | certificada | 9 |
 | mistura_solucoes | quimica | quimica.Soluções | certificada | 12 |
 | molaridade | quimica | quimica.Soluções | certificada | 34 |
@@ -117,4 +125,4 @@ Gerado por `tool/content/geradores/gerar_doc_familias.py`. Capacidade = enunciad
 | redes_hosts | redes | redes.enderecamento_ip | certificada | 12 |
 | escalonamento_fcfs | sistemas_operacionais | sistemas_operacionais.escalonamento_memoria | certificada | 8 |
 
-Famílias: **112** · por estado: {'certificada': 110, 'ajustada_aguardando_nova_revisao': 2} · capacidade somada (300 sem.): 9221
+Famílias: **120** · por estado: {'certificada': 115, 'nao_registrada': 2, 'invalidada_hash': 3} · capacidade somada (300 sem.): 11020

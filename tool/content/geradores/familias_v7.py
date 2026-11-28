@@ -62,7 +62,7 @@ def fam_codigo_laco(r):
 def fam_elasticidade_preco(r):
     dp = r.choice([4, 5, 8, 10, 12, 15, 20, 25]); dq = r.randint(2, 60)
     el = dq / dp
-    while el == 1 or el == dp / dq or round(el * 100) != el * 100: dq += 1; el = dq / dp
+    while el == 1 or el == dp / dq or round(el * 100) != el * 100 or abs((dp / dq * 100) % 1 - 0.5) < 1e-6: dq += 1; el = dq / dp
     return D(f"O preço de um produto subiu {dp}% e a quantidade demandada caiu {dq}%. Qual é o módulo da elasticidade-preço da demanda?", round(el, 2), lambda v: BR(v),
              [(round(dp / dq, 2), "inverteu o quociente (variação do preço sobre a da quantidade)"), (float(dq - dp), "subtraiu as variações percentuais"), (float(dq + dp), "somou as variações percentuais")],
              f"|E| = {dq}/{dp} = {BR(el)}.", "medio", cd(f"dp={dp}; dq={dq}", "correta=round(dq/dp,2)", "valores=[VALS]"))
@@ -88,7 +88,7 @@ def fam_somase_planilha(r):
                  f"Valores da categoria {k}: {sel}; soma = {sum(sel)}.", "facil", cd(f"linhas={linhas}; k={k!r}", "correta=sum(v for c,v in linhas if c==k)", "valores=[VALS]"))
     return D(f"Em uma planilha, as linhas (categoria=valor) são: {tab}. Qual é o resultado de uma fórmula CONT.SE que conta as linhas da categoria {k}?", len(sel), N,
              [(len(linhas), "contou todas as linhas"), (len(linhas) - len(sel), "contou a outra categoria"), (sum(sel), "somou os valores (SOMASE) em vez de contar")],
-             f"Há {len(sel)} linhas da categoria {k}.", "facil", cd(f"linhas={linhas}; k={k!r}", "correta=sum(1 for c,v in linhas if c==k)", "valores=[VALS]"))
+             f"Há {len(sel)} {'linha' if len(sel) == 1 else 'linhas'} da categoria {k}.", "facil", cd(f"linhas={linhas}; k={k!r}", "correta=sum(1 for c,v in linhas if c==k)", "valores=[VALS]"))
 
 
 FAMILIAS_V7 = {
