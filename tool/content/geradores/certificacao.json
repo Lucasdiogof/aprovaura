@@ -1384,44 +1384,31 @@
   "pendencias": []
  },
  "genetica_dois_pares": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "3f15e64aad0e",
   "esquema_hash": 2,
-  "parecer": "corrigir",
-  "capacidade": "media",
-  "pendencias": [
-   "O 'why' do distrator 1/16 ('contou uma única casa do quadrado de Punnett de 16 casas') é falso na maioria dos casos: o 1º genitor é sempre AaBb, mas o 2º varia (AaBb/Aabb/aaBb/aabb), então o quadrado tem 16, 8 ou 4 casas. Em 600 sementes, em 267 de 325 ocorrências (82%) o cruzamento tem 8 ou 4 casas, onde o erro descrito não existe. A explicação ao aluno cita um erro de raciocínio inexistente. Corrigir: 'usou 1/16 como se todo cruzamento fosse di-híbrido x di-híbrido' ou gerar o valor 1/nº de casas real.",
-   "A legenda diz 'o alelo A determina X e o alelo a, Y' sem declarar dominância completa de A sobre a; o enunciado depende dessa convenção (maiúscula = dominante) sem enunciá-la. Risco de ambiguidade; acrescentar 'o alelo A é dominante sobre a (dominância completa)'.",
-   "Posto da correta enviesado: [82,175,114,29]/400 (44% no 2º menor, 7% no maior). Dentro do gate (<55%), mas é pista residual.",
-   "Formato 'N descendente(s)' nas alternativas é estranho (menor)."
-  ]
+  "parecer": "certificar",
+  "capacidade": "alta",
+  "pendencias": []
  },
  "sus_indicadores": {
   "status": "ajustada_aguardando_nova_revisao",
   "hash_codigo": null,
   "esquema_hash": 2,
   "parecer": "corrigir",
-  "capacidade": "alta",
+  "capacidade": "media",
   "pendencias": [
-   "Modo incidência: o enunciado sempre informa 'A casos de {agravo} em acompanhamento no início do ano', inclusive para agravos agudos (dengue, sarampo, hepatite A, leptospirose, meningite = 63% dos casos de incidência em 800 sementes). Não existem casos de sarampo/dengue 'em acompanhamento' no início do ano: cenário epidemiologicamente irreal. Restringir o termo prévio a agravos crônicos (tuberculose, hanseníase, sífilis) ou reformular.",
-   "Faixas de incidência acima da realidade nacional: hepatite A até 60/100 mil, meningite até 40, leptospirose até 20, sarampo até 50 (observei hepatite A 27,5 e sarampo 23-28 por 100 mil). Não pude verificar contra fonte do cache (não há base epidemiológica local); julgamento baseado em conhecimento geral.",
-   "'um estado' com 40.000 a 800.000 habitantes é irreal.",
-   "Modo letalidade: 56 de 360 questões (15%) trazem alternativa >100% (distrator 'usou base 1.000'), letalidade impossível e eliminável sem cálculo; aplicar teto de 100.",
-   "Posto da correta: [46,124,131,99]/400, aceitável."
+   "Concordancia: no modo prevalencia o enunciado produz 'das quais 1 foram diagnosticadas no ultimo mes' (35/1000 sementes, Nw=1); usar 'foi/foram' conforme Nw.",
+   "Menor: Nw ate T//6 e irreal para hipertensao/diabetes em acompanhamento (ate ~20 mil novos diagnosticos no mes em 800 mil hab.); limitar Nw para cronicos nao agudos. Faixas de incidencia (TB<=100, hanseniase<=40, sifilis<=150 /100 mil) plausiveis mas nao verificaveis em fonte do cache (sem base epidemiologica local): declarado, nao verificado."
   ]
  },
  "reagente_limitante_massa": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "25eb9e470e34",
   "esquema_hash": 2,
-  "parecer": "corrigir",
+  "parecer": "certificar",
   "capacidade": "alta",
-  "pendencias": [
-   "Posto muito enviesado: [134,192,56,18]/400. A correta é a maior alternativa só em ~4,5% e o 2º menor em ~48%; 82% das vezes está entre as duas menores. Passa no gate (<55%), mas é pista numérica explorável. O pool tem muitos erros que dão valor maior (dobro, excesso, soma de massas, massa inicial) e poucos menores; balancear.",
-   "Massa exibida arredondada diferente da usada no cálculo em ~0,4% das sementes (ex.: 221,875 g aparece '221,88 g' e 133,125 g aparece '133,12 g', com f=1,25 e xi=1,5/2,5 e Cl2 71 g/mol). A chave coincidiu por arredondamento nos casos vistos, mas um distrator mudou 0,01 (219,36 calculado vs 219,38 exibido). Restringir f/xi para massas com no máximo 2 decimais.",
-   "Rótulo impreciso: 'somou as massas dos dois reagentes, ignorando o reagente em excesso' (mA+mB soma tudo; o erro é supor que todo reagente é consumido).",
-   "Até 1.440 g de O2 em 'laboratório de ensino'; contextos intercambiáveis sem relação com a reação (menor)."
-  ]
+  "pendencias": []
  },
  "ferias_faltas": {
   "status": "certificada",
@@ -1446,9 +1433,8 @@
   "parecer": "corrigir",
   "capacidade": "media",
   "pendencias": [
-   "Combinações impossíveis perfil x benefício: {p} é sorteado entre empregado/contribuinte individual/avulso/facultativo/doméstico também para 'aposentadoria especial', gerando 'segurado facultativo' (37 de 1500) e 'empregado doméstico' (37) requerendo aposentadoria especial, que exige exposição a agentes nocivos e não existe para esses perfis. Restringir {p} nesse benefício.",
-   "Posto muito enviesado: a correta é a MENOR alternativa em 51% (204/400; 153/300). Gate permite <55%, mas é pista forte: o pool tem muitos distratores maiores (carência total, req+x, 120-x, 240-x, 300-x, 180-x) e poucos menores.",
-   "Auxílio-reclusão no enunciado omite 'baixa renda/regime fechado' (art. 80); não afeta a carência (menor)."
+   "Concordancia: 'comprova 1 contribuicoes mensais' (37/1000 sementes, x=1 nos beneficios de 10/12/24 meses); ajustar singular/plural.",
+   "Pendencias anteriores OK (aposentadoria especial restrita a empregado/avulso; auxilio-reclusao com 'demais requisitos atendidos'; posto agora [270,242,141,147]/800). Art. 25 (I-IV: 12/180/10/24) e tabela do art. 142 (1996=90 etc.) conferidos no cache. Observacao menor: distrator '240 = 20 anos' coincide com tempo minimo de contribuicao pos-EC 103/2019 para homens, mas o enunciado ancora 'Segundo a Lei 8.213/91'; 'contribuinte individual' em inscrito ate 1991 e anacronismo leve."
   ]
  },
  "frete_modal_economia": {
@@ -1466,21 +1452,18 @@
   "parecer": "corrigir",
   "capacidade": "baixa",
   "pendencias": [
-   "Escala irreal: valores 'em R$ mil' de 100 a ~1.800 (ativo financeiro 250-1.350) atribuídos a 'a União' e 'o Estado' (R$ 850 mil de ativo financeiro para a União). Usar 'em R$ milhões' para essas entidades, ou restringir a município/autarquia.",
-   "Em 84 de 1000 sementes (8,4%) um distrator é 'R$ 0 mil' (AF-PF-PP = 0): alternativa degenerada; garantir distratores >0 (minimo>0 em _tres_posto).",
-   "Família de fórmula única (AF-PF): baixa variabilidade conceitual."
+   "Pendências 1 (escala: agora R$ milhões para Estado/DF e R$ mil para município/autarquia municipal) e 2 (distrator 0: 0 em 800 sementes) CONFIRMADAS corrigidas; Lei 4.320 art. 43 §2º conferido no cache.",
+   "Posto numérico enviesado: [273,252,195,80] em 800 (correta é o maior valor em só 10%, é um dos dois menores em 66%; chi2~112), porque o pool tem quase só erros que dão valor maior e os menores (AF-2PF, AF-PF-PP) frequentemente caem <=0 e são descartados com minimo=1. Passa o limiar da ferramenta (>=8%) mas é pista residual; acrescentar erros plausíveis que gerem valores menores positivos ou reduzir PP/PF máximos.",
+   "Fórmula única (AF-PF): baixa variabilidade conceitual (capacidade média/baixa)."
   ]
  },
  "hw_heterozigotos": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "f215e41b5cf0",
   "esquema_hash": 2,
-  "parecer": "corrigir",
-  "capacidade": "alta",
-  "pendencias": [
-   "Explicação com aritmética falsa quando q=0,025 (fibrose cística, 1 em 1.600): exibe 'q = 0,03; p = 0,97; 2·0,97·0,03 = 0,0488', mas 2·0,97·0,03 = 0,0582; BR(q,2) arredonda q e o passo intermediário não fecha (valor correto 0,04875 é o certo; só a exposição está errada). Ocorre em cerca de 9% das sementes.",
-   "Pouca variedade: apenas 54 enunciados distintos em 500 sementes."
-  ]
+  "parecer": "certificar",
+  "capacidade": "media",
+  "pendencias": []
  },
  "densidade_crescimento_vegetativo": {
   "status": "ajustada_aguardando_nova_revisao",
@@ -1489,66 +1472,54 @@
   "parecer": "corrigir",
   "capacidade": "media",
   "pendencias": [
-   "Parâmetros irreais no modo crescimento vegetativo: emigrantes (2.000-30.000) e imigrantes sorteados sem relação com a população; em ~6% das sementes o saldo/volume migratório passa de 5% da população (ex.: cidade de 200.000 hab. com 29.684 emigrantes e 48.532 imigrantes).",
-   "Posto numérico da correta assimétrico (77/145/115/63 em 400), passa no limiar mas com leve tendência ao meio."
+   "Pendência 1 (migração irreal) CORRIGIDA: imi<=0,5% e emi<=0,4% da população.",
+   "Pendência 2 (posto) NÃO corrigida: em 600 sementes posto [111,207,173,109] (63% nas duas posições do meio, chi2~46). Por modo: 'dens_ha' nunca tem a correta como menor valor (pool 3 abaixo/2 acima: postos 0/1/2/3 = 0/75/79/43) e 'cresc' tem a correta como maior em só 9% (17/186). Ampliar os pools (ha: ao menos 3 erros acima e 3 abaixo; cresc: mais erros acima de c) ou balancear o posto-alvo.",
+   "Em ~64% das questões 'dens_ha' há distrator <1 hab/km² (ex.: 0,03 hab/km²), absurdo e eliminável sem cálculo; distratores 3 casas arredondados e exibidos com 2 casas (0,0246 aparece como 0,03)."
   ]
  },
  "colisao_inelastica_momento": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "eebc464d8ef6",
   "esquema_hash": 2,
-  "parecer": "corrigir",
+  "parecer": "certificar",
   "capacidade": "alta",
-  "pendencias": [
-   "'why' impreciso em ~23% das sementes: 'conservou a energia cinética em vez da quantidade de movimento' usa v1*sqrt(m1/(m1+m2)), que só vale com o segundo corpo parado; nos casos mesmo sentido/oposto (v2≠0) a energia do 2º corpo seria ignorada.",
-   "'dividiu a quantidade de movimento só pela massa do segundo corpo' (casos v2≠0) é na verdade m1·v1/m2, ou seja, só o momento do 1º corpo, não o momento total como o texto afirma.",
-   "Realismo: carrinhos de laboratório e blocos de massa de modelar a até 8-12 m/s, patinadores a 8 m/s."
-  ]
+  "pendencias": []
  },
  "ctn_juros_prescricao": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "ba23cf1f9ccb",
   "esquema_hash": 2,
-  "parecer": "corrigir",
+  "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": [
-   "'why' sem respaldo: 'usou 2% ao mês (confundiu com o percentual da multa de mora)' atribui 2% a multa de mora, percentual que não consta do CTN e varia por ente.",
-   "'why' do art. 173, I diz 'usou 6 anos', mas o art. 173 (cache) fixa 5 anos contados do 1º dia do exercício seguinte; não existe prazo de 6 anos no texto.",
-   "'usou o antigo prazo vintenário (20 anos)' e '10 anos (outro ramo do direito)' são atribuições especulativas, sem lastro no direito tributário."
-  ]
+  "pendencias": []
  },
  "prazo_dias_uteis": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "42ea0d1f9791",
   "esquema_hash": 2,
-  "parecer": "corrigir",
-  "capacidade": "media",
-  "pendencias": [
-   "Erro jurídico: o CPC art. 220 (cache) suspende os prazos de 20/12 a 20/01; o enunciado só diz 'não há feriados'. Em 133 de 1.500 sementes (8,9%) o intervalo da contagem cruza o recesso e o gabarito fica juridicamente errado.",
-   "Enunciado impróprio: 'O juiz fixou prazo para recurso' e 'para emendar a inicial' são prazos fixados em lei (art. 321: 15 dias; recursos: art. 1.003 §5º), não pelo juiz (art. 218 §1º só vale se a lei for omissa), e valores como 8 ou 12 dias não existem para eles."
-  ]
+  "parecer": "certificar",
+  "capacidade": "alta",
+  "pendencias": []
  },
  "abc_faixa_valor": {
   "status": "ajustada_aguardando_nova_revisao",
   "hash_codigo": null,
   "esquema_hash": 2,
   "parecer": "corrigir",
-  "capacidade": "media",
+  "capacidade": "alta",
   "pendencias": [
-   "Pista de posto numérico: a correta é a maior alternativa em apenas 9/500 sementes (1,8%) e fica entre as duas menores em 74%, porque k é pequeno e o pool de distratores é majoritariamente maior; a ferramenta aprova só por passar o limiar.",
-   "'why' do k90 diz 'limite da classe B', mas na curva ABC usual (80/15/5) a classe B vai até 95%; só vale no esquema 70/20/10, ambíguo."
+   "Formatação monetária incorreta: preços aparecem como 'R$ 3,5' (1.364 ocorrências em 800 sementes) em vez de 'R$ 3,50' — inaceitável em enunciado de concurso (BRn remove o zero).",
+   "Pendências 1 (posto: agora [208,210,219,163], ok) e 2 (why do k90: 'seguiu até acumular 90%, e não 80%') CONFIRMADAS corrigidas.",
+   "Não bloqueante: k_estrito sempre == k-1 (duas entradas redundantes no pool, deduplicadas); em ~16% das sementes o acumulado fica a <0,5 p.p. do limite de 80% (correto exato, mas apertado)."
   ]
  },
  "risco_auditoria": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "14359abba5c8",
   "esquema_hash": 2,
-  "parecer": "corrigir",
+  "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": [
-   "Parâmetros irreais: no modo RA, em ~49% das sementes o risco de auditoria calculado passa de 10% (chega a 40%), quando o RA aceitável costuma ficar em torno de 5% ou menos.",
-   "Posto da correta enviesado: 76% nos dois postos de maior valor (57/61/191/191 em 500)."
-  ]
+  "pendencias": []
  },
  "excesso_arrecadacao": {
   "status": "certificada",
@@ -1559,15 +1530,12 @@
   "pendencias": []
  },
  "karvonen_fc_treino": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "d4ee9307cf6c",
   "esquema_hash": 2,
-  "parecer": "corrigir",
+  "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": [
-   "Intensidades irreais para o contexto: 'praticante de hidroginástica' (40-75 anos), 'iniciando caminhada' (30-70) e 'aluno do EM em aula de EF' recebem prescrição de 80%/85% da FC de reserva (ex.: hidroginástica a 85%); parâmetro p deveria depender do contexto (ex.: 50-70% para iniciantes/idosos).",
-   "Posto da correta enviesado contra o maior valor (posto 3 só 13%; postos 0-2 em ~27-31% cada) - leve, dentro do limiar do projeto."
-  ]
+  "pendencias": []
  },
  "escala_cartografica": {
   "status": "ajustada_aguardando_nova_revisao",
@@ -1576,8 +1544,8 @@
   "parecer": "corrigir",
   "capacidade": "media",
   "pendencias": [
-   "Pista de formato/comprimento: correta é a alternativa estritamente mais curta em 80% das questões do modo 'mapa' (232/289), 45% em 'real' (140/310) e 36% em 'area' (106/297); a correta é o número 'limpo' e realista (2-15 cm), enquanto os distratores são potências de 10 acima/abaixo (0,03 cm; 1.500 cm...). O aluno acerta sem calcular escolhendo o menor/mais plausível.",
-   "Em 'mapa' os distratores são sempre m×10^k com casas decimais; sugerir também distratores de mesma ordem de grandeza (ex.: D/E sem converter, E/D) ou ao menos tornar o conjunto menos monotônico."
+   "Pista de formato NAO corrigida: correta estritamente mais curta em 78% das questoes do modo 'mapa' (115/147), 51% em 'real' (80/156), 35% em 'area' (54/152); distratores seguem sendo so potencias de 10 da correta (0,03 cm; 1.500 cm), o numero 'limpo' e o menor.",
+   "Modo 'denom': pool so com deslocamentos de 10^k e nunca ha correta no posto 0 (so 2 distratores maiores possiveis); distratores de mesma ordem de grandeza (E/D, D*E, sem converter) continuam ausentes."
   ]
  },
  "horas_extras_noturno": {
@@ -1589,16 +1557,12 @@
   "pendencias": []
  },
  "quociente_eleitoral": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "09b797ca0f6b",
   "esquema_hash": 2,
-  "parecer": "corrigir",
+  "parecer": "certificar",
   "capacidade": "alta",
-  "pendencias": [
-   "Redação defeituosa no modo 'qp': 'quociente eleitoral com a fração desprezada a fração igual ou inferior a meio e arredondada...' (variável reg é inserida depois de 'com a fração'); frase agramatical/confusa.",
-   "Why impreciso: 'dividiu por vagas + 1 (divisor da regra das maiores médias)' - n+1 não é o divisor de maiores médias (que é cadeiras do partido + 1); erro atribuído ao aluno não é o que o valor representa.",
-   "Posto da correta fortemente previsível: ~46% das vezes é o 2º menor valor (postos 0/1/2/3 = 14/46/26/13%, chi2~69); passa no limiar frouxo (55%) do posto_numerico.py, mas ainda é pista."
-  ]
+  "pendencias": []
  },
  "ldb_carga_horaria": {
   "status": "ajustada_aguardando_nova_revisao",
@@ -1607,9 +1571,8 @@
   "parecer": "corrigir",
   "capacidade": "media",
   "pendencias": [
-   "Parâmetros irrealistas/contraditórios com a LDB: horas diárias de efetivo trabalho de 2,5-3,6 h (dias_minimos, fundamental) e 3,0-4,7 h (horas_faltantes) violam o art. 34 da LDB (jornada do ensino fundamental com pelo menos 4 h de trabalho efetivo, cache: ldb art:34) em 139 de 159 questões de fundamental.",
-   "No modo dias_minimos o resultado vai de 209 a 320 dias (75 de 193 acima de 260), mais do que os dias úteis possíveis num ano (~260); o ramo max(200, ...) nunca é o ativo (por_carga sempre > 200) - ramo morto que o enunciado/explicação sugere relevante.",
-   "Posto da correta pouco uniforme (posto 0=37%, posto 3=10%)."
+   "Posto da correta ainda enviesado (pendencia nao resolvida): posto 0 em 40% (241/600), posto 3 em 13%; em dias_faltantes a correta (3-20) nunca e a maior e fica sempre muito abaixo de dois distratores ~180-199 (posto 3 inexistente); em horas_faltantes posto 0 em 45%. Sugerir distratores menores/maiores para equilibrar.",
+   "(Corrigidos e confirmados: jornada 4,0-5,0 h conforme art.34; dias_minimos 209-250 <= 260; sem ramo morto; art.24 I Lei 14.945/2024 800/1000 h e 200 dias conferido no cache.)"
   ]
  },
  "ponto_pedido_seguranca": {
@@ -1621,25 +1584,19 @@
   "pendencias": []
  },
  "cdb_ir_regressivo": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "c7d998ddf385",
   "esquema_hash": 2,
-  "parecer": "corrigir",
+  "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": [
-   "Distrator irreal: 'descontou, além do IR, uma taxa fictícia de 2,25% sobre o líquido' - o próprio why admite que não é erro real de raciocínio; deve ser trocado por erro verdadeiro (ex.: aplicar IOF, usar rendimento a.a. sem proporcionalizar, aplicar alíquota na faixa errada por contar dias).",
-   "Posto da correta enviesado para o maior valor (posto 3 = 34%, posto 0 = 12%), pois 'ignorou o IR' e outras alíquotas ficam sempre acima/abaixo em bloco."
-  ]
+  "pendencias": []
  },
  "oee_equipamento": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "a38b4160b24b",
   "esquema_hash": 2,
-  "parecer": "corrigir",
+  "parecer": "certificar",
   "capacidade": "alta",
-  "pendencias": [
-   "Parâmetros irreais para 'linha de envase': tempo de ciclo ideal de 1,0-3,0 min/unidade e só ~200-400 unidades por turno (linhas de envase produzem várias unidades por segundo); idem pouco realista para 'máquina de embalagem'.",
-   "Distratores derivam da correta já arredondada (c*Q/100 etc.), divergindo até 0,009 do valor exato do erro descrito - trivial."
-  ]
+  "pendencias": []
  }
 }

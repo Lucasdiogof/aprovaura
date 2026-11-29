@@ -107,11 +107,11 @@ def fam_ctn_juros_prescricao(r):
         if modo == "juros":
             P = r.randrange(2000, 30001, 500); m = r.randint(3, 24); c = round(P * 0.01 * m, 2)
             pool = [(round(P * (1.01 ** m - 1), 2), "capitalizou os juros (juros compostos), embora o enunciado peça juros simples"), (round(P * 0.01 * m / 12, 2), "tratou 1% como taxa anual"), (round(P * 0.01, 2), "aplicou 1% uma única vez, sem multiplicar pelos meses"),
-                    (round(P + c, 2), "informou o montante em vez dos juros"), (round(P * 0.005 * m, 2), "usou 0,5% ao mês em vez de 1%"), (round(P * 0.02 * m, 2), "usou 2% ao mês (confundiu com o percentual da multa de mora)"), (round(c + P * 0.02, 2), "somou ao resultado uma multa de mora de 2%, que o enunciado exclui")]
+                    (round(P + c, 2), "informou o montante em vez dos juros"), (round(P * 0.005 * m, 2), "usou 0,5% ao mês em vez de 1%"), (round(P * 0.02 * m, 2), "usou 2% ao mês em vez de 1%"), (round(c + P * 0.02, 2), "somou ao resultado um acréscimo de 2% sobre o principal, que o enunciado exclui")]
         else:
             Y = r.randint(2018, 2023); m1 = r.randint(1, 12); e = r.randint(6, 30); t = (Y * 12 + m1 - 1) + e; Y2, m2 = t // 12, t % 12 + 1; c = 60 - e
-            pool = [(36 - e, "usou prazo de 3 anos"), (24 - e, "usou prazo de 2 anos"), (12 - e, "usou prazo de 1 ano"), (e, "informou os meses já decorridos"), (120 - e, "usou o prazo de 10 anos (confundiu com outro ramo do direito)"),
-                    (72 - e, "usou 6 anos (contagem a partir do exercício seguinte, regra da decadência do art. 173, I)"), (240 - e, "usou o antigo prazo vintenário (20 anos)"), (60, "não descontou o tempo já decorrido"), (60 + e, "somou o tempo decorrido ao prazo")]
+            pool = [(36 - e, "usou prazo de 3 anos"), (24 - e, "usou prazo de 2 anos"), (12 - e, "usou prazo de 1 ano"), (e, "informou os meses já decorridos"), (120 - e, "usou prazo de 10 anos em vez de 5"),
+                    (72 - e, "usou prazo de 6 anos em vez de 5"), (240 - e, "usou prazo de 20 anos em vez de 5"), (60, "não descontou o tempo já decorrido"), (60 + e, "somou o tempo decorrido ao prazo")]
         ds = _sorteia(r, c, pool)
         if ds: break
     if modo == "juros":
@@ -139,7 +139,7 @@ def fam_quociente_eleitoral(r):
             e = r.choice([0, 1, n // 2, n // 2 + 1, n - 1]) if r.random() < 0.6 else r.randint(0, n - 1)
             V = n * f + e; p = r.randint(4, min(12, n - 2)); Z = round(V * r.choice([0.05, 0.08, 0.1, 0.15]))
             c = _q106(V, n)
-            ds = _sorteia(r, c, [(_q106(V, n + 1), "dividiu por vagas + 1 (divisor da regra das maiores médias)"), (_q106(V - Z, n), "descontou novamente os votos nulos dos votos válidos"), (_q106(V, n + p), "somou o número de partidos às vagas no divisor"),
+            ds = _sorteia(r, c, [(_q106(V, n + 1), "dividiu por vagas + 1"), (_q106(V - Z, n), "descontou novamente os votos nulos dos votos válidos"), (_q106(V, n + p), "somou o número de partidos às vagas no divisor"),
                                  (_q106(V, 2 * n), "dividiu pelo dobro das vagas (contou titulares e suplentes)"), (_q106(V, max(1, n // 2)), "dividiu pela metade das vagas"), (_q106(V + Z, n), "incluiu os votos nulos no numerador (a lei usa os votos válidos)"), (_q106(V, p), "dividiu pelo número de partidos em vez do número de vagas"), (_q106(V, n - 1), "dividiu por vagas − 1")])
         else:
             f = r.randint(15000, 60000); frac_alta = r.choice([True, False]); e = r.randint(n // 2 + 1, n - 1) if frac_alta else r.randint(1, n // 2)
@@ -151,12 +151,12 @@ def fam_quociente_eleitoral(r):
                                  (-(-Vp // qe), "arredondou o quociente partidário sempre para cima"), (_q106(Vp, qe), "arredondou o quociente partidário em vez de desprezar a fração"), (Vp // _q106(V, n + 1), "usou vagas + 1 no divisor do quociente eleitoral"),
                                  (int(Vp / (0.8 * qe)), "usou 80% do quociente eleitoral como divisor (condição de participação nas sobras)")])
         if ds: break
-    reg = "desprezada a fração igual ou inferior a meio e arredondada para um a fração superior a meio"
+    reg = "desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio"
     if modo == "qe":
         return D(f"Em eleição proporcional para {orgao} com {n} vagas, foram apurados {BR(V, 0)} votos válidos e {BR(Z, 0)} votos nulos, e disputaram {p} partidos. Segundo o Código Eleitoral (art. 106), o quociente eleitoral é o número de votos válidos dividido pelo de lugares a preencher, {reg}. Qual é o quociente eleitoral?", c, N, ds,
                  f"Art. 106: quociente eleitoral = votos válidos / lugares a preencher, desprezada a fração se igual ou inferior a meio e equivalente a um se superior: {BR(V, 0)}/{n} = {BR(V / n, 4)} → {BR(c, 0)}.", "medio",
                  cd(f"V={V}; n={n}", "from fractions import Fraction", "q=Fraction(V,n); base=q.numerator//q.denominator", "correta=base+(1 if q-base>Fraction(1,2) else 0)", "valores=[VALS]"))
-    return D(f"Em eleição proporcional para {orgao} com {n} vagas, foram apurados {BR(V, 0)} votos válidos e {BR(Z, 0)} votos nulos. Um partido obteve {BR(Vp, 0)} votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral com a fração {reg}; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?", c, N, ds,
+    return D(f"Em eleição proporcional para {orgao} com {n} vagas, foram apurados {BR(V, 0)} votos válidos e {BR(Z, 0)} votos nulos. Um partido obteve {BR(Vp, 0)} votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral calculado {reg}; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?", c, N, ds,
              f"Art. 106: QE = {BR(V, 0)}/{n} = {BR(V / n, 4)} → {BR(qe, 0)} (fração acima de meio vale um; igual ou inferior é desprezada). Art. 107: QP = {BR(Vp, 0)}/{BR(qe, 0)} = {BR(Vp / qe, 4)}, desprezada a fração = {c}.", "dificil",
              cd(f"V={V}; n={n}; Vp={Vp}", "from fractions import Fraction", "q=Fraction(V,n); base=q.numerator//q.denominator", "qe=base+(1 if q-base>Fraction(1,2) else 0)", "correta=Vp//qe", "valores=[VALS]"))
 
@@ -209,12 +209,13 @@ def fam_prazo_dias_uteis(r):
             d0 = datetime.date(2025, 1, 6) + datetime.timedelta(days=r.randrange(0, 700))
             if d0.weekday() < 5: break
         w = d0.weekday(); n = r.choice([5, 8, 10, 12, 15, 20, 30]); c = _venc(w, n)
+        if any((m, dd) >= (12, 20) or (m, dd) <= (1, 20) for m, dd in ((x.month, x.day) for x in (d0 + datetime.timedelta(days=k) for k in range(c + 1)))): continue  # CPC art. 220: recesso 20/12-20/01 suspende o prazo
         ds = _sorteia(r, c, [(n, "contou os dias úteis como se fossem dias corridos"), (_venc(w, n, 6), "contou o sábado como dia útil"), (_venc(w, n, 5, True), "incluiu o dia da publicação na contagem"), (n + 2 * (n // 5), "somou apenas 2 dias de fim de semana por semana completa, ignorando o dia da semana inicial"),
                              (_venc(w, n + 1), "contou um dia útil a mais (incluiu o dia seguinte ao vencimento)"), (_venc(w, 2 * n), "aplicou prazo em dobro (arts. 180, 183 e 186 do CPC), inaplicável ao caso"),
                              (7 * -(-n // 5), "tratou cada bloco de 5 dias úteis como uma semana de 7 dias corridos, arredondando para cima"), (n + 2 * (n // 5 + 1), "somou 2 dias de fim de semana por semana, inclusive a incompleta")])
         if ds: break
-    ato = r.choice(["a decisão foi publicada", "o advogado foi intimado da sentença", "a parte foi intimada do despacho"]); prazo = r.choice(["prazo para manifestação", "prazo para cumprimento", "prazo para apresentar a petição", "prazo para recurso", "prazo para emendar a inicial"])
-    return D(f"No processo civil, {ato} em {d0.strftime('%d/%m/%Y')}, uma {DIAS[w]} (dia útil, considerado o dia da publicação). O juiz fixou {prazo} de {n} dias. Considere que não há feriados, que sábados e domingos não são dias úteis e que o prazo vence em dia útil. Quantos dias corridos, contados da data da publicação, decorrem até o último dia do prazo (inclusive)?", c, _dias, ds,
+    ato = r.choice(["a decisão foi publicada", "o advogado foi intimado da sentença", "a parte foi intimada do despacho"]); prazo = r.choice(["prazo para manifestação", "prazo para cumprimento", "prazo para apresentar a petição", "prazo para juntar documentos"])
+    return D(f"No processo civil, {ato} em {d0.strftime('%d/%m/%Y')}, uma {DIAS[w]} (dia útil, considerado o dia da publicação). O juiz fixou {prazo} de {n} dias. Considere que não há feriados nem suspensão de prazos, que sábados e domingos não são dias úteis e que o prazo vence em dia útil. Quantos dias corridos, contados da data da publicação, decorrem até o último dia do prazo (inclusive)?", c, _dias, ds,
              f"CPC, art. 219: contam-se somente os dias úteis; art. 224: exclui-se o dia do começo (a contagem começa no primeiro dia útil seguinte) e inclui-se o do vencimento. O {n}º dia útil depois de {DIAS[w]} cai {c} dias corridos após a publicação.", "dificil",
              cd(f"w={w}; n={n}", "t=w+n", "correta=(t//5)*7+(t%5)-w", "valores=[VALS]"))
 
@@ -231,15 +232,15 @@ def fam_ldb_carga_horaria(r):
             ds = _sorteia(r, c, [(200 - D_, "não descontou os dias reservados aos exames finais"), (E, "informou apenas os dias de exames finais"), (ef, "informou os dias efetivos, e não os que faltam para 200"), (D_, "informou os dias de calendário, e não os que faltam"),
                                  (c + 20, "usou 220 dias como mínimo"), (c + E, "somou novamente os dias de exames ao que faltava")])
         elif modo == "horas_faltantes":
-            d = r.randint(150, 199); hx = r.randint(30, 50); h = hx / 10; tot = d * hx / 10
+            d = r.randint(150, 199); hx = r.randint(40, 50); h = hx / 10; tot = d * hx / 10
             if tot >= C: continue
             c = round(C - tot, 2)
-            pool = [(tot, "informou as horas já cumpridas"), (float(C), "informou a carga mínima, sem descontar as horas cumpridas"), (round(C + tot, 2), "somou as horas cumpridas à carga mínima em vez de subtrair"), (round(C - 200 * h, 2), "tomou 200 dias, e não os dias efetivamente cumpridos, como já realizados"),
+            pool = [(tot, "informou as horas já cumpridas"), (float(C), "informou a carga mínima, sem descontar as horas cumpridas"), (round(C + tot, 2), "somou as horas cumpridas à carga mínima em vez de subtrair"), (round(C - d * (h + 0.5), 2), "somou 30 minutos de recreio às horas diárias de efetivo trabalho"), (round(C - 200 * h, 2), "tomou 200 dias, e não os dias efetivamente cumpridos, como já realizados"),
                     (round(Co - tot, 2), f"usou a carga mínima da outra etapa da educação básica ({BR(Co, 0)} h)")]
             if hx % 10: pool += [(round(C - d * math.ceil(h), 2), "arredondou para cima as horas diárias"), (round(C - d * math.floor(h), 2), "desprezou a fração de hora diária")]
             ds = _sorteia(r, c, pool)
         else:
-            hx = r.randint(25, 36) if C == 800 else r.randint(35, 48); h = hx / 10; c = -(-C * 10 // hx)
+            etapa, C = "ensino médio", 1000; Co = 800; hx = r.randint(40, 48); h = hx / 10; c = -(-C * 10 // hx)
             ds = _sorteia(r, c, [(200, "considerou apenas o mínimo de 200 dias"), (-(-C * 10 // (hx + 5)), "somou 30 minutos de recreio às horas diárias de efetivo trabalho"), (-(-Co * 10 // hx), f"usou a carga mínima da outra etapa ({BR(Co, 0)} h)"),
                                  (-(-C * 10 // (hx - 5)), "descontou 30 minutos de recreio das horas diárias, que já eram de efetivo trabalho"), (-(-C * 12 // hx), "converteu a carga em horas-aula de 50 minutos (multiplicou por 60/50)"), (c + 200, "somou o mínimo de 200 dias ao total de dias pela carga")])
         if ds: break
@@ -252,8 +253,8 @@ def fam_ldb_carga_horaria(r):
         return D(f"{pre} {esc} de {etapa} cumpriu {d} dias de efetivo trabalho escolar, com {BR(h, 1)} horas de trabalho escolar por dia. Quantas horas ainda faltam para a carga horária mínima anual?", c, _fm("horas"), ds, f"{L} Cumpridas = {d}·{BR(h, 1)} = {BR(tot)} h; faltam {BR(C, 0)} − {BR(tot)} = {BR(c)} h.", "medio",
                  cd(f"d={d}; h={h}; C={C}", "correta=round(C-d*h,2)", "valores=[VALS]"))
     return D(f"{pre} {esc} de {etapa} programa {BR(h, 1)} horas de efetivo trabalho escolar por dia. Qual é o número mínimo de dias letivos de efetivo trabalho necessário para cumprir, ao mesmo tempo, a carga horária mínima anual e o mínimo de dias?", c, _dias, ds,
-             f"{L} Pela carga: {BR(C, 0)}/{BR(h, 1)} = {BR(C / h, 2)} → {c} dias; o maior entre esse valor e 200 é {c}.", "dificil",
-             cd(f"C={C}; h={h}", "import math", "por_carga=math.ceil(C/h-1e-9)", "correta=max(200,por_carga)", "valores=[VALS]"))
+             f"{L} Pela carga: {BR(C, 0)}/{BR(h, 1)} = {BR(C / h, 2)} → {c} dias, valor acima do mínimo de 200 dias, que portanto não é o limite que prevalece.", "dificil",
+             cd(f"C={C}; h={h}", "import math", "por_carga=math.ceil(C/h-1e-9)", "correta=por_carga", "valores=[VALS]"))
 
 
 # 8) Lei 8.213/91, art. 24 e 25 (carência: 12 / 180 / 10 / 24 contribuições) e art. 142 (tabela de transição da carência da aposentadoria por idade; ano = ano em que completou a idade)
@@ -262,7 +263,7 @@ _BEN = [("Um segurado {p} do RGPS requer o benefício de incapacidade temporári
         ("Um segurado {p} do RGPS requer a aposentadoria por idade e comprova {x} contribuições mensais.", 180, "II"),
         ("Um segurado {p} do RGPS requer a aposentadoria especial e comprova {x} contribuições mensais.", 180, "II"),
         ("Uma segurada contribuinte individual do RGPS requer o salário-maternidade e comprova {x} contribuições mensais.", 10, "III"),
-        ("O segurado {p} do RGPS foi recolhido à prisão e seus dependentes requerem o auxílio-reclusão; ele comprova {x} contribuições mensais.", 24, "IV")]
+        ("O segurado {p} do RGPS foi recolhido à prisão e seus dependentes requerem o auxílio-reclusão (considere atendidos os demais requisitos); ele comprova {x} contribuições mensais.", 24, "IV")]
 _PERF = ["empregado", "contribuinte individual", "trabalhador avulso", "facultativo", "empregado doméstico"]
 
 
@@ -274,14 +275,15 @@ def fam_carencia_rgps(r):
         modo = r.choice(["geral", "geral", "transicao"]); p = r.choice(_PERF)
         if modo == "geral":
             tpl, req, inc = r.choice(_BEN); x = r.randint(1, req - 1) if req < 30 else r.randint(20, req - 2); c = req - x
+            if "especial" in tpl: p = r.choice(["empregado", "trabalhador avulso"])
             pool = [(req, "informou a carência total, sem descontar as contribuições já pagas"), (x, "informou as contribuições já pagas"), (req + x, "somou as contribuições pagas à carência exigida"),
-                    (req - 2 * x, "contou as contribuições pagas em dobro"), (req // 2 - x, "usou metade da carência, supondo carência reduzida")]
+                    (req - 2 * x, "contou as contribuições pagas em dobro"), (c - 12, "descontou 12 contribuições a mais do que o devido"), (c // 2, "considerou só metade da falta"), (req // 2 - x, "usou metade da carência, supondo carência reduzida")]
             for o in (10, 12, 24, 180):
                 if o != req: pool.append((o - x, f"usou a carência de {o} contribuições, própria de outro benefício"))
             for o in (120, 240, 300): pool.append((o - x, f"usou {o // 12} anos de contribuição ({o} meses) como carência"))
         else:
             y = r.randint(1991, 2010); req = _req142(y); x = r.randint(24, req - 8); c = req - x
-            pool = [(_req142(y - 1) - x, f"usou a carência do ano anterior ({y - 1}) da tabela do art. 142"), (_req142(y - 2) - x, f"usou a carência de {y - 2} da tabela do art. 142"), (60 - x, "usou a menor carência da tabela (60 meses)"), (x, "informou as contribuições já pagas"),
+            pool = [(_req142(y - 1) - x, f"usou a carência do ano anterior ({y - 1}) da tabela do art. 142"), (_req142(y - 2) - x, f"usou a carência de {y - 2} da tabela do art. 142"), (60 - x, "usou a menor carência da tabela (60 meses)"), (c - 12, "descontou 12 contribuições a mais do que o devido"), (c // 2, "considerou só metade da falta"), (x, "informou as contribuições já pagas"),
                     (_req142(y + 1) - x, f"usou a carência do ano seguinte ({y + 1}) da tabela do art. 142"), (_req142(y + 2) - x, f"usou a carência de {y + 2} da tabela do art. 142"), (180 - x, "aplicou a carência geral de 180 meses, ignorando a tabela de transição"),
                     (req, "informou a carência total, sem descontar as contribuições já pagas"), (req + x, "somou as contribuições pagas à carência exigida")]
         ds = _sorteia(r, c, pool)

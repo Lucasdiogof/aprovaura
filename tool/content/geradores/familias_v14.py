@@ -33,7 +33,7 @@ def _tres_posto(r, c, pool, tol=0.02, minimo=0):
 
 def fam_abc_faixa_valor(r):
     while True:
-        n = 8; qs = r.sample(range(100, 3000, 50), n); ps = [r.choice([2, 3.5, 5, 8, 12, 20, 45, 90, 150, 300]) for _ in range(n)]
+        n = 12; qs = r.sample(range(100, 3000, 50), n); ps = [r.choice([2, 3.5, 5, 8, 12, 20, 45]) for _ in range(n)]
         vs = [round(q * p, 2) for q, p in zip(qs, ps)]; tot = sum(vs); srt = sorted(vs, reverse=True)
         if len(set(vs)) < n: continue
         cum = 0; k = None; k_estrito = 0
@@ -50,8 +50,8 @@ def fam_abc_faixa_valor(r):
         k50 = next(i for i in range(1, n + 1) if sum(srt[:i]) / tot >= 0.5 - 1e-12)
         ds = _tres_posto(r, k, [(k_estrito, "contou só os itens cujo acumulado ainda ficava abaixo de 80%, sem incluir o que atinge o limite"), (k + 1, "incluiu um item a mais depois de já atingir os 80% do valor"),
                        (kq, "ordenou os itens pela quantidade consumida e não pelo valor anual"), (round(0.2 * n), "aplicou 20% sobre o número de itens, confundindo a regra 20/80 com a definição por valor acumulado"),
-                       (k70, "parou ao atingir 70% do valor acumulado, e não 80%"), (k90, "seguiu até acumular 90% do valor, limite da classe B"), (k50, "parou ao atingir metade do valor total"),
-                       (k + 2, "incluiu dois itens a mais depois de atingir os 80%"), (k - 2, "parou dois itens antes de atingir os 80%"), (n - 1, "contou todos os itens, exceto o de menor valor")], minimo=1)
+                       (k70, "parou ao atingir 70% do valor acumulado, e não 80%"), (k90, "seguiu até acumular 90% do valor, e não 80%"), (k50, "parou ao atingir metade do valor total"),
+                       (k + 2, "incluiu dois itens a mais depois de atingir os 80%"), (k - 2, "parou dois itens antes de atingir os 80%"), (k - 1, "parou um item antes de atingir os 80%"), (round(0.3 * n), "aplicou 30% sobre o número de itens, sem acumular valor"), (n - 1, "contou todos os itens, exceto o de menor valor")], minimo=1)
         if ds and k_estrito != k: break
     BRn = lambda x: BR(x, 2).rstrip("0").rstrip(",") if "," in BR(x, 2) else BR(x, 2)
     linhas = "; ".join(f"P{i + 1}: {BR(q, 0)} un. × R$ {BRn(p)}" for i, (q, p) in enumerate(zip(qs, ps)))
@@ -102,6 +102,7 @@ def fam_risco_auditoria(r):
     while True:
         modo = r.choice(["ra", "rd"]); RI = r.choice([50, 60, 70, 80, 90, 100]); RC = r.choice([40, 50, 60, 80]); RD = r.choice([10, 20, 25, 40, 50])
         RA = round(RI * RC * RD / 1e4, 2)
+        if modo == "ra" and RA > 10: continue
         if modo == "ra":
             c = RA; pool = [((RI + RC + RD) / 3, "calculou a média aritmética dos três riscos em vez de multiplicá-los"), (RI * RC / 100, "omitiu o risco de detecção do produto"), (RC * RD / 100, "omitiu o risco inerente do produto"), (float(min(RI, RC, RD)), "adotou o menor dos três riscos"),
                     (RA * RD / 100, "aplicou o risco de detecção em duplicidade (RI × RC × RD²)"), (RA * RC / 100, "aplicou o risco de controle em duplicidade (RI × RC² × RD)"), (RA * RI / 100, "aplicou o risco inerente em duplicidade (RI² × RC × RD)"), (RA / 3, "dividiu o produto por 3, confundindo-o com uma média")]
@@ -109,7 +110,7 @@ def fam_risco_auditoria(r):
             RA = r.choice([2, 4, 5, 8, 10]); c = round(RA * 1e4 / (RI * RC), 2)
             if c > 100: continue
             pool = [(RA * RI * RC / 1e4, "multiplicou o risco-alvo pelos demais em vez de isolar o risco de detecção"), (RA * 100 / RI, "ignorou o risco de controle ao isolar o risco de detecção"), (RA * 100 / RC, "ignorou o risco inerente ao isolar o risco de detecção"), (100 - RA, "tomou o complemento do risco de auditoria"),
-                    (RA * 100 / (RI + RC), "somou os riscos inerente e de controle em vez de multiplicá-los"), (RA * 100 / (RI * RC), "esqueceu de converter os percentuais ao dividir (escala errada)"), (c * RA / 100, "aplicou o risco de auditoria em duplicidade")]
+                    (RA * 100 / (RI + RC), "somou os riscos inerente e de controle em vez de multiplicá-los"), (RA * 100 / (RI * RC), "esqueceu de converter os percentuais ao dividir (escala errada)"), (c * RA / 100, "aplicou o risco de auditoria em duplicidade")] + [x for x in [(c * 100 / RC, "dividiu em duplicidade pelo risco de controle"), (c * 100 / RI, "dividiu em duplicidade pelo risco inerente"), (c * 1.5, "somou 50% de folga ao risco de detecção calculado")] if x[0] <= 100]
         ds = _tres_posto(r, c, pool)
         if ds: break
     ent = r.choice(["uma autarquia", "uma indústria de bebidas", "uma cooperativa de crédito", "uma rede de supermercados"])
@@ -128,7 +129,7 @@ def fam_cdb_ir_regressivo(r):
         if Fraction(C) * Fraction(str(g)) * (1000 - Fraction(str(a)) * 10) / 100000 * 100 % 1 == Fraction(1, 2): continue  # meio-centavo: round() do float e o do gerador divergiriam
         outras = [x for x in (22.5, 20, 17.5, 15) if x != a]
         pool = [(rend * (1 - x / 100), f"aplicou a alíquota de {BR(x, 1)}% de outra faixa de prazo") for x in outras] + [(rend, "ignorou o imposto de renda"), (rend - (C + rend) * a / 100, "aplicou o IR sobre o montante total, e não só sobre o rendimento"),
-                (rend * (1 - a / 100) ** 2, "descontou o IR duas vezes sobre o rendimento"), (rend * (1 - 2 * a / 100), "aplicou o dobro da alíquota da faixa"), (rend * (1 - a / 100) * (1 - 0.0225), "descontou, além do IR, uma taxa fictícia de 2,25% sobre o líquido")]
+                (rend * (1 - a / 100) ** 2, "descontou o IR duas vezes sobre o rendimento"), (rend * (1 - 2 * a / 100), "aplicou o dobro da alíquota da faixa"), (C * (g - a) / 100, "subtraiu a alíquota (em pontos) da taxa bruta, em vez de aplicá-la sobre o rendimento"), (rend * (1 + a / 100), "somou o imposto ao rendimento em vez de deduzi-lo")]
         ds = _tres_posto(r, c, pool)
         if ds: break
     return D(f"Um investidor aplica R$ {BR(C, 0)} em um CDB e resgata no vencimento, após {dias} dias, com rendimento bruto de {BR(g)}% no período. O IR incide só sobre o rendimento, pela tabela regressiva: até 180 dias, 22,5%; de 181 a 360 dias, 20%; de 361 a 720 dias, 17,5%; acima de 720 dias, 15%. Qual é o rendimento líquido, em reais?",
@@ -140,11 +141,11 @@ def fam_superavit_financeiro(r):
     while True:
         PF = r.randrange(100, 701, 50); AF = PF + r.randrange(150, 651, 50); AP = r.randrange(300, 1801, 100); PP = r.randrange(50, 451, 50); c = AF - PF
         ds = _tres_posto(r, c, [(AF + AP - PF - PP, "calculou o saldo patrimonial (todo o ativo menos todo o passivo)"), (AF - PF - PP, "deduziu também o passivo permanente"), (AF + AP - PF, "somou o ativo permanente ao financeiro"), (AF - PP, "confundiu o passivo financeiro com o permanente"),
-                       (AF - 2 * PF, "deduziu o passivo financeiro em duplicidade"), (AF - PF + PP, "somou o passivo permanente ao superávit"), (AF - PF - PP / 2, "deduziu metade do passivo permanente")])
+                       (AF - 2 * PF, "deduziu o passivo financeiro em duplicidade"), (AF - PF + PP, "somou o passivo permanente ao superávit"), (AF - PF - PP / 2, "deduziu metade do passivo permanente"), (AF + PF, "somou o passivo financeiro ao ativo financeiro"), (AF, "ignorou o passivo financeiro"), (AF + AP, "tomou todo o ativo, sem deduzir passivos")], minimo=1)
         if ds: break
-    ent = r.choice(["o Estado", "o Município", "a União", "uma autarquia federal"])
-    return D(f"No balanço patrimonial do exercício anterior, {ent} apresenta (em R$ mil): ativo financeiro {BR(AF, 0)}, ativo permanente {BR(AP, 0)}, passivo financeiro {BR(PF, 0)} e passivo permanente {BR(PP, 0)}. Conforme a Lei 4.320/1964, art. 43, § 2º, qual é o superávit financeiro disponível como fonte para abertura de crédito adicional, em R$ mil? (Desconsidere créditos adicionais transferidos e operações de crédito vinculadas.)",
-             c, lambda v: f"R$ {N(v)} mil", ds, f"Superávit financeiro = ativo financeiro − passivo financeiro = {AF} − {PF} = {c}.", "medio",
+    ent, un = r.choice([("o Estado", "milhões"), ("o Distrito Federal", "milhões"), ("o Município", "mil"), ("uma autarquia municipal", "mil")])
+    return D(f"No balanço patrimonial do exercício anterior, {ent} apresenta (em R$ {un}): ativo financeiro {BR(AF, 0)}, ativo permanente {BR(AP, 0)}, passivo financeiro {BR(PF, 0)} e passivo permanente {BR(PP, 0)}. Conforme a Lei 4.320/1964, art. 43, § 2º, qual é o superávit financeiro disponível como fonte para abertura de crédito adicional, em R$ {un}? (Desconsidere créditos adicionais transferidos e operações de crédito vinculadas.)",
+             c, lambda v: f"R$ {N(v)} {un}", ds, f"Superávit financeiro = ativo financeiro − passivo financeiro = {AF} − {PF} = {c}.", "medio",
              cd(f"af={AF}; pf={PF}; ap={AP}; pp={PP}", "correta=af-pf", "valores=[VALS]"))
 
 
@@ -166,17 +167,17 @@ def fam_excesso_arrecadacao(r):
 
 def fam_oee_equipamento(r):
     while True:
-        T = r.choice([420, 450, 480, 540]); par = r.randrange(30, 121, 10); op = T - par; ci = r.choice([1.0, 1.2, 1.5, 2.0, 2.5, 3.0]); prod = int(op / ci * r.choice([0.80, 0.85, 0.90, 0.95]))
-        boas = int(prod * r.choice([0.90, 0.94, 0.96, 0.98])); c = round(ci * boas / T * 100, 2)
-        if abs(Fraction(str(ci)) * boas / T * 10000 % 1 - Fraction(1, 2)) < Fraction(1, 10**6): continue  # meio-centavo: arredondamento do float divergiria do codigo
-        A = op / T * 100; P = ci * prod / op * 100; Q = boas / prod * 100
+        mq, cis = r.choice([("uma linha de envase", [2, 2.5, 3, 4, 5]), ("uma injetora de plástico", [20, 25, 30, 40, 45]), ("uma prensa de estamparia", [6, 7.5, 10, 12]), ("uma máquina de embalagem", [3, 4, 5, 6])])
+        T = r.choice([420, 450, 480, 540]); par = r.randrange(30, 121, 10); op = T - par; ci = r.choice(cis); prod = int(op * 60 / ci * r.choice([0.80, 0.85, 0.90, 0.95]))
+        boas = int(prod * r.choice([0.90, 0.94, 0.96, 0.98])); c = round(ci * boas / (T * 60) * 100, 2)
+        if abs(Fraction(str(ci)) * boas / (T * 60) * 10000 % 1 - Fraction(1, 2)) < Fraction(1, 10**6): continue  # meio-centavo: arredondamento do float divergiria do codigo
+        A = op / T * 100; P = ci * prod / (op * 60) * 100; Q = boas / prod * 100
         ds = _tres_posto(r, c, [(c * Q / 100, "aplicou o índice de qualidade em duplicidade"), (c * A / 100, "aplicou a disponibilidade em duplicidade"), (c * P / 100, "aplicou o desempenho em duplicidade"),
-                          (ci * prod / T * A * Q / 100, "calculou o desempenho sobre o turno inteiro, e não sobre o tempo em operação"), ((A + P + Q) / 3, "calculou a média aritmética dos três indicadores em vez do produto"), (P * Q / 100, "esqueceu a disponibilidade (paradas)"), (A * P / 100, "esqueceu o índice de qualidade (peças defeituosas)"), (A * Q / 100, "esqueceu o desempenho (velocidade abaixo do ciclo ideal)")], tol=0.03)
+                          (ci * prod / (60 * T) * A * Q / 100, "calculou o desempenho sobre o turno inteiro, e não sobre o tempo em operação"), ((A + P + Q) / 3, "calculou a média aritmética dos três indicadores em vez do produto"), (P * Q / 100, "esqueceu a disponibilidade (paradas)"), (A * P / 100, "esqueceu o índice de qualidade (peças defeituosas)"), (A * Q / 100, "esqueceu o desempenho (velocidade abaixo do ciclo ideal)")], tol=0.03)
         if ds: break
-    mq = r.choice(["uma linha de envase", "uma injetora de plástico", "uma prensa de estamparia", "uma máquina de embalagem"])
-    return D(f"Em um turno de {T} minutos, {mq} ficou parada {par} minutos. O tempo de ciclo ideal é de {BR(ci, 1)} min por unidade; foram produzidas {BR(prod, 0)} unidades, das quais {BR(boas, 0)} estavam conformes. Qual é o OEE (disponibilidade × desempenho × qualidade) do turno, em %?",
-             c, pct, ds, f"Disponibilidade = {op}/{T} = {BR(A)}%; desempenho = {BR(ci, 1)}·{prod}/{op} = {BR(P)}%; qualidade = {boas}/{prod} = {BR(Q)}%; OEE = {BR(c)}%.", "dificil",
-             cd(f"T={T}; par={par}; ci={ci}; prod={prod}; boas={boas}", "disp=(T-par)/T", "desemp=ci*prod/(T-par)", "qual=boas/prod", "correta=round(disp*desemp*qual*100,2)", "valores=[VALS]"))
+    return D(f"Em um turno de {T} minutos, {mq} ficou parada {par} minutos. O tempo de ciclo ideal é de {BR(ci, 1)} segundos por unidade; foram produzidas {BR(prod, 0)} unidades, das quais {BR(boas, 0)} estavam conformes. Qual é o OEE (disponibilidade × desempenho × qualidade) do turno, em %?",
+             c, pct, ds, f"Disponibilidade = {op}/{T} = {BR(A)}%; desempenho = {BR(ci, 1)}·{prod}/({op}·60) = {BR(P)}%; qualidade = {boas}/{prod} = {BR(Q)}%; OEE = {BR(c)}%.", "dificil",
+             cd(f"T={T}; par={par}; ci={ci}; prod={prod}; boas={boas}", "disp=(T-par)/T", "desemp=ci*prod/((T-par)*60)", "qual=boas/prod", "correta=round(disp*desemp*qual*100,2)", "valores=[VALS]"))
 
 
 FAMILIAS_V14 = {

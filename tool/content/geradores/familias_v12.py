@@ -49,7 +49,7 @@ def fam_genetica_dois_pares(r):
         esc = 100 if modo == "pct" else nasc
         pool = [(pa + pb, "somou as probabilidades de cada par em vez de multiplicá-las"), (pa, "considerou apenas o primeiro par de genes" if pa != pb else "considerou apenas um dos pares de genes (os dois têm a mesma probabilidade)"),
                 (pb if pb != pa else -1, "considerou apenas o segundo par de genes"), (1 - P, "informou a probabilidade do evento complementar"),
-                (sw(cr[0], tg[0]) * sw(cr[1], tg[1]), "trocou os fenótipos dominante e recessivo ao multiplicar"), (1 / 16, "contou uma única casa do quadrado de Punnett de 16 casas (1/16)"),
+                (sw(cr[0], tg[0]) * sw(cr[1], tg[1]), "trocou os fenótipos dominante e recessivo ao multiplicar"), (1 / 16, "contou uma única casa de um quadrado de Punnett de 16 casas" if cr[0][0] == cr[0][1] and cr[1][0] == cr[1][1] else "usou 1/16 como se todo cruzamento fosse di-híbrido × di-híbrido"), (pa + pb - P, "somou as probabilidades dos dois pares e subtraiu o produto (regra do 'ou' em vez do 'e')"), (P * 2, "contou em dobro as combinações favoráveis"),
                 (P / 2, "dividiu o produto das probabilidades por 2 (número de pares de genes)"), (pa * pa, "usou a probabilidade do primeiro par também para o segundo"), (pb * pb, "usou a probabilidade do segundo par também para o primeiro")]
         ds = _lim(r, [(v * esc, w) for v, w in pool], P * esc, teto=esc)
         if ds: break
@@ -58,11 +58,11 @@ def fam_genetica_dois_pares(r):
         return {"dom": trace[("dom", i)], "rec": trace[("rec", i)], "het": f"genótipo heterozigoto {g}"}[t]
     pais = f"{cr[0][0]}{cr[1][0]} × {cr[0][1]}{cr[1][1]}"
     alvo = f"{txt(cr[0], tg[0], 0)} e {txt(cr[1], tg[1], 1)}"
-    legenda = f"Em {org}, o alelo A determina {d1} e o alelo a, {r1}; o alelo B determina {d2} e o alelo b, {r2}. Os dois pares de genes têm segregação independente."
+    legenda = f"Em {org}, o alelo A (dominante) determina {d1} e o alelo a, {r1}; o alelo B (dominante) determina {d2} e o alelo b, {r2}; a dominância é completa. Os dois pares de genes têm segregação independente."
     if modo == "pct":
         q = f"{legenda} No cruzamento {pais}, qual é a probabilidade de um descendente apresentar {alvo}?"; c = round(P * 100, 2); f = lambda v: N(v) + "%"
     else:
-        q = f"{legenda} Do cruzamento {pais} nasceram {nasc} descendentes. Quantos, em média, são esperados com {alvo}?"; c = round(P * nasc, 2); f = lambda v: N(v) + " descendente(s)"
+        q = f"{legenda} Do cruzamento {pais} nasceram {nasc} descendentes. Quantos, em média, são esperados com {alvo}?"; c = round(P * nasc, 2); f = lambda v: N(v) + " descendentes"
     ds = [(round(v, 2), w) for v, w in ds]
     return D(q, c, f, ds, f"Para cada par, monta-se o quadrado de Punnett: P(1º par) = {N(pa)} e P(2º par) = {N(pb)}. Como os pares são independentes, multiplica-se: {N(pa)}·{N(pb)} = {BR(P, 4)}" + (f"; ×{nasc} = {N(P * nasc)}." if modo == "num" else f" = {N(P * 100)}%."),
              "medio", cd("import itertools", f"cr={cr}; tg={tg}; nasc={nasc}; modo='{modo}'",
@@ -94,18 +94,19 @@ def fam_hw_heterozigotos(r):
     else:
         enun = f"{base} Em uma cidade isolada com {N(pop)} habitantes dessa população, quantos portadores heterozigotos (assintomáticos) são esperados?"; c = round(het * pop, 2); f = lambda v: N(v) + " indivíduo(s)"
     ds = [(round(v, 2), w) for v, w in ds]
-    return D(enun, c, f, ds, f"q² = {BR(q2, 6)} → q = {BR(q, 2)}; p = 1 − q = {BR(1 - q, 2)}; heterozigotos = 2pq = 2·{BR(1 - q, 2)}·{BR(q, 2)} = {BR(het, 4)}" + (f" = {N(het * 100)}%." if modo == "pct" else f"; ×{N(pop)} = {N(het * pop)}."),
+    return D(enun, c, f, ds, f"q² = {BR(q2, 6)} → q = {BR(q, 3)}; p = 1 − q = {BR(1 - q, 3)}; heterozigotos = 2pq = 2·{BR(1 - q, 3)}·{BR(q, 3)} = {BR(het, 5)}" + (f" = {N(het * 100)}%." if modo == "pct" else f"; ×{N(pop)} = {N(het * pop)}."),
              "medio", cd(f"import math", f"q2={q2}; pop={pop}; modo='{modo}'", "q=math.sqrt(q2); p=1-q", "het=1-p**2-q**2", "correta=round(het*(100 if modo=='pct' else pop),2)", "valores=[VALS]"))
 
 
 # ---------- Educação Física: Karvonen ----------
-_ATLETAS = [("uma corredora amadora", 20, 55), ("um ciclista recreativo", 20, 62), ("um aluno do ensino médio em aula de Educação Física", 15, 18), ("uma pessoa iniciando um programa de caminhada", 30, 70),
-            ("um nadador de equipe escolar", 12, 17), ("uma professora que treina para uma meia maratona", 28, 55), ("um praticante de hidroginástica", 40, 75), ("um jogador de futsal em período de condicionamento", 16, 35)]
+_ATLETAS = [("uma corredora amadora", 20, 55, [60, 65, 70, 75, 80]), ("um ciclista recreativo", 20, 62, [60, 65, 70, 75]), ("um aluno do ensino médio em aula de Educação Física", 15, 18, [50, 60, 65, 70]),
+            ("uma pessoa iniciando um programa de caminhada", 30, 70, [50, 60, 65]), ("um nadador de equipe escolar", 12, 17, [60, 65, 70, 75, 80]), ("uma professora que treina para uma meia maratona", 28, 55, [65, 70, 75, 80, 85]),
+            ("um praticante de hidroginástica", 40, 75, [50, 60, 65]), ("um jogador de futsal em período de condicionamento", 16, 35, [65, 70, 75, 80, 85])]
 
 
 def fam_karvonen_fc_treino(r):
     while True:
-        ctx, a0, a1 = r.choice(_ATLETAS); idade = r.randint(a0, a1); rep = r.randint(52, 82); p = r.choice([50, 60, 65, 70, 75, 80, 85]); modo = r.choice(["alvo", "reserva"])
+        ctx, a0, a1, ps = r.choice(_ATLETAS); idade = r.randint(a0, a1); rep = r.randint(52, 82); p = r.choice(ps); modo = r.choice(["alvo", "reserva"])
         fmax = 220 - idade; res = fmax - rep; alvo = rep + res * p / 100
         if alvo != int(alvo): continue
         if modo == "alvo":
@@ -134,15 +135,16 @@ _AGRAVOS = {"dengue": (1000, 0.03, 0.3), "tuberculose": (100, 3, 8), "hansenías
             "leptospirose": (20, 5, 15), "meningite": (40, 5, 15), "sífilis adquirida": (150, None, None)}
 # crônico: (prevalência mín., máx. por 100 mil)
 _CRONICOS = {"hipertensão arterial em acompanhamento": (4000, 15000), "diabetes mellitus em acompanhamento": (1500, 6000), "tuberculose em tratamento": (15, 60), "hanseníase em tratamento": (5, 40)}
-_LUG = ["um município", "uma região de saúde", "um distrito sanitário", "uma cidade do interior", "um estado"]
+_LUG = ["um município", "uma região de saúde", "um distrito sanitário", "uma cidade do interior"]
 
 
 def fam_sus_indicadores(r):
     modo = r.choice(["incid", "prev", "letal", "infantil"]); lug = r.choice(_LUG)
     while True:
         P = r.choice([40000, 60000, 80000, 120000, 150000, 200000, 350000, 500000, 800000])
+        if lug == "uma região de saúde" and P < 120000: continue
         if modo == "incid":
-            ag = r.choice(list(_AGRAVOS)); bmax = int(P * _AGRAVOS[ag][0] / 1e5)
+            ag = r.choice(["tuberculose", "hanseníase", "sífilis adquirida"]); bmax = int(P * _AGRAVOS[ag][0] / 1e5)
             if bmax < 20: continue
             B = r.randint(max(5, bmax // 8), bmax); A = r.randint(5, max(6, B)); c = round(B / P * 1e5, 2); u = "por 100 mil habitantes"
             pool = [((A + B) / P * 1e5, "somou os casos já existentes aos novos (calculou a prevalência)"), (B / P * 1e3, "usou a base de 1.000 habitantes em vez de 100 mil"), (B / (A + B) * 100, "calculou a proporção de casos novos entre todos os casos"),
@@ -177,7 +179,7 @@ def fam_sus_indicadores(r):
             enun = f"Em {lug} com {N(P)} habitantes, nasceram {N(NV)} crianças vivas em um ano. No mesmo ano, ocorreram {On} óbitos de crianças com até 27 dias de vida e {Op} óbitos entre 28 dias e 11 meses. Qual é a taxa de mortalidade infantil, por mil nascidos vivos?"
             passos = f"Óbitos em menores de 1 ano = {On} + {Op} = {O}; TMI = {O}/{N(NV)}·1.000 = {BR(c)} por mil nascidos vivos."
             cod = cd(f"nv={NV}; neonatais={On}; pos_neonatais={Op}", "correta=round((neonatais+pos_neonatais)*1000/nv,2)", "valores=[VALS]")
-        ds = _lim(r, [(round(v, 2), w) for v, w in pool], c, minimo=0.005)
+        ds = _lim(r, [(round(v, 2), w) for v, w in pool], c, minimo=0.005, teto=100 if modo == "letal" else None)
         if ds: break
     return D(enun, c, _fm(u) if u != "%" else (lambda v: N(v) + "%"), ds, passos, "medio", cod)
 
@@ -208,7 +210,7 @@ def fam_densidade_crescimento_vegetativo(r):
             cod = cd(f"pop={pop}; area_ha={ha}", "area_km2=area_ha/100", "correta=round(pop/area_km2,2)", "valores=[VALS]")
         else:
             pop = r.choice([200000, 500000, 800000, 1200000, 2500000, 4000000]); nas = round(pop * r.choice([0.011, 0.013, 0.015, 0.018, 0.02, 0.022])); obi = round(pop * r.choice([0.004, 0.005, 0.006, 0.007, 0.008, 0.009]))
-            emi = r.randint(2000, 30000); imi = max(1000, emi + r.randint(-1000, 30000)); c = round((nas - obi) * 100 / pop, 3)
+            emi = round(pop * r.choice([0.001, 0.002, 0.003, 0.004])); imi = round(pop * r.choice([0.001, 0.002, 0.003, 0.005])); c = round((nas - obi) * 100 / pop, 3)
             if nas <= obi: continue
             pool = [((nas - obi + imi - emi) / pop * 100, "incluiu o saldo migratório (calculou o crescimento total)"), (nas / pop * 100, "usou apenas os nascimentos (taxa de natalidade)"), ((nas - obi) / pop * 1000, "usou a base de 1.000 (‰) mas apresentou como porcentagem"),
                     (obi / pop * 100, "usou apenas os óbitos (taxa de mortalidade)"), ((nas + obi) / pop * 100, "somou nascimentos e óbitos em vez de subtraí-los"), ((nas - obi) / pop, "informou a fração, sem multiplicar por 100")]
@@ -232,14 +234,16 @@ def fam_escala_cartografica(r):
         if modo == "real":
             c = round(m * E / 1e5, 2)
             pool = [(m * E / 1e3, "dividiu por 1.000, tratando 1 km como 1.000 cm"), (m * E / 100, "dividiu por 100 (converteu cm em m, e não em km)"), (m / E * 1e5, "dividiu pela escala em vez de multiplicar"), (m * E / 1e4, "dividiu por 10.000, tratando 1 km como 10.000 cm"),
-                    (m * E / 1e6, "dividiu por 1.000.000, tratando 1 km como 1.000.000 cm"), (m * E / 1e7, "dividiu por 10.000.000, tratando 1 km como 10^7 cm")]
+                    (m * E / 1e6, "dividiu por 1.000.000, tratando 1 km como 1.000.000 cm"), (m * E / 1e7, "dividiu por 10.000.000, tratando 1 km como 10^7 cm"),
+                    (c * 1.609, "converteu km em milhas multiplicando por 1,609 em vez de dividir"), (c / 1.609, "converteu o resultado de km para milhas (÷ 1,609)")]
             enun = f"Em um mapa na escala 1:{N(E)}, duas cidades distam {N(m)} cm. Qual é a distância real entre elas, em km?"
             passos = f"Distância real = {N(m)} cm × {N(E)} = {N(m * E)} cm = {N(c)} km (1 km = 100.000 cm)."; f = _fm("km")
             cod = cd(f"E={E}; cm_mapa={m}", "cm_real=cm_mapa*E", "correta=round(cm_real/100000,2)", "valores=[VALS]")
         elif modo == "mapa":
             D_ = round(m * E / 1e5, 2); c = round(D_ * 1e5 / E, 2)
             pool = [(D_ * 1e3 / E, "converteu km em cm multiplicando por 1.000"), (D_ * 100 / E, "converteu km em cm multiplicando por 100"), (D_ * 1e6 / E, "converteu km em cm multiplicando por 1.000.000"), (D_ * 1e7 / E, "converteu km em cm multiplicando por 10.000.000"),
-                    (D_ * 1e4 / E, "converteu km em cm multiplicando por 10.000"), (D_ * E / 1e5, "multiplicou os km pela escala e dividiu por 100.000")]
+                    (D_ * 1e4 / E, "converteu km em cm multiplicando por 10.000"), (D_ * E / 1e5, "multiplicou os km pela escala e dividiu por 100.000"),
+                    (c * 2.54, "expressou o resultado como se estivesse em polegadas (× 2,54)"), (c / 2.54, "converteu o resultado de cm para polegadas (÷ 2,54)")]
             enun = f"Dois portos distam {N(D_)} km em linha reta. Em um mapa na escala 1:{N(E)}, qual será a distância entre eles, em cm?"
             passos = f"{N(D_)} km = {N(D_ * 1e5)} cm; distância no mapa = {N(D_ * 1e5)}/{N(E)} = {N(c)} cm."; f = _fm("cm")
             cod = cd(f"E={E}; km_real={D_}", "correta=round(km_real*100000/E,2)", "valores=[VALS]")
@@ -266,7 +270,7 @@ def fam_escala_cartografica(r):
 _REACOES = [("2 H₂ + O₂ → 2 H₂O", "H₂", 2, 2.0, "O₂", 1, 32.0, "H₂O", 2, 18.0), ("N₂ + 3 H₂ → 2 NH₃", "N₂", 1, 28.0, "H₂", 3, 2.0, "NH₃", 2, 17.0), ("CH₄ + 2 O₂ → CO₂ + 2 H₂O", "CH₄", 1, 16.0, "O₂", 2, 32.0, "CO₂", 1, 44.0),
             ("2 Mg + O₂ → 2 MgO", "Mg", 2, 24.0, "O₂", 1, 32.0, "MgO", 2, 40.0), ("4 Al + 3 O₂ → 2 Al₂O₃", "Al", 4, 27.0, "O₂", 3, 32.0, "Al₂O₃", 2, 102.0), ("C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O", "C₃H₈", 1, 44.0, "O₂", 5, 32.0, "CO₂", 3, 44.0),
             ("2 Na + Cl₂ → 2 NaCl", "Na", 2, 23.0, "Cl₂", 1, 71.0, "NaCl", 2, 58.5), ("S + O₂ → SO₂", "S", 1, 32.0, "O₂", 1, 32.0, "SO₂", 1, 64.0)]
-_CTX_Q = ["Em uma indústria", "Em um laboratório de ensino", "Em uma oficina de metalurgia", "Em um experimento de bancada", "Em uma planta piloto"]
+_CTX_Q = ["Em um sistema reacional fechado", "Em um experimento controlado", "Em um reator de bancada", "Em uma reação conduzida em laboratório", "Em um ensaio com reagentes puros"]
 
 
 def fam_reagente_limitante_massa(r):
@@ -278,11 +282,13 @@ def fam_reagente_limitante_massa(r):
         mA = a * xi * MA; mB = b * xi * f * MB  # A limita; B em excesso
         prod = p * xi * MP; sobra = mB - b * xi * MB
         if r.random() < .5: A, a, MA, B, b, MB, mA, mB = B, b, MB, A, a, MA, mB, mA
+        if any(abs(round(x, 2) - x) > 1e-9 or x > 500 for x in (mA, mB)): continue  # massa exibida = massa usada; porte de bancada
         nA, nB = mA / MA, mB / MB; lim_A = nA / a <= nB / b
         if modo == "prod":
             c = round(prod, 2); outro = max(nA / a, nB / b)
-            pool = [(outro * p * MP, "calculou a massa de produto a partir do reagente em excesso"), (min(nA, nB) * MP, "ignorou os coeficientes estequiométricos da equação"), (mA + mB, "somou as massas dos dois reagentes, ignorando o reagente em excesso"),
-                    (min(nA / a, nB / b) * MP, "esqueceu o coeficiente do produto (usou 1 mol de produto por mol de reação)"), (min(nA / a, nB / b) * p * MP * 2, "dobrou a quantidade de produto formada"), (min(nA / a, nB / b) * p * MP / 2, "tomou metade da quantidade de produto formada")]
+            pool = [(outro * p * MP, "calculou a massa de produto a partir do reagente em excesso"), (min(nA, nB) * MP, "ignorou os coeficientes estequiométricos da equação"), (mA + mB, "somou as massas dos dois reagentes, supondo que todo o reagente foi consumido"),
+                    (min(nA / a, nB / b) * MP, "esqueceu o coeficiente do produto (usou 1 mol de produto por mol de reação)"), (min(nA / a, nB / b) * p * MP * 2, "dobrou a quantidade de produto formada"), (min(nA / a, nB / b) * p * MP / 2, "tomou metade da quantidade de produto formada"),
+                    (min(nA / a, nB / b) * MP / p, "dividiu pelo coeficiente do produto em vez de multiplicar"), (min(nA, nB) * MP / p, "ignorou os coeficientes dos reagentes e dividiu pelo do produto"), (min(mA, mB) * MP / max(MA, MB), "relacionou as massas diretamente pela razão de massas molares, sem mols")]
         else:
             ex = B if lim_A else A; mex = mB if lim_A else mA; Mex = MB if lim_A else MA; cex = b if lim_A else a; mlim = mA if lim_A else mB; xl = min(nA / a, nB / b)
             c = round(sobra, 2); pool = [(mex, "informou a massa inicial do reagente em excesso"), (mex - xl * Mex, "ignorou o coeficiente do reagente em excesso ao calcular o consumo (consumiu apenas 1 mol dele por mol de reação)"), (prod, "informou a massa de produto formada"),
@@ -304,8 +310,8 @@ def fam_reagente_limitante_massa(r):
 
 # ---------- Física: colisão perfeitamente inelástica ----------
 # cena, unidade, massas plausíveis, velocidade máx. do 1º corpo, nomes
-_COLIS = [("Dois vagões de trem se acoplam após a colisão", "t", [20, 30, 40, 50, 60, 80], 12, ["o vagão A", "o vagão B"]), ("Dois carrinhos de laboratório ficam unidos após o choque", "kg", [1, 2, 3, 4, 5, 6, 8], 8, ["o carrinho 1", "o carrinho 2"]),
-          ("Dois patinadores se agarram no gelo", "kg", [50, 60, 70, 80, 90], 8, ["o primeiro patinador", "o segundo patinador"]), ("Dois blocos de massa de modelar colidem e permanecem colados", "kg", [1, 2, 3, 4, 5, 8, 10], 12, ["o bloco X", "o bloco Y"])]
+_COLIS = [("Dois vagões de trem se acoplam após a colisão", "t", [20, 30, 40, 50, 60, 80], 6, ["o vagão A", "o vagão B"]), ("Dois carrinhos de laboratório ficam unidos após o choque", "kg", [1, 2, 3, 4, 5, 6, 8], 4, ["o carrinho 1", "o carrinho 2"]),
+          ("Dois patinadores se agarram no gelo", "kg", [50, 60, 70, 80, 90], 5, ["o primeiro patinador", "o segundo patinador"]), ("Dois blocos de massa de modelar colidem e permanecem colados", "kg", [1, 2, 3, 4, 5, 8, 10], 5, ["o bloco X", "o bloco Y"])]
 
 
 def fam_colisao_inelastica_momento(r):
@@ -319,9 +325,9 @@ def fam_colisao_inelastica_momento(r):
         if v1 > vmax or (tipo == "mesmo" and v1 <= v2): continue
         c = float(V)
         pool = [((v1 + v2) / 2, "calculou a média aritmética das velocidades (desconsiderou as massas)"), (float(v1 if tipo == "parado" else v1 + sinal * v2), "usou a soma/diferença das velocidades sem dividir pela massa total"),
-                (m1 * v1 / m2, "dividiu a quantidade de movimento pela massa do corpo que estava parado" if tipo == "parado" else "dividiu a quantidade de movimento só pela massa do segundo corpo"), ((m1 * v1 + m2 * v2) / (m1 + m2), "somou as quantidades de movimento ignorando o sentido oposto"),
+                ((m1 * v1 + sinal * m2 * v2) / m2, "dividiu a quantidade de movimento pela massa do corpo que estava parado" if tipo == "parado" else "dividiu a quantidade de movimento total só pela massa do segundo corpo"), ((m1 * v1 + m2 * v2) / (m1 + m2), "somou as quantidades de movimento ignorando o sentido oposto"),
                 (v1 / 2, "supôs massas iguais e dividiu a velocidade por 2"), (float(v1), "manteve a velocidade inicial do primeiro corpo"), ((m2 * v1 + sinal * m1 * v2) / (m1 + m2), "trocou as massas dos dois corpos na conservação da quantidade de movimento"),
-                (v1 * math.sqrt(m1 / (m1 + m2)), "conservou a energia cinética em vez da quantidade de movimento"), (float(m1 * v1 + sinal * m2 * v2), "não dividiu a quantidade de movimento total pela massa do conjunto"), (m1 * v1 / (m1 + m2), "desconsiderou a quantidade de movimento do segundo corpo"),
+                (v1 * math.sqrt(m1 / (m1 + m2)) if tipo == "parado" else -1, "conservou a energia cinética em vez da quantidade de movimento"), (float(m1 * v1 + sinal * m2 * v2), "não dividiu a quantidade de movimento total pela massa do conjunto"), (m1 * v1 / (m1 + m2), "desconsiderou a quantidade de movimento do segundo corpo"),
                 ((m1 * v1 + sinal * m2 * v2) / (m1 * m2), "dividiu a quantidade de movimento total pelo produto das massas"), ((m1 * v1 + sinal * m2 * v2) / (2 * (m1 + m2)), "dividiu a quantidade de movimento pelo dobro da massa total (confundiu com a energia cinética, que tem o fator 1/2)"),
                 (v1 / (m1 + m2), "dividiu a velocidade (e não a quantidade de movimento) pela massa total")]
         ds = _lim(r, [(round(v, 2), w) for v, w in pool], c)
