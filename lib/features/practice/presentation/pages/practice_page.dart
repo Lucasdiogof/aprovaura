@@ -107,6 +107,7 @@ class _PracticePageState extends State<PracticePage> {
         child: LayoutBuilder(builder: (context, box) {
           // Mesma margem lateral do Início e do Perfil: a tela ocupa a largura toda.
           const side = AppSpacing.pageHorizontal;
+          final textScale = MediaQuery.textScalerOf(context).scale(1);
           return CustomScrollView(
           slivers: [
             SliverPadding(
@@ -136,11 +137,13 @@ class _PracticePageState extends State<PracticePage> {
             SliverPadding(
               padding: const EdgeInsets.fromLTRB(side, 0, side, 24),
               sliver: SliverGrid(
-                gridDelegate: const SliverGridDelegateWithMaxCrossAxisExtent(
-                  maxCrossAxisExtent: 280,
+                gridDelegate: SliverGridDelegateWithMaxCrossAxisExtent(
+                  // Large system fonts: one column, and a card tall enough
+                  // for the scaled text (the fixed part is icon + padding).
+                  maxCrossAxisExtent: textScale > 1.15 ? 600 : 280,
                   mainAxisSpacing: 12,
                   crossAxisSpacing: 12,
-                  mainAxisExtent: 152,
+                  mainAxisExtent: 70 + 90 * textScale,
                 ),
                 delegate: SliverChildBuilderDelegate(
                   // Redação is one of the subjects (last unless picked as

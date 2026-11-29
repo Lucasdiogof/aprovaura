@@ -151,7 +151,7 @@ class _SubjectTileState extends State<SubjectTile>
                   const SizedBox(height: 2),
                   Text(
                     widget.description,
-                    maxLines: 2,
+                    maxLines: 4,
                     overflow: TextOverflow.ellipsis,
                     style: TextStyle(fontSize: 12, color: colors.textSecondary),
                   ),
