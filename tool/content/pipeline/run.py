@@ -150,12 +150,14 @@ NUMERICAS = {"matematica", "matematica_financeira", "estatistica", "fisica", "qu
 
 def cmd_ingest_resolution(lote):
     qs = load(lote); ok = bad = sem = 0; reabrir = collections.defaultdict(list)
+    enchimento_analise = collections.Counter(" ".join(a.lower().split()[-4:]) for f in glob.glob(os.path.join(bdir(lote), "resolucao", "*_respostas.jsonl")) for r in read_jsonl(f) for a in (r.get("analise") or []) if isinstance(a, str))  # sufixo repetido = enchimento para atingir o mínimo
     for f in glob.glob(os.path.join(bdir(lote), "resolucao", "*_respostas.jsonl")):
         for r in read_jsonl(f):
             q = qs.get(r["id"])
             if not q or q["estado"] != "em_revisao": continue
             if EXIGE_EVIDENCIA:
                 eok, em = evidencia_ok(r, q)
+                if eok and any(enchimento_analise.get(" ".join(a.lower().split()[-4:]), 0) >= 5 for a in r["analise"]): eok, em = False, "analise_com_enchimento_repetido"
                 if not eok: sem += 1; q["resolucao_pendente"] = "evidencia_insuficiente:" + em; reabrir[os.path.basename(f)].append(q["id"]); continue
                 if any(d.get("tipo") in ("ambiguidade", "enunciado") for d in r["duvidas"]): r["ambigua"] = True  # dúvida estruturada de ambiguidade vale como ambígua
             q.pop("resolucao_pendente", None)

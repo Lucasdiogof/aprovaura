@@ -70,6 +70,9 @@ DOCS = [
     L("funag_revisao", "Manual de revisão de textos da FUNAG (wiki)", "https://funag.gov.br/manual/index.php?title=Manual_de_revis%C3%A3o_de_textos_da_FUNAG", forca="manual_oficial", tipo="manual", tipo_doc="manual", versao="wiki FUNAG"),
     L("mcasp_sintese_11", "Síntese de Alterações do MCASP 11ª Edição (Tesouro Nacional)", "https://thot-arquivos.tesouro.gov.br/publicacao-anexo/24160", forca="manual_oficial", tipo="manual", tipo_doc="manual", versao="MCASP 11ª ed., aplicável a 2025/2026 (Portarias STN/SOF 26/2024 e STN 2.016/2024)"),
     L("mcasp_manual_completo", "MCASP 11ª edição — texto integral (PDF do Tesouro Transparente)", "https://www.tesourotransparente.gov.br/publicacoes/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp/2025/26", forca="manual_oficial", tipo="manual", tipo_doc="manual", versao="11ª ed.", manual_somente=True, obs="a página só lista portarias e a síntese; o PDF integral não foi localizado por link direto: baixar manualmente (ver `fontes.py manual`)"),
+    L("anuario_fbsp_2024", "18º Anuário Brasileiro de Segurança Pública (FBSP, 2024)", "https://forumseguranca.org.br/wp-content/uploads/2024/07/anuario-2024.pdf", forca="referencia_academica", tipo="estatistica_oficial_ong", tipo_doc="manual", versao="18ª ed., 2024"),
+    L("anuario_fbsp_2023", "17º Anuário Brasileiro de Segurança Pública (FBSP, 2023)", "https://forumseguranca.org.br/wp-content/uploads/2023/07/anuario-2023.pdf", forca="referencia_academica", tipo="estatistica_oficial_ong", tipo_doc="manual", versao="17ª ed., 2023"),
+    L("atlas_violencia_2025", "Atlas da Violência 2025 (Ipea/FBSP) — repositório", "https://repositorio.ipea.gov.br/handle/11058/17165", forca="referencia_academica", tipo="publicacao_oficial", tipo_doc="manual", versao="2025 (ano-base 2023)", manual_somente=True, obs="PDF no repositório do Ipea: baixar manualmente (a página do repositório não expõe link direto estável)"),
     L("mcasp_pagina", "MCASP — página do Tesouro Nacional (índice das edições)", "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1",
       forca="manual_oficial", tipo="manual", tipo_doc="manual", versao="página-índice; identificar edição vigente no PDF"),
 ]
@@ -108,6 +111,7 @@ EXIG = {
     "legislacao_especifica": dict(dispensa="matéria-guarda-chuva: a exigência é por ato escolhido pelo plano da tarefa; declarar os atos no plano (sem lote sem plano)"),
     "gestao_escolar": dict(docs=["ldb", "pne"], cobertura={"gestão democrática": ["gestão democrática"]}),
     "redacao_oficial": dict(docs=["redacao_manual_cidades", "decreto12002"], cobertura={"pronomes de tratamento": ["pronomes de tratamento"], "ofício": ["ofício"], "exposição de motivos": ["exposição de motivos"], "fecho": ["fecho"]}),
+    "criminologia": dict(docs=["anuario_fbsp_2024", "anuario_fbsp_2023"], vigencia=False, cobertura={"estatísticas de violência": ["homicídios"], "política criminal": ["segurança pública"]}),
     "dir_militar": dict(docs=["cpm", "cppm", "estatuto_militares", "cf88"], cobertura={"crime militar": ["crime militar"], "processo penal militar": ["inquérito policial militar"], "estatuto": ["hierarquia"]}),
 }
 

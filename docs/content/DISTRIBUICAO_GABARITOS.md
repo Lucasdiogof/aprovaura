@@ -2,52 +2,52 @@
 
 Gerado por `python tool/content/pipeline/gabaritos.py`. Colunas A–D = % de respostas corretas na **visão exportada** (após `embaralhar.py`); "alertas (bruto)" mostra o estado autorado/gerado antes do embaralhamento. Esperado em amostras grandes: ≈25% cada. Grupos com n<40 só informam (sem alerta). Só questões com 4 alternativas entram nas tabelas; outras quantidades são tratadas por `embaralhar.py`.
 
-Questões analisadas: **8,343** (legado 2,609 + novas 5,734); por nº de alternativas: {4: 8343}.
+Questões analisadas: **8,458** (legado 2,609 + novas 5,849); por nº de alternativas: {4: 8458}.
 Questões dependentes de posição (não embaralhadas, sinalizadas): **5**.
 
 ### Acervo completo
 
 | Grupo | n (4 alt.) | A | B | C | D | χ² | correta+longa | alertas (bruto) | alertas (exportada) |
 |---|--:|--:|--:|--:|--:|--:|--:|---|---|
-| todas | 8343 | 25% | 25% | 24% | 25% | 5.0 | 33% | ciclo ABCD z=16.1, repetição z=-22.2, correta+longa 33% | correta+longa 33% |
+| todas | 8458 | 25% | 25% | 24% | 25% | 4.8 | 33% | ciclo ABCD z=16.0, repetição z=-22.3, correta+longa 33% | correta+longa 33% |
 
 ### Legado × novas
 
 | Grupo | n (4 alt.) | A | B | C | D | χ² | correta+longa | alertas (bruto) | alertas (exportada) |
 |---|--:|--:|--:|--:|--:|--:|--:|---|---|
-| novas | 5734 | 26% | 25% | 24% | 25% | 3.4 | 20% | ciclo ABCD z=19.5, repetição z=-27.0 | - |
+| novas | 5849 | 26% | 25% | 24% | 25% | 3.0 | 20% | ciclo ABCD z=19.3, repetição z=-27.1 | - |
 | legado | 2609 | 25% | 26% | 24% | 25% | 2.8 | 62% | correta+longa 62% | correta+longa 62% |
 
 ### Origem
 
 | Grupo | n (4 alt.) | A | B | C | D | χ² | correta+longa | alertas (bruto) | alertas (exportada) |
 |---|--:|--:|--:|--:|--:|--:|--:|---|---|
-| autoral | 4911 | 26% | 25% | 24% | 25% | 5.2 | 19% | ciclo ABCD z=18.3, repetição z=-25.9 | - |
+| autoral | 4932 | 26% | 25% | 24% | 25% | 5.0 | 19% | ciclo ABCD z=18.4, repetição z=-25.8 | - |
 | legado | 2609 | 25% | 26% | 24% | 25% | 2.8 | 62% | correta+longa 62% | correta+longa 62% |
-| autoral_baseada_em_referencias | 823 | 23% | 27% | 25% | 26% | 2.3 | 27% | ciclo ABCD z=6.6, repetição z=-7.8 | - |
+| autoral_baseada_em_referencias | 917 | 23% | 27% | 25% | 25% | 3.5 | 27% | ciclo ABCD z=6.0, repetição z=-8.3 | - |
 
 ### Dificuldade
 
 | Grupo | n (4 alt.) | A | B | C | D | χ² | correta+longa | alertas (bruto) | alertas (exportada) |
 |---|--:|--:|--:|--:|--:|--:|--:|---|---|
-| medio | 4199 | 26% | 25% | 25% | 25% | 0.7 | 32% | ciclo ABCD z=4.7, repetição z=-14.9, correta+longa 32% | correta+longa 32% |
-| facil | 2950 | 26% | 25% | 23% | 26% | 6.1 | 29% | ciclo ABCD z=13.2, repetição z=-11.1, correta+longa 29% | correta+longa 29% |
-| dificil | 1194 | 24% | 27% | 23% | 25% | 4.5 | 48% | correta+longa 48% | correta+longa 48% |
+| medio | 4274 | 25% | 25% | 25% | 25% | 0.4 | 32% | ciclo ABCD z=4.7, repetição z=-15.1, correta+longa 32% | correta+longa 32% |
+| facil | 2980 | 26% | 25% | 23% | 26% | 5.9 | 28% | ciclo ABCD z=13.2, repetição z=-10.9, correta+longa 28% | correta+longa 28% |
+| dificil | 1204 | 25% | 27% | 23% | 25% | 4.3 | 49% | correta+longa 49% | correta+longa 49% |
 
 ### Categoria
 
 | Grupo | n (4 alt.) | A | B | C | D | χ² | correta+longa | alertas (bruto) | alertas (exportada) |
 |---|--:|--:|--:|--:|--:|--:|--:|---|---|
-| concurso | 4469 | 25% | 25% | 24% | 25% | 1.7 | 20% | ciclo ABCD z=19.4, repetição z=-23.9 | - |
+| concurso | 4583 | 25% | 25% | 24% | 25% | 1.6 | 20% | ciclo ABCD z=19.2, repetição z=-24.1 | - |
 | (legado) | 2609 | 25% | 26% | 24% | 25% | 2.8 | 62% | correta+longa 62% | correta+longa 62% |
-| enem | 2257 | 26% | 25% | 25% | 24% | 1.4 | 19% | ciclo ABCD z=8.9, repetição z=-16.7 | - |
-| vestibular | 2106 | 25% | 25% | 25% | 25% | 0.1 | 20% | ciclo ABCD z=7.8, repetição z=-17.0 | - |
+| enem | 2285 | 26% | 25% | 25% | 24% | 1.3 | 19% | ciclo ABCD z=9.0, repetição z=-16.6 | - |
+| vestibular | 2138 | 25% | 25% | 25% | 25% | 0.0 | 20% | ciclo ABCD z=8.0, repetição z=-17.0 | - |
 
 ### Idioma
 
 | Grupo | n (4 alt.) | A | B | C | D | χ² | correta+longa | alertas (bruto) | alertas (exportada) |
 |---|--:|--:|--:|--:|--:|--:|--:|---|---|
-| pt-BR | 8235 | 25% | 25% | 24% | 25% | 5.3 | 33% | ciclo ABCD z=16.2, repetição z=-22.2, correta+longa 33% | correta+longa 33% |
+| pt-BR | 8350 | 25% | 25% | 24% | 25% | 5.1 | 33% | ciclo ABCD z=16.1, repetição z=-22.3, correta+longa 33% | correta+longa 33% |
 | es | 61 | 34% | 20% | 28% | 18% | 4.2 | 46% | correta+longa 46% | correta+longa 46% |
 | en | 47 | 21% | 32% | 28% | 19% | 1.9 | 36% | - | - |
 
@@ -65,10 +65,10 @@ Questões dependentes de posição (não embaralhadas, sinalizadas): **5**.
 | lote-0013 | 310 | 25% | 26% | 24% | 25% | 0.4 | 23% | repetição z=-8.4 | - |
 | lote-0001 | 291 | 26% | 25% | 28% | 20% | 3.9 | 20% | ciclo ABCD z=6.0, repetição z=-4.8 | - |
 | lote-0010 | 232 | 23% | 24% | 28% | 25% | 1.3 | 18% | repetição z=-7.1 | - |
+| lote-0015 | 197 | 18% | 31% | 27% | 24% | 6.8 | 28% | repetição z=-4.3 | - |
 | lote-0012 | 194 | 31% | 23% | 19% | 26% | 6.3 | 18% | ciclo ABCD z=-6.7, repetição z=-6.9 | - |
 | lote-0014 | 169 | 16% | 25% | 29% | 30% | 8.4 | 18% | repetição z=-6.1 | - |
 | lote-0016 | 124 | 24% | 28% | 24% | 23% | 0.7 | 23% | repetição z=-4.5 | - |
-| lote-0015 | 82 | 16% | 29% | 28% | 27% | 3.8 | 37% | repetição z=-3.7 | - |
 | lote-0007 | 74 | 32% | 20% | 24% | 23% | 2.4 | 16% | repetição z=-4.4 | - |
 | lote-0003 | 41 | 27% | 27% | 15% | 32% | 2.6 | 24% | ciclo ABCD z=5.8 | - |
 | lote-0004 _(amostra pequena)_ | 38 | 21% | 16% | 24% | 39% | 4.7 | 18% | - | - |
@@ -111,8 +111,10 @@ Questões dependentes de posição (não embaralhadas, sinalizadas): **5**.
 | dir_consumidor | 55 | 16% | 27% | 24% | 33% | 3.1 | 24% | - | - |
 | arquitetura_computadores | 54 | 26% | 24% | 22% | 28% | 0.4 | 24% | - | - |
 | dir_ambiental | 53 | 25% | 28% | 21% | 26% | 0.7 | 17% | - | - |
+| atualidades | 50 | 18% | 32% | 28% | 22% | 2.3 | 28% | - | - |
 | direitos_humanos | 47 | 21% | 26% | 19% | 34% | 2.4 | 15% | - | - |
 | pedagogia | 46 | 20% | 28% | 22% | 30% | 1.5 | 24% | - | - |
+| afo | 45 | 18% | 47% | 16% | 20% | 11.4 | 36% | - | - |
 | auditoria | 40 | 28% | 40% | 15% | 18% | 6.2 | 15% | - | - |
 | computacao_nuvem | 40 | 20% | 25% | 28% | 28% | 0.6 | 30% | - | - |
 | engenharia_software | 40 | 30% | 22% | 18% | 30% | 1.8 | 40% | - | - |
@@ -130,6 +132,7 @@ Questões dependentes de posição (não embaralhadas, sinalizadas): **5**.
 | legislacao_especifica _(amostra pequena)_ | 36 | 17% | 28% | 33% | 22% | 2.2 | 42% | - | - |
 | gestao_processos_qualidade _(amostra pequena)_ | 34 | 9% | 21% | 26% | 44% | 8.8 | 35% | - | - |
 | dir_empresarial _(amostra pequena)_ | 32 | 28% | 22% | 16% | 34% | 2.5 | 22% | - | - |
+| dir_proc_trabalho _(amostra pequena)_ | 32 | 28% | 25% | 19% | 28% | 0.8 | 16% | - | - |
 | educacao_inclusiva _(amostra pequena)_ | 32 | 31% | 31% | 22% | 16% | 2.2 | 16% | - | - |
 | dir_administrativo _(amostra pequena)_ | 31 | 32% | 13% | 29% | 26% | 2.7 | 16% | - | - |
 | saude_publica_sus _(amostra pequena)_ | 31 | 35% | 23% | 16% | 26% | 2.4 | 23% | - | - |
@@ -138,6 +141,7 @@ Questões dependentes de posição (não embaralhadas, sinalizadas): **5**.
 | legislacao_educacional _(amostra pequena)_ | 24 | 17% | 33% | 25% | 25% | 1.3 | 38% | - | - |
 | dir_eleitoral _(amostra pequena)_ | 24 | 17% | 29% | 21% | 33% | 1.7 | 33% | - | - |
 | dir_proc_penal _(amostra pequena)_ | 23 | 17% | 13% | 22% | 48% | 6.7 | 43% | - | - |
+| dir_internacional_publico _(amostra pequena)_ | 23 | 22% | 26% | 39% | 13% | 3.3 | 17% | - | - |
 | dir_penal _(amostra pequena)_ | 22 | 27% | 32% | 27% | 14% | 1.6 | 27% | - | - |
 | dir_civil _(amostra pequena)_ | 20 | 20% | 50% | 25% | 5% | 8.4 | 35% | - | - |
 | dir_tributario _(amostra pequena)_ | 19 | 21% | 21% | 26% | 32% | 0.6 | 32% | - | - |
@@ -145,12 +149,9 @@ Questões dependentes de posição (não embaralhadas, sinalizadas): **5**.
 | adm_geral _(amostra pequena)_ | 18 | 22% | 17% | 39% | 22% | 2.0 | 6% | - | - |
 | arquivologia _(amostra pequena)_ | 18 | 33% | 11% | 22% | 33% | 2.4 | 28% | - | - |
 | licitacoes_contratos _(amostra pequena)_ | 18 | 28% | 33% | 11% | 28% | 2.0 | 17% | - | - |
-| atualidades _(amostra pequena)_ | 17 | 29% | 18% | 29% | 24% | 0.6 | 41% | - | - |
-| afo _(amostra pequena)_ | 16 | 19% | 69% | 0% | 12% | 17.5 | 44% | - | - |
 | contabilidade_publica _(amostra pequena)_ | 14 | 21% | 14% | 29% | 36% | 1.4 | 21% | - | - |
 | etica_servico_publico _(amostra pequena)_ | 13 | 23% | 15% | 54% | 8% | 6.4 | 38% | - | - |
 | redacao_oficial _(amostra pequena)_ | 2 | 0% | 0% | 100% | 0% | 6.0 | 0% | - | - |
-| dir_proc_trabalho _(amostra pequena)_ | 2 | 0% | 0% | 50% | 50% | 2.0 | 0% | - | - |
 
 ### Família geradora
 

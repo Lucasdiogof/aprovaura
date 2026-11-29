@@ -1,6 +1,6 @@
 """Controles de qualidade determinísticos do pipeline de conteúdo (sem rede, sem custo).
 Cada função devolve (erros_duros, avisos). Erro duro => questão rejeitada com motivo."""
-import hashlib, json, os, re, subprocess, sys, tempfile, unicodedata
+import sys, hashlib, json, os, re, subprocess, sys, tempfile, unicodedata
 
 D = os.path.dirname(os.path.abspath(__file__))
 CONTENT = os.path.abspath(os.path.join(D, ".."))
@@ -61,7 +61,22 @@ CAT_MAP = {"E": "enem", "V": "vestibular", "C": "concurso"}
 
 def fontes_texto_oficial():
     s = json.load(open(os.path.join(CONTENT, "curriculum", "sources.json"), encoding="utf-8"))["sources"]
-    return {x["id"]: x for x in s}
+    d = {x["id"]: x for x in s}
+    try:  # documentos do cache local de fontes (fontes/registro.json): ids válidos em referencias[].fonte
+        for r in json.load(open(os.path.join(CONTENT, "fontes", "registro.json"), encoding="utf-8"))["documentos"]:
+            d.setdefault(r["id"], {"id": r["id"], "nome": r["titulo"], "url": r["url"], "uso": "texto_oficial" if r["forca"] != "projeto_artigos" else "referencia", "cache_local": True})
+    except OSError: pass
+    return d
+
+
+def _referencia_no_cache(r):
+    """Para fontes do cache local: o artigo/página citado existe no texto indexado? (None = não se aplica)."""
+    try:
+        sys.path.insert(0, os.path.join(CONTENT, "fontes")); import fontes as F
+        f = r.get("fonte"); m = re.search(r"[Aa]rt(?:igo)?s?\.?\s*(\d+)", r.get("citacao", ""))
+        if f not in F.reg() or F.reg()[f].get("tipo_doc") == "manual" or not m: return None
+        return bool(F.con().execute("select 1 from trechos where doc=? and ref=?", (f, f"art {m.group(1)}")).fetchone())
+    except Exception: return None
 
 
 def estrutura(q, mats=None, fontes=None):
@@ -105,6 +120,7 @@ def estrutura(q, mats=None, fontes=None):
             f = fontes.get(r.get("fonte"))
             if not f: e.append(f"referencia_fonte_desconhecida:{r.get('fonte')}")
             elif f["uso"] != "texto_oficial": w.append(f"fonte_nao_texto_oficial:{r.get('fonte')}")
+            if f and f.get("cache_local") and _referencia_no_cache(r) is False: e.append(f"referencia_inexistente_no_cache:{r.get('fonte')}:{r.get('citacao', '')[:40]}")
             if not re.search(r"(art|§|súmula|sumula|inciso|decreto|manual|item|cap)", r.get("citacao", ""), re.I): e.append("citacao_sem_dispositivo")
     if q["materia"] in MUTAVEIS and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(q.get("data_referencia", ""))): e.append("sem_data_referencia")
     if not q.get("explicacao") or not re.search(r"\b[A-Da-d]\)|alternativa\s+[A-Da-d]|letra\s+[A-Da-d]", q["explicacao"]): w.append("explicacao_nao_cita_alternativas")

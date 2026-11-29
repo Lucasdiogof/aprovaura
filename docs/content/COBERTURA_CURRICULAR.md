@@ -1,43 +1,44 @@
 # Cobertura curricular (gerada por `tool/content/pipeline/cobertura_curricular.py`)
 
-Fonte de verdade: contagem canônica (12035 questões únicas; aprovadas AUTOMATIZADAS = 5733: publicável + aguardando revisão humana). Nada publicado em produção. Legado (2607 enunciados) fora, só para dedupe.
+Fonte de verdade: contagem canônica (12195 questões únicas; aprovadas AUTOMATIZADAS = 5841: publicável + aguardando revisão humana). Nada publicado em produção. Legado (2607 enunciados) fora, só para dedupe.
 
 ## Indicadores
 
-- Matérias no currículo: **75**; com ao menos 1 questão aprovada: **74**; sem nenhuma: **1** ['dir_internacional_publico']
-- Matérias abaixo de 20 aprovadas: **11**
-- Tópicos cobertos (≥3 aprovadas): **422/617** (68%)
-- Avanço sobre a meta de 20.000 únicas: **5733 aprovadas (28.7%)**; únicas totais 12035
+- Matérias no currículo: **76**; com ao menos 1 questão aprovada: **75**; sem nenhuma: **1** ['dir_financeiro']
+- Matérias abaixo de 20 aprovadas: **8**
+- Tópicos cobertos (≥3 aprovadas): **435/617** (70%)
+- Avanço sobre a meta de 20.000 únicas: **5841 aprovadas (29.2%)**; únicas totais 12195
 
 ## Estado (únicas)
 
 | estado | n |
 |---|---|
-| rejeitada | 6302 |
-| publicavel | 5059 |
-| humana | 674 |
+| rejeitada | 6347 |
+| publicavel | 5092 |
+| humana | 749 |
+| em_aberto | 7 |
 
 ## Categoria (aprovadas)
 
 | categoria | n |
 |---|---|
-| concurso | 4468 |
-| enem | 2256 |
-| vestibular | 2105 |
+| concurso | 4575 |
+| enem | 2284 |
+| vestibular | 2137 |
 
 ## Dificuldade (aprovadas)
 
 | dificuldade | n |
 |---|---|
-| medio | 3155 |
-| facil | 2083 |
-| dificil | 495 |
+| medio | 3227 |
+| facil | 2110 |
+| dificil | 504 |
 
 ## Idioma (aprovadas)
 
 | idioma | n |
 |---|---|
-| pt-BR | 5625 |
+| pt-BR | 5733 |
 | es | 61 |
 | en | 47 |
 
@@ -45,7 +46,7 @@ Fonte de verdade: contagem canônica (12035 questões únicas; aprovadas AUTOMAT
 
 | família | n |
 |---|---|
-| (autoral/agente) | 2847 |
+| (autoral/agente) | 2955 |
 | sql_filtro_agregacao | 120 |
 | tabela_frequencia | 116 |
 | somase_planilha | 106 |
@@ -90,16 +91,13 @@ Fonte de verdade: contagem canônica (12035 questões únicas; aprovadas AUTOMAT
 
 | matéria | aprovadas | meta | % meta | tópicos cobertos |
 |---|---|---|---|---|
-| dir_internacional_publico | 0 | 200 | 0% | 0/3 |
-| dir_proc_trabalho | 2 | 450 | 0% | 0/6 |
+| dir_financeiro | 0 | — | —% | 0/0 |
 | redacao_oficial | 2 | 350 | 0% | 0/4 |
 | contabilidade_publica | 14 | 650 | 2% | 3/5 |
-| afo | 16 | 650 | 2% | 3/7 |
 | dir_penal | 22 | 800 | 2% | 3/8 |
 | dir_trabalho | 18 | 650 | 2% | 3/7 |
 | adm_geral | 18 | 650 | 2% | 6/6 |
 | historia | 25 | 900 | 2% | 2/16 |
-| atualidades | 17 | 600 | 2% | 0/0 |
 | dir_civil | 20 | 700 | 2% | 5/8 |
 | dir_tributario | 19 | 650 | 2% | 4/7 |
 | licitacoes_contratos | 18 | 600 | 3% | 5/6 |
@@ -113,9 +111,12 @@ Fonte de verdade: contagem canônica (12035 questões únicas; aprovadas AUTOMAT
 | seguranca_informacao | 27 | 550 | 4% | 6/6 |
 | legislacao_educacional | 24 | 450 | 5% | 2/4 |
 | dir_proc_civil | 39 | 650 | 6% | 6/8 |
+| dir_proc_trabalho | 27 | 450 | 6% | 6/6 |
+| afo | 43 | 650 | 6% | 7/7 |
 | dir_eleitoral | 24 | 350 | 6% | 4/5 |
 | dir_empresarial | 32 | 400 | 8% | 5/5 |
 | engenharia_software | 40 | 500 | 8% | 5/5 |
+| atualidades | 50 | 600 | 8% | 0/0 |
 | pedagogia | 46 | 550 | 8% | 5/5 |
 | conhecimentos_bancarios | 38 | 450 | 8% | 4/4 |
 | ingles | 52 | 600 | 8% | 7/20 |
@@ -126,6 +127,7 @@ Fonte de verdade: contagem canônica (12035 questões únicas; aprovadas AUTOMAT
 | governanca_ti | 37 | 350 | 10% | 3/3 |
 | adm_materiais | 38 | 350 | 10% | 3/3 |
 | gestao_processos_qualidade | 34 | 300 | 11% | 3/3 |
+| dir_internacional_publico | 23 | 200 | 11% | 3/3 |
 | legislacao_especifica | 36 | 300 | 12% | 2/3 |
 | logistica | 38 | 300 | 12% | 3/3 |
 | educacao_inclusiva | 32 | 250 | 12% | 2/2 |
@@ -171,17 +173,9 @@ Fonte de verdade: contagem canônica (12035 questões únicas; aprovadas AUTOMAT
 - dir_proc_civil · dir_proc_civil.recursos_civeis
 - dir_tributario · dir_tributario.processo_tributario
 - dir_trabalho · dir_trabalho.estabilidades_seguranca
-- dir_proc_trabalho · dir_proc_trabalho.execucao_trabalhista
-- dir_proc_trabalho · dir_proc_trabalho.procedimentos_rito
-- dir_proc_trabalho · dir_proc_trabalho.provas_trabalhistas
-- dir_proc_trabalho · dir_proc_trabalho.reclamacao_audiencia
-- dir_proc_trabalho · dir_proc_trabalho.recursos_trabalhistas
 - dir_eleitoral · dir_eleitoral.propaganda_financiamento
 - direitos_humanos · direitos_humanos.sistema_interamericano
 - legislacao_especifica · legislacao_especifica.leis_organicas
-- dir_internacional_publico · dir_internacional_publico.fontes_dip
-- dir_internacional_publico · dir_internacional_publico.responsabilidade_dip
-- dir_internacional_publico · dir_internacional_publico.sujeitos_dip
 - arquivologia · arquivologia.preservacao_digital
 - legislacao_educacional · legislacao_educacional.pne
 - redacao_oficial · redacao_oficial.correspondencia_digital

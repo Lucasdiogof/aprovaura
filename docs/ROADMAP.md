@@ -14,8 +14,11 @@ Legenda dos estados: **Concluído** (feito e homologado), **Em andamento**, **Pe
 7. **Login com Google e Apple: obrigatório antes da homologação geral.**
 
 Regras permanentes da expansão (29/11/2026):
-- **Um especialista por matéria**, existente ou futura (78 matérias, 77 agentes de matéria + 10 transversais; `dir_financeiro` associada a `esp-afo`). Teste de integridade `tool/content/agents/test_agents.py` + `auditoria_agentes.py` cruza currículo, lotes, legado, geradores, app e planos. Matéria nova exige criar ou associar o agente. Mapa: `docs/content/agentes/MAPA_MATERIA_ESPECIALISTA.md`.
+- **Um especialista por matéria**, existente ou futura (78 matérias = 78 especialistas próprios + 10 transversais = 88 agentes; `esp-dir_financeiro` separado de `esp-afo`; agrupamento só com autorização expressa, ver `AGRUPAMENTOS_AUTORIZADOS`). Teste de integridade `tool/content/agents/test_agents.py` + `auditoria_agentes.py` cruza currículo, lotes, legado, geradores, app e planos. Matéria nova exige criar ou associar o agente. Mapa: `docs/content/agentes/MAPA_MATERIA_ESPECIALISTA.md`.
 - **Embaralhamento determinístico por código** das alternativas (legado, autorais, geradas, recuperadas, traduzidas), sem tokens; posicionais sinalizadas; relatórios de distribuição e alertas em `docs/content/DISTRIBUICAO_GABARITOS.md`; testes de regressão no pipeline. Detalhes e plano do app: `docs/content/EMBARALHAMENTO.md`.
+- **Preflight de fontes antes da autoria normativa** (`tool/content/fontes/`): cache SQLite local (hash, origem, data, versão, trechos por artigo/página), 53+ documentos oficiais; tarefa sem fonte vira `bloqueada_fonte` sem gastar tokens (`assinatura.py reservar/desbloquear`). Pendências de download manual: `python tool/content/fontes/fontes.py manual` (MCASP integral, Atlas da Violência 2025, página do Centro de Estudos do Planalto).
+- **Viés de redação das alternativas**: auditoria `pipeline/vies_alternativas.py` (legado 58% correta+longa; absolutos só nos distratores); regras em `PROTOCOLO_ESPECIALISTA.md`; corrigir a causa nos templates, sem igualar comprimentos e sem recuperar todo o legado.
+- **Resolução cega v2**: concordância só vale com evidência proporcional (análise por alternativa, cálculo reproduzível, dispositivo, dúvidas estruturadas) — `run.evidencia_ok`.
 
 Restrições: nada em produção, nada publicado, nenhum push, nenhuma chamada de API paga. Revisão humana especializada segue exigida (jurídico/contábil).
 

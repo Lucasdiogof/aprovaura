@@ -63,11 +63,11 @@ def paginas_pdf(path):
 def trechos(texto, tipo_doc, paginas=None):
     """(ref, texto): artigos de lei ('art 12'), páginas de PDF ('pag 3') ou blocos de ~1500 chars."""
     if paginas: return [(f"pag {i + 1}", p) for i, p in enumerate(paginas)]
-    ps = re.split(r"(?m)^\s*(?=Art\.?\s*\d+)", texto)
+    ps = re.split(r"(?mi)^\s*(?=Art(?:igo)?\.?\s*\d+)", texto)
     if tipo_doc != "manual" and len(ps) > 5:
         out = []
         for p in ps:
-            m = re.match(r"\s*Art\.?\s*(\d+)[º°o]?(?:\s*-\s*([A-Z]))?", p)
+            m = re.match(r"\s*Art(?:igo)?\.?\s*(\d+)[º°o]?(?:\s*-\s*([A-Z])\b)?", p, re.I)
             if m: out.append((f"art {m.group(1)}{(m.group(2) or '').lower()}", p.strip()))
             elif p.strip(): out.append(("preambulo", p.strip()))
         return out
@@ -112,15 +112,15 @@ def coletar(ids=None, forcar=False):
     c.commit()
 
 
-def trecho(i, q, n=5, limite=3500):
-    c = con(); m = re.fullmatch(r"(art|pag):(\d+\w*)", q)
-    if m: rows = c.execute("select ref,texto from trechos where doc=? and ref=?", (i, f"{m.group(1)} {m.group(2).lower()}")).fetchall()
+def trecho(i, q, n=5, limite=3500, max_trecho=None):
+    c = con(); m = re.fullmatch(r"(art|pag):(\d+(?:-?[A-Za-z])?)", q)
+    if m: rows = c.execute("select ref,texto from trechos where doc=? and ref=?", (i, f"{m.group(1)} {m.group(2).lower().replace('-', '')}")).fetchall()
     else:
         termo = " ".join(f'"{w}"' for w in re.findall(r"\w+", q)); rows = c.execute("select ref,texto from trechos where doc=? and trechos match ? order by rank limit ?", (i, termo, n)).fetchall() if termo else []
     out, tot = [], 0
     for a, t in rows:
-        t = t[:1200]; tot += len(t)
-        if tot > limite: break
+        t = t[:(max_trecho or (6000 if m else 1200))]; tot += len(t)
+        if tot > limite and out: break
         out.append({"doc": i, "ref": a, "texto": t})
     return out
 
