@@ -37,7 +37,7 @@ O pipeline (`python tool/content/pipeline/run.py ...`) é quem muda `estado`; **
 
 ## Resolução independente (cega)
 `run.py blind-export` gera `resolucao/<area>_cego.jsonl` com `id, materia, topico, idioma, enunciado, alternativas` (sem gabarito/explicação/verificacao).
-O resolvedor grava `resolucao/<area>_respostas.jsonl`: `{"id","resposta":0-3,"confianca":"alta|media|baixa","ambigua":false,"comentario":"..."}`.
+O resolvedor grava `resolucao/<area>_respostas.jsonl` (schema v2, 29/11/2026): `{"id","resposta":0-3,"confianca","ambigua":false,"analise":[1 por alternativa],"evidencia":{"tipo":"calculo|conceito|dispositivo|interpretacao","texto","calculo","dispositivo"},"duvidas":[{"alternativa","tipo":"ambiguidade|fonte|calculo|enunciado","descricao"}]}`. `ingest-resolution` só aceita com evidência proporcional (`run.evidencia_ok`); sem ela a questão fica em revisão e entra em `*_reabrir.jsonl`.
 
 ## Revisão pedagógica e de fontes
 Revisor independente grava `revisao/<area>_revisao.jsonl`: `{"id","parecer":"aprovado|ajustar|rejeitar","qualidade_explicacao":1-5,"distratores":"bons|fracos","fonte_verificada":true|false|null,"fonte_nota":"o que foi conferido e onde","motivos":["..."]}`.

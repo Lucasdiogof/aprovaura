@@ -6,6 +6,9 @@ Regra permanente: matéria nova (currículo, lote, família geradora, app, plano
 import glob, json, os, re, sys
 D = os.path.dirname(os.path.abspath(__file__)); C = os.path.abspath(os.path.join(D, "..")); ROOT = os.path.abspath(os.path.join(C, "..", ".."))
 AG = os.path.join(ROOT, ".claude", "agents")
+# Agrupamentos só com autorização EXPRESSA do usuário: {matéria: agente}. Vazio = um especialista próprio por matéria.
+AGRUPAMENTOS_AUTORIZADOS = {}
+TRANSVERSAIS_MIN, TOTAL_MIN = 10, 88
 TAMANHO_MAX = 6500  # bytes por agente: contexto reduzido (economia de tokens)
 
 
@@ -49,7 +52,7 @@ def mapa(f=None):
     m, falta = {}, []
     for s in sorted(todas):
         if s in tem: m[s] = f"esp-{s}"
-        elif f["_assoc"].get(s) in tem: m[s] = f"esp-{f['_assoc'][s]}"  # associação explícita
+        elif AGRUPAMENTOS_AUTORIZADOS.get(s) in tem and f["_assoc"].get(s) == AGRUPAMENTOS_AUTORIZADOS[s]: m[s] = f"esp-{f['_assoc'][s]}"  # associação explícita
         else: falta.append(s)
     return m, falta, f, tem
 

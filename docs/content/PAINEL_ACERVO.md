@@ -17,12 +17,15 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 
 | Frente | Estado |
 |---|---|
-| Matérias com questões aprovadas | 74 de 75 |
+| Matérias com questões aprovadas | 74 de 76 |
 | Tópicos curriculares cobertos (≥ 3 aprovadas) | 422 de 617 |
 | Famílias geradoras no código / certificadas válidas | 173 / 173 |
 | Teorias (fichas) / aprovadas por IA / exigem revisão humana | 260 / 248 / 97 |
-| Especialistas: matérias mapeadas / sem agente | 78 / 0 (87 agentes: 77 de matéria + 10 transversais) |
+| Especialistas: matérias mapeadas / sem agente | 78 / 0 (78 especialistas + 10 transversais = 88 agentes; 1 por matéria, sem agrupamento) |
 | Gabaritos: grupos com alerta de posição / correta+longa (visão exportada) | 1 / 23 (legado 62% com a correta mais longa) |
+| Viés de redação das alternativas (grupos com alerta; legado 58% correta+longa) | 38 (ver VIES_ALTERNATIVAS.md) |
+| Fontes oficiais no cache local (ok / pendentes de download manual ou falha) | 52 / 3 |
+| Matérias normativas com preflight de fontes aprovado / bloqueadas por fonte | 31 / 1 (contabilidade_publica) |
 | Trilhas de aprendizagem | 15 (revisadas por IA; humana pendente) |
 | Traduções aprovadas (não contam como novas) | EN 47 · ES 61 (de 5,733 aprovadas) |
 
@@ -55,6 +58,7 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | matéria | aprovadas | meta | % meta | tópicos cobertos |
 |---|---|---|---|---|
 | dir_internacional_publico | 0 | 200 | 0% | 0/3 |
+| dir_financeiro | 0 | — | —% | 0/0 |
 | dir_proc_trabalho | 2 | 450 | 0% | 0/6 |
 | redacao_oficial | 2 | 350 | 0% | 0/4 |
 | contabilidade_publica | 14 | 650 | 2% | 3/5 |

@@ -2,7 +2,7 @@
 
 Gerado por `python tool/content/agents/auditoria_agentes.py --md`. Fontes cruzadas: currículo, lotes, legado, famílias geradoras, app (`Subject`), planos e fila do orquestrador. Teste permanente: `python -m unittest discover -s tool/content/agents`.
 
-Matérias: **78** · lacunas: **0** · associações explícitas: `dir_financeiro`→`esp-afo`.
+Matérias: **78** · lacunas: **0** · associações explícitas: nenhuma.
 
 | Matéria | Agente | Currículo | Lotes | Legado | Geradores | App | Plano |
 |---|---|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -32,7 +32,7 @@ Matérias: **78** · lacunas: **0** · associações explícitas: `dir_financeir
 | `dir_consumidor` | `esp-dir_consumidor` | x | x |  |  |  |  |
 | `dir_eleitoral` | `esp-dir_eleitoral` | x | x |  |  |  |  |
 | `dir_empresarial` | `esp-dir_empresarial` | x | x |  |  |  |  |
-| `dir_financeiro` | `esp-afo` | x |  |  |  |  |  |
+| `dir_financeiro` | `esp-dir_financeiro` | x |  |  |  |  |  |
 | `dir_internacional_publico` | `esp-dir_internacional_publico` | x | x |  |  |  |  |
 | `dir_militar` | `esp-dir_militar` | x |  |  |  |  |  |
 | `dir_penal` | `esp-dir_penal` | x | x |  |  |  |  |

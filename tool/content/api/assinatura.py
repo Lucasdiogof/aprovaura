@@ -9,6 +9,7 @@ NÃO chama a API, NÃO lê ANTHROPIC_API_KEY, NÃO grava em orq/uso.jsonl (hist�
   python assinatura.py falhar <id> --motivo "..."                registra falha da entrega
   python assinatura.py soltar [<id>...]                          reservas de assinatura (interrompidas) voltam a pendente, sem custo e sem perder tentativas
   python assinatura.py gates                                     roda tarefas LOCAIS elegíveis (ingest/dedupe/blind-export/ingest-*/relatório) se nenhuma reserva em voo
+  python assinatura.py desbloquear                               reavalia tarefas bloqueada_fonte (preflight de fontes) e libera as que passaram
   python assinatura.py status
 
 Exclusão mútua com o modo API: (1) toda escrita na fila pega o lock orq/COORDENADOR.lock (o mesmo do `executar`); (2) `orquestrador.executar`
@@ -46,7 +47,13 @@ def _exec(t, **kw): t.setdefault("execucoes", []).append({"modo": "assinatura", 
 
 def _prompt_completo(t):
     papel = f"Leia `.claude/agents/{t['agente']}.md` e atue como esse agente permanente. " if t.get("agente") and o.agente_existe(t["agente"]) else ""
-    return papel + o.prompt(t)
+    extra = ""
+    if t["tipo"] in TIPOS_AUTORIA and (t.get("agente") or "").startswith("esp-"):
+        extra = ("\n\nFONTES LOCAIS (preflight já aprovado): rode `python tool/content/agents/ctx.py " + t["agente"][4:] + "` e leia a seção FONTES LOCAIS. Consulte as normas com `python tool/content/fontes/fontes.py trecho <id> <termo|art:N>` "
+                 "(cache SQLite; NÃO use WebFetch para essas normas). Em `referencias[]` use `fonte` = id do registro (ex.: cf88, lei4320, viena_tratados) e `citacao` = 'art. N ...' que exista no texto local. "
+                 "Respeite a força jurídica do registro (tratado_em_vigor ≠ projeto_artigos ≠ costume ≠ doutrina): nunca atribua força de tratado a projeto de artigos. "
+                 "Sem frases de enchimento nos distratores, sem letras/posições nas explicações, sem alternativa correta sistematicamente mais longa ou mais técnica que as demais; distratores plausíveis e de estrutura gramatical parecida. Ao terminar, rode `python tool/content/fontes/fontes.py verificar <sua saída>` e corrija os problemas.")
+    return papel + o.prompt(t) + extra
 
 
 def listar(lote=None, tipo=None, maxn=None):
@@ -55,6 +62,27 @@ def listar(lote=None, tipo=None, maxn=None):
     for t in r[:maxn]: print(f"{t['id']:46}{t['tipo']:20}{t['lote']:10}{(t['agente'] or '-'):26}qtd={t['qtd']}")
     loc = [t for t in o.elegiveis(ts, lote) if o.TIPOS[t["tipo"]][2]]
     print(f"{len(r)} elegíveis (agentes) · {len(loc)} locais elegíveis (rode `gates`)"); return r
+
+
+TIPOS_AUTORIA = ("producao", "teoria", "trilha", "reparo", "recuperacao", "teoria_compl")
+
+
+def bloqueio_fonte(t):
+    """Preflight de fontes ANTES de gastar tokens com autoria normativa: devolve motivos (lista) se as fontes exigidas não estão prontas, senão []."""
+    if t["tipo"] not in TIPOS_AUTORIA or not (t.get("agente") or "").startswith("esp-"): return []
+    sys.path.insert(0, os.path.join(os.path.dirname(AQUI), "fontes")); import fontes as F
+    slug = t["agente"][4:]
+    if slug not in json.load(open(F.EXIG, encoding="utf-8")): return []  # matéria sem exigência = não normativa
+    ok, mot = F.preflight(slug); return [] if ok else mot
+
+
+def desbloquear():
+    """Reavalia as tarefas `bloqueada_fonte`: as que passaram no preflight voltam a pendente."""
+    with Trava():
+        ts = o.fila(); n = 0
+        for t in ts:
+            if t["estado"] == "bloqueada_fonte" and not bloqueio_fonte(t): o.mudar(t, "pendente", "preflight de fontes passou"); n += 1
+        o.salvar_fila(ts); print(f"{n} tarefas desbloqueadas")
 
 
 def reservar(ids):
@@ -68,6 +96,8 @@ def reservar(ids):
             if o.TIPOS[t["tipo"]][2]: print(f"{i}: tarefa local; use `gates`"); continue
             if not o.dep_ok(t, por): print(f"{i}: dependências não concluídas"); continue
             if set(t["saidas"]) & em_voo: print(f"{i}: saída em uso por outra tarefa em voo"); continue
+            mot = bloqueio_fonte(t)
+            if mot: o.mudar(t, "bloqueada_fonte", "preflight de fontes: " + "; ".join(mot)[:600]); print(f"{i}: BLOQUEADA POR FONTE (sem gasto de tokens): {'; '.join(mot)[:200]}"); continue
             if o.triagem(t, ts): print(f"{i}: já resolvida sem agente -> {t['estado']}"); continue
             if t["agente"] and not o.agente_existe(t["agente"]): print(f"{i}: agente {t['agente']} inexistente"); continue
             t["estado"] = "em_execucao"; t["modo"] = "assinatura"; t["tentativas"] += 1; em_voo |= set(t["saidas"]); _exec(t, evento="reservada")
@@ -137,7 +167,7 @@ def status():
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["listar", "reservar", "prompt", "entregar", "falhar", "soltar", "gates", "status"]); ap.add_argument("ids", nargs="*")
+    ap.add_argument("cmd", choices=["listar", "reservar", "prompt", "entregar", "falhar", "soltar", "gates", "status", "desbloquear"]); ap.add_argument("ids", nargs="*")
     ap.add_argument("--lote"); ap.add_argument("--tipo"); ap.add_argument("--max", type=int); ap.add_argument("--motivo", default="")
     a = ap.parse_args(argv)
     if a.cmd == "listar": listar(a.lote, a.tipo, a.max)
@@ -147,6 +177,7 @@ def main(argv=None):
     elif a.cmd == "falhar": falhar(a.ids[0], a.motivo or "sem motivo informado")
     elif a.cmd == "soltar": soltar(a.ids)
     elif a.cmd == "gates": gates()
+    elif a.cmd == "desbloquear": desbloquear()
     else: status()
 
 

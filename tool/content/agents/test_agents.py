@@ -14,6 +14,10 @@ class Agentes(unittest.TestCase):
     def test_nenhuma_materia_sem_especialista(self):
         """Currículo, lotes, legado, famílias geradoras, app e planos: toda matéria tem agente (próprio ou agrupar:<slug>)."""
         self.assertEqual(AA.problemas(), [])
+    def test_especialista_exclusivo_e_totais(self):
+        m, falta, f, tem = AA.mapa()
+        self.assertTrue(all(v == f"esp-{k}" for k, v in m.items() if k not in AA.AGRUPAMENTOS_AUTORIZADOS), "matéria agrupada sem autorização")
+        self.assertGreaterEqual(len(tem), 78); self.assertGreaterEqual(len(os.listdir(AG)), AA.TOTAL_MIN)
     def test_contexto_reduzido(self):
         for f in os.listdir(AG): self.assertLessEqual(os.path.getsize(os.path.join(AG, f)), 9000, f)
     def test_um_agente_por_materia(self):

@@ -124,17 +124,47 @@ def cmd_blind_export(lote):
     save(lote, qs); print("blind-export:", {a: len(r) for a, r in por_area.items()})
 
 
+EXIGE_EVIDENCIA = True  # resolução cega v2 (29/11/2026): concordância sem evidência proporcional NÃO vale como resolução independente
+MIN_ANALISE = {"facil": 20, "medio": 30, "dificil": 45}
+TIPOS_EVID = ("calculo", "conceito", "dispositivo", "interpretacao")
+
+
+def evidencia_ok(r, q):
+    """(ok, motivo). Exige análise por alternativa, evidência tipada, cálculo reproduzível quando numérico, dispositivo quando normativo e dúvidas estruturadas."""
+    an = r.get("analise"); ev = r.get("evidencia") or {}; dv = r.get("duvidas")
+    mn = MIN_ANALISE.get(q.get("dificuldade"), 30); n = len(q.get("alternativas") or [])
+    if not (isinstance(an, list) and len(an) == n and all(isinstance(x, str) and len(x.strip()) >= mn for x in an)): return False, f"analise_por_alternativa_ausente_ou_curta(min {mn} caracteres x {n})"
+    if len({x.strip().lower() for x in an}) < n: return False, "analise_repetida"
+    if not isinstance(ev, dict) or ev.get("tipo") not in TIPOS_EVID or len(str(ev.get("texto") or "").strip()) < 40: return False, "evidencia_ausente_ou_curta"
+    numerica = sum(c.isdigit() for c in q.get("enunciado", "")) >= 3 and ev.get("tipo") != "dispositivo"
+    if (ev["tipo"] == "calculo" or (numerica and q.get("materia") in NUMERICAS)) and len(str(ev.get("calculo") or "").strip()) < 8: return False, "calculo_reproduzivel_ausente"
+    if ev["tipo"] == "dispositivo" and len(str(ev.get("dispositivo") or "").strip()) < 5: return False, "dispositivo_ausente"
+    if not isinstance(dv, list): return False, "duvidas_nao_estruturadas(use [] se nenhuma)"
+    for d in dv:
+        if not (isinstance(d, dict) and d.get("tipo") in ("ambiguidade", "fonte", "calculo", "enunciado") and len(str(d.get("descricao") or "")) >= 10): return False, "duvida_mal_formada"
+    return True, ""
+
+
+NUMERICAS = {"matematica", "matematica_financeira", "estatistica", "fisica", "quimica", "contabilidade_geral", "contabilidade_custos", "economia", "raciocinio_logico", "arquitetura_computadores", "redes"}
+
+
 def cmd_ingest_resolution(lote):
-    qs = load(lote); ok = bad = 0
+    qs = load(lote); ok = bad = sem = 0; reabrir = collections.defaultdict(list)
     for f in glob.glob(os.path.join(bdir(lote), "resolucao", "*_respostas.jsonl")):
         for r in read_jsonl(f):
             q = qs.get(r["id"])
             if not q or q["estado"] != "em_revisao": continue
+            if EXIGE_EVIDENCIA:
+                eok, em = evidencia_ok(r, q)
+                if not eok: sem += 1; q["resolucao_pendente"] = "evidencia_insuficiente:" + em; reabrir[os.path.basename(f)].append(q["id"]); continue
+                if any(d.get("tipo") in ("ambiguidade", "enunciado") for d in r["duvidas"]): r["ambigua"] = True  # dúvida estruturada de ambiguidade vale como ambígua
+            q.pop("resolucao_pendente", None)
             q["resolucao"] = {k: r.get(k) for k in ("resposta", "confianca", "ambigua", "comentario")}
             if r.get("ambigua") or r.get("resposta") != q["gabarito"]:
                 bad += 1; rejeitar(q, "resolucao_independente", f"divergente_ou_ambigua:resolvedor={r.get('resposta')}_gabarito={q['gabarito']}_ambigua={bool(r.get('ambigua'))}")
             else: ok += 1; q["resolucao_ok"] = True
-    save(lote, qs); print(f"ingest-resolution: {ok} concordam, {bad} rejeitadas")
+    for nome, ids in reabrir.items(): write_jsonl(os.path.join(bdir(lote), "resolucao", nome.replace("_respostas", "_reabrir")), [{"id": i, "motivo": qs[i]["resolucao_pendente"]} for i in ids])
+    save(lote, qs); print(f"ingest-resolution: {ok} concordam, {bad} rejeitadas, {sem} sem evidência suficiente (permanecem em revisão; ver *_reabrir.jsonl)")
 
 
 def cmd_ingest_review(lote):

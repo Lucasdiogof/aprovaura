@@ -2,7 +2,7 @@
 
 Gerado por `python tool/content/agents/gen_agents.py` — **não edite à mão**: altere `tool/content/agents/especializacoes.py` ou o gerador e rode de novo. Definições versionadas em `.claude/agents/`.
 
-Total: **77 especialistas de matéria** + **10 transversais**.
+Total: **78 especialistas de matéria** + **10 transversais**.
 
 ## Como acionar
 
@@ -70,6 +70,7 @@ Total: **77 especialistas de matéria** + **10 transversais**.
 | `esp-legislacao_especifica` | Legislação Específica | Concursos | nova |
 | `esp-dir_consumidor` | Direito do Consumidor | Concursos, ENEM | nova |
 | `esp-dir_internacional_publico` | Direito Internacional Público | Concursos | nova |
+| `esp-dir_financeiro` | Direito Financeiro | Concursos | nova |
 | `esp-dir_militar` | Direito Militar | Concursos | nova |
 | `esp-criminologia` | Criminologia | Concursos | nova |
 | `esp-adm_geral` | Administração Geral | Concursos | nova |

@@ -70,3 +70,13 @@ Detalhe: `docs/content/AUDITORIA_REJEICOES.md`. Causas dominantes: fonte não ve
 ## Regras permanentes (29/11/2026)
 - **Não reordene alternativas nem tente equilibrar letras**: o embaralhamento é feito por código na exportação (`tool/content/pipeline/embaralhar.py`). Nunca escreva alternativas que dependam de posição ("todas as anteriores", "A e B", "alternativa C"); a explicação deve justificar cada alternativa pelo conteúdo, não pela letra.
 - Matéria nova só existe com agente `esp-<slug>` ou decisão explícita `agrupar:<slug-com-agente>` (teste `tool/content/agents/test_agents.py`). Mantenha seu contexto curto: dados vivos vêm de `ctx.py`.
+
+## Alternativas naturais (viés de redação) — vale para autoria, geradores, reparo e revisão (29/11/2026)
+Auditoria (`pipeline/vies_alternativas.py` → `VIES_ALTERNATIVAS.md`): legado tem a correta como única mais longa em 58% (esperado ≈22%; História 83%); em questões `autoral_baseada_em_referencias` há absolutos (sempre/nunca/apenas/somente/exclusivamente) em 30% dos distratores contra 11% das corretas. O embaralhamento resolve a posição, **não** isso. Regras:
+1. Distratores e correta com **mesma estrutura gramatical e profundidade**: mesma abertura típica, quantidade parecida de orações/vírgulas, nível de tecnicismo semelhante. Proibido: correta com mais ressalvas ("em regra… salvo…") enquanto os distratores são frases secas.
+2. **Absolutos** ("sempre", "nunca", "apenas", "somente", "todos", "qualquer") só quando forem o conteúdo avaliado e **distribuídos** também em alternativas corretas; nunca como marca de distrator. Idem hedges ("em regra", "geralmente") só na correta.
+3. Distratores plausíveis, baseados em erros reais (confusão de conceito, inversão, troca de prazo/órgão/efeito); **sem caricatura** ("absurdo", "sem qualquer relação") e **sem enchimento** (sufixos/frases repetidas para igualar tamanho).
+4. **Não igualar comprimentos** e não inflar distrator com palavras inúteis: o comprimento deve variar naturalmente; a correta não deve ser sistematicamente a maior nem a menor. Se a correta precisar de mais palavras, reescreva os distratores com o conteúdo plausível correspondente.
+5. Evitar pistas semânticas: a correta não repete palavras do enunciado mais que os distratores; não ser a única que fala de "regra geral"; distratores não podem ser contraditórios entre si de modo que revelem a correta por eliminação.
+6. Geradores determinísticos: o template deve variar a ordem de construção dos distratores e o texto base; `vies_alternativas.py` aponta família com padrão (ex.: `juros_taxa_implicita`: correta mais próxima do enunciado).
+7. Revisão pedagógica: marque `distratores: "fracos"` quando houver qualquer padrão acima; o `status` do lote alerta correta=mais longa >35%.

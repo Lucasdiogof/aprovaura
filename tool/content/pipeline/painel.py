@@ -33,7 +33,12 @@ def main():
 
     sys.path.insert(0, os.path.join(AQUI, "..", "agents"))
     import auditoria_agentes as AA, gabaritos as GB
-    mp, falta_ag, _, _ = AA.mapa(); alert_pos, alert_long = GB.main()
+    mp, falta_ag, _, tem_ag = AA.mapa(); alert_pos, alert_long = GB.main()
+    import vies_alternativas as VA; vies_grupos = VA.main()
+    sys.path.insert(0, os.path.join(AQUI, "..", "fontes")); import fontes as FT
+    _pf = {m: FT.preflight(m) for m in json.load(open(FT.EXIG, encoding="utf-8"))}; bloq = sorted(m for m, (ok, _) in _pf.items() if not ok)
+    _con = FT.con(); fdocs = dict(_con.execute("select status,count(*) from docs group by status").fetchall())
+    n_transv = len(os.listdir(AA.AG)) - len(tem_ag)
     pub, hum, aberto, rej, unicas = j["publicavel"], j["aguardando_revisao_humana"], j["em_aberto"], j["rejeitadas_versao_atual"], j["questoes_unicas"]
     apto = LEGADO_PROD + pub
     # famílias
@@ -73,8 +78,11 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | Tópicos curriculares cobertos (≥ 3 aprovadas) | {topicos.group(1) if topicos else '?'} de {topicos.group(2) if topicos else '617'} |
 | Famílias geradoras no código / certificadas válidas | {fam} / {cert} |
 | Teorias (fichas) / aprovadas por IA / exigem revisão humana | {n_fichas.group(1) if n_fichas else '?'} / {n_apr.group(1) if n_apr else '?'} / {n_hum.group(1) if n_hum else '?'} |
-| Especialistas: matérias mapeadas / sem agente | {len(mp)} / {len(falta_ag)} (87 agentes: 77 de matéria + 10 transversais) |
+| Especialistas: matérias mapeadas / sem agente | {len(mp)} / {len(falta_ag)} ({len(tem_ag)} especialistas + {n_transv} transversais = {len(tem_ag) + n_transv} agentes; 1 por matéria, sem agrupamento) |
 | Gabaritos: grupos com alerta de posição / correta+longa (visão exportada) | {alert_pos} / {alert_long} (legado 62% com a correta mais longa) |
+| Viés de redação das alternativas (grupos com alerta; legado 58% correta+longa) | {vies_grupos} (ver VIES_ALTERNATIVAS.md) |
+| Fontes oficiais no cache local (ok / pendentes de download manual ou falha) | {fdocs.get('ok', 0)} / {sum(v for k, v in fdocs.items() if k != 'ok')} |
+| Matérias normativas com preflight de fontes aprovado / bloqueadas por fonte | {len(_pf) - len(bloq)} / {len(bloq)}{(' (' + ', '.join(bloq) + ')') if bloq else ''} |
 | Trilhas de aprendizagem | {n_tri.group(1) if n_tri else '?'} (revisadas por IA; humana pendente) |
 | Traduções aprovadas (não contam como novas) | EN {idi.get('en', 0)} · ES {idi.get('es', 0)} (de {sum(idi.values()):,} aprovadas) |
 

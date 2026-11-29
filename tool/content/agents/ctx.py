@@ -1,7 +1,7 @@
 """Contexto vivo de uma matéria para os agentes: `python tool/content/agents/ctx.py <slug>` (somente leitura, sem rede).
 Imprime matriz, metas, cobertura atual (acervo legado + lotes), pendências e fontes. Os agentes chamam isto em vez de
 carregar dados mutáveis dentro das próprias instruções."""
-import collections, glob, json, os, sys
+import os, collections, glob, json, os, sys
 C = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 ld = lambda p: json.load(open(os.path.join(C, p), encoding="utf-8"))
 
@@ -34,6 +34,15 @@ def main(slug):
     print(f"\nLotes (estado atual): {dict(est) or 'nenhuma questão nova ainda'}")
     if dif: print(f"Dificuldade (publicável + espec. pendente): {dict(dif)}")
     for k, n in mot.most_common(8): print(f"  rejeição: {n}× {k}")
+    try:
+        sys.path.insert(0, os.path.join(C, "fontes")); import fontes as F
+        ex = json.load(open(F.EXIG, encoding="utf-8")).get(slug)
+        if ex and ex.get("docs"):
+            ok, mot = F.preflight(slug); print(f"\nFONTES LOCAIS (cache; NÃO use WebFetch): preflight {'OK' if ok else 'BLOQUEADO: ' + '; '.join(mot)[:300]}")
+            R = F.reg()
+            for i in ex["docs"]: print(f"  - {i}: {R[i]['titulo']} · {R[i]['forca']} · {F.estado(i)[0]}" + (f" · {R[i]['obs']}" if R[i].get("obs") else ""))
+            print("  Trechos: `python tool/content/fontes/fontes.py trecho <id> <termo|art:N|pag:N>` (só o necessário; cite o id do documento e o `ref` em referencias[]).")
+    except Exception as e: print("\n(fontes locais indisponíveis:", e, ")")
     print("\nRegras: ler docs/content/agentes/PROTOCOLO_ESPECIALISTA.md; formato em tool/content/pipeline/SCHEMA.md; nada vai a produção.")
 
 if __name__ == "__main__":
