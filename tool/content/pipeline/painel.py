@@ -38,6 +38,8 @@ def main():
     sys.path.insert(0, os.path.join(AQUI, "..", "fontes")); import fontes as FT
     _pf = {m: FT.preflight(m) for m in json.load(open(FT.EXIG, encoding="utf-8"))}; bloq = sorted(m for m, (ok, _) in _pf.items() if not ok)
     _con = FT.con(); fdocs = dict(_con.execute("select status,count(*) from docs group by status").fetchall())
+    try: _pn = json.load(open(os.path.join(AQUI, '..', 'state', 'posto_numerico.json'), encoding='utf-8')); PN = f"{_pn['previsiveis']} de {_pn['total']} (rodar `geradores/posto_numerico.py --todas --salvar`)"
+    except OSError: PN = '? (rodar geradores/posto_numerico.py --todas --salvar)'
     n_transv = len(os.listdir(AA.AG)) - len(tem_ag)
     pub, hum, aberto, rej, unicas = j["publicavel"], j["aguardando_revisao_humana"], j["em_aberto"], j["rejeitadas_versao_atual"], j["questoes_unicas"]
     apto = LEGADO_PROD + pub
@@ -83,6 +85,7 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | Viés de redação das alternativas (grupos com alerta; legado 58% correta+longa) | {vies_grupos} (ver VIES_ALTERNATIVAS.md) |
 | Fontes oficiais no cache local (ok / pendentes de download manual ou falha) | {fdocs.get('ok', 0)} / {sum(v for k, v in fdocs.items() if k != 'ok')} |
 | Matérias normativas com preflight de fontes aprovado / bloqueadas por fonte | {len(_pf) - len(bloq)} / {len(bloq)}{(' (' + ', '.join(bloq) + ')') if bloq else ''} |
+| Famílias geradoras com pista de posto numérico (correta sempre no mesmo posto por valor) | {PN} |
 | Trilhas de aprendizagem | {n_tri.group(1) if n_tri else '?'} (revisadas por IA; humana pendente) |
 | Traduções aprovadas (não contam como novas) | EN {idi.get('en', 0)} · ES {idi.get('es', 0)} (de {sum(idi.values()):,} aprovadas) |
 

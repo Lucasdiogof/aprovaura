@@ -88,6 +88,31 @@ def tabela(rows, chave, titulo, so_alerta=False, limite=60):
     return L + linhas[:limite], nal, len(g)
 
 
+NUM = re.compile(r"-?\d{1,3}(?:\.\d{3})*(?:,\d+)?|-?\d+(?:,\d+)?")
+
+
+def valor(a):
+    m = NUM.search(a)
+    try: return float(m.group(0).replace(".", "").replace(",", ".")) if m else None
+    except ValueError: return None
+
+
+def ranks_numericos(rows):
+    """Por família geradora: distribuição do posto da correta na ordem numérica das alternativas (0=menor..3=maior). Posto fixo = pista que o embaralhamento NÃO remove."""
+    g = collections.defaultdict(collections.Counter)
+    for x in rows:
+        if not x["familia"] or len(x["alt"]) != 4: continue
+        v = [valor(a) for a in x["alt"]]
+        if None in v or len(set(v)) < 4: continue
+        g[x["familia"]][sorted(v).index(v[x["g"]])] += 1
+    out = []
+    for f, c in g.items():
+        n = sum(c.values())
+        if n < MIN_N: continue
+        chi = G.chi2(c); out.append((f, n, [c.get(i, 0) for i in range(4)], chi))
+    return sorted(out, key=lambda t: -t[3])
+
+
 def main():
     rows = G.carregar(); res = {}
     L = ["# Viés de redação das alternativas\n",
@@ -102,6 +127,11 @@ def main():
     nal = 0
     for t, ch, so in secoes:
         sub = [x for x in rows if ch(x) is not None]; tb, na, _ = tabela(sub, ch, t, so); L += tb + [""]; nal += na; res[t] = na
+    rk = ranks_numericos(rows); ruins = [t for t in rk if t[3] > G.CHI_P001]
+    L.append("### Posto numérico da correta (famílias geradoras; menor→maior; χ² gl=3, p<0,001 = 16,3)\n"); L.append("| Família | n | menor | 2º | 3º | maior | χ² |\n|---|--:|--:|--:|--:|--:|--:|")
+    for f, n_, c, chi in ruins[:40]: L.append(f"| {f} | {n_} | " + " | ".join(f"{100 * k / n_:.0f}%" for k in c) + f" | {chi:.0f} |")
+    if not ruins: L.append("| (nenhuma com posto fixo) | - | - | - | - | - | - |")
+    L.append(f"\n{len(ruins)} de {len(rk)} famílias com posto numérico previsível (o embaralhamento corrige a letra, não o posto: corrigir no `distratores` da família).\n")
     ench = enchimento([x for x in rows if not x["raw"]]); L.append("### Enchimento repetido (sufixo de 5 palavras em ≥8 alternativas de questões diferentes; apenas questões novas)\n")
     L.append("| Sufixo | nos distratores | na correta |\n|---|--:|--:|")
     for s, v in sorted(ench.items(), key=lambda kv: -sum(kv[1]))[:25]: L.append(f"| …{s} | {v[0]} | {v[1]} |")

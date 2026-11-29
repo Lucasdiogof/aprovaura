@@ -120,6 +120,32 @@ Questões analisadas (4 alternativas): **8,458**. Acervo: correta+longa 25% (esp
 | facil | 2980 | 21% | 17% | 7% | 9%×2% | absolutos só nos distratores: 9% dos distratores × 2% das corretas |
 | dificil | 1204 | 41% | 17% | 9% | 14%×3% | correta+longa 41% (esperado 17%); correta+complexa (vírgulas) 16% (esperado 6%); absolutos só nos distratores: 14% dos distratores × 3% das corretas |
 
+### Posto numérico da correta (famílias geradoras; menor→maior; χ² gl=3, p<0,001 = 16,3)
+
+| Família | n | menor | 2º | 3º | maior | χ² |
+|---|--:|--:|--:|--:|--:|--:|
+| :regressao_reta | 81 | 0% | 0% | 100% | 0% | 243 |
+| :amplitude_interquartil | 80 | 0% | 100% | 0% | 0% | 240 |
+| :fecho_atributos | 79 | 0% | 0% | 100% | 0% | 237 |
+| :menor_caminho | 74 | 100% | 0% | 0% | 0% | 222 |
+| :dist_ponto_reta | 63 | 0% | 0% | 100% | 0% | 189 |
+| :juros_taxa_implicita | 55 | 0% | 100% | 0% | 0% | 165 |
+| :polinomio | 48 | 0% | 0% | 0% | 100% | 144 |
+| :tabela_frequencia | 116 | 14% | 71% | 16% | 0% | 136 |
+| :paginacao | 70 | 0% | 23% | 77% | 0% | 111 |
+| :matriz | 50 | 0% | 78% | 22% | 0% | 81 |
+| :geometria_analitica | 49 | 4% | 80% | 16% | 0% | 81 |
+| :sql_filtro_agregacao | 120 | 23% | 54% | 22% | 0% | 71 |
+| :vetores | 50 | 0% | 44% | 56% | 0% | 51 |
+| :somase_planilha | 106 | 26% | 49% | 25% | 0% | 51 |
+| :conjuntos | 45 | 0% | 58% | 42% | 0% | 47 |
+| :crescimento_populacional | 60 | 20% | 22% | 58% | 0% | 43 |
+| :lei_cossenos | 40 | 50% | 0% | 50% | 0% | 40 |
+| :sql_agregacao | 55 | 29% | 16% | 55% | 0% | 35 |
+| :pert_tres_pontos | 52 | 48% | 21% | 31% | 0% | 25 |
+
+19 de 21 famílias com posto numérico previsível (o embaralhamento corrige a letra, não o posto: corrigir no `distratores` da família).
+
 ### Enchimento repetido (sufixo de 5 palavras em ≥8 alternativas de questões diferentes; apenas questões novas)
 
 | Sufixo | nos distratores | na correta |

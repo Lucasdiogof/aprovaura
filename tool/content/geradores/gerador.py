@@ -147,6 +147,13 @@ FAMILIAS.update(FAMILIAS_V11)
 from familias_v10 import FAMILIAS_V10  # noqa: E402
 assert not (set(FAMILIAS) & set(FAMILIAS_V10)), 'nome de familia duplicado v10'
 FAMILIAS.update(FAMILIAS_V10)
+for _n in (12, 13, 14, 15, 16):  # módulos opcionais de famílias novas (um por frente de produção); ausência é normal
+    try: _mod = __import__(f"familias_v{_n}")
+    except ModuleNotFoundError as _e:
+        if _e.name != f"familias_v{_n}": raise
+        continue
+    _novas = getattr(_mod, f"FAMILIAS_V{_n}"); assert not (set(FAMILIAS) & set(_novas)), f"nome de familia duplicado v{_n}"
+    FAMILIAS.update(_novas)
 
 
 def montar(nome, rng, pos=None):
