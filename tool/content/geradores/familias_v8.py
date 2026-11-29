@@ -52,9 +52,9 @@ def fam_cache_amat(r):
     while True:
         h = r.choice([1, 1.5, 2, 3]); mr = r.choice([1, 2, 3, 4, 5, 8, 10]); pen = r.choice([40, 50, 60, 80, 100, 120]); x = h + mr / 100 * pen
         if abs(round((h + pen) * mr / 100, 2) - x) > 1e-9: break
-    return D(f"Uma cache tem tempo de acerto de {h} ns, taxa de falhas de {mr}% e penalidade de falha de {pen} ns. Qual é o tempo médio de acesso à memória, em ns?", round(x, 2), _fm("ns"),
+    return D(f"Uma cache tem tempo de acerto de {BR(h)} ns, taxa de falhas de {mr}% e penalidade de falha de {pen} ns. Qual é o tempo médio de acesso à memória, em ns?", round(x, 2), _fm("ns"),
              [(round(mr / 100 * pen, 2), "omitiu o tempo de acerto"), (float(h + pen), "ignorou a taxa de falhas"), (round((h + pen) * mr / 100, 2), "aplicou a taxa de falhas também ao tempo de acerto")],
-             f"TMA = {h} + {BR(mr / 100)}·{pen} = {BR(x)} ns.", "medio", cd(f"h={h}; mr={mr}; pen={pen}", "correta=round(h+mr/100*pen,2)", "valores=[VALS]"))
+             f"TMA = {BR(h)} + {BR(mr / 100)}·{pen} = {BR(x)} ns.", "medio", cd(f"h={h}; mr={mr}; pen={pen}", "correta=round(h+mr/100*pen,2)", "valores=[VALS]"))
 
 
 def fam_enderecamento_memoria(r):
@@ -118,7 +118,7 @@ def fam_amortizacao_price(r):
         if abs((pmt * 100) % 1 - 0.5) > 1e-4 and abs(pmt * 100 - round(pmt * 100)) > 1e-4: break
     return D(f"Um financiamento de R$ {BR(pv, 0)} será pago em {n} prestações mensais iguais e postecipadas (Tabela Price), com juros de {i}% ao mês. Qual é o valor de cada prestação?", round(pmt, 2), RS,
              [(round(pv / n, 2), "dividiu o principal em partes iguais, sem juros"), (round(pv * (1 + k) ** n / n, 2), "dividiu o montante composto igualmente pelo número de prestações"), (round(pv * k, 2), "informou apenas os juros do primeiro período")],
-             f"PMT = PV·i/(1 − (1+i)^−n) = {BR(pv, 0)}·{BR(k, 2)}/(1 − {BR((1 + k) ** -n, 4)}) = R$ {BR(pmt)}.", "dificil", cd(f"pv={pv}; k={i}/100; n={n}", "correta=round(pv*k/(1-(1+k)**-n),2)", "valores=[VALS]"))
+             f"PMT = PV·i/(1 − (1+i)^−n) = {BR(pv, 0)}·{BR(k, 2)}/(1 − {BR((1 + k) ** -n, 6)}) = R$ {BR(pmt)}.", "dificil", cd(f"pv={pv}; k={i}/100; n={n}", "correta=round(pv*k/(1-(1+k)**-n),2)", "valores=[VALS]"))
 
 
 def fam_multiplicador_monetario(r):

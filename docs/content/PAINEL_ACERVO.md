@@ -5,48 +5,48 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | Indicador | Valor |
 |---|---|
 | Em produção hoje (acervo legado) | **2,609** |
-| Novas questões únicas publicáveis (não publicadas) | **4,727** |
-| Novas aguardando revisão humana (jurídico/contábil) | **631** |
-| Novas em aberto (no pipeline) | 329 |
-| Novas rejeitadas (versão atual) | 494 |
-| Novas questões únicas registradas | 6,181 |
-| **Aptas hoje (produção + novas publicáveis)** | **7,336** |
-| **Progresso da meta de 20,000** | **36.7%** |
-| Faltam para a meta | 12,664 |
-| Com as pendentes de revisão humana aprovadas | 7,967 (39.8%) |
+| Novas questões únicas publicáveis (não publicadas) | **5,059** |
+| Novas aguardando revisão humana (jurídico/contábil) | **674** |
+| Novas em aberto (no pipeline) | 0 |
+| Novas rejeitadas (versão atual) | 692 |
+| Novas questões únicas registradas | 6,425 |
+| **Aptas hoje (produção + novas publicáveis)** | **7,668** |
+| **Progresso da meta de 20,000** | **38.3%** |
+| Faltam para a meta | 12,332 |
+| Com as pendentes de revisão humana aprovadas | 8,342 (41.7%) |
 
 | Frente | Estado |
 |---|---|
 | Matérias com questões aprovadas | 74 de 75 |
-| Tópicos curriculares cobertos (≥ 3 aprovadas) | 413 de 617 |
-| Famílias geradoras no código / certificadas válidas | 173 / 165 |
+| Tópicos curriculares cobertos (≥ 3 aprovadas) | 422 de 617 |
+| Famílias geradoras no código / certificadas válidas | 173 / 173 |
 | Teorias (fichas) / aprovadas por IA / exigem revisão humana | 260 / 248 / 97 |
 | Especialistas: matérias mapeadas / sem agente | 78 / 0 (87 agentes: 77 de matéria + 10 transversais) |
 | Gabaritos: grupos com alerta de posição / correta+longa (visão exportada) | 1 / 23 (legado 62% com a correta mais longa) |
 | Trilhas de aprendizagem | 15 (revisadas por IA; humana pendente) |
-| Traduções aprovadas (não contam como novas) | EN 47 · ES 61 (de 5,358 aprovadas) |
+| Traduções aprovadas (não contam como novas) | EN 47 · ES 61 (de 5,733 aprovadas) |
 
 ## Categoria (aprovadas)
 
 | categoria | n |
 |---|---|
-| concurso | 4352 |
-| enem | 2010 |
-| vestibular | 1824 |
+| concurso | 4468 |
+| enem | 2256 |
+| vestibular | 2105 |
 
 ## Dificuldade (aprovadas)
 
 | dificuldade | n |
 |---|---|
-| medio | 2873 |
-| facil | 2032 |
-| dificil | 453 |
+| medio | 3155 |
+| facil | 2083 |
+| dificil | 495 |
 
 ## Idioma (aprovadas)
 
 | idioma | n |
 |---|---|
-| pt-BR | 5250 |
+| pt-BR | 5625 |
 | es | 61 |
 | en | 47 |
 
@@ -57,31 +57,30 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | dir_internacional_publico | 0 | 200 | 0% | 0/3 |
 | dir_proc_trabalho | 2 | 450 | 0% | 0/6 |
 | redacao_oficial | 2 | 350 | 0% | 0/4 |
-| arquivologia | 8 | 400 | 2% | 2/4 |
-| legislacao_educacional | 9 | 450 | 2% | 2/4 |
 | contabilidade_publica | 14 | 650 | 2% | 3/5 |
 | afo | 16 | 650 | 2% | 3/7 |
-| geografia | 23 | 900 | 2% | 0/61 |
-| dir_proc_civil | 17 | 650 | 2% | 3/8 |
 | dir_penal | 22 | 800 | 2% | 3/8 |
 | dir_trabalho | 18 | 650 | 2% | 3/7 |
 | adm_geral | 18 | 650 | 2% | 6/6 |
 | historia | 25 | 900 | 2% | 2/16 |
 | atualidades | 17 | 600 | 2% | 0/0 |
-| dir_proc_penal | 17 | 600 | 2% | 4/7 |
 | dir_civil | 20 | 700 | 2% | 5/8 |
 | dir_tributario | 19 | 650 | 2% | 4/7 |
 | licitacoes_contratos | 18 | 600 | 3% | 5/6 |
-| pedagogia | 17 | 550 | 3% | 4/5 |
 | dir_constitucional | 30 | 900 | 3% | 6/10 |
 | dir_administrativo | 31 | 900 | 3% | 5/10 |
 | etica_servico_publico | 13 | 350 | 3% | 3/3 |
 | portugues | 45 | 1200 | 3% | 5/21 |
+| geografia | 34 | 900 | 3% | 1/61 |
+| dir_proc_penal | 23 | 600 | 3% | 6/7 |
+| arquivologia | 18 | 400 | 4% | 2/4 |
 | seguranca_informacao | 27 | 550 | 4% | 6/6 |
+| legislacao_educacional | 24 | 450 | 5% | 2/4 |
+| dir_proc_civil | 39 | 650 | 6% | 6/8 |
 | dir_eleitoral | 24 | 350 | 6% | 4/5 |
-| biologia | 61 | 800 | 7% | 6/17 |
 | dir_empresarial | 32 | 400 | 8% | 5/5 |
 | engenharia_software | 40 | 500 | 8% | 5/5 |
+| pedagogia | 46 | 550 | 8% | 5/5 |
 | conhecimentos_bancarios | 38 | 450 | 8% | 4/4 |
 | ingles | 52 | 600 | 8% | 7/20 |
 | auditoria | 40 | 450 | 8% | 5/5 |
@@ -100,8 +99,8 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | dir_ambiental | 53 | 350 | 15% | 5/5 |
 | politicas_publicas | 38 | 250 | 15% | 3/3 |
 | ciencia_dados_ia | 38 | 250 | 15% | 3/3 |
+| biologia | 124 | 800 | 15% | 8/17 |
 | gestao_pessoas | 70 | 450 | 15% | 5/5 |
-| quimica | 110 | 700 | 15% | 7/15 |
 | espanhol | 63 | 400 | 15% | 10/20 |
 | psicologia_educacao | 40 | 250 | 16% | 2/2 |
 | literatura | 75 | 450 | 16% | 20/20 |
@@ -114,20 +113,21 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | governanca_controle | 68 | 350 | 19% | 4/4 |
 | computacao_nuvem | 40 | 200 | 20% | 2/2 |
 | contabilidade_geral | 161 | 800 | 20% | 6/6 |
-| raciocinio_logico | 95 | 450 | 21% | 8/8 |
+| quimica | 147 | 700 | 21% | 7/15 |
 | redes | 110 | 500 | 22% | 5/5 |
+| raciocinio_logico | 104 | 450 | 23% | 8/8 |
 | artes | 70 | 300 | 23% | 18/20 |
 | educacao_fisica | 70 | 300 | 23% | 20/20 |
-| fisica | 192 | 700 | 27% | 10/12 |
-| matematica | 484 | 1500 | 32% | 22/27 |
+| fisica | 237 | 700 | 33% | 10/12 |
 | informatica | 172 | 450 | 38% | 7/7 |
 | logica_programacao | 239 | 600 | 39% | 5/6 |
+| matematica | 609 | 1500 | 40% | 22/27 |
 | gestao_projetos | 163 | 400 | 40% | 4/4 |
 | sistemas_operacionais | 144 | 350 | 41% | 4/4 |
 | matematica_financeira | 223 | 450 | 49% | 8/8 |
 | educacao_financeira | 130 | 250 | 52% | 6/6 |
 | banco_dados | 293 | 550 | 53% | 5/6 |
-| estatistica | 479 | 550 | 87% | 8/8 |
+| estatistica | 482 | 550 | 87% | 8/8 |
 | redacao | 40 | — | —% | 10/10 |
 
 ## Tópicos sem nenhuma questão aprovada (matérias com ≤ 40 tópicos; prioridade de produção)

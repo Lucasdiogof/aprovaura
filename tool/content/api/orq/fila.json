@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-28T00:39:57",
+ "atualizado_em": "2026-11-29T15:04:39",
  "tarefas": [
   {
    "agente": "auditor-legislacao",
@@ -33451,6 +33451,1699 @@
     "ok": true,
     "pedagogica": false
    }
+  },
+  {
+   "agente": "esp-dir_internacional_publico",
+   "area": "dir_internacional_publico",
+   "checkpoint": {
+    "em": "2026-11-29T14:42:58",
+    "nota": "assinatura: fonte cadastrada (DUDH) inadequada e WebFetch 403; precisa cadastrar fontes DIP acessiveis (Decreto 7.030/2009, artigos CDI)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.737,
+   "execucoes": [
+    {
+     "em": "2026-11-29T14:41:42",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T14:42:58",
+     "evento": "falha",
+     "modo": "assinatura",
+     "motivo": "fonte cadastrada (DUDH) inadequada e WebFetch 403; precisa cadastrar fontes DIP acessiveis (Decreto 7.030/2009, artigos CDI)"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T14:42:58",
+     "nota": "assinatura: fonte cadastrada (DUDH) inadequada e WebFetch 403; precisa cadastrar fontes DIP acessiveis (Decreto 7.030/2009, artigos CDI)",
+     "para": "pendente"
+    }
+   ],
+   "id": "0015-dir_internacional_publico-prod",
+   "lote": "lote-0015",
+   "materia": "dir_internacional_publico",
+   "modo": "assinatura",
+   "objetivo": "40 questões inéditas de dir_internacional_publico (menor cobertura)",
+   "orcamento_usd": 1.15,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/autoria/dir_internacional_publico.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-dir_proc_trabalho",
+   "area": "dir_proc_trabalho",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.737,
+   "id": "0015-dir_proc_trabalho-prod",
+   "lote": "lote-0015",
+   "materia": "dir_proc_trabalho",
+   "objetivo": "40 questões inéditas de dir_proc_trabalho (menor cobertura)",
+   "orcamento_usd": 1.15,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/autoria/dir_proc_trabalho.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-redacao_oficial",
+   "area": "redacao_oficial",
+   "checkpoint": {
+    "em": "2026-11-29T14:49:38",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "concluida",
+   "estimativa_usd": 0.737,
+   "execucoes": [
+    {
+     "em": "2026-11-29T14:42:58",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T14:49:38",
+     "evento": "entregue",
+     "linhas": 40,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T14:49:38",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "0015-redacao_oficial-prod",
+   "lote": "lote-0015",
+   "materia": "redacao_oficial",
+   "modo": "assinatura",
+   "objetivo": "40 questões inéditas de redacao_oficial (menor cobertura)",
+   "orcamento_usd": 1.15,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/autoria/redacao_oficial.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T14:49:38",
+    "linhas": 40,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "esp-arquivologia",
+   "area": "arquivologia",
+   "checkpoint": {
+    "em": "2026-11-29T14:55:48",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "concluida",
+   "estimativa_usd": 0.737,
+   "execucoes": [
+    {
+     "em": "2026-11-29T14:49:44",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T14:55:48",
+     "evento": "entregue",
+     "linhas": 40,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T14:55:48",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "0015-arquivologia-prod",
+   "lote": "lote-0015",
+   "materia": "arquivologia",
+   "modo": "assinatura",
+   "objetivo": "40 questões inéditas de arquivologia (menor cobertura)",
+   "orcamento_usd": 1.15,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/autoria/arquivologia.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T14:55:48",
+    "linhas": 40,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "esp-legislacao_educacional",
+   "area": "legislacao_educacional",
+   "checkpoint": {
+    "em": "2026-11-29T15:01:03",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "concluida",
+   "estimativa_usd": 0.737,
+   "execucoes": [
+    {
+     "em": "2026-11-29T14:56:50",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T15:01:03",
+     "evento": "entregue",
+     "linhas": 40,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T15:01:03",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "0015-legislacao_educacional-prod",
+   "lote": "lote-0015",
+   "materia": "legislacao_educacional",
+   "modo": "assinatura",
+   "objetivo": "40 questões inéditas de legislacao_educacional (menor cobertura)",
+   "orcamento_usd": 1.15,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/autoria/legislacao_educacional.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T15:01:03",
+    "linhas": 40,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "esp-etica_servico_publico",
+   "area": "etica_servico_publico",
+   "checkpoint": {
+    "em": "2026-11-29T14:55:39",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "concluida",
+   "estimativa_usd": 0.737,
+   "execucoes": [
+    {
+     "em": "2026-11-29T14:49:44",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T14:55:39",
+     "evento": "entregue",
+     "linhas": 40,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T14:55:39",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "0015-etica_servico_publico-prod",
+   "lote": "lote-0015",
+   "materia": "etica_servico_publico",
+   "modo": "assinatura",
+   "objetivo": "40 questões inéditas de etica_servico_publico (menor cobertura)",
+   "orcamento_usd": 1.15,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/autoria/etica_servico_publico.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T14:55:39",
+    "linhas": 40,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "esp-contabilidade_publica",
+   "area": "contabilidade_publica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.737,
+   "id": "0015-contabilidade_publica-prod",
+   "lote": "lote-0015",
+   "materia": "contabilidade_publica",
+   "objetivo": "40 questões inéditas de contabilidade_publica (menor cobertura)",
+   "orcamento_usd": 1.15,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/autoria/contabilidade_publica.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-afo",
+   "area": "afo",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.737,
+   "id": "0015-afo-prod",
+   "lote": "lote-0015",
+   "materia": "afo",
+   "objetivo": "40 questões inéditas de afo (menor cobertura)",
+   "orcamento_usd": 1.15,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/autoria/afo.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-atualidades",
+   "area": "atualidades",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.737,
+   "id": "0015-atualidades-prod",
+   "lote": "lote-0015",
+   "materia": "atualidades",
+   "objetivo": "40 questões inéditas de atualidades (menor cobertura)",
+   "orcamento_usd": 1.15,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/autoria/atualidades.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-dir_proc_penal",
+   "area": "dir_proc_penal",
+   "checkpoint": {
+    "em": "2026-11-29T15:04:38",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "concluida",
+   "estimativa_usd": 0.737,
+   "execucoes": [
+    {
+     "em": "2026-11-29T14:56:50",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T15:04:38",
+     "evento": "entregue",
+     "linhas": 40,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T15:04:38",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "0015-dir_proc_penal-prod",
+   "lote": "lote-0015",
+   "materia": "dir_proc_penal",
+   "modo": "assinatura",
+   "objetivo": "40 questões inéditas de dir_proc_penal (menor cobertura)",
+   "orcamento_usd": 1.15,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/autoria/dir_proc_penal.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T15:04:38",
+    "linhas": 40,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "esp-dir_proc_civil",
+   "area": "dir_proc_civil",
+   "checkpoint": {
+    "em": "2026-11-29T14:57:28",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "concluida",
+   "estimativa_usd": 0.737,
+   "execucoes": [
+    {
+     "em": "2026-11-29T14:49:44",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T14:57:28",
+     "evento": "entregue",
+     "linhas": 40,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T14:57:28",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "0015-dir_proc_civil-prod",
+   "lote": "lote-0015",
+   "materia": "dir_proc_civil",
+   "modo": "assinatura",
+   "objetivo": "40 questões inéditas de dir_proc_civil (menor cobertura)",
+   "orcamento_usd": 1.15,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/autoria/dir_proc_civil.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T14:57:28",
+    "linhas": 40,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "esp-pedagogia",
+   "area": "pedagogia",
+   "checkpoint": {
+    "em": "2026-11-29T14:48:33",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "concluida",
+   "estimativa_usd": 0.737,
+   "execucoes": [
+    {
+     "em": "2026-11-29T14:42:58",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T14:48:33",
+     "evento": "entregue",
+     "linhas": 40,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T14:48:33",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "0015-pedagogia-prod",
+   "lote": "lote-0015",
+   "materia": "pedagogia",
+   "modo": "assinatura",
+   "objetivo": "40 questões inéditas de pedagogia (menor cobertura)",
+   "orcamento_usd": 1.15,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/autoria/pedagogia.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T14:48:33",
+    "linhas": 40,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-dir_internacional_publico-prod",
+    "0015-dir_proc_trabalho-prod",
+    "0015-redacao_oficial-prod",
+    "0015-arquivologia-prod",
+    "0015-legislacao_educacional-prod",
+    "0015-etica_servico_publico-prod",
+    "0015-contabilidade_publica-prod",
+    "0015-afo-prod",
+    "0015-atualidades-prod",
+    "0015-dir_proc_penal-prod",
+    "0015-dir_proc_civil-prod",
+    "0015-pedagogia-prod"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0015-ingest",
+   "lote": "lote-0015",
+   "materia": null,
+   "objetivo": "ingest",
+   "orcamento_usd": 0.0,
+   "prioridade": 4,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "ingest",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-ingest"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0015-dedupe",
+   "lote": "lote-0015",
+   "materia": null,
+   "objetivo": "dedupe",
+   "orcamento_usd": 0.0,
+   "prioridade": 4,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "dedupe",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-dedupe"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0015-blind",
+   "lote": "lote-0015",
+   "materia": null,
+   "objetivo": "blind_export",
+   "orcamento_usd": 0.0,
+   "prioridade": 4,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "blind_export",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "dir_internacional_publico",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/resolucao/dir_internacional_publico_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.101,
+   "id": "0015-dir_internacional_publico-cega",
+   "lote": "lote-0015",
+   "materia": "dir_internacional_publico",
+   "objetivo": "resolver cegamente 40 questões de dir_internacional_publico",
+   "orcamento_usd": 0.83,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/resolucao/dir_internacional_publico_0015c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "dir_proc_trabalho",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/resolucao/dir_proc_trabalho_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.101,
+   "id": "0015-dir_proc_trabalho-cega",
+   "lote": "lote-0015",
+   "materia": "dir_proc_trabalho",
+   "objetivo": "resolver cegamente 40 questões de dir_proc_trabalho",
+   "orcamento_usd": 0.83,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/resolucao/dir_proc_trabalho_0015c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "redacao_oficial",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/resolucao/redacao_oficial_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.101,
+   "id": "0015-redacao_oficial-cega",
+   "lote": "lote-0015",
+   "materia": "redacao_oficial",
+   "objetivo": "resolver cegamente 40 questões de redacao_oficial",
+   "orcamento_usd": 0.83,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/resolucao/redacao_oficial_0015c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "arquivologia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/resolucao/arquivologia_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.101,
+   "id": "0015-arquivologia-cega",
+   "lote": "lote-0015",
+   "materia": "arquivologia",
+   "objetivo": "resolver cegamente 40 questões de arquivologia",
+   "orcamento_usd": 0.83,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/resolucao/arquivologia_0015c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "legislacao_educacional",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/resolucao/legislacao_educacional_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.101,
+   "id": "0015-legislacao_educacional-cega",
+   "lote": "lote-0015",
+   "materia": "legislacao_educacional",
+   "objetivo": "resolver cegamente 40 questões de legislacao_educacional",
+   "orcamento_usd": 0.83,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/resolucao/legislacao_educacional_0015c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "etica_servico_publico",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/resolucao/etica_servico_publico_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.101,
+   "id": "0015-etica_servico_publico-cega",
+   "lote": "lote-0015",
+   "materia": "etica_servico_publico",
+   "objetivo": "resolver cegamente 40 questões de etica_servico_publico",
+   "orcamento_usd": 0.83,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/resolucao/etica_servico_publico_0015c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "contabilidade_publica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/resolucao/contabilidade_publica_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.101,
+   "id": "0015-contabilidade_publica-cega",
+   "lote": "lote-0015",
+   "materia": "contabilidade_publica",
+   "objetivo": "resolver cegamente 40 questões de contabilidade_publica",
+   "orcamento_usd": 0.83,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/resolucao/contabilidade_publica_0015c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "afo",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/resolucao/afo_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.101,
+   "id": "0015-afo-cega",
+   "lote": "lote-0015",
+   "materia": "afo",
+   "objetivo": "resolver cegamente 40 questões de afo",
+   "orcamento_usd": 0.83,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/resolucao/afo_0015c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "atualidades",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/resolucao/atualidades_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.101,
+   "id": "0015-atualidades-cega",
+   "lote": "lote-0015",
+   "materia": "atualidades",
+   "objetivo": "resolver cegamente 40 questões de atualidades",
+   "orcamento_usd": 0.83,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/resolucao/atualidades_0015c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "dir_proc_penal",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/resolucao/dir_proc_penal_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.101,
+   "id": "0015-dir_proc_penal-cega",
+   "lote": "lote-0015",
+   "materia": "dir_proc_penal",
+   "objetivo": "resolver cegamente 40 questões de dir_proc_penal",
+   "orcamento_usd": 0.83,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/resolucao/dir_proc_penal_0015c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "dir_proc_civil",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/resolucao/dir_proc_civil_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.101,
+   "id": "0015-dir_proc_civil-cega",
+   "lote": "lote-0015",
+   "materia": "dir_proc_civil",
+   "objetivo": "resolver cegamente 40 questões de dir_proc_civil",
+   "orcamento_usd": 0.83,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/resolucao/dir_proc_civil_0015c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "pedagogia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/resolucao/pedagogia_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.101,
+   "id": "0015-pedagogia-cega",
+   "lote": "lote-0015",
+   "materia": "pedagogia",
+   "objetivo": "resolver cegamente 40 questões de pedagogia",
+   "orcamento_usd": 0.83,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/resolucao/pedagogia_0015c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-dir_internacional_publico-cega",
+    "0015-dir_proc_trabalho-cega",
+    "0015-redacao_oficial-cega",
+    "0015-arquivologia-cega",
+    "0015-legislacao_educacional-cega",
+    "0015-etica_servico_publico-cega",
+    "0015-contabilidade_publica-cega",
+    "0015-afo-cega",
+    "0015-atualidades-cega",
+    "0015-dir_proc_penal-cega",
+    "0015-dir_proc_civil-cega",
+    "0015-pedagogia-cega"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0015-ingres",
+   "lote": "lote-0015",
+   "materia": null,
+   "objetivo": "ingest_resolution",
+   "orcamento_usd": 0.0,
+   "prioridade": 4,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "ingest_resolution",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "dir_internacional_publico",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/autoria/dir_internacional_publico.jsonl",
+    "tool/content/batches/lote-0015/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.287,
+   "id": "0015-dir_internacional_publico-rev",
+   "lote": "lote-0015",
+   "materia": "dir_internacional_publico",
+   "objetivo": "revisão independente de dir_internacional_publico",
+   "orcamento_usd": 0.87,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/revisao/dir_internacional_publico_0015r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "dir_proc_trabalho",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/autoria/dir_proc_trabalho.jsonl",
+    "tool/content/batches/lote-0015/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.287,
+   "id": "0015-dir_proc_trabalho-rev",
+   "lote": "lote-0015",
+   "materia": "dir_proc_trabalho",
+   "objetivo": "revisão independente de dir_proc_trabalho",
+   "orcamento_usd": 0.87,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/revisao/dir_proc_trabalho_0015r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "redacao_oficial",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/autoria/redacao_oficial.jsonl",
+    "tool/content/batches/lote-0015/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.287,
+   "id": "0015-redacao_oficial-rev",
+   "lote": "lote-0015",
+   "materia": "redacao_oficial",
+   "objetivo": "revisão independente de redacao_oficial",
+   "orcamento_usd": 0.87,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/revisao/redacao_oficial_0015r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "arquivologia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/autoria/arquivologia.jsonl",
+    "tool/content/batches/lote-0015/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.287,
+   "id": "0015-arquivologia-rev",
+   "lote": "lote-0015",
+   "materia": "arquivologia",
+   "objetivo": "revisão independente de arquivologia",
+   "orcamento_usd": 0.87,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/revisao/arquivologia_0015r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "legislacao_educacional",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/autoria/legislacao_educacional.jsonl",
+    "tool/content/batches/lote-0015/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.287,
+   "id": "0015-legislacao_educacional-rev",
+   "lote": "lote-0015",
+   "materia": "legislacao_educacional",
+   "objetivo": "revisão independente de legislacao_educacional",
+   "orcamento_usd": 0.87,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/revisao/legislacao_educacional_0015r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "etica_servico_publico",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/autoria/etica_servico_publico.jsonl",
+    "tool/content/batches/lote-0015/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.287,
+   "id": "0015-etica_servico_publico-rev",
+   "lote": "lote-0015",
+   "materia": "etica_servico_publico",
+   "objetivo": "revisão independente de etica_servico_publico",
+   "orcamento_usd": 0.87,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/revisao/etica_servico_publico_0015r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "contabilidade_publica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/autoria/contabilidade_publica.jsonl",
+    "tool/content/batches/lote-0015/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.287,
+   "id": "0015-contabilidade_publica-rev",
+   "lote": "lote-0015",
+   "materia": "contabilidade_publica",
+   "objetivo": "revisão independente de contabilidade_publica",
+   "orcamento_usd": 0.87,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/revisao/contabilidade_publica_0015r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "afo",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/autoria/afo.jsonl",
+    "tool/content/batches/lote-0015/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.287,
+   "id": "0015-afo-rev",
+   "lote": "lote-0015",
+   "materia": "afo",
+   "objetivo": "revisão independente de afo",
+   "orcamento_usd": 0.87,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/revisao/afo_0015r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "atualidades",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/autoria/atualidades.jsonl",
+    "tool/content/batches/lote-0015/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.287,
+   "id": "0015-atualidades-rev",
+   "lote": "lote-0015",
+   "materia": "atualidades",
+   "objetivo": "revisão independente de atualidades",
+   "orcamento_usd": 0.87,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/revisao/atualidades_0015r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "dir_proc_penal",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/autoria/dir_proc_penal.jsonl",
+    "tool/content/batches/lote-0015/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.287,
+   "id": "0015-dir_proc_penal-rev",
+   "lote": "lote-0015",
+   "materia": "dir_proc_penal",
+   "objetivo": "revisão independente de dir_proc_penal",
+   "orcamento_usd": 0.87,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/revisao/dir_proc_penal_0015r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "dir_proc_civil",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/autoria/dir_proc_civil.jsonl",
+    "tool/content/batches/lote-0015/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.287,
+   "id": "0015-dir_proc_civil-rev",
+   "lote": "lote-0015",
+   "materia": "dir_proc_civil",
+   "objetivo": "revisão independente de dir_proc_civil",
+   "orcamento_usd": 0.87,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/revisao/dir_proc_civil_0015r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "pedagogia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0015/autoria/pedagogia.jsonl",
+    "tool/content/batches/lote-0015/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.287,
+   "id": "0015-pedagogia-rev",
+   "lote": "lote-0015",
+   "materia": "pedagogia",
+   "objetivo": "revisão independente de pedagogia",
+   "orcamento_usd": 0.87,
+   "prioridade": 4,
+   "qtd": 40,
+   "saidas": [
+    "tool/content/batches/lote-0015/revisao/pedagogia_0015r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-dir_internacional_publico-rev",
+    "0015-dir_proc_trabalho-rev",
+    "0015-redacao_oficial-rev",
+    "0015-arquivologia-rev",
+    "0015-legislacao_educacional-rev",
+    "0015-etica_servico_publico-rev",
+    "0015-contabilidade_publica-rev",
+    "0015-afo-rev",
+    "0015-atualidades-rev",
+    "0015-dir_proc_penal-rev",
+    "0015-dir_proc_civil-rev",
+    "0015-pedagogia-rev"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0015-ingrev",
+   "lote": "lote-0015",
+   "materia": null,
+   "objetivo": "ingest_review",
+   "orcamento_usd": 0.0,
+   "prioridade": 4,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "ingest_review",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0015-ingrev"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0015-rel",
+   "lote": "lote-0015",
+   "materia": null,
+   "objetivo": "relatorio",
+   "orcamento_usd": 0.0,
+   "prioridade": 4,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "relatorio",
+   "validacao": null
   }
  ]
 }

@@ -80,12 +80,12 @@
   "pendencias": []
  },
  "prob_urna": {
-  "status": "invalidada_hash",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "1ffeea5ba76c",
+  "esquema_hash": 2,
   "parecer": "certificar",
-  "capacidade": "media",
-  "pendencias": [],
-  "hash_invalido_anterior": "be99bb9090a1"
+  "capacidade": "Treina probabilidade de duas retiradas sem reposicao (produto de fracoes) com 2 contextos (urna/lote), n em {10,12,15,20} e a em {3,4,5}.",
+  "pendencias": []
  },
  "comb_arranjo": {
   "status": "certificada",
@@ -904,13 +904,12 @@
   "pendencias": []
  },
  "somase_planilha": {
-  "status": "invalidada_hash",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "4084838b711d",
   "esquema_hash": 2,
   "parecer": "certificar",
-  "capacidade": "SOMASE e CONT.SE em planilha.",
-  "pendencias": [],
-  "hash_invalido_anterior": "2c0770cdfc46"
+  "capacidade": "SOMASE e CONT.SE.",
+  "pendencias": []
  },
  "juros_capital_inicial": {
   "status": "certificada",
@@ -921,13 +920,12 @@
   "pendencias": []
  },
  "elasticidade_preco": {
-  "status": "invalidada_hash",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "6eed3bb1363d",
   "esquema_hash": 2,
   "parecer": "certificar",
-  "capacidade": "Elasticidade-preço da demanda a partir de variações percentuais.",
-  "pendencias": [],
-  "hash_invalido_anterior": "32f19851353b"
+  "capacidade": "Elasticidade-preço da demanda.",
+  "pendencias": []
  },
  "juros_taxa_implicita": {
   "status": "certificada",
@@ -943,6 +941,446 @@
   "esquema_hash": 2,
   "parecer": "certificar",
   "capacidade": "Interpretação de laço com passo (soma de progressão). Quase-duplicidade tratada pelo dedupe.",
+  "pendencias": []
+ },
+ "tabela_periodica_grupo": {
+  "status": "certificada",
+  "hash_codigo": "ee2d20bdb44a",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Grupo e período a partir do número atômico (bloco p).",
+  "pendencias": []
+ },
+ "cadeia_energia": {
+  "status": "certificada",
+  "hash_codigo": "901552017017",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Regra dos 10% na transferência de energia entre níveis tróficos.",
+  "pendencias": []
+ },
+ "rendimento_reacao": {
+  "status": "certificada",
+  "hash_codigo": "2de3749e6ecf",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Pureza, rendimento e proporção molar em estequiometria.",
+  "pendencias": []
+ },
+ "enderecamento_memoria": {
+  "status": "certificada",
+  "hash_codigo": "2bc49ce1730b",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Capacidade endereçável e bits de endereço.",
+  "pendencias": []
+ },
+ "paginacao": {
+  "status": "certificada",
+  "hash_codigo": "8ca2e31aa498",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Número de páginas e fragmentação interna.",
+  "pendencias": []
+ },
+ "round_robin": {
+  "status": "certificada",
+  "hash_codigo": "1b7e72caa01c",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Tempo de término no escalonamento Round Robin.",
+  "pendencias": []
+ },
+ "sub_redes_cidr": {
+  "status": "certificada",
+  "hash_codigo": "306fd8c36dfd",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Sub-redes e hosts por sub-rede em CIDR.",
+  "pendencias": []
+ },
+ "multiplicador_monetario": {
+  "status": "certificada",
+  "hash_codigo": "f32fef7e6a16",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Multiplicador bancário e meios de pagamento.",
+  "pendencias": []
+ },
+ "emv_risco": {
+  "status": "certificada",
+  "hash_codigo": "23629d57a00c",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Valor monetário esperado de riscos.",
+  "pendencias": []
+ },
+ "orcamento_poupanca": {
+  "status": "certificada",
+  "hash_codigo": "1ac28be58e20",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Sobra de orçamento e poupança acumulada.",
+  "pendencias": []
+ },
+ "sql_filtro_agregacao": {
+  "status": "certificada",
+  "hash_codigo": "8ece0ceb0b28",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "COUNT/SUM com WHERE.",
+  "pendencias": []
+ },
+ "regressao_reta": {
+  "status": "certificada",
+  "hash_codigo": "b39c6e051cb2",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Previsão por reta de regressão a partir de dois pontos.",
+  "pendencias": []
+ },
+ "dilatacao_linear": {
+  "status": "certificada",
+  "hash_codigo": "c78dd59b4e16",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Aplica ΔL=L0·α·ΔT com conversao m para mm; 80 combinacoes e distratores de erro de unidade/etapa.",
+  "pendencias": []
+ },
+ "decaimento_meia_vida": {
+  "status": "certificada",
+  "hash_codigo": "2e0d770d6d32",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina potencias de 1/2 por numero de meias-vidas; distrator n0/k expoe a confusao linear vs exponencial.",
+  "pendencias": []
+ },
+ "atrito_horizontal": {
+  "status": "certificada",
+  "hash_codigo": "0d284e932259",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Segunda lei com atrito cinetico (F - μN)/m; distratores cobrem ignorar/somar atrito e esquecer a massa.",
+  "pendencias": []
+ },
+ "indices_endividamento": {
+  "status": "certificada",
+  "hash_codigo": "8560050b3044",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Endividamento geral (PC+ELP)/AT; distratores distinguem denominador e numerador comuns.",
+  "pendencias": []
+ },
+ "btree_altura": {
+  "status": "certificada",
+  "hash_codigo": "0e9692406175",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Calculo de altura de indice B+ via log base fator de ramificacao, ligando estrutura a custo de acesso.",
+  "pendencias": []
+ },
+ "pilha_fila": {
+  "status": "certificada",
+  "hash_codigo": "7db74e35bb6c",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Simulacao de LIFO vs FIFO com sequencia mista; distratores cobrem regra trocada e valores de borda.",
+  "pendencias": []
+ },
+ "hhi_mercado": {
+  "status": "certificada",
+  "hash_codigo": "a0222a071e89",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina calcular o HHI como soma dos quadrados das participacoes de 4 empresas, com 1 abordagem e variacao nas participacoes.",
+  "pendencias": []
+ },
+ "custo_medio_marginal": {
+  "status": "certificada",
+  "hash_codigo": "7eb4886c22b4",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Distingue custo medio, fixo medio, marginal e total em funcao linear de custo.",
+  "pendencias": []
+ },
+ "poder_compra_inflacao": {
+  "status": "certificada",
+  "hash_codigo": "710201cf4dfd",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Deflacionar salario dividindo pelo fator de precos, nao subtraindo o percentual.",
+  "pendencias": []
+ },
+ "sprints_backlog": {
+  "status": "certificada",
+  "hash_codigo": "f36442f3a88f",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Teto da divisao backlog/velocidade; distratores de arredondamento e subtracao.",
+  "pendencias": []
+ },
+ "menor_caminho": {
+  "status": "certificada",
+  "hash_codigo": "aeb449d6bfc8",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Compara os 4 caminhos simples A->E; distratores gulosa, mais caro e soma total (enumeracao completa e verificada).",
+  "pendencias": []
+ },
+ "complemento_dois": {
+  "status": "certificada",
+  "hash_codigo": "332b263dcc4f",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Faixa assimetrica de complemento de dois e erros de sinal/combinacoes.",
+  "pendencias": []
+ },
+ "tamanho_max_arquivo": {
+  "status": "certificada",
+  "hash_codigo": "f46be812e712",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Capacidade de i-node com ponteiros diretos e indireto simples, via ponteiros por bloco.",
+  "pendencias": []
+ },
+ "depreciacao_soma_digitos": {
+  "status": "certificada",
+  "hash_codigo": "ebf1d9e1b5ff",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina a aplicação do fator decrescente (n−k+1)/soma dos dígitos sobre a base depreciável, discriminando depreciação linear e erro de omitir o residual.",
+  "pendencias": []
+ },
+ "restos_a_pagar": {
+  "status": "certificada",
+  "hash_codigo": "5620ded59650",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina a distincao entre restos a pagar processados, nao processados e total inscrito a partir dos estagios da despesa, em 3 modos.",
+  "pendencias": []
+ },
+ "lrf_limite_prudencial": {
+  "status": "certificada",
+  "hash_codigo": "53f18e6c0bc1",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Fixa os limites do Executivo (54% município, 49% Estado) e o limite prudencial de 95% do máximo, contra o limite global de 60%.",
+  "pendencias": []
+ },
+ "pert_tres_pontos": {
+  "status": "certificada",
+  "hash_codigo": "2e5dd938648b",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina a média PERT (O+4M+P)/6 e o desvio padrão (P−O)/6, com distratores de erros típicos (triangular, amplitude/2, variância).",
+  "pendencias": []
+ },
+ "eac_projecao": {
+  "status": "certificada",
+  "hash_codigo": "ebc49dac0328",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina a EAC em duas abordagens (variação típica BAC/IDC e atípica AC+BAC−EV) com IDC de 0,5 a 2,0 e BAC de 500 a 3.000, com distratores conceituais por abordagem.",
+  "pendencias": []
+ },
+ "fecho_atributos": {
+  "status": "certificada",
+  "hash_codigo": "ff389d8ce640",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina o algoritmo de fecho de atributos até estabilizar, distinguindo passada única, atributos iniciais e fecho total.",
+  "pendencias": []
+ },
+ "atraso_store_forward": {
+  "status": "certificada",
+  "hash_codigo": "b3ec0b840e11",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina o atraso fim a fim n·(L/R + prop) em enlaces store-and-forward, contra considerar um só enlace ou propagação única.",
+  "pendencias": []
+ },
+ "rsa_pequeno": {
+  "status": "certificada",
+  "hash_codigo": "52464132f788",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina RSA didatico em 2 abordagens (cifrar por exponenciacao modular; achar d como inverso de e mod phi(n)) com 9 pares de primos e varios e.",
+  "pendencias": []
+ },
+ "sjf_espera_media": {
+  "status": "certificada",
+  "hash_codigo": "0336897ca83b",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina a simulação do SJF não preemptivo com chegadas distintas e a espera = início − chegada, contra FCFS, retorno e ignorar chegadas.",
+  "pendencias": []
+ },
+ "chamadas_recursivas": {
+  "status": "certificada",
+  "hash_codigo": "505fb0109219",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina a contagem de chamadas de recorrências tipo Fibonacci/tribonacci (com e sem chamada inicial), contra folhas e crescimento linear.",
+  "pendencias": []
+ },
+ "culpado_verdades": {
+  "status": "certificada",
+  "hash_codigo": "64b0a3422cb4",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Raciocinio logico: testar cada hipotese de autoria e contar declaracoes verdadeiras ate casar com a condicao.",
+  "pendencias": []
+ },
+ "payback_descontado": {
+  "status": "certificada",
+  "hash_codigo": "d20aebf7fa88",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina o payback descontado com fluxo constante (anuidade) sobre 5 taxas, 17 investimentos e 8 fluxos, distinguindo-o do payback simples; aproximadamente uma abordagem com muitas variações numéricas.",
+  "pendencias": []
+ },
+ "amplitude_interquartil": {
+  "status": "certificada",
+  "hash_codigo": "b6510b4149b8",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina o cálculo de Q1/Q3 por medianas das metades (regra declarada) e distingue IQR de amplitude total e de Q3 isolado.",
+  "pendencias": []
+ },
+ "barramento_taxa": {
+  "status": "certificada",
+  "hash_codigo": "74d7661cba6a",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina a taxa de transferência (largura/8)·clock·transferências por ciclo, com conversão bits→bytes explícita.",
+  "pendencias": []
+ },
+ "dist_ponto_reta": {
+  "status": "certificada",
+  "hash_codigo": "422b285e5ac3",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina a formula de distancia ponto-reta com 3 contextos (mapa km, cerca m, plano u.c.), triplas pitagoricas e coeficientes/pontos variados (1 abordagem).",
+  "pendencias": []
+ },
+ "snell_refracao": {
+  "status": "certificada",
+  "hash_codigo": "bff8d53760bf",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Aplicar a lei de Snell n1*sen(t1)=n2*sen(t2) e reconhecer erros de inversao de indices.",
+  "pendencias": []
+ },
+ "potencia_tensao": {
+  "status": "certificada",
+  "hash_codigo": "98713b25e49f",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina P = V^2/R com R constante (variacao quadratica da potencia com a tensao), 1 abordagem, 3 aparelhos e varias razoes de tensao.",
+  "pendencias": []
+ },
+ "titulacao_neutralizacao": {
+  "status": "certificada",
+  "hash_codigo": "9c9e1074b93a",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Estequiometria de neutralizacao: n(H+)=n(OH-) levando em conta o numero de H+ e OH- por formula.",
+  "pendencias": []
+ },
+ "normal_regra_empirica": {
+  "status": "certificada",
+  "hash_codigo": "b3bd1b878f12",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Regra empirica 68-95-99,7: contar elementos num intervalo ou numa cauda unica.",
+  "pendencias": []
+ },
+ "amortizacao_price": {
+  "status": "certificada",
+  "hash_codigo": "25bdd06a1ceb",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina o cálculo da prestação da Tabela Price (série postecipada) com 5 valores de principal, 7 taxas e 3 prazos (cerca de 105 combinações), com 3 erros típicos como distratores.",
+  "pendencias": []
+ },
+ "lei_cossenos": {
+  "status": "certificada",
+  "hash_codigo": "7730e78db286",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina a lei dos cossenos para lado oposto a ângulo de 60° ou 120° em 3 contextos (navios, cabos, trilheiros), com triplas inteiras escaladas por 1 a 3.",
+  "pendencias": []
+ },
+ "lancamento_horizontal": {
+  "status": "certificada",
+  "hash_codigo": "1b602732742d",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina o lançamento horizontal em duas abordagens (alcance horizontal e componente vertical final) com 5 alturas, 12 velocidades e 3 contextos.",
+  "pendencias": []
+ },
+ "cinetica_ordem": {
+  "status": "certificada",
+  "hash_codigo": "aa107abce77f",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina a determinação de ordens de reação por velocidades iniciais e a previsão de velocidade, com 6 combinações de ordens (0,1,2) e fatores de concentração variados.",
+  "pendencias": []
+ },
+ "atp_respiracao": {
+  "status": "certificada",
+  "hash_codigo": "d251d94c7815",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina o balanço energético misto (respiração aeróbia versus fermentação) com proporções de 25 a 80 por cento e 3 contextos celulares; uma abordagem com variações numéricas.",
+  "pendencias": []
+ },
+ "cache_amat": {
+  "status": "certificada",
+  "hash_codigo": "6bae584ca2b6",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina o tempo medio de acesso a memoria (h + taxa de falhas x penalidade) com 1 abordagem e variacao de 4 parametros.",
+  "pendencias": []
+ },
+ "comissao_restricao": {
+  "status": "certificada",
+  "hash_codigo": "c9ddbe59c29d",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Treina combinacao com restricao 'pelo menos um' via complementar, com 1 abordagem e variacao de n, m, k e 3 contextos.",
+  "pendencias": []
+ },
+ "corda_harmonicos": {
+  "status": "certificada",
+  "hash_codigo": "3226ebeed170",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Ondas estacionarias em cordas: relacionar comprimento de onda, harmonico e frequencia.",
+  "pendencias": []
+ },
+ "ph_diluicao_decimal": {
+  "status": "certificada",
+  "hash_codigo": "9df39c4bce46",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "pH de acidos/bases fortes apos diluicao: efeito logaritmico do fator de diluicao, pOH x pH.",
+  "pendencias": []
+ },
+ "crescimento_populacional": {
+  "status": "certificada",
+  "hash_codigo": "eb3fd8153833",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Dinamica de populacoes: saldo de natalidade, mortalidade e migracao e taxa relativa ao tamanho inicial.",
+  "pendencias": []
+ },
+ "fuso_horario": {
+  "status": "certificada",
+  "hash_codigo": "7e998f79d368",
+  "esquema_hash": 2,
+  "parecer": "certificar",
+  "capacidade": "Fusos horarios: converter diferenca de longitude em horas (15 graus/h) e sentido leste/oeste.",
   "pendencias": []
  }
 }
