@@ -31,6 +31,9 @@ def main():
     cob = open(os.path.join(DOCS, "COBERTURA_CURRICULAR.md"), encoding="utf-8").read()
     teo = open(os.path.join(DOCS, "TEORIA_STATUS.md"), encoding="utf-8").read() if os.path.exists(os.path.join(DOCS, "TEORIA_STATUS.md")) else ""
 
+    sys.path.insert(0, os.path.join(AQUI, "..", "agents"))
+    import auditoria_agentes as AA, gabaritos as GB
+    mp, falta_ag, _, _ = AA.mapa(); alert_pos, alert_long = GB.main()
     pub, hum, aberto, rej, unicas = j["publicavel"], j["aguardando_revisao_humana"], j["em_aberto"], j["rejeitadas_versao_atual"], j["questoes_unicas"]
     apto = LEGADO_PROD + pub
     # famílias
@@ -70,6 +73,8 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | Tópicos curriculares cobertos (≥ 3 aprovadas) | {topicos.group(1) if topicos else '?'} de {topicos.group(2) if topicos else '617'} |
 | Famílias geradoras no código / certificadas válidas | {fam} / {cert} |
 | Teorias (fichas) / aprovadas por IA / exigem revisão humana | {n_fichas.group(1) if n_fichas else '?'} / {n_apr.group(1) if n_apr else '?'} / {n_hum.group(1) if n_hum else '?'} |
+| Especialistas: matérias mapeadas / sem agente | {len(mp)} / {len(falta_ag)} (87 agentes: 77 de matéria + 10 transversais) |
+| Gabaritos: grupos com alerta de posição / correta+longa (visão exportada) | {alert_pos} / {alert_long} (legado 62% com a correta mais longa) |
 | Trilhas de aprendizagem | {n_tri.group(1) if n_tri else '?'} (revisadas por IA; humana pendente) |
 | Traduções aprovadas (não contam como novas) | EN {idi.get('en', 0)} · ES {idi.get('es', 0)} (de {sum(idi.values()):,} aprovadas) |
 

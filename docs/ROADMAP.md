@@ -13,6 +13,10 @@ Legenda dos estados: **Concluído** (feito e homologado), **Em andamento**, **Pe
 6. Depois da expansão: integração dos novos conteúdos ao app e abas ENEM, Vestibulares e Concursos.
 7. **Login com Google e Apple: obrigatório antes da homologação geral.**
 
+Regras permanentes da expansão (29/11/2026):
+- **Um especialista por matéria**, existente ou futura (78 matérias, 77 agentes de matéria + 10 transversais; `dir_financeiro` associada a `esp-afo`). Teste de integridade `tool/content/agents/test_agents.py` + `auditoria_agentes.py` cruza currículo, lotes, legado, geradores, app e planos. Matéria nova exige criar ou associar o agente. Mapa: `docs/content/agentes/MAPA_MATERIA_ESPECIALISTA.md`.
+- **Embaralhamento determinístico por código** das alternativas (legado, autorais, geradas, recuperadas, traduzidas), sem tokens; posicionais sinalizadas; relatórios de distribuição e alertas em `docs/content/DISTRIBUICAO_GABARITOS.md`; testes de regressão no pipeline. Detalhes e plano do app: `docs/content/EMBARALHAMENTO.md`.
+
 Restrições: nada em produção, nada publicado, nenhum push, nenhuma chamada de API paga. Revisão humana especializada segue exigida (jurídico/contábil).
 
 ## Concluído
@@ -47,7 +51,7 @@ Correção feita nesta homologação: o link de indicação `/?ref=CÓDIGO` abri
 
 ## Pendente
 - **F1: login com Google e Apple (obrigatório antes da homologação geral)** e pergunta de indicação por professor no primeiro acesso.
-- Integração dos novos conteúdos ao app e abas ENEM, Vestibulares e Concursos (depois da expansão).
+- Integração dos novos conteúdos ao app e abas ENEM, Vestibulares e Concursos (depois da expansão), **incluindo o embaralhamento das alternativas no app**: ordem sorteada por tentativa, estável durante a tentativa/simulado e offline, resposta registrada pelo id estável da alternativa, feedback e explicação na ordem exibida (plano em `docs/content/EMBARALHAMENTO.md`; precisa de migration e testes).
 - F2: chave Pix única, sem seletor de tipo, e opção de conta bancária no cadastro do professor (precisa de migration).
 - Links de app/universal links para o botão do e-mail de convite (hoje abre só o site).
 - Professor já indicado como aluno e depois promovido a parceiro mantém o vínculo antigo.

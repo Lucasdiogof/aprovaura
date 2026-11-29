@@ -88,4 +88,6 @@ ESPEC = {
  "educacao_inclusiva": ("Política de educação especial inclusiva, AEE, LBI (Lei 13.146/2015). Citar artigo; terminologia atual e respeitosa.", "normativo"),
  "gestao_escolar": ("Gestão democrática (LDB art. 14), conselhos, financiamento (Fundeb), PPP. Conferir marcos legais vigentes e data.", "normativo"),
  "saude_publica_sus": ("Leis 8.080/90 e 8.142/90, princípios do SUS, atenção básica, vigilância, financiamento. Números e portarias mudam: `data_referencia`; sem aconselhamento médico.", "normativo"),
+ "dir_militar": ("Direito Penal Militar e Processual Penal Militar (CPM e CPPM), hierarquia e disciplina, estatutos e regulamentos disciplinares por ente (federal, PM/CBM estaduais). Matéria ADIADA: exige fontes por ente; só produzir com dossiê de fontes aprovado e `data_referencia`.", "normativo"),
+ "criminologia": ("Escolas criminológicas, teorias do desvio (anomia, associação diferencial, rotulação), vitimologia, prevenção e política criminal. Matéria ADIADA: atribuir teorias a autores só com fonte; sem doutrina inventada; reavaliar após Penal/Proc. Penal.", "factual"),
 }

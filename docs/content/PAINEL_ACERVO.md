@@ -19,8 +19,10 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 |---|---|
 | Matérias com questões aprovadas | 74 de 75 |
 | Tópicos curriculares cobertos (≥ 3 aprovadas) | 413 de 617 |
-| Famílias geradoras no código / certificadas válidas | 173 / 150 |
+| Famílias geradoras no código / certificadas válidas | 173 / 165 |
 | Teorias (fichas) / aprovadas por IA / exigem revisão humana | 260 / 248 / 97 |
+| Especialistas: matérias mapeadas / sem agente | 78 / 0 (87 agentes: 77 de matéria + 10 transversais) |
+| Gabaritos: grupos com alerta de posição / correta+longa (visão exportada) | 1 / 23 (legado 62% com a correta mais longa) |
 | Trilhas de aprendizagem | 15 (revisadas por IA; humana pendente) |
 | Traduções aprovadas (não contam como novas) | EN 47 · ES 61 (de 5,358 aprovadas) |
 

@@ -2,7 +2,7 @@
 
 Gerado por `python tool/content/agents/gen_agents.py` — **não edite à mão**: altere `tool/content/agents/especializacoes.py` ou o gerador e rode de novo. Definições versionadas em `.claude/agents/`.
 
-Total: **75 especialistas de matéria** + **10 transversais**.
+Total: **77 especialistas de matéria** + **10 transversais**.
 
 ## Como acionar
 
@@ -10,6 +10,7 @@ Total: **75 especialistas de matéria** + **10 transversais**.
 - Tarefas multi-matéria: `claude --agent coordenador-pedagogico` e peça, ex.: "adicione 200 questões de Física, foco em difíceis". O coordenador grava um plano em `tool/content/plans/`, aciona poucos agentes por vez e consolida. (Subagentes não acionam outros subagentes: fora da sessão principal o coordenador só entrega o plano.)
 - Contexto vivo de qualquer matéria: `python tool/content/agents/ctx.py <slug>`. Protocolo comum: `docs/content/agentes/PROTOCOLO_ESPECIALISTA.md`.
 - **Matéria nova**: (1) incluir em `tool/content/curriculum/materias_novas.txt` e `python tool/content/gen_matrix.py`; (2) adicionar entrada em `especializacoes.py`; (3) `python tool/content/agents/gen_agents.py`; (4) `python -m unittest discover -s tool/content/agents` (falha se faltar agente).
+- **Regra permanente**: toda matéria (currículo, lote, família geradora, app, plano), existente ou futura, tem `esp-<slug>` ou decisão explícita `agrupar:<slug-com-agente>`. `python tool/content/agents/auditoria_agentes.py --md` gera `MAPA_MATERIA_ESPECIALISTA.md` e falha se houver lacuna; faz parte de `python -m unittest discover -s tool/content/agents`. Agentes mantêm contexto reduzido (ctx.py carrega os dados vivos).
 - Independência: especialista produz; **outro** agente resolve em modo cego (`valida-gabaritos`), revisa (`revisor-pedagogico`, `revisor-<categoria>`, auditores); o pipeline decide o estado. Validação por IA não é revisão humana.
 
 ## Transversais
@@ -69,6 +70,8 @@ Total: **75 especialistas de matéria** + **10 transversais**.
 | `esp-legislacao_especifica` | Legislação Específica | Concursos | nova |
 | `esp-dir_consumidor` | Direito do Consumidor | Concursos, ENEM | nova |
 | `esp-dir_internacional_publico` | Direito Internacional Público | Concursos | nova |
+| `esp-dir_militar` | Direito Militar | Concursos | nova |
+| `esp-criminologia` | Criminologia | Concursos | nova |
 | `esp-adm_geral` | Administração Geral | Concursos | nova |
 | `esp-adm_publica` | Administração Pública | Concursos | nova |
 | `esp-etica_servico_publico` | Ética no Serviço Público | Concursos | nova |
@@ -106,6 +109,3 @@ Total: **75 especialistas de matéria** + **10 transversais**.
 | `esp-educacao_inclusiva` | Educação Inclusiva | Concursos | nova |
 | `esp-gestao_escolar` | Gestão Escolar | Concursos | nova |
 | `esp-saude_publica_sus` | Saúde Pública e SUS | Concursos | nova |
-
-## Atualização 2026-11-27
-Protocolo comum ganhou "Lições da auditoria das 1049 rejeições". Revisor pedagógico não tem web (`fonte_verificada=null`); verificação de fontes é tarefa `revisao_fontes` (auditor-legislacao, WebFetch). Novos tipos de tarefa: `recuperacao`, `teoria_compl`, `revisao_teoria`, `fontes_dossie`, `ingest_fontes`, `herdar_resolucao`. Matriz de fontes: `tool/content/curriculum/fontes_normativas.json`.

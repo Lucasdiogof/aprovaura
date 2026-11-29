@@ -94,9 +94,18 @@ def contar_linhas(p):
 
 
 # ---------- tarefas ----------
+def agente_da_materia(padrao, materia):
+    """Agente `esp-<slug>`; matéria agrupada (ex.: dir_financeiro) usa a associação explícita de agents/mapa_materia_agente.json."""
+    try:
+        m = json.load(open(os.path.join(CONTENT, "agents", "mapa_materia_agente.json"), encoding="utf-8")).get(materia)
+    except OSError:
+        return padrao
+    return padrao.replace(f"esp-{materia}", m) if m and padrao.startswith("esp-") else padrao
+
+
 def nova_tarefa(id, tipo, lote, materia=None, area=None, qtd=0, objetivo="", entradas=(), saidas=(), depende_de=(), prioridade=3, agente=None, **extra):
     ag, perfil, local, _ = TIPOS[tipo]
-    agente = agente or (ag.format(slug=materia) if ag else None)
+    agente = agente or (agente_da_materia(ag.format(slug=materia), materia) if ag else None)
     t = {"id": id, "tipo": tipo, "materia": materia, "area": area or materia, "agente": agente, "lote": lote, "objetivo": objetivo or tipo,
          "qtd": qtd, "orcamento_usd": 0.0, "estimativa_usd": 0.0, "estado": "pendente", "entradas": list(entradas), "saidas": list(saidas),
          "depende_de": list(depende_de), "prioridade": prioridade, "tentativas": 0,

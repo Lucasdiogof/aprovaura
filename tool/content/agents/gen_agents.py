@@ -112,7 +112,7 @@ def main():
     os.makedirs(AG, exist_ok=True)
     rows_e, falta = [], []
     mats = [(k, v["nome"], ",".join(v["categorias"]), "existente", "") for k, v in cur["existentes"].items()]
-    mats += [(m["slug"], m["nome"], ",".join(m["categorias"]), "nova", m["decisao"]) for m in cur["novas"] if m["decisao"].startswith("incluir")]
+    mats += [(m["slug"], m["nome"], ",".join(m["categorias"]), "nova", m["decisao"]) for m in cur["novas"] if not m["decisao"].startswith("agrupar")]  # incluir + adiar: toda matéria tem especialista; agrupar:<x> = associação explícita (ver auditoria_agentes.py)
     cmap = {"E": "ENEM", "V": "Vestibulares", "C": "Concursos"}
     for slug, nome, cats, tipo, dec in mats:
         if slug not in ESPEC: falta.append(slug); continue
@@ -132,6 +132,7 @@ def main():
          "- Tarefas multi-matéria: `claude --agent coordenador-pedagogico` e peça, ex.: \"adicione 200 questões de Física, foco em difíceis\". O coordenador grava um plano em `tool/content/plans/`, aciona poucos agentes por vez e consolida. (Subagentes não acionam outros subagentes: fora da sessão principal o coordenador só entrega o plano.)",
          "- Contexto vivo de qualquer matéria: `python tool/content/agents/ctx.py <slug>`. Protocolo comum: `docs/content/agentes/PROTOCOLO_ESPECIALISTA.md`.",
          "- **Matéria nova**: (1) incluir em `tool/content/curriculum/materias_novas.txt` e `python tool/content/gen_matrix.py`; (2) adicionar entrada em `especializacoes.py`; (3) `python tool/content/agents/gen_agents.py`; (4) `python -m unittest discover -s tool/content/agents` (falha se faltar agente).",
+         "- **Regra permanente**: toda matéria (currículo, lote, família geradora, app, plano), existente ou futura, tem `esp-<slug>` ou decisão explícita `agrupar:<slug-com-agente>`. `python tool/content/agents/auditoria_agentes.py --md` gera `MAPA_MATERIA_ESPECIALISTA.md` e falha se houver lacuna; faz parte de `python -m unittest discover -s tool/content/agents`. Agentes mantêm contexto reduzido (ctx.py carrega os dados vivos).",
          "- Independência: especialista produz; **outro** agente resolve em modo cego (`valida-gabaritos`), revisa (`revisor-pedagogico`, `revisor-<categoria>`, auditores); o pipeline decide o estado. Validação por IA não é revisão humana.\n",
          "## Transversais\n", "| Agente | Responsabilidade |", "|---|---|"]
     L += [f"| `{n}` | {d} |" for n, d in rows_t]

@@ -66,3 +66,7 @@ Detalhe: `docs/content/AUDITORIA_REJEICOES.md`. Causas dominantes: fonte não ve
 - Referência incompleta (caput sem §, inciso sem caput, jurisprudência não aberta) → `null` e sugestão de correção na nota; jurisprudência (STJ/STF) só verificada se a página do tribunal foi aberta.
 - Marcação por bloco ("30/30 true") é suspeita por si: justifique por questão.
 - Matérias jurídicas/contábeis continuam com **revisão humana especializada obrigatória**; nenhum gate foi flexibilizado.
+
+## Regras permanentes (29/11/2026)
+- **Não reordene alternativas nem tente equilibrar letras**: o embaralhamento é feito por código na exportação (`tool/content/pipeline/embaralhar.py`). Nunca escreva alternativas que dependam de posição ("todas as anteriores", "A e B", "alternativa C"); a explicação deve justificar cada alternativa pelo conteúdo, não pela letra.
+- Matéria nova só existe com agente `esp-<slug>` ou decisão explícita `agrupar:<slug-com-agente>` (teste `tool/content/agents/test_agents.py`). Mantenha seu contexto curto: dados vivos vêm de `ctx.py`.

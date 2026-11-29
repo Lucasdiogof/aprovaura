@@ -3,11 +3,19 @@ import json, os, re, unittest
 D = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(D, "..", "..", ".."))
 AG = os.path.join(ROOT, ".claude", "agents")
 cur = json.load(open(os.path.join(D, "..", "curriculum", "curriculum.json"), encoding="utf-8"))
-SLUGS = list(cur["existentes"]) + [m["slug"] for m in cur["novas"] if m["decisao"].startswith("incluir")]
+SLUGS = list(cur["existentes"]) + [m["slug"] for m in cur["novas"] if not m["decisao"].startswith("agrupar")]  # incluir + adiar; agrupar = associação explícita (auditoria_agentes)
 TRANSV = ["coordenador-pedagogico", "revisor-enem", "revisor-vestibulares", "revisor-concursos", "valida-gabaritos",
           "revisor-pedagogico", "auditor-duplicidades", "auditor-fontes-licencas", "auditor-legislacao", "gestor-acervo"]
 
+import sys; sys.path.insert(0, D)
+import auditoria_agentes as AA
+
 class Agentes(unittest.TestCase):
+    def test_nenhuma_materia_sem_especialista(self):
+        """Currículo, lotes, legado, famílias geradoras, app e planos: toda matéria tem agente (próprio ou agrupar:<slug>)."""
+        self.assertEqual(AA.problemas(), [])
+    def test_contexto_reduzido(self):
+        for f in os.listdir(AG): self.assertLessEqual(os.path.getsize(os.path.join(AG, f)), 9000, f)
     def test_um_agente_por_materia(self):
         for s in SLUGS: self.assertTrue(os.path.exists(os.path.join(AG, f"esp-{s}.md")), f"falta esp-{s}")
     def test_sem_agentes_orfaos(self):

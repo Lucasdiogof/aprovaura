@@ -9,7 +9,7 @@ def main(slug):
     cur = ld("curriculum/curriculum.json"); src = {s["id"]: s for s in ld("curriculum/sources.json")["sources"]}
     inv = ld("state/inventory.json"); l1 = ld("state/inventory_topics_l1.json")
     ex = cur["existentes"].get(slug); nv = next((m for m in cur["novas"] if m["slug"] == slug), None)
-    if not (ex or nv): sys.exit(f"matéria desconhecida: {slug}. Matérias: " + ", ".join(sorted(list(cur['existentes']) + [m['slug'] for m in cur['novas'] if m['decisao'].startswith('incluir')])))
+    if not (ex or nv): sys.exit(f"matéria desconhecida: {slug}. Matérias: " + ", ".join(sorted(list(cur['existentes']) + [m['slug'] for m in cur['novas'] if not m['decisao'].startswith('agrupar')])))
     print(f"# {slug}\n")
     if ex:
         print(f"Existente · {ex['nome']} · área {ex['area']} · categorias {ex['categorias']} · meta {ex['meta']}")

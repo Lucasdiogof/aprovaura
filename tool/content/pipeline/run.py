@@ -181,8 +181,9 @@ def cmd_export_sql(lote):
     qs = [q for q in load(lote).values() if q["estado"] == "publicavel"]
     out = [f"-- Lote {lote}: SOMENTE staging (invisível ao app). Gerado por pipeline/run.py. Promoção ao catálogo só com autorização do dono.",
            "begin;", f"insert into content_batches (code, version, description, status) values ({sql_str(lote)}, 1, 'lote gerado pelo pipeline', 'em_staging') on conflict (code) do nothing;"]
-    for q in sorted(qs, key=lambda x: x["id"]):
-        prov = {"origin": q["origem"], "refs": q.get("referencias", [])}
+    import embaralhar  # visão exportada: alternativas embaralhadas por código (ver embaralhar.py); o estado do pipeline não muda
+    for q in sorted((embaralhar.aplicar(x) for x in qs), key=lambda x: x["id"]):
+        prov = {"origin": q["origem"], "refs": q.get("referencias", []), "ordem_original": q.get("ordem_original"), "embaralhada": q.get("embaralhada", False)}
         out.append("insert into content_question_staging (batch_id, source_key, subject, topic_key, categories, locale, prompt, options, correct_index, explanation, difficulty, provenance, validation_state, reference_date, expires_at) "
                    f"select b.id, {sql_str(q['id'])}, {sql_str(q['materia'])}, {sql_str(q['topico'])}, {sql_arr(q['categorias'])}, {sql_str(q.get('idioma', 'pt-BR'))}, {sql_str(q['enunciado'])}, {sql_arr(q['alternativas'])}, {q['gabarito']}, {sql_str(q['explicacao'])}, {sql_str(q['dificuldade'])}, {sql_str(json.dumps(prov, ensure_ascii=False))}::jsonb, 'publicavel', "
                    f"{sql_str(q['data_referencia']) + '::date' if q.get('data_referencia') else 'null'}, {sql_str(q['expira_em']) + '::date' if q.get('expira_em') else 'null'} from content_batches b where b.code = {sql_str(lote)} on conflict (batch_id, source_key) do nothing;")
@@ -289,7 +290,7 @@ def cmd_ingest_fontes(lote):
 
 
 CMDS = {"retomar-infra": cmd_retomar_infra, "ingest": cmd_ingest, "dedupe": cmd_dedupe, "blind-export": cmd_blind_export, "ingest-resolution": cmd_ingest_resolution,
-        "ingest-review": cmd_ingest_review, "reabrir": cmd_reabrir, "herdar-resolucao": cmd_herdar_resolucao, "ingest-fontes": cmd_ingest_fontes, "status": cmd_status, "export-sql": cmd_export_sql, "report": cmd_report}
+        "ingest-review": cmd_ingest_review, "reabrir": cmd_reabrir, "herdar-resolucao": cmd_herdar_resolucao, "ingest-fontes": cmd_ingest_fontes, "status": cmd_status, "export-sql": cmd_export_sql, "report": cmd_report, "gabaritos": lambda *_: __import__("gabaritos").main()}
 
 if __name__ == "__main__":
     if len(sys.argv) < 2 or sys.argv[1] not in CMDS: sys.exit(__doc__)
