@@ -53,7 +53,7 @@ def fam_abc_faixa_valor(r):
                        (k70, "parou ao atingir 70% do valor acumulado, e não 80%"), (k90, "seguiu até acumular 90% do valor, e não 80%"), (k50, "parou ao atingir metade do valor total"),
                        (k + 2, "incluiu dois itens a mais depois de atingir os 80%"), (k - 2, "parou dois itens antes de atingir os 80%"), (k - 1, "parou um item antes de atingir os 80%"), (round(0.3 * n), "aplicou 30% sobre o número de itens, sem acumular valor"), (n - 1, "contou todos os itens, exceto o de menor valor")], minimo=1)
         if ds and k_estrito != k: break
-    BRn = lambda x: BR(x, 2).rstrip("0").rstrip(",") if "," in BR(x, 2) else BR(x, 2)
+    BRn = lambda x: BR(x, 2)
     linhas = "; ".join(f"P{i + 1}: {BR(q, 0)} un. × R$ {BRn(p)}" for i, (q, p) in enumerate(zip(qs, ps)))
     ctx = r.choice(["O almoxarifado de um hospital", "O estoque de peças de uma fábrica", "O depósito de materiais de uma prefeitura", "O centro de distribuição de uma rede de farmácias"])
     return D(f"{ctx} controla {n} itens, com consumo anual (quantidade × preço unitário): {linhas}. Na curva ABC, a classe A reúne os itens de maior valor anual, em ordem decrescente, necessários para acumular pelo menos 80% do valor total consumido. Quantos itens pertencem à classe A?",
@@ -139,9 +139,10 @@ def fam_cdb_ir_regressivo(r):
 
 def fam_superavit_financeiro(r):
     while True:
-        PF = r.randrange(100, 701, 50); AF = PF + r.randrange(150, 651, 50); AP = r.randrange(300, 1801, 100); PP = r.randrange(50, 451, 50); c = AF - PF
+        PF = r.randrange(100, 701, 50); AF = PF + r.randrange(250, 851, 50); AP = r.randrange(300, 1801, 100); PP = r.randrange(50, 251, 50); c = AF - PF
         ds = _tres_posto(r, c, [(AF + AP - PF - PP, "calculou o saldo patrimonial (todo o ativo menos todo o passivo)"), (AF - PF - PP, "deduziu também o passivo permanente"), (AF + AP - PF, "somou o ativo permanente ao financeiro"), (AF - PP, "confundiu o passivo financeiro com o permanente"),
-                       (AF - 2 * PF, "deduziu o passivo financeiro em duplicidade"), (AF - PF + PP, "somou o passivo permanente ao superávit"), (AF - PF - PP / 2, "deduziu metade do passivo permanente"), (AF + PF, "somou o passivo financeiro ao ativo financeiro"), (AF, "ignorou o passivo financeiro"), (AF + AP, "tomou todo o ativo, sem deduzir passivos")], minimo=1)
+                       (AF - 2 * PF, "deduziu o passivo financeiro em duplicidade"), (AF - PF + PP, "somou o passivo permanente ao superávit"), (AF - PF - PP / 2, "deduziu metade do passivo permanente"), (AF + PF, "somou o passivo financeiro ao ativo financeiro"), (AF, "ignorou o passivo financeiro"), (AF + AP, "tomou todo o ativo, sem deduzir passivos"),
+                       (AF - PF - PP - PF / 2, "deduziu, além dos passivos, mais metade do passivo financeiro"), (AF - PF - PP * 2, "deduziu o passivo permanente em dobro"), (AF - PF - PF / 2, "deduziu uma vez e meia o passivo financeiro"), (c - PF, "deduziu o passivo financeiro duas vezes sobre o superávit")], minimo=1)
         if ds: break
     ent, un = r.choice([("o Estado", "milhões"), ("o Distrito Federal", "milhões"), ("o Município", "mil"), ("uma autarquia municipal", "mil")])
     return D(f"No balanço patrimonial do exercício anterior, {ent} apresenta (em R$ {un}): ativo financeiro {BR(AF, 0)}, ativo permanente {BR(AP, 0)}, passivo financeiro {BR(PF, 0)} e passivo permanente {BR(PP, 0)}. Conforme a Lei 4.320/1964, art. 43, § 2º, qual é o superávit financeiro disponível como fonte para abertura de crédito adicional, em R$ {un}? (Desconsidere créditos adicionais transferidos e operações de crédito vinculadas.)",

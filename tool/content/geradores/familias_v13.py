@@ -230,13 +230,15 @@ def fam_ldb_carga_horaria(r):
         if modo == "dias_faltantes":
             D_ = r.randint(188, 199); E = r.randint(2, 8); ef = D_ - E; c = 200 - ef
             ds = _sorteia(r, c, [(200 - D_, "não descontou os dias reservados aos exames finais"), (E, "informou apenas os dias de exames finais"), (ef, "informou os dias efetivos, e não os que faltam para 200"), (D_, "informou os dias de calendário, e não os que faltam"),
-                                 (c + 20, "usou 220 dias como mínimo"), (c + E, "somou novamente os dias de exames ao que faltava")])
+                                 (c + 20, "usou 220 dias como mínimo"), (c + E, "somou novamente os dias de exames ao que faltava"),
+                                 (c // 2, "considerou só metade dos dias que faltam"), (200 - D_ - E, "subtraiu os dias de exames duas vezes ao calcular o que falta"), (c + 3 * E, "somou três vezes os dias de exames ao que faltava")])
         elif modo == "horas_faltantes":
             d = r.randint(150, 199); hx = r.randint(40, 50); h = hx / 10; tot = d * hx / 10
             if tot >= C: continue
             c = round(C - tot, 2)
             pool = [(tot, "informou as horas já cumpridas"), (float(C), "informou a carga mínima, sem descontar as horas cumpridas"), (round(C + tot, 2), "somou as horas cumpridas à carga mínima em vez de subtrair"), (round(C - d * (h + 0.5), 2), "somou 30 minutos de recreio às horas diárias de efetivo trabalho"), (round(C - 200 * h, 2), "tomou 200 dias, e não os dias efetivamente cumpridos, como já realizados"),
-                    (round(Co - tot, 2), f"usou a carga mínima da outra etapa da educação básica ({BR(Co, 0)} h)")]
+                    (round(Co - tot, 2), f"usou a carga mínima da outra etapa da educação básica ({BR(Co, 0)} h)"),
+                    (round(c / 2, 2), "considerou só metade das horas que faltam"), (round(C - (d + 1) * h, 2), "contou um dia de efetivo trabalho a mais do que o cumprido")]
             if hx % 10: pool += [(round(C - d * math.ceil(h), 2), "arredondou para cima as horas diárias"), (round(C - d * math.floor(h), 2), "desprezou a fração de hora diária")]
             ds = _sorteia(r, c, pool)
         else:
@@ -289,7 +291,7 @@ def fam_carencia_rgps(r):
         ds = _sorteia(r, c, pool)
         if ds: break
     if modo == "geral":
-        return D(f"{tpl.format(p=p, x=x)} Segundo a Lei 8.213/91, quantas contribuições ainda faltam para cumprir a carência exigida?", c, N, ds,
+        return D(f"{(tpl if x > 1 else tpl.replace('contribuições mensais', 'contribuição mensal')).format(p=p, x=x)} Segundo a Lei 8.213/91, quantas contribuições ainda faltam para cumprir a carência exigida?", c, N, ds,
                  f"Lei 8.213/91, art. 24 (carência = nº mínimo de contribuições mensais) e art. 25, {inc}: o benefício exige {req} contribuições; faltam {req} − {x} = {c}.", "facil",
                  cd(f"req={req}; pagas={x}", "correta=req-pagas", "valores=[VALS]"))
     return D(f"Segurado {p} urbano, inscrito na Previdência Social até 24/07/1991, completou a idade mínima para a aposentadoria por idade em {y} e comprova {x} contribuições mensais. Considerando {y} o ano de implementação das condições, pela tabela de transição do art. 142 da Lei 8.213/91, quantas contribuições ainda faltam para a carência?", c, N, ds,

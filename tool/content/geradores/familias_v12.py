@@ -155,10 +155,10 @@ def fam_sus_indicadores(r):
         elif modo == "prev":
             ag = r.choice(list(_CRONICOS)); lo, hi = _CRONICOS[ag]; tlo, thi = math.ceil(P * lo / 1e5), int(P * hi / 1e5)
             if thi < max(tlo, 6): continue
-            T = r.randint(max(tlo, 6), thi); Nw = r.randint(1, max(1, T // 6)); c = round(T / P * 1e5, 2); u = "por 100 mil habitantes"
+            T = r.randint(max(tlo, 6), thi); Nw = r.randint(1, max(1, min(T // 6, P // 4000))); c = round(T / P * 1e5, 2); u = "por 100 mil habitantes"
             pool = [(Nw / P * 1e5, "usou apenas os casos novos (calculou a incidência)"), (T / P * 1e3, "usou a base de 1.000 habitantes em vez de 100 mil"), ((T - Nw) / P * 1e5, "descontou os casos novos do total de casos existentes"),
                     (T / P * 1e4, "usou a base de 10 mil habitantes em vez de 100 mil"), (T / P * 1e6, "usou a base de 1 milhão de habitantes em vez de 100 mil"), ((T + Nw) / P * 1e5, "somou os casos novos aos casos existentes, contando-os duas vezes")]
-            enun = f"Em {lug} com {N(P)} habitantes, em uma data de referência havia {N(T)} pessoas com {ag}, das quais {Nw} foram diagnosticadas no último mês. Qual é a prevalência nessa data, por 100 mil habitantes?"
+            enun = f"Em {lug} com {N(P)} habitantes, em uma data de referência havia {N(T)} pessoas com {ag}, das quais {Nw} {'foi diagnosticada' if Nw == 1 else 'foram diagnosticadas'} no último mês. Qual é a prevalência nessa data, por 100 mil habitantes?"
             passos = f"Prevalência = casos existentes (novos e antigos)/população × 100.000 = {N(T)}/{N(P)}·100.000 = {BR(c)} por 100 mil habitantes."
             cod = cd(f"P={P}; total={T}; novos_mes={Nw}", "correta=round(total/P*100000,2)", "valores=[VALS]")
         elif modo == "letal":
@@ -204,7 +204,8 @@ def fam_densidade_crescimento_vegetativo(r):
         elif modo == "dens_ha":
             lug, As, dlo, dhi = r.choice(_LUGARES); A = r.choice(As); d = r.randint(dlo, dhi); pop = d * A; c = float(d); ha = A * 100
             pool = [(pop / ha, "não converteu hectares em km² (usou a área em ha direto)"), (pop / (ha / 10), "converteu hectares em km² dividindo por 10"), (pop / (ha * 100), "multiplicou a área por 100 em vez de dividir"),
-                    (pop / (ha / 1000), "converteu hectares em km² dividindo por 1.000"), (pop / (ha / 10000), "converteu hectares em km² dividindo por 10.000 (1 ha = 10.000 m²)")]
+                    (pop / (ha / 1000), "converteu hectares em km² dividindo por 1.000"), (pop / (ha / 10000), "converteu hectares em km² dividindo por 10.000 (1 ha = 10.000 m²)"),
+                    (pop / (ha / 100000), "converteu hectares em km² dividindo por 100.000")]
             enun = f"{lug} tem {N(pop)} habitantes e área de {N(ha)} hectares (1 km² = 100 ha). Qual é a densidade demográfica, em hab/km²?"
             passos = f"Área = {N(ha)}/100 = {N(A)} km²; densidade = {N(pop)}/{N(A)} = {N(d)} hab/km²."
             cod = cd(f"pop={pop}; area_ha={ha}", "area_km2=area_ha/100", "correta=round(pop/area_km2,2)", "valores=[VALS]")
@@ -213,11 +214,13 @@ def fam_densidade_crescimento_vegetativo(r):
             emi = round(pop * r.choice([0.001, 0.002, 0.003, 0.004])); imi = round(pop * r.choice([0.001, 0.002, 0.003, 0.005])); c = round((nas - obi) * 100 / pop, 3)
             if nas <= obi: continue
             pool = [((nas - obi + imi - emi) / pop * 100, "incluiu o saldo migratório (calculou o crescimento total)"), (nas / pop * 100, "usou apenas os nascimentos (taxa de natalidade)"), ((nas - obi) / pop * 1000, "usou a base de 1.000 (‰) mas apresentou como porcentagem"),
-                    (obi / pop * 100, "usou apenas os óbitos (taxa de mortalidade)"), ((nas + obi) / pop * 100, "somou nascimentos e óbitos em vez de subtraí-los"), ((nas - obi) / pop, "informou a fração, sem multiplicar por 100")]
+                    (obi / pop * 100, "usou apenas os óbitos (taxa de mortalidade)"), ((nas + obi) / pop * 100, "somou nascimentos e óbitos em vez de subtraí-los"), ((nas - obi) / pop, "informou a fração, sem multiplicar por 100"),
+                    ((nas - obi + imi) / pop * 100, "somou os imigrantes ao saldo de nascimentos e óbitos"), ((nas - obi) / pop * 1e4, "usou a base de 10 mil em vez de 100"), ((nas - obi - emi) / pop * 100, "descontou os emigrantes do saldo vegetativo"),
+                    ((nas + imi) / pop * 100, "somou nascimentos e imigrantes, sem descontar os óbitos")]
             enun = f"Em um ano, uma cidade de {N(pop)} habitantes registrou {N(nas)} nascimentos e {N(obi)} óbitos, além de {N(imi)} imigrantes e {N(emi)} emigrantes. Qual foi a taxa de crescimento vegetativo, em porcentagem da população?"
             passos = f"Crescimento vegetativo = nascimentos − óbitos (a migração não entra) = {N(nas)} − {N(obi)} = {N(nas - obi)}; taxa = {N(nas - obi)}/{N(pop)} = {BR(c, 3)}%."
             cod = cd(f"pop={pop}; nasc={nas}; obitos={obi}; imigrantes={imi}; emigrantes={emi}", "saldo_vegetativo=nasc-obitos", "correta=round(saldo_vegetativo*100/pop,3)", "valores=[VALS]")
-        ds = _lim(r, [(round(v, 3), w) for v, w in pool], c, minimo=0.01 if modo != "cresc" else 0.0005)
+        ds = _lim(r, [(round(v, 3), w) for v, w in pool], c, minimo=0.1 if modo == "dens_ha" else 0.01 if modo != "cresc" else 0.0005)
         if ds: break
     if modo == "cresc": return D(enun, c, lambda v: BR(v, 3) + "%", ds, passos, "medio", cod)
     return D(enun, c, _fm("hab/km²"), ds, passos, "medio", cod)
@@ -228,14 +231,14 @@ def fam_escala_cartografica(r):
     modo = r.choice(["real", "mapa", "area", "denom"])
     while True:
         E = r.choice([25000, 50000, 100000, 250000, 500000, 1000000, 2000000])
-        m = r.choice([2, 3, 4, 5, 6, 8, 10, 12.5, 15] if modo != "area" else [2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 25, 30, 40, 50, 80])
+        m = r.choice([2, 3, 4, 5, 6, 8, 10, 12.5, 15] + ([2.5, 3.5, 4.5, 6.5, 7.5, 9.5, 11.5] if modo == "mapa" else []) if modo != "area" else [2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 25, 30, 40, 50, 80])
         if abs(round(m * E / 1e5, 2) - m * E / 1e5) > 1e-9: continue  # distância real exata em 2 casas
         if modo == "area" and (abs(round(m * E * E / 1e10, 2) - m * E * E / 1e10) > 1e-9 or m * E * E / 1e10 < 1): continue  # área exata em 2 casas e >= 1 km²
         if modo == "real":
             c = round(m * E / 1e5, 2)
             pool = [(m * E / 1e3, "dividiu por 1.000, tratando 1 km como 1.000 cm"), (m * E / 100, "dividiu por 100 (converteu cm em m, e não em km)"), (m / E * 1e5, "dividiu pela escala em vez de multiplicar"), (m * E / 1e4, "dividiu por 10.000, tratando 1 km como 10.000 cm"),
                     (m * E / 1e6, "dividiu por 1.000.000, tratando 1 km como 1.000.000 cm"), (m * E / 1e7, "dividiu por 10.000.000, tratando 1 km como 10^7 cm"),
-                    (c * 1.609, "converteu km em milhas multiplicando por 1,609 em vez de dividir"), (c / 1.609, "converteu o resultado de km para milhas (÷ 1,609)")]
+                    (float(m), "informou a medida do mapa sem aplicar a escala"), (E / 1e5, "converteu apenas a escala em km, sem multiplicar pela medida"), (c * 1.609, "converteu km em milhas multiplicando por 1,609 em vez de dividir"), (c / 1.609, "converteu o resultado de km para milhas (÷ 1,609)")]
             enun = f"Em um mapa na escala 1:{N(E)}, duas cidades distam {N(m)} cm. Qual é a distância real entre elas, em km?"
             passos = f"Distância real = {N(m)} cm × {N(E)} = {N(m * E)} cm = {N(c)} km (1 km = 100.000 cm)."; f = _fm("km")
             cod = cd(f"E={E}; cm_mapa={m}", "cm_real=cm_mapa*E", "correta=round(cm_real/100000,2)", "valores=[VALS]")
@@ -243,7 +246,7 @@ def fam_escala_cartografica(r):
             D_ = round(m * E / 1e5, 2); c = round(D_ * 1e5 / E, 2)
             pool = [(D_ * 1e3 / E, "converteu km em cm multiplicando por 1.000"), (D_ * 100 / E, "converteu km em cm multiplicando por 100"), (D_ * 1e6 / E, "converteu km em cm multiplicando por 1.000.000"), (D_ * 1e7 / E, "converteu km em cm multiplicando por 10.000.000"),
                     (D_ * 1e4 / E, "converteu km em cm multiplicando por 10.000"), (D_ * E / 1e5, "multiplicou os km pela escala e dividiu por 100.000"),
-                    (c * 2.54, "expressou o resultado como se estivesse em polegadas (× 2,54)"), (c / 2.54, "converteu o resultado de cm para polegadas (÷ 2,54)")]
+                    (D_, "manteve o valor em km, sem aplicar a escala"), (1 / c, "inverteu a razão (dividiu 1 pelo resultado)"), (D_ * 1.609 * 1e5 / E, "converteu km em milhas (× 1,609) antes de aplicar a escala"), (D_ / 1.609 * 1e5 / E, "tratou os km como milhas (÷ 1,609) antes de aplicar a escala"), (c * 2.54, "expressou o resultado como se estivesse em polegadas (× 2,54)"), (c / 2.54, "converteu o resultado de cm para polegadas (÷ 2,54)")]
             enun = f"Dois portos distam {N(D_)} km em linha reta. Em um mapa na escala 1:{N(E)}, qual será a distância entre eles, em cm?"
             passos = f"{N(D_)} km = {N(D_ * 1e5)} cm; distância no mapa = {N(D_ * 1e5)}/{N(E)} = {N(c)} cm."; f = _fm("cm")
             cod = cd(f"E={E}; km_real={D_}", "correta=round(km_real*100000/E,2)", "valores=[VALS]")
@@ -257,11 +260,16 @@ def fam_escala_cartografica(r):
         else:
             Dk = round(m * E / 1e5, 2); c = float(E)
             pool = [(Dk * 1e3 / m, "converteu km em cm multiplicando por 1.000"), (Dk * 1e2 / m, "converteu km em cm multiplicando por 100"), (Dk * 1e6 / m, "converteu km em cm multiplicando por 1.000.000"), (Dk * 1e7 / m, "converteu km em cm multiplicando por 10.000.000"),
-                    (Dk * 1e4 / m, "converteu km em cm multiplicando por 10.000")]
+                    (Dk * 1e4 / m, "converteu km em cm multiplicando por 10.000"),
+                    (Dk * 1e5, "usou a distância real em cm sem dividir pelos cm do mapa"), (Dk * 1e5 * m, "multiplicou a distância real em cm pelos cm do mapa"), (Dk / m, "dividiu os km pelos cm do mapa, sem converter unidades")]
             enun = f"Uma distância real de {N(Dk)} km está representada por {N(m)} cm em um mapa. Qual é o denominador N da escala 1:N desse mapa?"
             passos = f"{N(Dk)} km = {N(Dk * 1e5)} cm; escala = {N(m)} : {N(Dk * 1e5)} = 1 : {N(Dk * 1e5 / m)}."; f = N
             cod = cd(f"km_real={Dk}; cm_mapa={m}", "correta=round(km_real*100000/cm_mapa,2)", "valores=[VALS]")
-        ds = _lim(r, [(round(v, 2), w) for v, w in pool], c, minimo=0.01)
+        pl = [(round(v, 2), w) for v, w in pool]
+        for _ in range(30):  # evita a correta sempre ser a alternativa de texto mais curto (pista de formato)
+            ds = _lim(r, pl, c, minimo=0.01)
+            if not ds: break
+            if len(f(c)) >= min(len(f(v)) for v, _w in ds) or r.random() < .1: break
         if ds: break
     return D(enun, c, f, ds, passos, "medio", cod)
 

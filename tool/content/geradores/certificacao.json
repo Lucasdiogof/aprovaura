@@ -1392,15 +1392,12 @@
   "pendencias": []
  },
  "sus_indicadores": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "0d27551a9889",
   "esquema_hash": 2,
-  "parecer": "corrigir",
+  "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": [
-   "Concordancia: no modo prevalencia o enunciado produz 'das quais 1 foram diagnosticadas no ultimo mes' (35/1000 sementes, Nw=1); usar 'foi/foram' conforme Nw.",
-   "Menor: Nw ate T//6 e irreal para hipertensao/diabetes em acompanhamento (ate ~20 mil novos diagnosticos no mes em 800 mil hab.); limitar Nw para cronicos nao agudos. Faixas de incidencia (TB<=100, hanseniase<=40, sifilis<=150 /100 mil) plausiveis mas nao verificaveis em fonte do cache (sem base epidemiologica local): declarado, nao verificado."
-  ]
+  "pendencias": []
  },
  "reagente_limitante_massa": {
   "status": "certificada",
@@ -1427,15 +1424,12 @@
   "pendencias": []
  },
  "carencia_rgps": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "509514f2e373",
   "esquema_hash": 2,
-  "parecer": "corrigir",
+  "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": [
-   "Concordancia: 'comprova 1 contribuicoes mensais' (37/1000 sementes, x=1 nos beneficios de 10/12/24 meses); ajustar singular/plural.",
-   "Pendencias anteriores OK (aposentadoria especial restrita a empregado/avulso; auxilio-reclusao com 'demais requisitos atendidos'; posto agora [270,242,141,147]/800). Art. 25 (I-IV: 12/180/10/24) e tabela do art. 142 (1996=90 etc.) conferidos no cache. Observacao menor: distrator '240 = 20 anos' coincide com tempo minimo de contribuicao pos-EC 103/2019 para homens, mas o enunciado ancora 'Segundo a Lei 8.213/91'; 'contribuinte individual' em inscrito ate 1991 e anacronismo leve."
-  ]
+  "pendencias": []
  },
  "frete_modal_economia": {
   "status": "certificada",
@@ -1446,16 +1440,12 @@
   "pendencias": []
  },
  "superavit_financeiro": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "9737c9f70f4e",
   "esquema_hash": 2,
-  "parecer": "corrigir",
-  "capacidade": "baixa",
-  "pendencias": [
-   "Pendências 1 (escala: agora R$ milhões para Estado/DF e R$ mil para município/autarquia municipal) e 2 (distrator 0: 0 em 800 sementes) CONFIRMADAS corrigidas; Lei 4.320 art. 43 §2º conferido no cache.",
-   "Posto numérico enviesado: [273,252,195,80] em 800 (correta é o maior valor em só 10%, é um dos dois menores em 66%; chi2~112), porque o pool tem quase só erros que dão valor maior e os menores (AF-2PF, AF-PF-PP) frequentemente caem <=0 e são descartados com minimo=1. Passa o limiar da ferramenta (>=8%) mas é pista residual; acrescentar erros plausíveis que gerem valores menores positivos ou reduzir PP/PF máximos.",
-   "Fórmula única (AF-PF): baixa variabilidade conceitual (capacidade média/baixa)."
-  ]
+  "parecer": "certificar",
+  "capacidade": "media",
+  "pendencias": []
  },
  "hw_heterozigotos": {
   "status": "certificada",
@@ -1472,9 +1462,10 @@
   "parecer": "corrigir",
   "capacidade": "media",
   "pendencias": [
-   "Pendência 1 (migração irreal) CORRIGIDA: imi<=0,5% e emi<=0,4% da população.",
-   "Pendência 2 (posto) NÃO corrigida: em 600 sementes posto [111,207,173,109] (63% nas duas posições do meio, chi2~46). Por modo: 'dens_ha' nunca tem a correta como menor valor (pool 3 abaixo/2 acima: postos 0/1/2/3 = 0/75/79/43) e 'cresc' tem a correta como maior em só 9% (17/186). Ampliar os pools (ha: ao menos 3 erros acima e 3 abaixo; cresc: mais erros acima de c) ou balancear o posto-alvo.",
-   "Em ~64% das questões 'dens_ha' há distrator <1 hab/km² (ex.: 0,03 hab/km²), absurdo e eliminável sem cálculo; distratores 3 casas arredondados e exibidos com 2 casas (0,0246 aparece como 0,03)."
+   "Modo dens_ha (~1/3 das questoes): todos os distratores sao a correta x10^k; em 294 sementes o posto da correta e so 0/1/2 (103/107/84) e nunca o maior valor (pool nao tem erro acima de c alem de 3 casas; pendencia 2 persiste neste modo). Correta sempre menor ou segunda menor, e distratores sao mera mudanca de virgula, pista de posicao/escala.",
+   "Modo dens_ha: em ~11% (32/294) ha distrator <1 hab/km2 (ex.: 2,46 hab/km2 contra correta 246), absurdo e eliminavel sem calculo (reduzido, mas nao removido, vs. 64% anterior).",
+   "Posto global ainda assimetrico: [169,184,159,88] (maior valor so 15%); solucao: ampliar pools de dens_ha com erros acima de c (ex.: multiplicar por 10/100 a partir de c ou pop/(ha/100) ja e c) e balancear posto-alvo.",
+   "Confirmado corrigido: migracao realista (imi<=0,5%, emi<=0,4%), distratores cresc exibidos com 3 casas coerentes, gabarito unico em 900 sementes, why fiel."
   ]
  },
  "colisao_inelastica_momento": {
@@ -1502,16 +1493,12 @@
   "pendencias": []
  },
  "abc_faixa_valor": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "6bc979ea6f1e",
   "esquema_hash": 2,
-  "parecer": "corrigir",
+  "parecer": "certificar",
   "capacidade": "alta",
-  "pendencias": [
-   "Formatação monetária incorreta: preços aparecem como 'R$ 3,5' (1.364 ocorrências em 800 sementes) em vez de 'R$ 3,50' — inaceitável em enunciado de concurso (BRn remove o zero).",
-   "Pendências 1 (posto: agora [208,210,219,163], ok) e 2 (why do k90: 'seguiu até acumular 90%, e não 80%') CONFIRMADAS corrigidas.",
-   "Não bloqueante: k_estrito sempre == k-1 (duas entradas redundantes no pool, deduplicadas); em ~16% das sementes o acumulado fica a <0,5 p.p. do limite de 80% (correto exato, mas apertado)."
-  ]
+  "pendencias": []
  },
  "risco_auditoria": {
   "status": "certificada",
@@ -1538,15 +1525,12 @@
   "pendencias": []
  },
  "escala_cartografica": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "3c89fe88d334",
   "esquema_hash": 2,
-  "parecer": "corrigir",
+  "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": [
-   "Pista de formato NAO corrigida: correta estritamente mais curta em 78% das questoes do modo 'mapa' (115/147), 51% em 'real' (80/156), 35% em 'area' (54/152); distratores seguem sendo so potencias de 10 da correta (0,03 cm; 1.500 cm), o numero 'limpo' e o menor.",
-   "Modo 'denom': pool so com deslocamentos de 10^k e nunca ha correta no posto 0 (so 2 distratores maiores possiveis); distratores de mesma ordem de grandeza (E/D, D*E, sem converter) continuam ausentes."
-  ]
+  "pendencias": []
  },
  "horas_extras_noturno": {
   "status": "certificada",
@@ -1565,15 +1549,12 @@
   "pendencias": []
  },
  "ldb_carga_horaria": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "def35a1640a2",
   "esquema_hash": 2,
-  "parecer": "corrigir",
-  "capacidade": "media",
-  "pendencias": [
-   "Posto da correta ainda enviesado (pendencia nao resolvida): posto 0 em 40% (241/600), posto 3 em 13%; em dias_faltantes a correta (3-20) nunca e a maior e fica sempre muito abaixo de dois distratores ~180-199 (posto 3 inexistente); em horas_faltantes posto 0 em 45%. Sugerir distratores menores/maiores para equilibrar.",
-   "(Corrigidos e confirmados: jornada 4,0-5,0 h conforme art.34; dias_minimos 209-250 <= 260; sem ramo morto; art.24 I Lei 14.945/2024 800/1000 h e 200 dias conferido no cache.)"
-  ]
+  "parecer": "certificar",
+  "capacidade": "alta",
+  "pendencias": []
  },
  "ponto_pedido_seguranca": {
   "status": "certificada",
