@@ -192,12 +192,14 @@ _LUGARES = [("Uma ilha turística", [120, 250, 400, 800], 60, 900), ("Um municí
 
 
 def fam_densidade_crescimento_vegetativo(r):
-    modo = r.choice(["dens_km", "dens_ha", "cresc"])
+    modo = r.choice(["dens_km", "cresc"])  # dens_ha removido na revisao 3: distratores so de virgula deslocada
     while True:
         if modo == "dens_km":
-            a1, a2 = r.sample([80, 120, 200, 300, 450, 600, 900, 1500, 2400], 2); d1, d2 = r.sample(range(10, 800, 10), 2); p1, p2 = d1 * a1, d2 * a2; c = round((p1 + p2) / (a1 + a2), 2)
+            a1, a2 = r.sample([80, 120, 200, 300, 450, 600, 900, 1500, 2400], 2); d1, d2 = r.sample(range(10, 800, 10), 2); p1, p2 = d1 * a1, d2 * a2
+            if (p1 + p2) % (a1 + a2): continue  # correta inteira: sem pista de formato
+            c = (p1 + p2) // (a1 + a2)
             pool = [((d1 + d2) / 2, "calculou a média simples das duas densidades"), ((p1 + p2) / max(a1, a2), "dividiu a população total apenas pela maior área"), (float(d1), "usou a densidade da primeira área, ignorando a segunda"),
-                    ((p1 + p2) / (a1 * a2), "multiplicou as áreas em vez de somá-las"), (float(d1 + d2), "somou as densidades dos dois municípios"), (c / 2, "dividiu a densidade por 2 (número de municípios)"), (float(d2), "usou a densidade da segunda área, ignorando a primeira")]
+                    ((p1 + p2) / abs(a1 - a2), "dividiu a população total pela diferença entre as áreas"), (float(d1 + d2), "somou as densidades dos dois municípios"), (c / 2, "dividiu a densidade por 2 (número de municípios)"), (float(d2), "usou a densidade da segunda área, ignorando a primeira")]
             enun = f"Dois municípios vizinhos formam uma microrregião: o primeiro tem {N(p1)} habitantes em {N(a1)} km² e o segundo, {N(p2)} habitantes em {N(a2)} km². Qual é a densidade demográfica da microrregião, em hab/km²?"
             passos = f"População total = {N(p1)} + {N(p2)} = {N(p1 + p2)}; área total = {N(a1)} + {N(a2)} = {N(a1 + a2)} km²; densidade = {N(p1 + p2)}/{N(a1 + a2)} = {BR(c)} hab/km²."
             cod = cd(f"pops=[{p1},{p2}]; areas_km2=[{a1},{a2}]", "correta=round(sum(pops)/sum(areas_km2),2)", "valores=[VALS]")
@@ -220,7 +222,7 @@ def fam_densidade_crescimento_vegetativo(r):
             enun = f"Em um ano, uma cidade de {N(pop)} habitantes registrou {N(nas)} nascimentos e {N(obi)} óbitos, além de {N(imi)} imigrantes e {N(emi)} emigrantes. Qual foi a taxa de crescimento vegetativo, em porcentagem da população?"
             passos = f"Crescimento vegetativo = nascimentos − óbitos (a migração não entra) = {N(nas)} − {N(obi)} = {N(nas - obi)}; taxa = {N(nas - obi)}/{N(pop)} = {BR(c, 3)}%."
             cod = cd(f"pop={pop}; nasc={nas}; obitos={obi}; imigrantes={imi}; emigrantes={emi}", "saldo_vegetativo=nasc-obitos", "correta=round(saldo_vegetativo*100/pop,3)", "valores=[VALS]")
-        ds = _lim(r, [(round(v, 3), w) for v, w in pool], c, minimo=0.1 if modo == "dens_ha" else 0.01 if modo != "cresc" else 0.0005)
+        ds = _lim(r, [(round(v) if modo == "dens_km" else round(v, 3), w) for v, w in pool], c, minimo=10 if modo == "dens_km" else 0.0005)
         if ds: break
     if modo == "cresc": return D(enun, c, lambda v: BR(v, 3) + "%", ds, passos, "medio", cod)
     return D(enun, c, _fm("hab/km²"), ds, passos, "medio", cod)

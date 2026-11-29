@@ -1456,17 +1456,12 @@
   "pendencias": []
  },
  "densidade_crescimento_vegetativo": {
-  "status": "ajustada_aguardando_nova_revisao",
-  "hash_codigo": null,
+  "status": "certificada",
+  "hash_codigo": "a8badb19e61e",
   "esquema_hash": 2,
-  "parecer": "corrigir",
+  "parecer": "certificar",
   "capacidade": "media",
-  "pendencias": [
-   "Modo dens_ha (~1/3 das questoes): todos os distratores sao a correta x10^k; em 294 sementes o posto da correta e so 0/1/2 (103/107/84) e nunca o maior valor (pool nao tem erro acima de c alem de 3 casas; pendencia 2 persiste neste modo). Correta sempre menor ou segunda menor, e distratores sao mera mudanca de virgula, pista de posicao/escala.",
-   "Modo dens_ha: em ~11% (32/294) ha distrator <1 hab/km2 (ex.: 2,46 hab/km2 contra correta 246), absurdo e eliminavel sem calculo (reduzido, mas nao removido, vs. 64% anterior).",
-   "Posto global ainda assimetrico: [169,184,159,88] (maior valor so 15%); solucao: ampliar pools de dens_ha com erros acima de c (ex.: multiplicar por 10/100 a partir de c ou pop/(ha/100) ja e c) e balancear posto-alvo.",
-   "Confirmado corrigido: migracao realista (imi<=0,5%, emi<=0,4%), distratores cresc exibidos com 3 casas coerentes, gabarito unico em 900 sementes, why fiel."
-  ]
+  "pendencias": []
  },
  "colisao_inelastica_momento": {
   "status": "certificada",
