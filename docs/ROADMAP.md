@@ -1,8 +1,19 @@
 # AprovaAura: roadmap geral
 
-Atualizado em 29/11/2026. Página para ler no navegador (sem abrir Markdown): `python tool/qa/roadmap_html.py` e abrir http://127.0.0.1:8090 . Conteúdo/acervo tem roadmap próprio em `docs/content/ROADMAP_EXPANSAO.md`.
+Atualizado em 29/11/2026 (nova ordem de prioridades). Página para ler no navegador (sem abrir Markdown): `python tool/qa/roadmap_html.py` e abrir http://127.0.0.1:8090 . Conteúdo/acervo tem roadmap próprio em `docs/content/ROADMAP_EXPANSAO.md`.
 
-Legenda dos estados: **Concluído** (feito e homologado), **Em andamento**, **Pendente** (planejado, não iniciado), **Bloqueado** (depende de terceiro ou decisão do dono).
+Legenda dos estados: **Concluído** (feito e homologado), **Em andamento**, **Pendente** (planejado, não iniciado), **Pausado** (decidido adiar, trabalho preservado), **Bloqueado** (depende de terceiro ou decisão do dono).
+
+## Em andamento: prioridade atual, expansão educacional (ordem definida em 29/11/2026)
+1. **20 mil ou mais questões únicas e publicáveis**, sem contar duplicatas, versões antigas, rejeitadas nem traduções (números reais no painel abaixo).
+2. Cobertura das **75 matérias** e dos **617 tópicos curriculares**.
+3. Expansão dos **geradores determinísticos** (famílias certificadas), usando só a assinatura Claude Max, sem API e sem custo extra.
+4. **Teorias e trilhas** de aprendizagem.
+5. **Traduções** PT/EN/ES (traduções não contam como questões novas).
+6. Depois da expansão: integração dos novos conteúdos ao app e abas ENEM, Vestibulares e Concursos.
+7. **Login com Google e Apple: obrigatório antes da homologação geral.**
+
+Restrições: nada em produção, nada publicado, nenhum push, nenhuma chamada de API paga. Revisão humana especializada segue exigida (jurídico/contábil).
 
 ## Concluído
 
@@ -31,12 +42,12 @@ Correção feita nesta homologação: o link de indicação `/?ref=CÓDIGO` abri
 - Web em aprovaura.lucksrei.com. QA local com Supabase, Mailpit e build web.
 - Pagamentos: Mercado Pago (cartão recorrente, webhook) homologado em sandbox; Apple StoreKit e Google Play homologados em teste; conciliação, comissões e estorno com testes de banco.
 
-## Em andamento
-- **Homologação manual** no QA: parceria concluída (acima); faltam o ensaio com a professora real em produção e o fluxo de aluno pelo app instalado.
-- **Acervo de questões** (sessão própria): lotes, famílias geradoras, teorias e tradução EN/ES.
+## Pausado (retomar em outro dia; nada foi descartado)
+- **Homologação comercial e testes manuais do portal de parceiros.** A homologação automatizada (66 verificações) e as correções feitas ficam preservadas; faltam o ensaio com a professora real em produção e o fluxo de aluno pelo app instalado.
 
 ## Pendente
-- F1: login com Google e Apple, e pergunta de indicação por professor no primeiro acesso.
+- **F1: login com Google e Apple (obrigatório antes da homologação geral)** e pergunta de indicação por professor no primeiro acesso.
+- Integração dos novos conteúdos ao app e abas ENEM, Vestibulares e Concursos (depois da expansão).
 - F2: chave Pix única, sem seletor de tipo, e opção de conta bancária no cadastro do professor (precisa de migration).
 - Links de app/universal links para o botão do e-mail de convite (hoje abre só o site).
 - Professor já indicado como aluno e depois promovido a parceiro mantém o vínculo antigo.

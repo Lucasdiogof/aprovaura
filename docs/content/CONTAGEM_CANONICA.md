@@ -4,22 +4,22 @@ Uma questão com várias versões conta uma vez, pela versão atual, com UM esta
 
 | métrica | valor |
 |---|---|
-| linhas registradas | 9306 |
+| linhas registradas | 14748 |
 | nao questoes fora da contagem | 117 |
-| versoes de questoes | 9189 |
-| linhagens | 7924 |
+| versoes de questoes | 14631 |
+| linhagens | 13366 |
 | versoes antigas substituidas | 1265 |
 | linhagens reescritas | 1015 |
-| retiradas desatualizadas | 152 |
-| rejeitadas por duplicidade semantica | 3254 |
+| retiradas desatualizadas | 620 |
+| rejeitadas por duplicidade semantica | 6548 |
 | duplicadas entre atuais | 17 |
 | duplicadas do acervo legado | 0 |
-| questoes unicas | 4501 |
-| publicavel | 3476 |
+| questoes unicas | 6181 |
+| publicavel | 4727 |
 | aguardando revisao humana | 631 |
-| rejeitadas versao atual | 326 |
-| em aberto | 68 |
-| aprovadas versao atual | 4107 |
+| rejeitadas versao atual | 494 |
+| em aberto | 329 |
+| aprovadas versao atual | 5358 |
 | publicadas em producao | 0 |
 
 ## Por lote (lote da versão atual)
@@ -32,29 +32,39 @@ Uma questão com várias versões conta uma vez, pela versão atual, com UM esta
 | lote-0004 | 38 | 0 | 12 | 0 |
 | lote-0005 | 575 | 230 | 150 | 0 |
 | lote-0006 | 713 | 145 | 42 | 0 |
-| lote-0007 | 106 | 0 | 24 | 0 |
-| lote-0008 | 804 | 0 | 9 | 68 |
-| lote-0009 | 549 | 0 | 30 | 0 |
+| lote-0007 | 74 | 0 | 24 | 0 |
+| lote-0008 | 831 | 0 | 9 | 0 |
+| lote-0009 | 515 | 0 | 30 | 0 |
+| lote-0010 | 232 | 0 | 0 | 0 |
+| lote-0011 | 554 | 0 | 8 | 0 |
+| lote-0012 | 194 | 0 | 0 | 0 |
+| lote-0013 | 310 | 0 | 160 | 0 |
+| lote-0014 | 0 | 0 | 0 | 329 |
 
 ## Por matéria
 
 | matéria | publicável | humana pendente | rejeitada | em aberto | únicas |
 |---|---|---|---|---|---|
-| matematica | 467 | 0 | 20 | 24 | 511 |
-| estatistica | 257 | 0 | 1 | 0 | 258 |
-| fisica | 180 | 0 | 0 | 0 | 180 |
-| economia | 139 | 0 | 19 | 0 | 158 |
-| contabilidade_geral | 138 | 0 | 0 | 0 | 138 |
-| matematica_financeira | 123 | 0 | 1 | 14 | 138 |
-| logica_programacao | 88 | 0 | 1 | 30 | 119 |
+| matematica | 484 | 0 | 20 | 125 | 629 |
+| estatistica | 479 | 0 | 1 | 4 | 484 |
+| banco_dados | 293 | 0 | 1 | 0 | 294 |
+| fisica | 192 | 0 | 0 | 53 | 245 |
+| logica_programacao | 239 | 0 | 1 | 0 | 240 |
+| matematica_financeira | 223 | 0 | 1 | 0 | 224 |
+| economia | 157 | 0 | 19 | 0 | 176 |
+| informatica | 172 | 0 | 0 | 0 | 172 |
+| gestao_projetos | 163 | 0 | 1 | 0 | 164 |
+| contabilidade_geral | 161 | 0 | 0 | 0 | 161 |
+| quimica | 110 | 0 | 3 | 48 | 161 |
+| sistemas_operacionais | 144 | 0 | 0 | 0 | 144 |
+| biologia | 61 | 0 | 2 | 78 | 141 |
+| educacao_financeira | 130 | 0 | 1 | 0 | 131 |
+| afo | 0 | 16 | 114 | 0 | 130 |
 | raciocinio_logico | 95 | 0 | 17 | 0 | 112 |
-| educacao_financeira | 105 | 0 | 1 | 0 | 106 |
-| quimica | 105 | 0 | 0 | 0 | 105 |
-| banco_dados | 90 | 0 | 1 | 0 | 91 |
-| gestao_projetos | 89 | 0 | 1 | 0 | 90 |
+| redes | 110 | 0 | 0 | 0 | 110 |
+| contabilidade_publica | 0 | 14 | 84 | 0 | 98 |
 | adm_publica | 76 | 0 | 1 | 0 | 77 |
 | literatura | 75 | 0 | 0 | 0 | 75 |
-| contabilidade_custos | 74 | 0 | 1 | 0 | 75 |
 | filosofia | 73 | 0 | 0 | 0 | 73 |
 | sociologia | 73 | 0 | 0 | 0 | 73 |
 | artes | 70 | 0 | 1 | 0 | 71 |
@@ -62,14 +72,15 @@ Uma questão com várias versões conta uma vez, pela versão atual, com UM esta
 | educacao_fisica | 70 | 0 | 0 | 0 | 70 |
 | gestao_pessoas | 70 | 0 | 0 | 0 | 70 |
 | governanca_controle | 68 | 0 | 0 | 0 | 68 |
-| informatica | 66 | 0 | 0 | 0 | 66 |
+| espanhol | 63 | 0 | 2 | 0 | 65 |
 | dir_consumidor | 0 | 55 | 9 | 0 | 64 |
 | dir_ambiental | 0 | 53 | 10 | 0 | 63 |
 | direitos_humanos | 0 | 47 | 16 | 0 | 63 |
-| biologia | 51 | 0 | 1 | 0 | 52 |
-| afo | 0 | 16 | 34 | 0 | 50 |
-| arquitetura_computadores | 42 | 0 | 5 | 0 | 47 |
-| sistemas_operacionais | 44 | 0 | 0 | 0 | 44 |
+| contabilidade_custos | 60 | 0 | 1 | 0 | 61 |
+| arquitetura_computadores | 54 | 0 | 5 | 0 | 59 |
+| ingles | 52 | 0 | 1 | 0 | 53 |
+| portugues | 45 | 0 | 1 | 0 | 46 |
+| geografia | 23 | 0 | 0 | 21 | 44 |
 | adm_materiais | 38 | 0 | 2 | 0 | 40 |
 | auditoria | 40 | 0 | 0 | 0 | 40 |
 | computacao_nuvem | 40 | 0 | 0 | 0 | 40 |
@@ -94,24 +105,18 @@ Uma questão com várias versões conta uma vez, pela versão atual, com UM esta
 | dir_constitucional | 0 | 30 | 1 | 0 | 31 |
 | dir_administrativo | 0 | 31 | 0 | 0 | 31 |
 | seguranca_informacao | 27 | 0 | 0 | 0 | 27 |
-| portugues | 26 | 0 | 0 | 0 | 26 |
 | historia | 25 | 0 | 0 | 0 | 25 |
-| redes | 24 | 0 | 0 | 0 | 24 |
 | dir_penal | 0 | 22 | 1 | 0 | 23 |
-| geografia | 23 | 0 | 0 | 0 | 23 |
 | dir_civil | 0 | 20 | 1 | 0 | 21 |
 | dir_proc_civil | 0 | 17 | 3 | 0 | 20 |
 | dir_tributario | 0 | 19 | 1 | 0 | 20 |
 | dir_trabalho | 0 | 18 | 2 | 0 | 20 |
 | dir_proc_penal | 0 | 17 | 2 | 0 | 19 |
-| contabilidade_publica | 0 | 14 | 4 | 0 | 18 |
 | adm_geral | 18 | 0 | 0 | 0 | 18 |
 | licitacoes_contratos | 0 | 18 | 0 | 0 | 18 |
-| ingles | 18 | 0 | 0 | 0 | 18 |
 | pedagogia | 17 | 0 | 0 | 0 | 17 |
 | atualidades | 17 | 0 | 0 | 0 | 17 |
 | arquivologia | 8 | 0 | 7 | 0 | 15 |
-| espanhol | 15 | 0 | 0 | 0 | 15 |
 | etica_servico_publico | 0 | 13 | 1 | 0 | 14 |
 | legislacao_educacional | 0 | 9 | 5 | 0 | 14 |
 | redacao_oficial | 0 | 2 | 12 | 0 | 14 |
