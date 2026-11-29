@@ -1,0 +1,112 @@
+{
+ "genetica_dois_pares": [
+  "Serie 'moscas-das-frutas' com olhos vermelhos/brancos (_SERES): na vida real e heranca ligada ao X; o enunciado trata como autossomico em cruzamento Aa x Aa com 'segregacao independente', factualmente impreciso (aparece em ~1/6 dos enunciados, ex.: entrada questao 1). Trocar por outro carater autossomico ou omitir o organismo real.",
+  "Distrator 'somou' vira 100% quando pa=pb=0,5 (descartavel sem calculo para a probabilidade de um fenotipo especifico) e, quando pa==pb, 'considerou so o 2o par' e deduplicado: explicacao cita so o 1o par (rotulo parcial, cosmetico)."
+ ],
+ "sus_indicadores": [
+  "Parametros irreais: populacao P e nascidos vivos NV sorteados independentemente; no modo infantil ~68% dos enunciados tem NV/P fora de 8-30 por mil (ex.: 6.500 nascidos vivos em populacao de 40.000; ou 800 em 800.000). Amarrar NV a P (~10-18 nasc./1000 hab.).",
+  "Prevalencia: 'tuberculose/hanseniase em tratamento' com T/P > 500 por 100 mil em ~31% (ex.: 4.000 casos em 40.000 hab. = 10%); incidencia de sarampo/tuberculose/hepatite A etc. >200/100 mil em ~46% dos nao-dengue; letalidade ate 12,5% para dengue/sarampo/sifilis adquirida (ex. entrada: dengue 36 obitos/376 casos = 9,57%, irreal). Limitar T, B, O por agravo (teto de letalidade por doenca).",
+  "Explicacao com ponto duplicado quando a unidade termina em ponto: 'O valor correto e 90 por 100 mil hab.. Os demais...' (modos incid e prev).",
+  "Incidencia: enunciado diz 'habitantes (populacao em risco)' e inclui casos previos so como ruido; aceitavel."
+ ],
+ "reagente_limitante_massa": [
+  "Modo 'exc', distrator 'ignorou o coeficiente do reagente em excesso ao calcular o consumo' usa nl=min(nA,nB) (menor n de mols), que NAO e o reagente limitante em ~28% dos casos (421/1505 sementes); nesses casos o valor e sempre 0 g e o rotulo/explicacao sao falsos (ex.: entrada questao 1: CH4+2O2, 32 g O2 e 10 g CH4 -> distrator '0 g' atribuido a 'ignorar coeficiente'; quem ignora coeficiente obteria outro valor ou negativo). Calcular com mols do limitante verdadeiro (descartar se negativo) ou trocar o rotulo para 'concluiu que nao sobra reagente'.",
+  "Explicacao mostra n(CH4)=0,62 mol (0,625 arredondado) e depois usa 0,62*16=10: arredondamento de N() inconsistente com a conta exibida (cosmetico).",
+  "Modo 'prod': distrator 'ignorou os coeficientes' (min(nA,nB)*MP) e coerente com limitante por mols brutos; ok."
+ ],
+ "ferias_faltas": [
+  "Enunciado fala em 'faltas ao servico' sem 'injustificadas': CLT art. 131 exclui do computo as ausencias justificadas (art. 473, licenca-maternidade, acidente/INSS, abonadas pela empresa); a regra do art. 130 so e inequivoca com 'faltas injustificadas'. Explicitar no enunciado.",
+  "Modo 'dias' (~1/3 das questoes): os 3 distratores sao sempre as outras 3 faixas {30,24,18,12} e a explicacao repete tres vezes 'aplicou a faixa errada do art. 130' (nao diferencia os erros). Sugerir erros distintos (ex.: usou 5 faltas como limite para 24 dias; contou em dias uteis; descontou faltas dos dias).",
+  "4o item do pool ('descontou as faltas dos dias de ferias', art. 130 par.1) quase nunca aparece (so quando d=30 filtra o 20): pouca variedade de distratores no modo gozo."
+ ],
+ "concurso_pena": [
+  "Modo continuado: em ~15% (153/1001 sementes) a pena 'correta' (maior pena x (1+fracao)) excede a soma das penas (concurso material beneficio, aplicado pela jurisprudencia ao crime continuado); ex.: penas 1 e 5 anos, aumento 1/3 -> 80 meses > 72 (soma); 8 e 1 anos, 2/3 -> 160 > 108. A 'correta' fica contestavel e o distrator 'somou as penas' vira o teto juridico. Restringir fracao/penas para pena final <= soma, ou mencionar o limite.",
+  "Gramatica: 'penas de 4 anos e 1 anos' (singular/plural) sempre que um valor e 1 (modos continuado e material).",
+  "Aumento 2/3 ou 1/2 para apenas 2 crimes e irreal (jurisprudencia STJ: 2 crimes -> 1/6; 3 -> 1/5; 4 -> 1/4; 5 -> 1/3; 6 -> 1/2; 7+ -> 2/3); o enunciado diz 'fixado pelo juiz', mas o parametro conflita com a pratica. Amarrar fracao ao n de crimes.",
+  "Distrator 'aplicou apenas a pena mais grave (exasperacao do crime continuado)' no modo material: rotulo impreciso (cosmetico)."
+ ],
+ "carencia_rgps": [
+  "Modo transicao (~47% das questoes): enunciado diz 'implementou todas as condicoes para a aposentadoria por idade em Y' e pergunta 'quantas contribuicoes ainda faltam para a carencia' - contraditorio (se implementou todas as condicoes, a carencia ja foi cumprida). Reescrever: 'completou a idade minima em Y (inscrito ate 24/07/1991) e comprova X contribuicoes'.",
+  "Modo geral: auxilio-doenca/aposentadoria por invalidez tem dispensa de carencia em acidente/doenca grave (art. 26, II); o enunciado nao diz 'doenca comum (nao acidentaria, fora do rol do art. 26, II)', logo 12 nao e inequivoco.",
+  "Nomenclatura datada (auxilio-doenca, aposentadoria por invalidez, por tempo de contribuicao - pos EC 103/2019 'incapacidade temporaria/permanente', TC extinta salvo transicao); aposentadoria por idade 180 sem mencionar EC 103; aceitavel por citar so a Lei 8.213/91, mas datado.",
+  "Baixa variedade: 518 enunciados distintos/6000 (147/300); conceito = tabela + subtracao; distratores 'carencia de outro beneficio' fixos {12,180,10}."
+ ],
+ "frete_modal_economia": [],
+ "superavit_financeiro": [],
+ "hw_heterozigotos": [
+  "modo 'num' gera numero fracionario de pessoas (ex. seed 1: q=0,02, pop=1000 -> 39,2 'indivíduo(s)'; 4 de 44 combinacoes distintas q x pop nao sao inteiras); restringir pop/q a resultado inteiro",
+  "prevalencias irreais: q ate 0,6 faz 36% da populacao manifestar fenilcetonuria/albinismo/fibrose cistica/anemia falciforme (e 1 em 25 de PKU, 16% falciforme); limitar q a <=0,1 ou usar enunciado hipotetico; 'deficiencia de lactase congenita' e anemia falciforme (vantagem do heterozigoto, nao e HW puro) sao exemplos ruins",
+  "enunciado em 'num' com pop=1000 e 1 em 10.000 afetados implica 0,1 afetado esperado (incoerente); alinhar pop a 1/q2",
+  "pool de distratores: _tres pega sempre os 3 primeiros (q, q2, 2q2); p2 e 2q quase nunca aparecem; a correta (2pq) e a maior alternativa em 261/300 sementes (87%) - embaralhar escolha dos distratores",
+  "afet de _DOENCAS nao e usado (codigo morto)"
+ ],
+ "densidade_crescimento_vegetativo": [
+  "modo dens_km: distrator 4 '(p1+p2)/(a1*a2)*100' tem fator *100 arbitrario; o valor nao corresponde ao erro descrito ('multiplicou as areas em vez de somá-las') - a explicacao mente sobre a origem do numero; remover *100 ou trocar o distrator",
+  "modo dens_ha: distratores absurdos por ordem de grandeza e um deles pode exibir '0,00 hab/km²' (seed 23: pop/(ha*100)=0,0025); excluir distratores que arredondam para 0 ou ficam <0,01",
+  "modo cresc: int(pop*0,018) trunca por ponto flutuante (seed 6: 3.599 nascimentos em 200.000, em vez de 3.600); resposta correta 1,1995% exibida como '1,200%' - usar round()",
+  "realismo dens_ha: _LUGARES sorteado independente da area (ex.: 'distrito industrial' com 5.640.000 hab em 12.000 km²; 'estado' com 120 km²)",
+  "ordem numerica: em dens_ha a correta e sempre a maior e em cresc sempre a menor (distratores todos em um lado)"
+ ],
+ "colisao_inelastica_momento": [
+  "tipo 'mesmo' (alcanca) nao exige v1>v2: 24 de 89 casos tem v1<=v2 (ex.: carrinho 1 a 6 m/s 'alcança' carrinho 2 a 10 m/s) - cenario fisicamente impossivel; exigir v1>v2 e V entre v2 e v1",
+  "massas irreais por cena: patinadores de 2-3 kg, blocos/carrinhos de 60 kg, vagoes de 2 t sao sorteados do mesmo conjunto; separar faixas por cena",
+  "texto sem artigo ('atinge carrinho 2', 'alcança vagão B'; 'carrinho 1, de 12 kg, move-se...')",
+  "ordem numerica: a correta nunca e a maior (min em 169/300)"
+ ],
+ "ctn_juros_prescricao": [
+  "modo 'prescricao' NUNCA e gerado: os distratores de ano (Y+3, Y+6, Y+10 vs Y+5 ~2025) ficam a menos de 2% da correta e _tres os descarta, o while repete ate cair em 'juros' (300/300 sementes = juros); metade da familia e codigo morto e a amostra de revisao so mostrou juros",
+  "se corrigir o modo prescricao: nao usar criterio relativo de 2% para anos (usar compare absoluto); mes/dia do enunciado sao decorativos (resposta = Y+5) e Y+3 e distrator arbitrario",
+  "modo juros: a correta e sempre a 2ª maior (283/300 rank 3 de 4 por tamanho); com m=5..6 o distrator 'juros compostos' fica ~2-3% acima da correta (quase colado)",
+  "regra confirmada no texto local: CTN art. 161 caput e §1º (1% ao mês se a lei nao dispuser; texto do cache = vigente, com §3º novo LC 236/2026) e art. 174 caput (5 anos da constituicao definitiva) - ambos corretos e explicitos no enunciado ('simples', 'sem multa', 'sem interrupcao')"
+ ],
+ "prazo_dias_uteis": [],
+ "abc_faixa_valor": [
+  "sempre aparecem k-1, k, k+1 (os dois primeiros distratores do pool sao k_estrito=k-1 e k+1): a correta e o termo central da sequencia consecutiva em ~88% (263/300) - pista que dispensa o calculo; sortear distratores de pool maior",
+  "quando o 1º item sozinho passa de 80% (k=1) o distrator vira '0 itens' (10/300) - classe A vazia e absurda; excluir 0",
+  "lógica e enunciado corretos (definicao 'pelo menos 80%' explicita, empates em 80% exato excluidos, ordem por quantidade tratada)"
+ ],
+ "risco_auditoria": [],
+ "excesso_arrecadacao": [],
+ "karvonen_fc_treino": [
+  "Pista de ordenacao: em 300 sementes a correta e sempre o 3o menor valor no modo 'alvo' (141/141) e sempre o 2o menor no modo 'reserva' (159/159); distratores todos de um lado so, 'escolha o segundo maior' acerta 100%.",
+  "Contexto x idade irreal: _ATLETAS inclui 'aluno do ensino medio em aula de Educacao Fisica' (idade>19 em 32/35 casos, ate 62 anos) e 'nadador de equipe escolar'; idade (15-62) e sorteada independente do contexto.",
+  "Pista parcial de formato: correta sempre inteira (alvo forcado a inteiro) enquanto ~35% dos itens tem >=2 distratores com casas decimais (ex.: 107,40 e 161,40 vs 129).",
+  "Distrator '200 - idade - rep' (modo reserva) e sempre exatamente 20 bpm menor que a correta e nao e erro conceitual do metodo, e sim outra formula de FCmax."
+ ],
+ "escala_cartografica": [
+  "Modo 'area': resposta exata nao e multipla de 0,01 em 16/82 itens (E=25.000/250.000: 0,125; 0,625; 0,375; 78,125...), o gerador arredonda para 2 casas sem o enunciado pedir arredondamento e com empates de meio-centesimo inconsistentes (0,125->0,12 mas 0,375->0,38); a checagem 'm*E/1e5 exata' so protege a distancia, nao a area. Tambem 16 itens com area < 1 km2 (0,12 km2).",
+  "Pista de ordenacao: modo 'denom' tem a correta sempre como 3o menor (97/97); 'real' e 'area' sempre entre os 2 menores; 'mapa' sempre entre os 2 maiores.",
+  "Rotulo impreciso: 'dividindo por 1.000 (confundiu com metros)': cm->m e /100, nao /1.000; cm->km correto e /100.000.",
+  "Capacidade limitada: so 164 enunciados distintos em 300 sementes (7 escalas x 9 medidas x 4 modos, filtrados)."
+ ],
+ "horas_extras_noturno": [
+  "Pista de ordenacao: a correta e sempre o 3o menor valor (300/300; extras: 1,0/1,2/1,5/2,0 x base; noturno idem), distratores sempre dois abaixo e um acima.",
+  "Sem outros defeitos: regra aplicada = CLT art. 59 par.1 (50%, redacao Lei 13.467/2017) e art. 73 caput, par.1 e par.2 (20%, hora de 52min30s, 22h-5h), ambos explicitados no enunciado (diurnas, urbana, sem revezamento); minutos M=105k/2 sempre inteiros."
+ ],
+ "quociente_eleitoral": [
+  "Ramo 'qp' (quociente partidario, dificil) nunca e gerado: 0 em 2.000 chamadas, pois os distratores (Vp//alt, _q106(Vp,qe), ceil) colapsam em c/c+1 e _tres nunca acha 3 distintos; codigo morto, familia reduz-se a 'quociente eleitoral' e as explicacoes/arts. 107 nunca aparecem.",
+  "Pista de ordenacao: correta e o 2o menor valor em 298/300 (n+1 sempre abaixo; partidos e nulos sempre acima).",
+  "Parametro irreal: 'Assembleia Legislativa' com n<24 vagas em 37/101 itens (CF art. 27: minimo 24); Camara dos Deputados 9-46 aceitavel (8-70).",
+  "Regra: Codigo Eleitoral art. 106 (vigente, fracao <=1/2 desprezada, >1/2 vale 1, empate exato 'igual a meio' desprezado: 19/300 itens) e art. 107 (redacao Lei 14.211/2021) corretas, mas o enunciado so cita 'art. 106' sem explicitar o arredondamento (ok para concurso)."
+ ],
+ "ldb_carga_horaria": [
+  "Pista de ordenacao parcial: modo 'horas' correta sempre entre os 2 menores (114/114), 'min' sempre entre os 2 maiores (92/92), 'dias' 3o menor em 83/94.",
+  "Distratores absurdos: 18/300 itens com alternativa '0 dias'/'0 horas' (10 em 'horas', rotulada 'usou a carga minima da outra etapa', que nao produz 0; trecho `else 0`). Distrator 'C/200' (4 ou 5 'dias') tambem implausivel no modo 'min'.",
+  "Enunciado nao explicita 800/1.000 h nem 200 dias; regra aplicada = LDB art. 24 I, redacao Lei 14.945/2024 (800 h fund., 1.000 h medio, 200 dias) - correta e vigente; o cache tambem traz as redacoes antigas (800 h para ambos, Lei 13.415/2017) e par.1 de 1.400 h, o que gera risco de ambiguidade se o enunciado nao citar a lei.",
+  "Capacidade: 161 enunciados distintos em 300 sementes; modo 'min' com h=4/4,5 no fundamental resulta em 200 (=minimo de dias), coincide com a ideia do distrator 'so 200' e fica filtrado/degenerado (4 itens)."
+ ],
+ "ponto_pedido_seguranca": [
+  "Pista de ordenacao: correta e sempre o 3o menor valor (300/300) nos dois modos.",
+  "Modo 'es': a media diaria d e irrelevante (ruido) - aceitavel, mas reduz a variacao conceitual; apenas aplicacao direta de formula fornecida (capacidade conceitual baixa/media)."
+ ],
+ "cdb_ir_regressivo": [
+  "Arredondamento: ~11% dos itens tem resultado exato com meio-centavo (ex.: C=90.000, g=3,67% -> 2.559,825); gerador mostra 2.559,83 e o verificacao_codigo (round de float) da 2.559,82; divergencia reproduzida em 3/300 sementes (seed 7). Escolher C e g que produzam no maximo 2 casas.",
+  "Pista de ordenacao: as 4 alternativas sao sempre exatamente as 4 faixas da tabela (distratores 'ignorou IR' e 'IR sobre o montante' sao codigo morto); a posicao da correta na ordem numerica e determinada so pelo prazo (<=180 -> menor valor; 900 dias -> maior), permitindo acertar sem calcular.",
+  "Regra correta (tabela regressiva 22,5/20/17,5/15 com limites inclusivos 180/360/720 explicitos e exercitados no enunciado); enunciado nao informa a taxa anual, so o bruto do periodo (ok)."
+ ],
+ "oee_equipamento": [
+  "Pista grave: a correta e SEMPRE o menor valor das 4 alternativas (300/300): media aritmetica, P*Q, A*P e A*Q sao todos maiores que A*P*Q; basta escolher a menor.",
+  "Distrator 'esqueceu qualidade' (A*P) fica apenas ~2% acima da correta quando Q=98% (87/300 itens com distrator a menos de 3% da correta).",
+  "Formula OEE=A*P*Q=ci*boas/T correta, desempenho <=95% garantido; ciclo ideal 0,5-2,0 min/un para 'prensa de estamparia' e 'injetora' e pouco realista."
+ ]
+}
