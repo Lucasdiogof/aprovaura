@@ -180,6 +180,9 @@ final GoRouter appRouter = GoRouter(
     );
   },
   routes: [
+    // Link de indicação (/?ref=CODE): o navegador entrega '/?ref=...' e o
+    // initialLocation é ignorado; o código já foi guardado no main().
+    GoRoute(path: '/', redirect: (_, _) => '/login'),
     GoRoute(
       path: '/apresentacao',
       builder: (context, state) => const IntroPage(),
