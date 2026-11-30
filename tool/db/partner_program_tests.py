@@ -70,8 +70,8 @@ def new_user(tag, meta=None, confirm=True, email=None):
     uid = str(uuid.uuid4())
     m = {"name": f"QA {tag}"}
     m.update(meta or {})
-    q("""insert into auth.users (id, instance_id, aud, role, email, raw_user_meta_data, created_at, updated_at)
-         values (%s,'00000000-0000-0000-0000-000000000000','authenticated','authenticated',%s,%s,now(),now())""",
+    q("""insert into auth.users (id, instance_id, aud, role, email, raw_user_meta_data, created_at, updated_at, confirmation_sent_at)
+         values (%s,'00000000-0000-0000-0000-000000000000','authenticated','authenticated',%s,%s,now(),now(),now())""",
       uid, email or f"qa-{tag}-{uid[:8]}@example.invalid", json.dumps(m))
     if confirm:
         q("update auth.users set email_confirmed_at = now() where id = %s", uid)  # dispara o gatilho de confirmação
@@ -98,11 +98,12 @@ def my(uid, fn, *a):
 try:
     admin = new_user("admin")
     q("insert into app_admins (user_id) values (%s)", admin)
+    q("select owner_attest_email(%s, %s)", admin, "qa")  # is_admin exige prova de e-mail (migration 20261125)
 
     # ---------------------------------------------------------------- 1. Cadastro e ativação da parceria (admin)
     t1, t2, t3 = new_user("prof1"), new_user("prof2"), new_user("prof3")
     as_user(admin)
-    p1 = one("select admin_promote_partner(%s,'QA Professor Um',null,null,'random','qa-pix-key-0001')", t1)
+    p1 = one("select admin_promote_partner(%s,'QA Professor Um',null,null,'random','8f1c2a4e-5b6d-4e7f-9a0b-1c2d3e4f5a6b')", t1)
     p2 = one("select admin_promote_partner(%s,'QA Professor Dois',null,3000,'email','qa-dois@example.invalid')", t2)
     as_service()
     ok("1 parceria criada e ativa", one("select status from partners where id=%s", p1) == "active")
@@ -166,7 +167,7 @@ try:
     ok("5 vínculo permanece com o professor original", one("select partner_id from partner_links where student_id=%s", s_code) == p1)
     as_user(t1)
     raises("5 professor não vincula aluno a si mesmo por SQL", "insert into partner_links (student_id, partner_id, source) values (%s,%s,'signup')", s_none, p1)
-    raises("5 professor não pode escolher a si mesmo (P0022)", "select link_partner(%s)", p1, code="P0022")
+    raises("5 professor (parceiro) não é indicável (P0026, migration 20261210)", "select link_partner(%s)", p1, code="P0026")
     as_service()
     as_user(s_none)
     q("select link_partner(%s)", p1)  # escolha única na conta sem indicação

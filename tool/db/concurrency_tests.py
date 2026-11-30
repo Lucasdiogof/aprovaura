@@ -96,6 +96,7 @@ def payout(c, pid, amount, key):
 admin = new_user("admin")
 with connect() as c:
     c.execute("insert into app_admins (user_id) values (%s)", (admin,))
+    c.execute("select owner_attest_email(%s, %s)", (admin, "qa"))  # is_admin exige prova de e-mail
 
 
 def fund(amount_gross, ext=None):

@@ -97,6 +97,7 @@ def avail(pid):
 try:
     admin_uid = new_user("admin")
     q("insert into app_admins (user_id) values (%s)", admin_uid)
+    q("select owner_attest_email(%s, %s)", admin_uid, "qa")  # is_admin exige prova de e-mail
     teacher_uid, stud_a, stud_b, plain = new_user("t1"), new_user("sa"), new_user("sb"), new_user("plain")
     pid = partner(teacher_uid)
     link(stud_a, pid)

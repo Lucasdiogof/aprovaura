@@ -15,6 +15,7 @@ create schema auth; create schema extensions; create extension if not exists pgc
 create table auth.users (id uuid primary key default gen_random_uuid(), email text, email_confirmed_at timestamptz,
   raw_user_meta_data jsonb default '{}', created_at timestamptz default now(), last_sign_in_at timestamptz, banned_until timestamptz,
   instance_id uuid, aud text, role text, updated_at timestamptz default now(), encrypted_password text, confirmation_sent_at timestamptz);
+create table auth.identities (id uuid primary key default gen_random_uuid(), user_id uuid, provider text, provider_id text, identity_data jsonb default '{}', created_at timestamptz default now());
 create function auth.uid() returns uuid language sql stable as $$ select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid $$;
 create function auth.jwt() returns jsonb language sql stable as $$ select '{}'::jsonb $$;
 create function auth.role() returns text language sql stable as $$ select current_setting('role', true) $$;

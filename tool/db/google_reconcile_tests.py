@@ -61,6 +61,7 @@ try:
     teacher, student = new_user("prof"), new_user("aluno")
     admin = new_user("adm")
     q("insert into app_admins (user_id) values (%s)", admin)
+    q("select owner_attest_email(%s, %s)", admin, "qa")  # is_admin exige prova de e-mail
     q("select set_config('request.jwt.claims', %s, true)", json.dumps({"sub": admin, "role": "authenticated"}))
     q("select set_config('request.jwt.claim.sub', %s, true)", admin)
     q("set local role authenticated")

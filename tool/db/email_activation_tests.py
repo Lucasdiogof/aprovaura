@@ -35,8 +35,8 @@ def ok(name, cond, detail=""):
 
 def user(tag, confirmed=False, age_days=0):
     uid = str(uuid.uuid4())
-    q("""insert into auth.users (id, instance_id, aud, role, email, raw_user_meta_data, created_at, updated_at, email_confirmed_at)
-         values (%s,'00000000-0000-0000-0000-000000000000','authenticated','authenticated',%s,'{}', now() - make_interval(days => %s), now(),
+    q("""insert into auth.users (id, instance_id, aud, role, email, raw_user_meta_data, created_at, updated_at, confirmation_sent_at, email_confirmed_at)
+         values (%s,'00000000-0000-0000-0000-000000000000','authenticated','authenticated',%s,'{}', now() - make_interval(days => %s), now(), now(),
                  case when %s then now() end)""", uid, f"qa-{tag}-{uid[:8]}@example.invalid", age_days, confirmed)
     return uid
 
