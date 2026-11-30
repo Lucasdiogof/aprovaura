@@ -20,6 +20,7 @@ import 'package:aura/features/auth/presentation/pages/email_verification_page.da
 import 'package:aura/features/auth/presentation/pages/invite_page.dart';
 import 'package:aura/features/auth/presentation/pages/login_page.dart';
 import 'package:aura/features/auth/presentation/pages/register_page.dart';
+import 'package:aura/features/auth/presentation/pages/social_signup_page.dart';
 import 'package:aura/features/home/presentation/pages/home_shell_page.dart';
 import 'package:aura/features/intro/data/intro_store.dart';
 import 'package:aura/features/intro/presentation/pages/intro_page.dart';
@@ -40,7 +41,7 @@ import 'package:aura/features/portal/presentation/pages/users_page.dart';
 /// `currentUser!` e `/onboarding` gravaria perfil sem dono. Importa também
 /// na web, onde qualquer URL pode ser aberta direto.
 const _authenticatedRoutes = {'/home', '/onboarding'};
-const _sessionOnlyRoutes = {'/aceite-legal', '/assinatura', '/minha-assinatura', '/privacidade', '/verificando', '/conectar', '/atualizar'};
+const _sessionOnlyRoutes = {'/aceite-legal', '/assinatura', '/minha-assinatura', '/privacidade', '/verificando', '/conectar', '/atualizar', '/completar-cadastro'};
 
 final rootNavigatorKey = GlobalKey<NavigatorState>();
 
@@ -56,7 +57,8 @@ class _AccessGateRefresh extends ChangeNotifier {
       _last = g;
       if (g == AccessGate.paywall ||
           g == AccessGate.connectionRequired ||
-          g == AccessGate.updateRequired) {
+          g == AccessGate.updateRequired ||
+          g == AccessGate.signupRequired) {
         rootNavigatorKey.currentState?.popUntil((r) => r.settings is Page<dynamic>);
       }
       notifyListeners();
@@ -100,13 +102,16 @@ String? gateRedirect({
       if (location == '/verificando') {
         return to != null && to.startsWith('/') && !to.startsWith('//') ? to : '/home';
       }
-      return location == '/conectar' || location == '/atualizar' || location == '/aceite-legal' ? '/home' : null;
+      return location == '/conectar' || location == '/atualizar' || location == '/aceite-legal' || location == '/completar-cadastro' ? '/home' : null;
     case AccessGate.paywall:
       return location == '/assinatura' || location == '/minha-assinatura' || location == '/privacidade' ? null : '/assinatura';
     case AccessGate.connectionRequired:
       return location == '/conectar' ? null : '/conectar';
     case AccessGate.updateRequired:
       return location == '/atualizar' ? null : '/atualizar';
+    case AccessGate.signupRequired:
+      // Autenticar não é cadastrar: só a própria tela e a política (leitura) ficam acessíveis.
+      return location == '/completar-cadastro' || location == '/privacidade' ? null : '/completar-cadastro';
     case AccessGate.legalRequired:
       // Ler documentos, sair e excluir a conta (rodapé da própria tela) nunca são barrados.
       return location == '/aceite-legal' || location == '/privacidade' ? null : '/aceite-legal';
@@ -235,6 +240,7 @@ final GoRouter appRouter = GoRouter(
     ),
     GoRoute(path: '/verificando', builder: (_, _) => const AccessResolvingPage()),
     GoRoute(path: '/conectar', builder: (_, _) => const ConnectionRequiredPage()),
+    GoRoute(path: '/completar-cadastro', builder: (_, _) => const SocialSignupPage()),
     GoRoute(path: '/aceite-legal', builder: (_, _) => const LegalAcceptancePage()),
     GoRoute(path: '/atualizar', builder: (_, _) => const UpdateRequiredPage()),
     GoRoute(path: '/assinatura', builder: (_, _) => const PaywallPage()),

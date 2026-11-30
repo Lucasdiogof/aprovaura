@@ -17,6 +17,7 @@ class AccessState extends Equatable {
     this.resolved = false,
     this.context = const AccessContext(),
     this.legalPending = const [],
+    this.signupPending = false,
   });
 
   final AccessStatus status;
@@ -34,6 +35,9 @@ class AccessState extends Equatable {
   /// Documentos que exigem novo aceite (vazio na maior parte do tempo).
   final List<PendingLegal> legalPending;
 
+  /// Cadastro social incompleto (verdade do servidor).
+  final bool signupPending;
+
   AccessState copyWith({
     AccessStatus? status,
     bool? loading,
@@ -41,6 +45,7 @@ class AccessState extends Equatable {
     bool? resolved,
     AccessContext? context,
     List<PendingLegal>? legalPending,
+    bool? signupPending,
   }) => AccessState(
     status: status ?? this.status,
     loading: loading ?? this.loading,
@@ -48,10 +53,11 @@ class AccessState extends Equatable {
     resolved: resolved ?? this.resolved,
     context: context ?? this.context,
     legalPending: legalPending ?? this.legalPending,
+    signupPending: signupPending ?? this.signupPending,
   );
 
   @override
-  List<Object?> get props => [status, loading, failure, resolved, context, legalPending];
+  List<Object?> get props => [status, loading, failure, resolved, context, legalPending, signupPending];
 }
 
 /// Estado central de papéis e acesso Premium e ÚNICO lugar que decide para
@@ -99,14 +105,15 @@ class AccessCubit extends Cubit<AccessState> {
       var legal = state.legalPending;
       // Offline o repositório devolve a obrigação já confirmada antes (guardada por conta).
       legal = await _repository.loadPendingLegal() ?? legal;
+      final signup = await _repository.loadSignupPending() ?? state.signupPending;
       if (isClosed) return;
-      emit(AccessState(status: status, resolved: true, context: ctx, legalPending: legal));
+      emit(AccessState(status: status, resolved: true, context: ctx, legalPending: legal, signupPending: signup));
       _armExpiry(status);
     } else if (result is Error<AccessStatus>) {
       // Erro que não é falta de conexão (ex.: 5xx): mantém o último estado
       // conhecido. A decisão real é do servidor (o gate barra o conteúdo);
       // o app não inventa bloqueio por falha técnica.
-      emit(AccessState(status: state.status, resolved: true, failure: result.failure, context: state.context, legalPending: state.legalPending));
+      emit(AccessState(status: state.status, resolved: true, failure: result.failure, context: state.context, legalPending: state.legalPending, signupPending: state.signupPending));
     }
   }
 
@@ -156,6 +163,7 @@ class AccessCubit extends Cubit<AccessState> {
     if (!state.resolved) return AccessGate.resolving;
     if (updateRequired) return AccessGate.updateRequired;
     if (state.status.needsConnection) return AccessGate.connectionRequired;
+    if (state.signupPending) return AccessGate.signupRequired;
     if (state.legalPending.isNotEmpty) return AccessGate.legalRequired;
     if (state.status.isBlocked) return AccessGate.paywall;
     return AccessGate.open;

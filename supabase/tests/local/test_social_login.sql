@@ -25,6 +25,9 @@ begin
   values (u, p_email, case when p_verified then now() end, jsonb_build_object('provider', p_provider));
   insert into auth.identities (provider_id, user_id, provider, identity_data)
   values (p_sub, u, p_provider, jsonb_build_object('email', p_email, 'email_verified', p_verified, 'sub', p_sub));
+  -- Os testes desta suíte tratam a conta como cadastro CONCLUÍDO (a pendência é testada em test_social_signup.sql).
+  update social_signups set completed_at = now() where user_id = u;
+  perform maybe_grant_trial(u);
   return u;
 end $$;
 

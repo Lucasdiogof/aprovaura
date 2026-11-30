@@ -27,6 +27,11 @@ class _Repo implements AccessRepository {
   bool acceptOk = true;
   int accepts = 0;
 
+  bool? signup = false;
+
+  @override
+  Future<bool?> loadSignupPending() async => signup;
+
   @override
   Future<List<PendingLegal>?> loadPendingLegal() async => legal;
 
@@ -122,6 +127,30 @@ void main() {
       expect(repo.refreshes, 2);
       await c.refresh(force: true);
       expect(repo.refreshes, 3);
+    });
+  });
+
+  group('AccessCubit cadastro social', () {
+    test('pendente no servidor: gate signupRequired, antes de reaceite e paywall; concluir libera', () async {
+      final repo = _Repo(const Success(_blocked))..signup = true;
+      final c = AccessCubit(repo, version: '1.1.0');
+      await c.refresh(force: true);
+      expect(c.gate, AccessGate.signupRequired);
+      repo.signup = false;
+      await c.refresh(force: true);
+      expect(c.gate, AccessGate.paywall);
+    });
+
+    test('falha ao consultar (null) mantém a pendência conhecida e nunca inventa bloqueio', () async {
+      final repo = _Repo(const Success(_allowed))..signup = null;
+      final c = AccessCubit(repo, version: '1.1.0');
+      await c.refresh(force: true);
+      expect(c.gate, AccessGate.open);
+      repo.signup = true;
+      await c.refresh(force: true);
+      repo.signup = null;
+      await c.refresh(force: true);
+      expect(c.gate, AccessGate.signupRequired);
     });
   });
 

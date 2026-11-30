@@ -106,3 +106,16 @@ Login tradicional revalidado após a ativação (conta confirmada de teste: logi
 - **Web:** `python tool/serve_web_homolog.py` e abrir `http://127.0.0.1:8099/` (build release com o `env.json` real).
 - **Android:** `build/app/outputs/flutter-apk/app-debug.apk` (assinatura debug = SHA-1 do cliente "Android debug" já cadastrado no Google; o app usa o Google nativo porque `GOOGLE_WEB_CLIENT_ID` está no build). Instale com `adb install -r`.
 - Casos e verificação: ver a mensagem de entrega; depois de cada caso rode `supabase/maintenance/verificar_pos_teste.sql` (trocando `<EMAIL>`) ou peça a verificação.
+
+## 12. Correção do cadastro social (30/11, achado no 1º teste real do Google)
+
+**Defeito:** autenticar pelo Google criava a conta e levava direto ao app. Nome, usuário, faixa etária, aceite dos termos, indicação e onboarding eram ignorados. Causas: (1) o OAuth na Web recarrega a página, então o código que marcava "cadastro pendente" nunca rodava, e esse marcador só existia no navegador; (2) o portão legal só reage a *novas versões* de documento; (3) nada no servidor distinguia "autenticado" de "cadastrado"; (4) a opção Apple aparecia com o provedor desligado.
+
+**Correção (migration `20261211000300_social_signup_completion.sql` + app):**
+- Servidor: conta criada só por Google/Apple nasce em `social_signups` (pendente). `get_social_signup()` diz o que falta; `complete_social_signup()` valida tudo e grava em bloco (nome, usuário único, faixa etária, aceite dos documentos vigentes, professor opcional) e só então concede o trial. `app_pre_request` devolve `PT403 signup_incomplete` para qualquer rota fora do cadastro enquanto pendente (inclui admin/portal).
+- App: novo portão `AccessGate.signupRequired` → `/completar-cadastro` (`SocialSignupPage`). Vale por URL direta, refresh, fechar o app e novo login. Depois de concluir, o onboarding de estudo roda (marcador local de configuração, como no cadastro por e-mail).
+- Quem já tem cadastro completo (e-mail/senha ou social vinculado) não tem linha em `social_signups`: entra normalmente, sem repetir nada. A prova de e-mail do provedor segue valendo (não pede o código de novo).
+- Apple oculta enquanto `APPLE_SIGNIN` não for definido no build (`kAppleSignInEnabled`).
+- Contas sociais já existentes com nome/usuário vazios são marcadas pendentes pela própria migration (a conta de teste do Google cai aqui).
+- Testes: `supabase/tests/local/test_social_signup.sql` (22 asserções) + gate/cubit/sugestão de usuário no Dart.
+- Faixa etária: o cadastro por e-mail do app não pergunta (só o servidor tem a tabela); o social pergunta por pedido do dono. "Menos de 13 anos" é gravado, não bloqueado: política a decidir pelo dono.

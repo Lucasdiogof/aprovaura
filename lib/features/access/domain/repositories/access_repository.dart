@@ -14,6 +14,10 @@ abstract class AccessRepository {
   /// (sem conexão/erro): quem chama NUNCA bloqueia por isso.
   Future<List<PendingLegal>?> loadPendingLegal() async => const [];
 
+  /// Cadastro social ainda incompleto no servidor. `null` = não foi possível saber (o servidor segue barrando
+  /// o conteúdo com 403 signup_incomplete); uma pendência já conhecida nunca some por falha de rede.
+  Future<bool?> loadSignupPending() async => false;
+
   /// Registra o aceite dos documentos pendentes (servidor grava versão e data).
   Future<bool> acceptLegal(List<PendingLegal> docs, String platform) async => true;
 

@@ -126,9 +126,9 @@ class _LinkedAccountsSectionState extends State<LinkedAccountsSection>
           const SizedBox(height: 4),
           Text(
             pick(
-              'Conecte para entrar também com Google ou Apple, mantendo seu histórico e seu plano.',
-              'Connect to also sign in with Google or Apple, keeping your history and plan.',
-              'Conecta para entrar también con Google o Apple, manteniendo tu historial y tu plan.',
+              kAppleSignInEnabled ? 'Conecte para entrar também com Google ou Apple, mantendo seu histórico e seu plano.' : 'Conecte para entrar também com Google, mantendo seu histórico e seu plano.',
+              kAppleSignInEnabled ? 'Connect to also sign in with Google or Apple, keeping your history and plan.' : 'Connect to also sign in with Google, keeping your history and plan.',
+              kAppleSignInEnabled ? 'Conecta para entrar también con Google o Apple, manteniendo tu historial y tu plan.' : 'Conecta para entrar también con Google, manteniendo tu historial y tu plan.',
             ),
             style: TextStyle(
               fontSize: 12.5,
@@ -137,7 +137,7 @@ class _LinkedAccountsSectionState extends State<LinkedAccountsSection>
           ),
           const SizedBox(height: 6),
           row(SocialProvider.google, 'Google'),
-          row(SocialProvider.apple, 'Apple'),
+          if (kAppleSignInEnabled) row(SocialProvider.apple, 'Apple'),
         ],
       ),
     );

@@ -103,7 +103,7 @@ class SocialSignInButtons extends StatelessWidget {
               ),
             ),
           ),
-          const SizedBox(height: 10),
+          if (kAppleSignInEnabled) ...[const SizedBox(height: 10),
           Semantics(
             button: true,
             enabled: enabled,
@@ -150,7 +150,7 @@ class SocialSignInButtons extends StatelessWidget {
                 ),
               ),
             ),
-          ),
+          )],
         ],
       ),
     );

@@ -113,6 +113,10 @@ enum AccessGate {
   /// Uma nova versão de documento legal exige novo aceite (só quando o servidor
   /// confirma `requires_reaccept`; nunca por falha de rede).
   legalRequired,
+
+  /// Conta criada por Google/Apple que ainda não concluiu o cadastro (nome, usuário, faixa etária, termos).
+  /// Decidido pelo servidor: sobrevive a refresh, fechar o app e novo login.
+  signupRequired,
 }
 
 /// Documento legal vigente que o usuário ainda não aceitou e cuja publicação

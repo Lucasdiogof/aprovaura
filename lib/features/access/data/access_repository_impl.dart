@@ -169,6 +169,23 @@ class AccessRepositoryImpl implements AccessRepository {
     }
   }
 
+  static String _signupKey(String uid) => '${_root}signup.$uid';
+
+  @override
+  Future<bool?> loadSignupPending() async {
+    final uid = _client.auth.currentUser?.id;
+    if (uid == null) return null;
+    try {
+      final raw = await _client.rpc<dynamic>('get_social_signup').withRequestTimeout();
+      final pending = raw is Map && raw['pending'] == true;
+      await _prefs.setBool(_signupKey(uid), pending);
+      return pending;
+    } catch (_) {
+      // Sem resposta: só mantém uma pendência já confirmada antes; nunca inventa bloqueio.
+      return _prefs.getBool(_signupKey(uid)) == true ? true : null;
+    }
+  }
+
   @override
   Future<bool> acceptLegal(List<PendingLegal> docs, String platform) async {
     try {

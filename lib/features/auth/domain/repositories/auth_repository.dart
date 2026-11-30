@@ -73,6 +73,16 @@ abstract class AuthRepository {
 
   Future<void> signOut();
 
+  /// Conclui o cadastro de quem entrou por Google/Apple. O servidor revalida tudo (nome, usuário único, faixa
+  /// etária, aceite dos documentos vigentes) e recusa em bloco; o professor é opcional.
+  Future<Result<void>> completeSocialSignup({
+    required String name,
+    required String username,
+    required String ageBand,
+    required Map<String, String> legalAccept,
+    String? referralPartnerId,
+  });
+
   /// Permanently deletes the signed-in user's account: the server-side
   /// `delete-account` Edge Function removes them from Supabase Auth, which
   /// cascades through every one of their rows (profile, XP, streak,

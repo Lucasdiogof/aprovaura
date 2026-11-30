@@ -53,6 +53,9 @@ class FakeAccessRepository implements AccessRepository {
   Future<List<PendingLegal>?> loadPendingLegal() async => const [];
 
   @override
+  Future<bool?> loadSignupPending() async => false;
+
+  @override
   Future<bool> acceptLegal(List<PendingLegal> docs, String platform) async => true;
 
   @override

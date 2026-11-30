@@ -37,6 +37,16 @@ void main() {
     expect(r(AccessGate.open, '/atualizar'), '/home');
   });
 
+  test('cadastro social incompleto: só a própria tela e a política; nem refresh nem URL direta contornam', () {
+    for (final p in ['/home', '/onboarding', '/login', '/assinatura', '/conectar', '/aceite-legal', '/minha-assinatura']) {
+      expect(r(AccessGate.signupRequired, p), '/completar-cadastro');
+    }
+    expect(r(AccessGate.signupRequired, '/completar-cadastro'), isNull);
+    expect(r(AccessGate.signupRequired, '/privacidade'), isNull);
+    // concluído: a tela sai e quem decide onboarding é o marcador de configuração
+    expect(r(AccessGate.open, '/completar-cadastro'), '/home');
+  });
+
   test('reaceite legal: só aceite, documentos e portal; aceito libera', () {
     for (final p in ['/home', '/assinatura', '/conectar', '/minha-assinatura']) {
       expect(r(AccessGate.legalRequired, p), '/aceite-legal');

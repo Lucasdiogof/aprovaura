@@ -8,7 +8,7 @@ def psql(sql, name):
 if __name__ == "__main__":
     ate = sys.argv[sys.argv.index("--ate") + 1] if "--ate" in sys.argv else None
     subprocess.run(["docker", "exec", "pgtest", "psql", "-U", "postgres", "-c", "drop schema public cascade; create schema public; drop schema if exists auth cascade; drop schema if exists extensions cascade;"], capture_output=True)
-    BASE = ["profiles_schema.sql", "profiles_username_claim.sql", "catalog_schema.sql", "questions_schema.sql", "difficulty_schema.sql", "progress_schema.sql", "xp_schema.sql", "quiz_xp_ledger.sql", "streaks_schema.sql", "favorites_schema.sql", "error_review_schema.sql", "essays.sql", "mock_exams.sql"]  # tabelas-base (fora de migrations/)
+    BASE = ["profiles_schema.sql", "profiles_username_claim.sql", "profiles_username_unique.sql", "catalog_schema.sql", "questions_schema.sql", "difficulty_schema.sql", "progress_schema.sql", "xp_schema.sql", "quiz_xp_ledger.sql", "streaks_schema.sql", "favorites_schema.sql", "error_review_schema.sql", "essays.sql", "mock_exams.sql"]  # tabelas-base (fora de migrations/)
     arqs = [os.path.join(AQUI, "bootstrap_stub.sql")] + [os.path.join(MIG, "..", b) for b in BASE] + sorted(glob.glob(os.path.join(MIG, "*.sql")))
     for f in arqs:
         rc, err = psql(open(f, encoding="utf-8").read(), f)
@@ -19,3 +19,8 @@ if __name__ == "__main__":
                            input=open(os.path.join(AQUI, "test_social_login.sql"), "rb").read(), capture_output=True)
         out = (r.stdout + r.stderr).decode("utf-8", "replace")
         print("testes SQL: %d asserções ok;" % out.count("ok - "), "PASSOU" if r.returncode == 0 and "PASSARAM" in out else "FALHOU\n" + out[-800:])
+
+        r = subprocess.run(["docker", "exec", "-i", "pgtest", "psql", "-U", "postgres", "-v", "ON_ERROR_STOP=1"],
+                           input=open(os.path.join(AQUI, "test_social_signup.sql"), "rb").read(), capture_output=True)
+        out = (r.stdout + r.stderr).decode("utf-8", "replace")
+        print("testes cadastro social: %d asserções ok;" % out.count("ok - "), "PASSOU" if r.returncode == 0 and "PASSARAM" in out else "FALHOU " + out[-800:])

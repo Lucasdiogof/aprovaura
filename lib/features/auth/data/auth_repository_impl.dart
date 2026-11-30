@@ -13,9 +13,6 @@ import 'package:aura/features/auth/domain/entities/public_app_config.dart';
 import 'package:aura/features/auth/domain/entities/pending_signup.dart';
 import 'package:aura/features/auth/domain/entities/social_auth.dart';
 import 'package:aura/features/auth/data/social_sign_in.dart';
-import 'package:aura/features/intro/data/intro_store.dart';
-import 'package:aura/features/partners/domain/entities/partner.dart'
-    show kReferralKey;
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:aura/features/auth/domain/repositories/auth_repository.dart';
 import 'package:get_it/get_it.dart';
@@ -393,34 +390,40 @@ class AuthRepositoryImpl implements AuthRepository {
     final user = _client.auth.currentUser;
     if (user == null) return;
     try {
-      final created = DateTime.tryParse(user.createdAt);
       final identities = user.identities ?? const <UserIdentity>[];
       // Login/vínculo Apple pelo navegador: o refresh token só existe na sessão recém-criada.
       final appleRt = _client.auth.currentSession?.providerRefreshToken;
       if (appleRt != null && identities.any((i) => i.provider == 'apple')) {
         await _social.storeAppleToken(client: 'web', refreshToken: appleRt);
       }
-      // Conta NOVA = criada agora e com uma única identidade social. Conta existente
-      // (inclusive recém-vinculada) mantém tudo o que tem; o trial só é decidido no servidor.
-      final isNew =
-          created != null &&
-          DateTime.now().toUtc().difference(created.toUtc()) <
-              const Duration(minutes: 5) &&
-          identities.length == 1 &&
-          identities.first.provider != 'email';
-      if (!isNew) return;
-      final data = <String, Object>{'lang': _langCode};
-      if (GetIt.instance.isRegistered<SharedPreferences>()) {
-        final prefs = GetIt.instance<SharedPreferences>();
-        final ref = prefs.getString(kReferralKey);
-        // O servidor (get_my_access/_apply_signup_referral) lê referral_code; link inválido nunca bloqueia.
-        if (ref != null) data['referral_code'] = ref;
-        await IntroStore(prefs).markSetupPending(user.id);
-        await prefs.remove(kReferralKey);
-      }
-      await _client.auth.updateUser(UserAttributes(data: data));
+      // Cadastro (nome, usuário, faixa etária, termos, professor) é decidido pelo servidor: ver completeSocialSignup.
     } catch (_) {
-      // Nunca derruba o login: o onboarding e o portão legal continuam valendo.
+      // Nunca derruba o login: o servidor segue barrando o conteúdo de cadastro incompleto.
+    }
+  }
+
+  @override
+  Future<Result<void>> completeSocialSignup({
+    required String name,
+    required String username,
+    required String ageBand,
+    required Map<String, String> legalAccept,
+    String? referralPartnerId,
+  }) async {
+    try {
+      await _client.rpc<dynamic>('complete_social_signup', params: {
+        'p_name': name,
+        'p_username': username,
+        'p_age_band': ageBand,
+        'p_legal': legalAccept,
+        'p_referral_partner': referralPartnerId,
+      });
+      return const Success(null);
+    } on PostgrestException catch (e) {
+      if (e.code == '23505') return Error(UsernameTakenFailure());
+      return Error(ServerFailure());
+    } catch (_) {
+      return Error(UnexpectedFailure());
     }
   }
 
