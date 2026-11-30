@@ -8,7 +8,7 @@ def psql(sql, name):
 if __name__ == "__main__":
     ate = sys.argv[sys.argv.index("--ate") + 1] if "--ate" in sys.argv else None
     subprocess.run(["docker", "exec", "pgtest", "psql", "-U", "postgres", "-c", "drop schema public cascade; create schema public; drop schema if exists auth cascade; drop schema if exists extensions cascade;"], capture_output=True)
-    BASE = ["profiles_schema.sql", "profiles_username_claim.sql", "profiles_username_unique.sql", "catalog_schema.sql", "questions_schema.sql", "difficulty_schema.sql", "progress_schema.sql", "xp_schema.sql", "quiz_xp_ledger.sql", "streaks_schema.sql", "favorites_schema.sql", "error_review_schema.sql", "essays.sql", "mock_exams.sql"]  # tabelas-base (fora de migrations/)
+    BASE = ["profiles_schema.sql", "profiles_username_claim.sql", "profiles_username_unique.sql", "catalog_schema.sql", "questions_schema.sql", "difficulty_schema.sql", "progress_schema.sql", "xp_schema.sql", "quiz_xp_ledger.sql", "streaks_schema.sql", "favorites_schema.sql", "error_review_schema.sql", "essays.sql", "mock_exams.sql", "catalog_manual_difficulty.sql", "dossiers_schema.sql", "dossier_questions_schema.sql", "i18n_translations_schema.sql", "i18n_catalog_questions_rpcs.sql"]  # tabelas-base (fora de migrations/)
     arqs = [os.path.join(AQUI, "bootstrap_stub.sql")] + [os.path.join(MIG, "..", b) for b in BASE] + sorted(glob.glob(os.path.join(MIG, "*.sql")))
     for f in arqs:
         rc, err = psql(open(f, encoding="utf-8").read(), f)
