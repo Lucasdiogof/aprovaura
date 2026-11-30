@@ -53,6 +53,24 @@ class Padrao(unittest.TestCase):
         self.assertEqual(P.auditar(d["prompt"], d["options"], d["explanation"]), [])
         self.assertTrue(P.invariantes(a, {**d, "explanation": "Vale 1,6 × 2 = 3."}))
         self.assertTrue(P.invariantes(a, {**d, "options": d["options"][:3]}))
+    def test_sobrescritos_subscritos(self):
+        f = lambda t: P.sobrescritos(t)[0]
+        self.assertEqual(f("g = 10 m/s2 e 1000 kg/m3, 6,6 x 10^-34"), "g = 10 m/s² e 1000 kg/m³, 6,6 x 10⁻³⁴")
+        self.assertEqual(f("(1+i)^n = 2^5; 1s2 2s2 2p6"), "(1+i)ⁿ = 2⁵; 1s² 2s² 2p⁶")
+        self.assertEqual(f("H2O + CO2 -> H2CO3; Ca(OH)2; N2(g)"), "H₂O + CO₂ -> H₂CO₃; Ca(OH)₂; N₂(g)")
+        self.assertEqual(f("Fe2+, S2- e [H+] [OH-]"), "Fe²⁺, S²⁻ e [H⁺] [OH⁻]")
+        self.assertEqual(f("a_n = a_1 + (n - 1) r; log_10(100)"), "aₙ = a₁ + (n - 1) r; log₁₀(100)")
+    def test_sobrescritos_preserva(self):
+        for t in ["A1 = 12 e B2*$E$1", "Q1, Q3 e P2: 100", "COP28, H1N1, PS5, B2B, F2", "10-3*2 = 4", "v_y e a_1 juntos", "SELECT data_nasc FROM a_id", "`H2O` em código"]:
+            self.assertEqual(P.sobrescritos(t)[0], t, t)
+    def test_sobrescritos_pontual_e_invariantes(self):
+        r = n("x?", ["q2 = 0,04", "b", "c", "d"], "q2", qid="d1d704a5-1")
+        self.assertEqual(r["options"][0], "q² = 0,04")
+        a = {"prompt": "g = 10 m/s2", "options": ["H2O", "b", "c", "d"], "explanation": "10^-3"}
+        r = n(a["prompt"], a["options"], a["explanation"]); d = {k: r[k] for k in a}
+        self.assertEqual(P.invariantes(a, d), [])
+        self.assertEqual(P.auditar(d["prompt"], d["options"], d["explanation"]), [])
+        self.assertTrue(P.invariantes(a, {**d, "explanation": "10⁻⁴"}))
     def test_gancho_pipeline(self):
         q = {"enunciado": "Qual é?", "alternativas": ["o valor um do total", "o valor dois do total", "o valor três do total", "o valor quatro do total"], "explicacao": "ok", "idioma": "pt-BR"}
         err, avi = P.avaliar(q)

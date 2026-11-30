@@ -145,6 +145,8 @@ def _texto(s, loc, regras, campo):
         n = re.sub(r"(?<=\d) %", "%", o)
         if n != o: o = n; regras.append((campo, "percentual_es"))
     n = re.sub(r"(?<=\b[a-zà-ÿ]{4}\.) (?=[a-zà-ÿ]{3})", lambda m: " ", o)
+    n, rs = sobrescritos(o)
+    if n != o: o = n; regras.extend((campo, x) for x in rs)
     t = o.strip()
     if t != o: o = t; regras.append((campo, "espaco_borda"))
     return o
@@ -161,6 +163,74 @@ def _menos_ok(o, m):
     return (dig(x) or var(x)) and (dig(y) or var(y)) and (dig(x) or dig(y) or "=" in o)
 
 
+# ---------------------------------------------------------------------------------------------------------- sobrescritos / subscritos
+# Convenção do app (texto plano, sem LaTeX): Unicode (², ³, ⁻¹², ₂, H₂O, Ca²⁺). Regras conservadoras e determinísticas: ver docs/content/PADRAO_EDITORIAL.md.
+SUP = str.maketrans("0123456789+-n", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿ")
+SUB = str.maketrans("0123456789naehijklmoprstuvx", "₀₁₂₃₄₅₆₇₈₉ₙₐₑₕᵢⱼₖₗₘₒₚᵣₛₜᵤᵥₓ")
+_UNSUP = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿ₀₁₂₃₄₅₆₇₈₉ₙₐₑₕᵢⱼₖₗₘₒₚᵣₛₜᵤᵥₓ", "0123456789+-n0123456789naehijklmoprstuvx")
+ELEM = set("H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr Rb Sr Y Zr Nb Mo Ag Cd In Sn Sb Te I Xe Cs Ba La Ce Pt Au Hg Tl Pb Bi Po Rn Ra Th U Pu".split())
+_EL = "|".join(sorted(ELEM, key=lambda x: -len(x)))
+_UN = rf"(?:{_EL})\d{{0,2}}"
+CHEM = re.compile(rf"(?<![\w.,$])((?:{_UN}|\((?:{_UN})+\)\d{{0,2}})+)(?![\w]|\((?!(?:g|l|s|aq)\)))")
+CHEM_NEG = {"B2B", "B2C", "C2C", "P2P", "Y2K", "H1N1", "H5N1", "POP3", "PS2", "PS4", "PS5"}
+CHEM_UM = {"H2", "O2", "N2", "O3", "Br2", "Cl2"}                                                         # elemento isolado com índice: só os gases comuns (A1, B2, C1, F2, P1... são células/rótulos)
+ION = re.compile(rf"(?<![\w.,$])({_EL}|OH|NH4)(\d?)([+-])(?![\w+\-])")
+IONS_SIMPLES = {"H", "Na", "K", "Li", "Cl", "F", "Br", "I", "OH", "NH4", "Ag", "Cs"}
+UNIDADE_EXP = re.compile(r"(?<![\w])(kg|g|mg|N|J|W|V|A|C|cal|mol|L|m|cm|mm|km|s)/(m|cm|mm|km|dm|s|h|min)([23])(?![\w])")
+UNIDADE_AREA = re.compile(r"(?<=\d )(m|cm|mm|km|dm|ha)([23])(?![\w])")
+ORBITAL = re.compile(r"(?<![\w])(\d[spdf])([1-9]|1[0-4])(?![\w])")
+CARET = re.compile(r"(?<=[\d)\]])\^(?:([−-]?\d+)|(n))(?![\w^])")
+SUBLINHA = re.compile(r"(?<![\w])([A-Za-z]|[A-Z][A-Za-z]{1,3})_(\d{1,3}|[aehijklmnoprstuvx])(?![\w])")
+LOG_BASE = re.compile(r"(?<![\w])(log)_(\d{1,3})(?![\w])")
+
+
+# Variáveis de física/matemática: ambíguas (v2 = v² ou v₂?), então só por id, conferidas à mão no contexto. (prefixo do id, regex, novo)
+SOBRESC_PONTUAIS = [
+    ("66d50bfd", r"\bv0\b", "v₀"), ("70978f95", r"\bT2\b", "T₂"), ("70978f95", r"\bT1\b", "T₁"), ("70978f95", r"\bQ1\b", "Q₁"),
+    ("526d05e6", r"\bv2\b", "v²"), ("7fe02879", r"\bT2\b", "T²"), ("7fe02879", r"\ba3\b", "a³"), ("207e3330", r"\bR2\b", "R₂"),
+    ("80773202", r"\bq1\b", "q₁"), ("80773202", r"\bq2\b", "q₂"), ("d806c354", r"\bt0\b", "t₀"), ("af65ac52", r"\bx0\b", "x₀"), ("af65ac52", r"\by0\b", "y₀"),
+    ("d1d704a5", r"\bq2\b", "q²"), ("d1d704a5", r"\bp2\b", "p²"), ("1094cd98", r"\bt2\b", "t²"), ("133402c6", r"\ba4\b", "a₄"), ("9217967b", r"\ba5\b", "a₅"),
+    ("a027929d", r"\ba1\b", "a₁"), ("abb6c1e4", r"\bp0\b", "p₀"), ("4c56ec36", r"\bQ1\b", "Q₁"), ("4c56ec36", r"\bQ2\b", "Q₂"),
+    ("79c71507", r"\bA1\b", "A₁"), ("79c71507", r"\bA2\b", "A₂"), ("79c71507", r"\bv1\b", "v₁"), ("79c71507", r"\bv2\b", "v₂"),
+    ("cd9e1f6b", r"\bi1\b", "i₁"), ("cd9e1f6b", r"\bi2\b", "i₂"), ("cd9e1f6b", r"μ0", "μ₀"), ("d5192d65", r"\bm1\b", "m₁"), ("d5192d65", r"\bm2\b", "m₂"),
+    ("ef9dc6ba", r"\bL0\b", "L₀"), ("2be729ce", r"\bI0\b", "I₀"), ("57fd4184", r"\bC1\b", "C₁"), ("57fd4184", r"\bC2\b", "C₂"), ("6717b774", r"\bP0\b", "P₀"),
+]
+
+
+def _chem_ok(tok):
+    if tok in CHEM_NEG or tok.startswith("COP") or not re.search(r"\d", tok): return False
+    m = re.fullmatch(rf"({_EL})(\d{{1,2}})", tok)
+    if m: return tok in CHEM_UM
+    if re.search(rf"(?:^|[^\d])(?:{_EL})1(?!\d)", tok): return False                     # H1N1, B1... : índice 1 não existe em fórmula
+    return True
+
+
+def sobrescritos(s):
+    """Normaliza expoentes/índices em texto plano para Unicode. Idempotente; não toca trechos entre crases. Devolve (texto, [regras])."""
+    if not isinstance(s, str) or "`" in s: return s, []
+    r = []
+    def uso(rg, fn, nome):
+        nonlocal s
+        n = rg.sub(fn, s)
+        if n != s: s = n; r.append(nome)
+    uso(UNIDADE_EXP, lambda m: f"{m[1]}/{m[2]}{m[3].translate(SUP)}", "unidade_expoente")
+    uso(UNIDADE_AREA, lambda m: m[1] + m[2].translate(SUP), "unidade_expoente")
+    uso(ORBITAL, lambda m: m[1] + m[2].translate(SUP), "orbital_expoente")
+    uso(CARET, lambda m: (m[1] or m[2]).replace("−", "-").translate(SUP), "expoente_circunflexo")
+    toks = re.findall(r"(?<![\w])[A-Za-z]{1,4}_\w+", s)       # tudo-ou-nada por campo: se algum a_b não converte (v_y, g_real, data_nasc), nenhum converte
+    if toks and all(SUBLINHA.fullmatch(t) or LOG_BASE.fullmatch(t) for t in toks):
+        uso(LOG_BASE, lambda m: m[1] + m[2].translate(SUB), "indice_sublinha")
+        uso(SUBLINHA, lambda m: m[1] + m[2].translate(SUB), "indice_sublinha")
+    def ion(m):
+        base, d, sg = m[1], m[2], m[3]
+        if d: return base + d.translate(SUP) + sg.translate(SUP) if base in ELEM else m[0]
+        return base + sg.translate(SUP) if base in IONS_SIMPLES else m[0]
+    uso(ION, ion, "ion_carga")
+    uso(CHEM, lambda m: re.sub(r"\d+", lambda d: d[0].translate(SUB), m[1]) if _chem_ok(m[1]) else m[1], "formula_subscrito")
+    return s, r
+
+
+
 def normalizar(prompt, options, explanation, locale="pt-BR", qid=""):
     loc = "pt" if locale in ("pt-BR", "pt") else locale
     regras = []
@@ -174,6 +244,12 @@ def normalizar(prompt, options, explanation, locale="pt-BR", qid=""):
             for i, a in enumerate(o):
                 if rx.search(a): o[i] = rx.sub(novo, a); regras.append(("options", "ortografia_pontual"))
             if e and rx.search(e): e = rx.sub(novo, e); regras.append(("explanation", "ortografia_pontual"))
+    for pre, rx, novo in SOBRESC_PONTUAIS:
+        if loc == "pt" and qid.startswith(pre):
+            if p and re.search(rx, p): p = re.sub(rx, novo, p); regras.append(("prompt", "sobrescrito_pontual"))
+            for i, a in enumerate(o):
+                if re.search(rx, a): o[i] = re.sub(rx, novo, a); regras.append(("options", "sobrescrito_pontual"))
+            if e and re.search(rx, e): e = re.sub(rx, novo, e); regras.append(("explanation", "sobrescrito_pontual"))
     o = _normaliza_conjunto(o, p, loc, regras)
     o = _pontuacao_final(o, p, loc, regras)
     return {"prompt": p, "options": o, "explanation": e, "regras": regras}
@@ -185,12 +261,16 @@ def auditar(prompt, options, explanation, locale="pt-BR", qid=""):
 
 
 # ---------------------------------------------------------------------------------------------------------- invariantes
+def _flat(s): return (s or "").translate(_UNSUP).replace("^", "").replace("_", "")
+
+
 def _canon(s):
+    s = _flat(s)
     s = unicodedata.normalize("NFC", s or "").casefold().replace("×", "x").replace("−", "-")
     return re.sub(r"\s+", "", s)
 
 
-def _nums(s): return re.findall(r"\d+(?:[.,]\d+)*", s or "")
+def _nums(s): return re.findall(r"\d+(?:[.,]\d+)*", _flat(s))
 
 
 def invariantes(antes, depois, pontual=False):

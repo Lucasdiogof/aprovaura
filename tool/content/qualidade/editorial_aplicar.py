@@ -36,15 +36,16 @@ def tabela_sql(t):
 
 def lit(s): return "$edt$" + s + "$edt$"
 
-def aplicar_lote(tabela, lote, itens):
+def aplicar_lote(tabela, lote, itens, revisor=None):
+    rv = f"'{revisor}'" if revisor else "null"
     tb, join = tabela_sql(tabela)
     payload = json.dumps([{"id": i["id"], "locale": i["locale"], "b": i["antes"], "a": i["depois"], "rc": i["regras_campo"]} for i in itens], ensure_ascii=False)
     assert "$edt$" not in payload
     sql = f"""with ch as (select * from jsonb_to_recordset({lit(payload)}::jsonb) as x(id uuid, locale text, b jsonb, a jsonb, rc jsonb)),
 ok as (select ch.* from ch join {tb} t on {join.replace('ok.', 'ch.')}
        where t.prompt is not distinct from ch.b->>'prompt' and to_jsonb(t.options) = ch.b->'options' and t.explanation is not distinct from ch.b->>'explanation'),
-lg as (insert into public.editorial_revisao_log(lote, tabela, row_id, locale, campo, antes, depois, regras)
-       select '{lote}', '{tabela}', ok.id, ok.locale, f.campo, ok.b->f.campo, ok.a->f.campo, array(select jsonb_array_elements_text(ok.rc->f.campo))
+lg as (insert into public.editorial_revisao_log(lote, tabela, row_id, locale, campo, antes, depois, regras, revisor_tipo)
+       select '{lote}', '{tabela}', ok.id, ok.locale, f.campo, ok.b->f.campo, ok.a->f.campo, array(select jsonb_array_elements_text(ok.rc->f.campo)), {rv}
        from ok cross join (values ('prompt'),('options'),('explanation')) f(campo) where ok.b->f.campo is distinct from ok.a->f.campo returning 1),
 up as (update {tb} t set prompt = ok.a->>'prompt', options = array(select e from jsonb_array_elements_text(ok.a->'options') with ordinality z(e, n) order by n), explanation = ok.a->>'explanation'
        from ok where {join} returning 1)
