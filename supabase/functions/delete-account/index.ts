@@ -27,6 +27,7 @@
 
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.47.10';
 import { publishableKey, secretKey } from '../_shared/keys.ts';
+import { openToken, revokeRefreshToken } from '../_shared/apple_signin.ts';
 
 Deno.serve(async (req) => {
   if (req.method !== 'POST') {
@@ -60,6 +61,17 @@ Deno.serve(async (req) => {
   // var name either way; nothing to change here when a project migrates.
   const serviceKey = secretKey();
   const adminClient = createClient(supabaseUrl, serviceKey);
+
+  // Apple (App Store 5.1.1(v)): revoga o token ANTES de apagar. Falhou na Apple -> a conta fica intacta (502) e a
+  // pessoa pode tentar de novo. Sem token guardado (login anterior a esta função) não há o que revogar.
+  const { data: apple } = await adminClient.from('apple_signin_tokens').select('client, token_enc').eq('user_id', userId).maybeSingle();
+  if (apple) {
+    try {
+      await revokeRefreshToken(await openToken(apple.token_enc), apple.client);
+    } catch {
+      return new Response(JSON.stringify({ error: 'apple revoke failed' }), { status: 502 });
+    }
+  }
 
   const { error: deleteError } = await adminClient.auth.admin.deleteUser(userId);
   if (deleteError) {
