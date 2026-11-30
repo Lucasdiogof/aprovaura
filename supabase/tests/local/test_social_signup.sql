@@ -90,4 +90,13 @@ begin
   perform t_assert(ok, '7b admin também bloqueado enquanto pendente');
   perform set_config('role', 'postgres', true);
 end $$;
+-- 8. perfil ainda inexistente na conclusão: grava mesmo assim (regressão do 1º teste real)
+do $$ declare u uuid;
+begin
+  u := t_pending_user('gs-noprof', 'snoprof@example.com');
+  delete from profiles where id = u;
+  perform t_as(u);
+  perform complete_social_signup('Sem Perfil', 'sem.perfil', '{"privacy":"v1","terms":"v1"}');
+  perform t_assert((select name || '/' || username from profiles where id = u) = 'Sem Perfil/sem.perfil', '8 conclusão sem linha de perfil prévia grava nome e usuário');
+end $$;
 select 'TESTES DO CADASTRO SOCIAL PASSARAM' as resultado;

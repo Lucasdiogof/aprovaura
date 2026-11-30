@@ -74,16 +74,24 @@ Deno.serve(async (req) => {
     }
   }
 
+  // Método de recebimento (opcional): só chaves conhecidas, só texto; a validação de verdade é do banco (_apply_payout).
+  const PAYOUT_KEYS = ['method', 'pix_key', 'bank', 'agency', 'account', 'account_digit', 'account_type', 'holder_name', 'holder_doc'];
+  const rawPayout = b.payout && typeof b.payout === 'object' ? b.payout as Record<string, unknown> : null;
+  const payout = rawPayout && rawPayout.method && rawPayout.method !== 'none'
+    ? Object.fromEntries(PAYOUT_KEYS.filter((k) => rawPayout[k] != null).map((k) => [k, String(rawPayout[k]).slice(0, 200)]))
+    : null;
   const bps = b.commission_bps == null || b.commission_bps === '' ? null : Number(b.commission_bps);
   const promoted = await caller.rpc('admin_promote_partner', {
     p_user: userId, p_display_name: name, p_referral_code: b.referral_code || null,
-    p_commission_bps: bps, p_pix_key_type: b.pix_key_type || null, p_pix_key: b.pix_key || null,
+    p_commission_bps: bps, p_payout: payout,
   });
   if (promoted.error) {
     if (created) await svc.auth.admin.deleteUser(userId!); // não deixa conta órfã
     const code = promoted.error.code;
-    return json(req, code === 'P0051' || code === 'P0052' ? 409 : 400,
-      { error: code === 'P0051' ? 'already_partner' : code === 'P0052' ? 'code_in_use' : 'rejected' });
+    // Só o MOTIVO volta ao navegador (nunca a mensagem do banco, que poderia citar dados).
+    const reasons: Record<string, string> = { P0051: 'already_partner', P0052: 'code_in_use', P0054: 'invalid_pix',
+      P0055: 'invalid_bank', P0056: 'invalid_holder_doc', P0057: 'invalid_code', P0050: 'invalid_data' };
+    return json(req, code === 'P0051' || code === 'P0052' ? 409 : 400, { error: reasons[code ?? ''] ?? 'rejected' });
   }
 
   let recovery = false;
