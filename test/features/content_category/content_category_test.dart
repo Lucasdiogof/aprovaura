@@ -117,8 +117,8 @@ void main() {
       expect(subjectFromKey('xyz'), isA<DynamicSubject>());
     });
 
-    test('the 39 catalog-only subjects have readable names and an icon', () {
-      expect(catalogSubjectMeta.length, 39);
+    test('the 66 catalog-only subjects have readable names and an icon', () {
+      expect(catalogSubjectMeta.length, 66);
       expect(
         const DynamicSubject('direito_penal').label(AppLanguage.portuguese),
         'Direito penal',

@@ -30,7 +30,7 @@ class SubjectTile extends StatelessWidget {
   final VoidCallback onTap;
 
   /// Highlighted card: border lit in the subject's accent with a soft halo
-  /// (the Fan Hub look). Off by default so other grids keep the plain card.
+  /// (softened: the accents are already muted). Off by default so other grids keep the plain card.
   final bool glow;
 
   @override
@@ -47,15 +47,14 @@ class SubjectTile extends StatelessWidget {
           decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(AppRadius.lg),
             border: Border.all(
-              color: glow ? accentColor.withValues(alpha: 0.55) : colors.border,
-              width: glow ? 1.4 : 1,
+              color: glow ? accentColor.withValues(alpha: 0.32) : colors.border,
+              width: glow ? 1.2 : 1,
             ),
             boxShadow: glow
                 ? [
                     BoxShadow(
-                      color: accentColor.withValues(alpha: 0.2),
-                      blurRadius: 14,
-                      spreadRadius: 0.5,
+                      color: accentColor.withValues(alpha: 0.07),
+                      blurRadius: 10,
                     ),
                   ]
                 : null,
@@ -72,7 +71,7 @@ class SubjectTile extends StatelessWidget {
                         height: 36,
                         alignment: Alignment.center,
                         decoration: BoxDecoration(
-                          color: accentColor.withValues(alpha: 0.14),
+                          color: accentColor.withValues(alpha: 0.11),
                           borderRadius: BorderRadius.circular(AppRadius.sm),
                         ),
                         child: Icon(icon, color: accentColor, size: 19),

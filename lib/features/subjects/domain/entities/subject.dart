@@ -53,11 +53,13 @@ class DynamicSubject implements SubjectLike {
   }
 
   @override
-  String description(AppLanguage language) => switch (language) {
-    AppLanguage.portuguese => 'Questões e tópicos desta matéria.',
-    AppLanguage.english => 'Questions and topics for this subject.',
-    AppLanguage.spanish => 'Preguntas y temas de esta materia.',
-  };
+  String description(AppLanguage language) =>
+      _meta?.description(language) ??
+      switch (language) {
+        AppLanguage.portuguese => 'Questões e tópicos desta matéria.',
+        AppLanguage.english => 'Questions and topics for this subject.',
+        AppLanguage.spanish => 'Preguntas y temas de esta materia.',
+      };
 
   @override
   bool operator ==(Object other) => other is DynamicSubject && other.key == key;
@@ -136,21 +138,21 @@ enum Subject implements SubjectLike {
 
   @override
   Color get accentColor => switch (this) {
-    Subject.matematica => const Color(0xFFE8A23D),
-    Subject.geografia => const Color(0xFF7C6FE0),
-    Subject.historia => const Color(0xFF4CAF83),
-    Subject.portugues => const Color(0xFFE0708A),
-    Subject.biologia => const Color(0xFF2DBE91),
-    Subject.fisica => const Color(0xFF4C7CD1),
-    Subject.quimica => const Color(0xFF9C6FE0),
-    Subject.filosofia => const Color(0xFFC77B4A),
-    Subject.sociologia => const Color(0xFF3FA7B5),
-    Subject.literatura => const Color(0xFFB5577E),
-    Subject.ingles => const Color(0xFF2E86C1),
-    Subject.espanhol => const Color(0xFFD1495B),
-    Subject.artes => const Color(0xFF1B998B),
-    Subject.educacaoFisica => const Color(0xFFE67E22),
-    Subject.atualidades => const Color(0xFF6B7B8C),
+    Subject.matematica => const Color(0xFFB5862A),
+    Subject.geografia => const Color(0xFF8F6EC8),
+    Subject.historia => const Color(0xFF76903B),
+    Subject.portugues => const Color(0xFFCD627C),
+    Subject.biologia => const Color(0xFF379161),
+    Subject.fisica => const Color(0xFF6176CA),
+    Subject.quimica => const Color(0xFFA864BA),
+    Subject.filosofia => const Color(0xFFAE6B4E),
+    Subject.sociologia => const Color(0xFF3A8EA4),
+    Subject.literatura => const Color(0xFFB95DAA),
+    Subject.ingles => const Color(0xFF4185C8),
+    Subject.espanhol => const Color(0xFFCF6458),
+    Subject.artes => const Color(0xFF308F87),
+    Subject.educacaoFisica => const Color(0xFFCC7235),
+    Subject.atualidades => const Color(0xFF728299),
     // The brand violet: Redação is its own thing, not a subject accent.
     Subject.redacao => const Color(0xFF8B5CF6),
   };
@@ -242,100 +244,132 @@ enum Subject implements SubjectLike {
   @override
   String description(AppLanguage language) => switch (this) {
     Subject.matematica => switch (language) {
-      AppLanguage.portuguese => 'Exercícios e desafios para todos os níveis.',
-      AppLanguage.english => 'Exercises and challenges for every level.',
-      AppLanguage.spanish => 'Ejercicios y desafíos para todos los niveles.',
+      AppLanguage.portuguese =>
+        'Álgebra, funções, geometria, probabilidade e raciocínio quantitativo.',
+      AppLanguage.english =>
+        'Algebra, functions, geometry, probability and quantitative reasoning.',
+      AppLanguage.spanish =>
+        'Álgebra, funciones, geometría, probabilidad y razonamiento cuantitativo.',
     },
     Subject.geografia => switch (language) {
-      AppLanguage.portuguese => 'Explore países, capitais, rios e muito mais.',
-      AppLanguage.english => 'Explore countries, capitals, rivers and more.',
-      AppLanguage.spanish => 'Explora países, capitales, ríos y mucho más.',
+      AppLanguage.portuguese =>
+        'Geografia física e humana, cartografia, clima, população e geopolítica.',
+      AppLanguage.english =>
+        'Physical and human geography, cartography, climate, population and geopolitics.',
+      AppLanguage.spanish =>
+        'Geografía física y humana, cartografía, clima, población y geopolítica.',
     },
     Subject.historia => switch (language) {
       AppLanguage.portuguese =>
-        'Viaje no tempo e aprenda os fatos que marcaram o mundo.',
+        'Da Antiguidade ao Brasil contemporâneo: povos, impérios, revoluções e sociedade.',
       AppLanguage.english =>
-        'Travel through time and learn the facts that shaped the world.',
+        'From antiquity to modern Brazil: peoples, empires, revolutions and society.',
       AppLanguage.spanish =>
-        'Viaja en el tiempo y aprende los hechos que marcaron el mundo.',
+        'De la Antigüedad al Brasil contemporáneo: pueblos, imperios, revoluciones y sociedad.',
     },
     Subject.portugues => switch (language) {
       AppLanguage.portuguese =>
-        'Gramática, interpretação de texto e muito mais.',
-      AppLanguage.english => 'Grammar, reading comprehension and more.',
-      AppLanguage.spanish => 'Gramática, comprensión de textos y mucho más.',
+        'Gramática, interpretação de texto, tipologia textual e variação linguística.',
+      AppLanguage.english =>
+        'Grammar, reading comprehension, text types and language variation.',
+      AppLanguage.spanish =>
+        'Gramática, comprensión de textos, tipología textual y variación lingüística.',
     },
     Subject.biologia => switch (language) {
-      AppLanguage.portuguese => 'Estude os seres vivos e seus processos.',
-      AppLanguage.english => 'Study living things and their processes.',
-      AppLanguage.spanish => 'Estudia los seres vivos y sus procesos.',
+      AppLanguage.portuguese =>
+        'Citologia, genética, evolução, ecologia e fisiologia dos seres vivos.',
+      AppLanguage.english =>
+        'Cell biology, genetics, evolution, ecology and physiology of living things.',
+      AppLanguage.spanish =>
+        'Citología, genética, evolución, ecología y fisiología de los seres vivos.',
     },
     Subject.fisica => switch (language) {
-      AppLanguage.portuguese => 'Entenda as leis da natureza de forma prática.',
-      AppLanguage.english => 'Understand the laws of nature in practice.',
+      AppLanguage.portuguese =>
+        'Mecânica, termologia, óptica, ondas e eletricidade aplicadas a problemas.',
+      AppLanguage.english =>
+        'Mechanics, thermodynamics, optics, waves and electricity applied to problems.',
       AppLanguage.spanish =>
-        'Comprende las leyes de la naturaleza de forma práctica.',
+        'Mecánica, termología, óptica, ondas y electricidad aplicadas a problemas.',
     },
     Subject.quimica => switch (language) {
-      AppLanguage.portuguese => 'Reações, elementos e transformações.',
-      AppLanguage.english => 'Reactions, elements and transformations.',
-      AppLanguage.spanish => 'Reacciones, elementos y transformaciones.',
+      AppLanguage.portuguese =>
+        'Estequiometria, ligações, reações, soluções, termoquímica e química orgânica.',
+      AppLanguage.english =>
+        'Stoichiometry, bonding, reactions, solutions, thermochemistry and organic chemistry.',
+      AppLanguage.spanish =>
+        'Estequiometría, enlaces, reacciones, soluciones, termoquímica y química orgánica.',
     },
     Subject.filosofia => switch (language) {
       AppLanguage.portuguese =>
-        'Grandes pensadores, ética, política e conhecimento.',
-      AppLanguage.english => 'Great thinkers, ethics, politics and knowledge.',
+        'Grandes pensadores, ética, política, teoria do conhecimento e filosofia moderna.',
+      AppLanguage.english =>
+        'Great thinkers, ethics, politics, epistemology and modern philosophy.',
       AppLanguage.spanish =>
-        'Grandes pensadores, ética, política y conocimiento.',
+        'Grandes pensadores, ética, política, teoría del conocimiento y filosofía moderna.',
     },
     Subject.sociologia => switch (language) {
       AppLanguage.portuguese =>
-        'Sociedade, cultura, trabalho, poder e desigualdades.',
-      AppLanguage.english => 'Society, culture, work, power and inequality.',
+        'Clássicos da sociologia, cultura, trabalho, poder e desigualdades sociais.',
+      AppLanguage.english =>
+        'Sociology classics, culture, work, power and social inequality.',
       AppLanguage.spanish =>
-        'Sociedad, cultura, trabajo, poder y desigualdades.',
+        'Clásicos de la sociología, cultura, trabajo, poder y desigualdades sociales.',
     },
     Subject.literatura => switch (language) {
-      AppLanguage.portuguese => 'Escolas literárias, autores e obras.',
-      AppLanguage.english => 'Literary movements, authors and works.',
-      AppLanguage.spanish => 'Escuelas literarias, autores y obras.',
+      AppLanguage.portuguese =>
+        'Escolas literárias, autores e obras da literatura brasileira e portuguesa.',
+      AppLanguage.english =>
+        'Literary movements, authors and works from Brazilian and Portuguese literature.',
+      AppLanguage.spanish =>
+        'Escuelas literarias, autores y obras de la literatura brasileña y portuguesa.',
     },
     Subject.ingles => switch (language) {
-      AppLanguage.portuguese => 'Leitura, gramática e vocabulário em inglês.',
-      AppLanguage.english => 'Reading, grammar and vocabulary in English.',
-      AppLanguage.spanish => 'Lectura, gramática y vocabulario en inglés.',
+      AppLanguage.portuguese =>
+        'Interpretação de textos, gramática e vocabulário em língua inglesa.',
+      AppLanguage.english =>
+        'Reading comprehension, grammar and vocabulary in English.',
+      AppLanguage.spanish =>
+        'Comprensión de textos, gramática y vocabulario en inglés.',
     },
     Subject.espanhol => switch (language) {
-      AppLanguage.portuguese => 'Leitura, gramática e vocabulário em espanhol.',
-      AppLanguage.english => 'Reading, grammar and vocabulary in Spanish.',
-      AppLanguage.spanish => 'Lectura, gramática y vocabulario en español.',
+      AppLanguage.portuguese =>
+        'Interpretação de textos, gramática e vocabulário em língua espanhola.',
+      AppLanguage.english =>
+        'Reading comprehension, grammar and vocabulary in Spanish.',
+      AppLanguage.spanish =>
+        'Comprensión de textos, gramática y vocabulario en español.',
     },
     Subject.artes => switch (language) {
       AppLanguage.portuguese =>
-        'Movimentos artísticos, cultura e linguagem visual.',
-      AppLanguage.english => 'Artistic movements, culture and visual language.',
+        'Movimentos artísticos, história da arte, música, teatro e linguagem visual.',
+      AppLanguage.english =>
+        'Art movements, art history, music, theater and visual language.',
       AppLanguage.spanish =>
-        'Movimientos artísticos, cultura y lenguaje visual.',
+        'Movimientos artísticos, historia del arte, música, teatro y lenguaje visual.',
     },
     Subject.educacaoFisica => switch (language) {
       AppLanguage.portuguese =>
-        'Esportes, corpo, saúde e cultura corporal de movimento.',
+        'Esportes, jogos, ginástica, saúde e cultura corporal de movimento.',
       AppLanguage.english =>
-        'Sports, body, health and bodily movement culture.',
+        'Sports, games, gymnastics, health and bodily movement culture.',
       AppLanguage.spanish =>
-        'Deportes, cuerpo, salud y cultura corporal de movimiento.',
+        'Deportes, juegos, gimnasia, salud y cultura corporal de movimiento.',
     },
     Subject.atualidades => switch (language) {
       AppLanguage.portuguese =>
-        'Fique por dentro dos principais acontecimentos.',
-      AppLanguage.english => 'Stay on top of major current events.',
+        'Política, economia, meio ambiente e sociedade nos fatos recentes.',
+      AppLanguage.english =>
+        'Politics, economy, environment and society in recent events.',
       AppLanguage.spanish =>
-        'Mantente al día de los principales acontecimientos.',
+        'Política, economía, medio ambiente y sociedad en los hechos recientes.',
     },
     Subject.redacao => switch (language) {
-      AppLanguage.portuguese => 'Escreva e receba uma correção.',
-      AppLanguage.english => 'Write one and get it marked.',
-      AppLanguage.spanish => 'Escribe una y recibe una corrección.',
+      AppLanguage.portuguese =>
+        'Escreva sua redação e receba correção por competência.',
+      AppLanguage.english =>
+        'Write your essay and get it marked by competency.',
+      AppLanguage.spanish =>
+        'Escribe tu redacción y recibe corrección por competencia.',
     },
   };
 }
