@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30T01:32:27",
+ "atualizado_em": "2026-11-30T02:01:20",
  "tarefas": [
   {
    "agente": "auditor-legislacao",
@@ -40439,7 +40439,10 @@
   {
    "agente": "revisor-pedagogico",
    "area": "portugues",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:39:32",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -40456,11 +40459,34 @@
     "tool/content/batches/lote-0020/autoria/portugues.jsonl",
     "tool/content/batches/lote-0020/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.508,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:35:34",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:39:32",
+     "evento": "entregue",
+     "linhas": 68,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:39:32",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0020-portugues-rev",
    "lote": "lote-0020",
    "materia": "portugues",
+   "modo": "assinatura",
    "objetivo": "revisão independente de portugues",
    "orcamento_usd": 1.69,
    "prioridade": 5,
@@ -40468,9 +40494,15 @@
    "saidas": [
     "tool/content/batches/lote-0020/revisao/portugues_0020r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T01:39:32",
+    "linhas": 68,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
@@ -40611,7 +40643,10 @@
   {
    "agente": "revisor-pedagogico",
    "area": "quimica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:35:34",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -40628,13 +40663,28 @@
     "tool/content/batches/lote-0020/autoria/quimica.jsonl",
     "tool/content/batches/lote-0020/estado/questoes.jsonl"
    ],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 0.508,
    "execucoes": [
     {
      "em": "2026-11-30T01:31:12",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:35:34",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:35:34",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "0020-quimica-rev",
@@ -40650,12 +40700,21 @@
    ],
    "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T01:35:34",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "biologia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:35:24",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -40672,13 +40731,28 @@
     "tool/content/batches/lote-0020/autoria/biologia.jsonl",
     "tool/content/batches/lote-0020/estado/questoes.jsonl"
    ],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 0.508,
    "execucoes": [
     {
      "em": "2026-11-30T01:30:52",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:35:24",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:35:24",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "0020-biologia-rev",
@@ -40694,12 +40768,21 @@
    ],
    "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T01:35:24",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "historia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:38:18",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -40716,13 +40799,28 @@
     "tool/content/batches/lote-0020/autoria/historia.jsonl",
     "tool/content/batches/lote-0020/estado/questoes.jsonl"
    ],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 0.508,
    "execucoes": [
     {
      "em": "2026-11-30T01:32:27",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:38:18",
+     "evento": "entregue",
+     "linhas": 98,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:38:18",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "0020-historia-rev",
@@ -40738,12 +40836,21 @@
    ],
    "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T01:38:18",
+    "linhas": 98,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "geografia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:41:15",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -40760,11 +40867,34 @@
     "tool/content/batches/lote-0020/autoria/geografia.jsonl",
     "tool/content/batches/lote-0020/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.508,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:35:24",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:41:15",
+     "evento": "entregue",
+     "linhas": 94,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:41:15",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0020-geografia-rev",
    "lote": "lote-0020",
    "materia": "geografia",
+   "modo": "assinatura",
    "objetivo": "revisão independente de geografia",
    "orcamento_usd": 1.69,
    "prioridade": 5,
@@ -40772,14 +40902,23 @@
    "saidas": [
     "tool/content/batches/lote-0020/revisao/geografia_0020r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T01:41:15",
+    "linhas": 94,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "criminologia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:43:37",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -40796,11 +40935,34 @@
     "tool/content/batches/lote-0020/autoria/criminologia.jsonl",
     "tool/content/batches/lote-0020/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.508,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:38:18",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:43:37",
+     "evento": "entregue",
+     "linhas": 99,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:43:37",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0020-criminologia-rev",
    "lote": "lote-0020",
    "materia": "criminologia",
+   "modo": "assinatura",
    "objetivo": "revisão independente de criminologia",
    "orcamento_usd": 1.69,
    "prioridade": 5,
@@ -40808,14 +40970,23 @@
    "saidas": [
     "tool/content/batches/lote-0020/revisao/criminologia_0020r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T01:43:37",
+    "linhas": 99,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "dir_militar",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:48:00",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -40832,11 +41003,34 @@
     "tool/content/batches/lote-0020/autoria/dir_militar.jsonl",
     "tool/content/batches/lote-0020/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.508,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:39:33",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:48:00",
+     "evento": "entregue",
+     "linhas": 98,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:48:00",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0020-dir_militar-rev",
    "lote": "lote-0020",
    "materia": "dir_militar",
+   "modo": "assinatura",
    "objetivo": "revisão independente de dir_militar",
    "orcamento_usd": 1.69,
    "prioridade": 5,
@@ -40844,14 +41038,23 @@
    "saidas": [
     "tool/content/batches/lote-0020/revisao/dir_militar_0020r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T01:48:00",
+    "linhas": 98,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "dir_financeiro",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:51:07",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -40868,11 +41071,34 @@
     "tool/content/batches/lote-0020/autoria/dir_financeiro.jsonl",
     "tool/content/batches/lote-0020/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.508,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:41:16",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:51:07",
+     "evento": "entregue",
+     "linhas": 99,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:51:07",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0020-dir_financeiro-rev",
    "lote": "lote-0020",
    "materia": "dir_financeiro",
+   "modo": "assinatura",
    "objetivo": "revisão independente de dir_financeiro",
    "orcamento_usd": 1.69,
    "prioridade": 5,
@@ -40880,9 +41106,15 @@
    "saidas": [
     "tool/content/batches/lote-0020/revisao/dir_financeiro_0020r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T01:51:07",
+    "linhas": 99,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": null,
@@ -40945,6 +41177,1359 @@
    "estimativa_usd": 0.0,
    "id": "0020-rel",
    "lote": "lote-0020",
+   "materia": null,
+   "objetivo": "relatorio",
+   "orcamento_usd": 0.0,
+   "prioridade": 5,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "relatorio",
+   "validacao": null
+  },
+  {
+   "agente": "esp-marketing",
+   "area": "marketing",
+   "checkpoint": {
+    "em": "2026-11-30T01:54:26",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "concluida",
+   "estimativa_usd": 1.291,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:43:51",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:54:26",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:54:26",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "0021-marketing-prod",
+   "lote": "lote-0021",
+   "materia": "marketing",
+   "modo": "assinatura",
+   "objetivo": "100 questões inéditas de marketing. Tópicos MENOS cobertos primeiro (ids exatos): marketing.ambiente_mercado, marketing.comportamento_consumidor, marketing.comunicacao, marketing.conceito_evolucao, marketing.crm_relacionamento, marketing.distribuicao, marketing.marketing_publico_etica, marketing.metricas_pesquisa, marketing.preco, marketing.produto_inovacao, marketing.segmentacao_posicionamento, marketing.servicos. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0021-marketing-.",
+   "orcamento_usd": 2.4,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/autoria/marketing.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-30T01:54:26",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "esp-psicologia",
+   "area": "psicologia",
+   "checkpoint": {
+    "em": "2026-11-30T01:56:50",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "concluida",
+   "estimativa_usd": 1.291,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:43:51",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:56:50",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:56:50",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "0021-psicologia-prod",
+   "lote": "lote-0021",
+   "materia": "psicologia",
+   "modo": "assinatura",
+   "objetivo": "100 questões inéditas de psicologia. Tópicos MENOS cobertos primeiro (ids exatos): psicologia.aprendizagem_memoria, psicologia.biopsicologia, psicologia.consciencia, psicologia.desenvolvimento, psicologia.estresse_saude, psicologia.historia_metodos, psicologia.personalidade, psicologia.psicologia_organizacional, psicologia.psicologia_social, psicologia.sensacao_percepcao, psicologia.terapias, psicologia.transtornos. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0021-psicologia-.",
+   "orcamento_usd": 2.4,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/autoria/psicologia.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-30T01:56:50",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "esp-etica_empresarial",
+   "area": "etica_empresarial",
+   "checkpoint": {
+    "em": "2026-11-30T02:01:20",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "concluida",
+   "estimativa_usd": 1.291,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:52:22",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T02:01:20",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T02:01:20",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "0021-etica_empresarial-prod",
+   "lote": "lote-0021",
+   "materia": "etica_empresarial",
+   "modo": "assinatura",
+   "objetivo": "100 questões inéditas de etica_empresarial. Tópicos MENOS cobertos primeiro (ids exatos): etica_empresarial.cultura_tempo, etica_empresarial.direitos_respeito, etica_empresarial.empregado_deveres, etica_empresarial.empregador_deveres, etica_empresarial.fundamentos_etica, etica_empresarial.profissoes_dilemas, etica_empresarial.sociedade_ambiente_governo, etica_empresarial.stakeholders, etica_empresarial.trabalho_tendencias. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0021-etica_empresarial-.",
+   "orcamento_usd": 2.4,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/autoria/etica_empresarial.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-30T02:01:20",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "esp-politica_comparada",
+   "area": "politica_comparada",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "em_execucao",
+   "estimativa_usd": 1.291,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:54:26",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
+   "id": "0021-politica_comparada-prod",
+   "lote": "lote-0021",
+   "materia": "politica_comparada",
+   "modo": "assinatura",
+   "objetivo": "100 questões inéditas de politica_comparada. Tópicos MENOS cobertos primeiro (ids exatos): politica_comparada.constituicao_federalismo, politica_comparada.direitos_liberdades, politica_comparada.eleicoes_partidos, politica_comparada.estado_poder_regimes, politica_comparada.executivo_burocracia, politica_comparada.governo_estadual_local, politica_comparada.judiciario, politica_comparada.legislativo, politica_comparada.opiniao_midia_grupos, politica_comparada.politica_externa. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0021-politica_comparada-.",
+   "orcamento_usd": 2.4,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/autoria/politica_comparada.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-sociologia",
+   "area": "sociologia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "em_execucao",
+   "estimativa_usd": 1.291,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:56:50",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
+   "id": "0021-sociologia-prod",
+   "lote": "lote-0021",
+   "materia": "sociologia",
+   "modo": "assinatura",
+   "objetivo": "100 questões inéditas de sociologia. Tópicos MENOS cobertos primeiro (ids exatos): sociologia.Cidadania e direitos, sociologia.Classes e estratificação, sociologia.Democracia e participação, sociologia.Pensamento social brasileiro, sociologia.Senso comum e imaginação sociológica, sociologia.Socialização e instituições, sociologia.Surgimento da sociologia, sociologia.Taylorismo, fordismo e toyotismo, sociologia.Trabalho e modos de produção, sociologia.Consumo e sociedade em rede, sociologia.Cultura e etnocentrismo, sociologia.Desigualdade racial, sociologia.Estado e poder, sociologia.Globalização, sociologia.Gênero e desigualdade, sociologia.Indústria cultural e mídia, sociologia.Karl Marx, sociologia.Movimentos sociais, sociologia.Max Weber, sociologia.Émile Durkheim. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0021-sociologia-.",
+   "orcamento_usd": 2.4,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/autoria/sociologia.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-filosofia",
+   "area": "filosofia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "em_execucao",
+   "estimativa_usd": 1.291,
+   "execucoes": [
+    {
+     "em": "2026-11-30T02:01:20",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
+   "id": "0021-filosofia-prod",
+   "lote": "lote-0021",
+   "materia": "filosofia",
+   "modo": "assinatura",
+   "objetivo": "100 questões inéditas de filosofia. Tópicos MENOS cobertos primeiro (ids exatos): filosofia.Escola de Frankfurt, filosofia.Escolas helenísticas, filosofia.Maquiavel e o poder, filosofia.Mito e logos, filosofia.O que é filosofia, filosofia.Pré-socráticos, filosofia.Racionalismo, filosofia.Sócrates e os sofistas, filosofia.Ética e moral, filosofia.Aristóteles, filosofia.Contratualistas, filosofia.Empirismo, filosofia.Existencialismo, filosofia.Filosofia medieval, filosofia.Lógica e argumentação, filosofia.Platão, filosofia.Teoria do conhecimento, filosofia.Teorias éticas, filosofia.Kant e o Iluminismo, filosofia.Nietzsche. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0021-filosofia-.",
+   "orcamento_usd": 2.4,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/autoria/filosofia.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-literatura",
+   "area": "literatura",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 1.291,
+   "id": "0021-literatura-prod",
+   "lote": "lote-0021",
+   "materia": "literatura",
+   "objetivo": "100 questões inéditas de literatura. Tópicos MENOS cobertos primeiro (ids exatos): literatura.Arcadismo, literatura.Geração de 45, literatura.Literatura afro-brasileira e indígena, literatura.Literatura contemporânea, literatura.Naturalismo, literatura.Parnasianismo e Simbolismo, literatura.Pré-Modernismo, literatura.Quinhentismo, literatura.Trovadorismo e Classicismo, literatura.Barroco, literatura.Cordel e literatura popular, literatura.Fernando Pessoa, literatura.Geração de 30, literatura.Gêneros literários, literatura.Poesia romântica, literatura.Prosa romântica, literatura.Figuras de linguagem, literatura.Realismo e Machado de Assis, literatura.Semana de 22 e primeira geração, literatura.Versificação. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0021-literatura-.",
+   "orcamento_usd": 2.4,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/autoria/literatura.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-ingles",
+   "area": "ingles",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 1.291,
+   "id": "0021-ingles-prod",
+   "lote": "lote-0021",
+   "materia": "ingles",
+   "objetivo": "100 questões inéditas de ingles. Tópicos MENOS cobertos primeiro (ids exatos): ingles.Conectores e conjunções, ingles.Deduzindo sentido pelo contexto, ingles.Identificando a ideia central, ingles.Idioms comuns, ingles.Notícias e textos jornalísticos, ingles.Phrasal verbs, ingles.Textos de opinião e argumentativos, ingles.Trechos literários, ingles.Cognatos e falsos cognatos, ingles.Comparativo e superlativo, ingles.Referência pronominal, ingles.Tempos verbais, ingles.Verbos modais, ingles.Quadrinhos e tirinhas, ingles.Anúncios e infográficos, ingles.Linguagem funcional do dia a dia, ingles.Países de língua inglesa, ingles.Sinônimos e antônimos, ingles.Skimming e scanning, ingles.Textos informativos e científicos. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0021-ingles-.",
+   "orcamento_usd": 2.4,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/autoria/ingles.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-estatistica",
+   "area": "estatistica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 1.291,
+   "id": "0021-estatistica-prod",
+   "lote": "lote-0021",
+   "materia": "estatistica",
+   "objetivo": "100 questões inéditas de estatistica. Tópicos MENOS cobertos primeiro (ids exatos): estatistica.probabilidade_basica, estatistica.amostragem_inferencia, estatistica.distribuicoes, estatistica.probabilidade_condicional, estatistica.media_mediana_moda, estatistica.correlacao_regressao, estatistica.dispersao, estatistica.leitura_graficos. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0021-estatistica-.",
+   "orcamento_usd": 2.4,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/autoria/estatistica.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-espanhol",
+   "area": "espanhol",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 1.291,
+   "id": "0021-espanhol-prod",
+   "lote": "lote-0021",
+   "materia": "espanhol",
+   "objetivo": "100 questões inéditas de espanhol. Tópicos MENOS cobertos primeiro (ids exatos): espanhol.Conectores e conjunções, espanhol.Modismos comuns, espanhol.Países de língua espanhola, espanhol.Referência pronominal, espanhol.Textos de opinião e argumentativos, espanhol.Comparativo e superlativo, espanhol.Falsos amigos com o português, espanhol.Perífrases verbais, espanhol.Pretérito perfeito simples e composto, espanhol.Ser e estar, espanhol.Anúncios e infográficos, espanhol.Deduzindo sentido pelo contexto, espanhol.Identificando a ideia central, espanhol.Linguagem funcional do dia a dia, espanhol.Notícias e textos jornalísticos, espanhol.Quadrinhos e tirinhas, espanhol.Sinônimos e antônimos, espanhol.Skimming e scanning, espanhol.Textos informativos e científicos, espanhol.Trechos literários. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0021-espanhol-.",
+   "orcamento_usd": 2.4,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/autoria/espanhol.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-marketing-prod",
+    "0021-psicologia-prod",
+    "0021-etica_empresarial-prod",
+    "0021-politica_comparada-prod",
+    "0021-sociologia-prod",
+    "0021-filosofia-prod",
+    "0021-literatura-prod",
+    "0021-ingles-prod",
+    "0021-estatistica-prod",
+    "0021-espanhol-prod"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0021-ingest",
+   "lote": "lote-0021",
+   "materia": null,
+   "objetivo": "ingest",
+   "orcamento_usd": 0.0,
+   "prioridade": 5,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "ingest",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-ingest"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0021-dedupe",
+   "lote": "lote-0021",
+   "materia": null,
+   "objetivo": "dedupe",
+   "orcamento_usd": 0.0,
+   "prioridade": 5,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "dedupe",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-dedupe"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0021-blind",
+   "lote": "lote-0021",
+   "materia": null,
+   "objetivo": "blind_export",
+   "orcamento_usd": 0.0,
+   "prioridade": 5,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "blind_export",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "marketing",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0021/resolucao/marketing_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.178,
+   "id": "0021-marketing-cega",
+   "lote": "lote-0021",
+   "materia": "marketing",
+   "objetivo": "resolver cegamente 100 questões de marketing",
+   "orcamento_usd": 1.6,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/resolucao/marketing_0021c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "psicologia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0021/resolucao/psicologia_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.178,
+   "id": "0021-psicologia-cega",
+   "lote": "lote-0021",
+   "materia": "psicologia",
+   "objetivo": "resolver cegamente 100 questões de psicologia",
+   "orcamento_usd": 1.6,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/resolucao/psicologia_0021c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "etica_empresarial",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0021/resolucao/etica_empresarial_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.178,
+   "id": "0021-etica_empresarial-cega",
+   "lote": "lote-0021",
+   "materia": "etica_empresarial",
+   "objetivo": "resolver cegamente 100 questões de etica_empresarial",
+   "orcamento_usd": 1.6,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/resolucao/etica_empresarial_0021c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "politica_comparada",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0021/resolucao/politica_comparada_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.178,
+   "id": "0021-politica_comparada-cega",
+   "lote": "lote-0021",
+   "materia": "politica_comparada",
+   "objetivo": "resolver cegamente 100 questões de politica_comparada",
+   "orcamento_usd": 1.6,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/resolucao/politica_comparada_0021c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "sociologia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0021/resolucao/sociologia_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.178,
+   "id": "0021-sociologia-cega",
+   "lote": "lote-0021",
+   "materia": "sociologia",
+   "objetivo": "resolver cegamente 100 questões de sociologia",
+   "orcamento_usd": 1.6,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/resolucao/sociologia_0021c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "filosofia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0021/resolucao/filosofia_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.178,
+   "id": "0021-filosofia-cega",
+   "lote": "lote-0021",
+   "materia": "filosofia",
+   "objetivo": "resolver cegamente 100 questões de filosofia",
+   "orcamento_usd": 1.6,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/resolucao/filosofia_0021c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "literatura",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0021/resolucao/literatura_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.178,
+   "id": "0021-literatura-cega",
+   "lote": "lote-0021",
+   "materia": "literatura",
+   "objetivo": "resolver cegamente 100 questões de literatura",
+   "orcamento_usd": 1.6,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/resolucao/literatura_0021c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "ingles",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0021/resolucao/ingles_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.178,
+   "id": "0021-ingles-cega",
+   "lote": "lote-0021",
+   "materia": "ingles",
+   "objetivo": "resolver cegamente 100 questões de ingles",
+   "orcamento_usd": 1.6,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/resolucao/ingles_0021c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "estatistica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0021/resolucao/estatistica_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.178,
+   "id": "0021-estatistica-cega",
+   "lote": "lote-0021",
+   "materia": "estatistica",
+   "objetivo": "resolver cegamente 100 questões de estatistica",
+   "orcamento_usd": 1.6,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/resolucao/estatistica_0021c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "espanhol",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0021/resolucao/espanhol_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.178,
+   "id": "0021-espanhol-cega",
+   "lote": "lote-0021",
+   "materia": "espanhol",
+   "objetivo": "resolver cegamente 100 questões de espanhol",
+   "orcamento_usd": 1.6,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/resolucao/espanhol_0021c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-marketing-cega",
+    "0021-psicologia-cega",
+    "0021-etica_empresarial-cega",
+    "0021-politica_comparada-cega",
+    "0021-sociologia-cega",
+    "0021-filosofia-cega",
+    "0021-literatura-cega",
+    "0021-ingles-cega",
+    "0021-estatistica-cega",
+    "0021-espanhol-cega"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0021-ingres",
+   "lote": "lote-0021",
+   "materia": null,
+   "objetivo": "ingest_resolution",
+   "orcamento_usd": 0.0,
+   "prioridade": 5,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "ingest_resolution",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "marketing",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0021/autoria/marketing.jsonl",
+    "tool/content/batches/lote-0021/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.508,
+   "id": "0021-marketing-rev",
+   "lote": "lote-0021",
+   "materia": "marketing",
+   "objetivo": "revisão independente de marketing",
+   "orcamento_usd": 1.69,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/revisao/marketing_0021r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "psicologia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0021/autoria/psicologia.jsonl",
+    "tool/content/batches/lote-0021/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.508,
+   "id": "0021-psicologia-rev",
+   "lote": "lote-0021",
+   "materia": "psicologia",
+   "objetivo": "revisão independente de psicologia",
+   "orcamento_usd": 1.69,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/revisao/psicologia_0021r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "etica_empresarial",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0021/autoria/etica_empresarial.jsonl",
+    "tool/content/batches/lote-0021/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.508,
+   "id": "0021-etica_empresarial-rev",
+   "lote": "lote-0021",
+   "materia": "etica_empresarial",
+   "objetivo": "revisão independente de etica_empresarial",
+   "orcamento_usd": 1.69,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/revisao/etica_empresarial_0021r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "politica_comparada",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0021/autoria/politica_comparada.jsonl",
+    "tool/content/batches/lote-0021/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.508,
+   "id": "0021-politica_comparada-rev",
+   "lote": "lote-0021",
+   "materia": "politica_comparada",
+   "objetivo": "revisão independente de politica_comparada",
+   "orcamento_usd": 1.69,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/revisao/politica_comparada_0021r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "sociologia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0021/autoria/sociologia.jsonl",
+    "tool/content/batches/lote-0021/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.508,
+   "id": "0021-sociologia-rev",
+   "lote": "lote-0021",
+   "materia": "sociologia",
+   "objetivo": "revisão independente de sociologia",
+   "orcamento_usd": 1.69,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/revisao/sociologia_0021r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "filosofia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0021/autoria/filosofia.jsonl",
+    "tool/content/batches/lote-0021/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.508,
+   "id": "0021-filosofia-rev",
+   "lote": "lote-0021",
+   "materia": "filosofia",
+   "objetivo": "revisão independente de filosofia",
+   "orcamento_usd": 1.69,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/revisao/filosofia_0021r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "literatura",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0021/autoria/literatura.jsonl",
+    "tool/content/batches/lote-0021/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.508,
+   "id": "0021-literatura-rev",
+   "lote": "lote-0021",
+   "materia": "literatura",
+   "objetivo": "revisão independente de literatura",
+   "orcamento_usd": 1.69,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/revisao/literatura_0021r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "ingles",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0021/autoria/ingles.jsonl",
+    "tool/content/batches/lote-0021/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.508,
+   "id": "0021-ingles-rev",
+   "lote": "lote-0021",
+   "materia": "ingles",
+   "objetivo": "revisão independente de ingles",
+   "orcamento_usd": 1.69,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/revisao/ingles_0021r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "estatistica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0021/autoria/estatistica.jsonl",
+    "tool/content/batches/lote-0021/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.508,
+   "id": "0021-estatistica-rev",
+   "lote": "lote-0021",
+   "materia": "estatistica",
+   "objetivo": "revisão independente de estatistica",
+   "orcamento_usd": 1.69,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/revisao/estatistica_0021r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "espanhol",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0021/autoria/espanhol.jsonl",
+    "tool/content/batches/lote-0021/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.508,
+   "id": "0021-espanhol-rev",
+   "lote": "lote-0021",
+   "materia": "espanhol",
+   "objetivo": "revisão independente de espanhol",
+   "orcamento_usd": 1.69,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0021/revisao/espanhol_0021r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-marketing-rev",
+    "0021-psicologia-rev",
+    "0021-etica_empresarial-rev",
+    "0021-politica_comparada-rev",
+    "0021-sociologia-rev",
+    "0021-filosofia-rev",
+    "0021-literatura-rev",
+    "0021-ingles-rev",
+    "0021-estatistica-rev",
+    "0021-espanhol-rev"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0021-ingrev",
+   "lote": "lote-0021",
+   "materia": null,
+   "objetivo": "ingest_review",
+   "orcamento_usd": 0.0,
+   "prioridade": 5,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "ingest_review",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0021-ingrev"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0021-rel",
+   "lote": "lote-0021",
    "materia": null,
    "objetivo": "relatorio",
    "orcamento_usd": 0.0,
