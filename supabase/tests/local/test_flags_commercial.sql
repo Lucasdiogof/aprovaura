@@ -78,6 +78,16 @@ reset role;
 select t_ok(not exists (select 1 from entitlements where user_id = '00000000-0000-0000-0000-0000000000b1'), 'ligado: usuario antigo SEM trial');
 select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_catalog_questions') = 'PT402', 'ligado: gate devolve 402 ao usuario sem acesso');
 select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_my_access') = '', 'ligado: get_my_access sempre liberado (app descobre o bloqueio)');
+-- Cliente antigo (sem x-aura-client, sem paywall) x novo, pela politica legacy_client_policy
+select set_config('request.headers', '{"user-agent":"dart"}', false);
+select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_catalog_questions') = '', 'ligado + app ANTIGO (sem x-aura-client) + politica allow: segue com acesso');
+select set_config('request.headers', '{"x-aura-client":"1"}', false);
+select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_catalog_questions') = 'PT402', 'ligado + app NOVO (x-aura-client): 402 e paywall');
+update commercial_config set legacy_client_policy = 'block';
+select set_config('request.headers', '{"user-agent":"dart"}', false);
+select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_catalog_questions') = 'PT402', 'politica block: app antigo tambem recebe 402');
+update commercial_config set legacy_client_policy = 'allow';
+select set_config('request.headers', '', false);
 select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_purchase_config') = '', 'ligado: get_purchase_config liberado ao bloqueado (paywall carrega precos)');
 select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_my_subscription') = '', 'ligado: get_my_subscription liberado');
 select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_purchase_account_token') = '', 'ligado: token de conta de compra liberado ao bloqueado');
