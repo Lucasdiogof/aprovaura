@@ -62,3 +62,7 @@ python defeitos2_r2.py traducoes_plano <dir>          # aplicar: editorial_aplic
 Reverter (compare-and-set: só desfaz o que ainda está com o valor aplicado):
 - textos (questions e question_translations): `python editorial_aplicar.py reverter <lote>` (para `defeitos2_r2_explicacoes_20261201`, `defeitos2_r2_alternativas_20261201`, `defeitos2_r2_traducoes_20261201` e os dois lotes anteriores);
 - aposentadorias: `python defeitos2_r2.py aposentar_reverter defeitos2_r2_aposentar2_20261201` e depois `... aposentar_reverter defeitos2_r2_aposentar_20261201` (restaura `review_state/review_note/reviewed_at` anteriores e apaga as 16 linhas de proveniência criadas). Para reativar só algumas, `admin_review_questions(..., 'renovar' | 'vigente', ...)`.
+
+## Ajuste de escopo (30/11/2026, sessão de release)
+As aposentadorias por "família repetitiva" (1.286 do lote `defeitos2_r2_aposentar_20261201` + 276 do `defeitos2_r2_aposentar2_20261201` = 1.562) passavam do escopo pedido (quase duplicadas e famílias de Platão/Kant/Locke) e foram **revertidas** com `tool/content/qualidade/defeitos2_r2_reverter_familias.sql` (filtro `review_note like 'defeitos2_r2: familia_repetitiva%'`; log marcado com `revertido_em`). Ficaram aposentadas só as **52 quase duplicadas** (inclui as de Platão/Kant/Locke). Reduzir famílias paramétricas (ex.: "filhos por família", regressão, paginação, SQL) fica como decisão editorial do dono, numa rodada futura.
+Contagens depois do ajuste: total 10.660; servíveis 10.578; aposentadas 60; quarentena 22; 82/82 matérias.
