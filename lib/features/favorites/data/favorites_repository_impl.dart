@@ -6,6 +6,8 @@ import 'package:aura/core/network/request_guard.dart';
 import 'package:aura/core/sync/pending_sync_queue.dart';
 import 'package:aura/core/error/result.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
+import 'package:aura/features/content_category/data/category_rpc.dart';
+import 'package:aura/features/content_category/domain/content_category.dart';
 import 'package:aura/features/favorites/domain/entities/favorite_question.dart';
 import 'package:aura/features/favorites/domain/entities/favorite_topic.dart';
 import 'package:aura/features/favorites/domain/repositories/favorites_repository.dart';
@@ -18,8 +20,14 @@ class FavoritesRepositoryImpl implements FavoritesRepository {
     this._localeCubit,
     this._cache,
     this._queue,
-    this._monitor,
-  );
+    this._monitor, {
+    ContentCategory? Function()? categorySource,
+  }) : _categorySource = categorySource ?? _noCategory;
+
+  static ContentCategory? _noCategory() => null;
+
+  /// The objective being studied; null = no filter.
+  final ContentCategory? Function() _categorySource;
 
   final SupabaseClient _client;
   final LocaleCubit _localeCubit;
@@ -104,12 +112,12 @@ class FavoritesRepositoryImpl implements FavoritesRepository {
   @override
   Future<Result<List<FavoriteTopic>>> listFavoriteTopics() async {
     final locale = _localeCubit.state.databaseLocale;
+    final category = _categorySource();
     final result = await _cache.rowsWithFallback(
-      _userCacheKey('favorites.topics.$locale'),
-      () => _client.rpc<List<dynamic>>(
-        'list_favorite_topics',
-        params: {'p_locale': locale},
-      ),
+      _userCacheKey('favorites.topics.$locale.${category?.dbValue ?? 'all'}'),
+      () => categoryRpc(_client, 'list_favorite_topics', {
+        'p_locale': locale,
+      }, category),
     );
     return switch (result) {
       Success(:final data) => Success(
@@ -129,12 +137,16 @@ class FavoritesRepositoryImpl implements FavoritesRepository {
   ) async {
     try {
       final locale = _localeCubit.state.databaseLocale;
+      final category = _categorySource();
       final rowsResult = await _cache.rowsWithFallback(
-        _userCacheKey('favorites.questions.$locale.$catalogNodeId'),
-        () => _client.rpc<List<dynamic>>(
-          'get_favorite_questions_for_node',
-          params: {'p_catalog_node_id': catalogNodeId, 'p_locale': locale},
+        _userCacheKey(
+          'favorites.questions.$locale.$catalogNodeId.'
+          '${category?.dbValue ?? 'all'}',
         ),
+        () => categoryRpc(_client, 'get_favorite_questions_for_node', {
+          'p_catalog_node_id': catalogNodeId,
+          'p_locale': locale,
+        }, category),
       );
       final rows = switch (rowsResult) {
         Success(:final data) => data,

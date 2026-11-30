@@ -124,6 +124,7 @@ void registerSupabaseDependencies() {
       sl<OfflineCache>(),
       sl<PendingSyncQueue>(),
       sl<ConnectionMonitor>(),
+      categorySource: _currentCategory,
     ),
   );
   sl.registerLazySingleton<QuestionRepository>(
@@ -131,6 +132,7 @@ void registerSupabaseDependencies() {
       sl(),
       sl<LocaleCubit>(),
       sl<OfflineCache>(),
+      categorySource: _currentCategory,
     ),
     instanceName: 'reviewQuestions',
   );
@@ -138,8 +140,12 @@ void registerSupabaseDependencies() {
     () => EssayRepositoryImpl(sl(), sl<LocaleCubit>()),
   );
   sl.registerLazySingleton<ErrorReviewRepository>(
-    () =>
-        ErrorReviewRepositoryImpl(sl(), sl<LocaleCubit>(), sl<OfflineCache>()),
+    () => ErrorReviewRepositoryImpl(
+      sl(),
+      sl<LocaleCubit>(),
+      sl<OfflineCache>(),
+      categorySource: _currentCategory,
+    ),
   );
   sl.registerLazySingleton<XpRepository>(
     () =>
@@ -152,6 +158,7 @@ void registerSupabaseDependencies() {
       sl<OfflineCache>(),
       sl<PendingSyncQueue>(),
       sl<ConnectionMonitor>(),
+      categorySource: _currentCategory,
     ),
   );
   sl.registerLazySingleton<QuestionRepository>(
@@ -170,6 +177,7 @@ void registerSupabaseDependencies() {
       sl(),
       sl<LocaleCubit>(),
       sl<ConnectionMonitor>(),
+      categorySource: _currentCategory,
     ),
   );
   sl.registerLazySingleton<DailyGoalRepository>(

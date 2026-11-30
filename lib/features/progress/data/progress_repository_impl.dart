@@ -5,13 +5,26 @@ import 'package:aura/core/sync/pending_sync_queue.dart';
 import 'package:aura/core/network/request_guard.dart';
 import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/error/result.dart';
+import 'package:aura/features/content_category/data/category_rpc.dart';
+import 'package:aura/features/content_category/domain/content_category.dart';
 import 'package:aura/features/progress/domain/entities/profile_stats.dart';
 import 'package:aura/features/progress/domain/entities/topic_progress.dart';
 import 'package:aura/features/progress/domain/repositories/progress_repository.dart';
 import 'package:aura/features/questions/domain/entities/question_difficulty.dart';
 
 class ProgressRepositoryImpl implements ProgressRepository {
-  ProgressRepositoryImpl(this._client, this._cache, this._queue, this._monitor);
+  ProgressRepositoryImpl(
+    this._client,
+    this._cache,
+    this._queue,
+    this._monitor, {
+    ContentCategory? Function()? categorySource,
+  }) : _categorySource = categorySource ?? _noCategory;
+
+  static ContentCategory? _noCategory() => null;
+
+  /// The objective being studied; null = no filter.
+  final ContentCategory? Function() _categorySource;
 
   final SupabaseClient _client;
   final OfflineCache _cache;
@@ -25,7 +38,8 @@ class ProgressRepositoryImpl implements ProgressRepository {
     final sorted = [...ids]..sort();
     return _cache.userKey(
       uid,
-      'progress.${difficulty?.dbValue ?? 'all'}.${sorted.join(',').hashCode}',
+      'progress.${difficulty?.dbValue ?? 'all'}.'
+      '${_categorySource()?.dbValue ?? 'all'}.${sorted.join(',').hashCode}',
     );
   }
 
@@ -58,15 +72,33 @@ class ProgressRepositoryImpl implements ProgressRepository {
   }) async {
     if (catalogNodeIds.isEmpty) return const Success({});
     try {
-      final rows = await _client
-          .rpc<List<dynamic>>(
-            'catalog_node_progress',
-            params: {
-              'p_node_ids': catalogNodeIds,
-              'p_difficulty': difficulty?.dbValue,
-            },
-          )
-          .withRequestTimeout();
+      final params = {
+        'p_node_ids': catalogNodeIds,
+        'p_difficulty': difficulty?.dbValue,
+      };
+      final category = _categorySource();
+      List<dynamic> rows;
+      if (category == null) {
+        rows = await _client
+            .rpc<List<dynamic>>('catalog_node_progress', params: params)
+            .withRequestTimeout();
+      } else {
+        // The by-category totals live in a separate function (migration
+        // 20261217000100); without it, fall back to the unfiltered totals.
+        try {
+          rows = await _client
+              .rpc<List<dynamic>>(
+                'catalog_node_progress_by_category',
+                params: {...params, 'p_category': category.dbValue},
+              )
+              .withRequestTimeout();
+        } on PostgrestException catch (e) {
+          if (e.code != 'PGRST202' && e.code != '42883') rethrow;
+          rows = await _client
+              .rpc<List<dynamic>>('catalog_node_progress', params: params)
+              .withRequestTimeout();
+        }
+      }
       final progress = <String, TopicProgress>{
         for (final row in rows.cast<Map<String, dynamic>>())
           row['node_id'] as String: TopicProgress(
@@ -134,7 +166,12 @@ class ProgressRepositoryImpl implements ProgressRepository {
   @override
   Future<Result<ProfileStats>> getProfileStats() async {
     try {
-      final rows = await _client.rpc<List<dynamic>>('get_profile_stats');
+      final rows = await categoryRpc(
+        _client,
+        'get_profile_stats',
+        {},
+        _categorySource(),
+      );
       final row = rows.cast<Map<String, dynamic>>().first;
       return Success(
         ProfileStats(

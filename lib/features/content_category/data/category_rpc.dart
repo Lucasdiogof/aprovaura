@@ -10,12 +10,20 @@ Future<List<dynamic>> categoryRpc(
   String function,
   Map<String, dynamic> params,
   ContentCategory? category,
+) => categoryRpcOf<List<dynamic>>(client, function, params, category);
+
+/// Same as [categoryRpc] for functions that return a scalar (e.g. a uuid).
+Future<T> categoryRpcOf<T>(
+  SupabaseClient client,
+  String function,
+  Map<String, dynamic> params,
+  ContentCategory? category,
 ) async {
   if (category == null) {
-    return client.rpc<List<dynamic>>(function, params: params);
+    return client.rpc<T>(function, params: params);
   }
   try {
-    return await client.rpc<List<dynamic>>(
+    return await client.rpc<T>(
       function,
       params: {...params, 'p_category': category.dbValue},
     );
@@ -24,6 +32,6 @@ Future<List<dynamic>> categoryRpc(
     if (e.code != 'PGRST202' && e.code != '42883') {
       rethrow;
     }
-    return client.rpc<List<dynamic>>(function, params: params);
+    return client.rpc<T>(function, params: params);
   }
 }

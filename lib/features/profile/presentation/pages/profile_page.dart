@@ -8,6 +8,8 @@ import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/core/theme/app_spacing.dart';
 import 'package:aura/core/loading/app_blocking_loading_cubit.dart';
 import 'package:aura/features/auth/presentation/cubit/auth_cubit.dart';
+import 'package:aura/features/content_category/domain/content_category.dart';
+import 'package:aura/features/content_category/presentation/cubit/content_category_cubit.dart';
 import 'package:aura/features/paywall/presentation/widgets/my_subscription_tile.dart';
 import 'package:aura/features/profile/l10n/profile_strings.dart';
 import 'package:aura/features/profile/presentation/cubit/profile_cubit.dart';
@@ -37,9 +39,18 @@ class ProfilePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    const body = _StatsRefresher(child: _ProfileBody());
     return BlocProvider(
       create: (_) => ProfileStatsCubit(sl<ProgressRepository>()),
-      child: const _StatsRefresher(child: _ProfileBody()),
+      // Profile numbers follow the objective: re-read when it changes.
+      child: sl.isRegistered<ContentCategoryCubit>()
+          ? BlocListener<ContentCategoryCubit, ContentCategory>(
+              bloc: sl<ContentCategoryCubit>(),
+              listener: (context, _) =>
+                  context.read<ProfileStatsCubit>().load(),
+              child: body,
+            )
+          : body,
     );
   }
 }

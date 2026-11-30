@@ -2,6 +2,8 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:aura/core/cache/offline_cache.dart';
 import 'package:aura/core/error/result.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
+import 'package:aura/features/content_category/data/category_rpc.dart';
+import 'package:aura/features/content_category/domain/content_category.dart';
 import 'package:aura/features/questions/domain/entities/question.dart';
 import 'package:aura/features/questions/domain/entities/question_difficulty.dart';
 import 'package:aura/features/questions/domain/repositories/question_repository.dart';
@@ -11,7 +13,17 @@ import 'package:aura/features/questions/domain/repositories/question_repository.
 // questions for that topic, not its full bank. difficulty is accepted to
 // satisfy the interface but unused: review sessions aren't filtered by it.
 class ReviewQuestionRepositoryImpl implements QuestionRepository {
-  ReviewQuestionRepositoryImpl(this._client, this._localeCubit, this._cache);
+  ReviewQuestionRepositoryImpl(
+    this._client,
+    this._localeCubit,
+    this._cache, {
+    ContentCategory? Function()? categorySource,
+  }) : _categorySource = categorySource ?? _noCategory;
+
+  static ContentCategory? _noCategory() => null;
+
+  /// The objective being studied; null = no filter.
+  final ContentCategory? Function() _categorySource;
 
   final SupabaseClient _client;
   final LocaleCubit _localeCubit;
@@ -23,15 +35,16 @@ class ReviewQuestionRepositoryImpl implements QuestionRepository {
     QuestionDifficulty? difficulty,
   }) async {
     final locale = _localeCubit.state.databaseLocale;
+    final category = _categorySource();
     final result = await _cache.rowsWithFallback(
       _cache.userKey(
         _client.auth.currentUser?.id ?? 'anon',
-        'review.$locale.$catalogNodeId',
+        'review.$locale.$catalogNodeId.${category?.dbValue ?? 'all'}',
       ),
-      () => _client.rpc<List<dynamic>>(
-        'get_wrong_questions_for_node',
-        params: {'p_catalog_node_id': catalogNodeId, 'p_locale': locale},
-      ),
+      () => categoryRpc(_client, 'get_wrong_questions_for_node', {
+        'p_catalog_node_id': catalogNodeId,
+        'p_locale': locale,
+      }, category),
     );
     return switch (result) {
       Success(:final data) => Success(
