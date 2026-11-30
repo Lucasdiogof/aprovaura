@@ -1,5 +1,7 @@
 # Lote 0022: tópicos vazios + Ética Empresarial do zero (30/11/2026)
 
+> **Atualizacao de 01/12/2026 (conciliacao):** este relatorio descreve o staging de 30/11, anterior a revisao por agentes. Depois dela, 55 dos 56 itens elegiveis deste lote estao em `questions` (46 aprovadas + 9 corrigidas_aprovadas, lotes `acervo-20261201-r001..r005`; revisao por agentes de IA, nao humana); so `etica_empresarial-prod-010` ficou retida (`revisao_humana`). Etica Empresarial: 7 promovidas, 1 retida. Ver `CONCILIACAO_2026-12-01.md`. Onde abaixo se le "nada promovido"/"humana pendente", vale o estado de 30/11.
+
 Autorizado pelo dono nesta rodada (supera a pausa de 30/11 só para este fim). Staging local em `tool/content/batches/lote-0022/` (nada promovido, nenhuma migration, nenhum banco tocado; as 896 pendentes não foram mexidas). Custo externo: zero.
 
 ## Resultado por matéria (81 questões autoradas)

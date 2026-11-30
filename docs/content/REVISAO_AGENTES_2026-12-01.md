@@ -4,7 +4,7 @@ Tabelas completas (por fila, por matéria e motivos): `docs/content/REVISAO_AGEN
 
 ## Resultado
 - Revisadas por R1 (especialista) + R2 (cego) + R3 nas divergências: **1.435** (896 pendentes + 483 bloqueadas + 56 do lote-0022 elegíveis). Aprovadas **858**, corrigidas e aprovadas **384**, reescrita **78**, revisão humana **102**, rejeitadas **13**.
-- Promovidas em produção: **1.241** (1.242 aprovadas; 1 ficou fora por tópico sem nó único). Lotes `acervo-20261201-r001…r005`. `questions` 9.259 → 10.500.
+- Promovidas em produção: **1.242** (1.242 aprovadas; a que ficou fora por tópico sem nó único, `L2-humanas_ex-033`, foi promovida na conciliação de 01/12 no lote `acervo-20261201-r006`, nó Rios/Europa; `questions` 10.501). Ver `CONCILIACAO_2026-12-01.md`. Letras dos pareceres x letras finais: tabela de correspondência na amostra. Lotes `acervo-20261201-r001…r005`. `questions` 9.259 → 10.500.
 - Cobertura: matérias com questão em produção **55 → 82 de 82**. Antigas (2.609) e todas as anteriores: md5 idêntico antes/depois; 0 prompts duplicados; 0 questão em nó com filhos.
 - `content_coverage`: enem 4.572, vestibular 5.271, concurso 6.730, total único 10.500.
 - Nós: 847 → 993 (+146 tópicos raiz com en/es; traduções em `integracao/revisao_i18n.txt`), 4 nós "Questões complementares". As questões promovidas existem **só em pt-BR** (en/es não existem; aceito pelo dono).
