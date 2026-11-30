@@ -1,0 +1,81 @@
+# Informações de privacidade — AprovaAura 1.2.0+11 (mapa de dados para as lojas)
+
+> Data-base: 30/11/2026. Base: `lib/`, `pubspec.yaml`, `AndroidManifest.xml`, `Info.plist`, `PrivacyInfo.xcprivacy`, `supabase/functions/`, `docs/legal/POLITICA_DE_PRIVACIDADE.pt-BR.md` (minuta 2026-12-01, NÃO publicada), `docs/release/MATRIZ_DADOS_PRIVACIDADE.md`, `docs/PRIVACIDADE_COMPARTILHAMENTO_PROFESSOR.md`.
+> Legenda: **V** verificado no código/doc lido; **[VERIFICAR]** não confirmado; **[ENDEREÇO DO CONTROLADOR PENDENTE]**. Isto NÃO é parecer jurídico. Em conflito entre este mapa e a Política publicada, vale a Política; corrigir o que divergir (ver §9).
+> Este arquivo alimenta o Data Safety (Google) e o App Privacy (Apple): ver CHECKLIST_GOOGLE_PLAY_CONSOLE.md §6 e CHECKLIST_APP_STORE_CONNECT.md §5.
+
+## 1. Controlador e contato
+Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, [ENDEREÇO DO CONTROLADOR PENDENTE]. Canal de privacidade/suporte: marketing@lucksrei.com. Encarregado: o próprio controlador pelo mesmo canal (dispensa de pequeno porte a confirmar com advogado). URLs: Privacidade https://lucksrei.com/projects/aura/privacy/ · Exclusão https://lucksrei.com/projects/aura/data-deletion/ · Termos https://lucksrei.com/projects/aura/terms/ (**404 até publicar**, ver PRONTIDAO_LANCAMENTO §4).
+
+## 2. Fatos técnicos do app (V)
+| Item | Resultado |
+|---|---|
+| Permissões Android declaradas | Somente `INTERNET` no manifesto do app. A permissão de cobrança (`com.android.vending.BILLING`) entra por mesclagem do plugin `in_app_purchase_android` **[VERIFICAR no manifesto mesclado do AAB]** |
+| Permissões iOS (Info.plist) | Nenhuma chave `NS*UsageDescription` (sem câmera, microfone, localização, contatos, fotos, rastreamento). `ITSAppUsesNonExemptEncryption=false`. Capability Sign in with Apple (`Runner.entitlements`) |
+| SDKs/plugins relevantes (`pubspec.yaml`) | `supabase_flutter` (auth/banco), `google_sign_in`, `sign_in_with_apple`, `in_app_purchase` (+android/+storekit), `flutter_secure_storage`, `shared_preferences`, `share_plus`, `url_launcher`, `flutter_map`/`latlong2` (quiz de mapa com dados locais; **[VERIFICAR]** que não carrega tiles de rede), `crypto` |
+| Anúncios | **Nenhum** SDK de anúncios |
+| Rastreamento/analytics/crash de terceiros | **Nenhum** SDK de analytics, atribuição ou crash reporting no `pubspec.yaml`. `NSPrivacyTracking=false`, `NSPrivacyTrackingDomains` vazio |
+| Deep link | `com.lucasdiogof.aprovaura://login-callback` (retorno do login OAuth) |
+| Armazenamento local | `shared_preferences` (tema, idioma, `intro_seen`, confirmação pendente, código de professor pendente, instante visto, autorização offline assinada pelo servidor); `flutter_secure_storage` (sessão) |
+| Upload de arquivos/fotos | Nenhum (o campo de foto do perfil é só um texto/URL; sem Storage) |
+| Compra | Apple StoreKit / Google Play Billing; o app não vê cartão. Web (fora das lojas): Mercado Pago |
+| IA de redação | **Desativada** (`ESSAY_AI_PROVIDER=disabled`, provedores `enabled=false`): nenhum texto de redação sai do Supabase hoje |
+
+## 3. Mapa de dados
+Coluna "Opcional?": se o usuário pode usar o app sem fornecer o dado.
+
+| Dado | Quando/onde coletado | Finalidade | Base (conforme minuta) | Compartilhado com | Retenção | Exclusão | Opcional? |
+|---|---|---|---|---|---|---|---|
+| E-mail | Cadastro e-mail/senha; login Google/Apple (Apple pode dar e-mail oculto) | Conta, confirmação, recuperação, e-mails de segurança | Contrato | Supabase; Resend (envio) | Enquanto a conta existir | Apagado na exclusão | Não |
+| Senha | Cadastro/Criar senha | Autenticação; **opcional para quem entra por Google/Apple** | Contrato | Supabase Auth (guarda hash; app nunca vê) | Idem | Idem | Sim para social |
+| Nome e nome de usuário | Cadastro / "Complete seu cadastro" | Perfil, personalização | Contrato | Supabase | Idem | Idem | Não (nome e usuário pedidos no cadastro) |
+| Foto (avatar) | Campo opcional | Perfil | Contrato | Supabase | Idem | Idem | Sim |
+| Identificador do provedor (Google/Apple) | Login social | Autenticar; vincular à conta | Contrato | Google/Apple (emitem), Supabase | Idem | Idem | Só se usar social |
+| Hash salgado do identificador do provedor / do e-mail (`trial_grants`) | Cadastro | Impedir repetir o teste de 72 h | Legítimo interesse | Supabase | **Sobrevive à exclusão** (sem vínculo com a conta) [PENDENTE: decisão do dono; informado na Política §2.1] | Não apagado com a conta | Não |
+| Token de renovação Apple (cifrado) | Login com Apple | Revogar na exclusão da conta | Contrato | Supabase (cifrado); Apple recebe a revogação | Até a exclusão | Revogado + apagado | Só Apple |
+| Objetivo (ENEM/Vestibulares/Concursos), ano do exame, matérias de interesse, idioma, tema | Onboarding/Configurações | Personalizar conteúdo | Contrato | Supabase (parte local no aparelho) | Enquanto a conta existir | Apagado | Sim (onboarding pode ser pulado [VERIFICAR]) |
+| Progresso de estudo: respostas, acertos, favoritos, simulados, erros, XP/Aura, sequência de dias | Uso do app | Funcionalidade, progresso por objetivo | Contrato | Supabase; professor **só se** consentimento+elegibilidade (hoje 0 elegíveis) | Idem | Apagado (cascata a partir de `auth.users`, ver `supabase/DELETE_ACCOUNT.md`) | Inerente ao uso |
+| Rascunhos de redação (texto) | Tela de redação | Salvar rascunho | Contrato | Supabase. **Não vai a IA hoje** | Idem | Apagado | Sim |
+| Código/vínculo de professor parceiro | Cadastro ou Minha conta | Vínculo comercial e comissão (50% padrão ao professor, sem custo ao aluno) | Contrato | Supabase; professor vê só rótulo pseudônimo + situação comercial | Histórico contábil preservado sem identificação | Vínculo do aluno removido; razão de comissão preservado | Sim |
+| Consentimento de compartilhamento com professor (histórico) | Configuração (recurso **indisponível** nesta versão) | Autorizar estatísticas ao professor | Consentimento | Supabase | Histórico imutável de aceite/revogação | [VERIFICAR escopo na exclusão] | Sim |
+| Aceites de Termos/Política (versão, data, origem) | Cadastro/reaceite | Prova de aceite | Obrigação legal / exercício de direitos | Supabase | Prazo de guarda a definir [PENDENTE-DONO] | [VERIFICAR] | Não |
+| Compras/assinatura: plano, período, id de transação, valores, token de compra opaco | Quando houver compra (Premium desligado hoje) | Liberar acesso, conciliar, comissão, contabilidade | Contrato; obrigação legal | Apple/Google/Mercado Pago (processam); Supabase | Registro financeiro anonimizado e preservado por obrigação fiscal (prazo [PENDENTE: contador]) | Anonimiza `user_id`; valores/datas ficam | Só se comprar |
+| Atividade (`user_activity`: último acesso, plataforma) | Uso do app | Suporte, métricas internas | Legítimo interesse | Supabase | Idem | Apagado [VERIFICAR] | Não |
+| IP e data/hora de acesso | Servidores (Supabase/Cloudflare) | Segurança; Marco Civil art. 15 | Obrigação legal | Cloudflare, Supabase | 6 meses | Retido por lei | Não |
+| Faixa etária declarada (`user_age_declarations`) | **Não é mais perguntada no cadastro** (registro histórico: 1 declaração em produção) | Trava do compartilhamento com professor | Melhor interesse (LGPD art. 14) | Supabase | Preservada no histórico | [VERIFICAR] | — |
+
+**Não coletamos:** localização, contatos, fotos/câmera/microfone, identificador de publicidade, lista de apps, mensagens, saúde, financeiros além do histórico de compra, dados biométricos. **Não vendemos** dados, **sem perfilamento comportamental e sem publicidade** (Política §3, §10).
+
+## 4. Operadores (compartilhamento "em nome do app")
+| Operador | Papel | Dados | Região |
+|---|---|---|---|
+| Supabase | Banco, autenticação, Edge Functions | Todos os dados da conta e de uso | São Paulo (sa-east-1, AWS) segundo a Política; subprocessadores podem estar fora do Brasil |
+| Cloudflare | Web e entrega | IP/requisição | Global |
+| Resend | E-mails (confirmação, recuperação, segurança; remetente no-reply@lucksrei.com) | E-mail, conteúdo da mensagem | [VERIFICAR região/retenção] |
+| Google, Apple | Login social; Apple também recebe revogação de token | Pedido de login → nome, e-mail, id | — |
+| Apple App Store, Google Play | Cobrança in-app | Dados da compra na loja | — |
+| Mercado Pago | Cobrança web (cartão/Pix) | Dados de pagamento na web (fora do app das lojas) | — |
+| Groq, Cloudflare Workers AI (Gemini desligado) | **Somente quando a IA de redação for ativada** (hoje não recebem nada) | Texto da redação sem identificadores | Possível fora do Brasil |
+| Professor parceiro | Só com consentimento + elegibilidade verificada (hoje bloqueado) | Nome, usuário, estatísticas | — |
+
+## 5. Menores
+App **não restrito a 18+** (decisão do dono, 24/11), sem faixa etária no cadastro e sem Kids Category. Público declarado nas lojas: 13+ (sem "crianças") [VERIFICAR com advogado: Política §10 menciona uso por menores de 12 com consentimento do responsável]. Compartilhamento com professor desligado e bloqueado até elegibilidade verificada; idade desconhecida não vale como maioridade. Assinatura por menores: modelo a definir (Family Sharing/Ask to Buy/Family Link).
+
+## 6. Exclusão de conta
+No app: **Perfil → Excluir minha conta** (confirmação; também no rodapé do paywall quando exibido). Web: https://lucksrei.com/projects/aura/data-deletion/. A Edge Function `delete-account` valida o JWT do próprio usuário, revoga o token Apple (se entrou com Apple; se a Apple falhar, a exclusão **não conclui** e pode ser repetida) e remove o usuário de `auth.users`, com cascata nas tabelas do usuário. Preservado: registros financeiros anonimizados; registros de acesso por 6 meses; hash antifraude do teste. **Não cancela assinaturas de loja/Mercado Pago** (avisar no app/Política).
+
+## 7. Direitos e canal
+LGPD art. 18 pelo e-mail de privacidade; reclamação à ANPD. Resposta ao titular: [PENDENTE: prazo interno].
+
+## 8. Quando a IA de redação for ativada (não agora)
+Atualizar Política (já descreve), Data Safety (conteúdo do usuário compartilhado com provedor de IA = divulgação a terceiros), App Privacy (User Content com terceiros), fichas, e obter parecer sobre menores/transferência internacional (PRONTIDAO §3).
+
+## 9. Divergências e lacunas encontradas (fechar antes do envio)
+1. Política §2.1 diz que o usuário pode "conectar Google ou Apple a uma conta existente em Perfil", mas o registro de decisões do dono (ESTADO_CONSOLIDADO §5) diz "sem 'Contas conectadas'". Alinhar texto ou app **[VERIFICAR no app]**.
+2. Política §2 lista "foto" e "ano do exame"; a foto é só um campo/URL (sem upload) **[VERIFICAR]**.
+3. Escopo exato da exclusão por tabela (aceites, consentimentos, `user_activity`, `user_age_declarations`, vínculos) está **NV** em MATRIZ_DADOS_PRIVACIDADE; a auditoria `supabase/DELETE_ACCOUNT.md` é de 24/09 e não cobre tabelas posteriores. Rodar auditoria atualizada.
+4. Retenção fiscal e prazo de guarda de aceites: [PENDENTE-DONO/contador]. Política usa texto genérico.
+5. "Diagnóstico de falhas" (Política §3) e `OtherDiagnosticData` no `PrivacyInfo.xcprivacy`: não há SDK de crash; descrever o que realmente é diagnóstico (provavelmente `user_activity`) **[VERIFICAR]**.
+6. Região/retenção real de Resend e Cloudflare: NV.
+7. Termos não publicados (404); Política em produção ainda é a de 28/09 (não cita login Google/Apple nem exclusão com Apple). A ficha só pode apontar para a Política nova depois da publicação coordenada.
+8. docs/PRONTIDAO_LANCAMENTO (§6) diz provedor Apple ativo; docs/ESTADO_CONSOLIDADO (§3, §5) ainda diz desligado. Prevalece a leitura mais recente (PRONTIDÃO, 30/11): ativo, **nunca testado com Apple real**.
