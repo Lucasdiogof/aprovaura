@@ -39,6 +39,7 @@ Itens externos (OpenStax, REAMAT, KS2, LibreTexts, LEIA!, Open Trivia DB) mantê
 | lote-0018 | 440 | 38 | 147 | 0 | 240 | 42% | — | — |
 | lote-0019 | 900 | 712 | 0 | 3 | 185 | 79% | — | — |
 | lote-0020 | 1000 | 822 | 0 | 21 | 157 | 82% | 4951 | 6.0 |
+| lote-0021 | 400 | 0 | 0 | 396 | 4 | 0% | — | — |
 
 Tokens: soma reportada por subagente (entrada+saída) quando medida; '—' = não medido. Lote em consolidação: 'em revisão' ainda não passou pelos gates finais.
 

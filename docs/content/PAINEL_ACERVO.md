@@ -7,9 +7,9 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | Em produção hoje (acervo legado) | **2,609** |
 | Novas questões únicas publicáveis (não publicadas) | **6,876** |
 | Novas aguardando revisão humana (jurídico/contábil) | **896** |
-| Novas em aberto (no pipeline) | 86 |
-| Novas rejeitadas (versão atual) | 1,396 |
-| Novas questões únicas registradas | 9,254 |
+| Novas em aberto (no pipeline) | 482 |
+| Novas rejeitadas (versão atual) | 1,400 |
+| Novas questões únicas registradas | 9,654 |
 | **Aptas hoje (produção + novas publicáveis)** | **9,485** |
 | **Progresso da meta de 20,000** | **47.4%** |
 | Faltam para a meta | 10,515 |
@@ -23,7 +23,7 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | Teorias (fichas) / aprovadas por IA / exigem revisão humana | 260 / 248 / 97 |
 | Especialistas: matérias mapeadas / sem agente | 82 / 0 (82 especialistas + 10 transversais = 92 agentes; 1 por matéria, sem agrupamento) |
 | Gabaritos: grupos com alerta de posição / correta+longa (visão exportada) | 1 / 23 (legado 62% com a correta mais longa) |
-| Viés de redação das alternativas (grupos com alerta; legado 58% correta+longa) | 47 (ver VIES_ALTERNATIVAS.md) |
+| Viés de redação das alternativas (grupos com alerta; legado 58% correta+longa) | 51 (ver VIES_ALTERNATIVAS.md) |
 | Fontes oficiais no cache local (ok / pendentes de download manual ou falha) | 60 / 2 |
 | Matérias normativas com preflight de fontes aprovado / bloqueadas por fonte | 33 / 0 |
 | Famílias geradoras com pista de posto numérico (correta sempre no mesmo posto por valor) | 158 de 197 (rodar `geradores/posto_numerico.py --todas --salvar`) |
@@ -239,6 +239,7 @@ Itens externos (OpenStax, REAMAT, KS2, LibreTexts, LEIA!, Open Trivia DB) mantê
 | lote-0018 | 440 | 38 | 147 | 0 | 240 | 42% | — | — |
 | lote-0019 | 900 | 712 | 0 | 3 | 185 | 79% | — | — |
 | lote-0020 | 1000 | 822 | 0 | 21 | 157 | 82% | 4951 | 6.0 |
+| lote-0021 | 400 | 0 | 0 | 396 | 4 | 0% | — | — |
 
 Tokens: soma reportada por subagente (entrada+saída) quando medida; '—' = não medido. Lote em consolidação: 'em revisão' ainda não passou pelos gates finais.
 

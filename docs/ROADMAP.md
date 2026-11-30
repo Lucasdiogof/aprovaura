@@ -23,6 +23,15 @@ Regras permanentes da expansão (29/11/2026):
 
 Restrições: nada em produção, nada publicado, nenhum push, nenhuma chamada de API paga. Revisão humana especializada segue exigida (jurídico/contábil).
 
+## Pausa em 30/11/2026 (retomar quando o dono pedir)
+Nova ordem (30/11): 1) consolidar lotes 0020/0021; 2) testes, falhas e revisões; 3) integrar acervos externos v1/v2; 4) auditar qualidade autoral; 5) integração técnica do ENEM (somente local, bloqueada); 6) teorias, trilhas, traduções; 7) autoria nova só para lacunas relevantes. Sem novos lotes de autoria.
+- **Lote-0020:** gates feitos (822 publicáveis, 157 rejeitadas, 21 em revisão). Itens "ajustar" viraram rejeitados; reparo pendente.
+- **Lote-0021:** 6 autorias entregues (marketing, psicologia, política comparada, filosofia + ética empresarial e sociologia RETIDAS em `autoria_retidas/` por qualidade). Literatura/inglês/estatística/espanhol adiados. Ingest/dedupe/blind feitos; resoluções cegas de marketing, política comparada, psicologia e filosofia NÃO rodadas (3 foram interrompidas e liberadas); revisões independentes e relatório pendentes.
+- **Auditoria autoral:** `docs/content/AUDITORIA_QUALIDADE_AUTORAL_2026-11-30.md` (68% aprováveis; 41% óbvios/ridículos no 0021; absolutos nos distratores; rótulo difícil inflado; lotes de gerador com pouca variedade).
+- **Externo:** 11.294 coletadas; lote 01 (97 obj.): 66 aprovadas IA, 31 retidas; custo ~4 mil tokens/aprovada; nenhuma aprovação humana; nada publicável. Controle central de liberação em `tool/content/liberacao/` (tudo bloqueado).
+- **ENEM:** pacote preparatório conferido (40 hashes), protocolo Inep 2026103072210 aguardando (NÃO é autorização); só metadados; nada baixado. Mapeamento do app em `docs/content/COMPATIBILIDADE_APP_MULTI_ALTERNATIVAS.md` (33–40 dias úteis; RLS aberta em `questions`). Falta: perfis de extração, correção das 26 transcrições KS2 do v2, decisões do dono (dependências Flutter, bucket).
+- **Pendências:** reparos dos ajustar (0019/0020), 47 de Arquivologia, recertificar `concurso_pena`, `sus_indicadores` (RIPSA), teorias/trilhas/traduções, famílias de arredondamento.
+
 ## Concluído
 
 ### Parceria com professores: homologada ponta a ponta no QA local (29/11/2026)

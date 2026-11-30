@@ -1,22 +1,22 @@
 # Cobertura curricular (gerada por `tool/content/pipeline/cobertura_curricular.py`)
 
-Fonte de verdade: contagem canônica (15249 questões únicas; aprovadas AUTOMATIZADAS = 7772: publicável + aguardando revisão humana). Nada publicado em produção. Legado (2607 enunciados) fora, só para dedupe.
+Fonte de verdade: contagem canônica (15649 questões únicas; aprovadas AUTOMATIZADAS = 7772: publicável + aguardando revisão humana). Nada publicado em produção. Legado (2607 enunciados) fora, só para dedupe.
 
 ## Indicadores
 
 - Matérias no currículo: **82**; com ao menos 1 questão aprovada: **78**; sem nenhuma: **4** ['etica_empresarial', 'marketing', 'politica_comparada', 'psicologia']
 - Matérias abaixo de 20 aprovadas: **3**
 - Tópicos cobertos (≥3 aprovadas): **547/701** (78%)
-- Avanço sobre a meta de 20.000 únicas: **7772 aprovadas (38.9%)**; únicas totais 15249
+- Avanço sobre a meta de 20.000 únicas: **7772 aprovadas (38.9%)**; únicas totais 15649
 
 ## Estado (únicas)
 
 | estado | n |
 |---|---|
-| rejeitada | 7393 |
+| rejeitada | 7397 |
 | publicavel | 6876 |
 | humana | 896 |
-| em_aberto | 84 |
+| em_aberto | 480 |
 
 ## Categoria (aprovadas)
 

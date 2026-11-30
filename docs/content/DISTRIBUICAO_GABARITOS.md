@@ -2,27 +2,27 @@
 
 Gerado por `python tool/content/pipeline/gabaritos.py`. Colunas A–D = % de respostas corretas na **visão exportada** (após `embaralhar.py`); "alertas (bruto)" mostra o estado autorado/gerado antes do embaralhamento. Esperado em amostras grandes: ≈25% cada. Grupos com n<40 só informam (sem alerta). Só questões com 4 alternativas entram nas tabelas; outras quantidades são tratadas por `embaralhar.py`.
 
-Questões analisadas: **10,468** (legado 2,609 + novas 7,859); por nº de alternativas: {4: 10468}.
+Questões analisadas: **10,864** (legado 2,609 + novas 8,255); por nº de alternativas: {4: 10864}.
 Questões dependentes de posição (não embaralhadas, sinalizadas): **6**.
 
 ### Acervo completo
 
 | Grupo | n (4 alt.) | A | B | C | D | χ² | correta+longa | alertas (bruto) | alertas (exportada) |
 |---|--:|--:|--:|--:|--:|--:|--:|---|---|
-| todas | 10468 | 25% | 25% | 24% | 25% | 3.7 | 31% | corrida 29, ciclo ABCD z=17.4, repetição z=-22.7, correta+longa 31% | correta+longa 31% |
+| todas | 10864 | 25% | 25% | 24% | 25% | 3.7 | 31% | corrida 29, ciclo ABCD z=16.9, repetição z=-22.6, correta+longa 31% | correta+longa 31% |
 
 ### Legado × novas
 
 | Grupo | n (4 alt.) | A | B | C | D | χ² | correta+longa | alertas (bruto) | alertas (exportada) |
 |---|--:|--:|--:|--:|--:|--:|--:|---|---|
-| novas | 7859 | 26% | 25% | 24% | 25% | 2.2 | 21% | corrida 29, ciclo ABCD z=20.1, repetição z=-26.4 | - |
+| novas | 8255 | 25% | 25% | 24% | 25% | 2.2 | 21% | corrida 29, ciclo ABCD z=19.4, repetição z=-26.1 | - |
 | legado | 2609 | 25% | 26% | 24% | 25% | 2.8 | 62% | correta+longa 62% | correta+longa 62% |
 
 ### Origem
 
 | Grupo | n (4 alt.) | A | B | C | D | χ² | correta+longa | alertas (bruto) | alertas (exportada) |
 |---|--:|--:|--:|--:|--:|--:|--:|---|---|
-| autoral | 6656 | 26% | 25% | 24% | 25% | 4.1 | 20% | corrida 29, ciclo ABCD z=19.1, repetição z=-25.0 | - |
+| autoral | 7052 | 26% | 25% | 24% | 25% | 3.8 | 20% | corrida 29, ciclo ABCD z=18.3, repetição z=-24.7 | - |
 | legado | 2609 | 25% | 26% | 24% | 25% | 2.8 | 62% | correta+longa 62% | correta+longa 62% |
 | autoral_baseada_em_referencias | 1203 | 24% | 26% | 25% | 25% | 2.1 | 25% | ciclo ABCD z=6.1, repetição z=-8.6 | - |
 
@@ -30,24 +30,24 @@ Questões dependentes de posição (não embaralhadas, sinalizadas): **6**.
 
 | Grupo | n (4 alt.) | A | B | C | D | χ² | correta+longa | alertas (bruto) | alertas (exportada) |
 |---|--:|--:|--:|--:|--:|--:|--:|---|---|
-| medio | 5617 | 25% | 25% | 25% | 25% | 0.7 | 30% | corrida 19, ciclo ABCD z=4.8, repetição z=-15.1, correta+longa 30% | correta+longa 30% |
-| facil | 3452 | 26% | 25% | 23% | 26% | 5.3 | 28% | corrida 15, ciclo ABCD z=12.2, repetição z=-10.1, correta+longa 28% | correta+longa 28% |
-| dificil | 1399 | 25% | 27% | 24% | 24% | 3.8 | 45% | repetição z=-3.9, correta+longa 45% | correta+longa 45% |
+| medio | 5881 | 25% | 25% | 25% | 25% | 0.3 | 30% | corrida 19, ciclo ABCD z=4.6, repetição z=-15.1, correta+longa 30% | correta+longa 30% |
+| facil | 3507 | 26% | 25% | 23% | 26% | 5.5 | 28% | corrida 15, ciclo ABCD z=12.2, repetição z=-10.1, correta+longa 28% | correta+longa 28% |
+| dificil | 1476 | 25% | 27% | 24% | 24% | 3.6 | 44% | repetição z=-4.1, correta+longa 44% | correta+longa 44% |
 
 ### Categoria
 
 | Grupo | n (4 alt.) | A | B | C | D | χ² | correta+longa | alertas (bruto) | alertas (exportada) |
 |---|--:|--:|--:|--:|--:|--:|--:|---|---|
-| concurso | 5986 | 25% | 25% | 24% | 25% | 1.2 | 21% | corrida 29, ciclo ABCD z=19.5, repetição z=-23.0 | - |
-| enem | 2964 | 26% | 25% | 25% | 24% | 0.9 | 19% | ciclo ABCD z=10.4, repetição z=-17.2 | - |
-| vestibular | 2840 | 25% | 25% | 25% | 25% | 0.1 | 21% | ciclo ABCD z=9.1, repetição z=-17.3 | - |
+| concurso | 6283 | 25% | 25% | 24% | 25% | 1.5 | 21% | corrida 29, ciclo ABCD z=18.9, repetição z=-22.7 | - |
+| vestibular | 3236 | 25% | 25% | 25% | 25% | 0.3 | 21% | ciclo ABCD z=8.3, repetição z=-16.8 | - |
+| enem | 3063 | 25% | 25% | 25% | 25% | 0.3 | 19% | ciclo ABCD z=10.2, repetição z=-17.0 | - |
 | (legado) | 2609 | 25% | 26% | 24% | 25% | 2.8 | 62% | correta+longa 62% | correta+longa 62% |
 
 ### Idioma
 
 | Grupo | n (4 alt.) | A | B | C | D | χ² | correta+longa | alertas (bruto) | alertas (exportada) |
 |---|--:|--:|--:|--:|--:|--:|--:|---|---|
-| pt-BR | 10360 | 25% | 25% | 24% | 25% | 3.9 | 31% | corrida 29, ciclo ABCD z=17.4, repetição z=-22.7, correta+longa 31% | correta+longa 31% |
+| pt-BR | 10756 | 25% | 25% | 24% | 25% | 3.8 | 31% | corrida 29, ciclo ABCD z=17.0, repetição z=-22.6, correta+longa 31% | correta+longa 31% |
 | es | 61 | 34% | 20% | 28% | 18% | 4.2 | 46% | correta+longa 46% | correta+longa 46% |
 | en | 47 | 21% | 32% | 28% | 19% | 1.9 | 36% | - | - |
 
@@ -64,6 +64,7 @@ Questões dependentes de posição (não embaralhadas, sinalizadas): **6**.
 | lote-0002 | 616 | 25% | 25% | 26% | 24% | 1.1 | 24% | repetição z=-4.5 | - |
 | lote-0011 | 554 | 27% | 26% | 22% | 25% | 3.9 | 17% | ciclo ABCD z=22.1, repetição z=-10.0 | - |
 | lote-0009 | 515 | 25% | 25% | 23% | 27% | 1.2 | 20% | ciclo ABCD z=23.2, repetição z=-9.6 | - |
+| lote-0021 | 396 | 24% | 25% | 24% | 27% | 0.8 | 23% | - | - |
 | lote-0013 | 310 | 25% | 26% | 24% | 25% | 0.4 | 23% | repetição z=-8.4 | - |
 | lote-0001 | 291 | 26% | 25% | 28% | 20% | 3.9 | 20% | ciclo ABCD z=6.0, repetição z=-4.8 | - |
 | lote-0015 | 237 | 21% | 31% | 25% | 24% | 5.1 | 24% | repetição z=-5.6 | - |
@@ -87,6 +88,7 @@ Questões dependentes de posição (não embaralhadas, sinalizadas): **6**.
 | fisica | 556 | 24% | 27% | 25% | 23% | 1.8 | 31% | repetição z=-3.3, correta+longa 31% | correta+longa 31% |
 | quimica | 499 | 23% | 29% | 23% | 25% | 4.2 | 41% | correta+longa 41% | correta+longa 41% |
 | estatistica | 482 | 27% | 24% | 24% | 24% | 1.2 | 15% | ciclo ABCD z=8.2, repetição z=-11.0 | - |
+| filosofia | 299 | 24% | 26% | 22% | 28% | 2.8 | 45% | correta+longa 45% | correta+longa 45% |
 | banco_dados | 293 | 28% | 25% | 22% | 26% | 2.4 | 15% | ciclo ABCD z=15.3, repetição z=-8.6 | - |
 | historia | 283 | 26% | 24% | 26% | 24% | 0.5 | 66% | correta+longa 66% | correta+longa 66% |
 | portugues | 271 | 23% | 25% | 22% | 30% | 3.8 | 41% | correta+longa 41% | correta+longa 41% |
@@ -94,7 +96,6 @@ Questões dependentes de posição (não embaralhadas, sinalizadas): **6**.
 | educacao_fisica | 223 | 26% | 25% | 23% | 26% | 0.6 | 47% | correta+longa 47% | correta+longa 47% |
 | matematica_financeira | 223 | 30% | 26% | 19% | 25% | 4.9 | 15% | repetição z=-5.2 | - |
 | literatura | 201 | 29% | 27% | 17% | 27% | 7.2 | 54% | correta+longa 54% | correta+longa 54% |
-| filosofia | 200 | 27% | 28% | 20% | 26% | 3.3 | 54% | correta+longa 54% | correta+longa 54% |
 | sociologia | 199 | 30% | 31% | 21% | 19% | 8.7 | 55% | correta+longa 55% | correta+longa 55% |
 | artes | 196 | 29% | 30% | 21% | 21% | 5.3 | 59% | corrida 7, ciclo ABCD z=3.5, correta+longa 59% | correta+longa 59% |
 | espanhol | 190 | 29% | 23% | 26% | 21% | 3.1 | 56% | correta+longa 56% | correta+longa 56% |
@@ -112,6 +113,9 @@ Questões dependentes de posição (não embaralhadas, sinalizadas): **6**.
 | auditoria | 107 | 23% | 27% | 22% | 27% | 0.8 | 21% | - | - |
 | gestao_pessoas | 106 | 29% | 22% | 25% | 24% | 1.3 | 18% | - | - |
 | raciocinio_logico | 104 | 29% | 24% | 23% | 24% | 0.8 | 20% | ciclo ABCD z=6.2, repetição z=-3.4 | - |
+| marketing | 100 | 22% | 24% | 25% | 29% | 1.0 | 20% | - | - |
+| psicologia | 100 | 23% | 32% | 24% | 21% | 2.8 | 19% | - | - |
+| politica_comparada | 97 | 32% | 23% | 22% | 24% | 2.6 | 27% | - | - |
 | conhecimentos_bancarios | 95 | 23% | 27% | 28% | 21% | 1.4 | 20% | - | - |
 | pedagogia | 93 | 22% | 29% | 19% | 30% | 3.2 | 25% | - | - |
 | engenharia_software | 92 | 37% | 17% | 22% | 24% | 7.8 | 30% | - | - |
