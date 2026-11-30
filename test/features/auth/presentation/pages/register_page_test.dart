@@ -191,6 +191,7 @@ void main() {
           findsOneWidget,
         );
         await tester.ensureVisible(find.text('Criar conta').last);
+        await tester.pumpAndSettle();
         await tester.tap(find.text('Criar conta').last);
         await tester.pump();
         verifyNever(
@@ -363,6 +364,10 @@ void main() {
       tearDown(() => states.close());
 
       Future<void> submit(WidgetTester tester) async {
+        // A página agora traz também "Continuar com Google/Apple" abaixo do cartão: superfície mais alta
+        // para este teste de corrida (o layout em telas pequenas é coberto por auth_screens_layout_test).
+        tester.view.physicalSize = const Size(2400, 4200);
+        addTearDown(tester.view.resetPhysicalSize);
         await tester.ensureVisible(find.text('Criar conta').last);
         await tester.tap(find.text('Criar conta').last);
         await tester.pump();

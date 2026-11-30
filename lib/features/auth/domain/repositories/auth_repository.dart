@@ -2,6 +2,7 @@ import 'package:aura/core/error/result.dart';
 import 'package:aura/features/auth/domain/entities/app_user.dart';
 import 'package:aura/features/auth/domain/entities/pending_signup.dart';
 import 'package:aura/features/auth/domain/entities/public_app_config.dart';
+import 'package:aura/features/auth/domain/entities/social_auth.dart';
 
 abstract class AuthRepository {
   Future<Result<AppUser>> signIn({
@@ -81,4 +82,27 @@ abstract class AuthRepository {
   Future<Result<void>> deleteAccount();
 
   AppUser? get currentUser;
+
+  /// "Continuar com Google/Apple". Nativo quando a plataforma suporta; senão OAuth
+  /// no navegador com PKCE. Cancelar nunca é erro. [next] (rota do portal) é guardado
+  /// para a web, que recarrega a página no retorno.
+  Future<Result<SocialOutcome>> signInWithSocial(
+    SocialProvider provider, {
+    String? next,
+  });
+
+  /// Espera o retorno do navegador (deep link) abrir a sessão; null se não veio a tempo.
+  Future<AppUser?> waitForBrowserSignIn({
+    Duration timeout = const Duration(minutes: 2),
+  });
+
+  /// Depois de um login social: se a conta é NOVA, guarda indicação/idioma e agenda o
+  /// onboarding; conta existente não é tocada (não ganha novo período experimental).
+  Future<void> prepareSocialAccount();
+
+  /// Provedores já vinculados à conta logada (google, apple, email).
+  List<String> get linkedProviders;
+
+  /// Vincula um provedor à conta logada (linkIdentity): mesmo ID, sem fusão automática.
+  Future<Result<SocialOutcome>> linkSocial(SocialProvider provider);
 }

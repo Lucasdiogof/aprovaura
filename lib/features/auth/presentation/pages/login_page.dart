@@ -17,6 +17,7 @@ import 'package:aura/features/auth/presentation/widgets/auth_scaffold.dart';
 import 'package:aura/features/auth/presentation/widgets/auth_switch_prompt.dart';
 import 'package:aura/features/auth/presentation/widgets/forgot_password_sheet.dart';
 import 'package:aura/features/auth/presentation/widgets/login_form.dart';
+import 'package:aura/features/auth/presentation/widgets/social_sign_in_buttons.dart';
 import 'package:aura/shared/utils/validators.dart';
 import 'package:aura/shared/widgets/app_info_bottom_sheet.dart';
 
@@ -27,7 +28,7 @@ class LoginPage extends StatefulWidget {
   State<LoginPage> createState() => _LoginPageState();
 }
 
-class _LoginPageState extends State<LoginPage> {
+class _LoginPageState extends State<LoginPage> with WidgetsBindingObserver {
   final _emailController = TextEditingController();
   final _passwordController = TextEditingController();
   final _formCubit = LoginFormCubit();
@@ -35,6 +36,7 @@ class _LoginPageState extends State<LoginPage> {
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
     _emailController.addListener(_formCubit.notifyFieldChanged);
     _passwordController.addListener(_formCubit.notifyFieldChanged);
     _resumePendingConfirmation();
@@ -48,8 +50,18 @@ class _LoginPageState extends State<LoginPage> {
     unawaited(context.push('/confirmar-email', extra: (pending.email, false)));
   }
 
+  // A pessoa fechou o navegador do provedor sem concluir: destrava o botão (com uma
+  // folga para o deep link de retorno, que chega logo depois do app voltar).
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state != AppLifecycleState.resumed) return;
+    final cubit = context.read<AuthCubit>();
+    Future<void>.delayed(const Duration(seconds: 3), cubit.cancelBrowserWait);
+  }
+
   @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
     _emailController.removeListener(_formCubit.notifyFieldChanged);
     _passwordController.removeListener(_formCubit.notifyFieldChanged);
     _emailController.dispose();
@@ -108,7 +120,9 @@ class _LoginPageState extends State<LoginPage> {
           switch (state) {
             case AuthSuccess():
               // Vindo do portal (/partners), volta para lá; senão, o app.
-              final next = GoRouterState.of(context).uri.queryParameters['next'];
+              final next = GoRouterState.of(
+                context,
+              ).uri.queryParameters['next'];
               context.go(isPortalPath(next) ? next! : '/home');
             // Account exists but the e-mail was never confirmed: resume.
             case AuthEmailConfirmationRequired(:final email):
@@ -120,8 +134,12 @@ class _LoginPageState extends State<LoginPage> {
                   title: t.accountNotFoundTitle,
                   description: t.accountNotFoundDescription,
                   // O portal (/partners) é só para contas convidadas: sem atalho de cadastro.
-                  secondaryActionLabel: _fromPortal(context) ? null : t.createAccountAction,
-                  onSecondaryAction: _fromPortal(context) ? null : _createAccount,
+                  secondaryActionLabel: _fromPortal(context)
+                      ? null
+                      : t.createAccountAction,
+                  onSecondaryAction: _fromPortal(context)
+                      ? null
+                      : _createAccount,
                 );
               } else {
                 AppInfoBottomSheet.showError(context, description: message);
@@ -143,22 +161,45 @@ class _LoginPageState extends State<LoginPage> {
                 children: [
                   AuthHeader(
                     layout: LoginForm.layout,
-                    subtitle: _fromPortal(context) ? t.partnerSignInSubtitle : t.signInSubtitle,
+                    subtitle: _fromPortal(context)
+                        ? t.partnerSignInSubtitle
+                        : t.signInSubtitle,
                   ),
                   AuthCard(
                     layout: LoginForm.layout,
-                    child: LoginForm(
-                      strings: t,
-                      emailController: _emailController,
-                      emailError: _emailError(formState.submitted, t),
-                      passwordController: _passwordController,
-                      passwordError: _passwordError(formState.submitted, t),
-                      obscurePassword: formState.obscurePassword,
-                      onToggleObscure: _formCubit.toggleObscurePassword,
-                      onSubmit: _submit,
-                      onForgotPassword: _forgotPassword,
-                      canSubmit: !isSigningIn && _isComplete,
-                      isLoading: isSigningIn,
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        LoginForm(
+                          strings: t,
+                          emailController: _emailController,
+                          emailError: _emailError(formState.submitted, t),
+                          passwordController: _passwordController,
+                          passwordError: _passwordError(formState.submitted, t),
+                          obscurePassword: formState.obscurePassword,
+                          onToggleObscure: _formCubit.toggleObscurePassword,
+                          onSubmit: _submit,
+                          onForgotPassword: _forgotPassword,
+                          canSubmit: !isSigningIn && _isComplete,
+                          isLoading: isSigningIn,
+                        ),
+                        const SizedBox(height: 18),
+                        SocialSignInButtons(
+                          strings: t,
+                          layout: LoginForm.layout,
+                          onPressed: isSigningIn
+                              ? null
+                              : (provider) =>
+                                    context.read<AuthCubit>().signInSocial(
+                                      provider,
+                                      next: _fromPortal(context)
+                                          ? GoRouterState.of(
+                                              context,
+                                            ).uri.queryParameters['next']
+                                          : null,
+                                    ),
+                        ),
+                      ],
                     ),
                   ),
                   if (!_fromPortal(context)) ...[

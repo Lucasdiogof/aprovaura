@@ -13,6 +13,7 @@ import 'package:aura/features/paywall/presentation/pages/access_gate_pages.dart'
 import 'package:aura/features/legal/presentation/pages/legal_acceptance_page.dart';
 import 'package:aura/features/paywall/presentation/pages/my_subscription_page.dart';
 import 'package:aura/features/paywall/presentation/pages/paywall_page.dart';
+import 'package:aura/features/auth/data/auth_repository_impl.dart';
 import 'package:aura/features/auth/domain/repositories/auth_repository.dart';
 import 'package:aura/features/auth/presentation/cubit/auth_cubit.dart';
 import 'package:aura/features/auth/presentation/pages/email_verification_page.dart';
@@ -167,6 +168,15 @@ final GoRouter appRouter = GoRouter(
   redirect: (context, state) {
     final user = sl<AuthRepository>().currentUser;
     final store = IntroStore(sl<SharedPreferences>());
+    // Login social na web recarrega a página: devolve ao portal pedido antes do redirecionamento.
+    if (user != null && state.matchedLocation == '/login') {
+      final prefs = sl<SharedPreferences>();
+      final saved = prefs.getString(AuthRepositoryImpl.oauthNextKey);
+      if (saved != null) {
+        prefs.remove(AuthRepositoryImpl.oauthNextKey);
+        if (isPortalPath(saved)) return saved;
+      }
+    }
     return authRedirect(
       hasSession: user != null,
       gate: sl<AccessCubit>().gate,
@@ -183,6 +193,9 @@ final GoRouter appRouter = GoRouter(
     // Link de indicação (/?ref=CODE): o navegador entrega '/?ref=...' e o
     // initialLocation é ignorado; o código já foi guardado no main().
     GoRoute(path: '/', redirect: (_, _) => '/login'),
+    // Retorno do OAuth (com.lucasdiogof.aprovaura://login-callback): o supabase_flutter troca o código
+    // pela sessão; a rota só existe para o roteador nunca mostrar 'página não encontrada'.
+    GoRoute(path: '/login-callback', redirect: (_, _) => '/login'),
     GoRoute(
       path: '/apresentacao',
       builder: (context, state) => const IntroPage(),

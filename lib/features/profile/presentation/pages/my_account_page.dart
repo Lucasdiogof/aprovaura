@@ -9,6 +9,7 @@ import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/features/profile/domain/repositories/profile_repository.dart';
 import 'package:aura/features/profile/l10n/profile_strings.dart';
+import 'package:aura/features/profile/presentation/widgets/linked_accounts_section.dart';
 import 'package:aura/features/profile/presentation/cubit/account_form_cubit.dart';
 import 'package:aura/features/profile/presentation/cubit/account_form_state.dart';
 import 'package:aura/features/profile/presentation/cubit/profile_cubit.dart';
@@ -142,77 +143,81 @@ class _MyAccountPageState extends State<MyAccountPage> {
               Expanded(
                 child: Padding(
                   padding: const EdgeInsets.all(24),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      AppTextField(
-                        controller: _nameController,
-                        prefixIcon: Icons.person_outline,
-                        hintText: t.nameHint,
-                      ),
-                      const SizedBox(height: 16),
-                      BlocBuilder<UsernameCheckCubit, UsernameCheckState>(
-                        builder: (context, check) => AppTextField(
-                          controller: _usernameController,
-                          prefixIcon: Icons.alternate_email,
-                          hintText: t.usernameHint,
-                          autofillHints: const [AutofillHints.username],
-                          // Empty is an error here too: the account has to
-                          // keep a username.
-                          errorText: u.errorFor(
-                            _usernameController.text,
-                            check,
-                            submitted: true,
-                          ),
-                          suffixIcon: UsernameStatusIndicator(
-                            check: check,
-                            value: _usernameController.text,
-                            availableLabel: u.available,
-                          ),
+                  child: SingleChildScrollView(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        AppTextField(
+                          controller: _nameController,
+                          prefixIcon: Icons.person_outline,
+                          hintText: t.nameHint,
                         ),
-                      ),
-                      const SizedBox(height: 16),
-                      Container(
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: 20,
-                          vertical: 18,
-                        ),
-                        decoration: BoxDecoration(
-                          color: context.colors.surface,
-                          borderRadius: BorderRadius.circular(16),
-                          border: Border.all(color: context.colors.border),
-                        ),
-                        child: Row(
-                          children: [
-                            Icon(
-                              Icons.email_outlined,
-                              color: context.colors.textSecondary,
+                        const SizedBox(height: 16),
+                        BlocBuilder<UsernameCheckCubit, UsernameCheckState>(
+                          builder: (context, check) => AppTextField(
+                            controller: _usernameController,
+                            prefixIcon: Icons.alternate_email,
+                            hintText: t.usernameHint,
+                            autofillHints: const [AutofillHints.username],
+                            // Empty is an error here too: the account has to
+                            // keep a username.
+                            errorText: u.errorFor(
+                              _usernameController.text,
+                              check,
+                              submitted: true,
                             ),
-                            const SizedBox(width: 12),
-                            // A long address overflowed this row: it is
-                            // read-only here, so truncating is better than
-                            // a striped overflow bar.
-                            Expanded(
-                              child: Text(
-                                widget.email,
-                                overflow: TextOverflow.ellipsis,
-                                style: TextStyle(
-                                  color: context.colors.textSecondary,
+                            suffixIcon: UsernameStatusIndicator(
+                              check: check,
+                              value: _usernameController.text,
+                              availableLabel: u.available,
+                            ),
+                          ),
+                        ),
+                        const SizedBox(height: 16),
+                        Container(
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 20,
+                            vertical: 18,
+                          ),
+                          decoration: BoxDecoration(
+                            color: context.colors.surface,
+                            borderRadius: BorderRadius.circular(16),
+                            border: Border.all(color: context.colors.border),
+                          ),
+                          child: Row(
+                            children: [
+                              Icon(
+                                Icons.email_outlined,
+                                color: context.colors.textSecondary,
+                              ),
+                              const SizedBox(width: 12),
+                              // A long address overflowed this row: it is
+                              // read-only here, so truncating is better than
+                              // a striped overflow bar.
+                              Expanded(
+                                child: Text(
+                                  widget.email,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: TextStyle(
+                                    color: context.colors.textSecondary,
+                                  ),
                                 ),
                               ),
-                            ),
-                          ],
+                            ],
+                          ),
                         ),
-                      ),
-                      const SizedBox(height: 20),
-                      AppButton(
-                        label: t.saveButtonLabel,
-                        isLoading: formState.saving,
-                        onPressed: _canSave && !formState.saving
-                            ? () => _save(context)
-                            : null,
-                      ),
-                    ],
+                        const SizedBox(height: 16),
+                        const LinkedAccountsSection(),
+                        const SizedBox(height: 20),
+                        AppButton(
+                          label: t.saveButtonLabel,
+                          isLoading: formState.saving,
+                          onPressed: _canSave && !formState.saving
+                              ? () => _save(context)
+                              : null,
+                        ),
+                      ],
+                    ),
                   ),
                 ),
               ),

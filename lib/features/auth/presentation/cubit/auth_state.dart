@@ -17,12 +17,15 @@ class AuthLoading extends AuthState {
 }
 
 class AuthSuccess extends AuthState {
-  const AuthSuccess(this.user);
+  const AuthSuccess(this.user, {this.viaSocial = false});
 
   final AppUser user;
 
+  /// Entrou por Google/Apple: quem decide onboarding/aceite legal são os portões do roteador.
+  final bool viaSocial;
+
   @override
-  List<Object?> get props => [user];
+  List<Object?> get props => [user, viaSocial];
 }
 
 /// The account exists but its e-mail still has to be confirmed with the

@@ -20,6 +20,8 @@ import 'package:aura/features/auth/presentation/cubit/register_form_state.dart';
 import 'package:aura/features/auth/presentation/widgets/auth_card.dart';
 import 'package:aura/features/auth/presentation/widgets/auth_header.dart';
 import 'package:aura/features/auth/presentation/widgets/auth_scaffold.dart';
+import 'package:aura/features/auth/presentation/widgets/auth_palette.dart';
+import 'package:aura/features/auth/presentation/widgets/social_sign_in_buttons.dart';
 import 'package:aura/features/auth/presentation/widgets/register_form.dart';
 import 'package:aura/features/profile/domain/repositories/profile_repository.dart';
 import 'package:aura/features/profile/presentation/cubit/username_check_cubit.dart';
@@ -212,8 +214,9 @@ class _RegisterPageState extends State<RegisterPage> {
           switch (state) {
             // The account and its profile (name + username) were created
             // together, in one database transaction.
-            case AuthSuccess():
-              context.go('/onboarding');
+            case AuthSuccess(:final viaSocial):
+              // Login social: o roteador leva ao onboarding só se a conta é nova.
+              context.go(viaSocial ? '/home' : '/onboarding');
             // The e-mail must be confirmed with the 6-digit code first.
             case AuthEmailConfirmationRequired(:final email):
               context.go('/confirmar-email', extra: (email, true));
@@ -296,6 +299,27 @@ class _RegisterPageState extends State<RegisterPage> {
                             showLegalError: formState.submitted,
                             legalFailed: _legalFailed,
                             onRetryLegal: _loadLegal,
+                          ),
+                        ),
+                      ),
+                      const SizedBox(height: 16),
+                      SocialSignInButtons(
+                        strings: t,
+                        layout: RegisterForm.layout,
+                        onPressed: isSubmitting
+                            ? null
+                            : (provider) => context
+                                  .read<AuthCubit>()
+                                  .signInSocial(provider),
+                      ),
+                      Padding(
+                        padding: const EdgeInsets.only(top: 10, bottom: 8),
+                        child: Text(
+                          t.socialSignUpNote,
+                          textAlign: TextAlign.center,
+                          style: TextStyle(
+                            fontSize: 11.5,
+                            color: AuthPalette.of(context).promptText,
                           ),
                         ),
                       ),

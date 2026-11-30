@@ -11,11 +11,27 @@ import 'package:aura/features/auth/domain/entities/app_user.dart';
 import 'package:aura/features/auth/domain/entities/legal_document.dart';
 import 'package:aura/features/auth/domain/entities/public_app_config.dart';
 import 'package:aura/features/auth/domain/entities/pending_signup.dart';
+import 'package:aura/features/auth/domain/entities/social_auth.dart';
+import 'package:aura/features/auth/data/social_sign_in.dart';
+import 'package:aura/features/intro/data/intro_store.dart';
+import 'package:aura/features/partners/domain/entities/partner.dart'
+    show kReferralKey;
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:aura/features/auth/domain/repositories/auth_repository.dart';
 import 'package:get_it/get_it.dart';
 
 class AuthRepositoryImpl implements AuthRepository {
-  AuthRepositoryImpl(this._client, [this._cache, this._queue]);
+  AuthRepositoryImpl(
+    this._client, [
+    this._cache,
+    this._queue,
+    SocialSignIn? social,
+  ]) : _social = social ?? SocialSignIn(_client);
+
+  final SocialSignIn _social;
+
+  /// Rota do portal pedida antes do login social (a web recarrega a página no retorno).
+  static const oauthNextKey = 'oauth_next_v1';
 
   // Personal cached data (progress bars) must not outlive the session.
   final OfflineCache? _cache;
@@ -56,13 +72,7 @@ class AuthRepositoryImpl implements AuthRepository {
           await _pending.save(PendingSignup(email: email));
         }
         return Error(
-          AuthFailure(
-            _pendingConfirmationMessage(),
-            false,
-            false,
-            false,
-            true,
-          ),
+          AuthFailure(_pendingConfirmationMessage(), false, false, false, true),
         );
       }
       return Error(_failureFrom(e));
@@ -109,13 +119,7 @@ class AuthRepositoryImpl implements AuthRepository {
           ),
         );
         return Error(
-          AuthFailure(
-            _pendingConfirmationMessage(),
-            false,
-            false,
-            false,
-            true,
-          ),
+          AuthFailure(_pendingConfirmationMessage(), false, false, false, true),
         );
       }
       return Success(_toAppUser(user));
@@ -288,7 +292,10 @@ class AuthRepositoryImpl implements AuthRepository {
   @override
   Future<Result<void>> verifyRecoveryToken({required String tokenHash}) async {
     try {
-      await _client.auth.verifyOTP(type: OtpType.recovery, tokenHash: tokenHash);
+      await _client.auth.verifyOTP(
+        type: OtpType.recovery,
+        tokenHash: tokenHash,
+      );
       return const Success(null);
     } on AuthException catch (e) {
       return Error(_failureFrom(e));
@@ -343,6 +350,113 @@ class AuthRepositoryImpl implements AuthRepository {
   AppUser? get currentUser {
     final user = _client.auth.currentUser;
     return user == null ? null : _toAppUser(user);
+  }
+
+  @override
+  Future<Result<SocialOutcome>> signInWithSocial(
+    SocialProvider provider, {
+    String? next,
+  }) async {
+    try {
+      if (next != null && GetIt.instance.isRegistered<SharedPreferences>()) {
+        await GetIt.instance<SharedPreferences>().setString(oauthNextKey, next);
+      }
+      return Success(await _social.signIn(provider));
+    } on AuthException catch (e) {
+      return Error(_socialFailure(e));
+    } catch (_) {
+      return Error(AuthFailure(_socialMessage()));
+    }
+  }
+
+  @override
+  Future<AppUser?> waitForBrowserSignIn({
+    Duration timeout = const Duration(minutes: 2),
+  }) async {
+    if (_client.auth.currentUser != null) {
+      return _toAppUser(_client.auth.currentUser!);
+    }
+    try {
+      final change = await _client.auth.onAuthStateChange
+          .firstWhere(
+            (c) => c.event == AuthChangeEvent.signedIn && c.session != null,
+          )
+          .timeout(timeout);
+      return _toAppUser(change.session!.user);
+    } catch (_) {
+      return null;
+    }
+  }
+
+  @override
+  Future<void> prepareSocialAccount() async {
+    final user = _client.auth.currentUser;
+    if (user == null) return;
+    try {
+      final created = DateTime.tryParse(user.createdAt);
+      final identities = user.identities ?? const <UserIdentity>[];
+      // Conta NOVA = criada agora e com uma única identidade social. Conta existente
+      // (inclusive recém-vinculada) mantém tudo o que tem; o trial só é decidido no servidor.
+      final isNew =
+          created != null &&
+          DateTime.now().toUtc().difference(created.toUtc()) <
+              const Duration(minutes: 5) &&
+          identities.length == 1 &&
+          identities.first.provider != 'email';
+      if (!isNew) return;
+      final data = <String, Object>{'lang': _langCode};
+      if (GetIt.instance.isRegistered<SharedPreferences>()) {
+        final prefs = GetIt.instance<SharedPreferences>();
+        final ref = prefs.getString(kReferralKey);
+        // O servidor (get_my_access/_apply_signup_referral) lê referral_code; link inválido nunca bloqueia.
+        if (ref != null) data['referral_code'] = ref;
+        await IntroStore(prefs).markSetupPending(user.id);
+        await prefs.remove(kReferralKey);
+      }
+      await _client.auth.updateUser(UserAttributes(data: data));
+    } catch (_) {
+      // Nunca derruba o login: o onboarding e o portão legal continuam valendo.
+    }
+  }
+
+  @override
+  List<String> get linkedProviders =>
+      (_client.auth.currentUser?.identities ?? const <UserIdentity>[])
+          .map((i) => i.provider)
+          .toList();
+
+  @override
+  Future<Result<SocialOutcome>> linkSocial(SocialProvider provider) async {
+    try {
+      return Success(await _social.link(provider));
+    } on AuthException catch (e) {
+      return Error(_socialFailure(e));
+    } catch (_) {
+      return Error(AuthFailure(_socialMessage()));
+    }
+  }
+
+  AuthFailure _socialFailure(AuthException e) {
+    final kind = classifyAuthError(e);
+    return AuthFailure(
+      kind == AuthErrorKind.network || kind == AuthErrorKind.rateLimited
+          ? authErrorMessage(kind)
+          : _socialMessage(),
+    );
+  }
+
+  String _socialMessage() {
+    final language = GetIt.instance.isRegistered<LocaleCubit>()
+        ? GetIt.instance<LocaleCubit>().state
+        : AppLanguage.portuguese;
+    return switch (language) {
+      AppLanguage.portuguese =>
+        'Não foi possível entrar com o provedor escolhido. Se você já tem conta com este e-mail, entre com e-mail e senha e confirme o e-mail antes de conectar.',
+      AppLanguage.english =>
+        'Could not sign in with the chosen provider. If you already have an account with this email, sign in with email and password and confirm your email before connecting.',
+      AppLanguage.spanish =>
+        'No se pudo entrar con el proveedor elegido. Si ya tienes una cuenta con este correo, entra con correo y contraseña y confirma el correo antes de conectar.',
+    };
   }
 
   AppUser _toAppUser(User user) =>

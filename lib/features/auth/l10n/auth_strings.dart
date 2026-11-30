@@ -85,6 +85,33 @@ class AuthStrings {
     AppLanguage.spanish => 'Ingresa tu contraseña.',
   };
 
+  String get continueWithGoogle => switch (language) {
+    AppLanguage.portuguese => 'Continuar com Google',
+    AppLanguage.english => 'Continue with Google',
+    AppLanguage.spanish => 'Continuar con Google',
+  };
+
+  String get continueWithApple => switch (language) {
+    AppLanguage.portuguese => 'Continuar com Apple',
+    AppLanguage.english => 'Continue with Apple',
+    AppLanguage.spanish => 'Continuar con Apple',
+  };
+
+  String get orDivider => switch (language) {
+    AppLanguage.portuguese => 'ou',
+    AppLanguage.english => 'or',
+    AppLanguage.spanish => 'o',
+  };
+
+  String get socialSignUpNote => switch (language) {
+    AppLanguage.portuguese =>
+      'Ao continuar com Google ou Apple, você ainda aceitará os termos e a política de privacidade antes de usar o app.',
+    AppLanguage.english =>
+      'When you continue with Google or Apple you will still accept the terms and privacy policy before using the app.',
+    AppLanguage.spanish =>
+      'Al continuar con Google o Apple aún aceptarás los términos y la política de privacidad antes de usar la app.',
+  };
+
   String get signInButton => switch (language) {
     AppLanguage.portuguese => 'Entrar',
     AppLanguage.english => 'Sign in',
@@ -168,9 +195,12 @@ class AuthStrings {
   };
 
   String get partnerSignInSubtitle => switch (language) {
-    AppLanguage.portuguese => 'Portal do professor parceiro. Entre com a conta do seu convite.',
-    AppLanguage.english => 'Partner teacher portal. Sign in with your invited account.',
-    AppLanguage.spanish => 'Portal del profesor asociado. Entra con la cuenta de tu invitación.',
+    AppLanguage.portuguese =>
+      'Portal do professor parceiro. Entre com a conta do seu convite.',
+    AppLanguage.english =>
+      'Partner teacher portal. Sign in with your invited account.',
+    AppLanguage.spanish =>
+      'Portal del profesor asociado. Entra con la cuenta de tu invitación.',
   };
 
   String get registerSubtitle => switch (language) {
@@ -286,9 +316,12 @@ class AuthStrings {
   };
 
   String get inviteDescription => switch (language) {
-    AppLanguage.portuguese => 'Escolha a senha da sua conta. Depois disso você já entra no portal.',
-    AppLanguage.english => 'Choose your account password. You will be signed in to the portal right after.',
-    AppLanguage.spanish => 'Elige la contraseña de tu cuenta. Después entrarás al portal.',
+    AppLanguage.portuguese =>
+      'Escolha a senha da sua conta. Depois disso você já entra no portal.',
+    AppLanguage.english =>
+      'Choose your account password. You will be signed in to the portal right after.',
+    AppLanguage.spanish =>
+      'Elige la contraseña de tu cuenta. Después entrarás al portal.',
   };
 
   String get inviteSubmit => switch (language) {
@@ -304,9 +337,12 @@ class AuthStrings {
   };
 
   String get inviteInvalidDescription => switch (language) {
-    AppLanguage.portuguese => 'Peça um novo convite ao administrador ou entre com a sua conta.',
-    AppLanguage.english => 'Ask the administrator for a new invitation or sign in with your account.',
-    AppLanguage.spanish => 'Pide una nueva invitación al administrador o entra con tu cuenta.',
+    AppLanguage.portuguese =>
+      'Peça um novo convite ao administrador ou entre com a sua conta.',
+    AppLanguage.english =>
+      'Ask the administrator for a new invitation or sign in with your account.',
+    AppLanguage.spanish =>
+      'Pide una nueva invitación al administrador o entra con tu cuenta.',
   };
 
   String get inviteGoToLogin => switch (language) {
