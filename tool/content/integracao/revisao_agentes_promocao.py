@@ -230,7 +230,15 @@ def main():
         print(run(STAT) if alvo == "pgtest" else __import__("prodread").select(STAT))
     elif fase == "reverter":
         ids = ",".join(q(n["id"]) for n in p["nos"] if not n.get("existente")) + ("," if any(not n.get("existente") for n in p["nos"]) and p["complementares"] else "") + ",".join(q(n["id"]) for n in p["complementares"])
-        if PROTO != "revisao-agentes-v1": ids = ""  # rodadas seguintes não apagam nós (podem ser da rodada 1)
+        if PROTO != "revisao-agentes-v1":  # lote compartilhado com outras sessões: reverte SÓ os ids desta rodada (nada de unpromote_batch, não apaga nós)
+            ks = ",".join(q(i["id"]) for i in p["itens"]); lotes = ",".join(q(c) for c in p["lotes"])
+            sel = f"(select s.promoted_question_id from content_question_staging s join content_batches b on b.id=s.batch_id where b.code in ({lotes}) and s.source_key in ({ks}) and s.promoted_question_id is not null)"
+            s = ["begin;", f"do $$ begin if exists (select 1 from questions q where q.id in {sel} and (exists (select 1 from user_question_progress x where x.question_id=q.id) or exists (select 1 from user_question_favorites x where x.question_id=q.id) "
+                 f"or exists (select 1 from mock_exam_items x where x.question_id=q.id) or exists (select 1 from question_reports x where x.question_id=q.id))) then raise exception 'ha historico de usuario; reverta por desativacao'; end if; end $$;",
+                 f"delete from content_review_registry where protocolo={q(PROTO)};", f"delete from questions where id in {sel};",
+                 f"delete from content_question_staging where source_key in ({ks}) and batch_id in (select id from content_batches where code in ({lotes}));", "commit;", "select json_build_object('ok', true) j;"]
+            print(run(chr(10).join(s))); return
+        ids = ""  # rodadas seguintes não apagam nós (podem ser da rodada 1)
         s = ["begin;"] + [f"select content_unpromote_batch({q(c)}) from content_batches where code={q(c)} and status='promovido';" for c in p["lotes"]]
         s += ["delete from content_review_registry where protocolo='"+PROTO+"';"] + ([f"delete from catalog_nodes where id in ({ids});"] if ids else [])
         s += [f"delete from content_question_staging where batch_id in (select id from content_batches where code in ({','.join(q(c) for c in p['lotes'])}));", f"delete from content_batches where code in ({','.join(q(c) for c in p['lotes'])});", "commit;", "select json_build_object('ok', true) j;"]
