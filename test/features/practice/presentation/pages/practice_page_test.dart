@@ -35,6 +35,9 @@ class _FakeSubjectCatalog implements SubjectCatalogRepository {
   @override
   Future<List<String>> subjectKeys(ContentCategory category) async =>
       byCategory[category] ?? const [];
+
+  @override
+  int? countOf(ContentCategory category, String subject) => 7;
 }
 
 class _FakeProfileRepository implements ProfileRepository {

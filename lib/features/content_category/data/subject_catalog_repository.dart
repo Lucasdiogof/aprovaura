@@ -7,6 +7,9 @@ import 'package:aura/features/subjects/domain/entities/subject.dart';
 /// Which subjects an objective offers, as `catalog_nodes.subject` keys.
 abstract class SubjectCatalogRepository {
   Future<List<String>> subjectKeys(ContentCategory category);
+
+  /// Unique questions of [subject] in [category], once loaded; null if unknown.
+  int? countOf(ContentCategory category, String subject) => null;
 }
 
 class SubjectCatalogRepositoryImpl implements SubjectCatalogRepository {
@@ -14,6 +17,11 @@ class SubjectCatalogRepositoryImpl implements SubjectCatalogRepository {
 
   final SupabaseClient _client;
   final OfflineCache _cache;
+  final _counts = <ContentCategory, Map<String, int>>{};
+
+  @override
+  int? countOf(ContentCategory category, String subject) =>
+      _counts[category]?[subject];
 
   /// Subjects that are not question banks in `catalog_nodes` (essay and
   /// current events); they belong to the school objectives.
@@ -50,6 +58,11 @@ class SubjectCatalogRepositoryImpl implements SubjectCatalogRepository {
           .withRequestTimeout();
       final keys = [for (final row in rows) (row as Map)['subject'] as String];
       if (keys.isEmpty) return fallback(category);
+      _counts[category] = {
+        for (final row in rows)
+          (row as Map)['subject'] as String:
+              ((row['question_count'] ?? row['count'] ?? 0) as num).toInt(),
+      };
       await _cache.write(_key(category), keys);
       return ordered(category, keys);
     } catch (_) {

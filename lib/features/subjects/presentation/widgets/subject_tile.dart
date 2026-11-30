@@ -15,6 +15,7 @@ class SubjectTile extends StatefulWidget {
     required this.accentColor,
     required this.label,
     required this.description,
+    this.caption,
     required this.onTap,
     super.key,
     this.inFocus = false,
@@ -26,6 +27,9 @@ class SubjectTile extends StatefulWidget {
   final Color accentColor;
   final String label;
   final String description;
+
+  /// Small bold line under the description (e.g. the question count).
+  final String? caption;
   final VoidCallback onTap;
 
   /// The person picked this subject as one of their "matérias em foco".
@@ -163,6 +167,19 @@ class _SubjectTileState extends State<SubjectTile>
                     overflow: TextOverflow.ellipsis,
                     style: TextStyle(fontSize: 12, color: colors.textSecondary),
                   ),
+                  if (widget.caption case final caption?) ...[
+                    const SizedBox(height: 6),
+                    Text(
+                      caption,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: TextStyle(
+                        fontSize: 11.5,
+                        fontWeight: FontWeight.w700,
+                        color: colors.auraViolet,
+                      ),
+                    ),
+                  ],
                 ],
               ),
               if (widget.justEnteredFocus && !_reducedMotion)

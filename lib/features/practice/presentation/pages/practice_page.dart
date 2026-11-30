@@ -87,6 +87,18 @@ class _PracticePageState extends State<PracticePage> {
   /// subject as "em foco" is a real reason to see it without scrolling, and
   /// the person's own order is what decides it. Only subjects the selected
   /// objective offers are shown.
+  String? _caption(String key, AppLanguage language) {
+    if (key == 'redacao') return null;
+    final n = sl<SubjectCatalogRepository>().countOf(_categoryCubit.state, key);
+    if (n == null || n == 0) return null;
+    final word = switch (language) {
+      AppLanguage.portuguese => 'questões',
+      AppLanguage.english => 'questions',
+      AppLanguage.spanish => 'preguntas',
+    };
+    return '$n $word';
+  }
+
   List<SubjectLike> _orderedSubjects(
     List<Subject> focusOrder,
     List<String> keys,
@@ -222,7 +234,7 @@ class _PracticePageState extends State<PracticePage> {
                         maxCrossAxisExtent: textScale > 1.15 ? 600 : 280,
                         mainAxisSpacing: 12,
                         crossAxisSpacing: 12,
-                        mainAxisExtent: 72 + 104 * textScale,
+                        mainAxisExtent: 90 + 104 * textScale,
                       ),
                       delegate: SliverChildBuilderDelegate(
                         // Redação is one of the subjects (last unless picked as
@@ -234,6 +246,7 @@ class _PracticePageState extends State<PracticePage> {
                             subject: subject,
                             language: language,
                             glow: true,
+                            caption: _caption(subject.key, language),
                             inFocus:
                                 subject is Subject &&
                                 (focus?.contains(subject) ?? false),
