@@ -1,5 +1,15 @@
 # Release candidato Aprovaura 1.3.0 (build 12)
 
+## Artefatos DEFINITIVOS (30/11/2026, commit `98079ca`)
+Pasta: `C:\Users\lucas\aura-release\1.3.0+12-final-98079ca\` (inclui `mapping.txt` e `symbols/`). A pasta `1.3.0+12-PRELIMINAR-NAO-USAR` é o build preliminar SEM o cabeçalho `x-aura-client`: não enviar. As seções abaixo descrevem esse build preliminar.
+
+| Arquivo | versionCode / versionName | SHA-256 |
+|---|---|---|
+| `app-release.aab` (64,7 MB) | 12 / 1.3.0 | `a3b02b3b7d58defcbbcdf373eb32bf47efd18c3f414d84d82c772b5e8f40dceb` |
+| `app-release.apk` (67,7 MB) | 12 / 1.3.0 | `c7bc7551e2816fd1b1cdf2b89a3e269006d23f0296c2753d10d1ce63b49e0795` |
+
+Verificado: `apksigner` (CN=Lucas Diogo, O=Aprovaura; SHA-1 de upload `D7:E8:E8:66:...:D3:36`), `jarsigner -verify` = jar verified, `aapt2 badging` = versionCode 12, string `x-aura-client` presente no `libapp.so`. Play (API, 30/11): produção em 11, bundles enviados 4/7/8/10/11; 12 livre.
+
 Gerado em 30/11/2026 a partir do commit-base `a00a49f` + arvore de trabalho (havia alteracoes de outros agentes ainda nao commitadas em conteudo/i18n e possivelmente em access/paywall/payments; o AAB reflete a arvore no momento do build). Rebuildar depois que os demais agentes terminarem, se for publicar.
 
 ## 1. Versoes (consultadas na Google Play Developer API com a conta de servico do cofre)
