@@ -5,9 +5,9 @@ Gerada por `tool/content/gen_matrix.py` a partir de `tool/content/curriculum/` (
 ## Resumo
 
 - Matérias existentes: **16** (14 com banco de questões + Atualidades + Redação). Preservadas integralmente.
-- Matérias novas **incluídas**: **59** · agrupadas: 1 · adiadas: 2.
-- Total de matérias no plano: **75** (referência do dono: ~57+).
-- Meta de planejamento de questões **aprovadas**: existentes 10.150 (hoje há 2.609) + novas 27.400 = **37.550**. É meta, **não** estoque; o progresso real está em `docs/content/COBERTURA.md`.
+- Matérias novas **incluídas**: **62** · agrupadas: 0 · adiadas: 0.
+- Total de matérias no plano: **78** (referência do dono: ~57+).
+- Meta de planejamento de questões **aprovadas**: existentes 10.150 (hoje há 2.609) + novas 28.750 = **38.900**. É meta, **não** estoque; o progresso real está em `docs/content/COBERTURA.md`.
 - Categorias: E = ENEM, V = Vestibulares, C = Concursos. Uma matéria/tópico/questão pode ter 1, 2 ou 3, **sem duplicar a entidade** (ver `docs/content/ARQUITETURA_CLASSIFICACAO.md`).
 - Níveis do tópico: fundamental / intermediário / avançado (preserva `facil/medio/dificil` das questões; distribuição sugerida 30/45/25 sem forçar).
 - Matérias de Direito, Gestão, Finanças, TI e Educação no app exigem código novo (enum `Subject`) — fora do escopo desta etapa.
@@ -433,21 +433,87 @@ Competências: Distinguir fontes e sujeitos · Fontes: onu-oea-tratados, bancas-
 
 ### Direito Financeiro (`dir_financeiro`) — Direito
 
-Categorias: C · Decisão: **agrupar:afo** · Fase: - · Meta: 0
+Categorias: C · Decisão: **incluir** · Fase: 1 · Meta: 500
 
-Lei 4.320/64 e LRF tratadas como parte de AFO/Finanças Públicas para não duplicar entidade.
+Atividade financeira do Estado sob a perspectiva jurídico-normativa: constituição financeira, normas gerais, orçamento como lei, receita, despesa, crédito e dívida públicos, responsabilidade fiscal, controle e federalismo fiscal. Distinto de AFO (técnica orçamentária, classificações, ciclo e execução).
+
+Competências: Aplicar a CF, a Lei 4.320/64 e a LRF a situações concretas; distinguir competência legislativa e normas gerais; identificar limites e vedações · Fontes: planalto-cf88, planalto-lei4320, planalto-lrf, planalto-lei10180, tcu-orientacoes, stf-jurisprudencia, bancas-programas
+
+| Tópico (id estável) | Nome | Nível | Pré-requisitos |
+|---|---|---|---|
+| `dir_financeiro.atividade_financeira` | Atividade financeira do Estado e Direito Financeiro (conceito, autonomia, fontes) | fundamental | — |
+| `dir_financeiro.competencia_financeira` | Competência legislativa em matéria financeira e normas gerais (CF art. 24, I e 163) | fundamental | `atividade_financeira` |
+| `dir_financeiro.constituicao_financeira` | Constituição financeira: princípios e vedações orçamentárias (CF arts. 165 a 169) | intermediário | `competencia_financeira` |
+| `dir_financeiro.orcamento_lei` | Natureza jurídica do orçamento e leis orçamentárias (PPA, LDO, LOA) | intermediário | `constituicao_financeira` |
+| `dir_financeiro.princ_orcamentarios` | Princípios orçamentários jurídicos (legalidade, unidade, universalidade, anualidade, exclusividade, não afetação) | fundamental | `orcamento_lei` |
+| `dir_financeiro.processo_legislativo_orc` | Processo legislativo orçamentário e emendas (CF art. 166) | avançado | `orcamento_lei` |
+| `dir_financeiro.receita_publica` | Receita pública: conceito, classificação e ingressos (Lei 4.320/64) | fundamental | `atividade_financeira` |
+| `dir_financeiro.receita_transferencias` | Repartição de receitas tributárias e transferências (CF arts. 157 a 162) | intermediário | `receita_publica` |
+| `dir_financeiro.despesa_publica` | Despesa pública: estágios, empenho, liquidação e pagamento (Lei 4.320/64) | intermediário | `atividade_financeira` |
+| `dir_financeiro.creditos_adicionais` | Créditos adicionais, restos a pagar e despesas de exercícios anteriores | intermediário | `despesa_publica` |
+| `dir_financeiro.limites_despesa` | Limites e vedações da despesa: regra de ouro, teto de gastos e despesas obrigatórias | avançado | `despesa_publica` |
+| `dir_financeiro.credito_divida` | Crédito público e dívida pública: conceito, limites e Senado Federal (CF art. 52) | intermediário | `atividade_financeira` |
+| `dir_financeiro.lrf_planejamento` | LRF: planejamento, transparência e instrumentos de gestão fiscal | intermediário | `orcamento_lei` |
+| `dir_financeiro.lrf_receita_despesa` | LRF: renúncia de receita, despesa obrigatória de caráter continuado e despesa com pessoal | avançado | `lrf_planejamento`, `despesa_publica` |
+| `dir_financeiro.lrf_endividamento` | LRF: dívida, endividamento, operações de crédito e garantias | avançado | `lrf_planejamento`, `credito_divida` |
+| `dir_financeiro.lrf_sancoes` | LRF: sanções, medidas de ajuste e crimes contra as finanças públicas | avançado | `lrf_receita_despesa` |
+| `dir_financeiro.controle_financeiro` | Controle e fiscalização financeira e orçamentária (CF arts. 70 a 75; Lei 10.180/2001) | intermediário | `orcamento_lei` |
+| `dir_financeiro.federalismo_fiscal` | Federalismo fiscal: autonomia financeira, fundos e cooperação entre entes | avançado | `receita_transferencias` |
+| `dir_financeiro.jurisprudencia_financeira` | Jurisprudência financeira verificável (STF: orçamento, transferências, limites) | avançado | `controle_financeiro` |
 
 ### Direito Militar (`dir_militar`) — Direito
 
-Categorias: C · Decisão: **adiar** · Fase: - · Meta: 0
+Categorias: C · Decisão: **incluir** · Fase: 1 · Meta: 450
 
-Nicho (PM/CBM/Forças) com legislação estadual variável; exige fontes por ente. Nenhuma matéria vazia será criada.
+Direito penal militar e processual penal militar (CPM e CPPM), fundamentos constitucionais e organização das instituições militares, Justiça Militar, hierarquia e disciplina e estatuto dos militares. Base federal (CF, DL 1.001/69, DL 1.002/69, Lei 6.880/80); normas de PM/CBM estaduais só com dossiê de fontes por ente e data_referencia.
+
+Competências: Classificar crime militar; aplicar a lei penal militar e a competência da Justiça Militar; distinguir hierarquia, disciplina e regime de direitos e deveres · Fontes: planalto-cf88, planalto-cpm, planalto-cppm, planalto-lei6880, stf-jurisprudencia, stj-jurisprudencia, stm-jurisprudencia, bancas-programas
+
+| Tópico (id estável) | Nome | Nível | Pré-requisitos |
+|---|---|---|---|
+| `dir_militar.fundamentos_constitucionais` | Fundamentos constitucionais: Forças Armadas, polícias e bombeiros militares (CF arts. 42, 142 e 144) | fundamental | — |
+| `dir_militar.instituicoes_militares` | Organização das instituições militares federais e estaduais | fundamental | `fundamentos_constitucionais` |
+| `dir_militar.hierarquia_disciplina` | Hierarquia e disciplina: conceitos, princípios e fundamentos | fundamental | `fundamentos_constitucionais` |
+| `dir_militar.estatuto_militares` | Estatuto dos Militares (Lei 6.880/1980): direitos, deveres, ética e situações | intermediário | `hierarquia_disciplina` |
+| `dir_militar.cpm_lei_penal` | CPM: aplicação da lei penal militar no tempo, no espaço e conceito de crime | fundamental | — |
+| `dir_militar.crime_militar` | Crime militar: critérios de definição (CPM art. 9º), militar da ativa e civis | intermediário | `cpm_lei_penal` |
+| `dir_militar.cpm_crime_teoria` | CPM: tentativa, concurso de pessoas, excludentes e culpabilidade | intermediário | `cpm_lei_penal` |
+| `dir_militar.cpm_penas` | CPM: penas principais e acessórias, medidas de segurança e extinção da punibilidade | intermediário | `cpm_crime_teoria` |
+| `dir_militar.cpm_parte_especial` | CPM, parte especial: crimes contra a autoridade, o serviço e o dever militar | avançado | `crime_militar` |
+| `dir_militar.justica_militar` | Justiça Militar da União e estadual: organização e competência (CF arts. 122 a 124 e 125, §§ 3º a 5º) | intermediário | `crime_militar` |
+| `dir_militar.competencia_jm` | Competência da Justiça Militar e conflitos com a Justiça comum; crimes dolosos contra a vida | avançado | `justica_militar` |
+| `dir_militar.ipm` | Inquérito policial militar: instauração, encarregado, prazos e arquivamento | intermediário | `crime_militar` |
+| `dir_militar.cppm_processo` | CPPM: ação penal militar, denúncia, rito ordinário e instrução | avançado | `ipm` |
+| `dir_militar.cppm_prisao_recursos` | CPPM: prisão em flagrante, prisão preventiva, menagem, recursos e execução | avançado | `cppm_processo` |
+| `dir_militar.regime_disciplinar` | Transgressões e regulamentos disciplinares (federal; entes por dossiê de fontes) | avançado | `hierarquia_disciplina` |
+| `dir_militar.jurisprudencia_militar` | Jurisprudência militar verificável (STF, STJ e STM) | avançado | `competencia_jm` |
 
 ### Criminologia (`criminologia`) — Direito
 
-Categorias: C · Decisão: **adiar** · Fase: - · Meta: 0
+Categorias: C · Decisão: **incluir** · Fase: 1 · Meta: 400
 
-Cobrada em carreiras policiais/MP; fontes livres insuficientes para meta mínima agora; reavaliar após Penal/Proc. Penal.
+Objeto, métodos e escolas da criminologia, teorias sociológicas do desvio e da criminalidade, vitimologia, controle social, prevenção, política criminal, sistema prisional, indicadores e direitos humanos. Teorias e autores só com fonte; indicadores com ano-base (Atlas da Violência, Anuário FBSP).
+
+Competências: Relacionar teorias a seus pressupostos e críticas; interpretar indicadores de violência com ano-base; distinguir modelos de prevenção e controle · Fontes: atlas-violencia, bancas-programas
+
+| Tópico (id estável) | Nome | Nível | Pré-requisitos |
+|---|---|---|---|
+| `criminologia.objeto_conceitos` | Conceito, objeto e funções da criminologia; relação com Direito Penal e Política Criminal | fundamental | — |
+| `criminologia.metodos` | Métodos de investigação criminológica (empírico, estatístico, vitimização, cifra oculta) | fundamental | `objeto_conceitos` |
+| `criminologia.escolas_classicas` | Escola Clássica e Escola Positiva: pressupostos e críticas | fundamental | `objeto_conceitos` |
+| `criminologia.escolas_modernas` | Escolas ecléticas e criminologia moderna (Terza Scuola, Defesa Social) | intermediário | `escolas_classicas` |
+| `criminologia.teorias_consenso` | Teorias sociológicas do consenso (Chicago, anomia, associação diferencial, subculturas) | intermediário | `escolas_classicas` |
+| `criminologia.teorias_conflito` | Teorias do conflito e criminologia crítica (rotulação, nova criminologia, abolicionismo) | avançado | `teorias_consenso` |
+| `criminologia.teorias_controle` | Teorias do controle, escolha racional e criminologia ambiental (janelas quebradas, prevenção situacional) | intermediário | `teorias_consenso` |
+| `criminologia.criminologia_critica_br` | Criminologia crítica, minimalismo penal e garantismo no pensamento brasileiro | avançado | `teorias_conflito` |
+| `criminologia.vitimologia` | Vitimologia: conceito, classificações de vítima, vitimização primária, secundária e terciária | intermediário | `objeto_conceitos` |
+| `criminologia.controle_social` | Controle social formal e informal e instâncias de controle | fundamental | `objeto_conceitos` |
+| `criminologia.prevencao` | Prevenção criminal: primária, secundária e terciária; prevenção situacional | intermediário | `controle_social` |
+| `criminologia.politica_criminal` | Política criminal e políticas de segurança pública (modelos e legislação) | intermediário | `prevencao` |
+| `criminologia.criminalidade_violencia` | Criminalidade e violência: fenômenos, fatores de risco, homicídios, violência de gênero e letalidade policial | intermediário | `metodos` |
+| `criminologia.sistema_prisional` | Sistema prisional: execução penal, população carcerária, ADPF 347 e estado de coisas inconstitucional | intermediário | `politica_criminal` |
+| `criminologia.indicadores` | Indicadores de criminalidade: taxas, cifra oculta, vitimização e leitura de séries (com ano-base) | avançado | `metodos`, `criminalidade_violencia` |
+| `criminologia.direitos_humanos_crim` | Direitos humanos e criminologia: tortura, garantias e justiça restaurativa | intermediário | `politica_criminal` |
 
 ### Administração Geral (`adm_geral`) — Gestão
 

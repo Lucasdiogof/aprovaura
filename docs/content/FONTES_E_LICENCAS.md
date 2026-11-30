@@ -10,7 +10,7 @@ Gerado por `tool/content/gen_matrix.py` + `verify_sources.py`. Fonte da verdade:
 4. Legislação e atos oficiais não são objeto de proteção autoral (Lei 9.610/98, art. 8º, IV). Texto de lei só vale com **artigo + data de vigência verificada**.
 5. 'a confirmar' em licença = não confirmado; a fonte só alimenta a matriz, sem reprodução.
 
-## Registro (47 fontes)
+## Registro (54 fontes)
 
 | ID | Fonte | URL | Uso | Licença documentada | HTTP | Consulta |
 |---|---|---|---|---|---|---|
@@ -61,5 +61,12 @@ Gerado por `tool/content/gen_matrix.py` + `verify_sources.py`. Fonte da verdade:
 | `rfc-editor` | RFC Editor — RFCs | https://www.rfc-editor.org/ | referencia | Termos do IETF Trust (a confirmar por RFC); usar como referência, questões autorais | 200 | 2026-11-27 |
 | `bancas-programas` | Conteúdos programáticos de bancas (CEBRASPE, FGV, FCC, VUNESP, CESGRANRIO etc.) | https://www.cebraspe.org.br/concursos | matriz | Editais: só estrutura de temas para a matriz; PROVAS e questões das bancas NÃO são copiadas nem parafraseadas; nenhuma questão é atribuída à banca | 200 | 2026-11-27 |
 | `vestibulares-programas` | Programas/lista de leituras de vestibulares próprios (Fuvest, Unicamp, Unesp, UERJ, UFRGS, UFG) | https://www.fuvest.br | matriz | Programas publicados: só estrutura de temas; provas anteriores com direitos reservados NÃO são republicadas | 200 | 2026-11-27 |
+| `planalto-lei11101` | Recuperação Judicial e Falência (Lei 11.101/2005) | https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm | texto_oficial | Domínio público (Lei 9.610/98 art. 8º, IV) | ? |  |
+| `planalto-cpm` | Código Penal Militar (Decreto-Lei 1.001/1969) | https://www.planalto.gov.br/ccivil_03/decreto-lei/del1001.htm | texto_oficial | Domínio público (Lei 9.610/98 art. 8º, IV) | ? |  |
+| `planalto-cppm` | Código de Processo Penal Militar (Decreto-Lei 1.002/1969) | https://www.planalto.gov.br/ccivil_03/decreto-lei/del1002.htm | texto_oficial | Domínio público (Lei 9.610/98 art. 8º, IV) | ? |  |
+| `planalto-lei6880` | Estatuto dos Militares (Lei 6.880/1980) | https://www.planalto.gov.br/ccivil_03/leis/l6880.htm | texto_oficial | Domínio público (Lei 9.610/98 art. 8º, IV) | ? |  |
+| `planalto-lei10180` | Organização e Sistemas de Planejamento e Orçamento, Contabilidade e Controle Interno (Lei 10.180/2001) | https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10180.htm | texto_oficial | Domínio público (Lei 9.610/98 art. 8º, IV) | ? |  |
+| `stm-jurisprudencia` | Jurisprudência do Superior Tribunal Militar | https://www.stm.jus.br/ | jurisprudencia | Jurisprudência pública; citar só decisão verificável, sem reprodução extensa | ? |  |
+| `atlas-violencia` | Atlas da Violência (Ipea/FBSP) e Anuário Brasileiro de Segurança Pública (FBSP) | https://www.ipea.gov.br/atlasviolencia/ | estatistica_oficial | Publicações abertas; citar indicador com ano-base; sem reprodução extensa | ? |  |
 
 Fontes com HTTP diferente de 200 **não foram validadas**; nenhum conteúdo delas foi usado ainda. O 200 comprova só que a URL responde, não a licença.

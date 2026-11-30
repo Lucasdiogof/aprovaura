@@ -147,59 +147,7 @@
     "V",
     "C"
    ],
-   "meta": 0,
-   "topicos_extra": [
-    {
-     "id": "competencias_enem",
-     "nome": "As cinco competências da redação do ENEM",
-     "descricao": "Critérios de avaliação C1–C5 (0–200 cada) e o que cada uma exige"
-    },
-    {
-     "id": "proposta_intervencao",
-     "nome": "Proposta de intervenção",
-     "descricao": "Agente, ação, meio, finalidade e detalhamento; respeito aos direitos humanos (C5)"
-    },
-    {
-     "id": "argumentacao",
-     "nome": "Argumentação",
-     "descricao": "Tese, argumentos, projeto de texto e progressão das ideias (C3)"
-    },
-    {
-     "id": "coesao_coerencia",
-     "nome": "Coesão e coerência",
-     "descricao": "Conectivos, referenciação, paragrafação e articulação entre as partes (C4)"
-    },
-    {
-     "id": "estrutura_dissertativa",
-     "nome": "Estrutura dissertativo-argumentativa",
-     "descricao": "Introdução, desenvolvimento e conclusão do tipo dissertativo-argumentativo"
-    },
-    {
-     "id": "tema_e_fuga",
-     "nome": "Tema, recorte e fuga ao tema",
-     "descricao": "Compreensão da proposta, recorte temático, tangenciamento e fuga (C2)"
-    },
-    {
-     "id": "repertorio_sociocultural",
-     "nome": "Repertório sociocultural",
-     "descricao": "Uso legítimo, pertinente e produtivo de repertório (C2/C3)"
-    },
-    {
-     "id": "norma_culta_na_redacao",
-     "nome": "Norma culta na redação",
-     "descricao": "Modalidade escrita formal: ortografia, pontuação, concordância, regência (C1)"
-    },
-    {
-     "id": "tipos_generos_textuais",
-     "nome": "Tipos e gêneros textuais",
-     "descricao": "Dissertativo, narrativo, descritivo, injuntivo; gêneros e suas finalidades"
-    },
-    {
-     "id": "redacao_concursos",
-     "nome": "Redação em concursos",
-     "descricao": "Dissertação e gêneros cobrados em concursos; adequação ao comando e ao limite de linhas"
-    }
-   ]
+   "meta": 0
   }
  },
  "novas": [
@@ -1679,12 +1627,173 @@
     "C"
    ],
    "decisao": "incluir",
-   "fase": "-",
-   "meta": 0,
-   "descricao": "Lei 4.320/64 e LRF tratadas como parte de AFO/Finanças Públicas para não duplicar entidade.",
-   "competencias": "",
-   "fontes": [],
-   "topicos": []
+   "fase": "1",
+   "meta": 500,
+   "descricao": "Atividade financeira do Estado sob a perspectiva jurídico-normativa: constituição financeira, normas gerais, orçamento como lei, receita, despesa, crédito e dívida públicos, responsabilidade fiscal, controle e federalismo fiscal. Distinto de AFO (técnica orçamentária, classificações, ciclo e execução).",
+   "competencias": "Aplicar a CF, a Lei 4.320/64 e a LRF a situações concretas; distinguir competência legislativa e normas gerais; identificar limites e vedações",
+   "fontes": [
+    "planalto-cf88",
+    "planalto-lei4320",
+    "planalto-lrf",
+    "planalto-lei10180",
+    "tcu-orientacoes",
+    "stf-jurisprudencia",
+    "bancas-programas"
+   ],
+   "topicos": [
+    {
+     "id": "dir_financeiro.atividade_financeira",
+     "nome": "Atividade financeira do Estado e Direito Financeiro (conceito, autonomia, fontes)",
+     "nivel": "fundamental",
+     "prerequisitos": []
+    },
+    {
+     "id": "dir_financeiro.competencia_financeira",
+     "nome": "Competência legislativa em matéria financeira e normas gerais (CF art. 24, I e 163)",
+     "nivel": "fundamental",
+     "prerequisitos": [
+      "dir_financeiro.atividade_financeira"
+     ]
+    },
+    {
+     "id": "dir_financeiro.constituicao_financeira",
+     "nome": "Constituição financeira: princípios e vedações orçamentárias (CF arts. 165 a 169)",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "dir_financeiro.competencia_financeira"
+     ]
+    },
+    {
+     "id": "dir_financeiro.orcamento_lei",
+     "nome": "Natureza jurídica do orçamento e leis orçamentárias (PPA, LDO, LOA)",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "dir_financeiro.constituicao_financeira"
+     ]
+    },
+    {
+     "id": "dir_financeiro.princ_orcamentarios",
+     "nome": "Princípios orçamentários jurídicos (legalidade, unidade, universalidade, anualidade, exclusividade, não afetação)",
+     "nivel": "fundamental",
+     "prerequisitos": [
+      "dir_financeiro.orcamento_lei"
+     ]
+    },
+    {
+     "id": "dir_financeiro.processo_legislativo_orc",
+     "nome": "Processo legislativo orçamentário e emendas (CF art. 166)",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "dir_financeiro.orcamento_lei"
+     ]
+    },
+    {
+     "id": "dir_financeiro.receita_publica",
+     "nome": "Receita pública: conceito, classificação e ingressos (Lei 4.320/64)",
+     "nivel": "fundamental",
+     "prerequisitos": [
+      "dir_financeiro.atividade_financeira"
+     ]
+    },
+    {
+     "id": "dir_financeiro.receita_transferencias",
+     "nome": "Repartição de receitas tributárias e transferências (CF arts. 157 a 162)",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "dir_financeiro.receita_publica"
+     ]
+    },
+    {
+     "id": "dir_financeiro.despesa_publica",
+     "nome": "Despesa pública: estágios, empenho, liquidação e pagamento (Lei 4.320/64)",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "dir_financeiro.atividade_financeira"
+     ]
+    },
+    {
+     "id": "dir_financeiro.creditos_adicionais",
+     "nome": "Créditos adicionais, restos a pagar e despesas de exercícios anteriores",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "dir_financeiro.despesa_publica"
+     ]
+    },
+    {
+     "id": "dir_financeiro.limites_despesa",
+     "nome": "Limites e vedações da despesa: regra de ouro, teto de gastos e despesas obrigatórias",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "dir_financeiro.despesa_publica"
+     ]
+    },
+    {
+     "id": "dir_financeiro.credito_divida",
+     "nome": "Crédito público e dívida pública: conceito, limites e Senado Federal (CF art. 52)",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "dir_financeiro.atividade_financeira"
+     ]
+    },
+    {
+     "id": "dir_financeiro.lrf_planejamento",
+     "nome": "LRF: planejamento, transparência e instrumentos de gestão fiscal",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "dir_financeiro.orcamento_lei"
+     ]
+    },
+    {
+     "id": "dir_financeiro.lrf_receita_despesa",
+     "nome": "LRF: renúncia de receita, despesa obrigatória de caráter continuado e despesa com pessoal",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "dir_financeiro.lrf_planejamento",
+      "dir_financeiro.despesa_publica"
+     ]
+    },
+    {
+     "id": "dir_financeiro.lrf_endividamento",
+     "nome": "LRF: dívida, endividamento, operações de crédito e garantias",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "dir_financeiro.lrf_planejamento",
+      "dir_financeiro.credito_divida"
+     ]
+    },
+    {
+     "id": "dir_financeiro.lrf_sancoes",
+     "nome": "LRF: sanções, medidas de ajuste e crimes contra as finanças públicas",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "dir_financeiro.lrf_receita_despesa"
+     ]
+    },
+    {
+     "id": "dir_financeiro.controle_financeiro",
+     "nome": "Controle e fiscalização financeira e orçamentária (CF arts. 70 a 75; Lei 10.180/2001)",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "dir_financeiro.orcamento_lei"
+     ]
+    },
+    {
+     "id": "dir_financeiro.federalismo_fiscal",
+     "nome": "Federalismo fiscal: autonomia financeira, fundos e cooperação entre entes",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "dir_financeiro.receita_transferencias"
+     ]
+    },
+    {
+     "id": "dir_financeiro.jurisprudencia_financeira",
+     "nome": "Jurisprudência financeira verificável (STF: orçamento, transferências, limites)",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "dir_financeiro.controle_financeiro"
+     ]
+    }
+   ]
   },
   {
    "slug": "dir_militar",
@@ -1693,13 +1802,147 @@
    "categorias": [
     "C"
    ],
-   "decisao": "adiar",
-   "fase": "-",
-   "meta": 0,
-   "descricao": "Nicho (PM/CBM/Forças) com legislação estadual variável; exige fontes por ente. Nenhuma matéria vazia será criada.",
-   "competencias": "",
-   "fontes": [],
-   "topicos": []
+   "decisao": "incluir",
+   "fase": "1",
+   "meta": 450,
+   "descricao": "Direito penal militar e processual penal militar (CPM e CPPM), fundamentos constitucionais e organização das instituições militares, Justiça Militar, hierarquia e disciplina e estatuto dos militares. Base federal (CF, DL 1.001/69, DL 1.002/69, Lei 6.880/80); normas de PM/CBM estaduais só com dossiê de fontes por ente e data_referencia.",
+   "competencias": "Classificar crime militar; aplicar a lei penal militar e a competência da Justiça Militar; distinguir hierarquia, disciplina e regime de direitos e deveres",
+   "fontes": [
+    "planalto-cf88",
+    "planalto-cpm",
+    "planalto-cppm",
+    "planalto-lei6880",
+    "stf-jurisprudencia",
+    "stj-jurisprudencia",
+    "stm-jurisprudencia",
+    "bancas-programas"
+   ],
+   "topicos": [
+    {
+     "id": "dir_militar.fundamentos_constitucionais",
+     "nome": "Fundamentos constitucionais: Forças Armadas, polícias e bombeiros militares (CF arts. 42, 142 e 144)",
+     "nivel": "fundamental",
+     "prerequisitos": []
+    },
+    {
+     "id": "dir_militar.instituicoes_militares",
+     "nome": "Organização das instituições militares federais e estaduais",
+     "nivel": "fundamental",
+     "prerequisitos": [
+      "dir_militar.fundamentos_constitucionais"
+     ]
+    },
+    {
+     "id": "dir_militar.hierarquia_disciplina",
+     "nome": "Hierarquia e disciplina: conceitos, princípios e fundamentos",
+     "nivel": "fundamental",
+     "prerequisitos": [
+      "dir_militar.fundamentos_constitucionais"
+     ]
+    },
+    {
+     "id": "dir_militar.estatuto_militares",
+     "nome": "Estatuto dos Militares (Lei 6.880/1980): direitos, deveres, ética e situações",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "dir_militar.hierarquia_disciplina"
+     ]
+    },
+    {
+     "id": "dir_militar.cpm_lei_penal",
+     "nome": "CPM: aplicação da lei penal militar no tempo, no espaço e conceito de crime",
+     "nivel": "fundamental",
+     "prerequisitos": []
+    },
+    {
+     "id": "dir_militar.crime_militar",
+     "nome": "Crime militar: critérios de definição (CPM art. 9º), militar da ativa e civis",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "dir_militar.cpm_lei_penal"
+     ]
+    },
+    {
+     "id": "dir_militar.cpm_crime_teoria",
+     "nome": "CPM: tentativa, concurso de pessoas, excludentes e culpabilidade",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "dir_militar.cpm_lei_penal"
+     ]
+    },
+    {
+     "id": "dir_militar.cpm_penas",
+     "nome": "CPM: penas principais e acessórias, medidas de segurança e extinção da punibilidade",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "dir_militar.cpm_crime_teoria"
+     ]
+    },
+    {
+     "id": "dir_militar.cpm_parte_especial",
+     "nome": "CPM, parte especial: crimes contra a autoridade, o serviço e o dever militar",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "dir_militar.crime_militar"
+     ]
+    },
+    {
+     "id": "dir_militar.justica_militar",
+     "nome": "Justiça Militar da União e estadual: organização e competência (CF arts. 122 a 124 e 125, §§ 3º a 5º)",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "dir_militar.crime_militar"
+     ]
+    },
+    {
+     "id": "dir_militar.competencia_jm",
+     "nome": "Competência da Justiça Militar e conflitos com a Justiça comum; crimes dolosos contra a vida",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "dir_militar.justica_militar"
+     ]
+    },
+    {
+     "id": "dir_militar.ipm",
+     "nome": "Inquérito policial militar: instauração, encarregado, prazos e arquivamento",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "dir_militar.crime_militar"
+     ]
+    },
+    {
+     "id": "dir_militar.cppm_processo",
+     "nome": "CPPM: ação penal militar, denúncia, rito ordinário e instrução",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "dir_militar.ipm"
+     ]
+    },
+    {
+     "id": "dir_militar.cppm_prisao_recursos",
+     "nome": "CPPM: prisão em flagrante, prisão preventiva, menagem, recursos e execução",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "dir_militar.cppm_processo"
+     ]
+    },
+    {
+     "id": "dir_militar.regime_disciplinar",
+     "nome": "Transgressões e regulamentos disciplinares (federal; entes por dossiê de fontes)",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "dir_militar.hierarquia_disciplina"
+     ]
+    },
+    {
+     "id": "dir_militar.jurisprudencia_militar",
+     "nome": "Jurisprudência militar verificável (STF, STJ e STM)",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "dir_militar.competencia_jm"
+     ]
+    }
+   ]
   },
   {
    "slug": "criminologia",
@@ -1708,13 +1951,144 @@
    "categorias": [
     "C"
    ],
-   "decisao": "adiar",
-   "fase": "-",
-   "meta": 0,
-   "descricao": "Cobrada em carreiras policiais/MP; fontes livres insuficientes para meta mínima agora; reavaliar após Penal/Proc. Penal.",
-   "competencias": "",
-   "fontes": [],
-   "topicos": []
+   "decisao": "incluir",
+   "fase": "1",
+   "meta": 400,
+   "descricao": "Objeto, métodos e escolas da criminologia, teorias sociológicas do desvio e da criminalidade, vitimologia, controle social, prevenção, política criminal, sistema prisional, indicadores e direitos humanos. Teorias e autores só com fonte; indicadores com ano-base (Atlas da Violência, Anuário FBSP).",
+   "competencias": "Relacionar teorias a seus pressupostos e críticas; interpretar indicadores de violência com ano-base; distinguir modelos de prevenção e controle",
+   "fontes": [
+    "atlas-violencia",
+    "bancas-programas"
+   ],
+   "topicos": [
+    {
+     "id": "criminologia.objeto_conceitos",
+     "nome": "Conceito, objeto e funções da criminologia; relação com Direito Penal e Política Criminal",
+     "nivel": "fundamental",
+     "prerequisitos": []
+    },
+    {
+     "id": "criminologia.metodos",
+     "nome": "Métodos de investigação criminológica (empírico, estatístico, vitimização, cifra oculta)",
+     "nivel": "fundamental",
+     "prerequisitos": [
+      "criminologia.objeto_conceitos"
+     ]
+    },
+    {
+     "id": "criminologia.escolas_classicas",
+     "nome": "Escola Clássica e Escola Positiva: pressupostos e críticas",
+     "nivel": "fundamental",
+     "prerequisitos": [
+      "criminologia.objeto_conceitos"
+     ]
+    },
+    {
+     "id": "criminologia.escolas_modernas",
+     "nome": "Escolas ecléticas e criminologia moderna (Terza Scuola, Defesa Social)",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "criminologia.escolas_classicas"
+     ]
+    },
+    {
+     "id": "criminologia.teorias_consenso",
+     "nome": "Teorias sociológicas do consenso (Chicago, anomia, associação diferencial, subculturas)",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "criminologia.escolas_classicas"
+     ]
+    },
+    {
+     "id": "criminologia.teorias_conflito",
+     "nome": "Teorias do conflito e criminologia crítica (rotulação, nova criminologia, abolicionismo)",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "criminologia.teorias_consenso"
+     ]
+    },
+    {
+     "id": "criminologia.teorias_controle",
+     "nome": "Teorias do controle, escolha racional e criminologia ambiental (janelas quebradas, prevenção situacional)",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "criminologia.teorias_consenso"
+     ]
+    },
+    {
+     "id": "criminologia.criminologia_critica_br",
+     "nome": "Criminologia crítica, minimalismo penal e garantismo no pensamento brasileiro",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "criminologia.teorias_conflito"
+     ]
+    },
+    {
+     "id": "criminologia.vitimologia",
+     "nome": "Vitimologia: conceito, classificações de vítima, vitimização primária, secundária e terciária",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "criminologia.objeto_conceitos"
+     ]
+    },
+    {
+     "id": "criminologia.controle_social",
+     "nome": "Controle social formal e informal e instâncias de controle",
+     "nivel": "fundamental",
+     "prerequisitos": [
+      "criminologia.objeto_conceitos"
+     ]
+    },
+    {
+     "id": "criminologia.prevencao",
+     "nome": "Prevenção criminal: primária, secundária e terciária; prevenção situacional",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "criminologia.controle_social"
+     ]
+    },
+    {
+     "id": "criminologia.politica_criminal",
+     "nome": "Política criminal e políticas de segurança pública (modelos e legislação)",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "criminologia.prevencao"
+     ]
+    },
+    {
+     "id": "criminologia.criminalidade_violencia",
+     "nome": "Criminalidade e violência: fenômenos, fatores de risco, homicídios, violência de gênero e letalidade policial",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "criminologia.metodos"
+     ]
+    },
+    {
+     "id": "criminologia.sistema_prisional",
+     "nome": "Sistema prisional: execução penal, população carcerária, ADPF 347 e estado de coisas inconstitucional",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "criminologia.politica_criminal"
+     ]
+    },
+    {
+     "id": "criminologia.indicadores",
+     "nome": "Indicadores de criminalidade: taxas, cifra oculta, vitimização e leitura de séries (com ano-base)",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "criminologia.metodos",
+      "criminologia.criminalidade_violencia"
+     ]
+    },
+    {
+     "id": "criminologia.direitos_humanos_crim",
+     "nome": "Direitos humanos e criminologia: tortura, garantias e justiça restaurativa",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "criminologia.politica_criminal"
+     ]
+    }
+   ]
   },
   {
    "slug": "adm_geral",

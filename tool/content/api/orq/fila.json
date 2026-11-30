@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29T23:28:16",
+ "atualizado_em": "2026-11-30T00:14:06",
  "tarefas": [
   {
    "agente": "auditor-legislacao",
@@ -38947,6 +38947,1271 @@
    "qtd": 0,
    "saidas": [],
    "tentativas": 1,
+   "tipo": "relatorio",
+   "validacao": null
+  },
+  {
+   "agente": "esp-portugues",
+   "area": "portugues",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "em_execucao",
+   "estimativa_usd": 1.291,
+   "execucoes": [
+    {
+     "em": "2026-11-30T00:14:06",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
+   "id": "0020-portugues-prod",
+   "lote": "lote-0020",
+   "materia": "portugues",
+   "modo": "assinatura",
+   "objetivo": "100 questões inéditas de portugues. Tópicos MENOS cobertos primeiro (ids exatos): portugues.Argumentação, portugues.Crase, portugues.Fato × opinião, portugues.Gramática, portugues.Informações implícitas, portugues.Intenção do autor, portugues.Redação, portugues.Regência verbal, portugues.Coesão e coerência textual, portugues.Compreensão textual, portugues.Concordância nominal, portugues.Concordância verbal, portugues.Inferência, portugues.Ortografia e acentuação, portugues.Regência nominal, portugues.Semântica, portugues.Sintaxe, portugues.Tema e assunto, portugues.Ideia principal, portugues.Informações explícitas, portugues.Literatura. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0020-portugues-.",
+   "orcamento_usd": 2.4,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/autoria/portugues.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-matematica",
+   "area": "matematica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 1.291,
+   "id": "0020-matematica-prod",
+   "lote": "lote-0020",
+   "materia": "matematica",
+   "objetivo": "100 questões inéditas de matematica. Tópicos MENOS cobertos primeiro (ids exatos): matematica.Operações básicas e ordem das operações, matematica.Expressões algébricas, matematica.Fatoração, matematica.Frações, matematica.Raciocínio lógico, matematica.Números (naturais, inteiros, racionais, irracionais, reais), matematica.Potenciação e radiciação, matematica.Estatística, matematica.Números decimais, matematica.Produtos notáveis, matematica.Matemática financeira, matematica.Probabilidade, matematica.Geometria espacial, matematica.Equações, matematica.Sequências e progressões, matematica.Geometria plana, matematica.Divisibilidade, matematica.Inequações, matematica.Funções, matematica.Sistemas de equações, matematica.Razão, proporção e porcentagem, matematica.Análise combinatória, matematica.Conjuntos, matematica.Polinômios, matematica.Conteúdos avançados. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0020-matematica-.",
+   "orcamento_usd": 2.4,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/autoria/matematica.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-fisica",
+   "area": "fisica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 1.291,
+   "id": "0020-fisica-prod",
+   "lote": "lote-0020",
+   "materia": "fisica",
+   "objetivo": "100 questões inéditas de fisica. Tópicos MENOS cobertos primeiro (ids exatos): fisica.Gravitação, fisica.Lentes, fisica.Espelhos esféricos, fisica.Fluidos, fisica.Magnetismo e Eletromagnetismo, fisica.Trabalho e energia, fisica.Física Moderna, fisica.Termologia e Termodinâmica, fisica.Dinâmica, fisica.Ondulatória, fisica.Cinemática, fisica.Eletricidade. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0020-fisica-.",
+   "orcamento_usd": 2.4,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/autoria/fisica.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-quimica",
+   "area": "quimica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 1.291,
+   "id": "0020-quimica-prod",
+   "lote": "lote-0020",
+   "materia": "quimica",
+   "objetivo": "100 questões inéditas de quimica. Tópicos MENOS cobertos primeiro (ids exatos): quimica.Cadeias carbônicas, quimica.Isomeria, quimica.Nomenclatura, quimica.Polímeros, quimica.Química Inorgânica, quimica.Reações orgânicas, quimica.Química Ambiental e Cotidiano, quimica.Tabela periódica, quimica.Modelos atômicos, quimica.Funções orgânicas, quimica.Ligações e Estrutura, quimica.Estrutura atômica, quimica.Soluções, quimica.Estequiometria, quimica.Físico-Química. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0020-quimica-.",
+   "orcamento_usd": 2.4,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/autoria/quimica.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-biologia",
+   "area": "biologia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 1.291,
+   "id": "0020-biologia-prod",
+   "lote": "lote-0020",
+   "materia": "biologia",
+   "objetivo": "100 questões inéditas de biologia. Tópicos MENOS cobertos primeiro (ids exatos): biologia.Cadeias e teias alimentares, biologia.Impactos ambientais, biologia.Membrana plasmática, biologia.Sistema cardiovascular, biologia.Botânica, biologia.Microbiologia e Saúde, biologia.Sistema digestório, biologia.Sistema endócrino, biologia.Zoologia, biologia.Sistema imunológico, biologia.Conceitos fundamentais, biologia.Organelas, biologia.Sistema nervoso, biologia.Ciclo celular, mitose e meiose, biologia.Leis de Mendel e padrões de herança, biologia.Evolução, biologia.Relações ecológicas. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0020-biologia-.",
+   "orcamento_usd": 2.4,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/autoria/biologia.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-historia",
+   "area": "historia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 1.291,
+   "id": "0020-historia-prod",
+   "lote": "lote-0020",
+   "materia": "historia",
+   "objetivo": "100 questões inéditas de historia. Tópicos MENOS cobertos primeiro (ids exatos): historia.Brasil Império, historia.Ditadura Militar, historia.Grandes temas históricos, historia.História da América, historia.Idade Moderna, historia.Nova República, historia.Povos indígenas, historia.República Velha, historia.República de 1946, historia.Antiguidade, historia.Era Vargas, historia.História da África, historia.Idade Média, historia.Independência do Brasil, historia.Brasil Colonial, historia.Idade Contemporânea. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0020-historia-.",
+   "orcamento_usd": 2.4,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/autoria/historia.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-geografia",
+   "area": "geografia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 1.291,
+   "id": "0020-geografia-prod",
+   "lote": "lote-0020",
+   "materia": "geografia",
+   "objetivo": "100 questões inéditas de geografia. Tópicos MENOS cobertos primeiro (ids exatos): geografia.Agricultura mundial, geografia.Bandeiras, geografia.Bandeiras do mundo, geografia.Biomas, geografia.Biomas e vegetação, geografia.Capitais, geografia.Cidades, geografia.Climas do mundo, geografia.Continentes, geografia.Cordilheiras, geografia.Desertos, geografia.Divisões administrativas, geografia.Estados, geografia.Estados Unidos, geografia.Geografia econômica, geografia.Geografia histórica, geografia.Grandes cordilheiras, geografia.Ilhas, geografia.Indústria do Brasil, geografia.Lagos, geografia.Lagos e mares, geografia.Linhas imaginárias, geografia.Mares, geografia.Montanhas e cordilheiras, geografia.Oceanos. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0020-geografia-.",
+   "orcamento_usd": 2.4,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/autoria/geografia.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-criminologia",
+   "area": "criminologia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "em_execucao",
+   "estimativa_usd": 1.291,
+   "execucoes": [
+    {
+     "em": "2026-11-30T00:14:06",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
+   "id": "0020-criminologia-prod",
+   "lote": "lote-0020",
+   "materia": "criminologia",
+   "modo": "assinatura",
+   "objetivo": "100 questões inéditas de criminologia. Tópicos MENOS cobertos primeiro (ids exatos): criminologia.controle_social, criminologia.criminalidade_violencia, criminologia.criminologia_critica_br, criminologia.direitos_humanos_crim, criminologia.escolas_classicas, criminologia.escolas_modernas, criminologia.indicadores, criminologia.metodos, criminologia.objeto_conceitos, criminologia.politica_criminal, criminologia.prevencao, criminologia.sistema_prisional, criminologia.teorias_conflito, criminologia.teorias_consenso, criminologia.teorias_controle, criminologia.vitimologia. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0020-criminologia-.",
+   "orcamento_usd": 2.4,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/autoria/criminologia.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-dir_militar",
+   "area": "dir_militar",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "em_execucao",
+   "estimativa_usd": 1.291,
+   "execucoes": [
+    {
+     "em": "2026-11-30T00:14:06",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
+   "id": "0020-dir_militar-prod",
+   "lote": "lote-0020",
+   "materia": "dir_militar",
+   "modo": "assinatura",
+   "objetivo": "100 questões inéditas de dir_militar. Tópicos MENOS cobertos primeiro (ids exatos): dir_militar.competencia_jm, dir_militar.cpm_crime_teoria, dir_militar.cpm_lei_penal, dir_militar.cpm_parte_especial, dir_militar.cpm_penas, dir_militar.cppm_prisao_recursos, dir_militar.cppm_processo, dir_militar.crime_militar, dir_militar.estatuto_militares, dir_militar.fundamentos_constitucionais, dir_militar.hierarquia_disciplina, dir_militar.instituicoes_militares, dir_militar.ipm, dir_militar.jurisprudencia_militar, dir_militar.justica_militar, dir_militar.regime_disciplinar. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0020-dir_militar-.",
+   "orcamento_usd": 2.4,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/autoria/dir_militar.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-dir_financeiro",
+   "area": "dir_financeiro",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "em_execucao",
+   "estimativa_usd": 1.291,
+   "execucoes": [
+    {
+     "em": "2026-11-30T00:14:06",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
+   "id": "0020-dir_financeiro-prod",
+   "lote": "lote-0020",
+   "materia": "dir_financeiro",
+   "modo": "assinatura",
+   "objetivo": "100 questões inéditas de dir_financeiro. Tópicos MENOS cobertos primeiro (ids exatos): dir_financeiro.atividade_financeira, dir_financeiro.competencia_financeira, dir_financeiro.constituicao_financeira, dir_financeiro.controle_financeiro, dir_financeiro.credito_divida, dir_financeiro.creditos_adicionais, dir_financeiro.despesa_publica, dir_financeiro.federalismo_fiscal, dir_financeiro.jurisprudencia_financeira, dir_financeiro.limites_despesa, dir_financeiro.lrf_endividamento, dir_financeiro.lrf_planejamento, dir_financeiro.lrf_receita_despesa, dir_financeiro.lrf_sancoes, dir_financeiro.orcamento_lei, dir_financeiro.princ_orcamentarios, dir_financeiro.processo_legislativo_orc, dir_financeiro.receita_publica, dir_financeiro.receita_transferencias. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0020-dir_financeiro-.",
+   "orcamento_usd": 2.4,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/autoria/dir_financeiro.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-portugues-prod",
+    "0020-matematica-prod",
+    "0020-fisica-prod",
+    "0020-quimica-prod",
+    "0020-biologia-prod",
+    "0020-historia-prod",
+    "0020-geografia-prod",
+    "0020-criminologia-prod",
+    "0020-dir_militar-prod",
+    "0020-dir_financeiro-prod"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0020-ingest",
+   "lote": "lote-0020",
+   "materia": null,
+   "objetivo": "ingest",
+   "orcamento_usd": 0.0,
+   "prioridade": 5,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "ingest",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-ingest"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0020-dedupe",
+   "lote": "lote-0020",
+   "materia": null,
+   "objetivo": "dedupe",
+   "orcamento_usd": 0.0,
+   "prioridade": 5,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "dedupe",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-dedupe"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0020-blind",
+   "lote": "lote-0020",
+   "materia": null,
+   "objetivo": "blind_export",
+   "orcamento_usd": 0.0,
+   "prioridade": 5,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "blind_export",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "portugues",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0020/resolucao/portugues_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.178,
+   "id": "0020-portugues-cega",
+   "lote": "lote-0020",
+   "materia": "portugues",
+   "objetivo": "resolver cegamente 100 questões de portugues",
+   "orcamento_usd": 1.6,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/resolucao/portugues_0020c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "matematica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0020/resolucao/matematica_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.178,
+   "id": "0020-matematica-cega",
+   "lote": "lote-0020",
+   "materia": "matematica",
+   "objetivo": "resolver cegamente 100 questões de matematica",
+   "orcamento_usd": 1.6,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/resolucao/matematica_0020c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "fisica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0020/resolucao/fisica_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.178,
+   "id": "0020-fisica-cega",
+   "lote": "lote-0020",
+   "materia": "fisica",
+   "objetivo": "resolver cegamente 100 questões de fisica",
+   "orcamento_usd": 1.6,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/resolucao/fisica_0020c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "quimica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0020/resolucao/quimica_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.178,
+   "id": "0020-quimica-cega",
+   "lote": "lote-0020",
+   "materia": "quimica",
+   "objetivo": "resolver cegamente 100 questões de quimica",
+   "orcamento_usd": 1.6,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/resolucao/quimica_0020c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "biologia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0020/resolucao/biologia_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.178,
+   "id": "0020-biologia-cega",
+   "lote": "lote-0020",
+   "materia": "biologia",
+   "objetivo": "resolver cegamente 100 questões de biologia",
+   "orcamento_usd": 1.6,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/resolucao/biologia_0020c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "historia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0020/resolucao/historia_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.178,
+   "id": "0020-historia-cega",
+   "lote": "lote-0020",
+   "materia": "historia",
+   "objetivo": "resolver cegamente 100 questões de historia",
+   "orcamento_usd": 1.6,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/resolucao/historia_0020c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "geografia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0020/resolucao/geografia_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.178,
+   "id": "0020-geografia-cega",
+   "lote": "lote-0020",
+   "materia": "geografia",
+   "objetivo": "resolver cegamente 100 questões de geografia",
+   "orcamento_usd": 1.6,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/resolucao/geografia_0020c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "criminologia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0020/resolucao/criminologia_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.178,
+   "id": "0020-criminologia-cega",
+   "lote": "lote-0020",
+   "materia": "criminologia",
+   "objetivo": "resolver cegamente 100 questões de criminologia",
+   "orcamento_usd": 1.6,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/resolucao/criminologia_0020c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "dir_militar",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0020/resolucao/dir_militar_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.178,
+   "id": "0020-dir_militar-cega",
+   "lote": "lote-0020",
+   "materia": "dir_militar",
+   "objetivo": "resolver cegamente 100 questões de dir_militar",
+   "orcamento_usd": 1.6,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/resolucao/dir_militar_0020c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "dir_financeiro",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0020/resolucao/dir_financeiro_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.178,
+   "id": "0020-dir_financeiro-cega",
+   "lote": "lote-0020",
+   "materia": "dir_financeiro",
+   "objetivo": "resolver cegamente 100 questões de dir_financeiro",
+   "orcamento_usd": 1.6,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/resolucao/dir_financeiro_0020c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-portugues-cega",
+    "0020-matematica-cega",
+    "0020-fisica-cega",
+    "0020-quimica-cega",
+    "0020-biologia-cega",
+    "0020-historia-cega",
+    "0020-geografia-cega",
+    "0020-criminologia-cega",
+    "0020-dir_militar-cega",
+    "0020-dir_financeiro-cega"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0020-ingres",
+   "lote": "lote-0020",
+   "materia": null,
+   "objetivo": "ingest_resolution",
+   "orcamento_usd": 0.0,
+   "prioridade": 5,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "ingest_resolution",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "portugues",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0020/autoria/portugues.jsonl",
+    "tool/content/batches/lote-0020/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.508,
+   "id": "0020-portugues-rev",
+   "lote": "lote-0020",
+   "materia": "portugues",
+   "objetivo": "revisão independente de portugues",
+   "orcamento_usd": 1.69,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/revisao/portugues_0020r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "matematica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0020/autoria/matematica.jsonl",
+    "tool/content/batches/lote-0020/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.508,
+   "id": "0020-matematica-rev",
+   "lote": "lote-0020",
+   "materia": "matematica",
+   "objetivo": "revisão independente de matematica",
+   "orcamento_usd": 1.69,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/revisao/matematica_0020r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "fisica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0020/autoria/fisica.jsonl",
+    "tool/content/batches/lote-0020/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.508,
+   "id": "0020-fisica-rev",
+   "lote": "lote-0020",
+   "materia": "fisica",
+   "objetivo": "revisão independente de fisica",
+   "orcamento_usd": 1.69,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/revisao/fisica_0020r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "quimica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0020/autoria/quimica.jsonl",
+    "tool/content/batches/lote-0020/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.508,
+   "id": "0020-quimica-rev",
+   "lote": "lote-0020",
+   "materia": "quimica",
+   "objetivo": "revisão independente de quimica",
+   "orcamento_usd": 1.69,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/revisao/quimica_0020r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "biologia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0020/autoria/biologia.jsonl",
+    "tool/content/batches/lote-0020/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.508,
+   "id": "0020-biologia-rev",
+   "lote": "lote-0020",
+   "materia": "biologia",
+   "objetivo": "revisão independente de biologia",
+   "orcamento_usd": 1.69,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/revisao/biologia_0020r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "historia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0020/autoria/historia.jsonl",
+    "tool/content/batches/lote-0020/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.508,
+   "id": "0020-historia-rev",
+   "lote": "lote-0020",
+   "materia": "historia",
+   "objetivo": "revisão independente de historia",
+   "orcamento_usd": 1.69,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/revisao/historia_0020r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "geografia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0020/autoria/geografia.jsonl",
+    "tool/content/batches/lote-0020/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.508,
+   "id": "0020-geografia-rev",
+   "lote": "lote-0020",
+   "materia": "geografia",
+   "objetivo": "revisão independente de geografia",
+   "orcamento_usd": 1.69,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/revisao/geografia_0020r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "criminologia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0020/autoria/criminologia.jsonl",
+    "tool/content/batches/lote-0020/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.508,
+   "id": "0020-criminologia-rev",
+   "lote": "lote-0020",
+   "materia": "criminologia",
+   "objetivo": "revisão independente de criminologia",
+   "orcamento_usd": 1.69,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/revisao/criminologia_0020r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "dir_militar",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0020/autoria/dir_militar.jsonl",
+    "tool/content/batches/lote-0020/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.508,
+   "id": "0020-dir_militar-rev",
+   "lote": "lote-0020",
+   "materia": "dir_militar",
+   "objetivo": "revisão independente de dir_militar",
+   "orcamento_usd": 1.69,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/revisao/dir_militar_0020r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "dir_financeiro",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0020/autoria/dir_financeiro.jsonl",
+    "tool/content/batches/lote-0020/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.508,
+   "id": "0020-dir_financeiro-rev",
+   "lote": "lote-0020",
+   "materia": "dir_financeiro",
+   "objetivo": "revisão independente de dir_financeiro",
+   "orcamento_usd": 1.69,
+   "prioridade": 5,
+   "qtd": 100,
+   "saidas": [
+    "tool/content/batches/lote-0020/revisao/dir_financeiro_0020r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-portugues-rev",
+    "0020-matematica-rev",
+    "0020-fisica-rev",
+    "0020-quimica-rev",
+    "0020-biologia-rev",
+    "0020-historia-rev",
+    "0020-geografia-rev",
+    "0020-criminologia-rev",
+    "0020-dir_militar-rev",
+    "0020-dir_financeiro-rev"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0020-ingrev",
+   "lote": "lote-0020",
+   "materia": null,
+   "objetivo": "ingest_review",
+   "orcamento_usd": 0.0,
+   "prioridade": 5,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "ingest_review",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0020-ingrev"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0020-rel",
+   "lote": "lote-0020",
+   "materia": null,
+   "objetivo": "relatorio",
+   "orcamento_usd": 0.0,
+   "prioridade": 5,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
    "tipo": "relatorio",
    "validacao": null
   }

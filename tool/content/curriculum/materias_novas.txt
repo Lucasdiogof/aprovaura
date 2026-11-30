@@ -167,9 +167,60 @@ M|dir_internacional_publico|Direito Internacional Público|Direito|C|incluir-met
 T|fontes_dip|Fontes e tratados|I|
 T|sujeitos_dip|Sujeitos e organizações internacionais|I|
 T|responsabilidade_dip|Responsabilidade internacional do Estado|A|
-M|dir_financeiro|Direito Financeiro|Direito|C|agrupar:afo|-|0|Lei 4.320/64 e LRF tratadas como parte de AFO/Finanças Públicas para não duplicar entidade.||
-M|dir_militar|Direito Militar|Direito|C|adiar|-|0|Nicho (PM/CBM/Forças) com legislação estadual variável; exige fontes por ente. Nenhuma matéria vazia será criada.||
-M|criminologia|Criminologia|Direito|C|adiar|-|0|Cobrada em carreiras policiais/MP; fontes livres insuficientes para meta mínima agora; reavaliar após Penal/Proc. Penal.||
+M|dir_financeiro|Direito Financeiro|Direito|C|incluir|1|500|Atividade financeira do Estado sob a perspectiva jurídico-normativa: constituição financeira, normas gerais, orçamento como lei, receita, despesa, crédito e dívida públicos, responsabilidade fiscal, controle e federalismo fiscal. Distinto de AFO (técnica orçamentária, classificações, ciclo e execução).|Aplicar a CF, a Lei 4.320/64 e a LRF a situações concretas; distinguir competência legislativa e normas gerais; identificar limites e vedações|planalto-cf88,planalto-lei4320,planalto-lrf,planalto-lei10180,tcu-orientacoes,stf-jurisprudencia,bancas-programas
+T|atividade_financeira|Atividade financeira do Estado e Direito Financeiro (conceito, autonomia, fontes)|F|
+T|competencia_financeira|Competência legislativa em matéria financeira e normas gerais (CF art. 24, I e 163)|F|atividade_financeira
+T|constituicao_financeira|Constituição financeira: princípios e vedações orçamentárias (CF arts. 165 a 169)|I|competencia_financeira
+T|orcamento_lei|Natureza jurídica do orçamento e leis orçamentárias (PPA, LDO, LOA)|I|constituicao_financeira
+T|princ_orcamentarios|Princípios orçamentários jurídicos (legalidade, unidade, universalidade, anualidade, exclusividade, não afetação)|F|orcamento_lei
+T|processo_legislativo_orc|Processo legislativo orçamentário e emendas (CF art. 166)|A|orcamento_lei
+T|receita_publica|Receita pública: conceito, classificação e ingressos (Lei 4.320/64)|F|atividade_financeira
+T|receita_transferencias|Repartição de receitas tributárias e transferências (CF arts. 157 a 162)|I|receita_publica
+T|despesa_publica|Despesa pública: estágios, empenho, liquidação e pagamento (Lei 4.320/64)|I|atividade_financeira
+T|creditos_adicionais|Créditos adicionais, restos a pagar e despesas de exercícios anteriores|I|despesa_publica
+T|limites_despesa|Limites e vedações da despesa: regra de ouro, teto de gastos e despesas obrigatórias|A|despesa_publica
+T|credito_divida|Crédito público e dívida pública: conceito, limites e Senado Federal (CF art. 52)|I|atividade_financeira
+T|lrf_planejamento|LRF: planejamento, transparência e instrumentos de gestão fiscal|I|orcamento_lei
+T|lrf_receita_despesa|LRF: renúncia de receita, despesa obrigatória de caráter continuado e despesa com pessoal|A|lrf_planejamento,despesa_publica
+T|lrf_endividamento|LRF: dívida, endividamento, operações de crédito e garantias|A|lrf_planejamento,credito_divida
+T|lrf_sancoes|LRF: sanções, medidas de ajuste e crimes contra as finanças públicas|A|lrf_receita_despesa
+T|controle_financeiro|Controle e fiscalização financeira e orçamentária (CF arts. 70 a 75; Lei 10.180/2001)|I|orcamento_lei
+T|federalismo_fiscal|Federalismo fiscal: autonomia financeira, fundos e cooperação entre entes|A|receita_transferencias
+T|jurisprudencia_financeira|Jurisprudência financeira verificável (STF: orçamento, transferências, limites)|A|controle_financeiro
+M|dir_militar|Direito Militar|Direito|C|incluir|1|450|Direito penal militar e processual penal militar (CPM e CPPM), fundamentos constitucionais e organização das instituições militares, Justiça Militar, hierarquia e disciplina e estatuto dos militares. Base federal (CF, DL 1.001/69, DL 1.002/69, Lei 6.880/80); normas de PM/CBM estaduais só com dossiê de fontes por ente e data_referencia.|Classificar crime militar; aplicar a lei penal militar e a competência da Justiça Militar; distinguir hierarquia, disciplina e regime de direitos e deveres|planalto-cf88,planalto-cpm,planalto-cppm,planalto-lei6880,stf-jurisprudencia,stj-jurisprudencia,stm-jurisprudencia,bancas-programas
+T|fundamentos_constitucionais|Fundamentos constitucionais: Forças Armadas, polícias e bombeiros militares (CF arts. 42, 142 e 144)|F|
+T|instituicoes_militares|Organização das instituições militares federais e estaduais|F|fundamentos_constitucionais
+T|hierarquia_disciplina|Hierarquia e disciplina: conceitos, princípios e fundamentos|F|fundamentos_constitucionais
+T|estatuto_militares|Estatuto dos Militares (Lei 6.880/1980): direitos, deveres, ética e situações|I|hierarquia_disciplina
+T|cpm_lei_penal|CPM: aplicação da lei penal militar no tempo, no espaço e conceito de crime|F|
+T|crime_militar|Crime militar: critérios de definição (CPM art. 9º), militar da ativa e civis|I|cpm_lei_penal
+T|cpm_crime_teoria|CPM: tentativa, concurso de pessoas, excludentes e culpabilidade|I|cpm_lei_penal
+T|cpm_penas|CPM: penas principais e acessórias, medidas de segurança e extinção da punibilidade|I|cpm_crime_teoria
+T|cpm_parte_especial|CPM, parte especial: crimes contra a autoridade, o serviço e o dever militar|A|crime_militar
+T|justica_militar|Justiça Militar da União e estadual: organização e competência (CF arts. 122 a 124 e 125, §§ 3º a 5º)|I|crime_militar
+T|competencia_jm|Competência da Justiça Militar e conflitos com a Justiça comum; crimes dolosos contra a vida|A|justica_militar
+T|ipm|Inquérito policial militar: instauração, encarregado, prazos e arquivamento|I|crime_militar
+T|cppm_processo|CPPM: ação penal militar, denúncia, rito ordinário e instrução|A|ipm
+T|cppm_prisao_recursos|CPPM: prisão em flagrante, prisão preventiva, menagem, recursos e execução|A|cppm_processo
+T|regime_disciplinar|Transgressões e regulamentos disciplinares (federal; entes por dossiê de fontes)|A|hierarquia_disciplina
+T|jurisprudencia_militar|Jurisprudência militar verificável (STF, STJ e STM)|A|competencia_jm
+M|criminologia|Criminologia|Direito|C|incluir|1|400|Objeto, métodos e escolas da criminologia, teorias sociológicas do desvio e da criminalidade, vitimologia, controle social, prevenção, política criminal, sistema prisional, indicadores e direitos humanos. Teorias e autores só com fonte; indicadores com ano-base (Atlas da Violência, Anuário FBSP).|Relacionar teorias a seus pressupostos e críticas; interpretar indicadores de violência com ano-base; distinguir modelos de prevenção e controle|atlas-violencia,bancas-programas
+T|objeto_conceitos|Conceito, objeto e funções da criminologia; relação com Direito Penal e Política Criminal|F|
+T|metodos|Métodos de investigação criminológica (empírico, estatístico, vitimização, cifra oculta)|F|objeto_conceitos
+T|escolas_classicas|Escola Clássica e Escola Positiva: pressupostos e críticas|F|objeto_conceitos
+T|escolas_modernas|Escolas ecléticas e criminologia moderna (Terza Scuola, Defesa Social)|I|escolas_classicas
+T|teorias_consenso|Teorias sociológicas do consenso (Chicago, anomia, associação diferencial, subculturas)|I|escolas_classicas
+T|teorias_conflito|Teorias do conflito e criminologia crítica (rotulação, nova criminologia, abolicionismo)|A|teorias_consenso
+T|teorias_controle|Teorias do controle, escolha racional e criminologia ambiental (janelas quebradas, prevenção situacional)|I|teorias_consenso
+T|criminologia_critica_br|Criminologia crítica, minimalismo penal e garantismo no pensamento brasileiro|A|teorias_conflito
+T|vitimologia|Vitimologia: conceito, classificações de vítima, vitimização primária, secundária e terciária|I|objeto_conceitos
+T|controle_social|Controle social formal e informal e instâncias de controle|F|objeto_conceitos
+T|prevencao|Prevenção criminal: primária, secundária e terciária; prevenção situacional|I|controle_social
+T|politica_criminal|Política criminal e políticas de segurança pública (modelos e legislação)|I|prevencao
+T|criminalidade_violencia|Criminalidade e violência: fenômenos, fatores de risco, homicídios, violência de gênero e letalidade policial|I|metodos
+T|sistema_prisional|Sistema prisional: execução penal, população carcerária, ADPF 347 e estado de coisas inconstitucional|I|politica_criminal
+T|indicadores|Indicadores de criminalidade: taxas, cifra oculta, vitimização e leitura de séries (com ano-base)|A|metodos,criminalidade_violencia
+T|direitos_humanos_crim|Direitos humanos e criminologia: tortura, garantias e justiça restaurativa|I|politica_criminal
 M|adm_geral|Administração Geral|Gestão|C|incluir|1|650|Teorias, funções administrativas, estrutura organizacional, liderança, cultura.|Relacionar teorias a práticas|bancas-programas
 T|teorias_administrativas|Teorias da administração|F|
 T|planejamento_estrategico|Planejamento e estratégia|I|
