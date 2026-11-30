@@ -33,6 +33,8 @@ Restrições: nada em produção, nada publicado, nenhum push, nenhuma chamada d
 - Documento: `docs/PRIVACIDADE_COMPARTILHAMENTO_PROFESSOR.md`. Minutas legais sincronizadas (não publicadas).
 
 ## Login Google e Apple (30/11/2026) — implementado localmente, NÃO homologado
+- **Homologado na Web em produção (30/11, conta Oblivion, leitura do banco):** cadastro Google concluído; nome e usuário persistidos; identidade Google verificada; 1 conta (sem duplicatas de conta ou usuário); aceite da política vigente (`privacy 2026-09-28`, origem signup); vínculo com a professora (`SAMPROF`, origem signup) com histórico registrado; cadastro social marcado como concluído. Sem teste grátis (modelo comercial desativado, como esperado).
+- **Ainda NÃO homologado:** exibição de nome/usuário em Minha conta (conferir na tela), criar senha (conta sem senha, correto até criar), Google Android/iOS, portal, Apple (desativada).
 
 - Foco do app: só questões, alternativas, gabaritos e explicações (sem aulas/flashcards/trilhas). Expansão de conteúdo encerrada (9.259 aptas).
 - Implementado: "Continuar com Google/Apple" em Entrar e Criar conta (Android, iOS e Web; nativo Apple/iOS e Google/Android, OAuth PKCE nos demais), vinculação segura ao mesmo `user.id`, "Contas conectadas" em Minha conta, cancelamento sem travar, deep link `com.lucasdiogof.aprovaura://login-callback`, pt/en/es, tema claro/escuro. Compila em Web e Android (debug); iOS não compilável neste Windows.
