@@ -1,0 +1,299 @@
+[
+ {
+  "id": "01af0a55-d39a-7bcd-c741-711f18761ad3",
+  "prompt": "Quantos anagramas distintos podem ser formados com as letras da palavra ARARA?",
+  "options": [
+   "60",
+   "120",
+   "20",
+   "10"
+  ],
+  "correct_index": 3,
+  "explanation": "Há 5 letras, com A repetida 3 vezes e R repetida 2 vezes: 5!/(3!·2!) = 120/12 = 10. O valor 120 é 5!, que trataria as letras como todas diferentes; 20 divide apenas por 3! e esquece o fator 2! de R (5!/3! = 20, valor próprio de outra palavra); 60 divide só por 2!, esquecendo a repetição da letra A.",
+  "en": {
+   "prompt": "How many distinct anagrams can be formed with the letters of the word ARARA?",
+   "options": [
+    "60",
+    "120",
+    "20",
+    "10"
+   ],
+   "explanation": "There are 5 letters, with A repeated 3 times and R repeated 2 times: 5!/(3!·2!) = 120/12 = 10. The value 120 is 5!, which would treat the letters as all different; 20 divides only by 3! and forgets the factor 2! for R (5!/3! = 20, the value for a different word); 60 divides only by 2!, forgetting the repetition of the letter B."
+  },
+  "es": {
+   "prompt": "¿Cuántos anagramas distintos se pueden formar con las letras de la palabra ARARA?",
+   "options": [
+    "60",
+    "120",
+    "20",
+    "10"
+   ],
+   "explanation": "Hay 5 letras, con A repetida 3 veces y R repetida 2 veces: 5!/(3!·2!) = 120/12 = 10. El valor 120 es 5!, que trataría las letras como todas diferentes; 20 divide solo entre 3! y olvida el factor 2! de R (5!/3! = 20, valor propio de otra palabra); 60 divide solo entre 2!, olvidando la repetición de la letra B."
+  },
+  "pt_hash": "3237fc510e8d9d46"
+ },
+ {
+  "id": "3bd94a60-2abb-5700-f8eb-ca0858f48d8c",
+  "prompt": "A comunicação entre dois neurônios ocorre na sinapse. Na sinapse química, o impulso nervoso do primeiro neurônio é transmitido ao segundo por meio de",
+  "options": [
+   "neurotransmissores liberados na fenda sináptica.",
+   "anticorpos produzidos pelo neurônio que recebe o sinal.",
+   "fusão direta das membranas dos dois neurônios, sem espaço entre elas.",
+   "hormônios lançados na corrente sanguínea para todo o corpo."
+  ],
+  "correct_index": 0,
+  "explanation": "Na sinapse química, o neurônio pré-sináptico libera neurotransmissores na fenda sináptica, que se ligam a receptores do neurônio seguinte. A opção «fusão direta das membranas dos dois neurônios, sem espaço entre elas» descreve algo diferente, pois há um espaço (fenda) entre os neurônios. A opção «hormônios lançados na corrente sanguínea para todo o corpo» descreve a ação hormonal, que é mais lenta e difusa. A opção «anticorpos produzidos pelo neurônio que recebe o sinal» está errada porque anticorpos pertencem ao sistema imunológico e não mediam a sinapse.",
+  "en": {
+   "prompt": "Communication between two neurons takes place at the synapse. At a chemical synapse, the nerve impulse from the first neuron is transmitted to the second by means of",
+   "options": [
+    "neurotransmitters released into the synaptic cleft.",
+    "antibodies produced by the neuron that receives the signal.",
+    "direct fusion of the membranes of the two neurons, with no space between them.",
+    "hormones released into the bloodstream throughout the body."
+   ],
+   "explanation": "At a chemical synapse, the presynaptic neuron releases neurotransmitters into the synaptic cleft, which bind to receptors on the next neuron. Option C describes something different, since there is a space (cleft) between the neurons. C describes hormonal action, which is slower and more diffuse. D is wrong because antibodies belong to the immune system and do not mediate the synapse."
+  },
+  "es": {
+   "prompt": "La comunicación entre dos neuronas ocurre en la sinapsis. En la sinapsis química, el impulso nervioso de la primera neurona se transmite a la segunda por medio de",
+   "options": [
+    "neurotransmisores liberados en la hendidura sináptica.",
+    "anticuerpos producidos por la neurona que recibe la señal.",
+    "fusión directa de las membranas de las dos neuronas, sin espacio entre ellas.",
+    "hormonas lanzadas a la corriente sanguínea para todo el cuerpo."
+   ],
+   "explanation": "En la sinapsis química, la neurona presináptica libera neurotransmisores en la hendidura sináptica, que se unen a receptores de la neurona siguiente. La alternativa C describe algo diferente, pues hay un espacio (hendidura) entre las neuronas. La C describe la acción hormonal, que es más lenta y difusa. La D es incorrecta porque los anticuerpos pertenecen al sistema inmunológico y no median la sinapsis."
+  },
+  "pt_hash": "b46dcce0767d2f5f"
+ },
+ {
+  "id": "5d602af0-3d15-f948-8c4c-93a08254d7cc",
+  "prompt": "Sejam A = {1, 2, 3, 4, 5, 6} e B = {2, 4, 6, 8}. Quantos elementos tem a diferença simétrica (A − B) ∪ (B − A)?",
+  "options": [
+   "4",
+   "7",
+   "10",
+   "3"
+  ],
+  "correct_index": 0,
+  "explanation": "A − B = {1, 3, 5} e B − A = {8}; a união tem 4 elementos. O valor 3 é a quantidade de elementos da interseção; 7 é a da união A ∪ B; 10 é a soma n(A) + n(B), que conta duas vezes os elementos comuns (2, 4 e 6).",
+  "en": {
+   "prompt": "Let A = {1, 2, 3, 4, 5, 6} and B = {2, 4, 6, 8}. How many elements does the symmetric difference (A − B) ∪ (B − A) have?",
+   "options": [
+    "4",
+    "7",
+    "10",
+    "3"
+   ],
+   "explanation": "A − B = {1, 3, 5} and B − A = {8}; the union has 4 elements. The value 3 is the number of elements in the intersection; 7 is that of the union A ∪ B; 10 is the sum n(D) + n(A), which counts the common elements (2, 4, and 6) twice."
+  },
+  "es": {
+   "prompt": "Sean A = {1, 2, 3, 4, 5, 6} y B = {2, 4, 6, 8}. ¿Cuántos elementos tiene la diferencia simétrica (A − B) ∪ (B − A)?",
+   "options": [
+    "4",
+    "7",
+    "10",
+    "3"
+   ],
+   "explanation": "A − B = {1, 3, 5} y B − A = {8}; la unión tiene 4 elementos. El valor 3 es la cantidad de elementos de la intersección; 7 es la de la unión A ∪ B; 10 es la suma n(D) + n(A), que cuenta dos veces los elementos comunes (2, 4 y 6)."
+  },
+  "pt_hash": "55b48387b2c3f5d4"
+ },
+ {
+  "id": "789fdb4d-7756-989c-0660-2e979b8f4516",
+  "prompt": "Diante de uma situação de perigo, uma pessoa sente o coração acelerar, as pupilas dilatarem e a respiração ficar mais rápida. Essas respostas são comandadas principalmente pela divisão do sistema nervoso autônomo chamada",
+  "options": [
+   "entérica, que controla apenas os movimentos e as secreções do tubo digestório.",
+   "parassimpática, que prepara o organismo para o descanso e a digestão.",
+   "somática, que controla de forma voluntária os músculos esqueléticos.",
+   "simpática, que prepara o organismo para situações de alerta e luta ou fuga."
+  ],
+  "correct_index": 3,
+  "explanation": "A divisão simpática do sistema autônomo acelera o coração, dilata as pupilas e aumenta a frequência respiratória, preparando o corpo para reagir ao perigo. A opção «parassimpática, que prepara o organismo para o descanso e a digestão» descreve a parassimpática, que reduz os batimentos e favorece a digestão e o repouso. A opção «somática, que controla de forma voluntária os músculos esqueléticos» é a divisão somática, voluntária, e as respostas descritas são involuntárias. A opção «entérica, que controla apenas os movimentos e as secreções do tubo…» cita a divisão entérica, restrita ao tubo digestório, que não comanda coração, pupilas nem respiração.",
+  "en": {
+   "prompt": "In a dangerous situation, a person feels the heart speed up, the pupils dilate, and breathing become faster. These responses are mainly commanded by the division of the autonomic nervous system called the",
+   "options": [
+    "enteric, which controls only the movements and secretions of the digestive tract.",
+    "parasympathetic, which prepares the body for rest and digestion.",
+    "somatic, which voluntarily controls the skeletal muscles.",
+    "sympathetic, which prepares the body for situations of alert and fight or flight."
+   ],
+   "explanation": "The sympathetic division of the autonomic system speeds up the heart, dilates the pupils, and increases the respiratory rate, preparing the body to react to danger. Option B describes the parasympathetic division, which lowers the heart rate and favors digestion and rest. C is the somatic division, which is voluntary, and the responses described are involuntary. D mentions the enteric division, restricted to the digestive tract, which does not command the heart, pupils, or breathing."
+  },
+  "es": {
+   "prompt": "Ante una situación de peligro, una persona siente que el corazón se acelera, las pupilas se dilatan y la respiración se vuelve más rápida. Esas respuestas son comandadas principalmente por la división del sistema nervioso autónomo llamada",
+   "options": [
+    "entérica, que controla solamente los movimientos y las secreciones del tubo digestivo.",
+    "parasimpática, que prepara al organismo para el descanso y la digestión.",
+    "somática, que controla de forma voluntaria los músculos esqueléticos.",
+    "simpática, que prepara al organismo para situaciones de alerta y lucha o huida."
+   ],
+   "explanation": "La división simpática del sistema autónomo acelera el corazón, dilata las pupilas y aumenta la frecuencia respiratoria, preparando al cuerpo para reaccionar ante el peligro. La alternativa B describe la parasimpática, que reduce los latidos y favorece la digestión y el reposo. La C es la división somática, voluntaria, y las respuestas descritas son involuntarias. La D menciona la división entérica, restringida al tubo digestivo, que no comanda el corazón, las pupilas ni la respiración."
+  },
+  "pt_hash": "99bc961551a8ac2f"
+ },
+ {
+  "id": "96e615f0-9857-d41d-2edc-35d5af00e9c7",
+  "prompt": "No cinema, o enquadramento que mostra apenas o rosto de um personagem, destacando suas emoções, é chamado de",
+  "options": [
+   "plano-sequência",
+   "plano americano",
+   "close-up (primeiríssimo plano)",
+   "plano geral"
+  ],
+  "correct_index": 2,
+  "explanation": "Resposta correta («close-up (primeiríssimo plano)»): close-up enquadra o rosto, enfatizando expressões. Por que as demais estão erradas: «plano geral»: mostra o ambiente amplo. «plano americano»: enquadra o personagem da cabeça aos joelhos. «plano-sequência»: refere-se à duração, sem corte.",
+  "en": {
+   "prompt": "In cinema, the shot that shows only a character's face, highlighting their emotions, is called",
+   "options": [
+    "long take",
+    "medium shot (American shot)",
+    "close-up (very tight shot)",
+    "wide shot"
+   ],
+   "explanation": "Answer D: the close-up frames the face, emphasizing expressions. Why the others are wrong: A) shows the broad setting. B) frames the character from head to knees. C) refers to duration, with no cut."
+  },
+  "es": {
+   "prompt": "En el cine, el encuadre que muestra solo el rostro de un personaje, destacando sus emociones, se llama",
+   "options": [
+    "plano secuencia",
+    "plano americano",
+    "close-up (primerísimo primer plano)",
+    "plano general"
+   ],
+   "explanation": "Clave D: el close-up encuadra el rostro, enfatizando las expresiones. Por qué las demás están equivocadas: A) muestra el ambiente amplio. B) encuadra al personaje de la cabeza a las rodillas. C) se refiere a la duración, sin corte."
+  },
+  "pt_hash": "1fafb9151c99be50"
+ },
+ {
+  "id": "9c9fc4a4-168f-734e-0ba6-974ae5af019f",
+  "prompt": "No Brasil, o tombamento de um bem cultural tem como finalidade principal",
+  "options": [
+   "congelar o valor de mercado do bem para evitar a especulação.",
+   "proibir qualquer visitação ao bem para garantir a sua conservação.",
+   "transferir obrigatoriamente a propriedade do bem para o poder público.",
+   "evitar a destruição ou a descaracterização do bem, preservando seu valor."
+  ],
+  "correct_index": 3,
+  "explanation": "Resposta correta («evitar a destruição ou a descaracterização do bem, preservando seu…»): o tombamento protege bens de valor histórico, artístico ou cultural; o proprietário mantém a posse. Por que as demais estão erradas: «transferir obrigatoriamente a propriedade do bem para o poder público»: o tombamento não transfere a propriedade. «proibir qualquer visitação ao bem para garantir a sua conservação»: não proíbe visitação; restringe alterações. «congelar o valor de mercado do bem para evitar a especulação»: a finalidade é preservação, não controle de preço.",
+  "en": {
+   "prompt": "In Brazil, the main purpose of the tombamento (heritage listing) of a cultural asset is",
+   "options": [
+    "to freeze the market value of the asset to prevent speculation.",
+    "to prohibit any visitation to the asset in order to ensure its conservation.",
+    "to mandatorily transfer ownership of the asset to the government.",
+    "to prevent the destruction or alteration of the character of the asset, preserving its value."
+   ],
+   "explanation": "Answer key A: tombamento protects assets of historical, artistic, or cultural value; the owner keeps possession. Why the others are wrong: B) tombamento does not transfer ownership. C) it does not prohibit visitation; it restricts alterations. D) the purpose is preservation, not price control."
+  },
+  "es": {
+   "prompt": "En Brasil, el tombamento de un bien cultural tiene como finalidad principal",
+   "options": [
+    "congelar el valor de mercado del bien para evitar la especulación.",
+    "prohibir cualquier visita al bien para garantizar su conservación.",
+    "transferir obligatoriamente la propiedad del bien al poder público.",
+    "evitar la destrucción o la desnaturalización del bien, preservando su valor."
+   ],
+   "explanation": "Clave A: el tombamento protege bienes de valor histórico, artístico o cultural; el propietario conserva la posesión. Por qué las demás son incorrectas: B) el tombamento no transfiere la propiedad. C) no prohíbe la visita; restringe las alteraciones. D) la finalidad es la preservación, no el control de precios."
+  },
+  "pt_hash": "7a698f2f7c56b684"
+ },
+ {
+  "id": "ebe616f5-140f-9c0f-3af1-23ec97a796e2",
+  "prompt": "Uma pessoa encosta a mão em uma panela quente e a retira imediatamente, antes mesmo de sentir a dor. Esse tipo de resposta rápida e involuntária é chamado de ato reflexo. Em um ato reflexo simples, a resposta é elaborada principalmente",
+  "options": [
+   "pelo hipotálamo, que libera hormônios para contrair o músculo.",
+   "pelo córtex cerebral, após a pessoa decidir conscientemente retirar a mão.",
+   "pelo cerebelo, responsável pelo planejamento dos movimentos voluntários.",
+   "pela medula espinal, sem necessidade de passar pela decisão consciente do cérebro."
+  ],
+  "correct_index": 3,
+  "explanation": "No ato reflexo simples, o neurônio sensitivo leva o estímulo à medula espinal, onde um neurônio de associação ativa o neurônio motor, que gera a resposta; a sensação de dor chega ao cérebro depois. A opção «pelo córtex cerebral, após a pessoa decidir conscientemente retirar a…» descreve um ato voluntário. A opção «pelo cerebelo, responsável pelo planejamento dos movimentos…» atribui ao cerebelo funções de coordenação e equilíbrio, não de reflexo simples. A opção «pelo hipotálamo, que libera hormônios para contrair o músculo» confunde com o controle hormonal, que é mais lento.",
+  "en": {
+   "prompt": "A person touches a hot pan and pulls the hand away immediately, even before feeling the pain. This type of fast, involuntary response is called a reflex act. In a simple reflex act, the response is mainly produced",
+   "options": [
+    "by the hypothalamus, which releases hormones to contract the muscle.",
+    "by the cerebral cortex, after the person consciously decides to withdraw the hand.",
+    "by the cerebellum, responsible for planning voluntary movements.",
+    "by the spinal cord, without needing to pass through the brain's conscious decision."
+   ],
+   "explanation": "In the simple reflex act, the sensory neuron carries the stimulus to the spinal cord, where an association neuron activates the motor neuron, which generates the response; the sensation of pain reaches the brain afterward. Option B describes a voluntary act. B attributes to the cerebellum functions of coordination and balance, not of simple reflex. C confuses it with hormonal control, which is slower."
+  },
+  "es": {
+   "prompt": "Una persona apoya la mano en una olla caliente y la retira de inmediato, incluso antes de sentir el dolor. Este tipo de respuesta rápida e involuntaria se llama acto reflejo. En un acto reflejo simple, la respuesta es elaborada principalmente",
+   "options": [
+    "por el hipotálamo, que libera hormonas para contraer el músculo.",
+    "por la corteza cerebral, después de que la persona decide conscientemente retirar la mano.",
+    "por el cerebelo, responsable de la planificación de los movimientos voluntarios.",
+    "por la médula espinal, sin necesidad de pasar por la decisión consciente del cerebro."
+   ],
+   "explanation": "En el acto reflejo simple, la neurona sensitiva lleva el estímulo a la médula espinal, donde una neurona de asociación activa la neurona motora, que genera la respuesta; la sensación de dolor llega al cerebro después. La alternativa B describe un acto voluntario. La B atribuye al cerebelo funciones de coordinación y equilibrio, no de reflejo simple. La C confunde con el control hormonal, que es más lento."
+  },
+  "pt_hash": "364dc0c3d88a31ad"
+ },
+ {
+  "id": "f189bc8a-3725-5ba6-4607-45dca027a122",
+  "prompt": "O sistema nervoso humano é dividido em sistema nervoso central (SNC) e sistema nervoso periférico (SNP). Quais estruturas formam o SNC?",
+  "options": [
+   "O encéfalo e a medula espinal.",
+   "Os nervos e os gânglios espalhados pelo corpo.",
+   "Os nervos cranianos e os nervos espinais.",
+   "Apenas o cérebro e o cerebelo."
+  ],
+  "correct_index": 0,
+  "explanation": "O SNC é formado pelo encéfalo (cérebro, cerebelo e tronco encefálico) e pela medula espinal. A opção «Os nervos e os gânglios espalhados pelo corpo» descreve o SNP, formado por nervos e gânglios. A opção «Apenas o cérebro e o cerebelo» é incompleta, pois deixa de fora o tronco encefálico e a medula. A opção «Os nervos cranianos e os nervos espinais» também cita estruturas do SNP, já que os nervos cranianos e espinais ligam o SNC ao corpo.",
+  "en": {
+   "prompt": "The human nervous system is divided into the central nervous system (CNS) and the peripheral nervous system (PNS). Which structures form the CNS?",
+   "options": [
+    "The brain and the spinal cord.",
+    "The nerves and the ganglia spread throughout the body.",
+    "The cranial nerves and the spinal nerves.",
+    "Only the cerebrum and the cerebellum."
+   ],
+   "explanation": "The CNS is formed by the brain (cerebrum, cerebellum, and brainstem) and the spinal cord. Option B describes the PNS, formed by nerves and ganglia. C is incomplete, since it leaves out the brainstem and the cord. D also cites structures of the PNS, since the cranial and spinal nerves connect the CNS to the body."
+  },
+  "es": {
+   "prompt": "El sistema nervioso humano se divide en sistema nervioso central (SNC) y sistema nervioso periférico (SNP). ¿Qué estructuras forman el SNC?",
+   "options": [
+    "El encéfalo y la médula espinal.",
+    "Los nervios y los ganglios distribuidos por el cuerpo.",
+    "Los nervios craneales y los nervios espinales.",
+    "Solo el cerebro y el cerebelo."
+   ],
+   "explanation": "El SNC está formado por el encéfalo (cerebro, cerebelo y tronco encefálico) y por la médula espinal. La alternativa B describe el SNP, formado por nervios y ganglios. La C es incompleta, pues deja fuera el tronco encefálico y la médula. La D también cita estructuras del SNP, ya que los nervios craneales y espinales conectan el SNC con el cuerpo."
+  },
+  "pt_hash": "321dc66aa7f557f3"
+ },
+ {
+  "id": "f50dc22c-ecd2-6cb4-e284-7f2d544ea84e",
+  "prompt": "O neurônio é a célula básica do sistema nervoso. Em sua estrutura típica, os dendritos e o axônio têm funções diferentes na transmissão do impulso nervoso. Qual alternativa descreve corretamente essas funções?",
+  "options": [
+   "Os dendritos recebem estímulos e o axônio conduz o impulso para outras células.",
+   "Os dendritos e o axônio apenas sustentam o neurônio, sem conduzir impulsos.",
+   "Os dendritos conduzem o impulso para longe do corpo celular e o axônio o recebe.",
+   "Os dendritos produzem hormônios e o axônio armazena nutrientes."
+  ],
+  "correct_index": 0,
+  "explanation": "Os dendritos são prolongamentos que recebem estímulos de outras células e levam o impulso ao corpo celular; o axônio conduz o impulso para longe, até outras células. A opção «Os dendritos produzem hormônios e o axônio armazena nutrientes» atribui funções endócrinas e de reserva que não são as principais deles. A opção «Os dendritos conduzem o impulso para longe do corpo celular e o…» inverte as funções. A opção «Os dendritos e o axônio apenas sustentam o neurônio, sem conduzir…» é falsa, pois ambos participam diretamente da condução do impulso.",
+  "en": {
+   "prompt": "The neuron is the basic cell of the nervous system. In its typical structure, the dendrites and the axon have different functions in the transmission of the nerve impulse. Which option correctly describes these functions?",
+   "options": [
+    "The dendrites receive stimuli and the axon conducts the impulse to other cells.",
+    "The dendrites and the axon only support the neuron, without conducting impulses.",
+    "The dendrites conduct the impulse away from the cell body and the axon receives it.",
+    "The dendrites produce hormones and the axon stores nutrients."
+   ],
+   "explanation": "Dendrites are extensions that receive stimuli from other cells and carry the impulse to the cell body; the axon conducts the impulse away, to other cells. Option D attributes to them endocrine and storage functions that are not their main ones. B inverts the functions. C is false, since both take direct part in conducting the impulse."
+  },
+  "es": {
+   "prompt": "La neurona es la célula básica del sistema nervioso. En su estructura típica, las dendritas y el axón tienen funciones diferentes en la transmisión del impulso nervioso. ¿Qué alternativa describe correctamente esas funciones?",
+   "options": [
+    "Las dendritas reciben estímulos y el axón conduce el impulso hacia otras células.",
+    "Las dendritas y el axón solo sostienen la neurona, sin conducir impulsos.",
+    "Las dendritas conducen el impulso lejos del cuerpo celular y el axón lo recibe.",
+    "Las dendritas producen hormonas y el axón almacena nutrientes."
+   ],
+   "explanation": "Las dendritas son prolongaciones que reciben estímulos de otras células y llevan el impulso al cuerpo celular; el axón conduce el impulso hacia afuera, hasta otras células. La alternativa D atribuye funciones endocrinas y de reserva que no son las principales de ellos. La B invierte las funciones. La C es falsa, pues ambos participan directamente en la conducción del impulso."
+  },
+  "pt_hash": "2b11ca635b805dff"
+ }
+]

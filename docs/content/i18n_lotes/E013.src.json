@@ -1,0 +1,1553 @@
+[
+ {
+  "id": "f82bf984-a5e5-4863-a8c2-c497b0e9d430",
+  "prompt": "Um indivíduo com genótipo \"Aa\" para determinada característica é classificado como:",
+  "options": [
+   "Heterozigoto",
+   "Homozigoto recessivo",
+   "Homozigoto dominante",
+   "Sem qualquer classificação genética possível"
+  ],
+  "correct_index": 0,
+  "explanation": "Genótipo com alelos diferentes, como Aa, caracteriza um indivíduo heterozigoto. Homozigoto é o que tem alelos iguais: AA, no caso do dominante, e aa, no do recessivo. Todo genótipo pode ser classificado, então não faz sentido dizer que não há classificação possível.",
+  "en": {
+   "prompt": "An individual with the genotype \"Aa\" for a given characteristic is classified as:",
+   "options": [
+    "Heterozygous",
+    "Homozygous recessive",
+    "Homozygous dominant",
+    "With no possible genetic classification"
+   ],
+   "explanation": "The combination of different alleles (\"A\" and \"a\") characterizes a heterozygote."
+  },
+  "es": {
+   "prompt": "Un individuo con genotipo \"Aa\" para una característica determinada se clasifica como:",
+   "options": [
+    "Heterocigoto",
+    "Homocigoto recesivo",
+    "Homocigoto dominante",
+    "Sin ninguna clasificación genética posible"
+   ],
+   "explanation": "La combinación de alelos diferentes (\"A\" y \"a\") caracteriza a un heterocigoto."
+  },
+  "pt_hash": "59893ae5c07ad63e"
+ },
+ {
+  "id": "f83eddb3-2933-4452-b38a-3541b2f2da94",
+  "prompt": "Ao lançar uma moeda honesta, qual é a probabilidade de sair \"cara\"?",
+  "options": [
+   "1/4",
+   "1/3",
+   "1",
+   "1/2"
+  ],
+  "correct_index": 3,
+  "explanation": "Uma moeda honesta tem dois resultados possíveis, cara e coroa, igualmente prováveis. A probabilidade de cara é 1 caso favorável em 2 possíveis, ou seja, 1/2. O valor 1 indicaria certeza, e 1/3 e 1/4 corresponderiam a um número maior de resultados possíveis, o que não é o caso.",
+  "en": {
+   "prompt": "When you toss a fair coin, what is the probability of getting \"heads\"?",
+   "options": [
+    "1/4",
+    "1/3",
+    "1",
+    "1/2"
+   ],
+   "explanation": "There are two equally likely outcomes: heads or tails."
+  },
+  "es": {
+   "prompt": "Al lanzar una moneda equilibrada, ¿cuál es la probabilidad de que salga \"cara\"?",
+   "options": [
+    "1/4",
+    "1/3",
+    "1",
+    "1/2"
+   ],
+   "explanation": "Hay dos posibilidades igualmente probables: cara o cruz."
+  },
+  "pt_hash": "29eba78ef0a39589"
+ },
+ {
+  "id": "f85bb7df-d5fb-4d0c-a74c-8b3202ce5cff",
+  "prompt": "Em uma característica de dominância completa, um indivíduo heterozigoto (Aa) apresenta fenótipo:",
+  "options": [
+   "Intermediário entre os dois homozigotos",
+   "Idêntico ao do homozigoto dominante (AA)",
+   "Completamente imprevisível",
+   "Idêntico ao do homozigoto recessivo (aa)"
+  ],
+  "correct_index": 1,
+  "explanation": "Na dominância completa, o alelo dominante se expressa totalmente mesmo em dose única, então o heterozigoto Aa tem o mesmo fenótipo do homozigoto dominante AA. Um fenótipo intermediário ocorreria na dominância incompleta. O fenótipo também não é idêntico ao do recessivo aa, pois o alelo recessivo fica mascarado, nem imprevisível, já que segue regra genética conhecida.",
+  "en": {
+   "prompt": "For a characteristic with complete dominance, a heterozygous individual (Aa) has a phenotype that is:",
+   "options": [
+    "Intermediate between the two homozygotes",
+    "Identical to that of the homozygous dominant (AA)",
+    "Completely unpredictable",
+    "Identical to that of the homozygous recessive (aa)"
+   ],
+   "explanation": "With complete dominance, the dominant allele is fully expressed even in heterozygosity."
+  },
+  "es": {
+   "prompt": "En una característica de dominancia completa, un individuo heterocigoto (Aa) presenta un fenotipo:",
+   "options": [
+    "Intermedio entre los dos homocigotos",
+    "Idéntico al del homocigoto dominante (AA)",
+    "Completamente imprevisible",
+    "Idéntico al del homocigoto recesivo (aa)"
+   ],
+   "explanation": "En la dominancia completa, el alelo dominante se expresa totalmente incluso en heterocigosis."
+  },
+  "pt_hash": "ad68da84d1e04fdd"
+ },
+ {
+  "id": "f8629cd7-d51a-58c8-a78c-65d4699ff94c",
+  "prompt": "A repetição da mesma palavra ou expressão no início de versos sucessivos é chamada de:",
+  "options": [
+   "Metonímia",
+   "Anáfora",
+   "Onomatopeia",
+   "Eufemismo"
+  ],
+  "correct_index": 1,
+  "explanation": "A repetição intencional da mesma palavra ou expressão no início de versos ou segmentos sucessivos é a anáfora. A metonímia troca um termo por outro relacionado, a onomatopeia imita sons e o eufemismo suaviza uma ideia desagradável, nenhuma delas baseada em repetição no início dos versos.",
+  "en": {
+   "prompt": "Repeating the same word or phrase at the beginning of successive lines is called:",
+   "options": [
+    "Metonymy",
+    "Anaphora",
+    "Onomatopoeia",
+    "Euphemism"
+   ],
+   "explanation": "Anaphora is the intentional repetition of words or phrases at the beginning of successive segments."
+  },
+  "es": {
+   "prompt": "La repetición de la misma palabra o expresión al comienzo de versos sucesivos se llama:",
+   "options": [
+    "Metonimia",
+    "Anáfora",
+    "Onomatopeya",
+    "Eufemismo"
+   ],
+   "explanation": "La anáfora es la repetición intencional de palabras o expresiones al comienzo de segmentos sucesivos."
+  },
+  "pt_hash": "4b840dc102c243cb"
+ },
+ {
+  "id": "f88f0690-9716-49fb-8bf4-81f6903b8e6c",
+  "prompt": "O Mar Vermelho separa a Península Arábica de qual continente?",
+  "options": [
+   "América",
+   "Europa",
+   "África",
+   "Oceania"
+  ],
+  "correct_index": 2,
+  "explanation": "O Mar Vermelho separa a Península Arábica da África e é uma importante rota marítima que liga o Mediterrâneo ao Oceano Índico via Canal de Suez. América, Europa e Oceania não são vizinhas desse mar nesse sentido.",
+  "en": {
+   "prompt": "The Red Sea separates the Arabian Peninsula from which continent?",
+   "options": [
+    "America",
+    "Europe",
+    "Africa",
+    "Oceania"
+   ],
+   "explanation": "It is an important sea route linking the Mediterranean to the Indian Ocean via the Suez Canal."
+  },
+  "es": {
+   "prompt": "El mar Rojo separa la península arábiga de ¿qué continente?",
+   "options": [
+    "América",
+    "Europa",
+    "África",
+    "Oceanía"
+   ],
+   "explanation": "Es una importante ruta marítima que une el Mediterráneo con el océano Índico a través del canal de Suez."
+  },
+  "pt_hash": "8c437c9f97ffd156"
+ },
+ {
+  "id": "f898129d-675f-49af-97a1-aa863363927a",
+  "prompt": "O Planalto Central brasileiro está localizado principalmente em qual região?",
+  "options": [
+   "Nordeste",
+   "Centro-Oeste",
+   "Sul",
+   "Sudeste"
+  ],
+  "correct_index": 1,
+  "explanation": "O Planalto Central abrange boa parte da região Centro-Oeste, incluindo o Distrito Federal. Nordeste, Sul e Sudeste têm outros tipos de relevo e não são a localização principal desse planalto.",
+  "en": {
+   "prompt": "The Brazilian Central Plateau is located mainly in which region?",
+   "options": [
+    "Northeast",
+    "Center-West",
+    "South",
+    "Southeast"
+   ],
+   "explanation": "The Central Plateau covers much of the Center-West region, including the Federal District."
+  },
+  "es": {
+   "prompt": "¿En qué región se ubica principalmente la Meseta Central brasileña?",
+   "options": [
+    "Nordeste",
+    "Centro-Oeste",
+    "Sur",
+    "Sudeste"
+   ],
+   "explanation": "La Meseta Central abarca buena parte de la región Centro-Oeste, incluido el Distrito Federal."
+  },
+  "pt_hash": "037f1a14179e8eb0"
+ },
+ {
+  "id": "f8eb88cf-5c67-5c8b-999d-fa9269f24376",
+  "prompt": "Complete: \"The report was accurate; ___, it was released too late to help.\" (contraste entre orações)",
+  "options": [
+   "therefore",
+   "because",
+   "however",
+   "so that"
+  ],
+  "correct_index": 2,
+  "explanation": "A segunda parte da frase traz uma ideia oposta à primeira: o relatório estava correto, mas foi divulgado tarde demais. \"However\" é o conectivo de contraste adequado. \"Therefore\" e \"so that\" indicam consequência ou finalidade, e \"because\" indica causa, sentidos que não expressam oposição.",
+  "en": {
+   "prompt": "Complete: \"The report was accurate; ___, it was released too late to help.\" (contrast between clauses)",
+   "options": [
+    "therefore",
+    "because",
+    "however",
+    "so that"
+   ],
+   "explanation": "\"However\" is used to introduce a contrast between two independent clauses."
+  },
+  "es": {
+   "prompt": "Completa: \"The report was accurate; ___, it was released too late to help.\" (contraste entre oraciones)",
+   "options": [
+    "therefore",
+    "because",
+    "however",
+    "so that"
+   ],
+   "explanation": "\"However\" se usa para introducir una idea de contraste entre dos oraciones independientes."
+  },
+  "pt_hash": "8215e327d6010b26"
+ },
+ {
+  "id": "f90f952c-51d2-5507-a3f0-affb859bb464",
+  "prompt": "Leia: \"The mayor's office declined to comment on the allegations, but sources close to the investigation say charges may be filed within weeks.\" O que se pode inferir sobre a posição da prefeitura no texto?",
+  "options": [
+   "A prefeitura confirmou publicamente as acusações",
+   "A prefeitura não quis se pronunciar oficialmente sobre as acusações",
+   "A prefeitura negou totalmente as acusações",
+   "A prefeitura pediu desculpas publicamente"
+  ],
+  "correct_index": 1,
+  "explanation": "A expressão \"declined to comment\" mostra que a prefeitura recusou-se a se pronunciar oficialmente sobre as acusações. Ela não as confirmou nem negou, e também não pediu desculpas, pois o texto não registra nenhuma dessas atitudes.",
+  "en": {
+   "prompt": "Read: \"The mayor's office declined to comment on the allegations, but sources close to the investigation say charges may be filed within weeks.\" What can be inferred about the mayor's office position in the text?",
+   "options": [
+    "The mayor's office publicly confirmed the allegations",
+    "The mayor's office chose not to make an official statement about the allegations",
+    "The mayor's office completely denied the allegations",
+    "The mayor's office publicly apologized"
+   ],
+   "explanation": "\"Declined to comment\" indicates the mayor's office chose not to make an official statement."
+  },
+  "es": {
+   "prompt": "Lee: \"The mayor's office declined to comment on the allegations, but sources close to the investigation say charges may be filed within weeks.\" ¿Qué se puede inferir sobre la postura de la alcaldía en el texto?",
+   "options": [
+    "La alcaldía confirmó públicamente las acusaciones",
+    "La alcaldía optó por no pronunciarse oficialmente sobre las acusaciones",
+    "La alcaldía negó totalmente las acusaciones",
+    "La alcaldía se disculpó públicamente"
+   ],
+   "explanation": "\"Declined to comment\" indica que la alcaldía optó por no pronunciarse oficialmente."
+  },
+  "pt_hash": "22b255925edd5a1d"
+ },
+ {
+  "id": "f9648190-7c3d-4c7a-a591-54a7bf58f4d5",
+  "prompt": "Os capilares sanguíneos são caracterizados por serem:",
+  "options": [
+   "Os maiores vasos sanguíneos do corpo",
+   "Vasos extremamente finos, com paredes de apenas uma célula de espessura",
+   "Estruturas exclusivamente musculares, sem qualquer função de troca",
+   "Idênticos às artérias em estrutura e função"
+  ],
+  "correct_index": 1,
+  "explanation": "Os capilares são os vasos mais finos do corpo, com parede formada por uma única camada de células, o que facilita as trocas de gases e nutrientes entre o sangue e os tecidos. Não são os maiores vasos, e sim os menores. Também têm função de troca e diferem das artérias, que têm paredes mais espessas e musculares e conduzem sangue do coração.",
+  "en": {
+   "prompt": "Blood capillaries are characterized by being:",
+   "options": [
+    "The largest blood vessels in the body",
+    "Extremely thin vessels, with walls only one cell thick",
+    "Purely muscular structures, with no exchange function",
+    "Identical to arteries in structure and function"
+   ],
+   "explanation": "Capillaries have very thin walls, made of a single layer of cells, which makes exchanges easier."
+  },
+  "es": {
+   "prompt": "Los capilares sanguíneos se caracterizan por ser:",
+   "options": [
+    "Los vasos sanguíneos más grandes del cuerpo",
+    "Vasos extremadamente finos, con paredes de una sola célula de espesor",
+    "Estructuras exclusivamente musculares, sin ninguna función de intercambio",
+    "Idénticos a las arterias en estructura y función"
+   ],
+   "explanation": "Los capilares tienen paredes muy finas, formadas por una sola capa de células, lo que facilita los intercambios."
+  },
+  "pt_hash": "99d1918967ed1f57"
+ },
+ {
+  "id": "f99b0f88-04bb-4c9c-8733-7ad933bda331",
+  "prompt": "A indústria de base (ou de bens de produção) caracteriza-se por:",
+  "options": [
+   "Referir-se apenas ao artesanato",
+   "Produzir bens de consumo final, como alimentos",
+   "Não utilizar matéria-prima",
+   "Produzir máquinas e insumos para outras indústrias (ex.: siderurgia)"
+  ],
+  "correct_index": 3,
+  "explanation": "A indústria de base, ou de bens de produção, produz máquinas, equipamentos e insumos usados por outras indústrias, como o aço da siderurgia. Os alimentos são bens de consumo final, o artesanato é outra forma de produção, e toda indústria utiliza matéria-prima, então dizer que não a utiliza está errado.",
+  "en": {
+   "prompt": "Basic industry (or capital goods industry) is characterized by:",
+   "options": [
+    "Referring only to handicrafts",
+    "Producing final consumer goods, such as food",
+    "Not using raw materials",
+    "Producing machines and inputs for other industries (e.g., steelmaking)"
+   ],
+   "explanation": "Basic industry supplies machines, equipment and inputs (such as steel) used by other industries."
+  },
+  "es": {
+   "prompt": "La industria de base (o de bienes de producción) se caracteriza por:",
+   "options": [
+    "Referirse solo a la artesanía",
+    "Producir bienes de consumo final, como alimentos",
+    "No utilizar materia prima",
+    "Producir máquinas e insumos para otras industrias (ej.: siderurgia)"
+   ],
+   "explanation": "La industria de base suministra máquinas, equipos e insumos (como el acero) que usan otras industrias."
+  },
+  "pt_hash": "e1fad75a8a3c0e08"
+ },
+ {
+  "id": "f9f4b944-6b28-5b19-8c95-631de68de772",
+  "prompt": "Complete a frase: \"She usually ___ to work by bus.\" (Simple Present)",
+  "options": [
+   "go",
+   "went",
+   "goes",
+   "going"
+  ],
+  "correct_index": 2,
+  "explanation": "No Simple Present, o sujeito \"she\" está na terceira pessoa do singular, e o verbo recebe \"-s\" (ou \"-es\"), por isso \"goes\". \"Go\" é a forma usada com I, you, we e they, \"went\" é passado e \"going\" não pode ser usado sozinho como verbo principal nessa frase.",
+  "en": {
+   "prompt": "Complete the sentence: \"She usually ___ to work by bus.\" (Simple Present)",
+   "options": [
+    "go",
+    "went",
+    "goes",
+    "going"
+   ],
+   "explanation": "The subject \"she\" (3rd person singular) in Simple Present requires \"-s\": \"goes\"."
+  },
+  "es": {
+   "prompt": "Completa la frase: \"She usually ___ to work by bus.\" (Simple Present)",
+   "options": [
+    "go",
+    "went",
+    "goes",
+    "going"
+   ],
+   "explanation": "El sujeto \"she\" (3ª persona del singular) en Simple Present exige \"-s\": \"goes\"."
+  },
+  "pt_hash": "97f1b404c24fc4b7"
+ },
+ {
+  "id": "fa2770fa-c5f0-47c2-9deb-1ea2bf3ded45",
+  "prompt": "Qual é a fórmula do termo geral de uma PA?",
+  "options": [
+   "aₙ = a₁ + n × r",
+   "aₙ = a₁ × rⁿ⁻¹",
+   "aₙ = a₁ + (n-1) × r",
+   "aₙ = a₁ / r"
+  ],
+  "correct_index": 2,
+  "explanation": "Em uma PA, cada termo é obtido somando a razão ao anterior. Do primeiro termo ao n-ésimo, a razão é somada (n − 1) vezes, daí aₙ = a₁ + (n − 1) × r. A versão com n × r erra por uma razão (daria o termo seguinte), a expressão com potência de r é o termo geral de uma PG, e a divisão por r não descreve uma PA.",
+  "en": {
+   "prompt": "What is the formula for the general term of an AP?",
+   "options": [
+    "aₙ = a₁ + n × r",
+    "aₙ = a₁ × rⁿ⁻¹",
+    "aₙ = a₁ + (n-1) × r",
+    "aₙ = a₁ / r"
+   ],
+   "explanation": "Where a₁ is the first term, r is the common difference and n is the position of the term."
+  },
+  "es": {
+   "prompt": "¿Cuál es la fórmula del término general de una PA?",
+   "options": [
+    "aₙ = a₁ + n × r",
+    "aₙ = a₁ × rⁿ⁻¹",
+    "aₙ = a₁ + (n-1) × r",
+    "aₙ = a₁ / r"
+   ],
+   "explanation": "Donde a₁ es el primer término, r es la diferencia y n es la posición del término."
+  },
+  "pt_hash": "a70104430d8aa22f"
+ },
+ {
+  "id": "fa64dbd9-bda4-4f20-8f19-06d2af5ee6d2",
+  "prompt": "O glicerol (glicerina), um álcool com três hidroxilas (triálcool), é amplamente utilizado em:",
+  "options": [
+   "Fabricação de vidros",
+   "Produção de gases nobres",
+   "Cosméticos e produtos de higiene, por suas propriedades hidratantes",
+   "Combustíveis automotivos exclusivamente"
+  ],
+  "correct_index": 2,
+  "explanation": "O glicerol tem três hidroxilas, o que o torna capaz de reter umidade. Por essa propriedade hidratante, é muito usado em cosméticos e produtos de higiene, como cremes e sabonetes. Ele não é usado para produzir gases nobres nem é um combustível automotivo exclusivo, e a fabricação de vidros não é a aplicação ligada às propriedades do glicerol destacadas na questão.",
+  "en": {
+   "prompt": "Glycerol (glycerin), an alcohol with three hydroxyl groups (a triol), is widely used in:",
+   "options": [
+    "Glassmaking",
+    "Producing noble gases",
+    "Cosmetics and hygiene products, for its moisturizing properties",
+    "Car fuels exclusively"
+   ],
+   "explanation": "Glycerol is valued for its ability to retain moisture and is widely used in creams and soaps."
+  },
+  "es": {
+   "prompt": "El glicerol (glicerina), un alcohol con tres hidroxilos (trialcohol), se usa ampliamente en:",
+   "options": [
+    "La fabricación de vidrio",
+    "La producción de gases nobles",
+    "Cosméticos y productos de higiene, por sus propiedades hidratantes",
+    "Combustibles para autos exclusivamente"
+   ],
+   "explanation": "El glicerol se valora por su capacidad de retener humedad y se usa mucho en cremas y jabones."
+  },
+  "pt_hash": "98621e81694ffc84"
+ },
+ {
+  "id": "fa67ed1a-20a6-56dc-9050-211942ce72bf",
+  "prompt": "As instalações com realidade virtual (VR), cada vez mais presentes em exposições de arte, permitem:",
+  "options": [
+   "Uma experiência imersiva, em que o espectador interage com ambientes simulados",
+   "Apenas a observação passiva e distante de uma obra fixa",
+   "Exclusivamente a leitura de textos sobre a obra",
+   "A eliminação total de qualquer interação"
+  ],
+  "correct_index": 0,
+  "explanation": "As instalações com realidade virtual criam ambientes simulados nos quais o espectador interage, o que produz uma experiência imersiva. Por isso não se limitam à observação passiva e distante de uma obra fixa, nem à leitura de textos sobre a obra. Também não eliminam a interação, já que ela é justamente uma das características desse tipo de obra.",
+  "en": {
+   "prompt": "Virtual reality (VR) installations, increasingly present in art exhibitions, allow:",
+   "options": [
+    "An immersive experience, in which the viewer interacts with simulated environments",
+    "Only passive, distant observation of a fixed work",
+    "Exclusively reading texts about the work",
+    "The total elimination of any interaction"
+   ],
+   "explanation": "Virtual reality installations allow an immersive experience, in which the viewer interacts with simulated environments."
+  },
+  "es": {
+   "prompt": "Las instalaciones con realidad virtual (VR), cada vez más presentes en exposiciones de arte, permiten:",
+   "options": [
+    "Una experiencia inmersiva, en la que el espectador interactúa con ambientes simulados",
+    "Solo la observación pasiva y distante de una obra fija",
+    "Exclusivamente la lectura de textos sobre la obra",
+    "La eliminación total de cualquier interacción"
+   ],
+   "explanation": "Las instalaciones con realidad virtual permiten una experiencia inmersiva, en la que el espectador interactúa con ambientes simulados."
+  },
+  "pt_hash": "54c71b005f90e346"
+ },
+ {
+  "id": "fa723ce3-515f-595f-b2ca-f2af98f294f6",
+  "prompt": "O neoliberalismo, que ganhou força a partir dos anos 1980, defende:",
+  "options": [
+   "Menor intervenção do Estado na economia, privatizações e abertura de mercados",
+   "Estatização de todas as empresas",
+   "Aumento dos gastos públicos sem limites",
+   "Fim do comércio internacional"
+  ],
+  "correct_index": 0,
+  "explanation": "O neoliberalismo defende menor intervenção do Estado na economia, privatizações e abertura de mercados, e governos como os de Thatcher e Reagan aplicaram políticas de redução do Estado e desregulamentação. Estatizar todas as empresas, aumentar gastos públicos sem limites e acabar com o comércio internacional contrariam essa proposta.",
+  "en": {
+   "prompt": "Neoliberalism, which gained strength from the 1980s on, advocates:",
+   "options": [
+    "Less State intervention in the economy, privatization and open markets",
+    "Nationalization of all companies",
+    "Unlimited growth in public spending",
+    "The end of international trade"
+   ],
+   "explanation": "Governments such as Thatcher's and Reagan's applied policies of shrinking the State and deregulation."
+  },
+  "es": {
+   "prompt": "El neoliberalismo, que ganó fuerza a partir de los años 1980, defiende:",
+   "options": [
+    "Menor intervención del Estado en la economía, privatizaciones y apertura de mercados",
+    "La estatización de todas las empresas",
+    "El aumento ilimitado del gasto público",
+    "El fin del comercio internacional"
+   ],
+   "explanation": "Gobiernos como los de Thatcher y Reagan aplicaron políticas de reducción del Estado y desregulación."
+  },
+  "pt_hash": "ea84c2e1556c79ca"
+ },
+ {
+  "id": "fa9e1d8c-f5c6-5399-9ab9-6f78ea281700",
+  "prompt": "Aristóteles foi aluno de:",
+  "options": [
+   "Sócrates",
+   "Tales",
+   "Platão",
+   "Heráclito"
+  ],
+  "correct_index": 2,
+  "explanation": "Aristóteles foi aluno de Platão: estudou por cerca de 20 anos na Academia e depois fundou sua própria escola, o Liceu. Sócrates foi mestre de Platão, e Tales e Heráclito foram filósofos anteriores, que não foram seus professores.",
+  "en": {
+   "prompt": "Aristotle was a student of:",
+   "options": [
+    "Socrates",
+    "Thales",
+    "Plato",
+    "Heraclitus"
+   ],
+   "explanation": "Aristotle studied for about 20 years at Plato's Academy and later founded his own school, the Lyceum."
+  },
+  "es": {
+   "prompt": "Aristóteles fue alumno de:",
+   "options": [
+    "Sócrates",
+    "Tales",
+    "Platón",
+    "Heráclito"
+   ],
+   "explanation": "Aristóteles estudió unos 20 años en la Academia de Platón y luego fundó su propia escuela, el Liceo."
+  },
+  "pt_hash": "170401bd592b54d1"
+ },
+ {
+  "id": "fadac20a-e7d4-5bb7-bff4-7ad48642bd2a",
+  "prompt": "Uma característica do Realismo é:",
+  "options": [
+   "A análise crítica da sociedade e do comportamento humano, com personagens complexas",
+   "A idealização da mulher e do herói",
+   "A fuga da realidade para o passado medieval",
+   "A valorização do nacionalismo ufanista"
+  ],
+  "correct_index": 0,
+  "explanation": "O Realismo reage ao Romantismo analisando criticamente a sociedade burguesa e o comportamento humano, com personagens complexas e retrato objetivo. A idealização da mulher e do herói, a fuga para o passado medieval e o nacionalismo ufanista são traços românticos, justamente os que o Realismo rejeita.",
+  "en": {
+   "prompt": "A characteristic of Realism is:",
+   "options": [
+    "Critical analysis of society and human behavior, with complex characters",
+    "Idealization of women and heroes",
+    "Escape from reality into the medieval past",
+    "Praise of boastful nationalism"
+   ],
+   "explanation": "Realism reacts against Romanticism, portraying bourgeois society in an objective and critical way."
+  },
+  "es": {
+   "prompt": "Una característica del Realismo es:",
+   "options": [
+    "El análisis crítico de la sociedad y del comportamiento humano, con personajes complejos",
+    "La idealización de la mujer y del héroe",
+    "La huida de la realidad hacia el pasado medieval",
+    "La valoración del nacionalismo patriotero"
+   ],
+   "explanation": "El Realismo reacciona contra el Romanticismo, retratando la sociedad burguesa de modo objetivo y crítico."
+  },
+  "pt_hash": "26e481863a016dc0"
+ },
+ {
+  "id": "fb10e26f-5f2c-4818-85cc-63d94099bf29",
+  "prompt": "Qual é o valor de x na equação 2x = 10?",
+  "options": [
+   "20",
+   "10",
+   "5",
+   "2"
+  ],
+  "correct_index": 2,
+  "explanation": "Para isolar x em 2x = 10, divida os dois lados por 2: x = 10 ÷ 2 = 5. Verificando: 2 · 5 = 10. O valor 20 resultaria de multiplicar em vez de dividir, 10 seria o próprio resultado de 2x, e 2 é o coeficiente de x.",
+  "en": {
+   "prompt": "What is the value of x in the equation 2x = 10?",
+   "options": [
+    "20",
+    "10",
+    "5",
+    "2"
+   ],
+   "explanation": "x = 10 ÷ 2 = 5."
+  },
+  "es": {
+   "prompt": "¿Cuál es el valor de x en la ecuación 2x = 10?",
+   "options": [
+    "20",
+    "10",
+    "5",
+    "2"
+   ],
+   "explanation": "x = 10 ÷ 2 = 5."
+  },
+  "pt_hash": "09ab1d1dfe7727c3"
+ },
+ {
+  "id": "fb21410f-5918-4a6e-ba45-f94aca56ab60",
+  "prompt": "Uma região metropolitana pode ser definida como:",
+  "options": [
+   "Uma cidade sem relação com as vizinhas",
+   "Uma área exclusivamente rural",
+   "Um conjunto de municípios integrados em torno de uma metrópole",
+   "Um único município isolado no interior"
+  ],
+  "correct_index": 2,
+  "explanation": "Região metropolitana reúne municípios integrados funcionalmente ao redor de uma cidade-polo, a metrópole. Cidade sem relação com as vizinhas, área exclusivamente rural e município isolado no interior contrariam a ideia de integração entre vários municípios.",
+  "en": {
+   "prompt": "A metropolitan region can be defined as:",
+   "options": [
+    "A city with no connection to its neighbors",
+    "An exclusively rural area",
+    "A group of municipalities integrated around a metropolis",
+    "A single isolated municipality in the interior"
+   ],
+   "explanation": "A metropolitan region brings together municipalities functionally integrated around a central city (the metropolis)."
+  },
+  "es": {
+   "prompt": "Una región metropolitana puede definirse como:",
+   "options": [
+    "Una ciudad sin relación con las vecinas",
+    "Un área exclusivamente rural",
+    "Un conjunto de municipios integrados en torno a una metrópoli",
+    "Un único municipio aislado en el interior"
+   ],
+   "explanation": "La región metropolitana reúne municipios integrados funcionalmente en torno a una ciudad polo (metrópoli)."
+  },
+  "pt_hash": "179cf750bdb0fbd5"
+ },
+ {
+  "id": "fb91061b-3bc1-5e0f-be8e-505dc5af61c6",
+  "prompt": "A obra de artistas contemporâneos como Adriana Varejão frequentemente aborda temas relacionados a:",
+  "options": [
+   "História colonial, corpo e identidade brasileira",
+   "Exclusivamente paisagens naturais sem crítica",
+   "Apenas temas abstratos geométricos sem significado",
+   "Culinária regional apenas"
+  ],
+  "correct_index": 0,
+  "explanation": "A obra de Adriana Varejão frequentemente aborda a história colonial, o corpo e a identidade brasileira. Por isso não se resume a paisagens naturais sem crítica nem a temas abstratos geométricos sem significado, e também não trata apenas de culinária regional, já que sua produção dialoga com questões históricas e sociais.",
+  "en": {
+   "prompt": "The work of contemporary artists such as Adriana Varejão often addresses themes related to:",
+   "options": [
+    "Colonial history, the body and Brazilian identity",
+    "Exclusively natural landscapes without any criticism",
+    "Only abstract geometric themes with no meaning",
+    "Only regional cuisine"
+   ],
+   "explanation": "Adriana Varejão's work often addresses colonial history, the body and Brazilian identity."
+  },
+  "es": {
+   "prompt": "La obra de artistas contemporáneos como Adriana Varejão frecuentemente aborda temas relacionados con:",
+   "options": [
+    "La historia colonial, el cuerpo y la identidad brasileña",
+    "Exclusivamente paisajes naturales sin ninguna crítica",
+    "Solo temas abstractos geométricos sin significado",
+    "Solo gastronomía regional"
+   ],
+   "explanation": "La obra de Adriana Varejão frecuentemente aborda la historia colonial, el cuerpo y la identidad brasileña."
+  },
+  "pt_hash": "99a3cc153e30406b"
+ },
+ {
+  "id": "fba8f0dd-bc06-5570-912d-4de979d8f688",
+  "prompt": "No mesmo cartaz \"¡LIQUIDACIÓN DE VERANO! 50% de descuento en zapatos. Solo este fin de semana. Tienda del centro.\", em qual loja a promoção acontece?",
+  "options": [
+   "Em qualquer loja da rede",
+   "Somente on-line",
+   "Na loja do shopping",
+   "Na loja do centro"
+  ],
+  "correct_index": 3,
+  "explanation": "O cartaz informa que a liquidação é na \"Tienda del centro\", isto é, na loja do centro. Ele não menciona qualquer loja da rede, venda somente on-line nem loja de shopping. Em scanning, procura-se justamente a informação específica pedida, neste caso o local.",
+  "en": {
+   "prompt": "In the same poster \"¡LIQUIDACIÓN DE VERANO! 50% de descuento en zapatos. Solo este fin de semana. Tienda del centro.\", which store is having the sale?",
+   "options": [
+    "Any store in the chain",
+    "Online only",
+    "The mall store",
+    "The downtown store"
+   ],
+   "explanation": "\"Tienda del centro\" means the store located in the city center."
+  },
+  "es": {
+   "prompt": "En el mismo cartel \"¡LIQUIDACIÓN DE VERANO! 50% de descuento en zapatos. Solo este fin de semana. Tienda del centro.\", ¿en qué tienda ocurre la promoción?",
+   "options": [
+    "En cualquier tienda de la cadena",
+    "Solo en línea",
+    "En la tienda del centro comercial",
+    "En la tienda del centro"
+   ],
+   "explanation": "\"Tienda del centro\" significa la tienda ubicada en el centro de la ciudad."
+  },
+  "pt_hash": "ab0e7dd11fb41b6e"
+ },
+ {
+  "id": "fbaa9217-24d3-5a13-8461-1f663c329864",
+  "prompt": "O Parnasianismo defendia a \"arte pela arte\", valorizando principalmente:",
+  "options": [
+   "A linguagem coloquial e o verso livre",
+   "A perfeição formal, com métrica rigorosa e rimas ricas",
+   "A crítica social engajada",
+   "A expressão do inconsciente"
+  ],
+  "correct_index": 1,
+  "explanation": "O Parnasianismo, que defendia a arte pela arte, valorizava a perfeição formal, com métrica rigorosa e rimas ricas, vocabulário culto e temas universais, como em Olavo Bilac. A linguagem coloquial e o verso livre são marcas modernistas, a crítica social engajada é mais própria de outras correntes, e a expressão do inconsciente aproxima-se do Simbolismo.",
+  "en": {
+   "prompt": "Parnassianism advocated \"art for art's sake\", mainly valuing:",
+   "options": [
+    "Colloquial language and free verse",
+    "Formal perfection, with strict meter and rich rhymes",
+    "Committed social criticism",
+    "The expression of the unconscious"
+   ],
+   "explanation": "Poets such as Olavo Bilac sought rigorous form and universal themes, with erudite vocabulary."
+  },
+  "es": {
+   "prompt": "El Parnasianismo defendía el \"arte por el arte\", valorando principalmente:",
+   "options": [
+    "El lenguaje coloquial y el verso libre",
+    "La perfección formal, con métrica rigurosa y rimas ricas",
+    "La crítica social comprometida",
+    "La expresión del inconsciente"
+   ],
+   "explanation": "Poetas como Olavo Bilac buscaban el rigor de la forma y temas universales, con vocabulario culto."
+  },
+  "pt_hash": "eec5c21d4f8b2a03"
+ },
+ {
+  "id": "fbcef643-2be5-4df5-b522-13ba9fbeba94",
+  "prompt": "O dióxido de carbono (CO₂), um óxido amplamente conhecido, é classificado como um óxido:",
+  "options": [
+   "Anfótero, exclusivamente",
+   "Ácido, pois reage com água formando um ácido",
+   "Neutro, sem qualquer reatividade",
+   "Básico, pois reage com água formando uma base forte"
+  ],
+  "correct_index": 1,
+  "explanation": "O CO₂ reage com a água formando ácido carbônico (H₂CO₃), por isso é classificado como óxido ácido. Não é neutro sem reatividade, pois justamente reage com a água, e não forma uma base, então não é básico. Também não é anfótero, categoria dos óxidos que reagem tanto com ácidos quanto com bases, o que não é o comportamento típico do CO₂.",
+  "en": {
+   "prompt": "Carbon dioxide (CO₂), a well-known oxide, is classified as an oxide that is:",
+   "options": [
+    "Amphoteric, exclusively",
+    "Acidic, because it reacts with water to form an acid",
+    "Neutral, with no reactivity at all",
+    "Basic, because it reacts with water to form a strong base"
+   ],
+   "explanation": "CO₂ reacts with water to form carbonic acid (H₂CO₃), so it is classified as an acidic oxide."
+  },
+  "es": {
+   "prompt": "El dióxido de carbono (CO₂), un óxido muy conocido, se clasifica como un óxido:",
+   "options": [
+    "Anfótero, exclusivamente",
+    "Ácido, pues reacciona con el agua formando un ácido",
+    "Neutro, sin ninguna reactividad",
+    "Básico, pues reacciona con el agua formando una base fuerte"
+   ],
+   "explanation": "El CO₂ reacciona con el agua formando ácido carbónico (H₂CO₃), por lo que se clasifica como óxido ácido."
+  },
+  "pt_hash": "59b861fc6c02f8e4"
+ },
+ {
+  "id": "fc0e0437-e8cb-5d92-9961-1868d5fcbc01",
+  "prompt": "Qual opção completa a combinação usual em inglês \"___ a decision\" (tomar uma decisão)?",
+  "options": [
+   "put",
+   "do",
+   "make",
+   "take up"
+  ],
+  "correct_index": 2,
+  "explanation": "Em inglês, a combinação usual (collocation) é \"make a decision\", com o verbo \"make\" para decisões. As outras opções não formam a expressão natural: \"do a decision\" não é usado, \"put a decision\" não tem esse sentido e \"take up\" significa começar uma atividade ou ocupar espaço.",
+  "en": {
+   "prompt": "Which option completes the common collocation: \"___ a decision\"?",
+   "options": [
+    "put",
+    "do",
+    "make",
+    "take up"
+   ],
+   "explanation": "The standard collocation is \"make a decision\"."
+  },
+  "es": {
+   "prompt": "¿Qué opción completa la colocación habitual en inglés: \"___ a decision\"?",
+   "options": [
+    "put",
+    "do",
+    "make",
+    "take up"
+   ],
+   "explanation": "La colocación habitual en inglés es \"make a decision\"."
+  },
+  "pt_hash": "ecab6b09be57813b"
+ },
+ {
+  "id": "fc33c557-7d6f-42df-b869-faf16d1eea89",
+  "prompt": "As aminas apresentam caráter básico devido à presença de:",
+  "options": [
+   "Um par de elétrons não compartilhado no átomo de nitrogênio",
+   "Uma carga elétrica positiva permanente",
+   "Um grupo carboxila em sua estrutura",
+   "Nenhuma característica relacionada ao nitrogênio"
+  ],
+  "correct_index": 0,
+  "explanation": "O nitrogênio das aminas possui um par de elétrons não compartilhado, capaz de receber um próton (H⁺), e é isso que confere caráter básico a elas. O grupo carboxila é típico dos ácidos carboxílicos e dá caráter ácido, não básico. A presença de uma carga positiva permanente não explica a basicidade, e o nitrogênio é justamente o átomo responsável por esse comportamento.",
+  "en": {
+   "prompt": "Amines are basic because of the presence of:",
+   "options": [
+    "A lone (unshared) pair of electrons on the nitrogen atom",
+    "A permanent positive electric charge",
+    "A carboxyl group in their structure",
+    "No characteristic related to nitrogen"
+   ],
+   "explanation": "The lone pair of electrons on the nitrogen allows amines to act as bases, accepting protons (H⁺)."
+  },
+  "es": {
+   "prompt": "Las aminas tienen carácter básico debido a la presencia de:",
+   "options": [
+    "Un par de electrones no compartido en el átomo de nitrógeno",
+    "Una carga eléctrica positiva permanente",
+    "Un grupo carboxilo en su estructura",
+    "Ninguna característica relacionada con el nitrógeno"
+   ],
+   "explanation": "El par de electrones libre del nitrógeno permite que las aminas actúen como bases, aceptando protones (H⁺)."
+  },
+  "pt_hash": "dc6a5b559d73ab14"
+ },
+ {
+  "id": "fc8333c3-353e-4e2a-8239-78e6260d1f0a",
+  "prompt": "Uma corrente marítima quente, como a do Golfo, costuma ter qual efeito sobre o clima das regiões costeiras próximas?",
+  "options": [
+   "Provoca formação de desertos",
+   "Torna o clima mais seco e frio",
+   "Não influência o clima local",
+   "Aumenta a umidade e ameniza a temperatura"
+  ],
+  "correct_index": 3,
+  "explanation": "Correntes quentes aquecem e umedecem o ar, tornando o clima costeiro mais úmido e ameno, como no caso da corrente do Golfo. Formar desertos ou deixar o clima mais seco e frio são efeitos associados a outras situações, e afirmar que não influenciam o clima local ignora o efeito que a temperatura da água tem sobre o ar.",
+  "en": {
+   "prompt": "What effect does a warm ocean current, such as the Gulf Stream, usually have on the climate of nearby coastal regions?",
+   "options": [
+    "It causes deserts to form",
+    "It makes the climate drier and colder",
+    "It does not influence the local climate",
+    "It increases humidity and moderates temperature"
+   ],
+   "explanation": "Warm currents heat and moisten the air, making the coastal climate more humid and mild."
+  },
+  "es": {
+   "prompt": "Una corriente marina cálida, como la del Golfo, suele tener ¿qué efecto sobre el clima de las regiones costeras cercanas?",
+   "options": [
+    "Provoca la formación de desiertos",
+    "Vuelve el clima más seco y frío",
+    "No influye en el clima local",
+    "Aumenta la humedad y suaviza la temperatura"
+   ],
+   "explanation": "Las corrientes cálidas calientan y humedecen el aire, lo que hace el clima costero más húmedo y suave."
+  },
+  "pt_hash": "c4326b1d379112b8"
+ },
+ {
+  "id": "fc99ee7d-2ded-432c-8a6d-82d9a7facad7",
+  "prompt": "Leia: \"A loja informou que a promoção de aniversário será válida de 10 a 20 de outubro, com descontos de até 40% em produtos selecionados.\" Segundo o texto, até quando será válida a promoção?",
+  "options": [
+   "Até 10 de outubro",
+   "Até 20 de outubro",
+   "Até 30 de outubro",
+   "O texto não menciona uma data final"
+  ],
+  "correct_index": 1,
+  "explanation": "O texto informa que a promoção é válida de 10 a 20 de outubro, de modo que a data final é 20 de outubro. O dia 10 é o início do período, e 30 de outubro não aparece no texto, que traz, sim, uma data final.",
+  "en": {
+   "prompt": "Read: \"The store announced that its anniversary sale will run from October 10 to 20, with discounts of up to 40% on selected products.\" According to the text, until when is the sale valid?",
+   "options": [
+    "Until October 10",
+    "Until October 20",
+    "Until October 30",
+    "The text does not mention an end date"
+   ],
+   "explanation": "The text explicitly states the period of the sale, from October 10 to 20."
+  },
+  "es": {
+   "prompt": "Lee: \"La tienda informó que la promoción de aniversario será válida del 10 al 20 de octubre, con descuentos de hasta el 40% en productos seleccionados.\" Según el texto, ¿hasta cuándo será válida la promoción?",
+   "options": [
+    "Hasta el 10 de octubre",
+    "Hasta el 20 de octubre",
+    "Hasta el 30 de octubre",
+    "El texto no menciona una fecha final"
+   ],
+   "explanation": "El texto informa explícitamente el período de la promoción, del 10 al 20 de octubre."
+  },
+  "pt_hash": "7347aad041f8da28"
+ },
+ {
+  "id": "fcac50d8-4383-4f0b-866e-fb604e3aff9b",
+  "prompt": "O fenótipo de um organismo corresponde a:",
+  "options": [
+   "A sequência de DNA de um único gene, independentemente de sua expressão",
+   "As características observáveis, resultantes da interação entre o genótipo e o ambiente",
+   "A constituição genética do indivíduo para um ou mais loci",
+   "O conjunto de alelos herdados, sem influência do ambiente sobre a expressão"
+  ],
+  "correct_index": 1,
+  "explanation": "O fenótipo corresponde às características observáveis do organismo, que resultam da interação entre o genótipo e o ambiente. A constituição genética para um ou mais loci e o conjunto de alelos herdados definem o genótipo, não o fenótipo. Da mesma forma, a sequência de DNA de um gene, independentemente de sua expressão, também é genótipo, e o ambiente pode, sim, influenciar a expressão.",
+  "en": {
+   "prompt": "An organism's phenotype corresponds to:",
+   "options": [
+    "The DNA sequence of a single gene, regardless of its expression",
+    "Its observable characteristics, resulting from the interaction between genotype and environment",
+    "The individual's genetic constitution at one or more loci",
+    "The set of inherited alleles, without environmental influence on expression"
+   ],
+   "explanation": "The phenotype is the visible expression of characteristics, influenced by genes and the environment."
+  },
+  "es": {
+   "prompt": "El fenotipo de un organismo corresponde a:",
+   "options": [
+    "La secuencia de ADN de un solo gen, independientemente de su expresión",
+    "Las características observables, resultantes de la interacción entre el genotipo y el ambiente",
+    "La constitución genética del individuo para uno o más loci",
+    "El conjunto de alelos heredados, sin influencia ambiental sobre la expresión"
+   ],
+   "explanation": "El fenotipo es la manifestación visible de las características, influida por los genes y por el ambiente."
+  },
+  "pt_hash": "3825c686ba62c8b1"
+ },
+ {
+  "id": "fd172da5-7a27-437b-be0f-4a8b00b5fe82",
+  "prompt": "Qual é o valor numérico do polinômio x² + 2x + 1 quando x = 2?",
+  "options": [
+   "7",
+   "11",
+   "5",
+   "9"
+  ],
+  "correct_index": 3,
+  "explanation": "Basta substituir x por 2: 2² + 2 · 2 + 1 = 4 + 4 + 1 = 9. Esse polinômio também é o quadrado perfeito (x + 1)², e (2 + 1)² = 9, o que confirma o resultado. Os valores 5, 7 e 11 não resultam dessa substituição.",
+  "en": {
+   "prompt": "What is the value of the polynomial x² + 2x + 1 when x = 2?",
+   "options": [
+    "7",
+    "11",
+    "5",
+    "9"
+   ],
+   "explanation": "2² + 2×2 + 1 = 4 + 4 + 1 = 9."
+  },
+  "es": {
+   "prompt": "¿Cuál es el valor numérico del polinomio x² + 2x + 1 cuando x = 2?",
+   "options": [
+    "7",
+    "11",
+    "5",
+    "9"
+   ],
+   "explanation": "2² + 2×2 + 1 = 4 + 4 + 1 = 9."
+  },
+  "pt_hash": "ab4120a7134061bd"
+ },
+ {
+  "id": "fd3be451-392e-5670-94f9-6ce25eb1c740",
+  "prompt": "Leia: \"Se podría argumentar que prohibir cierto contenido protege a los jóvenes; sin embargo, esta medida también corre el riesgo de silenciar debates necesarios.\" Qual é a função da palavra \"sin embargo\" no texto?",
+  "options": [
+   "Introduzir um exemplo da ideia anterior",
+   "Confirmar totalmente a ideia anterior",
+   "Introduzir um contra-argumento que qualifica a ideia anterior",
+   "Encerrar o texto sem mais argumentos"
+  ],
+  "correct_index": 2,
+  "explanation": "\"Sin embargo\" significa \"no entanto\" e marca oposição. Depois de dizer que proibir certo conteúdo protege os jovens, o autor acrescenta que a medida também corre o risco de silenciar debates necessários, um contra-argumento que qualifica a ideia anterior. Por isso a palavra não introduz exemplo, não confirma totalmente a ideia anterior e não encerra o texto.",
+  "en": {
+   "prompt": "Read: \"Se podría argumentar que prohibir cierto contenido protege a los jóvenes; sin embargo, esta medida también corre el riesgo de silenciar debates necesarios.\" What is the function of \"sin embargo\" in the text?",
+   "options": [
+    "To introduce an example of the previous idea",
+    "To fully confirm the previous idea",
+    "To introduce a counter-argument that qualifies the previous idea",
+    "To end the text with no further argument"
+   ],
+   "explanation": "\"Sin embargo\" introduces a counterpoint that qualifies/limits the previous claim about protecting young people."
+  },
+  "es": {
+   "prompt": "Lee: \"Se podría argumentar que prohibir cierto contenido protege a los jóvenes; sin embargo, esta medida también corre el riesgo de silenciar debates necesarios.\" ¿Cuál es la función de \"sin embargo\" en el texto?",
+   "options": [
+    "Introducir un ejemplo de la idea anterior",
+    "Confirmar totalmente la idea anterior",
+    "Introducir un contraargumento que matiza la idea anterior",
+    "Cerrar el texto sin más argumentos"
+   ],
+   "explanation": "\"Sin embargo\" introduce un contrapunto que matiza/limita la afirmación anterior sobre proteger a los jóvenes."
+  },
+  "pt_hash": "26ed65ff6cb9db3f"
+ },
+ {
+  "id": "fd5ff640-e983-4351-8245-ce1b3e9a7755",
+  "prompt": "Qual é o resultado de simplificar 4a + 3b − 2a?",
+  "options": [
+   "2a + 3ab",
+   "2a + 3b",
+   "6a + 3b",
+   "2a − 3b"
+  ],
+  "correct_index": 1,
+  "explanation": "Somam-se apenas os termos semelhantes, isto é, os que têm a mesma parte literal: 4a − 2a = 2a. O termo 3b não tem semelhante e permanece, resultando em 2a + 3b. Não se pode juntar a e b em 3ab, nem somar 4a com 2a, nem mudar o sinal de 3b.",
+  "en": {
+   "prompt": "What is the result of simplifying 4a + 3b − 2a?",
+   "options": [
+    "2a + 3ab",
+    "2a + 3b",
+    "6a + 3b",
+    "2a − 3b"
+   ],
+   "explanation": "Only like terms are combined: 4a − 2a = 2a."
+  },
+  "es": {
+   "prompt": "¿Cuál es el resultado de simplificar 4a + 3b − 2a?",
+   "options": [
+    "2a + 3ab",
+    "2a + 3b",
+    "6a + 3b",
+    "2a − 3b"
+   ],
+   "explanation": "Solo se suman los términos semejantes: 4a − 2a = 2a."
+  },
+  "pt_hash": "2a8a26db316677b7"
+ },
+ {
+  "id": "fd6da094-f7ca-53d2-6b96-96e31bd6c93a",
+  "prompt": "Qual é a principal contribuição do orçamento participativo para a accountability?",
+  "options": [
+   "Eliminar a necessidade de fiscalização por órgãos de controle, pois a deliberação popular valida automaticamente os gastos",
+   "Garantir a eficiência do gasto público, já que a escolha direta das prioridades impede erros de planejamento",
+   "Transferir ao cidadão a responsabilidade legal pela execução das despesas, dispensando o gestor de prestar contas",
+   "Aproximar os cidadãos das decisões sobre a alocação de recursos e permitir que acompanhem a execução do que foi deliberado"
+  ],
+  "correct_index": 3,
+  "explanation": "O orçamento participativo abre espaço para deliberar prioridades e monitorar sua execução, reforçando o controle social. Isso não desloca a responsabilidade legal do gestor, que continua a responder pelos atos. Tampouco dispensa o controle institucional, já que deliberação não equivale a regularidade. E não garante eficiência: participação não impede, por si só, falhas de planejamento.",
+  "en": {
+   "prompt": "What is the main contribution of participatory budgeting to accountability?",
+   "options": [
+    "To eliminate the need for oversight by control bodies, since popular deliberation automatically validates expenditures",
+    "To ensure the efficiency of public spending, since the direct choice of priorities prevents planning errors",
+    "To transfer to citizens the legal responsibility for the execution of expenditures, relieving the manager of rendering accounts",
+    "To bring citizens closer to decisions on the allocation of resources and allow them to follow the execution of what was deliberated"
+   ],
+   "explanation": null
+  },
+  "es": {
+   "prompt": "¿Cuál es la principal contribución del presupuesto participativo a la accountability?",
+   "options": [
+    "Eliminar la necesidad de fiscalización por órganos de control, pues la deliberación popular valida automáticamente los gastos",
+    "Garantizar la eficiencia del gasto público, ya que la elección directa de las prioridades impide errores de planificación",
+    "Transferir al ciudadano la responsabilidad legal por la ejecución de los gastos, dispensando al gestor de rendir cuentas",
+    "Acercar a los ciudadanos a las decisiones sobre la asignación de recursos y permitirles acompañar la ejecución de lo deliberado"
+   ],
+   "explanation": null
+  },
+  "pt_hash": "e79c42c090603028"
+ },
+ {
+  "id": "fdb3e49b-192b-42bb-bed9-2a98ee921b95",
+  "prompt": "O Rio Negro recebe esse nome por causa de qual característica de suas águas?",
+  "options": [
+   "A coloração escura, por matéria orgânica em decomposição",
+   "O sedimento vulcânico",
+   "A poluição industrial",
+   "A presença de minérios de ferro"
+  ],
+  "correct_index": 0,
+  "explanation": "O Rio Negro tem esse nome pela coloração escura de suas águas, que vem da matéria orgânica em decomposição: são as chamadas \"águas pretas\", típicas de rios que atravessam áreas de vegetação densa. Sedimento vulcânico, poluição industrial e minérios de ferro não explicam essa cor.",
+  "en": {
+   "prompt": "The Negro River gets its name from which characteristic of its waters?",
+   "options": [
+    "Their dark color, from decomposing organic matter",
+    "Volcanic sediment",
+    "Industrial pollution",
+    "The presence of iron ore"
+   ],
+   "explanation": "These are the so-called \"black waters\", typical of rivers that cross areas of dense vegetation."
+  },
+  "es": {
+   "prompt": "El río Negro recibe ese nombre por ¿qué característica de sus aguas?",
+   "options": [
+    "El color oscuro, por materia orgánica en descomposición",
+    "El sedimento volcánico",
+    "La contaminación industrial",
+    "La presencia de mineral de hierro"
+   ],
+   "explanation": "Son las llamadas \"aguas negras\", típicas de ríos que atraviesan zonas de vegetación densa."
+  },
+  "pt_hash": "319e37774f4f88bd"
+ },
+ {
+  "id": "fe0fdaad-9210-45fd-8767-5f4f9e5ea146",
+  "prompt": "O complexo golgiense está diretamente relacionado à exocitose por:",
+  "options": [
+   "Produzir energia na forma de ATP",
+   "Realizar a duplicação do material genético",
+   "Empacotar substâncias em vesículas que serão posteriormente secretadas pela célula",
+   "Não ter qualquer relação com o processo de secreção celular"
+  ],
+  "correct_index": 2,
+  "explanation": "O complexo golgiense processa e empacota substâncias em vesículas, que depois se dirigem à membrana e liberam seu conteúdo para fora da célula por exocitose. A produção de ATP é função principalmente das mitocôndrias, e a duplicação do material genético ocorre no núcleo. Por isso é incorreto dizer que ele não tem relação com a secreção.",
+  "en": {
+   "prompt": "The Golgi apparatus is directly related to exocytosis because it:",
+   "options": [
+    "Produces energy in the form of ATP",
+    "Duplicates the genetic material",
+    "Packages substances into vesicles that the cell will later secrete",
+    "Has nothing to do with cell secretion"
+   ],
+   "explanation": "The Golgi apparatus processes and packages molecules into vesicles bound for exocytosis."
+  },
+  "es": {
+   "prompt": "El aparato de Golgi está directamente relacionado con la exocitosis porque:",
+   "options": [
+    "Produce energía en forma de ATP",
+    "Realiza la duplicación del material genético",
+    "Empaqueta sustancias en vesículas que la célula secretará después",
+    "No tiene ninguna relación con la secreción celular"
+   ],
+   "explanation": "El aparato de Golgi procesa y empaqueta moléculas en vesículas destinadas a la exocitosis."
+  },
+  "pt_hash": "9df66d9367e939b3"
+ },
+ {
+  "id": "fe22753b-61f3-4619-81a1-046c537842e2",
+  "prompt": "Devido à grande perda de energia entre os níveis tróficos, cadeias alimentares muito longas, com muitos níveis, tendem a ser:",
+  "options": [
+   "Sempre mais estáveis do que cadeias curtas",
+   "Extremamente comuns, sem qualquer limitação energética",
+   "Impossíveis de existir na natureza",
+   "Relativamente raras, já que a energia disponível diminui drasticamente a cada nível"
+  ],
+  "correct_index": 3,
+  "explanation": "A cada nível trófico, grande parte da energia é perdida, em geral como calor e no metabolismo, de modo que sobra pouca para os níveis seguintes. Isso limita o número de níveis que uma cadeia sustenta, e cadeias muito longas são relativamente raras. Não são mais estáveis que as curtas, nem impossíveis, e a limitação energética existe, ao contrário do que sugere a ideia de que são extremamente comuns.",
+  "en": {
+   "prompt": "Because of the large energy loss between trophic levels, very long food chains, with many levels, tend to be:",
+   "options": [
+    "Always more stable than short chains",
+    "Extremely common, with no energy limitation",
+    "Impossible in nature",
+    "Relatively rare, since the available energy falls drastically at each level"
+   ],
+   "explanation": "The progressive loss of energy limits the number of trophic levels a chain can support."
+  },
+  "es": {
+   "prompt": "Debido a la gran pérdida de energía entre los niveles tróficos, las cadenas alimentarias muy largas, con muchos niveles, tienden a ser:",
+   "options": [
+    "Siempre más estables que las cadenas cortas",
+    "Extremadamente comunes, sin ninguna limitación energética",
+    "Imposibles en la naturaleza",
+    "Relativamente raras, ya que la energía disponible disminuye drásticamente en cada nivel"
+   ],
+   "explanation": "La pérdida progresiva de energía limita el número de niveles tróficos que puede sostener una cadena."
+  },
+  "pt_hash": "cd8c184e16c19236"
+ },
+ {
+  "id": "fe2f976f-10c1-5f5c-8d69-9105ab1721a5",
+  "prompt": "Lima Barreto é lembrado também por denunciar em sua obra:",
+  "options": [
+   "A falta de nacionalismo dos brasileiros",
+   "A beleza da vida na corte imperial",
+   "O racismo, as desigualdades e a hipocrisia da sociedade carioca da Primeira República",
+   "As virtudes do cientificismo"
+  ],
+  "correct_index": 2,
+  "explanation": "Lima Barreto denunciou o racismo, as desigualdades e a hipocrisia da sociedade carioca da Primeira República, como em Recordações do Escrivão Isaías Caminha, em que, sendo homem negro, expõe preconceitos e exclusões. Por isso não se pode dizer que lamentasse a falta de nacionalismo, exaltasse a corte imperial ou valorizasse o cientificismo, posturas contrárias à sua crítica social.",
+  "en": {
+   "prompt": "Lima Barreto is also remembered for denouncing in his work:",
+   "options": [
+    "Brazilians' lack of nationalism",
+    "The beauty of life at the imperial court",
+    "Racism, inequality and the hypocrisy of Rio society in the First Republic",
+    "The virtues of scientism"
+   ],
+   "explanation": "In works such as Recordações do Escrivão Isaías Caminha, the author, a Black man, exposes prejudice and exclusion."
+  },
+  "es": {
+   "prompt": "Lima Barreto es recordado también por denunciar en su obra:",
+   "options": [
+    "La falta de nacionalismo de los brasileños",
+    "La belleza de la vida en la corte imperial",
+    "El racismo, las desigualdades y la hipocresía de la sociedad carioca de la Primera República",
+    "Las virtudes del cientificismo"
+   ],
+   "explanation": "En obras como Recordações do Escrivão Isaías Caminha, el autor, un hombre negro, expone prejuicios y exclusiones."
+  },
+  "pt_hash": "38de6c157d216247"
+ },
+ {
+  "id": "fe972ba3-8cc9-5cc0-a921-c08dcd0925c7",
+  "prompt": "O grafite, presente em muitas cidades brasileiras, é hoje reconhecido por parte da crítica como:",
+  "options": [
+   "Uma linguagem exclusivamente ilegal sem valor artístico",
+   "Uma prática restrita a museus",
+   "Uma técnica extinta desde o século XIX",
+   "Uma forma de arte urbana contemporânea legítima"
+  ],
+  "correct_index": 3,
+  "explanation": "Hoje, parte da crítica reconhece o grafite como uma forma legítima de arte urbana contemporânea, presente em muitas cidades brasileiras. Por isso não se sustenta a ideia de que seja uma linguagem exclusivamente ilegal e sem valor artístico, nem de que seja restrita a museus, já que sua marca é ocupar o espaço urbano. Também não é uma técnica extinta desde o século XIX, pois é uma prática atual.",
+  "en": {
+   "prompt": "Graffiti, present in many Brazilian cities, is today recognized by part of the critics as:",
+   "options": [
+    "An exclusively illegal language with no artistic value",
+    "A practice restricted to museums",
+    "A technique extinct since the 19th century",
+    "A legitimate form of contemporary urban art"
+   ],
+   "explanation": "Graffiti is today recognized by part of the critics as a legitimate form of contemporary urban art."
+  },
+  "es": {
+   "prompt": "El grafiti, presente en muchas ciudades brasileñas, hoy es reconocido por parte de la crítica como:",
+   "options": [
+    "Un lenguaje exclusivamente ilegal sin valor artístico",
+    "Una práctica restringida a los museos",
+    "Una técnica extinta desde el siglo XIX",
+    "Una forma de arte urbano contemporáneo legítima"
+   ],
+   "explanation": "El grafiti hoy es reconocido por parte de la crítica como una forma legítima de arte urbano contemporáneo."
+  },
+  "pt_hash": "9ca4924e898811c8"
+ },
+ {
+  "id": "fec962e2-8821-4d6f-a043-2cdf4ff54457",
+  "prompt": "Em uma função f(x) = 2x + 1, qual é o valor de f(3)?",
+  "options": [
+   "5",
+   "6",
+   "9",
+   "7"
+  ],
+  "correct_index": 3,
+  "explanation": "Substitui-se x por 3 na função: f(3) = 2 · 3 + 1 = 6 + 1 = 7. O valor 6 esquece de somar 1, 9 resultaria de multiplicar (2 + 1) × 3, e 5 corresponderia a f(2), não a f(3).",
+  "en": {
+   "prompt": "For f(x) = 2x + 1, what is f(3)?",
+   "options": [
+    "5",
+    "6",
+    "9",
+    "7"
+   ],
+   "explanation": "Substituting x = 3 into f(x) = 2x + 1: f(3) = 2 · 3 + 1 = 6 + 1 = 7."
+  },
+  "es": {
+   "prompt": "Para f(x) = 2x + 1, ¿cuál es el valor de f(3)?",
+   "options": [
+    "5",
+    "6",
+    "9",
+    "7"
+   ],
+   "explanation": "Sustituyendo x = 3 en f(x) = 2x + 1: f(3) = 2 · 3 + 1 = 6 + 1 = 7."
+  },
+  "pt_hash": "eccd5ae27bad201a"
+ },
+ {
+  "id": "fed27107-319e-4026-a7e4-815cb9118439",
+  "prompt": "A insulina, hormônio produzido pelo pâncreas, tem como principal função:",
+  "options": [
+   "Produzir células sanguíneas",
+   "Regular a temperatura corporal",
+   "Regular os níveis de glicose no sangue, facilitando sua entrada nas células",
+   "Controlar exclusivamente a pressão arterial"
+  ],
+  "correct_index": 2,
+  "explanation": "A insulina, produzida pelo pâncreas, regula a glicose no sangue ao facilitar sua entrada nas células, o que reduz a glicemia. Ela não produz células sanguíneas, não regula a temperatura corporal e não controla exclusivamente a pressão arterial, funções associadas a outros órgãos e hormônios.",
+  "en": {
+   "prompt": "The main function of insulin, a hormone produced by the pancreas, is:",
+   "options": [
+    "To produce blood cells",
+    "To regulate body temperature",
+    "To regulate blood glucose levels, helping glucose enter the cells",
+    "To control blood pressure exclusively"
+   ],
+   "explanation": "Insulin allows the glucose in the blood to be taken up by the cells, lowering blood sugar."
+  },
+  "es": {
+   "prompt": "La principal función de la insulina, hormona producida por el páncreas, es:",
+   "options": [
+    "Producir células sanguíneas",
+    "Regular la temperatura corporal",
+    "Regular los niveles de glucosa en la sangre, facilitando su entrada en las células",
+    "Controlar exclusivamente la presión arterial"
+   ],
+   "explanation": "La insulina permite que las células absorban la glucosa de la sangre, lo que reduce la glucemia."
+  },
+  "pt_hash": "685c6da497bb7500"
+ },
+ {
+  "id": "fef7dc7a-022f-4074-92cf-6df6e22316c8",
+  "prompt": "O deserto do Atacama, um dos mais secos do mundo, está localizado em qual país?",
+  "options": [
+   "Argentina",
+   "Chile",
+   "Peru",
+   "Bolívia"
+  ],
+  "correct_index": 1,
+  "explanation": "O deserto do Atacama fica na costa norte do Chile, entre os Andes e o Oceano Pacífico, e é um dos mais secos do mundo. Argentina, Peru e Bolívia são países vizinhos do Chile, mas o Atacama está no território chileno.",
+  "en": {
+   "prompt": "The Atacama Desert, one of the driest in the world, is located in which country?",
+   "options": [
+    "Argentina",
+    "Chile",
+    "Peru",
+    "Bolivia"
+   ],
+   "explanation": "It lies on the northern coast of Chile, between the Andes and the Pacific Ocean."
+  },
+  "es": {
+   "prompt": "El desierto de Atacama, uno de los más secos del mundo, está ubicado en ¿qué país?",
+   "options": [
+    "Argentina",
+    "Chile",
+    "Perú",
+    "Bolivia"
+   ],
+   "explanation": "Se encuentra en la costa norte de Chile, entre los Andes y el océano Pacífico."
+  },
+  "pt_hash": "d45eaad0e39d01f0"
+ },
+ {
+  "id": "ff427b0a-cd30-4fe1-8721-031cd90531b2",
+  "prompt": "Qual fórmula é usada para resolver uma equação do 2º grau (fórmula de Bhaskara)?",
+  "options": [
+   "x = a + b + c",
+   "x = (b ± √(a² - 4bc)) / 2c",
+   "x = -b / 2a apenas",
+   "x = (-b ± √(b² - 4ac)) / 2a"
+  ],
+  "correct_index": 3,
+  "explanation": "A fórmula de Bhaskara para ax² + bx + c = 0 é x = (−b ± √(b² − 4ac)) / 2a, em que o radicando é o discriminante. As outras expressões trocam coeficientes de lugar, como usar a² − 4bc e dividir por 2c, ou ignoram a raiz, e a soma a + b + c não resolve a equação. Usar só −b / 2a desconsidera a parte com a raiz, que dá as duas raízes.",
+  "en": {
+   "prompt": "Which formula is used to solve a quadratic equation (the quadratic formula, known in Brazil as Bhaskara's formula)?",
+   "options": [
+    "x = a + b + c",
+    "x = (b ± √(a² - 4bc)) / 2c",
+    "x = -b / 2a only",
+    "x = (-b ± √(b² - 4ac)) / 2a"
+   ],
+   "explanation": "It is the general formula for equations of the form ax² + bx + c = 0."
+  },
+  "es": {
+   "prompt": "¿Qué fórmula se usa para resolver una ecuación de segundo grado (fórmula general, llamada en Brasil fórmula de Bhaskara)?",
+   "options": [
+    "x = a + b + c",
+    "x = (b ± √(a² - 4bc)) / 2c",
+    "x = -b / 2a solamente",
+    "x = (-b ± √(b² - 4ac)) / 2a"
+   ],
+   "explanation": "Es la fórmula general para ecuaciones del tipo ax² + bx + c = 0."
+  },
+  "pt_hash": "03aacc85afabc053"
+ },
+ {
+  "id": "ff66493e-988a-5a6b-8409-f6add8235808",
+  "prompt": "Complete: \"Hoy ___ lunes.\" (data)",
+  "options": [
+   "es",
+   "está",
+   "eres",
+   "fue"
+  ],
+  "correct_index": 0,
+  "explanation": "Para dizer o dia da semana e a data em espanhol usa-se o verbo \"ser\", na terceira pessoa do singular: \"Hoy es lunes\". \"Está\" é de \"estar\", usado para estados transitórios e localização. \"Eres\" é segunda pessoa e não concorda com \"hoy\", e \"fue\" é passado, incompatível com \"hoy\".",
+  "en": {
+   "prompt": "Complete: \"Hoy ___ lunes.\" (date)",
+   "options": [
+    "es",
+    "está",
+    "eres",
+    "fue"
+   ],
+   "explanation": "For days of the week/dates, Spanish uses \"ser\": \"es\"."
+  },
+  "es": {
+   "prompt": "Completa: \"Hoy ___ lunes.\" (fecha)",
+   "options": [
+    "es",
+    "está",
+    "eres",
+    "fue"
+   ],
+   "explanation": "Para días de la semana/fechas, se usa \"ser\": \"es\"."
+  },
+  "pt_hash": "c3611ce2e1da7c0b"
+ },
+ {
+  "id": "ff9b7d15-6f92-46c9-a84f-d4a5ade8451f",
+  "prompt": "As \"chapadas\", comuns no relevo goiano, caracterizam-se por:",
+  "options": [
+   "Topos planos e bordas íngremes (relevo tabular)",
+   "Vales profundos e estreitos",
+   "Dunas de areia moveis",
+   "Picos pontiagudos cobertos de gelo"
+  ],
+  "correct_index": 0,
+  "explanation": "Chapadas são formas tabulares, com topo plano e bordas escarpadas, ou seja, relevo tabular. Vales profundos e estreitos, dunas de areia móveis e picos pontiagudos cobertos de gelo descrevem outras formas de relevo que não são típicas das chapadas goianas.",
+  "en": {
+   "prompt": "\"Chapadas\", common in the relief of Goiás, are characterized by:",
+   "options": [
+    "Flat tops and steep edges (tabular relief)",
+    "Deep, narrow valleys",
+    "Shifting sand dunes",
+    "Pointed, ice-covered peaks"
+   ],
+   "explanation": "Chapadas are tabular landforms, with a flat top and escarpment edges."
+  },
+  "es": {
+   "prompt": "Las \"chapadas\", comunes en el relieve de Goiás, se caracterizan por:",
+   "options": [
+    "Cimas planas y bordes escarpados (relieve tabular)",
+    "Valles profundos y estrechos",
+    "Dunas de arena móviles",
+    "Picos puntiagudos cubiertos de hielo"
+   ],
+   "explanation": "Las chapadas son formas tabulares, con cima plana y bordes escarpados."
+  },
+  "pt_hash": "7bac289dd44cef59"
+ },
+ {
+  "id": "ffa314b7-d9c0-4e06-a425-66ca870bc828",
+  "prompt": "O relevo de Goiás é predominantemente formado por:",
+  "options": [
+   "Depressões abaixo do nível do mar",
+   "Planícies litorâneas",
+   "Planaltos e chapadas do Planalto Central",
+   "Grandes cadeias de montanhas jovens"
+  ],
+  "correct_index": 2,
+  "explanation": "Goiás situa-se no Planalto Central brasileiro, com predomínio de planaltos e chapadas. Depressões abaixo do nível do mar e planícies litorâneas não existem no estado, que não tem litoral, e grandes cadeias de montanhas jovens também não caracterizam o relevo goiano.",
+  "en": {
+   "prompt": "The relief of Goiás consists predominantly of:",
+   "options": [
+    "Depressions below sea level",
+    "Coastal plains",
+    "Plateaus and tablelands (chapadas) of the Central Plateau",
+    "Large young mountain ranges"
+   ],
+   "explanation": "Goiás lies on the Brazilian Central Plateau, with a predominance of plateaus and tablelands."
+  },
+  "es": {
+   "prompt": "El relieve de Goiás está formado predominantemente por:",
+   "options": [
+    "Depresiones bajo el nivel del mar",
+    "Llanuras litorales",
+    "Mesetas y chapadas de la Meseta Central",
+    "Grandes cadenas de montañas jóvenes"
+   ],
+   "explanation": "Goiás se sitúa en la Meseta Central brasileña, con predominio de mesetas y chapadas."
+  },
+  "pt_hash": "9b8c2755e1091f6e"
+ },
+ {
+  "id": "ffabfb3a-f354-5ed5-b31c-75cd650a0efe",
+  "prompt": "Complete: \"Please ___ the TV before you go to bed.\" (desligar)",
+  "options": [
+   "turn off",
+   "turn on",
+   "turn up",
+   "turn down"
+  ],
+  "correct_index": 0,
+  "explanation": "\"Turn off\" é o phrasal verb que significa desligar um aparelho, como a TV. \"Turn on\" significa ligar, \"turn up\" é aumentar (o volume, por exemplo) e \"turn down\" é diminuir ou recusar, nenhum deles expressa desligar.",
+  "en": {
+   "prompt": "Complete: \"Please ___ the TV before you go to bed.\"",
+   "options": [
+    "turn off",
+    "turn on",
+    "turn up",
+    "turn down"
+   ],
+   "explanation": "\"Turn off\" means to switch off."
+  },
+  "es": {
+   "prompt": "Completa: \"Please ___ the TV before you go to bed.\" (apagar)",
+   "options": [
+    "turn off",
+    "turn on",
+    "turn up",
+    "turn down"
+   ],
+   "explanation": "\"Turn off\" significa \"apagar/desconectar\"."
+  },
+  "pt_hash": "3d1a533a34aec175"
+ },
+ {
+  "id": "ffd7e349-d889-41d6-a2de-723a552c3b2c",
+  "prompt": "A isomeria geométrica (cis-trans) ocorre em compostos que apresentam:",
+  "options": [
+   "Livre rotação em torno de uma ligação simples acíclica",
+   "Sempre cadeias abertas e saturadas",
+   "Restrição de rotação, geralmente associada a dupla ligação ou ciclo",
+   "Ausência total de carbono na estrutura"
+  ],
+  "correct_index": 2,
+  "explanation": "A isomeria geométrica (cis-trans) exige restrição de rotação, em geral por uma ligação dupla entre carbonos ou por um ciclo, o que mantém os grupos em posições fixas no mesmo lado ou em lados opostos. Se há livre rotação em torno de uma ligação simples acíclica, os grupos mudam de posição e não existem isômeros distintos. Cadeia aberta e saturada, portanto, não basta, e a ausência de carbono também não tem relação com o fenômeno.",
+  "en": {
+   "prompt": "Geometric (cis-trans) isomerism occurs in compounds that have:",
+   "options": [
+    "Free rotation around an acyclic single bond",
+    "Always open, saturated chains",
+    "Restricted rotation, usually associated with a double bond or ring",
+    "No carbon in their structure at all"
+   ],
+   "explanation": "Cis-trans isomerism depends on restricted rotation around a double bond (or a cyclic structure)."
+  },
+  "es": {
+   "prompt": "La isomería geométrica (cis-trans) ocurre en compuestos que tienen:",
+   "options": [
+    "Libre rotación alrededor de un enlace simple acíclico",
+    "Siempre cadenas abiertas y saturadas",
+    "Restricción de rotación, generalmente asociada a doble enlace o ciclo",
+    "Ausencia total de carbono en la estructura"
+   ],
+   "explanation": "La isomería cis-trans depende de la restricción de rotación en torno a un doble enlace (o a una estructura cíclica)."
+  },
+  "pt_hash": "bd831a2ff57713f5"
+ },
+ {
+  "id": "ffdbb07f-3545-5914-8763-310fedf8e8ae",
+  "prompt": "Qual desses países da América do Sul NÃO tem o espanhol como idioma oficial principal?",
+  "options": [
+   "Colômbia",
+   "Peru",
+   "Uruguai",
+   "Brasil"
+  ],
+  "correct_index": 3,
+  "explanation": "O Brasil tem o português como idioma oficial, por isso é o país que não tem o espanhol como idioma oficial principal. Colômbia, Peru e Uruguai têm o espanhol como língua oficial principal.",
+  "en": {
+   "prompt": "Which of these South American countries does NOT have Spanish as its main official language?",
+   "options": [
+    "Colombia",
+    "Peru",
+    "Uruguay",
+    "Brazil"
+   ],
+   "explanation": "Brazil has Portuguese as its official language; the others listed have Spanish."
+  },
+  "es": {
+   "prompt": "¿Cuál de estos países de Sudamérica NO tiene el español como idioma oficial principal?",
+   "options": [
+    "Colombia",
+    "Perú",
+    "Uruguay",
+    "Brasil"
+   ],
+   "explanation": "Brasil tiene el portugués como idioma oficial; los demás mencionados tienen el español."
+  },
+  "pt_hash": "3dc795768d891c30"
+ }
+]
