@@ -1,0 +1,100 @@
+import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:aura/core/l10n/app_language.dart';
+import 'package:aura/features/content_category/data/subject_catalog_repository.dart';
+import 'package:aura/features/content_category/domain/content_category.dart';
+import 'package:aura/features/content_category/presentation/cubit/content_category_cubit.dart';
+import 'package:aura/features/content_category/presentation/widgets/content_category_tab_bar.dart';
+import 'package:aura/features/subjects/domain/entities/subject.dart';
+
+import '../../helpers/pump_app.dart';
+
+void main() {
+  group('SubjectCatalogRepositoryImpl', () {
+    test(
+      'fallback: 16 classics for ENEM and Vestibulares, none for Concursos',
+      () {
+        expect(
+          SubjectCatalogRepositoryImpl.fallback(ContentCategory.enem).length,
+          Subject.values.length,
+        );
+        expect(
+          SubjectCatalogRepositoryImpl.fallback(ContentCategory.vestibular),
+          SubjectCatalogRepositoryImpl.fallback(ContentCategory.enem),
+        );
+        expect(
+          SubjectCatalogRepositoryImpl.fallback(ContentCategory.concurso),
+          isEmpty,
+        );
+      },
+    );
+
+    test(
+      'ordered: known in enum order, new ones after; extras only for school objectives',
+      () {
+        final enem = SubjectCatalogRepositoryImpl.ordered(
+          ContentCategory.enem,
+          ['direito_penal', 'fisica', 'matematica'],
+        );
+        expect(enem, [
+          'matematica',
+          'fisica',
+          'atualidades',
+          'redacao',
+          'direito_penal',
+        ]);
+        final concurso = SubjectCatalogRepositoryImpl.ordered(
+          ContentCategory.concurso,
+          ['direito_penal', 'matematica'],
+        );
+        expect(concurso, ['matematica', 'direito_penal']);
+      },
+    );
+  });
+
+  group('DynamicSubject', () {
+    test('label, color and icon never fail for an unknown key', () {
+      const s = DynamicSubject('direito_constitucional');
+      expect(s.label(AppLanguage.portuguese), 'Direito constitucional');
+      expect(s.accentColor, s.accentColor);
+      expect(subjectFromKey('matematica'), Subject.matematica);
+      expect(subjectFromKey('xyz'), isA<DynamicSubject>());
+    });
+  });
+
+  group('ContentCategoryCubit', () {
+    test('defaults to ENEM, persists per user', () async {
+      SharedPreferences.setMockInitialValues({});
+      final prefs = await SharedPreferences.getInstance();
+      var user = 'a';
+      final cubit = ContentCategoryCubit(prefs, () => user);
+      expect(cubit.state, ContentCategory.enem);
+
+      await cubit.select(ContentCategory.concurso);
+      expect(cubit.state, ContentCategory.concurso);
+
+      user = 'b';
+      cubit.reload();
+      expect(cubit.state, ContentCategory.enem);
+      user = 'a';
+      cubit.reload();
+      expect(cubit.state, ContentCategory.concurso);
+    });
+  });
+
+  group('ContentCategoryTabBar', () {
+    testWidgets('shows the three labels and reports taps', (tester) async {
+      ContentCategory? tapped;
+      await tester.pumpApp(
+        ContentCategoryTabBar(
+          selected: ContentCategory.enem,
+          language: AppLanguage.portuguese,
+          onChanged: (c) => tapped = c,
+        ),
+      );
+      expect(find.text('ENEM'), findsOneWidget);
+      await tester.tap(find.text('Vestibulares'));
+      expect(tapped, ContentCategory.vestibular);
+    });
+  });
+}

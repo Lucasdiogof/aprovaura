@@ -11,6 +11,7 @@ class SubjectCard extends StatelessWidget {
     super.key,
     this.inFocus = false,
     this.justEnteredFocus = false,
+    this.glow = false,
   });
 
   final SubjectLike subject;
@@ -18,6 +19,7 @@ class SubjectCard extends StatelessWidget {
   final VoidCallback onTap;
   final bool inFocus;
   final bool justEnteredFocus;
+  final bool glow;
 
   @override
   Widget build(BuildContext context) {
@@ -28,6 +30,7 @@ class SubjectCard extends StatelessWidget {
       description: subject.description(language),
       inFocus: inFocus,
       justEnteredFocus: justEnteredFocus,
+      glow: glow,
       onTap: onTap,
     );
   }

@@ -11,6 +11,18 @@ class PracticeStrings {
     AppLanguage.spanish => 'Practicar',
   };
 
+  String get categoryComingSoon => switch (language) {
+    AppLanguage.portuguese =>
+      'As matérias deste objetivo chegam em breve. Enquanto isso, '
+          'explore ENEM e Vestibulares.',
+    AppLanguage.english =>
+      'Subjects for this goal are coming soon. Meanwhile, explore ENEM '
+          'and entrance exams.',
+    AppLanguage.spanish =>
+      'Las materias de este objetivo llegan pronto. Mientras tanto, '
+          'explora ENEM y vestibulares.',
+  };
+
   String get pageSubtitle => switch (language) {
     AppLanguage.portuguese => 'O que você quer fazer?',
     AppLanguage.english => 'What do you want to do?',

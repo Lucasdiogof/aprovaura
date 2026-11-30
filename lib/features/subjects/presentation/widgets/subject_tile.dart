@@ -19,6 +19,7 @@ class SubjectTile extends StatefulWidget {
     super.key,
     this.inFocus = false,
     this.justEnteredFocus = false,
+    this.glow = false,
   });
 
   final IconData icon;
@@ -38,6 +39,10 @@ class SubjectTile extends StatefulWidget {
   /// is allowed to play. A card that has always been in focus, or that
   /// becomes visible again on a later visit, never animates.
   final bool justEnteredFocus;
+
+  /// Highlighted card: border lit in the subject's accent with a soft halo
+  /// (the Fan Hub look). Off by default so other grids keep the plain card.
+  final bool glow;
 
   @override
   State<SubjectTile> createState() => _SubjectTileState();
@@ -99,9 +104,20 @@ class _SubjectTileState extends State<SubjectTile>
             border: Border.all(
               color: inFocus
                   ? colors.auraViolet.withValues(alpha: 0.55)
+                  : widget.glow
+                  ? widget.accentColor.withValues(alpha: 0.55)
                   : colors.border,
-              width: inFocus ? 1.4 : 1,
+              width: inFocus || widget.glow ? 1.4 : 1,
             ),
+            boxShadow: widget.glow
+                ? [
+                    BoxShadow(
+                      color: widget.accentColor.withValues(alpha: 0.2),
+                      blurRadius: 14,
+                      spreadRadius: 0.5,
+                    ),
+                  ]
+                : null,
           ),
           child: Stack(
             children: [
