@@ -29,12 +29,9 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-/// Faixas aceitas pelo servidor (set_my_age_band / complete_social_signup).
-const _ageBands = ['under_13', '13_15', '16_17', 'adult'];
-
 /// Cadastro de quem entrou por Google/Apple. Autenticar não é cadastrar: enquanto o servidor marcar a conta como
 /// pendente, o roteador só deixa esta tela (e a política) acessíveis. Pede o mesmo que o cadastro por e-mail:
-/// nome (sugerido pelo provedor, editável), nome de usuário (sugerido, único, editável), faixa etária, professor
+/// nome (sugerido pelo provedor, editável), nome de usuário (sugerido, único, editável), professor
 /// opcional (pré-selecionado pelo link de indicação) e aceite dos documentos vigentes. Nada é gravado até a pessoa
 /// confirmar; o servidor revalida tudo e grava em bloco.
 class SocialSignupPage extends StatefulWidget {
@@ -56,7 +53,6 @@ class _SocialSignupPageState extends State<SocialSignupPage> {
   bool _legalFailed = false;
   bool _submitted = false;
   bool _saving = false;
-  String? _ageBand;
 
   @override
   void initState() {
@@ -136,7 +132,6 @@ class _SocialSignupPageState extends State<SocialSignupPage> {
       !_saving &&
       _name.text.trim().isNotEmpty &&
       _check.state.confirms(_username.text.trim()) &&
-      _ageBand != null &&
       _legalOk;
 
   Future<void> _save() async {
@@ -148,7 +143,6 @@ class _SocialSignupPageState extends State<SocialSignupPage> {
     final result = await auth.completeSocialSignup(
       name: _name.text.trim(),
       username: _username.text.trim(),
-      ageBand: _ageBand!,
       legalAccept: {for (final d in _docs) d.kind: d.version},
       referralPartnerId: _picker.state.selected?.id,
     );
@@ -178,12 +172,6 @@ class _SocialSignupPageState extends State<SocialSignupPage> {
       AppLanguage.portuguese => pt,
       AppLanguage.english => en,
       AppLanguage.spanish => es,
-    };
-    final ageLabels = {
-      'under_13': pick('Menos de 13 anos', 'Under 13', 'Menos de 13 años'),
-      '13_15': pick('13 a 15 anos', '13 to 15', '13 a 15 años'),
-      '16_17': pick('16 a 17 anos', '16 to 17', '16 a 17 años'),
-      'adult': pick('18 anos ou mais', '18 or older', '18 años o más'),
     };
     return Scaffold(
       backgroundColor: context.colors.background,
@@ -234,32 +222,6 @@ class _SocialSignupPageState extends State<SocialSignupPage> {
                       availableLabel: u.available,
                     ),
                   ),
-                  const SizedBox(height: 20),
-                  Text(
-                    pick('Faixa etária', 'Age range', 'Rango de edad'),
-                    style: TextStyle(fontWeight: FontWeight.w600, color: context.colors.textPrimary),
-                  ),
-                  const SizedBox(height: 8),
-                  Wrap(
-                    spacing: 8,
-                    runSpacing: 8,
-                    children: [
-                      for (final band in _ageBands)
-                        ChoiceChip(
-                          label: Text(ageLabels[band]!),
-                          selected: _ageBand == band,
-                          onSelected: (_) => setState(() => _ageBand = band),
-                        ),
-                    ],
-                  ),
-                  if (_submitted && _ageBand == null)
-                    Padding(
-                      padding: const EdgeInsets.only(top: 6),
-                      child: Text(
-                        pick('Escolha uma faixa etária.', 'Choose an age range.', 'Elige un rango de edad.'),
-                        style: TextStyle(color: context.colors.error, fontSize: 12.5),
-                      ),
-                    ),
                   const SizedBox(height: 20),
                   RegisterExtras(
                     strings: EmailVerificationStrings(language),

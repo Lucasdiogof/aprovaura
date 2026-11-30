@@ -75,7 +75,7 @@ def setup():
     env = {"API_EXTERNAL_URL": API, "GOTRUE_API_HOST": "0.0.0.0", "PORT": "9999", "GOTRUE_DB_DRIVER": "postgres", "GOTRUE_DB_NAMESPACE": "auth",
            "GOTRUE_DB_DATABASE_URL": f"postgres://supabase_auth_admin:pw@{DB}:5432/postgres", "GOTRUE_SITE_URL": "http://127.0.0.1:3000",
            "GOTRUE_URI_ALLOW_LIST": "http://127.0.0.1:3000/**", "GOTRUE_JWT_SECRET": SECRET, "GOTRUE_JWT_EXP": "3600", "GOTRUE_JWT_AUD": "authenticated",
-           "GOTRUE_EXTERNAL_EMAIL_ENABLED": "true", "GOTRUE_MAILER_AUTOCONFIRM": "true", "GOTRUE_SECURITY_MANUAL_LINKING_ENABLED": "true",
+           "GOTRUE_EXTERNAL_EMAIL_ENABLED": "true", "GOTRUE_MAILER_AUTOCONFIRM": "true", "GOTRUE_SECURITY_MANUAL_LINKING_ENABLED": "false",
            "GOTRUE_EXTERNAL_KEYCLOAK_ENABLED": "true", "GOTRUE_EXTERNAL_KEYCLOAK_CLIENT_ID": "test", "GOTRUE_EXTERNAL_KEYCLOAK_SECRET": "test",
            "GOTRUE_EXTERNAL_KEYCLOAK_REDIRECT_URI": API + "/callback", "GOTRUE_EXTERNAL_KEYCLOAK_URL": f"http://host.docker.internal:{MOCK_PORT}/realms/t"}
     global GT_ENV; GT_ENV = env; run_auth(env)
@@ -88,6 +88,7 @@ def setup():
     # O GoTrue só aceita apontar para um servidor falso nos provedores OIDC genéricos: o provedor de teste 'keycloak' é tratado
     # como 'google' pelas MESMAS funções da migration (texto idêntico, só a lista de provedores ganha 'keycloak').
     psql(open(os.path.join(MIG, "20261211000100_social_login.sql"), encoding="utf-8").read().replace("'google', 'apple'", "'google', 'apple', 'keycloak'"))
+    psql(open(os.path.join(MIG, "20261211000300_social_signup_completion.sql"), encoding="utf-8").read().replace("'google', 'apple'", "'google', 'apple', 'keycloak'"))
     psql("update commercial_config set launch_marker = now() - interval '2 days', trial_hours = 72;")
     return ver
 
@@ -97,6 +98,8 @@ def check(name, cond, extra=""):
     ok += cond; fail += (not cond); print(("ok   - " if cond else "FALHA - ") + name + ("" if cond else "  " + str(extra)))
 def q(sql): return psql(sql)
 def uid(email): return q(f"select id from auth.users where email='{email}'")
+def complete(u):  # equivale a complete_social_signup (já provado nos testes SQL): fecha a pendência e concede o teste
+    q(f"update social_signups set completed_at = now() where user_id='{u}'; select maybe_grant_trial('{u}')")
 
 if __name__ == "__main__":
     srv = HTTPServer(("0.0.0.0", MOCK_PORT), Mock); threading.Thread(target=srv.serve_forever, daemon=True).start()
@@ -116,29 +119,22 @@ if __name__ == "__main__":
     # S3 novo Google
     r = google_login("g-novo", "novo@example.com"); novo = uid("novo@example.com")
     check("S3a novo Google cria conta e prova de e-mail do provedor", bool(novo) and q(f"select method from email_verifications where user_id='{novo}'") == "keycloak", r)
-    check("S3b novo Google recebe trial de 3 dias", q(f"select count(*) from entitlements where user_id='{novo}' and source='trial'") == "1")
+    check("S3b conta social nova nasce PENDENTE e sem trial", q(f"select count(*) from social_signups where user_id='{novo}' and completed_at is null") == "1" and q(f"select count(*) from entitlements where user_id='{novo}' and source='trial'") == "0")
+    complete(novo)
+    check("S3c concluir o cadastro concede o trial de 3 dias", q(f"select count(*) from entitlements where user_id='{novo}' and source='trial'") == "1")
     # S4 excluir e recriar (mesmo sub): sem novo trial
     st, _, b = call("DELETE", f"/admin/users/{novo}", token=SERVICE)
     check("S4a conta excluída pelo admin API", st == 200 and uid("novo@example.com") == "", b[:120])
     r = google_login("g-novo", "novo@example.com"); novo2 = uid("novo@example.com")
+    complete(novo2)
     check("S4b recriar com a mesma identidade Google NÃO ganha novo trial", bool(novo2) and q(f"select count(*) from entitlements where user_id='{novo2}' and source='trial'") == "0", r)
     # S5 vincular (linkIdentity) outro Google com e-mail diferente a conta logada com prova
     sess = call("POST", "/token?grant_type=password", {"email": "real@example.com", "password": "SenhaReal#12345"}); tok = json.loads(sess[2]).get("access_token")
     s, _, b = call("GET", "/user/identities/authorize?provider=keycloak&skip_http_redirect=true&redirect_to=" + urllib.parse.quote("http://127.0.0.1:3000/"), token=tok)
-    if s == 200:
-        loc = json.loads(b)["url"]; GUSER.clear(); GUSER.update(id="g-outro", sub="g-outro", email="outro@example.com", email_verified=True, verified_email=True, name="Outro")
-        cur = loc
-        for _ in range(4):
-            class NR(urllib.request.HTTPRedirectHandler):
-                def redirect_request(self, *a, **k): return None
-            try: cur = urllib.request.build_opener(NR).open(urllib.request.Request(cur.replace("host.docker.internal", "127.0.0.1"))).headers.get("Location", "");
-            except urllib.error.HTTPError as e: cur = e.headers.get("Location", "")
-            if cur.startswith("http://127.0.0.1:3000/"): break
-        check("S5 linkIdentity com e-mail diferente mantém o user.id e acrescenta a identidade", q(f"select count(*) from auth.identities where user_id='{real}' and provider='keycloak'") == "2", cur[:200])
-    else: check("S5 linkIdentity (endpoint)", False, f"{s} {b[:150]}")
+    check("S5 vinculação manual (linkIdentity) está DESLIGADA no GoTrue e recusa", s != 200 and q(f"select count(*) from auth.identities where user_id='{real}' and provider='keycloak'") == "1", f"{s} {b[:120]}")
     # ---- Fase 2: código REAL por e-mail (autoconfirm DESLIGADO, SMTP -> Mailpit local) ------------------------------------
     sh("docker", "rm", "-f", "aura-gt-mail"); sh("docker", "run", "-d", "--name", "aura-gt-mail", "--network", NET, "-p", "9996:8025", "public.ecr.aws/supabase/mailpit:v1.31.3")
-    time.sleep(3); env2 = dict(GT_ENV, GOTRUE_MAILER_AUTOCONFIRM="false", GOTRUE_SMTP_HOST="aura-gt-mail", GOTRUE_SMTP_PORT="1025", GOTRUE_SMTP_ADMIN_EMAIL="no-reply@test.local", GOTRUE_SMTP_SENDER_NAME="t")
+    time.sleep(3); env2 = dict(GT_ENV, GOTRUE_MAILER_AUTOCONFIRM="false", GOTRUE_SECURITY_UPDATE_PASSWORD_REQUIRE_REAUTHENTICATION="true", GOTRUE_SMTP_HOST="aura-gt-mail", GOTRUE_SMTP_PORT="1025", GOTRUE_SMTP_ADMIN_EMAIL="no-reply@test.local", GOTRUE_SMTP_SENDER_NAME="t")
     run_auth(env2)
     s, _, b = call("POST", "/signup", {"email": "codigo@example.com", "password": "SenhaCodigo#123"}); cod = uid("codigo@example.com")
     check("F2a com autoconfirm desligado a conta nasce NÃO confirmada e sem prova", q(f"select email_confirmed_at is null from auth.users where id='{cod}'") == "t" and q(f"select count(*) from email_verifications where user_id='{cod}'") == "0", b[:120])
@@ -155,6 +151,56 @@ if __name__ == "__main__":
     if link:
         call("GET", link[link.index("/verify"):], follow=False)
         check("F2c confirmar pelo e-mail real grava a prova 'otp'", q(f"select method from email_verifications where user_id='{cod}'") == "otp", q(f"select confirmation_sent_at is not null, email_confirmed_at is not null from auth.users where id='{cod}'"))
+    # S6 criar senha em conta Google (mesmo user.id) com reautenticação por código e entrar pelos dois métodos
+    r = google_login("g-senha", "senha@example.com"); su = uid("senha@example.com"); complete(su); tok = r["token"]
+    before = q("select count(*) from auth.users")
+    s0, _, b0 = call("GET", "/reauthenticate", token=tok)
+    code = None
+    for _ in range(10):
+        for m in json.loads(urllib.request.urlopen("http://127.0.0.1:9996/api/v1/search?query=to:senha@example.com").read()).get("messages", []):
+            t = json.loads(urllib.request.urlopen("http://127.0.0.1:9996/api/v1/message/" + m["ID"]).read())
+            mm = re.search(r">(\d{6})<", t["HTML"]); code = mm.group(1) if mm else code
+        if code: break
+        time.sleep(1)
+    check("S6a reautenticação envia o código de 6 dígitos ao e-mail da conta Google", s0 == 200 and bool(code), f"{s0} {b0[:100]}")
+    s2, _, b2 = call("PUT", "/user", {"password": "SenhaNova#12345", "nonce": code, "data": {"password_set": True}}, token=tok)
+    check("S6c criar a senha com o código define a senha na MESMA conta", s2 == 200 and json.loads(b2)["id"] == su, f"{s2} {b2[:120]}")
+    s3, _, b3 = call("POST", "/token?grant_type=password", {"email": "senha@example.com", "password": "SenhaNova#12345"})
+    check("S6d entra por e-mail e senha com o MESMO user.id", s3 == 200 and json.loads(b3)["user"]["id"] == su, f"{s3} {b3[:120]}")
+    r2 = google_login("g-senha", "senha@example.com")
+    check("S6e continua entrando pelo Google, mesmo user.id, sem conta duplicada", bool(r2["token"]) and uid("senha@example.com") == su and q("select count(*) from auth.users") == before, r2)
+    check("S6f trial intacto (segue 1)", q(f"select count(*) from entitlements where user_id='{su}' and source='trial'") == "1")
+    # Alterar senha (já existe): o GoTrue exige o código quando "Secure password change" está ligado
+    def latest_code(prev):
+        for _ in range(12):
+            ms = json.loads(urllib.request.urlopen("http://127.0.0.1:9996/api/v1/search?query=to:senha@example.com").read()).get("messages", [])
+            if ms:
+                mm = re.search(r">(\d{6})<", json.loads(urllib.request.urlopen("http://127.0.0.1:9996/api/v1/message/" + ms[0]["ID"]).read())["HTML"])
+                if mm and mm.group(1) != prev: return mm.group(1)
+            time.sleep(1)
+    tok2 = json.loads(call("POST", "/token?grant_type=password", {"email": "senha@example.com", "password": "SenhaNova#12345"})[2])["access_token"]
+    call("GET", "/reauthenticate", token=tok2); code2 = latest_code(code)
+    sa, _, ba = call("PUT", "/user", {"password": "OutraSenha#98765"}, token=tok2)
+    check("S6g regra do GoTrue: sessão recente (<24h) troca a senha sem código; o código só é exigido de sessão antiga (documentado)", sa == 200, f"{sa} {ba[:100]}")
+    sb, _, bb = call("PUT", "/user", {"password": "OutraSenha#98765", "nonce": "000000"}, token=tok2)
+    check("S6h alterar senha com código ERRADO é recusado", sb >= 400, f"{sb} {bb[:100]}")
+    sc, _, bc = call("PUT", "/user", {"password": "TerceiraSenha#1111", "nonce": code2}, token=tok2)
+    check("S6i alterar senha com o código certo funciona e a nova senha entra", sc == 200 and call("POST", "/token?grant_type=password", {"email": "senha@example.com", "password": "TerceiraSenha#1111"})[0] == 200, f"{sc} {bc[:100]}")
+    call("POST", "/recover", {"email": "codigo@example.com"})
+    rl = None
+    for _ in range(10):
+        for m in json.loads(urllib.request.urlopen("http://127.0.0.1:9996/api/v1/search?query=to:codigo@example.com").read()).get("messages", []):
+            h = json.loads(urllib.request.urlopen("http://127.0.0.1:9996/api/v1/message/" + m["ID"]).read())["HTML"]
+            mm = re.search(r'href="([^"]*type=recovery[^"]*)"', h)
+            if mm: rl = mm.group(1).replace("&amp;", "&")
+        if rl: break
+        time.sleep(1)
+    if rl:
+        _, hh, _ = call("GET", rl[rl.index("/verify"):], follow=False)
+        rt = (urllib.parse.parse_qs(urllib.parse.urlparse(hh.get("Location", "")).fragment).get("access_token") or [None])[0]
+        sr, _, br = call("PUT", "/user", {"password": "SenhaRecuperada#9"}, token=rt)
+        check("S7 recuperação de senha (link do e-mail) continua funcionando com a exigência ligada", sr == 200, f"{sr} {br[:120]}")
+    else: check("S7 e-mail de recuperação recebido", False)
     sh("docker", "rm", "-f", "aura-gt-mail")
     print(f"\n{ok} ok, {fail} falhas");
     if "--keep" not in sys.argv: sh("docker", "rm", "-f", AUTH, DB)

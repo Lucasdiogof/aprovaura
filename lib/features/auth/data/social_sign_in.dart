@@ -52,20 +52,6 @@ class SocialSignIn {
     _ => _browser(provider),
   };
 
-  /// Vincula o provedor à conta JÁ logada (mesmo user id): caminho oficial do Supabase
-  /// para e-mails diferentes (ex.: "Ocultar meu e-mail" da Apple). Sempre via navegador.
-  Future<SocialOutcome> link(SocialProvider provider) async {
-    final launched = await _client.auth.linkIdentity(
-      _provider(provider),
-      redirectTo: _redirect,
-      authScreenLaunchMode: kIsWeb
-          ? LaunchMode.platformDefault
-          : LaunchMode.externalApplication,
-      queryParams: _query(provider),
-    );
-    return launched ? SocialOutcome.awaitingBrowser : SocialOutcome.cancelled;
-  }
-
   /// Entrega ao servidor o que permite REVOGAR o token da Apple ao excluir a conta (exigência da App Store).
   /// Nativo: authorization_code (o servidor troca; o client secret nunca vem ao app). OAuth: refresh token da
   /// sessão logo após o login. Falha silenciosa: nunca bloqueia o login (sem token a exclusão segue sem revogar).

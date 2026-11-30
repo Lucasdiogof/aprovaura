@@ -34,6 +34,12 @@ class FakeAuthRepository implements AuthRepository {
   Future<void> signOut() async {}
 
   @override
+  List<String> get linkedProviders => const ['email'];
+
+  @override
+  bool get hasPassword => true;
+
+  @override
   dynamic noSuchMethod(Invocation invocation) =>
       throw UnimplementedError('FakeAuthRepository.${invocation.memberName}');
 }

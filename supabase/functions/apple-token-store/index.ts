@@ -8,7 +8,7 @@ import { AppleClient, exchangeAuthorizationCode, sealToken } from '../_shared/ap
 
 Deno.serve(async (req) => {
   if (req.method !== 'POST') return json({ error: 'method not allowed' }, 405);
-  const c = await caller(req);
+  const c = await caller(req, { allowPending: true });
   if (!c) return json({ error: 'invalid session' }, 401);
 
   const body = await req.json().catch(() => null) as { client?: string; authorization_code?: string; refresh_token?: string } | null;

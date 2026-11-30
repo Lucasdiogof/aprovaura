@@ -406,7 +406,6 @@ class AuthRepositoryImpl implements AuthRepository {
   Future<Result<void>> completeSocialSignup({
     required String name,
     required String username,
-    required String ageBand,
     required Map<String, String> legalAccept,
     String? referralPartnerId,
   }) async {
@@ -414,7 +413,6 @@ class AuthRepositoryImpl implements AuthRepository {
       await _client.rpc<dynamic>('complete_social_signup', params: {
         'p_name': name,
         'p_username': username,
-        'p_age_band': ageBand,
         'p_legal': legalAccept,
         'p_referral_partner': referralPartnerId,
       });
@@ -449,14 +447,42 @@ class AuthRepositoryImpl implements AuthRepository {
           .map((i) => i.provider)
           .toList();
 
+  /// Senha própria: contas e-mail/senha têm identidade 'email'; conta Google/Apple só ganha senha por aqui
+  /// (updateUser do Supabase, MESMO user.id) e o marcador password_set (dica de interface, nunca autoriza nada).
   @override
-  Future<Result<SocialOutcome>> linkSocial(SocialProvider provider) async {
+  bool get hasPassword {
+    final u = _client.auth.currentUser;
+    if (u == null) return false;
+    return linkedProviders.contains('email') || u.userMetadata?['password_set'] == true;
+  }
+
+  @override
+  Future<Result<void>> sendReauthenticationCode() async {
     try {
-      return Success(await _social.link(provider));
+      await _client.auth.reauthenticate();
+      return const Success(null);
     } on AuthException catch (e) {
-      return Error(_socialFailure(e));
+      final kind = classifyAuthError(e);
+      return Error(AuthFailure(kind == AuthErrorKind.network || kind == AuthErrorKind.rateLimited ? authErrorMessage(kind) : ServerFailure().message));
     } catch (_) {
-      return Error(AuthFailure(_socialMessage()));
+      return Error(UnexpectedFailure());
+    }
+  }
+
+  @override
+  Future<Result<void>> setPasswordWithCode({required String newPassword, required String code}) async {
+    try {
+      await _client.auth.updateUser(
+        UserAttributes(password: newPassword, nonce: code.trim(), data: const {'password_set': true}),
+      );
+      return const Success(null);
+    } on AuthException catch (e) {
+      final kind = classifyAuthError(e);
+      // Sem rede/limite: texto padrão. Senão devolve o código do GoTrue (reauthentication_not_valid, same_password,
+      // weak_password...) para a tela traduzir.
+      return Error(AuthFailure(kind == AuthErrorKind.network || kind == AuthErrorKind.rateLimited ? authErrorMessage(kind) : (e.code ?? 'error')));
+    } catch (_) {
+      return Error(UnexpectedFailure());
     }
   }
 

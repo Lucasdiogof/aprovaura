@@ -11,13 +11,20 @@ export const json = (b: unknown, status = 200) =>
   new Response(JSON.stringify(b), { status, headers: { 'content-type': 'application/json' } });
 
 /** Cliente "como o chamador" + usuário validado no GoTrue (nunca lido do corpo). */
-export async function caller(req: Request) {
+export async function caller(req: Request, opts: { allowPending?: boolean } = {}) {
   const auth = req.headers.get('Authorization');
   if (!auth) return null;
   const c = createClient(Deno.env.get('SUPABASE_URL')!, publishableKey(),
     { global: { headers: { Authorization: auth } }, auth: { persistSession: false } });
   const { data, error } = await c.auth.getUser();
-  return error || !data?.user ? null : { client: c, user: data.user };
+  if (error || !data?.user) return null;
+  // Cadastro social incompleto não compra, não restaura compra e não usa funções (o servidor também barra no gate SQL).
+  // Falha ao consultar = recusa (nunca libera por erro).
+  if (!opts.allowPending) {
+    const { data: pending, error: pe } = await admin().rpc('social_signup_pending', { p_user: data.user.id });
+    if (pe || pending === true) return null;
+  }
+  return { client: c, user: data.user };
 }
 
 export type Env = 'sandbox' | 'production';

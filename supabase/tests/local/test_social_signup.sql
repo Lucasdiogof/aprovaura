@@ -28,40 +28,38 @@ begin
   perform t_assert(not t_has_trial(u), '1b pendente não ganha teste');
   perform t_as(u);
   r := get_social_signup();
-  perform t_assert(r->>'pending' = 'true' and r->'missing' ?& array['name','username','age_band','legal'], '1c faltam nome, usuário, faixa e aceite');
+  perform t_assert(r->>'pending' = 'true' and r->'missing' ?& array['name','username','legal'], '1c faltam nome, usuário e aceite');
 
   -- 2. servidor recusa concluir sem cada exigência
-  begin perform complete_social_signup('', 'u1', 'adult', '{"privacy":"v1","terms":"v1"}'); ok := false; exception when sqlstate 'P0060' then ok := true; end;
+  begin perform complete_social_signup('', 'u1', '{"privacy":"v1","terms":"v1"}'); ok := false; exception when sqlstate 'P0060' then ok := true; end;
   perform t_assert(ok, '2a sem nome recusa');
-  begin perform complete_social_signup('Ana', '', 'adult', '{"privacy":"v1","terms":"v1"}'); ok := false; exception when sqlstate 'P0061' then ok := true; end;
+  begin perform complete_social_signup('Ana', '', '{"privacy":"v1","terms":"v1"}'); ok := false; exception when sqlstate 'P0061' then ok := true; end;
   perform t_assert(ok, '2b sem usuário recusa');
-  begin perform complete_social_signup('Ana', 'ana1', null, '{"privacy":"v1","terms":"v1"}'); ok := false; exception when sqlstate 'P0053' then ok := true; end;
-  perform t_assert(ok, '2c sem faixa etária recusa');
-  begin perform complete_social_signup('Ana', 'ana1', 'adult', '{"privacy":"v1"}'); ok := false; exception when sqlstate 'P0062' then ok := true; end;
+  begin perform complete_social_signup('Ana', 'ana1', '{"privacy":"v1"}'); ok := false; exception when sqlstate 'P0062' then ok := true; end;
   perform t_assert(ok, '2d sem aceitar todos os termos recusa');
-  begin perform complete_social_signup('Ana', 'ana1', 'adult', '{"privacy":"v0","terms":"v0"}'); ok := false; exception when sqlstate 'P0062' then ok := true; end;
+  begin perform complete_social_signup('Ana', 'ana1', '{"privacy":"v0","terms":"v0"}'); ok := false; exception when sqlstate 'P0062' then ok := true; end;
   perform t_assert(ok, '2e aceite de versão antiga não vale');
   perform t_assert(social_signup_pending(u) and not exists (select 1 from legal_acceptances where user_id = u), '2f recusa não deixa rastro');
 
   -- 3. conclusão válida: grava tudo, libera, concede o teste
-  perform complete_social_signup('Ana', 'ana1', 'adult', '{"privacy":"v1","terms":"v1"}');
+  perform complete_social_signup('Ana', 'ana1', '{"privacy":"v1","terms":"v1"}');
   perform t_assert(not social_signup_pending(u), '3a concluído');
   perform t_assert((select name from profiles where id = u) = 'Ana' and (select username from profiles where id = u) = 'ana1', '3b perfil gravado');
-  perform t_assert((select age_band from user_age_declarations where user_id = u) = 'adult', '3c faixa etária gravada');
+  perform t_assert(not exists (select 1 from user_age_declarations where user_id = u), '3c não cria declaração de idade (mesma regra do cadastro por e-mail)');
   perform t_assert((select count(*) from legal_acceptances where user_id = u) = 2, '3d aceite dos 2 documentos');
   perform t_assert(t_has_trial(u), '3e teste concedido só ao concluir');
   perform t_assert(get_social_signup()->>'pending' = 'false', '3f get_social_signup não pendente');
-  perform complete_social_signup('Outro', 'outro', 'adult', '{}');
+  perform complete_social_signup('Outro', 'outro', '{}');
   perform t_assert((select name from profiles where id = u) = 'Ana', '3g segunda chamada não altera');
 
   -- 4. usuário duplicado: transação inteira volta e a conta segue pendente
   u := t_pending_user('gs-new-2', 'snovo2@example.com');
   perform t_as(u);
-  begin perform complete_social_signup('Bia', 'ana1', 'adult', '{"privacy":"v1","terms":"v1"}'); ok := false; exception when unique_violation then ok := true; end;
-  perform t_assert(ok and social_signup_pending(u) and not exists (select 1 from user_age_declarations where user_id = u), '4 usuário duplicado recusa e segue pendente');
+  begin perform complete_social_signup('Bia', 'ana1', '{"privacy":"v1","terms":"v1"}'); ok := false; exception when unique_violation then ok := true; end;
+  perform t_assert(ok and social_signup_pending(u) and not exists (select 1 from legal_acceptances where user_id = u), '4 usuário duplicado recusa e segue pendente');
 
   -- 5. código de professor inválido nunca bloqueia
-  perform complete_social_signup('Bia', 'bia2', 'adult', '{"privacy":"v1","terms":"v1"}', null, 'CODIGO-INEXISTENTE');
+  perform complete_social_signup('Bia', 'bia2', '{"privacy":"v1","terms":"v1"}', null, 'CODIGO-INEXISTENTE');
   perform t_assert(not social_signup_pending(u), '5 código inválido não bloqueia a conclusão');
 
   -- 6. contas que não são sociais-novas não ficam pendentes

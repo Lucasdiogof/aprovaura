@@ -88,6 +88,7 @@ void main() {
     when(() => progress.getProfileStats()).thenAnswer((_) => Future.any([]));
     sl.registerLazySingleton<ProgressRepository>(() => progress);
     sl.registerLazySingleton<PartnersRepository>(FakePartnersRepository.new);
+    sl.registerLazySingleton<AuthRepository>(FakeAuthRepository.new);
   });
 
   tearDown(() => authCubit.close());

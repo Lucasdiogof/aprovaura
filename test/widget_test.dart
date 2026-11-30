@@ -107,7 +107,21 @@ class _FakeAuthRepository implements AuthRepository {
   List<String> get linkedProviders => const [];
 
   @override
-  Future<Result<SocialOutcome>> linkSocial(SocialProvider provider) =>
+  bool get hasPassword => false;
+
+  @override
+  Future<Result<void>> completeSocialSignup({
+    required String name,
+    required String username,
+    required Map<String, String> legalAccept,
+    String? referralPartnerId,
+  }) => throw UnimplementedError();
+
+  @override
+  Future<Result<void>> sendReauthenticationCode() => throw UnimplementedError();
+
+  @override
+  Future<Result<void>> setPasswordWithCode({required String newPassword, required String code}) =>
       throw UnimplementedError();
 
   @override

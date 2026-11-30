@@ -1,5 +1,5 @@
 -- Login social: AUTENTICAR não é CADASTRAR. Conta criada só por Google/Apple nasce "pendente" no servidor e só deixa
--- de ser pendente depois de nome, usuário, faixa etária, aceite dos termos/privacidade vigentes (e, opcional, professor).
+-- de ser pendente depois de nome, usuário, aceite dos termos/privacidade vigentes (e, opcional, professor).
 -- A verdade fica no banco (sobrevive a refresh, fechar o app, trocar de aparelho ou novo login); o app só mostra a tela.
 -- Contas existentes e contas e-mail/senha não têm linha aqui: nada muda para elas.
 
@@ -98,7 +98,6 @@ begin
   select name, username into v_p from profiles where id = v_uid;
   if coalesce(btrim(v_p.name), '') = '' then v_missing := array_append(v_missing, 'name'); end if;
   if coalesce(v_p.username, '') = '' then v_missing := array_append(v_missing, 'username'); end if;
-  if not exists (select 1 from user_age_declarations where user_id = v_uid) then v_missing := array_append(v_missing, 'age_band'); end if;
   if exists (select 1 from legal_documents d where d.is_current and not exists (
       select 1 from legal_acceptances a where a.user_id = v_uid and a.kind = d.kind and a.version = d.version)) then
     v_missing := array_append(v_missing, 'legal');
@@ -108,7 +107,7 @@ end $$;
 
 -- 3. Concluir (tudo ou nada; o servidor revalida tudo, a interface não é a proteção) --------------------------------
 create or replace function complete_social_signup(
-  p_name text, p_username text, p_age_band text, p_legal jsonb default '{}'::jsonb,
+  p_name text, p_username text, p_legal jsonb default '{}'::jsonb,
   p_referral_partner uuid default null, p_referral_code text default null
 ) returns void
 language plpgsql security definer set search_path = public, pg_temp as $$
@@ -118,9 +117,6 @@ begin
   if not social_signup_pending(v_uid) then return; end if;   -- idempotente
   if v_name = '' or length(v_name) > 80 then raise exception 'name required' using errcode = 'P0060'; end if;
   if v_user = '' then raise exception 'username required' using errcode = 'P0061'; end if;
-  if p_age_band is null or p_age_band not in ('under_13', '13_15', '16_17', 'adult') then
-    raise exception 'age band required' using errcode = 'P0053';
-  end if;
   if p_legal is null or jsonb_typeof(p_legal) <> 'object' then p_legal := '{}'::jsonb; end if;
   -- Aceite só da versão VIGENTE (como no cadastro por e-mail); falta de qualquer documento recusa tudo.
   for dd in select kind, version from legal_documents where is_current loop
@@ -135,8 +131,6 @@ begin
   end if;
   -- Usuário duplicado estoura 23505 no índice de profiles (a transação inteira volta).
   update profiles set name = v_name, username = v_user where id = v_uid;
-  insert into user_age_declarations (user_id, age_band, source) values (v_uid, p_age_band, 'signup')
-  on conflict (user_id) do update set age_band = excluded.age_band, declared_at = now();
   -- Professor é opcional; inválido/inativo nunca bloqueia (mesma regra do cadastro por e-mail).
   v_pid := p_referral_partner;
   if v_pid is null and nullif(btrim(p_referral_code), '') is not null then
@@ -160,11 +154,11 @@ begin
   if v_uid is not null and v_path not in ('', '/', '/profiles', '/rpc/is_username_available', '/rpc/get_my_access',
       '/rpc/get_public_app_config', '/rpc/list_active_partners', '/rpc/search_active_partners',
       '/rpc/resolve_referral_code', '/rpc/link_partner', '/rpc/get_my_partner',
-      '/rpc/get_legal_status', '/rpc/record_legal_acceptance', '/rpc/get_my_age_band', '/rpc/set_my_age_band',
+      '/rpc/get_legal_status', '/rpc/record_legal_acceptance',
       '/rpc/get_social_signup', '/rpc/complete_social_signup', '/rpc/get_my_access_context', '/rpc/touch_activity')
      and social_signup_pending(v_uid) then
     raise sqlstate 'PT403' using message = 'signup_incomplete',
-      hint = 'Finish the sign-up: name, username, age range and terms.';
+      hint = 'Finish the sign-up: name, username and terms.';
   end if;
   if not commercial_enforced()
      and not coalesce((select email_verification_required from commercial_config), false) then

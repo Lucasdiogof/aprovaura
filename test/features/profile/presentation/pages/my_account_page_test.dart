@@ -16,6 +16,10 @@ import 'package:aura/features/profile/presentation/pages/my_account_page.dart';
 import 'package:aura/shared/widgets/app_button.dart';
 import 'package:aura/shared/widgets/app_info_bottom_sheet.dart';
 
+import 'package:aura/features/auth/domain/repositories/auth_repository.dart';
+import 'package:aura/features/partners/domain/repositories/partners_repository.dart';
+
+import '../../../../helpers/fakes.dart';
 import '../../../../helpers/pump_app.dart';
 
 class _MockProfileRepository extends Mock implements ProfileRepository {}
@@ -43,6 +47,8 @@ void main() {
       ),
     );
     sl.registerSingleton<ProfileRepository>(profiles);
+    sl.registerSingleton<AuthRepository>(FakeAuthRepository());
+    sl.registerSingleton<PartnersRepository>(FakePartnersRepository());
     profileCubit = _MockProfileCubit();
     when(() => profileCubit.state).thenReturn(
       const ProfileState(

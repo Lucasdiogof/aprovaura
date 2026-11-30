@@ -78,7 +78,6 @@ abstract class AuthRepository {
   Future<Result<void>> completeSocialSignup({
     required String name,
     required String username,
-    required String ageBand,
     required Map<String, String> legalAccept,
     String? referralPartnerId,
   });
@@ -120,6 +119,13 @@ abstract class AuthRepository {
   /// Provedores já vinculados à conta logada (google, apple, email).
   List<String> get linkedProviders;
 
-  /// Vincula um provedor à conta logada (linkIdentity): mesmo ID, sem fusão automática.
-  Future<Result<SocialOutcome>> linkSocial(SocialProvider provider);
+  /// A conta já tem senha própria (e-mail/senha, ou senha criada depois pelo Google/Apple).
+  bool get hasPassword;
+
+  /// Reautenticação para criar/alterar senha: o Supabase envia um código de 6 dígitos ao e-mail da conta
+  /// (no "Ocultar meu e-mail" da Apple, ao endereço de retransmissão, que encaminha).
+  Future<Result<void>> sendReauthenticationCode();
+
+  /// Define a senha da conta JÁ logada (mesmo user.id, mesma conta), com o código da reautenticação.
+  Future<Result<void>> setPasswordWithCode({required String newPassword, required String code});
 }

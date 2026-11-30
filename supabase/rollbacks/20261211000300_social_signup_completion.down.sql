@@ -104,7 +104,7 @@ begin
     hint = 'An active Premium entitlement is required.';
 end $$;
 
-drop function if exists complete_social_signup(text, text, text, jsonb, uuid, text);
+drop function if exists complete_social_signup(text, text, jsonb, uuid, text);
 drop function if exists get_social_signup();
 drop function if exists social_signup_pending(uuid);
 drop table if exists social_signups;
