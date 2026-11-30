@@ -80,3 +80,16 @@ Auditoria (`pipeline/vies_alternativas.py` → `VIES_ALTERNATIVAS.md`): legado t
 5. Evitar pistas semânticas: a correta não repete palavras do enunciado mais que os distratores; não ser a única que fala de "regra geral"; distratores não podem ser contraditórios entre si de modo que revelem a correta por eliminação.
 6. Geradores determinísticos: o template deve variar a ordem de construção dos distratores e o texto base; `vies_alternativas.py` aponta família com padrão (ex.: `juros_taxa_implicita`: correta mais próxima do enunciado).
 7. Revisão pedagógica: marque `distratores: "fracos"` quando houver qualquer padrão acima; o `status` do lote alerta correta=mais longa >35%.
+
+
+## Naturalidade e profundidade (guia de qualidade, 30/11/2026)
+Fonte: `tool/content/externo/pacote_chatgpt/aprovaura-acervo-externo/GUIA_QUALIDADE_AUTORIA.md` (resumo editorial; sem estatísticas por banca). Vale para TODOS os especialistas, em complemento às regras de distratores acima.
+1. **Raciocínio antes do texto**: escreva primeiro a solução, o raciocínio avaliado (selecionar dado, interpretar representação, aplicar conceito, comparar casos) e os erros plausíveis; só depois redija enunciado e alternativas. Se a questão se resolve só reconhecendo uma palavra, refaça.
+2. **Contexto que muda a decisão**: o cenário precisa participar da solução (dado a selecionar, condição que altera a regra). Cenário de "ocupação + nome genérico" que pode ser apagado sem efeito é sinal de texto artificial. Interdisciplinaridade só vale se cada disciplina fornecer um passo indispensável.
+3. **Dificuldade por relações, não por leitura**: some conexões entre conceitos, não excesso de texto nem cálculo repetitivo. Cada lote deve conter ≥25% de itens que exijam 2+ passos de raciocínio e itens fáceis curtos e diretos (variar extensão e estrutura do enunciado).
+4. **Estrutura variada por família**: não repetir o mesmo comando, abertura ("Considere...", "Assinale a alternativa correta") nem mesma disposição de parágrafos em itens vizinhos; alternar afirmação a julgar, caso, interpretação de dado/tabela, cálculo, lacuna, comparação.
+5. **Distrator = erro real, explicado**: cada distrator representa um erro identificável (instituto vizinho, inversão de requisito, troca de unidade/ordem de grandeza, causalidade invertida) e a explicação diz por que o estudante cairia nele. Nada fora da categoria ou da unidade pedida.
+6. **Teste de leitura dupla**: (a) leia só o enunciado: a tarefa fica clara sem as alternativas? (b) leia só as alternativas: há pista (comprimento, especificidade, termos repetidos) que entregue a resposta? Corrija.
+7. **Sem derivação de questão de terceiros**: trocar nomes, cenário ou números de uma questão existente não cria autoria independente; não reproduzir nem parafrasear itens protegidos.
+8. **Normativas**: situação com fatos suficientes para decidir qual regra se aplica; cada alternativa erra em um requisito/agente/limite/exceção; dispositivo, vigência e `data_referencia` conferidos no cache.
+9. **Itens externos adaptados** têm fluxo próprio (`tool/content/externo/`); nunca são `autoral`. Ver `docs/content/EXTERNO_ACERVOS.md`.

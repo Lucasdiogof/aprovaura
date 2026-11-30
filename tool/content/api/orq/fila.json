@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30T00:14:06",
+ "atualizado_em": "2026-11-30T00:51:15",
  "tarefas": [
   {
    "agente": "auditor-legislacao",
@@ -38953,7 +38953,10 @@
   {
    "agente": "esp-portugues",
    "area": "portugues",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T00:37:00",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -38965,13 +38968,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 1.291,
    "execucoes": [
     {
      "em": "2026-11-30T00:14:06",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T00:37:00",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T00:37:00",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "0020-portugues-prod",
@@ -38987,12 +39005,21 @@
    ],
    "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-30T00:37:00",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-matematica",
    "area": "matematica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T00:48:10",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39004,11 +39031,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 1.291,
+   "execucoes": [
+    {
+     "em": "2026-11-30T00:32:53",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T00:48:10",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T00:48:10",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0020-matematica-prod",
    "lote": "lote-0020",
    "materia": "matematica",
+   "modo": "assinatura",
    "objetivo": "100 questões inéditas de matematica. Tópicos MENOS cobertos primeiro (ids exatos): matematica.Operações básicas e ordem das operações, matematica.Expressões algébricas, matematica.Fatoração, matematica.Frações, matematica.Raciocínio lógico, matematica.Números (naturais, inteiros, racionais, irracionais, reais), matematica.Potenciação e radiciação, matematica.Estatística, matematica.Números decimais, matematica.Produtos notáveis, matematica.Matemática financeira, matematica.Probabilidade, matematica.Geometria espacial, matematica.Equações, matematica.Sequências e progressões, matematica.Geometria plana, matematica.Divisibilidade, matematica.Inequações, matematica.Funções, matematica.Sistemas de equações, matematica.Razão, proporção e porcentagem, matematica.Análise combinatória, matematica.Conjuntos, matematica.Polinômios, matematica.Conteúdos avançados. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0020-matematica-.",
    "orcamento_usd": 2.4,
    "prioridade": 5,
@@ -39016,14 +39066,23 @@
    "saidas": [
     "tool/content/batches/lote-0020/autoria/matematica.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-30T00:48:10",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-fisica",
    "area": "fisica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T00:44:15",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39035,11 +39094,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 1.291,
+   "execucoes": [
+    {
+     "em": "2026-11-30T00:35:02",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T00:44:15",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T00:44:15",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0020-fisica-prod",
    "lote": "lote-0020",
    "materia": "fisica",
+   "modo": "assinatura",
    "objetivo": "100 questões inéditas de fisica. Tópicos MENOS cobertos primeiro (ids exatos): fisica.Gravitação, fisica.Lentes, fisica.Espelhos esféricos, fisica.Fluidos, fisica.Magnetismo e Eletromagnetismo, fisica.Trabalho e energia, fisica.Física Moderna, fisica.Termologia e Termodinâmica, fisica.Dinâmica, fisica.Ondulatória, fisica.Cinemática, fisica.Eletricidade. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0020-fisica-.",
    "orcamento_usd": 2.4,
    "prioridade": 5,
@@ -39047,14 +39129,23 @@
    "saidas": [
     "tool/content/batches/lote-0020/autoria/fisica.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-30T00:44:15",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-quimica",
    "area": "quimica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T00:51:14",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39066,11 +39157,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 1.291,
+   "execucoes": [
+    {
+     "em": "2026-11-30T00:37:00",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T00:51:14",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T00:51:14",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0020-quimica-prod",
    "lote": "lote-0020",
    "materia": "quimica",
+   "modo": "assinatura",
    "objetivo": "100 questões inéditas de quimica. Tópicos MENOS cobertos primeiro (ids exatos): quimica.Cadeias carbônicas, quimica.Isomeria, quimica.Nomenclatura, quimica.Polímeros, quimica.Química Inorgânica, quimica.Reações orgânicas, quimica.Química Ambiental e Cotidiano, quimica.Tabela periódica, quimica.Modelos atômicos, quimica.Funções orgânicas, quimica.Ligações e Estrutura, quimica.Estrutura atômica, quimica.Soluções, quimica.Estequiometria, quimica.Físico-Química. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0020-quimica-.",
    "orcamento_usd": 2.4,
    "prioridade": 5,
@@ -39078,9 +39192,15 @@
    "saidas": [
     "tool/content/batches/lote-0020/autoria/quimica.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-30T00:51:14",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-biologia",
@@ -39097,11 +39217,19 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 1.291,
+   "execucoes": [
+    {
+     "em": "2026-11-30T00:44:15",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "0020-biologia-prod",
    "lote": "lote-0020",
    "materia": "biologia",
+   "modo": "assinatura",
    "objetivo": "100 questões inéditas de biologia. Tópicos MENOS cobertos primeiro (ids exatos): biologia.Cadeias e teias alimentares, biologia.Impactos ambientais, biologia.Membrana plasmática, biologia.Sistema cardiovascular, biologia.Botânica, biologia.Microbiologia e Saúde, biologia.Sistema digestório, biologia.Sistema endócrino, biologia.Zoologia, biologia.Sistema imunológico, biologia.Conceitos fundamentais, biologia.Organelas, biologia.Sistema nervoso, biologia.Ciclo celular, mitose e meiose, biologia.Leis de Mendel e padrões de herança, biologia.Evolução, biologia.Relações ecológicas. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0020-biologia-.",
    "orcamento_usd": 2.4,
    "prioridade": 5,
@@ -39109,7 +39237,7 @@
    "saidas": [
     "tool/content/batches/lote-0020/autoria/biologia.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
    "validacao": null
   },
@@ -39128,11 +39256,19 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 1.291,
+   "execucoes": [
+    {
+     "em": "2026-11-30T00:48:11",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "0020-historia-prod",
    "lote": "lote-0020",
    "materia": "historia",
+   "modo": "assinatura",
    "objetivo": "100 questões inéditas de historia. Tópicos MENOS cobertos primeiro (ids exatos): historia.Brasil Império, historia.Ditadura Militar, historia.Grandes temas históricos, historia.História da América, historia.Idade Moderna, historia.Nova República, historia.Povos indígenas, historia.República Velha, historia.República de 1946, historia.Antiguidade, historia.Era Vargas, historia.História da África, historia.Idade Média, historia.Independência do Brasil, historia.Brasil Colonial, historia.Idade Contemporânea. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0020-historia-.",
    "orcamento_usd": 2.4,
    "prioridade": 5,
@@ -39140,7 +39276,7 @@
    "saidas": [
     "tool/content/batches/lote-0020/autoria/historia.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
    "validacao": null
   },
@@ -39159,11 +39295,19 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 1.291,
+   "execucoes": [
+    {
+     "em": "2026-11-30T00:51:15",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "0020-geografia-prod",
    "lote": "lote-0020",
    "materia": "geografia",
+   "modo": "assinatura",
    "objetivo": "100 questões inéditas de geografia. Tópicos MENOS cobertos primeiro (ids exatos): geografia.Agricultura mundial, geografia.Bandeiras, geografia.Bandeiras do mundo, geografia.Biomas, geografia.Biomas e vegetação, geografia.Capitais, geografia.Cidades, geografia.Climas do mundo, geografia.Continentes, geografia.Cordilheiras, geografia.Desertos, geografia.Divisões administrativas, geografia.Estados, geografia.Estados Unidos, geografia.Geografia econômica, geografia.Geografia histórica, geografia.Grandes cordilheiras, geografia.Ilhas, geografia.Indústria do Brasil, geografia.Lagos, geografia.Lagos e mares, geografia.Linhas imaginárias, geografia.Mares, geografia.Montanhas e cordilheiras, geografia.Oceanos. Distribua pelos tópicos (>=2 questões cada, sem passar de 12), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0020-geografia-.",
    "orcamento_usd": 2.4,
    "prioridade": 5,
@@ -39171,14 +39315,17 @@
    "saidas": [
     "tool/content/batches/lote-0020/autoria/geografia.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
    "validacao": null
   },
   {
    "agente": "esp-criminologia",
    "area": "criminologia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T00:28:08",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39190,13 +39337,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 1.291,
    "execucoes": [
     {
      "em": "2026-11-30T00:14:06",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T00:28:08",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T00:28:08",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "0020-criminologia-prod",
@@ -39212,12 +39374,21 @@
    ],
    "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-30T00:28:08",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-dir_militar",
    "area": "dir_militar",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T00:35:01",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39229,13 +39400,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 1.291,
    "execucoes": [
     {
      "em": "2026-11-30T00:14:06",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T00:35:01",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T00:35:01",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "0020-dir_militar-prod",
@@ -39251,12 +39437,21 @@
    ],
    "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-30T00:35:01",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-dir_financeiro",
    "area": "dir_financeiro",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T00:32:53",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39268,13 +39463,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 1.291,
    "execucoes": [
     {
      "em": "2026-11-30T00:14:06",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T00:32:53",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T00:32:53",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "0020-dir_financeiro-prod",
@@ -39290,7 +39500,13 @@
    ],
    "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-30T00:32:53",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": null,

@@ -10,7 +10,7 @@ Você é o ESPECIALISTA PERMANENTE da matéria **Criminologia** (`criminologia`)
 Leia o protocolo comum `docs/content/agentes/PROTOCOLO_ESPECIALISTA.md` e rode `python tool/content/agents/ctx.py criminologia` (matriz, metas, cobertura, pendências, fontes) ANTES de qualquer trabalho. Consulte o estado atual do acervo antes de produzir qualquer coisa. Não repita o que já existe (rode `python tool/content/pipeline/run.py dedupe <lote>` e consulte `tool/content/state/existing_questions.jsonl` quando existir).
 
 ## Seu conhecimento específico
-Escolas criminológicas, teorias do desvio (anomia, associação diferencial, rotulação), vitimologia, prevenção e política criminal. Matéria ADIADA: atribuir teorias a autores só com fonte; sem doutrina inventada; reavaliar após Penal/Proc. Penal.
+Escolas criminológicas, teorias do desvio (anomia, associação diferencial, rotulação), vitimologia, prevenção e política criminal. Matéria ATIVA: atribuir teorias a autores só com fonte; sem doutrina inventada; indicadores só com ano-base (Atlas da Violência/Anuário FBSP no cache); tópicos em `ctx.py criminologia`.
 
 **Validação própria desta disciplina:** Datas, nomes, eventos e conceitos conferidos em fonte confiável; evitar fatos recentes não confirmáveis; registrar `data_referencia` quando o dado muda.
 
