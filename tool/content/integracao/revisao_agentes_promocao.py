@@ -11,7 +11,7 @@ import collections, datetime, hashlib, json, os, subprocess, sys, urllib.error, 
 AQUI = os.path.dirname(os.path.abspath(__file__)); C = os.path.abspath(os.path.join(AQUI, ".."))
 sys.path[:0] = [AQUI, os.path.join(C, "lib"), os.path.join(C, "pipeline")]
 REF = "cesuqfgrtcitatxvokez"; VAULT = os.path.expanduser("~/.config/claude-secrets/vault.ps1")
-ST = os.path.join(C, "state", "revisao_agentes"); PROMO = os.path.join(ST, "promocao.json")
+ST = os.environ.get("REVISAO_ST") or os.path.join(C, "state", "revisao_agentes"); PROTO = os.environ.get("REVISAO_PROTO", "revisao-agentes-v1"); LOTE0 = int(os.environ.get("REVISAO_LOTE0", "1")); PROMO = os.path.join(ST, "promocao.json")
 DATA = "20261201"; TAM = 300
 MIG = os.path.join(C, "..", "..", "supabase", "migrations", "20261223000100_content_review_registry.sql")
 q = lambda s: "'" + str(s).replace("'", "''") + "'"
@@ -100,6 +100,7 @@ def preparar():
         s = slugs.get(mat); ids = {t["id"]: t for t in s["topicos"]} if s else {}
         if key in ids:  # tópico do curriculum 'novas': nó raiz por tópico
             no = nid(key)
+            if key not in nos and key not in tr: fora["topico_novo_sem_traducao_de_no:" + key] += 1; continue
             if key not in nos:
                 en, es = tr[key]
                 nos[key] = {"id": no, "key": key, "subject": mat, "pt": ids[key]["nome"], "en": en, "es": es, "area": s["area"], "ord": list(ids).index(key), "cats": sorted({CAT[c] for c in s["categorias"]})}
@@ -119,8 +120,8 @@ def preparar():
         itens.append({"id": a["id"], "materia": mat, "topico": key, "categorias": a["categorias"] or [CAT[c] for c in (s or {"categorias": ["C"]})["categorias"]],
                       "enunciado": a["enunciado"], "alternativas": e["alternativas"], "gabarito": e["gabarito"], "explicacao": e["explicacao"], "dificuldade": a["dificuldade"],
                       "origem": a.get("origem") or "autoral", "referencias": a.get("referencias") or [], "data_referencia": a.get("data_referencia"), "expira_em": a.get("expira_em"),
-                      "embaralhada": bool(e.get("embaralhada")), "classificacao": a["classificacao"]})
-    lotes = [(f"acervo-{DATA}-r{i // TAM + 1:03d}", itens[i:i + TAM]) for i in range(0, len(itens), TAM)]
+                      "embaralhada": bool(e.get("embaralhada")), "ordem_original": e.get("ordem_original"), "gabarito_antes": a["gabarito"], "classificacao": a["classificacao"]})
+    lotes = [(f"acervo-{DATA}-r{i // TAM + LOTE0:03d}", itens[i:i + TAM]) for i in range(0, len(itens), TAM)]
     json.dump({"itens": itens, "nos": list(nos.values()), "complementares": list(compl.values()), "fora": dict(fora), "lotes": [c for c, _ in lotes]}, open(PROMO, "w", encoding="utf-8"), ensure_ascii=False)
     print(json.dumps({"itens": len(itens), "nos": len(nos), "novos_raiz": sum(1 for n in nos.values() if not n.get("existente")), "complementares": len(compl), "fora": dict(fora), "lotes": [(c, len(i)) for c, i in lotes]}, ensure_ascii=False))
 
@@ -150,7 +151,7 @@ def sql_nos(p):
 def sql_staging(code, itens):
     s = ["begin;", f"insert into content_batches (code, version, description, status) values ({q(code)}, 1, 'revisao por agentes (revisao-agentes-v1) - aprovadas e corrigidas-aprovadas', 'em_staging') on conflict (code) do nothing;"]
     for d in itens:
-        prov = {"origin": d["origem"], "refs": d["referencias"], "embaralhada": d["embaralhada"], "id_pipeline": d["id"], "revisor_tipo": "agente_ia", "classificacao": d["classificacao"], "protocolo": "revisao-agentes-v1"}
+        prov = {"origin": d["origem"], "refs": d["referencias"], "embaralhada": d["embaralhada"], "id_pipeline": d["id"], "revisor_tipo": "agente_ia", "classificacao": d["classificacao"], "protocolo": PROTO}
         dr = q(d["data_referencia"]) + "::date" if d["data_referencia"] else "null"
         ex = q(d["expira_em"]) + "::date" if d["expira_em"] else "null"
         s.append("insert into content_question_staging (batch_id, source_key, subject, topic_key, categories, locale, prompt, options, correct_index, explanation, difficulty, provenance, validation_state, reference_date, expires_at) "
@@ -197,15 +198,15 @@ def backup():
 
 
 def registro():
-    reg = jl(os.path.join(C, "registro", "revisao_agentes.jsonl")); p = P(); mapa_q = {}
+    reg = jl(os.environ.get("REVISAO_REG") or os.path.join(C, "registro", "revisao_agentes.jsonl")); p = P(); mapa_q = {}
     s = ["begin;"]
     for r in reg:
-        s.append("insert into content_review_registry (source_key, batch_code, materia, topico, classificacao, revisor_tipo, revisores, motivos, fontes_verificadas, vigencia, dificuldade_final, texto_sha256, reviewed_on) values "
-                 f"({q(r['id'])}, null, {q(r['materia'])}, {q(r.get('topico'))}, {q(r['classificacao'])}, 'agente_ia', {q(json.dumps(r['revisores'], ensure_ascii=False))}::jsonb, {q(json.dumps(r['motivos'], ensure_ascii=False))}::jsonb, "
+        s.append("insert into content_review_registry (source_key, batch_code, protocolo, materia, topico, classificacao, revisor_tipo, revisores, motivos, fontes_verificadas, vigencia, dificuldade_final, texto_sha256, reviewed_on) values "
+                 f"({q(r['id'])}, null, {q(PROTO)}, {q(r['materia'])}, {q(r.get('topico'))}, {q(r['classificacao'])}, 'agente_ia', {q(json.dumps(r['revisores'], ensure_ascii=False))}::jsonb, {q(json.dumps(r['motivos'], ensure_ascii=False))}::jsonb, "
                  f"{q(json.dumps(r['fontes_verificadas'], ensure_ascii=False))}::jsonb, {q(r.get('vigencia'))}, {q(r.get('dificuldade_final'))}, {q(r.get('texto_sha256'))}, {q(r['data'])}::date) on conflict (source_key, protocolo) do nothing;")
     # vincula a questão promovida (id determinístico md5(code:source_key))
     s.append("update content_review_registry g set question_id = s.promoted_question_id, batch_code = b.code from content_question_staging s join content_batches b on b.id = s.batch_id "
-             "where s.source_key = g.source_key and b.code like 'acervo-%-r%' and s.promoted_question_id is not null;")
+             "where s.source_key = g.source_key and g.protocolo = '"+PROTO+"' and b.code like 'acervo-%-r%' and s.promoted_question_id is not null;")
     s += ["commit;", "select json_build_object('registro',(select count(*) from content_review_registry),'vinculadas',(select count(question_id) from content_review_registry)) j;"]
     print(run("\n".join(s)))
 
@@ -229,8 +230,9 @@ def main():
         print(run(STAT) if alvo == "pgtest" else __import__("prodread").select(STAT))
     elif fase == "reverter":
         ids = ",".join(q(n["id"]) for n in p["nos"] if not n.get("existente")) + ("," if any(not n.get("existente") for n in p["nos"]) and p["complementares"] else "") + ",".join(q(n["id"]) for n in p["complementares"])
+        if PROTO != "revisao-agentes-v1": ids = ""  # rodadas seguintes não apagam nós (podem ser da rodada 1)
         s = ["begin;"] + [f"select content_unpromote_batch({q(c)}) from content_batches where code={q(c)} and status='promovido';" for c in p["lotes"]]
-        s += ["delete from content_review_registry where protocolo='revisao-agentes-v1';"] + ([f"delete from catalog_nodes where id in ({ids});"] if ids else [])
+        s += ["delete from content_review_registry where protocolo='"+PROTO+"';"] + ([f"delete from catalog_nodes where id in ({ids});"] if ids else [])
         s += [f"delete from content_question_staging where batch_id in (select id from content_batches where code in ({','.join(q(c) for c in p['lotes'])}));", f"delete from content_batches where code in ({','.join(q(c) for c in p['lotes'])});", "commit;", "select json_build_object('ok', true) j;"]
         print(run("\n".join(s)))
 
