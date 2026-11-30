@@ -9,7 +9,7 @@ AG = os.path.join(ROOT, ".claude", "agents")
 # Agrupamentos só com autorização EXPRESSA do usuário: {matéria: agente}. Vazio = um especialista próprio por matéria.
 AGRUPAMENTOS_AUTORIZADOS = {}
 TRANSVERSAIS_MIN, TOTAL_MIN = 10, 88
-TAMANHO_MAX = 6500  # bytes por agente: contexto reduzido (economia de tokens)
+TAMANHO_MAX = 7500  # bytes por agente: contexto reduzido (economia de tokens). Era 6500; subiu com o protocolo de revisão R1/R2/R3 (79aa48f), máx atual 7372
 
 
 def jl(p):
@@ -27,7 +27,7 @@ def fontes():
     import gerador as G
     f["geradores"] = {v[0] for v in G.FAMILIAS.values()}
     app = open(os.path.join(ROOT, "lib", "features", "subjects", "domain", "entities", "subject.dart"), encoding="utf-8").read()
-    enum = re.search(r"enum Subject \{(.*?)(?:;|\n\})", app, re.S).group(1)
+    enum = re.search(r"enum Subject(?: implements \w+)? \{(.*?)(?:;|\n\})", app, re.S).group(1)
     nomes = re.findall(r"^\s{2}([a-z][A-Za-z]*)\s*,", enum + ",", re.M)
     f["app"] = {{"educacaoFisica": "educacao_fisica"}.get(n, n) for n in nomes if n != "redacao"} | {"redacao"}
     pl = set()

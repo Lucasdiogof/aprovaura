@@ -66,7 +66,8 @@ try:
     ok("3 reverificação zera a confirmação (login seguinte pede o código)", one("select email_confirmed_at is null from auth.users where id=%s", legacy_autoconfirmed) is True)
     q("update commercial_config set legacy_verification_deadline = now() - interval '1 minute'")
     ok("3 legado fora do prazo e sem prova passa a exigir", must(legacy_autoconfirmed) is True)
-    q("update auth.users set email_confirmed_at = now() where id=%s", legacy_autoconfirmed)
+    # o GoTrue real envia o código (confirmation_sent_at) antes de confirmar; autoconfirm nunca envia (migration 20261211000100 §0)
+    q("update auth.users set confirmation_sent_at = now(), email_confirmed_at = now() where id=%s", legacy_autoconfirmed)
     ok("3 legado que digita o código volta a ser liberado, dados preservados", must(legacy_autoconfirmed) is False
        and one("select count(*) from auth.users where id=%s", legacy_autoconfirmed) == 1)
     q("select require_email_reverification(%s)", admin)

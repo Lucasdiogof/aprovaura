@@ -4,10 +4,10 @@ Pré-requisito: KEEP=1 bash tool/db/empty_db_check.sh  (sobe o Postgres em 127.0
 Uso: python tool/db/concurrency_tests.py
 Recusa rodar em qualquer host que não seja o loopback (nunca contra produção).
 """
-import json, sys, threading, uuid
+import json, os, sys, threading, uuid
 import psycopg
 
-HOST, PORT = "127.0.0.1", 55432
+HOST, PORT = "127.0.0.1", int(os.environ.get("DBPORT", 55432))
 DSN = dict(host=HOST, port=PORT, user="postgres", password="x", dbname="postgres", autocommit=True)
 passed, failed = 0, []
 RUN = uuid.uuid4().hex[:6]  # ids/chaves únicos por rodada (a chave de idempotência é global)
