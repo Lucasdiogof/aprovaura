@@ -1,6 +1,7 @@
 -- Rollback de 20261218000100_question_validity.sql.
--- ORDEM: (1) este arquivo; (2) reexecute 20261214000100_category_aware_rpcs.sql; (3) reexecute 20261217000100_category_aware_user_features.sql
--- (2 e 3 devolvem as RPCs sem servable_questions). Este arquivo restaura catalog_node_progress e get_quick_practice_questions(integer) de produção.
+-- ORDEM: (1) este arquivo; (2) rollbacks/20261217000100_category_aware_user_features.down.sql; (3) reexecute 20261214000100_category_aware_rpcs.sql;
+-- (4) reexecute 20261217000100_category_aware_user_features.sql (a 20261217 não é idempotente sem o passo 2). 3 e 4 devolvem as RPCs sem servable_questions.
+-- Este arquivo restaura catalog_node_progress e get_quick_practice_questions(integer) de produção.
 drop function if exists get_mock_exam_availability(text);
 drop function if exists create_mock_exam(jsonb, text);
 -- Os dados de revisão (colunas review_*) ficam; descomente o fim para removê-los também.
