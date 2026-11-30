@@ -139,11 +139,12 @@ class _PracticePageState extends State<PracticePage> {
               sliver: SliverGrid(
                 gridDelegate: SliverGridDelegateWithMaxCrossAxisExtent(
                   // Large system fonts: one column, and a card tall enough
-                  // for the scaled text (the fixed part is icon + padding).
+                  // for the scaled text (the fixed part is icon + padding;
+                  // the scaled part is worst case: 2 label lines + 4 description lines).
                   maxCrossAxisExtent: textScale > 1.15 ? 600 : 280,
                   mainAxisSpacing: 12,
                   crossAxisSpacing: 12,
-                  mainAxisExtent: 70 + 90 * textScale,
+                  mainAxisExtent: 70 + 104 * textScale,
                 ),
                 delegate: SliverChildBuilderDelegate(
                   // Redação is one of the subjects (last unless picked as

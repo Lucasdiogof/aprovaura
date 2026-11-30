@@ -17,6 +17,7 @@ import 'package:aura/features/auth/presentation/cubit/auth_cubit.dart';
 import 'package:aura/features/streak/domain/entities/streak.dart';
 import 'package:aura/features/streak/domain/repositories/streak_repository.dart';
 import 'package:aura/features/streak/presentation/cubit/streak_cubit.dart';
+import 'package:aura/features/auth/domain/entities/social_auth.dart';
 import 'package:aura/features/xp/domain/entities/user_xp.dart';
 import 'package:aura/features/xp/domain/repositories/xp_repository.dart';
 import 'package:aura/features/xp/presentation/cubit/xp_cubit.dart';
@@ -77,6 +78,37 @@ class _FakeAuthRepository implements AuthRepository {
 
   @override
   Future<Result<void>> deleteAccount() => throw UnimplementedError();
+
+  @override
+  Future<Result<void>> verifyRecoveryToken({required String tokenHash}) =>
+      throw UnimplementedError();
+
+  @override
+  Future<Result<SocialOutcome>> signInWithSocial(
+    SocialProvider provider, {
+    String? next,
+  }) => throw UnimplementedError();
+
+  @override
+  Future<AppUser?> waitForBrowserSignIn({
+    Duration timeout = const Duration(minutes: 2),
+  }) => throw UnimplementedError();
+
+  @override
+  Future<void> prepareSocialAccount() async {}
+
+  @override
+  String? get suggestedDisplayName => null;
+
+  @override
+  bool get hasSocialIdentity => false;
+
+  @override
+  List<String> get linkedProviders => const [];
+
+  @override
+  Future<Result<SocialOutcome>> linkSocial(SocialProvider provider) =>
+      throw UnimplementedError();
 
   @override
   AppUser? get currentUser => null;

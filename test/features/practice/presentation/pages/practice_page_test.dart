@@ -189,7 +189,7 @@ void main() {
       // Tall enough that the whole (lazily built) grid is on screen at
       // once -- these tests read every SubjectCard's position, not just
       // whichever ones a short viewport happened to build.
-      tester.view.physicalSize = const Size(390, 1400);
+      tester.view.physicalSize = const Size(390, 3200);
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.reset);
 
@@ -206,7 +206,7 @@ void main() {
     testWidgets(
       'focused subjects move to the front, in the order they were favorited',
       (tester) async {
-        tester.view.physicalSize = const Size(390, 1400);
+        tester.view.physicalSize = const Size(390, 3200);
         tester.view.devicePixelRatio = 1;
         addTearDown(tester.view.reset);
 
@@ -254,7 +254,7 @@ void main() {
     testWidgets('Redação closes the grid unless it is in focus', (
       tester,
     ) async {
-      tester.view.physicalSize = const Size(390, 1600);
+      tester.view.physicalSize = const Size(390, 3200);
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.reset);
       List<Subject> order() => tester
@@ -292,7 +292,7 @@ void main() {
     });
 
     testWidgets('the Redação tile opens the essay themes', (tester) async {
-      tester.view.physicalSize = const Size(390, 1600);
+      tester.view.physicalSize = const Size(390, 3200);
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.reset);
       await tester.pumpApp(
