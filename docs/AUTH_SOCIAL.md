@@ -123,3 +123,27 @@ powershell -NoProfile -ExecutionPolicy Bypass -File "$env:USERPROFILE\.config\cl
 2. Supabase > Authentication > Providers > Apple > *Secret Key (for OAuth)*: cole o JWT e salve; depois limpe a área de transferência.
 3. Anote a data de expiração impressa e crie um lembrete 30 dias antes. Expirado = login Apple (Android/Web) falha; iOS nativo e a revogação na exclusão não dependem dele (a Edge Function assina um JWT próprio por chamada).
 4. Rotação da chave `.p8` (se vazar): Apple Developer > Keys > revogar e criar outra; `vault update` com `--stdin`; gerar novo JWT; atualizar os secrets das Edge Functions.
+
+## 9. Google — clientes criados e configuração no Supabase
+
+Projeto Google Cloud "Aura" (`gen-lang-client-0711282501`, nº `288750586812`). Todos os valores sensíveis estão no cofre (`google.aprovaura.production.*`); aqui só identificadores públicos.
+
+| Cliente | Client ID (prefixo) | SHA-1 |
+|---|---|---|
+| Web "AprovaAura Web" | `288750586812-3o9411b5…` | — (origem `https://aprovaura.lucksrei.com`; callback do Supabase) |
+| Android debug | `…-mjqdnhu3…` | `C7:72:6A:25:BD:9B:EB:4F:7C:4D:F2:A3:08:90:D0:34:C2:B3:17:50` |
+| Android upload | `…-aek42uo3…` | `D7:E8:E8:66:58:F9:3C:3A:80:28:3F:4C:EB:52:3F:C5:C1:03:D3:36` |
+| Android Play (atual) | `…-bfntisim…` | `30:79:53:64:4A:CA:47:9B:2E:BC:57:92:05:13:21:C0:C9:A0:65:5D` |
+| Android Play (anterior) | `…-hc29m8826…` | `63:AE:D9:73:E0:BB:21:05:5C:D7:99:D6:25:DF:BC:D6:7C:88:86:1E` |
+
+**Como o fluxo usa isso:** no Android o app chama `GoogleSignIn.initialize(serverClientId: <Client ID Web>)`. O Google escolhe o cliente Android pelo pacote + SHA-1 do APK instalado (por isso um cliente por assinatura), mas o `id_token` volta com `aud` = **Client ID Web**. Logo o Supabase só valida o Web.
+
+**Supabase > Authentication > Providers > Google (QA primeiro):**
+- *Client IDs*: **somente o Client ID Web** (audiência autorizada mínima). Os Android não precisam constar; incluí-los só ampliaria a lista de audiências aceitas sem benefício neste fluxo. (Se algum dia o app passar a pedir token sem `serverClientId`, aí o ID Android entra.)
+- *Client Secret*: o do cliente Web (cofre: `oauth-web-client-secret`).
+- *Skip nonce check*: desligado (o fluxo Android nativo funciona sem nonce; iOS usa OAuth no navegador).
+- Web/OAuth no navegador usa o callback `https://<ref>.supabase.co/auth/v1/callback` (já cadastrado no cliente Web).
+
+**Chave pós-quântica do Play (assinatura híbrida):** segundo a [ajuda do Play Console](https://support.google.com/googleplay/android-developer/answer/9842756) e o [blog de segurança do Android](https://blog.google/security/security-for-the-quantum-era-implementing-post-quantum-cryptography-in-android/), a assinatura híbrida (RSA clássica + ML-DSA-65) só vale no Android 17+; versões antigas seguem usando a chave clássica. Ao fazer "Upgrade key", é preciso registrar os fingerprints das duas chaves novas nos provedores de API. Para nós: os dois clientes Play (atual e anterior) já cobrem a rotação clássica; **nenhum cliente novo agora**. Ao executar o upgrade no Play Console, copiar o SHA-1 da nova chave clássica e, se o Console listar, o da PQC, e criar clientes Android adicionais só então. Não verifiquei como o Google Sign-In trata a assinatura híbrida (a documentação consultada não cobre) — validar em dispositivo Android 17 após o upgrade.
+
+**Próximo passo exato:** Supabase (projeto de **QA**) > Authentication > Providers > **Apple** primeiro ou Google, em qualquer ordem, mas com a ordem de §6: gerar o JWT da Apple (`apple-client-secret.ps1`), preencher Apple (Client IDs `com.lucasdiogof.aprovaura,com.lucasdiogof.aprovaura.signin` + JWT) e Google (Client ID Web + secret), ligar *Allow manual linking*, adicionar `com.lucasdiogof.aprovaura://login-callback` às Redirect URLs e cadastrar os secrets das Edge Functions — tudo só com sua autorização para mexer em QA; produção por último.
