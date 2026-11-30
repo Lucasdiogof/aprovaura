@@ -15,12 +15,12 @@ Uma questão com várias versões conta uma vez, pela versão atual, com UM esta
 | duplicadas entre atuais | 21 |
 | duplicadas do acervo legado | 0 |
 | questoes unicas | 9654 |
-| publicavel | 6541 |
+| publicavel | 6535 |
 | aguardando revisao humana | 896 |
 | rejeitadas versao atual | 1528 |
 | em aberto | 106 |
-| bloqueada qualidade | 583 |
-| aprovadas versao atual | 7437 |
+| bloqueada qualidade | 589 |
+| aprovadas versao atual | 7431 |
 | publicadas em producao | 0 |
 
 ## Por lote (lote da versão atual)
@@ -35,12 +35,12 @@ Uma questão com várias versões conta uma vez, pela versão atual, com UM esta
 | lote-0006 | 702 | 145 | 42 | 0 |
 | lote-0007 | 74 | 0 | 24 | 0 |
 | lote-0008 | 831 | 0 | 9 | 0 |
-| lote-0009 | 515 | 0 | 30 | 0 |
+| lote-0009 | 513 | 0 | 30 | 0 |
 | lote-0010 | 232 | 0 | 0 | 0 |
-| lote-0011 | 437 | 0 | 8 | 0 |
-| lote-0012 | 194 | 0 | 0 | 0 |
+| lote-0011 | 436 | 0 | 8 | 0 |
+| lote-0012 | 193 | 0 | 0 | 0 |
 | lote-0013 | 310 | 0 | 160 | 0 |
-| lote-0014 | 168 | 0 | 0 | 0 |
+| lote-0014 | 166 | 0 | 0 | 0 |
 | lote-0015 | 71 | 118 | 242 | 47 |
 | lote-0016 | 124 | 0 | 0 | 0 |
 | lote-0017 | 212 | 0 | 328 | 0 |
@@ -53,10 +53,10 @@ Uma questão com várias versões conta uma vez, pela versão atual, com UM esta
 
 | matéria | publicável | humana pendente | rejeitada | em aberto | únicas |
 |---|---|---|---|---|---|
-| matematica | 690 | 0 | 34 | 0 | 725 |
+| matematica | 688 | 0 | 34 | 0 | 725 |
 | estatistica | 482 | 0 | 1 | 0 | 483 |
 | fisica | 329 | 0 | 17 | 1 | 347 |
-| banco_dados | 293 | 0 | 1 | 0 | 294 |
+| banco_dados | 292 | 0 | 1 | 0 | 294 |
 | quimica | 238 | 0 | 10 | 20 | 275 |
 | biologia | 230 | 0 | 9 | 0 | 248 |
 | logica_programacao | 239 | 0 | 1 | 0 | 240 |
@@ -66,13 +66,13 @@ Uma questão com várias versões conta uma vez, pela versão atual, com UM esta
 | contabilidade_publica | 0 | 30 | 114 | 40 | 184 |
 | economia | 156 | 0 | 19 | 0 | 176 |
 | filosofia | 79 | 0 | 31 | 1 | 173 |
-| informatica | 172 | 0 | 0 | 0 | 172 |
+| informatica | 170 | 0 | 0 | 0 | 172 |
 | gestao_projetos | 157 | 0 | 1 | 0 | 164 |
 | contabilidade_geral | 150 | 0 | 0 | 0 | 161 |
 | sistemas_operacionais | 121 | 0 | 0 | 0 | 144 |
 | portugues | 55 | 0 | 39 | 0 | 140 |
 | adm_publica | 125 | 0 | 6 | 0 | 137 |
-| educacao_financeira | 130 | 0 | 1 | 0 | 131 |
+| educacao_financeira | 129 | 0 | 1 | 0 | 131 |
 | didatica | 119 | 0 | 7 | 0 | 131 |
 | gestao_pessoas | 98 | 0 | 24 | 0 | 130 |
 | historia | 94 | 0 | 19 | 0 | 125 |

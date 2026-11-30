@@ -16,8 +16,10 @@ r2 = sorted({r["id"] for f in glob.glob(os.path.join(C, "batches", "lote-*", "re
              if any(isinstance(t, str) and pad.search(t) for t in r.get("analise") or []) and r["id"] in pub})
 aud = os.path.join(C, "state", "auditoria_pedagogica_amostra.jsonl")
 r3 = sorted({r["id"] for r in jl(aud) if r.get("classe") in ("erro", "ridicula", "artificial") and r["id"] in pub}) if os.path.exists(aud) else []
+ag = [r for f in glob.glob(os.path.join(C, "state", "auditoria_geral", "resultado_*.jsonl")) for r in jl(f)]
+r3 = sorted(set(r3) | {r["id"] for r in ag if (r.get("recomendacao") == "descartar" or r.get("classe") in ("erro", "ridicula", "artificial")) and r["id"] in pub})
 B = [dict(motivo="referencia_obrigatoria_nao_verificada (fonte_verificada=false na revisao independente)", ids=r1),
      dict(motivo="resolucao_cega_invalida (justificativa preenchida automaticamente); reabrir validacao", ids=r2),
-     dict(motivo="auditoria_pedagogica: item com erro/artificial/ridiculo", ids=r3)]
+     dict(motivo="auditoria_pedagogica: item com erro/artificial/ridiculo ou recomendacao de descarte (amostras 30/11)", ids=r3)]
 json.dump({"gerado_por": "qualidade/gerar_bloqueios.py", "bloqueios": B}, open(os.path.join(C, "state", "qualidade_bloqueios.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
 print({b["motivo"][:30]: len(b["ids"]) for b in B}, "total unico", len({i for b in B for i in b["ids"]}))

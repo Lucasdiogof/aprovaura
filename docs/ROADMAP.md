@@ -23,6 +23,17 @@ Regras permanentes da expansão (29/11/2026):
 
 Restrições: nada em produção, nada publicado, nenhum push, nenhuma chamada de API paga. Revisão humana especializada segue exigida (jurídico/contábil).
 
+## Rodada de qualidade (iniciada em 30/11/2026; prioridade vigente)
+Decisão do dono: **pausar autoria e novas famílias geradoras; não abrir lote-0022**; especialistas atuam como revisores/curadores; qualidade > volume; externos são frente principal; meta de 20 mil continua, sem geração em massa até concluir esta rodada.
+- **Contagem após bloqueios:** 8.663 (fim do lote-0019) +822 (0020) +248 (0021) = 9.733 → −589 bloqueadas por qualidade = **9.144 aptas** (45,7%). Bloqueio sem apagar: `tool/content/state/qualidade_bloqueios.json` (gerado por `qualidade/gerar_bloqueios.py`; lido por `pipeline/canonica.py`). Motivos: 562 com referência obrigatória não verificada, 20 com cega invalidada, 7 com erro/artificial/descarte na auditoria.
+- **Cega com justificativa automática:** só a de marketing (49 justificativas, 32 itens; padrão "(alternativa N: …)"); nenhum outro lote tem o padrão. Itens afetados bloqueados até nova resolução cega real. Limite: outros preenchimentos automáticos com forma diferente não seriam detectados por esse padrão.
+- **Auditoria geral (amostra estratificada, seed fixa; 328 itens somando a anterior):** ver `docs/content/PAINEL_QUALIDADE.md` e `tool/content/state/auditoria_geral/`. Padrões: legado de produção fraco (~50% com problema em 100 itens; correta mais longa em 67%; 18/18 "difícil" inflados), geradores com explicação-modelo e moldes repetidos (famílias suspeitas listadas em `resumo_B.md`), autorais recentes com distratores caricatos/absolutos e rótulo de dificuldade inflado. Sem erro factual confirmado (sem conferência em fonte oficial). Taxas NÃO extrapoláveis.
+- **Triagem mecânica do legado (produção intocada):** `qualidade/triagem_legado.py` → `state/legado_triagem.json` (334 itens com ≥2 sinais de forma).
+- **Reparos:** 312 itens "ajustar" (0019: 88, 0020: 104, 0021: 120): só 15 são puramente cosméticos; ~230 têm distratores/pistas e ~100 têm problema de conteúdo. Decisão: reparar só o que não equivale a escrever questão nova; descartar o resto. NÃO feito ainda. `concurso_pena`: nenhum item publicável da família (recertificação pendente só bloqueia uso futuro). Arquivologia (47), ética empresarial e sociologia retidas: pendentes.
+- **Externo:** KS2: 26 transcrições corrigidas contra os PDFs oficiais (hash conferido) em `externo/staging/ks2_corrigido.jsonl` (6 usam `<u>`: confirmar renderizador); lote 01 (97) e lote 02 em curadoria com descarte prévio por relevância.
+- **ENEM:** preparação local; controle de liberação em `tool/content/liberacao/`; protocolo Inep pendente ≠ autorização; perfis de extração/cruzamento ainda não feitos.
+- **Teorias/trilhas:** pacote adicional do ChatGPT Work a caminho; pipeline existente a preparar para receber (não duplicar).
+
 ## Pausa em 30/11/2026 (retomar quando o dono pedir)
 Nova ordem (30/11): 1) consolidar lotes 0020/0021; 2) testes, falhas e revisões; 3) integrar acervos externos v1/v2; 4) auditar qualidade autoral; 5) integração técnica do ENEM (somente local, bloqueada); 6) teorias, trilhas, traduções; 7) autoria nova só para lacunas relevantes. Sem novos lotes de autoria.
 - **Lote-0020:** gates feitos (822 publicáveis, 157 rejeitadas, 21 em revisão). Itens "ajustar" viraram rejeitados; reparo pendente.

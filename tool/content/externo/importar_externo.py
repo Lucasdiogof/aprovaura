@@ -171,6 +171,7 @@ if __name__ == "__main__":
         rest = [r for r in sel if r["id"] not in feitos]; por = collections.defaultdict(list)
         for r in rest: por[r["materia"]].append(r)
         cota = {"biologia": int(n * .5), "fisica": int(n * .35)}; cota["estatistica"] = n - sum(cota.values()); out = []
+        if len(sys.argv) > 4: cota = dict(zip(("biologia", "fisica", "estatistica"), map(int, sys.argv[4].split(","))))
         for m, q in cota.items(): out += por[m][:q]
         with open(os.path.join(ST, f"objetivas_{nome}.jsonl"), "w", encoding="utf-8", newline="\n") as f:
             for r in out: f.write(json.dumps(registro(r), ensure_ascii=False) + "\n")
