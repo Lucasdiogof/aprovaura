@@ -23,6 +23,15 @@ Regras permanentes da expansão (29/11/2026):
 
 Restrições: nada em produção, nada publicado, nenhum push, nenhuma chamada de API paga. Revisão humana especializada segue exigida (jurídico/contábil).
 
+## Encerramento da etapa de expansão (30/11/2026)
+
+- **Meta revista:** 10 mil deixou de ser obrigatória; etapa encerrada com **9.259 aptas** (2.609 produção + 6.650 novas publicáveis). Publicadas em produção: 0.
+- **Escopo do app:** apenas questões, alternativas, gabaritos e explicações. Aulas, flashcards, resumos, fichas, trilhas, fórmulas e cursos NÃO serão implementados agora. Pacote teórico do ChatGPT Work preservado, sem integração.
+- **Gate de fontes refinado** (aprovado pelo dono): cálculo/gramática/idiomas/conceito consolidado dispensam fonte externa se objetivamente verificáveis; normativas, fatos específicos e atribuições continuam bloqueadas (476 bloqueadas de fonte; 483 no total).
+- **Reparos:** 9 rótulos de dificuldade corrigidos por Python e reativados. Demais "ajustar" e 91 em aberto ficam pendentes (custo/benefício).
+- **Pendências humanas:** `docs/content/PENDENCIAS_REVISAO_HUMANA.md` (896 aguardando especialista, bloqueadas, externos, ENEM). Caminho: `docs/content/CAMINHO_10MIL.md`.
+- Preservados: 82 matérias/especialistas, acervos externos, preparação ENEM. Sem novos lotes, geradores, auditorias gerais ou lotes externos. Próxima etapa a definir pelo dono.
+
 ## Rodada de qualidade (iniciada em 30/11/2026; prioridade vigente)
 Decisão do dono: **pausar autoria e novas famílias geradoras; não abrir lote-0022**; especialistas atuam como revisores/curadores; qualidade > volume; externos são frente principal; meta de 20 mil continua, sem geração em massa até concluir esta rodada.
 - **Contagem após bloqueios:** 8.663 (fim do lote-0019) +822 (0020) +248 (0021) = 9.733 → −589 bloqueadas por qualidade = **9.144 aptas** (45,7%). Bloqueio sem apagar: `tool/content/state/qualidade_bloqueios.json` (gerado por `qualidade/gerar_bloqueios.py`; lido por `pipeline/canonica.py`). Motivos: 562 com referência obrigatória não verificada, 20 com cega invalidada, 7 com erro/artificial/descarte na auditoria.
