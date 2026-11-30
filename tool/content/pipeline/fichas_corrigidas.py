@@ -26,11 +26,12 @@ for c in cor:
     if vf: novos[c["id"]]["verificar_fonte"] = vf
 print("ERROS:" if erros else "ok", erros if erros else f"{len(cor)} fichas válidas")
 if sim and not erros:
-    bk = os.path.join(L6, "versoes", "fichas_pre_correcao"); os.makedirs(bk, exist_ok=True); n = 0
-    for f in glob.glob(os.path.join(L6, "autoria", "*teoria_compl.jsonl")):
+    n = 0
+    for f in glob.glob(os.path.join(D, "..", "batches", "lote-*", "autoria", "*teoria*.jsonl")):
         rows = rd(f)
         if not any(r["id"] in novos for r in rows): continue
-        shutil.copy(f, os.path.join(bk, os.path.basename(f)))
+        bk = os.path.join(os.path.dirname(os.path.dirname(f)), "versoes", "fichas_pre_correcao"); os.makedirs(bk, exist_ok=True)
+        if not os.path.exists(os.path.join(bk, os.path.basename(f))): shutil.copy(f, os.path.join(bk, os.path.basename(f)))  # preserva a versão original (1ª correção)
         with open(f, "w", encoding="utf-8", newline="\n") as o:
             for r in rows:
                 if r["id"] in novos: r = novos[r["id"]]; n += 1

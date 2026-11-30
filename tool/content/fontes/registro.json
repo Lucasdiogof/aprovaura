@@ -180,7 +180,7 @@
   {
    "id": "lei8213",
    "titulo": "Benefícios da Previdência (Lei 8.213/1991)",
-   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213compilado.htm",
    "forca": "lei_vigente",
    "tipo": "lei",
    "tipo_doc": "lei",
@@ -561,15 +561,44 @@
   },
   {
    "id": "mcasp_manual_completo",
-   "titulo": "MCASP 11ª edição — texto integral (PDF do Tesouro Transparente)",
-   "url": "https://www.tesourotransparente.gov.br/publicacoes/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp/2025/26",
+   "titulo": "MCASP 11ª edição — texto integral (PDF, Tesouro Nacional)",
+   "url": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf",
    "forca": "manual_oficial",
    "tipo": "manual",
    "tipo_doc": "manual",
-   "versao": "11ª ed.",
+   "versao": "11ª ed., válida a partir de 2025 (5/fev/2025; Portarias STN/SOF 26/2024 e STN 2.016/2024)",
    "data_ref": "2026-11-29",
-   "manual_somente": true,
-   "obs": "a página só lista portarias e a síntese; o PDF integral não foi localizado por link direto: baixar manualmente (ver `fontes.py manual`)"
+   "obs": "PDF integral de 623 páginas conferido: capa '11ª Edição / Válido a partir de 2025'"
+  },
+  {
+   "id": "gvs1",
+   "titulo": "Guia de Vigilância em Saúde, volume 1 (6ª ed. revisada, 2024 — Ministério da Saúde)",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/vigilancia/guia-de-vigilancia-em-saude-volume-1-6a-edicao/@@download/file",
+   "forca": "manual_oficial",
+   "tipo": "manual",
+   "tipo_doc": "manual",
+   "versao": "6ª ed. revisada, Brasília 2024",
+   "data_ref": "2026-11-29"
+  },
+  {
+   "id": "gvs2",
+   "titulo": "Guia de Vigilância em Saúde, volume 2 (6ª ed. revisada, 2024 — Ministério da Saúde)",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/vigilancia/guia-de-vigilancia-em-saude-volume-2-6a-edicao/@@download/file",
+   "forca": "manual_oficial",
+   "tipo": "manual",
+   "tipo_doc": "manual",
+   "versao": "6ª ed. revisada, Brasília 2024",
+   "data_ref": "2026-11-29"
+  },
+  {
+   "id": "gvs3",
+   "titulo": "Guia de Vigilância em Saúde, volume 3 (6ª ed. revisada, 2024 — Ministério da Saúde)",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/vigilancia/guia-de-vigilancia-em-saude-volume-3-6a-edicao/@@download/file",
+   "forca": "manual_oficial",
+   "tipo": "manual",
+   "tipo_doc": "manual",
+   "versao": "6ª ed. revisada, Brasília 2024",
+   "data_ref": "2026-11-29"
   },
   {
    "id": "anuario_fbsp_2024",
@@ -593,15 +622,25 @@
   },
   {
    "id": "atlas_violencia_2025",
-   "titulo": "Atlas da Violência 2025 (Ipea/FBSP) — repositório",
-   "url": "https://repositorio.ipea.gov.br/handle/11058/17165",
+   "titulo": "Atlas da Violência 2025 (Ipea/FBSP) — PDF integral",
+   "url": "https://repositorio.ipea.gov.br/bitstreams/12f49ebe-cb2f-4f86-bf95-c563bc29f920/download",
    "forca": "referencia_academica",
    "tipo": "publicacao_oficial",
    "tipo_doc": "manual",
    "versao": "2025 (ano-base 2023)",
    "data_ref": "2026-11-29",
-   "manual_somente": true,
-   "obs": "PDF no repositório do Ipea: baixar manualmente (a página do repositório não expõe link direto estável)"
+   "obs": "repositório Ipea, entities/publication/1ad9a901-0413-4b53-b815-742f56dd4cec"
+  },
+  {
+   "id": "atlas_violencia_2026",
+   "titulo": "Atlas da Violência 2026 (Ipea/FBSP) — PDF integral",
+   "url": "https://repositorio.ipea.gov.br/bitstreams/6e855a6f-1a5d-494d-90aa-753862e10369/download",
+   "forca": "referencia_academica",
+   "tipo": "publicacao_oficial",
+   "tipo_doc": "manual",
+   "versao": "2026",
+   "data_ref": "2026-11-29",
+   "obs": "repositório Ipea, entities/publication/9ab87dfc-33eb-4ac2-8a54-f4f1543dabbc"
   },
   {
    "id": "mcasp_pagina",

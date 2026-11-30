@@ -2,6 +2,7 @@
 Contrato idêntico às anteriores; nao_certificada. Matéria jurídica: exige revisão humana (regra citada em `passos`; texto local conferido via fontes.py).
 Pista de ordenação numérica: cada família monta um pool de erros conceituais com valores menores E maiores que a correta e _sorteia escolhe 3 de modo que o posto da correta varia."""
 import datetime, math
+from arred import ru
 from fractions import Fraction
 from familias_v2 import BR, N, RS
 from familias_v3 import _fm
@@ -173,15 +174,15 @@ def fam_concurso_pena(r):
         modo = r.choice(["material", "continuado"]); k = r.randint(2, 4) if modo == "material" else r.randint(2, 6); m = r.sample(range(12, 97, 6), k); mx = max(m); mn = min(m); soma = sum(m)
         if modo == "material":
             c = soma
-            pool = [(mx, "considerou apenas a pena do crime mais grave, desprezando as demais"), (round(soma / k, 2), "calculou a média das penas"), (round(mx * 7 / 6, 2), "aplicou continuidade delitiva (aumento de 1/6) em vez de somar as penas"), (soma - mn, "desprezou a menor pena"),
-                    (k * mx, "multiplicou a pena do crime mais grave pelo número de crimes"), (round(soma * 7 / 6, 2), "somou as penas e ainda aplicou o aumento de 1/6 da continuidade"), (soma + mx, "contou a pena mais grave duas vezes"), (round(soma * 1.5, 2), "somou as penas e aplicou aumento de 1/2")]
+            pool = [(mx, "considerou apenas a pena do crime mais grave, desprezando as demais"), (ru(soma / k, 2), "calculou a média das penas"), (ru(mx * 7 / 6, 2), "aplicou continuidade delitiva (aumento de 1/6) em vez de somar as penas"), (soma - mn, "desprezou a menor pena"),
+                    (k * mx, "multiplicou a pena do crime mais grave pelo número de crimes"), (ru(soma * 7 / 6, 2), "somou as penas e ainda aplicou o aumento de 1/6 da continuidade"), (soma + mx, "contou a pena mais grave duas vezes"), (ru(soma * 1.5, 2), "somou as penas e aplicou aumento de 1/2")]
         else:
             num, den = _FRC[k]
             if mx % den: continue
             fr = Fraction(num, den); c = mx + mx * num // den
             if c > soma: continue  # continuidade nunca pode superar o concurso material (benefício)
-            pool = [(mx, "aplicou só a pena mais grave, sem o aumento"), (round(float(mx * fr), 2), "calculou apenas o acréscimo, sem somar à pena base"), (round(float(mn * (1 + fr)), 2), "aplicou o aumento à menor pena"), (round(float(Fraction(soma, k) * (1 + fr)), 2), "aumentou a média das penas"),
-                    (soma, "somou as penas (concurso material)"), (round(float(soma * (1 + fr)), 2), "aumentou a soma das penas, e não a pena mais grave"), (round(float(mx * (1 + fr * (k - 1))), 2), "aplicou a fração a cada crime além do primeiro, cumulando o aumento"), (round(float(mx * (1 + fr)) + mn, 2), "somou a menor pena à pena mais grave já aumentada")]
+            pool = [(mx, "aplicou só a pena mais grave, sem o aumento"), (ru(float(mx * fr), 2), "calculou apenas o acréscimo, sem somar à pena base"), (ru(float(mn * (1 + fr)), 2), "aplicou o aumento à menor pena"), (ru(float(Fraction(soma, k) * (1 + fr)), 2), "aumentou a média das penas"),
+                    (soma, "somou as penas (concurso material)"), (ru(float(soma * (1 + fr)), 2), "aumentou a soma das penas, e não a pena mais grave"), (ru(float(mx * (1 + fr * (k - 1))), 2), "aplicou a fração a cada crime além do primeiro, cumulando o aumento"), (ru(float(mx * (1 + fr)) + mn, 2), "somou a menor pena à pena mais grave já aumentada")]
         ds = _sorteia(r, c, pool)
         if ds: break
     lista = ", ".join(_pn(a) for a in m[:-1]) + f" e {_pn(m[-1])}"

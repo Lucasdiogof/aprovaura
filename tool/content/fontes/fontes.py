@@ -63,7 +63,7 @@ def paginas_pdf(path):
 def trechos(texto, tipo_doc, paginas=None):
     """(ref, texto): artigos de lei ('art 12'), páginas de PDF ('pag 3') ou blocos de ~1500 chars."""
     if paginas: return [(f"pag {i + 1}", p) for i, p in enumerate(paginas)]
-    ps = re.split(r"(?mi)^\s*(?=Art(?:igo)?\.?\s*\d+)", texto)
+    ps = re.split(r"(?m)^\s*(?=Art(?:igo)?\.?\s*\d+)", texto)  # case-sensitive: "art. 25 da Lei..." em início de linha é citação, não novo artigo
     if tipo_doc != "manual" and len(ps) > 5:
         out = []
         for p in ps:

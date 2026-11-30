@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29T15:04:39",
+ "atualizado_em": "2026-11-29T18:30:26",
  "tarefas": [
   {
    "agente": "auditor-legislacao",
@@ -33456,8 +33456,8 @@
    "agente": "esp-dir_internacional_publico",
    "area": "dir_internacional_publico",
    "checkpoint": {
-    "em": "2026-11-29T14:42:58",
-    "nota": "assinatura: fonte cadastrada (DUDH) inadequada e WebFetch 403; precisa cadastrar fontes DIP acessiveis (Decreto 7.030/2009, artigos CDI)"
+    "em": "2026-11-29T18:18:42",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
    },
    "consumo": {
     "cache_create": 0,
@@ -33470,7 +33470,7 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.737,
    "execucoes": [
     {
@@ -33483,6 +33483,17 @@
      "evento": "falha",
      "modo": "assinatura",
      "motivo": "fonte cadastrada (DUDH) inadequada e WebFetch 403; precisa cadastrar fontes DIP acessiveis (Decreto 7.030/2009, artigos CDI)"
+    },
+    {
+     "em": "2026-11-29T18:09:09",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T18:18:42",
+     "evento": "entregue",
+     "linhas": 40,
+     "modo": "assinatura"
     }
    ],
    "historico_estados": [
@@ -33492,6 +33503,16 @@
      "em": "2026-11-29T14:42:58",
      "nota": "assinatura: fonte cadastrada (DUDH) inadequada e WebFetch 403; precisa cadastrar fontes DIP acessiveis (Decreto 7.030/2009, artigos CDI)",
      "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-29T14:42:58",
+      "nota": "assinatura: fonte cadastrada (DUDH) inadequada e WebFetch 403; precisa cadastrar fontes DIP acessiveis (Decreto 7.030/2009, artigos CDI)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-29T18:18:42",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "0015-dir_internacional_publico-prod",
@@ -33505,14 +33526,23 @@
    "saidas": [
     "tool/content/batches/lote-0015/autoria/dir_internacional_publico.jsonl"
    ],
-   "tentativas": 1,
+   "tentativas": 2,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T18:18:42",
+    "linhas": 40,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-dir_proc_trabalho",
    "area": "dir_proc_trabalho",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T18:17:49",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -33524,11 +33554,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.737,
+   "execucoes": [
+    {
+     "em": "2026-11-29T18:09:09",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T18:17:49",
+     "evento": "entregue",
+     "linhas": 40,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T18:17:49",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0015-dir_proc_trabalho-prod",
    "lote": "lote-0015",
    "materia": "dir_proc_trabalho",
+   "modo": "assinatura",
    "objetivo": "40 questões inéditas de dir_proc_trabalho (menor cobertura)",
    "orcamento_usd": 1.15,
    "prioridade": 4,
@@ -33536,9 +33589,15 @@
    "saidas": [
     "tool/content/batches/lote-0015/autoria/dir_proc_trabalho.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T18:17:49",
+    "linhas": 40,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-redacao_oficial",
@@ -33795,7 +33854,10 @@
   {
    "agente": "esp-contabilidade_publica",
    "area": "contabilidade_publica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T18:09:09",
+    "nota": "preflight de fontes: mcasp_manual_completo: manual_pendente (https://www.tesourotransparente.gov.br/publicacoes/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp/2025/26)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -33807,8 +33869,17 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "bloqueada_fonte",
    "estimativa_usd": 0.737,
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "pendente",
+     "em": "2026-11-29T18:09:09",
+     "nota": "preflight de fontes: mcasp_manual_completo: manual_pendente (https://www.tesourotransparente.gov.br/publicacoes/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp/2025/26)",
+     "para": "bloqueada_fonte"
+    }
+   ],
    "id": "0015-contabilidade_publica-prod",
    "lote": "lote-0015",
    "materia": "contabilidade_publica",
@@ -33826,7 +33897,10 @@
   {
    "agente": "esp-afo",
    "area": "afo",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T18:18:42",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -33838,11 +33912,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.737,
+   "execucoes": [
+    {
+     "em": "2026-11-29T18:09:09",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T18:18:42",
+     "evento": "entregue",
+     "linhas": 40,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T18:18:42",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0015-afo-prod",
    "lote": "lote-0015",
    "materia": "afo",
+   "modo": "assinatura",
    "objetivo": "40 questões inéditas de afo (menor cobertura)",
    "orcamento_usd": 1.15,
    "prioridade": 4,
@@ -33850,14 +33947,23 @@
    "saidas": [
     "tool/content/batches/lote-0015/autoria/afo.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T18:18:42",
+    "linhas": 40,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-atualidades",
    "area": "atualidades",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T18:30:26",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -33869,11 +33975,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.737,
+   "execucoes": [
+    {
+     "em": "2026-11-29T18:20:36",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T18:30:26",
+     "evento": "entregue",
+     "linhas": 40,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T18:30:26",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0015-atualidades-prod",
    "lote": "lote-0015",
    "materia": "atualidades",
+   "modo": "assinatura",
    "objetivo": "40 questões inéditas de atualidades (menor cobertura)",
    "orcamento_usd": 1.15,
    "prioridade": 4,
@@ -33881,9 +34010,15 @@
    "saidas": [
     "tool/content/batches/lote-0015/autoria/atualidades.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T18:30:26",
+    "linhas": 40,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-dir_proc_penal",

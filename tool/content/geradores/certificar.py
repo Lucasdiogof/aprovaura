@@ -47,7 +47,7 @@ def migrar_hash():
 
 def auditar(lote, sim):
     """Questões promovidas por família que perdeu a certificação (hash mudou) saem de `publicavel`/aprovada: viram `desatualizada` (retiradas; regerar com a família certificada)."""
-    import run
+    import run, qc
     reg = json.load(open(REG, encoding="utf-8")); qs = run.load(lote); n = collections.Counter()
     for q in qs.values():
         for t in q.get("tags", []):
@@ -76,7 +76,7 @@ def sincronizar():
 
 
 def aplicar(lote, amostra, sim):
-    import run
+    import run, qc
     reg = json.load(open(REG, encoding="utf-8")); qs = run.load(lote)
     am = collections.defaultdict(list)
     for l in open(amostra, encoding="utf-8"):
@@ -96,7 +96,10 @@ def aplicar(lote, amostra, sim):
             q["resolucao"] = {"metodo": "verificacao_computacional", "resposta": q["gabarito"], "confianca": "alta", "ambigua": False}; q["resolucao_ok"] = True
             q["revisao"] = {"parecer": "aprovado_por_familia", "qualidade_explicacao": None, "distratores": None, "fonte_verificada": None, "fonte_nota": "familia certificada + amostra independente aprovada", "motivos": []}
             q.setdefault("tags", []).append(f"familia_certificada:{fam}@{reg[fam]['hash_codigo']}")
-            run.mover(q, "em_revisao", "verificacao_computacional"); run.mover(q, "aprovada_validacao_automatizada", "revisao_por_familia"); run.mover(q, "publicavel", "gates_concluidos"); n += 1
+            run.mover(q, "em_revisao", "verificacao_computacional"); run.mover(q, "aprovada_validacao_automatizada", "revisao_por_familia")
+            if q["materia"] in qc.ESPECIALISTA: run.mover(q, "revisao_especializada_pendente", "politica_juridica_contabil")  # revisão humana obrigatória: nunca publicavel direto
+            else: run.mover(q, "publicavel", "gates_concluidos")
+            n += 1
     if sim: run.save(lote, qs)
     print(dict(resumo), "APLICADO" if sim else "(simulação; use --sim)")
 
