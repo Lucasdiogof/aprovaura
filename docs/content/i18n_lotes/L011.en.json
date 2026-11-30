@@ -1,0 +1,1002 @@
+{
+ "aea27320-091b-b843-ae99-06a9242256e6": {
+  "prompt": "In a reservoir containing oil (density 800 kg/m³), what is the pressure exerted by the liquid alone (not counting atmospheric pressure), in pascals, at a depth of 10 m? Use g = 10 m/s².",
+  "options": [
+   "8,000 Pa",
+   "800,000 Pa",
+   "80,000 Pa",
+   "800 Pa"
+  ],
+  "explanation": "Solution: p = ρ·g·h = 800·10·10 = 80,000 Pa. The correct value is 80,000 Pa. The other values come from common reasoning errors: 8,000 Pa results from forgetting to multiply by the acceleration of gravity; 800,000 Pa results from squaring the depth; 800 Pa results from dividing by the depth instead of multiplying. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "cde705e6-d9c0-60d5-0439-6dd1956e1d35": {
+  "prompt": "A solid, homogeneous body floats in water (density 1,000 kg/m3) with 60% of its volume submerged. What is the density of the body's material?",
+  "options": [
+   "1,000 kg/m3, because every body that floats has the same density as water.",
+   "400 kg/m3, because the body's density is proportional to the emerged part, 40%.",
+   "600 kg/m3, because at equilibrium the buoyant force equals the weight and rho of the body = 0.6 × 1,000.",
+   "1,600 kg/m3, because the body's density is that of water plus 60%."
+  ],
+  "explanation": "At equilibrium, the buoyant force balances the weight: rho_water x V_submerged x g = rho_body x V_total x g, so rho_body = 1,000 × 0.6 = 600 kg/m3. The answer of 400 uses the emerged fraction, which is the part that stays out of the water, not the submerged one. The one of 1,600 adds quantities of different natures, but a body that floats is less dense than water. The one of 1,000 only holds for a body that stays suspended inside the liquid, not for one that floats partly submerged."
+ },
+ "f5372a34-3fac-ad52-d8e4-072182cf4067": {
+  "prompt": "A diver descends to a depth of 20 m in a freshwater lake. Consider the density of water 1000 kg/m³, g = 10 m/s² and atmospheric pressure at the surface 100 kPa. What is the total pressure on the diver at that depth?",
+  "options": [
+   "120 kPa",
+   "200 kPa",
+   "300 kPa",
+   "100 kPa"
+  ],
+  "explanation": "The total pressure is atmospheric plus hydrostatic: p = 100 kPa + ρ g h = 100 + (1000 × 10 × 20)/1000 = 100 + 200 = 300 kPa. The value 200 kPa considers only the water column, forgetting atmospheric pressure. The value 120 kPa results from calculating the hydrostatic pressure with a depth of 2 m. The value 100 kPa is only atmospheric pressure, without the effect of depth."
+ },
+ "020342b9-6c1b-2950-854b-4ea682c98b51": {
+  "prompt": "The monthly cost of a small clothing workshop is given by C(q) = 500 + 4q reais, where q is the number of pieces produced. With a budget of R$ 620, how many pieces can be produced?",
+  "options": [
+   "155 pieces",
+   "30 pieces",
+   "280 pieces",
+   "120 pieces"
+  ],
+  "explanation": "Solution: 500 + 4q = 620 → q = (620 − 500)/4 = 30. The correct value is 30 pieces. The other values come from common reasoning errors: 155 pieces results from dividing the total budget by the unit cost without discounting the fixed cost; 120 pieces results from discounting the fixed cost but not dividing by the unit cost; 280 pieces results from adding the fixed cost instead of subtracting it. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "0a4c3ed6-4f8d-7345-78b4-be5675819254": {
+  "prompt": "The monthly cost of a small clothing workshop is given by C(q) = 200 + 8q reais, where q is the number of pieces produced. What is the cost of producing 100 pieces?",
+  "options": [
+   "R$ 800.00",
+   "R$ 308.00",
+   "R$ 300.00",
+   "R$ 1,000.00"
+  ],
+  "explanation": "Solution: C(100) = 200 + 8·100 = 1000. The correct value is R$ 1,000.00. The other values come from common reasoning errors: R$ 800.00 results from ignoring the fixed cost; R$ 300.00 results from adding the fixed cost and the number of pieces, without multiplying by the unit cost; R$ 308.00 results from adding the three numbers in the statement. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "10b7145c-02b9-c50e-c6f5-7502111155f0": {
+  "prompt": "The profit, in reais, of a candy stand as a function of the price x (in reais) is L(x) = −2x² + 24x. What is the maximum profit?",
+  "options": [
+   "R$ 6.00",
+   "R$ 216.00",
+   "R$ 72.00",
+   "R$ 144.00"
+  ],
+  "explanation": "Solution: xᵥ = 6; L(6) = −2·6² + 24·6 − 0 = 72. The correct value is R$ 72.00. The other values come from common reasoning errors: R$ 6.00 results from giving the optimal price instead of the maximum profit; R$ 144.00 results from ignoring the quadratic term when calculating the profit; R$ 216.00 results from flipping the sign of the quadratic term. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "11a98291-1b2e-be01-0012-808af69ab6a1": {
+  "prompt": "The monthly cost of a small clothing workshop is given by C(q) = 300 + 4q reais, where q is the number of pieces produced. With a budget of R$ 700, how many pieces can be produced?",
+  "options": [
+   "250 pieces",
+   "400 pieces",
+   "100 pieces",
+   "175 pieces"
+  ],
+  "explanation": "Solution: 300 + 4q = 700 → q = (700 − 300)/4 = 100. The correct value is 100 pieces. The other values come from common reasoning errors: 175 pieces results from dividing the total budget by the unit cost without discounting the fixed cost; 400 pieces results from discounting the fixed cost but not dividing by the unit cost; 250 pieces results from adding the fixed cost instead of subtracting it. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "2691b40d-98f3-0683-3266-98d13f1aed8b": {
+  "prompt": "Let f(x) = 2x + 1 and g(x) = x². What is the value of (g∘f)(3), that is, g(f(3))?",
+  "options": [
+   "19",
+   "49",
+   "16",
+   "37"
+  ],
+  "explanation": "First f(3) = 2·3 + 1 = 7; then g(7) = 49. In g∘f, f is applied first. Why the others are wrong: 19 reverses the order of composition, calculating f(g(3)); 37 squares only 2x and then adds 1; 16 adds the functions instead of composing them."
+ },
+ "42507ed5-3723-54ee-b2f6-3fbab2e7a140": {
+  "prompt": "The profit, in reais, of a candy stand as a function of the price x (in reais) is L(x) = −2x² + 24x. At what price is the profit maximum?",
+  "options": [
+   "R$ 12.00",
+   "R$ 24.00",
+   "R$ 72.00",
+   "R$ 6.00"
+  ],
+  "explanation": "Solution: xᵥ = −b/(2a) = 24/(2·2) = 6. The correct value is R$ 6.00. The other values come from common reasoning errors: R$ 24.00 results from giving the coefficient b instead of the vertex; R$ 12.00 results from using −b/a instead of −b/(2a); R$ 72.00 results from giving the maximum profit instead of the price. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "45249575-0c32-93c3-597c-903b32671d58": {
+  "prompt": "The population of a bacterial colony, as a function of time t in hours, is given by P(t) = 200 · 2^(t/3). What is the population after 12 hours?",
+  "options": [
+   "800",
+   "3200",
+   "1600",
+   "2400"
+  ],
+  "explanation": "Substituting t = 12: P = 200 · 2^(12/3) = 200 · 2⁴ = 200 · 16 = 3,200. The value 1,600 divides 12 by 4, obtaining 2³. The value 2,400 treats growth as linear (200 · 12). The value 800 multiplies 200 by the exponent 4, instead of raising 2 to that exponent."
+ },
+ "4626ea3a-02c3-bb9a-7901-c1e346adfb54": {
+  "prompt": "An ice cream shop estimates that the monthly profit, in reais, from selling each popsicle at a price of x reais (with 0 ≤ x ≤ 60), is given by L(x) = −2x² + 120x − 800. What is the maximum possible monthly profit?",
+  "options": [
+   "R$ 1,000.00",
+   "R$ 30.00",
+   "R$ 2,800.00",
+   "R$ 2,000.00"
+  ],
+  "explanation": "The function is a downward-opening parabola, so the maximum is at the vertex. Vertex price: x = −b/(2a) = −120/(−4) = 30. Maximum profit: L(30) = −2·900 + 3600 − 800 = 1,000. The value R$ 30.00 is the price that maximizes profit, not the profit itself. R$ 2,000.00 appears when Δ/(2a) is used in place of Δ/(4a), with Δ = 8000. R$ 2,800.00 results from calculating 120·30 − 800, forgetting the −2x² term."
+ },
+ "55ec4f9c-f53a-00f1-4638-30209cb4c0af": {
+  "prompt": "A linear function f(x) = ax + b satisfies f(2) = 7 and f(5) = 16. What is f(10)?",
+  "options": [
+   "32",
+   "33",
+   "31",
+   "30"
+  ],
+  "explanation": "From the difference f(5)-f(2) = 3a = 9 we get a = 3, and b = 7-6 = 1. Therefore f(10) = 3·10+1 = 31. Always check the unit and the interpretation of the statement before choosing. Why the others are wrong: 30 forgets the constant term b; 32 assumes direct proportionality (f(10)=2·f(5)), valid only for b=0; 33 uses x+1 in place of x, calculating a·10+3."
+ },
+ "5d985d3f-bde4-1e05-a8af-aa31408053aa": {
+  "prompt": "The monthly cost of a small clothing workshop is given by C(q) = 200 + 5q reais, where q is the number of pieces produced. With a budget of R$ 450, how many pieces can be produced?",
+  "options": [
+   "90 pieces",
+   "250 pieces",
+   "50 pieces",
+   "130 pieces"
+  ],
+  "explanation": "Solution: 200 + 5q = 450 → q = (450 − 200)/5 = 50. The correct value is 50 pieces. The other values come from common reasoning errors: 90 pieces results from dividing the total budget by the unit cost without discounting the fixed cost; 250 pieces results from discounting the fixed cost but not dividing by the unit cost; 130 pieces results from adding the fixed cost instead of subtracting it. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "6bdd0948-bb6e-af53-eaa6-d1316bc5e36c": {
+  "prompt": "The monthly cost of a small clothing workshop is given by C(q) = 500 + 8q reais, where q is the number of pieces produced. With a budget of R$ 740, how many pieces can be produced?",
+  "options": [
+   "92 pieces",
+   "155 pieces",
+   "30 pieces",
+   "240 pieces"
+  ],
+  "explanation": "Solution: 500 + 8q = 740 → q = (740 − 500)/8 = 30. The correct value is 30 pieces. The other values come from common reasoning errors: 92 pieces results from dividing the total budget by the unit cost without discounting the fixed cost; 240 pieces results from discounting the fixed cost but not dividing by the unit cost; 155 pieces results from adding the fixed cost instead of subtracting it. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "70c98070-add2-a77d-66cc-75b90cde573d": {
+  "prompt": "Let f(x) = 2x + 3 and g(x) = x² − 1. What is the value of g(f(2))?",
+  "options": [
+   "24",
+   "21",
+   "9",
+   "48"
+  ],
+  "explanation": "In the composition g(f(2)), first compute f(2) = 7 and then g(7) = 49 − 1 = 48. The value 9 is f(g(2)), the composition in the reverse order. The value 21 multiplies f(2) by g(2) instead of composing. The value 24 calculates f(2) as 2 + 3 = 5, forgetting to double the 2, and obtains g(5) = 24."
+ },
+ "860ba1e0-f302-6050-5e70-5d1ccf30ad84": {
+  "prompt": "The profit, in thousands of reais, of a small factory producing q hundreds of pieces is L(q) = −q² + 8q − 7. What is the maximum possible profit?",
+  "options": [
+   "9 thousand reais",
+   "4 thousand reais",
+   "16 thousand reais",
+   "7 thousand reais"
+  ],
+  "explanation": "Downward-opening parabola: maximum at the vertex q = −b/(2a) = 4. Then L(4) = −16 + 32 − 7 = 9, that is, 9 thousand reais. Why the others are wrong: 4 thousand reais is the quantity that maximizes profit (q = 4), not the profit itself; 16 thousand reais uses only −b²/(4a), forgetting to subtract the constant term; 7 thousand reais uses the absolute value of the constant term, which is the value of L(0) with the sign changed."
+ },
+ "902cc1a5-97c3-fe12-5c22-37378898b5e8": {
+  "prompt": "The profit, in reais, of a candy stand as a function of the price x (in reais) is L(x) = −x² + 12x − 10. What is the maximum profit?",
+  "options": [
+   "R$ 26.00",
+   "R$ 62.00",
+   "R$ 6.00",
+   "R$ 98.00"
+  ],
+  "explanation": "Solution: xᵥ = 6; L(6) = −1·6² + 12·6 − 10 = 26. The correct value is R$ 26.00. The other values come from common reasoning errors: R$ 6.00 results from giving the optimal price instead of the maximum profit; R$ 62.00 results from ignoring the quadratic term when calculating the profit; R$ 98.00 results from flipping the sign of the quadratic term. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "962b3da6-56e6-fb04-ea7b-47a5c41067d9": {
+  "prompt": "The monthly cost of a small clothing workshop is given by C(q) = 200 + 6q reais, where q is the number of pieces produced. With a budget of R$ 500, how many pieces can be produced?",
+  "options": [
+   "50 pieces",
+   "300 pieces",
+   "117 pieces",
+   "83 pieces"
+  ],
+  "explanation": "Solution: 200 + 6q = 500 → q = (500 − 200)/6 = 50. The correct value is 50 pieces. The other values come from common reasoning errors: 83 pieces results from dividing the total budget by the unit cost without discounting the fixed cost; 300 pieces results from discounting the fixed cost but not dividing by the unit cost; 117 pieces results from adding the fixed cost instead of subtracting it. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "a0d73bdb-4be4-4a3a-4ab4-42b5cc33b689": {
+  "prompt": "The monthly cost of a small clothing workshop is given by C(q) = 300 + 8q reais, where q is the number of pieces produced. With a budget of R$ 940, how many pieces can be produced?",
+  "options": [
+   "80 pieces",
+   "118 pieces",
+   "640 pieces",
+   "155 pieces"
+  ],
+  "explanation": "Solution: 300 + 8q = 940 → q = (940 − 300)/8 = 80. The correct value is 80 pieces. The other values come from common reasoning errors: 118 pieces results from dividing the total budget by the unit cost without discounting the fixed cost; 640 pieces results from discounting the fixed cost but not dividing by the unit cost; 155 pieces results from adding the fixed cost instead of subtracting it. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "a5f767f0-ad34-874c-289e-bfc174a99b8d": {
+  "prompt": "The monthly cost of a small clothing workshop is given by C(q) = 800 + 6q reais, where q is the number of pieces produced. With a budget of R$ 1,100, how many pieces can be produced?",
+  "options": [
+   "317 pieces",
+   "300 pieces",
+   "50 pieces",
+   "183 pieces"
+  ],
+  "explanation": "Solution: 800 + 6q = 1100 → q = (1100 − 800)/6 = 50. The correct value is 50 pieces. The other values come from common reasoning errors: 183 pieces results from dividing the total budget by the unit cost without discounting the fixed cost; 300 pieces results from discounting the fixed cost but not dividing by the unit cost; 317 pieces results from adding the fixed cost instead of subtracting it. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "b27a244d-405c-e021-3858-2cc8dfdc87de": {
+  "prompt": "The monthly cost of a small clothing workshop is given by C(q) = 200 + 8q reais, where q is the number of pieces produced. With a budget of R$ 840, how many pieces can be produced?",
+  "options": [
+   "105 pieces",
+   "130 pieces",
+   "80 pieces",
+   "640 pieces"
+  ],
+  "explanation": "Solution: 200 + 8q = 840 → q = (840 − 200)/8 = 80. The correct value is 80 pieces. The other values come from common reasoning errors: 105 pieces results from dividing the total budget by the unit cost without discounting the fixed cost; 640 pieces results from discounting the fixed cost but not dividing by the unit cost; 130 pieces results from adding the fixed cost instead of subtracting it. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "b6ac6ac1-4569-3218-4796-a76e1caaf7bd": {
+  "prompt": "A bacterial culture starts with 1,000 individuals and doubles in size every 3 hours. Using log 2 ≈ 0.30 (decimal logarithm), in how many hours will the culture reach 40,000 individuals?",
+  "options": [
+   "120 hours",
+   "16 hours",
+   "5.3 hours",
+   "13 hours"
+  ],
+  "explanation": "The population is P(t) = 1000·2^(t/3). For P = 40,000: 2^(t/3) = 40, so t/3 = log 40 / log 2. Since log 40 = 2·log 2 + 1 = 1.6, we get t/3 = 1.6/0.3 ≈ 5.33 and t = 16 hours. The value 13 appears when taking log 40 as 0.3 + 1 = 1.3, forgetting that 4 = 2² doubles the logarithm. The value 5.3 is just the exponent t/3, without multiplying by 3. The value 120 multiplies 3 by 40, as if growth were linear."
+ },
+ "c514d0f6-5c7b-2748-d48c-7a2579803902": {
+  "prompt": "The monthly cost of a small clothing workshop is given by C(q) = 500 + 6q reais, where q is the number of pieces produced. With a budget of R$ 800, how many pieces can be produced?",
+  "options": [
+   "217 pieces",
+   "50 pieces",
+   "133 pieces",
+   "300 pieces"
+  ],
+  "explanation": "Solution: 500 + 6q = 800 → q = (800 − 500)/6 = 50. The correct value is 50 pieces. The other values come from common reasoning errors: 133 pieces results from dividing the total budget by the unit cost without discounting the fixed cost; 300 pieces results from discounting the fixed cost but not dividing by the unit cost; 217 pieces results from adding the fixed cost instead of subtracting it. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "d255f8f9-500d-ee33-0e2c-dd20c1425dd6": {
+  "prompt": "The monthly cost of a small clothing workshop is given by C(q) = 300 + 4q reais, where q is the number of pieces produced. What is the cost of producing 50 pieces?",
+  "options": [
+   "R$ 200.00",
+   "R$ 500.00",
+   "R$ 350.00",
+   "R$ 354.00"
+  ],
+  "explanation": "Solution: C(50) = 300 + 4·50 = 500. The correct value is R$ 500.00. The other values come from common reasoning errors: R$ 200.00 results from ignoring the fixed cost; R$ 350.00 results from adding the fixed cost and the number of pieces, without multiplying by the unit cost; R$ 354.00 results from adding the three numbers in the statement. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "d3279903-fabc-03af-e241-fd7aa11c48f4": {
+  "prompt": "The monthly cost of a small clothing workshop is given by C(q) = 800 + 5q reais, where q is the number of pieces produced. With a budget of R$ 900, how many pieces can be produced?",
+  "options": [
+   "20 pieces",
+   "180 pieces",
+   "100 pieces",
+   "340 pieces"
+  ],
+  "explanation": "Solution: 800 + 5q = 900 → q = (900 − 800)/5 = 20. The correct value is 20 pieces. The other values come from common reasoning errors: 180 pieces results from dividing the total budget by the unit cost without discounting the fixed cost; 100 pieces results from discounting the fixed cost but not dividing by the unit cost; 340 pieces results from adding the fixed cost instead of subtracting it. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "d8423d2d-2640-90ee-bc87-070ee41b73f5": {
+  "prompt": "A bacterial culture starts with 500 individuals and doubles in quantity every 3 hours. How many bacteria will there be after 12 hours?",
+  "options": [
+   "256,000",
+   "2,000",
+   "12,000",
+   "8,000"
+  ],
+  "explanation": "In 12 hours there are 12/3 = 4 doublings: N = 500 · 2⁴ = 500 · 16 = 8,000 bacteria. Why the others are wrong: 12,000 treats growth as linear (adding 1,000 every hour); 2,000 multiplies by 4 (the number of periods) instead of raising 2 to the 4th power; 256,000 subtracts 3 from 12 in the exponent instead of dividing."
+ },
+ "dab61ab5-b22c-a645-a04c-b2f8b51b7dca": {
+  "prompt": "The monthly cost of a small clothing workshop is given by C(q) = 200 + 4q reais, where q is the number of pieces produced. With a budget of R$ 520, how many pieces can be produced?",
+  "options": [
+   "130 pieces",
+   "320 pieces",
+   "80 pieces",
+   "180 pieces"
+  ],
+  "explanation": "Solution: 200 + 4q = 520 → q = (520 − 200)/4 = 80. The correct value is 80 pieces. The other values come from common reasoning errors: 130 pieces results from dividing the total budget by the unit cost without discounting the fixed cost; 320 pieces results from discounting the fixed cost but not dividing by the unit cost; 180 pieces results from adding the fixed cost instead of subtracting it. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "e5d667a2-f829-39d3-8c47-87d75811a287": {
+  "prompt": "The height, in meters, of a ball thrown upward is given by h(t) = −5t² + 20t, with t in seconds. What is the maximum height reached by the ball?",
+  "options": [
+   "2 m",
+   "20 m",
+   "15 m",
+   "40 m"
+  ],
+  "explanation": "The maximum occurs at the vertex: t = −b/(2a) = −20/(−10) = 2 s, and h(2) = −5·4 + 20·2 = 20 m. The value 2 is the instant of the maximum, not the height. The value 15 is h(3), a height the ball reaches on the way down. The value 40 comes from using −Δ/(2a) instead of −Δ/(4a) for the ordinate of the vertex."
+ },
+ "f1731dd0-f7c0-4165-02c0-aeb83e83fad0": {
+  "prompt": "A company's profit, in thousands of reais, is L(x) = −x² + 10x − 16, where x is the quantity produced, in thousands of units. What is the maximum profit?",
+  "options": [
+   "5",
+   "25",
+   "16",
+   "9"
+  ],
+  "explanation": "The vertex occurs at x = −b/2a = 5, and the maximum profit is L(5) = −25 + 50 − 16 = 9 (thousands of reais). The value 5 is the quantity that maximizes profit, not the profit; 25 is the value of x² at the vertex; 16 is the constant term (loss with zero production, with the sign changed)."
+ },
+ "fe824bd7-dac4-6240-07c0-73ca29ca937f": {
+  "prompt": "The monthly cost of a small clothing workshop is given by C(q) = 800 + 5q reais, where q is the number of pieces produced. What is the cost of producing 20 pieces?",
+  "options": [
+   "R$ 900.00",
+   "R$ 825.00",
+   "R$ 100.00",
+   "R$ 820.00"
+  ],
+  "explanation": "Solution: C(20) = 800 + 5·20 = 900. The correct value is R$ 900.00. The other values come from common reasoning errors: R$ 100.00 results from ignoring the fixed cost; R$ 820.00 results from adding the fixed cost and the number of pieces, without multiplying by the unit cost; R$ 825.00 results from adding the three numbers in the statement. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "00fd4da5-2fc9-f3fc-71b6-0157aa4240a2": {
+  "prompt": "Consider the function P(n): if n ≤ 2, it returns 1; otherwise, it returns P(n − 1) + P(n − 2). How many recursive calls (not counting the initial call) are made when executing P(8)?",
+  "options": [
+   "21",
+   "41",
+   "8",
+   "40"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 2; otherwise T(n) = 1 + T(n − 1) + T(n − 2). Computing from the bottom up, T(8) = 41; without the initial call, 40. The correct value is 40. The other values come from common reasoning errors: 41 results from also counting the initial call; 21 results from counting only the calls that reach the base case; 8 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "07222ac2-3a82-126c-6641-78341ca3f20b": {
+  "prompt": "Consider the function U(n): if n ≤ 1, it returns 1; otherwise, it returns U(n − 1) + U(n − 2). How many calls to function U are made in total, including the initial call U(7)?",
+  "options": [
+   "40",
+   "41",
+   "7",
+   "21"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 1; otherwise T(n) = 1 + T(n − 1) + T(n − 2). Computing from the bottom up, T(7) = 41. The correct value is 41. The other values come from common reasoning errors: 40 results from not counting the initial call; 21 results from counting only the calls that reach the base case; 7 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "0a0db97d-24ad-9021-1f6e-23dbffd996b0": {
+  "prompt": "Consider the function R(n): if n ≤ 1, it returns 1; otherwise, it returns R(n − 1) + R(n − 2). How many recursive calls (not counting the initial call) are made when executing R(7)?",
+  "options": [
+   "40",
+   "7",
+   "21",
+   "41"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 1; otherwise T(n) = 1 + T(n − 1) + T(n − 2). Computing from the bottom up, T(7) = 41; without the initial call, 40. The correct value is 40. The other values come from common reasoning errors: 41 results from also counting the initial call; 21 results from counting only the calls that reach the base case; 7 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "0a1951a8-4340-903e-1b89-3778424610bb": {
+  "prompt": "Consider the function T(n): if n ≤ 2, it returns 1; otherwise, it returns T(n − 1) + T(n − 2). How many calls to function T are made in total, including the initial call T(6)?",
+  "options": [
+   "14",
+   "6",
+   "15",
+   "8"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 2; otherwise T(n) = 1 + T(n − 1) + T(n − 2). Computing from the bottom up, T(6) = 15. The correct value is 15. The other values come from common reasoning errors: 14 results from not counting the initial call; 8 results from counting only the calls that reach the base case; 6 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "0cf77ab3-6b17-249e-cc2a-0d3e3027b520": {
+  "prompt": "Consider the function U(n): if n ≤ 2, it returns 1; otherwise, it returns U(n − 1) + U(n − 2) + U(n − 3). How many calls to function U are made in total, including the initial call U(6)?",
+  "options": [
+   "6",
+   "25",
+   "17",
+   "24"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 2; otherwise T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Computing from the bottom up, T(6) = 25. The correct value is 25. The other values come from common reasoning errors: 24 results from not counting the initial call; 17 results from counting only the calls that reach the base case; 6 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "0e75de3f-0f9d-b831-68c9-52189175ae3c": {
+  "prompt": "Consider the function H(n): if n ≤ 2, it returns 1; otherwise, it returns H(n − 1) + H(n − 2) + H(n − 3). How many recursive calls (not counting the initial call) are made when executing H(6)?",
+  "options": [
+   "6",
+   "24",
+   "25",
+   "17"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 2; otherwise T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Computing from the bottom up, T(6) = 25; without the initial call, 24. The correct value is 24. The other values come from common reasoning errors: 25 results from also counting the initial call; 17 results from counting only the calls that reach the base case; 6 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "14653f58-e55b-c4c5-39a8-7c31062ebe45": {
+  "prompt": "Consider the function H(n): if n ≤ 1, it returns 1; otherwise, it returns H(n − 1) + H(n − 2). How many calls to function H are made in total, including the initial call H(6)?",
+  "options": [
+   "25",
+   "24",
+   "6",
+   "13"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 1; otherwise T(n) = 1 + T(n − 1) + T(n − 2). Computing from the bottom up, T(6) = 25. The correct value is 25. The other values come from common reasoning errors: 24 results from not counting the initial call; 13 results from counting only the calls that reach the base case; 6 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "150f7dac-c150-e9d6-fffb-834f09a1eff0": {
+  "prompt": "Consider the function S(n): if n ≤ 1, it returns 1; otherwise, it returns S(n − 1) + S(n − 2) + S(n − 3). How many recursive calls (not counting the initial call) are made when executing S(6)?",
+  "options": [
+   "46",
+   "45",
+   "31",
+   "6"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 1; otherwise T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Computing from the bottom up, T(6) = 46; without the initial call, 45. The correct value is 45. The other values come from common reasoning errors: 46 results from also counting the initial call; 31 results from counting only the calls that reach the base case; 6 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "1854e5c2-9a2a-7417-42e0-3317727e723d": {
+  "prompt": "Consider the function U(n): if n ≤ 2, it returns 1; otherwise, it returns U(n − 1) + U(n − 2). How many recursive calls (not counting the initial call) are made when executing U(6)?",
+  "options": [
+   "14",
+   "15",
+   "8",
+   "6"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 2; otherwise T(n) = 1 + T(n − 1) + T(n − 2). Computing from the bottom up, T(6) = 15; without the initial call, 14. The correct value is 14. The other values come from common reasoning errors: 15 results from also counting the initial call; 8 results from counting only the calls that reach the base case; 6 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "1a101190-63c4-cbdf-1aa8-5599ce14f1af": {
+  "prompt": "Consider the function R(n): if n ≤ 2, it returns 1; otherwise, it returns R(n − 1) + R(n − 2) + R(n − 3). How many calls to function R are made in total, including the initial call R(6)?",
+  "options": [
+   "24",
+   "6",
+   "17",
+   "25"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 2; otherwise T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Computing from the bottom up, T(6) = 25. The correct value is 25. The other values come from common reasoning errors: 24 results from not counting the initial call; 17 results from counting only the calls that reach the base case; 6 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "2999c48d-b010-e5b9-100d-c8e663e6240f": {
+  "prompt": "Let f(n) be defined by: IF n <= 2 return n; ELSE return f(n-1) + f(n-2). What is the value of f(6)?",
+  "options": [
+   "21",
+   "6",
+   "8",
+   "13"
+  ],
+  "explanation": "From the base cases f(1) = 1 and f(2) = 2, we compute f(3) = 3, f(4) = 5, f(5) = 8 and f(6) = 13. The value 8 is f(5), an off-by-one error in the sequence. The value 21 is f(7), an error in the other direction. The value 6 would be the result if the function returned n immediately, without expanding the recursive call, ignoring that the base case only holds for n less than or equal to 2."
+ },
+ "2a5896d9-3aa9-93a2-427d-c0fcbaf42c82": {
+  "prompt": "Consider the function S(n): if n ≤ 1, it returns 1; otherwise, it returns S(n − 1) + S(n − 2) + S(n − 3). How many calls to function S are made in total, including the initial call S(5)?",
+  "options": [
+   "5",
+   "24",
+   "25",
+   "17"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 1; otherwise T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Computing from the bottom up, T(5) = 25. The correct value is 25. The other values come from common reasoning errors: 24 results from not counting the initial call; 17 results from counting only the calls that reach the base case; 5 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "2b478b04-1a45-0317-b972-9d82722993b8": {
+  "prompt": "Consider the function P(n): if n ≤ 2, it returns 1; otherwise, it returns P(n − 1) + P(n − 2) + P(n − 3). How many calls to function P are made in total, including the initial call P(6)?",
+  "options": [
+   "17",
+   "25",
+   "24",
+   "6"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 2; otherwise T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Computing from the bottom up, T(6) = 25. The correct value is 25. The other values come from common reasoning errors: 24 results from not counting the initial call; 17 results from counting only the calls that reach the base case; 6 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "37ed3253-80a6-c691-b828-c8db111b2b86": {
+  "prompt": "Consider the function S(n): if n ≤ 2, it returns 1; otherwise, it returns S(n − 1) + S(n − 2). How many recursive calls (not counting the initial call) are made when executing S(6)?",
+  "options": [
+   "6",
+   "8",
+   "15",
+   "14"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 2; otherwise T(n) = 1 + T(n − 1) + T(n − 2). Computing from the bottom up, T(6) = 15; without the initial call, 14. The correct value is 14. The other values come from common reasoning errors: 15 results from also counting the initial call; 8 results from counting only the calls that reach the base case; 6 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "3916b529-5f57-1fb9-a794-66773723b3f3": {
+  "prompt": "Consider the function G(n): if n ≤ 1, it returns 1; otherwise, it returns G(n − 1) + G(n − 2). How many calls to function G are made in total, including the initial call G(5)?",
+  "options": [
+   "14",
+   "8",
+   "5",
+   "15"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 1; otherwise T(n) = 1 + T(n − 1) + T(n − 2). Computing from the bottom up, T(5) = 15. The correct value is 15. The other values come from common reasoning errors: 14 results from not counting the initial call; 8 results from counting only the calls that reach the base case; 5 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "42973ba7-981e-745d-e589-628d8ac3ea30": {
+  "prompt": "Consider the function F(n): if n ≤ 2, it returns 1; otherwise, it returns F(n − 1) + F(n − 2) + F(n − 3). How many calls to function F are made in total, including the initial call F(7)?",
+  "options": [
+   "46",
+   "31",
+   "45",
+   "7"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 2; otherwise T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Computing from the bottom up, T(7) = 46. The correct value is 46. The other values come from common reasoning errors: 45 results from not counting the initial call; 31 results from counting only the calls that reach the base case; 7 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "45f2901e-b75f-9120-1ceb-e3e08025b6b6": {
+  "prompt": "The procedure double(x) executes x <- x * 2. In the main algorithm: a <- 5; double(a); write(a). Which values are written when the parameter is passed by value and by reference, respectively?",
+  "options": [
+   "10 and 5",
+   "5 and 10",
+   "10 and 10",
+   "5 and 5"
+  ],
+  "explanation": "In pass by value, the procedure receives a copy, so doubling changes only the copy and the variable a remains 5. In pass by reference, the parameter is an alias of a, and the change affects the original variable, which becomes 10. The answer 10 and 5 reverses the two mechanisms. The answer 10 and 10 would treat pass by value as if it changed the original. The answer 5 and 5 ignores that passing by reference allows modifying the caller's variable."
+ },
+ "45ff8f08-fa9a-d2fb-6e85-bb2e0b598282": {
+  "prompt": "Consider the function G(n): if n ≤ 2, it returns 1; otherwise, it returns G(n − 1) + G(n − 2) + G(n − 3). How many calls to function G are made in total, including the initial call G(7)?",
+  "options": [
+   "7",
+   "31",
+   "45",
+   "46"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 2; otherwise T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Computing from the bottom up, T(7) = 46. The correct value is 46. The other values come from common reasoning errors: 45 results from not counting the initial call; 31 results from counting only the calls that reach the base case; 7 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "56b5a97d-310e-01ff-2f89-d721b300b40b": {
+  "prompt": "Consider the function F(n): if n ≤ 1, it returns 1; otherwise, it returns F(n − 1) + F(n − 2). How many recursive calls (not counting the initial call) are made when executing F(5)?",
+  "options": [
+   "8",
+   "5",
+   "15",
+   "14"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 1; otherwise T(n) = 1 + T(n − 1) + T(n − 2). Computing from the bottom up, T(5) = 15; without the initial call, 14. The correct value is 14. The other values come from common reasoning errors: 15 results from also counting the initial call; 8 results from counting only the calls that reach the base case; 5 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "58753a9f-ac40-131a-4ccd-9390b5d453a0": {
+  "prompt": "Consider the function F(n): if n ≤ 1, it returns 1; otherwise, it returns F(n − 1) + F(n − 2). How many calls to function F are made in total, including the initial call F(7)?",
+  "options": [
+   "41",
+   "7",
+   "40",
+   "21"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 1; otherwise T(n) = 1 + T(n − 1) + T(n − 2). Computing from the bottom up, T(7) = 41. The correct value is 41. The other values come from common reasoning errors: 40 results from not counting the initial call; 21 results from counting only the calls that reach the base case; 7 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "5a416ffb-dd5a-5aea-db67-d1de658c8cf0": {
+  "prompt": "Consider the function U(n): if n ≤ 1, it returns 1; otherwise, it returns U(n − 1) + U(n − 2) + U(n − 3). How many recursive calls (not counting the initial call) are made when executing U(4)?",
+  "options": [
+   "12",
+   "13",
+   "9",
+   "4"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 1; otherwise T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Computing from the bottom up, T(4) = 13; without the initial call, 12. The correct value is 12. The other values come from common reasoning errors: 13 results from also counting the initial call; 9 results from counting only the calls that reach the base case; 4 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "5b2b8a3d-70d8-9c0f-8e26-429333d31bf8": {
+  "prompt": "Consider the function V(n): if n ≤ 1, it returns 1; otherwise, it returns V(n − 1) + V(n − 2). How many calls to function V are made in total, including the initial call V(7)?",
+  "options": [
+   "40",
+   "21",
+   "41",
+   "7"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 1; otherwise T(n) = 1 + T(n − 1) + T(n − 2). Computing from the bottom up, T(7) = 41. The correct value is 41. The other values come from common reasoning errors: 40 results from not counting the initial call; 21 results from counting only the calls that reach the base case; 7 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "6cb6c0b5-e8f5-0fca-2219-e93ffcb4f049": {
+  "prompt": "Consider the function V(n): if n ≤ 2, it returns 1; otherwise, it returns V(n − 1) + V(n − 2) + V(n − 3). How many recursive calls (not counting the initial call) are made when executing V(6)?",
+  "options": [
+   "24",
+   "17",
+   "25",
+   "6"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 2; otherwise T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Computing from the bottom up, T(6) = 25; without the initial call, 24. The correct value is 24. The other values come from common reasoning errors: 25 results from also counting the initial call; 17 results from counting only the calls that reach the base case; 6 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "6fdff869-3a6c-be9f-04d9-ac7d68deab56": {
+  "prompt": "Consider the function T(n): if n ≤ 1, it returns 1; otherwise, it returns T(n − 1) + T(n − 2). How many recursive calls (not counting the initial call) are made when executing T(7)?",
+  "options": [
+   "21",
+   "41",
+   "7",
+   "40"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 1; otherwise T(n) = 1 + T(n − 1) + T(n − 2). Computing from the bottom up, T(7) = 41; without the initial call, 40. The correct value is 40. The other values come from common reasoning errors: 41 results from also counting the initial call; 21 results from counting only the calls that reach the base case; 7 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "81abc34a-e1d8-b723-6fb6-0799fb5c6422": {
+  "prompt": "Consider the function S(n): if n ≤ 2, it returns 1; otherwise, it returns S(n − 1) + S(n − 2). How many calls to function S are made in total, including the initial call S(6)?",
+  "options": [
+   "6",
+   "8",
+   "14",
+   "15"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 2; otherwise T(n) = 1 + T(n − 1) + T(n − 2). Computing from the bottom up, T(6) = 15. The correct value is 15. The other values come from common reasoning errors: 14 results from not counting the initial call; 8 results from counting only the calls that reach the base case; 6 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "8c1fe6a2-9cb2-65c6-28cd-b3ce08f391d1": {
+  "prompt": "Consider the function Q(n): if n ≤ 2, it returns 1; otherwise, it returns Q(n − 1) + Q(n − 2) + Q(n − 3). How many calls to function Q are made in total, including the initial call Q(5)?",
+  "options": [
+   "5",
+   "9",
+   "12",
+   "13"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 2; otherwise T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Computing from the bottom up, T(5) = 13. The correct value is 13. The other values come from common reasoning errors: 12 results from not counting the initial call; 9 results from counting only the calls that reach the base case; 5 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "98985826-7cb0-69a0-e035-c45d8d364b80": {
+  "prompt": "Consider the function Q(n): if n ≤ 2, it returns 1; otherwise, it returns Q(n − 1) + Q(n − 2) + Q(n − 3). How many recursive calls (not counting the initial call) are made when executing Q(7)?",
+  "options": [
+   "7",
+   "46",
+   "31",
+   "45"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 2; otherwise T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Computing from the bottom up, T(7) = 46; without the initial call, 45. The correct value is 45. The other values come from common reasoning errors: 46 results from also counting the initial call; 31 results from counting only the calls that reach the base case; 7 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "ad044f9b-96e0-65e2-32a6-f70eb5f0d6a9": {
+  "prompt": "Consider the function G(n): if n ≤ 2, it returns 1; otherwise, it returns G(n − 1) + G(n − 2) + G(n − 3). How many recursive calls (not counting the initial call) are made when executing G(5)?",
+  "options": [
+   "12",
+   "9",
+   "5",
+   "13"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 2; otherwise T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Computing from the bottom up, T(5) = 13; without the initial call, 12. The correct value is 12. The other values come from common reasoning errors: 13 results from also counting the initial call; 9 results from counting only the calls that reach the base case; 5 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "b2e4a81a-f184-7599-9840-8efe29b1ea30": {
+  "prompt": "Consider the recursive pseudocode below.\n\nfunction h(n):\n if n == 0: return 0\n return n + h(n − 1)\n\nwrite(h(7))\n\nWhich value is written?",
+  "options": [
+   "5,040",
+   "28",
+   "35",
+   "21"
+  ],
+  "explanation": "Solution: h(7) = 7 + 6 + 5 + 4 + 3 + 2 + 1 = 28. The correct value is 28. The other values come from common reasoning errors: 5,040 results from multiplying instead of adding; 21 results from omitting the first call (stopping at n − 1); 35 results from adding n one extra time. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "b467d522-b163-48a8-eec1-b12a79bcf388": {
+  "prompt": "Consider the function V(n): if n ≤ 2, it returns 1; otherwise, it returns V(n − 1) + V(n − 2) + V(n − 3). How many calls to function V are made in total, including the initial call V(7)?",
+  "options": [
+   "7",
+   "45",
+   "46",
+   "31"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 2; otherwise T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Computing from the bottom up, T(7) = 46. The correct value is 46. The other values come from common reasoning errors: 45 results from not counting the initial call; 31 results from counting only the calls that reach the base case; 7 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "b599616a-1246-5aae-e2fb-9fe8fddda06f": {
+  "prompt": "Consider the function G(n): if n ≤ 1, it returns 1; otherwise, it returns G(n − 1) + G(n − 2). How many recursive calls (not counting the initial call) are made when executing G(5)?",
+  "options": [
+   "5",
+   "8",
+   "15",
+   "14"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 1; otherwise T(n) = 1 + T(n − 1) + T(n − 2). Computing from the bottom up, T(5) = 15; without the initial call, 14. The correct value is 14. The other values come from common reasoning errors: 15 results from also counting the initial call; 8 results from counting only the calls that reach the base case; 5 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "bf465e26-1462-030e-034d-776f64233d6f": {
+  "prompt": "Consider the function V(n): if n ≤ 1, it returns 1; otherwise, it returns V(n − 1) + V(n − 2). How many recursive calls (not counting the initial call) are made when executing V(7)?",
+  "options": [
+   "41",
+   "40",
+   "21",
+   "7"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 1; otherwise T(n) = 1 + T(n − 1) + T(n − 2). Computing from the bottom up, T(7) = 41; without the initial call, 40. The correct value is 40. The other values come from common reasoning errors: 41 results from also counting the initial call; 21 results from counting only the calls that reach the base case; 7 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "c07da21e-c675-30ec-3439-8ff2d443b29f": {
+  "prompt": "Consider the function R(n): if n ≤ 2, it returns 1; otherwise, it returns R(n − 1) + R(n − 2) + R(n − 3). How many recursive calls (not counting the initial call) are made when executing R(6)?",
+  "options": [
+   "17",
+   "6",
+   "24",
+   "25"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 2; otherwise T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Computing from the bottom up, T(6) = 25; without the initial call, 24. The correct value is 24. The other values come from common reasoning errors: 25 results from also counting the initial call; 17 results from counting only the calls that reach the base case; 6 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "c33d5eac-6aa5-4928-2833-bae009877d9c": {
+  "prompt": "Consider the recursive pseudocode below.\n\nfunction f(n):\n if n <= 1: return 1\n return n * f(n − 1)\n\nwrite(f(4))\n\nWhich value is written?",
+  "options": [
+   "6",
+   "10",
+   "24",
+   "96"
+  ],
+  "explanation": "Solution: f(4) = 4 · 3 · 2 · 1 = 24. The correct value is 24. The other values come from common reasoning errors: 10 results from adding the numbers instead of multiplying them; 6 results from stopping one call earlier (omitting the factor n); 96 results from multiplying one extra time by the value of n. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "c450dfb1-ab44-c768-33a6-47673cc3887e": {
+  "prompt": "Consider the function Q(n): if n ≤ 1, it returns 1; otherwise, it returns Q(n − 1) + Q(n − 2). How many calls to function Q are made in total, including the initial call Q(7)?",
+  "options": [
+   "21",
+   "41",
+   "40",
+   "7"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 1; otherwise T(n) = 1 + T(n − 1) + T(n − 2). Computing from the bottom up, T(7) = 41. The correct value is 41. The other values come from common reasoning errors: 40 results from not counting the initial call; 21 results from counting only the calls that reach the base case; 7 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "c80fb449-ee48-5209-1db5-d1bc8a93cd55": {
+  "prompt": "Let the function f(n): if n <= 1 it returns 1; otherwise it returns f(n-1) + f(n-2). The value of f(6) is",
+  "options": [
+   "21",
+   "8",
+   "11",
+   "13"
+  ],
+  "explanation": "The sequence of values is f(0)=1, f(1)=1, f(2)=2, f(3)=3, f(4)=5, f(5)=8 and f(6)=13. The value 8 is f(5), an index-shift error. The value 21 is f(7), an error in the other direction. The value 11 results from adding f(5) and f(3), skipping a term instead of using f(n-1) and f(n-2). Each call adds the two previous values of the sequence."
+ },
+ "c981f452-f28a-2594-7d30-7f4157b89e2b": {
+  "prompt": "Consider the function T(n): if n ≤ 2, it returns 1; otherwise, it returns T(n − 1) + T(n − 2) + T(n − 3). How many recursive calls (not counting the initial call) are made when executing T(5)?",
+  "options": [
+   "9",
+   "12",
+   "13",
+   "5"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 2; otherwise T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Computing from the bottom up, T(5) = 13; without the initial call, 12. The correct value is 12. The other values come from common reasoning errors: 13 results from also counting the initial call; 9 results from counting only the calls that reach the base case; 5 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "dcf09db6-78aa-ee92-2b7a-1d8b4df5a65f": {
+  "prompt": "Consider the recursive pseudocode below.\n\nfunction g(n):\n if n <= 1: return n\n return g(n − 1) + g(n − 2)\n\nwrite(g(7))\n\nWhich value is written?",
+  "options": [
+   "14",
+   "8",
+   "13",
+   "21"
+  ],
+  "explanation": "Solution: Sequence g(0), g(1), ...: 0, 1, 1, 2, 3, 5, 8, 13; g(7) = 13. The correct value is 13. The other values come from common reasoning errors: 21 results from giving the next term of the sequence; 8 results from giving the previous term of the sequence; 14 results from treating the function as if it were linear in n. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "f7d761e2-cdb1-a5d8-7487-41e5781d07a1": {
+  "prompt": "Consider the function P(n): if n ≤ 1, it returns 1; otherwise, it returns P(n − 1) + P(n − 2) + P(n − 3). How many recursive calls (not counting the initial call) are made when executing P(5)?",
+  "options": [
+   "24",
+   "25",
+   "5",
+   "17"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 1; otherwise T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Computing from the bottom up, T(5) = 25; without the initial call, 24. The correct value is 24. The other values come from common reasoning errors: 25 results from also counting the initial call; 17 results from counting only the calls that reach the base case; 5 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "fb0a9e2b-93e5-17a7-28a5-118c401100e3": {
+  "prompt": "Consider the function T(n): if n ≤ 1, it returns 1; otherwise, it returns T(n − 1) + T(n − 2) + T(n − 3). How many calls to function T are made in total, including the initial call T(4)?",
+  "options": [
+   "4",
+   "13",
+   "9",
+   "12"
+  ],
+  "explanation": "Solution: T(n) = 1 if n ≤ 1; otherwise T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Computing from the bottom up, T(4) = 13. The correct value is 13. The other values come from common reasoning errors: 12 results from not counting the initial call; 9 results from counting only the calls that reach the base case; 4 results from assuming linear growth (n calls). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "ff8430c3-4b0f-7717-4f1c-d7c56342606b": {
+  "prompt": "A recursive function has a base case that is never reached for a certain input. In a language that does not optimize recursive calls, the expected consequence for that input is:",
+  "options": [
+   "the execution of the calls in parallel, ending as soon as the first one finds the base case",
+   "the automatic conversion of the recursion into a loop, which runs with constant memory and terminates normally in any language",
+   "the return of the value zero upon reaching the default depth limit, with no error signaled to the program",
+   "the continuous stacking of calls in the activation record until the stack is exhausted, causing a stack overflow"
+  ],
+  "explanation": "Each recursive call occupies an activation record on the call stack; without a reachable base case, the stack grows to the limit and an overflow occurs (error or exception). Some languages and compilers optimize tail recursion, but this is not guaranteed in every language, and even so an unreachable base case would not make the program terminate normally. Silently returning zero is not default behavior: the overflow is signaled. Recursive calls are sequential, not parallel, and execution does not end because of a base case in another branch."
+ },
+ "0bfb666e-5920-cf41-ab65-30b0521947bf": {
+  "prompt": "Alkali metals such as lithium, sodium and potassium are stored in mineral oil because they react with water and air. In contact with water, the increasing order of reactivity is",
+  "options": [
+   "K < Na < Li, because the atomic radius decreases from lithium to potassium",
+   "Na < Li < K, because sodium has a more stable valence shell",
+   "Li < Na < K, because the ionization energy decreases from lithium to potassium",
+   "Li = Na = K, because all three have one valence electron"
+  ],
+  "explanation": "The reactivity of alkali metals is linked to how easily they lose the valence electron: ionization energy falls going down the group, so K reacts more violently than Na, which reacts more than Li. The reverse order rests on a false premise, since the atomic radius increases down the group. Sodium does not have a more stable shell than lithium. Having the same number of valence electrons does not imply equal reactivity."
+ },
+ "0f8a2115-5810-80c8-513d-98a7d897be70": {
+  "prompt": "In Rutherford's experiment, alpha particles were fired at a very thin gold foil. Most of them passed through the foil without deflection, but a small fraction underwent large deflections or bounced back. The explanation for these results is that the atom has",
+  "options": [
+   "a large, positive nucleus, which occupies almost the entire volume and repels the alpha particles",
+   "a solid positive sphere, with the electrons embedded like raisins in a pudding",
+   "electrons in orbits of quantized energy, which deflect the alpha particles",
+   "a very small, dense, positive nucleus, surrounded by a large empty space"
+  ],
+  "explanation": "If most particles pass straight through, the atom is almost entirely empty space; the few strong deflections indicate a small, dense, positive center, which repels the alphas. The solid sphere with embedded electrons is Thomson's model, which would not explain the deflections. Quantized orbits belong to Bohr's model and do not explain the scattering. A large nucleus would contradict most particles passing through without deflection."
+ },
+ "1024df49-8541-9686-a8bf-382d09f68b5f": {
+  "prompt": "A neutral atom of a representative element of the p block has 18 electrons. In which group (numbered 1 to 18) of the Periodic Table is it located?",
+  "options": [
+   "8",
+   "18",
+   "3",
+   "10"
+  ],
+  "explanation": "Solution: Valence = 8 (shell 3); group = 8 + 10 = 18. The correct value is 18. The other values come from common reasoning errors: 8 results from counting only the valence electrons, without adding 10 for the IUPAC numbering; 3 results from giving the period instead of the group; 10 results from giving the number of electrons in the inner shells. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "195e0e02-681a-3def-bac9-e17edffa561f": {
+  "prompt": "Iodine-131, used in thyroid exams and treatments, has a half-life of 8 days. An initial sample of 80 mg of this radioisotope, after 24 days, will have a remaining mass of",
+  "options": [
+   "20 mg",
+   "26.7 mg",
+   "40 mg",
+   "10 mg"
+  ],
+  "explanation": "In 24 days three half-lives pass (24 / 8 = 3), and the mass falls by half with each one: 80, 40, 20, 10 mg. Having 20 mg left counts only two half-lives. Having 26.7 mg left divides 80 by 3, treating the decay as linear instead of exponential. Having 40 mg left corresponds to only one half-life, that is, 8 days."
+ },
+ "1bb55d7f-f228-7a2b-4d9f-270676361144": {
+  "prompt": "A neutral atom of iron (Fe) has atomic number 26 and mass number 56. How many neutrons does it have?",
+  "options": [
+   "30",
+   "82",
+   "26",
+   "56"
+  ],
+  "explanation": "Solution: n = A − Z = 56 − 26 = 30. The correct value is 30. The other values come from common reasoning errors: 56 results from giving the mass number as if it were the number of neutrons; 26 results from giving the number of protons; 82 results from adding the mass number and the atomic number. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "20a015d1-9a5b-1385-dff3-ba357637b1a7": {
+  "prompt": "An oxygen anion (O) with charge −2 has atomic number 8. How many electrons does it have?",
+  "options": [
+   "2",
+   "8",
+   "10",
+   "6"
+  ],
+  "explanation": "Solution: e⁻ = Z + charge = 8 + 2 = 10. The correct value is 10. The other values come from common reasoning errors: 6 results from subtracting the charge instead of adding it; 8 results from treating the atom as neutral; 2 results from giving the charge as if it were the number of electrons. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "22d2811e-320b-3589-76f5-6fbdbc80618d": {
+  "prompt": "A potassium cation (K) with charge +1 has atomic number 19. How many electrons does it have?",
+  "options": [
+   "19",
+   "20",
+   "1",
+   "18"
+  ],
+  "explanation": "Solution: e⁻ = Z − charge = 19 − 1 = 18. The correct value is 18. The other values come from common reasoning errors: 20 results from adding the charge instead of subtracting it; 19 results from treating the atom as neutral; 1 results from giving the charge as if it were the number of electrons. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "2835e014-f0c7-e9df-eaff-910e28d08b06": {
+  "prompt": "In the current quantum-based atomic model, it is not possible to determine the exact position and velocity of the electron at the same time. For this reason, the concept of orbital is defined as",
+  "options": [
+   "the region of space around the nucleus with the highest probability of finding the electron",
+   "the well-defined circular path that the electron travels around the nucleus",
+   "the inner region of the nucleus where electrons and protons are concentrated",
+   "the fixed energy shell in which the electron remains at rest relative to the nucleus"
+  ],
+  "explanation": "Since the uncertainty principle prevents knowing the exact position and velocity, the electron is described by probability, and an orbital is the region where it is most likely to be found. The well-defined circular path is the concept of Bohr's model, now superseded. The electron does not remain at rest, since it has kinetic energy. The nucleus contains protons and neutrons, and the electrons are in the electron cloud."
+ },
+ "2acf3382-cb51-4e5b-f3bd-b80e6b83570b": {
+  "prompt": "In experiments with cathode-ray tubes, J. J. Thomson showed that matter contains negative particles much smaller than the atom, the electrons. This contradicted the idea of an indivisible atom and led to the model in which the atom is",
+  "options": [
+   "a solid, neutral sphere, with no charged particles inside it.",
+   "a positive sphere, neutral overall, with electrons distributed inside it.",
+   "a very small positive nucleus, with a large empty space around it.",
+   "a nucleus surrounded by electron shells of quantized energy."
+  ],
+  "explanation": "Thomson proposed a sphere of positive charge with embedded electrons, so that the whole is neutral. The option \"a solid, neutral sphere, with no charged particles inside it\" describes Dalton, with no internal particles. The option \"a very small positive nucleus, with a large empty space around it\" is Rutherford's model, with a small nucleus and empty space, proposed later, based on the scattering of alpha particles. The option \"a nucleus surrounded by electron shells of quantized energy\" describes Bohr, who introduced quantized energy levels."
+ },
+ "3565d34a-f563-e977-d307-515c002b83cf": {
+  "prompt": "Carbon-14 is used in dating fossils, and carbon-12 is the most abundant isotope of the element. These two isotopes differ in",
+  "options": [
+   "number of neutrons: 8 in carbon-14 and 6 in carbon-12",
+   "number of electrons: 8 in carbon-14 and 6 in carbon-12, in neutral atoms",
+   "atomic number, which is 14 in the first and 12 in the second",
+   "number of protons: 8 in carbon-14 and 6 in carbon-12"
+  ],
+  "explanation": "Isotopes have the same number of protons (6 in carbon) and differ in the number of neutrons: 14 − 6 = 8 in carbon-14, and 12 − 6 = 6 in carbon-12. If the number of protons changed, it would be another element. In neutral atoms the number of electrons equals the number of protons, 6 in both. The atomic number is the same for both, 6, and the values 14 and 12 are mass numbers."
+ },
+ "3dc47e5e-b9e7-88de-f0f0-a0029b121b85": {
+  "prompt": "An iron cation (Fe) with charge +2 has atomic number 26. How many electrons does it have?",
+  "options": [
+   "24",
+   "2",
+   "26",
+   "28"
+  ],
+  "explanation": "Solution: e⁻ = Z − charge = 26 − 2 = 24. The correct value is 24. The other values come from common reasoning errors: 28 results from adding the charge instead of subtracting it; 26 results from treating the atom as neutral; 2 results from giving the charge as if it were the number of electrons. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "4209cf3c-bc0d-92cb-c815-9e9766899c60": {
+  "prompt": "An element has the electron configuration 1s2 2s2 2p6 3s2 3p5 in the ground state. Its position in the periodic table and the family it belongs to are",
+  "options": [
+   "3rd period, group 16, chalcogens",
+   "3rd period, group 17, halogens",
+   "5th period, group 17, halogens",
+   "3rd period, group 15, nitrogen family"
+  ],
+  "explanation": "The valence shell is the one with the highest n, the third, which indicates the 3rd period; the valence electrons are 3s2 3p5, seven in total, characteristic of group 17 (halogens). Five valence electrons would be group 15. Five occupied shells would indicate the 5th period, and there are only three. Six valence electrons would be group 16, and here there are seven."
+ },
+ "432aba52-4854-c178-0df2-01f1ef677c3a": {
+  "prompt": "Calcium (Z = 20) is essential for bones and teeth. Among the elements below, the one with chemical properties most similar to those of calcium, because it belongs to the same family, is",
+  "options": [
+   "potassium (Z = 19), an immediate neighbor in the table, with one valence electron",
+   "argon (Z = 18), a noble gas from the previous period, with a complete valence shell",
+   "strontium (Z = 38), from the same family, with two electrons in the valence shell",
+   "scandium (Z = 21), an immediate neighbor in the table, with three electrons in the valence shell"
+  ],
+  "explanation": "Elements of the same family have the same number of valence electrons and similar properties: Ca (Z = 20) and Sr (Z = 38) belong to group 2. Potassium, with one valence electron, is an alkali metal. Scandium is a transition metal, with different behavior. Argon is a noble gas, chemically almost inert. Closeness in atomic number does not define chemical similarity."
+ },
+ "5155e1a1-eda2-9abe-285a-ff116fe3f401": {
+  "prompt": "Isoelectronic species have the same number of electrons. The set that includes only species with the same number of electrons as the noble gas neon (Z = 10) is",
+  "options": [
+   "Na+ (Z = 11), Cl- (Z = 17) and Mg2+ (Z = 12)",
+   "Li+ (Z = 3), Be2+ (Z = 4) and F- (Z = 9)",
+   "K+ (Z = 19), Ca2+ (Z = 20) and S2- (Z = 16)",
+   "Na+ (Z = 11), Mg2+ (Z = 12) and O2- (Z = 8)"
+  ],
+  "explanation": "Na+ has 11 − 1 = 10 electrons, Mg2+ has 12 − 2 = 10, and O2- has 8 + 2 = 10, the same as neon. K+, Ca2+ and S2- have 18 electrons, like argon. Li+ and Be2+ have 2 electrons, like helium, and only F- has 10. In the last set, Cl- has 18 electrons, not 10."
+ },
+ "54a34f82-c69d-bfaf-1a49-ab670566153f": {
+  "prompt": "The Fe3+ ion is present in iron ores and in rust. Iron has atomic number 26 and mass number 56. In the Fe3+ ion, the numbers of protons, neutrons and electrons are, respectively,",
+  "options": [
+   "26, 26 and 23",
+   "23, 33 and 23",
+   "26, 30 and 29",
+   "26, 30 and 23"
+  ],
+  "explanation": "The number of protons equals the atomic number, 26. The neutrons are 56 − 26 = 30. The 3+ cation lost three electrons, leaving 26 − 3 = 23. Adding three electrons (29) treats the ion as an anion. Giving 23 protons and 33 neutrons confuses the charge with a change in the nucleus, which does not occur in chemical processes. Giving 26 neutrons uses the atomic number instead of the difference between A and Z."
+ },
+ "56ad0d0e-97b4-55d4-fae5-856889e4c918": {
+  "prompt": "The aluminum ion, Al3+, has atomic number 13 and mass number 27. What is the sum of the number of neutrons and the number of electrons of this ion?",
+  "options": [
+   "30",
+   "23",
+   "24",
+   "27"
+  ],
+  "explanation": "The number of neutrons is A − Z = 27 − 13 = 14. The 3+ ion lost three electrons, so it has 13 − 3 = 10 electrons. The sum is 24. The value 27 is the mass number, which is the sum of protons and neutrons. The value 30 considers that the ion gained 3 electrons (16). The value 23 uses Z as the number of neutrons and adds 10 electrons."
+ },
+ "604d6329-31c3-aed2-1929-9c943cc2a551": {
+  "prompt": "A neutral atom of chlorine (Cl) has atomic number 17 and mass number 35. How many neutrons does it have?",
+  "options": [
+   "35",
+   "17",
+   "18",
+   "52"
+  ],
+  "explanation": "Solution: n = A − Z = 35 − 17 = 18. The correct value is 18. The other values come from common reasoning errors: 35 results from giving the mass number as if it were the number of neutrons; 17 results from giving the number of protons; 52 results from adding the mass number and the atomic number. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "63016722-805c-f5da-ab87-0e679aec04c9": {
+  "prompt": "An iron cation (Fe) with charge +3 has atomic number 26. How many electrons does it have?",
+  "options": [
+   "23",
+   "3",
+   "29",
+   "26"
+  ],
+  "explanation": "Solution: e⁻ = Z − charge = 26 − 3 = 23. The correct value is 23. The other values come from common reasoning errors: 29 results from adding the charge instead of subtracting it; 26 results from treating the atom as neutral; 3 results from giving the charge as if it were the number of electrons. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "658f0d2b-b403-1985-32a1-03d3d7cf32a6": {
+  "prompt": "A neutral atom of aluminum (Al) has atomic number 13 and mass number 27. How many neutrons does it have?",
+  "options": [
+   "27",
+   "14",
+   "13",
+   "40"
+  ],
+  "explanation": "Solution: n = A − Z = 27 − 13 = 14. The correct value is 14. The other values come from common reasoning errors: 27 results from giving the mass number as if it were the number of neutrons; 13 results from giving the number of protons; 40 results from adding the mass number and the atomic number. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "6b13e45d-0d6d-9638-dd96-c693c4e0989e": {
+  "prompt": "A neutral atom of potassium (K) has atomic number 19 and mass number 39. How many neutrons does it have?",
+  "options": [
+   "20",
+   "58",
+   "19",
+   "39"
+  ],
+  "explanation": "Solution: n = A − Z = 39 − 19 = 20. The correct value is 20. The other values come from common reasoning errors: 39 results from giving the mass number as if it were the number of neutrons; 19 results from giving the number of protons; 58 results from adding the mass number and the atomic number. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "71cc5078-6eca-f5aa-8940-c7f501121ef5": {
+  "prompt": "According to Bohr's model, the electron can only occupy certain energy levels in the atom. When an electron goes from a higher-energy level to a lower-energy one, there is",
+  "options": [
+   "emission of energy in the form of radiation, such as light.",
+   "absorption of energy, and the electron is torn from the atom.",
+   "transformation of the electron into a proton in the nucleus.",
+   "an increase in the mass of the nucleus, since the electron is incorporated."
+  ],
+  "explanation": "When jumping to a lower-energy level, the electron releases the energy difference, for example as light of a characteristic color; this is the principle behind flame tests and fireworks. The option \"absorption of energy, and the electron is torn from the atom\" describes the opposite path, going up a level requires absorption, and ionization is something more extreme. The options about the transformation of the electron into a proton and about the increase in the mass of the nucleus invent nuclear transformations that are not part of Bohr's model."
+ },
+ "7390d41f-de3d-9093-3971-7e973721f132": {
+  "prompt": "Dalton proposed, in the early nineteenth century, an atomic theory based on the idea of atoms as solid spheres. Today it is known that some of his postulates need revision, but one of them remains valid. It is that",
+  "options": [
+   "atoms are positive spheres with electrons embedded on the surface, like raisins",
+   "all atoms of a given element have exactly the same mass and the same properties",
+   "atoms are indivisible and have no smaller particles in their internal structure",
+   "in reactions, atoms are rearranged without creation or destruction, conserving mass"
+  ],
+  "explanation": "The idea of atoms rearranging without creation or destruction remains valid in chemical reactions, and explains Lavoisier's law. Atoms of the same element can have different masses, the isotopes. The atom is divisible, with protons, neutrons and electrons. The positive sphere with embedded electrons is Thomson's model, not Dalton's."
+ },
+ "7e846009-b0ff-36c4-eb9a-29c058cabcc5": {
+  "prompt": "A sodium cation (Na) with charge +1 has atomic number 11. How many electrons does it have?",
+  "options": [
+   "1",
+   "12",
+   "10",
+   "11"
+  ],
+  "explanation": "Solution: e⁻ = Z − charge = 11 − 1 = 10. The correct value is 10. The other values come from common reasoning errors: 12 results from adding the charge instead of subtracting it; 11 results from treating the atom as neutral; 1 results from giving the charge as if it were the number of electrons. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "7ead8fff-8b5f-b01d-ca10-6d309f90cd82": {
+  "prompt": "At the end of the nineteenth century, cathode-ray tubes showed that the beam was deflected by electric and magnetic fields, and that the charge-to-mass ratio of the particles was the same, whatever the gas or the cathode metal. Thomson concluded that",
+  "options": [
+   "the atom has a positive, dense nucleus, around which the electrons revolve",
+   "there are negative particles, the electrons, that are part of all atoms",
+   "electrons occupy quantized energy levels, and the beam results from the emission of photons",
+   "the atom is a solid, indivisible sphere, and the beam is made of ionized atoms"
+  ],
+  "explanation": "The deflection of the beam by fields shows charged particles, and the deflection toward the positive pole indicates negative charge. The same charge-to-mass ratio for different materials indicates a universal constituent of matter, the electron. The idea of an indivisible atom is Dalton's, and the experiment contradicts it. The dense nucleus is Rutherford's conclusion. Quantized levels are Bohr's and do not follow from this experiment."
+ },
+ "8bb82fd5-1790-3a5d-8c31-1fa7049c13b8": {
+  "prompt": "A neutral atom of sodium (Na) has atomic number 11 and mass number 23. How many neutrons does it have?",
+  "options": [
+   "23",
+   "11",
+   "34",
+   "12"
+  ],
+  "explanation": "Solution: n = A − Z = 23 − 11 = 12. The correct value is 12. The other values come from common reasoning errors: 23 results from giving the mass number as if it were the number of neutrons; 11 results from giving the number of protons; 34 results from adding the mass number and the atomic number. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "8d0dbabf-eee5-e6c6-800b-c4653b74dc88": {
+  "prompt": "Radium-226 (Z = 88) emits an alpha particle (helium-4 nucleus, with Z = 2) as it transforms into radon, a radioactive gas that can accumulate in enclosed environments. The nucleus formed has atomic number and mass number equal to",
+  "options": [
+   "Z = 89 and A = 226",
+   "Z = 86 and A = 224",
+   "Z = 84 and A = 222",
+   "Z = 86 and A = 222"
+  ],
+  "explanation": "Alpha emission removes 2 protons and 4 mass units: Z = 88 − 2 = 86 and A = 226 − 4 = 222. The pair Z = 89 and A = 226 corresponds to beta emission, which increases Z by one unit and keeps A. Z = 86 and A = 224 subtracts only 2 from the mass. Z = 84 and A = 222 subtracts 4 from the atomic number, and the alpha particle has only two protons."
+ },
+ "a29894bb-f509-1e3f-bddf-a19ca750ceda": {
+  "prompt": "Rutherford's model, with electrons revolving around a nucleus, had an inconsistency with classical physics, which was resolved by Bohr's model. That inconsistency and the proposed solution were",
+  "options": [
+   "electrons could not have mass; Bohr treated them as massless light waves",
+   "the accelerated electron should radiate and fall into the nucleus; Bohr proposed stationary orbits without emission",
+   "the positive nucleus would repel alpha particles; Bohr proposed electrons embedded in the positive mass",
+   "the atom could not be neutral; Bohr added neutrons to the nucleus to balance the charges"
+  ],
+  "explanation": "According to classical physics, a charge in circular motion emits radiation and would lose energy, spiraling into the nucleus; Bohr postulated stationary orbits, in which the electron does not radiate, and emits or absorbs energy only when changing level. The neutrality of the atom was already explained by the equal number of protons and electrons. Embedded electrons are Thomson's model. Electrons have mass and are not light waves."
+ },
+ "a2b20359-f22d-4cbb-6b4e-5cd0100832c7": {
+  "prompt": "The elements of the third period of the periodic table (Na, Mg, Al, Si, P, S and Cl) have valence electrons in the same shell. Among them, the one with the largest atomic radius is",
+  "options": [
+   "chlorine, because it has more valence electrons, which expands the electron cloud",
+   "phosphorus, because the repulsion among its five valence electrons expands the electron cloud",
+   "sodium, because it has the lowest effective nuclear charge and attracts the electron cloud less",
+   "magnesium, because it has a complete and more stable valence shell"
+  ],
+  "explanation": "Within a period, the number of shells is the same and the effective nuclear charge increases from left to right, contracting the electron cloud; thus sodium, at the start, has the largest radius. Chlorine has more valence electrons, but the greater nuclear charge attracts them more. The repulsion among phosphorus's valence electrons does not outweigh the nuclear attraction. Magnesium does not have a complete valence shell: it has two electrons in the 3s subshell."
+ },
+ "b1a8edf2-b5e4-1963-0f5a-540fb21fb58a": {
+  "prompt": "A calcium cation (Ca) with charge +2 has atomic number 20. How many electrons does it have?",
+  "options": [
+   "22",
+   "20",
+   "2",
+   "18"
+  ],
+  "explanation": "Solution: e⁻ = Z − charge = 20 − 2 = 18. The correct value is 18. The other values come from common reasoning errors: 22 results from adding the charge instead of subtracting it; 20 results from treating the atom as neutral; 2 results from giving the charge as if it were the number of electrons. Checking which concept applies to the statement before calculating avoids these slips."
+ }
+}

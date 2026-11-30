@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "b60d5bbf-6dee-3d15-d458-9921b82916b3",
+  "root": "Geometria",
+  "prompt": "Uma escada de 10 m de comprimento toca uma parede vertical a 8 m de altura. A que distância da parede está o pé da escada, em metros?",
+  "options": [
+   "6 m",
+   "18 m",
+   "12,81 m",
+   "2 m"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: d² = 10² − 8² = 36 → d = 6 m. O valor correto é 6 m. Os demais valores vêm de erros comuns de raciocínio: 2 m resulta de quem subtraiu as medidas em vez de aplicar o teorema de Pitágoras; 18 m resulta de quem somou as medidas em vez de aplicar o teorema de Pitágoras; 12,81 m resulta de quem somou os quadrados em vez de subtraí-los. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "f44d2d388774de30"
+ },
+ {
+  "id": "b614271c-350c-f0ec-713f-fd22d801f7c0",
+  "root": "Geometria",
+  "prompt": "Dois trilheiros saem do mesmo acampamento por caminhos retos que formam 60°. Um percorre 24 km e o outro 35 km. Qual é a distância entre eles, em km?",
+  "options": [
+   "51,39 km",
+   "42,44 km",
+   "59 km",
+   "31 km"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: c² = 24² + 35² − 2·24·35·cos 60° = 576 + 1225 − 840 = 961; c = 31. O valor correto é 31 km. Os demais valores vêm de erros comuns de raciocínio: 51,39 km resulta de quem usou o sinal contrário no termo do cosseno (cos 60° tem sinal positivo); 42,44 km resulta de quem aplicou Pitágoras, como se o ângulo fosse 90°; 59 km resulta de quem somou os dois lados, ignorando o ângulo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "873ef6a297ff1e08"
+ },
+ {
+  "id": "b68a9375-8822-003f-2d8f-4d1b7e34681e",
+  "root": "Geometria",
+  "prompt": "Uma escada de 20 m de comprimento está apoiada em uma parede vertical, com o pé a 12 m da parede. A que altura da parede a escada toca, em metros?",
+  "options": [
+   "32 m",
+   "23,32 m",
+   "16 m",
+   "8 m"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: h² = 20² − 12² = 256 → h = 16 m. O valor correto é 16 m. Os demais valores vêm de erros comuns de raciocínio: 8 m resulta de quem subtraiu as medidas em vez de aplicar o teorema de Pitágoras; 32 m resulta de quem somou as medidas em vez de aplicar o teorema de Pitágoras; 23,32 m resulta de quem somou os quadrados em vez de subtraí-los (tratou a escada como cateto). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "812e365a46b0e71f"
+ },
+ {
+  "id": "ba13cc74-c756-0918-78b7-0f76df5b63f2",
+  "root": "Geometria",
+  "prompt": "Em um plano cartesiano, a reta r tem equação 15x + 8y − 15 = 0; o ponto P = (0, 4). Qual é a distância de P até r, em unidades?",
+  "options": [
+   "0,74 u.c.",
+   "0,06 u.c.",
+   "1 u.c.",
+   "17 u.c."
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |15·(0) + 8·(4) + (-15)|/√(225 + 64) = 17/17 = 1,00. O valor correto é 1 u.c.. Os demais valores vêm de erros comuns de raciocínio: 17 u.c. resulta de quem esqueceu de dividir o módulo pela raiz de a² + b²; 0,74 u.c. resulta de quem dividiu por a + b em vez de √(a² + b²); 0,06 u.c. resulta de quem dividiu por a² + b², sem extrair a raiz. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "65790f24297d23ca"
+ },
+ {
+  "id": "ba8fc897-8e55-ee7e-3f83-6341f9b0af65",
+  "root": "Geometria",
+  "prompt": "O perímetro de um terreno retangular é 56 m e o comprimento excede a largura em 4 m. Qual é a área do terreno, em m²?",
+  "options": [
+   "192 m²",
+   "112 m²",
+   "28 m²",
+   "196 m²"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: Largura x e comprimento x + 4: 2(2x + 4) = 56 → x = 12. Área = 12·16 = 192 m². O valor correto é 192 m². Os demais valores vêm de erros comuns de raciocínio: 196 m² resulta de quem tratou o terreno como quadrado de lado igual a P/4; 112 m² resulta de quem multiplicou o semiperímetro pela diferença entre os lados; 28 m² resulta de quem informou a soma dos lados (semiperímetro) em vez da área. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "7d576755d27bc2d3"
+ },
+ {
+  "id": "bcba9ec1-5186-0d7f-08cc-c764f99bb5db",
+  "root": "Geometria",
+  "prompt": "Em um plano cartesiano, qual é a distância entre os pontos A(5, 8) e B(9, 11)?",
+  "options": [
+   "7",
+   "25",
+   "4",
+   "5"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: d = √((9 − 5)² + (11 − 8)²) = √(16 + 9) = 5. O valor correto é 5. Os demais valores vêm de erros comuns de raciocínio: 7 resulta de quem somou as diferenças das coordenadas, sem aplicar Pitágoras; 25 resulta de quem esqueceu de extrair a raiz quadrada; 4 resulta de quem tomou apenas a maior diferença de coordenadas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "9aba1ff0ed53d3b1"
+ },
+ {
+  "id": "bd060094-34d3-c874-8723-575ff24eb189",
+  "root": "Geometria",
+  "prompt": "Dois trilheiros saem do mesmo acampamento por caminhos retos que formam 60°. Um percorre 2 km e o outro 2 km. Qual é a distância entre eles, em km?",
+  "options": [
+   "2,83 km",
+   "4 km",
+   "3,46 km",
+   "2 km"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: c² = 2² + 2² − 2·2·2·cos 60° = 4 + 4 − 4 = 4; c = 2. O valor correto é 2 km. Os demais valores vêm de erros comuns de raciocínio: 3,46 km resulta de quem usou o sinal contrário no termo do cosseno (cos 60° tem sinal positivo); 2,83 km resulta de quem aplicou Pitágoras, como se o ângulo fosse 90°; 4 km resulta de quem somou os dois lados, ignorando o ângulo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "31aa4628948a96d2"
+ },
+ {
+  "id": "bf6c6d27-1451-4b7e-de9d-5ac956f4e3af",
+  "root": "Geometria",
+  "prompt": "Em um plano cartesiano, qual é a distância entre os pontos A(6, 0) e B(18, 5)?",
+  "options": [
+   "169",
+   "17",
+   "13",
+   "12"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: d = √((18 − 6)² + (5 − 0)²) = √(144 + 25) = 13. O valor correto é 13. Os demais valores vêm de erros comuns de raciocínio: 17 resulta de quem somou as diferenças das coordenadas, sem aplicar Pitágoras; 169 resulta de quem esqueceu de extrair a raiz quadrada; 12 resulta de quem tomou apenas a maior diferença de coordenadas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "5c262a592c73056d"
+ },
+ {
+  "id": "bffcc291-34cb-0bea-43a9-e5da663a0a84",
+  "root": "Geometria",
+  "prompt": "Em um mapa com escala de 1 unidade = 1 km, uma estrada retilínea tem equação 4x + 3y − 8 = 0; uma cidade localizada em (-1, 8). Qual é a menor distância da cidade até a estrada, em km?",
+  "options": [
+   "0,48 km",
+   "12 km",
+   "1,71 km",
+   "2,40 km"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |4·(-1) + 3·(8) + (-8)|/√(16 + 9) = 12/5 = 2,40. O valor correto é 2,40 km. Os demais valores vêm de erros comuns de raciocínio: 12 km resulta de quem esqueceu de dividir o módulo pela raiz de a² + b²; 1,71 km resulta de quem dividiu por a + b em vez de √(a² + b²); 0,48 km resulta de quem dividiu por a² + b², sem extrair a raiz. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "2c07285d36f4e968"
+ },
+ {
+  "id": "c1655c26-3f92-5618-b993-e98df2370f4a",
+  "root": "Geometria",
+  "prompt": "Em um mapa com escala de 1 unidade = 1 km, uma estrada retilínea tem equação 8x + 15y + 16 = 0; uma cidade localizada em (-2, 3). Qual é a menor distância da cidade até a estrada, em km?",
+  "options": [
+   "45 km",
+   "0,16 km",
+   "2,65 km",
+   "1,96 km"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(-2) + 15·(3) + (16)|/√(64 + 225) = 45/17 = 2,65. O valor correto é 2,65 km. Os demais valores vêm de erros comuns de raciocínio: 45 km resulta de quem esqueceu de dividir o módulo pela raiz de a² + b²; 1,96 km resulta de quem dividiu por a + b em vez de √(a² + b²); 0,16 km resulta de quem dividiu por a² + b², sem extrair a raiz. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "7a2bc5b731adc3d5"
+ },
+ {
+  "id": "c19a17f5-8c9c-8ee0-d552-e7cdbf9ad9a2",
+  "root": "Geometria",
+  "prompt": "Em um plano cartesiano, a reta r tem equação 4x + 3y − 14 = 0; o ponto P = (-6, 7). Qual é a distância de P até r, em unidades?",
+  "options": [
+   "2,43 u.c.",
+   "3,40 u.c.",
+   "17 u.c.",
+   "0,68 u.c."
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |4·(-6) + 3·(7) + (-14)|/√(16 + 9) = 17/5 = 3,40. O valor correto é 3,40 u.c.. Os demais valores vêm de erros comuns de raciocínio: 17 u.c. resulta de quem esqueceu de dividir o módulo pela raiz de a² + b²; 2,43 u.c. resulta de quem dividiu por a + b em vez de √(a² + b²); 0,68 u.c. resulta de quem dividiu por a² + b², sem extrair a raiz. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "c24b449c756faed5"
+ },
+ {
+  "id": "c27fdbfa-a041-6740-5897-c2087b51d34d",
+  "root": "Geometria",
+  "prompt": "Dois trilheiros saem do mesmo acampamento por caminhos retos que formam 60°. Um percorre 48 km e o outro 70 km. Qual é a distância entre eles, em km?",
+  "options": [
+   "118 km",
+   "62 km",
+   "84,88 km",
+   "102,78 km"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: c² = 48² + 70² − 2·48·70·cos 60° = 2304 + 4900 − 3360 = 3844; c = 62. O valor correto é 62 km. Os demais valores vêm de erros comuns de raciocínio: 102,78 km resulta de quem usou o sinal contrário no termo do cosseno (cos 60° tem sinal positivo); 84,88 km resulta de quem aplicou Pitágoras, como se o ângulo fosse 90°; 118 km resulta de quem somou os dois lados, ignorando o ângulo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "a53781523b4a3d34"
+ },
+ {
+  "id": "c4ae6724-dd82-0314-212b-02221b536305",
+  "root": "Geometria",
+  "prompt": "Um hexágono regular tem lado igual a 4 cm. Qual é a sua área?",
+  "options": [
+   "12√3 cm²",
+   "96 cm²",
+   "24√3 cm²",
+   "48√3 cm²"
+  ],
+  "correct_index": 2,
+  "explanation": "O hexágono regular se decompõe em 6 triângulos equiláteros de lado 4, cada um com área L²√3/4 = 4√3. Logo a área total é 6·4√3 = 24√3 cm². O valor 48√3 usa L²√3/2 para cada triângulo, dobrando a área de cada um. O valor 96 usa 6·L², tratando cada pedaço como um quadrado de lado 4. O valor 12√3 considera apenas três triângulos, metade do hexágono.",
+  "pt_hash": "d2822555b6c18da7"
+ },
+ {
+  "id": "c4b4c9e0-39e7-9732-5807-48bb1499ae19",
+  "root": "Geometria",
+  "prompt": "Qual é o coeficiente angular da reta que passa pelos pontos A(3, 2) e B(9, 10)?",
+  "options": [
+   "14,00",
+   "0,75",
+   "1,33",
+   "2,00"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: m = Δy/Δx = 8/6 = 1,33. O valor correto é 1,33. Os demais valores vêm de erros comuns de raciocínio: 0,75 resulta de quem inverteu a razão (Δx/Δy); 2,00 resulta de quem subtraiu as diferenças em vez de dividir; 14,00 resulta de quem somou as diferenças em vez de dividir. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "dc1874ac70d47d9a"
+ },
+ {
+  "id": "c5058406-f46e-dddd-15aa-8ac996ed7d71",
+  "root": "Geometria",
+  "prompt": "Um canteiro tem formato de trapézio com bases de 14 m e 6 m e altura de 8 m. Qual é a área do canteiro, em m²?",
+  "options": [
+   "80 m²",
+   "18 m²",
+   "160 m²",
+   "336 m²"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: A = (B + b)·h/2 = (14 + 6)·8/2 = 80 m². O valor correto é 80 m². Os demais valores vêm de erros comuns de raciocínio: 160 m² resulta de quem esqueceu de dividir por 2; 336 m² resulta de quem multiplicou as bases em vez de somá-las; 18 m² resulta de quem somou a média das bases com a altura em vez de multiplicar. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "b30ff9ff561884a4"
+ },
+ {
+  "id": "c55c1653-014b-edc2-8616-9dd2b98f3278",
+  "root": "Geometria",
+  "prompt": "Em um plano cartesiano, qual é a distância entre os pontos A(6, 9) e B(15, 21)?",
+  "options": [
+   "225",
+   "12",
+   "15",
+   "21"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: d = √((15 − 6)² + (21 − 9)²) = √(81 + 144) = 15. O valor correto é 15. Os demais valores vêm de erros comuns de raciocínio: 21 resulta de quem somou as diferenças das coordenadas, sem aplicar Pitágoras; 225 resulta de quem esqueceu de extrair a raiz quadrada; 12 resulta de quem tomou apenas a maior diferença de coordenadas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "d015b4165c164146"
+ },
+ {
+  "id": "c625a605-9cc4-6f5e-6ea5-8d82ded54129",
+  "root": "Geometria",
+  "prompt": "Em um plano cartesiano (unidades em metros), uma cerca reta tem equação 8x + 15y + 7 = 0; um poste fixado em (7, -5). Qual é a menor distância do poste até a cerca, em metros?",
+  "options": [
+   "0,04 m",
+   "12 m",
+   "0,52 m",
+   "0,71 m"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(7) + 15·(-5) + (7)|/√(64 + 225) = 12/17 = 0,71. O valor correto é 0,71 m. Os demais valores vêm de erros comuns de raciocínio: 12 m resulta de quem esqueceu de dividir o módulo pela raiz de a² + b²; 0,52 m resulta de quem dividiu por a + b em vez de √(a² + b²); 0,04 m resulta de quem dividiu por a² + b², sem extrair a raiz. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "d768758560faba92"
+ },
+ {
+  "id": "c7acd371-6754-143d-91a1-3601b6f33c94",
+  "root": "Geometria",
+  "prompt": "Em um plano cartesiano, a reta r tem equação 4x + 3y − 15 = 0; o ponto P = (-1, -1). Qual é a distância de P até r, em unidades?",
+  "options": [
+   "4,40 u.c.",
+   "3,14 u.c.",
+   "22 u.c.",
+   "0,88 u.c."
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |4·(-1) + 3·(-1) + (-15)|/√(16 + 9) = 22/5 = 4,40. O valor correto é 4,40 u.c.. Os demais valores vêm de erros comuns de raciocínio: 22 u.c. resulta de quem esqueceu de dividir o módulo pela raiz de a² + b²; 3,14 u.c. resulta de quem dividiu por a + b em vez de √(a² + b²); 0,88 u.c. resulta de quem dividiu por a² + b², sem extrair a raiz. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "022d78ea94a266c5"
+ },
+ {
+  "id": "c80d1882-26c9-1c45-637d-7db267a1a6ca",
+  "root": "Geometria",
+  "prompt": "Uma escada de 6,5 m de comprimento está apoiada em uma parede vertical, com a base a 2,5 m da parede. A que altura da parede a escada toca?",
+  "options": [
+   "4 m",
+   "9 m",
+   "6 m",
+   "6,96 m"
+  ],
+  "correct_index": 2,
+  "explanation": "A escada, a parede e o chão formam um triângulo retângulo com hipotenusa 6,5. Pelo teorema de Pitágoras, h² = 6,5² − 2,5² = 42,25 − 6,25 = 36, então h = 6 m. O valor 4 subtrai os comprimentos em vez de usar quadrados. O valor 6,96 soma os quadrados, tratando a escada como cateto. O valor 9 soma os comprimentos.",
+  "pt_hash": "c039e7207cc34f5b"
+ },
+ {
+  "id": "c8188cd0-e4cc-ea39-9445-6406cd82cc38",
+  "root": "Geometria",
+  "prompt": "Em um mapa com escala de 1 unidade = 1 km, uma estrada retilínea tem equação 4x + 3y − 7 = 0; uma cidade localizada em (5, 2). Qual é a menor distância da cidade até a estrada, em km?",
+  "options": [
+   "19 km",
+   "0,76 km",
+   "3,80 km",
+   "2,71 km"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |4·(5) + 3·(2) + (-7)|/√(16 + 9) = 19/5 = 3,80. O valor correto é 3,80 km. Os demais valores vêm de erros comuns de raciocínio: 19 km resulta de quem esqueceu de dividir o módulo pela raiz de a² + b²; 2,71 km resulta de quem dividiu por a + b em vez de √(a² + b²); 0,76 km resulta de quem dividiu por a² + b², sem extrair a raiz. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "a4469e38e67af3d3"
+ },
+ {
+  "id": "cad6d726-5364-1297-671a-4a4c6babecbe",
+  "root": "Geometria",
+  "prompt": "Dois trilheiros saem do mesmo acampamento por caminhos retos que formam 60°. Um percorre 16 km e o outro 10 km. Qual é a distância entre eles, em km?",
+  "options": [
+   "14 km",
+   "22,72 km",
+   "18,87 km",
+   "26 km"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: c² = 16² + 10² − 2·16·10·cos 60° = 256 + 100 − 160 = 196; c = 14. O valor correto é 14 km. Os demais valores vêm de erros comuns de raciocínio: 22,72 km resulta de quem usou o sinal contrário no termo do cosseno (cos 60° tem sinal positivo); 18,87 km resulta de quem aplicou Pitágoras, como se o ângulo fosse 90°; 26 km resulta de quem somou os dois lados, ignorando o ângulo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "856975630fb06051"
+ },
+ {
+  "id": "d0bcbc40-aa7e-3666-95eb-a7e7efc91f55",
+  "root": "Geometria",
+  "prompt": "Uma escada de 6 m de comprimento está apoiada em uma parede formando 30° com o solo. A que altura da parede a escada toca?",
+  "options": [
+   "12,0 m",
+   "3,0 m",
+   "5,2 m",
+   "3,5 m"
+  ],
+  "correct_index": 1,
+  "explanation": "A altura é o cateto oposto ao ângulo de 30°, e a escada é a hipotenusa: h = 6 · sen 30° = 6 · 1/2 = 3 m. Por que as demais estão erradas: 5,2 m usa o cosseno, que fornece a distância horizontal da base até a parede; 3,5 m usa a tangente, que relaciona os catetos e não a hipotenusa; 12,0 m divide pelo seno em vez de multiplicar.",
+  "pt_hash": "59208bb4033d900d"
+ },
+ {
+  "id": "d148106a-b993-045d-f695-321568b2c5f5",
+  "root": "Geometria",
+  "prompt": "Em um plano cartesiano, qual é a distância entre os pontos A(3, 7) e B(12, 19)?",
+  "options": [
+   "225",
+   "12",
+   "15",
+   "21"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: d = √((12 − 3)² + (19 − 7)²) = √(81 + 144) = 15. O valor correto é 15. Os demais valores vêm de erros comuns de raciocínio: 21 resulta de quem somou as diferenças das coordenadas, sem aplicar Pitágoras; 225 resulta de quem esqueceu de extrair a raiz quadrada; 12 resulta de quem tomou apenas a maior diferença de coordenadas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "aca5c257ce42c7e1"
+ },
+ {
+  "id": "d2cfdae9-97b5-e12a-1b75-9c3cf5e32a29",
+  "root": "Geometria",
+  "prompt": "Qual é o coeficiente angular da reta que passa pelos pontos A(8, 5) e B(13, 17)?",
+  "options": [
+   "2,40",
+   "0,42",
+   "7,00",
+   "17,00"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: m = Δy/Δx = 12/5 = 2,40. O valor correto é 2,40. Os demais valores vêm de erros comuns de raciocínio: 0,42 resulta de quem inverteu a razão (Δx/Δy); 7,00 resulta de quem subtraiu as diferenças em vez de dividir; 17,00 resulta de quem somou as diferenças em vez de dividir. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "4f31fc16dd6662c1"
+ },
+ {
+  "id": "d42c9556-868c-eac3-bba8-7e52cf546b04",
+  "root": "Geometria",
+  "prompt": "Uma rampa de 12 m de comprimento forma 30° com o solo. Qual é a altura que ela atinge, em metros? (sen 30° = 0,5)",
+  "options": [
+   "10,44 m",
+   "12,50 m",
+   "24 m",
+   "6 m"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: altura = 12·sen 30° = 12·0,5 = 6 m. O valor correto é 6 m. Os demais valores vêm de erros comuns de raciocínio: 10,44 m resulta de quem usou o cosseno de 30° (0,87) em vez do seno; 24 m resulta de quem dividiu o comprimento por sen 30° em vez de multiplicar; 12,50 m resulta de quem somou o valor do seno ao comprimento. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "e1eb48e1bf1d2365"
+ },
+ {
+  "id": "d45356c2-9a90-e0b2-3c0b-569c4dbcac34",
+  "root": "Geometria",
+  "prompt": "Qual é a abscissa (coordenada x) do ponto médio do segmento de extremos A(6, 8) e B(9, 12)?",
+  "options": [
+   "7,50",
+   "10",
+   "3",
+   "15"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: xₘ = (6 + 9)/2 = 7,50. O valor correto é 7,50. Os demais valores vêm de erros comuns de raciocínio: 15 resulta de quem somou as abscissas sem dividir por 2; 3 resulta de quem informou a diferença entre as abscissas; 10 resulta de quem calculou a ordenada do ponto médio. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "1cedb61eca58fe95"
+ },
+ {
+  "id": "d569161a-23a9-1d7e-067c-5257491b5365",
+  "root": "Geometria",
+  "prompt": "Em um mapa com escala de 1 unidade = 1 km, uma estrada retilínea tem equação 8x + 6y + 10 = 0; uma cidade localizada em (-2, 0). Qual é a menor distância da cidade até a estrada, em km?",
+  "options": [
+   "6 km",
+   "0,06 km",
+   "0,60 km",
+   "0,43 km"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(-2) + 6·(0) + (10)|/√(64 + 36) = 6/10 = 0,60. O valor correto é 0,60 km. Os demais valores vêm de erros comuns de raciocínio: 6 km resulta de quem esqueceu de dividir o módulo pela raiz de a² + b²; 0,43 km resulta de quem dividiu por a + b em vez de √(a² + b²); 0,06 km resulta de quem dividiu por a² + b², sem extrair a raiz. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "a41d119ddc500256"
+ },
+ {
+  "id": "d85211df-c6ea-75a9-3d30-e2dda15bd2c3",
+  "root": "Geometria",
+  "prompt": "Um reservatório cilíndrico tem 2 m de raio da base e 3 m de altura. Considerando π = 3,14, qual é a capacidade do reservatório, em litros? (1 m³ = 1.000 L)",
+  "options": [
+   "3768 L",
+   "12.560 L",
+   "150.720 L",
+   "37.680 L"
+  ],
+  "correct_index": 3,
+  "explanation": "O volume do cilindro é V = π r² h = 3,14 · 2² · 3 = 37,68 m³, o que dá 37.680 litros. O valor 12.560 L esquece a altura, calculando só a área da base. O valor 150.720 L usa o diâmetro (4 m) no lugar do raio. O valor 3.768 L erra a conversão de unidades, multiplicando por 100 em vez de 1.000.",
+  "pt_hash": "85de1621da7bd717"
+ },
+ {
+  "id": "d89fd99e-2b62-cffc-86f5-4b3e3e12f27a",
+  "root": "Geometria",
+  "prompt": "Uma rampa de 30 m de comprimento forma 30° com o chão. Dados: sen 30° = 0,5 e cos 30° = 0,87. Qual é a distância horizontal que a rampa cobre, em metros?",
+  "options": [
+   "26,10 m",
+   "30 m",
+   "15 m",
+   "34,48 m"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: distância = c·cos 30° = 30·0,87 = 26,10 m. O valor correto é 26,10 m. Os demais valores vêm de erros comuns de raciocínio: 15 m resulta de quem trocou seno por cosseno; 34,48 m resulta de quem dividiu o comprimento pela razão trigonométrica em vez de multiplicar; 30 m resulta de quem tomou o comprimento da rampa como a medida pedida. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "e522b2342dc501f2"
+ },
+ {
+  "id": "d982fd51-d9fd-3e2e-ff3f-11df02131dfe",
+  "root": "Geometria",
+  "prompt": "Dois navios partem do mesmo porto em rotas retilíneas que formam 60° entre si. Após algumas horas, estão a 8 km e 15 km do porto. Qual é a distância entre eles, em km?",
+  "options": [
+   "20,22 km",
+   "13 km",
+   "23 km",
+   "17 km"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: c² = 8² + 15² − 2·8·15·cos 60° = 64 + 225 − 120 = 169; c = 13. O valor correto é 13 km. Os demais valores vêm de erros comuns de raciocínio: 20,22 km resulta de quem usou o sinal contrário no termo do cosseno (cos 60° tem sinal positivo); 17 km resulta de quem aplicou Pitágoras, como se o ângulo fosse 90°; 23 km resulta de quem somou os dois lados, ignorando o ângulo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "cecac7bc782e2870"
+ },
+ {
+  "id": "d9b38d65-dd75-37c2-98c6-791217b5ef94",
+  "root": "Geometria",
+  "prompt": "Em um plano cartesiano (unidades em metros), uma cerca reta tem equação 8x + 15y + 12 = 0; um poste fixado em (-1, 8). Qual é a menor distância do poste até a cerca, em metros?",
+  "options": [
+   "0,43 m",
+   "5,39 m",
+   "7,29 m",
+   "124 m"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(-1) + 15·(8) + (12)|/√(64 + 225) = 124/17 = 7,29. O valor correto é 7,29 m. Os demais valores vêm de erros comuns de raciocínio: 124 m resulta de quem esqueceu de dividir o módulo pela raiz de a² + b²; 5,39 m resulta de quem dividiu por a + b em vez de √(a² + b²); 0,43 m resulta de quem dividiu por a² + b², sem extrair a raiz. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "4bcdefc69a060237"
+ },
+ {
+  "id": "dbd6626e-12ea-9afe-e1c8-e7a2ceab1b65",
+  "root": "Geometria",
+  "prompt": "Uma escada de 17 m de comprimento toca uma parede vertical a 15 m de altura. A que distância da parede está o pé da escada, em metros?",
+  "options": [
+   "22,67 m",
+   "8 m",
+   "32 m",
+   "2 m"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: d² = 17² − 15² = 64 → d = 8 m. O valor correto é 8 m. Os demais valores vêm de erros comuns de raciocínio: 2 m resulta de quem subtraiu as medidas em vez de aplicar o teorema de Pitágoras; 32 m resulta de quem somou as medidas em vez de aplicar o teorema de Pitágoras; 22,67 m resulta de quem somou os quadrados em vez de subtraí-los. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "35bdd94a1002d64b"
+ },
+ {
+  "id": "dc74cc92-def2-9db3-80d1-f5e870dc7b61",
+  "root": "Geometria",
+  "prompt": "Qual é a abscissa (coordenada x) do ponto médio do segmento de extremos A(7, 1) e B(11, 4)?",
+  "options": [
+   "2,50",
+   "18",
+   "4",
+   "9"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: xₘ = (7 + 11)/2 = 9. O valor correto é 9. Os demais valores vêm de erros comuns de raciocínio: 18 resulta de quem somou as abscissas sem dividir por 2; 4 resulta de quem informou a diferença entre as abscissas; 2,50 resulta de quem calculou a ordenada do ponto médio. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "28b67c3e51b4e632"
+ },
+ {
+  "id": "df448b4a-d57f-6928-368b-7229c32f3614",
+  "root": "Geometria",
+  "prompt": "Em um plano cartesiano (unidades em metros), uma cerca reta tem equação 5x + 12y − 15 = 0; um poste fixado em (1, 3). Qual é a menor distância do poste até a cerca, em metros?",
+  "options": [
+   "0,15 m",
+   "26 m",
+   "1,53 m",
+   "2 m"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |5·(1) + 12·(3) + (-15)|/√(25 + 144) = 26/13 = 2,00. O valor correto é 2 m. Os demais valores vêm de erros comuns de raciocínio: 26 m resulta de quem esqueceu de dividir o módulo pela raiz de a² + b²; 1,53 m resulta de quem dividiu por a + b em vez de √(a² + b²); 0,15 m resulta de quem dividiu por a² + b², sem extrair a raiz. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "2b56a35f9987b7fc"
+ },
+ {
+  "id": "e05a7ffd-1bfe-41f7-74b7-6d8fa9a68d27",
+  "root": "Geometria",
+  "prompt": "A circunferência x² + y² − 6x + 4y − 12 = 0 é cortada pela reta 3x + 4y + 14 = 0, formando uma corda. Qual é o comprimento dessa corda?",
+  "options": [
+   "6",
+   "10",
+   "4",
+   "8"
+  ],
+  "correct_index": 3,
+  "explanation": "Completando quadrados: (x − 3)² + (y + 2)² = 25, centro (3, −2) e raio 5. A distância do centro à reta é |9 − 8 + 14|/5 = 3. Metade da corda é √(5² − 3²) = 4, logo a corda mede 8. O valor 4 é só a metade da corda; 10 é o diâmetro; 6 é o dobro da distância do centro à reta, sem relação com a corda.",
+  "pt_hash": "511706502dd2bdd6"
+ },
+ {
+  "id": "e0e28c87-11c0-7daa-9df2-0f385f113158",
+  "root": "Geometria",
+  "prompt": "Uma escada de 17 m de comprimento está apoiada em uma parede vertical, com o pé a 8 m da parede. A que altura da parede a escada toca, em metros?",
+  "options": [
+   "25 m",
+   "18,79 m",
+   "15 m",
+   "9 m"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: h² = 17² − 8² = 225 → h = 15 m. O valor correto é 15 m. Os demais valores vêm de erros comuns de raciocínio: 9 m resulta de quem subtraiu as medidas em vez de aplicar o teorema de Pitágoras; 25 m resulta de quem somou as medidas em vez de aplicar o teorema de Pitágoras; 18,79 m resulta de quem somou os quadrados em vez de subtraí-los (tratou a escada como cateto). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "ffcd2c1c715272e1"
+ },
+ {
+  "id": "e4460f42-12d9-f015-8c6b-dcad522dd9ef",
+  "root": "Geometria",
+  "prompt": "Em um plano cartesiano, a reta r tem equação 3x + 4y + 6 = 0; o ponto P = (5, 0). Qual é a distância de P até r, em unidades?",
+  "options": [
+   "3 u.c.",
+   "4,20 u.c.",
+   "0,84 u.c.",
+   "21 u.c."
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |3·(5) + 4·(0) + (6)|/√(9 + 16) = 21/5 = 4,20. O valor correto é 4,20 u.c.. Os demais valores vêm de erros comuns de raciocínio: 21 u.c. resulta de quem esqueceu de dividir o módulo pela raiz de a² + b²; 3 u.c. resulta de quem dividiu por a + b em vez de √(a² + b²); 0,84 u.c. resulta de quem dividiu por a² + b², sem extrair a raiz. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "048f1aa536c1b6ca"
+ },
+ {
+  "id": "e6918b96-7246-9814-c458-812dd607743a",
+  "root": "Geometria",
+  "prompt": "Um triângulo retângulo tem catetos de 9 cm e 12 cm. Qual é a medida da altura relativa à hipotenusa?",
+  "options": [
+   "5,4 cm",
+   "10,5 cm",
+   "7,5 cm",
+   "7,2 cm"
+  ],
+  "correct_index": 3,
+  "explanation": "A hipotenusa mede √(81 + 144) = 15 cm. Igualando duas expressões da área: (9·12)/2 = (15·h)/2, então h = 108/15 = 7,2 cm. Por que as demais estão erradas: 7,5 cm é a mediana relativa à hipotenusa (metade dela), que não coincide com a altura; 10,5 cm faz a média aritmética dos catetos; 5,4 cm é a projeção do cateto de 9 cm sobre a hipotenusa, não a altura.",
+  "pt_hash": "6ba819b2bc92fd39"
+ },
+ {
+  "id": "e7978cb3-008f-4201-6992-c1698afcfa23",
+  "root": "Geometria",
+  "prompt": "Em um mapa com escala de 1 unidade = 1 km, uma estrada retilínea tem equação 6x + 8y + 9 = 0; uma cidade localizada em (4, -2). Qual é a menor distância da cidade até a estrada, em km?",
+  "options": [
+   "0,17 km",
+   "17 km",
+   "1,21 km",
+   "1,70 km"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |6·(4) + 8·(-2) + (9)|/√(36 + 64) = 17/10 = 1,70. O valor correto é 1,70 km. Os demais valores vêm de erros comuns de raciocínio: 17 km resulta de quem esqueceu de dividir o módulo pela raiz de a² + b²; 1,21 km resulta de quem dividiu por a + b em vez de √(a² + b²); 0,17 km resulta de quem dividiu por a² + b², sem extrair a raiz. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "ac8350c789b531cc"
+ },
+ {
+  "id": "e8132be2-abfe-6b0c-e461-25bbf91ff653",
+  "root": "Geometria",
+  "prompt": "Um cone circular reto tem raio da base igual a 3 cm e altura igual a 4 cm. Qual é a sua área total?",
+  "options": [
+   "24π cm²",
+   "15π cm²",
+   "9π cm²",
+   "21π cm²"
+  ],
+  "correct_index": 0,
+  "explanation": "A geratriz é g = √(3² + 4²) = 5 cm. A área total é a da base mais a lateral: πr² + πrg = π·3·(3 + 5) = 24π cm². Por que as demais estão erradas: 15π cm² é apenas a área lateral, sem a base; 21π cm² usa a altura no lugar da geratriz; 9π cm² é apenas a área da base.",
+  "pt_hash": "8dabd45bc708e2be"
+ },
+ {
+  "id": "e8425bfb-b061-81ce-fce1-715cd58415ea",
+  "root": "Geometria",
+  "prompt": "Uma escada de 5 m de comprimento está apoiada em uma parede vertical, com o pé a 3 m da parede. A que altura da parede a escada toca, em metros?",
+  "options": [
+   "2 m",
+   "8 m",
+   "4 m",
+   "5,83 m"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: h² = 5² − 3² = 16 → h = 4 m. O valor correto é 4 m. Os demais valores vêm de erros comuns de raciocínio: 2 m resulta de quem subtraiu as medidas em vez de aplicar o teorema de Pitágoras; 8 m resulta de quem somou as medidas em vez de aplicar o teorema de Pitágoras; 5,83 m resulta de quem somou os quadrados em vez de subtraí-los (tratou a escada como cateto). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "2a2d0017e43e36f5"
+ },
+ {
+  "id": "ea1559d3-b088-599f-4465-58c0f5d94409",
+  "root": "Geometria",
+  "prompt": "Em um plano cartesiano, a reta r tem equação 5x + 12y + 15 = 0; o ponto P = (6, -3). Qual é a distância de P até r, em unidades?",
+  "options": [
+   "0,53 u.c.",
+   "9 u.c.",
+   "0,05 u.c.",
+   "0,69 u.c."
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |5·(6) + 12·(-3) + (15)|/√(25 + 144) = 9/13 = 0,69. O valor correto é 0,69 u.c.. Os demais valores vêm de erros comuns de raciocínio: 9 u.c. resulta de quem esqueceu de dividir o módulo pela raiz de a² + b²; 0,53 u.c. resulta de quem dividiu por a + b em vez de √(a² + b²); 0,05 u.c. resulta de quem dividiu por a² + b², sem extrair a raiz. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "a62325871c147518"
+ },
+ {
+  "id": "eb51c169-8b57-1331-2614-5973c1956afe",
+  "root": "Geometria",
+  "prompt": "Qual é a abscissa (coordenada x) do ponto médio do segmento de extremos A(5, 3) e B(9, 6)?",
+  "options": [
+   "4",
+   "14",
+   "4,50",
+   "7"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: xₘ = (5 + 9)/2 = 7. O valor correto é 7. Os demais valores vêm de erros comuns de raciocínio: 14 resulta de quem somou as abscissas sem dividir por 2; 4 resulta de quem informou a diferença entre as abscissas; 4,50 resulta de quem calculou a ordenada do ponto médio. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "eb9dea6d0e064be6"
+ },
+ {
+  "id": "ef1b9d6d-efbf-27ec-ef14-62d17116ea0e",
+  "root": "Geometria",
+  "prompt": "Qual é a área de um hexágono regular de lado 4 cm?",
+  "options": [
+   "48√3 cm²",
+   "96 cm²",
+   "4√3 cm²",
+   "24√3 cm²"
+  ],
+  "correct_index": 3,
+  "explanation": "O hexágono regular se divide em 6 triângulos equiláteros de lado 4. Cada um tem área (4²·√3)/4 = 4√3. Área total: 6 · 4√3 = 24√3 cm² (≈ 41,6 cm²). Por que as demais estão erradas: 48√3 cm² usa √3/2 em vez de √3/4 na área do triângulo equilátero; 96 cm² multiplica 6 por 4², esquecendo o fator √3/4 do triângulo equilátero; 4√3 cm² é a área de um único triângulo equilátero, não do hexágono inteiro.",
+  "pt_hash": "ef710dda009d918e"
+ },
+ {
+  "id": "f01fdf3d-da46-0e67-1f13-34ca2344d33e",
+  "root": "Geometria",
+  "prompt": "Em um plano cartesiano (unidades em metros), uma cerca reta tem equação 5x + 12y + 11 = 0; um poste fixado em (-3, 0). Qual é a menor distância do poste até a cerca, em metros?",
+  "options": [
+   "4 m",
+   "0,02 m",
+   "0,24 m",
+   "0,31 m"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |5·(-3) + 12·(0) + (11)|/√(25 + 144) = 4/13 = 0,31. O valor correto é 0,31 m. Os demais valores vêm de erros comuns de raciocínio: 4 m resulta de quem esqueceu de dividir o módulo pela raiz de a² + b²; 0,24 m resulta de quem dividiu por a + b em vez de √(a² + b²); 0,02 m resulta de quem dividiu por a² + b², sem extrair a raiz. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "2f150c18e0679f24"
+ },
+ {
+  "id": "f12a70c0-9605-78e6-1b2e-52eafcdd8978",
+  "root": "Geometria",
+  "prompt": "Em um mapa com escala de 1 unidade = 1 km, uma estrada retilínea tem equação 6x + 8y + 14 = 0; uma cidade localizada em (0, -5). Qual é a menor distância da cidade até a estrada, em km?",
+  "options": [
+   "1,86 km",
+   "26 km",
+   "0,26 km",
+   "2,60 km"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |6·(0) + 8·(-5) + (14)|/√(36 + 64) = 26/10 = 2,60. O valor correto é 2,60 km. Os demais valores vêm de erros comuns de raciocínio: 26 km resulta de quem esqueceu de dividir o módulo pela raiz de a² + b²; 1,86 km resulta de quem dividiu por a + b em vez de √(a² + b²); 0,26 km resulta de quem dividiu por a² + b², sem extrair a raiz. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "0c33d3aac7070936"
+ },
+ {
+  "id": "f23fb03f-84ea-2b40-92e0-c661a6fccc3a",
+  "root": "Geometria",
+  "prompt": "Uma caixa-d'água tem formato de paralelepípedo com 3 m de comprimento, 3 m de largura e 3 m de altura. Quantos litros de água ela comporta quando cheia? (1 m³ = 1.000 L)",
+  "options": [
+   "27.000 L",
+   "2.700 L",
+   "27 L",
+   "54.000 L"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: V = 3·3·3 = 27 m³ = 27.000 L. O valor correto é 27.000 L. Os demais valores vêm de erros comuns de raciocínio: 27 L resulta de quem informou o volume em m³, sem converter para litros; 54.000 L resulta de quem calculou a área da superfície em vez do volume; 2.700 L resulta de quem converteu m³ em litros multiplicando por 100. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "67b6f67061221715"
+ },
+ {
+  "id": "f48d2644-61e3-6199-0d4e-dd8493ae4a13",
+  "root": "Geometria",
+  "prompt": "Em um plano cartesiano, a reta r tem equação 8x + 15y + 4 = 0; o ponto P = (3, -3). Qual é a distância de P até r, em unidades?",
+  "options": [
+   "17 u.c.",
+   "1 u.c.",
+   "0,06 u.c.",
+   "0,74 u.c."
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(3) + 15·(-3) + (4)|/√(64 + 225) = 17/17 = 1,00. O valor correto é 1 u.c.. Os demais valores vêm de erros comuns de raciocínio: 17 u.c. resulta de quem esqueceu de dividir o módulo pela raiz de a² + b²; 0,74 u.c. resulta de quem dividiu por a + b em vez de √(a² + b²); 0,06 u.c. resulta de quem dividiu por a² + b², sem extrair a raiz. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "f12ec45b49493b43"
+ },
+ {
+  "id": "f59dccb4-6ca9-786b-444e-04a6a4322819",
+  "root": "Geometria",
+  "prompt": "Em um plano cartesiano, a reta r tem equação 3x + 4y − 20 = 0; o ponto P = (7, -2). Qual é a distância de P até r, em unidades?",
+  "options": [
+   "7 u.c.",
+   "1 u.c.",
+   "0,28 u.c.",
+   "1,40 u.c."
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |3·(7) + 4·(-2) + (-20)|/√(9 + 16) = 7/5 = 1,40. O valor correto é 1,40 u.c.. Os demais valores vêm de erros comuns de raciocínio: 7 u.c. resulta de quem esqueceu de dividir o módulo pela raiz de a² + b²; 1 u.c. resulta de quem dividiu por a + b em vez de √(a² + b²); 0,28 u.c. resulta de quem dividiu por a² + b², sem extrair a raiz. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "464cc4cd1b874e3f"
+ },
+ {
+  "id": "f59eb229-b74f-13a5-a346-2892eef29cd4",
+  "root": "Geometria",
+  "prompt": "Dois trilheiros saem do mesmo acampamento por caminhos retos que formam 120°. Um percorre 10 km e o outro 32 km. Qual é a distância entre eles, em km?",
+  "options": [
+   "28,35 km",
+   "33,53 km",
+   "38 km",
+   "42 km"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: c² = 10² + 32² − 2·10·32·cos 120° = 100 + 1024 + 320 = 1444; c = 38. O valor correto é 38 km. Os demais valores vêm de erros comuns de raciocínio: 28,35 km resulta de quem usou o sinal contrário no termo do cosseno (cos 120° tem sinal negativo); 33,53 km resulta de quem aplicou Pitágoras, como se o ângulo fosse 90°; 42 km resulta de quem somou os dois lados, ignorando o ângulo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "25f12bbcdf1c66eb"
+ },
+ {
+  "id": "f5f969b0-39d5-4cde-5951-841dcc4c75ab",
+  "root": "Geometria",
+  "prompt": "Dois navios partem do mesmo porto em rotas retilíneas que formam 120° entre si. Após algumas horas, estão a 70 km e 26 km do porto. Qual é a distância entre eles, em km?",
+  "options": [
+   "61,29 km",
+   "86 km",
+   "96 km",
+   "74,67 km"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: c² = 70² + 26² − 2·70·26·cos 120° = 4900 + 676 + 1820 = 7396; c = 86. O valor correto é 86 km. Os demais valores vêm de erros comuns de raciocínio: 61,29 km resulta de quem usou o sinal contrário no termo do cosseno (cos 120° tem sinal negativo); 74,67 km resulta de quem aplicou Pitágoras, como se o ângulo fosse 90°; 96 km resulta de quem somou os dois lados, ignorando o ângulo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "9390992bd2547539"
+ },
+ {
+  "id": "f82e1a80-8aad-88ec-489d-754b9915ac61",
+  "root": "Geometria",
+  "prompt": "Qual é a abscissa (coordenada x) do ponto médio do segmento de extremos A(9, 9) e B(18, 21)?",
+  "options": [
+   "13,50",
+   "27",
+   "9",
+   "15"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: xₘ = (9 + 18)/2 = 13,50. O valor correto é 13,50. Os demais valores vêm de erros comuns de raciocínio: 27 resulta de quem somou as abscissas sem dividir por 2; 9 resulta de quem informou a diferença entre as abscissas; 15 resulta de quem calculou a ordenada do ponto médio. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "d99839dd368256c6"
+ },
+ {
+  "id": "f9f305aa-45b1-9977-f329-e64806d06a29",
+  "root": "Geometria",
+  "prompt": "Dois trilheiros saem do mesmo acampamento por caminhos retos que formam 120°. Um percorre 11 km e o outro 24 km. Qual é a distância entre eles, em km?",
+  "options": [
+   "35 km",
+   "26,40 km",
+   "31 km",
+   "20,81 km"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: c² = 11² + 24² − 2·11·24·cos 120° = 121 + 576 + 264 = 961; c = 31. O valor correto é 31 km. Os demais valores vêm de erros comuns de raciocínio: 20,81 km resulta de quem usou o sinal contrário no termo do cosseno (cos 120° tem sinal negativo); 26,40 km resulta de quem aplicou Pitágoras, como se o ângulo fosse 90°; 35 km resulta de quem somou os dois lados, ignorando o ângulo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "3ba98df437c25981"
+ },
+ {
+  "id": "fbd27755-b0bd-ade3-4da7-297774cf2def",
+  "root": "Geometria",
+  "prompt": "Em um plano cartesiano, a reta r tem equação 3x + 4y + 15 = 0; o ponto P = (-4, 5). Qual é a distância de P até r, em unidades?",
+  "options": [
+   "3,29 u.c.",
+   "23 u.c.",
+   "0,92 u.c.",
+   "4,60 u.c."
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |3·(-4) + 4·(5) + (15)|/√(9 + 16) = 23/5 = 4,60. O valor correto é 4,60 u.c.. Os demais valores vêm de erros comuns de raciocínio: 23 u.c. resulta de quem esqueceu de dividir o módulo pela raiz de a² + b²; 3,29 u.c. resulta de quem dividiu por a + b em vez de √(a² + b²); 0,92 u.c. resulta de quem dividiu por a² + b², sem extrair a raiz. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "6998277c9a0158e4"
+ },
+ {
+  "id": "fc8e0554-30c7-6a3b-47b4-e32f1b2dd788",
+  "root": "Geometria",
+  "prompt": "Uma escada de 5 m está apoiada em uma parede e forma 30° com o chão. Considerando sen 30° = 0,5, cos 30° ≈ 0,87 e tg 30° ≈ 0,58, a que altura da parede, em metros, está o topo da escada?",
+  "options": [
+   "2,50 m",
+   "4,35 m",
+   "10,00 m",
+   "2,90 m"
+  ],
+  "correct_index": 0,
+  "explanation": "A altura é o cateto oposto ao ângulo: h = 5·sen 30° = 2,5 m. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 4,35 m usa o cosseno, que dá a distância da base da escada à parede; 2,90 m usa a tangente, que relaciona os catetos, não a hipotenusa; 10,00 m divide 5 pelo seno, invertendo a relação.",
+  "pt_hash": "73e7e6ba9d72200e"
+ },
+ {
+  "id": "ff097a40-66a3-7d0c-aebc-75b84bb298f3",
+  "root": "Geometria",
+  "prompt": "Em um mapa com escala de 1 unidade = 1 km, uma estrada retilínea tem equação 5x + 12y − 2 = 0; uma cidade localizada em (-2, -6). Qual é a menor distância da cidade até a estrada, em km?",
+  "options": [
+   "84 km",
+   "0,50 km",
+   "6,46 km",
+   "4,94 km"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |5·(-2) + 12·(-6) + (-2)|/√(25 + 144) = 84/13 = 6,46. O valor correto é 6,46 km. Os demais valores vêm de erros comuns de raciocínio: 84 km resulta de quem esqueceu de dividir o módulo pela raiz de a² + b²; 4,94 km resulta de quem dividiu por a + b em vez de √(a² + b²); 0,50 km resulta de quem dividiu por a² + b², sem extrair a raiz. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "94abdef9f9e0e1bb"
+ },
+ {
+  "id": "ff76c6af-8490-4aa6-ae72-a8192c552821",
+  "root": "Geometria",
+  "prompt": "Em um plano cartesiano, qual é a distância entre os pontos A(2, 5) e B(10, 20)?",
+  "options": [
+   "23",
+   "289",
+   "17",
+   "15"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: d = √((10 − 2)² + (20 − 5)²) = √(64 + 225) = 17. O valor correto é 17. Os demais valores vêm de erros comuns de raciocínio: 23 resulta de quem somou as diferenças das coordenadas, sem aplicar Pitágoras; 289 resulta de quem esqueceu de extrair a raiz quadrada; 15 resulta de quem tomou apenas a maior diferença de coordenadas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "412910fa1f9a9247"
+ },
+ {
+  "id": "ff9d4dc6-d42d-51af-e491-862b751b42b2",
+  "root": "Geometria",
+  "prompt": "Qual é o coeficiente angular da reta que passa pelos pontos A(9, 4) e B(21, 20)?",
+  "options": [
+   "0,75",
+   "4,00",
+   "28,00",
+   "1,33"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: m = Δy/Δx = 16/12 = 1,33. O valor correto é 1,33. Os demais valores vêm de erros comuns de raciocínio: 0,75 resulta de quem inverteu a razão (Δx/Δy); 4,00 resulta de quem subtraiu as diferenças em vez de dividir; 28,00 resulta de quem somou as diferenças em vez de dividir. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "49c734a2a935cd42"
+ },
+ {
+  "id": "31a575e5-895d-426c-a39b-32719079c9a5",
+  "root": "História da África",
+  "prompt": "O tráfico atlântico de escravizados, entre os séculos XVI e XIX, envolveu a captura de milhões de africanos. Reinos como o Daomé e os Axântis participaram do comércio, trocando prisioneiros de guerra por armas de fogo e tecidos. Para os historiadores, essa participação",
+  "options": [
+   "mostra que o tráfico teve pouca importância demográfica e não afetou as sociedades africanas de onde saíam os cativos",
+   "prova que o tráfico foi iniciativa exclusiva dos africanos, sem qualquer participação dos comerciantes europeus ou americanos",
+   "não anula a responsabilidade dos europeus, que organizaram e lucraram com o sistema, e se explica por pressões políticas",
+   "mostra que os africanos escravizados concordavam voluntariamente em viajar para a América em troca de pagamento"
+  ],
+  "correct_index": 2,
+  "explanation": "O tráfico foi um sistema criado e financiado por europeus e americanos, que dependia da compra de cativos por meio de intermediários africanos, muitos deles pressionados pela necessidade de armas e pela competição entre reinos. Não foi iniciativa exclusiva dos africanos. Os escravizados eram capturados à força. E o tráfico teve enorme impacto demográfico e político, com a perda de milhões de pessoas e instabilidade em várias regiões.",
+  "pt_hash": "3fdaa598c3dad372"
+ },
+ {
+  "id": "650fded8-c6d4-524a-5472-3acf6508ecee",
+  "root": "História da África",
+  "prompt": "Em 1324, o imperador Mansa Musa, do Mali, fez uma peregrinação a Meca com enorme comitiva e grande quantidade de ouro, que impressionou os cairotas. O episódio é um sinal de que o Mali",
+  "options": [
+   "controlava rotas do comércio transaariano de ouro e sal, o que lhe garantiu riqueza e projeção",
+   "tinha economia baseada exclusivamente na pesca, sem comércio de longa distância",
+   "vivia isolado do restante do mundo, sem contato com outras regiões da África ou da Ásia",
+   "era uma colônia europeia, cuja riqueza era resultado da exploração de minas por empresas estrangeiras"
+  ],
+  "correct_index": 0,
+  "explanation": "O Mali enriqueceu controlando minas de ouro e as rotas que atravessavam o Saara, trocando ouro por sal, tecidos e outros produtos, e Timbuktu tornou-se um centro de comércio e de saber islâmico. O reino não era isolado, e a presença colonial europeia só viria séculos depois. A economia incluía agricultura, mineração e comércio, e não se limitava à pesca.",
+  "pt_hash": "567aa0f32bbde0a4"
+ },
+ {
+  "id": "6d0910cb-31e8-0314-2255-33724b6dc10d",
+  "root": "História da África",
+  "prompt": "A Conferência de Berlim (1884-1885) estabeleceu regras para a partilha da África entre as potências europeias. Qual foi um de seus efeitos?",
+  "options": [
+   "O critério da ocupação efetiva, que estimulou uma partilha com fronteiras traçadas sem considerar povos e culturas locais",
+   "A divisão do continente em Estados independentes, organizados conforme as etnias e as línguas de cada região",
+   "O reconhecimento das fronteiras tradicionais dos reinos africanos, respeitadas pelas potências em tratados de proteção",
+   "A proibição de qualquer ocupação colonial na África, com a criação de um território sob administração internacional"
+  ],
+  "correct_index": 0,
+  "explanation": "A conferência, da qual os africanos não participaram, definiu o princípio da ocupação efetiva e regulou a corrida colonial; as fronteiras surgiram da partilha e de acordos entre as potências, e muitas agruparam ou separaram povos de modo arbitrário, com efeitos duradouros em conflitos posteriores. Não houve respeito às fronteiras tradicionais dos reinos, nem proibição da colonização. Tampouco se criaram Estados independentes por etnia ou língua: a independência generalizada veio com as descolonizações do século XX, com poucas exceções anteriores, como Libéria e Etiópia.",
+  "pt_hash": "665e7775d4d38d2f"
+ },
+ {
+  "id": "7d81ecec-48a6-9cd6-81d8-5241333650dc",
+  "root": "História da África",
+  "prompt": "Na Conferência de Berlim (1884-1885), potências europeias estabeleceram regras para a ocupação da África, sem a participação de governantes africanos. Uma consequência dessa partilha foi",
+  "options": [
+   "o traçado de fronteiras artificiais, que separaram povos que conviviam e uniram grupos rivais num mesmo território",
+   "a proibição da ocupação do interior da África, mantendo os europeus restritos ao litoral",
+   "a retirada das potências europeias do continente, que passou a ser governado pelos próprios africanos",
+   "a criação de países independentes, cujas fronteiras foram desenhadas respeitando a organização política africana"
+  ],
+  "correct_index": 0,
+  "explanation": "A partilha foi decidida pelas potências europeias, de acordo com seus interesses, e as fronteiras desenhadas em mapas ignoraram línguas, culturas e reinos, o que gerou tensões que se mantiveram após as independências. Os países africanos independentes só surgiram no século XX, e a conferência estabeleceu o princípio da “ocupação efetiva”, que estimulou a conquista do interior.",
+  "pt_hash": "6d7d8c60af561780"
+ },
+ {
+  "id": "7ffc7ae2-cec4-2a95-1ca7-d3a8a14b7895",
+  "root": "História da África",
+  "prompt": "No século XIV, o imperador Mansa Musa, do Mali, tornou-se conhecido na Europa e no mundo islâmico. Por que ele ficou famoso?",
+  "options": [
+   "Pela conquista do Egito mameluco, que lhe deu o controle das rotas comerciais do Mar Vermelho e do Mediterrâneo",
+   "Pela expulsão dos mercadores árabes do Saara, que isolou o império das rotas comerciais do norte da África",
+   "Pela conversão forçada dos reinos vizinhos ao cristianismo, que o aproximou das cortes europeias da época",
+   "Pela peregrinação a Meca com enorme riqueza em ouro, que mostrou o poder de um império ligado às rotas comerciais do Saara"
+  ],
+  "correct_index": 3,
+  "explanation": "O Mali enriqueceu com o controle das rotas transaarianas de ouro e sal, e a viagem de Mansa Musa a Meca, em 1324, com enorme comitiva e muito ouro, chamou a atenção do mundo islâmico e da Europa para o poder do império. Ele não conquistou o Egito mameluco, que permaneceu independente. Também não expulsou os mercadores árabes, que eram parceiros do comércio transaariano, e era muçulmano, não cristão, de modo que não promoveu conversões ao cristianismo.",
+  "pt_hash": "2aa2cf5b85d5f769"
+ },
+ {
+  "id": "9c4be6d5-30eb-a7b3-cf4b-14c63885205f",
+  "root": "História da África",
+  "prompt": "Em 1957, Gana, antiga colônia britânica da Costa do Ouro, tornou-se independente sob a liderança de Kwame Nkrumah, que defendia a união política dos países africanos. A independência de Gana é considerada um marco porque",
+  "options": [
+   "foi seguida da proclamação de uma monarquia hereditária, que restaurou o antigo poder dos reinos africanos",
+   "resultou de uma negociação entre a Inglaterra e os Estados Unidos, sem participação de lideranças locais",
+   "foi a primeira colônia da África subsaariana a se tornar independente, inspirando outros movimentos",
+   "foi a última colônia africana a se libertar, encerrando o processo de descolonização do continente"
+  ],
+  "correct_index": 2,
+  "explanation": "Gana foi a primeira colônia da África subsaariana a conquistar a independência, em 1957, o que teve grande efeito simbólico e estimulou o movimento pan-africanista e outras lutas de libertação, como as de 1960, o “Ano da África”. Não foi a última: as colônias portuguesas, por exemplo, tornaram-se independentes só em 1975. E o movimento foi liderado por africanos, tendo Nkrumah como primeiro-ministro, e depois presidente, de uma república.",
+  "pt_hash": "fa7f1f5b73df4ccc"
+ },
+ {
+  "id": "ae50b2d8-85c8-8ea8-f816-2f7cf31b383b",
+  "root": "História da África",
+  "prompt": "No século XVII, a rainha Nzinga Mbande, dos reinos de Ndongo e Matamba, no atual território de Angola, combateu os portugueses por décadas, combinando guerra e diplomacia, e fez alianças com os holandeses. Sua trajetória mostra que",
+  "options": [
+   "os africanos não tinham experiência política ou militar e dependiam de líderes europeus para organizar a resistência",
+   "a resistência foi liderada por missionários católicos, que defendiam os reinos contra os comerciantes portugueses",
+   "os reinos africanos aceitavam o domínio português sem oposição, a partir do primeiro contato com o comércio",
+   "lideranças africanas resistiram à expansão colonial e usaram a rivalidade entre europeus para defender seus reinos"
+  ],
+  "correct_index": 3,
+  "explanation": "Nzinga negociou, guerreou e buscou aliados, como os holandeses, que ocuparam Luanda entre 1641 e 1648, para enfrentar os portugueses, que desejavam controlar o território e o tráfico de escravizados. Isso desmente a ideia de passividade africana. Os líderes tinham tradição política e militar própria, e os missionários, em geral, acompanhavam os interesses da Coroa portuguesa.",
+  "pt_hash": "c93212fc60f5524d"
+ },
+ {
+  "id": "e6639ee3-8e77-14e6-c10b-4bcf8d74cf28",
+  "root": "História da África",
+  "prompt": "O regime do apartheid, na África do Sul, vigorou de 1948 até o início dos anos 1990 e impôs a separação da população por critérios raciais, com restrições a moradia, trabalho e voto para a maioria negra. Sua superação envolveu a libertação de Nelson Mandela, em 1990, e as primeiras eleições multirraciais, em 1994. Esse processo mostra que",
+  "options": [
+   "o apartheid nunca teve respaldo em leis, tratando-se apenas de uma prática informal, sem sanção do Estado",
+   "o regime terminou por decisão espontânea da minoria branca, sem manifestações, greves ou pressão externa",
+   "a pressão interna, somada às sanções internacionais, ajudou a desmontar a segregação por uma transição negociada",
+   "a transição foi imposta por invasão militar estrangeira, que depôs o governo e ocupou o país por décadas"
+  ],
+  "correct_index": 2,
+  "explanation": "A resistência de organizações como o CNA, greves, protestos e boicotes, somadas a sanções econômicas e ao isolamento diplomático, pressionaram o governo a negociar o fim do regime, em um processo que levou à eleição de Mandela em 1994. O apartheid foi sustentado por um conjunto de leis. Não houve fim espontâneo e sem pressões. E não houve invasão estrangeira nem ocupação.",
+  "pt_hash": "9b76eff72d6e7502"
+ },
+ {
+  "id": "01bcf3c0-20e8-02b2-76be-14d25b41edd0",
+  "root": "História da América",
+  "prompt": "A Revolução do Haiti (1791-1804) foi um marco na história das Américas. Qual foi seu principal resultado?",
+  "options": [
+   "A abolição da escravidão e a independência da colônia francesa, com a formação da primeira república governada por ex-escravizados",
+   "A manutenção da escravidão sob nova elite local, com um acordo que preservou os privilégios dos senhores de engenho",
+   "A restauração do domínio francês por Napoleão, que reimpôs a escravidão e manteve a ilha como colônia produtora de açúcar",
+   "A criação de uma monarquia constitucional liderada por proprietários brancos, com direitos políticos limitados"
+  ],
+  "correct_index": 0,
+  "explanation": "A revolta dos escravizados de Saint-Domingue, liderada em seus primeiros anos por Toussaint Louverture, derrotou as tropas francesas e levou à independência em 1804, com fim da escravidão e a formação do primeiro Estado governado por ex-escravizados nas Américas. Napoleão chegou a enviar uma expedição para reimpor a escravidão e retomar o controle da ilha, mas ela fracassou, então a colônia não foi restaurada. Também não houve acordo que preservasse os senhores nem monarquia de proprietários brancos; o episódio, aliás, assustou os escravistas em todo o continente.",
+  "pt_hash": "552b5e9de0a93503"
+ },
+ {
+  "id": "0d6ced5f-915a-a6e6-5082-ffd9eb9cfbdb",
+  "root": "História da América",
+  "prompt": "Após a Guerra Civil americana (1861-1865), a 13ª Emenda aboliu a escravidão em todo o país. Contudo, no Sul, a partir da década de 1870, leis estaduais, conhecidas como Jim Crow, impuseram a segregação racial em escolas, transportes e locais públicos. Isso mostra que a abolição",
+  "options": [
+   "extinguiu o cativeiro legal, mas não garantiu igualdade de direitos, pois surgiram novas formas de discriminação legal",
+   "ocorreu apenas no Norte do país, onde a escravidão era muito presente, enquanto o Sul já a havia abolido",
+   "foi revogada pelos estados do Sul, que restabeleceram a escravidão com o apoio do governo federal",
+   "resolveu a desigualdade racial, pois os libertos passaram a ter acesso igual à educação, ao voto e à terra"
+  ],
+  "correct_index": 0,
+  "explanation": "A 13ª Emenda extinguiu a escravidão, mas a Reconstrução foi interrompida e os estados do Sul criaram um sistema de segregação legal e de restrição ao voto dos negros, que durou até a década de 1960. A escravidão não foi restabelecida, ainda que outras formas de trabalho coercitivo tenham sobrevivido. E era no Sul, não no Norte, que a escravidão estava mais presente.",
+  "pt_hash": "86d1e1cafa1ca6f9"
+ },
+ {
+  "id": "3b283c88-2ec8-1feb-b1b3-dbf3126f8bc1",
+  "root": "História da América",
+  "prompt": "No Império Inca, a mita obrigava as comunidades a fornecer trabalhadores por turnos para obras públicas, como estradas e terraços agrícolas, e para o exército, e em troca o Estado distribuía alimentos e tecidos. Esse sistema indica que a economia inca",
+  "options": [
+   "era assentada na propriedade privada individual da terra, com camponeses livres que vendiam sua produção",
+   "dependia do trabalho assalariado, com salários fixados em contrato entre os trabalhadores e os nobres",
+   "baseava-se no comércio livre entre as comunidades, com moeda de ouro aceita em todo o império",
+   "era organizada pelo Estado, com reciprocidade e trabalho coletivo, sem moeda nem mercado generalizado"
+  ],
+  "correct_index": 3,
+  "explanation": "O Estado inca mobilizava trabalho por turnos e redistribuía bens, num sistema de reciprocidade em que a terra era comunal, o que dispensava mercado e moeda. O ouro tinha valor ritual e ornamental. Não predominava a propriedade privada da terra, e o trabalho assalariado não era a forma básica de organização do trabalho.",
+  "pt_hash": "5dac8e6c383598cb"
+ },
+ {
+  "id": "58d5399c-5fd0-775e-fae7-724811f8677f",
+  "root": "História da América",
+  "prompt": "A invasão da Espanha por Napoleão, em 1808, e a prisão do rei Fernando VII provocaram uma crise de legitimidade nas colônias espanholas, onde juntas locais, controladas por criollos, passaram a governar em nome do rei ausente. Esse contexto ajuda a explicar",
+  "options": [
+   "o início dos processos de independência, liderados por elites criollas que buscavam autonomia política e comercial",
+   "a transferência da capital do império espanhol para a América, como fez a corte portuguesa no mesmo período",
+   "a unificação das colônias espanholas em um único país, que seguiu governado pela metrópole até o fim do século XIX",
+   "a retomada imediata do poder pela Espanha, que reprimiu as juntas locais e impediu qualquer movimento autonomista"
+  ],
+  "correct_index": 0,
+  "explanation": "Com o rei preso, as colônias questionaram a quem deveriam obediência. As juntas criollas passaram da fidelidade ao rei à busca de independência, em guerras que se estenderam até 1824. Não houve unificação: a região se dividiu em vários países. A Espanha tentou reconquistar, mas foi derrotada. E a corte espanhola não se mudou para a América, ao contrário da portuguesa, que se transferiu para o Rio de Janeiro em 1808.",
+  "pt_hash": "a8334596b89204ee"
+ },
+ {
+  "id": "d654caf6-a535-73e3-52e1-fef2163bb60c",
+  "root": "História da América",
+  "prompt": "Na Revolução Mexicana, iniciada em 1910, Emiliano Zapata liderou camponeses com o lema “Terra e Liberdade”, exigindo a devolução de terras tomadas pelas grandes fazendas. A Constituição de 1917, resultado do processo, previu",
+  "options": [
+   "a reforma agrária, direitos trabalhistas e o controle nacional do subsolo, sinais da pressão popular",
+   "o fim do sistema republicano, com a restauração de uma monarquia sustentada por grandes proprietários",
+   "a proibição de sindicatos e greves, com a prisão dos camponeses envolvidos em ocupações de terras",
+   "a privatização das terras comunais, que passaram a ser vendidas a empresas estrangeiras"
+  ],
+  "correct_index": 0,
+  "explanation": "A Constituição mexicana de 1917 foi das primeiras a incluir direitos sociais, como jornada de trabalho e reforma agrária, e a afirmar a propriedade da nação sobre o subsolo, resultado das pressões camponesas e operárias. Não privatizou terras comunais em favor de estrangeiros, nem restaurou monarquia, e não proibiu sindicatos.",
+  "pt_hash": "ff40f6474cddb4e5"
+ },
+ {
+  "id": "ff676f04-6dfa-8ad8-ad45-fb01d4dadee5",
+  "root": "História da América",
+  "prompt": "Em 1823, o presidente norte-americano James Monroe declarou que os Estados Unidos não aceitariam nova colonização europeia no continente americano e que não interviriam em assuntos europeus. Na prática, essa doutrina serviu para",
+  "options": [
+   "promover uma aliança militar permanente entre todos os países da América, com um exército único comandado pelo Brasil",
+   "reconhecer o direito da Espanha de retomar suas colônias, em troca do apoio espanhol à expansão norte-americana",
+   "afirmar a oposição à interferência europeia na América, o que depois justificou a influência dos próprios EUA",
+   "apoiar a recolonização da América Latina, que seria comandada pelos países da Santa Aliança com aprovação dos Estados Unidos"
+  ],
+  "correct_index": 2,
+  "explanation": "A Doutrina Monroe, resumida na expressão “a América para os americanos”, opunha-se à intervenção europeia, mas, com o crescimento do poder dos EUA, passou a ser invocada para legitimar sua própria intervenção, como no Corolário Roosevelt, de 1904. Ela não apoiou a recolonização nem reconheceu direitos da Espanha, e não criou nenhuma aliança militar liderada pelo Brasil.",
+  "pt_hash": "e5796890dd24ca1a"
+ },
+ {
+  "id": "038291fb-d943-23fb-b8f5-8f946d07c245",
+  "root": "História do Brasil",
+  "prompt": "A campanha “O petróleo é nosso”, nos anos 1940 e 1950, mobilizou estudantes, militares e trabalhadores em defesa do controle nacional das reservas. Em 1953, o governo Vargas criou a Petrobras, que recebeu",
+  "options": [
+   "a competência para fiscalizar a produção agrícola, que seria responsável pelo abastecimento das cidades",
+   "o monopólio estatal da pesquisa, da lavra e do refino do petróleo, o que reforçou o papel do Estado",
+   "o direito de atuar somente no exterior, sem permissão para explorar jazidas no território brasileiro",
+   "a obrigação de vender todo o petróleo extraído a empresas estrangeiras, que fixariam seu preço no mercado interno"
+  ],
+  "correct_index": 1,
+  "explanation": "A Lei de 1953 criou a Petrobras para executar o monopólio estatal do petróleo no país, resultado de intensa mobilização nacionalista. Não havia obrigação de vender para empresas estrangeiras, que o movimento justamente criticava. A empresa não tinha função agrícola. E sua principal atuação era dentro do território brasileiro, sobretudo na prospecção e no refino.",
+  "pt_hash": "1cd58e857cdbb915"
+ },
+ {
+  "id": "03f28e9a-0ff4-0974-036d-6ce688aa8061",
+  "root": "História do Brasil",
+  "prompt": "A Constituição de 1988 ampliou os direitos políticos no Brasil. Qual foi uma de suas inovações nessa área?",
+  "options": [
+   "A eleição indireta do presidente da República por um colégio eleitoral formado pelo Congresso",
+   "A facultatividade do voto para os jovens de 16 e 17 anos, que passaram a poder votar",
+   "A obrigatoriedade do voto para analfabetos e maiores de 70 anos, ampliando o eleitorado compulsório",
+   "A obrigatoriedade do voto para todos os cidadãos a partir dos 16 anos, inclusive analfabetos"
+  ],
+  "correct_index": 1,
+  "explanation": "A Constituição de 1988 estendeu o direito de voto aos jovens de 16 e 17 anos, em caráter facultativo, e manteve facultativo o voto de analfabetos (já admitido desde a Emenda Constitucional nº 25/1985) e de maiores de 70 anos, com obrigatoriedade apenas para alfabetizados de 18 a 70 anos. O voto não é obrigatório aos 16 anos nem para analfabetos e idosos, que têm a opção de votar. A eleição do presidente passou a ser direta, e o colégio eleitoral, típico do regime militar, foi encerrado.",
+  "pt_hash": "ba8fc7a168031c87"
+ },
+ {
+  "id": "046dd132-90ab-649f-c24f-f7616ffbaaaa",
+  "root": "História do Brasil",
+  "prompt": "A Constituição de 1824 criou o Poder Moderador, descrito no texto como “a chave de toda a organização política” e privativo do imperador. Entre suas atribuições estavam nomear senadores vitalícios a partir de listas, dissolver a Câmara dos Deputados e sancionar decisões do Legislativo. O efeito desse poder foi",
+  "options": [
+   "concentrar no imperador a capacidade de arbitrar os demais poderes, o que reduzia a independência do Legislativo",
+   "transferir o comando político do país aos presidentes das províncias, eleitos pela população livre de cada região",
+   "ampliar a soberania popular, uma vez que o imperador passou a exercer o poder somente por delegação das assembleias eleitas",
+   "garantir a plena separação entre os poderes, pois o imperador ficou impedido de interferir nas decisões do Legislativo"
+  ],
+  "correct_index": 0,
+  "explanation": "O Poder Moderador colocava o imperador acima dos outros poderes, com a faculdade de dissolver a Câmara e de escolher parte do Senado, o que enfraquecia a autonomia do Legislativo e do Judiciário, e tornava o regime fortemente centralizado. Não havia separação plena, e os presidentes de província eram nomeados pelo imperador, não eleitos. Também não se baseava em soberania popular, pois o imperador não exercia o poder por delegação das assembleias.",
+  "pt_hash": "4074068035b97389"
+ },
+ {
+  "id": "052e53aa-86d7-514a-de42-f7392af52032",
+  "root": "História do Brasil",
+  "prompt": "O Plano Cruzado, de 1986, congelou preços e salários e criou os “fiscais do Sarney”, cidadãos que denunciavam aumentos. Nos meses seguintes, houve falta de produtos nas prateleiras e cobrança de ágio, e a inflação voltou. Isso mostra que o plano",
+  "options": [
+   "foi abandonado antes de ser aplicado, por falta de apoio da população e da imprensa",
+   "resolveu definitivamente o problema da inflação, que permaneceu baixa durante toda a década de 1980",
+   "reduziu os preços e aumentou a oferta de produtos, pois o congelamento estimulava a produção das indústrias",
+   "teve efeito popular inicial, mas não atacou as causas da inflação, e o congelamento gerou desabastecimento"
+  ],
+  "correct_index": 3,
+  "explanation": "O congelamento reduziu a inflação por alguns meses e trouxe grande apoio popular, mas, sem ajuste das contas públicas e com demanda aquecida, produziu escassez e ágio, e os preços voltaram a subir. A inflação seguiu alta até 1994. O plano foi aplicado e contou com apoio inicial, e o controle de preços desestimulava a produção, em vez de ampliá-la.",
+  "pt_hash": "351514fde2e9479f"
+ },
+ {
+  "id": "11e6de7a-fb86-6c0d-1771-9b44327c7db1",
+  "root": "História do Brasil",
+  "prompt": "Em 1850, o Império aprovou a Lei Eusébio de Queirós, que proibiu o tráfico atlântico de escravizados, e a Lei de Terras, que passou a admitir a aquisição de terras devolutas apenas por compra. A relação entre as duas leis pode ser entendida porque a segunda",
+  "options": [
+   "criava colônias estatais para africanos libertos, que substituíram os escravizados nas lavouras de café do Vale do Paraíba",
+   "distribuía gratuitamente terras aos ex-escravizados, compensando o fim da entrada de africanos escravizados no país",
+   "reduzia a área das grandes propriedades, pois o fim do tráfico retirou dos fazendeiros a capacidade de cultivá-las",
+   "dificultava o acesso de libertos e imigrantes pobres à terra, mantendo a oferta de trabalhadores para as fazendas"
+  ],
+  "correct_index": 3,
+  "explanation": "A Lei de Terras tornou a compra a única forma legal de acesso à terra, o que, num país de terras abundantes, restringia o acesso de pobres livres, libertos e imigrantes e os mantinha disponíveis como trabalhadores. Os recursos antes aplicados no tráfico, por sua vez, puderam ser direcionados a outros investimentos. A lei não distribuiu terras de graça, nem reduziu grandes propriedades e tampouco criou colônias estatais para libertos, medidas que nunca foram adotadas em escala no Império.",
+  "pt_hash": "a65990800a5e85af"
+ },
+ {
+  "id": "12adfd33-400e-f74b-7319-cd208afadd35",
+  "root": "História do Brasil",
+  "prompt": "O sistema de capitanias hereditárias foi adotado pela Coroa portuguesa para organizar a ocupação do território americano. Qual era a principal razão dessa escolha?",
+  "options": [
+   "Entregar a terra às comunidades indígenas para que elas organizassem a produção de açúcar",
+   "Garantir a liberdade de comércio da colônia com outras nações europeias desde o início",
+   "Transferir a particulares, os donatários, parte dos custos e dos riscos de povoar e defender a colônia",
+   "Criar um governo central forte, com funcionários pagos pela Coroa, para administrar cada região de forma uniforme e direta"
+  ],
+  "correct_index": 2,
+  "explanation": "O sistema dividiu o litoral em faixas entregues a donatários, que investiam recursos próprios e recebiam direitos de governo e exploração; assim a Coroa reduzia gastos. Não havia governo central forte nesse modelo (ele veio depois, com o governo-geral); a terra não foi entregue a comunidades indígenas, que sofreram com a colonização; e o comércio colonial era monopolizado pela metrópole, não livre.",
+  "pt_hash": "a3f48d3aa19088f5"
+ },
+ {
+  "id": "159f41d5-6cb2-233d-774e-a9bb10e43556",
+  "root": "História do Brasil",
+  "prompt": "Em 1684, em São Luís, colonos liderados por Manuel Beckman rebelaram-se contra o monopólio da Companhia de Comércio do Estado do Maranhão e contra o poder dos jesuítas, que se opunham à escravização de indígenas. A leitura mais adequada desse conflito é que ele",
+  "options": [
+   "foi uma revolta de escravizados africanos, que exigiam o fim do tráfico e a divisão das terras dos engenhos",
+   "opôs dois grupos de indígenas aliados, divididos quanto à adesão à fé católica ensinada nas missões",
+   "foi um movimento separatista, que pretendia proclamar uma república independente de Portugal com apoio inglês",
+   "expressou o choque entre colonos, que queriam mão de obra e comércio livres, e o monopólio metropolitano"
+  ],
+  "correct_index": 3,
+  "explanation": "A Revolta de Beckman reuniu proprietários e comerciantes descontentes com o monopólio da Companhia, que fornecia mal e caro escravizados africanos e encarecia os produtos, e com a defesa jesuítica da liberdade dos indígenas. Foi um protesto local contra medidas da metrópole, sem projeto de independência. Não foi levante de escravizados nem guerra entre grupos indígenas, ainda que eles fossem o objeto central da disputa. A repressão veio com a chegada de tropas e o enforcamento do líder.",
+  "pt_hash": "a14083dae74dc585"
+ },
+ {
+  "id": "15e89626-ffb1-9f2b-d82c-00e9d672ad57",
+  "root": "História do Brasil",
+  "prompt": "Em 1825, pelo tratado mediado pela Inglaterra, Portugal reconheceu a independência do Brasil, e o novo país assumiu o compromisso de pagar dois milhões de libras esterlinas, valor que foi obtido em empréstimo inglês. Esse acordo evidencia que a independência",
+  "options": [
+   "foi consolidada com custos financeiros e com dependência de capitais britânicos, credores do novo Estado",
+   "foi financiada integralmente por Portugal, que pagou ao Brasil uma indenização pelos anos de exploração colonial",
+   "rompeu todos os laços econômicos com a Europa, pois o país passou a comerciar apenas com seus vizinhos americanos",
+   "resultou de uma guerra vencida por Portugal, que impôs ao Brasil o retorno à condição de colônia com autonomia administrativa"
+  ],
+  "correct_index": 0,
+  "explanation": "O reconhecimento foi comprado: o Brasil pagou a Portugal por meio de empréstimo inglês, iniciando um ciclo de endividamento externo e reforçando a posição da Inglaterra, mediadora do acordo. Não houve ruptura econômica com a Europa, nem indenização paga a favor do Brasil. E o país não retornou à condição de colônia, uma vez que seu soberano era o próprio D. Pedro I, que também recebeu de D. João VI o título honorífico de imperador.",
+  "pt_hash": "a1719ba347b13d32"
+ },
+ {
+  "id": "18e8b8c5-f99a-afbf-2031-13c97625ba72",
+  "root": "História do Brasil",
+  "prompt": "Em 1757, a Coroa portuguesa editou o Diretório dos Índios, que retirou o poder temporal dos missionários sobre as aldeias, elevou muitas delas à condição de vilas, determinou o uso da língua portuguesa e estimulou casamentos entre indígenas e colonos. Essas medidas buscavam principalmente",
+  "options": [
+   "ampliar o poder dos jesuítas sobre as aldeias, garantindo à Companhia o monopólio da catequese e do trabalho indígena",
+   "preservar a autonomia política e linguística das aldeias, que passariam a ser governadas apenas por seus próprios chefes",
+   "integrar os indígenas à sociedade colonial como vassalos da Coroa, reduzindo a tutela religiosa e impondo o idioma do reino",
+   "restabelecer a escravização legal dos indígenas aldeados, em benefício exclusivo dos colonos das regiões açucareiras"
+  ],
+  "correct_index": 2,
+  "explanation": "O Diretório integra a política pombalina de fortalecer o Estado: laiciza a administração das aldeias, torna os indígenas súditos com deveres e direitos formais e promove a assimilação cultural pela língua e pela miscigenação. Não preservou autonomia, pois os diretores nomeados controlavam as vilas. Também não reintroduziu a escravização, já vedada pela legislação de 1755. E contrariou os jesuítas, que perderam a administração temporal das aldeias e seriam expulsos dos domínios portugueses em 1759.",
+  "pt_hash": "41a7251cc3be3d38"
+ },
+ {
+  "id": "1a5d0cbe-de68-889e-59d8-4e3b7fd4c8cd",
+  "root": "História do Brasil",
+  "prompt": "Na presidência de Campos Sales, foi consolidada a chamada política dos governadores. Em que ela consistia?",
+  "options": [
+   "Na eleição dos presidentes pelo voto direto e secreto de todos os cidadãos alfabetizados, com fiscalização federal",
+   "Na escolha dos governadores pelo presidente da República, que podia nomear e demitir os chefes dos estados",
+   "Em um acordo em que o governo federal apoiava as oligarquias estaduais dominantes, que garantiam votos aos candidatos oficiais",
+   "Na divisão do poder federal entre partidos nacionais fortes, que se revezavam no governo por eleições limpas"
+  ],
+  "correct_index": 2,
+  "explanation": "A política dos governadores trocava apoio: o presidente respeitava o poder das oligarquias nos estados, e estas elegiam bancadas fiéis ao governo federal, com o auxílio do voto de cabresto e da fraude. Os governadores eram eleitos nos estados, e não nomeados pelo presidente, a República Velha não teve partidos nacionais fortes e o voto era aberto e controlado pelos coronéis, longe de ser secreto e fiscalizado.",
+  "pt_hash": "92496c4649d043b3"
+ },
+ {
+  "id": "1ec6f7cb-feb0-070c-cbc1-b3443114e225",
+  "root": "História do Brasil",
+  "prompt": "A Constituição de 1946, promulgada após o fim do Estado Novo, restabeleceu as eleições diretas, a separação de poderes e o pluripartidarismo, e reconheceu o direito de greve. Apesar do avanço democrático, uma limitação foi",
+  "options": [
+   "a manutenção da censura prévia à imprensa, aplicada pelo DIP, que continuou funcionando até 1964",
+   "a proibição do voto feminino, que só seria autorizado na Constituição seguinte, de 1967",
+   "a eleição do presidente pelo Congresso, o que reduzia a participação popular na escolha do chefe do Executivo",
+   "a exclusão dos analfabetos do direito de voto, deixando de fora parte expressiva dos adultos"
+  ],
+  "correct_index": 3,
+  "explanation": "O texto de 1946 manteve a exigência de alfabetização para votar, numa época em que a taxa de analfabetismo era muito alta, o que restringia a participação política. O voto feminino já existia desde 1932, o DIP foi extinto com o fim do Estado Novo, e a eleição do presidente era direta, não indireta.",
+  "pt_hash": "5ee484f6e619a2c1"
+ },
+ {
+  "id": "270000c8-4e39-874a-5f7a-20985813cae5",
+  "root": "História do Brasil",
+  "prompt": "O Código Eleitoral de 1932 instituiu o voto secreto, criou a Justiça Eleitoral e estendeu o direito de voto às mulheres. Entre as mudanças, a que mais combatia as fraudes que marcaram a República Velha foi",
+  "options": [
+   "a obrigatoriedade do voto para os analfabetos, que passaram a decidir as eleições em lugar dos grandes proprietários",
+   "a eleição indireta do presidente pelo Congresso, que afastou o eleitorado do processo e evitou a compra de votos",
+   "a ampliação do voto às mulheres, que impediu os coronéis de fraudar a contagem das cédulas",
+   "o voto secreto fiscalizado pela Justiça Eleitoral, que reduzia a pressão dos coronéis sobre o eleitor"
+  ],
+  "correct_index": 3,
+  "explanation": "O voto aberto da República Velha favorecia o “voto de cabresto”, pois o eleitor podia ser fiscalizado pelo coronel. O sigilo do voto e a criação de um órgão especializado em organizar e fiscalizar as eleições reduziam essas práticas. A ampliação do voto às mulheres foi importante, mas não combatia diretamente a fraude. Os analfabetos continuaram excluídos até 1985, e a eleição direta do presidente se manteve.",
+  "pt_hash": "5afed95f43177f03"
+ },
+ {
+  "id": "27d021b5-0160-87ba-d157-f05dd15a7856",
+  "root": "História do Brasil",
+  "prompt": "Em 1984, milhões de pessoas participaram de comícios pela aprovação da emenda que restabeleceria a eleição direta para presidente. A emenda foi rejeitada na Câmara, e em 1985 o presidente foi escolhido por um Colégio Eleitoral. Esse resultado mostra que",
+  "options": [
+   "a pressão popular não bastou, naquele momento, para vencer o sistema indireto, mas desgastou o regime",
+   "o Colégio Eleitoral já havia sido extinto, e o presidente foi escolhido por sorteio entre candidatos",
+   "o movimento Diretas Já não teve apoio popular, pois os comícios reuniram poucas centenas de pessoas",
+   "a emenda foi aprovada e as eleições diretas se realizaram imediatamente, com a vitória de um candidato governista"
+  ],
+  "correct_index": 0,
+  "explanation": "A emenda Dante de Oliveira não alcançou os votos necessários para aprovação, e o sucessor de Figueiredo, Tancredo Neves, foi eleito pelo Colégio Eleitoral em janeiro de 1985. Mas o movimento mobilizou grande parte da sociedade e fragilizou o regime. As eleições diretas para presidente só ocorreriam em 1989. Os comícios foram massivos e o Colégio Eleitoral estava em funcionamento.",
+  "pt_hash": "0ed1591eb577eb80"
+ },
+ {
+  "id": "2c1074ef-8951-bf25-7879-20c858a18a12",
+  "root": "História do Brasil",
+  "prompt": "A Lei de Terras, de 1850, determinou que a posse de terras devolutas só se daria por compra. Qual foi um efeito dessa medida em um país que se preparava para o fim do tráfico de escravizados?",
+  "options": [
+   "Distribuir lotes gratuitos aos ex-escravizados, o que gerou uma ampla classe de pequenos proprietários rurais",
+   "Dificultar o acesso de libertos e de imigrantes pobres à propriedade, o que reforçou a concentração fundiária",
+   "Estimular a ocupação do interior por posseiros, que passaram a obter a terra apenas pelo cultivo",
+   "Eliminar o latifúndio, ao limitar por lei o tamanho máximo das propriedades de cada fazendeiro"
+  ],
+  "correct_index": 1,
+  "explanation": "Ao exigir pagamento pela terra, a lei tornou a propriedade cara e, na prática, inacessível a libertos e a imigrantes sem recursos, o que favoreceu a manutenção dos grandes proprietários e criou mão de obra disponível para as fazendas. Não houve distribuição gratuita, não se criou limite de tamanho para os latifúndios, e a posse por simples cultivo, que era o costume anterior, deixou de ser uma forma legal de adquirir terras devolutas.",
+  "pt_hash": "0fcf3877e06ddf00"
+ },
+ {
+  "id": "2f4a49f3-012b-ec27-b3d7-48c18765ac35",
+  "root": "História do Brasil",
+  "prompt": "Nos primeiros anos após 1500, a exploração do pau-brasil pelos portugueses dependeu do escambo com os povos indígenas do litoral. Em que consistia essa prática?",
+  "options": [
+   "Venda de indígenas escravizados aos comerciantes europeus em troca de armas de fogo e de cavalos",
+   "Compra de terras indígenas pela Coroa por meio de tratados escritos assinados com os chefes de cada aldeia",
+   "Pagamento de salários em moedas de ouro aos indígenas contratados para cortar a madeira nas feitorias litorâneas",
+   "Troca de objetos como machados, facas e tecidos pelo trabalho indígena de corte e transporte da madeira até os navios"
+  ],
+  "correct_index": 3,
+  "explanation": "No escambo, os portugueses ofereciam bens manufaturados, como machados, facas e tecidos, e recebiam em troca a força de trabalho indígena para derrubar e carregar o pau-brasil. Não havia salário em moeda, pois a relação seguia a lógica da reciprocidade indígena e não do mercado. Também não houve compra de terras por tratados escritos nessa fase, e a escravização em larga escala veio depois, com a lavoura açucareira, sem troca por cavalos.",
+  "pt_hash": "ca2312f1330c5835"
+ },
+ {
+  "id": "2ff7c8f6-726e-f257-a6be-1e57198b743e",
+  "root": "História do Brasil",
+  "prompt": "O Ato Institucional nº 5, de dezembro de 1968, marcou o endurecimento do regime militar. Qual foi uma de suas consequências?",
+  "options": [
+   "A convocação de eleições diretas para presidente, com anistia aos políticos cassados desde 1964",
+   "A ampliação da censura e a suspensão do habeas corpus para crimes políticos, com poder de fechar o Congresso",
+   "A criação do pluripartidarismo, com autorização de novos partidos de oposição ao regime",
+   "A extinção da censura prévia à imprensa, em troca do apoio dos meios de comunicação ao governo"
+  ],
+  "correct_index": 1,
+  "explanation": "O AI-5 deu ao presidente poderes para fechar o Congresso, cassar mandatos e suspender direitos políticos, além de suspender o habeas corpus em crimes políticos, e foi seguido de censura e repressão intensas. Não convocou eleições diretas nem concedeu anistia, que viria só em 1979. A censura aumentou, e o pluripartidarismo foi restabelecido apenas em 1979, no processo de abertura.",
+  "pt_hash": "94ec3c08a424a177"
+ },
+ {
+  "id": "35ddd7da-f7c9-9090-8d8f-0ddce5d13a33",
+  "root": "História do Brasil",
+  "prompt": "Em 1961, após a renúncia de Jânio Quadros, setores militares tentaram impedir a posse do vice, João Goulart. A campanha da Legalidade, liderada no Rio Grande do Sul por Leonel Brizola, apoiou sua posse, que se deu sob um sistema parlamentarista. Esse arranjo foi uma",
+  "options": [
+   "tentativa de restaurar a monarquia parlamentar, que contava com o apoio das principais lideranças da Legalidade",
+   "solução de compromisso, que garantiu a posse de Goulart, mas reduziu seus poderes e adiou o confronto",
+   "decisão da população, aprovada em plebiscito antes da posse, para limitar o mandato a dois anos",
+   "vitória completa dos militares, que impuseram um presidente de sua escolha com plenos poderes executivos"
+  ],
+  "correct_index": 1,
+  "explanation": "A emenda parlamentarista permitiu a Goulart tomar posse, mas com poderes reduzidos e um primeiro-ministro encarregado do governo, o que evitou a guerra civil que se desenhava. Os militares não tiveram sucesso em impor seu candidato. O plebiscito, que decidiu o retorno ao presidencialismo, ocorreu em janeiro de 1963, e não antes da posse. E não houve projeto de restauração da monarquia.",
+  "pt_hash": "8de8642a97568904"
+ },
+ {
+  "id": "37dad39e-e1a7-75b3-06ce-3c15b11040ba",
+  "root": "História do Brasil",
+  "prompt": "Em 1992, após denúncias de corrupção e manifestações populares, a Câmara dos Deputados autorizou a abertura de processo contra o presidente Fernando Collor, que renunciou antes do julgamento no Senado. Esse episódio é lembrado porque",
+  "options": [
+   "as Forças Armadas assumiram o governo, depois de fecharem o Congresso e suspenderem a Constituição de 1988",
+   "o vice-presidente foi impedido de assumir, e o Supremo Tribunal Federal convocou eleições diretas imediatas",
+   "a destituição de um presidente ocorreu por processo previsto na Constituição, sem ruptura institucional",
+   "o Congresso foi dissolvido por decreto, e um conselho civil de transição governou o país até 1995"
+  ],
+  "correct_index": 2,
+  "explanation": "O impeachment foi conduzido pelo Legislativo, segundo as regras constitucionais, e o vice-presidente, Itamar Franco, assumiu a presidência e concluiu o mandato. Foi um marco para a consolidação democrática, pois a crise foi resolvida dentro da ordem legal. Não houve intervenção militar, convocação de eleições diretas pelo STF nem dissolução do Congresso.",
+  "pt_hash": "9fb8c7c9a834d022"
+ },
+ {
+  "id": "4b2438cb-8b4f-5203-3f13-dc10aaeaa358",
+  "root": "História do Brasil",
+  "prompt": "A Lei Áurea, de 13 de maio de 1888, dispõe que “é declarada extinta desde a data desta lei a escravidão no Brasil” e revoga as disposições em contrário. Uma limitação do texto, que marcou a vida dos libertos, foi",
+  "options": [
+   "conceder lotes de terra a cada ex-escravizado, mas apenas nas províncias do Norte, onde havia poucos africanos",
+   "não prever indenização, terras, educação ou outra forma de inserção social, deixando os libertos à própria sorte",
+   "obrigar os libertos a permanecer nas fazendas por mais sete anos, como trabalhadores em regime de contrato",
+   "determinar a indenização dos proprietários de escravizados pelo Tesouro, o que endividou o Império e acelerou sua queda"
+  ],
+  "correct_index": 1,
+  "explanation": "O texto é curto e declara a extinção do cativeiro sem qualquer política de reparação ou integração. Os libertos ficaram sem terra, escola ou garantias de emprego, o que contribuiu para a marginalização da população negra. Os senhores não foram indenizados, e foi justamente a ausência de indenização que ampliou o descontentamento de parte da elite com a monarquia. A lei não impôs permanência nas fazendas por prazo fixo, tampouco previu distribuição de lotes.",
+  "pt_hash": "ee08e369e8a7a06c"
+ },
+ {
+  "id": "4dd34508-e0dc-8778-65f3-766f9fb9e42a",
+  "root": "História do Brasil",
+  "prompt": "Durante o governo de Getúlio Vargas foram criadas leis que garantiram direitos como salário mínimo e jornada regulamentada, reunidas na Consolidação das Leis do Trabalho. Ao mesmo tempo, os sindicatos passaram a depender do reconhecimento do Estado. Esse conjunto de medidas revela que a política trabalhista do período",
+  "options": [
+   "limitou-se a proteger trabalhadores rurais, deixando os urbanos sem nenhuma regulamentação",
+   "combinou a ampliação de direitos com o controle estatal sobre a organização dos trabalhadores",
+   "aboliu o salário e a jornada definidos em lei, entregando-os à negociação individual com patrões",
+   "foi marcada pela total autonomia sindical e pelo fim da intervenção do Estado nas relações de trabalho"
+  ],
+  "correct_index": 1,
+  "explanation": "A política trabalhista varguista teve dupla face: concedeu direitos sociais e, em contrapartida, enquadrou os sindicatos em estruturas oficiais ligadas ao Estado. A total autonomia sindical contradiz esse atrelamento; a ideia de proteger só o campo inverte a realidade, pois a legislação alcançou sobretudo o trabalho urbano; e abolir salário e jornada em lei contraria a criação do salário mínimo e da regulamentação da jornada.",
+  "pt_hash": "d0bd8545a91bd8cd"
+ },
+ {
+  "id": "54f54de6-04c1-6ee4-ea9c-abc92f3e9fd0",
+  "root": "História do Brasil",
+  "prompt": "O Plano de Metas (1956-1961), de Juscelino Kubitschek, buscou acelerar a industrialização com investimentos em energia, transportes, indústria de base e na construção de Brasília, com forte entrada de capital estrangeiro. Uma consequência desse modelo, no longo prazo, foi",
+  "options": [
+   "o abandono da indústria automobilística, considerada pelo governo menos importante que a produção agrícola",
+   "o aumento da dívida externa e da inflação, associado à dependência de capitais estrangeiros e ao crescimento acelerado",
+   "o fim das desigualdades regionais, pois a industrialização se concentrou de modo equilibrado entre os estados da federação",
+   "a redução da presença das multinacionais no país, que foram substituídas por empresas estatais em vários setores"
+  ],
+  "correct_index": 1,
+  "explanation": "O Plano de Metas, sintetizado no lema “50 anos em 5”, ampliou a indústria, em especial a automobilística e a de bens duráveis, com capital estrangeiro e financiamento público, o que elevou a dívida externa e pressionou a inflação. As multinacionais ampliaram sua presença. A industrialização se concentrou no Sudeste e agravou desigualdades regionais, e a indústria automobilística foi uma das prioridades do plano.",
+  "pt_hash": "15f503323eb2b235"
+ },
+ {
+  "id": "5a13c7dc-7581-5f22-2fd1-b3c6f82e2aab",
+  "root": "História do Brasil",
+  "prompt": "A Lei de Anistia, de 1979, concedeu perdão a pessoas punidas por motivos políticos desde 1961 e permitiu o retorno de exilados. O texto também abrangeu crimes conexos aos políticos, o que, segundo muitos juristas e movimentos de direitos humanos, favoreceu",
+  "options": [
+   "a proibição de que familiares de mortos e desaparecidos tivessem acesso a qualquer documento oficial",
+   "a condenação rápida dos torturadores, que foram julgados por tribunais civis logo após a promulgação da lei",
+   "a recusa do retorno dos exilados, que continuaram impedidos de voltar ao Brasil até o fim da ditadura",
+   "a impunidade de agentes do Estado que praticaram tortura, por ser lida como anistia de ambos os lados"
+  ],
+  "correct_index": 3,
+  "explanation": "A anistia permitiu o retorno de exilados e a libertação de presos políticos, mas a interpretação que a estendeu a agentes da repressão impediu, por décadas, sua responsabilização penal. Não houve condenações imediatas, e os exilados puderam voltar, como ocorreu a partir de 1979. A questão do acesso a documentos foi tratada em outros momentos, como na Lei de Acesso à Informação, de 2011.",
+  "pt_hash": "5a882538df235a52"
+ },
+ {
+  "id": "5d1d645e-4d9a-2daa-8de4-e31a6b8b0710",
+  "root": "História do Brasil",
+  "prompt": "Em carta ao rei, em 1500, o escrivão da frota de Cabral descreveu os habitantes da nova terra como pessoas de grande inocência, que seriam facilmente cristãs se os europeus entendessem a sua língua. Esse relato permite concluir que o autor",
+  "options": [
+   "reconhecia nos nativos uma religião organizada, com templos e sacerdotes comparáveis aos de Portugal",
+   "sugeria a conquista militar imediata, por considerar os nativos incapazes de aprender qualquer idioma europeu",
+   "lia os nativos por categorias religiosas europeias, vendo neles possíveis convertidos e não povos com fé própria",
+   "defendia que os portugueses deveriam abandonar a terra, por já estar ocupada por um reino soberano e cristianizado"
+  ],
+  "correct_index": 2,
+  "explanation": "A carta mostra o olhar eurocêntrico: o escrivão mede os nativos pelo critério da fé cristã e imagina a conversão como destino natural, sem perceber suas crenças. Não descreve templos organizados nem sacerdotes. Também não propõe guerra imediata, pois destaca a docilidade e a possível catequese. E em nenhum momento sugere o abandono da terra, que o texto apresenta como promissora para a Coroa e para a expansão da fé.",
+  "pt_hash": "cd810c6233668385"
+ },
+ {
+  "id": "606c9a24-37b6-e4b1-5f25-ce65d2b2ae85",
+  "root": "História do Brasil",
+  "prompt": "Em 1904, no Rio de Janeiro, a lei que tornou obrigatória a vacinação contra a varíola gerou revolta popular. Além do temor causado pela falta de esclarecimento, a população pobre estava descontente com as reformas urbanas, que demoliram cortiços e a empurraram para os morros. A Revolta da Vacina deve ser entendida como",
+  "options": [
+   "uma reação religiosa dos católicos, que a Igreja convocou contra a prática da vacinação em todo o país",
+   "um movimento organizado pelos médicos sanitaristas, que consideravam a vacina ineficaz contra a doença",
+   "uma revolta militar que tentou derrubar o presidente, com o apoio dos grandes cafeicultores paulistas",
+   "resposta a medidas autoritárias de modernização, impostas sem diálogo e com alto custo para os pobres"
+  ],
+  "correct_index": 3,
+  "explanation": "A obrigatoriedade da vacina, a ação de brigadas sanitárias que invadiam casas e o “bota-abaixo” das reformas urbanas somaram-se à carestia e ao descontentamento popular. Os médicos sanitaristas, como Oswaldo Cruz, defendiam a vacinação. Houve participação de militares positivistas e de opositores em tentativas de golpe, mas a base da revolta foi popular, e a Igreja não liderou o movimento.",
+  "pt_hash": "1bd45b802367699a"
+ },
+ {
+  "id": "6401c3ff-ba04-abf0-3d00-ca167c7d4651",
+  "root": "História do Brasil",
+  "prompt": "O Plano de Metas, do governo Juscelino Kubitschek (1956-1961), tinha como lema \"cinquenta anos em cinco\". Qual foi uma de suas características?",
+  "options": [
+   "Estímulo à industrialização com capital estrangeiro, sobretudo automobilístico, e investimento em energia e transportes",
+   "Priorização da economia agrícola de exportação, com redução dos gastos públicos em obras de infraestrutura",
+   "Congelamento de salários e fim dos investimentos públicos, para conter a inflação por meio de recessão",
+   "Nacionalização das indústrias de base e proibição de empresas estrangeiras nos setores de bens duráveis"
+  ],
+  "correct_index": 0,
+  "explanation": "O plano apostou na industrialização acelerada, com abertura ao capital estrangeiro, instalação da indústria automobilística e obras de energia e rodovias, além da construção de Brasília. Não nacionalizou a indústria nem proibiu multinacionais, não deu prioridade à agricultura de exportação e envolveu forte gasto público, ao contrário de um programa recessivo de congelamento salarial.",
+  "pt_hash": "7ab120d764179b3c"
+ },
+ {
+  "id": "68dc9ba4-f451-5055-dce4-39fec12483dc",
+  "root": "História do Brasil",
+  "prompt": "O padre Antonil, em obra de 1711 sobre a lavoura canavieira, escreveu que os escravizados eram “as mãos e os pés” do senhor de engenho, pois sem eles não seria possível fazer, conservar e aumentar a fazenda. Essa imagem indica que, na economia açucareira colonial,",
+  "options": [
+   "a mão de obra indígena livre garantia o funcionamento dos engenhos, enquanto os africanos atuavam só no transporte do açúcar",
+   "o trabalho assalariado de europeus era dominante, e os escravizados eram usados só em tarefas domésticas",
+   "a produção de açúcar dependia estruturalmente do trabalho escravizado africano, que sustentava todas as etapas do engenho",
+   "os senhores de engenho produziam em pequena escala, com mão de obra familiar, e compravam africanos por prestígio social"
+  ],
+  "correct_index": 2,
+  "explanation": "A metáfora de Antonil expressa a dependência da empresa açucareira em relação aos escravizados, empregados no plantio, no corte, na moenda e nas caldeiras. O assalariamento europeu era marginal. A grande lavoura exportadora operava em larga escala, e não em base familiar. E, embora houvesse trabalho indígena compulsório nos primeiros tempos, a economia do açúcar assentou-se progressivamente no tráfico atlântico, fonte importante de lucros para comerciantes e para a Coroa.",
+  "pt_hash": "84e2342903892eae"
+ },
+ {
+  "id": "6b4cf00f-d37b-7484-b234-ca60a74b2674",
+  "root": "História do Brasil",
+  "prompt": "Sobre a Inconfidência Mineira, de 1789, é correto afirmar que o movimento",
+  "options": [
+   "pretendia restaurar o poder dos jesuítas, expulsos de Portugal e do Brasil, e reduzir os impostos eclesiásticos na região",
+   "contou com ampla participação de escravizados e trabalhadores pobres, que lutavam pela abolição imediata e geral do cativeiro",
+   "foi vitorioso, tendo proclamado a república e eliminado o domínio português sobre a capitania de Minas Gerais",
+   "reuniu membros da elite influenciados pelo ideário iluminista e descontentes com a derrama, sem consenso sobre a abolição"
+  ],
+  "correct_index": 3,
+  "explanation": "Os conjurados eram letrados, magistrados, militares e proprietários, que se inspiravam na Independência dos Estados Unidos e em ideias ilustradas e temiam a derrama, ameaça de cobrança dos impostos atrasados. Não havia consenso sobre o fim da escravidão: muitos eram senhores de escravizados. O movimento foi denunciado antes de eclodir e seus líderes foram punidos, e não era um projeto religioso de volta dos jesuítas.",
+  "pt_hash": "af5fa4abd083cdb5"
+ },
+ {
+  "id": "6b958315-2162-f1a6-ae93-8928b5f2e73e",
+  "root": "História do Brasil",
+  "prompt": "Em 9 de janeiro de 1822, o príncipe regente Pedro declarou que permaneceria no Brasil, desobedecendo à ordem das Cortes de Lisboa para que regressasse a Portugal. Esse episódio, conhecido como Dia do Fico, teve como significado",
+  "options": [
+   "a recusa de um passo do projeto de recolonização, aproximando o regente dos grupos que defendiam a autonomia",
+   "a instalação da Assembleia Constituinte, que redigiu a primeira Constituição do país em poucos meses",
+   "a proclamação formal da República, com a destituição de D. João VI e a dissolução de todos os órgãos portugueses",
+   "o reconhecimento da independência por Portugal, em troca de uma indenização paga pelo Brasil à Coroa"
+  ],
+  "correct_index": 0,
+  "explanation": "O Fico foi uma desobediência política às Cortes, que queriam reduzir a autonomia conquistada desde 1808, e aproximou D. Pedro da elite brasileira que temia a recolonização. A independência só seria proclamada em setembro, e a Constituinte foi convocada depois, em junho. O reconhecimento por Portugal ocorreu apenas em 1825, e o Brasil nasceu como monarquia, e não como república.",
+  "pt_hash": "cb51929f6335b939"
+ }
+]

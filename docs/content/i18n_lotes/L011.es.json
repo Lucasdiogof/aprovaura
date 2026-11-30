@@ -1,0 +1,1002 @@
+{
+  "aea27320-091b-b843-ae99-06a9242256e6": {
+    "prompt": "En un depósito con aceite (densidad 800 kg/m³), ¿cuál es la presión ejercida solo por el líquido (sin contar la presión atmosférica), en pascales, a 10 m de profundidad? Utilice g = 10 m/s².",
+    "options": [
+      "8.000 Pa",
+      "800.000 Pa",
+      "80.000 Pa",
+      "800 Pa"
+    ],
+    "explanation": "Resolución: p = ρ·g·h = 800·10·10 = 80.000 Pa. El valor correcto es 80.000 Pa. Los demás valores provienen de errores comunes de razonamiento: 8.000 Pa resulta de quien olvidó multiplicar por la aceleración de la gravedad; 800.000 Pa resulta de quien elevó la profundidad al cuadrado; 800 Pa resulta de quien dividió entre la profundidad en lugar de multiplicar. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "cde705e6-d9c0-60d5-0439-6dd1956e1d35": {
+    "prompt": "Un cuerpo macizo y homogéneo flota en agua (densidad 1.000 kg/m3) con el 60% de su volumen sumergido. ¿Cuál es la densidad del material del cuerpo?",
+    "options": [
+      "1.000 kg/m3, pues todo cuerpo que flota tiene la misma densidad que el agua.",
+      "400 kg/m3, pues la densidad del cuerpo es proporcional a la parte emergida, de 40%.",
+      "600 kg/m3, pues en el equilibrio el empuje iguala el peso y rho del cuerpo = 0,6 × 1.000.",
+      "1.600 kg/m3, pues la densidad del cuerpo es la del agua sumada al 60%."
+    ],
+    "explanation": "En equilibrio, el empuje equilibra el peso: rho_agua x V_sumergido x g = rho_cuerpo x V_total x g, luego rho_cuerpo = 1.000 × 0,6 = 600 kg/m3. La respuesta de 400 usa la fracción emergida, que es la que queda fuera del agua, y no la sumergida. La de 1.600 suma valores de naturaleza distinta, pero un cuerpo que flota es menos denso que el agua. La de 1.000 solo vale para un cuerpo que queda suspendido en el interior del líquido, y no para el que flota parcialmente sumergido."
+  },
+  "f5372a34-3fac-ad52-d8e4-072182cf4067": {
+    "prompt": "Un buzo desciende a 20 m de profundidad en un lago de agua dulce. Considere la densidad del agua 1000 kg/m³, g = 10 m/s² y la presión atmosférica en la superficie 100 kPa. ¿Cuál es la presión total sobre él a esa profundidad?",
+    "options": [
+      "120 kPa",
+      "200 kPa",
+      "300 kPa",
+      "100 kPa"
+    ],
+    "explanation": "La presión total es la atmosférica más la hidrostática: p = 100 kPa + ρ g h = 100 + (1000 × 10 × 20)/1000 = 100 + 200 = 300 kPa. El valor 200 kPa considera solo la columna de agua, olvidando la presión de la atmósfera. El valor 120 kPa resulta de calcular la hidrostática con profundidad de 2 m. El valor 100 kPa es solo la presión atmosférica, sin el efecto de la profundidad."
+  },
+  "020342b9-6c1b-2950-854b-4ea682c98b51": {
+    "prompt": "El costo mensual de un pequeño taller de confección está dado por C(q) = 500 + 4q reales, donde q es el número de piezas producidas. Con un presupuesto de R$ 620, ¿cuántas piezas se pueden producir?",
+    "options": [
+      "155 piezas",
+      "30 piezas",
+      "280 piezas",
+      "120 piezas"
+    ],
+    "explanation": "Resolución: 500 + 4q = 620 → q = (620 − 500)/4 = 30. El valor correcto es 30 piezas. Los demás valores provienen de errores comunes de razonamiento: 155 piezas resulta de quien dividió el presupuesto total entre el costo unitario sin descontar el costo fijo; 120 piezas resulta de quien descontó el costo fijo pero no dividió entre el costo unitario; 280 piezas resulta de quien sumó el costo fijo en lugar de restarlo. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "0a4c3ed6-4f8d-7345-78b4-be5675819254": {
+    "prompt": "El costo mensual de un pequeño taller de confección está dado por C(q) = 200 + 8q reales, donde q es el número de piezas producidas. ¿Cuál es el costo de producir 100 piezas?",
+    "options": [
+      "R$ 800,00",
+      "R$ 308,00",
+      "R$ 300,00",
+      "R$ 1.000,00"
+    ],
+    "explanation": "Resolución: C(100) = 200 + 8·100 = 1000. El valor correcto es R$ 1.000,00. Los demás valores provienen de errores comunes de razonamiento: R$ 800,00 resulta de quien ignoró el costo fijo; R$ 300,00 resulta de quien sumó el costo fijo y la cantidad de piezas, sin multiplicar por el costo unitario; R$ 308,00 resulta de quien sumó los tres números del enunciado. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "10b7145c-02b9-c50e-c6f5-7502111155f0": {
+    "prompt": "El beneficio, en reales, de un puesto de dulces en función del precio x (en reales) es L(x) = −2x² + 24x. ¿Cuál es el beneficio máximo?",
+    "options": [
+      "R$ 6,00",
+      "R$ 216,00",
+      "R$ 72,00",
+      "R$ 144,00"
+    ],
+    "explanation": "Resolución: xᵥ = 6; L(6) = −2·6² + 24·6 − 0 = 72. El valor correcto es R$ 72,00. Los demás valores provienen de errores comunes de razonamiento: R$ 6,00 resulta de quien indicó el precio óptimo en lugar del beneficio máximo; R$ 144,00 resulta de quien ignoró el término cuadrático al calcular el beneficio; R$ 216,00 resulta de quien cambió el signo del término cuadrático. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "11a98291-1b2e-be01-0012-808af69ab6a1": {
+    "prompt": "El costo mensual de un pequeño taller de confección está dado por C(q) = 300 + 4q reales, donde q es el número de piezas producidas. Con un presupuesto de R$ 700, ¿cuántas piezas se pueden producir?",
+    "options": [
+      "250 piezas",
+      "400 piezas",
+      "100 piezas",
+      "175 piezas"
+    ],
+    "explanation": "Resolución: 300 + 4q = 700 → q = (700 − 300)/4 = 100. El valor correcto es 100 piezas. Los demás valores provienen de errores comunes de razonamiento: 175 piezas resulta de quien dividió el presupuesto total entre el costo unitario sin descontar el costo fijo; 400 piezas resulta de quien descontó el costo fijo pero no dividió entre el costo unitario; 250 piezas resulta de quien sumó el costo fijo en lugar de restarlo. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "2691b40d-98f3-0683-3266-98d13f1aed8b": {
+    "prompt": "Sean f(x) = 2x + 1 y g(x) = x². ¿Cuál es el valor de (g∘f)(3), es decir, g(f(3))?",
+    "options": [
+      "19",
+      "49",
+      "16",
+      "37"
+    ],
+    "explanation": "Primero f(3) = 2·3 + 1 = 7; después g(7) = 49. En g∘f se aplica primero f. Por qué las demás están equivocadas: 19 invierte el orden de la composición, calculando f(g(3)); 37 eleva al cuadrado solo 2x y después suma 1; 16 suma las funciones en lugar de componerlas."
+  },
+  "42507ed5-3723-54ee-b2f6-3fbab2e7a140": {
+    "prompt": "El beneficio, en reales, de un puesto de dulces en función del precio x (en reales) es L(x) = −2x² + 24x. ¿Para qué precio el beneficio es máximo?",
+    "options": [
+      "R$ 12,00",
+      "R$ 24,00",
+      "R$ 72,00",
+      "R$ 6,00"
+    ],
+    "explanation": "Resolución: xᵥ = −b/(2a) = 24/(2·2) = 6. El valor correcto es R$ 6,00. Los demás valores provienen de errores comunes de razonamiento: R$ 24,00 resulta de quien indicó el coeficiente b en lugar del vértice; R$ 12,00 resulta de quien usó −b/a en lugar de −b/(2a); R$ 72,00 resulta de quien indicó el beneficio máximo en lugar del precio. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "45249575-0c32-93c3-597c-903b32671d58": {
+    "prompt": "La población de una colonia de bacterias, en función del tiempo t en horas, está dada por P(t) = 200 · 2^(t/3). ¿Cuál es la población después de 12 horas?",
+    "options": [
+      "800",
+      "3200",
+      "1600",
+      "2400"
+    ],
+    "explanation": "Sustituyendo t = 12: P = 200 · 2^(12/3) = 200 · 2⁴ = 200 · 16 = 3.200. El valor 1.600 divide 12 entre 4, obteniendo 2³. El valor 2.400 trata el crecimiento como lineal (200 · 12). El valor 800 multiplica 200 por el exponente 4, en lugar de elevar 2 a ese exponente."
+  },
+  "4626ea3a-02c3-bb9a-7901-c1e346adfb54": {
+    "prompt": "Una heladería estima que el beneficio mensual, en reales, al vender cada paleta de helado al precio de x reales (con 0 ≤ x ≤ 60), está dado por L(x) = −2x² + 120x − 800. ¿Cuál es el beneficio mensual máximo posible?",
+    "options": [
+      "R$ 1.000,00",
+      "R$ 30,00",
+      "R$ 2.800,00",
+      "R$ 2.000,00"
+    ],
+    "explanation": "La función es una parábola con concavidad hacia abajo, así que el máximo está en el vértice. Precio del vértice: x = −b/(2a) = −120/(−4) = 30. Beneficio máximo: L(30) = −2·900 + 3600 − 800 = 1.000. El valor R$ 30,00 es el precio que maximiza el beneficio, y no el beneficio en sí. R$ 2.000,00 aparece cuando se usa Δ/(2a) en lugar de Δ/(4a), con Δ = 8000. R$ 2.800,00 resulta de calcular 120·30 − 800, olvidando el término −2x²."
+  },
+  "55ec4f9c-f53a-00f1-4638-30209cb4c0af": {
+    "prompt": "Una función afín f(x) = ax + b cumple f(2) = 7 y f(5) = 16. ¿Cuánto vale f(10)?",
+    "options": [
+      "32",
+      "33",
+      "31",
+      "30"
+    ],
+    "explanation": "De la diferencia f(5)-f(2) = 3a = 9 se obtiene a = 3, y b = 7-6 = 1. Luego f(10) = 3·10+1 = 31. Revise siempre la unidad y la interpretación del enunciado antes de elegir. Por qué las demás están equivocadas: 30 olvida el término independiente b; 32 supone proporcionalidad directa (f(10)=2·f(5)), válida solo para b=0; 33 usa x+1 en lugar de x, calculando a·10+3."
+  },
+  "5d985d3f-bde4-1e05-a8af-aa31408053aa": {
+    "prompt": "El costo mensual de un pequeño taller de confección está dado por C(q) = 200 + 5q reales, donde q es el número de piezas producidas. Con un presupuesto de R$ 450, ¿cuántas piezas se pueden producir?",
+    "options": [
+      "90 piezas",
+      "250 piezas",
+      "50 piezas",
+      "130 piezas"
+    ],
+    "explanation": "Resolución: 200 + 5q = 450 → q = (450 − 200)/5 = 50. El valor correcto es 50 piezas. Los demás valores provienen de errores comunes de razonamiento: 90 piezas resulta de quien dividió el presupuesto total entre el costo unitario sin descontar el costo fijo; 250 piezas resulta de quien descontó el costo fijo pero no dividió entre el costo unitario; 130 piezas resulta de quien sumó el costo fijo en lugar de restarlo. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "6bdd0948-bb6e-af53-eaa6-d1316bc5e36c": {
+    "prompt": "El costo mensual de un pequeño taller de confección está dado por C(q) = 500 + 8q reales, donde q es el número de piezas producidas. Con un presupuesto de R$ 740, ¿cuántas piezas se pueden producir?",
+    "options": [
+      "92 piezas",
+      "155 piezas",
+      "30 piezas",
+      "240 piezas"
+    ],
+    "explanation": "Resolución: 500 + 8q = 740 → q = (740 − 500)/8 = 30. El valor correcto es 30 piezas. Los demás valores provienen de errores comunes de razonamiento: 92 piezas resulta de quien dividió el presupuesto total entre el costo unitario sin descontar el costo fijo; 240 piezas resulta de quien descontó el costo fijo pero no dividió entre el costo unitario; 155 piezas resulta de quien sumó el costo fijo en lugar de restarlo. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "70c98070-add2-a77d-66cc-75b90cde573d": {
+    "prompt": "Sean f(x) = 2x + 3 y g(x) = x² − 1. ¿Cuál es el valor de g(f(2))?",
+    "options": [
+      "24",
+      "21",
+      "9",
+      "48"
+    ],
+    "explanation": "En la compuesta g(f(2)), se calcula primero f(2) = 7 y después g(7) = 49 − 1 = 48. El valor 9 es f(g(2)), la composición en el orden inverso. El valor 21 multiplica f(2) por g(2) en lugar de componer. El valor 24 calcula f(2) como 2 + 3 = 5, olvidando duplicar el 2, y obtiene g(5) = 24."
+  },
+  "860ba1e0-f302-6050-5e70-5d1ccf30ad84": {
+    "prompt": "El beneficio, en miles de reales, de una pequeña fábrica al producir q centenas de piezas es L(q) = −q² + 8q − 7. ¿Cuál es el beneficio máximo posible?",
+    "options": [
+      "9 mil reales",
+      "4 mil reales",
+      "16 mil reales",
+      "7 mil reales"
+    ],
+    "explanation": "Parábola vuelta hacia abajo: máximo en el vértice q = −b/(2a) = 4. Entonces L(4) = −16 + 32 − 7 = 9, es decir, 9 mil reales. Por qué las demás están equivocadas: 4 mil reales es la cantidad que maximiza el beneficio (q = 4), no el beneficio en sí; 16 mil reales usa solo −b²/(4a), olvidando restar el término independiente; 7 mil reales usa el módulo del término independiente, que es el valor de L(0) con el signo cambiado."
+  },
+  "902cc1a5-97c3-fe12-5c22-37378898b5e8": {
+    "prompt": "El beneficio, en reales, de un puesto de dulces en función del precio x (en reales) es L(x) = −x² + 12x − 10. ¿Cuál es el beneficio máximo?",
+    "options": [
+      "R$ 26,00",
+      "R$ 62,00",
+      "R$ 6,00",
+      "R$ 98,00"
+    ],
+    "explanation": "Resolución: xᵥ = 6; L(6) = −1·6² + 12·6 − 10 = 26. El valor correcto es R$ 26,00. Los demás valores provienen de errores comunes de razonamiento: R$ 6,00 resulta de quien indicó el precio óptimo en lugar del beneficio máximo; R$ 62,00 resulta de quien ignoró el término cuadrático al calcular el beneficio; R$ 98,00 resulta de quien cambió el signo del término cuadrático. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "962b3da6-56e6-fb04-ea7b-47a5c41067d9": {
+    "prompt": "El costo mensual de un pequeño taller de confección está dado por C(q) = 200 + 6q reales, donde q es el número de piezas producidas. Con un presupuesto de R$ 500, ¿cuántas piezas se pueden producir?",
+    "options": [
+      "50 piezas",
+      "300 piezas",
+      "117 piezas",
+      "83 piezas"
+    ],
+    "explanation": "Resolución: 200 + 6q = 500 → q = (500 − 200)/6 = 50. El valor correcto es 50 piezas. Los demás valores provienen de errores comunes de razonamiento: 83 piezas resulta de quien dividió el presupuesto total entre el costo unitario sin descontar el costo fijo; 300 piezas resulta de quien descontó el costo fijo pero no dividió entre el costo unitario; 117 piezas resulta de quien sumó el costo fijo en lugar de restarlo. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "a0d73bdb-4be4-4a3a-4ab4-42b5cc33b689": {
+    "prompt": "El costo mensual de un pequeño taller de confección está dado por C(q) = 300 + 8q reales, donde q es el número de piezas producidas. Con un presupuesto de R$ 940, ¿cuántas piezas se pueden producir?",
+    "options": [
+      "80 piezas",
+      "118 piezas",
+      "640 piezas",
+      "155 piezas"
+    ],
+    "explanation": "Resolución: 300 + 8q = 940 → q = (940 − 300)/8 = 80. El valor correcto es 80 piezas. Los demás valores provienen de errores comunes de razonamiento: 118 piezas resulta de quien dividió el presupuesto total entre el costo unitario sin descontar el costo fijo; 640 piezas resulta de quien descontó el costo fijo pero no dividió entre el costo unitario; 155 piezas resulta de quien sumó el costo fijo en lugar de restarlo. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "a5f767f0-ad34-874c-289e-bfc174a99b8d": {
+    "prompt": "El costo mensual de un pequeño taller de confección está dado por C(q) = 800 + 6q reales, donde q es el número de piezas producidas. Con un presupuesto de R$ 1.100, ¿cuántas piezas se pueden producir?",
+    "options": [
+      "317 piezas",
+      "300 piezas",
+      "50 piezas",
+      "183 piezas"
+    ],
+    "explanation": "Resolución: 800 + 6q = 1100 → q = (1100 − 800)/6 = 50. El valor correcto es 50 piezas. Los demás valores provienen de errores comunes de razonamiento: 183 piezas resulta de quien dividió el presupuesto total entre el costo unitario sin descontar el costo fijo; 300 piezas resulta de quien descontó el costo fijo pero no dividió entre el costo unitario; 317 piezas resulta de quien sumó el costo fijo en lugar de restarlo. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "b27a244d-405c-e021-3858-2cc8dfdc87de": {
+    "prompt": "El costo mensual de un pequeño taller de confección está dado por C(q) = 200 + 8q reales, donde q es el número de piezas producidas. Con un presupuesto de R$ 840, ¿cuántas piezas se pueden producir?",
+    "options": [
+      "105 piezas",
+      "130 piezas",
+      "80 piezas",
+      "640 piezas"
+    ],
+    "explanation": "Resolución: 200 + 8q = 840 → q = (840 − 200)/8 = 80. El valor correcto es 80 piezas. Los demás valores provienen de errores comunes de razonamiento: 105 piezas resulta de quien dividió el presupuesto total entre el costo unitario sin descontar el costo fijo; 640 piezas resulta de quien descontó el costo fijo pero no dividió entre el costo unitario; 130 piezas resulta de quien sumó el costo fijo en lugar de restarlo. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "b6ac6ac1-4569-3218-4796-a76e1caaf7bd": {
+    "prompt": "Un cultivo de bacterias comienza con 1.000 individuos y duplica su tamaño cada 3 horas. Usando log 2 ≈ 0,30 (logaritmo decimal), ¿en cuántas horas el cultivo alcanzará 40.000 individuos?",
+    "options": [
+      "120 horas",
+      "16 horas",
+      "5,3 horas",
+      "13 horas"
+    ],
+    "explanation": "La población es P(t) = 1000·2^(t/3). Para P = 40.000: 2^(t/3) = 40, entonces t/3 = log 40 / log 2. Como log 40 = 2·log 2 + 1 = 1,6, resulta t/3 = 1,6/0,3 ≈ 5,33 y t = 16 horas. El valor 13 aparece al tomar log 40 como 0,3 + 1 = 1,3, olvidando que 4 = 2² duplica el logaritmo. El valor 5,3 es solo el exponente t/3, sin multiplicar por 3. El valor 120 multiplica 3 por 40, como si el crecimiento fuera lineal."
+  },
+  "c514d0f6-5c7b-2748-d48c-7a2579803902": {
+    "prompt": "El costo mensual de un pequeño taller de confección está dado por C(q) = 500 + 6q reales, donde q es el número de piezas producidas. Con un presupuesto de R$ 800, ¿cuántas piezas se pueden producir?",
+    "options": [
+      "217 piezas",
+      "50 piezas",
+      "133 piezas",
+      "300 piezas"
+    ],
+    "explanation": "Resolución: 500 + 6q = 800 → q = (800 − 500)/6 = 50. El valor correcto es 50 piezas. Los demás valores provienen de errores comunes de razonamiento: 133 piezas resulta de quien dividió el presupuesto total entre el costo unitario sin descontar el costo fijo; 300 piezas resulta de quien descontó el costo fijo pero no dividió entre el costo unitario; 217 piezas resulta de quien sumó el costo fijo en lugar de restarlo. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "d255f8f9-500d-ee33-0e2c-dd20c1425dd6": {
+    "prompt": "El costo mensual de un pequeño taller de confección está dado por C(q) = 300 + 4q reales, donde q es el número de piezas producidas. ¿Cuál es el costo de producir 50 piezas?",
+    "options": [
+      "R$ 200,00",
+      "R$ 500,00",
+      "R$ 350,00",
+      "R$ 354,00"
+    ],
+    "explanation": "Resolución: C(50) = 300 + 4·50 = 500. El valor correcto es R$ 500,00. Los demás valores provienen de errores comunes de razonamiento: R$ 200,00 resulta de quien ignoró el costo fijo; R$ 350,00 resulta de quien sumó el costo fijo y la cantidad de piezas, sin multiplicar por el costo unitario; R$ 354,00 resulta de quien sumó los tres números del enunciado. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "d3279903-fabc-03af-e241-fd7aa11c48f4": {
+    "prompt": "El costo mensual de un pequeño taller de confección está dado por C(q) = 800 + 5q reales, donde q es el número de piezas producidas. Con un presupuesto de R$ 900, ¿cuántas piezas se pueden producir?",
+    "options": [
+      "20 piezas",
+      "180 piezas",
+      "100 piezas",
+      "340 piezas"
+    ],
+    "explanation": "Resolución: 800 + 5q = 900 → q = (900 − 800)/5 = 20. El valor correcto es 20 piezas. Los demás valores provienen de errores comunes de razonamiento: 180 piezas resulta de quien dividió el presupuesto total entre el costo unitario sin descontar el costo fijo; 100 piezas resulta de quien descontó el costo fijo pero no dividió entre el costo unitario; 340 piezas resulta de quien sumó el costo fijo en lugar de restarlo. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "d8423d2d-2640-90ee-bc87-070ee41b73f5": {
+    "prompt": "Un cultivo de bacterias comienza con 500 individuos y duplica su cantidad cada 3 horas. ¿Cuántas bacterias habrá después de 12 horas?",
+    "options": [
+      "256.000",
+      "2.000",
+      "12.000",
+      "8.000"
+    ],
+    "explanation": "En 12 horas ocurren 12/3 = 4 duplicaciones: N = 500 · 2⁴ = 500 · 16 = 8.000 bacterias. Por qué las demás están equivocadas: 12.000 trata el crecimiento como lineal (suma de 1.000 por cada hora); 2.000 multiplica por 4 (número de períodos) en lugar de elevar 2 a 4; 256.000 resta 3 de 12 en el exponente en lugar de dividir."
+  },
+  "dab61ab5-b22c-a645-a04c-b2f8b51b7dca": {
+    "prompt": "El costo mensual de un pequeño taller de confección está dado por C(q) = 200 + 4q reales, donde q es el número de piezas producidas. Con un presupuesto de R$ 520, ¿cuántas piezas se pueden producir?",
+    "options": [
+      "130 piezas",
+      "320 piezas",
+      "80 piezas",
+      "180 piezas"
+    ],
+    "explanation": "Resolución: 200 + 4q = 520 → q = (520 − 200)/4 = 80. El valor correcto es 80 piezas. Los demás valores provienen de errores comunes de razonamiento: 130 piezas resulta de quien dividió el presupuesto total entre el costo unitario sin descontar el costo fijo; 320 piezas resulta de quien descontó el costo fijo pero no dividió entre el costo unitario; 180 piezas resulta de quien sumó el costo fijo en lugar de restarlo. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "e5d667a2-f829-39d3-8c47-87d75811a287": {
+    "prompt": "La altura, en metros, de una pelota lanzada hacia arriba está dada por h(t) = −5t² + 20t, con t en segundos. ¿Cuál es la altura máxima alcanzada por la pelota?",
+    "options": [
+      "2 m",
+      "20 m",
+      "15 m",
+      "40 m"
+    ],
+    "explanation": "El máximo ocurre en el vértice: t = −b/(2a) = −20/(−10) = 2 s, y h(2) = −5·4 + 20·2 = 20 m. El valor 2 es el instante del máximo, no la altura. El valor 15 es h(3), una altura que la pelota alcanza en el descenso. El valor 40 viene de usar −Δ/(2a) en lugar de −Δ/(4a) para la ordenada del vértice."
+  },
+  "f1731dd0-f7c0-4165-02c0-aeb83e83fad0": {
+    "prompt": "El beneficio de una empresa, en miles de reales, es L(x) = −x² + 10x − 16, donde x es la cantidad producida, en miles de unidades. ¿Cuál es el beneficio máximo?",
+    "options": [
+      "5",
+      "25",
+      "16",
+      "9"
+    ],
+    "explanation": "El vértice ocurre en x = −b/2a = 5, y el beneficio máximo es L(5) = −25 + 50 − 16 = 9 (miles de reales). El valor 5 es la cantidad que maximiza el beneficio, no el beneficio; 25 es el valor de x² en el vértice; 16 es el término independiente (pérdida con producción nula, con el signo cambiado)."
+  },
+  "fe824bd7-dac4-6240-07c0-73ca29ca937f": {
+    "prompt": "El costo mensual de un pequeño taller de confección está dado por C(q) = 800 + 5q reales, donde q es el número de piezas producidas. ¿Cuál es el costo de producir 20 piezas?",
+    "options": [
+      "R$ 900,00",
+      "R$ 825,00",
+      "R$ 100,00",
+      "R$ 820,00"
+    ],
+    "explanation": "Resolución: C(20) = 800 + 5·20 = 900. El valor correcto es R$ 900,00. Los demás valores provienen de errores comunes de razonamiento: R$ 100,00 resulta de quien ignoró el costo fijo; R$ 820,00 resulta de quien sumó el costo fijo y la cantidad de piezas, sin multiplicar por el costo unitario; R$ 825,00 resulta de quien sumó los tres números del enunciado. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "00fd4da5-2fc9-f3fc-71b6-0157aa4240a2": {
+    "prompt": "Considere la función P(n): si n ≤ 2, devuelve 1; en caso contrario, devuelve P(n − 1) + P(n − 2). ¿Cuántas llamadas recursivas (sin contar la llamada inicial) se hacen al ejecutar P(8)?",
+    "options": [
+      "21",
+      "41",
+      "8",
+      "40"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 2; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2). Calculando de abajo hacia arriba, T(8) = 41; sin la llamada inicial, 40. El valor correcto es 40. Los demás valores provienen de errores comunes de razonamiento: 41 resulta de quien contó también la llamada inicial; 21 resulta de quien contó solo las llamadas que alcanzan el caso base; 8 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "07222ac2-3a82-126c-6641-78341ca3f20b": {
+    "prompt": "Considere la función U(n): si n ≤ 1, devuelve 1; en caso contrario, devuelve U(n − 1) + U(n − 2). ¿Cuántas llamadas a la función U se ejecutan en total, incluida la llamada inicial U(7)?",
+    "options": [
+      "40",
+      "41",
+      "7",
+      "21"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 1; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2). Calculando de abajo hacia arriba, T(7) = 41. El valor correcto es 41. Los demás valores provienen de errores comunes de razonamiento: 40 resulta de quien no contó la llamada inicial; 21 resulta de quien contó solo las llamadas que alcanzan el caso base; 7 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "0a0db97d-24ad-9021-1f6e-23dbffd996b0": {
+    "prompt": "Considere la función R(n): si n ≤ 1, devuelve 1; en caso contrario, devuelve R(n − 1) + R(n − 2). ¿Cuántas llamadas recursivas (sin contar la llamada inicial) se hacen al ejecutar R(7)?",
+    "options": [
+      "40",
+      "7",
+      "21",
+      "41"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 1; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2). Calculando de abajo hacia arriba, T(7) = 41; sin la llamada inicial, 40. El valor correcto es 40. Los demás valores provienen de errores comunes de razonamiento: 41 resulta de quien contó también la llamada inicial; 21 resulta de quien contó solo las llamadas que alcanzan el caso base; 7 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "0a1951a8-4340-903e-1b89-3778424610bb": {
+    "prompt": "Considere la función T(n): si n ≤ 2, devuelve 1; en caso contrario, devuelve T(n − 1) + T(n − 2). ¿Cuántas llamadas a la función T se ejecutan en total, incluida la llamada inicial T(6)?",
+    "options": [
+      "14",
+      "6",
+      "15",
+      "8"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 2; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2). Calculando de abajo hacia arriba, T(6) = 15. El valor correcto es 15. Los demás valores provienen de errores comunes de razonamiento: 14 resulta de quien no contó la llamada inicial; 8 resulta de quien contó solo las llamadas que alcanzan el caso base; 6 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "0cf77ab3-6b17-249e-cc2a-0d3e3027b520": {
+    "prompt": "Considere la función U(n): si n ≤ 2, devuelve 1; en caso contrario, devuelve U(n − 1) + U(n − 2) + U(n − 3). ¿Cuántas llamadas a la función U se ejecutan en total, incluida la llamada inicial U(6)?",
+    "options": [
+      "6",
+      "25",
+      "17",
+      "24"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 2; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de abajo hacia arriba, T(6) = 25. El valor correcto es 25. Los demás valores provienen de errores comunes de razonamiento: 24 resulta de quien no contó la llamada inicial; 17 resulta de quien contó solo las llamadas que alcanzan el caso base; 6 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "0e75de3f-0f9d-b831-68c9-52189175ae3c": {
+    "prompt": "Considere la función H(n): si n ≤ 2, devuelve 1; en caso contrario, devuelve H(n − 1) + H(n − 2) + H(n − 3). ¿Cuántas llamadas recursivas (sin contar la llamada inicial) se hacen al ejecutar H(6)?",
+    "options": [
+      "6",
+      "24",
+      "25",
+      "17"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 2; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de abajo hacia arriba, T(6) = 25; sin la llamada inicial, 24. El valor correcto es 24. Los demás valores provienen de errores comunes de razonamiento: 25 resulta de quien contó también la llamada inicial; 17 resulta de quien contó solo las llamadas que alcanzan el caso base; 6 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "14653f58-e55b-c4c5-39a8-7c31062ebe45": {
+    "prompt": "Considere la función H(n): si n ≤ 1, devuelve 1; en caso contrario, devuelve H(n − 1) + H(n − 2). ¿Cuántas llamadas a la función H se ejecutan en total, incluida la llamada inicial H(6)?",
+    "options": [
+      "25",
+      "24",
+      "6",
+      "13"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 1; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2). Calculando de abajo hacia arriba, T(6) = 25. El valor correcto es 25. Los demás valores provienen de errores comunes de razonamiento: 24 resulta de quien no contó la llamada inicial; 13 resulta de quien contó solo las llamadas que alcanzan el caso base; 6 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "150f7dac-c150-e9d6-fffb-834f09a1eff0": {
+    "prompt": "Considere la función S(n): si n ≤ 1, devuelve 1; en caso contrario, devuelve S(n − 1) + S(n − 2) + S(n − 3). ¿Cuántas llamadas recursivas (sin contar la llamada inicial) se hacen al ejecutar S(6)?",
+    "options": [
+      "46",
+      "45",
+      "31",
+      "6"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 1; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de abajo hacia arriba, T(6) = 46; sin la llamada inicial, 45. El valor correcto es 45. Los demás valores provienen de errores comunes de razonamiento: 46 resulta de quien contó también la llamada inicial; 31 resulta de quien contó solo las llamadas que alcanzan el caso base; 6 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "1854e5c2-9a2a-7417-42e0-3317727e723d": {
+    "prompt": "Considere la función U(n): si n ≤ 2, devuelve 1; en caso contrario, devuelve U(n − 1) + U(n − 2). ¿Cuántas llamadas recursivas (sin contar la llamada inicial) se hacen al ejecutar U(6)?",
+    "options": [
+      "14",
+      "15",
+      "8",
+      "6"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 2; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2). Calculando de abajo hacia arriba, T(6) = 15; sin la llamada inicial, 14. El valor correcto es 14. Los demás valores provienen de errores comunes de razonamiento: 15 resulta de quien contó también la llamada inicial; 8 resulta de quien contó solo las llamadas que alcanzan el caso base; 6 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "1a101190-63c4-cbdf-1aa8-5599ce14f1af": {
+    "prompt": "Considere la función R(n): si n ≤ 2, devuelve 1; en caso contrario, devuelve R(n − 1) + R(n − 2) + R(n − 3). ¿Cuántas llamadas a la función R se ejecutan en total, incluida la llamada inicial R(6)?",
+    "options": [
+      "24",
+      "6",
+      "17",
+      "25"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 2; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de abajo hacia arriba, T(6) = 25. El valor correcto es 25. Los demás valores provienen de errores comunes de razonamiento: 24 resulta de quien no contó la llamada inicial; 17 resulta de quien contó solo las llamadas que alcanzan el caso base; 6 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "2999c48d-b010-e5b9-100d-c8e663e6240f": {
+    "prompt": "Sea f(n) definida por: SI n <= 2 devuelve n; SI NO devuelve f(n-1) + f(n-2). ¿Cuál es el valor de f(6)?",
+    "options": [
+      "21",
+      "6",
+      "8",
+      "13"
+    ],
+    "explanation": "Por los casos base f(1) = 1 y f(2) = 2, se calcula f(3) = 3, f(4) = 5, f(5) = 8 y f(6) = 13. El valor 8 es f(5), error de una posición en la sucesión. El valor 21 es f(7), error en la otra dirección. El valor 6 sería el resultado si la función devolviera n de inmediato, sin expandir la llamada recursiva, ignorando que el caso base solo vale para n menor o igual que 2."
+  },
+  "2a5896d9-3aa9-93a2-427d-c0fcbaf42c82": {
+    "prompt": "Considere la función S(n): si n ≤ 1, devuelve 1; en caso contrario, devuelve S(n − 1) + S(n − 2) + S(n − 3). ¿Cuántas llamadas a la función S se ejecutan en total, incluida la llamada inicial S(5)?",
+    "options": [
+      "5",
+      "24",
+      "25",
+      "17"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 1; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de abajo hacia arriba, T(5) = 25. El valor correcto es 25. Los demás valores provienen de errores comunes de razonamiento: 24 resulta de quien no contó la llamada inicial; 17 resulta de quien contó solo las llamadas que alcanzan el caso base; 5 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "2b478b04-1a45-0317-b972-9d82722993b8": {
+    "prompt": "Considere la función P(n): si n ≤ 2, devuelve 1; en caso contrario, devuelve P(n − 1) + P(n − 2) + P(n − 3). ¿Cuántas llamadas a la función P se ejecutan en total, incluida la llamada inicial P(6)?",
+    "options": [
+      "17",
+      "25",
+      "24",
+      "6"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 2; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de abajo hacia arriba, T(6) = 25. El valor correcto es 25. Los demás valores provienen de errores comunes de razonamiento: 24 resulta de quien no contó la llamada inicial; 17 resulta de quien contó solo las llamadas que alcanzan el caso base; 6 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "37ed3253-80a6-c691-b828-c8db111b2b86": {
+    "prompt": "Considere la función S(n): si n ≤ 2, devuelve 1; en caso contrario, devuelve S(n − 1) + S(n − 2). ¿Cuántas llamadas recursivas (sin contar la llamada inicial) se hacen al ejecutar S(6)?",
+    "options": [
+      "6",
+      "8",
+      "15",
+      "14"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 2; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2). Calculando de abajo hacia arriba, T(6) = 15; sin la llamada inicial, 14. El valor correcto es 14. Los demás valores provienen de errores comunes de razonamiento: 15 resulta de quien contó también la llamada inicial; 8 resulta de quien contó solo las llamadas que alcanzan el caso base; 6 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "3916b529-5f57-1fb9-a794-66773723b3f3": {
+    "prompt": "Considere la función G(n): si n ≤ 1, devuelve 1; en caso contrario, devuelve G(n − 1) + G(n − 2). ¿Cuántas llamadas a la función G se ejecutan en total, incluida la llamada inicial G(5)?",
+    "options": [
+      "14",
+      "8",
+      "5",
+      "15"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 1; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2). Calculando de abajo hacia arriba, T(5) = 15. El valor correcto es 15. Los demás valores provienen de errores comunes de razonamiento: 14 resulta de quien no contó la llamada inicial; 8 resulta de quien contó solo las llamadas que alcanzan el caso base; 5 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "42973ba7-981e-745d-e589-628d8ac3ea30": {
+    "prompt": "Considere la función F(n): si n ≤ 2, devuelve 1; en caso contrario, devuelve F(n − 1) + F(n − 2) + F(n − 3). ¿Cuántas llamadas a la función F se ejecutan en total, incluida la llamada inicial F(7)?",
+    "options": [
+      "46",
+      "31",
+      "45",
+      "7"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 2; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de abajo hacia arriba, T(7) = 46. El valor correcto es 46. Los demás valores provienen de errores comunes de razonamiento: 45 resulta de quien no contó la llamada inicial; 31 resulta de quien contó solo las llamadas que alcanzan el caso base; 7 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "45f2901e-b75f-9120-1ceb-e3e08025b6b6": {
+    "prompt": "El procedimiento duplicar(x) ejecuta x <- x * 2. En el algoritmo principal: a <- 5; duplicar(a); escribir(a). ¿Qué valores se escriben cuando el parámetro se pasa por valor y por referencia, respectivamente?",
+    "options": [
+      "10 y 5",
+      "5 y 10",
+      "10 y 10",
+      "5 y 5"
+    ],
+    "explanation": "En el paso por valor, el procedimiento recibe una copia, entonces el doble altera solo la copia y la variable a sigue valiendo 5. En el paso por referencia, el parámetro es un alias de a, y la alteración afecta a la variable original, que pasa a valer 10. La respuesta 10 y 5 invierte los dos mecanismos. La respuesta 10 y 10 trataría el paso por valor como si alterara el original. La respuesta 5 y 5 ignora que la referencia permite modificar la variable del llamador."
+  },
+  "45ff8f08-fa9a-d2fb-6e85-bb2e0b598282": {
+    "prompt": "Considere la función G(n): si n ≤ 2, devuelve 1; en caso contrario, devuelve G(n − 1) + G(n − 2) + G(n − 3). ¿Cuántas llamadas a la función G se ejecutan en total, incluida la llamada inicial G(7)?",
+    "options": [
+      "7",
+      "31",
+      "45",
+      "46"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 2; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de abajo hacia arriba, T(7) = 46. El valor correcto es 46. Los demás valores provienen de errores comunes de razonamiento: 45 resulta de quien no contó la llamada inicial; 31 resulta de quien contó solo las llamadas que alcanzan el caso base; 7 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "56b5a97d-310e-01ff-2f89-d721b300b40b": {
+    "prompt": "Considere la función F(n): si n ≤ 1, devuelve 1; en caso contrario, devuelve F(n − 1) + F(n − 2). ¿Cuántas llamadas recursivas (sin contar la llamada inicial) se hacen al ejecutar F(5)?",
+    "options": [
+      "8",
+      "5",
+      "15",
+      "14"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 1; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2). Calculando de abajo hacia arriba, T(5) = 15; sin la llamada inicial, 14. El valor correcto es 14. Los demás valores provienen de errores comunes de razonamiento: 15 resulta de quien contó también la llamada inicial; 8 resulta de quien contó solo las llamadas que alcanzan el caso base; 5 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "58753a9f-ac40-131a-4ccd-9390b5d453a0": {
+    "prompt": "Considere la función F(n): si n ≤ 1, devuelve 1; en caso contrario, devuelve F(n − 1) + F(n − 2). ¿Cuántas llamadas a la función F se ejecutan en total, incluida la llamada inicial F(7)?",
+    "options": [
+      "41",
+      "7",
+      "40",
+      "21"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 1; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2). Calculando de abajo hacia arriba, T(7) = 41. El valor correcto es 41. Los demás valores provienen de errores comunes de razonamiento: 40 resulta de quien no contó la llamada inicial; 21 resulta de quien contó solo las llamadas que alcanzan el caso base; 7 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "5a416ffb-dd5a-5aea-db67-d1de658c8cf0": {
+    "prompt": "Considere la función U(n): si n ≤ 1, devuelve 1; en caso contrario, devuelve U(n − 1) + U(n − 2) + U(n − 3). ¿Cuántas llamadas recursivas (sin contar la llamada inicial) se hacen al ejecutar U(4)?",
+    "options": [
+      "12",
+      "13",
+      "9",
+      "4"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 1; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de abajo hacia arriba, T(4) = 13; sin la llamada inicial, 12. El valor correcto es 12. Los demás valores provienen de errores comunes de razonamiento: 13 resulta de quien contó también la llamada inicial; 9 resulta de quien contó solo las llamadas que alcanzan el caso base; 4 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "5b2b8a3d-70d8-9c0f-8e26-429333d31bf8": {
+    "prompt": "Considere la función V(n): si n ≤ 1, devuelve 1; en caso contrario, devuelve V(n − 1) + V(n − 2). ¿Cuántas llamadas a la función V se ejecutan en total, incluida la llamada inicial V(7)?",
+    "options": [
+      "40",
+      "21",
+      "41",
+      "7"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 1; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2). Calculando de abajo hacia arriba, T(7) = 41. El valor correcto es 41. Los demás valores provienen de errores comunes de razonamiento: 40 resulta de quien no contó la llamada inicial; 21 resulta de quien contó solo las llamadas que alcanzan el caso base; 7 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "6cb6c0b5-e8f5-0fca-2219-e93ffcb4f049": {
+    "prompt": "Considere la función V(n): si n ≤ 2, devuelve 1; en caso contrario, devuelve V(n − 1) + V(n − 2) + V(n − 3). ¿Cuántas llamadas recursivas (sin contar la llamada inicial) se hacen al ejecutar V(6)?",
+    "options": [
+      "24",
+      "17",
+      "25",
+      "6"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 2; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de abajo hacia arriba, T(6) = 25; sin la llamada inicial, 24. El valor correcto es 24. Los demás valores provienen de errores comunes de razonamiento: 25 resulta de quien contó también la llamada inicial; 17 resulta de quien contó solo las llamadas que alcanzan el caso base; 6 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "6fdff869-3a6c-be9f-04d9-ac7d68deab56": {
+    "prompt": "Considere la función T(n): si n ≤ 1, devuelve 1; en caso contrario, devuelve T(n − 1) + T(n − 2). ¿Cuántas llamadas recursivas (sin contar la llamada inicial) se hacen al ejecutar T(7)?",
+    "options": [
+      "21",
+      "41",
+      "7",
+      "40"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 1; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2). Calculando de abajo hacia arriba, T(7) = 41; sin la llamada inicial, 40. El valor correcto es 40. Los demás valores provienen de errores comunes de razonamiento: 41 resulta de quien contó también la llamada inicial; 21 resulta de quien contó solo las llamadas que alcanzan el caso base; 7 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "81abc34a-e1d8-b723-6fb6-0799fb5c6422": {
+    "prompt": "Considere la función S(n): si n ≤ 2, devuelve 1; en caso contrario, devuelve S(n − 1) + S(n − 2). ¿Cuántas llamadas a la función S se ejecutan en total, incluida la llamada inicial S(6)?",
+    "options": [
+      "6",
+      "8",
+      "14",
+      "15"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 2; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2). Calculando de abajo hacia arriba, T(6) = 15. El valor correcto es 15. Los demás valores provienen de errores comunes de razonamiento: 14 resulta de quien no contó la llamada inicial; 8 resulta de quien contó solo las llamadas que alcanzan el caso base; 6 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "8c1fe6a2-9cb2-65c6-28cd-b3ce08f391d1": {
+    "prompt": "Considere la función Q(n): si n ≤ 2, devuelve 1; en caso contrario, devuelve Q(n − 1) + Q(n − 2) + Q(n − 3). ¿Cuántas llamadas a la función Q se ejecutan en total, incluida la llamada inicial Q(5)?",
+    "options": [
+      "5",
+      "9",
+      "12",
+      "13"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 2; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de abajo hacia arriba, T(5) = 13. El valor correcto es 13. Los demás valores provienen de errores comunes de razonamiento: 12 resulta de quien no contó la llamada inicial; 9 resulta de quien contó solo las llamadas que alcanzan el caso base; 5 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "98985826-7cb0-69a0-e035-c45d8d364b80": {
+    "prompt": "Considere la función Q(n): si n ≤ 2, devuelve 1; en caso contrario, devuelve Q(n − 1) + Q(n − 2) + Q(n − 3). ¿Cuántas llamadas recursivas (sin contar la llamada inicial) se hacen al ejecutar Q(7)?",
+    "options": [
+      "7",
+      "46",
+      "31",
+      "45"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 2; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de abajo hacia arriba, T(7) = 46; sin la llamada inicial, 45. El valor correcto es 45. Los demás valores provienen de errores comunes de razonamiento: 46 resulta de quien contó también la llamada inicial; 31 resulta de quien contó solo las llamadas que alcanzan el caso base; 7 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "ad044f9b-96e0-65e2-32a6-f70eb5f0d6a9": {
+    "prompt": "Considere la función G(n): si n ≤ 2, devuelve 1; en caso contrario, devuelve G(n − 1) + G(n − 2) + G(n − 3). ¿Cuántas llamadas recursivas (sin contar la llamada inicial) se hacen al ejecutar G(5)?",
+    "options": [
+      "12",
+      "9",
+      "5",
+      "13"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 2; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de abajo hacia arriba, T(5) = 13; sin la llamada inicial, 12. El valor correcto es 12. Los demás valores provienen de errores comunes de razonamiento: 13 resulta de quien contó también la llamada inicial; 9 resulta de quien contó solo las llamadas que alcanzan el caso base; 5 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "b2e4a81a-f184-7599-9840-8efe29b1ea30": {
+    "prompt": "Considere el pseudocódigo recursivo siguiente.\n\nfuncion h(n):\n si n == 0: devuelve 0\n devuelve n + h(n − 1)\n\nescribir(h(7))\n\n¿Qué valor se escribe?",
+    "options": [
+      "5.040",
+      "28",
+      "35",
+      "21"
+    ],
+    "explanation": "Resolución: h(7) = 7 + 6 + 5 + 4 + 3 + 2 + 1 = 28. El valor correcto es 28. Los demás valores provienen de errores comunes de razonamiento: 5.040 resulta de quien multiplicó en lugar de sumar; 21 resulta de quien omitió la primera llamada (se detuvo en n − 1); 35 resulta de quien sumó n una vez de más. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "b467d522-b163-48a8-eec1-b12a79bcf388": {
+    "prompt": "Considere la función V(n): si n ≤ 2, devuelve 1; en caso contrario, devuelve V(n − 1) + V(n − 2) + V(n − 3). ¿Cuántas llamadas a la función V se ejecutan en total, incluida la llamada inicial V(7)?",
+    "options": [
+      "7",
+      "45",
+      "46",
+      "31"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 2; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de abajo hacia arriba, T(7) = 46. El valor correcto es 46. Los demás valores provienen de errores comunes de razonamiento: 45 resulta de quien no contó la llamada inicial; 31 resulta de quien contó solo las llamadas que alcanzan el caso base; 7 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "b599616a-1246-5aae-e2fb-9fe8fddda06f": {
+    "prompt": "Considere la función G(n): si n ≤ 1, devuelve 1; en caso contrario, devuelve G(n − 1) + G(n − 2). ¿Cuántas llamadas recursivas (sin contar la llamada inicial) se hacen al ejecutar G(5)?",
+    "options": [
+      "5",
+      "8",
+      "15",
+      "14"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 1; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2). Calculando de abajo hacia arriba, T(5) = 15; sin la llamada inicial, 14. El valor correcto es 14. Los demás valores provienen de errores comunes de razonamiento: 15 resulta de quien contó también la llamada inicial; 8 resulta de quien contó solo las llamadas que alcanzan el caso base; 5 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "bf465e26-1462-030e-034d-776f64233d6f": {
+    "prompt": "Considere la función V(n): si n ≤ 1, devuelve 1; en caso contrario, devuelve V(n − 1) + V(n − 2). ¿Cuántas llamadas recursivas (sin contar la llamada inicial) se hacen al ejecutar V(7)?",
+    "options": [
+      "41",
+      "40",
+      "21",
+      "7"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 1; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2). Calculando de abajo hacia arriba, T(7) = 41; sin la llamada inicial, 40. El valor correcto es 40. Los demás valores provienen de errores comunes de razonamiento: 41 resulta de quien contó también la llamada inicial; 21 resulta de quien contó solo las llamadas que alcanzan el caso base; 7 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "c07da21e-c675-30ec-3439-8ff2d443b29f": {
+    "prompt": "Considere la función R(n): si n ≤ 2, devuelve 1; en caso contrario, devuelve R(n − 1) + R(n − 2) + R(n − 3). ¿Cuántas llamadas recursivas (sin contar la llamada inicial) se hacen al ejecutar R(6)?",
+    "options": [
+      "17",
+      "6",
+      "24",
+      "25"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 2; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de abajo hacia arriba, T(6) = 25; sin la llamada inicial, 24. El valor correcto es 24. Los demás valores provienen de errores comunes de razonamiento: 25 resulta de quien contó también la llamada inicial; 17 resulta de quien contó solo las llamadas que alcanzan el caso base; 6 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "c33d5eac-6aa5-4928-2833-bae009877d9c": {
+    "prompt": "Considere el pseudocódigo recursivo siguiente.\n\nfuncion f(n):\n si n <= 1: devuelve 1\n devuelve n * f(n − 1)\n\nescribir(f(4))\n\n¿Qué valor se escribe?",
+    "options": [
+      "6",
+      "10",
+      "24",
+      "96"
+    ],
+    "explanation": "Resolución: f(4) = 4 · 3 · 2 · 1 = 24. El valor correcto es 24. Los demás valores provienen de errores comunes de razonamiento: 10 resulta de quien sumó los números en lugar de multiplicarlos; 6 resulta de quien se detuvo una llamada antes (omitió el factor n); 96 resulta de quien multiplicó una vez de más por el valor de n. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "c450dfb1-ab44-c768-33a6-47673cc3887e": {
+    "prompt": "Considere la función Q(n): si n ≤ 1, devuelve 1; en caso contrario, devuelve Q(n − 1) + Q(n − 2). ¿Cuántas llamadas a la función Q se ejecutan en total, incluida la llamada inicial Q(7)?",
+    "options": [
+      "21",
+      "41",
+      "40",
+      "7"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 1; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2). Calculando de abajo hacia arriba, T(7) = 41. El valor correcto es 41. Los demás valores provienen de errores comunes de razonamiento: 40 resulta de quien no contó la llamada inicial; 21 resulta de quien contó solo las llamadas que alcanzan el caso base; 7 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "c80fb449-ee48-5209-1db5-d1bc8a93cd55": {
+    "prompt": "Sea la función f(n): si n <= 1 devuelve 1; en caso contrario devuelve f(n-1) + f(n-2). El valor de f(6) es",
+    "options": [
+      "21",
+      "8",
+      "11",
+      "13"
+    ],
+    "explanation": "La sucesión de valores es f(0)=1, f(1)=1, f(2)=2, f(3)=3, f(4)=5, f(5)=8 y f(6)=13. El valor 8 es f(5), error de desplazamiento de índice. El valor 21 es f(7), error en el otro sentido. El valor 11 resulta de sumar f(5) con f(3), saltando un término en lugar de usar f(n-1) y f(n-2). Cada llamada suma los dos valores anteriores de la sucesión."
+  },
+  "c981f452-f28a-2594-7d30-7f4157b89e2b": {
+    "prompt": "Considere la función T(n): si n ≤ 2, devuelve 1; en caso contrario, devuelve T(n − 1) + T(n − 2) + T(n − 3). ¿Cuántas llamadas recursivas (sin contar la llamada inicial) se hacen al ejecutar T(5)?",
+    "options": [
+      "9",
+      "12",
+      "13",
+      "5"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 2; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de abajo hacia arriba, T(5) = 13; sin la llamada inicial, 12. El valor correcto es 12. Los demás valores provienen de errores comunes de razonamiento: 13 resulta de quien contó también la llamada inicial; 9 resulta de quien contó solo las llamadas que alcanzan el caso base; 5 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "dcf09db6-78aa-ee92-2b7a-1d8b4df5a65f": {
+    "prompt": "Considere el pseudocódigo recursivo siguiente.\n\nfuncion g(n):\n si n <= 1: devuelve n\n devuelve g(n − 1) + g(n − 2)\n\nescribir(g(7))\n\n¿Qué valor se escribe?",
+    "options": [
+      "14",
+      "8",
+      "13",
+      "21"
+    ],
+    "explanation": "Resolución: Sucesión g(0), g(1), ...: 0, 1, 1, 2, 3, 5, 8, 13; g(7) = 13. El valor correcto es 13. Los demás valores provienen de errores comunes de razonamiento: 21 resulta de quien indicó el término siguiente de la sucesión; 8 resulta de quien indicó el término anterior de la sucesión; 14 resulta de quien trató la función como si fuera lineal en n. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "f7d761e2-cdb1-a5d8-7487-41e5781d07a1": {
+    "prompt": "Considere la función P(n): si n ≤ 1, devuelve 1; en caso contrario, devuelve P(n − 1) + P(n − 2) + P(n − 3). ¿Cuántas llamadas recursivas (sin contar la llamada inicial) se hacen al ejecutar P(5)?",
+    "options": [
+      "24",
+      "25",
+      "5",
+      "17"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 1; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de abajo hacia arriba, T(5) = 25; sin la llamada inicial, 24. El valor correcto es 24. Los demás valores provienen de errores comunes de razonamiento: 25 resulta de quien contó también la llamada inicial; 17 resulta de quien contó solo las llamadas que alcanzan el caso base; 5 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "fb0a9e2b-93e5-17a7-28a5-118c401100e3": {
+    "prompt": "Considere la función T(n): si n ≤ 1, devuelve 1; en caso contrario, devuelve T(n − 1) + T(n − 2) + T(n − 3). ¿Cuántas llamadas a la función T se ejecutan en total, incluida la llamada inicial T(4)?",
+    "options": [
+      "4",
+      "13",
+      "9",
+      "12"
+    ],
+    "explanation": "Resolución: T(n) = 1 si n ≤ 1; en caso contrario T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de abajo hacia arriba, T(4) = 13. El valor correcto es 13. Los demás valores provienen de errores comunes de razonamiento: 12 resulta de quien no contó la llamada inicial; 9 resulta de quien contó solo las llamadas que alcanzan el caso base; 4 resulta de quien supuso crecimiento lineal (n llamadas). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "ff8430c3-4b0f-7717-4f1c-d7c56342606b": {
+    "prompt": "Una función recursiva tiene un caso base que nunca se alcanza para cierta entrada. En un lenguaje que no optimiza las llamadas recursivas, la consecuencia esperada para esa entrada es:",
+    "options": [
+      "la ejecución de las llamadas en paralelo, terminando tan pronto como la primera de ellas encuentre el caso base",
+      "la conversión automática de la recursión en un bucle, que corre con memoria constante y termina normalmente en cualquier lenguaje",
+      "el retorno del valor cero al alcanzar el límite predeterminado de profundidad, sin señalar error al programa",
+      "el apilamiento continuo de llamadas en el registro de activación hasta agotar la pila, causando desbordamiento de pila (stack overflow)"
+    ],
+    "explanation": "Cada llamada recursiva ocupa un registro de activación en la pila de ejecución; sin un caso base alcanzable, la pila crece hasta el límite y ocurre un desbordamiento (error o excepción). Algunos lenguajes y compiladores optimizan la recursión de cola, pero eso no está garantizado en cualquier lenguaje, y ni así un caso base inalcanzable haría que el programa terminara normalmente. El retorno silencioso de cero no es el comportamiento estándar: el desbordamiento se señala. Las llamadas recursivas son secuenciales, no paralelas, y la ejecución no termina por un caso base de otra ramificación."
+  },
+  "0bfb666e-5920-cf41-ab65-30b0521947bf": {
+    "prompt": "Los metales alcalinos como litio, sodio y potasio se guardan en aceite mineral porque reaccionan con el agua y con el aire. En contacto con el agua, el orden creciente de reactividad es",
+    "options": [
+      "K < Na < Li, pues el radio atómico disminuye del litio al potasio",
+      "Na < Li < K, pues el sodio tiene una capa de valencia más estable",
+      "Li < Na < K, pues la energía de ionización disminuye del litio al potasio",
+      "Li = Na = K, pues los tres tienen un electrón de valencia"
+    ],
+    "explanation": "La reactividad de los metales alcalinos está ligada a la facilidad de perder el electrón de valencia: la energía de ionización disminuye al descender en el grupo, y así el K reacciona con más violencia que el Na, que reacciona más que el Li. El orden inverso se apoya en una premisa falsa, pues el radio atómico aumenta en el grupo. El sodio no tiene una capa más estable que la del litio. Tener el mismo número de electrones de valencia no implica igual reactividad."
+  },
+  "0f8a2115-5810-80c8-513d-98a7d897be70": {
+    "prompt": "En el experimento de Rutherford, se lanzaron partículas alfa contra una lámina finísima de oro. La mayor parte atravesó la lámina sin desviarse, pero una pequeña fracción sufrió grandes desviaciones o regresó. La explicación de estos resultados es que el átomo tiene",
+    "options": [
+      "un núcleo grande y positivo, que ocupa casi todo el volumen y repele las partículas alfa",
+      "una esfera positiva maciza, con los electrones incrustados como pasas en un pudín",
+      "electrones en órbitas de energía cuantizada, que desvían las partículas alfa",
+      "un núcleo muy pequeño, denso y positivo, rodeado de un gran espacio vacío"
+    ],
+    "explanation": "Si la mayoría de las partículas pasa directo, el átomo es casi todo espacio vacío; las pocas desviaciones fuertes indican un centro pequeño, denso y positivo, que repele a las alfa. La esfera maciza con electrones incrustados es el modelo de Thomson, que no explicaría las desviaciones. Las órbitas cuantizadas son del modelo de Bohr y no explican la dispersión. Un núcleo grande contradiría el paso de la mayor parte de las partículas sin desviación."
+  },
+  "1024df49-8541-9686-a8bf-382d09f68b5f": {
+    "prompt": "Un átomo neutro de un elemento representativo del bloque p tiene 18 electrones. ¿En qué grupo (numeración de 1 a 18) de la Tabla Periódica se encuentra?",
+    "options": [
+      "8",
+      "18",
+      "3",
+      "10"
+    ],
+    "explanation": "Resolución: Valencia = 8 (capa 3); grupo = 8 + 10 = 18. El valor correcto es 18. Los demás valores provienen de errores comunes de razonamiento: 8 resulta de quien contó solo los electrones de valencia, sin sumar 10 por la numeración IUPAC; 3 resulta de quien indicó el período en lugar del grupo; 10 resulta de quien indicó el número de electrones de las capas internas. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "195e0e02-681a-3def-bac9-e17edffa561f": {
+    "prompt": "El yodo-131, usado en exámenes y tratamientos de la tiroides, tiene una vida media de 8 días. Una muestra inicial de 80 mg de ese radioisótopo, después de 24 días, tendrá una masa remanente de",
+    "options": [
+      "20 mg",
+      "26,7 mg",
+      "40 mg",
+      "10 mg"
+    ],
+    "explanation": "En 24 días pasan tres vidas medias (24 / 8 = 3), y la masa cae a la mitad en cada una: 80, 40, 20, 10 mg. Quedar 20 mg cuenta solo dos vidas medias. Quedar 26,7 mg divide 80 entre 3, tratando la desintegración como lineal en lugar de exponencial. Quedar 40 mg corresponde a una sola vida media, es decir, 8 días."
+  },
+  "1bb55d7f-f228-7a2b-4d9f-270676361144": {
+    "prompt": "Un átomo neutro de hierro (Fe) tiene número atómico 26 y número másico 56. ¿Cuántos neutrones posee?",
+    "options": [
+      "30",
+      "82",
+      "26",
+      "56"
+    ],
+    "explanation": "Resolución: n = A − Z = 56 − 26 = 30. El valor correcto es 30. Los demás valores provienen de errores comunes de razonamiento: 56 resulta de quien indicó el número másico como si fuera el de neutrones; 26 resulta de quien indicó el número de protones; 82 resulta de quien sumó número másico y número atómico. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "20a015d1-9a5b-1385-dff3-ba357637b1a7": {
+    "prompt": "Un anión de oxígeno (O) con carga −2 tiene número atómico 8. ¿Cuántos electrones posee?",
+    "options": [
+      "2",
+      "8",
+      "10",
+      "6"
+    ],
+    "explanation": "Resolución: e⁻ = Z + carga = 8 + 2 = 10. El valor correcto es 10. Los demás valores provienen de errores comunes de razonamiento: 6 resulta de quien restó la carga en lugar de sumarla; 8 resulta de quien consideró el átomo neutro; 2 resulta de quien indicó la carga como si fuera el número de electrones. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "22d2811e-320b-3589-76f5-6fbdbc80618d": {
+    "prompt": "Un catión de potasio (K) con carga +1 tiene número atómico 19. ¿Cuántos electrones posee?",
+    "options": [
+      "19",
+      "20",
+      "1",
+      "18"
+    ],
+    "explanation": "Resolución: e⁻ = Z − carga = 19 − 1 = 18. El valor correcto es 18. Los demás valores provienen de errores comunes de razonamiento: 20 resulta de quien sumó la carga en lugar de restarla; 19 resulta de quien consideró el átomo neutro; 1 resulta de quien indicó la carga como si fuera el número de electrones. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "2835e014-f0c7-e9df-eaff-910e28d08b06": {
+    "prompt": "En el modelo atómico actual, de base cuántica, no es posible determinar al mismo tiempo la posición y la velocidad exactas del electrón. Por eso, el concepto de orbital se define como",
+    "options": [
+      "la región del espacio alrededor del núcleo con mayor probabilidad de encontrar al electrón",
+      "la trayectoria circular y bien definida que recorre el electrón alrededor del núcleo",
+      "la región interna del núcleo en la que se concentran electrones y protones",
+      "la capa de energía fija en la que el electrón permanece quieto con relación al núcleo"
+    ],
+    "explanation": "Como el principio de incertidumbre impide conocer posición y velocidad exactas, se describe al electrón por probabilidad, y el orbital es la región en la que es más probable encontrarlo. La trayectoria circular definida es el concepto del modelo de Bohr, hoy superado. El electrón no permanece quieto, pues tiene energía cinética. El núcleo contiene protones y neutrones, y los electrones están en la corteza electrónica."
+  },
+  "2acf3382-cb51-4e5b-f3bd-b80e6b83570b": {
+    "prompt": "En experimentos con tubos de rayos catódicos, J. J. Thomson demostró que la materia contiene partículas negativas mucho menores que el átomo, los electrones. Eso contrarió la idea de átomo indivisible y llevó al modelo en que el átomo es",
+    "options": [
+      "una esfera maciza y neutra, sin partículas cargadas en su interior.",
+      "una esfera positiva, neutra en conjunto, con electrones distribuidos en su interior.",
+      "un núcleo positivo muy pequeño, con un gran espacio vacío alrededor.",
+      "un núcleo rodeado por capas electrónicas de energía cuantizada."
+    ],
+    "explanation": "Thomson propuso una esfera de carga positiva con electrones incrustados, de modo que el conjunto es neutro. La opción \"una esfera maciza y neutra, sin partículas cargadas en su interior\" describe a Dalton, sin partículas internas. La opción \"un núcleo positivo muy pequeño, con un gran espacio vacío alrededor\" es el modelo de Rutherford, con núcleo pequeño y espacio vacío, propuesto después, con base en la dispersión de partículas alfa. La opción \"un núcleo rodeado por capas electrónicas de energía cuantizada\" describe a Bohr, que introdujo niveles de energía cuantizados."
+  },
+  "3565d34a-f563-e977-d307-515c002b83cf": {
+    "prompt": "El carbono-14 se usa en la datación de fósiles, y el carbono-12 es el isótopo más abundante del elemento. Esos dos isótopos se diferencian por el",
+    "options": [
+      "número de neutrones: 8 en el carbono-14 y 6 en el carbono-12",
+      "número de electrones: 8 en el carbono-14 y 6 en el carbono-12, en átomos neutros",
+      "número atómico, que es 14 en el primero y 12 en el segundo",
+      "número de protones: 8 en el carbono-14 y 6 en el carbono-12"
+    ],
+    "explanation": "Los isótopos tienen el mismo número de protones (6 en el carbono) y se diferencian en el de neutrones: 14 − 6 = 8 en el carbono-14, y 12 − 6 = 6 en el carbono-12. Si el número de protones cambiara, sería otro elemento. En átomos neutros el número de electrones es igual al de protones, 6 en los dos. El número atómico es el mismo para los dos, 6, y los valores 14 y 12 son números másicos."
+  },
+  "3dc47e5e-b9e7-88de-f0f0-a0029b121b85": {
+    "prompt": "Un catión de hierro (Fe) con carga +2 tiene número atómico 26. ¿Cuántos electrones posee?",
+    "options": [
+      "24",
+      "2",
+      "26",
+      "28"
+    ],
+    "explanation": "Resolución: e⁻ = Z − carga = 26 − 2 = 24. El valor correcto es 24. Los demás valores provienen de errores comunes de razonamiento: 28 resulta de quien sumó la carga en lugar de restarla; 26 resulta de quien consideró el átomo neutro; 2 resulta de quien indicó la carga como si fuera el número de electrones. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "4209cf3c-bc0d-92cb-c815-9e9766899c60": {
+    "prompt": "Un elemento tiene distribución electrónica 1s2 2s2 2p6 3s2 3p5 en el estado fundamental. Su posición en la tabla periódica y la familia a la que pertenece son",
+    "options": [
+      "3.er período, grupo 16, calcógenos",
+      "3.er período, grupo 17, halógenos",
+      "5.º período, grupo 17, halógenos",
+      "3.er período, grupo 15, familia del nitrógeno"
+    ],
+    "explanation": "La capa de valencia es la de mayor n, la tercera, lo que indica el 3.er período; los electrones de valencia son 3s2 3p5, en total siete, característico del grupo 17 (halógenos). Cinco electrones de valencia serían del grupo 15. Cinco capas ocupadas indicarían el 5.º período, y hay solo tres. Seis electrones de valencia serían del grupo 16, y aquí son siete."
+  },
+  "432aba52-4854-c178-0df2-01f1ef677c3a": {
+    "prompt": "El calcio (Z = 20) es esencial para huesos y dientes. Entre los elementos siguientes, el que presenta propiedades químicas más parecidas a las del calcio, por pertenecer a la misma familia, es",
+    "options": [
+      "el potasio (Z = 19), vecino inmediato en la tabla, con un electrón de valencia",
+      "el argón (Z = 18), gas noble del período anterior, de capa de valencia completa",
+      "el estroncio (Z = 38), de la misma familia, con dos electrones en la capa de valencia",
+      "el escandio (Z = 21), vecino inmediato en la tabla, con tres electrones en la capa de valencia"
+    ],
+    "explanation": "Los elementos de la misma familia tienen el mismo número de electrones de valencia y propiedades semejantes: Ca (Z = 20) y Sr (Z = 38) pertenecen al grupo 2. El potasio, con un electrón de valencia, es un metal alcalino. El escandio es un metal de transición, de comportamiento diferente. El argón es un gas noble, químicamente casi inerte. La proximidad en el número atómico no define la semejanza química."
+  },
+  "5155e1a1-eda2-9abe-285a-ff116fe3f401": {
+    "prompt": "Las especies isoelectrónicas tienen el mismo número de electrones. El conjunto que reúne solo especies con la misma cantidad de electrones del gas noble neón (Z = 10) es",
+    "options": [
+      "Na+ (Z = 11), Cl- (Z = 17) y Mg2+ (Z = 12)",
+      "Li+ (Z = 3), Be2+ (Z = 4) y F- (Z = 9)",
+      "K+ (Z = 19), Ca2+ (Z = 20) y S2- (Z = 16)",
+      "Na+ (Z = 11), Mg2+ (Z = 12) y O2- (Z = 8)"
+    ],
+    "explanation": "Na+ tiene 11 − 1 = 10 electrones, Mg2+ tiene 12 − 2 = 10, y O2- tiene 8 + 2 = 10, los mismos que el neón. K+, Ca2+ y S2- tienen 18 electrones, como el argón. Li+ y Be2+ tienen 2 electrones, como el helio, y solo el F- tiene 10. En el último conjunto, el Cl- tiene 18 electrones y no 10."
+  },
+  "54a34f82-c69d-bfaf-1a49-ab670566153f": {
+    "prompt": "El ion Fe3+ está presente en minerales de hierro y en la herrumbre. El hierro tiene número atómico 26 y número másico 56. En el ion Fe3+, los números de protones, neutrones y electrones son, respectivamente,",
+    "options": [
+      "26, 26 y 23",
+      "23, 33 y 23",
+      "26, 30 y 29",
+      "26, 30 y 23"
+    ],
+    "explanation": "El número de protones es igual al número atómico, 26. Los neutrones son 56 − 26 = 30. El catión 3+ perdió tres electrones, quedando 26 − 3 = 23. Sumar tres electrones (29) trata al ion como anión. Dar 23 protones y 33 neutrones confunde la carga con un cambio del núcleo, que no ocurre en procesos químicos. Dar 26 neutrones usa el número atómico en lugar de la diferencia entre A y Z."
+  },
+  "56ad0d0e-97b4-55d4-fae5-856889e4c918": {
+    "prompt": "El ion aluminio, Al3+, tiene número atómico 13 y número másico 27. ¿Cuál es la suma del número de neutrones con el número de electrones de ese ion?",
+    "options": [
+      "30",
+      "23",
+      "24",
+      "27"
+    ],
+    "explanation": "El número de neutrones es A − Z = 27 − 13 = 14. El ion 3+ perdió tres electrones, luego tiene 13 − 3 = 10 electrones. La suma es 24. El valor 27 es el número másico, que suma protones y neutrones. El valor 30 considera que el ion ganó 3 electrones (16). El valor 23 usa Z como número de neutrones y suma 10 electrones."
+  },
+  "604d6329-31c3-aed2-1929-9c943cc2a551": {
+    "prompt": "Un átomo neutro de cloro (Cl) tiene número atómico 17 y número másico 35. ¿Cuántos neutrones posee?",
+    "options": [
+      "35",
+      "17",
+      "18",
+      "52"
+    ],
+    "explanation": "Resolución: n = A − Z = 35 − 17 = 18. El valor correcto es 18. Los demás valores provienen de errores comunes de razonamiento: 35 resulta de quien indicó el número másico como si fuera el de neutrones; 17 resulta de quien indicó el número de protones; 52 resulta de quien sumó número másico y número atómico. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "63016722-805c-f5da-ab87-0e679aec04c9": {
+    "prompt": "Un catión de hierro (Fe) con carga +3 tiene número atómico 26. ¿Cuántos electrones posee?",
+    "options": [
+      "23",
+      "3",
+      "29",
+      "26"
+    ],
+    "explanation": "Resolución: e⁻ = Z − carga = 26 − 3 = 23. El valor correcto es 23. Los demás valores provienen de errores comunes de razonamiento: 29 resulta de quien sumó la carga en lugar de restarla; 26 resulta de quien consideró el átomo neutro; 3 resulta de quien indicó la carga como si fuera el número de electrones. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "658f0d2b-b403-1985-32a1-03d3d7cf32a6": {
+    "prompt": "Un átomo neutro de aluminio (Al) tiene número atómico 13 y número másico 27. ¿Cuántos neutrones posee?",
+    "options": [
+      "27",
+      "14",
+      "13",
+      "40"
+    ],
+    "explanation": "Resolución: n = A − Z = 27 − 13 = 14. El valor correcto es 14. Los demás valores provienen de errores comunes de razonamiento: 27 resulta de quien indicó el número másico como si fuera el de neutrones; 13 resulta de quien indicó el número de protones; 40 resulta de quien sumó número másico y número atómico. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "6b13e45d-0d6d-9638-dd96-c693c4e0989e": {
+    "prompt": "Un átomo neutro de potasio (K) tiene número atómico 19 y número másico 39. ¿Cuántos neutrones posee?",
+    "options": [
+      "20",
+      "58",
+      "19",
+      "39"
+    ],
+    "explanation": "Resolución: n = A − Z = 39 − 19 = 20. El valor correcto es 20. Los demás valores provienen de errores comunes de razonamiento: 39 resulta de quien indicó el número másico como si fuera el de neutrones; 19 resulta de quien indicó el número de protones; 58 resulta de quien sumó número másico y número atómico. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "71cc5078-6eca-f5aa-8940-c7f501121ef5": {
+    "prompt": "Según el modelo de Bohr, el electrón solo puede ocupar ciertos niveles de energía en el átomo. Cuando un electrón pasa de un nivel más energético a uno menos energético, ocurre",
+    "options": [
+      "emisión de energía en forma de radiación, como la luz.",
+      "absorción de energía, y el electrón es arrancado del átomo.",
+      "transformación del electrón en un protón en el núcleo.",
+      "aumento de la masa del núcleo, pues el electrón es incorporado."
+    ],
+    "explanation": "Al saltar a un nivel de menor energía, el electrón libera la diferencia de energía, por ejemplo como luz de color característico; es el principio de las pruebas de llama y de los fuegos artificiales. La opción \"absorción de energía, y el electrón es arrancado del átomo\" describe el camino opuesto, subir de nivel exige absorción, y la ionización es algo más extremo. Las opciones sobre la transformación del electrón en protón y sobre el aumento de la masa del núcleo inventan transformaciones nucleares que no forman parte del modelo de Bohr."
+  },
+  "7390d41f-de3d-9093-3971-7e973721f132": {
+    "prompt": "Dalton propuso, a comienzos del siglo XIX, una teoría atómica basada en la idea de átomos como esferas macizas. Hoy se sabe que algunos de sus postulados necesitan revisión, pero uno de ellos sigue siendo válido. Se trata de que",
+    "options": [
+      "los átomos son esferas positivas con electrones incrustados en la superficie, como pasas",
+      "todos los átomos de un mismo elemento tienen exactamente la misma masa y las mismas propiedades",
+      "los átomos son indivisibles y no poseen partículas menores en su estructura interna",
+      "en las reacciones, los átomos se reordenan sin creación ni destrucción, conservando la masa"
+    ],
+    "explanation": "La idea de reordenamiento de átomos sin creación ni destrucción sigue siendo válida en las reacciones químicas, y explica la ley de Lavoisier. Los átomos de un mismo elemento pueden tener masas diferentes, los isótopos. El átomo es divisible, con protones, neutrones y electrones. La esfera positiva con electrones incrustados es el modelo de Thomson, y no de Dalton."
+  },
+  "7e846009-b0ff-36c4-eb9a-29c058cabcc5": {
+    "prompt": "Un catión de sodio (Na) con carga +1 tiene número atómico 11. ¿Cuántos electrones posee?",
+    "options": [
+      "1",
+      "12",
+      "10",
+      "11"
+    ],
+    "explanation": "Resolución: e⁻ = Z − carga = 11 − 1 = 10. El valor correcto es 10. Los demás valores provienen de errores comunes de razonamiento: 12 resulta de quien sumó la carga en lugar de restarla; 11 resulta de quien consideró el átomo neutro; 1 resulta de quien indicó la carga como si fuera el número de electrones. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "7ead8fff-8b5f-b01d-ca10-6d309f90cd82": {
+    "prompt": "A finales del siglo XIX, los tubos de rayos catódicos mostraron que el haz era desviado por campos eléctricos y magnéticos, y que la relación carga/masa de las partículas era la misma, cualquiera que fuera el gas o el metal del cátodo. Thomson concluyó que",
+    "options": [
+      "el átomo tiene un núcleo positivo y denso, alrededor del cual giran los electrones",
+      "existen partículas negativas, los electrones, que forman parte de todos los átomos",
+      "los electrones ocupan niveles de energía cuantizados, y el haz resulta de la emisión de fotones",
+      "el átomo es una esfera maciza e indivisible, y el haz está formado por átomos ionizados"
+    ],
+    "explanation": "La desviación del haz por campos muestra partículas cargadas, y la desviación hacia el polo positivo indica carga negativa. La misma razón carga/masa para materiales diferentes indica un constituyente universal de la materia, el electrón. La idea de átomo indivisible es de Dalton, y el experimento la contradice. El núcleo denso es conclusión de Rutherford. Los niveles cuantizados son de Bohr y no se derivan de ese experimento."
+  },
+  "8bb82fd5-1790-3a5d-8c31-1fa7049c13b8": {
+    "prompt": "Un átomo neutro de sodio (Na) tiene número atómico 11 y número másico 23. ¿Cuántos neutrones posee?",
+    "options": [
+      "23",
+      "11",
+      "34",
+      "12"
+    ],
+    "explanation": "Resolución: n = A − Z = 23 − 11 = 12. El valor correcto es 12. Los demás valores provienen de errores comunes de razonamiento: 23 resulta de quien indicó el número másico como si fuera el de neutrones; 11 resulta de quien indicó el número de protones; 34 resulta de quien sumó número másico y número atómico. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "8d0dbabf-eee5-e6c6-800b-c4653b74dc88": {
+    "prompt": "El radio-226 (Z = 88) emite una partícula alfa (núcleo de helio-4, con Z = 2) al transformarse en radón, gas radiactivo que puede acumularse en ambientes cerrados. El núcleo formado tiene número atómico y número másico iguales a",
+    "options": [
+      "Z = 89 y A = 226",
+      "Z = 86 y A = 224",
+      "Z = 84 y A = 222",
+      "Z = 86 y A = 222"
+    ],
+    "explanation": "La emisión alfa retira 2 protones y 4 unidades de masa: Z = 88 − 2 = 86 y A = 226 − 4 = 222. El par Z = 89 y A = 226 corresponde a la emisión beta, que aumenta Z en una unidad y mantiene A. Z = 86 y A = 224 resta solo 2 de la masa. Z = 84 y A = 222 resta 4 del número atómico, y la partícula alfa tiene apenas dos protones."
+  },
+  "a29894bb-f509-1e3f-bddf-a19ca750ceda": {
+    "prompt": "El modelo de Rutherford, con electrones girando alrededor de un núcleo, tenía una inconsistencia con la física clásica, que fue sorteada por el modelo de Bohr. Esa inconsistencia y la solución propuesta fueron",
+    "options": [
+      "los electrones no podrían tener masa; Bohr los trató como ondas de luz sin masa",
+      "el electrón acelerado debería irradiar y caer en el núcleo; Bohr propuso órbitas estacionarias sin emisión",
+      "el núcleo positivo repelería las partículas alfa; Bohr propuso electrones incrustados en la masa positiva",
+      "el átomo no podría ser neutro; Bohr agregó neutrones al núcleo para equilibrar las cargas"
+    ],
+    "explanation": "Según la física clásica, una carga en movimiento circular emite radiación y perdería energía, cayendo en espiral hasta el núcleo; Bohr postuló órbitas estacionarias, en las que el electrón no irradia, y emite o absorbe energía solo al cambiar de nivel. La neutralidad del átomo ya se explicaba por el número igual de protones y electrones. Los electrones incrustados son el modelo de Thomson. Los electrones tienen masa y no son ondas de luz."
+  },
+  "a2b20359-f22d-4cbb-6b4e-5cd0100832c7": {
+    "prompt": "Los elementos del tercer período de la tabla periódica (Na, Mg, Al, Si, P, S y Cl) tienen electrones de valencia en la misma capa. Entre ellos, el de mayor radio atómico es",
+    "options": [
+      "el cloro, pues tiene más electrones de valencia, lo que expande la corteza electrónica",
+      "el fósforo, pues la repulsión entre sus cinco electrones de valencia expande la corteza electrónica",
+      "el sodio, pues tiene la menor carga nuclear efectiva y atrae menos a la corteza electrónica",
+      "el magnesio, pues tiene la capa de valencia completa y más estable"
+    ],
+    "explanation": "En un período, el número de capas es el mismo y la carga nuclear efectiva crece de izquierda a derecha, contrayendo la corteza electrónica; así, el sodio, al inicio, tiene el mayor radio. El cloro tiene más electrones de valencia, pero la mayor carga nuclear los atrae más. La repulsión entre electrones de valencia del fósforo no supera la atracción nuclear. El magnesio no tiene la capa de valencia completa: tiene dos electrones en el subnivel 3s."
+  },
+  "b1a8edf2-b5e4-1963-0f5a-540fb21fb58a": {
+    "prompt": "Un catión de calcio (Ca) con carga +2 tiene número atómico 20. ¿Cuántos electrones posee?",
+    "options": [
+      "22",
+      "20",
+      "2",
+      "18"
+    ],
+    "explanation": "Resolución: e⁻ = Z − carga = 20 − 2 = 18. El valor correcto es 18. Los demás valores provienen de errores comunes de razonamiento: 22 resulta de quien sumó la carga en lugar de restarla; 20 resulta de quien consideró el átomo neutro; 2 resulta de quien indicó la carga como si fuera el número de electrones. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  }
+}

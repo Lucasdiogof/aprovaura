@@ -1,0 +1,1002 @@
+{
+ "b60d5bbf-6dee-3d15-d458-9921b82916b3": {
+  "prompt": "A 10 m ladder touches a vertical wall at a height of 8 m. How far from the wall is the foot of the ladder, in meters?",
+  "options": [
+   "6 m",
+   "18 m",
+   "12.81 m",
+   "2 m"
+  ],
+  "explanation": "Solution: d² = 10² − 8² = 36 → d = 6 m. The correct value is 6 m. The other values come from common reasoning errors: 2 m comes from someone who subtracted the measures instead of applying the Pythagorean theorem; 18 m comes from someone who added the measures instead of applying the Pythagorean theorem; 12.81 m comes from someone who added the squares instead of subtracting them. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "b614271c-350c-f0ec-713f-fd22d801f7c0": {
+  "prompt": "Two hikers leave the same camp along straight paths that form an angle of 60°. One walks 24 km and the other 35 km. What is the distance between them, in km?",
+  "options": [
+   "51.39 km",
+   "42.44 km",
+   "59 km",
+   "31 km"
+  ],
+  "explanation": "Solution: c² = 24² + 35² − 2·24·35·cos 60° = 576 + 1225 − 840 = 961; c = 31. The correct value is 31 km. The other values come from common reasoning errors: 51.39 km comes from someone who used the opposite sign on the cosine term (cos 60° has a positive sign); 42.44 km comes from someone who applied Pythagoras, as if the angle were 90°; 59 km comes from someone who added the two sides, ignoring the angle. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "b68a9375-8822-003f-2d8f-4d1b7e34681e": {
+  "prompt": "A 20 m ladder leans against a vertical wall, with its foot 12 m from the wall. At what height on the wall does the ladder touch it, in meters?",
+  "options": [
+   "32 m",
+   "23.32 m",
+   "16 m",
+   "8 m"
+  ],
+  "explanation": "Solution: h² = 20² − 12² = 256 → h = 16 m. The correct value is 16 m. The other values come from common reasoning errors: 8 m comes from someone who subtracted the measures instead of applying the Pythagorean theorem; 32 m comes from someone who added the measures instead of applying the Pythagorean theorem; 23.32 m comes from someone who added the squares instead of subtracting them (treated the ladder as a leg). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "ba13cc74-c756-0918-78b7-0f76df5b63f2": {
+  "prompt": "In a Cartesian plane, line r has equation 15x + 8y − 15 = 0; point P = (0, 4). What is the distance from P to r, in units?",
+  "options": [
+   "0.74 units",
+   "0.06 units",
+   "1 unit",
+   "17 units"
+  ],
+  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |15·(0) + 8·(4) + (-15)|/√(225 + 64) = 17/17 = 1.00. The correct value is 1 unit. The other values come from common reasoning errors: 17 units comes from someone who forgot to divide the absolute value by the square root of a² + b²; 0.74 units comes from someone who divided by a + b instead of √(a² + b²); 0.06 units comes from someone who divided by a² + b², without taking the root. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "ba8fc897-8e55-ee7e-3f83-6341f9b0af65": {
+  "prompt": "The perimeter of a rectangular lot is 56 m and its length exceeds its width by 4 m. What is the area of the lot, in m²?",
+  "options": [
+   "192 m²",
+   "112 m²",
+   "28 m²",
+   "196 m²"
+  ],
+  "explanation": "Solution: Width x and length x + 4: 2(2x + 4) = 56 → x = 12. Area = 12·16 = 192 m². The correct value is 192 m². The other values come from common reasoning errors: 196 m² comes from someone who treated the lot as a square with side equal to P/4; 112 m² comes from someone who multiplied the semiperimeter by the difference between the sides; 28 m² comes from someone who reported the sum of the sides (semiperimeter) instead of the area. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "bcba9ec1-5186-0d7f-08cc-c764f99bb5db": {
+  "prompt": "In a Cartesian plane, what is the distance between points A(5, 8) and B(9, 11)?",
+  "options": [
+   "7",
+   "25",
+   "4",
+   "5"
+  ],
+  "explanation": "Solution: d = √((9 − 5)² + (11 − 8)²) = √(16 + 9) = 5. The correct value is 5. The other values come from common reasoning errors: 7 comes from someone who added the coordinate differences, without applying Pythagoras; 25 comes from someone who forgot to take the square root; 4 comes from someone who took only the larger coordinate difference. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "bd060094-34d3-c874-8723-575ff24eb189": {
+  "prompt": "Two hikers leave the same camp along straight paths that form an angle of 60°. One walks 2 km and the other 2 km. What is the distance between them, in km?",
+  "options": [
+   "2.83 km",
+   "4 km",
+   "3.46 km",
+   "2 km"
+  ],
+  "explanation": "Solution: c² = 2² + 2² − 2·2·2·cos 60° = 4 + 4 − 4 = 4; c = 2. The correct value is 2 km. The other values come from common reasoning errors: 3.46 km comes from someone who used the opposite sign on the cosine term (cos 60° has a positive sign); 2.83 km comes from someone who applied Pythagoras, as if the angle were 90°; 4 km comes from someone who added the two sides, ignoring the angle. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "bf6c6d27-1451-4b7e-de9d-5ac956f4e3af": {
+  "prompt": "In a Cartesian plane, what is the distance between points A(6, 0) and B(18, 5)?",
+  "options": [
+   "169",
+   "17",
+   "13",
+   "12"
+  ],
+  "explanation": "Solution: d = √((18 − 6)² + (5 − 0)²) = √(144 + 25) = 13. The correct value is 13. The other values come from common reasoning errors: 17 comes from someone who added the coordinate differences, without applying Pythagoras; 169 comes from someone who forgot to take the square root; 12 comes from someone who took only the larger coordinate difference. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "bffcc291-34cb-0bea-43a9-e5da663a0a84": {
+  "prompt": "On a map with a scale of 1 unit = 1 km, a straight road has equation 4x + 3y − 8 = 0; a city is located at (-1, 8). What is the shortest distance from the city to the road, in km?",
+  "options": [
+   "0.48 km",
+   "12 km",
+   "1.71 km",
+   "2.40 km"
+  ],
+  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |4·(-1) + 3·(8) + (-8)|/√(16 + 9) = 12/5 = 2.40. The correct value is 2.40 km. The other values come from common reasoning errors: 12 km comes from someone who forgot to divide the absolute value by the square root of a² + b²; 1.71 km comes from someone who divided by a + b instead of √(a² + b²); 0.48 km comes from someone who divided by a² + b², without taking the root. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "c1655c26-3f92-5618-b993-e98df2370f4a": {
+  "prompt": "On a map with a scale of 1 unit = 1 km, a straight road has equation 8x + 15y + 16 = 0; a city is located at (-2, 3). What is the shortest distance from the city to the road, in km?",
+  "options": [
+   "45 km",
+   "0.16 km",
+   "2.65 km",
+   "1.96 km"
+  ],
+  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(-2) + 15·(3) + (16)|/√(64 + 225) = 45/17 = 2.65. The correct value is 2.65 km. The other values come from common reasoning errors: 45 km comes from someone who forgot to divide the absolute value by the square root of a² + b²; 1.96 km comes from someone who divided by a + b instead of √(a² + b²); 0.16 km comes from someone who divided by a² + b², without taking the root. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "c19a17f5-8c9c-8ee0-d552-e7cdbf9ad9a2": {
+  "prompt": "In a Cartesian plane, line r has equation 4x + 3y − 14 = 0; point P = (-6, 7). What is the distance from P to r, in units?",
+  "options": [
+   "2.43 units",
+   "3.40 units",
+   "17 units",
+   "0.68 units"
+  ],
+  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |4·(-6) + 3·(7) + (-14)|/√(16 + 9) = 17/5 = 3.40. The correct value is 3.40 units. The other values come from common reasoning errors: 17 units comes from someone who forgot to divide the absolute value by the square root of a² + b²; 2.43 units comes from someone who divided by a + b instead of √(a² + b²); 0.68 units comes from someone who divided by a² + b², without taking the root. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "c27fdbfa-a041-6740-5897-c2087b51d34d": {
+  "prompt": "Two hikers leave the same camp along straight paths that form an angle of 60°. One walks 48 km and the other 70 km. What is the distance between them, in km?",
+  "options": [
+   "118 km",
+   "62 km",
+   "84.88 km",
+   "102.78 km"
+  ],
+  "explanation": "Solution: c² = 48² + 70² − 2·48·70·cos 60° = 2304 + 4900 − 3360 = 3844; c = 62. The correct value is 62 km. The other values come from common reasoning errors: 102.78 km comes from someone who used the opposite sign on the cosine term (cos 60° has a positive sign); 84.88 km comes from someone who applied Pythagoras, as if the angle were 90°; 118 km comes from someone who added the two sides, ignoring the angle. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "c4ae6724-dd82-0314-212b-02221b536305": {
+  "prompt": "A regular hexagon has a side of 4 cm. What is its area?",
+  "options": [
+   "12√3 cm²",
+   "96 cm²",
+   "24√3 cm²",
+   "48√3 cm²"
+  ],
+  "explanation": "The regular hexagon decomposes into 6 equilateral triangles with side 4, each with area L²√3/4 = 4√3. Hence the total area is 6·4√3 = 24√3 cm². The value 48√3 uses L²√3/2 for each triangle, doubling the area of each one. The value 96 uses 6·L², treating each piece as a square with side 4. The value 12√3 considers only three triangles, half of the hexagon."
+ },
+ "c4b4c9e0-39e7-9732-5807-48bb1499ae19": {
+  "prompt": "What is the slope of the line that passes through points A(3, 2) and B(9, 10)?",
+  "options": [
+   "14.00",
+   "0.75",
+   "1.33",
+   "2.00"
+  ],
+  "explanation": "Solution: m = Δy/Δx = 8/6 = 1.33. The correct value is 1.33. The other values come from common reasoning errors: 0.75 comes from someone who inverted the ratio (Δx/Δy); 2.00 comes from someone who subtracted the differences instead of dividing; 14.00 comes from someone who added the differences instead of dividing. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "c5058406-f46e-dddd-15aa-8ac996ed7d71": {
+  "prompt": "A flower bed is shaped like a trapezoid with bases of 14 m and 6 m and a height of 8 m. What is the area of the flower bed, in m²?",
+  "options": [
+   "80 m²",
+   "18 m²",
+   "160 m²",
+   "336 m²"
+  ],
+  "explanation": "Solution: A = (B + b)·h/2 = (14 + 6)·8/2 = 80 m². The correct value is 80 m². The other values come from common reasoning errors: 160 m² comes from someone who forgot to divide by 2; 336 m² comes from someone who multiplied the bases instead of adding them; 18 m² comes from someone who added the average of the bases to the height instead of multiplying. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "c55c1653-014b-edc2-8616-9dd2b98f3278": {
+  "prompt": "In a Cartesian plane, what is the distance between points A(6, 9) and B(15, 21)?",
+  "options": [
+   "225",
+   "12",
+   "15",
+   "21"
+  ],
+  "explanation": "Solution: d = √((15 − 6)² + (21 − 9)²) = √(81 + 144) = 15. The correct value is 15. The other values come from common reasoning errors: 21 comes from someone who added the coordinate differences, without applying Pythagoras; 225 comes from someone who forgot to take the square root; 12 comes from someone who took only the larger coordinate difference. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "c625a605-9cc4-6f5e-6ea5-8d82ded54129": {
+  "prompt": "In a Cartesian plane (units in meters), a straight fence has equation 8x + 15y + 7 = 0; a post is fixed at (7, -5). What is the shortest distance from the post to the fence, in meters?",
+  "options": [
+   "0.04 m",
+   "12 m",
+   "0.52 m",
+   "0.71 m"
+  ],
+  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(7) + 15·(-5) + (7)|/√(64 + 225) = 12/17 = 0.71. The correct value is 0.71 m. The other values come from common reasoning errors: 12 m comes from someone who forgot to divide the absolute value by the square root of a² + b²; 0.52 m comes from someone who divided by a + b instead of √(a² + b²); 0.04 m comes from someone who divided by a² + b², without taking the root. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "c7acd371-6754-143d-91a1-3601b6f33c94": {
+  "prompt": "In a Cartesian plane, line r has equation 4x + 3y − 15 = 0; point P = (-1, -1). What is the distance from P to r, in units?",
+  "options": [
+   "4.40 units",
+   "3.14 units",
+   "22 units",
+   "0.88 units"
+  ],
+  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |4·(-1) + 3·(-1) + (-15)|/√(16 + 9) = 22/5 = 4.40. The correct value is 4.40 units. The other values come from common reasoning errors: 22 units comes from someone who forgot to divide the absolute value by the square root of a² + b²; 3.14 units comes from someone who divided by a + b instead of √(a² + b²); 0.88 units comes from someone who divided by a² + b², without taking the root. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "c80d1882-26c9-1c45-637d-7db267a1a6ca": {
+  "prompt": "A 6.5 m ladder leans against a vertical wall, with its base 2.5 m from the wall. At what height on the wall does the ladder touch it?",
+  "options": [
+   "4 m",
+   "9 m",
+   "6 m",
+   "6.96 m"
+  ],
+  "explanation": "The ladder, the wall and the ground form a right triangle with hypotenuse 6.5. By the Pythagorean theorem, h² = 6.5² − 2.5² = 42.25 − 6.25 = 36, so h = 6 m. The value 4 subtracts the lengths instead of using squares. The value 6.96 adds the squares, treating the ladder as a leg. The value 9 adds the lengths."
+ },
+ "c8188cd0-e4cc-ea39-9445-6406cd82cc38": {
+  "prompt": "On a map with a scale of 1 unit = 1 km, a straight road has equation 4x + 3y − 7 = 0; a city is located at (5, 2). What is the shortest distance from the city to the road, in km?",
+  "options": [
+   "19 km",
+   "0.76 km",
+   "3.80 km",
+   "2.71 km"
+  ],
+  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |4·(5) + 3·(2) + (-7)|/√(16 + 9) = 19/5 = 3.80. The correct value is 3.80 km. The other values come from common reasoning errors: 19 km comes from someone who forgot to divide the absolute value by the square root of a² + b²; 2.71 km comes from someone who divided by a + b instead of √(a² + b²); 0.76 km comes from someone who divided by a² + b², without taking the root. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "cad6d726-5364-1297-671a-4a4c6babecbe": {
+  "prompt": "Two hikers leave the same camp along straight paths that form an angle of 60°. One walks 16 km and the other 10 km. What is the distance between them, in km?",
+  "options": [
+   "14 km",
+   "22.72 km",
+   "18.87 km",
+   "26 km"
+  ],
+  "explanation": "Solution: c² = 16² + 10² − 2·16·10·cos 60° = 256 + 100 − 160 = 196; c = 14. The correct value is 14 km. The other values come from common reasoning errors: 22.72 km comes from someone who used the opposite sign on the cosine term (cos 60° has a positive sign); 18.87 km comes from someone who applied Pythagoras, as if the angle were 90°; 26 km comes from someone who added the two sides, ignoring the angle. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "d0bcbc40-aa7e-3666-95eb-a7e7efc91f55": {
+  "prompt": "A 6 m ladder leans against a wall, making a 30° angle with the ground. At what height on the wall does the ladder touch it?",
+  "options": [
+   "12.0 m",
+   "3.0 m",
+   "5.2 m",
+   "3.5 m"
+  ],
+  "explanation": "The height is the leg opposite the 30° angle, and the ladder is the hypotenuse: h = 6 · sin 30° = 6 · 1/2 = 3 m. Why the others are wrong: 5.2 m uses the cosine, which gives the horizontal distance from the base to the wall; 3.5 m uses the tangent, which relates the legs and not the hypotenuse; 12.0 m divides by the sine instead of multiplying."
+ },
+ "d148106a-b993-045d-f695-321568b2c5f5": {
+  "prompt": "In a Cartesian plane, what is the distance between points A(3, 7) and B(12, 19)?",
+  "options": [
+   "225",
+   "12",
+   "15",
+   "21"
+  ],
+  "explanation": "Solution: d = √((12 − 3)² + (19 − 7)²) = √(81 + 144) = 15. The correct value is 15. The other values come from common reasoning errors: 21 comes from someone who added the coordinate differences, without applying Pythagoras; 225 comes from someone who forgot to take the square root; 12 comes from someone who took only the larger coordinate difference. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "d2cfdae9-97b5-e12a-1b75-9c3cf5e32a29": {
+  "prompt": "What is the slope of the line that passes through points A(8, 5) and B(13, 17)?",
+  "options": [
+   "2.40",
+   "0.42",
+   "7.00",
+   "17.00"
+  ],
+  "explanation": "Solution: m = Δy/Δx = 12/5 = 2.40. The correct value is 2.40. The other values come from common reasoning errors: 0.42 comes from someone who inverted the ratio (Δx/Δy); 7.00 comes from someone who subtracted the differences instead of dividing; 17.00 comes from someone who added the differences instead of dividing. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "d42c9556-868c-eac3-bba8-7e52cf546b04": {
+  "prompt": "A ramp 12 m long makes a 30° angle with the ground. What height does it reach, in meters? (sin 30° = 0.5)",
+  "options": [
+   "10.44 m",
+   "12.50 m",
+   "24 m",
+   "6 m"
+  ],
+  "explanation": "Solution: height = 12·sin 30° = 12·0.5 = 6 m. The correct value is 6 m. The other values come from common reasoning errors: 10.44 m comes from someone who used the cosine of 30° (0.87) instead of the sine; 24 m comes from someone who divided the length by sin 30° instead of multiplying; 12.50 m comes from someone who added the sine value to the length. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "d45356c2-9a90-e0b2-3c0b-569c4dbcac34": {
+  "prompt": "What is the x-coordinate of the midpoint of the segment with endpoints A(6, 8) and B(9, 12)?",
+  "options": [
+   "7.50",
+   "10",
+   "3",
+   "15"
+  ],
+  "explanation": "Solution: xₘ = (6 + 9)/2 = 7.50. The correct value is 7.50. The other values come from common reasoning errors: 15 comes from someone who added the x-coordinates without dividing by 2; 3 comes from someone who reported the difference between the x-coordinates; 10 comes from someone who computed the y-coordinate of the midpoint. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "d569161a-23a9-1d7e-067c-5257491b5365": {
+  "prompt": "On a map with a scale of 1 unit = 1 km, a straight road has equation 8x + 6y + 10 = 0; a city is located at (-2, 0). What is the shortest distance from the city to the road, in km?",
+  "options": [
+   "6 km",
+   "0.06 km",
+   "0.60 km",
+   "0.43 km"
+  ],
+  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(-2) + 6·(0) + (10)|/√(64 + 36) = 6/10 = 0.60. The correct value is 0.60 km. The other values come from common reasoning errors: 6 km comes from someone who forgot to divide the absolute value by the square root of a² + b²; 0.43 km comes from someone who divided by a + b instead of √(a² + b²); 0.06 km comes from someone who divided by a² + b², without taking the root. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "d85211df-c6ea-75a9-3d30-e2dda15bd2c3": {
+  "prompt": "A cylindrical tank has a base radius of 2 m and a height of 3 m. Taking π = 3.14, what is the capacity of the tank, in liters? (1 m³ = 1,000 L)",
+  "options": [
+   "3768 L",
+   "12,560 L",
+   "150,720 L",
+   "37,680 L"
+  ],
+  "explanation": "The volume of the cylinder is V = π r² h = 3.14 · 2² · 3 = 37.68 m³, which gives 37,680 liters. The value 12,560 L forgets the height, computing only the area of the base. The value 150,720 L uses the diameter (4 m) in place of the radius. The value 3,768 L gets the unit conversion wrong, multiplying by 100 instead of 1,000."
+ },
+ "d89fd99e-2b62-cffc-86f5-4b3e3e12f27a": {
+  "prompt": "A ramp 30 m long makes a 30° angle with the ground. Given: sin 30° = 0.5 and cos 30° = 0.87. What horizontal distance does the ramp cover, in meters?",
+  "options": [
+   "26.10 m",
+   "30 m",
+   "15 m",
+   "34.48 m"
+  ],
+  "explanation": "Solution: distance = c·cos 30° = 30·0.87 = 26.10 m. The correct value is 26.10 m. The other values come from common reasoning errors: 15 m comes from someone who swapped sine for cosine; 34.48 m comes from someone who divided the length by the trigonometric ratio instead of multiplying; 30 m comes from someone who took the length of the ramp as the requested measure. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "d982fd51-d9fd-3e2e-ff3f-11df02131dfe": {
+  "prompt": "Two ships leave the same port on straight routes that form an angle of 60° with each other. After a few hours, they are 8 km and 15 km from the port. What is the distance between them, in km?",
+  "options": [
+   "20.22 km",
+   "13 km",
+   "23 km",
+   "17 km"
+  ],
+  "explanation": "Solution: c² = 8² + 15² − 2·8·15·cos 60° = 64 + 225 − 120 = 169; c = 13. The correct value is 13 km. The other values come from common reasoning errors: 20.22 km comes from someone who used the opposite sign on the cosine term (cos 60° has a positive sign); 17 km comes from someone who applied Pythagoras, as if the angle were 90°; 23 km comes from someone who added the two sides, ignoring the angle. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "d9b38d65-dd75-37c2-98c6-791217b5ef94": {
+  "prompt": "In a Cartesian plane (units in meters), a straight fence has equation 8x + 15y + 12 = 0; a post is fixed at (-1, 8). What is the shortest distance from the post to the fence, in meters?",
+  "options": [
+   "0.43 m",
+   "5.39 m",
+   "7.29 m",
+   "124 m"
+  ],
+  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(-1) + 15·(8) + (12)|/√(64 + 225) = 124/17 = 7.29. The correct value is 7.29 m. The other values come from common reasoning errors: 124 m comes from someone who forgot to divide the absolute value by the square root of a² + b²; 5.39 m comes from someone who divided by a + b instead of √(a² + b²); 0.43 m comes from someone who divided by a² + b², without taking the root. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "dbd6626e-12ea-9afe-e1c8-e7a2ceab1b65": {
+  "prompt": "A 17 m ladder touches a vertical wall at a height of 15 m. How far from the wall is the foot of the ladder, in meters?",
+  "options": [
+   "22.67 m",
+   "8 m",
+   "32 m",
+   "2 m"
+  ],
+  "explanation": "Solution: d² = 17² − 15² = 64 → d = 8 m. The correct value is 8 m. The other values come from common reasoning errors: 2 m comes from someone who subtracted the measures instead of applying the Pythagorean theorem; 32 m comes from someone who added the measures instead of applying the Pythagorean theorem; 22.67 m comes from someone who added the squares instead of subtracting them. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "dc74cc92-def2-9db3-80d1-f5e870dc7b61": {
+  "prompt": "What is the x-coordinate of the midpoint of the segment with endpoints A(7, 1) and B(11, 4)?",
+  "options": [
+   "2.50",
+   "18",
+   "4",
+   "9"
+  ],
+  "explanation": "Solution: xₘ = (7 + 11)/2 = 9. The correct value is 9. The other values come from common reasoning errors: 18 comes from someone who added the x-coordinates without dividing by 2; 4 comes from someone who reported the difference between the x-coordinates; 2.50 comes from someone who computed the y-coordinate of the midpoint. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "df448b4a-d57f-6928-368b-7229c32f3614": {
+  "prompt": "In a Cartesian plane (units in meters), a straight fence has equation 5x + 12y − 15 = 0; a post is fixed at (1, 3). What is the shortest distance from the post to the fence, in meters?",
+  "options": [
+   "0.15 m",
+   "26 m",
+   "1.53 m",
+   "2 m"
+  ],
+  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |5·(1) + 12·(3) + (-15)|/√(25 + 144) = 26/13 = 2.00. The correct value is 2 m. The other values come from common reasoning errors: 26 m comes from someone who forgot to divide the absolute value by the square root of a² + b²; 1.53 m comes from someone who divided by a + b instead of √(a² + b²); 0.15 m comes from someone who divided by a² + b², without taking the root. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "e05a7ffd-1bfe-41f7-74b7-6d8fa9a68d27": {
+  "prompt": "The circle x² + y² − 6x + 4y − 12 = 0 is cut by the line 3x + 4y + 14 = 0, forming a chord. What is the length of this chord?",
+  "options": [
+   "6",
+   "10",
+   "4",
+   "8"
+  ],
+  "explanation": "Completing the squares: (x − 3)² + (y + 2)² = 25, center (3, −2) and radius 5. The distance from the center to the line is |9 − 8 + 14|/5 = 3. Half of the chord is √(5² − 3²) = 4, so the chord measures 8. The value 4 is only half of the chord; 10 is the diameter; 6 is twice the distance from the center to the line, unrelated to the chord."
+ },
+ "e0e28c87-11c0-7daa-9df2-0f385f113158": {
+  "prompt": "A 17 m ladder leans against a vertical wall, with its foot 8 m from the wall. At what height on the wall does the ladder touch it, in meters?",
+  "options": [
+   "25 m",
+   "18.79 m",
+   "15 m",
+   "9 m"
+  ],
+  "explanation": "Solution: h² = 17² − 8² = 225 → h = 15 m. The correct value is 15 m. The other values come from common reasoning errors: 9 m comes from someone who subtracted the measures instead of applying the Pythagorean theorem; 25 m comes from someone who added the measures instead of applying the Pythagorean theorem; 18.79 m comes from someone who added the squares instead of subtracting them (treated the ladder as a leg). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "e4460f42-12d9-f015-8c6b-dcad522dd9ef": {
+  "prompt": "In a Cartesian plane, line r has equation 3x + 4y + 6 = 0; point P = (5, 0). What is the distance from P to r, in units?",
+  "options": [
+   "3 units",
+   "4.20 units",
+   "0.84 units",
+   "21 units"
+  ],
+  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |3·(5) + 4·(0) + (6)|/√(9 + 16) = 21/5 = 4.20. The correct value is 4.20 units. The other values come from common reasoning errors: 21 units comes from someone who forgot to divide the absolute value by the square root of a² + b²; 3 units comes from someone who divided by a + b instead of √(a² + b²); 0.84 units comes from someone who divided by a² + b², without taking the root. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "e6918b96-7246-9814-c458-812dd607743a": {
+  "prompt": "A right triangle has legs of 9 cm and 12 cm. What is the length of the altitude to the hypotenuse?",
+  "options": [
+   "5.4 cm",
+   "10.5 cm",
+   "7.5 cm",
+   "7.2 cm"
+  ],
+  "explanation": "The hypotenuse measures √(81 + 144) = 15 cm. Equating two expressions for the area: (9·12)/2 = (15·h)/2, so h = 108/15 = 7.2 cm. Why the others are wrong: 7.5 cm is the median to the hypotenuse (half of it), which does not coincide with the altitude; 10.5 cm takes the arithmetic mean of the legs; 5.4 cm is the projection of the 9 cm leg onto the hypotenuse, not the altitude."
+ },
+ "e7978cb3-008f-4201-6992-c1698afcfa23": {
+  "prompt": "On a map with a scale of 1 unit = 1 km, a straight road has equation 6x + 8y + 9 = 0; a city is located at (4, -2). What is the shortest distance from the city to the road, in km?",
+  "options": [
+   "0.17 km",
+   "17 km",
+   "1.21 km",
+   "1.70 km"
+  ],
+  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |6·(4) + 8·(-2) + (9)|/√(36 + 64) = 17/10 = 1.70. The correct value is 1.70 km. The other values come from common reasoning errors: 17 km comes from someone who forgot to divide the absolute value by the square root of a² + b²; 1.21 km comes from someone who divided by a + b instead of √(a² + b²); 0.17 km comes from someone who divided by a² + b², without taking the root. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "e8132be2-abfe-6b0c-e461-25bbf91ff653": {
+  "prompt": "A right circular cone has a base radius of 3 cm and a height of 4 cm. What is its total surface area?",
+  "options": [
+   "24π cm²",
+   "15π cm²",
+   "9π cm²",
+   "21π cm²"
+  ],
+  "explanation": "The slant height is g = √(3² + 4²) = 5 cm. The total area is the base plus the lateral area: πr² + πrg = π·3·(3 + 5) = 24π cm². Why the others are wrong: 15π cm² is only the lateral area, without the base; 21π cm² uses the height in place of the slant height; 9π cm² is only the area of the base."
+ },
+ "e8425bfb-b061-81ce-fce1-715cd58415ea": {
+  "prompt": "A 5 m ladder leans against a vertical wall, with its foot 3 m from the wall. At what height on the wall does the ladder touch it, in meters?",
+  "options": [
+   "2 m",
+   "8 m",
+   "4 m",
+   "5.83 m"
+  ],
+  "explanation": "Solution: h² = 5² − 3² = 16 → h = 4 m. The correct value is 4 m. The other values come from common reasoning errors: 2 m comes from someone who subtracted the measures instead of applying the Pythagorean theorem; 8 m comes from someone who added the measures instead of applying the Pythagorean theorem; 5.83 m comes from someone who added the squares instead of subtracting them (treated the ladder as a leg). Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "ea1559d3-b088-599f-4465-58c0f5d94409": {
+  "prompt": "In a Cartesian plane, line r has equation 5x + 12y + 15 = 0; point P = (6, -3). What is the distance from P to r, in units?",
+  "options": [
+   "0.53 units",
+   "9 units",
+   "0.05 units",
+   "0.69 units"
+  ],
+  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |5·(6) + 12·(-3) + (15)|/√(25 + 144) = 9/13 = 0.69. The correct value is 0.69 units. The other values come from common reasoning errors: 9 units comes from someone who forgot to divide the absolute value by the square root of a² + b²; 0.53 units comes from someone who divided by a + b instead of √(a² + b²); 0.05 units comes from someone who divided by a² + b², without taking the root. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "eb51c169-8b57-1331-2614-5973c1956afe": {
+  "prompt": "What is the x-coordinate of the midpoint of the segment with endpoints A(5, 3) and B(9, 6)?",
+  "options": [
+   "4",
+   "14",
+   "4.50",
+   "7"
+  ],
+  "explanation": "Solution: xₘ = (5 + 9)/2 = 7. The correct value is 7. The other values come from common reasoning errors: 14 comes from someone who added the x-coordinates without dividing by 2; 4 comes from someone who reported the difference between the x-coordinates; 4.50 comes from someone who computed the y-coordinate of the midpoint. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "ef1b9d6d-efbf-27ec-ef14-62d17116ea0e": {
+  "prompt": "What is the area of a regular hexagon with a side of 4 cm?",
+  "options": [
+   "48√3 cm²",
+   "96 cm²",
+   "4√3 cm²",
+   "24√3 cm²"
+  ],
+  "explanation": "The regular hexagon is divided into 6 equilateral triangles with side 4. Each has area (4²·√3)/4 = 4√3. Total area: 6 · 4√3 = 24√3 cm² (≈ 41.6 cm²). Why the others are wrong: 48√3 cm² uses √3/2 instead of √3/4 in the area of the equilateral triangle; 96 cm² multiplies 6 by 4², forgetting the √3/4 factor of the equilateral triangle; 4√3 cm² is the area of a single equilateral triangle, not of the whole hexagon."
+ },
+ "f01fdf3d-da46-0e67-1f13-34ca2344d33e": {
+  "prompt": "In a Cartesian plane (units in meters), a straight fence has equation 5x + 12y + 11 = 0; a post is fixed at (-3, 0). What is the shortest distance from the post to the fence, in meters?",
+  "options": [
+   "4 m",
+   "0.02 m",
+   "0.24 m",
+   "0.31 m"
+  ],
+  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |5·(-3) + 12·(0) + (11)|/√(25 + 144) = 4/13 = 0.31. The correct value is 0.31 m. The other values come from common reasoning errors: 4 m comes from someone who forgot to divide the absolute value by the square root of a² + b²; 0.24 m comes from someone who divided by a + b instead of √(a² + b²); 0.02 m comes from someone who divided by a² + b², without taking the root. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "f12a70c0-9605-78e6-1b2e-52eafcdd8978": {
+  "prompt": "On a map with a scale of 1 unit = 1 km, a straight road has equation 6x + 8y + 14 = 0; a city is located at (0, -5). What is the shortest distance from the city to the road, in km?",
+  "options": [
+   "1.86 km",
+   "26 km",
+   "0.26 km",
+   "2.60 km"
+  ],
+  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |6·(0) + 8·(-5) + (14)|/√(36 + 64) = 26/10 = 2.60. The correct value is 2.60 km. The other values come from common reasoning errors: 26 km comes from someone who forgot to divide the absolute value by the square root of a² + b²; 1.86 km comes from someone who divided by a + b instead of √(a² + b²); 0.26 km comes from someone who divided by a² + b², without taking the root. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "f23fb03f-84ea-2b40-92e0-c661a6fccc3a": {
+  "prompt": "A water tank is shaped like a rectangular box 3 m long, 3 m wide and 3 m high. How many liters of water does it hold when full? (1 m³ = 1,000 L)",
+  "options": [
+   "27,000 L",
+   "2,700 L",
+   "27 L",
+   "54,000 L"
+  ],
+  "explanation": "Solution: V = 3·3·3 = 27 m³ = 27,000 L. The correct value is 27,000 L. The other values come from common reasoning errors: 27 L comes from someone who gave the volume in m³, without converting to liters; 54,000 L comes from someone who calculated the surface area instead of the volume; 2,700 L comes from someone who converted m³ to liters by multiplying by 100. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "f48d2644-61e3-6199-0d4e-dd8493ae4a13": {
+  "prompt": "In a Cartesian plane, line r has equation 8x + 15y + 4 = 0; point P = (3, -3). What is the distance from P to r, in units?",
+  "options": [
+   "17 units",
+   "1 unit",
+   "0.06 units",
+   "0.74 units"
+  ],
+  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(3) + 15·(-3) + (4)|/√(64 + 225) = 17/17 = 1.00. The correct value is 1 unit. The other values come from common reasoning errors: 17 units comes from someone who forgot to divide the absolute value by the square root of a² + b²; 0.74 units comes from someone who divided by a + b instead of √(a² + b²); 0.06 units comes from someone who divided by a² + b², without taking the root. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "f59dccb4-6ca9-786b-444e-04a6a4322819": {
+  "prompt": "In a Cartesian plane, line r has equation 3x + 4y − 20 = 0; point P = (7, -2). What is the distance from P to r, in units?",
+  "options": [
+   "7 units",
+   "1 unit",
+   "0.28 units",
+   "1.40 units"
+  ],
+  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |3·(7) + 4·(-2) + (-20)|/√(9 + 16) = 7/5 = 1.40. The correct value is 1.40 units. The other values come from common reasoning errors: 7 units comes from someone who forgot to divide the absolute value by the square root of a² + b²; 1 unit comes from someone who divided by a + b instead of √(a² + b²); 0.28 units comes from someone who divided by a² + b², without taking the root. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "f59eb229-b74f-13a5-a346-2892eef29cd4": {
+  "prompt": "Two hikers leave the same camp along straight paths that form an angle of 120°. One walks 10 km and the other 32 km. What is the distance between them, in km?",
+  "options": [
+   "28.35 km",
+   "33.53 km",
+   "38 km",
+   "42 km"
+  ],
+  "explanation": "Solution: c² = 10² + 32² − 2·10·32·cos 120° = 100 + 1024 + 320 = 1444; c = 38. The correct value is 38 km. The other values come from common reasoning errors: 28.35 km comes from someone who used the opposite sign on the cosine term (cos 120° has a negative sign); 33.53 km comes from someone who applied Pythagoras, as if the angle were 90°; 42 km comes from someone who added the two sides, ignoring the angle. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "f5f969b0-39d5-4cde-5951-841dcc4c75ab": {
+  "prompt": "Two ships leave the same port on straight routes that form an angle of 120° with each other. After a few hours, they are 70 km and 26 km from the port. What is the distance between them, in km?",
+  "options": [
+   "61.29 km",
+   "86 km",
+   "96 km",
+   "74.67 km"
+  ],
+  "explanation": "Solution: c² = 70² + 26² − 2·70·26·cos 120° = 4900 + 676 + 1820 = 7396; c = 86. The correct value is 86 km. The other values come from common reasoning errors: 61.29 km comes from someone who used the opposite sign on the cosine term (cos 120° has a negative sign); 74.67 km comes from someone who applied Pythagoras, as if the angle were 90°; 96 km comes from someone who added the two sides, ignoring the angle. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "f82e1a80-8aad-88ec-489d-754b9915ac61": {
+  "prompt": "What is the x-coordinate of the midpoint of the segment with endpoints A(9, 9) and B(18, 21)?",
+  "options": [
+   "13.50",
+   "27",
+   "9",
+   "15"
+  ],
+  "explanation": "Solution: xₘ = (9 + 18)/2 = 13.50. The correct value is 13.50. The other values come from common reasoning errors: 27 comes from someone who added the x-coordinates without dividing by 2; 9 comes from someone who reported the difference between the x-coordinates; 15 comes from someone who computed the y-coordinate of the midpoint. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "f9f305aa-45b1-9977-f329-e64806d06a29": {
+  "prompt": "Two hikers leave the same camp along straight paths that form an angle of 120°. One walks 11 km and the other 24 km. What is the distance between them, in km?",
+  "options": [
+   "35 km",
+   "26.40 km",
+   "31 km",
+   "20.81 km"
+  ],
+  "explanation": "Solution: c² = 11² + 24² − 2·11·24·cos 120° = 121 + 576 + 264 = 961; c = 31. The correct value is 31 km. The other values come from common reasoning errors: 20.81 km comes from someone who used the opposite sign on the cosine term (cos 120° has a negative sign); 26.40 km comes from someone who applied Pythagoras, as if the angle were 90°; 35 km comes from someone who added the two sides, ignoring the angle. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "fbd27755-b0bd-ade3-4da7-297774cf2def": {
+  "prompt": "In a Cartesian plane, line r has equation 3x + 4y + 15 = 0; point P = (-4, 5). What is the distance from P to r, in units?",
+  "options": [
+   "3.29 units",
+   "23 units",
+   "0.92 units",
+   "4.60 units"
+  ],
+  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |3·(-4) + 4·(5) + (15)|/√(9 + 16) = 23/5 = 4.60. The correct value is 4.60 units. The other values come from common reasoning errors: 23 units comes from someone who forgot to divide the absolute value by the square root of a² + b²; 3.29 units comes from someone who divided by a + b instead of √(a² + b²); 0.92 units comes from someone who divided by a² + b², without taking the root. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "fc8e0554-30c7-6a3b-47b4-e32f1b2dd788": {
+  "prompt": "A 5 m ladder leans against a wall and makes a 30° angle with the ground. Taking sin 30° = 0.5, cos 30° ≈ 0.87 and tan 30° ≈ 0.58, at what height on the wall, in meters, is the top of the ladder?",
+  "options": [
+   "2.50 m",
+   "4.35 m",
+   "10.00 m",
+   "2.90 m"
+  ],
+  "explanation": "The height is the leg opposite the angle: h = 5·sin 30° = 2.5 m. Always check the unit and the interpretation of the statement before choosing. Why the others are wrong: 4.35 m uses the cosine, which gives the distance from the base of the ladder to the wall; 2.90 m uses the tangent, which relates the legs, not the hypotenuse; 10.00 m divides 5 by the sine, inverting the relation."
+ },
+ "ff097a40-66a3-7d0c-aebc-75b84bb298f3": {
+  "prompt": "On a map with a scale of 1 unit = 1 km, a straight road has equation 5x + 12y − 2 = 0; a city is located at (-2, -6). What is the shortest distance from the city to the road, in km?",
+  "options": [
+   "84 km",
+   "0.50 km",
+   "6.46 km",
+   "4.94 km"
+  ],
+  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |5·(-2) + 12·(-6) + (-2)|/√(25 + 144) = 84/13 = 6.46. The correct value is 6.46 km. The other values come from common reasoning errors: 84 km comes from someone who forgot to divide the absolute value by the square root of a² + b²; 4.94 km comes from someone who divided by a + b instead of √(a² + b²); 0.50 km comes from someone who divided by a² + b², without taking the root. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "ff76c6af-8490-4aa6-ae72-a8192c552821": {
+  "prompt": "In a Cartesian plane, what is the distance between points A(2, 5) and B(10, 20)?",
+  "options": [
+   "23",
+   "289",
+   "17",
+   "15"
+  ],
+  "explanation": "Solution: d = √((10 − 2)² + (20 − 5)²) = √(64 + 225) = 17. The correct value is 17. The other values come from common reasoning errors: 23 comes from someone who added the coordinate differences, without applying Pythagoras; 289 comes from someone who forgot to take the square root; 15 comes from someone who took only the larger coordinate difference. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "ff9d4dc6-d42d-51af-e491-862b751b42b2": {
+  "prompt": "What is the slope of the line that passes through points A(9, 4) and B(21, 20)?",
+  "options": [
+   "0.75",
+   "4.00",
+   "28.00",
+   "1.33"
+  ],
+  "explanation": "Solution: m = Δy/Δx = 16/12 = 1.33. The correct value is 1.33. The other values come from common reasoning errors: 0.75 comes from someone who inverted the ratio (Δx/Δy); 4.00 comes from someone who subtracted the differences instead of dividing; 28.00 comes from someone who added the differences instead of dividing. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "31a575e5-895d-426c-a39b-32719079c9a5": {
+  "prompt": "The Atlantic slave trade, between the sixteenth and nineteenth centuries, involved the capture of millions of Africans. Kingdoms such as Dahomey and the Ashanti took part in the trade, exchanging prisoners of war for firearms and textiles. For historians, this participation",
+  "options": [
+   "shows that the trade had little demographic importance and did not affect the African societies from which the captives came",
+   "proves that the trade was exclusively an African initiative, with no participation by European or American merchants",
+   "does not erase the responsibility of the Europeans, who organized and profited from the system, and is explained by political pressures",
+   "shows that the enslaved Africans voluntarily agreed to travel to the Americas in exchange for payment"
+  ],
+  "explanation": "The trade was a system created and financed by Europeans and Americans, which depended on the purchase of captives through African intermediaries, many of them pressured by the need for weapons and by competition among kingdoms. It was not an exclusively African initiative. The enslaved people were captured by force. And the trade had an enormous demographic and political impact, with the loss of millions of people and instability in several regions."
+ },
+ "650fded8-c6d4-524a-5472-3acf6508ecee": {
+  "prompt": "In 1324, Emperor Mansa Musa of Mali made a pilgrimage to Mecca with an enormous retinue and a great quantity of gold, which impressed the people of Cairo. The episode is a sign that Mali",
+  "options": [
+   "controlled the trans-Saharan trade routes in gold and salt, which gave it wealth and prominence",
+   "had an economy based exclusively on fishing, with no long-distance trade",
+   "lived isolated from the rest of the world, with no contact with other regions of Africa or Asia",
+   "was a European colony, whose wealth resulted from the exploitation of mines by foreign companies"
+  ],
+  "explanation": "Mali grew rich by controlling gold mines and the routes that crossed the Sahara, trading gold for salt, textiles and other goods, and Timbuktu became a center of Islamic trade and learning. The kingdom was not isolated, and the European colonial presence would only come centuries later. The economy included agriculture, mining and trade, and was not limited to fishing."
+ },
+ "6d0910cb-31e8-0314-2255-33724b6dc10d": {
+  "prompt": "The Berlin Conference (1884-1885) established rules for the partition of Africa among the European powers. What was one of its effects?",
+  "options": [
+   "The criterion of effective occupation, which encouraged a partition with borders drawn without regard for local peoples and cultures",
+   "The division of the continent into independent states, organized according to the ethnic groups and languages of each region",
+   "The recognition of the traditional borders of the African kingdoms, respected by the powers in protection treaties",
+   "The prohibition of any colonial occupation in Africa, with the creation of a territory under international administration"
+  ],
+  "explanation": "The conference, in which Africans did not take part, defined the principle of effective occupation and regulated the colonial scramble; the borders emerged from the partition and from agreements among the powers, and many grouped together or separated peoples arbitrarily, with lasting effects on later conflicts. There was no respect for the traditional borders of the kingdoms, nor a prohibition of colonization. Nor were independent states created by ethnicity or language: widespread independence came with the decolonizations of the twentieth century, with few earlier exceptions, such as Liberia and Ethiopia."
+ },
+ "7d81ecec-48a6-9cd6-81d8-5241333650dc": {
+  "prompt": "At the Berlin Conference (1884-1885), European powers established rules for the occupation of Africa, without the participation of African rulers. One consequence of this partition was",
+  "options": [
+   "the drawing of artificial borders, which separated peoples who lived together and united rival groups in the same territory",
+   "the prohibition of occupying the interior of Africa, keeping Europeans restricted to the coast",
+   "the withdrawal of the European powers from the continent, which came to be governed by Africans themselves",
+   "the creation of independent countries, whose borders were drawn respecting African political organization"
+  ],
+  "explanation": "The partition was decided by the European powers, according to their interests, and the borders drawn on maps ignored languages, cultures and kingdoms, which generated tensions that persisted after independence. Independent African countries only emerged in the twentieth century, and the conference established the principle of “effective occupation,” which encouraged the conquest of the interior."
+ },
+ "7ffc7ae2-cec4-2a95-1ca7-d3a8a14b7895": {
+  "prompt": "In the fourteenth century, Emperor Mansa Musa of Mali became known in Europe and in the Islamic world. Why did he become famous?",
+  "options": [
+   "For the conquest of Mamluk Egypt, which gave him control of the trade routes of the Red Sea and the Mediterranean",
+   "For the expulsion of Arab merchants from the Sahara, which isolated the empire from the trade routes of North Africa",
+   "For the forced conversion of neighboring kingdoms to Christianity, which brought him closer to the European courts of the time",
+   "For his pilgrimage to Mecca with enormous wealth in gold, which showed the power of an empire linked to the trade routes of the Sahara"
+  ],
+  "explanation": "Mali grew rich by controlling the trans-Saharan gold and salt routes, and Mansa Musa's trip to Mecca, in 1324, with an enormous retinue and a great deal of gold, drew the attention of the Islamic world and of Europe to the power of the empire. He did not conquer Mamluk Egypt, which remained independent. Nor did he expel the Arab merchants, who were partners in the trans-Saharan trade, and he was Muslim, not Christian, so he did not promote conversions to Christianity."
+ },
+ "9c4be6d5-30eb-a7b3-cf4b-14c63885205f": {
+  "prompt": "In 1957, Ghana, a former British colony known as the Gold Coast, became independent under the leadership of Kwame Nkrumah, who advocated the political union of African countries. Ghana's independence is considered a milestone because it",
+  "options": [
+   "was followed by the proclamation of a hereditary monarchy, which restored the former power of the African kingdoms",
+   "resulted from a negotiation between England and the United States, with no participation by local leaders",
+   "was the first colony in sub-Saharan Africa to become independent, inspiring other movements",
+   "was the last African colony to free itself, ending the continent's decolonization process"
+  ],
+  "explanation": "Ghana was the first colony in sub-Saharan Africa to win independence, in 1957, which had a great symbolic effect and encouraged the Pan-Africanist movement and other liberation struggles, such as those of 1960, the “Year of Africa.” It was not the last: the Portuguese colonies, for example, became independent only in 1975. And the movement was led by Africans, with Nkrumah as prime minister, and later president, of a republic."
+ },
+ "ae50b2d8-85c8-8ea8-f816-2f7cf31b383b": {
+  "prompt": "In the seventeenth century, Queen Nzinga Mbande of the kingdoms of Ndongo and Matamba, in what is now Angola, fought the Portuguese for decades, combining war and diplomacy, and made alliances with the Dutch. Her trajectory shows that",
+  "options": [
+   "Africans had no political or military experience and depended on European leaders to organize resistance",
+   "the resistance was led by Catholic missionaries, who defended the kingdoms against Portuguese merchants",
+   "the African kingdoms accepted Portuguese rule without opposition, from the first contact with trade",
+   "African leaders resisted colonial expansion and used the rivalry among Europeans to defend their kingdoms"
+  ],
+  "explanation": "Nzinga negotiated, fought and sought allies, such as the Dutch, who occupied Luanda between 1641 and 1648, to confront the Portuguese, who wanted to control the territory and the slave trade. This refutes the idea of African passivity. The leaders had their own political and military tradition, and the missionaries, in general, followed the interests of the Portuguese Crown."
+ },
+ "e6639ee3-8e77-14e6-c10b-4bcf8d74cf28": {
+  "prompt": "The apartheid regime in South Africa lasted from 1948 until the early 1990s and imposed the separation of the population by racial criteria, with restrictions on housing, work and voting for the Black majority. Its overcoming involved the release of Nelson Mandela, in 1990, and the first multiracial elections, in 1994. This process shows that",
+  "options": [
+   "apartheid never had the backing of laws, being merely an informal practice, without state sanction",
+   "the regime ended by the spontaneous decision of the white minority, without protests, strikes or external pressure",
+   "internal pressure, combined with international sanctions, helped dismantle segregation through a negotiated transition",
+   "the transition was imposed by foreign military invasion, which deposed the government and occupied the country for decades"
+  ],
+  "explanation": "The resistance of organizations such as the African National Congress (ANC), strikes, protests and boycotts, combined with economic sanctions and diplomatic isolation, pressured the government to negotiate the end of the regime, in a process that led to Mandela's election in 1994. Apartheid was sustained by a body of laws. There was no spontaneous end without pressure. And there was no foreign invasion or occupation."
+ },
+ "01bcf3c0-20e8-02b2-76be-14d25b41edd0": {
+  "prompt": "The Haitian Revolution (1791-1804) was a milestone in the history of the Americas. What was its main result?",
+  "options": [
+   "The abolition of slavery and the independence of the French colony, with the formation of the first republic governed by formerly enslaved people",
+   "The maintenance of slavery under a new local elite, with an agreement that preserved the privileges of the sugar planters",
+   "The restoration of French rule by Napoleon, who reimposed slavery and kept the island as a sugar-producing colony",
+   "The creation of a constitutional monarchy led by white landowners, with limited political rights"
+  ],
+  "explanation": "The revolt of the enslaved people of Saint-Domingue, led in its early years by Toussaint Louverture, defeated the French troops and led to independence in 1804, with the end of slavery and the formation of the first state governed by formerly enslaved people in the Americas. Napoleon even sent an expedition to reimpose slavery and retake control of the island, but it failed, so the colony was not restored. Nor was there an agreement that preserved the planters, or a monarchy of white landowners; the episode, moreover, frightened slaveholders across the continent."
+ },
+ "0d6ced5f-915a-a6e6-5082-ffd9eb9cfbdb": {
+  "prompt": "After the American Civil War (1861-1865), the 13th Amendment abolished slavery throughout the country. However, in the South, starting in the 1870s, state laws known as Jim Crow imposed racial segregation in schools, transportation and public places. This shows that abolition",
+  "options": [
+   "ended legal captivity but did not guarantee equal rights, as new forms of legal discrimination emerged",
+   "took place only in the North, where slavery was very prevalent, while the South had already abolished it",
+   "was revoked by the Southern states, which reestablished slavery with the support of the federal government",
+   "solved racial inequality, since freedpeople gained equal access to education, voting and land"
+  ],
+  "explanation": "The 13th Amendment ended slavery, but Reconstruction was interrupted and the Southern states created a system of legal segregation and restrictions on Black voting, which lasted until the 1960s. Slavery was not reestablished, although other forms of coerced labor survived. And it was in the South, not the North, that slavery was most prevalent."
+ },
+ "3b283c88-2ec8-1feb-b1b3-dbf3126f8bc1": {
+  "prompt": "In the Inca Empire, the mita (rotating labor service) required communities to provide workers in shifts for public works, such as roads and agricultural terraces, and for the army, and in return the state distributed food and textiles. This system indicates that the Inca economy",
+  "options": [
+   "was based on individual private ownership of land, with free peasants who sold their produce",
+   "depended on wage labor, with wages set by contract between workers and nobles",
+   "was based on free trade among communities, with gold coinage accepted throughout the empire",
+   "was organized by the state, with reciprocity and collective labor, without money or a generalized market"
+  ],
+  "explanation": "The Inca state mobilized labor in shifts and redistributed goods, in a system of reciprocity in which land was communal, which dispensed with a market and money. Gold had ritual and ornamental value. Private ownership of land did not predominate, and wage labor was not the basic form of labor organization."
+ },
+ "58d5399c-5fd0-775e-fae7-724811f8677f": {
+  "prompt": "Napoleon's invasion of Spain in 1808 and the imprisonment of King Ferdinand VII caused a crisis of legitimacy in the Spanish colonies, where local juntas, controlled by criollos (American-born Spaniards), began to govern in the name of the absent king. This context helps explain",
+  "options": [
+   "the beginning of the independence processes, led by criollo elites seeking political and commercial autonomy",
+   "the transfer of the capital of the Spanish empire to the Americas, as the Portuguese court did in the same period",
+   "the unification of the Spanish colonies into a single country, which remained governed by the mother country until the end of the nineteenth century",
+   "the immediate retaking of power by Spain, which suppressed the local juntas and prevented any autonomist movement"
+  ],
+  "explanation": "With the king imprisoned, the colonies questioned to whom they owed obedience. The criollo juntas moved from loyalty to the king to the pursuit of independence, in wars that lasted until 1824. There was no unification: the region split into several countries. Spain tried to reconquer it, but was defeated. And the Spanish court did not move to the Americas, unlike the Portuguese one, which relocated to Rio de Janeiro in 1808."
+ },
+ "d654caf6-a535-73e3-52e1-fef2163bb60c": {
+  "prompt": "In the Mexican Revolution, which began in 1910, Emiliano Zapata led peasants under the slogan “Land and Liberty,” demanding the return of lands taken by the large estates. The Constitution of 1917, a result of the process, provided for",
+  "options": [
+   "land reform, labor rights and national control of the subsoil, signs of popular pressure",
+   "the end of the republican system, with the restoration of a monarchy sustained by large landowners",
+   "the prohibition of unions and strikes, with the arrest of peasants involved in land occupations",
+   "the privatization of communal lands, which were sold to foreign companies"
+  ],
+  "explanation": "The Mexican Constitution of 1917 was among the first to include social rights, such as working hours and land reform, and to affirm the nation's ownership of the subsoil, a result of peasant and worker pressure. It did not privatize communal lands in favor of foreigners, nor restore a monarchy, and it did not ban unions."
+ },
+ "ff676f04-6dfa-8ad8-ad45-fb01d4dadee5": {
+  "prompt": "In 1823, US President James Monroe declared that the United States would not accept new European colonization on the American continent and that it would not intervene in European affairs. In practice, this doctrine served to",
+  "options": [
+   "promote a permanent military alliance among all the countries of the Americas, with a single army commanded by Brazil",
+   "recognize Spain's right to retake its colonies, in exchange for Spanish support for US expansion",
+   "assert opposition to European interference in the Americas, which later justified the influence of the US itself",
+   "support the recolonization of Latin America, which would be led by the countries of the Holy Alliance with the approval of the United States"
+  ],
+  "explanation": "The Monroe Doctrine, summed up in the phrase “America for the Americans,” opposed European intervention but, as US power grew, came to be invoked to legitimize its own intervention, as in the Roosevelt Corollary of 1904. It did not support recolonization or recognize any rights of Spain, and it did not create any military alliance led by Brazil."
+ },
+ "038291fb-d943-23fb-b8f5-8f946d07c245": {
+  "prompt": "The campaign “O petróleo é nosso” (“The oil is ours”), in the 1940s and 1950s, mobilized students, military personnel and workers in defense of national control of the reserves. In 1953, the Vargas government created Petrobras, which received",
+  "options": [
+   "the authority to oversee agricultural production, which would be responsible for supplying the cities",
+   "the state monopoly on the exploration, extraction and refining of oil, which strengthened the role of the state",
+   "the right to operate only abroad, with no permission to exploit deposits in Brazilian territory",
+   "the obligation to sell all the oil extracted to foreign companies, which would set its price on the domestic market"
+  ],
+  "explanation": "The 1953 law created Petrobras to carry out the state oil monopoly in the country, a result of intense nationalist mobilization. There was no obligation to sell to foreign companies, which the movement precisely criticized. The company had no agricultural function. And its main activity was within Brazilian territory, above all in prospecting and refining."
+ },
+ "03f28e9a-0ff4-0974-036d-6ce688aa8061": {
+  "prompt": "The Constitution of 1988 expanded political rights in Brazil. What was one of its innovations in this area?",
+  "options": [
+   "The indirect election of the President of the Republic by an electoral college formed by Congress",
+   "Optional voting for young people aged 16 and 17, who became able to vote",
+   "Compulsory voting for illiterate people and those over 70, expanding the compulsory electorate",
+   "Compulsory voting for all citizens from the age of 16, including illiterate people"
+  ],
+  "explanation": "The Constitution of 1988 extended the right to vote to young people aged 16 and 17, on an optional basis, and kept voting optional for illiterate people (already admitted since Constitutional Amendment No. 25/1985) and for those over 70, with compulsory voting only for literate people aged 18 to 70. Voting is not compulsory at 16 or for illiterate and elderly people, who have the option of voting. The election of the president became direct, and the electoral college, typical of the military regime, was ended."
+ },
+ "046dd132-90ab-649f-c24f-f7616ffbaaaa": {
+  "prompt": "The Constitution of 1824 created the Moderating Power (Poder Moderador), described in the text as “the key to the entire political organization” and reserved to the emperor. Among its powers were appointing life senators from lists, dissolving the Chamber of Deputies and sanctioning decisions of the Legislature. The effect of this power was",
+  "options": [
+   "to concentrate in the emperor the ability to arbitrate the other branches, which reduced the independence of the Legislature",
+   "to transfer the country's political command to the provincial presidents, elected by the free population of each region",
+   "to expand popular sovereignty, since the emperor came to exercise power only by delegation from the elected assemblies",
+   "to ensure full separation of powers, since the emperor was barred from interfering in the decisions of the Legislature"
+  ],
+  "explanation": "The Moderating Power placed the emperor above the other branches, with the authority to dissolve the Chamber and to choose part of the Senate, which weakened the autonomy of the Legislature and the Judiciary, and made the regime strongly centralized. There was no full separation, and the provincial presidents were appointed by the emperor, not elected. Nor was it based on popular sovereignty, since the emperor did not exercise power by delegation from the assemblies."
+ },
+ "052e53aa-86d7-514a-de42-f7392af52032": {
+  "prompt": "The Cruzado Plan (Plano Cruzado) of 1986 froze prices and wages and created the “Sarney's inspectors” (“fiscais do Sarney”), citizens who reported price increases. In the following months, there were product shortages on the shelves and the charging of premiums above the frozen price (ágio), and inflation returned. This shows that the plan",
+  "options": [
+   "was abandoned before being applied, for lack of support from the population and the press",
+   "definitively solved the problem of inflation, which remained low throughout the 1980s",
+   "reduced prices and increased the supply of products, since the freeze stimulated industrial production",
+   "had an initial popular effect, but did not address the causes of inflation, and the freeze generated shortages"
+  ],
+  "explanation": "The freeze reduced inflation for a few months and brought great popular support, but, without adjustment of public accounts and with heated demand, it produced scarcity and premium charges, and prices began to rise again. Inflation remained high until 1994. The plan was applied and had initial support, and price controls discouraged production instead of expanding it."
+ },
+ "11e6de7a-fb86-6c0d-1771-9b44327c7db1": {
+  "prompt": "In 1850, the Empire approved the Eusébio de Queirós Law, which banned the Atlantic slave trade, and the Land Law (Lei de Terras), which allowed the acquisition of vacant public lands (terras devolutas) only by purchase. The relationship between the two laws can be understood because the latter",
+  "options": [
+   "created state colonies for freed Africans, who replaced the enslaved people on the coffee plantations of the Paraíba Valley",
+   "distributed land free of charge to formerly enslaved people, compensating for the end of the arrival of enslaved Africans in the country",
+   "reduced the area of large estates, since the end of the trade removed from planters the ability to cultivate them",
+   "made it harder for freedpeople and poor immigrants to access land, keeping up the supply of workers for the plantations"
+  ],
+  "explanation": "The Land Law made purchase the only legal way to access land, which, in a country of abundant land, restricted access for poor free people, freedpeople and immigrants and kept them available as workers. The resources previously invested in the trade, in turn, could be directed to other investments. The law did not give land away, nor reduce large estates, nor create state colonies for freedpeople, measures that were never adopted on a large scale in the Empire."
+ },
+ "12adfd33-400e-f74b-7319-cd208afadd35": {
+  "prompt": "The system of hereditary captaincies (capitanias hereditárias) was adopted by the Portuguese Crown to organize the occupation of the American territory. What was the main reason for this choice?",
+  "options": [
+   "To hand the land over to Indigenous communities so that they would organize sugar production",
+   "To guarantee the colony's freedom of trade with other European nations from the start",
+   "To transfer to private individuals, the grantees (donatários), part of the costs and risks of settling and defending the colony",
+   "To create a strong central government, with officials paid by the Crown, to administer each region uniformly and directly"
+  ],
+  "explanation": "The system divided the coast into strips handed over to grantees, who invested their own resources and received rights of government and exploitation; in this way the Crown reduced its spending. There was no strong central government in this model (it came later, with the governor-general system); the land was not handed over to Indigenous communities, who suffered under colonization; and colonial trade was monopolized by the mother country, not free."
+ },
+ "159f41d5-6cb2-233d-774e-a9bb10e43556": {
+  "prompt": "In 1684, in São Luís, colonists led by Manuel Beckman rebelled against the monopoly of the Maranhão State Trading Company and against the power of the Jesuits, who opposed the enslavement of Indigenous people. The most appropriate reading of this conflict is that it",
+  "options": [
+   "was a revolt of enslaved Africans, who demanded an end to the trade and the division of the sugar mills' lands",
+   "pitted two allied Indigenous groups against each other, divided over adherence to the Catholic faith taught in the missions",
+   "was a separatist movement, which intended to proclaim a republic independent of Portugal with English support",
+   "expressed the clash between colonists, who wanted free labor and trade, and the monopoly of the mother country"
+  ],
+  "explanation": "Beckman's Revolt brought together landowners and merchants unhappy with the Company's monopoly, which supplied enslaved Africans poorly and at high prices and made goods more expensive, and with the Jesuit defense of the freedom of Indigenous people. It was a local protest against measures of the mother country, with no project of independence. It was neither an uprising of enslaved people nor a war among Indigenous groups, even though they were the central object of the dispute. The repression came with the arrival of troops and the hanging of the leader."
+ },
+ "15e89626-ffb1-9f2b-d82c-00e9d672ad57": {
+  "prompt": "In 1825, through a treaty mediated by England, Portugal recognized the independence of Brazil, and the new country committed to paying two million pounds sterling, an amount obtained through an English loan. This agreement shows that independence",
+  "options": [
+   "was consolidated with financial costs and with dependence on British capital, creditors of the new state",
+   "was financed entirely by Portugal, which paid Brazil compensation for the years of colonial exploitation",
+   "broke all economic ties with Europe, since the country began trading only with its American neighbors",
+   "resulted from a war won by Portugal, which forced Brazil back into the condition of a colony with administrative autonomy"
+  ],
+  "explanation": "The recognition was bought: Brazil paid Portugal by means of an English loan, beginning a cycle of foreign indebtedness and strengthening the position of England, mediator of the agreement. There was no economic rupture with Europe, nor compensation paid in Brazil's favor. And the country did not return to colonial status, since its sovereign was D. Pedro I himself, who also received from D. João VI the honorary title of emperor."
+ },
+ "18e8b8c5-f99a-afbf-2031-13c97625ba72": {
+  "prompt": "In 1757, the Portuguese Crown issued the Directorate of the Indians (Diretório dos Índios), which removed the missionaries' temporal power over the villages, raised many of them to the status of towns, mandated the use of the Portuguese language and encouraged marriages between Indigenous people and colonists. These measures mainly sought to",
+  "options": [
+   "expand the power of the Jesuits over the villages, guaranteeing the Society a monopoly on catechization and Indigenous labor",
+   "preserve the political and linguistic autonomy of the villages, which would be governed only by their own chiefs",
+   "integrate Indigenous people into colonial society as subjects of the Crown, reducing religious tutelage and imposing the language of the kingdom",
+   "reestablish the legal enslavement of Indigenous people living in villages, for the exclusive benefit of colonists in the sugar-growing regions"
+  ],
+  "explanation": "The Directorate was part of the Pombaline policy of strengthening the state: it secularized the administration of the villages, made Indigenous people subjects with formal duties and rights, and promoted cultural assimilation through language and intermarriage. It did not preserve autonomy, since the appointed directors controlled the towns. Nor did it reintroduce enslavement, already prohibited by the legislation of 1755. And it went against the Jesuits, who lost the temporal administration of the villages and would be expelled from the Portuguese domains in 1759."
+ },
+ "1a5d0cbe-de68-889e-59d8-4e3b7fd4c8cd": {
+  "prompt": "During the presidency of Campos Sales, the so-called governors' policy (política dos governadores) was consolidated. What did it consist of?",
+  "options": [
+   "The election of presidents by the direct and secret vote of all literate citizens, with federal oversight",
+   "The choice of governors by the President of the Republic, who could appoint and dismiss the heads of the states",
+   "An agreement in which the federal government supported the dominant state oligarchies, which guaranteed votes for the official candidates",
+   "The division of federal power among strong national parties, which took turns in government through clean elections"
+  ],
+  "explanation": "The governors' policy was an exchange of support: the president respected the power of the oligarchies in the states, and they elected delegations loyal to the federal government, with the aid of coerced voting (voto de cabresto) and fraud. Governors were elected in the states, not appointed by the president, the Old Republic had no strong national parties, and the vote was open and controlled by the local political bosses (coronéis), far from being secret and supervised."
+ },
+ "1ec6f7cb-feb0-070c-cbc1-b3443114e225": {
+  "prompt": "The Constitution of 1946, promulgated after the end of the Estado Novo (Vargas's dictatorship), reestablished direct elections, the separation of powers and the multiparty system, and recognized the right to strike. Despite the democratic advance, one limitation was",
+  "options": [
+   "the continuation of prior press censorship, applied by the DIP (Department of Press and Propaganda), which kept operating until 1964",
+   "the prohibition of women's suffrage, which would only be authorized in the next Constitution, of 1967",
+   "the election of the president by Congress, which reduced popular participation in choosing the head of the Executive",
+   "the exclusion of illiterate people from the right to vote, leaving out a significant share of adults"
+  ],
+  "explanation": "The 1946 text kept the literacy requirement for voting, at a time when the illiteracy rate was very high, which restricted political participation. Women's suffrage had existed since 1932, the DIP was abolished with the end of the Estado Novo, and the election of the president was direct, not indirect."
+ },
+ "270000c8-4e39-874a-5f7a-20985813cae5": {
+  "prompt": "The Electoral Code of 1932 instituted the secret ballot, created the Electoral Justice and extended the right to vote to women. Among the changes, the one that most combated the frauds that marked the Old Republic was",
+  "options": [
+   "compulsory voting for illiterate people, who came to decide elections in place of the large landowners",
+   "the indirect election of the president by Congress, which removed the electorate from the process and prevented vote buying",
+   "the extension of the vote to women, which prevented the local political bosses (coronéis) from falsifying the counting of ballots",
+   "the secret ballot supervised by the Electoral Justice, which reduced the pressure of the coronéis on voters"
+  ],
+  "explanation": "The open vote of the Old Republic favored coerced voting (“voto de cabresto”), since the voter could be monitored by the coronel. The secrecy of the vote and the creation of a specialized body to organize and oversee elections reduced these practices. The extension of the vote to women was important, but did not directly combat fraud. Illiterate people remained excluded until 1985, and the direct election of the president was maintained."
+ },
+ "27d021b5-0160-87ba-d157-f05dd15a7856": {
+  "prompt": "In 1984, millions of people took part in rallies for the approval of the amendment that would reestablish direct elections for president. The amendment was rejected in the Chamber, and in 1985 the president was chosen by an Electoral College. This result shows that",
+  "options": [
+   "popular pressure was not enough, at that moment, to overcome the indirect system, but it wore down the regime",
+   "the Electoral College had already been abolished, and the president was chosen by lottery among candidates",
+   "the Diretas Já (Direct Elections Now) movement had no popular support, since the rallies drew only a few hundred people",
+   "the amendment was approved and direct elections were held immediately, with the victory of a government-backed candidate"
+  ],
+  "explanation": "The Dante de Oliveira amendment did not reach the votes needed for approval, and Figueiredo's successor, Tancredo Neves, was elected by the Electoral College in January 1985. But the movement mobilized a large part of society and weakened the regime. Direct elections for president would only take place in 1989. The rallies were massive and the Electoral College was in operation."
+ },
+ "2c1074ef-8951-bf25-7879-20c858a18a12": {
+  "prompt": "The Land Law (Lei de Terras) of 1850 determined that the possession of vacant public lands (terras devolutas) would only be acquired by purchase. What was one effect of this measure in a country that was preparing for the end of the slave trade?",
+  "options": [
+   "Distributing free plots to formerly enslaved people, which generated a broad class of small rural landowners",
+   "Making it harder for freedpeople and poor immigrants to access property, which reinforced land concentration",
+   "Encouraging the occupation of the interior by squatters, who came to obtain land only through cultivation",
+   "Eliminating the latifundium, by legally limiting the maximum size of each planter's properties"
+  ],
+  "explanation": "By requiring payment for land, the law made property expensive and, in practice, inaccessible to freedpeople and immigrants without resources, which favored the maintenance of the large landowners and created a labor force available for the plantations. There was no free distribution, no size limit was created for latifundia, and possession by mere cultivation, which was the earlier custom, ceased to be a legal way of acquiring vacant public lands."
+ },
+ "2f4a49f3-012b-ec27-b3d7-48c18765ac35": {
+  "prompt": "In the first years after 1500, the exploitation of brazilwood by the Portuguese depended on barter (escambo) with the Indigenous peoples of the coast. What did this practice consist of?",
+  "options": [
+   "Sale of enslaved Indigenous people to European merchants in exchange for firearms and horses",
+   "Purchase of Indigenous lands by the Crown through written treaties signed with the chiefs of each village",
+   "Payment of wages in gold coins to Indigenous people hired to cut the wood at the coastal trading posts",
+   "Exchange of objects such as axes, knives and textiles for Indigenous labor in cutting and transporting the wood to the ships"
+  ],
+  "explanation": "In barter, the Portuguese offered manufactured goods, such as axes, knives and textiles, and received in exchange Indigenous labor to fell and carry the brazilwood. There was no wage in money, since the relationship followed the logic of Indigenous reciprocity and not that of the market. Nor was there any purchase of land by written treaties in this phase, and enslavement on a large scale came later, with sugar farming, without exchange for horses."
+ },
+ "2ff7c8f6-726e-f257-a6be-1e57198b743e": {
+  "prompt": "Institutional Act No. 5, of December 1968, marked the hardening of the military regime. What was one of its consequences?",
+  "options": [
+   "The calling of direct elections for president, with amnesty for politicians stripped of their mandates since 1964",
+   "The expansion of censorship and the suspension of habeas corpus for political crimes, with the power to close Congress",
+   "The creation of the multiparty system, with authorization of new parties opposed to the regime",
+   "The end of prior press censorship, in exchange for the media's support for the government"
+  ],
+  "explanation": "AI-5 gave the president the power to close Congress, revoke mandates and suspend political rights, in addition to suspending habeas corpus in political crimes, and was followed by intense censorship and repression. It did not call direct elections or grant amnesty, which would come only in 1979. Censorship increased, and the multiparty system was reestablished only in 1979, in the process of political opening."
+ },
+ "35ddd7da-f7c9-9090-8d8f-0ddce5d13a33": {
+  "prompt": "In 1961, after the resignation of Jânio Quadros, military sectors tried to prevent the inauguration of the vice president, João Goulart. The Legality Campaign (campanha da Legalidade), led in Rio Grande do Sul by Leonel Brizola, supported his inauguration, which took place under a parliamentary system. This arrangement was a",
+  "options": [
+   "attempt to restore the parliamentary monarchy, which had the support of the main leaders of the Legality Campaign",
+   "compromise solution, which guaranteed Goulart's inauguration but reduced his powers and postponed the confrontation",
+   "decision of the population, approved in a plebiscite before the inauguration, to limit the term to two years",
+   "complete victory for the military, who imposed a president of their choosing with full executive powers"
+  ],
+  "explanation": "The parliamentary amendment allowed Goulart to take office, but with reduced powers and a prime minister in charge of the government, which avoided the civil war that was looming. The military did not succeed in imposing their candidate. The plebiscite, which decided the return to presidentialism, took place in January 1963, and not before the inauguration. And there was no project to restore the monarchy."
+ },
+ "37dad39e-e1a7-75b3-06ce-3c15b11040ba": {
+  "prompt": "In 1992, after corruption allegations and popular demonstrations, the Chamber of Deputies authorized the opening of proceedings against President Fernando Collor, who resigned before the trial in the Senate. This episode is remembered because",
+  "options": [
+   "the Armed Forces took over the government, after closing Congress and suspending the Constitution of 1988",
+   "the vice president was prevented from taking office, and the Supreme Federal Court called immediate direct elections",
+   "the removal of a president occurred through a process provided for in the Constitution, without institutional rupture",
+   "Congress was dissolved by decree, and a civilian transition council governed the country until 1995"
+  ],
+  "explanation": "The impeachment was conducted by the Legislature, according to constitutional rules, and the vice president, Itamar Franco, took over the presidency and completed the term. It was a milestone for democratic consolidation, since the crisis was resolved within the legal order. There was no military intervention, no calling of direct elections by the STF (Supreme Federal Court), and no dissolution of Congress."
+ },
+ "4b2438cb-8b4f-5203-3f13-dc10aaeaa358": {
+  "prompt": "The Golden Law (Lei Áurea), of May 13, 1888, provides that “slavery in Brazil is declared extinct from the date of this law” and revokes provisions to the contrary. One limitation of the text, which marked the lives of freedpeople, was",
+  "options": [
+   "granting plots of land to each formerly enslaved person, but only in the Northern provinces, where there were few Africans",
+   "not providing for compensation, land, education or any other form of social inclusion, leaving freedpeople to their own fate",
+   "requiring freedpeople to remain on the plantations for seven more years, as contract workers",
+   "determining compensation of slaveholders by the Treasury, which put the Empire into debt and hastened its fall"
+  ],
+  "explanation": "The text is short and declares the end of captivity without any policy of reparation or integration. Freedpeople were left without land, schooling or guarantees of employment, which contributed to the marginalization of the Black population. The slaveholders were not compensated, and it was precisely the absence of compensation that widened the discontent of part of the elite with the monarchy. The law did not impose a fixed period of stay on the plantations, nor did it provide for the distribution of plots."
+ },
+ "4dd34508-e0dc-8778-65f3-766f9fb9e42a": {
+  "prompt": "During the government of Getúlio Vargas, laws were created that guaranteed rights such as a minimum wage and regulated working hours, gathered in the Consolidation of Labor Laws (Consolidação das Leis do Trabalho). At the same time, unions came to depend on recognition by the state. This set of measures reveals that the labor policy of the period",
+  "options": [
+   "was limited to protecting rural workers, leaving urban ones with no regulation at all",
+   "combined the expansion of rights with state control over the organization of workers",
+   "abolished the wage and working hours defined by law, leaving them to individual negotiation with employers",
+   "was marked by total union autonomy and the end of state intervention in labor relations"
+  ],
+  "explanation": "Vargas's labor policy had two faces: it granted social rights and, in return, fitted unions into official structures tied to the state. Total union autonomy contradicts this tie; the idea of protecting only the countryside inverts reality, since the legislation reached mainly urban work; and abolishing wage and working hours by law contradicts the creation of the minimum wage and the regulation of working hours."
+ },
+ "54f54de6-04c1-6ee4-ea9c-abc92f3e9fd0": {
+  "prompt": "The Target Plan (Plano de Metas, 1956-1961), of Juscelino Kubitschek, sought to accelerate industrialization with investments in energy, transportation, basic industry and the construction of Brasília, with a strong inflow of foreign capital. One long-term consequence of this model was",
+  "options": [
+   "the abandonment of the automobile industry, considered by the government less important than agricultural production",
+   "the increase in foreign debt and inflation, associated with dependence on foreign capital and accelerated growth",
+   "the end of regional inequalities, since industrialization was concentrated in a balanced way among the states of the federation",
+   "the reduction of the presence of multinationals in the country, which were replaced by state-owned companies in several sectors"
+  ],
+  "explanation": "The Target Plan, summed up in the slogan “50 years in 5,” expanded industry, especially the automobile and durable goods industries, with foreign capital and public financing, which raised foreign debt and pressured inflation. Multinationals expanded their presence. Industrialization was concentrated in the Southeast and aggravated regional inequalities, and the automobile industry was one of the plan's priorities."
+ },
+ "5a13c7dc-7581-5f22-2fd1-b3c6f82e2aab": {
+  "prompt": "The Amnesty Law (Lei de Anistia) of 1979 granted pardon to people punished for political reasons since 1961 and allowed exiles to return. The text also covered crimes connected to political ones, which, according to many jurists and human rights movements, favored",
+  "options": [
+   "the prohibition of relatives of the dead and disappeared having access to any official document",
+   "the swift conviction of torturers, who were tried by civilian courts soon after the law was enacted",
+   "the refusal of exiles' return, as they remained barred from returning to Brazil until the end of the dictatorship",
+   "the impunity of state agents who practiced torture, since it was read as an amnesty for both sides"
+  ],
+  "explanation": "The amnesty allowed exiles to return and political prisoners to be freed, but the interpretation that extended it to agents of the repression prevented their criminal accountability for decades. There were no immediate convictions, and the exiles were able to return, as happened starting in 1979. The question of access to documents was addressed at other times, such as in the Access to Information Law, of 2011."
+ },
+ "5d1d645e-4d9a-2daa-8de4-e31a6b8b0710": {
+  "prompt": "In a letter to the king, in 1500, the scribe of Cabral's fleet described the inhabitants of the new land as people of great innocence, who would easily become Christian if the Europeans understood their language. This account allows us to conclude that the author",
+  "options": [
+   "recognized in the natives an organized religion, with temples and priests comparable to those of Portugal",
+   "suggested immediate military conquest, considering the natives incapable of learning any European language",
+   "read the natives through European religious categories, seeing in them possible converts and not peoples with a faith of their own",
+   "argued that the Portuguese should abandon the land, since it was already occupied by a sovereign, Christianized kingdom"
+  ],
+  "explanation": "The letter shows a Eurocentric view: the scribe measures the natives by the criterion of Christian faith and imagines conversion as their natural destiny, without perceiving their beliefs. It does not describe organized temples or priests. Nor does it propose immediate war, since it stresses their docility and possible catechization. And at no point does it suggest abandoning the land, which the text presents as promising for the Crown and for the expansion of the faith."
+ },
+ "606c9a24-37b6-e4b1-5f25-ce65d2b2ae85": {
+  "prompt": "In 1904, in Rio de Janeiro, the law that made smallpox vaccination mandatory provoked a popular revolt. Besides the fear caused by the lack of information, the poor population was unhappy with the urban reforms, which demolished tenements (cortiços) and pushed them onto the hillsides. The Vaccine Revolt (Revolta da Vacina) should be understood as",
+  "options": [
+   "a religious reaction by Catholics, which the Church called against the practice of vaccination throughout the country",
+   "a movement organized by sanitarian physicians, who considered the vaccine ineffective against the disease",
+   "a military revolt that tried to overthrow the president, with the support of the large coffee planters of São Paulo",
+   "a response to authoritarian measures of modernization, imposed without dialogue and at a high cost to the poor"
+  ],
+  "explanation": "The mandatory vaccine, the action of sanitary brigades that entered homes and the “bota-abaixo” (the “tear-it-down” demolitions) of the urban reforms were added to the high cost of living and popular discontent. Sanitarian physicians, such as Oswaldo Cruz, defended vaccination. Positivist military officers and opponents took part in coup attempts, but the base of the revolt was popular, and the Church did not lead the movement."
+ },
+ "6401c3ff-ba04-abf0-3d00-ca167c7d4651": {
+  "prompt": "The Target Plan (Plano de Metas) of the Juscelino Kubitschek government (1956-1961) had as its motto \"fifty years in five.\" What was one of its characteristics?",
+  "options": [
+   "Stimulus to industrialization with foreign capital, especially in the automobile sector, and investment in energy and transportation",
+   "Prioritization of the export agricultural economy, with reduced public spending on infrastructure works",
+   "Freezing of wages and an end to public investment, to contain inflation through recession",
+   "Nationalization of basic industries and a ban on foreign companies in the durable goods sectors"
+  ],
+  "explanation": "The plan bet on accelerated industrialization, with openness to foreign capital, the installation of the automobile industry and works in energy and highways, in addition to the construction of Brasília. It did not nationalize industry or ban multinationals, did not prioritize export agriculture, and involved heavy public spending, contrary to a recessionary program of wage freezes."
+ },
+ "68dc9ba4-f451-5055-dce4-39fec12483dc": {
+  "prompt": "Father Antonil, in a 1711 work on sugarcane farming, wrote that enslaved people were “the hands and feet” of the sugar mill owner (senhor de engenho), since without them it would not be possible to make, maintain and expand the estate. This image indicates that, in the colonial sugar economy,",
+  "options": [
+   "free Indigenous labor ensured the operation of the sugar mills, while Africans worked only in transporting the sugar",
+   "salaried work by Europeans was dominant, and enslaved people were used only for domestic tasks",
+   "sugar production depended structurally on enslaved African labor, which sustained every stage of the sugar mill",
+   "mill owners produced on a small scale, with family labor, and bought Africans for social prestige"
+  ],
+  "explanation": "Antonil's metaphor expresses the dependence of the sugar enterprise on enslaved people, employed in planting, cutting, the crushing mill and the boiling houses. European wage labor was marginal. The large export plantation operated on a large scale, not on a family basis. And, although there was compulsory Indigenous labor in the early period, the sugar economy came to rest progressively on the Atlantic slave trade, an important source of profit for merchants and for the Crown."
+ },
+ "6b4cf00f-d37b-7484-b234-ca60a74b2674": {
+  "prompt": "Regarding the Minas Conspiracy (Inconfidência Mineira) of 1789, it is correct to state that the movement",
+  "options": [
+   "intended to restore the power of the Jesuits, expelled from Portugal and Brazil, and to reduce ecclesiastical taxes in the region",
+   "had broad participation by enslaved people and poor workers, who fought for the immediate and general abolition of captivity",
+   "was victorious, having proclaimed the republic and eliminated Portuguese rule over the captaincy of Minas Gerais",
+   "brought together members of the elite influenced by Enlightenment ideas and unhappy with the derrama (the collection of overdue taxes), with no consensus on abolition"
+  ],
+  "explanation": "The conspirators were men of letters, magistrates, military officers and landowners, who drew inspiration from the American Revolution (the independence of the United States) and from Enlightenment ideas and feared the derrama, the threat of collection of overdue taxes. There was no consensus on ending slavery: many were slaveholders. The movement was betrayed before it broke out and its leaders were punished, and it was not a religious project to bring back the Jesuits."
+ },
+ "6b958315-2162-f1a6-ae93-8928b5f2e73e": {
+  "prompt": "On January 9, 1822, Prince Regent Pedro declared that he would remain in Brazil, disobeying the order of the Cortes of Lisbon (the Portuguese parliament) that he return to Portugal. This episode, known as Dia do Fico (the “Day of Staying”), meant",
+  "options": [
+   "the refusal of a step in the recolonization project, bringing the regent closer to the groups that defended autonomy",
+   "the installation of the Constituent Assembly, which drafted the country's first Constitution in a few months",
+   "the formal proclamation of the Republic, with the removal of D. João VI and the dissolution of all Portuguese bodies",
+   "the recognition of independence by Portugal, in exchange for compensation paid by Brazil to the Crown"
+  ],
+  "explanation": "The Fico was a political disobedience of the Cortes, which wanted to reduce the autonomy won since 1808, and brought D. Pedro closer to the Brazilian elite, who feared recolonization. Independence would only be proclaimed in September, and the Constituent Assembly was called later, in June. Recognition by Portugal occurred only in 1825, and Brazil was born as a monarchy, not as a republic."
+ }
+}

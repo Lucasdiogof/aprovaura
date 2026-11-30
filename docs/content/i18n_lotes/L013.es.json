@@ -1,0 +1,1002 @@
+{
+ "47ecd8af-fa3a-b2e9-f907-68cb2aec5aa0": {
+  "prompt": "Dos excursionistas salen del mismo campamento por caminos rectos que forman 120°. Uno recorre 9 km y el otro 15 km. ¿Cuál es la distancia entre ellos, en km?",
+  "options": [
+   "17,49 km",
+   "13,08 km",
+   "21 km",
+   "24 km"
+  ],
+  "explanation": "Resolución: c² = 9² + 15² − 2·9·15·cos 120° = 81 + 225 + 135 = 441; c = 21. El valor correcto es 21 km. Los demás valores provienen de errores comunes de razonamiento: 13,08 km resulta de quien usó el signo contrario en el término del coseno (cos 120° tiene signo negativo); 17,49 km resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 24 km resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "493328de-1cc8-6bf8-4199-8e145ad63135": {
+  "prompt": "Una escalera de 13 m de longitud toca una pared vertical a 12 m de altura. ¿A qué distancia de la pared está el pie de la escalera, en metros?",
+  "options": [
+   "5 m",
+   "17,69 m",
+   "25 m",
+   "1 m"
+  ],
+  "explanation": "Resolución: d² = 13² − 12² = 25 → d = 5 m. El valor correcto es 5 m. Los demás valores provienen de errores comunes de razonamiento: 1 m resulta de quien restó las medidas en lugar de aplicar el teorema de Pitágoras; 25 m resulta de quien sumó las medidas en lugar de aplicar el teorema de Pitágoras; 17,69 m resulta de quien sumó los cuadrados en lugar de restarlos. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "4cf22f30-61b0-dfe9-2fa1-96080bc2a7fd": {
+  "prompt": "Una plaza circular de radio 6 m tiene, en el centro, un lago también circular de radio 2 m. Usando π = 3,14, ¿cuál es el área del césped alrededor del lago, en m²?",
+  "options": [
+   "12,56 m²",
+   "113,04 m²",
+   "100,48 m²",
+   "50,24 m²"
+  ],
+  "explanation": "Resolución: A = π(R² − r²) = 3,14·(36 − 4) = 100,48 m². El valor correcto es 100,48 m². Los demás valores provienen de errores comunes de razonamiento: 50,24 m² resulta de quien elevó al cuadrado la diferencia de los radios en lugar de restar los cuadrados; 113,04 m² resulta de quien calculó el área de la plaza entera, sin descontar el lago; 12,56 m² resulta de quien calculó solo el área del lago. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "4d6a75c1-028c-1da5-e464-f0d0086c7cfd": {
+  "prompt": "Dos excursionistas salen del mismo campamento por caminos rectos que forman 120°. Uno recorre 39 km y el otro 16 km. ¿Cuál es la distancia entre ellos, en km?",
+  "options": [
+   "42,15 km",
+   "33,96 km",
+   "55 km",
+   "49 km"
+  ],
+  "explanation": "Resolución: c² = 39² + 16² − 2·39·16·cos 120° = 1521 + 256 + 624 = 2401; c = 49. El valor correcto es 49 km. Los demás valores provienen de errores comunes de razonamiento: 33,96 km resulta de quien usó el signo contrario en el término del coseno (cos 120° tiene signo negativo); 42,15 km resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 55 km resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "4d865fb4-9b9b-6c68-6f8f-22103819ee17": {
+  "prompt": "En un plano cartesiano (unidades en metros), una cerca recta tiene ecuación 8x + 15y − 1 = 0; un poste fijado en (-5, -1). ¿Cuál es la menor distancia del poste a la cerca, en metros?",
+  "options": [
+   "2,43 m",
+   "56 m",
+   "3,29 m",
+   "0,19 m"
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(-5) + 15·(-1) + (-1)|/√(64 + 225) = 56/17 = 3,29. El valor correcto es 3,29 m. Los demás valores provienen de errores comunes de razonamiento: 56 m resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 2,43 m resulta de quien dividió por a + b en lugar de √(a² + b²); 0,19 m resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "4dba8659-41a3-bfcb-3d30-49d5d3db2956": {
+  "prompt": "¿Cuál es la pendiente de la recta que pasa por los puntos A(1, 7) y B(13, 23)?",
+  "options": [
+   "28,00",
+   "4,00",
+   "1,33",
+   "0,75"
+  ],
+  "explanation": "Resolución: m = Δy/Δx = 16/12 = 1,33. El valor correcto es 1,33. Los demás valores provienen de errores comunes de razonamiento: 0,75 resulta de quien invirtió la razón (Δx/Δy); 4,00 resulta de quien restó las diferencias en lugar de dividir; 28,00 resulta de quien sumó las diferencias en lugar de dividir. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "4dd36847-11c7-e54c-43a0-c22f3984481d": {
+  "prompt": "Dos excursionistas salen del mismo campamento por caminos rectos que forman 120°. Uno recorre 33 km y el otro 7 km. ¿Cuál es la distancia entre ellos, en km?",
+  "options": [
+   "37 km",
+   "40 km",
+   "30,12 km",
+   "33,73 km"
+  ],
+  "explanation": "Resolución: c² = 33² + 7² − 2·33·7·cos 120° = 1089 + 49 + 231 = 1369; c = 37. El valor correcto es 37 km. Los demás valores provienen de errores comunes de razonamiento: 30,12 km resulta de quien usó el signo contrario en el término del coseno (cos 120° tiene signo negativo); 33,73 km resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 40 km resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "4e4811cf-82b5-8fd5-52cb-3ff82b3b5fc1": {
+  "prompt": "En un plano cartesiano (unidades en metros), una cerca recta tiene ecuación 8x + 15y + 2 = 0; un poste fijado en (-5, -5). ¿Cuál es la menor distancia del poste a la cerca, en metros?",
+  "options": [
+   "0,39 m",
+   "4,91 m",
+   "113 m",
+   "6,65 m"
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(-5) + 15·(-5) + (2)|/√(64 + 225) = 113/17 = 6,65. El valor correcto es 6,65 m. Los demás valores provienen de errores comunes de razonamiento: 113 m resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 4,91 m resulta de quien dividió por a + b en lugar de √(a² + b²); 0,39 m resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "4f2043fb-d8e8-93a1-9907-d7cad2b3174e": {
+  "prompt": "Dos barcos zarpan del mismo puerto en rutas rectilíneas que forman 60° entre sí. Después de algunas horas, están a 30 km y 14 km del puerto. ¿Cuál es la distancia entre ellos, en km?",
+  "options": [
+   "38,94 km",
+   "26 km",
+   "44 km",
+   "33,11 km"
+  ],
+  "explanation": "Resolución: c² = 30² + 14² − 2·30·14·cos 60° = 900 + 196 − 420 = 676; c = 26. El valor correcto es 26 km. Los demás valores provienen de errores comunes de razonamiento: 38,94 km resulta de quien usó el signo contrario en el término del coseno (cos 60° tiene signo positivo); 33,11 km resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 44 km resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "4fdbfc25-97ad-d98b-bb7f-fd49472ccbe8": {
+  "prompt": "Dos excursionistas salen del mismo campamento por caminos rectos que forman 120°. Uno recorre 21 km y el otro 99 km. ¿Cuál es la distancia entre ellos, en km?",
+  "options": [
+   "101,20 km",
+   "90,35 km",
+   "111 km",
+   "120 km"
+  ],
+  "explanation": "Resolución: c² = 21² + 99² − 2·21·99·cos 120° = 441 + 9801 + 2079 = 12321; c = 111. El valor correcto es 111 km. Los demás valores provienen de errores comunes de razonamiento: 90,35 km resulta de quien usó el signo contrario en el término del coseno (cos 120° tiene signo negativo); 101,20 km resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 120 km resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "5004ee1d-0da5-6556-2a0d-3b1679e40a3e": {
+  "prompt": "Un cubo tiene arista de 5 cm. Si la arista se multiplica por 2, ¿cuántas veces mayor queda el volumen del cubo?",
+  "options": [
+   "6 veces",
+   "8 veces",
+   "4 veces",
+   "2 veces"
+  ],
+  "explanation": "Resolución: V = a³; (k·a)³ = k³·a³ → el volumen queda 8 veces mayor. El valor correcto es 8 veces. Los demás valores provienen de errores comunes de razonamiento: 2 veces resulta de quien supuso que el volumen crece en la misma razón que la arista; 4 veces resulta de quien usó la razón de las áreas (k²) en lugar de la de los volúmenes; 6 veces resulta de quien multiplicó el factor por 3 en lugar de elevarlo al cubo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "50abf50d-0a31-bf02-a1f7-4498f2e72c93": {
+  "prompt": "Un parterre circular tiene radio de 7 m. Usando π = 3,14, ¿cuál es el área del parterre, en m²?",
+  "options": [
+   "43,96 m²",
+   "49,00 m²",
+   "153,86 m²",
+   "615,44 m²"
+  ],
+  "explanation": "A = πr² = 3,14·49 = 153,86 m². Verifique siempre la unidad y la interpretación del enunciado antes de elegir. Por qué las demás son incorrectas: 43,96 m² es la longitud 2πr, no el área; 615,44 m² usa el diámetro (14) en lugar del radio; 49,00 m² calcula solo r², olvidando π."
+ },
+ "516c5b29-d971-2cc8-d0cc-4139c0a58a9d": {
+  "prompt": "En un plano cartesiano, ¿cuál es la distancia entre los puntos A(8, 7) y B(23, 27)?",
+  "options": [
+   "35",
+   "20",
+   "625",
+   "25"
+  ],
+  "explanation": "Resolución: d = √((23 − 8)² + (27 − 7)²) = √(225 + 400) = 25. El valor correcto es 25. Los demás valores provienen de errores comunes de razonamiento: 35 resulta de quien sumó las diferencias de las coordenadas, sin aplicar Pitágoras; 625 resulta de quien olvidó extraer la raíz cuadrada; 20 resulta de quien tomó solo la mayor diferencia de coordenadas. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "52056188-9b1b-7f94-5ac0-065c84d33afd": {
+  "prompt": "Un cono circular recto tiene radio de la base igual a 6 cm y generatriz igual a 10 cm. ¿Cuál es su volumen?",
+  "options": [
+   "120π cm³",
+   "48π cm³",
+   "96π cm³",
+   "288π cm³"
+  ],
+  "explanation": "La altura sale del triángulo rectángulo formado por radio, altura y generatriz: h = √(10² − 6²) = 8. El volumen es V = (1/3)·π·r²·h = (1/3)·π·36·8 = 96π. El valor 288π olvida el factor 1/3 del volumen del cono. El valor 120π usa la generatriz como si fuera la altura: (1/3)·π·36·10. El valor 48π calcula la altura como g − r = 4, lo que no se deriva del teorema de Pitágoras."
+ },
+ "522b178f-b421-4192-2bd6-e29cc4c61209": {
+  "prompt": "Dos barcos zarpan del mismo puerto en rutas rectilíneas que forman 60° entre sí. Después de algunas horas, están a 21 km y 16 km del puerto. ¿Cuál es la distancia entre ellos, en km?",
+  "options": [
+   "37 km",
+   "32,14 km",
+   "19 km",
+   "26,40 km"
+  ],
+  "explanation": "Resolución: c² = 21² + 16² − 2·21·16·cos 60° = 441 + 256 − 336 = 361; c = 19. El valor correcto es 19 km. Los demás valores provienen de errores comunes de razonamiento: 32,14 km resulta de quien usó el signo contrario en el término del coseno (cos 60° tiene signo positivo); 26,40 km resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 37 km resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "529cfedf-f3be-5a8b-9ab0-f921c3aa289a": {
+  "prompt": "Dos excursionistas salen del mismo campamento por caminos rectos que forman 120°. Uno recorre 16 km y el otro 39 km. ¿Cuál es la distancia entre ellos, en km?",
+  "options": [
+   "49 km",
+   "55 km",
+   "42,15 km",
+   "33,96 km"
+  ],
+  "explanation": "Resolución: c² = 16² + 39² − 2·16·39·cos 120° = 256 + 1521 + 624 = 2401; c = 49. El valor correcto es 49 km. Los demás valores provienen de errores comunes de razonamiento: 33,96 km resulta de quien usó el signo contrario en el término del coseno (cos 120° tiene signo negativo); 42,15 km resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 55 km resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "559b0260-3e06-dac6-eef4-0df0e0d845cd": {
+  "prompt": "En un plano cartesiano, la recta r tiene ecuación 8x + 6y + 14 = 0; el punto P = (8, -6). ¿Cuál es la distancia de P a r, en unidades?",
+  "options": [
+   "3 u.c.",
+   "4,20 u.c.",
+   "0,42 u.c.",
+   "42 u.c."
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(8) + 6·(-6) + (14)|/√(64 + 36) = 42/10 = 4,20. El valor correcto es 4,20 u.c.. Los demás valores provienen de errores comunes de razonamiento: 42 u.c. resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 3 u.c. resulta de quien dividió por a + b en lugar de √(a² + b²); 0,42 u.c. resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "5633f484-4c25-5124-277b-29b7ffc77ca0": {
+  "prompt": "En un plano cartesiano, ¿cuál es la distancia entre los puntos A(5, 9) y B(10, 21)?",
+  "options": [
+   "13",
+   "169",
+   "17",
+   "12"
+  ],
+  "explanation": "Resolución: d = √((10 − 5)² + (21 − 9)²) = √(25 + 144) = 13. El valor correcto es 13. Los demás valores provienen de errores comunes de razonamiento: 17 resulta de quien sumó las diferencias de las coordenadas, sin aplicar Pitágoras; 169 resulta de quien olvidó extraer la raíz cuadrada; 12 resulta de quien tomó solo la mayor diferencia de coordenadas. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "56c2dcec-a1e2-e187-37a9-604219bfd18a": {
+  "prompt": "Dos barcos zarpan del mismo puerto en rutas rectilíneas que forman 120° entre sí. Después de algunas horas, están a 11 km y 24 km del puerto. ¿Cuál es la distancia entre ellos, en km?",
+  "options": [
+   "35 km",
+   "31 km",
+   "20,81 km",
+   "26,40 km"
+  ],
+  "explanation": "Resolución: c² = 11² + 24² − 2·11·24·cos 120° = 121 + 576 + 264 = 961; c = 31. El valor correcto es 31 km. Los demás valores provienen de errores comunes de razonamiento: 20,81 km resulta de quien usó el signo contrario en el término del coseno (cos 120° tiene signo negativo); 26,40 km resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 35 km resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "5845a9f6-dddd-70eb-4ac4-7fdecafebb9c": {
+  "prompt": "En un plano cartesiano (unidades en metros), una cerca recta tiene ecuación 15x + 8y − 14 = 0; un poste fijado en (-4, -6). ¿Cuál es la menor distancia del poste a la cerca, en metros?",
+  "options": [
+   "5,30 m",
+   "122 m",
+   "0,42 m",
+   "7,18 m"
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |15·(-4) + 8·(-6) + (-14)|/√(225 + 64) = 122/17 = 7,18. El valor correcto es 7,18 m. Los demás valores provienen de errores comunes de razonamiento: 122 m resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 5,30 m resulta de quien dividió por a + b en lugar de √(a² + b²); 0,42 m resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "5a0fc706-b5b3-dee1-845b-b845dcfd2102": {
+  "prompt": "Dos barcos zarpan del mismo puerto en rutas rectilíneas que forman 120° entre sí. Después de algunas horas, están a 35 km y 13 km del puerto. ¿Cuál es la distancia entre ellos, en km?",
+  "options": [
+   "37,34 km",
+   "43 km",
+   "48 km",
+   "30,64 km"
+  ],
+  "explanation": "Resolución: c² = 35² + 13² − 2·35·13·cos 120° = 1225 + 169 + 455 = 1849; c = 43. El valor correcto es 43 km. Los demás valores provienen de errores comunes de razonamiento: 30,64 km resulta de quien usó el signo contrario en el término del coseno (cos 120° tiene signo negativo); 37,34 km resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 48 km resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "5b44e0ec-ba52-7c46-a05c-1d0a441cebf9": {
+  "prompt": "Sabiendo que sen x = 3/5 y que x está en el segundo cuadrante, ¿cuál es el valor de tg x?",
+  "options": [
+   "−4/3",
+   "3/4",
+   "4/3",
+   "−3/4"
+  ],
+  "explanation": "cos²x = 1 − 9/25 = 16/25, y en el segundo cuadrante cos x = −4/5. Entonces tg x = sen x / cos x = (3/5)/(−4/5) = −3/4. Por qué las demás son incorrectas: 3/4 ignora el signo negativo del coseno en el segundo cuadrante; −4/3 invierte la razón, calculando cos x / sen x; 4/3 invierte la razón y además ignora el signo del coseno."
+ },
+ "5bdee8b4-da09-72aa-a0a9-84cc7fd5f5a5": {
+  "prompt": "En un plano cartesiano, la recta r tiene ecuación 8x + 15y + 13 = 0; el punto P = (-2, -2). ¿Cuál es la distancia de P a r, en unidades?",
+  "options": [
+   "33 u.c.",
+   "1,94 u.c.",
+   "1,43 u.c.",
+   "0,11 u.c."
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(-2) + 15·(-2) + 13|/√(64 + 225) = 33/17 ≈ 1,94. El valor correcto es 1,94 u.c. Los demás valores provienen de errores comunes: 33 u.c. resulta de quien olvidó dividir el módulo por √(a² + b²); 1,43 u.c. resulta de quien dividió por a + b (33/23) en lugar de √(a² + b²); 0,11 u.c. resulta de quien dividió por a² + b² (33/289), sin extraer la raíz. Antes de operar, verifique qué fórmula se aplica al enunciado."
+ },
+ "5fb06c68-6e76-4692-ece7-b4c7de1eb130": {
+  "prompt": "Una recta pasa por los puntos (1, 3) y (4, 9). ¿En qué punto interseca el eje x?",
+  "options": [
+   "(−2, 0)",
+   "(0, 1)",
+   "(1/2, 0)",
+   "(−1/2, 0)"
+  ],
+  "explanation": "Pendiente: m = (9 − 3)/(4 − 1) = 2. Ecuación: y − 3 = 2(x − 1), es decir, y = 2x + 1. Con y = 0: x = −1/2. El punto es (−1/2, 0). Por qué las demás son incorrectas: (1/2, 0) se equivoca de signo al despejar x en 2x + 1 = 0; (0, 1) es la intersección con el eje y, no con el eje x; (−2, 0) multiplica por 2 en lugar de dividir al despejar x."
+ },
+ "61792e23-a92c-efc4-ad27-0ece9982ba73": {
+  "prompt": "Una escalera de 13 m de longitud está apoyada en una pared vertical, con el pie a 5 m de la pared. ¿A qué altura de la pared toca la escalera, en metros?",
+  "options": [
+   "13,93 m",
+   "8 m",
+   "12 m",
+   "18 m"
+  ],
+  "explanation": "Resolución: h² = 13² − 5² = 144 → h = 12 m. El valor correcto es 12 m. Los demás valores provienen de errores comunes de razonamiento: 8 m resulta de quien restó las medidas en lugar de aplicar el teorema de Pitágoras; 18 m resulta de quien sumó las medidas en lugar de aplicar el teorema de Pitágoras; 13,93 m resulta de quien sumó los cuadrados en lugar de restarlos (trató la escalera como cateto). Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "62a213f4-90f6-92ba-6df2-84ac143bd963": {
+  "prompt": "Un parterre tiene forma de trapecio con bases de 20 m y 10 m y altura de 8 m. ¿Cuál es el área del parterre, en m²?",
+  "options": [
+   "23 m²",
+   "120 m²",
+   "240 m²",
+   "800 m²"
+  ],
+  "explanation": "Resolución: A = (B + b)·h/2 = (20 + 10)·8/2 = 120 m². El valor correcto es 120 m². Los demás valores provienen de errores comunes de razonamiento: 240 m² resulta de quien olvidó dividir por 2; 800 m² resulta de quien multiplicó las bases en lugar de sumarlas; 23 m² resulta de quien sumó la media de las bases con la altura en lugar de multiplicar. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "63af3c74-0ceb-e2cd-3636-cbc612d40851": {
+  "prompt": "En un plano cartesiano, la recta r tiene ecuación 4x + 3y + 19 = 0; el punto P = (4, 5). ¿Cuál es la distancia de P a r, en unidades?",
+  "options": [
+   "2 u.c.",
+   "50 u.c.",
+   "10 u.c.",
+   "7,14 u.c."
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |4·(4) + 3·(5) + (19)|/√(16 + 9) = 50/5 = 10,00. El valor correcto es 10 u.c.. Los demás valores provienen de errores comunes de razonamiento: 50 u.c. resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 7,14 u.c. resulta de quien dividió por a + b en lugar de √(a² + b²); 2 u.c. resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "67a50f62-6414-5400-9cc6-65a4c21c603d": {
+  "prompt": "En un plano cartesiano, ¿cuál es la distancia entre los puntos A(2, 4) y B(11, 16)?",
+  "options": [
+   "225",
+   "12",
+   "15",
+   "21"
+  ],
+  "explanation": "Resolución: d = √((11 − 2)² + (16 − 4)²) = √(81 + 144) = 15. El valor correcto es 15. Los demás valores provienen de errores comunes de razonamiento: 21 resulta de quien sumó las diferencias de las coordenadas, sin aplicar Pitágoras; 225 resulta de quien olvidó extraer la raíz cuadrada; 12 resulta de quien tomó solo la mayor diferencia de coordenadas. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "67e1e116-08ed-91f8-f14e-b5467dd206f9": {
+  "prompt": "Dos excursionistas salen del mismo campamento por caminos rectos que forman 60°. Uno recorre 72 km y el otro 105 km. ¿Cuál es la distancia entre ellos, en km?",
+  "options": [
+   "127,31 km",
+   "154,17 km",
+   "177 km",
+   "93 km"
+  ],
+  "explanation": "Resolución: c² = 72² + 105² − 2·72·105·cos 60° = 5184 + 11025 − 7560 = 8649; c = 93. El valor correcto es 93 km. Los demás valores provienen de errores comunes de razonamiento: 154,17 km resulta de quien usó el signo contrario en el término del coseno (cos 60° tiene signo positivo); 127,31 km resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 177 km resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "68061863-837e-24bc-bf2c-4beae6922ae6": {
+  "prompt": "En un plano cartesiano, la recta r tiene ecuación 12x + 5y + 14 = 0; el punto P = (5, 2). ¿Cuál es la distancia de P a r, en unidades?",
+  "options": [
+   "0,50 u.c.",
+   "4,94 u.c.",
+   "84 u.c.",
+   "6,46 u.c."
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |12·(5) + 5·(2) + (14)|/√(144 + 25) = 84/13 = 6,46. El valor correcto es 6,46 u.c.. Los demás valores provienen de errores comunes de razonamiento: 84 u.c. resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 4,94 u.c. resulta de quien dividió por a + b en lugar de √(a² + b²); 0,50 u.c. resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "68458e58-f55b-6f82-b3fa-243ba0b30d8f": {
+  "prompt": "¿Cuál es el radio de la circunferencia de ecuación x² + y² − 6x + 4y − 12 = 0?",
+  "options": [
+   "5",
+   "√17",
+   "25",
+   "2√3"
+  ],
+  "explanation": "Completando cuadrados: (x − 3)² + (y + 2)² = 12 + 9 + 4 = 25. El centro es (3, −2) y el radio es √25 = 5. Por qué las demás son incorrectas: 25 es el valor de r², sin extraer la raíz cuadrada; 2√3 ignora las constantes 9 y 4 sumadas al completar los cuadrados; √17 resta 4 en lugar de sumarlo al completar el cuadrado en y."
+ },
+ "685c571c-fb38-3d79-2bf5-13683af872d1": {
+  "prompt": "Un parterre tiene forma de trapecio con bases de 20 m y 6 m y altura de 6 m. ¿Cuál es el área del parterre, en m²?",
+  "options": [
+   "156 m²",
+   "360 m²",
+   "78 m²",
+   "19 m²"
+  ],
+  "explanation": "Resolución: A = (B + b)·h/2 = (20 + 6)·6/2 = 78 m². El valor correcto es 78 m². Los demás valores provienen de errores comunes de razonamiento: 156 m² resulta de quien olvidó dividir por 2; 360 m² resulta de quien multiplicó las bases en lugar de sumarlas; 19 m² resulta de quien sumó la media de las bases con la altura en lugar de multiplicar. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "696f5179-d7b6-f856-5388-70029462c5e1": {
+  "prompt": "En un plano cartesiano (unidades en metros), una cerca recta tiene ecuación 4x + 3y + 8 = 0; un poste fijado en (-6, 3). ¿Cuál es la menor distancia del poste a la cerca, en metros?",
+  "options": [
+   "1 m",
+   "1,40 m",
+   "7 m",
+   "0,28 m"
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |4·(-6) + 3·(3) + (8)|/√(16 + 9) = 7/5 = 1,40. El valor correcto es 1,40 m. Los demás valores provienen de errores comunes de razonamiento: 7 m resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 1 m resulta de quien dividió por a + b en lugar de √(a² + b²); 0,28 m resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "69a75baa-47bf-6892-e97a-8f9a8337eda0": {
+  "prompt": "Una esfera está inscrita en un cubo de arista 6 cm. Usando π = 3,14, ¿cuál es el volumen, en cm³, de la región del cubo exterior a la esfera?",
+  "options": [
+   "102,96",
+   "131,22",
+   "113,04",
+   "178,32"
+  ],
+  "explanation": "La esfera inscrita tiene radio 3 cm y volumen (4/3)·3,14·27 = 113,04 cm³. El volumen del cubo es 216 cm³, por lo que la región exterior mide 216 − 113,04 = 102,96 cm³. El valor 113,04 es solo el volumen de la esfera; 178,32 usa r² en lugar de r³ en el volumen de la esfera; 131,22 olvida el factor 4/3."
+ },
+ "6a1b37a0-a1db-42c6-aee5-2a8f02e7ee67": {
+  "prompt": "En un plano cartesiano, ¿cuál es la distancia entre los puntos A(4, 8) y B(16, 24)?",
+  "options": [
+   "28",
+   "400",
+   "20",
+   "16"
+  ],
+  "explanation": "Resolución: d = √((16 − 4)² + (24 − 8)²) = √(144 + 256) = 20. El valor correcto es 20. Los demás valores provienen de errores comunes de razonamiento: 28 resulta de quien sumó las diferencias de las coordenadas, sin aplicar Pitágoras; 400 resulta de quien olvidó extraer la raíz cuadrada; 16 resulta de quien tomó solo la mayor diferencia de coordenadas. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "6abd0f25-b9e4-dc04-3c5d-03504499b4a1": {
+  "prompt": "Una escalera de 10 m de longitud está apoyada en una pared vertical, con el pie a 6 m de la pared. ¿A qué altura de la pared toca la escalera, en metros?",
+  "options": [
+   "4 m",
+   "11,66 m",
+   "8 m",
+   "16 m"
+  ],
+  "explanation": "Resolución: h² = 10² − 6² = 64 → h = 8 m. El valor correcto es 8 m. Los demás valores provienen de errores comunes de razonamiento: 4 m resulta de quien restó las medidas en lugar de aplicar el teorema de Pitágoras; 16 m resulta de quien sumó las medidas en lugar de aplicar el teorema de Pitágoras; 11,66 m resulta de quien sumó los cuadrados en lugar de restarlos (trató la escalera como cateto). Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "6b73d2ad-9bf6-8ab2-e4cb-2afc126001c4": {
+  "prompt": "En un plano cartesiano (unidades en metros), una cerca recta tiene ecuación 6x + 8y − 17 = 0; un poste fijado en (-2, 2). ¿Cuál es la menor distancia del poste a la cerca, en metros?",
+  "options": [
+   "0,93 m",
+   "0,13 m",
+   "13 m",
+   "1,30 m"
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |6·(-2) + 8·(2) + (-17)|/√(36 + 64) = 13/10 = 1,30. El valor correcto es 1,30 m. Los demás valores provienen de errores comunes de razonamiento: 13 m resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 0,93 m resulta de quien dividió por a + b en lugar de √(a² + b²); 0,13 m resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "71aea86f-6d42-bf00-41f1-6de2794953e8": {
+  "prompt": "En un plano cartesiano, ¿cuál es la distancia entre los puntos A(8, 5) y B(20, 10)?",
+  "options": [
+   "12",
+   "169",
+   "13",
+   "17"
+  ],
+  "explanation": "Resolución: d = √((20 − 8)² + (10 − 5)²) = √(144 + 25) = 13. El valor correcto es 13. Los demás valores provienen de errores comunes de razonamiento: 17 resulta de quien sumó las diferencias de las coordenadas, sin aplicar Pitágoras; 169 resulta de quien olvidó extraer la raíz cuadrada; 12 resulta de quien tomó solo la mayor diferencia de coordenadas. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "71ddf710-765c-d3be-7d72-00c60605f7f8": {
+  "prompt": "Un tanque de agua tiene forma de paralelepípedo con 2 m de largo, 5 m de ancho y 2 m de alto. ¿Cuántos litros de agua caben cuando está lleno? (1 m³ = 1.000 L)",
+  "options": [
+   "48.000 L",
+   "2.000 L",
+   "20 L",
+   "20.000 L"
+  ],
+  "explanation": "Resolución: V = 2·5·2 = 20 m³ = 20.000 L. El valor correcto es 20.000 L. Los demás valores provienen de errores comunes de razonamiento: 20 L resulta de quien indicó el volumen en m³, sin convertir a litros; 48.000 L resulta de quien calculó el área de la superficie en lugar del volumen; 2.000 L resulta de quien convirtió m³ en litros multiplicando por 100. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "7332048e-4370-89e6-6fe8-5d5cd112abb2": {
+  "prompt": "En un plano cartesiano, la recta r tiene ecuación 4x + 3y − 12 = 0; el punto P = (-4, 2). ¿Cuál es la distancia de P a r, en unidades?",
+  "options": [
+   "22 u.c.",
+   "0,88 u.c.",
+   "4,40 u.c.",
+   "3,14 u.c."
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |4·(-4) + 3·(2) + (-12)|/√(16 + 9) = 22/5 = 4,40. El valor correcto es 4,40 u.c.. Los demás valores provienen de errores comunes de razonamiento: 22 u.c. resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 3,14 u.c. resulta de quien dividió por a + b en lugar de √(a² + b²); 0,88 u.c. resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "742f3fd5-cba6-c74d-82ea-e12ece787f85": {
+  "prompt": "¿Cuál es la abscisa (coordenada x) del punto medio del segmento de extremos A(9, 5) y B(21, 21)?",
+  "options": [
+   "15",
+   "12",
+   "13",
+   "30"
+  ],
+  "explanation": "Resolución: xₘ = (9 + 21)/2 = 15. El valor correcto es 15. Los demás valores provienen de errores comunes de razonamiento: 30 resulta de quien sumó las abscisas sin dividir por 2; 12 resulta de quien indicó la diferencia entre las abscisas; 13 resulta de quien calculó la ordenada del punto medio. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "74dfa3d3-db83-6331-118c-007961e5ff77": {
+  "prompt": "En un mapa con escala de 1 unidad = 1 km, una carretera rectilínea tiene ecuación 6x + 8y − 17 = 0; una ciudad ubicada en (-3, -4). ¿Cuál es la menor distancia de la ciudad a la carretera, en km?",
+  "options": [
+   "4,79 km",
+   "0,67 km",
+   "6,70 km",
+   "67 km"
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |6·(-3) + 8·(-4) + (-17)|/√(36 + 64) = 67/10 = 6,70. El valor correcto es 6,70 km. Los demás valores provienen de errores comunes de razonamiento: 67 km resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 4,79 km resulta de quien dividió por a + b en lugar de √(a² + b²); 0,67 km resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "76a6f92c-58c5-a5d9-440d-ee6b7ba8ad1b": {
+  "prompt": "En un plano cartesiano, la recta r tiene ecuación 15x + 8y + 0 = 0; el punto P = (2, 6). ¿Cuál es la distancia de P a r, en unidades?",
+  "options": [
+   "4,59 u.c.",
+   "0,27 u.c.",
+   "78 u.c.",
+   "3,39 u.c."
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |15·(2) + 8·(6) + (0)|/√(225 + 64) = 78/17 = 4,59. El valor correcto es 4,59 u.c.. Los demás valores provienen de errores comunes de razonamiento: 78 u.c. resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 3,39 u.c. resulta de quien dividió por a + b en lugar de √(a² + b²); 0,27 u.c. resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "76ee6e4a-4f25-ee9b-700a-c46588e86954": {
+  "prompt": "Una rampa de 30 m de longitud forma 30° con el suelo. Datos: sen 30° = 0,5 y cos 30° = 0,87. ¿Cuál es la altura que alcanza la rampa, en metros?",
+  "options": [
+   "26,10 m",
+   "30 m",
+   "15 m",
+   "60 m"
+  ],
+  "explanation": "Resolución: altura = c·sen 30° = 30·0,5 = 15,00 m. El valor correcto es 15 m. Los demás valores provienen de errores comunes de razonamiento: 26,10 m resulta de quien cambió seno por coseno; 60 m resulta de quien dividió la longitud por la razón trigonométrica en lugar de multiplicar; 30 m resulta de quien tomó la longitud de la rampa como la medida pedida. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "770193b4-68d6-9f7d-c865-2f890f070b27": {
+  "prompt": "Dos cables de acero de 22 m y 70 m van desde la parte superior de un mástil hasta el suelo, formando 60° entre sí en la parte superior. ¿Cuál es la distancia, en metros, entre los puntos en que tocan el suelo (suponga los tres puntos en el mismo plano)?",
+  "options": [
+   "73,38 m",
+   "83,21 m",
+   "62 m",
+   "92 m"
+  ],
+  "explanation": "Resolución: c² = 22² + 70² − 2·22·70·cos 60° = 484 + 4900 − 1540 = 3844; c = 62. El valor correcto es 62 m. Los demás valores provienen de errores comunes de razonamiento: 83,21 m resulta de quien usó el signo contrario en el término del coseno (cos 60° tiene signo positivo); 73,38 m resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 92 m resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "775c8114-85c5-56db-0a46-33da16059239": {
+  "prompt": "¿En qué ordenada interseca el eje y la recta que pasa por los puntos (1, 3) y (4, 9)?",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "−1"
+  ],
+  "explanation": "La pendiente es (9 − 3)/(4 − 1) = 2, y la ecuación es y − 3 = 2(x − 1), es decir, y = 2x + 1. En x = 0, y = 1. El valor 2 es la pendiente, no el coeficiente lineal; 3 es la ordenada del primer punto, que no está sobre el eje y; −1 proviene de equivocar el signo al despejar el término independiente (3 − 2 = 1, no −1)."
+ },
+ "77bf4638-3dae-647d-f1a2-1c69d35550d2": {
+  "prompt": "Dos barcos zarpan del mismo puerto en rutas rectilíneas que forman 60° entre sí. Después de algunas horas, están a 3 km y 3 km del puerto. ¿Cuál es la distancia entre ellos, en km?",
+  "options": [
+   "4,24 km",
+   "5,20 km",
+   "3 km",
+   "6 km"
+  ],
+  "explanation": "Resolución: c² = 3² + 3² − 2·3·3·cos 60° = 9 + 9 − 9 = 9; c = 3. El valor correcto es 3 km. Los demás valores provienen de errores comunes de razonamiento: 5,20 km resulta de quien usó el signo contrario en el término del coseno (cos 60° tiene signo positivo); 4,24 km resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 6 km resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "77e24201-94ba-60e0-3848-2d1e6ff75739": {
+  "prompt": "¿Cuál es la pendiente de la recta que pasa por los puntos A(6, 4) y B(21, 24)?",
+  "options": [
+   "5,00",
+   "0,75",
+   "35,00",
+   "1,33"
+  ],
+  "explanation": "Resolución: m = Δy/Δx = 20/15 = 1,33. El valor correcto es 1,33. Los demás valores provienen de errores comunes de razonamiento: 0,75 resulta de quien invirtió la razón (Δx/Δy); 5,00 resulta de quien restó las diferencias en lugar de dividir; 35,00 resulta de quien sumó las diferencias en lugar de dividir. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "793ddcfe-740e-e1f6-9e1d-1b93503cd379": {
+  "prompt": "Dos excursionistas salen del mismo campamento por caminos rectos que forman 120°. Uno recorre 15 km y el otro 9 km. ¿Cuál es la distancia entre ellos, en km?",
+  "options": [
+   "13,08 km",
+   "17,49 km",
+   "21 km",
+   "24 km"
+  ],
+  "explanation": "Resolución: c² = 15² + 9² − 2·15·9·cos 120° = 225 + 81 + 135 = 441; c = 21. El valor correcto es 21 km. Los demás valores provienen de errores comunes de razonamiento: 13,08 km resulta de quien usó el signo contrario en el término del coseno (cos 120° tiene signo negativo); 17,49 km resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 24 km resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "7bc4d8de-dbb2-64cd-65ad-0c552f54b943": {
+  "prompt": "En un plano cartesiano (unidades en metros), una cerca recta tiene ecuación 12x + 5y − 7 = 0; un poste fijado en (4, 0). ¿Cuál es la menor distancia del poste a la cerca, en metros?",
+  "options": [
+   "0,24 m",
+   "3,15 m",
+   "2,41 m",
+   "41 m"
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |12·(4) + 5·(0) + (-7)|/√(144 + 25) = 41/13 = 3,15. El valor correcto es 3,15 m. Los demás valores provienen de errores comunes de razonamiento: 41 m resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 2,41 m resulta de quien dividió por a + b en lugar de √(a² + b²); 0,24 m resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "7c693e62-efb3-788d-20c6-c65a8f9cb5f1": {
+  "prompt": "Un parterre tiene forma de trapecio con bases de 14 m y 10 m y altura de 5 m. ¿Cuál es el área del parterre, en m²?",
+  "options": [
+   "350 m²",
+   "120 m²",
+   "17 m²",
+   "60 m²"
+  ],
+  "explanation": "Resolución: A = (B + b)·h/2 = (14 + 10)·5/2 = 60 m². El valor correcto es 60 m². Los demás valores provienen de errores comunes de razonamiento: 120 m² resulta de quien olvidó dividir por 2; 350 m² resulta de quien multiplicó las bases en lugar de sumarlas; 17 m² resulta de quien sumó la media de las bases con la altura en lugar de multiplicar. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "7df3d015-f48f-0c77-57bc-c05ee6dae982": {
+  "prompt": "Un cono tiene radio de la base de 3 cm y altura de 4 cm. Usando π = 3,14, ¿cuál es su volumen, en cm³?",
+  "options": [
+   "37,68",
+   "113,04",
+   "12,56",
+   "18,84"
+  ],
+  "explanation": "El volumen del cono es V = (1/3)·π·r²·h = (1/3)·3,14·9·4 = 37,68 cm³. El valor 113,04 es el volumen del cilindro, sin el factor 1/3; 12,56 usa r en lugar de r²; 18,84 corresponde a la longitud de la circunferencia de la base (2πr), magnitud diferente."
+ },
+ "7e592a0b-29bf-533e-6d23-88a60fed2de2": {
+  "prompt": "Considere la ecuación 2sen²x − sen x − 1 = 0 en el intervalo 0 ≤ x < 2π. ¿Cuál es la suma de todas las soluciones?",
+  "options": [
+   "3π",
+   "9π/2",
+   "7π/2",
+   "3π/2"
+  ],
+  "explanation": "Con s = sen x, la ecuación 2s² − s − 1 = 0 tiene raíces s = 1 y s = −1/2. Para sen x = 1: x = π/2. Para sen x = −1/2: x = 7π/6 y x = 11π/6. La suma es π/2 + 7π/6 + 11π/6 = 3π/6 + 7π/6 + 11π/6 = 21π/6 = 7π/2. El valor 3π ignora la raíz sen x = 1 y suma solo las dos soluciones de sen x = −1/2. El valor 3π/2 viene de usar sen x = 1/2 en lugar de −1/2 (soluciones π/6 y 5π/6, más π/2). El valor 9π/2 cambia sen x = 1 por sen x = −1, incluyendo 3π/2."
+ },
+ "80f09dee-8834-4200-8b85-c3197994215a": {
+  "prompt": "En un plano cartesiano, ¿cuál es la distancia entre los puntos A(2, 7) y B(11, 19)?",
+  "options": [
+   "15",
+   "225",
+   "12",
+   "21"
+  ],
+  "explanation": "Resolución: d = √((11 − 2)² + (19 − 7)²) = √(81 + 144) = 15. El valor correcto es 15. Los demás valores provienen de errores comunes de razonamiento: 21 resulta de quien sumó las diferencias de las coordenadas, sin aplicar Pitágoras; 225 resulta de quien olvidó extraer la raíz cuadrada; 12 resulta de quien tomó solo la mayor diferencia de coordenadas. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "823a0650-ed85-58bc-a2a2-5877e7282b7b": {
+  "prompt": "Una plaza circular de radio 10 m tiene, en el centro, un lago también circular de radio 3 m. Usando π = 3,14, ¿cuál es el área del césped alrededor del lago, en m²?",
+  "options": [
+   "153,86 m²",
+   "314 m²",
+   "28,26 m²",
+   "285,74 m²"
+  ],
+  "explanation": "Resolución: A = π(R² − r²) = 3,14·(100 − 9) = 285,74 m². El valor correcto es 285,74 m². Los demás valores provienen de errores comunes de razonamiento: 153,86 m² resulta de quien elevó al cuadrado la diferencia de los radios en lugar de restar los cuadrados; 314 m² resulta de quien calculó el área de la plaza entera, sin descontar el lago; 28,26 m² resulta de quien calculó solo el área del lago. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "8331e395-d07a-e9ee-7994-1ade4775450c": {
+  "prompt": "El perímetro de un terreno rectangular es 72 m y el largo excede al ancho en 6 m. ¿Cuál es el área del terreno, en m²?",
+  "options": [
+   "36 m²",
+   "216 m²",
+   "315 m²",
+   "324 m²"
+  ],
+  "explanation": "Resolución: Ancho x; largo x + 6: 2(2x + 6) = 72 → x = 15. Área = 15·21 = 315 m². El valor correcto es 315 m². Los demás valores provienen de errores comunes de razonamiento: 324 m² resulta de quien trató el terreno como un cuadrado de lado igual a P/4; 216 m² resulta de quien multiplicó el semiperímetro por la diferencia entre los lados; 36 m² resulta de quien indicó la suma de los lados (semiperímetro) en lugar del área. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "84cf31c3-9aaa-7a5d-5475-f6ccd69e33d9": {
+  "prompt": "En un plano cartesiano, la recta r tiene ecuación 8x + 6y − 4 = 0; el punto P = (7, -6). ¿Cuál es la distancia de P a r, en unidades?",
+  "options": [
+   "16 u.c.",
+   "1,14 u.c.",
+   "0,16 u.c.",
+   "1,60 u.c."
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(7) + 6·(-6) + (-4)|/√(64 + 36) = 16/10 = 1,60. El valor correcto es 1,60 u.c.. Los demás valores provienen de errores comunes de razonamiento: 16 u.c. resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 1,14 u.c. resulta de quien dividió por a + b en lugar de √(a² + b²); 0,16 u.c. resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "853edae3-9045-5d10-b55c-32701623a4ed": {
+  "prompt": "En un plano cartesiano, la recta r tiene ecuación 8x + 15y − 8 = 0; el punto P = (0, 8). ¿Cuál es la distancia de P a r, en unidades?",
+  "options": [
+   "4,87 u.c.",
+   "112 u.c.",
+   "6,59 u.c.",
+   "0,39 u.c."
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(0) + 15·(8) + (-8)|/√(64 + 225) = 112/17 = 6,59. El valor correcto es 6,59 u.c.. Los demás valores provienen de errores comunes de razonamiento: 112 u.c. resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 4,87 u.c. resulta de quien dividió por a + b en lugar de √(a² + b²); 0,39 u.c. resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "86af80a4-a1f1-464b-905a-5115689e02e2": {
+  "prompt": "En un plano cartesiano, la recta r tiene ecuación 3x + 4y − 3 = 0; el punto P = (5, 3). ¿Cuál es la distancia de P a r, en unidades?",
+  "options": [
+   "3,43 u.c.",
+   "0,96 u.c.",
+   "4,80 u.c.",
+   "24 u.c."
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |3·(5) + 4·(3) + (-3)|/√(9 + 16) = 24/5 = 4,80. El valor correcto es 4,80 u.c.. Los demás valores provienen de errores comunes de razonamiento: 24 u.c. resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 3,43 u.c. resulta de quien dividió por a + b en lugar de √(a² + b²); 0,96 u.c. resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "87ed3c48-54d2-a957-233b-ceaf3e0c8858": {
+  "prompt": "¿Cuál es la abscisa (coordenada x) del punto medio del segmento de extremos A(6, 1) y B(10, 4)?",
+  "options": [
+   "2,50",
+   "8",
+   "16",
+   "4"
+  ],
+  "explanation": "Resolución: xₘ = (6 + 10)/2 = 8. El valor correcto es 8. Los demás valores provienen de errores comunes de razonamiento: 16 resulta de quien sumó las abscisas sin dividir por 2; 4 resulta de quien indicó la diferencia entre las abscisas; 2,50 resulta de quien calculó la ordenada del punto medio. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "895ce17e-43ff-65be-af6f-e44955174548": {
+  "prompt": "Una escalera de 5 m de longitud toca una pared vertical a 4 m de altura. ¿A qué distancia de la pared está el pie de la escalera, en metros?",
+  "options": [
+   "3 m",
+   "9 m",
+   "1 m",
+   "6,40 m"
+  ],
+  "explanation": "Resolución: d² = 5² − 4² = 9 → d = 3 m. El valor correcto es 3 m. Los demás valores provienen de errores comunes de razonamiento: 1 m resulta de quien restó las medidas en lugar de aplicar el teorema de Pitágoras; 9 m resulta de quien sumó las medidas en lugar de aplicar el teorema de Pitágoras; 6,40 m resulta de quien sumó los cuadrados en lugar de restarlos. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "8ac90f16-ba96-93d6-5cba-05810861267f": {
+  "prompt": "En un plano cartesiano, la recta r tiene ecuación 5x + 12y − 2 = 0; el punto P = (-1, -6). ¿Cuál es la distancia de P a r, en unidades?",
+  "options": [
+   "4,65 u.c.",
+   "6,08 u.c.",
+   "0,47 u.c.",
+   "79 u.c."
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |5·(-1) + 12·(-6) + (-2)|/√(25 + 144) = 79/13 = 6,08. El valor correcto es 6,08 u.c.. Los demás valores provienen de errores comunes de razonamiento: 79 u.c. resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 4,65 u.c. resulta de quien dividió por a + b en lugar de √(a² + b²); 0,47 u.c. resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "8af86f65-8bd1-2339-e1df-c4ad32901962": {
+  "prompt": "En un plano cartesiano, ¿cuál es la distancia entre los puntos A(3, 9) y B(18, 29)?",
+  "options": [
+   "20",
+   "25",
+   "625",
+   "35"
+  ],
+  "explanation": "Resolución: d = √((18 − 3)² + (29 − 9)²) = √(225 + 400) = 25. El valor correcto es 25. Los demás valores provienen de errores comunes de razonamiento: 35 resulta de quien sumó las diferencias de las coordenadas, sin aplicar Pitágoras; 625 resulta de quien olvidó extraer la raíz cuadrada; 20 resulta de quien tomó solo la mayor diferencia de coordenadas. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "8d9ec990-a09c-c1b2-96c4-6d333dc3e20f": {
+  "prompt": "¿Cuál es la abscisa (coordenada x) del punto medio del segmento de extremos A(4, 0) y B(16, 5)?",
+  "options": [
+   "20",
+   "10",
+   "2,50",
+   "12"
+  ],
+  "explanation": "Resolución: xₘ = (4 + 16)/2 = 10. El valor correcto es 10. Los demás valores provienen de errores comunes de razonamiento: 20 resulta de quien sumó las abscisas sin dividir por 2; 12 resulta de quien indicó la diferencia entre las abscisas; 2,50 resulta de quien calculó la ordenada del punto medio. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "8ef40f6e-2f1b-373f-a100-c29c4d9b9a1a": {
+  "prompt": "Un prisma recto tiene como base un triángulo rectángulo de catetos 6 cm y 8 cm y altura de 10 cm. ¿Cuál es el volumen del prisma?",
+  "options": [
+   "300 cm³",
+   "480 cm³",
+   "80 cm³",
+   "240 cm³"
+  ],
+  "explanation": "El área de la base es la mitad del producto de los catetos: 6 · 8 ÷ 2 = 24 cm². El volumen es el área de la base por la altura: 24 · 10 = 240 cm³. El valor 480 olvida el factor 1/2 del área del triángulo. El valor 80 usa el factor 1/3, propio de la pirámide. El valor 300 usa la altura del prisma (10) como si fuera un cateto en el área de la base."
+ },
+ "8fb1d46d-be17-9e58-0076-421a7fe5f6d7": {
+  "prompt": "Un cable de 10 m está tendido desde la parte superior de un poste hasta el suelo, formando 60° con el suelo. ¿Cuál es la distancia horizontal entre la base del poste y el extremo del cable, en metros? (cos 60° = 0,5)",
+  "options": [
+   "20 m",
+   "5 m",
+   "9,50 m",
+   "8,70 m"
+  ],
+  "explanation": "Resolución: distancia = 10·cos 60° = 5 m. El valor correcto es 5 m. Los demás valores provienen de errores comunes de razonamiento: 8,70 m resulta de quien usó el seno de 60° (0,87) en lugar del coseno; 20 m resulta de quien dividió el cable por cos 60° en lugar de multiplicar; 9,50 m resulta de quien restó el valor del coseno de la longitud. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "901ca9dd-e9ab-cec9-9152-0ba6666d54a5": {
+  "prompt": "En un mapa con escala de 1 unidad = 1 km, una carretera rectilínea tiene ecuación 12x + 5y − 11 = 0; una ciudad ubicada en (4, 7). ¿Cuál es la menor distancia de la ciudad a la carretera, en km?",
+  "options": [
+   "5,54 km",
+   "4,24 km",
+   "72 km",
+   "0,43 km"
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |12·(4) + 5·(7) + (-11)|/√(144 + 25) = 72/13 = 5,54. El valor correcto es 5,54 km. Los demás valores provienen de errores comunes de razonamiento: 72 km resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 4,24 km resulta de quien dividió por a + b en lugar de √(a² + b²); 0,43 km resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "9026b15c-6d95-b8ae-fd24-4e9ded4132a7": {
+  "prompt": "Dos cables de acero de 66 m y 14 m van desde la parte superior de un mástil hasta el suelo, formando 120° entre sí en la parte superior. ¿Cuál es la distancia, en metros, entre los puntos en que tocan el suelo (suponga los tres puntos en el mismo plano)?",
+  "options": [
+   "74 m",
+   "67,47 m",
+   "80 m",
+   "60,23 m"
+  ],
+  "explanation": "Resolución: c² = 66² + 14² − 2·66·14·cos 120° = 4356 + 196 + 924 = 5476; c = 74. El valor correcto es 74 m. Los demás valores provienen de errores comunes de razonamiento: 60,23 m resulta de quien usó el signo contrario en el término del coseno (cos 120° tiene signo negativo); 67,47 m resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 80 m resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "932ee97c-9fac-63f1-0559-0328ffd0b1e0": {
+  "prompt": "Dos excursionistas salen del mismo campamento por caminos rectos que forman 60°. Uno recorre 32 km y el otro 42 km. ¿Cuál es la distancia entre ellos, en km?",
+  "options": [
+   "38 km",
+   "74 km",
+   "52,80 km",
+   "64,28 km"
+  ],
+  "explanation": "Resolución: c² = 32² + 42² − 2·32·42·cos 60° = 1024 + 1764 − 1344 = 1444; c = 38. El valor correcto es 38 km. Los demás valores provienen de errores comunes de razonamiento: 64,28 km resulta de quien usó el signo contrario en el término del coseno (cos 60° tiene signo positivo); 52,80 km resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 74 km resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "934859f4-dd99-2c9f-690d-411fa827549f": {
+  "prompt": "Un triángulo tiene lados de 13 cm, 14 cm y 15 cm. ¿Cuál es el radio de la circunferencia inscrita en él?",
+  "options": [
+   "12 cm",
+   "4 cm",
+   "5,6 cm",
+   "8,125 cm"
+  ],
+  "explanation": "Semiperímetro s = 21. Por la fórmula de Herón, A = √(21·8·7·6) = 84 cm². El radio inscrito es r = A/s = 84/21 = 4 cm. Por qué las demás son incorrectas: 8,125 cm es el radio de la circunferencia circunscrita (abc/4A), no de la inscrita; 12 cm es la altura relativa al lado de 14 cm; 5,6 cm divide el área por un lado en lugar de por el semiperímetro."
+ },
+ "938a2339-bfa4-b302-d693-3087c2173c87": {
+  "prompt": "En un plano cartesiano, ¿cuál es la distancia entre los puntos A(1, 8) y B(6, 20)?",
+  "options": [
+   "169",
+   "12",
+   "13",
+   "17"
+  ],
+  "explanation": "Resolución: d = √((6 − 1)² + (20 − 8)²) = √(25 + 144) = 13. El valor correcto es 13. Los demás valores provienen de errores comunes de razonamiento: 17 resulta de quien sumó las diferencias de las coordenadas, sin aplicar Pitágoras; 169 resulta de quien olvidó extraer la raíz cuadrada; 12 resulta de quien tomó solo la mayor diferencia de coordenadas. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "93ffc820-4e58-0560-cd23-c8cb5409713e": {
+  "prompt": "En un plano cartesiano, la recta r tiene ecuación 3x + 4y − 10 = 0; el punto P = (2, 5). ¿Cuál es la distancia de P a r, en unidades?",
+  "options": [
+   "0,64 u.c.",
+   "2,29 u.c.",
+   "16 u.c.",
+   "3,20 u.c."
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |3·(2) + 4·(5) + (-10)|/√(9 + 16) = 16/5 = 3,20. El valor correcto es 3,20 u.c.. Los demás valores provienen de errores comunes de razonamiento: 16 u.c. resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 2,29 u.c. resulta de quien dividió por a + b en lugar de √(a² + b²); 0,64 u.c. resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "95953e48-cbf8-789f-9fe4-dffd4edd15be": {
+  "prompt": "En un plano cartesiano, ¿cuál es la distancia entre los puntos A(1, 0) y B(13, 16)?",
+  "options": [
+   "16",
+   "20",
+   "28",
+   "400"
+  ],
+  "explanation": "Resolución: d = √((13 − 1)² + (16 − 0)²) = √(144 + 256) = 20. El valor correcto es 20. Los demás valores provienen de errores comunes de razonamiento: 28 resulta de quien sumó las diferencias de las coordenadas, sin aplicar Pitágoras; 400 resulta de quien olvidó extraer la raíz cuadrada; 16 resulta de quien tomó solo la mayor diferencia de coordenadas. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "96176aee-8ec8-5614-d980-31e30dcf86cd": {
+  "prompt": "Dos barcos zarpan del mismo puerto en rutas rectilíneas que forman 60° entre sí. Después de algunas horas, están a 105 km y 33 km del puerto. ¿Cuál es la distancia entre ellos, en km?",
+  "options": [
+   "138 km",
+   "124,82 km",
+   "110,06 km",
+   "93 km"
+  ],
+  "explanation": "Resolución: c² = 105² + 33² − 2·105·33·cos 60° = 11025 + 1089 − 3465 = 8649; c = 93. El valor correcto es 93 km. Los demás valores provienen de errores comunes de razonamiento: 124,82 km resulta de quien usó el signo contrario en el término del coseno (cos 60° tiene signo positivo); 110,06 km resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 138 km resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "98ccc248-b994-ef6c-b23a-65eb4014afd2": {
+  "prompt": "Dos excursionistas salen del mismo campamento por caminos rectos que forman 120°. Uno recorre 7 km y el otro 33 km. ¿Cuál es la distancia entre ellos, en km?",
+  "options": [
+   "40 km",
+   "33,73 km",
+   "37 km",
+   "30,12 km"
+  ],
+  "explanation": "Resolución: c² = 7² + 33² − 2·7·33·cos 120° = 49 + 1089 + 231 = 1369; c = 37. El valor correcto es 37 km. Los demás valores provienen de errores comunes de razonamiento: 30,12 km resulta de quien usó el signo contrario en el término del coseno (cos 120° tiene signo negativo); 33,73 km resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 40 km resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "9a3bae90-402e-40a3-d3b0-5975dafde081": {
+  "prompt": "Dos barcos zarpan del mismo puerto en rutas rectilíneas que forman 60° entre sí. Después de algunas horas, están a 15 km y 8 km del puerto. ¿Cuál es la distancia entre ellos, en km?",
+  "options": [
+   "23 km",
+   "17 km",
+   "20,22 km",
+   "13 km"
+  ],
+  "explanation": "Resolución: c² = 15² + 8² − 2·15·8·cos 60° = 225 + 64 − 120 = 169; c = 13. El valor correcto es 13 km. Los demás valores provienen de errores comunes de razonamiento: 20,22 km resulta de quien usó el signo contrario en el término del coseno (cos 60° tiene signo positivo); 17 km resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 23 km resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "9c3ef5e5-9044-ea96-8e7a-0c124b012adc": {
+  "prompt": "Una plaza circular de radio 5 m tiene, en el centro, un lago también circular de radio 4 m. Usando π = 3,14, ¿cuál es el área del césped alrededor del lago, en m²?",
+  "options": [
+   "28,26 m²",
+   "50,24 m²",
+   "3,14 m²",
+   "78,50 m²"
+  ],
+  "explanation": "Resolución: A = π(R² − r²) = 3,14·(25 − 16) = 28,26 m². El valor correcto es 28,26 m². Los demás valores provienen de errores comunes de razonamiento: 3,14 m² resulta de quien elevó al cuadrado la diferencia de los radios en lugar de restar los cuadrados; 78,50 m² resulta de quien calculó el área de la plaza entera, sin descontar el lago; 50,24 m² resulta de quien calculó solo el área del lago. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "9c9a96ba-8a59-20cc-bc7f-00d17b92e866": {
+  "prompt": "En un plano cartesiano, ¿cuál es la distancia entre los puntos A(9, 2) y B(17, 17)?",
+  "options": [
+   "23",
+   "289",
+   "17",
+   "15"
+  ],
+  "explanation": "Resolución: d = √((17 − 9)² + (17 − 2)²) = √(64 + 225) = 17. El valor correcto es 17. Los demás valores provienen de errores comunes de razonamiento: 23 resulta de quien sumó las diferencias de las coordenadas, sin aplicar Pitágoras; 289 resulta de quien olvidó extraer la raíz cuadrada; 15 resulta de quien tomó solo la mayor diferencia de coordenadas. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "9fc7aa9a-546b-f238-99bc-023350ed5a92": {
+  "prompt": "En un plano cartesiano, la recta r tiene ecuación 6x + 8y + 3 = 0; el punto P = (5, 0). ¿Cuál es la distancia de P a r, en unidades?",
+  "options": [
+   "2,36 u.c.",
+   "33 u.c.",
+   "3,30 u.c.",
+   "0,33 u.c."
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |6·(5) + 8·(0) + (3)|/√(36 + 64) = 33/10 = 3,30. El valor correcto es 3,30 u.c.. Los demás valores provienen de errores comunes de razonamiento: 33 u.c. resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 2,36 u.c. resulta de quien dividió por a + b en lugar de √(a² + b²); 0,33 u.c. resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "a0126bca-4077-6804-56b1-6219a729ea20": {
+  "prompt": "En un plano cartesiano, la recta r tiene ecuación 12x + 5y + 2 = 0; el punto P = (0, -5). ¿Cuál es la distancia de P a r, en unidades?",
+  "options": [
+   "1,77 u.c.",
+   "1,35 u.c.",
+   "23 u.c.",
+   "0,14 u.c."
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |12·(0) + 5·(-5) + (2)|/√(144 + 25) = 23/13 = 1,77. El valor correcto es 1,77 u.c.. Los demás valores provienen de errores comunes de razonamiento: 23 u.c. resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 1,35 u.c. resulta de quien dividió por a + b en lugar de √(a² + b²); 0,14 u.c. resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "a076b50a-caf2-3711-1b8b-5464b1fe3d40": {
+  "prompt": "Dos excursionistas salen del mismo campamento por caminos rectos que forman 120°. Uno recorre 35 km y el otro 13 km. ¿Cuál es la distancia entre ellos, en km?",
+  "options": [
+   "37,34 km",
+   "48 km",
+   "43 km",
+   "30,64 km"
+  ],
+  "explanation": "Resolución: c² = 35² + 13² − 2·35·13·cos 120° = 1225 + 169 + 455 = 1849; c = 43. El valor correcto es 43 km. Los demás valores provienen de errores comunes de razonamiento: 30,64 km resulta de quien usó el signo contrario en el término del coseno (cos 120° tiene signo negativo); 37,34 km resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 48 km resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "a2b86f50-69cd-c0ce-1b89-331f75d4c34c": {
+  "prompt": "En un plano cartesiano (unidades en metros), una cerca recta tiene ecuación 15x + 8y − 15 = 0; un poste fijado en (-3, -2). ¿Cuál es la menor distancia del poste a la cerca, en metros?",
+  "options": [
+   "3,30 m",
+   "4,47 m",
+   "76 m",
+   "0,26 m"
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |15·(-3) + 8·(-2) + (-15)|/√(225 + 64) = 76/17 = 4,47. El valor correcto es 4,47 m. Los demás valores provienen de errores comunes de razonamiento: 76 m resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 3,30 m resulta de quien dividió por a + b en lugar de √(a² + b²); 0,26 m resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "a37ae94d-23e5-30fa-5a25-3e3072d2497b": {
+  "prompt": "Un segmento tiene extremos en A(−3, 4) y B(5, −2) en el plano cartesiano. ¿Cuáles son las coordenadas del punto medio de ese segmento?",
+  "options": [
+   "(2, 2)",
+   "(1, 1)",
+   "(4, −3)",
+   "(−1, −1)"
+  ],
+  "explanation": "El punto medio tiene coordenadas iguales a los promedios de las coordenadas de los extremos: x = (−3 + 5)/2 = 1; y = (4 + (−2))/2 = 1, es decir, (1, 1). El par (2, 2) suma las coordenadas sin dividir por 2; (4, −3) es la mitad del vector de A a B, que da el desplazamiento y no la posición del punto medio; (−1, −1) cambia los signos del resultado correcto."
+ },
+ "a64e871d-b206-6903-d4ae-76a5a24bc092": {
+  "prompt": "¿Cuál es la pendiente de la recta que pasa por los puntos A(7, 5) y B(13, 13)?",
+  "options": [
+   "2,00",
+   "1,33",
+   "14,00",
+   "0,75"
+  ],
+  "explanation": "Resolución: m = Δy/Δx = 8/6 = 1,33. El valor correcto es 1,33. Los demás valores provienen de errores comunes de razonamiento: 0,75 resulta de quien invirtió la razón (Δx/Δy); 2,00 resulta de quien restó las diferencias en lugar de dividir; 14,00 resulta de quien sumó las diferencias en lugar de dividir. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "a771f4df-dcb5-97fe-699e-576f07fe90d5": {
+  "prompt": "¿Cuál es la pendiente de la recta que pasa por los puntos A(7, 9) y B(22, 29)?",
+  "options": [
+   "1,33",
+   "5,00",
+   "0,75",
+   "35,00"
+  ],
+  "explanation": "Resolución: m = Δy/Δx = 20/15 = 1,33. El valor correcto es 1,33. Los demás valores provienen de errores comunes de razonamiento: 0,75 resulta de quien invirtió la razón (Δx/Δy); 5,00 resulta de quien restó las diferencias en lugar de dividir; 35,00 resulta de quien sumó las diferencias en lugar de dividir. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "a86e4b8f-c34a-5637-1c04-cc3835c3f2fb": {
+  "prompt": "Un parterre tiene forma de trapecio con bases de 14 m y 8 m y altura de 6 m. ¿Cuál es el área del parterre, en m²?",
+  "options": [
+   "17 m²",
+   "132 m²",
+   "66 m²",
+   "336 m²"
+  ],
+  "explanation": "Resolución: A = (B + b)·h/2 = (14 + 8)·6/2 = 66 m². El valor correcto es 66 m². Los demás valores provienen de errores comunes de razonamiento: 132 m² resulta de quien olvidó dividir por 2; 336 m² resulta de quien multiplicó las bases en lugar de sumarlas; 17 m² resulta de quien sumó la media de las bases con la altura en lugar de multiplicar. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "ab313394-5dd1-ec36-5d30-bf68613c0fe8": {
+  "prompt": "En un mapa con escala de 1 unidad = 1 km, una carretera rectilínea tiene ecuación 6x + 8y + 6 = 0; una ciudad ubicada en (-5, 8). ¿Cuál es la menor distancia de la ciudad a la carretera, en km?",
+  "options": [
+   "2,86 km",
+   "4 km",
+   "40 km",
+   "0,40 km"
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |6·(-5) + 8·(8) + (6)|/√(36 + 64) = 40/10 = 4,00. El valor correcto es 4 km. Los demás valores provienen de errores comunes de razonamiento: 40 km resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 2,86 km resulta de quien dividió por a + b en lugar de √(a² + b²); 0,40 km resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "ad9c61c9-8b01-88f3-c4f6-1850914ee1e5": {
+  "prompt": "¿Cuál es la abscisa (coordenada x) del punto medio del segmento de extremos A(8, 9) y B(20, 25)?",
+  "options": [
+   "17",
+   "14",
+   "28",
+   "12"
+  ],
+  "explanation": "Resolución: xₘ = (8 + 20)/2 = 14. El valor correcto es 14. Los demás valores provienen de errores comunes de razonamiento: 28 resulta de quien sumó las abscisas sin dividir por 2; 12 resulta de quien indicó la diferencia entre las abscisas; 17 resulta de quien calculó la ordenada del punto medio. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "aecb8a8f-3f14-e66e-2fe6-c40b85754bae": {
+  "prompt": "Un tanque de agua en forma de cubo, de arista 2 m, está lleno y se vacía en un depósito cilíndrico vacío de radio de la base 1 m. Usando π = 3,14, ¿cuál será la altura del agua en el cilindro, en metros, con dos decimales?",
+  "options": [
+   "2,55",
+   "1,27",
+   "25,12",
+   "8,00"
+  ],
+  "explanation": "El volumen del cubo es 2³ = 8 m³. En el cilindro, π·r²·h = 8, es decir, h = 8/3,14 ≈ 2,55 m. El valor 8,00 ignora el área de la base π·r²; 1,27 divide por 2π (lo confunde con el perímetro de la base); 25,12 multiplica 8 por π en lugar de dividir."
+ },
+ "af65ac52-56f5-c407-a5e8-7e55bfe78930": {
+  "prompt": "En el plano cartesiano, ¿cuál es la distancia del punto P(2, −1) a la recta de ecuación 3x − 4y + 5 = 0?",
+  "options": [
+   "15/7 de unidad",
+   "3 unidads",
+   "7/5 de unidad",
+   "15 unidads"
+  ],
+  "explanation": "La distancia de P(x0, y0) a la recta ax + by + c = 0 es |a·x0 + b·y0 + c| / √(a² + b²). Aquí: |3·2 − 4·(−1) + 5| / √(9+16) = |6 + 4 + 5| / 5 = 15/5 = 3. El valor 15 olvida dividir por la raíz de a² + b². El valor 7/5 viene de equivocar el signo del término −4·(−1), obteniendo 6 − 4 + 5 = 7. El valor 15/7 divide por a + b = 7, en lugar de √(a² + b²) = 5."
+ },
+ "af71d393-3f7c-5faa-0b88-a1de7d8e8482": {
+  "prompt": "Un tanque de agua tiene forma de paralelepípedo con 2 m de largo, 1,5 m de ancho y 1 m de alto. Sabiendo que 1 m³ equivale a 1.000 litros, ¿cuál es su capacidad?",
+  "options": [
+   "3.000 litros",
+   "4.500 litros",
+   "300 litros",
+   "30.000 litros"
+  ],
+  "explanation": "V = 2 × 1,5 × 1 = 3 m³. Como 1 m³ = 1.000 L, la capacidad es 3.000 litros. Por qué las demás son incorrectas: 300 litros usa 1 m³ = 100 L, equivocando la conversión de unidades; 30.000 litros desplaza dos lugares de más en la conversión; 4.500 litros suma las dimensiones en lugar de multiplicarlas."
+ },
+ "afeb61ba-affa-ec4b-c774-b6645e7e547b": {
+  "prompt": "¿Cuál es la abscisa (coordenada x) del punto medio del segmento de extremos A(6, 4) y B(10, 7)?",
+  "options": [
+   "4",
+   "16",
+   "8",
+   "5,50"
+  ],
+  "explanation": "Resolución: xₘ = (6 + 10)/2 = 8. El valor correcto es 8. Los demás valores provienen de errores comunes de razonamiento: 16 resulta de quien sumó las abscisas sin dividir por 2; 4 resulta de quien indicó la diferencia entre las abscisas; 5,50 resulta de quien calculó la ordenada del punto medio. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "b09c8780-07e5-fb54-7b1f-88d9d97645a9": {
+  "prompt": "Dos barcos zarpan del mismo puerto en rutas rectilíneas que forman 60° entre sí. Después de algunas horas, están a 10 km y 42 km del puerto. ¿Cuál es la distancia entre ellos, en km?",
+  "options": [
+   "47,79 km",
+   "38 km",
+   "43,17 km",
+   "52 km"
+  ],
+  "explanation": "Resolución: c² = 10² + 42² − 2·10·42·cos 60° = 100 + 1764 − 420 = 1444; c = 38. El valor correcto es 38 km. Los demás valores provienen de errores comunes de razonamiento: 47,79 km resulta de quien usó el signo contrario en el término del coseno (cos 60° tiene signo positivo); 43,17 km resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 52 km resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "b189b56e-9c21-4035-0012-b0c246fa2248": {
+  "prompt": "En un mapa con escala de 1 unidad = 1 km, una carretera rectilínea tiene ecuación 8x + 6y + 11 = 0; una ciudad ubicada en (3, 6). ¿Cuál es la menor distancia de la ciudad a la carretera, en km?",
+  "options": [
+   "5,07 km",
+   "0,71 km",
+   "7,10 km",
+   "71 km"
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(3) + 6·(6) + (11)|/√(64 + 36) = 71/10 = 7,10. El valor correcto es 7,10 km. Los demás valores provienen de errores comunes de razonamiento: 71 km resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 5,07 km resulta de quien dividió por a + b en lugar de √(a² + b²); 0,71 km resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "b2361c92-98a3-129b-92ad-22ce9c5e08e2": {
+  "prompt": "En un plano cartesiano, la recta r tiene ecuación 3x + 4y − 16 = 0; el punto P = (-1, -1). ¿Cuál es la distancia de P a r, en unidades?",
+  "options": [
+   "3,29 u.c.",
+   "4,60 u.c.",
+   "23 u.c.",
+   "0,92 u.c."
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |3·(-1) + 4·(-1) + (-16)|/√(9 + 16) = 23/5 = 4,60. El valor correcto es 4,60 u.c.. Los demás valores provienen de errores comunes de razonamiento: 23 u.c. resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 3,29 u.c. resulta de quien dividió por a + b en lugar de √(a² + b²); 0,92 u.c. resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "b474f656-6ca1-fe6a-1b82-8b218cad1de7": {
+  "prompt": "Dos lados de un terreno triangular miden 7 m y 8 m y forman entre sí un ángulo de 60°. ¿Cuánto mide el tercer lado?",
+  "options": [
+   "√57 m",
+   "1 m",
+   "√113 m",
+   "13 m"
+  ],
+  "explanation": "Por la ley de los cosenos: a² = 7² + 8² − 2·7·8·cos 60° = 49 + 64 − 56 = 57. El tercer lado mide √57 m (≈ 7,55 m). Por qué las demás son incorrectas: √113 m omite el término −2ab·cos 60°, aplicando Pitágoras en un triángulo que no es rectángulo; 13 m suma el término 2ab·cos 60° en lugar de restarlo; 1 m usa cos 60° = 1 en lugar de 1/2."
+ },
+ "b5228a4c-d4c2-e43f-d098-87fc6e3582da": {
+  "prompt": "¿Cuál es la abscisa (coordenada x) del punto medio del segmento de extremos A(1, 8) y B(16, 28)?",
+  "options": [
+   "18",
+   "8,50",
+   "17",
+   "15"
+  ],
+  "explanation": "Resolución: xₘ = (1 + 16)/2 = 8,50. El valor correcto es 8,50. Los demás valores provienen de errores comunes de razonamiento: 17 resulta de quien sumó las abscisas sin dividir por 2; 15 resulta de quien indicó la diferencia entre las abscisas; 18 resulta de quien calculó la ordenada del punto medio. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "b5d21063-f5ec-bc9b-7732-ba2108a270fe": {
+  "prompt": "¿Cuál es la pendiente de la recta que pasa por los puntos A(0, 8) y B(6, 16)?",
+  "options": [
+   "1,33",
+   "0,75",
+   "14,00",
+   "2,00"
+  ],
+  "explanation": "Resolución: m = Δy/Δx = 8/6 = 1,33. El valor correcto es 1,33. Los demás valores provienen de errores comunes de razonamiento: 0,75 resulta de quien invirtió la razón (Δx/Δy); 2,00 resulta de quien restó las diferencias en lugar de dividir; 14,00 resulta de quien sumó las diferencias en lugar de dividir. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "b5d37051-67e1-2112-6e5f-9da645c6c9ae": {
+  "prompt": "Dos barcos zarpan del mismo puerto en rutas rectilíneas que forman 120° entre sí. Después de algunas horas, están a 16 km y 39 km del puerto. ¿Cuál es la distancia entre ellos, en km?",
+  "options": [
+   "42,15 km",
+   "55 km",
+   "49 km",
+   "33,96 km"
+  ],
+  "explanation": "Resolución: c² = 16² + 39² − 2·16·39·cos 120° = 256 + 1521 + 624 = 2401; c = 49. El valor correcto es 49 km. Los demás valores provienen de errores comunes de razonamiento: 33,96 km resulta de quien usó el signo contrario en el término del coseno (cos 120° tiene signo negativo); 42,15 km resulta de quien aplicó Pitágoras, como si el ángulo fuera 90°; 55 km resulta de quien sumó los dos lados, ignorando el ángulo. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "b5fc036d-29fa-1e88-c104-4ed6f9d4baf9": {
+  "prompt": "En un plano cartesiano (unidades en metros), una cerca recta tiene ecuación 4x + 3y + 18 = 0; un poste fijado en (-6, 1). ¿Cuál es la menor distancia del poste a la cerca, en metros?",
+  "options": [
+   "3 m",
+   "0,43 m",
+   "0,60 m",
+   "0,12 m"
+  ],
+  "explanation": "Resolución: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |4·(-6) + 3·(1) + (18)|/√(16 + 9) = 3/5 = 0,60. El valor correcto es 0,60 m. Los demás valores provienen de errores comunes de razonamiento: 3 m resulta de quien olvidó dividir el módulo por la raíz de a² + b²; 0,43 m resulta de quien dividió por a + b en lugar de √(a² + b²); 0,12 m resulta de quien dividió por a² + b², sin extraer la raíz. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ }
+}

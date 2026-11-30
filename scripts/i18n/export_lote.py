@@ -11,6 +11,8 @@ where t.root ~ '{rx}' and not exists(select 1 from question_translations x where
 order by t.root,q.id limit {n}"""
 import glob
 usados = {r["id"] for f in glob.glob("docs/content/i18n_lotes/*.src.json") for r in json.load(open(f,encoding="utf-8"))}
+import csv
+usados |= {r["id"] for r in csv.DictReader(open("docs/content/i18n_lotes/nao_traduzir.csv",encoding="utf-8"))}
 rows = [r for r in run(sql.replace(f"limit {n}", "")) if r["id"] not in usados][:n]
 for r in rows:
     r["pt_hash"] = hashlib.sha256(json.dumps([r["prompt"],r["options"],r["explanation"]],ensure_ascii=False).encode()).hexdigest()[:16]

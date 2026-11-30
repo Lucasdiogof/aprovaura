@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "aea27320-091b-b843-ae99-06a9242256e6",
+  "root": "Fluidos",
+  "prompt": "Em um reservatório com óleo (densidade 800 kg/m³), qual é a pressão exercida apenas pelo líquido (sem contar a pressão atmosférica), em pascal, a 10 m de profundidade? Use g = 10 m/s².",
+  "options": [
+   "8.000 Pa",
+   "800.000 Pa",
+   "80.000 Pa",
+   "800 Pa"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: p = ρ·g·h = 800·10·10 = 80.000 Pa. O valor correto é 80.000 Pa. Os demais valores vêm de erros comuns de raciocínio: 8.000 Pa resulta de quem esqueceu de multiplicar pela aceleração da gravidade; 800.000 Pa resulta de quem elevou a profundidade ao quadrado; 800 Pa resulta de quem dividiu pela profundidade em vez de multiplicar. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "e273f8a06fa5b233"
+ },
+ {
+  "id": "cde705e6-d9c0-60d5-0439-6dd1956e1d35",
+  "root": "Fluidos",
+  "prompt": "Um corpo maciço e homogêneo flutua em água (massa específica 1.000 kg/m3) com 60% do seu volume imerso. Qual é a massa específica do material do corpo?",
+  "options": [
+   "1.000 kg/m3, pois todo corpo que flutua tem a mesma massa específica da água.",
+   "400 kg/m3, pois a massa específica do corpo é proporcional à parte emersa, de 40%.",
+   "600 kg/m3, pois no equilíbrio o empuxo iguala o peso e rho do corpo = 0,6 × 1.000.",
+   "1.600 kg/m3, pois a massa específica do corpo é a da água somada a 60%."
+  ],
+  "correct_index": 2,
+  "explanation": "Em equilíbrio, o empuxo equilibra o peso: rho_água x V_imerso x g = rho_corpo x V_total x g, logo rho_corpo = 1.000 × 0,6 = 600 kg/m3. A resposta de 400 usa a fração emersa, que é a que fica fora da água, e não a imersa. A de 1.600 soma valores de natureza diferentes, mas um corpo que flutua é menos denso que a água. A de 1.000 só vale para um corpo que fica suspenso no interior do líquido, e não para o que flutua parcialmente imerso.",
+  "pt_hash": "ecdb10d5cbf8ee9a"
+ },
+ {
+  "id": "f5372a34-3fac-ad52-d8e4-072182cf4067",
+  "root": "Fluidos",
+  "prompt": "Um mergulhador desce a 20 m de profundidade em um lago de água doce. Considere a densidade da água 1000 kg/m³, g = 10 m/s² e a pressão atmosférica na superfície 100 kPa. Qual a pressão total sobre ele nessa profundidade?",
+  "options": [
+   "120 kPa",
+   "200 kPa",
+   "300 kPa",
+   "100 kPa"
+  ],
+  "correct_index": 2,
+  "explanation": "A pressão total é a atmosférica mais a hidrostática: p = 100 kPa + ρ g h = 100 + (1000 × 10 × 20)/1000 = 100 + 200 = 300 kPa. O valor 200 kPa considera apenas a coluna de água, esquecendo a pressão da atmosfera. O valor 120 kPa resulta de calcular a hidrostática com profundidade de 2 m. O valor 100 kPa é somente a pressão atmosférica, sem o efeito da profundidade.",
+  "pt_hash": "b3f82a779b6d3165"
+ },
+ {
+  "id": "020342b9-6c1b-2950-854b-4ea682c98b51",
+  "root": "Funções",
+  "prompt": "O custo mensal de uma pequena confecção é dado por C(q) = 500 + 4q reais, em que q é o número de peças produzidas. Com um orçamento de R$ 620, quantas peças podem ser produzidas?",
+  "options": [
+   "155 peças",
+   "30 peças",
+   "280 peças",
+   "120 peças"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: 500 + 4q = 620 → q = (620 − 500)/4 = 30. O valor correto é 30 peças. Os demais valores vêm de erros comuns de raciocínio: 155 peças resulta de quem dividiu o orçamento total pelo custo unitário sem descontar o custo fixo; 120 peças resulta de quem descontou o custo fixo mas não dividiu pelo custo unitário; 280 peças resulta de quem somou o custo fixo em vez de subtraí-lo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "86a5f6c4e651103d"
+ },
+ {
+  "id": "0a4c3ed6-4f8d-7345-78b4-be5675819254",
+  "root": "Funções",
+  "prompt": "O custo mensal de uma pequena confecção é dado por C(q) = 200 + 8q reais, em que q é o número de peças produzidas. Qual é o custo de produzir 100 peças?",
+  "options": [
+   "R$ 800,00",
+   "R$ 308,00",
+   "R$ 300,00",
+   "R$ 1.000,00"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: C(100) = 200 + 8·100 = 1000. O valor correto é R$ 1.000,00. Os demais valores vêm de erros comuns de raciocínio: R$ 800,00 resulta de quem ignorou o custo fixo; R$ 300,00 resulta de quem somou o custo fixo e a quantidade de peças, sem multiplicar pelo custo unitário; R$ 308,00 resulta de quem somou os três números do enunciado. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "760fef2a0e4c4cfa"
+ },
+ {
+  "id": "10b7145c-02b9-c50e-c6f5-7502111155f0",
+  "root": "Funções",
+  "prompt": "O lucro, em reais, de uma banca de doces em função do preço x (em reais) é L(x) = −2x² + 24x. Qual é o lucro máximo?",
+  "options": [
+   "R$ 6,00",
+   "R$ 216,00",
+   "R$ 72,00",
+   "R$ 144,00"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: xᵥ = 6; L(6) = −2·6² + 24·6 − 0 = 72. O valor correto é R$ 72,00. Os demais valores vêm de erros comuns de raciocínio: R$ 6,00 resulta de quem informou o preço ótimo em vez do lucro máximo; R$ 144,00 resulta de quem ignorou o termo quadrado ao calcular o lucro; R$ 216,00 resulta de quem trocou o sinal do termo quadrado. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "3715b17891492601"
+ },
+ {
+  "id": "11a98291-1b2e-be01-0012-808af69ab6a1",
+  "root": "Funções",
+  "prompt": "O custo mensal de uma pequena confecção é dado por C(q) = 300 + 4q reais, em que q é o número de peças produzidas. Com um orçamento de R$ 700, quantas peças podem ser produzidas?",
+  "options": [
+   "250 peças",
+   "400 peças",
+   "100 peças",
+   "175 peças"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: 300 + 4q = 700 → q = (700 − 300)/4 = 100. O valor correto é 100 peças. Os demais valores vêm de erros comuns de raciocínio: 175 peças resulta de quem dividiu o orçamento total pelo custo unitário sem descontar o custo fixo; 400 peças resulta de quem descontou o custo fixo mas não dividiu pelo custo unitário; 250 peças resulta de quem somou o custo fixo em vez de subtraí-lo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "99f4e1601b6bf670"
+ },
+ {
+  "id": "2691b40d-98f3-0683-3266-98d13f1aed8b",
+  "root": "Funções",
+  "prompt": "Sejam f(x) = 2x + 1 e g(x) = x². Qual é o valor de (g∘f)(3), isto é, g(f(3))?",
+  "options": [
+   "19",
+   "49",
+   "16",
+   "37"
+  ],
+  "correct_index": 1,
+  "explanation": "Primeiro f(3) = 2·3 + 1 = 7; depois g(7) = 49. Em g∘f aplica-se primeiro f. Por que as demais estão erradas: 19 inverte a ordem da composição, calculando f(g(3)); 37 eleva ao quadrado apenas 2x e depois soma 1; 16 soma as funções em vez de compô-las.",
+  "pt_hash": "d9252ef624019ec0"
+ },
+ {
+  "id": "42507ed5-3723-54ee-b2f6-3fbab2e7a140",
+  "root": "Funções",
+  "prompt": "O lucro, em reais, de uma banca de doces em função do preço x (em reais) é L(x) = −2x² + 24x. Para qual preço o lucro é máximo?",
+  "options": [
+   "R$ 12,00",
+   "R$ 24,00",
+   "R$ 72,00",
+   "R$ 6,00"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: xᵥ = −b/(2a) = 24/(2·2) = 6. O valor correto é R$ 6,00. Os demais valores vêm de erros comuns de raciocínio: R$ 24,00 resulta de quem informou o coeficiente b em vez do vértice; R$ 12,00 resulta de quem usou −b/a em vez de −b/(2a); R$ 72,00 resulta de quem informou o lucro máximo em vez do preço. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "594befa93b57ed2f"
+ },
+ {
+  "id": "45249575-0c32-93c3-597c-903b32671d58",
+  "root": "Funções",
+  "prompt": "A população de uma colônia de bactérias, em função do tempo t em horas, é dada por P(t) = 200 · 2^(t/3). Qual é a população após 12 horas?",
+  "options": [
+   "800",
+   "3200",
+   "1600",
+   "2400"
+  ],
+  "correct_index": 1,
+  "explanation": "Substituindo t = 12: P = 200 · 2^(12/3) = 200 · 2⁴ = 200 · 16 = 3.200. O valor 1.600 divide 12 por 4, obtendo 2³. O valor 2.400 trata o crescimento como linear (200 · 12). O valor 800 multiplica 200 pelo expoente 4, em vez de elevar 2 a esse expoente.",
+  "pt_hash": "952a96632d4ddedb"
+ },
+ {
+  "id": "4626ea3a-02c3-bb9a-7901-c1e346adfb54",
+  "root": "Funções",
+  "prompt": "Uma sorveteria estima que o lucro mensal, em reais, ao vender cada picolé ao preço de x reais (com 0 ≤ x ≤ 60), é dado por L(x) = −2x² + 120x − 800. Qual é o lucro mensal máximo possível?",
+  "options": [
+   "R$ 1.000,00",
+   "R$ 30,00",
+   "R$ 2.800,00",
+   "R$ 2.000,00"
+  ],
+  "correct_index": 0,
+  "explanation": "A função é uma parábola com concavidade para baixo, então o máximo está no vértice. Preço do vértice: x = −b/(2a) = −120/(−4) = 30. Lucro máximo: L(30) = −2·900 + 3600 − 800 = 1.000. O valor R$ 30,00 é o preço que maximiza o lucro, e não o lucro em si. R$ 2.000,00 aparece quando se usa Δ/(2a) no lugar de Δ/(4a), com Δ = 8000. R$ 2.800,00 resulta de calcular 120·30 − 800, esquecendo o termo −2x².",
+  "pt_hash": "f0f04dfff1760eab"
+ },
+ {
+  "id": "55ec4f9c-f53a-00f1-4638-30209cb4c0af",
+  "root": "Funções",
+  "prompt": "Uma função afim f(x) = ax + b satisfaz f(2) = 7 e f(5) = 16. Quanto vale f(10)?",
+  "options": [
+   "32",
+   "33",
+   "31",
+   "30"
+  ],
+  "correct_index": 2,
+  "explanation": "Da diferença f(5)-f(2) = 3a = 9 obtém-se a = 3, e b = 7-6 = 1. Logo f(10) = 3·10+1 = 31. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 30 esquece o coeficiente linear b; 32 supõe proporcionalidade direta (f(10)=2·f(5)), válida só para b=0; 33 usa x+1 no lugar de x, calculando a·10+3.",
+  "pt_hash": "645ac9f53dcc260a"
+ },
+ {
+  "id": "5d985d3f-bde4-1e05-a8af-aa31408053aa",
+  "root": "Funções",
+  "prompt": "O custo mensal de uma pequena confecção é dado por C(q) = 200 + 5q reais, em que q é o número de peças produzidas. Com um orçamento de R$ 450, quantas peças podem ser produzidas?",
+  "options": [
+   "90 peças",
+   "250 peças",
+   "50 peças",
+   "130 peças"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: 200 + 5q = 450 → q = (450 − 200)/5 = 50. O valor correto é 50 peças. Os demais valores vêm de erros comuns de raciocínio: 90 peças resulta de quem dividiu o orçamento total pelo custo unitário sem descontar o custo fixo; 250 peças resulta de quem descontou o custo fixo mas não dividiu pelo custo unitário; 130 peças resulta de quem somou o custo fixo em vez de subtraí-lo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "3b993d7c31871e93"
+ },
+ {
+  "id": "6bdd0948-bb6e-af53-eaa6-d1316bc5e36c",
+  "root": "Funções",
+  "prompt": "O custo mensal de uma pequena confecção é dado por C(q) = 500 + 8q reais, em que q é o número de peças produzidas. Com um orçamento de R$ 740, quantas peças podem ser produzidas?",
+  "options": [
+   "92 peças",
+   "155 peças",
+   "30 peças",
+   "240 peças"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: 500 + 8q = 740 → q = (740 − 500)/8 = 30. O valor correto é 30 peças. Os demais valores vêm de erros comuns de raciocínio: 92 peças resulta de quem dividiu o orçamento total pelo custo unitário sem descontar o custo fixo; 240 peças resulta de quem descontou o custo fixo mas não dividiu pelo custo unitário; 155 peças resulta de quem somou o custo fixo em vez de subtraí-lo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "7bd586fcc0e2c6e5"
+ },
+ {
+  "id": "70c98070-add2-a77d-66cc-75b90cde573d",
+  "root": "Funções",
+  "prompt": "Sejam f(x) = 2x + 3 e g(x) = x² − 1. Qual é o valor de g(f(2))?",
+  "options": [
+   "24",
+   "21",
+   "9",
+   "48"
+  ],
+  "correct_index": 3,
+  "explanation": "Na composta g(f(2)), calcula-se primeiro f(2) = 7 e depois g(7) = 49 − 1 = 48. O valor 9 é f(g(2)), a composição na ordem inversa. O valor 21 multiplica f(2) por g(2) em vez de compor. O valor 24 calcula f(2) como 2 + 3 = 5, esquecendo de dobrar o 2, e obtém g(5) = 24.",
+  "pt_hash": "9e6a3301afb51acd"
+ },
+ {
+  "id": "860ba1e0-f302-6050-5e70-5d1ccf30ad84",
+  "root": "Funções",
+  "prompt": "O lucro, em milhares de reais, de uma pequena fábrica ao produzir q centenas de peças é L(q) = −q² + 8q − 7. Qual é o lucro máximo possível?",
+  "options": [
+   "9 mil reais",
+   "4 mil reais",
+   "16 mil reais",
+   "7 mil reais"
+  ],
+  "correct_index": 0,
+  "explanation": "Parábola voltada para baixo: máximo no vértice q = −b/(2a) = 4. Então L(4) = −16 + 32 − 7 = 9, ou seja, 9 mil reais. Por que as demais estão erradas: 4 mil reais é a quantidade que maximiza o lucro (q = 4), não o lucro em si; 16 mil reais usa só −b²/(4a), esquecendo de subtrair o termo independente; 7 mil reais usa o módulo do termo independente, que é o valor de L(0) com sinal trocado.",
+  "pt_hash": "2d0a86a428733fef"
+ },
+ {
+  "id": "902cc1a5-97c3-fe12-5c22-37378898b5e8",
+  "root": "Funções",
+  "prompt": "O lucro, em reais, de uma banca de doces em função do preço x (em reais) é L(x) = −x² + 12x − 10. Qual é o lucro máximo?",
+  "options": [
+   "R$ 26,00",
+   "R$ 62,00",
+   "R$ 6,00",
+   "R$ 98,00"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: xᵥ = 6; L(6) = −1·6² + 12·6 − 10 = 26. O valor correto é R$ 26,00. Os demais valores vêm de erros comuns de raciocínio: R$ 6,00 resulta de quem informou o preço ótimo em vez do lucro máximo; R$ 62,00 resulta de quem ignorou o termo quadrado ao calcular o lucro; R$ 98,00 resulta de quem trocou o sinal do termo quadrado. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "4a71076fe6a36a21"
+ },
+ {
+  "id": "962b3da6-56e6-fb04-ea7b-47a5c41067d9",
+  "root": "Funções",
+  "prompt": "O custo mensal de uma pequena confecção é dado por C(q) = 200 + 6q reais, em que q é o número de peças produzidas. Com um orçamento de R$ 500, quantas peças podem ser produzidas?",
+  "options": [
+   "50 peças",
+   "300 peças",
+   "117 peças",
+   "83 peças"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: 200 + 6q = 500 → q = (500 − 200)/6 = 50. O valor correto é 50 peças. Os demais valores vêm de erros comuns de raciocínio: 83 peças resulta de quem dividiu o orçamento total pelo custo unitário sem descontar o custo fixo; 300 peças resulta de quem descontou o custo fixo mas não dividiu pelo custo unitário; 117 peças resulta de quem somou o custo fixo em vez de subtraí-lo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "8536352bd67a7337"
+ },
+ {
+  "id": "a0d73bdb-4be4-4a3a-4ab4-42b5cc33b689",
+  "root": "Funções",
+  "prompt": "O custo mensal de uma pequena confecção é dado por C(q) = 300 + 8q reais, em que q é o número de peças produzidas. Com um orçamento de R$ 940, quantas peças podem ser produzidas?",
+  "options": [
+   "80 peças",
+   "118 peças",
+   "640 peças",
+   "155 peças"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: 300 + 8q = 940 → q = (940 − 300)/8 = 80. O valor correto é 80 peças. Os demais valores vêm de erros comuns de raciocínio: 118 peças resulta de quem dividiu o orçamento total pelo custo unitário sem descontar o custo fixo; 640 peças resulta de quem descontou o custo fixo mas não dividiu pelo custo unitário; 155 peças resulta de quem somou o custo fixo em vez de subtraí-lo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "7990c118cf5781c7"
+ },
+ {
+  "id": "a5f767f0-ad34-874c-289e-bfc174a99b8d",
+  "root": "Funções",
+  "prompt": "O custo mensal de uma pequena confecção é dado por C(q) = 800 + 6q reais, em que q é o número de peças produzidas. Com um orçamento de R$ 1.100, quantas peças podem ser produzidas?",
+  "options": [
+   "317 peças",
+   "300 peças",
+   "50 peças",
+   "183 peças"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: 800 + 6q = 1100 → q = (1100 − 800)/6 = 50. O valor correto é 50 peças. Os demais valores vêm de erros comuns de raciocínio: 183 peças resulta de quem dividiu o orçamento total pelo custo unitário sem descontar o custo fixo; 300 peças resulta de quem descontou o custo fixo mas não dividiu pelo custo unitário; 317 peças resulta de quem somou o custo fixo em vez de subtraí-lo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "a0be0a41ee4eea7a"
+ },
+ {
+  "id": "b27a244d-405c-e021-3858-2cc8dfdc87de",
+  "root": "Funções",
+  "prompt": "O custo mensal de uma pequena confecção é dado por C(q) = 200 + 8q reais, em que q é o número de peças produzidas. Com um orçamento de R$ 840, quantas peças podem ser produzidas?",
+  "options": [
+   "105 peças",
+   "130 peças",
+   "80 peças",
+   "640 peças"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: 200 + 8q = 840 → q = (840 − 200)/8 = 80. O valor correto é 80 peças. Os demais valores vêm de erros comuns de raciocínio: 105 peças resulta de quem dividiu o orçamento total pelo custo unitário sem descontar o custo fixo; 640 peças resulta de quem descontou o custo fixo mas não dividiu pelo custo unitário; 130 peças resulta de quem somou o custo fixo em vez de subtraí-lo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "8be98e2a562a472d"
+ },
+ {
+  "id": "b6ac6ac1-4569-3218-4796-a76e1caaf7bd",
+  "root": "Funções",
+  "prompt": "Uma cultura de bactérias começa com 1.000 indivíduos e dobra de tamanho a cada 3 horas. Usando log 2 ≈ 0,30 (logaritmo decimal), em quantas horas a cultura atingirá 40.000 indivíduos?",
+  "options": [
+   "120 horas",
+   "16 horas",
+   "5,3 horas",
+   "13 horas"
+  ],
+  "correct_index": 1,
+  "explanation": "A população é P(t) = 1000·2^(t/3). Para P = 40.000: 2^(t/3) = 40, então t/3 = log 40 / log 2. Como log 40 = 2·log 2 + 1 = 1,6, vem t/3 = 1,6/0,3 ≈ 5,33 e t = 16 horas. O valor 13 aparece ao tomar log 40 como 0,3 + 1 = 1,3, esquecendo que 4 = 2² duplica o logaritmo. O valor 5,3 é só o expoente t/3, sem multiplicar por 3. O valor 120 multiplica 3 por 40, como se o crescimento fosse linear.",
+  "pt_hash": "7a0fd78ca33542ed"
+ },
+ {
+  "id": "c514d0f6-5c7b-2748-d48c-7a2579803902",
+  "root": "Funções",
+  "prompt": "O custo mensal de uma pequena confecção é dado por C(q) = 500 + 6q reais, em que q é o número de peças produzidas. Com um orçamento de R$ 800, quantas peças podem ser produzidas?",
+  "options": [
+   "217 peças",
+   "50 peças",
+   "133 peças",
+   "300 peças"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: 500 + 6q = 800 → q = (800 − 500)/6 = 50. O valor correto é 50 peças. Os demais valores vêm de erros comuns de raciocínio: 133 peças resulta de quem dividiu o orçamento total pelo custo unitário sem descontar o custo fixo; 300 peças resulta de quem descontou o custo fixo mas não dividiu pelo custo unitário; 217 peças resulta de quem somou o custo fixo em vez de subtraí-lo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "0d8e605e47e5d3df"
+ },
+ {
+  "id": "d255f8f9-500d-ee33-0e2c-dd20c1425dd6",
+  "root": "Funções",
+  "prompt": "O custo mensal de uma pequena confecção é dado por C(q) = 300 + 4q reais, em que q é o número de peças produzidas. Qual é o custo de produzir 50 peças?",
+  "options": [
+   "R$ 200,00",
+   "R$ 500,00",
+   "R$ 350,00",
+   "R$ 354,00"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: C(50) = 300 + 4·50 = 500. O valor correto é R$ 500,00. Os demais valores vêm de erros comuns de raciocínio: R$ 200,00 resulta de quem ignorou o custo fixo; R$ 350,00 resulta de quem somou o custo fixo e a quantidade de peças, sem multiplicar pelo custo unitário; R$ 354,00 resulta de quem somou os três números do enunciado. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "2a340b41b77f26e9"
+ },
+ {
+  "id": "d3279903-fabc-03af-e241-fd7aa11c48f4",
+  "root": "Funções",
+  "prompt": "O custo mensal de uma pequena confecção é dado por C(q) = 800 + 5q reais, em que q é o número de peças produzidas. Com um orçamento de R$ 900, quantas peças podem ser produzidas?",
+  "options": [
+   "20 peças",
+   "180 peças",
+   "100 peças",
+   "340 peças"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: 800 + 5q = 900 → q = (900 − 800)/5 = 20. O valor correto é 20 peças. Os demais valores vêm de erros comuns de raciocínio: 180 peças resulta de quem dividiu o orçamento total pelo custo unitário sem descontar o custo fixo; 100 peças resulta de quem descontou o custo fixo mas não dividiu pelo custo unitário; 340 peças resulta de quem somou o custo fixo em vez de subtraí-lo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "d78b3b7e5964df00"
+ },
+ {
+  "id": "d8423d2d-2640-90ee-bc87-070ee41b73f5",
+  "root": "Funções",
+  "prompt": "Uma cultura de bactérias começa com 500 indivíduos e dobra de quantidade a cada 3 horas. Quantas bactérias haverá após 12 horas?",
+  "options": [
+   "256.000",
+   "2.000",
+   "12.000",
+   "8.000"
+  ],
+  "correct_index": 3,
+  "explanation": "Em 12 horas ocorrem 12/3 = 4 duplicações: N = 500 · 2⁴ = 500 · 16 = 8.000 bactérias. Por que as demais estão erradas: 12.000 trata o crescimento como linear (soma de 1.000 a cada hora); 2.000 multiplica por 4 (número de períodos) em vez de elevar 2 a 4; 256.000 subtrai 3 de 12 no expoente em vez de dividir.",
+  "pt_hash": "4dc8e3704f686a17"
+ },
+ {
+  "id": "dab61ab5-b22c-a645-a04c-b2f8b51b7dca",
+  "root": "Funções",
+  "prompt": "O custo mensal de uma pequena confecção é dado por C(q) = 200 + 4q reais, em que q é o número de peças produzidas. Com um orçamento de R$ 520, quantas peças podem ser produzidas?",
+  "options": [
+   "130 peças",
+   "320 peças",
+   "80 peças",
+   "180 peças"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: 200 + 4q = 520 → q = (520 − 200)/4 = 80. O valor correto é 80 peças. Os demais valores vêm de erros comuns de raciocínio: 130 peças resulta de quem dividiu o orçamento total pelo custo unitário sem descontar o custo fixo; 320 peças resulta de quem descontou o custo fixo mas não dividiu pelo custo unitário; 180 peças resulta de quem somou o custo fixo em vez de subtraí-lo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "393e41ad70caaaae"
+ },
+ {
+  "id": "e5d667a2-f829-39d3-8c47-87d75811a287",
+  "root": "Funções",
+  "prompt": "A altura, em metros, de uma bola lançada para cima é dada por h(t) = −5t² + 20t, com t em segundos. Qual é a altura máxima atingida pela bola?",
+  "options": [
+   "2 m",
+   "20 m",
+   "15 m",
+   "40 m"
+  ],
+  "correct_index": 1,
+  "explanation": "O máximo ocorre no vértice: t = −b/(2a) = −20/(−10) = 2 s, e h(2) = −5·4 + 20·2 = 20 m. O valor 2 é o instante do máximo, não a altura. O valor 15 é h(3), uma altura que a bola atinge na descida. O valor 40 vem de usar −Δ/(2a) em vez de −Δ/(4a) para a ordenada do vértice.",
+  "pt_hash": "e1a96f5892c06679"
+ },
+ {
+  "id": "f1731dd0-f7c0-4165-02c0-aeb83e83fad0",
+  "root": "Funções",
+  "prompt": "O lucro de uma empresa, em milhares de reais, é L(x) = −x² + 10x − 16, em que x é a quantidade produzida, em milhares de unidades. Qual é o lucro máximo?",
+  "options": [
+   "5",
+   "25",
+   "16",
+   "9"
+  ],
+  "correct_index": 3,
+  "explanation": "O vértice ocorre em x = −b/2a = 5, e o lucro máximo é L(5) = −25 + 50 − 16 = 9 (milhares de reais). O valor 5 é a quantidade que maximiza o lucro, não o lucro; 25 é o valor de x² no vértice; 16 é o termo independente (prejuízo com produção nula, com sinal trocado).",
+  "pt_hash": "2620725a02c21f52"
+ },
+ {
+  "id": "fe824bd7-dac4-6240-07c0-73ca29ca937f",
+  "root": "Funções",
+  "prompt": "O custo mensal de uma pequena confecção é dado por C(q) = 800 + 5q reais, em que q é o número de peças produzidas. Qual é o custo de produzir 20 peças?",
+  "options": [
+   "R$ 900,00",
+   "R$ 825,00",
+   "R$ 100,00",
+   "R$ 820,00"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: C(20) = 800 + 5·20 = 900. O valor correto é R$ 900,00. Os demais valores vêm de erros comuns de raciocínio: R$ 100,00 resulta de quem ignorou o custo fixo; R$ 820,00 resulta de quem somou o custo fixo e a quantidade de peças, sem multiplicar pelo custo unitário; R$ 825,00 resulta de quem somou os três números do enunciado. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "08b108bf96d0e7d0"
+ },
+ {
+  "id": "00fd4da5-2fc9-f3fc-71b6-0157aa4240a2",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função P(n): se n ≤ 2, retorna 1; caso contrário, retorna P(n − 1) + P(n − 2). Quantas chamadas recursivas (sem contar a chamada inicial) são feitas ao executar P(8)?",
+  "options": [
+   "21",
+   "41",
+   "8",
+   "40"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 2; senão T(n) = 1 + T(n − 1) + T(n − 2). Calculando de baixo para cima, T(8) = 41; sem a chamada inicial, 40. O valor correto é 40. Os demais valores vêm de erros comuns de raciocínio: 41 resulta de quem contou também a chamada inicial; 21 resulta de quem contou apenas as chamadas que atingem o caso base; 8 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "6f09301354f67495"
+ },
+ {
+  "id": "07222ac2-3a82-126c-6641-78341ca3f20b",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função U(n): se n ≤ 1, retorna 1; caso contrário, retorna U(n − 1) + U(n − 2). Quantas chamadas à função U são executadas ao todo, incluindo a chamada inicial U(7)?",
+  "options": [
+   "40",
+   "41",
+   "7",
+   "21"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 1; senão T(n) = 1 + T(n − 1) + T(n − 2). Calculando de baixo para cima, T(7) = 41. O valor correto é 41. Os demais valores vêm de erros comuns de raciocínio: 40 resulta de quem não contou a chamada inicial; 21 resulta de quem contou apenas as chamadas que atingem o caso base; 7 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "25881d2fc01c4fb5"
+ },
+ {
+  "id": "0a0db97d-24ad-9021-1f6e-23dbffd996b0",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função R(n): se n ≤ 1, retorna 1; caso contrário, retorna R(n − 1) + R(n − 2). Quantas chamadas recursivas (sem contar a chamada inicial) são feitas ao executar R(7)?",
+  "options": [
+   "40",
+   "7",
+   "21",
+   "41"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 1; senão T(n) = 1 + T(n − 1) + T(n − 2). Calculando de baixo para cima, T(7) = 41; sem a chamada inicial, 40. O valor correto é 40. Os demais valores vêm de erros comuns de raciocínio: 41 resulta de quem contou também a chamada inicial; 21 resulta de quem contou apenas as chamadas que atingem o caso base; 7 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "4e2bb7940fa2ceaa"
+ },
+ {
+  "id": "0a1951a8-4340-903e-1b89-3778424610bb",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função T(n): se n ≤ 2, retorna 1; caso contrário, retorna T(n − 1) + T(n − 2). Quantas chamadas à função T são executadas ao todo, incluindo a chamada inicial T(6)?",
+  "options": [
+   "14",
+   "6",
+   "15",
+   "8"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 2; senão T(n) = 1 + T(n − 1) + T(n − 2). Calculando de baixo para cima, T(6) = 15. O valor correto é 15. Os demais valores vêm de erros comuns de raciocínio: 14 resulta de quem não contou a chamada inicial; 8 resulta de quem contou apenas as chamadas que atingem o caso base; 6 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "3a8ec0090ea54be1"
+ },
+ {
+  "id": "0cf77ab3-6b17-249e-cc2a-0d3e3027b520",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função U(n): se n ≤ 2, retorna 1; caso contrário, retorna U(n − 1) + U(n − 2) + U(n − 3). Quantas chamadas à função U são executadas ao todo, incluindo a chamada inicial U(6)?",
+  "options": [
+   "6",
+   "25",
+   "17",
+   "24"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 2; senão T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de baixo para cima, T(6) = 25. O valor correto é 25. Os demais valores vêm de erros comuns de raciocínio: 24 resulta de quem não contou a chamada inicial; 17 resulta de quem contou apenas as chamadas que atingem o caso base; 6 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "7a93109a11ee3757"
+ },
+ {
+  "id": "0e75de3f-0f9d-b831-68c9-52189175ae3c",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função H(n): se n ≤ 2, retorna 1; caso contrário, retorna H(n − 1) + H(n − 2) + H(n − 3). Quantas chamadas recursivas (sem contar a chamada inicial) são feitas ao executar H(6)?",
+  "options": [
+   "6",
+   "24",
+   "25",
+   "17"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 2; senão T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de baixo para cima, T(6) = 25; sem a chamada inicial, 24. O valor correto é 24. Os demais valores vêm de erros comuns de raciocínio: 25 resulta de quem contou também a chamada inicial; 17 resulta de quem contou apenas as chamadas que atingem o caso base; 6 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "cd7842a851ad9e9f"
+ },
+ {
+  "id": "14653f58-e55b-c4c5-39a8-7c31062ebe45",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função H(n): se n ≤ 1, retorna 1; caso contrário, retorna H(n − 1) + H(n − 2). Quantas chamadas à função H são executadas ao todo, incluindo a chamada inicial H(6)?",
+  "options": [
+   "25",
+   "24",
+   "6",
+   "13"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 1; senão T(n) = 1 + T(n − 1) + T(n − 2). Calculando de baixo para cima, T(6) = 25. O valor correto é 25. Os demais valores vêm de erros comuns de raciocínio: 24 resulta de quem não contou a chamada inicial; 13 resulta de quem contou apenas as chamadas que atingem o caso base; 6 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "7a0985c943ae769c"
+ },
+ {
+  "id": "150f7dac-c150-e9d6-fffb-834f09a1eff0",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função S(n): se n ≤ 1, retorna 1; caso contrário, retorna S(n − 1) + S(n − 2) + S(n − 3). Quantas chamadas recursivas (sem contar a chamada inicial) são feitas ao executar S(6)?",
+  "options": [
+   "46",
+   "45",
+   "31",
+   "6"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 1; senão T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de baixo para cima, T(6) = 46; sem a chamada inicial, 45. O valor correto é 45. Os demais valores vêm de erros comuns de raciocínio: 46 resulta de quem contou também a chamada inicial; 31 resulta de quem contou apenas as chamadas que atingem o caso base; 6 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "c35af2e7bfc12967"
+ },
+ {
+  "id": "1854e5c2-9a2a-7417-42e0-3317727e723d",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função U(n): se n ≤ 2, retorna 1; caso contrário, retorna U(n − 1) + U(n − 2). Quantas chamadas recursivas (sem contar a chamada inicial) são feitas ao executar U(6)?",
+  "options": [
+   "14",
+   "15",
+   "8",
+   "6"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 2; senão T(n) = 1 + T(n − 1) + T(n − 2). Calculando de baixo para cima, T(6) = 15; sem a chamada inicial, 14. O valor correto é 14. Os demais valores vêm de erros comuns de raciocínio: 15 resulta de quem contou também a chamada inicial; 8 resulta de quem contou apenas as chamadas que atingem o caso base; 6 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "4d77c8256c73b57d"
+ },
+ {
+  "id": "1a101190-63c4-cbdf-1aa8-5599ce14f1af",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função R(n): se n ≤ 2, retorna 1; caso contrário, retorna R(n − 1) + R(n − 2) + R(n − 3). Quantas chamadas à função R são executadas ao todo, incluindo a chamada inicial R(6)?",
+  "options": [
+   "24",
+   "6",
+   "17",
+   "25"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 2; senão T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de baixo para cima, T(6) = 25. O valor correto é 25. Os demais valores vêm de erros comuns de raciocínio: 24 resulta de quem não contou a chamada inicial; 17 resulta de quem contou apenas as chamadas que atingem o caso base; 6 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "597e3c4a55d9d43f"
+ },
+ {
+  "id": "2999c48d-b010-e5b9-100d-c8e663e6240f",
+  "root": "Funções e recursão",
+  "prompt": "Seja f(n) definida por: SE n <= 2 retorna n; SENÃO retorna f(n-1) + f(n-2). Qual o valor de f(6)?",
+  "options": [
+   "21",
+   "6",
+   "8",
+   "13"
+  ],
+  "correct_index": 3,
+  "explanation": "Pelos casos base f(1) = 1 e f(2) = 2, calcula-se f(3) = 3, f(4) = 5, f(5) = 8 e f(6) = 13. O valor 8 é f(5), erro de uma posição na sequência. O valor 21 é f(7), erro na outra direção. O valor 6 seria o resultado se a função retornasse n imediatamente, sem expandir a chamada recursiva, ignorando que o caso base só vale para n menor ou igual a 2.",
+  "pt_hash": "d4cf6bf69b98870e"
+ },
+ {
+  "id": "2a5896d9-3aa9-93a2-427d-c0fcbaf42c82",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função S(n): se n ≤ 1, retorna 1; caso contrário, retorna S(n − 1) + S(n − 2) + S(n − 3). Quantas chamadas à função S são executadas ao todo, incluindo a chamada inicial S(5)?",
+  "options": [
+   "5",
+   "24",
+   "25",
+   "17"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 1; senão T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de baixo para cima, T(5) = 25. O valor correto é 25. Os demais valores vêm de erros comuns de raciocínio: 24 resulta de quem não contou a chamada inicial; 17 resulta de quem contou apenas as chamadas que atingem o caso base; 5 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "b22afd19a3837405"
+ },
+ {
+  "id": "2b478b04-1a45-0317-b972-9d82722993b8",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função P(n): se n ≤ 2, retorna 1; caso contrário, retorna P(n − 1) + P(n − 2) + P(n − 3). Quantas chamadas à função P são executadas ao todo, incluindo a chamada inicial P(6)?",
+  "options": [
+   "17",
+   "25",
+   "24",
+   "6"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 2; senão T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de baixo para cima, T(6) = 25. O valor correto é 25. Os demais valores vêm de erros comuns de raciocínio: 24 resulta de quem não contou a chamada inicial; 17 resulta de quem contou apenas as chamadas que atingem o caso base; 6 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "4343465ddf6a21ed"
+ },
+ {
+  "id": "37ed3253-80a6-c691-b828-c8db111b2b86",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função S(n): se n ≤ 2, retorna 1; caso contrário, retorna S(n − 1) + S(n − 2). Quantas chamadas recursivas (sem contar a chamada inicial) são feitas ao executar S(6)?",
+  "options": [
+   "6",
+   "8",
+   "15",
+   "14"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 2; senão T(n) = 1 + T(n − 1) + T(n − 2). Calculando de baixo para cima, T(6) = 15; sem a chamada inicial, 14. O valor correto é 14. Os demais valores vêm de erros comuns de raciocínio: 15 resulta de quem contou também a chamada inicial; 8 resulta de quem contou apenas as chamadas que atingem o caso base; 6 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "10819d63deea8580"
+ },
+ {
+  "id": "3916b529-5f57-1fb9-a794-66773723b3f3",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função G(n): se n ≤ 1, retorna 1; caso contrário, retorna G(n − 1) + G(n − 2). Quantas chamadas à função G são executadas ao todo, incluindo a chamada inicial G(5)?",
+  "options": [
+   "14",
+   "8",
+   "5",
+   "15"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 1; senão T(n) = 1 + T(n − 1) + T(n − 2). Calculando de baixo para cima, T(5) = 15. O valor correto é 15. Os demais valores vêm de erros comuns de raciocínio: 14 resulta de quem não contou a chamada inicial; 8 resulta de quem contou apenas as chamadas que atingem o caso base; 5 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "83baa29c701e1b1d"
+ },
+ {
+  "id": "42973ba7-981e-745d-e589-628d8ac3ea30",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função F(n): se n ≤ 2, retorna 1; caso contrário, retorna F(n − 1) + F(n − 2) + F(n − 3). Quantas chamadas à função F são executadas ao todo, incluindo a chamada inicial F(7)?",
+  "options": [
+   "46",
+   "31",
+   "45",
+   "7"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 2; senão T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de baixo para cima, T(7) = 46. O valor correto é 46. Os demais valores vêm de erros comuns de raciocínio: 45 resulta de quem não contou a chamada inicial; 31 resulta de quem contou apenas as chamadas que atingem o caso base; 7 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "939a04d5fa2225f5"
+ },
+ {
+  "id": "45f2901e-b75f-9120-1ceb-e3e08025b6b6",
+  "root": "Funções e recursão",
+  "prompt": "O procedimento dobra(x) executa x <- x * 2. No algoritmo principal: a <- 5; dobra(a); escreva(a). Quais valores são escritos quando o parâmetro é passado por valor e por referência, respectivamente?",
+  "options": [
+   "10 e 5",
+   "5 e 10",
+   "10 e 10",
+   "5 e 5"
+  ],
+  "correct_index": 1,
+  "explanation": "Na passagem por valor, o procedimento recebe uma cópia, então o dobro altera só a cópia e a variável a continua valendo 5. Na passagem por referência, o parâmetro é um apelido de a, e a alteração afeta a variável original, que passa a valer 10. A resposta 10 e 5 inverte os dois mecanismos. A resposta 10 e 10 trataria a passagem por valor como se alterasse o original. A resposta 5 e 5 ignora que a referência permite modificar a variável do chamador.",
+  "pt_hash": "ae0006f2c10a6560"
+ },
+ {
+  "id": "45ff8f08-fa9a-d2fb-6e85-bb2e0b598282",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função G(n): se n ≤ 2, retorna 1; caso contrário, retorna G(n − 1) + G(n − 2) + G(n − 3). Quantas chamadas à função G são executadas ao todo, incluindo a chamada inicial G(7)?",
+  "options": [
+   "7",
+   "31",
+   "45",
+   "46"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 2; senão T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de baixo para cima, T(7) = 46. O valor correto é 46. Os demais valores vêm de erros comuns de raciocínio: 45 resulta de quem não contou a chamada inicial; 31 resulta de quem contou apenas as chamadas que atingem o caso base; 7 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "b4313661502075c8"
+ },
+ {
+  "id": "56b5a97d-310e-01ff-2f89-d721b300b40b",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função F(n): se n ≤ 1, retorna 1; caso contrário, retorna F(n − 1) + F(n − 2). Quantas chamadas recursivas (sem contar a chamada inicial) são feitas ao executar F(5)?",
+  "options": [
+   "8",
+   "5",
+   "15",
+   "14"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 1; senão T(n) = 1 + T(n − 1) + T(n − 2). Calculando de baixo para cima, T(5) = 15; sem a chamada inicial, 14. O valor correto é 14. Os demais valores vêm de erros comuns de raciocínio: 15 resulta de quem contou também a chamada inicial; 8 resulta de quem contou apenas as chamadas que atingem o caso base; 5 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "1bbed0a229aefa59"
+ },
+ {
+  "id": "58753a9f-ac40-131a-4ccd-9390b5d453a0",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função F(n): se n ≤ 1, retorna 1; caso contrário, retorna F(n − 1) + F(n − 2). Quantas chamadas à função F são executadas ao todo, incluindo a chamada inicial F(7)?",
+  "options": [
+   "41",
+   "7",
+   "40",
+   "21"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 1; senão T(n) = 1 + T(n − 1) + T(n − 2). Calculando de baixo para cima, T(7) = 41. O valor correto é 41. Os demais valores vêm de erros comuns de raciocínio: 40 resulta de quem não contou a chamada inicial; 21 resulta de quem contou apenas as chamadas que atingem o caso base; 7 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "cde1896601dd63d2"
+ },
+ {
+  "id": "5a416ffb-dd5a-5aea-db67-d1de658c8cf0",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função U(n): se n ≤ 1, retorna 1; caso contrário, retorna U(n − 1) + U(n − 2) + U(n − 3). Quantas chamadas recursivas (sem contar a chamada inicial) são feitas ao executar U(4)?",
+  "options": [
+   "12",
+   "13",
+   "9",
+   "4"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 1; senão T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de baixo para cima, T(4) = 13; sem a chamada inicial, 12. O valor correto é 12. Os demais valores vêm de erros comuns de raciocínio: 13 resulta de quem contou também a chamada inicial; 9 resulta de quem contou apenas as chamadas que atingem o caso base; 4 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "182847a2825c6fbc"
+ },
+ {
+  "id": "5b2b8a3d-70d8-9c0f-8e26-429333d31bf8",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função V(n): se n ≤ 1, retorna 1; caso contrário, retorna V(n − 1) + V(n − 2). Quantas chamadas à função V são executadas ao todo, incluindo a chamada inicial V(7)?",
+  "options": [
+   "40",
+   "21",
+   "41",
+   "7"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 1; senão T(n) = 1 + T(n − 1) + T(n − 2). Calculando de baixo para cima, T(7) = 41. O valor correto é 41. Os demais valores vêm de erros comuns de raciocínio: 40 resulta de quem não contou a chamada inicial; 21 resulta de quem contou apenas as chamadas que atingem o caso base; 7 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "1d2577e70978b6c1"
+ },
+ {
+  "id": "6cb6c0b5-e8f5-0fca-2219-e93ffcb4f049",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função V(n): se n ≤ 2, retorna 1; caso contrário, retorna V(n − 1) + V(n − 2) + V(n − 3). Quantas chamadas recursivas (sem contar a chamada inicial) são feitas ao executar V(6)?",
+  "options": [
+   "24",
+   "17",
+   "25",
+   "6"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 2; senão T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de baixo para cima, T(6) = 25; sem a chamada inicial, 24. O valor correto é 24. Os demais valores vêm de erros comuns de raciocínio: 25 resulta de quem contou também a chamada inicial; 17 resulta de quem contou apenas as chamadas que atingem o caso base; 6 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "f6831e4145df9c58"
+ },
+ {
+  "id": "6fdff869-3a6c-be9f-04d9-ac7d68deab56",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função T(n): se n ≤ 1, retorna 1; caso contrário, retorna T(n − 1) + T(n − 2). Quantas chamadas recursivas (sem contar a chamada inicial) são feitas ao executar T(7)?",
+  "options": [
+   "21",
+   "41",
+   "7",
+   "40"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 1; senão T(n) = 1 + T(n − 1) + T(n − 2). Calculando de baixo para cima, T(7) = 41; sem a chamada inicial, 40. O valor correto é 40. Os demais valores vêm de erros comuns de raciocínio: 41 resulta de quem contou também a chamada inicial; 21 resulta de quem contou apenas as chamadas que atingem o caso base; 7 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "33b9aa5bbd0640d6"
+ },
+ {
+  "id": "81abc34a-e1d8-b723-6fb6-0799fb5c6422",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função S(n): se n ≤ 2, retorna 1; caso contrário, retorna S(n − 1) + S(n − 2). Quantas chamadas à função S são executadas ao todo, incluindo a chamada inicial S(6)?",
+  "options": [
+   "6",
+   "8",
+   "14",
+   "15"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 2; senão T(n) = 1 + T(n − 1) + T(n − 2). Calculando de baixo para cima, T(6) = 15. O valor correto é 15. Os demais valores vêm de erros comuns de raciocínio: 14 resulta de quem não contou a chamada inicial; 8 resulta de quem contou apenas as chamadas que atingem o caso base; 6 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "e7ccbd3d5ed92af9"
+ },
+ {
+  "id": "8c1fe6a2-9cb2-65c6-28cd-b3ce08f391d1",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função Q(n): se n ≤ 2, retorna 1; caso contrário, retorna Q(n − 1) + Q(n − 2) + Q(n − 3). Quantas chamadas à função Q são executadas ao todo, incluindo a chamada inicial Q(5)?",
+  "options": [
+   "5",
+   "9",
+   "12",
+   "13"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 2; senão T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de baixo para cima, T(5) = 13. O valor correto é 13. Os demais valores vêm de erros comuns de raciocínio: 12 resulta de quem não contou a chamada inicial; 9 resulta de quem contou apenas as chamadas que atingem o caso base; 5 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "d055dabed956eb86"
+ },
+ {
+  "id": "98985826-7cb0-69a0-e035-c45d8d364b80",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função Q(n): se n ≤ 2, retorna 1; caso contrário, retorna Q(n − 1) + Q(n − 2) + Q(n − 3). Quantas chamadas recursivas (sem contar a chamada inicial) são feitas ao executar Q(7)?",
+  "options": [
+   "7",
+   "46",
+   "31",
+   "45"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 2; senão T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de baixo para cima, T(7) = 46; sem a chamada inicial, 45. O valor correto é 45. Os demais valores vêm de erros comuns de raciocínio: 46 resulta de quem contou também a chamada inicial; 31 resulta de quem contou apenas as chamadas que atingem o caso base; 7 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "85dff025f92f8971"
+ },
+ {
+  "id": "ad044f9b-96e0-65e2-32a6-f70eb5f0d6a9",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função G(n): se n ≤ 2, retorna 1; caso contrário, retorna G(n − 1) + G(n − 2) + G(n − 3). Quantas chamadas recursivas (sem contar a chamada inicial) são feitas ao executar G(5)?",
+  "options": [
+   "12",
+   "9",
+   "5",
+   "13"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 2; senão T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de baixo para cima, T(5) = 13; sem a chamada inicial, 12. O valor correto é 12. Os demais valores vêm de erros comuns de raciocínio: 13 resulta de quem contou também a chamada inicial; 9 resulta de quem contou apenas as chamadas que atingem o caso base; 5 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "38776bf9223b52b3"
+ },
+ {
+  "id": "b2e4a81a-f184-7599-9840-8efe29b1ea30",
+  "root": "Funções e recursão",
+  "prompt": "Considere o pseudocódigo recursivo abaixo.\n\nfuncao h(n):\n se n == 0: retorne 0\n retorne n + h(n − 1)\n\nescreva(h(7))\n\nQual valor é escrito?",
+  "options": [
+   "5.040",
+   "28",
+   "35",
+   "21"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: h(7) = 7 + 6 + 5 + 4 + 3 + 2 + 1 = 28. O valor correto é 28. Os demais valores vêm de erros comuns de raciocínio: 5.040 resulta de quem multiplicou em vez de somar; 21 resulta de quem omitiu a primeira chamada (parou em n − 1); 35 resulta de quem somou n uma vez a mais. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "d83eae2745c211d0"
+ },
+ {
+  "id": "b467d522-b163-48a8-eec1-b12a79bcf388",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função V(n): se n ≤ 2, retorna 1; caso contrário, retorna V(n − 1) + V(n − 2) + V(n − 3). Quantas chamadas à função V são executadas ao todo, incluindo a chamada inicial V(7)?",
+  "options": [
+   "7",
+   "45",
+   "46",
+   "31"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 2; senão T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de baixo para cima, T(7) = 46. O valor correto é 46. Os demais valores vêm de erros comuns de raciocínio: 45 resulta de quem não contou a chamada inicial; 31 resulta de quem contou apenas as chamadas que atingem o caso base; 7 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "8c00444d82ebc2e3"
+ },
+ {
+  "id": "b599616a-1246-5aae-e2fb-9fe8fddda06f",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função G(n): se n ≤ 1, retorna 1; caso contrário, retorna G(n − 1) + G(n − 2). Quantas chamadas recursivas (sem contar a chamada inicial) são feitas ao executar G(5)?",
+  "options": [
+   "5",
+   "8",
+   "15",
+   "14"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 1; senão T(n) = 1 + T(n − 1) + T(n − 2). Calculando de baixo para cima, T(5) = 15; sem a chamada inicial, 14. O valor correto é 14. Os demais valores vêm de erros comuns de raciocínio: 15 resulta de quem contou também a chamada inicial; 8 resulta de quem contou apenas as chamadas que atingem o caso base; 5 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "85adca06aca5aca0"
+ },
+ {
+  "id": "bf465e26-1462-030e-034d-776f64233d6f",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função V(n): se n ≤ 1, retorna 1; caso contrário, retorna V(n − 1) + V(n − 2). Quantas chamadas recursivas (sem contar a chamada inicial) são feitas ao executar V(7)?",
+  "options": [
+   "41",
+   "40",
+   "21",
+   "7"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 1; senão T(n) = 1 + T(n − 1) + T(n − 2). Calculando de baixo para cima, T(7) = 41; sem a chamada inicial, 40. O valor correto é 40. Os demais valores vêm de erros comuns de raciocínio: 41 resulta de quem contou também a chamada inicial; 21 resulta de quem contou apenas as chamadas que atingem o caso base; 7 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "342187525db79ab0"
+ },
+ {
+  "id": "c07da21e-c675-30ec-3439-8ff2d443b29f",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função R(n): se n ≤ 2, retorna 1; caso contrário, retorna R(n − 1) + R(n − 2) + R(n − 3). Quantas chamadas recursivas (sem contar a chamada inicial) são feitas ao executar R(6)?",
+  "options": [
+   "17",
+   "6",
+   "24",
+   "25"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 2; senão T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de baixo para cima, T(6) = 25; sem a chamada inicial, 24. O valor correto é 24. Os demais valores vêm de erros comuns de raciocínio: 25 resulta de quem contou também a chamada inicial; 17 resulta de quem contou apenas as chamadas que atingem o caso base; 6 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "e78722f5a4a04329"
+ },
+ {
+  "id": "c33d5eac-6aa5-4928-2833-bae009877d9c",
+  "root": "Funções e recursão",
+  "prompt": "Considere o pseudocódigo recursivo abaixo.\n\nfuncao f(n):\n se n <= 1: retorne 1\n retorne n * f(n − 1)\n\nescreva(f(4))\n\nQual valor é escrito?",
+  "options": [
+   "6",
+   "10",
+   "24",
+   "96"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: f(4) = 4 · 3 · 2 · 1 = 24. O valor correto é 24. Os demais valores vêm de erros comuns de raciocínio: 10 resulta de quem somou os números em vez de multiplicá-los; 6 resulta de quem parou uma chamada antes (omitiu o fator n); 96 resulta de quem multiplicou uma vez a mais pelo valor de n. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "a98b5a64d476aa59"
+ },
+ {
+  "id": "c450dfb1-ab44-c768-33a6-47673cc3887e",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função Q(n): se n ≤ 1, retorna 1; caso contrário, retorna Q(n − 1) + Q(n − 2). Quantas chamadas à função Q são executadas ao todo, incluindo a chamada inicial Q(7)?",
+  "options": [
+   "21",
+   "41",
+   "40",
+   "7"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 1; senão T(n) = 1 + T(n − 1) + T(n − 2). Calculando de baixo para cima, T(7) = 41. O valor correto é 41. Os demais valores vêm de erros comuns de raciocínio: 40 resulta de quem não contou a chamada inicial; 21 resulta de quem contou apenas as chamadas que atingem o caso base; 7 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "732b85c12595d86a"
+ },
+ {
+  "id": "c80fb449-ee48-5209-1db5-d1bc8a93cd55",
+  "root": "Funções e recursão",
+  "prompt": "Seja a função f(n): se n <= 1 retorna 1; caso contrário retorna f(n-1) + f(n-2). O valor de f(6) é",
+  "options": [
+   "21",
+   "8",
+   "11",
+   "13"
+  ],
+  "correct_index": 3,
+  "explanation": "A sequência de valores é f(0)=1, f(1)=1, f(2)=2, f(3)=3, f(4)=5, f(5)=8 e f(6)=13. O valor 8 é f(5), erro de deslocamento de índice. O valor 21 é f(7), erro no outro sentido. O valor 11 resulta de somar f(5) com f(3), pulando um termo em vez de usar f(n-1) e f(n-2). Cada chamada soma os dois valores anteriores da sequência.",
+  "pt_hash": "37af59913a42723c"
+ },
+ {
+  "id": "c981f452-f28a-2594-7d30-7f4157b89e2b",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função T(n): se n ≤ 2, retorna 1; caso contrário, retorna T(n − 1) + T(n − 2) + T(n − 3). Quantas chamadas recursivas (sem contar a chamada inicial) são feitas ao executar T(5)?",
+  "options": [
+   "9",
+   "12",
+   "13",
+   "5"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 2; senão T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de baixo para cima, T(5) = 13; sem a chamada inicial, 12. O valor correto é 12. Os demais valores vêm de erros comuns de raciocínio: 13 resulta de quem contou também a chamada inicial; 9 resulta de quem contou apenas as chamadas que atingem o caso base; 5 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "dc83cfc0d6e436ea"
+ },
+ {
+  "id": "dcf09db6-78aa-ee92-2b7a-1d8b4df5a65f",
+  "root": "Funções e recursão",
+  "prompt": "Considere o pseudocódigo recursivo abaixo.\n\nfuncao g(n):\n se n <= 1: retorne n\n retorne g(n − 1) + g(n − 2)\n\nescreva(g(7))\n\nQual valor é escrito?",
+  "options": [
+   "14",
+   "8",
+   "13",
+   "21"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Sequência g(0), g(1), ...: 0, 1, 1, 2, 3, 5, 8, 13; g(7) = 13. O valor correto é 13. Os demais valores vêm de erros comuns de raciocínio: 21 resulta de quem informou o termo seguinte da sequência; 8 resulta de quem informou o termo anterior da sequência; 14 resulta de quem tratou a função como se fosse linear em n. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "e0ee5d648da7645b"
+ },
+ {
+  "id": "f7d761e2-cdb1-a5d8-7487-41e5781d07a1",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função P(n): se n ≤ 1, retorna 1; caso contrário, retorna P(n − 1) + P(n − 2) + P(n − 3). Quantas chamadas recursivas (sem contar a chamada inicial) são feitas ao executar P(5)?",
+  "options": [
+   "24",
+   "25",
+   "5",
+   "17"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 1; senão T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de baixo para cima, T(5) = 25; sem a chamada inicial, 24. O valor correto é 24. Os demais valores vêm de erros comuns de raciocínio: 25 resulta de quem contou também a chamada inicial; 17 resulta de quem contou apenas as chamadas que atingem o caso base; 5 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "fec2e6df97a411e2"
+ },
+ {
+  "id": "fb0a9e2b-93e5-17a7-28a5-118c401100e3",
+  "root": "Funções e recursão",
+  "prompt": "Considere a função T(n): se n ≤ 1, retorna 1; caso contrário, retorna T(n − 1) + T(n − 2) + T(n − 3). Quantas chamadas à função T são executadas ao todo, incluindo a chamada inicial T(4)?",
+  "options": [
+   "4",
+   "13",
+   "9",
+   "12"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: T(n) = 1 se n ≤ 1; senão T(n) = 1 + T(n − 1) + T(n − 2) + T(n − 3). Calculando de baixo para cima, T(4) = 13. O valor correto é 13. Os demais valores vêm de erros comuns de raciocínio: 12 resulta de quem não contou a chamada inicial; 9 resulta de quem contou apenas as chamadas que atingem o caso base; 4 resulta de quem supôs crescimento linear (n chamadas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "e161efdfde75a3f1"
+ },
+ {
+  "id": "ff8430c3-4b0f-7717-4f1c-d7c56342606b",
+  "root": "Funções e recursão",
+  "prompt": "Uma função recursiva possui um caso base que nunca é alcançado para certa entrada. Em uma linguagem que não otimiza chamadas recursivas, a consequência esperada para essa entrada é:",
+  "options": [
+   "a execução das chamadas em paralelo, terminando assim que a primeira delas encontrar o caso base",
+   "a conversão automática da recursão em um laço, que roda com memória constante e termina normalmente em qualquer linguagem",
+   "o retorno do valor zero ao atingir o limite padrão de profundidade, sem sinalização de erro ao programa",
+   "o empilhamento contínuo de chamadas no registro de ativação até esgotar a pilha, causando estouro de pilha (stack overflow)"
+  ],
+  "correct_index": 3,
+  "explanation": "Cada chamada recursiva ocupa um registro de ativação na pilha de execução; sem caso base alcançável, a pilha cresce até o limite e ocorre estouro (erro ou exceção). Algumas linguagens e compiladores otimizam recursão em cauda, mas isso não é garantido em qualquer linguagem, e nem assim um caso base inalcançável faria o programa terminar normalmente. O retorno silencioso de zero não é comportamento padrão: o estouro é sinalizado. Chamadas recursivas são sequenciais, não paralelas, e a execução não termina por um caso base de outra ramificação.",
+  "pt_hash": "c78b4a14a63a8a33"
+ },
+ {
+  "id": "0bfb666e-5920-cf41-ab65-30b0521947bf",
+  "root": "Fundamentos da Química",
+  "prompt": "Metais alcalinos como lítio, sódio e potássio são guardados em óleo mineral porque reagem com a água e com o ar. Em contato com a água, a ordem crescente de reatividade é",
+  "options": [
+   "K < Na < Li, pois o raio atômico diminui do lítio ao potássio",
+   "Na < Li < K, pois o sódio tem camada de valência mais estável",
+   "Li < Na < K, pois a energia de ionização diminui do lítio ao potássio",
+   "Li = Na = K, pois os três têm um elétron de valência"
+  ],
+  "correct_index": 2,
+  "explanation": "A reatividade dos metais alcalinos está ligada à facilidade de perder o elétron de valência: a energia de ionização cai ao descer no grupo, e assim K reage com mais violência que Na, que reage mais que Li. A ordem inversa se apoia numa premissa falsa, pois o raio atômico aumenta no grupo. O sódio não tem camada mais estável que a do lítio. Mesmo número de elétrons de valência não implica igual reatividade.",
+  "pt_hash": "37741d4c3cdc6a67"
+ },
+ {
+  "id": "0f8a2115-5810-80c8-513d-98a7d897be70",
+  "root": "Fundamentos da Química",
+  "prompt": "No experimento de Rutherford, partículas alfa foram lançadas contra uma lâmina finíssima de ouro. A maior parte atravessou a lâmina sem desvio, mas uma pequena fração sofreu grandes desvios ou retornou. A explicação para esses resultados é que o átomo tem",
+  "options": [
+   "um núcleo grande e positivo, que ocupa quase todo o volume e repele as partículas alfa",
+   "uma esfera positiva maciça, com os elétrons incrustados como passas num pudim",
+   "elétrons em órbitas de energia quantizada, que desviam as partículas alfa",
+   "um núcleo muito pequeno, denso e positivo, cercado por grande espaço vazio"
+  ],
+  "correct_index": 3,
+  "explanation": "Se a maioria das partículas passa direto, o átomo é quase todo espaço vazio; os poucos desvios fortes indicam um centro pequeno, denso e positivo, que repele as alfas. A esfera maciça com elétrons incrustados é o modelo de Thomson, que não explicaria os desvios. As órbitas quantizadas são do modelo de Bohr e não explicam o espalhamento. Um núcleo grande contradiria a passagem da maior parte das partículas sem desvio.",
+  "pt_hash": "2177979586e55f29"
+ },
+ {
+  "id": "1024df49-8541-9686-a8bf-382d09f68b5f",
+  "root": "Fundamentos da Química",
+  "prompt": "Um átomo neutro de um elemento representativo do bloco p tem 18 elétrons. Em qual grupo (numeração de 1 a 18) da Tabela Periódica ele se encontra?",
+  "options": [
+   "8",
+   "18",
+   "3",
+   "10"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Valência = 8 (camada 3); grupo = 8 + 10 = 18. O valor correto é 18. Os demais valores vêm de erros comuns de raciocínio: 8 resulta de quem contou só os elétrons de valência, sem somar 10 pela numeração IUPAC; 3 resulta de quem informou o período em vez do grupo; 10 resulta de quem informou o número de elétrons das camadas internas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "49b73e0bce8dc164"
+ },
+ {
+  "id": "195e0e02-681a-3def-bac9-e17edffa561f",
+  "root": "Fundamentos da Química",
+  "prompt": "O iodo-131, usado em exames e tratamentos da tireoide, tem meia-vida de 8 dias. Uma amostra inicial de 80 mg desse radioisótopo, após 24 dias, terá massa remanescente de",
+  "options": [
+   "20 mg",
+   "26,7 mg",
+   "40 mg",
+   "10 mg"
+  ],
+  "correct_index": 3,
+  "explanation": "Em 24 dias passam três meias-vidas (24 / 8 = 3), e a massa cai à metade a cada uma: 80, 40, 20, 10 mg. Restar 20 mg conta só duas meias-vidas. Restar 26,7 mg divide 80 por 3, tratando o decaimento como linear em vez de exponencial. Restar 40 mg corresponde a apenas uma meia-vida, ou seja, 8 dias.",
+  "pt_hash": "59af8b669245488a"
+ },
+ {
+  "id": "1bb55d7f-f228-7a2b-4d9f-270676361144",
+  "root": "Fundamentos da Química",
+  "prompt": "Um átomo neutro de ferro (Fe) tem número atômico 26 e número de massa 56. Quantos nêutrons ele possui?",
+  "options": [
+   "30",
+   "82",
+   "26",
+   "56"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: n = A − Z = 56 − 26 = 30. O valor correto é 30. Os demais valores vêm de erros comuns de raciocínio: 56 resulta de quem informou o número de massa como se fosse o de nêutrons; 26 resulta de quem informou o número de prótons; 82 resulta de quem somou número de massa e número atômico. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "673e8ca26ad094b8"
+ },
+ {
+  "id": "20a015d1-9a5b-1385-dff3-ba357637b1a7",
+  "root": "Fundamentos da Química",
+  "prompt": "Um ânion de oxigênio (O) com carga −2 tem número atômico 8. Quantos elétrons ele possui?",
+  "options": [
+   "2",
+   "8",
+   "10",
+   "6"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: e⁻ = Z + carga = 8 + 2 = 10. O valor correto é 10. Os demais valores vêm de erros comuns de raciocínio: 6 resulta de quem subtraiu a carga em vez de somá-la; 8 resulta de quem considerou o átomo neutro; 2 resulta de quem informou a carga como se fosse o número de elétrons. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "440d8d4d4aff5a38"
+ },
+ {
+  "id": "22d2811e-320b-3589-76f5-6fbdbc80618d",
+  "root": "Fundamentos da Química",
+  "prompt": "Um cátion de potássio (K) com carga +1 tem número atômico 19. Quantos elétrons ele possui?",
+  "options": [
+   "19",
+   "20",
+   "1",
+   "18"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: e⁻ = Z − carga = 19 − 1 = 18. O valor correto é 18. Os demais valores vêm de erros comuns de raciocínio: 20 resulta de quem somou a carga em vez de subtraí-la; 19 resulta de quem considerou o átomo neutro; 1 resulta de quem informou a carga como se fosse o número de elétrons. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "07b8f2baed12766e"
+ },
+ {
+  "id": "2835e014-f0c7-e9df-eaff-910e28d08b06",
+  "root": "Fundamentos da Química",
+  "prompt": "No modelo atômico atual, de base quântica, não é possível determinar ao mesmo tempo a posição e a velocidade exatas do elétron. Por isso, o conceito de orbital é definido como",
+  "options": [
+   "a região do espaço em torno do núcleo com maior probabilidade de encontrar o elétron",
+   "a trajetória circular e bem definida que o elétron percorre em torno do núcleo",
+   "a região interna do núcleo em que elétrons e prótons se concentram",
+   "a camada de energia fixa em que o elétron permanece parado em relação ao núcleo"
+  ],
+  "correct_index": 0,
+  "explanation": "Como o princípio da incerteza impede conhecer posição e velocidade exatas, descreve-se o elétron por probabilidade, e orbital é a região em que ele é mais provável de ser encontrado. A trajetória circular definida é o conceito do modelo de Bohr, hoje superado. O elétron não permanece parado, pois tem energia cinética. O núcleo contém prótons e nêutrons, e os elétrons ficam na eletrosfera.",
+  "pt_hash": "1980719857d622aa"
+ },
+ {
+  "id": "2acf3382-cb51-4e5b-f3bd-b80e6b83570b",
+  "root": "Fundamentos da Química",
+  "prompt": "Em experimentos com tubos de raios catódicos, J. J. Thomson mostrou que a matéria contém partículas negativas muito menores que o átomo, os elétrons. Isso contrariou a ideia de átomo indivisível e levou ao modelo em que o átomo é",
+  "options": [
+   "uma esfera maciça e neutra, sem partículas carregadas em seu interior.",
+   "uma esfera positiva, neutra no conjunto, com elétrons distribuídos em seu interior.",
+   "um núcleo positivo muito pequeno, com um grande espaço vazio ao redor.",
+   "um núcleo cercado por camadas eletrônicas de energia quantizada."
+  ],
+  "correct_index": 1,
+  "explanation": "Thomson propôs uma esfera de carga positiva com elétrons incrustados, de modo que o conjunto é neutro. A opção «uma esfera maciça e neutra, sem partículas carregadas em seu interior» descreve Dalton, sem partículas internas. A opção «um núcleo positivo muito pequeno, com um grande espaço vazio ao redor» é o modelo de Rutherford, com núcleo pequeno e espaço vazio, proposto depois, com base no espalhamento de partículas alfa. A opção «um núcleo cercado por camadas eletrônicas de energia quantizada» descreve Bohr, que introduziu níveis de energia quantizados.",
+  "pt_hash": "558d981979b2ff41"
+ },
+ {
+  "id": "3565d34a-f563-e977-d307-515c002b83cf",
+  "root": "Fundamentos da Química",
+  "prompt": "O carbono-14 é usado na datação de fósseis, e o carbono-12 é o isótopo mais abundante do elemento. Esses dois isótopos diferem pelo",
+  "options": [
+   "número de nêutrons: 8 no carbono-14 e 6 no carbono-12",
+   "número de elétrons: 8 no carbono-14 e 6 no carbono-12, em átomos neutros",
+   "número atômico, que é 14 no primeiro e 12 no segundo",
+   "número de prótons: 8 no carbono-14 e 6 no carbono-12"
+  ],
+  "correct_index": 0,
+  "explanation": "Isótopos têm o mesmo número de prótons (6 no carbono) e diferem no de nêutrons: 14 − 6 = 8 no carbono-14, e 12 − 6 = 6 no carbono-12. Se o número de prótons mudasse, seria outro elemento. Em átomos neutros o número de elétrons é igual ao de prótons, 6 nos dois. O número atômico é o mesmo para os dois, 6, e os valores 14 e 12 são números de massa.",
+  "pt_hash": "59c553a7ffa8b3e6"
+ },
+ {
+  "id": "3dc47e5e-b9e7-88de-f0f0-a0029b121b85",
+  "root": "Fundamentos da Química",
+  "prompt": "Um cátion de ferro (Fe) com carga +2 tem número atômico 26. Quantos elétrons ele possui?",
+  "options": [
+   "24",
+   "2",
+   "26",
+   "28"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: e⁻ = Z − carga = 26 − 2 = 24. O valor correto é 24. Os demais valores vêm de erros comuns de raciocínio: 28 resulta de quem somou a carga em vez de subtraí-la; 26 resulta de quem considerou o átomo neutro; 2 resulta de quem informou a carga como se fosse o número de elétrons. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "02cc36799de19e36"
+ },
+ {
+  "id": "4209cf3c-bc0d-92cb-c815-9e9766899c60",
+  "root": "Fundamentos da Química",
+  "prompt": "Um elemento tem distribuição eletrônica 1s2 2s2 2p6 3s2 3p5 no estado fundamental. Sua posição na tabela periódica e a família a que pertence são",
+  "options": [
+   "3º período, grupo 16, calcogênios",
+   "3º período, grupo 17, halogênios",
+   "5º período, grupo 17, halogênios",
+   "3º período, grupo 15, família do nitrogênio"
+  ],
+  "correct_index": 1,
+  "explanation": "A camada de valência é a de maior n, a terceira, o que indica o 3º período; os elétrons de valência são 3s2 3p5, num total de sete, característico do grupo 17 (halogênios). Cinco elétrons de valência seriam do grupo 15. Cinco camadas ocupadas indicariam o 5º período, e há só três. Seis elétrons de valência seriam do grupo 16, e aqui são sete.",
+  "pt_hash": "52a04b5fe629fcf2"
+ },
+ {
+  "id": "432aba52-4854-c178-0df2-01f1ef677c3a",
+  "root": "Fundamentos da Química",
+  "prompt": "O cálcio (Z = 20) é essencial para ossos e dentes. Entre os elementos abaixo, o que apresenta propriedades químicas mais parecidas com as do cálcio, por pertencer à mesma família, é",
+  "options": [
+   "o potássio (Z = 19), vizinho imediato na tabela, com um elétron de valência",
+   "o argônio (Z = 18), gás nobre do período anterior, de camada de valência completa",
+   "o estrôncio (Z = 38), da mesma família, com dois elétrons na camada de valência",
+   "o escândio (Z = 21), vizinho imediato na tabela, com três elétrons na camada de valência"
+  ],
+  "correct_index": 2,
+  "explanation": "Elementos da mesma família têm o mesmo número de elétrons de valência e propriedades semelhantes: Ca (Z = 20) e Sr (Z = 38) pertencem ao grupo 2. O potássio, com um elétron de valência, é um metal alcalino. O escândio é metal de transição, de comportamento diferente. O argônio é gás nobre, quimicamente quase inerte. Proximidade no número atômico não define semelhança química.",
+  "pt_hash": "adcb80c6040781a4"
+ },
+ {
+  "id": "5155e1a1-eda2-9abe-285a-ff116fe3f401",
+  "root": "Fundamentos da Química",
+  "prompt": "Espécies isoeletrônicas têm o mesmo número de elétrons. O conjunto que reúne apenas espécies com a mesma quantidade de elétrons do gás nobre neônio (Z = 10) é",
+  "options": [
+   "Na+ (Z = 11), Cl- (Z = 17) e Mg2+ (Z = 12)",
+   "Li+ (Z = 3), Be2+ (Z = 4) e F- (Z = 9)",
+   "K+ (Z = 19), Ca2+ (Z = 20) e S2- (Z = 16)",
+   "Na+ (Z = 11), Mg2+ (Z = 12) e O2- (Z = 8)"
+  ],
+  "correct_index": 3,
+  "explanation": "Na+ tem 11 − 1 = 10 elétrons, Mg2+ tem 12 − 2 = 10, e O2- tem 8 + 2 = 10, os mesmos do neônio. K+, Ca2+ e S2- têm 18 elétrons, como o argônio. Li+ e Be2+ têm 2 elétrons, como o hélio, e só o F- tem 10. No último conjunto, o Cl- tem 18 elétrons e não 10.",
+  "pt_hash": "795a76c5eeb8ec17"
+ },
+ {
+  "id": "54a34f82-c69d-bfaf-1a49-ab670566153f",
+  "root": "Fundamentos da Química",
+  "prompt": "O íon Fe3+ está presente em minérios de ferro e na ferrugem. O ferro tem número atômico 26 e número de massa 56. No íon Fe3+, os números de prótons, nêutrons e elétrons são, respectivamente,",
+  "options": [
+   "26, 26 e 23",
+   "23, 33 e 23",
+   "26, 30 e 29",
+   "26, 30 e 23"
+  ],
+  "correct_index": 3,
+  "explanation": "O número de prótons é igual ao número atômico, 26. Os nêutrons são 56 − 26 = 30. O cátion 3+ perdeu três elétrons, restando 26 − 3 = 23. Somar três elétrons (29) trata o íon como ânion. Dar 23 prótons e 33 nêutrons confunde a carga com mudança do núcleo, que não ocorre em processos químicos. Dar 26 nêutrons usa o número atômico em vez da diferença entre A e Z.",
+  "pt_hash": "b404e341feec95d1"
+ },
+ {
+  "id": "56ad0d0e-97b4-55d4-fae5-856889e4c918",
+  "root": "Fundamentos da Química",
+  "prompt": "O íon alumínio, Al3+, tem número atômico 13 e número de massa 27. Qual a soma do número de nêutrons com o número de elétrons desse íon?",
+  "options": [
+   "30",
+   "23",
+   "24",
+   "27"
+  ],
+  "correct_index": 2,
+  "explanation": "O número de nêutrons é A − Z = 27 − 13 = 14. O íon 3+ perdeu três elétrons, logo tem 13 − 3 = 10 elétrons. A soma é 24. O valor 27 é o número de massa, que soma prótons e nêutrons. O valor 30 considera que o íon ganhou 3 elétrons (16). O valor 23 usa Z como número de nêutrons e soma 10 elétrons.",
+  "pt_hash": "688a2ed696b6cd4f"
+ },
+ {
+  "id": "604d6329-31c3-aed2-1929-9c943cc2a551",
+  "root": "Fundamentos da Química",
+  "prompt": "Um átomo neutro de cloro (Cl) tem número atômico 17 e número de massa 35. Quantos nêutrons ele possui?",
+  "options": [
+   "35",
+   "17",
+   "18",
+   "52"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: n = A − Z = 35 − 17 = 18. O valor correto é 18. Os demais valores vêm de erros comuns de raciocínio: 35 resulta de quem informou o número de massa como se fosse o de nêutrons; 17 resulta de quem informou o número de prótons; 52 resulta de quem somou número de massa e número atômico. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "0b3bb8084e32844b"
+ },
+ {
+  "id": "63016722-805c-f5da-ab87-0e679aec04c9",
+  "root": "Fundamentos da Química",
+  "prompt": "Um cátion de ferro (Fe) com carga +3 tem número atômico 26. Quantos elétrons ele possui?",
+  "options": [
+   "23",
+   "3",
+   "29",
+   "26"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: e⁻ = Z − carga = 26 − 3 = 23. O valor correto é 23. Os demais valores vêm de erros comuns de raciocínio: 29 resulta de quem somou a carga em vez de subtraí-la; 26 resulta de quem considerou o átomo neutro; 3 resulta de quem informou a carga como se fosse o número de elétrons. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "b6b14fc587f87d13"
+ },
+ {
+  "id": "658f0d2b-b403-1985-32a1-03d3d7cf32a6",
+  "root": "Fundamentos da Química",
+  "prompt": "Um átomo neutro de alumínio (Al) tem número atômico 13 e número de massa 27. Quantos nêutrons ele possui?",
+  "options": [
+   "27",
+   "14",
+   "13",
+   "40"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: n = A − Z = 27 − 13 = 14. O valor correto é 14. Os demais valores vêm de erros comuns de raciocínio: 27 resulta de quem informou o número de massa como se fosse o de nêutrons; 13 resulta de quem informou o número de prótons; 40 resulta de quem somou número de massa e número atômico. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "3391ea90e8d0d99f"
+ },
+ {
+  "id": "6b13e45d-0d6d-9638-dd96-c693c4e0989e",
+  "root": "Fundamentos da Química",
+  "prompt": "Um átomo neutro de potássio (K) tem número atômico 19 e número de massa 39. Quantos nêutrons ele possui?",
+  "options": [
+   "20",
+   "58",
+   "19",
+   "39"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: n = A − Z = 39 − 19 = 20. O valor correto é 20. Os demais valores vêm de erros comuns de raciocínio: 39 resulta de quem informou o número de massa como se fosse o de nêutrons; 19 resulta de quem informou o número de prótons; 58 resulta de quem somou número de massa e número atômico. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "34ad5582b0dae296"
+ },
+ {
+  "id": "71cc5078-6eca-f5aa-8940-c7f501121ef5",
+  "root": "Fundamentos da Química",
+  "prompt": "Segundo o modelo de Bohr, o elétron só pode ocupar certos níveis de energia no átomo. Quando um elétron passa de um nível mais energético para um menos energético, ocorre",
+  "options": [
+   "emissão de energia na forma de radiação, como a luz.",
+   "absorção de energia, e o elétron é arrancado do átomo.",
+   "transformação do elétron em um próton no núcleo.",
+   "aumento da massa do núcleo, pois o elétron é incorporado."
+  ],
+  "correct_index": 0,
+  "explanation": "Ao saltar para um nível de menor energia, o elétron libera a diferença de energia, por exemplo como luz de cor característica; é o princípio dos testes de chama e dos fogos de artifício. A opção «absorção de energia, e o elétron é arrancado do átomo» descreve o caminho oposto, subir de nível exige absorção, e ionização é algo mais extremo. As opções sobre a transformação do elétron em próton e sobre o aumento da massa do núcleo inventam transformações nucleares que não fazem parte do modelo de Bohr.",
+  "pt_hash": "21f7a7be7b99fef8"
+ },
+ {
+  "id": "7390d41f-de3d-9093-3971-7e973721f132",
+  "root": "Fundamentos da Química",
+  "prompt": "Dalton propôs, no início do século XIX, uma teoria atômica baseada na ideia de átomos como esferas maciças. Hoje se sabe que alguns de seus postulados precisam de revisão, mas um deles continua válido. Trata-se de que",
+  "options": [
+   "os átomos são esferas positivas com elétrons incrustados na superfície, como passas",
+   "todos os átomos de um mesmo elemento têm exatamente a mesma massa e as mesmas propriedades",
+   "os átomos são indivisíveis e não possuem partículas menores em sua estrutura interna",
+   "nas reações, os átomos se rearranjam sem criação nem destruição, conservando a massa"
+  ],
+  "correct_index": 3,
+  "explanation": "A ideia de rearranjo de átomos sem criação ou destruição continua válida em reações químicas, e explica a lei de Lavoisier. Átomos de um mesmo elemento podem ter massas diferentes, os isótopos. O átomo é divisível, com prótons, nêutrons e elétrons. A esfera positiva com elétrons incrustados é o modelo de Thomson, e não de Dalton.",
+  "pt_hash": "18ec2e20cd9818b5"
+ },
+ {
+  "id": "7e846009-b0ff-36c4-eb9a-29c058cabcc5",
+  "root": "Fundamentos da Química",
+  "prompt": "Um cátion de sódio (Na) com carga +1 tem número atômico 11. Quantos elétrons ele possui?",
+  "options": [
+   "1",
+   "12",
+   "10",
+   "11"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: e⁻ = Z − carga = 11 − 1 = 10. O valor correto é 10. Os demais valores vêm de erros comuns de raciocínio: 12 resulta de quem somou a carga em vez de subtraí-la; 11 resulta de quem considerou o átomo neutro; 1 resulta de quem informou a carga como se fosse o número de elétrons. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "6846fd4a22517d2c"
+ },
+ {
+  "id": "7ead8fff-8b5f-b01d-ca10-6d309f90cd82",
+  "root": "Fundamentos da Química",
+  "prompt": "No final do século XIX, tubos de raios catódicos mostraram que o feixe era desviado por campos elétricos e magnéticos, e que a relação carga/massa das partículas era a mesma, qualquer que fosse o gás ou o metal do cátodo. Thomson concluiu que",
+  "options": [
+   "o átomo tem núcleo positivo e denso, em torno do qual os elétrons giram",
+   "existem partículas negativas, os elétrons, que fazem parte de todos os átomos",
+   "os elétrons ocupam níveis de energia quantizados, e o feixe resulta da emissão de fótons",
+   "o átomo é uma esfera maciça e indivisível, e o feixe é formado por átomos ionizados"
+  ],
+  "correct_index": 1,
+  "explanation": "O desvio do feixe por campos mostra partículas carregadas, e o desvio em direção ao polo positivo indica carga negativa. A mesma razão carga/massa para materiais diferentes indica um constituinte universal da matéria, o elétron. A ideia de átomo indivisível é de Dalton, e a experiência a contradiz. O núcleo denso é conclusão de Rutherford. Os níveis quantizados são de Bohr e não decorrem desse experimento.",
+  "pt_hash": "54b6fdaf6b08540e"
+ },
+ {
+  "id": "8bb82fd5-1790-3a5d-8c31-1fa7049c13b8",
+  "root": "Fundamentos da Química",
+  "prompt": "Um átomo neutro de sódio (Na) tem número atômico 11 e número de massa 23. Quantos nêutrons ele possui?",
+  "options": [
+   "23",
+   "11",
+   "34",
+   "12"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: n = A − Z = 23 − 11 = 12. O valor correto é 12. Os demais valores vêm de erros comuns de raciocínio: 23 resulta de quem informou o número de massa como se fosse o de nêutrons; 11 resulta de quem informou o número de prótons; 34 resulta de quem somou número de massa e número atômico. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "637f82428dfe088e"
+ },
+ {
+  "id": "8d0dbabf-eee5-e6c6-800b-c4653b74dc88",
+  "root": "Fundamentos da Química",
+  "prompt": "O rádio-226 (Z = 88) emite uma partícula alfa (núcleo de hélio-4, com Z = 2) ao se transformar em radônio, gás radioativo que pode se acumular em ambientes fechados. O núcleo formado tem número atômico e número de massa iguais a",
+  "options": [
+   "Z = 89 e A = 226",
+   "Z = 86 e A = 224",
+   "Z = 84 e A = 222",
+   "Z = 86 e A = 222"
+  ],
+  "correct_index": 3,
+  "explanation": "A emissão alfa retira 2 prótons e 4 unidades de massa: Z = 88 − 2 = 86 e A = 226 − 4 = 222. O par Z = 89 e A = 226 corresponde à emissão beta, que aumenta Z em uma unidade e mantém A. Z = 86 e A = 224 subtrai só 2 da massa. Z = 84 e A = 222 subtrai 4 do número atômico, e a partícula alfa tem apenas dois prótons.",
+  "pt_hash": "7a9c336d0895364e"
+ },
+ {
+  "id": "a29894bb-f509-1e3f-bddf-a19ca750ceda",
+  "root": "Fundamentos da Química",
+  "prompt": "O modelo de Rutherford, com elétrons girando em torno de um núcleo, tinha uma inconsistência com a física clássica, que foi contornada pelo modelo de Bohr. Essa inconsistência e a solução proposta foram",
+  "options": [
+   "os elétrons não poderiam ter massa; Bohr os tratou como ondas de luz sem massa",
+   "o elétron acelerado deveria irradiar e cair no núcleo; Bohr propôs órbitas estacionárias sem emissão",
+   "o núcleo positivo repeliria as partículas alfa; Bohr propôs elétrons incrustados na massa positiva",
+   "o átomo não poderia ser neutro; Bohr acrescentou nêutrons ao núcleo para equilibrar as cargas"
+  ],
+  "correct_index": 1,
+  "explanation": "Pela física clássica, uma carga em movimento circular emite radiação e perderia energia, espiralando até o núcleo; Bohr postulou órbitas estacionárias, nas quais o elétron não irradia, e emite ou absorve energia só ao mudar de nível. A neutralidade do átomo já era explicada pelo número igual de prótons e elétrons. Elétrons incrustados são o modelo de Thomson. Elétrons têm massa e não são ondas de luz.",
+  "pt_hash": "9ebe7f4088ed352e"
+ },
+ {
+  "id": "a2b20359-f22d-4cbb-6b4e-5cd0100832c7",
+  "root": "Fundamentos da Química",
+  "prompt": "Os elementos do terceiro período da tabela periódica (Na, Mg, Al, Si, P, S e Cl) têm elétrons de valência na mesma camada. Entre eles, o de maior raio atômico é",
+  "options": [
+   "o cloro, pois tem mais elétrons de valência, o que expande a eletrosfera",
+   "o fósforo, pois a repulsão entre seus cinco elétrons de valência expande a eletrosfera",
+   "o sódio, pois tem a menor carga nuclear efetiva e atrai menos a eletrosfera",
+   "o magnésio, pois tem a camada de valência completa e mais estável"
+  ],
+  "correct_index": 2,
+  "explanation": "Em um período, o número de camadas é o mesmo e a carga nuclear efetiva cresce da esquerda para a direita, contraindo a eletrosfera; assim, o sódio, no início, tem o maior raio. O cloro tem mais elétrons de valência, mas a carga nuclear maior os atrai mais. A repulsão entre elétrons de valência do fósforo não supera a atração nuclear. O magnésio não tem camada de valência completa: tem dois elétrons no subnível 3s.",
+  "pt_hash": "be7e31369abde9dd"
+ },
+ {
+  "id": "b1a8edf2-b5e4-1963-0f5a-540fb21fb58a",
+  "root": "Fundamentos da Química",
+  "prompt": "Um cátion de cálcio (Ca) com carga +2 tem número atômico 20. Quantos elétrons ele possui?",
+  "options": [
+   "22",
+   "20",
+   "2",
+   "18"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: e⁻ = Z − carga = 20 − 2 = 18. O valor correto é 18. Os demais valores vêm de erros comuns de raciocínio: 22 resulta de quem somou a carga em vez de subtraí-la; 20 resulta de quem considerou o átomo neutro; 2 resulta de quem informou a carga como se fosse o número de elétrons. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "5beadc89f76bb003"
+ }
+]
