@@ -16,7 +16,7 @@ import collections, glob, hashlib, json, os, re, sys, datetime
 
 AQUI = os.path.dirname(os.path.abspath(__file__)); C = os.path.abspath(os.path.join(AQUI, ".."))
 sys.path[:0] = [os.path.join(C, "pipeline"), os.path.join(C, "lib")]
-ST = os.path.join(C, "state", "revisao_agentes"); REG = os.path.join(C, "registro", "revisao_agentes.jsonl")
+ST = os.environ.get("REVISAO_ST") or os.path.join(C, "state", "revisao_agentes"); REG = os.environ.get("REVISAO_REG") or os.path.join(C, "registro", "revisao_agentes.jsonl")  # rodada 2 usa state/revisao_agentes_r2 + registro/revisao_agentes_r2.jsonl
 CLASSES = ("aprovada", "corrigida_aprovada", "reescrita", "revisao_humana", "rejeitada")
 APROV = ("aprovada", "corrigida_aprovada")
 REVISOR_TIPO = "agente_ia"
