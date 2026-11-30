@@ -93,3 +93,16 @@ Comprovado no backend real: prova de proteção sem persistir nada (`supabase/ma
 Não executado: DMARC (não há acesso ao DNS de `lucksrei.com`: criar `_dmarc` TXT `v=DMARC1; p=none; rua=mailto:<seu e-mail>`); migration `20261209` (fora de escopo).
 **Efeito do OTP de 1 h:** o convite de professor (link do portal) também passa a expirar em 1 h; os textos já dizem 1 hora; se expirar, o administrador reenvia o convite.
 **Rollback normal de autenticação:** desligar provedores; `.down.sql` em ordem inversa; `mailer_autoconfirm` só se necessário. **Nunca** restaurar as provas falsas (o `aura-email_verifications-2026-11-30.json` serve só de auditoria).
+
+## 11. Google ativado em produção — homologação (30/11/2026)
+
+**Private Email Relay da Apple: CONCLUÍDO** pelo dono — `lucksrei.com` e `send.lucksrei.com` cadastrados, SPF aprovado (a pendência do §6/§9 está encerrada).
+**Google ATIVO** no Supabase de produção (Client ID Web e secret do cofre; *skip nonce check* desligado; Apple continua desligada). Efetivo: `GET /auth/v1/settings` → `google: true`; `/auth/v1/authorize?provider=google` → 302 para `accounts.google.com` com o Client ID do projeto Aura, `redirect_uri` = callback do Supabase, escopos `email profile`.
+Login tradicional revalidado após a ativação (conta confirmada de teste: login 200, senha errada 400, `get_my_access` 200; conta removida em seguida).
+**Redirect URL temporária de homologação:** `http://127.0.0.1:8099/` foi adicionada à lista permitida só para testar a Web local; **remover ao fim da homologação** (lista final: `https://aprovaura.lucksrei.com/` e `com.lucasdiogof.aprovaura://login-callback`).
+**Trial:** com `launch_marker` nulo (lançamento não marcado) o trial não é concedido em produção; a regra foi comprovada no GoTrue real local (novo Google ganha trial; recriar não). Não alterei `commercial_config`.
+
+### Como testar (build local de homologação)
+- **Web:** `python tool/serve_web_homolog.py` e abrir `http://127.0.0.1:8099/` (build release com o `env.json` real).
+- **Android:** `build/app/outputs/flutter-apk/app-debug.apk` (assinatura debug = SHA-1 do cliente "Android debug" já cadastrado no Google; o app usa o Google nativo porque `GOOGLE_WEB_CLIENT_ID` está no build). Instale com `adb install -r`.
+- Casos e verificação: ver a mensagem de entrega; depois de cada caso rode `supabase/maintenance/verificar_pos_teste.sql` (trocando `<EMAIL>`) ou peça a verificação.
