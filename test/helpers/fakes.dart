@@ -62,7 +62,8 @@ class FakeAccessRepository implements AccessRepository {
   Future<bool?> loadSignupPending() async => false;
 
   @override
-  Future<bool> acceptLegal(List<PendingLegal> docs, String platform) async => true;
+  Future<bool> acceptLegal(List<PendingLegal> docs, String platform) async =>
+      true;
 
   @override
   Future<void> clear() async {}
@@ -77,13 +78,17 @@ class FakePartnersRepository implements PartnersRepository {
   Future<Result<List<PartnerSummary>>> listActive() async => const Success([]);
 
   @override
-  Future<Result<List<PartnerSummary>>> search({String? query, int offset = 0, int limit = 30}) async =>
-      const Success([]);
+  Future<Result<List<PartnerSummary>>> search({
+    String? query,
+    int offset = 0,
+    int limit = 30,
+  }) async => const Success([]);
 
   @override
   Future<Result<PartnerLink>> getMyLink() async => const Success(PartnerLink());
 
   @override
-  dynamic noSuchMethod(Invocation invocation) =>
-      throw UnimplementedError('FakePartnersRepository.${invocation.memberName}');
+  dynamic noSuchMethod(Invocation invocation) => throw UnimplementedError(
+    'FakePartnersRepository.${invocation.memberName}',
+  );
 }

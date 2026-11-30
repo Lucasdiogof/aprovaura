@@ -30,20 +30,28 @@ void main() {
     blocTest<AuthCubit, AuthState>(
       'fluxo nativo: [Loading, Success(viaSocial)] e prepara a conta',
       build: () {
-        when(() => repo.signInWithSocial(SocialProvider.apple, next: any(named: 'next')))
-            .thenAnswer((_) async => const Success(SocialOutcome.signedIn));
+        when(
+          () => repo.signInWithSocial(
+            SocialProvider.apple,
+            next: any(named: 'next'),
+          ),
+        ).thenAnswer((_) async => const Success(SocialOutcome.signedIn));
         return AuthCubit(repo);
       },
       act: (c) => c.signInSocial(SocialProvider.apple),
-      expect: () => [const AuthLoading(), const AuthSuccess(user, viaSocial: true)],
+      expect: () => [
+        const AuthLoading(),
+        const AuthSuccess(user, viaSocial: true),
+      ],
       verify: (_) => verify(() => repo.prepareSocialAccount()).called(1),
     );
 
     blocTest<AuthCubit, AuthState>(
       'cancelar NÃO trava: volta a Initial sem erro',
       build: () {
-        when(() => repo.signInWithSocial(any(), next: any(named: 'next')))
-            .thenAnswer((_) async => const Success(SocialOutcome.cancelled));
+        when(
+          () => repo.signInWithSocial(any(), next: any(named: 'next')),
+        ).thenAnswer((_) async => const Success(SocialOutcome.cancelled));
         return AuthCubit(repo);
       },
       act: (c) => c.signInSocial(SocialProvider.google),
@@ -53,8 +61,9 @@ void main() {
     blocTest<AuthCubit, AuthState>(
       'falha: AuthError com a mensagem e sem ficar em loading',
       build: () {
-        when(() => repo.signInWithSocial(any(), next: any(named: 'next')))
-            .thenAnswer((_) async => Error(AuthFailure('falhou')));
+        when(
+          () => repo.signInWithSocial(any(), next: any(named: 'next')),
+        ).thenAnswer((_) async => Error(AuthFailure('falhou')));
         return AuthCubit(repo);
       },
       act: (c) => c.signInSocial(SocialProvider.google),
@@ -64,20 +73,25 @@ void main() {
     blocTest<AuthCubit, AuthState>(
       'OAuth no navegador: aguarda o retorno e conclui quando a sessão chega',
       build: () {
-        when(() => repo.signInWithSocial(any(), next: any(named: 'next')))
-            .thenAnswer((_) async => const Success(SocialOutcome.awaitingBrowser));
+        when(
+          () => repo.signInWithSocial(any(), next: any(named: 'next')),
+        ).thenAnswer((_) async => const Success(SocialOutcome.awaitingBrowser));
         when(() => repo.waitForBrowserSignIn()).thenAnswer((_) async => user);
         return AuthCubit(repo);
       },
       act: (c) => c.signInSocial(SocialProvider.google),
-      expect: () => [const AuthLoading(), const AuthSuccess(user, viaSocial: true)],
+      expect: () => [
+        const AuthLoading(),
+        const AuthSuccess(user, viaSocial: true),
+      ],
     );
 
     blocTest<AuthCubit, AuthState>(
       'OAuth no navegador sem retorno (timeout): destrava',
       build: () {
-        when(() => repo.signInWithSocial(any(), next: any(named: 'next')))
-            .thenAnswer((_) async => const Success(SocialOutcome.awaitingBrowser));
+        when(
+          () => repo.signInWithSocial(any(), next: any(named: 'next')),
+        ).thenAnswer((_) async => const Success(SocialOutcome.awaitingBrowser));
         when(() => repo.waitForBrowserSignIn()).thenAnswer((_) async => null);
         return AuthCubit(repo);
       },
@@ -89,9 +103,12 @@ void main() {
       'voltou do navegador sem sessão: cancelBrowserWait destrava a tela',
       build: () {
         when(() => repo.currentUser).thenReturn(null);
-        when(() => repo.signInWithSocial(any(), next: any(named: 'next')))
-            .thenAnswer((_) async => const Success(SocialOutcome.awaitingBrowser));
-        when(() => repo.waitForBrowserSignIn()).thenAnswer((_) => Future.delayed(const Duration(seconds: 5), () => null));
+        when(
+          () => repo.signInWithSocial(any(), next: any(named: 'next')),
+        ).thenAnswer((_) async => const Success(SocialOutcome.awaitingBrowser));
+        when(() => repo.waitForBrowserSignIn()).thenAnswer(
+          (_) => Future.delayed(const Duration(seconds: 5), () => null),
+        );
         return AuthCubit(repo);
       },
       act: (c) async {
@@ -106,8 +123,14 @@ void main() {
     blocTest<AuthCubit, AuthState>(
       'segundo toque durante o loading é ignorado (sem duplo login)',
       build: () {
-        when(() => repo.signInWithSocial(any(), next: any(named: 'next')))
-            .thenAnswer((_) => Future.delayed(const Duration(milliseconds: 30), () => const Success(SocialOutcome.signedIn)));
+        when(
+          () => repo.signInWithSocial(any(), next: any(named: 'next')),
+        ).thenAnswer(
+          (_) => Future.delayed(
+            const Duration(milliseconds: 30),
+            () => const Success(SocialOutcome.signedIn),
+          ),
+        );
         return AuthCubit(repo);
       },
       act: (c) async {
@@ -115,17 +138,22 @@ void main() {
         await c.signInSocial(SocialProvider.apple);
         await first;
       },
-      verify: (_) => verify(() => repo.signInWithSocial(any(), next: any(named: 'next'))).called(1),
+      verify: (_) => verify(
+        () => repo.signInWithSocial(any(), next: any(named: 'next')),
+      ).called(1),
     );
   });
 
   group('nonce (Apple)', () {
-    test('o hash enviado à Apple é o SHA-256 do nonce puro enviado ao Supabase', () {
-      final n = newNonce();
-      expect(n.hashed, sha256.convert(utf8.encode(n.raw)).toString());
-      expect(n.raw.length, greaterThanOrEqualTo(40));
-      expect(newNonce().raw, isNot(n.raw));
-    });
+    test(
+      'o hash enviado à Apple é o SHA-256 do nonce puro enviado ao Supabase',
+      () {
+        final n = newNonce();
+        expect(n.hashed, sha256.convert(utf8.encode(n.raw)).toString());
+        expect(n.raw.length, greaterThanOrEqualTo(40));
+        expect(newNonce().raw, isNot(n.raw));
+      },
+    );
   });
 }
 

@@ -56,7 +56,15 @@ class AccessStatus extends Equatable {
   bool get trialOnly =>
       isTrial &&
       !isStaff &&
-      !sources.any((s) => const {'apple', 'google', 'web', 'courtesy', 'transition'}.contains(s));
+      !sources.any(
+        (s) => const {
+          'apple',
+          'google',
+          'web',
+          'courtesy',
+          'transition',
+        }.contains(s),
+      );
 
   factory AccessStatus.fromJson(Map<String, dynamic> json) {
     final roles = json['roles'];
@@ -135,7 +143,10 @@ class PendingLegal extends Equatable {
 enum BlockReason { none, trialExpired, subscriptionExpired, existingUser }
 
 class AccessContext {
-  const AccessContext({this.reason = BlockReason.none, this.pendingPayment = false});
+  const AccessContext({
+    this.reason = BlockReason.none,
+    this.pendingPayment = false,
+  });
   final BlockReason reason;
   final bool pendingPayment;
 

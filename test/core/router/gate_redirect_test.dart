@@ -7,7 +7,13 @@ void main() {
       gateRedirect(gate: g, location: loc, fullLocation: loc, to: to);
 
   test('paywall barra estudo, deep link e rotas diretas', () {
-    for (final p in ['/home', '/onboarding', '/login', '/apresentacao', '/cadastro']) {
+    for (final p in [
+      '/home',
+      '/onboarding',
+      '/login',
+      '/apresentacao',
+      '/cadastro',
+    ]) {
       expect(r(AccessGate.paywall, p), '/assinatura');
     }
     expect(r(AccessGate.paywall, '/assinatura'), isNull);
@@ -26,7 +32,10 @@ void main() {
 
   test('resolvendo leva à verificação e volta ao destino, só interno', () {
     expect(r(AccessGate.resolving, '/home'), '/verificando?to=%2Fhome');
-    expect(r(AccessGate.open, '/verificando', to: '/onboarding'), '/onboarding');
+    expect(
+      r(AccessGate.open, '/verificando', to: '/onboarding'),
+      '/onboarding',
+    );
     expect(r(AccessGate.open, '/verificando', to: '//evil.com'), '/home');
     expect(r(AccessGate.open, '/verificando'), '/home');
   });
@@ -37,18 +46,34 @@ void main() {
     expect(r(AccessGate.open, '/atualizar'), '/home');
   });
 
-  test('cadastro social incompleto: só a própria tela e a política; nem refresh nem URL direta contornam', () {
-    for (final p in ['/home', '/onboarding', '/login', '/assinatura', '/conectar', '/aceite-legal', '/minha-assinatura']) {
-      expect(r(AccessGate.signupRequired, p), '/completar-cadastro');
-    }
-    expect(r(AccessGate.signupRequired, '/completar-cadastro'), isNull);
-    expect(r(AccessGate.signupRequired, '/privacidade'), isNull);
-    // concluído: a tela sai e quem decide onboarding é o marcador de configuração
-    expect(r(AccessGate.open, '/completar-cadastro'), '/home');
-  });
+  test(
+    'cadastro social incompleto: só a própria tela e a política; nem refresh nem URL direta contornam',
+    () {
+      for (final p in [
+        '/home',
+        '/onboarding',
+        '/login',
+        '/assinatura',
+        '/conectar',
+        '/aceite-legal',
+        '/minha-assinatura',
+      ]) {
+        expect(r(AccessGate.signupRequired, p), '/completar-cadastro');
+      }
+      expect(r(AccessGate.signupRequired, '/completar-cadastro'), isNull);
+      expect(r(AccessGate.signupRequired, '/privacidade'), isNull);
+      // concluído: a tela sai e quem decide onboarding é o marcador de configuração
+      expect(r(AccessGate.open, '/completar-cadastro'), '/home');
+    },
+  );
 
   test('reaceite legal: só aceite, documentos e portal; aceito libera', () {
-    for (final p in ['/home', '/assinatura', '/conectar', '/minha-assinatura']) {
+    for (final p in [
+      '/home',
+      '/assinatura',
+      '/conectar',
+      '/minha-assinatura',
+    ]) {
       expect(r(AccessGate.legalRequired, p), '/aceite-legal');
     }
     expect(r(AccessGate.legalRequired, '/aceite-legal'), isNull);

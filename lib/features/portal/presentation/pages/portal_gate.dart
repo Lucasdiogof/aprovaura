@@ -19,7 +19,13 @@ import 'package:aura/shared/widgets/app_logo.dart';
 enum PortalRole { loading, admin, partner, denied, error }
 
 class PortalSessionState {
-  const PortalSessionState(this.role, {this.email, this.name, this.pending = 0, this.partnerActive = true});
+  const PortalSessionState(
+    this.role, {
+    this.email,
+    this.name,
+    this.pending = 0,
+    this.partnerActive = true,
+  });
   final PortalRole role;
   final String? email;
 
@@ -35,9 +41,13 @@ class PortalSessionState {
 /// leitura periodicamente e quando uma operação volta "sem permissão", para
 /// que perder o papel numa sessão aberta feche o portal.
 class PortalSession extends Cubit<PortalSessionState> {
-  PortalSession(this.api, this._client) : super(const PortalSessionState(PortalRole.loading)) {
+  PortalSession(this.api, this._client)
+    : super(const PortalSessionState(PortalRole.loading)) {
     unawaited(refresh());
-    _timer = Timer.periodic(const Duration(minutes: 5), (_) => refresh(quiet: true));
+    _timer = Timer.periodic(
+      const Duration(minutes: 5),
+      (_) => refresh(quiet: true),
+    );
   }
 
   final PortalApi api;
@@ -45,7 +55,13 @@ class PortalSession extends Cubit<PortalSessionState> {
   Timer? _timer;
 
   Future<void> refresh({bool quiet = false}) async {
-    if (!quiet) emit(PortalSessionState(PortalRole.loading, email: _client.auth.currentUser?.email));
+    if (!quiet)
+      emit(
+        PortalSessionState(
+          PortalRole.loading,
+          email: _client.auth.currentUser?.email,
+        ),
+      );
     try {
       final me = await api.me();
       final roles = Map<String, dynamic>.from(me['roles'] as Map);
@@ -56,18 +72,33 @@ class PortalSession extends Cubit<PortalSessionState> {
         try {
           pending = await api.pendingRequests();
         } catch (_) {}
-        emit(PortalSessionState(PortalRole.admin, email: email, name: name, pending: pending));
+        emit(
+          PortalSessionState(
+            PortalRole.admin,
+            email: email,
+            name: name,
+            pending: pending,
+          ),
+        );
       } else if (roles['partner'] == true) {
         var active = true;
         try {
           active = (await api.partnerMe())['active'] == true;
         } catch (_) {}
-        emit(PortalSessionState(PortalRole.partner, email: email, name: name, partnerActive: active));
+        emit(
+          PortalSessionState(
+            PortalRole.partner,
+            email: email,
+            name: name,
+            partnerActive: active,
+          ),
+        );
       } else {
         emit(PortalSessionState(PortalRole.denied, email: email));
       }
     } catch (_) {
-      if (!quiet || state.role == PortalRole.loading) emit(PortalSessionState(PortalRole.error, email: state.email));
+      if (!quiet || state.role == PortalRole.loading)
+        emit(PortalSessionState(PortalRole.error, email: state.email));
     }
   }
 
@@ -75,7 +106,11 @@ class PortalSession extends Cubit<PortalSessionState> {
     try {
       final uid = _client.auth.currentUser?.id;
       if (uid == null) return null;
-      final row = await _client.from('profiles').select('name').eq('id', uid).maybeSingle();
+      final row = await _client
+          .from('profiles')
+          .select('name')
+          .eq('id', uid)
+          .maybeSingle();
       final n = (row?['name'] as String?)?.trim();
       return n == null || n.isEmpty ? null : n;
     } catch (_) {
@@ -87,7 +122,14 @@ class PortalSession extends Cubit<PortalSessionState> {
     if (state.role != PortalRole.admin) return;
     try {
       final n = await api.pendingRequests();
-      emit(PortalSessionState(PortalRole.admin, email: state.email, name: state.name, pending: n));
+      emit(
+        PortalSessionState(
+          PortalRole.admin,
+          email: state.email,
+          name: state.name,
+          pending: n,
+        ),
+      );
     } catch (_) {}
   }
 
@@ -127,7 +169,8 @@ class _PortalGateState extends State<PortalGate> {
   Future<void> _signOut() async {
     if (sl<AuthRepository>().currentUser == null) return;
     await sl<AuthRepository>().signOut();
-    if (mounted) context.go('/login?next=${Uri.encodeComponent(widget.location)}');
+    if (mounted)
+      context.go('/login?next=${Uri.encodeComponent(widget.location)}');
   }
 
   @override
@@ -142,47 +185,76 @@ class _PortalGateState extends State<PortalGate> {
       value: _api,
       child: BlocProvider.value(
         value: _session,
-        child: BlocBuilder<PortalSession, PortalSessionState>(builder: (context, s) {
-          switch (s.role) {
-            case PortalRole.loading:
-              return const Scaffold(body: Center(child: CircularProgressIndicator()));
-            case PortalRole.error:
-              return _Message(
-                icon: LucideIcons.cloudOff,
-                title: PortalStrings.watch(context)('Sem conexão', 'No connection', 'Sin conexión'),
-                body: PortalStrings.watch(context)(
-                  'Não foi possível confirmar suas permissões no servidor.',
-                  'Could not confirm your permissions with the server.',
-                  'No se pudieron confirmar tus permisos con el servidor.',
-                ),
-                actionLabel: PortalStrings.watch(context)('Tentar de novo', 'Try again', 'Reintentar'),
-                onAction: _session.refresh,
-              );
-            case PortalRole.denied:
-              return _Message(
-                icon: LucideIcons.lock,
-                title: PortalStrings.watch(context)('Acesso restrito', 'Restricted access', 'Acceso restringido'),
-                body: PortalStrings.watch(context)(
-                  'Esta conta não tem permissão para o portal. O aplicativo continua disponível normalmente.',
-                  'This account has no portal permission. The app remains available as usual.',
-                  'Esta cuenta no tiene permiso para el portal. La aplicación sigue disponible con normalidad.',
-                ),
-                actionLabel: PortalStrings.watch(context)('Abrir o aplicativo', 'Open the app', 'Abrir la aplicación'),
-                onAction: () async => context.go('/home'),
-                secondaryLabel: PortalStrings.watch(context)('Sair', 'Sign out', 'Salir'),
-                onSecondary: _signOut,
-              );
-            case PortalRole.partner:
-              return PortalShell(
-                location: widget.location,
-                admin: false,
-                signOut: _signOut,
-                child: widget.child,
-              );
-            case PortalRole.admin:
-              return PortalShell(location: widget.location, admin: true, signOut: _signOut, child: widget.child);
-          }
-        }),
+        child: BlocBuilder<PortalSession, PortalSessionState>(
+          builder: (context, s) {
+            switch (s.role) {
+              case PortalRole.loading:
+                return const Scaffold(
+                  body: Center(child: CircularProgressIndicator()),
+                );
+              case PortalRole.error:
+                return _Message(
+                  icon: LucideIcons.cloudOff,
+                  title: PortalStrings.watch(context)(
+                    'Sem conexão',
+                    'No connection',
+                    'Sin conexión',
+                  ),
+                  body: PortalStrings.watch(context)(
+                    'Não foi possível confirmar suas permissões no servidor.',
+                    'Could not confirm your permissions with the server.',
+                    'No se pudieron confirmar tus permisos con el servidor.',
+                  ),
+                  actionLabel: PortalStrings.watch(context)(
+                    'Tentar de novo',
+                    'Try again',
+                    'Reintentar',
+                  ),
+                  onAction: _session.refresh,
+                );
+              case PortalRole.denied:
+                return _Message(
+                  icon: LucideIcons.lock,
+                  title: PortalStrings.watch(context)(
+                    'Acesso restrito',
+                    'Restricted access',
+                    'Acceso restringido',
+                  ),
+                  body: PortalStrings.watch(context)(
+                    'Esta conta não tem permissão para o portal. O aplicativo continua disponível normalmente.',
+                    'This account has no portal permission. The app remains available as usual.',
+                    'Esta cuenta no tiene permiso para el portal. La aplicación sigue disponible con normalidad.',
+                  ),
+                  actionLabel: PortalStrings.watch(context)(
+                    'Abrir o aplicativo',
+                    'Open the app',
+                    'Abrir la aplicación',
+                  ),
+                  onAction: () async => context.go('/home'),
+                  secondaryLabel: PortalStrings.watch(context)(
+                    'Sair',
+                    'Sign out',
+                    'Salir',
+                  ),
+                  onSecondary: _signOut,
+                );
+              case PortalRole.partner:
+                return PortalShell(
+                  location: widget.location,
+                  admin: false,
+                  signOut: _signOut,
+                  child: widget.child,
+                );
+              case PortalRole.admin:
+                return PortalShell(
+                  location: widget.location,
+                  admin: true,
+                  signOut: _signOut,
+                  child: widget.child,
+                );
+            }
+          },
+        ),
       ),
     );
   }
@@ -215,17 +287,33 @@ class _Message extends StatelessWidget {
           constraints: const BoxConstraints(maxWidth: 420),
           child: Padding(
             padding: const EdgeInsets.all(24),
-            child: Column(mainAxisSize: MainAxisSize.min, children: [
-              Icon(icon, size: 44, color: c.primary),
-              const SizedBox(height: 12),
-              Text(title, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w800)),
-              const SizedBox(height: 8),
-              Text(body, textAlign: TextAlign.center, style: TextStyle(color: c.textSecondary)),
-              const SizedBox(height: 20),
-              ElevatedButton(onPressed: onAction, child: Text(actionLabel)),
-              if (secondaryLabel != null)
-                TextButton(onPressed: onSecondary, child: Text(secondaryLabel!)),
-            ]),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Icon(icon, size: 44, color: c.primary),
+                const SizedBox(height: 12),
+                Text(
+                  title,
+                  style: const TextStyle(
+                    fontSize: 22,
+                    fontWeight: FontWeight.w800,
+                  ),
+                ),
+                const SizedBox(height: 8),
+                Text(
+                  body,
+                  textAlign: TextAlign.center,
+                  style: TextStyle(color: c.textSecondary),
+                ),
+                const SizedBox(height: 20),
+                ElevatedButton(onPressed: onAction, child: Text(actionLabel)),
+                if (secondaryLabel != null)
+                  TextButton(
+                    onPressed: onSecondary,
+                    child: Text(secondaryLabel!),
+                  ),
+              ],
+            ),
           ),
         ),
       ),
@@ -263,32 +351,98 @@ class PortalShell extends StatelessWidget {
   List<Object> _items(PortalStrings t, bool partnerActive) => admin
       ? [
           _NavGroup(t('Gestão', 'Management', 'Gestión')),
-          _NavItem('/partners', LucideIcons.layoutDashboard, t('Visão geral', 'Overview', 'Resumen')),
-          _NavItem('/partners/users', LucideIcons.users, t('Usuários', 'Users', 'Usuarios')),
-          _NavItem('/partners/teachers', LucideIcons.graduationCap, t('Professores', 'Teachers', 'Profesores')),
-          _NavItem('/partners/requests', LucideIcons.clipboardList, t('Solicitações', 'Requests', 'Solicitudes')),
+          _NavItem(
+            '/partners',
+            LucideIcons.layoutDashboard,
+            t('Visão geral', 'Overview', 'Resumen'),
+          ),
+          _NavItem(
+            '/partners/users',
+            LucideIcons.users,
+            t('Usuários', 'Users', 'Usuarios'),
+          ),
+          _NavItem(
+            '/partners/teachers',
+            LucideIcons.graduationCap,
+            t('Professores', 'Teachers', 'Profesores'),
+          ),
+          _NavItem(
+            '/partners/requests',
+            LucideIcons.clipboardList,
+            t('Solicitações', 'Requests', 'Solicitudes'),
+          ),
           _NavGroup(t('Comercial', 'Commercial', 'Comercial')),
-          _NavItem('/partners/finance', LucideIcons.wallet, t('Financeiro', 'Finance', 'Finanzas')),
-          _NavItem('/partners/subscriptions', LucideIcons.creditCard, t('Assinaturas', 'Subscriptions', 'Suscripciones')),
-          _NavItem('/partners/integrations', LucideIcons.plug, t('Integrações', 'Integrations', 'Integraciones')),
+          _NavItem(
+            '/partners/finance',
+            LucideIcons.wallet,
+            t('Financeiro', 'Finance', 'Finanzas'),
+          ),
+          _NavItem(
+            '/partners/subscriptions',
+            LucideIcons.creditCard,
+            t('Assinaturas', 'Subscriptions', 'Suscripciones'),
+          ),
+          _NavItem(
+            '/partners/integrations',
+            LucideIcons.plug,
+            t('Integrações', 'Integrations', 'Integraciones'),
+          ),
           _NavGroup(t('Sistema', 'System', 'Sistema')),
-          _NavItem('/partners/essay-ai', LucideIcons.sparkles, t('Correção por IA', 'AI feedback', 'Corrección por IA')),
-          _NavItem('/partners/audit', LucideIcons.shieldCheck, t('Auditoria', 'Audit', 'Auditoría')),
-          _NavItem('/partners/settings', LucideIcons.settings, t('Configurações', 'Settings', 'Configuración')),
+          _NavItem(
+            '/partners/essay-ai',
+            LucideIcons.sparkles,
+            t('Correção por IA', 'AI feedback', 'Corrección por IA'),
+          ),
+          _NavItem(
+            '/partners/audit',
+            LucideIcons.shieldCheck,
+            t('Auditoria', 'Audit', 'Auditoría'),
+          ),
+          _NavItem(
+            '/partners/settings',
+            LucideIcons.settings,
+            t('Configurações', 'Settings', 'Configuración'),
+          ),
         ]
       : [
           if (partnerActive) ...[
-            _NavItem('/partners', LucideIcons.layoutDashboard, t('Visão geral', 'Overview', 'Resumen')),
-            _NavItem('/partners/students', LucideIcons.users, t('Meus alunos', 'My students', 'Mis alumnos')),
-            _NavItem('/partners/stats', LucideIcons.chartLine, t('Estatísticas', 'Statistics', 'Estadísticas')),
+            _NavItem(
+              '/partners',
+              LucideIcons.layoutDashboard,
+              t('Visão geral', 'Overview', 'Resumen'),
+            ),
+            _NavItem(
+              '/partners/students',
+              LucideIcons.users,
+              t('Meus alunos', 'My students', 'Mis alumnos'),
+            ),
+            _NavItem(
+              '/partners/stats',
+              LucideIcons.chartLine,
+              t('Estatísticas', 'Statistics', 'Estadísticas'),
+            ),
           ],
-          _NavItem('/partners/finance', LucideIcons.wallet, t('Financeiro', 'Finance', 'Finanzas')),
-          if (partnerActive) _NavItem('/partners/referrals', LucideIcons.share2, t('Minhas indicações', 'My referrals', 'Mis referidos')),
-          _NavItem('/partners/me', LucideIcons.idCard, t('Minha parceria', 'My partnership', 'Mi alianza')),
+          _NavItem(
+            '/partners/finance',
+            LucideIcons.wallet,
+            t('Financeiro', 'Finance', 'Finanzas'),
+          ),
+          if (partnerActive)
+            _NavItem(
+              '/partners/referrals',
+              LucideIcons.share2,
+              t('Minhas indicações', 'My referrals', 'Mis referidos'),
+            ),
+          _NavItem(
+            '/partners/me',
+            LucideIcons.idCard,
+            t('Minha parceria', 'My partnership', 'Mi alianza'),
+          ),
         ];
 
-  bool _active(String path) =>
-      path == '/partners' ? location == '/partners' : location == path || location.startsWith('$path/');
+  bool _active(String path) => path == '/partners'
+      ? location == '/partners'
+      : location == path || location.startsWith('$path/');
 
   @override
   Widget build(BuildContext context) {
@@ -298,14 +452,18 @@ class PortalShell extends StatelessWidget {
     final pending = context.select((PortalSession s) => s.state.pending);
     final email = context.select((PortalSession s) => s.state.email);
     final name = context.select((PortalSession s) => s.state.name);
-    final partnerActive = context.select((PortalSession s) => s.state.partnerActive);
+    final partnerActive = context.select(
+      (PortalSession s) => s.state.partnerActive,
+    );
 
     Widget navItem(_NavItem i, {required bool inDrawer}) {
       final active = _active(i.path);
       return Padding(
         padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 1),
         child: Material(
-          color: active ? c.primary.withValues(alpha: 0.12) : Colors.transparent,
+          color: active
+              ? c.primary.withValues(alpha: 0.12)
+              : Colors.transparent,
           borderRadius: BorderRadius.circular(10),
           child: InkWell(
             borderRadius: BorderRadius.circular(10),
@@ -318,21 +476,32 @@ class PortalShell extends StatelessWidget {
               height: 40,
               child: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 12),
-                child: Row(children: [
-                  Icon(i.icon, size: 18, color: active ? c.primary : c.textSecondary),
-                  const SizedBox(width: 12),
-                  Expanded(
-                    child: Text(i.label,
+                child: Row(
+                  children: [
+                    Icon(
+                      i.icon,
+                      size: 18,
+                      color: active ? c.primary : c.textSecondary,
+                    ),
+                    const SizedBox(width: 12),
+                    Expanded(
+                      child: Text(
+                        i.label,
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
                         style: TextStyle(
                           fontSize: 14,
-                          fontWeight: active ? FontWeight.w700 : FontWeight.w500,
+                          fontWeight: active
+                              ? FontWeight.w700
+                              : FontWeight.w500,
                           color: active ? c.primary : c.textPrimary,
-                        )),
-                  ),
-                  if (i.path == '/partners/requests' && pending > 0) StatusBadge('$pending', tone: Tone.warn),
-                ]),
+                        ),
+                      ),
+                    ),
+                    if (i.path == '/partners/requests' && pending > 0)
+                      StatusBadge('$pending', tone: Tone.warn),
+                  ],
+                ),
               ),
             ),
           ),
@@ -341,77 +510,135 @@ class PortalShell extends StatelessWidget {
     }
 
     Widget nav({required bool inDrawer}) => Container(
-          width: 252,
-          decoration: BoxDecoration(color: c.surface, border: Border(right: BorderSide(color: c.border))),
-          child: SafeArea(
-            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Padding(
-                padding: const EdgeInsets.fromLTRB(24, 20, 20, 8),
-                child: Row(children: [
+      width: 252,
+      decoration: BoxDecoration(
+        color: c.surface,
+        border: Border(right: BorderSide(color: c.border)),
+      ),
+      child: SafeArea(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Padding(
+              padding: const EdgeInsets.fromLTRB(24, 20, 20, 8),
+              child: Row(
+                children: [
                   const AppLogo.mark(size: 30),
                   const SizedBox(width: 10),
                   Expanded(
-                    child: Text('Aprovaura',
-                        style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: c.textPrimary)),
+                    child: Text(
+                      'Aprovaura',
+                      style: TextStyle(
+                        fontSize: 18,
+                        fontWeight: FontWeight.w800,
+                        color: c.textPrimary,
+                      ),
+                    ),
                   ),
-                ]),
+                ],
               ),
-              Padding(
-                padding: const EdgeInsets.fromLTRB(24, 0, 20, 12),
-                child: StatusBadge(
-                  admin ? t('Administração', 'Administration', 'Administración') : t('Professor', 'Teacher', 'Profesor'),
-                  tone: Tone.info,
-                ),
+            ),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(24, 0, 20, 12),
+              child: StatusBadge(
+                admin
+                    ? t('Administração', 'Administration', 'Administración')
+                    : t('Professor', 'Teacher', 'Profesor'),
+                tone: Tone.info,
               ),
-              Expanded(
-                child: ListView(padding: EdgeInsets.zero, children: [
+            ),
+            Expanded(
+              child: ListView(
+                padding: EdgeInsets.zero,
+                children: [
                   for (final i in _items(t, partnerActive))
                     if (i is _NavGroup)
                       Padding(
                         padding: const EdgeInsets.fromLTRB(24, 22, 20, 8),
-                        child: Text(i.label.toUpperCase(),
-                            style: TextStyle(
-                                fontSize: 11, fontWeight: FontWeight.w700, letterSpacing: 1.0, color: c.muted)),
+                        child: Text(
+                          i.label.toUpperCase(),
+                          style: TextStyle(
+                            fontSize: 11,
+                            fontWeight: FontWeight.w700,
+                            letterSpacing: 1.0,
+                            color: c.muted,
+                          ),
+                        ),
                       )
                     else
                       navItem(i as _NavItem, inDrawer: inDrawer),
-                ]),
+                ],
               ),
-              Divider(height: 1, color: c.border),
-              Padding(
-                padding: const EdgeInsets.fromLTRB(16, 12, 16, 12),
-                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Row(children: [
-                    CircleAvatar(
-                      radius: 16,
-                      backgroundColor: c.primary.withValues(alpha: 0.16),
-                      child: Text((name ?? email ?? '?').substring(0, 1).toUpperCase(),
-                          style: TextStyle(fontWeight: FontWeight.w800, color: c.primary)),
-                    ),
-                    const SizedBox(width: 10),
-                    Expanded(
-                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                        Text(
-                            name ??
-                                (admin
-                                    ? t('Administrador', 'Administrator', 'Administrador')
-                                    : t('Professor', 'Teacher', 'Profesor')),
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                            style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: c.textPrimary)),
-                        if (email != null)
-                          Text(email, maxLines: 1, overflow: TextOverflow.ellipsis,
-                              style: TextStyle(fontSize: 12, color: c.textSecondary)),
-                      ]),
-                    ),
-                  ]),
+            ),
+            Divider(height: 1, color: c.border),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 12, 16, 12),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
+                    children: [
+                      CircleAvatar(
+                        radius: 16,
+                        backgroundColor: c.primary.withValues(alpha: 0.16),
+                        child: Text(
+                          (name ?? email ?? '?').substring(0, 1).toUpperCase(),
+                          style: TextStyle(
+                            fontWeight: FontWeight.w800,
+                            color: c.primary,
+                          ),
+                        ),
+                      ),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              name ??
+                                  (admin
+                                      ? t(
+                                          'Administrador',
+                                          'Administrator',
+                                          'Administrador',
+                                        )
+                                      : t('Professor', 'Teacher', 'Profesor')),
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: TextStyle(
+                                fontSize: 12,
+                                fontWeight: FontWeight.w700,
+                                color: c.textPrimary,
+                              ),
+                            ),
+                            if (email != null)
+                              Text(
+                                email,
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: TextStyle(
+                                  fontSize: 12,
+                                  color: c.textSecondary,
+                                ),
+                              ),
+                          ],
+                        ),
+                      ),
+                    ],
+                  ),
                   const SizedBox(height: 8),
                   Align(
                     alignment: Alignment.centerLeft,
                     child: TextButton.icon(
                       onPressed: () => context.go('/home'),
                       icon: const Icon(LucideIcons.externalLink, size: 18),
-                      label: Text(t('Abrir o aplicativo', 'Open the app', 'Abrir la aplicación')),
+                      label: Text(
+                        t(
+                          'Abrir o aplicativo',
+                          'Open the app',
+                          'Abrir la aplicación',
+                        ),
+                      ),
                     ),
                   ),
                   Align(
@@ -422,75 +649,98 @@ class PortalShell extends StatelessWidget {
                       label: Text(t('Sair', 'Sign out', 'Salir')),
                     ),
                   ),
-                ]),
+                ],
               ),
-            ]),
-          ),
-        );
+            ),
+          ],
+        ),
+      ),
+    );
 
     final themeMode = context.watch<ThemeCubit>().state;
     final language = context.watch<LocaleCubit>().state;
     final header = Container(
       height: 56,
       padding: const EdgeInsets.symmetric(horizontal: 12),
-      decoration: BoxDecoration(color: c.surface, border: Border(bottom: BorderSide(color: c.border))),
-      child: Row(children: [
-        if (!wide)
-          Builder(
-            builder: (ctx) => IconButton(
-              tooltip: t('Menu', 'Menu', 'Menú'),
-              icon: const Icon(LucideIcons.menu),
-              onPressed: () => Scaffold.of(ctx).openDrawer(),
+      decoration: BoxDecoration(
+        color: c.surface,
+        border: Border(bottom: BorderSide(color: c.border)),
+      ),
+      child: Row(
+        children: [
+          if (!wide)
+            Builder(
+              builder: (ctx) => IconButton(
+                tooltip: t('Menu', 'Menu', 'Menú'),
+                icon: const Icon(LucideIcons.menu),
+                onPressed: () => Scaffold.of(ctx).openDrawer(),
+              ),
+            ),
+          const Spacer(),
+          DropdownButtonHideUnderline(
+            child: DropdownButton<AppLanguage>(
+              value: language,
+              isDense: true,
+              items: [
+                for (final l in AppLanguage.values)
+                  DropdownMenuItem(value: l, child: Text(l.label)),
+              ],
+              onChanged: (l) {
+                if (l != null) context.read<LocaleCubit>().setLanguage(l);
+              },
             ),
           ),
-        const Spacer(),
-        DropdownButtonHideUnderline(
-          child: DropdownButton<AppLanguage>(
-            value: language,
-            isDense: true,
-            items: [for (final l in AppLanguage.values) DropdownMenuItem(value: l, child: Text(l.label))],
-            onChanged: (l) {
-              if (l != null) context.read<LocaleCubit>().setLanguage(l);
-            },
+          IconButton(
+            tooltip: t('Alternar tema', 'Toggle theme', 'Cambiar tema'),
+            icon: Icon(
+              Theme.of(context).brightness == Brightness.dark
+                  ? LucideIcons.sun
+                  : LucideIcons.moon,
+            ),
+            onPressed: () => context.read<ThemeCubit>().setMode(
+              Theme.of(context).brightness == Brightness.dark
+                  ? ThemeMode.light
+                  : ThemeMode.dark,
+            ),
           ),
-        ),
-        IconButton(
-          tooltip: t('Alternar tema', 'Toggle theme', 'Cambiar tema'),
-          icon: Icon(Theme.of(context).brightness == Brightness.dark
-              ? LucideIcons.sun
-              : LucideIcons.moon),
-          onPressed: () => context.read<ThemeCubit>().setMode(
-                Theme.of(context).brightness == Brightness.dark ? ThemeMode.light : ThemeMode.dark,
-              ),
-        ),
-        if (themeMode == ThemeMode.system) const SizedBox.shrink(),
-      ]),
+          if (themeMode == ThemeMode.system) const SizedBox.shrink(),
+        ],
+      ),
     );
 
     return Theme(
       data: portalTheme(context),
       child: Scaffold(
-      backgroundColor: c.background,
-      drawer: wide ? null : Drawer(child: nav(inDrawer: true)),
-      body: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        if (wide) nav(inDrawer: false),
-        Expanded(
-          child: Column(children: [
-            header,
+        backgroundColor: c.background,
+        drawer: wide ? null : Drawer(child: nav(inDrawer: true)),
+        body: Row(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            if (wide) nav(inDrawer: false),
             Expanded(
-              child: SingleChildScrollView(
-                padding: EdgeInsets.all(wide ? 28 : 16),
-                child: Align(
-                  alignment: Alignment.topCenter,
-                  child: ConstrainedBox(constraints: const BoxConstraints(maxWidth: kContentMax), child: child),
-                ),
+              child: Column(
+                children: [
+                  header,
+                  Expanded(
+                    child: SingleChildScrollView(
+                      padding: EdgeInsets.all(wide ? 28 : 16),
+                      child: Align(
+                        alignment: Alignment.topCenter,
+                        child: ConstrainedBox(
+                          constraints: const BoxConstraints(
+                            maxWidth: kContentMax,
+                          ),
+                          child: child,
+                        ),
+                      ),
+                    ),
+                  ),
+                ],
               ),
             ),
-          ]),
+          ],
         ),
-      ]),
-    ),
+      ),
     );
   }
 }
-

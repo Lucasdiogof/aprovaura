@@ -47,10 +47,7 @@ void main() {
         authRedirect(hasSession: true, location: '/home', setupPending: true),
         '/onboarding',
       );
-      expect(
-        authRedirect(hasSession: true, location: '/home'),
-        isNull,
-      );
+      expect(authRedirect(hasSession: true, location: '/home'), isNull);
       expect(
         authRedirect(hasSession: true, location: '/apresentacao'),
         '/home',

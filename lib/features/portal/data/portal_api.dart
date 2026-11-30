@@ -27,7 +27,8 @@ class PortalApi {
       return r as T;
     } on PostgrestException catch (e) {
       if (e.code == '42501') onForbidden?.call();
-      if (e.code == 'PGRST301' || e.message.contains('JWT')) onSessionLost?.call();
+      if (e.code == 'PGRST301' || e.message.contains('JWT'))
+        onSessionLost?.call();
       throw PortalException(e.code, e.message);
     } on AuthException catch (e) {
       onSessionLost?.call();
@@ -35,7 +36,10 @@ class PortalApi {
     }
   }
 
-  Future<Map<String, dynamic>> _map(String fn, [Map<String, dynamic>? p]) async =>
+  Future<Map<String, dynamic>> _map(
+    String fn, [
+    Map<String, dynamic>? p,
+  ]) async =>
       Map<String, dynamic>.from(await _rpc<Map<dynamic, dynamic>>(fn, p));
 
   static String _d(DateTime d) =>
@@ -44,43 +48,88 @@ class PortalApi {
   /// Papéis lidos direto do servidor (nunca da autorização offline).
   Future<Map<String, dynamic>> me() => _map('get_my_access');
 
-  Future<int> pendingRequests() async => (await _rpc<num>('admin_pending_change_count')).toInt();
+  Future<int> pendingRequests() async =>
+      (await _rpc<num>('admin_pending_change_count')).toInt();
 
   Future<Map<String, dynamic>> dashboard(DateTime from, DateTime to) =>
       _map('admin_dashboard', {'p_from': _d(from), 'p_to': _d(to)});
 
   Future<Map<String, dynamic>> users({
-    String? search, String? access, String? partner, String? referral, String? email,
-    DateTime? from, DateTime? to, String sort = 'created', String dir = 'desc',
-    int limit = 25, int offset = 0,
-  }) =>
-      _map('admin_list_users', {
-        'p_search': search, 'p_access': access, 'p_partner': partner, 'p_referral': referral,
-        'p_email': email, 'p_from': from == null ? null : _d(from), 'p_to': to == null ? null : _d(to),
-        'p_sort': sort, 'p_dir': dir, 'p_limit': limit, 'p_offset': offset,
-      });
+    String? search,
+    String? access,
+    String? partner,
+    String? referral,
+    String? email,
+    DateTime? from,
+    DateTime? to,
+    String sort = 'created',
+    String dir = 'desc',
+    int limit = 25,
+    int offset = 0,
+  }) => _map('admin_list_users', {
+    'p_search': search,
+    'p_access': access,
+    'p_partner': partner,
+    'p_referral': referral,
+    'p_email': email,
+    'p_from': from == null ? null : _d(from),
+    'p_to': to == null ? null : _d(to),
+    'p_sort': sort,
+    'p_dir': dir,
+    'p_limit': limit,
+    'p_offset': offset,
+  });
 
-  Future<Map<String, dynamic>> user(String id) => _map('admin_get_user', {'p_user': id});
+  Future<Map<String, dynamic>> user(String id) =>
+      _map('admin_get_user', {'p_user': id});
 
-  Future<void> grantPremium(String user, {int? days, DateTime? endsAt, bool indefinite = false, String? note}) =>
-      _rpc<dynamic>('admin_grant_premium', {
-        'p_user': user, 'p_days': days, 'p_ends_at': endsAt?.toUtc().toIso8601String(),
-        'p_indefinite': indefinite, 'p_note': note,
-      });
+  Future<void> grantPremium(
+    String user, {
+    int? days,
+    DateTime? endsAt,
+    bool indefinite = false,
+    String? note,
+  }) => _rpc<dynamic>('admin_grant_premium', {
+    'p_user': user,
+    'p_days': days,
+    'p_ends_at': endsAt?.toUtc().toIso8601String(),
+    'p_indefinite': indefinite,
+    'p_note': note,
+  });
 
   Future<void> revokeEntitlement(String id, {String? note}) =>
       _rpc<dynamic>('admin_revoke_entitlement', {'p_id': id, 'p_note': note});
 
-  Future<void> setStudentPartner(String student, String? partner, {String? note}) =>
-      _rpc<dynamic>('admin_set_student_partner', {'p_student': student, 'p_partner': partner, 'p_note': note});
+  Future<void> setStudentPartner(
+    String student,
+    String? partner, {
+    String? note,
+  }) => _rpc<dynamic>('admin_set_student_partner', {
+    'p_student': student,
+    'p_partner': partner,
+    'p_note': note,
+  });
 
-  Future<Map<String, dynamic>> partners({String? search, String? status, int limit = 25, int offset = 0}) =>
-      _map('admin_list_partners', {'p_search': search, 'p_status': status, 'p_limit': limit, 'p_offset': offset});
+  Future<Map<String, dynamic>> partners({
+    String? search,
+    String? status,
+    int limit = 25,
+    int offset = 0,
+  }) => _map('admin_list_partners', {
+    'p_search': search,
+    'p_status': status,
+    'p_limit': limit,
+    'p_offset': offset,
+  });
 
-  Future<Map<String, dynamic>> partner(String id) => _map('admin_get_partner', {'p_partner': id});
+  Future<Map<String, dynamic>> partner(String id) =>
+      _map('admin_get_partner', {'p_partner': id});
 
   Future<void> updatePartner(String id, Map<String, dynamic> patch) =>
-      _rpc<dynamic>('admin_update_partner', {'p_partner': id, 'p_patch': patch});
+      _rpc<dynamic>('admin_update_partner', {
+        'p_partner': id,
+        'p_patch': patch,
+      });
 
   /// Dados de recebimento (Pix ou conta). `full` devolve tudo e fica registrado na auditoria.
   Future<Map<String, dynamic>> partnerPayout(String id, {bool full = false}) =>
@@ -88,14 +137,27 @@ class PortalApi {
 
   /// Cria (ou reutiliza) a conta pelo e-mail e cria a parceria. Edge Function.
   Future<Map<String, dynamic>> provisionPartner({
-    required String email, required String name, required String username, required String lang,
-    String? code, int? bps, Map<String, dynamic>? payout,
+    required String email,
+    required String name,
+    required String username,
+    required String lang,
+    String? code,
+    int? bps,
+    Map<String, dynamic>? payout,
   }) async {
     try {
-      final r = await _client.functions.invoke('admin-provision-partner', body: {
-        'email': email, 'display_name': name, 'username': username, 'lang': lang, 'referral_code': code,
-        'commission_bps': bps, 'payout': payout,
-      });
+      final r = await _client.functions.invoke(
+        'admin-provision-partner',
+        body: {
+          'email': email,
+          'display_name': name,
+          'username': username,
+          'lang': lang,
+          'referral_code': code,
+          'commission_bps': bps,
+          'payout': payout,
+        },
+      );
       return Map<String, dynamic>.from(r.data as Map);
     } on FunctionException catch (e) {
       final d = e.details;
@@ -105,18 +167,39 @@ class PortalApi {
     }
   }
 
-  Future<Map<String, dynamic>> changeRequests({String? status, int limit = 25, int offset = 0}) =>
-      _map('admin_list_change_requests', {'p_status': status, 'p_limit': limit, 'p_offset': offset});
+  Future<Map<String, dynamic>> changeRequests({
+    String? status,
+    int limit = 25,
+    int offset = 0,
+  }) => _map('admin_list_change_requests', {
+    'p_status': status,
+    'p_limit': limit,
+    'p_offset': offset,
+  });
 
-  Future<Map<String, dynamic>> reviewRequest(String id, bool approve, {String? note}) =>
-      _map('admin_review_partner_change', {'p_request': id, 'p_approve': approve, 'p_note': note});
+  Future<Map<String, dynamic>> reviewRequest(
+    String id,
+    bool approve, {
+    String? note,
+  }) => _map('admin_review_partner_change', {
+    'p_request': id,
+    'p_approve': approve,
+    'p_note': note,
+  });
 
   Future<Map<String, dynamic>> subscriptions({
-    String? source, String? state, String? search, int limit = 25, int offset = 0,
-  }) =>
-      _map('admin_list_subscriptions', {
-        'p_source': source, 'p_state': state, 'p_search': search, 'p_limit': limit, 'p_offset': offset,
-      });
+    String? source,
+    String? state,
+    String? search,
+    int limit = 25,
+    int offset = 0,
+  }) => _map('admin_list_subscriptions', {
+    'p_source': source,
+    'p_state': state,
+    'p_search': search,
+    'p_limit': limit,
+    'p_offset': offset,
+  });
 
   Future<Map<String, dynamic>> config() => _map('admin_get_config');
 
@@ -124,19 +207,29 @@ class PortalApi {
       _rpc<dynamic>('admin_update_commercial_config', {'p_patch': patch});
 
   Future<Map<String, dynamic>> audit({
-    String? actor, String? action, String? target, DateTime? from, DateTime? to,
-    int limit = 25, int offset = 0,
-  }) =>
-      _map('admin_list_audit', {
-        'p_actor': actor, 'p_action': action, 'p_target': target,
-        'p_from': from == null ? null : _d(from), 'p_to': to == null ? null : _d(to),
-        'p_limit': limit, 'p_offset': offset,
-      });
+    String? actor,
+    String? action,
+    String? target,
+    DateTime? from,
+    DateTime? to,
+    int limit = 25,
+    int offset = 0,
+  }) => _map('admin_list_audit', {
+    'p_actor': actor,
+    'p_action': action,
+    'p_target': target,
+    'p_from': from == null ? null : _d(from),
+    'p_to': to == null ? null : _d(to),
+    'p_limit': limit,
+    'p_offset': offset,
+  });
 
-  Future<List<String>> auditActions() async =>
-      (await _rpc<List<dynamic>>('admin_audit_actions')).map((e) => '$e').toList();
+  Future<List<String>> auditActions() async => (await _rpc<List<dynamic>>(
+    'admin_audit_actions',
+  )).map((e) => '$e').toList();
 
-  Future<Map<String, dynamic>> auditNeighbors(int id) => _map('admin_audit_neighbors', {'p_id': id});
+  Future<Map<String, dynamic>> auditNeighbors(int id) =>
+      _map('admin_audit_neighbors', {'p_id': id});
 
   // ----- Portal do professor (identificado SEMPRE pela sessão no servidor) -----
   Future<Map<String, dynamic>> partnerMe() => _map('partner_portal_me');
@@ -148,118 +241,247 @@ class PortalApi {
       _map('partner_usage', {'p_from': _d(from), 'p_to': _d(to)});
 
   Future<Map<String, dynamic>> partnerStudents({
-    String? search, String? filter, String sort = 'linked', String dir = 'desc',
-    int limit = 25, int offset = 0,
-  }) =>
-      _map('partner_list_students', {
-        'p_search': search, 'p_filter': filter, 'p_sort': sort, 'p_dir': dir,
-        'p_limit': limit, 'p_offset': offset,
-      });
+    String? search,
+    String? filter,
+    String sort = 'linked',
+    String dir = 'desc',
+    int limit = 25,
+    int offset = 0,
+  }) => _map('partner_list_students', {
+    'p_search': search,
+    'p_filter': filter,
+    'p_sort': sort,
+    'p_dir': dir,
+    'p_limit': limit,
+    'p_offset': offset,
+  });
 
-  Future<Map<String, dynamic>> partnerStudent(String id) => _map('partner_student_detail', {'p_student': id});
+  Future<Map<String, dynamic>> partnerStudent(String id) =>
+      _map('partner_student_detail', {'p_student': id});
 
-  Future<Map<String, dynamic>> partnerFinance({int limit = 25, int offset = 0}) =>
-      _map('partner_finance', {'p_limit': limit, 'p_offset': offset});
+  Future<Map<String, dynamic>> partnerFinance({
+    int limit = 25,
+    int offset = 0,
+  }) => _map('partner_finance', {'p_limit': limit, 'p_offset': offset});
 
   // ----- Correção de redação por IA (provedores gratuitos, fallback) -----
-  Future<Map<String, dynamic>> essayAiOverview() => _map('admin_essay_ai_overview');
+  Future<Map<String, dynamic>> essayAiOverview() =>
+      _map('admin_essay_ai_overview');
 
-  Future<void> essayAiSet(String provider, Map<String, dynamic> patch, {String? note}) =>
-      _rpc<dynamic>('admin_essay_ai_set', {'p_provider': provider, 'p_patch': patch, 'p_note': note});
+  Future<void> essayAiSet(
+    String provider,
+    Map<String, dynamic> patch, {
+    String? note,
+  }) => _rpc<dynamic>('admin_essay_ai_set', {
+    'p_provider': provider,
+    'p_patch': patch,
+    'p_note': note,
+  });
 
   Future<void> essayAiSetOrder(List<String> order, {String? note}) =>
-      _rpc<dynamic>('admin_essay_ai_set_order', {'p_order': order, 'p_note': note});
+      _rpc<dynamic>('admin_essay_ai_set_order', {
+        'p_order': order,
+        'p_note': note,
+      });
 
   // ----- Integrações de pagamento (Etapa 07) -----
-  Future<Map<String, dynamic>> paymentsStatus() => _map('admin_payments_status');
+  Future<Map<String, dynamic>> paymentsStatus() =>
+      _map('admin_payments_status');
 
-  Future<Map<String, dynamic>> paymentEvents({String? status, String? provider, int limit = 25, int offset = 0}) =>
-      _map('admin_list_payment_events', {'p_status': status, 'p_provider': provider, 'p_limit': limit, 'p_offset': offset});
+  Future<Map<String, dynamic>> paymentEvents({
+    String? status,
+    String? provider,
+    int limit = 25,
+    int offset = 0,
+  }) => _map('admin_list_payment_events', {
+    'p_status': status,
+    'p_provider': provider,
+    'p_limit': limit,
+    'p_offset': offset,
+  });
 
-  Future<void> requeuePaymentEvent(int id) => _rpc<dynamic>('admin_requeue_event', {'p_id': id});
+  Future<void> requeuePaymentEvent(int id) =>
+      _rpc<dynamic>('admin_requeue_event', {'p_id': id});
 
   // ----- Financeiro (Etapa 06) -----
   Future<Map<String, dynamic>> financeDashboard(DateTime from, DateTime to) =>
       _map('admin_finance_dashboard', {'p_from': _d(from), 'p_to': _d(to)});
 
   Future<Map<String, dynamic>> payments({
-    String? search, String? provider, String? status, String? plan, String? partner, String? recon,
-    DateTime? from, DateTime? to, String sort = 'paid_at', String dir = 'desc', int limit = 25, int offset = 0,
-  }) =>
-      _map('admin_list_payments', {
-        'p_search': search, 'p_provider': provider, 'p_status': status, 'p_plan': plan, 'p_partner': partner,
-        'p_recon': recon, 'p_from': from == null ? null : _d(from), 'p_to': to == null ? null : _d(to),
-        'p_sort': sort, 'p_dir': dir, 'p_limit': limit, 'p_offset': offset,
-      });
+    String? search,
+    String? provider,
+    String? status,
+    String? plan,
+    String? partner,
+    String? recon,
+    DateTime? from,
+    DateTime? to,
+    String sort = 'paid_at',
+    String dir = 'desc',
+    int limit = 25,
+    int offset = 0,
+  }) => _map('admin_list_payments', {
+    'p_search': search,
+    'p_provider': provider,
+    'p_status': status,
+    'p_plan': plan,
+    'p_partner': partner,
+    'p_recon': recon,
+    'p_from': from == null ? null : _d(from),
+    'p_to': to == null ? null : _d(to),
+    'p_sort': sort,
+    'p_dir': dir,
+    'p_limit': limit,
+    'p_offset': offset,
+  });
 
-  Future<Map<String, dynamic>> payment(String id) => _map('admin_get_payment', {'p_id': id});
+  Future<Map<String, dynamic>> payment(String id) =>
+      _map('admin_get_payment', {'p_id': id});
 
-  Future<Map<String, dynamic>> closing(DateTime competence, {String? search, int limit = 50, int offset = 0}) =>
-      _map('admin_partner_closing', {'p_competence': _d(competence), 'p_search': search, 'p_limit': limit, 'p_offset': offset});
+  Future<Map<String, dynamic>> closing(
+    DateTime competence, {
+    String? search,
+    int limit = 50,
+    int offset = 0,
+  }) => _map('admin_partner_closing', {
+    'p_competence': _d(competence),
+    'p_search': search,
+    'p_limit': limit,
+    'p_offset': offset,
+  });
 
-  Future<Map<String, dynamic>> partnerCommissions(String id, {int limit = 25, int offset = 0}) =>
-      _map('admin_partner_commissions', {'p_partner': id, 'p_limit': limit, 'p_offset': offset});
+  Future<Map<String, dynamic>> partnerCommissions(
+    String id, {
+    int limit = 25,
+    int offset = 0,
+  }) => _map('admin_partner_commissions', {
+    'p_partner': id,
+    'p_limit': limit,
+    'p_offset': offset,
+  });
 
-  Future<Map<String, dynamic>> payouts({String? partner, String? status, int limit = 25, int offset = 0}) =>
-      _map('admin_list_payouts', {'p_partner': partner, 'p_status': status, 'p_limit': limit, 'p_offset': offset});
+  Future<Map<String, dynamic>> payouts({
+    String? partner,
+    String? status,
+    int limit = 25,
+    int offset = 0,
+  }) => _map('admin_list_payouts', {
+    'p_partner': partner,
+    'p_status': status,
+    'p_limit': limit,
+    'p_offset': offset,
+  });
 
   Future<void> registerPayout({
-    required String partner, required int cents, required DateTime competence, required DateTime paidAt,
-    String? note, String? reference, required String key,
-  }) =>
-      _rpc<dynamic>('admin_register_payout', {
-        'p_partner': partner, 'p_amount_cents': cents, 'p_competence': _d(competence),
-        'p_paid_at': paidAt.toUtc().toIso8601String(), 'p_note': note, 'p_reference': reference, 'p_idempotency_key': key,
-      });
+    required String partner,
+    required int cents,
+    required DateTime competence,
+    required DateTime paidAt,
+    String? note,
+    String? reference,
+    required String key,
+  }) => _rpc<dynamic>('admin_register_payout', {
+    'p_partner': partner,
+    'p_amount_cents': cents,
+    'p_competence': _d(competence),
+    'p_paid_at': paidAt.toUtc().toIso8601String(),
+    'p_note': note,
+    'p_reference': reference,
+    'p_idempotency_key': key,
+  });
 
-  Future<void> reversePayout(String id, String reason) =>
-      _rpc<dynamic>('admin_reverse_payout', {'p_payout': id, 'p_reason': reason});
+  Future<void> reversePayout(String id, String reason) => _rpc<dynamic>(
+    'admin_reverse_payout',
+    {'p_payout': id, 'p_reason': reason},
+  );
 
-  Future<Map<String, dynamic>> partnerPix(String id) => _map('admin_get_partner_pix', {'p_partner': id});
+  Future<Map<String, dynamic>> partnerPix(String id) =>
+      _map('admin_get_partner_pix', {'p_partner': id});
 
   Future<Map<String, dynamic>> importReport({
-    required String provider, required String kind, required DateTime competence, String? fileName,
-    required String sha256, required List<Map<String, dynamic>> lines,
+    required String provider,
+    required String kind,
+    required DateTime competence,
+    String? fileName,
+    required String sha256,
+    required List<Map<String, dynamic>> lines,
   }) => _map('admin_import_report', {
-        'p_provider': provider, 'p_kind': kind, 'p_competence': _d(competence), 'p_file_name': fileName,
-        'p_sha256': sha256, 'p_lines': lines,
-      });
+    'p_provider': provider,
+    'p_kind': kind,
+    'p_competence': _d(competence),
+    'p_file_name': fileName,
+    'p_sha256': sha256,
+    'p_lines': lines,
+  });
 
-  Future<Map<String, dynamic>> applyReport(String id) => _map('admin_apply_report', {'p_import': id});
+  Future<Map<String, dynamic>> applyReport(String id) =>
+      _map('admin_apply_report', {'p_import': id});
 
   Future<List<Map<String, dynamic>>> reportImports() async => [
-        for (final e in (await _rpc<List<dynamic>>('admin_list_report_imports'))) Map<String, dynamic>.from(e as Map<dynamic, dynamic>)
-      ];
+    for (final e in (await _rpc<List<dynamic>>('admin_list_report_imports')))
+      Map<String, dynamic>.from(e as Map<dynamic, dynamic>),
+  ];
 
-  Future<Map<String, dynamic>> reportImport(String id) => _map('admin_get_report_import', {'p_import': id});
+  Future<Map<String, dynamic>> reportImport(String id) =>
+      _map('admin_get_report_import', {'p_import': id});
 
-  Future<Map<String, dynamic>> expenses({DateTime? from, DateTime? to, String? category, int limit = 25, int offset = 0}) =>
-      _map('admin_list_expenses', {
-        'p_from': from == null ? null : _d(from), 'p_to': to == null ? null : _d(to),
-        'p_category': category, 'p_limit': limit, 'p_offset': offset,
-      });
+  Future<Map<String, dynamic>> expenses({
+    DateTime? from,
+    DateTime? to,
+    String? category,
+    int limit = 25,
+    int offset = 0,
+  }) => _map('admin_list_expenses', {
+    'p_from': from == null ? null : _d(from),
+    'p_to': to == null ? null : _d(to),
+    'p_category': category,
+    'p_limit': limit,
+    'p_offset': offset,
+  });
 
   Future<void> saveExpense({
-    String? id, required String description, required String category, required int cents,
-    required DateTime date, String? note,
-  }) =>
-      id == null
-          ? _rpc<dynamic>('admin_create_expense', {
-              'p_description': description, 'p_category': category, 'p_amount_cents': cents, 'p_date': _d(date), 'p_note': note})
-          : _rpc<dynamic>('admin_update_expense', {
-              'p_id': id, 'p_description': description, 'p_category': category, 'p_amount_cents': cents,
-              'p_date': _d(date), 'p_note': note});
+    String? id,
+    required String description,
+    required String category,
+    required int cents,
+    required DateTime date,
+    String? note,
+  }) => id == null
+      ? _rpc<dynamic>('admin_create_expense', {
+          'p_description': description,
+          'p_category': category,
+          'p_amount_cents': cents,
+          'p_date': _d(date),
+          'p_note': note,
+        })
+      : _rpc<dynamic>('admin_update_expense', {
+          'p_id': id,
+          'p_description': description,
+          'p_category': category,
+          'p_amount_cents': cents,
+          'p_date': _d(date),
+          'p_note': note,
+        });
 
-  Future<void> voidExpense(String id, String reason) => _rpc<dynamic>('admin_void_expense', {'p_id': id, 'p_reason': reason});
+  Future<void> voidExpense(String id, String reason) =>
+      _rpc<dynamic>('admin_void_expense', {'p_id': id, 'p_reason': reason});
 
-  Future<void> addExpenseCategory(String name) => _rpc<dynamic>('admin_add_expense_category', {'p_name': name});
+  Future<void> addExpenseCategory(String name) =>
+      _rpc<dynamic>('admin_add_expense_category', {'p_name': name});
 
-  Future<String> financeExport(String kind, {DateTime? from, DateTime? to, String? partner, String? provider}) async =>
-      '${await _rpc<dynamic>('admin_finance_export', {
-        'p_kind': kind, 'p_from': from == null ? null : _d(from), 'p_to': to == null ? null : _d(to),
-        'p_partner': partner, 'p_provider': provider})}';
+  Future<String> financeExport(
+    String kind, {
+    DateTime? from,
+    DateTime? to,
+    String? partner,
+    String? provider,
+  }) async =>
+      '${await _rpc<dynamic>('admin_finance_export', {'p_kind': kind, 'p_from': from == null ? null : _d(from), 'p_to': to == null ? null : _d(to), 'p_partner': partner, 'p_provider': provider})}';
 
-  Future<String> partnerExport(String kind, {DateTime? from, DateTime? to}) async =>
-      '${await _rpc<dynamic>('partner_finance_export', {
-        'p_kind': kind, 'p_from': from == null ? null : _d(from), 'p_to': to == null ? null : _d(to)})}';
+  Future<String> partnerExport(
+    String kind, {
+    DateTime? from,
+    DateTime? to,
+  }) async =>
+      '${await _rpc<dynamic>('partner_finance_export', {'p_kind': kind, 'p_from': from == null ? null : _d(from), 'p_to': to == null ? null : _d(to)})}';
 }

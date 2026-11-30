@@ -128,9 +128,18 @@ class _PortalEntryState extends State<_PortalEntry> {
     final admin = _admin;
     if (admin == null) return const SizedBox.shrink();
     final (section, label) = switch (widget.language) {
-      AppLanguage.portuguese => ('Portal', admin ? 'Portal administrativo' : 'Portal do professor'),
-      AppLanguage.english => ('Portal', admin ? 'Admin portal' : 'Teacher portal'),
-      AppLanguage.spanish => ('Portal', admin ? 'Portal administrativo' : 'Portal del profesor'),
+      AppLanguage.portuguese => (
+        'Portal',
+        admin ? 'Portal administrativo' : 'Portal do professor',
+      ),
+      AppLanguage.english => (
+        'Portal',
+        admin ? 'Admin portal' : 'Teacher portal',
+      ),
+      AppLanguage.spanish => (
+        'Portal',
+        admin ? 'Portal administrativo' : 'Portal del profesor',
+      ),
     };
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -139,7 +148,10 @@ class _PortalEntryState extends State<_PortalEntry> {
         ProfileRow(
           icon: Icons.dashboard_outlined,
           label: label,
-          trailing: Icon(Icons.chevron_right, color: context.colors.textSecondary),
+          trailing: Icon(
+            Icons.chevron_right,
+            color: context.colors.textSecondary,
+          ),
           onTap: () => context.go('/partners'),
         ),
         const SizedBox(height: AppSpacing.xl),

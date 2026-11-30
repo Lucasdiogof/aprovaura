@@ -40,7 +40,11 @@ class _AccessResolvingPageState extends State<AccessResolvingPage> {
       backgroundColor: context.colors.background,
       body: Center(
         child: Semantics(
-          label: t('Verificando seu acesso', 'Checking your access', 'Verificando tu acceso'),
+          label: t(
+            'Verificando seu acesso',
+            'Checking your access',
+            'Verificando tu acceso',
+          ),
           child: const AppAuraLoader.large(),
         ),
       ),
@@ -61,8 +65,11 @@ class ConnectionRequiredPage extends StatelessWidget {
       pose: AurudoPose.thinking,
       children: [
         PaywallHeading(
-          title: t('Conecte-se para verificar seu acesso', 'Connect to check your access',
-              'Conéctate para verificar tu acceso'),
+          title: t(
+            'Conecte-se para verificar seu acesso',
+            'Connect to check your access',
+            'Conéctate para verificar tu acceso',
+          ),
           body: t(
             'A autorização para estudar sem internet precisou ser renovada. Isso não significa que sua assinatura venceu: assim que você estiver online, confirmamos tudo e você continua de onde parou. Seu progresso está guardado.',
             'The authorization to study offline needs to be renewed. This does not mean your subscription has ended: as soon as you are online we confirm everything and you continue where you left off. Your progress is safe.',
@@ -97,7 +104,9 @@ class UpdateRequiredPage extends StatelessWidget {
   Future<void> _update() async {
     if (kIsWeb) {
       // Recarrega ignorando o cache dos assets antigos.
-      final u = Uri.base.replace(queryParameters: {'v': '${DateTime.now().millisecondsSinceEpoch}'});
+      final u = Uri.base.replace(
+        queryParameters: {'v': '${DateTime.now().millisecondsSinceEpoch}'},
+      );
       await launchUrl(u, webOnlyWindowName: '_self');
       return;
     }
@@ -111,20 +120,32 @@ class UpdateRequiredPage extends StatelessWidget {
       pose: AurudoPose.neutral,
       children: [
         PaywallHeading(
-          title: t('Atualize o AprovaAura', 'Update AprovaAura', 'Actualiza AprovaAura'),
+          title: t(
+            'Atualize o AprovaAura',
+            'Update AprovaAura',
+            'Actualiza AprovaAura',
+          ),
           body: kIsWeb
-              ? t('Há uma versão mais recente. Recarregue para continuar estudando. Seu progresso e sua conta continuam iguais.',
+              ? t(
+                  'Há uma versão mais recente. Recarregue para continuar estudando. Seu progresso e sua conta continuam iguais.',
                   'A newer version is available. Reload to keep studying. Your progress and account stay the same.',
-                  'Hay una versión más reciente. Recarga para seguir estudiando. Tu progreso y tu cuenta siguen igual.')
-              : t('Uma versão mais recente é necessária para continuar. Atualize pela loja: seu progresso e sua conta continuam iguais.',
+                  'Hay una versión más reciente. Recarga para seguir estudiando. Tu progreso y tu cuenta siguen igual.',
+                )
+              : t(
+                  'Uma versão mais recente é necessária para continuar. Atualize pela loja: seu progresso e sua conta continuam iguais.',
                   'A newer version is required to continue. Update from the store: your progress and account stay the same.',
-                  'Se necesita una versión más reciente para continuar. Actualiza desde la tienda: tu progreso y tu cuenta siguen igual.'),
+                  'Se necesita una versión más reciente para continuar. Actualiza desde la tienda: tu progreso y tu cuenta siguen igual.',
+                ),
         ),
         const SizedBox(height: AppSpacing.xxl),
         AppButton(
           label: kIsWeb
               ? t('Recarregar', 'Reload', 'Recargar')
-              : t('Atualizar na loja', 'Update in the store', 'Actualizar en la tienda'),
+              : t(
+                  'Atualizar na loja',
+                  'Update in the store',
+                  'Actualizar en la tienda',
+                ),
           onPressed: () => unawaited(_update()),
         ),
         const SizedBox(height: AppSpacing.lg),

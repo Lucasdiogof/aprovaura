@@ -98,11 +98,8 @@ class _ViewState extends State<_View> {
     }
     final result = await showDialog<String>(
       context: context,
-      builder: (_) => _FixEmailDialog(
-        strings: v,
-        auth: t,
-        currentEmail: cubit.state.email,
-      ),
+      builder: (_) =>
+          _FixEmailDialog(strings: v, auth: t, currentEmail: cubit.state.email),
     );
     if (result != null) cubit.changeEmail(result);
   }
@@ -307,8 +304,9 @@ class _FixEmailDialogState extends State<_FixEmailDialog> {
       legalAccept: pending.legalAccept,
     );
     // Expected: the new account waits for its own confirmation code.
-    if (signUp case Error(:final failure)
-        when failure is AuthFailure && failure.needsEmailConfirmation) {
+    if (signUp case Error(
+      :final failure,
+    ) when failure is AuthFailure && failure.needsEmailConfirmation) {
       if (mounted) Navigator.of(context).pop(newEmail);
     } else {
       _fail(widget.strings.fixEmailFailed);

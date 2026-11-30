@@ -18,8 +18,7 @@ class MultipleChoiceStrings {
   String get answerNotSavedNotice => switch (language) {
     AppLanguage.portuguese =>
       'Não foi possível registrar esta resposta no seu progresso.',
-    AppLanguage.english =>
-      'Could not record this answer in your progress.',
+    AppLanguage.english => 'Could not record this answer in your progress.',
     AppLanguage.spanish =>
       'No se pudo registrar esta respuesta en tu progreso.',
   };

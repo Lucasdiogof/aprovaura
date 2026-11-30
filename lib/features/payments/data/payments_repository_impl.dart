@@ -32,15 +32,20 @@ class PaymentsRepositoryImpl implements PaymentsRepository {
         : PayProvider.google;
   }
 
-  bool get _native => !kIsWeb &&
+  bool get _native =>
+      !kIsWeb &&
       (defaultTargetPlatform == TargetPlatform.iOS ||
           defaultTargetPlatform == TargetPlatform.android);
 
   @override
   Future<Result<PurchaseConfig>> config() async {
     try {
-      final r = await _client.rpc<dynamic>('get_purchase_config').withRequestTimeout();
-      return Success(PurchaseConfig.fromJson(Map<String, dynamic>.from(r as Map)));
+      final r = await _client
+          .rpc<dynamic>('get_purchase_config')
+          .withRequestTimeout();
+      return Success(
+        PurchaseConfig.fromJson(Map<String, dynamic>.from(r as Map)),
+      );
     } catch (e) {
       return Error(failureFromError(e));
     }
@@ -50,15 +55,19 @@ class PaymentsRepositoryImpl implements PaymentsRepository {
   Future<Result<SubscriptionOverview>> overview() async {
     try {
       final r = Map<String, dynamic>.from(
-        await _client.rpc<dynamic>('get_my_subscription').withRequestTimeout() as Map,
+        await _client.rpc<dynamic>('get_my_subscription').withRequestTimeout()
+            as Map,
       );
-      return Success(SubscriptionOverview(
-        subscriptions: [
-          for (final s in (r['subscriptions'] as List? ?? []))
-            if (SubscriptionInfo.fromJson(s as Map) != null) SubscriptionInfo.fromJson(s)!,
-        ],
-        pending: PixCharge.fromJson(r['pending_charge']),
-      ));
+      return Success(
+        SubscriptionOverview(
+          subscriptions: [
+            for (final s in (r['subscriptions'] as List? ?? []))
+              if (SubscriptionInfo.fromJson(s as Map) != null)
+                SubscriptionInfo.fromJson(s)!,
+          ],
+          pending: PixCharge.fromJson(r['pending_charge']),
+        ),
+      );
     } catch (e) {
       return Error(failureFromError(e));
     }
@@ -67,10 +76,13 @@ class PaymentsRepositoryImpl implements PaymentsRepository {
   @override
   Future<Result<List<PaymentRecord>>> history() async {
     try {
-      final r = await _client.rpc<dynamic>('get_my_payment_history').withRequestTimeout();
+      final r = await _client
+          .rpc<dynamic>('get_my_payment_history')
+          .withRequestTimeout();
       return Success([
         for (final e in (r as List? ?? []))
-          if (PaymentRecord.fromJson(e as Map) != null) PaymentRecord.fromJson(e)!,
+          if (PaymentRecord.fromJson(e as Map) != null)
+            PaymentRecord.fromJson(e)!,
       ]);
     } catch (e) {
       return Error(failureFromError(e));
@@ -83,15 +95,21 @@ class PaymentsRepositoryImpl implements PaymentsRepository {
     try {
       final iap = InAppPurchase.instance;
       if (!await iap.isAvailable()) return const Success([]);
-      final offers = config.catalog.where((o) => o.provider == nativeProvider).toList();
-      final res = await iap.queryProductDetails({for (final o in offers) o.productId});
+      final offers = config.catalog
+          .where((o) => o.provider == nativeProvider)
+          .toList();
+      final res = await iap.queryProductDetails({
+        for (final o in offers) o.productId,
+      });
       final plans = <StorePlan>[];
       for (final o in offers) {
         for (final d in res.productDetails.where((d) => d.id == o.productId)) {
           // Google: um ProductDetails por base plan/oferta — escolhe o do plano certo.
           if (d is GooglePlayProductDetails) {
             final i = d.subscriptionIndex;
-            final base = i == null ? null : d.productDetails.subscriptionOfferDetails?[i].basePlanId;
+            final base = i == null
+                ? null
+                : d.productDetails.subscriptionOfferDetails?[i].basePlanId;
             if (base != o.basePlanId) continue;
           }
           plans.add(StorePlan(o, d.price, d, d.rawPrice));
@@ -105,8 +123,10 @@ class PaymentsRepositoryImpl implements PaymentsRepository {
   }
 
   void _listen() {
-    _sub ??= InAppPurchase.instance.purchaseStream.listen(_onPurchases,
-        onError: (_) => _out.add(StoreOutcome.failed));
+    _sub ??= InAppPurchase.instance.purchaseStream.listen(
+      _onPurchases,
+      onError: (_) => _out.add(StoreOutcome.failed),
+    );
   }
 
   Future<void> _onPurchases(List<PurchaseDetails> list) async {
@@ -116,7 +136,8 @@ class PaymentsRepositoryImpl implements PaymentsRepository {
           _out.add(StoreOutcome.pending);
         case PurchaseStatus.canceled:
           _out.add(StoreOutcome.cancelled);
-          if (p.pendingCompletePurchase) await InAppPurchase.instance.completePurchase(p);
+          if (p.pendingCompletePurchase)
+            await InAppPurchase.instance.completePurchase(p);
         case PurchaseStatus.error:
           _out.add(StoreOutcome.failed);
         case PurchaseStatus.purchased:
@@ -134,15 +155,22 @@ class PaymentsRepositoryImpl implements PaymentsRepository {
   Future<StoreOutcome> _validate(PurchaseDetails p) async {
     try {
       final apple = nativeProvider == PayProvider.apple;
-      final r = await _client.functions.invoke(
-        apple ? 'payments-apple' : 'payments-google',
-        body: apple
-            ? {'signedTransaction': p.verificationData.serverVerificationData}
-            : {'purchaseToken': p.verificationData.serverVerificationData},
-      ).withRequestTimeout();
+      final r = await _client.functions
+          .invoke(
+            apple ? 'payments-apple' : 'payments-google',
+            body: apple
+                ? {
+                    'signedTransaction':
+                        p.verificationData.serverVerificationData,
+                  }
+                : {'purchaseToken': p.verificationData.serverVerificationData},
+          )
+          .withRequestTimeout();
       return r.status == 200 ? StoreOutcome.validated : StoreOutcome.failed;
     } on FunctionException catch (e) {
-      return e.status == 409 || e.status == 403 ? StoreOutcome.conflict : StoreOutcome.failed;
+      return e.status == 409 || e.status == 403
+          ? StoreOutcome.conflict
+          : StoreOutcome.failed;
     } catch (_) {
       return StoreOutcome.failed;
     }
@@ -154,10 +182,18 @@ class PaymentsRepositoryImpl implements PaymentsRepository {
     try {
       _listen();
       // Token opaco gerado no servidor (appAccountToken / obfuscatedAccountId).
-      final token = await _client.rpc<dynamic>('get_purchase_account_token').withRequestTimeout() as String;
+      final token =
+          await _client
+                  .rpc<dynamic>('get_purchase_account_token')
+                  .withRequestTimeout()
+              as String;
       final d = plan.handle as ProductDetails;
       final param = d is GooglePlayProductDetails
-          ? GooglePlayPurchaseParam(productDetails: d, applicationUserName: token, offerToken: d.offerToken)
+          ? GooglePlayPurchaseParam(
+              productDetails: d,
+              applicationUserName: token,
+              offerToken: d.offerToken,
+            )
           : PurchaseParam(productDetails: d, applicationUserName: token);
       await InAppPurchase.instance.buyNonConsumable(purchaseParam: param);
       return const Success(null);
@@ -173,9 +209,15 @@ class PaymentsRepositoryImpl implements PaymentsRepository {
       _listen();
       // A loja não devolve nada para assinatura expirada/cancelada/revogada: o servidor relê o estado OFICIAL.
       await _client.functions
-          .invoke(nativeProvider == PayProvider.apple ? 'payments-apple' : 'payments-google', body: {'action': 'refresh'})
+          .invoke(
+            nativeProvider == PayProvider.apple
+                ? 'payments-apple'
+                : 'payments-google',
+            body: {'action': 'refresh'},
+          )
           .withRequestTimeout();
-      await InAppPurchase.instance.restorePurchases(); // o servidor revalida cada comprovante
+      await InAppPurchase.instance
+          .restorePurchases(); // o servidor revalida cada comprovante
       return const Success(null);
     } catch (e) {
       return Error(failureFromError(e));
@@ -183,17 +225,27 @@ class PaymentsRepositoryImpl implements PaymentsRepository {
   }
 
   Future<Map<String, dynamic>> _mp(Map<String, dynamic> body) async {
-    final r = await _client.functions.invoke('mp-checkout', body: body).withRequestTimeout();
+    final r = await _client.functions
+        .invoke('mp-checkout', body: body)
+        .withRequestTimeout();
     return Map<String, dynamic>.from(r.data as Map);
   }
 
   @override
   Future<Result<PixCharge?>> createCharge(PayPlan plan, String method) async {
     try {
-      final r = await _mp({'action': 'create', 'plan': plan.name, 'method': method});
+      final r = await _mp({
+        'action': 'create',
+        'plan': plan.name,
+        'method': method,
+      });
       return Success(PixCharge.fromJson(r['charge']));
     } on FunctionException catch (e) {
-      return Error(e.status == 409 ? const AlreadySubscribedFailure() : failureFromError(e));
+      return Error(
+        e.status == 409
+            ? const AlreadySubscribedFailure()
+            : failureFromError(e),
+      );
     } catch (e) {
       return Error(failureFromError(e));
     }

@@ -8,7 +8,18 @@ import 'package:aura/features/access/presentation/cubit/access_cubit.dart';
 import 'package:aura/features/payments/data/payments_repository_impl.dart';
 import 'package:aura/features/payments/domain/payments.dart';
 
-enum PayPhase { idle, loading, ready, purchasing, pending, validating, success, cancelled, conflict, failed }
+enum PayPhase {
+  idle,
+  loading,
+  ready,
+  purchasing,
+  pending,
+  validating,
+  success,
+  cancelled,
+  conflict,
+  failed,
+}
 
 class PaymentsState extends Equatable {
   const PaymentsState({
@@ -57,7 +68,15 @@ class PaymentsState extends Equatable {
   );
 
   @override
-  List<Object?> get props => [phase, config, plans, overview, charge, failure, restoreEmpty];
+  List<Object?> get props => [
+    phase,
+    config,
+    plans,
+    overview,
+    charge,
+    failure,
+    restoreEmpty,
+  ];
 }
 
 /// Orquestra compra/restauração/consulta. "Sucesso" do cliente nunca é prova:
@@ -83,21 +102,25 @@ class PaymentsCubit extends Cubit<PaymentsState> {
     final config = (cfg as Success<PurchaseConfig>).data;
     final plans = await _repo.storePlans(config); // preços REAIS da loja
     final ov = await _repo.overview();
-    emit(state.copyWith(
-      phase: PayPhase.ready,
-      config: config,
-      plans: plans is Success<List<StorePlan>> ? plans.data : const [],
-      overview: ov is Success<SubscriptionOverview> ? ov.data : null,
-      charge: ov is Success<SubscriptionOverview> ? ov.data.pending : null,
-      clearCharge: ov is Success<SubscriptionOverview> && ov.data.pending == null,
-    ));
+    emit(
+      state.copyWith(
+        phase: PayPhase.ready,
+        config: config,
+        plans: plans is Success<List<StorePlan>> ? plans.data : const [],
+        overview: ov is Success<SubscriptionOverview> ? ov.data : null,
+        charge: ov is Success<SubscriptionOverview> ? ov.data.pending : null,
+        clearCharge:
+            ov is Success<SubscriptionOverview> && ov.data.pending == null,
+      ),
+    );
   }
 
   Future<void> buy(StorePlan plan) async {
     if (!state.canBuy(plan.offer.provider) || state.current != null) return;
     emit(state.copyWith(phase: PayPhase.purchasing));
     final r = await _repo.buy(plan);
-    if (r is Error<void>) emit(state.copyWith(phase: PayPhase.failed, failure: r.failure));
+    if (r is Error<void>)
+      emit(state.copyWith(phase: PayPhase.failed, failure: r.failure));
   }
 
   Future<void> restore() async {
@@ -137,7 +160,8 @@ class PaymentsCubit extends Cubit<PaymentsState> {
   Future<void> _refreshAccess() async {
     final ov = await _repo.overview();
     await _access.refresh(force: true);
-    if (!isClosed && ov is Success<SubscriptionOverview>) emit(state.copyWith(overview: ov.data));
+    if (!isClosed && ov is Success<SubscriptionOverview>)
+      emit(state.copyWith(overview: ov.data));
   }
 
   // ---- Web / Mercado Pago ----
@@ -150,10 +174,14 @@ class PaymentsCubit extends Cubit<PaymentsState> {
       case Success<PixCharge?>(:final data):
         emit(state.copyWith(phase: PayPhase.pending, charge: data));
       case Error<PixCharge?>(:final failure):
-        emit(state.copyWith(
-          phase: failure is AlreadySubscribedFailure ? PayPhase.conflict : PayPhase.failed,
-          failure: failure,
-        ));
+        emit(
+          state.copyWith(
+            phase: failure is AlreadySubscribedFailure
+                ? PayPhase.conflict
+                : PayPhase.failed,
+            failure: failure,
+          ),
+        );
     }
   }
 

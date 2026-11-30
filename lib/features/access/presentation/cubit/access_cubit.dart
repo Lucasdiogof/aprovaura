@@ -57,7 +57,15 @@ class AccessState extends Equatable {
   );
 
   @override
-  List<Object?> get props => [status, loading, failure, resolved, context, legalPending, signupPending];
+  List<Object?> get props => [
+    status,
+    loading,
+    failure,
+    resolved,
+    context,
+    legalPending,
+    signupPending,
+  ];
 }
 
 /// Estado central de papéis e acesso Premium e ÚNICO lugar que decide para
@@ -83,7 +91,10 @@ class AccessCubit extends Cubit<AccessState> {
 
   Future<void> refresh({bool force = false}) {
     final last = _last;
-    if (!force && state.resolved && last != null && _clock().difference(last) < _minGap) {
+    if (!force &&
+        state.resolved &&
+        last != null &&
+        _clock().difference(last) < _minGap) {
       return Future.value();
     }
     return _running ??= _run().whenComplete(() => _running = null);
@@ -97,7 +108,10 @@ class AccessCubit extends Cubit<AccessState> {
     if (result is Success<AccessStatus>) {
       final status = result.data;
       // O motivo só é buscado quando há bloqueio com conexão (online).
-      final ctx = status.isBlocked && !status.needsConnection && !status.fromOfflineGrant
+      final ctx =
+          status.isBlocked &&
+              !status.needsConnection &&
+              !status.fromOfflineGrant
           ? await _repository.loadContext()
           : const AccessContext();
       // Só o servidor pode criar a obrigação de novo aceite; depois de confirmada
@@ -105,15 +119,33 @@ class AccessCubit extends Cubit<AccessState> {
       var legal = state.legalPending;
       // Offline o repositório devolve a obrigação já confirmada antes (guardada por conta).
       legal = await _repository.loadPendingLegal() ?? legal;
-      final signup = await _repository.loadSignupPending() ?? state.signupPending;
+      final signup =
+          await _repository.loadSignupPending() ?? state.signupPending;
       if (isClosed) return;
-      emit(AccessState(status: status, resolved: true, context: ctx, legalPending: legal, signupPending: signup));
+      emit(
+        AccessState(
+          status: status,
+          resolved: true,
+          context: ctx,
+          legalPending: legal,
+          signupPending: signup,
+        ),
+      );
       _armExpiry(status);
     } else if (result is Error<AccessStatus>) {
       // Erro que não é falta de conexão (ex.: 5xx): mantém o último estado
       // conhecido. A decisão real é do servidor (o gate barra o conteúdo);
       // o app não inventa bloqueio por falha técnica.
-      emit(AccessState(status: state.status, resolved: true, failure: result.failure, context: state.context, legalPending: state.legalPending, signupPending: state.signupPending));
+      emit(
+        AccessState(
+          status: state.status,
+          resolved: true,
+          failure: result.failure,
+          context: state.context,
+          legalPending: state.legalPending,
+          signupPending: state.signupPending,
+        ),
+      );
     }
   }
 
@@ -122,11 +154,13 @@ class AccessCubit extends Cubit<AccessState> {
   /// aparece sozinho.
   void _armExpiry(AccessStatus status) {
     _expiry?.cancel();
-    if (!status.enforced || !status.allowed || status.isStaff && status.indefinite) return;
-    final ends = [
-      status.accessUntil,
-      status.authorizationExpiresAt,
-    ].whereType<DateTime>().fold<DateTime?>(null, (a, b) => a == null || b.isBefore(a) ? b : a);
+    if (!status.enforced ||
+        !status.allowed ||
+        status.isStaff && status.indefinite)
+      return;
+    final ends = [status.accessUntil, status.authorizationExpiresAt]
+        .whereType<DateTime>()
+        .fold<DateTime?>(null, (a, b) => a == null || b.isBefore(a) ? b : a);
     if (ends == null) return;
     var wait = ends.difference(_clock()) + const Duration(seconds: 2);
     if (wait < const Duration(seconds: 5)) wait = const Duration(seconds: 5);
@@ -150,13 +184,15 @@ class AccessCubit extends Cubit<AccessState> {
     if (!isClosed) emit(const AccessState());
   }
 
-  String get _platform =>
-      kIsWeb ? 'web' : (defaultTargetPlatform == TargetPlatform.iOS ? 'ios' : 'android');
+  String get _platform => kIsWeb
+      ? 'web'
+      : (defaultTargetPlatform == TargetPlatform.iOS ? 'ios' : 'android');
 
   /// O servidor pediu uma versão mais nova. Só orienta a UI: a proteção real
   /// é o gate do servidor (versões antigas publicadas não têm esta tela).
   bool get updateRequired =>
-      state.status.enforced && isVersionBelow(_version, state.status.minVersion[_platform]);
+      state.status.enforced &&
+      isVersionBelow(_version, state.status.minVersion[_platform]);
 
   /// Para onde o app deve estar. Ordem: versão → conexão → paywall.
   AccessGate get gate {

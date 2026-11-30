@@ -46,7 +46,9 @@ void main() {
     sl.registerSingleton<AuthRepository>(FakeAuthRepository());
     sl.registerLazySingleton<PartnersRepository>(FakePartnersRepository.new);
     SharedPreferences.setMockInitialValues({});
-    sl.registerSingleton<SharedPreferences>(await SharedPreferences.getInstance());
+    sl.registerSingleton<SharedPreferences>(
+      await SharedPreferences.getInstance(),
+    );
     auth = _MockAuthCubit();
     when(() => auth.state).thenReturn(const AuthInitial());
     when(

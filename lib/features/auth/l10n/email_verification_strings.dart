@@ -18,11 +18,8 @@ class EmailVerificationStrings {
     'Solo falta confirmar tu correo.',
   );
 
-  String get title => _t(
-    'Confirme seu e-mail',
-    'Confirm your email',
-    'Confirma tu correo',
-  );
+  String get title =>
+      _t('Confirme seu e-mail', 'Confirm your email', 'Confirma tu correo');
 
   String get description => _t(
     'Enviamos um código de 6 dígitos para:',
@@ -87,22 +84,34 @@ class EmailVerificationStrings {
     'Para corregir el correo, vuelve a registrarte.',
   );
 
-  String get backToSignIn =>
-      _t('Voltar para o login', 'Back to sign in', 'Volver al inicio de sesión');
-
-  String get verified => _t(
-    'E-mail confirmado!',
-    'Email confirmed!',
-    '¡Correo confirmado!',
+  String get backToSignIn => _t(
+    'Voltar para o login',
+    'Back to sign in',
+    'Volver al inicio de sesión',
   );
 
+  String get verified =>
+      _t('E-mail confirmado!', 'Email confirmed!', '¡Correo confirmado!');
+
   // --- legal line on sign-up ---
-  String get legalPrefix => _t('Li e concordo com a ', 'I have read and agree to the ', 'Leí y acepto la ');
-  String get legalPrefixPlural => _t('Li e concordo com os ', 'I have read and agree to the ', 'Leí y acepto los ');
+  String get legalPrefix => _t(
+    'Li e concordo com a ',
+    'I have read and agree to the ',
+    'Leí y acepto la ',
+  );
+  String get legalPrefixPlural => _t(
+    'Li e concordo com os ',
+    'I have read and agree to the ',
+    'Leí y acepto los ',
+  );
 
   String legalName(String kind) => switch (kind) {
     'terms' => _t('Termos de Uso', 'Terms of Use', 'Términos de Uso'),
-    _ => _t('Política de Privacidade', 'Privacy Policy', 'Política de Privacidad'),
+    _ => _t(
+      'Política de Privacidade',
+      'Privacy Policy',
+      'Política de Privacidad',
+    ),
   };
 
   String get legalRequired => _t(

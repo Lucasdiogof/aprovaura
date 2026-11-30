@@ -40,15 +40,20 @@ class _FakeAuthRepository implements AuthRepository {
   }) => throw UnimplementedError();
 
   @override
-  Future<Result<void>> verifySignupCode({required String email, required String code}) =>
+  Future<Result<void>> verifySignupCode({
+    required String email,
+    required String code,
+  }) => throw UnimplementedError();
+
+  @override
+  Future<Result<void>> resendSignupCode({required String email}) =>
       throw UnimplementedError();
 
   @override
-  Future<Result<void>> resendSignupCode({required String email}) => throw UnimplementedError();
-
-  @override
-  Future<Result<void>> discardUnconfirmedSignup({required String email, required String password}) =>
-      throw UnimplementedError();
+  Future<Result<void>> discardUnconfirmedSignup({
+    required String email,
+    required String password,
+  }) => throw UnimplementedError();
 
   @override
   Future<PublicAppConfig?> publicConfig() async => null;
@@ -121,8 +126,10 @@ class _FakeAuthRepository implements AuthRepository {
   Future<Result<void>> sendReauthenticationCode() => throw UnimplementedError();
 
   @override
-  Future<Result<void>> setPasswordWithCode({required String newPassword, required String code}) =>
-      throw UnimplementedError();
+  Future<Result<void>> setPasswordWithCode({
+    required String newPassword,
+    required String code,
+  }) => throw UnimplementedError();
 
   @override
   AppUser? get currentUser => null;
@@ -155,11 +162,16 @@ class _FakeXpRepository implements XpRepository {
 }
 
 void main() {
-  testWidgets('app opens on the login screen once the intro was seen', (tester) async {
+  testWidgets('app opens on the login screen once the intro was seen', (
+    tester,
+  ) async {
     // A apresentação animada (Etapa 03) só aparece na primeira abertura: aqui ela já foi vista.
     SharedPreferences.setMockInitialValues({'intro_seen_v1': true});
-    if (sl.isRegistered<SharedPreferences>()) await sl.unregister<SharedPreferences>();
-    sl.registerSingleton<SharedPreferences>(await SharedPreferences.getInstance());
+    if (sl.isRegistered<SharedPreferences>())
+      await sl.unregister<SharedPreferences>();
+    sl.registerSingleton<SharedPreferences>(
+      await SharedPreferences.getInstance(),
+    );
     if (!sl.isRegistered<ThemeCubit>()) {
       sl.registerLazySingleton<ThemeCubit>(ThemeCubit.new);
     }

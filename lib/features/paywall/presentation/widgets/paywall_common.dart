@@ -72,7 +72,10 @@ class PaywallFrame extends StatelessWidget {
             if (particles)
               Positioned.fill(
                 child: IgnorePointer(
-                  child: AuraParticles(style: particleStyle, count: particleCount),
+                  child: AuraParticles(
+                    style: particleStyle,
+                    count: particleCount,
+                  ),
                 ),
               ),
             SafeArea(
@@ -96,31 +99,31 @@ class PaywallFrame extends StatelessWidget {
                                 const SizedBox(height: AppSpacing.sm),
                               ],
                               if (showMascot) ...[
-                              Center(
-                                child: Stack(
-                                  alignment: Alignment.center,
-                                  clipBehavior: Clip.none,
-                                  children: [
-                                    // The halo may exceed the mascot's box
-                                    // without taking layout space.
-                                    Positioned.fill(
-                                      child: OverflowBox(
-                                        maxWidth: aurudoSize * 1.7,
-                                        maxHeight: aurudoSize * 1.7,
-                                        child: IntroGlow(
-                                          size: aurudoSize * 1.7,
-                                          opacity: 0.20,
+                                Center(
+                                  child: Stack(
+                                    alignment: Alignment.center,
+                                    clipBehavior: Clip.none,
+                                    children: [
+                                      // The halo may exceed the mascot's box
+                                      // without taking layout space.
+                                      Positioned.fill(
+                                        child: OverflowBox(
+                                          maxWidth: aurudoSize * 1.7,
+                                          maxHeight: aurudoSize * 1.7,
+                                          child: IntroGlow(
+                                            size: aurudoSize * 1.7,
+                                            opacity: 0.20,
+                                          ),
                                         ),
                                       ),
-                                    ),
-                                    AurudoIllustration(
-                                      pose: pose,
-                                      size: aurudoSize,
-                                    ),
-                                  ],
+                                      AurudoIllustration(
+                                        pose: pose,
+                                        size: aurudoSize,
+                                      ),
+                                    ],
+                                  ),
                                 ),
-                              ),
-                              const SizedBox(height: AppSpacing.xl),
+                                const SizedBox(height: AppSpacing.xl),
                               ] else
                                 const SizedBox(height: AppSpacing.lg),
                               ...children,
@@ -153,7 +156,9 @@ class PaywallFrame extends StatelessWidget {
                 right: 0,
                 child: SafeArea(
                   child: IconButton(
-                    tooltip: MaterialLocalizations.of(context).closeButtonTooltip,
+                    tooltip: MaterialLocalizations.of(
+                      context,
+                    ).closeButtonTooltip,
                     icon: const Icon(Icons.close),
                     onPressed: onClose,
                   ),
@@ -190,7 +195,11 @@ class PaywallHeading extends StatelessWidget {
         Text(
           body,
           textAlign: TextAlign.center,
-          style: TextStyle(fontSize: 15, height: 1.4, color: context.colors.textSecondary),
+          style: TextStyle(
+            fontSize: 15,
+            height: 1.4,
+            color: context.colors.textSecondary,
+          ),
         ),
       ],
     );
@@ -199,7 +208,8 @@ class PaywallHeading extends StatelessWidget {
 
 /// "Restam 2 dias e 5 h" / "Restam 3 h 20 min" / "Restam 12 min".
 String remainingLabel(PortalStrings t, Duration d) {
-  if (d.isNegative || d == Duration.zero) return t('menos de 1 min', 'less than 1 min', 'menos de 1 min');
+  if (d.isNegative || d == Duration.zero)
+    return t('menos de 1 min', 'less than 1 min', 'menos de 1 min');
   final days = d.inDays;
   final hours = d.inHours % 24;
   final minutes = d.inMinutes % 60;
@@ -211,7 +221,11 @@ String remainingLabel(PortalStrings t, Duration d) {
 String providerName(PortalStrings t, PayProvider p) => switch (p) {
   PayProvider.apple => 'Apple',
   PayProvider.google => 'Google Play',
-  PayProvider.mercadopago => t('Mercado Pago (Web)', 'Mercado Pago (Web)', 'Mercado Pago (Web)'),
+  PayProvider.mercadopago => t(
+    'Mercado Pago (Web)',
+    'Mercado Pago (Web)',
+    'Mercado Pago (Web)',
+  ),
 };
 
 /// Como gerenciar uma assinatura, respeitando a regra da plataforma atual:
@@ -228,36 +242,63 @@ ManageInfo manageFor(PortalStrings t, SubscriptionInfo sub, PayProvider here) {
     case PayProvider.apple:
       return here == PayProvider.apple
           ? ManageInfo(
-              t('Gerencie ou cancele nos ajustes da Apple.', 'Manage or cancel in your Apple settings.',
-                  'Gestiona o cancela en los ajustes de Apple.'),
+              t(
+                'Gerencie ou cancele nos ajustes da Apple.',
+                'Manage or cancel in your Apple settings.',
+                'Gestiona o cancela en los ajustes de Apple.',
+              ),
               url: 'https://apps.apple.com/account/subscriptions',
             )
-          : ManageInfo(t('Assinatura feita pela Apple: gerencie em Ajustes > ID Apple > Assinaturas, em um aparelho Apple.',
-              'Subscribed through Apple: manage it in Settings > Apple ID > Subscriptions on an Apple device.',
-              'Suscripción hecha con Apple: gestiónala en Ajustes > ID de Apple > Suscripciones en un dispositivo Apple.'));
+          : ManageInfo(
+              t(
+                'Assinatura feita pela Apple: gerencie em Ajustes > ID Apple > Assinaturas, em um aparelho Apple.',
+                'Subscribed through Apple: manage it in Settings > Apple ID > Subscriptions on an Apple device.',
+                'Suscripción hecha con Apple: gestiónala en Ajustes > ID de Apple > Suscripciones en un dispositivo Apple.',
+              ),
+            );
     case PayProvider.google:
       return here == PayProvider.google || kIsWeb
           ? ManageInfo(
-              t('Gerencie ou cancele no Google Play.', 'Manage or cancel in Google Play.',
-                  'Gestiona o cancela en Google Play.'),
+              t(
+                'Gerencie ou cancele no Google Play.',
+                'Manage or cancel in Google Play.',
+                'Gestiona o cancela en Google Play.',
+              ),
               url: 'https://play.google.com/store/account/subscriptions',
             )
-          : ManageInfo(t('Assinatura feita pelo Google Play: gerencie em uma conta Google, no Google Play.',
-              'Subscribed through Google Play: manage it with your Google account in Google Play.',
-              'Suscripción hecha con Google Play: gestiónala con tu cuenta de Google en Google Play.'));
+          : ManageInfo(
+              t(
+                'Assinatura feita pelo Google Play: gerencie em uma conta Google, no Google Play.',
+                'Subscribed through Google Play: manage it with your Google account in Google Play.',
+                'Suscripción hecha con Google Play: gestiónala con tu cuenta de Google en Google Play.',
+              ),
+            );
     case PayProvider.mercadopago:
-      return ManageInfo(here == PayProvider.mercadopago
-          ? t('Gerencie nesta tela.', 'Manage it on this screen.', 'Gestiónala en esta pantalla.')
-          : t('Assinatura feita pela Web: gerencie em aprovaura.lucksrei.com, na sua conta.',
-              'Subscribed on the Web: manage it at aprovaura.lucksrei.com with your account.',
-              'Suscripción hecha en la Web: gestiónala en aprovaura.lucksrei.com con tu cuenta.'));
+      return ManageInfo(
+        here == PayProvider.mercadopago
+            ? t(
+                'Gerencie nesta tela.',
+                'Manage it on this screen.',
+                'Gestiónala en esta pantalla.',
+              )
+            : t(
+                'Assinatura feita pela Web: gerencie em aprovaura.lucksrei.com, na sua conta.',
+                'Subscribed on the Web: manage it at aprovaura.lucksrei.com with your account.',
+                'Suscripción hecha en la Web: gestiónala en aprovaura.lucksrei.com con tu cuenta.',
+              ),
+      );
   }
 }
 
 /// Operações essenciais da conta que o bloqueio NUNCA tira: termos,
 /// privacidade, excluir conta, sair e trocar de conta.
 class AccountFooter extends StatefulWidget {
-  const AccountFooter({this.showDelete = true, this.showSignOut = true, this.showLegal = true, super.key});
+  const AccountFooter({
+    this.showDelete = true,
+    this.showSignOut = true,
+    this.showLegal = true,
+    super.key,
+  });
   final bool showDelete;
 
   /// Política de privacidade e Termos de uso.
@@ -288,7 +329,10 @@ class _AccountFooterState extends State<AccountFooter> {
       final loading = context.read<AppBlockingLoadingCubit>();
       final auth = context.read<AuthCubit>();
       try {
-        await loading.run(auth.signOut, message: t('Saindo…', 'Signing out…', 'Saliendo…'));
+        await loading.run(
+          auth.signOut,
+          message: t('Saindo…', 'Signing out…', 'Saliendo…'),
+        );
       } catch (_) {}
       if (context.mounted) context.go('/login');
     }
@@ -303,29 +347,47 @@ class _AccountFooterState extends State<AccountFooter> {
           alignment: WrapAlignment.center,
           children: [
             if (widget.showLegal)
-            TextButton(
-              style: style,
-              onPressed: () => openExternalLink(context, AppInfo.privacyPolicyUrl),
-              child: Text(t('Política de privacidade', 'Privacy policy', 'Política de privacidad')),
-            ),
+              TextButton(
+                style: style,
+                onPressed: () =>
+                    openExternalLink(context, AppInfo.privacyPolicyUrl),
+                child: Text(
+                  t(
+                    'Política de privacidade',
+                    'Privacy policy',
+                    'Política de privacidad',
+                  ),
+                ),
+              ),
             if (widget.showLegal)
-            FutureBuilder(
-              future: _config,
-              builder: (context, snap) {
-                final terms = snap.data?.legal.where((d) => d.kind == 'terms');
-                if (terms == null || terms.isEmpty) return const SizedBox.shrink();
-                return TextButton(
-                  style: style,
-                  onPressed: () => openExternalLink(context, terms.first.url),
-                  child: Text(t('Termos de uso', 'Terms of use', 'Términos de uso')),
-                );
-              },
-            ),
+              FutureBuilder(
+                future: _config,
+                builder: (context, snap) {
+                  final terms = snap.data?.legal.where(
+                    (d) => d.kind == 'terms',
+                  );
+                  if (terms == null || terms.isEmpty)
+                    return const SizedBox.shrink();
+                  return TextButton(
+                    style: style,
+                    onPressed: () => openExternalLink(context, terms.first.url),
+                    child: Text(
+                      t('Termos de uso', 'Terms of use', 'Términos de uso'),
+                    ),
+                  );
+                },
+              ),
             if (widget.showSignOut)
               TextButton(
                 style: style,
                 onPressed: signOut,
-                child: Text(t('Sair / trocar de conta', 'Sign out / switch account', 'Salir / cambiar de cuenta')),
+                child: Text(
+                  t(
+                    'Sair / trocar de conta',
+                    'Sign out / switch account',
+                    'Salir / cambiar de cuenta',
+                  ),
+                ),
               ),
           ],
         ),
@@ -337,7 +399,12 @@ class _AccountFooterState extends State<AccountFooter> {
 
 /// Cartão básico do paywall (superfície do tema, borda, raio do design system).
 class PaywallCard extends StatelessWidget {
-  const PaywallCard({required this.child, this.highlighted = false, this.onTap, super.key});
+  const PaywallCard({
+    required this.child,
+    this.highlighted = false,
+    this.onTap,
+    super.key,
+  });
   final Widget child;
   final bool highlighted;
   final VoidCallback? onTap;
@@ -346,15 +413,23 @@ class PaywallCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = context.colors;
     return Material(
-      color: highlighted ? Color.alphaBlend(c.primary.withValues(alpha: 0.08), c.surface) : c.surface,
+      color: highlighted
+          ? Color.alphaBlend(c.primary.withValues(alpha: 0.08), c.surface)
+          : c.surface,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(AppRadius.lg),
-        side: BorderSide(color: highlighted ? c.primary : c.border, width: highlighted ? 2 : 1),
+        side: BorderSide(
+          color: highlighted ? c.primary : c.border,
+          width: highlighted ? 2 : 1,
+        ),
       ),
       child: InkWell(
         borderRadius: BorderRadius.circular(AppRadius.lg),
         onTap: onTap,
-        child: Padding(padding: const EdgeInsets.all(AppSpacing.lg), child: child),
+        child: Padding(
+          padding: const EdgeInsets.all(AppSpacing.lg),
+          child: child,
+        ),
       ),
     );
   }
@@ -380,7 +455,9 @@ class PaywallLoading extends StatelessWidget {
                 right: 0,
                 child: SafeArea(
                   child: IconButton(
-                    tooltip: MaterialLocalizations.of(context).closeButtonTooltip,
+                    tooltip: MaterialLocalizations.of(
+                      context,
+                    ).closeButtonTooltip,
                     icon: const Icon(Icons.close),
                     onPressed: onClose,
                   ),

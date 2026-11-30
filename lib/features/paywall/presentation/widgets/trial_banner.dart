@@ -35,14 +35,22 @@ class TrialSummaryCard extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  t('Experiência Premium · restam ${remainingLabel(t, remaining)}',
-                      'Premium experience · ${remainingLabel(t, remaining)} left',
-                      'Experiencia Premium · quedan ${remainingLabel(t, remaining)}'),
-                  style: TextStyle(fontWeight: FontWeight.w700, color: c.textPrimary),
+                  t(
+                    'Experiência Premium · restam ${remainingLabel(t, remaining)}',
+                    'Premium experience · ${remainingLabel(t, remaining)} left',
+                    'Experiencia Premium · quedan ${remainingLabel(t, remaining)}',
+                  ),
+                  style: TextStyle(
+                    fontWeight: FontWeight.w700,
+                    color: c.textPrimary,
+                  ),
                 ),
                 Text(
-                  t('Termina em ${t.dateTime(until)}', 'Ends on ${t.dateTime(until)}',
-                      'Termina el ${t.dateTime(until)}'),
+                  t(
+                    'Termina em ${t.dateTime(until)}',
+                    'Ends on ${t.dateTime(until)}',
+                    'Termina el ${t.dateTime(until)}',
+                  ),
                   style: TextStyle(fontSize: 12, color: c.textSecondary),
                 ),
               ],

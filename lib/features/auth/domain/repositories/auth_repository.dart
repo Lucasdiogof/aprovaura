@@ -127,5 +127,8 @@ abstract class AuthRepository {
   Future<Result<void>> sendReauthenticationCode();
 
   /// Define a senha da conta JÁ logada (mesmo user.id, mesma conta), com o código da reautenticação.
-  Future<Result<void>> setPasswordWithCode({required String newPassword, required String code});
+  Future<Result<void>> setPasswordWithCode({
+    required String newPassword,
+    required String code,
+  });
 }

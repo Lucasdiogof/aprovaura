@@ -144,15 +144,25 @@ class AccessRepositoryImpl implements AccessRepository {
     final uid = _client.auth.currentUser?.id;
     if (uid == null) return null;
     try {
-      final raw = await _client.rpc<dynamic>('get_legal_status').withRequestTimeout();
+      final raw = await _client
+          .rpc<dynamic>('get_legal_status')
+          .withRequestTimeout();
       final list = (raw as List? ?? const [])
           .whereType<Map<String, dynamic>>()
           .where((d) => d['accepted'] != true && d['requires_reaccept'] == true)
-          .map((d) => PendingLegal(kind: '${d['kind']}', version: '${d['version']}', url: d['url'] as String?))
+          .map(
+            (d) => PendingLegal(
+              kind: '${d['kind']}',
+              version: '${d['version']}',
+              url: d['url'] as String?,
+            ),
+          )
           .toList();
       await _prefs.setString(
         _legalKey(uid),
-        jsonEncode([for (final d in list) {'k': d.kind, 'v': d.version, 'u': d.url}]),
+        jsonEncode([
+          for (final d in list) {'k': d.kind, 'v': d.version, 'u': d.url},
+        ]),
       );
       return list;
     } catch (_) {
@@ -160,8 +170,13 @@ class AccessRepositoryImpl implements AccessRepository {
       if (cached == null) return null;
       try {
         return [
-          for (final e in (jsonDecode(cached) as List).whereType<Map<String, dynamic>>())
-            PendingLegal(kind: '${e['k']}', version: '${e['v']}', url: e['u'] as String?),
+          for (final e
+              in (jsonDecode(cached) as List).whereType<Map<String, dynamic>>())
+            PendingLegal(
+              kind: '${e['k']}',
+              version: '${e['v']}',
+              url: e['u'] as String?,
+            ),
         ];
       } catch (_) {
         return null;
@@ -176,7 +191,9 @@ class AccessRepositoryImpl implements AccessRepository {
     final uid = _client.auth.currentUser?.id;
     if (uid == null) return null;
     try {
-      final raw = await _client.rpc<dynamic>('get_social_signup').withRequestTimeout();
+      final raw = await _client
+          .rpc<dynamic>('get_social_signup')
+          .withRequestTimeout();
       final pending = raw is Map && raw['pending'] == true;
       await _prefs.setBool(_signupKey(uid), pending);
       return pending;
@@ -191,8 +208,14 @@ class AccessRepositoryImpl implements AccessRepository {
     try {
       for (final d in docs) {
         await _client
-            .rpc<dynamic>('record_legal_acceptance',
-                params: {'p_kind': d.kind, 'p_version': d.version, 'p_platform': platform})
+            .rpc<dynamic>(
+              'record_legal_acceptance',
+              params: {
+                'p_kind': d.kind,
+                'p_version': d.version,
+                'p_platform': platform,
+              },
+            )
             .withRequestTimeout();
       }
       return true;

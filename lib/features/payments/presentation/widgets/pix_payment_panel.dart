@@ -39,7 +39,10 @@ class _PixPaymentPanelState extends State<PixPaymentPanel> {
   @override
   void initState() {
     super.initState();
-    _tick = Timer.periodic(const Duration(seconds: 1), (_) => mounted ? setState(() {}) : null);
+    _tick = Timer.periodic(
+      const Duration(seconds: 1),
+      (_) => mounted ? setState(() {}) : null,
+    );
     _schedule();
   }
 
@@ -58,7 +61,11 @@ class _PixPaymentPanelState extends State<PixPaymentPanel> {
     if (_busy) return;
     setState(() => _busy = true);
     final st = await widget.onCheck();
-    if (mounted) setState(() { _busy = false; _status = st; });
+    if (mounted)
+      setState(() {
+        _busy = false;
+        _status = st;
+      });
   }
 
   @override
@@ -82,42 +89,85 @@ class _PixPaymentPanelState extends State<PixPaymentPanel> {
     final c = widget.charge;
     final expired = c.expired || _status == 'expired';
     final days = c.plan == PayPlan.annual ? 365 : 30;
-    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-      Text('${widget.planName} · ${widget.priceLabel}', style: Theme.of(context).textTheme.titleMedium),
-      Text(t('Acesso por $days dias. Pix avulso: não renova sozinho.',
-          'Access for $days days. One-time Pix: it does not renew by itself.',
-          'Acceso por $days días. Pix único: no se renueva solo.')),
-      const SizedBox(height: 12),
-      if (_status == 'approved')
-        Text(t('Pagamento confirmado!', 'Payment confirmed!', '¡Pago confirmado!'))
-      else if (expired) ...[
-        Text(t('Este Pix expirou.', 'This Pix has expired.', 'Este Pix expiró.')),
-        if (widget.onNewCharge != null)
-          FilledButton(onPressed: widget.onNewCharge, child: Text(t('Gerar novo Pix', 'Generate new Pix', 'Generar nuevo Pix'))),
-      ] else ...[
-        if (c.qrBase64 != null)
-          Center(child: Image.memory(base64Decode(c.qrBase64!), width: 200, height: 200)),
-        const SizedBox(height: 8),
-        SelectableText(c.qrCode ?? '', maxLines: 3),
-        OutlinedButton.icon(
-          icon: const Icon(Icons.copy),
-          label: Text(t('Copiar código Pix', 'Copy Pix code', 'Copiar código Pix')),
-          onPressed: () async {
-            await Clipboard.setData(ClipboardData(text: c.qrCode ?? ''));
-            if (context.mounted) {
-              ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(t('Código copiado', 'Code copied', 'Código copiado'))));
-            }
-          },
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Text(
+          '${widget.planName} · ${widget.priceLabel}',
+          style: Theme.of(context).textTheme.titleMedium,
         ),
-        const SizedBox(height: 8),
-        Text(t('Aguardando pagamento · expira em ${_remaining()}',
-            'Waiting for payment · expires in ${_remaining()}',
-            'Esperando el pago · expira en ${_remaining()}')),
-        TextButton(
-          onPressed: _busy ? null : _check,
-          child: Text(t('Verificar pagamento', 'Check payment', 'Verificar pago')),
+        Text(
+          t(
+            'Acesso por $days dias. Pix avulso: não renova sozinho.',
+            'Access for $days days. One-time Pix: it does not renew by itself.',
+            'Acceso por $days días. Pix único: no se renueva solo.',
+          ),
         ),
+        const SizedBox(height: 12),
+        if (_status == 'approved')
+          Text(
+            t(
+              'Pagamento confirmado!',
+              'Payment confirmed!',
+              '¡Pago confirmado!',
+            ),
+          )
+        else if (expired) ...[
+          Text(
+            t('Este Pix expirou.', 'This Pix has expired.', 'Este Pix expiró.'),
+          ),
+          if (widget.onNewCharge != null)
+            FilledButton(
+              onPressed: widget.onNewCharge,
+              child: Text(
+                t('Gerar novo Pix', 'Generate new Pix', 'Generar nuevo Pix'),
+              ),
+            ),
+        ] else ...[
+          if (c.qrBase64 != null)
+            Center(
+              child: Image.memory(
+                base64Decode(c.qrBase64!),
+                width: 200,
+                height: 200,
+              ),
+            ),
+          const SizedBox(height: 8),
+          SelectableText(c.qrCode ?? '', maxLines: 3),
+          OutlinedButton.icon(
+            icon: const Icon(Icons.copy),
+            label: Text(
+              t('Copiar código Pix', 'Copy Pix code', 'Copiar código Pix'),
+            ),
+            onPressed: () async {
+              await Clipboard.setData(ClipboardData(text: c.qrCode ?? ''));
+              if (context.mounted) {
+                ScaffoldMessenger.of(context).showSnackBar(
+                  SnackBar(
+                    content: Text(
+                      t('Código copiado', 'Code copied', 'Código copiado'),
+                    ),
+                  ),
+                );
+              }
+            },
+          ),
+          const SizedBox(height: 8),
+          Text(
+            t(
+              'Aguardando pagamento · expira em ${_remaining()}',
+              'Waiting for payment · expires in ${_remaining()}',
+              'Esperando el pago · expira en ${_remaining()}',
+            ),
+          ),
+          TextButton(
+            onPressed: _busy ? null : _check,
+            child: Text(
+              t('Verificar pagamento', 'Check payment', 'Verificar pago'),
+            ),
+          ),
+        ],
       ],
-    ]);
+    );
   }
 }

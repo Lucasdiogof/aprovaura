@@ -37,11 +37,7 @@ class PartnersRepositoryImpl implements PartnersRepository {
       final rows = await _client
           .rpc<List<dynamic>>(
             'search_active_partners',
-            params: {
-              'p_query': ?query,
-              'p_limit': limit,
-              'p_offset': offset,
-            },
+            params: {'p_query': ?query, 'p_limit': limit, 'p_offset': offset},
           )
           .withRequestTimeout();
       return Success([

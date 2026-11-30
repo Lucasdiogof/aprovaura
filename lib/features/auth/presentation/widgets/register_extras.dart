@@ -51,12 +51,19 @@ class RegisterExtras extends StatelessWidget {
             if (alwaysShowReferral && s.anyPartner != true) ...[
               Text(
                 strings.referralLabel,
-                style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: palette.label),
+                style: TextStyle(
+                  fontSize: 13,
+                  fontWeight: FontWeight.w600,
+                  color: palette.label,
+                ),
               ),
               const SizedBox(height: 6),
               Container(
                 width: double.infinity,
-                padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 14,
+                  vertical: 14,
+                ),
                 decoration: BoxDecoration(
                   border: Border.all(color: palette.cardBorder),
                   borderRadius: BorderRadius.circular(12),
@@ -72,7 +79,10 @@ class RegisterExtras extends StatelessWidget {
                     ),
                     // Erro de conexão NÃO é "lista vazia": oferece tentar de novo.
                     if (s.anyPartner == null && s.failed)
-                      TextButton(onPressed: picker.load, child: Text(strings.retry)),
+                      TextButton(
+                        onPressed: picker.load,
+                        child: Text(strings.retry),
+                      ),
                   ],
                 ),
               ),
@@ -140,10 +150,7 @@ class RegisterExtras extends StatelessWidget {
                   color: Theme.of(context).colorScheme.error,
                 ),
               ),
-              TextButton(
-                onPressed: onRetryLegal,
-                child: Text(strings.retry),
-              ),
+              TextButton(onPressed: onRetryLegal, child: Text(strings.retry)),
             ],
             if (legalDocs.isNotEmpty) ...[
               Row(

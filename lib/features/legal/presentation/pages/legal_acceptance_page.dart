@@ -43,13 +43,21 @@ class _LegalAcceptancePageState extends State<LegalAcceptancePage> {
     final docs = context.watch<AccessCubit>().state.legalPending;
     final names = {
       'terms': t('Termos de uso', 'Terms of use', 'Términos de uso'),
-      'privacy': t('Política de privacidade', 'Privacy policy', 'Política de privacidad'),
+      'privacy': t(
+        'Política de privacidade',
+        'Privacy policy',
+        'Política de privacidad',
+      ),
     };
     return PaywallFrame(
       pose: AurudoPose.thinking,
       children: [
         PaywallHeading(
-          title: t('Atualizamos nossos documentos', 'We updated our documents', 'Actualizamos nuestros documentos'),
+          title: t(
+            'Atualizamos nossos documentos',
+            'We updated our documents',
+            'Actualizamos nuestros documentos',
+          ),
           body: t(
             'Leia as novas versões e confirme para continuar. Seu progresso está guardado e você pode sair ou excluir sua conta a qualquer momento.',
             'Read the new versions and confirm to continue. Your progress is safe and you can sign out or delete your account at any time.',
@@ -64,19 +72,28 @@ class _LegalAcceptancePageState extends State<LegalAcceptancePage> {
               child: Text('${names[d.kind] ?? d.kind} · ${d.version}'),
             )
           else
-            Text('${names[d.kind] ?? d.kind} · ${d.version}', textAlign: TextAlign.center),
+            Text(
+              '${names[d.kind] ?? d.kind} · ${d.version}',
+              textAlign: TextAlign.center,
+            ),
         const SizedBox(height: AppSpacing.xxl),
         AppButton(
-          label: t('Li e aceito', 'I have read and accept', 'He leído y acepto'),
+          label: t(
+            'Li e aceito',
+            'I have read and accept',
+            'He leído y acepto',
+          ),
           isLoading: _busy,
           onPressed: _busy ? null : _accept,
         ),
         if (_failed) ...[
           const SizedBox(height: AppSpacing.md),
           Text(
-            t('Não foi possível registrar agora. Verifique a conexão e tente de novo.',
-                'Could not save right now. Check your connection and try again.',
-                'No se pudo registrar ahora. Revisa la conexión e inténtalo de nuevo.'),
+            t(
+              'Não foi possível registrar agora. Verifique a conexão e tente de novo.',
+              'Could not save right now. Check your connection and try again.',
+              'No se pudo registrar ahora. Revisa la conexión e inténtalo de nuevo.',
+            ),
             textAlign: TextAlign.center,
           ),
         ],

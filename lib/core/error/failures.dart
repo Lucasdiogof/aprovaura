@@ -128,9 +128,12 @@ class PremiumRequiredFailure extends Failure {
     : super(message ?? _defaultMessage());
 
   static String _defaultMessage() => switch (_currentLanguage()) {
-    AppLanguage.portuguese => 'Esta função requer uma assinatura Premium ativa.',
-    AppLanguage.english => 'This feature requires an active Premium subscription.',
-    AppLanguage.spanish => 'Esta función requiere una suscripción Premium activa.',
+    AppLanguage.portuguese =>
+      'Esta função requer uma assinatura Premium ativa.',
+    AppLanguage.english =>
+      'This feature requires an active Premium subscription.',
+    AppLanguage.spanish =>
+      'Esta función requiere una suscripción Premium activa.',
   };
 }
 

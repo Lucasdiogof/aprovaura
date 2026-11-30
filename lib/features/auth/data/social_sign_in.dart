@@ -108,7 +108,10 @@ class SocialSignIn {
         idToken: idToken,
         nonce: nonce.raw,
       );
-      await storeAppleToken(client: 'native', code: credential.authorizationCode);
+      await storeAppleToken(
+        client: 'native',
+        code: credential.authorizationCode,
+      );
       // A Apple só entrega o nome na PRIMEIRA autorização: guarda agora ou nunca.
       final given = credential.givenName, family = credential.familyName;
       final full = [

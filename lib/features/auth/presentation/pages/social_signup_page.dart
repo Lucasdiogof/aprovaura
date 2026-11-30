@@ -42,9 +42,13 @@ class SocialSignupPage extends StatefulWidget {
 }
 
 class _SocialSignupPageState extends State<SocialSignupPage> {
-  late final _name = TextEditingController(text: sl<AuthRepository>().suggestedDisplayName ?? '');
+  late final _name = TextEditingController(
+    text: sl<AuthRepository>().suggestedDisplayName ?? '',
+  );
   final _username = TextEditingController();
-  late final _check = UsernameCheckCubit(isAvailable: (u) => sl<ProfileRepository>().isUsernameAvailable(u));
+  late final _check = UsernameCheckCubit(
+    isAvailable: (u) => sl<ProfileRepository>().isUsernameAvailable(u),
+  );
   final _picker = PartnerPickerCubit(sl<PartnersRepository>());
   late final StreamSubscription<UsernameCheckState> _sub;
   List<LegalDocument> _docs = const [];
@@ -112,12 +116,16 @@ class _SocialSignupPageState extends State<SocialSignupPage> {
   Future<void> _suggestUsername() async {
     final auth = sl<AuthRepository>();
     final email = auth.currentUser?.email ?? '';
-    final seed = (auth.suggestedDisplayName ?? '').isNotEmpty ? auth.suggestedDisplayName! : email.split('@').first;
+    final seed = (auth.suggestedDisplayName ?? '').isNotEmpty
+        ? auth.suggestedDisplayName!
+        : email.split('@').first;
     final base = suggestUsernameBase(seed);
     final profiles = sl<ProfileRepository>();
     final rnd = Random();
     for (var i = 0; i < 6; i++) {
-      final candidate = i == 0 ? base : '${base.substring(0, min(base.length, 16))}${10 + rnd.nextInt(990)}';
+      final candidate = i == 0
+          ? base
+          : '${base.substring(0, min(base.length, 16))}${10 + rnd.nextInt(990)}';
       final free = await profiles.isUsernameAvailable(candidate);
       if (!mounted || _username.text.isNotEmpty) return;
       if (free case Success(data: true)) {
@@ -127,7 +135,8 @@ class _SocialSignupPageState extends State<SocialSignupPage> {
     }
   }
 
-  bool get _legalOk => !_legalLoading && !_legalFailed && (_docs.isEmpty || _legalAccepted);
+  bool get _legalOk =>
+      !_legalLoading && !_legalFailed && (_docs.isEmpty || _legalAccepted);
   bool get _canSubmit =>
       !_saving &&
       _name.text.trim().isNotEmpty &&
@@ -159,7 +168,10 @@ class _SocialSignupPageState extends State<SocialSignupPage> {
         _check.markTaken(_username.text.trim());
       case Error(:final failure):
         setState(() => _saving = false);
-        await AppInfoBottomSheet.showError(context, description: failure.message);
+        await AppInfoBottomSheet.showError(
+          context,
+          description: failure.message,
+        );
     }
   }
 
@@ -185,7 +197,11 @@ class _SocialSignupPageState extends State<SocialSignupPage> {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   Text(
-                    pick('Complete seu cadastro', 'Finish your sign-up', 'Completa tu registro'),
+                    pick(
+                      'Complete seu cadastro',
+                      'Finish your sign-up',
+                      'Completa tu registro',
+                    ),
                     style: Theme.of(context).textTheme.headlineSmall?.copyWith(
                       fontWeight: FontWeight.w700,
                       color: context.colors.textPrimary,
@@ -205,7 +221,9 @@ class _SocialSignupPageState extends State<SocialSignupPage> {
                     controller: _name,
                     prefixIcon: Icons.person_outline,
                     hintText: p.nameHint,
-                    errorText: _submitted && _name.text.trim().isEmpty ? p.nameHint : null,
+                    errorText: _submitted && _name.text.trim().isEmpty
+                        ? p.nameHint
+                        : null,
                   ),
                   const SizedBox(height: 16),
                   AppTextField(
@@ -215,7 +233,11 @@ class _SocialSignupPageState extends State<SocialSignupPage> {
                     autofillHints: const [AutofillHints.username],
                     errorText: _username.text.isEmpty
                         ? (_submitted ? p.usernameHint : null)
-                        : u.errorFor(_username.text, _check.state, submitted: true),
+                        : u.errorFor(
+                            _username.text,
+                            _check.state,
+                            submitted: true,
+                          ),
                     suffixIcon: UsernameStatusIndicator(
                       check: _check.state,
                       value: _username.text,
@@ -236,13 +258,19 @@ class _SocialSignupPageState extends State<SocialSignupPage> {
                   ),
                   const SizedBox(height: 24),
                   AppButton(
-                    label: pick('Concluir cadastro', 'Finish sign-up', 'Terminar registro'),
+                    label: pick(
+                      'Concluir cadastro',
+                      'Finish sign-up',
+                      'Terminar registro',
+                    ),
                     isLoading: _saving,
                     onPressed: _saving ? null : _save,
                   ),
                   const SizedBox(height: 8),
                   TextButton(
-                    onPressed: _saving ? null : () => unawaited(sl<AuthRepository>().signOut()),
+                    onPressed: _saving
+                        ? null
+                        : () => unawaited(sl<AuthRepository>().signOut()),
                     child: Text(pick('Sair', 'Sign out', 'Salir')),
                   ),
                 ],
@@ -266,9 +294,13 @@ String suggestUsernameBase(String seed) {
     final i = from.indexOf(ch);
     buffer.write(i >= 0 ? to[i] : ch);
   }
-  var out = buffer.toString().replaceAll(RegExp(r'[^a-z0-9._]+'), '.').replaceAll(RegExp(r'\.{2,}'), '.');
+  var out = buffer
+      .toString()
+      .replaceAll(RegExp(r'[^a-z0-9._]+'), '.')
+      .replaceAll(RegExp(r'\.{2,}'), '.');
   out = out.replaceAll(RegExp(r'^\.+|\.+$'), '');
-  if (out.length > 16) out = out.substring(0, 16).replaceAll(RegExp(r'\.+$'), '');
+  if (out.length > 16)
+    out = out.substring(0, 16).replaceAll(RegExp(r'\.+$'), '');
   while (out.length < 3) {
     out += '${Random().nextInt(10)}';
   }

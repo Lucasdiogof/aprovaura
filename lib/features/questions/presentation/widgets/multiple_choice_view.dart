@@ -430,35 +430,35 @@ class _FinishedViewState extends State<_FinishedView> {
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 480),
           child: AurudoReactionStage(
-        reaction: reaction,
-        instant: _instant,
-        headline: _FinishedHeadline(
-          strings: strings,
-          type: reaction.type,
-          tier: tier,
-          totalCount: widget.totalCount,
-          isCorrectionMode: widget.isCorrectionMode,
-        ),
-        content: _ResultStatsCard(
-          correctCount: widget.correctCount,
-          totalCount: widget.totalCount,
-          percent: (fraction * 100).round(),
-          xpEarned: xpEarned,
-          showXp: widget.awardsRewards,
-          strings: strings,
-        ),
-        stats: reaction.secondary.isEmpty
-            ? null
-            : _SecondaryBadgesRow(
-                achievements: reaction.secondary,
-                strings: strings,
-              ),
-        cta: _FinishedCtas(
-          strings: strings,
-          tier: tier,
-          isCorrectionMode: widget.isCorrectionMode,
-        ),
-      ),
+            reaction: reaction,
+            instant: _instant,
+            headline: _FinishedHeadline(
+              strings: strings,
+              type: reaction.type,
+              tier: tier,
+              totalCount: widget.totalCount,
+              isCorrectionMode: widget.isCorrectionMode,
+            ),
+            content: _ResultStatsCard(
+              correctCount: widget.correctCount,
+              totalCount: widget.totalCount,
+              percent: (fraction * 100).round(),
+              xpEarned: xpEarned,
+              showXp: widget.awardsRewards,
+              strings: strings,
+            ),
+            stats: reaction.secondary.isEmpty
+                ? null
+                : _SecondaryBadgesRow(
+                    achievements: reaction.secondary,
+                    strings: strings,
+                  ),
+            cta: _FinishedCtas(
+              strings: strings,
+              tier: tier,
+              isCorrectionMode: widget.isCorrectionMode,
+            ),
+          ),
         ),
       ),
     );

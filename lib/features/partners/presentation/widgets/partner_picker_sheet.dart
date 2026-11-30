@@ -76,7 +76,8 @@ class _PickerBodyState extends State<_PickerBody> {
               ListTile(
                 leading: const Icon(Icons.person_off_outlined),
                 title: Text(t.referralNone),
-                onTap: () => Navigator.of(context).pop(PartnerPickerResult.none),
+                onTap: () =>
+                    Navigator.of(context).pop(PartnerPickerResult.none),
               ),
             Expanded(
               child: BlocBuilder<PartnerPickerCubit, PartnerPickerState>(
@@ -110,9 +111,8 @@ class _PickerBodyState extends State<_PickerBody> {
                         trailing: s.selected?.id == p.id
                             ? const Icon(Icons.check_rounded)
                             : null,
-                        onTap: () => Navigator.of(
-                          context,
-                        ).pop(PartnerPickerResult(p)),
+                        onTap: () =>
+                            Navigator.of(context).pop(PartnerPickerResult(p)),
                       );
                     },
                   );

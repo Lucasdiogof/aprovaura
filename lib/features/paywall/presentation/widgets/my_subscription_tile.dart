@@ -27,13 +27,23 @@ class MySubscriptionTile extends StatelessWidget {
     }
     final until = s.accessUntil;
     final subtitle = s.isAdmin
-        ? t('Benefício administrativo', 'Administrative benefit', 'Beneficio administrativo')
+        ? t(
+            'Benefício administrativo',
+            'Administrative benefit',
+            'Beneficio administrativo',
+          )
         : s.isPartner
-        ? t('Vinculado à parceria ativa', 'Tied to the active partnership', 'Vinculado a la alianza activa')
+        ? t(
+            'Vinculado à parceria ativa',
+            'Tied to the active partnership',
+            'Vinculado a la alianza activa',
+          )
         : s.trialOnly && until != null
-        ? t('Experiência Premium · restam ${remainingLabel(t, until.difference(DateTime.now()))}',
+        ? t(
+            'Experiência Premium · restam ${remainingLabel(t, until.difference(DateTime.now()))}',
             'Premium experience · ${remainingLabel(t, until.difference(DateTime.now()))} left',
-            'Experiencia Premium · quedan ${remainingLabel(t, until.difference(DateTime.now()))}')
+            'Experiencia Premium · quedan ${remainingLabel(t, until.difference(DateTime.now()))}',
+          )
         : s.allowed
         ? t('Premium ativo', 'Premium active', 'Premium activo')
         : t('Sem Premium ativo', 'No active Premium', 'Sin Premium activo');

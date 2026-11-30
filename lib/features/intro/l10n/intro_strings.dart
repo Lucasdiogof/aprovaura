@@ -22,8 +22,7 @@ class IntroStrings {
   String get createAccount =>
       _t('Criar minha conta', 'Create my account', 'Crear mi cuenta');
   String get signIn => _t('Entrar', 'Sign in', 'Entrar');
-  String get languageTooltip =>
-      _t('Idioma', 'Language', 'Idioma');
+  String get languageTooltip => _t('Idioma', 'Language', 'Idioma');
   String pageOf(int page, int total) => _t(
     'Tela $page de $total',
     'Page $page of $total',
@@ -74,7 +73,8 @@ class IntroStrings {
     'Review what you missed, follow your stats and stay consistent with daily goals.',
     'Repasa lo que fallaste, sigue tus estadísticas y mantén la constancia con metas diarias.',
   );
-  String get t3Review => _t('Revisão de erros', 'Mistake review', 'Repaso de errores');
+  String get t3Review =>
+      _t('Revisão de erros', 'Mistake review', 'Repaso de errores');
   String get t3Stats => _t('Estatísticas', 'Stats', 'Estadísticas');
   String get t3Goal => _t('Meta diária', 'Daily goal', 'Meta diaria');
   String get t3Streak => _t('Constância', 'Consistency', 'Constancia');
@@ -97,7 +97,8 @@ class IntroStrings {
     'A study aid: not an official score or a guarantee of approval.',
     'Apoyo al estudio: no es una nota oficial ni garantía de aprobación.',
   );
-  String get essayTheme => _t('Tema de redação', 'Essay topic', 'Tema de redacción');
+  String get essayTheme =>
+      _t('Tema de redação', 'Essay topic', 'Tema de redacción');
   String get competency => _t('Competência', 'Competency', 'Competencia');
 
   // --- 5 ---

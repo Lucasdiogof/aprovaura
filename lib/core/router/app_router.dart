@@ -41,7 +41,16 @@ import 'package:aura/features/portal/presentation/pages/users_page.dart';
 /// `currentUser!` e `/onboarding` gravaria perfil sem dono. Importa também
 /// na web, onde qualquer URL pode ser aberta direto.
 const _authenticatedRoutes = {'/home', '/onboarding'};
-const _sessionOnlyRoutes = {'/aceite-legal', '/assinatura', '/minha-assinatura', '/privacidade', '/verificando', '/conectar', '/atualizar', '/completar-cadastro'};
+const _sessionOnlyRoutes = {
+  '/aceite-legal',
+  '/assinatura',
+  '/minha-assinatura',
+  '/privacidade',
+  '/verificando',
+  '/conectar',
+  '/atualizar',
+  '/completar-cadastro',
+};
 
 final rootNavigatorKey = GlobalKey<NavigatorState>();
 
@@ -59,7 +68,9 @@ class _AccessGateRefresh extends ChangeNotifier {
           g == AccessGate.connectionRequired ||
           g == AccessGate.updateRequired ||
           g == AccessGate.signupRequired) {
-        rootNavigatorKey.currentState?.popUntil((r) => r.settings is Page<dynamic>);
+        rootNavigatorKey.currentState?.popUntil(
+          (r) => r.settings is Page<dynamic>,
+        );
       }
       notifyListeners();
     });
@@ -81,7 +92,8 @@ class _AccessGateRefresh extends ChangeNotifier {
 /// caller that doesn't know about them keeps the old behaviour.
 /// O portal vive em /partners (mesmo domínio, mesma conta). [next] é o destino
 /// pedido antes do login (só aceito se for do portal: nunca redireciona para fora).
-bool isPortalPath(String? p) => p != null && (p == '/partners' || p.startsWith('/partners/'));
+bool isPortalPath(String? p) =>
+    p != null && (p == '/partners' || p.startsWith('/partners/'));
 
 /// Decisão ÚNICA de acesso para quem tem sessão. O portal (/partners) tem o
 /// próprio gate por papel e nunca é barrado pelo paywall. Com bloqueio só
@@ -100,21 +112,36 @@ String? gateRedirect({
       return '/verificando?to=$dest';
     case AccessGate.open:
       if (location == '/verificando') {
-        return to != null && to.startsWith('/') && !to.startsWith('//') ? to : '/home';
+        return to != null && to.startsWith('/') && !to.startsWith('//')
+            ? to
+            : '/home';
       }
-      return location == '/conectar' || location == '/atualizar' || location == '/aceite-legal' || location == '/completar-cadastro' ? '/home' : null;
+      return location == '/conectar' ||
+              location == '/atualizar' ||
+              location == '/aceite-legal' ||
+              location == '/completar-cadastro'
+          ? '/home'
+          : null;
     case AccessGate.paywall:
-      return location == '/assinatura' || location == '/minha-assinatura' || location == '/privacidade' ? null : '/assinatura';
+      return location == '/assinatura' ||
+              location == '/minha-assinatura' ||
+              location == '/privacidade'
+          ? null
+          : '/assinatura';
     case AccessGate.connectionRequired:
       return location == '/conectar' ? null : '/conectar';
     case AccessGate.updateRequired:
       return location == '/atualizar' ? null : '/atualizar';
     case AccessGate.signupRequired:
       // Autenticar não é cadastrar: só a própria tela e a política (leitura) ficam acessíveis.
-      return location == '/completar-cadastro' || location == '/privacidade' ? null : '/completar-cadastro';
+      return location == '/completar-cadastro' || location == '/privacidade'
+          ? null
+          : '/completar-cadastro';
     case AccessGate.legalRequired:
       // Ler documentos, sair e excluir a conta (rodapé da própria tela) nunca são barrados.
-      return location == '/aceite-legal' || location == '/privacidade' ? null : '/aceite-legal';
+      return location == '/aceite-legal' || location == '/privacidade'
+          ? null
+          : '/aceite-legal';
   }
 }
 
@@ -138,7 +165,12 @@ String? authRedirect({
   if (!hasSession && _authenticatedRoutes.contains(location)) return '/login';
   if (!hasSession && _sessionOnlyRoutes.contains(location)) return '/login';
   if (hasSession) {
-    final g = gateRedirect(gate: gate, location: location, fullLocation: fullLocation, to: to);
+    final g = gateRedirect(
+      gate: gate,
+      location: location,
+      fullLocation: fullLocation,
+      to: to,
+    );
     if (g != null) return g;
   }
   // First run, signed out: the presentation comes before the login.
@@ -161,7 +193,8 @@ String _initialLocation() {
   if (!kIsWeb) return '/login';
   final u = Uri.base;
   if (u.fragment.startsWith('/')) return u.fragment;
-  if (isPortalPath(u.path) || u.path == '/convite') return '${u.path}${u.hasQuery ? '?${u.query}' : ''}';
+  if (isPortalPath(u.path) || u.path == '/convite')
+    return '${u.path}${u.hasQuery ? '?${u.query}' : ''}';
   return '/login';
 }
 
@@ -214,7 +247,8 @@ final GoRouter appRouter = GoRouter(
     ),
     GoRoute(
       path: '/convite',
-      builder: (context, state) => InvitePage(tokenHash: state.uri.queryParameters['th']),
+      builder: (context, state) =>
+          InvitePage(tokenHash: state.uri.queryParameters['th']),
     ),
     GoRoute(
       path: '/cadastro',
@@ -238,13 +272,28 @@ final GoRouter appRouter = GoRouter(
         );
       },
     ),
-    GoRoute(path: '/verificando', builder: (_, _) => const AccessResolvingPage()),
-    GoRoute(path: '/conectar', builder: (_, _) => const ConnectionRequiredPage()),
-    GoRoute(path: '/completar-cadastro', builder: (_, _) => const SocialSignupPage()),
-    GoRoute(path: '/aceite-legal', builder: (_, _) => const LegalAcceptancePage()),
+    GoRoute(
+      path: '/verificando',
+      builder: (_, _) => const AccessResolvingPage(),
+    ),
+    GoRoute(
+      path: '/conectar',
+      builder: (_, _) => const ConnectionRequiredPage(),
+    ),
+    GoRoute(
+      path: '/completar-cadastro',
+      builder: (_, _) => const SocialSignupPage(),
+    ),
+    GoRoute(
+      path: '/aceite-legal',
+      builder: (_, _) => const LegalAcceptancePage(),
+    ),
     GoRoute(path: '/atualizar', builder: (_, _) => const UpdateRequiredPage()),
     GoRoute(path: '/assinatura', builder: (_, _) => const PaywallPage()),
-    GoRoute(path: '/minha-assinatura', builder: (_, _) => const MySubscriptionPage()),
+    GoRoute(
+      path: '/minha-assinatura',
+      builder: (_, _) => const MySubscriptionPage(),
+    ),
     GoRoute(path: '/privacidade', builder: (_, _) => const PrivacyPage()),
     GoRoute(
       path: '/onboarding',
@@ -254,34 +303,82 @@ final GoRouter appRouter = GoRouter(
       builder: (context, state, child) =>
           PortalGate(location: state.matchedLocation, child: child),
       routes: [
-        GoRoute(path: '/partners', builder: (_, _) => const PortalHome(admin: DashboardPage())),
-        GoRoute(path: '/partners/students', builder: (_, _) => partnerOnlyActive(const PartnerStudentsPage())),
+        GoRoute(
+          path: '/partners',
+          builder: (_, _) => const PortalHome(admin: DashboardPage()),
+        ),
+        GoRoute(
+          path: '/partners/students',
+          builder: (_, _) => partnerOnlyActive(const PartnerStudentsPage()),
+        ),
         GoRoute(
           path: '/partners/students/:id',
-          builder: (_, state) => partnerOnlyActive(PartnerStudentDetailPage(id: state.pathParameters['id']!)),
+          builder: (_, state) => partnerOnlyActive(
+            PartnerStudentDetailPage(id: state.pathParameters['id']!),
+          ),
         ),
-        GoRoute(path: '/partners/stats', builder: (_, _) => partnerOnlyActive(const PartnerStatsPage())),
-        GoRoute(path: '/partners/finance', builder: (_, _) => const FinanceHome()),
-        GoRoute(path: '/partners/integrations', builder: (_, _) => const IntegrationsPage()),
-        GoRoute(path: '/partners/essay-ai', builder: (_, _) => const EssayAiPage()),
-        GoRoute(path: '/partners/finance/payments/:id', builder: (_, state) => PaymentDetailPage(id: state.pathParameters['id']!)),
-        GoRoute(path: '/partners/finance/teachers/:id', builder: (_, state) => PartnerCommissionsPage(id: state.pathParameters['id']!)),
-        GoRoute(path: '/partners/referrals', builder: (_, _) => partnerOnlyActive(const PartnerReferralsPage())),
-        GoRoute(path: '/partners/me', builder: (_, _) => const PartnerProfilePage()),
+        GoRoute(
+          path: '/partners/stats',
+          builder: (_, _) => partnerOnlyActive(const PartnerStatsPage()),
+        ),
+        GoRoute(
+          path: '/partners/finance',
+          builder: (_, _) => const FinanceHome(),
+        ),
+        GoRoute(
+          path: '/partners/integrations',
+          builder: (_, _) => const IntegrationsPage(),
+        ),
+        GoRoute(
+          path: '/partners/essay-ai',
+          builder: (_, _) => const EssayAiPage(),
+        ),
+        GoRoute(
+          path: '/partners/finance/payments/:id',
+          builder: (_, state) =>
+              PaymentDetailPage(id: state.pathParameters['id']!),
+        ),
+        GoRoute(
+          path: '/partners/finance/teachers/:id',
+          builder: (_, state) =>
+              PartnerCommissionsPage(id: state.pathParameters['id']!),
+        ),
+        GoRoute(
+          path: '/partners/referrals',
+          builder: (_, _) => partnerOnlyActive(const PartnerReferralsPage()),
+        ),
+        GoRoute(
+          path: '/partners/me',
+          builder: (_, _) => const PartnerProfilePage(),
+        ),
         GoRoute(path: '/partners/users', builder: (_, _) => const UsersPage()),
         GoRoute(
           path: '/partners/users/:id',
-          builder: (_, state) => UserDetailPage(userId: state.pathParameters['id']!),
+          builder: (_, state) =>
+              UserDetailPage(userId: state.pathParameters['id']!),
         ),
-        GoRoute(path: '/partners/teachers', builder: (_, _) => const TeachersPage()),
+        GoRoute(
+          path: '/partners/teachers',
+          builder: (_, _) => const TeachersPage(),
+        ),
         GoRoute(
           path: '/partners/teachers/:id',
-          builder: (_, state) => TeacherDetailPage(partnerId: state.pathParameters['id']!),
+          builder: (_, state) =>
+              TeacherDetailPage(partnerId: state.pathParameters['id']!),
         ),
-        GoRoute(path: '/partners/requests', builder: (_, _) => const RequestsPage()),
-        GoRoute(path: '/partners/subscriptions', builder: (_, _) => const SubscriptionsPage()),
+        GoRoute(
+          path: '/partners/requests',
+          builder: (_, _) => const RequestsPage(),
+        ),
+        GoRoute(
+          path: '/partners/subscriptions',
+          builder: (_, _) => const SubscriptionsPage(),
+        ),
         GoRoute(path: '/partners/audit', builder: (_, _) => const AuditPage()),
-        GoRoute(path: '/partners/settings', builder: (_, _) => const SettingsPage()),
+        GoRoute(
+          path: '/partners/settings',
+          builder: (_, _) => const SettingsPage(),
+        ),
       ],
     ),
     GoRoute(

@@ -38,7 +38,9 @@ class ModernAppBar extends StatelessWidget {
           // Sem subtítulo: seta e título centralizados pelo próprio layout (sem "empurrões" em pixels, que
           // variam com a fonte de cada plataforma). Com subtítulo: tudo no topo, e o título ganha só o
           // espaço que falta para a linha dele ficar na altura do centro da seta.
-          crossAxisAlignment: subtitle == null ? CrossAxisAlignment.center : CrossAxisAlignment.start,
+          crossAxisAlignment: subtitle == null
+              ? CrossAxisAlignment.center
+              : CrossAxisAlignment.start,
           children: [
             if (showBackButton) ...[
               // A proper round IconButton, standard Material style -- not
@@ -97,7 +99,10 @@ class ModernAppBar extends StatelessWidget {
       return text;
     }
     // Linha do título = 24 * 1.1; a seta ocupa 32: centraliza a linha na seta.
-    return Padding(padding: const EdgeInsets.only(top: (_backSize - 24 * 1.1) / 2), child: text);
+    return Padding(
+      padding: const EdgeInsets.only(top: (_backSize - 24 * 1.1) / 2),
+      child: text,
+    );
   }
 
   static const _backSize = 32.0;

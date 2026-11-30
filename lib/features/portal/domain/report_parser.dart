@@ -13,17 +13,55 @@ const reportKinds = <String, List<String>>{
 };
 
 const _aliases = <String, List<String>>{
-  'ref': ['order number', 'order id', 'source_id', 'source id', 'id da operação', 'external_reference'],
-  'gross': ['charged amount', 'item price', 'gross_amount', 'transaction_amount', 'valor bruto', 'customer price',
-    'extended partner share'],
-  'fee': ['fee amount', 'google fee', 'mercadopago_fee', 'fee_amount', 'tarifa', 'taxa'],
+  'ref': [
+    'order number',
+    'order id',
+    'source_id',
+    'source id',
+    'id da operação',
+    'external_reference',
+  ],
+  'gross': [
+    'charged amount',
+    'item price',
+    'gross_amount',
+    'transaction_amount',
+    'valor bruto',
+    'customer price',
+    'extended partner share',
+  ],
+  'fee': [
+    'fee amount',
+    'google fee',
+    'mercadopago_fee',
+    'fee_amount',
+    'tarifa',
+    'taxa',
+  ],
   'tax': ['tax amount', 'taxes_amount', 'tax', 'imposto', 'taxes'],
-  'net': ['net_credit_amount', 'net amount', 'valor líquido', 'partner share', 'developer proceeds'],
+  'net': [
+    'net_credit_amount',
+    'net amount',
+    'valor líquido',
+    'partner share',
+    'developer proceeds',
+  ],
   'qty': ['quantity', 'units', 'qty'],
   'sku': ['sku', 'product id', 'product title', 'apple identifier'],
   'country': ['country', 'country of sale', 'buyer country', 'country code'],
-  'currency': ['currency', 'currency of sale', 'buyer currency', 'customer currency'],
-  'at': ['order charged date', 'date', 'transaction_date', 'money_release_date', 'begin date'],
+  'currency': [
+    'currency',
+    'currency of sale',
+    'buyer currency',
+    'customer currency',
+  ],
+  'at': [
+    'order charged date',
+    'date',
+    'transaction_date',
+    'money_release_date',
+    'begin date',
+  ],
 };
 
 class ParsedReport {
@@ -82,9 +120,14 @@ List<String> _split(String line, String d) {
 ParsedReport parseReport({required String kind, required String text}) {
   final clean = text.replaceAll('\r', '').replaceFirst('﻿', '');
   final rows = clean.split('\n').where((l) => l.trim().isNotEmpty).toList();
-  if (rows.length < 2) throw ReportFormatException('Cole o cabeçalho e ao menos uma linha.');
+  if (rows.length < 2)
+    throw ReportFormatException('Cole o cabeçalho e ao menos uma linha.');
   final head = rows.first;
-  final d = ['\t', ';', ','].reduce((a, b) => head.split(a).length >= head.split(b).length ? a : b);
+  final d = [
+    '\t',
+    ';',
+    ',',
+  ].reduce((a, b) => head.split(a).length >= head.split(b).length ? a : b);
   final names = _split(head, d).map((e) => e.toLowerCase()).toList();
   int? col(String key) {
     for (final a in _aliases[key]!) {
@@ -95,19 +138,32 @@ ParsedReport parseReport({required String kind, required String text}) {
   }
 
   final individual = kind != 'apple_sales' && kind != 'apple_financial';
-  final cRef = col('ref'), cGross = col('gross'), cFee = col('fee'), cTax = col('tax');
+  final cRef = col('ref'),
+      cGross = col('gross'),
+      cFee = col('fee'),
+      cTax = col('tax');
   final warnings = <String>[];
   if (individual && cRef == null) {
-    throw ReportFormatException('Coluna de identificação do pagamento não encontrada. Esperado um destes cabeçalhos: '
-        '${_aliases['ref']!.join(', ')}.');
+    throw ReportFormatException(
+      'Coluna de identificação do pagamento não encontrada. Esperado um destes cabeçalhos: '
+      '${_aliases['ref']!.join(', ')}.',
+    );
   }
-  if (cGross == null) throw ReportFormatException('Coluna de valor bruto não encontrada (${_aliases['gross']!.join(', ')}).');
-  if (kind.endsWith('earnings') || kind == 'mp_release' || kind == 'mp_settlement') {
+  if (cGross == null)
+    throw ReportFormatException(
+      'Coluna de valor bruto não encontrada (${_aliases['gross']!.join(', ')}).',
+    );
+  if (kind.endsWith('earnings') ||
+      kind == 'mp_release' ||
+      kind == 'mp_settlement') {
     if (cFee == null || cTax == null) {
-      warnings.add('Colunas de taxa e/ou imposto ausentes: nenhuma linha ficará pronta para aplicar.');
+      warnings.add(
+        'Colunas de taxa e/ou imposto ausentes: nenhuma linha ficará pronta para aplicar.',
+      );
     }
   }
-  String? at(List<String> r, int? i) => i == null || i >= r.length ? null : r[i];
+  String? at(List<String> r, int? i) =>
+      i == null || i >= r.length ? null : r[i];
   final lines = <Map<String, dynamic>>[];
   for (final raw in rows.skip(1)) {
     final r = _split(raw, d);
@@ -126,5 +182,9 @@ ParsedReport parseReport({required String kind, required String text}) {
     if (when != null) m['at'] = when.toUtc().toIso8601String();
     lines.add(m);
   }
-  return ParsedReport(lines, sha256.convert(utf8.encode(clean)).toString(), warnings);
+  return ParsedReport(
+    lines,
+    sha256.convert(utf8.encode(clean)).toString(),
+    warnings,
+  );
 }

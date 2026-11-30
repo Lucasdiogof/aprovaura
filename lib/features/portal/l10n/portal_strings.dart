@@ -19,10 +19,10 @@ class PortalStrings {
   final AppLanguage language;
 
   String call(String pt, String en, String es) => switch (language) {
-        AppLanguage.portuguese => pt,
-        AppLanguage.english => en,
-        AppLanguage.spanish => es,
-      };
+    AppLanguage.portuguese => pt,
+    AppLanguage.english => en,
+    AppLanguage.spanish => es,
+  };
 
   bool get _en => language == AppLanguage.english;
 

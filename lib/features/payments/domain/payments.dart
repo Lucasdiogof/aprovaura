@@ -21,7 +21,13 @@ PayProvider? _provider(Object? v) => switch (v) {
 /// Produto do catálogo (ids de loja). O preço aqui é só REFERÊNCIA — o app
 /// exibe o preço real devolvido pela loja (ou pelo servidor, no Mercado Pago).
 class PlanOffer extends Equatable {
-  const PlanOffer(this.plan, this.provider, this.productId, this.basePlanId, [this.priceCents]);
+  const PlanOffer(
+    this.plan,
+    this.provider,
+    this.productId,
+    this.basePlanId, [
+    this.priceCents,
+  ]);
   final PayPlan plan;
   final PayProvider provider;
   final String productId;
@@ -31,7 +37,13 @@ class PlanOffer extends Equatable {
   /// (o servidor cobra exatamente isto); Apple/Google mostram o preço da loja.
   final int? priceCents;
   @override
-  List<Object?> get props => [plan, provider, productId, basePlanId, priceCents];
+  List<Object?> get props => [
+    plan,
+    provider,
+    productId,
+    basePlanId,
+    priceCents,
+  ];
 }
 
 /// Configuração pública: o que está liberado e o catálogo (nada secreto).
@@ -49,7 +61,8 @@ class PurchaseConfig extends Equatable {
     },
     catalog: [
       for (final c in (j['catalog'] as List? ?? []))
-        if (_plan((c as Map)['plan']) != null && _provider(c['provider']) != null)
+        if (_plan((c as Map)['plan']) != null &&
+            _provider(c['provider']) != null)
           PlanOffer(
             _plan(c['plan'])!,
             _provider(c['provider'])!,

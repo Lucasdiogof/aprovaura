@@ -103,54 +103,58 @@ class SocialSignInButtons extends StatelessWidget {
               ),
             ),
           ),
-          if (kAppleSignInEnabled) ...[const SizedBox(height: 10),
-          Semantics(
-            button: true,
-            enabled: enabled,
-            label: strings.continueWithApple,
-            excludeSemantics: true,
-            child: Material(
-              // Apple HIG: botão preto com texto branco; no tema escuro, branco com texto preto.
-              color: dark ? Colors.white : Colors.black,
-              shape: RoundedRectangleBorder(
-                borderRadius: radius,
-                side: BorderSide(color: dark ? Colors.white : Colors.black),
-              ),
-              child: InkWell(
-                borderRadius: radius,
-                onTap: enabled ? () => onPressed!(SocialProvider.apple) : null,
-                child: SizedBox(
-                  height: layout.buttonHeight,
-                  child: Row(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      SvgPicture.string(
-                        _appleLogo.replaceFirst(
-                          '#COLOR#',
-                          dark ? '#000000' : '#FFFFFF',
+          if (kAppleSignInEnabled) ...[
+            const SizedBox(height: 10),
+            Semantics(
+              button: true,
+              enabled: enabled,
+              label: strings.continueWithApple,
+              excludeSemantics: true,
+              child: Material(
+                // Apple HIG: botão preto com texto branco; no tema escuro, branco com texto preto.
+                color: dark ? Colors.white : Colors.black,
+                shape: RoundedRectangleBorder(
+                  borderRadius: radius,
+                  side: BorderSide(color: dark ? Colors.white : Colors.black),
+                ),
+                child: InkWell(
+                  borderRadius: radius,
+                  onTap: enabled
+                      ? () => onPressed!(SocialProvider.apple)
+                      : null,
+                  child: SizedBox(
+                    height: layout.buttonHeight,
+                    child: Row(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        SvgPicture.string(
+                          _appleLogo.replaceFirst(
+                            '#COLOR#',
+                            dark ? '#000000' : '#FFFFFF',
+                          ),
+                          width: 20,
+                          height: 20,
                         ),
-                        width: 20,
-                        height: 20,
-                      ),
-                      const SizedBox(width: 10),
-                      Flexible(
-                        child: Text(
-                          strings.continueWithApple,
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
-                          style: TextStyle(
-                            fontSize: layout.buttonTextSize,
-                            fontWeight: FontWeight.w500,
-                            color: dark ? Colors.black : Colors.white,
+                        const SizedBox(width: 10),
+                        Flexible(
+                          child: Text(
+                            strings.continueWithApple,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: TextStyle(
+                              fontSize: layout.buttonTextSize,
+                              fontWeight: FontWeight.w500,
+                              color: dark ? Colors.black : Colors.white,
+                            ),
                           ),
                         ),
-                      ),
-                    ],
+                      ],
+                    ),
                   ),
                 ),
               ),
             ),
-          )],
+          ],
         ],
       ),
     );

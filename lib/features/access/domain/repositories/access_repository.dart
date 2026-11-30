@@ -19,7 +19,8 @@ abstract class AccessRepository {
   Future<bool?> loadSignupPending() async => false;
 
   /// Registra o aceite dos documentos pendentes (servidor grava versão e data).
-  Future<bool> acceptLegal(List<PendingLegal> docs, String platform) async => true;
+  Future<bool> acceptLegal(List<PendingLegal> docs, String platform) async =>
+      true;
 
   /// Apaga a autorização e dicas locais (saída da conta / exclusão).
   Future<void> clear();

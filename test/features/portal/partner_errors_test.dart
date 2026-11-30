@@ -10,7 +10,16 @@ void main() {
 
   test('cadastro de professor: cada motivo tem mensagem própria', () {
     final generic = msg('algo_desconhecido');
-    for (final c in ['invalid_code', 'P0057', 'code_in_use', 'already_partner', 'invalid_pix', 'invalid_bank', 'invalid_holder_doc', 'rejected']) {
+    for (final c in [
+      'invalid_code',
+      'P0057',
+      'code_in_use',
+      'already_partner',
+      'invalid_pix',
+      'invalid_bank',
+      'invalid_holder_doc',
+      'rejected',
+    ]) {
       expect(msg(c), isNot(generic), reason: c);
     }
     expect(msg('invalid_code'), contains('4 a 12'));

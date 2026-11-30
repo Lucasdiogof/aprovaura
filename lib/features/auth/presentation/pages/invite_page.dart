@@ -63,7 +63,9 @@ class _InvitePageState extends State<InvitePage> {
     if (mounted) setState(() => _step = s);
   }
 
-  bool get _valid => isValidNewPassword(_password.text) && doPasswordsMatch(_password.text, _confirm.text);
+  bool get _valid =>
+      isValidNewPassword(_password.text) &&
+      doPasswordsMatch(_password.text, _confirm.text);
 
   Future<void> _save() async {
     if (!_valid || _saving) return;
@@ -76,7 +78,9 @@ class _InvitePageState extends State<InvitePage> {
     if (!mounted) return;
     switch (r) {
       case Success():
-        context.go('/partners'); // a sessão do convite continua aberta: já entra logado
+        context.go(
+          '/partners',
+        ); // a sessão do convite continua aberta: já entra logado
       case Error(:final failure):
         setState(() {
           _saving = false;
@@ -114,17 +118,28 @@ class _InvitePageState extends State<InvitePage> {
                   children: [
                     const Center(child: AppLogo.mark(size: 84)),
                     const SizedBox(height: 16),
-                    Text(title,
-                        textAlign: TextAlign.center,
-                        style: text.titleLarge?.copyWith(color: palette.label, fontWeight: FontWeight.w700)),
+                    Text(
+                      title,
+                      textAlign: TextAlign.center,
+                      style: text.titleLarge?.copyWith(
+                        color: palette.label,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
                     if (desc.isNotEmpty) ...[
                       const SizedBox(height: 8),
-                      Text(desc,
-                          textAlign: TextAlign.center,
-                          style: text.bodyMedium?.copyWith(color: palette.subtitle, height: 1.4)),
+                      Text(
+                        desc,
+                        textAlign: TextAlign.center,
+                        style: text.bodyMedium?.copyWith(
+                          color: palette.subtitle,
+                          height: 1.4,
+                        ),
+                      ),
                     ],
                     const SizedBox(height: 24),
-                    if (_step == _Step.opening) const Center(child: CircularProgressIndicator()),
+                    if (_step == _Step.opening)
+                      const Center(child: CircularProgressIndicator()),
                     if (_step == _Step.invalid)
                       AuthSubmitButton(
                         layout: AuthLayout.regular,
@@ -133,7 +148,11 @@ class _InvitePageState extends State<InvitePage> {
                       ),
                     if (_step == _Step.password) ...[
                       if (_error != null) ...[
-                        Text(_error!, textAlign: TextAlign.center, style: TextStyle(color: palette.label)),
+                        Text(
+                          _error!,
+                          textAlign: TextAlign.center,
+                          style: TextStyle(color: palette.label),
+                        ),
                         const SizedBox(height: 14),
                       ],
                       AuthField(
@@ -145,8 +164,13 @@ class _InvitePageState extends State<InvitePage> {
                         textInputAction: TextInputAction.next,
                         autofillHints: const [AutofillHints.newPassword],
                         obscured: _obscured,
-                        onToggleObscured: () => setState(() => _obscured = !_obscured),
-                        errorText: _password.text.isNotEmpty && !isValidNewPassword(_password.text) ? t.passwordTooShort : null,
+                        onToggleObscured: () =>
+                            setState(() => _obscured = !_obscured),
+                        errorText:
+                            _password.text.isNotEmpty &&
+                                !isValidNewPassword(_password.text)
+                            ? t.passwordTooShort
+                            : null,
                       ),
                       const SizedBox(height: 14),
                       AuthField(
@@ -157,9 +181,12 @@ class _InvitePageState extends State<InvitePage> {
                         icon: Icons.lock_outline_rounded,
                         textInputAction: TextInputAction.done,
                         obscured: _obscured,
-                        onToggleObscured: () => setState(() => _obscured = !_obscured),
+                        onToggleObscured: () =>
+                            setState(() => _obscured = !_obscured),
                         onSubmitted: (_) => _save(),
-                        errorText: _confirm.text.isNotEmpty && !doPasswordsMatch(_password.text, _confirm.text)
+                        errorText:
+                            _confirm.text.isNotEmpty &&
+                                !doPasswordsMatch(_password.text, _confirm.text)
                             ? t.passwordsDoNotMatch
                             : null,
                       ),
