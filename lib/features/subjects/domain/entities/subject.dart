@@ -88,7 +88,7 @@ enum Subject implements SubjectLike {
   atualidades,
 
   /// Not a question bank: the essay feature (themes, writing, AI marking).
-  /// It is a subject so it can be picked as "em foco" and ordered with the
+  /// It is a subject so it is ordered with the
   /// others; the Practice grid opens the essay screen for it, and the mock
   /// exam leaves it out.
   redacao;

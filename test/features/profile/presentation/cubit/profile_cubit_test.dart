@@ -10,7 +10,6 @@ import 'package:aura/features/profile/domain/entities/user_profile.dart';
 import 'package:aura/features/profile/domain/repositories/profile_repository.dart';
 import 'package:aura/features/profile/presentation/cubit/profile_cubit.dart';
 import 'package:aura/features/profile/presentation/cubit/profile_state.dart';
-import 'package:aura/features/subjects/domain/entities/subject.dart';
 
 class _MockProfileRepository extends Mock implements ProfileRepository {}
 
@@ -24,7 +23,6 @@ void main() {
     setUp(() {
       repository = _MockProfileRepository();
       registerFallbackValue(Goal.enem);
-      registerFallbackValue(<Subject>[]);
     });
 
     Future<ProfileCubit> buildLoadedCubit() async {
@@ -63,73 +61,50 @@ void main() {
       );
     });
 
-    group(
-      'applyName / applyUsername / applyGoal / applyInterestedSubjects',
-      () {
-        test('applyName updates the loaded profile in place', () async {
-          final cubit = await buildLoadedCubit();
+    group('applyName / applyUsername / applyGoal', () {
+      test('applyName updates the loaded profile in place', () async {
+        final cubit = await buildLoadedCubit();
 
-          cubit.applyName('Dash Renamed');
+        cubit.applyName('Dash Renamed');
 
-          expect(
-            cubit.state,
-            ProfileState(
-              authUser: authUser,
-              profile: profile.copyWith(name: 'Dash Renamed'),
-              loading: false,
-            ),
-          );
-        });
-
-        test('applyName does nothing when no profile has loaded yet', () async {
-          when(
-            () => repository.getCurrent(),
-          ).thenAnswer((_) async => Error(ServerFailure('boom')));
-          final cubit = ProfileCubit(repository, authUser);
-          await pumpEventQueue();
-          final before = cubit.state;
-
-          cubit.applyName('Dash Renamed');
-
-          expect(cubit.state, before);
-        });
-
-        test('applyGoal updates the loaded profile in place', () async {
-          final cubit = await buildLoadedCubit();
-
-          cubit.applyGoal(Goal.vestibular);
-
-          expect(
-            cubit.state,
-            ProfileState(
-              authUser: authUser,
-              profile: profile.copyWith(goal: Goal.vestibular),
-              loading: false,
-            ),
-          );
-        });
-
-        test(
-          'applyInterestedSubjects updates the loaded profile in place',
-          () async {
-            final cubit = await buildLoadedCubit();
-
-            cubit.applyInterestedSubjects([Subject.geografia]);
-
-            expect(
-              cubit.state,
-              ProfileState(
-                authUser: authUser,
-                profile: profile.copyWith(
-                  interestedSubjects: [Subject.geografia],
-                ),
-                loading: false,
-              ),
-            );
-          },
+        expect(
+          cubit.state,
+          ProfileState(
+            authUser: authUser,
+            profile: profile.copyWith(name: 'Dash Renamed'),
+            loading: false,
+          ),
         );
-      },
-    );
+      });
+
+      test('applyName does nothing when no profile has loaded yet', () async {
+        when(
+          () => repository.getCurrent(),
+        ).thenAnswer((_) async => Error(ServerFailure('boom')));
+        final cubit = ProfileCubit(repository, authUser);
+        await pumpEventQueue();
+        final before = cubit.state;
+
+        cubit.applyName('Dash Renamed');
+
+        expect(cubit.state, before);
+      });
+
+      test('applyGoal updates the loaded profile in place', () async {
+        final cubit = await buildLoadedCubit();
+
+        cubit.applyGoal(Goal.vestibular);
+
+        expect(
+          cubit.state,
+          ProfileState(
+            authUser: authUser,
+            profile: profile.copyWith(goal: Goal.vestibular),
+            loading: false,
+          ),
+        );
+      });
+    });
 
     group('updateProfile', () {
       test(
@@ -142,7 +117,6 @@ void main() {
               username: any(named: 'username'),
               goal: any(named: 'goal'),
               examYear: any(named: 'examYear'),
-              interestedSubjects: any(named: 'interestedSubjects'),
             ),
           ).thenAnswer((_) async => const Success(null));
 
@@ -167,7 +141,6 @@ void main() {
             username: any(named: 'username'),
             goal: any(named: 'goal'),
             examYear: any(named: 'examYear'),
-            interestedSubjects: any(named: 'interestedSubjects'),
           ),
         ).thenAnswer((_) async => Error(ServerFailure('boom')));
         final before = cubit.state;
@@ -186,7 +159,6 @@ void main() {
             username: any(named: 'username'),
             goal: any(named: 'goal'),
             examYear: any(named: 'examYear'),
-            interestedSubjects: any(named: 'interestedSubjects'),
           ),
         ).thenAnswer((_) => save.future);
 
@@ -206,7 +178,6 @@ void main() {
             username: any(named: 'username'),
             goal: any(named: 'goal'),
             examYear: any(named: 'examYear'),
-            interestedSubjects: any(named: 'interestedSubjects'),
           ),
         ).thenAnswer((_) async => const Success(null));
 

@@ -5,7 +5,6 @@ import 'package:aura/core/error/result.dart';
 import 'package:aura/features/profile/domain/entities/goal.dart';
 import 'package:aura/features/profile/domain/entities/user_profile.dart';
 import 'package:aura/features/profile/domain/repositories/profile_repository.dart';
-import 'package:aura/features/subjects/domain/entities/subject.dart';
 
 class ProfileRepositoryImpl implements ProfileRepository {
   ProfileRepositoryImpl(this._client);
@@ -75,7 +74,6 @@ class ProfileRepositoryImpl implements ProfileRepository {
     String? username,
     Goal? goal,
     String? examYear,
-    List<Subject>? interestedSubjects,
   }) async {
     try {
       final patch = <String, dynamic>{
@@ -83,10 +81,6 @@ class ProfileRepositoryImpl implements ProfileRepository {
         'username': ?username,
         'goal': ?goal?.name,
         'exam_year': ?examYear,
-        if (interestedSubjects != null)
-          'interested_subjects': interestedSubjects
-              .map((s) => s.key)
-              .toList(growable: false),
       };
       if (patch.isEmpty) return const Success(null);
       await _client.from('profiles').update(patch).eq('id', _userId);
@@ -107,8 +101,6 @@ class ProfileRepositoryImpl implements ProfileRepository {
           (e.details?.toString() ?? '').contains('username'));
 
   UserProfile _toUserProfile(Map<String, dynamic> row) {
-    final subjectNames = (row['interested_subjects'] as List<dynamic>? ?? [])
-        .cast<String>();
     return UserProfile(
       id: row['id'] as String,
       name: row['name'] as String? ?? '',
@@ -116,11 +108,6 @@ class ProfileRepositoryImpl implements ProfileRepository {
       avatarUrl: row['avatar_url'] as String?,
       goal: Goal.fromName(row['goal'] as String?),
       examYear: row['exam_year'] as String?,
-      interestedSubjects: subjectNames
-          .map((n) => Subject.values.where((s) => s.key == n))
-          .where((matches) => matches.isNotEmpty)
-          .map((matches) => matches.first)
-          .toList(growable: false),
     );
   }
 }

@@ -1,6 +1,5 @@
 import 'dart:async';
 
-import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:aura/core/l10n/app_language.dart';
@@ -18,7 +17,6 @@ import 'package:aura/features/content_category/presentation/widgets/content_cate
 import 'package:aura/features/essay/presentation/pages/essay_themes_page.dart';
 import 'package:aura/features/home/l10n/home_strings.dart';
 import 'package:aura/features/practice/l10n/practice_strings.dart';
-import 'package:aura/features/profile/presentation/cubit/profile_cubit.dart';
 import 'package:aura/features/subjects/domain/entities/subject.dart';
 import 'package:aura/features/subjects/presentation/widgets/subject_card.dart';
 
@@ -33,14 +31,6 @@ class PracticePage extends StatefulWidget {
 }
 
 class _PracticePageState extends State<PracticePage> {
-  // The "matérias em foco" seen on the previous build, so a subject that
-  // just switched from out-of-focus to in-focus (the person just picked it
-  // on the settings screen and came back) can play its sparkle once. Null
-  // until the first real profile is seen, so opening the tab with an
-  // already-focused subject never animates.
-  Set<Subject>? _previousFocus;
-  Set<Subject> _justEntered = const {};
-
   // Subjects of the selected objective (null while loading). Reloaded on
   // every tab switch; a late answer for a tab no longer selected is dropped.
   final _categoryCubit = sl<ContentCategoryCubit>();
@@ -70,23 +60,6 @@ class _PracticePageState extends State<PracticePage> {
     setState(() => _subjectKeys = keys);
   }
 
-  void _syncFocus(Set<Subject> current) {
-    final previous = _previousFocus;
-    // Idempotent on purpose: a rebuild for an unrelated reason (locale,
-    // theme, anything else this page watches) must not recompute the diff
-    // against a focus set that hasn't actually changed -- that would wipe
-    // "just entered" before the sparkle has had a chance to show at all.
-    if (previous != null && setEquals(previous, current)) return;
-    _justEntered = previous == null ? const {} : current.difference(previous);
-    _previousFocus = current;
-  }
-
-  /// Focused subjects first, in the order they were favorited (the order
-  /// `interestedSubjects` was saved in), then the rest as [keys] came (known
-  /// subjects in `Subject.values` order, then catalog-only ones). Picking a
-  /// subject as "em foco" is a real reason to see it without scrolling, and
-  /// the person's own order is what decides it. Only subjects the selected
-  /// objective offers are shown.
   String? _caption(String key, AppLanguage language) {
     if (key == 'redacao') return null;
     final n = sl<SubjectCatalogRepository>().countOf(_categoryCubit.state, key);
@@ -97,24 +70,6 @@ class _PracticePageState extends State<PracticePage> {
       AppLanguage.spanish => 'preguntas',
     };
     return '$n $word';
-  }
-
-  List<SubjectLike> _orderedSubjects(
-    List<Subject> focusOrder,
-    List<String> keys,
-  ) {
-    final available = keys.toSet();
-    final ordered = <SubjectLike>[];
-    final seen = <String>{};
-    for (final subject in focusOrder) {
-      if (available.contains(subject.key) && seen.add(subject.key)) {
-        ordered.add(subject);
-      }
-    }
-    for (final key in keys) {
-      if (seen.add(key)) ordered.add(subjectFromKey(key));
-    }
-    return ordered;
   }
 
   void _openSubject(
@@ -147,17 +102,10 @@ class _PracticePageState extends State<PracticePage> {
     final language = context.watch<LocaleCubit>().state;
     final t = PracticeStrings(language);
     final homeStrings = HomeStrings(language);
-    final focusOrder = context
-        .watch<ProfileCubit>()
-        .state
-        .profile
-        ?.interestedSubjects;
-    final focus = focusOrder?.toSet();
-    if (focus != null) _syncFocus(focus);
     final keys = _subjectKeys;
     final orderedSubjects = keys == null
         ? const <SubjectLike>[]
-        : _orderedSubjects(focusOrder ?? const [], keys);
+        : [for (final key in keys) subjectFromKey(key)];
     return Scaffold(
       backgroundColor: context.colors.background,
       body: SafeArea(
@@ -234,11 +182,11 @@ class _PracticePageState extends State<PracticePage> {
                         maxCrossAxisExtent: textScale > 1.15 ? 600 : 280,
                         mainAxisSpacing: 12,
                         crossAxisSpacing: 12,
-                        mainAxisExtent: 90 + 104 * textScale,
+                        mainAxisExtent: 100 + 104 * textScale,
                       ),
                       delegate: SliverChildBuilderDelegate(
-                        // Redação is one of the subjects (last unless picked as
-                        // "em foco"); tapping it opens the essay screen.
+                        // Redação is one of the subjects (always last); tapping
+                        // it opens the essay screen.
                         (context, index) {
                           final subject = orderedSubjects[index];
                           return SubjectCard(
@@ -247,12 +195,6 @@ class _PracticePageState extends State<PracticePage> {
                             language: language,
                             glow: true,
                             caption: _caption(subject.key, language),
-                            inFocus:
-                                subject is Subject &&
-                                (focus?.contains(subject) ?? false),
-                            justEnteredFocus:
-                                subject is Subject &&
-                                _justEntered.contains(subject),
                             onTap: () =>
                                 _openSubject(context, subject, language),
                           );

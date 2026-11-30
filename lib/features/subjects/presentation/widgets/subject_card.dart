@@ -9,8 +9,6 @@ class SubjectCard extends StatelessWidget {
     required this.language,
     required this.onTap,
     super.key,
-    this.inFocus = false,
-    this.justEnteredFocus = false,
     this.glow = false,
     this.caption,
   });
@@ -18,8 +16,6 @@ class SubjectCard extends StatelessWidget {
   final SubjectLike subject;
   final AppLanguage language;
   final VoidCallback onTap;
-  final bool inFocus;
-  final bool justEnteredFocus;
   final bool glow;
   final String? caption;
 
@@ -30,8 +26,6 @@ class SubjectCard extends StatelessWidget {
       accentColor: subject.accentColor,
       label: subject.label(language),
       description: subject.description(language),
-      inFocus: inFocus,
-      justEnteredFocus: justEnteredFocus,
       glow: glow,
       caption: caption,
       onTap: onTap,

@@ -51,21 +51,6 @@ class ProfileStrings {
     AppLanguage.spanish => 'Mi objetivo',
   };
 
-  String get interestedSubjectsRowLabel => switch (language) {
-    AppLanguage.portuguese => 'Matérias em foco',
-    AppLanguage.english => 'Focus subjects',
-    AppLanguage.spanish => 'Materias en foco',
-  };
-
-  String interestedSubjectsCount(int count) => switch (language) {
-    AppLanguage.portuguese =>
-      count == 1 ? '1 matéria selecionada' : '$count matérias selecionadas',
-    AppLanguage.english =>
-      count == 1 ? '1 subject selected' : '$count subjects selected',
-    AppLanguage.spanish =>
-      count == 1 ? '1 materia seleccionada' : '$count materias seleccionadas',
-  };
-
   String get myAccountRowLabel => switch (language) {
     AppLanguage.portuguese => 'Minha conta',
     AppLanguage.english => 'My account',
@@ -395,19 +380,6 @@ class ProfileStrings {
     AppLanguage.english => 'My goal',
     AppLanguage.spanish => 'Mi objetivo',
   };
-
-  String get interestedSubjectsPageTitle => switch (language) {
-    AppLanguage.portuguese => 'Matérias em foco',
-    AppLanguage.english => 'Focus subjects',
-    AppLanguage.spanish => 'Materias en foco',
-  };
-
-  String interestedSubjectsSelectedCount(int selected, int total) =>
-      switch (language) {
-        AppLanguage.portuguese => '$selected de $total selecionadas',
-        AppLanguage.english => '$selected of $total selected',
-        AppLanguage.spanish => '$selected de $total seleccionadas',
-      };
 
   String levelLabel(int level) => switch (language) {
     AppLanguage.portuguese => 'Nível $level',

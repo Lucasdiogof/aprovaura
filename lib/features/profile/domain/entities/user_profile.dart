@@ -1,6 +1,5 @@
 import 'package:equatable/equatable.dart';
 import 'package:aura/features/profile/domain/entities/goal.dart';
-import 'package:aura/features/subjects/domain/entities/subject.dart';
 
 class UserProfile extends Equatable {
   const UserProfile({
@@ -10,7 +9,6 @@ class UserProfile extends Equatable {
     this.avatarUrl,
     this.goal,
     this.examYear,
-    this.interestedSubjects = const [],
   });
 
   final String id;
@@ -19,7 +17,6 @@ class UserProfile extends Equatable {
   final String? avatarUrl;
   final Goal? goal;
   final String? examYear;
-  final List<Subject> interestedSubjects;
 
   UserProfile copyWith({
     String? name,
@@ -27,7 +24,6 @@ class UserProfile extends Equatable {
     String? avatarUrl,
     Goal? goal,
     String? examYear,
-    List<Subject>? interestedSubjects,
   }) {
     return UserProfile(
       id: id,
@@ -36,18 +32,9 @@ class UserProfile extends Equatable {
       avatarUrl: avatarUrl ?? this.avatarUrl,
       goal: goal ?? this.goal,
       examYear: examYear ?? this.examYear,
-      interestedSubjects: interestedSubjects ?? this.interestedSubjects,
     );
   }
 
   @override
-  List<Object?> get props => [
-    id,
-    name,
-    username,
-    avatarUrl,
-    goal,
-    examYear,
-    interestedSubjects,
-  ];
+  List<Object?> get props => [id, name, username, avatarUrl, goal, examYear];
 }

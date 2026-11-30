@@ -17,12 +17,6 @@ class OnboardingStrings {
     AppLanguage.spanish => '¿Cuándo piensas presentar tu examen?',
   };
 
-  String get subjectsQuestion => switch (language) {
-    AppLanguage.portuguese => 'Quais matérias você mais quer estudar?',
-    AppLanguage.english => 'Which subjects do you want to study most?',
-    AppLanguage.spanish => '¿Qué materias quieres estudiar más?',
-  };
-
   String get continueButton => switch (language) {
     AppLanguage.portuguese => 'Continuar',
     AppLanguage.english => 'Continue',

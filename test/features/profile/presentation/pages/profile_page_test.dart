@@ -22,7 +22,6 @@ import 'package:aura/features/profile/domain/entities/user_profile.dart';
 import 'package:aura/features/profile/domain/repositories/profile_repository.dart';
 import 'package:aura/features/profile/presentation/cubit/profile_cubit.dart';
 import 'package:aura/features/profile/presentation/pages/goal_settings_page.dart';
-import 'package:aura/features/profile/presentation/pages/interested_subjects_settings_page.dart';
 import 'package:aura/features/profile/presentation/pages/my_account_page.dart';
 import 'package:aura/features/profile/presentation/pages/profile_page.dart';
 import 'package:aura/features/profile/presentation/pages/settings_page.dart';
@@ -31,7 +30,6 @@ import 'package:aura/features/profile/presentation/widgets/settings_group.dart';
 import 'package:aura/features/progress/domain/repositories/progress_repository.dart';
 import 'package:aura/features/streak/domain/repositories/streak_repository.dart';
 import 'package:aura/features/streak/presentation/cubit/streak_cubit.dart';
-import 'package:aura/features/subjects/domain/entities/subject.dart';
 import 'package:aura/features/xp/domain/repositories/xp_repository.dart';
 import 'package:aura/features/xp/presentation/cubit/xp_cubit.dart';
 import 'package:aura/shared/widgets/app_loading_overlay.dart';
@@ -56,7 +54,6 @@ const _profile = UserProfile(
   name: 'Estudante',
   username: 'estudante',
   goal: Goal.enem,
-  interestedSubjects: [Subject.matematica],
 );
 
 void main() {
@@ -178,7 +175,6 @@ void main() {
 
       // The current value, not just the row's name.
       expect(find.text('ENEM'), findsOneWidget);
-      expect(find.text('1 matéria selecionada'), findsOneWidget);
       expect(find.text('Nome, usuário e e-mail'), findsOneWidget);
       expect(find.text('Tema, idioma e preferências'), findsOneWidget);
     });
@@ -215,15 +211,6 @@ void main() {
         find.descendant(of: tile, matching: find.byIcon(Icons.check_circle)),
         findsOneWidget,
       );
-    });
-
-    testWidgets('the subjects row opens the subjects screen', (tester) async {
-      await pumpProfile(tester);
-      await tester.scrollUntilVisible(find.text('Matérias em foco'), 200);
-      await tester.tap(find.text('Matérias em foco'));
-      await tester.pumpAndSettle();
-
-      expect(find.byType(InterestedSubjectsSettingsPage), findsOneWidget);
     });
 
     testWidgets('the account row opens the account screen', (tester) async {

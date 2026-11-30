@@ -13,7 +13,6 @@ import 'package:aura/features/profile/l10n/profile_strings.dart';
 import 'package:aura/features/profile/presentation/cubit/profile_cubit.dart';
 import 'package:aura/features/profile/presentation/cubit/profile_state.dart';
 import 'package:aura/features/profile/presentation/pages/goal_settings_page.dart';
-import 'package:aura/features/profile/presentation/pages/interested_subjects_settings_page.dart';
 import 'package:aura/features/profile/presentation/pages/my_account_page.dart';
 import 'package:aura/features/profile/presentation/pages/settings_page.dart';
 import 'package:aura/features/profile/presentation/widgets/delete_account_tile.dart';
@@ -147,20 +146,6 @@ class _ProfileBody extends StatelessWidget {
     );
   }
 
-  void _openInterestedSubjects(BuildContext context, ProfileState state) {
-    final cubit = context.read<ProfileCubit>();
-    Navigator.of(context).push(
-      MaterialPageRoute<void>(
-        builder: (_) => BlocProvider.value(
-          value: cubit,
-          child: InterestedSubjectsSettingsPage(
-            initialSelection: (state.profile?.interestedSubjects ?? []).toSet(),
-          ),
-        ),
-      ),
-    );
-  }
-
   void _openSettings(BuildContext context) {
     Navigator.of(
       context,
@@ -276,17 +261,6 @@ class _ProfileBody extends StatelessWidget {
                               profile?.goal?.label(language) ??
                               t.notInformedLabel,
                           onTap: () => _openGoal(context),
-                        ),
-                        SettingsTile(
-                          icon: Icons.menu_book_outlined,
-                          title: t.interestedSubjectsRowLabel,
-                          subtitle:
-                              (profile?.interestedSubjects.isNotEmpty ?? false)
-                              ? t.interestedSubjectsCount(
-                                  profile!.interestedSubjects.length,
-                                )
-                              : t.notInformedLabel,
-                          onTap: () => _openInterestedSubjects(context, state),
                         ),
                       ],
                     ),

@@ -54,6 +54,60 @@ void main() {
     );
   });
 
+  group('SubjectCatalogRepositoryImpl.prioritize', () {
+    final now = DateTime(2026, 11, 30);
+    List<String> run(
+      List<String> keys, {
+      Map<String, SubjectActivity> activity = const {},
+    }) => SubjectCatalogRepositoryImpl.prioritize(
+      keys,
+      counts: {
+        'matematica': 900,
+        'portugues': 800,
+        'direito_penal': 50,
+        'etica': 60,
+      },
+      spread: {'matematica': 3, 'portugues': 3, 'direito_penal': 1, 'etica': 1},
+      activity: activity,
+      now: now,
+    );
+
+    test('new user: specific first, then count, Redação last', () {
+      expect(
+        run(['redacao', 'matematica', 'portugues', 'direito_penal', 'etica']),
+        ['etica', 'direito_penal', 'matematica', 'portugues', 'redacao'],
+      );
+    });
+
+    test('studied subjects first: recent before old, then volume', () {
+      final activity = <String, SubjectActivity>{
+        'portugues': (answered: 5, last: DateTime(2026, 11, 20)),
+        'matematica': (answered: 500, last: DateTime(2026, 8, 1)),
+        'direito_penal': (answered: 9, last: DateTime(2026, 11, 29)),
+      };
+      expect(
+        run([
+          'redacao',
+          'matematica',
+          'portugues',
+          'direito_penal',
+          'etica',
+        ], activity: activity),
+        ['direito_penal', 'portugues', 'matematica', 'etica', 'redacao'],
+      );
+    });
+
+    test('Redação stays last even when studied', () {
+      expect(
+        run(
+          ['redacao', 'etica'],
+          activity: {'redacao': (answered: 3, last: DateTime(2026, 11, 29))},
+        ),
+        ['etica', 'redacao'],
+      );
+    });
+  });
+
   group('DynamicSubject', () {
     test('label, color and icon never fail for an unknown key', () {
       const s = DynamicSubject('direito_constitucional');

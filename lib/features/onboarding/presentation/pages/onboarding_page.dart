@@ -18,7 +18,6 @@ import 'package:aura/features/profile/domain/entities/goal.dart';
 import 'package:aura/features/profile/domain/repositories/profile_repository.dart';
 import 'package:aura/features/profile/presentation/widgets/exam_year_selector.dart';
 import 'package:aura/features/profile/presentation/widgets/goal_selector.dart';
-import 'package:aura/features/subjects/presentation/widgets/subject_multi_selector.dart';
 import 'package:aura/shared/widgets/app_button.dart';
 import 'package:aura/shared/widgets/app_info_bottom_sheet.dart';
 
@@ -74,16 +73,13 @@ class _OnboardingView extends StatelessWidget {
     return BlocBuilder<OnboardingCubit, OnboardingState>(
       builder: (context, state) {
         final skipsExamYear = state.goal == Goal.contaPropria;
-        final totalSteps = skipsExamYear ? 2 : 3;
-        final displayStep = state.step == 0
-            ? 1
-            : (skipsExamYear ? 2 : state.step + 1);
+        final totalSteps = skipsExamYear ? 1 : 2;
+        final displayStep = state.step + 1;
         final canContinue = switch (state.step) {
           0 => state.goal != null,
-          1 => state.examYear != null,
-          _ => true,
+          _ => state.examYear != null,
         };
-        final isLastStep = state.step == 2;
+        final isLastStep = state.step == totalSteps - 1;
 
         return Scaffold(
           backgroundColor: context.colors.background,
@@ -127,11 +123,7 @@ class _OnboardingView extends StatelessWidget {
                       ],
                       Expanded(
                         child: Text(
-                          switch (state.step) {
-                            0 => t.goalQuestion,
-                            1 => t.examYearQuestion,
-                            _ => t.subjectsQuestion,
-                          },
+                          state.step == 0 ? t.goalQuestion : t.examYearQuestion,
                           style: Theme.of(context).textTheme.headlineSmall
                               ?.copyWith(
                                 fontWeight: FontWeight.w700,
@@ -150,19 +142,12 @@ class _OnboardingView extends StatelessWidget {
                           selected: state.goal,
                           onSelect: context.read<OnboardingCubit>().selectGoal,
                         ),
-                        1 => ExamYearSelector(
+                        _ => ExamYearSelector(
                           language: language,
                           selected: state.examYear,
                           onSelect: context
                               .read<OnboardingCubit>()
                               .selectExamYear,
-                        ),
-                        _ => SubjectMultiSelector(
-                          language: language,
-                          selected: state.selectedSubjects,
-                          onToggle: context
-                              .read<OnboardingCubit>()
-                              .toggleSubject,
                         ),
                       },
                     ),

@@ -1,7 +1,6 @@
 import 'package:aura/core/error/result.dart';
 import 'package:aura/features/profile/domain/entities/goal.dart';
 import 'package:aura/features/profile/domain/entities/user_profile.dart';
-import 'package:aura/features/subjects/domain/entities/subject.dart';
 
 abstract class ProfileRepository {
   Future<Result<UserProfile>> getCurrent();
@@ -21,6 +20,5 @@ abstract class ProfileRepository {
     String? username,
     Goal? goal,
     String? examYear,
-    List<Subject>? interestedSubjects,
   });
 }
