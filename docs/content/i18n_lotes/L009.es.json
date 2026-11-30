@@ -1,0 +1,1002 @@
+{
+ "9359b1bf-b9fd-da92-b468-793ebdcd1525": {
+  "prompt": "En una población en equilibrio de Hardy-Weinberg, 1 de cada 10.000 individuos manifiesta fenilcetonuria, característica determinada por un alelo recesivo. ¿Cuál es, aproximadamente, el porcentaje de individuos portadores heterocigotos (asintomáticos) de esa población?",
+  "options": [
+   "1,98%",
+   "1%",
+   "0,01%",
+   "0,02%"
+  ],
+  "explanation": "Resolución: q² = 0,000100 → q = 0,010; p = 1 − q = 0,990; heterocigotos = 2pq = 2·0,990·0,010 = 0,01980 = 1,98%. El valor correcto es 1,98%. Los demás valores provienen de errores comunes de razonamiento: 0,02% resulta de quien calculó 2q² en lugar de 2pq; 0,01% resulta de quien informó la frecuencia de los homocigotos recesivos (q²); 1% resulta de quien tomó la frecuencia del alelo recesivo (q) como la de los heterocigotos. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "989e61d9-32c3-82e9-d9da-4a0383a51b9e": {
+  "prompt": "En una población en equilibrio de Hardy-Weinberg, 1 de cada 625 individuos manifiesta hemocromatosis hereditaria, característica determinada por un alelo recesivo. ¿Cuál es, aproximadamente, el porcentaje de individuos portadores heterocigotos (asintomáticos) de esa población?",
+  "options": [
+   "0,16%",
+   "92,16%",
+   "7,68%",
+   "99,84%"
+  ],
+  "explanation": "Resolución: q² = 0,001600 → q = 0,040; p = 1 − q = 0,960; heterocigotos = 2pq = 2·0,960·0,040 = 0,07680 = 7,68%. El valor correcto es 7,68%. Los demás valores provienen de errores comunes de razonamiento: 0,16% resulta de quien informó la frecuencia de los homocigotos recesivos (q²); 99,84% resulta de quien informó el complemento de los afectados (1 − q²); 92,16% resulta de quien calculó la frecuencia de los homocigotos dominantes (p²). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "c55591fa-e5f7-f60d-d933-94ed341e685a": {
+  "prompt": "En una población en equilibrio de Hardy-Weinberg, 1 de cada 625 individuos manifiesta hemocromatosis hereditaria, característica determinada por un alelo recesivo. En una ciudad aislada con 1.250 habitantes de esa población, ¿cuántos portadores heterocigotos (asintomáticos) se esperan?",
+  "options": [
+   "1.200 individuo(s)",
+   "100 individuo(s)",
+   "1.248 individuo(s)",
+   "96 individuo(s)"
+  ],
+  "explanation": "Resolución: q² = 0,001600 → q = 0,040; p = 1 − q = 0,960; heterocigotos = 2pq = 2·0,960·0,040 = 0,07680; ×1.250 = 96. El valor correcto es 96 individuo(s). Los demás valores provienen de errores comunes de razonamiento: 1.200 individuo(s) resulta de quien informó la frecuencia del alelo dominante (p); 1.248 individuo(s) resulta de quien informó el complemento de los afectados (1 − q²); 100 individuo(s) resulta de quien olvidó multiplicar por p (usó 2q). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "c741248a-e117-3ff0-5749-a70fd5a2848f": {
+  "prompt": "En una población en equilibrio de Hardy-Weinberg, 1 de cada 1.600 individuos manifiesta fibrosis quística, característica determinada por un alelo recesivo. ¿Cuál es, aproximadamente, el porcentaje de individuos portadores heterocigotos (asintomáticos) de esa población?",
+  "options": [
+   "0,06%",
+   "2,50%",
+   "2,44%",
+   "4,88%"
+  ],
+  "explanation": "Resolución: q² = 0,000625 → q = 0,025; p = 1 − q = 0,975; heterocigotos = 2pq = 2·0,975·0,025 = 0,04875 = 4,88%. El valor correcto es 4,88%. Los demás valores provienen de errores comunes de razonamiento: 0,06% resulta de quien informó la frecuencia de los homocigotos recesivos (q²); 2,50% resulta de quien tomó la frecuencia del alelo recesivo (q) como la de los heterocigotos; 2,44% resulta de quien olvidó el factor 2 (usó pq). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "cdf15b70-c2c7-4fe3-3fef-a600ab5ba628": {
+  "prompt": "En una población en equilibrio de Hardy-Weinberg con 2.000 individuos, la frecuencia del alelo dominante A es 0,7 y la del recesivo a es 0,3. ¿Cuántos heterocigotos (Aa) se esperan?",
+  "options": [
+   "180 individuos",
+   "980 individuos",
+   "840 individuos",
+   "420 individuos"
+  ],
+  "explanation": "Resolución: 2pq = 2·0,7·0,3 = 0,42; 2.000·0,42 = 840. El valor correcto es 840 individuos. Los demás valores provienen de errores comunes de razonamiento: 420 individuos resulta de quien olvidó el factor 2 de la fórmula 2pq; 180 individuos resulta de quien calculó el número de homocigotos recesivos; 980 individuos resulta de quien calculó el número de homocigotos dominantes. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "d1d704a5-0fbf-3a2e-2bbe-97ec2812b568": {
+  "prompt": "En una población en equilibrio de Hardy-Weinberg con 1.000 individuos, una enfermedad genética recesiva afecta al 4% de ellos (aa). ¿Cuántos individuos heterocigotos (Aa) se esperan en esa población?",
+  "options": [
+   "320 individuos, pues q = 0,2, p = 0,8 y la frecuencia de heterocigotos es 2pq = 0,32.",
+   "40 individuos, pues la frecuencia de heterocigotos es la misma que la de los afectados, q2.",
+   "400 individuos, pues la frecuencia de heterocigotos es 2q, es decir, el doble de q.",
+   "640 individuos, pues la frecuencia de heterocigotos es igual a la de homocigotos dominantes, p2."
+  ],
+  "explanation": "Si aa = q2 = 0,04, entonces q = 0,2 y p = 1 − 0,2 = 0,8. La frecuencia esperada de heterocigotos es 2pq = 2 × 0,8 × 0,2 = 0,32, o 320 individuos de cada 1.000. La alternativa de 400 usa 2q (0,4), que no es la fórmula del equilibrio. La de 640 corresponde a p2 = 0,64, el grupo AA, y no a los heterocigotos. La de 40 corresponde al grupo aa afectado (q2), y no a los portadores, que son ocho veces más numerosos."
+ },
+ "d919a5c1-e705-f149-530a-6cd156d94d17": {
+  "prompt": "En una población en equilibrio de Hardy-Weinberg con 500 individuos, la frecuencia del alelo dominante A es 0,8 y la del recesivo a es 0,2. ¿Cuántos heterocigotos (Aa) se esperan?",
+  "options": [
+   "20 individuos",
+   "160 individuos",
+   "80 individuos",
+   "320 individuos"
+  ],
+  "explanation": "Resolución: 2pq = 2·0,8·0,2 = 0,32; 500·0,32 = 160. El valor correcto es 160 individuos. Los demás valores provienen de errores comunes de razonamiento: 80 individuos resulta de quien olvidó el factor 2 de la fórmula 2pq; 20 individuos resulta de quien calculó el número de homocigotos recesivos; 320 individuos resulta de quien calculó el número de homocigotos dominantes. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "e4572141-12f5-46dc-cf21-327919bccc95": {
+  "prompt": "En una población en equilibrio de Hardy-Weinberg con 500 individuos, la frecuencia del alelo dominante A es 0,9 y la del recesivo a es 0,1. ¿Cuántos heterocigotos (Aa) se esperan?",
+  "options": [
+   "45 individuos",
+   "5 individuos",
+   "405 individuos",
+   "90 individuos"
+  ],
+  "explanation": "Resolución: 2pq = 2·0,9·0,1 = 0,18; 500·0,18 = 90. El valor correcto es 90 individuos. Los demás valores provienen de errores comunes de razonamiento: 45 individuos resulta de quien olvidó el factor 2 de la fórmula 2pq; 5 individuos resulta de quien calculó el número de homocigotos recesivos; 405 individuos resulta de quien calculó el número de homocigotos dominantes. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "ec18787c-694c-7ebf-cd7c-07a20403cdfa": {
+  "prompt": "Ardillas de una misma especie fueron separadas por la formación de un cañón infranqueable. Miles de años después, los dos grupos, al reencontrarse, no se reproducen entre sí. ¿Qué proceso explica este resultado?",
+  "options": [
+   "Poliploidía súbita causada por el cañón, que duplicó los cromosomas de todas las ardillas de uno de los lados.",
+   "Adaptación individual: cada ardilla se modificó durante su vida para vivir en su lado y transmitió los caracteres a las crías.",
+   "Especiación alopátrica: sin flujo génico, la mutación, la selección y la deriva actuaron por separado y generaron aislamiento reproductivo.",
+   "Especiación simpátrica: las ardillas cambiaron de comportamiento de forma voluntaria y pasaron a elegir parejas diferentes."
+  ],
+  "explanation": "Una barrera geográfica interrumpe el flujo génico; en cada lado, las mutaciones, la selección natural y la deriva siguen caminos propios, y con el tiempo las poblaciones divergen hasta el punto de no cruzarse, lo que caracteriza una nueva especie por alopatría. En la simpátrica no hay separación geográfica, y el comportamiento no cambia por elección. Las barreras físicas no duplican cromosomas. Las modificaciones adquiridas en vida no se heredan."
+ },
+ "ee0e9032-c5c2-5a6f-7659-506c68d35cf6": {
+  "prompt": "En un hospital, una bacteria dejó de responder a un antibiótico tras el uso repetido e inadecuado del medicamento. Según la teoría de la selección natural, ¿cómo se explica la aparición de la población resistente?",
+  "options": [
+   "El organismo de cada bacteria aprendió a neutralizar el fármaco y enseñó esa tolerancia a las demás",
+   "Las bacterias expuestas desarrollaron resistencia por el uso y transmitieron ese carácter adquirido",
+   "El antibiótico indujo mutaciones específicas que volvieron resistentes, por necesidad, a las bacterias expuestas",
+   "El antibiótico eliminó a las bacterias sensibles y las variantes resistentes, que ya existían, dejaron más descendientes"
+  ],
+  "explanation": "En cualquier población bacteriana hay variación, y algunos individuos ya poseen, por mutaciones aleatorias anteriores, genes que confieren resistencia. El antibiótico elimina a los sensibles y los resistentes sobreviven, se reproducen y transmiten el gen, con lo que aumenta su frecuencia. El antibiótico no induce mutaciones dirigidas ni hace que los individuos desarrollen resistencia por necesidad (idea lamarckista). La resistencia tampoco es consecuencia del aprendizaje de cada bacteria, y el uso repetido no la vuelve hereditaria de un modo diferente."
+ },
+ "f22f4518-e615-2962-652c-c204ee5143c7": {
+  "prompt": "En una población en equilibrio de Hardy-Weinberg, 1 de cada 2.500 individuos manifiesta sordera hereditaria recesiva, característica determinada por un alelo recesivo. ¿Cuál es, aproximadamente, el porcentaje de individuos portadores heterocigotos (asintomáticos) de esa población?",
+  "options": [
+   "96,04%",
+   "4%",
+   "99,96%",
+   "3,92%"
+  ],
+  "explanation": "Resolución: q² = 0,000400 → q = 0,020; p = 1 − q = 0,980; heterocigotos = 2pq = 2·0,980·0,020 = 0,03920 = 3,92%. El valor correcto es 3,92%. Los demás valores provienen de errores comunes de razonamiento: 96,04% resulta de quien calculó la frecuencia de los homocigotos dominantes (p²); 99,96% resulta de quien informó el complemento de los afectados (1 − q²); 4% resulta de quien olvidó multiplicar por p (usó 2q). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "f872bbb1-a211-2452-0520-5243eb206401": {
+  "prompt": "En una población en equilibrio de Hardy-Weinberg, 1 de cada 10.000 individuos manifiesta sordera hereditaria recesiva, característica determinada por un alelo recesivo. En una ciudad aislada con 10.000 habitantes de esa población, ¿cuántos portadores heterocigotos (asintomáticos) se esperan?",
+  "options": [
+   "1 individuo(s)",
+   "100 individuo(s)",
+   "99 individuo(s)",
+   "198 individuo(s)"
+  ],
+  "explanation": "Resolución: q² = 0,000100 → q = 0,010; p = 1 − q = 0,990; heterocigotos = 2pq = 2·0,990·0,010 = 0,01980; ×10.000 = 198. El valor correcto es 198 individuo(s). Los demás valores provienen de errores comunes de razonamiento: 99 individuo(s) resulta de quien olvidó el factor 2 (usó pq); 1 individuo(s) resulta de quien informó la frecuencia de los homocigotos recesivos (q²); 100 individuo(s) resulta de quien tomó la frecuencia del alelo recesivo (q) como la de los heterocigotos. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "007c581e-65a1-873e-1d86-600cc232c255": {
+  "prompt": "En la alegoría de la caverna, de Platón, prisioneros encadenados ven solo sombras proyectadas en la pared y las toman por la realidad. El prisionero que se libera y sale de la caverna simboliza:",
+  "options": [
+   "al artesano, que domina una técnica útil y por eso pasa a gobernar la ciudad con autoridad",
+   "al guerrero, que vence a los enemigos y conquista el derecho de vivir fuera de las murallas",
+   "al poeta, que inventa historias persuasivas y conduce al pueblo a la felicidad mediante el entretenimiento en las fiestas de la ciudad",
+   "al filósofo, que asciende del mundo sensible al mundo inteligible por medio de la educación y del pensamiento"
+  ],
+  "explanation": "La salida de la caverna representa el camino del filósofo: sale de las apariencias sensibles hacia las Ideas, guiado por la educación y por la dialéctica. El artesano, el guerrero y el poeta corresponden a figuras que Platón no asocia con ese camino; en La República, llega a desconfiar de los poetas, que tratan con imitaciones de las apariencias."
+ },
+ "093be908-bf2b-e0f5-33fa-c82a30cf8247": {
+  "prompt": "Según Platón, el oráculo de Delfos declaró a Sócrates el más sabio de los hombres, y él concluyó que su sabiduría consistía en reconocer que no sabía nada sobre lo que importaba. Ese reconocimiento es, para Sócrates:",
+  "options": [
+   "La defensa de que cada uno tiene su verdad y de que ninguna opinión debe ser cuestionada",
+   "Un argumento para negar la existencia de los dioses y abandonar las costumbres religiosas de la ciudad",
+   "El punto de partida de la investigación, pues quien se ve ignorante busca mejores definiciones",
+   "La prueba de que el conocimiento es imposible y de que todo esfuerzo de investigación es inútil"
+  ],
+  "explanation": "La conciencia de la propia ignorancia impulsa la búsqueda: Sócrates interroga para saber más. Concluir que el saber es imposible sería escepticismo, lo que él no hace, ya que sigue investigando. Su reconocimiento no niega a los dioses. Y decir que cada uno tiene su verdad es relativismo sofístico, al que Sócrates se opone al exigir definiciones universales."
+ },
+ "0ef110f8-70d7-994a-1d9f-3968357daf82": {
+  "prompt": "Para los atomistas Leucipo y Demócrito, la realidad consiste en átomos eternos e indivisibles que se mueven en el vacío. Al aceptar la existencia del vacío, respondieron a la objeción eleática de que el cambio es imposible. ¿De qué modo?",
+  "options": [
+   "Al admitir el vacío como \"no ser\" real, explicaron el movimiento como reordenamiento de átomos",
+   "Al afirmar que los átomos surgen de la nada y vuelven a la nada, lo que explicaría el nacimiento y la muerte de los seres",
+   "Al negar la existencia de todo movimiento, coincidiendo con Parménides en que solo hay un ser inmóvil",
+   "Al sustituir la idea de átomos por un flujo continuo y sin partes, tal como propuso Heráclito"
+  ],
+  "explanation": "Los atomistas aceptan el ser (átomos) y dan realidad al no ser (vacío), lo que permite movimiento y combinación sin que algo venga de la nada. Negar el movimiento es la posición eleática. La creación a partir de la nada violaría el principio que también los atomistas aceptan. Y cambiar los átomos por un flujo continuo es propio de Heráclito y contradice la idea de partículas indivisibles."
+ },
+ "14b519bd-28f5-54f7-1b5d-488c6b548431": {
+  "prompt": "En la alegoría de la caverna, de Platón, prisioneros encadenados ven solo sombras en la pared y las toman por realidad. El prisionero que se libera y sale de la caverna simboliza",
+  "options": [
+   "al comerciante que, por su riqueza, pasa a dominar a los demás prisioneros de la ciudad, y pasa a controlar el acceso de todos a la luz",
+   "al filósofo que, por el conocimiento, pasa de la apariencia a la comprensión de la realidad inteligible",
+   "al guerrero que, por fuerza física, destruye la caverna y acaba con el conocimiento",
+   "al artista que, por imaginación, crea nuevas sombras más convincentes que las originales"
+  ],
+  "explanation": "Para Platón, salir de la caverna es el recorrido educativo y filosófico que lleva del mundo sensible, de sombras y opiniones, al mundo de las ideas, el verdadero conocimiento. La riqueza, la fuerza y la producción de apariencias no son lo que la alegoría valora; al contrario, la creación de sombras convincentes mantendría a los prisioneros en la ilusión."
+ },
+ "1833cb73-0cea-43ef-807b-fd7d5864c730": {
+  "prompt": "En la Ética a Nicómaco, Aristóteles describe el coraje como una virtud situada entre dos extremos: la cobardía, que es defecto, y la temeridad, que es exceso. Esa descripción ilustra la concepción aristotélica de virtud ética como:",
+  "options": [
+   "obediencia a mandamientos absolutos revelados por una divinidad, independientemente del contexto de la acción",
+   "disposición adquirida por el hábito, que busca el término medio adecuado a cada situación con la orientación de la razón",
+   "sentimiento natural que ya nace listo en ciertas personas y prescinde de toda educación o práctica reiterada",
+   "promedio aritmético fijo, idéntico para todas las personas y circunstancias, calculado como punto central"
+  ],
+  "explanation": "Para Aristóteles, la virtud ética es un hábito (héxis) formado por la práctica y orientado por la prudencia, que busca el término medio relativo a nosotros, y no un punto fijo. Por eso falla el sentimiento innato: la virtud se aprende ejercitándola. El promedio aritmético fijo falla porque el término medio varía según la persona y la situación. La obediencia a mandamientos revelados falla porque la ética aristotélica es racional y no depende de la revelación."
+ },
+ "1a9b8ce5-3927-bea1-9ecd-79c2ed4e0e86": {
+  "prompt": "El sofista Protágoras es conocido por la frase 'el hombre es la medida de todas las cosas'. Interpretada como relativismo, esa tesis implica que:",
+  "options": [
+   "solo la divinidad es capaz de medir el valor de las cosas, y al ser humano le resta obedecer",
+   "existe una verdad absoluta e inmutable, accesible solo a quien domina la dialéctica filosófica, y vale para todos por igual",
+   "el saber es recuerdo de Ideas eternas, que el alma contempló antes de nacer",
+   "la verdad y el valor de las cosas dependen de quien juzga, y no hay una medida única válida para todos"
+  ],
+  "explanation": "Leída como relativismo, la tesis hace de la persona (o de la ciudad) el criterio de lo verdadero o de lo bueno, sin un patrón único para todos. Una verdad absoluta accesible a la dialéctica es posición platónica, opuesta a la de Protágoras. La reminiscencia de Ideas eternas también es de Platón. Y atribuir la medida solo a la divinidad desplaza el criterio hacia fuera del ser humano, lo inverso de lo que afirma la frase."
+ },
+ "1b726205-6bba-ae48-68b2-6924ea1982f6": {
+  "prompt": "Un profesor dibuja un círculo en la pizarra y observa que, ampliado, siempre revela irregularidades. Para Platón, el hecho de que reconozcamos ese dibujo como 'imperfecto' frente a un círculo perfecto indica que:",
+  "options": [
+   "existe una Idea de círculo, inteligible e inmutable, de la cual los círculos sensibles son copias imperfectas",
+   "el círculo perfecto es solo un nombre convencional, sin ninguna realidad fuera del lenguaje",
+   "solo se conoce lo que se ve, de modo que el círculo perfecto es una ilusión creada por la imaginación de quien dibuja",
+   "el círculo dibujado es más real que la Idea, pues puede verse, tocarse y medirse"
+  ],
+  "explanation": "En la teoría de las Ideas, los objetos sensibles participan imperfectamente de formas inteligibles e inmutables, y es por esas formas que reconocemos la imperfección. La tesis convencionalista, según la cual la Idea es solo un nombre, es de tendencia nominalista, no platónica. Limitar el saber a lo que se ve es posición empirista. Y afirmar que el dibujo es más real invierte la jerarquía platónica: lo sensible es copia, y lo inteligible es lo plenamente real."
+ },
+ "1d407264-642c-d32f-bf81-5dd22f8ab323": {
+  "prompt": "Tales de Mileto es considerado el primer filósofo porque propuso que el origen (arché) de todas las cosas es:",
+  "options": [
+   "Los números, cuyas proporciones ordenan la armonía de todo el cosmos",
+   "El aire, que se condensa y se rarifica para formar todas las demás cosas",
+   "El fuego, en eterna transformación, que rige el cambio de todos los seres",
+   "El agua, principio natural que él usó para explicar la diversidad"
+  ],
+  "explanation": "Tales ve en el agua el arché, rompiendo con las explicaciones míticas. El fuego es el principio de Heráclito, los números el de Pitágoras y sus seguidores, y el aire el de Anaxímenes. La confusión entre los principios de los primeros naturalistas es un error común, de ahí la importancia de asociarlos correctamente."
+ },
+ "22369054-7296-abba-027c-3647abcb25d2": {
+  "prompt": "Platón sitúa las Ideas en un mundo separado de las cosas sensibles. Aristóteles critica esa separación y propone que la forma de algo, como \"ser caballo\", solo existe en los caballos individuales. Una consecuencia de esa crítica para el método de conocer es:",
+  "options": [
+   "Que el conocimiento depende de la revelación, pues la forma no puede ser alcanzada por la razón humana",
+   "Que el conocimiento debe ignorar el mundo sensible y volverse hacia el recuerdo de ideas vistas por las almas",
+   "Que solo importan los individuos, y ningún universal puede ser objeto de conocimiento científico",
+   "Que el conocimiento parte de los individuos observados y extrae de ellos, por la razón, las formas universales"
+  ],
+  "explanation": "Si la forma está en las cosas, el camino del saber va de la experiencia de los individuos a la abstracción de los universales (inducción e intelección). El recuerdo de las ideas es la reminiscencia platónica. Negar todo universal conduciría a un nominalismo, que Aristóteles no adopta, pues para él hay ciencia de lo universal. Y la revelación no es el medio propuesto: la razón accede a las formas por medio de la experiencia."
+ },
+ "22720b25-d2c3-09bb-57ba-24c8b4e36bd6": {
+  "prompt": "Aristóteles afirma que el ser humano es, por naturaleza, un animal político (zoon politikon). Eso quiere decir que, para él:",
+  "options": [
+   "La vida en sociedad es un pacto artificial, nacido del miedo a la muerte violenta en el estado de naturaleza",
+   "El ser humano realiza plenamente sus capacidades, como el habla y la deliberación sobre lo justo, en la vida política",
+   "El ser humano es solitario por naturaleza y se asocia por interés, como los animales depredadores",
+   "La política es una actividad reservada a los dioses, y a los hombres les corresponde obedecer sus mandatos"
+  ],
+  "explanation": "La frase indica que la pólis es natural y condición de realización humana, pues solo en ella se desarrollan el lenguaje y la justicia. Un pacto artificial nacido del miedo es la tesis de Hobbes. Decir que el ser humano es solitario por naturaleza contradice la afirmación. Y atribuir la política a los dioses no aparece en el texto, que la trata como obra de ciudadanos."
+ },
+ "23f34c3f-72d7-411d-b426-adee04056a33": {
+  "prompt": "Aristóteles escribe en la Política que quien vive fuera de la ciudad (pólis), sin necesitarla o sin poder participar en ella, es un animal salvaje o un dios. Esa tesis sostiene que la pólis es anterior al individuo por naturaleza. La lectura más coherente de esa anterioridad es:",
+  "options": [
+   "el ser humano, animal dotado de lenguaje, solo realiza su naturaleza en la vida comunitaria, y por eso la pólis es condición de la vida buena",
+   "la pólis surgió en el tiempo antes que la familia y la aldea, y de ellas se formaron los individuos como partes de un Estado ya listo",
+   "la pólis es una convención artificial creada por individuos previamente aislados, que la instituyen por acuerdo para preservar la seguridad",
+   "la vida política es un obstáculo para la contemplación filosófica, que debe ser buscada en aislamiento por quien desea la felicidad"
+  ],
+  "explanation": "La anterioridad es de naturaleza y de finalidad, no cronológica: el todo viene antes que las partes porque la parte solo cumple su función en el todo, y el ser humano, dotado de lenguaje, solo se realiza plenamente en la pólis. La lectura convencionalista invierte la tesis, pues parte de individuos aislados y se aproxima a los contractualistas. La lectura temporal confunde precedencia lógica con histórica: en el orden del tiempo la familia y la aldea vienen antes que la ciudad. La tesis del aislamiento contemplativo no responde a la anterioridad de la pólis y choca con la frase del enunciado, según la cual quien vive fuera de ella es fiera o dios."
+ },
+ "28bc97f9-0fd1-9eb7-dda3-c251bbe9dea6": {
+  "prompt": "Para Sócrates, la virtud es conocimiento: quien sabe qué es el bien no actúa mal voluntariamente. Ante alguien que comete una injusticia sabiendo que es incorrecta, pero sin controlar el deseo, el intelectualismo moral socrático diría que:",
+  "options": [
+   "La persona sufre de debilidad de la voluntad, que la hace actuar contra lo que sabe, como después describirá Aristóteles",
+   "La persona está determinada por el destino, y no responde por sus actos ni puede ser juzgada",
+   "La persona, en verdad, no sabe de hecho qué es lo bueno, y actúa por ignorancia del bien, aunque crea saberlo",
+   "La persona nace mala por naturaleza, y ninguna educación podrá corregir esa disposición"
+  ],
+  "explanation": "Según el intelectualismo moral, nadie elige el mal conociendo el bien: el error es ignorancia. La debilidad de la voluntad (akrasia) es la explicación aristotélica, contraria a la socrática. La maldad innata e incorregible contradice la idea de que la virtud se enseña mediante el conocimiento. Y el fatalismo quitaría la responsabilidad moral, algo que Sócrates no admite."
+ },
+ "2a1dc0b2-930a-fe6f-2e00-669c40c5e440": {
+  "prompt": "Parménides sostenía que el ser es y el no ser no es, y concluía que lo que existe no puede surgir de la nada ni desaparecer. En cuanto a los sentidos, que muestran cambio y multiplicidad, concluye que deben:",
+  "options": [
+   "Ser tratados como criterio supremo, pues solo lo que se percibe puede conocerse con certeza",
+   "Ser sustituidos por la fe en los dioses, que revelan lo que realmente existe",
+   "Ser descartados como fuente de verdad, confiando solo en la razón para conocer el ser",
+   "Ser combinados con la opinión de la mayoría para formar el saber de la ciudad"
+  ],
+  "explanation": "Si el ser es uno e inmutable, la experiencia del cambio debe ser apariencia; solo el pensamiento alcanza la verdad del ser. Hacer de los sentidos el criterio supremo es posición empirista opuesta. Combinar con la opinión común corresponde al ámbito de la doxa que Parménides desvaloriza. La fe en los dioses no es el recurso del poema, que presenta la razón como vía de verdad."
+ },
+ "372fdbdf-6aad-22bd-827f-831e96a850b8": {
+  "prompt": "Entre los fragmentos atribuidos a Heráclito están la idea de que no se entra dos veces en el mismo río y la de que la guerra es padre de todas las cosas. Esas ideas expresan que:",
+  "options": [
+   "La realidad cambia sin cesar, y la unidad del mundo proviene de la tensión entre contrarios",
+   "Toda la realidad se explica por razones numéricas que organizan la armonía musical",
+   "El mundo está formado por átomos indivisibles que se mueven en el vacío sin finalidad",
+   "El ser es inmóvil y eterno, y el cambio percibido por los sentidos es pura ilusión"
+  ],
+  "explanation": "El río que cambia y la guerra que une opuestos resumen el devenir y la armonía de los contrarios en Heráclito. La inmovilidad del ser es tesis de Parménides, opuesta a la suya. Los átomos y el vacío son de Demócrito y Leucipo. El orden numérico es pitagórico. Ver a quién pertenece cada tesis es la clave de la pregunta."
+ },
+ "40051be7-6572-52ad-6d72-9e80070d4c9d": {
+  "prompt": "Protágoras afirmó que \"el hombre es la medida de todas las cosas\". Interpretada como relativismo, esa frase significa que:",
+  "options": [
+   "Solo los dioses saben qué es lo justo, y a los hombres les corresponde obedecer a los oráculos",
+   "La razón humana es incapaz de conocer, y por eso todo juicio debe suspenderse",
+   "Existen verdades eternas y universales, accesibles solo al filósofo que contempla las ideas",
+   "No hay criterio universal de verdad ni de valor: lo verdadero y lo justo dependen de quien juzga"
+  ],
+  "explanation": "Para Protágoras, las cosas son para cada uno como le parecen, lo que fundamenta un relativismo de lo verdadero y de lo justo. Las verdades eternas contemplativas pertenecen a la posición platónica. Suspender el juicio es postura escéptica, distinta del relativismo, pues el relativista afirma la verdad de cada perspectiva. Y someterse a los oráculos no forma parte de la tesis sofística."
+ },
+ "477aad81-1161-b324-e8fc-859bd08ce222": {
+  "prompt": "Heráclito de Éfeso es recordado por la afirmación de que no se puede entrar dos veces en el mismo río, pues siempre corren otras aguas. Esa imagen ilustra su tesis de que:",
+  "options": [
+   "el agua es el principio de todas las cosas, de modo que todo se reduce a esa sustancia",
+   "todo está en constante transformación, y la realidad es un flujo de cambios y tensiones entre opuestos",
+   "la realidad es inmóvil e idéntica a sí misma, y el cambio es una ilusión causada por los sentidos y desmentida por la razón",
+   "el mundo está formado por átomos indivisibles que se mueven en un vacío infinito y sin dirección"
+  ],
+  "explanation": "La imagen del río expresa el devenir: todo cambia, y la armonía nace de la tensión entre opuestos. La realidad inmóvil, con el cambio como ilusión, es la posición de Parménides, opuesta a la de Heráclito. Los átomos y el vacío pertenecen al atomismo de Leucipo y Demócrito. El agua como principio es la tesis de Tales de Mileto, que trata de la sustancia originaria, no del flujo."
+ },
+ "4831902a-fac4-933e-86c0-384580e1557f": {
+  "prompt": "Por más que un geómetra dibuje círculos con compás, ninguno será perfecto. Aun así, todos reconocen qué es un círculo perfecto. Según Platón, eso se explica porque:",
+  "options": [
+   "Los dibujos imperfectos participan de la Idea de círculo, realidad inteligible y perfecta, aprehendida por la razón",
+   "El círculo perfecto solo existe en el mundo sensible, y basta mirar con atención para percibirlo",
+   "La idea de círculo perfecto proviene de la repetición de dibujos imperfectos, que acumulan aciertos hasta llegar a la perfección",
+   "El círculo perfecto es una convención sin existencia real, creada por la imaginación de cada geómetra"
+  ],
+  "explanation": "La teoría de las Ideas supone formas perfectas e inmutables, de las cuales las cosas sensibles son copias imperfectas; el intelecto las alcanza. Considerar el círculo una mera convención es nominalismo. Explicar la idea por acumulación de experiencias es empirismo. Y afirmar que el círculo perfecto está en el mundo sensible desmiente el propio ejemplo de que ningún dibujo es perfecto."
+ },
+ "4a9cf844-b65e-b68b-1659-53d3ed0e61e3": {
+  "prompt": "Platón compara la ciudad con una nave cuyos marineros se disputan el timón, ignorando que el piloto es quien entiende de vientos y rutas, y lo llaman contemplador inútil. La metáfora se usa para criticar:",
+  "options": [
+   "La oligarquía de los mercaderes, por permitir que solo los ricos participen en las decisiones de la ciudad",
+   "La tecnocracia, por entregar el poder a especialistas que no escuchan la opinión de los ciudadanos",
+   "La monarquía hereditaria, por reservar el poder a quien nace en una familia real, sin examen de mérito",
+   "La democracia, por confiar el gobierno a quien tiene popularidad, y no conocimiento del bien de la ciudad"
+  ],
+  "explanation": "La metáfora de la nave (República, libro VI) critica la democracia: el pueblo se disputa el mando sin preparación, despreciando a quien sabe, el filósofo. Criticar la monarquía hereditaria no es el foco de la imagen. La tecnocracia sería precisamente el ideal aproximado del piloto, y no su blanco. Y la oligarquía es criticada en otros pasajes, pero no en este."
+ },
+ "4f06ca40-00b4-0c6b-f3f7-34bb4454d9b4": {
+  "prompt": "Un escultor hace una estatua de bronce para homenajear a un héroe. En la doctrina de las cuatro causas de Aristóteles, el homenaje al héroe corresponde a la causa:",
+  "options": [
+   "Material, la materia de que está compuesta la obra",
+   "Eficiente, el agente que da origen a la obra",
+   "Formal, la forma o esencia que la obra realiza",
+   "Final, el fin o propósito de la obra"
+  ],
+  "explanation": "La causa final responde a \"¿para qué?\": aquí, homenajear al héroe. La causa material es el bronce, la formal es la figura del héroe y la eficiente es el escultor. Confundir estas cuatro respuestas es un error común, pero cada una responde a una pregunta diferente sobre el origen de la estatua."
+ },
+ "55ca3d4d-7434-9881-878a-1ce2f6966c53": {
+  "prompt": "Un escultor funde una estatua de bronce para homenajear a un héroe de la ciudad. Según la doctrina aristotélica de las cuatro causas, el bronce utilizado corresponde a la causa:",
+  "options": [
+   "eficiente, pues es el agente que produce el cambio y da inicio al proceso de fabricación de la obra",
+   "final, pues es el propósito en vista del cual existe la estatua, en este caso el homenaje rendido al héroe",
+   "formal, pues es el modelo que define qué es la estatua y la distingue de otros objetos hechos de bronce",
+   "material, pues es la materia de que está hecha la estatua y que puede recibir otra forma"
+  ],
+  "explanation": "El bronce es aquello de lo que está constituida la estatua: causa material. La causa formal sería la figura del héroe impuesta al metal; la eficiente, el trabajo del escultor en la fundición; la final, el homenaje. Decir que el bronce es causa formal confunde materia con estructura; llamarlo eficiente confunde el material con el agente; llamarlo final confunde el medio con el fin de la producción."
+ },
+ "65a72665-04c4-7319-449c-1f868f40eee9": {
+  "prompt": "En el diálogo Menón, Sócrates conduce a un joven esclavo, sin instrucción en geometría, a resolver un problema de duplicar el área de un cuadrado solo por medio de preguntas. Platón usa la escena para sostener la doctrina de la reminiscencia, según la cual:",
+  "options": [
+   "aprender es recordar verdades que el alma ya contempló, y las preguntas correctas despiertan ese saber latente",
+   "el conocimiento proviene enteramente de los sentidos, y el esclavo repitió lo que antes había observado en la vida",
+   "el saber se transmite del maestro al discípulo, que lo recibe listo, y las preguntas sirven solo para depositarlo en el alumno",
+   "el saber se construye desde cero por el razonamiento de cada persona, sin nada preexistente, y las preguntas solo entrenan esa construcción"
+  ],
+  "explanation": "En el Menón, Sócrates conduce al esclavo sobre todo mediante preguntas (con figuras y algunas preguntas sugestivas) sin darle la solución, y Platón concluye que el saber ya estaba en el alma y es recordado: es la anamnesis. Atribuirlo todo a los sentidos es la tesis empirista, que el episodio quiere refutar. Decir que el saber se construye desde cero ignora la idea de un saber latente previo. Tratar la enseñanza como transmisión de un contenido ya listo contradice la escena, en la que el esclavo llega a la respuesta por sí mismo, guiado por las preguntas."
+ },
+ "6a13a438-c3a9-c778-8fc0-d32a8c6704fa": {
+  "prompt": "Aristóteles usa el ejemplo de la semilla para explicar el cambio: aún no es un árbol, pero puede llegar a serlo. En la terminología aristotélica, la capacidad de la semilla de convertirse en árbol es:",
+  "options": [
+   "Sustancia primera, que existe separada de las cosas sensibles e independiente de toda materia",
+   "Potencia, la posibilidad de que una cosa realice cierta forma, que al concretarse se vuelve acto",
+   "Accidente, una cualidad casual que puede faltar sin que la semilla deje de ser semilla",
+   "Acto, la realización plena de la forma, que la semilla ya tiene por completo desde el inicio"
+  ],
+  "explanation": "La semilla tiene en potencia el árbol; al crecer, la forma se realiza y la potencia pasa a acto. El acto es justamente la realización, que la semilla aún no posee. El accidente es una propiedad contingente, y la capacidad de crecer es parte de la naturaleza de la semilla. Y la sustancia separada de lo sensible es tesis platónica, que Aristóteles rechaza al situar la forma en las cosas."
+ },
+ "7297712c-ff19-a38c-905e-053ef3ff1063": {
+  "prompt": "Los atomistas Leucipo y Demócrito explican la variedad y el cambio de los seres sin aceptar que algo nazca de la nada o se destruya por completo. En su explicación, el cambio resulta:",
+  "options": [
+   "de la acción alternada de Amor y Discordia sobre cuatro raíces materiales, que se unen y se separan",
+   "de la transformación de un único principio, como el aire, que se condensa y se rarifica",
+   "de la combinación y de la separación de átomos eternos e indivisibles, que se mueven en el vacío",
+   "de la ilusión de los sentidos, pues el ser es uno e inmóvil y nada, en verdad, se transforma"
+  ],
+  "explanation": "Para los atomistas, la realidad se compone de átomos eternos y del vacío; los cuerpos surgen y desaparecen cuando los átomos se agrupan y se separan, sin creación ni destrucción de materia. Amor, Discordia y cuatro raíces son de Empédocles. La condensación y la rarefacción de un principio único, como el aire, remiten a Anaxímenes. Negar todo cambio como ilusión es la posición eleática, de Parménides."
+ },
+ "8cb9b120-efd0-98da-ae54-c7c2b0c66fd6": {
+  "prompt": "¿Cuál de las asociaciones entre pensador presocrático y principio explicativo es correcta?",
+  "options": [
+   "Anaximandro, que vio en el origen de todo el ápeiron, sustancia ilimitada e indeterminada",
+   "Anaxímenes, que vio en el origen de todo la tierra, elemento estable, compacto y duradero",
+   "Heráclito, que vio en el origen de todo el agua, elemento presente en todos los seres vivos",
+   "Tales, que vio en el origen de todo el fuego, elemento en constante transformación y renovación"
+  ],
+  "explanation": "Anaximandro propuso el ápeiron como principio. Tales defendió el agua, Anaxímenes el aire y Heráclito el fuego. Las alternativas erróneas mezclan esas atribuciones; saber exactamente qué principio pertenece a quién es lo que distingue la respuesta correcta."
+ },
+ "8f34d784-8e1c-af08-1fc5-eaeeb24c0243": {
+  "prompt": "Un profesor cobra por clases de oratoria que enseñan a defender cualquier tesis con argumentos convincentes, y se enorgullece de que sus alumnos ganan debates en la asamblea. Sócrates y Platón criticarían a ese profesor porque él:",
+  "options": [
+   "Prioriza la persuasión eficaz en lugar de la verdad, tratando el discurso como instrumento de victoria",
+   "Enseña un conocimiento secreto, que solo puede transmitirse mediante la iniciación religiosa",
+   "Defiende que las leyes son divinas e inmutables, y que no hay lugar para el debate",
+   "Rechaza el uso de la palabra y se limita a enseñar el silencio contemplativo a los alumnos"
+  ],
+  "explanation": "La crítica socrático-platónica a los sofistas recae sobre la retórica al servicio del éxito, indiferente a la verdad, y sobre el cobro por la enseñanza. Los sofistas enseñaban abiertamente, y no en una iniciación secreta. Valoraban la palabra, y no el silencio. Y sostenían, en general, que las leyes eran convenciones (nomos), lo que desmiente la idea de leyes divinas inmutables."
+ },
+ "adb30e22-28e6-b651-a521-1dbe36be4e2a": {
+  "prompt": "Sócrates caminaba por el ágora haciendo preguntas a sus conciudadanos hasta que percibían que no sabían lo que creían saber, y entonces los ayudaba a llegar por sí mismos a mejores definiciones. Ese procedimiento se llama:",
+  "options": [
+   "inducción experimental, en la que se generalizan resultados a partir de observaciones repetidas",
+   "duda metódica, en la que todo conocimiento se suspende hasta encontrar una verdad indubitable",
+   "mayéutica, método de preguntas que ayuda al interlocutor a 'dar a luz' las ideas que ya lleva en sí",
+   "dialéctica hegeliana, en la que tesis y antítesis se superan en una síntesis a lo largo de la historia del espíritu"
+  ],
+  "explanation": "La mayéutica de Sócrates, comparada con el arte de la partera, usa preguntas para que el interlocutor llegue por sí mismo a sus ideas. La dialéctica hegeliana pertenece a otra época y trata del movimiento histórico del espíritu. La duda metódica es de Descartes, siglos después. La inducción experimental es método de la ciencia moderna y no describe el diálogo socrático, que busca definiciones, no generalizaciones empíricas."
+ },
+ "b8f815c1-e899-4a22-6fb8-746a10a18474": {
+  "prompt": "Para Aristóteles, una semilla de roble es roble en potencia y el árbol adulto es roble en acto. ¿Qué ayuda a explicar esa distinción?",
+  "options": [
+   "El cambio como recomposición de átomos indivisibles en el vacío, sin ninguna finalidad ni forma propias de la cosa que se transforma",
+   "El cambio como ilusión de los sentidos, ya que el ser verdadero es inmóvil y la semilla y el árbol serían un mismo ser sin ningún movimiento",
+   "El cambio como paso de una posibilidad real de la cosa a su realización, sin que algo surja de la nada ni sea mera apariencia",
+   "El cambio como copia imperfecta de una Idea eterna, existente en otro mundo, de la cual el árbol sería solo una sombra pasajera"
+  ],
+  "explanation": "Potencia es la capacidad real de llegar a ser algo; acto es la realización de esa posibilidad. La distinción explica el cambio como paso de lo posible a lo real, sin creación a partir de la nada. Tratar el cambio como ilusión de los sentidos y el ser como inmóvil es la posición de Parménides, que Aristóteles quiere superar. La recomposición de átomos en el vacío sin finalidad es el atomismo de Demócrito. La copia imperfecta de una Idea eterna es la teoría platónica de las formas, de la cual Aristóteles se aparta al colocar la forma dentro de la propia cosa."
+ },
+ "d1d3d5c4-5309-f102-7a2c-8a540ba4727b": {
+  "prompt": "En la Ética a Nicómaco, el coraje se presenta como virtud situada entre la cobardía (defecto) y la temeridad (exceso). Un soldado que enfrenta un peligro con ponderación, sin huir ni lanzarse sin cálculo, ilustra la idea aristotélica de término medio, que:",
+  "options": [
+   "Es la mitad exacta entre los extremos, aplicada por igual a todas las personas y circunstancias",
+   "Es la eliminación de las emociones, para que ninguna pasión interfiera en el comportamiento del individuo",
+   "No es un promedio aritmético fijo, sino el punto adecuado a la situación y a la persona, definido por la razón práctica",
+   "Es la elección del extremo más placentero, pues la virtud consiste en maximizar el placer del agente"
+  ],
+  "explanation": "El término medio aristotélico es relativo a nosotros: depende de la situación y lo define la prudencia (phronesis), y no un cálculo matemático. Considerarlo un promedio fijo ignora el contexto. Aristóteles no propone suprimir las emociones, sino sentirlas en el grado debido. E identificar la virtud con el extremo placentero corresponde a una doctrina hedonista ajena a su ética."
+ },
+ "d930cfa4-2bf3-7e93-783d-6276e7de3bf3": {
+  "prompt": "En la alegoría de la caverna, de Platón, un prisionero es liberado, sube hasta el exterior y ve la luz del sol. Al volver al interior y contar lo que vio, es recibido con incredulidad. La alegoría representa:",
+  "options": [
+   "El paso del conocimiento científico al mito, simbolizado por la vuelta al interior oscuro de la caverna",
+   "La victoria del sentido común sobre la filosofía, pues los prisioneros terminan demostrando que el liberado se equivocó",
+   "La imposibilidad del conocimiento, pues todo contacto con la luz lleva a la ceguera definitiva",
+   "El camino de la educación filosófica, de la opinión sobre sombras al conocimiento de las Ideas (el sol)"
+  ],
+  "explanation": "La salida de la caverna simboliza el ascenso de la opinión sensible al saber inteligible; el sol es la Idea del Bien. El texto no propone un paso de la ciencia al mito. La incredulidad de los prisioneros muestra la resistencia a la filosofía, y no su refutación. La ceguera inicial por la luz es efecto de adaptación, y no imposibilidad de conocer."
+ },
+ "e08484c7-7bec-4a39-fc29-26e8c000b838": {
+  "prompt": "Parménides de Elea afirma que el ser es y el no ser no es, y que, por lo tanto, el cambio y la multiplicidad percibidos por los sentidos son apariencias engañosas. La actitud de Parménides ante el conocimiento consiste en:",
+  "options": [
+   "suspender el juicio sobre cualquier cuestión, ya que ni la razón ni los sentidos permiten demostrar tesis alguna con seguridad",
+   "confiar en la razón como camino hacia la verdad y desconfiar de los sentidos, que presentan solo un mundo cambiante y múltiple",
+   "confiar en los sentidos como fuente principal del saber, pues son ellos los que revelan cómo es realmente el mundo, en constante cambio",
+   "aceptar el cambio como real y buscar conciliar los opuestos en un flujo continuo, como hacía Heráclito de Éfeso en la lucha de los contrarios"
+  ],
+  "explanation": "Parménides privilegia la razón: pensar el no ser es imposible, luego el ser es uno e inmutable, y los sentidos, que muestran cambio, engañan. Tomar los sentidos como fuente principal del saber contradice su tesis. La suspensión del juicio es una actitud escéptica, posterior. Aceptar el flujo y conciliar opuestos es la posición de Heráclito, justamente la que Parménides rechaza."
+ },
+ "e2f9e46c-41f3-1658-9d87-6679508eb703": {
+  "prompt": "En la República, Platón asocia las partes del alma con las clases de la ciudad: la razón con los gobernantes, el coraje (ímpetu) con los guardianes y el deseo con los productores. Según ese modelo, la justicia en la ciudad y en el alma ocurre cuando:",
+  "options": [
+   "El deseo manda sobre la razón, para que las necesidades materiales se atiendan siempre primero",
+   "El coraje gobierna a las otras dos partes, pues la fuerza es la única garantía del orden",
+   "Cada parte cumple la función que le es propia, con la razón mandando sobre las demás",
+   "Cada ciudadano elige libremente cualquier función, sin considerar la aptitud, para que nadie esté limitado por su clase"
+  ],
+  "explanation": "La justicia platónica es armonía: cada parte hace lo que le corresponde y la razón gobierna. El mando del deseo es el desorden que Platón asocia con la tiranía del alma. La libre elección de cualquier función, sin considerar la aptitud, contradice el principio de que cada uno debe ejercer la tarea para la cual es naturalmente apto. Y el gobierno del coraje, sin la razón, produce una ciudad militarizada, no justa."
+ },
+ "fff59f3e-5a42-4b64-9217-68a3f02a3b7b": {
+  "prompt": "Un joven dice: 'Sé muy bien qué es lo justo, pero prefiero actuar de modo injusto porque me conviene'. Según el intelectualismo moral de Sócrates, esa situación es, en verdad, imposible porque:",
+  "options": [
+   "la virtud depende del hábito y de la educación desde la infancia, y quien no fue bien educado no logra conocer el bien",
+   "la justicia es una convención humana, y cada uno es libre de elegir lo que le conviene en cada caso",
+   "la voluntad es siempre más fuerte que la razón, y por eso nadie logra actuar conforme a lo que sabe",
+   "quien realmente conoce el bien no actúa mal a propósito, y el actuar mal revela ignorancia de lo que es bueno"
+  ],
+  "explanation": "Para Sócrates, virtud es conocimiento: quien sabe qué es lo bueno actúa bien, y el mal es siempre fruto de la ignorancia, nunca de una elección lúcida. Dar primacía a la voluntad sobre la razón describe la debilidad de la voluntad, que Sócrates niega. Tratar la justicia como convención es posición sofística, que él combate. Hacer depender la virtud del hábito y de la educación es el énfasis aristotélico: Sócrates coloca el saber, y no la costumbre, como condición para actuar bien."
+ },
+ "01d77711-1ed3-adf2-6efe-6ce499ecdbc4": {
+  "prompt": "Una plataforma de streaming produce series con guiones que siguen la misma fórmula, finales previsibles y escenas planeadas para exhibir productos patrocinados. Los ejecutivos justifican que \"el público solo quiere entretenimiento ligero\". Según Adorno y Horkheimer, ¿qué ejemplifica este proceso?",
+  "options": [
+   "La esfera pública burguesa, en la que los ciudadanos debaten racionalmente los temas de interés común",
+   "La industria cultural, que produce obras en serie como mercancía y estandariza el gusto",
+   "La hegemonía cultural, en la que la clase dominante obtiene consenso por medio de instituciones",
+   "La sociedad del espectáculo, en la que las relaciones sociales pasan a ser mediadas por imágenes"
+  ],
+  "explanation": "El caso describe una producción en serie, orientada al lucro, que moldea el gusto: es el núcleo de la industria cultural en Adorno y Horkheimer. \"La esfera pública burguesa, en la que los ciudadanos debaten racionalmente los…\" es errónea: la esfera pública es un concepto de Habermas, sobre el debate racional entre ciudadanos. \"La sociedad del espectáculo, en la que las relaciones sociales pasan a ser…\" es errónea: la sociedad del espectáculo es de Debord y trata de la mediación por imágenes, no de la estandarización mercantil de la obra. \"La hegemonía cultural, en la que la clase dominante obtiene consenso por…\" es errónea: la hegemonía cultural es de Gramsci, y el enunciado pide la lectura de Adorno y Horkheimer."
+ },
+ "146f50bc-f428-e5cb-8efb-9a1d7760b311": {
+  "prompt": "Adorno y Horkheimer critican la 'industria cultural', expresión con la que describen la producción de películas, músicas y programas de radio para el gran público. Según ellos, ese sistema:",
+  "options": [
+   "expresa de forma espontánea la creatividad popular y democratiza el arte sin interferencia de intereses económicos",
+   "educa a las masas para el pensamiento crítico al difundir ampliamente las grandes obras de la tradición filosófica",
+   "preserva la unicidad de las obras de arte al protegerlas de la reproducción masiva y de la lógica del mercado",
+   "convierte la cultura en una mercancía estandarizada, que entretiene, refuerza la conformidad y reduce la reflexión crítica"
+  ],
+  "explanation": "Para los frankfurtianos, la industria cultural fabrica bienes culturales en serie según la lógica del lucro, estandariza el gusto y promueve la adaptación a lo existente. La idea de expresión espontánea del pueblo contradice la tesis de la producción administrada. La preservación de la unicidad mediante la protección contra la reproducción es lo opuesto del diagnóstico. La educación crítica de las masas es justamente lo que la estandarización compromete."
+ },
+ "288b246d-4b6e-c4da-f3ee-b4e4ab982c43": {
+  "prompt": "La frase 'la existencia precede a la esencia', de Jean-Paul Sartre, resume una tesis central del existencialismo. Su significado es que:",
+  "options": [
+   "las ideas universales existen antes que las cosas concretas, y los individuos son copias imperfectas de esas ideas",
+   "cada persona nace con una esencia fija determinada por Dios, que solo se revela con el paso del tiempo",
+   "el mundo material existe antes que los seres humanos, que son apenas productos de fuerzas biológicas inevitables",
+   "el ser humano no tiene una naturaleza definida de antemano y se construye mediante las elecciones y acciones a lo largo de la vida"
+  ],
+  "explanation": "Para Sartre, el hombre primero existe, surge en el mundo, y después se define por lo que hace; no hay naturaleza humana previa, de ahí la libertad y la responsabilidad. La esencia fija dada por Dios es la visión que él rechaza (el ateísmo sartriano). El determinismo biológico niega la libertad que él afirma. La prioridad de las ideas universales sobre las cosas es el realismo platónico, ajeno al existencialismo."
+ },
+ "2c21dac4-3f8a-ec88-3aeb-8ec73227cbc9": {
+  "prompt": "Una empresa elige, entre varios métodos, el más eficiente para aumentar la producción, sin discutir si el producto es útil ni si las condiciones de trabajo son dignas. En la crítica de Horkheimer y Adorno, esa postura ejemplifica la:",
+  "options": [
+   "razón comunicativa, orientada al entendimiento mutuo entre sujetos que debaten las normas que rigen la acción",
+   "razón dialéctica, que reconcilia sociedad e individuo al eliminar toda contradicción mediante el progreso técnico",
+   "razón pura, que investiga las condiciones a priori del conocimiento sin ocuparse de ninguna finalidad práctica",
+   "razón instrumental, que calcula los medios más eficaces para fines dados, sin reflexionar sobre el valor de esos fines"
+  ],
+  "explanation": "La razón instrumental reduce el pensamiento al cálculo de medios, volviendo indiscutibles los fines; es el diagnóstico central de la Dialéctica de la Ilustración. La razón comunicativa, propuesta por Habermas, presupone la discusión de los fines y de las normas, lo opuesto de la escena descrita. La razón pura es la investigación kantiana del conocimiento. La razón dialéctica frankfurtiana no anula las contradicciones mediante el progreso técnico, sino que denuncia que ese progreso las enmascara."
+ },
+ "37be99ea-14d0-fb90-f031-c629bea54835": {
+  "prompt": "Un trabajador endeudado compra el celular más reciente porque la publicidad lo convenció de que sin él quedará \"fuera del mundo\". Marcuse, en El hombre unidimensional, clasificaría ese deseo como:",
+  "options": [
+   "Verdadera necesidad, nacida de la deliberación racional y libre del individuo sobre su propia vida",
+   "Falsa necesidad, inducida socialmente, que integra al individuo en el consumo y debilita su crítica",
+   "Necesidad vital, ligada a la supervivencia biológica y por eso legítima en cualquier organización social",
+   "Necesidad emancipadora, pues el consumo creciente satisface el deseo y abre camino a la transformación social"
+  ],
+  "explanation": "Para Marcuse, la sociedad industrial avanzada crea deseos que parecen propios, pero sirven al mantenimiento del orden; por eso son falsas necesidades. Llamar al celular necesidad vital confunde deseo inducido con carencia de supervivencia. La idea de deliberación racional libre presupone justamente la autonomía que la publicidad socava. Suponer que más consumo emancipa es lo contrario de la tesis: la satisfacción superficial neutraliza el pensamiento crítico y la oposición al sistema."
+ },
+ "3ec6d01d-b14e-79b8-908a-43c7932ddf90": {
+  "prompt": "Alguien dice: \"No tengo elección, siempre fui así, mi profesión y mi carácter ya estaban decididos\". Para Sartre, esa actitud ejemplifica:",
+  "options": [
+   "El absurdo, en el que la persona reconoce la falta de sentido del mundo y responde con la rebeldía",
+   "La angustia, en la que la persona percibe su propia libertad y se paraliza ante ella, sin negarla",
+   "La autenticidad, en la que la persona asume plenamente sus elecciones y responde por ellas ante sí misma",
+   "La mala fe, en la que la persona niega su propia libertad y atribuye a causas externas elecciones que ella misma hace"
+  ],
+  "explanation": "En la mala fe, el sujeto se miente a sí mismo, huyendo de la libertad al declararse determinado. La autenticidad es lo opuesto: asumir la libertad. La angustia es la conciencia de esa libertad, y no su negación. El absurdo es un concepto de Camus, aplicado a la relación entre el deseo humano de sentido y el silencio del mundo."
+ },
+ "3fe7a535-0ba8-bcf8-76c3-2797de7d29c3": {
+  "prompt": "En El nacimiento de la tragedia, Nietzsche contrasta dos impulsos presentes en el arte griego: el apolíneo y el dionisíaco. El impulso dionisíaco corresponde:",
+  "options": [
+   "al cálculo utilitario de las consecuencias, que orienta la acción según la utilidad para todos, como proponen Bentham y Mill",
+   "a la embriaguez, a la música y al éxtasis que disuelven los límites del individuo y afirman la vida en su desmesura",
+   "a la serenidad de las formas bien delimitadas, que expresan medida, claridad y orden racional",
+   "al ascetismo religioso, que niega los instintos en nombre de una promesa de salvación futura"
+  ],
+  "explanation": "Lo dionisíaco es el impulso de la embriaguez, de la música y de la desmesura, que rompe la individuación y afirma la vida. La descripción de formas claras, medidas y ordenadas es de lo apolíneo, su contrario. El ascetismo que niega los instintos es, para Nietzsche, rasgo de la moral que él critica, no de lo dionisíaco. El cálculo de las consecuencias es propio del utilitarismo, que no aparece en esa oposición."
+ },
+ "43d2f4ae-bf95-badd-5495-cd344c05da8e": {
+  "prompt": "En Así habló Zaratustra, Nietzsche describe tres metamorfosis del espíritu: camello, león y niño. ¿Qué simboliza el león?",
+  "options": [
+   "La rebeldía que dice no al tú debes de los valores heredados y conquista la libertad para crear",
+   "La obediencia de quien carga con resignación el peso de las tradiciones y de los deberes impuestos por otros",
+   "La inocencia de quien crea valores nuevos como en un juego, olvidando el pasado y afirmando la vida",
+   "La convicción de quien afirma valores eternos y universales, aceptando el deber como dictado por la razón"
+  ],
+  "explanation": "El león representa la fase de la negación y de la conquista de la libertad: enfrenta al dragón del tú debes y abre espacio para la creación, pero todavía no crea. La obediencia resignada que carga el peso de los deberes es el camello, primera metamorfosis. La inocencia que crea valores nuevos como un juego es el niño, tercera metamorfosis. La convicción en valores eternos y universales dictados por la razón es la posición dogmática que Nietzsche critica, y no una de las tres figuras."
+ },
+ "47c0a5cf-e341-640a-a5a3-d841030935b2": {
+  "prompt": "Kierkegaard describe estadios de la existencia: el estético, el ético y el religioso. ¿Qué característica define el estadio estético?",
+  "options": [
+   "Vivir por el placer y el interés del momento, evitando compromisos duraderos e intentando escapar del tedio mediante nuevas experiencias",
+   "Vivir según deberes universales y compromisos asumidos, como el matrimonio y el trabajo, eligiéndose como alguien responsable",
+   "Vivir por la contemplación racional del orden del cosmos, orientada por la búsqueda del conocimiento verdadero como fin de la existencia, alejándose de las pasiones y de las relaciones cotidianas",
+   "Vivir por el salto de la fe, en una relación personal y paradójica del individuo con Dios, colocada por encima de las normas generales de la moral"
+  ],
+  "explanation": "En el estadio estético, la persona busca el placer y la novedad del instante, huye de los compromisos y vive bajo la amenaza del tedio. Vivir por deberes universales y compromisos asumidos es el estadio ético. Vivir por el salto de la fe, en relación directa y paradójica con Dios, define el estadio religioso. La contemplación racional del cosmos remite a la filosofía antigua, como la platónica, y no es uno de los tres estadios de la existencia descritos por Kierkegaard."
+ },
+ "4eb71fad-22cd-8f3f-2046-752f9934a411": {
+  "prompt": "Habermas, vinculado a la tradición de la Escuela de Fráncfort, responde a la crítica de la razón instrumental proponiendo la ______, orientada al entendimiento entre sujetos que justifican sus posiciones mediante argumentos en el lenguaje.",
+  "options": [
+   "duda metódica",
+   "dialéctica negativa",
+   "voluntad de poder",
+   "acción comunicativa"
+  ],
+  "explanation": "Habermas contrapone a la racionalidad estratégica, orientada a resultados, la acción comunicativa, que busca el consenso por medio de la argumentación en condiciones de habla libres. La dialéctica negativa es un concepto de Adorno y rechaza las síntesis conciliadoras, sin la idea de entendimiento mediado por el lenguaje. La voluntad de poder es una noción de Nietzsche, ajena a ese debate. La duda metódica es el procedimiento de Descartes para llegar a una certeza del sujeto aislado."
+ },
+ "51dd5f7c-0813-5576-fe2f-f48f388186a1": {
+  "prompt": "Simone de Beauvoir escribió que \"no se nace mujer: se llega a serlo\". En el marco del existencialismo, esa frase sostiene que:",
+  "options": [
+   "Las mujeres poseen una esencia biológica fija, que determina su destino social desde el nacimiento",
+   "El género es una creación divina, y la sumisión femenina es consecuencia necesaria de ese plan",
+   "El ser mujer no se deriva de una esencia natural, sino de condiciones sociales y de elecciones que moldean la existencia",
+   "La libertad humana no existe, pues la sociedad determina por completo las acciones de cada persona"
+  ],
+  "explanation": "Aplicando la idea de que la existencia precede a la esencia, Beauvoir muestra que la condición femenina se construye socialmente y que puede transformarse. Defender una esencia biológica fija va contra la tesis. La negación total de la libertad contradice el existencialismo, que reconoce condicionamientos sin eliminarla. Y la explicación divina no participa en la argumentación de la autora, que es laica."
+ },
+ "62dd7d42-0c9b-83f3-3ee6-472f1d34ec14": {
+  "prompt": "En Así habló Zaratustra, el espíritu pasa por tres metamorfosis: camello, león y niño. El camello carga el peso de los valores establecidos, diciendo \"yo debo\". Ese estadio representa:",
+  "options": [
+   "La creación de nuevos valores, con inocencia y espontaneidad, que afirman la vida",
+   "La búsqueda del placer inmediato, que vuelve al individuo indiferente a los deberes morales",
+   "El rechazo valiente de los antiguos valores, afirmado por el \"yo quiero\" y por la libertad conquistada",
+   "La sumisión a las normas recibidas de la tradición, asumidas como un fardo sin cuestionamiento"
+  ],
+  "explanation": "El camello simboliza el espíritu que se somete y carga valores impuestos (\"yo debo\"). La creación inocente de nuevos valores corresponde al niño, y el rechazo valiente, al león, que dice \"yo quiero\" y rompe con el deber. La búsqueda del placer inmediato no es uno de los estadios descritos en el texto."
+ },
+ "69765966-835b-109f-2755-9281a1b9cb1e": {
+  "prompt": "Nietzsche propone el \"eterno retorno\" como prueba: ¿y si un demonio dijera que vivirás esta misma vida infinitas veces, sin cambio alguno? La pregunta sirve para verificar:",
+  "options": [
+   "Si la persona desea escapar del ciclo de sufrimiento mediante la renuncia a la vida, como propone el ascetismo",
+   "Si la persona cree en la reencarnación y se prepara para una vida futura mejor",
+   "Si la persona afirma la vida entera, con dolores y alegrías, hasta el punto de quererla de nuevo",
+   "Si la persona logra probar científicamente que el tiempo es circular y que los eventos se repiten"
+  ],
+  "explanation": "El eterno retorno funciona como criterio ético y existencial: la vida solo se afirma plenamente si se aceptaría vivirla repetidamente. No se trata de creencia en la reencarnación ni de prueba científica sobre el tiempo. La renuncia ascética a la vida es justamente lo que Nietzsche critica como negación de la vida."
+ },
+ "6c047423-1602-e961-3fb7-d7049c08dadc": {
+  "prompt": "Cuando Nietzsche escribe que \"Dios ha muerto\", no habla de un hecho teológico, sino de un diagnóstico cultural. ¿Qué indica la expresión?",
+  "options": [
+   "Que la creencia en el Dios cristiano dejó de fundamentar valores, lo que expone la cultura al nihilismo",
+   "Que Dios fue derrotado en una batalla cósmica y la humanidad celebra su ausencia",
+   "Que la religión debe fortalecerse, pues su pérdida trae felicidad y armonía universales",
+   "Que la ciencia demostró, con pruebas empíricas, que Dios nunca existió y que la moral es innecesaria"
+  ],
+  "explanation": "La frase señala que los valores sostenidos por la fe dejaron de tener fuerza de fundamento, abriendo camino al nihilismo y al desafío de crear nuevos valores. No trata de una batalla cósmica. Nietzsche tampoco afirma que la ciencia probó la inexistencia de Dios y volvió innecesaria la moral. Y no propone fortalecer la religión: analiza las consecuencias de su pérdida."
+ },
+ "94e3f3f0-9744-e4cd-725a-762ae18b9d6e": {
+  "prompt": "En La gaya ciencia, Nietzsche plantea la hipótesis de un demonio que le dice a alguien que su vida se repetirá, idéntica, infinitas veces. Entendida como experimento mental, esta idea del eterno retorno sirve principalmente para:",
+  "options": [
+   "probar si la persona logra afirmar su propia vida hasta el punto de desear repetirla, sin pedir otra existencia",
+   "proponer una teoría cosmológica comprobable, según la cual el tiempo es cíclico y cada vida se repite de hecho, idéntica, sin fin",
+   "sostener que nada importa, ya que todo se repite y ninguna elección altera el curso de los acontecimientos",
+   "consolar al individuo con la promesa de que los sufrimientos de esta vida serán compensados en una existencia futura"
+  ],
+  "explanation": "Como experimento mental, el eterno retorno mide la capacidad de afirmar la vida tal como es: quien la aceptaría repetida infinitamente la afirma plenamente. Tratarlo como teoría cosmológica comprobada ignora que, en el texto, aparece como hipótesis para ser pensada, no como prueba. Prometer compensación en otra vida es lo opuesto: la idea rechaza el más allá y pide afirmación de esta vida. Y la lectura nihilista, 'nada importa', invierte el sentido: la repetición eleva el peso de cada elección, en lugar de anularlo."
+ },
+ "9c252b87-b547-7230-0081-ac20b1919b8d": {
+  "prompt": "En El mito de Sísifo, Albert Camus afirma que el absurdo nace del enfrentamiento entre el deseo humano de sentido y el silencio irracional del mundo. Ante ese enfrentamiento, la posición defendida por Camus es:",
+  "options": [
+   "mantener la lucidez ante el absurdo y vivir en rebeldía, sin suicidio y sin esperanza trascendente",
+   "considerar el suicidio la única respuesta coherente, pues la vida sin sentido objetivo no merece ser vivida",
+   "dar un salto de fe en Dios, que restaura el sentido perdido y disuelve la tensión con el mundo",
+   "descubrir, por la razón, un sentido objetivo oculto en la realidad, lo que elimina la sensación de absurdo"
+  ],
+  "explanation": "Camus rechaza las dos fugas: el suicidio, que elimina uno de los términos del enfrentamiento, y el 'suicidio filosófico' del salto de fe, que lo disuelve por esperanza trascendente. La salida es vivir lúcidamente en la tensión, en rebeldía, libertad y pasión. Tomar el suicidio como respuesta coherente es la hipótesis que él examina para rechazarla. Hallar un sentido objetivo por la razón ignora la premisa del silencio del mundo."
+ },
+ "9c410138-1f66-6847-2952-2c68d83ef61e": {
+  "prompt": "Un empleado se niega a cambiar de comportamiento en el trabajo y declara: 'No puedo hacer nada, yo soy así, es mi naturaleza'. En la filosofía de Sartre, esa actitud es un ejemplo de:",
+  "options": [
+   "mala fe, pues el sujeto niega su propia libertad al tratarse como una cosa dotada de esencia fija",
+   "angustia ética, pues el sujeto teme un peligro determinado y específico en el ambiente de trabajo",
+   "autenticidad, pues el sujeto reconoce su condición y asume plenamente la responsabilidad por lo que hace",
+   "absurdo, pues el sujeto percibe el contraste entre su búsqueda de sentido y el silencio del mundo, y se rebela"
+  ],
+  "explanation": "La mala fe es la huida de la libertad: el sujeto se hace objeto, atribuyendo la conducta a una esencia o circunstancia. Autenticidad sería asumir la libertad y la responsabilidad, lo opuesto del caso. El absurdo es una categoría de Camus, ligada al enfrentamiento entre el deseo de sentido y el silencio del mundo. La angustia sartriana no es miedo a un peligro determinado, sino conciencia de la libertad y de la responsabilidad total por las elecciones."
+ },
+ "a8356041-d81c-f244-0f25-e3aeefcefe2f": {
+  "prompt": "Un grupo sin poder para enfrentar a sus opresores pasa a llamar 'malo' al comportamiento orgulloso y fuerte de ellos y 'bueno' a su propia humildad y debilidad. En la Genealogía de la moral, Nietzsche explicaría ese proceso por el:",
+  "options": [
+   "resentimiento, que transforma la impotencia en virtud e invierte los valores de la moral de los señores",
+   "imperativo categórico, que ordena actuar según máximas que puedan valer como ley universal, conforme a la fórmula de Kant",
+   "cálculo hedonista, en el que cada persona mide placeres y dolores antes de juzgar una acción",
+   "contrato social, en el que los débiles ceden derechos a cambio de protección contra los fuertes"
+  ],
+  "explanation": "Para Nietzsche, la moral de los débiles nace del resentimiento: quien no puede actuar contra el fuerte reinterpreta su propia impotencia como mérito y el poder ajeno como mal. El imperativo categórico es de Kant y trata de la universalidad, no del origen psicológico de los valores. El contrato social es tema de los contractualistas, y el cálculo hedonista es del utilitarismo; ninguno explica la inversión de los valores."
+ },
+ "b88866ca-efa9-9eb6-d1e2-6cde8fe78239": {
+  "prompt": "Sartre afirma que el ser humano está \"condenado a ser libre\". La expresión quiere decir que:",
+  "options": [
+   "La libertad es un castigo impuesto por Dios a los seres humanos que desobedecieron sus leyes",
+   "La libertad existe solo para algunos, pues la mayoría está atada a destinos que no puede cambiar",
+   "La libertad es una ilusión, pues todas las acciones están determinadas por leyes naturales necesarias",
+   "La libertad no es opcional: incluso negarse a elegir es elegir, y hay responsabilidad"
+  ],
+  "explanation": "La \"condena\" indica que el ser humano no elige ser libre y no puede deshacerse de la libertad: no elegir ya es elegir. Dios como autor del castigo contradice el ateísmo de Sartre. Restringir la libertad a algunos o volverla ilusión por determinismo va contra la tesis central de que todos son libres y responsables."
+ },
+ "e8240f82-5ba4-731d-99cc-1b15698a7b91": {
+  "prompt": "En El nacimiento de la tragedia, Nietzsche contrapone dos impulsos artísticos: el apolíneo y el dionisíaco. Lo dionisíaco corresponde:",
+  "options": [
+   "A la fe racional en un mundo moral perfecto, en el que el bien siempre es recompensado",
+   "A la serenidad de las formas bien delimitadas, de la medida y de la claridad racional, ligadas a las artes plásticas",
+   "A la embriaguez, al éxtasis y a la disolución de los límites del individuo, ligados a la música y a la vida",
+   "A la indiferencia ante el dolor, que el sabio alcanza por medio de la razón y del control de las pasiones"
+  ],
+  "explanation": "Lo dionisíaco, en Nietzsche, es el impulso hacia la desmesura, el éxtasis y la fusión con la vida, expresado en la música. La serenidad y la forma definida describen lo apolíneo. La fe racional en un mundo moral es una idea que el autor critica. Y la indiferencia ante el dolor mediante el control de las pasiones recuerda al estoicismo, y no a lo dionisíaco."
+ },
+ "f3ac165a-fb47-44d0-e49c-8d5625c70cce": {
+  "prompt": "Sartre dice que, en un cortapapeles, la esencia (su función) precede a la existencia, pues fue pensado antes de ser hecho. En cambio, en el ser humano, \"la existencia precede a la esencia\". Eso significa que:",
+  "options": [
+   "El ser humano es fruto de un destino trazado, que cumple incluso contra su voluntad",
+   "El ser humano solo existe cuando piensa, y deja de existir al dejar de reflexionar",
+   "El ser humano nace con una naturaleza fija, definida por Dios antes de su existencia",
+   "El ser humano primero existe y se define después por sus elecciones, sin naturaleza predeterminada"
+  ],
+  "explanation": "La tesis sartriana es que no hay naturaleza humana previa: cada uno se construye por lo que elige hacer. Una naturaleza fija creada por Dios es justamente lo que él niega como ateo. El destino trazado eliminaría la libertad, centro de la filosofía sartriana. Y ligar la existencia al acto de pensar remite al cogito cartesiano, y no al existencialismo."
+ },
+ "f4ce895b-bb5f-9492-0056-2ef185a0ed80": {
+  "prompt": "En el ensayo sobre la obra de arte en la era de su reproductibilidad técnica, Walter Benjamin afirma que la reproducción masiva atrofia el 'aura' de la obra. Considerando la posición del autor, la interpretación más precisa es:",
+  "options": [
+   "la reproducción técnica amplía el aura, pues lleva la misma obra a más personas y refuerza su carácter único, sagrado e irrepetible",
+   "el aura es un concepto exclusivamente económico, referido al precio de mercado que alcanzan las obras originales en las subastas y galerías",
+   "el aura, ligada a la unicidad de la obra, se pierde en la reproducción, y el valor de culto cede ante el de exposición, con potencial emancipador",
+   "el autor ve en la reproducción solo decadencia cultural, sin reconocer ningún potencial emancipador en las nuevas técnicas, como el cine"
+  ],
+  "explanation": "Benjamin define el aura como la presencia única de la obra en el tiempo y en el espacio; la reproducción técnica la destruye y deja de lado el valor de culto en favor del valor de exposición, lo que él considera ambivalente y con potencial politizador (cine, fotografía). Decir que la reproducción amplía el aura invierte el argumento. Atribuirle a Benjamin solo lamento ignora su optimismo parcial, que lo distingue de Adorno. Reducir el aura a precio de mercado desconsidera su sentido estético e histórico."
+ },
+ "fb3d3f02-3c0c-c1c5-96d1-e6abb028d093": {
+  "prompt": "En la genealogía de la moral, Nietzsche sugiere que ciertos valores, como la humildad y la compasión, surgieron como una forma de que los débiles reinterpretaran su condición, a partir del resentimiento contra los fuertes. La tesis central de este argumento es que",
+  "options": [
+   "los valores morales tienen origen histórico y psicológico, y no un fundamento eterno y neutro",
+   "la moral cristiana es la única expresión legítima de la voluntad de poder de los individuos superiores",
+   "la razón científica, por sí sola, puede determinar qué es bueno y malo para todos",
+   "los valores son innatos e idénticos en todas las épocas, independientemente de la cultura"
+  ],
+  "explanation": "Nietzsche investiga la genealogía de los valores, mostrando que se producen en contextos históricos por fuerzas psicológicas como el resentimiento, y no por un origen divino o racional neutro. Criticaba justamente la moral cristiana, por eso no la ve como expresión de la voluntad de poder; rechaza valores universales y eternos; y no atribuye a la ciencia el poder de fundar valores."
+ },
+ "069404a7-815a-9cc0-c75a-8cc45586e419": {
+  "prompt": "En la Crítica de la razón pura, Kant propone una \"revolución copernicana\": en lugar de suponer que el conocimiento se rige por los objetos, supone que los objetos, en cuanto fenómenos, se rigen por las condiciones del sujeto cognoscente. Eso quiere decir que:",
+  "options": [
+   "La experiencia es innecesaria, pues el conocimiento del mundo proviene de ideas innatas de la razón",
+   "Espacio, tiempo y categorías del entendimiento, anteriores a la experiencia, moldean cómo se nos aparecen los objetos",
+   "El sujeto es pasivo, y los objetos imprimen en él sus cualidades sin ninguna contribución suya",
+   "El conocimiento es imposible, pues el sujeto no puede tener ningún contacto con los objetos del mundo"
+  ],
+  "explanation": "La inversión kantiana atribuye al sujeto formas a priori (espacio, tiempo, categorías), que estructuran la experiencia. La pasividad del sujeto es la posición empirista clásica que él supera. Negar cualquier contacto con los objetos sería escepticismo radical, que Kant combate. Y prescindir de la experiencia sería racionalismo dogmático, pues para Kant, sin intuiciones sensibles, los conceptos están vacíos."
+ },
+ "08198099-3de4-5020-a52f-d147b7d0dd85": {
+  "prompt": "En \"Respuesta a la pregunta: ¿qué es la Ilustración?\", Kant define la minoría de edad como \"la incapacidad de servirse del propio entendimiento sin la guía de otro\" y agrega que es culpable cuando faltan decisión y valentía. La salida de la minoría de edad exige, entonces:",
+  "options": [
+   "Aceptar las tradiciones sin examen, para evitar los riesgos de equivocarse al pensar por uno mismo",
+   "Esperar que el Estado imponga la verdad, pues corresponde al gobierno decidir qué es racional",
+   "Atreverse a pensar por cuenta propia (sapere aude), usando el propio entendimiento sin tutela",
+   "Obedecer a tutores, como sacerdotes y médicos, que piensan en nuestro lugar y garantizan el orden"
+  ],
+  "explanation": "Para Kant, la Ilustración es la valentía de usar la propia razón (sapere aude), saliendo de la dependencia de tutores. Obedecer a tutores y aceptar tradiciones sin examen es lo que él llama minoría de edad. Y dejar que el Estado defina lo racional también es tutela, lo opuesto de la autonomía del pensamiento."
+ },
+ "28a486a2-b7eb-6bf7-76ac-0a1a5f45671f": {
+  "prompt": "Un estudiante resuelve un problema difícil dividiéndolo en partes más pequeñas y más simples, para estudiar cada una antes de reunir todo. ¿Qué regla del método cartesiano aplica?",
+  "options": [
+   "La regla de la enumeración, que manda basar el razonamiento en una única observación sensible",
+   "La regla de la evidencia, que manda aceptar como verdadero lo que enseña la tradición sin examen",
+   "La regla del orden, que manda comenzar siempre por las ideas más complejas y confusas del problema",
+   "La regla del análisis, que manda dividir cada dificultad en las partes necesarias para resolverla"
+  ],
+  "explanation": "Dividir en partes es el análisis, segunda regla del método. La evidencia exige aceptar solo lo que se presenta clara y distintamente, y no lo que enseña la tradición. El orden pide comenzar por lo simple, yendo hacia lo complejo. La enumeración manda revisar todo para no omitir nada; no se basa en una observación aislada."
+ },
+ "317c4cda-ee4e-decd-1c23-1d16f0abdf74": {
+  "prompt": "Al observar que una bola de billar golpea a otra, que entonces se mueve, decimos que la primera causó el movimiento de la segunda. Según David Hume, lo que realmente percibimos en ese caso es:",
+  "options": [
+   "apenas la sucesión constante de dos eventos; la conexión necesaria no se da en la experiencia y nace del hábito",
+   "la fuerza que se transmite de una bola a la otra, perceptible por los sentidos en cada caso particular de colisión",
+   "una relación lógica demostrable por la razón, de modo que negar que la segunda se mueva sería una contradicción",
+   "una categoría del entendimiento, que antecede a la experiencia y organiza los fenómenos en causas y efectos necesarios"
+  ],
+  "explanation": "Hume muestra que solo observamos contigüidad y sucesión; la idea de conexión necesaria proviene de la expectativa creada por el hábito. La percepción de una fuerza transmitida es lo que él dice que no existe en la experiencia. La demostración lógica se descarta porque lo contrario de un hecho de causa y efecto es concebible sin contradicción. La causalidad como categoría a priori es la respuesta posterior de Kant, no la posición de Hume."
+ },
+ "39963a73-8746-a452-8263-824aea21a9b6": {
+  "prompt": "Descartes afirma que ciertas ideas, como la de perfección y la de las verdades geométricas, son innatas: surgen de la propia razón. Un empirista como Locke discreparía, porque defendería que:",
+  "options": [
+   "Las ideas son impresas en la mente por Dios al nacer y permanecen fijas a lo largo de la vida",
+   "Toda idea proviene de la razón, y la experiencia sirve para distraernos y confundir al entendimiento",
+   "La mente es como una hoja en blanco, y todas las ideas derivan de la experiencia",
+   "El conocimiento es imposible, pues ninguna idea de la mente corresponde de hecho al mundo"
+  ],
+  "explanation": "Locke rechaza las ideas innatas y propone la mente como tabula rasa, llenada por la experiencia (sensación y reflexión). Decir que todo proviene de la razón es la tesis racionalista, que él combate. La impresión divina de las ideas es una versión del innatismo, que también rechaza. Declarar imposible el conocimiento sería escepticismo, que Locke no defiende."
+ },
+ "458ac5c7-a8b9-5912-a946-d15096d80847": {
+  "prompt": "John Locke compara la mente humana al nacer con una hoja en blanco (tabula rasa). Para el empirismo lockeano, esa imagen significa que:",
+  "options": [
+   "la mente no trae ideas innatas y todo su contenido proviene de la experiencia, por sensación y por reflexión",
+   "el conocimiento solo es seguro cuando se deduce por razón pura, sin ninguna participación de los sentidos",
+   "el conocimiento verdadero es un recuerdo de ideas contempladas por el alma antes del nacimiento",
+   "la idea de Dios está grabada en todo ser humano desde el nacimiento y sirve de punto de partida del saber"
+  ],
+  "explanation": "Locke niega las ideas innatas: la mente se llena por la experiencia externa (sensación) y por la observación de sus propias operaciones (reflexión). La reminiscencia es la tesis platónica. La idea innata de Dios es justamente el tipo de idea que Locke critica en el Ensayo. La deducción por razón pura sin sentidos caracteriza al racionalismo cartesiano, opuesto al empirismo."
+ },
+ "48ba8571-d80b-9a88-98fc-fed8a3fb42d3": {
+  "prompt": "Una empresa trata a sus trabajadores solo como piezas desechables, sin considerar sus necesidades ni su valor. A la luz de la fórmula de la humanidad del imperativo categórico, esa práctica es condenable porque:",
+  "options": [
+   "Reduce la suma de la felicidad general, lo que contraría el principio de utilidad",
+   "Trata a las personas solo como medio, sin respetarlas como fines en sí mismas, dotadas de dignidad",
+   "Impide que los trabajadores adquieran virtudes como la templanza, en la visión aristotélica",
+   "No es una práctica común en el mercado, y por lo tanto contraría las costumbres económicas"
+  ],
+  "explanation": "La fórmula de la humanidad manda tratar siempre a la persona como fin y nunca solo como medio. El principio de utilidad es utilitarista. El argumento de las costumbres económicas es relativista. La referencia a la templanza remite a Aristóteles. El criterio de Kant es la dignidad, no el saldo de felicidad ni el hábito social."
+ },
+ "688ebd07-f5c0-aa99-c811-d3e937b7934e": {
+  "prompt": "Un razonamiento afirma: 'El futuro se parecerá al pasado, pues en todas las ocasiones pasadas el curso de la naturaleza se mantuvo uniforme'. Según la crítica de Hume a la inducción, el defecto de ese razonamiento es que:",
+  "options": [
+   "presupone lo que pretende probar, pues la uniformidad de la naturaleza solo se apoya en la propia experiencia pasada",
+   "depende solo de más observaciones, que, acumuladas en número suficiente, lo convertirían en una demostración racional",
+   "es rigurosamente demostrable por la razón, pero parece dudoso al sentido común por causa del hábito",
+   "contiene una contradicción lógica, ya que el pasado y el futuro pertenecen a tiempos diferentes y no tienen nada en común"
+  ],
+  "explanation": "Hume observa que inferir el futuro a partir del pasado exige el principio de que la naturaleza es uniforme, y ese principio solo se apoya en la experiencia pasada: hay circularidad. No hay contradicción lógica, pues lo contrario es concebible. Acumular observaciones no resuelve el problema, porque la dificultad es de justificación del principio, no de cantidad. Hume niega que la inducción sea una demostración racional; descansa en el hábito."
+ },
+ "7169bad9-ac01-4d1e-654e-c167b242ae5a": {
+  "prompt": "Descartes decide dudar de todo lo que pueda ponerse en duda, incluso de los sentidos y de las verdades matemáticas. Al final, encuentra algo que resiste la duda. ¿Qué encuentra y por qué?",
+  "options": [
+   "La existencia de ideas innatas sobre los colores, pues toda percepción sensible es indudable",
+   "La existencia del mundo material, pues los sentidos nunca engañan a quien los usa con atención",
+   "La existencia de sí mismo como ser pensante, pues al dudar necesita existir para pensar",
+   "La existencia de Dios, que demuestra antes que cualquier otra verdad y sin la duda"
+  ],
+  "explanation": "El cogito (pienso, luego existo) resiste la duda: dudar ya es pensar, y pensar supone un sujeto. El mundo material y los sentidos son justamente puestos en duda por los argumentos del engaño. Dios solo se demuestra después del cogito, y no antes. Y la percepción sensible, por su variabilidad, es el primer blanco de la duda, y no un punto firme."
+ },
+ "784aaa69-db1a-5f10-3b6d-cb5966694c6e": {
+  "prompt": "Kant definió la Ilustración como la salida del ser humano de su 'minoría de edad', de la cual él mismo sería culpable. En ese contexto, la minoría de edad consiste en la",
+  "options": [
+   "incapacidad de pensar con autonomía, sin la tutela de otro, por comodidad o falta de valentía",
+   "falta de edad legal para votar y participar en elecciones en un Estado moderno",
+   "prohibición impuesta por leyes para que los ciudadanos estudien ciencias y lenguas extranjeras",
+   "ausencia de bienes materiales que permitan al individuo sostenerse con independencia"
+  ],
+  "explanation": "En 'Respuesta a la pregunta: ¿qué es la Ilustración?', la minoría de edad es la dependencia intelectual: dejar que otros piensen por nosotros por pereza o cobardía; el lema es 'atrévete a saber'. No se trata de edad legal, de pobreza material ni de prohibición legal de estudios, aunque condiciones externas puedan dificultar la autonomía."
+ },
+ "7b71b5ea-b5ae-3d7a-e310-1e794fd7fe6f": {
+  "prompt": "Dos empleados devuelven una suma de dinero encontrada en la empresa. El primero lo hace por miedo a ser filmado y castigado; el segundo, por reconocer que es su deber, aun sin que nadie lo observe. Según la ética kantiana, el valor moral pertenece:",
+  "options": [
+   "solo a la acción del primero, porque el temor al castigo es lo que mantiene el orden social",
+   "a ninguna de las dos, pues la devolución solo tiene valor moral cuando produce la mayor felicidad para el mayor número",
+   "a las dos acciones en igual medida, ya que el resultado fue el mismo, la devolución de la suma",
+   "solo a la acción del segundo, que actúa por deber y por respeto a la ley moral, es decir, con autonomía"
+  ],
+  "explanation": "Para Kant, el valor moral está en la motivación: actuar por deber, con autonomía, y no solo en conformidad con el deber. El primero actúa por inclinación (miedo), lo que configura heteronomía, y su acción no tiene valor moral. Igualar las dos acciones por el resultado es el razonamiento consecuencialista. Atribuir valor al miedo al castigo invierte la tesis. Y condicionar el valor a la felicidad del mayor número es el criterio utilitarista, que mide por el resultado y no por la intención."
+ },
+ "a3489ad0-eeb7-26a4-ec45-f6953294be5a": {
+  "prompt": "Descartes, en la búsqueda de una certeza que resistiera cualquier duda, concluyó que, aun dudando de todo, no podía dudar de que dudaba. De esa constatación surgió su célebre fórmula 'pienso, luego existo', que representa:",
+  "options": [
+   "la conclusión de que solo la experiencia sensible garantiza certeza, como defienden los empiristas",
+   "la primera verdad indudable, a partir de la cual pretende reconstruir el edificio del conocimiento",
+   "la prueba de que el mundo exterior es una ilusión, lo que dispensa todo estudio de la naturaleza y de la experiencia",
+   "la defensa de que la duda debe mantenerse para siempre, sin que se llegue a certeza alguna"
+  ],
+  "explanation": "El cogito es la primera verdad que resiste la duda y sirve de punto de partida para reconstruir el saber. Descartes no prueba que el mundo externo sea una ilusión: después del cogito, busca fundamentar su existencia. Atribuir la certeza a la experiencia sensible es la tesis empirista, que él rechaza. Y mantener la duda para siempre contradice el propósito, pues la duda es solo un método para llegar a la certeza."
+ },
+ "a429bc30-8286-b2ee-b199-812e0866a6a2": {
+  "prompt": "En el texto 'Respuesta a la pregunta: ¿qué es la Ilustración?', Kant define la Ilustración como la salida del hombre de su minoría de edad y usa el lema '¡Sapere aude!'. Ese lema invita a:",
+  "options": [
+   "acumular el mayor número posible de conocimientos enciclopédicos para luego transmitirlos a la sociedad",
+   "seguir fielmente las tradiciones heredadas, pues condensan la sabiduría acumulada por los antepasados",
+   "servirse del propio entendimiento, sin la tutela de otro, para pensar y juzgar por sí mismo",
+   "confiar en las autoridades religiosas y políticas, que saben mejor qué es bueno para todos"
+  ],
+  "explanation": "Para Kant, la minoría de edad es la incapacidad de usar el entendimiento sin la guía de otro; Sapere aude es la valentía de pensar por sí mismo. Seguir tradiciones sin examen es lo opuesto de la autonomía. Acumular saberes no equivale a pensar autónomamente. Confiar en las autoridades es la tutela que la Ilustración busca superar."
+ },
+ "abfe103c-9727-d5f0-8db6-9c10f454520f": {
+  "prompt": "Locke propone un experimento: tres cuencos, uno de agua fría, otro caliente y uno tibio. La mano izquierda, antes en la fría, y la derecha, antes en la caliente, se ponen en la tibia: una siente calor; la otra, frío. Él usa el ejemplo para sostener que cualidades como el calor, el color y el sabor:",
+  "options": [
+   "Son cualidades primarias, presentes en los propios cuerpos, independientemente de quien los perciba",
+   "Son ilusiones sin correspondencia en el mundo, y por eso el conocimiento de la naturaleza es imposible",
+   "Son ideas innatas, pues todos coinciden sobre ellas, y no dependen de ninguna experiencia sensible",
+   "Son cualidades secundarias, que dependen del sujeto, a diferencia de la extensión y la forma, propias de los cuerpos"
+  ],
+  "explanation": "La misma agua produce sensaciones opuestas en manos diferentes (una que venía del calor, otra del frío), lo que muestra que el calor depende del estado del sujeto: es una cualidad secundaria, a diferencia de la extensión y la forma, cualidades primarias de los cuerpos. Llamarlas cualidades primarias contradice el propio experimento. Las ideas innatas son rechazadas por Locke, que fundamenta el conocimiento en la experiencia. Y tratarlas como ilusiones sin correspondencia es demasiado radical: para Locke, esas ideas resultan de poderes reales de los cuerpos para afectar nuestros sentidos."
+ },
+ "b4a4d40b-890c-178a-db79-6b5b1721e27e": {
+  "prompt": "Locke compara la mente humana al nacer con una hoja en blanco, idea conocida después como tabula rasa. Eso significa que, para él:",
+  "options": [
+   "Todas las ideas ya están en la mente desde el nacimiento, y la experiencia solo las despierta",
+   "Solo las ideas matemáticas son verdaderas, y todas las demás son ilusiones de los sentidos",
+   "Todas las ideas provienen de la experiencia, por sensación y reflexión de la mente",
+   "La mente es incapaz de formar ideas, y el conocimiento depende de la autoridad de los maestros"
+  ],
+  "explanation": "Locke niega las ideas innatas: la mente sería como una hoja en blanco (expresión conocida después como tabula rasa), llenada por la experiencia, por sensación y reflexión. La presencia de ideas desde el nacimiento es la tesis innatista de Descartes. Decir que la mente es incapaz de formar ideas contradice el papel activo de la reflexión. Y privilegiar la matemática sobre las demás ideas es posición racionalista."
+ },
+ "b5630533-95ec-20e2-5cfa-a3135a1304aa": {
+  "prompt": "Para Kant, solo conocemos las cosas tal como se nos aparecen (fenómenos), moldeadas por nuestras formas de sensibilidad y entendimiento, y no como son en sí mismas (noúmeno o cosa en sí). ¿Qué consecuencia se sigue de eso?",
+  "options": [
+   "No hay límite para el saber: la razón puede conocer la cosa en sí tan bien como los fenómenos.",
+   "Todo conocimiento es ilusorio, y ni siquiera la ciencia de la naturaleza tiene valor objetivo.",
+   "Hay un límite para el conocimiento teórico: sobre la cosa en sí, Dios o el alma, la razón no obtiene saber científico.",
+   "Solo los sentidos, y no el entendimiento, contribuyen al conocimiento, y por eso el saber proviene únicamente de la experiencia."
+  ],
+  "explanation": "La distinción fenómeno/cosa en sí impone límites a la razón pura: esta no puede tener conocimiento teórico de lo que sobrepasa la experiencia posible. Decir que no hay límites es la posición dogmática criticada por Kant. La ciencia newtoniana, sin embargo, tiene validez objetiva dentro de los fenómenos, de modo que el conocimiento no es ilusorio. Y reducir el saber a los sentidos ignora el papel de las categorías del entendimiento."
+ },
+ "bd90c4ef-ed57-552a-a3fa-5a879822f7c7": {
+  "prompt": "Una empresa contrata trabajadores en condiciones degradantes y los trata solo como instrumentos para elevar la ganancia. A la luz de la fórmula de la humanidad del imperativo categórico, esa práctica es moralmente condenable porque:",
+  "options": [
+   "trata a las personas solo como medios y no también como fines en sí mismas, irrespetando su dignidad racional",
+   "contraría la voluntad de Dios expresada en las Escrituras, que prohíbe toda forma de contratación de trabajadores",
+   "produce menos felicidad total que las alternativas disponibles, lo que viola el principio de la mayor utilidad",
+   "genera consecuencias negativas para la imagen de la empresa, lo que perjudica sus intereses de largo plazo"
+  ],
+  "explanation": "La fórmula de la humanidad exige tratar a la humanidad, en uno mismo y en los demás, siempre como fin y nunca solo como medio; instrumentalizar personas viola esa exigencia independientemente de las consecuencias. La justificación por la felicidad total es utilitarista, no kantiana. La referencia a la voluntad divina contraría la autonomía kantiana. La preocupación por la imagen es un cálculo de interés, que el imperativo categórico no acepta como fundamento moral."
+ },
+ "c2d3904e-8603-8f83-1b2f-6520765132d8": {
+  "prompt": "En la Crítica de la razón pura, Kant propone una 'revolución copernicana': en lugar de suponer que el conocimiento se rige por los objetos, supone que los objetos se rigen por nuestro modo de conocer. Una consecuencia de esa propuesta es que:",
+  "options": [
+   "todo conocimiento deriva exclusivamente de la experiencia, y el espacio y el tiempo son hábitos adquiridos por repetición",
+   "conocemos los fenómenos, estructurados por las formas del sujeto (espacio, tiempo, categorías), pero no la cosa en sí",
+   "conocemos la cosa en sí exactamente como es, pues la razón pura reproduce fielmente la estructura de lo real en sí",
+   "no podemos conocer nada con certeza, pues la mente es incapaz de organizar las impresiones de los sentidos"
+  ],
+  "explanation": "La revolución copernicana kantiana afirma que las condiciones del conocimiento están en el sujeto: espacio y tiempo (formas de la sensibilidad) y categorías (del entendimiento) moldean la experiencia, que entonces se limita al fenómeno. El conocimiento de la cosa en sí tal como es describe el racionalismo dogmático. Derivarlo todo de la experiencia y tratar espacio y tiempo como hábito es empirismo al modo de Hume. El escepticismo total es la conclusión que Kant intenta evitar al fundamentar la ciencia en el sujeto."
+ },
+ "c474aa00-7415-e2e9-d11f-32fe1abb556c": {
+  "prompt": "En las Meditaciones, Descartes duda de los sentidos, de los sueños e incluso de las verdades matemáticas, planteando la hipótesis de un genio maligno engañador. ¿Cuál es la función de esa duda radical en el proyecto cartesiano?",
+  "options": [
+   "Servir de método provisional para eliminar todo lo que no sea absolutamente cierto y alcanzar un fundamento firme.",
+   "Probar que Dios no existe, pues un creador bondadoso no permitiría la hipótesis del genio engañador.",
+   "Establecer el escepticismo como posición definitiva, ya que ninguna verdad puede alcanzarse por la razón ni por los sentidos.",
+   "Mostrar que los sentidos son la única fuente confiable, pues la razón está más sujeta a errores."
+  ],
+  "explanation": "La duda cartesiana es metódica y provisional: sirve para eliminar lo que admite duda y encontrar un fundamento indudable, el cogito. No es escepticismo definitivo, pues Descartes pretende superarlo. No busca probar que Dios no existe; él recurre después a la existencia de un Dios no engañador. Y él no concluye que los sentidos sean confiables: duda de ellos justamente porque a veces nos engañan."
+ },
+ "c5ab26bd-80bc-e5b9-d72b-b3b9c975850e": {
+  "prompt": "En el pasaje del Tratado de la naturaleza humana conocido como ley de Hume, el autor cuestiona el razonamiento de quien, partiendo de constataciones sobre hechos, llega a prescripciones morales. ¿Cuál es el problema que señala?",
+  "options": [
+   "La falsedad de toda afirmación sobre hechos, pues la experiencia sensible nunca da conocimiento seguro sobre el mundo",
+   "La inexistencia de deber moral sin un mandamiento divino, razón por la cual la observación de los hechos nada dice sobre la conducta",
+   "La superioridad de los hechos sobre los principios morales, razón por la cual debemos seguir la costumbre más frecuente",
+   "La imposibilidad de derivar lógicamente un deber ser de un ser, pues premisas solo descriptivas no generan una conclusión prescriptiva"
+  ],
+  "explanation": "Hume llama la atención sobre el salto del es al debe: describir cómo actúan las personas no basta para concluir cómo deben actuar, siendo necesaria una premisa normativa adicional. Decir que toda afirmación sobre hechos es falsa confunde el punto con escepticismo sobre la experiencia, que no es el problema discutido. La idea de que el deber depende de un mandamiento divino no aparece en el argumento, que trata de lógica y no de teología. Mandar seguir la costumbre más frecuente comete exactamente el salto criticado, tratando lo que ocurre como lo que se debe hacer."
+ },
+ "e7fdb43a-bd43-d80c-51d0-6322e67293b4": {
+  "prompt": "Berkeley defiende que \"ser es ser percibido\" (esse est percipi). Una consecuencia de esa tesis para los objetos materiales es que:",
+  "options": [
+   "Son combinaciones de átomos y vacío, que existen sin que nadie necesite percibirlos",
+   "Son copias imperfectas de ideas eternas, que existen en un mundo separado de lo sensible",
+   "Existen como sustancias independientes de la percepción, y su conocimiento es imposible",
+   "No existen independientemente de una mente que los perciba, lo que lo lleva a negar la materia independiente"
+  ],
+  "explanation": "Para Berkeley, lo que llamamos objetos materiales son colecciones de ideas percibidas; negar la materia independiente de la mente es su inmaterialismo. La existencia independiente de la percepción es la posición que él combate. Átomos y vacío vienen del atomismo antiguo. Y las copias de ideas eternas en otro mundo son platonismo, doctrina muy distinta del empirismo."
+ },
+ "ef15d51f-7a64-ea3f-af75-3a9b9dcd7284": {
+  "prompt": "Descartes admite dos sustancias distintas, la pensante y la extensa. Spinoza, también racionalista, rechaza ese dualismo y afirma que existe una única sustancia, Dios o Naturaleza. Para él, pensamiento y extensión son:",
+  "options": [
+   "dos sustancias independientes, que interactúan por la glándula pineal, como en Descartes",
+   "atributos de esa única sustancia, por medio de los cuales ella se expresa en infinitos modos",
+   "propiedades accidentales de cada cosa singular, que desaparecen cuando el cuerpo se deshace",
+   "ilusiones de la imaginación, sin relación con la sustancia, que carecería de atributos"
+  ],
+  "explanation": "En Spinoza hay una sola sustancia, y pensamiento y extensión son atributos de ella, expresados en infinitos modos. Dos sustancias independientes que interactúan por la glándula pineal describen a Descartes, a quien Spinoza critica. Decir que son ilusiones y que la sustancia no tiene atributos contradice su definición de sustancia. Tomarlos como propiedades accidentales de cosas singulares confunde atributo con modo: los modos son los individuales y perecederos, mientras que los atributos pertenecen a la sustancia."
+ },
+ "ffa7dfe2-1cec-a771-8585-a736237c0690": {
+  "prompt": "Hume observa que, aunque el sol haya salido todos los días, no hay contradicción lógica en suponer que mañana no saldrá. De ello concluye que la creencia de que el sol saldrá es:",
+  "options": [
+   "Fruto del hábito de ver eventos repetidos, y no de una necesidad lógica ni de una causa percibida",
+   "Una revelación divina, que garantiza la regularidad de la naturaleza y se transmite por tradición",
+   "Una verdad lógica necesaria, demostrable solo por el razonamiento, sin recurso a la experiencia",
+   "Una idea innata, presente en toda mente humana desde el nacimiento e independiente de la experiencia"
+  ],
+  "explanation": "Para Hume, la causalidad no se percibe; proviene de la costumbre que crea la repetición, y lo contrario del hecho es concebible sin contradicción. Considerarla una verdad lógica demostrable contradice el argumento. La idea innata es la hipótesis racionalista que Hume rechaza. Y una revelación divina no forma parte de su explicación, que se limita a la experiencia y a la psicología del hábito."
+ },
+ "0080b476-c67f-71ce-27e4-1695cd3d0a7a": {
+  "prompt": "Un gobernante empieza a confiscar arbitrariamente los bienes de sus súbditos, ignorando las leyes que él mismo juró respetar. Entre los contractualistas clásicos, quien sostiene que ese abuso rompe la confianza depositada en el gobierno y legitima la resistencia es:",
+  "options": [
+   "Locke, para quien el gobierno existe por consentimiento a fin de proteger la vida, la libertad y la propiedad, y violarlos autoriza a resistir",
+   "Hobbes, para quien el soberano es autor de las leyes y, al violarlas, pierde la autoridad, lo que autoriza la disolución inmediata del Estado",
+   "Maquiavelo, para quien la conservación del poder por el príncipe es el criterio supremo y dispensa cualquier límite legal o derecho natural",
+   "Rousseau, para quien la propiedad es el fundamento de la sociedad y debe ser protegida por el gobernante contra toda forma de impugnación"
+  ],
+  "explanation": "En Locke, el poder es un depósito fiduciario: si el gobierno atenta contra los derechos naturales que debería proteger, los gobernados pueden resistir. En Hobbes, el soberano no se somete a las leyes ni puede ser acusado de injusticia por los súbditos, de modo que la premisa dada es falsa. Rousseau no ve la propiedad como un fundamento que deba protegerse de la impugnación, sino como origen de la desigualdad. Maquiavelo no es contractualista y trata la conservación del poder como criterio político."
+ },
+ "068f188c-d55d-3b65-6dde-c184ab34e60c": {
+  "prompt": "Maquiavelo sostiene que, si hay que elegir, es más seguro ser temido que amado, pero el príncipe debe evitar ser odiado. Eso significa que, para el autor:",
+  "options": [
+   "La opinión de los súbditos sobre el gobernante es irrelevante, ya que la fuerza militar garantiza cualquier régimen",
+   "El príncipe debe buscar siempre el amor del pueblo, pues el miedo nunca contribuye a la estabilidad de un gobierno",
+   "El miedo mantiene la obediencia con más seguridad que el afecto, siempre que no se convierta en odio de los súbditos",
+   "Se recomienda la crueldad ilimitada, y cuanto más odiado sea el príncipe, más estable será su dominio"
+  ],
+  "explanation": "Maquiavelo juzga el temor más firme porque el afecto es voluble, pero advierte que el odio debe evitarse, lo que se logra respetando la propiedad y las mujeres de los súbditos. Decir que el miedo nunca ayuda es tomar solo la mitad del argumento. Recomendar crueldad ilimitada y odio es una lectura caricaturesca que el texto desmiente con la salvedad. Y afirmar que la opinión de los súbditos es irrelevante contradice la atención del autor al odio popular como riesgo para el Estado."
+ },
+ "1498bf2a-ce6e-4cec-58c1-29e17305c0b9": {
+  "prompt": "Para John Locke, los individuos poseen derechos naturales, como la vida, la libertad y la propiedad, que el Estado debe proteger. Si el gobierno viola esos derechos, la consecuencia teórica es que",
+  "options": [
+   "la propiedad pasa al Estado, que decide libremente quién puede poseerla",
+   "los derechos naturales dejan de existir, pues solo valen en el estado de naturaleza",
+   "el gobierno sigue siendo legítimo, pues el soberano es absoluto y no se puede discrepar de él",
+   "los ciudadanos pueden resistir y sustituir al gobernante, pues el poder deriva del consentimiento"
+  ],
+  "explanation": "En Locke, el contrato social crea el gobierno para proteger derechos naturales; el poder es limitado y se fundamenta en el consentimiento, y su abuso autoriza la resistencia. El soberano absoluto e irrecurrible es una idea más cercana a Hobbes; los derechos naturales no desaparecen con el pacto; y la propiedad no se entrega al Estado."
+ },
+ "3ca0b4e5-4991-c03f-7209-4849d538ad43": {
+  "prompt": "En El Príncipe, Maquiavelo usa los conceptos de 'virtù' y 'fortuna' para analizar la acción política. En ese vocabulario, 'virtù' designa:",
+  "options": [
+   "la bondad moral cristiana del príncipe, que lo hace amado por el pueblo y protegido por Dios en su gobierno",
+   "el destino inalterable, que determina de antemano el éxito o el fracaso de cualquier gobierno o reinado",
+   "la riqueza acumulada por el gobernante, que le permite comprar la lealtad de los súbditos y de sus ejércitos",
+   "la capacidad del gobernante de actuar con habilidad y sentido de la oportunidad para enfrentar las circunstancias"
+  ],
+  "explanation": "Virtù, en Maquiavelo, es la capacidad política: audacia, prudencia y adaptación a las circunstancias, que permite al príncipe enfrentar la fortuna (el azar) y mantener el Estado. No se confunde con la virtud cristiana. No significa riqueza. El destino inalterable correspondería a una fortuna absoluta, que Maquiavelo rechaza al defender que la acción humana puede controlar cerca de la mitad de los acontecimientos."
+ },
+ "4e7e51f0-abaf-18aa-2476-621ae94608dd": {
+  "prompt": "¿Qué afirmación distingue correctamente la teoría política de Hobbes de la de Locke?",
+  "options": [
+   "Hobbes parte del estado de naturaleza pacífico y Locke, de una guerra permanente de todos contra todos",
+   "Hobbes defiende un gobierno limitado y la resistencia popular; Locke defiende la soberanía absoluta de un monarca",
+   "Hobbes defiende un soberano absoluto sin derecho de resistencia; Locke, un poder limitado y sujeto a resistencia",
+   "Hobbes y Locke rechazan el contrato social y defienden el origen divino del poder de los gobernantes"
+  ],
+  "explanation": "Hobbes, temiendo la guerra civil, justifica el poder absoluto; Locke, preocupado por la libertad, propone un gobierno limitado y la resistencia contra la tiranía. Invertir las posiciones es un error frecuente. Ambos son contractualistas, y no defensores del derecho divino. Y el estado de naturaleza de Hobbes es violento, mientras que Locke lo ve regido por la ley natural, y no al revés."
+ },
+ "4fd6ba59-1a3a-750c-a97e-5dc5a05516d5": {
+  "prompt": "Maquiavelo discute si es mejor para el príncipe ser amado o temido. En El Príncipe, la conclusión que presenta, cuando no se puede ser ambas cosas al mismo tiempo, es que:",
+  "options": [
+   "la crueldad gratuita es deseable, pues el odio de los súbditos refuerza la obediencia y dispensa la necesidad de ejércitos",
+   "siempre es mejor ser amado, pues la bondad es la única base duradera de cualquier gobierno, sea monárquico o republicano",
+   "es más seguro ser temido, siempre que el príncipe evite el odio, pues el amor depende de la voluntad de los súbditos y el temor, de la suya",
+   "el príncipe debe ser indiferente a la opinión de los súbditos, pues ni el amor ni el temor tienen efecto sobre su seguridad"
+  ],
+  "explanation": "Maquiavelo dice que, siendo difícil reunir ambas cosas, es más seguro ser temido que amado, pero advierte que es preciso evitar el odio (por ejemplo, no tomar bienes ni mujeres de los súbditos). Afirmar que el amor basta ignora la inconstancia de los hombres. Defender la crueldad gratuita contradice la advertencia contra el odio. La indiferencia total a la opinión se descarta porque él trata el apoyo popular como base del poder."
+ },
+ "51202b5c-0106-8976-4c4b-355ce75e6c74": {
+  "prompt": "Es común atribuir a Maquiavelo la frase 'el fin justifica los medios', como si enseñara la maldad. Una lectura fiel al texto de El Príncipe es que Maquiavelo:",
+  "options": [
+   "defiende la crueldad como valor en sí y recomienda que el gobernante la practique siempre que pueda, incluso sin necesidad",
+   "trata la política como una esfera con lógica propia, juzgando las acciones del gobernante por su efecto en la conservación del Estado",
+   "subordina toda acción política a los preceptos de la moral cristiana, pues la legitimidad del poder depende de la aprobación de la Iglesia",
+   "funda el poder del príncipe en el derecho divino, lo que lo dispensa de justificar sus decisiones ante los súbditos"
+  ],
+  "explanation": "Maquiavelo separa el análisis político de la moral tradicional: el gobernante debe juzgar sus acciones por el efecto en el mantenimiento del Estado, aprendiendo a no ser bueno cuando es necesario, pero condena la crueldad mal empleada. Defender la crueldad como valor en sí contradice eso. Subordinar la política a la moral cristiana es la tesis que él rechaza. El derecho divino es la teoría medieval que su realismo político deja de lado."
+ },
+ "5269233f-33e0-68c4-f5db-2778e0625066": {
+  "prompt": "Según la lectura más fiel de Maquiavelo sobre el uso de la violencia, el príncipe debe emplearla:",
+  "options": [
+   "Con autorización del papa, a quien corresponde decidir cuándo la fuerza es admisible en los asuntos del Estado",
+   "En ningún momento, porque todo acto violento destruye la legitimidad del gobernante ante el pueblo",
+   "De forma continua y creciente, para que el terror sea el fundamento de la obediencia de los súbditos",
+   "De modo rápido y puntual, si es necesario para mantener el Estado, evitando provocar el odio del pueblo"
+  ],
+  "explanation": "Maquiavelo aconseja crueldades bien usadas, es decir, concentradas y breves, para garantizar seguridad sin alimentar el odio, que sería peligroso. La violencia continua y creciente es lo que él condena, pues produce odio. Prohibir toda violencia ignora la defensa del uso necesario. La autorización papal no aparece en su pensamiento, que busca la autonomía de la política con respecto a la Iglesia."
+ },
+ "8df66b80-0b6a-ae98-d587-b9039a7d8be7": {
+  "prompt": "En El Príncipe, Maquiavelo compara la fortuna con un río impetuoso que, en las crecidas, destruye campos y casas, pero que puede ser contenido por diques y canales construidos en tiempos de calma. De esa imagen se concluye que:",
+  "options": [
+   "La fortuna es un plan divino inmutable, y al gobernante le resta aceptar los acontecimientos con resignación cristiana",
+   "El gobernante con virtù se prepara y se adapta a las circunstancias, reduciendo el poder del azar",
+   "La virtù consiste en la bondad y la piedad del príncipe, que atraen la protección de la fortuna por mérito moral",
+   "La fortuna es irrelevante, pues el poder político depende solo de la herencia dinástica y de la legitimidad de sangre"
+  ],
+  "explanation": "La metáfora del río muestra que la fortuna es una fuerza del azar que el príncipe virtuoso, es decir, capaz y previsor, puede controlar parcialmente con preparación y flexibilidad. Ver la fortuna como designio divino que exige resignación contradice la idea de acción política activa. Reducir virtù a bondad confunde el término con la virtud moral cristiana; para Maquiavelo, se trata de capacidad y energía. Decir que la fortuna es irrelevante niega el propio papel del azar que la imagen destaca."
+ },
+ "a2aaf233-46a6-2bd9-9c24-08c6925bd755": {
+  "prompt": "Un gobierno empieza a confiscar bienes de ciudadanos sin ley ni juicio. Según Locke, que defiende derechos naturales a la vida, a la libertad y a la propiedad, los ciudadanos pueden:",
+  "options": [
+   "Resistir, pues el poder fue confiado para proteger esos derechos, y el abuso quiebra la confianza",
+   "Obedecer sin restricción, pues cualquier gobierno, una vez constituido, tiene poder absoluto sobre todos",
+   "Esperar la intervención de un monarca de origen divino, único con derecho a juzgar al gobierno",
+   "Abandonar la vida en sociedad, pues la propiedad solo existe en el estado civil y no puede ser protegida"
+  ],
+  "explanation": "Para Locke, el gobierno es fiduciario: su poder existe para proteger derechos naturales, y el incumplimiento justifica la resistencia. El poder absoluto sin restricción es la posición de Hobbes. En Locke, la propiedad existe ya en el estado de naturaleza, y el pacto la protege. La intervención de un rey de origen divino pertenece a la teoría del derecho divino, que los contractualistas rechazan."
+ }
+}

@@ -1,0 +1,1002 @@
+{
+  "9359b1bf-b9fd-da92-b468-793ebdcd1525": {
+    "prompt": "In a population in Hardy-Weinberg equilibrium, 1 in every 10,000 individuals shows phenylketonuria, a trait determined by a recessive allele. Approximately what percentage of the population are heterozygous (asymptomatic) carriers?",
+    "options": [
+      "1.98%",
+      "1%",
+      "0.01%",
+      "0.02%"
+    ],
+    "explanation": "Solution: q² = 0.000100 → q = 0.010; p = 1 − q = 0.990; heterozygotes = 2pq = 2·0.990·0.010 = 0.01980 = 1.98%. The correct value is 1.98%. The other values come from common reasoning errors: 0.02% comes from calculating 2q² instead of 2pq; 0.01% comes from giving the frequency of recessive homozygotes (q²); 1% comes from taking the frequency of the recessive allele (q) as that of the heterozygotes. Checking which concept applies to the statement before calculating avoids these slips."
+  },
+  "989e61d9-32c3-82e9-d9da-4a0383a51b9e": {
+    "prompt": "In a population in Hardy-Weinberg equilibrium, 1 in every 625 individuals shows hereditary hemochromatosis, a trait determined by a recessive allele. Approximately what percentage of the population are heterozygous (asymptomatic) carriers?",
+    "options": [
+      "0.16%",
+      "92.16%",
+      "7.68%",
+      "99.84%"
+    ],
+    "explanation": "Solution: q² = 0.001600 → q = 0.040; p = 1 − q = 0.960; heterozygotes = 2pq = 2·0.960·0.040 = 0.07680 = 7.68%. The correct value is 7.68%. The other values come from common reasoning errors: 0.16% comes from giving the frequency of recessive homozygotes (q²); 99.84% comes from giving the complement of the affected (1 − q²); 92.16% comes from calculating the frequency of dominant homozygotes (p²). Checking which concept applies to the statement before calculating avoids these slips."
+  },
+  "c55591fa-e5f7-f60d-d933-94ed341e685a": {
+    "prompt": "In a population in Hardy-Weinberg equilibrium, 1 in every 625 individuals shows hereditary hemochromatosis, a trait determined by a recessive allele. In an isolated town with 1,250 inhabitants from this population, how many heterozygous (asymptomatic) carriers are expected?",
+    "options": [
+      "1,200 individual(s)",
+      "100 individual(s)",
+      "1,248 individual(s)",
+      "96 individual(s)"
+    ],
+    "explanation": "Solution: q² = 0.001600 → q = 0.040; p = 1 − q = 0.960; heterozygotes = 2pq = 2·0.960·0.040 = 0.07680; ×1,250 = 96. The correct value is 96 individual(s). The other values come from common reasoning errors: 1,200 individual(s) comes from giving the frequency of the dominant allele (p); 1,248 individual(s) comes from giving the complement of the affected (1 − q²); 100 individual(s) comes from forgetting to multiply by p (using 2q). Checking which concept applies to the statement before calculating avoids these slips."
+  },
+  "c741248a-e117-3ff0-5749-a70fd5a2848f": {
+    "prompt": "In a population in Hardy-Weinberg equilibrium, 1 in every 1,600 individuals shows cystic fibrosis, a trait determined by a recessive allele. Approximately what percentage of the population are heterozygous (asymptomatic) carriers?",
+    "options": [
+      "0.06%",
+      "2.50%",
+      "2.44%",
+      "4.88%"
+    ],
+    "explanation": "Solution: q² = 0.000625 → q = 0.025; p = 1 − q = 0.975; heterozygotes = 2pq = 2·0.975·0.025 = 0.04875 = 4.88%. The correct value is 4.88%. The other values come from common reasoning errors: 0.06% comes from giving the frequency of recessive homozygotes (q²); 2.50% comes from taking the frequency of the recessive allele (q) as that of the heterozygotes; 2.44% comes from forgetting the factor 2 (using pq). Checking which concept applies to the statement before calculating avoids these slips."
+  },
+  "cdf15b70-c2c7-4fe3-3fef-a600ab5ba628": {
+    "prompt": "In a population in Hardy-Weinberg equilibrium with 2,000 individuals, the frequency of the dominant allele A is 0.7 and that of the recessive allele a is 0.3. How many heterozygotes (Aa) are expected?",
+    "options": [
+      "180 individuals",
+      "980 individuals",
+      "840 individuals",
+      "420 individuals"
+    ],
+    "explanation": "Solution: 2pq = 2·0.7·0.3 = 0.42; 2,000·0.42 = 840. The correct value is 840 individuals. The other values come from common reasoning errors: 420 individuals comes from forgetting the factor 2 in the formula 2pq; 180 individuals comes from calculating the number of recessive homozygotes; 980 individuals comes from calculating the number of dominant homozygotes. Checking which concept applies to the statement before calculating avoids these slips."
+  },
+  "d1d704a5-0fbf-3a2e-2bbe-97ec2812b568": {
+    "prompt": "In a population in Hardy-Weinberg equilibrium with 1,000 individuals, a recessive genetic disease affects 4% of them (aa). How many heterozygous (Aa) individuals are expected in this population?",
+    "options": [
+      "320 individuals, since q = 0.2, p = 0.8 and the frequency of heterozygotes is 2pq = 0.32.",
+      "40 individuals, since the frequency of heterozygotes is the same as that of the affected, q2.",
+      "400 individuals, since the frequency of heterozygotes is 2q, that is, twice q.",
+      "640 individuals, since the frequency of heterozygotes is equal to that of dominant homozygotes, p2."
+    ],
+    "explanation": "If aa = q2 = 0.04, then q = 0.2 and p = 1 − 0.2 = 0.8. The expected frequency of heterozygotes is 2pq = 2 × 0.8 × 0.2 = 0.32, or 320 individuals out of 1,000. The option of 400 uses 2q (0.4), which is not the equilibrium formula. The one of 640 corresponds to p2 = 0.64, the AA group, and not to the heterozygotes. The one of 40 corresponds to the affected aa group (q2), and not to the carriers, who are eight times more numerous."
+  },
+  "d919a5c1-e705-f149-530a-6cd156d94d17": {
+    "prompt": "In a population in Hardy-Weinberg equilibrium with 500 individuals, the frequency of the dominant allele A is 0.8 and that of the recessive allele a is 0.2. How many heterozygotes (Aa) are expected?",
+    "options": [
+      "20 individuals",
+      "160 individuals",
+      "80 individuals",
+      "320 individuals"
+    ],
+    "explanation": "Solution: 2pq = 2·0.8·0.2 = 0.32; 500·0.32 = 160. The correct value is 160 individuals. The other values come from common reasoning errors: 80 individuals comes from forgetting the factor 2 in the formula 2pq; 20 individuals comes from calculating the number of recessive homozygotes; 320 individuals comes from calculating the number of dominant homozygotes. Checking which concept applies to the statement before calculating avoids these slips."
+  },
+  "e4572141-12f5-46dc-cf21-327919bccc95": {
+    "prompt": "In a population in Hardy-Weinberg equilibrium with 500 individuals, the frequency of the dominant allele A is 0.9 and that of the recessive allele a is 0.1. How many heterozygotes (Aa) are expected?",
+    "options": [
+      "45 individuals",
+      "5 individuals",
+      "405 individuals",
+      "90 individuals"
+    ],
+    "explanation": "Solution: 2pq = 2·0.9·0.1 = 0.18; 500·0.18 = 90. The correct value is 90 individuals. The other values come from common reasoning errors: 45 individuals comes from forgetting the factor 2 in the formula 2pq; 5 individuals comes from calculating the number of recessive homozygotes; 405 individuals comes from calculating the number of dominant homozygotes. Checking which concept applies to the statement before calculating avoids these slips."
+  },
+  "ec18787c-694c-7ebf-cd7c-07a20403cdfa": {
+    "prompt": "Squirrels of a single species were separated by the formation of an impassable canyon. Thousands of years later, when the two groups meet again, they do not breed with each other. Which process explains this result?",
+    "options": [
+      "Sudden polyploidy caused by the canyon, which doubled the chromosomes of all the squirrels on one side.",
+      "Individual adaptation: each squirrel changed during its lifetime to live on its side and passed the traits on to its offspring.",
+      "Allopatric speciation: without gene flow, mutation, selection, and drift acted separately and produced reproductive isolation.",
+      "Sympatric speciation: the squirrels changed their behavior voluntarily and began to choose different mates."
+    ],
+    "explanation": "A geographic barrier interrupts gene flow; on each side, mutations, natural selection, and drift follow their own paths, and over time the populations diverge to the point that they no longer interbreed, which characterizes a new species by allopatry. In sympatric speciation, there is no geographic separation, and behavior does not change by choice. Physical barriers do not double chromosomes. Modifications acquired during life are not inherited."
+  },
+  "ee0e9032-c5c2-5a6f-7659-506c68d35cf6": {
+    "prompt": "In a hospital, a bacterium stopped responding to an antibiotic after repeated and inappropriate use of the drug. According to the theory of natural selection, how is the emergence of the resistant population explained?",
+    "options": [
+      "The organism of each bacterium learned to neutralize the drug and taught this tolerance to the others",
+      "The exposed bacteria developed resistance through use and passed on this acquired characteristic",
+      "The antibiotic induced specific mutations that made the exposed bacteria resistant out of necessity",
+      "The antibiotic eliminated the sensitive bacteria, and the resistant variants, which already existed, left more descendants"
+    ],
+    "explanation": "In any bacterial population there is variation, and some individuals already have, through earlier random mutations, genes that confer resistance. The antibiotic eliminates the sensitive ones, and the resistant ones survive, reproduce, and pass on the gene, increasing its frequency. The antibiotic does not induce directed mutations nor make individuals develop resistance out of necessity (a Lamarckian idea). Resistance is also not the result of learning by each bacterium, and repeated use does not make it hereditary in any different way."
+  },
+  "f22f4518-e615-2962-652c-c204ee5143c7": {
+    "prompt": "In a population in Hardy-Weinberg equilibrium, 1 in every 2,500 individuals shows recessive hereditary deafness, a trait determined by a recessive allele. Approximately what percentage of the population are heterozygous (asymptomatic) carriers?",
+    "options": [
+      "96.04%",
+      "4%",
+      "99.96%",
+      "3.92%"
+    ],
+    "explanation": "Solution: q² = 0.000400 → q = 0.020; p = 1 − q = 0.980; heterozygotes = 2pq = 2·0.980·0.020 = 0.03920 = 3.92%. The correct value is 3.92%. The other values come from common reasoning errors: 96.04% comes from calculating the frequency of dominant homozygotes (p²); 99.96% comes from giving the complement of the affected (1 − q²); 4% comes from forgetting to multiply by p (using 2q). Checking which concept applies to the statement before calculating avoids these slips."
+  },
+  "f872bbb1-a211-2452-0520-5243eb206401": {
+    "prompt": "In a population in Hardy-Weinberg equilibrium, 1 in every 10,000 individuals shows recessive hereditary deafness, a trait determined by a recessive allele. In an isolated town with 10,000 inhabitants from this population, how many heterozygous (asymptomatic) carriers are expected?",
+    "options": [
+      "1 individual(s)",
+      "100 individual(s)",
+      "99 individual(s)",
+      "198 individual(s)"
+    ],
+    "explanation": "Solution: q² = 0.000100 → q = 0.010; p = 1 − q = 0.990; heterozygotes = 2pq = 2·0.990·0.010 = 0.01980; ×10,000 = 198. The correct value is 198 individual(s). The other values come from common reasoning errors: 99 individual(s) comes from forgetting the factor 2 (using pq); 1 individual(s) comes from giving the frequency of recessive homozygotes (q²); 100 individual(s) comes from taking the frequency of the recessive allele (q) as that of the heterozygotes. Checking which concept applies to the statement before calculating avoids these slips."
+  },
+  "007c581e-65a1-873e-1d86-600cc232c255": {
+    "prompt": "In Plato's allegory of the cave, chained prisoners see only shadows projected on the wall and take them for reality. The prisoner who frees himself and leaves the cave symbolizes:",
+    "options": [
+      "the craftsman, who masters a useful skill and therefore comes to govern the city with authority",
+      "the warrior, who defeats the enemies and wins the right to live outside the walls",
+      "the poet, who invents persuasive stories and leads the people to happiness through entertainment at the city's festivals",
+      "the philosopher, who ascends from the sensible world to the intelligible world through education and thought"
+    ],
+    "explanation": "Leaving the cave represents the philosopher's path: he moves from sensible appearances toward the Ideas (Forms), guided by education and dialectic. The craftsman, the warrior, and the poet correspond to figures that Plato does not associate with this path; in The Republic, he even distrusts the poets, who deal with imitations of appearances."
+  },
+  "093be908-bf2b-e0f5-33fa-c82a30cf8247": {
+    "prompt": "According to Plato, the Delphic oracle declared Socrates the wisest of men, and he concluded that his wisdom consisted in recognizing that he knew nothing about what mattered. For Socrates, this recognition is:",
+    "options": [
+      "The claim that everyone has their own truth and that no opinion should be questioned",
+      "An argument for denying the existence of the gods and abandoning the religious customs of the city",
+      "The starting point of inquiry, since those who see themselves as ignorant seek better definitions",
+      "The proof that knowledge is impossible and that all effort of inquiry is useless"
+    ],
+    "explanation": "Awareness of one's own ignorance drives the search: Socrates questions in order to know more. Concluding that knowledge is impossible would be skepticism, which he does not do, since he keeps inquiring. His recognition does not deny the gods. And saying that everyone has their own truth is sophistic relativism, which Socrates opposes by demanding universal definitions."
+  },
+  "0ef110f8-70d7-994a-1d9f-3968357daf82": {
+    "prompt": "For the atomists Leucippus and Democritus, reality consists of eternal and indivisible atoms moving in the void. By accepting the existence of the void, they answered the Eleatic objection that change is impossible. How?",
+    "options": [
+      "By admitting the void as a real \"non-being,\" they explained motion as the rearrangement of atoms",
+      "By asserting that atoms arise from nothing and return to nothing, which would explain the birth and death of beings",
+      "By denying the existence of any motion, agreeing with Parmenides that there is only one motionless being",
+      "By replacing the idea of atoms with a continuous flux without parts, as proposed by Heraclitus"
+    ],
+    "explanation": "The atomists accept being (atoms) and give reality to non-being (the void), which allows motion and combination without anything coming from nothing. Denying motion is the Eleatic position. Creation from nothing would violate the principle that the atomists also accept. And replacing atoms with a continuous flux is Heraclitus's view and contradicts the idea of indivisible particles."
+  },
+  "14b519bd-28f5-54f7-1b5d-488c6b548431": {
+    "prompt": "In Plato's allegory of the cave, chained prisoners see only shadows on the wall and take them for reality. The prisoner who frees himself and leaves the cave symbolizes",
+    "options": [
+      "the merchant who, through wealth, comes to dominate the other prisoners of the city, and comes to control everyone's access to the light",
+      "the philosopher who, through knowledge, moves from appearance to an understanding of intelligible reality",
+      "the warrior who, through physical strength, destroys the cave and ends knowledge",
+      "the artist who, through imagination, creates new shadows more convincing than the original ones"
+    ],
+    "explanation": "For Plato, leaving the cave is the educational and philosophical journey that leads from the sensible world, of shadows and opinions, to the world of Ideas (Forms), true knowledge. Wealth, strength, and the production of appearances are not what the allegory values; on the contrary, creating convincing shadows would keep the prisoners in illusion."
+  },
+  "1833cb73-0cea-43ef-807b-fd7d5864c730": {
+    "prompt": "In the Nicomachean Ethics, Aristotle describes courage as a virtue situated between two extremes: cowardice, which is a deficiency, and rashness, which is an excess. This description illustrates the Aristotelian conception of ethical virtue as:",
+    "options": [
+      "obedience to absolute commandments revealed by a deity, regardless of the context of the action",
+      "a disposition acquired through habit, which seeks the mean appropriate to each situation under the guidance of reason",
+      "a natural feeling that is already born complete in certain people and requires no education or repeated practice",
+      "a fixed arithmetic average, identical for all people and circumstances, calculated as a central point"
+    ],
+    "explanation": "For Aristotle, ethical virtue is a habit (hexis) formed by practice and guided by prudence, which seeks the mean relative to us, and not a fixed point. That is why the innate feeling fails: virtue is learned by exercising it. The fixed arithmetic average fails because the mean varies with the person and the situation. Obedience to revealed commandments fails because Aristotelian ethics is rational and does not depend on revelation."
+  },
+  "1a9b8ce5-3927-bea1-9ecd-79c2ed4e0e86": {
+    "prompt": "The sophist Protagoras is known for the phrase 'man is the measure of all things.' Interpreted as relativism, this thesis implies that:",
+    "options": [
+      "only the deity is able to measure the value of things, and human beings can only obey",
+      "there is an absolute and unchanging truth, accessible only to those who master philosophical dialectic, and it holds equally for everyone",
+      "knowledge is the recollection of eternal Ideas, which the soul contemplated before birth",
+      "the truth and value of things depend on who is judging, and there is no single measure valid for everyone"
+    ],
+    "explanation": "Read as relativism, the thesis makes the person (or the city) the criterion of what is true or good, with no single standard for everyone. An absolute truth accessible through dialectic is a Platonic position, opposed to Protagoras's. The recollection of eternal Ideas is also Plato's. And attributing the measure only to the deity moves the criterion outside the human being, the opposite of what the phrase states."
+  },
+  "1b726205-6bba-ae48-68b2-6924ea1982f6": {
+    "prompt": "A teacher draws a circle on the board and notes that, when enlarged, it always reveals irregularities. For Plato, the fact that we recognize this drawing as 'imperfect' compared with a perfect circle indicates that:",
+    "options": [
+      "there is an Idea of the circle, intelligible and unchanging, of which sensible circles are imperfect copies",
+      "the perfect circle is merely a conventional name, with no reality outside language",
+      "only what is seen is known, so the perfect circle is an illusion created by the imagination of whoever draws",
+      "the drawn circle is more real than the Idea, since it can be seen, touched, and measured"
+    ],
+    "explanation": "In the theory of Ideas (Forms), sensible objects participate imperfectly in intelligible and unchanging forms, and it is by these forms that we recognize imperfection. The conventionalist thesis, that the Idea is only a name, is nominalist in tendency, not Platonic. Limiting knowledge to what is seen is an empiricist position. And claiming that the drawing is more real inverts the Platonic hierarchy: the sensible is a copy, and the intelligible is fully real."
+  },
+  "1d407264-642c-d32f-bf81-5dd22f8ab323": {
+    "prompt": "Thales of Miletus is considered the first philosopher because he proposed that the origin (arche) of all things is:",
+    "options": [
+      "Numbers, whose proportions order the harmony of the whole cosmos",
+      "Air, which condenses and rarefies to form all other things",
+      "Fire, in eternal transformation, which governs the change of all beings",
+      "Water, a natural principle he used to explain diversity"
+    ],
+    "explanation": "Thales sees water as the arche, breaking with mythical explanations. Fire is the principle of Heraclitus, numbers that of Pythagoras and his followers, and air that of Anaximenes. Confusing the principles of the first naturalist philosophers is a common mistake, hence the importance of associating them correctly."
+  },
+  "22369054-7296-abba-027c-3647abcb25d2": {
+    "prompt": "Plato places the Ideas in a world separate from sensible things. Aristotle criticizes this separation and proposes that the form of something, such as \"being a horse,\" exists only in individual horses. A consequence of this criticism for the method of knowing is:",
+    "options": [
+      "That knowledge depends on revelation, since the form cannot be accessed by human reason",
+      "That knowledge must ignore the sensible world and turn to the recollection of ideas seen by souls",
+      "That only individuals matter, and no universal can be an object of scientific knowledge",
+      "That knowledge starts from observed individuals and extracts from them, through reason, the universal forms"
+    ],
+    "explanation": "If the form is in things, the path to knowledge goes from the experience of individuals to the abstraction of universals (induction and intellection). The recollection of ideas is Platonic reminiscence. Denying any universal would lead to nominalism, which Aristotle does not adopt, since for him there is science of the universal. And revelation is not the proposed means: reason accesses forms through experience."
+  },
+  "22720b25-d2c3-09bb-57ba-24c8b4e36bd6": {
+    "prompt": "Aristotle states that the human being is, by nature, a political animal (zoon politikon). This means that, for him:",
+    "options": [
+      "Life in society is an artificial pact, born of the fear of violent death in the state of nature",
+      "The human being fully realizes his capacities, such as speech and deliberation about what is just, in political life",
+      "The human being is solitary by nature and associates out of self-interest, like predatory animals",
+      "Politics is an activity reserved for the gods, and men can only obey their commandments"
+    ],
+    "explanation": "The phrase indicates that the polis is natural and a condition of human fulfillment, since only in it do language and justice develop. An artificial pact born of fear is Hobbes's thesis. Saying that the human being is solitary by nature contradicts the statement. And attributing politics to the gods does not appear in the text, which treats it as the work of citizens."
+  },
+  "23f34c3f-72d7-411d-b426-adee04056a33": {
+    "prompt": "In the Politics, Aristotle writes that whoever lives outside the city (polis), either not needing it or unable to take part in it, is a wild beast or a god. This thesis holds that the polis is prior to the individual by nature. The most coherent reading of this priority is:",
+    "options": [
+      "the human being, an animal endowed with language, realizes his nature only in community life, and therefore the polis is a condition of the good life",
+      "the polis arose in time before the family and the village, and individuals were formed from them as parts of an already finished State",
+      "the polis is an artificial convention created by previously isolated individuals, who establish it by agreement to preserve security",
+      "political life is an obstacle to philosophical contemplation, which should be pursued in isolation by those who desire happiness"
+    ],
+    "explanation": "The priority is one of nature and purpose, not chronological: the whole comes before the parts because a part fulfills its function only within the whole, and the human being, endowed with language, fully realizes himself only in the polis. The conventionalist reading inverts the thesis, since it starts from isolated individuals and approaches the contractarians. The temporal reading confuses logical precedence with historical precedence: in the order of time, the family and the village come before the city. The thesis of contemplative isolation does not address the priority of the polis and clashes with the statement's phrase, according to which whoever lives outside it is a beast or a god."
+  },
+  "28bc97f9-0fd1-9eb7-dda3-c251bbe9dea6": {
+    "prompt": "For Socrates, virtue is knowledge: whoever knows what the good is does not act wrongly voluntarily. Faced with someone who commits an injustice knowing it is wrong, but without controlling desire, Socratic moral intellectualism would say that:",
+    "options": [
+      "The person suffers from weakness of will, which makes them act against what they know, as Aristotle would later describe",
+      "The person is determined by fate, and is not responsible for their acts nor can be judged",
+      "The person, in fact, does not truly know what is good, and acts out of ignorance of the good, even if they believe they know",
+      "The person is born evil by nature, and no education can correct this disposition"
+    ],
+    "explanation": "According to moral intellectualism, no one chooses evil while knowing the good: error is ignorance. Weakness of will (akrasia) is the Aristotelian explanation, contrary to the Socratic one. Innate and incorrigible wickedness contradicts the idea that virtue is taught through knowledge. And fatalism would remove moral responsibility, something Socrates does not accept."
+  },
+  "2a1dc0b2-930a-fe6f-2e00-669c40c5e440": {
+    "prompt": "Parmenides maintained that being is and non-being is not, concluding that what exists cannot arise from nothing or pass away. As for the senses, which show change and multiplicity, he concludes that they should:",
+    "options": [
+      "Be treated as the supreme criterion, since only what is perceived can be known with certainty",
+      "Be replaced by faith in the gods, who reveal what truly exists",
+      "Be disregarded as a source of truth, relying only on reason to know being",
+      "Be combined with the opinion of the majority to form the knowledge of the city"
+    ],
+    "explanation": "If being is one and unchanging, the experience of change must be appearance; only thought reaches the truth of being. Making the senses the supreme criterion is an opposing empiricist position. Combining with common opinion corresponds to the realm of doxa that Parmenides devalues. Faith in the gods is not the resource of the poem, which presents reason as the way of truth."
+  },
+  "372fdbdf-6aad-22bd-827f-831e96a850b8": {
+    "prompt": "Among the fragments attributed to Heraclitus are the idea that one cannot step into the same river twice and the idea that war is the father of all things. These ideas express that:",
+    "options": [
+      "Reality changes ceaselessly, and the unity of the world comes from the tension between opposites",
+      "All of reality is explained by numerical ratios that organize musical harmony",
+      "The world is made of indivisible atoms that move in the void without purpose",
+      "Being is motionless and eternal, and the change perceived by the senses is pure illusion"
+    ],
+    "explanation": "The river that changes and the war that unites opposites sum up becoming and the harmony of opposites in Heraclitus. The immobility of being is a thesis of Parmenides, opposed to his. Atoms and void belong to Democritus and Leucippus. Numerical order is Pythagorean. Seeing to whom each thesis belongs is the key to the question."
+  },
+  "40051be7-6572-52ad-6d72-9e80070d4c9d": {
+    "prompt": "Protagoras asserted that \"man is the measure of all things.\" Interpreted as relativism, this phrase means that:",
+    "options": [
+      "Only the gods know what is just, and men can only obey the oracles",
+      "Human reason is incapable of knowing, and therefore all judgment must be suspended",
+      "There are eternal and universal truths, accessible only to the philosopher who contemplates the Ideas",
+      "There is no universal criterion of truth or value: what is true and just depends on who is judging"
+    ],
+    "explanation": "For Protagoras, things are for each person as they appear to them, which grounds a relativism of the true and the just. Eternal contemplative truths belong to the Platonic position. Suspending judgment is a skeptical stance, distinct from relativism, since the relativist affirms the truth of each perspective. And submitting to oracles is no part of the sophistic thesis."
+  },
+  "477aad81-1161-b324-e8fc-859bd08ce222": {
+    "prompt": "Heraclitus of Ephesus is remembered for the claim that one cannot step into the same river twice, since other waters are always flowing. This image illustrates his thesis that:",
+    "options": [
+      "water is the principle of all things, so that everything is reduced to that substance",
+      "everything is in constant transformation, and reality is a flux of changes and tensions between opposites",
+      "reality is motionless and identical to itself, and change is an illusion caused by the senses and refuted by reason",
+      "the world is made of indivisible atoms that move in an infinite void without direction"
+    ],
+    "explanation": "The image of the river expresses becoming: everything changes, and harmony is born from the tension between opposites. Motionless reality, with change as an illusion, is Parmenides's position, opposed to Heraclitus's. Atoms and the void belong to the atomism of Leucippus and Democritus. Water as the principle is the thesis of Thales of Miletus, which concerns the original substance, not flux."
+  },
+  "4831902a-fac4-933e-86c0-384580e1557f": {
+    "prompt": "No matter how much a geometer draws circles with a compass, none will be perfect. Even so, everyone recognizes what a perfect circle is. According to Plato, this is explained because:",
+    "options": [
+      "The imperfect drawings participate in the Idea of the circle, an intelligible and perfect reality, grasped by reason",
+      "The perfect circle exists only in the sensible world, and one need only look carefully to perceive it",
+      "The idea of the perfect circle comes from the repetition of imperfect drawings, which accumulate successes until reaching perfection",
+      "The perfect circle is a convention with no real existence, created by the imagination of each geometer"
+    ],
+    "explanation": "The theory of Ideas (Forms) assumes perfect and unchanging forms, of which sensible things are imperfect copies; the intellect reaches them. Considering the circle a mere convention is nominalism. Explaining the idea by an accumulation of experiences is empiricism. And claiming that the perfect circle is in the sensible world contradicts the very example that no drawing is perfect."
+  },
+  "4a9cf844-b65e-b68b-1659-53d3ed0e61e3": {
+    "prompt": "Plato compares the city to a ship whose sailors fight over the helm, ignoring that the pilot is the one who understands winds and routes, and call him a useless stargazer. The metaphor is used to criticize:",
+    "options": [
+      "The oligarchy of merchants, for allowing only the rich to take part in the city's decisions",
+      "Technocracy, for handing power to experts who do not listen to the opinion of citizens",
+      "Hereditary monarchy, for reserving power to those born into a royal family, without examining merit",
+      "Democracy, for entrusting government to those who have popularity, and not knowledge of the city's good"
+    ],
+    "explanation": "The metaphor of the ship (Republic, Book VI) criticizes democracy: the people contend for command without preparation, despising the one who knows, the philosopher. Criticizing hereditary monarchy is not the focus of the image. Technocracy would in fact be the approximate ideal of the pilot, not his target. And oligarchy is criticized in other passages, but not in this one."
+  },
+  "4f06ca40-00b4-0c6b-f3f7-34bb4454d9b4": {
+    "prompt": "A sculptor makes a bronze statue to honor a hero. In Aristotle's doctrine of the four causes, the tribute to the hero corresponds to the:",
+    "options": [
+      "Material cause, the matter of which the work is composed",
+      "Efficient cause, the agent that gives rise to the work",
+      "Formal cause, the form or essence that the work realizes",
+      "Final cause, the end or purpose of the work"
+    ],
+    "explanation": "The final cause answers \"for what?\": here, to honor the hero. The material cause is the bronze, the formal is the figure of the hero, and the efficient is the sculptor. Confusing these four answers is a common mistake, but each one answers a different question about the origin of the statue."
+  },
+  "55ca3d4d-7434-9881-878a-1ce2f6966c53": {
+    "prompt": "A sculptor casts a bronze statue to honor a hero of the city. According to the Aristotelian doctrine of the four causes, the bronze used corresponds to the:",
+    "options": [
+      "efficient cause, since it is the agent that produces the change and starts the process of making the work",
+      "final cause, since it is the purpose for which the statue exists, in this case the tribute paid to the hero",
+      "formal cause, since it is the model that defines what the statue is and distinguishes it from other objects made of bronze",
+      "material cause, since it is the matter of which the statue is made and which can receive another form"
+    ],
+    "explanation": "The bronze is that of which the statue is constituted: the material cause. The formal cause would be the figure of the hero imposed on the metal; the efficient, the sculptor's work in the casting; the final, the tribute. Saying that the bronze is the formal cause confuses matter with structure; calling it efficient confuses the material with the agent; calling it final confuses the means with the end of production."
+  },
+  "65a72665-04c4-7319-449c-1f868f40eee9": {
+    "prompt": "In the dialogue Meno, Socrates leads a young slave, with no instruction in geometry, to solve a problem of doubling the area of a square by means of questions alone. Plato uses the scene to support the doctrine of recollection, according to which:",
+    "options": [
+      "learning is recollecting truths that the soul has already contemplated, and the right questions awaken this latent knowledge",
+      "knowledge comes entirely from the senses, and the slave repeated what he had previously observed in life",
+      "knowledge is transmitted from the teacher to the disciple, who receives it ready-made, and the questions only serve to deposit it in the student",
+      "knowledge is built from scratch by each person's reasoning, with nothing preexisting, and the questions merely train this construction"
+    ],
+    "explanation": "In the Meno, Socrates leads the slave mainly by questions (with figures and a few leading questions) without giving him the solution, and Plato concludes that the knowledge was already in the soul and is recollected: this is anamnesis. Attributing everything to the senses is the empiricist thesis, which the episode aims to contest. Saying that knowledge is built from scratch ignores the idea of prior latent knowledge. Treating teaching as the transmission of ready-made content contradicts the scene, in which the slave reaches the answer by himself, guided by the questions."
+  },
+  "6a13a438-c3a9-c778-8fc0-d32a8c6704fa": {
+    "prompt": "Aristotle uses the example of the seed to explain change: it is not yet a tree, but it can become one. In Aristotelian terminology, the seed's capacity to become a tree is:",
+    "options": [
+      "Primary substance, which exists separate from sensible things and is independent of any matter",
+      "Potentiality, the possibility of a thing realizing a certain form, which when it materializes becomes actuality",
+      "Accident, a chance quality that can be lacking without the seed ceasing to be a seed",
+      "Actuality, the full realization of the form, which the seed already has completely from the start"
+    ],
+    "explanation": "The seed has the tree in potentiality; as it grows, the form is realized and potentiality becomes actuality. Actuality is precisely the realization, which the seed does not yet possess. An accident is a contingent property, and the capacity to grow is part of the seed's nature. And substance separate from the sensible is a Platonic thesis, which Aristotle rejects by placing form in things."
+  },
+  "7297712c-ff19-a38c-905e-053ef3ff1063": {
+    "prompt": "The atomists Leucippus and Democritus explain the variety and change of beings without accepting that anything is born from nothing or is completely destroyed. In their explanation, change results:",
+    "options": [
+      "from the alternating action of Love and Strife on four material roots, which unite and separate",
+      "from the transformation of a single principle, such as air, which condenses and rarefies",
+      "from the combination and separation of eternal and indivisible atoms, which move in the void",
+      "from the illusion of the senses, since being is one and motionless and nothing, in truth, changes"
+    ],
+    "explanation": "For the atomists, reality is composed of eternal atoms and the void; bodies arise and disappear when atoms group together and separate, without creation or destruction of matter. Love, Strife, and four roots are Empedocles's. Condensation and rarefaction of a single principle, such as air, point to Anaximenes. Denying all change as illusion is the Eleatic position, Parmenides's."
+  },
+  "8cb9b120-efd0-98da-ae54-c7c2b0c66fd6": {
+    "prompt": "Which of the associations between a pre-Socratic thinker and an explanatory principle is correct?",
+    "options": [
+      "Anaximander, who saw at the origin of everything the apeiron, an unlimited and indeterminate substance",
+      "Anaximenes, who saw at the origin of everything earth, a stable, compact, and lasting element",
+      "Heraclitus, who saw at the origin of everything water, an element present in all living beings",
+      "Thales, who saw at the origin of everything fire, an element in constant transformation and renewal"
+    ],
+    "explanation": "Anaximander proposed the apeiron as the principle. Thales defended water, Anaximenes air, and Heraclitus fire. The wrong options scramble these attributions; knowing exactly which principle belongs to whom is what distinguishes the correct answer."
+  },
+  "8f34d784-8e1c-af08-1fc5-eaeeb24c0243": {
+    "prompt": "A teacher charges for oratory lessons that teach how to defend any thesis with convincing arguments, and is proud that his students win debates in the assembly. Socrates and Plato would criticize this teacher because he:",
+    "options": [
+      "Prioritizes effective persuasion over truth, treating discourse as an instrument of victory",
+      "Teaches a secret knowledge, which can only be transmitted through religious initiation",
+      "Defends that the laws are divine and unchanging, and that there is no place for debate",
+      "Refuses the use of the word and limits himself to teaching contemplative silence to his students"
+    ],
+    "explanation": "The Socratic-Platonic criticism of the sophists concerns rhetoric in the service of success, indifferent to truth, and the charging of fees for teaching. The sophists taught openly, not in secret initiation. They valued the word, not silence. And they generally held that laws were conventions (nomos), which contradicts the idea of unchanging divine laws."
+  },
+  "adb30e22-28e6-b651-a521-1dbe36be4e2a": {
+    "prompt": "Socrates walked through the agora asking questions of his fellow citizens until they realized they did not know what they thought they knew, and then helped them reach better definitions by themselves. This procedure is called:",
+    "options": [
+      "experimental induction, in which results are generalized from repeated observations",
+      "methodic doubt, in which all knowledge is suspended until an indubitable truth is found",
+      "maieutics, a method of questions that helps the interlocutor \"give birth\" to the ideas he already carries within him",
+      "Hegelian dialectic, in which thesis and antithesis are overcome in a synthesis throughout the history of spirit"
+    ],
+    "explanation": "Socratic maieutics, compared to the midwife's art, uses questions so that the interlocutor reaches his ideas by himself. Hegelian dialectic belongs to another era and concerns the historical movement of spirit. Methodic doubt is Descartes's, centuries later. Experimental induction is a method of modern science and does not describe the Socratic dialogue, which seeks definitions, not empirical generalizations."
+  },
+  "b8f815c1-e899-4a22-6fb8-746a10a18474": {
+    "prompt": "For Aristotle, an oak seed is an oak in potentiality and the mature tree is an oak in actuality. What does this distinction help explain?",
+    "options": [
+      "Change as the recomposition of indivisible atoms in the void, without any purpose or form proper to the thing that is transformed",
+      "Change as an illusion of the senses, since true being is motionless and the seed and the tree would be one and the same being without any movement",
+      "Change as the passage from a real possibility of the thing to its realization, without anything arising from nothing or being mere appearance",
+      "Change as an imperfect copy of an eternal Idea, existing in another world, of which the tree would be only a passing shadow"
+    ],
+    "explanation": "Potentiality is the real capacity to become something; actuality is the realization of that possibility. The distinction explains change as the passage from the possible to the real, without creation out of nothing. Treating change as an illusion of the senses and being as motionless is Parmenides's position, which Aristotle wants to overcome. The recomposition of atoms in the void without purpose is the atomism of Democritus. The imperfect copy of an eternal Idea is the Platonic theory of forms, from which Aristotle diverges by placing the form inside the thing itself."
+  },
+  "d1d3d5c4-5309-f102-7a2c-8a540ba4727b": {
+    "prompt": "In the Nicomachean Ethics, courage is presented as a virtue situated between cowardice (deficiency) and rashness (excess). A soldier who faces danger with deliberation, neither fleeing nor rushing in without calculation, illustrates the Aristotelian idea of the mean, which:",
+    "options": [
+      "Is the exact midpoint between the extremes, applied equally to all people and circumstances",
+      "Is the elimination of emotions, so that no passion interferes with the individual's behavior",
+      "Is not a fixed arithmetic average, but the point appropriate to the situation and the person, defined by practical reason",
+      "Is the choice of the most pleasurable extreme, since virtue consists in maximizing the agent's pleasure"
+    ],
+    "explanation": "The Aristotelian mean is relative to us: it depends on the situation and is defined by prudence (phronesis), not by a mathematical calculation. Considering it a fixed average ignores context. Aristotle does not propose suppressing emotions, but feeling them to the appropriate degree. And identifying virtue with the pleasurable extreme corresponds to a hedonist doctrine foreign to his ethics."
+  },
+  "d930cfa4-2bf3-7e93-783d-6276e7de3bf3": {
+    "prompt": "In Plato's allegory of the cave, a prisoner is freed, climbs to the outside, and sees the light of the sun. On returning inside and telling what he saw, he is met with disbelief. The allegory represents:",
+    "options": [
+      "The passage from scientific knowledge to myth, symbolized by the return to the dark interior of the cave",
+      "The victory of common sense over philosophy, since the prisoners end up proving that the freed man was wrong",
+      "The impossibility of knowledge, since all contact with light leads to permanent blindness",
+      "The path of philosophical education, from opinion about shadows to knowledge of the Ideas (the sun)"
+    ],
+    "explanation": "Leaving the cave symbolizes the ascent from sensible opinion to intelligible knowledge; the sun is the Idea of the Good. The text does not propose a passage from science to myth. The prisoners' disbelief shows resistance to philosophy, not its refutation. The initial blindness caused by the light is an effect of adaptation, not an impossibility of knowing."
+  },
+  "e08484c7-7bec-4a39-fc29-26e8c000b838": {
+    "prompt": "Parmenides of Elea states that being is and non-being is not, and that, therefore, the change and multiplicity perceived by the senses are deceptive appearances. Parmenides's attitude toward knowledge consists in:",
+    "options": [
+      "suspending judgment on any question, since neither reason nor the senses allow any thesis to be demonstrated with certainty",
+      "trusting reason as the path to truth and distrusting the senses, which present only a changing and multiple world",
+      "trusting the senses as the main source of knowledge, since they are what reveal how the world really is, in constant change",
+      "accepting change as real and seeking to reconcile opposites in a continuous flux, as Heraclitus of Ephesus did in the struggle of opposites"
+    ],
+    "explanation": "Parmenides privileges reason: thinking non-being is impossible, so being is one and unchanging, and the senses, which show change, deceive. Taking the senses as the main source of knowledge contradicts his thesis. Suspension of judgment is a skeptical attitude, a later one. Accepting flux and reconciling opposites is Heraclitus's position, precisely the one Parmenides rejects."
+  },
+  "e2f9e46c-41f3-1658-9d87-6679508eb703": {
+    "prompt": "In the Republic, Plato associates the parts of the soul with the classes of the city: reason with the rulers, courage (spirit) with the guardians, and appetite with the producers. According to this model, justice in the city and in the soul occurs when:",
+    "options": [
+      "Appetite commands reason, so that material needs are always met first",
+      "Courage governs the other two parts, since force is the only guarantee of order",
+      "Each part fulfills the function proper to it, with reason commanding the others",
+      "Each citizen freely chooses any function, without regard to aptitude, so that no one is limited by their class"
+    ],
+    "explanation": "Platonic justice is harmony: each part does what is proper to it and reason governs. The command of appetite is the disorder that Plato associates with the tyranny of the soul. The free choice of any function, without regard to aptitude, contradicts the principle that each person should perform the task for which they are naturally suited. And the government of courage, without reason, produces a militarized city, not a just one."
+  },
+  "fff59f3e-5a42-4b64-9217-68a3f02a3b7b": {
+    "prompt": "A young man says: 'I know very well what is just, but I prefer to act unjustly because it suits me.' According to Socrates's moral intellectualism, this situation is actually impossible because:",
+    "options": [
+      "virtue depends on habit and education from childhood, and whoever was not well educated cannot know the good",
+      "justice is a human convention, and each person is free to choose what suits them in each case",
+      "the will is always stronger than reason, and therefore no one can act according to what they know",
+      "whoever truly knows the good does not do wrong on purpose, and doing wrong reveals ignorance of what is good"
+    ],
+    "explanation": "For Socrates, virtue is knowledge: whoever knows what is good acts well, and evil is always the fruit of ignorance, never of lucid choice. Giving primacy to the will over reason describes weakness of will, which Socrates denies. Treating justice as a convention is a sophistic position, which he combats. Making virtue depend on habit and education is the Aristotelian emphasis: Socrates places knowledge, not custom, as the condition for acting well."
+  },
+  "01d77711-1ed3-adf2-6efe-6ce499ecdbc4": {
+    "prompt": "A streaming platform produces series with scripts that follow the same formula, predictable endings, and scenes planned to display sponsored products. The executives justify that \"the public only wants light entertainment.\" According to Adorno and Horkheimer, what does this process exemplify?",
+    "options": [
+      "The bourgeois public sphere, in which citizens rationally debate topics of common interest",
+      "The culture industry, which produces works in series as commodities and standardizes taste",
+      "Cultural hegemony, in which the ruling class obtains consent through institutions",
+      "The society of the spectacle, in which social relations come to be mediated by images"
+    ],
+    "explanation": "The case describes mass production, aimed at profit, that shapes taste: this is the core of the culture industry in Adorno and Horkheimer. \"The bourgeois public sphere, in which citizens rationally debate the...\" is wrong: the public sphere is a concept of Habermas, concerning rational debate among citizens. \"The society of the spectacle, in which social relations come to be...\" is wrong: the society of the spectacle is Debord's and concerns mediation by images, not the commercial standardization of the work. \"Cultural hegemony, in which the ruling class obtains consent through...\" is wrong: cultural hegemony is Gramsci's, and the statement asks for the reading of Adorno and Horkheimer."
+  },
+  "146f50bc-f428-e5cb-8efb-9a1d7760b311": {
+    "prompt": "Adorno and Horkheimer criticize the 'culture industry,' an expression with which they describe the production of films, music, and radio programs for the general public. According to them, this system:",
+    "options": [
+      "spontaneously expresses popular creativity and democratizes art without interference from economic interests",
+      "educates the masses for critical thinking by widely disseminating the great works of the philosophical tradition",
+      "preserves the uniqueness of works of art by protecting them from mass reproduction and market logic",
+      "turns culture into a standardized commodity, which entertains, reinforces conformity, and reduces critical reflection"
+    ],
+    "explanation": "For the Frankfurt thinkers, the culture industry manufactures cultural goods in series according to the logic of profit, standardizes taste, and promotes adaptation to the existing order. The idea of spontaneous expression of the people contradicts the thesis of administered production. The preservation of uniqueness through protection from reproduction is the opposite of the diagnosis. The critical education of the masses is precisely what standardization compromises."
+  },
+  "288b246d-4b6e-c4da-f3ee-b4e4ab982c43": {
+    "prompt": "The phrase 'existence precedes essence,' by Jean-Paul Sartre, sums up a central thesis of existentialism. Its meaning is that:",
+    "options": [
+      "universal ideas exist before concrete things, and individuals are imperfect copies of these ideas",
+      "each person is born with a fixed essence determined by God, which is merely revealed as time passes",
+      "the material world exists before human beings, who are merely products of inevitable biological forces",
+      "the human being has no predefined nature and constructs himself through choices and actions throughout life"
+    ],
+    "explanation": "For Sartre, man first exists, appears in the world, and then defines himself by what he does; there is no prior human nature, hence freedom and responsibility. The fixed essence given by God is the view he rejects (Sartrean atheism). Biological determinism denies the freedom he affirms. The priority of universal ideas over things is Platonic realism, foreign to existentialism."
+  },
+  "2c21dac4-3f8a-ec88-3aeb-8ec73227cbc9": {
+    "prompt": "A company chooses, among several methods, the most efficient one to increase production, without discussing whether the product is useful or whether working conditions are dignified. In Horkheimer and Adorno's critique, this stance exemplifies:",
+    "options": [
+      "communicative reason, aimed at mutual understanding among subjects who debate the norms that govern action",
+      "dialectical reason, which reconciles society and the individual by eliminating all contradiction through technical progress",
+      "pure reason, which investigates the a priori conditions of knowledge without concerning itself with any practical purpose",
+      "instrumental reason, which calculates the most effective means for given ends, without reflecting on the value of those ends"
+    ],
+    "explanation": "Instrumental reason reduces thought to the calculation of means, making ends beyond discussion; it is the central diagnosis of Dialectic of Enlightenment. Communicative reason, proposed by Habermas, presupposes discussion of ends and norms, the opposite of the scene described. Pure reason is the Kantian investigation of knowledge. Frankfurt dialectical reason does not cancel contradictions through technical progress, but denounces that this progress masks them."
+  },
+  "37be99ea-14d0-fb90-f031-c629bea54835": {
+    "prompt": "An indebted worker buys the latest cell phone because advertising convinced him that without it he will be \"out of the world.\" Marcuse, in One-Dimensional Man, would classify this desire as:",
+    "options": [
+      "A true need, born of the individual's rational and free deliberation about his own life",
+      "A false need, socially induced, which integrates the individual into consumption and weakens his critical capacity",
+      "A vital need, tied to biological survival and therefore legitimate in any social organization",
+      "An emancipatory need, since growing consumption satisfies desire and opens the way to social transformation"
+    ],
+    "explanation": "For Marcuse, advanced industrial society creates desires that seem one's own but serve to maintain the order; therefore they are false needs. Calling the cell phone a vital need confuses induced desire with a lack required for survival. The idea of free rational deliberation presupposes precisely the autonomy that advertising undermines. Supposing that more consumption emancipates is the opposite of the thesis: superficial satisfaction neutralizes critical thought and opposition to the system."
+  },
+  "3ec6d01d-b14e-79b8-908a-43c7932ddf90": {
+    "prompt": "Someone says: \"I have no choice, I've always been this way, my profession and my character were already decided.\" For Sartre, this attitude exemplifies:",
+    "options": [
+      "The absurd, in which the person recognizes the meaninglessness of the world and responds with revolt",
+      "Anguish, in which the person perceives his own freedom and is paralyzed before it, without denying it",
+      "Authenticity, in which the person fully assumes his choices and answers for them before himself",
+      "Bad faith, in which the person denies his own freedom and attributes to external causes choices that he himself makes"
+    ],
+    "explanation": "In bad faith, the subject lies to himself, fleeing freedom by declaring himself determined. Authenticity is the opposite: assuming freedom. Anguish is the awareness of this freedom, not the denial of it. The absurd is a concept of Camus, applied to the relation between the human desire for meaning and the silence of the world."
+  },
+  "3fe7a535-0ba8-bcf8-76c3-2797de7d29c3": {
+    "prompt": "In The Birth of Tragedy, Nietzsche contrasts two impulses present in Greek art: the Apollonian and the Dionysian. The Dionysian impulse corresponds:",
+    "options": [
+      "to the utilitarian calculation of consequences, which guides action according to utility for all, as proposed by Bentham and Mill",
+      "to intoxication, music, and ecstasy that dissolve the limits of the individual and affirm life in its excess",
+      "to the serenity of well-delimited forms, which express measure, clarity, and rational order",
+      "to religious asceticism, which denies the instincts in the name of a promise of future salvation"
+    ],
+    "explanation": "The Dionysian is the impulse of intoxication, music, and excess, which breaks individuation and affirms life. The description of clear, measured, and ordered forms belongs to the Apollonian, its opposite. The asceticism that denies the instincts is, for Nietzsche, a trait of the morality he criticizes, not of the Dionysian. The calculation of consequences is proper to utilitarianism, which does not appear in this opposition."
+  },
+  "43d2f4ae-bf95-badd-5495-cd344c05da8e": {
+    "prompt": "In Thus Spoke Zarathustra, Nietzsche describes three metamorphoses of the spirit: camel, lion, and child. What does the lion symbolize?",
+    "options": [
+      "The rebelliousness that says no to the \"thou shalt\" of inherited values and wins the freedom to create",
+      "The obedience of one who carries with resignation the weight of traditions and duties imposed by others",
+      "The innocence of one who creates new values as in a game, forgetting the past and affirming life",
+      "The conviction of one who asserts eternal and universal values, accepting duty as dictated by reason"
+    ],
+    "explanation": "The lion represents the phase of negation and the conquest of freedom: it confronts the dragon of \"thou shalt\" and opens space for creation, but does not yet create. The resigned obedience that carries the weight of duties is the camel, the first metamorphosis. The innocence that creates new values like a game is the child, the third metamorphosis. The conviction in eternal and universal values dictated by reason is the dogmatic position that Nietzsche criticizes, and not one of the three figures."
+  },
+  "47c0a5cf-e341-640a-a5a3-d841030935b2": {
+    "prompt": "Kierkegaard describes stages of existence: the aesthetic, the ethical, and the religious. Which characteristic defines the aesthetic stage?",
+    "options": [
+      "Living for pleasure and the interest of the moment, avoiding lasting commitments and trying to escape boredom through new experiences",
+      "Living according to universal duties and assumed commitments, such as marriage and work, choosing oneself as a responsible person",
+      "Living by the rational contemplation of the order of the cosmos, guided by the pursuit of true knowledge as the end of existence, withdrawing from the passions and everyday relationships",
+      "Living by the leap of faith, in a personal and paradoxical relationship of the individual with God, placed above the general norms of morality"
+    ],
+    "explanation": "In the aesthetic stage, the person seeks pleasure and the novelty of the moment, flees from commitments, and lives under the threat of boredom. Living by universal duties and assumed commitments is the ethical stage. Living by the leap of faith, in a direct and paradoxical relationship with God, defines the religious stage. The rational contemplation of the cosmos points to ancient philosophy, such as Plato's, and is not one of the three stages of existence described by Kierkegaard."
+  },
+  "4eb71fad-22cd-8f3f-2046-752f9934a411": {
+    "prompt": "Habermas, linked to the Frankfurt School tradition, responds to the critique of instrumental reason by proposing ______, oriented to understanding among subjects who justify their positions through arguments in language.",
+    "options": [
+      "methodic doubt",
+      "negative dialectics",
+      "will to power",
+      "communicative action"
+    ],
+    "explanation": "Habermas contrasts strategic rationality, aimed at results, with communicative action, which seeks consensus through argumentation under conditions of free speech. Negative dialectics is a concept of Adorno and rejects conciliatory syntheses, without the idea of understanding mediated by language. Will to power is a notion of Nietzsche, foreign to this debate. Methodic doubt is Descartes's procedure for arriving at a certainty of the isolated subject."
+  },
+  "51dd5f7c-0813-5576-fe2f-f48f388186a1": {
+    "prompt": "Simone de Beauvoir wrote that \"one is not born, but rather becomes, a woman.\" Within the framework of existentialism, this phrase supports that:",
+    "options": [
+      "Women have a fixed biological essence, which determines their social destiny from birth",
+      "Gender is a divine creation, and female submission is a necessary consequence of this plan",
+      "Being a woman does not stem from a natural essence, but from social conditions and choices that shape existence",
+      "Human freedom does not exist, since society completely determines each person's actions"
+    ],
+    "explanation": "Applying the idea that existence precedes essence, Beauvoir shows that the female condition is socially constructed and can be transformed. Defending a fixed biological essence goes against the thesis. The total denial of freedom contradicts existentialism, which recognizes conditioning without eliminating freedom. And the divine explanation plays no part in the author's argument, which is secular."
+  },
+  "62dd7d42-0c9b-83f3-3ee6-472f1d34ec14": {
+    "prompt": "In Thus Spoke Zarathustra, the spirit goes through three metamorphoses: camel, lion, and child. The camel carries the weight of established values, saying \"I must.\" This stage represents:",
+    "options": [
+      "The creation of new values, with innocence and spontaneity, which affirm life",
+      "The pursuit of immediate pleasure, which makes the individual indifferent to moral duties",
+      "The courageous refusal of old values, asserted by the \"I will\" and by conquered freedom",
+      "Submission to norms received from tradition, taken on as a burden without question"
+    ],
+    "explanation": "The camel symbolizes the spirit that submits and carries imposed values (\"I must\"). The innocent creation of new values corresponds to the child, and the courageous refusal, to the lion, who says \"I will\" and breaks with duty. The pursuit of immediate pleasure is not one of the stages described in the text."
+  },
+  "69765966-835b-109f-2755-9281a1b9cb1e": {
+    "prompt": "Nietzsche proposes the \"eternal recurrence\" as a test: what if a demon told you that you will live this same life infinitely many times, without any change? The question serves to verify:",
+    "options": [
+      "Whether the person wants to escape the cycle of suffering by renouncing life, as asceticism proposes",
+      "Whether the person believes in reincarnation and prepares for a better future life",
+      "Whether the person affirms the whole of life, with its pains and joys, to the point of wanting it again",
+      "Whether the person can prove scientifically that time is circular and that events repeat themselves"
+    ],
+    "explanation": "The eternal recurrence works as an ethical and existential criterion: life is fully affirmed only if one would accept living it repeatedly. It is not a matter of belief in reincarnation nor of scientific proof about time. The ascetic renunciation of life is precisely what Nietzsche criticizes as a negation of life."
+  },
+  "6c047423-1602-e961-3fb7-d7049c08dadc": {
+    "prompt": "When Nietzsche writes that \"God is dead,\" he is not speaking of a theological fact, but of a cultural diagnosis. What does the expression indicate?",
+    "options": [
+      "That belief in the Christian God has ceased to ground values, which exposes culture to nihilism",
+      "That God was defeated in a cosmic battle and humanity celebrates his absence",
+      "That religion must be strengthened, since its loss brings universal happiness and harmony",
+      "That science has demonstrated, with empirical proof, that God never existed and that morality is unnecessary"
+    ],
+    "explanation": "The phrase points out that the values sustained by faith have ceased to have the force of a foundation, opening the way to nihilism and to the challenge of creating new values. It is not about a cosmic battle. Nietzsche also does not claim that science proved God's nonexistence and made morality unnecessary. And he does not propose strengthening religion: he analyzes the consequences of its loss."
+  },
+  "94e3f3f0-9744-e4cd-725a-762ae18b9d6e": {
+    "prompt": "In The Gay Science, Nietzsche proposes the hypothesis of a demon who tells someone that his life will repeat itself, identical, infinitely many times. Understood as a thought experiment, this idea of the eternal recurrence serves mainly to:",
+    "options": [
+      "test whether the person can affirm his own life to the point of wishing to repeat it, without asking for another existence",
+      "propose a provable cosmological theory, according to which time is cyclical and each life actually repeats itself, identical, without end",
+      "sustain that nothing matters, since everything repeats and no choice alters the course of events",
+      "console the individual with the promise that the sufferings of this life will be compensated in a future existence"
+    ],
+    "explanation": "As a thought experiment, the eternal recurrence measures the capacity to affirm life as it is: whoever would accept it repeated infinitely affirms it fully. Treating it as a proven cosmological theory ignores that, in the text, it appears as a hypothesis to be thought through, not as proof. Promising compensation in another life is the opposite: the idea rejects the afterworld and asks for affirmation of this life. And the nihilist reading, 'nothing matters,' inverts the meaning: repetition raises the weight of each choice, rather than nullifying it."
+  },
+  "9c252b87-b547-7230-0081-ac20b1919b8d": {
+    "prompt": "In The Myth of Sisyphus, Albert Camus asserts that the absurd is born from the confrontation between the human desire for meaning and the irrational silence of the world. Faced with this confrontation, the position defended by Camus is:",
+    "options": [
+      "to maintain lucidity in the face of the absurd and live in revolt, without suicide and without transcendent hope",
+      "to consider suicide the only coherent response, since a life without objective meaning does not deserve to be lived",
+      "to take a leap of faith in God, who restores the lost meaning and dissolves the tension with the world",
+      "to discover, through reason, an objective meaning hidden in reality, which eliminates the sense of the absurd"
+    ],
+    "explanation": "Camus rejects both escapes: suicide, which eliminates one of the terms of the confrontation, and the 'philosophical suicide' of the leap of faith, which dissolves it through transcendent hope. The way out is to live lucidly in the tension, in revolt, freedom, and passion. Taking suicide as a coherent response is the hypothesis he examines in order to reject it. Finding objective meaning through reason ignores the premise of the world's silence."
+  },
+  "9c410138-1f66-6847-2952-2c68d83ef61e": {
+    "prompt": "An employee refuses to change his behavior at work and declares: 'I can't do anything about it, that's just how I am, it's my nature.' In Sartre's philosophy, this attitude is an example of:",
+    "options": [
+      "bad faith, since the subject denies his own freedom by treating himself as a thing endowed with a fixed essence",
+      "ethical anguish, since the subject fears a determinate and specific danger in the work environment",
+      "authenticity, since the subject recognizes his condition and fully assumes responsibility for what he does",
+      "the absurd, since the subject perceives the contrast between his search for meaning and the silence of the world, and rebels"
+    ],
+    "explanation": "Bad faith is the flight from freedom: the subject makes himself an object, attributing his conduct to an essence or circumstance. Authenticity would be assuming freedom and responsibility, the opposite of the case. The absurd is a category of Camus, linked to the confrontation between the desire for meaning and the silence of the world. Sartrean anguish is not fear of a determinate danger, but awareness of freedom and of total responsibility for one's choices."
+  },
+  "a8356041-d81c-f244-0f25-e3aeefcefe2f": {
+    "prompt": "A group without the power to confront its oppressors begins to call their proud and strong behavior 'bad' and its own humility and weakness 'good.' In On the Genealogy of Morality, Nietzsche would explain this process by:",
+    "options": [
+      "resentment, which turns powerlessness into virtue and inverts the values of the master morality",
+      "the categorical imperative, which commands acting according to maxims that can hold as universal law, according to Kant's formula",
+      "hedonistic calculation, in which each person weighs pleasures and pains before judging an action",
+      "the social contract, in which the weak cede rights in exchange for protection against the strong"
+    ],
+    "explanation": "For Nietzsche, the morality of the weak is born of resentment: those who cannot act against the strong reinterpret their own powerlessness as merit and the power of others as evil. The categorical imperative is Kant's and concerns universality, not the psychological origin of values. The social contract is a theme of the contractarians, and hedonistic calculation belongs to utilitarianism; neither explains the inversion of values."
+  },
+  "b88866ca-efa9-9eb6-d1e2-6cde8fe78239": {
+    "prompt": "Sartre asserts that the human being is \"condemned to be free.\" The expression means that:",
+    "options": [
+      "Freedom is a punishment imposed by God on human beings who disobeyed his laws",
+      "Freedom exists only for some, since most are bound to destinies they cannot change",
+      "Freedom is an illusion, since all actions are determined by necessary natural laws",
+      "Freedom is not optional: even refusing to choose is choosing, and there is responsibility"
+    ],
+    "explanation": "The \"condemnation\" indicates that the human being does not choose to be free and cannot rid himself of freedom: not choosing is already choosing. God as the author of the punishment contradicts Sartre's atheism. Restricting freedom to some or making it an illusion through determinism goes against the central thesis that everyone is free and responsible."
+  },
+  "e8240f82-5ba4-731d-99cc-1b15698a7b91": {
+    "prompt": "In The Birth of Tragedy, Nietzsche contrasts two artistic impulses: the Apollonian and the Dionysian. The Dionysian corresponds:",
+    "options": [
+      "To the rational faith in a perfect moral world, in which good is always rewarded",
+      "To the serenity of well-delimited forms, of measure and rational clarity, linked to the plastic arts",
+      "To intoxication, ecstasy, and the dissolution of the limits of the individual, linked to music and life",
+      "To indifference in the face of pain, which the sage attains through reason and control of the passions"
+    ],
+    "explanation": "The Dionysian, in Nietzsche, is the impulse toward excess, ecstasy, and fusion with life, expressed in music. Serenity and defined form describe the Apollonian. Rational faith in a moral world is an idea that the author criticizes. And indifference in the face of pain through control of the passions recalls Stoicism, not the Dionysian."
+  },
+  "f3ac165a-fb47-44d0-e49c-8d5625c70cce": {
+    "prompt": "Sartre says that, in a paper knife, essence (its function) precedes existence, since it was conceived before being made. In the human being, however, \"existence precedes essence.\" This means that:",
+    "options": [
+      "The human being is the fruit of a charted destiny, which he fulfills even against his will",
+      "The human being exists only when he thinks, and ceases to exist when he stops reflecting",
+      "The human being is born with a fixed nature, defined by God before his existence",
+      "The human being first exists and is defined afterward by his choices, with no predetermined nature"
+    ],
+    "explanation": "The Sartrean thesis is that there is no prior human nature: each person builds himself by what he chooses to do. A fixed nature created by God is precisely what he denies as an atheist. A charted destiny would eliminate freedom, the center of Sartrean philosophy. And linking existence to the act of thinking points to the Cartesian cogito, not to existentialism."
+  },
+  "f4ce895b-bb5f-9492-0056-2ef185a0ed80": {
+    "prompt": "In the essay on the work of art in the age of its technological reproducibility, Walter Benjamin states that mass reproduction atrophies the 'aura' of the work. Considering the author's position, the most accurate interpretation is:",
+    "options": [
+      "technical reproduction enlarges the aura, since it brings the same work to more people and reinforces its unique, sacred, and unrepeatable character",
+      "the aura is an exclusively economic concept, referring to the market price that original works reach at auctions and galleries",
+      "the aura, tied to the uniqueness of the work, is lost in reproduction, and cult value yields to exhibition value, with emancipatory potential",
+      "the author sees in reproduction only cultural decadence, recognizing no emancipatory potential in the new techniques, such as cinema"
+    ],
+    "explanation": "Benjamin defines the aura as the unique presence of the work in time and space; technical reproduction destroys it and sets aside cult value in favor of exhibition value, which he considers ambivalent and with politicizing potential (cinema, photography). Saying that reproduction enlarges the aura inverts the argument. Attributing only lament to Benjamin ignores his partial optimism, which distinguishes him from Adorno. Reducing the aura to market price disregards its aesthetic and historical meaning."
+  },
+  "fb3d3f02-3c0c-c1c5-96d1-e6abb028d093": {
+    "prompt": "In the genealogy of morality, Nietzsche suggests that certain values, such as humility and compassion, arose as a way for the weak to reinterpret their condition, out of resentment against the strong. The central thesis of this argument is that",
+    "options": [
+      "moral values have a historical and psychological origin, and not an eternal and neutral foundation",
+      "Christian morality is the only legitimate expression of the will to power of superior individuals",
+      "scientific reason, by itself, can determine what is good and bad for everyone",
+      "values are innate and identical in all eras, regardless of culture"
+    ],
+    "explanation": "Nietzsche investigates the genealogy of values, showing that they are produced in historical contexts by psychological forces such as resentment, and not by a divine or neutral rational origin. He criticized Christian morality precisely, so he does not see it as an expression of the will to power; he rejects universal and eternal values; and he does not attribute to science the power to found values."
+  },
+  "069404a7-815a-9cc0-c75a-8cc45586e419": {
+    "prompt": "In the Critique of Pure Reason, Kant proposes a \"Copernican revolution\": instead of supposing that knowledge conforms to objects, he supposes that objects, as phenomena, conform to the conditions of the knowing subject. This means that:",
+    "options": [
+      "Experience is unnecessary, since knowledge of the world comes from innate ideas of reason",
+      "Space, time, and the categories of the understanding, prior to experience, shape how objects appear to us",
+      "The subject is passive, and objects imprint their qualities on him without any contribution from him",
+      "Knowledge is impossible, since the subject cannot have any contact with the objects of the world"
+    ],
+    "explanation": "The Kantian inversion attributes to the subject a priori forms (space, time, categories), which structure experience. The subject's passivity is the classical empiricist position that he overcomes. Denying any contact with objects would be radical skepticism, which Kant opposes. And dispensing with experience would be dogmatic rationalism, since for Kant, without sensible intuitions, concepts are empty."
+  },
+  "08198099-3de4-5020-a52f-d147b7d0dd85": {
+    "prompt": "In \"An Answer to the Question: What Is Enlightenment?\", Kant defines immaturity as \"the inability to use one's own understanding without the guidance of another\" and adds that it is self-incurred when it lacks resolution and courage. Emerging from immaturity therefore requires:",
+    "options": [
+      "Accepting traditions without examination, to avoid the risks of erring by thinking for oneself",
+      "Waiting for the State to impose the truth, since it is up to the government to decide what is rational",
+      "Daring to think for oneself (sapere aude), using one's own understanding without guardianship",
+      "Obeying guardians, such as priests and doctors, who think in our place and guarantee order"
+    ],
+    "explanation": "For Kant, enlightenment is the courage to use one's own reason (sapere aude), leaving dependence on guardians. Obeying guardians and accepting traditions without examination is what he calls immaturity. And leaving the definition of the rational to the State is also guardianship, the opposite of the autonomy of thought."
+  },
+  "28a486a2-b7eb-6bf7-76ac-0a1a5f45671f": {
+    "prompt": "A student solves a hard problem by dividing it into smaller, simpler parts, to study each one before putting everything together. Which rule of the Cartesian method is he applying?",
+    "options": [
+      "The rule of enumeration, which commands basing reasoning on a single sensible observation",
+      "The rule of evidence, which commands accepting as true what tradition teaches without examination",
+      "The rule of order, which commands always beginning with the most complex and confused ideas of the problem",
+      "The rule of analysis, which commands dividing each difficulty into the parts necessary to solve it"
+    ],
+    "explanation": "Dividing into parts is analysis, the second rule of the method. Evidence requires accepting only what presents itself clearly and distinctly, and not what tradition teaches. Order asks to begin with the simple, moving to the complex. Enumeration commands reviewing everything so as to omit nothing; it is not based on isolated observation."
+  },
+  "317c4cda-ee4e-decd-1c23-1d16f0abdf74": {
+    "prompt": "When observing one billiard ball strike another, which then moves, we say that the first caused the motion of the second. According to David Hume, what we actually perceive in this case is:",
+    "options": [
+      "only the constant succession of two events; the necessary connection is not given in experience and arises from habit",
+      "the force that is transmitted from one ball to the other, perceptible by the senses in each particular case of collision",
+      "a logical relation demonstrable by reason, so that denying that the second moves would be a contradiction",
+      "a category of the understanding, which precedes experience and organizes phenomena into necessary causes and effects"
+    ],
+    "explanation": "Hume shows that we observe only contiguity and succession; the idea of necessary connection comes from the expectation created by habit. The perception of a transmitted force is what he says does not exist in experience. Logical demonstration is ruled out because the contrary of a matter of fact about cause and effect is conceivable without contradiction. Causality as an a priori category is Kant's later response, not Hume's position."
+  },
+  "39963a73-8746-a452-8263-824aea21a9b6": {
+    "prompt": "Descartes asserts that certain ideas, such as that of perfection and those of geometric truths, are innate: they arise from reason itself. An empiricist like Locke would disagree, because he would maintain that:",
+    "options": [
+      "Ideas are imprinted on the mind by God at birth and remain fixed throughout life",
+      "All ideas come from reason, and experience serves only to distract us and confuse the understanding",
+      "The mind is like a blank sheet, and all ideas derive from experience",
+      "Knowledge is impossible, since no idea in the mind actually corresponds to the world"
+    ],
+    "explanation": "Locke rejects innate ideas and proposes the mind as a tabula rasa, filled by experience (sensation and reflection). Saying that everything comes from reason is the rationalist thesis, which he opposes. The divine imprinting of ideas is a version of innatism, which he also rejects. Declaring knowledge impossible would be skepticism, which Locke does not defend."
+  },
+  "458ac5c7-a8b9-5912-a946-d15096d80847": {
+    "prompt": "John Locke compares the human mind at birth to a blank sheet (tabula rasa). For Lockean empiricism, this image means that:",
+    "options": [
+      "the mind has no innate ideas and all its content comes from experience, through sensation and reflection",
+      "knowledge is secure only when deduced by pure reason, without any participation of the senses",
+      "true knowledge is a recollection of ideas contemplated by the soul before birth",
+      "the idea of God is engraved in every human being from birth and serves as the starting point of knowledge"
+    ],
+    "explanation": "Locke denies innate ideas: the mind is filled by external experience (sensation) and by the observation of its own operations (reflection). Reminiscence is the Platonic thesis. The innate idea of God is precisely the kind of idea that Locke criticizes in the Essay. Deduction by pure reason without the senses characterizes Cartesian rationalism, opposed to empiricism."
+  },
+  "48ba8571-d80b-9a88-98fc-fed8a3fb42d3": {
+    "prompt": "A company treats its workers merely as disposable parts, without considering their needs and their worth. In light of the formula of humanity of the categorical imperative, this practice is condemnable because:",
+    "options": [
+      "It reduces the sum of general happiness, which contradicts the principle of utility",
+      "It treats people only as a means, without respecting them as ends in themselves, endowed with dignity",
+      "It prevents workers from acquiring virtues such as temperance, in the Aristotelian view",
+      "It is not a common practice in the market, and therefore contradicts economic customs"
+    ],
+    "explanation": "The formula of humanity commands always treating the person as an end and never merely as a means. The principle of utility is utilitarian. The argument from economic customs is relativist. The reference to temperance points to Aristotle. Kant's criterion is dignity, not the balance of happiness or social habit."
+  },
+  "688ebd07-f5c0-aa99-c811-d3e937b7934e": {
+    "prompt": "A line of reasoning states: 'The future will resemble the past, since on all past occasions the course of nature has remained uniform.' According to Hume's critique of induction, the flaw in this reasoning is that:",
+    "options": [
+      "it presupposes what it intends to prove, since the uniformity of nature rests only on past experience itself",
+      "it depends only on more observations, which, accumulated in sufficient number, would make it a rational demonstration",
+      "it is strictly demonstrable by reason, but seems doubtful to common sense because of habit",
+      "it contains a logical contradiction, since the past and the future belong to different times and have nothing in common"
+    ],
+    "explanation": "Hume observes that inferring the future from the past requires the principle that nature is uniform, and this principle rests only on past experience: there is circularity. There is no logical contradiction, since the contrary is conceivable. Accumulating observations does not solve the problem, because the difficulty is one of justifying the principle, not of quantity. Hume denies that induction is rational demonstration; it rests on habit."
+  },
+  "7169bad9-ac01-4d1e-654e-c167b242ae5a": {
+    "prompt": "Descartes decides to doubt everything that can be doubted, including the senses and mathematical truths. In the end, he finds something that resists doubt. What does he find, and why?",
+    "options": [
+      "The existence of innate ideas about colors, since all sensible perception is indubitable",
+      "The existence of the material world, since the senses never deceive those who use them attentively",
+      "The existence of himself as a thinking being, since in doubting he must exist in order to think",
+      "The existence of God, whom he demonstrates before any other truth and without doubt"
+    ],
+    "explanation": "The cogito (I think, therefore I am) resists doubt: doubting is already thinking, and thinking presupposes a subject. The material world and the senses are precisely what is put in doubt by the deception arguments. God is demonstrated only after the cogito, not before. And sensible perception, because of its variability, is the first target of doubt, not a firm point."
+  },
+  "784aaa69-db1a-5f10-3b6d-cb5966694c6e": {
+    "prompt": "Kant defined the Enlightenment as the human being's emergence from his 'immaturity,' for which he himself was to blame. In this context, immaturity consists in",
+    "options": [
+      "the inability to think autonomously, without the guardianship of another, out of convenience or lack of courage",
+      "lack of legal age to vote and take part in elections in a modern State",
+      "a prohibition imposed by laws so that citizens do not study sciences and foreign languages",
+      "the absence of material goods that would allow the individual to support himself independently"
+    ],
+    "explanation": "In 'An Answer to the Question: What Is Enlightenment?', immaturity is intellectual dependence: letting others think for us out of laziness or cowardice; the motto is 'dare to know.' It is not about legal age, material poverty, or a legal prohibition on studies, although external conditions may hinder autonomy."
+  },
+  "7b71b5ea-b5ae-3d7a-e310-1e794fd7fe6f": {
+    "prompt": "Two employees return a sum of money found at the company. The first does so out of fear of being filmed and punished; the second, because he recognizes it is his duty, even with no one watching. According to Kantian ethics, moral worth belongs:",
+    "options": [
+      "only to the action of the first, because fear of punishment is what maintains social order",
+      "to neither, since returning the money has moral worth only when it produces the greatest happiness for the greatest number",
+      "to both actions equally, since the result was the same, the return of the money",
+      "only to the action of the second, who acts out of duty and respect for the moral law, that is, with autonomy"
+    ],
+    "explanation": "For Kant, moral worth lies in the motivation: acting from duty, with autonomy, and not merely in conformity with duty. The first acts from inclination (fear), which constitutes heteronomy, and his action has no moral worth. Equating the two actions by their result is consequentialist reasoning. Attributing worth to fear of punishment inverts the thesis. And conditioning worth on the happiness of the greatest number is the utilitarian criterion, which measures by result and not by intention."
+  },
+  "a3489ad0-eeb7-26a4-ec45-f6953294be5a": {
+    "prompt": "Descartes, in search of a certainty that would resist any doubt, concluded that, even doubting everything, he could not doubt that he doubted. From this finding came his famous formula 'I think, therefore I am,' which represents:",
+    "options": [
+      "the conclusion that only sensible experience guarantees certainty, as the empiricists maintain",
+      "the first indubitable truth, from which he intends to rebuild the edifice of knowledge",
+      "the proof that the external world is an illusion, which dispenses with any study of nature and experience",
+      "the defense that doubt must be maintained forever, without ever arriving at any certainty"
+    ],
+    "explanation": "The cogito is the first truth to resist doubt and serves as the starting point for rebuilding knowledge. Descartes does not prove that the external world is an illusion: after the cogito, he seeks to ground its existence. Attributing certainty to sensible experience is the empiricist thesis, which he rejects. And keeping doubt forever contradicts the purpose, since doubt is only a method for reaching certainty."
+  },
+  "a429bc30-8286-b2ee-b199-812e0866a6a2": {
+    "prompt": "In the text 'An Answer to the Question: What Is Enlightenment?', Kant defines the Enlightenment as man's emergence from his immaturity and uses the motto 'Sapere aude!' This motto invites one to:",
+    "options": [
+      "accumulate as much encyclopedic knowledge as possible in order to later pass it on to society",
+      "faithfully follow inherited traditions, since they condense the wisdom accumulated by ancestors",
+      "use one's own understanding, without the guardianship of another, to think and judge for oneself",
+      "trust religious and political authorities, who know better what is good for everyone"
+    ],
+    "explanation": "For Kant, immaturity is the inability to use one's understanding without the direction of another; Sapere aude is the courage to think for oneself. Following traditions without examination is the opposite of autonomy. Accumulating knowledge is not equivalent to thinking autonomously. Trusting authorities is the guardianship that enlightenment seeks to overcome."
+  },
+  "abfe103c-9727-d5f0-8db6-9c10f454520f": {
+    "prompt": "Locke proposes an experiment: three basins, one of cold water, another hot, and one lukewarm. The left hand, previously in the cold one, and the right hand, previously in the hot one, are placed in the lukewarm one: one feels heat; the other, cold. He uses the example to argue that qualities such as heat, color, and taste:",
+    "options": [
+      "Are primary qualities, present in bodies themselves, regardless of who perceives them",
+      "Are illusions with no correspondence in the world, and therefore knowledge of nature is impossible",
+      "Are innate ideas, since everyone agrees about them, and are independent of any sensible experience",
+      "Are secondary qualities, which depend on the subject, unlike extension and shape, which belong to bodies"
+    ],
+    "explanation": "The same water produces opposite sensations in different hands (one coming from heat, the other from cold), which shows that heat depends on the state of the subject: it is a secondary quality, unlike extension and shape, primary qualities of bodies. Calling them primary qualities contradicts the experiment itself. Innate ideas are rejected by Locke, who grounds knowledge in experience. And treating them as illusions with no correspondence is too radical: for Locke, these ideas result from real powers of bodies to affect our senses."
+  },
+  "b4a4d40b-890c-178a-db79-6b5b1721e27e": {
+    "prompt": "Locke compares the human mind at birth to a blank sheet, an idea later known as tabula rasa. This means that, for him:",
+    "options": [
+      "All ideas are already in the mind from birth, and experience merely awakens them",
+      "Only mathematical ideas are true, and all others are illusions of the senses",
+      "All ideas come from experience, through sensation and reflection of the mind",
+      "The mind is incapable of forming ideas, and knowledge depends on the authority of teachers"
+    ],
+    "explanation": "Locke denies innate ideas: the mind would be like a blank sheet (an expression later known as tabula rasa), filled by experience, through sensation and reflection. The presence of ideas from birth is the innatist thesis of Descartes. Saying that the mind is incapable of forming ideas contradicts the active role of reflection. And privileging mathematics over other ideas is a rationalist position."
+  },
+  "b5630533-95ec-20e2-5cfa-a3135a1304aa": {
+    "prompt": "For Kant, we know things only as they appear to us (phenomena), shaped by our forms of sensibility and understanding, and not as they are in themselves (noumenon or thing-in-itself). What consequence follows from this?",
+    "options": [
+      "There is no limit to knowledge: reason can know the thing-in-itself as well as phenomena.",
+      "All knowledge is illusory, and not even the science of nature has objective value.",
+      "There is a limit to theoretical knowledge: about the thing-in-itself, God, or the soul, reason does not obtain scientific knowledge.",
+      "Only the senses, and not the understanding, contribute to knowledge, and therefore knowledge comes from experience alone."
+    ],
+    "explanation": "The distinction between phenomenon and thing-in-itself imposes limits on pure reason: it cannot have theoretical knowledge of what goes beyond possible experience. Saying there are no limits is the dogmatic position criticized by Kant. Newtonian science, however, has objective validity within phenomena, so knowledge is not illusory. And reducing knowledge to the senses ignores the role of the categories of the understanding."
+  },
+  "bd90c4ef-ed57-552a-a3fa-5a879822f7c7": {
+    "prompt": "A company hires workers in degrading conditions and treats them merely as instruments to raise profit. In light of the formula of humanity of the categorical imperative, this practice is morally condemnable because:",
+    "options": [
+      "it treats people only as means and not also as ends in themselves, disrespecting their rational dignity",
+      "it goes against the will of God expressed in the Scriptures, which prohibits any form of hiring workers",
+      "it produces less total happiness than available alternatives, which violates the principle of greatest utility",
+      "it generates negative consequences for the company's image, which harms its long-term interests"
+    ],
+    "explanation": "The formula of humanity demands treating humanity, in oneself and in others, always as an end and never merely as a means; instrumentalizing people violates this demand regardless of consequences. The justification by total happiness is utilitarian, not Kantian. The reference to divine will contradicts Kantian autonomy. Concern for image is a calculation of interest, which the categorical imperative does not accept as a moral foundation."
+  },
+  "c2d3904e-8603-8f83-1b2f-6520765132d8": {
+    "prompt": "In the Critique of Pure Reason, Kant proposes a 'Copernican revolution': instead of supposing that knowledge conforms to objects, he supposes that objects conform to our way of knowing. One consequence of this proposal is that:",
+    "options": [
+      "all knowledge derives exclusively from experience, and space and time are habits acquired through repetition",
+      "we know phenomena, structured by the forms of the subject (space, time, categories), but not the thing-in-itself",
+      "we know the thing-in-itself exactly as it is, since pure reason faithfully reproduces the structure of reality in itself",
+      "we cannot know anything with certainty, since the mind is incapable of organizing the impressions of the senses"
+    ],
+    "explanation": "The Kantian Copernican revolution holds that the conditions of knowledge lie in the subject: space and time (forms of sensibility) and categories (of the understanding) shape experience, which is then limited to the phenomenon. Knowledge of the thing-in-itself as it is describes dogmatic rationalism. Deriving everything from experience and treating space and time as habit is empiricism in the manner of Hume. Total skepticism is the conclusion that Kant tries to avoid by grounding science in the subject."
+  },
+  "c474aa00-7415-e2e9-d11f-32fe1abb556c": {
+    "prompt": "In the Meditations, Descartes doubts the senses, dreams, and even mathematical truths, hypothesizing a deceiving evil genius. What is the function of this radical doubt in the Cartesian project?",
+    "options": [
+      "To serve as a provisional method for eliminating everything that is not absolutely certain and reaching a firm foundation.",
+      "To prove that God does not exist, since a benevolent creator would not allow the hypothesis of the deceiving genius.",
+      "To establish skepticism as a definitive position, since no truth can be reached by reason or by the senses.",
+      "To show that the senses are the only reliable source, since reason is more subject to error."
+    ],
+    "explanation": "Cartesian doubt is methodical and provisional: it serves to eliminate what admits of doubt and find an indubitable foundation, the cogito. It is not definitive skepticism, since Descartes intends to overcome it. It does not aim to prove that God does not exist; he later appeals to the existence of a non-deceiving God. And he does not conclude that the senses are reliable: he doubts them precisely because they sometimes deceive us."
+  },
+  "c5ab26bd-80bc-e5b9-d72b-b3b9c975850e": {
+    "prompt": "In the passage of the Treatise of Human Nature known as Hume's law, the author questions the reasoning of someone who, starting from statements about facts, arrives at moral prescriptions. What problem does he point out?",
+    "options": [
+      "The falsity of any statement about facts, since sensible experience never gives secure knowledge about the world",
+      "The nonexistence of moral duty without a divine commandment, which is why the observation of facts says nothing about conduct",
+      "The superiority of facts over moral principles, which is why we should follow the most frequent custom",
+      "The impossibility of logically deriving an ought from an is, since merely descriptive premises do not yield a prescriptive conclusion"
+    ],
+    "explanation": "Hume draws attention to the leap from is to ought: describing how people act is not enough to conclude how they ought to act; an additional normative premise is needed. Saying that every statement about facts is false confuses the point with skepticism about experience, which is not the problem discussed. The idea that duty depends on a divine commandment does not appear in the argument, which concerns logic and not theology. Commanding that the most frequent custom be followed commits exactly the leap criticized, treating what occurs as what ought to be done."
+  },
+  "e7fdb43a-bd43-d80c-51d0-6322e67293b4": {
+    "prompt": "Berkeley maintains that \"to be is to be perceived\" (esse est percipi). A consequence of this thesis for material objects is that:",
+    "options": [
+      "They are combinations of atoms and void, which exist without anyone needing to perceive them",
+      "They are imperfect copies of eternal ideas, which exist in a world separate from the sensible one",
+      "They exist as substances independent of perception, and knowledge of them is impossible",
+      "They do not exist independently of a mind that perceives them, which leads him to deny independent matter"
+    ],
+    "explanation": "For Berkeley, what we call material objects are collections of perceived ideas; denying mind-independent matter is his immaterialism. Existence independent of perception is the position he opposes. Atoms and void come from ancient atomism. And copies of eternal ideas in another world is Platonism, a doctrine quite distinct from empiricism."
+  },
+  "ef15d51f-7a64-ea3f-af75-3a9b9dcd7284": {
+    "prompt": "Descartes admits two distinct substances, the thinking and the extended. Spinoza, also a rationalist, rejects this dualism and asserts that there is only one substance, God or Nature. For him, thought and extension are:",
+    "options": [
+      "two independent substances, which interact through the pineal gland, as in Descartes",
+      "attributes of this single substance, through which it expresses itself in infinite modes",
+      "accidental properties of each singular thing, which disappear when the body dissolves",
+      "illusions of the imagination, unrelated to substance, which would be devoid of attributes"
+    ],
+    "explanation": "In Spinoza there is only one substance, and thought and extension are its attributes, expressed in infinite modes. Two independent substances interacting through the pineal gland describe Descartes, whom Spinoza criticizes. Saying that they are illusions and that substance has no attributes contradicts his definition of substance. Taking them as accidental properties of singular things confuses attribute with mode: it is the modes that are individual and perishable, while the attributes belong to substance."
+  },
+  "ffa7dfe2-1cec-a771-8585-a736237c0690": {
+    "prompt": "Hume observes that, although the sun has risen every day, there is no logical contradiction in supposing that tomorrow it will not rise. From this he concludes that the belief that the sun will rise is:",
+    "options": [
+      "The fruit of the habit of seeing events repeated, and not of logical necessity or a perceived cause",
+      "A divine revelation, which guarantees the regularity of nature and is transmitted by tradition",
+      "A necessary logical truth, demonstrable only by reasoning, without recourse to experience",
+      "An innate idea, present in every human mind from birth and independent of experience"
+    ],
+    "explanation": "For Hume, causality is not perceived; it comes from the custom that repetition creates, and the contrary of the fact is conceivable without contradiction. Considering it a demonstrable logical truth contradicts the argument. The innate idea is the rationalist hypothesis that Hume rejects. And a divine revelation is no part of his explanation, which is limited to experience and the psychology of habit."
+  },
+  "0080b476-c67f-71ce-27e4-1695cd3d0a7a": {
+    "prompt": "A ruler begins to arbitrarily confiscate the property of his subjects, ignoring the laws that he himself swore to respect. Among the classical contractarians, the one who maintains that this abuse breaks the trust placed in government and legitimizes resistance is:",
+    "options": [
+      "Locke, for whom government exists by consent in order to protect life, liberty, and property, and violating them authorizes resistance",
+      "Hobbes, for whom the sovereign is the author of the laws and, by violating them, loses authority, which authorizes the immediate dissolution of the State",
+      "Machiavelli, for whom the prince's preservation of power is the supreme criterion and dispenses with any legal limit or natural right",
+      "Rousseau, for whom property is the foundation of society and must be protected by the ruler against any form of contestation"
+    ],
+    "explanation": "In Locke, power is a fiduciary trust: if government violates the natural rights it was supposed to protect, the governed may resist. In Hobbes, the sovereign is not subject to the laws nor can he be accused of injustice by the subjects, so the given premise is false. Rousseau does not see property as a foundation to be protected from contestation, but as the origin of inequality. Machiavelli is not a contractarian and treats the preservation of power as a political criterion."
+  },
+  "068f188c-d55d-3b65-6dde-c184ab34e60c": {
+    "prompt": "Machiavelli maintains that, if one must choose, it is safer to be feared than loved, but the prince must avoid being hated. This means that, for the author:",
+    "options": [
+      "The subjects' opinion of the ruler is irrelevant, since military force guarantees any regime",
+      "The prince must always seek the people's love, since fear never contributes to the stability of a government",
+      "Fear maintains obedience more securely than affection, provided it does not turn into hatred among the subjects",
+      "Unlimited cruelty is recommended, and the more hated the prince, the more stable his rule will be"
+    ],
+    "explanation": "Machiavelli judges fear to be firmer because affection is fickle, but he adds the caveat that hatred must be avoided, which is done by respecting the property and the women of the subjects. Saying that fear never helps takes only half the argument. Recommending unlimited cruelty and hatred is a caricatured reading that the text refutes with the caveat. And claiming that the subjects' opinion is irrelevant contradicts the author's attention to popular hatred as a risk to the State."
+  },
+  "1498bf2a-ce6e-4cec-58c1-29e17305c0b9": {
+    "prompt": "For John Locke, individuals possess natural rights, such as life, liberty, and property, which the State must protect. If the government violates these rights, the theoretical consequence is that",
+    "options": [
+      "property passes to the State, which freely decides who may possess it",
+      "natural rights cease to exist, since they hold only in the state of nature",
+      "the government remains legitimate, since the sovereign is absolute and cannot be disagreed with",
+      "citizens may resist and replace the ruler, since power derives from consent"
+    ],
+    "explanation": "In Locke, the social contract creates government to protect natural rights; power is limited and grounded in consent, and its abuse authorizes resistance. The absolute and unappealable sovereign is an idea closer to Hobbes; natural rights do not disappear with the pact; and property is not handed over to the State."
+  },
+  "3ca0b4e5-4991-c03f-7209-4849d538ad43": {
+    "prompt": "In The Prince, Machiavelli uses the concepts of 'virtù' and 'fortuna' to analyze political action. In this vocabulary, 'virtù' designates:",
+    "options": [
+      "the prince's Christian moral goodness, which makes him loved by the people and protected by God in his rule",
+      "unalterable destiny, which determines in advance the success or failure of any government or reign",
+      "the wealth accumulated by the ruler, which allows him to buy the loyalty of his subjects and armies",
+      "the ruler's capacity to act with skill and a sense of opportunity in order to face circumstances"
+    ],
+    "explanation": "Virtù, in Machiavelli, is political capacity: boldness, prudence, and adaptation to circumstances, which allows the prince to face fortuna (chance) and maintain the State. It is not to be confused with Christian virtue. It does not mean wealth. Unalterable destiny would correspond to an absolute fortuna, which Machiavelli rejects by arguing that human action can control about half of events."
+  },
+  "4e7e51f0-abaf-18aa-2476-621ae94608dd": {
+    "prompt": "Which statement correctly distinguishes Hobbes's political theory from Locke's?",
+    "options": [
+      "Hobbes starts from a peaceful state of nature and Locke from a permanent war of all against all",
+      "Hobbes defends limited government and popular resistance; Locke defends the absolute sovereignty of a monarch",
+      "Hobbes defends an absolute sovereign without a right of resistance; Locke, limited power subject to resistance",
+      "Hobbes and Locke reject the social contract and defend the divine origin of rulers' power"
+    ],
+    "explanation": "Hobbes, fearing civil war, justifies absolute power; Locke, concerned with liberty, proposes limited government and resistance against tyranny. Inverting the positions is a frequent error. Both are contractarians, and not defenders of divine right. And Hobbes's state of nature is violent, whereas Locke sees it as governed by natural law, not the other way around."
+  },
+  "4fd6ba59-1a3a-750c-a97e-5dc5a05516d5": {
+    "prompt": "Machiavelli discusses whether it is better for the prince to be loved or feared. In The Prince, the conclusion he presents, when one cannot be both at the same time, is that:",
+    "options": [
+      "gratuitous cruelty is desirable, since the subjects' hatred reinforces obedience and dispenses with the need for armies",
+      "it is always better to be loved, since goodness is the only lasting basis of any government, whether monarchical or republican",
+      "it is safer to be feared, provided the prince avoids hatred, since love depends on the subjects' will and fear on his own",
+      "the prince must be indifferent to the subjects' opinion, since neither love nor fear has any effect on his security"
+    ],
+    "explanation": "Machiavelli says that, since it is difficult to combine the two, it is safer to be feared than loved, but he warns that hatred must be avoided (for example, by not taking the subjects' property and women). Claiming that love is enough ignores the inconstancy of men. Defending gratuitous cruelty contradicts the warning against hatred. Total indifference to opinion is ruled out because he treats popular support as the basis of power."
+  },
+  "51202b5c-0106-8976-4c4b-355ce75e6c74": {
+    "prompt": "It is common to attribute to Machiavelli the phrase 'the ends justify the means,' as if he taught wickedness. A reading faithful to the text of The Prince is that Machiavelli:",
+    "options": [
+      "defends cruelty as a value in itself and recommends that the ruler practice it whenever he can, even without necessity",
+      "treats politics as a sphere with its own logic, judging the ruler's actions by their effect on preserving the State",
+      "subordinates all political action to the precepts of Christian morality, since the legitimacy of power depends on the Church's approval",
+      "grounds the prince's power in divine right, which exempts him from justifying his decisions before the subjects"
+    ],
+    "explanation": "Machiavelli separates political analysis from traditional morality: the ruler must judge his actions by their effect on maintaining the State, learning not to be good when necessary, but he condemns cruelty badly used. Defending cruelty as a value in itself contradicts this. Subordinating politics to Christian morality is the thesis he rejects. Divine right is the medieval theory that his political realism sets aside."
+  },
+  "5269233f-33e0-68c4-f5db-2778e0625066": {
+    "prompt": "According to the most faithful reading of Machiavelli on the use of violence, the prince must employ it:",
+    "options": [
+      "With the pope's authorization, who decides when force is admissible in the affairs of State",
+      "At no time, because every violent act destroys the ruler's legitimacy before the people",
+      "Continuously and increasingly, so that terror is the foundation of the subjects' obedience",
+      "Quickly and in a targeted way, if necessary to maintain the State, avoiding provoking the people's hatred"
+    ],
+    "explanation": "Machiavelli advises well-used cruelties, that is, concentrated and brief ones, to guarantee security without feeding hatred, which would be dangerous. Continuous and increasing violence is what he condemns, since it produces hatred. Forbidding any violence ignores his defense of necessary use. Papal authorization does not appear in his thought, which seeks the autonomy of politics from the Church."
+  },
+  "8df66b80-0b6a-ae98-d587-b9039a7d8be7": {
+    "prompt": "In The Prince, Machiavelli compares fortuna to a raging river that, in floods, destroys fields and houses, but which can be contained by dikes and canals built in calm times. From this image it follows that:",
+    "options": [
+      "Fortuna is an unchangeable divine plan, and all that remains for the ruler is to accept events with Christian resignation",
+      "The ruler with virtù prepares himself and adapts to circumstances, reducing the power of chance",
+      "Virtù consists in the prince's goodness and piety, which attract fortuna's protection through moral merit",
+      "Fortuna is irrelevant, since political power depends only on dynastic inheritance and legitimacy of blood"
+    ],
+    "explanation": "The metaphor of the river shows that fortuna is a force of chance that the virtuous prince, that is, the capable and farsighted one, can partially control with preparation and flexibility. Seeing fortuna as a divine design that demands resignation contradicts the idea of active political action. Reducing virtù to goodness confuses the term with Christian moral virtue; for Machiavelli, it is capacity and energy. Saying that fortuna is irrelevant denies the very role of chance that the image highlights."
+  },
+  "a2aaf233-46a6-2bd9-9c24-08c6925bd755": {
+    "prompt": "A government begins to confiscate citizens' property without law or trial. According to Locke, who defends natural rights to life, liberty, and property, citizens may:",
+    "options": [
+      "Resist, since power was entrusted in order to protect these rights, and abuse breaks the trust",
+      "Obey without restriction, since any government, once constituted, has absolute power over everyone",
+      "Wait for the intervention of a monarch of divine origin, the only one with the right to judge the government",
+      "Abandon life in society, since property exists only in the civil state and cannot be protected"
+    ],
+    "explanation": "For Locke, government is a fiduciary trust: its power exists to protect natural rights, and failure to do so justifies resistance. Unrestricted absolute power is Hobbes's position. In Locke, property already exists in the state of nature, and the pact protects it. The intervention of a king of divine origin belongs to the theory of divine right, which the contractarians reject."
+  }
+}
