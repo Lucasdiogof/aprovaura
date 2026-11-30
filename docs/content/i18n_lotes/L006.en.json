@@ -1,0 +1,1002 @@
+{
+ "2c11a637-c086-873c-a224-f9722e54b579": {
+  "prompt": "In a survey of 58 students, 25 play soccer, 33 play volleyball, and 15 play both sports. How many play at least one of the two sports?",
+  "options": [
+   "28 students",
+   "15 students",
+   "58 students",
+   "43 students"
+  ],
+  "explanation": "Solution: n(A ∪ B) = 25 + 33 − 15 = 43. The correct value is 43 students. The other values come from common reasoning errors: 58 students comes from adding the two groups without subtracting the intersection (counting twice those who play both); 15 students comes from reporting those who play neither sport; 28 students comes from subtracting the intersection twice. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "2f27e3f2-5ed1-1072-30ca-087367ed5af7": {
+  "prompt": "In a survey of 41 students, 24 play soccer, 22 play volleyball, and 10 play both sports. How many play only soccer?",
+  "options": [
+   "36 students",
+   "24 students",
+   "14 students",
+   "2 students"
+  ],
+  "explanation": "Solution: Only soccer = 24 − 10 = 14. The correct value is 14 students. The other values come from common reasoning errors: 24 students comes from counting everyone who plays soccer, including those who play both; 36 students comes from reporting those who play at least one sport; 2 students comes from subtracting the numbers of the two sports instead of subtracting the intersection. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "3177d49c-7cac-ba9c-2502-2c9c1fcd0b67": {
+  "prompt": "In a survey of 52 students, 35 play soccer, 27 play volleyball, and 15 play both sports. How many play at least one of the two sports?",
+  "options": [
+   "32 students",
+   "5 students",
+   "47 students",
+   "62 students"
+  ],
+  "explanation": "Solution: n(A ∪ B) = 35 + 27 − 15 = 47. The correct value is 47 students. The other values come from common reasoning errors: 62 students comes from adding the two groups without subtracting the intersection (counting twice those who play both); 5 students comes from reporting those who play neither sport; 32 students comes from subtracting the intersection twice. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "36ef1d34-a79b-4331-ae91-d23b4c962235": {
+  "prompt": "In a survey of 45 students, 24 play soccer, 16 play volleyball, and 10 play both sports. How many play neither of the two sports?",
+  "options": [
+   "30 students",
+   "15 students",
+   "5 students",
+   "21 students"
+  ],
+  "explanation": "Solution: Neither = 45 − (24 + 16 − 10) = 15. The correct value is 15 students. The other values come from common reasoning errors: 5 students comes from subtracting both groups from the total without adding back the intersection, which was counted twice; 30 students comes from reporting those who play at least one sport; 21 students comes from subtracting only those who play soccer. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "390ce48b-df7a-f994-cd05-b94c3544ec26": {
+  "prompt": "In a survey of 39 students, 22 play soccer, 20 play volleyball, and 8 play both sports. How many play at least one of the two sports?",
+  "options": [
+   "34 students",
+   "42 students",
+   "26 students",
+   "5 students"
+  ],
+  "explanation": "Solution: n(A ∪ B) = 22 + 20 − 8 = 34. The correct value is 34 students. The other values come from common reasoning errors: 42 students comes from adding the two groups without subtracting the intersection (counting twice those who play both); 5 students comes from reporting those who play neither sport; 26 students comes from subtracting the intersection twice. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "3bf58803-7069-89d0-cf52-6bfde076907b": {
+  "prompt": "In a survey of 120 people, 70 read newspaper A, 60 read newspaper B, and 20 read neither. How many people read both newspapers?",
+  "options": [
+   "30",
+   "50",
+   "10",
+   "20"
+  ],
+  "explanation": "The number who read at least one newspaper is 120 − 20 = 100 people. By inclusion-exclusion, n(A ∪ B) = n(B) + n(A) − n(A ∩ B), so 100 = 130 − n(A ∩ B) and n(A ∩ B) = 30. The value 10 uses the total of 120, forgetting the 20 people who read neither newspaper. The value 20 is the number of those who read neither. The value 50 is the number of people who do not read newspaper A (120 − 70)."
+ },
+ "42a36d2d-8f24-66a5-1f95-21789705122a": {
+  "prompt": "In a survey of 60 students, 32 play soccer, 30 play volleyball, and 12 play both sports. How many play only soccer?",
+  "options": [
+   "32 students",
+   "2 students",
+   "50 students",
+   "20 students"
+  ],
+  "explanation": "Solution: Only soccer = 32 − 12 = 20. The correct value is 20 students. The other values come from common reasoning errors: 32 students comes from counting everyone who plays soccer, including those who play both; 50 students comes from reporting those who play at least one sport; 2 students comes from subtracting the numbers of the two sports instead of subtracting the intersection. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "43bb06d6-5cd1-8992-7189-9833fbec96de": {
+  "prompt": "In a survey of 62 students, 29 play soccer, 33 play volleyball, and 15 play both sports. How many play neither of the two sports?",
+  "options": [
+   "15 students",
+   "33 students",
+   "47 students",
+   "0 students"
+  ],
+  "explanation": "Solution: Neither = 62 − (29 + 33 − 15) = 15. The correct value is 15 students. The other values come from common reasoning errors: 0 students comes from subtracting both groups from the total without adding back the intersection, which was counted twice; 47 students comes from reporting those who play at least one sport; 33 students comes from subtracting only those who play soccer. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "452a689e-fe49-4912-c12c-a0efcce2299c": {
+  "prompt": "Let A be the set of positive integers that are multiples of 3 and less than or equal to 20, and B the set of positive even integers less than or equal to 20. How many elements does A ∪ B have?",
+  "options": [
+   "16",
+   "3",
+   "10",
+   "13"
+  ],
+  "explanation": "A = {3, 6, 9, 12, 15, 18} has 6 elements and B = {2, 4, ..., 20} has 10. The intersection contains the multiples of 6 up to 20: 6, 12, and 18, that is, 3 elements. Hence n(A ∪ B) = 6 + 10 − 3 = 13. The value 16 adds the sets without subtracting the intersection. The value 3 is just the size of the intersection. The value 10 is just the size of B."
+ },
+ "45bed574-3b92-07bd-9744-8dfba667bc84": {
+  "prompt": "In a survey of 58 students, 35 play soccer, 33 play volleyball, and 15 play both sports. How many play only soccer?",
+  "options": [
+   "53 students",
+   "2 students",
+   "35 students",
+   "20 students"
+  ],
+  "explanation": "Solution: Only soccer = 35 − 15 = 20. The correct value is 20 students. The other values come from common reasoning errors: 35 students comes from counting everyone who plays soccer, including those who play both; 53 students comes from reporting those who play at least one sport; 2 students comes from subtracting the numbers of the two sports instead of subtracting the intersection. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "45f89efe-88e4-c7a9-df27-e805b0199257": {
+  "prompt": "In a survey of 35 students, 18 play soccer, 20 play volleyball, and 8 play both sports. How many play at least one of the two sports?",
+  "options": [
+   "5 students",
+   "30 students",
+   "38 students",
+   "22 students"
+  ],
+  "explanation": "Solution: n(A ∪ B) = 18 + 20 − 8 = 30. The correct value is 30 students. The other values come from common reasoning errors: 38 students comes from adding the two groups without subtracting the intersection (counting twice those who play both); 5 students comes from reporting those who play neither sport; 22 students comes from subtracting the intersection twice. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "5511ff60-2a24-17c1-ae44-d7eafea256e7": {
+  "prompt": "In a survey of 40 students, 24 play soccer, 16 play volleyball, and 10 play both sports. How many play only soccer?",
+  "options": [
+   "8 students",
+   "24 students",
+   "14 students",
+   "30 students"
+  ],
+  "explanation": "Solution: Only soccer = 24 − 10 = 14. The correct value is 14 students. The other values come from common reasoning errors: 24 students comes from counting everyone who plays soccer, including those who play both; 30 students comes from reporting those who play at least one sport; 8 students comes from subtracting the numbers of the two sports instead of subtracting the intersection. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "5d602af0-3d15-f948-8c4c-93a08254d7cc": {
+  "prompt": "Let A = {1, 2, 3, 4, 5, 6} and B = {2, 4, 6, 8}. How many elements does the symmetric difference (A − B) ∪ (B − A) have?",
+  "options": [
+   "4",
+   "7",
+   "10",
+   "3"
+  ],
+  "explanation": "A − B = {1, 3, 5} and B − A = {8}; the union has 4 elements. The value 3 is the number of elements in the intersection; 7 is that of the union A ∪ B; 10 is the sum n(D) + n(A), which counts the common elements (2, 4, and 6) twice."
+ },
+ "6685c28b-4d96-b0aa-88b1-db4fd9c8279e": {
+  "prompt": "In a survey of 53 students, 30 play soccer, 28 play volleyball, and 10 play both sports. How many play only soccer?",
+  "options": [
+   "20 students",
+   "48 students",
+   "2 students",
+   "30 students"
+  ],
+  "explanation": "Solution: Only soccer = 30 − 10 = 20. The correct value is 20 students. The other values come from common reasoning errors: 30 students comes from counting everyone who plays soccer, including those who play both; 48 students comes from reporting those who play at least one sport; 2 students comes from subtracting the numbers of the two sports instead of subtracting the intersection. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "683a92db-37b9-d36e-2290-d27573625e00": {
+  "prompt": "In a survey of 43 students, 22 play soccer, 18 play volleyball, and 12 play both sports. How many play neither of the two sports?",
+  "options": [
+   "28 students",
+   "15 students",
+   "21 students",
+   "3 students"
+  ],
+  "explanation": "Solution: Neither = 43 − (22 + 18 − 12) = 15. The correct value is 15 students. The other values come from common reasoning errors: 3 students comes from subtracting both groups from the total without adding back the intersection, which was counted twice; 28 students comes from reporting those who play at least one sport; 21 students comes from subtracting only those who play soccer. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "68ced776-cdf0-211a-1b76-945a49caac28": {
+  "prompt": "In a survey of 42 students, 20 play soccer, 22 play volleyball, and 10 play both sports. How many play at least one of the two sports?",
+  "options": [
+   "42 students",
+   "22 students",
+   "32 students",
+   "10 students"
+  ],
+  "explanation": "Solution: n(A ∪ B) = 20 + 22 − 10 = 32. The correct value is 32 students. The other values come from common reasoning errors: 42 students comes from adding the two groups without subtracting the intersection (counting twice those who play both); 10 students comes from reporting those who play neither sport; 22 students comes from subtracting the intersection twice. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "6ac6e939-d3b1-65e0-7c13-ef94314fa71c": {
+  "prompt": "In a survey of 55 students, 28 play soccer, 20 play volleyball, and 8 play both sports. How many play only soccer?",
+  "options": [
+   "28 students",
+   "40 students",
+   "8 students",
+   "20 students"
+  ],
+  "explanation": "Solution: Only soccer = 28 − 8 = 20. The correct value is 20 students. The other values come from common reasoning errors: 28 students comes from counting everyone who plays soccer, including those who play both; 40 students comes from reporting those who play at least one sport; 8 students comes from subtracting the numbers of the two sports instead of subtracting the intersection. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "6cb50b08-f5f5-d80e-e703-881f02e84be8": {
+  "prompt": "In a survey of 46 students, 25 play soccer, 21 play volleyball, and 15 play both sports. How many play only soccer?",
+  "options": [
+   "4 students",
+   "25 students",
+   "31 students",
+   "10 students"
+  ],
+  "explanation": "Solution: Only soccer = 25 − 15 = 10. The correct value is 10 students. The other values come from common reasoning errors: 25 students comes from counting everyone who plays soccer, including those who play both; 31 students comes from reporting those who play at least one sport; 4 students comes from subtracting the numbers of the two sports instead of subtracting the intersection. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "6d275079-6215-d12e-f1d7-d2e6a31110d3": {
+  "prompt": "In a survey of 53 students, 20 play soccer, 28 play volleyball, and 10 play both sports. How many play at least one of the two sports?",
+  "options": [
+   "28 students",
+   "15 students",
+   "38 students",
+   "48 students"
+  ],
+  "explanation": "Solution: n(A ∪ B) = 20 + 28 − 10 = 38. The correct value is 38 students. The other values come from common reasoning errors: 48 students comes from adding the two groups without subtracting the intersection (counting twice those who play both); 15 students comes from reporting those who play neither sport; 28 students comes from subtracting the intersection twice. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "7f8d4d1f-6421-d877-ddcd-d7ddd4015224": {
+  "prompt": "In a survey of 44 students, 22 play soccer, 24 play volleyball, and 12 play both sports. How many play at least one of the two sports?",
+  "options": [
+   "46 students",
+   "34 students",
+   "22 students",
+   "10 students"
+  ],
+  "explanation": "Solution: n(A ∪ B) = 22 + 24 − 12 = 34. The correct value is 34 students. The other values come from common reasoning errors: 46 students comes from adding the two groups without subtracting the intersection (counting twice those who play both); 10 students comes from reporting those who play neither sport; 22 students comes from subtracting the intersection twice. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "82663051-b9ad-3289-cc59-965b1088decd": {
+  "prompt": "In a survey of 46 students, 35 play soccer, 21 play volleyball, and 15 play both sports. How many play at least one of the two sports?",
+  "options": [
+   "5 students",
+   "41 students",
+   "56 students",
+   "26 students"
+  ],
+  "explanation": "Solution: n(A ∪ B) = 35 + 21 − 15 = 41. The correct value is 41 students. The other values come from common reasoning errors: 56 students comes from adding the two groups without subtracting the intersection (counting twice those who play both); 5 students comes from reporting those who play neither sport; 26 students comes from subtracting the intersection twice. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "84aebcfc-9c0a-9a04-2b64-178ffcd9de3d": {
+  "prompt": "In a survey of 38 students, 22 play soccer, 18 play volleyball, and 12 play both sports. How many play at least one of the two sports?",
+  "options": [
+   "28 students",
+   "40 students",
+   "16 students",
+   "10 students"
+  ],
+  "explanation": "Solution: n(A ∪ B) = 22 + 18 − 12 = 28. The correct value is 28 students. The other values come from common reasoning errors: 40 students comes from adding the two groups without subtracting the intersection (counting twice those who play both); 10 students comes from reporting those who play neither sport; 16 students comes from subtracting the intersection twice. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "896bd6d1-fbf2-3725-fe6e-033e3146dc7a": {
+  "prompt": "In a survey of 56 students, 28 play soccer, 26 play volleyball, and 8 play both sports. How many play neither of the two sports?",
+  "options": [
+   "2 students",
+   "28 students",
+   "46 students",
+   "10 students"
+  ],
+  "explanation": "Solution: Neither = 56 − (28 + 26 − 8) = 10. The correct value is 10 students. The other values come from common reasoning errors: 2 students comes from subtracting both groups from the total without adding back the intersection, which was counted twice; 46 students comes from reporting those who play at least one sport; 28 students comes from subtracting only those who play soccer. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "8d6cfae4-412c-bf5d-f546-26cf2a410e22": {
+  "prompt": "In a survey of 49 students, 22 play soccer, 24 play volleyball, and 12 play both sports. How many play neither of the two sports?",
+  "options": [
+   "3 students",
+   "15 students",
+   "27 students",
+   "34 students"
+  ],
+  "explanation": "Solution: Neither = 49 − (22 + 24 − 12) = 15. The correct value is 15 students. The other values come from common reasoning errors: 3 students comes from subtracting both groups from the total without adding back the intersection, which was counted twice; 34 students comes from reporting those who play at least one sport; 27 students comes from subtracting only those who play soccer. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "8d6e19bc-09db-3bc5-4b5c-72e2e848e330": {
+  "prompt": "In a survey of 50 students, 29 play soccer, 21 play volleyball, and 15 play both sports. How many play only soccer?",
+  "options": [
+   "29 students",
+   "35 students",
+   "14 students",
+   "8 students"
+  ],
+  "explanation": "Solution: Only soccer = 29 − 15 = 14. The correct value is 14 students. The other values come from common reasoning errors: 29 students comes from counting everyone who plays soccer, including those who play both; 35 students comes from reporting those who play at least one sport; 8 students comes from subtracting the numbers of the two sports instead of subtracting the intersection. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "8df6ecfe-a07b-d1dc-faa9-54d372029891": {
+  "prompt": "In a class of 40 students, 25 study English, 18 study Spanish, and 8 study both languages. How many students study neither?",
+  "options": [
+   "5",
+   "3",
+   "22",
+   "15"
+  ],
+  "explanation": "|I ∪ E| = 25 + 18 − 8 = 35. Neither language: 40 − 35 = 5 students. Why the others are wrong: 3 computes 25 + 18 − 40, ignoring the intersection of 8 students; 15 assumes that everyone who does not study English studies no language; 22 assumes that everyone who does not study Spanish studies no language."
+ },
+ "8fbf382b-af32-a68d-b43e-3b30bbb6c268": {
+  "prompt": "In a survey of 55 students, 22 play soccer, 30 play volleyball, and 12 play both sports. How many play neither of the two sports?",
+  "options": [
+   "40 students",
+   "33 students",
+   "15 students",
+   "3 students"
+  ],
+  "explanation": "Solution: Neither = 55 − (22 + 30 − 12) = 15. The correct value is 15 students. The other values come from common reasoning errors: 3 students comes from subtracting both groups from the total without adding back the intersection, which was counted twice; 40 students comes from reporting those who play at least one sport; 33 students comes from subtracting only those who play soccer. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "91a03e61-1d01-14db-8f80-00dea7e1f01e": {
+  "prompt": "In a survey of 58 students, 30 play soccer, 28 play volleyball, and 10 play both sports. How many play at least one of the two sports?",
+  "options": [
+   "10 students",
+   "38 students",
+   "48 students",
+   "58 students"
+  ],
+  "explanation": "Solution: n(A ∪ B) = 30 + 28 − 10 = 48. The correct value is 48 students. The other values come from common reasoning errors: 58 students comes from adding the two groups without subtracting the intersection (counting twice those who play both); 10 students comes from reporting those who play neither sport; 38 students comes from subtracting the intersection twice. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "93a025e3-efce-77d2-0af3-30da5e8e687d": {
+  "prompt": "In a survey of 57 students, 24 play soccer, 28 play volleyball, and 10 play both sports. How many play neither of the two sports?",
+  "options": [
+   "42 students",
+   "33 students",
+   "15 students",
+   "5 students"
+  ],
+  "explanation": "Solution: Neither = 57 − (24 + 28 − 10) = 15. The correct value is 15 students. The other values come from common reasoning errors: 5 students comes from subtracting both groups from the total without adding back the intersection, which was counted twice; 42 students comes from reporting those who play at least one sport; 33 students comes from subtracting only those who play soccer. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "a459626b-2af4-8791-be4d-41d1a3868f67": {
+  "prompt": "In a survey of 48 students, 26 play soccer, 24 play volleyball, and 12 play both sports. How many play only soccer?",
+  "options": [
+   "26 students",
+   "2 students",
+   "14 students",
+   "38 students"
+  ],
+  "explanation": "Solution: Only soccer = 26 − 12 = 14. The correct value is 14 students. The other values come from common reasoning errors: 26 students comes from counting everyone who plays soccer, including those who play both; 38 students comes from reporting those who play at least one sport; 2 students comes from subtracting the numbers of the two sports instead of subtracting the intersection. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "af0ae2f7-7fae-bf82-f3a0-6ff2a8697d2e": {
+  "prompt": "In a survey of 46 students, 25 play soccer, 21 play volleyball, and 15 play both sports. How many play neither of the two sports?",
+  "options": [
+   "31 students",
+   "15 students",
+   "21 students",
+   "0 students"
+  ],
+  "explanation": "Solution: Neither = 46 − (25 + 21 − 15) = 15. The correct value is 15 students. The other values come from common reasoning errors: 0 students comes from subtracting both groups from the total without adding back the intersection, which was counted twice; 31 students comes from reporting those who play at least one sport; 21 students comes from subtracting only those who play soccer. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "b6090308-24ba-c486-90e2-750834052f5f": {
+  "prompt": "In a survey of 48 students, 32 play soccer, 18 play volleyball, and 12 play both sports. How many play at least one of the two sports?",
+  "options": [
+   "10 students",
+   "50 students",
+   "38 students",
+   "26 students"
+  ],
+  "explanation": "Solution: n(A ∪ B) = 32 + 18 − 12 = 38. The correct value is 38 students. The other values come from common reasoning errors: 50 students comes from adding the two groups without subtracting the intersection (counting twice those who play both); 10 students comes from reporting those who play neither sport; 26 students comes from subtracting the intersection twice. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "b9895b4b-7d00-471e-7ae0-05a5f0cd2a69": {
+  "prompt": "In a survey of 49 students, 28 play soccer, 14 play volleyball, and 8 play both sports. How many play only soccer?",
+  "options": [
+   "20 students",
+   "14 students",
+   "28 students",
+   "34 students"
+  ],
+  "explanation": "Solution: Only soccer = 28 − 8 = 20. The correct value is 20 students. The other values come from common reasoning errors: 28 students comes from counting everyone who plays soccer, including those who play both; 34 students comes from reporting those who play at least one sport; 14 students comes from subtracting the numbers of the two sports instead of subtracting the intersection. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "beb1f4c7-00e5-dd9b-6f17-655aae99ec32": {
+  "prompt": "In a survey of 55 students, 22 play soccer, 30 play volleyball, and 12 play both sports. How many play at least one of the two sports?",
+  "options": [
+   "52 students",
+   "15 students",
+   "40 students",
+   "28 students"
+  ],
+  "explanation": "Solution: n(A ∪ B) = 22 + 30 − 12 = 40. The correct value is 40 students. The other values come from common reasoning errors: 52 students comes from adding the two groups without subtracting the intersection (counting twice those who play both); 15 students comes from reporting those who play neither sport; 28 students comes from subtracting the intersection twice. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "c25269f5-d7e5-76d8-d1b0-d9ed364e8e3d": {
+  "prompt": "In a survey of 50 students, 28 play soccer, 20 play volleyball, and 8 play both sports. How many play at least one of the two sports?",
+  "options": [
+   "10 students",
+   "48 students",
+   "32 students",
+   "40 students"
+  ],
+  "explanation": "Solution: n(A ∪ B) = 28 + 20 − 8 = 40. The correct value is 40 students. The other values come from common reasoning errors: 48 students comes from adding the two groups without subtracting the intersection (counting twice those who play both); 10 students comes from reporting those who play neither sport; 32 students comes from subtracting the intersection twice. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "c346f303-0449-d76d-648e-c5a1b5810247": {
+  "prompt": "In a survey of 45 students, 18 play soccer, 20 play volleyball, and 8 play both sports. How many play neither of the two sports?",
+  "options": [
+   "27 students",
+   "30 students",
+   "15 students",
+   "7 students"
+  ],
+  "explanation": "Solution: Neither = 45 − (18 + 20 − 8) = 15. The correct value is 15 students. The other values come from common reasoning errors: 7 students comes from subtracting both groups from the total without adding back the intersection, which was counted twice; 30 students comes from reporting those who play at least one sport; 27 students comes from subtracting only those who play soccer. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "d1786bd9-9bd5-fed8-b1c5-b37135066d95": {
+  "prompt": "In a survey of 53 students, 32 play soccer, 18 play volleyball, and 12 play both sports. How many play neither of the two sports?",
+  "options": [
+   "3 students",
+   "21 students",
+   "38 students",
+   "15 students"
+  ],
+  "explanation": "Solution: Neither = 53 − (32 + 18 − 12) = 15. The correct value is 15 students. The other values come from common reasoning errors: 3 students comes from subtracting both groups from the total without adding back the intersection, which was counted twice; 38 students comes from reporting those who play at least one sport; 21 students comes from subtracting only those who play soccer. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "d6201998-0ef2-91dd-6ac7-3f2824fb8d13": {
+  "prompt": "In a survey of 42 students, 20 play soccer, 22 play volleyball, and 10 play both sports. How many play neither of the two sports?",
+  "options": [
+   "10 students",
+   "22 students",
+   "32 students",
+   "0 students"
+  ],
+  "explanation": "Solution: Neither = 42 − (20 + 22 − 10) = 10. The correct value is 10 students. The other values come from common reasoning errors: 0 students comes from subtracting both groups from the total without adding back the intersection, which was counted twice; 32 students comes from reporting those who play at least one sport; 22 students comes from subtracting only those who play soccer. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "df1a7f09-a9da-38ec-126a-aac83279e098": {
+  "prompt": "In a survey of 51 students, 28 play soccer, 26 play volleyball, and 8 play both sports. How many play only soccer?",
+  "options": [
+   "2 students",
+   "28 students",
+   "20 students",
+   "46 students"
+  ],
+  "explanation": "Solution: Only soccer = 28 − 8 = 20. The correct value is 20 students. The other values come from common reasoning errors: 28 students comes from counting everyone who plays soccer, including those who play both; 46 students comes from reporting those who play at least one sport; 2 students comes from subtracting the numbers of the two sports instead of subtracting the intersection. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "e120853b-fc75-52e6-4050-2e47b00f5e6b": {
+  "prompt": "In a survey of 42 students, 26 play soccer, 18 play volleyball, and 12 play both sports. How many play only soccer?",
+  "options": [
+   "26 students",
+   "14 students",
+   "8 students",
+   "32 students"
+  ],
+  "explanation": "Solution: Only soccer = 26 − 12 = 14. The correct value is 14 students. The other values come from common reasoning errors: 26 students comes from counting everyone who plays soccer, including those who play both; 32 students comes from reporting those who play at least one sport; 8 students comes from subtracting the numbers of the two sports instead of subtracting the intersection. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "e668324a-3295-550d-1bdf-cd39e04ca7a0": {
+  "prompt": "In a survey of 120 people, 70 like soccer, 55 like volleyball, and 20 like neither of the two sports. How many like only soccer?",
+  "options": [
+   "5",
+   "45",
+   "20",
+   "25"
+  ],
+  "explanation": "Those who like at least one sport: 120 − 20 = 100. By inclusion-exclusion, 70 + 55 − x = 100 and x = 25 like both; those who like only soccer are 70 − 25 = 45. The value 5 uses 125 − 120, forgetting to remove those who like neither; 20 is the group that likes neither; 25 is the intersection, not the requested group."
+ },
+ "f015bdde-abe9-5e81-7ca0-4c77ba70c96d": {
+  "prompt": "In a survey of 63 students, 35 play soccer, 33 play volleyball, and 15 play both sports. How many play at least one of the two sports?",
+  "options": [
+   "38 students",
+   "68 students",
+   "10 students",
+   "53 students"
+  ],
+  "explanation": "Solution: n(A ∪ B) = 35 + 33 − 15 = 53. The correct value is 53 students. The other values come from common reasoning errors: 68 students comes from adding the two groups without subtracting the intersection (counting twice those who play both); 10 students comes from reporting those who play neither sport; 38 students comes from subtracting the intersection twice. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "f30da1e9-a9a1-ede7-01d9-55fe1113b45c": {
+  "prompt": "In a survey of 56 students, 35 play soccer, 21 play volleyball, and 15 play both sports. How many play neither of the two sports?",
+  "options": [
+   "0 students",
+   "41 students",
+   "15 students",
+   "21 students"
+  ],
+  "explanation": "Solution: Neither = 56 − (35 + 21 − 15) = 15. The correct value is 15 students. The other values come from common reasoning errors: 0 students comes from subtracting both groups from the total without adding back the intersection, which was counted twice; 41 students comes from reporting those who play at least one sport; 21 students comes from subtracting only those who play soccer. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "fdd45b81-017f-68fe-46bb-af50ea4213ee": {
+  "prompt": "Let A and B be sets such that A is contained in B (A ⊂ B). Which of the following statements is true?",
+  "options": [
+   "A ∩ B = A",
+   "A ∪ B = A",
+   "B − A is the empty set",
+   "A − B has at least one element"
+  ],
+  "explanation": "If A is contained in B, every element of A also belongs to B, so A ∩ B = A. The union A ∪ B is B, not A, unless the sets are equal. The difference A − B is always empty, because there is no element of A outside B; saying that it has elements contradicts the inclusion. The difference B − A may be nonempty, and is empty only when A = B; therefore, stating that it is empty is not a consequence of the inclusion."
+ },
+ "0614127f-71b0-8f7f-aeb3-fc9f2e4e7c5c": {
+  "prompt": "A person is bitten by a venomous snake and receives antivenom serum at the hospital. Compared with a vaccine, the serum differs because it:",
+  "options": [
+   "contains attenuated venom, which stimulates the body to produce antibodies and retain immunological memory.",
+   "stimulates the production of long-lasting antibodies, being slower but more durable than the vaccine.",
+   "contains T lymphocytes from the patient, which recognize the venom and produce permanent protection.",
+   "provides ready-made antibodies, producing immediate and temporary protection, without forming memory cells."
+  ],
+  "explanation": "The serum contains ready-made antibodies, obtained from immunized animals, and produces passive immunity: the protection is fast, because it does not depend on the patient's response, but temporary, because the body is not stimulated to form memory cells. The vaccine is what contains attenuated or inactivated antigens and induces active immunity. The serum does not contain the patient's lymphocytes, and its action is neither slow nor long-lasting: the injected antibodies are degraded within days or weeks."
+ },
+ "0fa1afd0-e800-76c9-4cd5-87080d937081": {
+  "prompt": "In a region with iodine-poor soil, part of the population develops goiter, a visible enlargement of the thyroid, with low T₄ levels and high TSH levels. Which explanation integrates these three observations?",
+  "options": [
+   "Without iodine, the thyroid produces little T₄; with less negative feedback, the pituitary secretes more TSH, which stimulates the gland to grow.",
+   "Without iodine, the thyroid produces excess T₄; the rise of this hormone inhibits the pituitary, TSH falls, and the gland enlarges through colloid accumulation.",
+   "Without iodine, the pituitary stops producing TSH; the thyroid, without stimulation, accumulates T₄ and grows through compensatory hypertrophy.",
+   "Iodine stimulates the pituitary to produce TSH; without iodine, TSH falls, and the thyroid grows through the direct action of the hypothalamus on its cells."
+  ],
+  "explanation": "Iodine is the raw material for T₃ and T₄. Without it, T₄ falls, the inhibition it exerts on the hypothalamus and the pituitary decreases, TSH rises and continuously stimulates the thyroid, which grows (goiter) without being able to synthesize more hormone. Saying that T₄ is high or that TSH is low contradicts the data. Iodine does not stimulate TSH production, and the hypothalamus does not make the thyroid grow directly."
+ },
+ "10a6403e-af0f-b7cc-3f7a-588d2df8213d": {
+  "prompt": "When touching a hot pan, a person pulls the hand away before perceiving the pain. Which characteristic of the reflex arc explains this response time?",
+  "options": [
+   "The sensory information goes to the cortex, which decides on the withdrawal, but the impulse is conducted faster by the motor fibers.",
+   "The response is commanded by the cerebellum, which processes the pain before the cortex and sends the order to withdraw the arm.",
+   "The motor response is commanded by spinal cord circuits, without first passing through the cortex, and therefore precedes perception.",
+   "The response is commanded by the autonomic nervous system, which does not depend on neurons and acts through hormones."
+  ],
+  "explanation": "In the reflex arc, the sensory neuron carries the stimulus to the spinal cord, where an interneuron connects it to the motor neuron, which activates the muscle; the signal travels up to the brain in parallel, and that is why awareness of the pain comes later. The cerebellum coordinates movement and balance, and does not command reflexes. The autonomic system is neural, not hormonal. If the decision passed through the cortex, the response would be slower, not faster."
+ },
+ "13f4753a-1689-a1ff-3b28-0c9683701f17": {
+  "prompt": "During a run, a person's heart rate rises from 70 to 160 beats per minute. About the control of this increase, it is correct to state:",
+  "options": [
+   "The atrioventricular node starts generating the impulses in place of the sinoatrial node, since the latter is inactivated by intense exertion.",
+   "The parasympathetic nervous system increases the firing rate of the sinoatrial node through the acetylcholine released by the vagus nerve.",
+   "The heart contracts only when it receives a nerve impulse from the brain at each beat, and running increases the frequency of these commands.",
+   "The sinoatrial node generates impulses autonomously, and the sympathetic nervous system, through norepinephrine, increases its firing rate."
+  ],
+  "explanation": "Cardiac muscle has automaticity: the sinoatrial node, the natural pacemaker, fires the basic rhythm, and the autonomic nervous system only modulates it; the sympathetic system releases norepinephrine and speeds up the firing, whereas the parasympathetic system, through the vagus, reduces it. The acetylcholine from the vagus decreases the rate. The heart contracts even without commands from the brain, as in transplants. The sinoatrial node is not inactivated by exertion and remains the pacemaker."
+ },
+ "2703b6bb-8642-9adc-08bb-31a11f2dfc6f": {
+  "prompt": "Right after a carbohydrate-rich meal, a healthy person's blood glucose rises. Which hormonal response restores the balance of glucose in the blood?",
+  "options": [
+   "The alpha cells of the pancreas release glucagon, which promotes the conversion of glucose into glycogen and lowers blood glucose after the meal.",
+   "The beta cells of the pancreas release insulin, which stimulates glucose uptake by cells and its storage as glycogen in the liver and muscles.",
+   "The thyroid releases calcitonin, which increases glucose absorption by the liver and keeps blood glucose constant after meals.",
+   "Adrenaline is released by the adrenal glands and stimulates glycogen synthesis, removing excess glucose from circulation."
+  ],
+  "explanation": "The rise in blood glucose stimulates the beta cells of the pancreatic islets to secrete insulin, which facilitates the entry of glucose into cells and the synthesis of liver and muscle glycogen, lowering the blood glucose level. Glucagon, from the alpha cells, has the opposite effect: it promotes glycogenolysis and raises blood glucose during fasting. Adrenaline also increases available glucose, by mobilizing glycogen. Calcitonin acts on calcium metabolism, not on glucose metabolism."
+ },
+ "27e1bacf-1b14-b616-8cf0-a12671d76925": {
+  "prompt": "In an accident, a person with type B blood mistakenly received type A blood and showed agglutination of the donated red blood cells. Which explanation is correct?",
+  "options": [
+   "Anti-B antibodies, natural in type B people, bind to the A antigen and agglutinate the donated red blood cells.",
+   "The recipient's red blood cells have B antigens, which recognize the anti-B antibodies in the donated plasma and cause agglutination.",
+   "The recipient's plasma contains anti-A antibodies, which recognize the A antigens on the received red blood cells and agglutinate them.",
+   "Type B people have no antibodies in the plasma, and the agglutination results from a difference in Rh factor between the bags."
+  ],
+  "explanation": "A type B person has B antigens on the red blood cells and anti-A antibodies in the plasma; on receiving A red blood cells, the anti-A antibodies bind to the A antigens and cause agglutination. The antibodies in the donated plasma are diluted and of little relevance. Anti-B antibodies do not exist in someone who has the B antigen. The ABO system involves natural antibodies, and the Rh factor is a distinct system, unrelated to this case."
+ },
+ "36a86e3d-e0ba-8701-b1af-bed7d2dea0de": {
+  "prompt": "Bile is essential for digesting a fat-rich meal. About bile, it is correct to state that it:",
+  "options": [
+   "is produced in the liver and contains amylase, which converts starch into maltose right at the entrance of the duodenum.",
+   "is produced in the gallbladder and contains lipase, an enzyme that breaks triglyceride molecules into fatty acids.",
+   "is produced in the pancreas and released into the stomach, where it neutralizes gastric juice and begins protein digestion.",
+   "is produced in the liver, stored in the gallbladder, and emulsifies fats, increasing the surface area for lipase action."
+  ],
+  "explanation": "Bile is synthesized by the hepatocytes of the liver, concentrated and stored in the gallbladder, and released into the duodenum; its bile salts emulsify lipids into smaller droplets, increasing the surface area for the action of pancreatic lipases. Bile contains no digestive enzymes, which rules out the idea that it brings lipase or amylase. The gallbladder only stores bile; it does not produce it. What neutralizes the chyme is the bicarbonate in the pancreatic juice in the duodenum, not bile in the stomach."
+ },
+ "391d2265-0253-d1a5-a25e-23ec97575a0b": {
+  "prompt": "When acidic chyme reaches the duodenum, cells of the mucosa release the hormone secretin, which stimulates the pancreas. What is the physiological importance of this response?",
+  "options": [
+   "The pancreas releases insulin, which lowers the blood glucose caused by the arrival of the chyme and facilitates carbohydrate absorption.",
+   "The pancreas releases additional hydrochloric acid, which speeds up protein denaturation and enhances the action of pepsin in the duodenum.",
+   "The pancreas releases bicarbonate, which neutralizes the acid in the chyme, protects the mucosa, and creates the proper pH for the intestinal enzymes.",
+   "The stomach increases gastrin production, which stimulates the parietal cells to raise acid secretion and protein digestion."
+  ],
+  "explanation": "Secretin is released in response to the acidic pH of the duodenum and stimulates the cells of the pancreatic ducts to secrete bicarbonate; the neutralization protects the mucosa and favors the pancreatic and intestinal enzymes, whose optimal pH is close to neutral. The pancreas does not secrete HCl. Gastrin is a gastric hormone, and secretin even reduces acid secretion. Insulin is secreted by the islets in response to blood glucose, not to the acidity of the chyme."
+ },
+ "3bd94a60-2abb-5700-f8eb-ca0858f48d8c": {
+  "prompt": "Communication between two neurons takes place at the synapse. At a chemical synapse, the nerve impulse from the first neuron is transmitted to the second by means of",
+  "options": [
+   "neurotransmitters released into the synaptic cleft.",
+   "antibodies produced by the neuron that receives the signal.",
+   "direct fusion of the membranes of the two neurons, with no space between them.",
+   "hormones released into the bloodstream throughout the body."
+  ],
+  "explanation": "At a chemical synapse, the presynaptic neuron releases neurotransmitters into the synaptic cleft, which bind to receptors on the next neuron. Option C describes something different, since there is a space (cleft) between the neurons. C describes hormonal action, which is slower and more diffuse. D is wrong because antibodies belong to the immune system and do not mediate the synapse."
+ },
+ "4474eee7-1fb0-f3d1-aa59-f883db2194e4": {
+  "prompt": "In celiac disease, gluten intake causes an inflammation that flattens the villi of the small intestine. What consequence is expected?",
+  "options": [
+   "Increased secretion of pepsin, which digests gluten and releases excess amino acids into the circulation.",
+   "Increased absorption of water and salts by the small intestine, with dry stools and weight gain.",
+   "Reduced absorption surface, with malabsorption of nutrients and risk of anemia and weight loss.",
+   "Interruption of bile production by the liver, with fat accumulation in the stool and darkening of the urine."
+  ],
+  "explanation": "The villi and microvilli increase the absorption area of the small intestine; when flattened, the absorption of iron, vitamins, fats, and other nutrients falls, which can cause anemia, diarrhea, and weight loss. Pepsin is gastric and is not stimulated by intestinal inflammation. The absorption of water and salts also decreases, and bile production in the liver is not affected by the mucosal lesion."
+ },
+ "496baa89-8242-03fb-f37b-615f7a9be7d4": {
+  "prompt": "An individual has first contact with a virus and takes about 10 days to produce high antibody levels. On a new contact, months later, with the same virus, the antibodies rise within 2 to 3 days and reach a much higher concentration. This behavior is explained because:",
+  "options": [
+   "memory B and T lymphocytes, formed in the first infection, recognize the antigen and generate a fast and intense response.",
+   "the skin and mucous membranes, after the first exposure, become impermeable and prevent the virus from entering the body.",
+   "the antibodies from the first infection remain active in the blood for months and eliminate the virus before it multiplies.",
+   "neutrophils learn to recognize the virus and start producing antibodies in greater quantity on the second contact."
+  ],
+  "explanation": "The secondary response is faster and more intense due to the memory cells (B and T lymphocytes) generated on first contact: they recognize the antigen immediately, proliferate, and differentiate into plasma cells. Antibodies do not persist at high levels for months; what persists is cellular memory. The skin and mucous membranes do not change permeability because of an infection. Neutrophils are part of innate immunity and do not produce antibodies, a function exclusive to plasma cells."
+ },
+ "4f9b88d0-a340-da0b-95d5-a566ce7ba75e": {
+  "prompt": "At rest, an adult's heart beats 72 times per minute and ejects 70 mL of blood with each beat. What is the cardiac output, in liters per minute?",
+  "options": [
+   "5.04 L/min",
+   "50.4 L/min",
+   "1.03 L/min",
+   "0.504 L/min"
+  ],
+  "explanation": "Cardiac output is the product of heart rate and stroke volume: 72 × 70 mL = 5,040 mL/min, or 5.04 L/min. The values 0.504 and 50.4 result from errors in converting milliliters to liters; 1.03 comes from dividing 72 by 70 instead of multiplying. This value, close to 5 L/min, matches the total blood volume of an adult, circulating about once per minute."
+ },
+ "62c42a89-148d-8d43-c3ca-b101f8e567f2": {
+  "prompt": "After a stroke in the posterior region of the brain, a patient retains consciousness, speech, and muscle strength, but has an unsteady gait, tremor when trying to grasp objects, and difficulty with balance. Which structure was damaged?",
+  "options": [
+   "The hypothalamus, which regulates temperature and hunger and commands the skeletal muscles of walking.",
+   "The cerebellum, which integrates sensory information to coordinate fine movements, posture, and balance.",
+   "The medulla oblongata, which controls breathing and heartbeat and whose injury is the cause of the loss of balance.",
+   "Broca's area, in the frontal lobe, which coordinates speech articulation and voluntary movement of the arms."
+  ],
+  "explanation": "The cerebellum receives information from the proprioceptors, the inner ear, and the cortex and adjusts the precision of movements; its injury causes ataxia, intention tremor, and imbalance, with strength and consciousness preserved. Injuries to the medulla oblongata affect vital functions, such as breathing and heart rhythm, and are usually severe. Broca's area is involved in speech, which is preserved. The hypothalamus regulates homeostatic functions and does not command gait."
+ },
+ "66644029-c614-e638-793a-d67853d93f9b": {
+  "prompt": "Botulinum toxin prevents the fusion of synaptic vesicles with the membrane of the motor neuron terminal, and the patient shows flaccid paralysis. Which explanation is adequate?",
+  "options": [
+   "Acetylcholine stops being released at the neuromuscular junction, and the muscle fiber does not receive the signal to contract.",
+   "The toxin destroys the motor neuron, and the muscle fibers lose the actin and myosin needed for contraction.",
+   "The toxin blocks the acetylcholine receptors of the muscle fiber, which keep receiving the neurotransmitter without responding.",
+   "Acetylcholine is released in excess and saturates the receptors, which become blocked and prevent muscle contraction."
+  ],
+  "explanation": "At the neuromuscular synapse, acetylcholine is released by exocytosis of the vesicles; if fusion is prevented, the neurotransmitter does not reach the muscle fiber, which remains relaxed and flaccid. There is no excessive release, but rather an absence of it. The toxin acts on the terminal, without destroying the neuron or the contractile proteins. Receptor blockade, as occurs with curare, is another mechanism, and in it neurotransmitter is released."
+ },
+ "68ed25fe-3789-b8ae-bfd5-fab5375112be": {
+  "prompt": "After ten days of treatment with a broad-spectrum antibiotic, a patient develops diarrhea. Which explanation links the treatment to the symptom?",
+  "options": [
+   "The antibiotic inactivates bile in the duodenum, and the undigested fats retain water along the large intestine.",
+   "The antibiotic stimulates hydrochloric acid secretion in the stomach, which damages the intestinal mucosa and speeds up peristaltic movements.",
+   "The antibiotic reduces the microbiota of the large intestine, which takes part in the fermentation of residues and in the water balance of the stool.",
+   "The antibiotic destroys the villi of the small intestine, which reduces water absorption and produces liquid stools."
+  ],
+  "explanation": "Broad-spectrum antibiotics eliminate part of the beneficial bacteria of the large intestine, which take part in the fermentation of fibers, the production of fatty acids, and water balance; the imbalance of the microbiota can cause diarrhea. The antibiotic does not stimulate HCl secretion and does not destroy the villi. Bile is not inactivated by antibiotics, and the associated diarrhea results from the alteration of the microbiota."
+ },
+ "69331f06-1c2a-024c-6db2-0e7b9b76a6b4": {
+  "prompt": "The combined contraceptive pill contains synthetic estrogen and progesterone in relatively constant doses during most of the cycle. How does it prevent pregnancy?",
+  "options": [
+   "The hormones destroy sperm when they reach the uterus, preventing any fertilization.",
+   "The hormones stimulate the pituitary to release more FSH, which exhausts the follicles and prevents the egg from maturing.",
+   "The hormones cause the LH surge at the beginning of the cycle, and the early ovulation releases immature eggs unable to be fertilized.",
+   "The hormones maintain high levels that inhibit the pituitary and reduce FSH and LH; without the LH surge, there is no ovulation."
+  ],
+  "explanation": "Estrogen and progesterone at constant levels exert negative feedback on the hypothalamus and the pituitary, suppressing FSH and LH; without follicular development and without an LH surge, ovulation does not occur, and there is no egg to fertilize. FSH is not stimulated, but inhibited. The pill does not act by killing sperm in the uterus. The LH surge is suppressed, not brought forward, so there is no early ovulation."
+ },
+ "70dc36fc-6dbb-fcbe-fd69-7259f033ef11": {
+  "prompt": "Testosterone, a steroid hormone, alters gene expression inside the target cell, whereas insulin acts by binding to receptors on the cell surface. Which characteristic explains this difference?",
+  "options": [
+   "Testosterone is lipid-soluble and crosses the bilayer to intracellular receptors; insulin, hydrophilic, does not cross it.",
+   "Testosterone is hydrophilic and enters through water channels, whereas insulin, lipid-soluble, is retained on the cell surface.",
+   "Testosterone is a large protein that enters the cell by endocytosis, whereas insulin is a lipid that remains outside it.",
+   "Testosterone uses specific ion channels to enter, whereas insulin crosses the membrane freely by simple diffusion."
+  ],
+  "explanation": "Steroid hormones derive from cholesterol, are lipid-soluble, and diffuse through the membrane, binding to cytoplasmic or nuclear receptors that regulate transcription. Peptide hormones, such as insulin, are hydrophilic, do not cross the bilayer, and activate membrane receptors, which trigger intracellular messengers. Testosterone is not a protein, nor is insulin a lipid. Neither uses ion channels or water channels to enter in this context."
+ },
+ "788a962e-543e-1d0f-e97c-1a2c521e610e": {
+  "prompt": "Workers who spend many hours standing still often develop varicose veins in the legs, with dilated and tortuous veins. Which explanation relates to the structure and functioning of the veins?",
+  "options": [
+   "The capillaries of the legs cease to exist, and arterial blood passes directly to the veins without losing pressure, which dilates them.",
+   "Venous blood rises through the legs under the high pressure of the left ventricle, which propels it forcefully to the heart.",
+   "The venous valves lose efficiency under overload; the blood stagnates and distends the thin wall of the veins.",
+   "The veins have a thick, muscular wall, which contracts excessively under exertion, and the blood is retained in the leg region."
+  ],
+  "explanation": "Venous return from the legs depends on muscle contraction and on valves that keep the blood from flowing back down; with overload and immobility, the valves fail, the blood accumulates, and the thin wall of the veins dilates. Veins have a thinner wall than arteries. After the capillaries, the pressure generated by the ventricle is very low. The capillaries do not disappear, and a direct connection between arteries and veins is not the cause of varicose veins."
+ },
+ "789fdb4d-7756-989c-0660-2e979b8f4516": {
+  "prompt": "In a dangerous situation, a person feels the heart speed up, the pupils dilate, and breathing become faster. These responses are mainly commanded by the division of the autonomic nervous system called the",
+  "options": [
+   "enteric, which controls only the movements and secretions of the digestive tract.",
+   "parasympathetic, which prepares the body for rest and digestion.",
+   "somatic, which voluntarily controls the skeletal muscles.",
+   "sympathetic, which prepares the body for situations of alert and fight or flight."
+  ],
+  "explanation": "The sympathetic division of the autonomic system speeds up the heart, dilates the pupils, and increases the respiratory rate, preparing the body to react to danger. Option B describes the parasympathetic division, which lowers the heart rate and favors digestion and rest. C is the somatic division, which is voluntary, and the responses described are involuntary. D mentions the enteric division, restricted to the digestive tract, which does not command the heart, pupils, or breathing."
+ },
+ "88e09a82-2a4e-4aed-81c4-74c57404884d": {
+  "prompt": "When auscultating the chest, a doctor hears two sounds per cardiac cycle: a lower, longer 'tum' and a higher, shorter 'tá'. To which events do these two sounds correspond, respectively?",
+  "options": [
+   "Opening of the atrioventricular valves, which fills the ventricles, and opening of the semilunar valves, which ejects blood into the arteries.",
+   "Closing of the semilunar valves at the end of ejection, followed by closing of the atrioventricular valves at the end of filling.",
+   "Closing of the atrioventricular valves, at the beginning of ventricular systole, and of the semilunar valves, at the beginning of diastole.",
+   "Contraction of the atria, which pushes blood into the ventricles, and contraction of the ventricles, which ejects it into the arteries."
+  ],
+  "explanation": "The first heart sound comes from the closing of the mitral and tricuspid valves when ventricular pressure exceeds atrial pressure, at the beginning of systole; the second, from the closing of the aortic and pulmonary valves, when the pressure in the arteries exceeds that of the relaxing ventricle. The sounds arise from closing, not from the opening of the valves. The contraction of the chambers does not produce the heart sounds, and the order that inverts the two events is swapped relative to the real one."
+ },
+ "8f7afde7-ac47-0170-feb3-e677031e4ec6": {
+  "prompt": "An adolescent presents with intense thirst, a large volume of urine, and glucose in the urine. Tests indicate autoimmune destruction of the beta cells of the pancreatic islets. Which option explains the elevated glucose in the blood and urine?",
+  "options": [
+   "There is excess insulin, which retains glucose in the cells and blood, and the surplus is filtered by the kidneys and eliminated in the urine.",
+   "There is a lack of glucagon, a hormone that promotes glucose uptake by cells, and the surplus left in the blood is eliminated in the urine.",
+   "The beta cells, when destroyed, release all the insulin at once, and the excess glucose is deposited in the kidneys.",
+   "Without insulin, cells take up little glucose and the liver does not store it; blood glucose exceeds renal reabsorption and there is glucose in the urine."
+  ],
+  "explanation": "Insulin promotes the entry of glucose into cells and its storage in the liver as glycogen; without it, glucose accumulates in the blood (hyperglycemia) and, on exceeding the reabsorption limit of the renal tubules, is eliminated in the urine, drawing water along and causing polyuria and thirst. Excess insulin would cause hypoglycemia. Glucagon raises blood glucose and does not promote uptake. The destruction of the beta cells reduces insulin, and glucose is not deposited in the kidneys."
+ },
+ "9077a0ac-3453-66f5-9c20-77a1f16785b5": {
+  "prompt": "When running from a dog, a person feels a racing heart, dilated pupils, and an increase in blood glucose. Which hormone is mainly responsible for this response, and where is it produced?",
+  "options": [
+   "Insulin, produced by the pancreatic islets, which releases glucose from glycogen and prepares the body for exertion.",
+   "Adrenaline, produced by the adrenal medulla, which mobilizes glucose and prepares the body for exertion.",
+   "Melatonin, produced by the pineal gland, which increases wakefulness and the mobilization of glucose to the muscles.",
+   "Thyroxine, produced by the thyroid, which immediately raises cellular metabolism and glucose within a few seconds."
+  ],
+  "explanation": "In situations of acute stress, the adrenal medulla releases adrenaline, which speeds up the heart, dilates the pupils and bronchi, and stimulates glycogenolysis, increasing available glucose. Insulin lowers blood glucose, rather than raising it. Thyroxine acts on a scale of hours to days, not seconds. Melatonin regulates the sleep-wake cycle and does not prepare the body for fight or flight."
+ },
+ "967e02e6-bfc3-f812-25e5-9757eeb951f9": {
+  "prompt": "After the first dose of a vaccine, the antibody level in the blood rises slowly over two weeks and then falls. A second dose, months later, causes a faster and much greater rise. Which factor explains the response to the second dose?",
+  "options": [
+   "The conversion of the antibodies from the first dose into producing cells, which speeds up the response against the antigen.",
+   "The greater virulence of the antigen in the second dose, which more intensely stimulates macrophages and antibody production.",
+   "The activation of memory B and T lymphocytes, formed in the first dose, which respond faster to the antigen.",
+   "The presence of the antibodies from the first dose, which add directly to the new antibodies and double the levels in the blood."
+  ],
+  "explanation": "In the primary response, naive lymphocytes need to be activated and proliferate; some of them become memory cells, which on the second exposure respond faster and in greater numbers, with abundant antibody production. The antibodies from the first dose have already been largely degraded and do not explain the fast rise. Antibodies are proteins and do not turn into cells. The vaccine antigen has the same composition in both doses."
+ },
+ "9ab8da94-ff5a-67b6-9254-550899696c60": {
+  "prompt": "Lidocaine, a local anesthetic, blocks the voltage-gated sodium channels of sensory axons. Why does this prevent the sensation of pain?",
+  "options": [
+   "Without the entry of Na⁺, neurotransmitters are synthesized in excess and saturate the receptors, blocking the signal.",
+   "Without the entry of Na⁺, the sodium-potassium pump is turned off and the membrane remains depolarized, transmitting a continuous signal.",
+   "Without the entry of Na⁺, the myelin sheath is destroyed and the impulse is diverted back to the receptor.",
+   "Without the entry of Na⁺, depolarization does not reach the threshold and the action potential does not propagate to the central nervous system."
+  ],
+  "explanation": "The rising phase of the action potential depends on the entry of Na⁺ through voltage-gated channels; when they are blocked, the stimulus does not trigger the impulse, and the pain signal does not reach the brain. The sodium-potassium pump is not turned off, and the membrane is at rest, not depolarized. The synthesis of neurotransmitters does not increase. The myelin sheath remains intact, and the impulse simply does not form."
+ },
+ "9e22977c-7280-bfcf-da1f-d56039ce8a0c": {
+  "prompt": "An athlete spends four weeks training at an altitude of 3,000 m, where the partial pressure of O₂ is lower. On returning to sea level, the athlete shows an increase in the number of circulating red blood cells. What is the physiological explanation?",
+  "options": [
+   "The low oxygenation of the blood stimulated the kidneys to release erythropoietin, a hormone that increases red blood cell production in the bone marrow.",
+   "The cold at altitude stimulated the bone marrow to produce platelets, which turn into red blood cells on reaching the lungs.",
+   "The low oxygenation stimulated the lungs to produce red blood cells in the alveoli, which started releasing more hemoglobin into the blood.",
+   "The increase in heart rate multiplied the circulating red blood cells by mitosis, doubling their number without the production of new cells."
+  ],
+  "explanation": "Hypoxia stimulates kidney cells to secrete erythropoietin, which acts on the red bone marrow and increases erythropoiesis, raising the hematocrit and the O₂-carrying capacity. Red blood cells are not produced in the lungs. Mature mammalian red blood cells have no nucleus and do not divide by mitosis. Platelets are cell fragments with a role in coagulation and do not turn into red blood cells."
+ },
+ "abc26478-4d8f-2296-8a27-50d904d18ec2": {
+  "prompt": "A person bitten by a venomous snake receives antivenom serum in the emergency room. What is the characteristic of this type of immunization?",
+  "options": [
+   "Active immunization: the serum brings attenuated venom antigens that stimulate antibody production and generate lasting memory.",
+   "Passive immunization: the serum brings antibodies that stay in the body permanently and dispense with doses for future bites.",
+   "Passive immunization: the serum brings ready-made antibodies, with immediate and temporary action, without stimulating immunological memory.",
+   "Active immunization: the serum brings defense cells that multiply in the body and generate lasting memory against the venom."
+  ],
+  "explanation": "The serum is produced in immunized animals and contains ready-made antibodies, which neutralize the venom immediately; since the patient's body did not produce the response, there is no memory, and protection lasts as long as the antibodies circulate. Vaccines, by contrast, contain antigens and generate active and lasting immunity. The serum does not contain defense cells. The injected antibodies are degraded within weeks, and a new bite would require a new dose."
+ },
+ "ad60972e-9f4d-fc12-bed4-024c511c6fea": {
+  "prompt": "People with AIDS develop infections by microorganisms that rarely cause disease in healthy individuals. Which alteration explains this vulnerability?",
+  "options": [
+   "HIV infects and destroys helper T lymphocytes (CD4), which coordinate the immune response, and immunity is compromised.",
+   "HIV infects and destroys red blood cells, and the lack of oxygen in the tissues prevents the action of defense cells.",
+   "HIV infects and destroys neutrophils, the only cell type responsible for producing antibodies against viruses and bacteria.",
+   "HIV blocks platelet production, and infections take hold due to the lack of coagulation at the entry sites."
+  ],
+  "explanation": "CD4 T lymphocytes activate B lymphocytes, cytotoxic T lymphocytes, and macrophages; with their destruction, the body loses immune coordination and succumbs to opportunistic infections. HIV does not attack red blood cells, which have no nucleus and do not allow viral replication. Neutrophils do not produce antibodies, a function of plasma cells. Platelets and coagulation are not the target of the virus."
+ },
+ "b46f3a18-a76d-f36c-927c-c6c8f9918932": {
+  "prompt": "Pepsin digests proteins in the stomach, at a pH of about 2, but loses its activity on reaching the duodenum. What explains this loss?",
+  "options": [
+   "Pepsin is consumed in the digestion of the proteins in the chyme and is not replenished, so it runs out at the end of the stomach.",
+   "The temperature of the duodenum is higher than that of the stomach, which irreversibly denatures pepsin along the way.",
+   "The bicarbonate in the pancreatic juice raises the pH of the duodenum to about 8, altering the shape of pepsin and nullifying its activity.",
+   "Bile, produced in the liver, digests pepsin through enzymatic action, since it contains proteases that break down proteins in the duodenum."
+  ],
+  "explanation": "Each enzyme has an optimal pH; pepsin works in an acidic medium, and the neutralization of the chyme by the bicarbonate in the pancreatic juice raises the pH and alters the shape of the enzyme, which stops acting. Bile contains no proteases and acts in the emulsification of fats. Enzymes are not consumed in the reaction. The temperature is the same along the digestive tract, around 37 °C."
+ },
+ "b6df614c-a874-035b-d8f7-47cbbf8cd76f": {
+  "prompt": "A person feels bloating, gas, and diarrhea after drinking milk, and the symptoms disappear with lactose-free milk. Which mechanism explains the condition?",
+  "options": [
+   "Allergy to milk proteins, mediated by antibodies, damages the liver and prevents the production of the bile needed to digest milk.",
+   "Excess lactase breaks lactose into glucose and galactose in excessive amounts, and the rapid absorption causes diarrhea.",
+   "The lack of lactase prevents the breakdown of lactose, which reaches the large intestine, attracts water, and is fermented, forming gas.",
+   "Amylase deficiency prevents the breakdown of lactose, which is absorbed whole in the stomach and causes gastric fermentation."
+  ],
+  "explanation": "Lactase in the brush border of the small intestine hydrolyzes lactose into glucose and galactose; when it is lacking, the undigested lactose reaches the large intestine, increases osmotic pressure, and is fermented by the microbiota, producing gas and diarrhea. Amylase digests starch, and the stomach does not absorb lactose. Excess lactase would not cause symptoms. Milk protein allergy is a distinct immunological condition and does not affect bile production."
+ },
+ "b7744a0d-4ebe-a39b-8211-f61b8695f375": {
+  "prompt": "During the systemic and pulmonary circulation of a healthy adult, blood leaves the right ventricle, passes through the lungs, and returns to the heart. Which option correctly describes the path and the type of blood on return?",
+  "options": [
+   "Through the pulmonary veins to the left atrium, bringing oxygen-rich blood",
+   "Through the pulmonary artery to the right atrium, bringing oxygen-rich blood",
+   "Through the venae cavae to the right atrium, bringing oxygen-rich blood",
+   "Through the pulmonary veins to the left atrium, bringing oxygen-poor blood"
+  ],
+  "explanation": "The right ventricle pumps oxygen-poor blood through the pulmonary artery to the lungs, where hematosis occurs. The oxygenated blood returns through the pulmonary veins to the left atrium and goes on to the left ventricle. The claim of venous blood in the pulmonary veins is the common error, based on the idea that every vein carries oxygen-poor blood. Returning to the right atrium is the path of the systemic circulation. The blood from the systemic circulation arrives through the vena cava, not the blood from the lungs."
+ },
+ "bbc19aad-f9f9-8225-99ef-a2b2eb0a8137": {
+  "prompt": "In a person allergic to pollen, contact with the antigen causes sneezing, a runny nose, and itchy eyes. Which process occurs in the allergic reaction?",
+  "options": [
+   "Platelets recognize the pollen, clump together, and release histamine, which causes vasodilation and itching in the eyes and nose.",
+   "IgE antibodies bound to mast cells recognize the allergen and trigger the release of histamine, which causes vasodilation and secretion.",
+   "Cytotoxic T lymphocytes destroy the cells of the nose and produce enzymes that cause sneezing and a runny nose in the airways.",
+   "IgE antibodies neutralize the allergen and prevent the release of histamine, and the symptoms result from a viral infection."
+  ],
+  "explanation": "In immediate allergy, prior exposure induces the production of IgE, which binds to mast cells; on new contact, the allergen binds to the IgE and the mast cells release histamine, which dilates vessels, increases permeability, and stimulates secretions and itching. Cytotoxic T lymphocytes are not the mediators of allergic rhinitis. Platelets do not recognize pollen. IgE does not neutralize the allergen in a way that blocks histamine, and the cause is not viral."
+ },
+ "be3dfe99-c88a-d3ad-a23b-398565d838a9": {
+  "prompt": "After surgical removal of the gallbladder, a patient should avoid very fatty meals, to reduce digestive discomfort. Why does fat digestion become less efficient without this organ?",
+  "options": [
+   "Bile, produced in the liver, reaches the duodenum continuously and in a less concentrated form, and emulsifies fats less well.",
+   "The gallbladder produces the lipase that digests fats, and without it the enzyme is lacking, so lipids are not broken down.",
+   "The gallbladder produces bile, which ceases to exist without the organ, and therefore fats cannot be emulsified.",
+   "The gallbladder absorbs the already digested fats in the duodenum, and without it these fats pass on to the large intestine."
+  ],
+  "explanation": "Bile is produced by the liver; the gallbladder only stores and concentrates it, releasing it in larger amounts when fats arrive. Without the gallbladder, bile flows continuously and at a lower concentration, which reduces emulsification in fatty meals, but does not eliminate it. Lipase is produced by the pancreas. Fat absorption occurs in the small intestine, through the villi, and not in the gallbladder."
+ },
+ "d0f5dd7f-8394-afe2-c83e-f9d598b82936": {
+  "prompt": "After an afternoon of exercise under a strong sun, without drinking water, a person passes little urine, dark yellow in color. Which hormonal mechanism contributes to this result?",
+  "options": [
+   "Dehydration increases the release of insulin, which makes the kidneys retain water to compensate for the loss through sweat.",
+   "Dehydration increases ADH from the neurohypophysis, which raises water reabsorption in the kidneys and concentrates the urine.",
+   "Dehydration increases the release of adrenaline, which constricts the renal tubules and prevents urine formation.",
+   "Dehydration reduces the release of ADH, which decreases glomerular filtration and produces little urine, dark in color."
+  ],
+  "explanation": "The loss of water increases blood osmolarity; the hypothalamus stimulates the neurohypophysis to release ADH, which increases the water permeability of the collecting ducts. Water is reabsorbed and the urine becomes scarce and concentrated. A reduction in ADH would lead to more urine and more dilute. Insulin does not regulate renal water retention. Adrenaline does not prevent urine formation by constricting the tubules."
+ },
+ "d3c32981-0025-6801-cb1b-b309113eb78f": {
+  "prompt": "In response to a fright, the sympathetic nervous system is activated. Which set of effects is expected?",
+  "options": [
+   "Pupil constriction, increased heart rate, and reduced blood flow to the muscles.",
+   "Pupil constriction, reduced heart rate, and increased intestinal peristalsis.",
+   "Pupil dilation, reduced heart rate, and increased saliva secretion.",
+   "Pupil dilation, increased heart rate, and reduced digestive activity."
+  ],
+  "explanation": "The sympathetic system prepares the body for fight or flight: it dilates the pupils, speeds up the heart, dilates the bronchi, directs blood to the muscles, and inhibits digestion. The set of pupil constriction, bradycardia, and increased peristalsis is typical of the parasympathetic system. The mix of pupil dilation with bradycardia and more saliva mixes effects of two systems. Muscle blood flow increases, rather than decreases, during sympathetic activation."
+ },
+ "d5968047-f009-eb55-d199-0edf48561f52": {
+  "prompt": "Pepsin is active at a pH of about 2, in the stomach, but loses its activity on passing to the duodenum, where protein digestion continues through the action of other enzymes. Which explanation is adequate for this fact?",
+  "options": [
+   "The bicarbonate in the pancreatic juice neutralizes the acidic chyme and raises the pH; pepsin is inactivated and trypsin and chymotrypsin act at a slightly alkaline pH.",
+   "Bile, by emulsifying lipids, denatures pepsin, and proteins come to be digested only by pancreatic lipases, which act in any pH range.",
+   "Pepsin is entirely consumed in gastric digestion, and the duodenum produces a new pepsin, more efficient in a strongly acidic medium and adapted to the intestine.",
+   "Pepsin is inhibited in the duodenum by lack of substrate, since proteins have already been completely digested in the stomach, and the other enzymes act only on lipids."
+  ],
+  "explanation": "Pancreatic juice is rich in bicarbonate, which neutralizes the hydrochloric acid in the chyme and raises the duodenal pH to near 8; in this range pepsin loses its active conformation, whereas trypsin and chymotrypsin, secreted in inactive form and activated in the intestine, work well. Bile emulsifies lipids and does not denature pepsin, and lipases do not digest proteins. Proteins are not completely digested in the stomach: they reach the duodenum as polypeptides and continue to be digested. Pepsin is not regenerated by the duodenum: what changes is the pH of the medium."
+ },
+ "db0f2000-3fb1-f2b8-bd82-7895647127e4": {
+  "prompt": "A person bitten by a venomous snake receives antivenom serum in the emergency room. A child, at a routine appointment, receives a vaccine. About the difference between the two treatments, which statement is correct?",
+  "options": [
+   "The serum stimulates the production of long-lasting memory cells in the patient, whereas the vaccine provides ready-made antibodies",
+   "The vaccine protects immediately, because it contains ready-made antibodies, whereas the serum takes weeks to act in the patient",
+   "The serum provides ready-made antibodies, with an immediate and temporary effect, whereas the vaccine stimulates the body to produce them",
+   "Both contain weakened antigens of the offending agent and induce the same immune response, active and long-lasting"
+  ],
+  "explanation": "The serum brings ready-made antibodies, produced in another animal, and confers passive immunity, immediate and temporary, suited to neutralizing the toxin already present. The vaccine contains attenuated or inactivated antigens and stimulates the body to produce its own antibodies and memory cells, active and long-lasting immunity. Saying that the serum generates long-lasting memory inverts the concepts. Stating that both have antigens or that the vaccine is immediate is also wrong, since the vaccine response takes days or weeks."
+ },
+ "e761e526-aef0-f232-b975-32098a0b2954": {
+  "prompt": "In the heart of a mammal, which vessel carries the blood already oxygenated in the lungs to the left atrium?",
+  "options": [
+   "The pulmonary veins, which carry arterial blood from the lungs to the left atrium.",
+   "The pulmonary artery, which carries blood from the lungs to the left atrium, already rich in oxygen.",
+   "The aorta, which carries blood from the lungs directly to the left atrium, since it is the largest-caliber artery.",
+   "The superior vena cava, which brings blood from the lungs to the left atrium, already rich in oxygen."
+  ],
+  "explanation": "In the pulmonary circulation, the pulmonary veins bring oxygenated blood from the lungs to the left atrium, and are an exception for carrying arterial blood. The pulmonary artery leaves the right ventricle carrying venous blood to the lungs. The superior vena cava brings oxygen-poor blood from the upper body to the right atrium. The aorta leaves the left ventricle and distributes blood to the body, and does not bring it to the atrium."
+ },
+ "ebe616f5-140f-9c0f-3af1-23ec97a796e2": {
+  "prompt": "A person touches a hot pan and pulls the hand away immediately, even before feeling the pain. This type of fast, involuntary response is called a reflex act. In a simple reflex act, the response is mainly produced",
+  "options": [
+   "by the hypothalamus, which releases hormones to contract the muscle.",
+   "by the cerebral cortex, after the person consciously decides to withdraw the hand.",
+   "by the cerebellum, responsible for planning voluntary movements.",
+   "by the spinal cord, without needing to pass through the brain's conscious decision."
+  ],
+  "explanation": "In the simple reflex act, the sensory neuron carries the stimulus to the spinal cord, where an association neuron activates the motor neuron, which generates the response; the sensation of pain reaches the brain afterward. Option B describes a voluntary act. B attributes to the cerebellum functions of coordination and balance, not of simple reflex. C confuses it with hormonal control, which is slower."
+ },
+ "f189bc8a-3725-5ba6-4607-45dca027a122": {
+  "prompt": "The human nervous system is divided into the central nervous system (CNS) and the peripheral nervous system (PNS). Which structures form the CNS?",
+  "options": [
+   "The brain and the spinal cord.",
+   "The nerves and the ganglia spread throughout the body.",
+   "The cranial nerves and the spinal nerves.",
+   "Only the cerebrum and the cerebellum."
+  ],
+  "explanation": "The CNS is formed by the brain (cerebrum, cerebellum, and brainstem) and the spinal cord. Option B describes the PNS, formed by nerves and ganglia. C is incomplete, since it leaves out the brainstem and the cord. D also cites structures of the PNS, since the cranial and spinal nerves connect the CNS to the body."
+ },
+ "f433e0b7-4f5b-9b5a-461d-29b3491cb220": {
+  "prompt": "A patient has a blood test showing thyroxine (T4) above normal and thyroid-stimulating hormone (TSH) below normal. Considering the negative feedback mechanism of the hypothalamic-pituitary-thyroid axis, which interpretation is consistent?",
+  "options": [
+   "The pituitary secretes excess TSH, which stimulates the thyroid and explains the elevated T4 levels observed in the blood.",
+   "The thyroid has reduced production, and the pituitary decreases TSH to prevent the gland from being stimulated even more.",
+   "The thyroid produces excess T4 on its own, and this excess inhibits the pituitary, which reduces TSH secretion.",
+   "The hypothalamus stopped responding to T4, so the pituitary secretes TSH uncontrollably and the thyroid slowly atrophies."
+  ],
+  "explanation": "In negative feedback, elevated T4 inhibits the hypothalamus and the pituitary, reducing TSH. The picture of high T4 with low TSH therefore indicates a thyroid that produces hormone autonomously, as in primary hyperthyroidism. If the problem were a pituitary with excess TSH, TSH would be high, not low. An underactive thyroid would give low T4, with high TSH as an attempt to compensate. An atrophied thyroid also does not explain elevated T4."
+ },
+ "f50dc22c-ecd2-6cb4-e284-7f2d544ea84e": {
+  "prompt": "The neuron is the basic cell of the nervous system. In its typical structure, the dendrites and the axon have different functions in the transmission of the nerve impulse. Which option correctly describes these functions?",
+  "options": [
+   "The dendrites receive stimuli and the axon conducts the impulse to other cells.",
+   "The dendrites and the axon only support the neuron, without conducting impulses.",
+   "The dendrites conduct the impulse away from the cell body and the axon receives it.",
+   "The dendrites produce hormones and the axon stores nutrients."
+  ],
+  "explanation": "Dendrites are extensions that receive stimuli from other cells and carry the impulse to the cell body; the axon conducts the impulse away, to other cells. Option D attributes to them endocrine and storage functions that are not their main ones. B inverts the functions. C is false, since both take direct part in conducting the impulse."
+ },
+ "fb0b05a9-d768-b75b-05d3-5bd18eab1f82": {
+  "prompt": "In multiple sclerosis, the immune system attacks the myelin of the axons of the central nervous system, and weakness and slowness of responses appear. Why does the loss of myelin impair impulse transmission?",
+  "options": [
+   "Myelin pumps sodium and potassium ions; without it, the ionic gradient dissipates and the resting potential disappears.",
+   "Myelin produces the neurotransmitter released at synapses; without it, communication between neurons is interrupted.",
+   "Myelin insulates the axon and allows saltatory conduction; without it, the impulse propagates more slowly and may dissipate.",
+   "Myelin forms the dendrites that receive signals; without it, the neuron does not pick up stimuli coming from other nerve cells."
+  ],
+  "explanation": "The myelin sheath, formed by oligodendrocytes in the central nervous system, insulates the axon and concentrates depolarization at the nodes of Ranvier, which speeds up conduction (saltatory); its loss makes the impulse slow and may block it. Myelin does not synthesize neurotransmitters, which are produced in the cell body and in the terminal. The ionic gradient depends on the sodium-potassium pump in the axon membrane. Dendrites are extensions of the neuron, unrelated to myelin."
+ },
+ "05bb3fa9-b528-e587-d3c3-9d6a9e8f9222": {
+  "prompt": "A forest fragment is home to 3,800 monkeys. In one year, there were 494 births, 152 deaths, 380 individuals that arrived from outside (immigration), and 304 that left (emigration). What was the annual population growth rate, relative to the initial size, in %?",
+  "options": [
+   "9.00%",
+   "27.00%",
+   "11.00%",
+   "9.91%"
+  ],
+  "explanation": "Solution: Change = 494 − 152 + 380 − 304 = 418; rate = 418/3,800 = 11.00%. The correct value is 11.00%. The other values come from common reasoning errors: 9.00% comes from disregarding immigration and emigration; 27.00% comes from adding the emigrants instead of subtracting them; 9.91% comes from using the final population as the base of the percentage. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "063e326c-546a-6f01-edfc-477f3481696d": {
+  "prompt": "An island is home to 750 turtles. In one year, there were 67 births, 30 deaths, 22 individuals that arrived from outside (immigration), and 45 that left (emigration). What was the annual population growth rate, relative to the initial size, in %?",
+  "options": [
+   "4.93%",
+   "13.87%",
+   "1.83%",
+   "1.87%"
+  ],
+  "explanation": "Solution: Change = 67 − 30 + 22 − 45 = 14; rate = 14/750 = 1.87%. The correct value is 1.87%. The other values come from common reasoning errors: 4.93% comes from disregarding immigration and emigration; 13.87% comes from adding the emigrants instead of subtracting them; 1.83% comes from using the final population as the base of the percentage. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "066addd1-126a-8ef7-d35e-137dc5acca78": {
+  "prompt": "A park is home to 3,650 capybaras. In one year, there were 693 births, 146 deaths, 255 individuals that arrived from outside (immigration), and 219 that left (emigration). What was the annual population growth rate, relative to the initial size, in %?",
+  "options": [
+   "13.77%",
+   "27.97%",
+   "14.99%",
+   "15.97%"
+  ],
+  "explanation": "Solution: Change = 693 − 146 + 255 − 219 = 583; rate = 583/3,650 = 15.97%. The correct value is 15.97%. The other values come from common reasoning errors: 14.99% comes from disregarding immigration and emigration; 27.97% comes from adding the emigrants instead of subtracting them; 13.77% comes from using the final population as the base of the percentage. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "09416bb3-1894-ac33-ded5-aa8805fc514f": {
+  "prompt": "A lake is home to 4,450 fish. In one year, there were 756 births, 311 deaths, 133 individuals that arrived from outside (immigration), and 44 that left (emigration). What was the annual population growth rate, relative to the initial size, in %?",
+  "options": [
+   "12.00%",
+   "13.98%",
+   "10.71%",
+   "10.00%"
+  ],
+  "explanation": "Solution: Change = 756 − 311 + 133 − 44 = 534; rate = 534/4,450 = 12.00%. The correct value is 12.00%. The other values come from common reasoning errors: 10.00% comes from disregarding immigration and emigration; 13.98% comes from adding the emigrants instead of subtracting them; 10.71% comes from using the final population as the base of the percentage. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "0b893caa-69df-f1ba-8619-14ae926920a0": {
+  "prompt": "Termites feed on wood but cannot digest cellulose on their own. In their intestines live flagellate protozoa that digest cellulose, receiving shelter and food. Without the protozoa, the termite starves, and without the termite the protozoa do not survive. Which ecological relationship describes this interaction?",
+  "options": [
+   "Commensalism, since only the protozoa benefit and the termite is not affected",
+   "Predation, since the protozoa consume the host to obtain cellulose",
+   "Parasitism, since the protozoa feed at the expense of the termite and harm it",
+   "Mutualism, since both species benefit and do not live separately"
+  ],
+  "explanation": "There is mutual benefit and obligatory dependence, characteristic of mutualism (protocooperation would be the facultative version, without dependence). Commensalism requires that one benefit without affecting the other, which does not occur, since both gain. Parasitism implies harm to the host, but here the termite is benefited. Predation involves the death of the food, and the protozoa do not kill the termite to feed."
+ },
+ "0f15badb-2363-37d9-008c-0be9d6d4dded": {
+  "prompt": "In industrial regions, rain can have a pH well below 5.6, which damages marble monuments and forests. What is the origin of this acid rain?",
+  "options": [
+   "Sulfur and nitrogen oxides from fuel burning react with water in the atmosphere and form sulfuric and nitric acids.",
+   "Chlorofluorocarbons from aerosols and refrigerators react with water in the clouds and give rise to hydrochloric acid in large amounts.",
+   "Methane from landfills and herds reacts with water vapor and produces methanoic acid in a concentration sufficient to corrode marble.",
+   "Phosphates from detergents carried by the wind dissolve in the water of the clouds and form concentrated phosphoric acid."
+  ],
+  "explanation": "SO₂ and NOx, emitted in the burning of coal and petroleum derivatives, are oxidized and dissolved in water droplets, forming H₂SO₄ and HNO₃, which lower the pH of the rain. CFCs act in the destruction of ozone, not in the acidity of rain. Detergent phosphates cause eutrophication in water, and do not reach the atmosphere in relevant amounts. Methane is a greenhouse gas, and does not produce enough strong acid for the observed acidification."
+ },
+ "17af5318-7650-2bb1-c79f-0363d2afd1f4": {
+  "prompt": "The golden mussel, native to Asia, arrived in South America in the ballast water of ships and now clogs power plant pipes and reduces native mollusk populations. What contributes most to the rapid population increase of an invasive exotic species like this one?",
+  "options": [
+   "The occupation of a completely vacant ecological niche, since the exotic species arrives in environments with no similar species.",
+   "The absence of specific predators, parasites, and diseases that controlled the species in its origin, together with high reproductive capacity.",
+   "Directed mutations, induced by the new environment, that quickly make individuals more resistant to native competitors.",
+   "Feeding on dead organic matter, which is abundant and, for that reason, generates little competition with native species."
+  ],
+  "explanation": "On arriving in a new environment, the species escapes the natural enemies that regulated its population, and a high reproductive rate makes the number of individuals grow quickly. Mutations are neither induced nor directed by the environment. In general there are native species with overlapping niches, and it is competition with them that the invader wins. The golden mussel is a filter feeder and feeds on plankton, so it competes with native mollusks."
+ },
+ "1936c729-482d-d4aa-89d4-ab5b600d6eae": {
+  "prompt": "Fungi that surround the roots of pine trees increase the plant's absorption of water and mineral salts and receive from it sugars produced in photosynthesis. How is this relationship classified?",
+  "options": [
+   "Commensalism, in which the fungus benefits from the sugars without affecting the plant, which would remain neutral.",
+   "Competition, in which fungus and plant compete for the same nutrients and both have reduced growth.",
+   "Parasitism, in which the fungus takes sugars from the plant and causes harm, even if it absorbs more water.",
+   "Mutualism, an interspecific relationship in which both benefit and gain a survival advantage."
+  ],
+  "explanation": "In mycorrhiza, the fungus enlarges the absorption surface and supplies water and salts, and the plant supplies carbohydrates; both gain, which defines mutualism. In parasitism, only one species gains, at the expense of the other, and here the plant grows better. In commensalism, the plant would be indifferent, which does not occur, since it receives nutrients. In competition, both would lose, and the two benefit."
+ },
+ "1ac79327-6624-3fe4-256a-6bdaee85cb3c": {
+  "prompt": "In the laboratory, two species of paramecium with the same diet were cultured together, with a limited amount of food. After a few weeks, only one survived. Which ecological concept does the result illustrate?",
+  "options": [
+   "Amensalism: one species harmed the other without obtaining any benefit, and the other died because of it.",
+   "Competitive exclusion: species with highly overlapping niches compete, and the more efficient one eliminates the other.",
+   "Mutualism: the two species exchange benefits, but the more efficient one ended up absorbing the other in the culture medium.",
+   "Predation: one species began consuming the other and eliminated it from the culture medium, reducing competition."
+  ],
+  "explanation": "The competitive exclusion principle states that two species with the same niche and limited resources do not coexist indefinitely: the one more efficient in using the resource eliminates the other. There is no reciprocal benefit, so it is not mutualism. Paramecia do not prey on each other, and the elimination occurs through competition for food. In amensalism, there would be no competition for the resource, and the winning species benefits from the absence of the competitor."
+ },
+ "1de67e0b-ffb2-ecf4-a80d-4b39df6979be": {
+  "prompt": "A park is home to 1,850 capybaras. In one year, there were 277 births, 74 deaths, 18 individuals that arrived from outside (immigration), and 129 that left (emigration). What is the population size at the end of the year?",
+  "options": [
+   "2,164",
+   "2,053",
+   "1,942",
+   "2,200"
+  ],
+  "explanation": "Solution: N = 1,850 + 277 − 74 + 18 − 129 = 1942. The correct value is 1,942. The other values come from common reasoning errors: 2,053 comes from disregarding immigration and emigration; 2,200 comes from adding the emigrants instead of subtracting them; 2,164 comes from reversing the direction of the net migration. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "1f2f9a35-b79f-b6f0-055c-fad400b47502": {
+  "prompt": "A park is home to 1,750 capybaras. In one year, there were 140 births, 87 deaths, 157 individuals that arrived from outside (immigration), and 122 that left (emigration). What is the population size at the end of the year?",
+  "options": [
+   "1,838",
+   "2,082",
+   "1,803",
+   "1,768"
+  ],
+  "explanation": "Solution: N = 1,750 + 140 − 87 + 157 − 122 = 1838. The correct value is 1,838. The other values come from common reasoning errors: 1,803 comes from disregarding immigration and emigration; 2,082 comes from adding the emigrants instead of subtracting them; 1,768 comes from reversing the direction of the net migration. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "21cbc945-0c08-ed57-2465-dca0c7aab010": {
+  "prompt": "A reserve is home to 750 deer. In one year, there were 112 births, 30 deaths, 75 individuals that arrived from outside (immigration), and 45 that left (emigration). What was the annual population growth rate, relative to the initial size, in %?",
+  "options": [
+   "26.93%",
+   "12.99%",
+   "10.93%",
+   "14.93%"
+  ],
+  "explanation": "Solution: Change = 112 − 30 + 75 − 45 = 112; rate = 112/750 = 14.93%. The correct value is 14.93%. The other values come from common reasoning errors: 10.93% comes from disregarding immigration and emigration; 26.93% comes from adding the emigrants instead of subtracting them; 12.99% comes from using the final population as the base of the percentage. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "252c6de5-0d6b-5b32-4953-b502570a1364": {
+  "prompt": "An island is home to 4,450 turtles. In one year, there were 1023 births, 178 deaths, 311 individuals that arrived from outside (immigration), and 267 that left (emigration). What was the annual population growth rate, relative to the initial size, in %?",
+  "options": [
+   "19.98%",
+   "16.65%",
+   "18.99%",
+   "31.98%"
+  ],
+  "explanation": "Solution: Change = 1023 − 178 + 311 − 267 = 889; rate = 889/4,450 = 19.98%. The correct value is 19.98%. The other values come from common reasoning errors: 18.99% comes from disregarding immigration and emigration; 31.98% comes from adding the emigrants instead of subtracting them; 16.65% comes from using the final population as the base of the percentage. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "298f50c9-f043-6f31-a2c2-2227d8a93691": {
+  "prompt": "A reserve is home to 3,800 deer. In one year, there were 380 births, 342 deaths, 304 individuals that arrived from outside (immigration), and 76 that left (emigration). What is the population size at the end of the year?",
+  "options": [
+   "3,838",
+   "4,218",
+   "4,066",
+   "3,610"
+  ],
+  "explanation": "Solution: N = 3,800 + 380 − 342 + 304 − 76 = 4066. The correct value is 4,066. The other values come from common reasoning errors: 3,838 comes from disregarding immigration and emigration; 4,218 comes from adding the emigrants instead of subtracting them; 3,610 comes from reversing the direction of the net migration. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ }
+}

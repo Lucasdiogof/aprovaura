@@ -30,3 +30,12 @@ Escopo: enunciado, alternativas e (depois) explicação de `questions`. Gabarito
 | comunidade epistêmica | epistemic community | comunidad epistémica |
 | comando e controle | command and control | comando y control |
 | nudge | nudge | nudge (empujón) |
+
+## Ampliação (lotes ENEM)
+- Explicações: traduzir fielmente, mesmo tom didático e mesmas fórmulas/números; uma explicação por questão, sem acrescentar teoria nova.
+- Matemática: en "sum/product/ratio/slope/quadratic equation/arithmetic (geometric) progression/combination/permutation/set union/intersection"; es "suma/producto/razón/pendiente/ecuación cuadrática/progresión aritmética (geométrica)/combinación/permutación/unión/intersección". Decimal: en ponto, es vírgula; milhar en vírgula, es ponto ou espaço fino.
+- Biologia: Citologia = cell biology/biología celular; mitocôndria mitochondrion; fotossíntese photosynthesis/fotosíntesis; cadeia alimentar food chain/cadena trófica; nicho ecológico ecological niche/nicho ecológico.
+- Física: MRU/MRUV = uniform (uniformly accelerated) rectilinear motion / MRU, MRUA (es: MRU/MRUA); lei de Ohm Ohm's law/ley de Ohm; unidades SI mantidas.
+- Química: mol, estequiometria stoichiometry/estequiometría; soluções solutions/disoluciones; Química Orgânica organic chemistry/química orgánica.
+- História/Geografia/Sociologia/Filosofia/Artes/Literatura: nomes próprios de movimentos e obras brasileiras em português com glosa quando necessário (ex.: Semana de Arte Moderna de 1922 (Modern Art Week)); títulos de obras traduzidos só se existir tradução consagrada, senão manter pt com glosa.
+- ENEM, Fuvest, Unicamp, vestibular: manter siglas; glosa "(Brazilian national high-school exam)" na primeira ocorrência quando relevante.

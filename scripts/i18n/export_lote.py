@@ -9,7 +9,9 @@ sql = f"""with recursive t as (select id,title as root from catalog_nodes where 
 select q.id,t.root,q.prompt,q.options,q.correct_index,q.explanation from questions q join t on t.id=q.catalog_node_id
 where t.root ~ '{rx}' and not exists(select 1 from question_translations x where x.question_id=q.id)
 order by t.root,q.id limit {n}"""
-rows = run(sql)
+import glob
+usados = {r["id"] for f in glob.glob("docs/content/i18n_lotes/*.src.json") for r in json.load(open(f,encoding="utf-8"))}
+rows = [r for r in run(sql.replace(f"limit {n}", "")) if r["id"] not in usados][:n]
 for r in rows:
     r["pt_hash"] = hashlib.sha256(json.dumps([r["prompt"],r["options"],r["explanation"]],ensure_ascii=False).encode()).hexdigest()[:16]
 out = os.path.join("docs","content","i18n_lotes",nome+".src.json")

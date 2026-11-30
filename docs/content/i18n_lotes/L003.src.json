@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "aa12cb2f-73eb-4672-3811-bc251db8d3be",
+  "root": "Álgebra",
+  "prompt": "Dado o polinômio P(x) = 1x² + 6x + 9, qual é o valor de P(5)?",
+  "options": [
+   "21",
+   "44",
+   "49",
+   "64"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: P(5) = 1·5² + 6·5 + 9 = 64. O valor correto é 64. Os demais valores vêm de erros comuns de raciocínio: 44 resulta de quem não elevou x ao quadrado no primeiro termo; 49 resulta de quem multiplicou o expoente pela base (x² = 2x); 21 resulta de quem somou os coeficientes ao valor de x. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "e97497f2d60b7a88"
+ },
+ {
+  "id": "ab142caf-2489-d53c-a11d-af2752703e1e",
+  "root": "Álgebra",
+  "prompt": "Um serviço de entregas cobra uma taxa fixa de R$ 40 mais R$ 15 por pacote. Com um orçamento máximo de R$ 420, qual é o maior número inteiro de pacotes que pode ser enviado?",
+  "options": [
+   "380 pacotes",
+   "26 pacotes",
+   "28 pacotes",
+   "25 pacotes"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: 40 + 15x ≤ 420 → x ≤ 25,33 → maior inteiro: 25. O valor correto é 25 pacotes. Os demais valores vêm de erros comuns de raciocínio: 26 pacotes resulta de quem arredondou o resultado para cima, ultrapassando o orçamento; 28 pacotes resulta de quem dividiu o orçamento total pelo preço por pacote, sem descontar a taxa fixa (parte inteira); 380 pacotes resulta de quem descontou a taxa fixa mas não dividiu pelo preço por pacote. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "bd066619ad1955e9"
+ },
+ {
+  "id": "ab4bc067-5093-cc27-8bf1-72741d4da26f",
+  "root": "Álgebra",
+  "prompt": "Qual é o resto da divisão de P(x) = x³ − 2x² + x − 5 por x − 2?",
+  "options": [
+   "3",
+   "−5",
+   "−23",
+   "−3"
+  ],
+  "correct_index": 3,
+  "explanation": "Pelo teorema do resto, o resto é P(2) = 8 − 8 + 2 − 5 = −3. O valor 3 troca o sinal; −5 é P(0) (ou P(1)), avaliando em número errado; −23 é P(−2), resultado de usar o valor do divisor com sinal trocado (x + 2 em vez de x − 2).",
+  "pt_hash": "6a41dcda31706e9d"
+ },
+ {
+  "id": "acd30018-4f41-73ff-1e41-0733fda17b2c",
+  "root": "Álgebra",
+  "prompt": "Um serviço de entregas cobra uma taxa fixa de R$ 80 mais R$ 18 por pacote. Com um orçamento máximo de R$ 360, qual é o maior número inteiro de pacotes que pode ser enviado?",
+  "options": [
+   "20 pacotes",
+   "16 pacotes",
+   "15 pacotes",
+   "280 pacotes"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: 80 + 18x ≤ 360 → x ≤ 15,56 → maior inteiro: 15. O valor correto é 15 pacotes. Os demais valores vêm de erros comuns de raciocínio: 16 pacotes resulta de quem arredondou o resultado para cima, ultrapassando o orçamento; 20 pacotes resulta de quem dividiu o orçamento total pelo preço por pacote, sem descontar a taxa fixa (parte inteira); 280 pacotes resulta de quem descontou a taxa fixa mas não dividiu pelo preço por pacote. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "7d8fee8ad63a7f2e"
+ },
+ {
+  "id": "aee8cfcb-c0c8-8753-57df-7808a5123dcd",
+  "root": "Álgebra",
+  "prompt": "Um serviço de entregas cobra uma taxa fixa de R$ 100 mais R$ 15 por pacote. Com um orçamento máximo de R$ 360, qual é o maior número inteiro de pacotes que pode ser enviado?",
+  "options": [
+   "17 pacotes",
+   "260 pacotes",
+   "24 pacotes",
+   "18 pacotes"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: 100 + 15x ≤ 360 → x ≤ 17,33 → maior inteiro: 17. O valor correto é 17 pacotes. Os demais valores vêm de erros comuns de raciocínio: 18 pacotes resulta de quem arredondou o resultado para cima, ultrapassando o orçamento; 24 pacotes resulta de quem dividiu o orçamento total pelo preço por pacote, sem descontar a taxa fixa (parte inteira); 260 pacotes resulta de quem descontou a taxa fixa mas não dividiu pelo preço por pacote. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "202031c2da4e0260"
+ },
+ {
+  "id": "af74ba40-eb83-7764-7177-083c0b14f0fe",
+  "root": "Álgebra",
+  "prompt": "Dado o polinômio P(x) = 2x² + 2x + 1, qual é o valor de P(3)?",
+  "options": [
+   "8",
+   "25",
+   "19",
+   "13"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: P(3) = 2·3² + 2·3 + 1 = 25. O valor correto é 25. Os demais valores vêm de erros comuns de raciocínio: 13 resulta de quem não elevou x ao quadrado no primeiro termo; 19 resulta de quem multiplicou o expoente pela base (x² = 2x); 8 resulta de quem somou os coeficientes ao valor de x. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "d59bf1524040c2ba"
+ },
+ {
+  "id": "b24a514a-ed84-8a6c-dd2d-706db02e9716",
+  "root": "Álgebra",
+  "prompt": "Dado o polinômio P(x) = 3x² + 5x + 3, qual é o valor de P(4)?",
+  "options": [
+   "71",
+   "15",
+   "35",
+   "47"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: P(4) = 3·4² + 5·4 + 3 = 71. O valor correto é 71. Os demais valores vêm de erros comuns de raciocínio: 35 resulta de quem não elevou x ao quadrado no primeiro termo; 47 resulta de quem multiplicou o expoente pela base (x² = 2x); 15 resulta de quem somou os coeficientes ao valor de x. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "2be05b57b30fcf44"
+ },
+ {
+  "id": "b2ae492b-8058-ccfa-b82f-002890e3b6af",
+  "root": "Álgebra",
+  "prompt": "Dado o polinômio P(x) = 1x² + 6x + 6, qual é o valor de P(3)?",
+  "options": [
+   "27",
+   "30",
+   "16",
+   "33"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: P(3) = 1·3² + 6·3 + 6 = 33. O valor correto é 33. Os demais valores vêm de erros comuns de raciocínio: 27 resulta de quem não elevou x ao quadrado no primeiro termo; 30 resulta de quem multiplicou o expoente pela base (x² = 2x); 16 resulta de quem somou os coeficientes ao valor de x. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "953a3aaae53af7ef"
+ },
+ {
+  "id": "b348c84b-9971-4f13-d602-db187c9c906c",
+  "root": "Álgebra",
+  "prompt": "Qual é o conjunto solução, em ℝ, da inequação 3(x − 2) ≥ 5x + 4?",
+  "options": [
+   "x ≤ 5",
+   "x ≤ −5",
+   "x ≥ −5",
+   "x ≥ 5"
+  ],
+  "correct_index": 1,
+  "explanation": "Distribuindo: 3x − 6 ≥ 5x + 4. Passando termos: 3x − 5x ≥ 4 + 6, ou seja, −2x ≥ 10. Dividir por um número negativo inverte o sentido da desigualdade: x ≤ −5. A resposta x ≥ −5 esquece de inverter o sentido. A resposta x ≤ 5 erra o sinal ao dividir 10 por −2. A resposta x ≥ 5 comete os dois erros ao mesmo tempo.",
+  "pt_hash": "6fd526b1aadb19a7"
+ },
+ {
+  "id": "b3a1fec0-ba34-9b47-cc1e-9422d7be7feb",
+  "root": "Álgebra",
+  "prompt": "Dado o polinômio P(x) = 3x² + 5x + 1, qual é o valor de P(3)?",
+  "options": [
+   "34",
+   "12",
+   "25",
+   "43"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: P(3) = 3·3² + 5·3 + 1 = 43. O valor correto é 43. Os demais valores vêm de erros comuns de raciocínio: 25 resulta de quem não elevou x ao quadrado no primeiro termo; 34 resulta de quem multiplicou o expoente pela base (x² = 2x); 12 resulta de quem somou os coeficientes ao valor de x. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "74a038cfdef5a0b4"
+ },
+ {
+  "id": "b68faac1-6c76-639c-faed-2c3a9d976b61",
+  "root": "Álgebra",
+  "prompt": "Ao fatorar a expressão 12x³y − 18x²y², um estudante precisa colocar em evidência o maior fator comum aos dois termos. Qual é esse fator?",
+  "options": [
+   "36x³y²",
+   "6x²y",
+   "6xy",
+   "6x³y²"
+  ],
+  "correct_index": 1,
+  "explanation": "O maior fator comum reúne o MDC dos coeficientes e as letras comuns com o menor expoente. MDC(12, 18) = 6; para x, os expoentes são 3 e 2, fica x²; para y, os expoentes são 1 e 2, fica y. O fator é 6x²y, e a expressão vira 6x²y(2x − 3y). O fator 6x³y² usa os maiores expoentes, o que não divide os dois termos. O fator 36x³y² é o múltiplo comum (MMC), que é maior que os próprios termos. O fator 6xy é divisor comum, mas não o maior, pois ainda é possível extrair x a mais nos dois termos.",
+  "pt_hash": "d72d12d5f7f0fa71"
+ },
+ {
+  "id": "bbf78e3b-46ec-ed9e-4149-739bf2d97bfd",
+  "root": "Álgebra",
+  "prompt": "Em um terreno retangular, o semiperímetro mede 10 m e a área mede 21 m². Qual é o quadrado da diagonal do terreno, em metros quadrados?",
+  "options": [
+   "100 m²",
+   "58 m²",
+   "79 m²",
+   "142 m²"
+  ],
+  "correct_index": 1,
+  "explanation": "Sendo x e y os lados, x + y = 10 e xy = 21. O quadrado da diagonal é x² + y² (Pitágoras). Do quadrado da soma, (x + y)² = x² + y² + 2xy, logo x² + y² = 100 − 42 = 58. O valor 100 ignora o termo 2xy. O valor 79 subtrai xy em vez de 2xy. O valor 142 soma 2xy em vez de subtrair.",
+  "pt_hash": "638000434dd3336f"
+ },
+ {
+  "id": "bc40f65c-101f-5e57-11b4-e967619fcc67",
+  "root": "Álgebra",
+  "prompt": "Duas locadoras de bicicletas cobram assim: a A cobra taxa fixa de R$ 60 mais R$ 35 por dia; a B cobra taxa fixa de R$ 100 mais R$ 25 por dia. Para quantos dias de aluguel o custo total é o mesmo nas duas?",
+  "options": [
+   "2,67 dias",
+   "1,14 dias",
+   "1,60 dias",
+   "4 dias"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: 60 + 35d = 100 + 25d → (35 − 25)d = 100 − 60 → d = 40/10 = 4 dias. O valor correto é 4 dias. Os demais valores vêm de erros comuns de raciocínio: 2,67 dias resulta de quem somou as taxas e as diárias em vez de igualar e isolar a diferença; 1,14 dias resulta de quem dividiu a diferença das taxas só pela diária da A; 1,60 dias resulta de quem dividiu a diferença das taxas só pela diária da B. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "87e491524e553ad1"
+ },
+ {
+  "id": "bd66c144-49aa-7ee8-19ad-c555e1928b7f",
+  "root": "Álgebra",
+  "prompt": "Usando fatoração, calcule 3 · 52² − 3 · 48².",
+  "options": [
+   "48",
+   "1.200",
+   "300",
+   "400"
+  ],
+  "correct_index": 1,
+  "explanation": "Colocando 3 em evidência: 3(52² − 48²). Pela diferença de quadrados, 52² − 48² = (52 − 48)(52 + 48) = 4 · 100 = 400. Logo o valor é 3 · 400 = 1.200. Por que as demais estão erradas: 400 esquece de multiplicar o resultado pelo fator 3 colocado em evidência; 48 trata a diferença de quadrados como quadrado da diferença; 300 usa apenas a soma 52 + 48 e ignora o fator (52 − 48).",
+  "pt_hash": "2d04c041436db71d"
+ },
+ {
+  "id": "bdaa8ee4-0156-faf1-2740-f2b546b6723c",
+  "root": "Álgebra",
+  "prompt": "Para a = 7 e b = 3, qual é o valor de (a² − b²)/(a² − 2ab + b²)?",
+  "options": [
+   "1",
+   "4",
+   "2,5",
+   "0,625"
+  ],
+  "correct_index": 2,
+  "explanation": "Fatorando, a² − b² = (a − b)(a + b) e a² − 2ab + b² = (a − b)². Simplificando, resta (a + b)/(a − b) = 10/4 = 2,5. O valor 1 “cancela” os quadrados indevidamente; 0,625 é 10/16, dividindo por (a − b)² sem simplificar o numerador; 4 é só a − b.",
+  "pt_hash": "86fd3d5f3f89a394"
+ },
+ {
+  "id": "bfe2450e-6f53-4419-b0eb-ff1ad89f4286",
+  "root": "Álgebra",
+  "prompt": "Dado o polinômio P(x) = 1x² + 2x + 2, qual é o valor de P(3)?",
+  "options": [
+   "11",
+   "14",
+   "17",
+   "8"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: P(3) = 1·3² + 2·3 + 2 = 17. O valor correto é 17. Os demais valores vêm de erros comuns de raciocínio: 11 resulta de quem não elevou x ao quadrado no primeiro termo; 14 resulta de quem multiplicou o expoente pela base (x² = 2x); 8 resulta de quem somou os coeficientes ao valor de x. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "f1931d45d6924973"
+ },
+ {
+  "id": "c0223e4a-1922-c959-11c2-61c23ab67888",
+  "root": "Álgebra",
+  "prompt": "Dado o polinômio P(x) = 2x² + 1x + 8, qual é o valor de P(4)?",
+  "options": [
+   "28",
+   "20",
+   "15",
+   "44"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: P(4) = 2·4² + 1·4 + 8 = 44. O valor correto é 44. Os demais valores vêm de erros comuns de raciocínio: 20 resulta de quem não elevou x ao quadrado no primeiro termo; 28 resulta de quem multiplicou o expoente pela base (x² = 2x); 15 resulta de quem somou os coeficientes ao valor de x. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "303143336f251704"
+ },
+ {
+  "id": "c08ffce0-69f0-75a7-afd2-431e4b116fb5",
+  "root": "Álgebra",
+  "prompt": "Em uma sessão de cinema foram vendidos 100 ingressos, entre inteiras (R$ 30) e meias-entradas (R$ 15), arrecadando R$ 2.175. Quantos ingressos do tipo inteira foram vendidos?",
+  "options": [
+   "45 ingressos",
+   "72 ingressos",
+   "50 ingressos",
+   "55 ingressos"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: x + y = 100 e 30x + 15y = 2175. Substituindo y = 100 − x: 15x = 2175 − 1500 → x = 45 inteiras e y = 55 meias. O valor correto é 45 ingressos. Os demais valores vêm de erros comuns de raciocínio: 55 ingressos resulta de quem calculou a quantidade do outro tipo de ingresso; 50 ingressos resulta de quem supôs que metade dos ingressos era de cada tipo; 72 ingressos resulta de quem dividiu a arrecadação pelo preço da inteira, ignorando as meias. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "cb5f17c597c6ed85"
+ },
+ {
+  "id": "c18afc72-00c8-0eac-aca7-a19b0c3d5a49",
+  "root": "Álgebra",
+  "prompt": "Qual é o valor de (√7 + √3)² · (√7 − √3)²?",
+  "options": [
+   "64",
+   "4",
+   "100",
+   "16"
+  ],
+  "correct_index": 3,
+  "explanation": "Agrupando, (√7 + √3)(√7 − √3) = 7 − 3 = 4, e o produto dos quadrados é 4² = 16. O valor 4 esquece de elevar ao quadrado; 100 soma 7 + 3 = 10 em cada fator e eleva ao quadrado, como se não houvesse a diferença; 64 eleva 4 ao cubo, confundindo o expoente.",
+  "pt_hash": "0a90bf03e4a5211f"
+ },
+ {
+  "id": "c2454937-0c9c-4393-d51c-dd90e722d14c",
+  "root": "Álgebra",
+  "prompt": "Dado o polinômio P(x) = 3x² + 2x + 2, qual é o valor de P(4)?",
+  "options": [
+   "11",
+   "22",
+   "34",
+   "58"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: P(4) = 3·4² + 2·4 + 2 = 58. O valor correto é 58. Os demais valores vêm de erros comuns de raciocínio: 22 resulta de quem não elevou x ao quadrado no primeiro termo; 34 resulta de quem multiplicou o expoente pela base (x² = 2x); 11 resulta de quem somou os coeficientes ao valor de x. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "03c2b37845e26371"
+ },
+ {
+  "id": "c27057e3-aa17-fb36-25ed-02832f98a59c",
+  "root": "Álgebra",
+  "prompt": "Duas locadoras de bicicletas cobram assim: a A cobra taxa fixa de R$ 60 mais R$ 45 por dia; a B cobra taxa fixa de R$ 80 mais R$ 40 por dia. Para quantos dias de aluguel o custo total é o mesmo nas duas?",
+  "options": [
+   "4 dias",
+   "1,65 dias",
+   "0,44 dias",
+   "0,50 dias"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: 60 + 45d = 80 + 40d → (45 − 40)d = 80 − 60 → d = 20/5 = 4 dias. O valor correto é 4 dias. Os demais valores vêm de erros comuns de raciocínio: 1,65 dias resulta de quem somou as taxas e as diárias em vez de igualar e isolar a diferença; 0,44 dias resulta de quem dividiu a diferença das taxas só pela diária da A; 0,50 dias resulta de quem dividiu a diferença das taxas só pela diária da B. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "f87f2ca4179db98b"
+ },
+ {
+  "id": "c2d3e1a4-77fd-b2ee-367b-c5ea80e77715",
+  "root": "Álgebra",
+  "prompt": "Dado o polinômio P(x) = 3x² + 1x + 3, qual é o valor de P(5)?",
+  "options": [
+   "23",
+   "38",
+   "12",
+   "83"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: P(5) = 3·5² + 1·5 + 3 = 83. O valor correto é 83. Os demais valores vêm de erros comuns de raciocínio: 23 resulta de quem não elevou x ao quadrado no primeiro termo; 38 resulta de quem multiplicou o expoente pela base (x² = 2x); 12 resulta de quem somou os coeficientes ao valor de x. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "777d1fdc78eaa4dd"
+ },
+ {
+  "id": "c36e9399-b23e-d6b4-9477-b07dcc6049d1",
+  "root": "Álgebra",
+  "prompt": "Qual é o resto da divisão de p(x) = x³ − 2x² + 5x − 1 por (x − 2)?",
+  "options": [
+   "10",
+   "9",
+   "−27",
+   "11"
+  ],
+  "correct_index": 1,
+  "explanation": "Pelo teorema do resto, o resto é p(2) = 8 − 8 + 10 − 1 = 9. Por que as demais estão erradas: −27 calcula p(−2), usando a raiz com sinal trocado; 11 erra o sinal do termo independente; 10 esquece o termo independente −1.",
+  "pt_hash": "da8fc94ad4e9eb92"
+ },
+ {
+  "id": "c5b015d5-37f6-53a6-35ad-288c290747b7",
+  "root": "Álgebra",
+  "prompt": "No desenvolvimento e simplificação de (2x + 5)² − (2x − 5)², qual é o coeficiente do termo em x?",
+  "options": [
+   "20",
+   "50",
+   "0",
+   "40"
+  ],
+  "correct_index": 3,
+  "explanation": "(2x + 5)² = 4x² + 20x + 25 e (2x − 5)² = 4x² − 20x + 25. Subtraindo, os termos 4x² e 25 se cancelam e os termos em x se somam: 20x − (−20x) = 40x. O coeficiente 20 esquece o sinal negativo do segundo quadrado; 0 supõe que tudo se cancela; 50 usa 2·5·5 em vez de 2·(2x)·5 duas vezes.",
+  "pt_hash": "919b5cd0dba9aed4"
+ },
+ {
+  "id": "c84cbec9-f63c-f230-6b40-52d0b432b0d5",
+  "root": "Álgebra",
+  "prompt": "Um aplicativo de transporte cobra uma bandeirada fixa de R$ 6 mais R$ 2 por quilômetro rodado. Uma corrida custou R$ 18. Quantos quilômetros foram percorridos?",
+  "options": [
+   "9 km",
+   "2,25 km",
+   "12 km",
+   "6 km"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: 6 + 2·d = 18 → 2·d = 12 → d = 6 km. O valor correto é 6 km. Os demais valores vêm de erros comuns de raciocínio: 9 km resulta de quem dividiu o valor total pelo preço do km sem descontar a bandeirada; 12 km resulta de quem subtraiu a bandeirada, mas não dividiu pelo preço do quilômetro; 2,25 km resulta de quem somou a bandeirada ao preço do km e dividiu o total por essa soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "6264788206fa8e1d"
+ },
+ {
+  "id": "c8f8ce65-09db-b7ad-065c-348f7d4859ef",
+  "root": "Álgebra",
+  "prompt": "Um serviço de entregas cobra uma taxa fixa de R$ 40 mais R$ 18 por pacote. Com um orçamento máximo de R$ 300, qual é o maior número inteiro de pacotes que pode ser enviado?",
+  "options": [
+   "260 pacotes",
+   "14 pacotes",
+   "15 pacotes",
+   "16 pacotes"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: 40 + 18x ≤ 300 → x ≤ 14,44 → maior inteiro: 14. O valor correto é 14 pacotes. Os demais valores vêm de erros comuns de raciocínio: 15 pacotes resulta de quem arredondou o resultado para cima, ultrapassando o orçamento; 16 pacotes resulta de quem dividiu o orçamento total pelo preço por pacote, sem descontar a taxa fixa (parte inteira); 260 pacotes resulta de quem descontou a taxa fixa mas não dividiu pelo preço por pacote. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "8f31ab63fc84ee70"
+ },
+ {
+  "id": "c9faeb98-a2df-404b-a97d-e6794ff486fd",
+  "root": "Álgebra",
+  "prompt": "Dado o polinômio P(x) = 1x² + 5x + 3, qual é o valor de P(4)?",
+  "options": [
+   "39",
+   "13",
+   "27",
+   "31"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: P(4) = 1·4² + 5·4 + 3 = 39. O valor correto é 39. Os demais valores vêm de erros comuns de raciocínio: 27 resulta de quem não elevou x ao quadrado no primeiro termo; 31 resulta de quem multiplicou o expoente pela base (x² = 2x); 13 resulta de quem somou os coeficientes ao valor de x. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "312392993425d3e1"
+ },
+ {
+  "id": "cd3765bf-dba4-8455-7eca-53856d288f93",
+  "root": "Álgebra",
+  "prompt": "Um terreno retangular tem área de 6x² − 9x metros quadrados e uma de suas dimensões mede 3x metros, com x > 0. Qual expressão representa a outra dimensão, em metros?",
+  "options": [
+   "2x² − 3",
+   "2x − 3",
+   "2x − 9",
+   "6x² − 3"
+  ],
+  "correct_index": 1,
+  "explanation": "A outra dimensão é o quociente (6x² − 9x) ÷ 3x. Dividindo cada termo por 3x: 6x² ÷ 3x = 2x e 9x ÷ 3x = 3, resultando em 2x − 3. A expressão 2x − 9 divide só o primeiro termo e deixa o segundo sem dividir. A expressão 6x² − 3 divide apenas o segundo termo por 3x, mantendo o primeiro intacto. A expressão 2x² − 3 erra a divisão de potências: x² ÷ x vale x, não x².",
+  "pt_hash": "35aea79b28a30fc9"
+ },
+ {
+  "id": "ce780783-1956-a88a-72e9-fea3d1a18401",
+  "root": "Álgebra",
+  "prompt": "Em uma sessão de cinema foram vendidos 100 ingressos, entre inteiras (R$ 40) e meias-entradas (R$ 20), arrecadando R$ 2.500. Quantos ingressos do tipo meia-entrada foram vendidos?",
+  "options": [
+   "62 ingressos",
+   "75 ingressos",
+   "50 ingressos",
+   "25 ingressos"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: x + y = 100 e 40x + 20y = 2500. Substituindo y = 100 − x: 20x = 2500 − 2000 → x = 25 inteiras e y = 75 meias. O valor correto é 75 ingressos. Os demais valores vêm de erros comuns de raciocínio: 25 ingressos resulta de quem calculou a quantidade do outro tipo de ingresso; 50 ingressos resulta de quem supôs que metade dos ingressos era de cada tipo; 62 ingressos resulta de quem dividiu a arrecadação pelo preço da inteira, ignorando as meias. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "46df06b8af97bb9a"
+ },
+ {
+  "id": "d1da2906-1583-653a-42eb-64d2ff6e5c52",
+  "root": "Álgebra",
+  "prompt": "Em uma sessão de cinema foram vendidos 40 ingressos, entre inteiras (R$ 40) e meias-entradas (R$ 20), arrecadando R$ 1.000. Quantos ingressos do tipo inteira foram vendidos?",
+  "options": [
+   "10 ingressos",
+   "20 ingressos",
+   "25 ingressos",
+   "30 ingressos"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: x + y = 40 e 40x + 20y = 1000. Substituindo y = 40 − x: 20x = 1000 − 800 → x = 10 inteiras e y = 30 meias. O valor correto é 10 ingressos. Os demais valores vêm de erros comuns de raciocínio: 30 ingressos resulta de quem calculou a quantidade do outro tipo de ingresso; 20 ingressos resulta de quem supôs que metade dos ingressos era de cada tipo; 25 ingressos resulta de quem dividiu a arrecadação pelo preço da inteira, ignorando as meias. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "1650a6d51c20e7f6"
+ },
+ {
+  "id": "d331e98a-932c-d3ec-3ec7-4340e37a748a",
+  "root": "Álgebra",
+  "prompt": "Em uma sessão de cinema foram vendidos 60 ingressos, entre inteiras (R$ 20) e meias-entradas (R$ 10), arrecadando R$ 1.000. Quantos ingressos do tipo meia-entrada foram vendidos?",
+  "options": [
+   "40 ingressos",
+   "30 ingressos",
+   "20 ingressos",
+   "50 ingressos"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: x + y = 60 e 20x + 10y = 1000. Substituindo y = 60 − x: 10x = 1000 − 600 → x = 40 inteiras e y = 20 meias. O valor correto é 20 ingressos. Os demais valores vêm de erros comuns de raciocínio: 40 ingressos resulta de quem calculou a quantidade do outro tipo de ingresso; 30 ingressos resulta de quem supôs que metade dos ingressos era de cada tipo; 50 ingressos resulta de quem dividiu a arrecadação pelo preço da inteira, ignorando as meias. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "962e898150c6c74c"
+ },
+ {
+  "id": "d7b73228-40f7-4451-d59d-cf28eae6e138",
+  "root": "Álgebra",
+  "prompt": "Se x + y = 10 e x · y = 21, qual é o valor de x² + y²?",
+  "options": [
+   "79",
+   "100",
+   "142",
+   "58"
+  ],
+  "correct_index": 3,
+  "explanation": "De (x + y)² = x² + 2xy + y², obtém-se x² + y² = (x + y)² − 2xy = 100 − 42 = 58. Por que as demais estão erradas: 100 ignora o termo 2xy, tratando x² + y² como (x + y)²; 79 subtrai xy em vez de 2xy; 142 soma 2xy, invertendo o sinal da identidade.",
+  "pt_hash": "cd05af8e3cf8106f"
+ },
+ {
+  "id": "d8a77305-d1e6-2bd9-efea-8f7a1003a2c4",
+  "root": "Álgebra",
+  "prompt": "Sejam a, b e c as raízes da equação x³ − 6x² + 11x − 6 = 0. Qual é o valor de a² + b² + c²?",
+  "options": [
+   "36",
+   "11",
+   "25",
+   "14"
+  ],
+  "correct_index": 3,
+  "explanation": "Pelas relações de Girard, a + b + c = 6 e ab + ac + bc = 11. Como (a + b + c)² = a² + b² + c² + 2(ab + ac + bc), temos a² + b² + c² = 36 − 22 = 14. O valor 36 é apenas o quadrado da soma das raízes, sem descontar os produtos cruzados. O valor 25 desconta só uma vez ab + ac + bc (36 − 11), esquecendo o fator 2. O valor 11 é o próprio ab + ac + bc, confundido com a soma dos quadrados.",
+  "pt_hash": "eab235bbb3d954e9"
+ },
+ {
+  "id": "dc4d9849-9d0f-0cfc-9ca8-a7a7e7c6d0a2",
+  "root": "Álgebra",
+  "prompt": "Dado o polinômio P(x) = 3x² + 1x + 5, qual é o valor de P(5)?",
+  "options": [
+   "14",
+   "85",
+   "25",
+   "40"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: P(5) = 3·5² + 1·5 + 5 = 85. O valor correto é 85. Os demais valores vêm de erros comuns de raciocínio: 25 resulta de quem não elevou x ao quadrado no primeiro termo; 40 resulta de quem multiplicou o expoente pela base (x² = 2x); 14 resulta de quem somou os coeficientes ao valor de x. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "4904d237e9c10373"
+ },
+ {
+  "id": "dc62062d-6baa-e2c3-384f-62e235393312",
+  "root": "Álgebra",
+  "prompt": "Um serviço de entregas cobra uma taxa fixa de R$ 80 mais R$ 12 por pacote. Com um orçamento máximo de R$ 420, qual é o maior número inteiro de pacotes que pode ser enviado?",
+  "options": [
+   "340 pacotes",
+   "29 pacotes",
+   "35 pacotes",
+   "28 pacotes"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: 80 + 12x ≤ 420 → x ≤ 28,33 → maior inteiro: 28. O valor correto é 28 pacotes. Os demais valores vêm de erros comuns de raciocínio: 29 pacotes resulta de quem arredondou o resultado para cima, ultrapassando o orçamento; 35 pacotes resulta de quem dividiu o orçamento total pelo preço por pacote, sem descontar a taxa fixa (parte inteira); 340 pacotes resulta de quem descontou a taxa fixa mas não dividiu pelo preço por pacote. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "71666f96dbf2b77c"
+ },
+ {
+  "id": "de517fb2-fcc2-4412-b326-20cff28d3472",
+  "root": "Álgebra",
+  "prompt": "Um serviço de entregas cobra uma taxa fixa de R$ 80 mais R$ 20 por pacote. Com um orçamento máximo de R$ 362, qual é o maior número inteiro de pacotes que pode ser enviado?",
+  "options": [
+   "15 pacotes",
+   "282 pacotes",
+   "14 pacotes",
+   "18 pacotes"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: 80 + 20x ≤ 362 → x ≤ 14,10 → maior inteiro: 14. O valor correto é 14 pacotes. Os demais valores vêm de erros comuns de raciocínio: 15 pacotes resulta de quem arredondou o resultado para cima, ultrapassando o orçamento; 18 pacotes resulta de quem dividiu o orçamento total pelo preço por pacote, sem descontar a taxa fixa (parte inteira); 282 pacotes resulta de quem descontou a taxa fixa mas não dividiu pelo preço por pacote. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "dcc493a79f332609"
+ },
+ {
+  "id": "e15df1bb-beba-5ed2-340d-070d7c61cf5f",
+  "root": "Álgebra",
+  "prompt": "Dado o polinômio P(x) = 1x² + 6x + 7, qual é o valor de P(5)?",
+  "options": [
+   "42",
+   "62",
+   "47",
+   "19"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: P(5) = 1·5² + 6·5 + 7 = 62. O valor correto é 62. Os demais valores vêm de erros comuns de raciocínio: 42 resulta de quem não elevou x ao quadrado no primeiro termo; 47 resulta de quem multiplicou o expoente pela base (x² = 2x); 19 resulta de quem somou os coeficientes ao valor de x. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "abecf3667db7646c"
+ },
+ {
+  "id": "e1754ff6-29b0-1f36-7393-312b4eb94ea8",
+  "root": "Álgebra",
+  "prompt": "Um aplicativo de transporte cobra uma bandeirada fixa de R$ 10 mais R$ 3 por quilômetro rodado. Uma corrida custou R$ 64. Quantos quilômetros foram percorridos?",
+  "options": [
+   "18 km",
+   "54 km",
+   "4,92 km",
+   "21,33 km"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: 10 + 3·d = 64 → 3·d = 54 → d = 18 km. O valor correto é 18 km. Os demais valores vêm de erros comuns de raciocínio: 21,33 km resulta de quem dividiu o valor total pelo preço do km sem descontar a bandeirada; 54 km resulta de quem subtraiu a bandeirada, mas não dividiu pelo preço do quilômetro; 4,92 km resulta de quem somou a bandeirada ao preço do km e dividiu o total por essa soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "941b1140c5e42463"
+ },
+ {
+  "id": "e48f84b7-48fa-341b-563d-5741b89f812a",
+  "root": "Álgebra",
+  "prompt": "Em uma sessão de cinema foram vendidos 40 ingressos, entre inteiras (R$ 30) e meias-entradas (R$ 15), arrecadando R$ 975. Quantos ingressos do tipo inteira foram vendidos?",
+  "options": [
+   "25 ingressos",
+   "20 ingressos",
+   "32 ingressos",
+   "15 ingressos"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: x + y = 40 e 30x + 15y = 975. Substituindo y = 40 − x: 15x = 975 − 600 → x = 25 inteiras e y = 15 meias. O valor correto é 25 ingressos. Os demais valores vêm de erros comuns de raciocínio: 15 ingressos resulta de quem calculou a quantidade do outro tipo de ingresso; 20 ingressos resulta de quem supôs que metade dos ingressos era de cada tipo; 32 ingressos resulta de quem dividiu a arrecadação pelo preço da inteira, ignorando as meias. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "b207aaef6d4678b4"
+ },
+ {
+  "id": "e57ac9fc-c2b0-954b-064e-855514f40ed2",
+  "root": "Álgebra",
+  "prompt": "Para x = 7, qual é o valor de (x² − 5x + 6) / (x² − 4)?",
+  "options": [
+   "29/4",
+   "5/9",
+   "4/5",
+   "4/9"
+  ],
+  "correct_index": 3,
+  "explanation": "Fatorando: x² − 5x + 6 = (x − 2)(x − 3) e x² − 4 = (x − 2)(x + 2). Simplificando: (x − 3)/(x + 2) = 4/9 para x = 7. Conferência direta: 20/45 = 4/9. Por que as demais estão erradas: 4/5 cancela o fator comum, mas troca o fator (x + 2) por (x − 2) no denominador; 5/9 esquece o fator (x − 3) do numerador; 29/4 \"corta\" os termos x² do numerador e do denominador, o que é inválido numa soma.",
+  "pt_hash": "49e19c1e3f8222ce"
+ },
+ {
+  "id": "e648dac9-3de3-9893-5abe-3d00daef3ebc",
+  "root": "Álgebra",
+  "prompt": "Um serviço de entregas cobra uma taxa fixa de R$ 60 mais R$ 18 por pacote. Com um orçamento máximo de R$ 500, qual é o maior número inteiro de pacotes que pode ser enviado?",
+  "options": [
+   "440 pacotes",
+   "24 pacotes",
+   "27 pacotes",
+   "25 pacotes"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: 60 + 18x ≤ 500 → x ≤ 24,44 → maior inteiro: 24. O valor correto é 24 pacotes. Os demais valores vêm de erros comuns de raciocínio: 25 pacotes resulta de quem arredondou o resultado para cima, ultrapassando o orçamento; 27 pacotes resulta de quem dividiu o orçamento total pelo preço por pacote, sem descontar a taxa fixa (parte inteira); 440 pacotes resulta de quem descontou a taxa fixa mas não dividiu pelo preço por pacote. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "35d7192b89c7ea88"
+ },
+ {
+  "id": "ed1d5faa-08b9-e9ca-f584-89433cf1d47b",
+  "root": "Álgebra",
+  "prompt": "Em uma sessão de cinema foram vendidos 100 ingressos, entre inteiras (R$ 30) e meias-entradas (R$ 15), arrecadando R$ 1.875. Quantos ingressos do tipo meia-entrada foram vendidos?",
+  "options": [
+   "25 ingressos",
+   "62 ingressos",
+   "75 ingressos",
+   "50 ingressos"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: x + y = 100 e 30x + 15y = 1875. Substituindo y = 100 − x: 15x = 1875 − 1500 → x = 25 inteiras e y = 75 meias. O valor correto é 75 ingressos. Os demais valores vêm de erros comuns de raciocínio: 25 ingressos resulta de quem calculou a quantidade do outro tipo de ingresso; 50 ingressos resulta de quem supôs que metade dos ingressos era de cada tipo; 62 ingressos resulta de quem dividiu a arrecadação pelo preço da inteira, ignorando as meias. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "8206204701c8949e"
+ },
+ {
+  "id": "ee2e9c85-df87-0046-1c55-2d04128b8a85",
+  "root": "Álgebra",
+  "prompt": "Dividindo-se o polinômio x³ + 2x² − 5x − 6 por x + 3, a divisão é exata. Qual é o quociente?",
+  "options": [
+   "x² + x − 2",
+   "x² − x + 2",
+   "x² + 5x − 2",
+   "x² − x − 2"
+  ],
+  "correct_index": 3,
+  "explanation": "Com o dispositivo de Briot-Ruffini e raiz −3, os coeficientes 1, 2, −5 e −6 geram 1, 2 − 3 = −1, −5 + 3 = −2 e −6 + 6 = 0. O quociente é x² − x − 2 e o resto é zero. A expressão x² + x − 2 troca o sinal do segundo coeficiente. A expressão x² − x + 2 troca o sinal do último coeficiente. A expressão x² + 5x − 2 copia o −5 do dividendo com o sinal trocado, sem fazer a operação do dispositivo.",
+  "pt_hash": "da2c8e3a0c9a2df9"
+ },
+ {
+  "id": "ef828ab2-14e3-9b97-f84a-77c37bb587e6",
+  "root": "Álgebra",
+  "prompt": "Qual é o conjunto solução da inequação (x − 2)(x + 3) < 0, com x real?",
+  "options": [
+   "x < 2",
+   "−2 < x < 3",
+   "x < −3 ou x > 2",
+   "−3 < x < 2"
+  ],
+  "correct_index": 3,
+  "explanation": "O produto é negativo quando os fatores têm sinais contrários. As raízes são −3 e 2, e a parábola, com concavidade para cima, fica abaixo do eixo entre elas: −3 < x < 2. A resposta x < −3 ou x > 2 é o conjunto onde o produto é positivo. A resposta x < 2 considera só um dos fatores. A resposta −2 < x < 3 troca os sinais das raízes.",
+  "pt_hash": "a5f3a88482b7df2d"
+ },
+ {
+  "id": "f08a6dfc-2efd-9b44-c168-051ed05c0cdd",
+  "root": "Álgebra",
+  "prompt": "Em uma sessão de cinema foram vendidos 100 ingressos, entre inteiras (R$ 20) e meias-entradas (R$ 10), arrecadando R$ 1.700. Quantos ingressos do tipo inteira foram vendidos?",
+  "options": [
+   "50 ingressos",
+   "70 ingressos",
+   "30 ingressos",
+   "85 ingressos"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: x + y = 100 e 20x + 10y = 1700. Substituindo y = 100 − x: 10x = 1700 − 1000 → x = 70 inteiras e y = 30 meias. O valor correto é 70 ingressos. Os demais valores vêm de erros comuns de raciocínio: 30 ingressos resulta de quem calculou a quantidade do outro tipo de ingresso; 50 ingressos resulta de quem supôs que metade dos ingressos era de cada tipo; 85 ingressos resulta de quem dividiu a arrecadação pelo preço da inteira, ignorando as meias. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "17557bdc592c88dd"
+ },
+ {
+  "id": "f2e7f256-6a58-9d5b-f814-579e5c982f37",
+  "root": "Álgebra",
+  "prompt": "Quantos números inteiros x satisfazem a inequação x² - 5x − 14 < 0?",
+  "options": [
+   "7",
+   "9",
+   "8",
+   "10"
+  ],
+  "correct_index": 2,
+  "explanation": "As raízes são -2 e 7; a parábola é negativa entre elas, estritamente. Os inteiros são -1, 0, ..., 6: 8 valores. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 10 inclui as duas raízes (-2 e 7), mas a desigualdade é estrita; 7 conta de 0 a 6, esquecendo -1; 9 inclui o 7, que anula a expressão.",
+  "pt_hash": "6915a29c6be7a35d"
+ },
+ {
+  "id": "f498693a-9696-a68d-d168-8099285ce4bc",
+  "root": "Álgebra",
+  "prompt": "Um aplicativo de transporte cobra uma bandeirada fixa de R$ 5 mais R$ 2 por quilômetro rodado. Uma corrida custou R$ 41. Quantos quilômetros foram percorridos?",
+  "options": [
+   "20,50 km",
+   "36 km",
+   "18 km",
+   "5,86 km"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: 5 + 2·d = 41 → 2·d = 36 → d = 18 km. O valor correto é 18 km. Os demais valores vêm de erros comuns de raciocínio: 20,50 km resulta de quem dividiu o valor total pelo preço do km sem descontar a bandeirada; 36 km resulta de quem subtraiu a bandeirada, mas não dividiu pelo preço do quilômetro; 5,86 km resulta de quem somou a bandeirada ao preço do km e dividiu o total por essa soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "d60d6749e69eb71d"
+ },
+ {
+  "id": "f5441c7c-5d65-07c3-3dec-c506abd9ebe8",
+  "root": "Álgebra",
+  "prompt": "Dado o polinômio P(x) = 2x² + 2x + 4, qual é o valor de P(3)?",
+  "options": [
+   "16",
+   "28",
+   "22",
+   "11"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: P(3) = 2·3² + 2·3 + 4 = 28. O valor correto é 28. Os demais valores vêm de erros comuns de raciocínio: 16 resulta de quem não elevou x ao quadrado no primeiro termo; 22 resulta de quem multiplicou o expoente pela base (x² = 2x); 11 resulta de quem somou os coeficientes ao valor de x. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "c01cdee4188a176e"
+ },
+ {
+  "id": "f7231032-a6ae-f8af-68a7-cd82889ca769",
+  "root": "Álgebra",
+  "prompt": "Em uma sessão de cinema foram vendidos 40 ingressos, entre inteiras (R$ 30) e meias-entradas (R$ 15), arrecadando R$ 825. Quantos ingressos do tipo meia-entrada foram vendidos?",
+  "options": [
+   "15 ingressos",
+   "27 ingressos",
+   "20 ingressos",
+   "25 ingressos"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: x + y = 40 e 30x + 15y = 825. Substituindo y = 40 − x: 15x = 825 − 600 → x = 15 inteiras e y = 25 meias. O valor correto é 25 ingressos. Os demais valores vêm de erros comuns de raciocínio: 15 ingressos resulta de quem calculou a quantidade do outro tipo de ingresso; 20 ingressos resulta de quem supôs que metade dos ingressos era de cada tipo; 27 ingressos resulta de quem dividiu a arrecadação pelo preço da inteira, ignorando as meias. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "e3bc64b865e34890"
+ },
+ {
+  "id": "f80d1cf1-742b-ad9c-bc92-cb7baa93712c",
+  "root": "Álgebra",
+  "prompt": "Quantos números naturais satisfazem a inequação −3x + 4 ≥ −8? (considere 0 como número natural)",
+  "options": [
+   "4",
+   "5",
+   "3",
+   "6"
+  ],
+  "correct_index": 1,
+  "explanation": "Isolando: −3x ≥ −12. Ao dividir por −3, inverte-se o sentido: x ≤ 4. Os naturais são 0, 1, 2, 3 e 4: cinco valores. Por que as demais estão erradas: 4 esquece que o zero é natural e conta apenas 1, 2, 3 e 4; 6 erra a transposição do termo 4 (obtém −3x ≥ −15, x ≤ 5); 3 usa desigualdade estrita e ainda descarta o zero.",
+  "pt_hash": "18810714459b7783"
+ },
+ {
+  "id": "fc7f7b55-60ca-685c-61dc-228f3dc56140",
+  "root": "Álgebra",
+  "prompt": "Três maçãs e duas peras custam R$ 13,00; uma maçã e duas peras custam R$ 9,00. Qual é o preço de uma pera?",
+  "options": [
+   "R$ 2,00",
+   "R$ 6,50",
+   "R$ 3,50",
+   "R$ 4,50"
+  ],
+  "correct_index": 2,
+  "explanation": "Subtraindo as duas equações: (3m + 2p) − (m + 2p) = 13 − 9, então 2m = 4 e m = 2. Na segunda: 2 + 2p = 9, logo p = 3,50. Por que as demais estão erradas: R$ 2,00 é o preço de uma maçã, que aparece no passo intermediário; R$ 4,50 divide 9 por 2 sem descontar o preço da maçã; R$ 6,50 divide 13 por 2 ignorando que a compra também inclui maçãs.",
+  "pt_hash": "a24bb5df4fa9a744"
+ },
+ {
+  "id": "fdbee0f3-eb5f-ac63-c761-a6a26f7fbd18",
+  "root": "Álgebra",
+  "prompt": "Ana, Beto e Caio têm juntos 14 figurinhas. Ana tem 2 figurinhas a mais que Beto, e Caio tem o dobro da quantidade de Beto. Quantas figurinhas tem Caio?",
+  "options": [
+   "3 figurinhas",
+   "2 figurinhas",
+   "5 figurinhas",
+   "6 figurinhas"
+  ],
+  "correct_index": 3,
+  "explanation": "Com b figurinhas para Beto: Ana tem b + 2 e Caio tem 2b. A soma é (b + 2) + b + 2b = 4b + 2 = 14, então b = 3 e Caio tem 6. O valor 3 é a quantidade de Beto. O valor 5 é a de Ana. O valor 2 é apenas a diferença entre as quantidades de Ana e Beto.",
+  "pt_hash": "61c073b339c1a698"
+ },
+ {
+  "id": "fee00e2d-cb57-ca06-cbfa-736a4c044e90",
+  "root": "Álgebra",
+  "prompt": "Seja n um número real. Qual expressão representa corretamente “o dobro da soma de n com 5, diminuído de 3”?",
+  "options": [
+   "2(n + 5) − 3",
+   "2n + 5 − 3",
+   "2(n + 5) ÷ 3",
+   "2(n + 5 − 3)"
+  ],
+  "correct_index": 0,
+  "explanation": "“O dobro da soma de n com 5” é 2(n + 5), com a soma entre parênteses; “diminuído de 3” significa subtrair 3 ao final: 2(n + 5) − 3. Em 2n + 5 − 3 só o n é dobrado, e a soma deixa de ser multiplicada. Em 2(n + 5 − 3) a subtração de 3 entra no parêntese e é dobrada junto. Em 2(n + 5) ÷ 3 a palavra “diminuído” foi lida como divisão.",
+  "pt_hash": "ea0e2b823a860359"
+ },
+ {
+  "id": "fffad704-d8fe-4b15-f2f0-33e3884aa2fa",
+  "root": "Álgebra",
+  "prompt": "Um aplicativo de transporte cobra uma bandeirada fixa de R$ 10 mais R$ 2 por quilômetro rodado. Uma corrida custou R$ 40. Quantos quilômetros foram percorridos?",
+  "options": [
+   "3,33 km",
+   "20 km",
+   "30 km",
+   "15 km"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: 10 + 2·d = 40 → 2·d = 30 → d = 15 km. O valor correto é 15 km. Os demais valores vêm de erros comuns de raciocínio: 20 km resulta de quem dividiu o valor total pelo preço do km sem descontar a bandeirada; 30 km resulta de quem subtraiu a bandeirada, mas não dividiu pelo preço do quilômetro; 3,33 km resulta de quem somou a bandeirada ao preço do km e dividiu o total por essa soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "80fbdc8710bdcec9"
+ },
+ {
+  "id": "01af0a55-d39a-7bcd-c741-711f18761ad3",
+  "root": "Análise combinatória",
+  "prompt": "Quantos anagramas distintos podem ser formados com as letras da palavra ARARA?",
+  "options": [
+   "60",
+   "120",
+   "20",
+   "10"
+  ],
+  "correct_index": 3,
+  "explanation": "Há 5 letras, com A repetida 3 vezes e R repetida 2 vezes: 5!/(3!·2!) = 120/12 = 10. O valor 120 é 5!, que trataria as letras como todas diferentes; 20 divide apenas por 3! e esquece o fator 2! de R (5!/3! = 20, valor próprio de outra palavra); 60 divide só por 2!, esquecendo a repetição da letra B.",
+  "pt_hash": "6c88cbf037c4c30b"
+ },
+ {
+  "id": "1871aba2-454d-9daa-98f5-7415f7e2151d",
+  "root": "Análise combinatória",
+  "prompt": "Em uma competição com 8 atletas, quantas são as maneiras diferentes de distribuir as medalhas de ouro, prata e bronze?",
+  "options": [
+   "336",
+   "56",
+   "24",
+   "512"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: A(8,3) = 336. O valor correto é 336. Os demais valores vêm de erros comuns de raciocínio: 56 resulta de quem usou combinação, ignorando que a ordem importa; 512 resulta de quem permitiu repetição de pessoas nos cargos; 24 resulta de quem multiplicou n por k. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "afbadd8acba19e7e"
+ },
+ {
+  "id": "210a476e-c223-57b9-e496-0fe32ac81f0d",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 7 homens e 4 mulheres. De quantas maneiras distintas é possível formar uma comissão de 5 pessoas com pelo menos uma pessoa do segundo tipo (mulheres)?",
+  "options": [
+   "840",
+   "441",
+   "462",
+   "140"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Total sem restrição: C(11,5) = 462. Grupos sem mulheres: C(7,5) = 21. Com pelo menos um: 462 − 21 = 441. O valor correto é 441. Os demais valores vêm de erros comuns de raciocínio: 840 resulta de quem contou duas vezes os grupos com mais de uma pessoa do tipo exigido (escolheu uma e completou com as demais); 462 resulta de quem ignorou a restrição e contou todos os grupos possíveis; 140 resulta de quem contou apenas grupos com exatamente uma pessoa do tipo exigido. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "8e84739abe671285"
+ },
+ {
+  "id": "22cfa4d9-e5c3-77f2-1b24-6744a5142c3d",
+  "root": "Análise combinatória",
+  "prompt": "Um restaurante oferece 3 opções de entrada, 4 de prato principal e 2 de sobremesa. De quantas maneiras diferentes um cliente pode montar um menu completo, com uma opção de cada tipo?",
+  "options": [
+   "12",
+   "9",
+   "14",
+   "24"
+  ],
+  "correct_index": 3,
+  "explanation": "Pelo princípio multiplicativo, as escolhas independentes se multiplicam: 3 · 4 · 2 = 24 menus. O valor 9 soma as opções, o que contaria cada item isolado e não os menus. O valor 12 esquece a sobremesa. O valor 14 multiplica entradas por pratos, mas soma as sobremesas em vez de multiplicar.",
+  "pt_hash": "9a6bcad79994cd46"
+ },
+ {
+  "id": "22df1b3a-5841-a5fc-0fa9-c8a8aad6d8b9",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo de 7 pessoas, quantas comissões de 3 integrantes podem ser formadas?",
+  "options": [
+   "21",
+   "35",
+   "343",
+   "210"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: C(7,3) = 35. O valor correto é 35. Os demais valores vêm de erros comuns de raciocínio: 210 resulta de quem usou arranjo, contando a ordem dos integrantes; 21 resulta de quem multiplicou n por k; 343 resulta de quem permitiu repetição de pessoas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "f2f1e1b7d5aefb77"
+ },
+ {
+  "id": "2bdf582a-34c4-f348-aa14-bbc7dd7f9774",
+  "root": "Análise combinatória",
+  "prompt": "De um grupo com 6 homens e 5 mulheres, deve-se formar uma comissão de 4 pessoas com pelo menos 2 mulheres. De quantas maneiras isso pode ser feito?",
+  "options": [
+   "215",
+   "150",
+   "315",
+   "360"
+  ],
+  "correct_index": 0,
+  "explanation": "Total: C(11,4) = 330. Desconta-se nenhuma mulher: C(6,4) = 15 e exatamente uma mulher: 5·C(6,3) = 100. Resultado: 330 − 15 − 100 = 215. Por que as demais estão erradas: 315 desconta só o caso sem mulheres, mantendo o caso de exatamente uma; 360 escolhe 2 mulheres e completa livremente, contando várias comissões mais de uma vez; 150 conta apenas as comissões com exatamente 2 mulheres.",
+  "pt_hash": "2429ade4f8533272"
+ },
+ {
+  "id": "30ccde12-7f0e-9644-3a7d-b37dcd13d08f",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 8 homens e 3 mulheres. De quantas maneiras distintas é possível formar uma comissão de 4 pessoas com pelo menos uma pessoa do segundo tipo (mulheres)?",
+  "options": [
+   "330",
+   "168",
+   "260",
+   "360"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Total sem restrição: C(11,4) = 330. Grupos sem mulheres: C(8,4) = 70. Com pelo menos um: 330 − 70 = 260. O valor correto é 260. Os demais valores vêm de erros comuns de raciocínio: 360 resulta de quem contou duas vezes os grupos com mais de uma pessoa do tipo exigido (escolheu uma e completou com as demais); 330 resulta de quem ignorou a restrição e contou todos os grupos possíveis; 168 resulta de quem contou apenas grupos com exatamente uma pessoa do tipo exigido. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "f06386177140fcd9"
+ },
+ {
+  "id": "35806329-e7c7-9c5d-8303-8e10d52f9d87",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 5 homens e 5 mulheres. De quantas maneiras distintas é possível formar uma comissão de 4 pessoas com pelo menos uma pessoa do segundo tipo (mulheres)?",
+  "options": [
+   "50",
+   "205",
+   "420",
+   "210"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Total sem restrição: C(10,4) = 210. Grupos sem mulheres: C(5,4) = 5. Com pelo menos um: 210 − 5 = 205. O valor correto é 205. Os demais valores vêm de erros comuns de raciocínio: 420 resulta de quem contou duas vezes os grupos com mais de uma pessoa do tipo exigido (escolheu uma e completou com as demais); 210 resulta de quem ignorou a restrição e contou todos os grupos possíveis; 50 resulta de quem contou apenas grupos com exatamente uma pessoa do tipo exigido. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "88fb9bbe010ecc2a"
+ },
+ {
+  "id": "385d6815-ef65-f429-41cb-bd654a794fc6",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo de 6 pessoas, quantas comissões de 3 integrantes podem ser formadas?",
+  "options": [
+   "120",
+   "20",
+   "216",
+   "18"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: C(6,3) = 20. O valor correto é 20. Os demais valores vêm de erros comuns de raciocínio: 120 resulta de quem usou arranjo, contando a ordem dos integrantes; 18 resulta de quem multiplicou n por k; 216 resulta de quem permitiu repetição de pessoas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "4cd264c07c33ae5a"
+ },
+ {
+  "id": "4e441cbc-c411-5a80-f759-61e7d349d564",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 3 engenheiros e 2 arquitetos. De quantas maneiras distintas é possível formar uma equipe de projeto de 3 pessoas com pelo menos um arquiteto?",
+  "options": [
+   "12",
+   "9",
+   "10",
+   "6"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: total de equipes sem restrição: C(5,3) = 10. Equipes sem arquitetos (só engenheiros): C(3,3) = 1. Com pelo menos um arquiteto: 10 − 1 = 9. O valor correto é 9. Os demais valores vêm de erros comuns: 12 resulta de quem escolheu um arquiteto (2 modos) e completou com 2 das outras 4 pessoas, contando duas vezes as equipes com os dois arquitetos (2·C(4,2)); 10 resulta de quem ignorou a restrição; 6 resulta de quem contou só equipes com exatamente um arquiteto (2·C(3,2)).",
+  "pt_hash": "45b0d71fdd2f58ca"
+ },
+ {
+  "id": "55a684d9-bbfe-5da0-b0f7-947e8075d42c",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 8 professores de exatas e 5 professores de humanas. De quantas maneiras distintas é possível formar uma banca de avaliação de 4 pessoas com pelo menos uma pessoa do segundo tipo (professores de humanas)?",
+  "options": [
+   "715",
+   "280",
+   "1.100",
+   "645"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Total sem restrição: C(13,4) = 715. Grupos sem professores de humanas: C(8,4) = 70. Com pelo menos um: 715 − 70 = 645. O valor correto é 645. Os demais valores vêm de erros comuns de raciocínio: 1.100 resulta de quem contou duas vezes os grupos com mais de uma pessoa do tipo exigido (escolheu uma e completou com as demais); 715 resulta de quem ignorou a restrição e contou todos os grupos possíveis; 280 resulta de quem contou apenas grupos com exatamente uma pessoa do tipo exigido. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "fcb597369697b336"
+ },
+ {
+  "id": "55f404f4-4a68-2796-39c1-c56c50f1e899",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 6 homens e 2 mulheres. De quantas maneiras distintas é possível formar uma comissão de 3 pessoas com pelo menos uma pessoa do segundo tipo (mulheres)?",
+  "options": [
+   "42",
+   "36",
+   "56",
+   "30"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Total sem restrição: C(8,3) = 56. Grupos sem mulheres: C(6,3) = 20. Com pelo menos um: 56 − 20 = 36. O valor correto é 36. Os demais valores vêm de erros comuns de raciocínio: 42 resulta de quem contou duas vezes os grupos com mais de uma pessoa do tipo exigido (escolheu uma e completou com as demais); 56 resulta de quem ignorou a restrição e contou todos os grupos possíveis; 30 resulta de quem contou apenas grupos com exatamente uma pessoa do tipo exigido. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "8837ba2597f75804"
+ },
+ {
+  "id": "5c287363-6250-3e07-4742-dfa34d847b6a",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo de 10 pessoas, quantas comissões de 3 integrantes podem ser formadas?",
+  "options": [
+   "1.000",
+   "120",
+   "30",
+   "720"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: C(10,3) = 120. O valor correto é 120. Os demais valores vêm de erros comuns de raciocínio: 720 resulta de quem usou arranjo, contando a ordem dos integrantes; 30 resulta de quem multiplicou n por k; 1.000 resulta de quem permitiu repetição de pessoas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "718927b68f814823"
+ },
+ {
+  "id": "5e7149e7-28ab-9feb-1eca-10740bc49119",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 6 homens e 5 mulheres. De quantas maneiras distintas é possível formar uma comissão de 5 pessoas com pelo menos uma pessoa do segundo tipo (mulheres)?",
+  "options": [
+   "75",
+   "1.050",
+   "456",
+   "462"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Total sem restrição: C(11,5) = 462. Grupos sem mulheres: C(6,5) = 6. Com pelo menos um: 462 − 6 = 456. O valor correto é 456. Os demais valores vêm de erros comuns de raciocínio: 1.050 resulta de quem contou duas vezes os grupos com mais de uma pessoa do tipo exigido (escolheu uma e completou com as demais); 462 resulta de quem ignorou a restrição e contou todos os grupos possíveis; 75 resulta de quem contou apenas grupos com exatamente uma pessoa do tipo exigido. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "9ce8652c1196a3f4"
+ },
+ {
+  "id": "62316eba-9f1a-9fb7-c50f-4f1c84a55b40",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 6 homens e 4 mulheres. De quantas maneiras distintas é possível formar uma comissão de 4 pessoas com pelo menos uma pessoa do segundo tipo (mulheres)?",
+  "options": [
+   "210",
+   "336",
+   "80",
+   "195"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Total sem restrição: C(10,4) = 210. Grupos sem mulheres: C(6,4) = 15. Com pelo menos um: 210 − 15 = 195. O valor correto é 195. Os demais valores vêm de erros comuns de raciocínio: 336 resulta de quem contou duas vezes os grupos com mais de uma pessoa do tipo exigido (escolheu uma e completou com as demais); 210 resulta de quem ignorou a restrição e contou todos os grupos possíveis; 80 resulta de quem contou apenas grupos com exatamente uma pessoa do tipo exigido. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "508a5afd5fbc4a20"
+ },
+ {
+  "id": "64866239-d216-e5dd-c9ea-808361ff7f71",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 7 engenheiros e 4 arquitetos. De quantas maneiras distintas é possível formar uma equipe de projeto de 5 pessoas com pelo menos uma pessoa do segundo tipo (arquitetos)?",
+  "options": [
+   "441",
+   "140",
+   "462",
+   "840"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: Total sem restrição: C(11,5) = 462. Grupos sem arquitetos: C(7,5) = 21. Com pelo menos um: 462 − 21 = 441. O valor correto é 441. Os demais valores vêm de erros comuns de raciocínio: 840 resulta de quem contou duas vezes os grupos com mais de uma pessoa do tipo exigido (escolheu uma e completou com as demais); 462 resulta de quem ignorou a restrição e contou todos os grupos possíveis; 140 resulta de quem contou apenas grupos com exatamente uma pessoa do tipo exigido. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "584e21b45581ee5d"
+ },
+ {
+  "id": "67bbda3a-f3b0-0c0f-6224-59c2575af1af",
+  "root": "Análise combinatória",
+  "prompt": "Quantos números pares de 4 algarismos distintos existem?",
+  "options": [
+   "2.296",
+   "2.520",
+   "1.792",
+   "4.536"
+  ],
+  "correct_index": 0,
+  "explanation": "Caso último algarismo 0: restam 9·8·7 = 504 escolhas para os outros três. Caso último algarismo 2, 4, 6 ou 8 (4 opções): o primeiro não pode ser 0 nem o último, 8 opções; o segundo, 8; o terceiro, 7, dando 4·8·8·7 = 1.792. Total: 504 + 1.792 = 2.296. O valor 2.520 é 9·8·7·5, que ignora a restrição do primeiro algarismo não ser 0; 1.792 considera só os terminados em 2, 4, 6, 8; 4.536 conta todos os números de 4 algarismos distintos, pares ou ímpares.",
+  "pt_hash": "81e47a9ce2426c45"
+ },
+ {
+  "id": "6a237f81-24c3-0e4e-24ce-690491d81124",
+  "root": "Análise combinatória",
+  "prompt": "De quantas maneiras diferentes 6 pessoas podem formar uma fila?",
+  "options": [
+   "12",
+   "120",
+   "36",
+   "720"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: 6! = 720. O valor correto é 720. Os demais valores vêm de erros comuns de raciocínio: 36 resulta de quem elevou n ao quadrado em vez de calcular n!; 12 resulta de quem multiplicou n por 2; 120 resulta de quem calculou (n − 1)! em vez de n!. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "faefd66975423f23"
+ },
+ {
+  "id": "7eff39d0-9099-d041-3a04-cba10d69cb1f",
+  "root": "Análise combinatória",
+  "prompt": "Quantas senhas de 4 algarismos distintos podem ser formadas usando os algarismos de 0 a 9, sem nenhuma restrição de posição?",
+  "options": [
+   "3024",
+   "5040",
+   "10000",
+   "210"
+  ],
+  "correct_index": 1,
+  "explanation": "Sem repetição, há 10·9·8·7 = 5.040 arranjos. O valor 10000 permite repetir algarismos (10⁴). O valor 210 usa combinação C(10,4), ignorando a ordem. O valor 3024 é 9·8·7·6, que resulta de usar só os algarismos de 1 a 9, excluindo o zero de todas as posições, o que o enunciado não pede.",
+  "pt_hash": "b6f7c31deea9efd4"
+ },
+ {
+  "id": "8338a2c7-7eb1-1c51-736a-35812f2e6d9c",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 4 engenheiros e 4 arquitetos. De quantas maneiras distintas é possível formar uma equipe de projeto de 3 pessoas com pelo menos uma pessoa do segundo tipo (arquitetos)?",
+  "options": [
+   "56",
+   "84",
+   "52",
+   "24"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Total sem restrição: C(8,3) = 56. Grupos sem arquitetos: C(4,3) = 4. Com pelo menos um: 56 − 4 = 52. O valor correto é 52. Os demais valores vêm de erros comuns de raciocínio: 84 resulta de quem contou duas vezes os grupos com mais de uma pessoa do tipo exigido (escolheu uma e completou com as demais); 56 resulta de quem ignorou a restrição e contou todos os grupos possíveis; 24 resulta de quem contou apenas grupos com exatamente uma pessoa do tipo exigido. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "02913225b5503233"
+ },
+ {
+  "id": "852e85e3-7cf5-f2d9-dd3c-dfbc9c3c2e8e",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 7 professores de exatas e 2 professores de humanas. De quantas maneiras distintas é possível formar uma banca de avaliação de 4 pessoas com pelo menos uma pessoa do segundo tipo (professores de humanas)?",
+  "options": [
+   "126",
+   "91",
+   "112",
+   "70"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Total sem restrição: C(9,4) = 126. Grupos sem professores de humanas: C(7,4) = 35. Com pelo menos um: 126 − 35 = 91. O valor correto é 91. Os demais valores vêm de erros comuns de raciocínio: 112 resulta de quem contou duas vezes os grupos com mais de uma pessoa do tipo exigido (escolheu uma e completou com as demais); 126 resulta de quem ignorou a restrição e contou todos os grupos possíveis; 70 resulta de quem contou apenas grupos com exatamente uma pessoa do tipo exigido. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "5e6d45e6db5fb10e"
+ },
+ {
+  "id": "869903f9-6f03-f02a-65a3-f9449d8b553b",
+  "root": "Análise combinatória",
+  "prompt": "De quantas maneiras diferentes 5 pessoas podem formar uma fila?",
+  "options": [
+   "120",
+   "24",
+   "10",
+   "25"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: 5! = 120. O valor correto é 120. Os demais valores vêm de erros comuns de raciocínio: 25 resulta de quem elevou n ao quadrado em vez de calcular n!; 10 resulta de quem multiplicou n por 2; 24 resulta de quem calculou (n − 1)! em vez de n!. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "12aa6fd6c468371b"
+ },
+ {
+  "id": "903ce661-b08c-ac0d-cbd0-7cf5971a48eb",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 8 engenheiros e 5 arquitetos. De quantas maneiras distintas é possível formar uma equipe de projeto de 4 pessoas com pelo menos uma pessoa do segundo tipo (arquitetos)?",
+  "options": [
+   "1.100",
+   "645",
+   "280",
+   "715"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Total sem restrição: C(13,4) = 715. Grupos sem arquitetos: C(8,4) = 70. Com pelo menos um: 715 − 70 = 645. O valor correto é 645. Os demais valores vêm de erros comuns de raciocínio: 1.100 resulta de quem contou duas vezes os grupos com mais de uma pessoa do tipo exigido (escolheu uma e completou com as demais); 715 resulta de quem ignorou a restrição e contou todos os grupos possíveis; 280 resulta de quem contou apenas grupos com exatamente uma pessoa do tipo exigido. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "38667aa3290551f3"
+ },
+ {
+  "id": "93b65555-650f-d452-629b-93f3a383e5ff",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo de 7 pessoas, quantas comissões de 2 integrantes podem ser formadas?",
+  "options": [
+   "49",
+   "42",
+   "14",
+   "21"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: C(7,2) = 21. O valor correto é 21. Os demais valores vêm de erros comuns de raciocínio: 42 resulta de quem usou arranjo, contando a ordem dos integrantes; 14 resulta de quem multiplicou n por k; 49 resulta de quem permitiu repetição de pessoas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "e8e905a186247d49"
+ },
+ {
+  "id": "9cef68b1-20ac-17eb-4d86-5a567be4a6a4",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 5 engenheiros e 4 arquitetos. De quantas maneiras distintas é possível formar uma equipe de projeto de 4 pessoas com pelo menos uma pessoa do segundo tipo (arquitetos)?",
+  "options": [
+   "126",
+   "40",
+   "121",
+   "224"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Total sem restrição: C(9,4) = 126. Grupos sem arquitetos: C(5,4) = 5. Com pelo menos um: 126 − 5 = 121. O valor correto é 121. Os demais valores vêm de erros comuns de raciocínio: 224 resulta de quem contou duas vezes os grupos com mais de uma pessoa do tipo exigido (escolheu uma e completou com as demais); 126 resulta de quem ignorou a restrição e contou todos os grupos possíveis; 40 resulta de quem contou apenas grupos com exatamente uma pessoa do tipo exigido. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "b6ad2a96638c287b"
+ },
+ {
+  "id": "9e40b572-64b1-64ef-6572-3105d21294da",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 5 homens e 2 mulheres. De quantas maneiras distintas é possível formar uma comissão de 5 pessoas com pelo menos uma mulher?",
+  "options": [
+   "10",
+   "30",
+   "21",
+   "20"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: total de comissões sem restrição: C(7,5) = 21. Comissões sem mulheres (só homens): C(5,5) = 1. Com pelo menos uma mulher: 21 − 1 = 20. O valor correto é 20. Os demais valores vêm de erros comuns: 30 resulta de quem escolheu uma mulher (2 modos) e completou com 4 das outras 6 pessoas, contando duas vezes as comissões com as duas mulheres (2·C(6,4)); 21 resulta de quem ignorou a restrição; 10 resulta de quem contou só comissões com exatamente uma mulher (2·C(5,4)).",
+  "pt_hash": "f97cad7e01061327"
+ },
+ {
+  "id": "a23a08f6-39dd-03ef-cfd9-1459825fa9e8",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 7 homens e 2 mulheres. De quantas maneiras distintas é possível formar uma comissão de 4 pessoas com pelo menos uma pessoa do segundo tipo (mulheres)?",
+  "options": [
+   "70",
+   "126",
+   "112",
+   "91"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Total sem restrição: C(9,4) = 126. Grupos sem mulheres: C(7,4) = 35. Com pelo menos um: 126 − 35 = 91. O valor correto é 91. Os demais valores vêm de erros comuns de raciocínio: 112 resulta de quem contou duas vezes os grupos com mais de uma pessoa do tipo exigido (escolheu uma e completou com as demais); 126 resulta de quem ignorou a restrição e contou todos os grupos possíveis; 70 resulta de quem contou apenas grupos com exatamente uma pessoa do tipo exigido. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "9e93a6009c2b1fa5"
+ },
+ {
+  "id": "a52891a3-d18f-6bc0-d625-3ab19769347b",
+  "root": "Análise combinatória",
+  "prompt": "De quantas maneiras diferentes 4 pessoas podem formar uma fila?",
+  "options": [
+   "16",
+   "8",
+   "6",
+   "24"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: 4! = 24. O valor correto é 24. Os demais valores vêm de erros comuns de raciocínio: 16 resulta de quem elevou n ao quadrado em vez de calcular n!; 8 resulta de quem multiplicou n por 2; 6 resulta de quem calculou (n − 1)! em vez de n!. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "d65bd44b4be1f4d4"
+ },
+ {
+  "id": "a6926317-b4ed-674b-f3d7-13f161abfc92",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo de 6 pessoas, quantas comissões de 2 integrantes podem ser formadas?",
+  "options": [
+   "36",
+   "30",
+   "15",
+   "12"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: C(6,2) = 15. O valor correto é 15. Os demais valores vêm de erros comuns de raciocínio: 30 resulta de quem usou arranjo, contando a ordem dos integrantes; 12 resulta de quem multiplicou n por k; 36 resulta de quem permitiu repetição de pessoas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "8773236e4902ea30"
+ },
+ {
+  "id": "a8ebef7e-fa33-f800-b21f-83c5763091c7",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo de 8 pessoas, quantas comissões de 2 integrantes podem ser formadas?",
+  "options": [
+   "64",
+   "56",
+   "16",
+   "28"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: C(8,2) = 28. O valor correto é 28. Os demais valores vêm de erros comuns de raciocínio: 56 resulta de quem usou arranjo, contando a ordem dos integrantes; 16 resulta de quem multiplicou n por k; 64 resulta de quem permitiu repetição de pessoas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "c181e9c2c910b474"
+ },
+ {
+  "id": "aada527f-289a-c05d-55d2-5f9740df9b6b",
+  "root": "Análise combinatória",
+  "prompt": "Cinco pessoas formam uma fila. Duas delas, Rui e Sara, devem ficar sempre lado a lado. De quantas maneiras a fila pode ser formada?",
+  "options": [
+   "96",
+   "48",
+   "24",
+   "120"
+  ],
+  "correct_index": 1,
+  "explanation": "Tratando Rui e Sara como um bloco, restam 4 elementos para permutar: 4! = 24. Dentro do bloco, os dois podem trocar de lugar, 2 formas: 24 · 2 = 48. O valor 120 ignora a restrição. O valor 24 esquece a troca de posição dentro do bloco. O valor 96 multiplica por 4 em vez de 2, como se o bloco pudesse assumir mais arranjos internos.",
+  "pt_hash": "f60fb2033fd164b7"
+ },
+ {
+  "id": "ab3d4df1-edf2-aef4-7758-2bcf3be8d96a",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo de 8 pessoas, quantas comissões de 3 integrantes podem ser formadas?",
+  "options": [
+   "56",
+   "24",
+   "336",
+   "512"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: C(8,3) = 56. O valor correto é 56. Os demais valores vêm de erros comuns de raciocínio: 336 resulta de quem usou arranjo, contando a ordem dos integrantes; 24 resulta de quem multiplicou n por k; 512 resulta de quem permitiu repetição de pessoas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "cecfa1b0c1526eab"
+ },
+ {
+  "id": "af543412-bdd3-7c8c-2607-c25545194e7b",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 8 homens e 5 mulheres. De quantas maneiras distintas é possível formar uma comissão de 3 pessoas com pelo menos uma pessoa do segundo tipo (mulheres)?",
+  "options": [
+   "140",
+   "330",
+   "286",
+   "230"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Total sem restrição: C(13,3) = 286. Grupos sem mulheres: C(8,3) = 56. Com pelo menos um: 286 − 56 = 230. O valor correto é 230. Os demais valores vêm de erros comuns de raciocínio: 330 resulta de quem contou duas vezes os grupos com mais de uma pessoa do tipo exigido (escolheu uma e completou com as demais); 286 resulta de quem ignorou a restrição e contou todos os grupos possíveis; 140 resulta de quem contou apenas grupos com exatamente uma pessoa do tipo exigido. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "7efcf9d7fa4dc930"
+ },
+ {
+  "id": "d4c677c1-6c0e-3d30-d139-54fc08dd3891",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 5 professores de exatas e 4 professores de humanas. De quantas maneiras distintas é possível formar uma banca de avaliação de 3 pessoas com pelo menos uma pessoa do segundo tipo (professores de humanas)?",
+  "options": [
+   "112",
+   "74",
+   "40",
+   "84"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Total sem restrição: C(9,3) = 84. Grupos sem professores de humanas: C(5,3) = 10. Com pelo menos um: 84 − 10 = 74. O valor correto é 74. Os demais valores vêm de erros comuns de raciocínio: 112 resulta de quem contou duas vezes os grupos com mais de uma pessoa do tipo exigido (escolheu uma e completou com as demais); 84 resulta de quem ignorou a restrição e contou todos os grupos possíveis; 40 resulta de quem contou apenas grupos com exatamente uma pessoa do tipo exigido. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "92460b9ef141d4f5"
+ },
+ {
+  "id": "da31b809-3d04-29ab-9cd7-9291621796e5",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 5 engenheiros e 3 arquitetos. De quantas maneiras distintas é possível formar uma equipe de projeto de 5 pessoas com pelo menos uma pessoa do segundo tipo (arquitetos)?",
+  "options": [
+   "56",
+   "105",
+   "55",
+   "15"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Total sem restrição: C(8,5) = 56. Grupos sem arquitetos: C(5,5) = 1. Com pelo menos um: 56 − 1 = 55. O valor correto é 55. Os demais valores vêm de erros comuns de raciocínio: 105 resulta de quem contou duas vezes os grupos com mais de uma pessoa do tipo exigido (escolheu uma e completou com as demais); 56 resulta de quem ignorou a restrição e contou todos os grupos possíveis; 15 resulta de quem contou apenas grupos com exatamente uma pessoa do tipo exigido. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "ab870d41b2a65077"
+ },
+ {
+  "id": "da67eb33-f184-49f4-57e0-b572e4ae37f0",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 5 homens e 4 mulheres. De quantas maneiras distintas é possível formar uma comissão de 3 pessoas com pelo menos uma pessoa do segundo tipo (mulheres)?",
+  "options": [
+   "112",
+   "74",
+   "84",
+   "40"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Total sem restrição: C(9,3) = 84. Grupos sem mulheres: C(5,3) = 10. Com pelo menos um: 84 − 10 = 74. O valor correto é 74. Os demais valores vêm de erros comuns de raciocínio: 112 resulta de quem contou duas vezes os grupos com mais de uma pessoa do tipo exigido (escolheu uma e completou com as demais); 84 resulta de quem ignorou a restrição e contou todos os grupos possíveis; 40 resulta de quem contou apenas grupos com exatamente uma pessoa do tipo exigido. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "4db3d55e2c278510"
+ },
+ {
+  "id": "daf92dd6-c22d-7ac7-5808-ef8821ac1768",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 8 engenheiros e 3 arquitetos. De quantas maneiras distintas é possível formar uma equipe de projeto de 3 pessoas com pelo menos uma pessoa do segundo tipo (arquitetos)?",
+  "options": [
+   "109",
+   "84",
+   "165",
+   "135"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: Total sem restrição: C(11,3) = 165. Grupos sem arquitetos: C(8,3) = 56. Com pelo menos um: 165 − 56 = 109. O valor correto é 109. Os demais valores vêm de erros comuns de raciocínio: 135 resulta de quem contou duas vezes os grupos com mais de uma pessoa do tipo exigido (escolheu uma e completou com as demais); 165 resulta de quem ignorou a restrição e contou todos os grupos possíveis; 84 resulta de quem contou apenas grupos com exatamente uma pessoa do tipo exigido. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "4239c0c2604a0249"
+ },
+ {
+  "id": "df8377dd-3b43-1021-7304-816047e66de2",
+  "root": "Análise combinatória",
+  "prompt": "De quantas maneiras é possível distribuir 10 balas idênticas entre 4 crianças, de modo que cada criança receba pelo menos 1 bala?",
+  "options": [
+   "210",
+   "286",
+   "84",
+   "120"
+  ],
+  "correct_index": 2,
+  "explanation": "Dando 1 bala a cada criança, restam 6 balas para distribuir livremente entre 4 crianças: o número de soluções inteiras não negativas de a+b+c+d = 6 é C(9,3) = 84. O valor 120 é C(10,3), que corresponde a distribuir 7 balas livremente (contagem errada do que sobra). O valor 210 é C(10,4), obtido ao trocar o papel de balas e separadores. O valor 286 é C(13,3), a resposta para distribuir as 10 balas permitindo que alguma criança fique sem nenhuma.",
+  "pt_hash": "9bb796ec297198eb"
+ },
+ {
+  "id": "e173d68e-2a12-aedf-26b4-df16bfa1f8a0",
+  "root": "Análise combinatória",
+  "prompt": "Em um clube com 10 candidatos, quantas são as formas de escolher um presidente e um vice-presidente (cargos distintos)?",
+  "options": [
+   "100",
+   "45",
+   "90",
+   "20"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: A(10,2) = 90. O valor correto é 90. Os demais valores vêm de erros comuns de raciocínio: 45 resulta de quem usou combinação, ignorando que a ordem importa; 100 resulta de quem permitiu repetição de pessoas nos cargos; 20 resulta de quem multiplicou n por k. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "5f0f0a78a79a5fc4"
+ },
+ {
+  "id": "e33b03b9-c8b8-bc64-2bd9-f4cd58e086aa",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 7 homens e 3 mulheres. De quantas maneiras distintas é possível formar uma comissão de 3 pessoas com pelo menos uma pessoa do segundo tipo (mulheres)?",
+  "options": [
+   "63",
+   "85",
+   "108",
+   "120"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Total sem restrição: C(10,3) = 120. Grupos sem mulheres: C(7,3) = 35. Com pelo menos um: 120 − 35 = 85. O valor correto é 85. Os demais valores vêm de erros comuns de raciocínio: 108 resulta de quem contou duas vezes os grupos com mais de uma pessoa do tipo exigido (escolheu uma e completou com as demais); 120 resulta de quem ignorou a restrição e contou todos os grupos possíveis; 63 resulta de quem contou apenas grupos com exatamente uma pessoa do tipo exigido. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "3ed006d0767a1231"
+ },
+ {
+  "id": "f3f1f3d6-ab55-4d89-e06b-e8bb5f74a78a",
+  "root": "Análise combinatória",
+  "prompt": "Quantos anagramas distintos tem a palavra CARRO?",
+  "options": [
+   "60",
+   "24",
+   "30",
+   "120"
+  ],
+  "correct_index": 0,
+  "explanation": "São 5 letras com a letra R repetida 2 vezes. Número de anagramas: 5!/2! = 120/2 = 60. Por que as demais estão erradas: 120 trata as duas letras R como distinguíveis, contando permutações repetidas; 30 divide por 2 duas vezes, descontando a repetição em excesso; 24 permuta só 4 posições, desconsiderando uma das letras.",
+  "pt_hash": "9234bf1dcc8d996a"
+ },
+ {
+  "id": "f6952c2b-e45f-0b5e-b797-b96e0aa26149",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo de 10 pessoas, quantas comissões de 2 integrantes podem ser formadas?",
+  "options": [
+   "90",
+   "45",
+   "20",
+   "100"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: C(10,2) = 45. O valor correto é 45. Os demais valores vêm de erros comuns de raciocínio: 90 resulta de quem usou arranjo, contando a ordem dos integrantes; 20 resulta de quem multiplicou n por k; 100 resulta de quem permitiu repetição de pessoas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "33e77b5af1fa560b"
+ },
+ {
+  "id": "f822375c-de5a-3731-c927-d232f035275d",
+  "root": "Análise combinatória",
+  "prompt": "Em um grupo há 6 engenheiros e 5 arquitetos. De quantas maneiras distintas é possível formar uma equipe de projeto de 3 pessoas com pelo menos uma pessoa do segundo tipo (arquitetos)?",
+  "options": [
+   "165",
+   "225",
+   "145",
+   "75"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Total sem restrição: C(11,3) = 165. Grupos sem arquitetos: C(6,3) = 20. Com pelo menos um: 165 − 20 = 145. O valor correto é 145. Os demais valores vêm de erros comuns de raciocínio: 225 resulta de quem contou duas vezes os grupos com mais de uma pessoa do tipo exigido (escolheu uma e completou com as demais); 165 resulta de quem ignorou a restrição e contou todos os grupos possíveis; 75 resulta de quem contou apenas grupos com exatamente uma pessoa do tipo exigido. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "793d3276c745bcc8"
+ },
+ {
+  "id": "03743b69-555d-6728-e1fe-583ca7ffc034",
+  "root": "Análise combinatória e probabilidade",
+  "prompt": "Quantas senhas de 3 dígitos distintos podem ser formadas usando os algarismos de 0 a 9, sendo permitido iniciar com zero?",
+  "options": [
+   "120 senhas",
+   "720 senhas",
+   "504 senhas",
+   "1000 senhas"
+  ],
+  "correct_index": 1,
+  "explanation": "A ordem importa e não há repetição: 10 escolhas para o 1º dígito, 9 para o 2º e 8 para o 3º, ou seja, 10·9·8 = 720. Por que as demais estão erradas: 1000 permitiria repetir dígitos (10·10·10); 504 é 9·8·7, que supõe indevidamente que o 1º dígito não pode ser zero e ainda reduz as demais posições; 120 é C(10,3), combinação que ignora que a ordem dos dígitos forma senhas diferentes.",
+  "pt_hash": "bfaffa5c8f6ec05a"
+ },
+ {
+  "id": "1b42739e-eed3-dc1a-491f-98687455f8fa",
+  "root": "Análise combinatória e probabilidade",
+  "prompt": "De um grupo de 9 pessoas, devem ser escolhidas 2 para ocupar os cargos de presidente e vice-presidente, cada pessoa em um cargo. De quantas maneiras isso pode ser feito?",
+  "options": [
+   "36",
+   "81",
+   "72",
+   "45"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Cada pessoa ocupa um cargo diferente, logo a ordem importa: A(9,2) = 72. O valor correto é 72. Os demais valores vêm de erros comuns de raciocínio: 36 resulta de quem contou combinações (ordem irrelevante), mas cargos diferentes tornam a ordem relevante; 81 resulta de quem permitiu repetir a mesma pessoa em mais de uma vaga; 45 resulta de quem usou combinação com repetição, que permite escolher a mesma pessoa mais de uma vez. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "010118d1bd713195"
+ },
+ {
+  "id": "49c0be57-c06f-3742-fc8f-66bc90d9dab9",
+  "root": "Análise combinatória e probabilidade",
+  "prompt": "De um grupo de 5 homens e 3 mulheres, deseja-se formar uma comissão de 3 pessoas que tenha pelo menos 1 mulher. Quantas comissões distintas são possíveis?",
+  "options": [
+   "46 comissões",
+   "56 comissões",
+   "63 comissões",
+   "30 comissões"
+  ],
+  "correct_index": 0,
+  "explanation": "Pelo complementar: total C(8,3) = 56, menos as comissões sem mulher C(5,3) = 10, resultando em 46. Por que as demais estão erradas: 56 é o total de comissões sem a restrição; 63 vem de escolher uma mulher (3 modos) e depois 2 quaisquer entre as 7 restantes, C(7,2) = 21, contando repetidamente as comissões com mais de uma mulher; 30 conta apenas comissões com exatamente uma mulher, 3·C(5,2), esquecendo as com duas ou três.",
+  "pt_hash": "4bec6615f31822c0"
+ }
+]

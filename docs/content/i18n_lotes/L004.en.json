@@ -1,0 +1,1002 @@
+{
+ "5e54489d-6294-9d0d-7167-c952b0baac3d": {
+  "prompt": "From a group of 9 people, a committee of 2 members must be formed, all with the same role. How many distinct committees are possible?",
+  "options": [
+   "45",
+   "81",
+   "36",
+   "72"
+  ],
+  "explanation": "Solution: Everyone has the same role, so the order of selection does not matter: C(9,2) = 36. The correct value is 36. The other values come from common reasoning errors: 72 comes from counting arrangements (order matters), but all members have the same role; 81 comes from allowing the same person to fill more than one seat; 45 comes from using combination with repetition, which allows choosing the same person more than once. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "774aa638-f941-58c3-157e-0e3f0b2fc0eb": {
+  "prompt": "An urn contains 4 red balls and 6 blue balls. Two balls are drawn at random, one after the other, without replacement. What is the probability that both have the same color?",
+  "options": [
+   "2/5",
+   "8/15",
+   "7/15",
+   "13/25"
+  ],
+  "explanation": "Favorable cases: two red C(4,2) = 6 plus two blue C(6,2) = 15, total 21. Possible cases: C(10,2) = 45. Probability 21/45 = 7/15. Why the others are wrong: 8/15 is the probability of different colors, the complement; 13/25 (0.52) would be the result with replacement, 0.4² + 0.6², but here there is no replacement; 2/5 is only the chance that the first ball is red, which does not answer the question."
+ },
+ "85565075-91e5-2147-0d7e-0372d1d9dfd9": {
+  "prompt": "From a group of 6 people, 3 must be chosen to fill the positions of president, secretary, and treasurer, each person in one position. In how many ways can this be done?",
+  "options": [
+   "56",
+   "20",
+   "216",
+   "120"
+  ],
+  "explanation": "Solution: Each person fills a different position, so order matters: A(6,3) = 120. The correct value is 120. The other values come from common reasoning errors: 20 comes from counting combinations (order irrelevant), but different positions make order relevant; 216 comes from allowing the same person to fill more than one seat; 56 comes from using combination with repetition, which allows choosing the same person more than once. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "9bfd61f8-d08f-4d79-48a8-c515ab2f96ec": {
+  "prompt": "From a group of 8 people, a committee of 3 members must be formed, all with the same role. How many distinct committees are possible?",
+  "options": [
+   "512",
+   "56",
+   "120",
+   "336"
+  ],
+  "explanation": "Solution: Everyone has the same role, so the order of selection does not matter: C(8,3) = 56. The correct value is 56. The other values come from common reasoning errors: 336 comes from counting arrangements (order matters), but all members have the same role; 512 comes from allowing the same person to fill more than one seat; 120 comes from using combination with repetition, which allows choosing the same person more than once. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "a4ad0ff9-ff46-959b-cf38-4404fa4d3d96": {
+  "prompt": "In how many ways can 5 distinct people form a line so that two of them, Ana and Bia, always stand side by side (in either order)?",
+  "options": [
+   "48 ways",
+   "24 ways",
+   "120 ways",
+   "96 ways"
+  ],
+  "explanation": "Treating Ana and Bia as a block: 4! = 24 lines, times 2 internal orders = 48. Always check the unit and the interpretation of the problem statement before choosing. Why the others are wrong: 120 ways is 5!, without the restriction; 24 ways forgets the swap of order between Ana and Bia; 96 ways counts 4!·4, getting the number of internal orders wrong."
+ },
+ "06e03e2b-d698-052a-70d2-5d350d271e4e": {
+  "prompt": "The Code of Hammurabi, written in Babylon around 1750 BCE, provides for penalties such as \"an eye for an eye, a tooth for a tooth.\" However, penalties varied according to social position: if the aggressor injured a free man, he was punished in the same way, but if he injured an enslaved person, he paid compensation to the owner. This indicates that the Code",
+  "options": [
+   "prohibited physical penalties, replacing them with fines of equal value, whatever the offense committed",
+   "established full equality before the law, with no distinction of social class or legal status",
+   "recognized law as a limit on vengeance, but maintained inequalities between social groups before justice",
+   "was a list of religious rules, with no practical application in the courts of Babylon"
+  ],
+  "explanation": "The law of talion (lex talionis) limited retaliation to the proportion of the offense, but penalties varied according to the status of the people involved, which reveals a hierarchical society. There was no equality before the law. Physical punishments were provided for, and fines were not the same for everyone. The text was applied by judges, in addition to having symbolic and religious value, and it was not limited to a list of ritual rules."
+ },
+ "8b8b29cf-8341-7791-c5fe-bd3053f72334": {
+  "prompt": "In the Roman Republic, the struggle between patricians and plebeians resulted in achievements such as the tribunate of the plebs, whose members could veto decisions of magistrates, and the writing of the Laws of the Twelve Tables, around 450 BCE. These events reveal that",
+  "options": [
+   "the patricians abolished debt slavery and recognized the political and economic equality of the inhabitants",
+   "the Senate lost its powers, which came to be exercised by a king elected by the plebeians",
+   "pressure from the plebeians broadened political participation and gave predictability to the laws, which had previously been interpreted by the patricians",
+   "the laws were kept secret, so as to allow the patrician magistrates to interpret the law as they wished"
+  ],
+  "explanation": "Writing down the laws limited the arbitrariness of the patrician magistrates, who had previously interpreted unwritten customs, and the tribunate allowed the plebs to protect their interests. There was no full equality: slavery persisted, and debt slavery was only limited later. The Senate remained powerful, and Rome had no king during the Republic. And making the laws public was precisely a plebeian achievement."
+ },
+ "b0b50acd-0ffd-e07a-eec3-194c635361d8": {
+  "prompt": "In fifth-century BCE Athens, all citizens could take part in the Assembly (Ekklesía) and vote on the city's decisions. However, only free men born to an Athenian father and mother were considered citizens. This means that Athenian democracy was",
+  "options": [
+   "direct, but restricted to a minority, since it excluded women, foreigners, and enslaved people from political participation",
+   "hereditary, since offices were passed down through aristocratic families, without any popular participation",
+   "universal, since the city's inhabitants, including enslaved people and foreigners, had the right to vote",
+   "representative, since citizens elected deputies to decide on their behalf on the city's affairs"
+  ],
+  "explanation": "Athenian democracy was direct, since citizens decided in person in the Assembly, but citizenship was limited: women, metics (foreigners), and enslaved people did not vote. It was not a representative regime, in which deputies are elected. It was not universal. And, although there were influential aristocrats, many offices were filled by lot and the Assembly was open to all citizens."
+ },
+ "cbc5d778-3309-8225-ddea-85b6625d748f": {
+  "prompt": "In fifth-century BCE Athenian democracy, who could participate directly in the decisions of the Assembly (Ecclesia)?",
+  "options": [
+   "Adult men born to Athenian parents, that is, the citizens, excluding women, foreigners, and enslaved people",
+   "All the inhabitants of the city, including women, resident foreigners, and enslaved people, with equal votes",
+   "Representatives elected by region, who voted on behalf of the population in a permanent assembly",
+   "Only large landowners, who formed the aristocracy and inherited the right to decide"
+  ],
+  "explanation": "Athenian democracy was direct, but restricted: only adult men born to Athenian parents had the right to vote in the Ecclesia. Women, foreigners (metics), and enslaved people were left out, which dispels the idea of universal participation. Power was not limited to aristocratic landowners, since earlier reforms broadened citizenship, and there were no representatives elected by region, since citizens decided in person."
+ },
+ "dd1c43e8-c9d2-6bb9-ca5d-aabf4b9602c3": {
+  "prompt": "Throughout the first and second centuries CE, Rome's territorial expansion slowed, and the supply of prisoners of war, who fueled slave labor, was reduced. At the same time, large estates began to be worked by coloni, peasants bound to the land by debts and obligations. This transformation helps explain",
+  "options": [
+   "the crisis of the slave system and the gradual shift to labor relations that anticipate medieval serfdom",
+   "the expansion of Roman conquests, which resulted in a growing supply of enslaved people and the expansion of the latifundium",
+   "the end of the latifundium, which was replaced by small properties of free peasants, owners of their means of production",
+   "the strengthening of trade with the provinces, which required replacing the countryside with work in the cities"
+  ],
+  "explanation": "Without new conquests, the price of enslaved people rose, and landowners began leasing land to coloni, who paid part of the harvest and had their freedom of movement reduced, which foreshadows feudal serfdom. The end of the conquests contradicts the hypothesis of expansion. The latifundium did not disappear, and the economy became more rural, rather than concentrating in the cities."
+ },
+ "ef7eae23-7a57-8b0d-5576-250c82feeb2a": {
+  "prompt": "'In our city, everyone takes part in the decisions in the assembly, and the laws apply equally to all citizens.' (text written for this question)\nThe statement refers to Athenian democracy. Considering its historical limits, it is correct to say that this democracy",
+  "options": [
+   "was representative and guaranteed universal suffrage to all adult inhabitants of the city",
+   "extended citizenship to enslaved people, who voted on equal terms with property owners",
+   "was direct, but excluded women, foreigners, and enslaved people from citizenship",
+   "dispensed with assemblies, since decisions were made by a single hereditary monarch"
+  ],
+  "explanation": "In Athens, citizens voted directly in the assembly, but citizenship was a privilege of adult men born to Athenian parents; women, foreigners, and enslaved people were left out. Therefore it was neither representative nor universal, was not based on a hereditary monarch, and did not include enslaved people, who had no political rights."
+ },
+ "f7460431-b229-8b08-147d-c8ecefe64bdd": {
+  "prompt": "After the Persian Wars (490-479 BCE), in which the Greek city-states defeated the Persians, Athens led the Delian League, an alliance that collected contributions for the common defense. Over time, Athens began using the League's treasury for its own benefit and preventing allies from leaving it. This development shows",
+  "options": [
+   "the victory of Persia, which managed to keep control over the Greek city-states and collect tribute from all of them",
+   "the definitive political unification of all of Greece, which came to form a single state under Spartan leadership",
+   "the transformation of a defensive alliance into an instrument of the imperialism of Athens, rival of Sparta",
+   "the end of democracy in Athens, replaced by a hereditary monarchy supported by the allied cities"
+  ],
+  "explanation": "The Delian League, created to protect the city-states against new Persian invasions, gradually became an empire commanded by Athens, which collected tribute and punished defections. This domination strengthened the rivalry with Sparta and the Peloponnesian League, and led to the Peloponnesian War (431-404 BCE). Greece was not unified at this time. The Persians were defeated. And Athens kept its democracy, which reached its peak under Pericles."
+ },
+ "1ea7a09d-39a4-82a3-5334-d88257780cd3": {
+  "prompt": "The Pampulha complex, in Belo Horizonte, designed by Oscar Niemeyer in the 1940s, is seen as a landmark of Brazilian modern architecture. Which characteristic contributes to this reading?",
+  "options": [
+   "A return to neoclassical eclecticism, with facades of Ionic columns and stucco ornamentation inspired by European palaces",
+   "Curved forms in reinforced concrete, such as the vault of the church, in dialogue with Portinari's tile panels and Burle Marx's landscaping",
+   "Use of rammed earth (taipa de pilão) and a hipped roof, in direct reference to the bandeirista house of earlier centuries",
+   "Exposed imported metal structure, unrelated to the visual arts, to mark the neutrality of the work"
+  ],
+  "explanation": "Pampulha unites architecture, visual arts, and landscaping and explores the plastic freedom of reinforced concrete, which makes it a landmark of modernism. Neoclassicism and eclecticism came earlier and are opposed to this proposal. The imported metal structure does not define the complex, which values integration with the arts. Rammed earth is a colonial technique and does not appear in the work."
+ },
+ "3d54469a-ac80-113b-1119-29e1ed316799": {
+  "prompt": "The craft of the baianas de acarajé (acarajé vendors of Bahia) is recognized in Brazil as intangible cultural heritage. What is the reason for this type of recognition?",
+  "options": [
+   "To prevent changes to the recipe, prohibiting any variation by new cooks and vendors",
+   "To protect a traditional knowledge passed down between generations and tied to the identity of a community",
+   "To preserve the building where the dish is sold, for the architectural value of its walls and roofs",
+   "To ensure that the recipe is patented by a company, with exclusive sales rights across the country"
+  ],
+  "explanation": "Intangible heritage includes knowledge, crafts, and celebrations; the registry recognizes and supports the continuity of the baianas' knowledge, tied to religiosity and Afro-Brazilian culture. It is not about listing a building (tombamento), patenting a recipe, or freezing the practice, since living traditions change."
+ },
+ "5ea889af-06ab-ab8d-20e1-0c6648608dbc": {
+  "prompt": "Tombamento (heritage listing) is a legal instrument for the protection of cultural heritage. In general, it applies to",
+  "options": [
+   "philosophical ideas and personal beliefs, which can be recorded in books by any citizen",
+   "mass-produced industrial products, chosen for their popularity in the retail market",
+   "songs and dances passed down orally, which exist only during performances",
+   "tangible assets of historical, artistic, or landscape value, such as buildings and urban ensembles"
+  ],
+  "explanation": "Tombamento protects tangible assets, movable or immovable, of historical, artistic, or landscape relevance, such as mansions, historic centers, and collections. Knowledge and celebrations are protected by another instrument, the registry of intangible heritage. Personal ideas and mass-produced goods do not fall under tombamento."
+ },
+ "96262ea4-70c7-41ed-f869-3f9b8ca1f228": {
+  "prompt": "In the restoration of a historic building, restoration theory recommends that the rebuilt parts be distinguishable from the original and reversible. What is the justification?",
+  "options": [
+   "To highlight the restorer's creation, who should impart a contemporary style and take precedence over the original",
+   "To avoid historical falsification and allow the intervention to be removed without damage to the original",
+   "To preserve the original appearance of the building, so that no one can identify what was redone",
+   "To ensure definitive structural stability, with materials that fuse with the original and cannot be removed"
+  ],
+  "explanation": "Distinguishing what is old from what is new avoids misleading the public about the authenticity of the asset (historical falsification), and reversibility allows the intervention to be redone or removed without loss of the original. Camouflaging what was redone is precisely what the principle rejects; imposing the restorer's style overrides the asset that should be preserved; and materials that fuse with the original and cannot be removed contradict reversibility."
+ },
+ "9c9fc4a4-168f-734e-0ba6-974ae5af019f": {
+  "prompt": "In Brazil, the main purpose of the tombamento (heritage listing) of a cultural asset is",
+  "options": [
+   "to freeze the market value of the asset to prevent speculation.",
+   "to prohibit any visitation to the asset in order to ensure its conservation.",
+   "to mandatorily transfer ownership of the asset to the government.",
+   "to prevent the destruction or alteration of the character of the asset, preserving its value."
+  ],
+  "explanation": "Answer key A: tombamento protects assets of historical, artistic, or cultural value; the owner keeps possession. Why the others are wrong: B) tombamento does not transfer ownership. C) it does not prohibit visitation; it restricts alterations. D) the purpose is preservation, not price control."
+ },
+ "d252210c-d6c4-c5c4-e811-b0c6e7c525cf": {
+  "prompt": "According to the definition of museum adopted by the International Council of Museums (ICOM), which set of functions best describes the role of these institutions?",
+  "options": [
+   "To value only the scholarly output of past eras, taken as a standard of quality, with no room for popular expressions",
+   "To conserve, research, and communicate heritage, with educational and access initiatives, in service of society and its development",
+   "To collect and display objects of aesthetic value for contemplation, without research or educational activities, since their function ends with the exhibition",
+   "To keep collections in closed storage, restricting public access, since the museum's central function would be to avoid wear on the pieces"
+  ],
+  "explanation": "Museums conserve, research, and communicate heritage to the public, with educational and access activities, in service of society. Keeping collections closed contradicts the function of communication and access. Collecting and displaying without research or education reduces the museum to exhibition and ignores central functions. Valuing only the scholarly output of the past ignores the diversity of cultural expressions, which contemporary museums seek to represent."
+ },
+ "ec187d5d-1ac6-bbb0-2cb1-378a3342d845": {
+  "prompt": "The Plano Piloto (Pilot Plan) of Brasília, conceived by Lúcio Costa, is known for its urban organization. Which option correctly describes this organization?",
+  "options": [
+   "Two axes that cross, one with the residential superblocks and the other with the administrative buildings and monuments",
+   "A network of narrow, irregular streets around a central square with a mother church, as in colonial towns",
+   "Garden neighborhoods isolated and linked by avenues to a private commercial center, with no public spaces for social life",
+   "Concentric rings around a port, with spontaneous settlement of the hillsides and radial access roads"
+  ],
+  "explanation": "The correct option describes the crossing of the Eixo Rodoviário-Residencial (the Road-Residential Axis), with the superblocks, and the Eixo Monumental (the Monumental Axis), with the Esplanada dos Ministérios (Ministries Esplanade). The first incorrect option describes the organic colonial layout, the opposite of the rational modernist plan. The second recalls port cities of spontaneous growth, without prior planning. The third confuses it with private subdivisions, whereas Brasília was conceived with ample public spaces and green areas."
+ },
+ "ef4d736e-1fb6-3c97-2282-26312f8836a6": {
+  "prompt": "The building of the Museu de Arte de São Paulo (MASP), on Avenida Paulista, designed by Lina Bo Bardi, is remembered for its structural solution. What is it?",
+  "options": [
+   "A continuous colonnade on all four facades, with regular pilotis supporting the slab of the exhibition floor",
+   "A lightweight geodesic dome resting on a metal ring, which dispenses with interior pillars and covers the entire plaza",
+   "A sequence of exposed-brick arches, which distribute the building's weight onto stone walls in the basement",
+   "A main body suspended by two prestressed concrete portals, leaving a free span of about 74 meters"
+  ],
+  "explanation": "MASP has its main volume raised by side portals, with a free span of about 74 m that preserves the view of Trianon and opens public space beneath the building. A colonnade of pilotis would be a common modernist solution, but it is not MASP's. The geodesic dome and the brick arches do not correspond to the design, which was made in concrete and glass."
+ },
+ "09e59bb9-b6dc-63c5-3f5e-552463509eef": {
+  "prompt": "A student claims that Istanbul is the capital of Turkey because it is the country's largest city, with more than 15 million inhabitants. The claim is",
+  "options": [
+   "correct, since the capital must be the most populous city in unitary states",
+   "correct, since Istanbul was kept as the capital after the end of the Ottoman Empire in 1923",
+   "incorrect, since the capital is Izmir, the country's main port, located on the Aegean Sea coast",
+   "incorrect, since the capital is Ankara, chosen in 1923 by the newly founded Republic"
+  ],
+  "explanation": "With the proclamation of the Republic in 1923, Mustafa Kemal made Ankara the capital, in the center of Anatolia, distancing power from the old Ottoman center in Istanbul, even though the latter is the largest city. Izmir is an important port, but it is not the capital. The idea that the capital is always the largest city is false, as Brasília, Canberra, and Washington show, among many other examples."
+ },
+ "0ea15e69-5ea3-93c7-4004-7dc350c337ae": {
+  "prompt": "The Gobi Desert, between China and Mongolia, has very cold winters and hot summers, with a large annual temperature range. Its aridity is mainly due",
+  "options": [
+   "to the influence of a cold ocean current, which bathes the coast and inhibits the formation of rain",
+   "to the occurrence of active volcanoes, whose ashes absorb moisture from the air and prevent rain",
+   "to its equatorial position, with dry trade winds blowing all year over the plateau",
+   "to continentality, since it is far from the oceans, and to the barrier of surrounding mountains"
+  ],
+  "explanation": "The Gobi is a mid-latitude desert in the interior of Asia, far from the sea and shielded from moisture by ranges such as the Himalayas and other mountains, which produces little rainfall and a large temperature range. There is no coastline with a cold current in the area. The region is not equatorial, and its winters are harsh. Volcanoes are not the cause of the aridity, and ashes do not prevent rain formation on a large scale."
+ },
+ "74582adb-16ff-e730-b4b7-cfb6e3cc5002": {
+  "prompt": "The Appalachian Mountains, in the eastern United States, have modest elevations, generally below 2,100 meters, and rounded shapes, even though they are the result of folding. This occurs because",
+  "options": [
+   "they are a very old range, worn down by hundreds of millions of years of erosion",
+   "they are made of soft sedimentary rocks, which were deposited along the North Atlantic coast",
+   "they are a recent range, still forming, which will gain height over the next millions of years",
+   "they were formed by low-viscosity lava volcanoes, whose lava spread out and created flat-topped hills"
+  ],
+  "explanation": "The Appalachians formed hundreds of millions of years ago and were worn down by erosion, so today they have low, rounded peaks, unlike the Rockies and the Andes, which are younger. The range is neither recent nor actively rising. Its origin is tectonic, not volcanic. Its genesis involves the collision of continents and metamorphic rocks, not merely recent sedimentary deposits."
+ },
+ "a2fc9c01-6f07-de55-1c31-bcb9abef668a": {
+  "prompt": "The South China Sea is the stage for disputes among China, Vietnam, the Philippines, and other countries over islands and reefs, such as the Spratly and Paracel archipelagos. Interest in the region is explained, in large part,",
+  "options": [
+   "by the importance of its sea lanes, its fishing grounds, and its possible oil reserves",
+   "by the absence of laws of the sea, which makes the region free for any exploitation without restrictions",
+   "by the existence of large glaciers, which are a source of fresh water for the countries of Southeast Asia",
+   "by the presence of arable land, which can feed the population across Asia"
+  ],
+  "explanation": "A large share of the world's maritime trade passes through the South China Sea, and the region has fishing grounds and possible hydrocarbon reserves, which motivates sovereignty claims over islands and exclusive economic zones. There are no glaciers there. The islands are small and poorly suited to agriculture. The region is covered by the United Nations Convention on the Law of the Sea, and the disagreement is over its interpretation."
+ },
+ "a506a16f-3605-ecaa-2078-b01e6c4d0b7c": {
+  "prompt": "The Atlas mountain range, in northwestern Africa, crosses Morocco, Algeria, and Tunisia. From a climatic point of view, it functions as",
+  "options": [
+   "a natural political border separating Arab countries from countries of European colonization",
+   "a boundary that isolates the equatorial forest from the savanna, along the coast of the Gulf of Guinea",
+   "a divide between the Nile and Congo river basins, which flow in opposite directions",
+   "a barrier that separates the more humid Mediterranean coast from the arid Sahara to the south"
+  ],
+  "explanation": "The Atlas blocks part of the moisture from the Mediterranean, so its seaward slopes have a more humid climate, while to the south the Sahara extends. The borders of the North African countries do not follow the outline of the Atlas. The Nile and the Congo are far to the east and south of the range. The equatorial forest and the savanna are located in central Africa and the Gulf of Guinea, far from the Atlas."
+ },
+ "f2a3c64c-a5f1-6340-a80c-6d3b74301492": {
+  "prompt": "The Andes mountain range runs along the west coast of South America and is the scene of frequent earthquakes and intense volcanism. This activity is explained",
+  "options": [
+   "by the separation between the African and South American plates, which forms a rift of active volcanoes",
+   "by the friction between the Antarctic plate and the Caribbean plate, which separates South America from Central America",
+   "by the convergence between the Nazca and South American plates, with subduction of the former",
+   "by the stability of an ancient crystalline shield, which concentrates thermal energy at its surface"
+  ],
+  "explanation": "The Andes result from the subduction of the oceanic Nazca plate beneath the South American plate, which causes folding, earthquakes, and volcanoes. The separation between Africa and South America occurs in the middle of the Atlantic, far from the Andes. The Antarctic and Caribbean plates do not explain the process. Ancient crystalline shields are stable and do not generate this kind of activity, which is typical of plate boundaries."
+ },
+ "0297d00d-3f59-dba4-e5b8-ccbf5a0f0a40": {
+  "prompt": "On a hot, dry day, a plant partially closes its stomata. What is the main consequence of this response?",
+  "options": [
+   "The plant increases its rate of photosynthesis, since the CO2 concentration inside the leaf rises with the closing.",
+   "The plant increases water absorption by the roots, because the closing of the stomata creates positive pressure in the xylem.",
+   "The plant stops cellular respiration, since oxygen can only be obtained through open stomata.",
+   "The plant reduces water loss through transpiration, but decreases CO2 intake and, as a result, the rate of photosynthesis."
+  ],
+  "explanation": "Stomata regulate the balance between losing water and taking in CO2. With partial closing, transpiration decreases, which protects the plant from dehydration, but CO2 intake also drops, limiting photosynthesis. Water absorption does not increase, since the flow in the xylem depends on transpiration, not on positive pressure generated by the closing. Respiration does not cease: it continues with the oxygen produced in photosynthesis and that which enters by other routes. Internal CO2 does not increase, because intake decreases."
+ },
+ "1c57deb4-5f30-6ff4-ceb4-b77d361afba6": {
+  "prompt": "Mosses form low mats on moist rocks and tree trunks and rarely exceed a few centimeters in height. Which option presents characteristics that explain this size and the dependence on moisture?",
+  "options": [
+   "Absence of chlorophyll, which forces mosses to absorb organic matter from trunks and rocks, and production of seeds sensitive to desiccation.",
+   "Presence of lignified xylem, which makes the stem too rigid to grow in height, and pollination by insects in moist environments.",
+   "Absence of true conducting vessels, which limits water transport to short distances, and flagellated gametes dependent on water.",
+   "Absence of stomata and cuticle in all phases, which prevents any gas exchange, and obligatory reproduction by fragmentation of the thallus."
+  ],
+  "explanation": "Bryophytes have no true xylem or phloem, and transport by diffusion and capillarity is only efficient over short distances, which limits their size; in addition, the flagellated antherozoids swim through a film of water to the egg cell. Mosses have chlorophyll and photosynthesize, and they do not produce seeds. They have neither lignified xylem nor flowers. They have stomata in the sporophyte phase, and they also reproduce by spores."
+ },
+ "2beb0b20-cfdd-bf98-95c5-dae7e8b8f2f0": {
+  "prompt": "In an experiment, a ring of bark (phloem and outer tissues) was removed around the trunk of a tree, preserving the xylem. Weeks later, swelling of the trunk just above the ring and gradual wilting of the roots were observed. How is the result explained?",
+  "options": [
+   "The phloem, which carries elaborated sap to the roots, was interrupted; sugars accumulated above the ring and the roots were left without food.",
+   "The phloem, which conducts water and salts from the roots to the leaves, was interrupted; minerals accumulated above the ring and the roots wilted.",
+   "The ring removed the vascular cambium, which began to produce more xylem above the cut, and this excess production formed the observed swelling.",
+   "The xylem, which conducts crude sap from the roots to the leaves, was interrupted; water accumulated above the ring and the roots were left without food."
+  ],
+  "explanation": "The phloem transports elaborated sap, rich in sucrose, from the leaves to the rest of the plant. When it is interrupted, sugars accumulate above the ring, and the roots, without this supply, stop functioning and wilt. The xylem was preserved and continues to carry water. The phloem does not carry water and salts from the roots to the leaves, which is the task of the xylem. The swelling results from the accumulation of elaborated sap, and the cambium hypothesis does not explain the wilting of the roots."
+ },
+ "3a53f08c-3c94-de19-8c8e-d28baf59e94d": {
+  "prompt": "During a drought, a plant closes its stomata during the day in response to the hormone abscisic acid. What is the consequence of this response for the plant?",
+  "options": [
+   "It increases water loss, but favors the entry of O₂ needed for cellular respiration in the leaves.",
+   "It increases water absorption by the roots and raises the rate of photosynthesis, since CO₂ begins to accumulate in the leaves.",
+   "It reduces water loss through transpiration, but decreases CO₂ intake and, as a result, limits photosynthesis.",
+   "It prevents water loss without affecting photosynthesis, since the necessary CO₂ enters through the cuticle, which is permeable to gases."
+  ],
+  "explanation": "Stomata are the main route for gas exchange and for the exit of water vapor; closing them saves water, but reduces the diffusion of CO₂ into the leaf, and photosynthesis decreases. Closing does not increase absorption by the roots and does not accumulate CO₂ in a useful way. The cuticle is poorly permeable to gases, precisely to avoid water loss. Closing the stomata decreases, rather than increases, water loss."
+ },
+ "5207aa00-fda9-0654-2f59-81afbb6c0c3d": {
+  "prompt": "Oat seedlings grown in the dark were illuminated from one side only, and the coleoptile bent toward the light. Which explanation corresponds to the observed positive phototropism?",
+  "options": [
+   "Lateral light concentrates auxin on the illuminated side, where it stimulates greater cell elongation and bends the stem toward the light.",
+   "Light stimulates the production of ethylene on the illuminated side, which accelerates the aging of those cells and bends the stem toward them.",
+   "Lateral light shifts auxin to the shaded side, where it stimulates greater cell elongation and bends the tip toward the light.",
+   "Light opens the stomata on the illuminated side, and the greater water loss lowers the turgor on that side, which bends the stem toward the light."
+  ],
+  "explanation": "Auxin migrates to the less illuminated side and there promotes greater growth by cell elongation; since the shaded side grows more, the organ bends toward the light. If auxin were concentrated on the illuminated side, the bending would be away from the light. Ethylene acts in ripening and senescence and does not explain this bending. Loss of turgor on the illuminated side would produce shrinkage, and the stoma is not the mechanism of phototropism."
+ },
+ "bb1510fa-70dd-5485-95e7-38e5b14c60ff": {
+  "prompt": "In angiosperms, double fertilization occurs in the embryo sac. Regarding the results of this fertilization, it is correct to state:",
+  "options": [
+   "The two sperm nuclei fertilize two egg cells and form two diploid zygotes, one of which gives rise to the embryo and the other to the endosperm.",
+   "One sperm nucleus fertilizes the egg cell and forms the diploid zygote; the other joins the antipodal cells and forms the diploid endosperm.",
+   "One sperm nucleus fertilizes the egg cell and forms the diploid zygote; the other joins the two polar nuclei and forms the triploid endosperm.",
+   "One sperm nucleus fertilizes the egg cell and forms the haploid zygote; the other joins the synergids and forms the diploid endosperm."
+  ],
+  "explanation": "One sperm nucleus (n) joins the egg cell (n) and gives rise to the 2n zygote; the other joins the two polar nuclei (n + n) and gives rise to the 3n endosperm, the nutritive tissue of the seed. The zygote is diploid, not haploid. There is a single egg cell, not two. The synergids and the antipodal cells do not take part in the formation of the endosperm, which depends on the polar nuclei."
+ },
+ "e8ae7956-4b3f-6783-8367-2a129a2adbf0": {
+  "prompt": "In angiosperms, double fertilization occurs: one sperm nucleus fertilizes the egg cell and another joins the two polar nuclei, forming the endosperm. In a species whose sporophyte cells have 20 chromosomes (2n = 20), how many chromosomes does each endosperm cell have?",
+  "options": [
+   "20 chromosomes, since the endosperm is diploid, like the embryo.",
+   "10 chromosomes, since the endosperm is haploid, like the gametes.",
+   "40 chromosomes, since the endosperm is tetraploid, formed by two complete fertilizations.",
+   "30 chromosomes, since the endosperm is triploid, formed by three haploid sets."
+  ],
+  "explanation": "Each gamete or polar nucleus is haploid (n = 10). The endosperm results from the union of one sperm nucleus (n) with two polar nuclei (n + n), so it is triploid (3n = 30). The answer of 10 considers only one haploid set and ignores the fusion with the polar nuclei. The answer of 20 equals the zygote, which forms with only one sperm nucleus and the egg cell. The answer of 40 assumes two complete fertilizations, but the second sperm nucleus joins two polar nuclei, not two egg cells."
+ },
+ "fd8d0441-1fe9-be29-da85-66edf6405c78": {
+  "prompt": "An adult fern, with large fronds and brown sori on the underside, is grown in a pot. Regarding its life cycle, it is correct to state:",
+  "options": [
+   "The visible plant is the diploid sporophyte; in the sori, cells undergo mitosis and produce diploid spores that directly give rise to new ferns.",
+   "The visible plant is the haploid gametophyte; in the sori, its cells undergo mitosis and produce seeds that germinate in moist soil.",
+   "The visible plant is the haploid gametophyte; in the sori, its cells undergo meiosis and produce gametes that fuse and form the zygote.",
+   "The visible plant is the diploid sporophyte; in the sori, cells undergo meiosis and produce haploid spores that give rise to the gametophyte (prothallus)."
+  ],
+  "explanation": "In pteridophytes, the lasting, visible phase is the 2n sporophyte; in the sori, meiosis generates n spores, which germinate and form the prothallus, a small gametophyte that produces gametes by mitosis. The gametophyte is not the visible plant. Spores produced by meiosis are haploid, and do not directly give rise to ferns. Ferns do not form seeds, which appear only in gymnosperms and angiosperms."
+ },
+ "0099738b-17d5-603a-b2c4-55899a7da689": {
+  "prompt": "On a map at a scale of 1:50,000, a nature reserve occupies 50 cm². What is the actual area of the reserve, in km²? (1 km² = 10¹⁰ cm²)",
+  "options": [
+   "125 km²",
+   "0.12 km²",
+   "1,250 km²",
+   "12.50 km²"
+  ],
+  "explanation": "Solution: Area scales vary with the square: 50·50,000² cm² = 125,000,000,000 cm² = 12.50 km². The correct value is 12.50 km². The other values come from common reasoning errors: 0.12 km² comes from using 1 km² = 10^12 cm² by mistake; 125 km² comes from using 1 km² = 10^9 cm² by mistake; 1,250 km² comes from using 1 km² = 100,000,000 cm² by mistake. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "0522506f-4b18-8482-bf4c-bf1f61003040": {
+  "prompt": "An actual distance of 0.75 km is represented by 3 cm on a map. What is the denominator N of the 1:N scale of this map?",
+  "options": [
+   "250",
+   "225,000",
+   "250,000",
+   "25,000"
+  ],
+  "explanation": "Solution: 0.75 km = 75,000 cm; scale = 3 : 75,000 = 1 : 25,000. The correct value is 25,000. The other values come from common reasoning errors: 250 comes from converting km to cm by multiplying by 1,000; 250,000 comes from converting km to cm by multiplying by 1,000,000; 225,000 comes from multiplying the actual distance in cm by the map's cm. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "05512b2c-be76-5c24-4c94-34b1bf6a2588": {
+  "prompt": "Two neighboring municipalities form a microregion: the first has 351,000 inhabitants in 900 km² and the second has 462,000 inhabitants in 600 km². What is the population density of the microregion, in inhabitants/km²?",
+  "options": [
+   "903 inhabitants/km²",
+   "542 inhabitants/km²",
+   "271 inhabitants/km²",
+   "390 inhabitants/km²"
+  ],
+  "explanation": "Solution: Total population = 351,000 + 462,000 = 813,000; total area = 900 + 600 = 1,500 km²; density = 813,000/1,500 = 542.00 inhabitants/km². The correct value is 542 inhabitants/km². The other values come from common reasoning errors: 390 inhabitants/km² comes from using the density of the first area, ignoring the second; 271 inhabitants/km² comes from dividing the density by 2 (number of municipalities); 903 inhabitants/km² comes from dividing the total population by only the larger area. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "08c36015-34e1-17dc-1d96-9e74dcfd761a": {
+  "prompt": "Two neighboring municipalities form a microregion: the first has 450,000 inhabitants in 900 km² and the second has 84,000 inhabitants in 300 km². What is the population density of the microregion, in inhabitants/km²?",
+  "options": [
+   "445 inhabitants/km²",
+   "222 inhabitants/km²",
+   "780 inhabitants/km²",
+   "280 inhabitants/km²"
+  ],
+  "explanation": "Solution: Total population = 450,000 + 84,000 = 534,000; total area = 900 + 300 = 1,200 km²; density = 534,000/1,200 = 445.00 inhabitants/km². The correct value is 445 inhabitants/km². The other values come from common reasoning errors: 280 inhabitants/km² comes from using the density of the second area, ignoring the first; 222 inhabitants/km² comes from dividing the density by 2 (number of municipalities); 780 inhabitants/km² comes from adding the densities of the two municipalities. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "092bfa0a-483c-3aa9-8bab-110a1de14eb9": {
+  "prompt": "In one year, a city of 800,000 inhabitants recorded 17,600 births and 3,200 deaths, in addition to 800 immigrants and 2,400 emigrants. What was the natural growth rate, as a percentage of the population?",
+  "options": [
+   "1.800%",
+   "2.300%",
+   "180.000%",
+   "2.600%"
+  ],
+  "explanation": "Solution: Natural growth = births − deaths (migration is not included) = 17,600 − 3,200 = 14,400; rate = 14,400/800,000 = 1.800%. The correct value is 1.800%. The other values come from common reasoning errors: 2.600% comes from adding births and deaths instead of subtracting them; 2.300% comes from adding births and immigrants, without subtracting deaths; 180.000% comes from using a base of 10 thousand instead of 100. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "093ce40a-575b-7fac-505b-3719f0af3e77": {
+  "prompt": "Considering the classification of Brazilian relief, which landform occupies most of the country's territory?",
+  "options": [
+   "Plains, formed by recent sediment deposition and distributed across almost the whole country",
+   "Depressions, areas lower than their surroundings, which make up most of the country's interior",
+   "Plateaus, of ancient geological structure and heavily worn down by erosion over time",
+   "Mountains, resulting from modern folding and present in all Brazilian regions"
+  ],
+  "explanation": "Brazilian territory is dominated by plateaus, formed on ancient structures and worn down by erosion, whereas plains are restricted to areas such as the Amazon, the Pantanal, and stretches of the coast. Depressions, areas lower than their surroundings, occupy a much smaller portion than plateaus. Brazil has no modern fold ranges, which occur at plate boundaries, so mountains, in the sense of great ranges, do not predominate."
+ },
+ "09e3b83c-7736-cd8d-a80e-d678e60133f4": {
+  "prompt": "Two neighboring municipalities form a microregion: the first has 213,000 inhabitants in 300 km² and the second has 390,000 inhabitants in 600 km². What is the population density of the microregion, in inhabitants/km²?",
+  "options": [
+   "670 inhabitants/km²",
+   "650 inhabitants/km²",
+   "2,010 inhabitants/km²",
+   "1,005 inhabitants/km²"
+  ],
+  "explanation": "Solution: Total population = 213,000 + 390,000 = 603,000; total area = 300 + 600 = 900 km²; density = 603,000/900 = 670.00 inhabitants/km². The correct value is 670 inhabitants/km². The other values come from common reasoning errors: 650 inhabitants/km² comes from using the density of the second area, ignoring the first; 2,010 inhabitants/km² comes from dividing the total population by the difference between the areas; 1,005 inhabitants/km² comes from dividing the total population by only the larger area. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "0ad12b17-ec15-a33d-cf5b-b48b73b9b777": {
+  "prompt": "On a map at a scale of 1:500,000, a nature reserve occupies 5 cm². What is the actual area of the reserve, in km²? (1 km² = 10¹⁰ cm²)",
+  "options": [
+   "125 km²",
+   "12.50 km²",
+   "25 km²",
+   "1.25 km²"
+  ],
+  "explanation": "Solution: Area scales vary with the square: 5·500,000² cm² = 1,250,000,000,000 cm² = 125 km². The correct value is 125 km². The other values come from common reasoning errors: 25 km² comes from multiplying the area by the scale (without squaring) and converting cm to km (÷ 100,000); 1.25 km² comes from using 1 km² = 10^12 cm² by mistake; 12.50 km² comes from using 1 km² = 10^11 cm² by mistake. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "0dc40192-ec57-f146-677b-f747915e8ec4": {
+  "prompt": "In one year, a city of 1,200,000 inhabitants recorded 26,400 births and 7,200 deaths, in addition to 2,400 immigrants and 2,400 emigrants. What was the natural growth rate, as a percentage of the population?",
+  "options": [
+   "0.600%",
+   "2.200%",
+   "1.600%",
+   "0.016%"
+  ],
+  "explanation": "Solution: Natural growth = births − deaths (migration is not included) = 26,400 − 7,200 = 19,200; rate = 19,200/1,200,000 = 1.600%. The correct value is 1.600%. The other values come from common reasoning errors: 0.016% comes from reporting the fraction, without multiplying by 100; 0.600% comes from using only the deaths (mortality rate); 2.200% comes from using only the births (birth rate). Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "1272203a-06f1-69c7-9c01-0830cd97cdde": {
+  "prompt": "Two neighboring municipalities form a microregion: the first has 60,000 inhabitants in 80 km² and the second has 13,200 inhabitants in 120 km². What is the population density of the microregion, in inhabitants/km²?",
+  "options": [
+   "366 inhabitants/km²",
+   "750 inhabitants/km²",
+   "110 inhabitants/km²",
+   "610 inhabitants/km²"
+  ],
+  "explanation": "Solution: Total population = 60,000 + 13,200 = 73,200; total area = 80 + 120 = 200 km²; density = 73,200/200 = 366.00 inhabitants/km². The correct value is 366 inhabitants/km². The other values come from common reasoning errors: 110 inhabitants/km² comes from using the density of the second area, ignoring the first; 610 inhabitants/km² comes from dividing the total population by only the larger area; 750 inhabitants/km² comes from using the density of the first area, ignoring the second. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "12fb42ad-8394-e74d-a1f3-6297f4439767": {
+  "prompt": "Two ports are 1 km apart in a straight line. On a map at a scale of 1:25,000, what will the distance between them be, in cm?",
+  "options": [
+   "2.49 cm",
+   "4 cm",
+   "0.40 cm",
+   "1 cm"
+  ],
+  "explanation": "Solution: 1 km = 100,000 cm; distance on the map = 100,000/25,000 = 4 cm. The correct value is 4 cm. The other values come from common reasoning errors: 0.40 cm comes from converting km to cm by multiplying by 10,000; 2.49 cm comes from treating the km as miles (÷ 1.609) before applying the scale; 1 cm comes from keeping the value in km, without applying the scale. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "16588c4d-a9ae-f325-b46c-81182fe35810": {
+  "prompt": "In mountainous regions near the coast, such as stretches of the Serra do Mar, it is common for it to rain heavily on the slopes facing the sea. The phenomenon that explains this rain is",
+  "options": [
+   "convective precipitation, in which the ocean evaporates only at night and forms clouds over the continent",
+   "orographic precipitation, in which moist air rises up the slope, cools, and condenses",
+   "stationary frontal precipitation, in which warm and cold air never meet",
+   "precipitation of polar origin, in which snow melts and runs down the escarpments"
+  ],
+  "explanation": "In orographic rain, moist winds from the ocean meet the relief, rise, cool, and condense the vapor, raining on the windward slope. Convective rain depends on ground heating and not on a mountain barrier; the idea of melting snow does not describe slope rain in Brazil's climate; and frontal rain occurs precisely from the meeting of air masses of different temperatures."
+ },
+ "16f8f3e9-b9de-933a-c127-f7598c3fe4b6": {
+  "prompt": "A region of the Northern Hemisphere, with long, harsh winters, short summers, and vegetation dominated by forests of pines and firs with needle-like leaves, forms a continuous belt in Siberia and Canada. This vegetation is the",
+  "options": [
+   "temperate deciduous forest, of trees that lose their leaves in autumn, in a mild climate",
+   "taiga, a coniferous forest adapted to cold, with trees that keep their foliage",
+   "tundra, low-lying vegetation of mosses and lichens, which occurs in colder areas, without trees",
+   "steppe, a formation of grasses in semiarid areas of mid-latitudes, without continuous forests"
+  ],
+  "explanation": "The taiga is the boreal coniferous forest, with pines and firs, adapted to long winters, and extends across Eurasia and North America. The tundra lies farther north, with mosses and lichens, and has no trees. The deciduous forest appears in a milder temperate climate. The steppe is made of grasses, not conifers, and occurs in semiarid climates, as in Central Asia."
+ },
+ "1748b3be-afd1-2428-9a92-b2d822b874cd": {
+  "prompt": "Consider time zones of 15° of longitude per hour. For the live broadcast of a game, city A is on the 60° E meridian and city B is on the 75° E meridian (E = east, W = west). What is the time difference between the two cities, in hours?",
+  "options": [
+   "15 h",
+   "0.50 h",
+   "1 h",
+   "9 h"
+  ],
+  "explanation": "Solution: Δλ = 15° (same hemisphere: difference); 15/15 = 1 h. The correct value is 1 h. The other values come from common reasoning errors: 9 h comes from adding the absolute values of the longitudes, even though the two cities are in the same hemisphere (the correct approach is to subtract); 0.50 h comes from using 30° per hour instead of 15°; 15 h comes from reporting the difference in degrees, without converting to hours. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "1871a76c-c9c0-71fd-847b-c9374d68ae20": {
+  "prompt": "On a map at a scale of 1:1,000,000, a nature reserve occupies 15 cm². What is the actual area of the reserve, in km²? (1 km² = 10¹⁰ cm²)",
+  "options": [
+   "15 km²",
+   "150 km²",
+   "15,000 km²",
+   "1,500 km²"
+  ],
+  "explanation": "Solution: Area scales vary with the square: 15·1,000,000² cm² = 15,000,000,000,000 cm² = 1,500 km². The correct value is 1,500 km². The other values come from common reasoning errors: 15 km² comes from using 1 km² = 10^12 cm² by mistake; 150 km² comes from multiplying the area by the scale (without squaring) and converting cm to km (÷ 100,000); 15,000 km² comes from using 1 km² = 10^9 cm² by mistake. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "19864f02-0eac-daa4-e758-203d640fce7a": {
+  "prompt": "According to the 2022 Demographic Census of the IBGE (Brazilian Institute of Geography and Statistics), the Brazilian state that ranked second in population, behind only São Paulo, was",
+  "options": [
+   "Minas Gerais, with approximately 20 million inhabitants",
+   "Paraná, with approximately 12 million inhabitants",
+   "Bahia, with approximately 15 million inhabitants",
+   "Rio de Janeiro, with approximately 17 million inhabitants"
+  ],
+  "explanation": "In the 2022 Census, São Paulo had about 44 million inhabitants, followed by Minas Gerais, with about 20.5 million. Rio de Janeiro came third, with about 16 million, and Bahia fourth, with about 14 million. Paraná appears lower down, with about 11 million. The order of the most populous states has changed little over recent decades, but the values should be checked against IBGE data."
+ },
+ "1d074fab-88e9-43ae-35e3-0b4f5c16d2ee": {
+  "prompt": "Consider time zones of 15° of longitude per hour. For a videoconference, city A is on the 90° W meridian and city B is on the 30° W meridian (E = east, W = west). When it is 23h in A, what time is it in B (24-hour format, disregarding the date)?",
+  "options": [
+   "07h",
+   "19h",
+   "03h",
+   "11h"
+  ],
+  "explanation": "Solution: Δλ = 60° → +4 h (to the east it is ahead, to the west it is behind). 23h + 4 h = 03h. The correct value is 03h. The other values come from common reasoning errors: 19h comes from applying the opposite direction (adding where one should subtract, east/west swapped); 07h comes from adding the absolute values of the longitudes, even though the two cities are in the same hemisphere (the correct approach is to subtract); 11h comes from treating the longitude difference in degrees as if it were in hours (adding Δλ directly, modulo 24). Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "26b5f4d7-0598-e33e-0227-8682f075c5e1": {
+  "prompt": "An actual distance of 4 km is represented by 4 cm on a map. What is the denominator N of the 1:N scale of this map?",
+  "options": [
+   "400,000",
+   "10,000,000",
+   "100,000",
+   "1"
+  ],
+  "explanation": "Solution: 4 km = 400,000 cm; scale = 4 : 400,000 = 1 : 100,000. The correct value is 100,000. The other values come from common reasoning errors: 1 comes from dividing the km by the map's cm, without converting units; 10,000,000 comes from converting km to cm by multiplying by 10,000,000; 400,000 comes from using the actual distance in cm without dividing by the map's cm. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "289c177f-df88-50ef-d2e0-1eaaf3ddca3f": {
+  "prompt": "Two neighboring municipalities form a microregion: the first has 310,500 inhabitants in 450 km² and the second has 81,000 inhabitants in 300 km². What is the population density of the microregion, in inhabitants/km²?",
+  "options": [
+   "960 inhabitants/km²",
+   "870 inhabitants/km²",
+   "522 inhabitants/km²",
+   "480 inhabitants/km²"
+  ],
+  "explanation": "Solution: Total population = 310,500 + 81,000 = 391,500; total area = 450 + 300 = 750 km²; density = 391,500/750 = 522.00 inhabitants/km². The correct value is 522 inhabitants/km². The other values come from common reasoning errors: 480 inhabitants/km² comes from calculating the simple average of the two densities; 960 inhabitants/km² comes from adding the densities of the two municipalities; 870 inhabitants/km² comes from dividing the total population by only the larger area. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "28de2015-8299-48f4-cadf-54fa959d69cc": {
+  "prompt": "A river's hydroelectric potential is greater when it combines a large volume of water with drops in the riverbed. For this reason, in Brazil, many power plants were built on",
+  "options": [
+   "intermittent rivers, which dry up every year",
+   "lowland rivers, which are completely flat and wide",
+   "underground rivers, which flow in deep caves",
+   "plateau rivers, which have falls and rapids"
+  ],
+  "explanation": "Plateau rivers have drops (falls, waterfalls), which makes it easier to harness the energy of the water. Lowland rivers have little drop, which reduces the potential; intermittent rivers do not provide continuous flow; and underground rivers are not used in large power plants."
+ },
+ "2921a1d7-0ccd-da1f-7ba0-fcafe8b213e7": {
+  "prompt": "Two neighboring municipalities form a microregion: the first has 102,000 inhabitants in 300 km² and the second has 225,000 inhabitants in 450 km². What is the population density of the microregion, in inhabitants/km²?",
+  "options": [
+   "840 inhabitants/km²",
+   "436 inhabitants/km²",
+   "2,180 inhabitants/km²",
+   "420 inhabitants/km²"
+  ],
+  "explanation": "Solution: Total population = 102,000 + 225,000 = 327,000; total area = 300 + 450 = 750 km²; density = 327,000/750 = 436.00 inhabitants/km². The correct value is 436 inhabitants/km². The other values come from common reasoning errors: 420 inhabitants/km² comes from calculating the simple average of the two densities; 2,180 inhabitants/km² comes from dividing the total population by the difference between the areas; 840 inhabitants/km² comes from adding the densities of the two municipalities. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "376139f5-8cf9-d7ea-11f4-089637b298db": {
+  "prompt": "The Pantanal of Mato Grosso is an extensive sedimentary plain in which the rivers overflow in the rainy summer and the waters recede in the dry season. This flood and ebb cycle",
+  "options": [
+   "occurs because of the melting of glaciers, which supply the plain's rivers at regular intervals",
+   "shapes the life of plant and animal species, since it renews nutrients and forms lagoons",
+   "prevents animal life in the region, which is submerged all year round, without exception",
+   "is the result of artificial damming by hydroelectric plants, which control the flow of the Pantanal's rivers"
+  ],
+  "explanation": "The Pantanal's flood pulse results from the flat relief and the summer rains in the neighboring plateau areas, which renews nutrients and creates alternating aquatic and terrestrial environments, with great diversity of fauna. The region does not stay flooded all year. There are no glaciers in the basin. The floods are natural, and the regime does not depend on dams, although hydroelectric plants at the headwaters can alter it."
+ },
+ "390a737c-d1b2-b91e-8816-4ffa8640ceed": {
+  "prompt": "Consider time zones of 15° of longitude per hour. For a connecting flight, city A is on the 120° E meridian and city B is on the 45° W meridian (E = east, W = west). What is the time difference between the two cities, in hours?",
+  "options": [
+   "165 h",
+   "5.50 h",
+   "5 h",
+   "11 h"
+  ],
+  "explanation": "Solution: Δλ = 165° (opposite hemispheres: sum); 165/15 = 11 h. The correct value is 11 h. The other values come from common reasoning errors: 5 h comes from subtracting the absolute values of the longitudes, even though the cities are in opposite hemispheres (the correct approach is to add); 5.50 h comes from using 30° per hour instead of 15°; 165 h comes from reporting the difference in degrees, without converting to hours. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "3cbff426-ae9e-13bc-8e02-de0afdabab73": {
+  "prompt": "In one year, a city of 500,000 inhabitants recorded 10,000 births and 3,000 deaths, in addition to 1,000 immigrants and 500 emigrants. What was the natural growth rate, as a percentage of the population?",
+  "options": [
+   "0.600%",
+   "1.400%",
+   "0.014%",
+   "1.300%"
+  ],
+  "explanation": "Solution: Natural growth = births − deaths (migration is not included) = 10,000 − 3,000 = 7,000; rate = 7,000/500,000 = 1.400%. The correct value is 1.400%. The other values come from common reasoning errors: 0.014% comes from reporting the fraction, without multiplying by 100; 1.300% comes from subtracting the emigrants from the natural balance; 0.600% comes from using only the deaths (mortality rate). Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "3d09ce94-8fa3-dc33-be20-34cb4d2598ea": {
+  "prompt": "On a map at a scale of 1:2,000,000, two cities are 15 cm apart. What is the actual distance between them, in km?",
+  "options": [
+   "300 km",
+   "30 km",
+   "20 km",
+   "0.75 km"
+  ],
+  "explanation": "Solution: Actual distance = 15 cm × 2,000,000 = 30,000,000 cm = 300 km (1 km = 100,000 cm). The correct value is 300 km. The other values come from common reasoning errors: 20 km comes from converting only the scale to km, without multiplying by the measurement; 30 km comes from dividing by 1,000,000, treating 1 km as 1,000,000 cm; 0.75 km comes from dividing by the scale instead of multiplying. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "3e5a0930-7360-4deb-18d2-5d0ac691c09c": {
+  "prompt": "In one year, a city of 200,000 inhabitants recorded 3,000 births and 1,600 deaths, in addition to 1,000 immigrants and 200 emigrants. What was the natural growth rate, as a percentage of the population?",
+  "options": [
+   "2.300%",
+   "2.000%",
+   "1.200%",
+   "0.700%"
+  ],
+  "explanation": "Solution: Natural growth = births − deaths (migration is not included) = 3,000 − 1,600 = 1,400; rate = 1,400/200,000 = 0.700%. The correct value is 0.700%. The other values come from common reasoning errors: 2.300% comes from adding births and deaths instead of subtracting them; 2.000% comes from adding births and immigrants, without subtracting deaths; 1.200% comes from adding the immigrants to the balance of births and deaths. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "42c1e2ce-1917-c75d-c102-a5b763f9a8bd": {
+  "prompt": "Two neighboring municipalities form a microregion: the first has 59,200 inhabitants in 80 km² and the second has 18,000 inhabitants in 120 km². What is the population density of the microregion, in inhabitants/km²?",
+  "options": [
+   "386 inhabitants/km²",
+   "740 inhabitants/km²",
+   "643 inhabitants/km²",
+   "445 inhabitants/km²"
+  ],
+  "explanation": "Solution: Total population = 59,200 + 18,000 = 77,200; total area = 80 + 120 = 200 km²; density = 77,200/200 = 386.00 inhabitants/km². The correct value is 386 inhabitants/km². The other values come from common reasoning errors: 740 inhabitants/km² comes from using the density of the first area, ignoring the second; 643 inhabitants/km² comes from dividing the total population by only the larger area; 445 inhabitants/km² comes from calculating the simple average of the two densities. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "44d4da4d-3562-dd9c-4007-5cbedcd2dabe": {
+  "prompt": "In many Brazilian metropolises, the low-income population occupies steep hillsides, riverbanks, and distant peripheries, while central areas well served by transportation and commerce are occupied by higher-income groups. This pattern is mainly explained",
+  "options": [
+   "by the low birth rate of higher-income groups, who densely occupy central spaces",
+   "by the absence of urban legislation in Brazil, which prevents any form of city planning",
+   "by the cultural preference of the poorest to live far from work, in contact with nature",
+   "by the functioning of the land market, which makes served areas more expensive and pushes the poorest away"
+  ],
+  "explanation": "Socio-spatial segregation results from the price of urban land: areas with infrastructure are worth more and are accessible to the wealthier, while the poor occupy cheap sites, often at risk. Living far away is not a cultural choice, but an effect of income. Brazil has urban regulations, such as the Estatuto da Cidade (City Statute), although they are not always enforced. The birth rate does not explain the pattern of occupation of urban space."
+ },
+ "4556d5ed-13ce-e064-e57c-0ce7bedb0736": {
+  "prompt": "Two neighboring municipalities form a microregion: the first has 16,800 inhabitants in 120 km² and the second has 44,000 inhabitants in 80 km². What is the population density of the microregion, in inhabitants/km²?",
+  "options": [
+   "550 inhabitants/km²",
+   "1,520 inhabitants/km²",
+   "345 inhabitants/km²",
+   "304 inhabitants/km²"
+  ],
+  "explanation": "Solution: Total population = 16,800 + 44,000 = 60,800; total area = 120 + 80 = 200 km²; density = 60,800/200 = 304.00 inhabitants/km². The correct value is 304 inhabitants/km². The other values come from common reasoning errors: 550 inhabitants/km² comes from using the density of the second area, ignoring the first; 345 inhabitants/km² comes from calculating the simple average of the two densities; 1,520 inhabitants/km² comes from dividing the total population by the difference between the areas. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "45b673ba-8b97-a721-9aea-ab39becc6ed4": {
+  "prompt": "Consider time zones of 15° of longitude per hour. For a videoconference, city A is on the 45° W meridian and city B is on the 120° E meridian (E = east, W = west). When it is 14h in A, what time is it in B (24-hour format, disregarding the date)?",
+  "options": [
+   "19h",
+   "11h",
+   "01h",
+   "03h"
+  ],
+  "explanation": "Solution: Δλ = 165° → +11 h (to the east it is ahead, to the west it is behind). 14h + 11 h = 01h. The correct value is 01h. The other values come from common reasoning errors: 03h comes from applying the opposite direction (adding where one should subtract, east/west swapped); 19h comes from subtracting the absolute values of the longitudes, even though the cities are in opposite hemispheres (the correct approach is to add); 11h comes from treating the longitude difference in degrees as if it were in hours (adding Δλ directly, modulo 24). Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "486745c1-6fc4-2469-bb7d-3667fbf5f2e1": {
+  "prompt": "In one year, a city of 200,000 inhabitants recorded 2,600 births and 1,600 deaths, in addition to 600 immigrants and 800 emigrants. What was the natural growth rate, as a percentage of the population?",
+  "options": [
+   "0.100%",
+   "5.000%",
+   "0.500%",
+   "0.005%"
+  ],
+  "explanation": "Solution: Natural growth = births − deaths (migration is not included) = 2,600 − 1,600 = 1,000; rate = 1,000/200,000 = 0.500%. The correct value is 0.500%. The other values come from common reasoning errors: 0.005% comes from reporting the fraction, without multiplying by 100; 0.100% comes from subtracting the emigrants from the natural balance; 5.000% comes from using a base of 1,000 (‰) but presenting it as a percentage. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "4922d2d5-7091-e8a5-7df3-33d77ed639a9": {
+  "prompt": "In one year, a city of 200,000 inhabitants recorded 3,600 births and 1,000 deaths, in addition to 200 immigrants and 800 emigrants. What was the natural growth rate, as a percentage of the population?",
+  "options": [
+   "1.000%",
+   "1.800%",
+   "0.500%",
+   "1.300%"
+  ],
+  "explanation": "Solution: Natural growth = births − deaths (migration is not included) = 3,600 − 1,000 = 2,600; rate = 2,600/200,000 = 1.300%. The correct value is 1.300%. The other values come from common reasoning errors: 1.000% comes from including the net migration balance (calculating total growth); 0.500% comes from using only the deaths (mortality rate); 1.800% comes from using only the births (birth rate). Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "4976c6e1-c2ca-a867-c826-3f19675b49c5": {
+  "prompt": "Two neighboring municipalities form a microregion: the first has 180,000 inhabitants in 900 km² and the second has 54,000 inhabitants in 300 km². What is the population density of the microregion, in inhabitants/km²?",
+  "options": [
+   "380 inhabitants/km²",
+   "195 inhabitants/km²",
+   "390 inhabitants/km²",
+   "260 inhabitants/km²"
+  ],
+  "explanation": "Solution: Total population = 180,000 + 54,000 = 234,000; total area = 900 + 300 = 1,200 km²; density = 234,000/1,200 = 195.00 inhabitants/km². The correct value is 195 inhabitants/km². The other values come from common reasoning errors: 260 inhabitants/km² comes from dividing the total population by only the larger area; 380 inhabitants/km² comes from adding the densities of the two municipalities; 390 inhabitants/km² comes from dividing the total population by the difference between the areas. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "4ece472b-3b7a-921c-220a-98ca3b5efc60": {
+  "prompt": "Among the Brazilian state capitals, one is crossed by the Equator line, which gives it prominence in monuments and tourist landmarks. This capital is",
+  "options": [
+   "Belém, in Pará, located north of the Equator, at the mouth of one of the largest Amazonian rivers",
+   "Macapá, in Amapá, where a zero marker (marco zero) indicates the passage of the imaginary line",
+   "Boa Vista, in Roraima, located south of the Equator line, at the confluence of two rivers",
+   "Manaus, in Amazonas, located on the Equator line, at the confluence of two rivers"
+  ],
+  "explanation": "Macapá is on the Equator line, with the marco zero monument on the bank of the Amazon River. Boa Vista is about 2 degrees north of the Equator, not south. Belém is about 1 degree south. Manaus is located about 3 degrees south. The approximate location of these capitals, compared with latitude 0, makes it possible to tell which one is actually on the line."
+ },
+ "51ab1470-ee60-1d36-4183-2320cbc65d4e": {
+  "prompt": "Two neighboring municipalities form a microregion: the first has 54,000 inhabitants in 300 km² and the second has 297,000 inhabitants in 450 km². What is the population density of the microregion, in inhabitants/km²?",
+  "options": [
+   "420 inhabitants/km²",
+   "660 inhabitants/km²",
+   "840 inhabitants/km²",
+   "468 inhabitants/km²"
+  ],
+  "explanation": "Solution: Total population = 54,000 + 297,000 = 351,000; total area = 300 + 450 = 750 km²; density = 351,000/750 = 468.00 inhabitants/km². The correct value is 468 inhabitants/km². The other values come from common reasoning errors: 420 inhabitants/km² comes from calculating the simple average of the two densities; 660 inhabitants/km² comes from using the density of the second area, ignoring the first; 840 inhabitants/km² comes from adding the densities of the two municipalities. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "54054e35-14bc-c562-2d32-01599b0c42b9": {
+  "prompt": "In the Amazon Rainforest, soils are generally poor in nutrients, and yet the forest is lush. The maintenance of this vegetation depends mainly",
+  "options": [
+   "on low air humidity, which reduces decomposition and conserves nutrients at the soil surface",
+   "on natural fertilization by the annual floods, which cover the entire extent of the dense forest",
+   "on the mineral richness of the deep layers, reached by roots that extend to volcanic rocks",
+   "on the rapid cycling of nutrients through leaf litter, absorbed by shallow roots"
+  ],
+  "explanation": "In old, leached soils, the forest survives because fallen organic matter is quickly decomposed, in a hot, humid environment, and absorbed by shallow roots. For this reason, deforestation exposes a fragile soil. Roots do not depend on deep volcanic rocks. Only the floodplains (várzeas) are fertilized by floods, not the whole forest. Air humidity is high, which speeds up, rather than reduces, decomposition."
+ },
+ "571bb8bd-e2d1-c317-a3e8-c3ea8f96ec6c": {
+  "prompt": "Two ports are 40 km apart in a straight line. On a map at a scale of 1:2,000,000, what will the distance between them be, in cm?",
+  "options": [
+   "40 cm",
+   "1.24 cm",
+   "2 cm",
+   "0.02 cm"
+  ],
+  "explanation": "Solution: 40 km = 4,000,000 cm; distance on the map = 4,000,000/2,000,000 = 2 cm. The correct value is 2 cm. The other values come from common reasoning errors: 0.02 cm comes from converting km to cm by multiplying by 1,000; 1.24 cm comes from treating the km as miles (÷ 1.609) before applying the scale; 40 cm comes from keeping the value in km, without applying the scale. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "57db4c81-d6b4-3410-30e8-c86ccbdd8b95": {
+  "prompt": "In one year, a city of 200,000 inhabitants recorded 3,600 births and 1,400 deaths, in addition to 1,000 immigrants and 600 emigrants. What was the natural growth rate, as a percentage of the population?",
+  "options": [
+   "2.500%",
+   "1.600%",
+   "1.100%",
+   "0.700%"
+  ],
+  "explanation": "Solution: Natural growth = births − deaths (migration is not included) = 3,600 − 1,400 = 2,200; rate = 2,200/200,000 = 1.100%. The correct value is 1.100%. The other values come from common reasoning errors: 0.700% comes from using only the deaths (mortality rate); 2.500% comes from adding births and deaths instead of subtracting them; 1.600% comes from adding the immigrants to the balance of births and deaths. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "59f00d54-d086-a7c1-9dce-26aa8579eb1c": {
+  "prompt": "In the Cerrado, many trees have twisted trunks, thick bark, and deep roots. Which environmental condition explains these characteristics?",
+  "options": [
+   "High humidity all year round, which causes excess water and requires shallow roots and broad leaves",
+   "Soil salinity, caused by proximity to the sea, which forces plants to retain salt in their trunks",
+   "Intense cold and snow in winter, which require protecting plants against frozen soil",
+   "A well-defined dry season and the frequent occurrence of fire, which favor species with protection and access to deep water"
+  ],
+  "explanation": "The Cerrado has a marked dry season and natural or periodic fires. Thick bark protects against fire and deep roots reach the water of the water table. Cold with snow does not occur in the biome, year-round humidity characterizes forests such as the Amazon, with other adaptations, and the biome occupies the interior of the country, far from the marine influence that would explain saline soils."
+ },
+ "5ee4e6b6-1a43-64d7-721a-736ac76b6ed6": {
+  "prompt": "An actual distance of 6.25 km is represented by 12.50 cm on a map. What is the denominator N of the 1:N scale of this map?",
+  "options": [
+   "50,000",
+   "5,000",
+   "500",
+   "5,000,000"
+  ],
+  "explanation": "Solution: 6.25 km = 625,000 cm; scale = 12.50 : 625,000 = 1 : 50,000. The correct value is 50,000. The other values come from common reasoning errors: 500 comes from converting km to cm by multiplying by 1,000; 5,000 comes from converting km to cm by multiplying by 10,000; 5,000,000 comes from converting km to cm by multiplying by 10,000,000. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "61b04c9d-02c7-e51c-fffd-663b1a0db7fe": {
+  "prompt": "Two ports are 22.50 km apart in a straight line. On a map at a scale of 1:500,000, what will the distance between them be, in cm?",
+  "options": [
+   "4.50 cm",
+   "45 cm",
+   "7.24 cm",
+   "11.43 cm"
+  ],
+  "explanation": "Solution: 22.50 km = 2,250,000 cm; distance on the map = 2,250,000/500,000 = 4.50 cm. The correct value is 4.50 cm. The other values come from common reasoning errors: 11.43 cm comes from expressing the result as if it were in inches (× 2.54); 7.24 cm comes from converting km to miles (× 1.609) before applying the scale; 45 cm comes from converting km to cm by multiplying by 1,000,000. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "659bd949-217a-9090-4d50-0734092a1fb6": {
+  "prompt": "Consider time zones of 15° of longitude per hour. For a videoconference, city A is on the 45° E meridian and city B is on the 105° W meridian (E = east, W = west). When it is 05h in A, what time is it in B (24-hour format, disregarding the date)?",
+  "options": [
+   "19h",
+   "23h",
+   "01h",
+   "15h"
+  ],
+  "explanation": "Solution: Δλ = -150° → -10 h (to the east it is ahead, to the west it is behind). 05h -10 h = 19h. The correct value is 19h. The other values come from common reasoning errors: 15h comes from applying the opposite direction (adding where one should subtract, east/west swapped); 01h comes from subtracting the absolute values of the longitudes, even though the cities are in opposite hemispheres (the correct approach is to add); 23h comes from treating the longitude difference in degrees as if it were in hours (adding Δλ directly, modulo 24). Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "65d2fa82-7402-df42-17ce-5fcec4b14828": {
+  "prompt": "In one year, a city of 800,000 inhabitants recorded 10,400 births and 4,800 deaths, in addition to 1,600 immigrants and 800 emigrants. What was the natural growth rate, as a percentage of the population?",
+  "options": [
+   "0.007%",
+   "0.700%",
+   "0.800%",
+   "70.000%"
+  ],
+  "explanation": "Solution: Natural growth = births − deaths (migration is not included) = 10,400 − 4,800 = 5,600; rate = 5,600/800,000 = 0.700%. The correct value is 0.700%. The other values come from common reasoning errors: 0.007% comes from reporting the fraction, without multiplying by 100; 70.000% comes from using a base of 10 thousand instead of 100; 0.800% comes from including the net migration balance (calculating total growth). Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "6c7d5dae-7fbb-e786-8060-236ad48a0a70": {
+  "prompt": "In 1941, the Brazilian government began building the Companhia Siderúrgica Nacional (National Steel Company) in Volta Redonda (RJ), with financial and technological support from the United States. The creation of this plant was important because it",
+  "options": [
+   "installed Brazil's first oil refinery, which supplied rail transport",
+   "concentrated all industrial production in a single city, which made new factories unnecessary",
+   "inaugurated large-scale steelmaking, the basis for industries such as the automotive industry",
+   "ended steel production in the country, which began importing all the iron it needed"
+  ],
+  "explanation": "Producing steel on a large scale gave Brazil an input for railways, machinery, structures, and later automobiles, and it was part of the import-substitution policy under the government of Getúlio Vargas, with support negotiated with the United States during the Second World War. The CSN began, rather than ended, large-scale steel production. The refinery and Petrobras came later, and industry remained diversified, with several plants."
+ },
+ "6e3de47c-7e40-f004-9b79-b275eb7c5f23": {
+  "prompt": "Created in 1967, the Zona Franca de Manaus (Manaus Free Trade Zone) offers tax exemptions to companies that set up in its industrial hub, where electronics, motorcycles, and other goods are assembled. This model is an example",
+  "options": [
+   "of a subsistence economy, in which local production is consumed only by the families of the region",
+   "of a policy of industrial concentration, which closed factories in the North to strengthen the Southeast",
+   "of a ban on imports, which prevented the entry of foreign components into the assembly plants",
+   "of a policy of industrial deconcentration, which brought factories to a region far from the Southeast"
+  ],
+  "explanation": "The Zona Franca de Manaus was created to integrate the Amazon and attract industries through tax incentives, which decentralized part of production away from the Southeast. No factories in the North were closed. The hub produces for the national market and for export, and it is not a subsistence economy. The model, on the contrary, favors the import of tax-exempt components, rather than banning it."
+ },
+ "7546e060-4cf3-ca99-70f6-5f61eda07aae": {
+  "prompt": "In one year, a city of 2,500,000 inhabitants recorded 37,500 births and 20,000 deaths, in addition to 2,500 immigrants and 5,000 emigrants. What was the natural growth rate, as a percentage of the population?",
+  "options": [
+   "0.500%",
+   "0.600%",
+   "0.700%",
+   "0.800%"
+  ],
+  "explanation": "Solution: Natural growth = births − deaths (migration is not included) = 37,500 − 20,000 = 17,500; rate = 17,500/2,500,000 = 0.700%. The correct value is 0.700%. The other values come from common reasoning errors: 0.500% comes from subtracting the emigrants from the natural balance; 0.600% comes from including the net migration balance (calculating total growth); 0.800% comes from using only the deaths (mortality rate). Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "79240a6e-d1b8-78e1-1682-4953e5c47d63": {
+  "prompt": "A country has the following GDP composition: agriculture and livestock, 3%; industry, 25%; services, 72%. In addition, average income is high and most of the population lives in cities. This profile is characteristic of",
+  "options": [
+   "subsistence-economy countries, in which commercial exchanges are rare and services almost nonexistent",
+   "countries at an early stage of industrialization, in which manufacturing industry accounts for more than half of the economy",
+   "developed countries, in which the tertiary sector concentrates most of the wealth and employment",
+   "traditional agrarian-economy countries, in which the primary sector dominates GDP and employment"
+  ],
+  "explanation": "When services account for about 70% or more of GDP, with small agriculture and high income, it is a developed economy, in which the tertiary sector dominates. In agrarian countries, the primary sector has a weight much greater than 3%. In early industrialization, industry usually has a larger share, and services a smaller one. In a subsistence economy, commerce and services are minimal, which does not match the data."
+ },
+ "7cdbe1f4-7d90-acb3-19f3-123f654578fb": {
+  "prompt": "Two neighboring municipalities form a microregion: the first has 61,200 inhabitants in 120 km² and the second has 450,000 inhabitants in 600 km². What is the population density of the microregion, in inhabitants/km²?",
+  "options": [
+   "852 inhabitants/km²",
+   "1,065 inhabitants/km²",
+   "710 inhabitants/km²",
+   "1,260 inhabitants/km²"
+  ],
+  "explanation": "Solution: Total population = 61,200 + 450,000 = 511,200; total area = 120 + 600 = 720 km²; density = 511,200/720 = 710.00 inhabitants/km². The correct value is 710 inhabitants/km². The other values come from common reasoning errors: 1,260 inhabitants/km² comes from adding the densities of the two municipalities; 1,065 inhabitants/km² comes from dividing the total population by the difference between the areas; 852 inhabitants/km² comes from dividing the total population by only the larger area. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "7d114822-074c-4492-a2b1-2dfefb398d66": {
+  "prompt": "An actual distance of 10 km is represented by 2 cm on a map. What is the denominator N of the 1:N scale of this map?",
+  "options": [
+   "5,000,000",
+   "5",
+   "2,000,000",
+   "500,000"
+  ],
+  "explanation": "Solution: 10 km = 1,000,000 cm; scale = 2 : 1,000,000 = 1 : 500,000. The correct value is 500,000. The other values come from common reasoning errors: 5 comes from dividing the km by the map's cm, without converting units; 2,000,000 comes from multiplying the actual distance in cm by the map's cm; 5,000,000 comes from converting km to cm by multiplying by 1,000,000. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "800e7d35-055d-d6f1-479a-6845358244cd": {
+  "prompt": "Consider time zones of 15° of longitude per hour. For a connecting flight, city A is on the 15° W meridian and city B is on the 150° E meridian (E = east, W = west). What is the time difference between the two cities, in hours?",
+  "options": [
+   "165 h",
+   "11 h",
+   "5.50 h",
+   "9 h"
+  ],
+  "explanation": "Solution: Δλ = 165° (opposite hemispheres: sum); 165/15 = 11 h. The correct value is 11 h. The other values come from common reasoning errors: 9 h comes from subtracting the absolute values of the longitudes, even though the cities are in opposite hemispheres (the correct approach is to add); 5.50 h comes from using 30° per hour instead of 15°; 165 h comes from reporting the difference in degrees, without converting to hours. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "845cd832-2183-73aa-55c6-90cfa8222149": {
+  "prompt": "The Human Development Index (HDI), calculated by the United Nations Development Programme, seeks to measure a country's development. Its construction combines indicators of",
+  "options": [
+   "employment, represented by the employment rate, of population growth, and of trade balance",
+   "inequality, represented by the Gini index, of extreme poverty, and of land concentration",
+   "health, represented by life expectancy, of education, and of per capita income",
+   "environment, represented by gas emissions, of forest area, and of air quality"
+  ],
+  "explanation": "The HDI brings together three dimensions: a long and healthy life (life expectancy), knowledge (education), and standard of living (per capita income). It does not include trade balance or population growth. It also does not directly consider emissions or forest area. The Gini index, a measure of inequality, is not part of the HDI, which is one of the criticisms of the indicator, although inequality-adjusted versions exist."
+ },
+ "88401aa4-e0ac-a0d7-253e-1fd900eb4479": {
+  "prompt": "On a map at a scale of 1:50,000, two cities are 3 cm apart. What is the actual distance between them, in km?",
+  "options": [
+   "2.41 km",
+   "1.50 km",
+   "3 km",
+   "6 km"
+  ],
+  "explanation": "Solution: Actual distance = 3 cm × 50,000 = 150,000 cm = 1.50 km (1 km = 100,000 cm). The correct value is 1.50 km. The other values come from common reasoning errors: 2.41 km comes from converting km to miles by multiplying by 1.609 instead of dividing; 6 km comes from dividing by the scale instead of multiplying; 3 km comes from reporting the map measurement without applying the scale. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "89a6ba1a-6df2-68ce-58ea-9f9d0f741ba6": {
+  "prompt": "Two neighboring municipalities form a microregion: the first has 66,000 inhabitants in 600 km² and the second has 414,000 inhabitants in 900 km². What is the population density of the microregion, in inhabitants/km²?",
+  "options": [
+   "533 inhabitants/km²",
+   "320 inhabitants/km²",
+   "1,600 inhabitants/km²",
+   "460 inhabitants/km²"
+  ],
+  "explanation": "Solution: Total population = 66,000 + 414,000 = 480,000; total area = 600 + 900 = 1,500 km²; density = 480,000/1,500 = 320.00 inhabitants/km². The correct value is 320 inhabitants/km². The other values come from common reasoning errors: 533 inhabitants/km² comes from dividing the total population by only the larger area; 1,600 inhabitants/km² comes from dividing the total population by the difference between the areas; 460 inhabitants/km² comes from using the density of the second area, ignoring the first. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "8a49e881-5a1c-12ca-9fa8-a1a545e76c21": {
+  "prompt": "Among the Brazilian states, the most recent was created by the 1988 Constitution, by splitting off from Goiás, and had its capital, Palmas, founded in 1989. It is",
+  "options": [
+   "Rondônia, a Northern state raised to statehood in 1981, before 1988",
+   "Mato Grosso do Sul, a Center-West state, created in 1977 by splitting off from Mato Grosso",
+   "Tocantins, a state in the North Region located between the Araguaia and Tocantins rivers",
+   "Amapá, a Northern state turned into a state in 1988, after being a federal territory"
+  ],
+  "explanation": "Tocantins was split off from Goiás and installed in 1989, with a planned capital in Palmas. Mato Grosso do Sul resulted from the split of Mato Grosso in 1977, and the state was installed in 1979. Amapá was also raised to statehood by the 1988 Constitution, but it came from a federal territory, not from a split of Goiás. Rondônia became a state in 1981, predating the constitutional text."
+ },
+ "8e905cb1-4104-3a66-3ffe-b3e92b87e374": {
+  "prompt": "Consider time zones of 15° of longitude per hour. For the live broadcast of a game, city A is on the 75° E meridian and city B is on the 60° E meridian (E = east, W = west). When it is 10h in A, what time is it in B (24-hour format, disregarding the date)?",
+  "options": [
+   "19h",
+   "09h",
+   "11h",
+   "01h"
+  ],
+  "explanation": "Solution: Δλ = -15° → -1 h (to the east it is ahead, to the west it is behind). 10h -1 h = 09h. The correct value is 09h. The other values come from common reasoning errors: 11h comes from applying the opposite direction (adding where one should subtract, east/west swapped); 01h comes from adding the absolute values of the longitudes, even though the two cities are in the same hemisphere (the correct approach is to subtract); 19h comes from treating the longitude difference in degrees as if it were in hours (adding Δλ directly, modulo 24). Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "949172fa-5ebc-11c8-d5b3-4eac04260711": {
+  "prompt": "In one year, a city of 2,500,000 inhabitants recorded 37,500 births and 22,500 deaths, in addition to 5,000 immigrants and 2,500 emigrants. What was the natural growth rate, as a percentage of the population?",
+  "options": [
+   "1.500%",
+   "0.800%",
+   "0.600%",
+   "6.000%"
+  ],
+  "explanation": "Solution: Natural growth = births − deaths (migration is not included) = 37,500 − 22,500 = 15,000; rate = 15,000/2,500,000 = 0.600%. The correct value is 0.600%. The other values come from common reasoning errors: 6.000% comes from using a base of 1,000 (‰) but presenting it as a percentage; 1.500% comes from using only the births (birth rate); 0.800% comes from adding the immigrants to the balance of births and deaths. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "9c7b8dee-1181-1697-3ec7-2de97c6fcf0b": {
+  "prompt": "Two neighboring municipalities form a microregion: the first has 31,200 inhabitants in 80 km² and the second has 34,800 inhabitants in 120 km². What is the population density of the microregion, in inhabitants/km²?",
+  "options": [
+   "330 inhabitants/km²",
+   "165 inhabitants/km²",
+   "680 inhabitants/km²",
+   "550 inhabitants/km²"
+  ],
+  "explanation": "Solution: Total population = 31,200 + 34,800 = 66,000; total area = 80 + 120 = 200 km²; density = 66,000/200 = 330.00 inhabitants/km². The correct value is 330 inhabitants/km². The other values come from common reasoning errors: 165 inhabitants/km² comes from dividing the density by 2 (number of municipalities); 680 inhabitants/km² comes from adding the densities of the two municipalities; 550 inhabitants/km² comes from dividing the total population by only the larger area. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "a33ec921-1478-362d-6aea-12b902510670": {
+  "prompt": "Two ports are 3.50 km apart in a straight line. On a map at a scale of 1:100,000, what will the distance between them be, in cm?",
+  "options": [
+   "5.63 cm",
+   "3.50 cm",
+   "350 cm",
+   "35 cm"
+  ],
+  "explanation": "Solution: 3.50 km = 350,000 cm; distance on the map = 350,000/100,000 = 3.50 cm. The correct value is 3.50 cm. The other values come from common reasoning errors: 5.63 cm comes from converting km to miles (× 1.609) before applying the scale; 35 cm comes from converting km to cm by multiplying by 1,000,000; 350 cm comes from converting km to cm by multiplying by 10,000,000. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "a388a61c-cfbd-337c-dd90-ee14295d7717": {
+  "prompt": "In one year, a city of 4,000,000 inhabitants recorded 80,000 births and 16,000 deaths, in addition to 12,000 immigrants and 4,000 emigrants. What was the natural growth rate, as a percentage of the population?",
+  "options": [
+   "0.016%",
+   "1.800%",
+   "0.400%",
+   "1.600%"
+  ],
+  "explanation": "Solution: Natural growth = births − deaths (migration is not included) = 80,000 − 16,000 = 64,000; rate = 64,000/4,000,000 = 1.600%. The correct value is 1.600%. The other values come from common reasoning errors: 0.016% comes from reporting the fraction, without multiplying by 100; 0.400% comes from using only the deaths (mortality rate); 1.800% comes from including the net migration balance (calculating total growth). Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "a498b194-e0e5-4248-5b62-131a427f4bfb": {
+  "prompt": "On a map at a scale of 1:500,000, two cities are 5 cm apart. What is the actual distance between them, in km?",
+  "options": [
+   "25 km",
+   "25,000 km",
+   "250 km",
+   "2,500 km"
+  ],
+  "explanation": "Solution: Actual distance = 5 cm × 500,000 = 2,500,000 cm = 25 km (1 km = 100,000 cm). The correct value is 25 km. The other values come from common reasoning errors: 250 km comes from dividing by 10,000, treating 1 km as 10,000 cm; 2,500 km comes from dividing by 1,000, treating 1 km as 1,000 cm; 25,000 km comes from dividing by 100 (converting cm to m, not to km). Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "b1306369-3ad9-2d39-5a62-350c227923eb": {
+  "prompt": "In one year, a city of 500,000 inhabitants recorded 11,000 births and 4,000 deaths, in addition to 1,500 immigrants and 1,000 emigrants. What was the natural growth rate, as a percentage of the population?",
+  "options": [
+   "0.800%",
+   "3.000%",
+   "1.400%",
+   "2.200%"
+  ],
+  "explanation": "Solution: Natural growth = births − deaths (migration is not included) = 11,000 − 4,000 = 7,000; rate = 7,000/500,000 = 1.400%. The correct value is 1.400%. The other values come from common reasoning errors: 0.800% comes from using only the deaths (mortality rate); 2.200% comes from using only the births (birth rate); 3.000% comes from adding births and deaths instead of subtracting them. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "b586f6aa-3d22-84ed-3c50-1c12a33b9873": {
+  "prompt": "In recent decades, the share of manufacturing in Brazil's GDP has declined, while exports of primary products, such as soybeans and ore, have gained weight. This process, discussed by economists as deindustrialization, can be described as",
+  "options": [
+   "nationalization of industrial companies, which came under the control of the federal government",
+   "an increase in industry's share of GDP, with the creation of technology hubs in every state",
+   "a loss of relative weight of industry, with fewer industrial jobs and more weight of services",
+   "the closure of most factories, which made the country stop producing manufactured goods"
+  ],
+  "explanation": "Deindustrialization means a decline in industry's share of GDP and employment, accompanied by relative growth of services and of primary-product exports, without implying that the country stops producing manufactured goods. The hypothesis of total closure is an exaggeration: Brazil still has a relevant industrial base. An increase in industrial share would be the opposite of the process described. Nationalization is not associated with the phenomenon nor was it its result."
+ },
+ "b70701d2-266c-8ae4-22e0-d38a04f20772": {
+  "prompt": "The so-called Green Revolution spread improved seeds, fertilizers, pesticides, and mechanization over large areas starting in the twentieth century. Among its most discussed effects is",
+  "options": [
+   "the complete replacement of agriculture by extractive activities in native forests",
+   "increased productivity, accompanied by dependence on industrial inputs and environmental and social pressures",
+   "the total elimination of the need for external inputs, making the producer self-sufficient",
+   "reduced productivity, which led to the abandonment of commercial crops, as a consequence of the immediate exhaustion of the soil"
+  ],
+  "explanation": "The Green Revolution raised productivity through the technological package, but it increased dependence on inputs (seeds, fertilizers, pesticides), favored large producers, and generated environmental impacts, such as contamination and erosion. It did not eliminate external inputs, but expanded them; it did not reduce productivity; and it did not replace agriculture with extractivism."
+ },
+ "b89db94b-eb3f-82e0-2f73-6c9cae8a9ccc": {
+  "prompt": "Two neighboring municipalities form a microregion: the first has 48,000 inhabitants in 2,400 km² and the second has 27,600 inhabitants in 120 km². What is the population density of the microregion, in inhabitants/km²?",
+  "options": [
+   "33 inhabitants/km²",
+   "30 inhabitants/km²",
+   "250 inhabitants/km²",
+   "230 inhabitants/km²"
+  ],
+  "explanation": "Solution: Total population = 48,000 + 27,600 = 75,600; total area = 2,400 + 120 = 2,520 km²; density = 75,600/2,520 = 30.00 inhabitants/km². The correct value is 30 inhabitants/km². The other values come from common reasoning errors: 250 inhabitants/km² comes from adding the densities of the two municipalities; 230 inhabitants/km² comes from using the density of the second area, ignoring the first; 33 inhabitants/km² comes from dividing the total population by the difference between the areas. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "bc6b5475-2f63-6ad4-4350-266aee4bd4e1": {
+  "prompt": "In one year, a city of 200,000 inhabitants recorded 4,400 births and 1,800 deaths, in addition to 1,000 immigrants and 200 emigrants. What was the natural growth rate, as a percentage of the population?",
+  "options": [
+   "1.300%",
+   "1.700%",
+   "2.700%",
+   "1.800%"
+  ],
+  "explanation": "Solution: Natural growth = births − deaths (migration is not included) = 4,400 − 1,800 = 2,600; rate = 2,600/200,000 = 1.300%. The correct value is 1.300%. The other values come from common reasoning errors: 2.700% comes from adding births and immigrants, without subtracting deaths; 1.700% comes from including the net migration balance (calculating total growth); 1.800% comes from adding the immigrants to the balance of births and deaths. Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ },
+ "bccbd9f1-bf83-f41d-323a-ef920942480d": {
+  "prompt": "Consider time zones of 15° of longitude per hour. For a connecting flight, city A is on the 45° E meridian and city B is on the 15° W meridian (E = east, W = west). When it is 11h in A, what time is it in B (24-hour format, disregarding the date)?",
+  "options": [
+   "09h",
+   "15h",
+   "23h",
+   "07h"
+  ],
+  "explanation": "Solution: Δλ = -60° → -4 h (to the east it is ahead, to the west it is behind). 11h -4 h = 07h. The correct value is 07h. The other values come from common reasoning errors: 15h comes from applying the opposite direction (adding where one should subtract, east/west swapped); 09h comes from subtracting the absolute values of the longitudes, even though the cities are in opposite hemispheres (the correct approach is to add); 23h comes from treating the longitude difference in degrees as if it were in hours (adding Δλ directly, modulo 24). Checking which concept applies to the problem statement before calculating avoids these mistakes."
+ }
+}

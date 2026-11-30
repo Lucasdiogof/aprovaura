@@ -1,0 +1,1002 @@
+{
+ "5e54489d-6294-9d0d-7167-c952b0baac3d": {
+  "prompt": "De un grupo de 9 personas, se debe formar una comisión de 2 miembros, todos con la misma función. ¿Cuántas comisiones distintas son posibles?",
+  "options": [
+   "45",
+   "81",
+   "36",
+   "72"
+  ],
+  "explanation": "Resolución: Todos tienen la misma función, por lo tanto el orden de la elección no importa: C(9,2) = 36. El valor correcto es 36. Los demás valores provienen de errores comunes de razonamiento: 72 resulta de quien contó arreglos (variaciones; el orden importa), pero todos los miembros tienen la misma función; 81 resulta de quien permitió repetir a la misma persona en más de un puesto; 45 resulta de quien usó combinación con repetición, que permite elegir a la misma persona más de una vez. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "774aa638-f941-58c3-157e-0e3f0b2fc0eb": {
+  "prompt": "Una urna contiene 4 bolas rojas y 6 azules. Se extraen dos bolas al azar, una después de la otra, sin reposición. ¿Cuál es la probabilidad de que las dos tengan el mismo color?",
+  "options": [
+   "2/5",
+   "8/15",
+   "7/15",
+   "13/25"
+  ],
+  "explanation": "Casos favorables: dos rojas C(4,2) = 6 más dos azules C(6,2) = 15, total 21. Casos posibles: C(10,2) = 45. Probabilidad 21/45 = 7/15. Por qué las demás son incorrectas: 8/15 es la probabilidad de colores diferentes, el complemento; 13/25 (0,52) sería el resultado con reposición, 0,4² + 0,6², pero aquí no hay reposición; 2/5 es solo la probabilidad de que la primera bola sea roja, lo que no responde a la pregunta."
+ },
+ "85565075-91e5-2147-0d7e-0372d1d9dfd9": {
+  "prompt": "De un grupo de 6 personas, se deben elegir 3 para ocupar los cargos de presidente, secretario y tesorero, cada persona en un cargo. ¿De cuántas maneras se puede hacer esto?",
+  "options": [
+   "56",
+   "20",
+   "216",
+   "120"
+  ],
+  "explanation": "Resolución: Cada persona ocupa un cargo distinto, por lo tanto el orden importa: A(6,3) = 120. El valor correcto es 120. Los demás valores provienen de errores comunes de razonamiento: 20 resulta de quien contó combinaciones (orden irrelevante), pero cargos distintos hacen relevante el orden; 216 resulta de quien permitió repetir a la misma persona en más de un puesto; 56 resulta de quien usó combinación con repetición, que permite elegir a la misma persona más de una vez. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "9bfd61f8-d08f-4d79-48a8-c515ab2f96ec": {
+  "prompt": "De un grupo de 8 personas, se debe formar una comisión de 3 miembros, todos con la misma función. ¿Cuántas comisiones distintas son posibles?",
+  "options": [
+   "512",
+   "56",
+   "120",
+   "336"
+  ],
+  "explanation": "Resolución: Todos tienen la misma función, por lo tanto el orden de la elección no importa: C(8,3) = 56. El valor correcto es 56. Los demás valores provienen de errores comunes de razonamiento: 336 resulta de quien contó arreglos (variaciones; el orden importa), pero todos los miembros tienen la misma función; 512 resulta de quien permitió repetir a la misma persona en más de un puesto; 120 resulta de quien usó combinación con repetición, que permite elegir a la misma persona más de una vez. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "a4ad0ff9-ff46-959b-cf38-4404fa4d3d96": {
+  "prompt": "¿De cuántas maneras pueden formar una fila 5 personas distintas, de modo que dos de ellas, Ana y Bia, queden siempre una al lado de la otra (en cualquier orden entre sí)?",
+  "options": [
+   "48 maneras",
+   "24 maneras",
+   "120 maneras",
+   "96 maneras"
+  ],
+  "explanation": "Tratando a Ana y Bia como un bloque: 4! = 24 filas, multiplicado por 2 órdenes internos = 48. Conviene verificar siempre la unidad y la interpretación del enunciado antes de elegir. Por qué las demás son incorrectas: 120 maneras es 5!, sin la restricción; 24 maneras olvida el intercambio de orden entre Ana y Bia; 96 maneras cuenta 4!·4, errando el número de órdenes internos."
+ },
+ "06e03e2b-d698-052a-70d2-5d350d271e4e": {
+  "prompt": "El Código de Hammurabi, redactado en Babilonia hacia el 1750 a. C., prevé penas como \"ojo por ojo, diente por diente\". Sin embargo, las penas variaban según la posición social: si el agresor hería a un hombre libre, recibía el mismo castigo, pero, si hería a un esclavizado, pagaba una indemnización a su dueño. Esto indica que el Código",
+  "options": [
+   "prohibía las penas físicas, sustituidas por multas de igual valor, cualquiera que fuera el delito cometido",
+   "establecía la igualdad plena ante la ley, sin distinción de clase social ni de condición jurídica",
+   "reconocía la ley como límite a la venganza, pero mantenía desigualdades entre grupos sociales ante la justicia",
+   "era una lista de normas religiosas, sin aplicación práctica en los tribunales de Babilonia"
+  ],
+  "explanation": "La ley del talión limitaba la represalia a la proporción de la ofensa, pero las penas variaban según el estatus de las personas involucradas, lo que revela una sociedad jerarquizada. No había igualdad ante la ley. Los castigos físicos estaban previstos, y las multas no eran iguales para todos. El texto era aplicado por los jueces, además de tener valor simbólico y religioso, y no se limitaba a un listado de normas rituales."
+ },
+ "8b8b29cf-8341-7791-c5fe-bd3053f72334": {
+  "prompt": "En la República romana, la lucha entre patricios y plebeyos resultó en conquistas como el tribunado de la plebe, cuyos miembros podían vetar decisiones de los magistrados, y la escritura de la Ley de las Doce Tablas, hacia el 450 a. C. Estos hechos revelan que",
+  "options": [
+   "los patricios abolieron la esclavitud por deudas y reconocieron la igualdad política y económica de los habitantes",
+   "el Senado perdió sus poderes, que pasaron a ser ejercidos por un rey elegido por los plebeyos",
+   "la presión de los plebeyos amplió la participación política y dio previsibilidad a las leyes, antes interpretadas por los patricios",
+   "las leyes se mantuvieron secretas, de modo que los magistrados patricios pudieran interpretar el derecho como quisieran"
+  ],
+  "explanation": "La escritura de las leyes limitó la arbitrariedad de los magistrados patricios, que antes interpretaban costumbres no escritas, y el tribunado permitió a la plebe proteger sus intereses. No hubo igualdad plena: la esclavitud persistió, y la esclavitud por deudas solo fue limitada más tarde. El Senado siguió siendo poderoso, y Roma no tuvo rey en la República. Y la publicidad de las leyes fue justamente una conquista plebeya."
+ },
+ "b0b50acd-0ffd-e07a-eec3-194c635361d8": {
+  "prompt": "En la Atenas del siglo V a. C., todos los ciudadanos podían participar en la Asamblea (Ekklesía) y votar las decisiones de la ciudad. Sin embargo, solo se consideraban ciudadanos los hombres libres, hijos de padre y madre atenienses. Esto significa que la democracia ateniense era",
+  "options": [
+   "directa, pero restringida a una minoría, pues excluía a mujeres, extranjeros y esclavizados de la participación política",
+   "hereditaria, ya que los cargos se transmitían por las familias aristocráticas, sin ninguna participación popular",
+   "universal, ya que los habitantes de la ciudad, incluidos esclavizados y extranjeros, tenían derecho a voto",
+   "representativa, pues los ciudadanos elegían diputados para decidir en su nombre en los asuntos de la ciudad"
+  ],
+  "explanation": "La democracia ateniense era directa, pues los ciudadanos decidían personalmente en la Asamblea, pero la ciudadanía era limitada: mujeres, metecos (extranjeros) y esclavizados no votaban. No se trataba de un régimen representativo, en el que se eligen diputados. No era universal. Y, aunque había aristócratas influyentes, muchos cargos se sorteaban y la Asamblea estaba abierta a todos los ciudadanos."
+ },
+ "cbc5d778-3309-8225-ddea-85b6625d748f": {
+  "prompt": "En la democracia ateniense del siglo V a. C., ¿quiénes podían participar directamente en las decisiones de la Asamblea (Ecclesia)?",
+  "options": [
+   "Los hombres adultos nacidos de padres atenienses, es decir, los ciudadanos, con exclusión de mujeres, extranjeros y esclavizados",
+   "Todos los habitantes de la ciudad, incluidas mujeres, extranjeros residentes y esclavizados, con igualdad de votos",
+   "Los representantes elegidos por regiones, que votaban en nombre de la población en una asamblea permanente",
+   "Solo los grandes propietarios de tierras, que formaban la aristocracia y heredaban el derecho de decidir"
+  ],
+  "explanation": "La democracia ateniense era directa, pero restringida: solo tenían derecho de voto en la Ecclesia los hombres adultos hijos de atenienses. Mujeres, extranjeros (metecos) y esclavizados quedaban fuera, lo que desmiente la idea de participación universal. El poder no se limitaba a propietarios aristocráticos, pues reformas anteriores ampliaron la ciudadanía, y no había representantes elegidos por región, ya que los ciudadanos decidían personalmente."
+ },
+ "dd1c43e8-c9d2-6bb9-ca5d-aabf4b9602c3": {
+  "prompt": "A lo largo de los siglos I y II d. C., la expansión territorial de Roma disminuyó, y la oferta de prisioneros de guerra, que abastecían el trabajo esclavo, se redujo. Al mismo tiempo, las grandes propiedades pasaron a ser explotadas por colonos, campesinos atados a la tierra por deudas y obligaciones. Esta transformación ayuda a explicar",
+  "options": [
+   "la crisis del esclavismo y el paso gradual a relaciones de trabajo que anticipan la servidumbre medieval",
+   "la ampliación de las conquistas romanas, que resultó en una oferta creciente de esclavizados y en la ampliación del latifundio",
+   "el fin del latifundio, que fue sustituido por pequeñas propiedades de campesinos libres, dueños de sus medios de producción",
+   "el fortalecimiento del comercio con las provincias, que exigió la sustitución del campo por el trabajo en las ciudades"
+  ],
+  "explanation": "Sin nuevas conquistas, el precio de los esclavizados subió, y los propietarios pasaron a arrendar tierras a colonos, que pagaban parte de la producción y veían reducida su libertad de movimiento, lo que presagia la servidumbre feudal. El fin de las conquistas contradice la hipótesis de ampliación. El latifundio no desapareció, y la economía se ruralizó, en lugar de concentrarse en las ciudades."
+ },
+ "ef7eae23-7a57-8b0d-5576-250c82feeb2a": {
+  "prompt": "'En nuestra ciudad, todos participan en las decisiones de la asamblea, y las leyes valen para todos los ciudadanos por igual.' (texto elaborado para esta pregunta)\nLa afirmación remite a la democracia ateniense. Considerando sus límites históricos, es correcto afirmar que esa democracia",
+  "options": [
+   "era representativa y garantizaba voto universal a todos los habitantes adultos de la ciudad",
+   "extendía la ciudadanía a los esclavizados, que votaban en igualdad con los propietarios",
+   "era directa, pero excluía de la ciudadanía a mujeres, extranjeros y personas esclavizadas",
+   "prescindía de asambleas, pues las decisiones eran tomadas por un único monarca hereditario"
+  ],
+  "explanation": "En Atenas, los ciudadanos votaban directamente en la asamblea, pero la ciudadanía era privilegio de hombres adultos nacidos de padres atenienses; mujeres, extranjeros y esclavizados quedaban fuera. Por eso no era representativa ni universal, no se basaba en un monarca hereditario y no incluía a los esclavizados, que no tenían derechos políticos."
+ },
+ "f7460431-b229-8b08-147d-c8ecefe64bdd": {
+  "prompt": "Después de las Guerras Médicas (490-479 a. C.), en las que las ciudades griegas derrotaron a los persas, Atenas lideró la Liga de Delos, alianza que recaudaba contribuciones para la defensa común. Con el tiempo, Atenas pasó a usar el tesoro de la Liga en su beneficio y a impedir que los aliados salieran de ella. Esta evolución muestra",
+  "options": [
+   "la victoria de Persia, que logró mantener el dominio sobre las ciudades griegas y recaudar tributos de todas ellas",
+   "la unificación política definitiva de toda Grecia, que pasó a formar un Estado único bajo el liderazgo de Esparta",
+   "la transformación de una alianza defensiva en instrumento del imperialismo de Atenas, rival de Esparta",
+   "el fin de la democracia en Atenas, sustituida por una monarquía hereditaria apoyada por las ciudades aliadas"
+  ],
+  "explanation": "La Liga de Delos, creada para proteger a las ciudades contra nuevas invasiones persas, fue convirtiéndose en un imperio comandado por Atenas, que cobraba tributos y castigaba las deserciones. Ese dominio fortaleció la rivalidad con Esparta y la Liga del Peloponeso, y condujo a la Guerra del Peloponeso (431-404 a. C.). Grecia no fue unificada en ese momento. Los persas fueron derrotados. Y Atenas mantuvo la democracia, que alcanzó su apogeo bajo Pericles."
+ },
+ "1ea7a09d-39a4-82a3-5334-d88257780cd3": {
+  "prompt": "El conjunto de la Pampulha, en Belo Horizonte, proyectado por Oscar Niemeyer en la década de 1940, es visto como hito de la arquitectura moderna brasileña. ¿Qué característica contribuye a esa lectura?",
+  "options": [
+   "Retorno al eclecticismo neoclásico, con fachadas de columnas jónicas y ornamentación en estuco inspirada en palacios europeos",
+   "Formas curvas en hormigón armado, como la bóveda de la iglesia, en diálogo con azulejos de Portinari y paisajismo de Burle Marx",
+   "Uso de tapia pisada y techo a cuatro aguas, en referencia directa a la casa bandeirista (vivienda de los bandeirantes paulistas) de los siglos anteriores",
+   "Estructura metálica aparente importada, sin relación con las artes plásticas, para marcar la neutralidad de la obra"
+  ],
+  "explanation": "La Pampulha une arquitectura, artes plásticas y paisajismo y explora la libertad plástica del hormigón armado, lo que la convierte en hito del modernismo. El neoclasicismo y el eclecticismo son anteriores y opuestos a esa propuesta. La estructura metálica importada no define el conjunto, que valora la integración con las artes. La tapia pisada es una técnica colonial y no aparece en la obra."
+ },
+ "3d54469a-ac80-113b-1119-29e1ed316799": {
+  "prompt": "El oficio de las baianas de acarajé está reconocido en Brasil como patrimonio cultural inmaterial. ¿Cuál es la razón de este tipo de reconocimiento?",
+  "options": [
+   "Impedir cambios en la receta, prohibiendo cualquier variación hecha por nuevas cocineras y vendedoras",
+   "Proteger un saber tradicional transmitido entre generaciones y ligado a la identidad de una comunidad",
+   "Preservar el edificio donde se vende el plato, por el valor arquitectónico de sus paredes y techos",
+   "Garantizar que la receta sea patentada por una empresa, con exclusividad de venta en todo el país"
+  ],
+  "explanation": "El patrimonio inmaterial incluye saberes, oficios y celebraciones; el registro reconoce y apoya la continuidad del saber de las baianas, ligado a la religiosidad y a la cultura afrobrasileña. No se trata de proteger un edificio mediante tombamento, de patentar la receta ni de congelar la práctica, pues las tradiciones vivas se transforman."
+ },
+ "5ea889af-06ab-ab8d-20e1-0c6648608dbc": {
+  "prompt": "El tombamento es un instrumento legal de protección del patrimonio cultural. En general, se aplica a",
+  "options": [
+   "ideas filosóficas y creencias personales, que pueden registrarse en libros por cualquier ciudadano",
+   "productos industriales fabricados en serie, elegidos por su popularidad en el mercado minorista",
+   "canciones y danzas transmitidas oralmente, que existen solo durante las presentaciones",
+   "bienes materiales de valor histórico, artístico o paisajístico, como edificios y conjuntos urbanos"
+  ],
+  "explanation": "El tombamento protege bienes materiales, muebles o inmuebles, de relevancia histórica, artística o paisajística, como casonas, centros históricos y acervos. Los saberes y celebraciones están protegidos por otro instrumento, el registro del patrimonio inmaterial. Las ideas personales y los productos de serie no encajan en el tombamento."
+ },
+ "96262ea4-70c7-41ed-f869-3f9b8ca1f228": {
+  "prompt": "En la restauración de un edificio histórico, la teoría de la restauración recomienda que las partes rehechas sean distinguibles del original y reversibles. ¿Cuál es la justificación?",
+  "options": [
+   "Valorar la creación del restaurador, que debe imprimir su estilo contemporáneo e imponerse al original",
+   "Evitar el falso histórico y permitir que la intervención pueda retirarse sin dañar el original",
+   "Preservar la apariencia original del edificio, de modo que nadie pueda identificar lo que fue rehecho",
+   "Garantizar estabilidad estructural definitiva, con materiales que se funden con el original y no pueden retirarse"
+  ],
+  "explanation": "Distinguir lo antiguo de lo nuevo evita inducir al público a error sobre la autenticidad del bien (el falso histórico), y la reversibilidad permite rehacer o retirar la intervención sin pérdida del original. Camuflar lo rehecho es justamente lo que el principio rechaza; imprimir el estilo del restaurador lo impone sobre el bien que debería preservarse; y los materiales que se funden con el original y no pueden retirarse contradicen la reversibilidad."
+ },
+ "9c9fc4a4-168f-734e-0ba6-974ae5af019f": {
+  "prompt": "En Brasil, el tombamento de un bien cultural tiene como finalidad principal",
+  "options": [
+   "congelar el valor de mercado del bien para evitar la especulación.",
+   "prohibir cualquier visita al bien para garantizar su conservación.",
+   "transferir obligatoriamente la propiedad del bien al poder público.",
+   "evitar la destrucción o la desnaturalización del bien, preservando su valor."
+  ],
+  "explanation": "Clave A: el tombamento protege bienes de valor histórico, artístico o cultural; el propietario conserva la posesión. Por qué las demás son incorrectas: B) el tombamento no transfiere la propiedad. C) no prohíbe la visita; restringe las alteraciones. D) la finalidad es la preservación, no el control de precios."
+ },
+ "d252210c-d6c4-c5c4-e811-b0c6e7c525cf": {
+  "prompt": "Según la definición de museo adoptada por el Consejo Internacional de Museos (ICOM), ¿qué conjunto de funciones describe mejor el papel de estas instituciones?",
+  "options": [
+   "Valorar únicamente la producción erudita de épocas pasadas, tomada como patrón de calidad, sin espacio para manifestaciones populares",
+   "Conservar, investigar y comunicar el patrimonio, con acciones educativas y de acceso, al servicio de la sociedad y de su desarrollo",
+   "Coleccionar y exponer objetos de valor estético para la contemplación, sin investigación ni acciones educativas, pues su función termina en la exhibición",
+   "Guardar los acervos en depósitos cerrados, restringiendo el acceso del público, pues la función central del museo sería evitar el desgaste de las piezas"
+  ],
+  "explanation": "Los museos conservan, investigan y comunican el patrimonio al público, con actividades educativas y de acceso, al servicio de la sociedad. Guardar los acervos cerrados contradice la función de comunicación y acceso. Coleccionar y exponer sin investigación ni educación reduce el museo a la exhibición e ignora funciones centrales. Valorar solo la producción erudita del pasado ignora la diversidad de las manifestaciones culturales, que los museos contemporáneos buscan representar."
+ },
+ "ec187d5d-1ac6-bbb0-2cb1-378a3342d845": {
+  "prompt": "El Plano Piloto de Brasilia, concebido por Lúcio Costa, es conocido por su organización urbana. ¿Qué alternativa describe correctamente esa organización?",
+  "options": [
+   "Dos ejes que se cruzan, uno con las superquadras (supermanzanas) residenciales y otro con los edificios administrativos y monumentos",
+   "Trama de calles estrechas e irregulares en torno a una plaza central con iglesia matriz, como en las villas coloniales",
+   "Barrios jardín aislados y conectados por avenidas a un centro comercial privado, sin áreas públicas de convivencia",
+   "Anillos concéntricos alrededor de un puerto, con ocupación espontánea de las laderas y vías radiales de acceso"
+  ],
+  "explanation": "La correcta describe el cruce del Eixo Rodoviário-Residencial, con las superquadras, y del Eixo Monumental, con la Esplanada dos Ministérios. La primera alternativa incorrecta describe el trazado colonial orgánico, opuesto al plan racional modernista. La segunda recuerda a ciudades portuarias de crecimiento espontáneo, sin proyecto previo. La tercera se confunde con loteos privados, mientras que Brasilia fue pensada con amplios espacios públicos y áreas verdes."
+ },
+ "ef4d736e-1fb6-3c97-2282-26312f8836a6": {
+  "prompt": "El edificio del Museo de Arte de São Paulo (MASP), en la Avenida Paulista, proyectado por Lina Bo Bardi, es recordado por su solución estructural. ¿Cuál es?",
+  "options": [
+   "Columnata continua en las cuatro fachadas, con pilotis regulares que sostienen la losa del piso expositivo",
+   "Cúpula geodésica ligera apoyada en un anillo metálico, que prescinde de pilares internos y cubre toda la plaza",
+   "Secuencia de arcos de ladrillo visto, que distribuyen el peso del edificio sobre muros de piedra en el subsuelo",
+   "Cuerpo principal suspendido por dos pórticos de hormigón pretensado, que dejan libre un vano de unos 74 metros"
+  ],
+  "explanation": "El MASP tiene el volumen principal elevado por pórticos laterales, con un vano libre de unos 74 m que preserva la vista del Trianon y abre un espacio público bajo el edificio. La columnata de pilotis sería una solución común del modernismo, pero no es la del MASP. La cúpula geodésica y los arcos de ladrillo no corresponden al proyecto, hecho en hormigón y vidrio."
+ },
+ "09e59bb9-b6dc-63c5-3f5e-552463509eef": {
+  "prompt": "Una estudiante afirma que Estambul es la capital de Turquía, por ser la mayor ciudad del país, con más de 15 millones de habitantes. La afirmación es",
+  "options": [
+   "correcta, pues la capital debe ser la ciudad más poblada en los países de forma unitaria",
+   "correcta, pues Estambul se mantuvo como capital después del fin del Imperio otomano en 1923",
+   "incorrecta, pues la capital es Esmirna, principal puerto del país, situado en el litoral del mar Egeo",
+   "incorrecta, pues la capital es Ankara, elegida en 1923 por la República recién fundada"
+  ],
+  "explanation": "Con la proclamación de la República, en 1923, Mustafa Kemal hizo de Ankara la capital, en el centro de Anatolia, alejando el poder del antiguo centro otomano en Estambul, aunque esta fuera la mayor ciudad. Esmirna es un puerto importante, pero no es capital. La idea de que la capital es siempre la mayor ciudad es falsa, como muestran Brasilia, Canberra y Washington, entre muchos otros ejemplos."
+ },
+ "0ea15e69-5ea3-93c7-4004-7dc350c337ae": {
+  "prompt": "El desierto de Gobi, entre China y Mongolia, tiene inviernos muy fríos y veranos calurosos, con gran amplitud térmica anual. Su aridez se debe principalmente",
+  "options": [
+   "a la influencia de una corriente marina fría, que baña el litoral e inhibe la formación de lluvias",
+   "a la presencia de volcanes activos, cuyas cenizas absorben la humedad del aire e impiden las lluvias",
+   "a la posición ecuatorial, con vientos alisios secos soplando todo el año sobre la meseta",
+   "a la continentalidad, pues está lejos de los océanos, y a la barrera de montañas que lo rodean"
+  ],
+  "explanation": "El Gobi es un desierto de latitudes medias en el interior de Asia, lejos del mar y protegido de la humedad por cadenas como el Himalaya y otras montañas, lo que genera poca lluvia y gran amplitud térmica. No hay litoral con corriente fría en el lugar. La región no es ecuatorial, y sus inviernos son rigurosos. Los volcanes no son la causa de la aridez, y las cenizas no impiden la formación de lluvia a gran escala."
+ },
+ "74582adb-16ff-e730-b4b7-cfb6e3cc5002": {
+  "prompt": "Los montes Apalaches, en el este de Estados Unidos, tienen altitudes modestas, en general inferiores a 2.100 metros, y formas redondeadas, aunque son resultado de plegamientos. Esto ocurre porque",
+  "options": [
+   "son una cadena muy antigua, desgastada por cientos de millones de años de erosión",
+   "están hechos de rocas sedimentarias blandas, que se depositaron sobre el litoral del Atlántico Norte",
+   "son una cadena reciente, aún en formación, que ganará altitud en los próximos millones de años",
+   "se formaron por volcanes de lava poco viscosa, que se extendió y creó colinas de cima plana"
+  ],
+  "explanation": "Los Apalaches se formaron hace cientos de millones de años y fueron desgastados por la erosión, de modo que hoy tienen picos bajos y redondeados, a diferencia de las Rocosas y los Andes, que son más jóvenes. La cadena no es reciente ni está en alzamiento activo. Su origen es tectónico, y no volcánico. Su génesis involucra la colisión de continentes y rocas metamórficas, y no solo depósitos sedimentarios recientes."
+ },
+ "a2fc9c01-6f07-de55-1c31-bcb9abef668a": {
+  "prompt": "El mar de la China Meridional es escenario de disputas entre China, Vietnam, Filipinas y otros países por islas y arrecifes, como los archipiélagos de Spratly y Paracel. El interés en la región se explica, en gran parte,",
+  "options": [
+   "por la importancia de las rutas marítimas, por las áreas de pesca y por las posibles reservas de petróleo",
+   "por la inexistencia de leyes del mar, lo que vuelve la región libre para cualquier explotación sin restricciones",
+   "por la existencia de grandes glaciares, que son fuente de agua dulce para los países del Sudeste Asiático",
+   "por la presencia de tierras cultivables, que pueden alimentar a la población de toda Asia"
+  ],
+  "explanation": "Por el mar de la China Meridional pasa gran parte del comercio marítimo mundial, y la región reúne caladeros y posibles reservas de hidrocarburos, lo que motiva reivindicaciones de soberanía sobre islas y zonas económicas exclusivas. No hay glaciares en el lugar. Las islas son pequeñas y poco aptas para la agricultura. La región está comprendida en la Convención de las Naciones Unidas sobre el Derecho del Mar, y el desacuerdo es sobre su interpretación."
+ },
+ "a506a16f-3605-ecaa-2078-b01e6c4d0b7c": {
+  "prompt": "La cordillera del Atlas, en el noroeste de África, atraviesa Marruecos, Argelia y Túnez. Desde el punto de vista climático, funciona como",
+  "options": [
+   "una frontera política natural que separa a los países árabes de los países de colonización europea",
+   "un límite que aísla la selva ecuatorial de la sabana, a lo largo de la costa del golfo de Guinea",
+   "una divisoria entre las cuencas del río Nilo y del río Congo, que corren en direcciones opuestas",
+   "una barrera que separa el litoral mediterráneo, más húmedo, del Sahara, al sur, que es árido"
+  ],
+  "explanation": "El Atlas bloquea parte de la humedad del Mediterráneo, y por eso sus laderas orientadas al mar tienen clima más húmedo, mientras que, al sur, avanza el Sahara. Las fronteras de los países norteafricanos no siguen el trazado del Atlas. El Nilo y el Congo están muy al este y al sur de la cordillera. La selva ecuatorial y la sabana se sitúan en África central y en el golfo de Guinea, lejos del Atlas."
+ },
+ "f2a3c64c-a5f1-6340-a80c-6d3b74301492": {
+  "prompt": "La cordillera de los Andes acompaña el litoral oeste de América del Sur y es escenario de frecuentes terremotos y de intenso vulcanismo. Esa actividad se explica",
+  "options": [
+   "por el alejamiento entre la placa Africana y la Sudamericana, que forma una grieta de volcanes activos",
+   "por el roce entre la placa Antártica y la placa del Caribe, que separa las Américas del Sur y Central",
+   "por la convergencia entre la placa de Nazca y la Sudamericana, con subducción de la primera",
+   "por la estabilidad de un escudo cristalino antiguo, que concentra la energía térmica en su superficie"
+  ],
+  "explanation": "Los Andes resultan de la subducción de la placa oceánica de Nazca bajo la placa Sudamericana, lo que provoca plegamientos, terremotos y volcanes. El alejamiento entre África y América del Sur ocurre en medio del Atlántico, lejos de los Andes. La placa Antártica y la del Caribe no explican el proceso. Los escudos cristalinos antiguos son estables y no generan este tipo de actividad, que es típica de los bordes de placas."
+ },
+ "0297d00d-3f59-dba4-e5b8-ccbf5a0f0a40": {
+  "prompt": "En un día caluroso y seco, una planta cierra parcialmente sus estomas. ¿Cuál es la consecuencia principal de esa respuesta?",
+  "options": [
+   "La planta amplía la tasa de fotosíntesis, pues la concentración de CO2 en el interior de la hoja aumenta con el cierre.",
+   "La planta aumenta la absorción de agua por las raíces, porque el cierre de los estomas crea presión positiva en el xilema.",
+   "La planta interrumpe la respiración celular, ya que el oxígeno solo puede obtenerse a través de los estomas abiertos.",
+   "La planta reduce la pérdida de agua por transpiración, pero disminuye la entrada de CO2 y, con ello, la tasa de fotosíntesis."
+  ],
+  "explanation": "Los estomas regulan el equilibrio entre perder agua y captar CO2. Con el cierre parcial, la transpiración disminuye, lo que protege a la planta de la deshidratación, pero la entrada de CO2 también cae, limitando la fotosíntesis. La absorción de agua no aumenta, pues el flujo en el xilema depende de la transpiración, y no de una presión positiva generada por el cierre. La respiración no cesa: continúa con el oxígeno producido en la fotosíntesis y el que entra por otras vías. El CO2 interno no aumenta, porque la entrada disminuye."
+ },
+ "1c57deb4-5f30-6ff4-ceb4-b77d361afba6": {
+  "prompt": "Los musgos forman alfombras bajas sobre rocas y troncos húmedos y rara vez superan unos pocos centímetros de altura. ¿Qué alternativa presenta características que explican ese porte y la dependencia de la humedad?",
+  "options": [
+   "Ausencia de clorofila, que obliga a los musgos a absorber materia orgánica de troncos y rocas, y producción de semillas sensibles a la desecación.",
+   "Presencia de xilema lignificado, que vuelve el tallo demasiado rígido para crecer en altura, y polinización hecha por insectos en ambientes húmedos.",
+   "Ausencia de vasos conductores verdaderos, que limita el transporte de agua a distancias cortas, y gametos flagelados dependientes del agua.",
+   "Ausencia de estomas y de cutícula en todas las fases, lo que impide cualquier intercambio gaseoso, y reproducción obligatoria por fragmentación del talo."
+  ],
+  "explanation": "Las briófitas no tienen xilema ni floema verdaderos, y el transporte por difusión y capilaridad solo es eficiente en distancias pequeñas, lo que limita el porte; además, los anterozoides flagelados nadan en una película de agua hasta la oosfera. Los musgos tienen clorofila y son fotosintéticos, y no producen semillas. No tienen xilema lignificado ni flores. Poseen estomas en la fase esporofítica, y también se reproducen por esporas."
+ },
+ "2beb0b20-cfdd-bf98-95c5-dae7e8b8f2f0": {
+  "prompt": "En un experimento, se retiró un anillo de corteza (floema y tejidos externos) alrededor del tronco de un árbol, preservando el xilema. Semanas después, se observó dilatación del tronco justo encima del anillo y marchitamiento gradual de las raíces. ¿Cómo se explica el resultado?",
+  "options": [
+   "El floema, que lleva savia elaborada a las raíces, fue interrumpido; los azúcares se acumularon encima del anillo y las raíces quedaron sin alimento.",
+   "El floema, que conduce agua y sales de las raíces a las hojas, fue interrumpido; los minerales se acumularon encima del anillo y las raíces se marchitaron.",
+   "El anillo eliminó el cámbium vascular, que pasó a producir más xilema encima del corte, y esa producción excesiva formó la dilatación observada.",
+   "El xilema, que conduce savia bruta de las raíces a las hojas, fue interrumpido; el agua se acumuló encima del anillo y las raíces quedaron sin alimento."
+  ],
+  "explanation": "El floema transporta la savia elaborada, rica en sacarosa, de las hojas al resto de la planta. Al ser interrumpido, los azúcares se acumulan encima del anillo, y las raíces, sin ese suministro, dejan de funcionar y se marchitan. El xilema fue preservado, y sigue llevando agua. El floema no lleva agua y sales de las raíces a las hojas, tarea del xilema. La dilatación se debe a la acumulación de savia elaborada, y la hipótesis del cámbium no explica el marchitamiento de las raíces."
+ },
+ "3a53f08c-3c94-de19-8c8e-d28baf59e94d": {
+  "prompt": "En un período de sequía, una planta cierra sus estomas durante el día, en respuesta a la hormona ácido abscísico. ¿Cuál es la consecuencia de esa respuesta para la planta?",
+  "options": [
+   "Aumenta la pérdida de agua, pero favorece la entrada de O₂ necesario para la respiración celular de las hojas.",
+   "Aumenta la absorción de agua por las raíces y eleva la tasa de fotosíntesis, pues el CO₂ pasa a acumularse en las hojas.",
+   "Reduce la pérdida de agua por transpiración, pero disminuye la entrada de CO₂ y, con ello, limita la fotosíntesis.",
+   "Impide la pérdida de agua sin afectar la fotosíntesis, pues el CO₂ necesario entra por la cutícula, que es permeable a los gases."
+  ],
+  "explanation": "Los estomas son la principal vía de intercambio gaseoso y de salida de vapor de agua; cerrarlos ahorra agua, pero reduce la difusión de CO₂ hacia el interior de la hoja, y la fotosíntesis disminuye. El cierre no aumenta la absorción por las raíces y no acumula CO₂ de forma útil. La cutícula es poco permeable a los gases, justamente para evitar la pérdida de agua. Cerrar los estomas disminuye, y no aumenta, la pérdida de agua."
+ },
+ "5207aa00-fda9-0654-2f59-81afbb6c0c3d": {
+  "prompt": "Plántulas de avena cultivadas en la oscuridad fueron iluminadas por un solo lado, y el coleóptilo se curvó hacia la luz. ¿Qué explicación corresponde al fototropismo positivo observado?",
+  "options": [
+   "La luz lateral concentra la auxina en el lado iluminado, donde estimula mayor alargamiento celular y curva el tallo hacia la luz.",
+   "La luz estimula la producción de etileno en el lado iluminado, que acelera el envejecimiento de esas células y curva el tallo hacia ellas.",
+   "La luz lateral desplaza la auxina hacia el lado sombreado, donde estimula mayor alargamiento celular y curva el ápice hacia la luz.",
+   "La luz abre los estomas del lado iluminado, y la mayor pérdida de agua disminuye la turgencia de ese lado, lo que curva el tallo hacia la luz."
+  ],
+  "explanation": "La auxina migra hacia el lado menos iluminado y allí promueve mayor crecimiento por alargamiento celular; como el lado sombreado crece más, el órgano se curva hacia la luz. Si la auxina se concentrara en el lado iluminado, la curvatura sería en dirección contraria a la luz. El etileno actúa en la maduración y la senescencia y no explica esa curvatura. La pérdida de turgencia del lado iluminado produciría encogimiento, y el estoma no es el mecanismo del fototropismo."
+ },
+ "bb1510fa-70dd-5485-95e7-38e5b14c60ff": {
+  "prompt": "En las angiospermas ocurre doble fecundación en el saco embrionario. Sobre los resultados de esa fecundación, es correcto afirmar:",
+  "options": [
+   "Los dos núcleos espermáticos fecundan dos oosferas y forman dos cigotos diploides, de los cuales uno origina el embrión y el otro, el endospermo.",
+   "Un núcleo espermático fecunda la oosfera y forma el cigoto diploide; el otro se une a las antípodas y forma el endospermo diploide.",
+   "Un núcleo espermático fecunda la oosfera y forma el cigoto diploide; el otro se une a los dos núcleos polares y forma el endospermo triploide.",
+   "Un núcleo espermático fecunda la oosfera y forma el cigoto haploide; el otro se une a las sinérgidas y forma el endospermo diploide."
+  ],
+  "explanation": "Un núcleo espermático (n) se une a la oosfera (n) y origina el cigoto 2n; el otro se une a los dos núcleos polares (n + n) y origina el endospermo 3n, tejido nutritivo de la semilla. El cigoto es diploide, y no haploide. Hay una única oosfera, y no dos. Las sinérgidas y las antípodas no participan en la formación del endospermo, que depende de los núcleos polares."
+ },
+ "e8ae7956-4b3f-6783-8367-2a129a2adbf0": {
+  "prompt": "En las angiospermas ocurre la doble fecundación: un núcleo espermático fecunda la oosfera y otro se une a los dos núcleos polares, formando el endospermo. En una especie cuyas células del esporofito tienen 20 cromosomas (2n = 20), ¿cuántos cromosomas tiene cada célula del endospermo?",
+  "options": [
+   "20 cromosomas, pues el endospermo es diploide, como el embrión.",
+   "10 cromosomas, pues el endospermo es haploide, como los gametos.",
+   "40 cromosomas, pues el endospermo es tetraploide, formado por dos fecundaciones completas.",
+   "30 cromosomas, pues el endospermo es triploide, formado por tres juegos haploides."
+  ],
+  "explanation": "Cada gameto o núcleo polar es haploide (n = 10). El endospermo resulta de la unión de un núcleo espermático (n) con dos núcleos polares (n + n), por lo tanto es triploide (3n = 30). La respuesta de 10 considera solo un juego haploide e ignora la fusión con los núcleos polares. La de 20 equivale al cigoto, que se forma con un solo núcleo espermático y la oosfera. La de 40 supone dos fecundaciones completas, pero el segundo núcleo espermático se une a dos núcleos polares, y no a dos oosferas."
+ },
+ "fd8d0441-1fe9-be29-da85-66edf6405c78": {
+  "prompt": "Un helecho adulto, con hojas grandes y soros marrones en la cara inferior, se cultiva en una maceta. En relación con su ciclo de vida, es correcto afirmar:",
+  "options": [
+   "La planta visible es el esporofito diploide; en los soros, las células sufren mitosis y producen esporas diploides que originan directamente nuevos helechos.",
+   "La planta visible es el gametofito haploide; en los soros, sus células sufren mitosis y producen semillas que germinan en suelo húmedo.",
+   "La planta visible es el gametofito haploide; en los soros, sus células sufren meiosis y producen gametos que se fusionan y forman el cigoto.",
+   "La planta visible es el esporofito diploide; en los soros, las células sufren meiosis y producen esporas haploides que originan el gametofito (prótalo)."
+  ],
+  "explanation": "En las pteridofitas, la fase duradera y visible es el esporofito 2n; en los soros, la meiosis genera esporas n, que germinan y forman el prótalo, pequeño gametofito que produce gametos por mitosis. El gametofito no es la planta visible. Las esporas producidas por meiosis son haploides, y no originan helechos de forma directa. Los helechos no forman semillas, que surgen solo en gimnospermas y angiospermas."
+ },
+ "0099738b-17d5-603a-b2c4-55899a7da689": {
+  "prompt": "En un mapa a escala 1:50.000, una reserva ambiental ocupa 50 cm². ¿Cuál es el área real de la reserva, en km²? (1 km² = 10¹⁰ cm²)",
+  "options": [
+   "125 km²",
+   "0,12 km²",
+   "1.250 km²",
+   "12,50 km²"
+  ],
+  "explanation": "Resolución: Las escalas de área varían con el cuadrado: 50·50.000² cm² = 125.000.000.000 cm² = 12,50 km². El valor correcto es 12,50 km². Los demás valores provienen de errores comunes de razonamiento: 0,12 km² resulta de quien usó 1 km² = 10^12 cm² por error; 125 km² resulta de quien usó 1 km² = 10^9 cm² por error; 1.250 km² resulta de quien usó 1 km² = 100.000.000 cm² por error. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "0522506f-4b18-8482-bf4c-bf1f61003040": {
+  "prompt": "Una distancia real de 0,75 km está representada por 3 cm en un mapa. ¿Cuál es el denominador N de la escala 1:N de ese mapa?",
+  "options": [
+   "250",
+   "225.000",
+   "250.000",
+   "25.000"
+  ],
+  "explanation": "Resolución: 0,75 km = 75.000 cm; escala = 3 : 75.000 = 1 : 25.000. El valor correcto es 25.000. Los demás valores provienen de errores comunes de razonamiento: 250 resulta de quien convirtió km a cm multiplicando por 1.000; 250.000 resulta de quien convirtió km a cm multiplicando por 1.000.000; 225.000 resulta de quien multiplicó la distancia real en cm por los cm del mapa. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "05512b2c-be76-5c24-4c94-34b1bf6a2588": {
+  "prompt": "Dos municipios vecinos forman una microrregión: el primero tiene 351.000 habitantes en 900 km² y el segundo, 462.000 habitantes en 600 km². ¿Cuál es la densidad demográfica de la microrregión, en hab/km²?",
+  "options": [
+   "903 hab/km²",
+   "542 hab/km²",
+   "271 hab/km²",
+   "390 hab/km²"
+  ],
+  "explanation": "Resolución: Población total = 351.000 + 462.000 = 813.000; área total = 900 + 600 = 1.500 km²; densidad = 813.000/1.500 = 542,00 hab/km². El valor correcto es 542 hab/km². Los demás valores provienen de errores comunes de razonamiento: 390 hab/km² resulta de quien usó la densidad de la primera área, ignorando la segunda; 271 hab/km² resulta de quien dividió la densidad entre 2 (número de municipios); 903 hab/km² resulta de quien dividió la población total solo entre la mayor área. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "08c36015-34e1-17dc-1d96-9e74dcfd761a": {
+  "prompt": "Dos municipios vecinos forman una microrregión: el primero tiene 450.000 habitantes en 900 km² y el segundo, 84.000 habitantes en 300 km². ¿Cuál es la densidad demográfica de la microrregión, en hab/km²?",
+  "options": [
+   "445 hab/km²",
+   "222 hab/km²",
+   "780 hab/km²",
+   "280 hab/km²"
+  ],
+  "explanation": "Resolución: Población total = 450.000 + 84.000 = 534.000; área total = 900 + 300 = 1.200 km²; densidad = 534.000/1.200 = 445,00 hab/km². El valor correcto es 445 hab/km². Los demás valores provienen de errores comunes de razonamiento: 280 hab/km² resulta de quien usó la densidad de la segunda área, ignorando la primera; 222 hab/km² resulta de quien dividió la densidad entre 2 (número de municipios); 780 hab/km² resulta de quien sumó las densidades de los dos municipios. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "092bfa0a-483c-3aa9-8bab-110a1de14eb9": {
+  "prompt": "En un año, una ciudad de 800.000 habitantes registró 17.600 nacimientos y 3.200 defunciones, además de 800 inmigrantes y 2.400 emigrantes. ¿Cuál fue la tasa de crecimiento vegetativo, como porcentaje de la población?",
+  "options": [
+   "1,800%",
+   "2,300%",
+   "180,000%",
+   "2,600%"
+  ],
+  "explanation": "Resolución: Crecimiento vegetativo = nacimientos − defunciones (la migración no entra) = 17.600 − 3.200 = 14.400; tasa = 14.400/800.000 = 1,800%. El valor correcto es 1,800%. Los demás valores provienen de errores comunes de razonamiento: 2,600% resulta de quien sumó nacimientos y defunciones en lugar de restarlos; 2,300% resulta de quien sumó nacimientos e inmigrantes, sin descontar las defunciones; 180,000% resulta de quien usó la base de 10 mil en lugar de 100. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "093ce40a-575b-7fac-505b-3719f0af3e77": {
+  "prompt": "Considerando la clasificación del relieve brasileño, ¿qué forma de relieve ocupa la mayor parte del territorio del país?",
+  "options": [
+   "Las llanuras, formadas por deposición reciente de sedimentos y distribuidas por casi todo el país",
+   "Las depresiones, áreas rebajadas con respecto a su entorno, que forman la mayor parte del interior del país",
+   "Las mesetas, de estructura geológica antigua y muy desgastada por la erosión a lo largo del tiempo",
+   "Las montañas, resultantes de plegamientos modernos y presentes en todas las regiones brasileñas"
+  ],
+  "explanation": "El territorio brasileño está dominado por mesetas, formadas en estructuras antiguas y desgastadas por la erosión, mientras que las llanuras se restringen a franjas como la Amazonia, el Pantanal y tramos del litoral. Las depresiones, áreas rebajadas con respecto a su entorno, ocupan una porción mucho menor que las mesetas. Brasil no tiene cadenas de plegamientos modernos, que se dan en bordes de placas, de modo que las montañas, en el sentido de grandes cordilleras, no predominan."
+ },
+ "09e3b83c-7736-cd8d-a80e-d678e60133f4": {
+  "prompt": "Dos municipios vecinos forman una microrregión: el primero tiene 213.000 habitantes en 300 km² y el segundo, 390.000 habitantes en 600 km². ¿Cuál es la densidad demográfica de la microrregión, en hab/km²?",
+  "options": [
+   "670 hab/km²",
+   "650 hab/km²",
+   "2.010 hab/km²",
+   "1.005 hab/km²"
+  ],
+  "explanation": "Resolución: Población total = 213.000 + 390.000 = 603.000; área total = 300 + 600 = 900 km²; densidad = 603.000/900 = 670,00 hab/km². El valor correcto es 670 hab/km². Los demás valores provienen de errores comunes de razonamiento: 650 hab/km² resulta de quien usó la densidad de la segunda área, ignorando la primera; 2.010 hab/km² resulta de quien dividió la población total entre la diferencia entre las áreas; 1.005 hab/km² resulta de quien dividió la población total solo entre la mayor área. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "0ad12b17-ec15-a33d-cf5b-b48b73b9b777": {
+  "prompt": "En un mapa a escala 1:500.000, una reserva ambiental ocupa 5 cm². ¿Cuál es el área real de la reserva, en km²? (1 km² = 10¹⁰ cm²)",
+  "options": [
+   "125 km²",
+   "12,50 km²",
+   "25 km²",
+   "1,25 km²"
+  ],
+  "explanation": "Resolución: Las escalas de área varían con el cuadrado: 5·500.000² cm² = 1.250.000.000.000 cm² = 125 km². El valor correcto es 125 km². Los demás valores provienen de errores comunes de razonamiento: 25 km² resulta de quien multiplicó el área por la escala (sin elevar al cuadrado) y convirtió cm a km (÷ 100.000); 1,25 km² resulta de quien usó 1 km² = 10^12 cm² por error; 12,50 km² resulta de quien usó 1 km² = 10^11 cm² por error. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "0dc40192-ec57-f146-677b-f747915e8ec4": {
+  "prompt": "En un año, una ciudad de 1.200.000 habitantes registró 26.400 nacimientos y 7.200 defunciones, además de 2.400 inmigrantes y 2.400 emigrantes. ¿Cuál fue la tasa de crecimiento vegetativo, como porcentaje de la población?",
+  "options": [
+   "0,600%",
+   "2,200%",
+   "1,600%",
+   "0,016%"
+  ],
+  "explanation": "Resolución: Crecimiento vegetativo = nacimientos − defunciones (la migración no entra) = 26.400 − 7.200 = 19.200; tasa = 19.200/1.200.000 = 1,600%. El valor correcto es 1,600%. Los demás valores provienen de errores comunes de razonamiento: 0,016% resulta de quien informó la fracción, sin multiplicar por 100; 0,600% resulta de quien usó solo las defunciones (tasa de mortalidad); 2,200% resulta de quien usó solo los nacimientos (tasa de natalidad). Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "1272203a-06f1-69c7-9c01-0830cd97cdde": {
+  "prompt": "Dos municipios vecinos forman una microrregión: el primero tiene 60.000 habitantes en 80 km² y el segundo, 13.200 habitantes en 120 km². ¿Cuál es la densidad demográfica de la microrregión, en hab/km²?",
+  "options": [
+   "366 hab/km²",
+   "750 hab/km²",
+   "110 hab/km²",
+   "610 hab/km²"
+  ],
+  "explanation": "Resolución: Población total = 60.000 + 13.200 = 73.200; área total = 80 + 120 = 200 km²; densidad = 73.200/200 = 366,00 hab/km². El valor correcto es 366 hab/km². Los demás valores provienen de errores comunes de razonamiento: 110 hab/km² resulta de quien usó la densidad de la segunda área, ignorando la primera; 610 hab/km² resulta de quien dividió la población total solo entre la mayor área; 750 hab/km² resulta de quien usó la densidad de la primera área, ignorando la segunda. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "12fb42ad-8394-e74d-a1f3-6297f4439767": {
+  "prompt": "Dos puertos distan 1 km en línea recta. En un mapa a escala 1:25.000, ¿cuál será la distancia entre ellos, en cm?",
+  "options": [
+   "2,49 cm",
+   "4 cm",
+   "0,40 cm",
+   "1 cm"
+  ],
+  "explanation": "Resolución: 1 km = 100.000 cm; distancia en el mapa = 100.000/25.000 = 4 cm. El valor correcto es 4 cm. Los demás valores provienen de errores comunes de razonamiento: 0,40 cm resulta de quien convirtió km a cm multiplicando por 10.000; 2,49 cm resulta de quien trató los km como millas (÷ 1,609) antes de aplicar la escala; 1 cm resulta de quien mantuvo el valor en km, sin aplicar la escala. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "16588c4d-a9ae-f325-b46c-81182fe35810": {
+  "prompt": "En regiones de sierras próximas al litoral, como en tramos de la Serra do Mar, es común que llueva mucho en las laderas orientadas hacia el mar. El fenómeno que explica esa lluvia es la precipitación",
+  "options": [
+   "convectiva, en la que el océano se evapora solo de noche y forma nubes sobre el continente",
+   "orográfica, en la que el aire húmedo sube por la ladera, se enfría y se condensa",
+   "frontal estacionaria, en la que el aire caliente y el frío nunca se encuentran",
+   "de origen polar, en la que la nieve se derrite y escurre por los escarpes"
+  ],
+  "explanation": "En la lluvia orográfica, los vientos húmedos del océano encuentran el relieve, suben, se enfrían y condensan el vapor, lloviendo en la vertiente de barlovento. La convectiva depende del calentamiento del suelo y no de una barrera montañosa; la idea de nieve derritiéndose no describe lluvia de ladera en el clima brasileño; y la lluvia frontal ocurre justamente por el encuentro entre masas de aire de temperaturas diferentes."
+ },
+ "16f8f3e9-b9de-933a-c127-f7598c3fe4b6": {
+  "prompt": "Una región del hemisferio norte, con inviernos largos y rigurosos, veranos cortos y vegetación dominada por bosques de pinos y abetos de hojas aciculares, forma una franja continua en Siberia y en Canadá. Esa vegetación corresponde a",
+  "options": [
+   "un bosque templado caducifolio, de árboles que pierden las hojas en otoño, en clima benigno",
+   "la taiga, bosque de coníferas adaptado al frío, con árboles que conservan el follaje",
+   "la tundra, vegetación rastrera de musgos y líquenes, que se da en áreas más frías, sin árboles",
+   "la estepa, formación de gramíneas de áreas semiáridas de latitudes medias, sin bosques continuos"
+  ],
+  "explanation": "La taiga es el bosque boreal de coníferas, como pinos y abetos, adaptado a inviernos largos, y se extiende por Eurasia y América del Norte. La tundra queda más al norte, con musgos y líquenes, y no tiene árboles. El bosque caducifolio aparece en clima templado más benigno. La estepa es de gramíneas, y no de coníferas, y se da en climas semiáridos, como en Asia Central."
+ },
+ "1748b3be-afd1-2428-9a92-b2d822b874cd": {
+  "prompt": "Considere husos horarios de 15° de longitud por hora. Para la transmisión en vivo de un partido, la ciudad A está sobre el meridiano 60° E y la ciudad B sobre el meridiano 75° E (E = este, O = oeste). ¿Cuál es la diferencia horaria entre las dos ciudades, en horas?",
+  "options": [
+   "15 h",
+   "0,50 h",
+   "1 h",
+   "9 h"
+  ],
+  "explanation": "Resolución: Δλ = 15° (mismo hemisferio: diferencia); 15/15 = 1 h. El valor correcto es 1 h. Los demás valores provienen de errores comunes de razonamiento: 9 h resulta de quien sumó los módulos de las longitudes, aunque las dos ciudades están en el mismo hemisferio (lo correcto es restar); 0,50 h resulta de quien usó 30° por hora en lugar de 15°; 15 h resulta de quien informó la diferencia en grados, sin convertir a horas. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "1871a76c-c9c0-71fd-847b-c9374d68ae20": {
+  "prompt": "En un mapa a escala 1:1.000.000, una reserva ambiental ocupa 15 cm². ¿Cuál es el área real de la reserva, en km²? (1 km² = 10¹⁰ cm²)",
+  "options": [
+   "15 km²",
+   "150 km²",
+   "15.000 km²",
+   "1.500 km²"
+  ],
+  "explanation": "Resolución: Las escalas de área varían con el cuadrado: 15·1.000.000² cm² = 15.000.000.000.000 cm² = 1.500 km². El valor correcto es 1.500 km². Los demás valores provienen de errores comunes de razonamiento: 15 km² resulta de quien usó 1 km² = 10^12 cm² por error; 150 km² resulta de quien multiplicó el área por la escala (sin elevar al cuadrado) y convirtió cm a km (÷ 100.000); 15.000 km² resulta de quien usó 1 km² = 10^9 cm² por error. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "19864f02-0eac-daa4-e758-203d640fce7a": {
+  "prompt": "De acuerdo con el Censo Demográfico de 2022 del IBGE (Instituto Brasileño de Geografía y Estadística), el estado brasileño que ocupaba el segundo lugar en población, solo por detrás de São Paulo, era",
+  "options": [
+   "Minas Gerais, con aproximadamente 20 millones de habitantes",
+   "Paraná, con aproximadamente 12 millones de habitantes",
+   "Bahía, con aproximadamente 15 millones de habitantes",
+   "Río de Janeiro, con aproximadamente 17 millones de habitantes"
+  ],
+  "explanation": "En el Censo 2022, São Paulo tenía cerca de 44 millones de habitantes, seguido por Minas Gerais, con cerca de 20,5 millones. Río de Janeiro quedó en tercer lugar, con cerca de 16 millones, y Bahía en cuarto, con cerca de 14 millones. Paraná aparece más abajo, con cerca de 11 millones. El orden de los estados más poblados cambió poco en las últimas décadas, pero los valores deben verificarse en los datos del IBGE."
+ },
+ "1d074fab-88e9-43ae-35e3-0b4f5c16d2ee": {
+  "prompt": "Considere husos horarios de 15° de longitud por hora. Para una videoconferencia, la ciudad A está sobre el meridiano 90° O y la ciudad B sobre el meridiano 30° O (E = este, O = oeste). Cuando son las 23h en A, ¿qué hora es en B (formato de 24 horas, sin considerar la fecha)?",
+  "options": [
+   "07h",
+   "19h",
+   "03h",
+   "11h"
+  ],
+  "explanation": "Resolución: Δλ = 60° → +4 h (hacia el este se adelanta, hacia el oeste se atrasa). 23h +4 h = 03h. El valor correcto es 03h. Los demás valores provienen de errores comunes de razonamiento: 19h resulta de quien aplicó el sentido contrario (sumó donde debía restar, con este/oeste intercambiados); 07h resulta de quien sumó los módulos de las longitudes, aunque las dos ciudades están en el mismo hemisferio (lo correcto es restar); 11h resulta de quien trató la diferencia de longitud en grados como si fuera en horas (sumó Δλ directamente, módulo 24). Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "26b5f4d7-0598-e33e-0227-8682f075c5e1": {
+  "prompt": "Una distancia real de 4 km está representada por 4 cm en un mapa. ¿Cuál es el denominador N de la escala 1:N de ese mapa?",
+  "options": [
+   "400.000",
+   "10.000.000",
+   "100.000",
+   "1"
+  ],
+  "explanation": "Resolución: 4 km = 400.000 cm; escala = 4 : 400.000 = 1 : 100.000. El valor correcto es 100.000. Los demás valores provienen de errores comunes de razonamiento: 1 resulta de quien dividió los km entre los cm del mapa, sin convertir unidades; 10.000.000 resulta de quien convirtió km a cm multiplicando por 10.000.000; 400.000 resulta de quien usó la distancia real en cm sin dividir entre los cm del mapa. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "289c177f-df88-50ef-d2e0-1eaaf3ddca3f": {
+  "prompt": "Dos municipios vecinos forman una microrregión: el primero tiene 310.500 habitantes en 450 km² y el segundo, 81.000 habitantes en 300 km². ¿Cuál es la densidad demográfica de la microrregión, en hab/km²?",
+  "options": [
+   "960 hab/km²",
+   "870 hab/km²",
+   "522 hab/km²",
+   "480 hab/km²"
+  ],
+  "explanation": "Resolución: Población total = 310.500 + 81.000 = 391.500; área total = 450 + 300 = 750 km²; densidad = 391.500/750 = 522,00 hab/km². El valor correcto es 522 hab/km². Los demás valores provienen de errores comunes de razonamiento: 480 hab/km² resulta de quien calculó el promedio simple de las dos densidades; 960 hab/km² resulta de quien sumó las densidades de los dos municipios; 870 hab/km² resulta de quien dividió la población total solo entre la mayor área. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "28de2015-8299-48f4-cadf-54fa959d69cc": {
+  "prompt": "El potencial hidroeléctrico de un río es mayor cuando combina gran volumen de agua con desniveles en el lecho. Por eso, en Brasil, muchas centrales se instalaron en ríos",
+  "options": [
+   "intermitentes, que se secan todos los años",
+   "de llanura, que son totalmente planos y anchos",
+   "subterráneos, que corren en cavernas profundas",
+   "de meseta, que tienen caídas y rápidos"
+  ],
+  "explanation": "Los ríos de meseta presentan desniveles (caídas, cataratas), lo que facilita el aprovechamiento de la energía del agua. Los de llanura tienen poca caída, lo que reduce el potencial; los intermitentes no ofrecen caudal continuo; y los subterráneos no se aprovechan en grandes centrales."
+ },
+ "2921a1d7-0ccd-da1f-7ba0-fcafe8b213e7": {
+  "prompt": "Dos municipios vecinos forman una microrregión: el primero tiene 102.000 habitantes en 300 km² y el segundo, 225.000 habitantes en 450 km². ¿Cuál es la densidad demográfica de la microrregión, en hab/km²?",
+  "options": [
+   "840 hab/km²",
+   "436 hab/km²",
+   "2.180 hab/km²",
+   "420 hab/km²"
+  ],
+  "explanation": "Resolución: Población total = 102.000 + 225.000 = 327.000; área total = 300 + 450 = 750 km²; densidad = 327.000/750 = 436,00 hab/km². El valor correcto es 436 hab/km². Los demás valores provienen de errores comunes de razonamiento: 420 hab/km² resulta de quien calculó el promedio simple de las dos densidades; 2.180 hab/km² resulta de quien dividió la población total entre la diferencia entre las áreas; 840 hab/km² resulta de quien sumó las densidades de los dos municipios. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "376139f5-8cf9-d7ea-11f4-089637b298db": {
+  "prompt": "El Pantanal de Mato Grosso es una extensa llanura sedimentaria en la que los ríos se desbordan en el verano lluvioso y las aguas retroceden en la estación seca. Ese ciclo de crecida y vaciante",
+  "options": [
+   "ocurre debido al derretimiento de glaciares, que abastecen los ríos de la llanura en períodos regulares",
+   "condiciona la vida de especies vegetales y animales, pues renueva nutrientes y forma lagunas",
+   "impide la existencia de vida animal en la región, que queda sumergida durante todo el año, sin excepción",
+   "es resultado del represamiento artificial por hidroeléctricas, que controlan el caudal de los ríos pantaneros"
+  ],
+  "explanation": "El pulso de inundación del Pantanal resulta del relieve plano y de las lluvias de verano en las áreas de meseta vecinas, lo que renueva nutrientes y crea ambientes acuáticos y terrestres alternados, con gran diversidad de fauna. La región no permanece inundada todo el año. No hay glaciares en la cuenca. Las crecidas son naturales, y el régimen no depende de represas, aunque las hidroeléctricas en las cabeceras puedan alterarlo."
+ },
+ "390a737c-d1b2-b91e-8816-4ffa8640ceed": {
+  "prompt": "Considere husos horarios de 15° de longitud por hora. Para un vuelo con conexión, la ciudad A está sobre el meridiano 120° E y la ciudad B sobre el meridiano 45° O (E = este, O = oeste). ¿Cuál es la diferencia horaria entre las dos ciudades, en horas?",
+  "options": [
+   "165 h",
+   "5,50 h",
+   "5 h",
+   "11 h"
+  ],
+  "explanation": "Resolución: Δλ = 165° (hemisferios opuestos: suma); 165/15 = 11 h. El valor correcto es 11 h. Los demás valores provienen de errores comunes de razonamiento: 5 h resulta de quien restó los módulos de las longitudes, aunque las ciudades están en hemisferios opuestos (lo correcto es sumar); 5,50 h resulta de quien usó 30° por hora en lugar de 15°; 165 h resulta de quien informó la diferencia en grados, sin convertir a horas. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "3cbff426-ae9e-13bc-8e02-de0afdabab73": {
+  "prompt": "En un año, una ciudad de 500.000 habitantes registró 10.000 nacimientos y 3.000 defunciones, además de 1.000 inmigrantes y 500 emigrantes. ¿Cuál fue la tasa de crecimiento vegetativo, como porcentaje de la población?",
+  "options": [
+   "0,600%",
+   "1,400%",
+   "0,014%",
+   "1,300%"
+  ],
+  "explanation": "Resolución: Crecimiento vegetativo = nacimientos − defunciones (la migración no entra) = 10.000 − 3.000 = 7.000; tasa = 7.000/500.000 = 1,400%. El valor correcto es 1,400%. Los demás valores provienen de errores comunes de razonamiento: 0,014% resulta de quien informó la fracción, sin multiplicar por 100; 1,300% resulta de quien descontó los emigrantes del saldo vegetativo; 0,600% resulta de quien usó solo las defunciones (tasa de mortalidad). Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "3d09ce94-8fa3-dc33-be20-34cb4d2598ea": {
+  "prompt": "En un mapa a escala 1:2.000.000, dos ciudades distan 15 cm. ¿Cuál es la distancia real entre ellas, en km?",
+  "options": [
+   "300 km",
+   "30 km",
+   "20 km",
+   "0,75 km"
+  ],
+  "explanation": "Resolución: Distancia real = 15 cm × 2.000.000 = 30.000.000 cm = 300 km (1 km = 100.000 cm). El valor correcto es 300 km. Los demás valores provienen de errores comunes de razonamiento: 20 km resulta de quien convirtió solo la escala a km, sin multiplicar por la medida; 30 km resulta de quien dividió entre 1.000.000, tratando 1 km como 1.000.000 cm; 0,75 km resulta de quien dividió entre la escala en lugar de multiplicar. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "3e5a0930-7360-4deb-18d2-5d0ac691c09c": {
+  "prompt": "En un año, una ciudad de 200.000 habitantes registró 3.000 nacimientos y 1.600 defunciones, además de 1.000 inmigrantes y 200 emigrantes. ¿Cuál fue la tasa de crecimiento vegetativo, como porcentaje de la población?",
+  "options": [
+   "2,300%",
+   "2,000%",
+   "1,200%",
+   "0,700%"
+  ],
+  "explanation": "Resolución: Crecimiento vegetativo = nacimientos − defunciones (la migración no entra) = 3.000 − 1.600 = 1.400; tasa = 1.400/200.000 = 0,700%. El valor correcto es 0,700%. Los demás valores provienen de errores comunes de razonamiento: 2,300% resulta de quien sumó nacimientos y defunciones en lugar de restarlos; 2,000% resulta de quien sumó nacimientos e inmigrantes, sin descontar las defunciones; 1,200% resulta de quien sumó los inmigrantes al saldo de nacimientos y defunciones. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "42c1e2ce-1917-c75d-c102-a5b763f9a8bd": {
+  "prompt": "Dos municipios vecinos forman una microrregión: el primero tiene 59.200 habitantes en 80 km² y el segundo, 18.000 habitantes en 120 km². ¿Cuál es la densidad demográfica de la microrregión, en hab/km²?",
+  "options": [
+   "386 hab/km²",
+   "740 hab/km²",
+   "643 hab/km²",
+   "445 hab/km²"
+  ],
+  "explanation": "Resolución: Población total = 59.200 + 18.000 = 77.200; área total = 80 + 120 = 200 km²; densidad = 77.200/200 = 386,00 hab/km². El valor correcto es 386 hab/km². Los demás valores provienen de errores comunes de razonamiento: 740 hab/km² resulta de quien usó la densidad de la primera área, ignorando la segunda; 643 hab/km² resulta de quien dividió la población total solo entre la mayor área; 445 hab/km² resulta de quien calculó el promedio simple de las dos densidades. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "44d4da4d-3562-dd9c-4007-5cbedcd2dabe": {
+  "prompt": "En muchas metrópolis brasileñas, la población de bajos ingresos ocupa laderas empinadas, márgenes de ríos y periferias lejanas, mientras que las áreas centrales bien servidas de transporte y comercio son ocupadas por grupos de mayores ingresos. Ese patrón se explica principalmente",
+  "options": [
+   "por la baja natalidad de los grupos de mayores ingresos, que ocupan densamente los espacios centrales",
+   "por la inexistencia de legislación urbana en Brasil, que impide toda forma de planificación en las ciudades",
+   "por la preferencia cultural de los más pobres por vivir lejos del trabajo, en contacto con la naturaleza",
+   "por el funcionamiento del mercado de suelo, que encarece las áreas servidas y aleja a los más pobres"
+  ],
+  "explanation": "La segregación socioespacial se debe al precio del suelo urbano: las áreas con infraestructura valen más y son accesibles a los más ricos, mientras que los pobres ocupan lugares baratos, muchas veces de riesgo. Vivir lejos no es una elección cultural, sino un efecto del ingreso. Brasil tiene normas urbanas, como el Estatuto da Cidade (Estatuto de la Ciudad), aunque no siempre se cumplan. La natalidad no explica el patrón de ocupación del espacio urbano."
+ },
+ "4556d5ed-13ce-e064-e57c-0ce7bedb0736": {
+  "prompt": "Dos municipios vecinos forman una microrregión: el primero tiene 16.800 habitantes en 120 km² y el segundo, 44.000 habitantes en 80 km². ¿Cuál es la densidad demográfica de la microrregión, en hab/km²?",
+  "options": [
+   "550 hab/km²",
+   "1.520 hab/km²",
+   "345 hab/km²",
+   "304 hab/km²"
+  ],
+  "explanation": "Resolución: Población total = 16.800 + 44.000 = 60.800; área total = 120 + 80 = 200 km²; densidad = 60.800/200 = 304,00 hab/km². El valor correcto es 304 hab/km². Los demás valores provienen de errores comunes de razonamiento: 550 hab/km² resulta de quien usó la densidad de la segunda área, ignorando la primera; 345 hab/km² resulta de quien calculó el promedio simple de las dos densidades; 1.520 hab/km² resulta de quien dividió la población total entre la diferencia entre las áreas. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "45b673ba-8b97-a721-9aea-ab39becc6ed4": {
+  "prompt": "Considere husos horarios de 15° de longitud por hora. Para una videoconferencia, la ciudad A está sobre el meridiano 45° O y la ciudad B sobre el meridiano 120° E (E = este, O = oeste). Cuando son las 14h en A, ¿qué hora es en B (formato de 24 horas, sin considerar la fecha)?",
+  "options": [
+   "19h",
+   "11h",
+   "01h",
+   "03h"
+  ],
+  "explanation": "Resolución: Δλ = 165° → +11 h (hacia el este se adelanta, hacia el oeste se atrasa). 14h +11 h = 01h. El valor correcto es 01h. Los demás valores provienen de errores comunes de razonamiento: 03h resulta de quien aplicó el sentido contrario (sumó donde debía restar, con este/oeste intercambiados); 19h resulta de quien restó los módulos de las longitudes, aunque las ciudades están en hemisferios opuestos (lo correcto es sumar); 11h resulta de quien trató la diferencia de longitud en grados como si fuera en horas (sumó Δλ directamente, módulo 24). Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "486745c1-6fc4-2469-bb7d-3667fbf5f2e1": {
+  "prompt": "En un año, una ciudad de 200.000 habitantes registró 2.600 nacimientos y 1.600 defunciones, además de 600 inmigrantes y 800 emigrantes. ¿Cuál fue la tasa de crecimiento vegetativo, como porcentaje de la población?",
+  "options": [
+   "0,100%",
+   "5,000%",
+   "0,500%",
+   "0,005%"
+  ],
+  "explanation": "Resolución: Crecimiento vegetativo = nacimientos − defunciones (la migración no entra) = 2.600 − 1.600 = 1.000; tasa = 1.000/200.000 = 0,500%. El valor correcto es 0,500%. Los demás valores provienen de errores comunes de razonamiento: 0,005% resulta de quien informó la fracción, sin multiplicar por 100; 0,100% resulta de quien descontó los emigrantes del saldo vegetativo; 5,000% resulta de quien usó la base de 1.000 (‰) pero la presentó como porcentaje. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "4922d2d5-7091-e8a5-7df3-33d77ed639a9": {
+  "prompt": "En un año, una ciudad de 200.000 habitantes registró 3.600 nacimientos y 1.000 defunciones, además de 200 inmigrantes y 800 emigrantes. ¿Cuál fue la tasa de crecimiento vegetativo, como porcentaje de la población?",
+  "options": [
+   "1,000%",
+   "1,800%",
+   "0,500%",
+   "1,300%"
+  ],
+  "explanation": "Resolución: Crecimiento vegetativo = nacimientos − defunciones (la migración no entra) = 3.600 − 1.000 = 2.600; tasa = 2.600/200.000 = 1,300%. El valor correcto es 1,300%. Los demás valores provienen de errores comunes de razonamiento: 1,000% resulta de quien incluyó el saldo migratorio (calculó el crecimiento total); 0,500% resulta de quien usó solo las defunciones (tasa de mortalidad); 1,800% resulta de quien usó solo los nacimientos (tasa de natalidad). Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "4976c6e1-c2ca-a867-c826-3f19675b49c5": {
+  "prompt": "Dos municipios vecinos forman una microrregión: el primero tiene 180.000 habitantes en 900 km² y el segundo, 54.000 habitantes en 300 km². ¿Cuál es la densidad demográfica de la microrregión, en hab/km²?",
+  "options": [
+   "380 hab/km²",
+   "195 hab/km²",
+   "390 hab/km²",
+   "260 hab/km²"
+  ],
+  "explanation": "Resolución: Población total = 180.000 + 54.000 = 234.000; área total = 900 + 300 = 1.200 km²; densidad = 234.000/1.200 = 195,00 hab/km². El valor correcto es 195 hab/km². Los demás valores provienen de errores comunes de razonamiento: 260 hab/km² resulta de quien dividió la población total solo entre la mayor área; 380 hab/km² resulta de quien sumó las densidades de los dos municipios; 390 hab/km² resulta de quien dividió la población total entre la diferencia entre las áreas. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "4ece472b-3b7a-921c-220a-98ca3b5efc60": {
+  "prompt": "Entre las capitales estaduales brasileñas, una de ellas es atravesada por la línea del Ecuador, lo que le da protagonismo en monumentos y en hitos turísticos. Esa capital es",
+  "options": [
+   "Belém, en Pará, situada al norte del Ecuador, en la desembocadura de uno de los mayores ríos amazónicos",
+   "Macapá, en Amapá, donde un hito cero indica el paso de la línea imaginaria",
+   "Boa Vista, en Roraima, situada al sur de la línea del Ecuador, en la confluencia de dos ríos",
+   "Manaus, en Amazonas, situada sobre la línea del Ecuador, en la confluencia de dos ríos"
+  ],
+  "explanation": "Macapá está sobre la línea del Ecuador, con un monumento hito cero en la orilla del río Amazonas. Boa Vista queda a cerca de 2 grados al norte del Ecuador, y no al sur. Belém está a cerca de 1 grado al sur. Manaus se ubica a cerca de 3 grados al sur. La localización aproximada de esas capitales, comparada con la latitud 0, permite distinguir cuál de ellas está realmente sobre la línea."
+ },
+ "51ab1470-ee60-1d36-4183-2320cbc65d4e": {
+  "prompt": "Dos municipios vecinos forman una microrregión: el primero tiene 54.000 habitantes en 300 km² y el segundo, 297.000 habitantes en 450 km². ¿Cuál es la densidad demográfica de la microrregión, en hab/km²?",
+  "options": [
+   "420 hab/km²",
+   "660 hab/km²",
+   "840 hab/km²",
+   "468 hab/km²"
+  ],
+  "explanation": "Resolución: Población total = 54.000 + 297.000 = 351.000; área total = 300 + 450 = 750 km²; densidad = 351.000/750 = 468,00 hab/km². El valor correcto es 468 hab/km². Los demás valores provienen de errores comunes de razonamiento: 420 hab/km² resulta de quien calculó el promedio simple de las dos densidades; 660 hab/km² resulta de quien usó la densidad de la segunda área, ignorando la primera; 840 hab/km² resulta de quien sumó las densidades de los dos municipios. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "54054e35-14bc-c562-2d32-01599b0c42b9": {
+  "prompt": "En la selva amazónica, los suelos son en general pobres en nutrientes, y aun así la selva es exuberante. El mantenimiento de esa vegetación depende principalmente",
+  "options": [
+   "de la baja humedad del aire, que reduce la descomposición y conserva los nutrientes en la superficie del suelo",
+   "de la fertilización natural hecha por las crecidas anuales, que cubren toda la extensión de la selva densa",
+   "de la riqueza mineral de las capas profundas, a las que acceden raíces que llegan a rocas volcánicas",
+   "del reciclaje rápido de nutrientes por la hojarasca, absorbida por raíces superficiales"
+  ],
+  "explanation": "En suelos antiguos y lixiviados, la selva sobrevive porque la materia orgánica caída se descompone rápidamente, en un ambiente cálido y húmedo, y es absorbida por raíces someras. Por eso, la deforestación expone un suelo frágil. Las raíces no dependen de rocas volcánicas profundas. Solo las várzeas (llanuras aluviales inundables) son fertilizadas por crecidas, y no toda la selva. La humedad del aire es alta, lo que acelera, y no reduce, la descomposición."
+ },
+ "571bb8bd-e2d1-c317-a3e8-c3ea8f96ec6c": {
+  "prompt": "Dos puertos distan 40 km en línea recta. En un mapa a escala 1:2.000.000, ¿cuál será la distancia entre ellos, en cm?",
+  "options": [
+   "40 cm",
+   "1,24 cm",
+   "2 cm",
+   "0,02 cm"
+  ],
+  "explanation": "Resolución: 40 km = 4.000.000 cm; distancia en el mapa = 4.000.000/2.000.000 = 2 cm. El valor correcto es 2 cm. Los demás valores provienen de errores comunes de razonamiento: 0,02 cm resulta de quien convirtió km a cm multiplicando por 1.000; 1,24 cm resulta de quien trató los km como millas (÷ 1,609) antes de aplicar la escala; 40 cm resulta de quien mantuvo el valor en km, sin aplicar la escala. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "57db4c81-d6b4-3410-30e8-c86ccbdd8b95": {
+  "prompt": "En un año, una ciudad de 200.000 habitantes registró 3.600 nacimientos y 1.400 defunciones, además de 1.000 inmigrantes y 600 emigrantes. ¿Cuál fue la tasa de crecimiento vegetativo, como porcentaje de la población?",
+  "options": [
+   "2,500%",
+   "1,600%",
+   "1,100%",
+   "0,700%"
+  ],
+  "explanation": "Resolución: Crecimiento vegetativo = nacimientos − defunciones (la migración no entra) = 3.600 − 1.400 = 2.200; tasa = 2.200/200.000 = 1,100%. El valor correcto es 1,100%. Los demás valores provienen de errores comunes de razonamiento: 0,700% resulta de quien usó solo las defunciones (tasa de mortalidad); 2,500% resulta de quien sumó nacimientos y defunciones en lugar de restarlos; 1,600% resulta de quien sumó los inmigrantes al saldo de nacimientos y defunciones. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "59f00d54-d086-a7c1-9dce-26aa8579eb1c": {
+  "prompt": "En el Cerrado, muchos árboles tienen troncos retorcidos, cortezas gruesas y raíces profundas. ¿Qué condición ambiental explica esas características?",
+  "options": [
+   "La alta humedad durante todo el año, que provoca exceso de agua y exige raíces superficiales y hojas anchas",
+   "La salinidad del suelo, causada por la proximidad del mar, que obliga a las plantas a retener sal en los troncos",
+   "El frío intenso y la nieve en invierno, que exigen protección de las plantas contra la congelación del suelo",
+   "La estación seca bien definida y la ocurrencia frecuente de fuego, que favorecen especies con protección y acceso al agua profunda"
+  ],
+  "explanation": "El Cerrado tiene una estación seca marcada e incendios naturales o periódicos. Las cortezas gruesas protegen del fuego y las raíces profundas alcanzan el agua del nivel freático. El frío con nieve no se da en el bioma, la humedad todo el año caracteriza a selvas como la Amazonia, con otras adaptaciones, y el bioma ocupa el interior del país, lejos de la influencia marina que explicaría suelos salinos."
+ },
+ "5ee4e6b6-1a43-64d7-721a-736ac76b6ed6": {
+  "prompt": "Una distancia real de 6,25 km está representada por 12,50 cm en un mapa. ¿Cuál es el denominador N de la escala 1:N de ese mapa?",
+  "options": [
+   "50.000",
+   "5.000",
+   "500",
+   "5.000.000"
+  ],
+  "explanation": "Resolución: 6,25 km = 625.000 cm; escala = 12,50 : 625.000 = 1 : 50.000. El valor correcto es 50.000. Los demás valores provienen de errores comunes de razonamiento: 500 resulta de quien convirtió km a cm multiplicando por 1.000; 5.000 resulta de quien convirtió km a cm multiplicando por 10.000; 5.000.000 resulta de quien convirtió km a cm multiplicando por 10.000.000. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "61b04c9d-02c7-e51c-fffd-663b1a0db7fe": {
+  "prompt": "Dos puertos distan 22,50 km en línea recta. En un mapa a escala 1:500.000, ¿cuál será la distancia entre ellos, en cm?",
+  "options": [
+   "4,50 cm",
+   "45 cm",
+   "7,24 cm",
+   "11,43 cm"
+  ],
+  "explanation": "Resolución: 22,50 km = 2.250.000 cm; distancia en el mapa = 2.250.000/500.000 = 4,50 cm. El valor correcto es 4,50 cm. Los demás valores provienen de errores comunes de razonamiento: 11,43 cm resulta de quien expresó el resultado como si estuviera en pulgadas (× 2,54); 7,24 cm resulta de quien convirtió km a millas (× 1,609) antes de aplicar la escala; 45 cm resulta de quien convirtió km a cm multiplicando por 1.000.000. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "659bd949-217a-9090-4d50-0734092a1fb6": {
+  "prompt": "Considere husos horarios de 15° de longitud por hora. Para una videoconferencia, la ciudad A está sobre el meridiano 45° E y la ciudad B sobre el meridiano 105° O (E = este, O = oeste). Cuando son las 05h en A, ¿qué hora es en B (formato de 24 horas, sin considerar la fecha)?",
+  "options": [
+   "19h",
+   "23h",
+   "01h",
+   "15h"
+  ],
+  "explanation": "Resolución: Δλ = -150° → -10 h (hacia el este se adelanta, hacia el oeste se atrasa). 05h -10 h = 19h. El valor correcto es 19h. Los demás valores provienen de errores comunes de razonamiento: 15h resulta de quien aplicó el sentido contrario (sumó donde debía restar, con este/oeste intercambiados); 01h resulta de quien restó los módulos de las longitudes, aunque las ciudades están en hemisferios opuestos (lo correcto es sumar); 23h resulta de quien trató la diferencia de longitud en grados como si fuera en horas (sumó Δλ directamente, módulo 24). Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "65d2fa82-7402-df42-17ce-5fcec4b14828": {
+  "prompt": "En un año, una ciudad de 800.000 habitantes registró 10.400 nacimientos y 4.800 defunciones, además de 1.600 inmigrantes y 800 emigrantes. ¿Cuál fue la tasa de crecimiento vegetativo, como porcentaje de la población?",
+  "options": [
+   "0,007%",
+   "0,700%",
+   "0,800%",
+   "70,000%"
+  ],
+  "explanation": "Resolución: Crecimiento vegetativo = nacimientos − defunciones (la migración no entra) = 10.400 − 4.800 = 5.600; tasa = 5.600/800.000 = 0,700%. El valor correcto es 0,700%. Los demás valores provienen de errores comunes de razonamiento: 0,007% resulta de quien informó la fracción, sin multiplicar por 100; 70,000% resulta de quien usó la base de 10 mil en lugar de 100; 0,800% resulta de quien incluyó el saldo migratorio (calculó el crecimiento total). Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "6c7d5dae-7fbb-e786-8060-236ad48a0a70": {
+  "prompt": "En 1941, el gobierno brasileño inició la construcción de la Companhia Siderúrgica Nacional (Compañía Siderúrgica Nacional), en Volta Redonda (RJ), con apoyo financiero y tecnológico de Estados Unidos. La creación de esa usina tuvo importancia porque",
+  "options": [
+   "instaló la primera refinería de petróleo de Brasil, que abasteció el transporte ferroviario",
+   "concentró toda la producción industrial en una sola ciudad, lo que prescindió de nuevas fábricas",
+   "inauguró la siderurgia de gran porte, base de industrias como la automovilística",
+   "puso fin a la producción de acero en el país, que pasó a importar todo el hierro que necesitaba"
+  ],
+  "explanation": "Producir acero a gran escala dio a Brasil insumos para ferrocarriles, máquinas, estructuras y luego automóviles, y fue parte de la política de sustitución de importaciones en el gobierno de Getúlio Vargas, con apoyo negociado con Estados Unidos durante la Segunda Guerra. La CSN inició, y no puso fin a, la producción siderúrgica a escala. La refinería y Petrobras vinieron después, y la industria siguió diversificada, con varias plantas."
+ },
+ "6e3de47c-7e40-f004-9b79-b275eb7c5f23": {
+  "prompt": "Creada en 1967, la Zona Franca de Manaus ofrece exenciones fiscales a las empresas que se instalan en su polo industrial, donde se ensamblan electrónicos, motocicletas y otros bienes. Ese modelo es un ejemplo",
+  "options": [
+   "de economía de subsistencia, en la que la producción local es consumida solo por las familias de la región",
+   "de política de concentración industrial, que cerró fábricas del Norte para fortalecer el Sudeste",
+   "de prohibición de importaciones, que impidió la entrada de componentes extranjeros en las ensambladoras",
+   "de política de desconcentración industrial, que llevó fábricas a una región distante del Sudeste"
+  ],
+  "explanation": "La Zona Franca de Manaus fue creada para integrar la Amazonia y atraer industrias mediante incentivos fiscales, lo que descentralizó parte de la producción con respecto al Sudeste. No hubo cierre de fábricas del Norte. El polo produce para el mercado nacional y para exportación, y no es una economía de subsistencia. El modelo, al contrario, favorece la importación de componentes con exención de tributos, y no su prohibición."
+ },
+ "7546e060-4cf3-ca99-70f6-5f61eda07aae": {
+  "prompt": "En un año, una ciudad de 2.500.000 habitantes registró 37.500 nacimientos y 20.000 defunciones, además de 2.500 inmigrantes y 5.000 emigrantes. ¿Cuál fue la tasa de crecimiento vegetativo, como porcentaje de la población?",
+  "options": [
+   "0,500%",
+   "0,600%",
+   "0,700%",
+   "0,800%"
+  ],
+  "explanation": "Resolución: Crecimiento vegetativo = nacimientos − defunciones (la migración no entra) = 37.500 − 20.000 = 17.500; tasa = 17.500/2.500.000 = 0,700%. El valor correcto es 0,700%. Los demás valores provienen de errores comunes de razonamiento: 0,500% resulta de quien descontó los emigrantes del saldo vegetativo; 0,600% resulta de quien incluyó el saldo migratorio (calculó el crecimiento total); 0,800% resulta de quien usó solo las defunciones (tasa de mortalidad). Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "79240a6e-d1b8-78e1-1682-4953e5c47d63": {
+  "prompt": "Un país presenta la siguiente composición del PIB: agropecuaria, 3%; industria, 25%; servicios, 72%. Además, el ingreso medio es alto y la mayor parte de la población vive en ciudades. Ese perfil es característico de",
+  "options": [
+   "países de economía de subsistencia, en los que los intercambios comerciales son raros y los servicios casi no existen",
+   "países de industrialización inicial, en los que la industria fabril responde por más de la mitad de la economía",
+   "países desarrollados, en los que el sector terciario concentra la mayor parte de la riqueza y del empleo",
+   "países de economía agraria tradicional, en los que el sector primario domina el PIB y el empleo"
+  ],
+  "explanation": "Cuando los servicios responden por cerca de 70% o más del PIB, con agropecuaria pequeña e ingreso alto, se trata de una economía desarrollada, en la que domina el terciario. En países agrarios, el sector primario tiene un peso mucho mayor que 3%. En industrialización inicial, la industria suele tener mayor participación, y los servicios menor. En una economía de subsistencia, el comercio y los servicios son mínimos, lo que no condice con los datos."
+ },
+ "7cdbe1f4-7d90-acb3-19f3-123f654578fb": {
+  "prompt": "Dos municipios vecinos forman una microrregión: el primero tiene 61.200 habitantes en 120 km² y el segundo, 450.000 habitantes en 600 km². ¿Cuál es la densidad demográfica de la microrregión, en hab/km²?",
+  "options": [
+   "852 hab/km²",
+   "1.065 hab/km²",
+   "710 hab/km²",
+   "1.260 hab/km²"
+  ],
+  "explanation": "Resolución: Población total = 61.200 + 450.000 = 511.200; área total = 120 + 600 = 720 km²; densidad = 511.200/720 = 710,00 hab/km². El valor correcto es 710 hab/km². Los demás valores provienen de errores comunes de razonamiento: 1.260 hab/km² resulta de quien sumó las densidades de los dos municipios; 1.065 hab/km² resulta de quien dividió la población total entre la diferencia entre las áreas; 852 hab/km² resulta de quien dividió la población total solo entre la mayor área. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "7d114822-074c-4492-a2b1-2dfefb398d66": {
+  "prompt": "Una distancia real de 10 km está representada por 2 cm en un mapa. ¿Cuál es el denominador N de la escala 1:N de ese mapa?",
+  "options": [
+   "5.000.000",
+   "5",
+   "2.000.000",
+   "500.000"
+  ],
+  "explanation": "Resolución: 10 km = 1.000.000 cm; escala = 2 : 1.000.000 = 1 : 500.000. El valor correcto es 500.000. Los demás valores provienen de errores comunes de razonamiento: 5 resulta de quien dividió los km entre los cm del mapa, sin convertir unidades; 2.000.000 resulta de quien multiplicó la distancia real en cm por los cm del mapa; 5.000.000 resulta de quien convirtió km a cm multiplicando por 1.000.000. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "800e7d35-055d-d6f1-479a-6845358244cd": {
+  "prompt": "Considere husos horarios de 15° de longitud por hora. Para un vuelo con conexión, la ciudad A está sobre el meridiano 15° O y la ciudad B sobre el meridiano 150° E (E = este, O = oeste). ¿Cuál es la diferencia horaria entre las dos ciudades, en horas?",
+  "options": [
+   "165 h",
+   "11 h",
+   "5,50 h",
+   "9 h"
+  ],
+  "explanation": "Resolución: Δλ = 165° (hemisferios opuestos: suma); 165/15 = 11 h. El valor correcto es 11 h. Los demás valores provienen de errores comunes de razonamiento: 9 h resulta de quien restó los módulos de las longitudes, aunque las ciudades están en hemisferios opuestos (lo correcto es sumar); 5,50 h resulta de quien usó 30° por hora en lugar de 15°; 165 h resulta de quien informó la diferencia en grados, sin convertir a horas. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "845cd832-2183-73aa-55c6-90cfa8222149": {
+  "prompt": "El Índice de Desarrollo Humano (IDH), calculado por el Programa de las Naciones Unidas para el Desarrollo, busca medir el desarrollo de un país. Su construcción combina indicadores de",
+  "options": [
+   "empleo, representado por la tasa de ocupación, de crecimiento poblacional y de balanza comercial",
+   "desigualdad, representada por el índice de Gini, de pobreza extrema y de concentración de la tierra",
+   "salud, representada por la esperanza de vida, de educación y de ingreso per cápita",
+   "medio ambiente, representado por la emisión de gases, de área forestal y de calidad del aire"
+  ],
+  "explanation": "El IDH reúne tres dimensiones: vida larga y saludable (esperanza de vida), conocimiento (educación) y nivel de vida (ingreso per cápita). No incluye balanza comercial ni crecimiento poblacional. Tampoco considera directamente emisiones ni área forestal. El índice de Gini, de desigualdad, no integra el IDH, lo que es una de las críticas al indicador, aunque existen versiones ajustadas por desigualdad."
+ },
+ "88401aa4-e0ac-a0d7-253e-1fd900eb4479": {
+  "prompt": "En un mapa a escala 1:50.000, dos ciudades distan 3 cm. ¿Cuál es la distancia real entre ellas, en km?",
+  "options": [
+   "2,41 km",
+   "1,50 km",
+   "3 km",
+   "6 km"
+  ],
+  "explanation": "Resolución: Distancia real = 3 cm × 50.000 = 150.000 cm = 1,50 km (1 km = 100.000 cm). El valor correcto es 1,50 km. Los demás valores provienen de errores comunes de razonamiento: 2,41 km resulta de quien convirtió km a millas multiplicando por 1,609 en lugar de dividir; 6 km resulta de quien dividió entre la escala en lugar de multiplicar; 3 km resulta de quien informó la medida del mapa sin aplicar la escala. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "89a6ba1a-6df2-68ce-58ea-9f9d0f741ba6": {
+  "prompt": "Dos municipios vecinos forman una microrregión: el primero tiene 66.000 habitantes en 600 km² y el segundo, 414.000 habitantes en 900 km². ¿Cuál es la densidad demográfica de la microrregión, en hab/km²?",
+  "options": [
+   "533 hab/km²",
+   "320 hab/km²",
+   "1.600 hab/km²",
+   "460 hab/km²"
+  ],
+  "explanation": "Resolución: Población total = 66.000 + 414.000 = 480.000; área total = 600 + 900 = 1.500 km²; densidad = 480.000/1.500 = 320,00 hab/km². El valor correcto es 320 hab/km². Los demás valores provienen de errores comunes de razonamiento: 533 hab/km² resulta de quien dividió la población total solo entre la mayor área; 1.600 hab/km² resulta de quien dividió la población total entre la diferencia entre las áreas; 460 hab/km² resulta de quien usó la densidad de la segunda área, ignorando la primera. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "8a49e881-5a1c-12ca-9fa8-a1a545e76c21": {
+  "prompt": "Entre los estados brasileños, el más reciente fue creado por la Constitución de 1988, por desmembramiento de Goiás, y su capital, Palmas, fue fundada en 1989. Se trata de",
+  "options": [
+   "Rondônia, estado del Norte elevado a la condición de estado en 1981, antes de 1988",
+   "Mato Grosso do Sul, estado del Centro-Oeste, creado en 1977 por desmembramiento de Mato Grosso",
+   "Tocantins, estado de la Región Norte situado entre los ríos Araguaia y Tocantins",
+   "Amapá, estado del Norte transformado en estado en 1988, después de ser territorio federal"
+  ],
+  "explanation": "Tocantins fue desmembrado de Goiás e instalado en 1989, con capital planificada en Palmas. Mato Grosso do Sul resultó del desmembramiento de Mato Grosso en 1977, y el estado fue instalado en 1979. Amapá también fue elevado a estado por la Constitución de 1988, pero venía de territorio federal, y no del desmembramiento de Goiás. Rondônia se convirtió en estado en 1981, siendo anterior al texto constitucional."
+ },
+ "8e905cb1-4104-3a66-3ffe-b3e92b87e374": {
+  "prompt": "Considere husos horarios de 15° de longitud por hora. Para la transmisión en vivo de un partido, la ciudad A está sobre el meridiano 75° E y la ciudad B sobre el meridiano 60° E (E = este, O = oeste). Cuando son las 10h en A, ¿qué hora es en B (formato de 24 horas, sin considerar la fecha)?",
+  "options": [
+   "19h",
+   "09h",
+   "11h",
+   "01h"
+  ],
+  "explanation": "Resolución: Δλ = -15° → -1 h (hacia el este se adelanta, hacia el oeste se atrasa). 10h -1 h = 09h. El valor correcto es 09h. Los demás valores provienen de errores comunes de razonamiento: 11h resulta de quien aplicó el sentido contrario (sumó donde debía restar, con este/oeste intercambiados); 01h resulta de quien sumó los módulos de las longitudes, aunque las dos ciudades están en el mismo hemisferio (lo correcto es restar); 19h resulta de quien trató la diferencia de longitud en grados como si fuera en horas (sumó Δλ directamente, módulo 24). Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "949172fa-5ebc-11c8-d5b3-4eac04260711": {
+  "prompt": "En un año, una ciudad de 2.500.000 habitantes registró 37.500 nacimientos y 22.500 defunciones, además de 5.000 inmigrantes y 2.500 emigrantes. ¿Cuál fue la tasa de crecimiento vegetativo, como porcentaje de la población?",
+  "options": [
+   "1,500%",
+   "0,800%",
+   "0,600%",
+   "6,000%"
+  ],
+  "explanation": "Resolución: Crecimiento vegetativo = nacimientos − defunciones (la migración no entra) = 37.500 − 22.500 = 15.000; tasa = 15.000/2.500.000 = 0,600%. El valor correcto es 0,600%. Los demás valores provienen de errores comunes de razonamiento: 6,000% resulta de quien usó la base de 1.000 (‰) pero la presentó como porcentaje; 1,500% resulta de quien usó solo los nacimientos (tasa de natalidad); 0,800% resulta de quien sumó los inmigrantes al saldo de nacimientos y defunciones. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "9c7b8dee-1181-1697-3ec7-2de97c6fcf0b": {
+  "prompt": "Dos municipios vecinos forman una microrregión: el primero tiene 31.200 habitantes en 80 km² y el segundo, 34.800 habitantes en 120 km². ¿Cuál es la densidad demográfica de la microrregión, en hab/km²?",
+  "options": [
+   "330 hab/km²",
+   "165 hab/km²",
+   "680 hab/km²",
+   "550 hab/km²"
+  ],
+  "explanation": "Resolución: Población total = 31.200 + 34.800 = 66.000; área total = 80 + 120 = 200 km²; densidad = 66.000/200 = 330,00 hab/km². El valor correcto es 330 hab/km². Los demás valores provienen de errores comunes de razonamiento: 165 hab/km² resulta de quien dividió la densidad entre 2 (número de municipios); 680 hab/km² resulta de quien sumó las densidades de los dos municipios; 550 hab/km² resulta de quien dividió la población total solo entre la mayor área. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "a33ec921-1478-362d-6aea-12b902510670": {
+  "prompt": "Dos puertos distan 3,50 km en línea recta. En un mapa a escala 1:100.000, ¿cuál será la distancia entre ellos, en cm?",
+  "options": [
+   "5,63 cm",
+   "3,50 cm",
+   "350 cm",
+   "35 cm"
+  ],
+  "explanation": "Resolución: 3,50 km = 350.000 cm; distancia en el mapa = 350.000/100.000 = 3,50 cm. El valor correcto es 3,50 cm. Los demás valores provienen de errores comunes de razonamiento: 5,63 cm resulta de quien convirtió km a millas (× 1,609) antes de aplicar la escala; 35 cm resulta de quien convirtió km a cm multiplicando por 1.000.000; 350 cm resulta de quien convirtió km a cm multiplicando por 10.000.000. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "a388a61c-cfbd-337c-dd90-ee14295d7717": {
+  "prompt": "En un año, una ciudad de 4.000.000 habitantes registró 80.000 nacimientos y 16.000 defunciones, además de 12.000 inmigrantes y 4.000 emigrantes. ¿Cuál fue la tasa de crecimiento vegetativo, como porcentaje de la población?",
+  "options": [
+   "0,016%",
+   "1,800%",
+   "0,400%",
+   "1,600%"
+  ],
+  "explanation": "Resolución: Crecimiento vegetativo = nacimientos − defunciones (la migración no entra) = 80.000 − 16.000 = 64.000; tasa = 64.000/4.000.000 = 1,600%. El valor correcto es 1,600%. Los demás valores provienen de errores comunes de razonamiento: 0,016% resulta de quien informó la fracción, sin multiplicar por 100; 0,400% resulta de quien usó solo las defunciones (tasa de mortalidad); 1,800% resulta de quien incluyó el saldo migratorio (calculó el crecimiento total). Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "a498b194-e0e5-4248-5b62-131a427f4bfb": {
+  "prompt": "En un mapa a escala 1:500.000, dos ciudades distan 5 cm. ¿Cuál es la distancia real entre ellas, en km?",
+  "options": [
+   "25 km",
+   "25.000 km",
+   "250 km",
+   "2.500 km"
+  ],
+  "explanation": "Resolución: Distancia real = 5 cm × 500.000 = 2.500.000 cm = 25 km (1 km = 100.000 cm). El valor correcto es 25 km. Los demás valores provienen de errores comunes de razonamiento: 250 km resulta de quien dividió entre 10.000, tratando 1 km como 10.000 cm; 2.500 km resulta de quien dividió entre 1.000, tratando 1 km como 1.000 cm; 25.000 km resulta de quien dividió entre 100 (convirtió cm a m, y no a km). Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "b1306369-3ad9-2d39-5a62-350c227923eb": {
+  "prompt": "En un año, una ciudad de 500.000 habitantes registró 11.000 nacimientos y 4.000 defunciones, además de 1.500 inmigrantes y 1.000 emigrantes. ¿Cuál fue la tasa de crecimiento vegetativo, como porcentaje de la población?",
+  "options": [
+   "0,800%",
+   "3,000%",
+   "1,400%",
+   "2,200%"
+  ],
+  "explanation": "Resolución: Crecimiento vegetativo = nacimientos − defunciones (la migración no entra) = 11.000 − 4.000 = 7.000; tasa = 7.000/500.000 = 1,400%. El valor correcto es 1,400%. Los demás valores provienen de errores comunes de razonamiento: 0,800% resulta de quien usó solo las defunciones (tasa de mortalidad); 2,200% resulta de quien usó solo los nacimientos (tasa de natalidad); 3,000% resulta de quien sumó nacimientos y defunciones en lugar de restarlos. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "b586f6aa-3d22-84ed-3c50-1c12a33b9873": {
+  "prompt": "En las últimas décadas, la participación de la industria de transformación en el PIB brasileño disminuyó, mientras que las exportaciones de productos primarios, como soja y minerales, ganaron peso. Ese proceso, discutido por economistas como desindustrialización, puede describirse como",
+  "options": [
+   "estatización de las empresas industriales, que pasaron al control del gobierno federal",
+   "aumento de la participación industrial en el PIB, con la creación de polos tecnológicos en todos los estados",
+   "pérdida de peso relativo de la industria, con menos empleos industriales y más peso de los servicios",
+   "cierre de la mayor parte de las fábricas, que hizo que el país dejara de producir bienes industrializados"
+  ],
+  "explanation": "Desindustrialización significa caída de la participación de la industria en el PIB y en el empleo, acompañada de crecimiento relativo de los servicios y de la exportación de productos primarios, sin implicar que el país deje de producir manufacturas. La hipótesis de cierre total exagera: Brasil aún tiene un parque industrial relevante. El aumento de la participación industrial sería lo opuesto al proceso descrito. La estatización no está asociada al fenómeno ni fue su resultado."
+ },
+ "b70701d2-266c-8ae4-22e0-d38a04f20772": {
+  "prompt": "La llamada Revolución Verde difundió, a partir del siglo XX, semillas mejoradas, fertilizantes, defensivos agrícolas y mecanización en grandes áreas. Entre sus efectos más discutidos, se destaca",
+  "options": [
+   "la sustitución completa de la agricultura por actividades extractivas en bosques nativos",
+   "el aumento de la productividad, acompañado de dependencia de insumos industriales y presiones ambientales y sociales",
+   "la eliminación total de la necesidad de insumos externos, volviendo autónomo al productor",
+   "la reducción de la productividad, lo que llevó al abandono de los cultivos comerciales, como consecuencia del agotamiento inmediato de los suelos"
+  ],
+  "explanation": "La Revolución Verde elevó la productividad mediante el paquete tecnológico, pero aumentó la dependencia de insumos (semillas, fertilizantes, agrotóxicos), favoreció a los grandes productores y generó impactos ambientales, como contaminación y erosión. No eliminó los insumos externos, sino que los amplió; no redujo la productividad; y no sustituyó la agricultura por extractivismo."
+ },
+ "b89db94b-eb3f-82e0-2f73-6c9cae8a9ccc": {
+  "prompt": "Dos municipios vecinos forman una microrregión: el primero tiene 48.000 habitantes en 2.400 km² y el segundo, 27.600 habitantes en 120 km². ¿Cuál es la densidad demográfica de la microrregión, en hab/km²?",
+  "options": [
+   "33 hab/km²",
+   "30 hab/km²",
+   "250 hab/km²",
+   "230 hab/km²"
+  ],
+  "explanation": "Resolución: Población total = 48.000 + 27.600 = 75.600; área total = 2.400 + 120 = 2.520 km²; densidad = 75.600/2.520 = 30,00 hab/km². El valor correcto es 30 hab/km². Los demás valores provienen de errores comunes de razonamiento: 250 hab/km² resulta de quien sumó las densidades de los dos municipios; 230 hab/km² resulta de quien usó la densidad de la segunda área, ignorando la primera; 33 hab/km² resulta de quien dividió la población total entre la diferencia entre las áreas. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "bc6b5475-2f63-6ad4-4350-266aee4bd4e1": {
+  "prompt": "En un año, una ciudad de 200.000 habitantes registró 4.400 nacimientos y 1.800 defunciones, además de 1.000 inmigrantes y 200 emigrantes. ¿Cuál fue la tasa de crecimiento vegetativo, como porcentaje de la población?",
+  "options": [
+   "1,300%",
+   "1,700%",
+   "2,700%",
+   "1,800%"
+  ],
+  "explanation": "Resolución: Crecimiento vegetativo = nacimientos − defunciones (la migración no entra) = 4.400 − 1.800 = 2.600; tasa = 2.600/200.000 = 1,300%. El valor correcto es 1,300%. Los demás valores provienen de errores comunes de razonamiento: 2,700% resulta de quien sumó nacimientos e inmigrantes, sin descontar las defunciones; 1,700% resulta de quien incluyó el saldo migratorio (calculó el crecimiento total); 1,800% resulta de quien sumó los inmigrantes al saldo de nacimientos y defunciones. Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ },
+ "bccbd9f1-bf83-f41d-323a-ef920942480d": {
+  "prompt": "Considere husos horarios de 15° de longitud por hora. Para un vuelo con conexión, la ciudad A está sobre el meridiano 45° E y la ciudad B sobre el meridiano 15° O (E = este, O = oeste). Cuando son las 11h en A, ¿qué hora es en B (formato de 24 horas, sin considerar la fecha)?",
+  "options": [
+   "09h",
+   "15h",
+   "23h",
+   "07h"
+  ],
+  "explanation": "Resolución: Δλ = -60° → -4 h (hacia el este se adelanta, hacia el oeste se atrasa). 11h -4 h = 07h. El valor correcto es 07h. Los demás valores provienen de errores comunes de razonamiento: 15h resulta de quien aplicó el sentido contrario (sumó donde debía restar, con este/oeste intercambiados); 09h resulta de quien restó los módulos de las longitudes, aunque las ciudades están en hemisferios opuestos (lo correcto es sumar); 23h resulta de quien trató la diferencia de longitud en grados como si fuera en horas (sumó Δλ directamente, módulo 24). Verificar qué concepto se aplica al enunciado antes de operar evita estos desvíos."
+ }
+}

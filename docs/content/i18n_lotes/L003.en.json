@@ -1,0 +1,1002 @@
+{
+ "aa12cb2f-73eb-4672-3811-bc251db8d3be": {
+  "prompt": "Given the polynomial P(x) = 1x² + 6x + 9, what is the value of P(5)?",
+  "options": [
+   "21",
+   "44",
+   "49",
+   "64"
+  ],
+  "explanation": "Solution: P(5) = 1·5² + 6·5 + 9 = 64. The correct value is 64. The other values come from common reasoning errors: 44 comes from someone who did not square x in the first term; 49 comes from someone who multiplied the exponent by the base (x² = 2x); 21 comes from someone who added the coefficients to the value of x. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "ab142caf-2489-d53c-a11d-af2752703e1e": {
+  "prompt": "A delivery service charges a fixed fee of R$ 40 plus R$ 15 per package. With a maximum budget of R$ 420, what is the largest whole number of packages that can be sent?",
+  "options": [
+   "380 packages",
+   "26 packages",
+   "28 packages",
+   "25 packages"
+  ],
+  "explanation": "Solution: 40 + 15x ≤ 420 → x ≤ 25.33 → largest integer: 25. The correct value is 25 packages. The other values come from common reasoning errors: 26 packages comes from someone who rounded the result up, exceeding the budget; 28 packages comes from someone who divided the total budget by the price per package without subtracting the fixed fee (integer part); 380 packages comes from someone who subtracted the fixed fee but did not divide by the price per package. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "ab4bc067-5093-cc27-8bf1-72741d4da26f": {
+  "prompt": "What is the remainder when P(x) = x³ − 2x² + x − 5 is divided by x − 2?",
+  "options": [
+   "3",
+   "−5",
+   "−23",
+   "−3"
+  ],
+  "explanation": "By the Remainder Theorem, the remainder is P(2) = 8 − 8 + 2 − 5 = −3. The value 3 flips the sign; −5 is P(0) (or P(1)), evaluating at the wrong number; −23 is P(−2), the result of using the divisor's value with the sign flipped (x + 2 instead of x − 2)."
+ },
+ "acd30018-4f41-73ff-1e41-0733fda17b2c": {
+  "prompt": "A delivery service charges a fixed fee of R$ 80 plus R$ 18 per package. With a maximum budget of R$ 360, what is the largest whole number of packages that can be sent?",
+  "options": [
+   "20 packages",
+   "16 packages",
+   "15 packages",
+   "280 packages"
+  ],
+  "explanation": "Solution: 80 + 18x ≤ 360 → x ≤ 15.56 → largest integer: 15. The correct value is 15 packages. The other values come from common reasoning errors: 16 packages comes from someone who rounded the result up, exceeding the budget; 20 packages comes from someone who divided the total budget by the price per package without subtracting the fixed fee (integer part); 280 packages comes from someone who subtracted the fixed fee but did not divide by the price per package. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "aee8cfcb-c0c8-8753-57df-7808a5123dcd": {
+  "prompt": "A delivery service charges a fixed fee of R$ 100 plus R$ 15 per package. With a maximum budget of R$ 360, what is the largest whole number of packages that can be sent?",
+  "options": [
+   "17 packages",
+   "260 packages",
+   "24 packages",
+   "18 packages"
+  ],
+  "explanation": "Solution: 100 + 15x ≤ 360 → x ≤ 17.33 → largest integer: 17. The correct value is 17 packages. The other values come from common reasoning errors: 18 packages comes from someone who rounded the result up, exceeding the budget; 24 packages comes from someone who divided the total budget by the price per package without subtracting the fixed fee (integer part); 260 packages comes from someone who subtracted the fixed fee but did not divide by the price per package. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "af74ba40-eb83-7764-7177-083c0b14f0fe": {
+  "prompt": "Given the polynomial P(x) = 2x² + 2x + 1, what is the value of P(3)?",
+  "options": [
+   "8",
+   "25",
+   "19",
+   "13"
+  ],
+  "explanation": "Solution: P(3) = 2·3² + 2·3 + 1 = 25. The correct value is 25. The other values come from common reasoning errors: 13 comes from someone who did not square x in the first term; 19 comes from someone who multiplied the exponent by the base (x² = 2x); 8 comes from someone who added the coefficients to the value of x. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "b24a514a-ed84-8a6c-dd2d-706db02e9716": {
+  "prompt": "Given the polynomial P(x) = 3x² + 5x + 3, what is the value of P(4)?",
+  "options": [
+   "71",
+   "15",
+   "35",
+   "47"
+  ],
+  "explanation": "Solution: P(4) = 3·4² + 5·4 + 3 = 71. The correct value is 71. The other values come from common reasoning errors: 35 comes from someone who did not square x in the first term; 47 comes from someone who multiplied the exponent by the base (x² = 2x); 15 comes from someone who added the coefficients to the value of x. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "b2ae492b-8058-ccfa-b82f-002890e3b6af": {
+  "prompt": "Given the polynomial P(x) = 1x² + 6x + 6, what is the value of P(3)?",
+  "options": [
+   "27",
+   "30",
+   "16",
+   "33"
+  ],
+  "explanation": "Solution: P(3) = 1·3² + 6·3 + 6 = 33. The correct value is 33. The other values come from common reasoning errors: 27 comes from someone who did not square x in the first term; 30 comes from someone who multiplied the exponent by the base (x² = 2x); 16 comes from someone who added the coefficients to the value of x. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "b348c84b-9971-4f13-d602-db187c9c906c": {
+  "prompt": "What is the solution set, in ℝ, of the inequality 3(x − 2) ≥ 5x + 4?",
+  "options": [
+   "x ≤ 5",
+   "x ≤ −5",
+   "x ≥ −5",
+   "x ≥ 5"
+  ],
+  "explanation": "Distributing: 3x − 6 ≥ 5x + 4. Moving terms: 3x − 5x ≥ 4 + 6, that is, −2x ≥ 10. Dividing by a negative number reverses the direction of the inequality: x ≤ −5. The answer x ≥ −5 forgets to reverse the direction. The answer x ≤ 5 gets the sign wrong when dividing 10 by −2. The answer x ≥ 5 makes both mistakes at once."
+ },
+ "b3a1fec0-ba34-9b47-cc1e-9422d7be7feb": {
+  "prompt": "Given the polynomial P(x) = 3x² + 5x + 1, what is the value of P(3)?",
+  "options": [
+   "34",
+   "12",
+   "25",
+   "43"
+  ],
+  "explanation": "Solution: P(3) = 3·3² + 5·3 + 1 = 43. The correct value is 43. The other values come from common reasoning errors: 25 comes from someone who did not square x in the first term; 34 comes from someone who multiplied the exponent by the base (x² = 2x); 12 comes from someone who added the coefficients to the value of x. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "b68faac1-6c76-639c-faed-2c3a9d976b61": {
+  "prompt": "When factoring the expression 12x³y − 18x²y², a student must factor out the greatest common factor of the two terms. What is this factor?",
+  "options": [
+   "36x³y²",
+   "6x²y",
+   "6xy",
+   "6x³y²"
+  ],
+  "explanation": "The greatest common factor combines the GCD of the coefficients and the common variables with the smallest exponent. GCD(12, 18) = 6; for x, the exponents are 3 and 2, leaving x²; for y, the exponents are 1 and 2, leaving y. The factor is 6x²y, and the expression becomes 6x²y(2x − 3y). The factor 6x³y² uses the largest exponents, which does not divide both terms. The factor 36x³y² is the common multiple (LCM), which is larger than the terms themselves. The factor 6xy is a common divisor, but not the greatest, since it is still possible to extract one more x from both terms."
+ },
+ "bbf78e3b-46ec-ed9e-4149-739bf2d97bfd": {
+  "prompt": "In a rectangular lot, the semiperimeter measures 10 m and the area measures 21 m². What is the square of the lot's diagonal, in square meters?",
+  "options": [
+   "100 m²",
+   "58 m²",
+   "79 m²",
+   "142 m²"
+  ],
+  "explanation": "Letting x and y be the sides, x + y = 10 and xy = 21. The square of the diagonal is x² + y² (Pythagoras). From the square of the sum, (x + y)² = x² + y² + 2xy, so x² + y² = 100 − 42 = 58. The value 100 ignores the term 2xy. The value 79 subtracts xy instead of 2xy. The value 142 adds 2xy instead of subtracting it."
+ },
+ "bc40f65c-101f-5e57-11b4-e967619fcc67": {
+  "prompt": "Two bike rental shops charge as follows: A charges a fixed fee of R$ 60 plus R$ 35 per day; B charges a fixed fee of R$ 100 plus R$ 25 per day. For how many rental days is the total cost the same at both?",
+  "options": [
+   "2.67 days",
+   "1.14 days",
+   "1.60 days",
+   "4 days"
+  ],
+  "explanation": "Solution: 60 + 35d = 100 + 25d → (35 − 25)d = 100 − 60 → d = 40/10 = 4 days. The correct value is 4 days. The other values come from common reasoning errors: 2.67 days comes from someone who added the fees and the daily rates instead of equating them and isolating the difference; 1.14 days comes from someone who divided the fee difference only by the daily rate of A; 1.60 days comes from someone who divided the fee difference only by the daily rate of B. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "bd66c144-49aa-7ee8-19ad-c555e1928b7f": {
+  "prompt": "Using factoring, calculate 3 · 52² − 3 · 48².",
+  "options": [
+   "48",
+   "1,200",
+   "300",
+   "400"
+  ],
+  "explanation": "Factoring out 3: 3(52² − 48²). By the difference of squares, 52² − 48² = (52 − 48)(52 + 48) = 4 · 100 = 400. So the value is 3 · 400 = 1,200. Why the others are wrong: 400 forgets to multiply the result by the factor 3 that was factored out; 48 treats the difference of squares as the square of the difference; 300 uses only the sum 52 + 48 and ignores the factor (52 − 48)."
+ },
+ "bdaa8ee4-0156-faf1-2740-f2b546b6723c": {
+  "prompt": "For a = 7 and b = 3, what is the value of (a² − b²)/(a² − 2ab + b²)?",
+  "options": [
+   "1",
+   "4",
+   "2.5",
+   "0.625"
+  ],
+  "explanation": "Factoring, a² − b² = (a − b)(a + b) and a² − 2ab + b² = (a − b)². Simplifying, what remains is (a + b)/(a − b) = 10/4 = 2.5. The value 1 improperly \"cancels\" the squares; 0.625 is 10/16, dividing by (a − b)² without simplifying the numerator; 4 is just a − b."
+ },
+ "bfe2450e-6f53-4419-b0eb-ff1ad89f4286": {
+  "prompt": "Given the polynomial P(x) = 1x² + 2x + 2, what is the value of P(3)?",
+  "options": [
+   "11",
+   "14",
+   "17",
+   "8"
+  ],
+  "explanation": "Solution: P(3) = 1·3² + 2·3 + 2 = 17. The correct value is 17. The other values come from common reasoning errors: 11 comes from someone who did not square x in the first term; 14 comes from someone who multiplied the exponent by the base (x² = 2x); 8 comes from someone who added the coefficients to the value of x. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "c0223e4a-1922-c959-11c2-61c23ab67888": {
+  "prompt": "Given the polynomial P(x) = 2x² + 1x + 8, what is the value of P(4)?",
+  "options": [
+   "28",
+   "20",
+   "15",
+   "44"
+  ],
+  "explanation": "Solution: P(4) = 2·4² + 1·4 + 8 = 44. The correct value is 44. The other values come from common reasoning errors: 20 comes from someone who did not square x in the first term; 28 comes from someone who multiplied the exponent by the base (x² = 2x); 15 comes from someone who added the coefficients to the value of x. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "c08ffce0-69f0-75a7-afd2-431e4b116fb5": {
+  "prompt": "At a movie screening, 100 tickets were sold, split between full-price (R$ 30) and half-price (R$ 15) tickets, bringing in R$ 2,175. How many full-price tickets were sold?",
+  "options": [
+   "45 tickets",
+   "72 tickets",
+   "50 tickets",
+   "55 tickets"
+  ],
+  "explanation": "Solution: x + y = 100 and 30x + 15y = 2175. Substituting y = 100 − x: 15x = 2175 − 1500 → x = 45 full-price and y = 55 half-price. The correct value is 45 tickets. The other values come from common reasoning errors: 55 tickets comes from someone who calculated the quantity of the other ticket type; 50 tickets comes from someone who assumed half of the tickets were of each type; 72 tickets comes from someone who divided the revenue by the full-price ticket price, ignoring the half-price tickets. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "c18afc72-00c8-0eac-aca7-a19b0c3d5a49": {
+  "prompt": "What is the value of (√7 + √3)² · (√7 − √3)²?",
+  "options": [
+   "64",
+   "4",
+   "100",
+   "16"
+  ],
+  "explanation": "Grouping, (√7 + √3)(√7 − √3) = 7 − 3 = 4, and the product of the squares is 4² = 16. The value 4 forgets to square; 100 adds 7 + 3 = 10 in each factor and squares it, as if there were no difference; 64 raises 4 to the third power, mixing up the exponent."
+ },
+ "c2454937-0c9c-4393-d51c-dd90e722d14c": {
+  "prompt": "Given the polynomial P(x) = 3x² + 2x + 2, what is the value of P(4)?",
+  "options": [
+   "11",
+   "22",
+   "34",
+   "58"
+  ],
+  "explanation": "Solution: P(4) = 3·4² + 2·4 + 2 = 58. The correct value is 58. The other values come from common reasoning errors: 22 comes from someone who did not square x in the first term; 34 comes from someone who multiplied the exponent by the base (x² = 2x); 11 comes from someone who added the coefficients to the value of x. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "c27057e3-aa17-fb36-25ed-02832f98a59c": {
+  "prompt": "Two bike rental shops charge as follows: A charges a fixed fee of R$ 60 plus R$ 45 per day; B charges a fixed fee of R$ 80 plus R$ 40 per day. For how many rental days is the total cost the same at both?",
+  "options": [
+   "4 days",
+   "1.65 days",
+   "0.44 days",
+   "0.50 days"
+  ],
+  "explanation": "Solution: 60 + 45d = 80 + 40d → (45 − 40)d = 80 − 60 → d = 20/5 = 4 days. The correct value is 4 days. The other values come from common reasoning errors: 1.65 days comes from someone who added the fees and the daily rates instead of equating them and isolating the difference; 0.44 days comes from someone who divided the fee difference only by the daily rate of A; 0.50 days comes from someone who divided the fee difference only by the daily rate of B. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "c2d3e1a4-77fd-b2ee-367b-c5ea80e77715": {
+  "prompt": "Given the polynomial P(x) = 3x² + 1x + 3, what is the value of P(5)?",
+  "options": [
+   "23",
+   "38",
+   "12",
+   "83"
+  ],
+  "explanation": "Solution: P(5) = 3·5² + 1·5 + 3 = 83. The correct value is 83. The other values come from common reasoning errors: 23 comes from someone who did not square x in the first term; 38 comes from someone who multiplied the exponent by the base (x² = 2x); 12 comes from someone who added the coefficients to the value of x. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "c36e9399-b23e-d6b4-9477-b07dcc6049d1": {
+  "prompt": "What is the remainder when p(x) = x³ − 2x² + 5x − 1 is divided by (x − 2)?",
+  "options": [
+   "10",
+   "9",
+   "−27",
+   "11"
+  ],
+  "explanation": "By the Remainder Theorem, the remainder is p(2) = 8 − 8 + 10 − 1 = 9. Why the others are wrong: −27 calculates p(−2), using the root with the sign flipped; 11 gets the sign of the constant term wrong; 10 forgets the constant term −1."
+ },
+ "c5b015d5-37f6-53a6-35ad-288c290747b7": {
+  "prompt": "When expanding and simplifying (2x + 5)² − (2x − 5)², what is the coefficient of the x term?",
+  "options": [
+   "20",
+   "50",
+   "0",
+   "40"
+  ],
+  "explanation": "(2x + 5)² = 4x² + 20x + 25 and (2x − 5)² = 4x² − 20x + 25. Subtracting, the terms 4x² and 25 cancel and the x terms add up: 20x − (−20x) = 40x. The coefficient 20 forgets the negative sign of the second square; 0 assumes everything cancels; 50 uses 2·5·5 instead of 2·(2x)·5 twice."
+ },
+ "c84cbec9-f63c-f230-6b40-52d0b432b0d5": {
+  "prompt": "A ride-hailing app charges a fixed base fare of R$ 6 plus R$ 2 per kilometer driven. A ride cost R$ 18. How many kilometers were traveled?",
+  "options": [
+   "9 km",
+   "2.25 km",
+   "12 km",
+   "6 km"
+  ],
+  "explanation": "Solution: 6 + 2·d = 18 → 2·d = 12 → d = 6 km. The correct value is 6 km. The other values come from common reasoning errors: 9 km comes from someone who divided the total amount by the price per km without subtracting the base fare; 12 km comes from someone who subtracted the base fare but did not divide by the price per kilometer; 2.25 km comes from someone who added the base fare to the price per km and divided the total by that sum. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "c8f8ce65-09db-b7ad-065c-348f7d4859ef": {
+  "prompt": "A delivery service charges a fixed fee of R$ 40 plus R$ 18 per package. With a maximum budget of R$ 300, what is the largest whole number of packages that can be sent?",
+  "options": [
+   "260 packages",
+   "14 packages",
+   "15 packages",
+   "16 packages"
+  ],
+  "explanation": "Solution: 40 + 18x ≤ 300 → x ≤ 14.44 → largest integer: 14. The correct value is 14 packages. The other values come from common reasoning errors: 15 packages comes from someone who rounded the result up, exceeding the budget; 16 packages comes from someone who divided the total budget by the price per package without subtracting the fixed fee (integer part); 260 packages comes from someone who subtracted the fixed fee but did not divide by the price per package. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "c9faeb98-a2df-404b-a97d-e6794ff486fd": {
+  "prompt": "Given the polynomial P(x) = 1x² + 5x + 3, what is the value of P(4)?",
+  "options": [
+   "39",
+   "13",
+   "27",
+   "31"
+  ],
+  "explanation": "Solution: P(4) = 1·4² + 5·4 + 3 = 39. The correct value is 39. The other values come from common reasoning errors: 27 comes from someone who did not square x in the first term; 31 comes from someone who multiplied the exponent by the base (x² = 2x); 13 comes from someone who added the coefficients to the value of x. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "cd3765bf-dba4-8455-7eca-53856d288f93": {
+  "prompt": "A rectangular lot has an area of 6x² − 9x square meters and one of its dimensions measures 3x meters, with x > 0. Which expression represents the other dimension, in meters?",
+  "options": [
+   "2x² − 3",
+   "2x − 3",
+   "2x − 9",
+   "6x² − 3"
+  ],
+  "explanation": "The other dimension is the quotient (6x² − 9x) ÷ 3x. Dividing each term by 3x: 6x² ÷ 3x = 2x and 9x ÷ 3x = 3, resulting in 2x − 3. The expression 2x − 9 divides only the first term and leaves the second undivided. The expression 6x² − 3 divides only the second term by 3x, keeping the first intact. The expression 2x² − 3 gets the division of powers wrong: x² ÷ x equals x, not x²."
+ },
+ "ce780783-1956-a88a-72e9-fea3d1a18401": {
+  "prompt": "At a movie screening, 100 tickets were sold, split between full-price (R$ 40) and half-price (R$ 20) tickets, bringing in R$ 2,500. How many half-price tickets were sold?",
+  "options": [
+   "62 tickets",
+   "75 tickets",
+   "50 tickets",
+   "25 tickets"
+  ],
+  "explanation": "Solution: x + y = 100 and 40x + 20y = 2500. Substituting y = 100 − x: 20x = 2500 − 2000 → x = 25 full-price and y = 75 half-price. The correct value is 75 tickets. The other values come from common reasoning errors: 25 tickets comes from someone who calculated the quantity of the other ticket type; 50 tickets comes from someone who assumed half of the tickets were of each type; 62 tickets comes from someone who divided the revenue by the full-price ticket price, ignoring the half-price tickets. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "d1da2906-1583-653a-42eb-64d2ff6e5c52": {
+  "prompt": "At a movie screening, 40 tickets were sold, split between full-price (R$ 40) and half-price (R$ 20) tickets, bringing in R$ 1,000. How many full-price tickets were sold?",
+  "options": [
+   "10 tickets",
+   "20 tickets",
+   "25 tickets",
+   "30 tickets"
+  ],
+  "explanation": "Solution: x + y = 40 and 40x + 20y = 1000. Substituting y = 40 − x: 20x = 1000 − 800 → x = 10 full-price and y = 30 half-price. The correct value is 10 tickets. The other values come from common reasoning errors: 30 tickets comes from someone who calculated the quantity of the other ticket type; 20 tickets comes from someone who assumed half of the tickets were of each type; 25 tickets comes from someone who divided the revenue by the full-price ticket price, ignoring the half-price tickets. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "d331e98a-932c-d3ec-3ec7-4340e37a748a": {
+  "prompt": "At a movie screening, 60 tickets were sold, split between full-price (R$ 20) and half-price (R$ 10) tickets, bringing in R$ 1,000. How many half-price tickets were sold?",
+  "options": [
+   "40 tickets",
+   "30 tickets",
+   "20 tickets",
+   "50 tickets"
+  ],
+  "explanation": "Solution: x + y = 60 and 20x + 10y = 1000. Substituting y = 60 − x: 10x = 1000 − 600 → x = 40 full-price and y = 20 half-price. The correct value is 20 tickets. The other values come from common reasoning errors: 40 tickets comes from someone who calculated the quantity of the other ticket type; 30 tickets comes from someone who assumed half of the tickets were of each type; 50 tickets comes from someone who divided the revenue by the full-price ticket price, ignoring the half-price tickets. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "d7b73228-40f7-4451-d59d-cf28eae6e138": {
+  "prompt": "If x + y = 10 and x · y = 21, what is the value of x² + y²?",
+  "options": [
+   "79",
+   "100",
+   "142",
+   "58"
+  ],
+  "explanation": "From (x + y)² = x² + 2xy + y², we get x² + y² = (x + y)² − 2xy = 100 − 42 = 58. Why the others are wrong: 100 ignores the term 2xy, treating x² + y² as (x + y)²; 79 subtracts xy instead of 2xy; 142 adds 2xy, reversing the sign in the identity."
+ },
+ "d8a77305-d1e6-2bd9-efea-8f7a1003a2c4": {
+  "prompt": "Let a, b and c be the roots of the equation x³ − 6x² + 11x − 6 = 0. What is the value of a² + b² + c²?",
+  "options": [
+   "36",
+   "11",
+   "25",
+   "14"
+  ],
+  "explanation": "By Vieta's formulas, a + b + c = 6 and ab + ac + bc = 11. Since (a + b + c)² = a² + b² + c² + 2(ab + ac + bc), we have a² + b² + c² = 36 − 22 = 14. The value 36 is just the square of the sum of the roots, without subtracting the cross products. The value 25 subtracts ab + ac + bc only once (36 − 11), forgetting the factor 2. The value 11 is ab + ac + bc itself, mistaken for the sum of squares."
+ },
+ "dc4d9849-9d0f-0cfc-9ca8-a7a7e7c6d0a2": {
+  "prompt": "Given the polynomial P(x) = 3x² + 1x + 5, what is the value of P(5)?",
+  "options": [
+   "14",
+   "85",
+   "25",
+   "40"
+  ],
+  "explanation": "Solution: P(5) = 3·5² + 1·5 + 5 = 85. The correct value is 85. The other values come from common reasoning errors: 25 comes from someone who did not square x in the first term; 40 comes from someone who multiplied the exponent by the base (x² = 2x); 14 comes from someone who added the coefficients to the value of x. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "dc62062d-6baa-e2c3-384f-62e235393312": {
+  "prompt": "A delivery service charges a fixed fee of R$ 80 plus R$ 12 per package. With a maximum budget of R$ 420, what is the largest whole number of packages that can be sent?",
+  "options": [
+   "340 packages",
+   "29 packages",
+   "35 packages",
+   "28 packages"
+  ],
+  "explanation": "Solution: 80 + 12x ≤ 420 → x ≤ 28.33 → largest integer: 28. The correct value is 28 packages. The other values come from common reasoning errors: 29 packages comes from someone who rounded the result up, exceeding the budget; 35 packages comes from someone who divided the total budget by the price per package without subtracting the fixed fee (integer part); 340 packages comes from someone who subtracted the fixed fee but did not divide by the price per package. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "de517fb2-fcc2-4412-b326-20cff28d3472": {
+  "prompt": "A delivery service charges a fixed fee of R$ 80 plus R$ 20 per package. With a maximum budget of R$ 362, what is the largest whole number of packages that can be sent?",
+  "options": [
+   "15 packages",
+   "282 packages",
+   "14 packages",
+   "18 packages"
+  ],
+  "explanation": "Solution: 80 + 20x ≤ 362 → x ≤ 14.10 → largest integer: 14. The correct value is 14 packages. The other values come from common reasoning errors: 15 packages comes from someone who rounded the result up, exceeding the budget; 18 packages comes from someone who divided the total budget by the price per package without subtracting the fixed fee (integer part); 282 packages comes from someone who subtracted the fixed fee but did not divide by the price per package. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "e15df1bb-beba-5ed2-340d-070d7c61cf5f": {
+  "prompt": "Given the polynomial P(x) = 1x² + 6x + 7, what is the value of P(5)?",
+  "options": [
+   "42",
+   "62",
+   "47",
+   "19"
+  ],
+  "explanation": "Solution: P(5) = 1·5² + 6·5 + 7 = 62. The correct value is 62. The other values come from common reasoning errors: 42 comes from someone who did not square x in the first term; 47 comes from someone who multiplied the exponent by the base (x² = 2x); 19 comes from someone who added the coefficients to the value of x. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "e1754ff6-29b0-1f36-7393-312b4eb94ea8": {
+  "prompt": "A ride-hailing app charges a fixed base fare of R$ 10 plus R$ 3 per kilometer driven. A ride cost R$ 64. How many kilometers were traveled?",
+  "options": [
+   "18 km",
+   "54 km",
+   "4.92 km",
+   "21.33 km"
+  ],
+  "explanation": "Solution: 10 + 3·d = 64 → 3·d = 54 → d = 18 km. The correct value is 18 km. The other values come from common reasoning errors: 21.33 km comes from someone who divided the total amount by the price per km without subtracting the base fare; 54 km comes from someone who subtracted the base fare but did not divide by the price per kilometer; 4.92 km comes from someone who added the base fare to the price per km and divided the total by that sum. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "e48f84b7-48fa-341b-563d-5741b89f812a": {
+  "prompt": "At a movie screening, 40 tickets were sold, split between full-price (R$ 30) and half-price (R$ 15) tickets, bringing in R$ 975. How many full-price tickets were sold?",
+  "options": [
+   "25 tickets",
+   "20 tickets",
+   "32 tickets",
+   "15 tickets"
+  ],
+  "explanation": "Solution: x + y = 40 and 30x + 15y = 975. Substituting y = 40 − x: 15x = 975 − 600 → x = 25 full-price and y = 15 half-price. The correct value is 25 tickets. The other values come from common reasoning errors: 15 tickets comes from someone who calculated the quantity of the other ticket type; 20 tickets comes from someone who assumed half of the tickets were of each type; 32 tickets comes from someone who divided the revenue by the full-price ticket price, ignoring the half-price tickets. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "e57ac9fc-c2b0-954b-064e-855514f40ed2": {
+  "prompt": "For x = 7, what is the value of (x² − 5x + 6) / (x² − 4)?",
+  "options": [
+   "29/4",
+   "5/9",
+   "4/5",
+   "4/9"
+  ],
+  "explanation": "Factoring: x² − 5x + 6 = (x − 2)(x − 3) and x² − 4 = (x − 2)(x + 2). Simplifying: (x − 3)/(x + 2) = 4/9 for x = 7. Direct check: 20/45 = 4/9. Why the others are wrong: 4/5 cancels the common factor but swaps the factor (x + 2) for (x − 2) in the denominator; 5/9 forgets the factor (x − 3) in the numerator; 29/4 \"cancels\" the x² terms of the numerator and the denominator, which is invalid in a sum."
+ },
+ "e648dac9-3de3-9893-5abe-3d00daef3ebc": {
+  "prompt": "A delivery service charges a fixed fee of R$ 60 plus R$ 18 per package. With a maximum budget of R$ 500, what is the largest whole number of packages that can be sent?",
+  "options": [
+   "440 packages",
+   "24 packages",
+   "27 packages",
+   "25 packages"
+  ],
+  "explanation": "Solution: 60 + 18x ≤ 500 → x ≤ 24.44 → largest integer: 24. The correct value is 24 packages. The other values come from common reasoning errors: 25 packages comes from someone who rounded the result up, exceeding the budget; 27 packages comes from someone who divided the total budget by the price per package without subtracting the fixed fee (integer part); 440 packages comes from someone who subtracted the fixed fee but did not divide by the price per package. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "ed1d5faa-08b9-e9ca-f584-89433cf1d47b": {
+  "prompt": "At a movie screening, 100 tickets were sold, split between full-price (R$ 30) and half-price (R$ 15) tickets, bringing in R$ 1,875. How many half-price tickets were sold?",
+  "options": [
+   "25 tickets",
+   "62 tickets",
+   "75 tickets",
+   "50 tickets"
+  ],
+  "explanation": "Solution: x + y = 100 and 30x + 15y = 1875. Substituting y = 100 − x: 15x = 1875 − 1500 → x = 25 full-price and y = 75 half-price. The correct value is 75 tickets. The other values come from common reasoning errors: 25 tickets comes from someone who calculated the quantity of the other ticket type; 50 tickets comes from someone who assumed half of the tickets were of each type; 62 tickets comes from someone who divided the revenue by the full-price ticket price, ignoring the half-price tickets. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "ee2e9c85-df87-0046-1c55-2d04128b8a85": {
+  "prompt": "When the polynomial x³ + 2x² − 5x − 6 is divided by x + 3, the division is exact. What is the quotient?",
+  "options": [
+   "x² + x − 2",
+   "x² − x + 2",
+   "x² + 5x − 2",
+   "x² − x − 2"
+  ],
+  "explanation": "Using Briot-Ruffini synthetic division with root −3, the coefficients 1, 2, −5 and −6 generate 1, 2 − 3 = −1, −5 + 3 = −2 and −6 + 6 = 0. The quotient is x² − x − 2 and the remainder is zero. The expression x² + x − 2 flips the sign of the second coefficient. The expression x² − x + 2 flips the sign of the last coefficient. The expression x² + 5x − 2 copies the −5 from the dividend with its sign flipped, without performing the operation of the synthetic division."
+ },
+ "ef828ab2-14e3-9b97-f84a-77c37bb587e6": {
+  "prompt": "What is the solution set of the inequality (x − 2)(x + 3) < 0, with x real?",
+  "options": [
+   "x < 2",
+   "−2 < x < 3",
+   "x < −3 or x > 2",
+   "−3 < x < 2"
+  ],
+  "explanation": "The product is negative when the factors have opposite signs. The roots are −3 and 2, and the parabola, which opens upward, lies below the axis between them: −3 < x < 2. The answer x < −3 or x > 2 is the set where the product is positive. The answer x < 2 considers only one of the factors. The answer −2 < x < 3 swaps the signs of the roots."
+ },
+ "f08a6dfc-2efd-9b44-c168-051ed05c0cdd": {
+  "prompt": "At a movie screening, 100 tickets were sold, split between full-price (R$ 20) and half-price (R$ 10) tickets, bringing in R$ 1,700. How many full-price tickets were sold?",
+  "options": [
+   "50 tickets",
+   "70 tickets",
+   "30 tickets",
+   "85 tickets"
+  ],
+  "explanation": "Solution: x + y = 100 and 20x + 10y = 1700. Substituting y = 100 − x: 10x = 1700 − 1000 → x = 70 full-price and y = 30 half-price. The correct value is 70 tickets. The other values come from common reasoning errors: 30 tickets comes from someone who calculated the quantity of the other ticket type; 50 tickets comes from someone who assumed half of the tickets were of each type; 85 tickets comes from someone who divided the revenue by the full-price ticket price, ignoring the half-price tickets. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "f2e7f256-6a58-9d5b-f814-579e5c982f37": {
+  "prompt": "How many integers x satisfy the inequality x² - 5x − 14 < 0?",
+  "options": [
+   "7",
+   "9",
+   "8",
+   "10"
+  ],
+  "explanation": "The roots are -2 and 7; the parabola is negative between them, strictly. The integers are -1, 0, ..., 6: 8 values. Always check the unit and the interpretation of the problem before choosing. Why the others are wrong: 10 includes both roots (-2 and 7), but the inequality is strict; 7 counts from 0 to 6, forgetting -1; 9 includes 7, which makes the expression zero."
+ },
+ "f498693a-9696-a68d-d168-8099285ce4bc": {
+  "prompt": "A ride-hailing app charges a fixed base fare of R$ 5 plus R$ 2 per kilometer driven. A ride cost R$ 41. How many kilometers were traveled?",
+  "options": [
+   "20.50 km",
+   "36 km",
+   "18 km",
+   "5.86 km"
+  ],
+  "explanation": "Solution: 5 + 2·d = 41 → 2·d = 36 → d = 18 km. The correct value is 18 km. The other values come from common reasoning errors: 20.50 km comes from someone who divided the total amount by the price per km without subtracting the base fare; 36 km comes from someone who subtracted the base fare but did not divide by the price per kilometer; 5.86 km comes from someone who added the base fare to the price per km and divided the total by that sum. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "f5441c7c-5d65-07c3-3dec-c506abd9ebe8": {
+  "prompt": "Given the polynomial P(x) = 2x² + 2x + 4, what is the value of P(3)?",
+  "options": [
+   "16",
+   "28",
+   "22",
+   "11"
+  ],
+  "explanation": "Solution: P(3) = 2·3² + 2·3 + 4 = 28. The correct value is 28. The other values come from common reasoning errors: 16 comes from someone who did not square x in the first term; 22 comes from someone who multiplied the exponent by the base (x² = 2x); 11 comes from someone who added the coefficients to the value of x. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "f7231032-a6ae-f8af-68a7-cd82889ca769": {
+  "prompt": "At a movie screening, 40 tickets were sold, split between full-price (R$ 30) and half-price (R$ 15) tickets, bringing in R$ 825. How many half-price tickets were sold?",
+  "options": [
+   "15 tickets",
+   "27 tickets",
+   "20 tickets",
+   "25 tickets"
+  ],
+  "explanation": "Solution: x + y = 40 and 30x + 15y = 825. Substituting y = 40 − x: 15x = 825 − 600 → x = 15 full-price and y = 25 half-price. The correct value is 25 tickets. The other values come from common reasoning errors: 15 tickets comes from someone who calculated the quantity of the other ticket type; 20 tickets comes from someone who assumed half of the tickets were of each type; 27 tickets comes from someone who divided the revenue by the full-price ticket price, ignoring the half-price tickets. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "f80d1cf1-742b-ad9c-bc92-cb7baa93712c": {
+  "prompt": "How many natural numbers satisfy the inequality −3x + 4 ≥ −8? (consider 0 a natural number)",
+  "options": [
+   "4",
+   "5",
+   "3",
+   "6"
+  ],
+  "explanation": "Isolating: −3x ≥ −12. Dividing by −3 reverses the direction: x ≤ 4. The natural numbers are 0, 1, 2, 3 and 4: five values. Why the others are wrong: 4 forgets that zero is natural and counts only 1, 2, 3 and 4; 6 gets the transposition of the term 4 wrong (obtains −3x ≥ −15, x ≤ 5); 3 uses a strict inequality and also discards zero."
+ },
+ "fc7f7b55-60ca-685c-61dc-228f3dc56140": {
+  "prompt": "Three apples and two pears cost R$ 13.00; one apple and two pears cost R$ 9.00. What is the price of one pear?",
+  "options": [
+   "R$ 2.00",
+   "R$ 6.50",
+   "R$ 3.50",
+   "R$ 4.50"
+  ],
+  "explanation": "Subtracting the two equations: (3m + 2p) − (m + 2p) = 13 − 9, so 2m = 4 and m = 2. In the second: 2 + 2p = 9, so p = 3.50. Why the others are wrong: R$ 2.00 is the price of one apple, which appears in the intermediate step; R$ 4.50 divides 9 by 2 without subtracting the price of the apple; R$ 6.50 divides 13 by 2 ignoring that the purchase also includes apples."
+ },
+ "fdbee0f3-eb5f-ac63-c761-a6a26f7fbd18": {
+  "prompt": "Ana, Beto and Caio have 14 stickers together. Ana has 2 more stickers than Beto, and Caio has twice as many as Beto. How many stickers does Caio have?",
+  "options": [
+   "3 stickers",
+   "2 stickers",
+   "5 stickers",
+   "6 stickers"
+  ],
+  "explanation": "With b stickers for Beto: Ana has b + 2 and Caio has 2b. The sum is (b + 2) + b + 2b = 4b + 2 = 14, so b = 3 and Caio has 6. The value 3 is Beto's quantity. The value 5 is Ana's. The value 2 is just the difference between Ana's and Beto's quantities."
+ },
+ "fee00e2d-cb57-ca06-cbfa-736a4c044e90": {
+  "prompt": "Let n be a real number. Which expression correctly represents \"twice the sum of n and 5, decreased by 3\"?",
+  "options": [
+   "2(n + 5) − 3",
+   "2n + 5 − 3",
+   "2(n + 5) ÷ 3",
+   "2(n + 5 − 3)"
+  ],
+  "explanation": "\"Twice the sum of n and 5\" is 2(n + 5), with the sum in parentheses; \"decreased by 3\" means subtracting 3 at the end: 2(n + 5) − 3. In 2n + 5 − 3 only n is doubled, and the sum is no longer multiplied. In 2(n + 5 − 3) the subtraction of 3 goes inside the parentheses and is doubled along with it. In 2(n + 5) ÷ 3 the word \"decreased\" was read as division."
+ },
+ "fffad704-d8fe-4b15-f2f0-33e3884aa2fa": {
+  "prompt": "A ride-hailing app charges a fixed base fare of R$ 10 plus R$ 2 per kilometer driven. A ride cost R$ 40. How many kilometers were traveled?",
+  "options": [
+   "3.33 km",
+   "20 km",
+   "30 km",
+   "15 km"
+  ],
+  "explanation": "Solution: 10 + 2·d = 40 → 2·d = 30 → d = 15 km. The correct value is 15 km. The other values come from common reasoning errors: 20 km comes from someone who divided the total amount by the price per km without subtracting the base fare; 30 km comes from someone who subtracted the base fare but did not divide by the price per kilometer; 3.33 km comes from someone who added the base fare to the price per km and divided the total by that sum. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "01af0a55-d39a-7bcd-c741-711f18761ad3": {
+  "prompt": "How many distinct anagrams can be formed with the letters of the word ARARA?",
+  "options": [
+   "60",
+   "120",
+   "20",
+   "10"
+  ],
+  "explanation": "There are 5 letters, with A repeated 3 times and R repeated 2 times: 5!/(3!·2!) = 120/12 = 10. The value 120 is 5!, which would treat the letters as all different; 20 divides only by 3! and forgets the factor 2! for R (5!/3! = 20, the value for a different word); 60 divides only by 2!, forgetting the repetition of the letter B."
+ },
+ "1871aba2-454d-9daa-98f5-7415f7e2151d": {
+  "prompt": "In a competition with 8 athletes, in how many different ways can the gold, silver and bronze medals be awarded?",
+  "options": [
+   "336",
+   "56",
+   "24",
+   "512"
+  ],
+  "explanation": "Solution: A(8,3) = 336. The correct value is 336. The other values come from common reasoning errors: 56 comes from someone who used combinations, ignoring that order matters; 512 comes from someone who allowed repetition of people in the positions; 24 comes from someone who multiplied n by k. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "210a476e-c223-57b9-e496-0fe32ac81f0d": {
+  "prompt": "A group has 7 men and 4 women. In how many distinct ways can a committee of 5 people be formed with at least one person of the second type (women)?",
+  "options": [
+   "840",
+   "441",
+   "462",
+   "140"
+  ],
+  "explanation": "Solution: Total without restriction: C(11,5) = 462. Groups with no women: C(7,5) = 21. With at least one: 462 − 21 = 441. The correct value is 441. The other values come from common reasoning errors: 840 comes from someone who double-counted the groups with more than one person of the required type (chose one and filled in with the others); 462 comes from someone who ignored the restriction and counted all possible groups; 140 comes from someone who counted only groups with exactly one person of the required type. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "22cfa4d9-e5c3-77f2-1b24-6744a5142c3d": {
+  "prompt": "A restaurant offers 3 appetizer options, 4 main course options and 2 dessert options. In how many different ways can a customer put together a complete menu, with one option of each type?",
+  "options": [
+   "12",
+   "9",
+   "14",
+   "24"
+  ],
+  "explanation": "By the multiplication principle, independent choices multiply: 3 · 4 · 2 = 24 menus. The value 9 adds the options, which would count each item alone and not the menus. The value 12 forgets the dessert. The value 14 multiplies appetizers by main courses but adds the desserts instead of multiplying."
+ },
+ "22df1b3a-5841-a5fc-0fa9-c8a8aad6d8b9": {
+  "prompt": "In a group of 7 people, how many committees of 3 members can be formed?",
+  "options": [
+   "21",
+   "35",
+   "343",
+   "210"
+  ],
+  "explanation": "Solution: C(7,3) = 35. The correct value is 35. The other values come from common reasoning errors: 210 comes from someone who used arrangements, counting the order of the members; 21 comes from someone who multiplied n by k; 343 comes from someone who allowed repetition of people. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "2bdf582a-34c4-f348-aa14-bbc7dd7f9774": {
+  "prompt": "From a group of 6 men and 5 women, a committee of 4 people with at least 2 women must be formed. In how many ways can this be done?",
+  "options": [
+   "215",
+   "150",
+   "315",
+   "360"
+  ],
+  "explanation": "Total: C(11,4) = 330. Subtract the case with no women: C(6,4) = 15 and the case with exactly one woman: 5·C(6,3) = 100. Result: 330 − 15 − 100 = 215. Why the others are wrong: 315 subtracts only the case with no women, keeping the case with exactly one; 360 chooses 2 women and fills in freely, counting several committees more than once; 150 counts only the committees with exactly 2 women."
+ },
+ "30ccde12-7f0e-9644-3a7d-b37dcd13d08f": {
+  "prompt": "A group has 8 men and 3 women. In how many distinct ways can a committee of 4 people be formed with at least one person of the second type (women)?",
+  "options": [
+   "330",
+   "168",
+   "260",
+   "360"
+  ],
+  "explanation": "Solution: Total without restriction: C(11,4) = 330. Groups with no women: C(8,4) = 70. With at least one: 330 − 70 = 260. The correct value is 260. The other values come from common reasoning errors: 360 comes from someone who double-counted the groups with more than one person of the required type (chose one and filled in with the others); 330 comes from someone who ignored the restriction and counted all possible groups; 168 comes from someone who counted only groups with exactly one person of the required type. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "35806329-e7c7-9c5d-8303-8e10d52f9d87": {
+  "prompt": "A group has 5 men and 5 women. In how many distinct ways can a committee of 4 people be formed with at least one person of the second type (women)?",
+  "options": [
+   "50",
+   "205",
+   "420",
+   "210"
+  ],
+  "explanation": "Solution: Total without restriction: C(10,4) = 210. Groups with no women: C(5,4) = 5. With at least one: 210 − 5 = 205. The correct value is 205. The other values come from common reasoning errors: 420 comes from someone who double-counted the groups with more than one person of the required type (chose one and filled in with the others); 210 comes from someone who ignored the restriction and counted all possible groups; 50 comes from someone who counted only groups with exactly one person of the required type. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "385d6815-ef65-f429-41cb-bd654a794fc6": {
+  "prompt": "In a group of 6 people, how many committees of 3 members can be formed?",
+  "options": [
+   "120",
+   "20",
+   "216",
+   "18"
+  ],
+  "explanation": "Solution: C(6,3) = 20. The correct value is 20. The other values come from common reasoning errors: 120 comes from someone who used arrangements, counting the order of the members; 18 comes from someone who multiplied n by k; 216 comes from someone who allowed repetition of people. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "4e441cbc-c411-5a80-f759-61e7d349d564": {
+  "prompt": "A group has 3 engineers and 2 architects. In how many distinct ways can a project team of 3 people be formed with at least one architect?",
+  "options": [
+   "12",
+   "9",
+   "10",
+   "6"
+  ],
+  "explanation": "Solution: total teams without restriction: C(5,3) = 10. Teams without architects (only engineers): C(3,3) = 1. With at least one architect: 10 − 1 = 9. The correct value is 9. The other values come from common errors: 12 comes from someone who chose one architect (2 ways) and filled in with 2 of the other 4 people, double-counting the teams with both architects (2·C(4,2)); 10 comes from someone who ignored the restriction; 6 comes from someone who counted only teams with exactly one architect (2·C(3,2))."
+ },
+ "55a684d9-bbfe-5da0-b0f7-947e8075d42c": {
+  "prompt": "A group has 8 STEM professors and 5 humanities professors. In how many distinct ways can an evaluation panel of 4 people be formed with at least one person of the second type (humanities professors)?",
+  "options": [
+   "715",
+   "280",
+   "1,100",
+   "645"
+  ],
+  "explanation": "Solution: Total without restriction: C(13,4) = 715. Groups with no humanities professors: C(8,4) = 70. With at least one: 715 − 70 = 645. The correct value is 645. The other values come from common reasoning errors: 1,100 comes from someone who double-counted the groups with more than one person of the required type (chose one and filled in with the others); 715 comes from someone who ignored the restriction and counted all possible groups; 280 comes from someone who counted only groups with exactly one person of the required type. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "55f404f4-4a68-2796-39c1-c56c50f1e899": {
+  "prompt": "A group has 6 men and 2 women. In how many distinct ways can a committee of 3 people be formed with at least one person of the second type (women)?",
+  "options": [
+   "42",
+   "36",
+   "56",
+   "30"
+  ],
+  "explanation": "Solution: Total without restriction: C(8,3) = 56. Groups with no women: C(6,3) = 20. With at least one: 56 − 20 = 36. The correct value is 36. The other values come from common reasoning errors: 42 comes from someone who double-counted the groups with more than one person of the required type (chose one and filled in with the others); 56 comes from someone who ignored the restriction and counted all possible groups; 30 comes from someone who counted only groups with exactly one person of the required type. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "5c287363-6250-3e07-4742-dfa34d847b6a": {
+  "prompt": "In a group of 10 people, how many committees of 3 members can be formed?",
+  "options": [
+   "1,000",
+   "120",
+   "30",
+   "720"
+  ],
+  "explanation": "Solution: C(10,3) = 120. The correct value is 120. The other values come from common reasoning errors: 720 comes from someone who used arrangements, counting the order of the members; 30 comes from someone who multiplied n by k; 1,000 comes from someone who allowed repetition of people. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "5e7149e7-28ab-9feb-1eca-10740bc49119": {
+  "prompt": "A group has 6 men and 5 women. In how many distinct ways can a committee of 5 people be formed with at least one person of the second type (women)?",
+  "options": [
+   "75",
+   "1,050",
+   "456",
+   "462"
+  ],
+  "explanation": "Solution: Total without restriction: C(11,5) = 462. Groups with no women: C(6,5) = 6. With at least one: 462 − 6 = 456. The correct value is 456. The other values come from common reasoning errors: 1,050 comes from someone who double-counted the groups with more than one person of the required type (chose one and filled in with the others); 462 comes from someone who ignored the restriction and counted all possible groups; 75 comes from someone who counted only groups with exactly one person of the required type. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "62316eba-9f1a-9fb7-c50f-4f1c84a55b40": {
+  "prompt": "A group has 6 men and 4 women. In how many distinct ways can a committee of 4 people be formed with at least one person of the second type (women)?",
+  "options": [
+   "210",
+   "336",
+   "80",
+   "195"
+  ],
+  "explanation": "Solution: Total without restriction: C(10,4) = 210. Groups with no women: C(6,4) = 15. With at least one: 210 − 15 = 195. The correct value is 195. The other values come from common reasoning errors: 336 comes from someone who double-counted the groups with more than one person of the required type (chose one and filled in with the others); 210 comes from someone who ignored the restriction and counted all possible groups; 80 comes from someone who counted only groups with exactly one person of the required type. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "64866239-d216-e5dd-c9ea-808361ff7f71": {
+  "prompt": "A group has 7 engineers and 4 architects. In how many distinct ways can a project team of 5 people be formed with at least one person of the second type (architects)?",
+  "options": [
+   "441",
+   "140",
+   "462",
+   "840"
+  ],
+  "explanation": "Solution: Total without restriction: C(11,5) = 462. Groups with no architects: C(7,5) = 21. With at least one: 462 − 21 = 441. The correct value is 441. The other values come from common reasoning errors: 840 comes from someone who double-counted the groups with more than one person of the required type (chose one and filled in with the others); 462 comes from someone who ignored the restriction and counted all possible groups; 140 comes from someone who counted only groups with exactly one person of the required type. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "67bbda3a-f3b0-0c0f-6224-59c2575af1af": {
+  "prompt": "How many even numbers with 4 distinct digits exist?",
+  "options": [
+   "2,296",
+   "2,520",
+   "1,792",
+   "4,536"
+  ],
+  "explanation": "Case last digit 0: 9·8·7 = 504 choices remain for the other three. Case last digit 2, 4, 6 or 8 (4 options): the first cannot be 0 or the last digit, so 8 options; the second, 8; the third, 7, giving 4·8·8·7 = 1,792. Total: 504 + 1,792 = 2,296. The value 2,520 is 9·8·7·5, which ignores the restriction that the first digit cannot be 0; 1,792 considers only those ending in 2, 4, 6, 8; 4,536 counts all numbers with 4 distinct digits, even or odd."
+ },
+ "6a237f81-24c3-0e4e-24ce-690491d81124": {
+  "prompt": "In how many different ways can 6 people line up?",
+  "options": [
+   "12",
+   "120",
+   "36",
+   "720"
+  ],
+  "explanation": "Solution: 6! = 720. The correct value is 720. The other values come from common reasoning errors: 36 comes from someone who squared n instead of computing n!; 12 comes from someone who multiplied n by 2; 120 comes from someone who computed (n − 1)! instead of n!. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "7eff39d0-9099-d041-3a04-cba10d69cb1f": {
+  "prompt": "How many passcodes of 4 distinct digits can be formed using the digits 0 to 9, with no position restriction?",
+  "options": [
+   "3024",
+   "5040",
+   "10000",
+   "210"
+  ],
+  "explanation": "Without repetition, there are 10·9·8·7 = 5,040 arrangements. The value 10000 allows digits to repeat (10⁴). The value 210 uses the combination C(10,4), ignoring order. The value 3024 is 9·8·7·6, which results from using only the digits 1 to 9, excluding zero from all positions, which the problem does not ask for."
+ },
+ "8338a2c7-7eb1-1c51-736a-35812f2e6d9c": {
+  "prompt": "A group has 4 engineers and 4 architects. In how many distinct ways can a project team of 3 people be formed with at least one person of the second type (architects)?",
+  "options": [
+   "56",
+   "84",
+   "52",
+   "24"
+  ],
+  "explanation": "Solution: Total without restriction: C(8,3) = 56. Groups with no architects: C(4,3) = 4. With at least one: 56 − 4 = 52. The correct value is 52. The other values come from common reasoning errors: 84 comes from someone who double-counted the groups with more than one person of the required type (chose one and filled in with the others); 56 comes from someone who ignored the restriction and counted all possible groups; 24 comes from someone who counted only groups with exactly one person of the required type. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "852e85e3-7cf5-f2d9-dd3c-dfbc9c3c2e8e": {
+  "prompt": "A group has 7 STEM professors and 2 humanities professors. In how many distinct ways can an evaluation panel of 4 people be formed with at least one person of the second type (humanities professors)?",
+  "options": [
+   "126",
+   "91",
+   "112",
+   "70"
+  ],
+  "explanation": "Solution: Total without restriction: C(9,4) = 126. Groups with no humanities professors: C(7,4) = 35. With at least one: 126 − 35 = 91. The correct value is 91. The other values come from common reasoning errors: 112 comes from someone who double-counted the groups with more than one person of the required type (chose one and filled in with the others); 126 comes from someone who ignored the restriction and counted all possible groups; 70 comes from someone who counted only groups with exactly one person of the required type. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "869903f9-6f03-f02a-65a3-f9449d8b553b": {
+  "prompt": "In how many different ways can 5 people line up?",
+  "options": [
+   "120",
+   "24",
+   "10",
+   "25"
+  ],
+  "explanation": "Solution: 5! = 120. The correct value is 120. The other values come from common reasoning errors: 25 comes from someone who squared n instead of computing n!; 10 comes from someone who multiplied n by 2; 24 comes from someone who computed (n − 1)! instead of n!. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "903ce661-b08c-ac0d-cbd0-7cf5971a48eb": {
+  "prompt": "A group has 8 engineers and 5 architects. In how many distinct ways can a project team of 4 people be formed with at least one person of the second type (architects)?",
+  "options": [
+   "1,100",
+   "645",
+   "280",
+   "715"
+  ],
+  "explanation": "Solution: Total without restriction: C(13,4) = 715. Groups with no architects: C(8,4) = 70. With at least one: 715 − 70 = 645. The correct value is 645. The other values come from common reasoning errors: 1,100 comes from someone who double-counted the groups with more than one person of the required type (chose one and filled in with the others); 715 comes from someone who ignored the restriction and counted all possible groups; 280 comes from someone who counted only groups with exactly one person of the required type. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "93b65555-650f-d452-629b-93f3a383e5ff": {
+  "prompt": "In a group of 7 people, how many committees of 2 members can be formed?",
+  "options": [
+   "49",
+   "42",
+   "14",
+   "21"
+  ],
+  "explanation": "Solution: C(7,2) = 21. The correct value is 21. The other values come from common reasoning errors: 42 comes from someone who used arrangements, counting the order of the members; 14 comes from someone who multiplied n by k; 49 comes from someone who allowed repetition of people. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "9cef68b1-20ac-17eb-4d86-5a567be4a6a4": {
+  "prompt": "A group has 5 engineers and 4 architects. In how many distinct ways can a project team of 4 people be formed with at least one person of the second type (architects)?",
+  "options": [
+   "126",
+   "40",
+   "121",
+   "224"
+  ],
+  "explanation": "Solution: Total without restriction: C(9,4) = 126. Groups with no architects: C(5,4) = 5. With at least one: 126 − 5 = 121. The correct value is 121. The other values come from common reasoning errors: 224 comes from someone who double-counted the groups with more than one person of the required type (chose one and filled in with the others); 126 comes from someone who ignored the restriction and counted all possible groups; 40 comes from someone who counted only groups with exactly one person of the required type. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "9e40b572-64b1-64ef-6572-3105d21294da": {
+  "prompt": "A group has 5 men and 2 women. In how many distinct ways can a committee of 5 people be formed with at least one woman?",
+  "options": [
+   "10",
+   "30",
+   "21",
+   "20"
+  ],
+  "explanation": "Solution: total committees without restriction: C(7,5) = 21. Committees without women (only men): C(5,5) = 1. With at least one woman: 21 − 1 = 20. The correct value is 20. The other values come from common errors: 30 comes from someone who chose one woman (2 ways) and filled in with 4 of the other 6 people, double-counting the committees with both women (2·C(6,4)); 21 comes from someone who ignored the restriction; 10 comes from someone who counted only committees with exactly one woman (2·C(5,4))."
+ },
+ "a23a08f6-39dd-03ef-cfd9-1459825fa9e8": {
+  "prompt": "A group has 7 men and 2 women. In how many distinct ways can a committee of 4 people be formed with at least one person of the second type (women)?",
+  "options": [
+   "70",
+   "126",
+   "112",
+   "91"
+  ],
+  "explanation": "Solution: Total without restriction: C(9,4) = 126. Groups with no women: C(7,4) = 35. With at least one: 126 − 35 = 91. The correct value is 91. The other values come from common reasoning errors: 112 comes from someone who double-counted the groups with more than one person of the required type (chose one and filled in with the others); 126 comes from someone who ignored the restriction and counted all possible groups; 70 comes from someone who counted only groups with exactly one person of the required type. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "a52891a3-d18f-6bc0-d625-3ab19769347b": {
+  "prompt": "In how many different ways can 4 people line up?",
+  "options": [
+   "16",
+   "8",
+   "6",
+   "24"
+  ],
+  "explanation": "Solution: 4! = 24. The correct value is 24. The other values come from common reasoning errors: 16 comes from someone who squared n instead of computing n!; 8 comes from someone who multiplied n by 2; 6 comes from someone who computed (n − 1)! instead of n!. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "a6926317-b4ed-674b-f3d7-13f161abfc92": {
+  "prompt": "In a group of 6 people, how many committees of 2 members can be formed?",
+  "options": [
+   "36",
+   "30",
+   "15",
+   "12"
+  ],
+  "explanation": "Solution: C(6,2) = 15. The correct value is 15. The other values come from common reasoning errors: 30 comes from someone who used arrangements, counting the order of the members; 12 comes from someone who multiplied n by k; 36 comes from someone who allowed repetition of people. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "a8ebef7e-fa33-f800-b21f-83c5763091c7": {
+  "prompt": "In a group of 8 people, how many committees of 2 members can be formed?",
+  "options": [
+   "64",
+   "56",
+   "16",
+   "28"
+  ],
+  "explanation": "Solution: C(8,2) = 28. The correct value is 28. The other values come from common reasoning errors: 56 comes from someone who used arrangements, counting the order of the members; 16 comes from someone who multiplied n by k; 64 comes from someone who allowed repetition of people. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "aada527f-289a-c05d-55d2-5f9740df9b6b": {
+  "prompt": "Five people form a line. Two of them, Rui and Sara, must always stand side by side. In how many ways can the line be formed?",
+  "options": [
+   "96",
+   "48",
+   "24",
+   "120"
+  ],
+  "explanation": "Treating Rui and Sara as one block, 4 elements remain to be permuted: 4! = 24. Within the block, the two can swap places, 2 ways: 24 · 2 = 48. The value 120 ignores the restriction. The value 24 forgets the swap of positions within the block. The value 96 multiplies by 4 instead of 2, as if the block could take on more internal arrangements."
+ },
+ "ab3d4df1-edf2-aef4-7758-2bcf3be8d96a": {
+  "prompt": "In a group of 8 people, how many committees of 3 members can be formed?",
+  "options": [
+   "56",
+   "24",
+   "336",
+   "512"
+  ],
+  "explanation": "Solution: C(8,3) = 56. The correct value is 56. The other values come from common reasoning errors: 336 comes from someone who used arrangements, counting the order of the members; 24 comes from someone who multiplied n by k; 512 comes from someone who allowed repetition of people. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "af543412-bdd3-7c8c-2607-c25545194e7b": {
+  "prompt": "A group has 8 men and 5 women. In how many distinct ways can a committee of 3 people be formed with at least one person of the second type (women)?",
+  "options": [
+   "140",
+   "330",
+   "286",
+   "230"
+  ],
+  "explanation": "Solution: Total without restriction: C(13,3) = 286. Groups with no women: C(8,3) = 56. With at least one: 286 − 56 = 230. The correct value is 230. The other values come from common reasoning errors: 330 comes from someone who double-counted the groups with more than one person of the required type (chose one and filled in with the others); 286 comes from someone who ignored the restriction and counted all possible groups; 140 comes from someone who counted only groups with exactly one person of the required type. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "d4c677c1-6c0e-3d30-d139-54fc08dd3891": {
+  "prompt": "A group has 5 STEM professors and 4 humanities professors. In how many distinct ways can an evaluation panel of 3 people be formed with at least one person of the second type (humanities professors)?",
+  "options": [
+   "112",
+   "74",
+   "40",
+   "84"
+  ],
+  "explanation": "Solution: Total without restriction: C(9,3) = 84. Groups with no humanities professors: C(5,3) = 10. With at least one: 84 − 10 = 74. The correct value is 74. The other values come from common reasoning errors: 112 comes from someone who double-counted the groups with more than one person of the required type (chose one and filled in with the others); 84 comes from someone who ignored the restriction and counted all possible groups; 40 comes from someone who counted only groups with exactly one person of the required type. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "da31b809-3d04-29ab-9cd7-9291621796e5": {
+  "prompt": "A group has 5 engineers and 3 architects. In how many distinct ways can a project team of 5 people be formed with at least one person of the second type (architects)?",
+  "options": [
+   "56",
+   "105",
+   "55",
+   "15"
+  ],
+  "explanation": "Solution: Total without restriction: C(8,5) = 56. Groups with no architects: C(5,5) = 1. With at least one: 56 − 1 = 55. The correct value is 55. The other values come from common reasoning errors: 105 comes from someone who double-counted the groups with more than one person of the required type (chose one and filled in with the others); 56 comes from someone who ignored the restriction and counted all possible groups; 15 comes from someone who counted only groups with exactly one person of the required type. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "da67eb33-f184-49f4-57e0-b572e4ae37f0": {
+  "prompt": "A group has 5 men and 4 women. In how many distinct ways can a committee of 3 people be formed with at least one person of the second type (women)?",
+  "options": [
+   "112",
+   "74",
+   "84",
+   "40"
+  ],
+  "explanation": "Solution: Total without restriction: C(9,3) = 84. Groups with no women: C(5,3) = 10. With at least one: 84 − 10 = 74. The correct value is 74. The other values come from common reasoning errors: 112 comes from someone who double-counted the groups with more than one person of the required type (chose one and filled in with the others); 84 comes from someone who ignored the restriction and counted all possible groups; 40 comes from someone who counted only groups with exactly one person of the required type. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "daf92dd6-c22d-7ac7-5808-ef8821ac1768": {
+  "prompt": "A group has 8 engineers and 3 architects. In how many distinct ways can a project team of 3 people be formed with at least one person of the second type (architects)?",
+  "options": [
+   "109",
+   "84",
+   "165",
+   "135"
+  ],
+  "explanation": "Solution: Total without restriction: C(11,3) = 165. Groups with no architects: C(8,3) = 56. With at least one: 165 − 56 = 109. The correct value is 109. The other values come from common reasoning errors: 135 comes from someone who double-counted the groups with more than one person of the required type (chose one and filled in with the others); 165 comes from someone who ignored the restriction and counted all possible groups; 84 comes from someone who counted only groups with exactly one person of the required type. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "df8377dd-3b43-1021-7304-816047e66de2": {
+  "prompt": "In how many ways can 10 identical candies be distributed among 4 children, so that each child receives at least 1 candy?",
+  "options": [
+   "210",
+   "286",
+   "84",
+   "120"
+  ],
+  "explanation": "Giving 1 candy to each child leaves 6 candies to distribute freely among 4 children: the number of non-negative integer solutions of a+b+c+d = 6 is C(9,3) = 84. The value 120 is C(10,3), which corresponds to distributing 7 candies freely (a wrong count of what is left over). The value 210 is C(10,4), obtained by swapping the roles of candies and separators. The value 286 is C(13,3), the answer for distributing the 10 candies allowing some child to receive none."
+ },
+ "e173d68e-2a12-aedf-26b4-df16bfa1f8a0": {
+  "prompt": "In a club with 10 candidates, in how many ways can a president and a vice president (distinct positions) be chosen?",
+  "options": [
+   "100",
+   "45",
+   "90",
+   "20"
+  ],
+  "explanation": "Solution: A(10,2) = 90. The correct value is 90. The other values come from common reasoning errors: 45 comes from someone who used combinations, ignoring that order matters; 100 comes from someone who allowed repetition of people in the positions; 20 comes from someone who multiplied n by k. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "e33b03b9-c8b8-bc64-2bd9-f4cd58e086aa": {
+  "prompt": "A group has 7 men and 3 women. In how many distinct ways can a committee of 3 people be formed with at least one person of the second type (women)?",
+  "options": [
+   "63",
+   "85",
+   "108",
+   "120"
+  ],
+  "explanation": "Solution: Total without restriction: C(10,3) = 120. Groups with no women: C(7,3) = 35. With at least one: 120 − 35 = 85. The correct value is 85. The other values come from common reasoning errors: 108 comes from someone who double-counted the groups with more than one person of the required type (chose one and filled in with the others); 120 comes from someone who ignored the restriction and counted all possible groups; 63 comes from someone who counted only groups with exactly one person of the required type. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "f3f1f3d6-ab55-4d89-e06b-e8bb5f74a78a": {
+  "prompt": "How many distinct anagrams does the word CARRO have?",
+  "options": [
+   "60",
+   "24",
+   "30",
+   "120"
+  ],
+  "explanation": "There are 5 letters, with the letter R repeated 2 times. Number of anagrams: 5!/2! = 120/2 = 60. Why the others are wrong: 120 treats the two letters R as distinguishable, counting repeated permutations; 30 divides by 2 twice, discounting the repetition excessively; 24 permutes only 4 positions, disregarding one of the letters."
+ },
+ "f6952c2b-e45f-0b5e-b797-b96e0aa26149": {
+  "prompt": "In a group of 10 people, how many committees of 2 members can be formed?",
+  "options": [
+   "90",
+   "45",
+   "20",
+   "100"
+  ],
+  "explanation": "Solution: C(10,2) = 45. The correct value is 45. The other values come from common reasoning errors: 90 comes from someone who used arrangements, counting the order of the members; 20 comes from someone who multiplied n by k; 100 comes from someone who allowed repetition of people. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "f822375c-de5a-3731-c927-d232f035275d": {
+  "prompt": "A group has 6 engineers and 5 architects. In how many distinct ways can a project team of 3 people be formed with at least one person of the second type (architects)?",
+  "options": [
+   "165",
+   "225",
+   "145",
+   "75"
+  ],
+  "explanation": "Solution: Total without restriction: C(11,3) = 165. Groups with no architects: C(6,3) = 20. With at least one: 165 − 20 = 145. The correct value is 145. The other values come from common reasoning errors: 225 comes from someone who double-counted the groups with more than one person of the required type (chose one and filled in with the others); 165 comes from someone who ignored the restriction and counted all possible groups; 75 comes from someone who counted only groups with exactly one person of the required type. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "03743b69-555d-6728-e1fe-583ca7ffc034": {
+  "prompt": "How many passcodes of 3 distinct digits can be formed using the digits 0 to 9, if starting with zero is allowed?",
+  "options": [
+   "120 passcodes",
+   "720 passcodes",
+   "504 passcodes",
+   "1000 passcodes"
+  ],
+  "explanation": "Order matters and there is no repetition: 10 choices for the 1st digit, 9 for the 2nd and 8 for the 3rd, that is, 10·9·8 = 720. Why the others are wrong: 1000 would allow repeating digits (10·10·10); 504 is 9·8·7, which wrongly assumes the 1st digit cannot be zero and also reduces the other positions; 120 is C(10,3), a combination that ignores that the order of the digits forms different passcodes."
+ },
+ "1b42739e-eed3-dc1a-491f-98687455f8fa": {
+  "prompt": "From a group of 9 people, 2 must be chosen to fill the positions of president and vice president, each person in one position. In how many ways can this be done?",
+  "options": [
+   "36",
+   "81",
+   "72",
+   "45"
+  ],
+  "explanation": "Solution: Each person fills a different position, so order matters: A(9,2) = 72. The correct value is 72. The other values come from common reasoning errors: 36 comes from someone who counted combinations (order irrelevant), but different positions make order relevant; 81 comes from someone who allowed the same person to fill more than one position; 45 comes from someone who used combination with repetition, which allows choosing the same person more than once."
+ },
+ "49c0be57-c06f-3742-fc8f-66bc90d9dab9": {
+  "prompt": "From a group of 5 men and 3 women, a committee of 3 people with at least 1 woman is to be formed. How many distinct committees are possible?",
+  "options": [
+   "46 committees",
+   "56 committees",
+   "63 committees",
+   "30 committees"
+  ],
+  "explanation": "By the complement: total C(8,3) = 56, minus the committees with no women C(5,3) = 10, giving 46. Why the others are wrong: 56 is the total number of committees without the restriction; 63 comes from choosing one woman (3 ways) and then any 2 of the remaining 7, C(7,2) = 21, repeatedly counting the committees with more than one woman; 30 counts only committees with exactly one woman, 3·C(5,2), forgetting those with two or three."
+ }
+}

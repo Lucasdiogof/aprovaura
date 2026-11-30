@@ -1,0 +1,1002 @@
+{
+  "be5f5983-a89b-4202-98fe-3b6fa269817a": {
+    "prompt": "The Port of Santos, on the coast of São Paulo state, is Brazil's main port in container handling. What factor helps explain this position?",
+    "options": [
+      "The existence of a border with the Mercosur countries, which makes the port the entry point for all South American trade",
+      "Its location at the mouth of the Amazon River, which allows ships to navigate directly between the interior and the Atlantic",
+      "Its proximity to the country's largest industrial and consumer center and its road and rail links to agricultural areas of the interior",
+      "The absence of relief near the coast, which makes access works to the port unnecessary"
+    ],
+    "explanation": "Santos benefits from being close to the São Paulo Metropolitan Region, with its large production and consumption, and from having road and rail access to producing regions of the interior, such as grain-growing and industrial areas. It is not at the mouth of the Amazon, it is in the Southeast, and it does not border other countries. Moreover, the Serra do Mar lies right behind the port and requires access works precisely."
+  },
+  "bf2bb5e0-dd36-1ba1-6261-6a420ba38eb3": {
+    "prompt": "Consider time zones of 15° of longitude per hour. For a videoconference, city A is on the 60° W meridian and city B on the 105° W meridian (E = east, W = west). What is the time difference between the two cities, in hours?",
+    "options": [
+      "1.50 h",
+      "3 h",
+      "45 h",
+      "11 h"
+    ],
+    "explanation": "Solution: Δλ = 45° (same hemisphere: difference); 45/15 = 3 h. The correct value is 3 h. The other values come from common reasoning errors: 11 h comes from adding the absolute values of the longitudes, even though both cities are in the same hemisphere (the correct approach is to subtract); 1.50 h comes from using 30° per hour instead of 15°; 45 h comes from giving the difference in degrees, without converting to hours. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "c1bfb318-fa25-c47c-5067-5aad4a6e2f11": {
+    "prompt": "Two neighboring municipalities form a microregion: the first has 60,000 inhabitants in 600 km² and the second, 72,000 inhabitants in 2,400 km². What is the population density of the microregion, in hab/km²?",
+    "options": [
+      "73 hab/km²",
+      "100 hab/km²",
+      "130 hab/km²",
+      "44 hab/km²"
+    ],
+    "explanation": "Solution: Total population = 60,000 + 72,000 = 132,000; total area = 600 + 2,400 = 3,000 km²; density = 132,000/3,000 = 44.00 hab/km². The correct value is 44 hab/km². The other values come from common reasoning errors: 130 hab/km² comes from adding the densities of the two municipalities; 100 hab/km² comes from using the density of the first area, ignoring the second; 73 hab/km² comes from dividing the total population by the difference between the areas. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "c2d08899-b483-7301-52c0-a25d701c28ed": {
+    "prompt": "On a map at a scale of 1:25,000, two cities are 10 cm apart. What is the real distance between them, in km?",
+    "options": [
+      "0.03 km",
+      "2,500 km",
+      "10 km",
+      "2.50 km"
+    ],
+    "explanation": "Solution: Real distance = 10 cm × 25,000 = 250,000 cm = 2.50 km (1 km = 100,000 cm). The correct value is 2.50 km. The other values come from common reasoning errors: 0.03 km comes from dividing by 10,000,000, treating 1 km as 10^7 cm; 10 km comes from giving the map measurement without applying the scale; 2,500 km comes from dividing by 100 (converting cm to m, not to km). Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "c5b56f04-6695-767c-a2f3-154fa6f01ec4": {
+    "prompt": "A Latin American country mainly exports soybeans, iron ore, and crude oil and imports machinery, electronic products, and high-value-added medicines. This trade pattern illustrates",
+    "options": [
+      "military neocolonialism, in which foreign armed forces control production and exports",
+      "the international division of labor, in which the periphery exports raw materials and imports manufactured goods",
+      "productive self-sufficiency, in which the country manufactures domestically everything it consumes and exports surpluses",
+      "full protectionism, which prevents the entry of any foreign product and stimulates local industry"
+    ],
+    "explanation": "The international division of labor places many peripheral countries as exporters of commodities and importers of manufactured goods, which leaves them exposed to price fluctuations and technological dependence. Full protectionism is not compatible with importing machinery and electronics. Self-sufficiency is not either, since the country imports industrial goods. The economic pattern described does not involve military occupation, even though it may reflect relations of economic dependence."
+  },
+  "c941a31d-9b21-2a95-d932-417f65a7eecf": {
+    "prompt": "The Brazilian electricity matrix has a large share of hydroelectric power. In prolonged droughts, reservoirs drop in level and the country needs to switch on other sources. This situation shows, as the main vulnerability of this model,",
+    "options": [
+      "the technical impossibility of producing electricity from water at any time of year",
+      "the fact that hydraulic energy is fossil and runs out quickly after a few years of use",
+      "the need to burn large volumes of coal inside hydroelectric plants",
+      "the dependence on the rainfall regime, which varies over time and between regions"
+    ],
+    "explanation": "Hydroelectric plants depend on river flow and reservoir levels; prolonged droughts reduce generation. The claim that it is impossible to generate at any time of year is an exaggeration; water is a renewable source, not a fossil one; and hydroelectric plants do not burn coal, which is used in thermoelectric plants, switched on as a complement."
+  },
+  "c9b3cb18-f48b-b558-b62a-06da48a369aa": {
+    "prompt": "Consider time zones of 15° of longitude per hour. For a connecting flight, city A is on the 150° E meridian and city B on the 90° E meridian (E = east, W = west). When it is 23h in A, what time is it in B (24-hour format, disregarding the date)?",
+    "options": [
+      "19h",
+      "11h",
+      "03h",
+      "07h"
+    ],
+    "explanation": "Solution: Δλ = -60° → -4 h (east is ahead, west is behind). 23h -4 h = 19h. The correct value is 19h. The other values come from common reasoning errors: 03h comes from applying the opposite direction (adding where one should subtract, east/west swapped); 07h comes from adding the absolute values of the longitudes, even though both cities are in the same hemisphere (the correct approach is to subtract); 11h comes from treating the longitude difference in degrees as if it were in hours (adding Δλ directly, modulo 24). Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "ca440e8b-1c59-7603-9149-87415a5d474c": {
+    "prompt": "A real distance of 5 km is represented by 10 cm on a map. What is the denominator N of the 1:N scale of this map?",
+    "options": [
+      "5,000,000",
+      "50",
+      "500,000",
+      "50,000"
+    ],
+    "explanation": "Solution: 5 km = 500,000 cm; scale = 10 : 500,000 = 1 : 50,000. The correct value is 50,000. The other values come from common reasoning errors: 50 comes from converting km to cm by multiplying by 100; 5,000,000 comes from converting km to cm by multiplying by 10,000,000; 500,000 comes from converting km to cm by multiplying by 1,000,000. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "cb54af82-a4e6-4fa2-109f-9259fce65ab9": {
+    "prompt": "Goiânia and Aparecida de Goiânia now have built-up areas that are joined together, with no visible rural separation, even though they are distinct municipalities, and the population travels between the two daily. This process of merging of urban areas is called",
+    "options": [
+      "rural exodus, which consists of the migration of residents from the countryside to the cities in search of jobs",
+      "gentrification, which consists of the appreciation of old neighborhoods and the displacement of lower-income residents",
+      "conurbation, which can give rise to a metropolitan region when there is functional integration",
+      "verticalization, which consists of building tall buildings to increase urban density"
+    ],
+    "explanation": "Conurbation is the physical joining of urban areas of neighboring municipalities, which usually forms metropolitan regions when there are daily flows of work and services. Gentrification is the appreciation of neighborhoods and the expulsion of poorer residents. Rural exodus is countryside-to-city migration. Verticalization is the increase in the height of buildings and does not refer to the merging of urban areas of distinct municipalities."
+  },
+  "cbbe0ebe-5b15-5057-9b7c-5ccc79239371": {
+    "prompt": "In 1975, the former state of Guanabara, whose capital was the city of Rio de Janeiro, ceased to exist as a unit of the federation. The political-administrative change consisted",
+    "options": [
+      "of the incorporation of Guanabara into the state of Minas Gerais, which gained access to the sea",
+      "of the division of Guanabara into two new states, Rio de Janeiro and Espírito Santo",
+      "of the transformation of Guanabara into the Federal District, after the capital was moved to Brasília",
+      "of the merger of Guanabara with the former state of Rio de Janeiro, forming the current state"
+    ],
+    "explanation": "In 1975, following a decision made in 1974, the state of Guanabara was merged into the state of Rio de Janeiro, and the city of Rio de Janeiro became the capital of the resulting state. Guanabara was never incorporated into Minas Gerais. The Federal District is Brasília, and Guanabara was a state after the capital was moved in 1960. Espírito Santo is an old and distinct state, and did not result from a division of Guanabara."
+  },
+  "ce11bc90-6def-5162-358e-a90204566dee": {
+    "prompt": "In one year, a city of 200,000 inhabitants recorded 2,600 births and 1,800 deaths, in addition to 400 immigrants and 400 emigrants. What was the natural growth rate, as a percentage of the population?",
+    "options": [
+      "0.200%",
+      "0.004%",
+      "0.600%",
+      "0.400%"
+    ],
+    "explanation": "Solution: Natural growth = births − deaths (migration is not included) = 2,600 − 1,800 = 800; rate = 800/200,000 = 0.400%. The correct value is 0.400%. The other values come from common reasoning errors: 0.004% comes from giving the fraction, without multiplying by 100; 0.200% comes from subtracting the emigrants from the natural balance; 0.600% comes from adding the immigrants to the balance of births and deaths. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "ce269d0a-4b52-5119-75a6-6e15e9b4a96e": {
+    "prompt": "The Cerrado is known as the 'cradle of waters' in Brazil. This expression is justified because the biome",
+    "options": [
+      "shelters the headwaters of large basins, such as those of the São Francisco, Tocantins-Araguaia, and Paraná rivers",
+      "concentrates the largest volumes of rain in the country, surpassing any other Brazilian and South American biome, throughout the year",
+      "has exclusively intermittent rivers, which fill once a decade",
+      "covers only coastal areas, where rivers flow directly into the sea"
+    ],
+    "explanation": "In the Cerrado, in plateau areas, rise rivers that feed large basins, hence its water importance. The highest rainfall in the country is in the Amazon; Cerrado rivers are generally perennial; and the biome extends across the interior of Central Brazil, not only along the coast."
+  },
+  "cf798acc-1a78-8a14-644b-d4f546187bb2": {
+    "prompt": "Until the 1970s, most Brazilian industry was located in São Paulo and its surroundings. Among the factors that explain this concentration, one stands out:",
+    "options": [
+      "the presence of a consumer market, infrastructure, labor, and capital accumulated from coffee",
+      "the existence of federal tax incentives exclusively for São Paulo, created for that purpose",
+      "the abundance of oil and gas in the interior of São Paulo state, which made energy cheaper for all factories",
+      "the proximity to the border with Argentina, which allowed raw materials to be imported tax-free"
+    ],
+    "explanation": "São Paulo's industrialization was favored by coffee capital, by the network of railways and ports, by the large urban market, and by immigration, which supplied labor. The important oil reserves are on the Southeast coast and in offshore fields, not in the interior of São Paulo, and were exploited later. São Paulo does not border Argentina. Regional tax incentives were created for other areas, such as the Northeast and the Amazon."
+  },
+  "d1c62362-ab74-6392-5211-dfa02104d3dd": {
+    "prompt": "In one year, a city of 500,000 inhabitants recorded 5,500 births and 3,500 deaths, in addition to 500 immigrants and 2,000 emigrants. What was the natural growth rate, as a percentage of the population?",
+    "options": [
+      "0.700%",
+      "0.400%",
+      "4.000%",
+      "1.200%"
+    ],
+    "explanation": "Solution: Natural growth = births − deaths (migration is not included) = 5,500 − 3,500 = 2,000; rate = 2,000/500,000 = 0.400%. The correct value is 0.400%. The other values come from common reasoning errors: 1.200% comes from adding births and immigrants, without subtracting deaths; 0.700% comes from using only deaths (mortality rate); 4.000% comes from using a base of 1,000 (‰) but presenting it as a percentage. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "d4f595f7-bda9-e5fe-a5af-79e993dcff8f": {
+    "prompt": "Two neighboring municipalities form a microregion: the first has 306,000 inhabitants in 600 km² and the second, 585,000 inhabitants in 900 km². What is the population density of the microregion, in hab/km²?",
+    "options": [
+      "297 hab/km²",
+      "510 hab/km²",
+      "594 hab/km²",
+      "650 hab/km²"
+    ],
+    "explanation": "Solution: Total population = 306,000 + 585,000 = 891,000; total area = 600 + 900 = 1,500 km²; density = 891,000/1,500 = 594.00 hab/km². The correct value is 594 hab/km². The other values come from common reasoning errors: 297 hab/km² comes from dividing the density by 2 (number of municipalities); 510 hab/km² comes from using the density of the first area, ignoring the second; 650 hab/km² comes from using the density of the second area, ignoring the first. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "d65afd5b-d8d4-6ed7-f686-5b4f3da4cf25": {
+    "prompt": "Consider time zones of 15° of longitude per hour. For the live broadcast of a game, city A is on the 30° W meridian and city B on the 90° W meridian (E = east, W = west). When it is 05h in A, what time is it in B (24-hour format, disregarding the date)?",
+    "options": [
+      "21h",
+      "01h",
+      "17h",
+      "09h"
+    ],
+    "explanation": "Solution: Δλ = -60° → -4 h (east is ahead, west is behind). 05h -4 h = 01h. The correct value is 01h. The other values come from common reasoning errors: 09h comes from applying the opposite direction (adding where one should subtract, east/west swapped); 21h comes from adding the absolute values of the longitudes, even though both cities are in the same hemisphere (the correct approach is to subtract); 17h comes from treating the longitude difference in degrees as if it were in hours (adding Δλ directly, modulo 24). Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "d6941d91-004d-bec8-7e57-0772821e430a": {
+    "prompt": "Two neighboring municipalities form a microregion: the first has 30,000 inhabitants in 300 km² and the second, 612,000 inhabitants in 900 km². What is the population density of the microregion, in hab/km²?",
+    "options": [
+      "1,070 hab/km²",
+      "535 hab/km²",
+      "100 hab/km²",
+      "390 hab/km²"
+    ],
+    "explanation": "Solution: Total population = 30,000 + 612,000 = 642,000; total area = 300 + 900 = 1,200 km²; density = 642,000/1,200 = 535.00 hab/km². The correct value is 535 hab/km². The other values come from common reasoning errors: 390 hab/km² comes from calculating the simple average of the two densities; 100 hab/km² comes from using the density of the first area, ignoring the second; 1,070 hab/km² comes from dividing the total population by the difference between the areas. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "d76871d9-9bfe-cb00-1848-4f839166feae": {
+    "prompt": "On a map at a scale of 1:250,000, two cities are 6 cm apart. What is the real distance between them, in km?",
+    "options": [
+      "150 km",
+      "2.50 km",
+      "0.15 km",
+      "15 km"
+    ],
+    "explanation": "Solution: Real distance = 6 cm × 250,000 = 1,500,000 cm = 15 km (1 km = 100,000 cm). The correct value is 15 km. The other values come from common reasoning errors: 2.50 km comes from converting only the scale to km, without multiplying by the measurement; 0.15 km comes from dividing by 10,000,000, treating 1 km as 10^7 cm; 150 km comes from dividing by 10,000, treating 1 km as 10,000 cm. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "dc476c9b-7b8d-ed9b-92da-d3b0352383a2": {
+    "prompt": "Two neighboring municipalities form a microregion: the first has 270,000 inhabitants in 600 km² and the second, 576,000 inhabitants in 2,400 km². What is the population density of the microregion, in hab/km²?",
+    "options": [
+      "240 hab/km²",
+      "282 hab/km²",
+      "345 hab/km²",
+      "141 hab/km²"
+    ],
+    "explanation": "Solution: Total population = 270,000 + 576,000 = 846,000; total area = 600 + 2,400 = 3,000 km²; density = 846,000/3,000 = 282.00 hab/km². The correct value is 282 hab/km². The other values come from common reasoning errors: 240 hab/km² comes from using the density of the second area, ignoring the first; 141 hab/km² comes from dividing the density by 2 (number of municipalities); 345 hab/km² comes from calculating the simple average of the two densities. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "df4fb22a-408b-4791-fb97-e9825e9eb280": {
+    "prompt": "'The streets of two neighboring cities no longer have a visible separation: the boundary between them is just a sign. Residents of one work in the other and use the same transportation every day.' (text written for this question)\nThe geographic process described is",
+    "options": [
+      "rural gentrification, the expulsion of rural residents to distant urban areas",
+      "late industrialization, the shift from an agrarian economy to a manufacturing one",
+      "conurbation, the merging of the urban fabric of contiguous cities, with strong functional integration",
+      "desertification, the gradual loss of fertile soil due to inadequate management and intensive use of irrigation"
+    ],
+    "explanation": "Conurbation is the physical union of urban areas of neighboring municipalities, with commuting and integrated services, common in metropolitan regions. Desertification is an environmental process; gentrification involves the appreciation of urban areas and the replacement of residents, not the countryside; and late industrialization concerns the economic profile, not the joining of cities."
+  },
+  "e08fe928-0433-358a-a664-641e8447a27e": {
+    "prompt": "Two neighboring municipalities form a microregion: the first has 153,000 inhabitants in 300 km² and the second, 9,000 inhabitants in 450 km². What is the population density of the microregion, in hab/km²?",
+    "options": [
+      "216 hab/km²",
+      "360 hab/km²",
+      "1,080 hab/km²",
+      "530 hab/km²"
+    ],
+    "explanation": "Solution: Total population = 153,000 + 9,000 = 162,000; total area = 300 + 450 = 750 km²; density = 162,000/750 = 216.00 hab/km². The correct value is 216 hab/km². The other values come from common reasoning errors: 360 hab/km² comes from dividing the total population only by the larger area; 1,080 hab/km² comes from dividing the total population by the difference between the areas; 530 hab/km² comes from adding the densities of the two municipalities. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "e7fdb028-ec45-98d1-a112-6acbb6b4b8d6": {
+    "prompt": "Two neighboring municipalities form a microregion: the first has 372,000 inhabitants in 600 km² and the second, 468,000 inhabitants in 900 km². What is the population density of the microregion, in hab/km²?",
+    "options": [
+      "933 hab/km²",
+      "2,800 hab/km²",
+      "620 hab/km²",
+      "560 hab/km²"
+    ],
+    "explanation": "Solution: Total population = 372,000 + 468,000 = 840,000; total area = 600 + 900 = 1,500 km²; density = 840,000/1,500 = 560.00 hab/km². The correct value is 560 hab/km². The other values come from common reasoning errors: 620 hab/km² comes from using the density of the first area, ignoring the second; 2,800 hab/km² comes from dividing the total population by the difference between the areas; 933 hab/km² comes from dividing the total population only by the larger area. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "ee89a23a-4e00-b97a-c4bc-bf557ca4c79d": {
+    "prompt": "Two ports are 7.50 km apart in a straight line. On a map at a scale of 1:50,000, what will the distance between them be, in cm?",
+    "options": [
+      "15 cm",
+      "38.10 cm",
+      "9.32 cm",
+      "0.07 cm"
+    ],
+    "explanation": "Solution: 7.50 km = 750,000 cm; distance on the map = 750,000/50,000 = 15 cm. The correct value is 15 cm. The other values come from common reasoning errors: 9.32 cm comes from treating the km as miles (÷ 1.609) before applying the scale; 0.07 cm comes from inverting the ratio (dividing 1 by the result); 38.10 cm comes from expressing the result as if it were in inches (× 2.54). Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "f04b82fe-9609-d8ef-7d82-eda4bcbaf8a5": {
+    "prompt": "A real distance of 300 km is represented by 15 cm on a map. What is the denominator N of the 1:N scale of this map?",
+    "options": [
+      "20,000",
+      "20,000,000",
+      "2,000,000",
+      "20"
+    ],
+    "explanation": "Solution: 300 km = 30,000,000 cm; scale = 15 : 30,000,000 = 1 : 2,000,000. The correct value is 2,000,000. The other values come from common reasoning errors: 20,000 comes from converting km to cm by multiplying by 1,000; 20 comes from dividing the km by the cm on the map, without converting units; 20,000,000 comes from converting km to cm by multiplying by 1,000,000. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "f2b2f5a5-4028-319d-814d-7b768e716678": {
+    "prompt": "Two neighboring municipalities form a microregion: the first has 396,000 inhabitants in 600 km² and the second, 1,128,000 inhabitants in 2,400 km². What is the population density of the microregion, in hab/km²?",
+    "options": [
+      "660 hab/km²",
+      "470 hab/km²",
+      "508 hab/km²",
+      "1,130 hab/km²"
+    ],
+    "explanation": "Solution: Total population = 396,000 + 1,128,000 = 1,524,000; total area = 600 + 2,400 = 3,000 km²; density = 1,524,000/3,000 = 508.00 hab/km². The correct value is 508 hab/km². The other values come from common reasoning errors: 470 hab/km² comes from using the density of the second area, ignoring the first; 660 hab/km² comes from using the density of the first area, ignoring the second; 1,130 hab/km² comes from adding the densities of the two municipalities. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "f47a410a-5fc9-ff79-45e8-ba25adc1e055": {
+    "prompt": "On a map at a scale of 1:2,000,000, an environmental reserve occupies 20 cm². What is the real area of the reserve, in km²? (1 km² = 10¹⁰ cm²)",
+    "options": [
+      "800,000 km²",
+      "8,000 km²",
+      "80,000 km²",
+      "400 km²"
+    ],
+    "explanation": "Solution: Area scales vary with the square: 20·2,000,000² cm² = 80,000,000,000,000 cm² = 8,000 km². The correct value is 8,000 km². The other values come from common reasoning errors: 400 km² comes from multiplying the area by the scale (without squaring) and converting cm to km (÷ 100,000); 80,000 km² comes from mistakenly using 1 km² = 10^9 cm²; 800,000 km² comes from mistakenly using 1 km² = 100,000,000 cm². Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "f48a8378-14be-8a73-3899-41524ff84e9e": {
+    "prompt": "Two neighboring municipalities form a microregion: the first has 696,000 inhabitants in 2,400 km² and the second, 156,000 inhabitants in 600 km². What is the population density of the microregion, in hab/km²?",
+    "options": [
+      "142 hab/km²",
+      "260 hab/km²",
+      "284 hab/km²",
+      "275 hab/km²"
+    ],
+    "explanation": "Solution: Total population = 696,000 + 156,000 = 852,000; total area = 2,400 + 600 = 3,000 km²; density = 852,000/3,000 = 284.00 hab/km². The correct value is 284 hab/km². The other values come from common reasoning errors: 142 hab/km² comes from dividing the density by 2 (number of municipalities); 260 hab/km² comes from using the density of the second area, ignoring the first; 275 hab/km² comes from calculating the simple average of the two densities. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "f7407856-0011-8786-c240-ccd9dd1f4d4a": {
+    "prompt": "In estuaries of tropical regions, the muddy vegetation tolerates brackish water and poorly oxygenated soil, with aerial roots that help with breathing. This formation is the",
+    "options": [
+      "cerradão, a dense forest formation that occurs on acidic, well-drained soils of the plateau",
+      "arboreal restinga, a forest that grows on sandy dune soils far from estuarine areas",
+      "high-altitude grassland, a grass formation that covers mountaintops with a cold, humid climate",
+      "mangrove, a transitional environment that serves as a nursery for fish, crustaceans, and mollusks"
+    ],
+    "explanation": "The mangrove occurs at river mouths and bays, with brackish, oxygen-poor soil, and its aerial roots allow gas exchange. It is a breeding ground for several marine species. The cerradão is found in the interior and on well-drained soils. High-altitude grassland occurs in cold mountains. The restinga grows on sandy coastal soils, without the tidal regime inside estuaries that characterizes the mangrove."
+  },
+  "fab3a533-b0bc-ffae-f74e-b7338995f28c": {
+    "prompt": "In one year, a city of 500,000 inhabitants recorded 11,000 births and 3,500 deaths, in addition to 500 immigrants and 1,000 emigrants. What was the natural growth rate, as a percentage of the population?",
+    "options": [
+      "1.400%",
+      "1.500%",
+      "0.015%",
+      "150.000%"
+    ],
+    "explanation": "Solution: Natural growth = births − deaths (migration is not included) = 11,000 − 3,500 = 7,500; rate = 7,500/500,000 = 1.500%. The correct value is 1.500%. The other values come from common reasoning errors: 1.400% comes from including the migratory balance (calculating total growth); 0.015% comes from giving the fraction, without multiplying by 100; 150.000% comes from using a base of 10 thousand instead of 100. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "1b01f119-d055-d13d-3b95-70fc6b02cfdf": {
+    "prompt": "The so-called Retomada (Resumption) of Brazilian cinema began in the mid-1990s. What helps explain this movement?",
+    "options": [
+      "The arrival of sound cinema, which led to the formation of studios and a stable national industry",
+      "The emergence of television, which brought audiences back to theaters and would make feature-film production cheaper",
+      "The creation of Embrafilme by the military regime, which centralized all state funding in the 1990s",
+      "Tax incentive laws, such as the Audiovisual Law, which revived production after the end of Embrafilme"
+    ],
+    "explanation": "After Embrafilme was dissolved in 1990, production nearly stopped; tax incentive laws, such as the Audiovisual Law of 1993, helped revive it during the Retomada. Embrafilme was created in 1969, not in the 1990s. Television and sound cinema are tied to other historical moments, not to the context of this period."
+  },
+  "20720be1-ddfd-4c81-192d-1f4905f808b4": {
+    "prompt": "In a film, an orchestral score is heard during a suspense scene, but the characters seem not to hear it. How is this sound classified?",
+    "options": [
+      "Diegetic, because it comes from a visible source within the scene, such as a radio on in the set",
+      "Ambient noise, because it reproduces natural sounds of the place, such as wind, footsteps, and doors slamming",
+      "Absolute silence, because the absence of noise is the only sound resource used during the scene",
+      "Extradiegetic, because it is outside the world of the story and addresses only the viewer"
+    ],
+    "explanation": "Extradiegetic sound does not belong to the narrative space: only the audience hears it, like the musical score that heightens the suspense. Diegetic sound has a source in the fictional world, such as a radio. The scene is not in silence, and the orchestra is not ambient noise, which would be the natural sound of the place."
+  },
+  "253dcf8c-e497-c8ce-8aad-c71788ca90d7": {
+    "prompt": "The Cabinet of Dr. Caligari, from 1920, is a landmark of German Expressionism in cinema. Which visual characteristic identifies it?",
+    "options": [
+      "Real locations on busy streets, with non-professional actors and natural lighting",
+      "Distorted sets and strong contrasts of light and shadow, which convey disturbed mental states",
+      "Realistic, understated sets, filmed in wide shots to reproduce everyday life in the city",
+      "Vibrant colors and musical choreography in the studio, with emphasis on group dance numbers"
+    ],
+    "explanation": "German Expressionism uses distorted sets, sharp angles, and strong contrast of light and shadow to express anguish and madness. Real locations with amateur actors mark Italian Neorealism. Understated realism is the opposite of the Expressionist aesthetic, and colorful musicals belong to another tradition, that of Hollywood."
+  },
+  "65a5f903-21a9-5b9e-6fa8-31e6f2f7d2f6": {
+    "prompt": "A film alternates scenes of a kidnapping with scenes of police officers rushing to the location, showing simultaneous actions in different places. Which editing technique is this?",
+    "options": [
+      "Parallel editing, which alternates scenes of simultaneous actions in different places to create tension",
+      "Slow motion, which stretches the time of a gesture to highlight the beauty of the filmed movement",
+      "Long take, which records the action in a single continuous shot, without cuts, following the characters",
+      "Dissolve, which overlaps two scenes to indicate a character's dream or memory"
+    ],
+    "explanation": "Parallel editing cuts between simultaneous actions in distinct spaces, common in chases and rescues, to increase tension. The long take has no cuts, the dissolve overlaps images to indicate the passage of time or a memory, and slow motion changes the speed of the movement, without alternating locations."
+  },
+  "70c714fb-5da7-be22-4f7c-59084de9ff03": {
+    "prompt": "In a film, the camera is positioned above a character, pointing downward, and shows the character small in the middle of a crowd. What shot is this and what does it usually suggest?",
+    "options": [
+      "Long take, which records continuous action without cuts, preserving the real duration of the scene from beginning to end",
+      "Detail shot, which isolates a small part of the object or the face to highlight a minimal, meaningful piece of information",
+      "Low-angle shot (contra-plongée), which tends to magnify the character, giving them power and imposing presence before the viewer",
+      "High-angle shot (plongée), which tends to convey fragility, inferiority, or isolation of the character in relation to the surroundings"
+    ],
+    "explanation": "A high camera, pointing downward, is the plongée (high-angle shot), which usually diminishes the character visually and suggests fragility or isolation. The contra-plongée (low-angle shot), with the camera below the character, produces the opposite effect, of grandeur. The detail shot is defined by the size of the framing, not by the angle, and shows a minimal part of the object. The long take is defined by the absence of cuts, not by camera height, so it does not describe the angle pointed out in the problem statement."
+  },
+  "962f1765-1140-736f-0f5a-35f21260bcd2": {
+    "prompt": "In 1965, Glauber Rocha wrote the Eztetyka da Fome (Aesthetics of Hunger). What is the central idea of this manifesto?",
+    "options": [
+      "Eliminating the script in favor of complete improvisation, replacing any decision of the director with that of the cast",
+      "Turning technical precariousness and misery into a language of its own, refusing to imitate foreign industrial cinema",
+      "Portraying the sertão in a picturesque and harmonious way, so that foreign audiences would see it as a place of peace",
+      "Overcoming precariousness by importing equipment and techniques from foreign studios, in order to reach the international standard"
+    ],
+    "explanation": "In the manifesto, Glauber argues that Latin American hunger must be embraced as both theme and form, with an aesthetic of violence and deprivation, rather than hidden by imitation of industrial cinema. Importing the international standard would be the opposite. A picturesque view of the sertão would soften the denunciation. Eliminating the script is not the subject of the text."
+  },
+  "96e615f0-9857-d41d-2edc-35d5af00e9c7": {
+    "prompt": "In cinema, the shot that shows only a character's face, highlighting their emotions, is called",
+    "options": [
+      "long take",
+      "medium shot (American shot)",
+      "close-up (very tight shot)",
+      "wide shot"
+    ],
+    "explanation": "Answer D: the close-up frames the face, emphasizing expressions. Why the others are wrong: A) shows the broad setting. B) frames the character from head to knees. C) refers to duration, with no cut."
+  },
+  "a4d46894-dff2-dac3-cbd8-29dbd5fc318c": {
+    "prompt": "In the language of cinema, the close-up (very tight shot) shows the face or a detail up close. What is a common effect of this shot?",
+    "options": [
+      "Highlighting emotions and important details, bringing the viewer closer to the character",
+      "Presenting the action from afar, to give an idea of the overall scale of a moving crowd",
+      "Showing the entire landscape, situating the scene in a wide space far from the character",
+      "Hiding the actors' faces, so that the scene depends only on speech and noises"
+    ],
+    "explanation": "The close-up brings the camera close to a face or object, emphasizing expressions and narrative details. Showing the entire landscape and crowds on a general scale are functions of the wide or panoramic shot. The close-up does the opposite of hiding the face: it values expression precisely."
+  },
+  "da230138-e8ca-6fa6-1b82-5b1546729bbd": {
+    "prompt": "In 1895, the Lumière brothers held one of the first public film screenings in Paris. What marked this historic moment?",
+    "options": [
+      "The creation of television, which broadcast live images to homes across the French capital",
+      "The public, paid exhibition of short films, projected by a device called the cinematograph",
+      "The founding of Hollywood, where feature films began to be produced on an industrial scale",
+      "The premiere of the first sound and color film, with famous actors from the French theater of the time"
+    ],
+    "explanation": "The Lumière brothers projected short, silent, black-and-white films, such as the workers leaving the factory, using the cinematograph, in a paid screening. Sound cinema only became established in the 1920s and color came later. Television is a different technology, and Hollywood emerged in the United States in the 1910s."
+  },
+  "ea5c1597-a3b6-0fce-6061-3d6fe8d0710d": {
+    "prompt": "Italian Neorealism, with titles such as Bicycle Thieves, emerged after World War II. What is one of its hallmarks?",
+    "options": [
+      "Stories of ordinary people filmed on real locations, with few resources and non-professional actors",
+      "Avant-garde films that break up the narrative, with fragmented editing and dreamlike images without a linear plot",
+      "Studio productions, with a cast of stars and adventure scripts aimed at mass entertainment",
+      "Urban dramas shot on studio sets, with an established cast and an orchestral soundtrack"
+    ],
+    "explanation": "Italian Neorealism filmed on real locations, with modest budgets, non-professional actors, and working-class characters, showing postwar poverty and unemployment (Bicycle Thieves is from 1948). Studio production with stars and adventure scripts is the industrial model that the movement rejected; the studio drama with an established cast keeps the artifice it rejected; and fragmented, dreamlike avant-garde cinema follows another proposal, centered on the rupture of narrative and not on the portrayal of everyday life."
+  },
+  "ef285436-6e39-b9c7-0597-722b7953871d": {
+    "prompt": "In the 1960s, a movement proposed cheap, auteur-driven films focused on the country's social reality, summed up in the idea of a camera in hand and an idea in the head. What was it?",
+    "options": [
+      "Chanchada, with popular musical comedies made by studios and inspired by Carnival and radio",
+      "Cinema Novo, which had Glauber Rocha among its names and wanted a critical, low-cost cinema",
+      "Retomada, with productions encouraged by tax laws in the 1990s and financed by companies",
+      "Industrial cinema of Vera Cruz, which sought to reproduce the technical standard of the big studios"
+    ],
+    "explanation": "Cinema Novo, with names such as Glauber Rocha, proposed low-cost films with social criticism, with the idea of a camera in hand and an idea in the head. The chanchada came earlier and was popular. Vera Cruz wanted to imitate the industrial standard of Hollywood. The Retomada belongs to the 1990s, after the period described."
+  },
+  "fa558742-6991-6634-92aa-e97434ed5ce6": {
+    "prompt": "Between the 1930s and 1950s, Brazilian cinema produced many chanchadas, films of great popular success. What characteristics define this genre?",
+    "options": [
+      "Studio films with lavish production, inspired by Hollywood models, of serious tone, which avoided humor and popular music",
+      "Period melodramas adapted from literature, with restrained acting and emphasis on fidelity to the original text and visual elegance",
+      "Popular comedies with musical numbers, parodies of foreign films, and humor tied to everyday life and Carnival",
+      "Big-budget historical dramas about independence, with grand sets and solemn acting, aimed at the urban elite"
+    ],
+    "explanation": "Chanchadas were popular comedies, with musical numbers, parodies, and plenty of humor tied to everyday life and Carnival, which drew large audiences. Lavish, serious studio films without popular music describe an opposite proposal, of Hollywood inspiration. Period melodramas faithful to literature value seriousness and the text, not parody and humor. Solemn, big-budget historical dramas do not correspond to the cheap, popular production of the chanchadas."
+  },
+  "02f66b5c-1960-576e-c789-b0a7979db5ba": {
+    "prompt": "In Kartagener syndrome, the cilia of the respiratory tract and the tails of sperm do not move, and patients have repeated respiratory infections and male infertility. Which cellular structure is altered?",
+    "options": [
+      "The axoneme microtubules, in a 9+2 arrangement and with dynein, which move cilia and flagella.",
+      "The actin filaments of the cell cortex, which form the contractile ring and the base of cilia and flagella.",
+      "The keratin intermediate filaments, which support the cell and move cilia and flagella.",
+      "The mitochondria, which supply ATP and are the structures responsible for the beating of cilia and flagella."
+    ],
+    "explanation": "Eukaryotic cilia and flagella have an axoneme with nine peripheral pairs of microtubules and two central ones; dynein slides the microtubules and generates movement. Defects in these proteins leave the cilia immobile, which compromises mucus clearance and sperm motility. Actin forms the contractile ring during division, but not the axoneme. Intermediate filaments provide mechanical support. Mitochondria supply ATP, but the failure here lies in the motor apparatus."
+  },
+  "0fba4aed-228e-0a40-f9e6-7781c38cca1e": {
+    "prompt": "A somatic cell has 32 chromosomes. How many chromosomes does each gamete formed by meiosis have?",
+    "options": [
+      "64",
+      "8",
+      "32",
+      "16"
+    ],
+    "explanation": "Solution: Meiosis halves the number: 32/2 = 16. The correct value is 16. The other values come from common reasoning errors: 32 comes from keeping the number of the somatic cell; 8 comes from dividing the haploid number by 2 again; 64 comes from doubling the number of the somatic cell. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "153e226f-1aa0-5eb6-3907-f8ae9a651715": {
+    "prompt": "How many gametes are produced in total by 5 male germ cells that complete meiosis (spermatogenesis)?",
+    "options": [
+      "25",
+      "10",
+      "5",
+      "20"
+    ],
+    "explanation": "Solution: Each cell produces 4 sperm: 4·5 = 20. The correct value is 20. The other values come from common reasoning errors: 10 comes from assuming 2 gametes per cell (meiosis I only); 5 comes from assuming 1 gamete per cell; 25 comes from squaring the number of cells. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "15eed267-1bb0-a716-8330-0892cb085d18": {
+    "prompt": "A cell culture with functional mitochondria consumes 1,500 glucose molecules; 60% of them undergo complete aerobic respiration (net 32 ATP per glucose, already including glycolysis) and the rest undergo fermentation (net 2 ATP per glucose). How many ATP molecules are produced in total?",
+    "options": [
+      "30,000",
+      "31,800",
+      "48,000",
+      "28,800"
+    ],
+    "explanation": "Solution: Aerobic: 900·32 = 28800 ATP; fermentation: 600·2 = 1200 ATP; total = 30000 ATP. The correct value is 30,000. The other values come from common reasoning errors: 48,000 comes from assuming all the glucose was oxidized aerobically; 28,800 comes from disregarding the ATP from fermentation; 31,800 comes from counting glycolysis twice in the aerobic part (32 + 2 per glucose). Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "298a58c4-a76b-8ee8-7be9-345445693f02": {
+    "prompt": "A macrophage, on encountering a whole bacterium in the tissue, extends membrane projections that surround it and internalize it in a vesicle. This process, which uses ATP, is called:",
+    "options": [
+      "pinocytosis, in which the cell engulfs only tiny droplets of liquid, without extending projections",
+      "phagocytosis, after which the vesicle fuses with lysosomes that digest the bacterium",
+      "facilitated diffusion, in which carrier proteins take the bacterium across the membrane down the gradient",
+      "exocytosis, in which vesicles from the cytoplasm fuse with the membrane and release their contents into the extracellular medium"
+    ],
+    "explanation": "In phagocytosis, pseudopods surround large particles, such as bacteria, which are internalized in phagosomes and digested by fusion with lysosomes. Pinocytosis takes up liquid and solutes through small invaginations, without pseudopods. Exocytosis goes in the opposite direction, from inside to outside. A bacterium is too large to cross the membrane through carrier proteins, and facilitated diffusion, being passive, involves neither vesicles nor ATP expenditure."
+  },
+  "3e2387d9-8fe9-a9c8-3562-f3a8d4237701": {
+    "prompt": "To prepare a karyotype, laboratories treat lymphocyte cultures with colchicine, which prevents the formation of the mitotic spindle. Why do the cells end up in ideal conditions for chromosome analysis?",
+    "options": [
+      "Without the spindle, sister chromatids do not separate and the cells remain in metaphase, with condensed, visible chromosomes.",
+      "Without the spindle, the nuclear envelope does not break down and the cells stay in prophase, with chromosomes dispersed inside the nucleus.",
+      "Without the spindle, DNA does not duplicate, and the cells stay in G1, with single-chromatid, well-spaced chromosomes.",
+      "Without the spindle, the nucleus divides without cytoplasmic division, and the cells stay in telophase, with decondensed chromosomes."
+    ],
+    "explanation": "The microtubule spindle brings chromosomes to the equatorial plate and separates sister chromatids; when blocked, cells are held in metaphase, the stage at which chromosomes are at maximum condensation, which allows them to be counted and their shape analyzed. In telophase, the chromosomes would already be decondensing. Blocking the spindle does not prevent DNA duplication, which occurs in the S phase. In G1 and late prophase, chromosomes are not condensed and aligned."
+  },
+  "3ffe0da3-fca0-7c29-ce98-b61fc3c268c3": {
+    "prompt": "The p53 protein detects DNA damage and halts the cell cycle for repair or triggers programmed cell death. In many tumors, the p53 gene is mutated and inactive. Which consequence explains the link between this mutation and cancer?",
+    "options": [
+      "Cells become stuck in G1 indefinitely, and the accumulation of these cells forms the tumor mass without any division taking place.",
+      "Cells with damaged DNA begin to divide by meiosis, which reduces the number of chromosomes and favors tumor growth.",
+      "Cells with damaged DNA pass the checkpoint and keep dividing, accumulating mutations.",
+      "Cells lose the ability to replicate DNA and divide without an S phase, which generates cells without a nucleus that form the tumor."
+    ],
+    "explanation": "p53 is a tumor suppressor that acts as a checkpoint; without it, cells with DNA lesions are neither stopped nor eliminated, and they continue to proliferate and accumulate mutations. Meiosis is restricted to germ cells and does not occur in somatic tumors. The S phase continues to occur, since the tumor grows through DNA replication and mitoses. Arrest in G1 is the normal effect of p53, the opposite of what happens in tumors."
+  },
+  "428c5c67-7dae-52d6-b6c5-58f94e275949": {
+    "prompt": "Human red blood cells are placed in distilled water and, after a few minutes, ruptured cells are observed. Why does this happen?",
+    "options": [
+      "Distilled water is hypertonic relative to the cytoplasm; by osmosis, water leaves the cell, the cytoplasm becomes concentrated, and the membrane ruptures from desiccation.",
+      "Distilled water activates the sodium-potassium pump, which pumps ions into the cell until it swells and ruptures.",
+      "Distilled water is hypotonic relative to the cytoplasm; by osmosis, water enters the cell, which has no wall and therefore bursts (hemolysis).",
+      "Solutes from the cytoplasm leave by simple diffusion until concentrations are equal, and the loss of proteins breaks down the membrane bilayer."
+    ],
+    "explanation": "Distilled water has no solutes, and the cytoplasm of the red blood cell does; water crosses the membrane toward the more concentrated medium, that is, into the cell, which fills up and ruptures because it has no cell wall. If water left, the cell would shrivel (crenation), not rupture. Solutes such as proteins do not cross the membrane by simple diffusion. The sodium-potassium pump is not activated by distilled water, nor does it increase cell volume in this way."
+  },
+  "4f1dc1b3-d16f-d64e-555f-88250da7e034": {
+    "prompt": "A pancreatic cell produces a digestive enzyme that will be exported. Which sequence correctly describes the path of this protein?",
+    "options": [
+      "Synthesis in the smooth reticulum, modification in the nucleus, and release by endocytosis in coated vesicles.",
+      "Synthesis in the Golgi complex, transport through the rough reticulum, and release by active transport mediated by pumps.",
+      "Synthesis on ribosomes of the rough reticulum, vesicles to the Golgi complex, where it is modified, and exocytosis.",
+      "Synthesis on free ribosomes in the cytosol, storage in lysosomes, and release by diffusion across the membrane."
+    ],
+    "explanation": "Secretory proteins are synthesized by ribosomes bound to the rough reticulum, enter its lumen, travel in vesicles to the Golgi complex for modification and packaging, and are released by exocytosis. Free ribosomes produce proteins for internal use. Lysosomes contain hydrolases and do not store secretions. The protein is too large to diffuse across the membrane. The smooth reticulum does not synthesize proteins, and the nucleus does not modify them."
+  },
+  "4f816522-1041-66b4-51c4-16dcb2ed9f9c": {
+    "prompt": "In Tay-Sachs disease, a lysosomal enzyme is deficient, and lipids accumulate inside neurons, compromising their function. What is the link between the enzyme failure and the accumulation?",
+    "options": [
+      "Lysosomes store lipids for later use; without the enzyme, the lipids cannot be released and accumulate.",
+      "Lysosomes synthesize lipids for the membrane; without the enzyme, raw material is lacking, and lipids accumulate in the cytosol.",
+      "Lysosomes produce ATP for lipid transport; without the enzyme, energy is lacking to export them from the cell.",
+      "Lysosomes digest molecules through hydrolases; without one of them, the substrate is not degraded and accumulates in the cell."
+    ],
+    "explanation": "Lysosomes contain acid hydrolases that degrade lipids, carbohydrates, proteins, and nucleic acids; the deficiency of one of these enzymes prevents the breakdown of its substrate, which accumulates and harms the neuron. Lipid synthesis occurs in the smooth reticulum. ATP is produced mainly in the mitochondria. The function of lysosomes is to digest, not to store substances for later use."
+  },
+  "5426ff63-36b4-bf7f-9a05-8207d28ee7dd": {
+    "prompt": "A somatic cell has 24 chromosomes. How many chromosomes does each gamete formed by meiosis have?",
+    "options": [
+      "6",
+      "24",
+      "48",
+      "12"
+    ],
+    "explanation": "Solution: Meiosis halves the number: 24/2 = 12. The correct value is 12. The other values come from common reasoning errors: 24 comes from keeping the number of the somatic cell; 6 comes from dividing the haploid number by 2 again; 48 comes from doubling the number of the somatic cell. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "61f24036-df4e-8ea2-a106-518835d38d51": {
+    "prompt": "In meiosis, the reduction in the number of chromosomes from 2n to n is the result of a specific event. At which stage does this reduction occur, and why?",
+    "options": [
+      "In anaphase I, when homologous chromosomes are separated and migrate to opposite poles, leaving each daughter cell with one of each pair.",
+      "In prophase I, when the pairing and crossing-over of homologs eliminate one member of each pair before the first cell division.",
+      "In anaphase II, when sister chromatids separate, so that each daughter cell receives half of the chromatids present in the initial cell.",
+      "In metaphase II, when chromosomes line up in a single row on the equatorial plate, which prevents the distribution of a complete pair."
+    ],
+    "explanation": "Chromosome reduction occurs in meiosis I: in anaphase I the homologs of each pair separate, and each daughter cell receives only one chromosome of each pair (n chromosomes, still duplicated). Anaphase II separates sister chromatids, as in mitosis, and does not reduce ploidy. Prophase I promotes pairing and crossing-over, which generate variability, but no chromosome is eliminated. Metaphase II merely aligns chromosomes on the equatorial plate, without changing the number of chromosomes per cell."
+  },
+  "68217d6a-52af-6d47-7888-1d46b09a3d42": {
+    "prompt": "A somatic cell has 46 chromosomes. How many chromosomes does each gamete formed by meiosis have?",
+    "options": [
+      "46",
+      "24",
+      "23",
+      "92"
+    ],
+    "explanation": "Solution: Meiosis halves the number: 46/2 = 23. The correct value is 23. The other values come from common reasoning errors: 46 comes from keeping the number of the somatic cell; 24 comes from dividing the haploid number by 2 again; 92 comes from doubling the number of the somatic cell. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "70b039f2-20d3-7896-25ec-dc1e76dd54c5": {
+    "prompt": "The sodium-potassium pump maintains a higher concentration of Na⁺ outside and of K⁺ inside most animal cells. Which alternative correctly describes how it works?",
+    "options": [
+      "A transmembrane protein that, using ATP, transports Na⁺ out of and K⁺ into the cell, against their concentration gradients.",
+      "A region of the phospholipid bilayer that, due to a difference in solubility, allows both ions to pass without the participation of proteins.",
+      "An open channel that, without energy expenditure, lets Na⁺ and K⁺ cross the membrane down their gradients until concentrations are equal.",
+      "A carrier protein that transports Na⁺ in and K⁺ out, down the gradients, by facilitated diffusion and without ATP expenditure."
+    ],
+    "explanation": "The pump is an active transport: it uses the energy of ATP to move three Na⁺ out and two K⁺ in, against the gradients, which maintains the ionic differences essential to the membrane potential. Open channels and facilitated diffusion are passive, since they move ions down the gradients and tend to equalize concentrations, the opposite of what is observed. Charged ions do not cross the hydrophobic region of the bilayer, and depend on proteins."
+  },
+  "7c6ce117-e2e2-18e0-d4a8-e1d714f79142": {
+    "prompt": "An endurance athlete trains for months and, afterward, tests on a biopsy of their muscles show an increase in the number of one organelle. Which organelle is it, and which function justifies the increase?",
+    "options": [
+      "Lysosome, which digests substances inside the cell and supplies most of the energy needed for contraction",
+      "Golgi complex, which packages proteins and releases the energy needed for muscle contraction",
+      "Mitochondrion, which carries out aerobic respiration and produces the ATP used in contraction",
+      "Ribosome, which synthesizes proteins and supplies most of the ATP used in muscle contraction"
+    ],
+    "explanation": "Endurance training requires continuous ATP production, and the mitochondrion is the organelle of aerobic respiration, where oxygen is used to extract a lot of energy from glucose and fatty acids. That is why trained muscles have more mitochondria. Lysosomes carry out intracellular digestion and do not produce ATP. The Golgi complex modifies and secretes proteins. Ribosomes synthesize proteins and are not specialized in supplying energy."
+  },
+  "803b14a1-cb5c-422c-f457-1b90b1368b1b": {
+    "prompt": "A human somatic cell (2n = 46) has completed the S period of interphase and entered prophase of mitosis. At this moment, considering that each chromosome has already been duplicated, what is the total number of chromatids in the cell?",
+    "options": [
+      "46 chromatids, since the number of chromosomes does not change in prophase.",
+      "184 chromatids, since DNA duplication occurs twice in prophase.",
+      "23 chromatids, since division halves the number from prophase onward.",
+      "92 chromatids, since each of the 46 chromosomes has two sister chromatids."
+    ],
+    "explanation": "In the S phase, DNA replication occurs: each of the 46 chromosomes now has two sister chromatids joined by the centromere, totaling 92 chromatids, although the number of chromosomes remains 46. The alternative of 46 chromatids confuses chromosome with chromatid and ignores duplication. The one of 23 describes the haploid number, which only appears after meiosis, not in mitotic prophase. The one of 184 assumes two duplications, but DNA is replicated only once per cycle, in the S phase."
+  },
+  "973715c8-b4cb-4078-d714-f1aede4a022a": {
+    "prompt": "How many gametes are produced in total by 3 male germ cells that complete meiosis (spermatogenesis)?",
+    "options": [
+      "12",
+      "6",
+      "3",
+      "9"
+    ],
+    "explanation": "Solution: Each cell produces 4 sperm: 4·3 = 12. The correct value is 12. The other values come from common reasoning errors: 6 comes from assuming 2 gametes per cell (meiosis I only); 3 comes from assuming 1 gamete per cell; 9 comes from squaring the number of cells. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "9fe7813d-6416-963f-85ca-95666588cc67": {
+    "prompt": "The endosymbiotic theory proposes that mitochondria and chloroplasts originated from prokaryotes engulfed by ancestral cells. Which set of characteristics of mitochondria is used as evidence for this theory?",
+    "options": [
+      "Double membrane, their own circular DNA, and ribosomes similar to bacterial ones, with division by fission.",
+      "Peptidoglycan cell wall and a nucleus delimited by a nuclear envelope, as occurs in present-day bacteria.",
+      "Absence of genetic material, but ability to produce ATP by photosynthesis on the inner membrane.",
+      "Single membrane, linear DNA associated with histones, and ribosomes of identical size to those of the eukaryotic cytosol."
+    ],
+    "explanation": "Mitochondria have a double membrane (the inner one would be that of the original prokaryote), circular DNA without histones, smaller ribosomes similar to bacterial ones, and multiply by fission, which supports the symbiotic origin. A single membrane, linear DNA with histones, and ribosomes identical to those of the cytosol would indicate an origin within the eukaryote itself. Mitochondria have neither a wall nor a nucleus. They have their own DNA and produce ATP by respiration, not by photosynthesis."
+  },
+  "a1e499e8-9f18-65f7-e49e-ae338360ef7c": {
+    "prompt": "A somatic cell of a species has 2n = 12 chromosomes. At the end of meiosis I (telophase I), how many chromatids does each daughter cell have?",
+    "options": [
+      "6",
+      "24",
+      "12",
+      "3"
+    ],
+    "explanation": "In meiosis I, homologous chromosomes separate, and each daughter cell ends up with n = 6 chromosomes, still duplicated, each with two chromatids: 6 × 2 = 12 chromatids. The value of 6 counts only the chromosomes, not the chromatids. The one of 24 corresponds to the total in the cell before division, after DNA duplication. The one of 3 would be the number of chromosomes of a gamete of a species with 2n = 6."
+  },
+  "ab5ba4bf-b57c-568e-2d7f-353fe270470d": {
+    "prompt": "A muscle tissue consumes 1,150 glucose molecules; 50% of them undergo complete aerobic respiration (net 32 ATP per glucose, already including glycolysis) and the rest undergo fermentation (net 2 ATP per glucose). How many ATP molecules are produced in total?",
+    "options": [
+      "36,800",
+      "20,700",
+      "18,400",
+      "19,550"
+    ],
+    "explanation": "Solution: Aerobic: 575·32 = 18400 ATP; fermentation: 575·2 = 1150 ATP; total = 19550 ATP. The correct value is 19,550. The other values come from common reasoning errors: 36,800 comes from assuming all the glucose was oxidized aerobically; 18,400 comes from disregarding the ATP from fermentation; 20,700 comes from counting glycolysis twice in the aerobic part (32 + 2 per glucose). Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "b2a16ec5-5be6-f3a4-5c59-202dee128a20": {
+    "prompt": "Two siblings, children of the same parents, differ from each other in several characteristics, even though each received half of the genetic material from each parent. Which event of meiosis directly contributes to this variability, in addition to the independent segregation of chromosomes?",
+    "options": [
+      "Crossing-over in prophase I, in which chromatids of homologous chromosomes exchange segments",
+      "DNA duplication in interphase, which produces copies with new combinations of alleles",
+      "Cytokinesis at the end of meiosis, which distributes the cytoplasm and alters the sequence of genes",
+      "Separation of sister chromatids in anaphase II, which generates new combinations of alleles"
+    ],
+    "explanation": "Crossing-over (recombination) occurs in prophase I, when chromatids of homologous chromosomes exchange segments, generating gametes with new combinations of alleles, which adds to the independent segregation in anaphase I. DNA duplication happens in interphase and keeps the information identical. The separation of sister chromatids in anaphase II does not create new combinations, since they are identical. Cytokinesis only divides the cytoplasm and does not alter the genotype."
+  },
+  "b4b84f58-ea44-d1d2-5c24-11f9fa565157": {
+    "prompt": "A cell undergoes 5 successive mitotic divisions. How many daughter cells exist at the end?",
+    "options": [
+      "25",
+      "32",
+      "16",
+      "10"
+    ],
+    "explanation": "Solution: 2^5 = 32. The correct value is 32. The other values come from common reasoning errors: 10 comes from multiplying the number of divisions by 2 instead of raising 2 to the power; 25 comes from squaring the number of divisions; 16 comes from counting one division too few. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "c2bf3bde-e8a7-cfb2-56bd-2a33b41868e4": {
+    "prompt": "A somatic cell has 40 chromosomes. How many chromosomes does each gamete formed by meiosis have?",
+    "options": [
+      "20",
+      "40",
+      "10",
+      "80"
+    ],
+    "explanation": "Solution: Meiosis halves the number: 40/2 = 20. The correct value is 20. The other values come from common reasoning errors: 40 comes from keeping the number of the somatic cell; 10 comes from dividing the haploid number by 2 again; 80 comes from doubling the number of the somatic cell. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "c41130ee-ae50-a152-cdd6-6ec7e4f8269e": {
+    "prompt": "In hepatocytes of people who consume alcohol or certain medications over a long period, proliferation of an organelle with tubular membranes and no ribosomes is observed. Which organelle is it, and which function explains the phenomenon?",
+    "options": [
+      "Lysosome, which contains hydrolytic enzymes for the intracellular digestion of particles.",
+      "Rough endoplasmic reticulum, which synthesizes proteins for secretion and sends them to the Golgi complex.",
+      "Smooth endoplasmic reticulum, which houses detoxification enzymes for substances such as alcohol and drugs.",
+      "Golgi complex, which modifies and packages proteins in vesicles for secretion."
+    ],
+    "explanation": "The smooth reticulum, without ribosomes, synthesizes lipids and contains enzymes that modify and inactivate toxins, which is why it proliferates in hepatocytes continuously exposed to alcohol and drugs. The rough reticulum has attached ribosomes and is related to protein synthesis. The Golgi complex is formed by flattened cisternae and acts in processing and secretion. Lysosomes are vesicles with hydrolases, not organelles with tubular membranes."
+  },
+  "c7390399-cb1c-d92c-7646-07b467c6b8cf": {
+    "prompt": "A somatic cell has 16 chromosomes. How many chromosomes does each gamete formed by meiosis have?",
+    "options": [
+      "32",
+      "4",
+      "16",
+      "8"
+    ],
+    "explanation": "Solution: Meiosis halves the number: 16/2 = 8. The correct value is 8. The other values come from common reasoning errors: 16 comes from keeping the number of the somatic cell; 4 comes from dividing the haploid number by 2 again; 32 comes from doubling the number of the somatic cell. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "cd645568-1f7f-1b87-b248-fb65f9cd3e83": {
+    "prompt": "A colony of facultative bacteria consumes 1,250 glucose molecules; 80% of them undergo complete aerobic respiration (net 32 ATP per glucose, already including glycolysis) and the rest undergo fermentation (net 2 ATP per glucose). How many ATP molecules are produced in total?",
+    "options": [
+      "32,500",
+      "40,000",
+      "32,000",
+      "34,500"
+    ],
+    "explanation": "Solution: Aerobic: 1000·32 = 32000 ATP; fermentation: 250·2 = 500 ATP; total = 32500 ATP. The correct value is 32,500. The other values come from common reasoning errors: 40,000 comes from assuming all the glucose was oxidized aerobically; 32,000 comes from disregarding the ATP from fermentation; 34,500 comes from counting glycolysis twice in the aerobic part (32 + 2 per glucose). Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "cdb2c8df-31ab-bc96-d822-36ff0bee8712": {
+    "prompt": "How many gametes are produced in total by 8 male germ cells that complete meiosis (spermatogenesis)?",
+    "options": [
+      "16",
+      "64",
+      "8",
+      "32"
+    ],
+    "explanation": "Solution: Each cell produces 4 sperm: 4·8 = 32. The correct value is 32. The other values come from common reasoning errors: 16 comes from assuming 2 gametes per cell (meiosis I only); 8 comes from assuming 1 gamete per cell; 64 comes from squaring the number of cells. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "cecbeaf1-d9fb-c128-918f-3552bd48fbcc": {
+    "prompt": "A cell undergoes 3 successive mitotic divisions. How many daughter cells exist at the end?",
+    "options": [
+      "9",
+      "6",
+      "8",
+      "4"
+    ],
+    "explanation": "Solution: 2^3 = 8. The correct value is 8. The other values come from common reasoning errors: 6 comes from multiplying the number of divisions by 2 instead of raising 2 to the power; 9 comes from squaring the number of divisions; 4 comes from counting one division too few. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "d2158fd9-f5bc-3e02-f262-fd8dcfa78bc5": {
+    "prompt": "In an experiment, the rate of glucose entry into red blood cells was measured in solutions of increasing concentration. At low concentrations, the rate increased proportionally; from 10 mmol/L onward, it leveled off at a maximum value, even with higher concentrations. The transport occurred without ATP consumption. What is the most appropriate interpretation?",
+    "options": [
+      "Facilitated diffusion, in which the phospholipid bilayer becomes less permeable to glucose as the external concentration increases.",
+      "Facilitated diffusion, in which the carrier proteins, being limited in number, become saturated and the rate stops increasing.",
+      "Simple diffusion, in which the rate stops increasing because, from 10 mmol/L onward, the concentrations on both sides of the membrane become equal.",
+      "Endocytosis, in which the vesicles formed in the membrane reach a size limit and start transporting the same amount of glucose."
+    ],
+    "explanation": "When transport depends on carrier proteins, the rate reaches a maximum because all the carriers are occupied; since there is no ATP expenditure and the movement is down the gradient, it is facilitated diffusion. In simple diffusion, the rate grows in proportion to the concentration, without saturating. Endocytosis uses ATP and transports volumes of liquid, and is not limited in this way. The bilayer's permeability to glucose does not vary with concentration, and the saturation comes from the carriers."
+  },
+  "d5ec8310-1ddf-ee28-0f81-dab126c80671": {
+    "prompt": "In a chloroplast, the ATP and NADPH formed in the photochemical stage are consumed in the fixation of CO₂ into sugars. In which compartment of the organelle does this fixation occur?",
+    "options": [
+      "In the space between the two membranes of the chloroplast, rich in protons accumulated by the transport chain.",
+      "In the thylakoids, membranes that contain chlorophyll and where glucose is synthesized from CO₂.",
+      "In the mitochondrial matrix, which receives ATP from the chloroplast and fixes CO₂ into sugars.",
+      "In the stroma, the fluid surrounding the thylakoids that contains the enzymes of the Calvin cycle."
+    ],
+    "explanation": "CO₂ fixation by the Calvin cycle occurs in the stroma, where rubisco and the other enzymes are located; it uses the ATP and NADPH generated in the thylakoids. The thylakoids house the photochemical stage, with chlorophyll and the transport chain, and do not synthesize glucose. The proton gradient used in ATP synthesis forms between the thylakoid lumen and the stroma. The mitochondrion does not fix CO₂ into sugars."
+  },
+  "d8708e9d-ef63-6180-7797-ca1a35c34b67": {
+    "prompt": "Cytokinesis occurs differently in animal and plant cells. Which alternative correctly describes this difference?",
+    "options": [
+      "In animal cells a cell plate forms, from the inside out; in plant cells there is constriction of the cytoplasm by a contractile ring.",
+      "In animal cells the centrioles form the division furrow; in plant cells the division of the cytoplasm does not occur.",
+      "In animal cells there is constriction by a contractile ring of actin and myosin; in plant cells a cell plate forms, the origin of the new wall.",
+      "In animal cells cytokinesis occurs before mitosis; in plant cells it occurs before chromosome duplication."
+    ],
+    "explanation": "Animal cells divide by pinching of the cytoplasm by a ring of actin and myosin filaments (cleavage); plant cells, with a rigid wall, deposit vesicles at the equatorial plane, which fuse and form the cell plate, the basis of the new wall. The inversion between the two modes is wrong. Cytokinesis follows nuclear division, it does not precede it. Centrioles organize the spindle, they do not form the furrow; plant cells also divide the cytoplasm."
+  },
+  "e2ef376f-9a1f-6858-4c6e-b27688e45ae1": {
+    "prompt": "To preserve meat, a brine very concentrated in salt was used in the past. When observing under the microscope a bacterial or tissue cell immersed in a saline solution much more concentrated than its cytoplasm, what happens to this cell?",
+    "options": [
+      "It does not exchange water with the external medium, since the plasma membrane is impermeable to water and solutes",
+      "It loses water by osmosis to the external medium and shrivels, since the medium is hypertonic relative to it",
+      "It absorbs the salt by active transport until concentrations are equal and keeps its volume unchanged",
+      "It absorbs water from the medium by osmosis, swells, and ruptures, because the external medium is hypotonic relative to it"
+    ],
+    "explanation": "The external solution is hypertonic relative to the cytoplasm, so water leaves the cell by osmosis, crossing the semipermeable plasma membrane, and the cell shrivels (plasmolysis in cells with a wall, crenation in animal cells). This water loss makes life difficult for microorganisms, which explains the preservation. Water entering and bursting occurs in a hypotonic medium. Salt entering by active transport does not explain the dominant effect. The absence of movement would only occur if the media were isotonic."
+  },
+  "e6abcc77-4bbc-598b-198a-3b5ad2b9d21a": {
+    "prompt": "Down syndrome is, in most cases, caused by the presence of three copies of chromosome 21 (trisomy). Which meiotic event can give rise to this condition?",
+    "options": [
+      "Nondisjunction of chromosomes 21, which generates a gamete with 24 chromosomes; fertilization by a normal gamete gives rise to a zygote with 47.",
+      "The fusion of two sperm with a normal egg, which generates a zygote with 69 chromosomes and three copies of each chromosome.",
+      "The failure of chromosome 21 to duplicate in interphase, which generates a gamete with 22 chromosomes; fertilization by a normal gamete gives rise to a zygote with 45.",
+      "The exchange between sister chromatids in prophase II, which duplicates chromosome 21 in one of the gametes and gives rise to a zygote with 47."
+    ],
+    "explanation": "In nondisjunction, the homologous chromosomes (meiosis I) or the sister chromatids (meiosis II) of pair 21 fail to separate; one gamete ends up with 24 chromosomes and, on joining a normal gamete (23), forms a zygote with 47 chromosomes and trisomy 21. The lack of a chromosome would generate monosomy, not trisomy. The fusion of two sperm would produce triploidy (69), distinct from Down syndrome. The exchange between sister chromatids does not alter the number of chromosomes."
+  },
+  "e86c4952-f8ae-8141-e974-13983dc3a4d5": {
+    "prompt": "Siblings who are children of the same parents, except identical twins, usually differ in several characteristics. Which events in the formation of gametes and in fertilization contribute to this variability?",
+    "options": [
+      "DNA duplication in interphase, which generates different copies in each mitotic division, and fusion of gametes of the same genetic makeup.",
+      "Directed mutations that adapt the gametes to the uterine environment and preferential fusion of the most similar gametes.",
+      "Crossing-over in prophase I, independent segregation of homologous chromosomes, and random combination of gametes at fertilization.",
+      "Successive mitoses of germ cells, which generate gametes distinct from one another, and fertilization by sperm chosen by the egg."
+    ],
+    "explanation": "In meiosis I, the exchange between homologous chromatids (crossing-over) and the independent distribution of homologs generate genetically different gametes, and fertilization joins, at random, one egg and one sperm among millions of possible combinations. Mitosis produces genetically identical cells, and DNA duplication is faithful. Gametes are formed by meiosis, not by successive mitoses. Mutations are not directed to the uterine environment, and the fusion of gametes occurs at random."
+  },
+  "e8bfb979-3088-b86e-c2d7-ce004f1c4243": {
+    "prompt": "How many gametes are produced in total by 10 male germ cells that complete meiosis (spermatogenesis)?",
+    "options": [
+      "40",
+      "100",
+      "20",
+      "10"
+    ],
+    "explanation": "Solution: Each cell produces 4 sperm: 4·10 = 40. The correct value is 40. The other values come from common reasoning errors: 20 comes from assuming 2 gametes per cell (meiosis I only); 10 comes from assuming 1 gamete per cell; 100 comes from squaring the number of cells. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "ebe89212-6e75-56c2-4a8d-8703fc43936f": {
+    "prompt": "In the plasma membrane of animal cells, cholesterol is interspersed among the phospholipids. What is its main function at this location?",
+    "options": [
+      "To form hydrophilic channels that allow water and ions to pass through the bilayer, with opening regulated by the cell.",
+      "To modulate the fluidity of the bilayer, reducing the mobility of phospholipids in heat and preventing their packing in the cold.",
+      "To recognize external chemical signals, since its sugar chains bind to hormones and neighboring cells.",
+      "To supply chemical energy to the membrane, since it is oxidized by transport proteins during the active transport of ions."
+    ],
+    "explanation": "Cholesterol, amphipathic and rigid in structure, acts as a fluidity buffer: it restricts the movement of phospholipid tails when the temperature is high and moves them apart when it is low, preventing the membrane from becoming rigid. It is not a fuel for transport proteins, whose expenditure is ATP. Channels for water and ions are proteins. Recognition by sugar chains is a function of the glycocalyx, formed by glycoproteins and glycolipids."
+  },
+  "fe61e189-1af4-5fc2-e5c9-24248d3c8727": {
+    "prompt": "A somatic cell has 92 chromosomes. How many chromosomes does each gamete formed by meiosis have?",
+    "options": [
+      "23",
+      "92",
+      "184",
+      "46"
+    ],
+    "explanation": "Solution: Meiosis halves the number: 92/2 = 46. The correct value is 46. The other values come from common reasoning errors: 92 comes from keeping the number of the somatic cell; 23 comes from dividing the haploid number by 2 again; 184 comes from doubling the number of the somatic cell. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "0bc09b09-cd57-9527-a252-f29eb6b8c5ae": {
+    "prompt": "In The Protestant Ethic and the Spirit of Capitalism, Max Weber links certain religious beliefs to the development of modern capitalism. According to the author, Protestant asceticism contributed to this process because it:",
+    "options": [
+      "determined that wealth be distributed equally among the faithful, which created an internal consumer market",
+      "condemned work and commerce, encouraging a contemplative life and the full donation of goods to the poor",
+      "valued disciplined work as a vocation and saving, favoring the reinvestment of capital",
+      "imposed obedience to the absolutist State, which financed nascent industry with the subjects' public money"
+    ],
+    "explanation": "Weber argues that the idea of vocation and the ascetic conduct of certain Protestant currents encouraged methodical work, austere living, and reinvestment of earnings, which had an affinity with the spirit of capitalism. The alternative that speaks of condemning work inverts the argument. The one that speaks of equal distribution does not appear in the thesis, which deals with individual discipline. The one that cites obedience to the absolutist State is not the mechanism identified: Weber highlights the religious mentality, not state financing."
+  },
+  "0c0f0738-ac1a-7003-396a-3a2ea0c93cef": {
+    "prompt": "Émile Durkheim defined social facts as the object of Sociology. According to him, social facts are ways of acting, thinking, and feeling that have the characteristics of:",
+    "options": [
+      "biological heredity, transmitted genetically from parents to children without influence from the social environment",
+      "individuality, spontaneity, and uniqueness, since each person creates their own rules of conduct",
+      "absolute universality, so that they would be identical in all societies of all eras",
+      "exteriority, coercion, and generality in relation to individuals, who find them already in place"
+    ],
+    "explanation": "For Durkheim, social facts are external to the individual, exert coercion over them, and are general within a society, such as language and norms. The idea that each person creates their own rules denies exteriority. Biological heredity confuses the social with the genetic, which Durkheim rejects. Absolute universality is an exaggeration: generality holds within each society, and social facts vary from one to another."
+  },
+  "16ee76b7-c889-d933-015c-2c4eb4ecf8e4": {
+    "prompt": "For Max Weber, Sociology studies social action, that is, human conduct to which the agent attributes a meaning and which is oriented by the conduct of other people. An individual who chooses the fastest route to reach an appointment, calculating the means to achieve their goal, performs an action that is:",
+    "options": [
+      "value-rational, in which one acts out of ethical or religious conviction, without considering the consequences",
+      "affective, in which conduct is determined by emotions of the moment, such as anger, jealousy, or enthusiasm",
+      "traditional, in which conduct is guided by deep-rooted custom repeated without questioning over time",
+      "instrumentally rational (means-end rational), in which means are chosen with calculation in light of the intended goal"
+    ],
+    "explanation": "Weber distinguishes four types of social action. When someone calculates means to achieve an end, the action is instrumentally rational (means-end rational). Traditional action comes from habit and custom, which does not occur in the calculated choice of route. Affective action arises from emotions, and here there is calculation, not impulse. Value-rational action follows a conviction regardless of results, but the person here seeks efficiency to achieve their goal."
+  },
+  "31745b3f-b983-2d2b-7478-2b1e285a7e02": {
+    "prompt": "For Marx, under capitalism the worker sells their labor power and produces more value than they receive in wages. The part of the value that stays with the capitalist is called",
+    "options": [
+      "surplus value",
+      "lifetime annuity",
+      "fixed exchange rate",
+      "symbolic capital"
+    ],
+    "explanation": "Surplus value is the excess value created by labor beyond what is needed to pay the wage, appropriated by the owner of the means of production. Lifetime annuity and fixed exchange rate are concepts from other contexts, and symbolic capital belongs to the vocabulary of Pierre Bourdieu, not Marx."
+  },
+  "3f36ebea-d74b-70c0-4596-91a8908fbc06": {
+    "prompt": "In Suicide, Durkheim relates the types of suicide to the degree of social integration and regulation. A person who lives in isolation, without strong ties to family, community, or religion, and who takes their own life, illustrates, in Durkheim's typology, the following type of suicide:",
+    "options": [
+      "egoistic, associated with low social integration and the weakening of ties to the group",
+      "fatalistic, associated with excessive regulation, in which the future is stifled by oppressive discipline",
+      "anomic, associated with crises that disrupt the norms and collective expectations of society",
+      "altruistic, associated with excessive integration, in which the individual sacrifices themselves in the name of the group"
+    ],
+    "explanation": "Durkheim relates the types of suicide to integration and social regulation. Egoistic suicide results from weak integration, as in the isolation of the case. Altruistic suicide occurs with excessive integration, the opposite. Anomic suicide results from deregulation in moments of crisis, but the case emphasizes isolation, not crisis. Fatalistic suicide results from excessive, oppressive regulation, which also does not relate to the isolation described."
+  },
+  "5b6bac06-c2fb-747b-3cd0-7d810b6505b5": {
+    "prompt": "Weber describes bureaucracy as the most rational form of administration in legal-rational domination, but warns that increasing rationalization may trap individuals in the so-called iron cage. This warning refers to the risk of:",
+    "options": [
+      "social life becoming governed by impersonal rules and formal procedures, which reduce freedom and the space for meaning",
+      "the ownership of the means of production being collectivized, which would eliminate competition and the individual initiative of workers",
+      "society returning to ancestral custom as the only source of authority, rejecting any written and technical norm",
+      "public administration coming to be controlled by a charismatic leader, who dispenses with the rules to decide by their own inspiration"
+    ],
+    "explanation": "The image of the iron cage expresses Weber's fear that formal rationalization, with hierarchy, impersonal rules, and calculation, will turn life into regulated routine that stifles freedom and meaning. The alternative of the charismatic leader describes another type of domination, opposed to bureaucracy. The one on collectivization is a thesis associated with socialism, not with this warning from Weber. The return to custom describes traditional domination, also distinct from the legal-rational kind."
+  },
+  "826ac08c-a592-5ee2-189c-bba543c57641": {
+    "prompt": "For Durkheim, social facts are ways of acting, thinking, and feeling that exist outside individual consciousnesses and exert coercion over them. An example is",
+    "options": [
+      "an isolated dream that occurs to only one person during one night",
+      "the language that a person learns at birth and that guides how they communicate",
+      "the passing opinion that someone forms alone about the weather of the day",
+      "someone's personal taste for a certain ice cream flavor chosen on the spot"
+    ],
+    "explanation": "Language preexists the individual, is shared, and imposes itself on them (exteriority, generality, and coercion). The other examples are individual and variable: personal taste, the dream, and the passing opinion are neither external nor imposed by the collectivity, so they do not characterize social facts."
+  },
+  "87afd2d6-e3aa-9e11-3c38-9137db08dc96": {
+    "prompt": "In the work of Karl Marx, the concept of surplus value is central to explaining how exploitation works under capitalism. Surplus value corresponds:",
+    "options": [
+      "to the amount charged by the State in taxes on consumption, which makes the product more expensive for the final buyer",
+      "to the extra profit that the merchant obtains by selling a product at a price above that of the neighboring market, through cleverness",
+      "to the value produced by the worker beyond what is needed to pay their wage, appropriated by the capitalist",
+      "to the pay raise granted to the worker who exceeds the production targets set by the private company"
+    ],
+    "explanation": "For Marx, the worker receives a wage equivalent to the value of their labor power, but produces greater value; the difference is surplus value, appropriated by the capitalist. The merchant's profit through cleverness describes gain in circulation, not exploitation in production. The raise for meeting targets is a wage bonus, not the difference appropriated by the employer. Consumption taxes are a tax matter for the State, unrelated to the concept."
+  },
+  "8ee3ccec-9f0f-7aea-8f07-02080c90b57b": {
+    "prompt": "In The German Ideology, Marx and Engels state that the ruling ideas of each epoch are the ideas of the ruling class. An example consistent with this thesis is a society in which:",
+    "options": [
+      "workers alone develop a worldview opposed to that of the elites and impose it on all institutions by force",
+      "religion is the foundation of collective ideas, and economic conditions do not interfere in the way the population thinks",
+      "the belief that inequality comes from individual effort is spread by institutions linked to those who control the economy",
+      "ideas circulate freely, and each individual forms their opinion independently of the material conditions in which they live"
+    ],
+    "explanation": "For Marx and Engels, the class that controls the means of material production also controls the means of intellectual production, and so its ideas tend to seem those of the whole society. The alternative about the belief in individual effort spread by institutions linked to those who control the economy illustrates ideology naturalizing inequality. Supposing ideas formed apart from material conditions contradicts historical materialism. Attributing ideological hegemony to workers inverts the thesis. Making religion the foundation of ideas ignores that, for Marx, the economic base conditions the superstructure."
+  },
+  "996e7ed8-5e1c-fe27-8ff4-9a36071c21c0": {
+    "prompt": "In The Elementary Forms of Religious Life, Durkheim analyzes the religion of simple societies. What is his central thesis on the social function of religion?",
+    "options": [
+      "By separating the sacred from the profane and bringing the faithful together in rituals, religion reinforces group cohesion, and the sacred expresses society itself",
+      "Religion is the expression of real misery and a protest against it, the opium of the people that anesthetizes the suffering produced by exploitation",
+      "Religion is a rational way of organizing economic life, and the Protestant ethic would have driven the development of modern capitalism",
+      "Religion is a simple intellectual error, created by isolated individuals to explain natural phenomena, and should disappear with the advance of science"
+    ],
+    "explanation": "For Durkheim, religion divides the world into sacred and profane and, through collective beliefs and rituals, reaffirms the cohesion of the group; by venerating the sacred, society venerates itself. Treating it as a mere individual intellectual error ignores this social role, which he emphasizes. The reading of religion as the opium of the people, an expression of misery and anesthesia against exploitation, is Marx's. The relation between Protestant ethic and capitalism, as a rational form of organizing economic life, is Weber's thesis."
+  },
+  "c8f67d83-4b12-be5b-56ab-bbb725990ed9": {
+    "prompt": "A businessman turns down a very lucrative proposal because it requires practices that he considers dishonest, even though this reduces his earnings. According to Max Weber's typology, his action is mainly",
+    "options": [
+      "traditional, guided by custom and the deep-rooted habit of generations",
+      "affective, guided by intense and impulsive emotion at the moment of decision",
+      "value-rational, guided by ethical convictions, regardless of the outcome",
+      "instrumentally rational (means-end rational), guided only by the calculation of greater profit, without considering values or traditions"
+    ],
+    "explanation": "When someone acts out of ethical conviction, accepting the loss of advantages, it is value-rational action. If the action aimed at profit, it would be instrumentally rational (means-end rational); if it followed inherited habit, it would be traditional; and affective action is motivated by emotional impulse, which the case, of deliberate conviction, does not describe."
+  },
+  "d0bd37f5-61b3-b1ec-e087-1a3cf78f0a9c": {
+    "prompt": "A factory worker spends the entire shift tightening the same screw on a part whose final destination he does not know, without deciding the pace or the manner of working, and feels that work is merely a means of survival. This situation illustrates, in Marx, the concept of:",
+    "options": [
+      "alienation, since the worker becomes estranged from the product and the process of their own labor",
+      "organic solidarity, since the specialization of tasks creates bonds of mutual dependence among workers",
+      "anomie, since the absence of clear rules at work leads the worker to lose the reference of collective conduct",
+      "traditional action, since the worker repeats the habit inherited from previous generations without reflecting on what they do"
+    ],
+    "explanation": "Marx calls alienation the loss of the worker's control over the product, the process, and the meaning of work under capitalism, as in the fragmented task described. Anomie is a Durkheimian concept and refers to the weakness of norms, whereas here there are rigid rules. Traditional action is a Weberian category, linked to custom, and not to the loss of meaning in work. Organic solidarity is also Durkheim's and deals with cohesion through interdependence, not with estrangement from work."
+  },
+  "f78cfdb0-402e-0186-d9ac-d2be49982205": {
+    "prompt": "In a small traditional community, everyone does similar work and shares the same beliefs. In a large metropolis, individuals practice very different professions and depend on one another. For Durkheim, the predominant cohesion in each case is, respectively:",
+    "options": [
+      "mechanical solidarity, based on similarity, and organic solidarity, based on the division of labor",
+      "organic solidarity, based on similarity, and mechanical solidarity, based on the division of labor",
+      "charismatic domination, based on loyalty to a leader, and legal domination, based on formal rules",
+      "anomie, based on the absence of norms, and collective consciousness, based on the rigidity of hierarchies"
+    ],
+    "explanation": "Durkheim calls mechanical solidarity the cohesion through similarity, typical of societies with little division of labor, and organic solidarity the cohesion through interdependence among different functions, typical of complex societies. The alternative that swaps the terms inverts the thesis. Anomie is the weakness of norms and is not a form of cohesion. Charismatic and legal domination are Weberian types of authority, not Durkheim's concepts of social cohesion."
+  },
+  "071d7d3b-7e51-24fb-4f0f-8aabd8ebd978": {
+    "prompt": "In a group of 120 people, 70 use service A, 60 use B, and 50 use C. It is known that 30 use A and B, 20 use A and C, 25 use B and C, and 10 use all three services. How many people in the group use none of the three?",
+    "options": [
+      "15",
+      "5",
+      "10",
+      "25"
+    ],
+    "explanation": "By inclusion-exclusion, |A ∪ B ∪ C| = 70 + 60 + 50 − 30 − 20 − 25 + 10 = 115. Then 120 − 115 = 5 people use no service. The value 15 results from forgetting to add back the 10 who use all three, obtaining 105 in the union. The value 25 results from subtracting the triple intersection instead of adding it (union equal to 95). The value 10 is the intersection of the three services itself, which has nothing to do with those who use none."
+  },
+  "074bfd37-0e0e-259d-a3be-7f198f7ca179": {
+    "prompt": "In a survey of 40 students, 29 play soccer, 21 play volleyball, and 15 play both sports. How many play at least one of the two sports?",
+    "options": [
+      "35 students",
+      "20 students",
+      "50 students",
+      "5 students"
+    ],
+    "explanation": "Solution: n(A ∪ B) = 29 + 21 − 15 = 35. The correct value is 35 students. The other values come from common reasoning errors: 50 students comes from adding the two groups without subtracting the intersection (counting those who play both twice); 5 students comes from giving the number of those who play neither sport; 20 students comes from subtracting the intersection twice. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "0fdc267a-a771-2fd7-de72-5bda53f3cbad": {
+    "prompt": "In a survey of 61 students, 28 play soccer, 26 play volleyball, and 8 play both sports. How many play at least one of the two sports?",
+    "options": [
+      "54 students",
+      "15 students",
+      "38 students",
+      "46 students"
+    ],
+    "explanation": "Solution: n(A ∪ B) = 28 + 26 − 8 = 46. The correct value is 46 students. The other values come from common reasoning errors: 54 students comes from adding the two groups without subtracting the intersection (counting those who play both twice); 15 students comes from giving the number of those who play neither sport; 38 students comes from subtracting the intersection twice. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "14b7bacc-b83d-05e3-8643-acdf8a5f0242": {
+    "prompt": "In a survey of 60 students, 32 play soccer, 30 play volleyball, and 12 play both sports. How many play at least one of the two sports?",
+    "options": [
+      "10 students",
+      "38 students",
+      "50 students",
+      "62 students"
+    ],
+    "explanation": "Solution: n(A ∪ B) = 32 + 30 − 12 = 50. The correct value is 50 students. The other values come from common reasoning errors: 62 students comes from adding the two groups without subtracting the intersection (counting those who play both twice); 10 students comes from giving the number of those who play neither sport; 38 students comes from subtracting the intersection twice. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "172a3715-59aa-d456-af54-69271108029e": {
+    "prompt": "In a survey of 44 students, 22 play soccer, 20 play volleyball, and 8 play both sports. How many play only soccer?",
+    "options": [
+      "14 students",
+      "34 students",
+      "2 students",
+      "22 students"
+    ],
+    "explanation": "Solution: Only soccer = 22 − 8 = 14. The correct value is 14 students. The other values come from common reasoning errors: 22 students comes from counting everyone who plays soccer, including those who play both; 34 students comes from giving the number of those who play at least one sport; 2 students comes from subtracting the quantities for the two sports instead of subtracting the intersection. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "1b3d907e-841f-84fa-c6ee-ea3f4ce39503": {
+    "prompt": "How many subsets does the set {a, b, c, d} have?",
+    "options": [
+      "4",
+      "15",
+      "16",
+      "8"
+    ],
+    "explanation": "Each element can either be in a subset or not, so there are 2⁴ = 16 subsets, including the empty set and the set itself. The value 8 uses 2³, discarding one element. The value 15 subtracts the empty set, which is also a subset. The value 4 is the number of elements, not the number of subsets."
+  },
+  "1f944895-8485-2d71-acb8-ee343dcf70fb": {
+    "prompt": "In a survey of 56 students, 29 play soccer, 27 play volleyball, and 15 play both sports. How many play neither sport?",
+    "options": [
+      "15 students",
+      "0 students",
+      "41 students",
+      "27 students"
+    ],
+    "explanation": "Solution: Neither = 56 − (29 + 27 − 15) = 15. The correct value is 15 students. The other values come from common reasoning errors: 0 students comes from subtracting both groups from the total without adding back the intersection, which was counted twice; 41 students comes from giving the number of those who play at least one sport; 27 students comes from subtracting only those who play soccer. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "2244e0fe-3d55-1491-a914-3b37cffc457f": {
+    "prompt": "In a survey of 31 students, 20 play soccer, 16 play volleyball, and 10 play both sports. How many play at least one of the two sports?",
+    "options": [
+      "16 students",
+      "5 students",
+      "26 students",
+      "36 students"
+    ],
+    "explanation": "Solution: n(A ∪ B) = 20 + 16 − 10 = 26. The correct value is 26 students. The other values come from common reasoning errors: 36 students comes from adding the two groups without subtracting the intersection (counting those who play both twice); 5 students comes from giving the number of those who play neither sport; 16 students comes from subtracting the intersection twice. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "22a3dd09-1c02-65bc-05c8-36f92744b358": {
+    "prompt": "In a survey of 57 students, 24 play soccer, 28 play volleyball, and 10 play both sports. How many play at least one of the two sports?",
+    "options": [
+      "42 students",
+      "15 students",
+      "32 students",
+      "52 students"
+    ],
+    "explanation": "Solution: n(A ∪ B) = 24 + 28 − 10 = 42. The correct value is 42 students. The other values come from common reasoning errors: 52 students comes from adding the two groups without subtracting the intersection (counting those who play both twice); 15 students comes from giving the number of those who play neither sport; 32 students comes from subtracting the intersection twice. Checking which concept applies to the problem statement before calculating avoids these slips."
+  }
+}

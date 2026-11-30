@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "be5f5983-a89b-4202-98fe-3b6fa269817a",
+  "root": "Brasil",
+  "prompt": "O Porto de Santos, no litoral paulista, é o principal porto brasileiro em movimentação de contêineres. Que fator ajuda a explicar essa posição?",
+  "options": [
+   "A existência de fronteira com os países do Mercosul, o que faz do porto o ponto de entrada de todo o comércio sul-americano",
+   "A localização na foz do Rio Amazonas, que permite a navegação direta de navios entre o interior e o Atlântico",
+   "A proximidade do maior polo industrial e de consumo do país e a ligação por rodovias e ferrovias com áreas agrícolas do interior",
+   "A ausência de relevo próximo ao litoral, o que torna desnecessárias obras de acesso ao porto"
+  ],
+  "correct_index": 2,
+  "explanation": "Santos é favorecido por estar perto da Região Metropolitana de São Paulo, de grande produção e consumo, e por ter acessos rodoviários e ferroviários às regiões produtoras do interior, como as de grãos e as industriais. Ele não fica na foz do Amazonas, está no Sudeste, e não faz fronteira com outros países. Além disso, a Serra do Mar fica logo atrás do porto e exige justamente obras de acesso.",
+  "pt_hash": "689cf1eed394ae6f"
+ },
+ {
+  "id": "bf2bb5e0-dd36-1ba1-6261-6a420ba38eb3",
+  "root": "Brasil",
+  "prompt": "Considere fusos horários de 15° de longitude por hora. Para uma videoconferência, a cidade A está sobre o meridiano 60° O e a cidade B sobre o meridiano 105° O (L = leste, O = oeste). Qual é a diferença de horário entre as duas cidades, em horas?",
+  "options": [
+   "1,50 h",
+   "3 h",
+   "45 h",
+   "11 h"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Δλ = 45° (mesmo hemisfério: diferença); 45/15 = 3 h. O valor correto é 3 h. Os demais valores vêm de erros comuns de raciocínio: 11 h resulta de quem somou os módulos das longitudes, embora as duas cidades estejam no mesmo hemisfério (o correto é subtrair); 1,50 h resulta de quem usou 30° por hora em vez de 15°; 45 h resulta de quem informou a diferença em graus, sem converter para horas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "ab9ab5afdec08b55"
+ },
+ {
+  "id": "c1bfb318-fa25-c47c-5067-5aad4a6e2f11",
+  "root": "Brasil",
+  "prompt": "Dois municípios vizinhos formam uma microrregião: o primeiro tem 60.000 habitantes em 600 km² e o segundo, 72.000 habitantes em 2.400 km². Qual é a densidade demográfica da microrregião, em hab/km²?",
+  "options": [
+   "73 hab/km²",
+   "100 hab/km²",
+   "130 hab/km²",
+   "44 hab/km²"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: População total = 60.000 + 72.000 = 132.000; área total = 600 + 2.400 = 3.000 km²; densidade = 132.000/3.000 = 44,00 hab/km². O valor correto é 44 hab/km². Os demais valores vêm de erros comuns de raciocínio: 130 hab/km² resulta de quem somou as densidades dos dois municípios; 100 hab/km² resulta de quem usou a densidade da primeira área, ignorando a segunda; 73 hab/km² resulta de quem dividiu a população total pela diferença entre as áreas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "f1f00800b7d53dd8"
+ },
+ {
+  "id": "c2d08899-b483-7301-52c0-a25d701c28ed",
+  "root": "Brasil",
+  "prompt": "Em um mapa na escala 1:25.000, duas cidades distam 10 cm. Qual é a distância real entre elas, em km?",
+  "options": [
+   "0,03 km",
+   "2.500 km",
+   "10 km",
+   "2,50 km"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Distância real = 10 cm × 25.000 = 250.000 cm = 2,50 km (1 km = 100.000 cm). O valor correto é 2,50 km. Os demais valores vêm de erros comuns de raciocínio: 0,03 km resulta de quem dividiu por 10.000.000, tratando 1 km como 10^7 cm; 10 km resulta de quem informou a medida do mapa sem aplicar a escala; 2.500 km resulta de quem dividiu por 100 (converteu cm em m, e não em km). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "de2c37dac87f1237"
+ },
+ {
+  "id": "c5b56f04-6695-767c-a2f3-154fa6f01ec4",
+  "root": "Brasil",
+  "prompt": "Um país latino-americano exporta principalmente soja, minério de ferro e petróleo bruto e importa máquinas, produtos eletrônicos e medicamentos de alto valor agregado. Esse padrão de comércio ilustra",
+  "options": [
+   "o neocolonialismo militar, no qual forças armadas estrangeiras controlam a produção e as exportações",
+   "a divisão internacional do trabalho, em que a periferia exporta matérias-primas e importa manufaturas",
+   "a autossuficiência produtiva, em que o país fabrica internamente tudo o que consome e exporta excedentes",
+   "o protecionismo pleno, que impede a entrada de qualquer produto estrangeiro e estimula a indústria local"
+  ],
+  "correct_index": 1,
+  "explanation": "A divisão internacional do trabalho coloca muitos países periféricos como exportadores de commodities e importadores de manufaturas, o que os deixa expostos a oscilações de preços e à dependência tecnológica. O protecionismo pleno não é compatível com importação de máquinas e eletrônicos. Autossuficiência também não, pois o país importa bens industriais. O padrão econômico descrito não envolve ocupação militar, ainda que possa refletir relações de dependência econômica.",
+  "pt_hash": "b7f5b9a70d07158b"
+ },
+ {
+  "id": "c941a31d-9b21-2a95-d932-417f65a7eecf",
+  "root": "Brasil",
+  "prompt": "A matriz elétrica brasileira tem forte participação da energia hidrelétrica. Em períodos prolongados de estiagem, os reservatórios baixam de nível e o país precisa acionar outras fontes. Esse quadro evidencia, como principal vulnerabilidade desse modelo,",
+  "options": [
+   "a impossibilidade técnica de produzir eletricidade a partir da água em qualquer época do ano",
+   "o fato de a energia hidráulica ser fóssil e esgotar-se com rapidez após alguns anos de uso",
+   "a necessidade de queimar grandes volumes de carvão mineral dentro das usinas hidrelétricas",
+   "a dependência do regime de chuvas, que varia no tempo e entre as regiões"
+  ],
+  "correct_index": 3,
+  "explanation": "Usinas hidrelétricas dependem da vazão dos rios e do nível dos reservatórios; secas prolongadas reduzem a geração. A afirmação de que é impossível gerar em qualquer época é exagero; a água é fonte renovável, não fóssil; e hidrelétricas não queimam carvão, que é usado em termelétricas, acionadas como complemento.",
+  "pt_hash": "53ff0e263a4a8b7d"
+ },
+ {
+  "id": "c9b3cb18-f48b-b558-b62a-06da48a369aa",
+  "root": "Brasil",
+  "prompt": "Considere fusos horários de 15° de longitude por hora. Para um voo com conexão, a cidade A está sobre o meridiano 150° L e a cidade B sobre o meridiano 90° L (L = leste, O = oeste). Quando são 23h em A, que horas são em B (formato de 24 horas, sem considerar a data)?",
+  "options": [
+   "19h",
+   "11h",
+   "03h",
+   "07h"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: Δλ = -60° → -4 h (a leste adianta, a oeste atrasa). 23h -4 h = 19h. O valor correto é 19h. Os demais valores vêm de erros comuns de raciocínio: 03h resulta de quem aplicou o sentido contrário (somou onde deveria subtrair, leste/oeste trocados); 07h resulta de quem somou os módulos das longitudes, embora as duas cidades estejam no mesmo hemisfério (o correto é subtrair); 11h resulta de quem tratou a diferença de longitude em graus como se fosse em horas (somou Δλ direto, módulo 24). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "204b21e427b4fdde"
+ },
+ {
+  "id": "ca440e8b-1c59-7603-9149-87415a5d474c",
+  "root": "Brasil",
+  "prompt": "Uma distância real de 5 km está representada por 10 cm em um mapa. Qual é o denominador N da escala 1:N desse mapa?",
+  "options": [
+   "5.000.000",
+   "50",
+   "500.000",
+   "50.000"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: 5 km = 500.000 cm; escala = 10 : 500.000 = 1 : 50.000. O valor correto é 50.000. Os demais valores vêm de erros comuns de raciocínio: 50 resulta de quem converteu km em cm multiplicando por 100; 5.000.000 resulta de quem converteu km em cm multiplicando por 10.000.000; 500.000 resulta de quem converteu km em cm multiplicando por 1.000.000. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "db56b781229cfda7"
+ },
+ {
+  "id": "cb54af82-a4e6-4fa2-109f-9259fce65ab9",
+  "root": "Brasil",
+  "prompt": "Goiânia e Aparecida de Goiânia têm hoje suas áreas edificadas coladas, sem separação rural visível, embora sejam municípios distintos, e a população circula entre ambas diariamente. Esse processo de fusão das manchas urbanas chama-se",
+  "options": [
+   "êxodo rural, que consiste na migração de moradores do campo para as cidades em busca de emprego",
+   "gentrificação, que consiste na valorização de bairros antigos e no deslocamento dos moradores de menor renda",
+   "conurbação, que pode originar uma região metropolitana quando há integração funcional",
+   "verticalização, que consiste na construção de prédios altos para aumentar a densidade urbana"
+  ],
+  "correct_index": 2,
+  "explanation": "Conurbação é a junção física de áreas urbanas de municípios vizinhos, que costuma formar regiões metropolitanas quando há fluxos diários de trabalho e serviços. A gentrificação é a valorização de bairros e a expulsão de moradores mais pobres. O êxodo rural é a migração campo-cidade. A verticalização é o aumento da altura das construções e não se refere à fusão de áreas urbanas de municípios distintos.",
+  "pt_hash": "3cdf69a3ca706bbf"
+ },
+ {
+  "id": "cbbe0ebe-5b15-5057-9b7c-5ccc79239371",
+  "root": "Brasil",
+  "prompt": "Em 1975, o antigo estado da Guanabara, cuja capital era a cidade do Rio de Janeiro, deixou de existir como unidade da federação. A mudança político-administrativa consistiu",
+  "options": [
+   "na incorporação da Guanabara ao estado de Minas Gerais, que passou a ter saída para o mar",
+   "na divisão da Guanabara em dois novos estados, o Rio de Janeiro e o Espírito Santo",
+   "na transformação da Guanabara em Distrito Federal, após a mudança da capital para Brasília",
+   "na fusão da Guanabara com o antigo estado do Rio de Janeiro, formando o atual estado"
+  ],
+  "correct_index": 3,
+  "explanation": "Em 1975, após decisão tomada em 1974, o estado da Guanabara foi fundido ao estado do Rio de Janeiro, e a cidade do Rio de Janeiro tornou-se capital do estado resultante. A Guanabara nunca foi incorporada a Minas Gerais. O Distrito Federal é Brasília, e a Guanabara foi estado após a mudança da capital em 1960. O Espírito Santo é um estado antigo e distinto, e não resultou de divisão da Guanabara.",
+  "pt_hash": "5b2ab508f43534d7"
+ },
+ {
+  "id": "ce11bc90-6def-5162-358e-a90204566dee",
+  "root": "Brasil",
+  "prompt": "Em um ano, uma cidade de 200.000 habitantes registrou 2.600 nascimentos e 1.800 óbitos, além de 400 imigrantes e 400 emigrantes. Qual foi a taxa de crescimento vegetativo, em porcentagem da população?",
+  "options": [
+   "0,200%",
+   "0,004%",
+   "0,600%",
+   "0,400%"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Crescimento vegetativo = nascimentos − óbitos (a migração não entra) = 2.600 − 1.800 = 800; taxa = 800/200.000 = 0,400%. O valor correto é 0,400%. Os demais valores vêm de erros comuns de raciocínio: 0,004% resulta de quem informou a fração, sem multiplicar por 100; 0,200% resulta de quem descontou os emigrantes do saldo vegetativo; 0,600% resulta de quem somou os imigrantes ao saldo de nascimentos e óbitos. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "4e7bffe3c4a3107e"
+ },
+ {
+  "id": "ce269d0a-4b52-5119-75a6-6e15e9b4a96e",
+  "root": "Brasil",
+  "prompt": "O Cerrado é conhecido como 'berço das águas' no Brasil. Essa expressão se justifica porque o bioma",
+  "options": [
+   "abriga nascentes de grandes bacias, como as dos rios São Francisco, Tocantins-Araguaia e Paraná",
+   "concentra os maiores volumes de chuva do país, superando qualquer outro bioma brasileiro e sul-americano, ao longo de todo o ano",
+   "possui rios exclusivamente intermitentes, que enchem uma vez por década",
+   "abrange somente áreas litorâneas, onde os rios desembocam diretamente no mar"
+  ],
+  "correct_index": 0,
+  "explanation": "No Cerrado, em áreas de planalto, nascem rios que alimentam grandes bacias, daí a importância hídrica. A maior pluviosidade do país está na Amazônia; os rios do Cerrado são em geral perenes; e o bioma se estende pelo interior do Brasil Central, não só pelo litoral.",
+  "pt_hash": "5fa0e32ea8b53d1b"
+ },
+ {
+  "id": "cf798acc-1a78-8a14-644b-d4f546187bb2",
+  "root": "Brasil",
+  "prompt": "Até a década de 1970, a maior parte da indústria brasileira localizava-se em São Paulo e em seu entorno. Entre os fatores que explicam essa concentração, destaca-se",
+  "options": [
+   "a presença de mercado consumidor, infraestrutura, mão de obra e capitais acumulados com o café",
+   "a existência de incentivos fiscais federais exclusivos para São Paulo, criados para essa finalidade",
+   "a abundância de petróleo e gás no interior paulista, que baratearam a energia para todas as fábricas",
+   "a proximidade da fronteira com a Argentina, que permitiu importar matérias-primas sem tributos"
+  ],
+  "correct_index": 0,
+  "explanation": "A industrialização paulista foi favorecida pelo capital do café, pela rede de ferrovias e portos, pelo grande mercado urbano e pela imigração, que ofereceu mão de obra. As reservas importantes de petróleo estão no litoral do Sudeste e em campos marítimos, e não no interior paulista, e foram exploradas depois. São Paulo não faz fronteira com a Argentina. Os incentivos fiscais regionais foram criados para outras áreas, como o Nordeste e a Amazônia.",
+  "pt_hash": "722de6d966f22d71"
+ },
+ {
+  "id": "d1c62362-ab74-6392-5211-dfa02104d3dd",
+  "root": "Brasil",
+  "prompt": "Em um ano, uma cidade de 500.000 habitantes registrou 5.500 nascimentos e 3.500 óbitos, além de 500 imigrantes e 2.000 emigrantes. Qual foi a taxa de crescimento vegetativo, em porcentagem da população?",
+  "options": [
+   "0,700%",
+   "0,400%",
+   "4,000%",
+   "1,200%"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Crescimento vegetativo = nascimentos − óbitos (a migração não entra) = 5.500 − 3.500 = 2.000; taxa = 2.000/500.000 = 0,400%. O valor correto é 0,400%. Os demais valores vêm de erros comuns de raciocínio: 1,200% resulta de quem somou nascimentos e imigrantes, sem descontar os óbitos; 0,700% resulta de quem usou apenas os óbitos (taxa de mortalidade); 4,000% resulta de quem usou a base de 1.000 (‰) mas apresentou como porcentagem. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "6c39c269f328ca28"
+ },
+ {
+  "id": "d4f595f7-bda9-e5fe-a5af-79e993dcff8f",
+  "root": "Brasil",
+  "prompt": "Dois municípios vizinhos formam uma microrregião: o primeiro tem 306.000 habitantes em 600 km² e o segundo, 585.000 habitantes em 900 km². Qual é a densidade demográfica da microrregião, em hab/km²?",
+  "options": [
+   "297 hab/km²",
+   "510 hab/km²",
+   "594 hab/km²",
+   "650 hab/km²"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: População total = 306.000 + 585.000 = 891.000; área total = 600 + 900 = 1.500 km²; densidade = 891.000/1.500 = 594,00 hab/km². O valor correto é 594 hab/km². Os demais valores vêm de erros comuns de raciocínio: 297 hab/km² resulta de quem dividiu a densidade por 2 (número de municípios); 510 hab/km² resulta de quem usou a densidade da primeira área, ignorando a segunda; 650 hab/km² resulta de quem usou a densidade da segunda área, ignorando a primeira. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "6365a0b413df062f"
+ },
+ {
+  "id": "d65afd5b-d8d4-6ed7-f686-5b4f3da4cf25",
+  "root": "Brasil",
+  "prompt": "Considere fusos horários de 15° de longitude por hora. Para a transmissão ao vivo de um jogo, a cidade A está sobre o meridiano 30° O e a cidade B sobre o meridiano 90° O (L = leste, O = oeste). Quando são 05h em A, que horas são em B (formato de 24 horas, sem considerar a data)?",
+  "options": [
+   "21h",
+   "01h",
+   "17h",
+   "09h"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Δλ = -60° → -4 h (a leste adianta, a oeste atrasa). 05h -4 h = 01h. O valor correto é 01h. Os demais valores vêm de erros comuns de raciocínio: 09h resulta de quem aplicou o sentido contrário (somou onde deveria subtrair, leste/oeste trocados); 21h resulta de quem somou os módulos das longitudes, embora as duas cidades estejam no mesmo hemisfério (o correto é subtrair); 17h resulta de quem tratou a diferença de longitude em graus como se fosse em horas (somou Δλ direto, módulo 24). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "eb76868e2632bda6"
+ },
+ {
+  "id": "d6941d91-004d-bec8-7e57-0772821e430a",
+  "root": "Brasil",
+  "prompt": "Dois municípios vizinhos formam uma microrregião: o primeiro tem 30.000 habitantes em 300 km² e o segundo, 612.000 habitantes em 900 km². Qual é a densidade demográfica da microrregião, em hab/km²?",
+  "options": [
+   "1.070 hab/km²",
+   "535 hab/km²",
+   "100 hab/km²",
+   "390 hab/km²"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: População total = 30.000 + 612.000 = 642.000; área total = 300 + 900 = 1.200 km²; densidade = 642.000/1.200 = 535,00 hab/km². O valor correto é 535 hab/km². Os demais valores vêm de erros comuns de raciocínio: 390 hab/km² resulta de quem calculou a média simples das duas densidades; 100 hab/km² resulta de quem usou a densidade da primeira área, ignorando a segunda; 1.070 hab/km² resulta de quem dividiu a população total pela diferença entre as áreas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "bf3075f25bc24bbc"
+ },
+ {
+  "id": "d76871d9-9bfe-cb00-1848-4f839166feae",
+  "root": "Brasil",
+  "prompt": "Em um mapa na escala 1:250.000, duas cidades distam 6 cm. Qual é a distância real entre elas, em km?",
+  "options": [
+   "150 km",
+   "2,50 km",
+   "0,15 km",
+   "15 km"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Distância real = 6 cm × 250.000 = 1.500.000 cm = 15 km (1 km = 100.000 cm). O valor correto é 15 km. Os demais valores vêm de erros comuns de raciocínio: 2,50 km resulta de quem converteu apenas a escala em km, sem multiplicar pela medida; 0,15 km resulta de quem dividiu por 10.000.000, tratando 1 km como 10^7 cm; 150 km resulta de quem dividiu por 10.000, tratando 1 km como 10.000 cm. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "b09eb9ed76515e1a"
+ },
+ {
+  "id": "dc476c9b-7b8d-ed9b-92da-d3b0352383a2",
+  "root": "Brasil",
+  "prompt": "Dois municípios vizinhos formam uma microrregião: o primeiro tem 270.000 habitantes em 600 km² e o segundo, 576.000 habitantes em 2.400 km². Qual é a densidade demográfica da microrregião, em hab/km²?",
+  "options": [
+   "240 hab/km²",
+   "282 hab/km²",
+   "345 hab/km²",
+   "141 hab/km²"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: População total = 270.000 + 576.000 = 846.000; área total = 600 + 2.400 = 3.000 km²; densidade = 846.000/3.000 = 282,00 hab/km². O valor correto é 282 hab/km². Os demais valores vêm de erros comuns de raciocínio: 240 hab/km² resulta de quem usou a densidade da segunda área, ignorando a primeira; 141 hab/km² resulta de quem dividiu a densidade por 2 (número de municípios); 345 hab/km² resulta de quem calculou a média simples das duas densidades. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "bcd463f5a535190f"
+ },
+ {
+  "id": "df4fb22a-408b-4791-fb97-e9825e9eb280",
+  "root": "Brasil",
+  "prompt": "'As ruas de duas cidades vizinhas já não têm separação visível: o limite entre elas é só uma placa. Moradores de uma trabalham na outra e usam o mesmo transporte diariamente.' (texto elaborado para esta questão)\nO processo geográfico descrito é a",
+  "options": [
+   "gentrificação rural, expulsão de moradores do campo para áreas urbanas distantes",
+   "industrialização tardia, passagem de uma economia agrária para a fabril",
+   "conurbação, fusão da malha urbana de cidades contíguas, com forte integração funcional",
+   "desertificação, perda gradual de solo fértil por manejo inadequado e uso intensivo de irrigação"
+  ],
+  "correct_index": 2,
+  "explanation": "Conurbação é a união física de áreas urbanas de municípios vizinhos, com deslocamentos pendulares e serviços integrados, comum em regiões metropolitanas. Desertificação é processo ambiental; gentrificação envolve valorização de áreas urbanas e substituição de moradores, não campo; e industrialização tardia trata do perfil econômico, não da junção de cidades.",
+  "pt_hash": "adec1a89a37dd721"
+ },
+ {
+  "id": "e08fe928-0433-358a-a664-641e8447a27e",
+  "root": "Brasil",
+  "prompt": "Dois municípios vizinhos formam uma microrregião: o primeiro tem 153.000 habitantes em 300 km² e o segundo, 9.000 habitantes em 450 km². Qual é a densidade demográfica da microrregião, em hab/km²?",
+  "options": [
+   "216 hab/km²",
+   "360 hab/km²",
+   "1.080 hab/km²",
+   "530 hab/km²"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: População total = 153.000 + 9.000 = 162.000; área total = 300 + 450 = 750 km²; densidade = 162.000/750 = 216,00 hab/km². O valor correto é 216 hab/km². Os demais valores vêm de erros comuns de raciocínio: 360 hab/km² resulta de quem dividiu a população total apenas pela maior área; 1.080 hab/km² resulta de quem dividiu a população total pela diferença entre as áreas; 530 hab/km² resulta de quem somou as densidades dos dois municípios. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "139595d3fd8f133a"
+ },
+ {
+  "id": "e7fdb028-ec45-98d1-a112-6acbb6b4b8d6",
+  "root": "Brasil",
+  "prompt": "Dois municípios vizinhos formam uma microrregião: o primeiro tem 372.000 habitantes em 600 km² e o segundo, 468.000 habitantes em 900 km². Qual é a densidade demográfica da microrregião, em hab/km²?",
+  "options": [
+   "933 hab/km²",
+   "2.800 hab/km²",
+   "620 hab/km²",
+   "560 hab/km²"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: População total = 372.000 + 468.000 = 840.000; área total = 600 + 900 = 1.500 km²; densidade = 840.000/1.500 = 560,00 hab/km². O valor correto é 560 hab/km². Os demais valores vêm de erros comuns de raciocínio: 620 hab/km² resulta de quem usou a densidade da primeira área, ignorando a segunda; 2.800 hab/km² resulta de quem dividiu a população total pela diferença entre as áreas; 933 hab/km² resulta de quem dividiu a população total apenas pela maior área. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "f410e8cc89757c58"
+ },
+ {
+  "id": "ee89a23a-4e00-b97a-c4bc-bf557ca4c79d",
+  "root": "Brasil",
+  "prompt": "Dois portos distam 7,50 km em linha reta. Em um mapa na escala 1:50.000, qual será a distância entre eles, em cm?",
+  "options": [
+   "15 cm",
+   "38,10 cm",
+   "9,32 cm",
+   "0,07 cm"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: 7,50 km = 750.000 cm; distância no mapa = 750.000/50.000 = 15 cm. O valor correto é 15 cm. Os demais valores vêm de erros comuns de raciocínio: 9,32 cm resulta de quem tratou os km como milhas (÷ 1,609) antes de aplicar a escala; 0,07 cm resulta de quem inverteu a razão (dividiu 1 pelo resultado); 38,10 cm resulta de quem expressou o resultado como se estivesse em polegadas (× 2,54). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "9d404fa2829bd970"
+ },
+ {
+  "id": "f04b82fe-9609-d8ef-7d82-eda4bcbaf8a5",
+  "root": "Brasil",
+  "prompt": "Uma distância real de 300 km está representada por 15 cm em um mapa. Qual é o denominador N da escala 1:N desse mapa?",
+  "options": [
+   "20.000",
+   "20.000.000",
+   "2.000.000",
+   "20"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: 300 km = 30.000.000 cm; escala = 15 : 30.000.000 = 1 : 2.000.000. O valor correto é 2.000.000. Os demais valores vêm de erros comuns de raciocínio: 20.000 resulta de quem converteu km em cm multiplicando por 1.000; 20 resulta de quem dividiu os km pelos cm do mapa, sem converter unidades; 20.000.000 resulta de quem converteu km em cm multiplicando por 1.000.000. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "a0120b3fe1c9aaf6"
+ },
+ {
+  "id": "f2b2f5a5-4028-319d-814d-7b768e716678",
+  "root": "Brasil",
+  "prompt": "Dois municípios vizinhos formam uma microrregião: o primeiro tem 396.000 habitantes em 600 km² e o segundo, 1.128.000 habitantes em 2.400 km². Qual é a densidade demográfica da microrregião, em hab/km²?",
+  "options": [
+   "660 hab/km²",
+   "470 hab/km²",
+   "508 hab/km²",
+   "1.130 hab/km²"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: População total = 396.000 + 1.128.000 = 1.524.000; área total = 600 + 2.400 = 3.000 km²; densidade = 1.524.000/3.000 = 508,00 hab/km². O valor correto é 508 hab/km². Os demais valores vêm de erros comuns de raciocínio: 470 hab/km² resulta de quem usou a densidade da segunda área, ignorando a primeira; 660 hab/km² resulta de quem usou a densidade da primeira área, ignorando a segunda; 1.130 hab/km² resulta de quem somou as densidades dos dois municípios. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "26e13a7731bb33f0"
+ },
+ {
+  "id": "f47a410a-5fc9-ff79-45e8-ba25adc1e055",
+  "root": "Brasil",
+  "prompt": "Em um mapa na escala 1:2.000.000, uma reserva ambiental ocupa 20 cm². Qual é a área real da reserva, em km²? (1 km² = 10¹⁰ cm²)",
+  "options": [
+   "800.000 km²",
+   "8.000 km²",
+   "80.000 km²",
+   "400 km²"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Escalas de área variam com o quadrado: 20·2.000.000² cm² = 80.000.000.000.000 cm² = 8.000 km². O valor correto é 8.000 km². Os demais valores vêm de erros comuns de raciocínio: 400 km² resulta de quem multiplicou a área pela escala (sem elevar ao quadrado) e converteu cm em km (÷ 100.000); 80.000 km² resulta de quem usou 1 km² = 10^9 cm² por engano; 800.000 km² resulta de quem usou 1 km² = 100.000.000 cm² por engano. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "292db3e84213b754"
+ },
+ {
+  "id": "f48a8378-14be-8a73-3899-41524ff84e9e",
+  "root": "Brasil",
+  "prompt": "Dois municípios vizinhos formam uma microrregião: o primeiro tem 696.000 habitantes em 2.400 km² e o segundo, 156.000 habitantes em 600 km². Qual é a densidade demográfica da microrregião, em hab/km²?",
+  "options": [
+   "142 hab/km²",
+   "260 hab/km²",
+   "284 hab/km²",
+   "275 hab/km²"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: População total = 696.000 + 156.000 = 852.000; área total = 2.400 + 600 = 3.000 km²; densidade = 852.000/3.000 = 284,00 hab/km². O valor correto é 284 hab/km². Os demais valores vêm de erros comuns de raciocínio: 142 hab/km² resulta de quem dividiu a densidade por 2 (número de municípios); 260 hab/km² resulta de quem usou a densidade da segunda área, ignorando a primeira; 275 hab/km² resulta de quem calculou a média simples das duas densidades. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "65792a1875ff6989"
+ },
+ {
+  "id": "f7407856-0011-8786-c240-ccd9dd1f4d4a",
+  "root": "Brasil",
+  "prompt": "Em estuários de regiões tropicais, a vegetação lamacenta tolera água salobra e solo pouco oxigenado, apresentando raízes aéreas que ajudam na respiração. Essa formação é o",
+  "options": [
+   "cerradão, formação florestal densa que ocorre sobre solos ácidos e bem drenados do planalto",
+   "restinga arbórea, mata que cresce sobre solos arenosos de dunas distantes das áreas estuarinas",
+   "campo de altitude, formação de gramíneas que cobre topos de serras com clima frio e úmido",
+   "manguezal, ambiente de transição que serve de berçário para peixes, crustáceos e moluscos"
+  ],
+  "correct_index": 3,
+  "explanation": "O manguezal ocorre em foz de rios e baías, com solo salobro e sem oxigênio, e suas raízes aéreas permitem a troca de gases. É criadouro de várias espécies marinhas. O cerradão está no interior e em solos bem drenados. O campo de altitude ocorre em serras frias. A restinga cresce em solos arenosos do litoral, sem o regime de marés dentro dos estuários que caracteriza o mangue.",
+  "pt_hash": "ce075745631cec7e"
+ },
+ {
+  "id": "fab3a533-b0bc-ffae-f74e-b7338995f28c",
+  "root": "Brasil",
+  "prompt": "Em um ano, uma cidade de 500.000 habitantes registrou 11.000 nascimentos e 3.500 óbitos, além de 500 imigrantes e 1.000 emigrantes. Qual foi a taxa de crescimento vegetativo, em porcentagem da população?",
+  "options": [
+   "1,400%",
+   "1,500%",
+   "0,015%",
+   "150,000%"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Crescimento vegetativo = nascimentos − óbitos (a migração não entra) = 11.000 − 3.500 = 7.500; taxa = 7.500/500.000 = 1,500%. O valor correto é 1,500%. Os demais valores vêm de erros comuns de raciocínio: 1,400% resulta de quem incluiu o saldo migratório (calculou o crescimento total); 0,015% resulta de quem informou a fração, sem multiplicar por 100; 150,000% resulta de quem usou a base de 10 mil em vez de 100. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "64ab89fd8b2534cf"
+ },
+ {
+  "id": "1b01f119-d055-d13d-3b95-70fc6b02cfdf",
+  "root": "Cinema e audiovisual",
+  "prompt": "A chamada Retomada do cinema brasileiro ocorreu a partir de meados dos anos 1990. O que ajuda a explicar esse movimento?",
+  "options": [
+   "A chegada do cinema sonoro, que levou à formação de estúdios e a uma indústria nacional estável",
+   "O surgimento da televisão, que levou o público de volta às salas e baratearia a produção de longas-metragens",
+   "A criação da Embrafilme pelo regime militar, que centralizou todo o financiamento estatal na década de 1990",
+   "Leis de incentivo fiscal, como a do Audiovisual, que reativaram a produção após o fim da Embrafilme"
+  ],
+  "correct_index": 3,
+  "explanation": "Depois da extinção da Embrafilme, em 1990, a produção quase parou; leis de incentivo fiscal, como a do Audiovisual, de 1993, ajudaram a reativá-la na Retomada. A Embrafilme foi criada em 1969, não na década de 1990. A televisão e o cinema sonoro estão ligados a outros momentos históricos, não ao contexto desse período.",
+  "pt_hash": "d13c569504c3a542"
+ },
+ {
+  "id": "20720be1-ddfd-4c81-192d-1f4905f808b4",
+  "root": "Cinema e audiovisual",
+  "prompt": "Em um filme, ouve-se uma trilha orquestral durante uma cena de suspense, mas os personagens parecem não escutá-la. Como se classifica esse som?",
+  "options": [
+   "Diegético, pois vem de uma fonte visível dentro da cena, como um rádio ligado no cenário",
+   "Ruído ambiente, pois reproduz sons naturais do local, como vento, passos e portas batendo",
+   "Silêncio absoluto, pois a ausência de ruído é o único recurso sonoro usado durante a cena",
+   "Extradiegético, pois está fora do mundo da história e se dirige apenas ao espectador"
+  ],
+  "correct_index": 3,
+  "explanation": "O som extradiegético não pertence ao espaço da narrativa: só o público o ouve, como a trilha musical que reforça o suspense. O som diegético tem fonte no mundo ficcional, como um rádio. A cena não está em silêncio, e a orquestra não é ruído ambiente, que seria o som natural do local.",
+  "pt_hash": "525befb3f21c1dd2"
+ },
+ {
+  "id": "253dcf8c-e497-c8ce-8aad-c71788ca90d7",
+  "root": "Cinema e audiovisual",
+  "prompt": "O Gabinete do Dr. Caligari, de 1920, é um marco do expressionismo alemão no cinema. Qual característica visual o identifica?",
+  "options": [
+   "Locações reais em ruas movimentadas, com atores não profissionais e iluminação natural",
+   "Cenários distorcidos e contrastes fortes de luz e sombra, que traduzem estados mentais perturbados",
+   "Cenários realistas e discretos, filmados em plano aberto para reproduzir o cotidiano da cidade",
+   "Cores vibrantes e coreografias musicais em estúdio, com ênfase em números de dança coletiva"
+  ],
+  "correct_index": 1,
+  "explanation": "O expressionismo alemão usa cenários distorcidos, ângulos agudos e forte contraste de luz e sombra para externar angústia e loucura. Locações reais com atores amadores marcam o neorrealismo italiano. O realismo discreto é oposto à estética expressionista, e os musicais coloridos pertencem a outra tradição, hollywoodiana.",
+  "pt_hash": "033c03e28b0ec16b"
+ },
+ {
+  "id": "65a5f903-21a9-5b9e-6fa8-31e6f2f7d2f6",
+  "root": "Cinema e audiovisual",
+  "prompt": "Um filme alterna cenas de um sequestro com as de policiais correndo para o local, mostrando ações simultâneas em lugares diferentes. Que recurso de montagem é esse?",
+  "options": [
+   "Montagem paralela, que alterna cenas de ações simultâneas em lugares diferentes para criar tensão",
+   "Câmera lenta, que dilata o tempo de um gesto para destacar a beleza do movimento filmado",
+   "Plano-sequência, que registra a ação em uma única tomada contínua, sem cortes, acompanhando os personagens",
+   "Fusão de imagens, que sobrepõe duas cenas para indicar sonho ou memória de um personagem"
+  ],
+  "correct_index": 0,
+  "explanation": "A montagem paralela corta entre ações simultâneas em espaços distintos, comum em perseguições e resgates, para aumentar a tensão. O plano-sequência não tem cortes, a fusão sobrepõe imagens para indicar passagem de tempo ou lembrança, e a câmera lenta altera a velocidade do movimento, sem alternar locais.",
+  "pt_hash": "1b7ba50de99a1be1"
+ },
+ {
+  "id": "70c714fb-5da7-be22-4f7c-59084de9ff03",
+  "root": "Cinema e audiovisual",
+  "prompt": "Em um filme, a câmera é posicionada acima de um personagem, apontada para baixo, e o mostra pequeno no meio de uma multidão. Que enquadramento é esse e o que ele costuma sugerir?",
+  "options": [
+   "Plano-sequência, que registra uma ação contínua sem cortes, preservando a duração real da cena do início ao fim",
+   "Plano detalhe, que isola uma pequena parte do objeto ou do rosto para destacar um dado mínimo e carregado de sentido",
+   "Contra-plongée, que tende a engrandecer o personagem, conferindo-lhe poder e imponência diante do espectador",
+   "Plongée, que tende a transmitir fragilidade, inferioridade ou isolamento do personagem diante do ambiente"
+  ],
+  "correct_index": 3,
+  "explanation": "Câmera alta, apontada para baixo, é a plongée, que costuma rebaixar visualmente o personagem e sugerir fragilidade ou isolamento. A contra-plongée, com a câmera abaixo do personagem, produz o efeito inverso, de grandiosidade. O plano detalhe define-se pelo tamanho do recorte, e não pelo ângulo, e mostra uma parte mínima do objeto. O plano-sequência define-se pela ausência de cortes, e não pela altura da câmera, de modo que não descreve o ângulo apontado no enunciado.",
+  "pt_hash": "d63075e081d28e10"
+ },
+ {
+  "id": "962f1765-1140-736f-0f5a-35f21260bcd2",
+  "root": "Cinema e audiovisual",
+  "prompt": "Em 1965, Glauber Rocha escreveu a Eztetyka da Fome. Qual é a ideia central desse manifesto?",
+  "options": [
+   "Eliminar o roteiro em favor do improviso completo, para substituir qualquer decisão do diretor pela do elenco",
+   "Transformar a precariedade técnica e a miséria em linguagem própria, recusando imitar o cinema industrial estrangeiro",
+   "Retratar o sertão de modo pitoresco e harmonioso, para que o público estrangeiro o visse como lugar de paz",
+   "Superar a precariedade importando equipamentos e técnicas de estúdios estrangeiros, para atingir o padrão internacional"
+  ],
+  "correct_index": 1,
+  "explanation": "No manifesto, Glauber defende que a fome latino-americana deve ser assumida como tema e como forma, com estética de violência e carência, e não escondida por imitação do cinema industrial. Importar o padrão internacional seria o contrário. A visão pitoresca do sertão suavizaria a denúncia. Eliminar o roteiro não é o tema do texto.",
+  "pt_hash": "74476c20d78961b2"
+ },
+ {
+  "id": "96e615f0-9857-d41d-2edc-35d5af00e9c7",
+  "root": "Cinema e audiovisual",
+  "prompt": "No cinema, o enquadramento que mostra apenas o rosto de um personagem, destacando suas emoções, é chamado de",
+  "options": [
+   "plano-sequência",
+   "plano americano",
+   "close-up (primeiríssimo plano)",
+   "plano geral"
+  ],
+  "correct_index": 2,
+  "explanation": "Gabarito D: close-up enquadra o rosto, enfatizando expressões. Por que as demais estão erradas: A) mostra o ambiente amplo. B) enquadra o personagem da cabeça aos joelhos. C) refere-se à duração, sem corte.",
+  "pt_hash": "9717b48a104f745d"
+ },
+ {
+  "id": "a4d46894-dff2-dac3-cbd8-29dbd5fc318c",
+  "root": "Cinema e audiovisual",
+  "prompt": "Na linguagem do cinema, o close-up (primeiríssimo plano) mostra o rosto ou um detalhe de perto. Qual é um efeito comum desse plano?",
+  "options": [
+   "Destacar emoções e detalhes importantes, aproximando o espectador do personagem",
+   "Apresentar a ação de longe, para dar ideia da escala geral de uma multidão em movimento",
+   "Mostrar a paisagem inteira, situando a cena num espaço amplo e distante do personagem",
+   "Esconder o rosto dos atores, de modo que a cena dependa só da fala e dos ruídos"
+  ],
+  "correct_index": 0,
+  "explanation": "O close-up aproxima a câmera de um rosto ou objeto, enfatizando expressões e detalhes narrativos. Mostrar paisagem inteira e multidões em escala geral são funções do plano geral ou panorâmico. O close faz o contrário de esconder o rosto: valoriza justamente a expressão.",
+  "pt_hash": "e70a299e90849695"
+ },
+ {
+  "id": "da230138-e8ca-6fa6-1b82-5b1546729bbd",
+  "root": "Cinema e audiovisual",
+  "prompt": "Em 1895, os irmãos Lumière realizaram em Paris uma das primeiras sessões públicas de cinema. O que marcou esse momento histórico?",
+  "options": [
+   "A criação da televisão, que transmitia ao vivo imagens para casas de toda a capital francesa",
+   "A exibição pública e paga de filmes curtos, projetados por um aparelho chamado cinematógrafo",
+   "A fundação de Hollywood, onde passaram a ser produzidos longas-metragens em escala industrial",
+   "A estreia do primeiro filme falado e colorido, com atores famosos do teatro francês da época"
+  ],
+  "correct_index": 1,
+  "explanation": "Os Lumière projetaram filmes curtos, mudos e em preto e branco, como a saída dos operários da fábrica, usando o cinematógrafo, em sessão paga. O cinema falado só se consolidou nos anos 1920 e a cor veio depois. A televisão é outra tecnologia, e Hollywood surgiu nos Estados Unidos nos anos 1910.",
+  "pt_hash": "309f866c0f61639e"
+ },
+ {
+  "id": "ea5c1597-a3b6-0fce-6061-3d6fe8d0710d",
+  "root": "Cinema e audiovisual",
+  "prompt": "O neorrealismo italiano, com títulos como Ladrões de Bicicletas, surgiu após a Segunda Guerra Mundial. Qual é uma de suas marcas?",
+  "options": [
+   "Histórias de gente comum filmadas em locações reais, com poucos recursos e atores não profissionais",
+   "Filmes de vanguarda que rompem a narrativa, com montagem fragmentada e imagens oníricas sem enredo linear",
+   "Produções de estúdio, com elenco de astros e roteiros de aventura voltados ao entretenimento de massa",
+   "Dramas urbanos rodados em cenários de estúdio, com elenco consagrado e trilha sonora orquestral"
+  ],
+  "correct_index": 0,
+  "explanation": "O neorrealismo italiano filmou em locações reais, com orçamentos modestos, atores não profissionais e personagens do povo, mostrando a pobreza e o desemprego do pós-guerra (Ladrões de Bicicletas é de 1948). A produção de estúdio com astros e roteiro de aventura é o modelo industrial que o movimento recusava; o drama de estúdio com elenco consagrado mantém o artifício que ele rejeitava; e o cinema de vanguarda fragmentado e onírico segue outra proposta, centrada na ruptura da narrativa e não no retrato do cotidiano.",
+  "pt_hash": "c126aca110f49df1"
+ },
+ {
+  "id": "ef285436-6e39-b9c7-0597-722b7953871d",
+  "root": "Cinema e audiovisual",
+  "prompt": "Nos anos 1960, um movimento propunha filmes baratos, autorais e voltados para a realidade social do país, sintetizado na ideia de uma câmera na mão e uma ideia na cabeça. Qual era ele?",
+  "options": [
+   "Chanchada, com comédias musicais populares feitas por estúdios e inspiradas no carnaval e no rádio",
+   "Cinema Novo, que tinha Glauber Rocha entre seus nomes e queria um cinema crítico e de baixo custo",
+   "Retomada, com produções incentivadas por leis fiscais na década de 1990 e financiadas por empresas",
+   "Cinema industrial da Vera Cruz, que buscava reproduzir o padrão técnico dos grandes estúdios"
+  ],
+  "correct_index": 1,
+  "explanation": "O Cinema Novo, com nomes como Glauber Rocha, propunha filmes de baixo custo e de crítica social, com a ideia de uma câmera na mão e uma ideia na cabeça. A chanchada é anterior e popular. A Vera Cruz queria imitar o padrão industrial de Hollywood. A Retomada é dos anos 1990, depois do período descrito.",
+  "pt_hash": "8593d674635ab9a4"
+ },
+ {
+  "id": "fa558742-6991-6634-92aa-e97434ed5ce6",
+  "root": "Cinema e audiovisual",
+  "prompt": "Entre os anos 1930 e 1950, o cinema brasileiro produziu muitas chanchadas, filmes de grande sucesso popular. Que características definem esse gênero?",
+  "options": [
+   "Filmes de estúdio com produção luxuosa, inspirados em modelos de Hollywood, de tom sério, que evitavam o humor e a música popular",
+   "Melodramas de época adaptados da literatura, com atuação contida e ênfase na fidelidade ao texto original e na elegância visual",
+   "Comédias populares com números musicais, paródias de filmes estrangeiros e humor ligado ao cotidiano e ao Carnaval",
+   "Dramas históricos de grande orçamento sobre a independência, com cenários grandiosos e atuação solene, voltados à elite urbana"
+  ],
+  "correct_index": 2,
+  "explanation": "As chanchadas eram comédias populares, com números musicais, paródias e muito humor ligado ao cotidiano e ao Carnaval, que atraíam grandes plateias. Filmes de estúdio luxuosos, sérios e sem música popular descrevem uma proposta oposta, de inspiração hollywoodiana. Melodramas de época fiéis à literatura valorizam a seriedade e o texto, não a paródia e o humor. Dramas históricos solenes e de grande orçamento não correspondem à produção barata e popular das chanchadas.",
+  "pt_hash": "edea4e5e3b7dd06e"
+ },
+ {
+  "id": "02f66b5c-1960-576e-c789-b0a7979db5ba",
+  "root": "Citologia",
+  "prompt": "Na síndrome de Kartagener, os cílios das vias respiratórias e a cauda dos espermatozoides não se movimentam, e os pacientes têm infecções respiratórias repetidas e infertilidade masculina. Qual estrutura celular está alterada?",
+  "options": [
+   "Os microtúbulos do axonema, em arranjo 9+2 e com dineína, que movimentam cílios e flagelos.",
+   "Os filamentos de actina do córtex celular, que formam o anel contrátil e a base dos cílios e flagelos.",
+   "Os filamentos intermediários de queratina, que sustentam a célula e movimentam cílios e flagelos.",
+   "As mitocôndrias, que fornecem o ATP e são as estruturas responsáveis pelo batimento de cílios e flagelos."
+  ],
+  "correct_index": 0,
+  "explanation": "Cílios e flagelos eucarióticos têm axonema com nove pares de microtúbulos periféricos e dois centrais; a dineína desliza os microtúbulos e gera o movimento. Defeitos nessas proteínas deixam os cílios imóveis, o que compromete a depuração do muco e a mobilidade do espermatozoide. A actina forma o anel contrátil na divisão, mas não o axonema. Filamentos intermediários dão sustentação mecânica. As mitocôndrias fornecem ATP, mas a falha aqui é do aparato motor.",
+  "pt_hash": "8265df080c259c01"
+ },
+ {
+  "id": "0fba4aed-228e-0a40-f9e6-7781c38cca1e",
+  "root": "Citologia",
+  "prompt": "Uma célula somática tem 32 cromossomos. Quantos cromossomos tem cada gameta formado por meiose?",
+  "options": [
+   "64",
+   "8",
+   "32",
+   "16"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Meiose reduz à metade: 32/2 = 16. O valor correto é 16. Os demais valores vêm de erros comuns de raciocínio: 32 resulta de quem manteve o número da célula somática; 8 resulta de quem dividiu o número haploide por 2 novamente; 64 resulta de quem dobrou o número da célula somática. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "f8be32329dd35c7d"
+ },
+ {
+  "id": "153e226f-1aa0-5eb6-3907-f8ae9a651715",
+  "root": "Citologia",
+  "prompt": "Quantos gametas são produzidos, ao todo, por 5 células germinativas masculinas que completam a meiose (espermatogênese)?",
+  "options": [
+   "25",
+   "10",
+   "5",
+   "20"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Cada célula produz 4 espermatozoides: 4·5 = 20. O valor correto é 20. Os demais valores vêm de erros comuns de raciocínio: 10 resulta de quem considerou 2 gametas por célula (apenas a meiose I); 5 resulta de quem considerou 1 gameta por célula; 25 resulta de quem elevou o número de células ao quadrado. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "b505991055506401"
+ },
+ {
+  "id": "15eed267-1bb0-a716-8330-0892cb085d18",
+  "root": "Citologia",
+  "prompt": "Uma cultura de células com mitocôndrias funcionais consome 1.500 moléculas de glicose; 60% delas passam por respiração aeróbia completa (saldo de 32 ATP por glicose, já incluindo a glicólise) e as demais por fermentação (saldo de 2 ATP por glicose). Quantas moléculas de ATP são produzidas no total?",
+  "options": [
+   "30.000",
+   "31.800",
+   "48.000",
+   "28.800"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: Aeróbias: 900·32 = 28800 ATP; fermentação: 600·2 = 1200 ATP; total = 30000 ATP. O valor correto é 30.000. Os demais valores vêm de erros comuns de raciocínio: 48.000 resulta de quem supôs que toda a glicose foi oxidada aerobiamente; 28.800 resulta de quem desconsiderou o ATP da fermentação; 31.800 resulta de quem contou a glicólise duas vezes na parte aeróbia (32 + 2 por glicose). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "635a80c52206fb68"
+ },
+ {
+  "id": "298a58c4-a76b-8ee8-7be9-345445693f02",
+  "root": "Citologia",
+  "prompt": "Um macrófago, ao encontrar uma bactéria inteira no tecido, emite projeções da membrana que a envolvem e a internalizam em uma vesícula. Esse processo, que gasta ATP, é denominado:",
+  "options": [
+   "pinocitose, em que a célula engloba apenas gotículas minúsculas de líquido, sem emitir projeções",
+   "fagocitose, após a qual a vesícula se funde a lisossomos que digerem a bactéria",
+   "difusão facilitada, em que proteínas carreadoras levam a bactéria através da membrana a favor do gradiente",
+   "exocitose, em que vesículas do citoplasma se fundem à membrana e liberam o conteúdo no meio extracelular"
+  ],
+  "correct_index": 1,
+  "explanation": "Na fagocitose, pseudópodes envolvem partículas grandes, como bactérias, que são internalizadas em fagossomos e digeridas pela fusão com lisossomos. A pinocitose capta líquido e solutos por pequenas invaginações, sem pseudópodes. A exocitose tem sentido oposto, de dentro para fora. Uma bactéria é grande demais para atravessar a membrana por proteínas carreadoras, e a difusão facilitada, passiva, não envolve vesículas nem gasto de ATP.",
+  "pt_hash": "9bbb487ec66951e4"
+ },
+ {
+  "id": "3e2387d9-8fe9-a9c8-3562-f3a8d4237701",
+  "root": "Citologia",
+  "prompt": "Para montar um cariótipo, laboratórios tratam culturas de linfócitos com colchicina, que impede a formação do fuso mitótico. Por que as células ficam em condições ideais para a análise dos cromossomos?",
+  "options": [
+   "Sem o fuso, as cromátides-irmãs não se separam e as células permanecem em metáfase, com os cromossomos condensados e visíveis.",
+   "Sem o fuso, a carioteca não se desfaz e as células ficam em prófase, com os cromossomos dispersos dentro do núcleo.",
+   "Sem o fuso, o DNA não se duplica, e as células ficam em G1, com cromossomos de uma só cromátide e bem espaçados.",
+   "Sem o fuso, o núcleo se divide sem a divisão do citoplasma, e as células ficam em telófase, com os cromossomos descondensados."
+  ],
+  "correct_index": 0,
+  "explanation": "O fuso de microtúbulos leva os cromossomos à placa equatorial e separa as cromátides-irmãs; bloqueado, as células ficam retidas em metáfase, estágio em que os cromossomos estão no máximo de condensação, o que permite contá-los e analisar sua forma. Em telófase, os cromossomos já estariam descondensando. O bloqueio do fuso não impede a duplicação do DNA, que ocorre na fase S. Em G1 e prófase tardia, os cromossomos não estão condensados e alinhados.",
+  "pt_hash": "d1bc1c4e74031bd9"
+ },
+ {
+  "id": "3ffe0da3-fca0-7c29-ce98-b61fc3c268c3",
+  "root": "Citologia",
+  "prompt": "A proteína p53 detecta danos no DNA e interrompe o ciclo celular para reparo ou desencadeia a morte celular programada. Em muitos tumores, o gene da p53 está mutado e inativo. Qual consequência explica a ligação entre essa mutação e o câncer?",
+  "options": [
+   "As células ficam presas em G1 por tempo indeterminado, e o acúmulo dessas células forma a massa tumoral sem que haja divisão.",
+   "Células com DNA danificado passam a se dividir por meiose, o que reduz o número de cromossomos e favorece o crescimento do tumor.",
+   "Células com DNA danificado ultrapassam o ponto de checagem e continuam a se dividir, acumulando mutações.",
+   "As células perdem a capacidade de replicar o DNA e se dividem sem fase S, o que gera células sem núcleo que formam o tumor."
+  ],
+  "correct_index": 2,
+  "explanation": "A p53 é um supressor de tumor que funciona como ponto de checagem; sem ela, células com lesões no DNA não são paradas nem eliminadas, e continuam a proliferar e a acumular mutações. A meiose é restrita às células germinativas e não ocorre em tumores somáticos. A fase S continua ocorrendo, pois o tumor cresce por replicação de DNA e mitoses. Detenção em G1 é o efeito normal da p53, o oposto do que acontece nos tumores.",
+  "pt_hash": "212918dccde7de44"
+ },
+ {
+  "id": "428c5c67-7dae-52d6-b6c5-58f94e275949",
+  "root": "Citologia",
+  "prompt": "Hemácias humanas são colocadas em água destilada e, após alguns minutos, observam-se células rompidas. Por que isso ocorre?",
+  "options": [
+   "A água destilada é hipertônica em relação ao citoplasma; por osmose, a água sai da célula, o citoplasma se concentra e a membrana se rompe por ressecamento.",
+   "A água destilada ativa a bomba de sódio e potássio, que bombeia íons para dentro da célula até que ela inche e se rompa.",
+   "A água destilada é hipotônica em relação ao citoplasma; por osmose, a água entra na célula, que não tem parede e, por isso, estoura (hemólise).",
+   "Solutos do citoplasma saem por difusão simples até igualar as concentrações, e a perda de proteínas desfaz a bicamada da membrana."
+  ],
+  "correct_index": 2,
+  "explanation": "A água destilada não tem solutos, e o citoplasma da hemácia tem; a água atravessa a membrana em direção ao meio mais concentrado, isto é, para dentro da célula, que se enche e rompe por não ter parede celular. Se a água saísse, a célula murcharia (crenação), e não romperia. Solutos como proteínas não atravessam a membrana por difusão simples. A bomba de sódio e potássio não é ativada pela água destilada nem aumenta o volume celular dessa forma.",
+  "pt_hash": "8e9fa57b91282f04"
+ },
+ {
+  "id": "4f1dc1b3-d16f-d64e-555f-88250da7e034",
+  "root": "Citologia",
+  "prompt": "Uma célula do pâncreas produz uma enzima digestiva que será exportada. Qual sequência descreve corretamente o percurso dessa proteína?",
+  "options": [
+   "Síntese no retículo liso, modificação no núcleo e liberação por endocitose em vesículas revestidas.",
+   "Síntese no complexo golgiense, transporte pelo retículo rugoso e liberação por transporte ativo mediado por bombas.",
+   "Síntese em ribossomos do retículo rugoso, vesículas até o complexo golgiense, onde é modificada, e exocitose.",
+   "Síntese em ribossomos livres no citosol, armazenamento em lisossomos e liberação por difusão através da membrana."
+  ],
+  "correct_index": 2,
+  "explanation": "Proteínas de secreção são sintetizadas por ribossomos ligados ao retículo rugoso, entram em sua luz, seguem em vesículas ao complexo golgiense para modificação e empacotamento e são liberadas por exocitose. Ribossomos livres produzem proteínas de uso interno. Lisossomos contêm hidrolases, e não armazenam secreção. A proteína é grande demais para difundir pela membrana. O retículo liso não sintetiza proteínas, e o núcleo não as modifica.",
+  "pt_hash": "899b9a11b3e697fa"
+ },
+ {
+  "id": "4f816522-1041-66b4-51c4-16dcb2ed9f9c",
+  "root": "Citologia",
+  "prompt": "Na doença de Tay-Sachs, uma enzima lisossômica é deficiente, e lipídios se acumulam no interior dos neurônios, comprometendo sua função. Qual é a ligação entre a falha da enzima e o acúmulo?",
+  "options": [
+   "Os lisossomos armazenam lipídios para uso posterior; sem a enzima, os lipídios não podem ser liberados e se acumulam.",
+   "Os lisossomos sintetizam lipídios para a membrana; sem a enzima, falta matéria-prima, e os lipídios se acumulam no citosol.",
+   "Os lisossomos produzem ATP para o transporte de lipídios; sem a enzima, falta energia para exportá-los da célula.",
+   "Os lisossomos digerem moléculas por hidrolases; sem uma delas, o substrato não é degradado e se acumula na célula."
+  ],
+  "correct_index": 3,
+  "explanation": "Os lisossomos reúnem hidrolases ácidas que degradam lipídios, carboidratos, proteínas e ácidos nucleicos; a deficiência de uma dessas enzimas impede a quebra de seu substrato, que se acumula e prejudica o neurônio. A síntese de lipídios ocorre no retículo liso. O ATP é produzido principalmente nas mitocôndrias. A função dos lisossomos é digerir, e não armazenar substâncias para uso posterior.",
+  "pt_hash": "d3db8e7f1628f3e2"
+ },
+ {
+  "id": "5426ff63-36b4-bf7f-9a05-8207d28ee7dd",
+  "root": "Citologia",
+  "prompt": "Uma célula somática tem 24 cromossomos. Quantos cromossomos tem cada gameta formado por meiose?",
+  "options": [
+   "6",
+   "24",
+   "48",
+   "12"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Meiose reduz à metade: 24/2 = 12. O valor correto é 12. Os demais valores vêm de erros comuns de raciocínio: 24 resulta de quem manteve o número da célula somática; 6 resulta de quem dividiu o número haploide por 2 novamente; 48 resulta de quem dobrou o número da célula somática. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "e0e75a0cec25f3da"
+ },
+ {
+  "id": "61f24036-df4e-8ea2-a106-518835d38d51",
+  "root": "Citologia",
+  "prompt": "Na meiose, a redução do número de cromossomos de 2n para n é consequência de um evento específico. Em qual etapa ocorre essa redução e por quê?",
+  "options": [
+   "Na anáfase I, quando os cromossomos homólogos são separados e migram para polos opostos, ficando cada célula-filha com um de cada par.",
+   "Na prófase I, quando o pareamento e o crossing-over dos homólogos eliminam um dos membros de cada par antes da primeira divisão celular.",
+   "Na anáfase II, quando as cromátides-irmãs se separam, de modo que cada célula-filha recebe metade das cromátides existentes na célula inicial.",
+   "Na metáfase II, quando os cromossomos se alinham em fila única na placa equatorial, o que impede a distribuição de um par completo."
+  ],
+  "correct_index": 0,
+  "explanation": "A redução cromossômica ocorre na meiose I: na anáfase I os homólogos de cada par se separam, e cada célula-filha recebe apenas um cromossomo de cada par (n cromossomos, ainda duplicados). A anáfase II separa cromátides-irmãs, como numa mitose, e não reduz a ploidia. A prófase I promove pareamento e crossing-over, que geram variabilidade, mas nenhum cromossomo é eliminado. A metáfase II apenas alinha cromossomos na placa equatorial, sem alterar o número de cromossomos por célula.",
+  "pt_hash": "fafc3afdc345f9cb"
+ },
+ {
+  "id": "68217d6a-52af-6d47-7888-1d46b09a3d42",
+  "root": "Citologia",
+  "prompt": "Uma célula somática tem 46 cromossomos. Quantos cromossomos tem cada gameta formado por meiose?",
+  "options": [
+   "46",
+   "24",
+   "23",
+   "92"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Meiose reduz à metade: 46/2 = 23. O valor correto é 23. Os demais valores vêm de erros comuns de raciocínio: 46 resulta de quem manteve o número da célula somática; 24 resulta de quem dividiu o número haploide por 2 novamente; 92 resulta de quem dobrou o número da célula somática. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "277c531acf4adcd8"
+ },
+ {
+  "id": "70b039f2-20d3-7896-25ec-dc1e76dd54c5",
+  "root": "Citologia",
+  "prompt": "A bomba de sódio e potássio mantém a concentração de Na⁺ maior fora e de K⁺ maior dentro da maioria das células animais. Qual alternativa descreve corretamente seu funcionamento?",
+  "options": [
+   "Proteína transmembrana que, com gasto de ATP, transporta Na⁺ para fora e K⁺ para dentro da célula, contra seus gradientes de concentração.",
+   "Região da bicamada de fosfolipídios que, por diferença de solubilidade, permite a passagem dos dois íons sem a participação de proteínas.",
+   "Canal aberto que, sem gasto de energia, deixa Na⁺ e K⁺ atravessarem a membrana a favor de seus gradientes até igualar as concentrações.",
+   "Proteína carreadora que transporta Na⁺ para dentro e K⁺ para fora, a favor dos gradientes, por difusão facilitada e sem gasto de ATP."
+  ],
+  "correct_index": 0,
+  "explanation": "A bomba é um transporte ativo: usa a energia do ATP para levar três Na⁺ para fora e dois K⁺ para dentro, contra os gradientes, o que mantém as diferenças iônicas essenciais ao potencial de membrana. Canais abertos e difusão facilitada são passivos, pois movem íons a favor dos gradientes e tendem a igualar as concentrações, o oposto do observado. Íons carregados não atravessam a região hidrofóbica da bicamada, e dependem de proteínas.",
+  "pt_hash": "2ec16817600ee4e4"
+ },
+ {
+  "id": "7c6ce117-e2e2-18e0-d4a8-e1d714f79142",
+  "root": "Citologia",
+  "prompt": "Um atleta de resistência treina por meses e, depois, exames de uma biópsia de seus músculos mostram aumento no número de uma organela. Qual organela é essa e qual a função que justifica o aumento?",
+  "options": [
+   "Lisossomo, que digere substâncias dentro da célula e fornece a maior parte da energia necessária à contração",
+   "Complexo golgiense, que empacota proteínas e libera a energia necessária à contração muscular",
+   "Mitocôndria, que realiza a respiração aeróbia e produz o ATP usado na contração",
+   "Ribossomo, que sintetiza proteínas e fornece a maior parte do ATP usado na contração muscular"
+  ],
+  "correct_index": 2,
+  "explanation": "Treino de resistência exige produção contínua de ATP, e a mitocôndria é a organela da respiração aeróbia, onde o oxigênio é usado para extrair muita energia da glicose e dos ácidos graxos. Por isso músculos treinados têm mais mitocôndrias. Os lisossomos realizam digestão intracelular, não produzem ATP. O complexo golgiense modifica e secreta proteínas. Os ribossomos sintetizam proteínas e não são especializados em fornecer energia.",
+  "pt_hash": "a535f251b127cfb5"
+ },
+ {
+  "id": "803b14a1-cb5c-422c-f457-1b90b1368b1b",
+  "root": "Citologia",
+  "prompt": "Uma célula somática humana (2n = 46) completou o período S da interfase e entrou em prófase da mitose. Nesse momento, considerando que cada cromossomo já foi duplicado, qual é o número total de cromátides presentes na célula?",
+  "options": [
+   "46 cromátides, pois o número de cromossomos não muda na prófase.",
+   "184 cromátides, pois a duplicação do DNA ocorre duas vezes na prófase.",
+   "23 cromátides, pois a divisão reduz o número pela metade desde a prófase.",
+   "92 cromátides, pois cada um dos 46 cromossomos tem duas cromátides-irmãs."
+  ],
+  "correct_index": 3,
+  "explanation": "Na fase S ocorre a replicação do DNA: cada um dos 46 cromossomos passa a ter duas cromátides-irmãs unidas pelo centrômero, totalizando 92 cromátides, embora o número de cromossomos continue sendo 46. A alternativa de 46 cromátides confunde cromossomo com cromátide e ignora a duplicação. A de 23 descreve o número haploide, que só aparece após a meiose, e não na prófase mitótica. A de 184 supõe duas duplicações, mas o DNA é replicado uma única vez por ciclo, na fase S.",
+  "pt_hash": "0ce326e55be8e4cc"
+ },
+ {
+  "id": "973715c8-b4cb-4078-d714-f1aede4a022a",
+  "root": "Citologia",
+  "prompt": "Quantos gametas são produzidos, ao todo, por 3 células germinativas masculinas que completam a meiose (espermatogênese)?",
+  "options": [
+   "12",
+   "6",
+   "3",
+   "9"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: Cada célula produz 4 espermatozoides: 4·3 = 12. O valor correto é 12. Os demais valores vêm de erros comuns de raciocínio: 6 resulta de quem considerou 2 gametas por célula (apenas a meiose I); 3 resulta de quem considerou 1 gameta por célula; 9 resulta de quem elevou o número de células ao quadrado. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "7d8d647bdc374172"
+ },
+ {
+  "id": "9fe7813d-6416-963f-85ca-95666588cc67",
+  "root": "Citologia",
+  "prompt": "A teoria da endossimbiose propõe que mitocôndrias e cloroplastos se originaram de procariotos englobados por células ancestrais. Qual conjunto de características das mitocôndrias é usado como evidência dessa teoria?",
+  "options": [
+   "Dupla membrana, DNA circular próprio e ribossomos semelhantes aos bacterianos, com divisão por fissão.",
+   "Parede celular de peptidoglicano e núcleo delimitado por carioteca, como ocorre nas bactérias atuais.",
+   "Ausência de material genético, mas capacidade de produzir ATP por fotossíntese na membrana interna.",
+   "Membrana única, DNA linear associado a histonas e ribossomos de tamanho idêntico aos do citosol eucarioto."
+  ],
+  "correct_index": 0,
+  "explanation": "As mitocôndrias têm dupla membrana (a interna seria a do procarioto original), DNA circular sem histonas, ribossomos menores, parecidos com os bacterianos, e se multiplicam por fissão, o que sustenta a origem simbiótica. Membrana única, DNA linear com histonas e ribossomos iguais aos do citosol indicariam origem no próprio eucarioto. As mitocôndrias não têm parede nem núcleo. Elas têm DNA próprio e produzem ATP por respiração, e não por fotossíntese.",
+  "pt_hash": "fb458cbb2581da57"
+ },
+ {
+  "id": "a1e499e8-9f18-65f7-e49e-ae338360ef7c",
+  "root": "Citologia",
+  "prompt": "Uma célula somática de uma espécie tem 2n = 12 cromossomos. Ao final da meiose I (telófase I), cada célula-filha tem quantas cromátides?",
+  "options": [
+   "6",
+   "24",
+   "12",
+   "3"
+  ],
+  "correct_index": 2,
+  "explanation": "Na meiose I, os cromossomos homólogos se separam, e cada célula-filha fica com n = 6 cromossomos, ainda duplicados, cada um com duas cromátides: 6 × 2 = 12 cromátides. O valor de 6 conta só os cromossomos, e não as cromátides. O de 24 corresponde ao total da célula antes da divisão, após a duplicação do DNA. O de 3 seria o número de cromossomos de um gameta de uma espécie com 2n = 6.",
+  "pt_hash": "4f8601922e18f35a"
+ },
+ {
+  "id": "ab5ba4bf-b57c-568e-2d7f-353fe270470d",
+  "root": "Citologia",
+  "prompt": "Um tecido muscular consome 1.150 moléculas de glicose; 50% delas passam por respiração aeróbia completa (saldo de 32 ATP por glicose, já incluindo a glicólise) e as demais por fermentação (saldo de 2 ATP por glicose). Quantas moléculas de ATP são produzidas no total?",
+  "options": [
+   "36.800",
+   "20.700",
+   "18.400",
+   "19.550"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Aeróbias: 575·32 = 18400 ATP; fermentação: 575·2 = 1150 ATP; total = 19550 ATP. O valor correto é 19.550. Os demais valores vêm de erros comuns de raciocínio: 36.800 resulta de quem supôs que toda a glicose foi oxidada aerobiamente; 18.400 resulta de quem desconsiderou o ATP da fermentação; 20.700 resulta de quem contou a glicólise duas vezes na parte aeróbia (32 + 2 por glicose). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "9fe311cfe4a2b75d"
+ },
+ {
+  "id": "b2a16ec5-5be6-f3a4-5c59-202dee128a20",
+  "root": "Citologia",
+  "prompt": "Dois irmãos, filhos dos mesmos pais, são diferentes entre si em várias características, embora cada um tenha recebido metade do material genético de cada genitor. Qual evento da meiose contribui diretamente para essa variabilidade, além da segregação independente dos cromossomos?",
+  "options": [
+   "O crossing-over na prófase I, em que cromátides de cromossomos homólogos trocam segmentos",
+   "A duplicação do DNA na interfase, que produz cópias com combinações novas de alelos",
+   "A citocinese ao fim da meiose, que distribui o citoplasma e altera a sequência de genes",
+   "A separação das cromátides-irmãs na anáfase II, que gera combinações novas de alelos"
+  ],
+  "correct_index": 0,
+  "explanation": "O crossing-over (permutação) ocorre na prófase I, quando cromátides de cromossomos homólogos trocam segmentos, gerando gametas com combinações novas de alelos, o que soma à segregação independente na anáfase I. A duplicação do DNA acontece na interfase e mantém a informação idêntica. A separação das cromátides-irmãs na anáfase II não cria combinações novas, pois elas são idênticas. A citocinese apenas divide o citoplasma e não altera o genótipo.",
+  "pt_hash": "dc2c9163e437c55c"
+ },
+ {
+  "id": "b4b84f58-ea44-d1d2-5c24-11f9fa565157",
+  "root": "Citologia",
+  "prompt": "Uma célula sofre 5 divisões mitóticas sucessivas. Quantas células-filhas existem ao final?",
+  "options": [
+   "25",
+   "32",
+   "16",
+   "10"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: 2^5 = 32. O valor correto é 32. Os demais valores vêm de erros comuns de raciocínio: 10 resulta de quem multiplicou o número de divisões por 2 em vez de elevar 2 à potência; 25 resulta de quem elevou o número de divisões ao quadrado; 16 resulta de quem contou uma divisão a menos. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "7b57a05d0927c82e"
+ },
+ {
+  "id": "c2bf3bde-e8a7-cfb2-56bd-2a33b41868e4",
+  "root": "Citologia",
+  "prompt": "Uma célula somática tem 40 cromossomos. Quantos cromossomos tem cada gameta formado por meiose?",
+  "options": [
+   "20",
+   "40",
+   "10",
+   "80"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: Meiose reduz à metade: 40/2 = 20. O valor correto é 20. Os demais valores vêm de erros comuns de raciocínio: 40 resulta de quem manteve o número da célula somática; 10 resulta de quem dividiu o número haploide por 2 novamente; 80 resulta de quem dobrou o número da célula somática. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "608c4f8b14afff75"
+ },
+ {
+  "id": "c41130ee-ae50-a152-cdd6-6ec7e4f8269e",
+  "root": "Citologia",
+  "prompt": "Em hepatócitos de pessoas que consomem álcool ou certos medicamentos por longo período, observa-se proliferação de uma organela de membranas tubulares, sem ribossomos. Qual organela é essa e qual função explica o fenômeno?",
+  "options": [
+   "Lisossomo, que contém enzimas hidrolíticas para a digestão intracelular de partículas.",
+   "Retículo endoplasmático rugoso, que sintetiza proteínas para secreção e as encaminha ao complexo golgiense.",
+   "Retículo endoplasmático liso, que abriga enzimas de desintoxicação de substâncias como álcool e fármacos.",
+   "Complexo golgiense, que modifica e empacota proteínas em vesículas para a secreção."
+  ],
+  "correct_index": 2,
+  "explanation": "O retículo liso, sem ribossomos, sintetiza lipídios e contém enzimas que modificam e inativam toxinas, e por isso prolifera em hepatócitos expostos de forma contínua a álcool e fármacos. O retículo rugoso tem ribossomos aderidos e se relaciona à síntese de proteínas. O complexo golgiense é formado por cisternas achatadas e atua no processamento e na secreção. Lisossomos são vesículas com hidrolases, e não organelas de membranas tubulares.",
+  "pt_hash": "a20f43b4244e2840"
+ },
+ {
+  "id": "c7390399-cb1c-d92c-7646-07b467c6b8cf",
+  "root": "Citologia",
+  "prompt": "Uma célula somática tem 16 cromossomos. Quantos cromossomos tem cada gameta formado por meiose?",
+  "options": [
+   "32",
+   "4",
+   "16",
+   "8"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Meiose reduz à metade: 16/2 = 8. O valor correto é 8. Os demais valores vêm de erros comuns de raciocínio: 16 resulta de quem manteve o número da célula somática; 4 resulta de quem dividiu o número haploide por 2 novamente; 32 resulta de quem dobrou o número da célula somática. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "2348c3c7a4761620"
+ },
+ {
+  "id": "cd645568-1f7f-1b87-b248-fb65f9cd3e83",
+  "root": "Citologia",
+  "prompt": "Uma colônia de bactérias facultativas consome 1.250 moléculas de glicose; 80% delas passam por respiração aeróbia completa (saldo de 32 ATP por glicose, já incluindo a glicólise) e as demais por fermentação (saldo de 2 ATP por glicose). Quantas moléculas de ATP são produzidas no total?",
+  "options": [
+   "32.500",
+   "40.000",
+   "32.000",
+   "34.500"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: Aeróbias: 1000·32 = 32000 ATP; fermentação: 250·2 = 500 ATP; total = 32500 ATP. O valor correto é 32.500. Os demais valores vêm de erros comuns de raciocínio: 40.000 resulta de quem supôs que toda a glicose foi oxidada aerobiamente; 32.000 resulta de quem desconsiderou o ATP da fermentação; 34.500 resulta de quem contou a glicólise duas vezes na parte aeróbia (32 + 2 por glicose). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "13ec60416afaec84"
+ },
+ {
+  "id": "cdb2c8df-31ab-bc96-d822-36ff0bee8712",
+  "root": "Citologia",
+  "prompt": "Quantos gametas são produzidos, ao todo, por 8 células germinativas masculinas que completam a meiose (espermatogênese)?",
+  "options": [
+   "16",
+   "64",
+   "8",
+   "32"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Cada célula produz 4 espermatozoides: 4·8 = 32. O valor correto é 32. Os demais valores vêm de erros comuns de raciocínio: 16 resulta de quem considerou 2 gametas por célula (apenas a meiose I); 8 resulta de quem considerou 1 gameta por célula; 64 resulta de quem elevou o número de células ao quadrado. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "83b5897d12a21de3"
+ },
+ {
+  "id": "cecbeaf1-d9fb-c128-918f-3552bd48fbcc",
+  "root": "Citologia",
+  "prompt": "Uma célula sofre 3 divisões mitóticas sucessivas. Quantas células-filhas existem ao final?",
+  "options": [
+   "9",
+   "6",
+   "8",
+   "4"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: 2^3 = 8. O valor correto é 8. Os demais valores vêm de erros comuns de raciocínio: 6 resulta de quem multiplicou o número de divisões por 2 em vez de elevar 2 à potência; 9 resulta de quem elevou o número de divisões ao quadrado; 4 resulta de quem contou uma divisão a menos. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "846b6484fe925aee"
+ },
+ {
+  "id": "d2158fd9-f5bc-3e02-f262-fd8dcfa78bc5",
+  "root": "Citologia",
+  "prompt": "Em um experimento, mediu-se a velocidade de entrada de glicose em hemácias em soluções de concentração crescente. Nas concentrações baixas, a velocidade aumentou de modo proporcional; a partir de 10 mmol/L, estabilizou em um valor máximo, mesmo com concentrações maiores. O transporte ocorreu sem consumo de ATP. Qual é a interpretação mais adequada?",
+  "options": [
+   "Difusão facilitada, em que a bicamada de fosfolipídios se torna menos permeável à glicose à medida que a concentração externa aumenta.",
+   "Difusão facilitada, em que as proteínas carreadoras, em número limitado, saturam e a velocidade deixa de crescer.",
+   "Difusão simples, em que a velocidade para de crescer porque, a partir de 10 mmol/L, as concentrações nos dois lados da membrana se igualam.",
+   "Endocitose, em que as vesículas formadas na membrana atingem um limite de tamanho e passam a transportar a mesma quantidade de glicose."
+  ],
+  "correct_index": 1,
+  "explanation": "Quando o transporte depende de proteínas carreadoras, a velocidade atinge um máximo, porque todos os carreadores estão ocupados; como não há gasto de ATP e o movimento é a favor do gradiente, trata-se de difusão facilitada. Na difusão simples, a velocidade cresce em proporção à concentração, sem saturar. A endocitose gasta ATP e transporta volumes de líquido, e não se limita desse modo. A permeabilidade da bicamada à glicose não varia com a concentração, e a saturação vem dos carreadores.",
+  "pt_hash": "f86b425acb4735d1"
+ },
+ {
+  "id": "d5ec8310-1ddf-ee28-0f81-dab126c80671",
+  "root": "Citologia",
+  "prompt": "Em um cloroplasto, o ATP e o NADPH formados na etapa fotoquímica são consumidos na fixação do CO₂ em açúcares. Em qual compartimento da organela ocorre essa fixação?",
+  "options": [
+   "No espaço entre as duas membranas do cloroplasto, rico em prótons acumulados pela cadeia transportadora.",
+   "Nos tilacoides, membranas que contêm clorofila e onde ocorre a síntese de glicose a partir do CO₂.",
+   "Na matriz mitocondrial, que recebe o ATP do cloroplasto e fixa o CO₂ em açúcares.",
+   "No estroma, líquido que envolve os tilacoides e contém as enzimas do ciclo de Calvin."
+  ],
+  "correct_index": 3,
+  "explanation": "A fixação do CO₂ pelo ciclo de Calvin ocorre no estroma, onde estão a rubisco e as outras enzimas; ela usa o ATP e o NADPH gerados nos tilacoides. Os tilacoides abrigam a etapa fotoquímica, com clorofila e cadeia transportadora, e não sintetizam glicose. O gradiente de prótons usado na síntese de ATP se forma entre a luz do tilacoide e o estroma. A mitocôndria não fixa CO₂ em açúcares.",
+  "pt_hash": "fa5c2a64e4bb49b9"
+ },
+ {
+  "id": "d8708e9d-ef63-6180-7797-ca1a35c34b67",
+  "root": "Citologia",
+  "prompt": "A citocinese ocorre de modo diferente em células animais e vegetais. Qual alternativa descreve corretamente essa diferença?",
+  "options": [
+   "Em células animais forma-se uma placa celular, de dentro para fora; em células vegetais há constrição do citoplasma por um anel contrátil.",
+   "Em células animais os centríolos formam o sulco de divisão; em células vegetais a divisão do citoplasma não ocorre.",
+   "Em células animais há constrição por anel contrátil de actina e miosina; nas vegetais forma-se placa celular, origem da nova parede.",
+   "Em células animais a citocinese ocorre antes da mitose; em células vegetais ocorre antes da duplicação dos cromossomos."
+  ],
+  "correct_index": 2,
+  "explanation": "Células animais se dividem por estrangulamento do citoplasma por um anel de filamentos de actina e miosina (clivagem); células vegetais, de parede rígida, depositam vesículas no plano equatorial, que se fundem e formam a placa celular, base da nova parede. A inversão entre os dois modos está errada. A citocinese segue a divisão nuclear, e não a antecede. Centríolos organizam o fuso, e não formam o sulco; células vegetais também dividem o citoplasma.",
+  "pt_hash": "7f1ac393acb53d81"
+ },
+ {
+  "id": "e2ef376f-9a1f-6858-4c6e-b27688e45ae1",
+  "root": "Citologia",
+  "prompt": "Para conservar carne, uma salmoura muito concentrada em sal era usada antigamente. Ao observar ao microscópio uma célula de bactéria ou de tecido imersa em solução salina muito mais concentrada que o seu citoplasma, o que ocorre com essa célula?",
+  "options": [
+   "Não troca água com o meio externo, pois a membrana plasmática é impermeável a água e a solutos",
+   "Perde água por osmose para o meio externo e murcha, pois o meio é hipertônico em relação a ela",
+   "Absorve o sal por transporte ativo até igualar as concentrações e continua com o volume inalterado",
+   "Absorve água do meio por osmose, incha e se rompe, porque o meio externo é hipotônico em relação a ela"
+  ],
+  "correct_index": 1,
+  "explanation": "A solução externa é hipertônica em relação ao citoplasma, então a água sai da célula por osmose, atravessando a membrana plasmática semipermeável, e a célula murcha (plasmólise em células com parede, crenação em células animais). Essa perda de água dificulta a vida dos microrganismos, o que explica a conservação. Entrar água e estourar ocorre em meio hipotônico. Entrada de sal por transporte ativo não explica o efeito dominante. A ausência de movimento só ocorreria se os meios fossem isotônicos.",
+  "pt_hash": "6ca302e757f35df4"
+ },
+ {
+  "id": "e6abcc77-4bbc-598b-198a-3b5ad2b9d21a",
+  "root": "Citologia",
+  "prompt": "A síndrome de Down é, na maioria dos casos, causada pela presença de três cópias do cromossomo 21 (trissomia). Qual evento da meiose pode originar essa condição?",
+  "options": [
+   "A não disjunção dos cromossomos 21, que gera um gameta com 24 cromossomos; a fecundação por um gameta normal origina um zigoto com 47.",
+   "A fusão de dois espermatozoides com um óvulo normal, que gera um zigoto com 69 cromossomos e três cópias de cada cromossomo.",
+   "A não duplicação do cromossomo 21 na interfase, que gera um gameta com 22 cromossomos; a fecundação por um gameta normal origina um zigoto com 45.",
+   "A permuta entre cromátides-irmãs na prófase II, que duplica o cromossomo 21 em um dos gametas e origina um zigoto com 47."
+  ],
+  "correct_index": 0,
+  "explanation": "Na não disjunção, os cromossomos homólogos (meiose I) ou as cromátides-irmãs (meiose II) do par 21 não se separam; um gameta fica com 24 cromossomos e, ao se unir a um gameta normal (23), forma um zigoto com 47 cromossomos e trissomia do 21. A falta de um cromossomo geraria monossomia, e não trissomia. A fusão de dois espermatozoides produziria triploidia (69), distinta da síndrome de Down. A permuta entre cromátides-irmãs não altera o número de cromossomos.",
+  "pt_hash": "1b482872ae8c7e21"
+ },
+ {
+  "id": "e86c4952-f8ae-8141-e974-13983dc3a4d5",
+  "root": "Citologia",
+  "prompt": "Irmãos filhos dos mesmos pais, exceto gêmeos idênticos, costumam diferir em várias características. Quais eventos da formação dos gametas e da fecundação contribuem para essa variabilidade?",
+  "options": [
+   "Duplicação do DNA na interfase, que gera cópias diferentes em cada divisão mitótica, e fusão de gametas de mesma constituição genética.",
+   "Mutações dirigidas que adaptam os gametas ao ambiente do útero e fusão preferencial dos gametas mais semelhantes.",
+   "Crossing-over na prófase I, segregação independente dos cromossomos homólogos e combinação ao acaso dos gametas na fecundação.",
+   "Mitoses sucessivas das células germinativas, que geram gametas distintos entre si, e fecundação por espermatozoides escolhidos pelo óvulo."
+  ],
+  "correct_index": 2,
+  "explanation": "Na meiose I, a permutação entre cromátides homólogas (crossing-over) e a distribuição independente dos homólogos geram gametas geneticamente diferentes, e a fecundação une, ao acaso, um óvulo e um espermatozoide entre milhões de combinações possíveis. A mitose produz células geneticamente idênticas, e a duplicação do DNA é fiel. Os gametas são formados por meiose, e não por mitoses sucessivas. Mutações não são dirigidas ao ambiente do útero, e a fusão dos gametas ocorre ao acaso.",
+  "pt_hash": "15edd83b4d85a777"
+ },
+ {
+  "id": "e8bfb979-3088-b86e-c2d7-ce004f1c4243",
+  "root": "Citologia",
+  "prompt": "Quantos gametas são produzidos, ao todo, por 10 células germinativas masculinas que completam a meiose (espermatogênese)?",
+  "options": [
+   "40",
+   "100",
+   "20",
+   "10"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: Cada célula produz 4 espermatozoides: 4·10 = 40. O valor correto é 40. Os demais valores vêm de erros comuns de raciocínio: 20 resulta de quem considerou 2 gametas por célula (apenas a meiose I); 10 resulta de quem considerou 1 gameta por célula; 100 resulta de quem elevou o número de células ao quadrado. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "05db59e6937b7157"
+ },
+ {
+  "id": "ebe89212-6e75-56c2-4a8d-8703fc43936f",
+  "root": "Citologia",
+  "prompt": "Na membrana plasmática de células animais, o colesterol está intercalado entre os fosfolipídios. Qual é sua principal função nesse local?",
+  "options": [
+   "Formar canais hidrofílicos que permitem a passagem de água e de íons através da bicamada, com abertura regulada pela célula.",
+   "Modular a fluidez da bicamada, reduzindo a mobilidade dos fosfolipídios no calor e evitando seu empacotamento no frio.",
+   "Reconhecer sinais químicos externos, pois suas cadeias de açúcar se ligam a hormônios e a células vizinhas.",
+   "Fornecer energia química à membrana, pois é oxidado pelas proteínas transportadoras durante o transporte ativo de íons."
+  ],
+  "correct_index": 1,
+  "explanation": "O colesterol, anfipático e de estrutura rígida, atua como um tampão de fluidez: restringe o movimento das caudas dos fosfolipídios quando a temperatura é alta e os afasta quando é baixa, evitando que a membrana fique rígida. Ele não é combustível das proteínas transportadoras, cujo gasto é de ATP. Canais para água e íons são proteínas. O reconhecimento por cadeias de açúcar é função do glicocálix, formado por glicoproteínas e glicolipídios.",
+  "pt_hash": "4c33bdde71cfdc32"
+ },
+ {
+  "id": "fe61e189-1af4-5fc2-e5c9-24248d3c8727",
+  "root": "Citologia",
+  "prompt": "Uma célula somática tem 92 cromossomos. Quantos cromossomos tem cada gameta formado por meiose?",
+  "options": [
+   "23",
+   "92",
+   "184",
+   "46"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Meiose reduz à metade: 92/2 = 46. O valor correto é 46. Os demais valores vêm de erros comuns de raciocínio: 92 resulta de quem manteve o número da célula somática; 23 resulta de quem dividiu o número haploide por 2 novamente; 184 resulta de quem dobrou o número da célula somática. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "ca2392fb5587c369"
+ },
+ {
+  "id": "0bc09b09-cd57-9527-a252-f29eb6b8c5ae",
+  "root": "Clássicos da sociologia",
+  "prompt": "Em A ética protestante e o espírito do capitalismo, Max Weber relaciona certas crenças religiosas ao desenvolvimento do capitalismo moderno. Segundo o autor, o ascetismo protestante contribuiu para esse processo porque:",
+  "options": [
+   "determinava que a riqueza fosse distribuída igualmente entre os fiéis, o que criava um mercado interno de consumo",
+   "condenava o trabalho e o comércio, estimulando a vida contemplativa e a doação integral dos bens aos mais pobres",
+   "valorizava o trabalho disciplinado como vocação e a poupança, favorecendo o reinvestimento do capital",
+   "impunha obediência ao Estado absolutista, que financiava a indústria nascente com dinheiro público dos súditos"
+  ],
+  "correct_index": 2,
+  "explanation": "Weber argumenta que a ideia de vocação e a conduta ascética de certas correntes protestantes incentivavam trabalho metódico, vida austera e reinvestimento do ganho, o que tinha afinidade com o espírito do capitalismo. A alternativa que fala em condenar o trabalho inverte o argumento. A que fala em distribuição igualitária não aparece na tese, que trata de disciplina individual. A que cita obediência ao Estado absolutista não é o mecanismo apontado: Weber destaca a mentalidade religiosa, não o financiamento estatal.",
+  "pt_hash": "83030969e8670fe5"
+ },
+ {
+  "id": "0c0f0738-ac1a-7003-396a-3a2ea0c93cef",
+  "root": "Clássicos da sociologia",
+  "prompt": "Émile Durkheim definiu como objeto da Sociologia os fatos sociais. Segundo ele, os fatos sociais são maneiras de agir, pensar e sentir que apresentam as características de:",
+  "options": [
+   "hereditariedade biológica, transmitida geneticamente de pais para filhos sem influência do meio social",
+   "individualidade, espontaneidade e singularidade, pois cada pessoa cria suas próprias regras de conduta",
+   "universalidade absoluta, de modo que seriam idênticas em todas as sociedades de todas as épocas",
+   "exterioridade, coercitividade e generalidade em relação aos indivíduos, que as encontram prontas"
+  ],
+  "correct_index": 3,
+  "explanation": "Para Durkheim, fatos sociais são exteriores ao indivíduo, exercem coerção sobre ele e são gerais em uma sociedade, como a língua e as normas. A ideia de que cada um cria suas regras nega a exterioridade. A hereditariedade biológica confunde o social com o genético, o que Durkheim rejeita. A universalidade absoluta é exagero: a generalidade vale dentro de cada sociedade, e os fatos sociais variam de uma para outra.",
+  "pt_hash": "697a83678bfd7fd4"
+ },
+ {
+  "id": "16ee76b7-c889-d933-015c-2c4eb4ecf8e4",
+  "root": "Clássicos da sociologia",
+  "prompt": "Para Max Weber, a Sociologia estuda a ação social, isto é, a conduta humana a que o agente atribui um sentido e que se orienta pela conduta de outras pessoas. Um indivíduo que escolhe a rota mais rápida para chegar a um compromisso, calculando os meios para atingir seu objetivo, realiza uma ação:",
+  "options": [
+   "racional com relação a valores, na qual se age por convicção ética ou religiosa, sem considerar as consequências",
+   "afetiva, na qual a conduta é determinada por emoções do momento, como raiva, ciúme ou entusiasmo",
+   "tradicional, na qual a conduta é guiada pelo costume arraigado e repetido sem questionamento ao longo do tempo",
+   "racional com relação a fins, na qual os meios são escolhidos com cálculo em função do objetivo pretendido"
+  ],
+  "correct_index": 3,
+  "explanation": "Weber distingue quatro tipos de ação social. Quando alguém calcula meios para atingir um fim, a ação é racional com relação a fins. A ação tradicional vem do hábito e do costume, o que não ocorre na escolha calculada da rota. A afetiva nasce de emoções, e aqui há cálculo, não impulso. A racional com relação a valores segue uma convicção independentemente dos resultados, mas o personagem busca eficiência para atingir seu objetivo.",
+  "pt_hash": "ace90a2c223c9381"
+ },
+ {
+  "id": "31745b3f-b983-2d2b-7478-2b1e285a7e02",
+  "root": "Clássicos da sociologia",
+  "prompt": "Para Marx, no capitalismo o trabalhador vende sua força de trabalho e produz mais valor do que recebe em salário. A parte do valor que fica com o capitalista é chamada de",
+  "options": [
+   "mais-valia",
+   "renda vitalícia",
+   "câmbio fixo",
+   "capital simbólico"
+  ],
+  "correct_index": 0,
+  "explanation": "Mais-valia é o valor excedente criado pelo trabalho além do necessário para pagar o salário, apropriado pelo dono dos meios de produção. Renda vitalícia e câmbio fixo são conceitos de outros contextos, e capital simbólico pertence ao vocabulário de Pierre Bourdieu, não ao de Marx.",
+  "pt_hash": "4efa6ea8d01aeee7"
+ },
+ {
+  "id": "3f36ebea-d74b-70c0-4596-91a8908fbc06",
+  "root": "Clássicos da sociologia",
+  "prompt": "Em O suicídio, Durkheim relaciona os tipos de suicídio ao grau de integração e de regulação social. Uma pessoa que vive isolada, sem vínculos fortes com família, comunidade ou religião, e que tira a própria vida, ilustra, na tipologia durkheimiana, o suicídio:",
+  "options": [
+   "egoísta, associado à baixa integração social e ao enfraquecimento dos laços com o grupo",
+   "fatalista, associado à regulação excessiva, em que o futuro é sufocado por disciplina opressiva",
+   "anômico, associado a crises que desregulam as normas e as expectativas coletivas da sociedade",
+   "altruísta, associado à integração excessiva, em que o indivíduo se sacrifica em nome do grupo"
+  ],
+  "correct_index": 0,
+  "explanation": "Durkheim relaciona os tipos de suicídio à integração e à regulação social. O egoísta decorre de integração fraca, como no isolamento do caso. O altruísta ocorre com integração excessiva, o oposto. O anômico resulta de desregulação em momentos de crise, mas o caso enfatiza isolamento, não crise. O fatalista decorre de regulação excessiva e opressiva, o que também não se relaciona ao isolamento descrito.",
+  "pt_hash": "fa2879cbf376ee87"
+ },
+ {
+  "id": "5b6bac06-c2fb-747b-3cd0-7d810b6505b5",
+  "root": "Clássicos da sociologia",
+  "prompt": "Weber descreve a burocracia como a forma mais racional de administração na dominação legal-racional, mas alerta que a racionalização crescente pode aprisionar os indivíduos na chamada jaula de ferro. Esse alerta se refere ao risco de:",
+  "options": [
+   "a vida social ficar regida por regras impessoais e procedimentos formais, que reduzem a liberdade e o espaço para o sentido",
+   "a propriedade dos meios de produção ser coletivizada, o que eliminaria a concorrência e a iniciativa individual dos trabalhadores",
+   "a sociedade retornar ao costume ancestral como única fonte de autoridade, rejeitando qualquer norma escrita e técnica",
+   "a administração pública passar a ser controlada por um líder carismático, que dispensa as regras para decidir por inspiração própria"
+  ],
+  "correct_index": 0,
+  "explanation": "A imagem da jaula de ferro expressa o temor de Weber de que a racionalização formal, com hierarquia, regras impessoais e cálculo, transforme a vida em rotina regulada que sufoca a liberdade e o sentido. A alternativa do líder carismático descreve outro tipo de dominação, oposto à burocracia. A da coletivização é tese associada ao socialismo, e não a esse alerta de Weber. O retorno ao costume descreve a dominação tradicional, também distinta da racional-legal.",
+  "pt_hash": "32dfb6b12516c6b4"
+ },
+ {
+  "id": "826ac08c-a592-5ee2-189c-bba543c57641",
+  "root": "Clássicos da sociologia",
+  "prompt": "Para Durkheim, fatos sociais são maneiras de agir, pensar e sentir que existem fora das consciências individuais e exercem coerção sobre elas. Um exemplo é",
+  "options": [
+   "um sonho isolado que ocorre apenas a uma pessoa durante uma noite",
+   "o idioma que a pessoa aprende ao nascer e que orienta como ela se comunica",
+   "a opinião passageira que alguém forma sozinho sobre o tempo do dia",
+   "o gosto pessoal de alguém por determinado sabor de sorvete escolhido na hora"
+  ],
+  "correct_index": 1,
+  "explanation": "O idioma preexiste ao indivíduo, é compartilhado e se impõe a ele (exterioridade, generalidade e coercitividade). Os demais exemplos são individuais e variáveis: o gosto pessoal, o sonho e a opinião passageira não são externos nem impostos pela coletividade, logo não caracterizam fatos sociais.",
+  "pt_hash": "3707b4fa91e97cba"
+ },
+ {
+  "id": "87afd2d6-e3aa-9e11-3c38-9137db08dc96",
+  "root": "Clássicos da sociologia",
+  "prompt": "Na obra de Karl Marx, o conceito de mais-valia é central para explicar como funciona a exploração no capitalismo. A mais-valia corresponde:",
+  "options": [
+   "ao valor cobrado pelo Estado em impostos sobre o consumo, que encarece a mercadoria para o comprador final",
+   "ao lucro extra que o comerciante obtém ao vender uma mercadoria por preço superior ao do mercado vizinho, por esperteza",
+   "ao valor produzido pelo trabalhador além do necessário para pagar seu salário, apropriado pelo capitalista",
+   "ao aumento de salário concedido ao trabalhador que ultrapassa as metas de produção estabelecidas pela empresa privada"
+  ],
+  "correct_index": 2,
+  "explanation": "Para Marx, o trabalhador recebe salário equivalente ao valor de sua força de trabalho, mas produz valor maior; a diferença é a mais-valia, apropriada pelo capitalista. O lucro do comerciante por esperteza descreve ganho na circulação, não a exploração na produção. O aumento por metas é um prêmio salarial, não a diferença apropriada pelo patrão. Os impostos sobre o consumo são questão tributária do Estado, sem relação com o conceito.",
+  "pt_hash": "dac2b7a84ef0b3fa"
+ },
+ {
+  "id": "8ee3ccec-9f0f-7aea-8f07-02080c90b57b",
+  "root": "Clássicos da sociologia",
+  "prompt": "Em A Ideologia Alemã, Marx e Engels afirmam que as ideias dominantes em cada época são as ideias da classe dominante. Um exemplo coerente com essa tese é o de uma sociedade em que:",
+  "options": [
+   "os trabalhadores elaboram sozinhos uma visão de mundo oposta à das elites e a impõem a todas as instituições pela força",
+   "a religião é o fundamento das ideias coletivas, e as condições econômicas não interferem na maneira de pensar da população",
+   "a crença de que a desigualdade vem do esforço individual é difundida por instituições ligadas a quem controla a economia",
+   "as ideias circulam com liberdade, e cada indivíduo forma sua opinião independentemente das condições materiais em que vive"
+  ],
+  "correct_index": 2,
+  "explanation": "Para Marx e Engels, a classe que controla os meios de produção material também controla os meios de produção intelectual, e por isso suas ideias tendem a parecer as de toda a sociedade. A alternativa sobre a crença no esforço individual difundida por instituições ligadas a quem controla a economia ilustra a ideologia naturalizando a desigualdade. Supor ideias formadas à parte das condições materiais contraria o materialismo histórico. Atribuir hegemonia ideológica aos trabalhadores inverte a tese. Fazer da religião o fundamento das ideias ignora que, para Marx, a base econômica condiciona a superestrutura.",
+  "pt_hash": "16b260f2065014c6"
+ },
+ {
+  "id": "996e7ed8-5e1c-fe27-8ff4-9a36071c21c0",
+  "root": "Clássicos da sociologia",
+  "prompt": "Em As Formas Elementares da Vida Religiosa, Durkheim analisa a religião de sociedades simples. Qual é sua tese central sobre a função social da religião?",
+  "options": [
+   "Ao separar o sagrado do profano e reunir os fiéis em rituais, a religião reforça a coesão do grupo, e o sagrado exprime a própria sociedade",
+   "A religião é a expressão da miséria real e um protesto contra ela, ópio do povo que anestesia o sofrimento produzido pela exploração",
+   "A religião é uma forma racional de organizar a vida econômica, e a ética protestante teria impulsionado o desenvolvimento do capitalismo moderno",
+   "A religião é um simples erro intelectual, criado por indivíduos isolados para explicar fenômenos naturais, e deve desaparecer com o avanço da ciência"
+  ],
+  "correct_index": 0,
+  "explanation": "Para Durkheim, a religião divide o mundo em sagrado e profano e, por meio de crenças e rituais coletivos, reafirma a coesão do grupo; ao venerar o sagrado, a sociedade venera a si mesma. Tratá-la como mero erro intelectual individual ignora esse papel social, que ele destaca. A leitura da religião como ópio do povo, expressão da miséria e anestesia da exploração, é de Marx. A relação entre ética protestante e capitalismo, como forma racional de organização da vida econômica, é a tese de Weber.",
+  "pt_hash": "0d851cb695b26cd9"
+ },
+ {
+  "id": "c8f67d83-4b12-be5b-56ab-bbb725990ed9",
+  "root": "Clássicos da sociologia",
+  "prompt": "Um empresário recusa uma proposta muito lucrativa por ela exigir práticas que ele considera desonestas, embora isso reduza seus ganhos. Segundo a tipologia de Max Weber, sua ação é principalmente",
+  "options": [
+   "tradicional, guiada pelo costume e pelo hábito arraigado de gerações",
+   "afetiva, guiada por emoção intensa e impulsiva no momento da decisão",
+   "racional com relação a valores, guiada por convicções éticas, independentemente do resultado",
+   "racional com relação a fins, guiada apenas pelo cálculo de lucro maior, sem considerar valores nem tradições"
+  ],
+  "correct_index": 2,
+  "explanation": "Quando alguém age por convicção ética, aceitando perder vantagens, trata-se de ação racional com relação a valores. Se a ação visasse ao lucro, seria racional com relação a fins; se seguisse hábito herdado, seria tradicional; e a afetiva é motivada por impulso emocional, o que o caso, de convicção deliberada, não descreve.",
+  "pt_hash": "aef6f0c31abf2e58"
+ },
+ {
+  "id": "d0bd37f5-61b3-b1ec-e087-1a3cf78f0a9c",
+  "root": "Clássicos da sociologia",
+  "prompt": "Um operário passa a jornada inteira apertando o mesmo parafuso em uma peça cujo destino final desconhece, sem decidir o ritmo nem o modo de trabalhar, e sente que o trabalho é apenas um meio de sobreviver. Essa situação ilustra, em Marx, o conceito de:",
+  "options": [
+   "alienação, pois o trabalhador se torna estranho ao produto e ao processo do seu próprio trabalho",
+   "solidariedade orgânica, pois a especialização das tarefas cria laços de dependência mútua entre os trabalhadores",
+   "anomia, pois a ausência de regras claras no trabalho leva o trabalhador a perder a referência de conduta coletiva",
+   "ação tradicional, pois o trabalhador repete o hábito herdado de gerações anteriores sem refletir sobre o que faz"
+  ],
+  "correct_index": 0,
+  "explanation": "Marx chama de alienação a perda de controle do trabalhador sobre o produto, o processo e o sentido do trabalho no capitalismo, como na tarefa fragmentada descrita. Anomia é conceito de Durkheim e remete à fraqueza das normas, enquanto aqui há regras rígidas. Ação tradicional é categoria de Weber, ligada ao costume, e não à perda do sentido do trabalho. Solidariedade orgânica também é de Durkheim e trata da coesão por interdependência, não da estranheza diante do trabalho.",
+  "pt_hash": "2af6a17ba383b448"
+ },
+ {
+  "id": "f78cfdb0-402e-0186-d9ac-d2be49982205",
+  "root": "Clássicos da sociologia",
+  "prompt": "Em uma pequena comunidade tradicional, todos exercem trabalhos parecidos e partilham as mesmas crenças. Em uma grande metrópole, os indivíduos exercem profissões muito diferentes e dependem uns dos outros. Para Durkheim, a coesão predominante em cada caso é, respectivamente:",
+  "options": [
+   "solidariedade mecânica, baseada na semelhança, e orgânica, baseada na divisão do trabalho",
+   "solidariedade orgânica, baseada na semelhança, e solidariedade mecânica, baseada na divisão do trabalho",
+   "dominação carismática, baseada na lealdade a um líder, e dominação legal, baseada em regras formais",
+   "anomia, baseada na ausência de normas, e consciência coletiva, baseada na rigidez das hierarquias"
+  ],
+  "correct_index": 0,
+  "explanation": "Durkheim chama de solidariedade mecânica a coesão por semelhança, típica de sociedades com pouca divisão do trabalho, e de orgânica a coesão por interdependência entre funções diferentes, típica das sociedades complexas. A alternativa que troca os termos inverte a tese. Anomia é fraqueza das normas e não é forma de coesão. Dominação carismática e legal são tipos weberianos de autoridade, e não os conceitos de Durkheim sobre coesão social.",
+  "pt_hash": "f36cea7f02da2ad4"
+ },
+ {
+  "id": "071d7d3b-7e51-24fb-4f0f-8aabd8ebd978",
+  "root": "Conjuntos",
+  "prompt": "Em um grupo de 120 pessoas, 70 usam o serviço A, 60 usam o B e 50 usam o C. Sabe-se que 30 usam A e B, 20 usam A e C, 25 usam B e C, e 10 usam os três serviços. Quantas pessoas do grupo não usam nenhum dos três?",
+  "options": [
+   "15",
+   "5",
+   "10",
+   "25"
+  ],
+  "correct_index": 1,
+  "explanation": "Pela inclusão-exclusão, |A ∪ B ∪ C| = 70 + 60 + 50 − 30 − 20 − 25 + 10 = 115. Então 120 − 115 = 5 pessoas não usam nenhum serviço. O valor 15 resulta de esquecer de somar de volta os 10 que usam os três, obtendo 105 na união. O valor 25 resulta de subtrair a interseção tripla em vez de somá-la (união igual a 95). O valor 10 é a própria interseção dos três serviços, que nada tem a ver com quem não usa nenhum.",
+  "pt_hash": "29899ce6ff2774af"
+ },
+ {
+  "id": "074bfd37-0e0e-259d-a3be-7f198f7ca179",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 40 estudantes, 29 praticam futebol, 21 praticam vôlei e 15 praticam os dois esportes. Quantos praticam pelo menos um dos dois esportes?",
+  "options": [
+   "35 estudantes",
+   "20 estudantes",
+   "50 estudantes",
+   "5 estudantes"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: n(A ∪ B) = 29 + 21 − 15 = 35. O valor correto é 35 estudantes. Os demais valores vêm de erros comuns de raciocínio: 50 estudantes resulta de quem somou os dois grupos sem descontar a interseção (contou duas vezes quem pratica ambos); 5 estudantes resulta de quem informou os que não praticam nenhum dos esportes; 20 estudantes resulta de quem descontou a interseção duas vezes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "75d8d2c70c49e5ee"
+ },
+ {
+  "id": "0fdc267a-a771-2fd7-de72-5bda53f3cbad",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 61 estudantes, 28 praticam futebol, 26 praticam vôlei e 8 praticam os dois esportes. Quantos praticam pelo menos um dos dois esportes?",
+  "options": [
+   "54 estudantes",
+   "15 estudantes",
+   "38 estudantes",
+   "46 estudantes"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: n(A ∪ B) = 28 + 26 − 8 = 46. O valor correto é 46 estudantes. Os demais valores vêm de erros comuns de raciocínio: 54 estudantes resulta de quem somou os dois grupos sem descontar a interseção (contou duas vezes quem pratica ambos); 15 estudantes resulta de quem informou os que não praticam nenhum dos esportes; 38 estudantes resulta de quem descontou a interseção duas vezes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "21315c330418a634"
+ },
+ {
+  "id": "14b7bacc-b83d-05e3-8643-acdf8a5f0242",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 60 estudantes, 32 praticam futebol, 30 praticam vôlei e 12 praticam os dois esportes. Quantos praticam pelo menos um dos dois esportes?",
+  "options": [
+   "10 estudantes",
+   "38 estudantes",
+   "50 estudantes",
+   "62 estudantes"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: n(A ∪ B) = 32 + 30 − 12 = 50. O valor correto é 50 estudantes. Os demais valores vêm de erros comuns de raciocínio: 62 estudantes resulta de quem somou os dois grupos sem descontar a interseção (contou duas vezes quem pratica ambos); 10 estudantes resulta de quem informou os que não praticam nenhum dos esportes; 38 estudantes resulta de quem descontou a interseção duas vezes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "d53246fc367e6202"
+ },
+ {
+  "id": "172a3715-59aa-d456-af54-69271108029e",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 44 estudantes, 22 praticam futebol, 20 praticam vôlei e 8 praticam os dois esportes. Quantos praticam apenas futebol?",
+  "options": [
+   "14 estudantes",
+   "34 estudantes",
+   "2 estudantes",
+   "22 estudantes"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: Apenas futebol = 22 − 8 = 14. O valor correto é 14 estudantes. Os demais valores vêm de erros comuns de raciocínio: 22 estudantes resulta de quem contou todos os que jogam futebol, inclusive os que praticam os dois; 34 estudantes resulta de quem informou os que praticam pelo menos um esporte; 2 estudantes resulta de quem subtraiu as quantidades dos dois esportes em vez de descontar a interseção. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "a5ecc15a29e6c635"
+ },
+ {
+  "id": "1b3d907e-841f-84fa-c6ee-ea3f4ce39503",
+  "root": "Conjuntos",
+  "prompt": "Quantos subconjuntos possui o conjunto {a, b, c, d}?",
+  "options": [
+   "4",
+   "15",
+   "16",
+   "8"
+  ],
+  "correct_index": 2,
+  "explanation": "Cada elemento pode estar ou não em um subconjunto, então são 2⁴ = 16 subconjuntos, incluindo o vazio e o próprio conjunto. O valor 8 usa 2³, descartando um elemento. O valor 15 desconta o conjunto vazio, que também é subconjunto. O valor 4 é o número de elementos, e não a quantidade de subconjuntos.",
+  "pt_hash": "dc44dc41a93ae612"
+ },
+ {
+  "id": "1f944895-8485-2d71-acb8-ee343dcf70fb",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 56 estudantes, 29 praticam futebol, 27 praticam vôlei e 15 praticam os dois esportes. Quantos não praticam nenhum dos dois esportes?",
+  "options": [
+   "15 estudantes",
+   "0 estudantes",
+   "41 estudantes",
+   "27 estudantes"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: Nenhum = 56 − (29 + 27 − 15) = 15. O valor correto é 15 estudantes. Os demais valores vêm de erros comuns de raciocínio: 0 estudantes resulta de quem descontou os dois grupos do total sem devolver a interseção, contada duas vezes; 41 estudantes resulta de quem informou os que praticam pelo menos um esporte; 27 estudantes resulta de quem descontou apenas os que jogam futebol. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "ac556270664006d7"
+ },
+ {
+  "id": "2244e0fe-3d55-1491-a914-3b37cffc457f",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 31 estudantes, 20 praticam futebol, 16 praticam vôlei e 10 praticam os dois esportes. Quantos praticam pelo menos um dos dois esportes?",
+  "options": [
+   "16 estudantes",
+   "5 estudantes",
+   "26 estudantes",
+   "36 estudantes"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: n(A ∪ B) = 20 + 16 − 10 = 26. O valor correto é 26 estudantes. Os demais valores vêm de erros comuns de raciocínio: 36 estudantes resulta de quem somou os dois grupos sem descontar a interseção (contou duas vezes quem pratica ambos); 5 estudantes resulta de quem informou os que não praticam nenhum dos esportes; 16 estudantes resulta de quem descontou a interseção duas vezes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "c20fb673aa352a3b"
+ },
+ {
+  "id": "22a3dd09-1c02-65bc-05c8-36f92744b358",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 57 estudantes, 24 praticam futebol, 28 praticam vôlei e 10 praticam os dois esportes. Quantos praticam pelo menos um dos dois esportes?",
+  "options": [
+   "42 estudantes",
+   "15 estudantes",
+   "32 estudantes",
+   "52 estudantes"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: n(A ∪ B) = 24 + 28 − 10 = 42. O valor correto é 42 estudantes. Os demais valores vêm de erros comuns de raciocínio: 52 estudantes resulta de quem somou os dois grupos sem descontar a interseção (contou duas vezes quem pratica ambos); 15 estudantes resulta de quem informou os que não praticam nenhum dos esportes; 32 estudantes resulta de quem descontou a interseção duas vezes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "a93d3bb59d962eaa"
+ }
+]

@@ -25,3 +25,12 @@
 - Termos sem glossário (ex.: Wilson/Lowi) traduzidos por equivalente corrente; ampliar glossário por área a cada lote.
 - Validação automática não pega erro de sentido; revisor independente é obrigatório.
 - Prioridade sugerida a seguir: Direito/Contabilidade/Admin pública restantes, depois matérias de maior uso; Português/línguas -> nao_traduzir.
+
+## Rodada 2 (01/12/2026): lotes L002-L007, com explicações
+- Carregados L002 a L007 (600 questões, ENEM: Álgebra/África, Análise combinatória, Brasil/Botânica/Antiguidade, Citologia/sociologia/cinema, Conjuntos/Corpo humano/Ecologia, Ecologia/Eletricidade). Prompt, alternativas E explicação (pt da exportação de 01/12, depois da reescrita; hash no log).
+- Total em question_translations: 3.309 en / 3.309 es de 10.501 questões = 31,5% em cada idioma. Restam 7.192. Explicações en/es presentes em 3.209 (as 2.609 antigas + 100 de L001 sem explicação traduzida: L001 está só com prompt/options, explicação pendente).
+- Pendências de atualização (NÃO sobrescritas): explicações en/es das 2.609 traduções antigas cujas pt foram reescritas; passada futura via comparação de hash. L001 (100) também sem explicação.
+- nao_traduzir: CSV criado (vazio): os lotes ENEM não continham itens cujo objeto seja a língua. Raízes de Português/línguas (Interpretação de texto, Concordância e regência, Gêneros textuais, Vocabulário em contexto, Gramática, Ortografia, Sintaxe, Semântica, Expressões idiomáticas, Redação) ainda não exportadas: serão marcadas nao_traduzir.
+- Defeitos do pt original encontrados (não corrigidos, traduções fiéis): explicações citando letras de alternativas embaralhadas (L004 item tombamento "Gabarito A"; L005 close-up "Gabarito D"; L006 ids 3bd94a60, 789fdb4d, ebe616f5, f189bc8a, f50dc22c, 5d602af0 "n(D)+n(A)"); L003 ARARA "letra B"; raiz "África" com conteúdo da América do Sul (L002); Manaus "sobre o Equador" (L004). Recomenda-se corrigir pt e depois atualizar en/es.
+- Validador agora aceita separador de milhar equivalente (5 040 = 5.040 = 5,040).
+- Custo de processo observado: ~2 tradutores + 1 revisor por lote de 100 (~5 min em paralelo). Revisor corrigiu 0-16 itens/idioma por lote (sobretudo es: "x y y", artigos, calques).

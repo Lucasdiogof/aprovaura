@@ -1,0 +1,1402 @@
+[
+ {
+  "id": "2c11a637-c086-873c-a224-f9722e54b579",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 58 estudantes, 25 praticam futebol, 33 praticam vôlei e 15 praticam os dois esportes. Quantos praticam pelo menos um dos dois esportes?",
+  "options": [
+   "28 estudantes",
+   "15 estudantes",
+   "58 estudantes",
+   "43 estudantes"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: n(A ∪ B) = 25 + 33 − 15 = 43. O valor correto é 43 estudantes. Os demais valores vêm de erros comuns de raciocínio: 58 estudantes resulta de quem somou os dois grupos sem descontar a interseção (contou duas vezes quem pratica ambos); 15 estudantes resulta de quem informou os que não praticam nenhum dos esportes; 28 estudantes resulta de quem descontou a interseção duas vezes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "605ae06a6a103f93"
+ },
+ {
+  "id": "2f27e3f2-5ed1-1072-30ca-087367ed5af7",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 41 estudantes, 24 praticam futebol, 22 praticam vôlei e 10 praticam os dois esportes. Quantos praticam apenas futebol?",
+  "options": [
+   "36 estudantes",
+   "24 estudantes",
+   "14 estudantes",
+   "2 estudantes"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Apenas futebol = 24 − 10 = 14. O valor correto é 14 estudantes. Os demais valores vêm de erros comuns de raciocínio: 24 estudantes resulta de quem contou todos os que jogam futebol, inclusive os que praticam os dois; 36 estudantes resulta de quem informou os que praticam pelo menos um esporte; 2 estudantes resulta de quem subtraiu as quantidades dos dois esportes em vez de descontar a interseção. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "b4bb7e62753fccf0"
+ },
+ {
+  "id": "3177d49c-7cac-ba9c-2502-2c9c1fcd0b67",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 52 estudantes, 35 praticam futebol, 27 praticam vôlei e 15 praticam os dois esportes. Quantos praticam pelo menos um dos dois esportes?",
+  "options": [
+   "32 estudantes",
+   "5 estudantes",
+   "47 estudantes",
+   "62 estudantes"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: n(A ∪ B) = 35 + 27 − 15 = 47. O valor correto é 47 estudantes. Os demais valores vêm de erros comuns de raciocínio: 62 estudantes resulta de quem somou os dois grupos sem descontar a interseção (contou duas vezes quem pratica ambos); 5 estudantes resulta de quem informou os que não praticam nenhum dos esportes; 32 estudantes resulta de quem descontou a interseção duas vezes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "9ab76a8ab47dc3e3"
+ },
+ {
+  "id": "36ef1d34-a79b-4331-ae91-d23b4c962235",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 45 estudantes, 24 praticam futebol, 16 praticam vôlei e 10 praticam os dois esportes. Quantos não praticam nenhum dos dois esportes?",
+  "options": [
+   "30 estudantes",
+   "15 estudantes",
+   "5 estudantes",
+   "21 estudantes"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Nenhum = 45 − (24 + 16 − 10) = 15. O valor correto é 15 estudantes. Os demais valores vêm de erros comuns de raciocínio: 5 estudantes resulta de quem descontou os dois grupos do total sem devolver a interseção, contada duas vezes; 30 estudantes resulta de quem informou os que praticam pelo menos um esporte; 21 estudantes resulta de quem descontou apenas os que jogam futebol. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "3130dc1b3fe3e23e"
+ },
+ {
+  "id": "390ce48b-df7a-f994-cd05-b94c3544ec26",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 39 estudantes, 22 praticam futebol, 20 praticam vôlei e 8 praticam os dois esportes. Quantos praticam pelo menos um dos dois esportes?",
+  "options": [
+   "34 estudantes",
+   "42 estudantes",
+   "26 estudantes",
+   "5 estudantes"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: n(A ∪ B) = 22 + 20 − 8 = 34. O valor correto é 34 estudantes. Os demais valores vêm de erros comuns de raciocínio: 42 estudantes resulta de quem somou os dois grupos sem descontar a interseção (contou duas vezes quem pratica ambos); 5 estudantes resulta de quem informou os que não praticam nenhum dos esportes; 26 estudantes resulta de quem descontou a interseção duas vezes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "b4c1e2c98638fa8d"
+ },
+ {
+  "id": "3bf58803-7069-89d0-cf52-6bfde076907b",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 120 pessoas, 70 leem o jornal A, 60 leem o jornal B e 20 não leem nenhum dos dois. Quantas pessoas leem os dois jornais?",
+  "options": [
+   "30",
+   "50",
+   "10",
+   "20"
+  ],
+  "correct_index": 0,
+  "explanation": "Leem pelo menos um jornal 120 − 20 = 100 pessoas. Pela inclusão-exclusão, n(A ∪ B) = n(B) + n(A) − n(A ∩ B), então 100 = 130 − n(A ∩ B) e n(A ∩ B) = 30. O valor 10 usa o total de 120, esquecendo as 20 pessoas que não leem nenhum jornal. O valor 20 é o número dos que não leem nenhum. O valor 50 é o número de pessoas que não leem o jornal A (120 − 70).",
+  "pt_hash": "08625fa3f68343e9"
+ },
+ {
+  "id": "42a36d2d-8f24-66a5-1f95-21789705122a",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 60 estudantes, 32 praticam futebol, 30 praticam vôlei e 12 praticam os dois esportes. Quantos praticam apenas futebol?",
+  "options": [
+   "32 estudantes",
+   "2 estudantes",
+   "50 estudantes",
+   "20 estudantes"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Apenas futebol = 32 − 12 = 20. O valor correto é 20 estudantes. Os demais valores vêm de erros comuns de raciocínio: 32 estudantes resulta de quem contou todos os que jogam futebol, inclusive os que praticam os dois; 50 estudantes resulta de quem informou os que praticam pelo menos um esporte; 2 estudantes resulta de quem subtraiu as quantidades dos dois esportes em vez de descontar a interseção. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "839c8051f68cff91"
+ },
+ {
+  "id": "43bb06d6-5cd1-8992-7189-9833fbec96de",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 62 estudantes, 29 praticam futebol, 33 praticam vôlei e 15 praticam os dois esportes. Quantos não praticam nenhum dos dois esportes?",
+  "options": [
+   "15 estudantes",
+   "33 estudantes",
+   "47 estudantes",
+   "0 estudantes"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: Nenhum = 62 − (29 + 33 − 15) = 15. O valor correto é 15 estudantes. Os demais valores vêm de erros comuns de raciocínio: 0 estudantes resulta de quem descontou os dois grupos do total sem devolver a interseção, contada duas vezes; 47 estudantes resulta de quem informou os que praticam pelo menos um esporte; 33 estudantes resulta de quem descontou apenas os que jogam futebol. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "c3eba34de33eb92a"
+ },
+ {
+  "id": "452a689e-fe49-4912-c12c-a0efcce2299c",
+  "root": "Conjuntos",
+  "prompt": "Sejam A o conjunto dos inteiros positivos múltiplos de 3 menores ou iguais a 20 e B o conjunto dos inteiros positivos pares menores ou iguais a 20. Quantos elementos tem A ∪ B?",
+  "options": [
+   "16",
+   "3",
+   "10",
+   "13"
+  ],
+  "correct_index": 3,
+  "explanation": "A = {3, 6, 9, 12, 15, 18} tem 6 elementos e B = {2, 4, ..., 20} tem 10. A interseção contém os múltiplos de 6 até 20: 6, 12 e 18, ou seja, 3 elementos. Logo n(A ∪ B) = 6 + 10 − 3 = 13. O valor 16 soma os conjuntos sem descontar a interseção. O valor 3 é só o tamanho da interseção. O valor 10 é só o tamanho de B.",
+  "pt_hash": "9fb9cd7d0ce15b53"
+ },
+ {
+  "id": "45bed574-3b92-07bd-9744-8dfba667bc84",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 58 estudantes, 35 praticam futebol, 33 praticam vôlei e 15 praticam os dois esportes. Quantos praticam apenas futebol?",
+  "options": [
+   "53 estudantes",
+   "2 estudantes",
+   "35 estudantes",
+   "20 estudantes"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Apenas futebol = 35 − 15 = 20. O valor correto é 20 estudantes. Os demais valores vêm de erros comuns de raciocínio: 35 estudantes resulta de quem contou todos os que jogam futebol, inclusive os que praticam os dois; 53 estudantes resulta de quem informou os que praticam pelo menos um esporte; 2 estudantes resulta de quem subtraiu as quantidades dos dois esportes em vez de descontar a interseção. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "a5124705c4951587"
+ },
+ {
+  "id": "45f89efe-88e4-c7a9-df27-e805b0199257",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 35 estudantes, 18 praticam futebol, 20 praticam vôlei e 8 praticam os dois esportes. Quantos praticam pelo menos um dos dois esportes?",
+  "options": [
+   "5 estudantes",
+   "30 estudantes",
+   "38 estudantes",
+   "22 estudantes"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: n(A ∪ B) = 18 + 20 − 8 = 30. O valor correto é 30 estudantes. Os demais valores vêm de erros comuns de raciocínio: 38 estudantes resulta de quem somou os dois grupos sem descontar a interseção (contou duas vezes quem pratica ambos); 5 estudantes resulta de quem informou os que não praticam nenhum dos esportes; 22 estudantes resulta de quem descontou a interseção duas vezes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "7e6d71b5756c6df6"
+ },
+ {
+  "id": "5511ff60-2a24-17c1-ae44-d7eafea256e7",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 40 estudantes, 24 praticam futebol, 16 praticam vôlei e 10 praticam os dois esportes. Quantos praticam apenas futebol?",
+  "options": [
+   "8 estudantes",
+   "24 estudantes",
+   "14 estudantes",
+   "30 estudantes"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Apenas futebol = 24 − 10 = 14. O valor correto é 14 estudantes. Os demais valores vêm de erros comuns de raciocínio: 24 estudantes resulta de quem contou todos os que jogam futebol, inclusive os que praticam os dois; 30 estudantes resulta de quem informou os que praticam pelo menos um esporte; 8 estudantes resulta de quem subtraiu as quantidades dos dois esportes em vez de descontar a interseção. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "5163d9192819f8d2"
+ },
+ {
+  "id": "5d602af0-3d15-f948-8c4c-93a08254d7cc",
+  "root": "Conjuntos",
+  "prompt": "Sejam A = {1, 2, 3, 4, 5, 6} e B = {2, 4, 6, 8}. Quantos elementos tem a diferença simétrica (A − B) ∪ (B − A)?",
+  "options": [
+   "4",
+   "7",
+   "10",
+   "3"
+  ],
+  "correct_index": 0,
+  "explanation": "A − B = {1, 3, 5} e B − A = {8}; a união tem 4 elementos. O valor 3 é a quantidade de elementos da interseção; 7 é a da união A ∪ B; 10 é a soma n(D) + n(A), que conta duas vezes os elementos comuns (2, 4 e 6).",
+  "pt_hash": "3f7699c90a39cb59"
+ },
+ {
+  "id": "6685c28b-4d96-b0aa-88b1-db4fd9c8279e",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 53 estudantes, 30 praticam futebol, 28 praticam vôlei e 10 praticam os dois esportes. Quantos praticam apenas futebol?",
+  "options": [
+   "20 estudantes",
+   "48 estudantes",
+   "2 estudantes",
+   "30 estudantes"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: Apenas futebol = 30 − 10 = 20. O valor correto é 20 estudantes. Os demais valores vêm de erros comuns de raciocínio: 30 estudantes resulta de quem contou todos os que jogam futebol, inclusive os que praticam os dois; 48 estudantes resulta de quem informou os que praticam pelo menos um esporte; 2 estudantes resulta de quem subtraiu as quantidades dos dois esportes em vez de descontar a interseção. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "95a2564f8007a7c4"
+ },
+ {
+  "id": "683a92db-37b9-d36e-2290-d27573625e00",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 43 estudantes, 22 praticam futebol, 18 praticam vôlei e 12 praticam os dois esportes. Quantos não praticam nenhum dos dois esportes?",
+  "options": [
+   "28 estudantes",
+   "15 estudantes",
+   "21 estudantes",
+   "3 estudantes"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Nenhum = 43 − (22 + 18 − 12) = 15. O valor correto é 15 estudantes. Os demais valores vêm de erros comuns de raciocínio: 3 estudantes resulta de quem descontou os dois grupos do total sem devolver a interseção, contada duas vezes; 28 estudantes resulta de quem informou os que praticam pelo menos um esporte; 21 estudantes resulta de quem descontou apenas os que jogam futebol. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "fcfcaefeb4a2bee8"
+ },
+ {
+  "id": "68ced776-cdf0-211a-1b76-945a49caac28",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 42 estudantes, 20 praticam futebol, 22 praticam vôlei e 10 praticam os dois esportes. Quantos praticam pelo menos um dos dois esportes?",
+  "options": [
+   "42 estudantes",
+   "22 estudantes",
+   "32 estudantes",
+   "10 estudantes"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: n(A ∪ B) = 20 + 22 − 10 = 32. O valor correto é 32 estudantes. Os demais valores vêm de erros comuns de raciocínio: 42 estudantes resulta de quem somou os dois grupos sem descontar a interseção (contou duas vezes quem pratica ambos); 10 estudantes resulta de quem informou os que não praticam nenhum dos esportes; 22 estudantes resulta de quem descontou a interseção duas vezes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "8e3ac20797342c4c"
+ },
+ {
+  "id": "6ac6e939-d3b1-65e0-7c13-ef94314fa71c",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 55 estudantes, 28 praticam futebol, 20 praticam vôlei e 8 praticam os dois esportes. Quantos praticam apenas futebol?",
+  "options": [
+   "28 estudantes",
+   "40 estudantes",
+   "8 estudantes",
+   "20 estudantes"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Apenas futebol = 28 − 8 = 20. O valor correto é 20 estudantes. Os demais valores vêm de erros comuns de raciocínio: 28 estudantes resulta de quem contou todos os que jogam futebol, inclusive os que praticam os dois; 40 estudantes resulta de quem informou os que praticam pelo menos um esporte; 8 estudantes resulta de quem subtraiu as quantidades dos dois esportes em vez de descontar a interseção. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "9965e96a0b5153e6"
+ },
+ {
+  "id": "6cb50b08-f5f5-d80e-e703-881f02e84be8",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 46 estudantes, 25 praticam futebol, 21 praticam vôlei e 15 praticam os dois esportes. Quantos praticam apenas futebol?",
+  "options": [
+   "4 estudantes",
+   "25 estudantes",
+   "31 estudantes",
+   "10 estudantes"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Apenas futebol = 25 − 15 = 10. O valor correto é 10 estudantes. Os demais valores vêm de erros comuns de raciocínio: 25 estudantes resulta de quem contou todos os que jogam futebol, inclusive os que praticam os dois; 31 estudantes resulta de quem informou os que praticam pelo menos um esporte; 4 estudantes resulta de quem subtraiu as quantidades dos dois esportes em vez de descontar a interseção. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "ff794f209605866d"
+ },
+ {
+  "id": "6d275079-6215-d12e-f1d7-d2e6a31110d3",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 53 estudantes, 20 praticam futebol, 28 praticam vôlei e 10 praticam os dois esportes. Quantos praticam pelo menos um dos dois esportes?",
+  "options": [
+   "28 estudantes",
+   "15 estudantes",
+   "38 estudantes",
+   "48 estudantes"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: n(A ∪ B) = 20 + 28 − 10 = 38. O valor correto é 38 estudantes. Os demais valores vêm de erros comuns de raciocínio: 48 estudantes resulta de quem somou os dois grupos sem descontar a interseção (contou duas vezes quem pratica ambos); 15 estudantes resulta de quem informou os que não praticam nenhum dos esportes; 28 estudantes resulta de quem descontou a interseção duas vezes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "875d31b02bf5a74d"
+ },
+ {
+  "id": "7f8d4d1f-6421-d877-ddcd-d7ddd4015224",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 44 estudantes, 22 praticam futebol, 24 praticam vôlei e 12 praticam os dois esportes. Quantos praticam pelo menos um dos dois esportes?",
+  "options": [
+   "46 estudantes",
+   "34 estudantes",
+   "22 estudantes",
+   "10 estudantes"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: n(A ∪ B) = 22 + 24 − 12 = 34. O valor correto é 34 estudantes. Os demais valores vêm de erros comuns de raciocínio: 46 estudantes resulta de quem somou os dois grupos sem descontar a interseção (contou duas vezes quem pratica ambos); 10 estudantes resulta de quem informou os que não praticam nenhum dos esportes; 22 estudantes resulta de quem descontou a interseção duas vezes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "12ebdc8a423cdb65"
+ },
+ {
+  "id": "82663051-b9ad-3289-cc59-965b1088decd",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 46 estudantes, 35 praticam futebol, 21 praticam vôlei e 15 praticam os dois esportes. Quantos praticam pelo menos um dos dois esportes?",
+  "options": [
+   "5 estudantes",
+   "41 estudantes",
+   "56 estudantes",
+   "26 estudantes"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: n(A ∪ B) = 35 + 21 − 15 = 41. O valor correto é 41 estudantes. Os demais valores vêm de erros comuns de raciocínio: 56 estudantes resulta de quem somou os dois grupos sem descontar a interseção (contou duas vezes quem pratica ambos); 5 estudantes resulta de quem informou os que não praticam nenhum dos esportes; 26 estudantes resulta de quem descontou a interseção duas vezes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "9e93b5259b7c96a1"
+ },
+ {
+  "id": "84aebcfc-9c0a-9a04-2b64-178ffcd9de3d",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 38 estudantes, 22 praticam futebol, 18 praticam vôlei e 12 praticam os dois esportes. Quantos praticam pelo menos um dos dois esportes?",
+  "options": [
+   "28 estudantes",
+   "40 estudantes",
+   "16 estudantes",
+   "10 estudantes"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: n(A ∪ B) = 22 + 18 − 12 = 28. O valor correto é 28 estudantes. Os demais valores vêm de erros comuns de raciocínio: 40 estudantes resulta de quem somou os dois grupos sem descontar a interseção (contou duas vezes quem pratica ambos); 10 estudantes resulta de quem informou os que não praticam nenhum dos esportes; 16 estudantes resulta de quem descontou a interseção duas vezes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "f7f194b432371e12"
+ },
+ {
+  "id": "896bd6d1-fbf2-3725-fe6e-033e3146dc7a",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 56 estudantes, 28 praticam futebol, 26 praticam vôlei e 8 praticam os dois esportes. Quantos não praticam nenhum dos dois esportes?",
+  "options": [
+   "2 estudantes",
+   "28 estudantes",
+   "46 estudantes",
+   "10 estudantes"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Nenhum = 56 − (28 + 26 − 8) = 10. O valor correto é 10 estudantes. Os demais valores vêm de erros comuns de raciocínio: 2 estudantes resulta de quem descontou os dois grupos do total sem devolver a interseção, contada duas vezes; 46 estudantes resulta de quem informou os que praticam pelo menos um esporte; 28 estudantes resulta de quem descontou apenas os que jogam futebol. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "f00d34b63e417b84"
+ },
+ {
+  "id": "8d6cfae4-412c-bf5d-f546-26cf2a410e22",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 49 estudantes, 22 praticam futebol, 24 praticam vôlei e 12 praticam os dois esportes. Quantos não praticam nenhum dos dois esportes?",
+  "options": [
+   "3 estudantes",
+   "15 estudantes",
+   "27 estudantes",
+   "34 estudantes"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Nenhum = 49 − (22 + 24 − 12) = 15. O valor correto é 15 estudantes. Os demais valores vêm de erros comuns de raciocínio: 3 estudantes resulta de quem descontou os dois grupos do total sem devolver a interseção, contada duas vezes; 34 estudantes resulta de quem informou os que praticam pelo menos um esporte; 27 estudantes resulta de quem descontou apenas os que jogam futebol. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "b280e055e03b5855"
+ },
+ {
+  "id": "8d6e19bc-09db-3bc5-4b5c-72e2e848e330",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 50 estudantes, 29 praticam futebol, 21 praticam vôlei e 15 praticam os dois esportes. Quantos praticam apenas futebol?",
+  "options": [
+   "29 estudantes",
+   "35 estudantes",
+   "14 estudantes",
+   "8 estudantes"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Apenas futebol = 29 − 15 = 14. O valor correto é 14 estudantes. Os demais valores vêm de erros comuns de raciocínio: 29 estudantes resulta de quem contou todos os que jogam futebol, inclusive os que praticam os dois; 35 estudantes resulta de quem informou os que praticam pelo menos um esporte; 8 estudantes resulta de quem subtraiu as quantidades dos dois esportes em vez de descontar a interseção. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "8e95c49eab54a108"
+ },
+ {
+  "id": "8df6ecfe-a07b-d1dc-faa9-54d372029891",
+  "root": "Conjuntos",
+  "prompt": "Em uma turma de 40 alunos, 25 estudam inglês, 18 estudam espanhol e 8 estudam os dois idiomas. Quantos alunos não estudam nenhum dos dois?",
+  "options": [
+   "5",
+   "3",
+   "22",
+   "15"
+  ],
+  "correct_index": 0,
+  "explanation": "|I ∪ E| = 25 + 18 − 8 = 35. Nenhum idioma: 40 − 35 = 5 alunos. Por que as demais estão erradas: 3 faz 25 + 18 − 40 ignorando a interseção de 8 alunos; 15 considera que todos que não fazem inglês não fazem nenhum idioma; 22 considera que todos que não fazem espanhol não fazem nenhum idioma.",
+  "pt_hash": "69908a767d565732"
+ },
+ {
+  "id": "8fbf382b-af32-a68d-b43e-3b30bbb6c268",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 55 estudantes, 22 praticam futebol, 30 praticam vôlei e 12 praticam os dois esportes. Quantos não praticam nenhum dos dois esportes?",
+  "options": [
+   "40 estudantes",
+   "33 estudantes",
+   "15 estudantes",
+   "3 estudantes"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Nenhum = 55 − (22 + 30 − 12) = 15. O valor correto é 15 estudantes. Os demais valores vêm de erros comuns de raciocínio: 3 estudantes resulta de quem descontou os dois grupos do total sem devolver a interseção, contada duas vezes; 40 estudantes resulta de quem informou os que praticam pelo menos um esporte; 33 estudantes resulta de quem descontou apenas os que jogam futebol. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "ff05742ee22a1408"
+ },
+ {
+  "id": "91a03e61-1d01-14db-8f80-00dea7e1f01e",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 58 estudantes, 30 praticam futebol, 28 praticam vôlei e 10 praticam os dois esportes. Quantos praticam pelo menos um dos dois esportes?",
+  "options": [
+   "10 estudantes",
+   "38 estudantes",
+   "48 estudantes",
+   "58 estudantes"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: n(A ∪ B) = 30 + 28 − 10 = 48. O valor correto é 48 estudantes. Os demais valores vêm de erros comuns de raciocínio: 58 estudantes resulta de quem somou os dois grupos sem descontar a interseção (contou duas vezes quem pratica ambos); 10 estudantes resulta de quem informou os que não praticam nenhum dos esportes; 38 estudantes resulta de quem descontou a interseção duas vezes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "7dca009ef340efea"
+ },
+ {
+  "id": "93a025e3-efce-77d2-0af3-30da5e8e687d",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 57 estudantes, 24 praticam futebol, 28 praticam vôlei e 10 praticam os dois esportes. Quantos não praticam nenhum dos dois esportes?",
+  "options": [
+   "42 estudantes",
+   "33 estudantes",
+   "15 estudantes",
+   "5 estudantes"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Nenhum = 57 − (24 + 28 − 10) = 15. O valor correto é 15 estudantes. Os demais valores vêm de erros comuns de raciocínio: 5 estudantes resulta de quem descontou os dois grupos do total sem devolver a interseção, contada duas vezes; 42 estudantes resulta de quem informou os que praticam pelo menos um esporte; 33 estudantes resulta de quem descontou apenas os que jogam futebol. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "681b3fbe1dd11b18"
+ },
+ {
+  "id": "a459626b-2af4-8791-be4d-41d1a3868f67",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 48 estudantes, 26 praticam futebol, 24 praticam vôlei e 12 praticam os dois esportes. Quantos praticam apenas futebol?",
+  "options": [
+   "26 estudantes",
+   "2 estudantes",
+   "14 estudantes",
+   "38 estudantes"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Apenas futebol = 26 − 12 = 14. O valor correto é 14 estudantes. Os demais valores vêm de erros comuns de raciocínio: 26 estudantes resulta de quem contou todos os que jogam futebol, inclusive os que praticam os dois; 38 estudantes resulta de quem informou os que praticam pelo menos um esporte; 2 estudantes resulta de quem subtraiu as quantidades dos dois esportes em vez de descontar a interseção. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "06493df5e0e4f0a8"
+ },
+ {
+  "id": "af0ae2f7-7fae-bf82-f3a0-6ff2a8697d2e",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 46 estudantes, 25 praticam futebol, 21 praticam vôlei e 15 praticam os dois esportes. Quantos não praticam nenhum dos dois esportes?",
+  "options": [
+   "31 estudantes",
+   "15 estudantes",
+   "21 estudantes",
+   "0 estudantes"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Nenhum = 46 − (25 + 21 − 15) = 15. O valor correto é 15 estudantes. Os demais valores vêm de erros comuns de raciocínio: 0 estudantes resulta de quem descontou os dois grupos do total sem devolver a interseção, contada duas vezes; 31 estudantes resulta de quem informou os que praticam pelo menos um esporte; 21 estudantes resulta de quem descontou apenas os que jogam futebol. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "55c1aff327b8c368"
+ },
+ {
+  "id": "b6090308-24ba-c486-90e2-750834052f5f",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 48 estudantes, 32 praticam futebol, 18 praticam vôlei e 12 praticam os dois esportes. Quantos praticam pelo menos um dos dois esportes?",
+  "options": [
+   "10 estudantes",
+   "50 estudantes",
+   "38 estudantes",
+   "26 estudantes"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: n(A ∪ B) = 32 + 18 − 12 = 38. O valor correto é 38 estudantes. Os demais valores vêm de erros comuns de raciocínio: 50 estudantes resulta de quem somou os dois grupos sem descontar a interseção (contou duas vezes quem pratica ambos); 10 estudantes resulta de quem informou os que não praticam nenhum dos esportes; 26 estudantes resulta de quem descontou a interseção duas vezes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "4a3cf0ab28aa9427"
+ },
+ {
+  "id": "b9895b4b-7d00-471e-7ae0-05a5f0cd2a69",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 49 estudantes, 28 praticam futebol, 14 praticam vôlei e 8 praticam os dois esportes. Quantos praticam apenas futebol?",
+  "options": [
+   "20 estudantes",
+   "14 estudantes",
+   "28 estudantes",
+   "34 estudantes"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: Apenas futebol = 28 − 8 = 20. O valor correto é 20 estudantes. Os demais valores vêm de erros comuns de raciocínio: 28 estudantes resulta de quem contou todos os que jogam futebol, inclusive os que praticam os dois; 34 estudantes resulta de quem informou os que praticam pelo menos um esporte; 14 estudantes resulta de quem subtraiu as quantidades dos dois esportes em vez de descontar a interseção. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "64a48db3c65d1f6c"
+ },
+ {
+  "id": "beb1f4c7-00e5-dd9b-6f17-655aae99ec32",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 55 estudantes, 22 praticam futebol, 30 praticam vôlei e 12 praticam os dois esportes. Quantos praticam pelo menos um dos dois esportes?",
+  "options": [
+   "52 estudantes",
+   "15 estudantes",
+   "40 estudantes",
+   "28 estudantes"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: n(A ∪ B) = 22 + 30 − 12 = 40. O valor correto é 40 estudantes. Os demais valores vêm de erros comuns de raciocínio: 52 estudantes resulta de quem somou os dois grupos sem descontar a interseção (contou duas vezes quem pratica ambos); 15 estudantes resulta de quem informou os que não praticam nenhum dos esportes; 28 estudantes resulta de quem descontou a interseção duas vezes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "83fc83c652736d54"
+ },
+ {
+  "id": "c25269f5-d7e5-76d8-d1b0-d9ed364e8e3d",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 50 estudantes, 28 praticam futebol, 20 praticam vôlei e 8 praticam os dois esportes. Quantos praticam pelo menos um dos dois esportes?",
+  "options": [
+   "10 estudantes",
+   "48 estudantes",
+   "32 estudantes",
+   "40 estudantes"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: n(A ∪ B) = 28 + 20 − 8 = 40. O valor correto é 40 estudantes. Os demais valores vêm de erros comuns de raciocínio: 48 estudantes resulta de quem somou os dois grupos sem descontar a interseção (contou duas vezes quem pratica ambos); 10 estudantes resulta de quem informou os que não praticam nenhum dos esportes; 32 estudantes resulta de quem descontou a interseção duas vezes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "df138db49351f7ce"
+ },
+ {
+  "id": "c346f303-0449-d76d-648e-c5a1b5810247",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 45 estudantes, 18 praticam futebol, 20 praticam vôlei e 8 praticam os dois esportes. Quantos não praticam nenhum dos dois esportes?",
+  "options": [
+   "27 estudantes",
+   "30 estudantes",
+   "15 estudantes",
+   "7 estudantes"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Nenhum = 45 − (18 + 20 − 8) = 15. O valor correto é 15 estudantes. Os demais valores vêm de erros comuns de raciocínio: 7 estudantes resulta de quem descontou os dois grupos do total sem devolver a interseção, contada duas vezes; 30 estudantes resulta de quem informou os que praticam pelo menos um esporte; 27 estudantes resulta de quem descontou apenas os que jogam futebol. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "595a35c77e14fc31"
+ },
+ {
+  "id": "d1786bd9-9bd5-fed8-b1c5-b37135066d95",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 53 estudantes, 32 praticam futebol, 18 praticam vôlei e 12 praticam os dois esportes. Quantos não praticam nenhum dos dois esportes?",
+  "options": [
+   "3 estudantes",
+   "21 estudantes",
+   "38 estudantes",
+   "15 estudantes"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Nenhum = 53 − (32 + 18 − 12) = 15. O valor correto é 15 estudantes. Os demais valores vêm de erros comuns de raciocínio: 3 estudantes resulta de quem descontou os dois grupos do total sem devolver a interseção, contada duas vezes; 38 estudantes resulta de quem informou os que praticam pelo menos um esporte; 21 estudantes resulta de quem descontou apenas os que jogam futebol. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "55f8aae8d4158590"
+ },
+ {
+  "id": "d6201998-0ef2-91dd-6ac7-3f2824fb8d13",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 42 estudantes, 20 praticam futebol, 22 praticam vôlei e 10 praticam os dois esportes. Quantos não praticam nenhum dos dois esportes?",
+  "options": [
+   "10 estudantes",
+   "22 estudantes",
+   "32 estudantes",
+   "0 estudantes"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: Nenhum = 42 − (20 + 22 − 10) = 10. O valor correto é 10 estudantes. Os demais valores vêm de erros comuns de raciocínio: 0 estudantes resulta de quem descontou os dois grupos do total sem devolver a interseção, contada duas vezes; 32 estudantes resulta de quem informou os que praticam pelo menos um esporte; 22 estudantes resulta de quem descontou apenas os que jogam futebol. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "f4c0cdaad04583c3"
+ },
+ {
+  "id": "df1a7f09-a9da-38ec-126a-aac83279e098",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 51 estudantes, 28 praticam futebol, 26 praticam vôlei e 8 praticam os dois esportes. Quantos praticam apenas futebol?",
+  "options": [
+   "2 estudantes",
+   "28 estudantes",
+   "20 estudantes",
+   "46 estudantes"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Apenas futebol = 28 − 8 = 20. O valor correto é 20 estudantes. Os demais valores vêm de erros comuns de raciocínio: 28 estudantes resulta de quem contou todos os que jogam futebol, inclusive os que praticam os dois; 46 estudantes resulta de quem informou os que praticam pelo menos um esporte; 2 estudantes resulta de quem subtraiu as quantidades dos dois esportes em vez de descontar a interseção. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "3478e6ec15c774bc"
+ },
+ {
+  "id": "e120853b-fc75-52e6-4050-2e47b00f5e6b",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 42 estudantes, 26 praticam futebol, 18 praticam vôlei e 12 praticam os dois esportes. Quantos praticam apenas futebol?",
+  "options": [
+   "26 estudantes",
+   "14 estudantes",
+   "8 estudantes",
+   "32 estudantes"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Apenas futebol = 26 − 12 = 14. O valor correto é 14 estudantes. Os demais valores vêm de erros comuns de raciocínio: 26 estudantes resulta de quem contou todos os que jogam futebol, inclusive os que praticam os dois; 32 estudantes resulta de quem informou os que praticam pelo menos um esporte; 8 estudantes resulta de quem subtraiu as quantidades dos dois esportes em vez de descontar a interseção. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "b0599a7bae0f67db"
+ },
+ {
+  "id": "e668324a-3295-550d-1bdf-cd39e04ca7a0",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 120 pessoas, 70 gostam de futebol, 55 gostam de vôlei e 20 não gostam de nenhum dos dois esportes. Quantas gostam apenas de futebol?",
+  "options": [
+   "5",
+   "45",
+   "20",
+   "25"
+  ],
+  "correct_index": 1,
+  "explanation": "Quem gosta de pelo menos um esporte: 120 − 20 = 100. Pela inclusão-exclusão, 70 + 55 − x = 100 e x = 25 gostam dos dois; só de futebol são 70 − 25 = 45. O valor 5 usa 125 − 120, esquecendo de retirar os que não gostam de nenhum; 20 é o grupo que não gosta de nenhum; 25 é a interseção, não o grupo pedido.",
+  "pt_hash": "7eecd2abdc8a6f12"
+ },
+ {
+  "id": "f015bdde-abe9-5e81-7ca0-4c77ba70c96d",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 63 estudantes, 35 praticam futebol, 33 praticam vôlei e 15 praticam os dois esportes. Quantos praticam pelo menos um dos dois esportes?",
+  "options": [
+   "38 estudantes",
+   "68 estudantes",
+   "10 estudantes",
+   "53 estudantes"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: n(A ∪ B) = 35 + 33 − 15 = 53. O valor correto é 53 estudantes. Os demais valores vêm de erros comuns de raciocínio: 68 estudantes resulta de quem somou os dois grupos sem descontar a interseção (contou duas vezes quem pratica ambos); 10 estudantes resulta de quem informou os que não praticam nenhum dos esportes; 38 estudantes resulta de quem descontou a interseção duas vezes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "1618fab0b60d05c1"
+ },
+ {
+  "id": "f30da1e9-a9a1-ede7-01d9-55fe1113b45c",
+  "root": "Conjuntos",
+  "prompt": "Em uma pesquisa com 56 estudantes, 35 praticam futebol, 21 praticam vôlei e 15 praticam os dois esportes. Quantos não praticam nenhum dos dois esportes?",
+  "options": [
+   "0 estudantes",
+   "41 estudantes",
+   "15 estudantes",
+   "21 estudantes"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Nenhum = 56 − (35 + 21 − 15) = 15. O valor correto é 15 estudantes. Os demais valores vêm de erros comuns de raciocínio: 0 estudantes resulta de quem descontou os dois grupos do total sem devolver a interseção, contada duas vezes; 41 estudantes resulta de quem informou os que praticam pelo menos um esporte; 21 estudantes resulta de quem descontou apenas os que jogam futebol. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "10921c6c84197088"
+ },
+ {
+  "id": "fdd45b81-017f-68fe-46bb-af50ea4213ee",
+  "root": "Conjuntos",
+  "prompt": "Sejam A e B conjuntos tais que A está contido em B (A ⊂ B). Qual das afirmações a seguir é verdadeira?",
+  "options": [
+   "A ∩ B = A",
+   "A ∪ B = A",
+   "B − A é o conjunto vazio",
+   "A − B possui ao menos um elemento"
+  ],
+  "correct_index": 0,
+  "explanation": "Se A está contido em B, todo elemento de A pertence também a B, então A ∩ B = A. A união A ∪ B é B, e não A, a menos que os conjuntos sejam iguais. A diferença A − B é sempre vazia, porque não há elemento de A fora de B; dizer que ela possui elementos contradiz a inclusão. A diferença B − A pode ser não vazia, e só é vazia quando A = B; portanto afirmar que ela é vazia não é uma consequência da inclusão.",
+  "pt_hash": "44388010a944c603"
+ },
+ {
+  "id": "0614127f-71b0-8f7f-aeb3-fc9f2e4e7c5c",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Uma pessoa é picada por uma cobra peçonhenta e recebe, no hospital, o soro antiofídico. Em relação à vacina, o soro difere porque ele:",
+  "options": [
+   "contém o veneno atenuado, que estimula o organismo a produzir anticorpos e a guardar memória imunológica.",
+   "estimula a produção de anticorpos de longa duração, sendo mais lento, porém mais duradouro que a vacina.",
+   "contém linfócitos T do próprio paciente, que reconhecem o veneno e produzem proteção permanente.",
+   "fornece anticorpos prontos, produzindo proteção imediata e temporária, sem formar células de memória."
+  ],
+  "correct_index": 3,
+  "explanation": "O soro contém anticorpos prontos, obtidos de animais imunizados, e gera imunidade passiva: a proteção é rápida, porque não depende da resposta do paciente, mas temporária, porque o organismo não é estimulado a formar células de memória. A vacina é que contém antígenos atenuados ou inativados e induz imunidade ativa. O soro não contém linfócitos do paciente, e sua ação não é lenta nem duradoura: os anticorpos injetados são degradados em dias ou semanas.",
+  "pt_hash": "97dedc7f41d30a4a"
+ },
+ {
+  "id": "0fa1afd0-e800-76c9-4cd5-87080d937081",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Em uma região com solo pobre em iodo, parte da população desenvolve bócio, aumento visível da tireoide, com níveis baixos de T₄ e níveis elevados de TSH. Qual explicação integra essas três observações?",
+  "options": [
+   "Sem iodo, a tireoide produz pouco T₄; com menos retroalimentação negativa, a hipófise secreta mais TSH, que estimula o crescimento da glândula.",
+   "Sem iodo, a tireoide produz T₄ em excesso; a elevação desse hormônio inibe a hipófise, o TSH cai e a glândula aumenta por acúmulo de coloide.",
+   "Sem iodo, a hipófise deixa de produzir TSH; a tireoide, sem estímulo, acumula T₄ e cresce por hipertrofia compensatória.",
+   "O iodo estimula a hipófise a produzir TSH; sem iodo, o TSH cai, e a tireoide cresce por ação direta do hipotálamo sobre suas células."
+  ],
+  "correct_index": 0,
+  "explanation": "O iodo é matéria-prima do T₃ e do T₄. Sem ele, o T₄ cai, a inibição que ele exerce sobre o hipotálamo e a hipófise diminui, o TSH sobe e estimula de forma contínua a tireoide, que cresce (bócio) sem conseguir sintetizar mais hormônio. Dizer que o T₄ está alto ou que o TSH está baixo contradiz os dados. O iodo não estimula a produção de TSH, e o hipotálamo não faz a tireoide crescer diretamente.",
+  "pt_hash": "1d1b665d430ab7d3"
+ },
+ {
+  "id": "10a6403e-af0f-b7cc-3f7a-588d2df8213d",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Ao encostar a mão em uma panela quente, uma pessoa a retira antes de perceber a dor. Qual característica do arco reflexo explica esse tempo de resposta?",
+  "options": [
+   "A informação sensorial vai ao córtex, que decide a retirada, mas o impulso é conduzido mais depressa pelas fibras motoras.",
+   "A resposta é comandada pelo cerebelo, que processa a dor antes do córtex e envia a ordem de retirada do braço.",
+   "A resposta motora é comandada por circuitos da medula espinal, sem passar antes pelo córtex, e por isso precede a percepção.",
+   "A resposta é comandada pelo sistema nervoso autônomo, que não depende de neurônios e age por meio de hormônios."
+  ],
+  "correct_index": 2,
+  "explanation": "No arco reflexo, o neurônio sensitivo leva o estímulo à medula, onde um interneurônio o conecta ao neurônio motor, que aciona o músculo; o sinal sobe ao encéfalo em paralelo, e por isso a consciência da dor vem depois. O cerebelo coordena movimentos e equilíbrio, e não comanda reflexos. O sistema autônomo é neural, e não hormonal. Se a decisão passasse pelo córtex, a resposta seria mais lenta, e não mais rápida.",
+  "pt_hash": "dc29e8dc641fa9c2"
+ },
+ {
+  "id": "13f4753a-1689-a1ff-3b28-0c9683701f17",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Durante uma corrida, a frequência cardíaca de uma pessoa sobe de 70 para 160 batimentos por minuto. Sobre o controle desse aumento, é correto afirmar:",
+  "options": [
+   "O nó atrioventricular passa a gerar os impulsos no lugar do nó sinoatrial, pois este é inativado pelo esforço intenso.",
+   "O sistema nervoso parassimpático aumenta a taxa de disparos do nó sinoatrial pela acetilcolina liberada pelo nervo vago.",
+   "O coração só se contrai quando recebe um impulso nervoso do cérebro a cada batimento, e a corrida aumenta a frequência desses comandos.",
+   "O nó sinoatrial gera os impulsos de forma autônoma, e o sistema nervoso simpático, pela noradrenalina, aumenta sua taxa de disparos."
+  ],
+  "correct_index": 3,
+  "explanation": "O músculo cardíaco tem automatismo: o nó sinoatrial, marca-passo natural, dispara o ritmo básico, e o sistema nervoso autônomo apenas o modula; o simpático libera noradrenalina e acelera os disparos, enquanto o parassimpático, pelo vago, os reduz. A acetilcolina do vago diminui a frequência. O coração se contrai mesmo sem comando do cérebro, como em transplantes. O nó sinoatrial não é inativado pelo esforço e segue como marca-passo.",
+  "pt_hash": "4304860e6fe70e94"
+ },
+ {
+  "id": "2703b6bb-8642-9adc-08bb-31a11f2dfc6f",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Logo após uma refeição rica em carboidratos, a glicemia de uma pessoa saudável aumenta. Qual resposta hormonal restabelece o equilíbrio da glicose no sangue?",
+  "options": [
+   "As células alfa do pâncreas liberam glucagon, que promove a conversão de glicose em glicogênio e reduz a glicemia após a refeição.",
+   "As células beta do pâncreas liberam insulina, que estimula captação de glicose pelas células e seu armazenamento como glicogênio no fígado e nos músculos.",
+   "A tireoide libera calcitonina, que aumenta a absorção de glicose pelo fígado e mantém a glicemia constante depois das refeições.",
+   "A adrenalina é liberada pelas glândulas adrenais e estimula a síntese de glicogênio, retirando o excesso de glicose da circulação."
+  ],
+  "correct_index": 1,
+  "explanation": "A elevação da glicemia estimula as células beta das ilhotas pancreáticas a secretar insulina, que facilita a entrada de glicose nas células e a síntese de glicogênio hepático e muscular, reduzindo o nível de glicose no sangue. O glucagon, das células alfa, tem efeito oposto: promove glicogenólise e eleva a glicemia em jejum. A adrenalina também aumenta a glicose disponível, ao mobilizar glicogênio. A calcitonina atua no metabolismo do cálcio, não no da glicose.",
+  "pt_hash": "ab328779e6dfa05f"
+ },
+ {
+  "id": "27e1bacf-1b14-b616-8cf0-a12671d76925",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Em um acidente, uma pessoa de sangue tipo B recebeu por engano sangue tipo A e apresentou aglutinação das hemácias doadas. Qual explicação é correta?",
+  "options": [
+   "Os anticorpos anti-B, naturais em pessoas do tipo B, ligam-se ao antígeno A e aglutinam as hemácias doadas.",
+   "As hemácias do receptor têm antígenos B, que reconhecem os anticorpos anti-B do plasma doado e provocam a aglutinação.",
+   "O plasma do receptor contém anticorpos anti-A, que reconhecem os antígenos A das hemácias recebidas e as aglutinam.",
+   "Pessoas do tipo B não têm anticorpos no plasma, e a aglutinação decorre de diferença de fator Rh entre as bolsas."
+  ],
+  "correct_index": 2,
+  "explanation": "Uma pessoa do tipo B tem antígenos B nas hemácias e anticorpos anti-A no plasma; ao receber hemácias A, os anticorpos anti-A se ligam aos antígenos A e causam aglutinação. Os anticorpos do plasma doado são diluídos e pouco relevantes. Anticorpos anti-B não existem em quem tem antígeno B. O sistema ABO envolve anticorpos naturais, e o fator Rh é um sistema distinto, sem relação com esse caso.",
+  "pt_hash": "adb18ada4cb4531d"
+ },
+ {
+  "id": "36a86e3d-e0ba-8701-b1af-bed7d2dea0de",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "A bile é fundamental na digestão de uma refeição rica em gordura. Sobre a bile, é correto afirmar que ela:",
+  "options": [
+   "é produzida no fígado e contém amilase, que transforma o amido em maltose logo na entrada do duodeno.",
+   "é produzida na vesícula biliar e contém lipase, enzima que quebra as moléculas de triglicerídeos em ácidos graxos.",
+   "é produzida no pâncreas e lançada no estômago, onde neutraliza o suco gástrico e inicia a digestão das proteínas.",
+   "é produzida no fígado, armazenada na vesícula biliar e emulsifica as gorduras, aumentando a superfície de ação das lipases."
+  ],
+  "correct_index": 3,
+  "explanation": "A bile é sintetizada pelos hepatócitos do fígado, concentrada e armazenada na vesícula biliar e liberada no duodeno; seus sais biliares emulsificam lipídios em gotículas menores, aumentando a superfície para a ação das lipases pancreáticas. A bile não contém enzimas digestivas, o que descarta a ideia de que ela traga lipase ou amilase. A vesícula apenas armazena a bile, não a produz. Quem neutraliza o quimo é o bicarbonato do suco pancreático no duodeno, e não a bile no estômago.",
+  "pt_hash": "51ed22264c29999b"
+ },
+ {
+  "id": "391d2265-0253-d1a5-a25e-23ec97575a0b",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Quando o quimo ácido chega ao duodeno, células da mucosa liberam o hormônio secretina, que estimula o pâncreas. Qual é a importância fisiológica dessa resposta?",
+  "options": [
+   "O pâncreas libera insulina, que reduz a glicemia causada pela chegada do quimo e facilita a absorção de carboidratos.",
+   "O pâncreas libera ácido clorídrico adicional, que acelera a desnaturação das proteínas e potencializa a ação da pepsina no duodeno.",
+   "O pâncreas libera bicarbonato, que neutraliza o ácido do quimo, protege a mucosa e cria o pH adequado para as enzimas intestinais.",
+   "O estômago aumenta a produção de gastrina, que estimula as células parietais a elevar a secreção ácida e a digestão proteica."
+  ],
+  "correct_index": 2,
+  "explanation": "A secretina é liberada em resposta ao pH ácido do duodeno e estimula as células dos ductos pancreáticos a secretar bicarbonato; a neutralização protege a mucosa e favorece as enzimas pancreáticas e intestinais, de pH ótimo próximo do neutro. O pâncreas não secreta HCl. A gastrina é um hormônio gástrico, e a secretina até reduz a secreção ácida. A insulina é secretada pelas ilhotas em resposta à glicemia, e não à acidez do quimo.",
+  "pt_hash": "9b60e148ec6163a4"
+ },
+ {
+  "id": "3bd94a60-2abb-5700-f8eb-ca0858f48d8c",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "A comunicação entre dois neurônios ocorre na sinapse. Na sinapse química, o impulso nervoso do primeiro neurônio é transmitido ao segundo por meio de",
+  "options": [
+   "neurotransmissores liberados na fenda sináptica.",
+   "anticorpos produzidos pelo neurônio que recebe o sinal.",
+   "fusão direta das membranas dos dois neurônios, sem espaço entre elas.",
+   "hormônios lançados na corrente sanguínea para todo o corpo."
+  ],
+  "correct_index": 0,
+  "explanation": "Na sinapse química, o neurônio pré-sináptico libera neurotransmissores na fenda sináptica, que se ligam a receptores do neurônio seguinte. A alternativa C descreve algo diferente, pois há um espaço (fenda) entre os neurônios. A C descreve a ação hormonal, que é mais lenta e difusa. A D está errada porque anticorpos pertencem ao sistema imunológico e não mediam a sinapse.",
+  "pt_hash": "1cfe601cab308c6f"
+ },
+ {
+  "id": "4474eee7-1fb0-f3d1-aa59-f883db2194e4",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Na doença celíaca, a ingestão de glúten provoca uma inflamação que achata as vilosidades do intestino delgado. Que consequência é esperada?",
+  "options": [
+   "Aumento da secreção de pepsina, que digere o glúten e libera aminoácidos em excesso para a circulação.",
+   "Aumento da absorção de água e sais pelo intestino delgado, com fezes ressecadas e ganho de peso.",
+   "Redução da superfície de absorção, com má absorção de nutrientes e risco de anemia e perda de peso.",
+   "Interrupção da produção de bile pelo fígado, com acúmulo de gorduras nas fezes e escurecimento da urina."
+  ],
+  "correct_index": 2,
+  "explanation": "As vilosidades e microvilosidades ampliam a área de absorção do intestino delgado; quando achatadas, a absorção de ferro, vitaminas, gorduras e outros nutrientes cai, o que pode causar anemia, diarreia e perda de peso. A pepsina é gástrica e não é estimulada pela inflamação intestinal. A absorção de água e de sais também diminui, e a produção de bile no fígado não é afetada pela lesão da mucosa.",
+  "pt_hash": "156fbd85efa907d2"
+ },
+ {
+  "id": "496baa89-8242-03fb-f37b-615f7a9be7d4",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Um indivíduo tem o primeiro contato com um vírus e leva cerca de 10 dias para produzir níveis altos de anticorpos. Em um novo contato, meses depois, com o mesmo vírus, os anticorpos sobem em 2 a 3 dias e atingem concentração muito maior. Esse comportamento se explica porque:",
+  "options": [
+   "linfócitos B e T de memória, formados na primeira infecção, reconhecem o antígeno e geram resposta rápida e intensa.",
+   "a pele e as mucosas, depois da primeira exposição, tornam-se impermeáveis e impedem a entrada do vírus no organismo.",
+   "os anticorpos da primeira infecção permanecem ativos no sangue durante meses e eliminam o vírus antes de ele se multiplicar.",
+   "os neutrófilos aprendem a reconhecer o vírus e passam a produzir anticorpos em maior quantidade no segundo contato."
+  ],
+  "correct_index": 0,
+  "explanation": "A resposta secundária é mais rápida e intensa devido às células de memória (linfócitos B e T) geradas no primeiro contato: elas reconhecem o antígeno de imediato, proliferam e se diferenciam em plasmócitos. Os anticorpos não persistem por meses em níveis altos; o que persiste é a memória celular. A pele e as mucosas não mudam de permeabilidade por causa de uma infecção. Neutrófilos fazem parte da imunidade inata e não produzem anticorpos, função exclusiva dos plasmócitos.",
+  "pt_hash": "b9e988064d1920b9"
+ },
+ {
+  "id": "4f9b88d0-a340-da0b-95d5-a566ce7ba75e",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Em repouso, o coração de um adulto bate 72 vezes por minuto e ejeta 70 mL de sangue a cada batimento. Qual é o débito cardíaco, em litros por minuto?",
+  "options": [
+   "5,04 L/min",
+   "50,4 L/min",
+   "1,03 L/min",
+   "0,504 L/min"
+  ],
+  "correct_index": 0,
+  "explanation": "O débito cardíaco é o produto da frequência cardíaca pelo volume sistólico: 72 × 70 mL = 5 040 mL/min, ou 5,04 L/min. O valor de 0,504 e o de 50,4 resultam de erros na conversão de mililitros para litros; 1,03 vem de dividir 72 por 70 em vez de multiplicar. Esse valor, próximo de 5 L/min, coincide com o volume total de sangue de um adulto, circulando cerca de uma vez por minuto.",
+  "pt_hash": "64b6a8c27640fb8f"
+ },
+ {
+  "id": "62c42a89-148d-8d43-c3ca-b101f8e567f2",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Após um acidente vascular na região posterior do encéfalo, um paciente mantém a consciência, a fala e a força muscular, mas tem andar cambaleante, tremor ao tentar pegar objetos e dificuldade de equilíbrio. Qual estrutura foi lesada?",
+  "options": [
+   "O hipotálamo, que regula a temperatura e a fome e comanda os músculos esqueléticos do andar.",
+   "O cerebelo, que integra informações sensoriais para coordenar movimentos finos, postura e equilíbrio.",
+   "O bulbo, que controla a respiração e os batimentos cardíacos e cuja lesão é a causa da perda de equilíbrio.",
+   "A área de Broca, no lobo frontal, que coordena a articulação da fala e o movimento voluntário dos braços."
+  ],
+  "correct_index": 1,
+  "explanation": "O cerebelo recebe informações dos proprioceptores, do ouvido interno e do córtex e ajusta a precisão dos movimentos; sua lesão causa ataxia, tremor de intenção e desequilíbrio, com força e consciência preservadas. Lesões do bulbo afetam funções vitais, como respiração e ritmo cardíaco, e costumam ser graves. A área de Broca envolve a fala, que está preservada. O hipotálamo regula funções homeostáticas e não comanda a marcha.",
+  "pt_hash": "e17fb54f55df5df2"
+ },
+ {
+  "id": "66644029-c614-e638-793a-d67853d93f9b",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "A toxina botulínica impede a fusão das vesículas sinápticas com a membrana do terminal do neurônio motor, e o paciente apresenta paralisia flácida. Qual explicação é adequada?",
+  "options": [
+   "A acetilcolina deixa de ser liberada na junção neuromuscular, e a fibra muscular não recebe o sinal para se contrair.",
+   "A toxina destrói o neurônio motor, e as fibras musculares perdem a actina e a miosina necessárias à contração.",
+   "A toxina bloqueia os receptores de acetilcolina da fibra muscular, que continuam recebendo o neurotransmissor sem responder.",
+   "A acetilcolina é liberada em excesso e satura os receptores, que ficam bloqueados e impedem a contração do músculo."
+  ],
+  "correct_index": 0,
+  "explanation": "Na sinapse neuromuscular, a acetilcolina é liberada por exocitose das vesículas; se a fusão é impedida, o neurotransmissor não alcança a fibra muscular, que permanece relaxada e flácida. Não há liberação excessiva, e sim ausência dela. A toxina atua no terminal, sem destruir o neurônio nem as proteínas contráteis. O bloqueio dos receptores, como ocorre com o curare, é outro mecanismo, e nele há neurotransmissor liberado.",
+  "pt_hash": "3528aa6964c1146e"
+ },
+ {
+  "id": "68ed25fe-3789-b8ae-bfd5-fab5375112be",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Após dez dias de tratamento com antibiótico de amplo espectro, um paciente apresenta diarreia. Qual explicação relaciona o tratamento ao sintoma?",
+  "options": [
+   "O antibiótico inativa a bile no duodeno, e as gorduras não digeridas retêm água ao longo do intestino grosso.",
+   "O antibiótico estimula a secreção de ácido clorídrico no estômago, que lesa a mucosa intestinal e acelera os movimentos peristálticos.",
+   "O antibiótico reduz a microbiota do intestino grosso, que participa da fermentação de resíduos e do equilíbrio da água nas fezes.",
+   "O antibiótico destrói as vilosidades do intestino delgado, o que reduz a absorção de água e produz fezes líquidas."
+  ],
+  "correct_index": 2,
+  "explanation": "Antibióticos de amplo espectro eliminam parte das bactérias benéficas do intestino grosso, que participam da fermentação de fibras, da produção de ácidos graxos e do equilíbrio hídrico; o desequilíbrio da microbiota pode causar diarreia. O antibiótico não estimula a secreção de HCl e não destrói as vilosidades. A bile não é inativada pelos antibióticos, e a diarreia associada decorre da alteração da microbiota.",
+  "pt_hash": "277426df1709b999"
+ },
+ {
+  "id": "69331f06-1c2a-024c-6db2-0e7b9b76a6b4",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "A pílula anticoncepcional combinada contém estrogênio e progesterona sintéticos em doses relativamente constantes durante a maior parte do ciclo. Como ela impede a gravidez?",
+  "options": [
+   "Os hormônios destroem os espermatozoides ao chegarem ao útero, impedindo qualquer fecundação.",
+   "Os hormônios estimulam a hipófise a liberar mais FSH, o que esgota os folículos e impede que o óvulo amadureça.",
+   "Os hormônios provocam o pico de LH no início do ciclo, e a ovulação precoce libera óvulos imaturos e incapazes de serem fecundados.",
+   "Os hormônios mantêm níveis altos que inibem a hipófise e reduzem FSH e LH; sem o pico de LH, não há ovulação."
+  ],
+  "correct_index": 3,
+  "explanation": "O estrogênio e a progesterona em níveis constantes exercem retroalimentação negativa sobre o hipotálamo e a hipófise, suprimindo FSH e LH; sem desenvolvimento folicular e sem pico de LH, a ovulação não ocorre, e não há óvulo a fecundar. O FSH não é estimulado, mas inibido. A pílula não age matando espermatozoides no útero. O pico de LH é suprimido, e não antecipado, de modo que não há ovulação precoce.",
+  "pt_hash": "879de1f62d9ffbc8"
+ },
+ {
+  "id": "70dc36fc-6dbb-fcbe-fd69-7259f033ef11",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "A testosterona, um hormônio esteroide, altera a expressão de genes dentro da célula-alvo, enquanto a insulina age ligando-se a receptores na superfície da célula. Qual característica explica essa diferença?",
+  "options": [
+   "A testosterona é lipossolúvel e atravessa a bicamada até receptores intracelulares; a insulina, hidrofílica, não a atravessa.",
+   "A testosterona é hidrofílica e entra pelos canais de água, enquanto a insulina, lipossolúvel, é retida na superfície da célula.",
+   "A testosterona é uma proteína grande que entra na célula por endocitose, enquanto a insulina é um lipídio que permanece fora dela.",
+   "A testosterona usa canais iônicos específicos para entrar, enquanto a insulina atravessa livremente a membrana por difusão simples."
+  ],
+  "correct_index": 0,
+  "explanation": "Hormônios esteroides derivam do colesterol, são lipossolúveis e difundem-se pela membrana, ligando-se a receptores citoplasmáticos ou nucleares que regulam a transcrição. Hormônios peptídicos, como a insulina, são hidrofílicos, não atravessam a bicamada e ativam receptores de membrana, que desencadeiam mensageiros intracelulares. A testosterona não é proteína, nem a insulina é lipídio. Nenhuma das duas usa canais iônicos ou de água para entrar nesse contexto.",
+  "pt_hash": "858c314a876745ab"
+ },
+ {
+  "id": "788a962e-543e-1d0f-e97c-1a2c521e610e",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Trabalhadores que passam muitas horas em pé, parados, frequentemente desenvolvem varizes nas pernas, com veias dilatadas e tortuosas. Qual explicação se relaciona à estrutura e ao funcionamento das veias?",
+  "options": [
+   "Os capilares das pernas deixam de existir, e o sangue arterial passa direto às veias sem perder pressão, o que as dilata.",
+   "O sangue venoso sobe pelas pernas sob a alta pressão do ventrículo esquerdo, que o impulsiona com força até o coração.",
+   "As válvulas venosas perdem eficiência com a sobrecarga; o sangue estagna e distende a parede fina das veias.",
+   "As veias têm parede espessa e musculosa, que se contrai em excesso sob esforço, e o sangue fica retido na região das pernas."
+  ],
+  "correct_index": 2,
+  "explanation": "O retorno venoso das pernas depende da contração dos músculos e de válvulas que impedem o sangue de descer; com sobrecarga e imobilidade, as válvulas falham, o sangue se acumula e a parede fina das veias se dilata. As veias têm parede mais fina que a das artérias. Após os capilares, a pressão gerada pelo ventrículo é muito baixa. Os capilares não desaparecem, e a ligação direta entre artérias e veias não é a causa das varizes.",
+  "pt_hash": "597c2566700ccfd8"
+ },
+ {
+  "id": "789fdb4d-7756-989c-0660-2e979b8f4516",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Diante de uma situação de perigo, uma pessoa sente o coração acelerar, as pupilas dilatarem e a respiração ficar mais rápida. Essas respostas são comandadas principalmente pela divisão do sistema nervoso autônomo chamada",
+  "options": [
+   "entérica, que controla apenas os movimentos e as secreções do tubo digestório.",
+   "parassimpática, que prepara o organismo para o descanso e a digestão.",
+   "somática, que controla de forma voluntária os músculos esqueléticos.",
+   "simpática, que prepara o organismo para situações de alerta e luta ou fuga."
+  ],
+  "correct_index": 3,
+  "explanation": "A divisão simpática do sistema autônomo acelera o coração, dilata as pupilas e aumenta a frequência respiratória, preparando o corpo para reagir ao perigo. A alternativa B descreve a parassimpática, que reduz os batimentos e favorece a digestão e o repouso. A C é a divisão somática, voluntária, e as respostas descritas são involuntárias. A D cita a divisão entérica, restrita ao tubo digestório, que não comanda coração, pupilas nem respiração.",
+  "pt_hash": "78af6c59c02420b6"
+ },
+ {
+  "id": "88e09a82-2a4e-4aed-81c4-74c57404884d",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Ao auscultar o tórax, um médico ouve dois sons por ciclo cardíaco: um 'tum' mais grave e longo e um 'tá' mais agudo e curto. A que eventos correspondem, respectivamente, esses dois sons?",
+  "options": [
+   "Abertura das valvas atrioventriculares, que enche os ventrículos, e abertura das valvas semilunares, que ejeta o sangue às artérias.",
+   "Fechamento das valvas semilunares ao fim da ejeção, seguido do fechamento das valvas atrioventriculares ao fim do enchimento.",
+   "Fechamento das valvas atrioventriculares, no início da sístole ventricular, e das semilunares, no início da diástole.",
+   "Contração dos átrios, que empurra o sangue aos ventrículos, e contração dos ventrículos, que o ejeta às artérias."
+  ],
+  "correct_index": 2,
+  "explanation": "A primeira bulha vem do fechamento das valvas mitral e tricúspide quando a pressão ventricular supera a atrial, no começo da sístole; a segunda, do fechamento das valvas aórtica e pulmonar, quando a pressão nas artérias supera a do ventrículo que relaxa. Os sons surgem do fechamento, e não da abertura das valvas. A contração das câmaras não produz as bulhas, e a ordem que inverte os dois eventos está trocada em relação à real.",
+  "pt_hash": "ceb39f13f7264ac6"
+ },
+ {
+  "id": "8f7afde7-ac47-0170-feb3-e677031e4ec6",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Um adolescente apresenta sede intensa, urina em grande volume e glicose na urina. Os exames indicam destruição autoimune das células beta das ilhotas pancreáticas. Qual alternativa explica a glicose elevada no sangue e na urina?",
+  "options": [
+   "Há excesso de insulina, que retém a glicose nas células e no sangue, e o excedente é filtrado pelos rins e eliminado na urina.",
+   "Há falta de glucagon, hormônio que promove a captação de glicose pelas células, e o excedente que sobra no sangue é eliminado na urina.",
+   "As células beta, ao serem destruídas, liberam toda a insulina de uma só vez, e o excesso de glicose é depositado nos rins.",
+   "Sem insulina, as células captam pouca glicose e o fígado não a armazena; a glicemia excede a reabsorção renal e há glicose na urina."
+  ],
+  "correct_index": 3,
+  "explanation": "A insulina promove a entrada de glicose nas células e o armazenamento hepático como glicogênio; sem ela, a glicose se acumula no sangue (hiperglicemia) e, ao exceder o limite de reabsorção dos túbulos renais, é eliminada na urina, arrastando água e causando poliúria e sede. Excesso de insulina causaria hipoglicemia. O glucagon eleva a glicemia e não promove captação. A destruição das células beta reduz a insulina, e a glicose não se deposita nos rins.",
+  "pt_hash": "a951b572e2b78fc6"
+ },
+ {
+  "id": "9077a0ac-3453-66f5-9c20-77a1f16785b5",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Ao fugir de um cachorro, uma pessoa sente o coração acelerado, as pupilas dilatadas e aumento da glicose no sangue. Qual hormônio é o principal responsável por essa resposta, e onde é produzido?",
+  "options": [
+   "Insulina, produzida pelas ilhotas do pâncreas, que libera glicose do glicogênio e prepara o corpo para o esforço.",
+   "Adrenalina, produzida pela medula das suprarrenais, que mobiliza glicose e prepara o corpo para o esforço.",
+   "Melatonina, produzida pela glândula pineal, que aumenta a vigília e a mobilização de glicose para os músculos.",
+   "Tiroxina, produzida pela tireoide, que eleva de imediato o metabolismo celular e a glicose em poucos segundos."
+  ],
+  "correct_index": 1,
+  "explanation": "Em situações de estresse agudo, a medula suprarrenal libera adrenalina, que acelera o coração, dilata pupilas e brônquios e estimula a glicogenólise, aumentando a glicose disponível. A insulina reduz a glicemia, em vez de elevá-la. A tiroxina age em escala de horas a dias, e não em segundos. A melatonina regula o ciclo sono-vigília e não prepara o corpo para luta ou fuga.",
+  "pt_hash": "fcc0d10c8c3a9a94"
+ },
+ {
+  "id": "967e02e6-bfc3-f812-25e5-9757eeb951f9",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Após a primeira dose de uma vacina, o nível de anticorpos no sangue sobe lentamente em duas semanas e depois cai. Uma segunda dose, meses depois, provoca elevação mais rápida e muito maior. Qual fator explica a resposta à segunda dose?",
+  "options": [
+   "A conversão dos anticorpos da primeira dose em células produtoras, o que acelera a resposta contra o antígeno.",
+   "A maior virulência do antígeno da segunda dose, que estimula mais intensamente os macrófagos e a produção de anticorpos.",
+   "A ativação de linfócitos B e T de memória, formados na primeira dose, que respondem mais depressa ao antígeno.",
+   "A presença dos anticorpos da primeira dose, que se somam diretamente aos novos anticorpos e dobram os níveis no sangue."
+  ],
+  "correct_index": 2,
+  "explanation": "Na resposta primária, linfócitos virgens precisam ser ativados e proliferar; parte deles vira células de memória, que na segunda exposição respondem mais rápido e em maior número, com produção abundante de anticorpos. Os anticorpos da primeira dose já foram em grande parte degradados e não explicam o aumento rápido. Anticorpos são proteínas e não se transformam em células. O antígeno da vacina tem a mesma composição nas duas doses.",
+  "pt_hash": "c35df7a27a451631"
+ },
+ {
+  "id": "9ab8da94-ff5a-67b6-9254-550899696c60",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "A lidocaína, anestésico local, bloqueia os canais de sódio dependentes de voltagem dos axônios sensoriais. Por que isso impede a sensação de dor?",
+  "options": [
+   "Sem a entrada de Na⁺, os neurotransmissores são sintetizados em excesso e saturam os receptores, bloqueando o sinal.",
+   "Sem a entrada de Na⁺, a bomba de sódio e potássio é desligada e a membrana permanece despolarizada, transmitindo um sinal contínuo.",
+   "Sem a entrada de Na⁺, a bainha de mielina é destruída e o impulso é desviado de volta ao receptor.",
+   "Sem a entrada de Na⁺, a despolarização não atinge o limiar e o potencial de ação não se propaga até o sistema nervoso central."
+  ],
+  "correct_index": 3,
+  "explanation": "A fase ascendente do potencial de ação depende da entrada de Na⁺ por canais dependentes de voltagem; bloqueados, o estímulo não deflagra o impulso, e o sinal doloroso não chega ao cérebro. A bomba de sódio e potássio não é desligada, e a membrana fica em repouso, e não despolarizada. A síntese de neurotransmissores não aumenta. A bainha de mielina permanece intacta, e o impulso simplesmente não se forma.",
+  "pt_hash": "aa80201f48a3c5ec"
+ },
+ {
+  "id": "9e22977c-7280-bfcf-da1f-d56039ce8a0c",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Um atleta passa quatro semanas treinando a 3 000 m de altitude, onde a pressão parcial de O₂ é menor. Ao retornar ao nível do mar, apresenta aumento do número de hemácias circulantes. Qual é a explicação fisiológica?",
+  "options": [
+   "A baixa oxigenação do sangue estimulou os rins a liberarem eritropoetina, hormônio que aumenta a produção de hemácias na medula óssea.",
+   "O frio da altitude estimulou a medula óssea a produzir plaquetas, que se transformam em hemácias ao chegar aos pulmões.",
+   "A baixa oxigenação estimulou os pulmões a produzirem hemácias nos alvéolos, que passaram a liberar mais hemoglobina ao sangue.",
+   "O aumento da frequência cardíaca multiplicou por mitose as hemácias circulantes, dobrando seu número sem a produção de novas células."
+  ],
+  "correct_index": 0,
+  "explanation": "A hipóxia estimula as células renais a secretar eritropoetina, que atua na medula óssea vermelha e aumenta a eritropoiese, elevando o hematócrito e a capacidade de transporte de O₂. Hemácias não são produzidas nos pulmões. Hemácias maduras de mamíferos não têm núcleo e não se dividem por mitose. Plaquetas são fragmentos celulares com função na coagulação e não se transformam em hemácias.",
+  "pt_hash": "196a759f408f7273"
+ },
+ {
+  "id": "abc26478-4d8f-2296-8a27-50d904d18ec2",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Uma pessoa picada por uma cobra venenosa recebe, no pronto-socorro, soro antiofídico. Qual é a característica desse tipo de imunização?",
+  "options": [
+   "Imunização ativa: o soro traz antígenos atenuados do veneno que estimulam a produção de anticorpos e geram memória duradoura.",
+   "Imunização passiva: o soro traz anticorpos que ficam permanentemente no organismo e dispensam doses em futuras picadas.",
+   "Imunização passiva: o soro traz anticorpos prontos, de ação imediata e temporária, sem estimular memória imunológica.",
+   "Imunização ativa: o soro traz células de defesa que se multiplicam no organismo e geram memória duradoura contra o veneno."
+  ],
+  "correct_index": 2,
+  "explanation": "O soro é produzido em animais imunizados e contém anticorpos prontos, que neutralizam o veneno de imediato; como o organismo do paciente não produziu a resposta, não há memória, e a proteção dura enquanto os anticorpos circulam. Vacinas, ao contrário, contêm antígenos e geram imunidade ativa e duradoura. O soro não contém células de defesa. Os anticorpos injetados são degradados em semanas, e uma nova picada exigiria nova dose.",
+  "pt_hash": "d1fbdd22300660d4"
+ },
+ {
+  "id": "ad60972e-9f4d-fc12-bed4-024c511c6fea",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Pessoas com aids desenvolvem infecções por microrganismos que raramente causam doença em indivíduos saudáveis. Qual alteração explica essa vulnerabilidade?",
+  "options": [
+   "O HIV infecta e destrói linfócitos T auxiliares (CD4), que coordenam a resposta imune, e a imunidade fica comprometida.",
+   "O HIV infecta e destrói as hemácias, e a falta de oxigênio nos tecidos impede a ação das células de defesa.",
+   "O HIV infecta e destrói os neutrófilos, único tipo celular responsável por produzir anticorpos contra vírus e bactérias.",
+   "O HIV bloqueia a produção de plaquetas, e as infecções se instalam por falta de coagulação nos locais de entrada."
+  ],
+  "correct_index": 0,
+  "explanation": "Os linfócitos T CD4 ativam linfócitos B e T citotóxicos e macrófagos; com sua destruição, o organismo perde coordenação imune e sucumbe a infecções oportunistas. O HIV não ataca hemácias, que não têm núcleo e não permitem a replicação viral. Neutrófilos não produzem anticorpos, função dos plasmócitos. Plaquetas e coagulação não são o alvo do vírus.",
+  "pt_hash": "3245546c07c250fe"
+ },
+ {
+  "id": "b46f3a18-a76d-f36c-927c-c6c8f9918932",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "A pepsina digere proteínas no estômago, com pH em torno de 2, mas perde a atividade ao chegar ao duodeno. O que explica essa perda?",
+  "options": [
+   "A pepsina é consumida na digestão das proteínas do quimo e não é reposta, por isso se esgota ao final do estômago.",
+   "A temperatura do duodeno é mais alta que a do estômago, o que desnatura a pepsina de modo irreversível ao longo do trajeto.",
+   "O bicarbonato do suco pancreático eleva o pH do duodeno a cerca de 8, alterando a forma da pepsina e anulando sua atividade.",
+   "A bile, produzida no fígado, digere a pepsina por ação enzimática, pois contém proteases que degradam as proteínas no duodeno."
+  ],
+  "correct_index": 2,
+  "explanation": "Cada enzima tem pH ótimo; a pepsina funciona em meio ácido, e a neutralização do quimo pelo bicarbonato do suco pancreático eleva o pH e altera a forma da enzima, que deixa de atuar. A bile não contém proteases e atua na emulsificação de gorduras. Enzimas não são consumidas na reação. A temperatura é a mesma ao longo do tubo digestório, em torno de 37 °C.",
+  "pt_hash": "c0e461538ad0c86d"
+ },
+ {
+  "id": "b6df614c-a874-035b-d8f7-47cbbf8cd76f",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Uma pessoa sente inchaço, gases e diarreia após tomar leite, e os sintomas desaparecem com leite sem lactose. Qual mecanismo explica o quadro?",
+  "options": [
+   "A alergia às proteínas do leite, mediada por anticorpos, lesa o fígado e impede a produção da bile necessária à digestão do leite.",
+   "O excesso de lactase quebra a lactose em glicose e galactose em quantidade excessiva, e a absorção rápida causa diarreia.",
+   "A falta de lactase impede a quebra da lactose, que chega ao intestino grosso, atrai água e é fermentada, formando gases.",
+   "A deficiência de amilase impede a quebra da lactose, que é absorvida inteira no estômago e provoca fermentação gástrica."
+  ],
+  "correct_index": 2,
+  "explanation": "A lactase da borda em escova do intestino delgado hidrolisa a lactose em glicose e galactose; quando falta, a lactose não digerida chega ao intestino grosso, aumenta a pressão osmótica e é fermentada pela microbiota, produzindo gases e diarreia. A amilase digere amido, e o estômago não absorve lactose. O excesso de lactase não causaria sintomas. A alergia à proteína do leite é um quadro imunológico distinto e não afeta a produção de bile.",
+  "pt_hash": "36de4a6a9ff8b9d4"
+ },
+ {
+  "id": "b7744a0d-4ebe-a39b-8211-f61b8695f375",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Durante a circulação sistêmica e pulmonar de um adulto saudável, o sangue deixa o ventrículo direito, passa pelos pulmões e retorna ao coração. Qual alternativa descreve corretamente o trajeto e o tipo de sangue no retorno?",
+  "options": [
+   "Pelas veias pulmonares até o átrio esquerdo, trazendo sangue rico em oxigênio",
+   "Pela artéria pulmonar até o átrio direito, trazendo sangue rico em oxigênio",
+   "Pelas veias cavas até o átrio direito, trazendo sangue rico em oxigênio",
+   "Pelas veias pulmonares até o átrio esquerdo, trazendo sangue pobre em oxigênio"
+  ],
+  "correct_index": 0,
+  "explanation": "O ventrículo direito bombeia sangue pobre em oxigênio pela artéria pulmonar até os pulmões, onde ocorre a hematose. O sangue oxigenado volta pelas veias pulmonares ao átrio esquerdo e segue para o ventrículo esquerdo. A afirmação de sangue venoso nas veias pulmonares é o erro comum, de que toda veia carrega sangue pobre em oxigênio. Retornar ao átrio direito é o trajeto da circulação sistêmica. Pela veia cava chega o sangue da circulação sistêmica, não o dos pulmões.",
+  "pt_hash": "63653aaa28bb2942"
+ },
+ {
+  "id": "bbc19aad-f9f9-8225-99ef-a2b2eb0a8137",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Em uma pessoa alérgica a pólen, o contato com o antígeno provoca espirros, coriza e coceira nos olhos. Qual processo ocorre na reação alérgica?",
+  "options": [
+   "Plaquetas reconhecem o pólen, aglutinam-se e liberam histamina, que causa vasodilatação e coceira nos olhos e no nariz.",
+   "Anticorpos IgE ligados a mastócitos reconhecem o alérgeno e provocam liberação de histamina, que causa vasodilatação e secreção.",
+   "Linfócitos T citotóxicos destroem as células do nariz e produzem enzimas que provocam espirros e coriza nas vias respiratórias.",
+   "Anticorpos IgE neutralizam o alérgeno e impedem a liberação de histamina, e os sintomas decorrem de uma infecção por vírus."
+  ],
+  "correct_index": 1,
+  "explanation": "Na alergia imediata, a exposição prévia induz a produção de IgE, que se liga aos mastócitos; no novo contato, o alérgeno se liga ao IgE e os mastócitos liberam histamina, que dilata vasos, aumenta a permeabilidade e estimula secreções e coceira. Linfócitos T citotóxicos não são os mediadores da rinite alérgica. Plaquetas não reconhecem o pólen. Os IgE não neutralizam o alérgeno de modo a bloquear a histamina, e a causa não é viral.",
+  "pt_hash": "03d12bafeef2ccb7"
+ },
+ {
+  "id": "be3dfe99-c88a-d3ad-a23b-398565d838a9",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Após a retirada cirúrgica da vesícula biliar, um paciente deve evitar refeições muito gordurosas, para reduzir desconfortos digestivos. Por que a digestão de gorduras fica menos eficiente sem esse órgão?",
+  "options": [
+   "A bile, produzida no fígado, chega ao duodeno de modo contínuo e menos concentrado, e emulsifica pior as gorduras.",
+   "A vesícula produz a lipase que digere as gorduras, e sem ela falta a enzima, de modo que os lipídios não são quebrados.",
+   "A vesícula produz a bile, que sem o órgão deixa de existir, e por isso as gorduras não podem ser emulsificadas.",
+   "A vesícula absorve as gorduras já digeridas no duodeno, e sem ela essas gorduras seguem para o intestino grosso."
+  ],
+  "correct_index": 0,
+  "explanation": "A bile é produzida pelo fígado; a vesícula apenas a armazena e concentra, liberando-a em maior quantidade quando chegam gorduras. Sem a vesícula, a bile flui de modo contínuo e em menor concentração, o que reduz a emulsificação em refeições gordurosas, mas não a suprime. A lipase é produzida pelo pâncreas. A absorção das gorduras ocorre no intestino delgado, pelas vilosidades, e não na vesícula.",
+  "pt_hash": "ae4dfc88a47336e3"
+ },
+ {
+  "id": "d0f5dd7f-8394-afe2-c83e-f9d598b82936",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Após uma tarde de exercício sob sol forte, sem beber água, uma pessoa elimina pouca urina e de cor amarelo-escura. Qual mecanismo hormonal contribui para esse resultado?",
+  "options": [
+   "A desidratação aumenta a liberação de insulina, que faz os rins reterem água para compensar a perda pelo suor.",
+   "A desidratação aumenta o ADH da neuro-hipófise, que eleva a reabsorção de água nos rins e concentra a urina.",
+   "A desidratação aumenta a liberação de adrenalina, que contrai os túbulos renais e impede a formação de urina.",
+   "A desidratação reduz a liberação de ADH, o que diminui a filtração glomerular e produz pouca urina, de cor escura."
+  ],
+  "correct_index": 1,
+  "explanation": "A perda de água aumenta a osmolaridade do sangue; o hipotálamo estimula a neuro-hipófise a liberar ADH, que aumenta a permeabilidade à água dos túbulos coletores. A água é reabsorvida e a urina se torna escassa e concentrada. A redução de ADH levaria a mais urina e mais diluída. A insulina não regula a retenção renal de água. A adrenalina não impede a formação de urina por contração dos túbulos.",
+  "pt_hash": "e2f903ae991e0939"
+ },
+ {
+  "id": "d3c32981-0025-6801-cb1b-b309113eb78f",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Diante de um susto, o sistema nervoso simpático é ativado. Que conjunto de efeitos é esperado?",
+  "options": [
+   "Contração das pupilas, aumento da frequência cardíaca e redução do fluxo de sangue para os músculos.",
+   "Contração das pupilas, redução da frequência cardíaca e aumento do peristaltismo intestinal.",
+   "Dilatação das pupilas, redução da frequência cardíaca e aumento da secreção de saliva.",
+   "Dilatação das pupilas, aumento da frequência cardíaca e redução da atividade digestória."
+  ],
+  "correct_index": 3,
+  "explanation": "O simpático prepara o organismo para luta ou fuga: dilata as pupilas, acelera o coração, dilata brônquios, direciona sangue para os músculos e inibe a digestão. O conjunto de contração pupilar, bradicardia e peristaltismo aumentado é típico do parassimpático. A mistura de dilatação pupilar com bradicardia e mais saliva mistura efeitos de dois sistemas. O fluxo muscular aumenta, e não diminui, durante a ativação simpática.",
+  "pt_hash": "0dc3634c6788ee73"
+ },
+ {
+  "id": "d5968047-f009-eb55-d199-0edf48561f52",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "A pepsina é ativa em pH em torno de 2, no estômago, mas perde a atividade ao passar para o duodeno, onde a digestão de proteínas continua pela ação de outras enzimas. Qual explicação é adequada para esse fato?",
+  "options": [
+   "O bicarbonato do suco pancreático neutraliza o quimo ácido e eleva o pH; a pepsina se inativa e tripsina e quimotripsina atuam em pH levemente alcalino.",
+   "A bile, ao emulsificar os lipídios, desnatura a pepsina, e as proteínas passam a ser digeridas apenas por lipases pancreáticas, que atuam em qualquer faixa de pH.",
+   "A pepsina é consumida integralmente na digestão gástrica, e o duodeno produz uma nova pepsina, mais eficiente em meio fortemente ácido e adaptada ao intestino.",
+   "A pepsina é inibida no duodeno pela falta de substrato, pois as proteínas já foram totalmente digeridas no estômago, e as demais enzimas atuam só sobre lipídios."
+  ],
+  "correct_index": 0,
+  "explanation": "O suco pancreático é rico em bicarbonato, que neutraliza o ácido clorídrico do quimo e eleva o pH duodenal para perto de 8; nessa faixa a pepsina perde a conformação ativa, enquanto tripsina e quimotripsina, secretadas na forma inativa e ativadas no intestino, trabalham bem. A bile emulsifica lipídios e não desnatura a pepsina, e lipases não digerem proteínas. As proteínas não são totalmente digeridas no estômago: chegam ao duodeno como polipeptídios e continuam sendo digeridas. A pepsina não é regenerada pelo duodeno: o que muda é o pH do meio.",
+  "pt_hash": "2e8bd4820555ce3b"
+ },
+ {
+  "id": "db0f2000-3fb1-f2b8-bd82-7895647127e4",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Uma pessoa picada por uma serpente peçonhenta recebe no pronto-socorro o soro antiofídico. Já uma criança, em consulta de rotina, recebe uma vacina. Sobre a diferença entre os dois tratamentos, qual afirmação está correta?",
+  "options": [
+   "O soro estimula a produção de células de memória duradouras no paciente, enquanto a vacina fornece anticorpos prontos",
+   "A vacina protege de modo imediato, por conter anticorpos prontos, enquanto o soro leva semanas para agir no paciente",
+   "O soro fornece anticorpos prontos, com efeito imediato e temporário, enquanto a vacina estimula o organismo a produzi-los",
+   "Ambos contêm antígenos enfraquecidos do agente agressor e induzem a mesma resposta imunológica, ativa e duradoura"
+  ],
+  "correct_index": 2,
+  "explanation": "O soro traz anticorpos prontos, produzidos em outro animal, e confere imunidade passiva, imediata e temporária, adequada para neutralizar a toxina já presente. A vacina contém antígenos atenuados ou inativados e estimula o organismo a produzir os próprios anticorpos e células de memória, imunidade ativa e duradoura. Dizer que o soro gera memória duradoura inverte os conceitos. Afirmar que ambos têm antígenos ou que a vacina é imediata também está errado, pois a resposta vacinal leva dias ou semanas.",
+  "pt_hash": "4cccbc37cb7d2df2"
+ },
+ {
+  "id": "e761e526-aef0-f232-b975-32098a0b2954",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "No coração de um mamífero, qual vaso conduz o sangue já oxigenado nos pulmões até o átrio esquerdo?",
+  "options": [
+   "As veias pulmonares, que levam o sangue arterial dos pulmões ao átrio esquerdo.",
+   "A artéria pulmonar, que leva o sangue dos pulmões ao átrio esquerdo, já rico em oxigênio.",
+   "A aorta, que leva o sangue dos pulmões diretamente ao átrio esquerdo, por ser a artéria mais calibrosa.",
+   "A veia cava superior, que traz o sangue dos pulmões ao átrio esquerdo, já rico em oxigênio."
+  ],
+  "correct_index": 0,
+  "explanation": "Na pequena circulação, as veias pulmonares trazem o sangue oxigenado dos pulmões ao átrio esquerdo, e são exceção por conduzirem sangue arterial. A artéria pulmonar sai do ventrículo direito levando sangue venoso aos pulmões. A veia cava superior traz sangue pobre em oxigênio da parte superior do corpo ao átrio direito. A aorta parte do ventrículo esquerdo e distribui o sangue ao corpo, e não o traz ao átrio.",
+  "pt_hash": "a031407efa301d3c"
+ },
+ {
+  "id": "ebe616f5-140f-9c0f-3af1-23ec97a796e2",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Uma pessoa encosta a mão em uma panela quente e a retira imediatamente, antes mesmo de sentir a dor. Esse tipo de resposta rápida e involuntária é chamado de ato reflexo. Em um ato reflexo simples, a resposta é elaborada principalmente",
+  "options": [
+   "pelo hipotálamo, que libera hormônios para contrair o músculo.",
+   "pelo córtex cerebral, após a pessoa decidir conscientemente retirar a mão.",
+   "pelo cerebelo, responsável pelo planejamento dos movimentos voluntários.",
+   "pela medula espinal, sem necessidade de passar pela decisão consciente do cérebro."
+  ],
+  "correct_index": 3,
+  "explanation": "No ato reflexo simples, o neurônio sensitivo leva o estímulo à medula espinal, onde um neurônio de associação ativa o neurônio motor, que gera a resposta; a sensação de dor chega ao cérebro depois. A alternativa B descreve um ato voluntário. A B atribui ao cerebelo funções de coordenação e equilíbrio, não de reflexo simples. A C confunde com o controle hormonal, que é mais lento.",
+  "pt_hash": "ad043755a4ab15e9"
+ },
+ {
+  "id": "f189bc8a-3725-5ba6-4607-45dca027a122",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "O sistema nervoso humano é dividido em sistema nervoso central (SNC) e sistema nervoso periférico (SNP). Quais estruturas formam o SNC?",
+  "options": [
+   "O encéfalo e a medula espinal.",
+   "Os nervos e os gânglios espalhados pelo corpo.",
+   "Os nervos cranianos e os nervos espinais.",
+   "Apenas o cérebro e o cerebelo."
+  ],
+  "correct_index": 0,
+  "explanation": "O SNC é formado pelo encéfalo (cérebro, cerebelo e tronco encefálico) e pela medula espinal. A alternativa B descreve o SNP, formado por nervos e gânglios. A C é incompleta, pois deixa de fora o tronco encefálico e a medula. A D também cita estruturas do SNP, já que os nervos cranianos e espinais ligam o SNC ao corpo.",
+  "pt_hash": "cb8d20134d3011a8"
+ },
+ {
+  "id": "f433e0b7-4f5b-9b5a-461d-29b3491cb220",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Um paciente apresenta, em exame de sangue, tiroxina (T4) acima do normal e hormônio estimulante da tireoide (TSH) abaixo do normal. Considerando o mecanismo de retroalimentação negativa do eixo hipotálamo-hipófise-tireoide, qual interpretação é coerente?",
+  "options": [
+   "A hipófise secreta TSH em excesso, o que estimula a tireoide e explica os níveis elevados de T4 observados no sangue.",
+   "A tireoide está com a produção reduzida, e a hipófise diminui o TSH para evitar que a glândula seja ainda mais estimulada.",
+   "A tireoide produz T4 em excesso por conta própria, e esse excesso inibe a hipófise, que reduz a secreção de TSH.",
+   "O hipotálamo deixou de responder ao T4, de modo que a hipófise secreta TSH sem controle e a tireoide se atrofia lentamente."
+  ],
+  "correct_index": 2,
+  "explanation": "Na retroalimentação negativa, T4 elevado inibe hipotálamo e hipófise, reduzindo TSH. O quadro de T4 alto com TSH baixo indica, portanto, uma tireoide que produz hormônio de modo autônomo, como no hipertireoidismo primário. Se o problema fosse uma hipófise com TSH excessivo, o TSH estaria alto, e não baixo. A tireoide hipoativa daria T4 baixo, com TSH alto como tentativa de compensar. A tireoide atrofiada também não explica T4 elevado.",
+  "pt_hash": "b449afba9342bfca"
+ },
+ {
+  "id": "f50dc22c-ecd2-6cb4-e284-7f2d544ea84e",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "O neurônio é a célula básica do sistema nervoso. Em sua estrutura típica, os dendritos e o axônio têm funções diferentes na transmissão do impulso nervoso. Qual alternativa descreve corretamente essas funções?",
+  "options": [
+   "Os dendritos recebem estímulos e o axônio conduz o impulso para outras células.",
+   "Os dendritos e o axônio apenas sustentam o neurônio, sem conduzir impulsos.",
+   "Os dendritos conduzem o impulso para longe do corpo celular e o axônio o recebe.",
+   "Os dendritos produzem hormônios e o axônio armazena nutrientes."
+  ],
+  "correct_index": 0,
+  "explanation": "Os dendritos são prolongamentos que recebem estímulos de outras células e levam o impulso ao corpo celular; o axônio conduz o impulso para longe, até outras células. A alternativa D atribui funções endócrinas e de reserva que não são as principais deles. A B inverte as funções. A C é falsa, pois ambos participam diretamente da condução do impulso.",
+  "pt_hash": "e5edbbc60eba0a6d"
+ },
+ {
+  "id": "fb0b05a9-d768-b75b-05d3-5bd18eab1f82",
+  "root": "Corpo Humano e Fisiologia",
+  "prompt": "Na esclerose múltipla, o sistema imune ataca a mielina dos axônios do sistema nervoso central, e surgem fraqueza e lentidão nas respostas. Por que a perda de mielina compromete a transmissão dos impulsos?",
+  "options": [
+   "A mielina bombeia íons sódio e potássio; sem ela, o gradiente iônico se dissipa e o potencial de repouso desaparece.",
+   "A mielina produz o neurotransmissor liberado nas sinapses; sem ela, a comunicação entre neurônios é interrompida.",
+   "A mielina isola o axônio e permite a condução saltatória; sem ela, o impulso se propaga mais devagar e pode se dissipar.",
+   "A mielina forma os dendritos que recebem sinais; sem ela, o neurônio não capta estímulos vindos de outras células nervosas."
+  ],
+  "correct_index": 2,
+  "explanation": "A bainha de mielina, formada por oligodendrócitos no sistema nervoso central, isola o axônio e concentra a despolarização nos nódulos de Ranvier, o que acelera a condução (saltatória); sua perda torna o impulso lento e pode bloqueá-lo. A mielina não sintetiza neurotransmissores, que são produzidos no corpo celular e no terminal. O gradiente iônico depende da bomba de sódio e potássio na membrana do axônio. Dendritos são prolongamentos do neurônio, sem relação com a mielina.",
+  "pt_hash": "afa0b6dfc4e8d9c7"
+ },
+ {
+  "id": "05bb3fa9-b528-e587-d3c3-9d6a9e8f9222",
+  "root": "Ecologia",
+  "prompt": "Em um fragmento de mata vivem 3.800 macacos. Em um ano, houve 494 nascimentos, 152 mortes, 380 indivíduos que chegaram de fora (imigração) e 304 que saíram (emigração). Qual foi a taxa de crescimento anual da população, em relação ao tamanho inicial, em %?",
+  "options": [
+   "9,00%",
+   "27,00%",
+   "11,00%",
+   "9,91%"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Variação = 494 − 152 + 380 − 304 = 418; taxa = 418/3.800 = 11,00%. O valor correto é 11,00%. Os demais valores vêm de erros comuns de raciocínio: 9,00% resulta de quem desconsiderou imigração e emigração; 27,00% resulta de quem somou os emigrantes em vez de subtraí-los; 9,91% resulta de quem usou a população final como base da porcentagem. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "59d45478d5e7f82a"
+ },
+ {
+  "id": "063e326c-546a-6f01-edfc-477f3481696d",
+  "root": "Ecologia",
+  "prompt": "Em uma ilha vivem 750 tartarugas. Em um ano, houve 67 nascimentos, 30 mortes, 22 indivíduos que chegaram de fora (imigração) e 45 que saíram (emigração). Qual foi a taxa de crescimento anual da população, em relação ao tamanho inicial, em %?",
+  "options": [
+   "4,93%",
+   "13,87%",
+   "1,83%",
+   "1,87%"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Variação = 67 − 30 + 22 − 45 = 14; taxa = 14/750 = 1,87%. O valor correto é 1,87%. Os demais valores vêm de erros comuns de raciocínio: 4,93% resulta de quem desconsiderou imigração e emigração; 13,87% resulta de quem somou os emigrantes em vez de subtraí-los; 1,83% resulta de quem usou a população final como base da porcentagem. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "a7c76f3cbe198ffb"
+ },
+ {
+  "id": "066addd1-126a-8ef7-d35e-137dc5acca78",
+  "root": "Ecologia",
+  "prompt": "Em um parque vivem 3.650 capivaras. Em um ano, houve 693 nascimentos, 146 mortes, 255 indivíduos que chegaram de fora (imigração) e 219 que saíram (emigração). Qual foi a taxa de crescimento anual da população, em relação ao tamanho inicial, em %?",
+  "options": [
+   "13,77%",
+   "27,97%",
+   "14,99%",
+   "15,97%"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Variação = 693 − 146 + 255 − 219 = 583; taxa = 583/3.650 = 15,97%. O valor correto é 15,97%. Os demais valores vêm de erros comuns de raciocínio: 14,99% resulta de quem desconsiderou imigração e emigração; 27,97% resulta de quem somou os emigrantes em vez de subtraí-los; 13,77% resulta de quem usou a população final como base da porcentagem. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "69a5812719cf8ab5"
+ },
+ {
+  "id": "09416bb3-1894-ac33-ded5-aa8805fc514f",
+  "root": "Ecologia",
+  "prompt": "Em um lago vivem 4.450 peixes. Em um ano, houve 756 nascimentos, 311 mortes, 133 indivíduos que chegaram de fora (imigração) e 44 que saíram (emigração). Qual foi a taxa de crescimento anual da população, em relação ao tamanho inicial, em %?",
+  "options": [
+   "12,00%",
+   "13,98%",
+   "10,71%",
+   "10,00%"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: Variação = 756 − 311 + 133 − 44 = 534; taxa = 534/4.450 = 12,00%. O valor correto é 12,00%. Os demais valores vêm de erros comuns de raciocínio: 10,00% resulta de quem desconsiderou imigração e emigração; 13,98% resulta de quem somou os emigrantes em vez de subtraí-los; 10,71% resulta de quem usou a população final como base da porcentagem. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "69100762ec912ec7"
+ },
+ {
+  "id": "0b893caa-69df-f1ba-8619-14ae926920a0",
+  "root": "Ecologia",
+  "prompt": "Os cupins se alimentam de madeira, mas não digerem a celulose sozinhos. No intestino deles vivem protozoários flagelados que digerem a celulose, recebendo abrigo e alimento. Sem os protozoários, o cupim morre de fome, e sem o cupim os protozoários não sobrevivem. Que relação ecológica descreve essa interação?",
+  "options": [
+   "Comensalismo, pois só os protozoários se beneficiam e o cupim não é afetado",
+   "Predação, pois os protozoários consomem o hospedeiro para obter a celulose",
+   "Parasitismo, pois os protozoários se alimentam à custa do cupim e o prejudicam",
+   "Mutualismo, pois as duas espécies se beneficiam e não vivem separadas"
+  ],
+  "correct_index": 3,
+  "explanation": "Há benefício mútuo e dependência obrigatória, característica do mutualismo (protocooperação seria a versão facultativa, sem dependência). Comensalismo exige que um se beneficie sem afetar o outro, o que não ocorre, pois ambos ganham. Parasitismo implica prejuízo ao hospedeiro, mas aqui o cupim é beneficiado. Predação envolve a morte do alimento, e os protozoários não matam o cupim para se alimentar.",
+  "pt_hash": "ba1af9f6c70d8d56"
+ },
+ {
+  "id": "0f15badb-2363-37d9-008c-0be9d6d4dded",
+  "root": "Ecologia",
+  "prompt": "Em regiões industriais, a chuva pode apresentar pH bem inferior a 5,6, o que danifica monumentos de mármore e florestas. Qual é a origem dessa chuva ácida?",
+  "options": [
+   "Óxidos de enxofre e de nitrogênio da queima de combustíveis reagem com a água da atmosfera e formam ácidos sulfúrico e nítrico.",
+   "Clorofluorcarbonos de aerossóis e refrigeradores reagem com a água das nuvens e originam ácido clorídrico em grande quantidade.",
+   "Metano de aterros e rebanhos reage com o vapor-d'água e produz ácido metanoico em concentração suficiente para corroer o mármore.",
+   "Fosfatos de detergentes carregados pelo vento se dissolvem na água das nuvens e formam ácido fosfórico concentrado."
+  ],
+  "correct_index": 0,
+  "explanation": "SO₂ e NOx, emitidos na queima de carvão e derivados do petróleo, são oxidados e dissolvidos nas gotas de água, formando H₂SO₄ e HNO₃, que reduzem o pH da chuva. Os CFCs atuam na destruição do ozônio, não na acidez da chuva. Os fosfatos dos detergentes causam eutrofização na água, e não chegam à atmosfera em quantidade relevante. O metano é um gás de efeito estufa, e não produz ácido forte suficiente para a acidificação observada.",
+  "pt_hash": "4654f5579cc27856"
+ },
+ {
+  "id": "17af5318-7650-2bb1-c79f-0363d2afd1f4",
+  "root": "Ecologia",
+  "prompt": "O mexilhão-dourado, nativo da Ásia, chegou à América do Sul na água de lastro de navios e hoje obstrui tubulações de usinas e reduz populações de moluscos nativos. O que mais contribui para o rápido aumento populacional de uma espécie exótica invasora como essa?",
+  "options": [
+   "A ocupação de um nicho ecológico totalmente vago, pois a espécie exótica chega a ambientes sem nenhuma espécie semelhante.",
+   "A ausência de predadores, parasitas e doenças específicos que controlavam a espécie na origem, somada à alta capacidade reprodutiva.",
+   "Mutações dirigidas, induzidas pelo novo ambiente, que tornam rapidamente os indivíduos mais resistentes aos competidores nativos.",
+   "A alimentação de matéria orgânica morta, que é abundante e, por isso, gera pouca competição com as espécies nativas."
+  ],
+  "correct_index": 1,
+  "explanation": "Ao chegar a um ambiente novo, a espécie escapa dos inimigos naturais que regulavam sua população, e uma alta taxa reprodutiva faz o número de indivíduos crescer depressa. As mutações não são induzidas nem dirigidas pelo ambiente. Em geral há espécies nativas com nichos sobrepostos, e é a competição com elas que a invasora vence. O mexilhão-dourado é filtrador e se alimenta de plâncton, de modo que compete com moluscos nativos.",
+  "pt_hash": "a293c75ad7d9556b"
+ },
+ {
+  "id": "1936c729-482d-d4aa-89d4-ab5b600d6eae",
+  "root": "Ecologia",
+  "prompt": "Fungos que envolvem as raízes de pinheiros aumentam a absorção de água e de sais minerais pela planta e recebem dela açúcares produzidos na fotossíntese. Como se classifica essa relação?",
+  "options": [
+   "Comensalismo, em que o fungo se beneficia dos açúcares sem afetar a planta, que permaneceria neutra.",
+   "Competição, em que fungo e planta disputam os mesmos nutrientes e ambos têm menor crescimento.",
+   "Parasitismo, em que o fungo retira açúcares da planta e causa prejuízo, mesmo que ela absorva mais água.",
+   "Mutualismo, relação interespecífica em que ambos se beneficiam e obtêm vantagem na sobrevivência."
+  ],
+  "correct_index": 3,
+  "explanation": "Na micorriza, o fungo amplia a superfície de absorção e fornece água e sais, e a planta fornece carboidratos; ambos ganham, o que define o mutualismo. No parasitismo, só uma espécie ganha, à custa da outra, e aqui a planta cresce melhor. No comensalismo, a planta seria indiferente, o que não ocorre, pois recebe nutrientes. Em competição, ambos perderiam, e os dois se beneficiam.",
+  "pt_hash": "82f6f0f181dc8572"
+ },
+ {
+  "id": "1ac79327-6624-3fe4-256a-6bdaee85cb3c",
+  "root": "Ecologia",
+  "prompt": "Em laboratório, duas espécies de paramécio com a mesma dieta foram cultivadas juntas, com quantidade limitada de alimento. Após algumas semanas, apenas uma sobreviveu. Qual conceito ecológico ilustra o resultado?",
+  "options": [
+   "Amensalismo: uma espécie prejudicou a outra sem obter nenhum benefício, e a outra morreu por causa disso.",
+   "Exclusão competitiva: espécies de nichos muito sobrepostos competem, e a mais eficiente elimina a outra.",
+   "Mutualismo: as duas espécies trocam benefícios, mas a mais eficiente acabou absorvendo a outra no meio de cultura.",
+   "Predação: uma espécie passou a consumir a outra e a eliminou do meio de cultura, reduzindo a concorrência."
+  ],
+  "correct_index": 1,
+  "explanation": "O princípio da exclusão competitiva diz que duas espécies com o mesmo nicho e recursos limitados não coexistem por tempo indefinido: a de maior eficiência no uso do recurso elimina a outra. Não há benefício recíproco, de modo que não é mutualismo. Paramécios não se predam entre si, e a eliminação ocorre pela disputa do alimento. No amensalismo, não haveria disputa pelo recurso, e a espécie que vence se beneficia da ausência da concorrente.",
+  "pt_hash": "6408ae453cdea27e"
+ },
+ {
+  "id": "1de67e0b-ffb2-ecf4-a80d-4b39df6979be",
+  "root": "Ecologia",
+  "prompt": "Em um parque vivem 1.850 capivaras. Em um ano, houve 277 nascimentos, 74 mortes, 18 indivíduos que chegaram de fora (imigração) e 129 que saíram (emigração). Qual é o tamanho da população ao final do ano?",
+  "options": [
+   "2.164",
+   "2.053",
+   "1.942",
+   "2.200"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: N = 1.850 + 277 − 74 + 18 − 129 = 1942. O valor correto é 1.942. Os demais valores vêm de erros comuns de raciocínio: 2.053 resulta de quem desconsiderou imigração e emigração; 2.200 resulta de quem somou os emigrantes em vez de subtraí-los; 2.164 resulta de quem inverteu o sentido do saldo migratório. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "07eb41dce1187640"
+ },
+ {
+  "id": "1f2f9a35-b79f-b6f0-055c-fad400b47502",
+  "root": "Ecologia",
+  "prompt": "Em um parque vivem 1.750 capivaras. Em um ano, houve 140 nascimentos, 87 mortes, 157 indivíduos que chegaram de fora (imigração) e 122 que saíram (emigração). Qual é o tamanho da população ao final do ano?",
+  "options": [
+   "1.838",
+   "2.082",
+   "1.803",
+   "1.768"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: N = 1.750 + 140 − 87 + 157 − 122 = 1838. O valor correto é 1.838. Os demais valores vêm de erros comuns de raciocínio: 1.803 resulta de quem desconsiderou imigração e emigração; 2.082 resulta de quem somou os emigrantes em vez de subtraí-los; 1.768 resulta de quem inverteu o sentido do saldo migratório. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "d755408704ac1e59"
+ },
+ {
+  "id": "21cbc945-0c08-ed57-2465-dca0c7aab010",
+  "root": "Ecologia",
+  "prompt": "Em uma reserva vivem 750 veados. Em um ano, houve 112 nascimentos, 30 mortes, 75 indivíduos que chegaram de fora (imigração) e 45 que saíram (emigração). Qual foi a taxa de crescimento anual da população, em relação ao tamanho inicial, em %?",
+  "options": [
+   "26,93%",
+   "12,99%",
+   "10,93%",
+   "14,93%"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Variação = 112 − 30 + 75 − 45 = 112; taxa = 112/750 = 14,93%. O valor correto é 14,93%. Os demais valores vêm de erros comuns de raciocínio: 10,93% resulta de quem desconsiderou imigração e emigração; 26,93% resulta de quem somou os emigrantes em vez de subtraí-los; 12,99% resulta de quem usou a população final como base da porcentagem. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "f26816f26db3f827"
+ },
+ {
+  "id": "252c6de5-0d6b-5b32-4953-b502570a1364",
+  "root": "Ecologia",
+  "prompt": "Em uma ilha vivem 4.450 tartarugas. Em um ano, houve 1023 nascimentos, 178 mortes, 311 indivíduos que chegaram de fora (imigração) e 267 que saíram (emigração). Qual foi a taxa de crescimento anual da população, em relação ao tamanho inicial, em %?",
+  "options": [
+   "19,98%",
+   "16,65%",
+   "18,99%",
+   "31,98%"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: Variação = 1023 − 178 + 311 − 267 = 889; taxa = 889/4.450 = 19,98%. O valor correto é 19,98%. Os demais valores vêm de erros comuns de raciocínio: 18,99% resulta de quem desconsiderou imigração e emigração; 31,98% resulta de quem somou os emigrantes em vez de subtraí-los; 16,65% resulta de quem usou a população final como base da porcentagem. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "1cbfd681215f6b89"
+ },
+ {
+  "id": "298f50c9-f043-6f31-a2c2-2227d8a93691",
+  "root": "Ecologia",
+  "prompt": "Em uma reserva vivem 3.800 veados. Em um ano, houve 380 nascimentos, 342 mortes, 304 indivíduos que chegaram de fora (imigração) e 76 que saíram (emigração). Qual é o tamanho da população ao final do ano?",
+  "options": [
+   "3.838",
+   "4.218",
+   "4.066",
+   "3.610"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: N = 3.800 + 380 − 342 + 304 − 76 = 4066. O valor correto é 4.066. Os demais valores vêm de erros comuns de raciocínio: 3.838 resulta de quem desconsiderou imigração e emigração; 4.218 resulta de quem somou os emigrantes em vez de subtraí-los; 3.610 resulta de quem inverteu o sentido do saldo migratório. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "6f9c6d4024408079"
+ }
+]

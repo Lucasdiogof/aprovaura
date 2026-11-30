@@ -3,7 +3,8 @@ Formato .en/.es.json: {id: {"prompt":..., "options":[...], "explanation": opcion
 import sys, json, re, os
 base = os.path.join("docs","content","i18n_lotes",sys.argv[1])
 src = json.load(open(base+".src.json",encoding="utf-8"))
-nums = lambda s: sorted(re.findall(r"\d+(?:[.,]\d+)?", s))
+_mil = lambda s: re.sub(r"\b([1-9]\d{0,2})[.,\s ](\d{3})\b", r"\1\2", s)  # 5 040 = 5.040 = 5,040
+nums = lambda s: sorted(re.findall(r"\d+(?:[.,]\d+)?", _mil(s)))
 bad = 0
 for loc in ("en","es"):
     tr = json.load(open(f"{base}.{loc}.json",encoding="utf-8"))
@@ -21,5 +22,11 @@ for loc in ("en","es"):
         for o,p in zip(t["options"],r["options"]):
             if not 0.3 < (len(o)+1)/(len(p)+1) < 3.5: errs.append("tamanho_opcao"); break
         if not 0.3 < len(t["prompt"])/max(1,len(r["prompt"])) < 3.5: errs.append("tamanho_prompt")
+        if r.get("explanation"):
+            e = t.get("explanation") or ""
+            if not e.strip(): errs.append("sem_explicacao")
+            else:
+                if n(r["explanation"])!=n(e): errs.append("numeros_explicacao")
+                if not 0.3 < len(e)/len(r["explanation"]) < 3.5: errs.append("tamanho_explicacao")
         if errs: print(loc,r["id"],errs); bad+=1
 print("problemas:",bad)

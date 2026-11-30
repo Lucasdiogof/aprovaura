@@ -1,0 +1,1002 @@
+{
+ "2c11a637-c086-873c-a224-f9722e54b579": {
+  "prompt": "En una encuesta con 58 estudiantes, 25 practican fútbol, 33 practican voleibol y 15 practican ambos deportes. ¿Cuántos practican al menos uno de los dos deportes?",
+  "options": [
+   "28 estudiantes",
+   "15 estudiantes",
+   "58 estudiantes",
+   "43 estudiantes"
+  ],
+  "explanation": "Resolución: n(A ∪ B) = 25 + 33 − 15 = 43. El valor correcto es 43 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 58 estudiantes resulta de quien sumó los dos grupos sin descontar la intersección (contó dos veces a quienes practican ambos); 15 estudiantes resulta de quien informó a los que no practican ninguno de los deportes; 28 estudiantes resulta de quien descontó la intersección dos veces. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "2f27e3f2-5ed1-1072-30ca-087367ed5af7": {
+  "prompt": "En una encuesta con 41 estudiantes, 24 practican fútbol, 22 practican voleibol y 10 practican ambos deportes. ¿Cuántos practican solo fútbol?",
+  "options": [
+   "36 estudiantes",
+   "24 estudiantes",
+   "14 estudiantes",
+   "2 estudiantes"
+  ],
+  "explanation": "Resolución: Solo fútbol = 24 − 10 = 14. El valor correcto es 14 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 24 estudiantes resulta de quien contó a todos los que juegan fútbol, incluso a los que practican ambos; 36 estudiantes resulta de quien informó a los que practican al menos un deporte; 2 estudiantes resulta de quien restó las cantidades de los dos deportes en lugar de descontar la intersección. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "3177d49c-7cac-ba9c-2502-2c9c1fcd0b67": {
+  "prompt": "En una encuesta con 52 estudiantes, 35 practican fútbol, 27 practican voleibol y 15 practican ambos deportes. ¿Cuántos practican al menos uno de los dos deportes?",
+  "options": [
+   "32 estudiantes",
+   "5 estudiantes",
+   "47 estudiantes",
+   "62 estudiantes"
+  ],
+  "explanation": "Resolución: n(A ∪ B) = 35 + 27 − 15 = 47. El valor correcto es 47 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 62 estudiantes resulta de quien sumó los dos grupos sin descontar la intersección (contó dos veces a quienes practican ambos); 5 estudiantes resulta de quien informó a los que no practican ninguno de los deportes; 32 estudiantes resulta de quien descontó la intersección dos veces. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "36ef1d34-a79b-4331-ae91-d23b4c962235": {
+  "prompt": "En una encuesta con 45 estudiantes, 24 practican fútbol, 16 practican voleibol y 10 practican ambos deportes. ¿Cuántos no practican ninguno de los dos deportes?",
+  "options": [
+   "30 estudiantes",
+   "15 estudiantes",
+   "5 estudiantes",
+   "21 estudiantes"
+  ],
+  "explanation": "Resolución: Ninguno = 45 − (24 + 16 − 10) = 15. El valor correcto es 15 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 5 estudiantes resulta de quien descontó los dos grupos del total sin devolver la intersección, contada dos veces; 30 estudiantes resulta de quien informó a los que practican al menos un deporte; 21 estudiantes resulta de quien descontó solo a los que juegan fútbol. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "390ce48b-df7a-f994-cd05-b94c3544ec26": {
+  "prompt": "En una encuesta con 39 estudiantes, 22 practican fútbol, 20 practican voleibol y 8 practican ambos deportes. ¿Cuántos practican al menos uno de los dos deportes?",
+  "options": [
+   "34 estudiantes",
+   "42 estudiantes",
+   "26 estudiantes",
+   "5 estudiantes"
+  ],
+  "explanation": "Resolución: n(A ∪ B) = 22 + 20 − 8 = 34. El valor correcto es 34 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 42 estudiantes resulta de quien sumó los dos grupos sin descontar la intersección (contó dos veces a quienes practican ambos); 5 estudiantes resulta de quien informó a los que no practican ninguno de los deportes; 26 estudiantes resulta de quien descontó la intersección dos veces. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "3bf58803-7069-89d0-cf52-6bfde076907b": {
+  "prompt": "En una encuesta con 120 personas, 70 leen el periódico A, 60 leen el periódico B y 20 no leen ninguno de los dos. ¿Cuántas personas leen los dos periódicos?",
+  "options": [
+   "30",
+   "50",
+   "10",
+   "20"
+  ],
+  "explanation": "Leen al menos un periódico 120 − 20 = 100 personas. Por inclusión-exclusión, n(A ∪ B) = n(B) + n(A) − n(A ∩ B), entonces 100 = 130 − n(A ∩ B) y n(A ∩ B) = 30. El valor 10 usa el total de 120, olvidando a las 20 personas que no leen ningún periódico. El valor 20 es el número de los que no leen ninguno. El valor 50 es el número de personas que no leen el periódico A (120 − 70)."
+ },
+ "42a36d2d-8f24-66a5-1f95-21789705122a": {
+  "prompt": "En una encuesta con 60 estudiantes, 32 practican fútbol, 30 practican voleibol y 12 practican ambos deportes. ¿Cuántos practican solo fútbol?",
+  "options": [
+   "32 estudiantes",
+   "2 estudiantes",
+   "50 estudiantes",
+   "20 estudiantes"
+  ],
+  "explanation": "Resolución: Solo fútbol = 32 − 12 = 20. El valor correcto es 20 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 32 estudiantes resulta de quien contó a todos los que juegan fútbol, incluso a los que practican ambos; 50 estudiantes resulta de quien informó a los que practican al menos un deporte; 2 estudiantes resulta de quien restó las cantidades de los dos deportes en lugar de descontar la intersección. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "43bb06d6-5cd1-8992-7189-9833fbec96de": {
+  "prompt": "En una encuesta con 62 estudiantes, 29 practican fútbol, 33 practican voleibol y 15 practican ambos deportes. ¿Cuántos no practican ninguno de los dos deportes?",
+  "options": [
+   "15 estudiantes",
+   "33 estudiantes",
+   "47 estudiantes",
+   "0 estudiantes"
+  ],
+  "explanation": "Resolución: Ninguno = 62 − (29 + 33 − 15) = 15. El valor correcto es 15 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 0 estudiantes resulta de quien descontó los dos grupos del total sin devolver la intersección, contada dos veces; 47 estudiantes resulta de quien informó a los que practican al menos un deporte; 33 estudiantes resulta de quien descontó solo a los que juegan fútbol. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "452a689e-fe49-4912-c12c-a0efcce2299c": {
+  "prompt": "Sean A el conjunto de los enteros positivos múltiplos de 3 menores o iguales que 20 y B el conjunto de los enteros positivos pares menores o iguales que 20. ¿Cuántos elementos tiene A ∪ B?",
+  "options": [
+   "16",
+   "3",
+   "10",
+   "13"
+  ],
+  "explanation": "A = {3, 6, 9, 12, 15, 18} tiene 6 elementos y B = {2, 4, ..., 20} tiene 10. La intersección contiene los múltiplos de 6 hasta 20: 6, 12 y 18, es decir, 3 elementos. Por lo tanto n(A ∪ B) = 6 + 10 − 3 = 13. El valor 16 suma los conjuntos sin descontar la intersección. El valor 3 es solo el tamaño de la intersección. El valor 10 es solo el tamaño de B."
+ },
+ "45bed574-3b92-07bd-9744-8dfba667bc84": {
+  "prompt": "En una encuesta con 58 estudiantes, 35 practican fútbol, 33 practican voleibol y 15 practican ambos deportes. ¿Cuántos practican solo fútbol?",
+  "options": [
+   "53 estudiantes",
+   "2 estudiantes",
+   "35 estudiantes",
+   "20 estudiantes"
+  ],
+  "explanation": "Resolución: Solo fútbol = 35 − 15 = 20. El valor correcto es 20 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 35 estudiantes resulta de quien contó a todos los que juegan fútbol, incluso a los que practican ambos; 53 estudiantes resulta de quien informó a los que practican al menos un deporte; 2 estudiantes resulta de quien restó las cantidades de los dos deportes en lugar de descontar la intersección. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "45f89efe-88e4-c7a9-df27-e805b0199257": {
+  "prompt": "En una encuesta con 35 estudiantes, 18 practican fútbol, 20 practican voleibol y 8 practican ambos deportes. ¿Cuántos practican al menos uno de los dos deportes?",
+  "options": [
+   "5 estudiantes",
+   "30 estudiantes",
+   "38 estudiantes",
+   "22 estudiantes"
+  ],
+  "explanation": "Resolución: n(A ∪ B) = 18 + 20 − 8 = 30. El valor correcto es 30 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 38 estudiantes resulta de quien sumó los dos grupos sin descontar la intersección (contó dos veces a quienes practican ambos); 5 estudiantes resulta de quien informó a los que no practican ninguno de los deportes; 22 estudiantes resulta de quien descontó la intersección dos veces. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "5511ff60-2a24-17c1-ae44-d7eafea256e7": {
+  "prompt": "En una encuesta con 40 estudiantes, 24 practican fútbol, 16 practican voleibol y 10 practican ambos deportes. ¿Cuántos practican solo fútbol?",
+  "options": [
+   "8 estudiantes",
+   "24 estudiantes",
+   "14 estudiantes",
+   "30 estudiantes"
+  ],
+  "explanation": "Resolución: Solo fútbol = 24 − 10 = 14. El valor correcto es 14 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 24 estudiantes resulta de quien contó a todos los que juegan fútbol, incluso a los que practican ambos; 30 estudiantes resulta de quien informó a los que practican al menos un deporte; 8 estudiantes resulta de quien restó las cantidades de los dos deportes en lugar de descontar la intersección. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "5d602af0-3d15-f948-8c4c-93a08254d7cc": {
+  "prompt": "Sean A = {1, 2, 3, 4, 5, 6} y B = {2, 4, 6, 8}. ¿Cuántos elementos tiene la diferencia simétrica (A − B) ∪ (B − A)?",
+  "options": [
+   "4",
+   "7",
+   "10",
+   "3"
+  ],
+  "explanation": "A − B = {1, 3, 5} y B − A = {8}; la unión tiene 4 elementos. El valor 3 es la cantidad de elementos de la intersección; 7 es la de la unión A ∪ B; 10 es la suma n(D) + n(A), que cuenta dos veces los elementos comunes (2, 4 y 6)."
+ },
+ "6685c28b-4d96-b0aa-88b1-db4fd9c8279e": {
+  "prompt": "En una encuesta con 53 estudiantes, 30 practican fútbol, 28 practican voleibol y 10 practican ambos deportes. ¿Cuántos practican solo fútbol?",
+  "options": [
+   "20 estudiantes",
+   "48 estudiantes",
+   "2 estudiantes",
+   "30 estudiantes"
+  ],
+  "explanation": "Resolución: Solo fútbol = 30 − 10 = 20. El valor correcto es 20 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 30 estudiantes resulta de quien contó a todos los que juegan fútbol, incluso a los que practican ambos; 48 estudiantes resulta de quien informó a los que practican al menos un deporte; 2 estudiantes resulta de quien restó las cantidades de los dos deportes en lugar de descontar la intersección. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "683a92db-37b9-d36e-2290-d27573625e00": {
+  "prompt": "En una encuesta con 43 estudiantes, 22 practican fútbol, 18 practican voleibol y 12 practican ambos deportes. ¿Cuántos no practican ninguno de los dos deportes?",
+  "options": [
+   "28 estudiantes",
+   "15 estudiantes",
+   "21 estudiantes",
+   "3 estudiantes"
+  ],
+  "explanation": "Resolución: Ninguno = 43 − (22 + 18 − 12) = 15. El valor correcto es 15 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 3 estudiantes resulta de quien descontó los dos grupos del total sin devolver la intersección, contada dos veces; 28 estudiantes resulta de quien informó a los que practican al menos un deporte; 21 estudiantes resulta de quien descontó solo a los que juegan fútbol. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "68ced776-cdf0-211a-1b76-945a49caac28": {
+  "prompt": "En una encuesta con 42 estudiantes, 20 practican fútbol, 22 practican voleibol y 10 practican ambos deportes. ¿Cuántos practican al menos uno de los dos deportes?",
+  "options": [
+   "42 estudiantes",
+   "22 estudiantes",
+   "32 estudiantes",
+   "10 estudiantes"
+  ],
+  "explanation": "Resolución: n(A ∪ B) = 20 + 22 − 10 = 32. El valor correcto es 32 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 42 estudiantes resulta de quien sumó los dos grupos sin descontar la intersección (contó dos veces a quienes practican ambos); 10 estudiantes resulta de quien informó a los que no practican ninguno de los deportes; 22 estudiantes resulta de quien descontó la intersección dos veces. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "6ac6e939-d3b1-65e0-7c13-ef94314fa71c": {
+  "prompt": "En una encuesta con 55 estudiantes, 28 practican fútbol, 20 practican voleibol y 8 practican ambos deportes. ¿Cuántos practican solo fútbol?",
+  "options": [
+   "28 estudiantes",
+   "40 estudiantes",
+   "8 estudiantes",
+   "20 estudiantes"
+  ],
+  "explanation": "Resolución: Solo fútbol = 28 − 8 = 20. El valor correcto es 20 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 28 estudiantes resulta de quien contó a todos los que juegan fútbol, incluso a los que practican ambos; 40 estudiantes resulta de quien informó a los que practican al menos un deporte; 8 estudiantes resulta de quien restó las cantidades de los dos deportes en lugar de descontar la intersección. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "6cb50b08-f5f5-d80e-e703-881f02e84be8": {
+  "prompt": "En una encuesta con 46 estudiantes, 25 practican fútbol, 21 practican voleibol y 15 practican ambos deportes. ¿Cuántos practican solo fútbol?",
+  "options": [
+   "4 estudiantes",
+   "25 estudiantes",
+   "31 estudiantes",
+   "10 estudiantes"
+  ],
+  "explanation": "Resolución: Solo fútbol = 25 − 15 = 10. El valor correcto es 10 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 25 estudiantes resulta de quien contó a todos los que juegan fútbol, incluso a los que practican ambos; 31 estudiantes resulta de quien informó a los que practican al menos un deporte; 4 estudiantes resulta de quien restó las cantidades de los dos deportes en lugar de descontar la intersección. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "6d275079-6215-d12e-f1d7-d2e6a31110d3": {
+  "prompt": "En una encuesta con 53 estudiantes, 20 practican fútbol, 28 practican voleibol y 10 practican ambos deportes. ¿Cuántos practican al menos uno de los dos deportes?",
+  "options": [
+   "28 estudiantes",
+   "15 estudiantes",
+   "38 estudiantes",
+   "48 estudiantes"
+  ],
+  "explanation": "Resolución: n(A ∪ B) = 20 + 28 − 10 = 38. El valor correcto es 38 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 48 estudiantes resulta de quien sumó los dos grupos sin descontar la intersección (contó dos veces a quienes practican ambos); 15 estudiantes resulta de quien informó a los que no practican ninguno de los deportes; 28 estudiantes resulta de quien descontó la intersección dos veces. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "7f8d4d1f-6421-d877-ddcd-d7ddd4015224": {
+  "prompt": "En una encuesta con 44 estudiantes, 22 practican fútbol, 24 practican voleibol y 12 practican ambos deportes. ¿Cuántos practican al menos uno de los dos deportes?",
+  "options": [
+   "46 estudiantes",
+   "34 estudiantes",
+   "22 estudiantes",
+   "10 estudiantes"
+  ],
+  "explanation": "Resolución: n(A ∪ B) = 22 + 24 − 12 = 34. El valor correcto es 34 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 46 estudiantes resulta de quien sumó los dos grupos sin descontar la intersección (contó dos veces a quienes practican ambos); 10 estudiantes resulta de quien informó a los que no practican ninguno de los deportes; 22 estudiantes resulta de quien descontó la intersección dos veces. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "82663051-b9ad-3289-cc59-965b1088decd": {
+  "prompt": "En una encuesta con 46 estudiantes, 35 practican fútbol, 21 practican voleibol y 15 practican ambos deportes. ¿Cuántos practican al menos uno de los dos deportes?",
+  "options": [
+   "5 estudiantes",
+   "41 estudiantes",
+   "56 estudiantes",
+   "26 estudiantes"
+  ],
+  "explanation": "Resolución: n(A ∪ B) = 35 + 21 − 15 = 41. El valor correcto es 41 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 56 estudiantes resulta de quien sumó los dos grupos sin descontar la intersección (contó dos veces a quienes practican ambos); 5 estudiantes resulta de quien informó a los que no practican ninguno de los deportes; 26 estudiantes resulta de quien descontó la intersección dos veces. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "84aebcfc-9c0a-9a04-2b64-178ffcd9de3d": {
+  "prompt": "En una encuesta con 38 estudiantes, 22 practican fútbol, 18 practican voleibol y 12 practican ambos deportes. ¿Cuántos practican al menos uno de los dos deportes?",
+  "options": [
+   "28 estudiantes",
+   "40 estudiantes",
+   "16 estudiantes",
+   "10 estudiantes"
+  ],
+  "explanation": "Resolución: n(A ∪ B) = 22 + 18 − 12 = 28. El valor correcto es 28 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 40 estudiantes resulta de quien sumó los dos grupos sin descontar la intersección (contó dos veces a quienes practican ambos); 10 estudiantes resulta de quien informó a los que no practican ninguno de los deportes; 16 estudiantes resulta de quien descontó la intersección dos veces. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "896bd6d1-fbf2-3725-fe6e-033e3146dc7a": {
+  "prompt": "En una encuesta con 56 estudiantes, 28 practican fútbol, 26 practican voleibol y 8 practican ambos deportes. ¿Cuántos no practican ninguno de los dos deportes?",
+  "options": [
+   "2 estudiantes",
+   "28 estudiantes",
+   "46 estudiantes",
+   "10 estudiantes"
+  ],
+  "explanation": "Resolución: Ninguno = 56 − (28 + 26 − 8) = 10. El valor correcto es 10 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 2 estudiantes resulta de quien descontó los dos grupos del total sin devolver la intersección, contada dos veces; 46 estudiantes resulta de quien informó a los que practican al menos un deporte; 28 estudiantes resulta de quien descontó solo a los que juegan fútbol. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "8d6cfae4-412c-bf5d-f546-26cf2a410e22": {
+  "prompt": "En una encuesta con 49 estudiantes, 22 practican fútbol, 24 practican voleibol y 12 practican ambos deportes. ¿Cuántos no practican ninguno de los dos deportes?",
+  "options": [
+   "3 estudiantes",
+   "15 estudiantes",
+   "27 estudiantes",
+   "34 estudiantes"
+  ],
+  "explanation": "Resolución: Ninguno = 49 − (22 + 24 − 12) = 15. El valor correcto es 15 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 3 estudiantes resulta de quien descontó los dos grupos del total sin devolver la intersección, contada dos veces; 34 estudiantes resulta de quien informó a los que practican al menos un deporte; 27 estudiantes resulta de quien descontó solo a los que juegan fútbol. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "8d6e19bc-09db-3bc5-4b5c-72e2e848e330": {
+  "prompt": "En una encuesta con 50 estudiantes, 29 practican fútbol, 21 practican voleibol y 15 practican ambos deportes. ¿Cuántos practican solo fútbol?",
+  "options": [
+   "29 estudiantes",
+   "35 estudiantes",
+   "14 estudiantes",
+   "8 estudiantes"
+  ],
+  "explanation": "Resolución: Solo fútbol = 29 − 15 = 14. El valor correcto es 14 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 29 estudiantes resulta de quien contó a todos los que juegan fútbol, incluso a los que practican ambos; 35 estudiantes resulta de quien informó a los que practican al menos un deporte; 8 estudiantes resulta de quien restó las cantidades de los dos deportes en lugar de descontar la intersección. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "8df6ecfe-a07b-d1dc-faa9-54d372029891": {
+  "prompt": "En un curso de 40 alumnos, 25 estudian inglés, 18 estudian español y 8 estudian ambos idiomas. ¿Cuántos alumnos no estudian ninguno de los dos?",
+  "options": [
+   "5",
+   "3",
+   "22",
+   "15"
+  ],
+  "explanation": "|I ∪ E| = 25 + 18 − 8 = 35. Ningún idioma: 40 − 35 = 5 alumnos. Por qué las demás son incorrectas: 3 hace 25 + 18 − 40 ignorando la intersección de 8 alumnos; 15 considera que todos los que no estudian inglés no estudian ningún idioma; 22 considera que todos los que no estudian español no estudian ningún idioma."
+ },
+ "8fbf382b-af32-a68d-b43e-3b30bbb6c268": {
+  "prompt": "En una encuesta con 55 estudiantes, 22 practican fútbol, 30 practican voleibol y 12 practican ambos deportes. ¿Cuántos no practican ninguno de los dos deportes?",
+  "options": [
+   "40 estudiantes",
+   "33 estudiantes",
+   "15 estudiantes",
+   "3 estudiantes"
+  ],
+  "explanation": "Resolución: Ninguno = 55 − (22 + 30 − 12) = 15. El valor correcto es 15 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 3 estudiantes resulta de quien descontó los dos grupos del total sin devolver la intersección, contada dos veces; 40 estudiantes resulta de quien informó a los que practican al menos un deporte; 33 estudiantes resulta de quien descontó solo a los que juegan fútbol. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "91a03e61-1d01-14db-8f80-00dea7e1f01e": {
+  "prompt": "En una encuesta con 58 estudiantes, 30 practican fútbol, 28 practican voleibol y 10 practican ambos deportes. ¿Cuántos practican al menos uno de los dos deportes?",
+  "options": [
+   "10 estudiantes",
+   "38 estudiantes",
+   "48 estudiantes",
+   "58 estudiantes"
+  ],
+  "explanation": "Resolución: n(A ∪ B) = 30 + 28 − 10 = 48. El valor correcto es 48 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 58 estudiantes resulta de quien sumó los dos grupos sin descontar la intersección (contó dos veces a quienes practican ambos); 10 estudiantes resulta de quien informó a los que no practican ninguno de los deportes; 38 estudiantes resulta de quien descontó la intersección dos veces. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "93a025e3-efce-77d2-0af3-30da5e8e687d": {
+  "prompt": "En una encuesta con 57 estudiantes, 24 practican fútbol, 28 practican voleibol y 10 practican ambos deportes. ¿Cuántos no practican ninguno de los dos deportes?",
+  "options": [
+   "42 estudiantes",
+   "33 estudiantes",
+   "15 estudiantes",
+   "5 estudiantes"
+  ],
+  "explanation": "Resolución: Ninguno = 57 − (24 + 28 − 10) = 15. El valor correcto es 15 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 5 estudiantes resulta de quien descontó los dos grupos del total sin devolver la intersección, contada dos veces; 42 estudiantes resulta de quien informó a los que practican al menos un deporte; 33 estudiantes resulta de quien descontó solo a los que juegan fútbol. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "a459626b-2af4-8791-be4d-41d1a3868f67": {
+  "prompt": "En una encuesta con 48 estudiantes, 26 practican fútbol, 24 practican voleibol y 12 practican ambos deportes. ¿Cuántos practican solo fútbol?",
+  "options": [
+   "26 estudiantes",
+   "2 estudiantes",
+   "14 estudiantes",
+   "38 estudiantes"
+  ],
+  "explanation": "Resolución: Solo fútbol = 26 − 12 = 14. El valor correcto es 14 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 26 estudiantes resulta de quien contó a todos los que juegan fútbol, incluso a los que practican ambos; 38 estudiantes resulta de quien informó a los que practican al menos un deporte; 2 estudiantes resulta de quien restó las cantidades de los dos deportes en lugar de descontar la intersección. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "af0ae2f7-7fae-bf82-f3a0-6ff2a8697d2e": {
+  "prompt": "En una encuesta con 46 estudiantes, 25 practican fútbol, 21 practican voleibol y 15 practican ambos deportes. ¿Cuántos no practican ninguno de los dos deportes?",
+  "options": [
+   "31 estudiantes",
+   "15 estudiantes",
+   "21 estudiantes",
+   "0 estudiantes"
+  ],
+  "explanation": "Resolución: Ninguno = 46 − (25 + 21 − 15) = 15. El valor correcto es 15 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 0 estudiantes resulta de quien descontó los dos grupos del total sin devolver la intersección, contada dos veces; 31 estudiantes resulta de quien informó a los que practican al menos un deporte; 21 estudiantes resulta de quien descontó solo a los que juegan fútbol. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "b6090308-24ba-c486-90e2-750834052f5f": {
+  "prompt": "En una encuesta con 48 estudiantes, 32 practican fútbol, 18 practican voleibol y 12 practican ambos deportes. ¿Cuántos practican al menos uno de los dos deportes?",
+  "options": [
+   "10 estudiantes",
+   "50 estudiantes",
+   "38 estudiantes",
+   "26 estudiantes"
+  ],
+  "explanation": "Resolución: n(A ∪ B) = 32 + 18 − 12 = 38. El valor correcto es 38 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 50 estudiantes resulta de quien sumó los dos grupos sin descontar la intersección (contó dos veces a quienes practican ambos); 10 estudiantes resulta de quien informó a los que no practican ninguno de los deportes; 26 estudiantes resulta de quien descontó la intersección dos veces. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "b9895b4b-7d00-471e-7ae0-05a5f0cd2a69": {
+  "prompt": "En una encuesta con 49 estudiantes, 28 practican fútbol, 14 practican voleibol y 8 practican ambos deportes. ¿Cuántos practican solo fútbol?",
+  "options": [
+   "20 estudiantes",
+   "14 estudiantes",
+   "28 estudiantes",
+   "34 estudiantes"
+  ],
+  "explanation": "Resolución: Solo fútbol = 28 − 8 = 20. El valor correcto es 20 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 28 estudiantes resulta de quien contó a todos los que juegan fútbol, incluso a los que practican ambos; 34 estudiantes resulta de quien informó a los que practican al menos un deporte; 14 estudiantes resulta de quien restó las cantidades de los dos deportes en lugar de descontar la intersección. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "beb1f4c7-00e5-dd9b-6f17-655aae99ec32": {
+  "prompt": "En una encuesta con 55 estudiantes, 22 practican fútbol, 30 practican voleibol y 12 practican ambos deportes. ¿Cuántos practican al menos uno de los dos deportes?",
+  "options": [
+   "52 estudiantes",
+   "15 estudiantes",
+   "40 estudiantes",
+   "28 estudiantes"
+  ],
+  "explanation": "Resolución: n(A ∪ B) = 22 + 30 − 12 = 40. El valor correcto es 40 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 52 estudiantes resulta de quien sumó los dos grupos sin descontar la intersección (contó dos veces a quienes practican ambos); 15 estudiantes resulta de quien informó a los que no practican ninguno de los deportes; 28 estudiantes resulta de quien descontó la intersección dos veces. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "c25269f5-d7e5-76d8-d1b0-d9ed364e8e3d": {
+  "prompt": "En una encuesta con 50 estudiantes, 28 practican fútbol, 20 practican voleibol y 8 practican ambos deportes. ¿Cuántos practican al menos uno de los dos deportes?",
+  "options": [
+   "10 estudiantes",
+   "48 estudiantes",
+   "32 estudiantes",
+   "40 estudiantes"
+  ],
+  "explanation": "Resolución: n(A ∪ B) = 28 + 20 − 8 = 40. El valor correcto es 40 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 48 estudiantes resulta de quien sumó los dos grupos sin descontar la intersección (contó dos veces a quienes practican ambos); 10 estudiantes resulta de quien informó a los que no practican ninguno de los deportes; 32 estudiantes resulta de quien descontó la intersección dos veces. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "c346f303-0449-d76d-648e-c5a1b5810247": {
+  "prompt": "En una encuesta con 45 estudiantes, 18 practican fútbol, 20 practican voleibol y 8 practican ambos deportes. ¿Cuántos no practican ninguno de los dos deportes?",
+  "options": [
+   "27 estudiantes",
+   "30 estudiantes",
+   "15 estudiantes",
+   "7 estudiantes"
+  ],
+  "explanation": "Resolución: Ninguno = 45 − (18 + 20 − 8) = 15. El valor correcto es 15 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 7 estudiantes resulta de quien descontó los dos grupos del total sin devolver la intersección, contada dos veces; 30 estudiantes resulta de quien informó a los que practican al menos un deporte; 27 estudiantes resulta de quien descontó solo a los que juegan fútbol. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "d1786bd9-9bd5-fed8-b1c5-b37135066d95": {
+  "prompt": "En una encuesta con 53 estudiantes, 32 practican fútbol, 18 practican voleibol y 12 practican ambos deportes. ¿Cuántos no practican ninguno de los dos deportes?",
+  "options": [
+   "3 estudiantes",
+   "21 estudiantes",
+   "38 estudiantes",
+   "15 estudiantes"
+  ],
+  "explanation": "Resolución: Ninguno = 53 − (32 + 18 − 12) = 15. El valor correcto es 15 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 3 estudiantes resulta de quien descontó los dos grupos del total sin devolver la intersección, contada dos veces; 38 estudiantes resulta de quien informó a los que practican al menos un deporte; 21 estudiantes resulta de quien descontó solo a los que juegan fútbol. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "d6201998-0ef2-91dd-6ac7-3f2824fb8d13": {
+  "prompt": "En una encuesta con 42 estudiantes, 20 practican fútbol, 22 practican voleibol y 10 practican ambos deportes. ¿Cuántos no practican ninguno de los dos deportes?",
+  "options": [
+   "10 estudiantes",
+   "22 estudiantes",
+   "32 estudiantes",
+   "0 estudiantes"
+  ],
+  "explanation": "Resolución: Ninguno = 42 − (20 + 22 − 10) = 10. El valor correcto es 10 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 0 estudiantes resulta de quien descontó los dos grupos del total sin devolver la intersección, contada dos veces; 32 estudiantes resulta de quien informó a los que practican al menos un deporte; 22 estudiantes resulta de quien descontó solo a los que juegan fútbol. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "df1a7f09-a9da-38ec-126a-aac83279e098": {
+  "prompt": "En una encuesta con 51 estudiantes, 28 practican fútbol, 26 practican voleibol y 8 practican ambos deportes. ¿Cuántos practican solo fútbol?",
+  "options": [
+   "2 estudiantes",
+   "28 estudiantes",
+   "20 estudiantes",
+   "46 estudiantes"
+  ],
+  "explanation": "Resolución: Solo fútbol = 28 − 8 = 20. El valor correcto es 20 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 28 estudiantes resulta de quien contó a todos los que juegan fútbol, incluso a los que practican ambos; 46 estudiantes resulta de quien informó a los que practican al menos un deporte; 2 estudiantes resulta de quien restó las cantidades de los dos deportes en lugar de descontar la intersección. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "e120853b-fc75-52e6-4050-2e47b00f5e6b": {
+  "prompt": "En una encuesta con 42 estudiantes, 26 practican fútbol, 18 practican voleibol y 12 practican ambos deportes. ¿Cuántos practican solo fútbol?",
+  "options": [
+   "26 estudiantes",
+   "14 estudiantes",
+   "8 estudiantes",
+   "32 estudiantes"
+  ],
+  "explanation": "Resolución: Solo fútbol = 26 − 12 = 14. El valor correcto es 14 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 26 estudiantes resulta de quien contó a todos los que juegan fútbol, incluso a los que practican ambos; 32 estudiantes resulta de quien informó a los que practican al menos un deporte; 8 estudiantes resulta de quien restó las cantidades de los dos deportes en lugar de descontar la intersección. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "e668324a-3295-550d-1bdf-cd39e04ca7a0": {
+  "prompt": "En una encuesta con 120 personas, a 70 les gusta el fútbol, a 55 les gusta el voleibol y a 20 no les gusta ninguno de los dos deportes. ¿A cuántas les gusta solo el fútbol?",
+  "options": [
+   "5",
+   "45",
+   "20",
+   "25"
+  ],
+  "explanation": "Quienes gustan de al menos un deporte: 120 − 20 = 100. Por inclusión-exclusión, 70 + 55 − x = 100 y x = 25 gustan de ambos; solo de fútbol son 70 − 25 = 45. El valor 5 usa 125 − 120, olvidando restar a los que no gustan de ninguno; 20 es el grupo al que no le gusta ninguno; 25 es la intersección, no el grupo pedido."
+ },
+ "f015bdde-abe9-5e81-7ca0-4c77ba70c96d": {
+  "prompt": "En una encuesta con 63 estudiantes, 35 practican fútbol, 33 practican voleibol y 15 practican ambos deportes. ¿Cuántos practican al menos uno de los dos deportes?",
+  "options": [
+   "38 estudiantes",
+   "68 estudiantes",
+   "10 estudiantes",
+   "53 estudiantes"
+  ],
+  "explanation": "Resolución: n(A ∪ B) = 35 + 33 − 15 = 53. El valor correcto es 53 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 68 estudiantes resulta de quien sumó los dos grupos sin descontar la intersección (contó dos veces a quienes practican ambos); 10 estudiantes resulta de quien informó a los que no practican ninguno de los deportes; 38 estudiantes resulta de quien descontó la intersección dos veces. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "f30da1e9-a9a1-ede7-01d9-55fe1113b45c": {
+  "prompt": "En una encuesta con 56 estudiantes, 35 practican fútbol, 21 practican voleibol y 15 practican ambos deportes. ¿Cuántos no practican ninguno de los dos deportes?",
+  "options": [
+   "0 estudiantes",
+   "41 estudiantes",
+   "15 estudiantes",
+   "21 estudiantes"
+  ],
+  "explanation": "Resolución: Ninguno = 56 − (35 + 21 − 15) = 15. El valor correcto es 15 estudiantes. Los demás valores provienen de errores comunes de razonamiento: 0 estudiantes resulta de quien descontó los dos grupos del total sin devolver la intersección, contada dos veces; 41 estudiantes resulta de quien informó a los que practican al menos un deporte; 21 estudiantes resulta de quien descontó solo a los que juegan fútbol. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "fdd45b81-017f-68fe-46bb-af50ea4213ee": {
+  "prompt": "Sean A y B conjuntos tales que A está contenido en B (A ⊂ B). ¿Cuál de las siguientes afirmaciones es verdadera?",
+  "options": [
+   "A ∩ B = A",
+   "A ∪ B = A",
+   "B − A es el conjunto vacío",
+   "A − B posee al menos un elemento"
+  ],
+  "explanation": "Si A está contenido en B, todo elemento de A pertenece también a B, entonces A ∩ B = A. La unión A ∪ B es B, y no A, a menos que los conjuntos sean iguales. La diferencia A − B es siempre vacía, porque no hay elemento de A fuera de B; decir que posee elementos contradice la inclusión. La diferencia B − A puede ser no vacía, y solo es vacía cuando A = B; por lo tanto, afirmar que es vacía no es una consecuencia de la inclusión."
+ },
+ "0614127f-71b0-8f7f-aeb3-fc9f2e4e7c5c": {
+  "prompt": "Una persona es picada por una serpiente venenosa y recibe, en el hospital, el suero antiofídico. En relación con la vacuna, el suero se diferencia porque:",
+  "options": [
+   "contiene el veneno atenuado, que estimula al organismo a producir anticuerpos y a guardar memoria inmunológica.",
+   "estimula la producción de anticuerpos de larga duración, siendo más lento, pero más duradero que la vacuna.",
+   "contiene linfocitos T del propio paciente, que reconocen el veneno y producen protección permanente.",
+   "proporciona anticuerpos ya formados, produciendo protección inmediata y temporal, sin formar células de memoria."
+  ],
+  "explanation": "El suero contiene anticuerpos ya formados, obtenidos de animales inmunizados, y genera inmunidad pasiva: la protección es rápida, porque no depende de la respuesta del paciente, pero temporal, porque el organismo no es estimulado a formar células de memoria. La vacuna es la que contiene antígenos atenuados o inactivados e induce inmunidad activa. El suero no contiene linfocitos del paciente, y su acción no es lenta ni duradera: los anticuerpos inyectados se degradan en días o semanas."
+ },
+ "0fa1afd0-e800-76c9-4cd5-87080d937081": {
+  "prompt": "En una región con suelo pobre en yodo, parte de la población desarrolla bocio, aumento visible de la tiroides, con niveles bajos de T₄ y niveles elevados de TSH. ¿Qué explicación integra estas tres observaciones?",
+  "options": [
+   "Sin yodo, la tiroides produce poco T₄; con menos retroalimentación negativa, la hipófisis secreta más TSH, que estimula el crecimiento de la glándula.",
+   "Sin yodo, la tiroides produce T₄ en exceso; la elevación de esa hormona inhibe la hipófisis, la TSH disminuye y la glándula aumenta por acumulación de coloide.",
+   "Sin yodo, la hipófisis deja de producir TSH; la tiroides, sin estímulo, acumula T₄ y crece por hipertrofia compensatoria.",
+   "El yodo estimula a la hipófisis a producir TSH; sin yodo, la TSH disminuye, y la tiroides crece por acción directa del hipotálamo sobre sus células."
+  ],
+  "explanation": "El yodo es materia prima de la T₃ y de la T₄. Sin él, la T₄ disminuye, la inhibición que ejerce sobre el hipotálamo y la hipófisis se reduce, la TSH aumenta y estimula de forma continua la tiroides, que crece (bocio) sin lograr sintetizar más hormona. Decir que la T₄ está alta o que la TSH está baja contradice los datos. El yodo no estimula la producción de TSH, y el hipotálamo no hace crecer la tiroides directamente."
+ },
+ "10a6403e-af0f-b7cc-3f7a-588d2df8213d": {
+  "prompt": "Al apoyar la mano en una olla caliente, una persona la retira antes de percibir el dolor. ¿Qué característica del arco reflejo explica ese tiempo de respuesta?",
+  "options": [
+   "La información sensorial va a la corteza, que decide la retirada, pero el impulso es conducido más rápido por las fibras motoras.",
+   "La respuesta es comandada por el cerebelo, que procesa el dolor antes que la corteza y envía la orden de retirada del brazo.",
+   "La respuesta motora es comandada por circuitos de la médula espinal, sin pasar antes por la corteza, y por eso precede a la percepción.",
+   "La respuesta es comandada por el sistema nervioso autónomo, que no depende de neuronas y actúa por medio de hormonas."
+  ],
+  "explanation": "En el arco reflejo, la neurona sensitiva lleva el estímulo a la médula, donde una interneurona lo conecta con la neurona motora, que acciona el músculo; la señal sube al encéfalo en paralelo, y por eso la conciencia del dolor llega después. El cerebelo coordina movimientos y equilibrio, y no comanda reflejos. El sistema autónomo es neural, y no hormonal. Si la decisión pasara por la corteza, la respuesta sería más lenta, y no más rápida."
+ },
+ "13f4753a-1689-a1ff-3b28-0c9683701f17": {
+  "prompt": "Durante una carrera, la frecuencia cardíaca de una persona sube de 70 a 160 latidos por minuto. Sobre el control de ese aumento, es correcto afirmar:",
+  "options": [
+   "El nodo atrioventricular pasa a generar los impulsos en lugar del nodo sinoauricular, pues este es inactivado por el esfuerzo intenso.",
+   "El sistema nervioso parasimpático aumenta la tasa de disparos del nodo sinoauricular mediante la acetilcolina liberada por el nervio vago.",
+   "El corazón solo se contrae cuando recibe un impulso nervioso del cerebro en cada latido, y la carrera aumenta la frecuencia de esas órdenes.",
+   "El nodo sinoauricular genera los impulsos de forma autónoma, y el sistema nervioso simpático, mediante la noradrenalina, aumenta su tasa de disparos."
+  ],
+  "explanation": "El músculo cardíaco tiene automatismo: el nodo sinoauricular, marcapasos natural, dispara el ritmo básico, y el sistema nervioso autónomo solo lo modula; el simpático libera noradrenalina y acelera los disparos, mientras que el parasimpático, por el vago, los reduce. La acetilcolina del vago disminuye la frecuencia. El corazón se contrae incluso sin orden del cerebro, como en los trasplantes. El nodo sinoauricular no es inactivado por el esfuerzo y sigue siendo el marcapasos."
+ },
+ "2703b6bb-8642-9adc-08bb-31a11f2dfc6f": {
+  "prompt": "Poco después de una comida rica en carbohidratos, la glucemia de una persona sana aumenta. ¿Qué respuesta hormonal restablece el equilibrio de la glucosa en la sangre?",
+  "options": [
+   "Las células alfa del páncreas liberan glucagón, que promueve la conversión de glucosa en glucógeno y reduce la glucemia después de la comida.",
+   "Las células beta del páncreas liberan insulina, que estimula la captación de glucosa por las células y su almacenamiento como glucógeno en el hígado y en los músculos.",
+   "La tiroides libera calcitonina, que aumenta la absorción de glucosa por el hígado y mantiene la glucemia constante después de las comidas.",
+   "La adrenalina es liberada por las glándulas suprarrenales y estimula la síntesis de glucógeno, retirando el exceso de glucosa de la circulación."
+  ],
+  "explanation": "La elevación de la glucemia estimula a las células beta de los islotes pancreáticos a secretar insulina, que facilita la entrada de glucosa en las células y la síntesis de glucógeno hepático y muscular, reduciendo el nivel de glucosa en la sangre. El glucagón, de las células alfa, tiene efecto opuesto: promueve glucogenólisis y eleva la glucemia en ayunas. La adrenalina también aumenta la glucosa disponible, al movilizar glucógeno. La calcitonina actúa en el metabolismo del calcio, no en el de la glucosa."
+ },
+ "27e1bacf-1b14-b616-8cf0-a12671d76925": {
+  "prompt": "En un accidente, una persona de sangre tipo B recibió por error sangre tipo A y presentó aglutinación de los glóbulos rojos donados. ¿Qué explicación es correcta?",
+  "options": [
+   "Los anticuerpos anti-B, naturales en personas del tipo B, se unen al antígeno A y aglutinan los glóbulos rojos donados.",
+   "Los glóbulos rojos del receptor tienen antígenos B, que reconocen los anticuerpos anti-B del plasma donado y provocan la aglutinación.",
+   "El plasma del receptor contiene anticuerpos anti-A, que reconocen los antígenos A de los glóbulos rojos recibidos y los aglutinan.",
+   "Las personas del tipo B no tienen anticuerpos en el plasma, y la aglutinación se debe a una diferencia de factor Rh entre las bolsas."
+  ],
+  "explanation": "Una persona del tipo B tiene antígenos B en los glóbulos rojos y anticuerpos anti-A en el plasma; al recibir glóbulos rojos A, los anticuerpos anti-A se unen a los antígenos A y causan aglutinación. Los anticuerpos del plasma donado se diluyen y son poco relevantes. Los anticuerpos anti-B no existen en quien tiene antígeno B. El sistema ABO involucra anticuerpos naturales, y el factor Rh es un sistema distinto, sin relación con este caso."
+ },
+ "36a86e3d-e0ba-8701-b1af-bed7d2dea0de": {
+  "prompt": "La bilis es fundamental en la digestión de una comida rica en grasa. Sobre la bilis, es correcto afirmar que:",
+  "options": [
+   "se produce en el hígado y contiene amilasa, que transforma el almidón en maltosa justo a la entrada del duodeno.",
+   "se produce en la vesícula biliar y contiene lipasa, enzima que rompe las moléculas de triglicéridos en ácidos grasos.",
+   "se produce en el páncreas y es vertida en el estómago, donde neutraliza el jugo gástrico e inicia la digestión de las proteínas.",
+   "se produce en el hígado, se almacena en la vesícula biliar y emulsiona las grasas, aumentando la superficie de acción de las lipasas."
+  ],
+  "explanation": "La bilis es sintetizada por los hepatocitos del hígado, concentrada y almacenada en la vesícula biliar y liberada en el duodeno; sus sales biliares emulsionan los lípidos en gotas más pequeñas, aumentando la superficie para la acción de las lipasas pancreáticas. La bilis no contiene enzimas digestivas, lo que descarta la idea de que traiga lipasa o amilasa. La vesícula solo almacena la bilis, no la produce. Quien neutraliza el quimo es el bicarbonato del jugo pancreático en el duodeno, y no la bilis en el estómago."
+ },
+ "391d2265-0253-d1a5-a25e-23ec97575a0b": {
+  "prompt": "Cuando el quimo ácido llega al duodeno, células de la mucosa liberan la hormona secretina, que estimula el páncreas. ¿Cuál es la importancia fisiológica de esa respuesta?",
+  "options": [
+   "El páncreas libera insulina, que reduce la glucemia causada por la llegada del quimo y facilita la absorción de carbohidratos.",
+   "El páncreas libera ácido clorhídrico adicional, que acelera la desnaturalización de las proteínas y potencia la acción de la pepsina en el duodeno.",
+   "El páncreas libera bicarbonato, que neutraliza el ácido del quimo, protege la mucosa y crea el pH adecuado para las enzimas intestinales.",
+   "El estómago aumenta la producción de gastrina, que estimula a las células parietales a elevar la secreción ácida y la digestión proteica."
+  ],
+  "explanation": "La secretina es liberada en respuesta al pH ácido del duodeno y estimula a las células de los conductos pancreáticos a secretar bicarbonato; la neutralización protege la mucosa y favorece a las enzimas pancreáticas e intestinales, de pH óptimo cercano al neutro. El páncreas no secreta HCl. La gastrina es una hormona gástrica, y la secretina incluso reduce la secreción ácida. La insulina es secretada por los islotes en respuesta a la glucemia, y no a la acidez del quimo."
+ },
+ "3bd94a60-2abb-5700-f8eb-ca0858f48d8c": {
+  "prompt": "La comunicación entre dos neuronas ocurre en la sinapsis. En la sinapsis química, el impulso nervioso de la primera neurona se transmite a la segunda por medio de",
+  "options": [
+   "neurotransmisores liberados en la hendidura sináptica.",
+   "anticuerpos producidos por la neurona que recibe la señal.",
+   "fusión directa de las membranas de las dos neuronas, sin espacio entre ellas.",
+   "hormonas lanzadas a la corriente sanguínea para todo el cuerpo."
+  ],
+  "explanation": "En la sinapsis química, la neurona presináptica libera neurotransmisores en la hendidura sináptica, que se unen a receptores de la neurona siguiente. La alternativa C describe algo diferente, pues hay un espacio (hendidura) entre las neuronas. La C describe la acción hormonal, que es más lenta y difusa. La D es incorrecta porque los anticuerpos pertenecen al sistema inmunológico y no median la sinapsis."
+ },
+ "4474eee7-1fb0-f3d1-aa59-f883db2194e4": {
+  "prompt": "En la enfermedad celíaca, la ingestión de gluten provoca una inflamación que aplana las vellosidades del intestino delgado. ¿Qué consecuencia se espera?",
+  "options": [
+   "Aumento de la secreción de pepsina, que digiere el gluten y libera aminoácidos en exceso a la circulación.",
+   "Aumento de la absorción de agua y sales por el intestino delgado, con heces resecas y aumento de peso.",
+   "Reducción de la superficie de absorción, con malabsorción de nutrientes y riesgo de anemia y pérdida de peso.",
+   "Interrupción de la producción de bilis por el hígado, con acumulación de grasas en las heces y oscurecimiento de la orina."
+  ],
+  "explanation": "Las vellosidades y microvellosidades amplían el área de absorción del intestino delgado; cuando están aplanadas, la absorción de hierro, vitaminas, grasas y otros nutrientes disminuye, lo que puede causar anemia, diarrea y pérdida de peso. La pepsina es gástrica y no es estimulada por la inflamación intestinal. La absorción de agua y de sales también disminuye, y la producción de bilis en el hígado no se ve afectada por la lesión de la mucosa."
+ },
+ "496baa89-8242-03fb-f37b-615f7a9be7d4": {
+  "prompt": "Un individuo tiene el primer contacto con un virus y tarda cerca de 10 días en producir niveles altos de anticuerpos. En un nuevo contacto, meses después, con el mismo virus, los anticuerpos suben en 2 a 3 días y alcanzan una concentración mucho mayor. Ese comportamiento se explica porque:",
+  "options": [
+   "linfocitos B y T de memoria, formados en la primera infección, reconocen el antígeno y generan una respuesta rápida e intensa.",
+   "la piel y las mucosas, después de la primera exposición, se vuelven impermeables e impiden la entrada del virus en el organismo.",
+   "los anticuerpos de la primera infección permanecen activos en la sangre durante meses y eliminan el virus antes de que se multiplique.",
+   "los neutrófilos aprenden a reconocer el virus y pasan a producir anticuerpos en mayor cantidad en el segundo contacto."
+  ],
+  "explanation": "La respuesta secundaria es más rápida e intensa debido a las células de memoria (linfocitos B y T) generadas en el primer contacto: reconocen el antígeno de inmediato, proliferan y se diferencian en células plasmáticas. Los anticuerpos no persisten durante meses en niveles altos; lo que persiste es la memoria celular. La piel y las mucosas no cambian de permeabilidad por causa de una infección. Los neutrófilos forman parte de la inmunidad innata y no producen anticuerpos, función exclusiva de las células plasmáticas."
+ },
+ "4f9b88d0-a340-da0b-95d5-a566ce7ba75e": {
+  "prompt": "En reposo, el corazón de un adulto late 72 veces por minuto y eyecta 70 mL de sangre en cada latido. ¿Cuál es el gasto cardíaco, en litros por minuto?",
+  "options": [
+   "5,04 L/min",
+   "50,4 L/min",
+   "1,03 L/min",
+   "0,504 L/min"
+  ],
+  "explanation": "El gasto cardíaco es el producto de la frecuencia cardíaca por el volumen sistólico: 72 × 70 mL = 5 040 mL/min, o 5,04 L/min. El valor de 0,504 y el de 50,4 resultan de errores en la conversión de mililitros a litros; 1,03 proviene de dividir 72 entre 70 en lugar de multiplicar. Ese valor, cercano a 5 L/min, coincide con el volumen total de sangre de un adulto, que circula cerca de una vez por minuto."
+ },
+ "62c42a89-148d-8d43-c3ca-b101f8e567f2": {
+  "prompt": "Después de un accidente vascular en la región posterior del encéfalo, un paciente mantiene la conciencia, el habla y la fuerza muscular, pero tiene un andar tambaleante, temblor al intentar tomar objetos y dificultad de equilibrio. ¿Qué estructura fue lesionada?",
+  "options": [
+   "El hipotálamo, que regula la temperatura y el hambre y comanda los músculos esqueléticos del andar.",
+   "El cerebelo, que integra información sensorial para coordinar movimientos finos, postura y equilibrio.",
+   "El bulbo raquídeo, que controla la respiración y los latidos cardíacos y cuya lesión es la causa de la pérdida de equilibrio.",
+   "El área de Broca, en el lóbulo frontal, que coordina la articulación del habla y el movimiento voluntario de los brazos."
+  ],
+  "explanation": "El cerebelo recibe información de los propioceptores, del oído interno y de la corteza y ajusta la precisión de los movimientos; su lesión causa ataxia, temblor de intención y desequilibrio, con fuerza y conciencia preservadas. Las lesiones del bulbo raquídeo afectan funciones vitales, como la respiración y el ritmo cardíaco, y suelen ser graves. El área de Broca interviene en el habla, que está preservada. El hipotálamo regula funciones homeostáticas y no comanda la marcha."
+ },
+ "66644029-c614-e638-793a-d67853d93f9b": {
+  "prompt": "La toxina botulínica impide la fusión de las vesículas sinápticas con la membrana del terminal de la neurona motora, y el paciente presenta parálisis flácida. ¿Qué explicación es adecuada?",
+  "options": [
+   "La acetilcolina deja de ser liberada en la unión neuromuscular, y la fibra muscular no recibe la señal para contraerse.",
+   "La toxina destruye la neurona motora, y las fibras musculares pierden la actina y la miosina necesarias para la contracción.",
+   "La toxina bloquea los receptores de acetilcolina de la fibra muscular, que siguen recibiendo el neurotransmisor sin responder.",
+   "La acetilcolina es liberada en exceso y satura los receptores, que quedan bloqueados e impiden la contracción del músculo."
+  ],
+  "explanation": "En la sinapsis neuromuscular, la acetilcolina es liberada por exocitosis de las vesículas; si la fusión se impide, el neurotransmisor no alcanza la fibra muscular, que permanece relajada y flácida. No hay liberación excesiva, sino ausencia de ella. La toxina actúa en el terminal, sin destruir la neurona ni las proteínas contráctiles. El bloqueo de los receptores, como ocurre con el curare, es otro mecanismo, y en él hay neurotransmisor liberado."
+ },
+ "68ed25fe-3789-b8ae-bfd5-fab5375112be": {
+  "prompt": "Tras diez días de tratamiento con un antibiótico de amplio espectro, un paciente presenta diarrea. ¿Qué explicación relaciona el tratamiento con el síntoma?",
+  "options": [
+   "El antibiótico inactiva la bilis en el duodeno, y las grasas no digeridas retienen agua a lo largo del intestino grueso.",
+   "El antibiótico estimula la secreción de ácido clorhídrico en el estómago, que lesiona la mucosa intestinal y acelera los movimientos peristálticos.",
+   "El antibiótico reduce la microbiota del intestino grueso, que participa en la fermentación de residuos y en el equilibrio del agua en las heces.",
+   "El antibiótico destruye las vellosidades del intestino delgado, lo que reduce la absorción de agua y produce heces líquidas."
+  ],
+  "explanation": "Los antibióticos de amplio espectro eliminan parte de las bacterias beneficiosas del intestino grueso, que participan en la fermentación de fibras, en la producción de ácidos grasos y en el equilibrio hídrico; el desequilibrio de la microbiota puede causar diarrea. El antibiótico no estimula la secreción de HCl y no destruye las vellosidades. La bilis no es inactivada por los antibióticos, y la diarrea asociada se debe a la alteración de la microbiota."
+ },
+ "69331f06-1c2a-024c-6db2-0e7b9b76a6b4": {
+  "prompt": "La píldora anticonceptiva combinada contiene estrógeno y progesterona sintéticos en dosis relativamente constantes durante la mayor parte del ciclo. ¿Cómo impide el embarazo?",
+  "options": [
+   "Las hormonas destruyen los espermatozoides al llegar al útero, impidiendo cualquier fecundación.",
+   "Las hormonas estimulan a la hipófisis a liberar más FSH, lo que agota los folículos e impide que el óvulo madure.",
+   "Las hormonas provocan el pico de LH al inicio del ciclo, y la ovulación precoz libera óvulos inmaduros e incapaces de ser fecundados.",
+   "Las hormonas mantienen niveles altos que inhiben la hipófisis y reducen la FSH y la LH; sin el pico de LH, no hay ovulación."
+  ],
+  "explanation": "El estrógeno y la progesterona en niveles constantes ejercen retroalimentación negativa sobre el hipotálamo y la hipófisis, suprimiendo la FSH y la LH; sin desarrollo folicular y sin pico de LH, la ovulación no ocurre, y no hay óvulo que fecundar. La FSH no es estimulada, sino inhibida. La píldora no actúa matando espermatozoides en el útero. El pico de LH es suprimido, y no anticipado, de modo que no hay ovulación precoz."
+ },
+ "70dc36fc-6dbb-fcbe-fd69-7259f033ef11": {
+  "prompt": "La testosterona, una hormona esteroide, altera la expresión de genes dentro de la célula blanco, mientras que la insulina actúa uniéndose a receptores en la superficie de la célula. ¿Qué característica explica esa diferencia?",
+  "options": [
+   "La testosterona es liposoluble y atraviesa la bicapa hasta receptores intracelulares; la insulina, hidrofílica, no la atraviesa.",
+   "La testosterona es hidrofílica y entra por los canales de agua, mientras que la insulina, liposoluble, queda retenida en la superficie de la célula.",
+   "La testosterona es una proteína grande que entra en la célula por endocitosis, mientras que la insulina es un lípido que permanece fuera de ella.",
+   "La testosterona usa canales iónicos específicos para entrar, mientras que la insulina atraviesa libremente la membrana por difusión simple."
+  ],
+  "explanation": "Las hormonas esteroides derivan del colesterol, son liposolubles y se difunden por la membrana, uniéndose a receptores citoplasmáticos o nucleares que regulan la transcripción. Las hormonas peptídicas, como la insulina, son hidrofílicas, no atraviesan la bicapa y activan receptores de membrana, que desencadenan mensajeros intracelulares. La testosterona no es una proteína, ni la insulina es un lípido. Ninguna de las dos usa canales iónicos o de agua para entrar en este contexto."
+ },
+ "788a962e-543e-1d0f-e97c-1a2c521e610e": {
+  "prompt": "Los trabajadores que pasan muchas horas de pie, quietos, con frecuencia desarrollan várices en las piernas, con venas dilatadas y tortuosas. ¿Qué explicación se relaciona con la estructura y el funcionamiento de las venas?",
+  "options": [
+   "Los capilares de las piernas dejan de existir, y la sangre arterial pasa directamente a las venas sin perder presión, lo que las dilata.",
+   "La sangre venosa sube por las piernas bajo la alta presión del ventrículo izquierdo, que la impulsa con fuerza hasta el corazón.",
+   "Las válvulas venosas pierden eficiencia con la sobrecarga; la sangre se estanca y distiende la pared delgada de las venas.",
+   "Las venas tienen pared gruesa y musculosa, que se contrae en exceso bajo esfuerzo, y la sangre queda retenida en la región de las piernas."
+  ],
+  "explanation": "El retorno venoso de las piernas depende de la contracción de los músculos y de válvulas que impiden que la sangre descienda; con sobrecarga e inmovilidad, las válvulas fallan, la sangre se acumula y la pared delgada de las venas se dilata. Las venas tienen una pared más delgada que la de las arterias. Después de los capilares, la presión generada por el ventrículo es muy baja. Los capilares no desaparecen, y la conexión directa entre arterias y venas no es la causa de las várices."
+ },
+ "789fdb4d-7756-989c-0660-2e979b8f4516": {
+  "prompt": "Ante una situación de peligro, una persona siente que el corazón se acelera, las pupilas se dilatan y la respiración se vuelve más rápida. Esas respuestas son comandadas principalmente por la división del sistema nervioso autónomo llamada",
+  "options": [
+   "entérica, que controla solamente los movimientos y las secreciones del tubo digestivo.",
+   "parasimpática, que prepara al organismo para el descanso y la digestión.",
+   "somática, que controla de forma voluntaria los músculos esqueléticos.",
+   "simpática, que prepara al organismo para situaciones de alerta y lucha o huida."
+  ],
+  "explanation": "La división simpática del sistema autónomo acelera el corazón, dilata las pupilas y aumenta la frecuencia respiratoria, preparando al cuerpo para reaccionar ante el peligro. La alternativa B describe la parasimpática, que reduce los latidos y favorece la digestión y el reposo. La C es la división somática, voluntaria, y las respuestas descritas son involuntarias. La D menciona la división entérica, restringida al tubo digestivo, que no comanda el corazón, las pupilas ni la respiración."
+ },
+ "88e09a82-2a4e-4aed-81c4-74c57404884d": {
+  "prompt": "Al auscultar el tórax, un médico oye dos sonidos por ciclo cardíaco: un \"tum\" más grave y largo y un \"tá\" más agudo y corto. ¿A qué eventos corresponden, respectivamente, esos dos sonidos?",
+  "options": [
+   "Apertura de las válvulas auriculoventriculares, que llena los ventrículos, y apertura de las válvulas semilunares, que eyecta la sangre a las arterias.",
+   "Cierre de las válvulas semilunares al final de la eyección, seguido del cierre de las válvulas auriculoventriculares al final del llenado.",
+   "Cierre de las válvulas auriculoventriculares, al inicio de la sístole ventricular, y de las semilunares, al inicio de la diástole.",
+   "Contracción de las aurículas, que empuja la sangre a los ventrículos, y contracción de los ventrículos, que la eyecta a las arterias."
+  ],
+  "explanation": "El primer ruido proviene del cierre de las válvulas mitral y tricúspide cuando la presión ventricular supera a la auricular, al comienzo de la sístole; el segundo, del cierre de las válvulas aórtica y pulmonar, cuando la presión en las arterias supera la del ventrículo que se relaja. Los sonidos surgen del cierre, y no de la apertura de las válvulas. La contracción de las cámaras no produce los ruidos, y el orden que invierte los dos eventos está cambiado respecto del real."
+ },
+ "8f7afde7-ac47-0170-feb3-e677031e4ec6": {
+  "prompt": "Un adolescente presenta sed intensa, orina en gran volumen y glucosa en la orina. Los exámenes indican destrucción autoinmune de las células beta de los islotes pancreáticos. ¿Qué alternativa explica la glucosa elevada en la sangre y en la orina?",
+  "options": [
+   "Hay exceso de insulina, que retiene la glucosa en las células y en la sangre, y el excedente es filtrado por los riñones y eliminado en la orina.",
+   "Hay falta de glucagón, hormona que promueve la captación de glucosa por las células, y el excedente que queda en la sangre es eliminado en la orina.",
+   "Las células beta, al ser destruidas, liberan toda la insulina de una sola vez, y el exceso de glucosa se deposita en los riñones.",
+   "Sin insulina, las células captan poca glucosa y el hígado no la almacena; la glucemia excede la reabsorción renal y hay glucosa en la orina."
+  ],
+  "explanation": "La insulina promueve la entrada de glucosa en las células y el almacenamiento hepático como glucógeno; sin ella, la glucosa se acumula en la sangre (hiperglucemia) y, al exceder el límite de reabsorción de los túbulos renales, es eliminada en la orina, arrastrando agua y causando poliuria y sed. El exceso de insulina causaría hipoglucemia. El glucagón eleva la glucemia y no promueve la captación. La destrucción de las células beta reduce la insulina, y la glucosa no se deposita en los riñones."
+ },
+ "9077a0ac-3453-66f5-9c20-77a1f16785b5": {
+  "prompt": "Al huir de un perro, una persona siente el corazón acelerado, las pupilas dilatadas y aumento de la glucosa en la sangre. ¿Qué hormona es la principal responsable de esa respuesta y dónde se produce?",
+  "options": [
+   "Insulina, producida por los islotes del páncreas, que libera glucosa del glucógeno y prepara al cuerpo para el esfuerzo.",
+   "Adrenalina, producida por la médula de las suprarrenales, que moviliza glucosa y prepara al cuerpo para el esfuerzo.",
+   "Melatonina, producida por la glándula pineal, que aumenta la vigilia y la movilización de glucosa hacia los músculos.",
+   "Tiroxina, producida por la tiroides, que eleva de inmediato el metabolismo celular y la glucosa en pocos segundos."
+  ],
+  "explanation": "En situaciones de estrés agudo, la médula suprarrenal libera adrenalina, que acelera el corazón, dilata pupilas y bronquios y estimula la glucogenólisis, aumentando la glucosa disponible. La insulina reduce la glucemia, en lugar de elevarla. La tiroxina actúa en una escala de horas a días, y no de segundos. La melatonina regula el ciclo sueño-vigilia y no prepara al cuerpo para la lucha o la huida."
+ },
+ "967e02e6-bfc3-f812-25e5-9757eeb951f9": {
+  "prompt": "Tras la primera dosis de una vacuna, el nivel de anticuerpos en la sangre sube lentamente en dos semanas y luego baja. Una segunda dosis, meses después, provoca una elevación más rápida y mucho mayor. ¿Qué factor explica la respuesta a la segunda dosis?",
+  "options": [
+   "La conversión de los anticuerpos de la primera dosis en células productoras, lo que acelera la respuesta contra el antígeno.",
+   "La mayor virulencia del antígeno de la segunda dosis, que estimula más intensamente a los macrófagos y la producción de anticuerpos.",
+   "La activación de linfocitos B y T de memoria, formados en la primera dosis, que responden más rápido al antígeno.",
+   "La presencia de los anticuerpos de la primera dosis, que se suman directamente a los nuevos anticuerpos y duplican los niveles en la sangre."
+  ],
+  "explanation": "En la respuesta primaria, los linfocitos vírgenes necesitan ser activados y proliferar; parte de ellos se convierte en células de memoria, que en la segunda exposición responden más rápido y en mayor número, con producción abundante de anticuerpos. Los anticuerpos de la primera dosis ya fueron en gran parte degradados y no explican el aumento rápido. Los anticuerpos son proteínas y no se transforman en células. El antígeno de la vacuna tiene la misma composición en las dos dosis."
+ },
+ "9ab8da94-ff5a-67b6-9254-550899696c60": {
+  "prompt": "La lidocaína, anestésico local, bloquea los canales de sodio dependientes de voltaje de los axones sensoriales. ¿Por qué eso impide la sensación de dolor?",
+  "options": [
+   "Sin la entrada de Na⁺, los neurotransmisores se sintetizan en exceso y saturan los receptores, bloqueando la señal.",
+   "Sin la entrada de Na⁺, la bomba de sodio y potasio se apaga y la membrana permanece despolarizada, transmitiendo una señal continua.",
+   "Sin la entrada de Na⁺, la vaina de mielina se destruye y el impulso se desvía de vuelta al receptor.",
+   "Sin la entrada de Na⁺, la despolarización no alcanza el umbral y el potencial de acción no se propaga hasta el sistema nervioso central."
+  ],
+  "explanation": "La fase ascendente del potencial de acción depende de la entrada de Na⁺ por canales dependientes de voltaje; si están bloqueados, el estímulo no desencadena el impulso, y la señal dolorosa no llega al cerebro. La bomba de sodio y potasio no se apaga, y la membrana queda en reposo, y no despolarizada. La síntesis de neurotransmisores no aumenta. La vaina de mielina permanece intacta, y el impulso simplemente no se forma."
+ },
+ "9e22977c-7280-bfcf-da1f-d56039ce8a0c": {
+  "prompt": "Un atleta pasa cuatro semanas entrenando a 3 000 m de altitud, donde la presión parcial de O₂ es menor. Al regresar al nivel del mar, presenta un aumento del número de glóbulos rojos circulantes. ¿Cuál es la explicación fisiológica?",
+  "options": [
+   "La baja oxigenación de la sangre estimuló a los riñones a liberar eritropoyetina, hormona que aumenta la producción de glóbulos rojos en la médula ósea.",
+   "El frío de la altitud estimuló a la médula ósea a producir plaquetas, que se transforman en glóbulos rojos al llegar a los pulmones.",
+   "La baja oxigenación estimuló a los pulmones a producir glóbulos rojos en los alvéolos, que pasaron a liberar más hemoglobina a la sangre.",
+   "El aumento de la frecuencia cardíaca multiplicó por mitosis los glóbulos rojos circulantes, duplicando su número sin la producción de nuevas células."
+  ],
+  "explanation": "La hipoxia estimula a las células renales a secretar eritropoyetina, que actúa en la médula ósea roja y aumenta la eritropoyesis, elevando el hematocrito y la capacidad de transporte de O₂. Los glóbulos rojos no se producen en los pulmones. Los glóbulos rojos maduros de los mamíferos no tienen núcleo y no se dividen por mitosis. Las plaquetas son fragmentos celulares con función en la coagulación y no se transforman en glóbulos rojos."
+ },
+ "abc26478-4d8f-2296-8a27-50d904d18ec2": {
+  "prompt": "Una persona picada por una serpiente venenosa recibe, en urgencias, suero antiofídico. ¿Cuál es la característica de este tipo de inmunización?",
+  "options": [
+   "Inmunización activa: el suero trae antígenos atenuados del veneno que estimulan la producción de anticuerpos y generan memoria duradera.",
+   "Inmunización pasiva: el suero trae anticuerpos que quedan permanentemente en el organismo y dispensan dosis en futuras picaduras.",
+   "Inmunización pasiva: el suero trae anticuerpos ya formados, de acción inmediata y temporal, sin estimular memoria inmunológica.",
+   "Inmunización activa: el suero trae células de defensa que se multiplican en el organismo y generan memoria duradera contra el veneno."
+  ],
+  "explanation": "El suero se produce en animales inmunizados y contiene anticuerpos ya formados, que neutralizan el veneno de inmediato; como el organismo del paciente no produjo la respuesta, no hay memoria, y la protección dura mientras los anticuerpos circulan. Las vacunas, al contrario, contienen antígenos y generan inmunidad activa y duradera. El suero no contiene células de defensa. Los anticuerpos inyectados se degradan en semanas, y una nueva picadura exigiría una nueva dosis."
+ },
+ "ad60972e-9f4d-fc12-bed4-024c511c6fea": {
+  "prompt": "Las personas con sida desarrollan infecciones por microorganismos que rara vez causan enfermedad en individuos sanos. ¿Qué alteración explica esa vulnerabilidad?",
+  "options": [
+   "El VIH infecta y destruye linfocitos T auxiliares (CD4), que coordinan la respuesta inmune, y la inmunidad queda comprometida.",
+   "El VIH infecta y destruye los glóbulos rojos, y la falta de oxígeno en los tejidos impide la acción de las células de defensa.",
+   "El VIH infecta y destruye los neutrófilos, único tipo celular responsable de producir anticuerpos contra virus y bacterias.",
+   "El VIH bloquea la producción de plaquetas, y las infecciones se instalan por falta de coagulación en los sitios de entrada."
+  ],
+  "explanation": "Los linfocitos T CD4 activan a los linfocitos B, a los linfocitos T citotóxicos y a los macrófagos; con su destrucción, el organismo pierde la coordinación inmune y sucumbe a las infecciones oportunistas. El VIH no ataca a los glóbulos rojos, que no tienen núcleo y no permiten la replicación viral. Los neutrófilos no producen anticuerpos, función de las células plasmáticas. Las plaquetas y la coagulación no son el blanco del virus."
+ },
+ "b46f3a18-a76d-f36c-927c-c6c8f9918932": {
+  "prompt": "La pepsina digiere proteínas en el estómago, con pH en torno a 2, pero pierde su actividad al llegar al duodeno. ¿Qué explica esa pérdida?",
+  "options": [
+   "La pepsina se consume en la digestión de las proteínas del quimo y no se repone, por eso se agota al final del estómago.",
+   "La temperatura del duodeno es más alta que la del estómago, lo que desnaturaliza la pepsina de modo irreversible a lo largo del trayecto.",
+   "El bicarbonato del jugo pancreático eleva el pH del duodeno a cerca de 8, alterando la forma de la pepsina y anulando su actividad.",
+   "La bilis, producida en el hígado, digiere la pepsina por acción enzimática, pues contiene proteasas que degradan las proteínas en el duodeno."
+  ],
+  "explanation": "Cada enzima tiene un pH óptimo; la pepsina funciona en medio ácido, y la neutralización del quimo por el bicarbonato del jugo pancreático eleva el pH y altera la forma de la enzima, que deja de actuar. La bilis no contiene proteasas y actúa en la emulsificación de grasas. Las enzimas no se consumen en la reacción. La temperatura es la misma a lo largo del tubo digestivo, en torno a 37 °C."
+ },
+ "b6df614c-a874-035b-d8f7-47cbbf8cd76f": {
+  "prompt": "Una persona siente hinchazón, gases y diarrea después de tomar leche, y los síntomas desaparecen con leche sin lactosa. ¿Qué mecanismo explica el cuadro?",
+  "options": [
+   "La alergia a las proteínas de la leche, mediada por anticuerpos, lesiona el hígado e impide la producción de la bilis necesaria para la digestión de la leche.",
+   "El exceso de lactasa rompe la lactosa en glucosa y galactosa en cantidad excesiva, y la absorción rápida causa diarrea.",
+   "La falta de lactasa impide la ruptura de la lactosa, que llega al intestino grueso, atrae agua y es fermentada, formando gases.",
+   "La deficiencia de amilasa impide la ruptura de la lactosa, que es absorbida entera en el estómago y provoca fermentación gástrica."
+  ],
+  "explanation": "La lactasa del borde en cepillo del intestino delgado hidroliza la lactosa en glucosa y galactosa; cuando falta, la lactosa no digerida llega al intestino grueso, aumenta la presión osmótica y es fermentada por la microbiota, produciendo gases y diarrea. La amilasa digiere almidón, y el estómago no absorbe lactosa. El exceso de lactasa no causaría síntomas. La alergia a la proteína de la leche es un cuadro inmunológico distinto y no afecta la producción de bilis."
+ },
+ "b7744a0d-4ebe-a39b-8211-f61b8695f375": {
+  "prompt": "Durante la circulación sistémica y pulmonar de un adulto sano, la sangre sale del ventrículo derecho, pasa por los pulmones y regresa al corazón. ¿Qué alternativa describe correctamente el trayecto y el tipo de sangre en el retorno?",
+  "options": [
+   "Por las venas pulmonares hasta la aurícula izquierda, trayendo sangre rica en oxígeno",
+   "Por la arteria pulmonar hasta la aurícula derecha, trayendo sangre rica en oxígeno",
+   "Por las venas cavas hasta la aurícula derecha, trayendo sangre rica en oxígeno",
+   "Por las venas pulmonares hasta la aurícula izquierda, trayendo sangre pobre en oxígeno"
+  ],
+  "explanation": "El ventrículo derecho bombea sangre pobre en oxígeno por la arteria pulmonar hasta los pulmones, donde ocurre la hematosis. La sangre oxigenada vuelve por las venas pulmonares a la aurícula izquierda y sigue al ventrículo izquierdo. La afirmación de sangre venosa en las venas pulmonares es el error común, de que toda vena lleva sangre pobre en oxígeno. Regresar a la aurícula derecha es el trayecto de la circulación sistémica. Por la vena cava llega la sangre de la circulación sistémica, no la de los pulmones."
+ },
+ "bbc19aad-f9f9-8225-99ef-a2b2eb0a8137": {
+  "prompt": "En una persona alérgica al polen, el contacto con el antígeno provoca estornudos, secreción nasal y picazón en los ojos. ¿Qué proceso ocurre en la reacción alérgica?",
+  "options": [
+   "Las plaquetas reconocen el polen, se aglutinan y liberan histamina, que causa vasodilatación y picazón en los ojos y la nariz.",
+   "Anticuerpos IgE unidos a mastocitos reconocen el alérgeno y provocan la liberación de histamina, que causa vasodilatación y secreción.",
+   "Los linfocitos T citotóxicos destruyen las células de la nariz y producen enzimas que provocan estornudos y secreción nasal en las vías respiratorias.",
+   "Los anticuerpos IgE neutralizan el alérgeno e impiden la liberación de histamina, y los síntomas se deben a una infección por virus."
+  ],
+  "explanation": "En la alergia inmediata, la exposición previa induce la producción de IgE, que se une a los mastocitos; en el nuevo contacto, el alérgeno se une a la IgE y los mastocitos liberan histamina, que dilata los vasos, aumenta la permeabilidad y estimula las secreciones y la picazón. Los linfocitos T citotóxicos no son los mediadores de la rinitis alérgica. Las plaquetas no reconocen el polen. Las IgE no neutralizan el alérgeno de modo que bloqueen la histamina, y la causa no es viral."
+ },
+ "be3dfe99-c88a-d3ad-a23b-398565d838a9": {
+  "prompt": "Tras la extirpación quirúrgica de la vesícula biliar, un paciente debe evitar comidas muy grasosas, para reducir molestias digestivas. ¿Por qué la digestión de las grasas se vuelve menos eficiente sin ese órgano?",
+  "options": [
+   "La bilis, producida en el hígado, llega al duodeno de modo continuo y menos concentrada, y emulsiona peor las grasas.",
+   "La vesícula produce la lipasa que digiere las grasas, y sin ella falta la enzima, de modo que los lípidos no se rompen.",
+   "La vesícula produce la bilis, que sin el órgano deja de existir, y por eso las grasas no pueden ser emulsionadas.",
+   "La vesícula absorbe las grasas ya digeridas en el duodeno, y sin ella esas grasas siguen al intestino grueso."
+  ],
+  "explanation": "La bilis es producida por el hígado; la vesícula solo la almacena y la concentra, liberándola en mayor cantidad cuando llegan grasas. Sin la vesícula, la bilis fluye de modo continuo y en menor concentración, lo que reduce la emulsificación en comidas grasosas, pero no la suprime. La lipasa es producida por el páncreas. La absorción de las grasas ocurre en el intestino delgado, por las vellosidades, y no en la vesícula."
+ },
+ "d0f5dd7f-8394-afe2-c83e-f9d598b82936": {
+  "prompt": "Después de una tarde de ejercicio bajo un sol fuerte, sin beber agua, una persona elimina poca orina y de color amarillo oscuro. ¿Qué mecanismo hormonal contribuye a ese resultado?",
+  "options": [
+   "La deshidratación aumenta la liberación de insulina, que hace que los riñones retengan agua para compensar la pérdida por el sudor.",
+   "La deshidratación aumenta la ADH de la neurohipófisis, que eleva la reabsorción de agua en los riñones y concentra la orina.",
+   "La deshidratación aumenta la liberación de adrenalina, que contrae los túbulos renales e impide la formación de orina.",
+   "La deshidratación reduce la liberación de ADH, lo que disminuye la filtración glomerular y produce poca orina, de color oscuro."
+  ],
+  "explanation": "La pérdida de agua aumenta la osmolaridad de la sangre; el hipotálamo estimula a la neurohipófisis a liberar ADH, que aumenta la permeabilidad al agua de los túbulos colectores. El agua se reabsorbe y la orina se vuelve escasa y concentrada. La reducción de ADH llevaría a más orina y más diluida. La insulina no regula la retención renal de agua. La adrenalina no impide la formación de orina por contracción de los túbulos."
+ },
+ "d3c32981-0025-6801-cb1b-b309113eb78f": {
+  "prompt": "Ante un susto, se activa el sistema nervioso simpático. ¿Qué conjunto de efectos se espera?",
+  "options": [
+   "Contracción de las pupilas, aumento de la frecuencia cardíaca y reducción del flujo de sangre hacia los músculos.",
+   "Contracción de las pupilas, reducción de la frecuencia cardíaca y aumento del peristaltismo intestinal.",
+   "Dilatación de las pupilas, reducción de la frecuencia cardíaca y aumento de la secreción de saliva.",
+   "Dilatación de las pupilas, aumento de la frecuencia cardíaca y reducción de la actividad digestiva."
+  ],
+  "explanation": "El simpático prepara al organismo para la lucha o la huida: dilata las pupilas, acelera el corazón, dilata los bronquios, dirige sangre hacia los músculos e inhibe la digestión. El conjunto de contracción pupilar, bradicardia y peristaltismo aumentado es típico del parasimpático. La mezcla de dilatación pupilar con bradicardia y más saliva mezcla efectos de dos sistemas. El flujo muscular aumenta, y no disminuye, durante la activación simpática."
+ },
+ "d5968047-f009-eb55-d199-0edf48561f52": {
+  "prompt": "La pepsina es activa a un pH en torno a 2, en el estómago, pero pierde su actividad al pasar al duodeno, donde la digestión de proteínas continúa por la acción de otras enzimas. ¿Qué explicación es adecuada para este hecho?",
+  "options": [
+   "El bicarbonato del jugo pancreático neutraliza el quimo ácido y eleva el pH; la pepsina se inactiva y la tripsina y la quimotripsina actúan a pH levemente alcalino.",
+   "La bilis, al emulsionar los lípidos, desnaturaliza la pepsina, y las proteínas pasan a ser digeridas solo por lipasas pancreáticas, que actúan en cualquier rango de pH.",
+   "La pepsina se consume íntegramente en la digestión gástrica, y el duodeno produce una nueva pepsina, más eficiente en medio fuertemente ácido y adaptada al intestino.",
+   "La pepsina es inhibida en el duodeno por la falta de sustrato, pues las proteínas ya fueron totalmente digeridas en el estómago, y las demás enzimas actúan solo sobre lípidos."
+  ],
+  "explanation": "El jugo pancreático es rico en bicarbonato, que neutraliza el ácido clorhídrico del quimo y eleva el pH duodenal a cerca de 8; en ese rango la pepsina pierde la conformación activa, mientras que la tripsina y la quimotripsina, secretadas en forma inactiva y activadas en el intestino, trabajan bien. La bilis emulsiona lípidos y no desnaturaliza la pepsina, y las lipasas no digieren proteínas. Las proteínas no se digieren totalmente en el estómago: llegan al duodeno como polipéptidos y siguen siendo digeridas. La pepsina no es regenerada por el duodeno: lo que cambia es el pH del medio."
+ },
+ "db0f2000-3fb1-f2b8-bd82-7895647127e4": {
+  "prompt": "Una persona picada por una serpiente venenosa recibe en urgencias el suero antiofídico. Por su parte, un niño, en una consulta de rutina, recibe una vacuna. Sobre la diferencia entre los dos tratamientos, ¿qué afirmación es correcta?",
+  "options": [
+   "El suero estimula la producción de células de memoria duraderas en el paciente, mientras que la vacuna proporciona anticuerpos ya formados",
+   "La vacuna protege de modo inmediato, por contener anticuerpos ya formados, mientras que el suero tarda semanas en actuar en el paciente",
+   "El suero proporciona anticuerpos ya formados, con efecto inmediato y temporal, mientras que la vacuna estimula al organismo a producirlos",
+   "Ambos contienen antígenos debilitados del agente agresor e inducen la misma respuesta inmunológica, activa y duradera"
+  ],
+  "explanation": "El suero trae anticuerpos ya formados, producidos en otro animal, y confiere inmunidad pasiva, inmediata y temporal, adecuada para neutralizar la toxina ya presente. La vacuna contiene antígenos atenuados o inactivados y estimula al organismo a producir sus propios anticuerpos y células de memoria, inmunidad activa y duradera. Decir que el suero genera memoria duradera invierte los conceptos. Afirmar que ambos tienen antígenos o que la vacuna es inmediata también es incorrecto, pues la respuesta vacunal tarda días o semanas."
+ },
+ "e761e526-aef0-f232-b975-32098a0b2954": {
+  "prompt": "En el corazón de un mamífero, ¿qué vaso conduce la sangre ya oxigenada en los pulmones hasta la aurícula izquierda?",
+  "options": [
+   "Las venas pulmonares, que llevan la sangre arterial de los pulmones a la aurícula izquierda.",
+   "La arteria pulmonar, que lleva la sangre de los pulmones a la aurícula izquierda, ya rica en oxígeno.",
+   "La aorta, que lleva la sangre de los pulmones directamente a la aurícula izquierda, por ser la arteria de mayor calibre.",
+   "La vena cava superior, que trae la sangre de los pulmones a la aurícula izquierda, ya rica en oxígeno."
+  ],
+  "explanation": "En la circulación menor, las venas pulmonares traen la sangre oxigenada de los pulmones a la aurícula izquierda, y son una excepción por conducir sangre arterial. La arteria pulmonar sale del ventrículo derecho llevando sangre venosa a los pulmones. La vena cava superior trae sangre pobre en oxígeno de la parte superior del cuerpo a la aurícula derecha. La aorta parte del ventrículo izquierdo y distribuye la sangre al cuerpo, y no la trae a la aurícula."
+ },
+ "ebe616f5-140f-9c0f-3af1-23ec97a796e2": {
+  "prompt": "Una persona apoya la mano en una olla caliente y la retira de inmediato, incluso antes de sentir el dolor. Este tipo de respuesta rápida e involuntaria se llama acto reflejo. En un acto reflejo simple, la respuesta es elaborada principalmente",
+  "options": [
+   "por el hipotálamo, que libera hormonas para contraer el músculo.",
+   "por la corteza cerebral, después de que la persona decide conscientemente retirar la mano.",
+   "por el cerebelo, responsable de la planificación de los movimientos voluntarios.",
+   "por la médula espinal, sin necesidad de pasar por la decisión consciente del cerebro."
+  ],
+  "explanation": "En el acto reflejo simple, la neurona sensitiva lleva el estímulo a la médula espinal, donde una neurona de asociación activa la neurona motora, que genera la respuesta; la sensación de dolor llega al cerebro después. La alternativa B describe un acto voluntario. La B atribuye al cerebelo funciones de coordinación y equilibrio, no de reflejo simple. La C confunde con el control hormonal, que es más lento."
+ },
+ "f189bc8a-3725-5ba6-4607-45dca027a122": {
+  "prompt": "El sistema nervioso humano se divide en sistema nervioso central (SNC) y sistema nervioso periférico (SNP). ¿Qué estructuras forman el SNC?",
+  "options": [
+   "El encéfalo y la médula espinal.",
+   "Los nervios y los ganglios distribuidos por el cuerpo.",
+   "Los nervios craneales y los nervios espinales.",
+   "Solo el cerebro y el cerebelo."
+  ],
+  "explanation": "El SNC está formado por el encéfalo (cerebro, cerebelo y tronco encefálico) y por la médula espinal. La alternativa B describe el SNP, formado por nervios y ganglios. La C es incompleta, pues deja fuera el tronco encefálico y la médula. La D también cita estructuras del SNP, ya que los nervios craneales y espinales conectan el SNC con el cuerpo."
+ },
+ "f433e0b7-4f5b-9b5a-461d-29b3491cb220": {
+  "prompt": "Un paciente presenta, en un análisis de sangre, tiroxina (T4) por encima de lo normal y hormona estimulante de la tiroides (TSH) por debajo de lo normal. Considerando el mecanismo de retroalimentación negativa del eje hipotálamo-hipófisis-tiroides, ¿qué interpretación es coherente?",
+  "options": [
+   "La hipófisis secreta TSH en exceso, lo que estimula la tiroides y explica los niveles elevados de T4 observados en la sangre.",
+   "La tiroides tiene la producción reducida, y la hipófisis disminuye la TSH para evitar que la glándula sea aún más estimulada.",
+   "La tiroides produce T4 en exceso por cuenta propia, y ese exceso inhibe la hipófisis, que reduce la secreción de TSH.",
+   "El hipotálamo dejó de responder a la T4, de modo que la hipófisis secreta TSH sin control y la tiroides se atrofia lentamente."
+  ],
+  "explanation": "En la retroalimentación negativa, la T4 elevada inhibe el hipotálamo y la hipófisis, reduciendo la TSH. El cuadro de T4 alta con TSH baja indica, por lo tanto, una tiroides que produce hormona de modo autónomo, como en el hipertiroidismo primario. Si el problema fuera una hipófisis con TSH excesiva, la TSH estaría alta, y no baja. La tiroides hipoactiva daría T4 baja, con TSH alta como intento de compensar. La tiroides atrofiada tampoco explica una T4 elevada."
+ },
+ "f50dc22c-ecd2-6cb4-e284-7f2d544ea84e": {
+  "prompt": "La neurona es la célula básica del sistema nervioso. En su estructura típica, las dendritas y el axón tienen funciones diferentes en la transmisión del impulso nervioso. ¿Qué alternativa describe correctamente esas funciones?",
+  "options": [
+   "Las dendritas reciben estímulos y el axón conduce el impulso hacia otras células.",
+   "Las dendritas y el axón solo sostienen la neurona, sin conducir impulsos.",
+   "Las dendritas conducen el impulso lejos del cuerpo celular y el axón lo recibe.",
+   "Las dendritas producen hormonas y el axón almacena nutrientes."
+  ],
+  "explanation": "Las dendritas son prolongaciones que reciben estímulos de otras células y llevan el impulso al cuerpo celular; el axón conduce el impulso hacia afuera, hasta otras células. La alternativa D atribuye funciones endocrinas y de reserva que no son las principales de ellos. La B invierte las funciones. La C es falsa, pues ambos participan directamente en la conducción del impulso."
+ },
+ "fb0b05a9-d768-b75b-05d3-5bd18eab1f82": {
+  "prompt": "En la esclerosis múltiple, el sistema inmune ataca la mielina de los axones del sistema nervioso central, y aparecen debilidad y lentitud en las respuestas. ¿Por qué la pérdida de mielina compromete la transmisión de los impulsos?",
+  "options": [
+   "La mielina bombea iones sodio y potasio; sin ella, el gradiente iónico se disipa y el potencial de reposo desaparece.",
+   "La mielina produce el neurotransmisor liberado en las sinapsis; sin ella, la comunicación entre neuronas se interrumpe.",
+   "La mielina aísla el axón y permite la conducción saltatoria; sin ella, el impulso se propaga más lentamente y puede disiparse.",
+   "La mielina forma las dendritas que reciben señales; sin ella, la neurona no capta estímulos provenientes de otras células nerviosas."
+  ],
+  "explanation": "La vaina de mielina, formada por oligodendrocitos en el sistema nervioso central, aísla el axón y concentra la despolarización en los nodos de Ranvier, lo que acelera la conducción (saltatoria); su pérdida vuelve lento el impulso y puede bloquearlo. La mielina no sintetiza neurotransmisores, que se producen en el cuerpo celular y en el terminal. El gradiente iónico depende de la bomba de sodio y potasio en la membrana del axón. Las dendritas son prolongaciones de la neurona, sin relación con la mielina."
+ },
+ "05bb3fa9-b528-e587-d3c3-9d6a9e8f9222": {
+  "prompt": "En un fragmento de bosque viven 3.800 monos. En un año hubo 494 nacimientos, 152 muertes, 380 individuos que llegaron de fuera (inmigración) y 304 que salieron (emigración). ¿Cuál fue la tasa de crecimiento anual de la población, en relación con el tamaño inicial, en %?",
+  "options": [
+   "9,00%",
+   "27,00%",
+   "11,00%",
+   "9,91%"
+  ],
+  "explanation": "Resolución: Variación = 494 − 152 + 380 − 304 = 418; tasa = 418/3.800 = 11,00%. El valor correcto es 11,00%. Los demás valores provienen de errores comunes de razonamiento: 9,00% resulta de quien ignoró la inmigración y la emigración; 27,00% resulta de quien sumó los emigrantes en lugar de restarlos; 9,91% resulta de quien usó la población final como base del porcentaje. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "063e326c-546a-6f01-edfc-477f3481696d": {
+  "prompt": "En una isla viven 750 tortugas. En un año hubo 67 nacimientos, 30 muertes, 22 individuos que llegaron de fuera (inmigración) y 45 que salieron (emigración). ¿Cuál fue la tasa de crecimiento anual de la población, en relación con el tamaño inicial, en %?",
+  "options": [
+   "4,93%",
+   "13,87%",
+   "1,83%",
+   "1,87%"
+  ],
+  "explanation": "Resolución: Variación = 67 − 30 + 22 − 45 = 14; tasa = 14/750 = 1,87%. El valor correcto es 1,87%. Los demás valores provienen de errores comunes de razonamiento: 4,93% resulta de quien ignoró la inmigración y la emigración; 13,87% resulta de quien sumó los emigrantes en lugar de restarlos; 1,83% resulta de quien usó la población final como base del porcentaje. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "066addd1-126a-8ef7-d35e-137dc5acca78": {
+  "prompt": "En un parque viven 3.650 capibaras. En un año hubo 693 nacimientos, 146 muertes, 255 individuos que llegaron de fuera (inmigración) y 219 que salieron (emigración). ¿Cuál fue la tasa de crecimiento anual de la población, en relación con el tamaño inicial, en %?",
+  "options": [
+   "13,77%",
+   "27,97%",
+   "14,99%",
+   "15,97%"
+  ],
+  "explanation": "Resolución: Variación = 693 − 146 + 255 − 219 = 583; tasa = 583/3.650 = 15,97%. El valor correcto es 15,97%. Los demás valores provienen de errores comunes de razonamiento: 14,99% resulta de quien ignoró la inmigración y la emigración; 27,97% resulta de quien sumó los emigrantes en lugar de restarlos; 13,77% resulta de quien usó la población final como base del porcentaje. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "09416bb3-1894-ac33-ded5-aa8805fc514f": {
+  "prompt": "En un lago viven 4.450 peces. En un año hubo 756 nacimientos, 311 muertes, 133 individuos que llegaron de fuera (inmigración) y 44 que salieron (emigración). ¿Cuál fue la tasa de crecimiento anual de la población, en relación con el tamaño inicial, en %?",
+  "options": [
+   "12,00%",
+   "13,98%",
+   "10,71%",
+   "10,00%"
+  ],
+  "explanation": "Resolución: Variación = 756 − 311 + 133 − 44 = 534; tasa = 534/4.450 = 12,00%. El valor correcto es 12,00%. Los demás valores provienen de errores comunes de razonamiento: 10,00% resulta de quien ignoró la inmigración y la emigración; 13,98% resulta de quien sumó los emigrantes en lugar de restarlos; 10,71% resulta de quien usó la población final como base del porcentaje. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "0b893caa-69df-f1ba-8619-14ae926920a0": {
+  "prompt": "Las termitas se alimentan de madera, pero no digieren la celulosa por sí solas. En su intestino viven protozoos flagelados que digieren la celulosa, recibiendo abrigo y alimento. Sin los protozoos, la termita muere de hambre, y sin la termita los protozoos no sobreviven. ¿Qué relación ecológica describe esta interacción?",
+  "options": [
+   "Comensalismo, pues solo los protozoos se benefician y la termita no resulta afectada",
+   "Depredación, pues los protozoos consumen al hospedador para obtener la celulosa",
+   "Parasitismo, pues los protozoos se alimentan a costa de la termita y la perjudican",
+   "Mutualismo, pues las dos especies se benefician y no viven por separado"
+  ],
+  "explanation": "Hay beneficio mutuo y dependencia obligatoria, característica del mutualismo (la protocooperación sería la versión facultativa, sin dependencia). El comensalismo exige que uno se beneficie sin afectar al otro, lo que no ocurre, pues ambos ganan. El parasitismo implica perjuicio para el hospedador, pero aquí la termita resulta beneficiada. La depredación implica la muerte del alimento, y los protozoos no matan a la termita para alimentarse."
+ },
+ "0f15badb-2363-37d9-008c-0be9d6d4dded": {
+  "prompt": "En regiones industriales, la lluvia puede presentar un pH muy inferior a 5,6, lo que daña monumentos de mármol y bosques. ¿Cuál es el origen de esa lluvia ácida?",
+  "options": [
+   "Óxidos de azufre y de nitrógeno de la quema de combustibles reaccionan con el agua de la atmósfera y forman ácidos sulfúrico y nítrico.",
+   "Clorofluorocarbonos de aerosoles y refrigeradores reaccionan con el agua de las nubes y originan ácido clorhídrico en gran cantidad.",
+   "Metano de vertederos y rebaños reacciona con el vapor de agua y produce ácido metanoico en concentración suficiente para corroer el mármol.",
+   "Fosfatos de detergentes arrastrados por el viento se disuelven en el agua de las nubes y forman ácido fosfórico concentrado."
+  ],
+  "explanation": "El SO₂ y los NOx, emitidos en la quema de carbón y derivados del petróleo, se oxidan y se disuelven en las gotas de agua, formando H₂SO₄ y HNO₃, que reducen el pH de la lluvia. Los CFC actúan en la destrucción del ozono, no en la acidez de la lluvia. Los fosfatos de los detergentes causan eutrofización en el agua, y no llegan a la atmósfera en cantidad relevante. El metano es un gas de efecto invernadero, y no produce un ácido fuerte suficiente para la acidificación observada."
+ },
+ "17af5318-7650-2bb1-c79f-0363d2afd1f4": {
+  "prompt": "El mejillón dorado, nativo de Asia, llegó a América del Sur en el agua de lastre de los barcos y hoy obstruye tuberías de centrales y reduce poblaciones de moluscos nativos. ¿Qué es lo que más contribuye al rápido aumento poblacional de una especie exótica invasora como esa?",
+  "options": [
+   "La ocupación de un nicho ecológico totalmente vacío, pues la especie exótica llega a ambientes sin ninguna especie semejante.",
+   "La ausencia de depredadores, parásitos y enfermedades específicos que controlaban a la especie en su origen, sumada a una alta capacidad reproductiva.",
+   "Mutaciones dirigidas, inducidas por el nuevo ambiente, que vuelven rápidamente a los individuos más resistentes a los competidores nativos.",
+   "La alimentación de materia orgánica muerta, que es abundante y, por eso, genera poca competencia con las especies nativas."
+  ],
+  "explanation": "Al llegar a un ambiente nuevo, la especie escapa de los enemigos naturales que regulaban su población, y una alta tasa reproductiva hace que el número de individuos crezca rápidamente. Las mutaciones no son inducidas ni dirigidas por el ambiente. En general hay especies nativas con nichos superpuestos, y es la competencia con ellas la que la invasora vence. El mejillón dorado es filtrador y se alimenta de plancton, de modo que compite con moluscos nativos."
+ },
+ "1936c729-482d-d4aa-89d4-ab5b600d6eae": {
+  "prompt": "Hongos que envuelven las raíces de los pinos aumentan la absorción de agua y de sales minerales por la planta y reciben de ella azúcares producidos en la fotosíntesis. ¿Cómo se clasifica esta relación?",
+  "options": [
+   "Comensalismo, en el que el hongo se beneficia de los azúcares sin afectar a la planta, que permanecería neutra.",
+   "Competencia, en la que hongo y planta se disputan los mismos nutrientes y ambos tienen menor crecimiento.",
+   "Parasitismo, en el que el hongo retira azúcares de la planta y causa perjuicio, aunque ella absorba más agua.",
+   "Mutualismo, relación interespecífica en la que ambos se benefician y obtienen ventaja en la supervivencia."
+  ],
+  "explanation": "En la micorriza, el hongo amplía la superficie de absorción y aporta agua y sales, y la planta aporta carbohidratos; ambos ganan, lo que define el mutualismo. En el parasitismo, solo una especie gana, a costa de la otra, y aquí la planta crece mejor. En el comensalismo, la planta sería indiferente, lo que no ocurre, pues recibe nutrientes. En la competencia, ambos perderían, y los dos se benefician."
+ },
+ "1ac79327-6624-3fe4-256a-6bdaee85cb3c": {
+  "prompt": "En laboratorio, dos especies de paramecio con la misma dieta fueron cultivadas juntas, con cantidad limitada de alimento. Después de algunas semanas, solo una sobrevivió. ¿Qué concepto ecológico ilustra el resultado?",
+  "options": [
+   "Amensalismo: una especie perjudicó a la otra sin obtener ningún beneficio, y la otra murió por ello.",
+   "Exclusión competitiva: especies de nichos muy superpuestos compiten, y la más eficiente elimina a la otra.",
+   "Mutualismo: las dos especies intercambian beneficios, pero la más eficiente terminó absorbiendo a la otra en el medio de cultivo.",
+   "Depredación: una especie pasó a consumir a la otra y la eliminó del medio de cultivo, reduciendo la competencia."
+  ],
+  "explanation": "El principio de exclusión competitiva dice que dos especies con el mismo nicho y recursos limitados no coexisten por tiempo indefinido: la de mayor eficiencia en el uso del recurso elimina a la otra. No hay beneficio recíproco, de modo que no es mutualismo. Los paramecios no se depredan entre sí, y la eliminación ocurre por la disputa del alimento. En el amensalismo, no habría disputa por el recurso, y la especie que vence se beneficia de la ausencia de la competidora."
+ },
+ "1de67e0b-ffb2-ecf4-a80d-4b39df6979be": {
+  "prompt": "En un parque viven 1.850 capibaras. En un año hubo 277 nacimientos, 74 muertes, 18 individuos que llegaron de fuera (inmigración) y 129 que salieron (emigración). ¿Cuál es el tamaño de la población al final del año?",
+  "options": [
+   "2.164",
+   "2.053",
+   "1.942",
+   "2.200"
+  ],
+  "explanation": "Resolución: N = 1.850 + 277 − 74 + 18 − 129 = 1942. El valor correcto es 1.942. Los demás valores provienen de errores comunes de razonamiento: 2.053 resulta de quien ignoró la inmigración y la emigración; 2.200 resulta de quien sumó los emigrantes en lugar de restarlos; 2.164 resulta de quien invirtió el sentido del saldo migratorio. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "1f2f9a35-b79f-b6f0-055c-fad400b47502": {
+  "prompt": "En un parque viven 1.750 capibaras. En un año hubo 140 nacimientos, 87 muertes, 157 individuos que llegaron de fuera (inmigración) y 122 que salieron (emigración). ¿Cuál es el tamaño de la población al final del año?",
+  "options": [
+   "1.838",
+   "2.082",
+   "1.803",
+   "1.768"
+  ],
+  "explanation": "Resolución: N = 1.750 + 140 − 87 + 157 − 122 = 1838. El valor correcto es 1.838. Los demás valores provienen de errores comunes de razonamiento: 1.803 resulta de quien ignoró la inmigración y la emigración; 2.082 resulta de quien sumó los emigrantes en lugar de restarlos; 1.768 resulta de quien invirtió el sentido del saldo migratorio. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "21cbc945-0c08-ed57-2465-dca0c7aab010": {
+  "prompt": "En una reserva viven 750 venados. En un año hubo 112 nacimientos, 30 muertes, 75 individuos que llegaron de fuera (inmigración) y 45 que salieron (emigración). ¿Cuál fue la tasa de crecimiento anual de la población, en relación con el tamaño inicial, en %?",
+  "options": [
+   "26,93%",
+   "12,99%",
+   "10,93%",
+   "14,93%"
+  ],
+  "explanation": "Resolución: Variación = 112 − 30 + 75 − 45 = 112; tasa = 112/750 = 14,93%. El valor correcto es 14,93%. Los demás valores provienen de errores comunes de razonamiento: 10,93% resulta de quien ignoró la inmigración y la emigración; 26,93% resulta de quien sumó los emigrantes en lugar de restarlos; 12,99% resulta de quien usó la población final como base del porcentaje. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "252c6de5-0d6b-5b32-4953-b502570a1364": {
+  "prompt": "En una isla viven 4.450 tortugas. En un año hubo 1023 nacimientos, 178 muertes, 311 individuos que llegaron de fuera (inmigración) y 267 que salieron (emigración). ¿Cuál fue la tasa de crecimiento anual de la población, en relación con el tamaño inicial, en %?",
+  "options": [
+   "19,98%",
+   "16,65%",
+   "18,99%",
+   "31,98%"
+  ],
+  "explanation": "Resolución: Variación = 1023 − 178 + 311 − 267 = 889; tasa = 889/4.450 = 19,98%. El valor correcto es 19,98%. Los demás valores provienen de errores comunes de razonamiento: 18,99% resulta de quien ignoró la inmigración y la emigración; 31,98% resulta de quien sumó los emigrantes en lugar de restarlos; 16,65% resulta de quien usó la población final como base del porcentaje. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "298f50c9-f043-6f31-a2c2-2227d8a93691": {
+  "prompt": "En una reserva viven 3.800 venados. En un año hubo 380 nacimientos, 342 muertes, 304 individuos que llegaron de fuera (inmigración) y 76 que salieron (emigración). ¿Cuál es el tamaño de la población al final del año?",
+  "options": [
+   "3.838",
+   "4.218",
+   "4.066",
+   "3.610"
+  ],
+  "explanation": "Resolución: N = 3.800 + 380 − 342 + 304 − 76 = 4066. El valor correcto es 4.066. Los demás valores provienen de errores comunes de razonamiento: 3.838 resulta de quien ignoró la inmigración y la emigración; 4.218 resulta de quien sumó los emigrantes en lugar de restarlos; 3.610 resulta de quien invirtió el sentido del saldo migratorio. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ }
+}
