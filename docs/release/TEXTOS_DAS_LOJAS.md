@@ -1,8 +1,9 @@
-# Textos das lojas — AprovaAura (versão 1.2.0+11)
+# Textos das lojas — AprovaAura (versão 1.3.0+12)
 
 > Rascunho para colar nos consoles. Nada foi publicado. Contagens calculadas por script (Apple: nome e subtítulo 30; texto promocional 170; palavras-chave 100 bytes UTF-8; descrição 4000. Google: título 30; descrição curta 80; completa 4000; notas 500). [VERIFICAR] se algum limite mudou no console ao colar.
 > Fiel ao produto real: **Premium e IA de redação estão desligados** (`enforcement_enabled=false`). Por isso o texto principal NÃO descreve preço, teste nem assinatura; há um **bloco Premium separado**, para acrescentar somente quando a cobrança for ativada e os produtos estiverem aprovados na loja. Redação/correção por IA **não é mencionada** (função desativada; a tela de redação mostra "indisponível" como estado planejado, não como erro). Sem promessa de aprovação e sem afirmação de afiliação com Inep/MEC/bancas.
-> Contagens de conteúdo (questões, matérias) ficam genéricas ("dezenas de matérias") porque a produção ainda não bate com os números planejados (ver LACUNAS no fim). Quando bater, trocar por "mais de 80 matérias" e "mais de 10 mil questões" [VERIFICAR no dia].
+> Contagens de conteúdo: leitura de produção em 30/11/2026 (somente leitura): 10.660 questões, **10.578 servíveis** (22 em quarentena, 60 aposentadas), **82/82 matérias** com questão servível. Por isso o texto diz "mais de 80 matérias" e "mais de 10 mil questões" (arredondado para baixo; os números mudam com as rodadas de conteúdo e tradução em andamento). Reconferir na véspera do envio: se as servíveis caírem abaixo de 10.000, voltar a "milhares de questões".
+> Modelo comercial: a 1.3.0 vai às lojas **gratuita** (`enforcement_enabled=false`, provedores de pagamento de produção desligados, sem assinaturas anexadas na Apple). Nenhum texto desta versão menciona preço, teste ou assinatura; o bloco Premium só entra na versão que ativar a cobrança (iOS: versão seguinte, ex. 1.3.1; ver CHECKLIST_APP_STORE_CONNECT §6).
 > Categoria: **Apple** primária Educação (Education), secundária opcional Referência (Reference) [VERIFICAR]. **Google Play** categoria Educação (Education); tags sugeridas: Educação, Preparação para exames [VERIFICAR a lista de tags do console].
 > Desenvolvedor: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, [ENDEREÇO DO CONTROLADOR PENDENTE]; suporte marketing@lucksrei.com. Bundle/applicationId `com.lucasdiogof.aprovaura`.
 > URLs: Privacidade https://lucksrei.com/projects/aura/privacy/ · Termos https://lucksrei.com/projects/aura/terms/ (404 até publicar; ver docs/PRONTIDAO_LANCAMENTO.md §4) · Suporte https://lucksrei.com/projects/aura/support/ · Exclusão https://lucksrei.com/projects/aura/data-deletion/ · Marketing https://lucksrei.com/projects/aura/ · Web https://aprovaura.lucksrei.com/
@@ -34,13 +35,13 @@ Questões com gabarito e explicação, simulados, revisão de erros e favoritos 
 enem,vestibular,concurso,simulado,questões,gabarito,estudo,provas,revisão,exame,matérias
 ```
 
-**Descrição (texto principal, SEM bloco Premium)** (1571/4000)
+**Descrição (texto principal, SEM bloco Premium)** (1587/4000)
 ```text
 AprovaAura é um app de estudos com questões para quem se prepara para o ENEM, vestibulares e concursos. Escolha seu objetivo, pratique por matéria e acompanhe sua evolução.
 
 O QUE VOCÊ FAZ NO APP
 • Escolha seu objetivo (ENEM, Vestibulares ou Concursos) e veja as matérias e questões desse objetivo
-• Dezenas de matérias, com questões de múltipla escolha, gabarito e explicação
+• Mais de 80 matérias e mais de 10 mil questões de múltipla escolha, com gabarito e explicação
 • Simulados personalizados: escolha matérias, nível e número de questões
 • Revisão de erros e favoritos, para voltar ao que você mais erra
 • Progresso por objetivo e por matéria, com sequência de dias e pontos de Aura
@@ -63,13 +64,13 @@ Termos de Uso: https://lucksrei.com/projects/aura/terms/
 Suporte: https://lucksrei.com/projects/aura/support/
 ```
 
-**Descrição COM bloco Premium (usar só na ativação)** (2049/4000)
+**Descrição COM bloco Premium (usar só na ativação)** (2065/4000)
 ```text
 AprovaAura é um app de estudos com questões para quem se prepara para o ENEM, vestibulares e concursos. Escolha seu objetivo, pratique por matéria e acompanhe sua evolução.
 
 O QUE VOCÊ FAZ NO APP
 • Escolha seu objetivo (ENEM, Vestibulares ou Concursos) e veja as matérias e questões desse objetivo
-• Dezenas de matérias, com questões de múltipla escolha, gabarito e explicação
+• Mais de 80 matérias e mais de 10 mil questões de múltipla escolha, com gabarito e explicação
 • Simulados personalizados: escolha matérias, nível e número de questões
 • Revisão de erros e favoritos, para voltar ao que você mais erra
 • Progresso por objetivo e por matéria, com sequência de dias e pontos de Aura
@@ -115,13 +116,13 @@ AprovaAura: ENEM e Vestibular
 Questões, simulados e revisão de erros para ENEM, vestibulares e concursos.
 ```
 
-**Descrição completa (SEM bloco Premium)** (1571/4000)
+**Descrição completa (SEM bloco Premium)** (1587/4000)
 ```text
 AprovaAura é um app de estudos com questões para quem se prepara para o ENEM, vestibulares e concursos. Escolha seu objetivo, pratique por matéria e acompanhe sua evolução.
 
 O QUE VOCÊ FAZ NO APP
 • Escolha seu objetivo (ENEM, Vestibulares ou Concursos) e veja as matérias e questões desse objetivo
-• Dezenas de matérias, com questões de múltipla escolha, gabarito e explicação
+• Mais de 80 matérias e mais de 10 mil questões de múltipla escolha, com gabarito e explicação
 • Simulados personalizados: escolha matérias, nível e número de questões
 • Revisão de erros e favoritos, para voltar ao que você mais erra
 • Progresso por objetivo e por matéria, com sequência de dias e pontos de Aura
@@ -144,13 +145,13 @@ Termos de Uso: https://lucksrei.com/projects/aura/terms/
 Suporte: https://lucksrei.com/projects/aura/support/
 ```
 
-**Descrição completa COM bloco Premium (só na ativação)** (2031/4000)
+**Descrição completa COM bloco Premium (só na ativação)** (2047/4000)
 ```text
 AprovaAura é um app de estudos com questões para quem se prepara para o ENEM, vestibulares e concursos. Escolha seu objetivo, pratique por matéria e acompanhe sua evolução.
 
 O QUE VOCÊ FAZ NO APP
 • Escolha seu objetivo (ENEM, Vestibulares ou Concursos) e veja as matérias e questões desse objetivo
-• Dezenas de matérias, com questões de múltipla escolha, gabarito e explicação
+• Mais de 80 matérias e mais de 10 mil questões de múltipla escolha, com gabarito e explicação
 • Simulados personalizados: escolha matérias, nível e número de questões
 • Revisão de erros e favoritos, para voltar ao que você mais erra
 • Progresso por objetivo e por matéria, com sequência de dias e pontos de Aura
@@ -210,13 +211,13 @@ Practice questions with answer keys and explanations, mock exams, mistake review
 enem,exam prep,quiz,mock test,study,questions,practice,college entrance,civil service,review
 ```
 
-**Descrição (texto principal, SEM bloco Premium)** (1586/4000)
+**Descrição (texto principal, SEM bloco Premium)** (1591/4000)
 ```text
 AprovaAura is a study app with practice questions for people preparing for ENEM, Brazilian college entrance exams (vestibulares) and civil service exams (concursos). Pick your goal, practice by subject and follow your progress.
 
 WHAT YOU CAN DO
 • Choose your goal (ENEM, Vestibulares or Concursos) and see the subjects and questions for that goal
-• Dozens of subjects, with multiple-choice questions, answer keys and explanations
+• 80+ subjects and 10,000+ multiple-choice questions, with answer keys and explanations
 • Custom mock exams: choose subjects, level and number of questions
 • Mistake review and favorites, to go back to what you miss most
 • Progress by goal and by subject, with day streaks and Aura points
@@ -239,13 +240,13 @@ Terms of Use: https://lucksrei.com/projects/aura/terms/
 Support: https://lucksrei.com/projects/aura/support/
 ```
 
-**Descrição COM bloco Premium (usar só na ativação)** (2080/4000)
+**Descrição COM bloco Premium (usar só na ativação)** (2085/4000)
 ```text
 AprovaAura is a study app with practice questions for people preparing for ENEM, Brazilian college entrance exams (vestibulares) and civil service exams (concursos). Pick your goal, practice by subject and follow your progress.
 
 WHAT YOU CAN DO
 • Choose your goal (ENEM, Vestibulares or Concursos) and see the subjects and questions for that goal
-• Dozens of subjects, with multiple-choice questions, answer keys and explanations
+• 80+ subjects and 10,000+ multiple-choice questions, with answer keys and explanations
 • Custom mock exams: choose subjects, level and number of questions
 • Mistake review and favorites, to go back to what you miss most
 • Progress by goal and by subject, with day streaks and Aura points
@@ -291,13 +292,13 @@ AprovaAura: ENEM Exam Prep
 Questions, mock exams and mistake review for ENEM and other Brazilian exams.
 ```
 
-**Descrição completa (SEM bloco Premium)** (1586/4000)
+**Descrição completa (SEM bloco Premium)** (1591/4000)
 ```text
 AprovaAura is a study app with practice questions for people preparing for ENEM, Brazilian college entrance exams (vestibulares) and civil service exams (concursos). Pick your goal, practice by subject and follow your progress.
 
 WHAT YOU CAN DO
 • Choose your goal (ENEM, Vestibulares or Concursos) and see the subjects and questions for that goal
-• Dozens of subjects, with multiple-choice questions, answer keys and explanations
+• 80+ subjects and 10,000+ multiple-choice questions, with answer keys and explanations
 • Custom mock exams: choose subjects, level and number of questions
 • Mistake review and favorites, to go back to what you miss most
 • Progress by goal and by subject, with day streaks and Aura points
@@ -320,13 +321,13 @@ Terms of Use: https://lucksrei.com/projects/aura/terms/
 Support: https://lucksrei.com/projects/aura/support/
 ```
 
-**Descrição completa COM bloco Premium (só na ativação)** (2065/4000)
+**Descrição completa COM bloco Premium (só na ativação)** (2070/4000)
 ```text
 AprovaAura is a study app with practice questions for people preparing for ENEM, Brazilian college entrance exams (vestibulares) and civil service exams (concursos). Pick your goal, practice by subject and follow your progress.
 
 WHAT YOU CAN DO
 • Choose your goal (ENEM, Vestibulares or Concursos) and see the subjects and questions for that goal
-• Dozens of subjects, with multiple-choice questions, answer keys and explanations
+• 80+ subjects and 10,000+ multiple-choice questions, with answer keys and explanations
 • Custom mock exams: choose subjects, level and number of questions
 • Mistake review and favorites, to go back to what you miss most
 • Progress by goal and by subject, with day streaks and Aura points
@@ -386,13 +387,13 @@ Preguntas con clave y explicación, simulacros, repaso de errores y favoritos pa
 enem,examen,simulacro,preguntas,estudio,preparación,vestibular,concurso,repaso,Brasil
 ```
 
-**Descrição (texto principal, SEM bloco Premium)** (1691/4000)
+**Descrição (texto principal, SEM bloco Premium)** (1705/4000)
 ```text
 AprovaAura es una app de estudio con preguntas para quienes se preparan para el ENEM, los vestibulares (exámenes de ingreso a la universidad en Brasil) y los concursos públicos. Elige tu objetivo, practica por materia y sigue tu progreso.
 
 QUÉ PUEDES HACER
 • Elige tu objetivo (ENEM, Vestibulares o Concursos) y ve las materias y preguntas de ese objetivo
-• Decenas de materias, con preguntas de opción múltiple, clave de respuestas y explicación
+• Más de 80 materias y más de 10.000 preguntas de opción múltiple, con clave de respuestas y explicación
 • Simulacros personalizados: elige materias, nivel y número de preguntas
 • Repaso de errores y favoritos, para volver a lo que más fallas
 • Progreso por objetivo y por materia, con racha de días y puntos de Aura
@@ -415,13 +416,13 @@ Términos de Uso: https://lucksrei.com/projects/aura/terms/
 Soporte: https://lucksrei.com/projects/aura/support/
 ```
 
-**Descrição COM bloco Premium (usar só na ativação)** (2205/4000)
+**Descrição COM bloco Premium (usar só na ativação)** (2219/4000)
 ```text
 AprovaAura es una app de estudio con preguntas para quienes se preparan para el ENEM, los vestibulares (exámenes de ingreso a la universidad en Brasil) y los concursos públicos. Elige tu objetivo, practica por materia y sigue tu progreso.
 
 QUÉ PUEDES HACER
 • Elige tu objetivo (ENEM, Vestibulares o Concursos) y ve las materias y preguntas de ese objetivo
-• Decenas de materias, con preguntas de opción múltiple, clave de respuestas y explicación
+• Más de 80 materias y más de 10.000 preguntas de opción múltiple, con clave de respuestas y explicación
 • Simulacros personalizados: elige materias, nivel y número de preguntas
 • Repaso de errores y favoritos, para volver a lo que más fallas
 • Progreso por objetivo y por materia, con racha de días y puntos de Aura
@@ -467,13 +468,13 @@ AprovaAura: ENEM y Vestibular
 Preguntas, simulacros y repaso de errores para ENEM, vestibulares y concursos.
 ```
 
-**Descrição completa (SEM bloco Premium)** (1691/4000)
+**Descrição completa (SEM bloco Premium)** (1705/4000)
 ```text
 AprovaAura es una app de estudio con preguntas para quienes se preparan para el ENEM, los vestibulares (exámenes de ingreso a la universidad en Brasil) y los concursos públicos. Elige tu objetivo, practica por materia y sigue tu progreso.
 
 QUÉ PUEDES HACER
 • Elige tu objetivo (ENEM, Vestibulares o Concursos) y ve las materias y preguntas de ese objetivo
-• Decenas de materias, con preguntas de opción múltiple, clave de respuestas y explicación
+• Más de 80 materias y más de 10.000 preguntas de opción múltiple, con clave de respuestas y explicación
 • Simulacros personalizados: elige materias, nivel y número de preguntas
 • Repaso de errores y favoritos, para volver a lo que más fallas
 • Progreso por objetivo y por materia, con racha de días y puntos de Aura
@@ -496,13 +497,13 @@ Términos de Uso: https://lucksrei.com/projects/aura/terms/
 Soporte: https://lucksrei.com/projects/aura/support/
 ```
 
-**Descrição completa COM bloco Premium (só na ativação)** (2190/4000)
+**Descrição completa COM bloco Premium (só na ativação)** (2204/4000)
 ```text
 AprovaAura es una app de estudio con preguntas para quienes se preparan para el ENEM, los vestibulares (exámenes de ingreso a la universidad en Brasil) y los concursos públicos. Elige tu objetivo, practica por materia y sigue tu progreso.
 
 QUÉ PUEDES HACER
 • Elige tu objetivo (ENEM, Vestibulares o Concursos) y ve las materias y preguntas de ese objetivo
-• Decenas de materias, con preguntas de opción múltiple, clave de respuestas y explicación
+• Más de 80 materias y más de 10.000 preguntas de opción múltiple, con clave de respuestas y explicación
 • Simulacros personalizados: elige materias, nivel y número de preguntas
 • Repaso de errores y favoritos, para volver a lo que más fallas
 • Progreso por objetivo y por materia, con racha de días y puntos de Aura
@@ -553,10 +554,10 @@ Novedades: entra con Google o Apple, contraseña opcional, recuperación de cont
 Fonte: `docs/release/INFO_ASSINATURAS.md` e `docs/store-listings/{apple,google}/*.md` (nomes/descrições localizadas das assinaturas: reaproveitar; **[VERIFICAR]** que não anunciam IA).
 
 ## LACUNAS e [VERIFICAR] destes textos
-1. Números de conteúdo: o contexto da versão fala em 82 matérias e ~10.660 questões, mas a leitura de produção de 30/11 (docs/ESTADO_CONSOLIDADO.md) mostra 2.609 questões e corpus novo "não importar". Texto genérico; **[VERIFICAR]** na véspera do envio.
-2. Idioma do conteúdo: questões EN/ES "em andamento"; o texto diz que as questões estão em português. **[VERIFICAR]** se mudou.
+1. Números de conteúdo (corrigido em 30/11/2026): a leitura antiga de 2.609 questões estava desatualizada. Produção em 30/11/2026: 10.660 questões, 10.578 servíveis, 82/82 matérias. Texto usa "mais de 80 matérias" e "mais de 10 mil questões"; reconferir na véspera do envio (os números mudam).
+2. Idioma do conteúdo: em 30/11/2026, 3.970 das 10.578 questões servíveis (37,5%) têm tradução en e es; o restante aparece em português. O texto ("questões em português; inglês e espanhol sendo adicionados") continua correto.
 3. "Sem anúncios": coerente com pubspec e AndroidManifest (nenhum SDK de anúncios); reconfirmar no binário final.
-4. As fichas antigas em `docs/store-listings/` citam redação com IA/"3 dias" de versões anteriores; este arquivo as substitui para a 1.2.0. Redação ficou fora do texto por honestidade (IA desativada).
+4. As fichas antigas em `docs/store-listings/` citam redação com IA/"3 dias" de versões anteriores; este arquivo as substitui para a 1.3.0. Redação ficou fora do texto por honestidade (IA desativada).
 5. URL de Termos: 404 hoje; só usar na ficha depois que `tool/legal/publish_site.py` publicar (depende do endereço do controlador).
 6. Localização Apple: en-US; espanhol es-MX e/ou es-ES conforme o console. **[VERIFICAR]**.
 7. Itens do contexto não afirmados no texto público por falta de verificação: "ordenação por estudo" (o termo é ambíguo), e-mails personalizados/notificações de segurança (configuração do Supabase Auth/Resend, não do binário).

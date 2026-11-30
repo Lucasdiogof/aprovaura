@@ -6,7 +6,7 @@ Esta Política explica quais dados o AprovaAura trata, para quê, com quem os co
 
 ## 1. Controlador e contato
 
-Controlador: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, **[PENDENTE-DONO: endereço]**.
+Controlador: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, **[ENDEREÇO DO CONTROLADOR — PENDENTE]**.
 Encarregado pelo tratamento de dados: o próprio controlador, pelo canal marketing@lucksrei.com. Nos termos da Resolução CD/ANPD nº 2/2022, agentes de tratamento de pequeno porte podem ser dispensados de indicar encarregado, desde que mantenham canal de comunicação com os titulares, que é este.
 Canal de privacidade e suporte: marketing@lucksrei.com · https://lucksrei.com/projects/aura/support/
 
@@ -15,8 +15,8 @@ Canal de privacidade e suporte: marketing@lucksrei.com · https://lucksrei.com/p
 | Categoria | Exemplos |
 |---|---|
 | Conta | e-mail, senha (**não é guardada em texto puro**; as credenciais são gerenciadas pelo serviço de autenticação), confirmação de e-mail |
-| Login com Google ou Apple | nome, e-mail e identificador único fornecidos pelo provedor; no login com Apple, o e-mail real ou o endereço oculto ("Ocultar meu e-mail"). Detalhes no item 2.1 |
-| Perfil | nome, nome de usuário e foto (opcionais), objetivo de estudo, ano do exame, matérias de interesse, idioma, tema |
+| Login com Google ou Apple | nome, e-mail e identificador único fornecidos pelo provedor; no Google, também o endereço (URL) da foto do perfil; no login com Apple, o e-mail real ou o endereço oculto ("Ocultar meu e-mail"). Detalhes no item 2.1 |
+| Perfil | nome e nome de usuário, objetivo de estudo (ENEM, Vestibulares ou Concursos), ano do exame; idioma e tema ficam só no aparelho. Contas antigas podem ter "matérias de interesse" salvas, que o app não usa mais |
 | Elegibilidade para compartilhar desempenho | só se você ativar o compartilhamento com professor, e depois de verificada a elegibilidade (critério em definição). Não perguntamos idade no cadastro e **não coletamos data de nascimento**; a autodeclaração de idade sozinha não basta. |
 | Estudo | respostas, progresso por matéria/tópico, simulados, sequência de dias e pontos |
 | Redações | tema, texto, rascunho e resultado da correção (nota estimada e comentários) |
@@ -27,9 +27,11 @@ Canal de privacidade e suporte: marketing@lucksrei.com · https://lucksrei.com/p
 
 ### 2.1 Login com Google ou Apple, senha e recuperação de conta
 
-- Você pode criar a conta com e-mail e senha, ou **entrar com Google ou Apple**. Nesse caso recebemos do provedor, conforme sua autorização: **nome, e-mail e um identificador único** da sua conta no provedor. A Apple pode entregar o seu e-mail real ou um **endereço oculto** ("Ocultar meu e-mail"); usamos o endereço que ela fornecer. A Apple entrega o nome só no primeiro acesso. Não recebemos a senha do Google nem a da Apple.
+- Você pode criar a conta com e-mail e senha, ou **entrar com Google ou Apple**. Nesse caso recebemos do provedor, conforme sua autorização: **nome, e-mail e um identificador único** da sua conta no provedor; o Google informa também o endereço (URL) da foto do seu perfil, que o serviço de autenticação registra, mas que o app não usa nem exibe. A Apple pode entregar o seu e-mail real ou um **endereço oculto** ("Ocultar meu e-mail"); usamos o endereço que ela fornecer. A Apple entrega o nome só no primeiro acesso. Não recebemos a senha do Google nem a da Apple.
 - Para novas contas por esses provedores, pedimos **nome e nome de usuário** (você pode editar o que o provedor sugerir) e o **aceite dos Termos e desta Política**.
-- Você pode **conectar Google ou Apple** a uma conta existente em Perfil e **criar ou redefinir uma senha** quando quiser. Senhas **não são armazenadas em texto puro**: as credenciais são gerenciadas pelo serviço de autenticação (Supabase).
+- **Não há tela para conectar ou desconectar provedores.** Se você entrar com Google ou Apple usando o mesmo e-mail de uma conta que já existe e cujo e-mail já foi comprovado, o login é associado a essa conta; com um e-mail diferente (por exemplo, "Ocultar meu e-mail"), é criada uma conta nova.
+- Você pode **criar ou alterar uma senha** em Perfil → Minha conta → Segurança e recuperá-la pela tela de login. Senhas **não são armazenadas em texto puro**: as credenciais são gerenciadas pelo serviço de autenticação (Supabase).
+- **Como deixar de usar o provedor:** você pode remover o acesso do AprovaAura nas configurações da sua conta Google ou Apple (Apple: Ajustes → seu nome → Iniciar sessão com a Apple). Isso impede novos logins por esse provedor, mas **não apaga** sua conta nem seus dados aqui; se não tiver senha, crie uma antes para continuar entrando. Para apagar tudo, exclua a conta (item 8): os dados de login com o provedor são apagados e, no caso da Apple, o token é revogado.
 - Guardamos, cifrado, o **token de renovação da Apple**, somente para poder **revogá-lo quando você excluir a conta** (item 8).
 - **Teste gratuito sem repetição**: para impedir que o mesmo teste seja usado várias vezes, guardamos um **código irreversível (hash salgado) do identificador do provedor**, sem e-mail e sem vínculo com a sua conta.
 - **Confirmação e recuperação de conta**: enviamos por e-mail um código de confirmação e, se você pedir, um código ou link para redefinir a senha.
@@ -40,7 +42,7 @@ Canal de privacidade e suporte: marketing@lucksrei.com · https://lucksrei.com/p
 |---|---|
 | Criar e manter sua conta, autenticar, confirmar e-mail, enviar e-mails transacionais | Execução de contrato (art. 7º, V) |
 | Prestar o Serviço: questões, simulados, progresso, personalização por matérias | Execução de contrato (art. 7º, V) |
-| Entrar com Google ou Apple e conectar esses provedores à conta | Execução de contrato (art. 7º, V) |
+| Entrar com Google ou Apple | Execução de contrato (art. 7º, V) |
 | Impedir o reuso do teste gratuito (código irreversível do identificador do provedor) | Legítimo interesse (art. 7º, IX) |
 | Corrigir redações por IA quando você solicitar | Execução de contrato (art. 7º, V), a seu pedido; veja o item 5 |
 | Cobrança, acesso pago, conciliação financeira, cortesias | Execução de contrato (art. 7º, V) e obrigação legal (art. 7º, II) |

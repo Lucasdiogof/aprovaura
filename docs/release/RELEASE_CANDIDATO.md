@@ -18,6 +18,9 @@ Copia duravel em `C:\Users\lucas\aura-release\1.3.0+12\`; originais em `build/ap
 | `app-release.aab` (64,7 MB) | `b95a32e5a363ede99225b822e25c8379f65abda04a981a26e466302cb402550e` |
 | `app-release.apk` (67,7 MB, teste) | `326bb3b31d6109ed03cde9b228f8282184a2f0f9e6abb1f7e2b164429bb5e221` |
 
+**Atualização 30/11/2026 (consolidação dos documentos de publicação):** a cópia durável acima (18:39) foi gerada ANTES do commit `98079ca` (política de apps antigos) e **não contém** o cabeçalho `x-aura-client` (conferido: a string não existe em `base/lib/arm64-v8a/libapp.so`). Se fosse publicada, essa 1.3.0 seria tratada pelo servidor como app antigo: com `legacy_client_policy='allow'` ficaria aberta mesmo com o modelo ligado (sem paywall), e com `'block'` levaria 402 sem saber mostrar o paywall. **Não enviar essa cópia.** O AAB em `build/app/outputs/bundle/release/app-release.aab` (19:07, SHA-256 `a3b02b3b7d58defcbbcdf373eb32bf47efd18c3f414d84d82c772b5e8f40dceb`) contém `x-aura-client` e `versionName 1.3.0`; a assinatura e o versionCode desse arquivo NÃO foram conferidos nesta consolidação (sem `jarsigner` no PATH). Recomendado: rebuildar com o comando abaixo a partir do commit final, conferir assinatura/versionCode e substituir a cópia durável e os hashes desta tabela.
+Modelo comercial nesta versão: gratuito (`enforcement_enabled=false`; provedores de pagamento de produção desligados). Ver INSTRUCOES_REVISORES §4 e FLAGS_E_COMPATIBILIDADE §3.
+
 Comando: `flutter build appbundle --release --dart-define-from-file=env.json --obfuscate --split-debug-info=build/release-symbols` (idem `apk`). `BILLING_TEST_ENTRY` nao definido (false); `APPLE_SIGNIN` no padrao (true; Apple e Google estao ativos no Supabase de producao).
 Mapping R8: `mapping.txt` (copiado junto). Simbolos Dart: pasta `symbols/` (arm, arm64, x64), necessarios para desofuscar stack traces. O Flutter nao gera "native debug symbols" para o Play.
 
@@ -53,3 +56,5 @@ Chaves de SharedPreferences em uso: `theme_mode`, `app_language`, `intro_seen_v1
 3. iOS: precisa de um Mac (ou do workflow manual `ios-build.yml`, so compila sem assinatura) e do roteiro `docs/release/IOS_BUILD_ROTEIRO.md`; informar versao/build atual da App Store; criar chave App Store Connect (guardar no cofre) se quiser automatizar.
 4. Rebuildar quando os outros agentes fecharem as mudancas de access/paywall/payments.
 5. Commit local feito; nenhum push.
+6. Usar o AAB com `x-aura-client` (ver §2, atualização de 30/11); a cópia em `C:/Users/lucas/aura-release/1.3.0+12/` está desatualizada.
+7. iOS 1.3.0: enviar SEM assinaturas anexadas; a ativação comercial no iOS exige uma versão seguinte (ex.: 1.3.1) com o grupo e os produtos anexados (CHECKLIST_APP_STORE_CONNECT §6).

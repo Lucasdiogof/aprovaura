@@ -1,6 +1,7 @@
 # Informações de assinatura — resumo canônico (PT-BR / EN / ES)
 
-> Data-base: 24/11/2026. Fonte: `FATOS_ETAPA09.md`. Os três idiomas usam os MESMOS números. O preço exibido no app é o da loja/servidor; os valores abaixo são de referência (BRL, Brasil). Dados do responsável: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, suporte marketing@lucksrei.com, endereço [PENDENTE-DONO: endereço]. Revisão jurídica pendente.
+> Data-base: 24/11/2026. Fonte: `FATOS_ETAPA09.md`. Os três idiomas usam os MESMOS números. O preço exibido no app é o da loja/servidor; os valores abaixo são de referência (BRL, Brasil). Dados do responsável: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, suporte marketing@lucksrei.com, endereço `[ENDEREÇO DO CONTROLADOR — PENDENTE]`. Revisão jurídica pendente.
+> **Estado na versão 1.3.0+12 (30/11/2026):** o app vai às lojas **gratuito**, com o modelo comercial desligado (`enforcement_enabled=false`, provedores de produção desligados). Nada abaixo aparece para o usuário nesta versão. Google: os produtos podem ser criados e ligados depois, sem nova versão. **Apple: a primeira assinatura auto-renovável precisa ir junto com uma versão do app; a 1.3.0 vai sem assinaturas, então vender no iOS exige uma versão seguinte (ex.: 1.3.1) com o grupo e os produtos anexados.** Este texto vale a partir dessa ativação.
 
 ## Números canônicos
 | Item | Valor |
@@ -18,7 +19,7 @@
 
 ## Português (Brasil)
 
-**Planos.** AprovaAura Premium: R$ 19,90 por mês ou R$ 190,00 por ano (cerca de 20% de economia em relação a 12 meses no plano mensal).
+**Planos.** AprovaAura Premium: R$ 19,90 por mês ou R$ 190,00 por ano (cerca de 20% de economia em relação a 12 meses no plano mensal). Na App Store o anual é R$ 189,90 (ponto de preço da loja); o app mostra sempre o preço da loja.
 
 **Teste.** Novas contas têm 72 horas de Premium, contadas a partir da confirmação do e-mail. Não pedimos cartão e não há cobrança automática no fim do teste. Quem já tinha conta antes da mudança não recebe um novo teste.
 
@@ -43,7 +44,7 @@ Excluir a conta NÃO cancela assinaturas das lojas ou do Mercado Pago; cancele a
 
 ## English
 
-**Plans.** AprovaAura Premium: R$ 19.90 per month or R$ 190.00 per year (about 20% less than 12 months on the monthly plan). Prices are in Brazilian reais; the app shows the store price.
+**Plans.** AprovaAura Premium: R$ 19.90 per month or R$ 190.00 per year (about 20% less than 12 months on the monthly plan); on the App Store the yearly plan is R$ 189.90 (store price point). Prices are in Brazilian reais; the app shows the store price.
 
 **Trial.** New accounts get 72 hours of Premium, counted from e-mail confirmation. No card is required and nothing is charged automatically when the trial ends. People who already had an account before this change do not get a new trial.
 
@@ -56,7 +57,7 @@ Excluir a conta NÃO cancela assinaturas das lojas ou do Mercado Pago; cancele a
 - Web with Pix: there is no renewal to cancel.
 Deleting your account does NOT cancel store or Mercado Pago subscriptions; cancel first.
 
-**Right of withdrawal.** For distance contracts, Brazilian consumer law provides 7 days to withdraw (CDC art. 49). Its application to in-store digital subscriptions is [UNCERTAIN]; Apple and Google purchases are refunded under the store's policy. Contact support: [PENDING-OWNER: support e-mail].
+**Right of withdrawal.** For distance contracts, Brazilian consumer law provides 7 days to withdraw (CDC art. 49). Its application to in-store digital subscriptions is [UNCERTAIN]; Apple and Google purchases are refunded under the store's policy. Contact support: marketing@lucksrei.com.
 
 **Restore purchases.** In My subscription or on the subscription screen, tap "Restore purchases" to recover a store subscription on another device or after reinstalling.
 
@@ -68,7 +69,7 @@ Deleting your account does NOT cancel store or Mercado Pago subscriptions; cance
 
 ## Español
 
-**Planes.** AprovaAura Premium: R$ 19,90 al mes o R$ 190,00 al año (alrededor de 20% menos que 12 meses del plan mensual). Los precios están en reales brasileños; la app muestra el precio de la tienda.
+**Planes.** AprovaAura Premium: R$ 19,90 al mes o R$ 190,00 al año (alrededor de 20% menos que 12 meses del plan mensual); en la App Store el plan anual cuesta R$ 189,90 (punto de precio de la tienda). Los precios están en reales brasileños; la app muestra el precio de la tienda.
 
 **Prueba.** Las cuentas nuevas tienen 72 horas de Premium, contadas desde la confirmación del correo. No se pide tarjeta y no hay cobro automático al terminar la prueba. Quienes ya tenían cuenta antes del cambio no reciben una nueva prueba.
 
@@ -81,7 +82,7 @@ Deleting your account does NOT cancel store or Mercado Pago subscriptions; cance
 - Web con Pix: no hay renovación que cancelar.
 Eliminar la cuenta NO cancela las suscripciones de las tiendas ni de Mercado Pago; cancélalas antes.
 
-**Derecho de arrepentimiento.** Para contratos a distancia, la ley brasileña de consumo prevé 7 días para desistir (CDC art. 49). Su aplicación a suscripciones digitales dentro de tiendas es [INCIERTA]; las compras en Apple o Google se reembolsan según la política de la tienda. Contacta con soporte: [PENDIENTE-DUEÑO: correo de soporte].
+**Derecho de arrepentimiento.** Para contratos a distancia, la ley brasileña de consumo prevé 7 días para desistir (CDC art. 49). Su aplicación a suscripciones digitales dentro de tiendas es [INCIERTA]; las compras en Apple o Google se reembolsan según la política de la tienda. Contacta con soporte: marketing@lucksrei.com.
 
 **Restaurar compras.** En Mi suscripción o en la pantalla de suscripción, toca "Restaurar compras" para recuperar una suscripción de la tienda en otro dispositivo o tras reinstalar.
 

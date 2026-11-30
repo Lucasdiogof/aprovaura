@@ -8,7 +8,7 @@ This Policy explains what data AprovaAura processes, why, with whom we share it 
 
 ## 1. Controller and contact
 
-Controller: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, **[PENDENTE-DONO: address]**.
+Controller: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, **[ENDEREÇO DO CONTROLADOR — PENDENTE]**.
 Data protection officer: the controller itself, through marketing@lucksrei.com. Under ANPD Resolution CD/ANPD No. 2/2022, small-scale processing agents may be exempt from appointing a data protection officer provided they keep a communication channel with data subjects, which is this one.
 Privacy and support channel: marketing@lucksrei.com · https://lucksrei.com/projects/aura/support/
 
@@ -17,8 +17,8 @@ Privacy and support channel: marketing@lucksrei.com · https://lucksrei.com/proj
 | Category | Examples |
 |---|---|
 | Account | e-mail, password (**not stored in plain text**; credentials are managed by the authentication service), e-mail confirmation |
-| Sign in with Google or Apple | name, e-mail and a unique identifier provided by the provider; with Apple, your real e-mail or the hidden address ("Hide My Email"). Details in item 2.1 |
-| Profile | name, username and photo (optional), study goal, exam year, subjects of interest, language, theme |
+| Sign in with Google or Apple | name, e-mail and a unique identifier provided by the provider; with Google, also the address (URL) of your profile photo; with Apple, your real e-mail or the hidden address ("Hide My Email"). Details in item 2.1 |
+| Profile | name and username, study goal (ENEM, Vestibulares or Concursos), exam year; language and theme stay on the device only. Older accounts may have saved "subjects of interest", which the app no longer uses |
 | Eligibility to share performance | only if you turn on sharing with a teacher, and after eligibility is verified (criteria being defined). We do not ask for age at sign-up and **do not collect date of birth**; self-declared age alone is not enough. |
 | Study | answers, progress by subject/topic, mock exams, streak and points |
 | Essays | topic, text, draft and feedback result (estimated score and comments) |
@@ -29,9 +29,11 @@ Privacy and support channel: marketing@lucksrei.com · https://lucksrei.com/proj
 
 ### 2.1 Sign in with Google or Apple, password and account recovery
 
-- You can create an account with e-mail and password, or **sign in with Google or Apple**. In that case we receive from the provider, as you authorize: your **name, e-mail and a unique identifier** of your account at the provider. Apple may give us your real e-mail or a **hidden address** ("Hide My Email"); we use the address Apple provides. Apple provides the name only on the first sign-in. We do not receive your Google or Apple password.
+- You can create an account with e-mail and password, or **sign in with Google or Apple**. In that case we receive from the provider, as you authorize: your **name, e-mail and a unique identifier** of your account at the provider; Google also provides the address (URL) of your profile photo, which the authentication service records but the app neither uses nor displays. Apple may give us your real e-mail or a **hidden address** ("Hide My Email"); we use the address Apple provides. Apple provides the name only on the first sign-in. We do not receive your Google or Apple password.
 - For new accounts created through these providers we ask for a **name and username** (you can edit what the provider suggests) and for your **acceptance of the Terms and this Policy**.
-- You can **connect Google or Apple** to an existing account in Profile and **create or reset a password** whenever you want. Passwords are **not stored in plain text**: credentials are managed by the authentication service (Supabase).
+- **There is no screen to connect or disconnect providers.** If you sign in with Google or Apple using the same e-mail as an existing account whose e-mail has already been verified, the sign-in is linked to that account; with a different e-mail (for example, "Hide My Email"), a new account is created.
+- You can **create or change a password** in Profile → My account → Security and recover it from the sign-in screen. Passwords are **not stored in plain text**: credentials are managed by the authentication service (Supabase).
+- **How to stop using a provider:** you can remove AprovaAura's access in your Google or Apple account settings (Apple: Settings → your name → Sign in with Apple). This blocks new sign-ins through that provider but **does not delete** your account or data here; if you have no password, create one first to keep signing in. To erase everything, delete the account (item 8): the provider sign-in data is erased and, for Apple, the token is revoked.
 - We store, encrypted, the **Apple refresh token**, only so we can **revoke it when you delete your account** (item 8).
 - **Free trial used once**: to prevent the same trial from being reused, we keep an **irreversible code (salted hash) of the provider identifier**, with no e-mail and no link to your account.
 - **E-mail confirmation and account recovery**: we e-mail you a confirmation code and, if you ask, a code or link to reset your password.
@@ -42,7 +44,7 @@ Privacy and support channel: marketing@lucksrei.com · https://lucksrei.com/proj
 |---|---|
 | Create and maintain your account, authenticate, confirm e-mail, send transactional e-mails | Performance of a contract (art. 7, V) |
 | Provide the Service: questions, mock exams, progress, subject-based personalization | Performance of a contract (art. 7, V) |
-| Sign in with Google or Apple and connect those providers to the account | Performance of a contract (art. 7, V) |
+| Sign in with Google or Apple | Performance of a contract (art. 7, V) |
 | Prevent reuse of the free trial (irreversible code of the provider identifier) | Legitimate interest (art. 7, IX) |
 | AI essay feedback when you request it | Performance of a contract (art. 7, V), at your request; see section 5 |
 | Billing, paid access, financial reconciliation, courtesies | Performance of a contract (art. 7, V) and legal obligation (art. 7, II) |

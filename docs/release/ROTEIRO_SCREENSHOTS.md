@@ -1,10 +1,10 @@
-# Roteiro de screenshots — AprovaAura 1.2.0
+# Roteiro de screenshots — AprovaAura 1.3.0
 
 > Data-base: 30/11/2026. **Nenhuma imagem foi gerada.** Lista de telas, ordem, tamanhos e regras. Dimensões exigidas mudam: [VERIFICAR] nos consoles na hora. Sem senhas/e-mails reais nas capturas; usar conta demo com dados fictícios.
 
 ## 1. Regras gerais
 - Capturar a **nova identidade visual** (logo/ícone aprovados; nunca trocar logo aprovada).
-- **Não mostrar correção de redação por IA, nota estimada, "IA" nem Premium cobrando.** O acervo antigo `docs/screenshots/{pt-BR,en,es}` (18 `.webp`, 08/10/2026) contém `essay-correcting`, `essay-score` e outras telas da identidade anterior: **não reutilizar**; serve só de referência de enquadramento.
+- **Não mostrar correção de redação por IA, nota estimada, "IA" nem Premium cobrando.** O acervo antigo `docs/screenshots/{pt-BR,en,es}` (18 `.webp` por idioma, 54 no total, 08/10/2026) contém `essay-correcting`, `essay-score` e outras telas da identidade anterior: **não reutilizar**; serve só de referência de enquadramento.
 - Sem alegações de aprovação/resultados garantidos; sem marcas do Inep/MEC; sem dados pessoais reais; relógio 9:41 (iOS) e bateria cheia; sem barras de depuração ("debug").
 - Mostrar o app com a **flag Premium desligada** (sem faixa de teste/assinatura). Se o dono quiser capturas do paywall, só na ativação comercial, e a Apple exige uma captura de revisão do paywall por produto.
 - Um conjunto por idioma: pt-BR (principal), en-US, es. Conteúdo das questões está em português nos três; para EN/ES, capturar a interface traduzida (tela da Home, objetivo, progresso) e legendas no idioma. [VERIFICAR] se aparece texto em PT nas telas EN/ES; se aparecer, preferir telas sem questão ou aceitar com legenda explicando.
@@ -16,7 +16,7 @@
 |---|---|---|---|---|
 | 1 | Escolha do objetivo / onboarding | ENEM, Vestibulares, Concursos visíveis | Onboarding | "Escolha seu objetivo" |
 | 2 | Home | Atalhos, progresso, sequência de dias, saudação | `/home` | "Seu estudo em um só lugar" |
-| 3 | Matérias do objetivo | Lista de matérias (dezenas) | Prática/Matérias | "Matérias do seu objetivo" |
+| 3 | Matérias do objetivo | Grade com as matérias do objetivo e contagem de questões (82 matérias no total) | Praticar | "Matérias do seu objetivo" |
 | 4 | Questão com alternativas | Questão, alternativas, seleção | Prática | "Questões de múltipla escolha" |
 | 5 | Resposta com gabarito e explicação | Após responder, gabarito + explicação | Prática | "Gabarito e explicação" |
 | 6 | Simulado personalizado | Escolher matérias, nível, número de questões | Simulados | "Monte seu simulado" |
@@ -58,9 +58,27 @@ JPEG ou PNG, RGB, **sem canal alfa**, sem cantos arredondados. Ícone 1024×1024
 1. Build de release/profile com a conta demo; flag Premium desligada; sem banner de debug.
 2. iOS: simulador iPhone 17 Pro Max (6,9") e iPad Pro 13" em 9:41; salvar PNG sem alfa. Android: emulador Pixel com 1080×2400 (ou 1080×1920) e, para tablet, perfil 10". Converter webp→png se necessário.
 3. Repetir em pt-BR, en-US e es com o idioma do app (Configurações → Idioma).
-4. Revisar cada imagem contra as regras do §1 e anotar em `docs/screenshots/` o conjunto novo (pasta separada por versão, ex.: `docs/screenshots/v1.2.0/`), em tarefa à parte.
+4. Revisar cada imagem contra as regras do §1 e anotar em `docs/screenshots/` o conjunto novo (pasta separada por versão, ex.: `docs/screenshots/v1.3.0/`), em tarefa à parte.
 
 ## 6. Pendências
+### Conferência do acervo `docs/screenshots/` (30/11/2026)
+Existe só o acervo de 08/10/2026: 18 arquivos por idioma (pt-BR, en, es), todos `.webp` de **590×1280**. Nenhum serve para a 1.3.0:
+- **Formato/tamanho:** `.webp` não é aceito (lojas pedem JPEG/PNG); 590×1280 não atinge nenhum tamanho exigido pela Apple (6,9" ou iPad 13") e tem proporção 2,17:1, acima do limite de 2:1 do Google Play.
+- **Conteúdo desatualizado:** identidade visual anterior; `essay-correcting`, `essay-score` (correção por IA, desligada) e `trail`, `trail-topics`, `trail-question` (trilhas, fora do foco atual do app) não podem ser usados; `home`, `practice`, `practice-more`, `topics`, `mock-build`, `mock-build-more`, `mock-question`, `profile`, `level-up`, `map`, `map-done`, `essay-list`, `essay-proposal` são da interface antiga (sem cards de objetivo, sem as 82 matérias).
+
+Faltam, por idioma (pt-BR, en-US, es), as 8 telas do §2:
+| # | Tela | Equivalente antigo (só referência de enquadramento) | Situação |
+|---|---|---|---|
+| 1 | Escolha do objetivo | nenhum | falta |
+| 2 | Home | `home` | desatualizado |
+| 3 | Matérias do objetivo | `practice`, `practice-more` | desatualizado |
+| 4 | Questão com alternativas | `mock-question` | desatualizado |
+| 5 | Gabarito e explicação | nenhum | falta |
+| 6 | Simulado personalizado | `mock-build`, `mock-build-more` | desatualizado |
+| 7 | Revisão de erros / favoritos | nenhum | falta |
+| 8 | Progresso por objetivo | `profile`, `level-up` | desatualizado |
+Em cada tamanho: iPhone 6,9" e iPad 13" (Apple) e telefone Android (Play); tablet Android opcional. Total mínimo recomendado: 8 telas × 3 idiomas × 3 tamanhos = 72 imagens, mais o feature graphic 1024×500 do Play.
+
 - Capturas na nova identidade e feature graphic: não existem.
-- Capturas do paywall/Minha assinatura (Apple 3.1.2): não existem e só fazem sentido na ativação comercial; hoje o paywall não é acessível em build de loja (INSTRUCOES_REVISORES §4).
+- Capturas do paywall/Minha assinatura (Apple 3.1.2): não existem e **não são necessárias na 1.3.0** (gratuita, sem assinaturas anexadas). Serão exigidas na versão iOS que anexar as assinaturas (ex.: 1.3.1).
 - Conferir se as telas EN/ES mostram conteúdo (questões) em português; decidir enquadramento.

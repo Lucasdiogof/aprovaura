@@ -1,7 +1,8 @@
-# Notas da versão — AprovaAura 1.2.0 (build 11)
+# Notas da versão — AprovaAura 1.3.0 (build 12)
 
 > Curtas e honestas. Não prometem IA de redação nem cobrança ativa (Premium desligado por flag remota; correção por IA desativada). Limites: Google Play 500 caracteres por idioma; Apple "Novidades" 4000. Contagens por script.
-> Versão de referência: `pubspec.yaml` 1.2.0+11. **[VERIFICAR]** o número final do build antes do envio (cada upload exige versionCode/build maior).
+> Versão de referência: `pubspec.yaml` 1.3.0+12 (Play em produção: versionCode 11 = 1.2.0; 12 > 11). Conferido no Git: login Google/Apple, cadastro social, objetivos ENEM/Vestibulares/Concursos com as 82 matérias e o filtro por objetivo em simulados/revisão/favoritos entraram DEPOIS do commit `508dfbb` (1.2.0+11); por isso aparecem como novidades.
+> Modelo comercial: a 1.3.0 é **gratuita** nas lojas (sem paywall, sem compra). As notas não citam Premium, preço nem teste.
 > Notas para revisores: ver INSTRUCOES_REVISORES.md.
 
 
@@ -50,5 +51,5 @@ Entra con Google o Apple, contraseña opcional, recuperación de contraseña y e
 - ES: Acceso con Google/Apple, contraseña opcional, objetivos ENEM/Vestibulares/Concursos, más materias y preguntas y nueva identidad visual.
 
 ## Changelog interno (não publicar)
-Login Google/Apple e cadastro tradicional/social ("Complete seu cadastro"); senha opcional, criar/alterar, recuperação; exclusão de conta no app (revoga token Apple); onboarding; indicação de professor no cadastro ou depois (Minha conta); objetivos ENEM/Vestibulares/Concursos; matérias e questões ampliadas; ordenação por estudo; simulados, revisão de erros, favoritos, progresso por objetivo; e-mails personalizados e notificações de segurança; tema claro/escuro; PT/EN/ES; nova identidade visual; Premium (Play Billing, StoreKit, Pix web) presente mas desligado; correção de redação por IA preparada e desativada.
-**[VERIFICAR]** cada item contra o build 1.2.0+11 antes de acrescentar algo às notas públicas; as notas públicas só citam o que foi confirmado no código/documentos lidos.
+Versão 1.3.0+12 (30/11/2026). Login Google/Apple e cadastro tradicional/social ("Complete seu cadastro"); senha opcional, criar/alterar, recuperação; exclusão de conta no app (revoga token Apple); onboarding; indicação de professor no cadastro ou depois (Minha conta); objetivos ENEM/Vestibulares/Concursos; matérias e questões ampliadas; ordenação por estudo; simulados, revisão de erros, favoritos, progresso por objetivo; e-mails personalizados e notificações de segurança; tema claro/escuro; PT/EN/ES; nova identidade visual; Premium (Play Billing, StoreKit, Pix web) presente mas desligado (`enforcement_enabled=false`, provedores de produção desligados; nenhuma assinatura anexada na Apple); correção de redação por IA desativada (nenhum texto vai a provedor de IA); cabeçalho `x-aura-client` em todas as chamadas REST (política de apps antigos, migration `20261226000100`); acervo em 30/11/2026: 10.578 questões servíveis em 82/82 matérias (números mudam com as rodadas de conteúdo).
+As notas públicas só citam o que foi confirmado no código/documentos lidos. **Atenção:** usar o AAB gerado depois do commit `98079ca` (ver RELEASE_CANDIDATO §2); a cópia de 18:39 não envia `x-aura-client`.

@@ -25,7 +25,7 @@ Fonte de fatos: `docs/release/FATOS_ETAPA09.md`. EN/ES são traduções do pt-BR
 Dados do responsável (Termos e Política):
 1. Razão social: **preenchido** (Lucas Diogo Franca, marca Lucksrei, como no site oficial)
 2. CNPJ: **preenchido** (54.868.173/0001-55, do site oficial)
-3. Endereço: **ÚNICO dado indispensável ainda faltante (dono)**
+3. Endereço: **ÚNICO dado indispensável ainda faltante (dono)**. Marcador nas minutas: `[ENDEREÇO DO CONTROLADOR — PENDENTE]` (reconhecido por `tool/legal/build_site_pages.py`; `--check` bloqueia a publicação enquanto existir). A Política vigente (2026-09-28) não cobre login com Google/Apple (verificado em 30/11/2026)
 4. Canal de suporte/privacidade: **preenchido** (marketing@lucksrei.com, já publicado em `…/support/`)
 5. Encarregado: minutas indicam o próprio controlador; dispensa a confirmar com advogado (Res. CD/ANPD 2/2022)
 

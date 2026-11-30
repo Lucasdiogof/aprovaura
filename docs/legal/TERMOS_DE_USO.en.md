@@ -6,7 +6,7 @@ Version 2026-12-01.
 
 ## 1. Who we are
 
-AprovaAura (the "Service") is offered by Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, located at **[PENDENTE-DONO: address]** ("we"). Support: marketing@lucksrei.com and https://lucksrei.com/projects/aura/support/.
+AprovaAura (the "Service") is offered by Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, located at **[ENDEREÇO DO CONTROLADOR — PENDENTE]** ("we"). Support: marketing@lucksrei.com and https://lucksrei.com/projects/aura/support/.
 
 By creating an account or using the Service, you state that you have read these Terms and the Privacy Policy (https://lucksrei.com/projects/aura/privacy/). The Service is aimed at students (ENEM and university-entrance exams) and is **not restricted to users over 18**. Minors should use it with the knowledge and guidance of a parent or legal guardian; paid subscriptions by minors require the guardian's agreement.
 
@@ -16,7 +16,7 @@ AprovaAura is a study tool (questions, mock exams, progress tracking and essay w
 
 ## 3. Account and e-mail confirmation
 
-- You need an account with a valid e-mail and password, or you can **sign in with Google or Apple**; in that case the provider gives us your name, e-mail and identifier (see the Privacy Policy, item 2.1). You can connect these providers to the account or set a password later, in Profile. Keep your credentials secret; you are responsible for what is done with them, unless you report misuse as soon as you become aware of it.
+- You need an account with a valid e-mail and password, or you can **sign in with Google or Apple**; in that case the provider gives us your name, e-mail and identifier (see the Privacy Policy, item 2.1). There is no option to connect or disconnect providers: signing in with the same already-verified e-mail as an existing account opens that account; a different e-mail creates a new account. You can set a password later, in Profile → My account → Security. To stop using a provider or erase your data, see the Privacy Policy (item 2.1) and item 17. Keep your credentials secret; you are responsible for what is done with them, unless you report misuse as soon as you become aware of it.
 - We may require e-mail confirmation through a code sent to you. The free trial starts only once your e-mail is actually confirmed.
 - You use a **single account** across all platforms (Android, iOS and Web). Provide true and up-to-date information.
 - We do not ask for your age or date of birth at sign-up.
@@ -34,7 +34,7 @@ AprovaAura is a study tool (questions, mock exams, progress tracking and essay w
 | Plan | Price |
 |---|---|
 | Monthly | BRL 19.90 per month |
-| Annual | BRL 190.00 per year (about 20% savings compared with 12 monthly payments) |
+| Annual | BRL 190.00 per year (about 20% savings compared with 12 monthly payments); on the App Store, BRL 189.90 (store price point) |
 
 Prices may change for future periods with prior notice (section 18); a change does not affect a period already paid.
 

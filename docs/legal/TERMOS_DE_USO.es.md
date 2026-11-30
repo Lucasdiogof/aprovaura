@@ -6,7 +6,7 @@ Versión 2026-12-01.
 
 ## 1. Quiénes somos
 
-AprovaAura (el "Servicio") es ofrecido por Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, con domicilio en **[PENDENTE-DONO: dirección]** ("nosotros"). Atención: marketing@lucksrei.com y https://lucksrei.com/projects/aura/support/.
+AprovaAura (el "Servicio") es ofrecido por Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, con domicilio en **[ENDEREÇO DO CONTROLADOR — PENDENTE]** ("nosotros"). Atención: marketing@lucksrei.com y https://lucksrei.com/projects/aura/support/.
 
 Al crear una cuenta o usar el Servicio, declaras haber leído estos Términos y la Política de Privacidad (https://lucksrei.com/projects/aura/privacy/). El Servicio está dirigido a estudiantes (ENEM y vestibulares) y **no está restringido a mayores de 18 años**. Los menores deben usarlo con el conocimiento y la orientación de su madre, padre o responsable legal; las suscripciones de pago de menores requieren la conformidad del responsable.
 
@@ -16,7 +16,7 @@ AprovaAura es una herramienta de estudio (preguntas, simulacros, seguimiento del
 
 ## 3. Cuenta y confirmación de correo
 
-- Necesitas una cuenta con correo válido y contraseña, o puedes **entrar con Google o Apple**; en ese caso el proveedor nos informa tu nombre, correo e identificador (consulta la Política de Privacidad, punto 2.1). Puedes conectar esos proveedores a la cuenta o definir una contraseña después, en Perfil. Mantén tus credenciales en secreto; eres responsable de lo que se haga con ellas, salvo que comuniques el uso indebido en cuanto lo sepas.
+- Necesitas una cuenta con correo válido y contraseña, o puedes **entrar con Google o Apple**; en ese caso el proveedor nos informa tu nombre, correo e identificador (consulta la Política de Privacidad, punto 2.1). No hay opción para conectar o desconectar proveedores: entrar con el mismo correo ya comprobado de una cuenta existente abre esa cuenta; con un correo distinto, se crea una cuenta nueva. Puedes definir una contraseña después, en Perfil → Mi cuenta → Seguridad. Para dejar de usar el proveedor o borrar tus datos, consulta la Política de Privacidad (punto 2.1) y el punto 17. Mantén tus credenciales en secreto; eres responsable de lo que se haga con ellas, salvo que comuniques el uso indebido en cuanto lo sepas.
 - Podemos exigir la confirmación del correo mediante un código enviado a ti. La prueba gratuita comienza solo tras la confirmación efectiva del correo.
 - Usas una **cuenta única** en todas las plataformas (Android, iOS y Web). Proporciona datos verdaderos y actualizados.
 - No pedimos edad ni fecha de nacimiento al registrarte.
@@ -34,7 +34,7 @@ AprovaAura es una herramienta de estudio (preguntas, simulacros, seguimiento del
 | Plan | Precio |
 |---|---|
 | Mensual | R$ 19,90 al mes |
-| Anual | R$ 190,00 al año (ahorro aproximado del 20 % frente a 12 mensualidades) |
+| Anual | R$ 190,00 al año (ahorro aproximado del 20 % frente a 12 mensualidades); en la App Store, R$ 189,90 (punto de precio de la tienda) |
 
 Los precios pueden cambiar para períodos futuros, con aviso previo (apartado 18); el cambio no afecta al período ya pagado.
 

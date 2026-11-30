@@ -8,7 +8,7 @@ Esta Política explica qué datos trata AprovaAura, para qué, con quién los co
 
 ## 1. Responsable y contacto
 
-Responsable: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, **[PENDENTE-DONO: dirección]**.
+Responsable: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, **[ENDEREÇO DO CONTROLADOR — PENDENTE]**.
 Encargado de protección de datos: el propio responsable, a través de marketing@lucksrei.com. Conforme a la Resolución CD/ANPD n.º 2/2022, los agentes de tratamiento de pequeño porte pueden quedar dispensados de designar encargado, siempre que mantengan un canal de comunicación con los titulares, que es este.
 Canal de privacidad y soporte: marketing@lucksrei.com · https://lucksrei.com/projects/aura/support/
 
@@ -17,8 +17,8 @@ Canal de privacidad y soporte: marketing@lucksrei.com · https://lucksrei.com/pr
 | Categoría | Ejemplos |
 |---|---|
 | Cuenta | correo, contraseña (**no se guarda en texto plano**; las credenciales las gestiona el servicio de autenticación), confirmación de correo |
-| Acceso con Google o Apple | nombre, correo e identificador único que entrega el proveedor; con Apple, tu correo real o la dirección oculta ("Ocultar mi correo"). Detalles en el punto 2.1 |
-| Perfil | nombre, nombre de usuario y foto (opcionales), objetivo de estudio, año del examen, materias de interés, idioma, tema |
+| Acceso con Google o Apple | nombre, correo e identificador único que entrega el proveedor; con Google, también la dirección (URL) de la foto de perfil; con Apple, tu correo real o la dirección oculta ("Ocultar mi correo"). Detalles en el punto 2.1 |
+| Perfil | nombre y nombre de usuario, objetivo de estudio (ENEM, Vestibulares o Concursos), año del examen; idioma y tema quedan solo en el dispositivo. Las cuentas antiguas pueden tener "materias de interés" guardadas, que la app ya no usa |
 | Elegibilidad para compartir desempeño | solo si activas la compartición con un profesor, y tras verificar la elegibilidad (criterio en definición). No preguntamos la edad en el registro y **no recopilamos fecha de nacimiento**; la edad autodeclarada por sí sola no basta. |
 | Estudio | respuestas, progreso por materia/tema, simulacros, racha de días y puntos |
 | Redacciones | tema, texto, borrador y resultado de la corrección (nota estimada y comentarios) |
@@ -29,9 +29,11 @@ Canal de privacidad y soporte: marketing@lucksrei.com · https://lucksrei.com/pr
 
 ### 2.1 Acceso con Google o Apple, contraseña y recuperación de cuenta
 
-- Puedes crear la cuenta con correo y contraseña, o **entrar con Google o Apple**. En ese caso recibimos del proveedor, según tu autorización: **nombre, correo y un identificador único** de tu cuenta en el proveedor. Apple puede entregar tu correo real o una **dirección oculta** ("Ocultar mi correo"); usamos la que Apple proporcione. Apple entrega el nombre solo en el primer acceso. No recibimos tu contraseña de Google ni de Apple.
+- Puedes crear la cuenta con correo y contraseña, o **entrar con Google o Apple**. En ese caso recibimos del proveedor, según tu autorización: **nombre, correo y un identificador único** de tu cuenta en el proveedor; Google también informa la dirección (URL) de la foto de tu perfil, que el servicio de autenticación registra, pero que la app no usa ni muestra. Apple puede entregar tu correo real o una **dirección oculta** ("Ocultar mi correo"); usamos la que Apple proporcione. Apple entrega el nombre solo en el primer acceso. No recibimos tu contraseña de Google ni de Apple.
 - Para cuentas nuevas creadas con estos proveedores pedimos **nombre y nombre de usuario** (puedes editar lo que sugiera el proveedor) y la **aceptación de los Términos y de esta Política**.
-- Puedes **conectar Google o Apple** a una cuenta existente en Perfil y **crear o restablecer una contraseña** cuando quieras. Las contraseñas **no se guardan en texto plano**: las credenciales las gestiona el servicio de autenticación (Supabase).
+- **No hay una pantalla para conectar o desconectar proveedores.** Si entras con Google o Apple usando el mismo correo de una cuenta que ya existe y cuyo correo ya fue comprobado, el acceso se asocia a esa cuenta; con un correo distinto (por ejemplo, "Ocultar mi correo"), se crea una cuenta nueva.
+- Puedes **crear o cambiar una contraseña** en Perfil → Mi cuenta → Seguridad y recuperarla desde la pantalla de acceso. Las contraseñas **no se guardan en texto plano**: las credenciales las gestiona el servicio de autenticación (Supabase).
+- **Cómo dejar de usar el proveedor:** puedes quitar el acceso de AprovaAura en la configuración de tu cuenta de Google o Apple (Apple: Ajustes → tu nombre → Iniciar sesión con Apple). Esto impide nuevos accesos por ese proveedor, pero **no elimina** tu cuenta ni tus datos aquí; si no tienes contraseña, crea una antes para seguir entrando. Para borrarlo todo, elimina la cuenta (punto 8): los datos de acceso con el proveedor se borran y, en el caso de Apple, el token se revoca.
 - Guardamos, cifrado, el **token de renovación de Apple**, solo para poder **revocarlo cuando elimines la cuenta** (punto 8).
 - **Prueba gratuita sin repetición**: para evitar que la misma prueba se use varias veces, guardamos un **código irreversible (hash con sal) del identificador del proveedor**, sin correo y sin vínculo con tu cuenta.
 - **Confirmación y recuperación de cuenta**: te enviamos por correo un código de confirmación y, si lo pides, un código o enlace para restablecer la contraseña.
@@ -42,7 +44,7 @@ Canal de privacidad y soporte: marketing@lucksrei.com · https://lucksrei.com/pr
 |---|---|
 | Crear y mantener tu cuenta, autenticar, confirmar correo, enviar correos transaccionales | Ejecución de contrato (art. 7, V) |
 | Prestar el Servicio: preguntas, simulacros, progreso, personalización por materias | Ejecución de contrato (art. 7, V) |
-| Entrar con Google o Apple y conectar esos proveedores a la cuenta | Ejecución de contrato (art. 7, V) |
+| Entrar con Google o Apple | Ejecución de contrato (art. 7, V) |
 | Evitar la repetición de la prueba gratuita (código irreversible del identificador del proveedor) | Interés legítimo (art. 7, IX) |
 | Corregir redacciones por IA cuando lo solicites | Ejecución de contrato (art. 7, V), a tu pedido; ver apartado 5 |
 | Cobro, acceso de pago, conciliación financiera, cortesías | Ejecución de contrato (art. 7, V) y obligación legal (art. 7, II) |

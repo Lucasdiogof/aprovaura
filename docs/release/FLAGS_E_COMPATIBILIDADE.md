@@ -1,12 +1,12 @@
 # Flags remotas e compatibilidade (versão 1.3.0+12)
 
-> Data-base: 30/11/2026. Objetivo: a versão publicada nas lojas deve permitir ATIVAR o modelo comercial e a correção de redação por IA depois, SEM nova atualização; apps antigos seguem funcionando. Complementa `PLANO_ATIVACAO_COMERCIAL.md` (ordem das ações) e `PENDENCIAS_EXTERNAS.md`. Nenhum segredo aqui.
+> Data-base: 30/11/2026 (revisado na consolidação de publicação). Objetivo: a versão 1.3.0 vai às lojas **gratuita** (modelo comercial desligado) e permite ativar o modelo depois **sem nova versão no Google Play e na Web**; no **iOS a ativação exige enviar uma versão seguinte** (ex.: 1.3.1, mesmo código, novo build) com o grupo de assinaturas e os produtos anexados, porque a Apple exige que a primeira assinatura auto-renovável seja enviada junto com uma versão do app. A correção de redação por IA pode ser ligada depois sem nova versão. Apps antigos seguem funcionando (`legacy_client_policy`, seção 4). Complementa `PLANO_ATIVACAO_COMERCIAL.md` (ordem das ações) e `PENDENCIAS_EXTERNAS.md`. Nenhum segredo aqui.
 
 ## 1. Estado atual de produção (lido em 30/11, somente leitura)
 
 | Item | Valor |
 |---|---|
-| `commercial_config` | `enforcement_enabled=false`, `emergency_disable=false`, `launch_marker=null`, `legacy_grace_until=null`, `trial_hours=72`, `essay_daily_limit=3`, `offline_ttl_hours_user=168`, `offline_ttl_hours_staff=24`, `email_verification_required=false`, `default_commission_bps=5000` |
+| `commercial_config` | `enforcement_enabled=false`, `emergency_disable=false`, `launch_marker=null`, `legacy_grace_until=null`, `trial_hours=72`, `essay_daily_limit=3`, `offline_ttl_hours_user=168`, `offline_ttl_hours_staff=24`, `email_verification_required=false`, `default_commission_bps=5000`, `legacy_client_policy='allow'` (relido em 30/11/2026; migration `20261226000100` aplicada) |
 | `min_version_android/ios/web` | todos `null` (nada orienta atualização, nada bloqueia) |
 | `payment_providers_config` | `apple`/`google`/`mercadopago` em `production`: `enabled=false`. Sandbox: só `apple` `enabled=true` (vale apenas para quem está em `payment_test_users`); `google`/`mercadopago` sandbox desligados |
 | `payment_catalog` (production, `active=true`, `verified=false`) | Apple `aprovaura_premium_monthly` (1990) / `aprovaura_premium_annual` (18990); Google `aprovaura_premium` com base plans `monthly` (1990) / `annual` (19000); Mercado Pago `aprovaura_premium_monthly`/`_annual` (1990/19000) |
@@ -15,12 +15,13 @@
 
 ## 2. Matriz flag -> comportamento
 
-Legenda: "app novo" = 1.3.0+12; "app antigo" = versões já publicadas (sem paywall, sem tela de e-mail, sem `/atualizar`).
+Legenda: "app novo" = 1.3.0+12 (envia o cabeçalho `x-aura-client` em toda chamada REST); "app antigo" = versões já publicadas, até a 1.2.0 (sem o cabeçalho, sem paywall, sem tela de e-mail, sem `/atualizar`).
 
 | Flag / fonte | Valor | Servidor | App novo | App antigo |
 |---|---|---|---|---|
 | `enforcement_enabled` | `false` (hoje) | `get_my_access` -> `enforced=false, allowed=true`; `app_pre_request` retorna sem checar; nenhum trial criado | `AccessGate.open` sempre; "Minha assinatura" oculta no Perfil (só aparece com `BILLING_TEST_ENTRY`, que builds de loja nunca definem); `min_version` ignorado | Sem mudança |
-| `enforcement_enabled` | `true` (+ marco fixado por `admin_set_commercial_enforcement(true)`) | Sem Premium/trial/cortesia/papel -> HTTP 402 `PT402` em tudo, exceto lista branca (`get_my_access`, `get_purchase_config`, `get_my_subscription`, `get_purchase_account_token`, legal, perfil, `admin_*`, `partner_*`...) | Paywall (`/assinatura`) com motivo (`trial_expired`, `subscription_expired`, `existing_user`); o 402 dispara refresh imediato do acesso | Recebe 402 em cada chamada: telas de erro genéricas; sem paywall. É o risco principal (ver 6) |
+| `enforcement_enabled` | `true` (+ marco fixado por `admin_set_commercial_enforcement(true)`) | Sem Premium/trial/cortesia/papel -> HTTP 402 `PT402` em tudo, exceto lista branca (`get_my_access`, `get_purchase_config`, `get_my_subscription`, `get_purchase_account_token`, legal, perfil, `admin_*`, `partner_*`...) | Paywall (`/assinatura`) com motivo (`trial_expired`, `subscription_expired`, `existing_user`); o 402 dispara refresh imediato do acesso | Depende de `legacy_client_policy`: com `'allow'` (padrão) continua com acesso (o servidor não devolve 402 a chamadas sem `x-aura-client`); com `'block'` recebe 402 em cada chamada, telas de erro genéricas, sem paywall (ver 6) |
+| `legacy_client_policy` | `'allow'` (hoje, padrão) / `'block'` | Só tem efeito com o modelo ligado. Em `app_pre_request`, chamada autenticada sem Premium E sem `x-aura-client`: `'allow'` deixa passar; `'block'` devolve 402 como para o app novo. Ajuste: `admin_update_commercial_config({"legacy_client_policy":"block"})` (valores fora de allow/block são recusados) | Sempre envia o cabeçalho: nunca é afetado pela política (recebe paywall normal) | `'allow'`: acesso mantido durante a transição; `'block'`: 402 |
 | `emergency_disable` | `true` | `commercial_enforced()=false` (vence `enforcement_enabled`) | Paywall some no próximo refresh (volta do segundo plano, 60 s, reconexão, 402) | Reabre |
 | `launch_marker` | fixado na 1a ativação | Usuário com `created_at < marker` = existente: sem trial | Paywall "novo modelo, histórico preservado, sem teste" | - |
 | `legacy_grace_until` | data futura | Existentes entram como fonte `transition` até a data | Acesso normal até a data | Acesso normal |
@@ -36,9 +37,11 @@ Legenda: "app novo" = 1.3.0+12; "app antigo" = versões já publicadas (sem payw
 
 Ordem de decisão do app (`AccessCubit.gate`): resolving -> updateRequired (só com enforcement) -> connectionRequired (só se o modelo já foi visto ligado e não há autorização offline válida) -> signupRequired -> legalRequired -> paywall (`enforced && !allowed`) -> open.
 
-## 3. Como ativar o modelo comercial DEPOIS (sem nova versão de loja)
+## 3. Como ativar o modelo comercial DEPOIS
 
-Pré-condição: a versão 1.3.0 (ou posterior) aprovada E disponível na Apple/Play, e as ações do dono (seção 7). Detalhe dos 20 passos: `PLANO_ATIVACAO_COMERCIAL.md`. Resumo operacional, tudo por RPC admin (portal `/partners` ou `admin_*`):
+O que exige nova versão: **só o iOS**. A 1.3.0 vai à Apple SEM assinaturas anexadas; para vender no iOS é preciso enviar uma versão seguinte (ex.: 1.3.1, mesmo código, build novo) com o grupo de assinaturas e os produtos `aprovaura_premium_monthly`/`aprovaura_premium_annual` anexados, conta de revisão com acesso ao paywall e Paid Apps Agreement assinado. No Google Play os produtos podem ser criados depois, sem nova versão (a 1.3.0 já tem Play Billing). Na Web nada de loja.
+
+Pré-condição: a versão 1.3.0 (ou posterior) aprovada E disponível na Play; no iOS, a versão com assinaturas aprovada; e as ações do dono (seção 7). Detalhe dos 20 passos: `PLANO_ATIVACAO_COMERCIAL.md`. Resumo operacional, tudo por RPC admin (portal `/partners` ou `admin_*`):
 
 1. Produtos criados nas lojas com os MESMOS ids do catálogo (tabela acima); `payment_catalog.verified=true` só após conferência na loja.
 2. Compras de teste (sandbox/license tester) fim a fim; conciliação validada.
@@ -46,7 +49,8 @@ Pré-condição: a versão 1.3.0 (ou posterior) aprovada E disponível na Apple/
 4. (Opcional, depois do app novo estar espalhado) `admin_update_commercial_config({"email_verification_required": true})` + `apply_auth_email_config.ps1 -Activate`.
 5. `admin_set_commercial_enforcement(true)`: fixa `launch_marker` e liga o gate. Opcional antes: `legacy_grace_until` para dar carência a existentes.
 6. Depois de estável: `min_version_*` (só orienta apps novos; ver riscos).
-7. Rollback imediato: `admin_update_commercial_config({"emergency_disable": true})` (reabre tudo em segundos, sem deploy).
+7. Quando a base ativa tiver migrado para 1.3.0+ (acompanhar por plataforma em `user_activity`/lojas): `admin_update_commercial_config({"legacy_client_policy":"block"})`. Antes disso, manter `'allow'` (apps antigos sem paywall seguem abertos). Reverter: `{"legacy_client_policy":"allow"}`.
+8. Rollback imediato: `admin_update_commercial_config({"emergency_disable": true})` (reabre tudo em segundos, sem deploy).
 
 Redação por IA (independente do modelo comercial): `admin_essay_ai_set(provider, {"enabled": true})` (portal, aba IA de redação) e `ESSAY_AI_PROVIDER=multi` (ou ausente). Nada de nova versão: o app já trata `not_configured`/`provider_unavailable`/`daily_limit_reached`, e a função já está publicada. Desligar: `enabled=false` por provedor, ou `ESSAY_AI_PROVIDER=disabled` (interruptor global, antes de debitar cota).
 
@@ -57,6 +61,7 @@ Redação por IA (independente do modelo comercial): `admin_essay_ai_set(provide
 - **Campos novos nas respostas**: `AccessStatus.fromJson` e `PurchaseConfig.fromJson` ignoram campos, provedores e planos desconhecidos (testado).
 - **`min_version_*` e force update**: valores atuais todos `null`. Existe como flag remota, mas só tem efeito no app NOVO e só com `enforced=true` (`AccessCubit.updateRequired`); apps antigos não têm `/atualizar`. Não há "force update" independente do modelo comercial; criar um exigiria nova funcionalidade (fora do escopo). Recomendação: manter `null`.
 - **Dados locais antigos** (SharedPreferences): chaves de cache `offline.v0.*`, valores corrompidos, objetivo salvo inválido, autorização de acesso e obrigações legais corrompidas -> o app novo abre sem erro (tratados como "miss"; testes em `test/core/remote_flags_compat_test.dart`; o teste de migração do candidato de release fica em `test/core/migration/`). Chaves de funcionalidades removidas (ex.: matérias em foco) ficam órfãs e inofensivas.
+- **Apps antigos x modelo ligado (`legacy_client_policy`)**: migration `20261226000100_legacy_client_policy.sql` (aplicada em produção). O app 1.3.0+ envia `x-aura-client` (`lib/main.dart`, `auraClientHeader`) em toda chamada REST; o servidor só usa a ausência do cabeçalho para decidir, com o modelo ligado, se um app antigo sem Premium passa (`'allow'`, padrão) ou recebe 402 (`'block'`). Asserções em `supabase/tests/local/test_flags_commercial.sql`.
 - **Cache de acesso offline**: chaves por conta (`access.v1.*`); autorização RS256 emitida pelo servidor (24 h com o modelo desligado; 168 h usuário / 24 h staff com ele ligado). 5xx ou falta de rede nunca estendem acesso vencido; sem autorização válida e com o modelo já visto ligado, exige conexão.
 
 ## 5. Traduções via backend
@@ -67,9 +72,11 @@ Cache offline (`OfflineCache`): é "rede primeiro"; toda resposta online com lin
 
 ## 6. Riscos
 
-1. **Apps antigos ao ligar o modelo**: recebem 402 sem paywall (sem tela de assinatura e sem `/atualizar`). Mitigar: só ligar quando a base ativa estiver majoritariamente na versão nova; usar `legacy_grace_until`; acompanhar por `get_my_access` por plataforma/versão se houver telemetria. `emergency_disable` reverte.
+1. **Apps antigos ao ligar o modelo**: com `legacy_client_policy='allow'` (padrão, já em produção) continuam com acesso, sem 402; o custo é que quem usa versão antiga não paga até atualizar. Com `'block'` recebem 402 sem paywall (sem tela de assinatura e sem `/atualizar`): só passar para `'block'` quando a base ativa estiver majoritariamente na 1.3.0+. `legacy_grace_until` e `emergency_disable` continuam disponíveis.
+1a. **Cabeçalho declarativo**: `x-aura-client` não é uma prova; quem omitir o cabeçalho de propósito (cliente modificado, chamada direta à API) cai na política `'allow'` durante a transição e passa sem Premium. Enviá-lo nunca dá acesso. O limite acaba ao passar para `'block'`.
+1b. **Build sem o cabeçalho**: a cópia do AAB 1.3.0 gerada às 18:39 de 30/11 não envia `x-aura-client` (RELEASE_CANDIDATO §2); publicar uma build assim faria a 1.3.0 ser tratada como antiga.
 2. **`email_verification_required`**: apps antigos não têm a tela de código; contas novas ficam presas. Ligar só com o app novo disponível.
-3. **Apple**: a primeira assinatura precisa ser enviada JUNTO com uma nova versão do app (Plano, princípio 4); ids e preços criados na loja devem coincidir com o catálogo. `price_cents` é só referência (Apple anual 18990 no catálogo x 19000 nos demais: ajustar para o valor real da loja; a UI mostra o preço da loja).
+3. **Apple**: a primeira assinatura precisa ser enviada JUNTO com uma nova versão do app (Plano, princípio 4): a 1.3.0 vai sem assinaturas, então a ativação no iOS depende de uma versão seguinte aprovada (ex.: 1.3.1); ids e preços criados na loja devem coincidir com o catálogo. `price_cents` é só referência (Apple anual 18990 no catálogo x 19000 nos demais: ajustar para o valor real da loja; a UI mostra o preço da loja).
 4. **Google**: produto `aprovaura_premium` + base plans `monthly`/`annual` precisam existir com Billing >= 8; sem eles o paywall cai em "indisponível".
 5. **`min_version_*`**: se preenchido com o modelo ligado, apps novos abaixo do mínimo vão para `/atualizar`; um valor errado (ex. maior que a versão publicada) bloqueia todos. Não preencher sem necessidade.
 6. **Cache offline**: ver seção 5 (b).
@@ -77,7 +84,7 @@ Cache offline (`OfflineCache`): é "rede primeiro"; toda resposta online com lin
 
 ## 7. O que depende de lojas / do dono
 
-- Criar produtos Apple (`aprovaura_premium_monthly`, `aprovaura_premium_annual`) e Google (`aprovaura_premium` + base plans), contratos/bancário/fiscal, Paid Apps, chaves de API, Pub/Sub e Notifications V2; conferir e marcar `payment_catalog.verified`.
+- iOS: preparar a versão seguinte (ex.: 1.3.1) com o grupo e os produtos Apple (`aprovaura_premium_monthly`, `aprovaura_premium_annual`) anexados, conta de revisão com acesso ao paywall e Paid Apps Agreement. Google: criar `aprovaura_premium` + base plans (sem nova versão), contratos/bancário/fiscal, Paid Apps, chaves de API, Pub/Sub e Notifications V2; conferir e marcar `payment_catalog.verified`.
 - Compras sandbox/license tester e conta de revisão (senha só com o dono); textos de revisão descrevendo o trial de 72 h.
 - Aprovação e disponibilidade das versões nas lojas ANTES de qualquer ativação.
 - Decisões: carência de usuários existentes, `email_verification_required`, preço final, titularidade do Mercado Pago, quais provedores de IA de redação ligar e o orçamento diário.

@@ -4,6 +4,23 @@
 > Marcadores: **[PENDENTE-DONO]** = decisão/dado só do dono; **[INCERTO]** = não confirmado em fonte oficial ou no console; **NÃO CONFIRMADO** = sem acesso ao painel.
 > Este documento NÃO contém valores de credenciais. **Antes de pedir qualquer chave ao dono, rodar `vault.ps1 find` (cofre global) por serviço + projeto `aura`/`aprovaura` + ambiente.** Credenciais já no cofre não são re-solicitadas; as marcadas `unassigned` exigem confirmação de titularidade, não nova entrega.
 
+## Atualização 30/11/2026 — envio da versão 1.3.0+12 (prevalece sobre as tabelas abaixo, de 24/11)
+
+**Estratégia decidida:** a 1.3.0 vai às lojas com o modelo comercial DESLIGADO (`enforcement_enabled=false`; provedores de pagamento de produção `apple`/`google`/`mercadopago` com `enabled=false`, relidos em 30/11): app gratuito, sem paywall nem botão de compra. Apple: a primeira assinatura auto-renovável precisa ir junto com uma versão do app, então a 1.3.0 vai SEM assinaturas e a ativação no iOS exige uma versão seguinte (ex.: 1.3.1) com grupo + `aprovaura_premium_monthly`/`aprovaura_premium_annual` anexados, conta de revisão com acesso ao paywall e Paid Apps Agreement. Google: produtos criados depois, sem nova versão.
+
+**Bloqueia o envio da 1.3.0 às lojas:**
+1. Build correto: o AAB copiado em `C:/Users/lucas/aura-release/1.3.0+12/` (18:39) não envia `x-aura-client`; usar/rebuildar a partir do commit `98079ca` ou posterior e conferir assinatura/versionCode (RELEASE_CANDIDATO §2). iOS: build no Mac (IOS_BUILD_ROTEIRO).
+2. Conta demo criada pelo dono; senha só no console (`[SENHA FORNECIDA PELO DONO NO CONSOLE]`).
+3. Homologar login Apple com Apple ID real (0 identidades Apple em produção) antes da revisão da Apple; Google já tem identidades reais.
+4. Formulários: Data Safety, App Privacy, classificação etária/IARC, público-alvo (decisão de menores do dono/advogado).
+5. Screenshots na nova identidade e feature graphic do Play: inexistentes (ROTEIRO_SCREENSHOTS §6).
+
+**Endereço do controlador `[ENDEREÇO DO CONTROLADOR — PENDENTE]`:** bloqueia a **publicação dos documentos jurídicos revisados** (Termos, que hoje dão 404, e a Política 2026-12-01), porque `tool/legal/build_site_pages.py --check` recusa publicar com o marcador. **Não bloqueia por si o upload do app**, desde que a Política vigente seja aceitável. Verificação de 30/11: a vigente é `privacy` `2026-09-28` (`legal_documents`, `is_current`, sem reaceite; página https://lucksrei.com/projects/aura/privacy/ "atualizada em 22/10/2026", HTTP 200) e **NÃO cobre login com Google/Apple** (não cita os provedores, o identificador, o e-mail oculto da Apple nem a revogação do token) e ainda descreve a correção de redação pelo Gemini como ativa. Como a 1.3.0 oferece login social, enviar com essa Política é um risco real de reprovação (Apple 5.1.1 / Play Data Safety x política) e uma lacuna de transparência (LGPD). Recomendação: obter o endereço e publicar a Política nova antes do envio; alternativa a decidir com advogado: publicar só a Política (a LGPD pede identificação e contato do controlador; o endereço é exigência do Decreto 7.962 para a oferta comercial) e deixar os Termos para a ativação comercial.
+
+**Já resolvido/alterado desde 24/11 (as tabelas abaixo estão desatualizadas nestes pontos):** Edge Functions de pagamento publicadas e ativas (FLAGS_E_COMPATIBILIDADE §1); confirmação de e-mail por código ativa no Auth (autoconfirm desligado; `email_verification_required=false` no servidor); Resend SMTP validado com cadastro real (AUTH_SOCIAL_HOMOLOGACAO, bloco "Feito"); IA de redação agora multi-provedor (Groq/Cloudflare; Gemini desligado), todos `enabled=false`; `legacy_client_policy='allow'` em produção (migration `20261226000100`): apps antigos seguem abertos quando o modelo for ligado; passar a `'block'` só quando a base migrar.
+
+**Acervo (30/11/2026, leitura de produção; muda com as rodadas de conteúdo e tradução):** 10.660 questões; 10.578 servíveis; 22 em quarentena; 60 aposentadas; 82/82 matérias com questão servível; 3.970 servíveis com tradução en e es (37,5%).
+
 Colunas de cada tabela: **Estado atual | O que falta | Onde configurar | Quem executa | Bloqueia lançamento? | Como validar**. "Lançamento" = ativação comercial (`enforcement_enabled`).
 
 ## Resumo executivo
@@ -61,7 +78,7 @@ Todos devem ser definidos como **Supabase Secrets** (nunca no repositório, nunc
 | App Store Server API | Código pronto, sem chave | Chave acima | Secrets | Agente | Sim (reconciliação) | Reconciliação lê transação sandbox |
 | Notifications V2 | URL a configurar: `…/functions/v1/payments-apple` (produção e sandbox); [INCERTO] cobertura oficial confirmada | Cadastrar URLs após deploy | App Store Connect › App Information | Dono | Sim | Notificação de teste chega e vira `payment_events` |
 | Sandbox | Não executado | Criar testers sandbox; testar compra/renovação/cancelamento/reembolso/restauração | App Store Connect › Users › Sandbox | Dono + agente | Sim | Entitlement `sandbox:` sem receita/comissão |
-| Primeira assinatura | Regra: deve ir junto de uma NOVA versão do app | Nova versão com paywall + `/confirmar-email` | App Store Connect | Dono | Sim | Submissão inclui grupo + ≥1 assinatura |
+| Primeira assinatura | Regra: deve ir junto de uma NOVA versão do app. A 1.3.0 vai SEM assinaturas (decisão 30/11) | Versão seguinte (ex.: 1.3.1, mesmo código, novo build) com grupo + produtos anexados, conta de revisão com acesso ao paywall, Paid Apps assinado | App Store Connect | Dono | Sim (para vender no iOS; não para enviar a 1.3.0) | Submissão da 1.3.1 inclui grupo + ≥1 assinatura |
 | Revisão | Conta demo ativa e notas (trial 72h próprio ≠ introductory offer; descrever claramente) | Criar conta de revisão; preencher notas; classificação etária (web irrestrita → 16+); exclusão de conta no app (já existe) | App Store Connect | Dono + agente | Sim | Aprovação |
 | Relatórios financeiros | Aprovados só AGREGADOS (sem id de transação) | Baixar relatório real para amostra | App Store Connect › Payments and Financial Reports | Dono | Sim (antes de repasse) | Totais conferem; ver `docs/finance/RECONCILIATION.md` |
 
@@ -118,7 +135,7 @@ Todos devem ser definidos como **Supabase Secrets** (nunca no repositório, nunc
 |---|---|---|---|---|---|---|
 | CNPJ | 54.868.173/0001-55 (rodapé oficial do site Lucksrei e página de privacidade do Aura já publicada) | Nada | Termos/Política/lojas | — | Não | Aparece nos documentos |
 | Razão social | Lucas Diogo Franca (marca Lucksrei), como no site oficial | Confirmar se o nome empresarial no cartão CNPJ é idêntico (o nome do desenvolvedor nas lojas deve coincidir) | idem | Dono | Não | Cartão CNPJ |
-| Endereço | [PENDENTE-DONO: endereço] | **Única informação indispensável faltante**: endereço do estabelecimento (Decreto 7.962 art. 2º; lojas pedem o do desenvolvedor). Pode ser o do cartão CNPJ | idem | Dono | Sim | Aparece nos documentos |
+| Endereço | `[ENDEREÇO DO CONTROLADOR — PENDENTE]` (não fornecido; não inventar) | **Única informação indispensável faltante**: endereço do estabelecimento (Decreto 7.962 art. 2º; lojas pedem o do desenvolvedor). Pode ser o do cartão CNPJ | Termos/Política (`docs/legal/*`, depois `python tool/legal/publish_site.py --address "..."`) | Dono | **Sim para publicar os documentos jurídicos revisados**; para o envio do app, ver bloco de 30/11 (a Política vigente não cobre login social) | Aparece nos documentos; `build_site_pages.py --check` passa |
 | E-mail/canal de suporte oficial | marketing@lucksrei.com (já publicado em `…/support/` do Aura) | Opcional: criar `aprovaura@` dedicado; responder em até 5 dias (Decreto 7.962) | Site `…/support/`, lojas | Dono | Não | Mensagem de teste respondida |
 | Encarregado (DPO) | Minutas: o próprio controlador, via marketing@lucksrei.com | Confirmar com advogado a dispensa de encarregado para agente de pequeno porte (Res. CD/ANPD 2/2022); canal de contato é obrigatório de todo modo | Política | Advogado | Não | Parecer |
 | Idade mínima | App NÃO restrito a 18+ (decisão 24/11); piso a definir (hoje aceita "menor de 13") | Advogado definir piso e regra para <12 (consentimento do responsável) | Produto + jurídico | Advogado | Sim | Regra aplicada no cadastro |
