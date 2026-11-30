@@ -75,13 +75,13 @@ Podemos conceder períodos de acesso de cortesia (por exemplo, por indicação o
 - Não envie na redação dados pessoais seus ou de terceiros, nem informações sensíveis ou confidenciais.
 - A reativação só ocorrerá com solução compatível com os termos do provedor e com o público adolescente, e após aviso nestes Termos e na Política de Privacidade.
 
-## 13. Indicação de professor e compartilhamento de estatísticas
+## 13. Indicação de professor e compartilhamento de desempenho
 
-- Você pode, **opcionalmente**, vincular-se a um professor parceiro que o tenha convidado. O vínculo (indicação comercial) é **distinto** do compartilhamento de estatísticas: o vínculo mostra ao professor apenas nome, usuário, data e situação comercial, para fins de comissão; o compartilhamento de estatísticas de estudo exige seu **consentimento específico, separado e revogável**.
-- Com o consentimento, o professor vê **apenas estatísticas de desempenho**. Nunca compartilhamos a redação completa, senhas, credenciais, dados financeiros ou respostas individuais desnecessárias.
-- Nesta versão, o compartilhamento é **permitido somente a usuários que declararam ser adultos**. Quem declara faixa etária de menor não compartilha, e declarar-se menor encerra compartilhamento ativo.
-- Você pode **revogar** o consentimento a qualquer momento em **Perfil → Privacidade e termos**. A revogação interrompe o compartilhamento; não apaga comissões já geradas ao professor nem desfaz o vínculo comercial dele conosco, mas ele deixa de ver suas estatísticas.
-- O professor parceiro recebe comissão sobre pagamentos de alunos indicados; isso não altera o preço que você paga.
+- Você pode, **opcionalmente**, vincular-se a um professor parceiro, no cadastro ou depois em **Minha conta**. O **vínculo comercial** é **distinto** do **compartilhamento de desempenho** e não depende dele.
+- O professor recebe comissão sobre pagamentos feitos **depois** do vínculo; isso não altera o preço que você paga. No portal ele vê indicadores comerciais agregados, a situação comercial de cada vínculo sob rótulo pseudônimo e suas comissões, **sem** seus dados pessoais.
+- O compartilhamento de desempenho vem **desligado por padrão** e só pode ser ativado por você, em **Minha conta → Professor**, se declarar ter **18 anos ou mais**. Idade desconhecida não vale como maioridade; quem se declara menor não compartilha.
+- Com a autorização, o professor vê seu nome, usuário e estatísticas de desempenho; **nunca** e-mail, senha, credenciais, dados de pagamento ou redação completa.
+- Você pode **revogar** a autorização a qualquer momento no mesmo lugar. A revogação interrompe o acesso individual, **não desfaz o vínculo** e não apaga comissões já geradas.
 
 ## 14. Propriedade intelectual
 

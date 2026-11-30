@@ -75,13 +75,13 @@ Podemos conceder períodos de acceso de cortesía (por ejemplo, por recomendaci�
 - No incluyas en la redacción datos personales tuyos o de terceros, ni información sensible o confidencial.
 - La corrección por IA está **temporalmente suspendida**: ninguna redacción se envía a proveedores de IA. Sirve **solo** para corregir redacciones (sin chatbot), con límite de **3 correcciones por día**. Se reactivará solo con una solución compatible con los términos del proveedor y con el público adolescente, previo aviso en estos Términos y en la Política de Privacidad.
 
-## 13. Indicación de profesor y compartición de estadísticas
+## 13. Indicación de profesor y compartición de desempeño
 
-- Puedes, **opcionalmente**, vincularte a un profesor asociado que te haya invitado. El vínculo (indicación comercial) es **distinto** de la compartición de estadísticas: el vínculo muestra al profesor solo nombre, usuario, fecha y situación comercial, para fines de comisión; compartir estadísticas de estudio exige tu **consentimiento específico, separado y revocable**.
-- Con el consentimiento, el profesor ve **solo estadísticas de rendimiento**. Nunca compartimos la redacción completa, contraseñas, credenciales, datos financieros ni respuestas individuales innecesarias.
-- En esta versión, la compartición está **permitida solo a usuarios que declararon ser adultos**. Quien declara un rango de edad de menor no comparte, y declararse menor pone fin a la compartición activa.
-- Puedes **revocar** el consentimiento en cualquier momento en **Perfil → Privacidad y términos**. La revocación detiene la compartición; no borra comisiones ya generadas al profesor ni deshace su relación comercial con nosotros, pero el profesor deja de ver tus estadísticas.
-- El profesor asociado recibe una comisión por pagos de alumnos referidos; esto no cambia el precio que pagas.
+- Puedes, **opcionalmente**, vincularte a un profesor asociado, en el registro o después en **Mi cuenta**. El **vínculo comercial** es **distinto** de la **compartición de desempeño** y no depende de ella.
+- El profesor recibe comisión sobre pagos hechos **después** del vínculo; esto no cambia el precio que pagas. En el portal ve indicadores comerciales agregados, la situación comercial de cada vínculo bajo una etiqueta seudónima y sus comisiones, **sin** tus datos personales.
+- La compartición de desempeño viene **desactivada por defecto** y solo puedes activarla tú, en **Mi cuenta → Profesor**, si declaras tener **18 años o más**. La edad desconocida no cuenta como mayoría de edad; quien se declara menor no comparte.
+- Con tu autorización el profesor ve tu nombre, usuario y estadísticas de desempeño; **nunca** correo, contraseña, credenciales, datos de pago ni redacciones completas.
+- Puedes **revocar** la autorización en cualquier momento en el mismo lugar. Revocar detiene el acceso individual, **no deshace el vínculo** y no borra comisiones ya generadas.
 
 ## 14. Propiedad intelectual
 

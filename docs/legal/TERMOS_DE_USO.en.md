@@ -75,13 +75,13 @@ We may grant courtesy access periods (for example through referrals or promotion
 - Do not include personal data about yourself or others, or sensitive or confidential information, in your essay.
 - AI feedback is **temporarily suspended**: no essay is sent to AI providers. It serves **only** essay correction (no chatbot), limited to **3 corrections per day**. It will be reactivated only with a solution compatible with the provider's terms and with a teenage audience, after notice in these Terms and the Privacy Policy.
 
-## 13. Teacher referral and sharing of statistics
+## 13. Teacher referral and sharing of performance
 
-- You may, **optionally**, link to a partner teacher who invited you. The link (commercial referral) is **distinct** from sharing statistics: the link shows the teacher only your name, username, date and commercial status, for commission purposes; sharing study statistics requires your **specific, separate and revocable consent**.
-- With consent, the teacher sees **performance statistics only**. We never share the full essay, passwords, credentials, financial data or unnecessary individual answers.
-- In this version, sharing is **allowed only for users who declared themselves adults**. Users who declare a minor age range cannot share, and declaring a minor age range ends any active sharing.
-- You may **revoke** consent at any time in **Profile → Privacy and terms**. Revocation stops the sharing; it does not erase commissions already generated for the teacher nor undo the teacher's commercial relationship with us, but the teacher stops seeing your statistics.
-- The partner teacher receives a commission on payments by referred students; this does not change the price you pay.
+- You may, **optionally**, link to a partner teacher, at sign-up or later in **My account**. The **commercial link** is **separate** from **performance sharing** and does not depend on it.
+- The teacher earns commission on payments made **after** the link; this does not change the price you pay. In the portal the teacher sees aggregated commercial indicators, the commercial status of each link under a pseudonymous label, and their commissions, **without** your personal data.
+- Performance sharing is **off by default** and can only be turned on by you, in **My account → Teacher**, if you declare that you are **18 or older**. Unknown age does not count as adulthood; people who declare themselves minors do not share.
+- With your authorization the teacher sees your name, username and performance statistics; **never** email, password, credentials, payment data or full essays.
+- You can **revoke** the authorization at any time in the same place. Revoking stops individual access, **does not undo the link** and does not erase commissions already generated.
 
 ## 14. Intellectual property
 

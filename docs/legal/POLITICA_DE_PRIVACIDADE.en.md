@@ -18,7 +18,7 @@ Privacy and support channel: marketing@lucksrei.com · https://lucksrei.com/proj
 | Account | e-mail, password (**not stored in plain text**; credentials are managed by the authentication service), e-mail confirmation |
 | Sign in with Google or Apple | name, e-mail and a unique identifier provided by the provider; with Apple, your real e-mail or the hidden address ("Hide My Email"). Details in item 2.1 |
 | Profile | name, username and photo (optional), study goal, exam year, subjects of interest, language, theme |
-| Age range | **only the declared range** (under 13, 13–15, 16–17 or adult). **We do not collect date of birth.** |
+| Declaration of adulthood | only if you turn on performance sharing with a teacher: **"I am 18 or older"**. We do not ask for age at sign-up and **do not collect date of birth**. |
 | Study | answers, progress by subject/topic, mock exams, streak and points |
 | Essays | topic, text, draft and feedback result (estimated score and comments) |
 | Teacher | link to a partner teacher (when any) and your consents |
@@ -79,14 +79,14 @@ We may also disclose data when required by law or authority order.
 
 ## 6. International transfer
 
-Our providers (such as Supabase, Cloudflare, Groq, Google, Resend, Apple and Mercado Pago) may process data in other countries, including outside Brazil. We carry out the transfer in line with the LGPD (arts. 33 et seq.), with the providers' contractual and security safeguards. **[PENDENTE-DONO: confirm transfer mechanism and each provider's regions.]**
+Our providers (such as Supabase, Cloudflare, Resend, Google, Apple, Mercado Pago and, once AI feedback is available, Groq) may process data in other countries, including outside Brazil, such as the United States. These transfers follow arts. 33 et seq. of the LGPD and CD/ANPD Resolution No. 19/2024, and rely on the data-processing terms each provider publishes (data processing agreements with contractual data-protection clauses). You can ask for more information on this through our support channel.
 
 ## 7. Retention
 
 - **Account, profile, progress and essays**: while the account exists; deleted on account deletion (section 8).
 - **Access logs**: **6 months**, by legal obligation (Brazilian Internet Civil Framework, art. 15).
-- **Financial data** (amounts, dates, transaction IDs): **anonymized and preserved** for the period required by legal/tax obligation. Exact period: **[PENDENTE-DONO/accountant: tax retention period]**.
-- **Acceptance records**: for as long as needed to prove consent and compliance. **[PENDENTE-DONO: period]**.
+- **Financial data** (amounts, dates, transaction IDs): **anonymized and preserved** for the period required by legal/tax obligation. Exact period: for the period set by the applicable tax legislation.
+- **Acceptance records**: for as long as needed to prove consent and compliance. 
 - Data sent to AI providers: not retained by default according to each provider's documentation (Groq may keep logs up to 30 days); we do not control that period.
 
 ## 8. Account deletion
@@ -99,19 +99,21 @@ You may delete your account **in the app (Profile → Delete account)** or at ht
 - **Retained by law**: access logs for 6 months.
 - Deletion **does not cancel store subscriptions** (Apple/Google): cancel them in the store.
 
-## 9. Teacher referral and sharing of statistics
+## 9. Teacher referral and sharing of performance
 
-**Commercial referral (link)**: if you use a partner teacher's link/code or pick them at sign-up, they see in their portal your **name, username, link date and commercial status** (trial, subscription or courtesy, and plan), because this is needed to compute commission. This **does not include** study statistics, essays or answers. **[OWNER/LAWYER DECISION: for users under 18, show the teacher only a shortened identifier instead of the full name (minimization, LGPD art. 6, III).]**
+These are **two separate things**:
 
-**Sharing of statistics (separate authorization)**: This happens only if you consent, after an invitation from a partner teacher. The teacher sees **performance statistics only** and **never** your full essay, passwords, credentials, financial data or unnecessary individual answers. In this version, **only adult users** may share; users who declare a minor age range do not share, and declaring a minor age range ends active sharing. You revoke in **Profile → Privacy and terms**. Revocation stops the teacher's access to your statistics but does not erase commissions already generated nor undo the teacher's commercial relationship with us.
+**Commercial link (referral)**: choosing a teacher is optional and can be done at sign-up or later in **My account**. The link is used to compute the teacher's commission on payments made **after** the link; it **does not depend** on sharing your performance and does not change the price you pay. In the portal the teacher sees **aggregated commercial indicators**, the commercial status of each link (trial, subscription, expired or courtesy, and the plan) identified only by a **pseudonymous label**, and their commissions. The teacher **does not see** your name, username, email, account creation date, study statistics, essays, answers, credentials or payment data.
+
+**Performance sharing (separate authorization)**: **off by default**. Only **you** can turn it on, in **My account → Teacher**, if you **declare that you are 18 or older** (we do not ask for a date of birth or documents). **Unknown age is not treated as adulthood**: without the declaration there is no sharing. People who declare themselves under 18 cannot turn sharing on, and declaring yourself a minor ends active sharing. With your authorization the teacher sees your **name, username and performance statistics** (questions, accuracy, activity), and **never** full essays, email, password, credentials or payment data. You can revoke **at any time** in the same place: revoking stops the teacher's access to your individual data **without undoing the commercial link** or erasing commissions already generated. We keep the history of authorizations and revocations as proof.
 
 ## 10. Children and teenagers
 
 We process children's and teenagers' data in their **best interest** (LGPD, art. 14) and under applicable law (including the Digital ECA, Law 15,211/2025).
 
-- We collect only the **declared age range**, without date of birth. Self-declaration is not rigorous age verification.
+- **We do not ask for age at sign-up.** We only record the declaration "I am 18 or older", and only if you decide to share your performance with a teacher. We do not collect date of birth. Self-declaration is not rigorous age verification.
 - **No behavioral profiling and no behavioral advertising.** The app does not use compulsive-use features.
-- **Sharing with a teacher: adults only.**
+- **Performance sharing with a teacher: off by default and only for people who declare they are 18 or older; unknown age does not count as adulthood.**
 - AprovaAura is **not restricted to users over 18**: it serves ENEM and university-entrance students, including teenagers (owner decision, 2026-11-24).
 - For children (under 12), the LGPD requires specific consent from at least one parent or legal guardian. **[PENDENTE-DONO/lawyer: minimum age of the service (the app currently accepts the "under 13" band), how to obtain guardian consent, and the rule for subscriptions by minors.]**
 - Guardians may request access, correction or deletion of a minor's data through the privacy channel.

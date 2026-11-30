@@ -18,7 +18,7 @@ Canal de privacidad y soporte: marketing@lucksrei.com · https://lucksrei.com/pr
 | Cuenta | correo, contraseña (**no se guarda en texto plano**; las credenciales las gestiona el servicio de autenticación), confirmación de correo |
 | Acceso con Google o Apple | nombre, correo e identificador único que entrega el proveedor; con Apple, tu correo real o la dirección oculta ("Ocultar mi correo"). Detalles en el punto 2.1 |
 | Perfil | nombre, nombre de usuario y foto (opcionales), objetivo de estudio, año del examen, materias de interés, idioma, tema |
-| Rango de edad | **solo el rango declarado** (menor de 13, 13–15, 16–17 o adulto). **No recopilamos fecha de nacimiento.** |
+| Declaración de mayoría de edad | solo si activas la compartición de desempeño con un profesor: **"tengo 18 años o más"**. No preguntamos la edad en el registro y **no recopilamos fecha de nacimiento**. |
 | Estudio | respuestas, progreso por materia/tema, simulacros, racha de días y puntos |
 | Redacciones | tema, texto, borrador y resultado de la corrección (nota estimada y comentarios) |
 | Profesor | vínculo con un profesor asociado (cuando exista) y tus consentimientos |
@@ -79,14 +79,14 @@ También podemos divulgar datos cuando la ley o una orden de autoridad lo exija.
 
 ## 6. Transferencia internacional
 
-Nuestros proveedores (como Supabase, Cloudflare, Groq, Google, Resend, Apple y Mercado Pago) pueden procesar datos en otros países, incluso fuera de Brasil. Realizamos la transferencia conforme a la LGPD (arts. 33 y siguientes), con las garantías contractuales y de seguridad de los proveedores. **[PENDENTE-DONO: confirmar mecanismo de transferencia y regiones de cada proveedor.]**
+Nuestros proveedores (como Supabase, Cloudflare, Resend, Google, Apple, Mercado Pago y, cuando la corrección por IA esté disponible, Groq) pueden procesar datos en otros países, incluso fuera de Brasil, como Estados Unidos. Estas transferencias observan los arts. 33 y siguientes de la LGPD y la Resolución CD/ANPD n.º 19/2024, y se apoyan en los términos de tratamiento de datos que cada proveedor publica (acuerdos de tratamiento de datos con cláusulas contractuales de protección). Puedes pedir más información por el canal de atención.
 
 ## 7. Conservación
 
 - **Cuenta, perfil, progreso y redacciones**: mientras exista la cuenta; se borran al eliminarla (apartado 8).
 - **Registros de acceso**: **6 meses**, por obligación legal (Marco Civil de Internet de Brasil, art. 15).
-- **Datos financieros** (importes, fechas, IDs de transacción): **anonimizados y conservados** por el plazo exigido por obligación legal/fiscal. Plazo exacto: **[PENDENTE-DONO/contador: plazo de conservación fiscal]**.
-- **Registro de aceptaciones**: el tiempo necesario para probar el consentimiento y el cumplimiento. **[PENDENTE-DONO: plazo]**.
+- **Datos financieros** (importes, fechas, IDs de transacción): **anonimizados y conservados** por el plazo exigido por obligación legal/fiscal. Plazo exacto: por el plazo previsto en la legislación fiscal y tributaria aplicable.
+- **Registro de aceptaciones**: el tiempo necesario para probar el consentimiento y el cumplimiento.
 - Datos enviados a proveedores de IA: sin retención por defecto según la documentación de cada uno (Groq puede guardar logs hasta 30 días); no controlamos ese plazo.
 
 ## 8. Eliminación de cuenta
@@ -99,19 +99,21 @@ Puedes eliminar tu cuenta **en la app (Perfil → Eliminar cuenta)** o en https:
 - **Se retiene por ley**: registros de acceso durante 6 meses.
 - La eliminación **no cancela las suscripciones de las tiendas** (Apple/Google): cancélalas en la tienda.
 
-## 9. Indicación de profesor y compartición de estadísticas
+## 9. Indicación de profesor y compartición de desempeño
 
-**Indicación comercial (vínculo)**: si usas el enlace/código de un profesor asociado o lo eliges al registrarte, él ve en su portal tu **nombre, nombre de usuario, fecha del vínculo y situación comercial** (prueba, suscripción o cortesía, y el plan), porque es necesario para calcular la comisión. Esto **no incluye** estadísticas de estudio, redacciones ni respuestas. **[DECISIÓN DEL TITULAR/abogado: para menores de 18 años, mostrar al profesor solo un identificador reducido en lugar del nombre completo (minimización, LGPD art. 6, III).]**
+Son cosas **separadas**:
 
-**Compartición de estadísticas (autorización separada)**: Solo ocurre si consientes, tras la invitación de un profesor asociado. El profesor ve **solo estadísticas de rendimiento** y **nunca** tu redacción completa, contraseñas, credenciales, datos financieros ni respuestas individuales innecesarias. En esta versión, **solo usuarios adultos** pueden compartir; quien declara un rango de menor no comparte, y declararse menor pone fin a la compartición activa. Revocas en **Perfil → Privacidad y términos**. La revocación detiene el acceso del profesor a tus estadísticas, pero no borra comisiones ya generadas ni deshace la relación comercial del profesor con nosotros.
+**Vínculo comercial (indicación)**: elegir un profesor es opcional y puede hacerse en el registro o después, en **Mi cuenta**. El vínculo sirve para calcular la comisión del profesor sobre pagos hechos **después** del vínculo; **no depende** de compartir tu desempeño ni cambia el precio que pagas. En el portal el profesor ve **indicadores comerciales agregados**, la situación comercial de cada vínculo (prueba, suscripción, vencido o cortesía, y el plan) identificada solo por una **etiqueta seudónima**, y sus comisiones. **No ve** tu nombre, usuario, correo, fecha de creación de la cuenta, estadísticas de estudio, redacciones, respuestas, credenciales ni datos de pago.
+
+**Compartición de desempeño (autorización separada)**: viene **desactivada por defecto**. Solo **tú** puedes activarla, en **Mi cuenta → Profesor**, si **declaras tener 18 años o más** (no pedimos fecha de nacimiento ni documentos). **La edad desconocida no se trata como mayoría de edad**: sin la declaración no hay compartición. Quien se declara menor de 18 no puede activarla, y declararse menor termina una compartición activa. Con tu autorización el profesor ve tu **nombre, usuario y estadísticas de desempeño** (preguntas, aciertos, actividad), y **nunca** redacciones completas, correo, contraseña, credenciales ni datos de pago. Puedes revocar **en cualquier momento** en el mismo lugar: revocar detiene el acceso del profesor a tus datos individuales **sin deshacer el vínculo comercial** ni borrar comisiones ya generadas. Guardamos el historial de autorizaciones y revocaciones como prueba.
 
 ## 10. Niños y adolescentes
 
 Tratamos datos de niños y adolescentes en su **mejor interés** (LGPD, art. 14) y conforme a la legislación aplicable (incluido el ECA Digital, Ley 15.211/2025).
 
-- Recopilamos solo el **rango de edad declarado**, sin fecha de nacimiento. La autodeclaración no es una verificación rigurosa de edad.
+- **No preguntamos la edad en el registro.** Solo registramos la declaración "tengo 18 años o más", y únicamente si decides compartir tu desempeño con un profesor. No recopilamos fecha de nacimiento. La autodeclaración no es una verificación rigurosa de edad.
 - **Sin perfilado conductual y sin publicidad conductual.** La app no usa recursos de uso compulsivo.
-- **Compartición con profesor: solo adultos.**
+- **Compartición de desempeño con un profesor: desactivada por defecto y solo para quien declare tener 18 años o más; la edad desconocida no cuenta como mayoría de edad.**
 - AprovaAura **no está restringida a mayores de 18 años**: atiende estudiantes de ENEM y vestibulares, incluidos adolescentes (decisión del titular, 24/11/2026).
 - Para niños (menores de 12 años), la LGPD exige consentimiento específico de al menos uno de los padres o responsable legal. **[PENDENTE-DONO/abogado: edad mínima del servicio (hoy la app acepta la franja "menor de 13"), forma de obtener el consentimiento de los responsables y regla de suscripción por menores.]**
 - Los responsables pueden solicitar acceso, corrección o eliminación de los datos de un menor por el canal de privacidad.
