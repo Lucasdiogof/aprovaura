@@ -67,7 +67,7 @@ def trechos(texto, tipo_doc, paginas=None):
     if tipo_doc != "manual" and len(ps) > 5:
         out = []
         for p in ps:
-            m = re.match(r"\s*Art(?:igo)?\.?\s*(\d+)[º°o]?(?:\s*-\s*([A-Z])\b)?", p, re.I)
+            m = re.match(r"\s*Art(?:igo)?\.?\s*(\d+)[º°o]?(?:-([A-Z])\b)?", p, re.I)
             if m: out.append((f"art {m.group(1)}{(m.group(2) or '').lower()}", p.strip()))
             elif p.strip(): out.append(("preambulo", p.strip()))
         return out

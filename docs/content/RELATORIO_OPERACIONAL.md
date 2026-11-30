@@ -55,6 +55,6 @@ Total desatualizadas: **560** · bloqueado_infra: **0**
 
 ## Conciliação nominal das famílias (132)
 
-- **certificada (hash válido): 115**
-- **sem certificação válida — invalidada_hash: 3** → elasticidade_preco, prob_urna, somase_planilha
-- **sem certificação válida — nao_registrada: 14** → amortizacao_price, cache_amat, cadeia_energia, emv_risco, enderecamento_memoria, multiplicador_monetario, orcamento_poupanca, paginacao, regressao_reta, rendimento_reacao, round_robin, sql_filtro_agregacao, sub_redes_cidr, tabela_periodica_grupo
+- **certificada (hash válido): 129**
+- **sem certificação válida — invalidada_hash: 1** → prob_urna
+- **sem certificação válida — nao_registrada: 2** → amortizacao_price, cache_amat

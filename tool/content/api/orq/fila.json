@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29T22:02:40",
+ "atualizado_em": "2026-11-29T23:28:16",
  "tarefas": [
   {
    "agente": "auditor-legislacao",
@@ -33855,8 +33855,8 @@
    "agente": "esp-contabilidade_publica",
    "area": "contabilidade_publica",
    "checkpoint": {
-    "em": "2026-11-29T21:56:09",
-    "nota": "preflight de fontes passou"
+    "em": "2026-11-29T22:07:29",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
    },
    "consumo": {
     "cache_create": 0,
@@ -33869,12 +33869,18 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 0.737,
    "execucoes": [
     {
      "em": "2026-11-29T21:57:03",
      "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:07:29",
+     "evento": "entregue",
+     "linhas": 40,
      "modo": "assinatura"
     }
    ],
@@ -33895,6 +33901,16 @@
      "em": "2026-11-29T21:56:09",
      "nota": "preflight de fontes passou",
      "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-29T21:56:09",
+      "nota": "preflight de fontes passou"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-29T22:07:29",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "0015-contabilidade_publica-prod",
@@ -33910,7 +33926,13 @@
    ],
    "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T22:07:29",
+    "linhas": 40,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-afo",
@@ -34230,7 +34252,11 @@
   {
    "agente": null,
    "area": null,
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:43:16",
+    "rc": 0,
+    "saida": ""
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -34255,8 +34281,15 @@
     "0015-pedagogia-prod"
    ],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:43:16",
+     "modo": "local",
+     "ok": true
+    }
+   ],
    "id": "0015-ingest",
    "lote": "lote-0015",
    "materia": null,
@@ -34265,14 +34298,18 @@
    "prioridade": 4,
    "qtd": 0,
    "saidas": [],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "ingest",
    "validacao": null
   },
   {
    "agente": null,
    "area": null,
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:43:29",
+    "rc": 0,
+    "saida": "dedupe: 0 duplicatas rejeitadas (nada foi apagado do acervo)\n"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -34286,8 +34323,15 @@
     "0015-ingest"
    ],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:43:29",
+     "modo": "local",
+     "ok": true
+    }
+   ],
    "id": "0015-dedupe",
    "lote": "lote-0015",
    "materia": null,
@@ -34296,14 +34340,18 @@
    "prioridade": 4,
    "qtd": 0,
    "saidas": [],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "dedupe",
    "validacao": null
   },
   {
    "agente": null,
    "area": null,
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:43:29",
+    "rc": 0,
+    "saida": "blind-export: {'contabilidade_publica': 40}\n"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -34317,8 +34365,15 @@
     "0015-dedupe"
    ],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:43:29",
+     "modo": "local",
+     "ok": true
+    }
+   ],
    "id": "0015-blind",
    "lote": "lote-0015",
    "materia": null,
@@ -34327,14 +34382,17 @@
    "prioridade": 4,
    "qtd": 0,
    "saidas": [],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "blind_export",
    "validacao": null
   },
   {
    "agente": "valida-gabaritos",
    "area": "dir_internacional_publico",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:09:28",
+    "nota": "nenhuma questão elegível em dir_internacional_publico (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -34350,8 +34408,17 @@
    "entradas": [
     "tool/content/batches/lote-0015/resolucao/dir_internacional_publico_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.101,
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "pendente",
+     "em": "2026-11-29T23:09:28",
+     "nota": "nenhuma questão elegível em dir_internacional_publico (todas rejeitadas no ingest/etapa anterior); nada a resolver",
+     "para": "sem_itens_elegiveis"
+    }
+   ],
    "id": "0015-dir_internacional_publico-cega",
    "lote": "lote-0015",
    "materia": "dir_internacional_publico",
@@ -34364,7 +34431,12 @@
    ],
    "tentativas": 0,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "linhas": 0,
+    "ok": true,
+    "pedagogica": false,
+    "sem_itens": true
+   }
   },
   {
    "agente": "valida-gabaritos",
@@ -34404,7 +34476,10 @@
   {
    "agente": "valida-gabaritos",
    "area": "redacao_oficial",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:09:28",
+    "nota": "nenhuma questão elegível em redacao_oficial (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -34420,8 +34495,17 @@
    "entradas": [
     "tool/content/batches/lote-0015/resolucao/redacao_oficial_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.101,
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "pendente",
+     "em": "2026-11-29T23:09:28",
+     "nota": "nenhuma questão elegível em redacao_oficial (todas rejeitadas no ingest/etapa anterior); nada a resolver",
+     "para": "sem_itens_elegiveis"
+    }
+   ],
    "id": "0015-redacao_oficial-cega",
    "lote": "lote-0015",
    "materia": "redacao_oficial",
@@ -34434,12 +34518,20 @@
    ],
    "tentativas": 0,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "linhas": 0,
+    "ok": true,
+    "pedagogica": false,
+    "sem_itens": true
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "arquivologia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:09:28",
+    "nota": "nenhuma questão elegível em arquivologia (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -34455,8 +34547,17 @@
    "entradas": [
     "tool/content/batches/lote-0015/resolucao/arquivologia_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.101,
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "pendente",
+     "em": "2026-11-29T23:09:28",
+     "nota": "nenhuma questão elegível em arquivologia (todas rejeitadas no ingest/etapa anterior); nada a resolver",
+     "para": "sem_itens_elegiveis"
+    }
+   ],
    "id": "0015-arquivologia-cega",
    "lote": "lote-0015",
    "materia": "arquivologia",
@@ -34469,12 +34570,20 @@
    ],
    "tentativas": 0,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "linhas": 0,
+    "ok": true,
+    "pedagogica": false,
+    "sem_itens": true
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "legislacao_educacional",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:09:28",
+    "nota": "nenhuma questão elegível em legislacao_educacional (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -34490,8 +34599,17 @@
    "entradas": [
     "tool/content/batches/lote-0015/resolucao/legislacao_educacional_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.101,
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "pendente",
+     "em": "2026-11-29T23:09:28",
+     "nota": "nenhuma questão elegível em legislacao_educacional (todas rejeitadas no ingest/etapa anterior); nada a resolver",
+     "para": "sem_itens_elegiveis"
+    }
+   ],
    "id": "0015-legislacao_educacional-cega",
    "lote": "lote-0015",
    "materia": "legislacao_educacional",
@@ -34504,12 +34622,20 @@
    ],
    "tentativas": 0,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "linhas": 0,
+    "ok": true,
+    "pedagogica": false,
+    "sem_itens": true
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "etica_servico_publico",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:09:28",
+    "nota": "nenhuma questão elegível em etica_servico_publico (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -34525,8 +34651,17 @@
    "entradas": [
     "tool/content/batches/lote-0015/resolucao/etica_servico_publico_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.101,
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "pendente",
+     "em": "2026-11-29T23:09:28",
+     "nota": "nenhuma questão elegível em etica_servico_publico (todas rejeitadas no ingest/etapa anterior); nada a resolver",
+     "para": "sem_itens_elegiveis"
+    }
+   ],
    "id": "0015-etica_servico_publico-cega",
    "lote": "lote-0015",
    "materia": "etica_servico_publico",
@@ -34539,7 +34674,12 @@
    ],
    "tentativas": 0,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "linhas": 0,
+    "ok": true,
+    "pedagogica": false,
+    "sem_itens": true
+   }
   },
   {
    "agente": "valida-gabaritos",
@@ -34614,7 +34754,10 @@
   {
    "agente": "valida-gabaritos",
    "area": "atualidades",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:09:28",
+    "nota": "nenhuma questão elegível em atualidades (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -34630,8 +34773,17 @@
    "entradas": [
     "tool/content/batches/lote-0015/resolucao/atualidades_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.101,
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "pendente",
+     "em": "2026-11-29T23:09:28",
+     "nota": "nenhuma questão elegível em atualidades (todas rejeitadas no ingest/etapa anterior); nada a resolver",
+     "para": "sem_itens_elegiveis"
+    }
+   ],
    "id": "0015-atualidades-cega",
    "lote": "lote-0015",
    "materia": "atualidades",
@@ -34644,12 +34796,20 @@
    ],
    "tentativas": 0,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "linhas": 0,
+    "ok": true,
+    "pedagogica": false,
+    "sem_itens": true
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "dir_proc_penal",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:09:28",
+    "nota": "nenhuma questão elegível em dir_proc_penal (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -34665,8 +34825,17 @@
    "entradas": [
     "tool/content/batches/lote-0015/resolucao/dir_proc_penal_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.101,
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "pendente",
+     "em": "2026-11-29T23:09:28",
+     "nota": "nenhuma questão elegível em dir_proc_penal (todas rejeitadas no ingest/etapa anterior); nada a resolver",
+     "para": "sem_itens_elegiveis"
+    }
+   ],
    "id": "0015-dir_proc_penal-cega",
    "lote": "lote-0015",
    "materia": "dir_proc_penal",
@@ -34679,12 +34848,20 @@
    ],
    "tentativas": 0,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "linhas": 0,
+    "ok": true,
+    "pedagogica": false,
+    "sem_itens": true
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "dir_proc_civil",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:09:28",
+    "nota": "nenhuma questão elegível em dir_proc_civil (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -34700,8 +34877,17 @@
    "entradas": [
     "tool/content/batches/lote-0015/resolucao/dir_proc_civil_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.101,
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "pendente",
+     "em": "2026-11-29T23:09:28",
+     "nota": "nenhuma questão elegível em dir_proc_civil (todas rejeitadas no ingest/etapa anterior); nada a resolver",
+     "para": "sem_itens_elegiveis"
+    }
+   ],
    "id": "0015-dir_proc_civil-cega",
    "lote": "lote-0015",
    "materia": "dir_proc_civil",
@@ -34714,12 +34900,20 @@
    ],
    "tentativas": 0,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "linhas": 0,
+    "ok": true,
+    "pedagogica": false,
+    "sem_itens": true
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "pedagogia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:09:28",
+    "nota": "nenhuma questão elegível em pedagogia (todas rejeitadas no ingest/etapa anterior); nada a resolver"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -34735,8 +34929,17 @@
    "entradas": [
     "tool/content/batches/lote-0015/resolucao/pedagogia_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.101,
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "pendente",
+     "em": "2026-11-29T23:09:28",
+     "nota": "nenhuma questão elegível em pedagogia (todas rejeitadas no ingest/etapa anterior); nada a resolver",
+     "para": "sem_itens_elegiveis"
+    }
+   ],
    "id": "0015-pedagogia-cega",
    "lote": "lote-0015",
    "materia": "pedagogia",
@@ -34749,7 +34952,12 @@
    ],
    "tentativas": 0,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "linhas": 0,
+    "ok": true,
+    "pedagogica": false,
+    "sem_itens": true
+   }
   },
   {
    "agente": null,
@@ -35364,7 +35572,10 @@
   {
    "agente": "esp-seguranca_informacao",
    "area": "seguranca_informacao",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:04:18",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -35376,13 +35587,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 0.922,
    "execucoes": [
     {
      "em": "2026-11-29T21:57:03",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:04:18",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:04:18",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "0019-seguranca_informacao-prod",
@@ -35398,12 +35624,21 @@
    ],
    "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T22:04:18",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-engenharia_software",
    "area": "engenharia_software",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:08:21",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -35415,11 +35650,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.922,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:03:04",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:08:21",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:08:21",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-engenharia_software-prod",
    "lote": "lote-0019",
    "materia": "engenharia_software",
+   "modo": "assinatura",
    "objetivo": "60 questões inéditas de engenharia_software. Tópicos MENOS cobertos primeiro (ids exatos): engenharia_software.agil_devops, engenharia_software.processos_software, engenharia_software.requisitos, engenharia_software.testes, engenharia_software.uml_projeto. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-engenharia_software-.",
    "orcamento_usd": 1.56,
    "prioridade": 5,
@@ -35427,14 +35685,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/autoria/engenharia_software.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T22:08:21",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-pedagogia",
    "area": "pedagogia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:12:09",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -35446,11 +35713,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.922,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:04:18",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:12:09",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:12:09",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-pedagogia-prod",
    "lote": "lote-0019",
    "materia": "pedagogia",
+   "modo": "assinatura",
    "objetivo": "60 questões inéditas de pedagogia. Tópicos MENOS cobertos primeiro (ids exatos): pedagogia.curriculo_bncc, pedagogia.avaliacao_aprendizagem, pedagogia.fundamentos_historicos, pedagogia.projeto_politico_pedagogico, pedagogia.teorias_aprendizagem. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-pedagogia-.",
    "orcamento_usd": 1.56,
    "prioridade": 5,
@@ -35458,14 +35748,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/autoria/pedagogia.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T22:12:09",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-conhecimentos_bancarios",
    "area": "conhecimentos_bancarios",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:19:14",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -35477,11 +35776,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.922,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:07:36",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:19:14",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:19:14",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-conhecimentos_bancarios-prod",
    "lote": "lote-0019",
    "materia": "conhecimentos_bancarios",
+   "modo": "assinatura",
    "objetivo": "60 questões inéditas de conhecimentos_bancarios. Tópicos MENOS cobertos primeiro (ids exatos): conhecimentos_bancarios.mercado_capitais, conhecimentos_bancarios.pld_etica_bancaria, conhecimentos_bancarios.estrutura_sfn, conhecimentos_bancarios.produtos_bancarios. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-conhecimentos_bancarios-.",
    "orcamento_usd": 1.56,
    "prioridade": 5,
@@ -35489,14 +35811,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/autoria/conhecimentos_bancarios.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T22:19:14",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-governanca_ti",
    "area": "governanca_ti",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:15:32",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -35508,11 +35839,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.922,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:08:21",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:15:32",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:15:32",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-governanca_ti-prod",
    "lote": "lote-0019",
    "materia": "governanca_ti",
+   "modo": "assinatura",
    "objetivo": "60 questões inéditas de governanca_ti. Tópicos MENOS cobertos primeiro (ids exatos): governanca_ti.contratacao_ti, governanca_ti.conceitos_governanca_ti, governanca_ti.gestao_servicos. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-governanca_ti-.",
    "orcamento_usd": 1.56,
    "prioridade": 5,
@@ -35520,14 +35874,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/autoria/governanca_ti.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T22:15:32",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-auditoria",
    "area": "auditoria",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:19:25",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -35539,11 +35902,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.922,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:12:09",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:19:25",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:19:25",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-auditoria-prod",
    "lote": "lote-0019",
    "materia": "auditoria",
+   "modo": "assinatura",
    "objetivo": "60 questões inéditas de auditoria. Tópicos MENOS cobertos primeiro (ids exatos): auditoria.conceitos_auditoria, auditoria.controles_internos_aud, auditoria.evidencias_papeis, auditoria.relatorios_opiniao, auditoria.planejamento_riscos. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-auditoria-.",
    "orcamento_usd": 1.56,
    "prioridade": 5,
@@ -35551,14 +35937,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/autoria/auditoria.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T22:19:25",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-adm_publica",
    "area": "adm_publica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:21:56",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -35570,11 +35965,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.922,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:15:32",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:21:56",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:21:56",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-adm_publica-prod",
    "lote": "lote-0019",
    "materia": "adm_publica",
+   "modo": "assinatura",
    "objetivo": "60 questões inéditas de adm_publica. Tópicos MENOS cobertos primeiro (ids exatos): adm_publica.governo_eletronico, adm_publica.accountability, adm_publica.modelos_gestao_publica, adm_publica.reforma_gerencial. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-adm_publica-.",
    "orcamento_usd": 1.56,
    "prioridade": 5,
@@ -35582,14 +36000,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/autoria/adm_publica.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T22:21:56",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-contabilidade_custos",
    "area": "contabilidade_custos",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:27:08",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -35601,11 +36028,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.922,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:19:14",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:27:08",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:27:08",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-contabilidade_custos-prod",
    "lote": "lote-0019",
    "materia": "contabilidade_custos",
+   "modo": "assinatura",
    "objetivo": "60 questões inéditas de contabilidade_custos. Tópicos MENOS cobertos primeiro (ids exatos): contabilidade_custos.custeio_abc_padrao, contabilidade_custos.classificacao_custos, contabilidade_custos.ponto_equilibrio, contabilidade_custos.custeio_absorcao_variavel. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-contabilidade_custos-.",
    "orcamento_usd": 1.56,
    "prioridade": 5,
@@ -35613,14 +36063,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/autoria/contabilidade_custos.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T22:27:08",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-ciencia_dados_ia",
    "area": "ciencia_dados_ia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:26:17",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -35632,11 +36091,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.922,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:19:26",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:26:17",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:26:17",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-ciencia_dados_ia-prod",
    "lote": "lote-0019",
    "materia": "ciencia_dados_ia",
+   "modo": "assinatura",
    "objetivo": "60 questões inéditas de ciencia_dados_ia. Tópicos MENOS cobertos primeiro (ids exatos): ciencia_dados_ia.etica_ia, ciencia_dados_ia.mineracao_dados, ciencia_dados_ia.aprendizado_maquina. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-ciencia_dados_ia-.",
    "orcamento_usd": 1.56,
    "prioridade": 5,
@@ -35644,14 +36126,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/autoria/ciencia_dados_ia.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T22:26:17",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-politicas_publicas",
    "area": "politicas_publicas",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:29:16",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -35663,11 +36154,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.922,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:21:56",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:29:16",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:29:16",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-politicas_publicas-prod",
    "lote": "lote-0019",
    "materia": "politicas_publicas",
+   "modo": "assinatura",
    "objetivo": "60 questões inéditas de politicas_publicas. Tópicos MENOS cobertos primeiro (ids exatos): politicas_publicas.atores_instrumentos, politicas_publicas.avaliacao_politicas, politicas_publicas.ciclo_politicas. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-politicas_publicas-.",
    "orcamento_usd": 1.56,
    "prioridade": 5,
@@ -35675,14 +36189,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/autoria/politicas_publicas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T22:29:16",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-gestao_pessoas",
    "area": "gestao_pessoas",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:32:28",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -35694,11 +36217,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.922,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:26:17",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:32:28",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:32:28",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-gestao_pessoas-prod",
    "lote": "lote-0019",
    "materia": "gestao_pessoas",
+   "modo": "assinatura",
    "objetivo": "60 questões inéditas de gestao_pessoas. Tópicos MENOS cobertos primeiro (ids exatos): gestao_pessoas.gp_estrategica, gestao_pessoas.avaliacao_desempenho, gestao_pessoas.comportamento_organizacional, gestao_pessoas.recrutamento_selecao, gestao_pessoas.treinamento_desenvolvimento. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-gestao_pessoas-.",
    "orcamento_usd": 1.56,
    "prioridade": 5,
@@ -35706,14 +36252,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/autoria/gestao_pessoas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T22:32:28",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-psicologia_educacao",
    "area": "psicologia_educacao",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:34:44",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -35725,11 +36280,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.922,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:27:09",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:34:44",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:34:44",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-psicologia_educacao-prod",
    "lote": "lote-0019",
    "materia": "psicologia_educacao",
+   "modo": "assinatura",
    "objetivo": "60 questões inéditas de psicologia_educacao. Tópicos MENOS cobertos primeiro (ids exatos): psicologia_educacao.desenvolvimento_humano, psicologia_educacao.aprendizagem_motivacao. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-psicologia_educacao-.",
    "orcamento_usd": 1.56,
    "prioridade": 5,
@@ -35737,14 +36315,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/autoria/psicologia_educacao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T22:34:44",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-didatica",
    "area": "didatica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:35:47",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -35756,11 +36343,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.922,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:29:16",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:35:47",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:35:47",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-didatica-prod",
    "lote": "lote-0019",
    "materia": "didatica",
+   "modo": "assinatura",
    "objetivo": "60 questões inéditas de didatica. Tópicos MENOS cobertos primeiro (ids exatos): didatica.metodos_estrategias, didatica.planejamento_ensino, didatica.relacao_professor_aluno. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-didatica-.",
    "orcamento_usd": 1.56,
    "prioridade": 5,
@@ -35768,14 +36378,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/autoria/didatica.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T22:35:47",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-arquivologia",
    "area": "arquivologia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:42:53",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -35787,11 +36406,34 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.922,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:32:34",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:42:53",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:42:53",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-arquivologia-prod",
    "lote": "lote-0019",
    "materia": "arquivologia",
+   "modo": "assinatura",
    "objetivo": "60 questões inéditas de arquivologia. Tópicos MENOS cobertos primeiro (ids exatos): arquivologia.preservacao_digital, arquivologia.classificacao_avaliacao, arquivologia.ciclo_vital, arquivologia.conceitos_arquivo. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-arquivologia-.",
    "orcamento_usd": 1.56,
    "prioridade": 5,
@@ -35799,14 +36441,24 @@
    "saidas": [
     "tool/content/batches/lote-0019/autoria/arquivologia.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T22:42:53",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": null,
    "area": null,
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:45:56",
+    "rc": 0,
+    "saida": ""
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -35834,8 +36486,15 @@
     "0019-arquivologia-prod"
    ],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:45:56",
+     "modo": "local",
+     "ok": true
+    }
+   ],
    "id": "0019-ingest",
    "lote": "lote-0019",
    "materia": null,
@@ -35844,14 +36503,18 @@
    "prioridade": 5,
    "qtd": 0,
    "saidas": [],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "ingest",
    "validacao": null
   },
   {
    "agente": null,
    "area": null,
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:46:07",
+    "rc": 0,
+    "saida": "dedupe: 0 duplicatas rejeitadas (nada foi apagado do acervo)\n"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -35865,8 +36528,15 @@
     "0019-ingest"
    ],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:46:07",
+     "modo": "local",
+     "ok": true
+    }
+   ],
    "id": "0019-dedupe",
    "lote": "lote-0019",
    "materia": null,
@@ -35875,14 +36545,18 @@
    "prioridade": 5,
    "qtd": 0,
    "saidas": [],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "dedupe",
    "validacao": null
   },
   {
    "agente": null,
    "area": null,
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:46:07",
+    "rc": 0,
+    "saida": "blind-export: {'adm_geral': 58, 'adm_publica': 59, 'arquivologia': 13, 'auditoria': 58, 'ciencia_dados_ia': 60, 'conhecimentos_bancarios': 60, 'contabilidade_custos': 60, 'didatica': 60, 'engenharia_software': 60, 'gestao_pessoas': 54, 'governanca_ti': 60, 'pedagogia': 60, 'politicas_publicas': 59, 'psicologia_educacao': 57, 'seguranca_informacao': 60}\n"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -35896,8 +36570,15 @@
     "0019-dedupe"
    ],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:46:07",
+     "modo": "local",
+     "ok": true
+    }
+   ],
    "id": "0019-blind",
    "lote": "lote-0019",
    "materia": null,
@@ -35906,14 +36587,17 @@
    "prioridade": 5,
    "qtd": 0,
    "saidas": [],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "blind_export",
    "validacao": null
   },
   {
    "agente": "valida-gabaritos",
    "area": "adm_geral",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:53:06",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -35929,11 +36613,54 @@
    "entradas": [
     "tool/content/batches/lote-0019/resolucao/adm_geral_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.127,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:46:28",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:49:32",
+     "evento": "solta",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:49:38",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:53:06",
+     "evento": "entregue",
+     "linhas": 58,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:49:32",
+     "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-29T22:49:32",
+      "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-29T22:53:06",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-adm_geral-cega",
    "lote": "lote-0019",
    "materia": "adm_geral",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 60 questões de adm_geral",
    "orcamento_usd": 1.08,
    "prioridade": 5,
@@ -35941,14 +36668,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/resolucao/adm_geral_0019c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 2,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T22:53:06",
+    "linhas": 58,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "seguranca_informacao",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:09:28",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -35964,11 +36700,34 @@
    "entradas": [
     "tool/content/batches/lote-0019/resolucao/seguranca_informacao_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.127,
+   "execucoes": [
+    {
+     "em": "2026-11-29T23:05:59",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:09:28",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T23:09:28",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-seguranca_informacao-cega",
    "lote": "lote-0019",
    "materia": "seguranca_informacao",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 60 questões de seguranca_informacao",
    "orcamento_usd": 1.08,
    "prioridade": 5,
@@ -35976,14 +36735,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/resolucao/seguranca_informacao_0019c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:09:28",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "engenharia_software",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:56:49",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -35999,11 +36767,54 @@
    "entradas": [
     "tool/content/batches/lote-0019/resolucao/engenharia_software_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.127,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:46:28",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:48:16",
+     "evento": "solta",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:53:06",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:56:49",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:48:16",
+     "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-29T22:48:16",
+      "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-29T22:56:49",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-engenharia_software-cega",
    "lote": "lote-0019",
    "materia": "engenharia_software",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 60 questões de engenharia_software",
    "orcamento_usd": 1.08,
    "prioridade": 5,
@@ -36011,14 +36822,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/resolucao/engenharia_software_0019c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 2,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T22:56:49",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "pedagogia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:59:43",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36034,11 +36854,34 @@
    "entradas": [
     "tool/content/batches/lote-0019/resolucao/pedagogia_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.127,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:56:49",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:59:43",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:59:43",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-pedagogia-cega",
    "lote": "lote-0019",
    "materia": "pedagogia",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 60 questões de pedagogia",
    "orcamento_usd": 1.08,
    "prioridade": 5,
@@ -36046,14 +36889,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/resolucao/pedagogia_0019c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T22:59:43",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "conhecimentos_bancarios",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:06:03",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36069,11 +36921,54 @@
    "entradas": [
     "tool/content/batches/lote-0019/resolucao/conhecimentos_bancarios_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.127,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:46:28",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:49:54",
+     "evento": "solta",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:00:31",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:06:03",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:49:54",
+     "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-29T22:49:54",
+      "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-29T23:06:03",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-conhecimentos_bancarios-cega",
    "lote": "lote-0019",
    "materia": "conhecimentos_bancarios",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 60 questões de conhecimentos_bancarios",
    "orcamento_usd": 1.08,
    "prioridade": 5,
@@ -36081,14 +36976,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/resolucao/conhecimentos_bancarios_0019c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 2,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:06:03",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "governanca_ti",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:59:18",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36104,11 +37008,34 @@
    "entradas": [
     "tool/content/batches/lote-0019/resolucao/governanca_ti_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.127,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:55:34",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:59:18",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:59:18",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-governanca_ti-cega",
    "lote": "lote-0019",
    "materia": "governanca_ti",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 60 questões de governanca_ti",
    "orcamento_usd": 1.08,
    "prioridade": 5,
@@ -36116,14 +37043,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/resolucao/governanca_ti_0019c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T22:59:18",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "auditoria",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:53:45",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36139,11 +37075,54 @@
    "entradas": [
     "tool/content/batches/lote-0019/resolucao/auditoria_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.127,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:46:28",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:49:54",
+     "evento": "solta",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:49:55",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:53:45",
+     "evento": "entregue",
+     "linhas": 58,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:49:54",
+     "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-29T22:49:54",
+      "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-29T22:53:45",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-auditoria-cega",
    "lote": "lote-0019",
    "materia": "auditoria",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 60 questões de auditoria",
    "orcamento_usd": 1.08,
    "prioridade": 5,
@@ -36151,14 +37130,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/resolucao/auditoria_0019c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 2,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T22:53:45",
+    "linhas": 58,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "adm_publica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:06:33",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36174,11 +37162,54 @@
    "entradas": [
     "tool/content/batches/lote-0019/resolucao/adm_publica_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.127,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:46:28",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:49:32",
+     "evento": "solta",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:02:35",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:06:33",
+     "evento": "entregue",
+     "linhas": 59,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:49:32",
+     "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-29T22:49:32",
+      "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-29T23:06:33",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-adm_publica-cega",
    "lote": "lote-0019",
    "materia": "adm_publica",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 60 questões de adm_publica",
    "orcamento_usd": 1.08,
    "prioridade": 5,
@@ -36186,14 +37217,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/resolucao/adm_publica_0019c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 2,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:06:33",
+    "linhas": 59,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "contabilidade_custos",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:52:23",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36209,11 +37249,54 @@
    "entradas": [
     "tool/content/batches/lote-0019/resolucao/contabilidade_custos_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.127,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:46:28",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:48:16",
+     "evento": "solta",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:48:26",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:52:23",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:48:16",
+     "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-29T22:48:16",
+      "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-29T22:52:23",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-contabilidade_custos-cega",
    "lote": "lote-0019",
    "materia": "contabilidade_custos",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 60 questões de contabilidade_custos",
    "orcamento_usd": 1.08,
    "prioridade": 5,
@@ -36221,14 +37304,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/resolucao/contabilidade_custos_0019c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 2,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T22:52:23",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "ciencia_dados_ia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:04:14",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36244,11 +37336,54 @@
    "entradas": [
     "tool/content/batches/lote-0019/resolucao/ciencia_dados_ia_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.127,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:46:28",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:49:54",
+     "evento": "solta",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:59:43",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:04:14",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:49:54",
+     "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-29T22:49:54",
+      "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-29T23:04:14",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-ciencia_dados_ia-cega",
    "lote": "lote-0019",
    "materia": "ciencia_dados_ia",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 60 questões de ciencia_dados_ia",
    "orcamento_usd": 1.08,
    "prioridade": 5,
@@ -36256,14 +37391,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/resolucao/ciencia_dados_ia_0019c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 2,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:04:14",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "politicas_publicas",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:00:31",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36279,11 +37423,34 @@
    "entradas": [
     "tool/content/batches/lote-0019/resolucao/politicas_publicas_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.127,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:57:12",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:00:31",
+     "evento": "entregue",
+     "linhas": 59,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T23:00:31",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-politicas_publicas-cega",
    "lote": "lote-0019",
    "materia": "politicas_publicas",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 60 questões de politicas_publicas",
    "orcamento_usd": 1.08,
    "prioridade": 5,
@@ -36291,14 +37458,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/resolucao/politicas_publicas_0019c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:00:31",
+    "linhas": 59,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "gestao_pessoas",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:57:12",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36314,11 +37490,34 @@
    "entradas": [
     "tool/content/batches/lote-0019/resolucao/gestao_pessoas_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.127,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:53:45",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:57:12",
+     "evento": "entregue",
+     "linhas": 54,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:57:12",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-gestao_pessoas-cega",
    "lote": "lote-0019",
    "materia": "gestao_pessoas",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 60 questões de gestao_pessoas",
    "orcamento_usd": 1.08,
    "prioridade": 5,
@@ -36326,14 +37525,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/resolucao/gestao_pessoas_0019c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T22:57:12",
+    "linhas": 54,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "psicologia_educacao",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:02:35",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36349,11 +37557,34 @@
    "entradas": [
     "tool/content/batches/lote-0019/resolucao/psicologia_educacao_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.127,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:59:18",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:02:35",
+     "evento": "entregue",
+     "linhas": 57,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T23:02:35",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-psicologia_educacao-cega",
    "lote": "lote-0019",
    "materia": "psicologia_educacao",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 60 questões de psicologia_educacao",
    "orcamento_usd": 1.08,
    "prioridade": 5,
@@ -36361,14 +37592,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/resolucao/psicologia_educacao_0019c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:02:35",
+    "linhas": 57,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "didatica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T22:55:34",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36384,11 +37624,54 @@
    "entradas": [
     "tool/content/batches/lote-0019/resolucao/didatica_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.127,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:46:28",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:48:16",
+     "evento": "solta",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:52:23",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:55:34",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:48:16",
+     "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-29T22:48:16",
+      "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-29T22:55:34",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-didatica-cega",
    "lote": "lote-0019",
    "materia": "didatica",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 60 questões de didatica",
    "orcamento_usd": 1.08,
    "prioridade": 5,
@@ -36396,14 +37679,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/resolucao/didatica_0019c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 2,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T22:55:34",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "arquivologia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:05:59",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36419,11 +37711,54 @@
    "entradas": [
     "tool/content/batches/lote-0019/resolucao/arquivologia_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.127,
+   "execucoes": [
+    {
+     "em": "2026-11-29T22:46:28",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:49:32",
+     "evento": "solta",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:04:15",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:05:59",
+     "evento": "entregue",
+     "linhas": 13,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:49:32",
+     "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)",
+     "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-29T22:49:32",
+      "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-29T23:05:59",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-arquivologia-cega",
    "lote": "lote-0019",
    "materia": "arquivologia",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 60 questões de arquivologia",
    "orcamento_usd": 1.08,
    "prioridade": 5,
@@ -36431,14 +37766,24 @@
    "saidas": [
     "tool/content/batches/lote-0019/resolucao/arquivologia_0019c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 2,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:05:59",
+    "linhas": 13,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": null,
    "area": null,
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:09:28",
+    "rc": 0,
+    "saida": ""
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36466,8 +37811,15 @@
     "0019-arquivologia-cega"
    ],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-11-29T23:09:28",
+     "modo": "local",
+     "ok": true
+    }
+   ],
    "id": "0019-ingres",
    "lote": "lote-0019",
    "materia": null,
@@ -36476,14 +37828,17 @@
    "prioridade": 5,
    "qtd": 0,
    "saidas": [],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "ingest_resolution",
    "validacao": null
   },
   {
    "agente": "revisor-pedagogico",
    "area": "adm_geral",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:15:02",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36500,11 +37855,34 @@
     "tool/content/batches/lote-0019/autoria/adm_geral.jsonl",
     "tool/content/batches/lote-0019/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.361,
+   "execucoes": [
+    {
+     "em": "2026-11-29T23:11:19",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:15:02",
+     "evento": "entregue",
+     "linhas": 57,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T23:15:02",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-adm_geral-rev",
    "lote": "lote-0019",
    "materia": "adm_geral",
+   "modo": "assinatura",
    "objetivo": "revisão independente de adm_geral",
    "orcamento_usd": 1.14,
    "prioridade": 5,
@@ -36512,14 +37890,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/revisao/adm_geral_0019r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:15:02",
+    "linhas": 57,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "seguranca_informacao",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:28:15",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36536,11 +37923,34 @@
     "tool/content/batches/lote-0019/autoria/seguranca_informacao.jsonl",
     "tool/content/batches/lote-0019/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.361,
+   "execucoes": [
+    {
+     "em": "2026-11-29T23:25:11",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:28:15",
+     "evento": "entregue",
+     "linhas": 57,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T23:28:15",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-seguranca_informacao-rev",
    "lote": "lote-0019",
    "materia": "seguranca_informacao",
+   "modo": "assinatura",
    "objetivo": "revisão independente de seguranca_informacao",
    "orcamento_usd": 1.14,
    "prioridade": 5,
@@ -36548,14 +37958,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/revisao/seguranca_informacao_0019r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:28:15",
+    "linhas": 57,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "engenharia_software",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:20:41",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36572,11 +37991,34 @@
     "tool/content/batches/lote-0019/autoria/engenharia_software.jsonl",
     "tool/content/batches/lote-0019/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.361,
+   "execucoes": [
+    {
+     "em": "2026-11-29T23:18:40",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:20:41",
+     "evento": "entregue",
+     "linhas": 58,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T23:20:41",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-engenharia_software-rev",
    "lote": "lote-0019",
    "materia": "engenharia_software",
+   "modo": "assinatura",
    "objetivo": "revisão independente de engenharia_software",
    "orcamento_usd": 1.14,
    "prioridade": 5,
@@ -36584,14 +38026,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/revisao/engenharia_software_0019r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:20:41",
+    "linhas": 58,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "pedagogia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:24:07",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36608,11 +38059,34 @@
     "tool/content/batches/lote-0019/autoria/pedagogia.jsonl",
     "tool/content/batches/lote-0019/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.361,
+   "execucoes": [
+    {
+     "em": "2026-11-29T23:20:42",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:24:07",
+     "evento": "entregue",
+     "linhas": 57,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T23:24:07",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-pedagogia-rev",
    "lote": "lote-0019",
    "materia": "pedagogia",
+   "modo": "assinatura",
    "objetivo": "revisão independente de pedagogia",
    "orcamento_usd": 1.14,
    "prioridade": 5,
@@ -36620,14 +38094,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/revisao/pedagogia_0019r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:24:07",
+    "linhas": 57,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "conhecimentos_bancarios",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:20:06",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36644,11 +38127,34 @@
     "tool/content/batches/lote-0019/autoria/conhecimentos_bancarios.jsonl",
     "tool/content/batches/lote-0019/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.361,
+   "execucoes": [
+    {
+     "em": "2026-11-29T23:15:02",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:20:06",
+     "evento": "entregue",
+     "linhas": 59,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T23:20:06",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-conhecimentos_bancarios-rev",
    "lote": "lote-0019",
    "materia": "conhecimentos_bancarios",
+   "modo": "assinatura",
    "objetivo": "revisão independente de conhecimentos_bancarios",
    "orcamento_usd": 1.14,
    "prioridade": 5,
@@ -36656,14 +38162,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/revisao/conhecimentos_bancarios_0019r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:20:06",
+    "linhas": 59,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "governanca_ti",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:23:37",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36680,11 +38195,34 @@
     "tool/content/batches/lote-0019/autoria/governanca_ti.jsonl",
     "tool/content/batches/lote-0019/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.361,
+   "execucoes": [
+    {
+     "em": "2026-11-29T23:20:06",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:23:37",
+     "evento": "entregue",
+     "linhas": 58,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T23:23:37",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-governanca_ti-rev",
    "lote": "lote-0019",
    "materia": "governanca_ti",
+   "modo": "assinatura",
    "objetivo": "revisão independente de governanca_ti",
    "orcamento_usd": 1.14,
    "prioridade": 5,
@@ -36692,14 +38230,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/revisao/governanca_ti_0019r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:23:37",
+    "linhas": 58,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "auditoria",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:14:12",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36716,11 +38263,34 @@
     "tool/content/batches/lote-0019/autoria/auditoria.jsonl",
     "tool/content/batches/lote-0019/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.361,
+   "execucoes": [
+    {
+     "em": "2026-11-29T23:11:19",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:14:12",
+     "evento": "entregue",
+     "linhas": 57,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T23:14:12",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-auditoria-rev",
    "lote": "lote-0019",
    "materia": "auditoria",
+   "modo": "assinatura",
    "objetivo": "revisão independente de auditoria",
    "orcamento_usd": 1.14,
    "prioridade": 5,
@@ -36728,14 +38298,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/revisao/auditoria_0019r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:14:12",
+    "linhas": 57,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "adm_publica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:15:29",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36752,11 +38331,34 @@
     "tool/content/batches/lote-0019/autoria/adm_publica.jsonl",
     "tool/content/batches/lote-0019/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.361,
+   "execucoes": [
+    {
+     "em": "2026-11-29T23:11:19",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:15:29",
+     "evento": "entregue",
+     "linhas": 58,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T23:15:29",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-adm_publica-rev",
    "lote": "lote-0019",
    "materia": "adm_publica",
+   "modo": "assinatura",
    "objetivo": "revisão independente de adm_publica",
    "orcamento_usd": 1.14,
    "prioridade": 5,
@@ -36764,14 +38366,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/revisao/adm_publica_0019r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:15:29",
+    "linhas": 58,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "contabilidade_custos",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:18:40",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36788,11 +38399,34 @@
     "tool/content/batches/lote-0019/autoria/contabilidade_custos.jsonl",
     "tool/content/batches/lote-0019/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.361,
+   "execucoes": [
+    {
+     "em": "2026-11-29T23:15:29",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:18:40",
+     "evento": "entregue",
+     "linhas": 58,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T23:18:40",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-contabilidade_custos-rev",
    "lote": "lote-0019",
    "materia": "contabilidade_custos",
+   "modo": "assinatura",
    "objetivo": "revisão independente de contabilidade_custos",
    "orcamento_usd": 1.14,
    "prioridade": 5,
@@ -36800,14 +38434,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/revisao/contabilidade_custos_0019r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:18:40",
+    "linhas": 58,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "ciencia_dados_ia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:17:13",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36824,11 +38467,34 @@
     "tool/content/batches/lote-0019/autoria/ciencia_dados_ia.jsonl",
     "tool/content/batches/lote-0019/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.361,
+   "execucoes": [
+    {
+     "em": "2026-11-29T23:14:12",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:17:13",
+     "evento": "entregue",
+     "linhas": 57,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T23:17:13",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-ciencia_dados_ia-rev",
    "lote": "lote-0019",
    "materia": "ciencia_dados_ia",
+   "modo": "assinatura",
    "objetivo": "revisão independente de ciencia_dados_ia",
    "orcamento_usd": 1.14,
    "prioridade": 5,
@@ -36836,14 +38502,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/revisao/ciencia_dados_ia_0019r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:17:13",
+    "linhas": 57,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "politicas_publicas",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:25:11",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36860,11 +38535,34 @@
     "tool/content/batches/lote-0019/autoria/politicas_publicas.jsonl",
     "tool/content/batches/lote-0019/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.361,
+   "execucoes": [
+    {
+     "em": "2026-11-29T23:21:47",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:25:11",
+     "evento": "entregue",
+     "linhas": 53,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T23:25:11",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-politicas_publicas-rev",
    "lote": "lote-0019",
    "materia": "politicas_publicas",
+   "modo": "assinatura",
    "objetivo": "revisão independente de politicas_publicas",
    "orcamento_usd": 1.14,
    "prioridade": 5,
@@ -36872,14 +38570,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/revisao/politicas_publicas_0019r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:25:11",
+    "linhas": 53,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "gestao_pessoas",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:21:47",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36896,11 +38603,34 @@
     "tool/content/batches/lote-0019/autoria/gestao_pessoas.jsonl",
     "tool/content/batches/lote-0019/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.361,
+   "execucoes": [
+    {
+     "em": "2026-11-29T23:19:35",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:21:47",
+     "evento": "entregue",
+     "linhas": 49,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T23:21:47",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-gestao_pessoas-rev",
    "lote": "lote-0019",
    "materia": "gestao_pessoas",
+   "modo": "assinatura",
    "objetivo": "revisão independente de gestao_pessoas",
    "orcamento_usd": 1.14,
    "prioridade": 5,
@@ -36908,14 +38638,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/revisao/gestao_pessoas_0019r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:21:47",
+    "linhas": 49,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "psicologia_educacao",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:26:28",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36932,11 +38671,34 @@
     "tool/content/batches/lote-0019/autoria/psicologia_educacao.jsonl",
     "tool/content/batches/lote-0019/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.361,
+   "execucoes": [
+    {
+     "em": "2026-11-29T23:23:38",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:26:28",
+     "evento": "entregue",
+     "linhas": 55,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T23:26:28",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-psicologia_educacao-rev",
    "lote": "lote-0019",
    "materia": "psicologia_educacao",
+   "modo": "assinatura",
    "objetivo": "revisão independente de psicologia_educacao",
    "orcamento_usd": 1.14,
    "prioridade": 5,
@@ -36944,14 +38706,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/revisao/psicologia_educacao_0019r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:26:28",
+    "linhas": 55,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "didatica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:19:35",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -36968,11 +38739,34 @@
     "tool/content/batches/lote-0019/autoria/didatica.jsonl",
     "tool/content/batches/lote-0019/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.361,
+   "execucoes": [
+    {
+     "em": "2026-11-29T23:17:13",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:19:35",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T23:19:35",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-didatica-rev",
    "lote": "lote-0019",
    "materia": "didatica",
+   "modo": "assinatura",
    "objetivo": "revisão independente de didatica",
    "orcamento_usd": 1.14,
    "prioridade": 5,
@@ -36980,14 +38774,23 @@
    "saidas": [
     "tool/content/batches/lote-0019/revisao/didatica_0019r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:19:35",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "arquivologia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:25:44",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -37004,11 +38807,34 @@
     "tool/content/batches/lote-0019/autoria/arquivologia.jsonl",
     "tool/content/batches/lote-0019/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.361,
+   "execucoes": [
+    {
+     "em": "2026-11-29T23:24:07",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T23:25:44",
+     "evento": "entregue",
+     "linhas": 13,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T23:25:44",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0019-arquivologia-rev",
    "lote": "lote-0019",
    "materia": "arquivologia",
+   "modo": "assinatura",
    "objetivo": "revisão independente de arquivologia",
    "orcamento_usd": 1.14,
    "prioridade": 5,
@@ -37016,14 +38842,24 @@
    "saidas": [
     "tool/content/batches/lote-0019/revisao/arquivologia_0019r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-29T23:25:44",
+    "linhas": 13,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": null,
    "area": null,
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:28:16",
+    "rc": 0,
+    "saida": "ingest-review: {'publicavel': 712, 'rejeitada': 91}\n"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -37051,8 +38887,15 @@
     "0019-arquivologia-rev"
    ],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-11-29T23:28:16",
+     "modo": "local",
+     "ok": true
+    }
+   ],
    "id": "0019-ingrev",
    "lote": "lote-0019",
    "materia": null,
@@ -37061,14 +38904,18 @@
    "prioridade": 5,
    "qtd": 0,
    "saidas": [],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "ingest_review",
    "validacao": null
   },
   {
    "agente": null,
    "area": null,
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-29T23:28:16",
+    "rc": 0,
+    "saida": "report: docs/content/COBERTURA.md\n"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -37082,8 +38929,15 @@
     "0019-ingrev"
    ],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-11-29T23:28:16",
+     "modo": "local",
+     "ok": true
+    }
+   ],
    "id": "0019-rel",
    "lote": "lote-0019",
    "materia": null,
@@ -37092,7 +38946,7 @@
    "prioridade": 5,
    "qtd": 0,
    "saidas": [],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "relatorio",
    "validacao": null
   }
