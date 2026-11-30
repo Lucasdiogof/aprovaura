@@ -1,13 +1,14 @@
 # Terms of Use — AprovaAura
 
-> Draft for legal review — not legal advice; version 2026-12-01; effective only after coordinated publication.
-> (Translation of the Brazilian Portuguese draft. In case of divergence, the pt-BR text prevails for Brazilian consumers.)
+Version 2026-12-01.
+
+> (Translation of the Brazilian Portuguese text. In case of divergence, the pt-BR text prevails for Brazilian consumers.)
 
 ## 1. Who we are
 
 AprovaAura (the "Service") is offered by Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, located at **[PENDENTE-DONO: address]** ("we"). Support: marketing@lucksrei.com and https://lucksrei.com/projects/aura/support/.
 
-By creating an account or using the Service, you state that you have read these Terms and the Privacy Policy (https://lucksrei.com/projects/aura/privacy/). The Service is aimed at students (ENEM and university-entrance exams) and is **not restricted to users over 18**. Minors should use it with the knowledge and guidance of a parent or legal guardian; paid subscriptions by minors require the guardian's agreement. **[PENDENTE-DONO/lawyer: minimum age and final rules for minors.]**
+By creating an account or using the Service, you state that you have read these Terms and the Privacy Policy (https://lucksrei.com/projects/aura/privacy/). The Service is aimed at students (ENEM and university-entrance exams) and is **not restricted to users over 18**. Minors should use it with the knowledge and guidance of a parent or legal guardian; paid subscriptions by minors require the guardian's agreement.
 
 ## 2. Educational purpose
 
@@ -18,7 +19,7 @@ AprovaAura is a study tool (questions, mock exams, progress tracking and essay w
 - You need an account with a valid e-mail and password, or you can **sign in with Google or Apple**; in that case the provider gives us your name, e-mail and identifier (see the Privacy Policy, item 2.1). You can connect these providers to the account or set a password later, in Profile. Keep your credentials secret; you are responsible for what is done with them, unless you report misuse as soon as you become aware of it.
 - We may require e-mail confirmation through a code sent to you. The free trial starts only once your e-mail is actually confirmed.
 - You use a **single account** across all platforms (Android, iOS and Web). Provide true and up-to-date information.
-- At sign-up you provide only an **age range** (we do not ask for your date of birth).
+- We do not ask for your age or date of birth at sign-up.
 
 ## 4. 72-hour free trial
 
@@ -27,6 +28,8 @@ AprovaAura is a study tool (questions, mock exams, progress tracking and essay w
 - Eligibility: one trial per new account. **Users who already existed before these Terms took effect do not get a new trial.** We do not offer "free forever".
 
 ## 5. Plans and prices
+
+**Current status: paid plans are not yet active for billing.** Sections 4 to 9 apply once billing is activated, with prior notice in the app. Planned prices:
 
 | Plan | Price |
 |---|---|

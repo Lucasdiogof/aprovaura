@@ -12,10 +12,13 @@ DOCS = {"privacy": "POLITICA_DE_PRIVACIDADE", "terms": "TERMOS_DE_USO"}
 LANGS = {"pt-BR": "pt-BR", "en": "en", "es": "es"}
 PEND = re.compile(r"\[(PENDENTE[^\]]*|DECISÃO DO DONO[^\]]*)\]")
 
+ADDRESS = None  # --address "..." substitui o marcador de endereço (único dado cadastral que só o dono fornece)
+ADDR = re.compile(r"\*\*\[PENDENTE-DONO: (endereço|address|dirección)\]\*\*")
+
 def render(md_text):
     body = md_text.split("\n", 1)[1]                       # tira o H1 (a página tem o próprio)
     html = markdown.markdown(body, extensions=["tables"])
-    html = re.sub(r"(?<![\"'>=])(https://lucksrei\.com[^\s<)\"]*)", r'<a href="\1">\1</a>', html)
+    html = re.sub(r"(?<![\"'>=])(https://lucksrei\.com[^\s<)\"]*[^\s<)\".,;])", r'<a href="\1">\1</a>', html)
     html = PEND.sub(lambda m: '<span class="pend">[' + m.group(1) + "]</span>", html)
     return html
 
@@ -25,6 +28,7 @@ def build(page, check):
     pend = 0
     for lang in LANGS:
         md = open(os.path.join(LEGAL, f"{DOCS[page]}.{lang}.md"), encoding="utf-8").read()
+        if ADDRESS: md = ADDR.sub(ADDRESS, md)
         pend += len(PEND.findall(md))
         html = render(md)
         # bloco do idioma: do <p class="legal-draft"> até o fecho da seção
@@ -37,9 +41,13 @@ def build(page, check):
 
 if __name__ == "__main__":
     check = "--check" in sys.argv
+    if "--address" in sys.argv: ADDRESS = sys.argv[sys.argv.index("--address") + 1]
     total = 0
     for p in DOCS:
         n = build(p, check); total += n
         print(f"{p}: {n} marcadores pendentes (soma dos 3 idiomas)")
     if check and total:
         sys.exit("BLOQUEADO: há marcadores [PENDENTE-...] — não publicar")
+    import glob
+    left = [f for f in glob.glob(os.path.join(SITE, "**", "index.html"), recursive=True) if "PENDENTE" in open(f, encoding="utf-8").read()]
+    if check and left: sys.exit("BLOQUEADO: PENDENTE em " + ", ".join(left))

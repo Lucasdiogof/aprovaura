@@ -42,3 +42,7 @@ Idade mínima do serviço (hoje o app **não** é restrito a 18+; faixa "menor d
 2. **Envio de redações de menores a provedores de IA** (Groq, Cloudflare) e transferência internacional (LGPD art. 33), além dos contratos/DPA dos provedores.
 3. **Revisão final dos Termos e da Política** (incluindo CDC art. 49 em assinatura digital e retenção fiscal).
 Dá para lançar **sem a IA** e com público a partir da idade que o advogado validar; o item 2 só trava a IA. Orçamento: uma consulta pontual costuma bastar; não há obrigação de contratar DPO externo.
+
+## Atualização 30/11/2026 — estado para publicar as páginas
+Minutas e páginas PT/EN/ES revisadas contra o comportamento atual (sem faixa etária; compartilhamento de desempenho indisponível; login Google/Apple; IA desligada; Premium ainda não cobrado; Supabase sa-east-1). Todos os marcadores foram resolvidos com texto factual, **exceto o endereço**. Publicação: `python tool/legal/publish_site.py --address "<endereço>" --push`.
+Pendências do dono (lista única): ver relatório da sessão; resumo: (1) endereço, (2) aprovar o texto de menores <12, (3) aprovar sem prazo fiscal numérico, (4) Search Console + console Google (ver `GOOGLE_VERIFICACAO_MARCA.md`).

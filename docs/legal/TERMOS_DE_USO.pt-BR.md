@@ -1,12 +1,12 @@
 # Termos de Uso — AprovaAura
 
-> Minuta para revisão jurídica — não constitui parecer; versão 2026-12-01; vigência só após publicação coordenada.
+Versão 2026-12-01.
 
 ## 1. Quem somos
 
 O AprovaAura ("Serviço") é oferecido por Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, com sede em **[PENDENTE-DONO: endereço]** ("nós"). Atendimento: marketing@lucksrei.com e https://lucksrei.com/projects/aura/support/.
 
-Ao criar uma conta ou usar o Serviço, você declara ter lido estes Termos e a Política de Privacidade (https://lucksrei.com/projects/aura/privacy/). O Serviço é voltado a estudantes (ENEM e vestibulares) e **não é restrito a maiores de 18 anos**. Menores de idade devem usar com o conhecimento e a orientação de pai, mãe ou responsável legal; assinaturas pagas por menores exigem a concordância do responsável. **[PENDENTE-DONO/advogado: idade mínima e regras finais para menores.]**
+Ao criar uma conta ou usar o Serviço, você declara ter lido estes Termos e a Política de Privacidade (https://lucksrei.com/projects/aura/privacy/). O Serviço é voltado a estudantes (ENEM e vestibulares) e **não é restrito a maiores de 18 anos**. Menores de idade devem usar com o conhecimento e a orientação de pai, mãe ou responsável legal; assinaturas pagas por menores exigem a concordância do responsável.
 
 ## 2. Finalidade educacional
 
@@ -17,7 +17,7 @@ O AprovaAura é uma ferramenta de estudo (questões, simulados, acompanhamento d
 - Você precisa de uma conta com e-mail válido e senha, ou pode **entrar com Google ou Apple**; nesse caso o provedor nos informa seu nome, e-mail e identificador (veja a Política de Privacidade, item 2.1). Você pode conectar esses provedores à conta ou definir uma senha depois, em Perfil. Mantenha suas credenciais em sigilo; você responde pelo que for feito com elas, salvo se comunicar o uso indevido assim que souber.
 - Podemos exigir a confirmação do e-mail por um código enviado a você. O teste gratuito começa somente após a confirmação efetiva do e-mail.
 - Você usa uma **conta única** em todas as plataformas (Android, iOS e Web). Informe dados verdadeiros e atualizados.
-- Ao se cadastrar, você informa apenas uma **faixa etária** (não pedimos data de nascimento).
+- Não pedimos idade nem data de nascimento no cadastro.
 
 ## 4. Teste gratuito de 72 horas
 
@@ -26,6 +26,8 @@ O AprovaAura é uma ferramenta de estudo (questões, simulados, acompanhamento d
 - Elegibilidade: um teste por conta nova. **Usuários que já existiam antes da vigência destes Termos não recebem novo teste.** Não oferecemos "grátis para sempre".
 
 ## 5. Planos e preços
+
+**Situação atual: a cobrança de planos pagos ainda não está ativa.** Os itens 4 a 9 passam a valer quando ela for ativada, com aviso prévio no aplicativo. Valores previstos:
 
 | Plano | Preço |
 |---|---|

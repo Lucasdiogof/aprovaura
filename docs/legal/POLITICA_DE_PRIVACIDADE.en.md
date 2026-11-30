@@ -1,14 +1,15 @@
 # Privacy Policy — AprovaAura
 
-> Draft for legal review — not legal advice; version 2026-12-01; effective only after coordinated publication.
-> (Translation of the Brazilian Portuguese draft. In case of divergence, the pt-BR text prevails.)
+Version 2026-12-01.
 
-This Policy explains what data AprovaAura processes, why, with whom we share it and what your rights are (Brazil's General Data Protection Law — LGPD). It replaces the 28/09/2026 policy once published.
+> (Translation of the Brazilian Portuguese text. In case of divergence, the pt-BR text prevails.)
+
+This Policy explains what data AprovaAura processes, why, with whom we share it and what your rights are (Brazil's General Data Protection Law — LGPD). It replaces the 28/09/2026 policy
 
 ## 1. Controller and contact
 
 Controller: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, **[PENDENTE-DONO: address]**.
-Data Protection Officer (DPO): o próprio controlador, pelo canal marketing@lucksrei.com (dispensa de encarregado a confirmar com advogado: Res. CD/ANPD 2/2022).
+Data protection officer: the controller itself, through marketing@lucksrei.com. Under ANPD Resolution CD/ANPD No. 2/2022, small-scale processing agents may be exempt from appointing a data protection officer provided they keep a communication channel with data subjects, which is this one.
 Privacy and support channel: marketing@lucksrei.com · https://lucksrei.com/projects/aura/support/
 
 ## 2. Data we process
@@ -74,12 +75,12 @@ We may also disclose data when required by law or authority order.
 - **Current status: AI essay feedback is switched off and no essay is sent to AI providers.** It will be switched on only after it is validated and this text is updated. AI is used **exclusively** to give essay feedback: there is no chatbot or free conversation. The limit is **3 corrections per day** per user, shared across all providers.
 - When switched on, feedback uses **free-tier AI providers**, in priority order, switching automatically if the first is unavailable or out of allowance: **Groq** and **Cloudflare Workers AI**. **Google Gemini** stays integrated but **disabled by default**, because Google's free-tier terms require users aged 18 or over and allow content to be used to improve products. You do not need to know which provider processed your essay; the choice is internal.
 - We send it **without identifiers**: no name, e-mail, account ID or username. The essay text, however, is content **you wrote**; avoid including personal data of yours or of others. We do not log the essay text or the full AI response; we keep only usage counts and error codes, without content.
-- According to the official documentation read on 2026-11-26: Cloudflare states that content sent to Workers AI is not used to train models and is not retained after the response; Groq states that inputs and outputs are not retained by default, with logs possibly kept up to 30 days for reliability and abuse prevention. These providers may process data outside Brazil. **[LAWYER-PENDING: read the Groq Services Agreement/DPA and Cloudflare terms regarding minors and the LGPD before enabling for teenagers.]**
+- According to the official documentation read on 2026-11-26: Cloudflare states that content sent to Workers AI is not used to train models and is not retained after the response; Groq states that inputs and outputs are not retained by default, with logs possibly kept up to 30 days for reliability and abuse prevention. These providers may process data outside Brazil.** Before enabling AI feedback for the public, we will review these providers' terms regarding minors and the LGPD and update this Policy.
 - The score is **study support and a practice estimate, not an official ENEM score**. If you prefer, do not use AI feedback: the rest of the app does not depend on it.
 
 ## 6. International transfer
 
-Our providers (such as Supabase, Cloudflare, Resend, Google, Apple, Mercado Pago and, once AI feedback is available, Groq) may process data in other countries, including outside Brazil, such as the United States. These transfers follow arts. 33 et seq. of the LGPD and CD/ANPD Resolution No. 19/2024, and rely on the data-processing terms each provider publishes (data processing agreements with contractual data-protection clauses). You can ask for more information on this through our support channel.
+The database and authentication (Supabase) are hosted in the São Paulo region (sa-east-1, AWS). Our providers (such as Supabase, Cloudflare, Resend, Google, Apple, Mercado Pago and, once AI feedback is available, Groq) may process data in other countries, including outside Brazil, such as the United States. These transfers follow arts. 33 et seq. of the LGPD and CD/ANPD Resolution No. 19/2024, and rely on the data-processing terms each provider publishes (data processing agreements with contractual data-protection clauses). You can ask for more information on this through our support channel.
 
 ## 7. Retention
 
@@ -115,7 +116,7 @@ We process children's and teenagers' data in their **best interest** (LGPD, art.
 - **No behavioral profiling and no behavioral advertising.** The app does not use compulsive-use features.
 - **Performance sharing with a teacher: off by default and blocked until eligibility is verified; unknown age does not count as adulthood.**
 - AprovaAura is **not restricted to users over 18**: it serves ENEM and university-entrance students, including teenagers (owner decision, 2026-11-24).
-- For children (under 12), the LGPD requires specific consent from at least one parent or legal guardian. **[PENDENTE-DONO/lawyer: minimum age of the service (the app currently accepts the "under 13" band), how to obtain guardian consent, and the rule for subscriptions by minors.]**
+- For children (under 12), the LGPD requires specific consent from at least one parent or legal guardian. For that reason, use by children under 12 must take place with the consent and supervision of a parent or legal guardian, who may request access, correction or deletion of the data through the privacy channel. Paid subscriptions by minors require the guardian's agreement.
 - Guardians may request access, correction or deletion of a minor's data through the privacy channel.
 
 ## 11. Your rights

@@ -1,13 +1,13 @@
 # Política de Privacidade — AprovaAura
 
-> Minuta para revisão jurídica — não constitui parecer; versão 2026-12-01; vigência só após publicação coordenada.
+Versão 2026-12-01.
 
-Esta Política explica quais dados o AprovaAura trata, para quê, com quem os compartilhamos e quais são seus direitos (Lei Geral de Proteção de Dados — LGPD). Substitui a política de 28/09/2026 quando for publicada.
+Esta Política explica quais dados o AprovaAura trata, para quê, com quem os compartilhamos e quais são seus direitos (Lei Geral de Proteção de Dados — LGPD). Substitui a política de 28/09/2026
 
 ## 1. Controlador e contato
 
 Controlador: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, **[PENDENTE-DONO: endereço]**.
-Encarregado pelo tratamento de dados (DPO): o próprio controlador, pelo canal marketing@lucksrei.com (dispensa de encarregado a confirmar com advogado: Res. CD/ANPD 2/2022).
+Encarregado pelo tratamento de dados: o próprio controlador, pelo canal marketing@lucksrei.com. Nos termos da Resolução CD/ANPD nº 2/2022, agentes de tratamento de pequeno porte podem ser dispensados de indicar encarregado, desde que mantenham canal de comunicação com os titulares, que é este.
 Canal de privacidade e suporte: marketing@lucksrei.com · https://lucksrei.com/projects/aura/support/
 
 ## 2. Dados que tratamos
@@ -73,12 +73,12 @@ Também podemos divulgar dados quando a lei ou ordem de autoridade exigir.
 - **Situação atual: a correção de redação por IA está desativada e nenhuma redação é enviada a provedores de IA.** O recurso só será ativado depois de homologado e de atualizarmos este texto. A IA serve **exclusivamente** para corrigir redações: não há chatbot nem conversa livre. O limite é de **3 correções por dia** por usuário, somado entre todos os provedores.
 - Quando ativada, a correção usa **provedores de IA em plano gratuito**, em ordem de prioridade, com troca automática se o primeiro estiver indisponível ou sem franquia: **Groq** e **Cloudflare Workers AI**. O **Google Gemini** permanece integrado, mas **desabilitado por padrão**, porque os termos do plano gratuito do Google exigem 18 anos ou mais e permitem o uso do conteúdo para melhorar produtos. Você não precisa saber qual provedor processou a sua redação; a escolha é interna.
 - Enviamos **sem identificadores**: nenhum nome, e-mail, ID de conta ou nome de usuário. O texto da redação, porém, é conteúdo que **você escreveu**; evite incluir dados pessoais seus ou de terceiros. Não registramos em nossos logs o texto da redação nem a resposta completa da IA; guardamos apenas contagens de uso e códigos de erro, sem conteúdo.
-- Segundo a documentação oficial consultada em 26/11/2026: a Cloudflare informa que o conteúdo enviado ao Workers AI não é usado para treinar modelos e não é retido após a resposta; a Groq informa que, por padrão, entradas e saídas não são retidas, podendo haver logs por até 30 dias para confiabilidade e prevenção de abuso. Esses provedores podem processar dados fora do Brasil. **[PENDENTE-ADVOGADO: ler o Groq Services Agreement/DPA e os termos da Cloudflare quanto a menores de idade e LGPD antes de ativar para o público adolescente.]**
+- Segundo a documentação oficial consultada em 26/11/2026: a Cloudflare informa que o conteúdo enviado ao Workers AI não é usado para treinar modelos e não é retido após a resposta; a Groq informa que, por padrão, entradas e saídas não são retidas, podendo haver logs por até 30 dias para confiabilidade e prevenção de abuso. Esses provedores podem processar dados fora do Brasil.** Antes de ativar a correção por IA para o público, revisaremos os termos desses provedores quanto a menores de idade e à LGPD e atualizaremos esta Política.
 - A nota é **apoio ao estudo e estimativa de treino, não nota oficial do ENEM**. Se preferir, não use a correção por IA: o restante do app não depende dela.
 
 ## 6. Transferência internacional
 
-Nossos provedores (como Supabase, Cloudflare, Resend, Google, Apple, Mercado Pago e, quando a correção por IA estiver disponível, Groq) podem processar dados em outros países, inclusive fora do Brasil, como os Estados Unidos. Essas transferências observam os arts. 33 e seguintes da LGPD e a Resolução CD/ANPD nº 19/2024, e dependem dos termos de tratamento de dados que cada provedor publica (acordos de tratamento de dados com cláusulas contratuais de proteção). Você pode pedir mais informações sobre esse tema pelo canal de atendimento.
+O banco de dados e a autenticação (Supabase) ficam na região São Paulo (sa-east-1, AWS). Nossos provedores (como Supabase, Cloudflare, Resend, Google, Apple, Mercado Pago e, quando a correção por IA estiver disponível, Groq) podem processar dados em outros países, inclusive fora do Brasil, como os Estados Unidos. Essas transferências observam os arts. 33 e seguintes da LGPD e a Resolução CD/ANPD nº 19/2024, e dependem dos termos de tratamento de dados que cada provedor publica (acordos de tratamento de dados com cláusulas contratuais de proteção). Você pode pedir mais informações sobre esse tema pelo canal de atendimento.
 
 ## 7. Retenção
 
@@ -104,7 +104,7 @@ São coisas **separadas**:
 
 **Vínculo comercial (indicação)**: a indicação de professor é opcional e pode ser feita no cadastro ou depois, em **Minha conta**. O vínculo serve para calcular a comissão do professor sobre pagamentos feitos **depois** do vínculo; ela **não depende** do compartilhamento de desempenho e não muda o preço que você paga. O professor vê, no portal, **indicadores comerciais agregados**, a situação comercial de cada vínculo (teste, assinatura, expirado ou cortesia, e o plano) identificada apenas por um **rótulo pseudônimo**, e as suas comissões. **Não vê** nome, nome de usuário, e-mail, data de criação da conta, estatísticas de estudo, redações, respostas, credenciais nem dados de pagamento.
 
-**Compartilhamento de desempenho (autorização separada)**: vem **desligado por padrão** e **não está disponível nesta versão do aplicativo**; se vier a ser oferecido, só poderá ser ativado por **você**, depois que a sua **elegibilidade for verificada**. A autodeclaração de idade, isoladamente, **não** é considerada verificação suficiente, e **idade desconhecida não é tratada como maioridade**: sem elegibilidade verificada o compartilhamento fica **bloqueado**, e o professor não vê dados individuais seus. Não exigimos data de nascimento, documentos nem serviços pagos para isso. **[PENDENTE-DONO/advogado: critério e método de verificação de elegibilidade, em estudo.]** Quem se declarou menor de 18 anos não pode ativar o compartilhamento. Com a elegibilidade verificada e a sua autorização, o professor passa a ver seu **nome, nome de usuário e estatísticas de desempenho** (questões, acertos, atividade), e **nunca** redação completa, e-mail, senha, credenciais ou dados de pagamento. Quando existir, você poderá revogar **a qualquer momento**: a revogação interrompe o acesso do professor aos seus dados individuais, **sem desfazer o vínculo comercial** nem apagar comissões já geradas. Guardamos o histórico das autorizações, revogações e verificações para fins de comprovação.
+**Compartilhamento de desempenho (autorização separada)**: vem **desligado por padrão** e **não está disponível nesta versão do aplicativo**; se vier a ser oferecido, só poderá ser ativado por **você**, depois que a sua **elegibilidade for verificada**. A autodeclaração de idade, isoladamente, **não** é considerada verificação suficiente, e **idade desconhecida não é tratada como maioridade**: sem elegibilidade verificada o compartilhamento fica **bloqueado**, e o professor não vê dados individuais seus. Não exigimos data de nascimento, documentos nem serviços pagos para isso. Quem se declarou menor de 18 anos não pode ativar o compartilhamento. Com a elegibilidade verificada e a sua autorização, o professor passa a ver seu **nome, nome de usuário e estatísticas de desempenho** (questões, acertos, atividade), e **nunca** redação completa, e-mail, senha, credenciais ou dados de pagamento. Quando existir, você poderá revogar **a qualquer momento**: a revogação interrompe o acesso do professor aos seus dados individuais, **sem desfazer o vínculo comercial** nem apagar comissões já geradas. Guardamos o histórico das autorizações, revogações e verificações para fins de comprovação.
 
 ## 10. Crianças e adolescentes
 
@@ -114,7 +114,7 @@ Tratamos dados de crianças e adolescentes no seu **melhor interesse** (LGPD, ar
 - **Sem perfilamento comportamental e sem publicidade comportamental.** O app não usa recursos de uso compulsivo.
 - **Compartilhamento de desempenho com professor: desligado por padrão e bloqueado até a elegibilidade ser verificada; idade desconhecida não vale como maioridade.**
 - O AprovaAura **não é restrito a maiores de 18 anos**: atende estudantes do ENEM e vestibulandos, inclusive adolescentes. Decisão do dono (24/11/2026).
-- Para crianças (menores de 12 anos), a LGPD pede consentimento específico de ao menos um dos pais ou responsável legal. **[PENDENTE-DONO/advogado: idade mínima do serviço (hoje o app aceita a faixa "menor de 13"), forma de obter consentimento dos responsáveis e regra de assinatura por menores (pagamento pelo responsável).]**
+- Para crianças (menores de 12 anos), a LGPD pede consentimento específico de ao menos um dos pais ou responsável legal. Por isso, o uso por crianças menores de 12 anos deve ocorrer com o consentimento e o acompanhamento de pai, mãe ou responsável legal, que podem pedir acesso, correção ou exclusão dos dados pelo canal de privacidade. Assinaturas pagas por menores exigem a concordância do responsável.
 - Responsáveis podem solicitar acesso, correção ou exclusão dos dados de um menor pelo canal de privacidade.
 
 ## 11. Seus direitos

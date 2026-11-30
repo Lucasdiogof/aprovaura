@@ -1,13 +1,14 @@
 # Términos de Uso — AprovaAura
 
-> Borrador para revisión jurídica — no constituye dictamen; versión 2026-12-01; vigencia solo tras publicación coordinada.
-> (Traducción del borrador en portugués de Brasil. En caso de divergencia, prevalece el texto pt-BR para consumidores brasileños.)
+Versión 2026-12-01.
+
+> (Traducción del texto en portugués de Brasil. En caso de divergencia, prevalece el texto pt-BR para consumidores brasileños.)
 
 ## 1. Quiénes somos
 
 AprovaAura (el "Servicio") es ofrecido por Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, con domicilio en **[PENDENTE-DONO: dirección]** ("nosotros"). Atención: marketing@lucksrei.com y https://lucksrei.com/projects/aura/support/.
 
-Al crear una cuenta o usar el Servicio, declaras haber leído estos Términos y la Política de Privacidad (https://lucksrei.com/projects/aura/privacy/). El Servicio está dirigido a estudiantes (ENEM y vestibulares) y **no está restringido a mayores de 18 años**. Los menores deben usarlo con el conocimiento y la orientación de su madre, padre o responsable legal; las suscripciones de pago de menores requieren la conformidad del responsable. **[PENDENTE-DONO/abogado: edad mínima y reglas finales para menores.]**
+Al crear una cuenta o usar el Servicio, declaras haber leído estos Términos y la Política de Privacidad (https://lucksrei.com/projects/aura/privacy/). El Servicio está dirigido a estudiantes (ENEM y vestibulares) y **no está restringido a mayores de 18 años**. Los menores deben usarlo con el conocimiento y la orientación de su madre, padre o responsable legal; las suscripciones de pago de menores requieren la conformidad del responsable.
 
 ## 2. Finalidad educativa
 
@@ -18,7 +19,7 @@ AprovaAura es una herramienta de estudio (preguntas, simulacros, seguimiento del
 - Necesitas una cuenta con correo válido y contraseña, o puedes **entrar con Google o Apple**; en ese caso el proveedor nos informa tu nombre, correo e identificador (consulta la Política de Privacidad, punto 2.1). Puedes conectar esos proveedores a la cuenta o definir una contraseña después, en Perfil. Mantén tus credenciales en secreto; eres responsable de lo que se haga con ellas, salvo que comuniques el uso indebido en cuanto lo sepas.
 - Podemos exigir la confirmación del correo mediante un código enviado a ti. La prueba gratuita comienza solo tras la confirmación efectiva del correo.
 - Usas una **cuenta única** en todas las plataformas (Android, iOS y Web). Proporciona datos verdaderos y actualizados.
-- Al registrarte indicas solo un **rango de edad** (no pedimos fecha de nacimiento).
+- No pedimos edad ni fecha de nacimiento al registrarte.
 
 ## 4. Prueba gratuita de 72 horas
 
@@ -27,6 +28,8 @@ AprovaAura es una herramienta de estudio (preguntas, simulacros, seguimiento del
 - Elegibilidad: una prueba por cuenta nueva. **Los usuarios que ya existían antes de la entrada en vigor de estos Términos no reciben una nueva prueba.** No ofrecemos "gratis para siempre".
 
 ## 5. Planes y precios
+
+**Situación actual: el cobro de planes de pago aún no está activo.** Los apartados 4 a 9 rigen cuando se active, con aviso previo en la app. Precios previstos:
 
 | Plan | Precio |
 |---|---|

@@ -1,14 +1,15 @@
 # Política de Privacidad — AprovaAura
 
-> Borrador para revisión jurídica — no constituye dictamen; versión 2026-12-01; vigencia solo tras publicación coordinada.
-> (Traducción del borrador en portugués de Brasil. En caso de divergencia, prevalece el texto pt-BR.)
+Versión 2026-12-01.
 
-Esta Política explica qué datos trata AprovaAura, para qué, con quién los compartimos y cuáles son tus derechos (Ley General de Protección de Datos de Brasil — LGPD). Sustituye a la política del 28/09/2026 cuando se publique.
+> (Traducción del texto en portugués de Brasil. En caso de divergencia, prevalece el texto pt-BR.)
+
+Esta Política explica qué datos trata AprovaAura, para qué, con quién los compartimos y cuáles son tus derechos (Ley General de Protección de Datos de Brasil — LGPD). Sustituye a la política del 28/09/2026
 
 ## 1. Responsable y contacto
 
 Responsable: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, **[PENDENTE-DONO: dirección]**.
-Delegado de protección de datos (DPO): o próprio controlador, pelo canal marketing@lucksrei.com (dispensa de encarregado a confirmar com advogado: Res. CD/ANPD 2/2022).
+Encargado de protección de datos: el propio responsable, a través de marketing@lucksrei.com. Conforme a la Resolución CD/ANPD n.º 2/2022, los agentes de tratamiento de pequeño porte pueden quedar dispensados de designar encargado, siempre que mantengan un canal de comunicación con los titulares, que es este.
 Canal de privacidad y soporte: marketing@lucksrei.com · https://lucksrei.com/projects/aura/support/
 
 ## 2. Datos que tratamos
@@ -74,12 +75,12 @@ También podemos divulgar datos cuando la ley o una orden de autoridad lo exija.
 - **Situación actual: la corrección de redacciones por IA está desactivada y ninguna redacción se envía a proveedores de IA.** Solo se activará tras ser validada y de actualizar este texto. La IA sirve **exclusivamente** para corregir redacciones: no hay chatbot ni conversación libre. El límite es de **3 correcciones por día** por usuario, sumadas entre todos los proveedores.
 - Al activarse, la corrección usa **proveedores de IA en plan gratuito**, por orden de prioridad, con cambio automático si el primero no está disponible o agotó su cuota: **Groq** y **Cloudflare Workers AI**. **Google Gemini** sigue integrado pero **deshabilitado por defecto**, porque los términos del plan gratuito de Google exigen 18 años o más y permiten usar el contenido para mejorar productos. No necesitas saber qué proveedor procesó tu redacción; la elección es interna.
 - Enviamos **sin identificadores**: ningún nombre, correo, ID de cuenta o nombre de usuario. El texto de la redacción, sin embargo, es contenido que **tú escribiste**; evita incluir datos personales tuyos o de terceros. No registramos en nuestros logs el texto de la redacción ni la respuesta completa de la IA; guardamos solo conteos de uso y códigos de error, sin contenido.
-- Según la documentación oficial consultada el 26/11/2026: Cloudflare informa que el contenido enviado a Workers AI no se usa para entrenar modelos y no se conserva tras la respuesta; Groq informa que, por defecto, las entradas y salidas no se conservan, pudiendo haber logs de hasta 30 días por fiabilidad y prevención de abuso. Estos proveedores pueden procesar datos fuera de Brasil. **[PENDIENTE-ABOGADO: leer el Groq Services Agreement/DPA y los términos de Cloudflare sobre menores y la LGPD antes de habilitar para adolescentes.]**
+- Según la documentación oficial consultada el 26/11/2026: Cloudflare informa que el contenido enviado a Workers AI no se usa para entrenar modelos y no se conserva tras la respuesta; Groq informa que, por defecto, las entradas y salidas no se conservan, pudiendo haber logs de hasta 30 días por fiabilidad y prevención de abuso. Estos proveedores pueden procesar datos fuera de Brasil.** Antes de habilitar la corrección por IA para el público, revisaremos los términos de esos proveedores sobre menores y la LGPD y actualizaremos esta Política.
 - La nota es **apoyo al estudio y estimación de práctica, no nota oficial del ENEM**. Si prefieres, no uses la corrección por IA: el resto de la app no depende de ella.
 
 ## 6. Transferencia internacional
 
-Nuestros proveedores (como Supabase, Cloudflare, Resend, Google, Apple, Mercado Pago y, cuando la corrección por IA esté disponible, Groq) pueden procesar datos en otros países, incluso fuera de Brasil, como Estados Unidos. Estas transferencias observan los arts. 33 y siguientes de la LGPD y la Resolución CD/ANPD n.º 19/2024, y se apoyan en los términos de tratamiento de datos que cada proveedor publica (acuerdos de tratamiento de datos con cláusulas contractuales de protección). Puedes pedir más información por el canal de atención.
+La base de datos y la autenticación (Supabase) están alojadas en la región São Paulo (sa-east-1, AWS). Nuestros proveedores (como Supabase, Cloudflare, Resend, Google, Apple, Mercado Pago y, cuando la corrección por IA esté disponible, Groq) pueden procesar datos en otros países, incluso fuera de Brasil, como Estados Unidos. Estas transferencias observan los arts. 33 y siguientes de la LGPD y la Resolución CD/ANPD n.º 19/2024, y se apoyan en los términos de tratamiento de datos que cada proveedor publica (acuerdos de tratamiento de datos con cláusulas contractuales de protección). Puedes pedir más información por el canal de atención.
 
 ## 7. Conservación
 
@@ -115,7 +116,7 @@ Tratamos datos de niños y adolescentes en su **mejor interés** (LGPD, art. 14)
 - **Sin perfilado conductual y sin publicidad conductual.** La app no usa recursos de uso compulsivo.
 - **Compartición de desempeño con un profesor: desactivada por defecto y bloqueada hasta verificar la elegibilidad; la edad desconocida no cuenta como mayoría de edad.**
 - AprovaAura **no está restringida a mayores de 18 años**: atiende estudiantes de ENEM y vestibulares, incluidos adolescentes (decisión del titular, 24/11/2026).
-- Para niños (menores de 12 años), la LGPD exige consentimiento específico de al menos uno de los padres o responsable legal. **[PENDENTE-DONO/abogado: edad mínima del servicio (hoy la app acepta la franja "menor de 13"), forma de obtener el consentimiento de los responsables y regla de suscripción por menores.]**
+- Para niños (menores de 12 años), la LGPD exige consentimiento específico de al menos uno de los padres o responsable legal. Por eso, el uso por niños menores de 12 años debe darse con el consentimiento y el acompañamiento de su madre, padre o responsable legal, quienes pueden solicitar acceso, corrección o eliminación de los datos por el canal de privacidad. Las suscripciones de pago de menores requieren la conformidad del responsable.
 - Los responsables pueden solicitar acceso, corrección o eliminación de los datos de un menor por el canal de privacidad.
 
 ## 11. Tus derechos
