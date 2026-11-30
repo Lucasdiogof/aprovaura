@@ -127,3 +127,9 @@ Correção feita nesta homologação: o link de indicação `/?ref=CÓDIGO` abri
 - Decisão final de ativação: monetização, e-mail obrigatório e versão mínima.
 
 Lista detalhada das ações do dono: `docs/qa/PENDENCIAS_DO_DONO.md`. Desligado de propósito até a decisão: monetização, confirmação obrigatória de e-mail, provedores de pagamento, correção por IA, deploy automático (`docs/release/PLANO_ATIVACAO_COMERCIAL.md`).
+
+## Acervo e objetivos (01/12/2026)
+- **Produção:** 10.500 questões (todas servíveis), 82/82 matérias com questão, 993 nós. Cobertura: ENEM 4.572, Vestibulares 5.271, Concursos 6.730 (uma questão pode estar em várias categorias; progresso único por questão).
+- **App:** 3 cards de objetivo (borda iluminada), sem "Todas"/chips; matérias dirigidas por dados com nome/descrição/ícone/cor nas 82 (pt/en/es), contagem de questões; sem "matérias em foco" (ordem: estudo recente → específicas do objetivo → contagem); Simulados, Revisão de erros, Favoritos, Perfil e progresso respeitam o objetivo. Deploy Web 01/12.
+- **Qualidade:** padrão editorial aplicado (~600 linhas; reversível), auditoria (flags em `question_quality_flags`, 0 gabaritos errados na amostra de 1.055), validade/revisão de Atualidades (view `servable_questions`, RPCs admin; vencem em 26–28/05/2027), revisão por agentes (NÃO humana) das 896+483: 1.241 promovidas.
+- **Pendências:** 102 revisão humana + 78 reescrita + lote-0022 (8 ética publicáveis, 51 aguardando) ; traduções en/es das questões novas; amostra para conferência em docs/content/AMOSTRA_REVISAO_AGENTES.md; backfill (7 pendentes) ; legais aguardam endereço do controlador; Apple provider ativo mas não homologado.
