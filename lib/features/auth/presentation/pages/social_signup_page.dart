@@ -232,6 +232,7 @@ class _SocialSignupPageState extends State<SocialSignupPage> {
                     showLegalError: _submitted,
                     legalFailed: _legalFailed,
                     onRetryLegal: _loadLegal,
+                    alwaysShowReferral: true,
                   ),
                   const SizedBox(height: 24),
                   AppButton(

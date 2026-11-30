@@ -20,6 +20,7 @@ class RegisterExtras extends StatelessWidget {
     required this.showLegalError,
     this.legalFailed = false,
     this.onRetryLegal,
+    this.alwaysShowReferral = false,
     super.key,
   });
 
@@ -31,6 +32,9 @@ class RegisterExtras extends StatelessWidget {
   final bool showLegalError;
   final bool legalFailed;
   final VoidCallback? onRetryLegal;
+
+  /// Mostra o campo de professor mesmo sem professor ativo (aviso em vez de lista).
+  final bool alwaysShowReferral;
 
   Future<void> _open(String url) =>
       launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
@@ -44,6 +48,26 @@ class RegisterExtras extends StatelessWidget {
         return Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
+            if (alwaysShowReferral && s.anyPartner != true) ...[
+              Text(
+                strings.referralLabel,
+                style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: palette.label),
+              ),
+              const SizedBox(height: 6),
+              Container(
+                width: double.infinity,
+                padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
+                decoration: BoxDecoration(
+                  border: Border.all(color: palette.cardBorder),
+                  borderRadius: BorderRadius.circular(12),
+                ),
+                child: Text(
+                  s.anyPartner == null ? '…' : strings.referralNoneAvailable,
+                  style: TextStyle(color: palette.subtitle),
+                ),
+              ),
+              const SizedBox(height: 14),
+            ],
             if (s.anyPartner == true) ...[
               Text(
                 strings.referralLabel,

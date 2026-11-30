@@ -126,6 +126,12 @@ class EmailVerificationStrings {
     '¿Qué profesor te recomendó AprovaAura?',
   );
 
+  String get referralNoneAvailable => _t(
+    'Nenhum professor parceiro disponível no momento. Você poderá vincular depois em Minha conta.',
+    'No partner teacher available right now. You can link one later in My account.',
+    'Ningún profesor asociado disponible ahora. Podrás vincular uno después en Mi cuenta.',
+  );
+
   String get referralNone => _t(
     'Não fui indicado por um professor.',
     'I was not referred by a teacher.',
