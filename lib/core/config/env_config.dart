@@ -6,6 +6,10 @@ class EnvConfig {
     'SUPABASE_PUBLISHABLE_KEY',
   );
 
+  /// Client ID do tipo "Web" do Google Cloud (o MESMO cadastrado no Supabase Auth > Google).
+  /// Habilita o login Google nativo no Android; vazio = usa OAuth no navegador (PKCE).
+  static const String googleWebClientId = String.fromEnvironment('GOOGLE_WEB_CLIENT_ID');
+
   /// Só builds da faixa interna (--dart-define=BILLING_TEST_ENTRY=true): abre o paywall sem a monetização ligada.
   static const bool billingTestEntry = bool.fromEnvironment('BILLING_TEST_ENTRY');
 
