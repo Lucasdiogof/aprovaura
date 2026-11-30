@@ -5,16 +5,16 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | Indicador | Valor |
 |---|---|
 | Em produção hoje (acervo legado) | **2,609** |
-| Novas questões únicas publicáveis (não publicadas) | **6,535** |
-| Publicáveis bloqueadas por qualidade (fora da contagem até corrigir e revalidar) | 589 |
+| Novas questões únicas publicáveis (não publicadas) | **6,555** |
+| Publicáveis bloqueadas por qualidade (fora da contagem até corrigir e revalidar) | 569 |
 | Novas aguardando revisão humana (jurídico/contábil) | **896** |
 | Novas em aberto (no pipeline) | 106 |
 | Novas rejeitadas (versão atual) | 1,528 |
 | Novas questões únicas registradas | 9,654 |
-| **Aptas hoje (produção + novas publicáveis)** | **9,144** |
-| **Progresso da meta de 20,000** | **45.7%** |
-| Faltam para a meta | 10,856 |
-| Com as pendentes de revisão humana aprovadas | 10,040 (50.2%) |
+| **Aptas hoje (produção + novas publicáveis)** | **9,164** |
+| **Progresso da meta de 20,000** | **45.8%** |
+| Faltam para a meta | 10,836 |
+| Com as pendentes de revisão humana aprovadas | 10,060 (50.3%) |
 
 | Frente | Estado |
 |---|---|
@@ -222,7 +222,7 @@ Auditorias amostrais independentes (IA como avaliador único, com gabarito confe
 | Aprovadas na auditoria (boa + aceitável) | 211 (64%) |
 | Com problema (superficial/óbvia/artificial/ridícula/erro) | 117 (35%) |
 | Erro factual confirmado | 0 |
-| Bloqueadas por qualidade (saíram dos publicáveis; produção intocada) | 589 |
+| Bloqueadas por qualidade (saíram dos publicáveis; produção intocada) | 569 |
 | Corrigidas e revalidadas (versões reparadas hoje publicáveis) | 700 |
 | Rejeitadas/descartadas (versão atual, todos os lotes) | 10081 |
 | Recomendação da auditoria: manter / corrigir / descartar | 170 / 79 / 19 |
@@ -329,14 +329,14 @@ Auditorias amostrais independentes (IA como avaliador único, com gabarito confe
 | lote-0018 | 38 | 0 | 240 | 0 |
 | lote-0019 | 712 | 0 | 185 | 3 |
 | lote-0020 | 788 | 34 | 157 | 21 |
-| lote-0021 | 126 | 122 | 132 | 20 |
+| lote-0021 | 146 | 102 | 132 | 20 |
 
 ### Bloqueios por motivo
 
 | Motivo | n |
 |---|---:|
 | referencia_obrigatoria_nao_verificada (fonte_verificada=false na revisao independente) | 562 |
-| resolucao_cega_invalida (justificativa preenchida automaticamente); reabrir validacao | 20 |
+| resolucao_cega_invalida (justificativa preenchida automaticamente); reabrir validacao | 0 |
 | auditoria_pedagogica: item com erro/artificial/ridiculo ou recomendacao de descarte (amostras 30/11) | 7 |
 
 ### Acervo externo efetivamente integrado (fila local; nenhuma aprovação humana; nenhuma publicada)

@@ -14,6 +14,8 @@ r1 = sorted({r["id"] for f in glob.glob(os.path.join(C, "batches", "lote-*", "re
 pad = re.compile(r"\(alternativa \d+:")
 r2 = sorted({r["id"] for f in glob.glob(os.path.join(C, "batches", "lote-*", "resolucao", "*respostas*.jsonl")) for r in jl(f)
              if any(isinstance(t, str) and pad.search(t) for t in r.get("analise") or []) and r["id"] in pub})
+val = os.path.join(C, "state", "recega", "validados.json")
+r2 = sorted(set(r2) - (set(json.load(open(val, encoding="utf-8"))["validados"]) if os.path.exists(val) else set()))
 aud = os.path.join(C, "state", "auditoria_pedagogica_amostra.jsonl")
 r3 = sorted({r["id"] for r in jl(aud) if r.get("classe") in ("erro", "ridicula", "artificial") and r["id"] in pub}) if os.path.exists(aud) else []
 ag = [r for f in glob.glob(os.path.join(C, "state", "auditoria_geral", "resultado_*.jsonl")) for r in jl(f)]

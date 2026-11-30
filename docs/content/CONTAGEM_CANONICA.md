@@ -15,12 +15,12 @@ Uma questão com várias versões conta uma vez, pela versão atual, com UM esta
 | duplicadas entre atuais | 21 |
 | duplicadas do acervo legado | 0 |
 | questoes unicas | 9654 |
-| publicavel | 6535 |
+| publicavel | 6555 |
 | aguardando revisao humana | 896 |
 | rejeitadas versao atual | 1528 |
 | em aberto | 106 |
-| bloqueada qualidade | 589 |
-| aprovadas versao atual | 7431 |
+| bloqueada qualidade | 569 |
+| aprovadas versao atual | 7451 |
 | publicadas em producao | 0 |
 
 ## Por lote (lote da versão atual)
@@ -47,7 +47,7 @@ Uma questão com várias versões conta uma vez, pela versão atual, com UM esta
 | lote-0018 | 38 | 147 | 0 | 15 |
 | lote-0019 | 712 | 0 | 185 | 3 |
 | lote-0020 | 788 | 0 | 147 | 21 |
-| lote-0021 | 126 | 0 | 132 | 20 |
+| lote-0021 | 146 | 0 | 132 | 20 |
 
 ## Por matéria
 
@@ -90,7 +90,7 @@ Uma questão com várias versões conta uma vez, pela versão atual, com UM esta
 | criminologia | 84 | 0 | 8 | 0 | 100 |
 | dir_financeiro | 92 | 0 | 8 | 0 | 100 |
 | dir_militar | 87 | 0 | 13 | 0 | 100 |
-| marketing | 38 | 0 | 31 | 11 | 100 |
+| marketing | 58 | 0 | 31 | 11 | 100 |
 | politica_comparada | 26 | 0 | 28 | 1 | 100 |
 | psicologia | 51 | 0 | 42 | 7 | 100 |
 | ciencia_dados_ia | 63 | 0 | 10 | 0 | 99 |
