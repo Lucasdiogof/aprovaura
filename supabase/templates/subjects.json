@@ -1,0 +1,32 @@
+{
+ "subjects": {
+  "confirmation": "{{ if eq .Data.lang \"en\" }}AprovaAura: your confirmation code{{ else if eq .Data.lang \"es\" }}AprovaAura: tu código de confirmación{{ else }}AprovaAura: seu código de confirmação{{ end }}",
+  "recovery": "{{ if eq .Data.lang \"en\" }}AprovaAura: your password recovery code{{ else if eq .Data.lang \"es\" }}AprovaAura: tu código de recuperación de contraseña{{ else }}AprovaAura: seu código de recuperação de senha{{ end }}",
+  "reauthentication": "{{ if eq .Data.lang \"en\" }}AprovaAura: confirm it is you{{ else if eq .Data.lang \"es\" }}AprovaAura: confirma que eres tú{{ else }}AprovaAura: confirme que é você{{ end }}",
+  "magic_link": "{{ if eq .Data.lang \"en\" }}AprovaAura: your sign-in link{{ else if eq .Data.lang \"es\" }}AprovaAura: tu enlace de acceso{{ else }}AprovaAura: seu link de acesso{{ end }}",
+  "invite": "{{ if eq .Data.lang \"en\" }}AprovaAura: you have been invited{{ else if eq .Data.lang \"es\" }}AprovaAura: recibiste una invitación{{ else }}AprovaAura: você recebeu um convite{{ end }}",
+  "email_change": "{{ if eq .Data.lang \"en\" }}AprovaAura: confirm your new email{{ else if eq .Data.lang \"es\" }}AprovaAura: confirma tu nuevo correo{{ else }}AprovaAura: confirme seu novo e-mail{{ end }}",
+  "password_changed_notification": "{{ if eq .Data.lang \"en\" }}AprovaAura: Your password was changed{{ else if eq .Data.lang \"es\" }}AprovaAura: Tu contraseña fue cambiada{{ else }}AprovaAura: Sua senha foi alterada{{ end }}",
+  "email_changed_notification": "{{ if eq .Data.lang \"en\" }}AprovaAura: Your email was changed{{ else if eq .Data.lang \"es\" }}AprovaAura: Tu correo fue cambiado{{ else }}AprovaAura: Seu e-mail foi alterado{{ end }}",
+  "identity_linked_notification": "{{ if eq .Data.lang \"en\" }}AprovaAura: New sign-in method{{ else if eq .Data.lang \"es\" }}AprovaAura: Nuevo método de acceso{{ else }}AprovaAura: Novo método de entrada{{ end }}",
+  "identity_unlinked_notification": "{{ if eq .Data.lang \"en\" }}AprovaAura: Sign-in method removed{{ else if eq .Data.lang \"es\" }}AprovaAura: Método de acceso eliminado{{ else }}AprovaAura: Método de entrada removido{{ end }}",
+  "mfa_factor_enrolled_notification": "{{ if eq .Data.lang \"en\" }}AprovaAura: Verification method added{{ else if eq .Data.lang \"es\" }}AprovaAura: Método de verificación agregado{{ else }}AprovaAura: Verificação em duas etapas adicionada{{ end }}",
+  "mfa_factor_unenrolled_notification": "{{ if eq .Data.lang \"en\" }}AprovaAura: Verification method removed{{ else if eq .Data.lang \"es\" }}AprovaAura: Método de verificación eliminado{{ else }}AprovaAura: Verificação em duas etapas removida{{ end }}",
+  "phone_changed_notification": "{{ if eq .Data.lang \"en\" }}AprovaAura: Your phone number was changed{{ else if eq .Data.lang \"es\" }}AprovaAura: Tu teléfono fue cambiado{{ else }}AprovaAura: Seu telefone foi alterado{{ end }}"
+ },
+ "files": {
+  "confirmation": "signup_code.html",
+  "recovery": "recovery_code.html",
+  "reauthentication": "reauthentication.html",
+  "magic_link": "magic_link.html",
+  "invite": "invite.html",
+  "email_change": "email_change.html",
+  "password_changed_notification": "notif_password_changed.html",
+  "email_changed_notification": "notif_email_changed.html",
+  "identity_linked_notification": "notif_identity_linked.html",
+  "identity_unlinked_notification": "notif_identity_unlinked.html",
+  "mfa_factor_enrolled_notification": "notif_mfa_enrolled.html",
+  "mfa_factor_unenrolled_notification": "notif_mfa_unenrolled.html",
+  "phone_changed_notification": "notif_phone_changed.html"
+ }
+}

@@ -1,0 +1,24 @@
+<div style="margin:0;padding:32px 16px;background:#F8FAFE;font-family:Arial,Helvetica,sans-serif;">
+  <div style="max-width:440px;margin:0 auto;">
+    <div style="text-align:center;padding:0 0 18px;">
+      <img src="{{ .SiteURL }}/email/aprovaura-mark.png" width="56" alt="AprovaAura" style="display:inline-block;border:0;height:auto;font-size:20px;font-weight:700;color:#7B6CF2;">
+      <div style="margin-top:8px;font-size:20px;font-weight:700;color:#7B6CF2;letter-spacing:.3px;">AprovaAura</div>
+    </div>
+    <div style="background:#FFFFFF;border:1px solid #E2DAF7;border-radius:20px;padding:30px 26px;">
+{{ if eq .Data.lang "en" }}<p style="margin:0 0 14px;font-size:20px;font-weight:700;color:#141A45;">Confirm it is you</p>
+<p style="margin:0 0 20px;font-size:15px;line-height:24px;color:#3B4163;">Enter the code below in the app to create or change your account password.</p>
+<div style="margin:22px 0;padding:18px 0;background:#F6F8FC;border:1px solid #DCDEEA;border-radius:14px;font-size:36px;line-height:42px;font-weight:700;letter-spacing:10px;text-align:center;color:#141A45;font-family:'Courier New',Courier,monospace;">{{ .Token }}</div>
+<p style="margin:0 0 12px;font-size:13px;line-height:20px;color:#6B7090;">The code is valid for 1 hour.</p>
+<p style="margin:0;font-size:13px;line-height:19px;color:#6B7090;">If you didn't request this, ignore this email and don't share the code with anyone. Your account stays protected.</p>{{ else if eq .Data.lang "es" }}<p style="margin:0 0 14px;font-size:20px;font-weight:700;color:#141A45;">Confirma que eres tú</p>
+<p style="margin:0 0 20px;font-size:15px;line-height:24px;color:#3B4163;">Ingresa el código de abajo en la app para crear o cambiar la contraseña de tu cuenta.</p>
+<div style="margin:22px 0;padding:18px 0;background:#F6F8FC;border:1px solid #DCDEEA;border-radius:14px;font-size:36px;line-height:42px;font-weight:700;letter-spacing:10px;text-align:center;color:#141A45;font-family:'Courier New',Courier,monospace;">{{ .Token }}</div>
+<p style="margin:0 0 12px;font-size:13px;line-height:20px;color:#6B7090;">El código es válido por 1 hora.</p>
+<p style="margin:0;font-size:13px;line-height:19px;color:#6B7090;">Si no lo pediste, ignora este correo y no compartas el código con nadie. Tu cuenta sigue protegida.</p>{{ else }}<p style="margin:0 0 14px;font-size:20px;font-weight:700;color:#141A45;">Confirme que é você</p>
+<p style="margin:0 0 20px;font-size:15px;line-height:24px;color:#3B4163;">Use o código abaixo no aplicativo para criar ou alterar a senha da sua conta.</p>
+<div style="margin:22px 0;padding:18px 0;background:#F6F8FC;border:1px solid #DCDEEA;border-radius:14px;font-size:36px;line-height:42px;font-weight:700;letter-spacing:10px;text-align:center;color:#141A45;font-family:'Courier New',Courier,monospace;">{{ .Token }}</div>
+<p style="margin:0 0 12px;font-size:13px;line-height:20px;color:#6B7090;">O código vale por 1 hora.</p>
+<p style="margin:0;font-size:13px;line-height:19px;color:#6B7090;">Se você não pediu isso, ignore este e-mail e não compartilhe o código com ninguém. Sua conta continua protegida.</p>{{ end }}
+    </div>
+    <p style="margin:18px 8px 0;text-align:center;font-size:12px;line-height:18px;color:#8A8EA8;">{{ if eq .Data.lang "en" }}AprovaAura is a Lucksrei Systems product. This is an automated email, please do not reply.{{ else if eq .Data.lang "es" }}AprovaAura es un producto de Lucksrei Systems. Este es un correo automático, no respondas.{{ else }}AprovaAura é um produto Lucksrei Systems. Este é um e-mail automático, não responda.{{ end }}</p>
+  </div>
+</div>

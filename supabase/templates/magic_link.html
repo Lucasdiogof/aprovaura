@@ -1,0 +1,27 @@
+<div style="margin:0;padding:32px 16px;background:#F8FAFE;font-family:Arial,Helvetica,sans-serif;">
+  <div style="max-width:440px;margin:0 auto;">
+    <div style="text-align:center;padding:0 0 18px;">
+      <img src="{{ .SiteURL }}/email/aprovaura-mark.png" width="56" alt="AprovaAura" style="display:inline-block;border:0;height:auto;font-size:20px;font-weight:700;color:#7B6CF2;">
+      <div style="margin-top:8px;font-size:20px;font-weight:700;color:#7B6CF2;letter-spacing:.3px;">AprovaAura</div>
+    </div>
+    <div style="background:#FFFFFF;border:1px solid #E2DAF7;border-radius:20px;padding:30px 26px;">
+{{ if eq .Data.lang "en" }}<p style="margin:0 0 14px;font-size:20px;font-weight:700;color:#141A45;">Sign in to AprovaAura</p>
+<p style="margin:0 0 20px;font-size:15px;line-height:24px;color:#3B4163;">Tap the button to sign in to your account. Or use the code below in the app.</p>
+<p style="margin:26px 0 28px;text-align:center;"><a href="{{ .ConfirmationURL }}" style="display:inline-block;padding:15px 34px;background:#7B6CF2;color:#FFFFFF;font-size:15px;font-weight:700;text-decoration:none;border-radius:12px;">Sign in</a></p>
+<div style="margin:22px 0;padding:18px 0;background:#F6F8FC;border:1px solid #DCDEEA;border-radius:14px;font-size:36px;line-height:42px;font-weight:700;letter-spacing:10px;text-align:center;color:#141A45;font-family:'Courier New',Courier,monospace;">{{ .Token }}</div>
+<p style="margin:0 0 12px;font-size:13px;line-height:20px;color:#6B7090;">The link is valid for 1 hour and can be used once.</p>
+<p style="margin:0;font-size:13px;line-height:19px;color:#6B7090;">If you didn't ask to sign in, ignore this email: nobody can access your account without the link or code.</p>{{ else if eq .Data.lang "es" }}<p style="margin:0 0 14px;font-size:20px;font-weight:700;color:#141A45;">Entra a AprovaAura</p>
+<p style="margin:0 0 20px;font-size:15px;line-height:24px;color:#3B4163;">Toca el botón para entrar a tu cuenta. O usa el código de abajo en la app.</p>
+<p style="margin:26px 0 28px;text-align:center;"><a href="{{ .ConfirmationURL }}" style="display:inline-block;padding:15px 34px;background:#7B6CF2;color:#FFFFFF;font-size:15px;font-weight:700;text-decoration:none;border-radius:12px;">Entrar</a></p>
+<div style="margin:22px 0;padding:18px 0;background:#F6F8FC;border:1px solid #DCDEEA;border-radius:14px;font-size:36px;line-height:42px;font-weight:700;letter-spacing:10px;text-align:center;color:#141A45;font-family:'Courier New',Courier,monospace;">{{ .Token }}</div>
+<p style="margin:0 0 12px;font-size:13px;line-height:20px;color:#6B7090;">El enlace es válido por 1 hora y se usa una sola vez.</p>
+<p style="margin:0;font-size:13px;line-height:19px;color:#6B7090;">Si no pediste entrar, ignora este correo: nadie accede a tu cuenta sin el enlace o el código.</p>{{ else }}<p style="margin:0 0 14px;font-size:20px;font-weight:700;color:#141A45;">Entre no AprovaAura</p>
+<p style="margin:0 0 20px;font-size:15px;line-height:24px;color:#3B4163;">Toque no botão para entrar na sua conta. Se preferir, use o código abaixo no aplicativo.</p>
+<p style="margin:26px 0 28px;text-align:center;"><a href="{{ .ConfirmationURL }}" style="display:inline-block;padding:15px 34px;background:#7B6CF2;color:#FFFFFF;font-size:15px;font-weight:700;text-decoration:none;border-radius:12px;">Entrar</a></p>
+<div style="margin:22px 0;padding:18px 0;background:#F6F8FC;border:1px solid #DCDEEA;border-radius:14px;font-size:36px;line-height:42px;font-weight:700;letter-spacing:10px;text-align:center;color:#141A45;font-family:'Courier New',Courier,monospace;">{{ .Token }}</div>
+<p style="margin:0 0 12px;font-size:13px;line-height:20px;color:#6B7090;">O link vale por 1 hora e só pode ser usado uma vez.</p>
+<p style="margin:0;font-size:13px;line-height:19px;color:#6B7090;">Se você não pediu para entrar, ignore este e-mail: ninguém acessa sua conta sem o link ou o código.</p>{{ end }}
+    </div>
+    <p style="margin:18px 8px 0;text-align:center;font-size:12px;line-height:18px;color:#8A8EA8;">{{ if eq .Data.lang "en" }}AprovaAura is a Lucksrei Systems product. This is an automated email, please do not reply.{{ else if eq .Data.lang "es" }}AprovaAura es un producto de Lucksrei Systems. Este es un correo automático, no respondas.{{ else }}AprovaAura é um produto Lucksrei Systems. Este é um e-mail automático, não responda.{{ end }}</p>
+  </div>
+</div>

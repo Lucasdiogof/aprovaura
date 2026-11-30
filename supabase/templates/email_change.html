@@ -1,0 +1,24 @@
+<div style="margin:0;padding:32px 16px;background:#F8FAFE;font-family:Arial,Helvetica,sans-serif;">
+  <div style="max-width:440px;margin:0 auto;">
+    <div style="text-align:center;padding:0 0 18px;">
+      <img src="{{ .SiteURL }}/email/aprovaura-mark.png" width="56" alt="AprovaAura" style="display:inline-block;border:0;height:auto;font-size:20px;font-weight:700;color:#7B6CF2;">
+      <div style="margin-top:8px;font-size:20px;font-weight:700;color:#7B6CF2;letter-spacing:.3px;">AprovaAura</div>
+    </div>
+    <div style="background:#FFFFFF;border:1px solid #E2DAF7;border-radius:20px;padding:30px 26px;">
+{{ if eq .Data.lang "en" }}<p style="margin:0 0 14px;font-size:20px;font-weight:700;color:#141A45;">Confirm your new email</p>
+<p style="margin:0 0 20px;font-size:15px;line-height:24px;color:#3B4163;">Tap the button to confirm {{ .NewEmail }} as your account's new email.</p>
+<p style="margin:26px 0 28px;text-align:center;"><a href="{{ .ConfirmationURL }}" style="display:inline-block;padding:15px 34px;background:#7B6CF2;color:#FFFFFF;font-size:15px;font-weight:700;text-decoration:none;border-radius:12px;">Confirm new email</a></p>
+<p style="margin:0 0 12px;font-size:13px;line-height:20px;color:#6B7090;">The link is valid for 1 hour and can be used once.</p>
+<p style="margin:0;font-size:13px;line-height:19px;color:#6B7090;">If you didn't request this change, ignore this email and, to be safe, change your password.</p>{{ else if eq .Data.lang "es" }}<p style="margin:0 0 14px;font-size:20px;font-weight:700;color:#141A45;">Confirma tu nuevo correo</p>
+<p style="margin:0 0 20px;font-size:15px;line-height:24px;color:#3B4163;">Toca el botón para confirmar {{ .NewEmail }} como el nuevo correo de tu cuenta.</p>
+<p style="margin:26px 0 28px;text-align:center;"><a href="{{ .ConfirmationURL }}" style="display:inline-block;padding:15px 34px;background:#7B6CF2;color:#FFFFFF;font-size:15px;font-weight:700;text-decoration:none;border-radius:12px;">Confirmar nuevo correo</a></p>
+<p style="margin:0 0 12px;font-size:13px;line-height:20px;color:#6B7090;">El enlace es válido por 1 hora y se usa una sola vez.</p>
+<p style="margin:0;font-size:13px;line-height:19px;color:#6B7090;">Si no pediste este cambio, ignora este correo y, por seguridad, cambia tu contraseña.</p>{{ else }}<p style="margin:0 0 14px;font-size:20px;font-weight:700;color:#141A45;">Confirme seu novo e-mail</p>
+<p style="margin:0 0 20px;font-size:15px;line-height:24px;color:#3B4163;">Toque no botão para confirmar {{ .NewEmail }} como o novo e-mail da sua conta.</p>
+<p style="margin:26px 0 28px;text-align:center;"><a href="{{ .ConfirmationURL }}" style="display:inline-block;padding:15px 34px;background:#7B6CF2;color:#FFFFFF;font-size:15px;font-weight:700;text-decoration:none;border-radius:12px;">Confirmar novo e-mail</a></p>
+<p style="margin:0 0 12px;font-size:13px;line-height:20px;color:#6B7090;">O link vale por 1 hora e só pode ser usado uma vez.</p>
+<p style="margin:0;font-size:13px;line-height:19px;color:#6B7090;">Se você não pediu esta alteração, ignore este e-mail e, por segurança, altere sua senha.</p>{{ end }}
+    </div>
+    <p style="margin:18px 8px 0;text-align:center;font-size:12px;line-height:18px;color:#8A8EA8;">{{ if eq .Data.lang "en" }}AprovaAura is a Lucksrei Systems product. This is an automated email, please do not reply.{{ else if eq .Data.lang "es" }}AprovaAura es un producto de Lucksrei Systems. Este es un correo automático, no respondas.{{ else }}AprovaAura é um produto Lucksrei Systems. Este é um e-mail automático, não responda.{{ end }}</p>
+  </div>
+</div>
