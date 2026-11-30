@@ -116,5 +116,31 @@ begin
                        and updated_at >= now() - interval '31 days' group by 1) a on a.d = g.d), '[]'::jsonb)) end);
 end $$;
 
+create or replace function set_study_sharing(
+  p_granted boolean, p_version text, p_declared_minor boolean default false,
+  p_guardian_consent boolean default false
+) returns void language plpgsql security definer set search_path = public, pg_temp as $$
+declare v_band text;
+begin
+  if auth.uid() is null then raise exception 'not authenticated' using errcode = '28000'; end if;
+  select age_band into v_band from user_age_declarations where user_id = auth.uid();
+  -- Os parâmetros de menor/responsável vindos do cliente NÃO valem: a faixa é a registrada no servidor.
+  if p_granted and coalesce(v_band, 'unknown') <> 'adult' then
+    raise exception 'sharing requires an adult declaration' using errcode = 'P0051';
+  end if;
+  insert into study_sharing_consents (user_id, granted, consent_version, declared_minor, guardian_consent)
+  values (auth.uid(), p_granted, left(p_version, 40), coalesce(v_band, 'unknown') <> 'adult', false);
+end $$;
+
+create or replace function get_study_sharing() returns jsonb
+language sql stable security definer set search_path = public, pg_temp as $$
+  select coalesce((select jsonb_build_object('granted', c.granted, 'version', c.consent_version,
+      'declared_minor', c.declared_minor, 'guardian_consent', c.guardian_consent, 'recorded_at', c.recorded_at)
+    from study_sharing_consents c where c.user_id = auth.uid() order by c.id desc limit 1),
+    jsonb_build_object('granted', false)) where auth.uid() is not null;
+$$;
+
 drop function if exists _student_label(uuid, uuid);
+drop function if exists admin_set_sharing_eligibility(uuid, text, text, text);
+-- study_sharing_eligibility é preservada (histórico de verificações); só não é mais consultada.
 notify pgrst, 'reload schema';

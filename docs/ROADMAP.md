@@ -6,7 +6,7 @@ Legenda dos estados: **Concluído** (feito e homologado), **Em andamento**, **Pe
 
 ## Em andamento: prioridade atual, expansão educacional (ordem definida em 29/11/2026)
 1. **20 mil ou mais questões únicas e publicáveis**, sem contar duplicatas, versões antigas, rejeitadas nem traduções (números reais no painel abaixo).
-2. Cobertura das **75 matérias** e dos **617 tópicos curriculares**.
+2. Cobertura das **82 matérias** (16 existentes + 66 novas; inventário local `tool/content/curriculum/curriculum.json`; o "75" era o plano anterior, 16 + 59) e dos **617 tópicos curriculares**.
 3. Expansão dos **geradores determinísticos** (famílias certificadas), usando só a assinatura Claude Max, sem API e sem custo extra.
 4. **Teorias e trilhas** de aprendizagem.
 5. **Traduções** PT/EN/ES (traduções não contam como questões novas).
@@ -22,6 +22,15 @@ Regras permanentes da expansão (29/11/2026):
 - **Pista de posto numérico nas famílias geradoras** (achado de 29/11): em 158 de 197 famílias a correta ocupa sempre (ou quase) o mesmo posto por valor entre as 4 alternativas (ex.: `juros_compostos` sempre o 3º menor). O embaralhamento não corrige isso. `geradores/posto_numerico.py` mede e passa a ser gate das famílias novas; reparo das legadas é frente própria (pool de distratores com erros que dão valores menores e maiores), priorizada pelo volume de questões geradas, com nova revisão e recertificação.
 
 Restrições: nada em produção, nada publicado, nenhum push, nenhuma chamada de API paga. Revisão humana especializada segue exigida (jurídico/contábil).
+
+## Inventário do acervo (30/11/2026)
+- Matérias: **16 existentes + 66 novas = 82**. Questões: **2.609 em produção** + **6.650 novas aptas** (último inventário) = **9.259 aptas**. Nenhuma importada; nada publicado; ENEM comercial aguarda Inep (protocolo 2026103072210).
+
+## Privacidade: vínculo com professor x compartilhamento de desempenho (30/11/2026) — APLICADO em produção, aguardando homologação
+- Migration `20261213000100` aplicada em 30/11 (backup das funções e snapshot de integridade em `C:\devura-backups61130_study_sharing`; vínculos, assinaturas, professores e comissões idênticos antes/depois).
+- Professor vê só: rótulo pseudônimo, data do vínculo, situação da assinatura e comissões. Nome, usuário, e-mail e desempenho só com elegibilidade verificada + autorização do aluno. Autodeclaração de idade NÃO basta; idade desconhecida bloqueia.
+- Elegibilidade só por `admin_set_sharing_eligibility` (auditado). Ninguém tem elegibilidade hoje: compartilhamento individual bloqueado para todos. Critério/método de verificação: **decisão pendente do dono/advogado** (sem documentos, data de nascimento nem serviço pago). Portal administrativo mantém os dados necessários (suporte, financeiro) com restrição e auditoria.
+- Documento: `docs/PRIVACIDADE_COMPARTILHAMENTO_PROFESSOR.md`. Minutas legais sincronizadas (não publicadas).
 
 ## Login Google e Apple (30/11/2026) — implementado localmente, NÃO homologado
 

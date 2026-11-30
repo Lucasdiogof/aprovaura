@@ -79,7 +79,7 @@ We may grant courtesy access periods (for example through referrals or promotion
 
 - You may, **optionally**, link to a partner teacher, at sign-up or later in **My account**. The **commercial link** is **separate** from **performance sharing** and does not depend on it.
 - The teacher earns commission on payments made **after** the link; this does not change the price you pay. In the portal the teacher sees aggregated commercial indicators, the commercial status of each link under a pseudonymous label, and their commissions, **without** your personal data.
-- Performance sharing is **off by default** and can only be turned on by you, in **My account → Teacher**, if you declare that you are **18 or older**. Unknown age does not count as adulthood; people who declare themselves minors do not share.
+- Performance sharing is **off by default** and can only be turned on by you, in **My account → Teacher**, once your **eligibility has been verified**. Self-declared age alone is not enough; unknown age does not count as adulthood and, without verified eligibility, sharing stays blocked.
 - With your authorization the teacher sees your name, username and performance statistics; **never** email, password, credentials, payment data or full essays.
 - You can **revoke** the authorization at any time in the same place. Revoking stops individual access, **does not undo the link** and does not erase commissions already generated.
 

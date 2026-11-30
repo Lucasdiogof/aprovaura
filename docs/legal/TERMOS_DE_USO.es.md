@@ -79,7 +79,7 @@ Podemos conceder períodos de acceso de cortesía (por ejemplo, por recomendaci�
 
 - Puedes, **opcionalmente**, vincularte a un profesor asociado, en el registro o después en **Mi cuenta**. El **vínculo comercial** es **distinto** de la **compartición de desempeño** y no depende de ella.
 - El profesor recibe comisión sobre pagos hechos **después** del vínculo; esto no cambia el precio que pagas. En el portal ve indicadores comerciales agregados, la situación comercial de cada vínculo bajo una etiqueta seudónima y sus comisiones, **sin** tus datos personales.
-- La compartición de desempeño viene **desactivada por defecto** y solo puedes activarla tú, en **Mi cuenta → Profesor**, si declaras tener **18 años o más**. La edad desconocida no cuenta como mayoría de edad; quien se declara menor no comparte.
+- La compartición de desempeño viene **desactivada por defecto** y solo puedes activarla tú, en **Mi cuenta → Profesor**, cuando tu **elegibilidad haya sido verificada**. La edad autodeclarada por sí sola no basta; la edad desconocida no cuenta como mayoría de edad y, sin elegibilidad verificada, la compartición queda bloqueada.
 - Con tu autorización el profesor ve tu nombre, usuario y estadísticas de desempeño; **nunca** correo, contraseña, credenciales, datos de pago ni redacciones completas.
 - Puedes **revocar** la autorización en cualquier momento en el mismo lugar. Revocar detiene el acceso individual, **no deshace el vínculo** y no borra comisiones ya generadas.
 

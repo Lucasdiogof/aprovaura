@@ -25,8 +25,8 @@ Fonte única da verdade junto com `docs/ROADMAP.md`, `docs/AUTH_SOCIAL_HOMOLOGAC
 | Bloqueado | Apple Sign In (desligado até concluir Google), verificação de marca Google (páginas /projects/aura, /privacy, /terms), ENEM comercial (protocolo Inep 2026103072210) |
 | Depende do dono/jurídico | DMARC de lucksrei.com; texto sobre hash do id do provedor; regras "Premium para professor ativo"; política de privacidade x compartilhamento de menores (abaixo); prazos fiscais/guarda |
 
-## 4. Divergência de privacidade — correção preparada (30/11), NÃO aplicada
-Decisão do dono: separar vínculo comercial de compartilhamento de desempenho; desligado por padrão; idade desconhecida não é maioridade (a opção híbrida foi descartada). Detalhes, testes e alternativas de elegibilidade em `docs/PRIVACIDADE_COMPARTILHAMENTO_PROFESSOR.md`. Migration `20261213000100` + 28 testes + app + minutas, tudo local.
+## 4. Divergência de privacidade — CORRIGIDA em produção (30/11)
+Decisão do dono: separar vínculo comercial de compartilhamento de desempenho; desligado por padrão; idade desconhecida não é maioridade (a opção híbrida foi descartada). Detalhes, testes e alternativas de elegibilidade em `docs/PRIVACIDADE_COMPARTILHAMENTO_PROFESSOR.md`. Migration `20261213000100` aplicada (integridade idêntica; 0 elegíveis, ninguém compartilha). Autodeclaração não basta; elegibilidade só por `admin_set_sharing_eligibility`. App/portal rebuildados e minutas sincronizadas, **não publicados**. Pendente: método de verificação (dono/advogado).
 
 ## 5. Registro de decisões do dono (não reabrir)
 Sem faixa etária no cadastro; campo de professor sempre visível e opcional; vínculo tardio em Minha conta, sem troca livre e sem comissão retroativa; sem "Contas conectadas"; senha opcional para quem entra por Google; Apple desligada; recebimento do professor por Pix ou conta bancária (titular pode ser outra pessoa); Premium único (R$ 19,90/mês, R$ 190,00/ano, teste 72h); correção de redação por IA desligada; foco do app em questões, alternativas, gabaritos e explicações.

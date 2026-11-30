@@ -18,7 +18,7 @@ Privacy and support channel: marketing@lucksrei.com · https://lucksrei.com/proj
 | Account | e-mail, password (**not stored in plain text**; credentials are managed by the authentication service), e-mail confirmation |
 | Sign in with Google or Apple | name, e-mail and a unique identifier provided by the provider; with Apple, your real e-mail or the hidden address ("Hide My Email"). Details in item 2.1 |
 | Profile | name, username and photo (optional), study goal, exam year, subjects of interest, language, theme |
-| Declaration of adulthood | only if you turn on performance sharing with a teacher: **"I am 18 or older"**. We do not ask for age at sign-up and **do not collect date of birth**. |
+| Eligibility to share performance | only if you turn on sharing with a teacher, and after eligibility is verified (criteria being defined). We do not ask for age at sign-up and **do not collect date of birth**; self-declared age alone is not enough. |
 | Study | answers, progress by subject/topic, mock exams, streak and points |
 | Essays | topic, text, draft and feedback result (estimated score and comments) |
 | Teacher | link to a partner teacher (when any) and your consents |
@@ -105,15 +105,15 @@ These are **two separate things**:
 
 **Commercial link (referral)**: choosing a teacher is optional and can be done at sign-up or later in **My account**. The link is used to compute the teacher's commission on payments made **after** the link; it **does not depend** on sharing your performance and does not change the price you pay. In the portal the teacher sees **aggregated commercial indicators**, the commercial status of each link (trial, subscription, expired or courtesy, and the plan) identified only by a **pseudonymous label**, and their commissions. The teacher **does not see** your name, username, email, account creation date, study statistics, essays, answers, credentials or payment data.
 
-**Performance sharing (separate authorization)**: **off by default**. Only **you** can turn it on, in **My account → Teacher**, if you **declare that you are 18 or older** (we do not ask for a date of birth or documents). **Unknown age is not treated as adulthood**: without the declaration there is no sharing. People who declare themselves under 18 cannot turn sharing on, and declaring yourself a minor ends active sharing. With your authorization the teacher sees your **name, username and performance statistics** (questions, accuracy, activity), and **never** full essays, email, password, credentials or payment data. You can revoke **at any time** in the same place: revoking stops the teacher's access to your individual data **without undoing the commercial link** or erasing commissions already generated. We keep the history of authorizations and revocations as proof.
+**Performance sharing (separate authorization)**: **off by default** and can only be turned on by **you**, in **My account → Teacher**, once your **eligibility has been verified**. Self-declared age alone is **not** treated as sufficient verification, and **unknown age is not treated as adulthood**: without verified eligibility sharing stays **blocked** and the teacher sees none of your individual data. We do not require a date of birth, documents or paid services for this. **[PENDING-OWNER/lawyer: eligibility criteria and verification method, under study.]** People who declared themselves under 18 cannot turn sharing on. With verified eligibility and your authorization the teacher sees your **name, username and performance statistics** (questions, accuracy, activity), and **never** full essays, email, password, credentials or payment data. You can revoke **at any time** in the same place: revoking stops the teacher's access to your individual data **without undoing the commercial link** or erasing commissions already generated. We keep the history of authorizations, revocations and verifications as proof.
 
 ## 10. Children and teenagers
 
 We process children's and teenagers' data in their **best interest** (LGPD, art. 14) and under applicable law (including the Digital ECA, Law 15,211/2025).
 
-- **We do not ask for age at sign-up.** We only record the declaration "I am 18 or older", and only if you decide to share your performance with a teacher. We do not collect date of birth. Self-declaration is not rigorous age verification.
+- **We do not ask for age at sign-up** nor require a date of birth or documents. Self-declared age is not rigorous verification and, alone, unlocks nothing that depends on adulthood.
 - **No behavioral profiling and no behavioral advertising.** The app does not use compulsive-use features.
-- **Performance sharing with a teacher: off by default and only for people who declare they are 18 or older; unknown age does not count as adulthood.**
+- **Performance sharing with a teacher: off by default and blocked until eligibility is verified; unknown age does not count as adulthood.**
 - AprovaAura is **not restricted to users over 18**: it serves ENEM and university-entrance students, including teenagers (owner decision, 2026-11-24).
 - For children (under 12), the LGPD requires specific consent from at least one parent or legal guardian. **[PENDENTE-DONO/lawyer: minimum age of the service (the app currently accepts the "under 13" band), how to obtain guardian consent, and the rule for subscriptions by minors.]**
 - Guardians may request access, correction or deletion of a minor's data through the privacy channel.

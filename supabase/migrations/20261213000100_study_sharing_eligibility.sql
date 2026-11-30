@@ -2,19 +2,86 @@
 -- Substitui a regra "sempre compartilha" (20261208). Regras:
 --  * comissão e indicadores comerciais agregados NÃO dependem de compartilhamento (nada aqui os toca);
 --  * dados individuais (nome, usuário, data de criação da conta, estatísticas de estudo) só aparecem ao professor se
---    o aluno estiver ELEGÍVEL (declarou 18 anos ou mais; faixa desconhecida ou menor = NÃO elegível) E tiver AUTORIZADO
+--    o aluno tiver ELEGIBILIDADE VERIFICADA (registro em study_sharing_eligibility, criado só por revisão do administrador
+--    ou, no futuro, por método verificável; a autodeclaração de idade NÃO basta; idade desconhecida = não elegível) E tiver AUTORIZADO
 --    (último registro de study_sharing_consents = concedido). Padrão: desligado. Revogar não desfaz o vínculo.
 --  * sem autorização o professor vê só um rótulo pseudônimo + situação comercial (assinante/teste/expirado) por vínculo;
 --    nunca e-mail, credenciais ou dados de pagamento (nenhuma função do portal os devolve).
 -- Histórico preservado: study_sharing_consents e user_age_declarations não são alterados.
 -- Rollback: supabase/rollbacks/20261213000100_study_sharing_eligibility.down.sql
 
+create table if not exists study_sharing_eligibility (
+  user_id uuid primary key references auth.users (id) on delete cascade,
+  status text not null check (status in ('verified', 'revoked')),
+  method text not null check (method in ('admin_review', 'platform_age_signal', 'guardian_consent')),
+  verified_at timestamptz not null default now(),
+  verified_by uuid,
+  note text
+);
+select app_lock_tables(array['study_sharing_eligibility']);
+
 create or replace function _student_shares(p_student uuid) returns boolean
 language sql stable security definer set search_path = public, pg_temp as $$
   select coalesce((select granted from study_sharing_consents
                    where user_id = p_student order by id desc limit 1), false)
-     and coalesce((select age_band = 'adult' from user_age_declarations where user_id = p_student), false);
+     and coalesce((select status = 'verified' from study_sharing_eligibility where user_id = p_student), false)
+     and coalesce((select age_band = 'adult' or e.method = 'guardian_consent'
+                     from user_age_declarations a, study_sharing_eligibility e
+                    where a.user_id = p_student and e.user_id = p_student), true);
 $$;
+
+-- Só quem tem elegibilidade verificada consegue autorizar; revogar é sempre permitido.
+create or replace function set_study_sharing(
+  p_granted boolean, p_version text, p_declared_minor boolean default false,
+  p_guardian_consent boolean default false
+) returns void language plpgsql security definer set search_path = public, pg_temp as $$
+begin
+  if auth.uid() is null then raise exception 'not authenticated' using errcode = '28000'; end if;
+  if p_granted and not coalesce((select status = 'verified' from study_sharing_eligibility where user_id = auth.uid()), false) then
+    raise exception 'sharing requires verified eligibility' using errcode = 'P0051';
+  end if;
+  if p_granted and exists (select 1 from user_age_declarations a join study_sharing_eligibility e on e.user_id = a.user_id
+      where a.user_id = auth.uid() and a.age_band <> 'adult' and e.method <> 'guardian_consent') then
+    raise exception 'sharing not available for a declared minor' using errcode = 'P0051';
+  end if;
+  -- Os parâmetros de menor/responsável vindos do cliente NÃO valem: a elegibilidade é a registrada no servidor.
+  insert into study_sharing_consents (user_id, granted, consent_version, declared_minor, guardian_consent)
+  values (auth.uid(), p_granted, left(p_version, 40),
+          coalesce((select age_band <> 'adult' from user_age_declarations where user_id = auth.uid()), false), false);
+end $$;
+
+-- A interface precisa saber se o recurso está disponível (sem expor mais nada).
+create or replace function get_study_sharing() returns jsonb
+language sql stable security definer set search_path = public, pg_temp as $$
+  select coalesce((select jsonb_build_object('granted', c.granted, 'version', c.consent_version,
+      'declared_minor', c.declared_minor, 'guardian_consent', c.guardian_consent, 'recorded_at', c.recorded_at,
+      'eligible', coalesce((select status = 'verified' from study_sharing_eligibility where user_id = auth.uid()), false))
+    from study_sharing_consents c where c.user_id = auth.uid() order by c.id desc limit 1),
+    jsonb_build_object('granted', false,
+      'eligible', coalesce((select status = 'verified' from study_sharing_eligibility where user_id = auth.uid()), false)))
+  where auth.uid() is not null;
+$$;
+
+-- Administração: estabelece ou retira a elegibilidade, sempre com auditoria (suporte/jurídico definem o critério).
+create or replace function admin_set_sharing_eligibility(p_user uuid, p_status text, p_method text, p_note text default null)
+returns void language plpgsql security definer set search_path = public, pg_temp as $$
+declare v_before jsonb;
+begin
+  perform require_admin();
+  if p_status not in ('verified', 'revoked') then raise exception 'invalid status' using errcode = 'P0060'; end if;
+  select to_jsonb(e) into v_before from study_sharing_eligibility e where user_id = p_user;
+  insert into study_sharing_eligibility (user_id, status, method, verified_by, note)
+  values (p_user, p_status, p_method, auth.uid(), left(p_note, 500))
+  on conflict (user_id) do update set status = excluded.status, method = excluded.method,
+    verified_at = now(), verified_by = excluded.verified_by, note = excluded.note;
+  perform audit_event('study_sharing_eligibility', 'user', p_user::text, v_before,
+    jsonb_build_object('status', p_status, 'method', p_method), p_note);
+  if p_status <> 'verified' and coalesce((select granted from study_sharing_consents
+       where user_id = p_user order by id desc limit 1), false) then
+    insert into study_sharing_consents (user_id, granted, consent_version, declared_minor, guardian_consent, source)
+    values (p_user, false, 'eligibility-revoked', false, false, 'age_declaration');
+  end if;
+end $$;
 
 -- Rótulo pseudônimo estável por (aluno, professor); não revela o id da conta.
 create or replace function _student_label(p_student uuid, p_partner uuid) returns text
@@ -22,7 +89,7 @@ language sql immutable set search_path = public, pg_temp as $$
   select 'Aluno ' || upper(substr(md5(p_student::text || ':' || p_partner::text), 1, 6));
 $$;
 
--- Quem se declarou menor não volta a "adulto" sozinho (evita contornar a elegibilidade); exige análise do suporte.
+-- A declaração de faixa NÃO concede elegibilidade. Quem se declarou menor não volta a "adulto" sozinho; exige análise do suporte.
 create or replace function set_my_age_band(p_band text) returns void
 language plpgsql security definer set search_path = public, pg_temp as $$
 declare v_old text;
@@ -144,5 +211,6 @@ begin
 end $$;
 
 select app_grant_functions(array['_student_label'], array[]::text[]);
+select app_grant_functions(array['get_study_sharing', 'set_study_sharing', 'admin_set_sharing_eligibility'], array['authenticated']);
 select app_grant_functions(array['set_my_age_band'], array['authenticated']);
 notify pgrst, 'reload schema';

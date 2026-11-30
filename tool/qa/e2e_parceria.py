@@ -157,6 +157,8 @@ ok("3 resposta registrada", st < 400 and q("select 1 from user_question_progress
 
 # privacidade: aluno A é adulto e compartilha; aluno B não compartilha
 rpc(ta, "set_my_age_band", p_band="adult")
+ok("3 autodeclaração de adulto não basta para compartilhar", rpc(ta, "set_study_sharing", p_granted=True, p_version="2026-12-01")[0] >= 400)
+q("insert into study_sharing_eligibility (user_id, status, method, note) values (%s, 'verified', 'admin_review', 'e2e') on conflict (user_id) do update set status='verified'", sa)
 rpc(ta, "set_study_sharing", p_granted=True, p_version="2026-12-01")
 det = rpc(ptok, "partner_student_detail", p_student=sa)[1]
 ok("3 professor vê estatísticas só do aluno que consentiu", isinstance(det, dict) and det.get("stats") is not None, str(det)[:100])
