@@ -2,20 +2,20 @@
 
 Gerado por `python tool/content/pipeline/vies_alternativas.py` (só leitura). O embaralhamento corrige a posição da correta, **não** pistas de redação. Medidas: *correta+longa* = correta é a única mais longa (esperado ≈ 25% × fração de questões com maior única); *correta+técnica* = mais palavras de ≥12 letras; *absolutos* = sempre/nunca/apenas/somente… (taxa por distrator × por correta); hedge, caricatura, enchimento repetido, estrutura e sobreposição com o enunciado. Alerta: n≥40, z>3,3 e efeito ≥ 8 p.p. **Não** se corrige igualando comprimentos nem acrescentando palavras inúteis: corrige-se a causa (template/protocolo).
 
-Questões analisadas (4 alternativas): **10,736**. Acervo: correta+longa 23% (esperado 17%); correta+técnica 8% (esperado 6%); alertas: absolutos só nos distratores: 11% dos distratores × 3% das corretas.
+Questões analisadas (4 alternativas): **10,745**. Acervo: correta+longa 23% (esperado 17%); correta+técnica 8% (esperado 6%); alertas: absolutos só nos distratores: 11% dos distratores × 3% das corretas.
 
 ### Legado × novas
 
 | Grupo | n | correta+longa | esperado | corr.+técnica | absolutos (dist×corr) | alertas |
 |---|--:|--:|--:|--:|--:|---|
-| novas | 8127 | 12% | 16% | 7% | 9%×3% | - |
+| novas | 8136 | 12% | 16% | 7% | 9%×3% | - |
 | legado | 2609 | 58% | 22% | 12% | 16%×2% | correta+longa 58% (esperado 22%); correta+complexa (vírgulas) 20% (esperado 6%); absolutos só nos distratores: 16% dos distratores × 2% das corretas |
 
 ### Origem
 
 | Grupo | n | correta+longa | esperado | corr.+técnica | absolutos (dist×corr) | alertas |
 |---|--:|--:|--:|--:|--:|---|
-| autoral | 6924 | 10% | 14% | 6% | 6%×2% | - |
+| autoral | 6933 | 10% | 14% | 6% | 6%×2% | - |
 | legado | 2609 | 58% | 22% | 12% | 16%×2% | correta+longa 58% (esperado 22%); correta+complexa (vírgulas) 20% (esperado 6%); absolutos só nos distratores: 16% dos distratores × 2% das corretas |
 | autoral_baseada_em_referencias | 1203 | 23% | 23% | 13% | 24%×10% | correta+complexa (vírgulas) 19% (esperado 10%); absolutos só nos distratores: 24% dos distratores × 10% das corretas |
 
@@ -26,7 +26,7 @@ Questões analisadas (4 alternativas): **10,736**. Acervo: correta+longa 23% (es
 | matematica | 891 | 6% | 9% | 0% | 1%×1% | - |
 | biologia | 568 | 43% | 20% | 12% | 23%×3% | correta+longa 43% (esperado 20%); correta+complexa (vírgulas) 17% (esperado 7%); absolutos só nos distratores: 23% dos distratores × 3% das corretas |
 | geografia | 564 | 35% | 20% | 8% | 6%×0% | correta+longa 35% (esperado 20%) |
-| fisica | 556 | 24% | 18% | 3% | 9%×2% | absolutos só nos distratores: 9% dos distratores × 2% das corretas |
+| fisica | 560 | 24% | 18% | 3% | 9%×2% | absolutos só nos distratores: 9% dos distratores × 2% das corretas |
 | quimica | 499 | 32% | 17% | 7% | 11%×2% | correta+longa 32% (esperado 17%); absolutos só nos distratores: 11% dos distratores × 2% das corretas |
 | estatistica | 482 | 1% | 10% | 0% | 1%×0% | - |
 | banco_dados | 293 | 2% | 12% | 1% | 2%×1% | - |
@@ -46,9 +46,9 @@ Questões analisadas (4 alternativas): **10,736**. Acervo: correta+longa 23% (es
 | contabilidade_geral | 161 | 1% | 4% | 1% | 0%×0% | - |
 | economia | 157 | 6% | 14% | 2% | 7%×4% | - |
 | sistemas_operacionais | 144 | 10% | 9% | 5% | 5%×1% | - |
-| adm_publica | 131 | 18% | 21% | 19% | 13%×5% | correta+complexa (vírgulas) 27% (esperado 9%) |
+| adm_publica | 132 | 17% | 21% | 19% | 13%×5% | correta+complexa (vírgulas) 27% (esperado 9%) |
 | educacao_financeira | 130 | 3% | 10% | 2% | 5%×0% | - |
-| didatica | 124 | 22% | 22% | 24% | 21%×3% | absolutos só nos distratores: 21% dos distratores × 3% das corretas |
+| didatica | 125 | 22% | 22% | 24% | 21%×3% | absolutos só nos distratores: 21% dos distratores × 3% das corretas |
 | contabilidade_custos | 113 | 12% | 12% | 5% | 5%×2% | - |
 | redes | 110 | 4% | 5% | 2% | 3%×0% | - |
 | auditoria | 107 | 21% | 21% | 15% | 13%×3% | correta+complexa (vírgulas) 25% (esperado 9%); absolutos só nos distratores: 13% dos distratores × 3% das corretas |
@@ -62,8 +62,8 @@ Questões analisadas (4 alternativas): **10,736**. Acervo: correta+longa 23% (es
 | dir_financeiro | 92 | 7% | 22% | 9% | 16%×7% | correta+complexa (vírgulas) 23% (esperado 10%); absolutos só nos distratores: 16% dos distratores × 7% das corretas; abertura da correta destoa dos distratores em 14% |
 | ciencia_dados_ia | 89 | 28% | 19% | 17% | 13%×2% | absolutos só nos distratores: 13% dos distratores × 2% das corretas |
 | psicologia_educacao | 89 | 12% | 22% | 16% | 10%×2% | absolutos só nos distratores: 10% dos distratores × 2% das corretas |
+| politicas_publicas | 87 | 32% | 22% | 13% | 10%×2% | correta+complexa (vírgulas) 18% (esperado 7%); absolutos só nos distratores: 10% dos distratores × 2% das corretas |
 | dir_militar | 87 | 23% | 24% | 13% | 15%×7% | abertura da correta destoa dos distratores em 13% |
-| politicas_publicas | 86 | 33% | 22% | 13% | 10%×2% | correta+complexa (vírgulas) 19% (esperado 8%); absolutos só nos distratores: 10% dos distratores × 2% das corretas |
 | adm_materiais | 84 | 8% | 13% | 5% | 4%×0% | - |
 | afo | 83 | 14% | 17% | 4% | 4%×6% | - |
 | seguranca_informacao | 76 | 20% | 21% | 12% | 19%×12% | - |
@@ -71,10 +71,10 @@ Questões analisadas (4 alternativas): **10,736**. Acervo: correta+longa 23% (es
 | contabilidade_publica | 70 | 9% | 19% | 7% | 5%×6% | - |
 | marketing | 69 | 20% | 24% | 14% | 8%×0% | absolutos só nos distratores: 8% dos distratores × 0% das corretas |
 | governanca_controle | 68 | 7% | 22% | 18% | 22%×9% | absolutos só nos distratores: 22% dos distratores × 9% das corretas |
-| adm_geral | 65 | 22% | 23% | 25% | 8%×3% | - |
+| adm_geral | 66 | 21% | 23% | 26% | 8%×3% | - |
 | gestao_processos_qualidade | 63 | 19% | 13% | 2% | 7%×2% | - |
+| psicologia | 59 | 17% | 23% | 17% | 7%×3% | - |
 | dir_eleitoral | 58 | 14% | 12% | 2% | 3%×2% | - |
-| psicologia | 58 | 17% | 23% | 17% | 7%×3% | - |
 | logistica | 56 | 18% | 15% | 5% | 14%×4% | absolutos só nos distratores: 14% dos distratores × 4% das corretas |
 | dir_consumidor | 55 | 22% | 24% | 24% | 34%×5% | absolutos só nos distratores: 34% dos distratores × 5% das corretas |
 | arquitetura_computadores | 54 | 11% | 13% | 2% | 3%×0% | - |
@@ -90,16 +90,16 @@ Questões analisadas (4 alternativas): **10,736**. Acervo: correta+longa 23% (es
 |---|--:|--:|--:|--:|--:|---|
 | (legado) | 2609 | 58% | 22% | 12% | 16%×2% | correta+longa 58% (esperado 22%); correta+complexa (vírgulas) 20% (esperado 6%); absolutos só nos distratores: 16% dos distratores × 2% das corretas |
 | lote-0006 | 858 | 11% | 22% | 15% | 20%×7% | correta+complexa (vírgulas) 19% (esperado 9%); absolutos só nos distratores: 20% dos distratores × 7% das corretas |
-| lote-0020 | 843 | 16% | 20% | 9% | 9%×4% | correta+complexa (vírgulas) 15% (esperado 7%) |
+| lote-0020 | 847 | 15% | 20% | 9% | 9%×4% | correta+complexa (vírgulas) 15% (esperado 7%) |
 | lote-0008 | 831 | 2% | 8% | 0% | 0%×0% | - |
 | lote-0005 | 805 | 25% | 21% | 11% | 19%×6% | correta+complexa (vírgulas) 19% (esperado 9%); absolutos só nos distratores: 19% dos distratores × 6% das corretas |
-| lote-0019 | 715 | 25% | 21% | 17% | 9%×3% | - |
+| lote-0019 | 719 | 25% | 21% | 17% | 9%×3% | - |
 | lote-0002 | 616 | 20% | 20% | 9% | 23%×8% | absolutos só nos distratores: 23% dos distratores × 8% das corretas |
 | lote-0011 | 554 | 9% | 17% | 2% | 1%×0% | - |
 | lote-0009 | 515 | 3% | 7% | 0% | 0%×0% | - |
 | lote-0013 | 310 | 2% | 4% | 0% | 0%×0% | - |
 | lote-0001 | 291 | 13% | 18% | 9% | 19%×4% | absolutos só nos distratores: 19% dos distratores × 4% das corretas |
-| lote-0021 | 268 | 21% | 23% | 13% | 15%×3% | correta+complexa (vírgulas) 17% (esperado 8%); absolutos só nos distratores: 15% dos distratores × 3% das corretas |
+| lote-0021 | 269 | 20% | 23% | 13% | 15%×3% | correta+complexa (vírgulas) 17% (esperado 8%); absolutos só nos distratores: 15% dos distratores × 3% das corretas |
 | lote-0015 | 237 | 23% | 23% | 11% | 11%×9% | correta+complexa (vírgulas) 21% (esperado 9%) |
 | lote-0010 | 232 | 0% | 6% | 0% | 0%×0% | - |
 | lote-0017 | 212 | 3% | 6% | 0% | 0%×0% | - |
@@ -121,8 +121,8 @@ Questões analisadas (4 alternativas): **10,736**. Acervo: correta+longa 23% (es
 
 | Grupo | n | correta+longa | esperado | corr.+técnica | absolutos (dist×corr) | alertas |
 |---|--:|--:|--:|--:|--:|---|
-| medio | 5811 | 22% | 17% | 9% | 12%×3% | absolutos só nos distratores: 12% dos distratores × 3% das corretas |
-| facil | 3495 | 21% | 18% | 7% | 9%×2% | absolutos só nos distratores: 9% dos distratores × 2% das corretas |
+| medio | 5818 | 22% | 17% | 9% | 12%×3% | absolutos só nos distratores: 12% dos distratores × 3% das corretas |
+| facil | 3497 | 21% | 18% | 7% | 9%×2% | absolutos só nos distratores: 9% dos distratores × 2% das corretas |
 | dificil | 1430 | 36% | 16% | 8% | 12%×3% | correta+longa 36% (esperado 16%); correta+complexa (vírgulas) 14% (esperado 5%); absolutos só nos distratores: 12% dos distratores × 3% das corretas |
 
 ### Posto numérico da correta (famílias geradoras; menor→maior; χ² gl=3, p<0,001 = 16,3)

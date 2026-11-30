@@ -8,9 +8,9 @@ Auditorias amostrais independentes (IA como avaliador único, com gabarito confe
 | Aprovadas na auditoria (boa + aceitável) | 211 (64%) |
 | Com problema (superficial/óbvia/artificial/ridícula/erro) | 117 (35%) |
 | Erro factual confirmado | 0 |
-| Bloqueadas por qualidade (saíram dos publicáveis; produção intocada) | 569 |
+| Bloqueadas por qualidade (saíram dos publicáveis; produção intocada) | 483 |
 | Corrigidas e revalidadas (versões reparadas hoje publicáveis) | 700 |
-| Rejeitadas/descartadas (versão atual, todos os lotes) | 10081 |
+| Rejeitadas/descartadas (versão atual, todos os lotes) | 10072 |
 | Recomendação da auditoria: manter / corrigir / descartar | 170 / 79 / 19 |
 
 ### Classes na amostra
@@ -99,13 +99,13 @@ Auditorias amostrais independentes (IA como avaliador único, com gabarito confe
 | lote-0002 | 358 | 97 | 231 | 0 |
 | lote-0003 | 41 | 0 | 9 | 0 |
 | lote-0004 | 38 | 0 | 12 | 0 |
-| lote-0005 | 375 | 200 | 654 | 0 |
+| lote-0005 | 397 | 178 | 654 | 0 |
 | lote-0006 | 702 | 11 | 577 | 0 |
 | lote-0007 | 74 | 0 | 128 | 0 |
 | lote-0008 | 831 | 0 | 1176 | 0 |
 | lote-0009 | 513 | 2 | 2025 | 0 |
 | lote-0010 | 232 | 0 | 715 | 0 |
-| lote-0011 | 436 | 118 | 767 | 0 |
+| lote-0011 | 500 | 54 | 767 | 0 |
 | lote-0012 | 193 | 1 | 416 | 0 |
 | lote-0013 | 310 | 0 | 773 | 0 |
 | lote-0014 | 166 | 3 | 791 | 0 |
@@ -113,15 +113,15 @@ Auditorias amostrais independentes (IA como avaliador único, com gabarito confe
 | lote-0016 | 124 | 0 | 323 | 0 |
 | lote-0017 | 212 | 0 | 478 | 0 |
 | lote-0018 | 38 | 0 | 240 | 0 |
-| lote-0019 | 712 | 0 | 185 | 3 |
-| lote-0020 | 788 | 34 | 157 | 21 |
-| lote-0021 | 146 | 102 | 132 | 20 |
+| lote-0019 | 716 | 0 | 181 | 3 |
+| lote-0020 | 792 | 34 | 153 | 21 |
+| lote-0021 | 147 | 102 | 131 | 20 |
 
 ### Bloqueios por motivo
 
 | Motivo | n |
 |---|---:|
-| referencia_obrigatoria_nao_verificada (fonte_verificada=false na revisao independente) | 562 |
+| referencia_obrigatoria_nao_verificada (fonte_verificada=false na revisao independente) | 476 |
 | resolucao_cega_invalida (justificativa preenchida automaticamente); reabrir validacao | 0 |
 | auditoria_pedagogica: item com erro/artificial/ridiculo ou recomendacao de descarte (amostras 30/11) | 7 |
 

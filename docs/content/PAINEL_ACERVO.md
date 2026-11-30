@@ -5,16 +5,16 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | Indicador | Valor |
 |---|---|
 | Em produção hoje (acervo legado) | **2,609** |
-| Novas questões únicas publicáveis (não publicadas) | **6,555** |
-| Publicáveis bloqueadas por qualidade (fora da contagem até corrigir e revalidar) | 569 |
+| Novas questões únicas publicáveis (não publicadas) | **6,650** |
+| Publicáveis bloqueadas por qualidade (fora da contagem até corrigir e revalidar) | 483 |
 | Novas aguardando revisão humana (jurídico/contábil) | **896** |
 | Novas em aberto (no pipeline) | 106 |
-| Novas rejeitadas (versão atual) | 1,528 |
+| Novas rejeitadas (versão atual) | 1,519 |
 | Novas questões únicas registradas | 9,654 |
-| **Aptas hoje (produção + novas publicáveis)** | **9,164** |
-| **Progresso da meta de 20,000** | **45.8%** |
-| Faltam para a meta | 10,836 |
-| Com as pendentes de revisão humana aprovadas | 10,060 (50.3%) |
+| **Aptas hoje (produção + novas publicáveis)** | **9,259** |
+| **Progresso da meta de 20,000** | **46.3%** |
+| Faltam para a meta | 10,741 |
+| Com as pendentes de revisão humana aprovadas | 10,155 (50.8%) |
 
 | Frente | Estado |
 |---|---|
@@ -29,29 +29,29 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | Matérias normativas com preflight de fontes aprovado / bloqueadas por fonte | 33 / 0 |
 | Famílias geradoras com pista de posto numérico (correta sempre no mesmo posto por valor) | 158 de 197 (rodar `geradores/posto_numerico.py --todas --salvar`) |
 | Trilhas de aprendizagem | 15 (revisadas por IA; humana pendente) |
-| Traduções aprovadas (não contam como novas) | EN 47 · ES 61 (de 8,020 aprovadas) |
+| Traduções aprovadas (não contam como novas) | EN 47 · ES 61 (de 8,029 aprovadas) |
 
 ## Categoria (aprovadas)
 
 | categoria | n |
 |---|---|
-| concurso | 6100 |
-| vestibular | 3066 |
-| enem | 3013 |
+| concurso | 6105 |
+| vestibular | 3071 |
+| enem | 3017 |
 
 ## Dificuldade (aprovadas)
 
 | dificuldade | n |
 |---|---|
-| medio | 4704 |
-| facil | 2591 |
+| medio | 4711 |
+| facil | 2593 |
 | dificil | 725 |
 
 ## Idioma (aprovadas)
 
 | idioma | n |
 |---|---|
-| pt-BR | 7912 |
+| pt-BR | 7921 |
 | es | 61 |
 | en | 47 |
 
@@ -80,7 +80,7 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | portugues | 101 | 1200 | 8% | 16/21 |
 | ingles | 52 | 600 | 8% | 7/20 |
 | dir_previdenciario | 36 | 400 | 9% | 5/5 |
-| adm_geral | 64 | 650 | 9% | 6/6 |
+| adm_geral | 65 | 650 | 10% | 6/6 |
 | saude_publica_sus | 31 | 300 | 10% | 3/3 |
 | direitos_humanos | 47 | 450 | 10% | 4/5 |
 | dir_internacional_publico | 23 | 200 | 11% | 3/3 |
@@ -90,8 +90,8 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | educacao_inclusiva | 32 | 250 | 12% | 2/2 |
 | seguranca_informacao | 76 | 550 | 13% | 6/6 |
 | marketing | 58 | 400 | 14% | 10/12 |
-| psicologia | 51 | 350 | 14% | 10/12 |
 | gestao_escolar | 37 | 250 | 14% | 2/2 |
+| psicologia | 52 | 350 | 14% | 10/12 |
 | dir_ambiental | 53 | 350 | 15% | 5/5 |
 | espanhol | 63 | 400 | 15% | 10/20 |
 | dir_eleitoral | 58 | 350 | 16% | 4/5 |
@@ -118,14 +118,14 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | gestao_pessoas | 106 | 450 | 23% | 5/5 |
 | politica_comparada | 71 | 300 | 23% | 10/10 |
 | auditoria | 107 | 450 | 23% | 5/5 |
-| adm_publica | 131 | 550 | 23% | 4/4 |
+| adm_publica | 132 | 550 | 24% | 4/4 |
 | adm_materiais | 84 | 350 | 24% | 3/3 |
 | governanca_ti | 92 | 350 | 26% | 3/3 |
 | contabilidade_custos | 111 | 400 | 27% | 4/4 |
 | biologia | 239 | 800 | 29% | 17/17 |
-| didatica | 124 | 400 | 31% | 3/3 |
+| didatica | 125 | 400 | 31% | 3/3 |
 | educacao_fisica | 96 | 300 | 32% | 20/20 |
-| politicas_publicas | 86 | 250 | 34% | 3/3 |
+| politicas_publicas | 87 | 250 | 34% | 3/3 |
 | quimica | 245 | 700 | 35% | 14/15 |
 | filosofia | 141 | 400 | 35% | 20/20 |
 | ciencia_dados_ia | 89 | 250 | 35% | 3/3 |
@@ -135,7 +135,7 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | gestao_projetos | 163 | 400 | 40% | 4/4 |
 | sistemas_operacionais | 144 | 350 | 41% | 4/4 |
 | matematica | 691 | 1500 | 46% | 27/27 |
-| fisica | 329 | 700 | 47% | 12/12 |
+| fisica | 333 | 700 | 47% | 12/12 |
 | matematica_financeira | 223 | 450 | 49% | 8/8 |
 | educacao_financeira | 130 | 250 | 52% | 6/6 |
 | banco_dados | 293 | 550 | 53% | 5/6 |
@@ -204,9 +204,9 @@ Itens externos (OpenStax, REAMAT, KS2, LibreTexts, LEIA!, Open Trivia DB) mantê
 | lote-0016 | 447 | 124 | 0 | 0 | 323 | 28% | — | — |
 | lote-0017 | 690 | 212 | 0 | 0 | 478 | 31% | — | — |
 | lote-0018 | 440 | 38 | 147 | 0 | 240 | 42% | — | — |
-| lote-0019 | 900 | 712 | 0 | 3 | 185 | 79% | — | — |
-| lote-0020 | 1000 | 822 | 0 | 21 | 157 | 82% | 4951 | 6.0 |
-| lote-0021 | 400 | 248 | 0 | 20 | 132 | 62% | — | — |
+| lote-0019 | 900 | 716 | 0 | 3 | 181 | 80% | — | — |
+| lote-0020 | 1000 | 826 | 0 | 21 | 153 | 83% | 4951 | 6.0 |
+| lote-0021 | 400 | 249 | 0 | 20 | 131 | 62% | — | — |
 
 Tokens: soma reportada por subagente (entrada+saída) quando medida; '—' = não medido. Lote em consolidação: 'em revisão' ainda não passou pelos gates finais.
 
@@ -222,9 +222,9 @@ Auditorias amostrais independentes (IA como avaliador único, com gabarito confe
 | Aprovadas na auditoria (boa + aceitável) | 211 (64%) |
 | Com problema (superficial/óbvia/artificial/ridícula/erro) | 117 (35%) |
 | Erro factual confirmado | 0 |
-| Bloqueadas por qualidade (saíram dos publicáveis; produção intocada) | 569 |
+| Bloqueadas por qualidade (saíram dos publicáveis; produção intocada) | 483 |
 | Corrigidas e revalidadas (versões reparadas hoje publicáveis) | 700 |
-| Rejeitadas/descartadas (versão atual, todos os lotes) | 10081 |
+| Rejeitadas/descartadas (versão atual, todos os lotes) | 10072 |
 | Recomendação da auditoria: manter / corrigir / descartar | 170 / 79 / 19 |
 
 ### Classes na amostra
@@ -313,13 +313,13 @@ Auditorias amostrais independentes (IA como avaliador único, com gabarito confe
 | lote-0002 | 358 | 97 | 231 | 0 |
 | lote-0003 | 41 | 0 | 9 | 0 |
 | lote-0004 | 38 | 0 | 12 | 0 |
-| lote-0005 | 375 | 200 | 654 | 0 |
+| lote-0005 | 397 | 178 | 654 | 0 |
 | lote-0006 | 702 | 11 | 577 | 0 |
 | lote-0007 | 74 | 0 | 128 | 0 |
 | lote-0008 | 831 | 0 | 1176 | 0 |
 | lote-0009 | 513 | 2 | 2025 | 0 |
 | lote-0010 | 232 | 0 | 715 | 0 |
-| lote-0011 | 436 | 118 | 767 | 0 |
+| lote-0011 | 500 | 54 | 767 | 0 |
 | lote-0012 | 193 | 1 | 416 | 0 |
 | lote-0013 | 310 | 0 | 773 | 0 |
 | lote-0014 | 166 | 3 | 791 | 0 |
@@ -327,15 +327,15 @@ Auditorias amostrais independentes (IA como avaliador único, com gabarito confe
 | lote-0016 | 124 | 0 | 323 | 0 |
 | lote-0017 | 212 | 0 | 478 | 0 |
 | lote-0018 | 38 | 0 | 240 | 0 |
-| lote-0019 | 712 | 0 | 185 | 3 |
-| lote-0020 | 788 | 34 | 157 | 21 |
-| lote-0021 | 146 | 102 | 132 | 20 |
+| lote-0019 | 716 | 0 | 181 | 3 |
+| lote-0020 | 792 | 34 | 153 | 21 |
+| lote-0021 | 147 | 102 | 131 | 20 |
 
 ### Bloqueios por motivo
 
 | Motivo | n |
 |---|---:|
-| referencia_obrigatoria_nao_verificada (fonte_verificada=false na revisao independente) | 562 |
+| referencia_obrigatoria_nao_verificada (fonte_verificada=false na revisao independente) | 476 |
 | resolucao_cega_invalida (justificativa preenchida automaticamente); reabrir validacao | 0 |
 | auditoria_pedagogica: item com erro/artificial/ridiculo ou recomendacao de descarte (amostras 30/11) | 7 |
 

@@ -10,7 +10,15 @@ pub = {}
 for p in glob.glob(os.path.join(C, "batches", "lote-*", "estado", "questoes.jsonl")):
     for q in jl(p):
         if q.get("estado") == "publicavel": pub[q["id"]] = q
-r1 = sorted({r["id"] for f in glob.glob(os.path.join(C, "batches", "lote-*", "revisao", "*.jsonl")) for r in jl(f) if r.get("fonte_verificada") is False and r["id"] in pub})
+RISCO = re.compile(r"atribui|autor|obra|eua|norma|dispositivo|lei|art\.|resolu|nbr|iso|decreto|portaria|data|ano|hist[oó]ric|fato|cita|controv", re.I)
+# Refinamento (aprovado pelo dono em 30/11): dispensam fonte externa só itens objetivamente verificáveis (cálculo, gramática, idiomas, conceito consolidado),
+# sem referência normativa, sem fato/atribuição/norma na nota do revisor, com parecer aprovado, bons distratores e explicação >=4.
+VERIF = {"espanhol", "ingles", "portugues", "ciencia_dados_ia", "engenharia_software", "sistemas_operacionais", "contabilidade_custos", "quimica", "fisica", "matematica", "estatistica", "banco_dados", "redes", "programacao", "algoritmos", "matematica_financeira", "raciocinio_logico"}
+def dispensa(r):
+    q = pub[r["id"]]
+    return (not q.get("referencias") and q.get("materia") in VERIF and r.get("parecer") == "aprovado" and r.get("distratores") == "bons"
+            and (r.get("qualidade_explicacao") or 0) >= 4 and not RISCO.search(r.get("fonte_nota") or ""))
+r1 = sorted({r["id"] for f in glob.glob(os.path.join(C, "batches", "lote-*", "revisao", "*.jsonl")) for r in jl(f) if r.get("fonte_verificada") is False and r["id"] in pub and not dispensa(r)})
 pad = re.compile(r"\(alternativa \d+:")
 r2 = sorted({r["id"] for f in glob.glob(os.path.join(C, "batches", "lote-*", "resolucao", "*respostas*.jsonl")) for r in jl(f)
              if any(isinstance(t, str) and pad.search(t) for t in r.get("analise") or []) and r["id"] in pub})
