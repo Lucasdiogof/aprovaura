@@ -54,3 +54,34 @@ Google Auth Platform > Branding: nome "AprovaAura", e-mail de suporte, página i
 ## 8. Chave pós-quântica do Play
 
 Os clientes Android atual/anterior cobrem a chave clássica. Se o Play Console listar um SHA-1 adicional da chave PQC/híbrida, criar mais um cliente Android só então; validar em Android 17.
+
+## 9. Preflight de produção (30/11, somente leitura) e plano de confirmação obrigatória
+
+Tudo abaixo veio de GET na API de gestão, SELECTs somente leitura (`supabase/maintenance/preflight_readonly*.sql`, só contagens) e DNS público. Nada foi alterado.
+
+**SMTP.** Resend (`smtp.resend.com:465`, usuário `resend`, senha definida), remetente `AprovaAura <no-reply@lucksrei.com>`, limite do Supabase 15 e-mails/h, intervalo 60 s por usuário. A chave é a `resend.unassigned` do cofre (plano grátis da Resend: 100/dia e 3.000/mês, **compartilhado com a Lucksrei**). DNS: DKIM `resend._domainkey.lucksrei.com` presente; Return-Path `send.lucksrei.com` → `send.forge.rmta.net` com SPF (`v=spf1 ip4:… ~all`) e MX de feedback; SPF da raiz só cobre o Cloudflare Email Routing (normal: o SPF avaliado é o do Return-Path). **Sem registro DMARC** (`_dmarc.lucksrei.com`): recomendável criar `v=DMARC1; p=none; rua=mailto:…`. Não enviei e-mail de teste nem consultei a API da Resend (a chave é `unassigned`; confirmar com você antes de usá-la).
+**Templates.** Confirmação e recuperação são personalizados, bilíngues, e **usam `{{ .Token }}`** (código de 6 dígitos; sem link na confirmação). `mailer_otp_length=6`, `mailer_otp_exp=21600` (6 h; o desenho original previa 1 h → recomendo 3600). Assuntos "Aprovaura: código de confirmação / recuperação".
+**A prova exige o código?** Sim: depois da correção, a prova `otp` só nasce quando `email_confirmed_at` passa de nulo a preenchido **e** `confirmation_sent_at` não é nulo. O GoTrue só preenche `email_confirmed_at` ao validar o código/token; enviar o e-mail sozinho não gera prova (testado com GoTrue real: antes da confirmação, 0 provas).
+
+**Migrations pendentes.** Aplicadas: até `20261208` e `20261210` (funções presentes). **Não aplicadas:** `20261209_content_classification` (tabelas de categorias ausentes — frente de conteúdo, fora deste lote; decisão sua), `20261211000100` e `20261211000200`.
+
+**Provas falsas (preview).** 12 usuários; todos com `email_confirmed_at` (autoconfirm) e **nenhum** com e-mail de confirmação enviado. 7 provas: 1 `owner_attested` (administrador, preservada) e **6 `otp` falsas = exatamente os 6 usuários criados desde 25/11**. Entre as 6: 0 administradores, 0 com trial, 0 com professor, 1 com Apple anual já `expired` (24/11→25/11).
+**Consequências de revogar as 6:** login — nenhuma (o GoTrue não muda; `email_confirmed_at` permanece); Premium/cortesia — nada é tocado (o `entitlements` fica; o Apple expirado já não dá acesso); trial — nenhuma (lançamento não marcado: `launch_marker` nulo, `enforcement_enabled=false`); progresso — nenhuma (nenhuma tabela de estudo é lida); indicação de professor — nenhuma (0 vínculos afetados; `partner_links` não é tocada). Único efeito: essas 6 contas passam a "sem prova", logo conectar Google/Apple a elas exigirá confirmar o e-mail antes. Sem cobrança de verificação: `must_verify_email` só vale para contas criadas **depois** de `email_verification_since` (definida ao ativar) — as 12 existentes não são bloqueadas (`legacy_verification_deadline` nulo; manter assim).
+
+**Backup e rollback.** O projeto não tem backup automático listado e o PITR está desligado; portanto o backup é lógico, feito localmente fora do Git em `~\.config\claude-secrets\backups\`: `aura-auth-config-2026-11-30.json` (193 chaves de Auth, sem segredos) e `aura-email_verifications-2026-11-30.json` (7 linhas). Rollback por etapa: migrations → `.down.sql` (ordem inversa); provas → reinserir do JSON (`insert into email_verifications select * from json_populate_recordset(null::email_verifications, '<json>')`); confirmação obrigatória → `mailer_autoconfirm=true` (painel ou script) e `email_verification_required=false`; provedores → desligar. Perda de dados possível: nenhuma além das 6 provas (restauráveis).
+
+**Ordem de execução (cada passo só com sua autorização)**
+1. **SMTP:** (a) confirmar com você o uso da chave `resend.unassigned` e checar o domínio no painel Resend; (b) criar o DMARC; (c) teste real: uma recuperação de senha para um e-mail seu, conferindo chegada, código e remetente. Ajustar `mailer_otp_exp` para 3600 e `rate_limit_email_sent` para o que a cota da Resend suportar (hoje 15/h; a cota diária de 100 e-mails é o verdadeiro teto).
+2. Aplicar `20261211000100` e `20261211000200` no SQL Editor (aditivas; guardam a regra da prova).
+3. Rodar o preview e depois a revogação das 6 provas falsas (`20261211_revogar_provas_autoconfirm.sql`; esperado: 6 e 0 admins).
+4. **Antes de ligar:** confirmar que as versões publicadas nas lojas e a Web já têm a tela `/confirmar-email` (senão, cadastro novo nelas falha). Então `apply_auth_email_config.ps1 -Activate` (autoconfirm off) e `admin_update_commercial_config({"email_verification_required": true})`.
+5. Validar: cadastro tradicional (código chega → confirma → onboarding), reenvio, código errado/expirado, "digitei o e-mail errado", login de conta pendente, recuperação de senha; as 12 contas existentes continuam entrando.
+6. Criar secrets e implantar `apple-token-store` e `delete-account`.
+7. Redirect URL `com.lucasdiogof.aprovaura://login-callback` e *Allow manual linking*.
+8. Ativar Google e homologar; 9. Ativar Apple e homologar.
+
+**Private Email Relay da Apple — domínios exatos a registrar** (Developer > Certificates, Identifiers & Profiles > More > *Configure Sign in with Apple for Email Communication*):
+- `lucksrei.com` (domínio do remetente `no-reply@lucksrei.com`; DKIM `resend._domainkey` já existe);
+- `send.lucksrei.com` (Return-Path / envelope-from da Resend; SPF já existe);
+- opcionalmente o endereço `no-reply@lucksrei.com`.
+Se a Apple reclamar de SPF em `lucksrei.com`, é porque a raiz só inclui o Cloudflare Email Routing; o SPF que conta é o do Return-Path (`send.lucksrei.com`), e a verificação se resolve cadastrando o subdomínio. Isso só afeta e-mails para quem usa "Ocultar meu e-mail".

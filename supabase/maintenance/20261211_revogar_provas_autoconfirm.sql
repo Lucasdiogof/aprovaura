@@ -10,7 +10,7 @@ select count(*) as provas_otp_falsas
  where v.method = 'otp' and u.confirmation_sent_at is null;
 select count(*) as admins_afetados
   from email_verifications v join auth.users u on u.id = v.user_id
- where v.method = 'otp' and u.confirmation_sent_at is null and is_admin(v.user_id);
+ where v.method = 'otp' and u.confirmation_sent_at is null and exists (select 1 from app_admins a where a.user_id = v.user_id and a.revoked_at is null);
 
 -- 2) EXECUÇÃO (descomente após conferir o preview; admins_afetados deve ser 0 — senão, atestar antes com owner_attest_email)
 -- delete from email_verifications v using auth.users u
