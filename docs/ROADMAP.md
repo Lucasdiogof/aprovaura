@@ -23,6 +23,14 @@ Regras permanentes da expansão (29/11/2026):
 
 Restrições: nada em produção, nada publicado, nenhum push, nenhuma chamada de API paga. Revisão humana especializada segue exigida (jurídico/contábil).
 
+## Login Google e Apple (30/11/2026) — implementado localmente, NÃO homologado
+
+- Foco do app: só questões, alternativas, gabaritos e explicações (sem aulas/flashcards/trilhas). Expansão de conteúdo encerrada (9.259 aptas).
+- Implementado: "Continuar com Google/Apple" em Entrar e Criar conta (Android, iOS e Web; nativo Apple/iOS e Google/Android, OAuth PKCE nos demais), vinculação segura ao mesmo `user.id`, "Contas conectadas" em Minha conta, cancelamento sem travar, deep link `com.lucasdiogof.aprovaura://login-callback`, pt/en/es, tema claro/escuro. Compila em Web e Android (debug); iOS não compilável neste Windows.
+- Segurança: migration local `20261211000100_social_login.sql` (prova de e-mail do provedor, trial só para conta nova, guarda contra pré-sequestro com `mailer_autoconfirm` ligado). NÃO aplicada.
+- Pendente do dono: configurar Google Cloud, Apple Developer e Supabase (passo a passo exato em `docs/AUTH_SOCIAL.md`), autorizar a migration, decidir trial para "Ocultar meu e-mail", homologar nas 3 plataformas.
+- Pendências técnicas: revogação do token Apple na exclusão da conta; pré-preenchimento do nome no onboarding.
+
 ## Encerramento da etapa de expansão (30/11/2026)
 
 - **Meta revista:** 10 mil deixou de ser obrigatória; etapa encerrada com **9.259 aptas** (2.609 produção + 6.650 novas publicáveis). Publicadas em produção: 0.
