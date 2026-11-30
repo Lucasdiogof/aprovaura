@@ -100,6 +100,13 @@ abstract class AuthRepository {
   /// onboarding; conta existente não é tocada (não ganha novo período experimental).
   Future<void> prepareSocialAccount();
 
+  /// Nome informado pelo provedor (Google: full_name/name; Apple: só na 1ª autorização). Só sugestão de
+  /// pré-preenchimento (metadado editável pelo usuário): nunca é usado para autorizar nada.
+  String? get suggestedDisplayName;
+
+  /// A conta tem identidade Google/Apple (entrou por provedor).
+  bool get hasSocialIdentity;
+
   /// Provedores já vinculados à conta logada (google, apple, email).
   List<String> get linkedProviders;
 

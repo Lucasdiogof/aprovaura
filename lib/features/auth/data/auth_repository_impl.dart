@@ -395,6 +395,11 @@ class AuthRepositoryImpl implements AuthRepository {
     try {
       final created = DateTime.tryParse(user.createdAt);
       final identities = user.identities ?? const <UserIdentity>[];
+      // Login/vínculo Apple pelo navegador: o refresh token só existe na sessão recém-criada.
+      final appleRt = _client.auth.currentSession?.providerRefreshToken;
+      if (appleRt != null && identities.any((i) => i.provider == 'apple')) {
+        await _social.storeAppleToken(client: 'web', refreshToken: appleRt);
+      }
       // Conta NOVA = criada agora e com uma única identidade social. Conta existente
       // (inclusive recém-vinculada) mantém tudo o que tem; o trial só é decidido no servidor.
       final isNew =
@@ -418,6 +423,22 @@ class AuthRepositoryImpl implements AuthRepository {
       // Nunca derruba o login: o onboarding e o portão legal continuam valendo.
     }
   }
+
+  @override
+  String? get suggestedDisplayName {
+    final meta = _client.auth.currentUser?.userMetadata;
+    for (final key in const ['full_name', 'name']) {
+      final v = meta?[key];
+      if (v is String && v.trim().isNotEmpty) {
+        final t = v.trim();
+        return t.length > 80 ? t.substring(0, 80) : t;
+      }
+    }
+    return null;
+  }
+
+  @override
+  bool get hasSocialIdentity => linkedProviders.any((p) => p == 'google' || p == 'apple');
 
   @override
   List<String> get linkedProviders =>

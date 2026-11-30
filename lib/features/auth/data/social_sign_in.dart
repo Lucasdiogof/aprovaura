@@ -66,6 +66,27 @@ class SocialSignIn {
     return launched ? SocialOutcome.awaitingBrowser : SocialOutcome.cancelled;
   }
 
+  /// Entrega ao servidor o que permite REVOGAR o token da Apple ao excluir a conta (exigência da App Store).
+  /// Nativo: authorization_code (o servidor troca; o client secret nunca vem ao app). OAuth: refresh token da
+  /// sessão logo após o login. Falha silenciosa: nunca bloqueia o login (sem token a exclusão segue sem revogar).
+  Future<void> storeAppleToken({
+    required String client,
+    String? code,
+    String? refreshToken,
+  }) async {
+    if (code == null && refreshToken == null) return;
+    try {
+      await _client.functions.invoke(
+        'apple-token-store',
+        body: {
+          'client': client,
+          'authorization_code': ?code,
+          'refresh_token': ?refreshToken,
+        },
+      );
+    } catch (_) {}
+  }
+
   OAuthProvider _provider(SocialProvider p) =>
       p == SocialProvider.google ? OAuthProvider.google : OAuthProvider.apple;
 
@@ -101,6 +122,7 @@ class SocialSignIn {
         idToken: idToken,
         nonce: nonce.raw,
       );
+      await storeAppleToken(client: 'native', code: credential.authorizationCode);
       // A Apple só entrega o nome na PRIMEIRA autorização: guarda agora ou nunca.
       final given = credential.givenName, family = credential.familyName;
       final full = [

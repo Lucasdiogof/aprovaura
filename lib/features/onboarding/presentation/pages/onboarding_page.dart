@@ -14,6 +14,7 @@ import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/features/onboarding/l10n/onboarding_strings.dart';
 import 'package:aura/features/onboarding/presentation/cubit/onboarding_cubit.dart';
 import 'package:aura/features/onboarding/presentation/cubit/onboarding_state.dart';
+import 'package:aura/features/onboarding/presentation/widgets/social_profile_step.dart';
 import 'package:aura/features/profile/domain/entities/goal.dart';
 import 'package:aura/features/profile/domain/repositories/profile_repository.dart';
 import 'package:aura/features/profile/presentation/widgets/exam_year_selector.dart';
@@ -30,18 +31,37 @@ class OnboardingPage extends StatefulWidget {
 }
 
 class _OnboardingPageState extends State<OnboardingPage> {
+  // Quem entrou por Google/Apple ainda não tem nome nem usuário: confirma isso antes das escolhas de estudo.
+  bool _needsProfile = false;
+
   @override
   void initState() {
     super.initState();
     // An interrupted setup resumes here (the router checks this flag).
-    final uid = sl<AuthRepository>().currentUser?.id;
+    final auth = sl<AuthRepository>();
+    final uid = auth.currentUser?.id;
     if (uid != null) {
       unawaited(IntroStore(sl<SharedPreferences>()).markSetupPending(uid));
+    }
+    if (auth.hasSocialIdentity) unawaited(_checkProfile());
+  }
+
+  Future<void> _checkProfile() async {
+    final result = await sl<ProfileRepository>().getCurrent();
+    if (!mounted) return;
+    if (result case Success(:final data) when data.name.trim().isEmpty || (data.username ?? '').isEmpty) {
+      setState(() => _needsProfile = true);
     }
   }
 
   @override
   Widget build(BuildContext context) {
+    if (_needsProfile) {
+      return SocialProfileStep(
+        suggestedName: sl<AuthRepository>().suggestedDisplayName,
+        onDone: () => setState(() => _needsProfile = false),
+      );
+    }
     return BlocProvider(
       create: (_) => OnboardingCubit(sl<ProfileRepository>()),
       child: const _OnboardingView(),
