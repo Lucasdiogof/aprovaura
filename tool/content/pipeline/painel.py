@@ -65,6 +65,7 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 |---|---|
 | Em produção hoje (acervo legado) | **{LEGADO_PROD:,}** |
 | Novas questões únicas publicáveis (não publicadas) | **{pub:,}** |
+| Publicáveis bloqueadas por qualidade (fora da contagem até corrigir e revalidar) | {j['bloqueada_qualidade']:,} |
 | Novas aguardando revisão humana (jurídico/contábil) | **{hum:,}** |
 | Novas em aberto (no pipeline) | {aberto:,} |
 | Novas rejeitadas (versão atual) | {rej:,} |

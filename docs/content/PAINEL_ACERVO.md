@@ -5,15 +5,16 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | Indicador | Valor |
 |---|---|
 | Em produção hoje (acervo legado) | **2,609** |
-| Novas questões únicas publicáveis (não publicadas) | **7,124** |
+| Novas questões únicas publicáveis (não publicadas) | **6,541** |
+| Publicáveis bloqueadas por qualidade (fora da contagem até corrigir e revalidar) | 583 |
 | Novas aguardando revisão humana (jurídico/contábil) | **896** |
 | Novas em aberto (no pipeline) | 106 |
 | Novas rejeitadas (versão atual) | 1,528 |
 | Novas questões únicas registradas | 9,654 |
-| **Aptas hoje (produção + novas publicáveis)** | **9,733** |
-| **Progresso da meta de 20,000** | **48.7%** |
-| Faltam para a meta | 10,267 |
-| Com as pendentes de revisão humana aprovadas | 10,629 (53.1%) |
+| **Aptas hoje (produção + novas publicáveis)** | **9,150** |
+| **Progresso da meta de 20,000** | **45.8%** |
+| Faltam para a meta | 10,850 |
+| Com as pendentes de revisão humana aprovadas | 10,046 (50.2%) |
 
 | Frente | Estado |
 |---|---|

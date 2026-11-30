@@ -17,6 +17,13 @@ GRUPO = {"publicavel": "publicavel", "revisao_especializada_pendente": "humana_p
 
 
 NL = chr(10)
+BLOQ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "state", "qualidade_bloqueios.json")
+
+
+def bloqueios():
+    """id -> motivo. Questões publicáveis com erro/evidência inválida/referência obrigatória não verificada saem da contagem até corrigidas e revalidadas."""
+    if not os.path.exists(BLOQ): return {}
+    return {i: b["motivo"] for b in json.load(open(BLOQ, encoding="utf-8"))["bloqueios"] for i in b["ids"]}
 
 
 def norm(t): return re.sub(r"\W+", " ", (t or "").lower()).strip()
@@ -37,7 +44,7 @@ def legado():
     return {norm(json.loads(l).get("prompt")) for l in open(LEGADO, encoding="utf-8") if l.strip()}
 
 
-def contar(rows, leg=None):
+def contar(rows, leg=None, bloq=None):
     leg = legado() if leg is None else leg
     nao_q = {i for i, q in rows.items() if not q.get("enunciado")}
     reais = {i: q for i, q in rows.items() if i not in nao_q}
@@ -63,14 +70,15 @@ def contar(rows, leg=None):
     for txt, ids in por_txt.items():
         if txt in leg: dup_legado += len(ids); continue
         ids.sort(key=lambda a: (ORDEM.get(reais[a]["estado"], 5), a)); unicas.append(ids[0]); dup_interna += len(ids) - 1
+    bloq = bloqueios() if bloq is None else bloq
     est = collections.Counter(); por_mat = collections.defaultdict(collections.Counter); por_lote = collections.defaultdict(collections.Counter)
     for a in unicas:
-        q = reais[a]; g = GRUPO.get(q["estado"], "em_aberto"); est[g] += 1; por_mat[q.get("materia", "?")][g] += 1; por_lote[q["_lote"]][g] += 1
+        q = reais[a]; g = "bloqueada_qualidade" if q["estado"] == "publicavel" and a in bloq else GRUPO.get(q["estado"], "em_aberto"); est[g] += 1; por_mat[q.get("materia", "?")][g] += 1; por_lote[q["_lote"]][g] += 1
     tot = {"linhas_registradas": len(rows), "nao_questoes_fora_da_contagem": len(nao_q), "versoes_de_questoes": len(reais), "linhagens": len(lin),
            "versoes_antigas_substituidas": len(reais) - len(lin), "linhagens_reescritas": sum(1 for ids in lin.values() if len(ids) > 1),
            "retiradas_desatualizadas": len(retiradas), "rejeitadas_por_duplicidade_semantica": len(dup_sem), "duplicadas_entre_atuais": dup_interna, "duplicadas_do_acervo_legado": dup_legado,
            "questoes_unicas": len(unicas), "publicavel": est["publicavel"], "aguardando_revisao_humana": est["humana_pendente"], "rejeitadas_versao_atual": est["rejeitada"],
-           "em_aberto": est["em_aberto"], "aprovadas_versao_atual": est["publicavel"] + est["humana_pendente"], "publicadas_em_producao": 0}
+           "em_aberto": est["em_aberto"], "bloqueada_qualidade": est["bloqueada_qualidade"], "aprovadas_versao_atual": est["publicavel"] + est["humana_pendente"], "publicadas_em_producao": 0}
     return tot, est, por_mat, por_lote
 
 
@@ -88,7 +96,7 @@ def md(tot, est, por_mat, por_lote):
 def atualizar_docs(tot, docs):
     """Reescreve as linhas de totais canônicos de COBERTURA.md e ROADMAP_EXPANSAO.md (marcadores TOTAIS-CANONICOS)."""
     f = lambda n: f"{n:,}".replace(",", ".")
-    linha = (f"<!-- TOTAIS-CANONICOS -->**Totais canônicos ({__import__('time').strftime('%d/%m')}; ver `CONTAGEM_CANONICA.md`):** {f(tot['questoes_unicas'])} questões únicas = {f(tot['publicavel'])} publicáveis + {f(tot['aguardando_revisao_humana'])} aguardando revisão humana + {f(tot['rejeitadas_versao_atual'])} rejeitadas + {f(tot['em_aberto'])} em aberto "
+    linha = (f"<!-- TOTAIS-CANONICOS -->**Totais canônicos ({__import__('time').strftime('%d/%m')}; ver `CONTAGEM_CANONICA.md`):** {f(tot['questoes_unicas'])} questões únicas = {f(tot['publicavel'])} publicáveis + {f(tot['aguardando_revisao_humana'])} aguardando revisão humana + {f(tot['rejeitadas_versao_atual'])} rejeitadas + {f(tot['em_aberto'])} em aberto + {f(tot['bloqueada_qualidade'])} bloqueadas por qualidade "
              f"({f(tot['retiradas_desatualizadas'])} retiradas por família modificada, {tot['duplicadas_entre_atuais']} duplicadas e {f(tot['nao_questoes_fora_da_contagem'])} linhas não-questão ficam fora). Aprovadas na versão atual: {f(tot['aprovadas_versao_atual'])}. **Publicadas em produção: 0.** Meta: 20.000 únicas em 75 matérias.<!-- /TOTAIS-CANONICOS -->")
     for p in docs:
         t = open(p, encoding="utf-8").read()
