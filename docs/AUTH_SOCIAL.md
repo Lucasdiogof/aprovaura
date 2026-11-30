@@ -110,3 +110,16 @@ Ids do projeto: bundle/pacote `com.lucasdiogof.aprovaura`; web `https://aprovaur
 | Layout 360/430, claro/escuro | S (widget) | R |
 
 **Não declaro o login funcional em nenhuma plataforma até os testes reais (R).**
+
+## 8. Client secret JWT da Apple — geração e renovação
+
+Credenciais (sem valores) no cofre global, `apple.aprovaura.production.*`: `siwa-private-key-p8`, `siwa-key-id`, `siwa-team-id`, `siwa-services-id`, `siwa-bundle-id`. O `.p8` nunca entra no repositório.
+
+Gerar/renovar (script fora do Git, em `~\.config\claude-secrets\apple-client-secret.ps1`; lê o cofre, **não imprime o JWT**, copia para a área de transferência):
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File "$env:USERPROFILE\.config\claude-secrets\apple-client-secret.ps1" -SelfTest
+```
+1. Rode o comando (validade padrão 150 dias; máximo da Apple 180).
+2. Supabase > Authentication > Providers > Apple > *Secret Key (for OAuth)*: cole o JWT e salve; depois limpe a área de transferência.
+3. Anote a data de expiração impressa e crie um lembrete 30 dias antes. Expirado = login Apple (Android/Web) falha; iOS nativo e a revogação na exclusão não dependem dele (a Edge Function assina um JWT próprio por chamada).
+4. Rotação da chave `.p8` (se vazar): Apple Developer > Keys > revogar e criar outra; `vault update` com `--stdin`; gerar novo JWT; atualizar os secrets das Edge Functions.
