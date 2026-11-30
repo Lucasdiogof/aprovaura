@@ -1,95 +1,112 @@
-# Login Google e Apple — implementação, configuração externa e homologação
+# Login Google e Apple — implementação, segurança, configuração externa e homologação
 
-Estado: **implementado localmente, NÃO homologado com provedores reais em nenhuma plataforma.**
-Nada foi publicado, nenhuma migration foi aplicada e nenhuma configuração externa foi alterada.
+Estado (30/11/2026): **código completo e testado localmente (simulado). NÃO homologado com provedores reais.**
+Nada foi publicado; **nenhuma migration foi aplicada em produção ou QA**; nenhuma configuração externa foi alterada.
+As migrations só rodaram em Postgres local descartável (Docker, `supabase/tests/local`).
 
-## O que foi implementado (código local)
+## 1. O que existe
 
 | Plataforma | Google | Apple |
 |---|---|---|
-| Android | nativo (`google_sign_in` 7.2.0 + `signInWithIdToken`), se `GOOGLE_WEB_CLIENT_ID` estiver no `env.json`; senão OAuth no navegador (PKCE) | OAuth no navegador (PKCE), deep link `com.lucasdiogof.aprovaura://login-callback` |
-| iOS | OAuth no navegador (PKCE) | nativo (`sign_in_with_apple` 8.2.0, nonce SHA-256 por tentativa + `signInWithIdToken`) |
-| Web | OAuth (PKCE), volta para `https://<origem>/` | OAuth (PKCE) |
+| Android | nativo (`google_sign_in` 7.2 + `signInWithIdToken`) se `GOOGLE_WEB_CLIENT_ID` estiver no `env.json`; senão OAuth/PKCE | OAuth/PKCE (Services ID), deep link `com.lucasdiogof.aprovaura://login-callback` |
+| iOS | OAuth/PKCE | nativo (`sign_in_with_apple` 8.2, nonce SHA-256 por tentativa + `signInWithIdToken`) |
+| Web | OAuth/PKCE → volta a `https://<origem>/` | OAuth/PKCE |
 
-- Botões "Continuar com Google/Apple" em Entrar e Criar conta (marca oficial, tema claro/escuro, pt/en/es). Entrar por e-mail/senha, cadastro e recuperação de senha **não mudaram**.
-- Cancelar nunca trava: cancelamento nativo → tela liberada; navegador fechado → destrava ao voltar ao app (3 s de folga para o retorno do deep link) e há timeout de 2 min.
-- Conta **existente** (mesmo e-mail verificado): o Supabase vincula a identidade ao MESMO `user.id` (histórico, assinatura, professor, admin ficam intactos). Nada de fusão manual.
-- Conta **nova** social: passa pelos mesmos portões do app — aceite legal (`AccessGate.legalRequired`, `/aceite-legal`), onboarding (nome/username, marcado por `prepareSocialAccount`), indicação (`referral_code` salvo no metadata e aplicado por `get_my_access`), trial só pelo servidor.
-- "Minha conta > Contas conectadas": `linkIdentity` para a conta já logada — caminho para e-mails diferentes, inclusive "Ocultar meu e-mail" da Apple.
-- Portal de parceiros: mesma sessão; a rota `next` (portal) é guardada e restaurada no retorno web. Login social **não concede privilégio**: papéis (admin/professor) são por `user.id` em tabelas próprias.
-- Exclusão de conta (exigência Apple 5.1.1(v)) já existe (`delete-account`).
+- Botões em Entrar e Criar conta (marca oficial, claro/escuro, pt/en/es). E-mail/senha, cadastro e recuperação **não mudaram**.
+- Cancelar nunca trava (cancelamento nativo, navegador fechado → destrava ao voltar, timeout 2 min).
+- Conta existente: vínculo ao MESMO `user.id` (Premium, progresso, indicação de professor, admin intactos).
+- Conta nova social: mesmos portões (aceite legal, onboarding, indicação, trial só no servidor). O onboarding tem um passo **nome + usuário** pré-preenchido com o nome do provedor (editável; a Apple só entrega o nome na 1ª autorização, por isso é guardado na hora).
+- Minha conta > Contas conectadas: `linkIdentity` para conectar Google/Apple a conta existente (e-mails diferentes, "Ocultar meu e-mail").
+- Portal de parceiros: mesma sessão; rota `next` restaurada no retorno web. Login social não concede papéis (admin/professor são por `user.id` em tabelas próprias).
 
-## Achados de segurança (leitura da configuração de produção, só leitura)
+## 2. Segurança — decisões e como foram testadas
 
-1. **`mailer_autoconfirm = true`** em produção. Qualquer pessoa cria conta por e-mail/senha para um endereço alheio e ela nasce "confirmada". Com a vinculação automática por e-mail do Supabase, quem entrar depois com Google/Apple nesse endereço seria colado à conta do invasor (pré-sequestro). **Mitigação criada** (migration abaixo): vincular Google/Apple a conta que já tem identidade de e-mail só passa se houver prova real (`email_verifications`). Recomendação forte: ligar a confirmação de e-mail do Supabase quando o envio de códigos estiver estável.
-2. Google e Apple estão **desabilitados** no Supabase; sem client IDs; *manual linking* desabilitado; `uri_allow_list` só tem `https://aprovaura.lucksrei.com/`.
+- **Autorização nunca vem de `user_metadata`** (editável pelo usuário). A prova de e-mail vem de `auth.identities.identity_data.email_verified` (escrito pelo GoTrue após validar o token do provedor) ou de `email_verifications` (OTP real / atestado do dono).
+- **`email_confirmed_at` não é prova de posse** enquanto o autoconfirm esteve ligado em produção. A guarda `guard_social_identity_link` (trigger BEFORE INSERT em `auth.identities`) recusa vincular Google/Apple a conta que já tem identidade de e-mail **sem** prova real → impede o pré-sequestro (invasor cria conta com e-mail alheio; a dona entra depois com Google e herdaria a conta do invasor).
+- **Prova só da conta certa**: vincular um provedor com e-mail diferente não prova o e-mail da conta.
+- **Trial por identidade estável** (decisão 1): "Ocultar meu e-mail" (`privaterelay.appleid.com`, `private.icloud.com`) **recebe prova e trial de 3 dias**. Anti-reuso: hash SHA-256 salgado do identificador estável do provedor (`sub`) em `trial_identity_grants` — sem user_id e sem e-mail, sem FK (sobrevive à exclusão), cobre vincular provedores e excluir/recriar conta. Vincular a conta existente nunca concede trial. Retenção: `purge_trial_identity_grants(interval)` — padrão 24 meses; **agendar** (pg_cron ou rotina sua) e **citar na política de privacidade** (identificador de provedor em forma de hash, finalidade antifraude, prazo). Passado o prazo a pessoa volta a poder ganhar o teste (trade-off de privacidade escolhido).
+- **Revogação do token Apple na exclusão** (decisão 3): ver §4.
+- Nenhum segredo no app ou no Git. Client secrets ficam no painel do Supabase; chaves Apple/cifra ficam em *Secrets* das Edge Functions.
 
-## Migration (local, NÃO aplicada)
+Testes locais (`python supabase/tests/local/run_migrations.py --test`, Postgres 17 em Docker, auth stub): **41 asserções passando**, com mutação conferida. Cobrem: conta existente com e-mail confirmado de verdade; conta confirmada só por autoconfirm; tentativa indevida de vínculo (recusada); novo Google; novo Apple; Apple e-mail oculto (prova+trial); vínculo com e-mails diferentes; `user.id` preservado; Premium/progresso/indicação preservados; trial duplicado (recriar conta, trocar provedor, vincular) bloqueado.
+Limite: o stub de `auth` imita o GoTrue; o comportamento real do GoTrue (qual `identity_data` ele grava, ordem dos triggers) só se confirma em **homologação real** (§7).
 
-`supabase/migrations/20261211000100_social_login.sql` (rollback em `supabase/rollbacks/`):
-- aceita `google`/`apple`/`apple_relay` em `email_verifications.method`;
-- gatilho em `auth.users` (INSERT) que registra a prova de e-mail do provedor (o gatilho atual só dispara em UPDATE) e tenta o trial;
-- `maybe_grant_trial` aceita prova `otp`/`google`/`apple` — **não** `apple_relay`. Conta existente nunca ganha novo trial (usuário anterior ao lançamento e `trial_grants` por impressão do e-mail);
-- guarda `guard_social_identity_link` (pré-sequestro, acima).
+## 3. Migrations (ambas LOCAIS, não aplicadas fora do Docker)
 
-**Decisão sua pendente:** "Ocultar meu e-mail" (relay) tem prova de e-mail mas **sem trial automático** (cada Apple ID geraria um endereço novo = teste ilimitado). Se quiser trial também para relay, é trocar uma linha da função.
+| Arquivo | Rollback | Conteúdo |
+|---|---|---|
+| `20261211000100_social_login.sql` | `supabase/rollbacks/20261211000100_social_login.down.sql` | métodos de prova `google/apple`; `trial_identity_grants`; `maybe_grant_trial` por identidade; guarda de vínculo; trigger de prova do provedor |
+| `20261211000200_apple_signin_tokens.sql` | `…000200_apple_signin_tokens.down.sql` | tabela travada com o refresh token Apple **cifrado** (cascade com a conta) |
 
-Checagem só-leitura sugerida antes de aplicar (rode no SQL Editor; eu não consulto produção):
+Checagem só-leitura antes de aplicar (SQL Editor; eu não consulto produção):
 ```sql
 select (select count(*) from auth.users) users,
        (select count(*) from email_verifications) com_prova,
        (select count(*) from auth.users u where exists (select 1 from auth.identities i where i.user_id=u.id and i.provider='email')) com_email;
 ```
-Contas sem prova **não** conseguirão vincular Google/Apple (por design); entram por e-mail/senha, confirmam o e-mail e só então conectam.
+Contas **sem** prova não conseguem *conectar* Google/Apple (por design): entram por e-mail/senha, confirmam e só então conectam. Quem já usa o app e entra com Apple "Ocultar e-mail" sem ter conectado antes vira conta nova — orientar a base a conectar em Minha conta primeiro.
 
-## O que você precisa configurar (nada foi alterado por mim)
+## 4. Revogação de token Apple na exclusão (5.1.1(v))
 
-### 1. Google Cloud Console — https://console.cloud.google.com/apis/credentials
-Reutilize o projeto Google que já guarda o Play/Firebase do AprovaAura, se existir; senão um único projeto.
-1. **Tela de consentimento OAuth** (Google Auth Platform > Branding/Audience): nome "AprovaAura", e-mail de suporte, domínio `lucksrei.com`, links de privacidade/termos; escopos `openid`, `email`, `profile`. Publicar em "Produção".
-2. **Credenciais > Criar ID do cliente OAuth > Aplicativo da Web**: *URIs de redirecionamento autorizados* = `https://<ref-do-projeto>.supabase.co/auth/v1/callback`. Guarde Client ID e Client Secret.
-3. **ID do cliente OAuth > Android**: pacote `com.lucasdiogof.aprovaura` + SHA-1 da chave de upload **e** da chave de assinatura do Google Play (Play Console > Integridade do app). Um cliente por SHA-1 se necessário.
-4. (iOS nativo só se um dia migrarmos o Google no iOS: cliente iOS com o bundle `com.lucasdiogof.aprovaura`.)
+- `apple-token-store` (Edge Function, JWT do usuário; exige identidade Apple): iOS nativo envia o `authorization_code` (o servidor troca por refresh token — o client secret nunca vai ao app); OAuth envia o refresh token da sessão. Guarda cifrado (AES-GCM).
+- `delete-account`: se há token guardado, revoga **antes** de apagar; `invalid_grant` = já revogado (ok); falha na Apple → **502 e a conta permanece** (pode tentar de novo). Sem token guardado (login anterior a este recurso) a exclusão segue sem revogar.
+- Secrets das funções (Supabase > Edge Functions > Secrets): `APPLE_SIGNIN_TEAM_ID`, `APPLE_SIGNIN_KEY_ID`, `APPLE_SIGNIN_PRIVATE_KEY` (conteúdo do `.p8`), `APPLE_SIGNIN_SERVICES_ID` (`com.lucasdiogof.aprovaura.signin`), opcional `APPLE_SIGNIN_NATIVE_CLIENT_ID` (padrão = bundle), `APPLE_TOKEN_ENC_KEY` (32 bytes aleatórios em base64: `openssl rand -base64 32`).
+- Testes: Deno (`_shared/apple_signin_test.ts`, 3 passando: JWT ES256, cifra, revoke/invalid_grant/erro) + `deno check` das duas funções. **Não testado contra a Apple real.**
 
-### 2. Apple Developer — https://developer.apple.com/account/resources
-1. **Identifiers > App ID** `com.lucasdiogof.aprovaura` > marcar **Sign in with Apple**.
-2. **Identifiers > Services IDs > +**: ex. `com.lucasdiogof.aprovaura.signin`; marcar Sign in with Apple > Configure: *Domains* `<ref>.supabase.co`; *Return URLs* `https://<ref>.supabase.co/auth/v1/callback`.
-3. **Keys > +**: Sign in with Apple, App ID acima. Baixe o `.p8` (uma única vez); anote **Key ID** e **Team ID**. **Não** coloque o `.p8` no Git.
-4. O *client secret* da Apple é um JWT gerado do `.p8` e **expira em até 6 meses** — agende renovação (o painel do Supabase tem o passo a passo).
+## 5. Confirmação de e-mail obrigatória no cadastro tradicional (avaliação)
 
-### 3. Supabase (Authentication) — Dashboard do projeto
-- **Sign In / Providers > Google**: Enable; *Client IDs* = Client ID **Web** (e o do Android, separado por vírgula); *Client Secret* = o do cliente Web. Deixe **"Skip nonce check" DESLIGADO** (o Google nativo no Android funciona sem ele; no iOS usamos OAuth).
-- **Sign In / Providers > Apple**: Enable; *Client IDs* = `com.lucasdiogof.aprovaura,com.lucasdiogof.aprovaura.signin` (bundle para o nativo iOS + Services ID para Android/Web); *Secret Key* = JWT gerado do `.p8`.
-- **Sign In / Providers (ou Auth Settings) > "Allow manual linking"**: ligar (necessário para "Conectar" em Minha conta).
-- **URL Configuration > Redirect URLs**: adicionar `com.lucasdiogof.aprovaura://login-callback` e `https://aprovaura.lucksrei.com/` (já existe) + a origem de QA/Staging, se houver. *Site URL* continua `https://aprovaura.lucksrei.com`.
-- Aplicar a migration `20261211000100_social_login.sql` (com sua autorização).
+Hoje `mailer_autoconfirm = true`. Desligar:
+- **Usuários existentes**: nenhum efeito — `email_confirmed_at` já preenchido permanece; login segue igual.
+- **Novos cadastros**: GoTrue passa a exigir confirmação; o app já tem o fluxo (`verifySignupCode`/`resendSignupCode`/`pendingSignup`, código OTP). O template "Confirm signup" precisa conter `{{ .Token }}`.
+- **Riscos**: depende de envio de e-mail confiável (SMTP próprio, limites de taxa) — sem isso novos usuários não entram. Homologar em QA antes.
+- **Ganho**: elimina o pré-sequestro na origem e torna `email_confirmed_at` confiável daqui em diante (contas antigas continuam sob a regra de prova da migration).
+- **Recomendação**: ligar a confirmação **antes** de publicar o login social, depois de validar SMTP + template em QA. A migration protege mesmo sem isso; é defesa em profundidade, não pré-requisito. Alteração em produção só com sua autorização.
 
-### 4. App
-- `env.json` local/CI: acrescentar `"GOOGLE_WEB_CLIENT_ID": "<client id Web>"` (não é segredo, mas fica fora do Git como o resto). Sem ele o Google no Android usa o navegador.
-- **Android**: nada além do manifest (feito). O SHA-1 acima é o requisito.
-- **iOS**: o arquivo `Runner.entitlements` (Sign in with Apple) já está no projeto; abra o Xcode > Runner > Signing & Capabilities e confira "Sign in with Apple" com o provisioning profile atualizado (a capacidade precisa estar no App ID, passo 2.1). Rodar `pod install`.
-- **Web**: sem passos extras; o domínio de produção precisa estar nas *Redirect URLs*.
+## 6. Configuração externa — passo a passo (nada foi alterado por mim)
 
-## Pendências conhecidas
+Ids do projeto: bundle/pacote `com.lucasdiogof.aprovaura`; web `https://aprovaura.lucksrei.com`; callback do Supabase `https://<ref>.supabase.co/auth/v1/callback`; deep link `com.lucasdiogof.aprovaura://login-callback`.
 
-- **Revogação do token Apple ao excluir a conta** (diretriz 5.1.1(v)): exigiria guardar o `authorizationCode`/refresh token no fluxo nativo e chamá-lo na Edge Function `delete-account`. Não implementado; depende do `.p8` (passo 2.3).
-- **"Ocultar meu e-mail" em quem já tem conta**: entra como conta nova se não vincular antes. Quem já usa o app deve conectar a Apple em Minha conta primeiro (ou: lançar o login Apple só depois de avisar a base).
-- Pré-preenchimento de nome vindo do provedor está no `user_metadata` (`full_name`); a tela de onboarding atual não o lê (campo em branco). Melhoria opcional.
+**Ordem segura**
+1. **Apple Developer** (primeiro: mais lento, a chave é baixada uma única vez) — https://developer.apple.com/account/resources
+   1. Identifiers > App ID `com.lucasdiogof.aprovaura` > marcar *Sign in with Apple*.
+   2. Identifiers > Services IDs > `+`: `com.lucasdiogof.aprovaura.signin`; *Sign in with Apple > Configure*: Domains `<ref>.supabase.co`, Return URL `https://<ref>.supabase.co/auth/v1/callback`.
+   3. Keys > `+` > Sign in with Apple (App ID acima). Baixe o `.p8`; anote **Key ID** e **Team ID**. Fora do Git, no cofre.
+   4. Gere o client secret (JWT ES256 do `.p8`; iss=Team ID, sub=Services ID, aud=`https://appleid.apple.com`, kid=Key ID, validade ≤ 6 meses). **Renovação: a cada ≤ 6 meses** (agende lembrete em 5 meses); colar o novo JWT em Supabase > Providers > Apple. Esquecer = login Apple do Android/Web para de funcionar (o nativo iOS e a revogação não dependem dele: a função gera o próprio JWT a cada chamada).
+2. **Google Cloud Console** — https://console.cloud.google.com/apis/credentials (projeto já existente do app, senão um único)
+   1. Google Auth Platform: nome "AprovaAura", suporte, domínio `lucksrei.com`, privacidade/termos; escopos `openid email profile`; publicar em Produção.
+   2. Cliente OAuth **Web**: redirecionamento `https://<ref>.supabase.co/auth/v1/callback` → anote Client ID/Secret.
+   3. Cliente OAuth **Android**: pacote + **SHA-1 da chave de upload e da chave de assinatura do Play** (Play Console > Integridade do app).
+3. **Supabase** — Dashboard > Authentication (use primeiro o projeto de **QA**)
+   - Providers > Google: Client IDs = Web (+ Android, vírgula); Secret = o do Web; "Skip nonce check" **desligado**.
+   - Providers > Apple: Client IDs = `com.lucasdiogof.aprovaura,com.lucasdiogof.aprovaura.signin`; Secret = JWT do passo 1.4.
+   - "Allow manual linking": ligar.
+   - URL Configuration: acrescentar `com.lucasdiogof.aprovaura://login-callback` (e a origem de QA).
+   - Edge Functions > Secrets: os de §4.
+4. **App**: `env.json` → `"GOOGLE_WEB_CLIENT_ID": "<client id Web>"`. iOS: Xcode > Signing & Capabilities > *Sign in with Apple* + profile atualizado; `pod install`. Android: nada além do SHA-1.
 
-## Matriz de validação
+**Ordem de aplicação (QA primeiro, produção só após aprovação)**
+1. (Opcional, recomendado) ligar confirmação de e-mail em QA e validar (§5).
+2. Aplicar `…000100` e `…000200` em **QA** (com sua autorização) → rodar a checagem de §3.
+3. Configurar provedores e secrets em **QA** → deploy das funções `apple-token-store` e `delete-account` em QA.
+4. Homologar (§7). Só então repetir 2–3 em produção.
+5. Agendar `purge_trial_identity_grants` e atualizar a política de privacidade antes do lançamento público.
 
-Legenda: **S** = testado de forma simulada (mocks/unit/widget); **R** = real com o provedor (pendente, depende das configurações acima).
+**Rollback**: (a) desligar Google/Apple nos Providers (corta a entrada nova; contas já criadas continuam por e-mail/recuperação de senha); (b) rodar os `.down.sql` em ordem inversa (`…000200` depois `…000100`); (c) reimplantar `delete-account` anterior. Perde-se a memória antifraude de trial e os tokens Apple guardados.
+
+## 7. Matriz de validação
+
+**S** = simulado (mocks/unit/widget/Postgres local); **R** = real com o provedor (pendente da configuração acima).
 
 | Caso | Simulado | Real |
 |---|---|---|
-| Login e-mail/senha existente | S (suíte de auth, 104 testes) | R (regressão manual) |
-| Novo cadastro Google | S (cubit: nativo, navegador, retorno) | R Android / iOS / Web pendente |
-| Novo cadastro Apple | S (cubit + nonce SHA-256) | R iOS / Android / Web pendente |
-| Usuário existente (vínculo) | — (comportamento do Supabase + guarda SQL) | R pendente |
-| Cancelamento | S (cancelar, timeout, voltar sem sessão, toque duplo) | R pendente |
-| Logout / persistência de sessão | já cobertos pela suíte existente (não mudaram) | R pendente |
-| Recuperação de senha | não alterada | R regressão |
-| Indicação de professor / Premium / progresso / admin | não alterados; trial/prova por migration (não aplicada) | R pendente |
-| Layout (360/430, teclado, claro/escuro) | S (`auth_screens_layout_test`, imagem de revisão) | R pendente |
+| Login e-mail/senha existente | S (suíte completa: 1223 testes passando) | R regressão |
+| Novo Google | S (cubit; SQL) | R Android/iOS/Web |
+| Novo Apple / e-mail oculto | S (cubit, nonce; SQL com relay) | R iOS/Android/Web |
+| Vínculo a conta existente / recusa indevida | S (SQL 41 asserções) | R |
+| Cancelamento / timeout | S | R |
+| Premium, progresso, indicação, `user.id` | S (SQL) | R |
+| Trial duplicado | S (SQL) | R |
+| Revogação Apple na exclusão | S (Deno: JWT/cifra/revoke) | R (exige `.p8`) |
+| Layout 360/430, claro/escuro | S (widget) | R |
 
-**Não declaro o login funcional em nenhuma plataforma até os testes reais (R) serem feitos.**
+**Não declaro o login funcional em nenhuma plataforma até os testes reais (R).**

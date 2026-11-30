@@ -27,9 +27,9 @@ Restrições: nada em produção, nada publicado, nenhum push, nenhuma chamada d
 
 - Foco do app: só questões, alternativas, gabaritos e explicações (sem aulas/flashcards/trilhas). Expansão de conteúdo encerrada (9.259 aptas).
 - Implementado: "Continuar com Google/Apple" em Entrar e Criar conta (Android, iOS e Web; nativo Apple/iOS e Google/Android, OAuth PKCE nos demais), vinculação segura ao mesmo `user.id`, "Contas conectadas" em Minha conta, cancelamento sem travar, deep link `com.lucasdiogof.aprovaura://login-callback`, pt/en/es, tema claro/escuro. Compila em Web e Android (debug); iOS não compilável neste Windows.
-- Segurança: migration local `20261211000100_social_login.sql` (prova de e-mail do provedor, trial só para conta nova, guarda contra pré-sequestro com `mailer_autoconfirm` ligado). NÃO aplicada.
-- Pendente do dono: configurar Google Cloud, Apple Developer e Supabase (passo a passo exato em `docs/AUTH_SOCIAL.md`), autorizar a migration, decidir trial para "Ocultar meu e-mail", homologar nas 3 plataformas.
-- Pendências técnicas: revogação do token Apple na exclusão da conta; pré-preenchimento do nome no onboarding.
+- Segurança: migrations locais `20261211000100_social_login.sql` e `20261211000200_apple_signin_tokens.sql` (prova de e-mail do provedor, guarda anti pré-sequestro, trial por identidade estável com hash e retenção, inclusive "Ocultar meu e-mail"). Testadas só em Postgres local (41 asserções) — NÃO aplicadas em QA/produção.
+- Concluído nesta rodada: nome pré-preenchido no onboarding; revogação do token Apple na exclusão (`apple-token-store` + `delete-account`, Deno 3 testes, não testado contra a Apple real); 5 falhas antigas da suíte corrigidas (fake de auth desatualizado; cards da grade de Práticas cortavam texto — altura recalculada e viewport de teste ajustado); suíte completa 1223 testes verdes.
+- Pendente do dono: configurar Apple Developer → Google Cloud → Supabase (QA primeiro), autorizar migrations em QA/produção, decidir ligar confirmação de e-mail (avaliação em `docs/AUTH_SOCIAL.md` §5), agendar purge de hashes e atualizar política de privacidade, homologar nas 3 plataformas. Passo a passo, ordem segura e rollback em `docs/AUTH_SOCIAL.md`.
 
 ## Encerramento da etapa de expansão (30/11/2026)
 
