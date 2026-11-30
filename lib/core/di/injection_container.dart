@@ -30,6 +30,9 @@ import 'package:aura/features/auth/data/auth_repository_impl.dart';
 import 'package:aura/features/auth/domain/repositories/auth_repository.dart';
 import 'package:aura/features/auth/presentation/cubit/auth_cubit.dart';
 import 'package:aura/features/catalog/data/catalog_repository_impl.dart';
+import 'package:aura/features/content_category/data/subject_catalog_repository.dart';
+import 'package:aura/features/content_category/domain/content_category.dart';
+import 'package:aura/features/content_category/presentation/cubit/content_category_cubit.dart';
 import 'package:aura/features/catalog/domain/repositories/catalog_repository.dart';
 import 'package:aura/features/error_review/data/error_review_repository_impl.dart';
 import 'package:aura/features/essay/data/essay_repository_impl.dart';
@@ -58,7 +61,19 @@ import 'package:aura/features/xp/domain/repositories/xp_repository.dart';
 
 final GetIt sl = GetIt.instance;
 
+/// The objective being studied; read lazily by the repositories per request.
+ContentCategory? _currentCategory() => sl<ContentCategoryCubit>().state;
+
 void registerSupabaseDependencies() {
+  sl.registerLazySingleton<ContentCategoryCubit>(
+    () => ContentCategoryCubit(
+      sl<SharedPreferences>(),
+      () => sl<SupabaseClient>().auth.currentUser?.id,
+    ),
+  );
+  sl.registerLazySingleton<SubjectCatalogRepository>(
+    () => SubjectCatalogRepositoryImpl(sl(), sl<OfflineCache>()),
+  );
   sl.registerLazySingleton<OfflineCache>(() => OfflineCache(sl()));
   sl.registerLazySingleton<ConnectionMonitor>(() => ConnectionMonitor(sl()));
   sl.registerLazySingleton<PendingSyncQueue>(
@@ -73,14 +88,24 @@ void registerSupabaseDependencies() {
     () => ProfileRepositoryImpl(sl()),
   );
   sl.registerLazySingleton<CatalogRepository>(
-    () => CatalogRepositoryImpl(sl(), sl<LocaleCubit>(), sl<OfflineCache>()),
+    () => CatalogRepositoryImpl(
+      sl(),
+      sl<LocaleCubit>(),
+      sl<OfflineCache>(),
+      categorySource: _currentCategory,
+    ),
   );
   sl.registerLazySingleton<AtualidadesRepository>(
     () =>
         AtualidadesRepositoryImpl(sl(), sl<LocaleCubit>(), sl<OfflineCache>()),
   );
   sl.registerLazySingleton<QuestionRepository>(
-    () => QuestionRepositoryImpl(sl(), sl<LocaleCubit>(), sl<OfflineCache>()),
+    () => QuestionRepositoryImpl(
+      sl(),
+      sl<LocaleCubit>(),
+      sl<OfflineCache>(),
+      categorySource: _currentCategory,
+    ),
   );
   sl.registerLazySingleton<QuestionRepository>(
     () => DossierQuestionRepositoryImpl(sl(), sl<LocaleCubit>()),
@@ -136,6 +161,7 @@ void registerSupabaseDependencies() {
       sl<OfflineCache>(),
       sl<PendingSyncQueue>(),
       sl<ConnectionMonitor>(),
+      categorySource: _currentCategory,
     ),
     instanceName: 'quickPracticeQuestions',
   );
@@ -234,7 +260,9 @@ DateTime? _lastTouch;
 /// dados além da plataforma. Falhas (offline, 402) são ignoradas.
 Future<void> _touchActivity() async {
   final now = DateTime.now();
-  if (_lastTouch != null && now.difference(_lastTouch!) < const Duration(minutes: 10)) return;
+  if (_lastTouch != null &&
+      now.difference(_lastTouch!) < const Duration(minutes: 10))
+    return;
   final client = sl<SupabaseClient>();
   if (client.auth.currentSession == null) return;
   _lastTouch = now;
@@ -242,7 +270,10 @@ Future<void> _touchActivity() async {
     final platform = kIsWeb
         ? 'web'
         : (defaultTargetPlatform == TargetPlatform.iOS ? 'ios' : 'android');
-    await client.rpc<dynamic>('touch_activity', params: {'p_platform': platform});
+    await client.rpc<dynamic>(
+      'touch_activity',
+      params: {'p_platform': platform},
+    );
   } catch (_) {}
 }
 

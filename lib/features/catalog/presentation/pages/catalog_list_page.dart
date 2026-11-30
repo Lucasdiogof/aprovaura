@@ -32,7 +32,7 @@ class CatalogListPage extends StatefulWidget {
     super.key,
   });
 
-  final Subject subject;
+  final SubjectLike subject;
   final String title;
   final String? subtitle;
   final String? parentId;

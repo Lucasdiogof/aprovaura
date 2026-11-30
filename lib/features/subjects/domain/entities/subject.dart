@@ -1,7 +1,70 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:aura/core/l10n/app_language.dart';
 
-enum Subject {
+/// What every screen needs from a subject. [Subject] is the fixed set the app
+/// ships with; [DynamicSubject] covers keys that only exist in the database
+/// (the catalog grows without an app release).
+abstract class SubjectLike {
+  String get key;
+  IconData get icon;
+  Color get accentColor;
+  String label(AppLanguage language);
+  String description(AppLanguage language);
+}
+
+/// A subject the client has no entry for: icon, color and label are derived
+/// from the key so it still renders.
+class DynamicSubject implements SubjectLike {
+  const DynamicSubject(this.key);
+
+  @override
+  final String key;
+
+  static const _palette = [
+    Color(0xFF4C7CD1),
+    Color(0xFF2DBE91),
+    Color(0xFFE8A23D),
+    Color(0xFFB5577E),
+    Color(0xFF7C6FE0),
+    Color(0xFF3FA7B5),
+    Color(0xFFC77B4A),
+    Color(0xFF6B7B8C),
+  ];
+
+  @override
+  IconData get icon => Icons.bookmark_outline_rounded;
+
+  // Sum of code units, not hashCode: stable across runs and SDK versions.
+  @override
+  Color get accentColor =>
+      _palette[key.codeUnits.fold<int>(0, (a, b) => a + b) % _palette.length];
+
+  /// 'direito_constitucional' -> 'Direito constitucional'.
+  @override
+  String label(AppLanguage language) {
+    final words = key.replaceAll('_', ' ').trim();
+    return words.isEmpty ? key : words[0].toUpperCase() + words.substring(1);
+  }
+
+  @override
+  String description(AppLanguage language) => switch (language) {
+    AppLanguage.portuguese => 'Questões e tópicos desta matéria.',
+    AppLanguage.english => 'Questions and topics for this subject.',
+    AppLanguage.spanish => 'Preguntas y temas de esta materia.',
+  };
+
+  @override
+  bool operator ==(Object other) => other is DynamicSubject && other.key == key;
+
+  @override
+  int get hashCode => key.hashCode;
+}
+
+/// The built-in [Subject] for [key], else a [DynamicSubject].
+SubjectLike subjectFromKey(String key) =>
+    Subject.fromKey(key) ?? DynamicSubject(key);
+
+enum Subject implements SubjectLike {
   matematica,
   geografia,
   historia,
@@ -32,6 +95,7 @@ enum Subject {
   /// Física broke that — the database says `educacao_fisica`, Dart says
   /// `educacaoFisica` — so the key is spelled out here instead of being
   /// inferred, and callers ask for [key], never for `name`.
+  @override
   String get key => switch (this) {
     Subject.educacaoFisica => 'educacao_fisica',
     _ => name,
@@ -44,6 +108,7 @@ enum Subject {
 
   bool get hasQuestions => this != Subject.redacao;
 
+  @override
   IconData get icon => switch (this) {
     Subject.matematica => Icons.calculate_outlined,
     Subject.geografia => Icons.travel_explore_outlined,
@@ -63,6 +128,7 @@ enum Subject {
     Subject.redacao => Icons.edit_note_rounded,
   };
 
+  @override
   Color get accentColor => switch (this) {
     Subject.matematica => const Color(0xFFE8A23D),
     Subject.geografia => const Color(0xFF7C6FE0),
@@ -83,6 +149,7 @@ enum Subject {
     Subject.redacao => const Color(0xFF8B5CF6),
   };
 
+  @override
   String label(AppLanguage language) => switch (this) {
     Subject.matematica => switch (language) {
       AppLanguage.portuguese => 'Matemática',
@@ -166,6 +233,7 @@ enum Subject {
     },
   };
 
+  @override
   String description(AppLanguage language) => switch (this) {
     Subject.matematica => switch (language) {
       AppLanguage.portuguese => 'Exercícios e desafios para todos os níveis.',

@@ -7,7 +7,7 @@ import 'package:aura/features/subjects/domain/entities/subject.dart';
 /// This maps the glyphs we know about to an icon from the same visual
 /// language; anything unrecognized (including a missing icon) falls back to
 /// the node's own subject icon instead of showing a raw emoji.
-IconData catalogNodeIcon(String? rawIcon, Subject subject) {
+IconData catalogNodeIcon(String? rawIcon, SubjectLike subject) {
   final icon = rawIcon == null ? null : _iconByGlyph[rawIcon];
   if (icon != null) return icon;
   if (rawIcon != null && _isFlagEmoji(rawIcon)) return Icons.flag_outlined;

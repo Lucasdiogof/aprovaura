@@ -21,7 +21,7 @@ class CatalogLeafTile extends StatelessWidget {
   });
 
   final CatalogNode node;
-  final Subject subject;
+  final SubjectLike subject;
   final VoidCallback onTap;
   final TopicProgress? progress;
 

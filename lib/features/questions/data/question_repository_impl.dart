@@ -4,12 +4,24 @@ import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/network/request_guard.dart';
 import 'package:aura/core/error/result.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
+import 'package:aura/features/content_category/data/category_rpc.dart';
+import 'package:aura/features/content_category/domain/content_category.dart';
 import 'package:aura/features/questions/domain/entities/question.dart';
 import 'package:aura/features/questions/domain/entities/question_difficulty.dart';
 import 'package:aura/features/questions/domain/repositories/question_repository.dart';
 
 class QuestionRepositoryImpl implements QuestionRepository {
-  QuestionRepositoryImpl(this._client, this._localeCubit, this._cache);
+  QuestionRepositoryImpl(
+    this._client,
+    this._localeCubit,
+    this._cache, {
+    ContentCategory? Function()? categorySource,
+  }) : _categorySource = categorySource ?? _noCategory;
+
+  static ContentCategory? _noCategory() => null;
+
+  /// The objective being studied; null = no filter.
+  final ContentCategory? Function() _categorySource;
 
   final SupabaseClient _client;
   final LocaleCubit _localeCubit;
@@ -18,11 +30,13 @@ class QuestionRepositoryImpl implements QuestionRepository {
   // Question text is public content (the same for every account), cached
   // per language, topic and difficulty. Answers/progress are never cached
   // here.
-  String _cacheKey(String nodeId, QuestionDifficulty? difficulty) =>
-      _cache.publicKey(
-        'questions.${_localeCubit.state.databaseLocale}.$nodeId.'
-        '${difficulty?.dbValue ?? 'all'}',
-      );
+  String _cacheKey(
+    String nodeId,
+    QuestionDifficulty? difficulty,
+  ) => _cache.publicKey(
+    'questions.${_localeCubit.state.databaseLocale}.$nodeId.'
+    '${difficulty?.dbValue ?? 'all'}.${_categorySource()?.dbValue ?? 'all'}',
+  );
 
   List<Question>? _readCached(String nodeId, QuestionDifficulty? difficulty) {
     final raw = _cache.read(_cacheKey(nodeId, difficulty));
@@ -42,16 +56,11 @@ class QuestionRepositoryImpl implements QuestionRepository {
     QuestionDifficulty? difficulty,
   }) async {
     try {
-      final rows = await _client
-          .rpc<List<dynamic>>(
-            'get_catalog_questions',
-            params: {
-              'p_catalog_node_id': catalogNodeId,
-              'p_difficulty': difficulty?.dbValue,
-              'p_locale': _localeCubit.state.databaseLocale,
-            },
-          )
-          .withRequestTimeout(const Duration(seconds: 8));
+      final rows = await categoryRpc(_client, 'get_catalog_questions', {
+        'p_catalog_node_id': catalogNodeId,
+        'p_difficulty': difficulty?.dbValue,
+        'p_locale': _localeCubit.state.databaseLocale,
+      }, _categorySource()).withRequestTimeout(const Duration(seconds: 8));
       final questions = rows
           .cast<Map<String, dynamic>>()
           .map(_fromJson)

@@ -13,7 +13,7 @@ class SubjectCard extends StatelessWidget {
     this.justEnteredFocus = false,
   });
 
-  final Subject subject;
+  final SubjectLike subject;
   final AppLanguage language;
   final VoidCallback onTap;
   final bool inFocus;

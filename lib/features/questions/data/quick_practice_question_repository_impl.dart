@@ -6,6 +6,8 @@ import 'package:aura/core/network/request_guard.dart';
 import 'package:aura/core/sync/pending_sync_queue.dart';
 import 'package:aura/core/error/result.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
+import 'package:aura/features/content_category/data/category_rpc.dart';
+import 'package:aura/features/content_category/domain/content_category.dart';
 import 'package:aura/features/questions/domain/entities/question.dart';
 import 'package:aura/features/questions/domain/entities/question_difficulty.dart';
 import 'package:aura/features/questions/domain/repositories/question_repository.dart';
@@ -28,8 +30,14 @@ class QuickPracticeQuestionRepositoryImpl implements QuestionRepository {
     this._localeCubit,
     this._cache,
     this._queue,
-    this._monitor,
-  );
+    this._monitor, {
+    ContentCategory? Function()? categorySource,
+  }) : _categorySource = categorySource ?? _noCategory;
+
+  static ContentCategory? _noCategory() => null;
+
+  /// The objective being studied; null = every category.
+  final ContentCategory? Function() _categorySource;
 
   /// How many questions one round of quick practice serves.
   static const deckSize = 10;
@@ -50,7 +58,10 @@ class QuickPracticeQuestionRepositoryImpl implements QuestionRepository {
     );
     final skip = _queue.pendingAnswerIds();
     final byId = <String, Question>{};
-    for (final key in _cache.keysWithPrefix(prefix)) {
+    // Only decks saved for the objective being studied.
+    final suffix = '.${_categorySource()?.dbValue ?? 'all'}';
+    for (final key
+        in _cache.keysWithPrefix(prefix).where((k) => k.endsWith(suffix))) {
       final raw = _cache.read(key);
       if (raw is! List) continue;
       for (final row in raw) {
@@ -76,15 +87,10 @@ class QuickPracticeQuestionRepositoryImpl implements QuestionRepository {
       return Error(NetworkFailure());
     }
     try {
-      final rows = await _client
-          .rpc<List<dynamic>>(
-            'get_quick_practice_questions',
-            params: {
-              'p_limit': deckSize,
-              'p_locale': _localeCubit.state.databaseLocale,
-            },
-          )
-          .withRequestTimeout(const Duration(seconds: 8));
+      final rows = await categoryRpc(_client, 'get_quick_practice_questions', {
+        'p_limit': deckSize,
+        'p_locale': _localeCubit.state.databaseLocale,
+      }, _categorySource()).withRequestTimeout(const Duration(seconds: 8));
       final questions = rows
           .cast<Map<String, dynamic>>()
           .map(_fromJson)

@@ -3,12 +3,24 @@ import 'package:aura/core/cache/offline_cache.dart';
 import 'package:aura/core/error/result.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/network/request_guard.dart';
+import 'package:aura/features/content_category/data/category_rpc.dart';
+import 'package:aura/features/content_category/domain/content_category.dart';
 import 'package:aura/features/catalog/domain/entities/catalog_node.dart';
 import 'package:aura/features/catalog/domain/repositories/catalog_repository.dart';
 import 'package:aura/features/questions/domain/entities/question_difficulty.dart';
 
 class CatalogRepositoryImpl implements CatalogRepository {
-  CatalogRepositoryImpl(this._client, this._localeCubit, this._cache);
+  CatalogRepositoryImpl(
+    this._client,
+    this._localeCubit,
+    this._cache, {
+    ContentCategory? Function()? categorySource,
+  }) : _categorySource = categorySource ?? _noCategory;
+
+  static ContentCategory? _noCategory() => null;
+
+  /// The objective being studied; null = no filter.
+  final ContentCategory? Function() _categorySource;
 
   final SupabaseClient _client;
   final LocaleCubit _localeCubit;
@@ -22,7 +34,8 @@ class CatalogRepositoryImpl implements CatalogRepository {
     QuestionDifficulty? difficulty,
   ) => _cache.publicKey(
     'catalog.${_localeCubit.state.databaseLocale}.$subject.'
-    '${parentId ?? 'root'}.${difficulty?.dbValue ?? 'all'}',
+    '${parentId ?? 'root'}.${difficulty?.dbValue ?? 'all'}.'
+    '${_categorySource()?.dbValue ?? 'all'}',
   );
 
   @override
@@ -77,16 +90,11 @@ class CatalogRepositoryImpl implements CatalogRepository {
     required String subject,
     required String? parentId,
   }) async {
-    final result = await _client
-        .rpc<List<dynamic>>(
-          'catalog_children',
-          params: {
-            'p_subject': subject,
-            'p_parent': parentId,
-            'p_locale': _localeCubit.state.databaseLocale,
-          },
-        )
-        .withRequestTimeout();
+    final result = await categoryRpc(_client, 'catalog_children', {
+      'p_subject': subject,
+      'p_parent': parentId,
+      'p_locale': _localeCubit.state.databaseLocale,
+    }, _categorySource()).withRequestTimeout();
     return result.cast<Map<String, dynamic>>();
   }
 
@@ -95,17 +103,13 @@ class CatalogRepositoryImpl implements CatalogRepository {
     required String? parentId,
     required QuestionDifficulty difficulty,
   }) async {
-    final result = await _client
-        .rpc<List<dynamic>>(
-          'catalog_children_with_difficulty',
-          params: {
-            'p_subject': subject,
-            'p_parent': parentId,
-            'p_difficulty': difficulty.dbValue,
-            'p_locale': _localeCubit.state.databaseLocale,
-          },
-        )
-        .withRequestTimeout();
+    final result =
+        await categoryRpc(_client, 'catalog_children_with_difficulty', {
+          'p_subject': subject,
+          'p_parent': parentId,
+          'p_difficulty': difficulty.dbValue,
+          'p_locale': _localeCubit.state.databaseLocale,
+        }, _categorySource()).withRequestTimeout();
     return result.cast<Map<String, dynamic>>();
   }
 }
