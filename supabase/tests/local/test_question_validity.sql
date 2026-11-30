@@ -35,9 +35,12 @@ select t_ok((select question_count from content_category_subjects('enem') where 
 select t_ok((select total from catalog_node_progress(array['00000000-0000-0000-0000-00000000d001'::uuid])) = 2, 'catalog_node_progress total só vigentes');
 
 set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000f2';
-select t_ok((select count(*) from get_quick_practice_questions(10, 'pt-BR')) = 3, 'prática rápida sem vencida (a sobrecarga de 1 arg é ambígua em SQL puro; PostgREST a chama por nome)');
+select t_ok((select count(*) from get_quick_practice_questions(10)) = 3, 'prática rápida (1 arg, sem ambiguidade) sem vencida');
 select t_ok((select count(*) from get_quick_practice_questions(10, 'pt-BR', 'enem')) = 3, 'prática rápida com categoria: b1, b2, b4');
 select t_ok((select available_count from get_mock_exam_availability() where subject = 'matematica' and difficulty = 'misto') = 1, 'disponibilidade de simulado');
+select t_ok((select available_count from get_mock_exam_availability('enem') where subject = 'matematica' and difficulty = 'misto') = 1, 'disponibilidade com p_category');
+select t_ok((select count(*) from pg_proc where proname in ('get_mock_exam_availability','create_mock_exam','get_quick_practice_questions')) = 3, 'sem sobrecargas duplicadas: 1 de cada');
+select t_ok((select total from catalog_node_progress_by_category(array['00000000-0000-0000-0000-00000000d001'::uuid], null, 'enem')) = 2, 'progresso por objetivo só vigentes');
 select t_ok((select count(*) from user_question_progress where user_id = '00000000-0000-0000-0000-0000000000f2') = 1, 'histórico do usuário preservado');
 
 -- gate de admin

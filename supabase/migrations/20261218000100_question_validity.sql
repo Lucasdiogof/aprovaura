@@ -1,4 +1,5 @@
 -- Validade e revisão de questões (Atualidades envelhece): questão vencida/em revisão/aposentada deixa de ser SERVIDA.
+-- Depende de: 20261214000100 e 20261217000100 (aplicar nesta ordem; esta recria as RPCs de simulado e progresso por objetivo com servable_questions).
 -- ADITIVA e REVERSÍVEL (rollback: supabase/rollbacks/20261218000100_question_validity.down.sql).
 -- NÃO apaga nem altera `questions`, progresso, favoritos, erros, simulados já criados ou histórico: só some do que é SORTEADO/LISTADO.
 --
@@ -9,7 +10,7 @@
 -- Expiração é derivada de current_date na leitura (UTC): não depende de cron. O dia expires_at ainda vale; vence no dia seguinte.
 --
 -- Filtro CENTRAL: view `servable_questions` (dona = postgres, lê question_provenance que é fechada a anon/authenticated).
--- Toda RPC que sorteia/lista/conta para estudo usa a view no lugar de `questions`. Continuam em `questions` (histórico legível):
+-- Toda RPC que sorteia/lista/conta para estudo usa a view no lugar de `questions` (inclui as de 20261217: simulados com p_category e catalog_node_progress_by_category).
 -- get_mock_exam_items/finish_mock_exam (simulado já criado), favoritos, erros, my_subject_activity, painéis admin/parceiro.
 
 alter table question_provenance
@@ -305,46 +306,10 @@ as $$
   limit greatest(p_limit, 1);
 $$;
 
--- Versões de produção que ainda liam `questions` direto.
-CREATE OR REPLACE FUNCTION get_quick_practice_questions(p_limit integer DEFAULT 10)
- RETURNS TABLE(id uuid, catalog_node_id uuid, prompt text, options text[], correct_index integer, explanation text, difficulty text, subject text)
- LANGUAGE sql
- STABLE
-AS $function$
-  with unanswered as (
-    select q.id,
-           q.catalog_node_id,
-           q.prompt,
-           q.options,
-           q.correct_index,
-           q.explanation,
-           q.difficulty,
-           cn.subject,
-           row_number() over (
-             partition by cn.subject order by random()
-           ) as round_index
-    from servable_questions q
-    join catalog_nodes cn on cn.id = q.catalog_node_id
-    where not exists (
-      select 1
-      from user_question_progress up
-      where up.user_id = auth.uid()
-        and up.question_id = q.id
-    )
-  )
-  select id,
-         catalog_node_id,
-         prompt,
-         options,
-         correct_index,
-         explanation,
-         difficulty,
-         subject
-  from unanswered
-  order by round_index, random()
-  limit greatest(p_limit, 1);
-$function$;
+-- Sobrecargas obsoletas: a de 1 argumento é coberta pela de 3 (p_limit com defaults) e causava chamada ambígua.
+drop function if exists get_quick_practice_questions(integer);
 
+-- catalog_node_progress (definição vigente em produção em 30/11/2026, conferida): só o FROM muda.
 CREATE OR REPLACE FUNCTION catalog_node_progress(p_node_ids uuid[], p_difficulty text DEFAULT NULL::text)
  RETURNS TABLE(node_id uuid, total integer, completed integer)
  LANGUAGE sql
@@ -369,34 +334,33 @@ AS $function$
   where p_difficulty is null or q.difficulty = p_difficulty
   group by d.branch_root;
 $function$;
-
-CREATE OR REPLACE FUNCTION get_mock_exam_availability()
- RETURNS TABLE(subject text, difficulty text, available_count integer)
- LANGUAGE sql
- STABLE
-AS $function$
+-- Recriadas sobre a 20261217000100 (assinaturas com p_category): servable_questions + question_in_category.
+drop function if exists get_mock_exam_availability();
+create or replace function get_mock_exam_availability(p_category text default null)
+returns table (subject text, difficulty text, available_count integer)
+language sql stable
+as $$
   with counts as (
     select cn.subject, q.difficulty, count(*)::int as n
     from servable_questions q
     join catalog_nodes cn on cn.id = q.catalog_node_id
-    where cn.subject <> 'atualidades'
+    where cn.subject <> 'atualidades' and question_in_category(q.id, p_category)
     group by cn.subject, q.difficulty
   )
-  select c.subject, c.difficulty, c.n
-  from counts c
+  select c.subject, c.difficulty, c.n from counts c
   union all
-  select c.subject, 'misto', sum(c.n)::int
-  from counts c
-  group by c.subject
+  select c.subject, 'misto', sum(c.n)::int from counts c group by c.subject
   order by 1, 2;
-$function$;
+$$;
 
-CREATE OR REPLACE FUNCTION create_mock_exam(p_config jsonb)
- RETURNS uuid
- LANGUAGE plpgsql
- SECURITY DEFINER
- SET search_path TO 'public'
-AS $function$
+
+drop function if exists create_mock_exam(jsonb);
+create or replace function create_mock_exam(p_config jsonb, p_category text default null)
+returns uuid
+language plpgsql
+security definer
+set search_path = public
+as $$
 declare
   v_user_id uuid := auth.uid();
   v_exam_id uuid;
@@ -452,7 +416,8 @@ begin
     from servable_questions q
     join catalog_nodes cn on cn.id = q.catalog_node_id
     where cn.subject = v_entry.subject
-      and (v_entry.difficulty = 'misto' or q.difficulty = v_entry.difficulty);
+      and (v_entry.difficulty = 'misto' or q.difficulty = v_entry.difficulty)
+      and question_in_category(q.id, p_category);
 
     if v_available < v_entry.question_count then
       raise exception using
@@ -533,6 +498,7 @@ begin
     join servable_questions q
       on q.catalog_node_id = cn.id
      and (c.difficulty = 'misto' or q.difficulty = c.difficulty)
+     and question_in_category(q.id, p_category)
   ) picked
   where picked.rn <= picked.question_count;
 
@@ -547,4 +513,27 @@ begin
 
   return v_exam_id;
 end;
-$function$;
+$$;
+
+
+-- Função NOVA (catalog_node_progress atual fica intacta): totais/concluídas por nó só com questões do objetivo.
+-- "Concluída" = acertada (regra de progress_domain_only.sql). Sem regiões de mapa.
+create or replace function catalog_node_progress_by_category(
+  p_node_ids uuid[], p_difficulty text default null, p_category text default null
+)
+returns table (node_id uuid, total integer, completed integer)
+language sql stable
+as $$
+  with recursive descendants as (
+    select n.id, n.id as branch_root from catalog_nodes n where n.id = any(p_node_ids)
+    union all
+    select c.id, d.branch_root from catalog_nodes c join descendants d on c.parent_id = d.id
+  )
+  select d.branch_root, count(q.id)::int, count(*) filter (where up.is_correct)::int
+  from descendants d
+  join servable_questions q on q.catalog_node_id = d.id
+  left join user_question_progress up on up.question_id = q.id and up.user_id = auth.uid()
+  where (p_difficulty is null or q.difficulty = p_difficulty)
+    and question_in_category(q.id, p_category)
+  group by d.branch_root;
+$$;
