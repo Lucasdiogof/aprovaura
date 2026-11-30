@@ -92,3 +92,10 @@ ESPEC = {
  "dir_militar": ("Direito Penal Militar e Processual Penal Militar (CPM e CPPM), hierarquia e disciplina, estatutos e regulamentos disciplinares por ente (federal, PM/CBM estaduais). Matéria ATIVA (base federal: CF, CPM, CPPM, Lei 6.880/80); normas estaduais de PM/CBM só com dossiê de fontes por ente e `data_referencia`. Preflight de fontes obrigatório; topicos em `ctx.py dir_militar`.", "normativo"),
  "criminologia": ("Escolas criminológicas, teorias do desvio (anomia, associação diferencial, rotulação), vitimologia, prevenção e política criminal. Matéria ATIVA: atribuir teorias a autores só com fonte; sem doutrina inventada; indicadores só com ano-base (Atlas da Violência/Anuário FBSP no cache); tópicos em `ctx.py criminologia`.", "factual"),
 }
+
+ESPEC.update({
+ "marketing": ("Marketing: 4Ps, segmentação/posicionamento, comportamento do consumidor, produto/serviço, preço, praça, comunicação, CRM e métricas. Base didática: OpenStax Principles of Marketing (conceitos estáveis; fórmulas de preço/margem validadas por código). Distinto de adm_geral e educacao_financeira.", "calculo"),
+ "psicologia": ("Psicologia Geral: história/métodos, biopsicologia, percepção, consciência, aprendizagem/memória, desenvolvimento, personalidade, psicologia social, saúde, transtornos e terapias. Atribuir teorias a autores só com certeza; NÃO é psicologia_educacao (aprendizagem escolar); transtornos conforme critérios consolidados, sem diagnóstico.", "factual"),
+ "etica_empresarial": ("Ética empresarial: teorias éticas, stakeholders, deveres empregado/empregador, direitos, sociedade/ambiente, dilemas profissionais. NÃO é etica_servico_publico (Decreto 1.171/94, Lei 8.112); casos corporativos, sem legislação do serviço público.", "factual"),
+ "politica_comparada": ("Ciência política e política comparada: Estado, regimes, partidos, eleições, mídia/opinião, grupos de interesse e instituições dos EUA (federalismo, Congresso, Presidência, tribunais, direitos civis). Sempre identificar o país; NÃO confundir com dir_constitucional brasileiro; dados eleitorais com ano-base.", "factual"),
+})

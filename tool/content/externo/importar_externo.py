@@ -10,6 +10,11 @@ OBRIG = ["id", "hash_conteudo", "enunciado", "alternativas", "gabarito", "licenc
 TAGS_OK = {"p", "span", "sub", "sup", "em", "strong", "b", "i", "math", "mrow", "mi", "mn", "mo", "msup", "msub", "msubsup", "mfrac", "msqrt", "mroot", "mtext", "mspace", "mover", "munder", "munderover", "mtable", "mtr", "mtd", "mstyle", "mfenced", "ul", "ol", "li", "br", "table", "tr", "td", "th", "thead", "tbody", "caption", "img", "semantics", "annotation", "mpadded", "menclose", "mphantom", "mmultiscripts", "none", "mprescripts", "a", "div", "tfoot", "colgroup", "col", "cite", "code", "pre", "q", "blockquote", "figure", "figcaption", "dl", "dt", "dd", "hr", "small", "sc", "u", "s"}
 POSICAO = re.compile(r"\b(all|none|neither|both) of the (above|following|answers|choices)\b|\b(a|b|c|d) (and|or|&) (a|b|c|d)\b|\bboth \(?[abcd]\)?\b|\b(above|previous|preceding) (answer|choice|statement)s?\b|\ball the above\b|\bnone of these\b", re.I)
 
+def _retidas():
+    p = os.path.join(ST, "objetivas_piloto_processado.jsonl")
+    return {json.loads(l)["original"]["id"] for l in open(p, encoding="utf-8") if '"retida_para_revisao"' in l} if os.path.exists(p) else set()
+RETIDAS = _retidas()
+
 def ler():
     return [json.loads(l) for l in open(os.path.join(PK, "QUESTOES_RECURSOS_ABERTOS.jsonl"), encoding="utf-8") if l.strip()]
 def csvids(rel, col):
@@ -54,6 +59,8 @@ def piloto_obj(R, n):
         if POSICAO.search(txt(al)) or POSICAO.search(e): rej["depende_da_posicao"] += 1; continue
         if r.get("precisa_imagem") or r.get("precisa_texto_apoio"): rej["precisa_imagem_ou_apoio"] += 1; continue
         if len(e) < 25: rej["enunciado_curto"] += 1; continue
+        if r["id"] in RETIDAS: rej["retida_no_piloto"] += 1; continue
+        if r["materia"] == "estatistica" and len(re.findall(r"\d", e)) < 2: rej["estatistica_sem_dados_no_enunciado"] += 1; continue
         if len({txt(a["texto"]).lower() for a in r["alternativas"]}) < 4: rej["alternativas_repetidas"] += 1; continue
         ok.append(r)
     # dedupe interno por assinatura (apenas aponta; nada é apagado)

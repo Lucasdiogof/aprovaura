@@ -413,3 +413,50 @@ M|saude_publica_sus|Saúde Pública e SUS|Saúde e Sociedade|C|incluir-meta-redu
 T|principios_sus|Princípios e organização do SUS|F|
 T|atencao_vigilancia|Atenção básica e vigilância em saúde|I|
 T|financiamento_controle_social|Financiamento e controle social|I|
+M|marketing|Marketing|Gestão|C,V|incluir|2|400|Conceito e evolução do marketing, ambiente e comportamento do consumidor, segmentação e posicionamento, mix de marketing (4Ps), produtos e serviços, preço, distribuição, comunicação, CRM e métricas. Distinta de Administração Geral (teorias e funções) e de Educação Financeira.|Aplicar conceitos de marketing a situações de mercado; distinguir os elementos do mix; interpretar métricas e comportamento do consumidor|openstax-marketing,bancas-programas,vestibulares-programas
+T|conceito_evolucao|Conceito e evolução do marketing (orientações de mercado)|F|
+T|ambiente_mercado|Ambiente de marketing e análise de mercado (macro e microambiente, SWOT)|F|conceito_evolucao
+T|comportamento_consumidor|Comportamento do consumidor e processo de decisão de compra|I|conceito_evolucao
+T|segmentacao_posicionamento|Segmentação, público-alvo e posicionamento|I|ambiente_mercado
+T|produto_inovacao|Produto, marca, ciclo de vida e desenvolvimento de novos produtos|I|segmentacao_posicionamento
+T|servicos|Marketing de serviços (classificação, qualidade e lacunas)|I|produto_inovacao
+T|preco|Preço: objetivos, métodos de precificação e elasticidade|I|produto_inovacao
+T|distribuicao|Praça: canais de distribuição e varejo|I|produto_inovacao
+T|comunicacao|Promoção: comunicação integrada, propaganda e marketing digital|I|produto_inovacao
+T|crm_relacionamento|Relacionamento com o cliente (CRM), fidelização e valor do cliente|A|comportamento_consumidor
+T|metricas_pesquisa|Pesquisa de mercado e métricas de marketing|A|segmentacao_posicionamento
+T|marketing_publico_etica|Marketing social, setor público e responsabilidade de marketing|A|comunicacao
+M|psicologia|Psicologia Geral|Humanas|C,V|incluir|2|350|Psicologia como ciência: história e métodos, biopsicologia, sensação e percepção, consciência, aprendizagem e memória, desenvolvimento, personalidade, psicologia social, saúde, transtornos e tratamentos, psicologia organizacional. NÃO é Psicologia da Educação (aprendizagem escolar, teorias pedagógicas).|Identificar conceitos, teorias e métodos da psicologia; relacionar fenômenos psicológicos a situações do cotidiano; distinguir transtornos, abordagens e tratamentos|openstax-psychology,bancas-programas,vestibulares-programas
+T|historia_metodos|Introdução à psicologia: história, escolas e métodos de pesquisa|F|
+T|biopsicologia|Biopsicologia: sistema nervoso, cérebro e comportamento|I|historia_metodos
+T|sensacao_percepcao|Sensação e percepção|I|biopsicologia
+T|consciencia|Estados de consciência (sono, sonhos, atenção, substâncias)|I|biopsicologia
+T|aprendizagem_memoria|Aprendizagem, memória e cognição|I|historia_metodos
+T|desenvolvimento|Psicologia do desenvolvimento ao longo da vida|I|historia_metodos
+T|personalidade|Personalidade: teorias e avaliação|I|historia_metodos
+T|psicologia_social|Psicologia social: influência, conformidade, atitudes e preconceito|I|historia_metodos
+T|estresse_saude|Estresse, estilo de vida e saúde|I|biopsicologia
+T|transtornos|Transtornos psicológicos: critérios e classificação|A|personalidade
+T|terapias|Terapias e tratamentos psicológicos|A|transtornos
+T|psicologia_organizacional|Psicologia industrial-organizacional e do trabalho|A|psicologia_social
+M|etica_empresarial|Ética Empresarial|Gestão|C|incluir|2|300|Fundamentos de ética aplicados aos negócios: ética da Antiguidade à atualidade, stakeholders, direitos e deveres entre empregado e empregador, responsabilidade social e ambiental, cultura e ética, profissões e tendências do trabalho. NÃO é Ética no Serviço Público (Decreto 1.171/94, Lei 8.112).|Aplicar referenciais éticos a dilemas empresariais; identificar stakeholders e deveres; distinguir conformidade, ética e responsabilidade social|openstax-business-ethics,bancas-programas
+T|fundamentos_etica|Por que a ética importa; teorias éticas da Antiguidade à atualidade|F|
+T|stakeholders|Definição e priorização de stakeholders|F|fundamentos_etica
+T|cultura_tempo|Cultura, tempo e ética nos negócios|I|fundamentos_etica
+T|empregado_deveres|O que o empregado deve ao empregador (lealdade, conflito de interesses, sigilo)|I|stakeholders
+T|empregador_deveres|O que o empregador deve ao empregado (condições, remuneração, não discriminação)|I|stakeholders
+T|direitos_respeito|Reconhecer e respeitar direitos de todos (diversidade, assédio, privacidade)|I|empregador_deveres
+T|sociedade_ambiente_governo|Stakeholders especiais: sociedade, meio ambiente e governo|I|stakeholders
+T|profissoes_dilemas|Profissões sob análise (finanças, contabilidade, marketing, tecnologia) e dilemas|A|direitos_respeito
+T|trabalho_tendencias|Ambientes de trabalho em mudança e tendências futuras|A|direitos_respeito
+M|politica_comparada|Ciência Política e Política Comparada|Humanas|C,V|incluir|2|300|Conceitos de ciência política (Estado, poder, regimes, partidos, eleições, grupos de interesse, opinião pública, mídia) e estudo comparado de sistemas políticos com apoio no caso dos Estados Unidos (federalismo, Congresso, Presidência, tribunais, direitos civis). NÃO é Direito Constitucional brasileiro: o caso estrangeiro deve ser identificado como tal e comparado, nunca confundido com a CF/88.|Comparar instituições políticas de países; identificar conceitos de ciência política em situações concretas; distinguir o sistema dos EUA do brasileiro|openstax-american-government,bancas-programas,vestibulares-programas
+T|estado_poder_regimes|Estado, poder, legitimidade e tipos de regime|F|
+T|constituicao_federalismo|Constituição, origens e federalismo comparado|I|estado_poder_regimes
+T|legislativo|Poder Legislativo comparado (Congresso dos EUA)|I|constituicao_federalismo
+T|executivo_burocracia|Executivo, presidencialismo e burocracia|I|constituicao_federalismo
+T|judiciario|Judiciário e controle de constitucionalidade comparado|I|constituicao_federalismo
+T|direitos_liberdades|Liberdades civis e direitos civis|I|constituicao_federalismo
+T|eleicoes_partidos|Eleições, voto, partidos e sistemas eleitorais|I|estado_poder_regimes
+T|opiniao_midia_grupos|Opinião pública, mídia e grupos de interesse|I|eleicoes_partidos
+T|governo_estadual_local|Governos estaduais e locais; relações intergovernamentais|I|constituicao_federalismo
+T|politica_externa|Política externa e relações internacionais|A|executivo_burocracia

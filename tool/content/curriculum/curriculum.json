@@ -3839,6 +3839,424 @@
      "prerequisitos": []
     }
    ]
+  },
+  {
+   "slug": "marketing",
+   "nome": "Marketing",
+   "area": "Gestão",
+   "categorias": [
+    "C",
+    "V"
+   ],
+   "decisao": "incluir",
+   "fase": "2",
+   "meta": 400,
+   "descricao": "Conceito e evolução do marketing, ambiente e comportamento do consumidor, segmentação e posicionamento, mix de marketing (4Ps), produtos e serviços, preço, distribuição, comunicação, CRM e métricas. Distinta de Administração Geral (teorias e funções) e de Educação Financeira.",
+   "competencias": "Aplicar conceitos de marketing a situações de mercado; distinguir os elementos do mix; interpretar métricas e comportamento do consumidor",
+   "fontes": [
+    "openstax-marketing",
+    "bancas-programas",
+    "vestibulares-programas"
+   ],
+   "topicos": [
+    {
+     "id": "marketing.conceito_evolucao",
+     "nome": "Conceito e evolução do marketing (orientações de mercado)",
+     "nivel": "fundamental",
+     "prerequisitos": []
+    },
+    {
+     "id": "marketing.ambiente_mercado",
+     "nome": "Ambiente de marketing e análise de mercado (macro e microambiente, SWOT)",
+     "nivel": "fundamental",
+     "prerequisitos": [
+      "marketing.conceito_evolucao"
+     ]
+    },
+    {
+     "id": "marketing.comportamento_consumidor",
+     "nome": "Comportamento do consumidor e processo de decisão de compra",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "marketing.conceito_evolucao"
+     ]
+    },
+    {
+     "id": "marketing.segmentacao_posicionamento",
+     "nome": "Segmentação, público-alvo e posicionamento",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "marketing.ambiente_mercado"
+     ]
+    },
+    {
+     "id": "marketing.produto_inovacao",
+     "nome": "Produto, marca, ciclo de vida e desenvolvimento de novos produtos",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "marketing.segmentacao_posicionamento"
+     ]
+    },
+    {
+     "id": "marketing.servicos",
+     "nome": "Marketing de serviços (classificação, qualidade e lacunas)",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "marketing.produto_inovacao"
+     ]
+    },
+    {
+     "id": "marketing.preco",
+     "nome": "Preço: objetivos, métodos de precificação e elasticidade",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "marketing.produto_inovacao"
+     ]
+    },
+    {
+     "id": "marketing.distribuicao",
+     "nome": "Praça: canais de distribuição e varejo",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "marketing.produto_inovacao"
+     ]
+    },
+    {
+     "id": "marketing.comunicacao",
+     "nome": "Promoção: comunicação integrada, propaganda e marketing digital",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "marketing.produto_inovacao"
+     ]
+    },
+    {
+     "id": "marketing.crm_relacionamento",
+     "nome": "Relacionamento com o cliente (CRM), fidelização e valor do cliente",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "marketing.comportamento_consumidor"
+     ]
+    },
+    {
+     "id": "marketing.metricas_pesquisa",
+     "nome": "Pesquisa de mercado e métricas de marketing",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "marketing.segmentacao_posicionamento"
+     ]
+    },
+    {
+     "id": "marketing.marketing_publico_etica",
+     "nome": "Marketing social, setor público e responsabilidade de marketing",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "marketing.comunicacao"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "psicologia",
+   "nome": "Psicologia Geral",
+   "area": "Humanas",
+   "categorias": [
+    "C",
+    "V"
+   ],
+   "decisao": "incluir",
+   "fase": "2",
+   "meta": 350,
+   "descricao": "Psicologia como ciência: história e métodos, biopsicologia, sensação e percepção, consciência, aprendizagem e memória, desenvolvimento, personalidade, psicologia social, saúde, transtornos e tratamentos, psicologia organizacional. NÃO é Psicologia da Educação (aprendizagem escolar, teorias pedagógicas).",
+   "competencias": "Identificar conceitos, teorias e métodos da psicologia; relacionar fenômenos psicológicos a situações do cotidiano; distinguir transtornos, abordagens e tratamentos",
+   "fontes": [
+    "openstax-psychology",
+    "bancas-programas",
+    "vestibulares-programas"
+   ],
+   "topicos": [
+    {
+     "id": "psicologia.historia_metodos",
+     "nome": "Introdução à psicologia: história, escolas e métodos de pesquisa",
+     "nivel": "fundamental",
+     "prerequisitos": []
+    },
+    {
+     "id": "psicologia.biopsicologia",
+     "nome": "Biopsicologia: sistema nervoso, cérebro e comportamento",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "psicologia.historia_metodos"
+     ]
+    },
+    {
+     "id": "psicologia.sensacao_percepcao",
+     "nome": "Sensação e percepção",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "psicologia.biopsicologia"
+     ]
+    },
+    {
+     "id": "psicologia.consciencia",
+     "nome": "Estados de consciência (sono, sonhos, atenção, substâncias)",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "psicologia.biopsicologia"
+     ]
+    },
+    {
+     "id": "psicologia.aprendizagem_memoria",
+     "nome": "Aprendizagem, memória e cognição",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "psicologia.historia_metodos"
+     ]
+    },
+    {
+     "id": "psicologia.desenvolvimento",
+     "nome": "Psicologia do desenvolvimento ao longo da vida",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "psicologia.historia_metodos"
+     ]
+    },
+    {
+     "id": "psicologia.personalidade",
+     "nome": "Personalidade: teorias e avaliação",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "psicologia.historia_metodos"
+     ]
+    },
+    {
+     "id": "psicologia.psicologia_social",
+     "nome": "Psicologia social: influência, conformidade, atitudes e preconceito",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "psicologia.historia_metodos"
+     ]
+    },
+    {
+     "id": "psicologia.estresse_saude",
+     "nome": "Estresse, estilo de vida e saúde",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "psicologia.biopsicologia"
+     ]
+    },
+    {
+     "id": "psicologia.transtornos",
+     "nome": "Transtornos psicológicos: critérios e classificação",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "psicologia.personalidade"
+     ]
+    },
+    {
+     "id": "psicologia.terapias",
+     "nome": "Terapias e tratamentos psicológicos",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "psicologia.transtornos"
+     ]
+    },
+    {
+     "id": "psicologia.psicologia_organizacional",
+     "nome": "Psicologia industrial-organizacional e do trabalho",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "psicologia.psicologia_social"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "etica_empresarial",
+   "nome": "Ética Empresarial",
+   "area": "Gestão",
+   "categorias": [
+    "C"
+   ],
+   "decisao": "incluir",
+   "fase": "2",
+   "meta": 300,
+   "descricao": "Fundamentos de ética aplicados aos negócios: ética da Antiguidade à atualidade, stakeholders, direitos e deveres entre empregado e empregador, responsabilidade social e ambiental, cultura e ética, profissões e tendências do trabalho. NÃO é Ética no Serviço Público (Decreto 1.171/94, Lei 8.112).",
+   "competencias": "Aplicar referenciais éticos a dilemas empresariais; identificar stakeholders e deveres; distinguir conformidade, ética e responsabilidade social",
+   "fontes": [
+    "openstax-business-ethics",
+    "bancas-programas"
+   ],
+   "topicos": [
+    {
+     "id": "etica_empresarial.fundamentos_etica",
+     "nome": "Por que a ética importa; teorias éticas da Antiguidade à atualidade",
+     "nivel": "fundamental",
+     "prerequisitos": []
+    },
+    {
+     "id": "etica_empresarial.stakeholders",
+     "nome": "Definição e priorização de stakeholders",
+     "nivel": "fundamental",
+     "prerequisitos": [
+      "etica_empresarial.fundamentos_etica"
+     ]
+    },
+    {
+     "id": "etica_empresarial.cultura_tempo",
+     "nome": "Cultura, tempo e ética nos negócios",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "etica_empresarial.fundamentos_etica"
+     ]
+    },
+    {
+     "id": "etica_empresarial.empregado_deveres",
+     "nome": "O que o empregado deve ao empregador (lealdade, conflito de interesses, sigilo)",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "etica_empresarial.stakeholders"
+     ]
+    },
+    {
+     "id": "etica_empresarial.empregador_deveres",
+     "nome": "O que o empregador deve ao empregado (condições, remuneração, não discriminação)",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "etica_empresarial.stakeholders"
+     ]
+    },
+    {
+     "id": "etica_empresarial.direitos_respeito",
+     "nome": "Reconhecer e respeitar direitos de todos (diversidade, assédio, privacidade)",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "etica_empresarial.empregador_deveres"
+     ]
+    },
+    {
+     "id": "etica_empresarial.sociedade_ambiente_governo",
+     "nome": "Stakeholders especiais: sociedade, meio ambiente e governo",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "etica_empresarial.stakeholders"
+     ]
+    },
+    {
+     "id": "etica_empresarial.profissoes_dilemas",
+     "nome": "Profissões sob análise (finanças, contabilidade, marketing, tecnologia) e dilemas",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "etica_empresarial.direitos_respeito"
+     ]
+    },
+    {
+     "id": "etica_empresarial.trabalho_tendencias",
+     "nome": "Ambientes de trabalho em mudança e tendências futuras",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "etica_empresarial.direitos_respeito"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "politica_comparada",
+   "nome": "Ciência Política e Política Comparada",
+   "area": "Humanas",
+   "categorias": [
+    "C",
+    "V"
+   ],
+   "decisao": "incluir",
+   "fase": "2",
+   "meta": 300,
+   "descricao": "Conceitos de ciência política (Estado, poder, regimes, partidos, eleições, grupos de interesse, opinião pública, mídia) e estudo comparado de sistemas políticos com apoio no caso dos Estados Unidos (federalismo, Congresso, Presidência, tribunais, direitos civis). NÃO é Direito Constitucional brasileiro: o caso estrangeiro deve ser identificado como tal e comparado, nunca confundido com a CF/88.",
+   "competencias": "Comparar instituições políticas de países; identificar conceitos de ciência política em situações concretas; distinguir o sistema dos EUA do brasileiro",
+   "fontes": [
+    "openstax-american-government",
+    "bancas-programas",
+    "vestibulares-programas"
+   ],
+   "topicos": [
+    {
+     "id": "politica_comparada.estado_poder_regimes",
+     "nome": "Estado, poder, legitimidade e tipos de regime",
+     "nivel": "fundamental",
+     "prerequisitos": []
+    },
+    {
+     "id": "politica_comparada.constituicao_federalismo",
+     "nome": "Constituição, origens e federalismo comparado",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "politica_comparada.estado_poder_regimes"
+     ]
+    },
+    {
+     "id": "politica_comparada.legislativo",
+     "nome": "Poder Legislativo comparado (Congresso dos EUA)",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "politica_comparada.constituicao_federalismo"
+     ]
+    },
+    {
+     "id": "politica_comparada.executivo_burocracia",
+     "nome": "Executivo, presidencialismo e burocracia",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "politica_comparada.constituicao_federalismo"
+     ]
+    },
+    {
+     "id": "politica_comparada.judiciario",
+     "nome": "Judiciário e controle de constitucionalidade comparado",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "politica_comparada.constituicao_federalismo"
+     ]
+    },
+    {
+     "id": "politica_comparada.direitos_liberdades",
+     "nome": "Liberdades civis e direitos civis",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "politica_comparada.constituicao_federalismo"
+     ]
+    },
+    {
+     "id": "politica_comparada.eleicoes_partidos",
+     "nome": "Eleições, voto, partidos e sistemas eleitorais",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "politica_comparada.estado_poder_regimes"
+     ]
+    },
+    {
+     "id": "politica_comparada.opiniao_midia_grupos",
+     "nome": "Opinião pública, mídia e grupos de interesse",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "politica_comparada.eleicoes_partidos"
+     ]
+    },
+    {
+     "id": "politica_comparada.governo_estadual_local",
+     "nome": "Governos estaduais e locais; relações intergovernamentais",
+     "nivel": "intermediário",
+     "prerequisitos": [
+      "politica_comparada.constituicao_federalismo"
+     ]
+    },
+    {
+     "id": "politica_comparada.politica_externa",
+     "nome": "Política externa e relações internacionais",
+     "nivel": "avançado",
+     "prerequisitos": [
+      "politica_comparada.executivo_burocracia"
+     ]
+    }
+   ]
   }
  ]
 }

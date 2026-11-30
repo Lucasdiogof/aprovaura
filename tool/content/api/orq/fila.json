@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30T00:51:15",
+ "atualizado_em": "2026-11-30T01:32:27",
  "tarefas": [
   {
    "agente": "auditor-legislacao",
@@ -39205,7 +39205,10 @@
   {
    "agente": "esp-biologia",
    "area": "biologia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T00:59:54",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39217,13 +39220,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 1.291,
    "execucoes": [
     {
      "em": "2026-11-30T00:44:15",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T00:59:54",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T00:59:54",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "0020-biologia-prod",
@@ -39239,12 +39257,21 @@
    ],
    "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-30T00:59:54",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-historia",
    "area": "historia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T00:59:29",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39256,13 +39283,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 1.291,
    "execucoes": [
     {
      "em": "2026-11-30T00:48:11",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T00:59:29",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T00:59:29",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "0020-historia-prod",
@@ -39278,12 +39320,21 @@
    ],
    "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-30T00:59:29",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-geografia",
    "area": "geografia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:02:25",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39295,13 +39346,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 1.291,
    "execucoes": [
     {
      "em": "2026-11-30T00:51:15",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:02:25",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:02:25",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "0020-geografia-prod",
@@ -39317,7 +39383,13 @@
    ],
    "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-30T01:02:25",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-criminologia",
@@ -39511,7 +39583,11 @@
   {
    "agente": null,
    "area": null,
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:04:20",
+    "rc": 0,
+    "saida": "fisica] correta=mais longa em 15% (alerta >35%); gabarito A-D [25, 25, 25, 25]\n  [geografia] correta=mais longa em 6% (alerta >35%); gabarito A-D [25, 23, 25, 25]\n  [historia] correta=mais longa em 22% (alerta >35%); gabarito A-D [25, 25, 25, 25]\n  [matematica] correta=mais longa em 3% (alerta >35%); gabarito A-D [25, 25, 25, 25]\n  [portugues] correta=mais longa em 25% (alerta >35%); gabarito A-D [19, 20, 17, 20]\n  [quimica] correta=mais longa em 23% (alerta >35%); gabarito A-D [25, 25, 25, 25]\n"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39534,8 +39610,15 @@
     "0020-dir_financeiro-prod"
    ],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:04:20",
+     "modo": "local",
+     "ok": true
+    }
+   ],
    "id": "0020-ingest",
    "lote": "lote-0020",
    "materia": null,
@@ -39544,14 +39627,18 @@
    "prioridade": 5,
    "qtd": 0,
    "saidas": [],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "ingest",
    "validacao": null
   },
   {
    "agente": null,
    "area": null,
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:04:27",
+    "rc": 0,
+    "saida": "dedupe: 8 duplicatas rejeitadas (nada foi apagado do acervo)\n"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39565,8 +39652,15 @@
     "0020-ingest"
    ],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:04:27",
+     "modo": "local",
+     "ok": true
+    }
+   ],
    "id": "0020-dedupe",
    "lote": "lote-0020",
    "materia": null,
@@ -39575,14 +39669,18 @@
    "prioridade": 5,
    "qtd": 0,
    "saidas": [],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "dedupe",
    "validacao": null
   },
   {
    "agente": null,
    "area": null,
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:04:27",
+    "rc": 0,
+    "saida": "blind-export: {'biologia': 100, 'criminologia': 99, 'dir_financeiro': 99, 'dir_militar': 100, 'fisica': 100, 'geografia': 98, 'historia': 100, 'matematica': 96, 'portugues': 72, 'quimica': 100}\n"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39596,8 +39694,15 @@
     "0020-dedupe"
    ],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:04:27",
+     "modo": "local",
+     "ok": true
+    }
+   ],
    "id": "0020-blind",
    "lote": "lote-0020",
    "materia": null,
@@ -39606,14 +39711,17 @@
    "prioridade": 5,
    "qtd": 0,
    "saidas": [],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "blind_export",
    "validacao": null
   },
   {
    "agente": "valida-gabaritos",
    "area": "portugues",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:18:18",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39629,11 +39737,34 @@
    "entradas": [
     "tool/content/batches/lote-0020/resolucao/portugues_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.178,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:14:30",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:18:18",
+     "evento": "entregue",
+     "linhas": 72,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:18:18",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0020-portugues-cega",
    "lote": "lote-0020",
    "materia": "portugues",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 100 questões de portugues",
    "orcamento_usd": 1.6,
    "prioridade": 5,
@@ -39641,14 +39772,23 @@
    "saidas": [
     "tool/content/batches/lote-0020/resolucao/portugues_0020c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T01:18:18",
+    "linhas": 72,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "matematica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:10:50",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39664,11 +39804,34 @@
    "entradas": [
     "tool/content/batches/lote-0020/resolucao/matematica_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.178,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:04:37",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:10:50",
+     "evento": "entregue",
+     "linhas": 96,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:10:50",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0020-matematica-cega",
    "lote": "lote-0020",
    "materia": "matematica",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 100 questões de matematica",
    "orcamento_usd": 1.6,
    "prioridade": 5,
@@ -39676,14 +39839,23 @@
    "saidas": [
     "tool/content/batches/lote-0020/resolucao/matematica_0020c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T01:10:50",
+    "linhas": 96,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "fisica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:11:05",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39699,11 +39871,34 @@
    "entradas": [
     "tool/content/batches/lote-0020/resolucao/fisica_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.178,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:04:37",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:11:05",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:11:05",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0020-fisica-cega",
    "lote": "lote-0020",
    "materia": "fisica",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 100 questões de fisica",
    "orcamento_usd": 1.6,
    "prioridade": 5,
@@ -39711,14 +39906,23 @@
    "saidas": [
     "tool/content/batches/lote-0020/resolucao/fisica_0020c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T01:11:05",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "quimica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:14:30",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39734,11 +39938,34 @@
    "entradas": [
     "tool/content/batches/lote-0020/resolucao/quimica_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.178,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:09:51",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:14:30",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:14:30",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0020-quimica-cega",
    "lote": "lote-0020",
    "materia": "quimica",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 100 questões de quimica",
    "orcamento_usd": 1.6,
    "prioridade": 5,
@@ -39746,14 +39973,23 @@
    "saidas": [
     "tool/content/batches/lote-0020/resolucao/quimica_0020c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T01:14:30",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "biologia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:09:51",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39769,11 +40005,34 @@
    "entradas": [
     "tool/content/batches/lote-0020/resolucao/biologia_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.178,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:04:37",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:09:51",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:09:51",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0020-biologia-cega",
    "lote": "lote-0020",
    "materia": "biologia",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 100 questões de biologia",
    "orcamento_usd": 1.6,
    "prioridade": 5,
@@ -39781,14 +40040,23 @@
    "saidas": [
     "tool/content/batches/lote-0020/resolucao/biologia_0020c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T01:09:51",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "historia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:15:39",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39804,11 +40072,34 @@
    "entradas": [
     "tool/content/batches/lote-0020/resolucao/historia_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.178,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:10:50",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:15:39",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:15:39",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0020-historia-cega",
    "lote": "lote-0020",
    "materia": "historia",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 100 questões de historia",
    "orcamento_usd": 1.6,
    "prioridade": 5,
@@ -39816,14 +40107,23 @@
    "saidas": [
     "tool/content/batches/lote-0020/resolucao/historia_0020c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T01:15:39",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "geografia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:15:17",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39839,11 +40139,34 @@
    "entradas": [
     "tool/content/batches/lote-0020/resolucao/geografia_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.178,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:11:05",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:15:17",
+     "evento": "entregue",
+     "linhas": 98,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:15:17",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0020-geografia-cega",
    "lote": "lote-0020",
    "materia": "geografia",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 100 questões de geografia",
    "orcamento_usd": 1.6,
    "prioridade": 5,
@@ -39851,14 +40174,23 @@
    "saidas": [
     "tool/content/batches/lote-0020/resolucao/geografia_0020c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T01:15:17",
+    "linhas": 98,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "criminologia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:19:18",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39874,11 +40206,34 @@
    "entradas": [
     "tool/content/batches/lote-0020/resolucao/criminologia_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.178,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:15:17",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:19:18",
+     "evento": "entregue",
+     "linhas": 99,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:19:18",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0020-criminologia-cega",
    "lote": "lote-0020",
    "materia": "criminologia",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 100 questões de criminologia",
    "orcamento_usd": 1.6,
    "prioridade": 5,
@@ -39886,14 +40241,23 @@
    "saidas": [
     "tool/content/batches/lote-0020/resolucao/criminologia_0020c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T01:19:18",
+    "linhas": 99,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "dir_militar",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:23:44",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39909,11 +40273,34 @@
    "entradas": [
     "tool/content/batches/lote-0020/resolucao/dir_militar_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.178,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:15:39",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:23:44",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:23:44",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0020-dir_militar-cega",
    "lote": "lote-0020",
    "materia": "dir_militar",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 100 questões de dir_militar",
    "orcamento_usd": 1.6,
    "prioridade": 5,
@@ -39921,14 +40308,23 @@
    "saidas": [
     "tool/content/batches/lote-0020/resolucao/dir_militar_0020c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T01:23:44",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "dir_financeiro",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:26:21",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39944,11 +40340,34 @@
    "entradas": [
     "tool/content/batches/lote-0020/resolucao/dir_financeiro_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.178,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:18:18",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:26:21",
+     "evento": "entregue",
+     "linhas": 99,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:26:21",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0020-dir_financeiro-cega",
    "lote": "lote-0020",
    "materia": "dir_financeiro",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 100 questões de dir_financeiro",
    "orcamento_usd": 1.6,
    "prioridade": 5,
@@ -39956,14 +40375,24 @@
    "saidas": [
     "tool/content/batches/lote-0020/resolucao/dir_financeiro_0020c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T01:26:21",
+    "linhas": 99,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": null,
    "area": null,
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:26:22",
+    "rc": 0,
+    "saida": ""
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -39986,8 +40415,15 @@
     "0020-dir_financeiro-cega"
    ],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:26:22",
+     "modo": "local",
+     "ok": true
+    }
+   ],
    "id": "0020-ingres",
    "lote": "lote-0020",
    "materia": null,
@@ -39996,7 +40432,7 @@
    "prioridade": 5,
    "qtd": 0,
    "saidas": [],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "ingest_resolution",
    "validacao": null
   },
@@ -40039,7 +40475,10 @@
   {
    "agente": "revisor-pedagogico",
    "area": "matematica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:32:26",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -40056,11 +40495,34 @@
     "tool/content/batches/lote-0020/autoria/matematica.jsonl",
     "tool/content/batches/lote-0020/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.508,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:26:50",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:32:26",
+     "evento": "entregue",
+     "linhas": 96,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:32:26",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0020-matematica-rev",
    "lote": "lote-0020",
    "materia": "matematica",
+   "modo": "assinatura",
    "objetivo": "revisão independente de matematica",
    "orcamento_usd": 1.69,
    "prioridade": 5,
@@ -40068,14 +40530,23 @@
    "saidas": [
     "tool/content/batches/lote-0020/revisao/matematica_0020r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T01:32:26",
+    "linhas": 96,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "fisica",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T01:31:11",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -40092,11 +40563,34 @@
     "tool/content/batches/lote-0020/autoria/fisica.jsonl",
     "tool/content/batches/lote-0020/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.508,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:26:49",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T01:31:11",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T01:31:11",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0020-fisica-rev",
    "lote": "lote-0020",
    "materia": "fisica",
+   "modo": "assinatura",
    "objetivo": "revisão independente de fisica",
    "orcamento_usd": 1.69,
    "prioridade": 5,
@@ -40104,9 +40598,15 @@
    "saidas": [
     "tool/content/batches/lote-0020/revisao/fisica_0020r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T01:31:11",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
@@ -40128,11 +40628,19 @@
     "tool/content/batches/lote-0020/autoria/quimica.jsonl",
     "tool/content/batches/lote-0020/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 0.508,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:31:12",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "0020-quimica-rev",
    "lote": "lote-0020",
    "materia": "quimica",
+   "modo": "assinatura",
    "objetivo": "revisão independente de quimica",
    "orcamento_usd": 1.69,
    "prioridade": 5,
@@ -40140,7 +40648,7 @@
    "saidas": [
     "tool/content/batches/lote-0020/revisao/quimica_0020r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
    "validacao": null
   },
@@ -40164,11 +40672,19 @@
     "tool/content/batches/lote-0020/autoria/biologia.jsonl",
     "tool/content/batches/lote-0020/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 0.508,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:30:52",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "0020-biologia-rev",
    "lote": "lote-0020",
    "materia": "biologia",
+   "modo": "assinatura",
    "objetivo": "revisão independente de biologia",
    "orcamento_usd": 1.69,
    "prioridade": 5,
@@ -40176,7 +40692,7 @@
    "saidas": [
     "tool/content/batches/lote-0020/revisao/biologia_0020r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
    "validacao": null
   },
@@ -40200,11 +40716,19 @@
     "tool/content/batches/lote-0020/autoria/historia.jsonl",
     "tool/content/batches/lote-0020/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "em_execucao",
    "estimativa_usd": 0.508,
+   "execucoes": [
+    {
+     "em": "2026-11-30T01:32:27",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "id": "0020-historia-rev",
    "lote": "lote-0020",
    "materia": "historia",
+   "modo": "assinatura",
    "objetivo": "revisão independente de historia",
    "orcamento_usd": 1.69,
    "prioridade": 5,
@@ -40212,7 +40736,7 @@
    "saidas": [
     "tool/content/batches/lote-0020/revisao/historia_0020r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
    "validacao": null
   },

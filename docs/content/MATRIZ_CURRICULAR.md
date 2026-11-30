@@ -5,9 +5,9 @@ Gerada por `tool/content/gen_matrix.py` a partir de `tool/content/curriculum/` (
 ## Resumo
 
 - Matérias existentes: **16** (14 com banco de questões + Atualidades + Redação). Preservadas integralmente.
-- Matérias novas **incluídas**: **62** · agrupadas: 0 · adiadas: 0.
-- Total de matérias no plano: **78** (referência do dono: ~57+).
-- Meta de planejamento de questões **aprovadas**: existentes 10.150 (hoje há 2.609) + novas 28.750 = **38.900**. É meta, **não** estoque; o progresso real está em `docs/content/COBERTURA.md`.
+- Matérias novas **incluídas**: **66** · agrupadas: 0 · adiadas: 0.
+- Total de matérias no plano: **82** (referência do dono: ~57+).
+- Meta de planejamento de questões **aprovadas**: existentes 10.150 (hoje há 2.609) + novas 30.100 = **40.250**. É meta, **não** estoque; o progresso real está em `docs/content/COBERTURA.md`.
 - Categorias: E = ENEM, V = Vestibulares, C = Concursos. Uma matéria/tópico/questão pode ter 1, 2 ou 3, **sem duplicar a entidade** (ver `docs/content/ARQUITETURA_CLASSIFICACAO.md`).
 - Níveis do tópico: fundamental / intermediário / avançado (preserva `facil/medio/dificil` das questões; distribuição sugerida 30/45/25 sem forçar).
 - Matérias de Direito, Gestão, Finanças, TI e Educação no app exigem código novo (enum `Subject`) — fora do escopo desta etapa.
@@ -1076,3 +1076,90 @@ Competências: Aplicar leis orgânicas do SUS · Fontes: planalto-lei8080, banca
 | `saude_publica_sus.principios_sus` | Princípios e organização do SUS | fundamental | — |
 | `saude_publica_sus.atencao_vigilancia` | Atenção básica e vigilância em saúde | intermediário | — |
 | `saude_publica_sus.financiamento_controle_social` | Financiamento e controle social | intermediário | — |
+
+### Marketing (`marketing`) — Gestão
+
+Categorias: C, V · Decisão: **incluir** · Fase: 2 · Meta: 400
+
+Conceito e evolução do marketing, ambiente e comportamento do consumidor, segmentação e posicionamento, mix de marketing (4Ps), produtos e serviços, preço, distribuição, comunicação, CRM e métricas. Distinta de Administração Geral (teorias e funções) e de Educação Financeira.
+
+Competências: Aplicar conceitos de marketing a situações de mercado; distinguir os elementos do mix; interpretar métricas e comportamento do consumidor · Fontes: openstax-marketing, bancas-programas, vestibulares-programas
+
+| Tópico (id estável) | Nome | Nível | Pré-requisitos |
+|---|---|---|---|
+| `marketing.conceito_evolucao` | Conceito e evolução do marketing (orientações de mercado) | fundamental | — |
+| `marketing.ambiente_mercado` | Ambiente de marketing e análise de mercado (macro e microambiente, SWOT) | fundamental | `conceito_evolucao` |
+| `marketing.comportamento_consumidor` | Comportamento do consumidor e processo de decisão de compra | intermediário | `conceito_evolucao` |
+| `marketing.segmentacao_posicionamento` | Segmentação, público-alvo e posicionamento | intermediário | `ambiente_mercado` |
+| `marketing.produto_inovacao` | Produto, marca, ciclo de vida e desenvolvimento de novos produtos | intermediário | `segmentacao_posicionamento` |
+| `marketing.servicos` | Marketing de serviços (classificação, qualidade e lacunas) | intermediário | `produto_inovacao` |
+| `marketing.preco` | Preço: objetivos, métodos de precificação e elasticidade | intermediário | `produto_inovacao` |
+| `marketing.distribuicao` | Praça: canais de distribuição e varejo | intermediário | `produto_inovacao` |
+| `marketing.comunicacao` | Promoção: comunicação integrada, propaganda e marketing digital | intermediário | `produto_inovacao` |
+| `marketing.crm_relacionamento` | Relacionamento com o cliente (CRM), fidelização e valor do cliente | avançado | `comportamento_consumidor` |
+| `marketing.metricas_pesquisa` | Pesquisa de mercado e métricas de marketing | avançado | `segmentacao_posicionamento` |
+| `marketing.marketing_publico_etica` | Marketing social, setor público e responsabilidade de marketing | avançado | `comunicacao` |
+
+### Psicologia Geral (`psicologia`) — Humanas
+
+Categorias: C, V · Decisão: **incluir** · Fase: 2 · Meta: 350
+
+Psicologia como ciência: história e métodos, biopsicologia, sensação e percepção, consciência, aprendizagem e memória, desenvolvimento, personalidade, psicologia social, saúde, transtornos e tratamentos, psicologia organizacional. NÃO é Psicologia da Educação (aprendizagem escolar, teorias pedagógicas).
+
+Competências: Identificar conceitos, teorias e métodos da psicologia; relacionar fenômenos psicológicos a situações do cotidiano; distinguir transtornos, abordagens e tratamentos · Fontes: openstax-psychology, bancas-programas, vestibulares-programas
+
+| Tópico (id estável) | Nome | Nível | Pré-requisitos |
+|---|---|---|---|
+| `psicologia.historia_metodos` | Introdução à psicologia: história, escolas e métodos de pesquisa | fundamental | — |
+| `psicologia.biopsicologia` | Biopsicologia: sistema nervoso, cérebro e comportamento | intermediário | `historia_metodos` |
+| `psicologia.sensacao_percepcao` | Sensação e percepção | intermediário | `biopsicologia` |
+| `psicologia.consciencia` | Estados de consciência (sono, sonhos, atenção, substâncias) | intermediário | `biopsicologia` |
+| `psicologia.aprendizagem_memoria` | Aprendizagem, memória e cognição | intermediário | `historia_metodos` |
+| `psicologia.desenvolvimento` | Psicologia do desenvolvimento ao longo da vida | intermediário | `historia_metodos` |
+| `psicologia.personalidade` | Personalidade: teorias e avaliação | intermediário | `historia_metodos` |
+| `psicologia.psicologia_social` | Psicologia social: influência, conformidade, atitudes e preconceito | intermediário | `historia_metodos` |
+| `psicologia.estresse_saude` | Estresse, estilo de vida e saúde | intermediário | `biopsicologia` |
+| `psicologia.transtornos` | Transtornos psicológicos: critérios e classificação | avançado | `personalidade` |
+| `psicologia.terapias` | Terapias e tratamentos psicológicos | avançado | `transtornos` |
+| `psicologia.psicologia_organizacional` | Psicologia industrial-organizacional e do trabalho | avançado | `psicologia_social` |
+
+### Ética Empresarial (`etica_empresarial`) — Gestão
+
+Categorias: C · Decisão: **incluir** · Fase: 2 · Meta: 300
+
+Fundamentos de ética aplicados aos negócios: ética da Antiguidade à atualidade, stakeholders, direitos e deveres entre empregado e empregador, responsabilidade social e ambiental, cultura e ética, profissões e tendências do trabalho. NÃO é Ética no Serviço Público (Decreto 1.171/94, Lei 8.112).
+
+Competências: Aplicar referenciais éticos a dilemas empresariais; identificar stakeholders e deveres; distinguir conformidade, ética e responsabilidade social · Fontes: openstax-business-ethics, bancas-programas
+
+| Tópico (id estável) | Nome | Nível | Pré-requisitos |
+|---|---|---|---|
+| `etica_empresarial.fundamentos_etica` | Por que a ética importa; teorias éticas da Antiguidade à atualidade | fundamental | — |
+| `etica_empresarial.stakeholders` | Definição e priorização de stakeholders | fundamental | `fundamentos_etica` |
+| `etica_empresarial.cultura_tempo` | Cultura, tempo e ética nos negócios | intermediário | `fundamentos_etica` |
+| `etica_empresarial.empregado_deveres` | O que o empregado deve ao empregador (lealdade, conflito de interesses, sigilo) | intermediário | `stakeholders` |
+| `etica_empresarial.empregador_deveres` | O que o empregador deve ao empregado (condições, remuneração, não discriminação) | intermediário | `stakeholders` |
+| `etica_empresarial.direitos_respeito` | Reconhecer e respeitar direitos de todos (diversidade, assédio, privacidade) | intermediário | `empregador_deveres` |
+| `etica_empresarial.sociedade_ambiente_governo` | Stakeholders especiais: sociedade, meio ambiente e governo | intermediário | `stakeholders` |
+| `etica_empresarial.profissoes_dilemas` | Profissões sob análise (finanças, contabilidade, marketing, tecnologia) e dilemas | avançado | `direitos_respeito` |
+| `etica_empresarial.trabalho_tendencias` | Ambientes de trabalho em mudança e tendências futuras | avançado | `direitos_respeito` |
+
+### Ciência Política e Política Comparada (`politica_comparada`) — Humanas
+
+Categorias: C, V · Decisão: **incluir** · Fase: 2 · Meta: 300
+
+Conceitos de ciência política (Estado, poder, regimes, partidos, eleições, grupos de interesse, opinião pública, mídia) e estudo comparado de sistemas políticos com apoio no caso dos Estados Unidos (federalismo, Congresso, Presidência, tribunais, direitos civis). NÃO é Direito Constitucional brasileiro: o caso estrangeiro deve ser identificado como tal e comparado, nunca confundido com a CF/88.
+
+Competências: Comparar instituições políticas de países; identificar conceitos de ciência política em situações concretas; distinguir o sistema dos EUA do brasileiro · Fontes: openstax-american-government, bancas-programas, vestibulares-programas
+
+| Tópico (id estável) | Nome | Nível | Pré-requisitos |
+|---|---|---|---|
+| `politica_comparada.estado_poder_regimes` | Estado, poder, legitimidade e tipos de regime | fundamental | — |
+| `politica_comparada.constituicao_federalismo` | Constituição, origens e federalismo comparado | intermediário | `estado_poder_regimes` |
+| `politica_comparada.legislativo` | Poder Legislativo comparado (Congresso dos EUA) | intermediário | `constituicao_federalismo` |
+| `politica_comparada.executivo_burocracia` | Executivo, presidencialismo e burocracia | intermediário | `constituicao_federalismo` |
+| `politica_comparada.judiciario` | Judiciário e controle de constitucionalidade comparado | intermediário | `constituicao_federalismo` |
+| `politica_comparada.direitos_liberdades` | Liberdades civis e direitos civis | intermediário | `constituicao_federalismo` |
+| `politica_comparada.eleicoes_partidos` | Eleições, voto, partidos e sistemas eleitorais | intermediário | `estado_poder_regimes` |
+| `politica_comparada.opiniao_midia_grupos` | Opinião pública, mídia e grupos de interesse | intermediário | `eleicoes_partidos` |
+| `politica_comparada.governo_estadual_local` | Governos estaduais e locais; relações intergovernamentais | intermediário | `constituicao_federalismo` |
+| `politica_comparada.politica_externa` | Política externa e relações internacionais | avançado | `executivo_burocracia` |

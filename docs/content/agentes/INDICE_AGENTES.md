@@ -2,7 +2,7 @@
 
 Gerado por `python tool/content/agents/gen_agents.py` — **não edite à mão**: altere `tool/content/agents/especializacoes.py` ou o gerador e rode de novo. Definições versionadas em `.claude/agents/`.
 
-Total: **78 especialistas de matéria** + **10 transversais**.
+Total: **82 especialistas de matéria** + **10 transversais**.
 
 ## Como acionar
 
@@ -110,3 +110,7 @@ Total: **78 especialistas de matéria** + **10 transversais**.
 | `esp-educacao_inclusiva` | Educação Inclusiva | Concursos | nova |
 | `esp-gestao_escolar` | Gestão Escolar | Concursos | nova |
 | `esp-saude_publica_sus` | Saúde Pública e SUS | Concursos | nova |
+| `esp-marketing` | Marketing | Concursos, Vestibulares | nova |
+| `esp-psicologia` | Psicologia Geral | Concursos, Vestibulares | nova |
+| `esp-etica_empresarial` | Ética Empresarial | Concursos | nova |
+| `esp-politica_comparada` | Ciência Política e Política Comparada | Concursos, Vestibulares | nova |

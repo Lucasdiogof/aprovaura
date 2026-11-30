@@ -10,7 +10,7 @@ Gerado por `tool/content/gen_matrix.py` + `verify_sources.py`. Fonte da verdade:
 4. Legislação e atos oficiais não são objeto de proteção autoral (Lei 9.610/98, art. 8º, IV). Texto de lei só vale com **artigo + data de vigência verificada**.
 5. 'a confirmar' em licença = não confirmado; a fonte só alimenta a matriz, sem reprodução.
 
-## Registro (54 fontes)
+## Registro (58 fontes)
 
 | ID | Fonte | URL | Uso | Licença documentada | HTTP | Consulta |
 |---|---|---|---|---|---|---|
@@ -68,5 +68,9 @@ Gerado por `tool/content/gen_matrix.py` + `verify_sources.py`. Fonte da verdade:
 | `planalto-lei10180` | Organização e Sistemas de Planejamento e Orçamento, Contabilidade e Controle Interno (Lei 10.180/2001) | https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10180.htm | texto_oficial | Domínio público (Lei 9.610/98 art. 8º, IV) | ? |  |
 | `stm-jurisprudencia` | Jurisprudência do Superior Tribunal Militar | https://www.stm.jus.br/ | jurisprudencia | Jurisprudência pública; citar só decisão verificável, sem reprodução extensa | ? |  |
 | `atlas-violencia` | Atlas da Violência (Ipea/FBSP) e Anuário Brasileiro de Segurança Pública (FBSP) | https://www.ipea.gov.br/atlasviolencia/ | estatistica_oficial | Publicações abertas; citar indicador com ano-base; sem reprodução extensa | ? |  |
+| `openstax-marketing` | OpenStax — Principles of Marketing | https://openstax.org/details/books/principles-marketing | apoio_conteudo | CC BY 4.0 (revisão histórica fixada; atribuição obrigatória) | ? |  |
+| `openstax-psychology` | OpenStax — Psychology 2e | https://openstax.org/details/books/psychology-2e | apoio_conteudo | CC BY 4.0 (revisão histórica fixada; atribuição obrigatória) | ? |  |
+| `openstax-business-ethics` | OpenStax — Business Ethics | https://openstax.org/details/books/business-ethics | apoio_conteudo | CC BY 4.0 (revisão histórica fixada; atribuição obrigatória) | ? |  |
+| `openstax-american-government` | OpenStax — American Government 3e | https://openstax.org/details/books/american-government-3e | apoio_conteudo | CC BY 4.0 (revisão histórica fixada; atribuição obrigatória) | ? |  |
 
 Fontes com HTTP diferente de 200 **não foram validadas**; nenhum conteúdo delas foi usado ainda. O 200 comprova só que a URL responde, não a licença.
