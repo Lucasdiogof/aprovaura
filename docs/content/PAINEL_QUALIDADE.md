@@ -127,7 +127,7 @@ Auditorias amostrais independentes (IA como avaliador único, com gabarito confe
 
 ### Acervo externo efetivamente integrado (fila local; nenhuma aprovação humana; nenhuma publicada)
 
-Processadas (traduzidas/curadas): **340** · aprovadas por IA: 232 · retidas: 67 · descartadas por relevância: 23 · rejeitadas/não adequadas: 18. KS2: 26 transcrições corrigidas contra o PDF oficial, prontas para revisão humana.
+Processadas (traduzidas/curadas): **435** · aprovadas por IA: 287 · retidas: 77 · descartadas por relevância: 53 · rejeitadas/não adequadas: 18. KS2: 26 transcrições corrigidas contra o PDF oficial, prontas para revisão humana.
 
 ### Pendências e cobertura
 

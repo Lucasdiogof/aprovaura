@@ -173,12 +173,12 @@ Itens externos (OpenStax, REAMAT, KS2, LibreTexts, LEIA!, Open Trivia DB) mantê
 |---|---:|
 | Coletadas (pacote v1 + v2, antes de deduplicar com o legado) | **11,294** (v1 9,225 + v2 2,069) |
 | Candidatas objetivas (v1 4 alt. + v2 objetivas/CE) | 3,118 |
-| Curadas em piloto (objetivas v1 245 · discursivas 50 · português v2 45) | 340 |
-| Traduzidas (não contam como novas) | 267 |
+| Curadas em piloto (objetivas v1 340 · discursivas 50 · português v2 45) | 435 |
+| Traduzidas (não contam como novas) | 332 |
 | Adaptadas (discursiva → objetiva), aguardando validação humana | 38 |
-| Aprovadas por IA (piloto; resolução cega concordou) | 232 |
-| Retidas para revisão / rejeitadas / não adequadas no piloto | 67 / 9 / 9 |
-| Resolução cega independente (itens / divergências com o gabarito) | 215 / 1 (+ retidas por ambiguidade) |
+| Aprovadas por IA (piloto; resolução cega concordou) | 287 |
+| Retidas para revisão / rejeitadas / não adequadas no piloto | 77 / 9 / 9 |
+| Resolução cega independente (itens / divergências com o gabarito) | 272 / 1 (+ retidas por ambiguidade) |
 | Aguardando revisão humana | todas (nenhuma aprovação humana) |
 | Publicáveis / publicadas | 0 / 0 |
 
@@ -341,7 +341,7 @@ Auditorias amostrais independentes (IA como avaliador único, com gabarito confe
 
 ### Acervo externo efetivamente integrado (fila local; nenhuma aprovação humana; nenhuma publicada)
 
-Processadas (traduzidas/curadas): **340** · aprovadas por IA: 232 · retidas: 67 · descartadas por relevância: 23 · rejeitadas/não adequadas: 18. KS2: 26 transcrições corrigidas contra o PDF oficial, prontas para revisão humana.
+Processadas (traduzidas/curadas): **435** · aprovadas por IA: 287 · retidas: 77 · descartadas por relevância: 53 · rejeitadas/não adequadas: 18. KS2: 26 transcrições corrigidas contra o PDF oficial, prontas para revisão humana.
 
 ### Pendências e cobertura
 
