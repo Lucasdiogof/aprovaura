@@ -6,12 +6,12 @@ Itens externos (OpenStax, REAMAT, KS2, LibreTexts, LEIA!, Open Trivia DB) mantê
 |---|---:|
 | Coletadas (pacote v1 + v2, antes de deduplicar com o legado) | **11,294** (v1 9,225 + v2 2,069) |
 | Candidatas objetivas (v1 4 alt. + v2 objetivas/CE) | 3,118 |
-| Curadas em piloto (objetivas v1 145 · discursivas 50 · português v2 45) | 240 |
-| Traduzidas (não contam como novas) | 190 |
+| Curadas em piloto (objetivas v1 245 · discursivas 50 · português v2 45) | 340 |
+| Traduzidas (não contam como novas) | 267 |
 | Adaptadas (discursiva → objetiva), aguardando validação humana | 38 |
-| Aprovadas por IA (piloto; resolução cega concordou) | 168 |
-| Retidas para revisão / rejeitadas / não adequadas no piloto | 54 / 9 / 9 |
-| Resolução cega independente (itens / divergências com o gabarito) | 146 / 1 |
+| Aprovadas por IA (piloto; resolução cega concordou) | 232 |
+| Retidas para revisão / rejeitadas / não adequadas no piloto | 67 / 9 / 9 |
+| Resolução cega independente (itens / divergências com o gabarito) | 215 / 1 (+ retidas por ambiguidade) |
 | Aguardando revisão humana | todas (nenhuma aprovação humana) |
 | Publicáveis / publicadas | 0 / 0 |
 

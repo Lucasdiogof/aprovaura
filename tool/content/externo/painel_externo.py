@@ -10,8 +10,8 @@ def jl(p):
 def main():
     v1 = jl(os.path.join(D, "pacote_chatgpt", "aprovaura-acervo-externo", "QUESTOES_RECURSOS_ABERTOS.jsonl"))
     v2 = jl(os.path.join(D, "pacote_v2", "aprovaura-acervo-externo-v2", "QUESTOES_CANONICAS.jsonl"))
-    ob = jl(os.path.join(ST, "objetivas_piloto_processado.jsonl")) + jl(os.path.join(ST, "objetivas_lote01_processado.jsonl")); di = jl(os.path.join(ST, "discursivas_piloto_processado.jsonl")); pt = jl(os.path.join(ST, "v2_portugues_piloto_processado.jsonl"))
-    cego = jl(os.path.join(ST, "externo_cego_respostas.jsonl")) + jl(os.path.join(ST, "lote01_cego_respostas.jsonl"))
+    ob = jl(os.path.join(ST, "objetivas_piloto_processado.jsonl")) + [r for f in sorted(glob.glob(os.path.join(ST, "objetivas_lote*_processado.jsonl"))) for r in jl(f)]; di = jl(os.path.join(ST, "discursivas_piloto_processado.jsonl")); pt = jl(os.path.join(ST, "v2_portugues_piloto_processado.jsonl"))
+    cego = jl(os.path.join(ST, "externo_cego_respostas.jsonl")) + [r for f in sorted(glob.glob(os.path.join(ST, "lote*_cego_respostas.jsonl"))) for r in jl(f)]
     est = collections.Counter(r.get("estado_externo") for r in ob + di + pt)
     trad = sum(1 for r in ob if (r.get("traducoes") or {}).get("pt")) + sum(1 for r in pt if (r.get("traducoes") or {}).get("es"))
     adapt = est.get("adaptada_aguardando_validacao", 0)
@@ -27,7 +27,7 @@ def main():
          f"| Adaptadas (discursiva → objetiva), aguardando validação humana | {adapt} |",
          f"| Aprovadas por IA (piloto; resolução cega concordou) | {aprov_ia} |",
          f"| Retidas para revisão / rejeitadas / não adequadas no piloto | {est.get('retida_para_revisao', 0)} / {est.get('rejeitada', 0)} / {est.get('nao_adequada', 0)} |",
-         f"| Resolução cega independente (itens / divergências com o gabarito) | {len(cego)} / 1 |",
+         f"| Resolução cega independente (itens / divergências com o gabarito) | {len(cego)} / 1 (+ retidas por ambiguidade) |",
          "| Aguardando revisão humana | todas (nenhuma aprovação humana) |", "| Publicáveis / publicadas | 0 / 0 |", ""]
     # produtividade por lote
     tk = json.load(open(os.path.join(C, "state", "tokens_lotes.json"), encoding="utf-8")) if os.path.exists(os.path.join(C, "state", "tokens_lotes.json")) else {}
