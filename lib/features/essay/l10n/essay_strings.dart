@@ -467,13 +467,14 @@ class EssayStrings {
 
   String get evaluationNotConfigured => switch (language) {
     AppLanguage.portuguese =>
-      'A correção automática ainda não está disponível. Seu texto está '
-          'salvo.',
+      'A correção automática de redações não está habilitada no momento. '
+          'Sua redação foi salva e continua no seu histórico.',
     AppLanguage.english =>
-      'Automatic marking is not available yet. Your text is saved.',
+      'Automatic essay marking is not enabled at the moment. Your essay '
+          'is saved in your history.',
     AppLanguage.spanish =>
-      'La corrección automática todavía no está disponible. Tu texto '
-          'está guardado.',
+      'La corrección automática de redacciones no está habilitada por '
+          'ahora. Tu redacción está guardada en tu historial.',
   };
 
   /// Always next to the score. The marking is a study aid, not the ENEM.

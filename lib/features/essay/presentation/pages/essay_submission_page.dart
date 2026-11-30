@@ -178,6 +178,9 @@ class _SubmissionViewState extends State<_SubmissionView> {
     super.dispose();
   }
 
+  /// Correção por IA desligada: indisponibilidade planejada, não erro.
+  bool get _aiOff => failure == EssayEvaluationFailure.notConfigured;
+
   String _failureMessage() => switch (failure) {
     EssayEvaluationFailure.dailyLimitReached => strings.evaluationDailyLimit,
     EssayEvaluationFailure.providerUnavailable => strings.evaluationUnavailable,
@@ -274,7 +277,7 @@ class _SubmissionViewState extends State<_SubmissionView> {
           const SizedBox(height: AppSpacing.lg),
           EssayResultView(evaluation: evaluation, strings: strings),
         ],
-        if (submission.status.isInProgress || isRequesting) ...[
+        if ((submission.status.isInProgress || isRequesting) && !_aiOff) ...[
           const SizedBox(height: AppSpacing.md),
           _WaitingNote(
             // Says "come back later" only after the screen stopped
@@ -289,13 +292,14 @@ class _SubmissionViewState extends State<_SubmissionView> {
         // redação" while a fresh retry is in flight.
         if (!isRequesting && failure != null) ...[
           const SizedBox(height: AppSpacing.md),
-          _FailureNote(message: _failureMessage()),
+          _FailureNote(message: _failureMessage(), neutral: _aiOff),
         ],
         // Offered whenever nothing is running and the attempt has no
         // result: a failed marking, or one the daily limit turned away.
         // "submitted" counts here -- it only looks in progress; with a
         // refusal recorded, nothing is actually being marked.
         if (!isRequesting &&
+            !_aiOff &&
             (submission.status == EssaySubmissionStatus.failed ||
                 (submission.status == EssaySubmissionStatus.submitted &&
                     failure != null))) ...[
@@ -414,23 +418,25 @@ class _WaitingNote extends StatelessWidget {
 }
 
 class _FailureNote extends StatelessWidget {
-  const _FailureNote({required this.message});
+  const _FailureNote({required this.message, this.neutral = false});
 
   final String message;
+  final bool neutral;
 
   @override
   Widget build(BuildContext context) {
     final colors = context.colors;
+    final tone = neutral ? colors.textSecondary : colors.error;
     return Container(
       padding: const EdgeInsets.all(AppSpacing.md),
       decoration: BoxDecoration(
-        color: colors.error.withValues(alpha: 0.08),
+        color: tone.withValues(alpha: 0.08),
         borderRadius: BorderRadius.circular(AppRadius.lg),
-        border: Border.all(color: colors.error.withValues(alpha: 0.24)),
+        border: Border.all(color: tone.withValues(alpha: 0.24)),
       ),
       child: Text(
         message,
-        style: TextStyle(fontSize: 13.5, height: 1.4, color: colors.error),
+        style: TextStyle(fontSize: 13.5, height: 1.4, color: tone),
       ),
     );
   }
