@@ -3,6 +3,7 @@ Cada função devolve (erros_duros, avisos). Erro duro => questão rejeitada com
 import sys, hashlib, json, os, re, subprocess, sys, tempfile, unicodedata
 
 D = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, D)
 CONTENT = os.path.abspath(os.path.join(D, ".."))
 INFRA = "infra:sandbox_indisponivel"  # falha de infraestrutura: nunca rejeita a questão
 ESTADOS = ("rascunho", "aguardando_revisao", "em_revisao", "aprovada_validacao_automatizada",
@@ -124,6 +125,20 @@ def estrutura(q, mats=None, fontes=None):
             if not re.search(r"(art|§|súmula|sumula|inciso|decreto|manual|item|cap)", r.get("citacao", ""), re.I): e.append("citacao_sem_dispositivo")
     if q["materia"] in MUTAVEIS and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(q.get("data_referencia", ""))): e.append("sem_data_referencia")
     if not q.get("explicacao") or not re.search(r"\b[A-Da-d]\)|alternativa\s+[A-Da-d]|letra\s+[A-Da-d]", q["explicacao"]): w.append("explicacao_nao_cita_alternativas")
+    if not e:
+        ce, cw = conteudo(q); e += ce; w += cw
+    import padrao_editorial  # padrão editorial pt/en/es (docs/content/PADRAO_EDITORIAL.md): aviso; AURA_EDITORIAL_ESTRITO=1 rejeita as regras objetivas
+    ee, ew = padrao_editorial.avaliar(q); e += ee; w += ew
+    return e, w
+
+
+def conteudo(q):
+    """Detectores de defeito de CONTEÚDO (tool/content/pipeline/qualidade_conteudo.py): severidade alta => erro duro; média/baixa => aviso.
+    Ruído baixo (explicação curta sem causal, pista de formato isolada) vira aviso só quando há >=2 pistas; ver o módulo."""
+    import qualidade_conteudo as QC
+    e, w = [], []
+    for f in QC.avaliar(q):
+        (e if f["severidade"] == "alta" else w).append(f"conteudo:{f['tipo']}:{f['severidade']}:{f['evidencia'][:80]}")
     return e, w
 
 
