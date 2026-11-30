@@ -99,6 +99,8 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 
 {secao(cob, 'Tópicos sem nenhuma')}
 """
+    sys.path.insert(0, os.path.join(AQUI, "..", "externo")); import painel_externo as PE
+    md += "\n" + PE.main()
     open(os.path.join(DOCS, "PAINEL_ACERVO.md"), "w", encoding="utf-8", newline="\n").write(md)
     print(f"painel: aptas {apto} ({pct(apto, META)}) · publicáveis {pub} · humana {hum} · famílias {cert}/{fam}")
 

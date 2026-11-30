@@ -125,6 +125,34 @@ def registro_disc(r):
                 adaptacao=dict(situacao_problema=None, resposta_correta_fonte=txt(r["gabarito"].get("resposta_original")), alternativas=None, gabarito_adaptado=None, erros_tipicos=None, alteracoes=[], traducoes={"pt": None, "es": None}),
                 rotulo_exibicao="Adaptação de exercício de material educacional aberto — não é questão oficial nem autoria integral do AprovaAura", licenca_adaptacao=r["licenca"])
 
+PK2 = os.path.join(D, "pacote_v2", "aprovaura-acervo-externo-v2")
+def ler_v2():
+    return [json.loads(l) for l in open(os.path.join(PK2, "QUESTOES_CANONICAS.jsonl"), encoding="utf-8") if l.strip()]
+
+def validar_v2(R2, R1):
+    prob = collections.defaultdict(list); ids1 = {r["id"] for r in R1}; hs1 = {r["hash_conteudo"] for r in R1}; ids = set(); hs = set()
+    for r in R2:
+        for k in ("id", "hash_conteudo", "enunciado", "alternativas", "gabarito", "licenca", "atribuicao", "fonte_id", "materia", "idioma", "tipo_questao"):
+            if r.get(k) in (None, "", []): prob[r["id"]].append("falta:" + k)
+        if r["id"] in ids or r["id"] in ids1: prob[r["id"]].append("id_duplicado")
+        if r["hash_conteudo"] in hs or r["hash_conteudo"] in hs1: prob[r["id"]].append("hash_duplicado")
+        ids.add(r["id"]); hs.add(r["hash_conteudo"])
+        if r.get("estado_integracao") != "aguardando_revisao": prob[r["id"]].append("estado")
+        aid = {a["id"] for a in r.get("alternativas") or []}
+        g = r["gabarito"].get("alternativa_id") if isinstance(r.get("gabarito"), dict) else None
+        if g not in aid: prob[r["id"]].append("gabarito_fora_das_alternativas")
+        if r.get("licenca") == "CC-BY-SA-4.0" and not r.get("share_alike"): prob[r["id"]].append("sharealike_nao_marcado")
+        if re.search(r"<(script|iframe|object|embed|style)|\son\w+\s*=", json.dumps(r, ensure_ascii=False), re.I): prob[r["id"]].append("html_perigoso")
+        for im in r.get("imagens") or []:
+            f = im.get("arquivo") if isinstance(im, dict) else None
+            if f and not os.path.exists(os.path.join(PK2, f)): prob[r["id"]].append("midia_ausente")
+    return prob
+
+def piloto_pt(R2):
+    sel = [r for r in R2 if r["idioma"] in ("pt", "pt-BR") and r["tipo_questao"] == "multipla_escolha"]
+    sel.sort(key=lambda r: (r["fonte_id"] != "leia-rodrigo-leao", r["id"]))
+    return sel
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "validar"; R = ler()
     if cmd == "validar":
@@ -141,3 +169,11 @@ if __name__ == "__main__":
         with open(os.path.join(ST, "discursivas_piloto.jsonl"), "w", encoding="utf-8", newline="\n") as f:
             for r in sel: f.write(json.dumps(registro_disc(r), ensure_ascii=False) + "\n")
         print(f"piloto {len(sel)}; disponíveis após filtros {disp}; rejeições {dict(rej)}; por matéria {dict(collections.Counter(r['materia'] for r in sel))}")
+    elif cmd == "v2-validar":
+        R2 = ler_v2(); p = validar_v2(R2, R); print("v2 registros", len(R2), "com problema", len(p), dict(collections.Counter(x.split(":")[0] for v in p.values() for x in v)))
+        print("por matéria", dict(collections.Counter(r["materia"] for r in R2))); print("por fonte", dict(collections.Counter(r["fonte_id"] for r in R2))); print("tipos", dict(collections.Counter(r["tipo_questao"] for r in R2)))
+    elif cmd == "v2-piloto-pt":
+        sel = piloto_pt(ler_v2())
+        with open(os.path.join(ST, "v2_portugues_piloto.jsonl"), "w", encoding="utf-8", newline="\n") as f:
+            for r in sel: f.write(json.dumps(registro(r), ensure_ascii=False) + "\n")
+        print("piloto pt", len(sel), dict(collections.Counter(r["fonte_id"] for r in sel)), "letras", dict(collections.Counter(r["gabarito"].get("rotulo") for r in sel)))
