@@ -15,7 +15,8 @@ Canal de privacidad y soporte: marketing@lucksrei.com · https://lucksrei.com/pr
 
 | Categoría | Ejemplos |
 |---|---|
-| Cuenta | correo, contraseña (protegida por el proveedor de autenticación), confirmación de correo |
+| Cuenta | correo, contraseña (**no se guarda en texto plano**; las credenciales las gestiona el servicio de autenticación), confirmación de correo |
+| Acceso con Google o Apple | nombre, correo e identificador único que entrega el proveedor; con Apple, tu correo real o la dirección oculta ("Ocultar mi correo"). Detalles en el punto 2.1 |
 | Perfil | nombre, nombre de usuario y foto (opcionales), objetivo de estudio, año del examen, materias de interés, idioma, tema |
 | Rango de edad | **solo el rango declarado** (menor de 13, 13–15, 16–17 o adulto). **No recopilamos fecha de nacimiento.** |
 | Estudio | respuestas, progreso por materia/tema, simulacros, racha de días y puntos |
@@ -25,12 +26,23 @@ Canal de privacidad y soporte: marketing@lucksrei.com · https://lucksrei.com/pr
 | Aceptaciones | registro de qué versión de los Términos y de esta Política aceptaste, y cuándo |
 | Registros de acceso | dirección IP y fecha/hora de acceso, según exige la ley |
 
+### 2.1 Acceso con Google o Apple, contraseña y recuperación de cuenta
+
+- Puedes crear la cuenta con correo y contraseña, o **entrar con Google o Apple**. En ese caso recibimos del proveedor, según tu autorización: **nombre, correo y un identificador único** de tu cuenta en el proveedor. Apple puede entregar tu correo real o una **dirección oculta** ("Ocultar mi correo"); usamos la que Apple proporcione. Apple entrega el nombre solo en el primer acceso. No recibimos tu contraseña de Google ni de Apple.
+- Para cuentas nuevas creadas con estos proveedores pedimos **nombre y nombre de usuario** (puedes editar lo que sugiera el proveedor) y la **aceptación de los Términos y de esta Política**.
+- Puedes **conectar Google o Apple** a una cuenta existente en Perfil y **crear o restablecer una contraseña** cuando quieras. Las contraseñas **no se guardan en texto plano**: las credenciales las gestiona el servicio de autenticación (Supabase).
+- Guardamos, cifrado, el **token de renovación de Apple**, solo para poder **revocarlo cuando elimines la cuenta** (punto 8).
+- **Prueba gratuita sin repetición**: para evitar que la misma prueba se use varias veces, guardamos un **código irreversible (hash con sal) del identificador del proveedor**, sin correo y sin vínculo con tu cuenta.
+- **Confirmación y recuperación de cuenta**: te enviamos por correo un código de confirmación y, si lo pides, un código o enlace para restablecer la contraseña.
+
 ## 3. Finalidades y bases legales (LGPD, art. 7)
 
 | Finalidad | Base legal |
 |---|---|
 | Crear y mantener tu cuenta, autenticar, confirmar correo, enviar correos transaccionales | Ejecución de contrato (art. 7, V) |
 | Prestar el Servicio: preguntas, simulacros, progreso, personalización por materias | Ejecución de contrato (art. 7, V) |
+| Entrar con Google o Apple y conectar esos proveedores a la cuenta | Ejecución de contrato (art. 7, V) |
+| Evitar la repetición de la prueba gratuita (código irreversible del identificador del proveedor) | Interés legítimo (art. 7, IX) |
 | Corregir redacciones por IA cuando lo solicites | Ejecución de contrato (art. 7, V), a tu pedido; ver apartado 5 |
 | Cobro, acceso de pago, conciliación financiera, cortesías | Ejecución de contrato (art. 7, V) y obligación legal (art. 7, II) |
 | Conservación de registros de acceso y de datos fiscales/financieros | Obligación legal (art. 7, II) |
@@ -50,6 +62,7 @@ Estos proveedores tratan datos en nuestro nombre, en la medida necesaria:
 | **Cloudflare** (alojamiento web y entrega de contenido) | datos de red necesarios para entregar la app web (como la IP), contenido servido |
 | **Proveedores de IA gratuitos** (Groq y Cloudflare Workers AI; Google Gemini solo si se habilita) | solo tema, textos de apoyo, texto de la redacción y criterios, **sin tus identificadores** |
 | **Resend** (correos transaccionales) | tu correo y el contenido del mensaje (por ejemplo, el código de confirmación) |
+| **Google** y **Apple** (acceso) | los proveedores reciben la solicitud de acceso y nos devuelven nombre, correo e identificador, según tu autorización; Apple también recibe la revocación del token cuando eliminas la cuenta. Rigen sus propias políticas |
 | **Apple (App Store)** y **Google Play** | datos de la compra/suscripción hecha en la respectiva tienda, según sus políticas; no vemos tu tarjeta |
 | **Mercado Pago** | datos de pago en la web (tarjeta o Pix), tratados por Mercado Pago; no vemos tu tarjeta |
 | **Profesor asociado** (solo con tu consentimiento) | solo estadísticas de rendimiento, apartado 9 |
@@ -81,6 +94,7 @@ Nuestros proveedores (como Supabase, Cloudflare, Groq, Google, Resend, Apple y M
 Puedes eliminar tu cuenta **en la app (Perfil → Eliminar cuenta)** o en https://lucksrei.com/projects/aura/data-deletion/. La acción es permanente.
 
 - **Se borra**: perfil, progreso, respuestas, redacciones, vínculos y consentimientos asociados, datos de acceso.
+- **Revocación de token (Apple)**: si entraste con Apple, revocamos el token guardado **antes** de eliminar la cuenta. Si Apple no responde, la eliminación **no se completa** y puedes intentarlo de nuevo.
 - **Se anonimiza y conserva**: registros financieros, sin vínculo contigo, por obligación legal.
 - **Se retiene por ley**: registros de acceso durante 6 meses.
 - La eliminación **no cancela las suscripciones de las tiendas** (Apple/Google): cancélalas en la tienda.
@@ -108,7 +122,7 @@ Según el art. 18 de la LGPD, puedes solicitar: confirmación del tratamiento; a
 
 ## 12. Seguridad
 
-Usamos HTTPS, control de acceso a nivel de fila (cada usuario accede solo a sus datos), contraseñas nunca en texto plano, segregación de encargados y acceso administrativo auditado. Ningún sistema es 100 % seguro; ante un incidente relevante, te lo comunicaremos a ti y a la ANPD según la ley.
+Usamos HTTPS, control de acceso a nivel de fila (cada usuario accede solo a sus datos), contraseñas no guardadas en texto plano (credenciales gestionadas por el servicio de autenticación), segregación de encargados y acceso administrativo auditado. Ningún sistema es 100 % seguro; ante un incidente relevante, te lo comunicaremos a ti y a la ANPD según la ley.
 
 ## 13. Cambios en esta Política
 

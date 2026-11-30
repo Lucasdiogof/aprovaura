@@ -14,7 +14,7 @@ O AprovaAura é uma ferramenta de estudo (questões, simulados, acompanhamento d
 
 ## 3. Conta e confirmação de e-mail
 
-- Você precisa de uma conta com e-mail válido e senha. Mantenha suas credenciais em sigilo; você responde pelo que for feito com elas, salvo se comunicar o uso indevido assim que souber.
+- Você precisa de uma conta com e-mail válido e senha, ou pode **entrar com Google ou Apple**; nesse caso o provedor nos informa seu nome, e-mail e identificador (veja a Política de Privacidade, item 2.1). Você pode conectar esses provedores à conta ou definir uma senha depois, em Perfil. Mantenha suas credenciais em sigilo; você responde pelo que for feito com elas, salvo se comunicar o uso indevido assim que souber.
 - Podemos exigir a confirmação do e-mail por um código enviado a você. O teste gratuito começa somente após a confirmação efetiva do e-mail.
 - Você usa uma **conta única** em todas as plataformas (Android, iOS e Web). Informe dados verdadeiros e atualizados.
 - Ao se cadastrar, você informa apenas uma **faixa etária** (não pedimos data de nascimento).

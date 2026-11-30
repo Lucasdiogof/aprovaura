@@ -15,7 +15,7 @@ AprovaAura is a study tool (questions, mock exams, progress tracking and essay w
 
 ## 3. Account and e-mail confirmation
 
-- You need an account with a valid e-mail and password. Keep your credentials secret; you are responsible for what is done with them, unless you report misuse as soon as you become aware of it.
+- You need an account with a valid e-mail and password, or you can **sign in with Google or Apple**; in that case the provider gives us your name, e-mail and identifier (see the Privacy Policy, item 2.1). You can connect these providers to the account or set a password later, in Profile. Keep your credentials secret; you are responsible for what is done with them, unless you report misuse as soon as you become aware of it.
 - We may require e-mail confirmation through a code sent to you. The free trial starts only once your e-mail is actually confirmed.
 - You use a **single account** across all platforms (Android, iOS and Web). Provide true and up-to-date information.
 - At sign-up you provide only an **age range** (we do not ask for your date of birth).

@@ -15,7 +15,7 @@ AprovaAura es una herramienta de estudio (preguntas, simulacros, seguimiento del
 
 ## 3. Cuenta y confirmación de correo
 
-- Necesitas una cuenta con correo válido y contraseña. Mantén tus credenciales en secreto; eres responsable de lo que se haga con ellas, salvo que comuniques el uso indebido en cuanto lo sepas.
+- Necesitas una cuenta con correo válido y contraseña, o puedes **entrar con Google o Apple**; en ese caso el proveedor nos informa tu nombre, correo e identificador (consulta la Política de Privacidad, punto 2.1). Puedes conectar esos proveedores a la cuenta o definir una contraseña después, en Perfil. Mantén tus credenciales en secreto; eres responsable de lo que se haga con ellas, salvo que comuniques el uso indebido en cuanto lo sepas.
 - Podemos exigir la confirmación del correo mediante un código enviado a ti. La prueba gratuita comienza solo tras la confirmación efectiva del correo.
 - Usas una **cuenta única** en todas las plataformas (Android, iOS y Web). Proporciona datos verdaderos y actualizados.
 - Al registrarte indicas solo un **rango de edad** (no pedimos fecha de nacimiento).

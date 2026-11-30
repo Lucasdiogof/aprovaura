@@ -15,7 +15,8 @@ Privacy and support channel: marketing@lucksrei.com · https://lucksrei.com/proj
 
 | Category | Examples |
 |---|---|
-| Account | e-mail, password (protected by the authentication provider), e-mail confirmation |
+| Account | e-mail, password (**not stored in plain text**; credentials are managed by the authentication service), e-mail confirmation |
+| Sign in with Google or Apple | name, e-mail and a unique identifier provided by the provider; with Apple, your real e-mail or the hidden address ("Hide My Email"). Details in item 2.1 |
 | Profile | name, username and photo (optional), study goal, exam year, subjects of interest, language, theme |
 | Age range | **only the declared range** (under 13, 13–15, 16–17 or adult). **We do not collect date of birth.** |
 | Study | answers, progress by subject/topic, mock exams, streak and points |
@@ -25,12 +26,23 @@ Privacy and support channel: marketing@lucksrei.com · https://lucksrei.com/proj
 | Acceptances | record of which version of the Terms and this Policy you accepted, and when |
 | Access logs | IP address and access date/time, as required by law |
 
+### 2.1 Sign in with Google or Apple, password and account recovery
+
+- You can create an account with e-mail and password, or **sign in with Google or Apple**. In that case we receive from the provider, as you authorize: your **name, e-mail and a unique identifier** of your account at the provider. Apple may give us your real e-mail or a **hidden address** ("Hide My Email"); we use the address Apple provides. Apple provides the name only on the first sign-in. We do not receive your Google or Apple password.
+- For new accounts created through these providers we ask for a **name and username** (you can edit what the provider suggests) and for your **acceptance of the Terms and this Policy**.
+- You can **connect Google or Apple** to an existing account in Profile and **create or reset a password** whenever you want. Passwords are **not stored in plain text**: credentials are managed by the authentication service (Supabase).
+- We store, encrypted, the **Apple refresh token**, only so we can **revoke it when you delete your account** (item 8).
+- **Free trial used once**: to prevent the same trial from being reused, we keep an **irreversible code (salted hash) of the provider identifier**, with no e-mail and no link to your account.
+- **E-mail confirmation and account recovery**: we e-mail you a confirmation code and, if you ask, a code or link to reset your password.
+
 ## 3. Purposes and legal bases (LGPD, art. 7)
 
 | Purpose | Legal basis |
 |---|---|
 | Create and maintain your account, authenticate, confirm e-mail, send transactional e-mails | Performance of a contract (art. 7, V) |
 | Provide the Service: questions, mock exams, progress, subject-based personalization | Performance of a contract (art. 7, V) |
+| Sign in with Google or Apple and connect those providers to the account | Performance of a contract (art. 7, V) |
+| Prevent reuse of the free trial (irreversible code of the provider identifier) | Legitimate interest (art. 7, IX) |
 | AI essay feedback when you request it | Performance of a contract (art. 7, V), at your request; see section 5 |
 | Billing, paid access, financial reconciliation, courtesies | Performance of a contract (art. 7, V) and legal obligation (art. 7, II) |
 | Keeping access logs and tax/financial records | Legal obligation (art. 7, II) |
@@ -50,6 +62,7 @@ These providers process data on our behalf, as necessary:
 | **Cloudflare** (web hosting and content delivery) | network data needed to deliver the web app (such as IP), served content |
 | **Free AI providers** (Groq and Cloudflare Workers AI; Google Gemini only if enabled) | only topic, supporting texts, essay text and criteria, **without your identifiers** |
 | **Resend** (transactional e-mail) | your e-mail and the message content (for example, the confirmation code) |
+| **Google** and **Apple** (sign-in) | the providers receive the sign-in request and return your name, e-mail and identifier, as you authorize; Apple also receives the token revocation when you delete your account. Their own policies apply |
 | **Apple (App Store)** and **Google Play** | data of the purchase/subscription made in the respective store, under their policies; we do not see your card |
 | **Mercado Pago** | web payment data (card or Pix), processed by Mercado Pago; we do not see your card |
 | **Partner teacher** (only with your consent) | performance statistics only, section 9 |
@@ -81,6 +94,7 @@ Our providers (such as Supabase, Cloudflare, Groq, Google, Resend, Apple and Mer
 You may delete your account **in the app (Profile → Delete account)** or at https://lucksrei.com/projects/aura/data-deletion/. The action is permanent.
 
 - **Deleted**: profile, progress, answers, essays, associated links and consents, login data.
+- **Token revocation (Apple)**: if you signed in with Apple, we revoke the stored token **before** deleting the account. If Apple does not respond, the deletion is **not completed** and you can try again.
 - **Anonymized and preserved**: financial records, unlinked from you, by legal obligation.
 - **Retained by law**: access logs for 6 months.
 - Deletion **does not cancel store subscriptions** (Apple/Google): cancel them in the store.
@@ -108,7 +122,7 @@ Under LGPD art. 18, you may request: confirmation of processing; access; correct
 
 ## 12. Security
 
-We use HTTPS, row-level access control (each user accesses only their own data), passwords never in plain text, segregation of processors and audited administrative access. No system is 100% secure; in case of a relevant incident, we will notify you and the ANPD as required by law.
+We use HTTPS, row-level access control (each user accesses only their own data), passwords not stored in plain text (credentials managed by the authentication service), segregation of processors and audited administrative access. No system is 100% secure; in case of a relevant incident, we will notify you and the ANPD as required by law.
 
 ## 13. Changes to this Policy
 

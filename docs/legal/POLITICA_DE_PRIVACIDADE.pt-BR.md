@@ -14,7 +14,8 @@ Canal de privacidade e suporte: marketing@lucksrei.com · https://lucksrei.com/p
 
 | Categoria | Exemplos |
 |---|---|
-| Conta | e-mail, senha (protegida pelo provedor de autenticação), confirmação de e-mail |
+| Conta | e-mail, senha (**não é guardada em texto puro**; as credenciais são gerenciadas pelo serviço de autenticação), confirmação de e-mail |
+| Login com Google ou Apple | nome, e-mail e identificador único fornecidos pelo provedor; no login com Apple, o e-mail real ou o endereço oculto ("Ocultar meu e-mail"). Detalhes no item 2.1 |
 | Perfil | nome, nome de usuário e foto (opcionais), objetivo de estudo, ano do exame, matérias de interesse, idioma, tema |
 | Faixa etária | **apenas a faixa declarada** (menor de 13, 13–15, 16–17 ou adulto). **Não coletamos data de nascimento.** |
 | Estudo | respostas, progresso por matéria/tópico, simulados, sequência de dias e pontos |
@@ -24,12 +25,23 @@ Canal de privacidade e suporte: marketing@lucksrei.com · https://lucksrei.com/p
 | Aceites | registro de qual versão dos Termos e desta Política você aceitou, e quando |
 | Registros de acesso | endereço IP e data/hora de acesso, conforme exige a lei |
 
+### 2.1 Login com Google ou Apple, senha e recuperação de conta
+
+- Você pode criar a conta com e-mail e senha, ou **entrar com Google ou Apple**. Nesse caso recebemos do provedor, conforme sua autorização: **nome, e-mail e um identificador único** da sua conta no provedor. A Apple pode entregar o seu e-mail real ou um **endereço oculto** ("Ocultar meu e-mail"); usamos o endereço que ela fornecer. A Apple entrega o nome só no primeiro acesso. Não recebemos a senha do Google nem a da Apple.
+- Para novas contas por esses provedores, pedimos **nome e nome de usuário** (você pode editar o que o provedor sugerir) e o **aceite dos Termos e desta Política**.
+- Você pode **conectar Google ou Apple** a uma conta existente em Perfil e **criar ou redefinir uma senha** quando quiser. Senhas **não são armazenadas em texto puro**: as credenciais são gerenciadas pelo serviço de autenticação (Supabase).
+- Guardamos, cifrado, o **token de renovação da Apple**, somente para poder **revogá-lo quando você excluir a conta** (item 8).
+- **Teste gratuito sem repetição**: para impedir que o mesmo teste seja usado várias vezes, guardamos um **código irreversível (hash salgado) do identificador do provedor**, sem e-mail e sem vínculo com a sua conta.
+- **Confirmação e recuperação de conta**: enviamos por e-mail um código de confirmação e, se você pedir, um código ou link para redefinir a senha.
+
 ## 3. Finalidades e bases legais (LGPD, art. 7º)
 
 | Finalidade | Base legal |
 |---|---|
 | Criar e manter sua conta, autenticar, confirmar e-mail, enviar e-mails transacionais | Execução de contrato (art. 7º, V) |
 | Prestar o Serviço: questões, simulados, progresso, personalização por matérias | Execução de contrato (art. 7º, V) |
+| Entrar com Google ou Apple e conectar esses provedores à conta | Execução de contrato (art. 7º, V) |
+| Impedir o reuso do teste gratuito (código irreversível do identificador do provedor) | Legítimo interesse (art. 7º, IX) |
 | Corrigir redações por IA quando você solicitar | Execução de contrato (art. 7º, V), a seu pedido; veja o item 5 |
 | Cobrança, acesso pago, conciliação financeira, cortesias | Execução de contrato (art. 7º, V) e obrigação legal (art. 7º, II) |
 | Guarda de registros de acesso e de dados fiscais/financeiros | Obrigação legal (art. 7º, II) |
@@ -49,6 +61,7 @@ Estes provedores tratam dados em nosso nome, na medida necessária:
 | **Cloudflare** (hospedagem web e entrega de conteúdo) | dados de rede necessários para entregar o app web (como IP), conteúdo servido |
 | **Provedores de IA gratuitos** (Groq e Cloudflare Workers AI; Google Gemini só se for habilitado) | apenas tema, textos de apoio, texto da redação e critérios, **sem seus identificadores** |
 | **Resend** (e-mails transacionais) | seu e-mail e o conteúdo da mensagem (por exemplo, o código de confirmação) |
+| **Google** e **Apple** (login) | os provedores recebem o pedido de login e nos devolvem nome, e-mail e identificador, conforme sua autorização; a Apple também recebe a revogação do token quando você exclui a conta. Valem as políticas deles |
 | **Apple (App Store)** e **Google Play** | dados da compra/assinatura feita na respectiva loja, conforme as políticas delas; não vemos seu cartão |
 | **Mercado Pago** | dados de pagamento na web (cartão ou Pix), tratados pelo Mercado Pago; não vemos seu cartão |
 | **Professor parceiro** (só com seu consentimento) | apenas estatísticas de desempenho, item 9 |
@@ -80,6 +93,7 @@ Nossos provedores (como Supabase, Cloudflare, Groq, Google, Resend, Apple e Merc
 Você pode excluir a conta **no app (Perfil → Excluir conta)** ou pelo link https://lucksrei.com/projects/aura/data-deletion/. A ação é permanente.
 
 - **Apagado**: perfil, progresso, respostas, redações, vínculos e consentimentos associados, dados de login.
+- **Revogação de token (Apple)**: se você entrou com Apple, revogamos o token guardado **antes** de apagar a conta. Se a Apple não responder, a exclusão **não é concluída** e você pode tentar de novo.
 - **Anonimizado e preservado**: registros financeiros, sem vínculo com você, por obrigação legal.
 - **Retido por lei**: registros de acesso por 6 meses.
 - A exclusão **não cancela assinaturas feitas em lojas** (Apple/Google): cancele-as na loja.
@@ -107,7 +121,7 @@ Nos termos do art. 18 da LGPD, você pode solicitar: confirmação do tratamento
 
 ## 12. Segurança
 
-Usamos HTTPS, controle de acesso em nível de linha (cada usuário acessa apenas seus dados), senhas nunca em texto simples, segregação de operadores e acesso administrativo auditado. Nenhum sistema é 100% seguro; em caso de incidente relevante, comunicaremos você e a ANPD conforme a lei.
+Usamos HTTPS, controle de acesso em nível de linha (cada usuário acessa apenas seus dados), senhas não armazenadas em texto puro (credenciais gerenciadas pelo serviço de autenticação), segregação de operadores e acesso administrativo auditado. Nenhum sistema é 100% seguro; em caso de incidente relevante, comunicaremos você e a ANPD conforme a lei.
 
 ## 13. Mudanças nesta Política
 
