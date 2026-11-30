@@ -1,0 +1,22 @@
+# Compila o iOS (sem assinatura) em runner macOS, so quando disparado a mao (Actions > Run workflow).
+# Repo PUBLICO: runners hospedados sao gratis. Se o repo virar privado, macOS consome minutos com multiplicador 10x:
+# nesse caso nao rode. Assinar/enviar para TestFlight exige certificado + perfil + chave App Store Connect (nao configurados).
+name: iOS build (sem assinatura)
+on:
+  workflow_dispatch:
+jobs:
+  ios:
+    runs-on: macos-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: |
+          flutter build ios --release --no-codesign \
+            --dart-define=SUPABASE_URL=${{ secrets.SUPABASE_URL }} \
+            --dart-define=SUPABASE_PUBLISHABLE_KEY=${{ secrets.SUPABASE_PUBLISHABLE_KEY }} \
+            --dart-define=GOOGLE_WEB_CLIENT_ID=${{ vars.GOOGLE_WEB_CLIENT_ID }}
