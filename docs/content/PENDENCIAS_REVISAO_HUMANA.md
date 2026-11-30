@@ -56,3 +56,6 @@ Critério refinado em 30/11 (aprovado pelo dono): itens de cálculo, gramática,
 
 ## 4. Externos (aprovados só por IA, nenhum humano)
 Lotes 01–03, 38 discursivas adaptadas, 26 transcrições KS2 corrigidas: exigem aprovação humana + liberação (`tool/content/liberacao`) + licença. ENEM: protocolo Inep pendente, nada baixado.
+
+## 5. Atualização 01/12/2026: revisão por agentes
+As 896 (seção 1) e 483 (seção 2) passaram pelo protocolo `revisao-agentes-v1` (R1 especialista + R2 cego + R3 nas divergências; sempre `revisor_tipo=agente_ia`, não é revisão humana). Aprovadas e promovidas: 1.241. Remanescentes: 102 `revisao_humana` (sem fonte local), 78 `reescrita`, 13 `rejeitada`. Detalhe: `REVISAO_AGENTES_2026-12-01.md` e `REVISAO_AGENTES_TABELAS.md`.
