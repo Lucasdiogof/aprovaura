@@ -9,7 +9,11 @@ class Fontes(unittest.TestCase):
         ok, mot = F.preflight("materia_inexistente"); self.assertFalse(ok); self.assertIn("sem exigência", mot[0])
 
     def test_documento_nao_coletado_bloqueia(self):
-        ok, mot = F.preflight("contabilidade_publica"); self.assertFalse(ok)  # MCASP integral é download manual: tarefa deve ficar bloqueada_fonte
+        # todos os documentos exigidos já estão coletados: simula doc registrado e não coletado
+        import unittest.mock as M; R = F.reg(); R["doc_fantasma"] = dict(R["cf88"], id="doc_fantasma")
+        E = {"materia_x": {"docs": ["doc_fantasma"], "cobertura": {}}}
+        with M.patch.object(F, "reg", return_value=R), M.patch("json.load", return_value=E): ok, mot = F.preflight("materia_x")
+        self.assertFalse(ok); self.assertIn("nao_coletada", mot[0])
 
     def test_trechos_artigo(self):
         t = F.trecho("cf88", "art:5"); self.assertTrue(t and t[0]["ref"] == "art 5" and "igual" in t[0]["texto"].lower())

@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-29T18:30:26",
+ "atualizado_em": "2026-11-29T22:02:40",
  "tarefas": [
   {
    "agente": "auditor-legislacao",
@@ -33855,8 +33855,8 @@
    "agente": "esp-contabilidade_publica",
    "area": "contabilidade_publica",
    "checkpoint": {
-    "em": "2026-11-29T18:09:09",
-    "nota": "preflight de fontes: mcasp_manual_completo: manual_pendente (https://www.tesourotransparente.gov.br/publicacoes/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp/2025/26)"
+    "em": "2026-11-29T21:56:09",
+    "nota": "preflight de fontes passou"
    },
    "consumo": {
     "cache_create": 0,
@@ -33869,8 +33869,15 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "bloqueada_fonte",
+   "estado": "em_execucao",
    "estimativa_usd": 0.737,
+   "execucoes": [
+    {
+     "em": "2026-11-29T21:57:03",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
    "historico_estados": [
     {
      "checkpoint_anterior": null,
@@ -33878,11 +33885,22 @@
      "em": "2026-11-29T18:09:09",
      "nota": "preflight de fontes: mcasp_manual_completo: manual_pendente (https://www.tesourotransparente.gov.br/publicacoes/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp/2025/26)",
      "para": "bloqueada_fonte"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-29T18:09:09",
+      "nota": "preflight de fontes: mcasp_manual_completo: manual_pendente (https://www.tesourotransparente.gov.br/publicacoes/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp/2025/26)"
+     },
+     "de": "bloqueada_fonte",
+     "em": "2026-11-29T21:56:09",
+     "nota": "preflight de fontes passou",
+     "para": "pendente"
     }
    ],
    "id": "0015-contabilidade_publica-prod",
    "lote": "lote-0015",
    "materia": "contabilidade_publica",
+   "modo": "assinatura",
    "objetivo": "40 questões inéditas de contabilidade_publica (menor cobertura)",
    "orcamento_usd": 1.15,
    "prioridade": 4,
@@ -33890,7 +33908,7 @@
    "saidas": [
     "tool/content/batches/lote-0015/autoria/contabilidade_publica.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "producao",
    "validacao": null
   },
@@ -35274,6 +35292,1804 @@
    "objetivo": "relatorio",
    "orcamento_usd": 0.0,
    "prioridade": 4,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "relatorio",
+   "validacao": null
+  },
+  {
+   "agente": "esp-adm_geral",
+   "area": "adm_geral",
+   "checkpoint": {
+    "em": "2026-11-29T22:02:40",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "concluida",
+   "estimativa_usd": 0.922,
+   "execucoes": [
+    {
+     "em": "2026-11-29T21:57:03",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-29T22:02:40",
+     "evento": "entregue",
+     "linhas": 60,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-29T22:02:40",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
+   "id": "0019-adm_geral-prod",
+   "lote": "lote-0019",
+   "materia": "adm_geral",
+   "modo": "assinatura",
+   "objetivo": "60 questões inéditas de adm_geral. Tópicos MENOS cobertos primeiro (ids exatos): adm_geral.controle_desempenho, adm_geral.cultura_mudanca, adm_geral.direcao_lideranca, adm_geral.organizacao_estrutura, adm_geral.planejamento_estrategico, adm_geral.teorias_administrativas. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-adm_geral-.",
+   "orcamento_usd": 1.56,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/autoria/adm_geral.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-29T22:02:40",
+    "linhas": 60,
+    "ok": true,
+    "pedagogica": false
+   }
+  },
+  {
+   "agente": "esp-seguranca_informacao",
+   "area": "seguranca_informacao",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "em_execucao",
+   "estimativa_usd": 0.922,
+   "execucoes": [
+    {
+     "em": "2026-11-29T21:57:03",
+     "evento": "reservada",
+     "modo": "assinatura"
+    }
+   ],
+   "id": "0019-seguranca_informacao-prod",
+   "lote": "lote-0019",
+   "materia": "seguranca_informacao",
+   "modo": "assinatura",
+   "objetivo": "60 questões inéditas de seguranca_informacao. Tópicos MENOS cobertos primeiro (ids exatos): seguranca_informacao.gestao_incidentes, seguranca_informacao.lgpd, seguranca_informacao.principios_cid, seguranca_informacao.ameacas_malware, seguranca_informacao.controles_acesso, seguranca_informacao.criptografia. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-seguranca_informacao-.",
+   "orcamento_usd": 1.56,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/autoria/seguranca_informacao.jsonl"
+   ],
+   "tentativas": 1,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-engenharia_software",
+   "area": "engenharia_software",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.922,
+   "id": "0019-engenharia_software-prod",
+   "lote": "lote-0019",
+   "materia": "engenharia_software",
+   "objetivo": "60 questões inéditas de engenharia_software. Tópicos MENOS cobertos primeiro (ids exatos): engenharia_software.agil_devops, engenharia_software.processos_software, engenharia_software.requisitos, engenharia_software.testes, engenharia_software.uml_projeto. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-engenharia_software-.",
+   "orcamento_usd": 1.56,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/autoria/engenharia_software.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-pedagogia",
+   "area": "pedagogia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.922,
+   "id": "0019-pedagogia-prod",
+   "lote": "lote-0019",
+   "materia": "pedagogia",
+   "objetivo": "60 questões inéditas de pedagogia. Tópicos MENOS cobertos primeiro (ids exatos): pedagogia.curriculo_bncc, pedagogia.avaliacao_aprendizagem, pedagogia.fundamentos_historicos, pedagogia.projeto_politico_pedagogico, pedagogia.teorias_aprendizagem. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-pedagogia-.",
+   "orcamento_usd": 1.56,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/autoria/pedagogia.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-conhecimentos_bancarios",
+   "area": "conhecimentos_bancarios",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.922,
+   "id": "0019-conhecimentos_bancarios-prod",
+   "lote": "lote-0019",
+   "materia": "conhecimentos_bancarios",
+   "objetivo": "60 questões inéditas de conhecimentos_bancarios. Tópicos MENOS cobertos primeiro (ids exatos): conhecimentos_bancarios.mercado_capitais, conhecimentos_bancarios.pld_etica_bancaria, conhecimentos_bancarios.estrutura_sfn, conhecimentos_bancarios.produtos_bancarios. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-conhecimentos_bancarios-.",
+   "orcamento_usd": 1.56,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/autoria/conhecimentos_bancarios.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-governanca_ti",
+   "area": "governanca_ti",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.922,
+   "id": "0019-governanca_ti-prod",
+   "lote": "lote-0019",
+   "materia": "governanca_ti",
+   "objetivo": "60 questões inéditas de governanca_ti. Tópicos MENOS cobertos primeiro (ids exatos): governanca_ti.contratacao_ti, governanca_ti.conceitos_governanca_ti, governanca_ti.gestao_servicos. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-governanca_ti-.",
+   "orcamento_usd": 1.56,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/autoria/governanca_ti.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-auditoria",
+   "area": "auditoria",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.922,
+   "id": "0019-auditoria-prod",
+   "lote": "lote-0019",
+   "materia": "auditoria",
+   "objetivo": "60 questões inéditas de auditoria. Tópicos MENOS cobertos primeiro (ids exatos): auditoria.conceitos_auditoria, auditoria.controles_internos_aud, auditoria.evidencias_papeis, auditoria.relatorios_opiniao, auditoria.planejamento_riscos. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-auditoria-.",
+   "orcamento_usd": 1.56,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/autoria/auditoria.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-adm_publica",
+   "area": "adm_publica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.922,
+   "id": "0019-adm_publica-prod",
+   "lote": "lote-0019",
+   "materia": "adm_publica",
+   "objetivo": "60 questões inéditas de adm_publica. Tópicos MENOS cobertos primeiro (ids exatos): adm_publica.governo_eletronico, adm_publica.accountability, adm_publica.modelos_gestao_publica, adm_publica.reforma_gerencial. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-adm_publica-.",
+   "orcamento_usd": 1.56,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/autoria/adm_publica.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-contabilidade_custos",
+   "area": "contabilidade_custos",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.922,
+   "id": "0019-contabilidade_custos-prod",
+   "lote": "lote-0019",
+   "materia": "contabilidade_custos",
+   "objetivo": "60 questões inéditas de contabilidade_custos. Tópicos MENOS cobertos primeiro (ids exatos): contabilidade_custos.custeio_abc_padrao, contabilidade_custos.classificacao_custos, contabilidade_custos.ponto_equilibrio, contabilidade_custos.custeio_absorcao_variavel. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-contabilidade_custos-.",
+   "orcamento_usd": 1.56,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/autoria/contabilidade_custos.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-ciencia_dados_ia",
+   "area": "ciencia_dados_ia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.922,
+   "id": "0019-ciencia_dados_ia-prod",
+   "lote": "lote-0019",
+   "materia": "ciencia_dados_ia",
+   "objetivo": "60 questões inéditas de ciencia_dados_ia. Tópicos MENOS cobertos primeiro (ids exatos): ciencia_dados_ia.etica_ia, ciencia_dados_ia.mineracao_dados, ciencia_dados_ia.aprendizado_maquina. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-ciencia_dados_ia-.",
+   "orcamento_usd": 1.56,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/autoria/ciencia_dados_ia.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-politicas_publicas",
+   "area": "politicas_publicas",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.922,
+   "id": "0019-politicas_publicas-prod",
+   "lote": "lote-0019",
+   "materia": "politicas_publicas",
+   "objetivo": "60 questões inéditas de politicas_publicas. Tópicos MENOS cobertos primeiro (ids exatos): politicas_publicas.atores_instrumentos, politicas_publicas.avaliacao_politicas, politicas_publicas.ciclo_politicas. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-politicas_publicas-.",
+   "orcamento_usd": 1.56,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/autoria/politicas_publicas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-gestao_pessoas",
+   "area": "gestao_pessoas",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.922,
+   "id": "0019-gestao_pessoas-prod",
+   "lote": "lote-0019",
+   "materia": "gestao_pessoas",
+   "objetivo": "60 questões inéditas de gestao_pessoas. Tópicos MENOS cobertos primeiro (ids exatos): gestao_pessoas.gp_estrategica, gestao_pessoas.avaliacao_desempenho, gestao_pessoas.comportamento_organizacional, gestao_pessoas.recrutamento_selecao, gestao_pessoas.treinamento_desenvolvimento. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-gestao_pessoas-.",
+   "orcamento_usd": 1.56,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/autoria/gestao_pessoas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-psicologia_educacao",
+   "area": "psicologia_educacao",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.922,
+   "id": "0019-psicologia_educacao-prod",
+   "lote": "lote-0019",
+   "materia": "psicologia_educacao",
+   "objetivo": "60 questões inéditas de psicologia_educacao. Tópicos MENOS cobertos primeiro (ids exatos): psicologia_educacao.desenvolvimento_humano, psicologia_educacao.aprendizagem_motivacao. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-psicologia_educacao-.",
+   "orcamento_usd": 1.56,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/autoria/psicologia_educacao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-didatica",
+   "area": "didatica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.922,
+   "id": "0019-didatica-prod",
+   "lote": "lote-0019",
+   "materia": "didatica",
+   "objetivo": "60 questões inéditas de didatica. Tópicos MENOS cobertos primeiro (ids exatos): didatica.metodos_estrategias, didatica.planejamento_ensino, didatica.relacao_professor_aluno. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-didatica-.",
+   "orcamento_usd": 1.56,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/autoria/didatica.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": "esp-arquivologia",
+   "area": "arquivologia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.922,
+   "id": "0019-arquivologia-prod",
+   "lote": "lote-0019",
+   "materia": "arquivologia",
+   "objetivo": "60 questões inéditas de arquivologia. Tópicos MENOS cobertos primeiro (ids exatos): arquivologia.preservacao_digital, arquivologia.classificacao_avaliacao, arquivologia.ciclo_vital, arquivologia.conceitos_arquivo. Distribua pelos tópicos (>=2 questões cada, sem passar de 7), estruturas variadas (caso/contexto, afirmação a julgar, interpretação, cálculo, lacuna), 4 alternativas, explicação por conteúdo; dificuldade honesta sem cota; ids novos prefixo 0019-arquivologia-.",
+   "orcamento_usd": 1.56,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/autoria/arquivologia.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "producao",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-adm_geral-prod",
+    "0019-seguranca_informacao-prod",
+    "0019-engenharia_software-prod",
+    "0019-pedagogia-prod",
+    "0019-conhecimentos_bancarios-prod",
+    "0019-governanca_ti-prod",
+    "0019-auditoria-prod",
+    "0019-adm_publica-prod",
+    "0019-contabilidade_custos-prod",
+    "0019-ciencia_dados_ia-prod",
+    "0019-politicas_publicas-prod",
+    "0019-gestao_pessoas-prod",
+    "0019-psicologia_educacao-prod",
+    "0019-didatica-prod",
+    "0019-arquivologia-prod"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0019-ingest",
+   "lote": "lote-0019",
+   "materia": null,
+   "objetivo": "ingest",
+   "orcamento_usd": 0.0,
+   "prioridade": 5,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "ingest",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-ingest"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0019-dedupe",
+   "lote": "lote-0019",
+   "materia": null,
+   "objetivo": "dedupe",
+   "orcamento_usd": 0.0,
+   "prioridade": 5,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "dedupe",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-dedupe"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0019-blind",
+   "lote": "lote-0019",
+   "materia": null,
+   "objetivo": "blind_export",
+   "orcamento_usd": 0.0,
+   "prioridade": 5,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "blind_export",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "adm_geral",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/resolucao/adm_geral_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.127,
+   "id": "0019-adm_geral-cega",
+   "lote": "lote-0019",
+   "materia": "adm_geral",
+   "objetivo": "resolver cegamente 60 questões de adm_geral",
+   "orcamento_usd": 1.08,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/resolucao/adm_geral_0019c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "seguranca_informacao",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/resolucao/seguranca_informacao_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.127,
+   "id": "0019-seguranca_informacao-cega",
+   "lote": "lote-0019",
+   "materia": "seguranca_informacao",
+   "objetivo": "resolver cegamente 60 questões de seguranca_informacao",
+   "orcamento_usd": 1.08,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/resolucao/seguranca_informacao_0019c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "engenharia_software",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/resolucao/engenharia_software_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.127,
+   "id": "0019-engenharia_software-cega",
+   "lote": "lote-0019",
+   "materia": "engenharia_software",
+   "objetivo": "resolver cegamente 60 questões de engenharia_software",
+   "orcamento_usd": 1.08,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/resolucao/engenharia_software_0019c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "pedagogia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/resolucao/pedagogia_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.127,
+   "id": "0019-pedagogia-cega",
+   "lote": "lote-0019",
+   "materia": "pedagogia",
+   "objetivo": "resolver cegamente 60 questões de pedagogia",
+   "orcamento_usd": 1.08,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/resolucao/pedagogia_0019c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "conhecimentos_bancarios",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/resolucao/conhecimentos_bancarios_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.127,
+   "id": "0019-conhecimentos_bancarios-cega",
+   "lote": "lote-0019",
+   "materia": "conhecimentos_bancarios",
+   "objetivo": "resolver cegamente 60 questões de conhecimentos_bancarios",
+   "orcamento_usd": 1.08,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/resolucao/conhecimentos_bancarios_0019c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "governanca_ti",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/resolucao/governanca_ti_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.127,
+   "id": "0019-governanca_ti-cega",
+   "lote": "lote-0019",
+   "materia": "governanca_ti",
+   "objetivo": "resolver cegamente 60 questões de governanca_ti",
+   "orcamento_usd": 1.08,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/resolucao/governanca_ti_0019c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "auditoria",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/resolucao/auditoria_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.127,
+   "id": "0019-auditoria-cega",
+   "lote": "lote-0019",
+   "materia": "auditoria",
+   "objetivo": "resolver cegamente 60 questões de auditoria",
+   "orcamento_usd": 1.08,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/resolucao/auditoria_0019c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "adm_publica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/resolucao/adm_publica_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.127,
+   "id": "0019-adm_publica-cega",
+   "lote": "lote-0019",
+   "materia": "adm_publica",
+   "objetivo": "resolver cegamente 60 questões de adm_publica",
+   "orcamento_usd": 1.08,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/resolucao/adm_publica_0019c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "contabilidade_custos",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/resolucao/contabilidade_custos_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.127,
+   "id": "0019-contabilidade_custos-cega",
+   "lote": "lote-0019",
+   "materia": "contabilidade_custos",
+   "objetivo": "resolver cegamente 60 questões de contabilidade_custos",
+   "orcamento_usd": 1.08,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/resolucao/contabilidade_custos_0019c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "ciencia_dados_ia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/resolucao/ciencia_dados_ia_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.127,
+   "id": "0019-ciencia_dados_ia-cega",
+   "lote": "lote-0019",
+   "materia": "ciencia_dados_ia",
+   "objetivo": "resolver cegamente 60 questões de ciencia_dados_ia",
+   "orcamento_usd": 1.08,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/resolucao/ciencia_dados_ia_0019c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "politicas_publicas",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/resolucao/politicas_publicas_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.127,
+   "id": "0019-politicas_publicas-cega",
+   "lote": "lote-0019",
+   "materia": "politicas_publicas",
+   "objetivo": "resolver cegamente 60 questões de politicas_publicas",
+   "orcamento_usd": 1.08,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/resolucao/politicas_publicas_0019c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "gestao_pessoas",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/resolucao/gestao_pessoas_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.127,
+   "id": "0019-gestao_pessoas-cega",
+   "lote": "lote-0019",
+   "materia": "gestao_pessoas",
+   "objetivo": "resolver cegamente 60 questões de gestao_pessoas",
+   "orcamento_usd": 1.08,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/resolucao/gestao_pessoas_0019c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "psicologia_educacao",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/resolucao/psicologia_educacao_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.127,
+   "id": "0019-psicologia_educacao-cega",
+   "lote": "lote-0019",
+   "materia": "psicologia_educacao",
+   "objetivo": "resolver cegamente 60 questões de psicologia_educacao",
+   "orcamento_usd": 1.08,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/resolucao/psicologia_educacao_0019c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "didatica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/resolucao/didatica_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.127,
+   "id": "0019-didatica-cega",
+   "lote": "lote-0019",
+   "materia": "didatica",
+   "objetivo": "resolver cegamente 60 questões de didatica",
+   "orcamento_usd": 1.08,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/resolucao/didatica_0019c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": "valida-gabaritos",
+   "area": "arquivologia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-blind"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/resolucao/arquivologia_cego.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.127,
+   "id": "0019-arquivologia-cega",
+   "lote": "lote-0019",
+   "materia": "arquivologia",
+   "objetivo": "resolver cegamente 60 questões de arquivologia",
+   "orcamento_usd": 1.08,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/resolucao/arquivologia_0019c_respostas.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "resolucao_cega",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-adm_geral-cega",
+    "0019-seguranca_informacao-cega",
+    "0019-engenharia_software-cega",
+    "0019-pedagogia-cega",
+    "0019-conhecimentos_bancarios-cega",
+    "0019-governanca_ti-cega",
+    "0019-auditoria-cega",
+    "0019-adm_publica-cega",
+    "0019-contabilidade_custos-cega",
+    "0019-ciencia_dados_ia-cega",
+    "0019-politicas_publicas-cega",
+    "0019-gestao_pessoas-cega",
+    "0019-psicologia_educacao-cega",
+    "0019-didatica-cega",
+    "0019-arquivologia-cega"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0019-ingres",
+   "lote": "lote-0019",
+   "materia": null,
+   "objetivo": "ingest_resolution",
+   "orcamento_usd": 0.0,
+   "prioridade": 5,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "ingest_resolution",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "adm_geral",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/autoria/adm_geral.jsonl",
+    "tool/content/batches/lote-0019/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.361,
+   "id": "0019-adm_geral-rev",
+   "lote": "lote-0019",
+   "materia": "adm_geral",
+   "objetivo": "revisão independente de adm_geral",
+   "orcamento_usd": 1.14,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/revisao/adm_geral_0019r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "seguranca_informacao",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/autoria/seguranca_informacao.jsonl",
+    "tool/content/batches/lote-0019/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.361,
+   "id": "0019-seguranca_informacao-rev",
+   "lote": "lote-0019",
+   "materia": "seguranca_informacao",
+   "objetivo": "revisão independente de seguranca_informacao",
+   "orcamento_usd": 1.14,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/revisao/seguranca_informacao_0019r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "engenharia_software",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/autoria/engenharia_software.jsonl",
+    "tool/content/batches/lote-0019/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.361,
+   "id": "0019-engenharia_software-rev",
+   "lote": "lote-0019",
+   "materia": "engenharia_software",
+   "objetivo": "revisão independente de engenharia_software",
+   "orcamento_usd": 1.14,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/revisao/engenharia_software_0019r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "pedagogia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/autoria/pedagogia.jsonl",
+    "tool/content/batches/lote-0019/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.361,
+   "id": "0019-pedagogia-rev",
+   "lote": "lote-0019",
+   "materia": "pedagogia",
+   "objetivo": "revisão independente de pedagogia",
+   "orcamento_usd": 1.14,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/revisao/pedagogia_0019r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "conhecimentos_bancarios",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/autoria/conhecimentos_bancarios.jsonl",
+    "tool/content/batches/lote-0019/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.361,
+   "id": "0019-conhecimentos_bancarios-rev",
+   "lote": "lote-0019",
+   "materia": "conhecimentos_bancarios",
+   "objetivo": "revisão independente de conhecimentos_bancarios",
+   "orcamento_usd": 1.14,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/revisao/conhecimentos_bancarios_0019r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "governanca_ti",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/autoria/governanca_ti.jsonl",
+    "tool/content/batches/lote-0019/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.361,
+   "id": "0019-governanca_ti-rev",
+   "lote": "lote-0019",
+   "materia": "governanca_ti",
+   "objetivo": "revisão independente de governanca_ti",
+   "orcamento_usd": 1.14,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/revisao/governanca_ti_0019r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "auditoria",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/autoria/auditoria.jsonl",
+    "tool/content/batches/lote-0019/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.361,
+   "id": "0019-auditoria-rev",
+   "lote": "lote-0019",
+   "materia": "auditoria",
+   "objetivo": "revisão independente de auditoria",
+   "orcamento_usd": 1.14,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/revisao/auditoria_0019r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "adm_publica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/autoria/adm_publica.jsonl",
+    "tool/content/batches/lote-0019/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.361,
+   "id": "0019-adm_publica-rev",
+   "lote": "lote-0019",
+   "materia": "adm_publica",
+   "objetivo": "revisão independente de adm_publica",
+   "orcamento_usd": 1.14,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/revisao/adm_publica_0019r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "contabilidade_custos",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/autoria/contabilidade_custos.jsonl",
+    "tool/content/batches/lote-0019/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.361,
+   "id": "0019-contabilidade_custos-rev",
+   "lote": "lote-0019",
+   "materia": "contabilidade_custos",
+   "objetivo": "revisão independente de contabilidade_custos",
+   "orcamento_usd": 1.14,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/revisao/contabilidade_custos_0019r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "ciencia_dados_ia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/autoria/ciencia_dados_ia.jsonl",
+    "tool/content/batches/lote-0019/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.361,
+   "id": "0019-ciencia_dados_ia-rev",
+   "lote": "lote-0019",
+   "materia": "ciencia_dados_ia",
+   "objetivo": "revisão independente de ciencia_dados_ia",
+   "orcamento_usd": 1.14,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/revisao/ciencia_dados_ia_0019r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "politicas_publicas",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/autoria/politicas_publicas.jsonl",
+    "tool/content/batches/lote-0019/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.361,
+   "id": "0019-politicas_publicas-rev",
+   "lote": "lote-0019",
+   "materia": "politicas_publicas",
+   "objetivo": "revisão independente de politicas_publicas",
+   "orcamento_usd": 1.14,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/revisao/politicas_publicas_0019r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "gestao_pessoas",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/autoria/gestao_pessoas.jsonl",
+    "tool/content/batches/lote-0019/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.361,
+   "id": "0019-gestao_pessoas-rev",
+   "lote": "lote-0019",
+   "materia": "gestao_pessoas",
+   "objetivo": "revisão independente de gestao_pessoas",
+   "orcamento_usd": 1.14,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/revisao/gestao_pessoas_0019r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "psicologia_educacao",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/autoria/psicologia_educacao.jsonl",
+    "tool/content/batches/lote-0019/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.361,
+   "id": "0019-psicologia_educacao-rev",
+   "lote": "lote-0019",
+   "materia": "psicologia_educacao",
+   "objetivo": "revisão independente de psicologia_educacao",
+   "orcamento_usd": 1.14,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/revisao/psicologia_educacao_0019r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "didatica",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/autoria/didatica.jsonl",
+    "tool/content/batches/lote-0019/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.361,
+   "id": "0019-didatica-rev",
+   "lote": "lote-0019",
+   "materia": "didatica",
+   "objetivo": "revisão independente de didatica",
+   "orcamento_usd": 1.14,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/revisao/didatica_0019r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": "revisor-pedagogico",
+   "area": "arquivologia",
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-ingres"
+   ],
+   "entradas": [
+    "tool/content/batches/lote-0019/autoria/arquivologia.jsonl",
+    "tool/content/batches/lote-0019/estado/questoes.jsonl"
+   ],
+   "estado": "pendente",
+   "estimativa_usd": 0.361,
+   "id": "0019-arquivologia-rev",
+   "lote": "lote-0019",
+   "materia": "arquivologia",
+   "objetivo": "revisão independente de arquivologia",
+   "orcamento_usd": 1.14,
+   "prioridade": 5,
+   "qtd": 60,
+   "saidas": [
+    "tool/content/batches/lote-0019/revisao/arquivologia_0019r_revisao.jsonl"
+   ],
+   "tentativas": 0,
+   "tipo": "revisao_pedagogica",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-adm_geral-rev",
+    "0019-seguranca_informacao-rev",
+    "0019-engenharia_software-rev",
+    "0019-pedagogia-rev",
+    "0019-conhecimentos_bancarios-rev",
+    "0019-governanca_ti-rev",
+    "0019-auditoria-rev",
+    "0019-adm_publica-rev",
+    "0019-contabilidade_custos-rev",
+    "0019-ciencia_dados_ia-rev",
+    "0019-politicas_publicas-rev",
+    "0019-gestao_pessoas-rev",
+    "0019-psicologia_educacao-rev",
+    "0019-didatica-rev",
+    "0019-arquivologia-rev"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0019-ingrev",
+   "lote": "lote-0019",
+   "materia": null,
+   "objetivo": "ingest_review",
+   "orcamento_usd": 0.0,
+   "prioridade": 5,
+   "qtd": 0,
+   "saidas": [],
+   "tentativas": 0,
+   "tipo": "ingest_review",
+   "validacao": null
+  },
+  {
+   "agente": null,
+   "area": null,
+   "checkpoint": null,
+   "consumo": {
+    "cache_create": 0,
+    "cache_read": 0,
+    "chamadas_web": 0,
+    "custo_usd": 0.0,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "turnos": 0
+   },
+   "depende_de": [
+    "0019-ingrev"
+   ],
+   "entradas": [],
+   "estado": "pendente",
+   "estimativa_usd": 0.0,
+   "id": "0019-rel",
+   "lote": "lote-0019",
+   "materia": null,
+   "objetivo": "relatorio",
+   "orcamento_usd": 0.0,
+   "prioridade": 5,
    "qtd": 0,
    "saidas": [],
    "tentativas": 0,
