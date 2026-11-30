@@ -79,9 +79,9 @@ Podemos conceder períodos de acesso de cortesia (por exemplo, por indicação o
 
 - Você pode, **opcionalmente**, vincular-se a um professor parceiro, no cadastro ou depois em **Minha conta**. O **vínculo comercial** é **distinto** do **compartilhamento de desempenho** e não depende dele.
 - O professor recebe comissão sobre pagamentos feitos **depois** do vínculo; isso não altera o preço que você paga. No portal ele vê indicadores comerciais agregados, a situação comercial de cada vínculo sob rótulo pseudônimo e suas comissões, **sem** seus dados pessoais.
-- O compartilhamento de desempenho vem **desligado por padrão** e só pode ser ativado por você, em **Minha conta → Professor**, depois que sua **elegibilidade for verificada**. A autodeclaração de idade sozinha não basta; idade desconhecida não vale como maioridade e, sem elegibilidade verificada, o compartilhamento fica bloqueado.
+- O compartilhamento de desempenho vem **desligado por padrão** e **não está disponível nesta versão do aplicativo**; se vier a ser oferecido, só poderá ser ativado por você, depois que sua **elegibilidade for verificada**. A autodeclaração de idade sozinha não basta; idade desconhecida não vale como maioridade e, sem elegibilidade verificada, o compartilhamento fica bloqueado.
 - Com a autorização, o professor vê seu nome, usuário e estatísticas de desempenho; **nunca** e-mail, senha, credenciais, dados de pagamento ou redação completa.
-- Você pode **revogar** a autorização a qualquer momento no mesmo lugar. A revogação interrompe o acesso individual, **não desfaz o vínculo** e não apaga comissões já geradas.
+- Quando existir, você poderá **revogar** a autorização a qualquer momento. A revogação interrompe o acesso individual, **não desfaz o vínculo** e não apaga comissões já geradas.
 
 ## 14. Propriedade intelectual
 

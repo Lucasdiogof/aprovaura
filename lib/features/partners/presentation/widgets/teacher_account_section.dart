@@ -8,7 +8,6 @@ import 'package:aura/features/partners/l10n/partner_strings.dart';
 import 'package:aura/features/partners/presentation/cubit/partner_link_cubit.dart';
 import 'package:aura/features/partners/presentation/cubit/partner_picker_cubit.dart';
 import 'package:aura/features/partners/presentation/widgets/partner_picker_sheet.dart';
-import 'package:aura/features/partners/presentation/widgets/study_share_tile.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -16,7 +15,10 @@ import 'package:material_ui/material_ui.dart';
 /// validado no servidor: vínculo único, sem troca livre, sem comissão retroativa porque a comissão só vale para
 /// pagamentos depois de linked_at). Com vínculo: só mostra o nome (troca/desvínculo não existem aqui).
 class TeacherAccountSection extends StatefulWidget {
-  const TeacherAccountSection({super.key});
+  const TeacherAccountSection({super.key, this.onlyIfUnlinked = false});
+
+  /// Na tela Perfil o card só aparece enquanto o aluno não tem professor; depois vive só em Minha conta.
+  final bool onlyIfUnlinked;
 
   @override
   State<TeacherAccountSection> createState() => _TeacherAccountSectionState();
@@ -94,6 +96,9 @@ class _TeacherAccountSectionState extends State<TeacherAccountSection> {
         bloc: _picker,
         builder: (context, ps) {
           final link = ls.link;
+          if (widget.onlyIfUnlinked && (link == null || link.isLinked)) {
+            return const SizedBox.shrink();
+          }
           final String subtitle;
           Widget? action;
           if (link == null) {
@@ -131,50 +136,48 @@ class _TeacherAccountSectionState extends State<TeacherAccountSection> {
               );
             }
           }
-          return Container(
+          final card = Container(
             padding: const EdgeInsets.fromLTRB(20, 16, 12, 12),
             decoration: BoxDecoration(
               color: context.colors.surface,
               borderRadius: BorderRadius.circular(16),
               border: Border.all(color: context.colors.border),
             ),
-            child: Column(
+            child: Row(
               children: [
-                Row(
-                  children: [
-                    Icon(
-                      Icons.school_outlined,
-                      color: context.colors.textSecondary,
-                    ),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            p.tileTitle,
-                            style: TextStyle(
-                              fontWeight: FontWeight.w700,
-                              color: context.colors.textPrimary,
-                            ),
-                          ),
-                          Text(
-                            subtitle,
-                            style: TextStyle(
-                              fontSize: 12.5,
-                              color: context.colors.textSecondary,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
-                    ?action,
-                  ],
+                Icon(
+                  Icons.school_outlined,
+                  color: context.colors.textSecondary,
                 ),
-                if (link?.isLinked == true) const StudyShareTile(),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        p.tileTitle,
+                        style: TextStyle(
+                          fontWeight: FontWeight.w700,
+                          color: context.colors.textPrimary,
+                        ),
+                      ),
+                      Text(
+                        subtitle,
+                        style: TextStyle(
+                          fontSize: 12.5,
+                          color: context.colors.textSecondary,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                ?action,
               ],
             ),
           );
+          return widget.onlyIfUnlinked
+              ? Padding(padding: const EdgeInsets.only(top: 16), child: card)
+              : card;
         },
       ),
     );

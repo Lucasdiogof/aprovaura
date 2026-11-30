@@ -28,7 +28,7 @@ Restrições: nada em produção, nada publicado, nenhum push, nenhuma chamada d
 
 ## Privacidade: vínculo com professor x compartilhamento de desempenho (30/11/2026) — APLICADO em produção, aguardando homologação
 - Migration `20261213000100` aplicada em 30/11 (backup das funções e snapshot de integridade em `C:\devura-backups61130_study_sharing`; vínculos, assinaturas, professores e comissões idênticos antes/depois).
-- Professor vê só: rótulo pseudônimo, data do vínculo, situação da assinatura e comissões. Nome, usuário, e-mail e desempenho só com elegibilidade verificada + autorização do aluno. Autodeclaração de idade NÃO basta; idade desconhecida bloqueia.
+- App: o aluno vê só o card "Professor indicador" (no Perfil, abaixo de Matérias em foco, enquanto não houver professor; depois só em Minha conta); a chave de compartilhamento foi REMOVIDA da interface (30/11); proteções ficam no backend. Professor vê só: rótulo pseudônimo, data do vínculo, situação da assinatura e comissões. Nome, usuário, e-mail e desempenho só com elegibilidade verificada + autorização do aluno. Autodeclaração de idade NÃO basta; idade desconhecida bloqueia.
 - Elegibilidade só por `admin_set_sharing_eligibility` (auditado). Ninguém tem elegibilidade hoje: compartilhamento individual bloqueado para todos. Critério/método de verificação: **decisão pendente do dono/advogado** (sem documentos, data de nascimento nem serviço pago). Portal administrativo mantém os dados necessários (suporte, financeiro) com restrição e auditoria.
 - Documento: `docs/PRIVACIDADE_COMPARTILHAMENTO_PROFESSOR.md`. Minutas legais sincronizadas (não publicadas).
 

@@ -27,6 +27,7 @@ import 'package:aura/features/progress/presentation/cubit/profile_stats_state.da
 import 'package:aura/features/streak/presentation/cubit/streak_cubit.dart';
 import 'package:aura/features/streak/presentation/cubit/streak_state.dart';
 import 'package:aura/features/xp/presentation/cubit/xp_cubit.dart';
+import 'package:aura/features/partners/presentation/widgets/teacher_account_section.dart';
 import 'package:aura/features/xp/presentation/cubit/xp_state.dart';
 import 'package:aura/shared/widgets/app_info_bottom_sheet.dart';
 import 'package:aura/shared/widgets/modern_app_bar.dart';
@@ -289,6 +290,7 @@ class _ProfileBody extends StatelessWidget {
                         ),
                       ],
                     ),
+                    const TeacherAccountSection(onlyIfUnlinked: true),
                     const SizedBox(height: AppSpacing.lg),
                     SectionLabel(t.accountSectionLabel),
                     SettingsGroup(
