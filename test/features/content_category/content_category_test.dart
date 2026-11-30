@@ -6,6 +6,8 @@ import 'package:aura/features/content_category/domain/content_category.dart';
 import 'package:aura/features/content_category/presentation/cubit/content_category_cubit.dart';
 import 'package:aura/features/content_category/presentation/widgets/content_category_tab_bar.dart';
 import 'package:aura/features/subjects/domain/entities/subject.dart';
+import 'package:aura/features/subjects/domain/entities/subject_names.dart';
+import 'package:material_ui/material_ui.dart' show Icons;
 
 import '../../helpers/pump_app.dart';
 
@@ -59,6 +61,24 @@ void main() {
       expect(s.accentColor, s.accentColor);
       expect(subjectFromKey('matematica'), Subject.matematica);
       expect(subjectFromKey('xyz'), isA<DynamicSubject>());
+    });
+
+    test('the 39 catalog-only subjects have readable names and an icon', () {
+      expect(catalogSubjectMeta.length, 39);
+      expect(
+        const DynamicSubject('direito_penal').label(AppLanguage.portuguese),
+        'Direito penal',
+      );
+      for (final key in catalogSubjectMeta.keys) {
+        final s = DynamicSubject(key);
+        final names = [for (final l in AppLanguage.values) s.label(l)];
+        expect(names.every((n) => n.isNotEmpty && !n.contains('_')), isTrue);
+        expect(s.icon, isNot(Icons.bookmark_outline_rounded));
+      }
+      const banco = DynamicSubject('banco_dados');
+      expect(banco.label(AppLanguage.portuguese), 'Banco de Dados');
+      expect(banco.label(AppLanguage.english), 'Databases');
+      expect(banco.label(AppLanguage.spanish), 'Bases de Datos');
     });
   });
 

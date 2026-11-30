@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:aura/core/l10n/app_language.dart';
+import 'package:aura/features/subjects/domain/entities/subject_names.dart';
 
 /// What every screen needs from a subject. [Subject] is the fixed set the app
 /// ships with; [DynamicSubject] covers keys that only exist in the database
@@ -31,17 +32,22 @@ class DynamicSubject implements SubjectLike {
     Color(0xFF6B7B8C),
   ];
 
+  SubjectMeta? get _meta => catalogSubjectMeta[key];
+
   @override
-  IconData get icon => Icons.bookmark_outline_rounded;
+  IconData get icon => _meta?.icon ?? Icons.bookmark_outline_rounded;
 
   // Sum of code units, not hashCode: stable across runs and SDK versions.
   @override
   Color get accentColor =>
+      _meta?.color ??
       _palette[key.codeUnits.fold<int>(0, (a, b) => a + b) % _palette.length];
 
   /// 'direito_constitucional' -> 'Direito constitucional'.
   @override
   String label(AppLanguage language) {
+    final meta = _meta;
+    if (meta != null) return meta.name(language);
     final words = key.replaceAll('_', ' ').trim();
     return words.isEmpty ? key : words[0].toUpperCase() + words.substring(1);
   }
