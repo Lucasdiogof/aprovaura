@@ -124,14 +124,6 @@ class _SubjectTileState extends State<SubjectTile>
                           size: 19,
                         ),
                       ),
-                      if (inFocus) ...[
-                        const SizedBox(width: AppSpacing.xs),
-                        Icon(
-                          Icons.auto_awesome_rounded,
-                          size: 13,
-                          color: colors.auraViolet,
-                        ),
-                      ],
                       const Spacer(),
                       Icon(
                         Icons.chevron_right_rounded,

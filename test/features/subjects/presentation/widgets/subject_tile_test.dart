@@ -38,13 +38,13 @@ void main() {
       expect(find.byType(AuraSparkleBurst), findsNothing);
     });
 
-    testWidgets('an in-focus tile shows the mark but not a sparkle by itself', (
+    testWidgets('an in-focus tile has no icon mark and no sparkle by itself', (
       tester,
     ) async {
       await tester.pumpWidget(host(inFocus: true));
       await tester.pumpAndSettle();
 
-      expect(find.byIcon(Icons.auto_awesome_rounded), findsOneWidget);
+      expect(find.byIcon(Icons.auto_awesome_rounded), findsNothing);
       // Already in focus when it first appears -- not the moment it
       // happened, so no burst plays.
       expect(find.byType(AuraSparkleBurst), findsNothing);
@@ -76,7 +76,7 @@ void main() {
       await tester.pump();
 
       expect(find.byType(AuraSparkleBurst), findsNothing);
-      expect(find.byIcon(Icons.auto_awesome_rounded), findsOneWidget);
+      expect(find.byIcon(Icons.auto_awesome_rounded), findsNothing);
     });
 
     testWidgets('tapping still opens the subject either way', (tester) async {
