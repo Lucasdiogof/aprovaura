@@ -1,6 +1,13 @@
--- Desfaz 20261211000100_social_login.sql (a função maybe_grant_trial volta a exigir só 'otp').
-drop trigger if exists on_auth_social_user_created_trg on auth.users;
-drop function if exists on_auth_social_user_created();
+-- Desfaz 20261211000100_social_login.sql. maybe_grant_trial volta ao corpo de 20261125000100 (só prova 'otp').
+-- ATENÇÃO: apagar email_verifications/trial_identity_grants de provedores sociais não revoga trials já concedidos
+-- (entitlements/trial_grants ficam); contas sociais sem prova passam a depender de verificação por código.
+drop trigger if exists on_auth_social_identity_created_trg on auth.identities;
+drop trigger if exists guard_social_identity_link_trg on auth.identities;
+drop function if exists on_auth_social_identity_created();
+drop function if exists guard_social_identity_link();
+drop function if exists purge_trial_identity_grants(interval);
+drop function if exists _trial_identity_hashes(uuid);
+drop function if exists _trial_identity_hash(text, text);
 create or replace function maybe_grant_trial(p_user uuid) returns void
 language plpgsql security definer set search_path = public, extensions, pg_temp as $$
 declare v_cfg commercial_config%rowtype; u record; v_ver timestamptz; v_end timestamptz;
@@ -22,8 +29,8 @@ begin
     values (p_user, 'trial', 'active', v_ver, v_end, 'auto') on conflict do nothing;
   end if;
 end $$;
-delete from email_verifications where method in ('google', 'apple', 'apple_relay');
+drop table if exists trial_identity_grants;
+delete from email_verifications where method in ('google', 'apple');
 alter table email_verifications drop constraint if exists email_verifications_method_check;
 alter table email_verifications add constraint email_verifications_method_check check (method in ('otp', 'owner_attested'));
-drop trigger if exists guard_social_identity_link_trg on auth.identities;
-drop function if exists guard_social_identity_link();
+select app_grant_functions(array['maybe_grant_trial'], array[]::text[]);
