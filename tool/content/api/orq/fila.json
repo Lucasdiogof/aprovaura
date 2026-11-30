@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30T02:01:20",
+ "atualizado_em": "2026-11-30T02:13:30",
  "tarefas": [
   {
    "agente": "auditor-legislacao",
@@ -41119,7 +41119,11 @@
   {
    "agente": null,
    "area": null,
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T02:13:30",
+    "rc": 0,
+    "saida": "ingest-review: {'publicavel': 822, 'rejeitada': 109}\n"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -41142,8 +41146,15 @@
     "0020-dir_financeiro-rev"
    ],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-11-30T02:13:30",
+     "modo": "local",
+     "ok": true
+    }
+   ],
    "id": "0020-ingrev",
    "lote": "lote-0020",
    "materia": null,
@@ -41152,14 +41163,18 @@
    "prioridade": 5,
    "qtd": 0,
    "saidas": [],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "ingest_review",
    "validacao": null
   },
   {
    "agente": null,
    "area": null,
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T02:13:30",
+    "rc": 0,
+    "saida": "report: docs/content/COBERTURA.md\n"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -41173,8 +41188,15 @@
     "0020-ingrev"
    ],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-11-30T02:13:30",
+     "modo": "local",
+     "ok": true
+    }
+   ],
    "id": "0020-rel",
    "lote": "lote-0020",
    "materia": null,
@@ -41183,7 +41205,7 @@
    "prioridade": 5,
    "qtd": 0,
    "saidas": [],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "relatorio",
    "validacao": null
   },
@@ -41379,7 +41401,10 @@
   {
    "agente": "esp-politica_comparada",
    "area": "politica_comparada",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T02:06:10",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -41391,13 +41416,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 1.291,
    "execucoes": [
     {
      "em": "2026-11-30T01:54:26",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T02:06:10",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T02:06:10",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "0021-politica_comparada-prod",
@@ -41413,12 +41453,21 @@
    ],
    "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-30T02:06:10",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-sociologia",
    "area": "sociologia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T02:08:12",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -41430,13 +41479,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 1.291,
    "execucoes": [
     {
      "em": "2026-11-30T01:56:50",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T02:08:12",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T02:08:12",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "0021-sociologia-prod",
@@ -41452,12 +41516,21 @@
    ],
    "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-30T02:08:12",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-filosofia",
    "area": "filosofia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T02:11:41",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -41469,13 +41542,28 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "em_execucao",
+   "estado": "concluida",
    "estimativa_usd": 1.291,
    "execucoes": [
     {
      "em": "2026-11-30T02:01:20",
      "evento": "reservada",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T02:11:41",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T02:11:41",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "0021-filosofia-prod",
@@ -41491,7 +41579,13 @@
    ],
    "tentativas": 1,
    "tipo": "producao",
-   "validacao": null
+   "validacao": {
+    "autoria": true,
+    "em": "2026-11-30T02:11:41",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "esp-literatura",
@@ -41508,7 +41602,7 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 1.291,
    "id": "0021-literatura-prod",
    "lote": "lote-0021",
@@ -41522,7 +41616,8 @@
    ],
    "tentativas": 0,
    "tipo": "producao",
-   "validacao": null
+   "validacao": null,
+   "nota": "adiado por decisao do usuario (30/11): sem novos lotes de autoria ate haver lacuna relevante"
   },
   {
    "agente": "esp-ingles",
@@ -41539,7 +41634,7 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 1.291,
    "id": "0021-ingles-prod",
    "lote": "lote-0021",
@@ -41553,7 +41648,8 @@
    ],
    "tentativas": 0,
    "tipo": "producao",
-   "validacao": null
+   "validacao": null,
+   "nota": "adiado por decisao do usuario (30/11): sem novos lotes de autoria ate haver lacuna relevante"
   },
   {
    "agente": "esp-estatistica",
@@ -41570,7 +41666,7 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 1.291,
    "id": "0021-estatistica-prod",
    "lote": "lote-0021",
@@ -41584,7 +41680,8 @@
    ],
    "tentativas": 0,
    "tipo": "producao",
-   "validacao": null
+   "validacao": null,
+   "nota": "adiado por decisao do usuario (30/11): sem novos lotes de autoria ate haver lacuna relevante"
   },
   {
    "agente": "esp-espanhol",
@@ -41601,7 +41698,7 @@
    },
    "depende_de": [],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 1.291,
    "id": "0021-espanhol-prod",
    "lote": "lote-0021",
@@ -41615,7 +41712,8 @@
    ],
    "tentativas": 0,
    "tipo": "producao",
-   "validacao": null
+   "validacao": null,
+   "nota": "adiado por decisao do usuario (30/11): sem novos lotes de autoria ate haver lacuna relevante"
   },
   {
    "agente": null,
@@ -41948,7 +42046,7 @@
    "entradas": [
     "tool/content/batches/lote-0021/resolucao/literatura_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.178,
    "id": "0021-literatura-cega",
    "lote": "lote-0021",
@@ -41962,7 +42060,8 @@
    ],
    "tentativas": 0,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": null,
+   "nota": "adiado por decisao do usuario (30/11): sem novos lotes de autoria ate haver lacuna relevante"
   },
   {
    "agente": "valida-gabaritos",
@@ -41983,7 +42082,7 @@
    "entradas": [
     "tool/content/batches/lote-0021/resolucao/ingles_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.178,
    "id": "0021-ingles-cega",
    "lote": "lote-0021",
@@ -41997,7 +42096,8 @@
    ],
    "tentativas": 0,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": null,
+   "nota": "adiado por decisao do usuario (30/11): sem novos lotes de autoria ate haver lacuna relevante"
   },
   {
    "agente": "valida-gabaritos",
@@ -42018,7 +42118,7 @@
    "entradas": [
     "tool/content/batches/lote-0021/resolucao/estatistica_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.178,
    "id": "0021-estatistica-cega",
    "lote": "lote-0021",
@@ -42032,7 +42132,8 @@
    ],
    "tentativas": 0,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": null,
+   "nota": "adiado por decisao do usuario (30/11): sem novos lotes de autoria ate haver lacuna relevante"
   },
   {
    "agente": "valida-gabaritos",
@@ -42053,7 +42154,7 @@
    "entradas": [
     "tool/content/batches/lote-0021/resolucao/espanhol_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.178,
    "id": "0021-espanhol-cega",
    "lote": "lote-0021",
@@ -42067,7 +42168,8 @@
    ],
    "tentativas": 0,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": null,
+   "nota": "adiado por decisao do usuario (30/11): sem novos lotes de autoria ate haver lacuna relevante"
   },
   {
    "agente": null,
@@ -42345,7 +42447,7 @@
     "tool/content/batches/lote-0021/autoria/literatura.jsonl",
     "tool/content/batches/lote-0021/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.508,
    "id": "0021-literatura-rev",
    "lote": "lote-0021",
@@ -42359,7 +42461,8 @@
    ],
    "tentativas": 0,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": null,
+   "nota": "adiado por decisao do usuario (30/11): sem novos lotes de autoria ate haver lacuna relevante"
   },
   {
    "agente": "revisor-pedagogico",
@@ -42381,7 +42484,7 @@
     "tool/content/batches/lote-0021/autoria/ingles.jsonl",
     "tool/content/batches/lote-0021/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.508,
    "id": "0021-ingles-rev",
    "lote": "lote-0021",
@@ -42395,7 +42498,8 @@
    ],
    "tentativas": 0,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": null,
+   "nota": "adiado por decisao do usuario (30/11): sem novos lotes de autoria ate haver lacuna relevante"
   },
   {
    "agente": "revisor-pedagogico",
@@ -42417,7 +42521,7 @@
     "tool/content/batches/lote-0021/autoria/estatistica.jsonl",
     "tool/content/batches/lote-0021/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.508,
    "id": "0021-estatistica-rev",
    "lote": "lote-0021",
@@ -42431,7 +42535,8 @@
    ],
    "tentativas": 0,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": null,
+   "nota": "adiado por decisao do usuario (30/11): sem novos lotes de autoria ate haver lacuna relevante"
   },
   {
    "agente": "revisor-pedagogico",
@@ -42453,7 +42558,7 @@
     "tool/content/batches/lote-0021/autoria/espanhol.jsonl",
     "tool/content/batches/lote-0021/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.508,
    "id": "0021-espanhol-rev",
    "lote": "lote-0021",
@@ -42467,7 +42572,8 @@
    ],
    "tentativas": 0,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": null,
+   "nota": "adiado por decisao do usuario (30/11): sem novos lotes de autoria ate haver lacuna relevante"
   },
   {
    "agente": null,

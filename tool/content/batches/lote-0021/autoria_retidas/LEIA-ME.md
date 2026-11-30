@@ -1,0 +1,1 @@
+Retidas da consolidacao do lote-0021 (30/11/2026): auditoria pedagogica apontou ~41% de itens obvios/ridiculos em etica_empresarial e sociologia (docs/content/AUDITORIA_QUALIDADE_AUTORAL_2026-11-30.md). Reescrever com os criterios novos antes de ingest. Nao contam em nada.

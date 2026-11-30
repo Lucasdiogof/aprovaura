@@ -6,12 +6,12 @@ Itens externos (OpenStax, REAMAT, KS2, LibreTexts, LEIA!, Open Trivia DB) mantê
 |---|---:|
 | Coletadas (pacote v1 + v2, antes de deduplicar com o legado) | **11,294** (v1 9,225 + v2 2,069) |
 | Candidatas objetivas (v1 4 alt. + v2 objetivas/CE) | 3,118 |
-| Curadas em piloto (objetivas v1 48 · discursivas 50 · português v2 45) | 143 |
-| Traduzidas (não contam como novas) | 93 |
+| Curadas em piloto (objetivas v1 145 · discursivas 50 · português v2 45) | 240 |
+| Traduzidas (não contam como novas) | 190 |
 | Adaptadas (discursiva → objetiva), aguardando validação humana | 38 |
-| Aprovadas por IA (piloto; resolução cega concordou) | 102 |
-| Retidas para revisão / rejeitadas / não adequadas no piloto | 23 / 9 / 9 |
-| Resolução cega independente (itens / divergências com o gabarito) | 75 / 0 |
+| Aprovadas por IA (piloto; resolução cega concordou) | 168 |
+| Retidas para revisão / rejeitadas / não adequadas no piloto | 54 / 9 / 9 |
+| Resolução cega independente (itens / divergências com o gabarito) | 146 / 1 |
 | Aguardando revisão humana | todas (nenhuma aprovação humana) |
 | Publicáveis / publicadas | 0 / 0 |
 
@@ -38,8 +38,8 @@ Itens externos (OpenStax, REAMAT, KS2, LibreTexts, LEIA!, Open Trivia DB) mantê
 | lote-0017 | 690 | 212 | 0 | 0 | 478 | 31% | — | — |
 | lote-0018 | 440 | 38 | 147 | 0 | 240 | 42% | — | — |
 | lote-0019 | 900 | 712 | 0 | 3 | 185 | 79% | — | — |
-| lote-0020 | 1000 | 0 | 0 | 952 | 48 | 0% | 4951 | — |
+| lote-0020 | 1000 | 822 | 0 | 21 | 157 | 82% | 4951 | 6.0 |
 
 Tokens: soma reportada por subagente (entrada+saída) quando medida; '—' = não medido. Lote em consolidação: 'em revisão' ainda não passou pelos gates finais.
 
-Custo medido do fluxo externo (mil tokens): piloto objetivas pt es 48 134; piloto discursivas 50 155; cega externa 75 136; piloto v2 pt 45 157
+Custo medido do fluxo externo (mil tokens): piloto objetivas pt es 48 134; piloto discursivas 50 155; cega externa 75 136; piloto v2 pt 45 157; lote01 obj processar 97 (mil) 166; lote01 cega 71 (mil) 98

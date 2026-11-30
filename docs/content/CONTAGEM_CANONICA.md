@@ -4,22 +4,22 @@ Uma questão com várias versões conta uma vez, pela versão atual, com UM esta
 
 | métrica | valor |
 |---|---|
-| linhas registradas | 15635 |
+| linhas registradas | 18705 |
 | nao questoes fora da contagem | 117 |
-| versoes de questoes | 15518 |
-| linhagens | 14253 |
+| versoes de questoes | 18588 |
+| linhagens | 17323 |
 | versoes antigas substituidas | 1265 |
 | linhagens reescritas | 1015 |
 | retiradas desatualizadas | 780 |
-| rejeitadas por duplicidade semantica | 6872 |
-| duplicadas entre atuais | 17 |
+| rejeitadas por duplicidade semantica | 7268 |
+| duplicadas entre atuais | 21 |
 | duplicadas do acervo legado | 0 |
-| questoes unicas | 6584 |
-| publicavel | 5092 |
-| aguardando revisao humana | 749 |
-| rejeitadas versao atual | 736 |
-| em aberto | 7 |
-| aprovadas versao atual | 5841 |
+| questoes unicas | 9254 |
+| publicavel | 6876 |
+| aguardando revisao humana | 896 |
+| rejeitadas versao atual | 1396 |
+| em aberto | 86 |
+| aprovadas versao atual | 7772 |
 | publicadas em producao | 0 |
 
 ## Por lote (lote da versão atual)
@@ -40,85 +40,92 @@ Uma questão com várias versões conta uma vez, pela versão atual, com UM esta
 | lote-0012 | 194 | 0 | 0 | 0 |
 | lote-0013 | 310 | 0 | 160 | 0 |
 | lote-0014 | 169 | 0 | 0 | 0 |
-| lote-0015 | 72 | 118 | 242 | 7 |
+| lote-0015 | 72 | 118 | 242 | 47 |
 | lote-0016 | 124 | 0 | 0 | 0 |
+| lote-0017 | 212 | 0 | 328 | 0 |
+| lote-0018 | 38 | 147 | 0 | 15 |
+| lote-0019 | 712 | 0 | 185 | 3 |
+| lote-0020 | 822 | 0 | 147 | 21 |
 
 ## Por matéria
 
 | matéria | publicável | humana pendente | rejeitada | em aberto | únicas |
 |---|---|---|---|---|---|
-| matematica | 609 | 0 | 20 | 0 | 629 |
+| matematica | 691 | 0 | 34 | 0 | 725 |
 | estatistica | 482 | 0 | 1 | 0 | 483 |
+| fisica | 329 | 0 | 17 | 1 | 347 |
 | banco_dados | 293 | 0 | 1 | 0 | 294 |
+| quimica | 245 | 0 | 10 | 20 | 275 |
+| biologia | 239 | 0 | 9 | 0 | 248 |
 | logica_programacao | 239 | 0 | 1 | 0 | 240 |
-| fisica | 237 | 0 | 0 | 0 | 237 |
+| afo | 0 | 81 | 154 | 2 | 237 |
 | matematica_financeira | 223 | 0 | 1 | 0 | 224 |
+| geografia | 176 | 0 | 16 | 0 | 192 |
+| contabilidade_publica | 0 | 30 | 114 | 40 | 184 |
 | economia | 157 | 0 | 19 | 0 | 176 |
 | informatica | 172 | 0 | 0 | 0 | 172 |
-| afo | 0 | 43 | 124 | 2 | 169 |
 | gestao_projetos | 163 | 0 | 1 | 0 | 164 |
 | contabilidade_geral | 161 | 0 | 0 | 0 | 161 |
-| quimica | 147 | 0 | 3 | 0 | 150 |
 | sistemas_operacionais | 144 | 0 | 0 | 0 | 144 |
+| portugues | 101 | 0 | 39 | 0 | 140 |
+| adm_publica | 131 | 0 | 6 | 0 | 137 |
 | educacao_financeira | 130 | 0 | 1 | 0 | 131 |
-| biologia | 124 | 0 | 2 | 0 | 126 |
+| didatica | 124 | 0 | 7 | 0 | 131 |
+| gestao_pessoas | 106 | 0 | 24 | 0 | 130 |
+| historia | 106 | 0 | 19 | 0 | 125 |
 | raciocinio_logico | 104 | 0 | 17 | 0 | 121 |
+| contabilidade_custos | 111 | 0 | 8 | 2 | 121 |
+| pedagogia | 93 | 0 | 24 | 0 | 117 |
+| arquivologia | 28 | 0 | 87 | 0 | 115 |
+| auditoria | 107 | 0 | 7 | 0 | 114 |
 | redes | 110 | 0 | 0 | 0 | 110 |
-| contabilidade_publica | 0 | 14 | 84 | 0 | 98 |
+| dir_eleitoral | 0 | 58 | 46 | 0 | 104 |
+| conhecimentos_bancarios | 95 | 0 | 7 | 0 | 102 |
+| engenharia_software | 92 | 0 | 8 | 0 | 100 |
+| governanca_ti | 92 | 0 | 8 | 0 | 100 |
+| psicologia_educacao | 89 | 0 | 11 | 0 | 100 |
+| criminologia | 92 | 0 | 8 | 0 | 100 |
+| dir_financeiro | 92 | 0 | 8 | 0 | 100 |
+| dir_militar | 87 | 0 | 13 | 0 | 100 |
+| ciencia_dados_ia | 89 | 0 | 10 | 0 | 99 |
+| politicas_publicas | 86 | 0 | 12 | 0 | 98 |
+| dir_proc_civil | 0 | 46 | 51 | 0 | 97 |
+| dir_trabalho | 0 | 35 | 62 | 0 | 97 |
+| educacao_fisica | 96 | 0 | 0 | 0 | 96 |
+| legislacao_educacional | 0 | 32 | 60 | 0 | 92 |
+| seguranca_informacao | 76 | 0 | 11 | 0 | 87 |
+| adm_materiais | 84 | 0 | 2 | 0 | 86 |
+| dir_previdenciario | 0 | 36 | 32 | 15 | 83 |
 | dir_internacional_publico | 0 | 23 | 57 | 0 | 80 |
 | dir_proc_trabalho | 0 | 27 | 48 | 5 | 80 |
-| adm_publica | 76 | 0 | 1 | 0 | 77 |
+| adm_geral | 64 | 0 | 13 | 1 | 78 |
 | literatura | 75 | 0 | 0 | 0 | 75 |
 | filosofia | 73 | 0 | 0 | 0 | 73 |
 | sociologia | 73 | 0 | 0 | 0 | 73 |
+| dir_penal | 0 | 40 | 31 | 0 | 71 |
 | artes | 70 | 0 | 1 | 0 | 71 |
-| didatica | 69 | 0 | 2 | 0 | 71 |
-| educacao_fisica | 70 | 0 | 0 | 0 | 70 |
-| gestao_pessoas | 70 | 0 | 0 | 0 | 70 |
+| saude_publica_sus | 0 | 31 | 39 | 0 | 70 |
 | governanca_controle | 68 | 0 | 0 | 0 | 68 |
+| gestao_processos_qualidade | 63 | 0 | 5 | 0 | 68 |
 | espanhol | 63 | 0 | 2 | 0 | 65 |
 | dir_consumidor | 0 | 55 | 9 | 0 | 64 |
 | dir_ambiental | 0 | 53 | 10 | 0 | 63 |
 | direitos_humanos | 0 | 47 | 16 | 0 | 63 |
-| contabilidade_custos | 60 | 0 | 1 | 0 | 61 |
-| dir_proc_civil | 0 | 39 | 21 | 0 | 60 |
 | dir_proc_penal | 0 | 23 | 36 | 0 | 59 |
+| dir_tributario | 0 | 28 | 31 | 0 | 59 |
 | arquitetura_computadores | 54 | 0 | 5 | 0 | 59 |
-| pedagogia | 46 | 0 | 11 | 0 | 57 |
 | atualidades | 50 | 0 | 7 | 0 | 57 |
-| arquivologia | 18 | 0 | 37 | 0 | 55 |
+| logistica | 56 | 0 | 1 | 0 | 57 |
 | etica_servico_publico | 0 | 13 | 41 | 0 | 54 |
-| legislacao_educacional | 0 | 24 | 30 | 0 | 54 |
 | redacao_oficial | 0 | 2 | 52 | 0 | 54 |
 | ingles | 52 | 0 | 1 | 0 | 53 |
-| portugues | 45 | 0 | 1 | 0 | 46 |
-| adm_materiais | 38 | 0 | 2 | 0 | 40 |
-| auditoria | 40 | 0 | 0 | 0 | 40 |
 | computacao_nuvem | 40 | 0 | 0 | 0 | 40 |
-| conhecimentos_bancarios | 38 | 0 | 2 | 0 | 40 |
-| dir_eleitoral | 0 | 24 | 16 | 0 | 40 |
 | dir_empresarial | 0 | 32 | 8 | 0 | 40 |
-| dir_previdenciario | 0 | 36 | 4 | 0 | 40 |
 | educacao_inclusiva | 0 | 32 | 8 | 0 | 40 |
-| engenharia_software | 40 | 0 | 0 | 0 | 40 |
 | gestao_escolar | 0 | 37 | 3 | 0 | 40 |
-| governanca_ti | 37 | 0 | 3 | 0 | 40 |
 | legislacao_especifica | 0 | 36 | 4 | 0 | 40 |
-| psicologia_educacao | 40 | 0 | 0 | 0 | 40 |
 | redacao | 40 | 0 | 0 | 0 | 40 |
-| saude_publica_sus | 0 | 31 | 9 | 0 | 40 |
-| ciencia_dados_ia | 38 | 0 | 1 | 0 | 39 |
-| gestao_processos_qualidade | 34 | 0 | 5 | 0 | 39 |
-| logistica | 38 | 0 | 1 | 0 | 39 |
-| politicas_publicas | 38 | 0 | 0 | 0 | 38 |
-| geografia | 34 | 0 | 0 | 0 | 34 |
 | dir_constitucional | 0 | 30 | 1 | 0 | 31 |
 | dir_administrativo | 0 | 31 | 0 | 0 | 31 |
-| seguranca_informacao | 27 | 0 | 0 | 0 | 27 |
-| historia | 25 | 0 | 0 | 0 | 25 |
-| dir_penal | 0 | 22 | 1 | 0 | 23 |
 | dir_civil | 0 | 20 | 1 | 0 | 21 |
-| dir_tributario | 0 | 19 | 1 | 0 | 20 |
-| dir_trabalho | 0 | 18 | 2 | 0 | 20 |
-| adm_geral | 18 | 0 | 0 | 0 | 18 |
 | licitacoes_contratos | 0 | 18 | 0 | 0 | 18 |

@@ -1,15 +1,15 @@
 # Cobertura do acervo (atualizável)
 
-Gerado por `python tool/content/pipeline/run.py report` em 2026-11-29. **Planejado ≠ concluído**: só `publicavel` conta como aprovada; nada foi publicado a usuários.
+Gerado por `python tool/content/pipeline/run.py report` em 2026-11-30. **Planejado ≠ concluído**: só `publicavel` conta como aprovada; nada foi publicado a usuários.
 
 ## Totais únicos
 
 - Acervo ativo hoje (produção, 2026-11-27): **2609** questões (legado; sem classificação por categoria; origem 'legado não registrado').
-- Questões novas produzidas nos lotes: **17705** (únicas por id).
-- Aprovadas e publicáveis (todos os gates, ficam em staging): **6055**.
+- Questões novas produzidas nos lotes: **18705** (únicas por id).
+- Aprovadas e publicáveis (todos os gates, ficam em staging): **6877**.
 - Aprovadas na validação automatizada, **revisão especializada humana pendente**: **896**.
-- Rejeitadas: **9909** · em andamento (rascunho/aguardando/em revisão): **65** · desatualizadas: 780.
-- Total único potencial no catálogo se tudo for autorizado: 2609 + 6055 (+ 896 após revisão humana).
+- Rejeitadas: **10066** · em andamento (rascunho/aguardando/em revisão): **86** · desatualizadas: 780.
+- Total único potencial no catálogo se tudo for autorizado: 2609 + 6877 (+ 896 após revisão humana).
 
 ## Por matéria (novas, estado atual)
 
@@ -26,13 +26,14 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-29. **Planeja
 | atualidades | 50 | 0 | 12 | 0 |
 | auditoria | 107 | 0 | 41 | 0 |
 | banco_dados | 293 | 0 | 92 | 156 |
-| biologia | 146 | 0 | 257 | 75 |
+| biologia | 239 | 0 | 264 | 75 |
 | ciencia_dados_ia | 89 | 0 | 29 | 0 |
 | computacao_nuvem | 40 | 0 | 34 | 0 |
 | conhecimentos_bancarios | 95 | 0 | 45 | 0 |
 | contabilidade_custos | 111 | 0 | 105 | 24 |
 | contabilidade_geral | 161 | 0 | 285 | 14 |
 | contabilidade_publica | 0 | 30 | 142 | 40 |
+| criminologia | 92 | 0 | 8 | 0 |
 | didatica | 124 | 0 | 53 | 0 |
 | dir_administrativo | 0 | 31 | 5 | 0 |
 | dir_ambiental | 0 | 53 | 59 | 0 |
@@ -41,7 +42,9 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-29. **Planeja
 | dir_consumidor | 0 | 55 | 71 | 0 |
 | dir_eleitoral | 0 | 58 | 63 | 0 |
 | dir_empresarial | 0 | 32 | 27 | 0 |
+| dir_financeiro | 92 | 0 | 8 | 0 |
 | dir_internacional_publico | 0 | 23 | 68 | 0 |
+| dir_militar | 87 | 0 | 13 | 0 |
 | dir_penal | 0 | 40 | 56 | 0 |
 | dir_previdenciario | 0 | 36 | 69 | 15 |
 | dir_proc_civil | 0 | 46 | 86 | 0 |
@@ -59,15 +62,15 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-29. **Planeja
 | estatistica | 482 | 0 | 526 | 91 |
 | etica_servico_publico | 0 | 13 | 45 | 0 |
 | filosofia | 73 | 0 | 27 | 0 |
-| fisica | 247 | 0 | 1028 | 57 |
-| geografia | 92 | 0 | 129 | 21 |
+| fisica | 329 | 0 | 1045 | 58 |
+| geografia | 176 | 0 | 145 | 21 |
 | gestao_escolar | 0 | 37 | 18 | 0 |
 | gestao_pessoas | 106 | 0 | 72 | 0 |
 | gestao_processos_qualidade | 63 | 0 | 36 | 0 |
 | gestao_projetos | 163 | 0 | 370 | 3 |
 | governanca_controle | 68 | 0 | 52 | 0 |
 | governanca_ti | 92 | 0 | 56 | 0 |
-| historia | 25 | 0 | 5 | 0 |
+| historia | 106 | 0 | 24 | 0 |
 | informatica | 172 | 0 | 120 | 146 |
 | ingles | 52 | 0 | 7 | 0 |
 | legislacao_educacional | 0 | 32 | 98 | 0 |
@@ -76,13 +79,13 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-29. **Planeja
 | literatura | 75 | 0 | 39 | 0 |
 | logica_programacao | 239 | 0 | 404 | 10 |
 | logistica | 56 | 0 | 27 | 0 |
-| matematica | 609 | 0 | 740 | 31 |
+| matematica | 691 | 0 | 758 | 31 |
 | matematica_financeira | 223 | 0 | 882 | 30 |
 | pedagogia | 93 | 0 | 29 | 0 |
 | politicas_publicas | 86 | 0 | 33 | 0 |
-| portugues | 46 | 0 | 7 | 0 |
+| portugues | 102 | 0 | 51 | 0 |
 | psicologia_educacao | 89 | 0 | 41 | 0 |
-| quimica | 172 | 0 | 694 | 60 |
+| quimica | 245 | 0 | 701 | 80 |
 | raciocinio_logico | 104 | 0 | 271 | 17 |
 | redacao | 40 | 0 | 23 | 0 |
 | redacao_oficial | 0 | 2 | 60 | 0 |
@@ -96,36 +99,36 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-29. **Planeja
 
 | Categoria | publicável | espec. pendente |
 |---|---:|---:|
-| enem | 2382 | 44 |
-| vestibular | 2279 | 0 |
-| concurso | 4648 | 896 |
+| enem | 2902 | 44 |
+| vestibular | 2819 | 0 |
+| concurso | 5025 | 896 |
 
 ## Por dificuldade (publicável + espec. pendente)
 
 | Dificuldade | n |
 |---|---:|
-| facil | 2353 |
-| medio | 3944 |
-| dificil | 654 |
+| facil | 2552 |
+| medio | 4524 |
+| dificil | 697 |
 
 ## Por origem
 
 | Origem | n |
 |---|---:|
 | legado_nao_registrado | 2609 |
-| autoral | 15929 |
-| autoral_baseada_em_referencias | 1757 |
+| autoral | 16729 |
+| autoral_baseada_em_referencias | 1957 |
 | oficial_autorizada | 0 |
 
 ## Motivos de rejeição (etapa)
 
 | Etapa | n |
 |---|---:|
-| deduplicacao | 7260 |
-| revisao_pedagogica | 1400 |
-| validacao_estrutural | 942 |
+| deduplicacao | 7268 |
+| revisao_pedagogica | 1509 |
+| validacao_estrutural | 970 |
 | verificacao_fontes | 228 |
-| resolucao_independente | 79 |
+| resolucao_independente | 91 |
 
 ## Metas (ver MATRIZ_CURRICULAR.md)
 
