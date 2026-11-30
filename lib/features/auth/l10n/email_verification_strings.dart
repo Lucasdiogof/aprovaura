@@ -126,6 +126,12 @@ class EmailVerificationStrings {
     '¿Qué profesor te recomendó AprovaAura?',
   );
 
+  String get referralLoadFailed => _t(
+    'Não foi possível carregar os professores (falha de conexão). Você pode continuar sem indicar e vincular depois em Minha conta.',
+    'Could not load teachers (connection problem). You can continue without one and link later in My account.',
+    'No se pudo cargar los profesores (falla de conexión). Puedes continuar sin indicar y vincular después en Mi cuenta.',
+  );
+
   String get referralNoneAvailable => _t(
     'Nenhum professor parceiro disponível no momento. Você poderá vincular depois em Minha conta.',
     'No partner teacher available right now. You can link one later in My account.',

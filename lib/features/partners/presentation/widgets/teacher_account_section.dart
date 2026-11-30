@@ -97,7 +97,19 @@ class _TeacherAccountSectionState extends State<TeacherAccountSection> {
               child: Text(pick('Vincular professor', 'Link teacher', 'Vincular profesor')),
             );
           } else {
-            subtitle = ps.anyPartner == null ? '…' : p.noPartners;
+            subtitle = ps.anyPartner == false
+                ? p.noPartners
+                : (ps.failed
+                    ? pick('Não foi possível carregar os professores. Verifique a conexão.',
+                        'Could not load teachers. Check your connection.',
+                        'No se pudo cargar los profesores. Revisa tu conexión.')
+                    : '…');
+            if (ps.anyPartner == null && ps.failed) {
+              action = TextButton(
+                onPressed: _picker.load,
+                child: Text(pick('Tentar de novo', 'Try again', 'Reintentar')),
+              );
+            }
           }
           return Container(
             padding: const EdgeInsets.fromLTRB(20, 16, 12, 12),

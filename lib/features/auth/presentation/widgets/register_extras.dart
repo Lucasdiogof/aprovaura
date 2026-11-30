@@ -61,9 +61,19 @@ class RegisterExtras extends StatelessWidget {
                   border: Border.all(color: palette.cardBorder),
                   borderRadius: BorderRadius.circular(12),
                 ),
-                child: Text(
-                  s.anyPartner == null ? '…' : strings.referralNoneAvailable,
-                  style: TextStyle(color: palette.subtitle),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      s.anyPartner == false
+                          ? strings.referralNoneAvailable
+                          : (s.failed ? strings.referralLoadFailed : '…'),
+                      style: TextStyle(color: palette.subtitle),
+                    ),
+                    // Erro de conexão NÃO é "lista vazia": oferece tentar de novo.
+                    if (s.anyPartner == null && s.failed)
+                      TextButton(onPressed: picker.load, child: Text(strings.retry)),
+                  ],
                 ),
               ),
               const SizedBox(height: 14),
