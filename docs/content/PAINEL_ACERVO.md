@@ -5,52 +5,52 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | Indicador | Valor |
 |---|---|
 | Em produção hoje (acervo legado) | **2,609** |
-| Novas questões únicas publicáveis (não publicadas) | **6,876** |
+| Novas questões únicas publicáveis (não publicadas) | **7,124** |
 | Novas aguardando revisão humana (jurídico/contábil) | **896** |
-| Novas em aberto (no pipeline) | 482 |
-| Novas rejeitadas (versão atual) | 1,400 |
+| Novas em aberto (no pipeline) | 106 |
+| Novas rejeitadas (versão atual) | 1,528 |
 | Novas questões únicas registradas | 9,654 |
-| **Aptas hoje (produção + novas publicáveis)** | **9,485** |
-| **Progresso da meta de 20,000** | **47.4%** |
-| Faltam para a meta | 10,515 |
-| Com as pendentes de revisão humana aprovadas | 10,381 (51.9%) |
+| **Aptas hoje (produção + novas publicáveis)** | **9,733** |
+| **Progresso da meta de 20,000** | **48.7%** |
+| Faltam para a meta | 10,267 |
+| Com as pendentes de revisão humana aprovadas | 10,629 (53.1%) |
 
 | Frente | Estado |
 |---|---|
-| Matérias com questões aprovadas | 78 de 82 |
-| Tópicos curriculares cobertos (≥ 3 aprovadas) | 547 de 701 |
+| Matérias com questões aprovadas | 81 de 82 |
+| Tópicos curriculares cobertos (≥ 3 aprovadas) | 577 de 701 |
 | Famílias geradoras no código / certificadas válidas | 197 / 196 |
 | Teorias (fichas) / aprovadas por IA / exigem revisão humana | 260 / 248 / 97 |
 | Especialistas: matérias mapeadas / sem agente | 82 / 0 (82 especialistas + 10 transversais = 92 agentes; 1 por matéria, sem agrupamento) |
 | Gabaritos: grupos com alerta de posição / correta+longa (visão exportada) | 1 / 23 (legado 62% com a correta mais longa) |
-| Viés de redação das alternativas (grupos com alerta; legado 58% correta+longa) | 51 (ver VIES_ALTERNATIVAS.md) |
+| Viés de redação das alternativas (grupos com alerta; legado 58% correta+longa) | 50 (ver VIES_ALTERNATIVAS.md) |
 | Fontes oficiais no cache local (ok / pendentes de download manual ou falha) | 60 / 2 |
 | Matérias normativas com preflight de fontes aprovado / bloqueadas por fonte | 33 / 0 |
 | Famílias geradoras com pista de posto numérico (correta sempre no mesmo posto por valor) | 158 de 197 (rodar `geradores/posto_numerico.py --todas --salvar`) |
 | Trilhas de aprendizagem | 15 (revisadas por IA; humana pendente) |
-| Traduções aprovadas (não contam como novas) | EN 47 · ES 61 (de 7,772 aprovadas) |
+| Traduções aprovadas (não contam como novas) | EN 47 · ES 61 (de 8,020 aprovadas) |
 
 ## Categoria (aprovadas)
 
 | categoria | n |
 |---|---|
-| concurso | 5920 |
-| enem | 2945 |
-| vestibular | 2818 |
+| concurso | 6100 |
+| vestibular | 3066 |
+| enem | 3013 |
 
 ## Dificuldade (aprovadas)
 
 | dificuldade | n |
 |---|---|
-| medio | 4524 |
-| facil | 2551 |
-| dificil | 697 |
+| medio | 4704 |
+| facil | 2591 |
+| dificil | 725 |
 
 ## Idioma (aprovadas)
 
 | idioma | n |
 |---|---|
-| pt-BR | 7664 |
+| pt-BR | 7912 |
 | es | 61 |
 | en | 47 |
 
@@ -58,10 +58,7 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 
 | matéria | aprovadas | meta | % meta | tópicos cobertos |
 |---|---|---|---|---|
-| marketing | 0 | 400 | 0% | 0/12 |
-| psicologia | 0 | 350 | 0% | 0/12 |
 | etica_empresarial | 0 | 300 | 0% | 0/9 |
-| politica_comparada | 0 | 300 | 0% | 0/10 |
 | redacao_oficial | 2 | 350 | 0% | 0/4 |
 | dir_civil | 20 | 700 | 2% | 5/8 |
 | licitacoes_contratos | 18 | 600 | 3% | 5/6 |
@@ -91,6 +88,8 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | afo | 81 | 650 | 12% | 7/7 |
 | educacao_inclusiva | 32 | 250 | 12% | 2/2 |
 | seguranca_informacao | 76 | 550 | 13% | 6/6 |
+| marketing | 58 | 400 | 14% | 10/12 |
+| psicologia | 51 | 350 | 14% | 10/12 |
 | gestao_escolar | 37 | 250 | 14% | 2/2 |
 | dir_ambiental | 53 | 350 | 15% | 5/5 |
 | espanhol | 63 | 400 | 15% | 10/20 |
@@ -99,7 +98,6 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | pedagogia | 93 | 550 | 16% | 5/5 |
 | economia | 157 | 900 | 17% | 8/8 |
 | arquitetura_computadores | 54 | 300 | 18% | 3/3 |
-| filosofia | 73 | 400 | 18% | 20/20 |
 | sociologia | 73 | 400 | 18% | 20/20 |
 | dir_consumidor | 55 | 300 | 18% | 4/4 |
 | dir_financeiro | 92 | 500 | 18% | 19/19 |
@@ -117,6 +115,7 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | raciocinio_logico | 104 | 450 | 23% | 8/8 |
 | artes | 70 | 300 | 23% | 18/20 |
 | gestao_pessoas | 106 | 450 | 23% | 5/5 |
+| politica_comparada | 71 | 300 | 23% | 10/10 |
 | auditoria | 107 | 450 | 23% | 5/5 |
 | adm_publica | 131 | 550 | 23% | 4/4 |
 | adm_materiais | 84 | 350 | 24% | 3/3 |
@@ -127,6 +126,7 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 | educacao_fisica | 96 | 300 | 32% | 20/20 |
 | politicas_publicas | 86 | 250 | 34% | 3/3 |
 | quimica | 245 | 700 | 35% | 14/15 |
+| filosofia | 141 | 400 | 35% | 20/20 |
 | ciencia_dados_ia | 89 | 250 | 35% | 3/3 |
 | psicologia_educacao | 89 | 250 | 35% | 2/2 |
 | informatica | 172 | 450 | 38% | 7/7 |
@@ -154,30 +154,6 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 - legislacao_educacional · legislacao_educacional.pne
 - redacao_oficial · redacao_oficial.correspondencia_digital
 - redacao_oficial · redacao_oficial.pronomes_fechos
-- marketing · marketing.ambiente_mercado
-- marketing · marketing.comportamento_consumidor
-- marketing · marketing.comunicacao
-- marketing · marketing.conceito_evolucao
-- marketing · marketing.crm_relacionamento
-- marketing · marketing.distribuicao
-- marketing · marketing.marketing_publico_etica
-- marketing · marketing.metricas_pesquisa
-- marketing · marketing.preco
-- marketing · marketing.produto_inovacao
-- marketing · marketing.segmentacao_posicionamento
-- marketing · marketing.servicos
-- psicologia · psicologia.aprendizagem_memoria
-- psicologia · psicologia.biopsicologia
-- psicologia · psicologia.consciencia
-- psicologia · psicologia.desenvolvimento
-- psicologia · psicologia.estresse_saude
-- psicologia · psicologia.historia_metodos
-- psicologia · psicologia.personalidade
-- psicologia · psicologia.psicologia_organizacional
-- psicologia · psicologia.psicologia_social
-- psicologia · psicologia.sensacao_percepcao
-- psicologia · psicologia.terapias
-- psicologia · psicologia.transtornos
 - etica_empresarial · etica_empresarial.cultura_tempo
 - etica_empresarial · etica_empresarial.direitos_respeito
 - etica_empresarial · etica_empresarial.empregado_deveres
@@ -187,16 +163,6 @@ Gerado por `tool/content/pipeline/painel.py` (contagem canônica, sem duplicatas
 - etica_empresarial · etica_empresarial.sociedade_ambiente_governo
 - etica_empresarial · etica_empresarial.stakeholders
 - etica_empresarial · etica_empresarial.trabalho_tendencias
-- politica_comparada · politica_comparada.constituicao_federalismo
-- politica_comparada · politica_comparada.direitos_liberdades
-- politica_comparada · politica_comparada.eleicoes_partidos
-- politica_comparada · politica_comparada.estado_poder_regimes
-- politica_comparada · politica_comparada.executivo_burocracia
-- politica_comparada · politica_comparada.governo_estadual_local
-- politica_comparada · politica_comparada.judiciario
-- politica_comparada · politica_comparada.legislativo
-- politica_comparada · politica_comparada.opiniao_midia_grupos
-- politica_comparada · politica_comparada.politica_externa
 
 ## Acervo externo e adaptações (fluxo próprio; NÃO somado à meta)
 
@@ -239,7 +205,7 @@ Itens externos (OpenStax, REAMAT, KS2, LibreTexts, LEIA!, Open Trivia DB) mantê
 | lote-0018 | 440 | 38 | 147 | 0 | 240 | 42% | — | — |
 | lote-0019 | 900 | 712 | 0 | 3 | 185 | 79% | — | — |
 | lote-0020 | 1000 | 822 | 0 | 21 | 157 | 82% | 4951 | 6.0 |
-| lote-0021 | 400 | 0 | 0 | 396 | 4 | 0% | — | — |
+| lote-0021 | 400 | 248 | 0 | 20 | 132 | 62% | — | — |
 
 Tokens: soma reportada por subagente (entrada+saída) quando medida; '—' = não medido. Lote em consolidação: 'em revisão' ainda não passou pelos gates finais.
 

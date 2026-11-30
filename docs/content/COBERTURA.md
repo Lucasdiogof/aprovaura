@@ -5,11 +5,11 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-30. **Planeja
 ## Totais únicos
 
 - Acervo ativo hoje (produção, 2026-11-27): **2609** questões (legado; sem classificação por categoria; origem 'legado não registrado').
-- Questões novas produzidas nos lotes: **18705** (únicas por id).
-- Aprovadas e publicáveis (todos os gates, ficam em staging): **6877**.
+- Questões novas produzidas nos lotes: **19105** (únicas por id).
+- Aprovadas e publicáveis (todos os gates, ficam em staging): **7125**.
 - Aprovadas na validação automatizada, **revisão especializada humana pendente**: **896**.
-- Rejeitadas: **10066** · em andamento (rascunho/aguardando/em revisão): **86** · desatualizadas: 780.
-- Total único potencial no catálogo se tudo for autorizado: 2609 + 6877 (+ 896 após revisão humana).
+- Rejeitadas: **10198** · em andamento (rascunho/aguardando/em revisão): **106** · desatualizadas: 780.
+- Total único potencial no catálogo se tudo for autorizado: 2609 + 7125 (+ 896 após revisão humana).
 
 ## Por matéria (novas, estado atual)
 
@@ -61,7 +61,7 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-30. **Planeja
 | espanhol | 63 | 0 | 6 | 0 |
 | estatistica | 482 | 0 | 526 | 91 |
 | etica_servico_publico | 0 | 13 | 45 | 0 |
-| filosofia | 73 | 0 | 27 | 0 |
+| filosofia | 141 | 0 | 58 | 1 |
 | fisica | 329 | 0 | 1045 | 58 |
 | geografia | 176 | 0 | 145 | 21 |
 | gestao_escolar | 0 | 37 | 18 | 0 |
@@ -79,11 +79,14 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-30. **Planeja
 | literatura | 75 | 0 | 39 | 0 |
 | logica_programacao | 239 | 0 | 404 | 10 |
 | logistica | 56 | 0 | 27 | 0 |
+| marketing | 58 | 0 | 31 | 11 |
 | matematica | 691 | 0 | 758 | 31 |
 | matematica_financeira | 223 | 0 | 882 | 30 |
 | pedagogia | 93 | 0 | 29 | 0 |
+| politica_comparada | 71 | 0 | 28 | 1 |
 | politicas_publicas | 86 | 0 | 33 | 0 |
 | portugues | 102 | 0 | 51 | 0 |
+| psicologia | 51 | 0 | 42 | 7 |
 | psicologia_educacao | 89 | 0 | 41 | 0 |
 | quimica | 245 | 0 | 701 | 80 |
 | raciocinio_logico | 104 | 0 | 271 | 17 |
@@ -99,24 +102,24 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-30. **Planeja
 
 | Categoria | publicável | espec. pendente |
 |---|---:|---:|
-| enem | 2902 | 44 |
-| vestibular | 2819 | 0 |
-| concurso | 5025 | 896 |
+| enem | 2970 | 44 |
+| vestibular | 3067 | 0 |
+| concurso | 5205 | 896 |
 
 ## Por dificuldade (publicável + espec. pendente)
 
 | Dificuldade | n |
 |---|---:|
-| facil | 2552 |
-| medio | 4524 |
-| dificil | 697 |
+| facil | 2592 |
+| medio | 4704 |
+| dificil | 725 |
 
 ## Por origem
 
 | Origem | n |
 |---|---:|
 | legado_nao_registrado | 2609 |
-| autoral | 16729 |
+| autoral | 17129 |
 | autoral_baseada_em_referencias | 1957 |
 | oficial_autorizada | 0 |
 
@@ -125,10 +128,10 @@ Gerado por `python tool/content/pipeline/run.py report` em 2026-11-30. **Planeja
 | Etapa | n |
 |---|---:|
 | deduplicacao | 7268 |
-| revisao_pedagogica | 1509 |
-| validacao_estrutural | 970 |
+| revisao_pedagogica | 1612 |
+| validacao_estrutural | 974 |
 | verificacao_fontes | 228 |
-| resolucao_independente | 91 |
+| resolucao_independente | 116 |
 
 ## Metas (ver MATRIZ_CURRICULAR.md)
 

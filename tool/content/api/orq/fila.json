@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-30T02:17:32",
+ "atualizado_em": "2026-11-30T06:44:08",
  "tarefas": [
   {
    "agente": "auditor-legislacao",
@@ -41854,8 +41854,8 @@
    "agente": "valida-gabaritos",
    "area": "marketing",
    "checkpoint": {
-    "em": "2026-11-30T02:17:32",
-    "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)"
+    "em": "2026-11-30T06:30:47",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
    },
    "consumo": {
     "cache_create": 0,
@@ -41872,7 +41872,7 @@
    "entradas": [
     "tool/content/batches/lote-0021/resolucao/marketing_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.178,
    "execucoes": [
     {
@@ -41884,6 +41884,17 @@
      "em": "2026-11-30T02:17:32",
      "evento": "solta",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T06:25:53",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T06:30:47",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
     }
    ],
    "historico_estados": [
@@ -41893,6 +41904,16 @@
      "em": "2026-11-30T02:17:32",
      "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)",
      "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-30T02:17:32",
+      "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-30T06:30:47",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "0021-marketing-cega",
@@ -41906,16 +41927,22 @@
    "saidas": [
     "tool/content/batches/lote-0021/resolucao/marketing_0021c_respostas.jsonl"
    ],
-   "tentativas": 1,
+   "tentativas": 2,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T06:30:47",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "psicologia",
    "checkpoint": {
-    "em": "2026-11-30T02:17:32",
-    "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)"
+    "em": "2026-11-30T06:29:26",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
    },
    "consumo": {
     "cache_create": 0,
@@ -41932,7 +41959,7 @@
    "entradas": [
     "tool/content/batches/lote-0021/resolucao/psicologia_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.178,
    "execucoes": [
     {
@@ -41944,6 +41971,17 @@
      "em": "2026-11-30T02:17:32",
      "evento": "solta",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T06:25:53",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T06:29:26",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
     }
    ],
    "historico_estados": [
@@ -41953,6 +41991,16 @@
      "em": "2026-11-30T02:17:32",
      "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)",
      "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-30T02:17:32",
+      "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-30T06:29:26",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "0021-psicologia-cega",
@@ -41966,14 +42014,23 @@
    "saidas": [
     "tool/content/batches/lote-0021/resolucao/psicologia_0021c_respostas.jsonl"
    ],
-   "tentativas": 1,
+   "tentativas": 2,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T06:29:26",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "etica_empresarial",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T06:33:30",
+    "nota": "entrada cega ausente (há questões elegíveis ou área desconhecida: rode blind-export/confira o nome)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -41989,8 +42046,27 @@
    "entradas": [
     "tool/content/batches/lote-0021/resolucao/etica_empresarial_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.178,
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "pendente",
+     "em": "2026-11-30T06:33:25",
+     "nota": "entrada cega ausente (há questões elegíveis ou área desconhecida: rode blind-export/confira o nome)",
+     "para": "falha"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-30T06:33:25",
+      "nota": "entrada cega ausente (há questões elegíveis ou área desconhecida: rode blind-export/confira o nome)"
+     },
+     "de": "falha",
+     "em": "2026-11-30T06:33:30",
+     "nota": "entrada cega ausente (há questões elegíveis ou área desconhecida: rode blind-export/confira o nome)",
+     "para": "falha"
+    }
+   ],
    "id": "0021-etica_empresarial-cega",
    "lote": "lote-0021",
    "materia": "etica_empresarial",
@@ -42009,8 +42085,8 @@
    "agente": "valida-gabaritos",
    "area": "politica_comparada",
    "checkpoint": {
-    "em": "2026-11-30T02:17:32",
-    "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)"
+    "em": "2026-11-30T06:29:46",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
    },
    "consumo": {
     "cache_create": 0,
@@ -42027,7 +42103,7 @@
    "entradas": [
     "tool/content/batches/lote-0021/resolucao/politica_comparada_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.178,
    "execucoes": [
     {
@@ -42039,6 +42115,17 @@
      "em": "2026-11-30T02:17:32",
      "evento": "solta",
      "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T06:25:53",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T06:29:46",
+     "evento": "entregue",
+     "linhas": 97,
+     "modo": "assinatura"
     }
    ],
    "historico_estados": [
@@ -42048,6 +42135,16 @@
      "em": "2026-11-30T02:17:32",
      "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)",
      "para": "pendente"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-30T02:17:32",
+      "nota": "reserva de assinatura liberada (sem custo; tentativa mantida)"
+     },
+     "de": "em_execucao",
+     "em": "2026-11-30T06:29:46",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
     }
    ],
    "id": "0021-politica_comparada-cega",
@@ -42061,14 +42158,23 @@
    "saidas": [
     "tool/content/batches/lote-0021/resolucao/politica_comparada_0021c_respostas.jsonl"
    ],
-   "tentativas": 1,
+   "tentativas": 2,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T06:29:46",
+    "linhas": 97,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
    "area": "sociologia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T06:33:30",
+    "nota": "entrada cega ausente (há questões elegíveis ou área desconhecida: rode blind-export/confira o nome)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -42084,8 +42190,27 @@
    "entradas": [
     "tool/content/batches/lote-0021/resolucao/sociologia_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.178,
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "pendente",
+     "em": "2026-11-30T06:33:25",
+     "nota": "entrada cega ausente (há questões elegíveis ou área desconhecida: rode blind-export/confira o nome)",
+     "para": "falha"
+    },
+    {
+     "checkpoint_anterior": {
+      "em": "2026-11-30T06:33:25",
+      "nota": "entrada cega ausente (há questões elegíveis ou área desconhecida: rode blind-export/confira o nome)"
+     },
+     "de": "falha",
+     "em": "2026-11-30T06:33:30",
+     "nota": "entrada cega ausente (há questões elegíveis ou área desconhecida: rode blind-export/confira o nome)",
+     "para": "falha"
+    }
+   ],
    "id": "0021-sociologia-cega",
    "lote": "lote-0021",
    "materia": "sociologia",
@@ -42103,7 +42228,10 @@
   {
    "agente": "valida-gabaritos",
    "area": "filosofia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T06:33:25",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -42119,11 +42247,34 @@
    "entradas": [
     "tool/content/batches/lote-0021/resolucao/filosofia_cego.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.178,
+   "execucoes": [
+    {
+     "em": "2026-11-30T06:29:26",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T06:33:25",
+     "evento": "entregue",
+     "linhas": 99,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T06:33:25",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0021-filosofia-cega",
    "lote": "lote-0021",
    "materia": "filosofia",
+   "modo": "assinatura",
    "objetivo": "resolver cegamente 100 questões de filosofia",
    "orcamento_usd": 1.6,
    "prioridade": 5,
@@ -42131,9 +42282,15 @@
    "saidas": [
     "tool/content/batches/lote-0021/resolucao/filosofia_0021c_respostas.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "resolucao_cega",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T06:33:25",
+    "linhas": 99,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "valida-gabaritos",
@@ -42282,7 +42439,11 @@
   {
    "agente": null,
    "area": null,
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T06:33:41",
+    "rc": 0,
+    "saida": "ingest-resolution: 351 concordam, 25 rejeitadas, 20 sem evidência suficiente (permanecem em revisão; ver *_reabrir.jsonl)\n"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -42305,8 +42466,15 @@
     "0021-espanhol-cega"
    ],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-11-30T06:33:41",
+     "modo": "local",
+     "ok": true
+    }
+   ],
    "id": "0021-ingres",
    "lote": "lote-0021",
    "materia": null,
@@ -42315,14 +42483,17 @@
    "prioridade": 5,
    "qtd": 0,
    "saidas": [],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "ingest_resolution",
    "validacao": null
   },
   {
    "agente": "revisor-pedagogico",
    "area": "marketing",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T06:39:13",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -42339,11 +42510,34 @@
     "tool/content/batches/lote-0021/autoria/marketing.jsonl",
     "tool/content/batches/lote-0021/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.508,
+   "execucoes": [
+    {
+     "em": "2026-11-30T06:33:45",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T06:39:13",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T06:39:13",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0021-marketing-rev",
    "lote": "lote-0021",
    "materia": "marketing",
+   "modo": "assinatura",
    "objetivo": "revisão independente de marketing",
    "orcamento_usd": 1.69,
    "prioridade": 5,
@@ -42351,14 +42545,23 @@
    "saidas": [
     "tool/content/batches/lote-0021/revisao/marketing_0021r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T06:39:13",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
    "area": "psicologia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T06:39:25",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -42375,11 +42578,34 @@
     "tool/content/batches/lote-0021/autoria/psicologia.jsonl",
     "tool/content/batches/lote-0021/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.508,
+   "execucoes": [
+    {
+     "em": "2026-11-30T06:33:46",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T06:39:25",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T06:39:25",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0021-psicologia-rev",
    "lote": "lote-0021",
    "materia": "psicologia",
+   "modo": "assinatura",
    "objetivo": "revisão independente de psicologia",
    "orcamento_usd": 1.69,
    "prioridade": 5,
@@ -42387,9 +42613,15 @@
    "saidas": [
     "tool/content/batches/lote-0021/revisao/psicologia_0021r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T06:39:25",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
@@ -42411,11 +42643,12 @@
     "tool/content/batches/lote-0021/autoria/etica_empresarial.jsonl",
     "tool/content/batches/lote-0021/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.508,
    "id": "0021-etica_empresarial-rev",
    "lote": "lote-0021",
    "materia": "etica_empresarial",
+   "nota": "retida para reescrita (auditoria 30/11); fora do pipeline",
    "objetivo": "revisão independente de etica_empresarial",
    "orcamento_usd": 1.69,
    "prioridade": 5,
@@ -42430,7 +42663,10 @@
   {
    "agente": "revisor-pedagogico",
    "area": "politica_comparada",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T06:38:57",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -42447,11 +42683,34 @@
     "tool/content/batches/lote-0021/autoria/politica_comparada.jsonl",
     "tool/content/batches/lote-0021/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.508,
+   "execucoes": [
+    {
+     "em": "2026-11-30T06:33:46",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T06:38:57",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T06:38:57",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0021-politica_comparada-rev",
    "lote": "lote-0021",
    "materia": "politica_comparada",
+   "modo": "assinatura",
    "objetivo": "revisão independente de politica_comparada",
    "orcamento_usd": 1.69,
    "prioridade": 5,
@@ -42459,9 +42718,15 @@
    "saidas": [
     "tool/content/batches/lote-0021/revisao/politica_comparada_0021r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T06:38:57",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
@@ -42483,11 +42748,12 @@
     "tool/content/batches/lote-0021/autoria/sociologia.jsonl",
     "tool/content/batches/lote-0021/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "sem_itens_elegiveis",
    "estimativa_usd": 0.508,
    "id": "0021-sociologia-rev",
    "lote": "lote-0021",
    "materia": "sociologia",
+   "nota": "retida para reescrita (auditoria 30/11); fora do pipeline",
    "objetivo": "revisão independente de sociologia",
    "orcamento_usd": 1.69,
    "prioridade": 5,
@@ -42502,7 +42768,10 @@
   {
    "agente": "revisor-pedagogico",
    "area": "filosofia",
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T06:44:07",
+    "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -42519,11 +42788,34 @@
     "tool/content/batches/lote-0021/autoria/filosofia.jsonl",
     "tool/content/batches/lote-0021/estado/questoes.jsonl"
    ],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.508,
+   "execucoes": [
+    {
+     "em": "2026-11-30T06:38:58",
+     "evento": "reservada",
+     "modo": "assinatura"
+    },
+    {
+     "em": "2026-11-30T06:44:07",
+     "evento": "entregue",
+     "linhas": 100,
+     "modo": "assinatura"
+    }
+   ],
+   "historico_estados": [
+    {
+     "checkpoint_anterior": null,
+     "de": "em_execucao",
+     "em": "2026-11-30T06:44:07",
+     "nota": "entrega por assinatura validada (autoria ≠ aprovação pedagógica)",
+     "para": "concluida"
+    }
+   ],
    "id": "0021-filosofia-rev",
    "lote": "lote-0021",
    "materia": "filosofia",
+   "modo": "assinatura",
    "objetivo": "revisão independente de filosofia",
    "orcamento_usd": 1.69,
    "prioridade": 5,
@@ -42531,9 +42823,15 @@
    "saidas": [
     "tool/content/batches/lote-0021/revisao/filosofia_0021r_revisao.jsonl"
    ],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "revisao_pedagogica",
-   "validacao": null
+   "validacao": {
+    "autoria": false,
+    "em": "2026-11-30T06:44:07",
+    "linhas": 100,
+    "ok": true,
+    "pedagogica": false
+   }
   },
   {
    "agente": "revisor-pedagogico",
@@ -42686,7 +42984,11 @@
   {
    "agente": null,
    "area": null,
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T06:44:08",
+    "rc": 0,
+    "saida": "ingest-review: {'publicavel': 248, 'rejeitada': 103}\n"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -42709,8 +43011,15 @@
     "0021-espanhol-rev"
    ],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-11-30T06:44:08",
+     "modo": "local",
+     "ok": true
+    }
+   ],
    "id": "0021-ingrev",
    "lote": "lote-0021",
    "materia": null,
@@ -42719,14 +43028,18 @@
    "prioridade": 5,
    "qtd": 0,
    "saidas": [],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "ingest_review",
    "validacao": null
   },
   {
    "agente": null,
    "area": null,
-   "checkpoint": null,
+   "checkpoint": {
+    "em": "2026-11-30T06:44:08",
+    "rc": 0,
+    "saida": "report: docs/content/COBERTURA.md\n"
+   },
    "consumo": {
     "cache_create": 0,
     "cache_read": 0,
@@ -42740,8 +43053,15 @@
     "0021-ingrev"
    ],
    "entradas": [],
-   "estado": "pendente",
+   "estado": "concluida",
    "estimativa_usd": 0.0,
+   "execucoes": [
+    {
+     "em": "2026-11-30T06:44:08",
+     "modo": "local",
+     "ok": true
+    }
+   ],
    "id": "0021-rel",
    "lote": "lote-0021",
    "materia": null,
@@ -42750,7 +43070,7 @@
    "prioridade": 5,
    "qtd": 0,
    "saidas": [],
-   "tentativas": 0,
+   "tentativas": 1,
    "tipo": "relatorio",
    "validacao": null
   }

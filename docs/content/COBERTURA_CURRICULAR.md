@@ -1,44 +1,44 @@
 # Cobertura curricular (gerada por `tool/content/pipeline/cobertura_curricular.py`)
 
-Fonte de verdade: contagem canônica (15649 questões únicas; aprovadas AUTOMATIZADAS = 7772: publicável + aguardando revisão humana). Nada publicado em produção. Legado (2607 enunciados) fora, só para dedupe.
+Fonte de verdade: contagem canônica (15649 questões únicas; aprovadas AUTOMATIZADAS = 8020: publicável + aguardando revisão humana). Nada publicado em produção. Legado (2607 enunciados) fora, só para dedupe.
 
 ## Indicadores
 
-- Matérias no currículo: **82**; com ao menos 1 questão aprovada: **78**; sem nenhuma: **4** ['etica_empresarial', 'marketing', 'politica_comparada', 'psicologia']
+- Matérias no currículo: **82**; com ao menos 1 questão aprovada: **81**; sem nenhuma: **1** ['etica_empresarial']
 - Matérias abaixo de 20 aprovadas: **3**
-- Tópicos cobertos (≥3 aprovadas): **547/701** (78%)
-- Avanço sobre a meta de 20.000 únicas: **7772 aprovadas (38.9%)**; únicas totais 15649
+- Tópicos cobertos (≥3 aprovadas): **577/701** (82%)
+- Avanço sobre a meta de 20.000 únicas: **8020 aprovadas (40.1%)**; únicas totais 15649
 
 ## Estado (únicas)
 
 | estado | n |
 |---|---|
-| rejeitada | 7397 |
-| publicavel | 6876 |
+| rejeitada | 7525 |
+| publicavel | 7124 |
 | humana | 896 |
-| em_aberto | 480 |
+| em_aberto | 104 |
 
 ## Categoria (aprovadas)
 
 | categoria | n |
 |---|---|
-| concurso | 5920 |
-| enem | 2945 |
-| vestibular | 2818 |
+| concurso | 6100 |
+| vestibular | 3066 |
+| enem | 3013 |
 
 ## Dificuldade (aprovadas)
 
 | dificuldade | n |
 |---|---|
-| medio | 4524 |
-| facil | 2551 |
-| dificil | 697 |
+| medio | 4704 |
+| facil | 2591 |
+| dificil | 725 |
 
 ## Idioma (aprovadas)
 
 | idioma | n |
 |---|---|
-| pt-BR | 7664 |
+| pt-BR | 7912 |
 | es | 61 |
 | en | 47 |
 
@@ -46,7 +46,7 @@ Fonte de verdade: contagem canônica (15649 questões únicas; aprovadas AUTOMAT
 
 | família | n |
 |---|---|
-| (autoral/agente) | 4489 |
+| (autoral/agente) | 4737 |
 | sql_filtro_agregacao | 120 |
 | tabela_frequencia | 116 |
 | somase_planilha | 106 |
@@ -91,10 +91,7 @@ Fonte de verdade: contagem canônica (15649 questões únicas; aprovadas AUTOMAT
 
 | matéria | aprovadas | meta | % meta | tópicos cobertos |
 |---|---|---|---|---|
-| marketing | 0 | 400 | 0% | 0/12 |
-| psicologia | 0 | 350 | 0% | 0/12 |
 | etica_empresarial | 0 | 300 | 0% | 0/9 |
-| politica_comparada | 0 | 300 | 0% | 0/10 |
 | redacao_oficial | 2 | 350 | 0% | 0/4 |
 | dir_civil | 20 | 700 | 2% | 5/8 |
 | licitacoes_contratos | 18 | 600 | 3% | 5/6 |
@@ -124,6 +121,8 @@ Fonte de verdade: contagem canônica (15649 questões únicas; aprovadas AUTOMAT
 | afo | 81 | 650 | 12% | 7/7 |
 | educacao_inclusiva | 32 | 250 | 12% | 2/2 |
 | seguranca_informacao | 76 | 550 | 13% | 6/6 |
+| marketing | 58 | 400 | 14% | 10/12 |
+| psicologia | 51 | 350 | 14% | 10/12 |
 | gestao_escolar | 37 | 250 | 14% | 2/2 |
 | dir_ambiental | 53 | 350 | 15% | 5/5 |
 | espanhol | 63 | 400 | 15% | 10/20 |
@@ -132,7 +131,6 @@ Fonte de verdade: contagem canônica (15649 questões únicas; aprovadas AUTOMAT
 | pedagogia | 93 | 550 | 16% | 5/5 |
 | economia | 157 | 900 | 17% | 8/8 |
 | arquitetura_computadores | 54 | 300 | 18% | 3/3 |
-| filosofia | 73 | 400 | 18% | 20/20 |
 | sociologia | 73 | 400 | 18% | 20/20 |
 | dir_consumidor | 55 | 300 | 18% | 4/4 |
 | dir_financeiro | 92 | 500 | 18% | 19/19 |
@@ -150,6 +148,7 @@ Fonte de verdade: contagem canônica (15649 questões únicas; aprovadas AUTOMAT
 | raciocinio_logico | 104 | 450 | 23% | 8/8 |
 | artes | 70 | 300 | 23% | 18/20 |
 | gestao_pessoas | 106 | 450 | 23% | 5/5 |
+| politica_comparada | 71 | 300 | 23% | 10/10 |
 | auditoria | 107 | 450 | 23% | 5/5 |
 | adm_publica | 131 | 550 | 23% | 4/4 |
 | adm_materiais | 84 | 350 | 24% | 3/3 |
@@ -160,6 +159,7 @@ Fonte de verdade: contagem canônica (15649 questões únicas; aprovadas AUTOMAT
 | educacao_fisica | 96 | 300 | 32% | 20/20 |
 | politicas_publicas | 86 | 250 | 34% | 3/3 |
 | quimica | 245 | 700 | 35% | 14/15 |
+| filosofia | 141 | 400 | 35% | 20/20 |
 | ciencia_dados_ia | 89 | 250 | 35% | 3/3 |
 | psicologia_educacao | 89 | 250 | 35% | 2/2 |
 | informatica | 172 | 450 | 38% | 7/7 |
@@ -187,30 +187,6 @@ Fonte de verdade: contagem canônica (15649 questões únicas; aprovadas AUTOMAT
 - legislacao_educacional · legislacao_educacional.pne
 - redacao_oficial · redacao_oficial.correspondencia_digital
 - redacao_oficial · redacao_oficial.pronomes_fechos
-- marketing · marketing.ambiente_mercado
-- marketing · marketing.comportamento_consumidor
-- marketing · marketing.comunicacao
-- marketing · marketing.conceito_evolucao
-- marketing · marketing.crm_relacionamento
-- marketing · marketing.distribuicao
-- marketing · marketing.marketing_publico_etica
-- marketing · marketing.metricas_pesquisa
-- marketing · marketing.preco
-- marketing · marketing.produto_inovacao
-- marketing · marketing.segmentacao_posicionamento
-- marketing · marketing.servicos
-- psicologia · psicologia.aprendizagem_memoria
-- psicologia · psicologia.biopsicologia
-- psicologia · psicologia.consciencia
-- psicologia · psicologia.desenvolvimento
-- psicologia · psicologia.estresse_saude
-- psicologia · psicologia.historia_metodos
-- psicologia · psicologia.personalidade
-- psicologia · psicologia.psicologia_organizacional
-- psicologia · psicologia.psicologia_social
-- psicologia · psicologia.sensacao_percepcao
-- psicologia · psicologia.terapias
-- psicologia · psicologia.transtornos
 - etica_empresarial · etica_empresarial.cultura_tempo
 - etica_empresarial · etica_empresarial.direitos_respeito
 - etica_empresarial · etica_empresarial.empregado_deveres
@@ -220,13 +196,3 @@ Fonte de verdade: contagem canônica (15649 questões únicas; aprovadas AUTOMAT
 - etica_empresarial · etica_empresarial.sociedade_ambiente_governo
 - etica_empresarial · etica_empresarial.stakeholders
 - etica_empresarial · etica_empresarial.trabalho_tendencias
-- politica_comparada · politica_comparada.constituicao_federalismo
-- politica_comparada · politica_comparada.direitos_liberdades
-- politica_comparada · politica_comparada.eleicoes_partidos
-- politica_comparada · politica_comparada.estado_poder_regimes
-- politica_comparada · politica_comparada.executivo_burocracia
-- politica_comparada · politica_comparada.governo_estadual_local
-- politica_comparada · politica_comparada.judiciario
-- politica_comparada · politica_comparada.legislativo
-- politica_comparada · politica_comparada.opiniao_midia_grupos
-- politica_comparada · politica_comparada.politica_externa
