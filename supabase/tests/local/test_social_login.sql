@@ -194,4 +194,15 @@ do $$ begin
   perform t_assert(not has_function_privilege('authenticated', 'purge_trial_identity_grants(interval)', 'execute'), '12c authenticated não executa purge');
 end $$;
 
+-- ---- 13. Autoconfirm não vira prova (achado com o GoTrue real) -----------------------------------------------------------
+do $$ declare a uuid; b uuid;
+begin
+  a := t_email_user('autoconf@example.com', false); b := t_email_user('codigo@example.com', false);
+  update auth.users set email_confirmed_at = now() where id = a;                                  -- autoconfirm: sem e-mail enviado
+  update auth.users set confirmation_sent_at = now() - interval '1 minute' where id = b;
+  update auth.users set email_confirmed_at = now() where id = b;                                  -- código digitado
+  perform t_assert(not email_is_verified(a), '13a confirmação sem e-mail enviado (autoconfirm) NÃO é prova');
+  perform t_assert(email_is_verified(b), '13b confirmação após código enviado é prova');
+end $$;
+
 select 'TODOS OS TESTES SQL LOCAIS PASSARAM' as resultado;

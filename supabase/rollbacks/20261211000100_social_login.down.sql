@@ -34,3 +34,19 @@ delete from email_verifications where method in ('google', 'apple');
 alter table email_verifications drop constraint if exists email_verifications_method_check;
 alter table email_verifications add constraint email_verifications_method_check check (method in ('otp', 'owner_attested'));
 select app_grant_functions(array['maybe_grant_trial'], array[]::text[]);
+
+-- Restaura o gatilho de prova de 20261125000100 (volta a tratar autoconfirm como prova: só use junto com autoconfirm desligado).
+create or replace function on_auth_email_confirmed() returns trigger
+language plpgsql security definer set search_path = public, pg_temp as $$
+begin
+  begin
+    insert into email_verifications (user_id, verified_at, method)
+    values (new.id, new.email_confirmed_at, 'otp') on conflict (user_id) do nothing;
+  exception when others then
+    return new;
+  end;
+  begin perform _apply_signup_referral(new.id); exception when others then null; end;
+  begin perform _apply_signup_legal(new.id); exception when others then null; end;
+  begin perform maybe_grant_trial(new.id); exception when others then null; end;
+  return new;
+end $$;

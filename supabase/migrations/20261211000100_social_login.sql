@@ -12,6 +12,28 @@
 --    provedores e a excluir/recriar a conta. Só se guarda o hash (sem user_id, sem e-mail).
 --  * Nada aqui concede papel: admin/professor continuam por user.id em tabelas próprias.
 
+-- 0. CORREÇÃO da prova por código (achada ao testar com o GoTrue REAL, v2.198) ------------------------------------
+-- Com mailer_autoconfirm ligado o GoTrue cria o usuário e, ~6 ms depois, ATUALIZA email_confirmed_at (nulo -> preenchido):
+-- o gatilho on_auth_email_confirmed gravava prova 'otp' sem nenhum código ter sido digitado. Isso derrubava toda a defesa
+-- baseada em email_verifications (qualquer cadastro com e-mail alheio nascia "provado"). Código real = o GoTrue enviou o
+-- e-mail de confirmação (confirmation_sent_at preenchido); autoconfirm nunca envia. Referral/legal/trial seguem como antes.
+create or replace function on_auth_email_confirmed() returns trigger
+language plpgsql security definer set search_path = public, pg_temp as $$
+begin
+  begin
+    if new.confirmation_sent_at is not null then
+      insert into email_verifications (user_id, verified_at, method)
+      values (new.id, new.email_confirmed_at, 'otp') on conflict (user_id) do nothing;
+    end if;
+  exception when others then
+    return new;
+  end;
+  begin perform _apply_signup_referral(new.id); exception when others then null; end;
+  begin perform _apply_signup_legal(new.id); exception when others then null; end;
+  begin perform maybe_grant_trial(new.id); exception when others then null; end;
+  return new;
+end $$;
+
 -- 1. Métodos de prova de e-mail aceitos --------------------------------------------------------------------
 alter table email_verifications drop constraint if exists email_verifications_method_check;
 alter table email_verifications
