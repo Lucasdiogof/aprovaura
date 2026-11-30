@@ -24,3 +24,8 @@ if __name__ == "__main__":
                            input=open(os.path.join(AQUI, "test_social_signup.sql"), "rb").read(), capture_output=True)
         out = (r.stdout + r.stderr).decode("utf-8", "replace")
         print("testes cadastro social: %d asserções ok;" % out.count("ok - "), "PASSOU" if r.returncode == 0 and "PASSARAM" in out else "FALHOU " + out[-800:])
+
+        r = subprocess.run(["docker", "exec", "-i", "pgtest", "psql", "-U", "postgres", "-v", "ON_ERROR_STOP=1"],
+                           input=open(os.path.join(AQUI, "test_study_sharing.sql"), "rb").read(), capture_output=True)
+        out = (r.stdout + r.stderr).decode("utf-8", "replace")
+        print("testes compartilhamento: %d asserções ok;" % out.count("ok - "), "PASSOU" if r.returncode == 0 and "PASSARAM" in out else "FALHOU " + out[-800:])

@@ -8,6 +8,7 @@ import 'package:aura/features/partners/l10n/partner_strings.dart';
 import 'package:aura/features/partners/presentation/cubit/partner_link_cubit.dart';
 import 'package:aura/features/partners/presentation/cubit/partner_picker_cubit.dart';
 import 'package:aura/features/partners/presentation/widgets/partner_picker_sheet.dart';
+import 'package:aura/features/partners/presentation/widgets/study_share_tile.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -51,20 +52,31 @@ class _TeacherAccountSectionState extends State<TeacherAccountSection> {
       context: context,
       builder: (ctx) => AlertDialog(
         title: Text(partner.displayName),
-        content: Text(pick(
-          'Foi este professor que indicou o AprovaAura? O vínculo é único e não pode ser trocado depois. Ele vale só daqui para frente: não gera comissão sobre pagamentos anteriores.',
-          'Did this teacher recommend AprovaAura? The link is one-time and cannot be changed later. It only applies going forward: no commission on earlier payments.',
-          '¿Este profesor te recomendó AprovaAura? El vínculo es único y no se puede cambiar después. Solo vale hacia adelante: sin comisión por pagos anteriores.')),
+        content: Text(
+          pick(
+            'Foi este professor que indicou o AprovaAura? O vínculo é único e não pode ser trocado depois. Ele vale só daqui para frente: não gera comissão sobre pagamentos anteriores.',
+            'Did this teacher recommend AprovaAura? The link is one-time and cannot be changed later. It only applies going forward: no commission on earlier payments.',
+            '¿Este profesor te recomendó AprovaAura? El vínculo es único y no se puede cambiar después. Solo vale hacia adelante: sin comisión por pagos anteriores.',
+          ),
+        ),
         actions: [
-          TextButton(onPressed: () => Navigator.of(ctx).pop(), child: Text(MaterialLocalizations.of(ctx).cancelButtonLabel)),
-          FilledButton(onPressed: () => Navigator.of(ctx).pop(true), child: Text(p.confirmLink)),
+          TextButton(
+            onPressed: () => Navigator.of(ctx).pop(),
+            child: Text(MaterialLocalizations.of(ctx).cancelButtonLabel),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.of(ctx).pop(true),
+            child: Text(p.confirmLink),
+          ),
         ],
       ),
     );
     if (ok != true || !mounted) return;
     final done = await _link.linkTo(partner.id);
     if (!mounted) return;
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(done ? p.linkedOk : p.failed)));
+    ScaffoldMessenger.of(
+      context,
+    ).showSnackBar(SnackBar(content: Text(done ? p.linkedOk : p.failed)));
   }
 
   @override
@@ -89,21 +101,29 @@ class _TeacherAccountSectionState extends State<TeacherAccountSection> {
           } else if (link.isLinked) {
             subtitle = link.displayName ?? '';
           } else if (!link.canSelfLink) {
-            subtitle = pick('Sem professor. Mudanças só pelo suporte.', 'No teacher. Changes only through support.', 'Sin profesor. Cambios solo por soporte.');
+            subtitle = pick(
+              'Sem professor. Mudanças só pelo suporte.',
+              'No teacher. Changes only through support.',
+              'Sin profesor. Cambios solo por soporte.',
+            );
           } else if (ps.anyPartner == true) {
             subtitle = p.notLinked;
             action = TextButton(
               onPressed: ls.busy ? null : () => _choose(p),
-              child: Text(pick('Vincular professor', 'Link teacher', 'Vincular profesor')),
+              child: Text(
+                pick('Vincular professor', 'Link teacher', 'Vincular profesor'),
+              ),
             );
           } else {
             subtitle = ps.anyPartner == false
                 ? p.noPartners
                 : (ps.failed
-                    ? pick('Não foi possível carregar os professores. Verifique a conexão.',
-                        'Could not load teachers. Check your connection.',
-                        'No se pudo cargar los profesores. Revisa tu conexión.')
-                    : '…');
+                      ? pick(
+                          'Não foi possível carregar os professores. Verifique a conexão.',
+                          'Could not load teachers. Check your connection.',
+                          'No se pudo cargar los profesores. Revisa tu conexión.',
+                        )
+                      : '…');
             if (ps.anyPartner == null && ps.failed) {
               action = TextButton(
                 onPressed: _picker.load,
@@ -118,20 +138,40 @@ class _TeacherAccountSectionState extends State<TeacherAccountSection> {
               borderRadius: BorderRadius.circular(16),
               border: Border.all(color: context.colors.border),
             ),
-            child: Row(
+            child: Column(
               children: [
-                Icon(Icons.school_outlined, color: context.colors.textSecondary),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(p.tileTitle, style: TextStyle(fontWeight: FontWeight.w700, color: context.colors.textPrimary)),
-                      Text(subtitle, style: TextStyle(fontSize: 12.5, color: context.colors.textSecondary)),
-                    ],
-                  ),
+                Row(
+                  children: [
+                    Icon(
+                      Icons.school_outlined,
+                      color: context.colors.textSecondary,
+                    ),
+                    const SizedBox(width: 12),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            p.tileTitle,
+                            style: TextStyle(
+                              fontWeight: FontWeight.w700,
+                              color: context.colors.textPrimary,
+                            ),
+                          ),
+                          Text(
+                            subtitle,
+                            style: TextStyle(
+                              fontSize: 12.5,
+                              color: context.colors.textSecondary,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                    ?action,
+                  ],
                 ),
-                ?action,
+                if (link?.isLinked == true) const StudyShareTile(),
               ],
             ),
           );

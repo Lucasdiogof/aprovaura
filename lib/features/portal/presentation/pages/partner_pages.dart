@@ -285,7 +285,7 @@ class _StudentsState extends State<PartnerStudentsPage> {
                     for (final r in rows)
                       [
                         Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                          Text('${r['name']}'.isEmpty ? dash : '${r['name']}', style: const TextStyle(fontWeight: FontWeight.w700)),
+                          Text('${r['name'] ?? r['label'] ?? ''}'.isEmpty ? dash : '${r['name'] ?? r['label']}', style: const TextStyle(fontWeight: FontWeight.w700)),
                           if (r['username'] != null) Text('@${r['username']}', style: const TextStyle(fontSize: 12)),
                         ]),
                         Text(t.dateOf(r['created_at'])),
@@ -347,7 +347,7 @@ class PartnerStudentDetailPage extends StatelessWidget {
           final s = _m(d['student']);
           final com = _m(s['commercial']);
           final st = d['stats'] == null ? null : _m(d['stats']);
-          final name = '${s['name'] ?? ''}'.isEmpty ? '—' : '${s['name']}';
+          final name = '${s['name'] ?? s['label'] ?? ''}'.isEmpty ? '—' : '${s['name'] ?? s['label']}';
           final streak = st?['streak'] == null ? null : _m(st!['streak']);
           final answered = _n(st, 'answered');
           return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

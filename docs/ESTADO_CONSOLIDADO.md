@@ -7,7 +7,7 @@ Fonte única da verdade junto com `docs/ROADMAP.md`, `docs/AUTH_SOCIAL_HOMOLOGAC
 - Conta Oblivion (`244f645a…`): cadastro social **pendente** (`completed_at` nulo), perfil vazio, 1 aceite legal preservado. No próximo login o app mostra "Complete seu cadastro" e o upsert grava nome/usuário.
 - `partners`: 1 registro (código `SAMPROF`) — Samara cadastrada. Colunas de recebimento (`payout_method`, `pix_key`, `pix_key_type`) e tabela `partner_payout_accounts` existem: migration `20261212000100` está aplicada.
 - `_student_shares(uuid)` em produção = `select true` (migration 20261208, decisão do dono de 27/11). **Confirmado: sempre compartilha** para todo aluno vinculado. Consumidores: `partner_list_students`, `partner_student_detail`, `partner_usage`. Há 1 vínculo e 1 declaração de idade (faixa não adulta) preservada no histórico.
-- `questions` = 2.609 (confere). A tabela de matérias tem outro nome (a contagem de 82 matérias não foi verificada; o ROADMAP fala em 75 — divergência a conciliar).
+- `questions` = 2.609 (confere). Matérias: o inventário local (`tool/content/curriculum/curriculum.json`) tem 16 existentes + 66 novas = **82**; o "75" do ROADMAP/ANALISE_ENUM é o plano anterior (16 + 59). A tabela de matérias em produção não foi localizada pelo nome; conciliar o ROADMAP para 82 depois.
 - Usuários: 14. `supabase_migrations.schema_migrations` não existe neste projeto (migrations aplicadas via Management API): o estado é comprovado por objetos no banco, não por registro.
 
 ## 2. Git
@@ -25,12 +25,8 @@ Fonte única da verdade junto com `docs/ROADMAP.md`, `docs/AUTH_SOCIAL_HOMOLOGAC
 | Bloqueado | Apple Sign In (desligado até concluir Google), verificação de marca Google (páginas /projects/aura, /privacy, /terms), ENEM comercial (protocolo Inep 2026103072210) |
 | Depende do dono/jurídico | DMARC de lucksrei.com; texto sobre hash do id do provedor; regras "Premium para professor ativo"; política de privacidade x compartilhamento de menores (abaixo); prazos fiscais/guarda |
 
-## 4. Divergência de privacidade (ação do dono, nada aplicado)
-Política vigente diz que o aluno pode revogar e restringe menores; produção compartilha sempre. Exposição real: o professor vinculado vê estatísticas de estudo de qualquer aluno vinculado, inclusive menor. Opções, sem faixa etária no cadastro e sem mudar regra em silêncio:
-1. Manter o compartilhamento automático e **atualizar política, termos e formulários das lojas antes de publicar** (era a condição da própria migration).
-2. Restaurar a revogação pelo aluno (`_student_shares` voltando a exigir consentimento) e manter o histórico.
-3. Híbrido: automático para quem declarou maioridade/sem declaração, consentimento para quem tem declaração de menor (1 caso hoje).
-Recomendação: 3 enquanto o texto jurídico não é fechado. Requer autorização para migration.
+## 4. Divergência de privacidade — correção preparada (30/11), NÃO aplicada
+Decisão do dono: separar vínculo comercial de compartilhamento de desempenho; desligado por padrão; idade desconhecida não é maioridade (a opção híbrida foi descartada). Detalhes, testes e alternativas de elegibilidade em `docs/PRIVACIDADE_COMPARTILHAMENTO_PROFESSOR.md`. Migration `20261213000100` + 28 testes + app + minutas, tudo local.
 
 ## 5. Registro de decisões do dono (não reabrir)
 Sem faixa etária no cadastro; campo de professor sempre visível e opcional; vínculo tardio em Minha conta, sem troca livre e sem comissão retroativa; sem "Contas conectadas"; senha opcional para quem entra por Google; Apple desligada; recebimento do professor por Pix ou conta bancária (titular pode ser outra pessoa); Premium único (R$ 19,90/mês, R$ 190,00/ano, teste 72h); correção de redação por IA desligada; foco do app em questões, alternativas, gabaritos e explicações.
