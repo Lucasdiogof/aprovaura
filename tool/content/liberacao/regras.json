@@ -1,0 +1,11 @@
+{
+ "versao": 1,
+ "nota": "Tudo bloqueado por padrao. Protocolo pendente NAO e autorizacao. Habilitar so com evidencia registrada e revisao humana.",
+ "regras": [
+  {"escopo": {"fonte": "enem"}, "habilitado": false, "autorizacao": "pendente_inep", "revisao_pedagogica": "pendente", "direitos_terceiros": "nao_analisado", "protocolo": "Inep 2026103072210 de 30/11/2026 (aguardando analise)"},
+  {"escopo": {"fonte": "openstax"}, "habilitado": false, "autorizacao": "pendente_validacao", "revisao_pedagogica": "aprovada_ia", "direitos_terceiros": "liberados", "licenca": "CC BY 4.0 (revisao historica fixada; atribuicao obrigatoria)"},
+  {"escopo": {"fonte": "reamat"}, "habilitado": false, "autorizacao": "pendente_validacao", "revisao_pedagogica": "pendente", "direitos_terceiros": "liberados", "licenca": "CC BY-SA (ShareAlike)"},
+  {"escopo": {"fonte": "ks2"}, "habilitado": false, "autorizacao": "pendente_validacao", "revisao_pedagogica": "pendente", "direitos_terceiros": "liberados", "licenca": "OGL 3.0; transcricao v2 exige correcao cotejada"},
+  {"escopo": {"fonte": "opentdb"}, "habilitado": false, "autorizacao": "pendente_validacao", "revisao_pedagogica": "pendente", "direitos_terceiros": "liberados", "licenca": "CC BY-SA 4.0 (ShareAlike); curadoria rigorosa pendente"}
+ ]
+}

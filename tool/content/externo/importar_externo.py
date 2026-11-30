@@ -164,6 +164,17 @@ if __name__ == "__main__":
         with open(os.path.join(ST, "objetivas_piloto.jsonl"), "w", encoding="utf-8", newline="\n") as f:
             for r in sel: f.write(json.dumps(registro(r), ensure_ascii=False) + "\n")
         print(f"candidatas 4alt {nc}; limpas {nl}; piloto {len(sel)}; rejeições {dict(rej)}; por matéria {dict(collections.Counter(r['materia'] for r in sel))}; letras {dict(collections.Counter(r['gabarito']['rotulo'] for r in sel))}")
+    elif cmd == "lote-obj":
+        n = int(sys.argv[2]); nome = sys.argv[3]; sel, rej, nc, nl = piloto_obj(R, 100000)
+        feitos = {json.loads(l)["original"]["id"] for f in ("objetivas_piloto_processado.jsonl",) for l in open(os.path.join(ST, f), encoding="utf-8") if l.strip()}
+        for f in glob.glob(os.path.join(ST, "objetivas_lote*.jsonl")): feitos |= {json.loads(l)["original"]["id"] for l in open(f, encoding="utf-8") if l.strip()}
+        rest = [r for r in sel if r["id"] not in feitos]; por = collections.defaultdict(list)
+        for r in rest: por[r["materia"]].append(r)
+        cota = {"biologia": int(n * .5), "fisica": int(n * .35)}; cota["estatistica"] = n - sum(cota.values()); out = []
+        for m, q in cota.items(): out += por[m][:q]
+        with open(os.path.join(ST, f"objetivas_{nome}.jsonl"), "w", encoding="utf-8", newline="\n") as f:
+            for r in out: f.write(json.dumps(registro(r), ensure_ascii=False) + "\n")
+        print(f"limpas {nl}; ja feitas {len(feitos)}; restantes {len(rest)}; lote {len(out)}", dict(collections.Counter(r["materia"] for r in out)), "letras", dict(collections.Counter(r["gabarito"]["rotulo"] for r in out)))
     elif cmd == "piloto-disc":
         n = int(sys.argv[2]) if len(sys.argv) > 2 else 50; sel, rej, disp = piloto_disc(R, n)
         with open(os.path.join(ST, "discursivas_piloto.jsonl"), "w", encoding="utf-8", newline="\n") as f:
