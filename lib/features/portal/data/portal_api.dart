@@ -82,22 +82,19 @@ class PortalApi {
   Future<void> updatePartner(String id, Map<String, dynamic> patch) =>
       _rpc<dynamic>('admin_update_partner', {'p_partner': id, 'p_patch': patch});
 
-  Future<void> promotePartner(String user, String name,
-          {String? code, int? bps, String? pixType, String? pixKey}) =>
-      _rpc<dynamic>('admin_promote_partner', {
-        'p_user': user, 'p_display_name': name, 'p_referral_code': code, 'p_commission_bps': bps,
-        'p_pix_key_type': pixType, 'p_pix_key': pixKey,
-      });
+  /// Dados de recebimento (Pix ou conta). `full` devolve tudo e fica registrado na auditoria.
+  Future<Map<String, dynamic>> partnerPayout(String id, {bool full = false}) =>
+      _map('admin_get_partner_payout', {'p_partner': id, 'p_full': full});
 
   /// Cria (ou reutiliza) a conta pelo e-mail e cria a parceria. Edge Function.
   Future<Map<String, dynamic>> provisionPartner({
     required String email, required String name, required String username, required String lang,
-    String? code, int? bps, String? pixType, String? pixKey,
+    String? code, int? bps, Map<String, dynamic>? payout,
   }) async {
     try {
       final r = await _client.functions.invoke('admin-provision-partner', body: {
         'email': email, 'display_name': name, 'username': username, 'lang': lang, 'referral_code': code,
-        'commission_bps': bps, 'pix_key_type': pixType, 'pix_key': pixKey,
+        'commission_bps': bps, 'payout': payout,
       });
       return Map<String, dynamic>.from(r.data as Map);
     } on FunctionException catch (e) {

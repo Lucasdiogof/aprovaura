@@ -31,12 +31,121 @@ const _kBtnSize = Size(0, kControlH);
 const _kDialogW = 480.0;
 final _emailRe = RegExp(r'^[^@\s]+@[^@\s]+\.[^@\s]+$');
 
-Map<String, String> _pixTypes(PortalStrings t) =>
-    {'': '—', 'cpf': 'CPF', 'cnpj': 'CNPJ', 'email': 'E-mail', 'phone': t('Telefone', 'Phone', 'Teléfono'), 'random': t('Aleatória', 'Random', 'Aleatoria')};
+/// Rascunho do método de recebimento (Pix OU conta bancária) usado nos dois formulários.
+/// Só confere o que falta; formato, CPF/CNPJ e tipo da chave são validados no servidor.
+class _PayoutDraft {
+  String method = ''; // '' = não informar agora, 'pix', 'bank'
+  String accType = 'checking';
+  final pix = TextEditingController(),
+      bank = TextEditingController(),
+      agency = TextEditingController(),
+      account = TextEditingController(),
+      digit = TextEditingController(),
+      holder = TextEditingController(),
+      doc = TextEditingController();
+
+  void dispose() {
+    for (final c in [pix, bank, agency, account, digit, holder, doc]) {
+      c.dispose();
+    }
+  }
+
+  void load(Map<String, dynamic> d) {
+    method = '${d['method'] ?? ''}';
+    pix.text = '${d['pix_key'] ?? ''}';
+    final b = d['bank'];
+    if (b is Map) {
+      bank.text = '${b['bank'] ?? ''}';
+      agency.text = '${b['agency'] ?? ''}';
+      account.text = '${b['account'] ?? ''}';
+      digit.text = '${b['account_digit'] ?? ''}';
+      accType = '${b['account_type'] ?? 'checking'}';
+      holder.text = '${b['holder_name'] ?? ''}';
+      doc.text = '${b['holder_doc'] ?? ''}';
+    }
+  }
+
+  /// Texto do que falta, ou null se está completo.
+  String? problem(PortalStrings t) {
+    final missing = t('Preencha todos os campos do método escolhido.', 'Fill in every field of the chosen method.', 'Completa todos los campos del método elegido.');
+    if (method == 'pix') return pix.text.trim().isEmpty ? missing : null;
+    if (method == 'bank') {
+      return [bank, agency, account, digit, holder, doc].any((c) => c.text.trim().isEmpty) ? missing : null;
+    }
+    return null;
+  }
+
+  /// Objeto aceito pelo servidor (`_apply_payout`); método vazio = limpar (no cadastro novo, o servidor ignora).
+  Map<String, dynamic> toJson() => switch (method) {
+        'pix' => {'method': 'pix', 'pix_key': pix.text.trim()},
+        'bank' => {
+            'method': 'bank',
+            'bank': bank.text.trim(),
+            'agency': agency.text.trim(),
+            'account': account.text.trim(),
+            'account_digit': digit.text.trim(),
+            'account_type': accType,
+            'holder_name': holder.text.trim(),
+            'holder_doc': doc.text.trim(),
+          },
+        _ => {'method': 'none'},
+      };
+}
+
+List<Widget> _payoutFields(PortalStrings t, _PayoutDraft d, VoidCallback refresh, {String? error}) {
+  Widget gap(Widget w) => Padding(padding: const EdgeInsets.only(bottom: 12), child: w);
+  return [
+    gap(Select<String>(
+      label: t('Método de recebimento', 'Payout method', 'Método de cobro'),
+      value: d.method,
+      items: {
+        '': t('Não informar agora', 'Not now', 'No informar ahora'),
+        'pix': 'Pix',
+        'bank': t('Conta bancária', 'Bank account', 'Cuenta bancaria'),
+      },
+      onChanged: (v) {
+        d.method = v;
+        refresh();
+      },
+    )),
+    if (d.method == 'pix')
+      _Input(
+        label: t('Chave Pix', 'Pix key', 'Clave Pix'),
+        hint: t('CPF, CNPJ, e-mail, telefone ou chave aleatória', 'CPF, CNPJ, e-mail, phone or random key', 'CPF, CNPJ, correo, teléfono o clave aleatoria'),
+        controller: d.pix,
+        error: error,
+      ),
+    if (d.method == 'bank') ...[
+      _Input(label: t('Banco', 'Bank', 'Banco'), hint: '260 - Nubank', controller: d.bank),
+      _Input(label: t('Agência', 'Branch', 'Agencia'), controller: d.agency, keyboard: TextInputType.number),
+      _Input(label: t('Conta', 'Account', 'Cuenta'), controller: d.account, keyboard: TextInputType.number),
+      _Input(label: t('Dígito da conta', 'Account digit', 'Dígito de la cuenta'), controller: d.digit),
+      gap(Select<String>(
+        label: t('Tipo de conta', 'Account type', 'Tipo de cuenta'),
+        value: d.accType,
+        items: {
+          'checking': t('Corrente', 'Checking', 'Corriente'),
+          'savings': t('Poupança', 'Savings', 'Ahorros'),
+          'payment': t('Pagamento', 'Payment', 'Pago'),
+        },
+        onChanged: (v) {
+          d.accType = v;
+          refresh();
+        },
+      )),
+      _Input(label: t('Nome do titular', 'Account holder name', 'Nombre del titular'), controller: d.holder),
+      _Input(
+        label: t('CPF/CNPJ do titular', 'Holder CPF/CNPJ', 'CPF/CNPJ del titular'),
+        hint: t('Pode ser outra pessoa', 'May be someone else', 'Puede ser otra persona'),
+        controller: d.doc,
+        keyboard: TextInputType.number,
+        error: error,
+      ),
+    ],
+  ];
+}
 
 String _invalidPct(PortalStrings t) => t('Informe um percentual entre 0 e 100.', 'Enter a percentage between 0 and 100.', 'Indica un porcentaje entre 0 y 100.');
-
-String _pixTogether(PortalStrings t) => t('Informe o tipo e a chave Pix juntos.', 'Provide the Pix type and key together.', 'Indica tipo y clave Pix juntos.');
 
 /// Campo de diálogo com mensagem de erro inline.
 class _Input extends StatelessWidget {
@@ -223,16 +332,16 @@ class _CreateDialogState extends State<_CreateDialog> {
   final _user = TextEditingController();
   final _code = TextEditingController();
   final _bps = TextEditingController();
-  final _pix = TextEditingController();
-  String _pixType = '';
+  final _payout = _PayoutDraft();
   bool _busy = false;
   String? _emailErr, _nameErr, _userErr, _bpsErr, _pixErr;
 
   @override
   void dispose() {
-    for (final c in [_email, _name, _user, _code, _bps, _pix]) {
+    for (final c in [_email, _name, _user, _code, _bps]) {
       c.dispose();
     }
+    _payout.dispose();
     super.dispose();
   }
 
@@ -247,7 +356,7 @@ class _CreateDialogState extends State<_CreateDialog> {
       _nameErr = name.length >= 2 ? null : t('Informe o nome (mínimo 2 letras).', 'Enter the name (at least 2 letters).', 'Indica el nombre (mínimo 2 letras).');
       _userErr = usernameProblem(username) == null ? null : t('Use 3 a 20 letras, números, ponto ou _.', 'Use 3 to 20 letters, numbers, dot or _.', 'Usa 3 a 20 letras, números, punto o _.');
       _bpsErr = _bps.text.trim().isNotEmpty && (pct == null || pct < 0 || pct > 100) ? _invalidPct(t) : null;
-      _pixErr = _pixType.isEmpty != _pix.text.trim().isEmpty ? _pixTogether(t) : null;
+      _pixErr = _payout.problem(t);
     });
     if (_emailErr != null || _nameErr != null || _userErr != null || _bpsErr != null || _pixErr != null) return;
     final ok = await confirmDialog(
@@ -271,8 +380,7 @@ class _CreateDialogState extends State<_CreateDialog> {
         lang: switch (lang) { AppLanguage.english => 'en', AppLanguage.spanish => 'es', _ => 'pt' },
         code: _code.text.trim().isEmpty ? null : _code.text.trim().toUpperCase(),
         bps: pct == null ? null : (pct * 100).round(),
-        pixType: _pixType.isEmpty ? null : _pixType,
-        pixKey: _pix.text.trim().isEmpty ? null : _pix.text.trim(),
+        payout: _payout.method.isEmpty ? null : _payout.toJson(),
       );
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(SnackBar(
@@ -310,16 +418,7 @@ class _CreateDialogState extends State<_CreateDialog> {
           _Input(label: t('Código de indicação (opcional)', 'Referral code (optional)', 'Código de referencia (opcional)'), controller: _code, hint: 'AB12CD'),
         ]),
         _FormSection(t('Dados financeiros (opcional)', 'Financial details (optional)', 'Datos financieros (opcional)'), [
-          Padding(
-            padding: const EdgeInsets.only(bottom: 12),
-            child: Select<String>(
-              label: t('Tipo de chave Pix', 'Pix key type', 'Tipo de clave Pix'),
-              value: _pixType,
-              items: _pixTypes(t),
-              onChanged: (v) => setState(() => _pixType = v),
-            ),
-          ),
-          _Input(label: t('Chave Pix', 'Pix key', 'Clave Pix'), controller: _pix, error: _pixErr),
+          ..._payoutFields(t, _payout, () => setState(() {}), error: _pixErr),
         ]),
       ],
     );
@@ -484,8 +583,13 @@ class _TeacherBody extends StatelessWidget {
           ]),
           const SizedBox(height: kCardGap),
           KeyValue(
-            t('Chave Pix', 'Pix key', 'Clave Pix'),
-            Text(p['pix_key'] == null ? t('Não cadastrada', 'Not registered', 'No registrada') : '${p['pix_key_type']} · ${p['pix_key']}'),
+            t('Recebimento', 'Payout', 'Cobro'),
+            FutureBuilder<Map<String, dynamic>>(
+              future: api.partnerPayout('${p['id']}'),
+              builder: (_, snap) => Text(snap.hasData
+                  ? '${snap.data!['masked'] ?? t('Não cadastrado', 'Not registered', 'No registrado')}'
+                  : (snap.hasError ? '—' : '…')),
+            ),
           ),
         ]),
       ),
@@ -545,17 +649,32 @@ class _EditDialogState extends State<_EditDialog> {
   late final _name = TextEditingController(text: '${widget.partner['display_name']}');
   late final _code = TextEditingController(text: '${widget.partner['referral_code']}');
   late final _bps = TextEditingController(text: ((widget.partner['commission_bps'] as num) / 100).toString());
-  late final _pix = TextEditingController(text: '${widget.partner['pix_key'] ?? ''}');
-  late String _pixType = '${widget.partner['pix_key_type'] ?? ''}';
-  bool _busy = false;
+  final _payout = _PayoutDraft();
+  bool _busy = true; // até carregar os dados de recebimento
   String? _bpsErr, _pixErr;
 
   @override
   void dispose() {
-    for (final c in [_name, _code, _bps, _pix]) {
+    for (final c in [_name, _code, _bps]) {
       c.dispose();
     }
+    _payout.dispose();
     super.dispose();
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    () async {
+      try {
+        final d = await widget.api.partnerPayout('${widget.partner['id']}', full: true);
+        if (mounted) setState(() => _payout.load(d));
+      } catch (_) {
+        if (mounted) Navigator.pop(context, false);
+        return;
+      }
+      if (mounted) setState(() => _busy = false);
+    }();
   }
 
   Future<void> _save() async {
@@ -563,7 +682,7 @@ class _EditDialogState extends State<_EditDialog> {
     final pct = double.tryParse(_bps.text.trim().replaceAll(',', '.'));
     setState(() {
       _bpsErr = pct == null || pct < 0 || pct > 100 ? _invalidPct(t) : null;
-      _pixErr = _pixType.isEmpty != _pix.text.trim().isEmpty ? _pixTogether(t) : null;
+      _pixErr = _payout.problem(t);
     });
     if (_bpsErr != null || _pixErr != null) return;
     final ok = await confirmDialog(
@@ -580,8 +699,7 @@ class _EditDialogState extends State<_EditDialog> {
         'display_name': _name.text.trim(),
         'referral_code': _code.text.trim().toUpperCase(),
         'commission_bps': (pct! * 100).round(),
-        'pix_key_type': _pixType,
-        'pix_key': _pix.text.trim(),
+        'payout': _payout.toJson(),
       }),
       success: t('Dados salvos.', 'Saved.', 'Datos guardados.'),
     );
@@ -610,16 +728,7 @@ class _EditDialogState extends State<_EditDialog> {
           _Input(label: t('Código de indicação', 'Referral code', 'Código de referencia'), controller: _code),
         ]),
         _FormSection(t('Dados financeiros', 'Financial details', 'Datos financieros'), [
-          Padding(
-            padding: const EdgeInsets.only(bottom: 12),
-            child: Select<String>(
-              label: t('Tipo de chave Pix', 'Pix key type', 'Tipo de clave Pix'),
-              value: _pixType,
-              items: _pixTypes(t),
-              onChanged: (v) => setState(() => _pixType = v),
-            ),
-          ),
-          _Input(label: t('Chave Pix', 'Pix key', 'Clave Pix'), controller: _pix, error: _pixErr),
+          ..._payoutFields(t, _payout, () => setState(() {}), error: _pixErr),
         ]),
       ],
     );

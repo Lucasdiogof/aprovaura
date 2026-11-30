@@ -792,8 +792,8 @@ class PartnerProfilePage extends StatelessWidget {
                 KeyValue(t('Comissão', 'Commission', 'Comisión'), Text(t.bps(_n(me, 'commission_bps')))),
                 KeyValue(t('Próximo repasse', 'Next payout', 'Próximo pago'), Text(t.dateOf(me['next_payout_date']))),
                 KeyValue(
-                  t('Chave Pix', 'Pix key', 'Clave Pix'),
-                  Text(me['pix_key_masked'] == null ? t('Não informada', 'Not provided', 'No informada') : '${me['pix_key_masked']}'),
+                  t('Recebimento', 'Payout', 'Cobro'),
+                  Text(me['payout_masked'] == null ? t('Não informado', 'Not provided', 'No informado') : '${me['payout_masked']}'),
                 ),
               ]),
             ),
@@ -802,9 +802,9 @@ class PartnerProfilePage extends StatelessWidget {
             const SizedBox(height: 12),
             Text(
               t(
-                'Para alterar nome, comissão, código ou chave Pix, fale com a equipe Lucksrei.',
-                'To change name, commission, code or Pix key, contact the Lucksrei team.',
-                'Para cambiar nombre, comisión, código o clave Pix, habla con el equipo de Lucksrei.',
+                'Para alterar nome, comissão, código ou dados de recebimento (Pix ou conta), fale com a equipe Lucksrei.',
+                'To change name, commission, code or payout details (Pix or bank account), contact the Lucksrei team.',
+                'Para cambiar nombre, comisión, código o datos de cobro (Pix o cuenta), habla con el equipo de Lucksrei.',
               ),
               style: const TextStyle(fontSize: 11),
             ),

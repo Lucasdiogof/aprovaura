@@ -97,7 +97,7 @@ Correção feita nesta homologação: o link de indicação `/?ref=CÓDIGO` abri
 ## Pendente
 - **F1: login com Google e Apple (obrigatório antes da homologação geral)** e pergunta de indicação por professor no primeiro acesso.
 - Integração dos novos conteúdos ao app e abas ENEM, Vestibulares e Concursos (depois da expansão), **incluindo o embaralhamento das alternativas no app**: ordem sorteada por tentativa, estável durante a tentativa/simulado e offline, resposta registrada pelo id estável da alternativa, feedback e explicação na ordem exibida (plano em `docs/content/EMBARALHAMENTO.md`; precisa de migration e testes).
-- F2: chave Pix única, sem seletor de tipo, e opção de conta bancária no cadastro do professor (precisa de migration).
+- F2 (feito localmente em 30/11/2026, NÃO aplicado): método de recebimento do professor = Pix (só a chave; o tipo é detectado no servidor) ou conta bancária (banco, agência, conta+dígito, tipo, titular e CPF/CNPJ do titular, que pode ser outra pessoa). Migration `20261212000100_partner_payout_method.sql` (+ rollback), Edge Function `admin-provision-partner` e portal prontos; testes SQL locais (`supabase/tests/local/test_partner_payout.sql`) passam. Falta o dono autorizar: aplicar a migration e publicar a Edge Function juntas. Mensagens do cadastro de professor agora dizem o motivo real (código inválido, já em uso, já é professor).
 - Links de app/universal links para o botão do e-mail de convite (hoje abre só o site).
 - Professor já indicado como aluno e depois promovido a parceiro mantém o vínculo antigo.
 - Cron de conciliação (`pg_cron`/`pg_net`): agendar só na ativação.

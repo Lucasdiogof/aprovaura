@@ -583,16 +583,16 @@ class _PayoutsTabState extends State<_PayoutsTab> {
   Future<void> _copyPix(PortalApi api, Map<String, dynamic> r) async {
     final t = PortalStrings.read(context);
     final ok = await confirmDialog(context,
-        title: t('Copiar chave Pix?', 'Copy Pix key?', '¿Copiar clave Pix?'),
-        message: t('A chave completa de ${r['name']} será copiada e o acesso fica registrado na auditoria.',
-            'The full Pix key of ${r['name']} will be copied and the access is logged in the audit trail.',
-            'La clave Pix completa de ${r['name']} se copiará y el acceso queda registrado en la auditoría.'),
+        title: t('Copiar dados de recebimento?', 'Copy payout details?', '¿Copiar datos de cobro?'),
+        message: t('Os dados completos de recebimento de ${r['name']} serão copiados e o acesso fica registrado na auditoria.',
+            'The full payout details of ${r['name']} will be copied and the access is logged in the audit trail.',
+            'Los datos de cobro completos de ${r['name']} se copiarán y el acceso queda registrado en la auditoría.'),
         action: t('Copiar', 'Copy', 'Copiar'));
     if (!ok || !mounted) return;
     try {
       final k = await api.partnerPix('${r['id']}');
-      await Clipboard.setData(ClipboardData(text: '${k['key']}'));
-      if (mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(t('Chave Pix copiada.', 'Pix key copied.', 'Clave Pix copiada.'))));
+      await Clipboard.setData(ClipboardData(text: '${k['text']}'));
+      if (mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(t('Dados de recebimento copiados.', 'Payout details copied.', 'Datos de cobro copiados.'))));
     } catch (e) {
       if (mounted) ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(errorText(t, e))));
     }
@@ -664,7 +664,7 @@ class _PayoutsTabState extends State<_PayoutsTab> {
                       [
                         Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                           Text('${r['name']}', style: const TextStyle(fontWeight: FontWeight.w700)),
-                          Text(r['has_pix'] == true ? 'Pix ${r['pix_masked']}' : t('Sem chave Pix', 'No Pix key', 'Sin clave Pix'), style: const TextStyle(fontSize: 11)),
+                          Text(r['has_pix'] == true ? '${r['pix_masked']}' : t('Sem dados de recebimento', 'No payout details', 'Sin datos de cobro'), style: const TextStyle(fontSize: 11)),
                           if (_n(r, 'pending_reconciliation_cents') > 0)
                             StatusBadge('${t('A conciliar', 'To reconcile', 'Por conciliar')}: ${t.money(_n(r, 'pending_reconciliation_cents'))}', tone: Tone.warn),
                         ]),
@@ -676,7 +676,7 @@ class _PayoutsTabState extends State<_PayoutsTab> {
                         StatusBadge(state(r), tone: _n(r, 'available') < 0 ? Tone.bad : (_n(r, 'available') > 0 ? Tone.warn : Tone.good)),
                         Wrap(spacing: 4, runSpacing: 4, children: [
                           if (r['has_pix'] == true)
-                            IconButton(tooltip: t('Copiar chave Pix', 'Copy Pix key', 'Copiar clave Pix'), onPressed: () => _copyPix(api, r), icon: const Icon(LucideIcons.copy, size: 18)),
+                            IconButton(tooltip: t('Copiar dados de recebimento', 'Copy payout details', 'Copiar datos de cobro'), onPressed: () => _copyPix(api, r), icon: const Icon(LucideIcons.copy, size: 18)),
                           if (_n(r, 'available') > 0)
                             ElevatedButton(
                               onPressed: () async {
@@ -938,7 +938,7 @@ class _PartnerCommissionsState extends State<PartnerCommissionsPage> {
           return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             PageHeader(
               title: '${p['name']}',
-              subtitle: '${t('Percentual atual', 'Current rate', 'Porcentaje actual')}: ${t.bps(_n(p, 'commission_bps'))} · ${p['pix_masked'] == null ? t('sem Pix', 'no Pix', 'sin Pix') : 'Pix ${p['pix_masked']}'}',
+              subtitle: '${t('Percentual atual', 'Current rate', 'Porcentaje actual')}: ${t.bps(_n(p, 'commission_bps'))} · ${p['pix_masked'] == null ? t('sem dados de recebimento', 'no payout details', 'sin datos de cobro') : '${p['pix_masked']}'}',
               actions: [
                 OutlinedButton.icon(
                   onPressed: () => exportCsv(context, () => api.financeExport('commissions', partner: widget.id), 'comissoes-professor.csv'),
