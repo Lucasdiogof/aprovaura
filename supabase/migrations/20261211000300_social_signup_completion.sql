@@ -130,9 +130,7 @@ begin
     raise exception 'legal acceptance required' using errcode = 'P0062';
   end if;
   -- Usuário duplicado estoura 23505 no índice de profiles (a transação inteira volta).
-  -- A linha de perfil pode ainda não existir (o app a cria sob demanda): upsert, nunca UPDATE que não acha nada.
-  insert into profiles (id, name, username) values (v_uid, v_name, v_user)
-  on conflict (id) do update set name = excluded.name, username = excluded.username;
+  update profiles set name = v_name, username = v_user where id = v_uid;
   -- Professor é opcional; inválido/inativo nunca bloqueia (mesma regra do cadastro por e-mail).
   v_pid := p_referral_partner;
   if v_pid is null and nullif(btrim(p_referral_code), '') is not null then

@@ -166,7 +166,6 @@ begin
   end if;
 end $$;
 
-drop function if exists admin_promote_partner(uuid, text, text, integer, text, text);
 create or replace function admin_promote_partner(
   p_user uuid, p_display_name text, p_referral_code text default null, p_commission_bps integer default null,
   p_payout jsonb default null
@@ -201,6 +200,19 @@ begin
   return v_id;
 exception when unique_violation then
   raise exception 'referral code already in use' using errcode = 'P0052';
+end $$;
+
+-- Compatibilidade na janela de deploy: a Edge Function ANTIGA (e qualquer cliente antigo) chama a assinatura de 6
+-- argumentos. Ela continua existindo como adaptador: o tipo é ignorado (detectado) e o resto vai para a nova função.
+drop function if exists admin_promote_partner(uuid, text, text, integer, text, text);  -- a original tinha DEFAULTs
+create or replace function admin_promote_partner(
+  p_user uuid, p_display_name text, p_referral_code text, p_commission_bps integer,
+  p_pix_key_type text, p_pix_key text
+) returns uuid language plpgsql security definer set search_path = public, pg_temp as $$
+begin
+  return admin_promote_partner(p_user, p_display_name, p_referral_code, p_commission_bps,
+    case when nullif(btrim(p_pix_key), '') is null then null
+         else jsonb_build_object('method', 'pix', 'pix_key', p_pix_key) end);
 end $$;
 
 -- p_patch aceita "payout" (objeto de _apply_payout) e, por compatibilidade, o par legado pix_key_type/pix_key

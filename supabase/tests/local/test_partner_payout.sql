@@ -42,6 +42,13 @@ select admin_promote_partner('00000000-0000-0000-0000-0000000000b1'::uuid, 'Prof
 reset role;
 select t_ok((select pix_key_type = 'cpf' and pix_key = '52998224725' and payout_method = 'pix' from partners where id = :'pid'), 'promote com Pix detecta tipo');
 
+-- Edge Function antiga (6 argumentos, com tipo) continua funcionando durante o deploy coordenado
+insert into auth.users (id, email, email_confirmed_at) values ('00000000-0000-0000-0000-0000000000d1', 'old@t.test', now());
+set role authenticated;
+select admin_promote_partner('00000000-0000-0000-0000-0000000000d1'::uuid, 'Prof Antigo', 'OLDPROF1', 5000, 'email', 'Old@T.test') as oldpid \gset
+reset role;
+select t_ok((select pix_key_type = 'email' and pix_key = 'old@t.test' and payout_method = 'pix' from partners where id = :'oldpid'), 'assinatura antiga de admin_promote_partner segue compatível');
+
 -- troca para conta bancária (titular = outra pessoa, CNPJ)
 set role authenticated;
 select admin_update_partner(:'pid', '{"payout":{"method":"bank","bank":"260 - Nubank","agency":"0001","account":"1234567","account_digit":"8","account_type":"checking","holder_name":"Maria Terceira","holder_doc":"11.222.333/0001-81"}}');
