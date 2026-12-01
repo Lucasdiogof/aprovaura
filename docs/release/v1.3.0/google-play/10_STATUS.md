@@ -67,3 +67,10 @@ Limites e rótulos do console; classificação IARC real; Data safety atual; per
 - RTDN ponta a ponta (Play → Pub/Sub → Supabase) comprovado.
 - Limitação: a conta usada é administrador e tem cortesia, logo a liberação do Premium para aluno comum não foi isolada nesta conta (a origem `google` do entitlement foi comprovada).
 - Backlog visual (a pedido do dono, sem novo build antes de ~2 dias): confirmação "Premium ativado!" como bottom sheet.
+
+## Atualização 01/12/2026 (4) — ATIVAÇÃO COMERCIAL EM PRODUÇÃO (autorizada pelo dono)
+- Backup: `C:\dev\aura-backups\20261201_ativacao_comercial\antes.json` (commercial_config, payment_providers_config, payment_catalog, essay_ai_providers; fora do git).
+- Executado às 12:39 UTC: `admin_set_commercial_enforcement(true)` (launch_marker 2026-12-01 12:39:13), `legacy_grace_until` = +72 h (usuários existentes mantêm acesso até 04/12/2026 12:39 UTC, depois veem o paywall sem novo teste), `email_verification_required=true` com `email_verification_since` = agora (só contas novas precisam confirmar o código; o teste de 72 h dos novos usuários começa na confirmação), provedor `google/production` habilitado e catálogo Google `verified=true` (preços conferidos com o Play: R$ 19,90 e R$ 190,00).
+- Mantidos: `legacy_client_policy='allow'` (apps 1.2.0 seguem sem 402), `emergency_disable=false`, `min_version_*` nulos; IA de redação ativa (Groq principal, Cloudflare fallback, 3/dia); Mercado Pago e Apple produção DESLIGADOS (sem credenciais/aprovação).
+- Parceiros: 1 parceiro ativo, 2 links, 0 comissões (sem compras reais ainda).
+- Reverter: `admin_update_commercial_config({"emergency_disable":true})` (reabre tudo) ou `admin_set_commercial_enforcement(false)`; provedor volta com `update payment_providers_config set enabled=false`.
