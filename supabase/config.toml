@@ -436,5 +436,8 @@ verify_jwt = false
 [functions.admin-provision-partner]
 verify_jwt = false
 
+[functions.guardian-consent-request]
+verify_jwt = false
+
 [functions.apple-token-store]
 verify_jwt = false

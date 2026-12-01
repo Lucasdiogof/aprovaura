@@ -1,0 +1,38 @@
+"""Parte 6: guarda de rota do professor (portal reconstruído) e botão 'Informar imposto' no detalhe do pagamento."""
+from ui_portais_lib import *
+al = psql("select id from auth.users where email='aluno-adulto@ui.test'")
+psql("delete from payments where external_id='ui-pay-tax'")
+psql(f"select record_confirmed_payment('mercadopago','ui-pay-tax','{al}','monthly',2990,120,0,now(),null,'reported','estimated')")
+pid = psql("select id from payments where external_id='ui-pay-tax'")
+st = psql("select reconciliation_status||'/'||fee_source||'/'||tax_source from payments where external_id='ui-pay-tax'")
+print("SEED", st)
+t = Session(width=1280)
+login_ui(t, "profbeta@ui.test")
+t.page.goto(qa_lib.BASE + "/partners/users"); t.page.wait_for_timeout(6000); t.enable_semantics()
+ok = "/partners/users" not in t.page.url and not has(t, "Total de usuários")
+rec("F9f' professor abrindo URL administrativa (/partners/users) é redirecionado ao próprio portal", "PASSOU" if ok else "FALHOU", t.page.url)
+t.close()
+a = Session(width=1280)
+login_ui(a, "admin@ui.test")
+a.page.goto(qa_lib.BASE + "/partners/finance/payments/" + pid); a.page.wait_for_timeout(7000); a.enable_semantics()
+shot(a, "F16a_pagamento_pendente")
+tem = has(a, "Informar imposto")
+rec("F16a detalhe de pagamento pendente mostra 'Informar imposto'", "PASSOU" if tem else "FALHOU", str([l for l in labels(a) if len(l) < 60][:10]))
+a.click_text("Informar imposto"); a.page.wait_for_timeout(1500); a.enable_semantics()
+vazio = [x for x in inputs(a)]
+fill(a, "Imposto", "-1"); a.click_text("Continuar"); a.page.wait_for_timeout(1500)
+c0 = psql("select reconciliation_status||'/'||tax_cents from payments where external_id='ui-pay-tax'")
+fill(a, "Imposto", "99,00"); a.click_text("Continuar"); a.page.wait_for_timeout(1500)
+c1 = psql("select reconciliation_status||'/'||tax_cents from payments where external_id='ui-pay-tax'")
+rec("F16b imposto negativo e acima do bruto são recusados sem chamar o servidor", "PASSOU" if c0 == c1 == "pending/0" else "FALHOU", f"{c0} {c1}")
+fill(a, "Imposto", "2,50"); a.click_text("Continuar"); a.page.wait_for_timeout(2000); a.enable_semantics()
+shot(a, "F16c_confirma")
+a.click_text("Confirmar"); a.page.wait_for_timeout(5000); a.enable_semantics()
+c2 = psql("select reconciliation_status||'/'||tax_cents||'/'||tax_source from payments where external_id='ui-pay-tax'")
+au = psql("select count(*) from audit_log where action='payment.reconcile_tax'") if False else ""
+rec("F16c admin informa imposto R$ 2,50 com confirmação: pagamento concilia pelo RPC", "PASSOU" if c2.startswith("reconciled/250") and not has(a, "Informar imposto") else "FALHOU", c2)
+a.close()
+# professor não executa o RPC
+tok = api("POST", "/auth/v1/token?grant_type=password", {"email": "profalfa@ui.test", "password": PASSWORD}, key=K["anon"])["access_token"]
+r = api("POST", "/rest/v1/rpc/admin_reconcile_payment_tax", {"p_provider": "mercadopago", "p_external_id": "ui-pay-2", "p_tax_cents": 1}, key=K["anon"], token=tok)
+rec("F16d não-admin é recusado pelo RPC de imposto", "PASSOU" if "_status" in r else "FALHOU", str(r)[:80])

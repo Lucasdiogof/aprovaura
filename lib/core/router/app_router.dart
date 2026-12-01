@@ -25,6 +25,7 @@ import 'package:aura/features/home/presentation/pages/home_shell_page.dart';
 import 'package:aura/features/intro/data/intro_store.dart';
 import 'package:aura/features/intro/presentation/pages/intro_page.dart';
 import 'package:aura/features/onboarding/presentation/pages/onboarding_page.dart';
+import 'package:aura/features/partners/presentation/pages/guardian_consent_page.dart';
 import 'package:aura/features/portal/presentation/pages/admin_pages.dart';
 import 'package:aura/features/portal/presentation/pages/dashboard_page.dart';
 import 'package:aura/features/portal/presentation/pages/essay_ai_page.dart';
@@ -157,7 +158,7 @@ String? authRedirect({
   String? fullLocation,
 }) {
   // Botão do e-mail de convite: a própria tela troca a sessão e decide o destino.
-  if (location == '/convite') return null;
+  if (location == '/convite' || location == '/responsavel') return null;
   if (!hasSession && isPortalPath(location)) {
     return '/login?next=${Uri.encodeComponent(fullLocation ?? location)}';
   }
@@ -193,7 +194,7 @@ String _initialLocation() {
   if (!kIsWeb) return '/login';
   final u = Uri.base;
   if (u.fragment.startsWith('/')) return u.fragment;
-  if (isPortalPath(u.path) || u.path == '/convite')
+  if (isPortalPath(u.path) || u.path == '/convite' || u.path == '/responsavel')
     return '${u.path}${u.hasQuery ? '?${u.query}' : ''}';
   return '/login';
 }
@@ -234,6 +235,9 @@ final GoRouter appRouter = GoRouter(
     // Retorno do OAuth (com.lucasdiogof.aprovaura://login-callback): o supabase_flutter troca o código
     // pela sessão; a rota só existe para o roteador nunca mostrar 'página não encontrada'.
     GoRoute(path: '/login-callback', redirect: (_, _) => '/login'),
+    // O painel do administrador é o mesmo portal (/partners): o menu muda pelo papel da conta. /admin é o endereço que se espera.
+    GoRoute(path: '/admin', redirect: (_, _) => '/partners'),
+    GoRoute(path: '/admin/:rest', redirect: (_, _) => '/partners'),
     GoRoute(
       path: '/apresentacao',
       builder: (context, state) => const IntroPage(),
@@ -249,6 +253,11 @@ final GoRouter appRouter = GoRouter(
       path: '/convite',
       builder: (context, state) =>
           InvitePage(tokenHash: state.uri.queryParameters['th']),
+    ),
+    GoRoute(
+      path: '/responsavel',
+      builder: (context, state) =>
+          GuardianConsentPage(token: state.uri.queryParameters['t']),
     ),
     GoRoute(
       path: '/cadastro',

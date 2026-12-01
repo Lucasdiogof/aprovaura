@@ -141,6 +141,19 @@ class PortalSession extends Cubit<PortalSessionState> {
 }
 
 /// Raiz do portal: monta a API, descobre o papel no servidor e escolhe a interface.
+/// Telas que o professor (não administrador) pode abrir; o resto do portal é só do administrador.
+@visibleForTesting
+bool partnerMayOpen(String location) =>
+    const {
+      '/partners',
+      '/partners/students',
+      '/partners/stats',
+      '/partners/finance',
+      '/partners/referrals',
+      '/partners/me',
+    }.contains(location) ||
+    location.startsWith('/partners/students/');
+
 class PortalGate extends StatefulWidget {
   const PortalGate({required this.location, required this.child, super.key});
   final String location;
@@ -239,6 +252,13 @@ class _PortalGateState extends State<PortalGate> {
                   onSecondary: _signOut,
                 );
               case PortalRole.partner:
+                // Professor só tem as telas dele: páginas administrativas por URL direta voltam ao início (o servidor já nega os dados).
+                if (!partnerMayOpen(widget.location)) {
+                  WidgetsBinding.instance.addPostFrameCallback((_) {
+                    if (mounted) context.go('/partners');
+                  });
+                  return const Scaffold(body: SizedBox.shrink());
+                }
                 return PortalShell(
                   location: widget.location,
                   admin: false,

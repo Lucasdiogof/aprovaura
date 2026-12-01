@@ -53,5 +53,10 @@ void main() {
         '/home',
       );
     });
+
+    test('a página pública do responsável abre sem sessão e com sessão', () {
+      expect(authRedirect(hasSession: false, location: '/responsavel'), isNull);
+      expect(authRedirect(hasSession: true, location: '/responsavel'), isNull);
+    });
   });
 }

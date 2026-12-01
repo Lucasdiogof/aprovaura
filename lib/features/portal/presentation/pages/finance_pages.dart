@@ -1215,6 +1215,118 @@ class _PaymentsTabState extends State<_PaymentsTab> {
   }
 }
 
+/// Informa o imposto de um pagamento pendente de conciliação (sem valor padrão; o servidor valida).
+class PaymentTaxDialog extends StatefulWidget {
+  const PaymentTaxDialog({
+    required this.api,
+    required this.provider,
+    required this.externalId,
+    required this.grossCents,
+    super.key,
+  });
+  final PortalApi api;
+  final String provider;
+  final String externalId;
+  final int grossCents;
+  @override
+  State<PaymentTaxDialog> createState() => _PaymentTaxDialogState();
+}
+
+class _PaymentTaxDialogState extends State<PaymentTaxDialog> {
+  final _tax = TextEditingController();
+  bool _busy = false;
+
+  @override
+  void dispose() {
+    _tax.dispose();
+    super.dispose();
+  }
+
+  Future<void> _submit() async {
+    final t = PortalStrings.read(context);
+    final messenger = ScaffoldMessenger.of(context);
+    final cents = parseCents(_tax.text);
+    if (cents == null || cents < 0 || cents > widget.grossCents) {
+      messenger.showSnackBar(
+        SnackBar(
+          content: Text(
+            t(
+              'Informe o imposto (R\$ 0,00 até o valor bruto).',
+              'Enter the tax (R\$ 0.00 up to the gross amount).',
+              'Indica el impuesto (R\$ 0,00 hasta el valor bruto).',
+            ),
+          ),
+        ),
+      );
+      return;
+    }
+    final ok = await confirmDialog(
+      context,
+      title: t('Informar imposto?', 'Enter tax?', '¿Informar impuesto?'),
+      message: t(
+        'Confirma imposto de ${t.money(cents)} neste pagamento? Isso conclui a conciliação e não pode ser desfeito aqui.',
+        'Confirm tax of ${t.money(cents)} on this payment? This completes reconciliation and cannot be undone here.',
+        '¿Confirmas impuesto de ${t.money(cents)} en este pago? Esto concluye la conciliación y no se puede deshacer aquí.',
+      ),
+      action: t('Confirmar', 'Confirm', 'Confirmar'),
+    );
+    if (!ok || !mounted) return;
+    setState(() => _busy = true);
+    try {
+      await widget.api.reconcilePaymentTax(
+        widget.provider,
+        widget.externalId,
+        cents,
+      );
+      messenger.showSnackBar(
+        SnackBar(
+          content: Text(
+            t('Imposto informado.', 'Tax recorded.', 'Impuesto informado.'),
+          ),
+        ),
+      );
+      if (mounted) Navigator.pop(context, true);
+    } catch (e) {
+      // P0050 aqui: imposto inválido, acima do bruto ou taxa do provedor ainda estimada.
+      final msg = e is PortalException && e.code == 'P0050'
+          ? t(
+              'Recusado: imposto inválido, acima do bruto, ou a taxa do provedor ainda é estimada (importe o relatório antes).',
+              'Rejected: invalid tax, above gross, or the provider fee is still estimated (import the report first).',
+              'Rechazado: impuesto no válido, superior al bruto, o la tarifa del proveedor sigue estimada (importa el informe antes).',
+            )
+          : errorText(t, e);
+      messenger.showSnackBar(SnackBar(content: Text(msg)));
+      if (mounted) setState(() => _busy = false);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final t = PortalStrings.watch(context);
+    return AlertDialog(
+      title: Text(t('Informar imposto', 'Enter tax', 'Informar impuesto')),
+      content: SizedBox(
+        width: 380,
+        child: Field(
+          label: t('Imposto (R\$)', 'Tax (R\$)', 'Impuesto (R\$)'),
+          controller: _tax,
+          keyboard: const TextInputType.numberWithOptions(decimal: true),
+        ),
+      ),
+      actions: [
+        TextButton(
+          onPressed: _busy ? null : () => Navigator.pop(context, false),
+          child: Text(t('Cancelar', 'Cancel', 'Cancelar')),
+        ),
+        ElevatedButton(
+          onPressed: _busy ? null : _submit,
+          child: Text(t('Continuar', 'Continue', 'Continuar')),
+        ),
+      ],
+    );
+  }
+}
+
 class PaymentDetailPage extends StatelessWidget {
   const PaymentDetailPage({required this.id, super.key});
   final String id;
@@ -1234,7 +1346,7 @@ class PaymentDetailPage extends StatelessWidget {
         Loader<Map<String, dynamic>>(
           loader: () => api.payment(id),
           keys: [id],
-          builder: (context, d, _) {
+          builder: (context, d, reload) {
             final p = _m(d['payment']);
             final b = _m(d['base']);
             final refunds = _l(d['refunds']);
@@ -1347,6 +1459,29 @@ class PaymentDetailPage extends StatelessWidget {
                     ],
                   ),
                 ),
+                if (p['reconciliation_status'] == 'pending') ...[
+                  const SizedBox(height: 12),
+                  Align(
+                    alignment: Alignment.centerLeft,
+                    child: OutlinedButton(
+                      onPressed: () async {
+                        final done = await showDialog<bool>(
+                          context: context,
+                          builder: (_) => PaymentTaxDialog(
+                            api: api,
+                            provider: '${p['provider']}',
+                            externalId: '${p['external_id']}',
+                            grossCents: _n(p, 'gross_cents').toInt(),
+                          ),
+                        );
+                        if (done == true) await reload();
+                      },
+                      child: Text(
+                        t('Informar imposto', 'Enter tax', 'Informar impuesto'),
+                      ),
+                    ),
+                  ),
+                ],
                 const SizedBox(height: 16),
                 Panel(
                   title: t(

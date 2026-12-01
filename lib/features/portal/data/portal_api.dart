@@ -338,6 +338,13 @@ class PortalApi {
   Future<Map<String, dynamic>> payment(String id) =>
       _map('admin_get_payment', {'p_id': id});
 
+  Future<void> reconcilePaymentTax(String provider, String externalId, int cents) =>
+      _rpc<dynamic>('admin_reconcile_payment_tax', {
+        'p_provider': provider,
+        'p_external_id': externalId,
+        'p_tax_cents': cents,
+      });
+
   Future<Map<String, dynamic>> closing(
     DateTime competence, {
     String? search,

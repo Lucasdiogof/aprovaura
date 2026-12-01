@@ -1,0 +1,21 @@
+"""Parte 4b: reversão de repasse e conciliação por CSV (Mercado Pago) pela UI."""
+from ui_portais_lib import *
+s=Session(width=1280); login_ui(s,"admin@ui.test")
+s.click_text("Financeiro"); s.page.wait_for_timeout(3000)
+s.click_text("Repasses"); s.page.wait_for_timeout(3500); s.enable_semantics()
+s.click_text("Reverter"); s.page.wait_for_timeout(2000); s.enable_semantics()
+fill(s,"Motivo","Estorno de teste UI")
+s.click_text("Continuar"); s.page.wait_for_timeout(2000); s.enable_semantics()
+s.click_text("Reverter"); s.page.wait_for_timeout(4500)
+pp=psql("select p.status||'/'||coalesce(p.reverse_reason,'') from payouts p order by p.created_at desc limit 1")
+rec("F11b admin reverte o repasse com motivo (registro preservado como reversed)", "PASSOU" if pp.startswith("reversed/") else "FALHOU", pp)
+n=psql("select count(*) from payouts")
+rec("F11c rastro financeiro: repasse reversed continua na tabela (nenhum DELETE)", "PASSOU" if int(n)>=1 else "FALHOU", n)
+s.click_text("Conciliação"); s.page.wait_for_timeout(3000); s.enable_semantics()
+try:
+    s.click_text("Google Play"); s.page.wait_for_timeout(1500); s.enable_semantics()
+    print("OPCOES", [l for l in labels(s) if len(l)<50 and ("Mercado" in l or "Google" in l or "Apple" in l)])
+    s.click_text("Mercado Pago"); s.page.wait_for_timeout(1500); s.enable_semantics()
+    print("TIPOS", [l for l in labels(s) if "mp_" in l or "Tipo" in l or "elease" in l or "iberação" in l])
+except Exception as e: print("prov", str(e)[:120])
+shot(s,"F11d_mp")

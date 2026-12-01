@@ -13,7 +13,7 @@ create table if not exists auth.users (
   id uuid primary key default gen_random_uuid(), email text, encrypted_password text,
   email_confirmed_at timestamptz, created_at timestamptz not null default now(),
   raw_app_meta_data jsonb not null default '{}'::jsonb, raw_user_meta_data jsonb not null default '{}'::jsonb,
-  is_anonymous boolean not null default false, last_sign_in_at timestamptz, confirmation_sent_at timestamptz);
+  is_anonymous boolean not null default false, last_sign_in_at timestamptz, confirmation_sent_at timestamptz, recovery_sent_at timestamptz);
 create table if not exists auth.identities (
   id uuid primary key default gen_random_uuid(), provider_id text not null, user_id uuid not null references auth.users(id) on delete cascade,
   identity_data jsonb not null default '{}'::jsonb, provider text not null, created_at timestamptz not null default now(), unique (provider_id, provider));
