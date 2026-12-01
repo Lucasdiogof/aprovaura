@@ -96,6 +96,9 @@ enum AgeError {
   sameEmail,
   tooMany,
   notApplicable,
+
+  /// A loja informa uma faixa mais nova do que a data declarada: pede conferência (um aviso, depois salva).
+  platformMismatch,
   mailUnavailable,
   network,
   generic,

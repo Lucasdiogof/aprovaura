@@ -24,7 +24,10 @@ import 'package:aura/features/payments/data/payments_repository_impl.dart';
 import 'package:aura/features/payments/domain/payments.dart';
 import 'package:aura/features/payments/presentation/cubit/payments_cubit.dart';
 import 'package:aura/core/router/app_router.dart';
+import 'package:aura/features/age/data/platform_age_signal.dart';
 import 'package:aura/features/partners/data/partners_repository_impl.dart';
+import 'package:aura/features/partners/data/study_sharing_repository_impl.dart';
+import 'package:aura/features/partners/domain/study_sharing.dart';
 import 'package:aura/features/partners/domain/repositories/partners_repository.dart';
 import 'package:aura/features/atualidades/data/atualidades_repository_impl.dart';
 import 'package:aura/features/atualidades/data/dossier_question_repository_impl.dart';
@@ -202,13 +205,20 @@ void registerSupabaseDependencies() {
   sl.registerLazySingleton<AgeRepository>(() => AgeRepositoryImpl(sl()));
   sl.registerFactory<AgeCubit>(
     () =>
-        AgeCubit(sl<AgeRepository>(), onChanged: sl<AccessCubit>().refreshAge),
+        AgeCubit(
+          sl<AgeRepository>(),
+          onChanged: sl<AccessCubit>().refreshAge,
+          signals: const MethodChannelAgeSignalSource(),
+        ),
   );
   sl.registerLazySingleton<GuardianPortalApi>(
     () => GuardianPortalApiImpl(sl()),
   );
   sl.registerLazySingleton<PartnersRepository>(
     () => PartnersRepositoryImpl(sl()),
+  );
+  sl.registerLazySingleton<StudySharingRepository>(
+    () => StudySharingRepositoryImpl(sl()),
   );
   sl.registerLazySingleton<PaymentsRepository>(
     () => PaymentsRepositoryImpl(sl()),

@@ -5,81 +5,70 @@ import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/features/access/presentation/cubit/access_cubit.dart';
 import 'package:aura/features/age/presentation/pages/guardian_request_page.dart';
 import 'package:aura/features/auth/domain/repositories/auth_repository.dart';
+import 'package:aura/features/partners/domain/study_sharing.dart';
+import 'package:aura/features/partners/presentation/cubit/study_sharing_cubit.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:supabase_flutter/supabase_flutter.dart';
 
-/// "Acompanhamento pelo professor" em Minha conta (só para quem tem professor vinculado). Todas as idades:
-/// adulto autoriza por si; menor pede a autorização do RESPONSÁVEL pelo cadastro assistido (Edge Function
-/// guardian-authorization + página pública única /responsavel). A regra é do banco; aqui só a interface.
+/// "Acompanhamento pelo professor" em Minha conta (só com professor vinculado; o vínculo é escolhido no cartão
+/// "Professor"). Três coisas SEPARADAS: autorização de uso do app, autorização do responsável para compartilhar
+/// (menor) e o consentimento do aluno (liga/desliga aqui). A regra é do banco; aqui só a interface:
+/// adulto autoriza por si; menor pede ao RESPONSÁVEL (mesmo pedido da conta, página pública /responsavel).
 class StudySharingSection extends StatefulWidget {
-  const StudySharingSection({super.key});
+  const StudySharingSection({super.key, this.cubit, this.onRequestGuardian});
+
+  /// Injetáveis para teste; em produção vêm do `sl`.
+  final StudySharingCubit? cubit;
+  final Future<void> Function(BuildContext context)? onRequestGuardian;
 
   @override
   State<StudySharingSection> createState() => _StudySharingSectionState();
 }
 
 class _StudySharingSectionState extends State<StudySharingSection> {
-  Map<String, dynamic>? _s;
-  bool _busy = false;
-  SupabaseClient get _db => sl<SupabaseClient>();
+  late final StudySharingCubit _cubit =
+      widget.cubit ??
+      (StudySharingCubit(
+        sl<StudySharingRepository>(),
+        ageNow: () => sl.isRegistered<AccessCubit>() ? sl<AccessCubit>().state.age : null,
+      )..load());
 
   @override
-  void initState() {
-    super.initState();
-    _load();
+  void dispose() {
+    if (widget.cubit == null) _cubit.close();
+    super.dispose();
   }
 
-  Future<void> _load() async {
-    try {
-      final r = await _db.rpc<dynamic>('get_my_sharing_authorization');
-      if (mounted && r is Map) setState(() => _s = Map<String, dynamic>.from(r));
-    } catch (_) {
-      // sem rede ou servidor antigo: a seção simplesmente não aparece
+  Future<void> _requestGuardian() async {
+    if (widget.onRequestGuardian != null) {
+      await widget.onRequestGuardian!(context);
+    } else {
+      await showGuardianRequestSheet(context, ownEmail: sl<AuthRepository>().currentUser?.email);
+      if (sl.isRegistered<AccessCubit>()) await sl<AccessCubit>().refreshAge();
     }
+    await _cubit.load();
   }
 
   void _toast(String m) => ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(m)));
 
-  Future<void> _run(Future<void> Function() op, String okMsg, String failMsg) async {
-    setState(() => _busy = true);
-    try {
-      await op();
-      if (mounted) _toast(okMsg);
-    } catch (_) {
-      if (mounted) _toast(failMsg);
-    }
-    await _load();
-    if (mounted) setState(() => _busy = false);
+  Future<void> _toggle(bool on, String Function(String, String, String) pick) async {
+    final ok = await _cubit.setSharing(on);
+    if (!mounted) return;
+    _toast(
+      !ok
+          ? pick('Não foi possível alterar.', 'Could not change it.', 'No se pudo cambiar.')
+          : on
+          ? pick('Acompanhamento ativado.', 'Monitoring enabled.', 'Acompañamiento activado.')
+          : pick('Acompanhamento desativado.', 'Monitoring disabled.', 'Acompañamiento desactivado.'),
+    );
   }
 
-  Future<void> _toggle(bool on, String Function(String, String, String) pick) => _run(
-    () => _db.rpc<dynamic>('set_study_sharing', params: {'p_granted': on, 'p_version': 'app-v1'}),
-    on
-        ? pick('Acompanhamento ativado.', 'Monitoring enabled.', 'Acompañamiento activado.')
-        : pick('Acompanhamento desativado.', 'Monitoring disabled.', 'Acompañamiento desactivado.'),
-    pick('Não foi possível alterar.', 'Could not change it.', 'No se pudo cambiar.'),
-  );
-
-  /// Menor (exige o responsável pelo cadastro assistido): o pedido é o MESMO da conta (e-mail do responsável,
-  /// página única /responsavel). Adulto: autoriza por si, sem ocupar o responsável.
-  Future<void> _authorize(String Function(String, String, String) pick) async {
-    final age = sl.isRegistered<AccessCubit>() ? sl<AccessCubit>().state.age : null;
-    if (age?.needsShare == true) {
-      await showGuardianRequestSheet(context, ownEmail: sl<AuthRepository>().currentUser?.email);
-      if (sl.isRegistered<AccessCubit>()) await sl<AccessCubit>().refreshAge();
-      await _load();
-      return;
-    }
+  Future<void> _authorizeAdult(String Function(String, String, String) pick) async {
     final go = await showDialog<bool>(
       context: context,
       builder: (ctx) => AlertDialog(
         title: Text(pick('Autorizar acompanhamento', 'Authorize monitoring', 'Autorizar acompañamiento')),
-        content: Text(pick(
-          'Seu professor poderá ver seu nome e suas estatísticas de estudo. Você pode desligar quando quiser.',
-          'Your teacher will be able to see your name and study statistics. You can turn it off any time.',
-          'Tu profesor podrá ver tu nombre y tus estadísticas de estudio. Puedes desactivarlo cuando quieras.',
-        )),
+        content: Text(_whatShared(pick)),
         actions: [
           TextButton(onPressed: () => Navigator.of(ctx).pop(), child: Text(MaterialLocalizations.of(ctx).cancelButtonLabel)),
           FilledButton(
@@ -91,18 +80,39 @@ class _StudySharingSectionState extends State<StudySharingSection> {
       ),
     );
     if (go != true || !mounted) return;
-    await _run(
-      () async {
-        await _db.rpc<dynamic>('authorize_adult_sharing', params: {'p_version': 'app-v1'});
-      },
-      pick('Acompanhamento autorizado.', 'Monitoring authorized.', 'Acompañamiento autorizado.'),
-      pick(
-        'Não foi possível autorizar. Se você é menor de 18 anos, peça ao seu responsável.',
-        'Could not authorize. If you are under 18, ask your guardian.',
-        'No se pudo autorizar. Si eres menor de 18 años, pide a tu responsable.',
-      ),
+    final ok = await _cubit.authorizeAdult();
+    if (!mounted) return;
+    _toast(
+      ok
+          ? pick('Acompanhamento autorizado.', 'Monitoring authorized.', 'Acompañamiento autorizado.')
+          : pick(
+              'Não foi possível autorizar. Se você é menor de 18 anos, peça ao seu responsável.',
+              'Could not authorize. If you are under 18, ask your guardian.',
+              'No se pudo autorizar. Si eres menor de 18 años, pide a tu responsable.',
+            ),
     );
   }
+
+  String _whatShared(String Function(String, String, String) pick) => pick(
+    'O que o professor vê quando está ligado: seu nome e suas estatísticas de estudo. Desligado, ele vê só o status de assinatura. Você pode desligar quando quiser.',
+    'What your teacher sees when it is on: your name and study statistics. When off, they only see subscription status. You can turn it off any time.',
+    'Lo que ve tu profesor cuando está activo: tu nombre y tus estadísticas de estudio. Desactivado, solo ve el estado de suscripción. Puedes desactivarlo cuando quieras.',
+  );
+
+  void _showWhat(String Function(String, String, String) pick, bool needsGuardian) => showDialog<void>(
+    context: context,
+    builder: (ctx) => AlertDialog(
+      title: Text(pick('O que é compartilhado', 'What is shared', 'Qué se comparte')),
+      content: Text(
+        '${_whatShared(pick)}\n\n${pick(
+          'São três coisas separadas: a autorização de uso do app, a autorização para compartilhar${needsGuardian ? ' (dada pelo seu responsável)' : ''} e a sua escolha de ligar ou desligar.',
+          'Three separate things: authorization to use the app, authorization to share${needsGuardian ? ' (given by your guardian)' : ''}, and your choice to turn it on or off.',
+          'Son tres cosas separadas: la autorización de uso de la app, la autorización para compartir${needsGuardian ? ' (dada por tu responsable)' : ''} y tu decisión de activarlo o desactivarlo.',
+        )}',
+      ),
+      actions: [TextButton(onPressed: () => Navigator.of(ctx).pop(), child: Text(MaterialLocalizations.of(ctx).okButtonLabel))],
+    ),
+  );
 
   @override
   Widget build(BuildContext context) {
@@ -112,61 +122,86 @@ class _StudySharingSectionState extends State<StudySharingSection> {
       AppLanguage.english => en,
       AppLanguage.spanish => es,
     };
-    final s = _s;
-    if (s == null || s['has_partner'] != true) return const SizedBox.shrink();
-    final shares = s['shares'] == true;
-    final eligible = s['eligible'] == true;
-    final pending = s['pending'] as Map?;
-    final String subtitle;
-    final String? actionLabel;
-    final VoidCallback? action;
-    if (shares) {
-      subtitle = pick('Ativo: seu professor vê seu nome e suas estatísticas de estudo.', 'On: your teacher sees your name and study statistics.', 'Activo: tu profesor ve tu nombre y tus estadísticas de estudio.');
-      actionLabel = pick('Desativar', 'Turn off', 'Desactivar');
-      action = () => _toggle(false, pick);
-    } else if (eligible) {
-      subtitle = pick('Autorizado, mas desativado. O professor vê só o status de assinatura.', 'Authorized but off. The teacher only sees subscription status.', 'Autorizado pero desactivado. El profesor solo ve el estado de suscripción.');
-      actionLabel = pick('Ativar', 'Turn on', 'Activar');
-      action = () => _toggle(true, pick);
-    } else if (pending != null) {
-      subtitle = pick('Aguardando o responsável (${pending['email_masked']}).', 'Waiting for your guardian (${pending['email_masked']}).', 'Esperando al responsable (${pending['email_masked']}).');
-      actionLabel = pick('Reenviar', 'Resend', 'Reenviar');
-      action = () => _authorize(pick);
-    } else {
-      subtitle = pick('Desligado. O professor vê só o status de assinatura.', 'Off. The teacher only sees subscription status.', 'Desactivado. El profesor solo ve el estado de suscripción.');
-      actionLabel = pick('Autorizar', 'Authorize', 'Autorizar');
-      action = () => _authorize(pick);
-    }
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 16),
-      child: Container(
-        key: const Key('study-sharing-card'),
-        padding: const EdgeInsets.fromLTRB(20, 16, 12, 12),
-        decoration: BoxDecoration(
-          color: context.colors.surface,
-          borderRadius: BorderRadius.circular(16),
-          border: Border.all(color: context.colors.border),
-        ),
-        child: Row(
-          children: [
-            Icon(Icons.visibility_outlined, color: context.colors.textSecondary),
-            const SizedBox(width: 12),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    pick('Acompanhamento pelo professor', 'Teacher monitoring', 'Acompañamiento del profesor'),
-                    style: TextStyle(fontWeight: FontWeight.w700, color: context.colors.textPrimary),
-                  ),
-                  Text(subtitle, style: TextStyle(fontSize: 12.5, color: context.colors.textSecondary)),
-                ],
-              ),
+    return BlocBuilder<StudySharingCubit, StudySharingState>(
+      bloc: _cubit,
+      builder: (context, st) {
+        final v = st.view;
+        if (v == null || v.phase == SharingPhase.noTeacher) return const SizedBox.shrink();
+        final String subtitle;
+        final String actionLabel;
+        final VoidCallback action;
+        switch (v.phase) {
+          case SharingPhase.active:
+            subtitle = pick('Ativo: seu professor vê seu nome e suas estatísticas de estudo.', 'On: your teacher sees your name and study statistics.', 'Activo: tu profesor ve tu nombre y tus estadísticas de estudio.');
+            actionLabel = pick('Desativar', 'Turn off', 'Desactivar');
+            action = () => _toggle(false, pick);
+          case SharingPhase.authorizedOff:
+            subtitle = pick('Autorizado, mas desativado. O professor vê só o status de assinatura.', 'Authorized but off. The teacher only sees subscription status.', 'Autorizado pero desactivado. El profesor solo ve el estado de suscripción.');
+            actionLabel = pick('Ativar', 'Turn on', 'Activar');
+            action = () => _toggle(true, pick);
+          case SharingPhase.pending:
+            subtitle = pick('Aguardando o responsável (${v.maskedEmail ?? ''}).', 'Waiting for your guardian (${v.maskedEmail ?? ''}).', 'Esperando al responsable (${v.maskedEmail ?? ''}).');
+            actionLabel = pick('Reenviar', 'Resend', 'Reenviar');
+            action = _requestGuardian;
+          case SharingPhase.expired:
+            subtitle = pick('O pedido venceu sem resposta. Peça de novo ao responsável.', 'The request expired without an answer. Ask your guardian again.', 'La solicitud venció sin respuesta. Pídelo de nuevo al responsable.');
+            actionLabel = pick('Pedir de novo', 'Ask again', 'Pedir de nuevo');
+            action = _requestGuardian;
+          case SharingPhase.revoked:
+            subtitle = pick('A autorização do responsável foi revogada. Peça de novo para voltar a compartilhar.', 'The guardian\'s authorization was revoked. Ask again to share again.', 'La autorización del responsable fue revocada. Pídela de nuevo para volver a compartir.');
+            actionLabel = pick('Pedir de novo', 'Ask again', 'Pedir de nuevo');
+            action = _requestGuardian;
+          case SharingPhase.needsAuthorization:
+          case SharingPhase.noTeacher:
+            subtitle = v.needsGuardian
+                ? pick('Desligado. Compartilhar depende da autorização do seu responsável.', 'Off. Sharing depends on your guardian\'s authorization.', 'Desactivado. Compartir depende de la autorización de tu responsable.')
+                : pick('Desligado. O professor vê só o status de assinatura.', 'Off. The teacher only sees subscription status.', 'Desactivado. El profesor solo ve el estado de suscripción.');
+            actionLabel = v.needsGuardian ? pick('Pedir ao responsável', 'Ask guardian', 'Pedir al responsable') : pick('Autorizar', 'Authorize', 'Autorizar');
+            action = v.needsGuardian ? _requestGuardian : () => _authorizeAdult(pick);
+        }
+        return Padding(
+          padding: const EdgeInsets.only(bottom: 16),
+          child: Container(
+            key: const Key('study-sharing-card'),
+            padding: const EdgeInsets.fromLTRB(20, 16, 12, 12),
+            decoration: BoxDecoration(
+              color: context.colors.surface,
+              borderRadius: BorderRadius.circular(16),
+              border: Border.all(color: context.colors.border),
             ),
-            TextButton(key: const Key('sharing-action'), onPressed: _busy ? null : action, child: Text(actionLabel)),
-          ],
-        ),
-      ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Row(
+                  children: [
+                    Icon(Icons.visibility_outlined, color: context.colors.textSecondary),
+                    const SizedBox(width: 12),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            pick('Acompanhamento pelo professor', 'Teacher monitoring', 'Acompañamiento del profesor'),
+                            style: TextStyle(fontWeight: FontWeight.w700, color: context.colors.textPrimary),
+                          ),
+                          Text(subtitle, key: const Key('sharing-subtitle'), style: TextStyle(fontSize: 12.5, color: context.colors.textSecondary)),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
+                Wrap(
+                  alignment: WrapAlignment.end,
+                  children: [
+                    TextButton(key: const Key('sharing-what'), onPressed: () => _showWhat(pick, v.needsGuardian), child: Text(pick('O que é compartilhado', 'What is shared', 'Qué se comparte'))),
+                    TextButton(key: const Key('sharing-action'), onPressed: st.busy ? null : action, child: Text(actionLabel)),
+                  ],
+                ),
+              ],
+            ),
+          ),
+        );
+      },
     );
   }
 }

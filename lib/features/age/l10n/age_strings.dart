@@ -71,6 +71,11 @@ class AgeStrings {
       'We could not send the e-mail right now. Please try again later.',
       'No pudimos enviar el correo ahora. Intenta de nuevo más tarde.',
     ),
+    AgeError.platformMismatch => _t(
+      'Sua loja de apps informa uma faixa de idade diferente da data digitada. Se a data estiver correta, toque em Continuar de novo.',
+      'Your app store reports a different age range than the date you entered. If the date is correct, tap Continue again.',
+      'Tu tienda de apps informa un rango de edad distinto de la fecha escrita. Si la fecha es correcta, toca Continuar de nuevo.',
+    ),
     AgeError.network => _t(
       'Sem conexão com a internet. Conecte-se e tente novamente.',
       'No internet connection. Connect and try again.',
@@ -164,6 +169,12 @@ class AgeStrings {
     'Guardian\'s e-mail',
     'Correo del responsable',
   );
+  String get aiGuardianIntro => _t(
+    'Para corrigir sua redação com inteligência artificial, um responsável precisa autorizar. Informe o e-mail dele: enviaremos um link para ele decidir. Sua redação continua salva.',
+    'To mark your essay with artificial intelligence, a guardian must authorize it. Enter their e-mail: we will send a link so they can decide. Your essay stays saved.',
+    'Para corregir tu redacción con inteligencia artificial, un responsable debe autorizarlo. Indica su correo: enviaremos un enlace para que decida. Tu redacción sigue guardada.',
+  );
+
   String get wantShareLabel => _t(
     'Também autorizar compartilhar meu desempenho com meu professor',
     'Also authorize sharing my performance with my teacher',
