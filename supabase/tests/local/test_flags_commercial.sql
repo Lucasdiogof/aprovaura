@@ -80,7 +80,10 @@ select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_catalog_que
 select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_my_access') = '', 'ligado: get_my_access sempre liberado (app descobre o bloqueio)');
 -- Cliente antigo (sem x-aura-client, sem paywall) x novo, pela politica legacy_client_policy
 select set_config('request.headers', '{"user-agent":"dart"}', false);
-select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_catalog_questions') = '', 'ligado + app ANTIGO (sem x-aura-client) + politica allow: segue com acesso');
+select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_catalog_questions') = 'PT402', 'ligado + app ANTIGO sem janela (legacy_grace_until nulo): omitir o cabecalho nao da acesso (20261230000102)');
+update commercial_config set legacy_grace_until = now() + interval '7 days';
+select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_catalog_questions') = '', 'ligado + app ANTIGO + politica allow + janela aberta: segue com acesso');
+update commercial_config set legacy_grace_until = null;
 select set_config('request.headers', '{"x-aura-client":"1"}', false);
 select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_catalog_questions') = 'PT402', 'ligado + app NOVO (x-aura-client): 402 e paywall');
 update commercial_config set legacy_client_policy = 'block';
@@ -98,19 +101,23 @@ select t_ok(t_gate('00000000-0000-0000-0000-0000000000b2', '/rpc/get_catalog_que
 set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000b2'; set role authenticated;
 select t_ok(get_my_access_context()->>'reason' = 'trial_expired', 'ligado: motivo trial_expired');
 reset role;
+-- causa do antigo falso-negativo: entitlement sandbox:* so vale para payment_test_users (20261228 A2); usuario comum nao ganha acesso por ele
+select service_upsert_entitlement('00000000-0000-0000-0000-0000000000b1', 'google', 'sandbox:neg1', 'active', 'monthly', now(), now() + interval '30 days', true);
+select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_catalog_questions') = 'PT402', 'entitlement sandbox de usuario fora de payment_test_users NAO libera');
+delete from entitlements where external_ref = 'sandbox:neg1';
 -- compra (conciliada pelo servidor) libera; cancelar renovacao mantem ate o fim; expirar bloqueia
-select service_upsert_entitlement('00000000-0000-0000-0000-0000000000b1', 'google', 'sandbox:tok1', 'active', 'monthly', now(), now() + interval '30 days', true);
+select service_upsert_entitlement('00000000-0000-0000-0000-0000000000b1', 'google', 'tok1', 'active', 'monthly', now(), now() + interval '30 days', true);
 select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_catalog_questions') = '', 'compra Google ativa => liberado');
-select service_upsert_entitlement('00000000-0000-0000-0000-0000000000b1', 'google', 'sandbox:tok1', 'canceled', 'monthly', now(), now() + interval '10 days', false);
+select service_upsert_entitlement('00000000-0000-0000-0000-0000000000b1', 'google', 'tok1', 'canceled', 'monthly', now(), now() + interval '10 days', false);
 select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_catalog_questions') = '', 'cancelamento (sem renovar) mantem acesso ate o fim do periodo');
-select service_upsert_entitlement('00000000-0000-0000-0000-0000000000b1', 'google', 'sandbox:tok1', 'grace', 'monthly', now(), now() + interval '3 days', true);
+select service_upsert_entitlement('00000000-0000-0000-0000-0000000000b1', 'google', 'tok1', 'grace', 'monthly', now(), now() + interval '3 days', true);
 select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_catalog_questions') = '', 'carencia (grace) mantem acesso');
-select service_upsert_entitlement('00000000-0000-0000-0000-0000000000b1', 'google', 'sandbox:tok1', 'expired', 'monthly', now(), now() + interval '3 days', false);
+select service_upsert_entitlement('00000000-0000-0000-0000-0000000000b1', 'google', 'tok1', 'expired', 'monthly', now(), now() + interval '3 days', false);
 select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_catalog_questions') = 'PT402', 'expirada => bloqueia de novo');
 set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000b1'; set role authenticated;
 select t_ok(get_my_access_context()->>'reason' = 'subscription_expired', 'motivo subscription_expired');
 reset role;
-select service_upsert_entitlement('00000000-0000-0000-0000-0000000000b1', 'apple', 'sandbox:orig1', 'active', 'annual', now(), now() + interval '365 days', true);
+select service_upsert_entitlement('00000000-0000-0000-0000-0000000000b1', 'apple', 'orig1', 'active', 'annual', now(), now() + interval '365 days', true);
 select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_catalog_questions') = '', 'restauracao/renovacao Apple reativa o acesso');
 -- carencia de usuarios existentes (legacy_grace_until)
 update entitlements set state = 'revoked' where user_id = '00000000-0000-0000-0000-0000000000b1';
