@@ -1,0 +1,1557 @@
+{
+  "batch_id": "chatgpt-ele-016",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Brazilian electoral law preserved, no current-law audit; numeric answer and distractors checked; source explanation translated with exact phrase coverage; independent review pending.",
+  "count": 32,
+  "translations_count": 64,
+  "skipped": [
+    {
+      "id": "08c2e33c-7178-82cc-2ad3-c5d944f72e30",
+      "reason": "Error: untranslated head: acima dos 500.694 votos do partido), desprezada a fração = 1"
+    },
+    {
+      "id": "2e89c6e0-21b1-203f-5bb8-3543649dadf9",
+      "reason": "Error: untranslated head: acima dos 159.844 votos do partido), desprezada a fração = 6"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "06b6291a-b96e-94ec-94b6-62ea843c8ae7",
+      "source_hash": "3db5e2aa832682cf7d26a9281536290e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_partidario",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Assembleia Legislativa com 33 vagas, foram apurados 1.218.696 votos válidos e 243.739 votos nulos. Um partido obteve 517.019 votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral calculado desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?",
+        "options": [
+          "17",
+          "11",
+          "13",
+          "12"
+        ],
+        "explanation": "Quociente eleitoral (art. 106): 1.218.696 votos válidos ÷ 33 vagas = 36.930,1818. A fração é igual ou inferior a meio e é desprezada, logo QE = 36.930. Os 243.739 votos nulos não entram no cálculo. Quociente partidário (art. 107): 517.019 votos sob a legenda ÷ 36.930 = 13,99997; desprezada a fração, o partido obtém 13 vagas pelo quociente partidário. Atenção: o resultado fica muito próximo do inteiro seguinte, mas a fração é sempre desprezada, nunca arredondada. As demais alternativas estão erradas: 12 resulta de quem subtraiu uma vaga do quociente partidário sem base legal; 17 resulta de quem dividiu por 80% do quociente eleitoral (a cláusula de 80% só vale para a disputa das sobras); 11 resulta de quem incluiu os votos nulos no cálculo do quociente eleitoral."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a State Legislative Assembly with 33 seats, 1,218,696 valid votes and 243,739 invalid votes were counted. One party received 517,019 votes under the same party label. Applying Articles 106 and 107 of the Brazilian Electoral Code (electoral quotient calculated by discarding fractions of one-half or less and counting fractions greater than one-half as one; party quotient calculated by discarding the fraction), how many seats does that party obtain under the party quotient?",
+          "options": [
+            "17",
+            "11",
+            "13",
+            "12"
+          ],
+          "explanation": "Electoral quotient (Article 106): 1,218,696 valid votes ÷ 33 seats = 36,930.1818. The fraction is one-half or less and is discarded, so EQ = 36,930. The 243,739 invalid votes are not included in the calculation. Party quotient (Article 107): 517,019 votes under the party label ÷ 36,930 = 13.99997; discarding the fraction, the party obtains 13 seats under the party quotient. Note: the result is very close to the next integer, but the fraction is always discarded, never rounded. The other options are incorrect: 12 comes from someone who subtracted one seat from the party quotient without legal basis; 17 comes from someone who divided by 80% of the electoral quotient (the 80% clause applies only to allocation of remaining seats); 11 comes from someone who included invalid votes in the calculation of the electoral quotient."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para una Asamblea Legislativa estatal con 33 escaños, se contabilizaron 1.218.696 votos válidos y 243.739 votos nulos. Un partido obtuvo 517.019 votos bajo la misma sigla. Aplicando los arts. 106 y 107 del Código Electoral brasileño (cociente electoral calculado descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad; cociente partidario con la fracción descartada), ¿cuántos escaños obtiene ese partido por el cociente partidario?",
+          "options": [
+            "17",
+            "11",
+            "13",
+            "12"
+          ],
+          "explanation": "Cociente electoral (art. 106): 1.218.696 votos válidos ÷ 33 escaños = 36.930,1818. La fracción es igual o inferior a la mitad y se descarta, por lo tanto CE = 36.930. Los 243.739 votos nulos no entran en el cálculo. Cociente partidario (art. 107): 517.019 votos bajo la sigla ÷ 36.930 = 13,99997; descartada la fracción, el partido obtiene 13 escaños por el cociente partidario. Atención: el resultado queda muy cerca del entero siguiente, pero la fracción siempre se descarta, nunca se redondea. Las demás alternativas son incorrectas: 12 resulta de quien restó un escaño del cociente partidario sin fundamento legal; 17 resulta de quien dividió entre el 80% del cociente electoral (la cláusula del 80% solo se aplica a la distribución de escaños sobrantes); 11 resulta de quien incluyó los votos nulos en el cálculo del cociente electoral."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "15ca8a8e-eb2a-32ce-aaa9-7abfe7f347cf",
+      "source_hash": "43328d63ef74d0b24175c8df91546c75",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_eleitoral",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Assembleia Legislativa com 91 vagas, foram apurados 2.140.593 votos válidos e 321.089 votos nulos, e disputaram 7 partidos. Segundo o Código Eleitoral (art. 106), o quociente eleitoral é o número de votos válidos dividido pelo de lugares a preencher, desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio. Qual é o quociente eleitoral?",
+        "options": [
+          "47.569",
+          "305.799",
+          "23.523",
+          "27.051"
+        ],
+        "explanation": "O art. 106 manda dividir os votos válidos pelo número de lugares a preencher: 2.140.593 ÷ 91 = 23.523,0000. A divisão é exata, logo o quociente eleitoral é 23.523. O número de partidos e os votos nulos não entram na conta. As demais alternativas estão erradas: 47.569 resulta de quem dividiu pela metade das vagas; 27.051 resulta de quem incluiu os votos nulos no numerador (a lei usa os votos válidos); 305.799 resulta de quem dividiu pelo número de partidos em vez do número de vagas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a State Legislative Assembly with 91 seats, 2,140,593 valid votes and 321,089 invalid votes were counted, and 7 parties competed. Under the Brazilian Electoral Code (Article 106), the electoral quotient is the number of valid votes divided by the number of seats to be filled, discarding fractions of one-half or less and counting fractions greater than one-half as one. What is the electoral quotient?",
+          "options": [
+            "47,569",
+            "305,799",
+            "23,523",
+            "27,051"
+          ],
+          "explanation": "Article 106 requires dividing valid votes by the number of seats to be filled: 2,140,593 ÷ 91 = 23,523.0000. The division is exact, so the electoral quotient is 23,523. The number of parties and invalid votes are not included in the calculation. The other options are incorrect: 47,569 comes from someone who divided by half the number of seats; 27,051 comes from someone who included invalid votes in the numerator (the law uses valid votes); 305,799 comes from someone who divided by the number of parties instead of the number of seats."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para una Asamblea Legislativa estatal con 91 escaños, se contabilizaron 2.140.593 votos válidos y 321.089 votos nulos, y compitieron 7 partidos. Según el Código Electoral brasileño (art. 106), el cociente electoral es el número de votos válidos dividido por el número de escaños que se deben cubrir, descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad. ¿Cuál es el cociente electoral?",
+          "options": [
+            "47.569",
+            "305.799",
+            "23.523",
+            "27.051"
+          ],
+          "explanation": "El art. 106 exige dividir los votos válidos entre el número de escaños que se deben cubrir: 2.140.593 ÷ 91 = 23.523,0000. La división es exacta, por lo tanto el cociente electoral es 23.523. El número de partidos y los votos nulos no entran en el cálculo. Las demás alternativas son incorrectas: 47.569 resulta de quien dividió entre la mitad de los escaños; 27.051 resulta de quien incluyó los votos nulos en el numerador (la ley utiliza los votos válidos); 305.799 resulta de quien dividió entre el número de partidos en lugar del número de escaños."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "1b13f88b-e71f-4f03-2d5a-e8038a891e50",
+      "source_hash": "6063432400892726343b50a4fa609820",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_eleitoral",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em eleição proporcional para a Câmara dos Deputados (circunscrição estadual) com 50 vagas, foram apurados 1.304.925 votos válidos e 104.394 votos nulos, e disputaram 10 partidos. Segundo o Código Eleitoral (art. 106), o quociente eleitoral é o número de votos válidos dividido pelo de lugares a preencher, desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio. Qual é o quociente eleitoral?",
+        "options": [
+          "24.011",
+          "26.098",
+          "130.492",
+          "13.049"
+        ],
+        "explanation": "Resolução: Art. 106: quociente eleitoral = votos válidos / lugares a preencher, desprezada a fração se igual ou inferior a meio e equivalente a um se superior: 1.304.925/50 = 26.098,5000 → 26.098. O valor correto é 26.098. Os demais valores vêm de erros comuns de raciocínio: 13.049 resulta de quem dividiu pelo dobro das vagas (contou titulares e suplentes); 24.011 resulta de quem descontou novamente os votos nulos dos votos válidos; 130.492 resulta de quem dividiu pelo número de partidos em vez do número de vagas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for the Chamber of Deputies (state constituency) with 50 seats, 1,304,925 valid votes and 104,394 invalid votes were counted, and 10 parties competed. Under the Brazilian Electoral Code (Article 106), the electoral quotient is the number of valid votes divided by the number of seats to be filled, discarding fractions of one-half or less and counting fractions greater than one-half as one. What is the electoral quotient?",
+          "options": [
+            "24,011",
+            "26,098",
+            "130,492",
+            "13,049"
+          ],
+          "explanation": "Solution: Article 106: electoral quotient = valid votes / seats to be filled, discarding the fraction if one-half or less and counting it as one if greater: 1,304,925/50 = 26,098.5000 → 26,098. The correct value is 26,098. The other values result from common reasoning errors: 13,049 comes from someone who divided by twice the number of seats (counted elected members and substitutes); 24,011 comes from someone who deducted invalid votes from valid votes again; 130,492 comes from someone who divided by the number of parties instead of the number of seats. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para la Cámara de Diputados (circunscripción estatal) con 50 escaños, se contabilizaron 1.304.925 votos válidos y 104.394 votos nulos, y compitieron 10 partidos. Según el Código Electoral brasileño (art. 106), el cociente electoral es el número de votos válidos dividido por el número de escaños que se deben cubrir, descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad. ¿Cuál es el cociente electoral?",
+          "options": [
+            "24.011",
+            "26.098",
+            "130.492",
+            "13.049"
+          ],
+          "explanation": "Resolución: Art. 106: cociente electoral = votos válidos / escaños que se deben cubrir, descartando la fracción si es igual o inferior a la mitad y contando como uno si es superior: 1.304.925/50 = 26.098,5000 → 26.098. El valor correcto es 26.098. Los demás valores provienen de errores comunes de razonamiento: 13.049 resulta de quien dividió entre el doble de los escaños (contó titulares y suplentes); 24.011 resulta de quien descontó nuevamente los votos nulos de los votos válidos; 130.492 resulta de quien dividió entre el número de partidos en lugar del número de escaños. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "1c38682b-955e-5eb8-926c-2d49c014e251",
+      "source_hash": "2d274ac435688a9822cd435aa04e6f42",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_partidario",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em eleição proporcional para a Câmara dos Deputados (circunscrição estadual) com 50 vagas, foram apurados 2.048.254 votos válidos e 204.825 votos nulos. Um partido obteve 200.728 votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral calculado desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?",
+        "options": [
+          "5",
+          "6",
+          "4",
+          "3"
+        ],
+        "explanation": "Quociente eleitoral (art. 106): 2.048.254 votos válidos ÷ 50 vagas = 40.965,0800. A fração é igual ou inferior a meio e é desprezada, logo QE = 40.965. Os 204.825 votos nulos não entram no cálculo. Quociente partidário (art. 107): 200.728 votos sob a legenda ÷ 40.965 = 4,89998; desprezada a fração, o partido obtém 4 vagas pelo quociente partidário. As demais alternativas estão erradas: 3 resulta de quem subtraiu uma vaga do quociente partidário sem base legal; 6 resulta de quem dividiu por 80% do quociente eleitoral (a cláusula de 80% só vale para a disputa das sobras); 5 resulta de quem arredondou para cima o quociente partidário, quando a lei manda desprezar a fração."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for the Chamber of Deputies (state constituency) with 50 seats, 2,048,254 valid votes and 204,825 invalid votes were counted. One party received 200,728 votes under the same party label. Applying Articles 106 and 107 of the Brazilian Electoral Code (electoral quotient calculated by discarding fractions of one-half or less and counting fractions greater than one-half as one; party quotient calculated by discarding the fraction), how many seats does that party obtain under the party quotient?",
+          "options": [
+            "5",
+            "6",
+            "4",
+            "3"
+          ],
+          "explanation": "Electoral quotient (Article 106): 2,048,254 valid votes ÷ 50 seats = 40,965.0800. The fraction is one-half or less and is discarded, so EQ = 40,965. The 204,825 invalid votes are not included in the calculation. Party quotient (Article 107): 200,728 votes under the party label ÷ 40,965 = 4.89998; discarding the fraction, the party obtains 4 seats under the party quotient. The other options are incorrect: 3 comes from someone who subtracted one seat from the party quotient without legal basis; 6 comes from someone who divided by 80% of the electoral quotient (the 80% clause applies only to allocation of remaining seats); 5 comes from someone who rounded the party quotient up when the law requires discarding the fraction."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para la Cámara de Diputados (circunscripción estatal) con 50 escaños, se contabilizaron 2.048.254 votos válidos y 204.825 votos nulos. Un partido obtuvo 200.728 votos bajo la misma sigla. Aplicando los arts. 106 y 107 del Código Electoral brasileño (cociente electoral calculado descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad; cociente partidario con la fracción descartada), ¿cuántos escaños obtiene ese partido por el cociente partidario?",
+          "options": [
+            "5",
+            "6",
+            "4",
+            "3"
+          ],
+          "explanation": "Cociente electoral (art. 106): 2.048.254 votos válidos ÷ 50 escaños = 40.965,0800. La fracción es igual o inferior a la mitad y se descarta, por lo tanto CE = 40.965. Los 204.825 votos nulos no entran en el cálculo. Cociente partidario (art. 107): 200.728 votos bajo la sigla ÷ 40.965 = 4,89998; descartada la fracción, el partido obtiene 4 escaños por el cociente partidario. Las demás alternativas son incorrectas: 3 resulta de quien restó un escaño del cociente partidario sin fundamento legal; 6 resulta de quien dividió entre el 80% del cociente electoral (la cláusula del 80% solo se aplica a la distribución de escaños sobrantes); 5 resulta de quien redondeó hacia arriba el cociente partidario cuando la ley exige descartar la fracción."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "1d653a8a-d27f-f5f0-7009-dc101b909e76",
+      "source_hash": "8a811f03f90732b3d8c2c9c11b709808",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_eleitoral",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Câmara Municipal com 10 vagas, foram apurados 268.758 votos válidos e 26.876 votos nulos, e disputaram 4 partidos. Segundo o Código Eleitoral (art. 106), o quociente eleitoral é o número de votos válidos dividido pelo de lugares a preencher, desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio. Qual é o quociente eleitoral?",
+        "options": [
+          "29.563",
+          "13.438",
+          "26.876",
+          "24.433"
+        ],
+        "explanation": "O art. 106 manda dividir os votos válidos pelo número de lugares a preencher: 268.758 ÷ 10 = 26.875,8000. A fração é superior a meio e vale um, logo o quociente eleitoral é 26.876. O número de partidos e os votos nulos não entram na conta. As demais alternativas estão erradas: 29.563 resulta de quem incluiu os votos nulos no numerador (a lei usa os votos válidos); 13.438 resulta de quem dividiu pelo dobro das vagas (contou titulares e suplentes); 24.433 resulta de quem dividiu por vagas mais um."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a Municipal Council with 10 seats, 268,758 valid votes and 26,876 invalid votes were counted, and 4 parties competed. Under the Brazilian Electoral Code (Article 106), the electoral quotient is the number of valid votes divided by the number of seats to be filled, discarding fractions of one-half or less and counting fractions greater than one-half as one. What is the electoral quotient?",
+          "options": [
+            "29,563",
+            "13,438",
+            "26,876",
+            "24,433"
+          ],
+          "explanation": "Article 106 requires dividing valid votes by the number of seats to be filled: 268,758 ÷ 10 = 26,875.8000. The fraction is greater than one-half and counts as one, so the electoral quotient is 26,876. The number of parties and invalid votes are not included in the calculation. The other options are incorrect: 29,563 comes from someone who included invalid votes in the numerator (the law uses valid votes); 13,438 comes from someone who divided by twice the number of seats (counted elected members and substitutes); 24,433 comes from someone who divided by seats plus one."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para un Concejo Municipal con 10 escaños, se contabilizaron 268.758 votos válidos y 26.876 votos nulos, y compitieron 4 partidos. Según el Código Electoral brasileño (art. 106), el cociente electoral es el número de votos válidos dividido por el número de escaños que se deben cubrir, descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad. ¿Cuál es el cociente electoral?",
+          "options": [
+            "29.563",
+            "13.438",
+            "26.876",
+            "24.433"
+          ],
+          "explanation": "El art. 106 exige dividir los votos válidos entre el número de escaños que se deben cubrir: 268.758 ÷ 10 = 26.875,8000. La fracción es superior a la mitad y vale uno, por lo tanto el cociente electoral es 26.876. El número de partidos y los votos nulos no entran en el cálculo. Las demás alternativas son incorrectas: 29.563 resulta de quien incluyó los votos nulos en el numerador (la ley utiliza los votos válidos); 13.438 resulta de quien dividió entre el doble de los escaños (contó titulares y suplentes); 24.433 resulta de quien dividió entre los escaños más uno."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "1d9ed4ad-7c67-9822-2c1c-fbbc36e85236",
+      "source_hash": "e4848de4812561de7caa30796592f076",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_partidario",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em eleição proporcional para a Câmara dos Deputados (circunscrição estadual) com 39 vagas, foram apurados 1.818.274 votos válidos e 181.827 votos nulos. Um partido obteve 745.952 votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral calculado desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?",
+        "options": [
+          "15",
+          "16",
+          "20",
+          "14"
+        ],
+        "explanation": "Resolução: Art. 106: QE = 1.818.274/39 = 46.622,4103 → 46.622 (fração acima de meio vale um; igual ou inferior é desprezada). Art. 107: QP = 745.952/46.622 = 16,0000, desprezada a fração = 16. O valor correto é 16. Os demais valores vêm de erros comuns de raciocínio: 15 resulta de quem usou vagas − 1 no divisor do quociente eleitoral; 14 resulta de quem incluiu os votos nulos no cálculo do quociente eleitoral; 20 resulta de quem usou 80% do quociente eleitoral como divisor (condição de participação nas sobras). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for the Chamber of Deputies (state constituency) with 39 seats, 1,818,274 valid votes and 181,827 invalid votes were counted. One party received 745,952 votes under the same party label. Applying Articles 106 and 107 of the Brazilian Electoral Code (electoral quotient calculated by discarding fractions of one-half or less and counting fractions greater than one-half as one; party quotient calculated by discarding the fraction), how many seats does that party obtain under the party quotient?",
+          "options": [
+            "15",
+            "16",
+            "20",
+            "14"
+          ],
+          "explanation": "Solution: Article 106: EQ = 1,818,274/39 = 46,622.4103 → 46,622 (a fraction greater than one-half counts as one; one-half or less is discarded). Article 107: PQ = 745,952/46,622 = 16.0000, discarding the fraction = 16. The correct value is 16. The other values result from common reasoning errors: 15 comes from someone who used seats − 1 as the electoral quotient divisor; 14 comes from someone who included invalid votes in the calculation of the electoral quotient; 20 comes from someone who used 80% of the electoral quotient as the divisor (a condition for participating in remaining-seat allocation). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para la Cámara de Diputados (circunscripción estatal) con 39 escaños, se contabilizaron 1.818.274 votos válidos y 181.827 votos nulos. Un partido obtuvo 745.952 votos bajo la misma sigla. Aplicando los arts. 106 y 107 del Código Electoral brasileño (cociente electoral calculado descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad; cociente partidario con la fracción descartada), ¿cuántos escaños obtiene ese partido por el cociente partidario?",
+          "options": [
+            "15",
+            "16",
+            "20",
+            "14"
+          ],
+          "explanation": "Resolución: Art. 106: CE = 1.818.274/39 = 46.622,4103 → 46.622 (la fracción superior a la mitad vale uno; la igual o inferior se descarta). Art. 107: CP = 745.952/46.622 = 16,0000, descartada la fracción = 16. El valor correcto es 16. Los demás valores provienen de errores comunes de razonamiento: 15 resulta de quien usó los escaños − 1 como divisor del cociente electoral; 14 resulta de quien incluyó los votos nulos en el cálculo del cociente electoral; 20 resulta de quien usó el 80% del cociente electoral como divisor (condición de participación en la distribución de sobrantes). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "23ea7a23-ece9-f458-6ce7-f880a3028224",
+      "source_hash": "0b73b3302ae3f28726ec8166066d2bb5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_eleitoral",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em eleição proporcional para a Câmara dos Deputados (circunscrição estadual) com 39 vagas, foram apurados 1.649.836 votos válidos e 131.987 votos nulos, e disputaram 8 partidos. Segundo o Código Eleitoral (art. 106), o quociente eleitoral é o número de votos válidos dividido pelo de lugares a preencher, desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio. Qual é o quociente eleitoral?",
+        "options": [
+          "43.417",
+          "86.833",
+          "206.229",
+          "42.303"
+        ],
+        "explanation": "Resolução: Art. 106: quociente eleitoral = votos válidos / lugares a preencher, desprezada a fração se igual ou inferior a meio e equivalente a um se superior: 1.649.836/39 = 42.303,4872 → 42.303. O valor correto é 42.303. Os demais valores vêm de erros comuns de raciocínio: 43.417 resulta de quem dividiu por vagas − 1; 206.229 resulta de quem dividiu pelo número de partidos em vez do número de vagas; 86.833 resulta de quem dividiu pela metade das vagas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for the Chamber of Deputies (state constituency) with 39 seats, 1,649,836 valid votes and 131,987 invalid votes were counted, and 8 parties competed. Under the Brazilian Electoral Code (Article 106), the electoral quotient is the number of valid votes divided by the number of seats to be filled, discarding fractions of one-half or less and counting fractions greater than one-half as one. What is the electoral quotient?",
+          "options": [
+            "43,417",
+            "86,833",
+            "206,229",
+            "42,303"
+          ],
+          "explanation": "Solution: Article 106: electoral quotient = valid votes / seats to be filled, discarding the fraction if one-half or less and counting it as one if greater: 1,649,836/39 = 42,303.4872 → 42,303. The correct value is 42,303. The other values result from common reasoning errors: 43,417 comes from someone who divided by seats − 1; 206,229 comes from someone who divided by the number of parties instead of the number of seats; 86,833 comes from someone who divided by half the number of seats. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para la Cámara de Diputados (circunscripción estatal) con 39 escaños, se contabilizaron 1.649.836 votos válidos y 131.987 votos nulos, y compitieron 8 partidos. Según el Código Electoral brasileño (art. 106), el cociente electoral es el número de votos válidos dividido por el número de escaños que se deben cubrir, descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad. ¿Cuál es el cociente electoral?",
+          "options": [
+            "43.417",
+            "86.833",
+            "206.229",
+            "42.303"
+          ],
+          "explanation": "Resolución: Art. 106: cociente electoral = votos válidos / escaños que se deben cubrir, descartando la fracción si es igual o inferior a la mitad y contando como uno si es superior: 1.649.836/39 = 42.303,4872 → 42.303. El valor correcto es 42.303. Los demás valores provienen de errores comunes de razonamiento: 43.417 resulta de quien dividió entre los escaños − 1; 206.229 resulta de quien dividió entre el número de partidos en lugar del número de escaños; 86.833 resulta de quien dividió entre la mitad de los escaños. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "26afc431-7e53-5b9c-dcf0-c05b5983363b",
+      "source_hash": "edfd314e3b179473f67096d7b41b8d79",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_partidario",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Assembleia Legislativa com 49 vagas, foram apurados 1.976.762 votos válidos e 296.514 votos nulos. Um partido obteve 939.968 votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral calculado desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?",
+        "options": [
+          "23",
+          "22",
+          "20",
+          "29"
+        ],
+        "explanation": "Quociente eleitoral (art. 106): 1.976.762 votos válidos ÷ 49 vagas = 40.342,0816. A fração é igual ou inferior a meio e é desprezada, logo QE = 40.342. Os 296.514 votos nulos não entram no cálculo. Quociente partidário (art. 107): 939.968 votos sob a legenda ÷ 40.342 = 23,29998; desprezada a fração, o partido obtém 23 vagas pelo quociente partidário. As demais alternativas estão erradas: 29 resulta de quem dividiu por 80% do quociente eleitoral (a cláusula de 80% só vale para a disputa das sobras); 20 resulta de quem incluiu os votos nulos no cálculo do quociente eleitoral; 22 resulta de quem usou vagas menos um como divisor do quociente eleitoral."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a State Legislative Assembly with 49 seats, 1,976,762 valid votes and 296,514 invalid votes were counted. One party received 939,968 votes under the same party label. Applying Articles 106 and 107 of the Brazilian Electoral Code (electoral quotient calculated by discarding fractions of one-half or less and counting fractions greater than one-half as one; party quotient calculated by discarding the fraction), how many seats does that party obtain under the party quotient?",
+          "options": [
+            "23",
+            "22",
+            "20",
+            "29"
+          ],
+          "explanation": "Electoral quotient (Article 106): 1,976,762 valid votes ÷ 49 seats = 40,342.0816. The fraction is one-half or less and is discarded, so EQ = 40,342. The 296,514 invalid votes are not included in the calculation. Party quotient (Article 107): 939,968 votes under the party label ÷ 40,342 = 23.29998; discarding the fraction, the party obtains 23 seats under the party quotient. The other options are incorrect: 29 comes from someone who divided by 80% of the electoral quotient (the 80% clause applies only to allocation of remaining seats); 20 comes from someone who included invalid votes in the calculation of the electoral quotient; 22 comes from someone who used seats minus one as the divisor of the electoral quotient."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para una Asamblea Legislativa estatal con 49 escaños, se contabilizaron 1.976.762 votos válidos y 296.514 votos nulos. Un partido obtuvo 939.968 votos bajo la misma sigla. Aplicando los arts. 106 y 107 del Código Electoral brasileño (cociente electoral calculado descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad; cociente partidario con la fracción descartada), ¿cuántos escaños obtiene ese partido por el cociente partidario?",
+          "options": [
+            "23",
+            "22",
+            "20",
+            "29"
+          ],
+          "explanation": "Cociente electoral (art. 106): 1.976.762 votos válidos ÷ 49 escaños = 40.342,0816. La fracción es igual o inferior a la mitad y se descarta, por lo tanto CE = 40.342. Los 296.514 votos nulos no entran en el cálculo. Cociente partidario (art. 107): 939.968 votos bajo la sigla ÷ 40.342 = 23,29998; descartada la fracción, el partido obtiene 23 escaños por el cociente partidario. Las demás alternativas son incorrectas: 29 resulta de quien dividió entre el 80% del cociente electoral (la cláusula del 80% solo se aplica a la distribución de escaños sobrantes); 20 resulta de quien incluyó los votos nulos en el cálculo del cociente electoral; 22 resulta de quien usó los escaños menos uno como divisor del cociente electoral."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "321291ab-7dbe-b88a-ec78-e571bbbe0be2",
+      "source_hash": "ba10f10329bd74b1ded8b7a231238d8f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_eleitoral",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Assembleia Legislativa com 38 vagas, foram apurados 1.808.407 votos válidos e 90.420 votos nulos, e disputaram 5 partidos. Segundo o Código Eleitoral (art. 106), o quociente eleitoral é o número de votos válidos dividido pelo de lugares a preencher, desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio. Qual é o quociente eleitoral?",
+        "options": [
+          "95.179",
+          "46.369",
+          "48.876",
+          "47.590"
+        ],
+        "explanation": "Resolução: Art. 106: quociente eleitoral = votos válidos / lugares a preencher, desprezada a fração se igual ou inferior a meio e equivalente a um se superior: 1.808.407/38 = 47.589,6579 → 47.590. O valor correto é 47.590. Os demais valores vêm de erros comuns de raciocínio: 46.369 resulta de quem dividiu por vagas + 1; 48.876 resulta de quem dividiu por vagas − 1; 95.179 resulta de quem dividiu pela metade das vagas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a State Legislative Assembly with 38 seats, 1,808,407 valid votes and 90,420 invalid votes were counted, and 5 parties competed. Under the Brazilian Electoral Code (Article 106), the electoral quotient is the number of valid votes divided by the number of seats to be filled, discarding fractions of one-half or less and counting fractions greater than one-half as one. What is the electoral quotient?",
+          "options": [
+            "95,179",
+            "46,369",
+            "48,876",
+            "47,590"
+          ],
+          "explanation": "Solution: Article 106: electoral quotient = valid votes / seats to be filled, discarding the fraction if one-half or less and counting it as one if greater: 1,808,407/38 = 47,589.6579 → 47,590. The correct value is 47,590. The other values result from common reasoning errors: 46,369 comes from someone who divided by seats + 1; 48,876 comes from someone who divided by seats − 1; 95,179 comes from someone who divided by half the number of seats. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para una Asamblea Legislativa estatal con 38 escaños, se contabilizaron 1.808.407 votos válidos y 90.420 votos nulos, y compitieron 5 partidos. Según el Código Electoral brasileño (art. 106), el cociente electoral es el número de votos válidos dividido por el número de escaños que se deben cubrir, descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad. ¿Cuál es el cociente electoral?",
+          "options": [
+            "95.179",
+            "46.369",
+            "48.876",
+            "47.590"
+          ],
+          "explanation": "Resolución: Art. 106: cociente electoral = votos válidos / escaños que se deben cubrir, descartando la fracción si es igual o inferior a la mitad y contando como uno si es superior: 1.808.407/38 = 47.589,6579 → 47.590. El valor correcto es 47.590. Los demás valores provienen de errores comunes de razonamiento: 46.369 resulta de quien dividió entre los escaños + 1; 48.876 resulta de quien dividió entre los escaños − 1; 95.179 resulta de quien dividió entre la mitad de los escaños. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "441bba3c-7112-668f-9bbb-86b91e4766ea",
+      "source_hash": "ebce7f1f72a8f37f52a00294f15dafda",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_partidario",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em eleição proporcional para a Câmara dos Deputados (circunscrição estadual) com 59 vagas, foram apurados 2.634.679 votos válidos e 395.202 votos nulos. Um partido obteve 799.342 votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral calculado desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?",
+        "options": [
+          "22",
+          "15",
+          "17",
+          "16"
+        ],
+        "explanation": "Resolução: Art. 106: QE = 2.634.679/59 = 44.655,5763 → 44.656 (fração acima de meio vale um; igual ou inferior é desprezada). Art. 107: QP = 799.342/44.656 = 17,9000, desprezada a fração = 17. O valor correto é 17. Os demais valores vêm de erros comuns de raciocínio: 16 resulta de quem deixou uma vaga reservada às sobras antes de aplicar o quociente partidário; 15 resulta de quem incluiu os votos nulos no cálculo do quociente eleitoral; 22 resulta de quem usou 80% do quociente eleitoral como divisor (condição de participação nas sobras). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for the Chamber of Deputies (state constituency) with 59 seats, 2,634,679 valid votes and 395,202 invalid votes were counted. One party received 799,342 votes under the same party label. Applying Articles 106 and 107 of the Brazilian Electoral Code (electoral quotient calculated by discarding fractions of one-half or less and counting fractions greater than one-half as one; party quotient calculated by discarding the fraction), how many seats does that party obtain under the party quotient?",
+          "options": [
+            "22",
+            "15",
+            "17",
+            "16"
+          ],
+          "explanation": "Solution: Article 106: EQ = 2,634,679/59 = 44,655.5763 → 44,656 (a fraction greater than one-half counts as one; one-half or less is discarded). Article 107: PQ = 799,342/44,656 = 17.9000, discarding the fraction = 17. The correct value is 17. The other values result from common reasoning errors: 16 comes from someone who reserved one seat for remaining-seat allocation before applying the party quotient; 15 comes from someone who included invalid votes in the calculation of the electoral quotient; 22 comes from someone who used 80% of the electoral quotient as the divisor (a condition for participating in remaining-seat allocation). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para la Cámara de Diputados (circunscripción estatal) con 59 escaños, se contabilizaron 2.634.679 votos válidos y 395.202 votos nulos. Un partido obtuvo 799.342 votos bajo la misma sigla. Aplicando los arts. 106 y 107 del Código Electoral brasileño (cociente electoral calculado descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad; cociente partidario con la fracción descartada), ¿cuántos escaños obtiene ese partido por el cociente partidario?",
+          "options": [
+            "22",
+            "15",
+            "17",
+            "16"
+          ],
+          "explanation": "Resolución: Art. 106: CE = 2.634.679/59 = 44.655,5763 → 44.656 (la fracción superior a la mitad vale uno; la igual o inferior se descarta). Art. 107: CP = 799.342/44.656 = 17,9000, descartada la fracción = 17. El valor correcto es 17. Los demás valores provienen de errores comunes de razonamiento: 16 resulta de quien reservó un escaño para la distribución de sobrantes antes de aplicar el cociente partidario; 15 resulta de quien incluyó los votos nulos en el cálculo del cociente electoral; 22 resulta de quien usó el 80% del cociente electoral como divisor (condición de participación en la distribución de sobrantes). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "519fba73-187f-64b5-d7f5-a8362e8b2203",
+      "source_hash": "43d07a58c6cd11acfa79bc9541a67db5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_eleitoral",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Assembleia Legislativa com 28 vagas, foram apurados 1.050.462 votos válidos e 105.046 votos nulos, e disputaram 8 partidos. Segundo o Código Eleitoral (art. 106), o quociente eleitoral é o número de votos válidos dividido pelo de lugares a preencher, desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio. Qual é o quociente eleitoral?",
+        "options": [
+          "37.516",
+          "29.179",
+          "41.268",
+          "38.906"
+        ],
+        "explanation": "Resolução: Art. 106: quociente eleitoral = votos válidos / lugares a preencher, desprezada a fração se igual ou inferior a meio e equivalente a um se superior: 1.050.462/28 = 37.516,5000 → 37.516. O valor correto é 37.516. Os demais valores vêm de erros comuns de raciocínio: 29.179 resulta de quem somou o número de partidos às vagas no divisor; 41.268 resulta de quem incluiu os votos nulos no numerador (a lei usa os votos válidos); 38.906 resulta de quem dividiu por vagas − 1. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a State Legislative Assembly with 28 seats, 1,050,462 valid votes and 105,046 invalid votes were counted, and 8 parties competed. Under the Brazilian Electoral Code (Article 106), the electoral quotient is the number of valid votes divided by the number of seats to be filled, discarding fractions of one-half or less and counting fractions greater than one-half as one. What is the electoral quotient?",
+          "options": [
+            "37,516",
+            "29,179",
+            "41,268",
+            "38,906"
+          ],
+          "explanation": "Solution: Article 106: electoral quotient = valid votes / seats to be filled, discarding the fraction if one-half or less and counting it as one if greater: 1,050,462/28 = 37,516.5000 → 37,516. The correct value is 37,516. The other values result from common reasoning errors: 29,179 comes from someone who added the number of parties to the seats in the divisor; 41,268 comes from someone who included invalid votes in the numerator (the law uses valid votes); 38,906 comes from someone who divided by seats − 1. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para una Asamblea Legislativa estatal con 28 escaños, se contabilizaron 1.050.462 votos válidos y 105.046 votos nulos, y compitieron 8 partidos. Según el Código Electoral brasileño (art. 106), el cociente electoral es el número de votos válidos dividido por el número de escaños que se deben cubrir, descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad. ¿Cuál es el cociente electoral?",
+          "options": [
+            "37.516",
+            "29.179",
+            "41.268",
+            "38.906"
+          ],
+          "explanation": "Resolución: Art. 106: cociente electoral = votos válidos / escaños que se deben cubrir, descartando la fracción si es igual o inferior a la mitad y contando como uno si es superior: 1.050.462/28 = 37.516,5000 → 37.516. El valor correcto es 37.516. Los demás valores provienen de errores comunes de razonamiento: 29.179 resulta de quien sumó el número de partidos a los escaños en el divisor; 41.268 resulta de quien incluyó los votos nulos en el numerador (la ley utiliza los votos válidos); 38.906 resulta de quien dividió entre los escaños − 1. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "51eb7c4b-6133-e348-bf92-54b35e1ebebc",
+      "source_hash": "eddfca74c9de61c0e4324625be34463b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_partidario",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em eleição proporcional para a Câmara dos Deputados (circunscrição estadual) com 68 vagas, foram apurados 3.813.996 votos válidos e 305.120 votos nulos. Um partido obteve 1.060.063 votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral calculado desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?",
+        "options": [
+          "17",
+          "19",
+          "18",
+          "23"
+        ],
+        "explanation": "Resolução: Art. 106: QE = 3.813.996/68 = 56.088,1765 → 56.088 (fração acima de meio vale um; igual ou inferior é desprezada). Art. 107: QP = 1.060.063/56.088 = 18,9000, desprezada a fração = 18. O valor correto é 18. Os demais valores vêm de erros comuns de raciocínio: 17 resulta de quem incluiu os votos nulos no cálculo do quociente eleitoral; 23 resulta de quem usou 80% do quociente eleitoral como divisor (condição de participação nas sobras); 19 resulta de quem arredondou o quociente partidário sempre para cima. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for the Chamber of Deputies (state constituency) with 68 seats, 3,813,996 valid votes and 305,120 invalid votes were counted. One party received 1,060,063 votes under the same party label. Applying Articles 106 and 107 of the Brazilian Electoral Code (electoral quotient calculated by discarding fractions of one-half or less and counting fractions greater than one-half as one; party quotient calculated by discarding the fraction), how many seats does that party obtain under the party quotient?",
+          "options": [
+            "17",
+            "19",
+            "18",
+            "23"
+          ],
+          "explanation": "Solution: Article 106: EQ = 3,813,996/68 = 56,088.1765 → 56,088 (a fraction greater than one-half counts as one; one-half or less is discarded). Article 107: PQ = 1,060,063/56,088 = 18.9000, discarding the fraction = 18. The correct value is 18. The other values result from common reasoning errors: 17 comes from someone who included invalid votes in the calculation of the electoral quotient; 23 comes from someone who used 80% of the electoral quotient as the divisor (a condition for participating in remaining-seat allocation); 19 comes from someone who always rounded the party quotient up. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para la Cámara de Diputados (circunscripción estatal) con 68 escaños, se contabilizaron 3.813.996 votos válidos y 305.120 votos nulos. Un partido obtuvo 1.060.063 votos bajo la misma sigla. Aplicando los arts. 106 y 107 del Código Electoral brasileño (cociente electoral calculado descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad; cociente partidario con la fracción descartada), ¿cuántos escaños obtiene ese partido por el cociente partidario?",
+          "options": [
+            "17",
+            "19",
+            "18",
+            "23"
+          ],
+          "explanation": "Resolución: Art. 106: CE = 3.813.996/68 = 56.088,1765 → 56.088 (la fracción superior a la mitad vale uno; la igual o inferior se descarta). Art. 107: CP = 1.060.063/56.088 = 18,9000, descartada la fracción = 18. El valor correcto es 18. Los demás valores provienen de errores comunes de razonamiento: 17 resulta de quien incluyó los votos nulos en el cálculo del cociente electoral; 23 resulta de quien usó el 80% del cociente electoral como divisor (condición de participación en la distribución de sobrantes); 19 resulta de quien redondeó siempre hacia arriba el cociente partidario. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "60e436f9-8bda-877f-c920-1eadd564ad3e",
+      "source_hash": "e3b7e2071bf4d7aecd4a90aa54daa8cc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_partidario",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Câmara Municipal com 22 vagas, foram apurados 835.949 votos válidos e 167.190 votos nulos. Um partido obteve 300.184 votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral calculado desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?",
+        "options": [
+          "8",
+          "9",
+          "6",
+          "7"
+        ],
+        "explanation": "Quociente eleitoral (art. 106): 835.949 votos válidos ÷ 22 vagas = 37.997,6818. A fração é superior a meio e vale um, logo QE = 37.998. Os 167.190 votos nulos não entram no cálculo. Quociente partidário (art. 107): 300.184 votos sob a legenda ÷ 37.998 = 7,89999; desprezada a fração, o partido obtém 7 vagas pelo quociente partidário. As demais alternativas estão erradas: 8 resulta de quem usou vagas mais um como divisor do quociente eleitoral; 9 resulta de quem dividiu por 80% do quociente eleitoral (a cláusula de 80% só vale para a disputa das sobras); 6 resulta de quem incluiu os votos nulos no cálculo do quociente eleitoral."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a Municipal Council with 22 seats, 835,949 valid votes and 167,190 invalid votes were counted. One party received 300,184 votes under the same party label. Applying Articles 106 and 107 of the Brazilian Electoral Code (electoral quotient calculated by discarding fractions of one-half or less and counting fractions greater than one-half as one; party quotient calculated by discarding the fraction), how many seats does that party obtain under the party quotient?",
+          "options": [
+            "8",
+            "9",
+            "6",
+            "7"
+          ],
+          "explanation": "Electoral quotient (Article 106): 835,949 valid votes ÷ 22 seats = 37,997.6818. The fraction is greater than one-half and counts as one, so EQ = 37,998. The 167,190 invalid votes are not included in the calculation. Party quotient (Article 107): 300,184 votes under the party label ÷ 37,998 = 7.89999; discarding the fraction, the party obtains 7 seats under the party quotient. The other options are incorrect: 8 comes from someone who used seats plus one as the divisor of the electoral quotient; 9 comes from someone who divided by 80% of the electoral quotient (the 80% clause applies only to allocation of remaining seats); 6 comes from someone who included invalid votes in the calculation of the electoral quotient."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para un Concejo Municipal con 22 escaños, se contabilizaron 835.949 votos válidos y 167.190 votos nulos. Un partido obtuvo 300.184 votos bajo la misma sigla. Aplicando los arts. 106 y 107 del Código Electoral brasileño (cociente electoral calculado descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad; cociente partidario con la fracción descartada), ¿cuántos escaños obtiene ese partido por el cociente partidario?",
+          "options": [
+            "8",
+            "9",
+            "6",
+            "7"
+          ],
+          "explanation": "Cociente electoral (art. 106): 835.949 votos válidos ÷ 22 escaños = 37.997,6818. La fracción es superior a la mitad y vale uno, por lo tanto CE = 37.998. Los 167.190 votos nulos no entran en el cálculo. Cociente partidario (art. 107): 300.184 votos bajo la sigla ÷ 37.998 = 7,89999; descartada la fracción, el partido obtiene 7 escaños por el cociente partidario. Las demás alternativas son incorrectas: 8 resulta de quien usó los escaños más uno como divisor del cociente electoral; 9 resulta de quien dividió entre el 80% del cociente electoral (la cláusula del 80% solo se aplica a la distribución de escaños sobrantes); 6 resulta de quien incluyó los votos nulos en el cálculo del cociente electoral."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "6788d51e-e3f1-9dc9-3c8e-a24f05908b3a",
+      "source_hash": "1794ffb6b05f9fba59b2c2466c3513d0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_eleitoral",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Assembleia Legislativa com 35 vagas, foram apurados 816.112 votos válidos e 122.417 votos nulos, e disputaram 11 partidos. Segundo o Código Eleitoral (art. 106), o quociente eleitoral é o número de votos válidos dividido pelo de lugares a preencher, desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio. Qual é o quociente eleitoral?",
+        "options": [
+          "22.670",
+          "23.317",
+          "26.815",
+          "17.742"
+        ],
+        "explanation": "Resolução: Art. 106: quociente eleitoral = votos válidos / lugares a preencher, desprezada a fração se igual ou inferior a meio e equivalente a um se superior: 816.112/35 = 23.317,4857 → 23.317. O valor correto é 23.317. Os demais valores vêm de erros comuns de raciocínio: 17.742 resulta de quem somou o número de partidos às vagas no divisor; 22.670 resulta de quem dividiu por vagas + 1; 26.815 resulta de quem incluiu os votos nulos no numerador (a lei usa os votos válidos). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a State Legislative Assembly with 35 seats, 816,112 valid votes and 122,417 invalid votes were counted, and 11 parties competed. Under the Brazilian Electoral Code (Article 106), the electoral quotient is the number of valid votes divided by the number of seats to be filled, discarding fractions of one-half or less and counting fractions greater than one-half as one. What is the electoral quotient?",
+          "options": [
+            "22,670",
+            "23,317",
+            "26,815",
+            "17,742"
+          ],
+          "explanation": "Solution: Article 106: electoral quotient = valid votes / seats to be filled, discarding the fraction if one-half or less and counting it as one if greater: 816,112/35 = 23,317.4857 → 23,317. The correct value is 23,317. The other values result from common reasoning errors: 17,742 comes from someone who added the number of parties to the seats in the divisor; 22,670 comes from someone who divided by seats + 1; 26,815 comes from someone who included invalid votes in the numerator (the law uses valid votes). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para una Asamblea Legislativa estatal con 35 escaños, se contabilizaron 816.112 votos válidos y 122.417 votos nulos, y compitieron 11 partidos. Según el Código Electoral brasileño (art. 106), el cociente electoral es el número de votos válidos dividido por el número de escaños que se deben cubrir, descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad. ¿Cuál es el cociente electoral?",
+          "options": [
+            "22.670",
+            "23.317",
+            "26.815",
+            "17.742"
+          ],
+          "explanation": "Resolución: Art. 106: cociente electoral = votos válidos / escaños que se deben cubrir, descartando la fracción si es igual o inferior a la mitad y contando como uno si es superior: 816.112/35 = 23.317,4857 → 23.317. El valor correcto es 23.317. Los demás valores provienen de errores comunes de razonamiento: 17.742 resulta de quien sumó el número de partidos a los escaños en el divisor; 22.670 resulta de quien dividió entre los escaños + 1; 26.815 resulta de quien incluyó los votos nulos en el numerador (la ley utiliza los votos válidos). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "69c6dbcb-3504-c95d-f05b-67a900365227",
+      "source_hash": "d0fb021b79f0beab014a7d13a3914334",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_eleitoral",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Assembleia Legislativa com 63 vagas, foram apurados 3.584.803 votos válidos e 537.720 votos nulos, e disputaram 6 partidos. Segundo o Código Eleitoral (art. 106), o quociente eleitoral é o número de votos válidos dividido pelo de lugares a preencher, desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio. Qual é o quociente eleitoral?",
+        "options": [
+          "28.451",
+          "51.954",
+          "597.467",
+          "56.902"
+        ],
+        "explanation": "Resolução: Art. 106: quociente eleitoral = votos válidos / lugares a preencher, desprezada a fração se igual ou inferior a meio e equivalente a um se superior: 3.584.803/63 = 56.901,6349 → 56.902. O valor correto é 56.902. Os demais valores vêm de erros comuns de raciocínio: 51.954 resulta de quem somou o número de partidos às vagas no divisor; 28.451 resulta de quem dividiu pelo dobro das vagas (contou titulares e suplentes); 597.467 resulta de quem dividiu pelo número de partidos em vez do número de vagas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a State Legislative Assembly with 63 seats, 3,584,803 valid votes and 537,720 invalid votes were counted, and 6 parties competed. Under the Brazilian Electoral Code (Article 106), the electoral quotient is the number of valid votes divided by the number of seats to be filled, discarding fractions of one-half or less and counting fractions greater than one-half as one. What is the electoral quotient?",
+          "options": [
+            "28,451",
+            "51,954",
+            "597,467",
+            "56,902"
+          ],
+          "explanation": "Solution: Article 106: electoral quotient = valid votes / seats to be filled, discarding the fraction if one-half or less and counting it as one if greater: 3,584,803/63 = 56,901.6349 → 56,902. The correct value is 56,902. The other values result from common reasoning errors: 51,954 comes from someone who added the number of parties to the seats in the divisor; 28,451 comes from someone who divided by twice the number of seats (counted elected members and substitutes); 597,467 comes from someone who divided by the number of parties instead of the number of seats. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para una Asamblea Legislativa estatal con 63 escaños, se contabilizaron 3.584.803 votos válidos y 537.720 votos nulos, y compitieron 6 partidos. Según el Código Electoral brasileño (art. 106), el cociente electoral es el número de votos válidos dividido por el número de escaños que se deben cubrir, descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad. ¿Cuál es el cociente electoral?",
+          "options": [
+            "28.451",
+            "51.954",
+            "597.467",
+            "56.902"
+          ],
+          "explanation": "Resolución: Art. 106: cociente electoral = votos válidos / escaños que se deben cubrir, descartando la fracción si es igual o inferior a la mitad y contando como uno si es superior: 3.584.803/63 = 56.901,6349 → 56.902. El valor correcto es 56.902. Los demás valores provienen de errores comunes de razonamiento: 51.954 resulta de quien sumó el número de partidos a los escaños en el divisor; 28.451 resulta de quien dividió entre el doble de los escaños (contó titulares y suplentes); 597.467 resulta de quien dividió entre el número de partidos en lugar del número de escaños. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "77617f8e-7057-83e3-986a-23c65ba8026f",
+      "source_hash": "6b7866e5f778e737bbe3bd9cd729e2ef",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_eleitoral",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Câmara Municipal com 9 vagas, foram apurados 237.821 votos válidos e 11.891 votos nulos, e disputaram 6 partidos. Segundo o Código Eleitoral (art. 106), o quociente eleitoral é o número de votos válidos dividido pelo de lugares a preencher, desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio. Qual é o quociente eleitoral?",
+        "options": [
+          "23.782",
+          "26.425",
+          "13.212",
+          "25.103"
+        ],
+        "explanation": "Resolução: Art. 106: quociente eleitoral = votos válidos / lugares a preencher, desprezada a fração se igual ou inferior a meio e equivalente a um se superior: 237.821/9 = 26.424,5556 → 26.425. O valor correto é 26.425. Os demais valores vêm de erros comuns de raciocínio: 25.103 resulta de quem descontou novamente os votos nulos dos votos válidos; 23.782 resulta de quem dividiu por vagas + 1; 13.212 resulta de quem dividiu pelo dobro das vagas (contou titulares e suplentes). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a Municipal Council with 9 seats, 237,821 valid votes and 11,891 invalid votes were counted, and 6 parties competed. Under the Brazilian Electoral Code (Article 106), the electoral quotient is the number of valid votes divided by the number of seats to be filled, discarding fractions of one-half or less and counting fractions greater than one-half as one. What is the electoral quotient?",
+          "options": [
+            "23,782",
+            "26,425",
+            "13,212",
+            "25,103"
+          ],
+          "explanation": "Solution: Article 106: electoral quotient = valid votes / seats to be filled, discarding the fraction if one-half or less and counting it as one if greater: 237,821/9 = 26,424.5556 → 26,425. The correct value is 26,425. The other values result from common reasoning errors: 25,103 comes from someone who deducted invalid votes from valid votes again; 23,782 comes from someone who divided by seats + 1; 13,212 comes from someone who divided by twice the number of seats (counted elected members and substitutes). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para un Concejo Municipal con 9 escaños, se contabilizaron 237.821 votos válidos y 11.891 votos nulos, y compitieron 6 partidos. Según el Código Electoral brasileño (art. 106), el cociente electoral es el número de votos válidos dividido por el número de escaños que se deben cubrir, descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad. ¿Cuál es el cociente electoral?",
+          "options": [
+            "23.782",
+            "26.425",
+            "13.212",
+            "25.103"
+          ],
+          "explanation": "Resolución: Art. 106: cociente electoral = votos válidos / escaños que se deben cubrir, descartando la fracción si es igual o inferior a la mitad y contando como uno si es superior: 237.821/9 = 26.424,5556 → 26.425. El valor correcto es 26.425. Los demás valores provienen de errores comunes de razonamiento: 25.103 resulta de quien descontó nuevamente los votos nulos de los votos válidos; 23.782 resulta de quien dividió entre los escaños + 1; 13.212 resulta de quien dividió entre el doble de los escaños (contó titulares y suplentes). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "821e873e-f791-0abb-42d7-1e482e365849",
+      "source_hash": "b79ba4ec4bfad75a13a09cc7469c5351",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_partidario",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Assembleia Legislativa com 41 vagas, foram apurados 1.284.010 votos válidos e 102.721 votos nulos. Um partido obteve 466.623 votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral calculado desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?",
+        "options": [
+          "13",
+          "15",
+          "18",
+          "14"
+        ],
+        "explanation": "Quociente eleitoral (art. 106): 1.284.010 votos válidos ÷ 41 vagas = 31.317,3170. A fração é igual ou inferior a meio e é desprezada, logo QE = 31.317. Os 102.721 votos nulos não entram no cálculo. Quociente partidário (art. 107): 466.623 votos sob a legenda ÷ 31.317 = 14,89999; desprezada a fração, o partido obtém 14 vagas pelo quociente partidário. As demais alternativas estão erradas: 13 resulta de quem incluiu os votos nulos no cálculo do quociente eleitoral; 15 resulta de quem usou vagas mais um como divisor do quociente eleitoral; 18 resulta de quem dividiu por 80% do quociente eleitoral (a cláusula de 80% só vale para a disputa das sobras)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a State Legislative Assembly with 41 seats, 1,284,010 valid votes and 102,721 invalid votes were counted. One party received 466,623 votes under the same party label. Applying Articles 106 and 107 of the Brazilian Electoral Code (electoral quotient calculated by discarding fractions of one-half or less and counting fractions greater than one-half as one; party quotient calculated by discarding the fraction), how many seats does that party obtain under the party quotient?",
+          "options": [
+            "13",
+            "15",
+            "18",
+            "14"
+          ],
+          "explanation": "Electoral quotient (Article 106): 1,284,010 valid votes ÷ 41 seats = 31,317.3170. The fraction is one-half or less and is discarded, so EQ = 31,317. The 102,721 invalid votes are not included in the calculation. Party quotient (Article 107): 466,623 votes under the party label ÷ 31,317 = 14.89999; discarding the fraction, the party obtains 14 seats under the party quotient. The other options are incorrect: 13 comes from someone who included invalid votes in the calculation of the electoral quotient; 15 comes from someone who used seats plus one as the divisor of the electoral quotient; 18 comes from someone who divided by 80% of the electoral quotient (the 80% clause applies only to allocation of remaining seats)."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para una Asamblea Legislativa estatal con 41 escaños, se contabilizaron 1.284.010 votos válidos y 102.721 votos nulos. Un partido obtuvo 466.623 votos bajo la misma sigla. Aplicando los arts. 106 y 107 del Código Electoral brasileño (cociente electoral calculado descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad; cociente partidario con la fracción descartada), ¿cuántos escaños obtiene ese partido por el cociente partidario?",
+          "options": [
+            "13",
+            "15",
+            "18",
+            "14"
+          ],
+          "explanation": "Cociente electoral (art. 106): 1.284.010 votos válidos ÷ 41 escaños = 31.317,3170. La fracción es igual o inferior a la mitad y se descarta, por lo tanto CE = 31.317. Los 102.721 votos nulos no entran en el cálculo. Cociente partidario (art. 107): 466.623 votos bajo la sigla ÷ 31.317 = 14,89999; descartada la fracción, el partido obtiene 14 escaños por el cociente partidario. Las demás alternativas son incorrectas: 13 resulta de quien incluyó los votos nulos en el cálculo del cociente electoral; 15 resulta de quien usó los escaños más uno como divisor del cociente electoral; 18 resulta de quien dividió entre el 80% del cociente electoral (la cláusula del 80% solo se aplica a la distribución de escaños sobrantes)."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "8a9e6f42-aeec-c852-268e-fdc118354a57",
+      "source_hash": "4a23ffa18a2a89ffc19bc00e8e3c001c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_partidario",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Câmara Municipal com 32 vagas, foram apurados 1.330.841 votos válidos e 199.626 votos nulos. Um partido obteve 374.301 votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral calculado desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "11"
+        ],
+        "explanation": "Resolução: Art. 106: QE = 1.330.841/32 = 41.588,7812 → 41.589 (fração acima de meio vale um; igual ou inferior é desprezada). Art. 107: QP = 374.301/41.589 = 9,0000, desprezada a fração = 9. O valor correto é 9. Os demais valores vêm de erros comuns de raciocínio: 7 resulta de quem incluiu os votos nulos no cálculo do quociente eleitoral; 8 resulta de quem usou vagas − 1 no divisor do quociente eleitoral; 11 resulta de quem usou 80% do quociente eleitoral como divisor (condição de participação nas sobras). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a Municipal Council with 32 seats, 1,330,841 valid votes and 199,626 invalid votes were counted. One party received 374,301 votes under the same party label. Applying Articles 106 and 107 of the Brazilian Electoral Code (electoral quotient calculated by discarding fractions of one-half or less and counting fractions greater than one-half as one; party quotient calculated by discarding the fraction), how many seats does that party obtain under the party quotient?",
+          "options": [
+            "7",
+            "8",
+            "9",
+            "11"
+          ],
+          "explanation": "Solution: Article 106: EQ = 1,330,841/32 = 41,588.7812 → 41,589 (a fraction greater than one-half counts as one; one-half or less is discarded). Article 107: PQ = 374,301/41,589 = 9.0000, discarding the fraction = 9. The correct value is 9. The other values result from common reasoning errors: 7 comes from someone who included invalid votes in the calculation of the electoral quotient; 8 comes from someone who used seats − 1 as the electoral quotient divisor; 11 comes from someone who used 80% of the electoral quotient as the divisor (a condition for participating in remaining-seat allocation). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para un Concejo Municipal con 32 escaños, se contabilizaron 1.330.841 votos válidos y 199.626 votos nulos. Un partido obtuvo 374.301 votos bajo la misma sigla. Aplicando los arts. 106 y 107 del Código Electoral brasileño (cociente electoral calculado descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad; cociente partidario con la fracción descartada), ¿cuántos escaños obtiene ese partido por el cociente partidario?",
+          "options": [
+            "7",
+            "8",
+            "9",
+            "11"
+          ],
+          "explanation": "Resolución: Art. 106: CE = 1.330.841/32 = 41.588,7812 → 41.589 (la fracción superior a la mitad vale uno; la igual o inferior se descarta). Art. 107: CP = 374.301/41.589 = 9,0000, descartada la fracción = 9. El valor correcto es 9. Los demás valores provienen de errores comunes de razonamiento: 7 resulta de quien incluyó los votos nulos en el cálculo del cociente electoral; 8 resulta de quien usó los escaños − 1 como divisor del cociente electoral; 11 resulta de quien usó el 80% del cociente electoral como divisor (condición de participación en la distribución de sobrantes). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "8ed195cc-9c6c-dc99-0443-6173d8ac72ff",
+      "source_hash": "4d8306a41f9a17c92df71e6cc3b21b18",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_eleitoral",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em eleição proporcional para a Câmara dos Deputados (circunscrição estadual) com 59 vagas, foram apurados 878.627 votos válidos e 43.931 votos nulos, e disputaram 5 partidos. Segundo o Código Eleitoral (art. 106), o quociente eleitoral é o número de votos válidos dividido pelo de lugares a preencher, desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio. Qual é o quociente eleitoral?",
+        "options": [
+          "14.147",
+          "14.892",
+          "13.729",
+          "30.297"
+        ],
+        "explanation": "Resolução: Art. 106: quociente eleitoral = votos válidos / lugares a preencher, desprezada a fração se igual ou inferior a meio e equivalente a um se superior: 878.627/59 = 14.891,9831 → 14.892. O valor correto é 14.892. Os demais valores vêm de erros comuns de raciocínio: 14.147 resulta de quem descontou novamente os votos nulos dos votos válidos; 13.729 resulta de quem somou o número de partidos às vagas no divisor; 30.297 resulta de quem dividiu pela metade das vagas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for the Chamber of Deputies (state constituency) with 59 seats, 878,627 valid votes and 43,931 invalid votes were counted, and 5 parties competed. Under the Brazilian Electoral Code (Article 106), the electoral quotient is the number of valid votes divided by the number of seats to be filled, discarding fractions of one-half or less and counting fractions greater than one-half as one. What is the electoral quotient?",
+          "options": [
+            "14,147",
+            "14,892",
+            "13,729",
+            "30,297"
+          ],
+          "explanation": "Solution: Article 106: electoral quotient = valid votes / seats to be filled, discarding the fraction if one-half or less and counting it as one if greater: 878,627/59 = 14,891.9831 → 14,892. The correct value is 14,892. The other values result from common reasoning errors: 14,147 comes from someone who deducted invalid votes from valid votes again; 13,729 comes from someone who added the number of parties to the seats in the divisor; 30,297 comes from someone who divided by half the number of seats. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para la Cámara de Diputados (circunscripción estatal) con 59 escaños, se contabilizaron 878.627 votos válidos y 43.931 votos nulos, y compitieron 5 partidos. Según el Código Electoral brasileño (art. 106), el cociente electoral es el número de votos válidos dividido por el número de escaños que se deben cubrir, descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad. ¿Cuál es el cociente electoral?",
+          "options": [
+            "14.147",
+            "14.892",
+            "13.729",
+            "30.297"
+          ],
+          "explanation": "Resolución: Art. 106: cociente electoral = votos válidos / escaños que se deben cubrir, descartando la fracción si es igual o inferior a la mitad y contando como uno si es superior: 878.627/59 = 14.891,9831 → 14.892. El valor correcto es 14.892. Los demás valores provienen de errores comunes de razonamiento: 14.147 resulta de quien descontó nuevamente los votos nulos de los votos válidos; 13.729 resulta de quien sumó el número de partidos a los escaños en el divisor; 30.297 resulta de quien dividió entre la mitad de los escaños. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "8f9dcf66-44f7-fed6-578b-22f43f405674",
+      "source_hash": "e28dbe029c9bc9380038fc82f99871e9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_partidario",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Câmara Municipal com 35 vagas, foram apurados 988.016 votos válidos e 79.041 votos nulos. Um partido obteve 392.383 votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral calculado desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?",
+        "options": [
+          "17",
+          "13",
+          "12",
+          "14"
+        ],
+        "explanation": "Quociente eleitoral (art. 106): 988.016 votos válidos ÷ 35 vagas = 28.229,0285. A fração é igual ou inferior a meio e é desprezada, logo QE = 28.229. Os 79.041 votos nulos não entram no cálculo. Quociente partidário (art. 107): 392.383 votos sob a legenda ÷ 28.229 = 13,89999; desprezada a fração, o partido obtém 13 vagas pelo quociente partidário. As demais alternativas estão erradas: 14 resulta de quem usou vagas mais um como divisor do quociente eleitoral; 17 resulta de quem dividiu por 80% do quociente eleitoral (a cláusula de 80% só vale para a disputa das sobras); 12 resulta de quem incluiu os votos nulos no cálculo do quociente eleitoral."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a Municipal Council with 35 seats, 988,016 valid votes and 79,041 invalid votes were counted. One party received 392,383 votes under the same party label. Applying Articles 106 and 107 of the Brazilian Electoral Code (electoral quotient calculated by discarding fractions of one-half or less and counting fractions greater than one-half as one; party quotient calculated by discarding the fraction), how many seats does that party obtain under the party quotient?",
+          "options": [
+            "17",
+            "13",
+            "12",
+            "14"
+          ],
+          "explanation": "Electoral quotient (Article 106): 988,016 valid votes ÷ 35 seats = 28,229.0285. The fraction is one-half or less and is discarded, so EQ = 28,229. The 79,041 invalid votes are not included in the calculation. Party quotient (Article 107): 392,383 votes under the party label ÷ 28,229 = 13.89999; discarding the fraction, the party obtains 13 seats under the party quotient. The other options are incorrect: 14 comes from someone who used seats plus one as the divisor of the electoral quotient; 17 comes from someone who divided by 80% of the electoral quotient (the 80% clause applies only to allocation of remaining seats); 12 comes from someone who included invalid votes in the calculation of the electoral quotient."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para un Concejo Municipal con 35 escaños, se contabilizaron 988.016 votos válidos y 79.041 votos nulos. Un partido obtuvo 392.383 votos bajo la misma sigla. Aplicando los arts. 106 y 107 del Código Electoral brasileño (cociente electoral calculado descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad; cociente partidario con la fracción descartada), ¿cuántos escaños obtiene ese partido por el cociente partidario?",
+          "options": [
+            "17",
+            "13",
+            "12",
+            "14"
+          ],
+          "explanation": "Cociente electoral (art. 106): 988.016 votos válidos ÷ 35 escaños = 28.229,0285. La fracción es igual o inferior a la mitad y se descarta, por lo tanto CE = 28.229. Los 79.041 votos nulos no entran en el cálculo. Cociente partidario (art. 107): 392.383 votos bajo la sigla ÷ 28.229 = 13,89999; descartada la fracción, el partido obtiene 13 escaños por el cociente partidario. Las demás alternativas son incorrectas: 14 resulta de quien usó los escaños más uno como divisor del cociente electoral; 17 resulta de quien dividió entre el 80% del cociente electoral (la cláusula del 80% solo se aplica a la distribución de escaños sobrantes); 12 resulta de quien incluyó los votos nulos en el cálculo del cociente electoral."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "91fc0a5d-714f-aacf-35d3-68e706975f27",
+      "source_hash": "ee7af73bcd893dc185437a503dfd9b45",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_partidario",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Câmara Municipal com 37 vagas, foram apurados 939.538 votos válidos e 93.954 votos nulos. Um partido obteve 218.379 votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral calculado desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?",
+        "options": [
+          "8",
+          "10",
+          "9",
+          "7"
+        ],
+        "explanation": "Quociente eleitoral (art. 106): 939.538 votos válidos ÷ 37 vagas = 25.392,9189. A fração é superior a meio e vale um, logo QE = 25.393. Os 93.954 votos nulos não entram no cálculo. Quociente partidário (art. 107): 218.379 votos sob a legenda ÷ 25.393 = 8,59996; desprezada a fração, o partido obtém 8 vagas pelo quociente partidário. As demais alternativas estão erradas: 7 resulta de quem incluiu os votos nulos no cálculo do quociente eleitoral; 10 resulta de quem dividiu por 80% do quociente eleitoral (a cláusula de 80% só vale para a disputa das sobras); 9 resulta de quem arredondou para cima o quociente partidário, quando a lei manda desprezar a fração."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a Municipal Council with 37 seats, 939,538 valid votes and 93,954 invalid votes were counted. One party received 218,379 votes under the same party label. Applying Articles 106 and 107 of the Brazilian Electoral Code (electoral quotient calculated by discarding fractions of one-half or less and counting fractions greater than one-half as one; party quotient calculated by discarding the fraction), how many seats does that party obtain under the party quotient?",
+          "options": [
+            "8",
+            "10",
+            "9",
+            "7"
+          ],
+          "explanation": "Electoral quotient (Article 106): 939,538 valid votes ÷ 37 seats = 25,392.9189. The fraction is greater than one-half and counts as one, so EQ = 25,393. The 93,954 invalid votes are not included in the calculation. Party quotient (Article 107): 218,379 votes under the party label ÷ 25,393 = 8.59996; discarding the fraction, the party obtains 8 seats under the party quotient. The other options are incorrect: 7 comes from someone who included invalid votes in the calculation of the electoral quotient; 10 comes from someone who divided by 80% of the electoral quotient (the 80% clause applies only to allocation of remaining seats); 9 comes from someone who rounded the party quotient up when the law requires discarding the fraction."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para un Concejo Municipal con 37 escaños, se contabilizaron 939.538 votos válidos y 93.954 votos nulos. Un partido obtuvo 218.379 votos bajo la misma sigla. Aplicando los arts. 106 y 107 del Código Electoral brasileño (cociente electoral calculado descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad; cociente partidario con la fracción descartada), ¿cuántos escaños obtiene ese partido por el cociente partidario?",
+          "options": [
+            "8",
+            "10",
+            "9",
+            "7"
+          ],
+          "explanation": "Cociente electoral (art. 106): 939.538 votos válidos ÷ 37 escaños = 25.392,9189. La fracción es superior a la mitad y vale uno, por lo tanto CE = 25.393. Los 93.954 votos nulos no entran en el cálculo. Cociente partidario (art. 107): 218.379 votos bajo la sigla ÷ 25.393 = 8,59996; descartada la fracción, el partido obtiene 8 escaños por el cociente partidario. Las demás alternativas son incorrectas: 7 resulta de quien incluyó los votos nulos en el cálculo del cociente electoral; 10 resulta de quien dividió entre el 80% del cociente electoral (la cláusula del 80% solo se aplica a la distribución de escaños sobrantes); 9 resulta de quien redondeó hacia arriba el cociente partidario cuando la ley exige descartar la fracción."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "9449da72-a5e0-4af3-1886-7f7aa153afe8",
+      "source_hash": "d4266e3e6189ec3f763d4d2b731a1c94",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_eleitoral",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Câmara Municipal com 40 vagas, foram apurados 447.180 votos válidos e 44.718 votos nulos, e disputaram 8 partidos. Segundo o Código Eleitoral (art. 106), o quociente eleitoral é o número de votos válidos dividido pelo de lugares a preencher, desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio. Qual é o quociente eleitoral?",
+        "options": [
+          "9.316",
+          "11.179",
+          "55.897",
+          "5.590"
+        ],
+        "explanation": "Resolução: Art. 106: quociente eleitoral = votos válidos / lugares a preencher, desprezada a fração se igual ou inferior a meio e equivalente a um se superior: 447.180/40 = 11.179,5000 → 11.179. O valor correto é 11.179. Os demais valores vêm de erros comuns de raciocínio: 5.590 resulta de quem dividiu pelo dobro das vagas (contou titulares e suplentes); 9.316 resulta de quem somou o número de partidos às vagas no divisor; 55.897 resulta de quem dividiu pelo número de partidos em vez do número de vagas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a Municipal Council with 40 seats, 447,180 valid votes and 44,718 invalid votes were counted, and 8 parties competed. Under the Brazilian Electoral Code (Article 106), the electoral quotient is the number of valid votes divided by the number of seats to be filled, discarding fractions of one-half or less and counting fractions greater than one-half as one. What is the electoral quotient?",
+          "options": [
+            "9,316",
+            "11,179",
+            "55,897",
+            "5,590"
+          ],
+          "explanation": "Solution: Article 106: electoral quotient = valid votes / seats to be filled, discarding the fraction if one-half or less and counting it as one if greater: 447,180/40 = 11,179.5000 → 11,179. The correct value is 11,179. The other values result from common reasoning errors: 5,590 comes from someone who divided by twice the number of seats (counted elected members and substitutes); 9,316 comes from someone who added the number of parties to the seats in the divisor; 55,897 comes from someone who divided by the number of parties instead of the number of seats. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para un Concejo Municipal con 40 escaños, se contabilizaron 447.180 votos válidos y 44.718 votos nulos, y compitieron 8 partidos. Según el Código Electoral brasileño (art. 106), el cociente electoral es el número de votos válidos dividido por el número de escaños que se deben cubrir, descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad. ¿Cuál es el cociente electoral?",
+          "options": [
+            "9.316",
+            "11.179",
+            "55.897",
+            "5.590"
+          ],
+          "explanation": "Resolución: Art. 106: cociente electoral = votos válidos / escaños que se deben cubrir, descartando la fracción si es igual o inferior a la mitad y contando como uno si es superior: 447.180/40 = 11.179,5000 → 11.179. El valor correcto es 11.179. Los demás valores provienen de errores comunes de razonamiento: 5.590 resulta de quien dividió entre el doble de los escaños (contó titulares y suplentes); 9.316 resulta de quien sumó el número de partidos a los escaños en el divisor; 55.897 resulta de quien dividió entre el número de partidos en lugar del número de escaños. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "9e792cc0-e2ab-b386-f5f3-fae3516d49e0",
+      "source_hash": "cc0d8bbf53bef0eab92b66ce6c157065",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_partidario",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Assembleia Legislativa com 65 vagas, foram apurados 2.348.278 votos válidos e 234.828 votos nulos. Um partido obteve 433.523 votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral calculado desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?",
+        "options": [
+          "11",
+          "14",
+          "10",
+          "12"
+        ],
+        "explanation": "Quociente eleitoral (art. 106): 2.348.278 votos válidos ÷ 65 vagas = 36.127,3538. A fração é igual ou inferior a meio e é desprezada, logo QE = 36.127. Os 234.828 votos nulos não entram no cálculo. Quociente partidário (art. 107): 433.523 votos sob a legenda ÷ 36.127 = 11,99997; desprezada a fração, o partido obtém 11 vagas pelo quociente partidário. Atenção: o resultado fica muito próximo do inteiro seguinte, mas a fração é sempre desprezada, nunca arredondada. As demais alternativas estão erradas: 14 resulta de quem dividiu por 80% do quociente eleitoral (a cláusula de 80% só vale para a disputa das sobras); 12 resulta de quem usou vagas mais um como divisor do quociente eleitoral; 10 resulta de quem incluiu os votos nulos no cálculo do quociente eleitoral."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a State Legislative Assembly with 65 seats, 2,348,278 valid votes and 234,828 invalid votes were counted. One party received 433,523 votes under the same party label. Applying Articles 106 and 107 of the Brazilian Electoral Code (electoral quotient calculated by discarding fractions of one-half or less and counting fractions greater than one-half as one; party quotient calculated by discarding the fraction), how many seats does that party obtain under the party quotient?",
+          "options": [
+            "11",
+            "14",
+            "10",
+            "12"
+          ],
+          "explanation": "Electoral quotient (Article 106): 2,348,278 valid votes ÷ 65 seats = 36,127.3538. The fraction is one-half or less and is discarded, so EQ = 36,127. The 234,828 invalid votes are not included in the calculation. Party quotient (Article 107): 433,523 votes under the party label ÷ 36,127 = 11.99997; discarding the fraction, the party obtains 11 seats under the party quotient. Note: the result is very close to the next integer, but the fraction is always discarded, never rounded. The other options are incorrect: 14 comes from someone who divided by 80% of the electoral quotient (the 80% clause applies only to allocation of remaining seats); 12 comes from someone who used seats plus one as the divisor of the electoral quotient; 10 comes from someone who included invalid votes in the calculation of the electoral quotient."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para una Asamblea Legislativa estatal con 65 escaños, se contabilizaron 2.348.278 votos válidos y 234.828 votos nulos. Un partido obtuvo 433.523 votos bajo la misma sigla. Aplicando los arts. 106 y 107 del Código Electoral brasileño (cociente electoral calculado descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad; cociente partidario con la fracción descartada), ¿cuántos escaños obtiene ese partido por el cociente partidario?",
+          "options": [
+            "11",
+            "14",
+            "10",
+            "12"
+          ],
+          "explanation": "Cociente electoral (art. 106): 2.348.278 votos válidos ÷ 65 escaños = 36.127,3538. La fracción es igual o inferior a la mitad y se descarta, por lo tanto CE = 36.127. Los 234.828 votos nulos no entran en el cálculo. Cociente partidario (art. 107): 433.523 votos bajo la sigla ÷ 36.127 = 11,99997; descartada la fracción, el partido obtiene 11 escaños por el cociente partidario. Atención: el resultado queda muy cerca del entero siguiente, pero la fracción siempre se descarta, nunca se redondea. Las demás alternativas son incorrectas: 14 resulta de quien dividió entre el 80% del cociente electoral (la cláusula del 80% solo se aplica a la distribución de escaños sobrantes); 12 resulta de quien usó los escaños más uno como divisor del cociente electoral; 10 resulta de quien incluyó los votos nulos en el cálculo del cociente electoral."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "a8c608d8-f71c-3f7c-04b0-a66e9d1b1ab4",
+      "source_hash": "d777b503b602bd9be6ff7e8c50435237",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_partidario",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Assembleia Legislativa com 79 vagas, foram apurados 3.876.939 votos válidos e 581.541 votos nulos. Um partido obteve 1.177.800 votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral calculado desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?",
+        "options": [
+          "20",
+          "24",
+          "30",
+          "23"
+        ],
+        "explanation": "Quociente eleitoral (art. 106): 3.876.939 votos válidos ÷ 79 vagas = 49.075,1772. A fração é igual ou inferior a meio e é desprezada, logo QE = 49.075. Os 581.541 votos nulos não entram no cálculo. Quociente partidário (art. 107): 1.177.800 votos sob a legenda ÷ 49.075 = 24 (divisão exata); desprezada a fração, o partido obtém 24 vagas pelo quociente partidário. As demais alternativas estão erradas: 23 resulta de quem usou vagas menos um como divisor do quociente eleitoral; 20 resulta de quem incluiu os votos nulos no cálculo do quociente eleitoral; 30 resulta de quem dividiu por 80% do quociente eleitoral (a cláusula de 80% só vale para a disputa das sobras)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a State Legislative Assembly with 79 seats, 3,876,939 valid votes and 581,541 invalid votes were counted. One party received 1,177,800 votes under the same party label. Applying Articles 106 and 107 of the Brazilian Electoral Code (electoral quotient calculated by discarding fractions of one-half or less and counting fractions greater than one-half as one; party quotient calculated by discarding the fraction), how many seats does that party obtain under the party quotient?",
+          "options": [
+            "20",
+            "24",
+            "30",
+            "23"
+          ],
+          "explanation": "Electoral quotient (Article 106): 3,876,939 valid votes ÷ 79 seats = 49,075.1772. The fraction is one-half or less and is discarded, so EQ = 49,075. The 581,541 invalid votes are not included in the calculation. Party quotient (Article 107): 1,177,800 votes under the party label ÷ 49,075 = 24 (exact division); discarding the fraction, the party obtains 24 seats under the party quotient. The other options are incorrect: 23 comes from someone who used seats minus one as the divisor of the electoral quotient; 20 comes from someone who included invalid votes in the calculation of the electoral quotient; 30 comes from someone who divided by 80% of the electoral quotient (the 80% clause applies only to allocation of remaining seats)."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para una Asamblea Legislativa estatal con 79 escaños, se contabilizaron 3.876.939 votos válidos y 581.541 votos nulos. Un partido obtuvo 1.177.800 votos bajo la misma sigla. Aplicando los arts. 106 y 107 del Código Electoral brasileño (cociente electoral calculado descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad; cociente partidario con la fracción descartada), ¿cuántos escaños obtiene ese partido por el cociente partidario?",
+          "options": [
+            "20",
+            "24",
+            "30",
+            "23"
+          ],
+          "explanation": "Cociente electoral (art. 106): 3.876.939 votos válidos ÷ 79 escaños = 49.075,1772. La fracción es igual o inferior a la mitad y se descarta, por lo tanto CE = 49.075. Los 581.541 votos nulos no entran en el cálculo. Cociente partidario (art. 107): 1.177.800 votos bajo la sigla ÷ 49.075 = 24 (división exacta); descartada la fracción, el partido obtiene 24 escaños por el cociente partidario. Las demás alternativas son incorrectas: 23 resulta de quien usó los escaños menos uno como divisor del cociente electoral; 20 resulta de quien incluyó los votos nulos en el cálculo del cociente electoral; 30 resulta de quien dividió entre el 80% del cociente electoral (la cláusula del 80% solo se aplica a la distribución de escaños sobrantes)."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "b8699537-bfa4-143b-9cdb-aac3d0ce39a0",
+      "source_hash": "70e35590453db86f3d22504a83823a9f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_eleitoral",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Câmara Municipal com 31 vagas, foram apurados 177.491 votos válidos e 26.624 votos nulos, e disputaram 12 partidos. Segundo o Código Eleitoral (art. 106), o quociente eleitoral é o número de votos válidos dividido pelo de lugares a preencher, desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio. Qual é o quociente eleitoral?",
+        "options": [
+          "14.791",
+          "11.833",
+          "5.726",
+          "5.916"
+        ],
+        "explanation": "O art. 106 manda dividir os votos válidos pelo número de lugares a preencher: 177.491 ÷ 31 = 5.725,5161. A fração é superior a meio e vale um, logo o quociente eleitoral é 5.726. O número de partidos e os votos nulos não entram na conta. As demais alternativas estão erradas: 5.916 resulta de quem dividiu por vagas menos um; 11.833 resulta de quem dividiu pela metade das vagas; 14.791 resulta de quem dividiu pelo número de partidos em vez do número de vagas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a Municipal Council with 31 seats, 177,491 valid votes and 26,624 invalid votes were counted, and 12 parties competed. Under the Brazilian Electoral Code (Article 106), the electoral quotient is the number of valid votes divided by the number of seats to be filled, discarding fractions of one-half or less and counting fractions greater than one-half as one. What is the electoral quotient?",
+          "options": [
+            "14,791",
+            "11,833",
+            "5,726",
+            "5,916"
+          ],
+          "explanation": "Article 106 requires dividing valid votes by the number of seats to be filled: 177,491 ÷ 31 = 5,725.5161. The fraction is greater than one-half and counts as one, so the electoral quotient is 5,726. The number of parties and invalid votes are not included in the calculation. The other options are incorrect: 5,916 comes from someone who divided by seats minus one; 11,833 comes from someone who divided by half the number of seats; 14,791 comes from someone who divided by the number of parties instead of the number of seats."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para un Concejo Municipal con 31 escaños, se contabilizaron 177.491 votos válidos y 26.624 votos nulos, y compitieron 12 partidos. Según el Código Electoral brasileño (art. 106), el cociente electoral es el número de votos válidos dividido por el número de escaños que se deben cubrir, descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad. ¿Cuál es el cociente electoral?",
+          "options": [
+            "14.791",
+            "11.833",
+            "5.726",
+            "5.916"
+          ],
+          "explanation": "El art. 106 exige dividir los votos válidos entre el número de escaños que se deben cubrir: 177.491 ÷ 31 = 5.725,5161. La fracción es superior a la mitad y vale uno, por lo tanto el cociente electoral es 5.726. El número de partidos y los votos nulos no entran en el cálculo. Las demás alternativas son incorrectas: 5.916 resulta de quien dividió entre los escaños menos uno; 11.833 resulta de quien dividió entre la mitad de los escaños; 14.791 resulta de quien dividió entre el número de partidos en lugar del número de escaños."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "bd270b5d-3c8f-705f-1352-3c8f462a2ce3",
+      "source_hash": "e9ed78ed34edf8f1be9ce7bd11fabe1e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_partidario",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Câmara Municipal com 16 vagas, foram apurados 863.284 votos válidos e 69.063 votos nulos. Um partido obteve 264.379 votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral calculado desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?",
+        "options": [
+          "5",
+          "4",
+          "6",
+          "3"
+        ],
+        "explanation": "Resolução: Art. 106: QE = 863.284/16 = 53.955,2500 → 53.955 (fração acima de meio vale um; igual ou inferior é desprezada). Art. 107: QP = 264.379/53.955 = 4,9000, desprezada a fração = 4. O valor correto é 4. Os demais valores vêm de erros comuns de raciocínio: 3 resulta de quem deixou uma vaga reservada às sobras antes de aplicar o quociente partidário; 6 resulta de quem usou 80% do quociente eleitoral como divisor (condição de participação nas sobras); 5 resulta de quem arredondou o quociente partidário sempre para cima. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a Municipal Council with 16 seats, 863,284 valid votes and 69,063 invalid votes were counted. One party received 264,379 votes under the same party label. Applying Articles 106 and 107 of the Brazilian Electoral Code (electoral quotient calculated by discarding fractions of one-half or less and counting fractions greater than one-half as one; party quotient calculated by discarding the fraction), how many seats does that party obtain under the party quotient?",
+          "options": [
+            "5",
+            "4",
+            "6",
+            "3"
+          ],
+          "explanation": "Solution: Article 106: EQ = 863,284/16 = 53,955.2500 → 53,955 (a fraction greater than one-half counts as one; one-half or less is discarded). Article 107: PQ = 264,379/53,955 = 4.9000, discarding the fraction = 4. The correct value is 4. The other values result from common reasoning errors: 3 comes from someone who reserved one seat for remaining-seat allocation before applying the party quotient; 6 comes from someone who used 80% of the electoral quotient as the divisor (a condition for participating in remaining-seat allocation); 5 comes from someone who always rounded the party quotient up. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para un Concejo Municipal con 16 escaños, se contabilizaron 863.284 votos válidos y 69.063 votos nulos. Un partido obtuvo 264.379 votos bajo la misma sigla. Aplicando los arts. 106 y 107 del Código Electoral brasileño (cociente electoral calculado descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad; cociente partidario con la fracción descartada), ¿cuántos escaños obtiene ese partido por el cociente partidario?",
+          "options": [
+            "5",
+            "4",
+            "6",
+            "3"
+          ],
+          "explanation": "Resolución: Art. 106: CE = 863.284/16 = 53.955,2500 → 53.955 (la fracción superior a la mitad vale uno; la igual o inferior se descarta). Art. 107: CP = 264.379/53.955 = 4,9000, descartada la fracción = 4. El valor correcto es 4. Los demás valores provienen de errores comunes de razonamiento: 3 resulta de quien reservó un escaño para la distribución de sobrantes antes de aplicar el cociente partidario; 6 resulta de quien usó el 80% del cociente electoral como divisor (condición de participación en la distribución de sobrantes); 5 resulta de quien redondeó siempre hacia arriba el cociente partidario. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "c2dc9f6c-aff6-0132-2f66-91456b40a1bb",
+      "source_hash": "68e159c7016b83166643d266d9bfbddd",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_eleitoral",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em eleição proporcional para a Câmara dos Deputados (circunscrição estadual) com 10 vagas, foram apurados 470.491 votos válidos e 70.574 votos nulos, e disputaram 7 partidos. Segundo o Código Eleitoral (art. 106), o quociente eleitoral é o número de votos válidos dividido pelo de lugares a preencher, desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio. Qual é o quociente eleitoral?",
+        "options": [
+          "54.106",
+          "47.049",
+          "94.098",
+          "23.525"
+        ],
+        "explanation": "Resolução: Art. 106: quociente eleitoral = votos válidos / lugares a preencher, desprezada a fração se igual ou inferior a meio e equivalente a um se superior: 470.491/10 = 47.049,1000 → 47.049. O valor correto é 47.049. Os demais valores vêm de erros comuns de raciocínio: 23.525 resulta de quem dividiu pelo dobro das vagas (contou titulares e suplentes); 54.106 resulta de quem incluiu os votos nulos no numerador (a lei usa os votos válidos); 94.098 resulta de quem dividiu pela metade das vagas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for the Chamber of Deputies (state constituency) with 10 seats, 470,491 valid votes and 70,574 invalid votes were counted, and 7 parties competed. Under the Brazilian Electoral Code (Article 106), the electoral quotient is the number of valid votes divided by the number of seats to be filled, discarding fractions of one-half or less and counting fractions greater than one-half as one. What is the electoral quotient?",
+          "options": [
+            "54,106",
+            "47,049",
+            "94,098",
+            "23,525"
+          ],
+          "explanation": "Solution: Article 106: electoral quotient = valid votes / seats to be filled, discarding the fraction if one-half or less and counting it as one if greater: 470,491/10 = 47,049.1000 → 47,049. The correct value is 47,049. The other values result from common reasoning errors: 23,525 comes from someone who divided by twice the number of seats (counted elected members and substitutes); 54,106 comes from someone who included invalid votes in the numerator (the law uses valid votes); 94,098 comes from someone who divided by half the number of seats. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para la Cámara de Diputados (circunscripción estatal) con 10 escaños, se contabilizaron 470.491 votos válidos y 70.574 votos nulos, y compitieron 7 partidos. Según el Código Electoral brasileño (art. 106), el cociente electoral es el número de votos válidos dividido por el número de escaños que se deben cubrir, descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad. ¿Cuál es el cociente electoral?",
+          "options": [
+            "54.106",
+            "47.049",
+            "94.098",
+            "23.525"
+          ],
+          "explanation": "Resolución: Art. 106: cociente electoral = votos válidos / escaños que se deben cubrir, descartando la fracción si es igual o inferior a la mitad y contando como uno si es superior: 470.491/10 = 47.049,1000 → 47.049. El valor correcto es 47.049. Los demás valores provienen de errores comunes de razonamiento: 23.525 resulta de quien dividió entre el doble de los escaños (contó titulares y suplentes); 54.106 resulta de quien incluyó los votos nulos en el numerador (la ley utiliza los votos válidos); 94.098 resulta de quien dividió entre la mitad de los escaños. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "c8952484-afed-02f9-10aa-de031967b8b5",
+      "source_hash": "8c8b00dea48024061cb17f8736451eea",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_partidario",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Assembleia Legislativa com 69 vagas, foram apurados 3.764.505 votos válidos e 752.901 votos nulos. Um partido obteve 982.043 votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral calculado desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?",
+        "options": [
+          "14",
+          "17",
+          "16",
+          "18"
+        ],
+        "explanation": "Quociente eleitoral (art. 106): 3.764.505 votos válidos ÷ 69 vagas = 54.558,0434. A fração é igual ou inferior a meio e é desprezada, logo QE = 54.558. Os 752.901 votos nulos não entram no cálculo. Quociente partidário (art. 107): 982.043 votos sob a legenda ÷ 54.558 = 17,99998; desprezada a fração, o partido obtém 17 vagas pelo quociente partidário. Atenção: o resultado fica muito próximo do inteiro seguinte, mas a fração é sempre desprezada, nunca arredondada. As demais alternativas estão erradas: 18 resulta de quem usou vagas mais um como divisor do quociente eleitoral; 14 resulta de quem incluiu os votos nulos no cálculo do quociente eleitoral; 16 resulta de quem subtraiu uma vaga do quociente partidário sem base legal."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a State Legislative Assembly with 69 seats, 3,764,505 valid votes and 752,901 invalid votes were counted. One party received 982,043 votes under the same party label. Applying Articles 106 and 107 of the Brazilian Electoral Code (electoral quotient calculated by discarding fractions of one-half or less and counting fractions greater than one-half as one; party quotient calculated by discarding the fraction), how many seats does that party obtain under the party quotient?",
+          "options": [
+            "14",
+            "17",
+            "16",
+            "18"
+          ],
+          "explanation": "Electoral quotient (Article 106): 3,764,505 valid votes ÷ 69 seats = 54,558.0434. The fraction is one-half or less and is discarded, so EQ = 54,558. The 752,901 invalid votes are not included in the calculation. Party quotient (Article 107): 982,043 votes under the party label ÷ 54,558 = 17.99998; discarding the fraction, the party obtains 17 seats under the party quotient. Note: the result is very close to the next integer, but the fraction is always discarded, never rounded. The other options are incorrect: 18 comes from someone who used seats plus one as the divisor of the electoral quotient; 14 comes from someone who included invalid votes in the calculation of the electoral quotient; 16 comes from someone who subtracted one seat from the party quotient without legal basis."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para una Asamblea Legislativa estatal con 69 escaños, se contabilizaron 3.764.505 votos válidos y 752.901 votos nulos. Un partido obtuvo 982.043 votos bajo la misma sigla. Aplicando los arts. 106 y 107 del Código Electoral brasileño (cociente electoral calculado descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad; cociente partidario con la fracción descartada), ¿cuántos escaños obtiene ese partido por el cociente partidario?",
+          "options": [
+            "14",
+            "17",
+            "16",
+            "18"
+          ],
+          "explanation": "Cociente electoral (art. 106): 3.764.505 votos válidos ÷ 69 escaños = 54.558,0434. La fracción es igual o inferior a la mitad y se descarta, por lo tanto CE = 54.558. Los 752.901 votos nulos no entran en el cálculo. Cociente partidario (art. 107): 982.043 votos bajo la sigla ÷ 54.558 = 17,99998; descartada la fracción, el partido obtiene 17 escaños por el cociente partidario. Atención: el resultado queda muy cerca del entero siguiente, pero la fracción siempre se descarta, nunca se redondea. Las demás alternativas son incorrectas: 18 resulta de quien usó los escaños más uno como divisor del cociente electoral; 14 resulta de quien incluyó los votos nulos en el cálculo del cociente electoral; 16 resulta de quien restó un escaño del cociente partidario sin fundamento legal."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "cd181ef4-57c9-8fe6-479d-e9cfc306f01e",
+      "source_hash": "87df98b6bf9e8d06cfe2eb56261e613b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_partidario",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em eleição proporcional para a Câmara dos Deputados (circunscrição estadual) com 47 vagas, foram apurados 1.129.852 votos válidos e 225.970 votos nulos. Um partido obteve 543.281 votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral calculado desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?",
+        "options": [
+          "23",
+          "22",
+          "21",
+          "18"
+        ],
+        "explanation": "Resolução: Art. 106: QE = 1.129.852/47 = 24.039,4043 → 24.039 (fração acima de meio vale um; igual ou inferior é desprezada). Art. 107: QP = 543.281/24.039 = 22,6000, desprezada a fração = 22. O valor correto é 22. Os demais valores vêm de erros comuns de raciocínio: 21 resulta de quem deixou uma vaga reservada às sobras antes de aplicar o quociente partidário; 18 resulta de quem incluiu os votos nulos no cálculo do quociente eleitoral; 23 resulta de quem arredondou o quociente partidário sempre para cima. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for the Chamber of Deputies (state constituency) with 47 seats, 1,129,852 valid votes and 225,970 invalid votes were counted. One party received 543,281 votes under the same party label. Applying Articles 106 and 107 of the Brazilian Electoral Code (electoral quotient calculated by discarding fractions of one-half or less and counting fractions greater than one-half as one; party quotient calculated by discarding the fraction), how many seats does that party obtain under the party quotient?",
+          "options": [
+            "23",
+            "22",
+            "21",
+            "18"
+          ],
+          "explanation": "Solution: Article 106: EQ = 1,129,852/47 = 24,039.4043 → 24,039 (a fraction greater than one-half counts as one; one-half or less is discarded). Article 107: PQ = 543,281/24,039 = 22.6000, discarding the fraction = 22. The correct value is 22. The other values result from common reasoning errors: 21 comes from someone who reserved one seat for remaining-seat allocation before applying the party quotient; 18 comes from someone who included invalid votes in the calculation of the electoral quotient; 23 comes from someone who always rounded the party quotient up. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para la Cámara de Diputados (circunscripción estatal) con 47 escaños, se contabilizaron 1.129.852 votos válidos y 225.970 votos nulos. Un partido obtuvo 543.281 votos bajo la misma sigla. Aplicando los arts. 106 y 107 del Código Electoral brasileño (cociente electoral calculado descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad; cociente partidario con la fracción descartada), ¿cuántos escaños obtiene ese partido por el cociente partidario?",
+          "options": [
+            "23",
+            "22",
+            "21",
+            "18"
+          ],
+          "explanation": "Resolución: Art. 106: CE = 1.129.852/47 = 24.039,4043 → 24.039 (la fracción superior a la mitad vale uno; la igual o inferior se descarta). Art. 107: CP = 543.281/24.039 = 22,6000, descartada la fracción = 22. El valor correcto es 22. Los demás valores provienen de errores comunes de razonamiento: 21 resulta de quien reservó un escaño para la distribución de sobrantes antes de aplicar el cociente partidario; 18 resulta de quien incluyó los votos nulos en el cálculo del cociente electoral; 23 resulta de quien redondeó siempre hacia arriba el cociente partidario. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "d3c34412-c098-2467-bbf1-0a0aafaf7f17",
+      "source_hash": "4710ea0097489374bc80d32ec0dd9ba4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_eleitoral",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Assembleia Legislativa com 31 vagas, foram apurados 1.563.959 votos válidos e 125.117 votos nulos, e disputaram 12 partidos. Segundo o Código Eleitoral (art. 106), o quociente eleitoral é o número de votos válidos dividido pelo de lugares a preencher, desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio. Qual é o quociente eleitoral?",
+        "options": [
+          "36.371",
+          "50.450",
+          "104.264",
+          "46.414"
+        ],
+        "explanation": "O art. 106 manda dividir os votos válidos pelo número de lugares a preencher: 1.563.959 ÷ 31 = 50.450,2903. A fração é igual ou inferior a meio e é desprezada, logo o quociente eleitoral é 50.450. O número de partidos e os votos nulos não entram na conta. As demais alternativas estão erradas: 104.264 resulta de quem dividiu pela metade das vagas; 36.371 resulta de quem somou o número de partidos às vagas no divisor; 46.414 resulta de quem descontou de novo os votos nulos dos votos válidos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a State Legislative Assembly with 31 seats, 1,563,959 valid votes and 125,117 invalid votes were counted, and 12 parties competed. Under the Brazilian Electoral Code (Article 106), the electoral quotient is the number of valid votes divided by the number of seats to be filled, discarding fractions of one-half or less and counting fractions greater than one-half as one. What is the electoral quotient?",
+          "options": [
+            "36,371",
+            "50,450",
+            "104,264",
+            "46,414"
+          ],
+          "explanation": "Article 106 requires dividing valid votes by the number of seats to be filled: 1,563,959 ÷ 31 = 50,450.2903. The fraction is one-half or less and is discarded, so the electoral quotient is 50,450. The number of parties and invalid votes are not included in the calculation. The other options are incorrect: 104,264 comes from someone who divided by half the number of seats; 36,371 comes from someone who added the number of parties to the seats in the divisor; 46,414 comes from someone who deducted invalid votes from valid votes again."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para una Asamblea Legislativa estatal con 31 escaños, se contabilizaron 1.563.959 votos válidos y 125.117 votos nulos, y compitieron 12 partidos. Según el Código Electoral brasileño (art. 106), el cociente electoral es el número de votos válidos dividido por el número de escaños que se deben cubrir, descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad. ¿Cuál es el cociente electoral?",
+          "options": [
+            "36.371",
+            "50.450",
+            "104.264",
+            "46.414"
+          ],
+          "explanation": "El art. 106 exige dividir los votos válidos entre el número de escaños que se deben cubrir: 1.563.959 ÷ 31 = 50.450,2903. La fracción es igual o inferior a la mitad y se descarta, por lo tanto el cociente electoral es 50.450. El número de partidos y los votos nulos no entran en el cálculo. Las demás alternativas son incorrectas: 104.264 resulta de quien dividió entre la mitad de los escaños; 36.371 resulta de quien sumó el número de partidos a los escaños en el divisor; 46.414 resulta de quien descontó de nuevo los votos nulos de los votos válidos."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "da547bfe-1aa4-555e-e9b6-13c8256ce05c",
+      "source_hash": "a95bd5a6c39db3d1c2ce2277c7853b11",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_partidario",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em eleição proporcional para uma Câmara Municipal com 46 vagas, foram apurados 1.330.785 votos válidos e 133.078 votos nulos. Um partido obteve 326.909 votos sob a mesma legenda. Aplicando os arts. 106 e 107 do Código Eleitoral (quociente eleitoral calculado desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio; quociente partidário com a fração desprezada), quantas vagas esse partido obtém pelo quociente partidário?",
+        "options": [
+          "10",
+          "11",
+          "12",
+          "14"
+        ],
+        "explanation": "Quociente eleitoral (art. 106): 1.330.785 votos válidos ÷ 46 vagas = 28.930,1086. A fração é igual ou inferior a meio e é desprezada, logo QE = 28.930. Os 133.078 votos nulos não entram no cálculo. Quociente partidário (art. 107): 326.909 votos sob a legenda ÷ 28.930 = 11,30000; desprezada a fração, o partido obtém 11 vagas pelo quociente partidário. As demais alternativas estão erradas: 14 resulta de quem dividiu por 80% do quociente eleitoral (a cláusula de 80% só vale para a disputa das sobras); 12 resulta de quem arredondou para cima o quociente partidário, quando a lei manda desprezar a fração; 10 resulta de quem incluiu os votos nulos no cálculo do quociente eleitoral."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for a Municipal Council with 46 seats, 1,330,785 valid votes and 133,078 invalid votes were counted. One party received 326,909 votes under the same party label. Applying Articles 106 and 107 of the Brazilian Electoral Code (electoral quotient calculated by discarding fractions of one-half or less and counting fractions greater than one-half as one; party quotient calculated by discarding the fraction), how many seats does that party obtain under the party quotient?",
+          "options": [
+            "10",
+            "11",
+            "12",
+            "14"
+          ],
+          "explanation": "Electoral quotient (Article 106): 1,330,785 valid votes ÷ 46 seats = 28,930.1086. The fraction is one-half or less and is discarded, so EQ = 28,930. The 133,078 invalid votes are not included in the calculation. Party quotient (Article 107): 326,909 votes under the party label ÷ 28,930 = 11.30000; discarding the fraction, the party obtains 11 seats under the party quotient. The other options are incorrect: 14 comes from someone who divided by 80% of the electoral quotient (the 80% clause applies only to allocation of remaining seats); 12 comes from someone who rounded the party quotient up when the law requires discarding the fraction; 10 comes from someone who included invalid votes in the calculation of the electoral quotient."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para un Concejo Municipal con 46 escaños, se contabilizaron 1.330.785 votos válidos y 133.078 votos nulos. Un partido obtuvo 326.909 votos bajo la misma sigla. Aplicando los arts. 106 y 107 del Código Electoral brasileño (cociente electoral calculado descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad; cociente partidario con la fracción descartada), ¿cuántos escaños obtiene ese partido por el cociente partidario?",
+          "options": [
+            "10",
+            "11",
+            "12",
+            "14"
+          ],
+          "explanation": "Cociente electoral (art. 106): 1.330.785 votos válidos ÷ 46 escaños = 28.930,1086. La fracción es igual o inferior a la mitad y se descarta, por lo tanto CE = 28.930. Los 133.078 votos nulos no entran en el cálculo. Cociente partidario (art. 107): 326.909 votos bajo la sigla ÷ 28.930 = 11,30000; descartada la fracción, el partido obtiene 11 escaños por el cociente partidario. Las demás alternativas son incorrectas: 14 resulta de quien dividió entre el 80% del cociente electoral (la cláusula del 80% solo se aplica a la distribución de escaños sobrantes); 12 resulta de quien redondeó hacia arriba el cociente partidario cuando la ley exige descartar la fracción; 10 resulta de quien incluyó los votos nulos en el cálculo del cociente electoral."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "fc789d44-9167-36ea-c974-6a6dfde95911",
+      "source_hash": "87cb7646069333c017411d89dd5de1c9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_eleitoral",
+      "family": "quociente_eleitoral",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em eleição proporcional para a Câmara dos Deputados (circunscrição estadual) com 36 vagas, foram apurados 1.914.715 votos válidos e 95.736 votos nulos, e disputaram 12 partidos. Segundo o Código Eleitoral (art. 106), o quociente eleitoral é o número de votos válidos dividido pelo de lugares a preencher, desprezando-se a fração igual ou inferior a meio e arredondando-se para um a fração superior a meio. Qual é o quociente eleitoral?",
+        "options": [
+          "39.890",
+          "50.527",
+          "26.593",
+          "53.187"
+        ],
+        "explanation": "O art. 106 manda dividir os votos válidos pelo número de lugares a preencher: 1.914.715 ÷ 36 = 53.186,5277. A fração é superior a meio e vale um, logo o quociente eleitoral é 53.187. O número de partidos e os votos nulos não entram na conta. As demais alternativas estão erradas: 39.890 resulta de quem somou o número de partidos às vagas no divisor; 50.527 resulta de quem descontou de novo os votos nulos dos votos válidos; 26.593 resulta de quem dividiu pelo dobro das vagas (contou titulares e suplentes)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a proportional election for the Chamber of Deputies (state constituency) with 36 seats, 1,914,715 valid votes and 95,736 invalid votes were counted, and 12 parties competed. Under the Brazilian Electoral Code (Article 106), the electoral quotient is the number of valid votes divided by the number of seats to be filled, discarding fractions of one-half or less and counting fractions greater than one-half as one. What is the electoral quotient?",
+          "options": [
+            "39,890",
+            "50,527",
+            "26,593",
+            "53,187"
+          ],
+          "explanation": "Article 106 requires dividing valid votes by the number of seats to be filled: 1,914,715 ÷ 36 = 53,186.5277. The fraction is greater than one-half and counts as one, so the electoral quotient is 53,187. The number of parties and invalid votes are not included in the calculation. The other options are incorrect: 39,890 comes from someone who added the number of parties to the seats in the divisor; 50,527 comes from someone who deducted invalid votes from valid votes again; 26,593 comes from someone who divided by twice the number of seats (counted elected members and substitutes)."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una elección proporcional para la Cámara de Diputados (circunscripción estatal) con 36 escaños, se contabilizaron 1.914.715 votos válidos y 95.736 votos nulos, y compitieron 12 partidos. Según el Código Electoral brasileño (art. 106), el cociente electoral es el número de votos válidos dividido por el número de escaños que se deben cubrir, descartando la fracción igual o inferior a la mitad y contando como uno la fracción superior a la mitad. ¿Cuál es el cociente electoral?",
+          "options": [
+            "39.890",
+            "50.527",
+            "26.593",
+            "53.187"
+          ],
+          "explanation": "El art. 106 exige dividir los votos válidos entre el número de escaños que se deben cubrir: 1.914.715 ÷ 36 = 53.186,5277. La fracción es superior a la mitad y vale uno, por lo tanto el cociente electoral es 53.187. El número de partidos y los votos nulos no entran en el cálculo. Las demás alternativas son incorrectas: 39.890 resulta de quien sumó el número de partidos a los escaños en el divisor; 50.527 resulta de quien descontó de nuevo los votos nulos de los votos válidos; 26.593 resulta de quien dividió entre el doble de los escaños (contó titulares y suplentes)."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    }
+  ]
+}
