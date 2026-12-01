@@ -8,6 +8,7 @@ import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/error/result.dart';
 import 'package:aura/features/access/domain/entities/access_status.dart';
 import 'package:aura/features/access/domain/repositories/access_repository.dart';
+import 'package:aura/features/age/domain/age_status.dart';
 
 class AccessState extends Equatable {
   const AccessState({
@@ -18,6 +19,7 @@ class AccessState extends Equatable {
     this.context = const AccessContext(),
     this.legalPending = const [],
     this.signupPending = false,
+    this.age,
   });
 
   final AccessStatus status;
@@ -38,6 +40,9 @@ class AccessState extends Equatable {
   /// Cadastro social incompleto (verdade do servidor).
   final bool signupPending;
 
+  /// Situação de idade (último estado conhecido; null = nunca soubemos, nunca bloqueia).
+  final AgeStatus? age;
+
   AccessState copyWith({
     AccessStatus? status,
     bool? loading,
@@ -46,6 +51,7 @@ class AccessState extends Equatable {
     AccessContext? context,
     List<PendingLegal>? legalPending,
     bool? signupPending,
+    AgeStatus? age,
   }) => AccessState(
     status: status ?? this.status,
     loading: loading ?? this.loading,
@@ -54,6 +60,7 @@ class AccessState extends Equatable {
     context: context ?? this.context,
     legalPending: legalPending ?? this.legalPending,
     signupPending: signupPending ?? this.signupPending,
+    age: age ?? this.age,
   );
 
   @override
@@ -65,6 +72,7 @@ class AccessState extends Equatable {
     context,
     legalPending,
     signupPending,
+    age,
   ];
 }
 
@@ -121,6 +129,8 @@ class AccessCubit extends Cubit<AccessState> {
       legal = await _repository.loadPendingLegal() ?? legal;
       final signup =
           await _repository.loadSignupPending() ?? state.signupPending;
+      // Sem resposta (null): mantém o último estado de idade conhecido, nunca inventa bloqueio.
+      final age = await _repository.loadAgeStatus() ?? state.age;
       if (isClosed) return;
       emit(
         AccessState(
@@ -129,6 +139,7 @@ class AccessCubit extends Cubit<AccessState> {
           context: ctx,
           legalPending: legal,
           signupPending: signup,
+          age: age,
         ),
       );
       _armExpiry(status);
@@ -144,6 +155,7 @@ class AccessCubit extends Cubit<AccessState> {
           context: state.context,
           legalPending: state.legalPending,
           signupPending: state.signupPending,
+          age: state.age,
         ),
       );
     }
@@ -176,6 +188,20 @@ class AccessCubit extends Cubit<AccessState> {
     return ok;
   }
 
+  /// Relê só a situação de idade (depois de informar a data, de pedir autorização, ao voltar à tela ou quando
+  /// o servidor barra por idade). Falha de rede mantém o estado. Se o bloqueio mudou, o acesso também pode
+  /// ter mudado (o teste começa depois da autorização): refaz o acesso.
+  Future<void> refreshAge() async {
+    final fresh = await _repository.loadAgeStatus();
+    if (isClosed || fresh == null || fresh == state.age) return;
+    final changed = fresh.blocked != state.age?.blocked;
+    emit(state.copyWith(age: fresh));
+    if (changed) await refresh(force: true);
+  }
+
+  /// Menor de 18 conhecido (só para tirar texto de urgência/contagem do teste).
+  bool get isMinor => state.age?.minor == true;
+
   /// Saída da conta: esquece tudo da conta anterior.
   Future<void> reset() async {
     _last = null;
@@ -201,6 +227,12 @@ class AccessCubit extends Cubit<AccessState> {
     if (state.status.needsConnection) return AccessGate.connectionRequired;
     if (state.signupPending) return AccessGate.signupRequired;
     if (state.legalPending.isNotEmpty) return AccessGate.legalRequired;
+    final age = state.age;
+    final ageBlock = age != null ? age.blocked : state.status.ageBlock;
+    if (age?.dateRequired ?? ageBlock == 'age_required') {
+      return AccessGate.ageRequired;
+    }
+    if (ageBlock == 'guardian_required') return AccessGate.guardianRequired;
     if (state.status.isBlocked) return AccessGate.paywall;
     return AccessGate.open;
   }

@@ -7,6 +7,7 @@ import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/error/result.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
+import 'package:aura/features/age/presentation/widgets/guardian_account_section.dart';
 import 'package:aura/features/profile/domain/repositories/profile_repository.dart';
 import 'package:aura/features/profile/l10n/profile_strings.dart';
 import 'package:aura/features/partners/presentation/widgets/teacher_account_section.dart';
@@ -210,6 +211,7 @@ class _MyAccountPageState extends State<MyAccountPage> {
                         const SizedBox(height: 16),
                         const TeacherAccountSection(),
                         const SizedBox(height: 16),
+                        const GuardianAccountSection(),
                         const AccountSecuritySection(),
                         const SizedBox(height: 20),
                         AppButton(

@@ -16,7 +16,12 @@ class AccessStatus extends Equatable {
     this.fromOfflineGrant = false,
     this.needsConnection = false,
     this.authorizationExpiresAt,
+    this.ageBlock,
   });
+
+  /// get_my_access.age_block: null | 'age_required' | 'guardian_required'. Só serve de reserva quando a
+  /// consulta de idade falhou; a fonte principal é get_my_age_status.
+  final String? ageBlock;
 
   /// Modelo comercial desligado: todos liberados (estado de hoje).
   static const open = AccessStatus(enforced: false, allowed: true);
@@ -89,11 +94,15 @@ class AccessStatus extends Equatable {
       minVersion: min is Map
           ? {for (final e in min.entries) e.key as String: e.value as String?}
           : const {},
+      ageBlock: json['age_block'] is String
+          ? json['age_block'] as String
+          : null,
     );
   }
 
   @override
   List<Object?> get props => [
+    ageBlock,
     enforced,
     allowed,
     isAdmin,
@@ -125,6 +134,12 @@ enum AccessGate {
   /// Conta criada por Google/Apple que ainda não concluiu o cadastro (nome, usuário, faixa etária, termos).
   /// Decidido pelo servidor: sobrevive a refresh, fechar o app e novo login.
   signupRequired,
+
+  /// Sem data de nascimento (conta antiga no próximo login, ou criada depois da data de corte).
+  ageRequired,
+
+  /// Menor que depende da autorização do responsável para usar o app.
+  guardianRequired,
 }
 
 /// Documento legal vigente que o usuário ainda não aceitou e cuja publicação

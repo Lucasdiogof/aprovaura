@@ -9,6 +9,7 @@ import 'package:aura/core/network/request_guard.dart';
 import 'package:aura/features/access/data/access_grant_verifier.dart';
 import 'package:aura/features/access/domain/entities/access_status.dart';
 import 'package:aura/features/access/domain/repositories/access_repository.dart';
+import 'package:aura/features/age/domain/age_status.dart';
 
 /// Acesso Premium: servidor primeiro; offline, só com a autorização assinada
 /// DA CONTA ATUAL. Chaves locais são por conta, então trocar de conta nunca
@@ -200,6 +201,33 @@ class AccessRepositoryImpl implements AccessRepository {
     } catch (_) {
       // Sem resposta: só mantém uma pendência já confirmada antes; nunca inventa bloqueio.
       return _prefs.getBool(_signupKey(uid)) == true ? true : null;
+    }
+  }
+
+  static String _ageKey(String uid) => '${_root}age.$uid';
+
+  /// Sem resposta: devolve o último estado confirmado nesta conta (guardado), senão null; nunca inventa bloqueio.
+  @override
+  Future<AgeStatus?> loadAgeStatus() async {
+    final uid = _client.auth.currentUser?.id;
+    if (uid == null) return null;
+    try {
+      final raw = await _client
+          .rpc<dynamic>('get_my_age_status')
+          .withRequestTimeout();
+      final json = Map<String, dynamic>.from(raw as Map);
+      await _prefs.setString(_ageKey(uid), jsonEncode(json));
+      return AgeStatus.fromJson(json);
+    } catch (_) {
+      final cached = _prefs.getString(_ageKey(uid));
+      if (cached == null) return null;
+      try {
+        return AgeStatus.fromJson(
+          Map<String, dynamic>.from(jsonDecode(cached) as Map),
+        );
+      } catch (_) {
+        return null;
+      }
     }
   }
 
