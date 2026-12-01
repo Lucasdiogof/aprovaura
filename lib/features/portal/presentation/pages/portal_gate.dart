@@ -414,6 +414,11 @@ class PortalShell extends StatelessWidget {
             t('Correção por IA', 'AI feedback', 'Corrección por IA'),
           ),
           _NavItem(
+            '/partners/essay-reports',
+            LucideIcons.flag,
+            t('Denúncias da IA', 'AI reports', 'Denuncias de la IA'),
+          ),
+          _NavItem(
             '/partners/audit',
             LucideIcons.shieldCheck,
             t('Auditoria', 'Audit', 'Auditoría'),

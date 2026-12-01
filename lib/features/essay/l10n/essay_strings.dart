@@ -471,6 +471,36 @@ class EssayStrings {
     AppLanguage.spanish => 'La corrección automática no está disponible para esta cuenta por ahora. Tu redacción quedó guardada en tu historial.',
   };
 
+  String get aiAgeUnknownBody => switch (language) {
+    AppLanguage.portuguese => 'Para usar a correção por IA precisamos saber sua idade. Sua redação está salva e nenhuma correção foi consumida.',
+    AppLanguage.english => 'To use AI marking we need to know your age. Your essay is saved and no marking was used.',
+    AppLanguage.spanish => 'Para usar la corrección por IA necesitamos saber tu edad. Tu redacción está guardada y no se consumió ninguna corrección.',
+  };
+
+  String get aiAgeInformAction => switch (language) {
+    AppLanguage.portuguese => 'Informar data de nascimento',
+    AppLanguage.english => 'Enter date of birth',
+    AppLanguage.spanish => 'Indicar fecha de nacimiento',
+  };
+
+  String get aiGuardianBody => switch (language) {
+    AppLanguage.portuguese => 'A correção por IA para menores de 18 anos depende da autorização de um responsável. Sua redação está salva e nenhuma correção foi consumida.',
+    AppLanguage.english => "AI marking for people under 18 depends on a guardian's authorization. Your essay is saved and no marking was used.",
+    AppLanguage.spanish => 'La corrección por IA para menores de 18 años depende de la autorización de un responsable. Tu redacción está guardada y no se consumió ninguna corrección.',
+  };
+
+  String get aiGuardianAction => switch (language) {
+    AppLanguage.portuguese => 'Pedir autorização ao responsável',
+    AppLanguage.english => 'Ask guardian for authorization',
+    AppLanguage.spanish => 'Pedir autorización al responsable',
+  };
+
+  String get aiGuardianPendingBody => switch (language) {
+    AppLanguage.portuguese => 'Aguardando a autorização do responsável. Sua redação está salva e nenhuma correção foi consumida.',
+    AppLanguage.english => "Waiting for your guardian's authorization. Your essay is saved and no marking was used.",
+    AppLanguage.spanish => 'Esperando la autorización del responsable. Tu redacción está guardada y no se consumió ninguna corrección.',
+  };
+
   String get reportAction => switch (language) {
     AppLanguage.portuguese => 'Denunciar esta correção',
     AppLanguage.english => 'Report this marking',

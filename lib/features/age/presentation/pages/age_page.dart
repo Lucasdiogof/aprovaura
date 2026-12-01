@@ -1,6 +1,7 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/features/age/domain/age_status.dart';
 import 'package:aura/features/age/l10n/age_strings.dart';
@@ -11,8 +12,11 @@ import 'package:aura/shared/widgets/app_button.dart';
 /// Tela neutra de data de nascimento (gate `ageRequired`). Sem valor inicial e sem qualquer dica de idade
 /// mínima: a data só serve para adequar o app; a restrição de menores é decidida pelo servidor.
 class AgePage extends StatefulWidget {
-  const AgePage({required this.onSignOut, this.now, super.key});
+  const AgePage({required this.onSignOut, this.now, this.leaveLabel, super.key});
   final VoidCallback onSignOut;
+
+  /// Troca o rótulo "sair" quando a tela é aberta fora do gate (ex.: a partir da correção por IA).
+  final String? leaveLabel;
 
   /// Só para teste.
   final DateTime Function()? now;
@@ -134,11 +138,29 @@ class _AgePageState extends State<AgePage> {
             ),
             TextButton(
               onPressed: st.busy ? null : widget.onSignOut,
-              child: Text(s.signOut),
+              child: Text(widget.leaveLabel ?? s.signOut),
             ),
           ],
         );
       },
     );
   }
+}
+
+/// Abre a tela de data de nascimento FORA do gate (ex.: a partir da correção por IA, sem bloquear o app).
+/// Fecha sozinha quando a data é salva; "cancelar" volta sem salvar.
+Future<void> showBirthDatePage(BuildContext context) {
+  final s = AgeStrings(context.read<LocaleCubit>().state);
+  return Navigator.of(context).push<void>(
+    MaterialPageRoute(
+      builder: (ctx) => BlocProvider(
+        create: (_) => sl<AgeCubit>(),
+        child: BlocListener<AgeCubit, AgeState>(
+          listenWhen: (a, b) => a.busy && !b.busy && b.error == null,
+          listener: (ctx, _) => Navigator.of(ctx).pop(),
+          child: AgePage(onSignOut: () => Navigator.of(ctx).pop(), leaveLabel: s.cancel),
+        ),
+      ),
+    ),
+  );
 }

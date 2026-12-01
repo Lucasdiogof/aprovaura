@@ -43,6 +43,7 @@ Future<void> showGuardianRequestSheet(
   BuildContext context, {
   required String? ownEmail,
   bool wantShare = true,
+  String? intro,
 }) {
   final s = AgeStrings(context.read<LocaleCubit>().state);
   return showModalBottomSheet<void>(
@@ -64,7 +65,7 @@ Future<void> showGuardianRequestSheet(
             children: [
               Text(s.requestTitle, style: Theme.of(ctx).textTheme.titleLarge),
               const SizedBox(height: 8),
-              AgeBody(s.shareIntro),
+              AgeBody(intro ?? s.shareIntro),
               const SizedBox(height: 16),
               GuardianRequestForm(
                 ownEmail: ownEmail,
