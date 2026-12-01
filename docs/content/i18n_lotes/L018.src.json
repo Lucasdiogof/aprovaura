@@ -1,0 +1,1080 @@
+[
+ {
+  "id": "d034933e-bc7e-161d-9fa8-66a4e37794d5",
+  "root": "Ondulatória",
+  "prompt": "Uma ambulância com sirene de 700 Hz aproxima-se de um observador parado, com velocidade de 30 m/s. A velocidade do som no ar é 340 m/s. Qual é a frequência percebida pelo observador?",
+  "options": [
+   "767,7 Hz",
+   "643,2 Hz",
+   "670,0 Hz",
+   "730,0 Hz"
+  ],
+  "correct_index": 0,
+  "explanation": "Com a fonte se aproximando, a frequência percebida é f' = f·v/(v − vs) = 700·340/310 = 767,7 Hz. O valor 643,2 Hz usa v + vs, que vale na situação de afastamento. O valor 730,0 Hz soma a velocidade da fonte à frequência, misturando grandezas de natureza diferente. O valor 670,0 Hz subtrai a velocidade da fonte da frequência, o mesmo erro com sinal oposto.",
+  "pt_hash": "cc70f2653864644b"
+ },
+ {
+  "id": "f5a5a688-c826-8ef8-fece-59e85adf3809",
+  "root": "Ondulatória",
+  "prompt": "Duas ondas sonoras de mesma frequência e mesma amplitude chegam a um ponto em oposição de fase, e o som é muito reduzido no local. O que ocorreu com a energia das ondas?",
+  "options": [
+   "A energia das ondas foi destruída no ponto, pois dois movimentos opostos se aniquilam e deixam de existir.",
+   "A energia foi redistribuída para outras regiões do espaço, onde ocorre interferência construtiva, e o total se conserva.",
+   "A energia foi transferida para a frequência, que aumentou nesse ponto, o que explica a redução da amplitude.",
+   "A energia foi absorvida pelo ar daquele ponto, que aquece o suficiente para anular totalmente as duas ondas."
+  ],
+  "correct_index": 1,
+  "explanation": "Na interferência destrutiva a amplitude resultante é nula, mas a energia não desaparece: ela se concentra em outros pontos, onde a interferência é construtiva, e o balanço total se mantém. A ideia de aniquilação viola a conservação. A frequência das ondas não muda com a superposição. O ar não precisa aquecer, pois não há energia absorvida no ponto de silêncio.",
+  "pt_hash": "50fff9a3b9b37a94"
+ },
+ {
+  "id": "06239041-4159-f31d-92be-80ae42ca6cfa",
+  "root": "Óptica",
+  "prompt": "Duas lentes delgadas convergentes, de distâncias focais 20 cm e 30 cm, são justapostas, com os eixos coincidentes. Qual é a distância focal da associação?",
+  "options": [
+   "50,0 cm",
+   "25,0 cm",
+   "10,0 cm",
+   "12,0 cm"
+  ],
+  "correct_index": 3,
+  "explanation": "Em lentes justapostas as vergências se somam: 1/f = 1/20 + 1/30 = 1/12, logo f = 12,0 cm. O valor 25,0 cm é a média aritmética das distâncias focais. O valor 50,0 cm soma as distâncias focais, em vez das vergências. O valor 10,0 cm subtrai as distâncias focais, o que não corresponde a nenhuma associação de lentes convergentes.",
+  "pt_hash": "dc4a4b535ac3739f"
+ },
+ {
+  "id": "115a0445-0415-18f1-5606-4a6c259ce7fd",
+  "root": "Óptica",
+  "prompt": "Uma lupa simples é uma lente convergente de distância focal 10 cm. Um inseto de 3 cm de altura é posicionado a 15 cm da lente, sobre o eixo. Qual o módulo da altura da imagem formada?",
+  "options": [
+   "4,5 cm",
+   "1,5 cm",
+   "6,0 cm",
+   "9,0 cm"
+  ],
+  "correct_index": 2,
+  "explanation": "Por Gauss, 1/p' = 1/10 − 1/15 = 1/30, então p' = 30 cm. O aumento é A = -p'/p = -2, e a altura da imagem é 2 × 3 = 6 cm (real e invertida). O valor 1,5 cm resulta de usar o inverso do aumento. O valor 9 cm usa p'/f em vez de p'/p. O valor 4,5 cm usa p/f como aumento. Em todos o erro está na razão usada para calcular o aumento linear.",
+  "pt_hash": "f600c0ad19e8a531"
+ },
+ {
+  "id": "1454c50d-37e1-df29-208c-acc4ff2c4c1f",
+  "root": "Óptica",
+  "prompt": "Um espelho côncavo tem distância focal de 20 cm. Um objeto está a 80 cm do espelho. A que distância do espelho se forma a imagem, em cm? (1/f = 1/p + 1/p′)",
+  "options": [
+   "26,67 cm",
+   "60 cm",
+   "100 cm",
+   "16 cm"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: 1/p′ = 1/20 − 1/80 → p′ = 26,67 cm. O valor correto é 26,67 cm. Os demais valores vêm de erros comuns de raciocínio: 60 cm resulta de quem subtraiu as distâncias em vez de aplicar a equação de Gauss; 100 cm resulta de quem somou as distâncias em vez de aplicar a equação de Gauss; 16 cm resulta de quem usou p + f no denominador. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "7807824dda8eeda1"
+ },
+ {
+  "id": "153af7ad-06c8-8541-8d66-432744198e2f",
+  "root": "Óptica",
+  "prompt": "Uma lente convergente delgada tem distância focal de 20 cm. Um objeto real é colocado a 30 cm da lente, sobre o eixo principal. Qual é a distância da imagem à lente?",
+  "options": [
+   "60,0 cm",
+   "12,0 cm",
+   "10,0 cm",
+   "50,0 cm"
+  ],
+  "correct_index": 0,
+  "explanation": "Pela equação de Gauss, 1/p' = 1/f − 1/p = 1/20 − 1/30 = 1/60, logo p' = 60,0 cm, imagem real. O valor 12,0 cm resulta de somar 1/f e 1/p em vez de subtrair. O valor 50,0 cm soma as distâncias, sem usar a equação. O valor 10,0 cm supõe que a imagem se forma na metade da distância focal, o que não ocorre para objeto fora do foco.",
+  "pt_hash": "1c505848f7b51d9d"
+ },
+ {
+  "id": "30a994e4-ddb4-5f19-61b8-414c3ecf202d",
+  "root": "Óptica",
+  "prompt": "Uma lupa é uma lente convergente usada para ler letras muito pequenas. Quais as características da imagem obtida e a posição do objeto em relação à lente?",
+  "options": [
+   "Imagem virtual, invertida e menor que o objeto, com o objeto posicionado entre o foco e a lente.",
+   "Imagem real, invertida e maior que o objeto, com o objeto posicionado entre o foco e a lente.",
+   "Imagem virtual, direita e maior que o objeto, com o objeto posicionado entre o foco e a lente.",
+   "Imagem real, direita e maior que o objeto, com o objeto posicionado além do dobro da distância focal."
+  ],
+  "correct_index": 2,
+  "explanation": "Com o objeto entre o foco e a lente convergente, os raios emergentes divergem; o olho vê a prolongação desses raios, que forma uma imagem virtual, direita e ampliada. Imagem real exigiria o objeto além do foco, e seria invertida. Imagem menor é característica de lente divergente, não da lupa. Imagem virtual invertida não existe em lente delgada, e imagem real direita também não.",
+  "pt_hash": "13ed7aa012a1543a"
+ },
+ {
+  "id": "3f2afb72-c5a9-5de0-a95c-be28b8576b51",
+  "root": "Óptica",
+  "prompt": "Um espelho esférico côncavo tem distância focal de 20 cm. Um objeto é colocado a 30 cm do vértice do espelho, sobre o eixo principal. A que distância do espelho se forma a imagem?",
+  "options": [
+   "10 cm",
+   "12 cm",
+   "50 cm",
+   "60 cm"
+  ],
+  "correct_index": 3,
+  "explanation": "Pela equação de Gauss, 1/f = 1/p + 1/p', logo 1/p' = 1/20 − 1/30 = 1/60 e p' = 60 cm, imagem real e invertida, à frente do espelho. O valor 12 cm resulta de tratar o espelho como convexo (f negativo). O valor 50 cm vem de somar f e p, o que não é previsto na equação. O valor 10 cm resulta de subtrair as distâncias em vez de usar os inversos.",
+  "pt_hash": "17811d6f927d940e"
+ },
+ {
+  "id": "5e214d23-14ba-7e78-98c5-9bf967577be7",
+  "root": "Óptica",
+  "prompt": "Um espelho esférico forma, de um objeto situado a 30 cm de seu vértice, uma imagem real e invertida com o dobro do tamanho do objeto. Qual é a distância focal do espelho?",
+  "options": [
+   "20,0 cm",
+   "10,0 cm",
+   "60,0 cm",
+   "45,0 cm"
+  ],
+  "correct_index": 0,
+  "explanation": "O aumento −2 dá p' = 60 cm. Pela equação de Gauss, 1/f = 1/30 + 1/60 = 1/20, e f = 20,0 cm. O valor 60,0 cm é a posição da imagem, confundida com a distância focal. O valor 45,0 cm é a média entre as posições do objeto e da imagem. O valor 10,0 cm supõe que o objeto está a três focos, o que daria aumento diferente de −2.",
+  "pt_hash": "25da804c186291ac"
+ },
+ {
+  "id": "66b0f30a-faf0-0297-7ddd-e68bcb606f6e",
+  "root": "Óptica",
+  "prompt": "Um forno solar utiliza um espelho côncavo parabólico para concentrar a luz do Sol, cujos raios chegam paralelos ao eixo, e a panela é fixada no foco. Se o raio de curvatura do espelho é 2,4 m, a que distância do vértice deve ficar a panela?",
+  "options": [
+   "2,4 m",
+   "0,6 m",
+   "1,2 m",
+   "4,8 m"
+  ],
+  "correct_index": 2,
+  "explanation": "Raios paralelos ao eixo convergem para o foco, que está a f = R/2 = 1,2 m do vértice. O valor 2,4 m coloca a panela no centro de curvatura, onde a luz não está concentrada. O valor 0,6 m divide o raio por 4, como se f = R/4. O valor 4,8 m dobra o raio, afastando a panela para além do centro.",
+  "pt_hash": "eb9ecee6c95d5536"
+ },
+ {
+  "id": "77ff8976-0a07-2690-4d55-040d0b6ef504",
+  "root": "Óptica",
+  "prompt": "Um espelho côncavo de distância focal 30 cm é usado como espelho de barbear: o rosto fica a 10 cm do vértice. Qual é o aumento linear transversal, com sinal positivo para imagem direita?",
+  "options": [
+   "-1,5",
+   "3,0",
+   "0,7",
+   "1,5"
+  ],
+  "correct_index": 3,
+  "explanation": "A imagem fica em p' = −15 cm (virtual). O aumento é A = −p'/p = 1,5: direita e uma vez e meia maior que o rosto. O valor -1,5 troca o sinal, indicando imagem invertida, o que ocorreria só com objeto além do foco. O valor 3,0 divide a distância focal pela do objeto, sem usar a posição da imagem. O valor 0,7 inverte a razão e mantém o sinal, confundindo aumento com seu recíproco.",
+  "pt_hash": "826017ec84773dec"
+ },
+ {
+  "id": "7ab7d08f-81d1-c2c3-c61e-701031531065",
+  "root": "Óptica",
+  "prompt": "Um projetor de slides usa uma lente convergente de distância focal 10 cm e produz a imagem nítida em uma tela situada a 110 cm da lente. A que distância da lente deve estar o slide?",
+  "options": [
+   "120,0 cm",
+   "100,0 cm",
+   "11,0 cm",
+   "10,0 cm"
+  ],
+  "correct_index": 2,
+  "explanation": "A tela fornece a posição da imagem real (p' = 110 cm). Gauss dá 1/p = 1/10 − 1/110 = 10/110, logo p = 11,0 cm, ligeiramente além do foco. O valor 10,0 cm supõe o slide exatamente no foco, quando a imagem iria ao infinito. O valor 100,0 cm subtrai as distâncias em vez de usar a equação. O valor 120,0 cm soma as distâncias, resultado sem sentido para a equação de Gauss.",
+  "pt_hash": "893ab3eee0cb72d5"
+ },
+ {
+  "id": "8e6d520c-d7a9-48d4-46ec-e14869150b4f",
+  "root": "Óptica",
+  "prompt": "Os espelhos retrovisores externos de muitos veículos são convexos e trazem a inscrição de que os objetos estão mais próximos do que parecem. Qual característica do espelho explica esse aviso?",
+  "options": [
+   "A imagem é virtual, direita e menor que o objeto, e o espelho oferece um campo visual mais amplo que o de um espelho plano.",
+   "A imagem é virtual, direita e do mesmo tamanho que o objeto, e o espelho oferece o mesmo campo visual que um espelho plano.",
+   "A imagem é real, invertida e menor que o objeto, e o espelho oferece um campo visual mais amplo que o de um espelho plano.",
+   "A imagem é virtual, direita e maior que o objeto, e o espelho oferece um campo visual mais estreito que o de um espelho plano."
+  ],
+  "correct_index": 0,
+  "explanation": "O espelho convexo sempre forma imagem virtual, direita e menor; como a imagem é reduzida, o motorista julga o objeto mais distante, daí o aviso, e o campo visual cresce. Imagem real e invertida não ocorre em espelho convexo com objeto real. Imagem maior com campo estreito descreve um espelho côncavo. Imagem do mesmo tamanho e igual campo é a característica do espelho plano.",
+  "pt_hash": "c68df7aa4949374e"
+ },
+ {
+  "id": "92a10bb7-0ab1-9343-0268-f1dff64f8e14",
+  "root": "Óptica",
+  "prompt": "Uma lente convergente tem distância focal de 24 cm. Um objeto é colocado a 34 cm da lente. A que distância da lente se forma a imagem, em cm? (Use 1/f = 1/p + 1/p′.)",
+  "options": [
+   "58 cm",
+   "10 cm",
+   "14,07 cm",
+   "81,60 cm"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: 1/p′ = 1/24 − 1/34 → p′ = 24·34/(34 − 24) = 81,60 cm. O valor correto é 81,60 cm. Os demais valores vêm de erros comuns de raciocínio: 10 cm resulta de quem subtraiu as distâncias em vez de aplicar a equação de Gauss; 58 cm resulta de quem somou as distâncias em vez de aplicar a equação de Gauss; 14,07 cm resulta de quem somou os inversos com o sinal trocado (usou p + f no denominador). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "0ccb850c72b14ad0"
+ },
+ {
+  "id": "abcda3b8-270b-5124-1b71-cff77703a56b",
+  "root": "Óptica",
+  "prompt": "Um espelho esférico côncavo tem distância focal de 15 cm. Um objeto é colocado a 45 cm do vértice, sobre o eixo principal. Qual é a posição da imagem, com sinal positivo para imagem real?",
+  "options": [
+   "60,0 cm",
+   "22,5 cm",
+   "-22,5 cm",
+   "30,0 cm"
+  ],
+  "correct_index": 1,
+  "explanation": "Pela equação de Gauss, 1/p' = 1/15 − 1/45 = 2/45, de modo que p' = 22,5 cm, imagem real, na frente do espelho. O valor -22,5 cm tem o módulo certo, mas o sinal inverte a natureza da imagem. O valor 60,0 cm soma as distâncias, sem usar a equação. O valor 30,0 cm toma a média entre a distância focal e a do objeto, sem fundamento óptico.",
+  "pt_hash": "4037e3d5dfe193d3"
+ },
+ {
+  "id": "ae19f2d6-16de-7f6e-3a45-17fbe1f50215",
+  "root": "Óptica",
+  "prompt": "Um espelho esférico convexo tem raio de curvatura de 60 cm. Um objeto real é colocado a 30 cm do vértice. Adotando sinal negativo para distâncias do lado virtual, qual é a posição da imagem?",
+  "options": [
+   "15,0 cm",
+   "60,0 cm",
+   "-15,0 cm",
+   "-30,0 cm"
+  ],
+  "correct_index": 2,
+  "explanation": "No espelho convexo f = −R/2 = −30 cm. Pela equação de Gauss, 1/p' = −1/30 − 1/30 = −1/15, ou seja, p' = -15,0 cm, imagem virtual atrás do espelho. O valor 15,0 cm tem o sinal trocado, o que indicaria imagem real, impossível em convexos. O valor -30,0 cm repete a distância focal, como se a imagem fosse formada no foco. O valor 60,0 cm é o raio de curvatura, que não é a posição da imagem.",
+  "pt_hash": "2ac5a7b932dd178e"
+ },
+ {
+  "id": "bc3ead0a-8cff-2ab5-d432-0299a63314ce",
+  "root": "Óptica",
+  "prompt": "Um oftalmologista receita óculos para hipermetropia com lente convergente de distância focal igual a 25 cm. Qual é a vergência (grau) dessa lente, em dioptrias?",
+  "options": [
+   "-4,00 di",
+   "25,00 di",
+   "4,00 di",
+   "0,25 di"
+  ],
+  "correct_index": 2,
+  "explanation": "A vergência é o inverso da distância focal em metros: V = 1/0,25 = 4,00 di, positiva por ser lente convergente. O valor 0,25 di é a própria distância focal em metros, sem inverter. O valor 25,00 di usa f em centímetros, sem converter a unidade. O valor -4,00 di tem módulo certo, mas sinal negativo, típico de lente divergente, o que contradiz a convergente receitada.",
+  "pt_hash": "e8820f9e821121c5"
+ },
+ {
+  "id": "bfee3495-79b5-2750-468a-4a2a64624be2",
+  "root": "Óptica",
+  "prompt": "Um espelho esférico côncavo tem raio de curvatura de 60 cm. Qual é a sua distância focal, em cm?",
+  "options": [
+   "90 cm",
+   "30 cm",
+   "60 cm",
+   "120 cm"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: f = R/2 = 60/2 = 30 cm. O valor correto é 30 cm. Os demais valores vêm de erros comuns de raciocínio: 60 cm resulta de quem confundiu o raio de curvatura com a distância focal; 120 cm resulta de quem multiplicou o raio por 2; 90 cm resulta de quem somou raio e distância focal. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "1ead54a78c3f3214"
+ },
+ {
+  "id": "d70a628e-9218-6bc0-017e-46cdcdf132c5",
+  "root": "Óptica",
+  "prompt": "Uma criança hipermetrope só enxerga com nitidez objetos distantes; ao ler, a imagem se forma, em seu olho, atrás da retina. Qual lente corrige o problema e por quê?",
+  "options": [
+   "Lente divergente, que diminui a convergência dos raios e aproxima a imagem formada em direção à retina.",
+   "Lente convergente, que aumenta a convergência dos raios e leva a imagem para a retina.",
+   "Lente convergente, que compensa um globo ocular alongado e afasta a imagem formada dentro do olho.",
+   "Lente de faces paralelas, que desloca lateralmente os raios e corrige a posição da imagem na retina."
+  ],
+  "correct_index": 1,
+  "explanation": "Na hipermetropia o olho converge pouco para objetos próximos; uma lente convergente soma vergência e antecipa a formação da imagem sobre a retina. A divergente é a correção da miopia e afastaria ainda mais a imagem. O globo alongado é causa da miopia, não da hipermetropia. Uma lâmina de faces paralelas apenas desloca o raio, sem alterar a convergência do feixe.",
+  "pt_hash": "2fbcb2f655e312a2"
+ },
+ {
+  "id": "ec493144-c024-bd02-3f83-7d7aa1422ba9",
+  "root": "Óptica",
+  "prompt": "Uma pessoa míope não enxerga com nitidez objetos além de 50 cm do olho (ponto remoto). Para que objetos distantes sejam vistos com nitidez, ela precisa de uma lente que forme a imagem de objetos no infinito nesse ponto remoto. Qual é a vergência da lente corretiva, em dioptrias?",
+  "options": [
+   "-2,00 di",
+   "-0,50 di",
+   "2,00 di",
+   "-0,02 di"
+  ],
+  "correct_index": 0,
+  "explanation": "A lente deve ter foco no ponto remoto, com imagem virtual do mesmo lado do objeto: f = −0,5 m e V = 1/f = -2,00 di. O valor 2,00 di tem sinal contrário, de lente convergente, que agravaria a miopia. O valor -0,50 di usa a distância em metros como se fosse a vergência, sem inverter. O valor -0,02 di inverte o valor em centímetros, sem converter para metros.",
+  "pt_hash": "693c633fa897dd56"
+ },
+ {
+  "id": "f47535f6-a4cf-ff08-5821-90f961b528ed",
+  "root": "Óptica",
+  "prompt": "Um objeto de 4 cm de altura é colocado a 15 cm de uma lente convergente de distância focal 10 cm. Considerando a altura positiva quando a imagem é direita, qual é a altura da imagem?",
+  "options": [
+   "-12,0 cm",
+   "-8,0 cm",
+   "8,0 cm",
+   "-2,0 cm"
+  ],
+  "correct_index": 1,
+  "explanation": "A imagem fica a p' = 30 cm, e o aumento é A = −p'/p = −2. A altura é 4 × (−2) = -8,0 cm, sinal negativo por ser invertida (imagem real). O valor 8,0 cm esquece de registrar a inversão. O valor -2,0 cm é o próprio aumento, sem multiplicar pela altura do objeto. O valor -12,0 cm divide por f em vez de p, ao calcular o aumento.",
+  "pt_hash": "7fc7b7eadc509312"
+ },
+ {
+  "id": "fa66fb43-bb22-f8e5-28d7-fc46a23b7aee",
+  "root": "Óptica",
+  "prompt": "Um objeto real é colocado exatamente sobre o centro de curvatura de um espelho esférico côncavo, de raio R. Qual afirmação descreve corretamente a imagem?",
+  "options": [
+   "A imagem é real, invertida e menor que o objeto, formando-se entre o foco e o centro de curvatura do espelho.",
+   "A imagem é real, invertida, do mesmo tamanho do objeto e se forma no próprio centro de curvatura.",
+   "A imagem é virtual, direita e maior que o objeto, formando-se atrás do vértice do espelho côncavo usado.",
+   "A imagem não se forma, pois os raios refletidos saem paralelos ao eixo principal depois da reflexão."
+  ],
+  "correct_index": 1,
+  "explanation": "Com p = R = 2f, a equação de Gauss dá p' = 2f = R e o aumento vale −1: imagem real, invertida e do mesmo tamanho, no mesmo ponto. A imagem menor entre foco e centro ocorre quando o objeto está além do centro. Imagem virtual maior exige objeto entre foco e vértice. Raios refletidos paralelos ao eixo ocorrem quando o objeto está sobre o foco.",
+  "pt_hash": "c5af509e4bd1afab"
+ },
+ {
+  "id": "fce04b21-54c5-7305-6c2d-375f4b3aab66",
+  "root": "Óptica",
+  "prompt": "Um maquiador procura um espelho que forneça imagem ampliada do rosto, mantendo-a direita. Qual escolha de espelho e de posição atende a esse requisito?",
+  "options": [
+   "Espelho côncavo, com o rosto colocado além do centro de curvatura, de modo que a imagem seja virtual, direita e maior.",
+   "Espelho côncavo, com o rosto colocado entre o foco e o vértice, de modo que a imagem seja virtual, direita e maior.",
+   "Espelho côncavo, com o rosto colocado exatamente sobre o foco, de modo que a imagem seja real, invertida e maior.",
+   "Espelho convexo, com o rosto colocado em qualquer posição diante dele, de modo que a imagem seja virtual, direita e maior."
+  ],
+  "correct_index": 1,
+  "explanation": "O côncavo com objeto entre foco e vértice produz imagem virtual, direita e ampliada. Com o rosto além do centro de curvatura a imagem é real, invertida e menor, não virtual e maior. O convexo só gera imagens reduzidas. Com o objeto sobre o foco os raios refletidos saem paralelos, e não se forma imagem real a distância finita.",
+  "pt_hash": "16949837e0745f6b"
+ },
+ {
+  "id": "2e42aac7-a8ff-b90e-7e25-70a379e4a986",
+  "root": "Química Ambiental e Cotidiano",
+  "prompt": "A reciclagem de latas de alumínio é considerada ambientalmente vantajosa. Do ponto de vista químico e energético, a principal razão é que a reciclagem",
+  "options": [
+   "evita que o alumínio se decomponha no solo em alumina, que contamina lençóis freáticos",
+   "dispensa a eletrólise da alumina, que gasta muita energia, pois o metal só é refundido",
+   "remove o oxigênio da liga na fusão e dá um metal mais puro que o extraído da bauxita",
+   "converte o alumínio em ferro, que exige menos energia na etapa de fabricação seguinte"
+  ],
+  "correct_index": 1,
+  "explanation": "O alumínio é obtido da alumina (Al₂O₃) por eletrólise, processo que consome muita energia elétrica. O metal da lata já está reduzido, e basta fundi-lo, com economia grande de energia e de matéria-prima. A fusão não purifica o metal em relação ao da bauxita. Não há conversão de alumínio em ferro. O alumínio forma camada de óxido protetora e não se decompõe de modo a contaminar águas subterrâneas.",
+  "pt_hash": "53daf553e3bfdeab"
+ },
+ {
+  "id": "3eac8fb9-4e2c-2deb-22ef-3558a41913ff",
+  "root": "Química Ambiental e Cotidiano",
+  "prompt": "Perto de usinas que queimam carvão e óleo combustível com alto teor de enxofre, observou-se que a chuva passou a corroer estátuas de mármore e a acidificar lagos. Qual o principal poluente responsável por esse efeito e a transformação que o explica?",
+  "options": [
+   "CO, que se liga à água na atmosfera formando ácido fórmico em grande quantidade",
+   "SO₂, que reage com água e oxigênio na atmosfera formando ácido sulfúrico",
+   "CFCs, que reagem com a água na atmosfera formando ácido clorídrico e fluorídrico",
+   "CH₄, que reage com o oxigênio na atmosfera formando ácido carbônico concentrado"
+  ],
+  "correct_index": 1,
+  "explanation": "A queima do combustível com enxofre libera SO₂, que, ao reagir com oxigênio e água da atmosfera, forma ácido sulfúrico (e os óxidos de nitrogênio formam ácido nítrico), fortemente ácido e capaz de atacar o carbonato de cálcio do mármore. Os CFCs destroem a camada de ozônio e não acidificam a chuva. O metano contribui para o efeito estufa. O CO é tóxico por ligar-se à hemoglobina, e não é o principal causador da acidez da chuva.",
+  "pt_hash": "47fd0af8e1ffe289"
+ },
+ {
+  "id": "66df7cd5-a5cf-90a3-9e1c-8c655894d20f",
+  "root": "Química Ambiental e Cotidiano",
+  "prompt": "Duas amostras de chuva foram coletadas: uma com pH 4, em região industrial, e outra com pH 6, em região rural. Considerando pH = -log[H⁺], a concentração de íons H⁺ na amostra de pH 4 é maior que na de pH 6 em",
+  "options": [
+   "1,5 vez",
+   "100 vezes",
+   "2 vezes",
+   "10 vezes"
+  ],
+  "correct_index": 1,
+  "explanation": "A escala de pH é logarítmica: cada unidade a menos multiplica por 10 a concentração de H⁺. Entre pH 6 e pH 4 há duas unidades, de modo que a razão é 10² = 100. Responder 2 trata a escala como linear, usando a diferença dos valores. Responder 10 considera apenas uma unidade de diferença. Responder 1,5 divide 6 por 4, o que não tem sentido em escala logarítmica.",
+  "pt_hash": "fb55852c4d7ec81b"
+ },
+ {
+  "id": "777ed7ff-8664-6c0a-c8fb-a7c3a836a9b8",
+  "root": "Química Ambiental e Cotidiano",
+  "prompt": "Em regiões industriais, a chuva pode ter pH muito inferior ao da chuva natural. A principal origem desse fenômeno, associada à queima de combustíveis fósseis com enxofre, é",
+  "options": [
+   "a dissolução do CO₂ em excesso, que sozinho reduz o pH da chuva a valores próximos de 2",
+   "a emissão de CFCs, que reagem com a água da chuva formando ácido clorídrico",
+   "a evaporação de águas marinhas, que lança NaCl na atmosfera e acidifica a chuva",
+   "a oxidação do SO₂ emitido a SO₃, que reage com a água da chuva formando ácido sulfúrico"
+  ],
+  "correct_index": 3,
+  "explanation": "A queima de combustíveis com enxofre libera SO₂, oxidado a SO₃, que com a água forma H₂SO₄, ácido forte que reduz muito o pH. O CO₂ forma ácido carbônico, fraco, e leva o pH da chuva natural a cerca de 5,6, longe de 2. Os CFCs afetam a camada de ozônio e não são fonte relevante de acidez. O NaCl é sal de ácido e base fortes, e não altera de modo significativo o pH da chuva.",
+  "pt_hash": "89e4ddc7220a9e15"
+ },
+ {
+  "id": "b3e95d89-09bc-c3d2-eb34-69d26b50a538",
+  "root": "Química Ambiental e Cotidiano",
+  "prompt": "A redução da camada de ozônio estratosférica está associada ao uso, no passado, de CFCs em aerossóis e refrigeradores. O mecanismo principal envolvido é",
+  "options": [
+   "a quebra do CFC pelo UV libera átomos de cloro, que catalisam a decomposição do O₃ em O₂",
+   "a reação direta do CFC com o O₂, que consome o oxigênio e impede a formação de O₃",
+   "a dissolução do CFC em vapor de água, formando ácido que corrói a camada de ozônio",
+   "a absorção de calor pelo CFC, que aquece a estratosfera e converte O₃ em O₂"
+  ],
+  "correct_index": 0,
+  "explanation": "Na estratosfera, a radiação UV rompe a ligação C-Cl dos CFCs e libera átomos de cloro, que reagem com O₃ e se regeneram, de modo que cada átomo destrói muitas moléculas, como um catalisador. O aquecimento pela absorção de calor é característica do efeito estufa, outro fenômeno. A formação de O₃ depende de O₂ e UV, e o CFC não consome O₂. A estratosfera é muito seca, e não há formação de ácido corrosivo.",
+  "pt_hash": "0d8ec5040400f6b6"
+ },
+ {
+  "id": "cf1a3e58-6ae4-2cb9-d4b5-3fff76facfb1",
+  "root": "Química Ambiental e Cotidiano",
+  "prompt": "A água da chuva em regiões sem poluição apresenta pH em torno de 5,6, ou seja, levemente ácido. Qual é a causa mais adequada desse fato?",
+  "options": [
+   "A água da chuva é pura, e valores de pH abaixo de 7 só ocorrem pela presença de metais pesados.",
+   "O nitrogênio presente no ar forma uma base fraca na água da chuva, que reduz o pH até 5,6.",
+   "O oxigênio atmosférico reage com a água e forma ácido sulfúrico, que torna a chuva naturalmente ácida.",
+   "O CO₂ atmosférico se dissolve na água e forma ácido carbônico, que se ioniza e libera íons H⁺."
+  ],
+  "correct_index": 3,
+  "explanation": "O CO₂ do ar se dissolve na água da chuva: CO₂ + H₂O <=> H₂CO₃, um ácido fraco que se ioniza e libera H⁺, levando o pH a cerca de 5,6 mesmo sem poluição. O oxigênio não forma ácido sulfúrico, pois falta enxofre; este surge de SO₂ e SO₃ de queima de combustíveis, e leva à chuva ácida propriamente dita (pH menor). Uma base reduziria a acidez, e não a aumentaria. A chuva em equilíbrio com o ar nunca é água pura, e metais pesados não são a causa dessa acidez natural.",
+  "pt_hash": "9497e8bbe15b5785"
+ },
+ {
+  "id": "4122a5ce-331e-85ad-05b8-cef358d1c1a6",
+  "root": "Química Inorgânica",
+  "prompt": "O leite de magnésia, suspensão de Mg(OH)₂, neutraliza o excesso de ácido clorídrico do estômago. A equação balanceada dessa neutralização é",
+  "options": [
+   "Mg(OH)₂ + 2 HCl → MgCl + 2 H₂O",
+   "Mg(OH)₂ + 2 HCl → MgCl₂ + 2 H₂O",
+   "Mg(OH)₂ + 2 HCl → MgCl₂ + H₂",
+   "Mg(OH)₂ + HCl → MgCl + H₂O"
+  ],
+  "correct_index": 1,
+  "explanation": "Ácido mais base forma sal e água. O magnésio tem carga 2+ e o cloreto 1-, então o sal é MgCl₂, e a conta de átomos fecha com 2 HCl e 2 H₂O. Fórmulas com MgCl não respeitam a neutralidade do sal. Liberar H₂ é característica de metal reagindo com ácido, e não de base neutralizada, além de a equação não ficar balanceada em hidrogênio e oxigênio.",
+  "pt_hash": "8905e37f06c9d0bd"
+ },
+ {
+  "id": "9e955017-3cab-ec00-927c-8279b8e586d6",
+  "root": "Química Inorgânica",
+  "prompt": "A cal virgem (CaO) é adicionada a solos ácidos e usada na caiação de paredes. Ao reagir com água, forma Ca(OH)₂, e a solução obtida colore a fenolftaleína de rosa. Esse comportamento classifica o CaO como",
+  "options": [
+   "óxido anfótero, que reage com ácidos e bases, mas não reage com água",
+   "óxido ácido, que reage com água formando ácido e com bases formando sal",
+   "óxido básico, que reage com água formando base e com ácidos formando sal",
+   "óxido neutro, que não reage com água, ácidos ou bases"
+  ],
+  "correct_index": 2,
+  "explanation": "A formação de Ca(OH)₂ em água, base que torna a fenolftaleína rosa, caracteriza um óxido básico, típico de metais alcalinos e alcalino-terrosos; ele também neutraliza ácidos formando sal e água. Um óxido ácido formaria ácido em água, como o SO₃. Óxidos anfóteros, como o ZnO, não reagem com água. Óxidos neutros, como o CO, não reagem com água, ácidos ou bases, e o CaO reage.",
+  "pt_hash": "772af0dca77858f4"
+ },
+ {
+  "id": "b9e7c9a0-3675-6971-824e-7c5fb40e382a",
+  "root": "Química Inorgânica",
+  "prompt": "A água sanitária contém hipoclorito de sódio, sal do ácido hipocloroso (HClO), usado como desinfetante. A fórmula desse sal e o número de oxidação do cloro nele são",
+  "options": [
+   "NaClO₂, com Nox do cloro igual a +3",
+   "NaClO, com Nox do cloro igual a +1",
+   "NaCl, com Nox do cloro igual a -1",
+   "NaClO₃, com Nox do cloro igual a +5"
+  ],
+  "correct_index": 1,
+  "explanation": "O prefixo hipo indica o menor Nox entre os oxiânions de cloro: em NaClO, Na é +1 e O é -2, logo o cloro é +1. O clorito, NaClO₂, tem cloro +3. O clorato, NaClO₃, tem cloro +5. O cloreto, NaCl, não tem oxigênio e o cloro é -1; trata-se do sal de cozinha, e não do desinfetante.",
+  "pt_hash": "9152478f4e305d35"
+ },
+ {
+  "id": "c4e715c4-406c-b838-070f-4d41c5a5547f",
+  "root": "Química Inorgânica",
+  "prompt": "Uma lâmina de ferro mergulhada em solução azul de sulfato de cobre(II) fica recoberta por camada avermelhada, e a solução perde gradualmente a cor azul. Esse resultado pode ser explicado porque",
+  "options": [
+   "o ferro age como catalisador e não sofre alteração, enquanto o Cu²⁺ se decompõe",
+   "o ferro é mais reativo que o cobre: oxida-se a Fe²⁺ e reduz o Cu²⁺ a cobre metálico",
+   "o cobre é mais reativo que o ferro e desloca o ferro, que se deposita na lâmina",
+   "ocorre dupla troca com formação de sulfato de ferro sólido, de cor avermelhada"
+  ],
+  "correct_index": 1,
+  "explanation": "Na fila de reatividade, o ferro está acima do cobre: Fe + Cu²⁺ → Fe²⁺ + Cu. O cobre depositado é vermelho-alaranjado, e o azul some porque os íons Cu²⁺ são consumidos. Se o cobre fosse mais reativo, nada ocorreria com o ferro. A dupla troca entre sais não explica o depósito metálico, e o sulfato de ferro(II) é solúvel. O ferro é reagente e passa a Fe²⁺, portanto não é catalisador.",
+  "pt_hash": "145e842cda954a11"
+ },
+ {
+  "id": "dc0ef75e-321f-225b-b3ab-11e08f2d46a6",
+  "root": "Química Inorgânica",
+  "prompt": "O óxido de cálcio (cal virgem, CaO) é adicionado à água em obras e reage formando Ca(OH)₂. Esse comportamento permite classificar o CaO como:",
+  "options": [
+   "óxido básico, pois reage com água formando uma base.",
+   "óxido ácido, pois reage com água formando um ácido.",
+   "óxido neutro, pois não reage com água nem com ácidos ou bases.",
+   "peróxido, pois possui oxigênio em um estado de oxidação -1."
+  ],
+  "correct_index": 0,
+  "explanation": "Óxidos de metais alcalinos e alcalino-terrosos, como o CaO, reagem com água formando bases (CaO + H₂O -> Ca(OH)₂) e com ácidos formando sais: são óxidos básicos. Óxidos ácidos, em geral de ametais como SO₃ e CO₂, formam ácidos ao reagir com água. Óxidos neutros, como CO, não reagem com água. Peróxidos contêm o grupo O₂ com oxigênio de Nox -1, o que não é o caso no CaO, em que o oxigênio tem Nox -2.",
+  "pt_hash": "55c4343b835e655b"
+ },
+ {
+  "id": "063c5f5e-f59e-13c8-5bd9-1e062b957a60",
+  "root": "Química Orgânica",
+  "prompt": "O propeno reage com HBr, e o produto principal segue a regra de Markovnikov: o hidrogênio liga-se ao carbono da dupla que já possui mais hidrogênios. O produto principal da reação é o",
+  "options": [
+   "2,2-dibromopropano",
+   "2-bromopropano",
+   "1-bromopropano",
+   "1,2-dibromopropano"
+  ],
+  "correct_index": 1,
+  "explanation": "Em CH₂=CH-CH₃ o carbono 1 tem dois hidrogênios, e o carbono 2 tem um. O H adiciona-se ao carbono 1 e o bromo ao carbono 2, formando CH₃-CHBr-CH₃, o 2-bromopropano. O 1-bromopropano seria o produto contrário à regra. Os dibromopropanos exigiriam duas moléculas de bromo e uma reação com Br₂, e não com HBr, pois a adição de HBr introduz um único átomo de bromo.",
+  "pt_hash": "79d1b7e827962d10"
+ },
+ {
+  "id": "0a94b6a5-99fa-6e33-dfab-380349e81ca1",
+  "root": "Química Orgânica",
+  "prompt": "O ácido acético reage com o etanol, em meio ácido e com aquecimento, formando acetato de etila (aroma de fruta) e água. Essa reação é classificada como:",
+  "options": [
+   "combustão, reação com oxigênio que forma dióxido de carbono e água.",
+   "hidrogenação, reação de adição de H₂ a uma ligação dupla carbono-carbono.",
+   "esterificação, reação entre ácido carboxílico e álcool que produz éster e água.",
+   "saponificação, reação de um éster com base forte que produz sal e álcool."
+  ],
+  "correct_index": 2,
+  "explanation": "A reação de um ácido carboxílico com um álcool, com formação de éster e água, é a esterificação. Hidrogenação é a adição de H₂ a insaturações, e aqui não há ligação dupla C=C. Saponificação é a hidrólise básica de um éster, a reação inversa em condições diferentes, que produz sal de ácido carboxílico e álcool. Combustão exigiria oxigênio como reagente e liberaria CO₂ e H₂O, o que não acontece nesse caso.",
+  "pt_hash": "7df78a84d2d711b6"
+ },
+ {
+  "id": "0af3250a-2bd8-2afe-d731-ee0ea10ed1cc",
+  "root": "Química Orgânica",
+  "prompt": "A reciclagem mecânica consiste em fundir e remoldar o plástico usado. Ela é viável para o polietileno, mas inviável para a baquelite, usada em cabos de panela. Essa diferença se explica porque",
+  "options": [
+   "o polietileno tem ligações cruzadas fortes entre as cadeias, que se rompem com o calor",
+   "o polietileno tem cadeias sem ligações cruzadas e amolece; a baquelite forma uma rede que não funde",
+   "o polietileno é polímero de condensação e a baquelite é de adição, e só os de condensação fundem",
+   "a baquelite tem cadeias lineares curtas, que se decompõem antes de qualquer aquecimento"
+  ],
+  "correct_index": 1,
+  "explanation": "O polietileno é termoplástico: suas cadeias, sem ligações cruzadas, deslizam umas sobre as outras com o aquecimento e permitem nova moldagem. A baquelite é termorrígida: forma uma rede tridimensional de ligações covalentes que se decompõe antes de fundir. O tipo de reação de formação não determina se funde. A baquelite não tem cadeias lineares curtas. As ligações cruzadas fortes são da baquelite, e não do polietileno.",
+  "pt_hash": "2159568bc53de4f4"
+ },
+ {
+  "id": "1769ab06-ec09-c3f3-42e8-3ca5b6001b3c",
+  "root": "Química Orgânica",
+  "prompt": "A borracha natural, poli-isopreno, é pouco resistente e pegajosa. Na vulcanização, ela é aquecida com enxofre, e o material fica mais elástico e resistente, como nos pneus. Nesse processo, o enxofre atua",
+  "options": [
+   "como catalisador, sem se incorporar à borracha ao final do processo de aquecimento",
+   "formando pontes entre cadeias vizinhas, que aumentam a resistência e a elasticidade",
+   "quebrando as cadeias em unidades menores, que deixam a borracha mais macia e pegajosa",
+   "saturando todas as duplas ligações e convertendo a borracha em polietileno comum"
+  ],
+  "correct_index": 1,
+  "explanation": "As pontes de enxofre ligam cadeias vizinhas (ligações cruzadas), limitando o deslizamento entre elas e fazendo o material voltar à forma original após esforço. Quebrar cadeias reduziria a resistência. O enxofre não converte a borracha em polietileno, e só parte das duplas é usada. O enxofre fica incorporado ao material nas pontes e não age como catalisador.",
+  "pt_hash": "a7e14f3c37e644b3"
+ },
+ {
+  "id": "244ac66f-4e55-c0ee-40fe-a975d524ac6a",
+  "root": "Química Orgânica",
+  "prompt": "Removedores de esmalte e colas contêm solventes como a butanona. A fórmula estrutural da butanona é",
+  "options": [
+   "CH₃-CH₂-CH₂-CHO",
+   "CH₃-CH₂-CH(OH)-CH₃",
+   "CH₃-CH₂-CH₂-COOH",
+   "CH₃-CO-CH₂-CH₃"
+  ],
+  "correct_index": 3,
+  "explanation": "O sufixo -ona indica cetona, com carbonila ligada a dois carbonos; em CH₃-CO-CH₂-CH₃ a carbonila está no segundo carbono de uma cadeia de quatro. A fórmula com CHO terminal é de aldeído (butanal). A fórmula com OH em carbono saturado é de álcool (butan-2-ol). A fórmula com COOH terminal é de ácido carboxílico (ácido butanoico).",
+  "pt_hash": "e018fa1f520986a7"
+ },
+ {
+  "id": "2a6dd372-17a2-762c-5be5-665d1a23951c",
+  "root": "Química Orgânica",
+  "prompt": "O propeno, CH₂=CH-CH₃, é a matéria-prima do polipropileno. Considerando todas as ligações presentes na molécula, o número de ligações sigma (σ) e pi (π) é, respectivamente,",
+  "options": [
+   "8 sigma e 1 pi",
+   "7 sigma e 2 pi",
+   "9 sigma e 1 pi",
+   "8 sigma e 2 pi"
+  ],
+  "correct_index": 0,
+  "explanation": "A dupla ligação C=C contém uma sigma e uma pi. Somam-se uma sigma da ligação simples C-C e seis sigmas das ligações C-H, totalizando 8 sigmas e 1 pi. Dar 9 sigmas é contar a dupla como duas sigmas além da pi. Dar 2 pi supõe uma segunda ligação pi que não existe, pois só há uma dupla. Dar 7 sigmas esquece uma das ligações C-H ou a ligação simples C-C.",
+  "pt_hash": "715fe10e6fd281c2"
+ },
+ {
+  "id": "2af9a975-cbb6-0c13-02aa-199dcbf9b60e",
+  "root": "Química Orgânica",
+  "prompt": "O ácido acético, presente no vinagre, tem fórmula CH₃-COOH. Seu grupo funcional é formado por uma carbonila (C=O) e uma hidroxila (-OH) ligadas ao mesmo carbono. Esse grupo é denominado carboxila e caracteriza a função",
+  "options": [
+   "cetona, pois possui carbonila entre dois carbonos.",
+   "ácido carboxílico, pois a carboxila está na extremidade da cadeia.",
+   "álcool, pois possui hidroxila ligada ao carbono.",
+   "éster, pois possui oxigênio ligado a outro grupo de carbono."
+  ],
+  "correct_index": 1,
+  "explanation": "O grupo -COOH, carbonila e hidroxila no mesmo carbono, define os ácidos carboxílicos. A opção «álcool, pois possui hidroxila ligada ao carbono» ignora a carbonila: no álcool, a hidroxila fica em carbono saturado, sem C=O. A opção «cetona, pois possui carbonila entre dois carbonos» descreve a cetona, em que a carbonila está entre dois carbonos e sem hidroxila. A opção «éster, pois possui oxigênio ligado a outro grupo de carbono» descreve o éster, em que o hidrogênio da hidroxila foi substituído por um grupo de carbono (-COO-R).",
+  "pt_hash": "b2c1e0e9f68bfd2c"
+ },
+ {
+  "id": "314260e2-6e15-9493-2ea6-38240ee77f4b",
+  "root": "Química Orgânica",
+  "prompt": "O etanol, usado como combustível e em bebidas, tem fórmula estrutural CH₃-CH₂-OH. O grupo funcional presente em sua molécula, ligado a um carbono saturado, caracteriza a função",
+  "options": [
+   "éter, cujo grupo é um oxigênio entre dois carbonos.",
+   "álcool, cujo grupo funcional é a hidroxila (-OH).",
+   "ácido carboxílico, cujo grupo é -COOH.",
+   "aldeído, cujo grupo funcional é -CHO."
+  ],
+  "correct_index": 1,
+  "explanation": "Um álcool tem o grupo hidroxila (-OH) ligado a carbono saturado, como no etanol. A opção «éter, cujo grupo é um oxigênio entre dois carbonos» descreve o éter, com oxigênio entre dois carbonos (C-O-C), diferente do -OH terminal. A opção «ácido carboxílico, cujo grupo é -COOH» exigiria a carboxila, formada por carbonila e hidroxila no mesmo carbono. A opção «aldeído, cujo grupo funcional é -CHO» exigiria a carbonila na extremidade da cadeia, com hidrogênio ligado ao carbono do grupo.",
+  "pt_hash": "f884906bfd1024d1"
+ },
+ {
+  "id": "3b3fde86-4642-ddcb-e67d-1bac50d06bf0",
+  "root": "Química Orgânica",
+  "prompt": "Muitos aromas de frutas se devem a ésteres, como o acetato de etila (CH₃-COO-CH₂-CH₃). Em um éster, o grupo funcional é -COO-, ligado a grupos de carbono nos dois lados. Esse composto pode ser formado pela reação entre",
+  "options": [
+   "um aldeído e uma cetona, com liberação de gás oxigênio.",
+   "uma amina e um álcool, com formação de uma amida.",
+   "um ácido carboxílico e um álcool, com liberação de água.",
+   "dois ácidos carboxílicos, com liberação de água."
+  ],
+  "correct_index": 2,
+  "explanation": "A esterificação é a reação entre ácido carboxílico e álcool, que produz éster e água; no exemplo, ácido acético e etanol. A opção «um aldeído e uma cetona, com liberação de gás oxigênio» não corresponde a nenhuma rota de formação de ésteres. A opção «uma amina e um álcool, com formação de uma amida» cita amina, que formaria amida com ácido, não com álcool. A opção «dois ácidos carboxílicos, com liberação de água» parte de dois ácidos, e não há grupo -OR para compor o éster, pois falta o álcool.",
+  "pt_hash": "cf6c39d7f073e12d"
+ },
+ {
+  "id": "3ed212d0-5545-841a-3d4c-ff4f24dce37f",
+  "root": "Química Orgânica",
+  "prompt": "A reação de substituição do propano com cloro, sob luz ultravioleta, troca um único hidrogênio por átomo de cloro. O número de produtos monoclorados diferentes, isômeros de posição, que podem ser formados é",
+  "options": [
+   "8, um para cada hidrogênio da molécula",
+   "3, um para cada carbono da cadeia",
+   "1, pois todos os hidrogênios são equivalentes",
+   "2, o 1-cloropropano e o 2-cloropropano"
+  ],
+  "correct_index": 3,
+  "explanation": "O propano tem hidrogênios em dois ambientes: seis nos carbonos das extremidades, equivalentes entre si, e dois no carbono central. Resultam dois produtos, 1-cloropropano e 2-cloropropano. Contar um por carbono ignora que as extremidades são iguais. Dizer que todos os hidrogênios são equivalentes ignora a diferença entre carbono primário e secundário. Contar um por hidrogênio desconsidera a simetria da molécula.",
+  "pt_hash": "1acf5ed46f3da2b7"
+ },
+ {
+  "id": "40a835e9-f926-fb50-82aa-a428f51c9834",
+  "root": "Química Orgânica",
+  "prompt": "As garrafas de PET são feitas de poli(tereftalato de etileno), obtido pela reação entre o ácido tereftálico (um diácido) e o etilenoglicol (um diálcool). A ligação que une as unidades repetidas e o que é liberado na reação são, respectivamente,",
+  "options": [
+   "ligação amida, com liberação de água",
+   "ligação éster, com liberação de água",
+   "ligação éster, sem liberação de subproduto",
+   "ligação éter, com liberação de hidrogênio"
+  ],
+  "correct_index": 1,
+  "explanation": "Ácido carboxílico e álcool reagem formando éster, com eliminação de água, e a repetição dessa reação entre diácido e diálcool origina um poliéster. A ligação amida resulta da reação entre ácido e amina, como no náilon. Sem subproduto seria polimerização por adição, o que não é o caso. Ligação éter com liberação de hidrogênio não corresponde a nenhuma reação entre esses grupos.",
+  "pt_hash": "76d3cc1baba64903"
+ },
+ {
+  "id": "47681a9d-ace9-60de-bc22-862d8e5415db",
+  "root": "Química Orgânica",
+  "prompt": "As sacolas plásticas comuns são feitas de polietileno, formado pela união de muitas moléculas de eteno (CH₂=CH₂). Essa reação de formação do polímero é classificada como",
+  "options": [
+   "copolimerização, pois envolve dois monômeros diferentes",
+   "transesterificação, com liberação de álcool a cada ligação",
+   "polimerização por adição, sem formação de subproduto",
+   "polimerização por condensação, com liberação de água a cada ligação"
+  ],
+  "correct_index": 2,
+  "explanation": "No polietileno, as ligações duplas do eteno se abrem e os monômeros se ligam em sequência, sem perda de átomos: é poliadição. Na condensação, cada ligação formada libera uma molécula pequena, como a água, o que não ocorre aqui. Copolimerização exige dois monômeros diferentes, e aqui há só o eteno. A transesterificação envolve ésteres e álcoois, funções ausentes no eteno.",
+  "pt_hash": "48dd3cb9274afae5"
+ },
+ {
+  "id": "4886dc94-a2fa-cf59-7584-1989012f40fd",
+  "root": "Química Orgânica",
+  "prompt": "O etanol (CH₃CH₂OH) e o éter dimetílico (CH₃OCH₃) têm a mesma fórmula molecular, C₂H₆O, mas propriedades muito diferentes. Que tipo de isomeria existe entre eles?",
+  "options": [
+   "Isomeria geométrica, pois os dois compostos têm ligações duplas com grupos de lados opostos.",
+   "Isomeria de cadeia, pois as cadeias carbônicas dos dois compostos têm tamanhos diferentes.",
+   "Isomeria de posição, pois o grupo funcional ocupa posições distintas na mesma cadeia.",
+   "Isomeria de função, pois pertencem a funções orgânicas diferentes, álcool e éter."
+  ],
+  "correct_index": 3,
+  "explanation": "Quando compostos de mesma fórmula molecular pertencem a funções orgânicas diferentes, como o álcool (grupo OH) e o éter (grupo C-O-C), há isomeria de função. Nos dois casos há dois carbonos, de modo que a isomeria não é de cadeia. Na de posição, o grupo funcional é o mesmo e muda de lugar, o que não ocorre aqui. A geométrica exige dupla ligação ou anel, e nenhum dos dois compostos os possui.",
+  "pt_hash": "a7318554b65585ef"
+ },
+ {
+  "id": "528f8b34-49ea-ea9f-99b8-4f561bc56742",
+  "root": "Química Orgânica",
+  "prompt": "Ao gás de cozinha, inodoro, adiciona-se um composto de odor forte, como o etanotiol (CH₃CH₂SH), para que vazamentos sejam percebidos. O grupo funcional característico desse composto é o",
+  "options": [
+   "sulfonato (-SO₃H), com enxofre ligado a três oxigênios",
+   "álcool (-OH), com oxigênio ligado a carbono saturado",
+   "tiol (-SH), análogo sulfurado do grupo hidroxila",
+   "éter (-O-), com oxigênio entre dois carbonos"
+  ],
+  "correct_index": 2,
+  "explanation": "Em tióis o enxofre substitui o oxigênio da hidroxila, formando o grupo -SH, responsável pelo odor intenso. O álcool tem oxigênio no lugar do enxofre. No éter, o oxigênio está entre dois carbonos. O grupo sulfonato tem três oxigênios ligados ao enxofre e não corresponde à fórmula CH₃CH₂SH, que tem um único átomo de enxofre ligado a hidrogênio.",
+  "pt_hash": "1d08d454c5c4f8cc"
+ },
+ {
+  "id": "60a226a0-bf42-7f33-965e-359806f29d45",
+  "root": "Química Orgânica",
+  "prompt": "A trimetilamina, (CH₃)₃N, é responsável pelo cheiro característico de peixe em decomposição. Quanto à classificação, trata-se de uma",
+  "options": [
+   "amida terciária, pois o nitrogênio está ligado a três grupos metil",
+   "amina secundária, pois o nitrogênio está ligado a dois carbonos e a um hidrogênio",
+   "amina terciária, pois o nitrogênio está ligado a três carbonos",
+   "amina primária, pois possui um único átomo de nitrogênio"
+  ],
+  "correct_index": 2,
+  "explanation": "Aminas são classificadas pelo número de carbonos ligados ao nitrogênio: um (primária), dois (secundária) ou três (terciária). Na trimetilamina são três metilas. O número de átomos de nitrogênio não define a classe. Na amina secundária há um hidrogênio ligado ao nitrogênio, ausente aqui. Amida exigiria uma carbonila ligada ao nitrogênio, que não existe nesse composto.",
+  "pt_hash": "c90fd7971f648399"
+ },
+ {
+  "id": "6c445bff-ab88-56e9-12a1-00da1125ab3f",
+  "root": "Química Orgânica",
+  "prompt": "O butanoato de etila, éster de aroma de abacaxi, é obtido pela reação entre um ácido carboxílico e um álcool em meio ácido. Para obtê-lo, os reagentes são",
+  "options": [
+   "ácido etanoico e butan-1-ol, com formação de água como subproduto",
+   "ácido butanoico e etanol, com formação de água como subproduto",
+   "ácido butanoico e etanal, com formação de água como subproduto",
+   "butanal e etanol, com formação de água como subproduto"
+  ],
+  "correct_index": 1,
+  "explanation": "No nome de um éster, a primeira parte vem do ácido (butanoato, de quatro carbonos) e a segunda do álcool (etila, de dois carbonos), e a esterificação libera água. Ácido etanoico com butanol daria etanoato de butila, outro éster. O butanal é um aldeído, que não forma éster com álcool por esse mecanismo. O etanal é um aldeído e não um álcool, portanto também não forma o éster pedido.",
+  "pt_hash": "14787e2938b3ecb5"
+ },
+ {
+  "id": "7bfb1103-2d79-fd59-0ba7-0ba790052012",
+  "root": "Química Orgânica",
+  "prompt": "Qual é o nome oficial (IUPAC) do hidrocarboneto de fórmula estrutural CH₃-CH₂-CH(CH₃)-CH₂-CH₃?",
+  "options": [
+   "3-metilhexano, pois a cadeia principal tem seis carbonos e a metila está no carbono 3.",
+   "2-metilpentano, pois a cadeia principal tem cinco carbonos e a metila está no carbono 2.",
+   "3-metilpentano, pois a cadeia principal tem cinco carbonos e a metila está no carbono 3.",
+   "2-etilbutano, pois a cadeia principal tem quatro carbonos e há um etil no carbono 2."
+  ],
+  "correct_index": 2,
+  "explanation": "A cadeia contínua mais longa tem cinco carbonos (pentano), e a ramificação metila fica no carbono central, o terceiro, tanto contando da esquerda quanto da direita: 3-metilpentano. Em 2-etilbutano, escolhe-se uma cadeia principal menor do que a mais longa, o que contraria a regra. Em 2-metilpentano, a metila ficaria em carbono diferente do que mostra a fórmula. Em 3-metilhexano, haveria um carbono a mais do que o composto contém.",
+  "pt_hash": "5767ee076de09d76"
+ },
+ {
+  "id": "82bdbecc-84d9-4189-fa1e-36f6604a8a00",
+  "root": "Química Orgânica",
+  "prompt": "O paracetamol é um analgésico cujo anel benzênico tem, em posições opostas, um grupo -OH e um grupo -NH-CO-CH₃. As funções orgânicas correspondentes a esses grupos são, respectivamente,",
+  "options": [
+   "álcool e amida",
+   "álcool e amina",
+   "fenol e amina",
+   "fenol e amida"
+  ],
+  "correct_index": 3,
+  "explanation": "Hidroxila ligada diretamente a carbono do anel aromático caracteriza o fenol. O nitrogênio ligado a uma carbonila (-NH-CO-) forma amida. Chamar a hidroxila de álcool ignora que ela está presa ao anel, e não a carbono saturado. Chamar o grupo nitrogenado de amina ignora a carbonila vizinha, que muda o comportamento químico do nitrogênio.",
+  "pt_hash": "c919184b64592353"
+ },
+ {
+  "id": "976ce0f7-ebf5-23ff-cbe0-9842a28e7468",
+  "root": "Química Orgânica",
+  "prompt": "O ácido lático, CH₃-CH(OH)-COOH, acumula-se nos músculos durante exercícios intensos. Sobre sua isomeria óptica, é correto afirmar que",
+  "options": [
+   "o carbono central é quiral, mas os dois enantiômeros desviam a luz polarizada no mesmo sentido",
+   "o carbono central é quiral, e os dois enantiômeros desviam a luz polarizada em sentidos opostos",
+   "não há carbono quiral, pois o carbono central tem hidrogênio ligado, e a molécula é opticamente inativa",
+   "há dois carbonos quirais, pois a hidroxila e a carboxila geram, cada uma, um centro assimétrico"
+  ],
+  "correct_index": 1,
+  "explanation": "O carbono central liga-se a quatro grupos diferentes (H, OH, CH₃ e COOH), portanto é quiral, e a molécula tem um par de enantiômeros, que desviam o plano da luz em sentidos opostos, com mesmo módulo. Ter hidrogênio não elimina a quiralidade; ele conta como um dos quatro ligantes. O carbono da carboxila e o do metil não têm quatro ligantes diferentes, logo não há segundo centro. Enantiômeros desviam a luz sempre em sentidos contrários.",
+  "pt_hash": "b1f3951417bd73a6"
+ },
+ {
+  "id": "97a477a5-b11f-d359-dc03-1977d6b30a19",
+  "root": "Química Orgânica",
+  "prompt": "A picada de formigas provoca ardência por causa do ácido metanoico (fórmico). A fórmula que representa esse composto, pertencente à função ácido carboxílico, é",
+  "options": [
+   "H-COO-CH₃, com oxigênio ligado a grupo metil",
+   "H-CHO, com a carbonila na extremidade",
+   "CH₃-OH, com a hidroxila em carbono saturado",
+   "H-COOH, com a carboxila ligada ao hidrogênio"
+  ],
+  "correct_index": 3,
+  "explanation": "O ácido metanoico tem um carbono, com carbonila e hidroxila no mesmo carbono (carboxila), ligado a um hidrogênio. H-CHO é o metanal, um aldeído. CH₃-OH é o metanol, um álcool. H-COO-CH₃ é o metanoato de metila, um éster, em que o hidrogênio da carboxila foi substituído por um grupo metil.",
+  "pt_hash": "b782d5c086cca9d0"
+ },
+ {
+  "id": "991c8120-0578-f15e-c12f-d84baf50cd39",
+  "root": "Química Orgânica",
+  "prompt": "O ácido acetilsalicílico (aspirina) possui um anel benzênico com dois substituintes vizinhos: um grupo -COOH e um grupo -O-CO-CH₃. Os grupos funcionais presentes nessa molécula correspondem às funções",
+  "options": [
+   "ácido carboxílico e cetona",
+   "ácido carboxílico e éster",
+   "fenol e éster",
+   "ácido carboxílico e éter"
+  ],
+  "correct_index": 1,
+  "explanation": "O grupo -COOH é característico de ácido carboxílico. O grupo -O-CO-CH₃ tem oxigênio ligado a carbono aromático de um lado e a uma carbonila do outro: é um éster (de ácido acético e fenol). Tratá-lo como éter ignora a carbonila ligada ao oxigênio. A aspirina não tem fenol livre, pois a hidroxila do ácido salicílico foi acetilada. A carbonila não está entre dois carbonos, então não é cetona.",
+  "pt_hash": "581cd1c325c5bb8d"
+ },
+ {
+  "id": "b537e340-62e1-1b92-2691-9c5a9c72a5c1",
+  "root": "Química Orgânica",
+  "prompt": "O isoctano, referência de octanagem da gasolina, tem fórmula estrutural (CH₃)₃C-CH₂-CH(CH₃)₂. Nessa molécula, o número de carbonos primários, secundários, terciários e quaternários, nessa ordem, é",
+  "options": [
+   "5, 0, 2 e 1",
+   "5, 1, 1 e 1",
+   "6, 0, 1 e 1",
+   "4, 2, 1 e 1"
+  ],
+  "correct_index": 1,
+  "explanation": "A classificação depende de quantos outros carbonos estão ligados a cada átomo. Os cinco grupos CH₃ ligam-se a um só carbono (primários). O CH₂ liga-se a dois (secundário). O CH do final liga-se a três (terciário). O carbono central do grupo (CH₃)₃C liga-se a quatro (quaternário). Contar quatro primários ou seis primários não confere com os cinco grupos metil da fórmula, e dois terciários não existem, pois só há um carbono com um hidrogênio.",
+  "pt_hash": "2241e8589e9235db"
+ },
+ {
+  "id": "b8452fac-e2fe-bfec-6d9e-3095b76876ec",
+  "root": "Química Orgânica",
+  "prompt": "O sabão é produzido pela reação de gorduras e óleos (triglicerídeos) com solução aquosa de hidróxido de sódio, sob aquecimento. Os produtos dessa reação, denominada saponificação, são",
+  "options": [
+   "glicerol e ésteres metílicos de ácidos graxos",
+   "glicerol e álcoois graxos de cadeia longa",
+   "glicerol e sais de sódio de ácidos graxos",
+   "glicerol e ácidos graxos livres"
+  ],
+  "correct_index": 2,
+  "explanation": "Na hidrólise básica de um triglicerídeo, o glicerol é liberado e cada cadeia de ácido graxo forma um carboxilato de sódio, que é o sabão. Ácidos graxos livres surgem na hidrólise ácida, e não em meio básico. Ésteres metílicos são o biodiesel, obtido por transesterificação com metanol. Álcoois graxos exigiriam redução das carboxilas, e não hidrólise por NaOH.",
+  "pt_hash": "51261c24db2e4fb0"
+ },
+ {
+  "id": "c195908d-c400-9c17-32ff-a9568d18b251",
+  "root": "Química Orgânica",
+  "prompt": "Uma amostra de polietileno, formado por unidades repetidas de eteno (C₂H₄), tem massa molar média de 56000 g/mol. Considere C = 12 g/mol e H = 1 g/mol. O grau de polimerização médio, isto é, o número de unidades de eteno por cadeia, é",
+  "options": [
+   "2000",
+   "1867",
+   "4000",
+   "1000"
+  ],
+  "correct_index": 0,
+  "explanation": "A massa do monômero C₂H₄ é 28 g/mol, e o grau de polimerização é 56000 / 28 = 2000. O valor 4000 vem de usar a massa de um grupo CH₂ (14 g/mol) como unidade. O valor 1000 vem de usar 56 g/mol, o dobro da massa do monômero. O valor 1867 vem de usar a massa do etano, C₂H₆ (30 g/mol), em vez da do eteno, e arredondar 1866,7 para cima.",
+  "pt_hash": "6fbb3969894c1306"
+ },
+ {
+  "id": "c773499c-676a-6e26-3e46-458467603ce0",
+  "root": "Química Orgânica",
+  "prompt": "A cadeia carbônica do composto 2-metilbutano, CH₃-CH(CH₃)-CH₂-CH₃, pode ser classificada como:",
+  "options": [
+   "normal, saturada e homogênea.",
+   "ramificada, insaturada e heterogênea.",
+   "ramificada, saturada e homogênea.",
+   "normal, insaturada e homogênea."
+  ],
+  "correct_index": 2,
+  "explanation": "O 2-metilbutano tem uma ramificação metila ligada ao segundo carbono da cadeia principal, e por isso é ramificada. Há apenas ligações simples entre carbonos, logo é saturada, e só há átomos de carbono na cadeia, de modo que é homogênea. Classificá-la como normal ignora a ramificação. Chamá-la de insaturada exigiria dupla ou tripla ligação entre carbonos, e heterogênea exigiria um heteroátomo, como O ou N, entre carbonos, o que não existe nessa molécula.",
+  "pt_hash": "8b48c1fd310f1ffa"
+ },
+ {
+  "id": "c845a6d2-ea49-27e1-4ee9-d565a3e33156",
+  "root": "Química Orgânica",
+  "prompt": "Propano e isobutano são usados como gases propelentes em aerossóis e isqueiros. Entre as moléculas abaixo, a que possui carbono terciário, isto é, ligado a exatamente três outros carbonos, é",
+  "options": [
+   "o etano, CH₃-CH₃",
+   "o propano, CH₃-CH₂-CH₃",
+   "o neopentano (2,2-dimetilpropano), C(CH₃)₄",
+   "o isobutano (2-metilpropano), (CH₃)₃CH"
+  ],
+  "correct_index": 3,
+  "explanation": "No isobutano o carbono central liga-se a três grupos metil e a um hidrogênio, portanto é terciário. No propano há dois carbonos primários e um secundário. No neopentano o carbono central liga-se a quatro carbonos, e é quaternário, não terciário. No etano os dois carbonos ligam-se a apenas um carbono cada um, sendo primários.",
+  "pt_hash": "cfe7daa7ffe7af1a"
+ },
+ {
+  "id": "cc28167f-bc85-9627-211a-82d0a54d6180",
+  "root": "Química Orgânica",
+  "prompt": "Vinho exposto ao ar por tempo prolongado azeda e se transforma em vinagre, pela ação de bactérias que atuam sobre o etanol. A transformação química responsável pelo azedamento é a",
+  "options": [
+   "esterificação do etanol com o ácido tartárico do vinho, formando éster de odor doce",
+   "desidratação do etanol a eteno, com perda de água",
+   "oxidação do etanol a ácido etanoico (acético)",
+   "redução do etanol a etano, com consumo de água"
+  ],
+  "correct_index": 2,
+  "explanation": "Com oxigênio do ar, o álcool primário etanol é oxidado a etanal e depois a ácido acético, que dá o sabor azedo do vinagre. A redução a etano não ocorre em condições ambientes e não azeda o vinho. A desidratação a eteno exige ácido concentrado e calor intenso. A esterificação produziria ésteres de aroma agradável, e não a acidez típica do vinagre.",
+  "pt_hash": "f6c26b28a735fcc9"
+ },
+ {
+  "id": "d38a8508-1901-4496-f57a-d73e0318d7a1",
+  "root": "Química Orgânica",
+  "prompt": "O polietileno, usado em sacolas e embalagens, é obtido pela reação de muitas moléculas de eteno (CH₂=CH₂). Já o náilon é formado pela reação entre uma diamina e um diácido, com liberação de água. Qual classificação é adequada?",
+  "options": [
+   "Ambos são polímeros de adição, pois todo polímero se forma pela soma de monômeros.",
+   "Ambos são polímeros de condensação, pois todo polímero libera moléculas de água.",
+   "Polietileno é polímero de adição, e o náilon é polímero de condensação.",
+   "Polietileno é polímero de condensação, e o náilon é polímero de adição."
+  ],
+  "correct_index": 2,
+  "explanation": "Nos polímeros de adição, os monômeros com ligação dupla se somam sem perder átomos; é o caso do polietileno, formado a partir do eteno. Nos de condensação, a ligação entre monômeros ocorre com liberação de uma molécula pequena, como a água, o que ocorre na formação do náilon. A inversão dessa classificação é incorreta. Também não é verdade que todo polímero seja de adição ou que todo polímero libere água: os dois mecanismos existem.",
+  "pt_hash": "f5cc8edc6a1ad393"
+ },
+ {
+  "id": "d8367a63-bb5d-0da9-6ec1-f11ed7ccf4fb",
+  "root": "Química Orgânica",
+  "prompt": "Na produção de margarina, óleos vegetais líquidos reagem com hidrogênio na presença de níquel. Considere um triglicerídeo com três ligações duplas C=C nas cadeias, além das três carbonilas de éster. O número de mols de H₂ necessários para saturar 1 mol dele, sem alterar os grupos éster, é",
+  "options": [
+   "9 mol, um para cada carbono com hibridização sp2",
+   "6 mol, incluindo as três carbonilas do éster",
+   "1 mol, um por molécula de triglicerídeo",
+   "3 mol, um para cada ligação dupla C=C"
+  ],
+  "correct_index": 3,
+  "explanation": "Cada ligação dupla C=C adiciona uma molécula de H₂ na hidrogenação catalítica, e a carbonila do éster não é reduzida nessas condições; com três duplas, são necessários 3 mol. Somar as carbonilas daria 6, e o enunciado diz que os ésteres não se alteram. Um mol de H₂ por molécula ignora que há três duplas. Nove mol correspondem a contar cada carbono sp2, mas cada H₂ satura uma dupla, que envolve dois carbonos.",
+  "pt_hash": "8a6f0e013e198836"
+ },
+ {
+  "id": "da9586f9-1249-4d45-42b5-10f893982e53",
+  "root": "Química Orgânica",
+  "prompt": "Um fármaco hipotético tem três carbonos quirais (assimétricos), todos com ligantes diferentes entre si, e nenhum plano de simetria interno. O número de estereoisômeros opticamente ativos desse composto é",
+  "options": [
+   "6",
+   "9",
+   "8",
+   "4"
+  ],
+  "correct_index": 2,
+  "explanation": "Para n carbonos quirais diferentes, o número de isômeros ópticos é 2ⁿ; com n = 3 resultam 8, sendo 4 pares de enantiômeros. O valor 6 vem de multiplicar 2 por 3 em vez de elevar. O valor 9 troca a base pelo expoente e calcula 3². O valor 4 é o número de pares de enantiômeros (ou de misturas racêmicas possíveis), e não o total de isômeros ativos.",
+  "pt_hash": "48d3ff84a7cedcbb"
+ },
+ {
+  "id": "eacc2392-73e6-0da0-e774-b9402ac19804",
+  "root": "Química Orgânica",
+  "prompt": "O dodecano, hidrocarboneto saturado de cadeia aberta e normal com 12 carbonos, é um dos componentes do querosene de aviação. Sua fórmula molecular é",
+  "options": [
+   "C₁₂H₂₈",
+   "C₁₂H₂₄",
+   "C₁₂H₂₆",
+   "C₁₂H₂₂"
+  ],
+  "correct_index": 2,
+  "explanation": "Hidrocarbonetos saturados de cadeia aberta seguem CnH2n+2; com n = 12 resultam 26 hidrogênios. A fórmula C₁₂H₂₄ corresponde a um alceno ou ciclano, com uma insaturação ou um anel. C₁₂H₂₈ teria mais hidrogênios do que o máximo possível para 12 carbonos. C₁₂H₂₂ indica duas insaturações, como um alcino ou um dieno, e não uma cadeia saturada.",
+  "pt_hash": "490363f61b82b146"
+ },
+ {
+  "id": "f2eef487-a41e-f273-4fde-6c0f7398f365",
+  "root": "Química Orgânica",
+  "prompt": "A metilamina (CH₃-NH₂) e a etanamida (CH₃-CO-NH₂) possuem nitrogênio, mas pertencem a funções orgânicas diferentes. Qual é a função da metilamina?",
+  "options": [
+   "Amina, pois o nitrogênio não está ligado a carbonila.",
+   "Amida, pois o nitrogênio está ligado a um carbono.",
+   "Nitrocomposto, pois possui nitrogênio e hidrogênio na estrutura.",
+   "Imina, pois o nitrogênio está ligado a um carbono e a hidrogênio."
+  ],
+  "correct_index": 0,
+  "explanation": "Na metilamina, o nitrogênio está ligado a um carbono saturado e a hidrogênios, sem carbonila vizinha: é uma amina. A opção «Amida, pois o nitrogênio está ligado a um carbono» confunde amida e amina: a amida exige o nitrogênio ligado a uma carbonila (C=O), como na etanamida; estar ligado a carbono não basta. A opção «Imina, pois o nitrogênio está ligado a um carbono e a hidrogênio» erra porque a imina tem ligação dupla C=N, ausente em CH₃-NH₂. A opção «Nitrocomposto, pois possui nitrogênio e hidrogênio na estrutura» confunde com os nitrocompostos, cujo grupo característico é -NO₂.",
+  "pt_hash": "3fef5606470233b0"
+ },
+ {
+  "id": "f81151ea-8a4f-823f-1442-4496163729c0",
+  "root": "Química Orgânica",
+  "prompt": "Álcoois podem ser oxidados em meio ácido por permanganato de potássio: os primários originam aldeídos e ácidos, e os secundários originam cetonas. Entre os álcoois abaixo, o que NÃO sofre oxidação nessas condições é o",
+  "options": [
+   "propan-2-ol, (CH₃)₂CH-OH",
+   "butan-1-ol, CH₃CH₂CH₂CH₂-OH",
+   "etanol, CH₃CH₂-OH",
+   "2-metilpropan-2-ol, (CH₃)₃C-OH"
+  ],
+  "correct_index": 3,
+  "explanation": "A oxidação requer ao menos um hidrogênio no carbono que carrega a hidroxila. O 2-metilpropan-2-ol é álcool terciário: o carbono da hidroxila liga-se a três carbonos e a nenhum hidrogênio, então resiste. O propan-2-ol, secundário, forma propanona. O butan-1-ol, primário, forma butanal e depois ácido butanoico. O etanol, primário, forma etanal e depois ácido acético.",
+  "pt_hash": "c53d0872844efa12"
+ },
+ {
+  "id": "f9957874-3a26-1352-113d-655445380dee",
+  "root": "Química Orgânica",
+  "prompt": "Nos ácidos graxos insaturados, a geometria da dupla ligação define se a gordura é cis ou trans, o que influencia o ponto de fusão e a saúde cardiovascular. Para que um alceno apresente isomeria geométrica (cis-trans), é necessário que",
+  "options": [
+   "os dois carbonos da dupla estejam ligados, cada um, a dois átomos de hidrogênio",
+   "cada carbono da dupla ligação esteja ligado a dois grupos diferentes entre si",
+   "a molécula tenha uma dupla ligação entre carbonos, quaisquer que sejam os grupos ligados",
+   "a molécula possua ao menos um carbono ligado a quatro grupos diferentes entre si"
+  ],
+  "correct_index": 1,
+  "explanation": "A rotação em torno da dupla é impedida, e os isômeros cis e trans só existem se cada carbono da dupla tiver dois ligantes diferentes; no but-2-eno isso ocorre, no but-1-eno não. Ter uma dupla qualquer não basta: o eteno e o but-1-eno não têm isômeros geométricos. Carbono com quatro grupos diferentes é a condição da isomeria óptica. Dois hidrogênios em cada carbono tornam os ligantes iguais e impedem a isomeria.",
+  "pt_hash": "d463d4fc8c83601d"
+ },
+ {
+  "id": "fb20cee6-768b-339e-ad28-26271fab91b3",
+  "root": "Química Orgânica",
+  "prompt": "Os xilenos (C₈H₁₀) são solventes usados em tintas e vernizes; cada um tem dois grupos metil ligados a um anel benzênico. O número de isômeros de posição diferentes possíveis para o dimetilbenzeno é",
+  "options": [
+   "2, pois meta e orto seriam equivalentes entre si",
+   "3, pois orto, meta e para são distintos",
+   "6, um para cada carbono do anel benzênico",
+   "4, pois o vicinal difere do orto no anel"
+  ],
+  "correct_index": 1,
+  "explanation": "Os dois metil podem ocupar posições vizinhas (orto, 1,2), separadas por um carbono (meta, 1,3) ou opostas (para, 1,4), e nenhuma outra disposição gera composto novo, pois o anel é simétrico. Considerar só orto e para ignora o isômero meta. Vicinal é outro nome para orto, e não um quarto isômero. Contar seis é supor que a posição do segundo metil muda a cada carbono, sem notar a simetria do anel.",
+  "pt_hash": "daf0fb0708dd2688"
+ },
+ {
+  "id": "003f8e62-b0f8-dc43-e9e1-57e0a16ad751",
+  "root": "Termologia e Termodinâmica",
+  "prompt": "Misturam-se 200 g de água a 20 °C com 100 g de água a 70 °C, em um recipiente isolado. Qual é a temperatura final de equilíbrio, em °C?",
+  "options": [
+   "45 °C",
+   "53,33 °C",
+   "90 °C",
+   "36,67 °C"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: T = (200·20 + 100·70)/(200 + 100) = 36,67 °C. O valor correto é 36,67 °C. Os demais valores vêm de erros comuns de raciocínio: 45 °C resulta de quem calculou a média simples das temperaturas, ignorando as massas; 90 °C resulta de quem somou as temperaturas; 53,33 °C resulta de quem trocou as massas ao ponderar as temperaturas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "d4af03df033b9ac4"
+ },
+ {
+  "id": "38851d3a-5488-b73f-e21c-a32dc50b7931",
+  "root": "Termologia e Termodinâmica",
+  "prompt": "Misturam-se 200 g de água a 80 °C com 300 g de água a 20 °C em um recipiente termicamente isolado. Desprezando a capacidade térmica do recipiente, qual é a temperatura de equilíbrio?",
+  "options": [
+   "56,0 °C",
+   "44,0 °C",
+   "50,0 °C",
+   "60,0 °C"
+  ],
+  "correct_index": 1,
+  "explanation": "Com o sistema isolado, o calor cedido é igual ao absorvido: 200(80 − T) = 300(T − 20), o que dá T = 44,0 °C. O valor 50,0 °C é a média simples das temperaturas, que só valeria com massas iguais. O valor 56,0 °C troca as massas, dando mais peso à água mais quente. O valor 60,0 °C é uma estimativa sem relação com a razão das massas.",
+  "pt_hash": "c61f76c617294ecb"
+ },
+ {
+  "id": "4c56ec36-0681-920f-3fbd-496372f7cd16",
+  "root": "Termologia e Termodinâmica",
+  "prompt": "Em um recipiente termicamente isolado, 300 g de água a 80 graus Celsius são misturados a 100 g de água a 20 graus Celsius. Desprezando trocas de calor com o recipiente e o ambiente, qual é a temperatura final de equilíbrio?",
+  "options": [
+   "35 graus Celsius, pois a água mais fria, por ter menor massa, impõe a temperatura final.",
+   "50 graus Celsius, pois a temperatura final é a média simples das duas temperaturas iniciais.",
+   "65 graus Celsius, pois a soma das quantidades de calor trocadas é nula: 300 (T − 80) + 100 (T − 20) = 0.",
+   "80 graus Celsius, pois a água quente mantém a temperatura e aquece a água fria."
+  ],
+  "correct_index": 2,
+  "explanation": "No equilíbrio, Q₁ + Q₂ = 0: 300 (T − 80) + 100 (T − 20) = 0, logo 400 T = 24.000 + 2.000 = 26.000 e T = 65 graus Celsius. O resultado fica mais perto de 80 porque a massa quente é maior. A média simples (50) só vale para massas iguais. O valor de 35 inverte os pesos, como se a massa menor dominasse. E a água quente não mantém a temperatura: ela também cede calor e esfria até o equilíbrio térmico.",
+  "pt_hash": "dbf9cc893749dc19"
+ },
+ {
+  "id": "51287472-c2d8-a3d0-7499-cd4d43bac499",
+  "root": "Termologia e Termodinâmica",
+  "prompt": "Em um dia frio, uma maçaneta de metal parece mais fria ao toque do que uma porta de madeira, embora ambas estejam à mesma temperatura. Qual é a explicação?",
+  "options": [
+   "A madeira tem calor específico maior, e por isso contém mais calor do que o metal e aquece a mão com mais intensidade.",
+   "O metal tem maior condutividade térmica e retira calor da mão mais rapidamente, o que causa a sensação de mais frio.",
+   "O metal emite mais radiação térmica que a madeira, e por isso resfria rapidamente a pele que o toca durante o contato.",
+   "O metal está a uma temperatura menor que a da madeira, pois conduz melhor o frio do ambiente externo para si."
+  ],
+  "correct_index": 1,
+  "explanation": "A sensação depende da taxa de troca de calor: metais, com alta condutividade, retiram calor da pele rapidamente, e a madeira, isolante, não. Ambos estão em equilíbrio térmico com o ambiente, logo à mesma temperatura. O calor específico da madeira não explica o efeito. A diferença de emissão radiativa é desprezível frente à condução no contato.",
+  "pt_hash": "6e0d239ba672535b"
+ },
+ {
+  "id": "52ac96d0-0adc-ff92-1439-fee1584d8511",
+  "root": "Termologia e Termodinâmica",
+  "prompt": "Em um experimento, 200 g de água a 20 °C recebem 6000 cal de uma resistência elétrica, sem perdas. O calor específico da água é 1 cal/(g·°C). Qual a temperatura final da água?",
+  "options": [
+   "40 °C",
+   "30 °C",
+   "50 °C",
+   "80 °C"
+  ],
+  "correct_index": 2,
+  "explanation": "Pela calorimetria, Q = m c ΔT, logo ΔT = 6000/(200 × 1) = 30 °C, e a temperatura final é 20 + 30 = 50 °C. O valor 30 °C é só a variação, sem somar a temperatura inicial. O valor 40 °C corresponde a usar 300 g na conta, e 80 °C a usar 100 g. Em ambos há erro no valor da massa usada no cálculo da variação.",
+  "pt_hash": "59bbaa4abd21af6b"
+ },
+ {
+  "id": "569d644b-f557-b61e-1ae1-7a58f4f6a8b2",
+  "root": "Termologia e Termodinâmica",
+  "prompt": "Qual quantidade de calor, em quilocalorias, é necessária para aquecer 500 g de água de 20 °C a 80 °C? O calor específico da água é 1 cal/(g·°C).",
+  "options": [
+   "50,0 kcal",
+   "40,0 kcal",
+   "10,0 kcal",
+   "30,0 kcal"
+  ],
+  "correct_index": 3,
+  "explanation": "O calor sensível é Q = m·c·ΔT = 500·1·60 = 30 000 cal = 30,0 kcal. O valor 40,0 kcal usa a temperatura final como se fosse a variação. O valor 10,0 kcal usa só a temperatura inicial. O valor 50,0 kcal soma as temperaturas, em vez de subtraí-las.",
+  "pt_hash": "c31787729686c0de"
+ },
+ {
+  "id": "70978f95-5702-4fdd-0afb-d71afc6b54b7",
+  "root": "Termologia e Termodinâmica",
+  "prompt": "Uma máquina térmica de Carnot opera entre fontes a 600 K e 300 K e recebe 1000 J de calor da fonte quente a cada ciclo. Qual é o trabalho realizado por ciclo?",
+  "options": [
+   "500 J",
+   "700 J",
+   "300 J",
+   "1000 J"
+  ],
+  "correct_index": 0,
+  "explanation": "O rendimento de Carnot é η = 1 − T₂/T₁ = 1 − 300/600 = 0,5; o trabalho é W = η·Q₁ = 500 J. O valor 1000 J supõe rendimento de 100%, impossível. O valor 300 J usa o rendimento como 0,3, sem conexão com os dados. O valor 700 J usa η = 0,7, resultante de erro ao calcular a razão das temperaturas.",
+  "pt_hash": "e3578ca2ca2f05ba"
+ },
+ {
+  "id": "77520bb6-7716-dbd1-c618-95670b21638e",
+  "root": "Termologia e Termodinâmica",
+  "prompt": "Um gás recebe 500 J de calor de uma fonte e, ao se expandir, realiza 200 J de trabalho sobre a vizinhança. Qual é a variação da energia interna do gás?",
+  "options": [
+   "-300 J",
+   "700 J",
+   "500 J",
+   "300 J"
+  ],
+  "correct_index": 3,
+  "explanation": "Pela primeira lei da termodinâmica, ΔU = Q − W = 500 − 200 = 300 J. O valor 700 J soma o trabalho, como se ele fosse realizado sobre o gás. O valor -300 J inverte a diferença e o sinal. O valor 500 J ignora o trabalho de expansão, supondo que todo o calor vira energia interna.",
+  "pt_hash": "0d6a7dabd08b8d35"
+ }
+]

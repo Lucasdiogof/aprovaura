@@ -20,14 +20,14 @@
   "explanation": "Solution: d² = 13² − 12² = 25 → d = 5 m. The correct value is 5 m. The other values come from common reasoning errors: 1 m comes from subtracting the measurements instead of applying the Pythagorean theorem; 25 m comes from adding the measurements instead of applying the Pythagorean theorem; 17.69 m comes from adding the squares instead of subtracting them. Checking which concept applies to the problem before calculating avoids these mistakes."
  },
  "4cf22f30-61b0-dfe9-2fa1-96080bc2a7fd": {
-  "prompt": "A circular square of radius 6 m has, at its center, a lake that is also circular, of radius 2 m. Using π = 3.14, what is the area of the lawn around the lake, in m²?",
+  "prompt": "A circular plaza of radius 6 m has, at its center, a lake that is also circular, of radius 2 m. Using π = 3.14, what is the area of the lawn around the lake, in m²?",
   "options": [
    "12.56 m²",
    "113.04 m²",
    "100.48 m²",
    "50.24 m²"
   ],
-  "explanation": "Solution: A = π(R² − r²) = 3.14·(36 − 4) = 100.48 m². The correct value is 100.48 m². The other values come from common reasoning errors: 50.24 m² comes from squaring the difference of the radii instead of subtracting the squares; 113.04 m² comes from calculating the area of the whole square, without subtracting the lake; 12.56 m² comes from calculating only the area of the lake. Checking which concept applies to the problem before calculating avoids these mistakes."
+  "explanation": "Solution: A = π(R² − r²) = 3.14·(36 − 4) = 100.48 m². The correct value is 100.48 m². The other values come from common reasoning errors: 50.24 m² comes from squaring the difference of the radii instead of subtracting the squares; 113.04 m² comes from calculating the area of the whole plaza, without subtracting the lake; 12.56 m² comes from calculating only the area of the lake. Checking which concept applies to the problem before calculating avoids these mistakes."
  },
  "4d6a75c1-028c-1da5-e464-f0d0086c7cfd": {
   "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 120°. One walks 39 km and the other 16 km. What is the distance between them, in km?",
@@ -457,7 +457,7 @@
    "3",
    "−1"
   ],
-  "explanation": "The slope is (9 − 3)/(4 − 1) = 2, and the equation is y − 3 = 2(x − 1), that is, y = 2x + 1. At x = 0, y = 1. The value 2 is the slope, not the linear coefficient; 3 is the ordinate of the first point, which is not on the y-axis; −1 comes from getting the sign wrong when isolating the independent term (3 − 2 = 1, not −1)."
+  "explanation": "The slope is (9 − 3)/(4 − 1) = 2, and the equation is y − 3 = 2(x − 1), that is, y = 2x + 1. At x = 0, y = 1. The value 2 is the slope, not the y-intercept; 3 is the ordinate of the first point, which is not on the y-axis; −1 comes from getting the sign wrong when isolating the constant term (3 − 2 = 1, not −1)."
  },
  "77bf4638-3dae-647d-f1a2-1c69d35550d2": {
   "prompt": "Two ships leave the same port on straight routes that form an angle of 60° with each other. After a few hours, they are 3 km and 3 km from the port. What is the distance between them, in km?",
@@ -540,14 +540,14 @@
   "explanation": "Solution: d = √((11 − 2)² + (19 − 7)²) = √(81 + 144) = 15. The correct value is 15. The other values come from common reasoning errors: 21 comes from adding the coordinate differences, without applying Pythagoras; 225 comes from forgetting to take the square root; 12 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
  },
  "823a0650-ed85-58bc-a2a2-5877e7282b7b": {
-  "prompt": "A circular square of radius 10 m has, at its center, a lake that is also circular, of radius 3 m. Using π = 3.14, what is the area of the lawn around the lake, in m²?",
+  "prompt": "A circular plaza of radius 10 m has, at its center, a lake that is also circular, of radius 3 m. Using π = 3.14, what is the area of the lawn around the lake, in m²?",
   "options": [
    "153.86 m²",
    "314 m²",
    "28.26 m²",
    "285.74 m²"
   ],
-  "explanation": "Solution: A = π(R² − r²) = 3.14·(100 − 9) = 285.74 m². The correct value is 285.74 m². The other values come from common reasoning errors: 153.86 m² comes from squaring the difference of the radii instead of subtracting the squares; 314 m² comes from calculating the area of the whole square, without subtracting the lake; 28.26 m² comes from calculating only the area of the lake. Checking which concept applies to the problem before calculating avoids these mistakes."
+  "explanation": "Solution: A = π(R² − r²) = 3.14·(100 − 9) = 285.74 m². The correct value is 285.74 m². The other values come from common reasoning errors: 153.86 m² comes from squaring the difference of the radii instead of subtracting the squares; 314 m² comes from calculating the area of the whole plaza, without subtracting the lake; 28.26 m² comes from calculating only the area of the lake. Checking which concept applies to the problem before calculating avoids these mistakes."
  },
  "8331e395-d07a-e9ee-7994-1ade4775450c": {
   "prompt": "The perimeter of a rectangular lot is 72 m and its length exceeds its width by 6 m. What is the area of the lot, in m²?",
@@ -640,7 +640,7 @@
   "explanation": "Solution: xₘ = (4 + 16)/2 = 10. The correct value is 10. The other values come from common reasoning errors: 20 comes from adding the x-coordinates without dividing by 2; 12 comes from giving the difference between the x-coordinates; 2.50 comes from calculating the y-coordinate of the midpoint. Checking which concept applies to the problem before calculating avoids these mistakes."
  },
  "8ef40f6e-2f1b-373f-a100-c29c4d9b9a1a": {
-  "prompt": "A right prism has as its base a right triangle with legs of 6 cm and 8 cm, and a height of 10 cm. What is the volume of the prism?",
+  "prompt": "A right prism has a right triangle with legs of 6 cm and 8 cm as its base and a height of 10 cm. What is the volume of the prism?",
   "options": [
    "300 cm³",
    "480 cm³",
@@ -697,7 +697,7 @@
    "5.6 cm",
    "8.125 cm"
   ],
-  "explanation": "Semiperimeter s = 21. By Heron's formula, A = √(21·8·7·6) = 84 cm². The inradius is r = A/s = 84/21 = 4 cm. Why the others are wrong: 8.125 cm is the radius of the circumscribed circle (abc/4A), not of the inscribed one; 12 cm is the altitude relative to the 14 cm side; 5.6 cm divides the area by a side instead of by the semiperimeter."
+  "explanation": "Semiperimeter s = 21. By Heron's formula, A = √(21·8·7·6) = 84 cm². The inradius is r = A/s = 84/21 = 4 cm. Why the others are wrong: 8.125 cm is the radius of the circumscribed circle (abc/4A), not of the inscribed one; 12 cm is the altitude to the 14 cm side; 5.6 cm divides the area by a side instead of by the semiperimeter."
  },
  "938a2339-bfa4-b302-d693-3087c2173c87": {
   "prompt": "On a Cartesian plane, what is the distance between points A(1, 8) and B(6, 20)?",
@@ -760,14 +760,14 @@
   "explanation": "Solution: c² = 15² + 8² − 2·15·8·cos 60° = 225 + 64 − 120 = 169; c = 13. The correct value is 13 km. The other values come from common reasoning errors: 20.22 km comes from using the opposite sign on the cosine term (cos 60° has a positive sign); 17 km comes from applying Pythagoras as if the angle were 90°; 23 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
  },
  "9c3ef5e5-9044-ea96-8e7a-0c124b012adc": {
-  "prompt": "A circular square of radius 5 m has, at its center, a lake that is also circular, of radius 4 m. Using π = 3.14, what is the area of the lawn around the lake, in m²?",
+  "prompt": "A circular plaza of radius 5 m has, at its center, a lake that is also circular, of radius 4 m. Using π = 3.14, what is the area of the lawn around the lake, in m²?",
   "options": [
    "28.26 m²",
    "50.24 m²",
    "3.14 m²",
    "78.50 m²"
   ],
-  "explanation": "Solution: A = π(R² − r²) = 3.14·(25 − 16) = 28.26 m². The correct value is 28.26 m². The other values come from common reasoning errors: 3.14 m² comes from squaring the difference of the radii instead of subtracting the squares; 78.50 m² comes from calculating the area of the whole square, without subtracting the lake; 50.24 m² comes from calculating only the area of the lake. Checking which concept applies to the problem before calculating avoids these mistakes."
+  "explanation": "Solution: A = π(R² − r²) = 3.14·(25 − 16) = 28.26 m². The correct value is 28.26 m². The other values come from common reasoning errors: 3.14 m² comes from squaring the difference of the radii instead of subtracting the squares; 78.50 m² comes from calculating the area of the whole plaza, without subtracting the lake; 50.24 m² comes from calculating only the area of the lake. Checking which concept applies to the problem before calculating avoids these mistakes."
  },
  "9c9a96ba-8a59-20cc-bc7f-00d17b92e866": {
   "prompt": "On a Cartesian plane, what is the distance between points A(9, 2) and B(17, 17)?",
@@ -887,14 +887,14 @@
    "25.12",
    "8.00"
   ],
-  "explanation": "The volume of the cube is 2³ = 8 m³. In the cylinder, π·r²·h = 8, that is, h = 8/3.14 ≈ 2.55 m. The value 8.00 ignores the base area π·r²; 1.27 divides by 2π (confusing it with the perimeter of the base); 25.12 multiplies 8 by π instead of dividing."
+  "explanation": "The volume of the cube is 2³ = 8 m³. In the cylinder, π·r²·h = 8, that is, h = 8/3.14 ≈ 2.55 m. The value 8.00 ignores the base area π·r²; 1.27 divides by 2π (confusing it with the circumference of the base); 25.12 multiplies 8 by π instead of dividing."
  },
  "af65ac52-56f5-c407-a5e8-7e55bfe78930": {
   "prompt": "On the Cartesian plane, what is the distance from the point P(2, −1) to the line with equation 3x − 4y + 5 = 0?",
   "options": [
-   "15/7 of a unit",
+   "15/7 units",
    "3 units",
-   "7/5 of a unit",
+   "7/5 units",
    "15 units"
   ],
   "explanation": "The distance from P(x0, y0) to the line ax + by + c = 0 is |a·x0 + b·y0 + c| / √(a² + b²). Here: |3·2 − 4·(−1) + 5| / √(9+16) = |6 + 4 + 5| / 5 = 15/5 = 3. The value 15 forgets to divide by the root of a² + b². The value 7/5 comes from getting the sign of the term −4·(−1) wrong, obtaining 6 − 4 + 5 = 7. The value 15/7 divides by a + b = 7, instead of √(a² + b²) = 5."

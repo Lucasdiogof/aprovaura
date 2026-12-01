@@ -457,7 +457,7 @@
    "3",
    "−1"
   ],
-  "explanation": "La pendiente es (9 − 3)/(4 − 1) = 2, y la ecuación es y − 3 = 2(x − 1), es decir, y = 2x + 1. En x = 0, y = 1. El valor 2 es la pendiente, no el coeficiente lineal; 3 es la ordenada del primer punto, que no está sobre el eje y; −1 proviene de equivocar el signo al despejar el término independiente (3 − 2 = 1, no −1)."
+  "explanation": "La pendiente es (9 − 3)/(4 − 1) = 2, y la ecuación es y − 3 = 2(x − 1), es decir, y = 2x + 1. En x = 0, y = 1. El valor 2 es la pendiente, no la ordenada en el origen; 3 es la ordenada del primer punto, que no está sobre el eje y; −1 proviene de equivocar el signo al despejar el término independiente (3 − 2 = 1, no −1)."
  },
  "77bf4638-3dae-647d-f1a2-1c69d35550d2": {
   "prompt": "Dos barcos zarpan del mismo puerto en rutas rectilíneas que forman 60° entre sí. Después de algunas horas, están a 3 km y 3 km del puerto. ¿Cuál es la distancia entre ellos, en km?",
@@ -893,9 +893,9 @@
   "prompt": "En el plano cartesiano, ¿cuál es la distancia del punto P(2, −1) a la recta de ecuación 3x − 4y + 5 = 0?",
   "options": [
    "15/7 de unidad",
-   "3 unidads",
+   "3 unidades",
    "7/5 de unidad",
-   "15 unidads"
+   "15 unidades"
   ],
   "explanation": "La distancia de P(x0, y0) a la recta ax + by + c = 0 es |a·x0 + b·y0 + c| / √(a² + b²). Aquí: |3·2 − 4·(−1) + 5| / √(9+16) = |6 + 4 + 5| / 5 = 15/5 = 3. El valor 15 olvida dividir por la raíz de a² + b². El valor 7/5 viene de equivocar el signo del término −4·(−1), obteniendo 6 − 4 + 5 = 7. El valor 15/7 divide por a + b = 7, en lugar de √(a² + b²) = 5."
  },

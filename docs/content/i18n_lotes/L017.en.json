@@ -1,0 +1,1002 @@
+{
+ "7fe02879-081f-2765-d142-d3fea9c6c8b4": {
+  "prompt": "By Kepler's third law, the square of a planet's orbital period T is proportional to the cube of the mean radius a of its orbit. In units of years and astronomical units (AU), T² = a³. A hypothetical planet in a system with a Sun-like star has a period of 8 years. What is the mean radius of its orbit?",
+  "options": [
+   "8 AU, because the mean radius, in AU, is equal to the period in years.",
+   "4 AU, because a³ = 8 × 8 = 64 and the cube root of 64 is 4.",
+   "64 AU, because the radius is equal to the square of the period, T².",
+   "2 AU, because the radius is the cube root of the period, that is, of 8."
+  ],
+  "explanation": "With T = 8 years, T² = 64, and since T² = a³, the radius is a = cube root of 64 = 4 AU. The 8 AU answer assumes, without basis, that the radius is equal to the period. The 2 AU answer applies the cube root to the period and forgets to square it first. The 64 AU answer confuses T² with a, forgetting that this value is a³ and that the cube root still has to be taken."
+ },
+ "81482415-8ea1-1de2-24f9-c5f300013391": {
+  "prompt": "A small 2 kg ball is released from rest from a window located 5 m above the ground. Neglecting air resistance and taking g = 10 m/s², what is the speed of the ball when it hits the ground?",
+  "options": [
+   "5 m/s",
+   "50 m/s",
+   "10 m/s",
+   "100 m/s"
+  ],
+  "explanation": "By conservation of mechanical energy, m g h = m v²/2, so v = square root of (2 g h) = square root of 100 = 10 m/s. The mass cancels out. The value 100 m/s is v² and forgets the square root. The value 50 m/s results from using v² = g h, without the factor 2, and also without the root. The value 5 m/s is just the height, mistaken for the speed."
+ },
+ "82c9efbd-c3f5-660a-9c81-fa3fd6f86815": {
+  "prompt": "A 10 kg block is pulled by a horizontal force of 54 N over a surface that exerts a constant friction of 4 N. What is the acceleration of the block, in m/s²?",
+  "options": [
+   "50 m/s²",
+   "5.80 m/s²",
+   "5.40 m/s²",
+   "5 m/s²"
+  ],
+  "explanation": "Solution: Fᵣ = 54 − 4 = 50 N; a = Fᵣ/m = 50/10 = 5 m/s². The correct value is 5 m/s². The other values come from common reasoning errors: 5.40 m/s² comes from someone who ignored friction; 5.80 m/s² comes from someone who added the friction to the applied force instead of subtracting it; 50 m/s² comes from someone who gave the net force, without dividing by the mass. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "835679d5-e8e8-3b00-7317-265684c560d6": {
+  "prompt": "A planet has 8 times the mass and 2 times the radius of Earth. Taking g = 10 m/s² at Earth's surface, what is the approximate value of the acceleration due to gravity at the surface of this planet?",
+  "options": [
+   "20 m/s²",
+   "40 m/s²",
+   "5 m/s²",
+   "80 m/s²"
+  ],
+  "explanation": "Since g = G M/R², we have g' = g x (8/2²) = 10 × 2 = 20 m/s². The value 40 m/s² comes from forgetting to square the radius (8/2). The value 80 m/s² considers only the mass, ignoring the radius. The value 5 m/s² results from inverting the ratio between radius and mass (2²/8) and using the wrong ratio."
+ },
+ "83a23924-b810-dbfd-fe13-cafe42dc3905": {
+  "prompt": "Kepler's second law states that the line segment joining the Sun to a planet sweeps out equal areas in equal times. Which consequence of this law is correct for a planet's elliptical orbit?",
+  "options": [
+   "The planet's speed depends only on the planet's own mass, and not on the distance separating it from the star.",
+   "The planet's speed is greater at aphelion, because the gravitational potential energy is maximum at that point of the orbit.",
+   "The planet's speed is greater at perihelion, the point closest to the Sun, than at aphelion, the farthest point.",
+   "The planet's speed is constant, because the gravitational force is central and never does work on it."
+  ],
+  "explanation": "To sweep the same area in equal times, the planet must travel longer arcs where the radius is smaller, so it is faster at perihelion. The maximum potential energy at aphelion corresponds to the minimum speed, by conservation of mechanical energy. The central force does work when the radius varies, so the speed is not constant in an elliptical orbit. The speed depends on the distance to the Sun, not on the planet's mass."
+ },
+ "8431f7f4-7457-6234-7908-0bb9c2ce985c": {
+  "prompt": "Two laboratory carts stick together after the impact: cart 1, with mass 2 kg, moves at 3 m/s and catches up with cart 2, with mass 2 kg, which moves in the same direction at 1 m/s. Neglecting external forces, what is the velocity of the combined system just after the collision, in m/s, in the direction of motion of the first body?",
+  "options": [
+   "2 m/s",
+   "4 m/s",
+   "3 m/s",
+   "8 m/s"
+  ],
+  "explanation": "Solution: Conservation of momentum: 2·3 + 2·1 = (2 + 2)·V → 6 = 4·V → V = 2 m/s. The correct value is 2 m/s. The other values come from common reasoning errors: 3 m/s comes from someone who kept the initial velocity of the first body; 4 m/s comes from someone who used the sum/difference of the velocities without dividing by the total mass; 8 m/s comes from someone who did not divide the total momentum by the mass of the combined system. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "859873fd-0e17-d804-b3f6-2861f5409926": {
+  "prompt": "A 60 kg astronaut visits a planet whose mass is 1/8 of Earth's mass and whose radius is half of Earth's radius. Taking g = 10 m/s² on Earth, what is the astronaut's weight on this planet?",
+  "options": [
+   "75 N",
+   "150 N",
+   "300 N",
+   "600 N"
+  ],
+  "explanation": "The local gravity is g' = g·(M'/M)/(R'/R)² = 10·(1/8)/(1/4) = 5 m/s², and the weight is 60·5 = 300 N. The value 150 N forgets to square the ratio of the radii. The value 75 N completely ignores the planet's radius. The value 600 N is the weight on Earth, disregarding the differences of the planet visited."
+ },
+ "86b7f3b4-ef7f-ede4-944c-fe345113364c": {
+  "prompt": "A 4 kg block is pulled by a horizontal force of 12 N over a surface that exerts a constant friction of 4 N. What is the acceleration of the block, in m/s²?",
+  "options": [
+   "3 m/s²",
+   "2 m/s²",
+   "4 m/s²",
+   "8 m/s²"
+  ],
+  "explanation": "Solution: Fᵣ = 12 − 4 = 8 N; a = Fᵣ/m = 8/4 = 2 m/s². The correct value is 2 m/s². The other values come from common reasoning errors: 3 m/s² comes from someone who ignored friction; 4 m/s² comes from someone who added the friction to the applied force instead of subtracting it; 8 m/s² comes from someone who gave the net force, without dividing by the mass. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "881ebbd7-60d3-d7e6-4fa6-5d47a3053a5b": {
+  "prompt": "A 4 kg block is pulled over a horizontal floor by a horizontal force of 30 N. The floor exerts a kinetic friction force of 10 N on the block. What is the acceleration of the block?",
+  "options": [
+   "10.0 m/s²",
+   "5.0 m/s²",
+   "2.5 m/s²",
+   "7.5 m/s²"
+  ],
+  "explanation": "The net force is the difference between the applied force and friction: FR = 30 − 10 = 20 N, and a = FR/m = 5.0 m/s². The value 7.5 m/s² ignores friction. The value 10.0 m/s² adds friction to the applied force, as if it helped the motion. The value 2.5 m/s² divides only the friction by the mass."
+ },
+ "8c2a7d66-ab41-5eec-659f-208c3417358e": {
+  "prompt": "A truck moves in a straight line with a velocity of 10 m/s and begins to accelerate uniformly at 4 m/s². What distance, in meters, does it travel in the next 4 s?",
+  "options": [
+   "72 m",
+   "104 m",
+   "32 m",
+   "48 m"
+  ],
+  "explanation": "Solution: d = v0·t + a·t²/2 = 10·4 + 4·4²/2 = 72 m. The correct value is 72 m. The other values come from common reasoning errors: 104 m comes from someone who forgot the factor 1/2 in the acceleration term; 48 m comes from someone who used t instead of t² in the acceleration term; 32 m comes from someone who ignored the displacement caused by the initial velocity. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "9090abe7-7e56-1075-3a13-a35cb8afa678": {
+  "prompt": "A 2 kg block slides on the floor at 6 m/s and stops after traveling 9 m, under the sole action of a constant friction force. What is the magnitude of the friction force?",
+  "options": [
+   "12.0 N",
+   "4.0 N",
+   "2.0 N",
+   "8.0 N"
+  ],
+  "explanation": "By the work-energy theorem, the work of friction equals the change in Ek: F·d = mv²/2 = 36 J, so F = 36/9 = 4.0 N. The value 8.0 N omits the factor 1/2 of kinetic energy. The value 12.0 N uses momentum, a quantity different from energy. The value 2.0 N applies the factor 1/2 twice, underestimating the force."
+ },
+ "9131fee1-37a4-38b8-2b1a-fe08c8fca524": {
+  "prompt": "A 5 kg block is pulled by a horizontal force of 29 N over a surface that exerts a constant friction of 4 N. What is the acceleration of the block, in m/s²?",
+  "options": [
+   "25 m/s²",
+   "5 m/s²",
+   "6.60 m/s²",
+   "5.80 m/s²"
+  ],
+  "explanation": "Solution: Fᵣ = 29 − 4 = 25 N; a = Fᵣ/m = 25/5 = 5 m/s². The correct value is 5 m/s². The other values come from common reasoning errors: 5.80 m/s² comes from someone who ignored friction; 6.60 m/s² comes from someone who added the friction to the applied force instead of subtracting it; 25 m/s² comes from someone who gave the net force, without dividing by the mass. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "91eaaf12-240a-0620-5854-6edc5dc0cf93": {
+  "prompt": "A 2 kg block is on a horizontal surface with a coefficient of kinetic friction of 0.25. A constant horizontal force of 40 N pulls it. What is the acceleration of the block, in m/s²? (g = 10 m/s²)",
+  "options": [
+   "20 m/s²",
+   "35 m/s²",
+   "22.50 m/s²",
+   "17.50 m/s²"
+  ],
+  "explanation": "Solution: Friction = 0.25·2·10 = 5.00 N; a = (40 − 5.00)/2 = 17.50 m/s². The correct value is 17.50 m/s². The other values come from common reasoning errors: 20 m/s² comes from someone who ignored friction; 22.50 m/s² comes from someone who added the friction force to the applied force; 35 m/s² comes from someone who gave the net force without dividing by the mass. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "93029e6e-55c9-ea73-157c-9caec0da825e": {
+  "prompt": "A motor does 1800 J of work in 12 s. What is the average power developed, in W?",
+  "options": [
+   "1,788 W",
+   "12.50 W",
+   "21,600 W",
+   "150 W"
+  ],
+  "explanation": "Solution: P = W/Δt = 1800/12 = 150 W. The correct value is 150 W. The other values come from common reasoning errors: 21,600 W comes from someone who multiplied work and time; 1,788 W comes from someone who subtracted the time from the work; 12.50 W comes from someone who squared the time in the denominator. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "97778c1d-4d18-b38b-6c76-2c91989a89b2": {
+  "prompt": "A train moves in a straight line with a velocity of 4 m/s and begins to accelerate uniformly at 2 m/s². What is its velocity, in m/s, 5 s later?",
+  "options": [
+   "14 m/s",
+   "7 m/s",
+   "54 m/s",
+   "10 m/s"
+  ],
+  "explanation": "Solution: v = v0 + a·t = 4 + 2·5 = 14 m/s. The correct value is 14 m/s. The other values come from common reasoning errors: 10 m/s comes from someone who ignored the initial velocity; 54 m/s comes from someone who squared the time in the velocity equation; 7 m/s comes from someone who divided by two, confusing it with average velocity. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "9778491d-49d3-9811-cf50-46fd32efe110": {
+  "prompt": "A train moves in a straight line with a velocity of 10 m/s and begins to accelerate uniformly at 2 m/s². What distance, in meters, does it travel in the next 5 s?",
+  "options": [
+   "25 m",
+   "100 m",
+   "55 m",
+   "75 m"
+  ],
+  "explanation": "Solution: d = v0·t + a·t²/2 = 10·5 + 2·5²/2 = 75 m. The correct value is 75 m. The other values come from common reasoning errors: 100 m comes from someone who forgot the factor 1/2 in the acceleration term; 55 m comes from someone who used t instead of t² in the acceleration term; 25 m comes from someone who ignored the displacement caused by the initial velocity. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "9861a21b-5c27-647a-26a6-c25aff2d19b6": {
+  "prompt": "A car maintains a constant speed of 72 km/h for 2 s. What is the distance traveled, in meters?",
+  "options": [
+   "40 m",
+   "20 m",
+   "518.40 m",
+   "144 m"
+  ],
+  "explanation": "Solution: 72 km/h = 20 m/s; d = 20·2 = 40 m. The correct value is 40 m. The other values come from common reasoning errors: 144 m comes from someone who did not convert km/h to m/s; 518.40 m comes from someone who multiplied by 3.6 instead of dividing; 20 m comes from someone who gave the speed in m/s, without multiplying by the time. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "9a6a85b4-7d88-ba4f-2d7b-c09ef780cabe": {
+  "prompt": "A vehicle travels 90 km at 90 km/h and then 60 km at 30 km/h. What is the average speed over the entire trip, in km/h?",
+  "options": [
+   "150 km/h",
+   "75 km/h",
+   "60 km/h",
+   "50 km/h"
+  ],
+  "explanation": "Solution: t₁ = 1.00 h; t₂ = 2.00 h; vₘ = 150/3.00 = 50.00 km/h. The correct value is 50 km/h. The other values come from common reasoning errors: 60 km/h comes from someone who calculated the arithmetic mean of the speeds; 75 km/h comes from someone who divided the total distance by 2 (number of segments); 150 km/h comes from someone who gave the sum of v·t per segment, which is not the average speed. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "9cf437f9-7899-46f9-6486-1aeba8157967": {
+  "prompt": "A vehicle travels 120 km at 90 km/h and then 60 km at 60 km/h. What is the average speed over the entire trip, in km/h?",
+  "options": [
+   "180 km/h",
+   "90 km/h",
+   "77.14 km/h",
+   "75 km/h"
+  ],
+  "explanation": "Solution: t₁ = 1.33 h; t₂ = 1.00 h; vₘ = 180/2.33 = 77.14 km/h. The correct value is 77.14 km/h. The other values come from common reasoning errors: 75 km/h comes from someone who calculated the arithmetic mean of the speeds; 90 km/h comes from someone who divided the total distance by 2 (number of segments); 180 km/h comes from someone who gave the sum of v·t per segment, which is not the average speed. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "9ffae014-f477-6637-1435-207301f05ce2": {
+  "prompt": "A car starts with a velocity of 10 m/s and accelerates uniformly at 3 m/s². What is its velocity after 4 s, in m/s?",
+  "options": [
+   "120 m/s",
+   "17 m/s",
+   "22 m/s",
+   "58 m/s"
+  ],
+  "explanation": "Solution: v = v₀ + a·t = 10 + 3·4 = 22 m/s. The correct value is 22 m/s. The other values come from common reasoning errors: 58 m/s comes from someone who squared the time in the velocity equation; 17 m/s comes from someone who added the three values; 120 m/s comes from someone who multiplied the three values. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "a25da304-6f7b-6708-022d-5aea7c83208f": {
+  "prompt": "Two trains, 100 m and 150 m long, move on parallel tracks in opposite directions, with constant speeds of 20 m/s and 30 m/s. How long does the complete crossing last, from the meeting of the fronts to the passing of the rear ends?",
+  "options": [
+   "5.0 s",
+   "25.0 s",
+   "8.3 s",
+   "12.5 s"
+  ],
+  "explanation": "In opposite directions the relative speeds add up (50 m/s) and the distance to be covered is the sum of the lengths (250 m): t = 250/50 = 5.0 s. The value 25.0 s uses the difference of the speeds, valid for trains moving in the same direction. The value 12.5 s considers only the speed of the slower train. The value 8.3 s considers only the speed of the faster one."
+ },
+ "a5853ca9-0721-6390-889e-52c76ed78b75": {
+  "prompt": "Two blocks of modeling clay collide and stay stuck together: block X, with mass 2 kg, moves at 4 m/s and hits block Y, with mass 2 kg, initially at rest. Neglecting external forces, what is the velocity of the combined system just after the collision, in m/s, in the direction of motion of the first body?",
+  "options": [
+   "8 m/s",
+   "2 m/s",
+   "2.83 m/s",
+   "4 m/s"
+  ],
+  "explanation": "Solution: Conservation of momentum: 2·4 + 0 = (2 + 2)·V → 8 = 4·V → V = 2 m/s. The correct value is 2 m/s. The other values come from common reasoning errors: 2.83 m/s comes from someone who conserved kinetic energy instead of momentum; 8 m/s comes from someone who did not divide the total momentum by the mass of the combined system; 4 m/s comes from someone who used the sum/difference of the velocities without dividing by the total mass. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "aa17ce62-65a0-c409-3f07-a3b0159de708": {
+  "prompt": "Two laboratory carts stick together after the impact: cart 1, with mass 6 kg, moves at 4 m/s and hits cart 2, with mass 2 kg, initially at rest. Neglecting external forces, what is the velocity of the combined system just after the collision, in m/s, in the direction of motion of the first body?",
+  "options": [
+   "2 m/s",
+   "3 m/s",
+   "0.50 m/s",
+   "1.50 m/s"
+  ],
+  "explanation": "Solution: Conservation of momentum: 6·4 + 0 = (6 + 2)·V → 24 = 8·V → V = 3 m/s. The correct value is 3 m/s. The other values come from common reasoning errors: 2 m/s comes from someone who calculated the arithmetic mean of the velocities (disregarded the masses); 0.50 m/s comes from someone who divided the velocity (and not the momentum) by the total mass; 1.50 m/s comes from someone who divided the momentum by twice the total mass (confused it with kinetic energy, which has the factor 1/2). Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "aa2dc507-100c-b8d4-1b96-2acaef03690a": {
+  "prompt": "A train moves in a straight line with a velocity of 2 m/s and begins to accelerate uniformly at 3 m/s². What distance, in meters, does it travel in the next 4 s?",
+  "options": [
+   "24 m",
+   "56 m",
+   "14 m",
+   "32 m"
+  ],
+  "explanation": "Solution: d = v0·t + a·t²/2 = 2·4 + 3·4²/2 = 32 m. The correct value is 32 m. The other values come from common reasoning errors: 56 m comes from someone who forgot the factor 1/2 in the acceleration term; 14 m comes from someone who used t instead of t² in the acceleration term; 24 m comes from someone who ignored the displacement caused by the initial velocity. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "ac4aa120-099c-ad0a-b082-b59ed722afaa": {
+  "prompt": "A vehicle travels 90 km at 30 km/h and then 120 km at 120 km/h. What is the average speed over the entire trip, in km/h?",
+  "options": [
+   "105 km/h",
+   "75 km/h",
+   "52.50 km/h",
+   "210 km/h"
+  ],
+  "explanation": "Solution: t₁ = 3.00 h; t₂ = 1.00 h; vₘ = 210/4.00 = 52.50 km/h. The correct value is 52.50 km/h. The other values come from common reasoning errors: 75 km/h comes from someone who calculated the arithmetic mean of the speeds; 105 km/h comes from someone who divided the total distance by 2 (number of segments); 210 km/h comes from someone who gave the sum of v·t per segment, which is not the average speed. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "ad0c957f-4543-b955-a097-1a043be4556e": {
+  "prompt": "Starting from rest, a car reaches 108 km/h (30 m/s) in 6 s, with constant acceleration. What is the distance traveled in this interval?",
+  "options": [
+   "90 m",
+   "30 m",
+   "15 m",
+   "180 m"
+  ],
+  "explanation": "In uniformly accelerated rectilinear motion starting from rest, d = (v/2)·t = 15·6 = 90 m, using the average velocity. The value 180 m assumes the final velocity is constant throughout the interval, as in uniform rectilinear motion. The value 15 m is the average velocity, not the distance. The value 30 m is the final velocity, a quantity with a different unit."
+ },
+ "ad26df9e-21b4-0baa-090a-7bf4d6ee3ad9": {
+  "prompt": "Two skaters grab onto each other on the ice: the first skater, with mass 50 kg, moves at 2 m/s and hits the second skater, with mass 50 kg, initially at rest. Neglecting external forces, what is the velocity of the combined system just after the collision, in m/s, in the direction of motion of the first body?",
+  "options": [
+   "2 m/s",
+   "0.50 m/s",
+   "100 m/s",
+   "1 m/s"
+  ],
+  "explanation": "Solution: Conservation of momentum: 50·2 + 0 = (50 + 50)·V → 100 = 100·V → V = 1 m/s. The correct value is 1 m/s. The other values come from common reasoning errors: 0.50 m/s comes from someone who divided the momentum by twice the total mass (confused it with kinetic energy, which has the factor 1/2); 100 m/s comes from someone who did not divide the total momentum by the mass of the combined system; 2 m/s comes from someone who used the sum/difference of the velocities without dividing by the total mass. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "b424a6fd-314f-1794-3ec2-f2592144e6d7": {
+  "prompt": "An object starts from rest and accelerates uniformly for 4 s, reaching 8 m/s. It then maintains this velocity for another 6 s. What is the total displacement over the 10 s?",
+  "options": [
+   "80 m",
+   "64 m",
+   "48 m",
+   "32 m"
+  ],
+  "explanation": "In the v × t graph, the displacement is the area: initial trapezoid (triangle) of 8·4/2 = 16 m, plus the rectangle of 8·6 = 48 m, total 64 m. The value 80 m assumes 8 m/s during the full 10 s. The value 48 m considers only the constant-velocity segment. The value 32 m is the product of the final velocity and the acceleration time, without the factor 1/2."
+ },
+ "b6a6106d-c516-9425-e84c-8ee1f18c8a37": {
+  "prompt": "A 0.5 kg ball reaches a wall with a speed of 10 m/s and bounces back at 6 m/s in the opposite direction. Contact with the wall lasts 0.02 s. What is the magnitude of the average force exerted by the wall on the ball?",
+  "options": [
+   "100 N",
+   "400 N",
+   "250 N",
+   "150 N"
+  ],
+  "explanation": "The impulse is equal to the change in momentum; since the direction reverses, Δp = 0.5·(10 + 6) = 8 N·s, and F = Δp/Δt = 400 N. The value 100 N subtracts the velocities, as if the ball kept moving in the same direction. The value 250 N considers only the momentum before the impact. The value 150 N considers only the momentum after the impact."
+ },
+ "b780c24e-d52c-9cec-3018-a3da1b3533f6": {
+  "prompt": "A 4 kg box slides over a smooth surface with a speed of 10 m/s. What is its kinetic energy, in J?",
+  "options": [
+   "20 J",
+   "200 J",
+   "800 J",
+   "400 J"
+  ],
+  "explanation": "Solution: Ek = m·v²/2 = 4·10²/2 = 200 J. The correct value is 200 J. The other values come from common reasoning errors: 400 J comes from someone who forgot the factor 1/2; 20 J comes from someone who did not square the velocity; 800 J comes from someone who squared the product mass·velocity. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "b98fc3e4-28e2-88ed-c669-16bdafa043f3": {
+  "prompt": "Two blocks of modeling clay collide and stay stuck together: block X, with mass 4 kg, moves at 5 m/s and collides head-on with block Y, with mass 2 kg, which moves in the opposite direction at 4 m/s. Neglecting external forces, what is the velocity of the combined system just after the collision, in m/s, in the direction of motion of the first body?",
+  "options": [
+   "0.83 m/s",
+   "4.67 m/s",
+   "2 m/s",
+   "2.50 m/s"
+  ],
+  "explanation": "Solution: Conservation of momentum: 4·5 − 2·4 = (4 + 2)·V → 20 = 6·V → V = 2 m/s. The correct value is 2 m/s. The other values come from common reasoning errors: 0.83 m/s comes from someone who divided the velocity (and not the momentum) by the total mass; 4.67 m/s comes from someone who added the momenta ignoring the opposite direction; 2.50 m/s comes from someone who assumed equal masses and divided the velocity by 2. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "ba96df89-dc7e-7ac8-ead8-843a2ce65fbe": {
+  "prompt": "A 5 kg box slides over a smooth surface with a speed of 5 m/s. What is its kinetic energy, in J?",
+  "options": [
+   "312.50 J",
+   "12.50 J",
+   "62.50 J",
+   "125 J"
+  ],
+  "explanation": "Solution: Ek = m·v²/2 = 5·5²/2 = 62.50 J. The correct value is 62.50 J. The other values come from common reasoning errors: 125 J comes from someone who forgot the factor 1/2; 12.50 J comes from someone who did not square the velocity; 312.50 J comes from someone who squared the product mass·velocity. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "bc76340e-f03a-bde7-d50a-8ceb86c705db": {
+  "prompt": "A 10 kg block is at rest on a horizontal floor, with coefficients of static friction 0.5 and kinetic friction 0.4 (g = 10 m/s²). A person pushes it horizontally with 45 N. What is the magnitude of the friction force on the block?",
+  "options": [
+   "5 N",
+   "45 N",
+   "40 N",
+   "50 N"
+  ],
+  "explanation": "The maximum static friction force is 0.5·100 = 50 N; since 45 N is smaller, the block remains at rest and friction balances the applied force: 45 N. The value 50 N is the maximum static friction, which only occurs when motion is impending. The value 40 N is kinetic friction, valid only with the block in motion. The value 5 N is the margin up to the sliding limit, not the friction force."
+ },
+ "bf657514-800b-826c-f58a-54f9d094e1c3": {
+  "prompt": "A 10 kg box slides over a smooth surface with a speed of 4 m/s. What is its kinetic energy, in J?",
+  "options": [
+   "800 J",
+   "160 J",
+   "80 J",
+   "20 J"
+  ],
+  "explanation": "Solution: Ek = m·v²/2 = 10·4²/2 = 80 J. The correct value is 80 J. The other values come from common reasoning errors: 160 J comes from someone who forgot the factor 1/2; 20 J comes from someone who did not square the velocity; 800 J comes from someone who squared the product mass·velocity. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "c10bb29e-fd6d-00db-273a-dc5032a3ab5e": {
+  "prompt": "Two satellites describe circular orbits around the same planet. The orbital radius of satellite 2 is four times that of satellite 1. What is the ratio v2/v1 between the orbital speeds?",
+  "options": [
+   "0.25",
+   "2.00",
+   "4.00",
+   "0.50"
+  ],
+  "explanation": "The gravitational force acts as the centripetal net force: v = √(GM/r). Quadrupling r divides v by √4, so v2/v1 = 0.50. The value 0.25 applies the proportion to v² and not to v. The value 2.00 inverts the ratio and also gets the exponent wrong. The value 4.00 assumes speed directly proportional to the radius, which contradicts the decrease of v with altitude."
+ },
+ "c3b77e65-2605-5b08-39c1-76efbdfb5890": {
+  "prompt": "A train moves in a straight line with a velocity of 2 m/s and begins to accelerate uniformly at 3 m/s². What is its velocity, in m/s, 5 s later?",
+  "options": [
+   "17 m/s",
+   "77 m/s",
+   "15 m/s",
+   "8.50 m/s"
+  ],
+  "explanation": "Solution: v = v0 + a·t = 2 + 3·5 = 17 m/s. The correct value is 17 m/s. The other values come from common reasoning errors: 15 m/s comes from someone who ignored the initial velocity; 77 m/s comes from someone who squared the time in the velocity equation; 8.50 m/s comes from someone who divided by two, confusing it with average velocity. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "c47a0fc5-7e66-996b-98f5-37951a50351b": {
+  "prompt": "An object is dropped, from rest, from a height of 80 m, at a location where g = 10 m/s². Neglecting air resistance, how long does it take to reach the ground?",
+  "options": [
+   "16.0 s",
+   "8.0 s",
+   "2.8 s",
+   "4.0 s"
+  ],
+  "explanation": "In free fall, h = g·t²/2, so t = √(2h/g) = √16 = 4.0 s. The value 8.0 s divides the height by gravity, without taking the root. The value 16.0 s is t² itself, without taking the root. The value 2.8 s forgets the factor 2 inside the root."
+ },
+ "ca9b9c6a-25e4-e3f6-b673-dc5603faca24": {
+  "prompt": "A stone is thrown horizontally from the top of a bridge with a horizontal velocity of 8 m/s, at a height of 20 m above the ground. Neglect air resistance and use g = 10 m/s². What is the horizontal distance traveled until it hits the ground, in meters?",
+  "options": [
+   "20 m",
+   "16 m",
+   "32 m",
+   "11.31 m"
+  ],
+  "explanation": "Solution: Fall: h = g·t²/2 → t = √(2·20/10) = 2.00 s; range = v₀·t = 8·2.00 = 16.00 m. The correct value is 16 m. The other values come from common reasoning errors: 11.31 m comes from someone who forgot the factor 2 in the fall time (t = √(h/g)); 20 m comes from someone who gave the height of the fall as if it were the range; 32 m comes from someone who used t = 2h/g, without the square root. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "cc9b7f38-d3ef-6879-c154-3c853c2227b1": {
+  "prompt": "A constant force of 20 N moves an object 10 m in the same direction as the force. What is the work done, in J?",
+  "options": [
+   "2,000 J",
+   "200 J",
+   "2 J",
+   "30 J"
+  ],
+  "explanation": "Solution: W = F·d = 20·10 = 200 J. The correct value is 200 J. The other values come from common reasoning errors: 2 J comes from someone who divided the force by the distance; 30 J comes from someone who added force and distance; 2,000 J comes from someone who squared the distance. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "cce5491d-79f0-07f1-6b34-d48578e0973b": {
+  "prompt": "A 5 kg block is pulled by a horizontal force of 26 N over a surface that exerts a constant friction of 6 N. What is the acceleration of the block, in m/s²?",
+  "options": [
+   "4 m/s²",
+   "6.40 m/s²",
+   "5.20 m/s²",
+   "20 m/s²"
+  ],
+  "explanation": "Solution: Fᵣ = 26 − 6 = 20 N; a = Fᵣ/m = 20/5 = 4 m/s². The correct value is 4 m/s². The other values come from common reasoning errors: 5.20 m/s² comes from someone who ignored friction; 6.40 m/s² comes from someone who added the friction to the applied force instead of subtracting it; 20 m/s² comes from someone who gave the net force, without dividing by the mass. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "cfc52f04-422e-cf7a-7d1c-d89efd4a503e": {
+  "prompt": "A vehicle travels 60 km at 90 km/h and then 120 km at 30 km/h. What is the average speed over the entire trip, in km/h?",
+  "options": [
+   "90 km/h",
+   "38.57 km/h",
+   "180 km/h",
+   "60 km/h"
+  ],
+  "explanation": "Solution: t₁ = 0.67 h; t₂ = 4.00 h; vₘ = 180/4.67 = 38.57 km/h. The correct value is 38.57 km/h. The other values come from common reasoning errors: 60 km/h comes from someone who calculated the arithmetic mean of the speeds; 90 km/h comes from someone who divided the total distance by 2 (number of segments); 180 km/h comes from someone who gave the sum of v·t per segment, which is not the average speed. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "cfd8d2fe-8847-e6e3-883c-e40b310dbcbf": {
+  "prompt": "A car starts with a velocity of 5 m/s and accelerates uniformly at 2 m/s². What is its velocity after 4 s, in m/s?",
+  "options": [
+   "40 m/s",
+   "13 m/s",
+   "37 m/s",
+   "11 m/s"
+  ],
+  "explanation": "Solution: v = v₀ + a·t = 5 + 2·4 = 13 m/s. The correct value is 13 m/s. The other values come from common reasoning errors: 37 m/s comes from someone who squared the time in the velocity equation; 11 m/s comes from someone who added the three values; 40 m/s comes from someone who multiplied the three values. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "d61e3039-fec1-2510-31f0-7dc4c9732076": {
+  "prompt": "A vehicle travels 90 km at 90 km/h and then 120 km at 60 km/h. What is the average speed over the entire trip, in km/h?",
+  "options": [
+   "105 km/h",
+   "210 km/h",
+   "75 km/h",
+   "70 km/h"
+  ],
+  "explanation": "Solution: t₁ = 1.00 h; t₂ = 2.00 h; vₘ = 210/3.00 = 70.00 km/h. The correct value is 70 km/h. The other values come from common reasoning errors: 75 km/h comes from someone who calculated the arithmetic mean of the speeds; 105 km/h comes from someone who divided the total distance by 2 (number of segments); 210 km/h comes from someone who gave the sum of v·t per segment, which is not the average speed. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "d73b8171-ba6b-61f7-57cb-d1d105685068": {
+  "prompt": "A motor does 1200 J of work in 3 s. What is the average power developed, in W?",
+  "options": [
+   "1,197 W",
+   "133.33 W",
+   "3,600 W",
+   "400 W"
+  ],
+  "explanation": "Solution: P = W/Δt = 1200/3 = 400 W. The correct value is 400 W. The other values come from common reasoning errors: 3,600 W comes from someone who multiplied work and time; 1,197 W comes from someone who subtracted the time from the work; 133.33 W comes from someone who squared the time in the denominator. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "da1e42e5-1d87-5f06-45f4-ace8516fa542": {
+  "prompt": "Two railroad cars couple together after the collision: car A, with mass 60 t, moves at 2 m/s and collides head-on with car B, with mass 30 t, which moves in the opposite direction at 1 m/s. Neglecting external forces, what is the velocity of the combined system just after the collision, in m/s, in the direction of motion of the first body?",
+  "options": [
+   "0.50 m/s",
+   "1.67 m/s",
+   "1.33 m/s",
+   "1 m/s"
+  ],
+  "explanation": "Solution: Conservation of momentum: 60·2 − 30·1 = (60 + 30)·V → 120 = 90·V → V = 1 m/s. The correct value is 1 m/s. The other values come from common reasoning errors: 0.50 m/s comes from someone who divided the momentum by twice the total mass (confused it with kinetic energy, which has the factor 1/2); 1.67 m/s comes from someone who added the momenta ignoring the opposite direction; 1.33 m/s comes from someone who disregarded the momentum of the second body. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "de667129-8877-3206-16af-d732c05c6190": {
+  "prompt": "A truck moves in a straight line with a velocity of 5 m/s and begins to accelerate uniformly at 2 m/s². What is its velocity, in m/s, 6 s later?",
+  "options": [
+   "17 m/s",
+   "77 m/s",
+   "12 m/s",
+   "8.50 m/s"
+  ],
+  "explanation": "Solution: v = v0 + a·t = 5 + 2·6 = 17 m/s. The correct value is 17 m/s. The other values come from common reasoning errors: 12 m/s comes from someone who ignored the initial velocity; 77 m/s comes from someone who squared the time in the velocity equation; 8.50 m/s comes from someone who divided by two, confusing it with average velocity. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "e0698a91-a073-3a03-b6a1-cba718bbc91b": {
+  "prompt": "A 10 kg block is pulled by a horizontal force of 40 N over a surface that exerts a constant friction of 10 N. What is the acceleration of the block, in m/s²?",
+  "options": [
+   "30 m/s²",
+   "3 m/s²",
+   "4 m/s²",
+   "5 m/s²"
+  ],
+  "explanation": "Solution: Fᵣ = 40 − 10 = 30 N; a = Fᵣ/m = 30/10 = 3 m/s². The correct value is 3 m/s². The other values come from common reasoning errors: 4 m/s² comes from someone who ignored friction; 5 m/s² comes from someone who added the friction to the applied force instead of subtracting it; 30 m/s² comes from someone who gave the net force, without dividing by the mass. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "e0814043-9990-fb95-98bf-21a05ceaa0a5": {
+  "prompt": "An object is launched horizontally with a speed of 12 m/s from the top of a 45 m high cliff (g = 10 m/s², no air resistance). What is the horizontal range of the object, measured from the base of the cliff?",
+  "options": [
+   "12.0 m",
+   "36.0 m",
+   "25.5 m",
+   "135.0 m"
+  ],
+  "explanation": "The fall time does not depend on the horizontal velocity: t = √(2h/g) = 3 s. On the horizontal axis (uniform rectilinear motion), x = 12·3 = 36.0 m. The value 25.5 m uses t = √(h/g), forgetting the factor 2. The value 135.0 m multiplies the height by the time, mixing quantities from the two axes. The value 12.0 m is the horizontal velocity, with a different unit."
+ },
+ "e1664ed8-323d-fbe0-2522-14e4ce8914a5": {
+  "prompt": "A car maintains a constant speed of 36 km/h for 4 s. What is the distance traveled, in meters?",
+  "options": [
+   "144 m",
+   "40 m",
+   "518.40 m",
+   "10 m"
+  ],
+  "explanation": "Solution: 36 km/h = 10 m/s; d = 10·4 = 40 m. The correct value is 40 m. The other values come from common reasoning errors: 144 m comes from someone who did not convert km/h to m/s; 518.40 m comes from someone who multiplied by 3.6 instead of dividing; 10 m comes from someone who gave the speed in m/s, without multiplying by the time. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "e6917026-cf7f-cdc4-2765-a6ac8c2a5184": {
+  "prompt": "A train moves in a straight line with a velocity of 5 m/s and begins to accelerate uniformly at 4 m/s². What distance, in meters, does it travel in the next 5 s?",
+  "options": [
+   "75 m",
+   "50 m",
+   "35 m",
+   "125 m"
+  ],
+  "explanation": "Solution: d = v0·t + a·t²/2 = 5·5 + 4·5²/2 = 75 m. The correct value is 75 m. The other values come from common reasoning errors: 125 m comes from someone who forgot the factor 1/2 in the acceleration term; 35 m comes from someone who used t instead of t² in the acceleration term; 50 m comes from someone who ignored the displacement caused by the initial velocity. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "e7c669cd-2822-9a90-a50d-d9eeb43a6160": {
+  "prompt": "A truck moves in a straight line with a velocity of 10 m/s and begins to accelerate uniformly at 2 m/s². What is its velocity, in m/s, 4 s later?",
+  "options": [
+   "18 m/s",
+   "42 m/s",
+   "9 m/s",
+   "8 m/s"
+  ],
+  "explanation": "Solution: v = v0 + a·t = 10 + 2·4 = 18 m/s. The correct value is 18 m/s. The other values come from common reasoning errors: 8 m/s comes from someone who ignored the initial velocity; 42 m/s comes from someone who squared the time in the velocity equation; 9 m/s comes from someone who divided by two, confusing it with average velocity. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "eba33cc8-415d-58f4-d08c-1a8e83764931": {
+  "prompt": "A 2 kg cart with a velocity of 6 m/s collides with another 4 kg cart at rest, and the two move together after the impact. Neglecting friction, what is the velocity of the pair after the collision?",
+  "options": [
+   "3.0 m/s",
+   "2.0 m/s",
+   "6.0 m/s",
+   "4.0 m/s"
+  ],
+  "explanation": "In a perfectly inelastic collision momentum is conserved: 2·6 = (2 + 4)·v, so v = 2.0 m/s. The value 3.0 m/s is the average of the initial velocities, ignoring the masses. The value 4.0 m/s swaps the masses in the conservation equation. The value 6.0 m/s assumes the cart keeps its original velocity, as if the other did not interfere."
+ },
+ "ebdd6805-3696-fe04-ae42-811af6a60bc5": {
+  "prompt": "A car at 20 m/s brakes with a constant deceleration of 5 m/s² until it stops. What is the distance traveled during braking?",
+  "options": [
+   "4 m",
+   "80 m",
+   "20 m",
+   "40 m"
+  ],
+  "explanation": "By Torricelli's equation, 0 = v² − 2·a·Δs, so Δs = v²/2a = 400/10 = 40 m. The value 80 m omits the factor 2 in the denominator. The value 4 m is the braking time, in seconds. The value 20 m is the initial velocity, unrelated to the distance."
+ },
+ "ec38f1d8-a3ca-4366-a69e-2e3a8e7b1130": {
+  "prompt": "A car maintains a constant speed of 54 km/h for 5 s. What is the distance traveled, in meters?",
+  "options": [
+   "270 m",
+   "972 m",
+   "75 m",
+   "15 m"
+  ],
+  "explanation": "Solution: 54 km/h = 15 m/s; d = 15·5 = 75 m. The correct value is 75 m. The other values come from common reasoning errors: 270 m comes from someone who did not convert km/h to m/s; 972 m comes from someone who multiplied by 3.6 instead of dividing; 15 m comes from someone who gave the speed in m/s, without multiplying by the time. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "ee9f647f-845c-be1a-150d-683cf43dc356": {
+  "prompt": "An automobile moves in a straight line with a velocity of 5 m/s and begins to accelerate uniformly at 2 m/s². What distance, in meters, does it travel in the next 4 s?",
+  "options": [
+   "16 m",
+   "36 m",
+   "24 m",
+   "52 m"
+  ],
+  "explanation": "Solution: d = v0·t + a·t²/2 = 5·4 + 2·4²/2 = 36 m. The correct value is 36 m. The other values come from common reasoning errors: 52 m comes from someone who forgot the factor 1/2 in the acceleration term; 24 m comes from someone who used t instead of t² in the acceleration term; 16 m comes from someone who ignored the displacement caused by the initial velocity. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "f0a7eb5f-e2fa-25a3-0daa-7eb4b40bb7da": {
+  "prompt": "An 8 kg block is pulled by a horizontal force of 44 N over a surface that exerts a constant friction of 4 N. What is the acceleration of the block, in m/s²?",
+  "options": [
+   "5.50 m/s²",
+   "6 m/s²",
+   "5 m/s²",
+   "40 m/s²"
+  ],
+  "explanation": "Solution: Fᵣ = 44 − 4 = 40 N; a = Fᵣ/m = 40/8 = 5 m/s². The correct value is 5 m/s². The other values come from common reasoning errors: 5.50 m/s² comes from someone who ignored friction; 6 m/s² comes from someone who added the friction to the applied force instead of subtracting it; 40 m/s² comes from someone who gave the net force, without dividing by the mass. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "f478bdb9-b63b-9bd9-7567-e9936dd6c1ce": {
+  "prompt": "A package is dropped from a helicopter in horizontal flight with a horizontal velocity of 4 m/s, at a height of 125 m above the ground. Neglect air resistance and use g = 10 m/s². What is the vertical component of the velocity when it hits the ground, in m/s?",
+  "options": [
+   "50 m/s",
+   "35.36 m/s",
+   "125 m/s",
+   "4 m/s"
+  ],
+  "explanation": "Solution: v_y² = 2gh = 2·10·125 = 2500; v_y = 50.00 m/s. The correct value is 50 m/s. The other values come from common reasoning errors: 4 m/s comes from someone who gave only the horizontal component, which does not change; 35.36 m/s comes from someone who forgot the factor 2 in v² = 2gh; 125 m/s comes from someone who gave the height of the fall instead of the velocity. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "f8d58a42-c23f-45b5-a7d2-32999a8e3380": {
+  "prompt": "A 4 kg block is on a horizontal surface with a coefficient of kinetic friction of 0.10. A constant horizontal force of 50 N pulls it. What is the acceleration of the block, in m/s²? (g = 10 m/s²)",
+  "options": [
+   "46 m/s²",
+   "12.50 m/s²",
+   "11.50 m/s²",
+   "13.50 m/s²"
+  ],
+  "explanation": "Solution: Friction = 0.10·4·10 = 4.00 N; a = (50 − 4.00)/4 = 11.50 m/s². The correct value is 11.50 m/s². The other values come from common reasoning errors: 12.50 m/s² comes from someone who ignored friction; 13.50 m/s² comes from someone who added the friction force to the applied force; 46 m/s² comes from someone who gave the net force without dividing by the mass. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "f94ef8b2-3b78-1681-0575-48694f82fddb": {
+  "prompt": "A constant force of 50 N is applied to a cart by a rope that makes 60° with the horizontal floor, moving it 8 m in a straight line along the floor. Take cos 60° = 0.5. What is the work done by the force?",
+  "options": [
+   "200.0 J",
+   "346.4 J",
+   "400.0 J",
+   "25.0 J"
+  ],
+  "explanation": "Work depends on the component of the force in the direction of the displacement: W = F·d·cos60° = 50·8·0.5 = 200.0 J. The value 400.0 J ignores the angle and uses the whole force. The value 346.4 J uses the sine of 60° (cosine of 30°), which gives the vertical component, perpendicular to the displacement. The value 25.0 J is just the horizontal component of the force, without multiplying by the displacement."
+ },
+ "f9e61369-1e66-be2e-eb86-dc42629dc92c": {
+  "prompt": "A net force of 24 N acts on an 8 kg cart. What is the acceleration acquired, in m/s²?",
+  "options": [
+   "3 m/s²",
+   "0.33 m/s²",
+   "16 m/s²",
+   "32 m/s²"
+  ],
+  "explanation": "Solution: a = F/m = 24/8 = 3 m/s². The correct value is 3 m/s². The other values come from common reasoning errors: 0.33 m/s² comes from someone who divided the mass by the force (inverted the ratio); 32 m/s² comes from someone who added force and mass; 16 m/s² comes from someone who subtracted the mass from the force. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "fc79a23d-d6d8-b443-ff20-cdc43594235c": {
+  "prompt": "A vehicle travels 60 km at 60 km/h and then 90 km at 30 km/h. What is the average speed over the entire trip, in km/h?",
+  "options": [
+   "75 km/h",
+   "150 km/h",
+   "37.50 km/h",
+   "45 km/h"
+  ],
+  "explanation": "Solution: t₁ = 1.00 h; t₂ = 3.00 h; vₘ = 150/4.00 = 37.50 km/h. The correct value is 37.50 km/h. The other values come from common reasoning errors: 45 km/h comes from someone who calculated the arithmetic mean of the speeds; 75 km/h comes from someone who divided the total distance by 2 (number of segments); 150 km/h comes from someone who gave the sum of v·t per segment, which is not the average speed. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "fd58a44d-f165-04d1-a7c5-2af8815601a7": {
+  "prompt": "A satellite describes a circular orbit around Earth with constant speed. Regarding the work of the gravitational force in this motion, which statement is correct?",
+  "options": [
+   "The work is zero because the velocity is zero relative to Earth's center, and therefore there is no force.",
+   "The work is zero, because the force is perpendicular to the displacement at every instant, and the kinetic energy remains constant.",
+   "The work is negative, because gravity continuously slows the satellite down and the kinetic energy decreases with each revolution.",
+   "The work is positive, because the force points toward the center and pulls the satellite in the direction in which it moves."
+  ],
+  "explanation": "In a circular orbit the gravitational force is radial and the displacement is tangent: the dot product is zero, and so is the work; the kinetic energy does not change, which is consistent with the constant speed. If the work were positive or negative, the speed would vary. The force exists and is the centripetal net force, so saying there is no force is an error."
+ },
+ "fe5e5764-7711-f641-23b7-320080cec796": {
+  "prompt": "A truck moves in a straight line with a velocity of 2 m/s and begins to accelerate uniformly at 2 m/s². What distance, in meters, does it travel in the next 6 s?",
+  "options": [
+   "18 m",
+   "36 m",
+   "84 m",
+   "48 m"
+  ],
+  "explanation": "Solution: d = v0·t + a·t²/2 = 2·6 + 2·6²/2 = 48 m. The correct value is 48 m. The other values come from common reasoning errors: 84 m comes from someone who forgot the factor 1/2 in the acceleration term; 18 m comes from someone who used t instead of t² in the acceleration term; 36 m comes from someone who ignored the displacement caused by the initial velocity. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "ff6d98d8-7558-c4e3-7d39-ecae2453de78": {
+  "prompt": "Two railroad cars couple together after the collision: car A, with mass 30 t, moves at 4 m/s and catches up with car B, with mass 30 t, which moves in the same direction at 2 m/s. Neglecting external forces, what is the velocity of the combined system just after the collision, in m/s, in the direction of motion of the first body?",
+  "options": [
+   "3 m/s",
+   "0.07 m/s",
+   "180 m/s",
+   "6 m/s"
+  ],
+  "explanation": "Solution: Conservation of momentum: 30·4 + 30·2 = (30 + 30)·V → 120 = 60·V → V = 3 m/s. The correct value is 3 m/s. The other values come from common reasoning errors: 0.07 m/s comes from someone who divided the velocity (and not the momentum) by the total mass; 180 m/s comes from someone who did not divide the total momentum by the mass of the combined system; 6 m/s comes from someone who used the sum/difference of the velocities without dividing by the total mass. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "016424e5-0f01-ca84-e678-8689b4434ec1": {
+  "prompt": "A ray of monochromatic light passes from medium 1 (oil, refractive index 1.4) to medium 2 (glass, refractive index 1.5), incident with sin θ₁ = 0.5. What is the value of sin θ₂ for the refracted ray?",
+  "options": [
+   "0.500",
+   "0.536",
+   "0.467",
+   "0.700"
+  ],
+  "explanation": "Solution: Snell's law: n₁·sin θ₁ = n₂·sin θ₂ → sin θ₂ = 1.4·0.5/1.5 = 0.467. The correct value is 0.467. The other values come from common reasoning errors: 0.536 comes from someone who inverted the refractive indices in Snell's law; 0.500 comes from someone who assumed the ray does not change direction (sin θ₂ = sin θ₁); 0.700 comes from someone who multiplied by n₁ but forgot to divide by n₂. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "01c4fd10-d9b0-87ab-513e-b10b5f3fe70d": {
+  "prompt": "A wave has a frequency of 5 Hz. What is its period, in milliseconds?",
+  "options": [
+   "0.20 ms",
+   "200 ms",
+   "5,000 ms",
+   "5 ms"
+  ],
+  "explanation": "Solution: T = 1/f = 1/5 s = 200 ms. The correct value is 200 ms. The other values come from common reasoning errors: 0.20 ms comes from someone who gave the period in seconds, without converting to milliseconds; 5 ms comes from someone who confused period with frequency; 5,000 ms comes from someone who multiplied the frequency by 1,000. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "072dd92c-e9de-5a6d-557e-33a49f3ab007": {
+  "prompt": "A guitar string, fixed at both ends, has a length of 0.5 m. Waves propagate along it with a speed of 240 m/s. What is the frequency, in Hz, of the 3rd harmonic (standing wave with 3 antinodes)?",
+  "options": [
+   "240 Hz",
+   "1,440 Hz",
+   "80 Hz",
+   "720 Hz"
+  ],
+  "explanation": "Solution: λ = 2L/n = 0.333 m; f = v/λ = 240/0.333 = 720.00 Hz. The correct value is 720 Hz. The other values come from common reasoning errors: 1,440 Hz comes from someone who used λ = L/n instead of λ = 2L/n; 240 Hz comes from someone who gave the fundamental frequency (1st harmonic); 80 Hz comes from someone who multiplied the velocity by the wavelength instead of dividing. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "0fa0d73f-3555-9daf-104f-41f1a7059db6": {
+  "prompt": "A steel wire stretched between two fixed supports measures 1.2 m. Waves propagate along it with a speed of 400 m/s. What is the frequency, in Hz, of the 2nd harmonic (standing wave with 2 antinodes)?",
+  "options": [
+   "480 Hz",
+   "166.67 Hz",
+   "666.67 Hz",
+   "333.33 Hz"
+  ],
+  "explanation": "Solution: λ = 2L/n = 1.200 m; f = v/λ = 400/1.200 = 333.33 Hz. The correct value is 333.33 Hz. The other values come from common reasoning errors: 666.67 Hz comes from someone who used λ = L/n instead of λ = 2L/n; 166.67 Hz comes from someone who gave the fundamental frequency (1st harmonic); 480 Hz comes from someone who multiplied the velocity by the wavelength instead of dividing. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "10b303da-d469-f3cc-ef1c-8a7508b2938a": {
+  "prompt": "A wave has a frequency of 10 Hz. What is its period, in milliseconds?",
+  "options": [
+   "0.10 ms",
+   "10 ms",
+   "10,000 ms",
+   "100 ms"
+  ],
+  "explanation": "Solution: T = 1/f = 1/10 s = 100 ms. The correct value is 100 ms. The other values come from common reasoning errors: 0.10 ms comes from someone who gave the period in seconds, without converting to milliseconds; 10 ms comes from someone who confused period with frequency; 10,000 ms comes from someone who multiplied the frequency by 1,000. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "14cfed0c-8c22-4180-be4e-3aee4f2b612c": {
+  "prompt": "A 1.2 m string, fixed at both ends, vibrates in the third harmonic, and the propagation speed of the waves on the string is 40 m/s. What is the vibration frequency?",
+  "options": [
+   "66.7 Hz",
+   "33.3 Hz",
+   "16.7 Hz",
+   "50.0 Hz"
+  ],
+  "explanation": "On a fixed string, fₙ = n·v/(2L); for n = 3, f = 3·40/2.4 = 50.0 Hz. The value 16.7 Hz is the frequency of the first harmonic. The value 33.3 Hz is that of the second harmonic. The value 66.7 Hz is that of the fourth harmonic, resulting from miscounting the number of antinodes."
+ },
+ "16f10745-fb8b-5edd-018c-90d25ae8eccf": {
+  "prompt": "A steel wire stretched between two fixed supports measures 1.5 m. Waves propagate along it with a speed of 120 m/s. What is the frequency, in Hz, of the 4th harmonic (standing wave with 4 antinodes)?",
+  "options": [
+   "40 Hz",
+   "320 Hz",
+   "160 Hz",
+   "90 Hz"
+  ],
+  "explanation": "Solution: λ = 2L/n = 0.750 m; f = v/λ = 120/0.750 = 160.00 Hz. The correct value is 160 Hz. The other values come from common reasoning errors: 320 Hz comes from someone who used λ = L/n instead of λ = 2L/n; 40 Hz comes from someone who gave the fundamental frequency (1st harmonic); 90 Hz comes from someone who multiplied the velocity by the wavelength instead of dividing. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "22db71e6-2d63-d0b7-06ac-b71ff99a6c84": {
+  "prompt": "A harp string, fixed at both ends, is 0.5 m long. Waves propagate along it with a speed of 240 m/s. What is the frequency, in Hz, of the 3rd harmonic (standing wave with 3 antinodes)?",
+  "options": [
+   "240 Hz",
+   "80 Hz",
+   "720 Hz",
+   "1,440 Hz"
+  ],
+  "explanation": "Solution: λ = 2L/n = 0.333 m; f = v/λ = 240/0.333 = 720.00 Hz. The correct value is 720 Hz. The other values come from common reasoning errors: 1,440 Hz comes from someone who used λ = L/n instead of λ = 2L/n; 240 Hz comes from someone who gave the fundamental frequency (1st harmonic); 80 Hz comes from someone who multiplied the velocity by the wavelength instead of dividing. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "23fcecfe-a44d-efba-a67a-9fe5de3a7111": {
+  "prompt": "A harp string, fixed at both ends, is 0.8 m long. Waves propagate along it with a speed of 240 m/s. What is the frequency, in Hz, of the 2nd harmonic (standing wave with 2 antinodes)?",
+  "options": [
+   "600 Hz",
+   "150 Hz",
+   "192 Hz",
+   "300 Hz"
+  ],
+  "explanation": "Solution: λ = 2L/n = 0.800 m; f = v/λ = 240/0.800 = 300.00 Hz. The correct value is 300 Hz. The other values come from common reasoning errors: 600 Hz comes from someone who used λ = L/n instead of λ = 2L/n; 150 Hz comes from someone who gave the fundamental frequency (1st harmonic); 192 Hz comes from someone who multiplied the velocity by the wavelength instead of dividing. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "250954be-df16-be8f-610b-2aa980c62869": {
+  "prompt": "A wave propagates at 120 m/s with a frequency of 20 Hz. What is its wavelength, in meters?",
+  "options": [
+   "6 m",
+   "0.17 m",
+   "100 m",
+   "2,400 m"
+  ],
+  "explanation": "Solution: λ = v/f = 120/20 = 6 m. The correct value is 6 m. The other values come from common reasoning errors: 0.17 m comes from someone who divided the frequency by the velocity; 2,400 m comes from someone who multiplied velocity and frequency; 100 m comes from someone who subtracted the frequency from the velocity. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "2be729ce-39fd-b609-d0c2-bfaaed0b7314": {
+  "prompt": "A loudspeaker produces a sound of intensity 1.0·10⁻⁶ W/m² at a point. Taking the reference intensity I₀ = 1.0·10⁻¹² W/m², what is the sound level at that point, in decibels?",
+  "options": [
+   "120 dB",
+   "-60 dB",
+   "60 dB",
+   "6 dB"
+  ],
+  "explanation": "The sound level is β = 10·log(I/I₀) = 10·log(10⁶) = 60 dB. The value 6 dB forgets the factor 10 in the definition of the decibel. The value 120 dB uses the factor 20, appropriate for amplitude quantities. The value -60 dB applies the logarithm directly to the intensity, without normalizing by the reference."
+ },
+ "2d5cff28-65b9-200c-67bb-fdde540bca60": {
+  "prompt": "A harp string, fixed at both ends, is 1.5 m long. Waves propagate along it with a speed of 240 m/s. What is the frequency, in Hz, of the 4th harmonic (standing wave with 4 antinodes)?",
+  "options": [
+   "640 Hz",
+   "320 Hz",
+   "180 Hz",
+   "80 Hz"
+  ],
+  "explanation": "Solution: λ = 2L/n = 0.750 m; f = v/λ = 240/0.750 = 320.00 Hz. The correct value is 320 Hz. The other values come from common reasoning errors: 640 Hz comes from someone who used λ = L/n instead of λ = 2L/n; 80 Hz comes from someone who gave the fundamental frequency (1st harmonic); 180 Hz comes from someone who multiplied the velocity by the wavelength instead of dividing. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "34e568fb-fd15-469e-f946-f5b08f3232b3": {
+  "prompt": "A wave propagates at 10 m/s with a frequency of 5 Hz. What is its wavelength, in meters?",
+  "options": [
+   "0.50 m",
+   "2 m",
+   "5 m",
+   "50 m"
+  ],
+  "explanation": "Solution: λ = v/f = 10/5 = 2 m. The correct value is 2 m. The other values come from common reasoning errors: 0.50 m comes from someone who divided the frequency by the velocity; 50 m comes from someone who multiplied velocity and frequency; 5 m comes from someone who subtracted the frequency from the velocity. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "39007392-ad85-1025-0534-b0c3929c49ce": {
+  "prompt": "A guitar string, fixed at both ends, has a length of 0.6 m. Waves propagate along it with a speed of 120 m/s. What is the frequency, in Hz, of the 5th harmonic (standing wave with 5 antinodes)?",
+  "options": [
+   "500 Hz",
+   "100 Hz",
+   "28.80 Hz",
+   "1,000 Hz"
+  ],
+  "explanation": "Solution: λ = 2L/n = 0.240 m; f = v/λ = 120/0.240 = 500.00 Hz. The correct value is 500 Hz. The other values come from common reasoning errors: 1,000 Hz comes from someone who used λ = L/n instead of λ = 2L/n; 100 Hz comes from someone who gave the fundamental frequency (1st harmonic); 28.80 Hz comes from someone who multiplied the velocity by the wavelength instead of dividing. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "3f4b91db-5db8-4dee-e076-691405e52624": {
+  "prompt": "A harp string, fixed at both ends, is 1.2 m long. Waves propagate along it with a speed of 150 m/s. What is the frequency, in Hz, of the 2nd harmonic (standing wave with 2 antinodes)?",
+  "options": [
+   "250 Hz",
+   "180 Hz",
+   "125 Hz",
+   "62.50 Hz"
+  ],
+  "explanation": "Solution: λ = 2L/n = 1.200 m; f = v/λ = 150/1.200 = 125.00 Hz. The correct value is 125 Hz. The other values come from common reasoning errors: 250 Hz comes from someone who used λ = L/n instead of λ = 2L/n; 62.50 Hz comes from someone who gave the fundamental frequency (1st harmonic); 180 Hz comes from someone who multiplied the velocity by the wavelength instead of dividing. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "49590b8b-7df3-58b6-f7c5-b65a3196fdc9": {
+  "prompt": "A guitar string, fixed at both ends, has a length of 1.2 m. Waves propagate along it with a speed of 200 m/s. What is the frequency, in Hz, of the 4th harmonic (standing wave with 4 antinodes)?",
+  "options": [
+   "83.33 Hz",
+   "120 Hz",
+   "666.67 Hz",
+   "333.33 Hz"
+  ],
+  "explanation": "Solution: λ = 2L/n = 0.600 m; f = v/λ = 200/0.600 = 333.33 Hz. The correct value is 333.33 Hz. The other values come from common reasoning errors: 666.67 Hz comes from someone who used λ = L/n instead of λ = 2L/n; 83.33 Hz comes from someone who gave the fundamental frequency (1st harmonic); 120 Hz comes from someone who multiplied the velocity by the wavelength instead of dividing. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "4d30db64-51b2-3bf0-d15b-767c42344ba3": {
+  "prompt": "A beam of light passes from air into water. Which statement correctly describes what happens to the quantities of the electromagnetic wave?",
+  "options": [
+   "The frequency decreases, and the speed increases in water, because the denser medium facilitates propagation.",
+   "The frequency increases, and the speed and wavelength remain the same as in air.",
+   "The frequency does not change, and the speed and wavelength decrease in water, because the source defines the frequency.",
+   "The frequency does not change, and the speed and wavelength increase in water, because the medium is denser."
+  ],
+  "explanation": "The frequency is defined by the source and is conserved in refraction; since n = c/v is greater in water, v decreases, and λ = v/f decreases along with it. The hypothesis of a changed frequency contradicts this. The increase in speed in water confuses light with sound, which is faster in denser media. An increase in v and λ with constant f also contradicts the higher refractive index of water."
+ },
+ "4dbcaa2b-82f9-6136-2a47-22531de255fb": {
+  "prompt": "A steel wire stretched between two fixed supports measures 0.6 m. Waves propagate along it with a speed of 200 m/s. What is the frequency, in Hz, of the 2nd harmonic (standing wave with 2 antinodes)?",
+  "options": [
+   "166.67 Hz",
+   "666.67 Hz",
+   "333.33 Hz",
+   "120 Hz"
+  ],
+  "explanation": "Solution: λ = 2L/n = 0.600 m; f = v/λ = 200/0.600 = 333.33 Hz. The correct value is 333.33 Hz. The other values come from common reasoning errors: 666.67 Hz comes from someone who used λ = L/n instead of λ = 2L/n; 166.67 Hz comes from someone who gave the fundamental frequency (1st harmonic); 120 Hz comes from someone who multiplied the velocity by the wavelength instead of dividing. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "510ca1bd-584d-1752-1d2b-66e20b03f4d3": {
+  "prompt": "A wave propagates at 6 m/s with a frequency of 2 Hz. What is its wavelength, in meters?",
+  "options": [
+   "0.33 m",
+   "12 m",
+   "4 m",
+   "3 m"
+  ],
+  "explanation": "Solution: λ = v/f = 6/2 = 3 m. The correct value is 3 m. The other values come from common reasoning errors: 0.33 m comes from someone who divided the frequency by the velocity; 12 m comes from someone who multiplied velocity and frequency; 4 m comes from someone who subtracted the frequency from the velocity. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "5877ad30-db85-8fcd-5da1-767108b3df7a": {
+  "prompt": "A person shouts in front of a rock wall and hears the echo 0.5 s later. Given that the speed of sound in air is 340 m/s, how far from the person is the wall?",
+  "options": [
+   "85.0 m",
+   "42.5 m",
+   "170.0 m",
+   "340.0 m"
+  ],
+  "explanation": "The sound travels there and back during the 0.5 s, so the distance to the wall is half the path: 340·0.5/2 = 85.0 m. The value 170.0 m is the total round-trip distance, without dividing by 2. The value 340.0 m is how far sound travels in 1 s, without using the measured interval. The value 42.5 m divides by 4, dividing twice by the round-trip factor."
+ },
+ "59a412a7-9202-8aaa-8cea-58d299955761": {
+  "prompt": "A wave has a frequency of 50 Hz and a wavelength of 2 m. What is its propagation speed, in m/s?",
+  "options": [
+   "0.04 m/s",
+   "25 m/s",
+   "52 m/s",
+   "100 m/s"
+  ],
+  "explanation": "Solution: v = λ·f = 2·50 = 100 m/s. The correct value is 100 m/s. The other values come from common reasoning errors: 25 m/s comes from someone who divided the frequency by the wavelength; 52 m/s comes from someone who added frequency and wavelength; 0.04 m/s comes from someone who divided the wavelength by the frequency. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "5b3bba8a-b6db-56fe-492c-cdbc511e99fc": {
+  "prompt": "A wave has a frequency of 20 Hz. What is its period, in milliseconds?",
+  "options": [
+   "20,000 ms",
+   "0.05 ms",
+   "50 ms",
+   "20 ms"
+  ],
+  "explanation": "Solution: T = 1/f = 1/20 s = 50 ms. The correct value is 50 ms. The other values come from common reasoning errors: 0.05 ms comes from someone who gave the period in seconds, without converting to milliseconds; 20 ms comes from someone who confused period with frequency; 20,000 ms comes from someone who multiplied the frequency by 1,000. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "788464bb-0e2a-d23a-8058-dfc2486e2bb2": {
+  "prompt": "A ray of monochromatic light passes from medium 1 (water, refractive index 1.3) to medium 2 (diamond, refractive index 2.4), incident with sin θ₁ = 0.5. What is the value of sin θ₂ for the refracted ray?",
+  "options": [
+   "0.500",
+   "0.650",
+   "0.271",
+   "0.923"
+  ],
+  "explanation": "Solution: Snell's law: n₁·sin θ₁ = n₂·sin θ₂ → sin θ₂ = 1.3·0.5/2.4 = 0.271. The correct value is 0.271. The other values come from common reasoning errors: 0.923 comes from someone who inverted the refractive indices in Snell's law; 0.500 comes from someone who assumed the ray does not change direction (sin θ₂ = sin θ₁); 0.650 comes from someone who multiplied by n₁ but forgot to divide by n₂. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "7b7aa8e0-e97b-70c7-aeb3-1e125951e0a7": {
+  "prompt": "A ray of monochromatic light passes from medium 1 (oil, refractive index 1.4) to medium 2 (diamond, refractive index 2.4), incident with sin θ₁ = 0.4. What is the value of sin θ₂ for the refracted ray?",
+  "options": [
+   "0.560",
+   "0.233",
+   "0.400",
+   "0.686"
+  ],
+  "explanation": "Solution: Snell's law: n₁·sin θ₁ = n₂·sin θ₂ → sin θ₂ = 1.4·0.4/2.4 = 0.233. The correct value is 0.233. The other values come from common reasoning errors: 0.686 comes from someone who inverted the refractive indices in Snell's law; 0.400 comes from someone who assumed the ray does not change direction (sin θ₂ = sin θ₁); 0.560 comes from someone who multiplied by n₁ but forgot to divide by n₂. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "86304ca7-1dcc-2c02-c443-4f5a14ecfaf6": {
+  "prompt": "A steel wire stretched between two fixed supports measures 0.8 m. Waves propagate along it with a speed of 400 m/s. What is the frequency, in Hz, of the 3rd harmonic (standing wave with 3 antinodes)?",
+  "options": [
+   "213.33 Hz",
+   "750 Hz",
+   "250 Hz",
+   "1,500 Hz"
+  ],
+  "explanation": "Solution: λ = 2L/n = 0.533 m; f = v/λ = 400/0.533 = 750.00 Hz. The correct value is 750 Hz. The other values come from common reasoning errors: 1,500 Hz comes from someone who used λ = L/n instead of λ = 2L/n; 250 Hz comes from someone who gave the fundamental frequency (1st harmonic); 213.33 Hz comes from someone who multiplied the velocity by the wavelength instead of dividing. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "8848f6de-6537-765c-a5d0-584bfa9390bd": {
+  "prompt": "A steel wire stretched between two fixed supports measures 1.5 m. Waves propagate along it with a speed of 240 m/s. What is the frequency, in Hz, of the 5th harmonic (standing wave with 5 antinodes)?",
+  "options": [
+   "80 Hz",
+   "144 Hz",
+   "800 Hz",
+   "400 Hz"
+  ],
+  "explanation": "Solution: λ = 2L/n = 0.600 m; f = v/λ = 240/0.600 = 400.00 Hz. The correct value is 400 Hz. The other values come from common reasoning errors: 800 Hz comes from someone who used λ = L/n instead of λ = 2L/n; 80 Hz comes from someone who gave the fundamental frequency (1st harmonic); 144 Hz comes from someone who multiplied the velocity by the wavelength instead of dividing. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "8b4ebd0b-f34d-179d-25fe-b68e041a2f73": {
+  "prompt": "A wave has a frequency of 2 Hz. What is its period, in milliseconds?",
+  "options": [
+   "2 ms",
+   "500 ms",
+   "2,000 ms",
+   "0.50 ms"
+  ],
+  "explanation": "Solution: T = 1/f = 1/2 s = 500 ms. The correct value is 500 ms. The other values come from common reasoning errors: 0.50 ms comes from someone who gave the period in seconds, without converting to milliseconds; 2 ms comes from someone who confused period with frequency; 2,000 ms comes from someone who multiplied the frequency by 1,000. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "8eda302a-c17d-70b2-6aed-e45ff66c184e": {
+  "prompt": "A person shouts in front of a wall and hears the echo 0.4 s later. The speed of sound in air is 340 m/s. How far from the person is the wall?",
+  "options": [
+   "170 m, because d = 340 / 2, without considering the echo time.",
+   "68 m, because the sound travels there and back: d = 340 × 0.4 / 2.",
+   "850 m, because d = 340 / 0.4, dividing the speed by the time.",
+   "136 m, because d = 340 × 0.4, without considering the trip there and back."
+  ],
+  "explanation": "The sound goes to the wall and comes back, so the total distance traveled in 0.4 s is 340 × 0.4 = 136 m, and the distance to the wall is half of that: 68 m. The 136 m answer ignores that the path is a round trip. The 850 m answer divides speed by time, which does not give a distance. The 170 m answer uses only half the speed, ignoring the given time interval."
+ },
+ "8f917d58-3ab4-572c-0a10-52bdc23cdbc6": {
+  "prompt": "A sound source emits a note of frequency 440 Hz, and the wavelength of this wave in air is 0.75 m. What is the propagation speed of sound in this situation?",
+  "options": [
+   "165 m/s, because v = lambda x f / 2, since the sound goes there and back.",
+   "587 m/s, because v = f / lambda = 440 / 0.75.",
+   "0.0017 m/s, because v = lambda / f = 0.75 / 440.",
+   "330 m/s, because v = lambda x f = 0.75 × 440."
+  ],
+  "explanation": "The fundamental relation of wave physics is v = lambda f = 0.75 × 440 = 330 m/s, a value consistent with sound in air. The division f / lambda (587) inverts the relation and gives a quantity that is not a speed. The division by two (165) applies a round-trip factor that only makes sense for echoes, not for simple propagation. The ratio lambda / f (0.0017) is the inverse of what is asked, and would produce an absurd value for sound."
+ },
+ "90731d6f-a4a9-28c1-0c3b-5d8b02dedf72": {
+  "prompt": "A guitar string, fixed at both ends, has a length of 1.0 m. Waves propagate along it with a speed of 200 m/s. What is the frequency, in Hz, of the 3rd harmonic (standing wave with 3 antinodes)?",
+  "options": [
+   "300 Hz",
+   "600 Hz",
+   "133.33 Hz",
+   "100 Hz"
+  ],
+  "explanation": "Solution: λ = 2L/n = 0.667 m; f = v/λ = 200/0.667 = 300.00 Hz. The correct value is 300 Hz. The other values come from common reasoning errors: 600 Hz comes from someone who used λ = L/n instead of λ = 2L/n; 100 Hz comes from someone who gave the fundamental frequency (1st harmonic); 133.33 Hz comes from someone who multiplied the velocity by the wavelength instead of dividing. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "94c04fbe-7e03-0fce-e379-e4280e364d0e": {
+  "prompt": "A wave has a frequency of 50 Hz. What is its period, in milliseconds?",
+  "options": [
+   "20 ms",
+   "50 ms",
+   "50,000 ms",
+   "0.02 ms"
+  ],
+  "explanation": "Solution: T = 1/f = 1/50 s = 20 ms. The correct value is 20 ms. The other values come from common reasoning errors: 0.02 ms comes from someone who gave the period in seconds, without converting to milliseconds; 50 ms comes from someone who confused period with frequency; 50,000 ms comes from someone who multiplied the frequency by 1,000. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "962bc9f3-8b42-ba77-ab4e-bee330328b62": {
+  "prompt": "A ray of monochromatic light passes from medium 1 (water, refractive index 1.3) to medium 2 (oil, refractive index 1.4), incident with sin θ₁ = 0.4. What is the value of sin θ₂ for the refracted ray?",
+  "options": [
+   "0.520",
+   "0.371",
+   "0.431",
+   "0.400"
+  ],
+  "explanation": "Solution: Snell's law: n₁·sin θ₁ = n₂·sin θ₂ → sin θ₂ = 1.3·0.4/1.4 = 0.371. The correct value is 0.371. The other values come from common reasoning errors: 0.431 comes from someone who inverted the refractive indices in Snell's law; 0.400 comes from someone who assumed the ray does not change direction (sin θ₂ = sin θ₁); 0.520 comes from someone who multiplied by n₁ but forgot to divide by n₂. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "972ed5ac-392d-ffc4-f432-bb34e55d8119": {
+  "prompt": "A ray of monochromatic light passes from medium 1 (glass, refractive index 1.5) to medium 2 (oil, refractive index 1.4), incident with sin θ₁ = 0.6. What is the value of sin θ₂ for the refracted ray?",
+  "options": [
+   "0.643",
+   "0.560",
+   "0.900",
+   "0.600"
+  ],
+  "explanation": "Solution: Snell's law: n₁·sin θ₁ = n₂·sin θ₂ → sin θ₂ = 1.5·0.6/1.4 = 0.643. The correct value is 0.643. The other values come from common reasoning errors: 0.560 comes from someone who inverted the refractive indices in Snell's law; 0.600 comes from someone who assumed the ray does not change direction (sin θ₂ = sin θ₁); 0.900 comes from someone who multiplied by n₁ but forgot to divide by n₂. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "9a525be0-64d2-f416-943d-c060d2e27c94": {
+  "prompt": "A wave has a frequency of 5 Hz and a wavelength of 3 m. What is its propagation speed, in m/s?",
+  "options": [
+   "0.60 m/s",
+   "1.67 m/s",
+   "15 m/s",
+   "8 m/s"
+  ],
+  "explanation": "Solution: v = λ·f = 3·5 = 15 m/s. The correct value is 15 m/s. The other values come from common reasoning errors: 1.67 m/s comes from someone who divided the frequency by the wavelength; 8 m/s comes from someone who added frequency and wavelength; 0.60 m/s comes from someone who divided the wavelength by the frequency. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "9b9e2658-2a2a-7f3c-e1c7-19d758195d8a": {
+  "prompt": "A ray of monochromatic light passes from medium 1 (diamond, refractive index 2.4) to medium 2 (glass, refractive index 1.5), incident with sin θ₁ = 0.4. What is the value of sin θ₂ for the refracted ray?",
+  "options": [
+   "0.640",
+   "0.960",
+   "0.250",
+   "0.400"
+  ],
+  "explanation": "Solution: Snell's law: n₁·sin θ₁ = n₂·sin θ₂ → sin θ₂ = 2.4·0.4/1.5 = 0.640. The correct value is 0.640. The other values come from common reasoning errors: 0.250 comes from someone who inverted the refractive indices in Snell's law; 0.400 comes from someone who assumed the ray does not change direction (sin θ₂ = sin θ₁); 0.960 comes from someone who multiplied by n₁ but forgot to divide by n₂. Checking which concept applies to the problem before calculating avoids these slips."
+ },
+ "9ef2f957-e925-cf79-fee7-047d827d19a0": {
+  "prompt": "When playing a note on an instrument, a musician produces a sound wave of frequency 170 Hz and wavelength 2 m in air. What is the propagation speed of this sound?",
+  "options": [
+   "340 m/s",
+   "172 m/s",
+   "85 m/s",
+   "168 m/s"
+  ],
+  "explanation": "The fundamental equation of wave physics is v = λ f = 2 × 170 = 340 m/s, a value close to the speed of sound in air. The value 85 m/s results from dividing the frequency by the wavelength, an operation with no physical meaning. The values 168 m/s and 172 m/s come from subtracting or adding the quantities, as if they were of the same nature, instead of multiplying them."
+ }
+}

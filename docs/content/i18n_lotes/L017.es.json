@@ -1,0 +1,1002 @@
+{
+ "7fe02879-081f-2765-d142-d3fea9c6c8b4": {
+  "prompt": "Por la tercera ley de Kepler, el cuadrado del período orbital T de un planeta es proporcional al cubo del radio medio a de su órbita. En unidades de años y unidades astronómicas (UA), se cumple T² = a³. Un planeta hipotético de un sistema con una estrella semejante al Sol tiene un período de 8 años. ¿Cuál es el radio medio de su órbita?",
+  "options": [
+   "8 UA, pues el radio medio, en UA, es igual al período en años.",
+   "4 UA, pues a³ = 8 × 8 = 64 y la raíz cúbica de 64 es 4.",
+   "64 UA, pues el radio es igual al cuadrado del período, T².",
+   "2 UA, pues el radio es la raíz cúbica del período, es decir, de 8."
+  ],
+  "explanation": "Con T = 8 años, T² = 64, y como T² = a³, el radio vale a = raíz cúbica de 64 = 4 UA. La respuesta de 8 UA supone, sin fundamento, que el radio es igual al período. La de 2 UA aplica la raíz cúbica al período y olvida elevarlo al cuadrado antes. La de 64 UA confunde T² con a, olvidando que ese valor es a³ y que aún falta extraer la raíz cúbica."
+ },
+ "81482415-8ea1-1de2-24f9-c5f300013391": {
+  "prompt": "Una pequeña pelota de 2 kg se suelta desde el reposo desde una ventana situada a 5 m de altura respecto al suelo. Despreciando la resistencia del aire y adoptando g = 10 m/s², ¿cuál es la velocidad de la pelota al llegar al suelo?",
+  "options": [
+   "5 m/s",
+   "50 m/s",
+   "10 m/s",
+   "100 m/s"
+  ],
+  "explanation": "Por la conservación de la energía mecánica, m g h = m v²/2, entonces v = raíz de (2 g h) = raíz de 100 = 10 m/s. La masa se cancela. El valor 100 m/s es v² y olvida la raíz cuadrada. El valor 50 m/s resulta de usar v² = g h, sin el factor 2, y también sin la raíz. El valor 5 m/s es solo la altura, confundida con la velocidad."
+ },
+ "82c9efbd-c3f5-660a-9c81-fa3fd6f86815": {
+  "prompt": "Un bloque de 10 kg es arrastrado por una fuerza horizontal de 54 N sobre una superficie que ejerce un rozamiento constante de 4 N. ¿Cuál es la aceleración del bloque, en m/s²?",
+  "options": [
+   "50 m/s²",
+   "5,80 m/s²",
+   "5,40 m/s²",
+   "5 m/s²"
+  ],
+  "explanation": "Resolución: Fᵣ = 54 − 4 = 50 N; a = Fᵣ/m = 50/10 = 5 m/s². El valor correcto es 5 m/s². Los demás valores provienen de errores comunes de razonamiento: 5,40 m/s² resulta de quien ignoró el rozamiento; 5,80 m/s² resulta de quien sumó el rozamiento a la fuerza aplicada en lugar de restarlo; 50 m/s² resulta de quien dio como respuesta la fuerza resultante, sin dividir por la masa. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "835679d5-e8e8-3b00-7317-265684c560d6": {
+  "prompt": "Un planeta tiene una masa 8 veces mayor y un radio 2 veces mayor que los de la Tierra. Considerando g = 10 m/s² en la superficie terrestre, ¿cuál es el valor aproximado de la aceleración de la gravedad en la superficie de ese planeta?",
+  "options": [
+   "20 m/s²",
+   "40 m/s²",
+   "5 m/s²",
+   "80 m/s²"
+  ],
+  "explanation": "Como g = G M/R², tenemos g' = g x (8/2²) = 10 × 2 = 20 m/s². El valor 40 m/s² proviene de olvidar elevar el radio al cuadrado (8/2). El valor 80 m/s² considera solo la masa, ignorando el radio. El valor 5 m/s² resulta de invertir la razón entre radio y masa (2²/8) y usar la razón equivocada."
+ },
+ "83a23924-b810-dbfd-fe13-cafe42dc3905": {
+  "prompt": "La segunda ley de Kepler afirma que el segmento que une el Sol con un planeta barre áreas iguales en tiempos iguales. ¿Qué consecuencia de esta ley es correcta para la órbita elíptica de un planeta?",
+  "options": [
+   "La rapidez del planeta depende solo de la masa del propio planeta, y no de la distancia que lo separa de la estrella.",
+   "La rapidez del planeta es mayor en el afelio, pues la energía potencial gravitatoria es máxima en ese punto de la órbita.",
+   "La rapidez del planeta es mayor en el perihelio, punto más cercano al Sol, que en el afelio, punto más lejano.",
+   "La rapidez del planeta es constante, porque la fuerza gravitatoria es central y nunca realiza trabajo sobre él."
+  ],
+  "explanation": "Para barrer la misma área en tiempos iguales, el planeta necesita recorrer arcos mayores donde el radio es menor, luego es más veloz en el perihelio. La energía potencial máxima en el afelio corresponde a la velocidad mínima, por la conservación de la energía mecánica. La fuerza central realiza trabajo cuando el radio varía, por lo que la velocidad no es constante en una órbita elíptica. La velocidad depende de la distancia al Sol, no de la masa del planeta."
+ },
+ "8431f7f4-7457-6234-7908-0bb9c2ce985c": {
+  "prompt": "Dos carritos de laboratorio quedan unidos tras el choque: el carrito 1, de 2 kg, se mueve a 3 m/s y alcanza al carrito 2, de 2 kg, que se mueve en el mismo sentido a 1 m/s. Despreciando las fuerzas externas, ¿cuál es la velocidad del conjunto inmediatamente después de la colisión, en m/s, en el sentido del movimiento del primer cuerpo?",
+  "options": [
+   "2 m/s",
+   "4 m/s",
+   "3 m/s",
+   "8 m/s"
+  ],
+  "explanation": "Resolución: Conservación de la cantidad de movimiento: 2·3 + 2·1 = (2 + 2)·V → 6 = 4·V → V = 2 m/s. El valor correcto es 2 m/s. Los demás valores provienen de errores comunes de razonamiento: 3 m/s resulta de quien mantuvo la velocidad inicial del primer cuerpo; 4 m/s resulta de quien usó la suma/diferencia de las velocidades sin dividir por la masa total; 8 m/s resulta de quien no dividió la cantidad de movimiento total por la masa del conjunto. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "859873fd-0e17-d804-b3f6-2861f5409926": {
+  "prompt": "Un astronauta de 60 kg visita un planeta de masa igual a 1/8 de la masa de la Tierra y radio igual a la mitad del radio terrestre. Adoptando g = 10 m/s² en la Tierra, ¿cuál es el peso del astronauta en ese planeta?",
+  "options": [
+   "75 N",
+   "150 N",
+   "300 N",
+   "600 N"
+  ],
+  "explanation": "La gravedad local es g' = g·(M'/M)/(R'/R)² = 10·(1/8)/(1/4) = 5 m/s², y el peso vale 60·5 = 300 N. El valor 150 N olvida elevar la razón de los radios al cuadrado. El valor 75 N ignora totalmente el radio del planeta. El valor 600 N es el peso en la Tierra, sin considerar las diferencias del planeta visitado."
+ },
+ "86b7f3b4-ef7f-ede4-944c-fe345113364c": {
+  "prompt": "Un bloque de 4 kg es arrastrado por una fuerza horizontal de 12 N sobre una superficie que ejerce un rozamiento constante de 4 N. ¿Cuál es la aceleración del bloque, en m/s²?",
+  "options": [
+   "3 m/s²",
+   "2 m/s²",
+   "4 m/s²",
+   "8 m/s²"
+  ],
+  "explanation": "Resolución: Fᵣ = 12 − 4 = 8 N; a = Fᵣ/m = 8/4 = 2 m/s². El valor correcto es 2 m/s². Los demás valores provienen de errores comunes de razonamiento: 3 m/s² resulta de quien ignoró el rozamiento; 4 m/s² resulta de quien sumó el rozamiento a la fuerza aplicada en lugar de restarlo; 8 m/s² resulta de quien dio como respuesta la fuerza resultante, sin dividir por la masa. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "881ebbd7-60d3-d7e6-4fa6-5d47a3053a5b": {
+  "prompt": "Un bloque de 4 kg es arrastrado sobre un piso horizontal por una fuerza horizontal de 30 N. El piso ejerce sobre el bloque una fuerza de rozamiento cinético de 10 N. ¿Cuál es la aceleración del bloque?",
+  "options": [
+   "10,0 m/s²",
+   "5,0 m/s²",
+   "2,5 m/s²",
+   "7,5 m/s²"
+  ],
+  "explanation": "La resultante es la diferencia entre la fuerza aplicada y el rozamiento: FR = 30 − 10 = 20 N, y a = FR/m = 5,0 m/s². El valor 7,5 m/s² ignora el rozamiento. El valor 10,0 m/s² suma el rozamiento a la fuerza aplicada, como si este ayudara al movimiento. El valor 2,5 m/s² divide solo el rozamiento por la masa."
+ },
+ "8c2a7d66-ab41-5eec-659f-208c3417358e": {
+  "prompt": "Un camión se mueve en línea recta con una velocidad de 10 m/s y pasa a acelerar uniformemente a 4 m/s². ¿Qué distancia, en metros, recorre en los 4 s siguientes?",
+  "options": [
+   "72 m",
+   "104 m",
+   "32 m",
+   "48 m"
+  ],
+  "explanation": "Resolución: d = v0·t + a·t²/2 = 10·4 + 4·4²/2 = 72 m. El valor correcto es 72 m. Los demás valores provienen de errores comunes de razonamiento: 104 m resulta de quien olvidó el factor 1/2 del término de la aceleración; 48 m resulta de quien usó t en lugar de t² en el término de la aceleración; 32 m resulta de quien ignoró el desplazamiento causado por la velocidad inicial. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "9090abe7-7e56-1075-3a13-a35cb8afa678": {
+  "prompt": "Un bloque de 2 kg se desliza sobre el piso a 6 m/s y se detiene tras recorrer 9 m, bajo la acción exclusiva de una fuerza de rozamiento constante. ¿Cuál es el módulo de la fuerza de rozamiento?",
+  "options": [
+   "12,0 N",
+   "4,0 N",
+   "2,0 N",
+   "8,0 N"
+  ],
+  "explanation": "Por el teorema trabajo-energía, el trabajo del rozamiento es igual a la variación de Ec: F·d = mv²/2 = 36 J, luego F = 36/9 = 4,0 N. El valor 8,0 N omite el factor 1/2 de la energía cinética. El valor 12,0 N usa la cantidad de movimiento, magnitud distinta de la energía. El valor 2,0 N aplica el factor 1/2 dos veces, subestimando la fuerza."
+ },
+ "9131fee1-37a4-38b8-2b1a-fe08c8fca524": {
+  "prompt": "Un bloque de 5 kg es arrastrado por una fuerza horizontal de 29 N sobre una superficie que ejerce un rozamiento constante de 4 N. ¿Cuál es la aceleración del bloque, en m/s²?",
+  "options": [
+   "25 m/s²",
+   "5 m/s²",
+   "6,60 m/s²",
+   "5,80 m/s²"
+  ],
+  "explanation": "Resolución: Fᵣ = 29 − 4 = 25 N; a = Fᵣ/m = 25/5 = 5 m/s². El valor correcto es 5 m/s². Los demás valores provienen de errores comunes de razonamiento: 5,80 m/s² resulta de quien ignoró el rozamiento; 6,60 m/s² resulta de quien sumó el rozamiento a la fuerza aplicada en lugar de restarlo; 25 m/s² resulta de quien dio como respuesta la fuerza resultante, sin dividir por la masa. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "91eaaf12-240a-0620-5854-6edc5dc0cf93": {
+  "prompt": "Un bloque de 2 kg está sobre una superficie horizontal con coeficiente de rozamiento cinético 0,25. Una fuerza horizontal constante de 40 N tira de él. ¿Cuál es la aceleración del bloque, en m/s²? (g = 10 m/s²)",
+  "options": [
+   "20 m/s²",
+   "35 m/s²",
+   "22,50 m/s²",
+   "17,50 m/s²"
+  ],
+  "explanation": "Resolución: Rozamiento = 0,25·2·10 = 5,00 N; a = (40 − 5,00)/2 = 17,50 m/s². El valor correcto es 17,50 m/s². Los demás valores provienen de errores comunes de razonamiento: 20 m/s² resulta de quien ignoró el rozamiento; 22,50 m/s² resulta de quien sumó la fuerza de rozamiento a la fuerza aplicada; 35 m/s² resulta de quien dio como respuesta la fuerza resultante sin dividir por la masa. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "93029e6e-55c9-ea73-157c-9caec0da825e": {
+  "prompt": "Un motor realiza un trabajo de 1800 J en 12 s. ¿Cuál es la potencia media desarrollada, en W?",
+  "options": [
+   "1.788 W",
+   "12,50 W",
+   "21.600 W",
+   "150 W"
+  ],
+  "explanation": "Resolución: P = W/Δt = 1800/12 = 150 W. El valor correcto es 150 W. Los demás valores provienen de errores comunes de razonamiento: 21.600 W resulta de quien multiplicó trabajo y tiempo; 1.788 W resulta de quien restó el tiempo del trabajo; 12,50 W resulta de quien elevó el tiempo al cuadrado en el denominador. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "97778c1d-4d18-b38b-6c76-2c91989a89b2": {
+  "prompt": "Un tren se mueve en línea recta con una velocidad de 4 m/s y pasa a acelerar uniformemente a 2 m/s². ¿Cuál es su velocidad, en m/s, 5 s después?",
+  "options": [
+   "14 m/s",
+   "7 m/s",
+   "54 m/s",
+   "10 m/s"
+  ],
+  "explanation": "Resolución: v = v0 + a·t = 4 + 2·5 = 14 m/s. El valor correcto es 14 m/s. Los demás valores provienen de errores comunes de razonamiento: 10 m/s resulta de quien ignoró la velocidad inicial; 54 m/s resulta de quien elevó el tiempo al cuadrado en la ecuación de la velocidad; 7 m/s resulta de quien dividió entre dos, confundiéndola con la velocidad media. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "9778491d-49d3-9811-cf50-46fd32efe110": {
+  "prompt": "Un tren se mueve en línea recta con una velocidad de 10 m/s y pasa a acelerar uniformemente a 2 m/s². ¿Qué distancia, en metros, recorre en los 5 s siguientes?",
+  "options": [
+   "25 m",
+   "100 m",
+   "55 m",
+   "75 m"
+  ],
+  "explanation": "Resolución: d = v0·t + a·t²/2 = 10·5 + 2·5²/2 = 75 m. El valor correcto es 75 m. Los demás valores provienen de errores comunes de razonamiento: 100 m resulta de quien olvidó el factor 1/2 del término de la aceleración; 55 m resulta de quien usó t en lugar de t² en el término de la aceleración; 25 m resulta de quien ignoró el desplazamiento causado por la velocidad inicial. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "9861a21b-5c27-647a-26a6-c25aff2d19b6": {
+  "prompt": "Un coche mantiene una velocidad constante de 72 km/h durante 2 s. ¿Cuál es la distancia recorrida, en metros?",
+  "options": [
+   "40 m",
+   "20 m",
+   "518,40 m",
+   "144 m"
+  ],
+  "explanation": "Resolución: 72 km/h = 20 m/s; d = 20·2 = 40 m. El valor correcto es 40 m. Los demás valores provienen de errores comunes de razonamiento: 144 m resulta de quien no convirtió km/h a m/s; 518,40 m resulta de quien multiplicó por 3,6 en lugar de dividir; 20 m resulta de quien dio como respuesta la velocidad en m/s, sin multiplicar por el tiempo. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "9a6a85b4-7d88-ba4f-2d7b-c09ef780cabe": {
+  "prompt": "Un vehículo recorre 90 km a 90 km/h y, a continuación, 60 km a 30 km/h. ¿Cuál es la velocidad media en todo el recorrido, en km/h?",
+  "options": [
+   "150 km/h",
+   "75 km/h",
+   "60 km/h",
+   "50 km/h"
+  ],
+  "explanation": "Resolución: t₁ = 1,00 h; t₂ = 2,00 h; vₘ = 150/3,00 = 50,00 km/h. El valor correcto es 50 km/h. Los demás valores provienen de errores comunes de razonamiento: 60 km/h resulta de quien calculó la media aritmética de las velocidades; 75 km/h resulta de quien dividió la distancia total entre 2 (n.º de tramos); 150 km/h resulta de quien dio como respuesta la suma de v·t por tramo, que no es la velocidad media. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "9cf437f9-7899-46f9-6486-1aeba8157967": {
+  "prompt": "Un vehículo recorre 120 km a 90 km/h y, a continuación, 60 km a 60 km/h. ¿Cuál es la velocidad media en todo el recorrido, en km/h?",
+  "options": [
+   "180 km/h",
+   "90 km/h",
+   "77,14 km/h",
+   "75 km/h"
+  ],
+  "explanation": "Resolución: t₁ = 1,33 h; t₂ = 1,00 h; vₘ = 180/2,33 = 77,14 km/h. El valor correcto es 77,14 km/h. Los demás valores provienen de errores comunes de razonamiento: 75 km/h resulta de quien calculó la media aritmética de las velocidades; 90 km/h resulta de quien dividió la distancia total entre 2 (n.º de tramos); 180 km/h resulta de quien dio como respuesta la suma de v·t por tramo, que no es la velocidad media. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "9ffae014-f477-6637-1435-207301f05ce2": {
+  "prompt": "Un coche parte con una velocidad de 10 m/s y acelera uniformemente a 3 m/s². ¿Cuál es su velocidad después de 4 s, en m/s?",
+  "options": [
+   "120 m/s",
+   "17 m/s",
+   "22 m/s",
+   "58 m/s"
+  ],
+  "explanation": "Resolución: v = v₀ + a·t = 10 + 3·4 = 22 m/s. El valor correcto es 22 m/s. Los demás valores provienen de errores comunes de razonamiento: 58 m/s resulta de quien elevó el tiempo al cuadrado en la ecuación de la velocidad; 17 m/s resulta de quien sumó los tres valores; 120 m/s resulta de quien multiplicó los tres valores. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "a25da304-6f7b-6708-022d-5aea7c83208f": {
+  "prompt": "Dos trenes, de 100 m y 150 m de longitud, se mueven por vías paralelas, en sentidos opuestos, con velocidades constantes de 20 m/s y 30 m/s. ¿Cuánto tiempo dura el cruce completo, desde el encuentro de las partes delanteras hasta la salida de las traseras?",
+  "options": [
+   "5,0 s",
+   "25,0 s",
+   "8,3 s",
+   "12,5 s"
+  ],
+  "explanation": "En sentidos opuestos las velocidades relativas se suman (50 m/s) y la distancia por recorrer es la suma de las longitudes (250 m): t = 250/50 = 5,0 s. El valor 25,0 s usa la diferencia de las velocidades, válida para trenes en el mismo sentido. El valor 12,5 s considera solo la velocidad del tren más lento. El valor 8,3 s considera solo la velocidad del más rápido."
+ },
+ "a5853ca9-0721-6390-889e-52c76ed78b75": {
+  "prompt": "Dos bloques de plastilina chocan y permanecen pegados: el bloque X, de 2 kg, se mueve a 4 m/s y golpea al bloque Y, de 2 kg, inicialmente en reposo. Despreciando las fuerzas externas, ¿cuál es la velocidad del conjunto inmediatamente después de la colisión, en m/s, en el sentido del movimiento del primer cuerpo?",
+  "options": [
+   "8 m/s",
+   "2 m/s",
+   "2,83 m/s",
+   "4 m/s"
+  ],
+  "explanation": "Resolución: Conservación de la cantidad de movimiento: 2·4 + 0 = (2 + 2)·V → 8 = 4·V → V = 2 m/s. El valor correcto es 2 m/s. Los demás valores provienen de errores comunes de razonamiento: 2,83 m/s resulta de quien conservó la energía cinética en lugar de la cantidad de movimiento; 8 m/s resulta de quien no dividió la cantidad de movimiento total por la masa del conjunto; 4 m/s resulta de quien usó la suma/diferencia de las velocidades sin dividir por la masa total. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "aa17ce62-65a0-c409-3f07-a3b0159de708": {
+  "prompt": "Dos carritos de laboratorio quedan unidos tras el choque: el carrito 1, de 6 kg, se mueve a 4 m/s y golpea al carrito 2, de 2 kg, inicialmente en reposo. Despreciando las fuerzas externas, ¿cuál es la velocidad del conjunto inmediatamente después de la colisión, en m/s, en el sentido del movimiento del primer cuerpo?",
+  "options": [
+   "2 m/s",
+   "3 m/s",
+   "0,50 m/s",
+   "1,50 m/s"
+  ],
+  "explanation": "Resolución: Conservación de la cantidad de movimiento: 6·4 + 0 = (6 + 2)·V → 24 = 8·V → V = 3 m/s. El valor correcto es 3 m/s. Los demás valores provienen de errores comunes de razonamiento: 2 m/s resulta de quien calculó la media aritmética de las velocidades (no tuvo en cuenta las masas); 0,50 m/s resulta de quien dividió la velocidad (y no la cantidad de movimiento) por la masa total; 1,50 m/s resulta de quien dividió la cantidad de movimiento por el doble de la masa total (la confundió con la energía cinética, que tiene el factor 1/2). Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "aa2dc507-100c-b8d4-1b96-2acaef03690a": {
+  "prompt": "Un tren se mueve en línea recta con una velocidad de 2 m/s y pasa a acelerar uniformemente a 3 m/s². ¿Qué distancia, en metros, recorre en los 4 s siguientes?",
+  "options": [
+   "24 m",
+   "56 m",
+   "14 m",
+   "32 m"
+  ],
+  "explanation": "Resolución: d = v0·t + a·t²/2 = 2·4 + 3·4²/2 = 32 m. El valor correcto es 32 m. Los demás valores provienen de errores comunes de razonamiento: 56 m resulta de quien olvidó el factor 1/2 del término de la aceleración; 14 m resulta de quien usó t en lugar de t² en el término de la aceleración; 24 m resulta de quien ignoró el desplazamiento causado por la velocidad inicial. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "ac4aa120-099c-ad0a-b082-b59ed722afaa": {
+  "prompt": "Un vehículo recorre 90 km a 30 km/h y, a continuación, 120 km a 120 km/h. ¿Cuál es la velocidad media en todo el recorrido, en km/h?",
+  "options": [
+   "105 km/h",
+   "75 km/h",
+   "52,50 km/h",
+   "210 km/h"
+  ],
+  "explanation": "Resolución: t₁ = 3,00 h; t₂ = 1,00 h; vₘ = 210/4,00 = 52,50 km/h. El valor correcto es 52,50 km/h. Los demás valores provienen de errores comunes de razonamiento: 75 km/h resulta de quien calculó la media aritmética de las velocidades; 105 km/h resulta de quien dividió la distancia total entre 2 (n.º de tramos); 210 km/h resulta de quien dio como respuesta la suma de v·t por tramo, que no es la velocidad media. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "ad0c957f-4543-b955-a097-1a043be4556e": {
+  "prompt": "Partiendo del reposo, un coche alcanza 108 km/h (30 m/s) en 6 s, con aceleración constante. ¿Cuál es la distancia recorrida en ese intervalo?",
+  "options": [
+   "90 m",
+   "30 m",
+   "15 m",
+   "180 m"
+  ],
+  "explanation": "En el MRUA a partir del reposo, d = (v/2)·t = 15·6 = 90 m, usando la velocidad media. El valor 180 m supone una velocidad final constante durante todo el intervalo, como en el MRU. El valor 15 m es la velocidad media, no la distancia. El valor 30 m es la velocidad final, magnitud con otra unidad."
+ },
+ "ad26df9e-21b4-0baa-090a-7bf4d6ee3ad9": {
+  "prompt": "Dos patinadores se agarran sobre el hielo: el primer patinador, de 50 kg, se mueve a 2 m/s y alcanza al segundo patinador, de 50 kg, inicialmente en reposo. Despreciando las fuerzas externas, ¿cuál es la velocidad del conjunto inmediatamente después de la colisión, en m/s, en el sentido del movimiento del primer cuerpo?",
+  "options": [
+   "2 m/s",
+   "0,50 m/s",
+   "100 m/s",
+   "1 m/s"
+  ],
+  "explanation": "Resolución: Conservación de la cantidad de movimiento: 50·2 + 0 = (50 + 50)·V → 100 = 100·V → V = 1 m/s. El valor correcto es 1 m/s. Los demás valores provienen de errores comunes de razonamiento: 0,50 m/s resulta de quien dividió la cantidad de movimiento por el doble de la masa total (la confundió con la energía cinética, que tiene el factor 1/2); 100 m/s resulta de quien no dividió la cantidad de movimiento total por la masa del conjunto; 2 m/s resulta de quien usó la suma/diferencia de las velocidades sin dividir por la masa total. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "b424a6fd-314f-1794-3ec2-f2592144e6d7": {
+  "prompt": "Un móvil parte del reposo y acelera uniformemente durante 4 s, alcanzando 8 m/s. A continuación, mantiene esa velocidad durante 6 s más. ¿Cuál es el desplazamiento total en los 10 s?",
+  "options": [
+   "80 m",
+   "64 m",
+   "48 m",
+   "32 m"
+  ],
+  "explanation": "En la gráfica v × t, el desplazamiento es el área: trapecio inicial (triángulo) de 8·4/2 = 16 m, más el rectángulo de 8·6 = 48 m, total 64 m. El valor 80 m supone 8 m/s durante los 10 s. El valor 48 m considera solo el tramo de velocidad constante. El valor 32 m es el producto de la velocidad final por el tiempo de aceleración, sin el factor 1/2."
+ },
+ "b6a6106d-c516-9425-e84c-8ee1f18c8a37": {
+  "prompt": "Una pelota de 0,5 kg llega a una pared con una velocidad de 10 m/s y vuelve con 6 m/s en sentido opuesto. El contacto con la pared dura 0,02 s. ¿Cuál es el módulo de la fuerza media ejercida por la pared sobre la pelota?",
+  "options": [
+   "100 N",
+   "400 N",
+   "250 N",
+   "150 N"
+  ],
+  "explanation": "El impulso es igual a la variación de la cantidad de movimiento; como el sentido se invierte, Δp = 0,5·(10 + 6) = 8 N·s, y F = Δp/Δt = 400 N. El valor 100 N resta las velocidades, como si la pelota continuara en el mismo sentido. El valor 250 N considera solo la cantidad de movimiento antes del choque. El valor 150 N considera solo la cantidad de movimiento después del choque."
+ },
+ "b780c24e-d52c-9cec-3018-a3da1b3533f6": {
+  "prompt": "Una caja de 4 kg se desliza sobre una superficie lisa con una velocidad de 10 m/s. ¿Cuál es su energía cinética, en J?",
+  "options": [
+   "20 J",
+   "200 J",
+   "800 J",
+   "400 J"
+  ],
+  "explanation": "Resolución: Ec = m·v²/2 = 4·10²/2 = 200 J. El valor correcto es 200 J. Los demás valores provienen de errores comunes de razonamiento: 400 J resulta de quien olvidó el factor 1/2; 20 J resulta de quien no elevó la velocidad al cuadrado; 800 J resulta de quien elevó al cuadrado el producto masa·velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "b98fc3e4-28e2-88ed-c669-16bdafa043f3": {
+  "prompt": "Dos bloques de plastilina chocan y permanecen pegados: el bloque X, de 4 kg, se mueve a 5 m/s y choca frontalmente con el bloque Y, de 2 kg, que se mueve en sentido opuesto a 4 m/s. Despreciando las fuerzas externas, ¿cuál es la velocidad del conjunto inmediatamente después de la colisión, en m/s, en el sentido del movimiento del primer cuerpo?",
+  "options": [
+   "0,83 m/s",
+   "4,67 m/s",
+   "2 m/s",
+   "2,50 m/s"
+  ],
+  "explanation": "Resolución: Conservación de la cantidad de movimiento: 4·5 − 2·4 = (4 + 2)·V → 20 = 6·V → V = 2 m/s. El valor correcto es 2 m/s. Los demás valores provienen de errores comunes de razonamiento: 0,83 m/s resulta de quien dividió la velocidad (y no la cantidad de movimiento) por la masa total; 4,67 m/s resulta de quien sumó las cantidades de movimiento ignorando el sentido opuesto; 2,50 m/s resulta de quien supuso masas iguales y dividió la velocidad entre 2. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "ba96df89-dc7e-7ac8-ead8-843a2ce65fbe": {
+  "prompt": "Una caja de 5 kg se desliza sobre una superficie lisa con una velocidad de 5 m/s. ¿Cuál es su energía cinética, en J?",
+  "options": [
+   "312,50 J",
+   "12,50 J",
+   "62,50 J",
+   "125 J"
+  ],
+  "explanation": "Resolución: Ec = m·v²/2 = 5·5²/2 = 62,50 J. El valor correcto es 62,50 J. Los demás valores provienen de errores comunes de razonamiento: 125 J resulta de quien olvidó el factor 1/2; 12,50 J resulta de quien no elevó la velocidad al cuadrado; 312,50 J resulta de quien elevó al cuadrado el producto masa·velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "bc76340e-f03a-bde7-d50a-8ceb86c705db": {
+  "prompt": "Un bloque de 10 kg está en reposo sobre un piso horizontal, con coeficientes de rozamiento estático 0,5 y cinético 0,4 (g = 10 m/s²). Una persona lo empuja horizontalmente con 45 N. ¿Cuál es el módulo de la fuerza de rozamiento sobre el bloque?",
+  "options": [
+   "5 N",
+   "45 N",
+   "40 N",
+   "50 N"
+  ],
+  "explanation": "La fuerza de rozamiento estático máxima es 0,5·100 = 50 N; como 45 N es menor, el bloque permanece en reposo y el rozamiento equilibra la fuerza aplicada: 45 N. El valor 50 N es el rozamiento estático máximo, que solo ocurre en la inminencia del movimiento. El valor 40 N es el rozamiento cinético, válido solo con el bloque en movimiento. El valor 5 N es el margen hasta el límite de deslizamiento, y no la fuerza de rozamiento."
+ },
+ "bf657514-800b-826c-f58a-54f9d094e1c3": {
+  "prompt": "Una caja de 10 kg se desliza sobre una superficie lisa con una velocidad de 4 m/s. ¿Cuál es su energía cinética, en J?",
+  "options": [
+   "800 J",
+   "160 J",
+   "80 J",
+   "20 J"
+  ],
+  "explanation": "Resolución: Ec = m·v²/2 = 10·4²/2 = 80 J. El valor correcto es 80 J. Los demás valores provienen de errores comunes de razonamiento: 160 J resulta de quien olvidó el factor 1/2; 20 J resulta de quien no elevó la velocidad al cuadrado; 800 J resulta de quien elevó al cuadrado el producto masa·velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "c10bb29e-fd6d-00db-273a-dc5032a3ab5e": {
+  "prompt": "Dos satélites describen órbitas circulares alrededor del mismo planeta. El radio de la órbita del satélite 2 es cuatro veces el del satélite 1. ¿Cuál es la razón v2/v1 entre las velocidades orbitales?",
+  "options": [
+   "0,25",
+   "2,00",
+   "4,00",
+   "0,50"
+  ],
+  "explanation": "La fuerza gravitatoria desempeña el papel de resultante centrípeta: v = √(GM/r). Cuadruplicar r divide v por √4, luego v2/v1 = 0,50. El valor 0,25 aplica la proporción a v² y no a v. El valor 2,00 invierte la razón y además se equivoca en el exponente. El valor 4,00 supone una velocidad directamente proporcional al radio, lo que contradice la disminución de v con la altitud."
+ },
+ "c3b77e65-2605-5b08-39c1-76efbdfb5890": {
+  "prompt": "Un tren se mueve en línea recta con una velocidad de 2 m/s y pasa a acelerar uniformemente a 3 m/s². ¿Cuál es su velocidad, en m/s, 5 s después?",
+  "options": [
+   "17 m/s",
+   "77 m/s",
+   "15 m/s",
+   "8,50 m/s"
+  ],
+  "explanation": "Resolución: v = v0 + a·t = 2 + 3·5 = 17 m/s. El valor correcto es 17 m/s. Los demás valores provienen de errores comunes de razonamiento: 15 m/s resulta de quien ignoró la velocidad inicial; 77 m/s resulta de quien elevó el tiempo al cuadrado en la ecuación de la velocidad; 8,50 m/s resulta de quien dividió entre dos, confundiéndola con la velocidad media. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "c47a0fc5-7e66-996b-98f5-37951a50351b": {
+  "prompt": "Un objeto se suelta, desde el reposo, desde una altura de 80 m, en un lugar donde g = 10 m/s². Despreciando la resistencia del aire, ¿cuánto tiempo tarda en llegar al suelo?",
+  "options": [
+   "16,0 s",
+   "8,0 s",
+   "2,8 s",
+   "4,0 s"
+  ],
+  "explanation": "En caída libre, h = g·t²/2, luego t = √(2h/g) = √16 = 4,0 s. El valor 8,0 s divide la altura por la gravedad, sin extraer la raíz. El valor 16,0 s es el propio t², sin extraer la raíz. El valor 2,8 s olvida el factor 2 dentro de la raíz."
+ },
+ "ca9b9c6a-25e4-e3f6-b673-dc5603faca24": {
+  "prompt": "Una piedra es lanzada horizontalmente desde lo alto de un puente con una velocidad horizontal de 8 m/s, a una altura de 20 m sobre el suelo. Desprecie la resistencia del aire y use g = 10 m/s². ¿Cuál es la distancia horizontal recorrida hasta llegar al suelo, en metros?",
+  "options": [
+   "20 m",
+   "16 m",
+   "32 m",
+   "11,31 m"
+  ],
+  "explanation": "Resolución: Caída: h = g·t²/2 → t = √(2·20/10) = 2,00 s; alcance = v₀·t = 8·2,00 = 16,00 m. El valor correcto es 16 m. Los demás valores provienen de errores comunes de razonamiento: 11,31 m resulta de quien olvidó el factor 2 en el tiempo de caída (t = √(h/g)); 20 m resulta de quien dio como respuesta la altura de la caída como si fuera el alcance; 32 m resulta de quien usó t = 2h/g, sin la raíz cuadrada. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "cc9b7f38-d3ef-6879-c154-3c853c2227b1": {
+  "prompt": "Una fuerza constante de 20 N desplaza un objeto 10 m en la misma dirección y sentido de la fuerza. ¿Cuál es el trabajo realizado, en J?",
+  "options": [
+   "2.000 J",
+   "200 J",
+   "2 J",
+   "30 J"
+  ],
+  "explanation": "Resolución: W = F·d = 20·10 = 200 J. El valor correcto es 200 J. Los demás valores provienen de errores comunes de razonamiento: 2 J resulta de quien dividió la fuerza por la distancia; 30 J resulta de quien sumó fuerza y distancia; 2.000 J resulta de quien elevó la distancia al cuadrado. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "cce5491d-79f0-07f1-6b34-d48578e0973b": {
+  "prompt": "Un bloque de 5 kg es arrastrado por una fuerza horizontal de 26 N sobre una superficie que ejerce un rozamiento constante de 6 N. ¿Cuál es la aceleración del bloque, en m/s²?",
+  "options": [
+   "4 m/s²",
+   "6,40 m/s²",
+   "5,20 m/s²",
+   "20 m/s²"
+  ],
+  "explanation": "Resolución: Fᵣ = 26 − 6 = 20 N; a = Fᵣ/m = 20/5 = 4 m/s². El valor correcto es 4 m/s². Los demás valores provienen de errores comunes de razonamiento: 5,20 m/s² resulta de quien ignoró el rozamiento; 6,40 m/s² resulta de quien sumó el rozamiento a la fuerza aplicada en lugar de restarlo; 20 m/s² resulta de quien dio como respuesta la fuerza resultante, sin dividir por la masa. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "cfc52f04-422e-cf7a-7d1c-d89efd4a503e": {
+  "prompt": "Un vehículo recorre 60 km a 90 km/h y, a continuación, 120 km a 30 km/h. ¿Cuál es la velocidad media en todo el recorrido, en km/h?",
+  "options": [
+   "90 km/h",
+   "38,57 km/h",
+   "180 km/h",
+   "60 km/h"
+  ],
+  "explanation": "Resolución: t₁ = 0,67 h; t₂ = 4,00 h; vₘ = 180/4,67 = 38,57 km/h. El valor correcto es 38,57 km/h. Los demás valores provienen de errores comunes de razonamiento: 60 km/h resulta de quien calculó la media aritmética de las velocidades; 90 km/h resulta de quien dividió la distancia total entre 2 (n.º de tramos); 180 km/h resulta de quien dio como respuesta la suma de v·t por tramo, que no es la velocidad media. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "cfd8d2fe-8847-e6e3-883c-e40b310dbcbf": {
+  "prompt": "Un coche parte con una velocidad de 5 m/s y acelera uniformemente a 2 m/s². ¿Cuál es su velocidad después de 4 s, en m/s?",
+  "options": [
+   "40 m/s",
+   "13 m/s",
+   "37 m/s",
+   "11 m/s"
+  ],
+  "explanation": "Resolución: v = v₀ + a·t = 5 + 2·4 = 13 m/s. El valor correcto es 13 m/s. Los demás valores provienen de errores comunes de razonamiento: 37 m/s resulta de quien elevó el tiempo al cuadrado en la ecuación de la velocidad; 11 m/s resulta de quien sumó los tres valores; 40 m/s resulta de quien multiplicó los tres valores. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "d61e3039-fec1-2510-31f0-7dc4c9732076": {
+  "prompt": "Un vehículo recorre 90 km a 90 km/h y, a continuación, 120 km a 60 km/h. ¿Cuál es la velocidad media en todo el recorrido, en km/h?",
+  "options": [
+   "105 km/h",
+   "210 km/h",
+   "75 km/h",
+   "70 km/h"
+  ],
+  "explanation": "Resolución: t₁ = 1,00 h; t₂ = 2,00 h; vₘ = 210/3,00 = 70,00 km/h. El valor correcto es 70 km/h. Los demás valores provienen de errores comunes de razonamiento: 75 km/h resulta de quien calculó la media aritmética de las velocidades; 105 km/h resulta de quien dividió la distancia total entre 2 (n.º de tramos); 210 km/h resulta de quien dio como respuesta la suma de v·t por tramo, que no es la velocidad media. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "d73b8171-ba6b-61f7-57cb-d1d105685068": {
+  "prompt": "Un motor realiza un trabajo de 1200 J en 3 s. ¿Cuál es la potencia media desarrollada, en W?",
+  "options": [
+   "1.197 W",
+   "133,33 W",
+   "3.600 W",
+   "400 W"
+  ],
+  "explanation": "Resolución: P = W/Δt = 1200/3 = 400 W. El valor correcto es 400 W. Los demás valores provienen de errores comunes de razonamiento: 3.600 W resulta de quien multiplicó trabajo y tiempo; 1.197 W resulta de quien restó el tiempo del trabajo; 133,33 W resulta de quien elevó el tiempo al cuadrado en el denominador. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "da1e42e5-1d87-5f06-45f4-ace8516fa542": {
+  "prompt": "Dos vagones de tren se acoplan tras la colisión: el vagón A, de 60 t, se mueve a 2 m/s y choca frontalmente con el vagón B, de 30 t, que se mueve en sentido opuesto a 1 m/s. Despreciando las fuerzas externas, ¿cuál es la velocidad del conjunto inmediatamente después de la colisión, en m/s, en el sentido del movimiento del primer cuerpo?",
+  "options": [
+   "0,50 m/s",
+   "1,67 m/s",
+   "1,33 m/s",
+   "1 m/s"
+  ],
+  "explanation": "Resolución: Conservación de la cantidad de movimiento: 60·2 − 30·1 = (60 + 30)·V → 120 = 90·V → V = 1 m/s. El valor correcto es 1 m/s. Los demás valores provienen de errores comunes de razonamiento: 0,50 m/s resulta de quien dividió la cantidad de movimiento por el doble de la masa total (la confundió con la energía cinética, que tiene el factor 1/2); 1,67 m/s resulta de quien sumó las cantidades de movimiento ignorando el sentido opuesto; 1,33 m/s resulta de quien no tuvo en cuenta la cantidad de movimiento del segundo cuerpo. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "de667129-8877-3206-16af-d732c05c6190": {
+  "prompt": "Un camión se mueve en línea recta con una velocidad de 5 m/s y pasa a acelerar uniformemente a 2 m/s². ¿Cuál es su velocidad, en m/s, 6 s después?",
+  "options": [
+   "17 m/s",
+   "77 m/s",
+   "12 m/s",
+   "8,50 m/s"
+  ],
+  "explanation": "Resolución: v = v0 + a·t = 5 + 2·6 = 17 m/s. El valor correcto es 17 m/s. Los demás valores provienen de errores comunes de razonamiento: 12 m/s resulta de quien ignoró la velocidad inicial; 77 m/s resulta de quien elevó el tiempo al cuadrado en la ecuación de la velocidad; 8,50 m/s resulta de quien dividió entre dos, confundiéndola con la velocidad media. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "e0698a91-a073-3a03-b6a1-cba718bbc91b": {
+  "prompt": "Un bloque de 10 kg es arrastrado por una fuerza horizontal de 40 N sobre una superficie que ejerce un rozamiento constante de 10 N. ¿Cuál es la aceleración del bloque, en m/s²?",
+  "options": [
+   "30 m/s²",
+   "3 m/s²",
+   "4 m/s²",
+   "5 m/s²"
+  ],
+  "explanation": "Resolución: Fᵣ = 40 − 10 = 30 N; a = Fᵣ/m = 30/10 = 3 m/s². El valor correcto es 3 m/s². Los demás valores provienen de errores comunes de razonamiento: 4 m/s² resulta de quien ignoró el rozamiento; 5 m/s² resulta de quien sumó el rozamiento a la fuerza aplicada en lugar de restarlo; 30 m/s² resulta de quien dio como respuesta la fuerza resultante, sin dividir por la masa. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "e0814043-9990-fb95-98bf-21a05ceaa0a5": {
+  "prompt": "Un objeto es lanzado horizontalmente con una velocidad de 12 m/s desde lo alto de un acantilado de 45 m de altura (g = 10 m/s², sin resistencia del aire). ¿Cuál es el alcance horizontal del objeto, medido desde la base del acantilado?",
+  "options": [
+   "12,0 m",
+   "36,0 m",
+   "25,5 m",
+   "135,0 m"
+  ],
+  "explanation": "El tiempo de caída no depende de la velocidad horizontal: t = √(2h/g) = 3 s. En el eje horizontal (MRU), x = 12·3 = 36,0 m. El valor 25,5 m usa t = √(h/g), olvidando el factor 2. El valor 135,0 m multiplica la altura por el tiempo, mezclando magnitudes de los ejes. El valor 12,0 m es la velocidad horizontal, con otra unidad."
+ },
+ "e1664ed8-323d-fbe0-2522-14e4ce8914a5": {
+  "prompt": "Un coche mantiene una velocidad constante de 36 km/h durante 4 s. ¿Cuál es la distancia recorrida, en metros?",
+  "options": [
+   "144 m",
+   "40 m",
+   "518,40 m",
+   "10 m"
+  ],
+  "explanation": "Resolución: 36 km/h = 10 m/s; d = 10·4 = 40 m. El valor correcto es 40 m. Los demás valores provienen de errores comunes de razonamiento: 144 m resulta de quien no convirtió km/h a m/s; 518,40 m resulta de quien multiplicó por 3,6 en lugar de dividir; 10 m resulta de quien dio como respuesta la velocidad en m/s, sin multiplicar por el tiempo. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "e6917026-cf7f-cdc4-2765-a6ac8c2a5184": {
+  "prompt": "Un tren se mueve en línea recta con una velocidad de 5 m/s y pasa a acelerar uniformemente a 4 m/s². ¿Qué distancia, en metros, recorre en los 5 s siguientes?",
+  "options": [
+   "75 m",
+   "50 m",
+   "35 m",
+   "125 m"
+  ],
+  "explanation": "Resolución: d = v0·t + a·t²/2 = 5·5 + 4·5²/2 = 75 m. El valor correcto es 75 m. Los demás valores provienen de errores comunes de razonamiento: 125 m resulta de quien olvidó el factor 1/2 del término de la aceleración; 35 m resulta de quien usó t en lugar de t² en el término de la aceleración; 50 m resulta de quien ignoró el desplazamiento causado por la velocidad inicial. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "e7c669cd-2822-9a90-a50d-d9eeb43a6160": {
+  "prompt": "Un camión se mueve en línea recta con una velocidad de 10 m/s y pasa a acelerar uniformemente a 2 m/s². ¿Cuál es su velocidad, en m/s, 4 s después?",
+  "options": [
+   "18 m/s",
+   "42 m/s",
+   "9 m/s",
+   "8 m/s"
+  ],
+  "explanation": "Resolución: v = v0 + a·t = 10 + 2·4 = 18 m/s. El valor correcto es 18 m/s. Los demás valores provienen de errores comunes de razonamiento: 8 m/s resulta de quien ignoró la velocidad inicial; 42 m/s resulta de quien elevó el tiempo al cuadrado en la ecuación de la velocidad; 9 m/s resulta de quien dividió entre dos, confundiéndola con la velocidad media. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "eba33cc8-415d-58f4-d08c-1a8e83764931": {
+  "prompt": "Un carrito de 2 kg con una velocidad de 6 m/s choca con otro de 4 kg, en reposo, y los dos siguen juntos tras el choque. Despreciando los rozamientos, ¿cuál es la velocidad del conjunto después de la colisión?",
+  "options": [
+   "3,0 m/s",
+   "2,0 m/s",
+   "6,0 m/s",
+   "4,0 m/s"
+  ],
+  "explanation": "En un choque perfectamente inelástico la cantidad de movimiento se conserva: 2·6 = (2 + 4)·v, luego v = 2,0 m/s. El valor 3,0 m/s es la media de las velocidades iniciales, ignorando las masas. El valor 4,0 m/s intercambia las masas en la conservación. El valor 6,0 m/s supone que el carrito continúa con la velocidad original, como si el otro no interfiriera."
+ },
+ "ebdd6805-3696-fe04-ae42-811af6a60bc5": {
+  "prompt": "Un coche a 20 m/s frena con una desaceleración constante de 5 m/s² hasta detenerse. ¿Cuál es la distancia recorrida durante el frenado?",
+  "options": [
+   "4 m",
+   "80 m",
+   "20 m",
+   "40 m"
+  ],
+  "explanation": "Por la ecuación de Torricelli, 0 = v² − 2·a·Δs, luego Δs = v²/2a = 400/10 = 40 m. El valor 80 m omite el factor 2 del denominador. El valor 4 m es el tiempo de frenado, en segundos. El valor 20 m es la velocidad inicial, sin relación con la distancia."
+ },
+ "ec38f1d8-a3ca-4366-a69e-2e3a8e7b1130": {
+  "prompt": "Un coche mantiene una velocidad constante de 54 km/h durante 5 s. ¿Cuál es la distancia recorrida, en metros?",
+  "options": [
+   "270 m",
+   "972 m",
+   "75 m",
+   "15 m"
+  ],
+  "explanation": "Resolución: 54 km/h = 15 m/s; d = 15·5 = 75 m. El valor correcto es 75 m. Los demás valores provienen de errores comunes de razonamiento: 270 m resulta de quien no convirtió km/h a m/s; 972 m resulta de quien multiplicó por 3,6 en lugar de dividir; 15 m resulta de quien dio como respuesta la velocidad en m/s, sin multiplicar por el tiempo. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "ee9f647f-845c-be1a-150d-683cf43dc356": {
+  "prompt": "Un automóvil se mueve en línea recta con una velocidad de 5 m/s y pasa a acelerar uniformemente a 2 m/s². ¿Qué distancia, en metros, recorre en los 4 s siguientes?",
+  "options": [
+   "16 m",
+   "36 m",
+   "24 m",
+   "52 m"
+  ],
+  "explanation": "Resolución: d = v0·t + a·t²/2 = 5·4 + 2·4²/2 = 36 m. El valor correcto es 36 m. Los demás valores provienen de errores comunes de razonamiento: 52 m resulta de quien olvidó el factor 1/2 del término de la aceleración; 24 m resulta de quien usó t en lugar de t² en el término de la aceleración; 16 m resulta de quien ignoró el desplazamiento causado por la velocidad inicial. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "f0a7eb5f-e2fa-25a3-0daa-7eb4b40bb7da": {
+  "prompt": "Un bloque de 8 kg es arrastrado por una fuerza horizontal de 44 N sobre una superficie que ejerce un rozamiento constante de 4 N. ¿Cuál es la aceleración del bloque, en m/s²?",
+  "options": [
+   "5,50 m/s²",
+   "6 m/s²",
+   "5 m/s²",
+   "40 m/s²"
+  ],
+  "explanation": "Resolución: Fᵣ = 44 − 4 = 40 N; a = Fᵣ/m = 40/8 = 5 m/s². El valor correcto es 5 m/s². Los demás valores provienen de errores comunes de razonamiento: 5,50 m/s² resulta de quien ignoró el rozamiento; 6 m/s² resulta de quien sumó el rozamiento a la fuerza aplicada en lugar de restarlo; 40 m/s² resulta de quien dio como respuesta la fuerza resultante, sin dividir por la masa. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "f478bdb9-b63b-9bd9-7567-e9936dd6c1ce": {
+  "prompt": "Un paquete se suelta desde un helicóptero en vuelo horizontal con una velocidad horizontal de 4 m/s, a una altura de 125 m sobre el suelo. Desprecie la resistencia del aire y use g = 10 m/s². ¿Cuál es la componente vertical de la velocidad al llegar al suelo, en m/s?",
+  "options": [
+   "50 m/s",
+   "35,36 m/s",
+   "125 m/s",
+   "4 m/s"
+  ],
+  "explanation": "Resolución: v_y² = 2gh = 2·10·125 = 2500; v_y = 50,00 m/s. El valor correcto es 50 m/s. Los demás valores provienen de errores comunes de razonamiento: 4 m/s resulta de quien dio como respuesta solo la componente horizontal, que no cambia; 35,36 m/s resulta de quien olvidó el factor 2 en v² = 2gh; 125 m/s resulta de quien dio como respuesta la altura de la caída en lugar de la velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "f8d58a42-c23f-45b5-a7d2-32999a8e3380": {
+  "prompt": "Un bloque de 4 kg está sobre una superficie horizontal con coeficiente de rozamiento cinético 0,10. Una fuerza horizontal constante de 50 N tira de él. ¿Cuál es la aceleración del bloque, en m/s²? (g = 10 m/s²)",
+  "options": [
+   "46 m/s²",
+   "12,50 m/s²",
+   "11,50 m/s²",
+   "13,50 m/s²"
+  ],
+  "explanation": "Resolución: Rozamiento = 0,10·4·10 = 4,00 N; a = (50 − 4,00)/4 = 11,50 m/s². El valor correcto es 11,50 m/s². Los demás valores provienen de errores comunes de razonamiento: 12,50 m/s² resulta de quien ignoró el rozamiento; 13,50 m/s² resulta de quien sumó la fuerza de rozamiento a la fuerza aplicada; 46 m/s² resulta de quien dio como respuesta la fuerza resultante sin dividir por la masa. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "f94ef8b2-3b78-1681-0575-48694f82fddb": {
+  "prompt": "Una fuerza constante de 50 N se aplica a un carrito mediante una cuerda que forma 60° con el piso horizontal, desplazándolo 8 m en línea recta sobre el piso. Considere cos 60° = 0,5. ¿Cuál es el trabajo realizado por la fuerza?",
+  "options": [
+   "200,0 J",
+   "346,4 J",
+   "400,0 J",
+   "25,0 J"
+  ],
+  "explanation": "El trabajo depende de la componente de la fuerza en la dirección del desplazamiento: W = F·d·cos60° = 50·8·0,5 = 200,0 J. El valor 400,0 J ignora el ángulo y usa la fuerza entera. El valor 346,4 J usa el seno de 60° (coseno de 30°), que da la componente vertical, perpendicular al desplazamiento. El valor 25,0 J es solo la componente horizontal de la fuerza, sin multiplicar por el desplazamiento."
+ },
+ "f9e61369-1e66-be2e-eb86-dc42629dc92c": {
+  "prompt": "Una fuerza resultante de 24 N actúa sobre un carrito de 8 kg. ¿Cuál es la aceleración adquirida, en m/s²?",
+  "options": [
+   "3 m/s²",
+   "0,33 m/s²",
+   "16 m/s²",
+   "32 m/s²"
+  ],
+  "explanation": "Resolución: a = F/m = 24/8 = 3 m/s². El valor correcto es 3 m/s². Los demás valores provienen de errores comunes de razonamiento: 0,33 m/s² resulta de quien dividió la masa por la fuerza (invirtió la razón); 32 m/s² resulta de quien sumó fuerza y masa; 16 m/s² resulta de quien restó la masa de la fuerza. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "fc79a23d-d6d8-b443-ff20-cdc43594235c": {
+  "prompt": "Un vehículo recorre 60 km a 60 km/h y, a continuación, 90 km a 30 km/h. ¿Cuál es la velocidad media en todo el recorrido, en km/h?",
+  "options": [
+   "75 km/h",
+   "150 km/h",
+   "37,50 km/h",
+   "45 km/h"
+  ],
+  "explanation": "Resolución: t₁ = 1,00 h; t₂ = 3,00 h; vₘ = 150/4,00 = 37,50 km/h. El valor correcto es 37,50 km/h. Los demás valores provienen de errores comunes de razonamiento: 45 km/h resulta de quien calculó la media aritmética de las velocidades; 75 km/h resulta de quien dividió la distancia total entre 2 (n.º de tramos); 150 km/h resulta de quien dio como respuesta la suma de v·t por tramo, que no es la velocidad media. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "fd58a44d-f165-04d1-a7c5-2af8815601a7": {
+  "prompt": "Un satélite describe una órbita circular alrededor de la Tierra con rapidez constante. Sobre el trabajo de la fuerza gravitatoria en ese movimiento, ¿qué afirmación es correcta?",
+  "options": [
+   "El trabajo es nulo porque la velocidad vale cero respecto al centro de la Tierra, y por eso no hay fuerza.",
+   "El trabajo es nulo, pues la fuerza es perpendicular al desplazamiento en cada instante, y la energía cinética se mantiene constante.",
+   "El trabajo es negativo, pues la gravedad frena el satélite continuamente y la energía cinética disminuye en cada vuelta.",
+   "El trabajo es positivo, pues la fuerza apunta hacia el centro y tira del satélite en la dirección en que este se desplaza."
+  ],
+  "explanation": "En la órbita circular la fuerza gravitatoria es radial y el desplazamiento es tangente: el producto escalar es nulo, y el trabajo también; la energía cinética no cambia, lo que es coherente con la rapidez constante. Si el trabajo fuera positivo o negativo, la velocidad variaría. La fuerza existe y es la resultante centrípeta, de modo que decir que no hay fuerza es un error."
+ },
+ "fe5e5764-7711-f641-23b7-320080cec796": {
+  "prompt": "Un camión se mueve en línea recta con una velocidad de 2 m/s y pasa a acelerar uniformemente a 2 m/s². ¿Qué distancia, en metros, recorre en los 6 s siguientes?",
+  "options": [
+   "18 m",
+   "36 m",
+   "84 m",
+   "48 m"
+  ],
+  "explanation": "Resolución: d = v0·t + a·t²/2 = 2·6 + 2·6²/2 = 48 m. El valor correcto es 48 m. Los demás valores provienen de errores comunes de razonamiento: 84 m resulta de quien olvidó el factor 1/2 del término de la aceleración; 18 m resulta de quien usó t en lugar de t² en el término de la aceleración; 36 m resulta de quien ignoró el desplazamiento causado por la velocidad inicial. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "ff6d98d8-7558-c4e3-7d39-ecae2453de78": {
+  "prompt": "Dos vagones de tren se acoplan tras la colisión: el vagón A, de 30 t, se mueve a 4 m/s y alcanza al vagón B, de 30 t, que se mueve en el mismo sentido a 2 m/s. Despreciando las fuerzas externas, ¿cuál es la velocidad del conjunto inmediatamente después de la colisión, en m/s, en el sentido del movimiento del primer cuerpo?",
+  "options": [
+   "3 m/s",
+   "0,07 m/s",
+   "180 m/s",
+   "6 m/s"
+  ],
+  "explanation": "Resolución: Conservación de la cantidad de movimiento: 30·4 + 30·2 = (30 + 30)·V → 120 = 60·V → V = 3 m/s. El valor correcto es 3 m/s. Los demás valores provienen de errores comunes de razonamiento: 0,07 m/s resulta de quien dividió la velocidad (y no la cantidad de movimiento) por la masa total; 180 m/s resulta de quien no dividió la cantidad de movimiento total por la masa del conjunto; 6 m/s resulta de quien usó la suma/diferencia de las velocidades sin dividir por la masa total. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "016424e5-0f01-ca84-e678-8689b4434ec1": {
+  "prompt": "Un rayo de luz monocromática pasa del medio 1 (aceite, índice de refracción 1,4) al medio 2 (vidrio, índice de refracción 1,5), incidiendo con sen θ₁ = 0,5. ¿Cuál es el valor de sen θ₂ del rayo refractado?",
+  "options": [
+   "0,500",
+   "0,536",
+   "0,467",
+   "0,700"
+  ],
+  "explanation": "Resolución: Ley de Snell: n₁·sen θ₁ = n₂·sen θ₂ → sen θ₂ = 1,4·0,5/1,5 = 0,467. El valor correcto es 0,467. Los demás valores provienen de errores comunes de razonamiento: 0,536 resulta de quien invirtió los índices de refracción en la ley de Snell; 0,500 resulta de quien supuso que el rayo no cambia de dirección (sen θ₂ = sen θ₁); 0,700 resulta de quien multiplicó por n₁ pero olvidó dividir por n₂. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "01c4fd10-d9b0-87ab-513e-b10b5f3fe70d": {
+  "prompt": "Una onda tiene una frecuencia de 5 Hz. ¿Cuál es su período, en milisegundos?",
+  "options": [
+   "0,20 ms",
+   "200 ms",
+   "5.000 ms",
+   "5 ms"
+  ],
+  "explanation": "Resolución: T = 1/f = 1/5 s = 200 ms. El valor correcto es 200 ms. Los demás valores provienen de errores comunes de razonamiento: 0,20 ms resulta de quien dio como respuesta el período en segundos, sin convertirlo a milisegundos; 5 ms resulta de quien confundió período con frecuencia; 5.000 ms resulta de quien multiplicó la frecuencia por 1.000. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "072dd92c-e9de-5a6d-557e-33a49f3ab007": {
+  "prompt": "Una cuerda de guitarra, sujeta en los dos extremos, tiene una longitud de 0,5 m. Las ondas se propagan en ella con una velocidad de 240 m/s. ¿Cuál es la frecuencia, en Hz, del 3.er armónico (onda estacionaria con 3 vientres)?",
+  "options": [
+   "240 Hz",
+   "1.440 Hz",
+   "80 Hz",
+   "720 Hz"
+  ],
+  "explanation": "Resolución: λ = 2L/n = 0,333 m; f = v/λ = 240/0,333 = 720,00 Hz. El valor correcto es 720 Hz. Los demás valores provienen de errores comunes de razonamiento: 1.440 Hz resulta de quien usó λ = L/n en lugar de λ = 2L/n; 240 Hz resulta de quien dio como respuesta la frecuencia fundamental (1.er armónico); 80 Hz resulta de quien multiplicó la velocidad por la longitud de onda en lugar de dividir. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "0fa0d73f-3555-9daf-104f-41f1a7059db6": {
+  "prompt": "Un alambre de acero tensado entre dos soportes fijos mide 1,2 m. Las ondas se propagan en él con una velocidad de 400 m/s. ¿Cuál es la frecuencia, en Hz, del 2.º armónico (onda estacionaria con 2 vientres)?",
+  "options": [
+   "480 Hz",
+   "166,67 Hz",
+   "666,67 Hz",
+   "333,33 Hz"
+  ],
+  "explanation": "Resolución: λ = 2L/n = 1,200 m; f = v/λ = 400/1,200 = 333,33 Hz. El valor correcto es 333,33 Hz. Los demás valores provienen de errores comunes de razonamiento: 666,67 Hz resulta de quien usó λ = L/n en lugar de λ = 2L/n; 166,67 Hz resulta de quien dio como respuesta la frecuencia fundamental (1.er armónico); 480 Hz resulta de quien multiplicó la velocidad por la longitud de onda en lugar de dividir. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "10b303da-d469-f3cc-ef1c-8a7508b2938a": {
+  "prompt": "Una onda tiene una frecuencia de 10 Hz. ¿Cuál es su período, en milisegundos?",
+  "options": [
+   "0,10 ms",
+   "10 ms",
+   "10.000 ms",
+   "100 ms"
+  ],
+  "explanation": "Resolución: T = 1/f = 1/10 s = 100 ms. El valor correcto es 100 ms. Los demás valores provienen de errores comunes de razonamiento: 0,10 ms resulta de quien dio como respuesta el período en segundos, sin convertirlo a milisegundos; 10 ms resulta de quien confundió período con frecuencia; 10.000 ms resulta de quien multiplicó la frecuencia por 1.000. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "14cfed0c-8c22-4180-be4e-3aee4f2b612c": {
+  "prompt": "Una cuerda de 1,2 m, sujeta en los dos extremos, vibra en el tercer armónico, y la velocidad de propagación de las ondas en la cuerda es de 40 m/s. ¿Cuál es la frecuencia de vibración?",
+  "options": [
+   "66,7 Hz",
+   "33,3 Hz",
+   "16,7 Hz",
+   "50,0 Hz"
+  ],
+  "explanation": "En la cuerda fija, fₙ = n·v/(2L); para n = 3, f = 3·40/2,4 = 50,0 Hz. El valor 16,7 Hz es la frecuencia del primer armónico. El valor 33,3 Hz es la del segundo armónico. El valor 66,7 Hz es la del cuarto armónico, resultado de contar mal el número de vientres."
+ },
+ "16f10745-fb8b-5edd-018c-90d25ae8eccf": {
+  "prompt": "Un alambre de acero tensado entre dos soportes fijos mide 1,5 m. Las ondas se propagan en él con una velocidad de 120 m/s. ¿Cuál es la frecuencia, en Hz, del 4.º armónico (onda estacionaria con 4 vientres)?",
+  "options": [
+   "40 Hz",
+   "320 Hz",
+   "160 Hz",
+   "90 Hz"
+  ],
+  "explanation": "Resolución: λ = 2L/n = 0,750 m; f = v/λ = 120/0,750 = 160,00 Hz. El valor correcto es 160 Hz. Los demás valores provienen de errores comunes de razonamiento: 320 Hz resulta de quien usó λ = L/n en lugar de λ = 2L/n; 40 Hz resulta de quien dio como respuesta la frecuencia fundamental (1.er armónico); 90 Hz resulta de quien multiplicó la velocidad por la longitud de onda en lugar de dividir. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "22db71e6-2d63-d0b7-06ac-b71ff99a6c84": {
+  "prompt": "Una cuerda de arpa, sujeta en los dos extremos, tiene 0,5 m de longitud. Las ondas se propagan en ella con una velocidad de 240 m/s. ¿Cuál es la frecuencia, en Hz, del 3.er armónico (onda estacionaria con 3 vientres)?",
+  "options": [
+   "240 Hz",
+   "80 Hz",
+   "720 Hz",
+   "1.440 Hz"
+  ],
+  "explanation": "Resolución: λ = 2L/n = 0,333 m; f = v/λ = 240/0,333 = 720,00 Hz. El valor correcto es 720 Hz. Los demás valores provienen de errores comunes de razonamiento: 1.440 Hz resulta de quien usó λ = L/n en lugar de λ = 2L/n; 240 Hz resulta de quien dio como respuesta la frecuencia fundamental (1.er armónico); 80 Hz resulta de quien multiplicó la velocidad por la longitud de onda en lugar de dividir. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "23fcecfe-a44d-efba-a67a-9fe5de3a7111": {
+  "prompt": "Una cuerda de arpa, sujeta en los dos extremos, tiene 0,8 m de longitud. Las ondas se propagan en ella con una velocidad de 240 m/s. ¿Cuál es la frecuencia, en Hz, del 2.º armónico (onda estacionaria con 2 vientres)?",
+  "options": [
+   "600 Hz",
+   "150 Hz",
+   "192 Hz",
+   "300 Hz"
+  ],
+  "explanation": "Resolución: λ = 2L/n = 0,800 m; f = v/λ = 240/0,800 = 300,00 Hz. El valor correcto es 300 Hz. Los demás valores provienen de errores comunes de razonamiento: 600 Hz resulta de quien usó λ = L/n en lugar de λ = 2L/n; 150 Hz resulta de quien dio como respuesta la frecuencia fundamental (1.er armónico); 192 Hz resulta de quien multiplicó la velocidad por la longitud de onda en lugar de dividir. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "250954be-df16-be8f-610b-2aa980c62869": {
+  "prompt": "Una onda se propaga a 120 m/s con una frecuencia de 20 Hz. ¿Cuál es su longitud de onda, en metros?",
+  "options": [
+   "6 m",
+   "0,17 m",
+   "100 m",
+   "2.400 m"
+  ],
+  "explanation": "Resolución: λ = v/f = 120/20 = 6 m. El valor correcto es 6 m. Los demás valores provienen de errores comunes de razonamiento: 0,17 m resulta de quien dividió la frecuencia por la velocidad; 2.400 m resulta de quien multiplicó velocidad y frecuencia; 100 m resulta de quien restó la frecuencia de la velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "2be729ce-39fd-b609-d0c2-bfaaed0b7314": {
+  "prompt": "Un altavoz produce un sonido de intensidad 1,0·10⁻⁶ W/m² en un punto. Tomando la intensidad de referencia I₀ = 1,0·10⁻¹² W/m², ¿cuál es el nivel sonoro en ese punto, en decibelios?",
+  "options": [
+   "120 dB",
+   "-60 dB",
+   "60 dB",
+   "6 dB"
+  ],
+  "explanation": "El nivel sonoro es β = 10·log(I/I₀) = 10·log(10⁶) = 60 dB. El valor 6 dB olvida el factor 10 de la definición de decibelio. El valor 120 dB usa el factor 20, adecuado para magnitudes de amplitud. El valor -60 dB aplica el logaritmo directamente a la intensidad, sin normalizar por la referencia."
+ },
+ "2d5cff28-65b9-200c-67bb-fdde540bca60": {
+  "prompt": "Una cuerda de arpa, sujeta en los dos extremos, tiene 1,5 m de longitud. Las ondas se propagan en ella con una velocidad de 240 m/s. ¿Cuál es la frecuencia, en Hz, del 4.º armónico (onda estacionaria con 4 vientres)?",
+  "options": [
+   "640 Hz",
+   "320 Hz",
+   "180 Hz",
+   "80 Hz"
+  ],
+  "explanation": "Resolución: λ = 2L/n = 0,750 m; f = v/λ = 240/0,750 = 320,00 Hz. El valor correcto es 320 Hz. Los demás valores provienen de errores comunes de razonamiento: 640 Hz resulta de quien usó λ = L/n en lugar de λ = 2L/n; 80 Hz resulta de quien dio como respuesta la frecuencia fundamental (1.er armónico); 180 Hz resulta de quien multiplicó la velocidad por la longitud de onda en lugar de dividir. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "34e568fb-fd15-469e-f946-f5b08f3232b3": {
+  "prompt": "Una onda se propaga a 10 m/s con una frecuencia de 5 Hz. ¿Cuál es su longitud de onda, en metros?",
+  "options": [
+   "0,50 m",
+   "2 m",
+   "5 m",
+   "50 m"
+  ],
+  "explanation": "Resolución: λ = v/f = 10/5 = 2 m. El valor correcto es 2 m. Los demás valores provienen de errores comunes de razonamiento: 0,50 m resulta de quien dividió la frecuencia por la velocidad; 50 m resulta de quien multiplicó velocidad y frecuencia; 5 m resulta de quien restó la frecuencia de la velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "39007392-ad85-1025-0534-b0c3929c49ce": {
+  "prompt": "Una cuerda de guitarra, sujeta en los dos extremos, tiene una longitud de 0,6 m. Las ondas se propagan en ella con una velocidad de 120 m/s. ¿Cuál es la frecuencia, en Hz, del 5.º armónico (onda estacionaria con 5 vientres)?",
+  "options": [
+   "500 Hz",
+   "100 Hz",
+   "28,80 Hz",
+   "1.000 Hz"
+  ],
+  "explanation": "Resolución: λ = 2L/n = 0,240 m; f = v/λ = 120/0,240 = 500,00 Hz. El valor correcto es 500 Hz. Los demás valores provienen de errores comunes de razonamiento: 1.000 Hz resulta de quien usó λ = L/n en lugar de λ = 2L/n; 100 Hz resulta de quien dio como respuesta la frecuencia fundamental (1.er armónico); 28,80 Hz resulta de quien multiplicó la velocidad por la longitud de onda en lugar de dividir. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "3f4b91db-5db8-4dee-e076-691405e52624": {
+  "prompt": "Una cuerda de arpa, sujeta en los dos extremos, tiene 1,2 m de longitud. Las ondas se propagan en ella con una velocidad de 150 m/s. ¿Cuál es la frecuencia, en Hz, del 2.º armónico (onda estacionaria con 2 vientres)?",
+  "options": [
+   "250 Hz",
+   "180 Hz",
+   "125 Hz",
+   "62,50 Hz"
+  ],
+  "explanation": "Resolución: λ = 2L/n = 1,200 m; f = v/λ = 150/1,200 = 125,00 Hz. El valor correcto es 125 Hz. Los demás valores provienen de errores comunes de razonamiento: 250 Hz resulta de quien usó λ = L/n en lugar de λ = 2L/n; 62,50 Hz resulta de quien dio como respuesta la frecuencia fundamental (1.er armónico); 180 Hz resulta de quien multiplicó la velocidad por la longitud de onda en lugar de dividir. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "49590b8b-7df3-58b6-f7c5-b65a3196fdc9": {
+  "prompt": "Una cuerda de guitarra, sujeta en los dos extremos, tiene una longitud de 1,2 m. Las ondas se propagan en ella con una velocidad de 200 m/s. ¿Cuál es la frecuencia, en Hz, del 4.º armónico (onda estacionaria con 4 vientres)?",
+  "options": [
+   "83,33 Hz",
+   "120 Hz",
+   "666,67 Hz",
+   "333,33 Hz"
+  ],
+  "explanation": "Resolución: λ = 2L/n = 0,600 m; f = v/λ = 200/0,600 = 333,33 Hz. El valor correcto es 333,33 Hz. Los demás valores provienen de errores comunes de razonamiento: 666,67 Hz resulta de quien usó λ = L/n en lugar de λ = 2L/n; 83,33 Hz resulta de quien dio como respuesta la frecuencia fundamental (1.er armónico); 120 Hz resulta de quien multiplicó la velocidad por la longitud de onda en lugar de dividir. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "4d30db64-51b2-3bf0-d15b-767c42344ba3": {
+  "prompt": "Un haz de luz pasa del aire al agua. ¿Qué afirmación describe correctamente lo que ocurre con las magnitudes de la onda electromagnética?",
+  "options": [
+   "La frecuencia disminuye, y la velocidad aumenta en el agua, pues el medio más denso facilita la propagación.",
+   "La frecuencia aumenta, y la velocidad y la longitud de onda permanecen iguales que en el aire.",
+   "La frecuencia no cambia, y la velocidad y la longitud de onda disminuyen en el agua, pues la fuente define la frecuencia.",
+   "La frecuencia no cambia, y la velocidad y la longitud de onda aumentan en el agua, pues el medio es más denso."
+  ],
+  "explanation": "La frecuencia la define la fuente y se conserva en la refracción; como n = c/v es mayor en el agua, v disminuye, y λ = v/f disminuye con ella. La hipótesis de una frecuencia alterada contradice esto. El aumento de la velocidad en el agua confunde la luz con el sonido, que es más rápido en medios más densos. Un aumento de v y λ con f constante también contradice el mayor índice de refracción del agua."
+ },
+ "4dbcaa2b-82f9-6136-2a47-22531de255fb": {
+  "prompt": "Un alambre de acero tensado entre dos soportes fijos mide 0,6 m. Las ondas se propagan en él con una velocidad de 200 m/s. ¿Cuál es la frecuencia, en Hz, del 2.º armónico (onda estacionaria con 2 vientres)?",
+  "options": [
+   "166,67 Hz",
+   "666,67 Hz",
+   "333,33 Hz",
+   "120 Hz"
+  ],
+  "explanation": "Resolución: λ = 2L/n = 0,600 m; f = v/λ = 200/0,600 = 333,33 Hz. El valor correcto es 333,33 Hz. Los demás valores provienen de errores comunes de razonamiento: 666,67 Hz resulta de quien usó λ = L/n en lugar de λ = 2L/n; 166,67 Hz resulta de quien dio como respuesta la frecuencia fundamental (1.er armónico); 120 Hz resulta de quien multiplicó la velocidad por la longitud de onda en lugar de dividir. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "510ca1bd-584d-1752-1d2b-66e20b03f4d3": {
+  "prompt": "Una onda se propaga a 6 m/s con una frecuencia de 2 Hz. ¿Cuál es su longitud de onda, en metros?",
+  "options": [
+   "0,33 m",
+   "12 m",
+   "4 m",
+   "3 m"
+  ],
+  "explanation": "Resolución: λ = v/f = 6/2 = 3 m. El valor correcto es 3 m. Los demás valores provienen de errores comunes de razonamiento: 0,33 m resulta de quien dividió la frecuencia por la velocidad; 12 m resulta de quien multiplicó velocidad y frecuencia; 4 m resulta de quien restó la frecuencia de la velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "5877ad30-db85-8fcd-5da1-767108b3df7a": {
+  "prompt": "Una persona grita frente a una pared rocosa y oye el eco 0,5 s después. Siendo 340 m/s la velocidad del sonido en el aire, ¿a qué distancia de ella está la pared?",
+  "options": [
+   "85,0 m",
+   "42,5 m",
+   "170,0 m",
+   "340,0 m"
+  ],
+  "explanation": "El sonido recorre la ida y la vuelta durante los 0,5 s, luego la distancia hasta la pared es la mitad del camino: 340·0,5/2 = 85,0 m. El valor 170,0 m es la distancia total de ida y vuelta, sin dividir entre 2. El valor 340,0 m es el alcance del sonido en 1 s, sin usar el intervalo medido. El valor 42,5 m divide entre 4, dividiendo dos veces por el factor de ida y vuelta."
+ },
+ "59a412a7-9202-8aaa-8cea-58d299955761": {
+  "prompt": "Una onda tiene una frecuencia de 50 Hz y una longitud de onda de 2 m. ¿Cuál es su velocidad de propagación, en m/s?",
+  "options": [
+   "0,04 m/s",
+   "25 m/s",
+   "52 m/s",
+   "100 m/s"
+  ],
+  "explanation": "Resolución: v = λ·f = 2·50 = 100 m/s. El valor correcto es 100 m/s. Los demás valores provienen de errores comunes de razonamiento: 25 m/s resulta de quien dividió la frecuencia por la longitud de onda; 52 m/s resulta de quien sumó frecuencia y longitud de onda; 0,04 m/s resulta de quien dividió la longitud de onda por la frecuencia. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "5b3bba8a-b6db-56fe-492c-cdbc511e99fc": {
+  "prompt": "Una onda tiene una frecuencia de 20 Hz. ¿Cuál es su período, en milisegundos?",
+  "options": [
+   "20.000 ms",
+   "0,05 ms",
+   "50 ms",
+   "20 ms"
+  ],
+  "explanation": "Resolución: T = 1/f = 1/20 s = 50 ms. El valor correcto es 50 ms. Los demás valores provienen de errores comunes de razonamiento: 0,05 ms resulta de quien dio como respuesta el período en segundos, sin convertirlo a milisegundos; 20 ms resulta de quien confundió período con frecuencia; 20.000 ms resulta de quien multiplicó la frecuencia por 1.000. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "788464bb-0e2a-d23a-8058-dfc2486e2bb2": {
+  "prompt": "Un rayo de luz monocromática pasa del medio 1 (agua, índice de refracción 1,3) al medio 2 (diamante, índice de refracción 2,4), incidiendo con sen θ₁ = 0,5. ¿Cuál es el valor de sen θ₂ del rayo refractado?",
+  "options": [
+   "0,500",
+   "0,650",
+   "0,271",
+   "0,923"
+  ],
+  "explanation": "Resolución: Ley de Snell: n₁·sen θ₁ = n₂·sen θ₂ → sen θ₂ = 1,3·0,5/2,4 = 0,271. El valor correcto es 0,271. Los demás valores provienen de errores comunes de razonamiento: 0,923 resulta de quien invirtió los índices de refracción en la ley de Snell; 0,500 resulta de quien supuso que el rayo no cambia de dirección (sen θ₂ = sen θ₁); 0,650 resulta de quien multiplicó por n₁ pero olvidó dividir por n₂. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "7b7aa8e0-e97b-70c7-aeb3-1e125951e0a7": {
+  "prompt": "Un rayo de luz monocromática pasa del medio 1 (aceite, índice de refracción 1,4) al medio 2 (diamante, índice de refracción 2,4), incidiendo con sen θ₁ = 0,4. ¿Cuál es el valor de sen θ₂ del rayo refractado?",
+  "options": [
+   "0,560",
+   "0,233",
+   "0,400",
+   "0,686"
+  ],
+  "explanation": "Resolución: Ley de Snell: n₁·sen θ₁ = n₂·sen θ₂ → sen θ₂ = 1,4·0,4/2,4 = 0,233. El valor correcto es 0,233. Los demás valores provienen de errores comunes de razonamiento: 0,686 resulta de quien invirtió los índices de refracción en la ley de Snell; 0,400 resulta de quien supuso que el rayo no cambia de dirección (sen θ₂ = sen θ₁); 0,560 resulta de quien multiplicó por n₁ pero olvidó dividir por n₂. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "86304ca7-1dcc-2c02-c443-4f5a14ecfaf6": {
+  "prompt": "Un alambre de acero tensado entre dos soportes fijos mide 0,8 m. Las ondas se propagan en él con una velocidad de 400 m/s. ¿Cuál es la frecuencia, en Hz, del 3.er armónico (onda estacionaria con 3 vientres)?",
+  "options": [
+   "213,33 Hz",
+   "750 Hz",
+   "250 Hz",
+   "1.500 Hz"
+  ],
+  "explanation": "Resolución: λ = 2L/n = 0,533 m; f = v/λ = 400/0,533 = 750,00 Hz. El valor correcto es 750 Hz. Los demás valores provienen de errores comunes de razonamiento: 1.500 Hz resulta de quien usó λ = L/n en lugar de λ = 2L/n; 250 Hz resulta de quien dio como respuesta la frecuencia fundamental (1.er armónico); 213,33 Hz resulta de quien multiplicó la velocidad por la longitud de onda en lugar de dividir. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "8848f6de-6537-765c-a5d0-584bfa9390bd": {
+  "prompt": "Un alambre de acero tensado entre dos soportes fijos mide 1,5 m. Las ondas se propagan en él con una velocidad de 240 m/s. ¿Cuál es la frecuencia, en Hz, del 5.º armónico (onda estacionaria con 5 vientres)?",
+  "options": [
+   "80 Hz",
+   "144 Hz",
+   "800 Hz",
+   "400 Hz"
+  ],
+  "explanation": "Resolución: λ = 2L/n = 0,600 m; f = v/λ = 240/0,600 = 400,00 Hz. El valor correcto es 400 Hz. Los demás valores provienen de errores comunes de razonamiento: 800 Hz resulta de quien usó λ = L/n en lugar de λ = 2L/n; 80 Hz resulta de quien dio como respuesta la frecuencia fundamental (1.er armónico); 144 Hz resulta de quien multiplicó la velocidad por la longitud de onda en lugar de dividir. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "8b4ebd0b-f34d-179d-25fe-b68e041a2f73": {
+  "prompt": "Una onda tiene una frecuencia de 2 Hz. ¿Cuál es su período, en milisegundos?",
+  "options": [
+   "2 ms",
+   "500 ms",
+   "2.000 ms",
+   "0,50 ms"
+  ],
+  "explanation": "Resolución: T = 1/f = 1/2 s = 500 ms. El valor correcto es 500 ms. Los demás valores provienen de errores comunes de razonamiento: 0,50 ms resulta de quien dio como respuesta el período en segundos, sin convertirlo a milisegundos; 2 ms resulta de quien confundió período con frecuencia; 2.000 ms resulta de quien multiplicó la frecuencia por 1.000. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "8eda302a-c17d-70b2-6aed-e45ff66c184e": {
+  "prompt": "Una persona da un grito frente a una pared y oye el eco 0,4 s después. La velocidad del sonido en el aire es de 340 m/s. ¿A qué distancia de la persona está la pared?",
+  "options": [
+   "170 m, pues d = 340 / 2, sin considerar el tiempo del eco.",
+   "68 m, pues el sonido recorre ida y vuelta: d = 340 × 0,4 / 2.",
+   "850 m, pues d = 340 / 0,4, dividiendo la velocidad por el tiempo.",
+   "136 m, pues d = 340 × 0,4, sin considerar la ida y la vuelta."
+  ],
+  "explanation": "El sonido va hasta la pared y vuelve, de modo que la distancia total recorrida en 0,4 s es 340 × 0,4 = 136 m, y la distancia de la pared es la mitad de eso: 68 m. La respuesta de 136 m ignora que el trayecto es de ida y vuelta. La de 850 m divide velocidad por tiempo, lo que no da como resultado una distancia. La de 170 m usa solo la mitad de la velocidad, ignorando el intervalo de tiempo dado."
+ },
+ "8f917d58-3ab4-572c-0a10-52bdc23cdbc6": {
+  "prompt": "Una fuente sonora emite una nota de frecuencia 440 Hz, y la longitud de onda de esa onda en el aire es de 0,75 m. ¿Cuál es la velocidad de propagación del sonido en esta situación?",
+  "options": [
+   "165 m/s, pues v = lambda x f / 2, ya que el sonido tiene ida y vuelta.",
+   "587 m/s, pues v = f / lambda = 440 / 0,75.",
+   "0,0017 m/s, pues v = lambda / f = 0,75 / 440.",
+   "330 m/s, pues v = lambda x f = 0,75 × 440."
+  ],
+  "explanation": "La relación fundamental de la ondulatoria es v = lambda f = 0,75 × 440 = 330 m/s, valor coherente con el sonido en el aire. La división f / lambda (587) invierte la relación y da una magnitud que no es una velocidad. La división entre dos (165) aplica un factor de ida y vuelta que solo tiene sentido para ecos, no para la propagación simple. La razón lambda / f (0,0017) equivale a la inversa de lo que se pide, y produciría un valor absurdo para el sonido."
+ },
+ "90731d6f-a4a9-28c1-0c3b-5d8b02dedf72": {
+  "prompt": "Una cuerda de guitarra, sujeta en los dos extremos, tiene una longitud de 1,0 m. Las ondas se propagan en ella con una velocidad de 200 m/s. ¿Cuál es la frecuencia, en Hz, del 3.er armónico (onda estacionaria con 3 vientres)?",
+  "options": [
+   "300 Hz",
+   "600 Hz",
+   "133,33 Hz",
+   "100 Hz"
+  ],
+  "explanation": "Resolución: λ = 2L/n = 0,667 m; f = v/λ = 200/0,667 = 300,00 Hz. El valor correcto es 300 Hz. Los demás valores provienen de errores comunes de razonamiento: 600 Hz resulta de quien usó λ = L/n en lugar de λ = 2L/n; 100 Hz resulta de quien dio como respuesta la frecuencia fundamental (1.er armónico); 133,33 Hz resulta de quien multiplicó la velocidad por la longitud de onda en lugar de dividir. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "94c04fbe-7e03-0fce-e379-e4280e364d0e": {
+  "prompt": "Una onda tiene una frecuencia de 50 Hz. ¿Cuál es su período, en milisegundos?",
+  "options": [
+   "20 ms",
+   "50 ms",
+   "50.000 ms",
+   "0,02 ms"
+  ],
+  "explanation": "Resolución: T = 1/f = 1/50 s = 20 ms. El valor correcto es 20 ms. Los demás valores provienen de errores comunes de razonamiento: 0,02 ms resulta de quien dio como respuesta el período en segundos, sin convertirlo a milisegundos; 50 ms resulta de quien confundió período con frecuencia; 50.000 ms resulta de quien multiplicó la frecuencia por 1.000. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "962bc9f3-8b42-ba77-ab4e-bee330328b62": {
+  "prompt": "Un rayo de luz monocromática pasa del medio 1 (agua, índice de refracción 1,3) al medio 2 (aceite, índice de refracción 1,4), incidiendo con sen θ₁ = 0,4. ¿Cuál es el valor de sen θ₂ del rayo refractado?",
+  "options": [
+   "0,520",
+   "0,371",
+   "0,431",
+   "0,400"
+  ],
+  "explanation": "Resolución: Ley de Snell: n₁·sen θ₁ = n₂·sen θ₂ → sen θ₂ = 1,3·0,4/1,4 = 0,371. El valor correcto es 0,371. Los demás valores provienen de errores comunes de razonamiento: 0,431 resulta de quien invirtió los índices de refracción en la ley de Snell; 0,400 resulta de quien supuso que el rayo no cambia de dirección (sen θ₂ = sen θ₁); 0,520 resulta de quien multiplicó por n₁ pero olvidó dividir por n₂. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "972ed5ac-392d-ffc4-f432-bb34e55d8119": {
+  "prompt": "Un rayo de luz monocromática pasa del medio 1 (vidrio, índice de refracción 1,5) al medio 2 (aceite, índice de refracción 1,4), incidiendo con sen θ₁ = 0,6. ¿Cuál es el valor de sen θ₂ del rayo refractado?",
+  "options": [
+   "0,643",
+   "0,560",
+   "0,900",
+   "0,600"
+  ],
+  "explanation": "Resolución: Ley de Snell: n₁·sen θ₁ = n₂·sen θ₂ → sen θ₂ = 1,5·0,6/1,4 = 0,643. El valor correcto es 0,643. Los demás valores provienen de errores comunes de razonamiento: 0,560 resulta de quien invirtió los índices de refracción en la ley de Snell; 0,600 resulta de quien supuso que el rayo no cambia de dirección (sen θ₂ = sen θ₁); 0,900 resulta de quien multiplicó por n₁ pero olvidó dividir por n₂. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "9a525be0-64d2-f416-943d-c060d2e27c94": {
+  "prompt": "Una onda tiene una frecuencia de 5 Hz y una longitud de onda de 3 m. ¿Cuál es su velocidad de propagación, en m/s?",
+  "options": [
+   "0,60 m/s",
+   "1,67 m/s",
+   "15 m/s",
+   "8 m/s"
+  ],
+  "explanation": "Resolución: v = λ·f = 3·5 = 15 m/s. El valor correcto es 15 m/s. Los demás valores provienen de errores comunes de razonamiento: 1,67 m/s resulta de quien dividió la frecuencia por la longitud de onda; 8 m/s resulta de quien sumó frecuencia y longitud de onda; 0,60 m/s resulta de quien dividió la longitud de onda por la frecuencia. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "9b9e2658-2a2a-7f3c-e1c7-19d758195d8a": {
+  "prompt": "Un rayo de luz monocromática pasa del medio 1 (diamante, índice de refracción 2,4) al medio 2 (vidrio, índice de refracción 1,5), incidiendo con sen θ₁ = 0,4. ¿Cuál es el valor de sen θ₂ del rayo refractado?",
+  "options": [
+   "0,640",
+   "0,960",
+   "0,250",
+   "0,400"
+  ],
+  "explanation": "Resolución: Ley de Snell: n₁·sen θ₁ = n₂·sen θ₂ → sen θ₂ = 2,4·0,4/1,5 = 0,640. El valor correcto es 0,640. Los demás valores provienen de errores comunes de razonamiento: 0,250 resulta de quien invirtió los índices de refracción en la ley de Snell; 0,400 resulta de quien supuso que el rayo no cambia de dirección (sen θ₂ = sen θ₁); 0,960 resulta de quien multiplicó por n₁ pero olvidó dividir por n₂. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "9ef2f957-e925-cf79-fee7-047d827d19a0": {
+  "prompt": "Al tocar una nota en un instrumento, un músico produce una onda sonora de frecuencia 170 Hz y longitud de onda 2 m en el aire. ¿Cuál es la velocidad de propagación de este sonido?",
+  "options": [
+   "340 m/s",
+   "172 m/s",
+   "85 m/s",
+   "168 m/s"
+  ],
+  "explanation": "La ecuación fundamental de la ondulatoria es v = λ f = 2 × 170 = 340 m/s, valor próximo al de la velocidad del sonido en el aire. El valor 85 m/s resulta de dividir la frecuencia por la longitud de onda, operación sin significado físico. Los valores 168 m/s y 172 m/s provienen de restar o sumar las magnitudes, como si fueran de la misma naturaleza, en lugar de multiplicarlas."
+ }
+}
