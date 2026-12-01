@@ -1,3 +1,5 @@
+> **Atualizado em 01/12/2026:** trechos de idade/responsável removidos (ver SIMPLIFICACAO_1_3_1.md). Parental Controls = Não; Age Assurance = Não.
+
 # Apple App Store: próxima versão (1.3.1), pacote copiar-colar (01/12/2026)
 
 > **Revisado em 01/12/2026 (frente jurídico/lojas):** prazo do questionário corrigido para **12/01/2027** (fonte oficial Apple, 02/11/2026; o "15/01/2027" anterior não foi encontrado em fonte oficial); novos descritores Shared Location e Dating and Relationships; classificação revisada contra o acervo real (§5); texto para menores/responsável nas descrições, nos "Novidades" e na nota de revisão; App Privacy com data de nascimento (§6); investigação de capturas iOS (§4). Nada foi enviado ao App Store Connect.
@@ -65,7 +67,6 @@ A nota e os comentários são apoio ao estudo e uma estimativa de treino; não s
 BOM SABER
 • As questões estão em português; questões em inglês e espanhol estão sendo adicionadas.
 • O AprovaAura é um app independente de estudos. Não é afiliado ao Inep, ao MEC nem a bancas organizadoras e não garante aprovação em provas.
-• Para menores de 16 anos, o uso depende de autorização do responsável, pedida por e-mail no app. Para menores de 18, a correção por IA e o compartilhamento com professor também dependem dela.
 • Sem anúncios e sem rastreamento.
 
 Política de Privacidade: https://lucksrei.com/projects/aura/privacy/
@@ -129,7 +130,6 @@ The score and comments are study support and a practice estimate, not an officia
 GOOD TO KNOW
 • Questions are in Portuguese; English and Spanish questions are being added.
 • AprovaAura is an independent study app. It is not affiliated with Inep, the Brazilian Ministry of Education or exam boards, and does not guarantee approval in any exam.
-• For people under 16, use depends on a guardian's authorization, requested by e-mail in the app. For people under 18, AI feedback and sharing with a teacher also depend on it.
 • No ads and no tracking.
 
 Privacy Policy: https://lucksrei.com/projects/aura/privacy/
@@ -193,7 +193,6 @@ La nota y los comentarios son apoyo al estudio y una estimación de práctica; n
 BUENO SABER
 • Las preguntas están en portugués; se están agregando preguntas en inglés y español.
 • AprovaAura es una app de estudio independiente. No está afiliada al Inep, al Ministerio de Educación de Brasil ni a las entidades organizadoras de exámenes, y no garantiza aprobación en ningún examen.
-• Para menores de 16 años, el uso depende de la autorización del responsable, solicitada por correo en la app. Para menores de 18, la corrección por IA y la compartición con un profesor también dependen de ella.
 • Sin anuncios y sin rastreo.
 
 Política de Privacidad: https://lucksrei.com/projects/aura/privacy/
@@ -220,8 +219,6 @@ Account deletion: Profile > scroll to the bottom > "Excluir minha conta" (Delete
 
 Partner teachers: users may optionally enter a teacher's referral code at sign-up or in My account; it does not change the price.
 
-Age and guardian authorization (new in 1.3.1): after sign-in the app asks for the date of birth on a neutral screen. The demo account is an adult account (date of birth already on file), so the review is not interrupted. To see the minor flow, create a NEW account (any e-mail you control) and enter a date of birth that makes the user under 16: the app asks for a guardian e-mail (use an inbox you control), sends a single-use link valid for 7 days to https://aprovaura.lucksrei.com/responsavel (public page: guardian declares to be over 18, chooses separately "use of the app" and "sharing performance with a teacher", can revoke each one and can delete the account in two steps). Until authorized, a minor account can only enter the age, request authorization, read the terms, sign out and delete the account. This is a self-declared age and an e-mail link: we make reasonable efforts and do not claim identity verification. The app is for all ages, is not in the Kids Category and has no ads, chat or user-to-user features.
-Teacher monitoring: My account > Teacher monitoring lets an adult student share performance with a referring teacher; for minors it needs the guardian's separate authorization. AI essay feedback for minors also needs the guardian's authorization.
 
 Encryption: only standard HTTPS/TLS (ITSAppUsesNonExemptEncryption = NO).
 Support: https://lucksrei.com/projects/aura/support/ · Privacy: https://lucksrei.com/projects/aura/privacy/
@@ -239,7 +236,6 @@ Respostas coerentes com o app real (questões escolares, redação privada, sem 
 
 | Pergunta | Resposta |
 |---|---|
-| Controles parentais no app | Sim (autorização/revogação pelo responsável) |
 | Verificação/garantia de idade no app | Não |
 | Acesso irrestrito à web | Não (links abrem o navegador externo; não há WebView no `pubspec.yaml`) |
 | Conteúdo gerado por usuário compartilhado | Não (redações são privadas) |
@@ -273,7 +269,6 @@ Respostas coerentes com o app real (questões escolares, redação privada, sem 
 (Busca por palavras-chave: pode haver menções em opções de resposta e variações não capturadas; é um **levantamento estatístico, não leitura integral das 10.660 questões**.)
 
 **Resposta factual ao questionário:** violência realista = **pouco frequente** (histórica/educativa, menos de 0,5% das questões); álcool/tabaco/drogas = **pouco frequente** (referências educativas); sexo/nudez, linguagem imprópria, terror, jogos de azar = **nenhum**; informação médica = não é o foco (Biologia escolar; manter "Não" salvo se o console definir "informação médica" de modo que inclua conteúdo escolar; **[CONFIRMAR definição no console]**). Pelo mapeamento oficial da Apple (https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions/), **"pouco frequente" em violência realista e em álcool/tabaco/drogas resulta em 13+**, o mesmo valor global já publicado; responder "Nenhum" para obter classificação menor não refletiria o acervo. Brasil: o console aplica a classificação própria (hoje 12 no Brasil). A classificação é indicativa e **não é limite de idade** para usar o app.
-Capacidades: **Parental Controls**: Sim (o responsável autoriza e revoga o uso do menor) e **Age Assurance**: Não (data de nascimento autodeclarada e e-mail não são verificação) [CONFIRMAR definições no console; ambas as capacidades não elevam a faixa 4+]; Conteúdo gerado por usuário compartilhado: Não; Social Media: Não; Mensagens: Não.
 
 ## 6. App Privacy (rótulos) e divergências
 Publicado em 01/12/2026 (vinculado, sem rastreamento, finalidade Funcionalidade do app): User ID, Customer Support, Name, E-mail, Purchase History, Other User Content, Product Interaction. Sem Other Diagnostic Data.
