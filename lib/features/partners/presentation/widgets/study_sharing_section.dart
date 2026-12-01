@@ -26,10 +26,11 @@ class StudySharingSection extends StatefulWidget {
 }
 
 class _StudySharingSectionState extends State<StudySharingSection> {
+  // Sem o repositório registrado (testes de outras telas) a seção simplesmente não existe.
   late final StudySharingCubit _cubit =
       widget.cubit ??
       (StudySharingCubit(
-        sl<StudySharingRepository>(),
+        sl.isRegistered<StudySharingRepository>() ? sl<StudySharingRepository>() : const _NoRepo(),
         ageNow: () => sl.isRegistered<AccessCubit>() ? sl<AccessCubit>().state.age : null,
       )..load());
 
@@ -204,4 +205,14 @@ class _StudySharingSectionState extends State<StudySharingSection> {
       },
     );
   }
+}
+
+class _NoRepo implements StudySharingRepository {
+  const _NoRepo();
+  @override
+  Future<Map<String, dynamic>?> load() async => null;
+  @override
+  Future<bool> setSharing(bool on) async => false;
+  @override
+  Future<bool> authorizeAdult() async => false;
 }

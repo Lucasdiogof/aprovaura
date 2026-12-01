@@ -22,3 +22,9 @@ Executado (debug com `env.json`, sessao ja logada; capturas em `docs/release/evi
 Resultado: conteudo desenha atras da barra de status; icones de status corretos nos dois temas; barra inferior respeita a area do indicador de gesto; teclado nao cobre o campo focado; nada cortado. Nenhuma regressao, nenhuma correcao de SafeArea necessaria.
 
 Nao executado (inferido): cadastro/login de conta nova, paywall (conta com beneficio administrativo), dialogos/bottom sheets, paisagem, recorte/notch, navegacao por 3 botoes, API 35 literal, Android < 15.
+
+## Rodada 2 (01/12/2026, branch feat/1.3.1-flutter, debug com env.json, emulator-5554, Android 17/API 37)
+Build `flutter build apk --debug` ok com a nova dependencia `age-signals:0.0.6` e o `MethodChannel` em `MainActivity` (sem `enableEdgeToEdge()`). Instalado por cima (`install -r`, sessao mantida). Capturas em `docs/release/evidencias_edge_to_edge/`:
+- 10: Inicio claro na 1.3.1; 11: Inicio escuro; 12: **paisagem** escuro (conteudo sob a barra de status, barra inferior de navegacao do app respeita o indicador, nada cortado; a lista rola); 13/14: **navegacao por 3 botoes** (overlay `navbar.threebutton`), Perfil claro: a barra do app fica acima dos 3 botoes, sem sobreposicao; icones de status legiveis. Gestos restaurados depois.
+- Sem regressao e sem correcao de SafeArea necessaria. Sem crash no logcat (`AndroidRuntime:E` vazio).
+Nao executado nesta rodada (limitacao): cadastro/login de conta nova e paywall (a unica sessao do emulador e a conta real do dono, com beneficio administrativo; nao criei contas nem usei credenciais), dialogos/bottom sheets novos (cartao de acompanhamento exige professor vinculado), teclado (ja evidenciado na rodada 1), **API 35 literal** (nao ha AVD API 35; so existem Beard_Tablet, JF_Phone, JF_Tablet, Jano_Phone, Medium_Phone, sem confirmar a versao), Android < 15, recorte/notch, Play Age Signals com sinal real (o Play do AVD nao devolve). O Flutter nao foi atualizado.

@@ -101,7 +101,8 @@ void main() {
       t.view.physicalSize = const Size(800, 1600);
       t.view.devicePixelRatio = 1;
       addTearDown(t.view.reset);
-      final cubit = StudySharingCubit(repo, ageNow: () => age)..load();
+      final cubit = StudySharingCubit(repo, ageNow: () => age);
+      await cubit.load();
       await t.pumpApp(
         Scaffold(
           body: SingleChildScrollView(
