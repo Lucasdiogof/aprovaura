@@ -1,0 +1,300 @@
+{
+  "batch_id": "chatgpt-hist-021",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Manual conceptual translation. All selected IDs lack EN and ES in production. Cross-batch duplicate audit pending; do not import before independent review.",
+  "count": 6,
+  "translations_count": 12,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "57891f58-124e-9c9e-28ea-38080c526b8d",
+      "source_hash": "821a501478aac1ac01092a6967e8d3ef",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "historia",
+      "family": "historia_conceitual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um governador colonial enviou ao rei, em 1890, um relatório afirmando que a população local “vive em perfeita harmonia com a administração”, ao mesmo tempo em que solicitava mais soldados para a região. Do ponto de vista da crítica de fontes, o historiador deve",
+        "options": [
+          "considerar a primeira frase, sem examinar o pedido de reforço militar, que não ajuda a interpretar o contexto",
+          "considerar a intenção do autor e confrontar o relatório com outras fontes, pois ele defendia a imagem da administração",
+          "descartar o documento, pois fontes produzidas pelo poder público não oferecem informação útil sobre o passado",
+          "aceitar o relatório como verdadeiro, pois documentos oficiais descrevem com neutralidade os fatos observados"
+        ],
+        "explanation": "Toda fonte é produzida por alguém com interesses e pontos de vista. O relatório afirma harmonia, mas pede soldados, o que sugere tensões. Cabe ao historiador analisar autor, destinatário e finalidade, e cruzar o texto com outros registros. Documentos oficiais não são neutros, mas também não são inúteis, pois revelam, por exemplo, as preocupações do poder. A parte do pedido de tropas é indispensável para interpretar o documento."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In 1890, a colonial governor sent the king a report stating that the local population “lives in perfect harmony with the administration,” while requesting more soldiers for the region. From the perspective of source criticism, the historian should",
+          "options": [
+            "consider the first sentence without examining the request for military reinforcements, which does not help interpret the context",
+            "consider the author's intention and compare the report with other sources, since he was defending the administration's image",
+            "discard the document, since sources produced by public authorities provide no useful information about the past",
+            "accept the report as true, since official documents describe observed facts neutrally"
+          ],
+          "explanation": "Every source is produced by someone with interests and points of view. The report claims there is harmony but requests soldiers, suggesting tensions. The historian must analyze the author, recipient and purpose, and cross-check the text against other records. Official documents are not neutral, but neither are they useless, since they reveal, for example, the concerns of those in power. The request for troops is essential to interpreting the document."
+        },
+        {
+          "locale": "es",
+          "prompt": "En 1890, un gobernador colonial envió al rey un informe en el que afirmaba que la población local «vive en perfecta armonía con la administración», al tiempo que solicitaba más soldados para la región. Desde la perspectiva de la crítica de fuentes, el historiador debe",
+          "options": [
+            "considerar la primera frase sin examinar la solicitud de refuerzos militares, que no ayuda a interpretar el contexto",
+            "considerar la intención del autor y contrastar el informe con otras fuentes, pues defendía la imagen de la administración",
+            "descartar el documento, pues las fuentes producidas por el poder público no aportan información útil sobre el pasado",
+            "aceptar el informe como verdadero, pues los documentos oficiales describen con neutralidad los hechos observados"
+          ],
+          "explanation": "Toda fuente es producida por alguien con intereses y puntos de vista. El informe afirma que hay armonía, pero solicita soldados, lo que sugiere tensiones. El historiador debe analizar al autor, al destinatario y la finalidad, y contrastar el texto con otros registros. Los documentos oficiales no son neutrales, pero tampoco son inútiles, pues revelan, por ejemplo, las preocupaciones del poder. La solicitud de tropas es indispensable para interpretar el documento."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "59e10165-41d7-90fc-a723-6855717fd314",
+      "source_hash": "8ff4c754c4c291c20a28caf654d5aacb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "historia",
+      "family": "historia_conceitual",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A partir do século XVI, os europeus justificaram a escravização de africanos com argumentos religiosos e, depois, com teorias que atribuíam inferioridade a populações de pele negra. Para a historiografia atual, o racismo moderno",
+        "options": [
+          "é uma característica natural das sociedades humanas, que sempre existiu da mesma forma em todas as épocas",
+          "foi inventado após a abolição da escravidão, sem relação com a exploração econômica dos africanos",
+          "foi construído histórica e socialmente, como ideologia de legitimação da exploração, e não por diferenças biológicas",
+          "tem origem científica comprovada, pois a biologia demonstra a existência de raças humanas superiores e inferiores"
+        ],
+        "explanation": "O racismo se estruturou junto ao tráfico atlântico e à colonização, como justificativa para a exploração, e ganhou aparência científica no século XIX, com teorias hoje refutadas. Não é natural nem sempre igual, tendo formas históricas diferentes. Não surgiu apenas depois da abolição. E a genética mostra que não existem raças biológicas humanas hierarquizadas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "From the 16th century onward, Europeans justified the enslavement of Africans using religious arguments and later theories that attributed inferiority to Black populations. According to contemporary historiography, modern racism",
+          "options": [
+            "is a natural characteristic of human societies that has always existed in the same form in every era",
+            "was invented after the abolition of slavery, with no connection to the economic exploitation of Africans",
+            "was constructed historically and socially as an ideology to legitimize exploitation, rather than arising from biological differences",
+            "has a proven scientific origin, since biology demonstrates the existence of superior and inferior human races"
+          ],
+          "explanation": "Racism developed alongside the Atlantic slave trade and colonization as a justification for exploitation, and acquired a scientific appearance in the 19th century through theories that have now been refuted. It is neither natural nor unchanging, taking different historical forms. It did not arise only after abolition. Genetics also shows that there are no hierarchically ranked biological human races."
+        },
+        {
+          "locale": "es",
+          "prompt": "A partir del siglo XVI, los europeos justificaron la esclavización de africanos con argumentos religiosos y, posteriormente, con teorías que atribuían inferioridad a las poblaciones negras. Para la historiografía actual, el racismo moderno",
+          "options": [
+            "es una característica natural de las sociedades humanas que siempre ha existido de la misma forma en todas las épocas",
+            "fue inventado después de la abolición de la esclavitud, sin relación con la explotación económica de los africanos",
+            "fue construido histórica y socialmente como ideología de legitimación de la explotación, y no por diferencias biológicas",
+            "tiene un origen científico comprobado, pues la biología demuestra la existencia de razas humanas superiores e inferiores"
+          ],
+          "explanation": "El racismo se estructuró junto con el tráfico atlántico de esclavos y la colonización como justificación de la explotación, y adquirió una apariencia científica en el siglo XIX mediante teorías hoy refutadas. No es natural ni invariable, sino que adopta diferentes formas históricas. No surgió únicamente después de la abolición. Además, la genética demuestra que no existen razas biológicas humanas jerarquizadas."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "791ba57a-fdd2-2ba9-2930-2f9c0c2094b0",
+      "source_hash": "ae6473945cbd2eb7b532102f7638d3be",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "historia",
+      "family": "historia_conceitual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "O historiador Fernand Braudel distinguiu três ritmos do tempo histórico: o dos acontecimentos, de curta duração, o das conjunturas, de duração média, e o das estruturas, de longa duração. A permanência, por séculos, da concentração fundiária no Brasil, apesar de mudanças de regime político, é exemplo de",
+        "options": [
+          "acontecimento de curta duração, pois ocorreu num momento específico, como uma batalha ou uma proclamação",
+          "estrutura de longa duração, que persiste apesar das mudanças nos acontecimentos e nas conjunturas",
+          "ruptura repentina, que provocou mudanças profundas nas relações sociais, sem deixar permanências",
+          "conjuntura de duração média, restrita a um governo ou a um ciclo econômico, como o da cana ou do café"
+        ],
+        "explanation": "A concentração de terras atravessou a Colônia, o Império e a República, sobrevivendo a mudanças de governo, o que a caracteriza como estrutura de longa duração. Acontecimentos, como a Independência, e conjunturas, como o ciclo do café, são mais curtos. E a ideia de ruptura sem permanências contradiz o próprio exemplo, em que há continuidade."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Historian Fernand Braudel distinguished three rhythms of historical time: short-term events, medium-term conjunctures, and long-term structures. The persistence of land ownership concentration in Brazil over centuries, despite changes in political regime, is an example of",
+          "options": [
+            "a short-term event, since it occurred at a specific moment, such as a battle or a proclamation",
+            "a long-term structure that persists despite changes in events and conjunctures",
+            "a sudden rupture that brought profound changes in social relations without leaving any continuities",
+            "a medium-term conjuncture limited to a government or an economic cycle, such as the sugarcane or coffee cycle"
+          ],
+          "explanation": "Land concentration persisted throughout the colonial, imperial and republican periods, surviving changes in government, which characterizes it as a long-term structure. Events, such as Independence, and conjunctures, such as the coffee cycle, are shorter. The idea of a rupture without continuities contradicts the example itself, in which there is continuity."
+        },
+        {
+          "locale": "es",
+          "prompt": "El historiador Fernand Braudel distinguió tres ritmos del tiempo histórico: el de los acontecimientos, de corta duración; el de las coyunturas, de duración media; y el de las estructuras, de larga duración. La persistencia durante siglos de la concentración de la propiedad de la tierra en Brasil, a pesar de los cambios de régimen político, es un ejemplo de",
+          "options": [
+            "un acontecimiento de corta duración, pues ocurrió en un momento específico, como una batalla o una proclamación",
+            "una estructura de larga duración, que persiste a pesar de los cambios en los acontecimientos y las coyunturas",
+            "una ruptura repentina que provocó cambios profundos en las relaciones sociales sin dejar continuidades",
+            "una coyuntura de duración media, limitada a un gobierno o a un ciclo económico, como el de la caña de azúcar o el del café"
+          ],
+          "explanation": "La concentración de tierras atravesó la Colonia, el Imperio y la República, sobreviviendo a los cambios de gobierno, lo que la caracteriza como una estructura de larga duración. Los acontecimientos, como la Independencia, y las coyunturas, como el ciclo del café, son más breves. La idea de una ruptura sin continuidades contradice el propio ejemplo, en el que existe continuidad."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "c8c7b884-25ec-605d-a7fb-db39d7489c6f",
+      "source_hash": "45e7bc9d46d4c4bef6a049cf37fee9f1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "historia",
+      "family": "historia_conceitual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em 1948, a Assembleia Geral da ONU aprovou a Declaração Universal dos Direitos Humanos. Em que contexto histórico ela surgiu?",
+        "options": [
+          "Na Primeira Guerra Mundial, quando os vencedores a impuseram aos derrotados pelo Tratado de Versalhes",
+          "No pós-Segunda Guerra Mundial, diante das violações em massa de direitos, como o Holocausto, e da busca de padrões comuns para os Estados",
+          "No fim da Guerra Fria, com a queda do Muro de Berlim, para orientar a transição dos países socialistas",
+          "Na descolonização africana dos anos 1960, após a independência de dezenas de países no continente"
+        ],
+        "explanation": "A declaração nasceu logo após a Segunda Guerra, marcada pelo Holocausto e por crimes em massa, quando a recém-criada ONU buscou um conjunto de direitos que valesse para todas as pessoas. Ela é anterior ao fim da Guerra Fria, que ocorreu entre 1989 e 1991, não foi imposta em Versalhes, que é de 1919, e antecede a onda de independências africanas dos anos 1960, embora tenha sido invocada por elas depois."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In 1948, the UN General Assembly adopted the Universal Declaration of Human Rights. In what historical context did it emerge?",
+          "options": [
+            "During the First World War, when the victors imposed it on the defeated through the Treaty of Versailles",
+            "In the aftermath of the Second World War, in response to mass violations of rights, such as the Holocaust, and the search for common standards for states",
+            "At the end of the Cold War, with the fall of the Berlin Wall, to guide the transition of socialist countries",
+            "During African decolonization in the 1960s, after dozens of countries on the continent gained independence"
+          ],
+          "explanation": "The Declaration emerged shortly after the Second World War, marked by the Holocaust and mass crimes, when the newly created UN sought a set of rights applicable to all people. It predates the end of the Cold War, which occurred between 1989 and 1991; it was not imposed at Versailles, which dates to 1919; and it predates the wave of African independence in the 1960s, although those movements subsequently invoked it."
+        },
+        {
+          "locale": "es",
+          "prompt": "En 1948, la Asamblea General de la ONU aprobó la Declaración Universal de Derechos Humanos. ¿En qué contexto histórico surgió?",
+          "options": [
+            "Durante la Primera Guerra Mundial, cuando los vencedores la impusieron a los derrotados mediante el Tratado de Versalles",
+            "En la posguerra de la Segunda Guerra Mundial, ante las violaciones masivas de derechos, como el Holocausto, y la búsqueda de normas comunes para los Estados",
+            "Al final de la Guerra Fría, con la caída del Muro de Berlín, para orientar la transición de los países socialistas",
+            "Durante la descolonización africana de los años sesenta, tras la independencia de decenas de países del continente"
+          ],
+          "explanation": "La Declaración nació poco después de la Segunda Guerra Mundial, marcada por el Holocausto y los crímenes masivos, cuando la recién creada ONU buscaba un conjunto de derechos válido para todas las personas. Es anterior al fin de la Guerra Fría, que ocurrió entre 1989 y 1991; no fue impuesta en Versalles, que data de 1919; y precede a la oleada de independencias africanas de los años sesenta, aunque esos movimientos la invocaron posteriormente."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "dd69acd6-7495-6857-1d1b-383bc10e70c4",
+      "source_hash": "5e3d96479dd7f5690f5dcf61a239a092",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "historia",
+      "family": "historia_conceitual",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em 10 de dezembro de 1948, a Assembleia Geral da ONU aprovou a Declaração Universal dos Direitos Humanos, que afirma que todos os seres humanos nascem livres e iguais em dignidade e direitos. A elaboração do documento foi influenciada",
+        "options": [
+          "pelas atrocidades da Segunda Guerra Mundial, como o Holocausto, que levaram à busca de padrões comuns de proteção",
+          "pela Guerra Fria, que já havia terminado em 1948 e permitia consenso total entre as grandes potências",
+          "pela vitória do nazismo, que determinou a criação de uma ordem mundial baseada na superioridade racial",
+          "pela Revolução Industrial do século XVIII, que acabou com a escravidão e criou a primeira carta de direitos"
+        ],
+        "explanation": "O documento nasceu do esforço de evitar que se repetissem violações em massa, como as perpetradas pelo regime nazista, e consolidou a ideia de direitos universais. O nazismo foi derrotado em 1945. A Guerra Fria começou na segunda metade da década de 1940, e não depois de 1990. E a Revolução Industrial não acabou com a escravidão."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "On December 10, 1948, the UN General Assembly adopted the Universal Declaration of Human Rights, which states that all human beings are born free and equal in dignity and rights. The drafting of the document was influenced",
+          "options": [
+            "by the atrocities of the Second World War, such as the Holocaust, which led to the search for common standards of protection",
+            "by the Cold War, which had already ended in 1948 and allowed complete consensus among the great powers",
+            "by the victory of Nazism, which determined the creation of a world order based on racial superiority",
+            "by the Industrial Revolution of the 18th century, which ended slavery and created the first charter of rights"
+          ],
+          "explanation": "The document emerged from the effort to prevent the recurrence of mass violations, such as those perpetrated by the Nazi regime, and consolidated the idea of universal rights. Nazism was defeated in 1945. The Cold War began in the second half of the 1940s, not after 1990. And the Industrial Revolution did not end slavery."
+        },
+        {
+          "locale": "es",
+          "prompt": "El 10 de diciembre de 1948, la Asamblea General de la ONU aprobó la Declaración Universal de Derechos Humanos, que afirma que todos los seres humanos nacen libres e iguales en dignidad y derechos. La elaboración del documento estuvo influida",
+          "options": [
+            "por las atrocidades de la Segunda Guerra Mundial, como el Holocausto, que llevaron a buscar normas comunes de protección",
+            "por la Guerra Fría, que ya había terminado en 1948 y permitía un consenso total entre las grandes potencias",
+            "por la victoria del nazismo, que determinó la creación de un orden mundial basado en la superioridad racial",
+            "por la Revolución Industrial del siglo XVIII, que puso fin a la esclavitud y creó la primera carta de derechos"
+          ],
+          "explanation": "El documento nació del esfuerzo por evitar que se repitieran violaciones masivas, como las perpetradas por el régimen nazi, y consolidó la idea de los derechos universales. El nazismo fue derrotado en 1945. La Guerra Fría comenzó en la segunda mitad de la década de 1940, y no después de 1990. Y la Revolución Industrial no puso fin a la esclavitud."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "f1d6ee63-6200-1ce8-a5e3-48c0eb00fad7",
+      "source_hash": "b10a26e7953d12d4aed03256250cbebf",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "historia",
+      "family": "historia_conceitual",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em muitos manuais, a queda de Constantinopla, em 1453, aparece como marco do fim da Idade Média. Historiadores contemporâneos observam que esse tipo de divisão em períodos foi criado por europeus e se aplica mal a outras regiões. Isso significa que",
+        "options": [
+          "a periodização é uma convenção, útil para ordenar o estudo do passado, mas que reflete a visão da Europa Ocidental",
+          "a periodização deve ser abandonada por completo, já que sociedade alguma usou datas para organizar o passado",
+          "os períodos históricos são divisões naturais e universais, iguais nos diversos continentes e sociedades",
+          "a história da África e da Ásia não pode ser estudada, pois não se encaixa em divisão de tempo alguma"
+        ],
+        "explanation": "A divisão em Antiguidade, Idade Média, Moderna e Contemporânea nasceu da experiência europeia e é uma convenção, que serve como instrumento, mas não descreve igualmente a trajetória de todas as sociedades. Não se trata de divisões naturais e universais. Outras regiões podem ser estudadas com periodizações próprias. E diversas sociedades sempre usaram calendários e marcos próprios para organizar o passado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In many textbooks, the fall of Constantinople in 1453 appears as a milestone marking the end of the Middle Ages. Contemporary historians note that this kind of division into periods was created by Europeans and does not apply well to other regions. This means that",
+          "options": [
+            "periodization is a convention, useful for organizing the study of the past, but reflecting the perspective of Western Europe",
+            "periodization should be abandoned altogether, since no society has used dates to organize the past",
+            "historical periods are natural and universal divisions, identical across continents and societies",
+            "the history of Africa and Asia cannot be studied because it does not fit into any division of time"
+          ],
+          "explanation": "The division into Antiquity, the Middle Ages, the Modern Age and the Contemporary Age arose from European experience and is a convention that serves as a tool, but does not describe the trajectories of all societies equally. These are not natural and universal divisions. Other regions can be studied using their own periodizations. And different societies have always used their own calendars and milestones to organize the past."
+        },
+        {
+          "locale": "es",
+          "prompt": "En muchos manuales, la caída de Constantinopla, en 1453, aparece como un hito que marca el fin de la Edad Media. Los historiadores contemporáneos observan que este tipo de división en períodos fue creado por europeos y se aplica mal a otras regiones. Esto significa que",
+          "options": [
+            "la periodización es una convención útil para ordenar el estudio del pasado, pero que refleja la perspectiva de Europa Occidental",
+            "la periodización debe abandonarse por completo, pues ninguna sociedad ha utilizado fechas para organizar el pasado",
+            "los períodos históricos son divisiones naturales y universales, iguales en los diversos continentes y sociedades",
+            "la historia de África y Asia no puede estudiarse, pues no encaja en ninguna división del tiempo"
+          ],
+          "explanation": "La división en Edad Antigua, Edad Media, Edad Moderna y Edad Contemporánea nació de la experiencia europea y es una convención que sirve como instrumento, pero no describe por igual la trayectoria de todas las sociedades. No se trata de divisiones naturales y universales. Otras regiones pueden estudiarse con sus propias periodizaciones. Y diversas sociedades siempre han utilizado sus propios calendarios e hitos para organizar el pasado."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    }
+  ]
+}
