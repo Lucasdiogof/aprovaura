@@ -1,0 +1,592 @@
+{
+  "batch_id": "chatgpt-dip-033",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Manual EN/ES translation retaining international treaty references. No current-law audit; independent linguistic and global duplicate review pending.",
+  "count": 12,
+  "translations_count": 24,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "0ef7637a-9659-cbfe-4dd0-028136ff00e3",
+      "source_hash": "fa795f85588087457590577cd2a6c15c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_internacional_publico",
+      "family": "direito_internacional_publico",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Os Estados A e B concluem tratado bilateral com cláusula que impõe ao Estado C, terceiro, o dever de pagar taxa de trânsito a ambos. C não participou da negociação e permanece em silêncio. Segundo a Convenção de Viena sobre o Direito dos Tratados, o que se pode afirmar quanto a C, apenas por força da cláusula convencional?",
+        "options": [
+          "A obrigação nasce para C, pois o silêncio por prazo razoável após a notificação equivale a consentimento tácito.",
+          "Nenhuma obrigação nasce para C, pois a obrigação para terceiro Estado exige sua aceitação expressa, por escrito.",
+          "A obrigação nasce para C, desde que A e B tenham tido a intenção de criá-la por meio da cláusula, sendo irrelevante a vontade de C.",
+          "A obrigação nasce para C, mas só poderá ser modificada com o consentimento de A, B e C."
+        ],
+        "explanation": "O art. 34 estabelece que o tratado não cria obrigações nem direitos para terceiro Estado sem o seu consentimento. O art. 35 exige, para obrigações, a intenção das partes de criá-las e a aceitação expressa, por escrito, do terceiro: a intenção sozinha não basta, e o silêncio não supre. A regra sobre revogação conjunta (art. 37, 1) só se aplica a obrigação que já tenha nascido nos termos do art. 35, o que não ocorreu."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "States A and B conclude a bilateral treaty containing a clause imposing on third State C a duty to pay a transit fee to both. C did not participate in the negotiations and remains silent. Under the Vienna Convention on the Law of Treaties, what can be said about C solely by virtue of that treaty clause?",
+          "options": [
+            "The obligation arises for C because silence for a reasonable period after notification amounts to tacit consent.",
+            "No obligation arises for C because an obligation for a third State requires its express acceptance in writing.",
+            "The obligation arises for C provided A and B intended to create it through the clause, regardless of C's wishes.",
+            "The obligation arises for C but may be modified only with the consent of A, B and C."
+          ],
+          "explanation": "Article 34 establishes that a treaty creates neither obligations nor rights for a third State without its consent. Article 35 requires, for obligations, the parties' intention to create them and the third State's express acceptance in writing: intention alone is insufficient, and silence cannot substitute for acceptance. The rule concerning joint revocation (Article 37(1)) applies only to an obligation that has already arisen under Article 35, which has not occurred here."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los Estados A y B celebran un tratado bilateral con una cláusula que impone al tercer Estado C el deber de pagar una tasa de tránsito a ambos. C no participó en la negociación y guarda silencio. Según la Convención de Viena sobre el Derecho de los Tratados, ¿qué puede afirmarse respecto de C únicamente en virtud de esa cláusula?",
+          "options": [
+            "La obligación nace para C, pues el silencio durante un plazo razonable tras la notificación equivale a consentimiento tácito.",
+            "No nace ninguna obligación para C, pues una obligación para un tercer Estado exige su aceptación expresa por escrito.",
+            "La obligación nace para C siempre que A y B hayan tenido la intención de crearla mediante la cláusula, siendo irrelevante la voluntad de C.",
+            "La obligación nace para C, pero solo podrá modificarse con el consentimiento de A, B y C."
+          ],
+          "explanation": "El art. 34 establece que un tratado no crea obligaciones ni derechos para un tercer Estado sin su consentimiento. El art. 35 exige, para las obligaciones, la intención de las partes de crearlas y la aceptación expresa por escrito del tercer Estado: la intención por sí sola no basta y el silencio no suple la aceptación. La regla sobre revocación conjunta (art. 37.1) solo se aplica a una obligación que ya haya nacido conforme al art. 35, lo que aquí no ha ocurrido."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "160d769a-43bf-f598-9d86-7f7d3fed9ecd",
+      "source_hash": "338288dfc3f58e4c9b749a68300b5c43",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_internacional_publico",
+      "family": "direito_internacional_publico",
+      "correct_index": 3,
+      "source": {
+        "prompt": "O Estado responsável por ilícito destruiu bem do Estado lesado, e a restituição é materialmente impossível. Segundo os Artigos da CDI (2001), qual consequência decorre disso quanto à reparação?",
+        "options": [
+          "Dever de pagar juros sobre o valor do bem desde a violação, o que esgota a reparação devida pelo Estado responsável.",
+          "Extinção do dever de reparar, pois a impossibilidade material de restituir libera o Estado responsável de toda reparação pecuniária ou moral.",
+          "Dever de dar satisfação, com pedido formal de desculpas, que substitui a indenização quando a restituição é impossível.",
+          "Dever de indenizar os danos financeiramente avaliáveis, inclusive lucros cessantes comprovados, se não reparados pela restituição."
+        ],
+        "explanation": "O art. 35 condiciona a restituição à ausência de impossibilidade material. O art. 36 impõe indenização pelos danos financeiramente avaliáveis, incluindo lucros cessantes quando comprovados, na medida em que não sejam reparados pela restituição. A satisfação (art. 37) é residual e não substitui a indenização quando esta é cabível; o art. 38 trata de juros como complemento para assegurar a reparação integral, não como forma única."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The State responsible for a wrongful act destroyed property belonging to the injured State, and restitution is materially impossible. Under the ILC Articles (2001), what consequence follows regarding reparation?",
+          "options": [
+            "A duty to pay interest on the property's value from the date of the breach, which exhausts the reparation owed by the responsible State.",
+            "Termination of the duty to make reparation, because material impossibility of restitution releases the responsible State from all financial or moral reparation.",
+            "A duty to provide satisfaction through a formal apology, which replaces compensation when restitution is impossible.",
+            "A duty to compensate financially assessable damage, including established loss of profits, insofar as it is not made good by restitution."
+          ],
+          "explanation": "Article 35 makes restitution conditional on its not being materially impossible. Article 36 requires compensation for financially assessable damage, including loss of profits insofar as established, to the extent that it is not made good by restitution. Satisfaction (Article 37) is residual and does not replace compensation when compensation is appropriate; Article 38 deals with interest as a supplement to ensure full reparation, not as its sole form."
+        },
+        {
+          "locale": "es",
+          "prompt": "El Estado responsable de un hecho ilícito destruyó un bien del Estado lesionado y la restitución es materialmente imposible. Según los artículos de la CDI (2001), ¿qué consecuencia se deriva de ello en cuanto a la reparación?",
+          "options": [
+            "El deber de pagar intereses sobre el valor del bien desde la violación, lo que agota la reparación debida por el Estado responsable.",
+            "La extinción del deber de reparar, pues la imposibilidad material de restituir libera al Estado responsable de toda reparación pecuniaria o moral.",
+            "El deber de dar satisfacción mediante una disculpa formal, que sustituye a la indemnización cuando la restitución es imposible.",
+            "El deber de indemnizar los daños susceptibles de evaluación financiera, incluido el lucro cesante acreditado, en la medida en que no se reparen mediante restitución."
+          ],
+          "explanation": "El art. 35 condiciona la restitución a que no sea materialmente imposible. El art. 36 impone la indemnización de los daños susceptibles de evaluación financiera, incluido el lucro cesante en la medida en que esté acreditado, en cuanto no sean reparados mediante restitución. La satisfacción (art. 37) es residual y no sustituye a la indemnización cuando esta procede; el art. 38 regula los intereses como complemento para garantizar la reparación íntegra, no como forma única."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "336d377f-aa6c-4af1-fdd3-eda0d30bf186",
+      "source_hash": "79dde8cd685eff53d8ee38c72440ba66",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_internacional_publico",
+      "family": "direito_internacional_publico",
+      "correct_index": 0,
+      "source": {
+        "prompt": "O Estado Alfa renuncia expressamente à imunidade de jurisdição de seu diplomata em ação civil no Estado Beta. A sentença condena o diplomata. Para executar a sentença sobre bens do diplomata, qual é a exigência da Convenção de Viena sobre Relações Diplomáticas?",
+        "options": [
+          "Nova renúncia expressa, pois a renúncia quanto à ação civil não implica renúncia quanto às medidas de execução da sentença.",
+          "Nova renúncia, que pode ser tácita e inferida da participação do diplomata no processo até a sentença.",
+          "Consentimento pessoal do diplomata, pois a renúncia à imunidade cabe ao próprio agente e não ao Estado acreditante.",
+          "Nenhuma nova providência, pois a renúncia expressa à jurisdição abrange a execução da sentença proferida na ação."
+        ],
+        "explanation": "O art. 32, 1, atribui ao Estado acreditante o poder de renunciar à imunidade de seus agentes, e o item 2 exige que a renúncia seja sempre expressa. O item 4 dispõe que a renúncia quanto às ações civis ou administrativas não implica renúncia quanto às medidas de execução da sentença, para as quais nova renúncia é necessária. A renúncia tácita e a renúncia pessoal do agente não correspondem ao texto."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "State Alpha expressly waives its diplomat's immunity from jurisdiction in a civil action in State Beta. The judgment is against the diplomat. What does the Vienna Convention on Diplomatic Relations require to enforce the judgment against the diplomat's assets?",
+          "options": [
+            "A separate express waiver, because waiver of immunity in the civil action does not imply waiver in respect of measures of execution of the judgment.",
+            "A separate waiver, which may be tacit and inferred from the diplomat's participation in the proceedings until judgment.",
+            "The diplomat's personal consent, because waiver of immunity is a matter for the agent personally rather than the sending State.",
+            "No further measure, because express waiver of immunity from jurisdiction encompasses enforcement of the judgment in the action."
+          ],
+          "explanation": "Article 32(1) gives the sending State the power to waive its agents' immunity, and paragraph 2 requires waiver always to be express. Paragraph 4 provides that waiver in respect of civil or administrative proceedings does not imply waiver in respect of measures of execution of the judgment, for which a separate waiver is necessary. Tacit waiver and personal waiver by the agent do not correspond to the text."
+        },
+        {
+          "locale": "es",
+          "prompt": "El Estado Alfa renuncia expresamente a la inmunidad de jurisdicción de su diplomático en una acción civil en el Estado Beta. La sentencia condena al diplomático. ¿Qué exige la Convención de Viena sobre Relaciones Diplomáticas para ejecutar la sentencia sobre los bienes del diplomático?",
+          "options": [
+            "Una nueva renuncia expresa, pues la renuncia respecto de la acción civil no implica la renuncia respecto de las medidas de ejecución de la sentencia.",
+            "Una nueva renuncia, que puede ser tácita y deducirse de la participación del diplomático en el proceso hasta la sentencia.",
+            "El consentimiento personal del diplomático, pues la renuncia a la inmunidad corresponde al propio agente y no al Estado acreditante.",
+            "Ninguna medida adicional, pues la renuncia expresa a la inmunidad de jurisdicción abarca la ejecución de la sentencia dictada en la acción."
+          ],
+          "explanation": "El art. 32.1 atribuye al Estado acreditante la facultad de renunciar a la inmunidad de sus agentes, y el apartado 2 exige que la renuncia sea siempre expresa. El apartado 4 dispone que la renuncia respecto de las acciones civiles o administrativas no implica la renuncia respecto de las medidas de ejecución de la sentencia, para las cuales se requiere una nueva renuncia. La renuncia tácita y la renuncia personal del agente no se corresponden con el texto."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "452e9cf3-5b8f-68d8-5102-ccc1e82fefc7",
+      "source_hash": "0b4ee3ec816eab00d9e067b5755ed417",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_internacional_publico",
+      "family": "direito_internacional_publico",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Quanto ao tratado que, no momento de sua conclusão, conflita com uma norma imperativa de direito internacional geral (jus cogens), a Convenção de Viena sobre o Direito dos Tratados estabelece que:",
+        "options": [
+          "o tratado é anulável por iniciativa do Estado prejudicado, que pode ratificá-lo depois, sanando o vício de origem.",
+          "o tratado é nulo, e as partes devem eliminar, na medida do possível, as consequências dos atos praticados com base na disposição conflitante.",
+          "o tratado se torna nulo se sobrevier norma imperativa posterior, pois a incompatibilidade originária não gera nulidade.",
+          "o tratado é válido até que a Corte Internacional de Justiça declare a incompatibilidade, passando então a produzir efeitos para o futuro."
+        ],
+        "explanation": "O art. 53 declara nulo o tratado que, ao ser concluído, conflite com norma imperativa de direito internacional geral. O art. 71, 1, impõe às partes eliminar as consequências de atos baseados na disposição conflitante e adaptar suas relações à norma imperativa. A nulidade não depende de declaração judicial prévia nem é mera anulabilidade. A hipótese de norma imperativa superveniente é distinta e está no art. 64, que também gera nulidade e extinção."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Regarding a treaty that, at the time of its conclusion, conflicts with a peremptory norm of general international law (jus cogens), the Vienna Convention on the Law of Treaties establishes that:",
+          "options": [
+            "the treaty is voidable at the initiative of the injured State, which may subsequently ratify it and cure the original defect.",
+            "the treaty is void, and the parties must eliminate as far as possible the consequences of acts performed in reliance on the conflicting provision.",
+            "the treaty becomes void if a subsequent peremptory norm emerges, because an original conflict does not render it void.",
+            "the treaty is valid until the International Court of Justice declares the incompatibility, after which the declaration has prospective effects."
+          ],
+          "explanation": "Article 53 declares void a treaty that, at the time of conclusion, conflicts with a peremptory norm of general international law. Article 71(1) requires the parties to eliminate the consequences of acts based on the conflicting provision and bring their relations into conformity with the peremptory norm. Invalidity does not depend on a prior judicial declaration and is not merely voidability. The case of a newly emerging peremptory norm is distinct and is covered by Article 64, which also renders the treaty void and terminates it."
+        },
+        {
+          "locale": "es",
+          "prompt": "Respecto de un tratado que, en el momento de su celebración, esté en oposición con una norma imperativa de derecho internacional general (jus cogens), la Convención de Viena sobre el Derecho de los Tratados establece que:",
+          "options": [
+            "el tratado es anulable a iniciativa del Estado perjudicado, que puede ratificarlo después, subsanando el vicio originario.",
+            "el tratado es nulo y las partes deben eliminar, en lo posible, las consecuencias de los actos realizados basándose en la disposición incompatible.",
+            "el tratado se convierte en nulo si sobreviene una norma imperativa posterior, pues la incompatibilidad originaria no genera nulidad.",
+            "el tratado es válido hasta que la Corte Internacional de Justicia declare la incompatibilidad, pasando entonces dicha declaración a producir efectos hacia el futuro."
+          ],
+          "explanation": "El art. 53 declara nulo el tratado que, al celebrarse, esté en oposición con una norma imperativa de derecho internacional general. El art. 71.1 impone a las partes eliminar las consecuencias de los actos basados en la disposición incompatible y ajustar sus relaciones a la norma imperativa. La nulidad no depende de una declaración judicial previa ni es mera anulabilidad. El supuesto de una norma imperativa sobrevenida es distinto y está regulado en el art. 64, que también genera nulidad y terminación."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Explicação deve manter ressalva na medida do possível do art. 71.1.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "582ce46a-af7e-f618-4ed7-a78348d5df53",
+      "source_hash": "0ea6099747b1cd797d8612ef77bea6d3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_internacional_publico",
+      "family": "direito_internacional_publico",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Segundo o art. 38 do Estatuto da Corte Internacional de Justiça, a Corte aplica diferentes fontes na decisão das controvérsias. Qual delas é indicada como meio auxiliar para a determinação das regras de direito?",
+        "options": [
+          "As convenções internacionais que estabeleçam regras expressamente reconhecidas pelos Estados litigantes.",
+          "Os princípios gerais de direito reconhecidos pelas nações civilizadas.",
+          "As decisões judiciárias e a doutrina dos publicistas mais qualificados das diferentes nações.",
+          "O costume internacional, como prova de uma prática geral aceita como sendo o direito."
+        ],
+        "explanation": "O art. 38, 1, do Estatuto lista a, b e c como fontes aplicadas pela Corte: convenções, costume internacional e princípios gerais de direito. Somente a alínea d trata de decisões judiciárias e doutrina dos publicistas mais qualificados como meio auxiliar, com a ressalva do art. 59 (a decisão da Corte só obriga as partes e quanto ao caso). Por isso, convenções, costume e princípios gerais não são meios auxiliares nessa classificação."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under Article 38 of the Statute of the International Court of Justice, the Court applies different sources when deciding disputes. Which is identified as a subsidiary means for the determination of rules of law?",
+          "options": [
+            "International conventions establishing rules expressly recognized by the contesting States.",
+            "The general principles of law recognized by civilized nations.",
+            "Judicial decisions and the teachings of the most highly qualified publicists of the various nations.",
+            "International custom, as evidence of a general practice accepted as law."
+          ],
+          "explanation": "Article 38(1) of the Statute lists (a), (b) and (c) as sources applied by the Court: conventions, international custom and general principles of law. Only subparagraph (d) treats judicial decisions and the teachings of the most highly qualified publicists as a subsidiary means, subject to Article 59 (the Court's decision binds only the parties and in respect of the particular case). Therefore conventions, custom and general principles are not subsidiary means in this classification."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según el art. 38 del Estatuto de la Corte Internacional de Justicia, la Corte aplica distintas fuentes al decidir las controversias. ¿Cuál se indica como medio auxiliar para la determinación de las reglas de derecho?",
+          "options": [
+            "Las convenciones internacionales que establezcan reglas expresamente reconocidas por los Estados litigantes.",
+            "Los principios generales de derecho reconocidos por las naciones civilizadas.",
+            "Las decisiones judiciales y la doctrina de los publicistas de mayor competencia de las distintas naciones.",
+            "La costumbre internacional, como prueba de una práctica generalmente aceptada como derecho."
+          ],
+          "explanation": "El art. 38.1 del Estatuto enumera en los apartados a, b y c las fuentes aplicadas por la Corte: convenciones, costumbre internacional y principios generales de derecho. Solo el apartado d trata las decisiones judiciales y la doctrina de los publicistas de mayor competencia como medio auxiliar, con la salvedad del art. 59 (la decisión de la Corte solo obliga a las partes y respecto del caso concreto). Por ello, las convenciones, la costumbre y los principios generales no son medios auxiliares en esta clasificación."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "5cfab84e-e54e-ea39-2d6b-f974ce52b742",
+      "source_hash": "ed5d0006d18c85e6aed888b97b1fbb7a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_internacional_publico",
+      "family": "direito_internacional_publico",
+      "correct_index": 0,
+      "source": {
+        "prompt": "O Estado receptor deseja que um diplomata estrangeiro deixe o país, sem expor os motivos. Segundo a Convenção de Viena sobre Relações Diplomáticas, o que pode fazer?",
+        "options": [
+          "Notificar o Estado acreditante, a qualquer momento e sem justificar, que o diplomata é persona non grata.",
+          "Fazê-lo depois da chegada do diplomata ao território, pois antes disso ele não tem status perante o Estado receptor.",
+          "Fazê-lo depois de o diplomata cometer crime no território, pois a declaração tem natureza de sanção penal.",
+          "Fazê-lo mediante fundamentação por escrito e concessão de prazo de defesa ao Estado acreditante."
+        ],
+        "explanation": "O art. 9, 1, permite ao Estado acreditado notificar, a qualquer momento e sem obrigação de justificar, que o chefe ou membro do pessoal diplomático é persona non grata. A declaração pode ocorrer mesmo antes de a pessoa chegar ao território. Se o acreditante não retirar a pessoa em prazo razoável, o acreditado pode recusar-se a reconhecê-la como membro da missão (art. 9, 2). Não há exigência de fundamentação, de prévio crime ou de chegada ao território."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The receiving State wishes a foreign diplomat to leave the country without stating its reasons. Under the Vienna Convention on Diplomatic Relations, what may it do?",
+          "options": [
+            "Notify the sending State at any time and without giving reasons that the diplomat is persona non grata.",
+            "Do so after the diplomat arrives in the territory, because before then the diplomat has no status before the receiving State.",
+            "Do so after the diplomat commits a crime in the territory, because the declaration is a criminal penalty.",
+            "Do so by giving written reasons and allowing the sending State a period to present a defense."
+          ],
+          "explanation": "Article 9(1) permits the receiving State to notify the sending State at any time and without having to explain its decision that the head of mission or a member of the diplomatic staff is persona non grata. The declaration may occur even before the person arrives in the territory. If the sending State fails to recall the person within a reasonable period, the receiving State may refuse to recognize that person as a member of the mission (Article 9(2)). There is no requirement to give reasons, for a prior crime, or for arrival in the territory."
+        },
+        {
+          "locale": "es",
+          "prompt": "El Estado receptor desea que un diplomático extranjero abandone el país, sin exponer los motivos. Según la Convención de Viena sobre Relaciones Diplomáticas, ¿qué puede hacer?",
+          "options": [
+            "Notificar al Estado acreditante, en cualquier momento y sin justificar su decisión, que el diplomático es persona non grata.",
+            "Hacerlo después de que el diplomático llegue al territorio, pues antes de ello no tiene condición jurídica ante el Estado receptor.",
+            "Hacerlo después de que el diplomático cometa un delito en el territorio, pues la declaración tiene naturaleza de sanción penal.",
+            "Hacerlo mediante motivación por escrito y concesión de un plazo de defensa al Estado acreditante."
+          ],
+          "explanation": "El art. 9.1 permite al Estado receptor notificar, en cualquier momento y sin obligación de justificar su decisión, que el jefe de misión o un miembro del personal diplomático es persona non grata. La declaración puede producirse incluso antes de que la persona llegue al territorio. Si el Estado acreditante no retira a la persona dentro de un plazo razonable, el receptor puede negarse a reconocerla como miembro de la misión (art. 9.2). No se exige motivación, delito previo ni llegada al territorio."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "6e005a9a-f3f2-bed5-006f-c0b925956baf",
+      "source_hash": "cc1d36fc52aedbf0013e85a847358eae",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_internacional_publico",
+      "family": "direito_internacional_publico",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um tratado multilateral prevê que só podem ser formuladas reservas aos artigos 10 e 11. Ao ratificá-lo, o Estado Delta formula reserva ao artigo 15. Segundo a Convenção de Viena sobre o Direito dos Tratados, qual é a situação da reserva?",
+        "options": [
+          "Delta não pode formulá-la, pois o tratado dispõe que só podem ser feitas determinadas reservas e a pretendida não figura entre elas.",
+          "Delta pode formulá-la, e ela se considera aceita se nenhum Estado contratante objetar no prazo de doze meses após a notificação, tornando-a eficaz.",
+          "Delta pode formulá-la, se for compatível com o objeto e a finalidade do tratado, pois esse é o único limite geral às reservas.",
+          "Delta pode formulá-la, desde que a confirme formalmente no momento em que manifestar o consentimento em obrigar-se."
+        ],
+        "explanation": "O art. 19 permite reservas, salvo se proibidas pelo tratado, se o tratado só admitir determinadas reservas entre as quais não figure a pretendida, ou, nos casos não previstos nessas duas hipóteses, se incompatíveis com o objeto e a finalidade. O teste de compatibilidade é subsidiário: só entra quando o tratado não regulou o tema. A aceitação tácita em doze meses (art. 20, 5) e a confirmação formal (art. 23, 2) pressupõem reserva formulável, o que não ocorre aqui."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A multilateral treaty provides that reservations may be made only to Articles 10 and 11. Upon ratification, State Delta formulates a reservation to Article 15. Under the Vienna Convention on the Law of Treaties, what is the status of the reservation?",
+          "options": [
+            "Delta may not formulate it because the treaty permits only specified reservations and the proposed reservation is not among them.",
+            "Delta may formulate it, and it is considered accepted if no contracting State objects within twelve months of notification, making it effective.",
+            "Delta may formulate it if it is compatible with the object and purpose of the treaty, because that is the only general restriction on reservations.",
+            "Delta may formulate it provided it formally confirms it when expressing consent to be bound."
+          ],
+          "explanation": "Article 19 permits reservations unless the treaty prohibits them, the treaty allows only specified reservations among which the proposed reservation is not included, or, in cases not covered by those two situations, they are incompatible with the object and purpose of the treaty. The compatibility test is subsidiary: it applies only when the treaty has not regulated the matter. Tacit acceptance within twelve months (Article 20(5)) and formal confirmation (Article 23(2)) presuppose a reservation that may be formulated, which is not the case here."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un tratado multilateral dispone que solo pueden formularse reservas a los arts. 10 y 11. Al ratificarlo, el Estado Delta formula una reserva al art. 15. Según la Convención de Viena sobre el Derecho de los Tratados, ¿cuál es la situación de la reserva?",
+          "options": [
+            "Delta no puede formularla, pues el tratado dispone que solo pueden hacerse determinadas reservas y la pretendida no figura entre ellas.",
+            "Delta puede formularla y se considera aceptada si ningún Estado contratante formula objeción en los doce meses siguientes a la notificación, por lo que resulta eficaz.",
+            "Delta puede formularla si es compatible con el objeto y el fin del tratado, pues ese es el único límite general a las reservas.",
+            "Delta puede formularla siempre que la confirme formalmente al manifestar su consentimiento en obligarse."
+          ],
+          "explanation": "El art. 19 permite formular reservas salvo que estén prohibidas por el tratado, que el tratado solo admita determinadas reservas entre las que no figure la pretendida o, en los casos no comprendidos en esos dos supuestos, que sean incompatibles con el objeto y el fin del tratado. La prueba de compatibilidad es subsidiaria: solo se aplica cuando el tratado no ha regulado la cuestión. La aceptación tácita en doce meses (art. 20.5) y la confirmación formal (art. 23.2) presuponen una reserva que pueda formularse, lo que aquí no ocurre."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar generalização sobre teste de compatibilidade do art. 19 e reservas especificadas; tradução preservada.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "79d35b93-9584-73d8-f7d8-dc5f3d8142f7",
+      "source_hash": "7346c469c45bf2c08a671a2bf8dc8da2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_internacional_publico",
+      "family": "direito_internacional_publico",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um agente diplomático acreditado no Estado receptor é acusado de crime comum cometido nesse território. A Convenção de Viena sobre Relações Diplomáticas permite que o Estado receptor o julgue criminalmente?",
+        "options": [
+          "Sim, desde que se trate de crime grave e haja decisão de autoridade judiciária competente, como no regime dos funcionários consulares.",
+          "Sim, pois a imunidade penal do agente alcança somente os atos praticados no exercício de suas funções oficiais.",
+          "Não, pois o agente goza de imunidade de jurisdição penal, que só pode ser objeto de renúncia expressa do Estado acreditante.",
+          "Não, mas o Estado receptor pode prendê-lo preventivamente até a sua retirada, sem que isso viole a inviolabilidade da pessoa."
+        ],
+        "explanation": "O art. 31, 1, concede ao agente diplomático imunidade de jurisdição penal do Estado acreditado, e o art. 32 admite que o Estado acreditante a renuncie, sempre expressamente. O art. 29 torna a pessoa do agente inviolável e proíbe qualquer forma de detenção ou prisão. A limitação a atos oficiais aplica-se ao agente que é nacional do Estado acreditado ou nele reside permanentemente (art. 38), e a prisão por crime grave é regime consular (art. 41 da Convenção Consular), não diplomático."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A diplomatic agent accredited to the receiving State is accused of an ordinary crime committed in that territory. Does the Vienna Convention on Diplomatic Relations allow the receiving State to try the agent criminally?",
+          "options": [
+            "Yes, provided it is a grave crime and there is a decision by a competent judicial authority, as under the regime for consular officers.",
+            "Yes, because the agent's criminal immunity covers only acts performed in the exercise of official functions.",
+            "No, because the agent enjoys immunity from criminal jurisdiction, which may be waived only expressly by the sending State.",
+            "No, but the receiving State may place the agent in preventive detention until removal without violating personal inviolability."
+          ],
+          "explanation": "Article 31(1) grants the diplomatic agent immunity from the criminal jurisdiction of the receiving State, and Article 32 permits the sending State to waive it, always expressly. Article 29 makes the agent's person inviolable and prohibits any form of detention or arrest. The restriction to official acts applies to an agent who is a national of or permanently resident in the receiving State (Article 38), and arrest for a grave crime belongs to the consular regime (Article 41 of the Consular Convention), not the diplomatic regime."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un agente diplomático acreditado en el Estado receptor es acusado de un delito común cometido en ese territorio. ¿Permite la Convención de Viena sobre Relaciones Diplomáticas que el Estado receptor lo juzgue penalmente?",
+          "options": [
+            "Sí, siempre que se trate de un delito grave y exista decisión de una autoridad judicial competente, como en el régimen de los funcionarios consulares.",
+            "Sí, pues la inmunidad penal del agente solo abarca los actos realizados en el ejercicio de sus funciones oficiales.",
+            "No, pues el agente goza de inmunidad de jurisdicción penal, a la que solo puede renunciar expresamente el Estado acreditante.",
+            "No, pero el Estado receptor puede someterlo a prisión preventiva hasta su retirada sin vulnerar la inviolabilidad de la persona."
+          ],
+          "explanation": "El art. 31.1 concede al agente diplomático inmunidad de jurisdicción penal del Estado receptor, y el art. 32 permite al Estado acreditante renunciar a ella, siempre expresamente. El art. 29 declara inviolable la persona del agente y prohíbe toda forma de detención o arresto. La limitación a actos oficiales se aplica al agente que es nacional del Estado receptor o residente permanente en él (art. 38), y el arresto por delito grave pertenece al régimen consular (art. 41 de la Convención Consular), no al diplomático."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Enunciado não exclui nacionalidade ou residência permanente no Estado receptor; explicação contém ressalva do art. 38.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "8128aac0-66a8-4d3f-3e15-7c64914558be",
+      "source_hash": "7b3f9770e435fbb12c082b337675bd24",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_internacional_publico",
+      "family": "direito_internacional_publico",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Surge dúvida sobre o sentido de um termo em tratado multilateral firmado por vários Estados. Segundo a Convenção de Viena sobre o Direito dos Tratados, qual é a regra geral de interpretação?",
+        "options": [
+          "Interpretar o tratado de boa fé, segundo o sentido comum dos termos em seu contexto e à luz de seu objetivo e finalidade.",
+          "Recorrer primeiro aos trabalhos preparatórios, que revelam a intenção dos negociadores, e só depois ao texto, se persistir a dúvida.",
+          "Adotar o sentido mais favorável ao Estado que invoca o tratado, em respeito à sua soberania na aplicação das obrigações.",
+          "Considerar o sentido literal de cada termo isoladamente, excluídos o preâmbulo e os anexos, por não integrarem o contexto."
+        ],
+        "explanation": "O art. 31, 1, fixa a regra geral: boa fé, sentido comum dos termos, contexto e objeto e finalidade. O art. 31, 2, inclui no contexto o preâmbulo e os anexos. Os trabalhos preparatórios são meio suplementar (art. 32), usado para confirmar o sentido ou quando a regra geral deixa o sentido ambíguo ou conduz a resultado manifestamente absurdo; não vêm em primeiro lugar. A Convenção não prevê interpretação pró-Estado que invoca o tratado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Doubt arises about the meaning of a term in a multilateral treaty concluded by several States. Under the Vienna Convention on the Law of Treaties, what is the general rule of interpretation?",
+          "options": [
+            "Interpret the treaty in good faith in accordance with the ordinary meaning of its terms in their context and in the light of its object and purpose.",
+            "First resort to the preparatory work, which reveals the negotiators' intention, and only then to the text if doubt persists.",
+            "Adopt the meaning most favorable to the State invoking the treaty, in respect of its sovereignty in applying obligations.",
+            "Consider the literal meaning of each term in isolation, excluding the preamble and annexes because they are not part of the context."
+          ],
+          "explanation": "Article 31(1) establishes the general rule: good faith, ordinary meaning of the terms, context, and object and purpose. Article 31(2) includes the preamble and annexes in the context. Preparatory work is a supplementary means (Article 32), used to confirm the meaning or when the general rule leaves the meaning ambiguous or leads to a manifestly absurd result; it does not come first. The Convention does not provide for an interpretation favoring the State invoking the treaty."
+        },
+        {
+          "locale": "es",
+          "prompt": "Surge una duda sobre el sentido de un término de un tratado multilateral celebrado por varios Estados. Según la Convención de Viena sobre el Derecho de los Tratados, ¿cuál es la regla general de interpretación?",
+          "options": [
+            "Interpretar el tratado de buena fe conforme al sentido corriente de sus términos en su contexto y teniendo en cuenta su objeto y fin.",
+            "Recurrir primero a los trabajos preparatorios, que revelan la intención de los negociadores, y solo después al texto si persiste la duda.",
+            "Adoptar el sentido más favorable al Estado que invoca el tratado, en respeto de su soberanía en la aplicación de las obligaciones.",
+            "Considerar el sentido literal de cada término aisladamente, excluidos el preámbulo y los anexos por no integrar el contexto."
+          ],
+          "explanation": "El art. 31.1 establece la regla general: buena fe, sentido corriente de los términos, contexto y objeto y fin. El art. 31.2 incluye el preámbulo y los anexos en el contexto. Los trabajos preparatorios son un medio complementario (art. 32), utilizado para confirmar el sentido o cuando la regla general deja el sentido ambiguo o conduce a un resultado manifiestamente absurdo; no ocupan el primer lugar. La Convención no prevé una interpretación favorable al Estado que invoca el tratado."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Explicação do art. 32 omite sentido obscuro e resultado manifestamente desarrazoado; revisar completude.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "8a2afd3a-065f-cd97-2739-10b58ba57e32",
+      "source_hash": "7571f592b598b50ee598c84d2d4bba17",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_internacional_publico",
+      "family": "direito_internacional_publico",
+      "correct_index": 1,
+      "source": {
+        "prompt": "O Estado Alfa é parte de um tratado em vigor sobre navegação fluvial. Depois de uma mudança de governo, aprova lei interna que proíbe a passagem de embarcações do Estado Beta, contrariando o tratado. Perante Beta, Alfa sustenta que apenas cumpriu sua lei. Segundo a Convenção de Viena sobre o Direito dos Tratados (1969), como fica essa alegação?",
+        "options": [
+          "Alfa só pode invocá-la se a lei tiver sido aprovada pelo Legislativo, órgão que expressa a vontade soberana do Estado.",
+          "Alfa não pode invocar seu direito interno para justificar o inadimplemento, pois tratado em vigor deve ser cumprido de boa fé.",
+          "Alfa pode invocar a lei posterior, porque a norma interna mais recente prevalece sobre o tratado nas relações com Beta.",
+          "Alfa pode invocá-la, desde que notifique Beta com doze meses de antecedência da mudança de conduta, prazo exigido para denúncia."
+        ],
+        "explanation": "O art. 26 consagra o pacta sunt servanda: tratado em vigor obriga as partes e deve ser cumprido de boa fé. O art. 27 acrescenta que a parte não pode invocar disposições de direito interno para justificar o inadimplemento (ressalvado o art. 46, sobre competência para concluir tratados, que não é o caso). Por isso, a prevalência da lei posterior é incorreta, a aprovação legislativa da lei não altera a regra, e o aviso de doze meses é prazo previsto para denúncia (art. 56), não para descumprir obrigação vigente."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "State Alpha is a party to a treaty in force concerning inland navigation. After a change of government, it adopts a domestic law prohibiting the passage of vessels from State Beta, contrary to the treaty. Before Beta, Alpha argues that it merely complied with its own law. Under the Vienna Convention on the Law of Treaties (1969), how is this argument treated?",
+          "options": [
+            "Alpha may invoke it only if the law was approved by the legislature, the body expressing the State's sovereign will.",
+            "Alpha may not invoke its internal law to justify failure to perform, because a treaty in force must be performed in good faith.",
+            "Alpha may invoke the later law because the more recent domestic rule prevails over the treaty in relations with Beta.",
+            "Alpha may invoke it provided it notifies Beta twelve months before changing its conduct, the notice period required for denunciation."
+          ],
+          "explanation": "Article 26 enshrines pacta sunt servanda: a treaty in force binds the parties and must be performed in good faith. Article 27 adds that a party may not invoke provisions of its internal law as justification for failure to perform (subject to Article 46 concerning competence to conclude treaties, which is not the case here). Thus the claim that later legislation prevails is incorrect, legislative approval does not change the rule, and twelve months' notice is a period provided for denunciation (Article 56), not for violating an existing obligation."
+        },
+        {
+          "locale": "es",
+          "prompt": "El Estado Alfa es parte en un tratado vigente sobre navegación fluvial. Tras un cambio de gobierno, aprueba una ley interna que prohíbe el paso de embarcaciones del Estado Beta, en contra del tratado. Ante Beta, Alfa sostiene que se limitó a cumplir su ley. Según la Convención de Viena sobre el Derecho de los Tratados (1969), ¿cómo se considera esa alegación?",
+          "options": [
+            "Alfa solo puede invocarla si la ley fue aprobada por el poder legislativo, órgano que expresa la voluntad soberana del Estado.",
+            "Alfa no puede invocar su derecho interno para justificar el incumplimiento, pues un tratado vigente debe cumplirse de buena fe.",
+            "Alfa puede invocar la ley posterior, porque la norma interna más reciente prevalece sobre el tratado en las relaciones con Beta.",
+            "Alfa puede invocarla siempre que notifique a Beta con doce meses de antelación el cambio de conducta, plazo exigido para la denuncia."
+          ],
+          "explanation": "El art. 26 consagra el pacta sunt servanda: todo tratado en vigor obliga a las partes y debe cumplirse de buena fe. El art. 27 añade que una parte no puede invocar disposiciones de derecho interno para justificar el incumplimiento (sin perjuicio del art. 46, relativo a la competencia para celebrar tratados, que no es el caso). Por ello, la prevalencia de la ley posterior es incorrecta, la aprobación legislativa de la ley no altera la regla y el aviso de doce meses es un plazo previsto para la denuncia (art. 56), no para incumplir una obligación vigente."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "90fc9e78-4815-3120-73bb-86d608b1d674",
+      "source_hash": "6676307f0475354e7cae7c250d61028b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_internacional_publico",
+      "family": "direito_internacional_publico",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Os Estados Rô e Sigma são partes de tratado multilateral de proteção a civis em conflitos armados, de caráter humanitário. Rô comete violação substancial. Sigma, alegando essa violação, pretende suspender as disposições do tratado que proíbem represálias contra pessoas protegidas. Segundo a Convenção de Viena sobre o Direito dos Tratados:",
+        "options": [
+          "Sigma pode suspendê-las mediante consentimento unânime das demais partes, exigência que alcança também as disposições humanitárias.",
+          "Sigma não pode fazê-lo, porque a violação substancial autoriza a extinção do tratado, mas não a suspensão de sua execução.",
+          "Sigma não pode fazê-lo, pois a regra sobre violação do tratado não se aplica às disposições de proteção da pessoa humana, em especial às que proíbem represálias.",
+          "Sigma pode suspender qualquer disposição do tratado em relação a Rô, inclusive as humanitárias, pois a violação substancial autoriza a suspensão."
+        ],
+        "explanation": "O art. 60, 2, b, permite a parte especialmente prejudicada suspender o tratado multilateral em relação ao Estado faltoso, mas o art. 60, 5, afasta os parágrafos 1 a 3 quanto às disposições sobre proteção da pessoa humana em tratados de caráter humanitário, especialmente as que proíbem represálias contra pessoas protegidas. A regra do consentimento unânime (art. 60, 2, a) não torna lícita a suspensão dessas disposições, e o art. 60 prevê expressamente a suspensão, não só a extinção."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "States Rho and Sigma are parties to a multilateral humanitarian treaty protecting civilians in armed conflicts. Rho commits a material breach. Invoking that breach, Sigma seeks to suspend the treaty provisions prohibiting reprisals against protected persons. Under the Vienna Convention on the Law of Treaties:",
+          "options": [
+            "Sigma may suspend them with the unanimous consent of the other parties, a requirement that also extends to humanitarian provisions.",
+            "Sigma may not do so because a material breach authorizes termination of the treaty but not suspension of its operation.",
+            "Sigma may not do so because the rule on treaty breach does not apply to provisions protecting the human person, particularly those prohibiting reprisals.",
+            "Sigma may suspend any treaty provision in relation to Rho, including humanitarian provisions, because a material breach authorizes suspension."
+          ],
+          "explanation": "Article 60(2)(b) permits a specially affected party to suspend the multilateral treaty in relation to the defaulting State, but Article 60(5) excludes paragraphs 1 to 3 with respect to provisions relating to protection of the human person in treaties of a humanitarian character, particularly those prohibiting reprisals against protected persons. The unanimous consent rule (Article 60(2)(a)) does not make suspension of these provisions lawful, and Article 60 expressly provides for suspension, not only termination."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los Estados Rho y Sigma son partes en un tratado multilateral de carácter humanitario que protege a los civiles en conflictos armados. Rho comete una violación grave. Invocando esa violación, Sigma pretende suspender las disposiciones del tratado que prohíben las represalias contra las personas protegidas. Según la Convención de Viena sobre el Derecho de los Tratados:",
+          "options": [
+            "Sigma puede suspenderlas mediante consentimiento unánime de las demás partes, exigencia que alcanza también las disposiciones humanitarias.",
+            "Sigma no puede hacerlo, porque la violación grave autoriza la terminación del tratado, pero no la suspensión de su aplicación.",
+            "Sigma no puede hacerlo, pues la regla sobre violación del tratado no se aplica a las disposiciones de protección de la persona humana, en especial las que prohíben represalias.",
+            "Sigma puede suspender cualquier disposición del tratado respecto de Rho, incluso las humanitarias, pues la violación grave autoriza la suspensión."
+          ],
+          "explanation": "El art. 60.2.b permite a la parte especialmente perjudicada suspender el tratado multilateral respecto del Estado infractor, pero el art. 60.5 excluye la aplicación de los párrafos 1 a 3 respecto de las disposiciones relativas a la protección de la persona humana contenidas en tratados de carácter humanitario, especialmente las que prohíben represalias contra personas protegidas. La regla del consentimiento unánime (art. 60.2.a) no convierte en lícita la suspensión de esas disposiciones, y el art. 60 prevé expresamente la suspensión, no solo la terminación."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "9892f6ac-4d0e-959f-e029-1473822e7d90",
+      "source_hash": "6a905cb133c9eb44708030d5578c1ad3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_internacional_publico",
+      "family": "direito_internacional_publico",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um Membro das Nações Unidas violou persistentemente os Princípios contidos na Carta. Quem pode expulsá-lo da Organização e em que condição?",
+        "options": [
+          "A Corte Internacional de Justiça, em parecer consultivo que produz a expulsão automática do Membro.",
+          "A Assembleia Geral, por iniciativa própria, sem necessidade de recomendação do Conselho de Segurança.",
+          "A Assembleia Geral, mediante recomendação prévia do Conselho de Segurança, como previsto na Carta.",
+          "O Conselho de Segurança, por decisão de nove membros, sem participação da Assembleia Geral."
+        ],
+        "explanation": "O art. 6 da Carta prevê que o Membro que violar persistentemente os Princípios poderá ser expulso pela Assembleia Geral, mediante recomendação do Conselho de Segurança. O Conselho sozinho não decide; a Assembleia não pode agir sem a recomendação; e a Corte emite parecer consultivo (art. 96), que não produz expulsão automática. A suspensão de direitos e privilégios (art. 5) segue lógica semelhante, mas é medida distinta."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A Member of the United Nations has persistently violated the Principles contained in the Charter. Who may expel it from the Organization and under what condition?",
+          "options": [
+            "The International Court of Justice, through an advisory opinion that automatically expels the Member.",
+            "The General Assembly on its own initiative, without requiring a recommendation from the Security Council.",
+            "The General Assembly upon a prior recommendation of the Security Council, as provided in the Charter.",
+            "The Security Council by a decision of nine members without involvement of the General Assembly."
+          ],
+          "explanation": "Article 6 of the Charter provides that a Member which has persistently violated the Principles may be expelled by the General Assembly upon the recommendation of the Security Council. The Council alone does not decide; the Assembly cannot act without the recommendation; and the Court issues advisory opinions (Article 96), which do not produce automatic expulsion. Suspension of rights and privileges (Article 5) follows a similar logic but is a distinct measure."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un Miembro de las Naciones Unidas ha violado repetidamente los Principios contenidos en la Carta. ¿Quién puede expulsarlo de la Organización y en qué condición?",
+          "options": [
+            "La Corte Internacional de Justicia, mediante una opinión consultiva que produce la expulsión automática del Miembro.",
+            "La Asamblea General, por iniciativa propia, sin necesidad de recomendación del Consejo de Seguridad.",
+            "La Asamblea General, previa recomendación del Consejo de Seguridad, conforme a lo previsto en la Carta.",
+            "El Consejo de Seguridad, mediante decisión de nueve miembros, sin participación de la Asamblea General."
+          ],
+          "explanation": "El art. 6 de la Carta prevé que el Miembro que haya violado repetidamente los Principios podrá ser expulsado por la Asamblea General a recomendación del Consejo de Seguridad. El Consejo no decide por sí solo; la Asamblea no puede actuar sin la recomendación; y la Corte emite opiniones consultivas (art. 96), que no producen la expulsión automática. La suspensión de derechos y privilegios (art. 5) sigue una lógica semejante, pero es una medida distinta."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    }
+  ]
+}
