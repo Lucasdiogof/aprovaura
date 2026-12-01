@@ -1,0 +1,1601 @@
+{
+  "batch_id": "chatgpt-recover-028",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Recover untranslated variants excluded from previous relevant files. Exact templates and calculations; preserve original errors and block flagged items. Independent review pending.",
+  "count": 32,
+  "translations_count": 64,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "2a55069a-943b-0991-6029-95f68d2d8971",
+      "source_hash": "e484c0bca4232dc387c9f714de30b64b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_processos_qualidade",
+      "family": "oee",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em um turno de 480 minutos, uma injetora de plástico ficou parada 100 minutos. O tempo de ciclo ideal é de 20,0 segundos por unidade; foram produzidas 912 unidades, das quais 875 estavam conformes. Qual é o OEE (disponibilidade × desempenho × qualidade) do turno, em %?",
+        "options": [
+          "60,76%",
+          "58,29%",
+          "48,10%",
+          "48,61%"
+        ],
+        "explanation": "Resolução: Disponibilidade = 380/480 = 79,17%; desempenho = 20,0·912/(380·60) = 80,00%; qualidade = 875/912 = 95,94%; OEE = 60,76%. O valor correto é 60,76%. Os demais valores vêm de erros comuns de raciocínio: 48,10% resulta de quem aplicou a disponibilidade em duplicidade; 58,29% resulta de quem aplicou o índice de qualidade em duplicidade; 48,61% resulta de quem aplicou o desempenho em duplicidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "During a 480-minute shift, a plastic injection molding machine was down for 100 minutes. The ideal cycle time is 20.0 seconds per unit; 912 units were produced, of which 875 met specifications. What is the shift's OEE (availability × performance × quality), in %?",
+          "options": [
+            "60.76%",
+            "58.29%",
+            "48.10%",
+            "48.61%"
+          ],
+          "explanation": "Solution: Availability = 380/480 = 79.17%; performance = 20.0·912/(380·60) = 80.00%; quality = 875/912 = 95.94%; OEE = 60.76%. The correct value is 60.76%. The other values arise from common reasoning errors: 48.10% results from someone who applied availability twice; 58.29% results from someone who applied the quality rate twice; 48.61% results from someone who applied performance twice. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un turno de 480 minutos, una inyectora de plástico estuvo parada 100 minutos. El tiempo de ciclo ideal es de 20,0 segundos por unidad; se produjeron 912 unidades, de las cuales 875 eran conformes. ¿Cuál es el OEE (disponibilidad × rendimiento × calidad) del turno, en %?",
+          "options": [
+            "60,76%",
+            "58,29%",
+            "48,10%",
+            "48,61%"
+          ],
+          "explanation": "Resolución: Disponibilidad = 380/480 = 79,17%; rendimiento = 20,0·912/(380·60) = 80,00%; calidad = 875/912 = 95,94%; OEE = 60,76%. El valor correcto es 60,76%. Los demás valores proceden de errores comunes de razonamiento: 48,10% resulta de quien aplicó la disponibilidad dos veces; 58,29% resulta de quien aplicó el índice de calidad dos veces; 48,61% resulta de quien aplicó el rendimiento dos veces. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Distratores divergentes do cálculo descrito: 58,29%",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": false,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "56fe070b-4b09-0f12-b8a2-1c74c959a388",
+      "source_hash": "c1fec46a276c172369a35c3ca37f1819",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_processos_qualidade",
+      "family": "oee",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em um turno de 450 minutos, uma linha de envase ficou parada 70 minutos. O tempo de ciclo ideal é de 2,5 segundos por unidade; foram produzidas 8.208 unidades, das quais 7.715 estavam conformes. Qual é o OEE (disponibilidade × desempenho × qualidade) do turno, em %?",
+        "options": [
+          "71,44%",
+          "79,37%",
+          "84,59%",
+          "67,15%"
+        ],
+        "explanation": "Resolução: Disponibilidade = 380/450 = 84,44%; desempenho = 2,5·8208/(380·60) = 90,00%; qualidade = 7715/8208 = 93,99%; OEE = 71,44%. O valor correto é 71,44%. Os demais valores vêm de erros comuns de raciocínio: 84,59% resulta de quem esqueceu a disponibilidade (paradas); 67,15% resulta de quem aplicou o índice de qualidade em duplicidade; 79,37% resulta de quem esqueceu o desempenho (velocidade abaixo do ciclo ideal). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "During a 450-minute shift, a filling line was down for 70 minutes. The ideal cycle time is 2.5 seconds per unit; 8,208 units were produced, of which 7,715 met specifications. What is the shift's OEE (availability × performance × quality), in %?",
+          "options": [
+            "71.44%",
+            "79.37%",
+            "84.59%",
+            "67.15%"
+          ],
+          "explanation": "Solution: Availability = 380/450 = 84.44%; performance = 2.5·8208/(380·60) = 90.00%; quality = 7715/8208 = 93.99%; OEE = 71.44%. The correct value is 71.44%. The other values arise from common reasoning errors: 84.59% results from someone who forgot availability (downtime); 67.15% results from someone who applied the quality rate twice; 79.37% results from someone who forgot performance (speed below the ideal cycle). Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un turno de 450 minutos, una línea de envasado estuvo parada 70 minutos. El tiempo de ciclo ideal es de 2,5 segundos por unidad; se produjeron 8.208 unidades, de las cuales 7.715 eran conformes. ¿Cuál es el OEE (disponibilidad × rendimiento × calidad) del turno, en %?",
+          "options": [
+            "71,44%",
+            "79,37%",
+            "84,59%",
+            "67,15%"
+          ],
+          "explanation": "Resolución: Disponibilidad = 380/450 = 84,44%; rendimiento = 2,5·8208/(380·60) = 90,00%; calidad = 7715/8208 = 93,99%; OEE = 71,44%. El valor correcto es 71,44%. Los demás valores proceden de errores comunes de razonamiento: 84,59% resulta de quien olvidó la disponibilidad (paradas); 67,15% resulta de quien aplicó el índice de calidad dos veces; 79,37% resulta de quien olvidó el rendimiento (velocidad inferior al ciclo ideal). Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Distratores divergentes do cálculo descrito: 67,15%",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": false,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "7d8de9a5-82b3-7120-d105-c628045f4c1c",
+      "source_hash": "42e90bc6425c627d10dd16b0ffeb209d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_processos_qualidade",
+      "family": "oee",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em um turno de 420 minutos, uma máquina de embalagem ficou parada 110 minutos. O tempo de ciclo ideal é de 5,0 segundos por unidade; foram produzidas 2.976 unidades, das quais 2.678 estavam conformes. Qual é o OEE (disponibilidade × desempenho × qualidade) do turno, em %?",
+        "options": [
+          "42,50%",
+          "53,13%",
+          "39,22%",
+          "47,81%"
+        ],
+        "explanation": "Resolução: Disponibilidade = 310/420 = 73,81%; desempenho = 5,0·2976/(310·60) = 80,00%; qualidade = 2678/2976 = 89,99%; OEE = 53,13%. O valor correto é 53,13%. Os demais valores vêm de erros comuns de raciocínio: 42,50% resulta de quem aplicou o desempenho em duplicidade; 39,22% resulta de quem aplicou a disponibilidade em duplicidade; 47,81% resulta de quem aplicou o índice de qualidade em duplicidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "During a 420-minute shift, a packaging machine was down for 110 minutes. The ideal cycle time is 5.0 seconds per unit; 2,976 units were produced, of which 2,678 met specifications. What is the shift's OEE (availability × performance × quality), in %?",
+          "options": [
+            "42.50%",
+            "53.13%",
+            "39.22%",
+            "47.81%"
+          ],
+          "explanation": "Solution: Availability = 310/420 = 73.81%; performance = 5.0·2976/(310·60) = 80.00%; quality = 2678/2976 = 89.99%; OEE = 53.13%. The correct value is 53.13%. The other values arise from common reasoning errors: 42.50% results from someone who applied performance twice; 39.22% results from someone who applied availability twice; 47.81% results from someone who applied the quality rate twice. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un turno de 420 minutos, una máquina de embalaje estuvo parada 110 minutos. El tiempo de ciclo ideal es de 5,0 segundos por unidad; se produjeron 2.976 unidades, de las cuales 2.678 eran conformes. ¿Cuál es el OEE (disponibilidad × rendimiento × calidad) del turno, en %?",
+          "options": [
+            "42,50%",
+            "53,13%",
+            "39,22%",
+            "47,81%"
+          ],
+          "explanation": "Resolución: Disponibilidad = 310/420 = 73,81%; rendimiento = 5,0·2976/(310·60) = 80,00%; calidad = 2678/2976 = 89,99%; OEE = 53,13%. El valor correcto es 53,13%. Los demás valores proceden de errores comunes de razonamiento: 42,50% resulta de quien aplicó el rendimiento dos veces; 39,22% resulta de quien aplicó la disponibilidad dos veces; 47,81% resulta de quien aplicó el índice de calidad dos veces. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Distratores divergentes do cálculo descrito: 42,50%",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": false,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "88ceb89f-e671-2274-e9b8-a290188a2d1f",
+      "source_hash": "df30acb503eef110452754adcc75e826",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_processos_qualidade",
+      "family": "oee",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em um turno de 420 minutos, uma linha de envase ficou parada 90 minutos. O tempo de ciclo ideal é de 2,0 segundos por unidade; foram produzidas 9.405 unidades, das quais 8.840 estavam conformes. Qual é o OEE (disponibilidade × desempenho × qualidade) do turno, em %?",
+        "options": [
+          "74,64%",
+          "55,13%",
+          "66,65%",
+          "70,16%"
+        ],
+        "explanation": "Resolução: Disponibilidade = 330/420 = 78,57%; desempenho = 2,0·9405/(330·60) = 95,00%; qualidade = 8840/9405 = 93,99%; OEE = 70,16%. O valor correto é 70,16%. Os demais valores vêm de erros comuns de raciocínio: 74,64% resulta de quem esqueceu o índice de qualidade (peças defeituosas); 66,65% resulta de quem aplicou o desempenho em duplicidade; 55,13% resulta de quem aplicou a disponibilidade em duplicidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "During a 420-minute shift, a filling line was down for 90 minutes. The ideal cycle time is 2.0 seconds per unit; 9,405 units were produced, of which 8,840 met specifications. What is the shift's OEE (availability × performance × quality), in %?",
+          "options": [
+            "74.64%",
+            "55.13%",
+            "66.65%",
+            "70.16%"
+          ],
+          "explanation": "Solution: Availability = 330/420 = 78.57%; performance = 2.0·9405/(330·60) = 95.00%; quality = 8840/9405 = 93.99%; OEE = 70.16%. The correct value is 70.16%. The other values arise from common reasoning errors: 74.64% results from someone who forgot the quality rate (defective parts); 66.65% results from someone who applied performance twice; 55.13% results from someone who applied availability twice. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un turno de 420 minutos, una línea de envasado estuvo parada 90 minutos. El tiempo de ciclo ideal es de 2,0 segundos por unidad; se produjeron 9.405 unidades, de las cuales 8.840 eran conformes. ¿Cuál es el OEE (disponibilidad × rendimiento × calidad) del turno, en %?",
+          "options": [
+            "74,64%",
+            "55,13%",
+            "66,65%",
+            "70,16%"
+          ],
+          "explanation": "Resolución: Disponibilidad = 330/420 = 78,57%; rendimiento = 2,0·9405/(330·60) = 95,00%; calidad = 8840/9405 = 93,99%; OEE = 70,16%. El valor correcto es 70,16%. Los demás valores proceden de errores comunes de razonamiento: 74,64% resulta de quien olvidó el índice de calidad (piezas defectuosas); 66,65% resulta de quien aplicó el rendimiento dos veces; 55,13% resulta de quien aplicó la disponibilidad dos veces. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Distratores divergentes do cálculo descrito: 55,13%",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": false,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "91d1687e-ddde-72c4-f9b0-d939a9b90a85",
+      "source_hash": "1c984bff600e8ac95cf7f394f7bdd7c5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_processos_qualidade",
+      "family": "oee",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em um turno de 480 minutos, uma injetora de plástico ficou parada 120 minutos. O tempo de ciclo ideal é de 30,0 segundos por unidade; foram produzidas 648 unidades, das quais 609 estavam conformes. Qual é o OEE (disponibilidade × desempenho × qualidade) do turno, em %?",
+        "options": [
+          "59,62%",
+          "47,58%",
+          "63,44%",
+          "57,10%"
+        ],
+        "explanation": "Resolução: Disponibilidade = 360/480 = 75,00%; desempenho = 30,0·648/(360·60) = 90,00%; qualidade = 609/648 = 93,98%; OEE = 63,44%. O valor correto é 63,44%. Os demais valores vêm de erros comuns de raciocínio: 57,10% resulta de quem aplicou o desempenho em duplicidade; 59,62% resulta de quem aplicou o índice de qualidade em duplicidade; 47,58% resulta de quem aplicou a disponibilidade em duplicidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "During a 480-minute shift, a plastic injection molding machine was down for 120 minutes. The ideal cycle time is 30.0 seconds per unit; 648 units were produced, of which 609 met specifications. What is the shift's OEE (availability × performance × quality), in %?",
+          "options": [
+            "59.62%",
+            "47.58%",
+            "63.44%",
+            "57.10%"
+          ],
+          "explanation": "Solution: Availability = 360/480 = 75.00%; performance = 30.0·648/(360·60) = 90.00%; quality = 609/648 = 93.98%; OEE = 63.44%. The correct value is 63.44%. The other values arise from common reasoning errors: 57.10% results from someone who applied performance twice; 59.62% results from someone who applied the quality rate twice; 47.58% results from someone who applied availability twice. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un turno de 480 minutos, una inyectora de plástico estuvo parada 120 minutos. El tiempo de ciclo ideal es de 30,0 segundos por unidad; se produjeron 648 unidades, de las cuales 609 eran conformes. ¿Cuál es el OEE (disponibilidad × rendimiento × calidad) del turno, en %?",
+          "options": [
+            "59,62%",
+            "47,58%",
+            "63,44%",
+            "57,10%"
+          ],
+          "explanation": "Resolución: Disponibilidad = 360/480 = 75,00%; rendimiento = 30,0·648/(360·60) = 90,00%; calidad = 609/648 = 93,98%; OEE = 63,44%. El valor correcto es 63,44%. Los demás valores proceden de errores comunes de razonamiento: 57,10% resulta de quien aplicó el rendimiento dos veces; 59,62% resulta de quien aplicó el índice de calidad dos veces; 47,58% resulta de quien aplicó la disponibilidad dos veces. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Distratores divergentes do cálculo descrito: 57,10%",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": false,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "b26ad00f-9a43-bd33-7a9b-d12ceb15d3a8",
+      "source_hash": "47010bd2ef8e72c6f144858f2dcd689e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_processos_qualidade",
+      "family": "oee",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em um turno de 480 minutos, uma máquina de embalagem ficou parada 100 minutos. O tempo de ciclo ideal é de 3,0 segundos por unidade; foram produzidas 6.460 unidades, das quais 6.201 estavam conformes. Qual é o OEE (disponibilidade × desempenho × qualidade) do turno, em %?",
+        "options": [
+          "51,13%",
+          "64,59%",
+          "54,90%",
+          "62,00%"
+        ],
+        "explanation": "Resolução: Disponibilidade = 380/480 = 79,17%; desempenho = 3,0·6460/(380·60) = 85,00%; qualidade = 6201/6460 = 95,99%; OEE = 64,59%. O valor correto é 64,59%. Os demais valores vêm de erros comuns de raciocínio: 54,90% resulta de quem aplicou o desempenho em duplicidade; 51,13% resulta de quem aplicou a disponibilidade em duplicidade; 62,00% resulta de quem aplicou o índice de qualidade em duplicidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "During a 480-minute shift, a packaging machine was down for 100 minutes. The ideal cycle time is 3.0 seconds per unit; 6,460 units were produced, of which 6,201 met specifications. What is the shift's OEE (availability × performance × quality), in %?",
+          "options": [
+            "51.13%",
+            "64.59%",
+            "54.90%",
+            "62.00%"
+          ],
+          "explanation": "Solution: Availability = 380/480 = 79.17%; performance = 3.0·6460/(380·60) = 85.00%; quality = 6201/6460 = 95.99%; OEE = 64.59%. The correct value is 64.59%. The other values arise from common reasoning errors: 54.90% results from someone who applied performance twice; 51.13% results from someone who applied availability twice; 62.00% results from someone who applied the quality rate twice. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un turno de 480 minutos, una máquina de embalaje estuvo parada 100 minutos. El tiempo de ciclo ideal es de 3,0 segundos por unidad; se produjeron 6.460 unidades, de las cuales 6.201 eran conformes. ¿Cuál es el OEE (disponibilidad × rendimiento × calidad) del turno, en %?",
+          "options": [
+            "51,13%",
+            "64,59%",
+            "54,90%",
+            "62,00%"
+          ],
+          "explanation": "Resolución: Disponibilidad = 380/480 = 79,17%; rendimiento = 3,0·6460/(380·60) = 85,00%; calidad = 6201/6460 = 95,99%; OEE = 64,59%. El valor correcto es 64,59%. Los demás valores proceden de errores comunes de razonamiento: 54,90% resulta de quien aplicó el rendimiento dos veces; 51,13% resulta de quien aplicó la disponibilidad dos veces; 62,00% resulta de quien aplicó el índice de calidad dos veces. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Distratores divergentes do cálculo descrito: 51,13%",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": false,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "c1d27e54-a6fe-c006-bc93-87030d969d72",
+      "source_hash": "e2d29ad48272523d387a10d2f1a87772",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_processos_qualidade",
+      "family": "oee",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em um turno de 420 minutos, uma linha de envase ficou parada 50 minutos. O tempo de ciclo ideal é de 5,0 segundos por unidade; foram produzidas 3.774 unidades, das quais 3.698 estavam conformes. Qual é o OEE (disponibilidade × desempenho × qualidade) do turno, em %?",
+        "options": [
+          "62,36%",
+          "73,37%",
+          "86,32%",
+          "90,36%"
+        ],
+        "explanation": "Resolução: Disponibilidade = 370/420 = 88,10%; desempenho = 5,0·3774/(370·60) = 85,00%; qualidade = 3698/3774 = 97,99%; OEE = 73,37%. O valor correto é 73,37%. Os demais valores vêm de erros comuns de raciocínio: 86,32% resulta de quem esqueceu o desempenho (velocidade abaixo do ciclo ideal); 62,36% resulta de quem aplicou o desempenho em duplicidade; 90,36% resulta de quem calculou a média aritmética dos três indicadores em vez do produto. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "During a 420-minute shift, a filling line was down for 50 minutes. The ideal cycle time is 5.0 seconds per unit; 3,774 units were produced, of which 3,698 met specifications. What is the shift's OEE (availability × performance × quality), in %?",
+          "options": [
+            "62.36%",
+            "73.37%",
+            "86.32%",
+            "90.36%"
+          ],
+          "explanation": "Solution: Availability = 370/420 = 88.10%; performance = 5.0·3774/(370·60) = 85.00%; quality = 3698/3774 = 97.99%; OEE = 73.37%. The correct value is 73.37%. The other values arise from common reasoning errors: 86.32% results from someone who forgot performance (speed below the ideal cycle); 62.36% results from someone who applied performance twice; 90.36% results from someone who calculated the arithmetic mean of the three indicators instead of their product. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un turno de 420 minutos, una línea de envasado estuvo parada 50 minutos. El tiempo de ciclo ideal es de 5,0 segundos por unidad; se produjeron 3.774 unidades, de las cuales 3.698 eran conformes. ¿Cuál es el OEE (disponibilidad × rendimiento × calidad) del turno, en %?",
+          "options": [
+            "62,36%",
+            "73,37%",
+            "86,32%",
+            "90,36%"
+          ],
+          "explanation": "Resolución: Disponibilidad = 370/420 = 88,10%; rendimiento = 5,0·3774/(370·60) = 85,00%; calidad = 3698/3774 = 97,99%; OEE = 73,37%. El valor correcto es 73,37%. Los demás valores proceden de errores comunes de razonamiento: 86,32% resulta de quien olvidó el rendimiento (velocidad inferior al ciclo ideal); 62,36% resulta de quien aplicó el rendimiento dos veces; 90,36% resulta de quien calculó la media aritmética de los tres indicadores en lugar del producto. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Distratores divergentes do cálculo descrito: 62,36%",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": false,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "ca502d16-1e21-2a11-55f0-aa7871559016",
+      "source_hash": "95c2852afd1ce755a4ddb37e6dc80203",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_processos_qualidade",
+      "family": "oee",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em um turno de 540 minutos, uma prensa de estamparia ficou parada 100 minutos. O tempo de ciclo ideal é de 6,0 segundos por unidade; foram produzidas 3.740 unidades, das quais 3.515 estavam conformes. Qual é o OEE (disponibilidade × desempenho × qualidade) do turno, em %?",
+        "options": [
+          "61,17%",
+          "65,09%",
+          "55,33%",
+          "69,26%"
+        ],
+        "explanation": "Resolução: Disponibilidade = 440/540 = 81,48%; desempenho = 6,0·3740/(440·60) = 85,00%; qualidade = 3515/3740 = 93,98%; OEE = 65,09%. O valor correto é 65,09%. Os demais valores vêm de erros comuns de raciocínio: 61,17% resulta de quem aplicou o índice de qualidade em duplicidade; 55,33% resulta de quem aplicou o desempenho em duplicidade; 69,26% resulta de quem esqueceu o índice de qualidade (peças defeituosas). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "During a 540-minute shift, a stamping press was down for 100 minutes. The ideal cycle time is 6.0 seconds per unit; 3,740 units were produced, of which 3,515 met specifications. What is the shift's OEE (availability × performance × quality), in %?",
+          "options": [
+            "61.17%",
+            "65.09%",
+            "55.33%",
+            "69.26%"
+          ],
+          "explanation": "Solution: Availability = 440/540 = 81.48%; performance = 6.0·3740/(440·60) = 85.00%; quality = 3515/3740 = 93.98%; OEE = 65.09%. The correct value is 65.09%. The other values arise from common reasoning errors: 61.17% results from someone who applied the quality rate twice; 55.33% results from someone who applied performance twice; 69.26% results from someone who forgot the quality rate (defective parts). Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un turno de 540 minutos, una prensa de estampación estuvo parada 100 minutos. El tiempo de ciclo ideal es de 6,0 segundos por unidad; se produjeron 3.740 unidades, de las cuales 3.515 eran conformes. ¿Cuál es el OEE (disponibilidad × rendimiento × calidad) del turno, en %?",
+          "options": [
+            "61,17%",
+            "65,09%",
+            "55,33%",
+            "69,26%"
+          ],
+          "explanation": "Resolución: Disponibilidad = 440/540 = 81,48%; rendimiento = 6,0·3740/(440·60) = 85,00%; calidad = 3515/3740 = 93,98%; OEE = 65,09%. El valor correcto es 65,09%. Los demás valores proceden de errores comunes de razonamiento: 61,17% resulta de quien aplicó el índice de calidad dos veces; 55,33% resulta de quien aplicó el rendimiento dos veces; 69,26% resulta de quien olvidó el índice de calidad (piezas defectuosas). Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Distratores divergentes do cálculo descrito: 61,17%",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": false,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "e94003e1-9de3-adf8-87a3-9153fcb49f62",
+      "source_hash": "19a8abd8f8f3d4cb62952b21544b6ba5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_processos_qualidade",
+      "family": "oee",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em um turno de 540 minutos, uma prensa de estamparia ficou parada 80 minutos. O tempo de ciclo ideal é de 12,0 segundos por unidade; foram produzidas 2.185 unidades, das quais 2.097 estavam conformes. Qual é o OEE (disponibilidade × desempenho × qualidade) do turno, em %?",
+        "options": [
+          "66,16%",
+          "81,75%",
+          "77,67%",
+          "73,79%"
+        ],
+        "explanation": "Resolução: Disponibilidade = 460/540 = 85,19%; desempenho = 12,0·2185/(460·60) = 95,00%; qualidade = 2097/2185 = 95,97%; OEE = 77,67%. O valor correto é 77,67%. Os demais valores vêm de erros comuns de raciocínio: 73,79% resulta de quem aplicou o desempenho em duplicidade; 81,75% resulta de quem esqueceu o desempenho (velocidade abaixo do ciclo ideal); 66,16% resulta de quem aplicou a disponibilidade em duplicidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "During a 540-minute shift, a stamping press was down for 80 minutes. The ideal cycle time is 12.0 seconds per unit; 2,185 units were produced, of which 2,097 met specifications. What is the shift's OEE (availability × performance × quality), in %?",
+          "options": [
+            "66.16%",
+            "81.75%",
+            "77.67%",
+            "73.79%"
+          ],
+          "explanation": "Solution: Availability = 460/540 = 85.19%; performance = 12.0·2185/(460·60) = 95.00%; quality = 2097/2185 = 95.97%; OEE = 77.67%. The correct value is 77.67%. The other values arise from common reasoning errors: 73.79% results from someone who applied performance twice; 81.75% results from someone who forgot performance (speed below the ideal cycle); 66.16% results from someone who applied availability twice. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un turno de 540 minutos, una prensa de estampación estuvo parada 80 minutos. El tiempo de ciclo ideal es de 12,0 segundos por unidad; se produjeron 2.185 unidades, de las cuales 2.097 eran conformes. ¿Cuál es el OEE (disponibilidad × rendimiento × calidad) del turno, en %?",
+          "options": [
+            "66,16%",
+            "81,75%",
+            "77,67%",
+            "73,79%"
+          ],
+          "explanation": "Resolución: Disponibilidad = 460/540 = 85,19%; rendimiento = 12,0·2185/(460·60) = 95,00%; calidad = 2097/2185 = 95,97%; OEE = 77,67%. El valor correcto es 77,67%. Los demás valores proceden de errores comunes de razonamiento: 73,79% resulta de quien aplicó el rendimiento dos veces; 81,75% resulta de quien olvidó el rendimiento (velocidad inferior al ciclo ideal); 66,16% resulta de quien aplicó la disponibilidad dos veces. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Distratores divergentes do cálculo descrito: 73,79%",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": false,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "2d1d77bf-7c47-96bd-ec36-912cc23bc1f3",
+      "source_hash": "d9df0cbe939c112531a5b024e64e32b8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_projetos",
+      "family": "spi",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um projeto com orçamento total (BAC) de R$ 500.000 deveria estar 40% concluído, mas está 50% concluído. Qual é o índice de desempenho de prazo (IDP = EV/PV)?",
+        "options": [
+          "10,00",
+          "1,25",
+          "0,80",
+          "0,50"
+        ],
+        "explanation": "Resolução: EV = 50%·BAC = 250.000; PV = 200.000; IDP = 1,25. O valor correto é 1,25. Os demais valores vêm de erros comuns de raciocínio: 0,80 resulta de quem inverteu a razão (PV/EV); 0,50 resulta de quem informou apenas o percentual concluído; 10,00 resulta de quem subtraiu os percentuais em vez de dividir. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A project with a budget at completion (BAC) of R$ 500,000 should be 40% complete but is 50% complete. What is the schedule performance index (SPI = EV/PV)?",
+          "options": [
+            "10.00",
+            "1.25",
+            "0.80",
+            "0.50"
+          ],
+          "explanation": "Solution: EV = 50%·BAC = 250,000; PV = 200,000; SPI = 1.25. The correct value is 1.25. The other values arise from common reasoning errors: 0.80 results from someone who reversed the ratio (PV/EV); 0.50 results from someone who reported only the completion percentage; 10.00 results from someone who subtracted the percentages instead of dividing. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un proyecto con un presupuesto total (BAC) de R$ 500.000 debería estar completado al 40%, pero está completado al 50%. ¿Cuál es el índice de desempeño del cronograma (IDP = EV/PV)?",
+          "options": [
+            "10,00",
+            "1,25",
+            "0,80",
+            "0,50"
+          ],
+          "explanation": "Resolución: EV = 50%·BAC = 250.000; PV = 200.000; IDP = 1,25. El valor correcto es 1,25. Los demás valores proceden de errores comunes de razonamiento: 0,80 resulta de quien invirtió la razón (PV/EV); 0,50 resulta de quien indicó únicamente el porcentaje completado; 10,00 resulta de quien restó los porcentajes en lugar de dividir. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "5f12e679-7217-9da6-7ad8-9acfd9d9b1af",
+      "source_hash": "5fdcdaa573c170a3556d442ee1b27ecc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_projetos",
+      "family": "spi",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um projeto com orçamento total (BAC) de R$ 400.000 deveria estar 50% concluído, mas está 60% concluído. Qual é o índice de desempenho de prazo (IDP = EV/PV)?",
+        "options": [
+          "0,60",
+          "0,83",
+          "10,00",
+          "1,20"
+        ],
+        "explanation": "Resolução: EV = 60%·BAC = 240.000; PV = 200.000; IDP = 1,20. O valor correto é 1,20. Os demais valores vêm de erros comuns de raciocínio: 0,83 resulta de quem inverteu a razão (PV/EV); 0,60 resulta de quem informou apenas o percentual concluído; 10,00 resulta de quem subtraiu os percentuais em vez de dividir. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A project with a budget at completion (BAC) of R$ 400,000 should be 50% complete but is 60% complete. What is the schedule performance index (SPI = EV/PV)?",
+          "options": [
+            "0.60",
+            "0.83",
+            "10.00",
+            "1.20"
+          ],
+          "explanation": "Solution: EV = 60%·BAC = 240,000; PV = 200,000; SPI = 1.20. The correct value is 1.20. The other values arise from common reasoning errors: 0.83 results from someone who reversed the ratio (PV/EV); 0.60 results from someone who reported only the completion percentage; 10.00 results from someone who subtracted the percentages instead of dividing. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un proyecto con un presupuesto total (BAC) de R$ 400.000 debería estar completado al 50%, pero está completado al 60%. ¿Cuál es el índice de desempeño del cronograma (IDP = EV/PV)?",
+          "options": [
+            "0,60",
+            "0,83",
+            "10,00",
+            "1,20"
+          ],
+          "explanation": "Resolución: EV = 60%·BAC = 240.000; PV = 200.000; IDP = 1,20. El valor correcto es 1,20. Los demás valores proceden de errores comunes de razonamiento: 0,83 resulta de quien invirtió la razón (PV/EV); 0,60 resulta de quien indicó únicamente el porcentaje completado; 10,00 resulta de quien restó los porcentajes en lugar de dividir. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "6b31192a-1b32-2654-9e9b-d83391babb8b",
+      "source_hash": "7a71c24e2e23ce61b501427435a31c5d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_projetos",
+      "family": "cpi",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um projeto com orçamento total (BAC) de R$ 400.000 está 60% concluído, e o custo real incorrido (AC) até agora é de R$ 160.000. Qual é o índice de desempenho de custo (IDC = EV/AC)?",
+        "options": [
+          "0,60",
+          "0,67",
+          "1,50",
+          "80,00"
+        ],
+        "explanation": "Resolução: EV = 60%·400.000 = 240.000; IDC = 240.000/160.000 = 1,50. O valor correto é 1,50. Os demais valores vêm de erros comuns de raciocínio: 0,67 resulta de quem inverteu a razão (AC/EV); 0,60 resulta de quem informou apenas o percentual concluído; 80,00 resulta de quem informou a variação de custo em milhares, em vez da razão. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A project with a budget at completion (BAC) of R$ 400,000 is 60% complete, and the actual cost (AC) incurred so far is R$ 160,000. What is the cost performance index (CPI = EV/AC)?",
+          "options": [
+            "0.60",
+            "0.67",
+            "1.50",
+            "80.00"
+          ],
+          "explanation": "Solution: EV = 60%·400,000 = 240,000; CPI = 240,000/160,000 = 1.50. The correct value is 1.50. The other values arise from common reasoning errors: 0.67 results from someone who reversed the ratio (AC/EV); 0.60 results from someone who reported only the completion percentage; 80.00 results from someone who reported the cost variance in thousands instead of the ratio. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un proyecto con un presupuesto total (BAC) de R$ 400.000 está completado al 60% y el coste real incurrido (AC) hasta ahora es de R$ 160.000. ¿Cuál es el índice de desempeño del coste (IDC = EV/AC)?",
+          "options": [
+            "0,60",
+            "0,67",
+            "1,50",
+            "80,00"
+          ],
+          "explanation": "Resolución: EV = 60%·400.000 = 240.000; IDC = 240.000/160.000 = 1,50. El valor correcto es 1,50. Los demás valores proceden de errores comunes de razonamiento: 0,67 resulta de quien invirtió la razón (AC/EV); 0,60 resulta de quien indicó únicamente el porcentaje completado; 80,00 resulta de quien indicó la variación del coste en miles en lugar de la razón. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "8ee462e9-d760-657e-d145-328e6071bbf2",
+      "source_hash": "be3f06cc10c966b2acaace7137a4c8f2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_projetos",
+      "family": "cpi",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um projeto com orçamento total (BAC) de R$ 100.000 está 40% concluído, e o custo real incorrido (AC) até agora é de R$ 30.000. Qual é o índice de desempenho de custo (IDC = EV/AC)?",
+        "options": [
+          "10,00",
+          "0,75",
+          "1,33",
+          "0,40"
+        ],
+        "explanation": "Resolução: EV = 40%·100.000 = 40.000; IDC = 40.000/30.000 = 1,33. O valor correto é 1,33. Os demais valores vêm de erros comuns de raciocínio: 0,75 resulta de quem inverteu a razão (AC/EV); 0,40 resulta de quem informou apenas o percentual concluído; 10,00 resulta de quem informou a variação de custo em milhares, em vez da razão. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A project with a budget at completion (BAC) of R$ 100,000 is 40% complete, and the actual cost (AC) incurred so far is R$ 30,000. What is the cost performance index (CPI = EV/AC)?",
+          "options": [
+            "10.00",
+            "0.75",
+            "1.33",
+            "0.40"
+          ],
+          "explanation": "Solution: EV = 40%·100,000 = 40,000; CPI = 40,000/30,000 = 1.33. The correct value is 1.33. The other values arise from common reasoning errors: 0.75 results from someone who reversed the ratio (AC/EV); 0.40 results from someone who reported only the completion percentage; 10.00 results from someone who reported the cost variance in thousands instead of the ratio. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un proyecto con un presupuesto total (BAC) de R$ 100.000 está completado al 40% y el coste real incurrido (AC) hasta ahora es de R$ 30.000. ¿Cuál es el índice de desempeño del coste (IDC = EV/AC)?",
+          "options": [
+            "10,00",
+            "0,75",
+            "1,33",
+            "0,40"
+          ],
+          "explanation": "Resolución: EV = 40%·100.000 = 40.000; IDC = 40.000/30.000 = 1,33. El valor correcto es 1,33. Los demás valores proceden de errores comunes de razonamiento: 0,75 resulta de quien invirtió la razón (AC/EV); 0,40 resulta de quien indicó únicamente el porcentaje completado; 10,00 resulta de quien indicó la variación del coste en miles en lugar de la razón. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "904bd241-d14b-925e-4273-8d16adc896d2",
+      "source_hash": "361284629dae41be9ddd2c4297326ec5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_projetos",
+      "family": "spi",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um projeto com orçamento total (BAC) de R$ 200.000 deveria estar 40% concluído, mas está 60% concluído. Qual é o índice de desempenho de prazo (IDP = EV/PV)?",
+        "options": [
+          "1,50",
+          "20,00",
+          "0,67",
+          "0,60"
+        ],
+        "explanation": "Resolução: EV = 60%·BAC = 120.000; PV = 80.000; IDP = 1,50. O valor correto é 1,50. Os demais valores vêm de erros comuns de raciocínio: 0,67 resulta de quem inverteu a razão (PV/EV); 0,60 resulta de quem informou apenas o percentual concluído; 20,00 resulta de quem subtraiu os percentuais em vez de dividir. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A project with a budget at completion (BAC) of R$ 200,000 should be 40% complete but is 60% complete. What is the schedule performance index (SPI = EV/PV)?",
+          "options": [
+            "1.50",
+            "20.00",
+            "0.67",
+            "0.60"
+          ],
+          "explanation": "Solution: EV = 60%·BAC = 120,000; PV = 80,000; SPI = 1.50. The correct value is 1.50. The other values arise from common reasoning errors: 0.67 results from someone who reversed the ratio (PV/EV); 0.60 results from someone who reported only the completion percentage; 20.00 results from someone who subtracted the percentages instead of dividing. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un proyecto con un presupuesto total (BAC) de R$ 200.000 debería estar completado al 40%, pero está completado al 60%. ¿Cuál es el índice de desempeño del cronograma (IDP = EV/PV)?",
+          "options": [
+            "1,50",
+            "20,00",
+            "0,67",
+            "0,60"
+          ],
+          "explanation": "Resolución: EV = 60%·BAC = 120.000; PV = 80.000; IDP = 1,50. El valor correcto es 1,50. Los demás valores proceden de errores comunes de razonamiento: 0,67 resulta de quien invirtió la razón (PV/EV); 0,60 resulta de quien indicó únicamente el porcentaje completado; 20,00 resulta de quien restó los porcentajes en lugar de dividir. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "cb1713ea-08e5-5bb8-af54-4a1df4e3f1fb",
+      "source_hash": "af3926e826dde9755f9d302a4ee53055",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_projetos",
+      "family": "cpi",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um projeto com orçamento total (BAC) de R$ 500.000 está 50% concluído, e o custo real incorrido (AC) até agora é de R$ 200.000. Qual é o índice de desempenho de custo (IDC = EV/AC)?",
+        "options": [
+          "0,80",
+          "0,50",
+          "1,25",
+          "50,00"
+        ],
+        "explanation": "Resolução: EV = 50%·500.000 = 250.000; IDC = 250.000/200.000 = 1,25. O valor correto é 1,25. Os demais valores vêm de erros comuns de raciocínio: 0,80 resulta de quem inverteu a razão (AC/EV); 0,50 resulta de quem informou apenas o percentual concluído; 50,00 resulta de quem informou a variação de custo em milhares, em vez da razão. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A project with a budget at completion (BAC) of R$ 500,000 is 50% complete, and the actual cost (AC) incurred so far is R$ 200,000. What is the cost performance index (CPI = EV/AC)?",
+          "options": [
+            "0.80",
+            "0.50",
+            "1.25",
+            "50.00"
+          ],
+          "explanation": "Solution: EV = 50%·500,000 = 250,000; CPI = 250,000/200,000 = 1.25. The correct value is 1.25. The other values arise from common reasoning errors: 0.80 results from someone who reversed the ratio (AC/EV); 0.50 results from someone who reported only the completion percentage; 50.00 results from someone who reported the cost variance in thousands instead of the ratio. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un proyecto con un presupuesto total (BAC) de R$ 500.000 está completado al 50% y el coste real incurrido (AC) hasta ahora es de R$ 200.000. ¿Cuál es el índice de desempeño del coste (IDC = EV/AC)?",
+          "options": [
+            "0,80",
+            "0,50",
+            "1,25",
+            "50,00"
+          ],
+          "explanation": "Resolución: EV = 50%·500.000 = 250.000; IDC = 250.000/200.000 = 1,25. El valor correcto es 1,25. Los demás valores proceden de errores comunes de razonamiento: 0,80 resulta de quien invirtió la razón (AC/EV); 0,50 resulta de quien indicó únicamente el porcentaje completado; 50,00 resulta de quien indicó la variación del coste en miles en lugar de la razón. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "0a917efa-b606-fcaa-7b86-62b4ea23cbb9",
+      "source_hash": "47105bec6b6aaafa5d4adbf6b69e7889",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "informatica",
+      "family": "usb_capacity",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um pen drive de 64 GB está vazio. Quantas fotos de 5 MB cada podem ser armazenadas, no máximo? (Considere 1 GB = 1.000 MB.)",
+        "options": [
+          "12.800 fotos",
+          "320 fotos",
+          "12 fotos",
+          "13.107 fotos"
+        ],
+        "explanation": "Resolução: 64 GB = 64.000 MB; 64.000/5 = 12800 fotos. O valor correto é 12.800 fotos. Os demais valores vêm de erros comuns de raciocínio: 12 fotos resulta de quem dividiu gigabytes por megabytes sem converter as unidades; 13.107 fotos resulta de quem usou 1 GB = 1.024 MB, contrariando o enunciado; 320 fotos resulta de quem multiplicou capacidade e tamanho da foto. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An empty 64 GB USB flash drive is available. What is the maximum number of photos of 5 MB each that can be stored? (Assume 1 GB = 1,000 MB.)",
+          "options": [
+            "12,800 photos",
+            "320 photos",
+            "12 photos",
+            "13,107 photos"
+          ],
+          "explanation": "Solution: 64 GB = 64,000 MB; 64,000/5 = 12800 photos. The correct value is 12,800 photos. The other values arise from common reasoning errors: 12 photos results from someone who divided gigabytes by megabytes without converting units; 13,107 photos results from someone who used 1 GB = 1,024 MB, contrary to the question; 320 photos results from someone who multiplied capacity by photo size. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una memoria USB de 64 GB está vacía. ¿Cuántas fotos de 5 MB cada una pueden almacenarse como máximo? (Considera 1 GB = 1.000 MB.)",
+          "options": [
+            "12.800 fotos",
+            "320 fotos",
+            "12 fotos",
+            "13.107 fotos"
+          ],
+          "explanation": "Resolución: 64 GB = 64.000 MB; 64.000/5 = 12800 fotos. El valor correcto es 12.800 fotos. Los demás valores proceden de errores comunes de razonamiento: 12 fotos resulta de quien dividió gigabytes por megabytes sin convertir las unidades; 13.107 fotos resulta de quien utilizó 1 GB = 1.024 MB, en contra del enunciado; 320 fotos resulta de quien multiplicó la capacidad por el tamaño de la foto. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "720a7640-930c-c923-7ddc-c8b8fbd0d319",
+      "source_hash": "0cd7de5ba1d02a667c857914918fd1ec",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "informatica",
+      "family": "usb_capacity",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um pen drive de 8 GB está vazio. Quantas fotos de 16 MB cada podem ser armazenadas, no máximo? (Considere 1 GB = 1.000 MB.)",
+        "options": [
+          "50 fotos",
+          "128 fotos",
+          "500 fotos",
+          "512 fotos"
+        ],
+        "explanation": "Resolução: 8 GB = 8.000 MB; 8.000/16 = 500 fotos. O valor correto é 500 fotos. Os demais valores vêm de erros comuns de raciocínio: 50 fotos resulta de quem dividiu gigabytes por megabytes sem converter as unidades; 512 fotos resulta de quem usou 1 GB = 1.024 MB, contrariando o enunciado; 128 fotos resulta de quem multiplicou capacidade e tamanho da foto. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An empty 8 GB USB flash drive is available. What is the maximum number of photos of 16 MB each that can be stored? (Assume 1 GB = 1,000 MB.)",
+          "options": [
+            "50 photos",
+            "128 photos",
+            "500 photos",
+            "512 photos"
+          ],
+          "explanation": "Solution: 8 GB = 8,000 MB; 8,000/16 = 500 photos. The correct value is 500 photos. The other values arise from common reasoning errors: 50 photos results from someone who divided gigabytes by megabytes without converting units; 512 photos results from someone who used 1 GB = 1,024 MB, contrary to the question; 128 photos results from someone who multiplied capacity by photo size. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una memoria USB de 8 GB está vacía. ¿Cuántas fotos de 16 MB cada una pueden almacenarse como máximo? (Considera 1 GB = 1.000 MB.)",
+          "options": [
+            "50 fotos",
+            "128 fotos",
+            "500 fotos",
+            "512 fotos"
+          ],
+          "explanation": "Resolución: 8 GB = 8.000 MB; 8.000/16 = 500 fotos. El valor correcto es 500 fotos. Los demás valores proceden de errores comunes de razonamiento: 50 fotos resulta de quien dividió gigabytes por megabytes sin convertir las unidades; 512 fotos resulta de quien utilizó 1 GB = 1.024 MB, en contra del enunciado; 128 fotos resulta de quien multiplicó la capacidad por el tamaño de la foto. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Distratores divergentes do cálculo descrito: 50 fotos",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": false,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "900f9a4a-ac02-1cbd-91c6-ef170db61105",
+      "source_hash": "6d0e275195aa6962c7477c9d70af4b7f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "informatica",
+      "family": "usb_capacity",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um pen drive de 32 GB está vazio. Quantas fotos de 10 MB cada podem ser armazenadas, no máximo? (Considere 1 GB = 1.000 MB.)",
+        "options": [
+          "3.276 fotos",
+          "320 fotos",
+          "3 fotos",
+          "3.200 fotos"
+        ],
+        "explanation": "Resolução: 32 GB = 32.000 MB; 32.000/10 = 3200 fotos. O valor correto é 3.200 fotos. Os demais valores vêm de erros comuns de raciocínio: 3 fotos resulta de quem dividiu gigabytes por megabytes sem converter as unidades; 3.276 fotos resulta de quem usou 1 GB = 1.024 MB, contrariando o enunciado; 320 fotos resulta de quem multiplicou capacidade e tamanho da foto. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An empty 32 GB USB flash drive is available. What is the maximum number of photos of 10 MB each that can be stored? (Assume 1 GB = 1,000 MB.)",
+          "options": [
+            "3,276 photos",
+            "320 photos",
+            "3 photos",
+            "3,200 photos"
+          ],
+          "explanation": "Solution: 32 GB = 32,000 MB; 32,000/10 = 3200 photos. The correct value is 3,200 photos. The other values arise from common reasoning errors: 3 photos results from someone who divided gigabytes by megabytes without converting units; 3,276 photos results from someone who used 1 GB = 1,024 MB, contrary to the question; 320 photos results from someone who multiplied capacity by photo size. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una memoria USB de 32 GB está vacía. ¿Cuántas fotos de 10 MB cada una pueden almacenarse como máximo? (Considera 1 GB = 1.000 MB.)",
+          "options": [
+            "3.276 fotos",
+            "320 fotos",
+            "3 fotos",
+            "3.200 fotos"
+          ],
+          "explanation": "Resolución: 32 GB = 32.000 MB; 32.000/10 = 3200 fotos. El valor correcto es 3.200 fotos. Los demás valores proceden de errores comunes de razonamiento: 3 fotos resulta de quien dividió gigabytes por megabytes sin convertir las unidades; 3.276 fotos resulta de quien utilizó 1 GB = 1.024 MB, en contra del enunciado; 320 fotos resulta de quien multiplicó la capacidad por el tamaño de la foto. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "fc367bc0-082f-0482-a4dc-81ee763ea2e3",
+      "source_hash": "9e28701801403e17235609195e8b2b5d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "informatica",
+      "family": "usb_capacity",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um pen drive de 4 GB está vazio. Quantas fotos de 8 MB cada podem ser armazenadas, no máximo? (Considere 1 GB = 1.000 MB.)",
+        "options": [
+          "512 fotos",
+          "50 fotos",
+          "500 fotos",
+          "32 fotos"
+        ],
+        "explanation": "Resolução: 4 GB = 4.000 MB; 4.000/8 = 500 fotos. O valor correto é 500 fotos. Os demais valores vêm de erros comuns de raciocínio: 50 fotos resulta de quem dividiu gigabytes por megabytes sem converter as unidades; 512 fotos resulta de quem usou 1 GB = 1.024 MB, contrariando o enunciado; 32 fotos resulta de quem multiplicou capacidade e tamanho da foto. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An empty 4 GB USB flash drive is available. What is the maximum number of photos of 8 MB each that can be stored? (Assume 1 GB = 1,000 MB.)",
+          "options": [
+            "512 photos",
+            "50 photos",
+            "500 photos",
+            "32 photos"
+          ],
+          "explanation": "Solution: 4 GB = 4,000 MB; 4,000/8 = 500 photos. The correct value is 500 photos. The other values arise from common reasoning errors: 50 photos results from someone who divided gigabytes by megabytes without converting units; 512 photos results from someone who used 1 GB = 1,024 MB, contrary to the question; 32 photos results from someone who multiplied capacity by photo size. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una memoria USB de 4 GB está vacía. ¿Cuántas fotos de 8 MB cada una pueden almacenarse como máximo? (Considera 1 GB = 1.000 MB.)",
+          "options": [
+            "512 fotos",
+            "50 fotos",
+            "500 fotos",
+            "32 fotos"
+          ],
+          "explanation": "Resolución: 4 GB = 4.000 MB; 4.000/8 = 500 fotos. El valor correcto es 500 fotos. Los demás valores proceden de errores comunes de razonamiento: 50 fotos resulta de quien dividió gigabytes por megabytes sin convertir las unidades; 512 fotos resulta de quien utilizó 1 GB = 1.024 MB, en contra del enunciado; 32 fotos resulta de quien multiplicó la capacidad por el tamaño de la foto. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Distratores divergentes do cálculo descrito: 50 fotos",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": false,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "29a2ab78-2fdb-ee1d-fa2f-df8de89ad46a",
+      "source_hash": "c658a188af72a33ff649f408e5be55a2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "redes",
+      "family": "shortest_path",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em uma rede, os enlaces e seus custos são: A–B (3), A–C (3), B–D (6), C–D (4), D–E (1), B–E (6). Qual é o custo do caminho de menor custo entre A e E?",
+        "options": [
+          "23",
+          "8",
+          "10",
+          "19"
+        ],
+        "explanation": "Resolução: Caminhos A→E: A-B-E = 9; A-B-D-E = 10; A-C-D-E = 8; A-C-D-B-E = 19. Menor = 8. O valor correto é 8. Os demais valores vêm de erros comuns de raciocínio: 10 resulta de quem escolheu sempre o enlace de menor custo a partir do nó atual (estratégia gulosa), sem comparar o caminho completo; 19 resulta de quem informou o custo do caminho mais caro; 23 resulta de quem somou o custo de todos os enlaces. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a network, the links and their costs are: A–B (3), A–C (3), B–D (6), C–D (4), D–E (1), B–E (6). What is the cost of the lowest-cost path between A and E?",
+          "options": [
+            "23",
+            "8",
+            "10",
+            "19"
+          ],
+          "explanation": "Solution: Paths A→E: A-B-E = 9; A-B-D-E = 10; A-C-D-E = 8; A-C-D-B-E = 19. Minimum = 8. The correct value is 8. The other values arise from common reasoning errors: 10 results from someone who always chose the lowest-cost link from the current node (greedy strategy), without comparing the complete path; 19 results from someone who reported the cost of the most expensive path; 23 results from someone who added the cost of all links. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una red, los enlaces y sus costes son: A–B (3), A–C (3), B–D (6), C–D (4), D–E (1), B–E (6). ¿Cuál es el coste del camino de menor coste entre A y E?",
+          "options": [
+            "23",
+            "8",
+            "10",
+            "19"
+          ],
+          "explanation": "Resolución: Caminos A→E: A-B-E = 9; A-B-D-E = 10; A-C-D-E = 8; A-C-D-B-E = 19. Mínimo = 8. El valor correcto es 8. Los demás valores proceden de errores comunes de razonamiento: 10 resulta de quien eligió siempre el enlace de menor coste desde el nodo actual (estrategia voraz), sin comparar el camino completo; 19 resulta de quien indicó el coste del camino más caro; 23 resulta de quien sumó el coste de todos los enlaces. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Estratégia gulosa tem empate e resultado não é unívoco.",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "3f013303-74c1-42f4-004d-3e6cffd4dd8f",
+      "source_hash": "26e6ea8680c3c6e04eab1497f4e32a63",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "redes",
+      "family": "shortest_path",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em uma rede, os enlaces e seus custos são: A–B (5), A–C (7), B–D (9), C–D (6), D–E (4), B–E (9). Qual é o custo do caminho de menor custo entre A e E?",
+        "options": [
+          "18",
+          "14",
+          "31",
+          "40"
+        ],
+        "explanation": "Resolução: Caminhos A→E: A-B-E = 14; A-B-D-E = 18; A-C-D-E = 17; A-C-D-B-E = 31. Menor = 14. O valor correto é 14. Os demais valores vêm de erros comuns de raciocínio: 18 resulta de quem escolheu sempre o enlace de menor custo a partir do nó atual (estratégia gulosa), sem comparar o caminho completo; 31 resulta de quem informou o custo do caminho mais caro; 40 resulta de quem somou o custo de todos os enlaces. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a network, the links and their costs are: A–B (5), A–C (7), B–D (9), C–D (6), D–E (4), B–E (9). What is the cost of the lowest-cost path between A and E?",
+          "options": [
+            "18",
+            "14",
+            "31",
+            "40"
+          ],
+          "explanation": "Solution: Paths A→E: A-B-E = 14; A-B-D-E = 18; A-C-D-E = 17; A-C-D-B-E = 31. Minimum = 14. The correct value is 14. The other values arise from common reasoning errors: 18 results from someone who always chose the lowest-cost link from the current node (greedy strategy), without comparing the complete path; 31 results from someone who reported the cost of the most expensive path; 40 results from someone who added the cost of all links. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una red, los enlaces y sus costes son: A–B (5), A–C (7), B–D (9), C–D (6), D–E (4), B–E (9). ¿Cuál es el coste del camino de menor coste entre A y E?",
+          "options": [
+            "18",
+            "14",
+            "31",
+            "40"
+          ],
+          "explanation": "Resolución: Caminos A→E: A-B-E = 14; A-B-D-E = 18; A-C-D-E = 17; A-C-D-B-E = 31. Mínimo = 14. El valor correcto es 14. Los demás valores proceden de errores comunes de razonamiento: 18 resulta de quien eligió siempre el enlace de menor coste desde el nodo actual (estrategia voraz), sin comparar el camino completo; 31 resulta de quien indicó el coste del camino más caro; 40 resulta de quien sumó el coste de todos los enlaces. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Estratégia gulosa tem empate e resultado não é unívoco.",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "445434cc-687d-f9d5-484f-7faa94b4f192",
+      "source_hash": "2d25aca64b3b34ab5a95464bf901901a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "redes",
+      "family": "shortest_path",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em uma rede, os enlaces e seus custos são: A–B (8), A–C (6), B–D (6), C–D (4), D–E (6), B–E (2). Qual é o custo do caminho de menor custo entre A e E?",
+        "options": [
+          "10",
+          "32",
+          "20",
+          "18"
+        ],
+        "explanation": "Resolução: Caminhos A→E: A-B-E = 10; A-B-D-E = 20; A-C-D-E = 16; A-C-D-B-E = 18. Menor = 10. O valor correto é 10. Os demais valores vêm de erros comuns de raciocínio: 18 resulta de quem escolheu sempre o enlace de menor custo a partir do nó atual (estratégia gulosa), sem comparar o caminho completo; 20 resulta de quem informou o custo do caminho mais caro; 32 resulta de quem somou o custo de todos os enlaces. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a network, the links and their costs are: A–B (8), A–C (6), B–D (6), C–D (4), D–E (6), B–E (2). What is the cost of the lowest-cost path between A and E?",
+          "options": [
+            "10",
+            "32",
+            "20",
+            "18"
+          ],
+          "explanation": "Solution: Paths A→E: A-B-E = 10; A-B-D-E = 20; A-C-D-E = 16; A-C-D-B-E = 18. Minimum = 10. The correct value is 10. The other values arise from common reasoning errors: 18 results from someone who always chose the lowest-cost link from the current node (greedy strategy), without comparing the complete path; 20 results from someone who reported the cost of the most expensive path; 32 results from someone who added the cost of all links. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una red, los enlaces y sus costes son: A–B (8), A–C (6), B–D (6), C–D (4), D–E (6), B–E (2). ¿Cuál es el coste del camino de menor coste entre A y E?",
+          "options": [
+            "10",
+            "32",
+            "20",
+            "18"
+          ],
+          "explanation": "Resolución: Caminos A→E: A-B-E = 10; A-B-D-E = 20; A-C-D-E = 16; A-C-D-B-E = 18. Mínimo = 10. El valor correcto es 10. Los demás valores proceden de errores comunes de razonamiento: 18 resulta de quien eligió siempre el enlace de menor coste desde el nodo actual (estrategia voraz), sin comparar el camino completo; 20 resulta de quien indicó el coste del camino más caro; 32 resulta de quien sumó el coste de todos los enlaces. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Estratégia gulosa tem empate e resultado não é unívoco.",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "6eaf2f72-c19e-4a8d-4c50-c0c67d5eb054",
+      "source_hash": "1e420b23f2e83dbf3e10e3e378ca2cbc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "redes",
+      "family": "shortest_path",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em uma rede, os enlaces e seus custos são: A–B (4), A–C (1), B–D (3), C–D (2), D–E (3), B–E (1). Qual é o custo do caminho de menor custo entre A e E?",
+        "options": [
+          "7",
+          "5",
+          "10",
+          "14"
+        ],
+        "explanation": "Resolução: Caminhos A→E: A-B-E = 5; A-B-D-E = 10; A-C-D-E = 6; A-C-D-B-E = 7. Menor = 5. O valor correto é 5. Os demais valores vêm de erros comuns de raciocínio: 7 resulta de quem escolheu sempre o enlace de menor custo a partir do nó atual (estratégia gulosa), sem comparar o caminho completo; 10 resulta de quem informou o custo do caminho mais caro; 14 resulta de quem somou o custo de todos os enlaces. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a network, the links and their costs are: A–B (4), A–C (1), B–D (3), C–D (2), D–E (3), B–E (1). What is the cost of the lowest-cost path between A and E?",
+          "options": [
+            "7",
+            "5",
+            "10",
+            "14"
+          ],
+          "explanation": "Solution: Paths A→E: A-B-E = 5; A-B-D-E = 10; A-C-D-E = 6; A-C-D-B-E = 7. Minimum = 5. The correct value is 5. The other values arise from common reasoning errors: 7 results from someone who always chose the lowest-cost link from the current node (greedy strategy), without comparing the complete path; 10 results from someone who reported the cost of the most expensive path; 14 results from someone who added the cost of all links. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una red, los enlaces y sus costes son: A–B (4), A–C (1), B–D (3), C–D (2), D–E (3), B–E (1). ¿Cuál es el coste del camino de menor coste entre A y E?",
+          "options": [
+            "7",
+            "5",
+            "10",
+            "14"
+          ],
+          "explanation": "Resolución: Caminos A→E: A-B-E = 5; A-B-D-E = 10; A-C-D-E = 6; A-C-D-B-E = 7. Mínimo = 5. El valor correcto es 5. Los demás valores proceden de errores comunes de razonamiento: 7 resulta de quien eligió siempre el enlace de menor coste desde el nodo actual (estrategia voraz), sin comparar el camino completo; 10 resulta de quien indicó el coste del camino más caro; 14 resulta de quien sumó el coste de todos los enlaces. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Estratégia gulosa tem empate e resultado não é unívoco.",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "8f91e150-6a7f-9570-2697-96c83705ec92",
+      "source_hash": "808376c2911794e85671230ed9c45387",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "redes",
+      "family": "shortest_path",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em uma rede, os enlaces e seus custos são: A–B (2), A–C (8), B–D (3), C–D (9), D–E (6), B–E (3). Qual é o custo do caminho de menor custo entre A e E?",
+        "options": [
+          "5",
+          "31",
+          "23",
+          "11"
+        ],
+        "explanation": "Resolução: Caminhos A→E: A-B-E = 5; A-B-D-E = 11; A-C-D-E = 23; A-C-D-B-E = 23. Menor = 5. O valor correto é 5. Os demais valores vêm de erros comuns de raciocínio: 11 resulta de quem escolheu sempre o enlace de menor custo a partir do nó atual (estratégia gulosa), sem comparar o caminho completo; 23 resulta de quem informou o custo do caminho mais caro; 31 resulta de quem somou o custo de todos os enlaces. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a network, the links and their costs are: A–B (2), A–C (8), B–D (3), C–D (9), D–E (6), B–E (3). What is the cost of the lowest-cost path between A and E?",
+          "options": [
+            "5",
+            "31",
+            "23",
+            "11"
+          ],
+          "explanation": "Solution: Paths A→E: A-B-E = 5; A-B-D-E = 11; A-C-D-E = 23; A-C-D-B-E = 23. Minimum = 5. The correct value is 5. The other values arise from common reasoning errors: 11 results from someone who always chose the lowest-cost link from the current node (greedy strategy), without comparing the complete path; 23 results from someone who reported the cost of the most expensive path; 31 results from someone who added the cost of all links. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una red, los enlaces y sus costes son: A–B (2), A–C (8), B–D (3), C–D (9), D–E (6), B–E (3). ¿Cuál es el coste del camino de menor coste entre A y E?",
+          "options": [
+            "5",
+            "31",
+            "23",
+            "11"
+          ],
+          "explanation": "Resolución: Caminos A→E: A-B-E = 5; A-B-D-E = 11; A-C-D-E = 23; A-C-D-B-E = 23. Mínimo = 5. El valor correcto es 5. Los demás valores proceden de errores comunes de razonamiento: 11 resulta de quien eligió siempre el enlace de menor coste desde el nodo actual (estrategia voraz), sin comparar el camino completo; 23 resulta de quien indicó el coste del camino más caro; 31 resulta de quien sumó el coste de todos los enlaces. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Estratégia gulosa tem empate e resultado não é unívoco.",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "96765c45-2ed7-34ec-b83b-d623e21077a7",
+      "source_hash": "ddea806460e66b9fca60afa26988d2d6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "redes",
+      "family": "shortest_path",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em uma rede, os enlaces e seus custos são: A–B (3), A–C (4), B–D (3), C–D (6), D–E (4), B–E (3). Qual é o custo do caminho de menor custo entre A e E?",
+        "options": [
+          "6",
+          "16",
+          "10",
+          "23"
+        ],
+        "explanation": "Resolução: Caminhos A→E: A-B-E = 6; A-B-D-E = 10; A-C-D-E = 14; A-C-D-B-E = 16. Menor = 6. O valor correto é 6. Os demais valores vêm de erros comuns de raciocínio: 10 resulta de quem escolheu sempre o enlace de menor custo a partir do nó atual (estratégia gulosa), sem comparar o caminho completo; 16 resulta de quem informou o custo do caminho mais caro; 23 resulta de quem somou o custo de todos os enlaces. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a network, the links and their costs are: A–B (3), A–C (4), B–D (3), C–D (6), D–E (4), B–E (3). What is the cost of the lowest-cost path between A and E?",
+          "options": [
+            "6",
+            "16",
+            "10",
+            "23"
+          ],
+          "explanation": "Solution: Paths A→E: A-B-E = 6; A-B-D-E = 10; A-C-D-E = 14; A-C-D-B-E = 16. Minimum = 6. The correct value is 6. The other values arise from common reasoning errors: 10 results from someone who always chose the lowest-cost link from the current node (greedy strategy), without comparing the complete path; 16 results from someone who reported the cost of the most expensive path; 23 results from someone who added the cost of all links. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una red, los enlaces y sus costes son: A–B (3), A–C (4), B–D (3), C–D (6), D–E (4), B–E (3). ¿Cuál es el coste del camino de menor coste entre A y E?",
+          "options": [
+            "6",
+            "16",
+            "10",
+            "23"
+          ],
+          "explanation": "Resolución: Caminos A→E: A-B-E = 6; A-B-D-E = 10; A-C-D-E = 14; A-C-D-B-E = 16. Mínimo = 6. El valor correcto es 6. Los demás valores proceden de errores comunes de razonamiento: 10 resulta de quien eligió siempre el enlace de menor coste desde el nodo actual (estrategia voraz), sin comparar el camino completo; 16 resulta de quien indicó el coste del camino más caro; 23 resulta de quien sumó el coste de todos los enlaces. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Estratégia gulosa tem empate e resultado não é unívoco.",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "9e1aea57-414f-2981-4b61-e7f1d43b7b09",
+      "source_hash": "61b431c26de3291dcba1d82ad7a49f2b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "redes",
+      "family": "shortest_path",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em uma rede, os enlaces e seus custos são: A–B (1), A–C (3), B–D (6), C–D (7), D–E (4), B–E (6). Qual é o custo do caminho de menor custo entre A e E?",
+        "options": [
+          "27",
+          "22",
+          "11",
+          "7"
+        ],
+        "explanation": "Resolução: Caminhos A→E: A-B-E = 7; A-B-D-E = 11; A-C-D-E = 14; A-C-D-B-E = 22. Menor = 7. O valor correto é 7. Os demais valores vêm de erros comuns de raciocínio: 11 resulta de quem escolheu sempre o enlace de menor custo a partir do nó atual (estratégia gulosa), sem comparar o caminho completo; 22 resulta de quem informou o custo do caminho mais caro; 27 resulta de quem somou o custo de todos os enlaces. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a network, the links and their costs are: A–B (1), A–C (3), B–D (6), C–D (7), D–E (4), B–E (6). What is the cost of the lowest-cost path between A and E?",
+          "options": [
+            "27",
+            "22",
+            "11",
+            "7"
+          ],
+          "explanation": "Solution: Paths A→E: A-B-E = 7; A-B-D-E = 11; A-C-D-E = 14; A-C-D-B-E = 22. Minimum = 7. The correct value is 7. The other values arise from common reasoning errors: 11 results from someone who always chose the lowest-cost link from the current node (greedy strategy), without comparing the complete path; 22 results from someone who reported the cost of the most expensive path; 27 results from someone who added the cost of all links. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una red, los enlaces y sus costes son: A–B (1), A–C (3), B–D (6), C–D (7), D–E (4), B–E (6). ¿Cuál es el coste del camino de menor coste entre A y E?",
+          "options": [
+            "27",
+            "22",
+            "11",
+            "7"
+          ],
+          "explanation": "Resolución: Caminos A→E: A-B-E = 7; A-B-D-E = 11; A-C-D-E = 14; A-C-D-B-E = 22. Mínimo = 7. El valor correcto es 7. Los demás valores proceden de errores comunes de razonamiento: 11 resulta de quien eligió siempre el enlace de menor coste desde el nodo actual (estrategia voraz), sin comparar el camino completo; 22 resulta de quien indicó el coste del camino más caro; 27 resulta de quien sumó el coste de todos los enlaces. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Estratégia gulosa tem empate e resultado não é unívoco.",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "a85170cb-f062-7375-5ed4-e4af05971b7e",
+      "source_hash": "43dcc2afbb9c5d1b35c894c0818643f6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "redes",
+      "family": "shortest_path",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em uma rede, os enlaces e seus custos são: A–B (4), A–C (9), B–D (7), C–D (9), D–E (2), B–E (7). Qual é o custo do caminho de menor custo entre A e E?",
+        "options": [
+          "13",
+          "38",
+          "11",
+          "32"
+        ],
+        "explanation": "Resolução: Caminhos A→E: A-B-E = 11; A-B-D-E = 13; A-C-D-E = 20; A-C-D-B-E = 32. Menor = 11. O valor correto é 11. Os demais valores vêm de erros comuns de raciocínio: 13 resulta de quem escolheu sempre o enlace de menor custo a partir do nó atual (estratégia gulosa), sem comparar o caminho completo; 32 resulta de quem informou o custo do caminho mais caro; 38 resulta de quem somou o custo de todos os enlaces. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a network, the links and their costs are: A–B (4), A–C (9), B–D (7), C–D (9), D–E (2), B–E (7). What is the cost of the lowest-cost path between A and E?",
+          "options": [
+            "13",
+            "38",
+            "11",
+            "32"
+          ],
+          "explanation": "Solution: Paths A→E: A-B-E = 11; A-B-D-E = 13; A-C-D-E = 20; A-C-D-B-E = 32. Minimum = 11. The correct value is 11. The other values arise from common reasoning errors: 13 results from someone who always chose the lowest-cost link from the current node (greedy strategy), without comparing the complete path; 32 results from someone who reported the cost of the most expensive path; 38 results from someone who added the cost of all links. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una red, los enlaces y sus costes son: A–B (4), A–C (9), B–D (7), C–D (9), D–E (2), B–E (7). ¿Cuál es el coste del camino de menor coste entre A y E?",
+          "options": [
+            "13",
+            "38",
+            "11",
+            "32"
+          ],
+          "explanation": "Resolución: Caminos A→E: A-B-E = 11; A-B-D-E = 13; A-C-D-E = 20; A-C-D-B-E = 32. Mínimo = 11. El valor correcto es 11. Los demás valores proceden de errores comunes de razonamiento: 13 resulta de quien eligió siempre el enlace de menor coste desde el nodo actual (estrategia voraz), sin comparar el camino completo; 32 resulta de quien indicó el coste del camino más caro; 38 resulta de quien sumó el coste de todos los enlaces. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Estratégia gulosa tem empate e resultado não é unívoco.",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "c13c9f26-1d52-ad26-6a4d-db6df1c602f8",
+      "source_hash": "5b247c171ac081f4f200c1c7bf72d2d2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "redes",
+      "family": "shortest_path",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em uma rede, os enlaces e seus custos são: A–B (8), A–C (9), B–D (4), C–D (7), D–E (6), B–E (4). Qual é o custo do caminho de menor custo entre A e E?",
+        "options": [
+          "12",
+          "18",
+          "38",
+          "24"
+        ],
+        "explanation": "Resolução: Caminhos A→E: A-B-E = 12; A-B-D-E = 18; A-C-D-E = 22; A-C-D-B-E = 24. Menor = 12. O valor correto é 12. Os demais valores vêm de erros comuns de raciocínio: 18 resulta de quem escolheu sempre o enlace de menor custo a partir do nó atual (estratégia gulosa), sem comparar o caminho completo; 24 resulta de quem informou o custo do caminho mais caro; 38 resulta de quem somou o custo de todos os enlaces. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a network, the links and their costs are: A–B (8), A–C (9), B–D (4), C–D (7), D–E (6), B–E (4). What is the cost of the lowest-cost path between A and E?",
+          "options": [
+            "12",
+            "18",
+            "38",
+            "24"
+          ],
+          "explanation": "Solution: Paths A→E: A-B-E = 12; A-B-D-E = 18; A-C-D-E = 22; A-C-D-B-E = 24. Minimum = 12. The correct value is 12. The other values arise from common reasoning errors: 18 results from someone who always chose the lowest-cost link from the current node (greedy strategy), without comparing the complete path; 24 results from someone who reported the cost of the most expensive path; 38 results from someone who added the cost of all links. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una red, los enlaces y sus costes son: A–B (8), A–C (9), B–D (4), C–D (7), D–E (6), B–E (4). ¿Cuál es el coste del camino de menor coste entre A y E?",
+          "options": [
+            "12",
+            "18",
+            "38",
+            "24"
+          ],
+          "explanation": "Resolución: Caminos A→E: A-B-E = 12; A-B-D-E = 18; A-C-D-E = 22; A-C-D-B-E = 24. Mínimo = 12. El valor correcto es 12. Los demás valores proceden de errores comunes de razonamiento: 18 resulta de quien eligió siempre el enlace de menor coste desde el nodo actual (estrategia voraz), sin comparar el camino completo; 24 resulta de quien indicó el coste del camino más caro; 38 resulta de quien sumó el coste de todos los enlaces. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Estratégia gulosa tem empate e resultado não é unívoco.",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "de87912c-b6d2-41cb-2a0a-7b6daee4c8b9",
+      "source_hash": "ed5b544acecb4f346e89e70b66f99025",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "redes",
+      "family": "shortest_path",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em uma rede, os enlaces e seus custos são: A–B (9), A–C (8), B–D (6), C–D (1), D–E (6), B–E (1). Qual é o custo do caminho de menor custo entre A e E?",
+        "options": [
+          "16",
+          "21",
+          "10",
+          "31"
+        ],
+        "explanation": "Resolução: Caminhos A→E: A-B-E = 10; A-B-D-E = 21; A-C-D-E = 15; A-C-D-B-E = 16. Menor = 10. O valor correto é 10. Os demais valores vêm de erros comuns de raciocínio: 16 resulta de quem escolheu sempre o enlace de menor custo a partir do nó atual (estratégia gulosa), sem comparar o caminho completo; 21 resulta de quem informou o custo do caminho mais caro; 31 resulta de quem somou o custo de todos os enlaces. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a network, the links and their costs are: A–B (9), A–C (8), B–D (6), C–D (1), D–E (6), B–E (1). What is the cost of the lowest-cost path between A and E?",
+          "options": [
+            "16",
+            "21",
+            "10",
+            "31"
+          ],
+          "explanation": "Solution: Paths A→E: A-B-E = 10; A-B-D-E = 21; A-C-D-E = 15; A-C-D-B-E = 16. Minimum = 10. The correct value is 10. The other values arise from common reasoning errors: 16 results from someone who always chose the lowest-cost link from the current node (greedy strategy), without comparing the complete path; 21 results from someone who reported the cost of the most expensive path; 31 results from someone who added the cost of all links. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una red, los enlaces y sus costes son: A–B (9), A–C (8), B–D (6), C–D (1), D–E (6), B–E (1). ¿Cuál es el coste del camino de menor coste entre A y E?",
+          "options": [
+            "16",
+            "21",
+            "10",
+            "31"
+          ],
+          "explanation": "Resolución: Caminos A→E: A-B-E = 10; A-B-D-E = 21; A-C-D-E = 15; A-C-D-B-E = 16. Mínimo = 10. El valor correcto es 10. Los demás valores proceden de errores comunes de razonamiento: 16 resulta de quien eligió siempre el enlace de menor coste desde el nodo actual (estrategia voraz), sin comparar el camino completo; 21 resulta de quien indicó el coste del camino más caro; 31 resulta de quien sumó el coste de todos los enlaces. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Estratégia gulosa tem empate e resultado não é unívoco.",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "34f3318f-ae4e-41da-0985-b9bbf7c3b6e4",
+      "source_hash": "7c4e6073e9fa0348bf608df20e0060e9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "sistemas_operacionais",
+      "family": "round_robin",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Três processos chegam juntos ao tempo 0, na ordem P1, P2, P3, com tempos de CPU de 6, 8 e 4 ms. O escalonador Round Robin usa quantum de 2 ms. Em que instante, em ms, o processo P1 termina?",
+        "options": [
+          "6",
+          "18",
+          "8",
+          "14"
+        ],
+        "explanation": "Resolução: Simulando o rodízio com quantum 2: P1 termina em 14 ms. O valor correto é 14. Os demais valores vêm de erros comuns de raciocínio: 6 resulta de quem informou apenas o tempo de CPU de P1, ignorando a espera pelos outros; 18 resulta de quem informou o tempo total de todos os processos; 8 resulta de quem informou o tempo de espera, não o instante de término. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Three processes arrive together at time 0, in the order P1, P2, P3, with CPU times of 6, 8 and 4 ms. The Round Robin scheduler uses a quantum of 2 ms. At what time, in ms, does process P1 finish?",
+          "options": [
+            "6",
+            "18",
+            "8",
+            "14"
+          ],
+          "explanation": "Solution: Simulating the rotation with quantum 2: P1 finishes at 14 ms. The correct value is 14. The other values arise from common reasoning errors: 6 results from someone who reported only P1's CPU time, ignoring the wait for the other processes; 18 results from someone who reported the total time for all processes; 8 results from someone who reported the waiting time, not the completion time. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Tres procesos llegan juntos en el instante 0, en el orden P1, P2, P3, con tiempos de CPU de 6, 8 y 4 ms. El planificador Round Robin utiliza un cuanto de 2 ms. ¿En qué instante, en ms, termina el proceso P1?",
+          "options": [
+            "6",
+            "18",
+            "8",
+            "14"
+          ],
+          "explanation": "Resolución: Simulando la rotación con un cuanto de 2: P1 termina a los 14 ms. El valor correcto es 14. Los demás valores proceden de errores comunes de razonamiento: 6 resulta de quien indicó únicamente el tiempo de CPU de P1, ignorando la espera por los otros procesos; 18 resulta de quien indicó el tiempo total de todos los procesos; 8 resulta de quien indicó el tiempo de espera, no el instante de finalización. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "3cd200a9-8b6d-421d-984a-fb081e1110b4",
+      "source_hash": "89842ec5543f02e34219f2b59b2fa109",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "sistemas_operacionais",
+      "family": "round_robin",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Três processos chegam juntos ao tempo 0, na ordem P1, P2, P3, com tempos de CPU de 5, 7 e 5 ms. O escalonador Round Robin usa quantum de 4 ms. Em que instante, em ms, o processo P1 termina?",
+        "options": [
+          "13",
+          "17",
+          "8",
+          "5"
+        ],
+        "explanation": "Resolução: Simulando o rodízio com quantum 4: P1 termina em 13 ms. O valor correto é 13. Os demais valores vêm de erros comuns de raciocínio: 5 resulta de quem informou apenas o tempo de CPU de P1, ignorando a espera pelos outros; 17 resulta de quem informou o tempo total de todos os processos; 8 resulta de quem informou o tempo de espera, não o instante de término. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Three processes arrive together at time 0, in the order P1, P2, P3, with CPU times of 5, 7 and 5 ms. The Round Robin scheduler uses a quantum of 4 ms. At what time, in ms, does process P1 finish?",
+          "options": [
+            "13",
+            "17",
+            "8",
+            "5"
+          ],
+          "explanation": "Solution: Simulating the rotation with quantum 4: P1 finishes at 13 ms. The correct value is 13. The other values arise from common reasoning errors: 5 results from someone who reported only P1's CPU time, ignoring the wait for the other processes; 17 results from someone who reported the total time for all processes; 8 results from someone who reported the waiting time, not the completion time. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Tres procesos llegan juntos en el instante 0, en el orden P1, P2, P3, con tiempos de CPU de 5, 7 y 5 ms. El planificador Round Robin utiliza un cuanto de 4 ms. ¿En qué instante, en ms, termina el proceso P1?",
+          "options": [
+            "13",
+            "17",
+            "8",
+            "5"
+          ],
+          "explanation": "Resolución: Simulando la rotación con un cuanto de 4: P1 termina a los 13 ms. El valor correcto es 13. Los demás valores proceden de errores comunes de razonamiento: 5 resulta de quien indicó únicamente el tiempo de CPU de P1, ignorando la espera por los otros procesos; 17 resulta de quien indicó el tiempo total de todos los procesos; 8 resulta de quien indicó el tiempo de espera, no el instante de finalización. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "72d03e0f-9c66-7a9b-4b77-640ba9d597ec",
+      "source_hash": "e714c5d08a3015cfbbdbf28017c94479",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "sistemas_operacionais",
+      "family": "round_robin",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Três processos chegam juntos ao tempo 0, na ordem P1, P2, P3, com tempos de CPU de 8, 9 e 8 ms. O escalonador Round Robin usa quantum de 3 ms. Em que instante, em ms, o processo P1 termina?",
+        "options": [
+          "12",
+          "25",
+          "8",
+          "20"
+        ],
+        "explanation": "Resolução: Simulando o rodízio com quantum 3: P1 termina em 20 ms. O valor correto é 20. Os demais valores vêm de erros comuns de raciocínio: 8 resulta de quem informou apenas o tempo de CPU de P1, ignorando a espera pelos outros; 25 resulta de quem informou o tempo total de todos os processos; 12 resulta de quem informou o tempo de espera, não o instante de término. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Three processes arrive together at time 0, in the order P1, P2, P3, with CPU times of 8, 9 and 8 ms. The Round Robin scheduler uses a quantum of 3 ms. At what time, in ms, does process P1 finish?",
+          "options": [
+            "12",
+            "25",
+            "8",
+            "20"
+          ],
+          "explanation": "Solution: Simulating the rotation with quantum 3: P1 finishes at 20 ms. The correct value is 20. The other values arise from common reasoning errors: 8 results from someone who reported only P1's CPU time, ignoring the wait for the other processes; 25 results from someone who reported the total time for all processes; 12 results from someone who reported the waiting time, not the completion time. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Tres procesos llegan juntos en el instante 0, en el orden P1, P2, P3, con tiempos de CPU de 8, 9 y 8 ms. El planificador Round Robin utiliza un cuanto de 3 ms. ¿En qué instante, en ms, termina el proceso P1?",
+          "options": [
+            "12",
+            "25",
+            "8",
+            "20"
+          ],
+          "explanation": "Resolución: Simulando la rotación con un cuanto de 3: P1 termina a los 20 ms. El valor correcto es 20. Los demás valores proceden de errores comunes de razonamiento: 8 resulta de quien indicó únicamente el tiempo de CPU de P1, ignorando la espera por los otros procesos; 25 resulta de quien indicó el tiempo total de todos los procesos; 12 resulta de quien indicó el tiempo de espera, no el instante de finalización. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    }
+  ]
+}
