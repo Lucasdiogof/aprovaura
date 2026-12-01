@@ -65,7 +65,7 @@ export async function sendMail(to: string, m: { subject: string; text: string })
 export const RPC_ERRORS: Record<string, [string, number]> = {
   P0072: ['not_applicable', 409], P0053: ['not_applicable', 409], P0073: ['invalid_email', 400],
   P0074: ['too_many', 429], P0075: ['invalid', 404], P0076: ['already_used', 409], P0077: ['expired', 410],
-  P0078: ['declaration_required', 400], P0079: ['invalid', 400],
+  P0078: ['declaration_required', 400], P0079: ['invalid', 400], 23505: ['too_many', 429],
 };
 export const mapRpcError = (code?: string, msg?: string): [string, number] =>
   code === 'P0073' && /differ/.test(msg ?? '') ? ['same_email', 400] : RPC_ERRORS[code ?? ''] ?? ['server_error', 500];

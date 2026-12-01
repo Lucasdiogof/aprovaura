@@ -13,7 +13,7 @@ Branch de integração `feat/1.3.1` (merge de `feat/1.3.1-menores`, `-ia` e `-lo
 
 **IA de redação** (`20270102000100`): `_essay_ai_age_info(uid)` (mesma assinatura) deixou de ser stub e lê `user_birth`, `age_policy` e `guardian_grants`. Política: data conhecida = menor se < 18, autorizado se escopo `use` concedido OU idade >= `use_guardian_below` (16); sem data mas com faixa declarada = faixa de menor bloqueia, `adult` libera; sem nenhum dado = idade DESCONHECIDA, permitida (conta antiga) EXCETO se a política de corte (`unknown_blocked_since`) barraria a conta por falta de data (fail-closed). A IA continua `enabled=false`.
 
-**Migrations a aplicar, em ordem** (todas depois de `20261231000500`): `20270101000100_menores_cadastro_assistido`, `20270101000200_guardian_unify`, `20270102000100_essay_ai_minors_gate_and_reports`. Rollbacks em `supabase/rollbacks/` (parciais; a de `-0100` pede reaplicar `app_pre_request` de `20261230000102`).
+**Migrations a aplicar, em ordem** (todas depois de `20261231000500`): `20270101000100_menores_cadastro_assistido`, `20270101000200_guardian_unify`, `20270102000100_essay_ai_minors_gate_and_reports`. Rollbacks COMPLETOS em `supabase/rollbacks/` (testados em container). Revisão, mudanças e contratos do backend: `BACKEND_1_3_1.md`.
 
 **Resultados da integração:** `flutter analyze` 41 infos (as mesmas da main, 0 erro/aviso novo); `flutter test` 1270 passaram; SQL (`run_all_tests.py`, container próprio, todos os arquivos) passam, inclusive `test_flags_commercial.sql` (51 asserções; a falha "compra Google ativa" relatada pelas branches era de base antiga), `test_study_sharing.sql` (46, inalterado), `test_menores.sql` (57), `test_guardian_consent.sql` (reescrito para a unificação, 19), `test_essay_ai_minors_reports.sql` (27); `deno test supabase/functions/_shared` 76 ok e `deno check` de `guardian-authorization` e `evaluate-essay` ok.
 
@@ -72,7 +72,7 @@ Branch de integração `feat/1.3.1` (merge de `feat/1.3.1-menores`, `-ia` e `-lo
 - Play Age Signals (obrigatório no Brasil a partir de jan/2027 segundo a pesquisa) e Apple Declared Age Range **não foram integrados**; ficam como camada futura.
 - COPPA (se houver distribuição nos EUA): e-mail plus não cobre divulgação a terceiros (professor). Sem método gratuito; recomendação: bloquear compartilhamento de menores de 13 fora do Brasil. Países de distribuição não estão documentados [NÃO CONFIRMADO].
 - O cartão "Acompanhamento pelo professor" (Minha conta) é a UI de compartilhamento do aluno; para menor ele abre o pedido ao responsável.
-- Rollback SQL é parcial (reaplicar manualmente as funções substituídas das migrations anteriores citadas no arquivo). Não há agendador que apague e-mails vencidos além da limpeza oportunista a cada novo pedido.
+- Rollback SQL completo e testado (ver `BACKEND_1_3_1.md`). Não há agendador que apague e-mails vencidos além da limpeza oportunista a cada novo pedido.
 - Se o menor tiver data errada de propósito (adulta), nada impede: é autodeclaração.
 
 ## Depende do dono / parecer jurídico

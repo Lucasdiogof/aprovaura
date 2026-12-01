@@ -40,15 +40,19 @@ comment on table guardian_consent_requests is 'LEGADO (20261231000200): somente 
 -- 3. Cartão do aluno e autorização do adulto sobre o modelo único ----------------------------------------------------
 create or replace function authorize_adult_sharing(p_version text default 'self-v1') returns void
 language plpgsql security definer set search_path = public, pg_temp as $$
+declare v_birth date;
 begin
   if auth.uid() is null then raise exception 'not authenticated' using errcode = '28000'; end if;
-  if coalesce((select age_band from user_age_declarations where user_id = auth.uid()), '') <> 'adult' then
+  select birth_date into v_birth from user_birth where user_id = auth.uid();
+  -- Data de nascimento conhecida prevalece sobre a faixa declarada (a faixa fica velha quando a pessoa faz 18 anos).
+  if v_birth is not null then
+    if _age_years(v_birth) < (select share_guardian_below from age_policy) then
+      raise exception 'minors need guardian authorization' using errcode = 'P0053';
+    end if;
+    insert into user_age_declarations (user_id, age_band) values (auth.uid(), 'adult')
+    on conflict (user_id) do update set age_band = 'adult', declared_at = now() where user_age_declarations.age_band <> 'adult';
+  elsif coalesce((select age_band from user_age_declarations where user_id = auth.uid()), '') <> 'adult' then
     raise exception 'adult declaration required; minors need guardian authorization' using errcode = 'P0053';
-  end if;
-  -- Data de nascimento conhecida de menor prevalece sobre a declaração de faixa.
-  if exists (select 1 from user_birth where user_id = auth.uid()
-              and _age_years(birth_date) < (select share_guardian_below from age_policy)) then
-    raise exception 'minors need guardian authorization' using errcode = 'P0053';
   end if;
   insert into study_sharing_eligibility (user_id, status, method, verified_at, note)
   values (auth.uid(), 'verified', 'self_declared_adult', now(), 'adult self authorization')

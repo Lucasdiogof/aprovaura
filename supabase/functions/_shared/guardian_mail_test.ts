@@ -14,5 +14,6 @@ Deno.test('idioma desconhecido cai em pt; e-mail contém link e validade', () =>
 Deno.test('erros do RPC viram códigos estáveis', () => {
   assertEquals(mapRpcError('P0076'), ['already_used', 409]);
   assertEquals(mapRpcError('P0073', 'guardian email must differ'), ['same_email', 400]);
+  assertEquals(mapRpcError('23505'), ['too_many', 429]); // pedido pendente concorrente (índice único)
   assertEquals(mapRpcError('XX'), ['server_error', 500]);
 });

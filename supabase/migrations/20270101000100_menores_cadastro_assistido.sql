@@ -11,13 +11,16 @@
 --    informar a data fica em 'age_required'. Nenhuma exclusão automática de contas.
 --  * o token do responsável só existe no e-mail (aqui só o hash); quem chama as funções guardian_* é a Edge Function
 --    `guardian-authorization` (service role). Autorização é de uso único; revogar/excluir pelo mesmo link segue válido.
--- Rollback: supabase/rollbacks/20270101000100_menores_cadastro_assistido.down.sql
+--  * os limiares 16 (uso), 18 (compartilhamento) e 18 (IA) são PROVISÓRIOS e configuráveis em age_policy (admin_set_age_policy);
+--    não são apresentados como exigência legal universal.
+-- Rollback: supabase/rollbacks/20270101000100_menores_cadastro_assistido.down.sql (restaura as funções anteriores)
 
 -- 1. Política (singleton) e dados -----------------------------------------------------------------------------------
 create table if not exists age_policy (
   id boolean primary key default true check (id),
   use_guardian_below integer not null default 16 check (use_guardian_below between 0 and 18),
   share_guardian_below integer not null default 18 check (share_guardian_below between 0 and 18),
+  ai_guardian_below integer not null default 18 check (ai_guardian_below between 0 and 18),   -- IA de redação (provedor externo)
   unknown_blocked_since timestamptz,                       -- null = ninguém é barrado por falta de data (transição)
   guardian_text_version text not null default 'g1',
   request_ttl_days integer not null default 7 check (request_ttl_days between 1 and 30),
@@ -47,12 +50,25 @@ create table if not exists guardian_requests (
 );
 create index if not exists guardian_requests_user_idx on guardian_requests (user_id, created_at desc);
 create index if not exists guardian_requests_email_idx on guardian_requests (email_hash, created_at desc);
+-- Um único pedido pendente por conta (serializa pedidos/reenvios concorrentes; o 2º cai em 23505 e a função o trata).
+create unique index if not exists guardian_requests_one_pending on guardian_requests (user_id) where status = 'pending';
 
--- Histórico de autorizações (último registro por escopo vale). Escopos: use (usar o app) | share (dados com professor).
+-- Proteção contra abuso (gratuita, sem serviço externo): contador por janela. Guarda SÓ hashes/ids opacos (IP já vem com
+-- HMAC do Edge, token = sha256, conta = uuid) e kind; nenhum dado novo da pessoa. Linhas com mais de 2 dias são descartadas.
+create table if not exists guardian_rate_events (
+  id bigint generated always as identity primary key,
+  kind text not null,
+  key_hash text not null,
+  at timestamptz not null default now()
+);
+create index if not exists guardian_rate_events_idx on guardian_rate_events (kind, key_hash, at desc);
+
+-- Histórico de autorizações (último registro por escopo vale). Escopos: use (usar o app) | share (dados com professor) | ai (enviar a
+-- redação a provedor externo de IA).
 create table if not exists guardian_grants (
   id bigint generated always as identity primary key,
   user_id uuid not null references auth.users (id) on delete cascade,
-  scope text not null check (scope in ('use', 'share')),
+  scope text not null check (scope in ('use', 'share', 'ai')),
   granted boolean not null,
   request_id uuid,
   text_version text not null,
@@ -78,7 +94,7 @@ drop trigger if exists study_sharing_consents_immutable on study_sharing_consent
 create trigger study_sharing_consents_immutable before update or delete on study_sharing_consents
   for each row execute function _sharing_consents_guard();
 
-select app_lock_tables(array['age_policy', 'user_birth', 'guardian_requests', 'guardian_grants']);
+select app_lock_tables(array['age_policy', 'user_birth', 'guardian_requests', 'guardian_grants', 'guardian_rate_events']);
 
 -- 2. Cálculos de idade ----------------------------------------------------------------------------------------------
 create or replace function _age_years(p_birth date) returns integer language sql stable set search_path = public, pg_temp as $$
@@ -182,6 +198,8 @@ begin
     'use_granted', _guardian_scope_ok(v_uid, 'use'),
     'needs_share', v_age is not null and v_age < v_pol.share_guardian_below,
     'share_granted', _guardian_scope_ok(v_uid, 'share'),
+    'needs_ai', v_age is not null and v_age < v_pol.ai_guardian_below,
+    'ai_granted', _guardian_scope_ok(v_uid, 'ai'),
     'blocked', _age_blocked(v_uid),
     'request', case when r.id is null then null else jsonb_build_object(
       'status', case when r.status = 'pending' and r.expires_at < now() then 'expired' else r.status end,
@@ -189,25 +207,71 @@ begin
 end $$;
 
 -- 4. Funções da Edge Function (service role) ------------------------------------------------------------------------
+-- Token: 64 hex (256 bits). Qualquer outro formato é inválido sem nem consultar o banco (entrada validada na borda de confiança).
+create or replace function _guardian_hash(p_token text) returns text
+language sql immutable set search_path = public, extensions, pg_temp as $$
+  select case when p_token ~ '^[0-9a-f]{64}$' then encode(digest(p_token, 'sha256'), 'hex') end;
+$$;
+
+-- true = dentro do limite (e registra o evento); false = estourou (não registra: o bloqueio não se prolonga sozinho).
+-- Serializado por chave para que rajadas concorrentes não passem do teto.
+create or replace function _guardian_rate_hit(p_kind text, p_key text, p_limit integer, p_window interval) returns boolean
+language plpgsql security definer set search_path = public, pg_temp as $$
+declare v_n integer;
+begin
+  if p_key is null then return true; end if;
+  perform pg_advisory_xact_lock(hashtextextended('grate:' || p_kind || ':' || p_key, 0));
+  select count(*) into v_n from guardian_rate_events where kind = p_kind and key_hash = p_key and at > now() - p_window;
+  if v_n >= p_limit then return false; end if;
+  insert into guardian_rate_events (kind, key_hash) values (p_kind, p_key);
+  if random() < 0.02 then delete from guardian_rate_events where at < now() - interval '2 days'; end if;
+  return true;
+end $$;
+
+-- Rota PÚBLICA do token (status/decide/set_scope/delete). Chamada pela Edge ANTES de qualquer ação. Devolve 'ok' | 'limited'.
+--   * por IP (hash com HMAC no Edge): 120 chamadas / 10 min;  * por token: 60 / 10 min;
+--   * por IP: 10 tentativas com token inexistente / 15 min (varredura) — depois disso tudo daquele IP é 'limited'.
+-- Resposta idêntica para token inexistente e existente (a Edge só devolve 429 quando limitado). Sem dado novo guardado.
+create or replace function guardian_public_check(p_ip_hash text, p_token text) returns text
+language plpgsql security definer set search_path = public, extensions, pg_temp as $$
+declare v_ip text := case when p_ip_hash ~ '^[0-9a-f]{16,64}$' then p_ip_hash else 'noip' end; v_h text := _guardian_hash(p_token);
+begin
+  if (select count(*) from guardian_rate_events where kind = 'pub_miss' and key_hash = v_ip and at > now() - interval '15 minutes') >= 10 then
+    return 'limited';
+  end if;
+  if not _guardian_rate_hit('pub_ip', v_ip, case when v_ip = 'noip' then 600 else 120 end, interval '10 minutes') then return 'limited'; end if;
+  if v_h is null or not exists (select 1 from guardian_requests where token_hash = v_h) then
+    insert into guardian_rate_events (kind, key_hash) values ('pub_miss', v_ip);
+    return 'ok';
+  end if;
+  if not _guardian_rate_hit('pub_tok', v_h, 60, interval '10 minutes') then return 'limited'; end if;
+  return 'ok';
+end $$;
+
 create or replace function guardian_create_request(p_user uuid, p_email text, p_want_share boolean, p_ip_hash text default null)
 returns text language plpgsql security definer set search_path = public, extensions, pg_temp as $$
 declare v_pol age_policy%rowtype; v_birth date; v_email text := lower(btrim(coalesce(p_email, ''))); v_token text; v_h text; v_own text;
+        v_ip text := case when p_ip_hash ~ '^[0-9a-f]{16,64}$' then p_ip_hash end;
 begin
   select * into v_pol from age_policy;
   select birth_date into v_birth from user_birth where user_id = p_user;
   if v_birth is null then raise exception 'birth date required' using errcode = 'P0053'; end if;
-  if _age_years(v_birth) >= greatest(v_pol.use_guardian_below, v_pol.share_guardian_below) then
+  if _age_years(v_birth) >= greatest(v_pol.use_guardian_below, v_pol.share_guardian_below, v_pol.ai_guardian_below) then
     raise exception 'guardian not applicable' using errcode = 'P0072';
   end if;
-  if v_email !~ '^[^@\s]+@[^@\s]+\.[^@\s]+$' or length(v_email) > 254 then
+  if v_email !~ '^[^@\s]{1,64}@[^@\s]+\.[^@\s]+$' or length(v_email) > 254 then
     raise exception 'invalid guardian email' using errcode = 'P0073';
   end if;
   select lower(email) into v_own from auth.users where id = p_user;
   if v_own = v_email then raise exception 'guardian email must differ' using errcode = 'P0073'; end if;
   v_h := encode(digest(v_email, 'sha256'), 'hex');
+  -- Pedidos/reenvios concorrentes da mesma conta se serializam aqui (o 2º enxerga o 1º e cai no limite de 5 min).
+  perform pg_advisory_xact_lock(hashtextextended('guardian:' || p_user::text, 0));
+  -- Limites: reenvio (1 a cada 5 min por conta), 5/24h por conta, 5/24h por DESTINO (e-mail), 20/24h por IP.
   if exists (select 1 from guardian_requests where user_id = p_user and created_at > now() - interval '5 minutes')
      or (select count(*) from guardian_requests where user_id = p_user and created_at > now() - interval '24 hours') >= 5
-     or (select count(*) from guardian_requests where email_hash = v_h and created_at > now() - interval '24 hours') >= 10 then
+     or (select count(*) from guardian_requests where email_hash = v_h and created_at > now() - interval '24 hours') >= 5
+     or not _guardian_rate_hit('req_ip', v_ip, 20, interval '24 hours') then
     raise exception 'too many requests' using errcode = 'P0074';
   end if;
   -- Minimização: pedidos vencidos perdem o e-mail do responsável.
@@ -216,13 +280,14 @@ begin
   v_token := encode(gen_random_bytes(32), 'hex');
   insert into guardian_requests (user_id, token_hash, guardian_email, email_hash, want_share, expires_at, text_version, ip_hash)
   values (p_user, encode(digest(v_token, 'sha256'), 'hex'), v_email, v_h, coalesce(p_want_share, false),
-          now() + make_interval(days => v_pol.request_ttl_days), v_pol.guardian_text_version, p_ip_hash);
+          now() + make_interval(days => v_pol.request_ttl_days), v_pol.guardian_text_version, v_ip);
+  perform audit_event('guardian.request', 'user', p_user::text, null, jsonb_build_object('want_share', coalesce(p_want_share, false)), null);
   return v_token;
 end $$;
 
 create or replace function _guardian_req(p_token text) returns guardian_requests
 language sql stable security definer set search_path = public, extensions, pg_temp as $$
-  select * from guardian_requests where token_hash = encode(digest(coalesce(p_token, ''), 'sha256'), 'hex');
+  select * from guardian_requests where token_hash = _guardian_hash(p_token);
 $$;
 
 create or replace function guardian_status(p_token text) returns jsonb
@@ -239,49 +304,72 @@ begin
   select regexp_replace(email, '^(.).*(@.).*(\..+)$', '\1***\2***\3') into v_mail from auth.users where id = r.user_id;
   return jsonb_build_object('state', v_state, 'child_name', v_name, 'child_email_masked', v_mail,
     'needs_use', v_age < v_pol.use_guardian_below, 'needs_share', v_age < v_pol.share_guardian_below,
+    'needs_ai', v_age < v_pol.ai_guardian_below,
     'want_share', r.want_share, 'use_granted', _guardian_scope_ok(r.user_id, 'use'),
-    'share_granted', _guardian_scope_ok(r.user_id, 'share'),
+    'share_granted', _guardian_scope_ok(r.user_id, 'share'), 'ai_granted', _guardian_scope_ok(r.user_id, 'ai'),
     'text_version', r.text_version, 'expires_at', r.expires_at);
 end $$;
 
--- Primeira autorização: uso único (pending -> granted). p_declared = o responsável declarou ser maior de 18 e responsável.
-create or replace function guardian_decide(p_token text, p_use boolean, p_share boolean, p_declared boolean, p_ip_hash text default null)
+-- Primeira autorização: uso único (pending -> granted), serializada por linha (duplo clique/concorrência = 1 só efeito).
+-- p_declared = o responsável declarou ser maior de 18 e responsável. p_ai = autoriza enviar a redação a provedor externo de IA.
+create or replace function guardian_decide(p_token text, p_use boolean, p_share boolean, p_declared boolean,
+                                           p_ip_hash text default null, p_ai boolean default false)
 returns jsonb language plpgsql security definer set search_path = public, extensions, pg_temp as $$
 declare r guardian_requests%rowtype; v_pol age_policy%rowtype; v_age integer;
+        v_ip text := case when p_ip_hash ~ '^[0-9a-f]{16,64}$' then p_ip_hash end;
 begin
-  r := _guardian_req(p_token);
+  select * into r from guardian_requests where token_hash = _guardian_hash(p_token) for update;
   if r.id is null then raise exception 'invalid token' using errcode = 'P0075'; end if;
   if r.status <> 'pending' then raise exception 'token already used' using errcode = 'P0076'; end if;
   if r.expires_at < now() then raise exception 'token expired' using errcode = 'P0077'; end if;
   if p_declared is not true then raise exception 'declaration required' using errcode = 'P0078'; end if;
   select * into v_pol from age_policy;
   select _age_years(birth_date) into v_age from user_birth where user_id = r.user_id;
+  if v_age >= greatest(v_pol.use_guardian_below, v_pol.share_guardian_below, v_pol.ai_guardian_below) then
+    raise exception 'guardian not applicable' using errcode = 'P0072';   -- a pessoa já passou dos limiares desde o pedido
+  end if;
   if v_age < v_pol.use_guardian_below and p_use is not true then
     raise exception 'use authorization required' using errcode = 'P0078';
   end if;
-  update guardian_requests set status = 'granted', granted_at = now(), ip_hash = coalesce(p_ip_hash, ip_hash) where id = r.id;
+  update guardian_requests set status = 'granted', granted_at = now(), ip_hash = coalesce(v_ip, ip_hash) where id = r.id;
   if p_use is true then
     insert into guardian_grants (user_id, scope, granted, request_id, text_version, ip_hash)
-    values (r.user_id, 'use', true, r.id, r.text_version, p_ip_hash);
+    values (r.user_id, 'use', true, r.id, r.text_version, v_ip);
   end if;
   if p_share is true then
     insert into guardian_grants (user_id, scope, granted, request_id, text_version, ip_hash)
-    values (r.user_id, 'share', true, r.id, r.text_version, p_ip_hash);
+    values (r.user_id, 'share', true, r.id, r.text_version, v_ip);
   end if;
+  if p_ai is true then
+    insert into guardian_grants (user_id, scope, granted, request_id, text_version, ip_hash)
+    values (r.user_id, 'ai', true, r.id, r.text_version, v_ip);
+  end if;
+  perform audit_event('guardian.decide', 'user', r.user_id::text, null,
+    jsonb_build_object('use', p_use is true, 'share', p_share is true, 'ai', p_ai is true, 'request', r.id), null);
   begin perform maybe_grant_trial(r.user_id); exception when others then null; end;
   return guardian_status(p_token);
 end $$;
 
--- Depois da primeira autorização: concede/revoga cada escopo individualmente (mesmo link).
+-- Depois da primeira autorização: concede/revoga cada escopo individualmente (mesmo link). Revogar vale sempre; conceder, só se
+-- a pessoa ainda estiver abaixo do limiar do escopo. Serializada por linha.
 create or replace function guardian_set_scope(p_token text, p_scope text, p_granted boolean, p_ip_hash text default null)
 returns jsonb language plpgsql security definer set search_path = public, extensions, pg_temp as $$
-declare r guardian_requests%rowtype;
+declare r guardian_requests%rowtype; v_pol age_policy%rowtype; v_age integer; v_lim integer;
+        v_ip text := case when p_ip_hash ~ '^[0-9a-f]{16,64}$' then p_ip_hash end;
 begin
-  r := _guardian_req(p_token);
+  select * into r from guardian_requests where token_hash = _guardian_hash(p_token) for update;
   if r.id is null or r.status <> 'granted' then raise exception 'invalid token' using errcode = 'P0075'; end if;
-  if p_scope not in ('use', 'share') then raise exception 'invalid scope' using errcode = 'P0079'; end if;
+  if p_scope is null or p_scope not in ('use', 'share', 'ai') then raise exception 'invalid scope' using errcode = 'P0079'; end if;
+  if p_granted is true then
+    select * into v_pol from age_policy;
+    select _age_years(birth_date) into v_age from user_birth where user_id = r.user_id;
+    v_lim := case p_scope when 'use' then v_pol.use_guardian_below when 'share' then v_pol.share_guardian_below else v_pol.ai_guardian_below end;
+    if v_age >= v_lim then raise exception 'guardian not applicable' using errcode = 'P0072'; end if;
+  end if;
   insert into guardian_grants (user_id, scope, granted, request_id, text_version, ip_hash)
-  values (r.user_id, p_scope, coalesce(p_granted, false), r.id, r.text_version, p_ip_hash);
+  values (r.user_id, p_scope, coalesce(p_granted, false), r.id, r.text_version, v_ip);
+  perform audit_event('guardian.scope', 'user', r.user_id::text, null,
+    jsonb_build_object('scope', p_scope, 'granted', p_granted is true, 'request', r.id), null);
   if p_scope = 'share' and not coalesce(p_granted, false) and coalesce((select granted from study_sharing_consents
        where user_id = r.user_id order by id desc limit 1), false) then
     insert into study_sharing_consents (user_id, granted, consent_version, declared_minor, guardian_consent, source)
@@ -313,15 +401,14 @@ end $$;
 
 create or replace function guardian_email_for(p_token text) returns text
 language sql stable security definer set search_path = public, extensions, pg_temp as $$
-  select guardian_email from guardian_requests where token_hash = encode(digest(coalesce(p_token, ''), 'sha256'), 'hex')
-   and status in ('pending', 'granted');
+  select guardian_email from guardian_requests where token_hash = _guardian_hash(p_token) and status in ('pending', 'granted');
 $$;
 
 -- Cancela um pedido que não pôde ser enviado (e-mail não saiu).
 create or replace function guardian_cancel_request(p_token text) returns void
 language sql security definer set search_path = public, extensions, pg_temp as $$
   update guardian_requests set status = 'superseded', guardian_email = null
-   where token_hash = encode(digest(coalesce(p_token, ''), 'sha256'), 'hex') and status = 'pending';
+   where token_hash = _guardian_hash(p_token) and status = 'pending';
 $$;
 
 -- 5. Administração: política e ativação -----------------------------------------------------------------------------
@@ -334,6 +421,7 @@ begin
   update age_policy set
     use_guardian_below = coalesce((p_patch->>'use_guardian_below')::integer, use_guardian_below),
     share_guardian_below = coalesce((p_patch->>'share_guardian_below')::integer, share_guardian_below),
+    ai_guardian_below = coalesce((p_patch->>'ai_guardian_below')::integer, ai_guardian_below),
     unknown_blocked_since = case when p_patch ? 'unknown_blocked_since'
       then nullif(p_patch->>'unknown_blocked_since', '')::timestamptz else unknown_blocked_since end,
     guardian_text_version = coalesce(p_patch->>'guardian_text_version', guardian_text_version),
@@ -347,16 +435,23 @@ create or replace function set_study_sharing(
   p_granted boolean, p_version text, p_declared_minor boolean default false,
   p_guardian_consent boolean default false
 ) returns void language plpgsql security definer set search_path = public, pg_temp as $$
+declare v_birth date; v_band text; v_minor boolean; v_guardian boolean;
 begin
   if auth.uid() is null then raise exception 'not authenticated' using errcode = '28000'; end if;
   if p_granted and not _share_eligible(auth.uid()) then
     raise exception 'sharing requires verified eligibility' using errcode = 'P0051';
   end if;
+  select birth_date into v_birth from user_birth where user_id = auth.uid();
+  select age_band into v_band from user_age_declarations where user_id = auth.uid();
   -- Parâmetros de menor/responsável vindos do cliente NÃO valem: a elegibilidade é a registrada no servidor.
+  -- Menor = faixa de menor E (sem data ou ainda abaixo do limiar de compartilhamento): a faixa fica velha quando a pessoa faz 18.
+  v_minor := coalesce(v_band <> 'adult', false)
+             and not (v_birth is not null and _age_years(v_birth) >= (select share_guardian_below from age_policy));
+  -- Base do responsável: escopo 'share' (cadastro assistido) OU elegibilidade 'guardian_consent' (fluxo anterior, conta sem data).
+  v_guardian := p_granted and v_minor and (_guardian_scope_ok(auth.uid(), 'share')
+    or exists (select 1 from study_sharing_eligibility where user_id = auth.uid() and status = 'verified' and method = 'guardian_consent'));
   insert into study_sharing_consents (user_id, granted, consent_version, declared_minor, guardian_consent)
-  values (auth.uid(), p_granted, left(p_version, 40),
-          coalesce((select age_band <> 'adult' from user_age_declarations where user_id = auth.uid()), false),
-          p_granted and exists (select 1 from user_birth where user_id = auth.uid()) and _guardian_scope_ok(auth.uid(), 'share'));
+  values (auth.uid(), p_granted, left(p_version, 40), v_minor, v_guardian);
 end $$;
 
 create or replace function get_study_sharing() returns jsonb
@@ -477,7 +572,11 @@ begin
       '/rpc/get_legal_status', '/rpc/record_legal_acceptance', '/rpc/get_my_legal_history',
       '/rpc/get_my_age_status', '/rpc/set_my_birth_date', '/rpc/get_my_age_band',
       '/rpc/discard_unconfirmed_signup', '/rpc/get_social_signup', '/rpc/complete_social_signup',
-      '/rpc/get_my_access_context')
+      '/rpc/get_my_access_context',
+      -- conta/pagamento/autorização (somente leitura ou da própria pessoa): quem está barrado precisa ver e completar a
+      -- autorização do responsável, consultar assinatura e histórico e apagar a conta (delete-account é Edge, fora daqui).
+      '/rpc/get_my_sharing_authorization', '/rpc/get_study_sharing', '/rpc/get_my_essay_ai_status',
+      '/rpc/get_my_payment_history', '/rpc/get_my_subscription', '/rpc/get_purchase_config', '/rpc/touch_activity')
      and v_path not like '/rpc/admin\_%' and v_path not like '/rpc/partner\_%' then
     v_age := _age_blocked(v_uid);
     if v_age is not null then
@@ -500,6 +599,7 @@ begin
       '/rpc/get_my_access_context', '/rpc/get_my_payment_history',
       '/rpc/get_my_legal_history', '/rpc/get_my_age_band', '/rpc/set_my_age_band',
       '/rpc/get_my_age_status', '/rpc/set_my_birth_date',
+      '/rpc/get_my_sharing_authorization', '/rpc/authorize_adult_sharing', '/rpc/get_my_essay_ai_status',
       '/rpc/get_social_signup', '/rpc/complete_social_signup')
      or v_path like '/rpc/admin\_%' or v_path like '/rpc/partner\_%' then
     return;
@@ -529,7 +629,7 @@ end $$;
 
 
 select app_grant_functions(array['_age_years', '_guardian_scope_ok', '_age_blocked', '_share_eligible', '_student_shares',
-  '_sharing_consents_guard', '_guardian_req', 'guardian_create_request', 'guardian_status', 'guardian_decide', 'guardian_set_scope',
+  '_sharing_consents_guard', '_guardian_req', '_guardian_hash', '_guardian_rate_hit', 'guardian_public_check', 'guardian_create_request', 'guardian_status', 'guardian_decide', 'guardian_set_scope',
   'guardian_account_for_delete', 'guardian_email_for', 'guardian_cancel_request', '_guardian_grants_no_update',
   'maybe_grant_trial'], array[]::text[]);
 select app_grant_functions(array['set_my_birth_date', 'get_my_age_status', 'admin_set_age_policy', 'set_study_sharing',

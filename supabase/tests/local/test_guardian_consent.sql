@@ -30,9 +30,9 @@ insert into user_age_declarations (user_id, age_band) values
   ('00000000-0000-0000-0000-00000000f001', '13_15'), ('00000000-0000-0000-0000-00000000f003', '13_15'),
   ('00000000-0000-0000-0000-00000000f004', '16_17');
 insert into guardian_consent_requests (student_id, guardian_email, token_hash, status, requested_at, expires_at, responded_at) values
-  ('00000000-0000-0000-0000-00000000f001', 'mae@exemplo.com', _sha256_hex('tokconf'), 'confirmed', now() - interval '3 days', now() + interval '4 days', now() - interval '2 days'),
-  ('00000000-0000-0000-0000-00000000f003', 'pai@exemplo.com', _sha256_hex('tokpend'), 'pending', now() - interval '1 day', now() + interval '6 days', null),
-  ('00000000-0000-0000-0000-00000000f004', 'tio@exemplo.com', _sha256_hex('tokrev'), 'revoked', now() - interval '3 days', now() + interval '4 days', now() - interval '1 day');
+  ('00000000-0000-0000-0000-00000000f001', 'mae@exemplo.com', _sha256_hex('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc'), 'confirmed', now() - interval '3 days', now() + interval '4 days', now() - interval '2 days'),
+  ('00000000-0000-0000-0000-00000000f003', 'pai@exemplo.com', _sha256_hex('dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd'), 'pending', now() - interval '1 day', now() + interval '6 days', null),
+  ('00000000-0000-0000-0000-00000000f004', 'tio@exemplo.com', _sha256_hex('eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee'), 'revoked', now() - interval '3 days', now() + interval '4 days', now() - interval '1 day');
 insert into study_sharing_eligibility (user_id, status, method, verified_at, note) values
   ('00000000-0000-0000-0000-00000000f001', 'verified', 'guardian_consent', now(), 'legacy'),
   ('00000000-0000-0000-0000-00000000f004', 'revoked', 'guardian_consent', now(), 'legacy');
@@ -55,9 +55,9 @@ select o.student_id, 'share', o.status = 'confirmed', o.id, 'legacy-consent-v1',
    and not exists (select 1 from guardian_grants g where g.request_id = o.id);
 
 select t_ok((select count(*) from guardian_requests where text_version = 'legacy-consent-v1') = 3, '1a pedidos antigos migrados para o modelo único');
-select t_ok(guardian_status('tokconf')->>'state' = 'granted' and guardian_status('tokconf')->>'child_name' = 'Joana', '1b link antigo (confirmado) abre na página única');
-select t_ok(guardian_status('tokpend')->>'state' = 'pending', '1c link antigo pendente segue pendente');
-select t_ok(guardian_status('tokrev')->>'state' = 'granted' and not (guardian_status('tokrev')->>'share_granted')::boolean, '1d revogado: escopo de compartilhamento desligado');
+select t_ok(guardian_status('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc')->>'state' = 'granted' and guardian_status('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc')->>'child_name' = 'Joana', '1b link antigo (confirmado) abre na página única');
+select t_ok(guardian_status('dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd')->>'state' = 'pending', '1c link antigo pendente segue pendente');
+select t_ok(guardian_status('eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee')->>'state' = 'granted' and not (guardian_status('eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee')->>'share_granted')::boolean, '1d revogado: escopo de compartilhamento desligado');
 select t_ok(_guardian_scope_ok('00000000-0000-0000-0000-00000000f001', 'share'), '1e autorização confirmada virou escopo share');
 select t_ok(_student_shares('00000000-0000-0000-0000-00000000f001'), '1f aluno com consentimento + autorização antiga continua compartilhando (sem data)');
 select t_ok(not _student_shares('00000000-0000-0000-0000-00000000f004'), '1g revogado não compartilha');
@@ -65,7 +65,7 @@ select t_ok(not exists (select 1 from pg_proc where proname in ('service_create_
   '1h RPCs duplicadas do portal antigo removidas');
 
 -- 2. Responsável revoga pelo link antigo: derruba também a elegibilidade antiga ---------------------------------------
-select guardian_set_scope('tokconf', 'share', false);
+select guardian_set_scope('cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc', 'share', false);
 select t_ok(not _student_shares('00000000-0000-0000-0000-00000000f001'), '2a revogar o escopo desliga o compartilhamento');
 select t_ok((select status = 'revoked' from study_sharing_eligibility where user_id = '00000000-0000-0000-0000-00000000f001'), '2b elegibilidade guardian_consent revogada junto');
 select t_ok(coalesce((select granted from study_sharing_consents where user_id = '00000000-0000-0000-0000-00000000f001' order by id desc limit 1), false) = false, '2c consentimento do aluno desligado');
