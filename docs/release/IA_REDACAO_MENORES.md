@@ -60,7 +60,7 @@ Resumos por leitura automática; parafraseados; reler a fonte antes de citar. It
 | Cloudflare Workers AI | Sem treino; sem retenção na inferência simples; sem regra de idade; Llama AUP; sem cláusula Brasil | Idem Groq; sem vedação a menores | **Menores só com autorização do responsável**; não usar AI Gateway/logs; adultos livres |
 | Gemini gratuito | 18+, proíbe app provavelmente usado por menores, usa dados para melhorar produtos | **Incompatível** com menores e com qualquer dado pessoal | **Só adultos de fato; mantido desligado**. Hoje não há como garantir "só adultos" para o app inteiro: ligar apenas se houver verificação de idade confiável ou plano pago (fora do escopo, sem custo extra) |
 
-Regra operacional (backend): a função `essay_ai_allowed_for_user(uid)` decide ANTES de cota, plano e envio. Adulto: permitido. Menor: só com autorização válida do responsável. Idade desconhecida (contas legadas): permitido (ver "Limitação"). O Gemini continua `enabled=false`; se o dono o ligar, a regra acima não o distingue por idade (ver "Depende do dono").
+Regra operacional (backend): a função `essay_ai_allowed_for_user(uid)` decide ANTES de cota, plano e envio. Adulto: permitido. Menor: só com autorização válida do responsável. Idade desconhecida: NÃO libera (precisa informar faixa/data); menor de 18 só com autorização do responsável no escopo `ai` (`age_policy.ai_guardian_below`, padrão 18, configurável); Gemini só para adulto. Gate atual: `essay_ai_gate` (ver `BACKEND_1_3_1.md`; este parágrafo substitui as descrições anteriores de `_essay_ai_age_info`). O Gemini continua `enabled=false`; se o dono o ligar, a regra acima não o distingue por idade (ver "Depende do dono").
 
 ## O que foi implementado
 

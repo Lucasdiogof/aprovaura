@@ -43,7 +43,7 @@ Quem roda, em que ordem, modelo, timeouts, tetos gratuitos e breaker ficam na ta
 | `502 {status: "failed", reason: "provider_unavailable"}` | todos os provedores falharam; texto salvo, **cota devolvida** |
 | `503 {reason: "provider_unavailable"}` | sem provedor elegível agora (franquia/breaker); nada foi debitado |
 | `503 {reason: "not_configured"}` | suspensa ou sem chaves |
-| `403 {reason: "not_allowed"}` | gate `essay_ai_allowed_for_user` recusou (menor sem autorização do responsável); nada debitado nem enviado |
+| `403 {reason: "not_allowed", code}` | gate `essay_ai_gate` recusou: `code` = `age_required` (idade desconhecida) \| `guardian_required` (menor de 18 sem autorização `ai`) \| `denied`; nada debitado nem enviado; Gemini só para adulto |
 
 O app recebe sempre o mesmo motivo para qualquer falha; o detalhe (código, modelo, latência) fica no banco.
 

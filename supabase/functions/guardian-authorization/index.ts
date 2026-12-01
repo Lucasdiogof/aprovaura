@@ -19,13 +19,16 @@ const CORS = {
 };
 const cors = (r: Response) => { for (const [k, v] of Object.entries(CORS)) r.headers.set(k, v); return r; };
 
-// Hash do IP com sal do projeto: trilha mínima, não identifica a pessoa sozinho.
-async function ipHash(req: Request): Promise<string | null> {
+// IP -> HMAC-SHA256 com segredo do projeto (GUARDIAN_IP_SALT, ou a service key como material de chave) + data (UTC): o hash não
+// se reverte por força bruta no espaço IPv4 e gira todo dia (trilha mínima). Só serve a limite de abuso e evidência curta.
+export async function ipHash(req: Request): Promise<string | null> {
   const ip = (req.headers.get('x-forwarded-for') ?? '').split(',')[0].trim();
-  if (!ip) return null;
-  const salt = Deno.env.get('GUARDIAN_IP_SALT') ?? 'aura-guardian';
-  const d = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`${salt}:${ip}`));
-  return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, '0')).join('').slice(0, 32);
+  if (!ip || ip.length > 64) return null;
+  const secret = Deno.env.get('GUARDIAN_IP_SALT') ?? Deno.env.get('SUPABASE_SERVICE_ROLE_KEY') ?? '';
+  if (!secret) return null; // sem segredo não há hash seguro: melhor sem IP do que com sal público
+  const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const sig = await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(`${new Date().toISOString().slice(0, 10)}:${ip}`));
+  return [...new Uint8Array(sig)].map((b) => b.toString(16).padStart(2, '0')).join('').slice(0, 32);
 }
 
 async function handle(req: Request): Promise<Response> {
@@ -44,6 +47,7 @@ async function handle(req: Request): Promise<Response> {
     const { data, error } = await c.auth.getUser();
     if (error || !data?.user) return err('unauthorized', 401);
     const email = String(b.guardian_email ?? '');
+    if (email.length > 254) return err('invalid_email', 400);
     const { data: token, error: e } = await db.rpc('guardian_create_request', {
       p_user: data.user.id, p_email: email, p_want_share: b.want_share === true, p_ip_hash: await ipHash(req) });
     if (e || typeof token !== 'string') { const [code, st] = mapRpcError(e?.code, e?.message); return err(code, st); }
@@ -56,8 +60,16 @@ async function handle(req: Request): Promise<Response> {
   }
 
   const token = String(b.token ?? '');
-  if (!/^[0-9a-f]{64}$/.test(token)) return err('invalid', 404);
+  if (!/^[0-9a-f]{64}$/.test(token)) {
+    // Token malformado conta como tentativa de varredura (mesma resposta de token inexistente).
+    await db.rpc('guardian_public_check', { p_ip_hash: await ipHash(req), p_token: token });
+    return err('invalid', 404);
+  }
   const ip = await ipHash(req);
+  // Limite de abuso da rota pública (IP, token, varredura de tokens inexistentes) ANTES de qualquer ação. Falha fechada.
+  const { data: chk, error: chkErr } = await db.rpc('guardian_public_check', { p_ip_hash: ip, p_token: token });
+  if (chkErr) return err('server_error', 500);
+  if (chk !== 'ok') return err('rate_limited', 429);
   const rpc = async (fn: string, args: Record<string, unknown>) => {
     const { data, error } = await db.rpc(fn, args);
     if (error) { const [code, st] = mapRpcError(error.code, error.message); return err(code, st); }
@@ -73,7 +85,7 @@ async function handle(req: Request): Promise<Response> {
     case 'status': return rpc('guardian_status', { p_token: token });
     case 'decide': {
       const r = await rpc('guardian_decide', { p_token: token, p_use: b.use === true, p_share: b.share === true,
-        p_declared: b.declared === true, p_ip_hash: ip });
+        p_declared: b.declared === true, p_ip_hash: ip, p_ai: b.ai === true });
       if (r.ok) await confirm();
       return r;
     }

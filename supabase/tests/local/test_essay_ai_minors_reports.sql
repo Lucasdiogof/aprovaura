@@ -23,38 +23,42 @@ insert into email_verifications (user_id, verified_at, method) values ('00000000
 insert into app_admins (user_id) values ('00000000-0000-0000-0000-0000000000a1') on conflict do nothing;
 
 -- ---- gate ----------------------------------------------------------------------------------------------
-select t_ok(essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000b1'), 'idade desconhecida (conta legada, política inativa) => permitido');
--- Integração real com o cadastro assistido (antes de substituir a função por um simulacro mais abaixo).
-select t_ok((select is_minor is null from _essay_ai_age_info('00000000-0000-0000-0000-0000000000b1')), 'sem dado algum: idade desconhecida (null)');
-insert into user_birth (user_id, birth_date) values ('00000000-0000-0000-0000-0000000000b1', (current_date - interval '12 years')::date);
-select t_ok(not essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000b1'), 'data real: 12 anos sem responsável => bloqueado');
-insert into guardian_grants (user_id, scope, granted, text_version) values ('00000000-0000-0000-0000-0000000000b1', 'use', true, 'g1');
-select t_ok(essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000b1'), 'data real: 12 anos com autorização de uso => permitido');
-insert into guardian_grants (user_id, scope, granted, text_version) values ('00000000-0000-0000-0000-0000000000b1', 'use', false, 'g1');
-select t_ok(not essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000b1'), 'responsável revogou o uso => bloqueado');
-update user_birth set birth_date = (current_date - interval '17 years')::date where user_id = '00000000-0000-0000-0000-0000000000b1';
-select t_ok(essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000b1'), '17 anos (acima do limiar de uso) => permitido');
-update user_birth set birth_date = (current_date - interval '30 years')::date where user_id = '00000000-0000-0000-0000-0000000000b1';
-select t_ok(essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000b1'), 'adulto => permitido');
-delete from user_birth where user_id = '00000000-0000-0000-0000-0000000000b1';
-insert into user_age_declarations (user_id, age_band) values ('00000000-0000-0000-0000-0000000000b1', '13_15');
-select t_ok(not essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000b1'), 'sem data, faixa de menor declarada => bloqueado');
-delete from user_age_declarations where user_id = '00000000-0000-0000-0000-0000000000b1';
+\set B '''00000000-0000-0000-0000-0000000000b1'''
+select t_ok(not essay_ai_allowed_for_user(:B) and essay_ai_gate(:B)->>'code' = 'age_required', 'sem nenhum dado: idade desconhecida NAO libera a IA (age_required)');
+insert into user_birth (user_id, birth_date) values (:B, (current_date - interval '12 years')::date);
+select t_ok(essay_ai_gate(:B)->>'code' = 'guardian_required', '12 anos sem responsavel => guardian_required');
+insert into guardian_grants (user_id, scope, granted, text_version) values (:B, 'use', true, 'g1');
+select t_ok(not essay_ai_allowed_for_user(:B), 'autorizacao de USO do app nao autoriza a IA (escopo separado)');
+insert into guardian_grants (user_id, scope, granted, text_version) values (:B, 'ai', true, 'g1');
+select t_ok(essay_ai_allowed_for_user(:B) and (essay_ai_gate(:B)->>'adult')::boolean = false, '12 anos com escopo ai => permitido, mas nao adulto (sem Gemini)');
+insert into guardian_grants (user_id, scope, granted, text_version) values (:B, 'ai', false, 'g1');
+select t_ok(not essay_ai_allowed_for_user(:B), 'responsavel revogou a IA => bloqueado');
+update user_birth set birth_date = (current_date - interval '17 years')::date where user_id = :B;
+select t_ok(not essay_ai_allowed_for_user(:B) and essay_ai_gate(:B)->>'code' = 'guardian_required', '16-17 anos SEM autorizacao => IA bloqueada (corte de IA = 18, nao 16)');
+insert into guardian_grants (user_id, scope, granted, text_version) values (:B, 'ai', true, 'g1');
+select t_ok(essay_ai_allowed_for_user(:B), '17 anos com autorizacao ai => permitido');
+update age_policy set ai_guardian_below = 16;
+select t_ok(essay_ai_allowed_for_user(:B), 'politica configuravel: corte 16 libera 17 anos');
+update age_policy set ai_guardian_below = 18;
+delete from guardian_grants where user_id = :B;
+select t_ok(not essay_ai_allowed_for_user(:B), '17 anos, sem grant, corte volta a 18 => bloqueado');
+update user_birth set birth_date = (current_date - interval '30 years')::date where user_id = :B;
+select t_ok(essay_ai_allowed_for_user(:B) and (essay_ai_gate(:B)->>'adult')::boolean, 'adulto => permitido (e pode Gemini)');
+delete from user_birth where user_id = :B;
+insert into user_age_declarations (user_id, age_band) values (:B, '13_15');
+select t_ok(essay_ai_gate(:B)->>'code' = 'age_required', 'sem data, faixa de menor => age_required');
+update user_age_declarations set age_band = 'adult' where user_id = :B;
+select t_ok(essay_ai_allowed_for_user(:B), 'faixa adulta declarada => permitido');
+delete from user_age_declarations where user_id = :B;
 update age_policy set unknown_blocked_since = '2020-01-01';
-select t_ok(not essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000b1'), 'idade desconhecida em conta que a política barraria => bloqueado (fail-closed)');
+select t_ok(not essay_ai_allowed_for_user(:B), 'com politica de corte ativa continua bloqueado');
 update age_policy set unknown_blocked_since = null;
-select t_ok(essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000b1'), 'política inativa: volta a idade desconhecida => permitido');
-select t_ok(not essay_ai_allowed_for_user(null), 'usuário nulo => bloqueado (fail-closed)');
--- Simula a integração do cadastro assistido: menor sem autorização, menor autorizado, adulto.
-create or replace function _essay_ai_age_info(p_user uuid) returns table (is_minor boolean, guardian_authorized boolean)
-language sql stable as $$ select case p_user when '00000000-0000-0000-0000-0000000000b1'::uuid then true
-  when '00000000-0000-0000-0000-0000000000c1'::uuid then true else false end,
-  case p_user when '00000000-0000-0000-0000-0000000000c1'::uuid then true else null end $$;
-select t_ok(not essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000b1'), 'menor sem autorização => bloqueado');
-select t_ok(essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000c1'), 'menor com autorização => permitido');
-select t_ok(essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000a1'), 'adulto => permitido');
+select t_ok(not essay_ai_allowed_for_user(null), 'usuario nulo => bloqueado');
+select t_ok(essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000a1') = false, 'conta sem idade (mesmo admin) => bloqueada ate informar');
 set role authenticated;
-select t_err($$select essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000a1')$$, '42501', 'cliente não chama o gate');
+select t_err($$select essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000a1')$$, '42501', 'cliente nao chama o gate');
+set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000a1';
+select t_ok(get_my_essay_ai_status()->>'code' = 'age_required' and not (get_my_essay_ai_status() ? 'adult'), 'app consulta o proprio estado (sem campo adult)');
 reset role;
 
 -- ---- denúncia ------------------------------------------------------------------------------------------
@@ -99,4 +103,28 @@ do $$ declare s uuid; n int := 0; begin
 end $$;
 select t_err($$select report_essay_correction((select id from t_ids where rn = 11), 'other')$$, 'P0040', '11a denúncia no dia recusada');
 reset role;
+-- ---- admin: contrato do app (list/resolve com rótulos em português), detalhe, fechar, contagem ------------------------------
+insert into essay_evaluations (submission_id, user_id, total_score, c1_score, c2_score, c3_score, c4_score, c5_score, provider, model, prompt_version, general_feedback)
+select id, user_id, 400, 80, 80, 80, 80, 80, 'groq', 'm', 'v', 'feedback ia' from essay_submissions where id not in (select submission_id from essay_evaluations) limit 1;
+create table t_rep as select r.id, r.status from essay_correction_reports r where r.status = 'open' order by r.id limit 3;
+grant select on t_rep to authenticated;
+set role authenticated;
+set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000b1';
+select t_err($$select admin_resolve_essay_correction_report((select id from t_rep limit 1), 'tratada', 'x')$$, '42501', 'não-admin não resolve (wrapper)');
+select t_err($$select admin_get_essay_correction_report((select id from t_rep limit 1))$$, '42501', 'não-admin não vê detalhe');
+select t_err($$select admin_essay_correction_report_counts()$$, '42501', 'não-admin não vê contagem');
+select t_err($$select admin_close_essay_correction_report((select id from t_rep limit 1), 'resolved', 'x')$$, '42501', 'não-admin não fecha');
+set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000a1';
+select t_ok((select count(*) from admin_list_essay_correction_reports('aberta', 50)) >= 1, 'app lista com rótulo "aberta" e só 2 argumentos');
+select admin_resolve_essay_correction_report((select id from t_rep order by id limit 1), 'em análise', 'olhando');
+select t_ok((select count(*) from admin_list_essay_correction_reports('em análise', 50)) = 1, 'status "em análise" aplicado e filtrável');
+select t_err($$select admin_resolve_essay_correction_report((select id from t_rep limit 1), 'inventado', null)$$, '22023', 'status inválido recusado');
+select t_ok(admin_get_essay_correction_report((select id from t_rep order by id limit 1))->'evaluation'->>'provider' = 'groq'
+  and not (admin_get_essay_correction_report((select id from t_rep order by id limit 1)) ? 'user_id'), 'detalhe sem user_id/texto da redação');
+select admin_resolve_essay_correction_report((select id from t_rep order by id limit 1), 'descartada', 'sem erro');
+select t_err($$select admin_resolve_essay_correction_report((select id from t_rep order by id limit 1), 'tratada', 'reabrir')$$, 'P0042', 'denúncia fechada não muda de desfecho');
+select t_err($$select admin_close_essay_correction_report((select id from t_rep order by id desc limit 1), 'dismissed', '  ')$$, '22023', 'fechar exige parecer');
+select t_ok((admin_essay_correction_report_counts()->>'dismissed')::int >= 1, 'contagens por status');
+reset role;
+
 select 'TESTES ESSAY IA MENORES PASSARAM';
