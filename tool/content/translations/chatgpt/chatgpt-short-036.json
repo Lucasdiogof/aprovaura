@@ -1,0 +1,1455 @@
+{
+  "batch_id": "chatgpt-short-036",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Shortest previously uncovered prompts; full manual translations, numeric option formatting only. Excluded audited IDs through batch 035. Independent review pending.",
+  "count": 30,
+  "translations_count": 60,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "b800a921-8b37-8dc3-5fd7-78b24f756f23",
+      "source_hash": "80e58f7dc8f26d6c241ada34ab76147a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Se 2ⁿ = 5, qual é o valor de 2ⁿ⁺³ − 2ⁿ⁺¹?",
+        "options": [
+          "6",
+          "10",
+          "30",
+          "40"
+        ],
+        "explanation": "Usando 2ⁿ⁺³ = 2ⁿ·2³ = 8·5 = 40 e 2ⁿ⁺¹ = 2ⁿ·2 = 10, a diferença é 40 − 10 = 30 (ou 2ⁿ(8 − 2) = 6·5). O valor 40 é apenas o primeiro termo; 10 é apenas o segundo; 6 é o fator (8 − 2) sem multiplicar por 2ⁿ = 5."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "If 2ⁿ = 5, what is the value of 2ⁿ⁺³ − 2ⁿ⁺¹?",
+          "options": [
+            "6",
+            "10",
+            "30",
+            "40"
+          ],
+          "explanation": "Using 2ⁿ⁺³ = 2ⁿ·2³ = 8·5 = 40 and 2ⁿ⁺¹ = 2ⁿ·2 = 10, the difference is 40 − 10 = 30 (or 2ⁿ(8 − 2) = 6·5). The value 40 is only the first term; 10 is only the second; 6 is the factor (8 − 2) without multiplication by 2ⁿ = 5."
+        },
+        {
+          "locale": "es",
+          "prompt": "Si 2ⁿ = 5, ¿cuál es el valor de 2ⁿ⁺³ − 2ⁿ⁺¹?",
+          "options": [
+            "6",
+            "10",
+            "30",
+            "40"
+          ],
+          "explanation": "Usando 2ⁿ⁺³ = 2ⁿ·2³ = 8·5 = 40 y 2ⁿ⁺¹ = 2ⁿ·2 = 10, la diferencia es 40 − 10 = 30 (o 2ⁿ(8 − 2) = 6·5). El valor 40 es solo el primer término; 10 es solo el segundo; 6 es el factor (8 − 2) sin multiplicar por 2ⁿ = 5."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "73834d47-3765-c894-917d-040d225e533c",
+      "source_hash": "4bd53e0678c6ed0d112660d72d622593",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "sistemas_operacionais",
+      "family": "mixed_short_questions",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Qual comando exibe o diretório de trabalho atual no shell do Linux?",
+        "options": [
+          "whoami",
+          "uname",
+          "mkdir",
+          "pwd"
+        ],
+        "explanation": "pwd (print working directory) mostra o caminho do diretório atual. whoami mostra o nome do usuário logado, uname informa dados do sistema/kernel e mkdir cria diretórios, sem exibir a localização atual."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which command displays the current working directory in the Linux shell?",
+          "options": [
+            "whoami",
+            "uname",
+            "mkdir",
+            "pwd"
+          ],
+          "explanation": "pwd (print working directory) displays the path of the current directory. whoami displays the logged-in user's name, uname reports system/kernel information, and mkdir creates directories without displaying the current location."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué comando muestra el directorio de trabajo actual en el shell de Linux?",
+          "options": [
+            "whoami",
+            "uname",
+            "mkdir",
+            "pwd"
+          ],
+          "explanation": "pwd (print working directory) muestra la ruta del directorio actual. whoami muestra el nombre del usuario conectado, uname informa sobre el sistema/kernel y mkdir crea directorios, sin mostrar la ubicación actual."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "f4faf224-aa02-dafc-3a96-41d8191dbb05",
+      "source_hash": "0a3f8aec6894ae5fa9503efab2d08f35",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Complete: um número real que está entre 2/3 e 3/4 é ____.",
+        "options": [
+          "0,55",
+          "0,6",
+          "0,64",
+          "0,7"
+        ],
+        "explanation": "Em decimais, 2/3 ≈ 0,667 e 3/4 = 0,75. O único candidato dentro do intervalo é 0,7, pois 0,667 < 0,7 < 0,75. Os valores 0,55, 0,6 e 0,64 são todos menores que 2/3, ou seja, ficam abaixo do limite inferior do intervalo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Complete: a real number between 2/3 and 3/4 is ____.",
+          "options": [
+            "0.55",
+            "0.6",
+            "0.64",
+            "0.7"
+          ],
+          "explanation": "In decimals, 2/3 ≈ 0.667 and 3/4 = 0.75. The only candidate within the interval is 0.7, since 0.667 < 0.7 < 0.75. The values 0.55, 0.6 and 0.64 are all less than 2/3, so they lie below the lower limit of the interval."
+        },
+        {
+          "locale": "es",
+          "prompt": "Complete: un número real comprendido entre 2/3 y 3/4 es ____.",
+          "options": [
+            "0,55",
+            "0,6",
+            "0,64",
+            "0,7"
+          ],
+          "explanation": "En decimales, 2/3 ≈ 0,667 y 3/4 = 0,75. El único candidato dentro del intervalo es 0,7, pues 0,667 < 0,7 < 0,75. Los valores 0,55, 0,6 y 0,64 son todos menores que 2/3, es decir, están por debajo del límite inferior del intervalo."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "4d8f3e44-8963-6f55-eded-ecb7dc379137",
+      "source_hash": "25a1bc7070abf0393258763785e53fb1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "arquitetura_computadores",
+      "family": "mixed_short_questions",
+      "correct_index": 0,
+      "source": {
+        "prompt": "O valor hexadecimal B7 corresponde, em decimal, a (considere A=10, B=11):",
+        "options": [
+          "183",
+          "167",
+          "117",
+          "123"
+        ],
+        "explanation": "B7 = 11×16 + 7 = 183. Errado: 167 usa A (10) no lugar de B; 117 trata '11' e '7' como dígitos decimais concatenados; 123 inverte os pesos (7×16+11). Em hexadecimal, o dígito da esquerda vale 16 vezes o da direita."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The hexadecimal value B7 corresponds to which decimal value (take A=10, B=11)?",
+          "options": [
+            "183",
+            "167",
+            "117",
+            "123"
+          ],
+          "explanation": "B7 = 11×16 + 7 = 183. Incorrect: 167 uses A (10) instead of B; 117 treats '11' and '7' as concatenated decimal digits; 123 reverses the place values (7×16+11). In hexadecimal, the left digit is worth 16 times the right digit's place value."
+        },
+        {
+          "locale": "es",
+          "prompt": "El valor hexadecimal B7 corresponde, en decimal, a (considere A=10, B=11):",
+          "options": [
+            "183",
+            "167",
+            "117",
+            "123"
+          ],
+          "explanation": "B7 = 11×16 + 7 = 183. Incorrecto: 167 utiliza A (10) en lugar de B; 117 trata '11' y '7' como dígitos decimales concatenados; 123 invierte los pesos (7×16+11). En hexadecimal, el peso del dígito izquierdo es 16 veces el del derecho."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "cc75d0c3-e097-b3ec-711b-85921ee0d1e8",
+      "source_hash": "decacc5cf4f357690ac47de7d2e77644",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "arquitetura_computadores",
+      "family": "mixed_short_questions",
+      "correct_index": 0,
+      "source": {
+        "prompt": "O número binário 110101111 convertido para hexadecimal é:",
+        "options": [
+          "1AF",
+          "D78",
+          "15F",
+          "657"
+        ],
+        "explanation": "Agrupa-se de 4 em 4 bits a partir da direita: 0001 1010 1111 = 1AF. Errado: D78 resulta de agrupar da esquerda (1101 0111 1000); 657 é a conversão para octal (grupos de 3 bits); 15F vem de errar o grupo do meio (1010 = A, não 5)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The binary number 110101111 converted to hexadecimal is:",
+          "options": [
+            "1AF",
+            "D78",
+            "15F",
+            "657"
+          ],
+          "explanation": "Group the bits in sets of 4 from the right: 0001 1010 1111 = 1AF. Incorrect: D78 results from grouping from the left (1101 0111 1000); 657 is the conversion to octal (groups of 3 bits); 15F comes from misreading the middle group (1010 = A, not 5)."
+        },
+        {
+          "locale": "es",
+          "prompt": "El número binario 110101111 convertido a hexadecimal es:",
+          "options": [
+            "1AF",
+            "D78",
+            "15F",
+            "657"
+          ],
+          "explanation": "Se agrupa de 4 en 4 bits desde la derecha: 0001 1010 1111 = 1AF. Incorrecto: D78 resulta de agrupar desde la izquierda (1101 0111 1000); 657 es la conversión a octal (grupos de 3 bits); 15F procede de interpretar mal el grupo central (1010 = A, no 5)."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "e8b486ef-9bf0-90f3-446d-5f520f0977fc",
+      "source_hash": "05b0e2e05e411eff5a28b8f9f7477eea",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "arquitetura_computadores",
+      "family": "mixed_short_questions",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um programa executa 2×10⁹ instruções com CPI médio de 1,5 em um processador de 3 GHz. O tempo de CPU é:",
+        "options": [
+          "2,0 s",
+          "1,0 s",
+          "4,5 s",
+          "0,67 s"
+        ],
+        "explanation": "Tempo = instruções × CPI / frequência = 2e9 × 1,5 / 3e9 = 1,0 s. Errado: 0,67 s esquece o CPI; 2,0 s divide por 1,5 GHz em vez de 3 GHz; 4,5 s multiplica por 1,5 e por 3, em vez de dividir pela frequência."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A program executes 2×10⁹ instructions with an average CPI of 1.5 on a 3 GHz processor. The CPU time is:",
+          "options": [
+            "2.0 s",
+            "1.0 s",
+            "4.5 s",
+            "0.67 s"
+          ],
+          "explanation": "Time = instructions × CPI / frequency = 2e9 × 1.5 / 3e9 = 1.0 s. Incorrect: 0.67 s omits CPI; 2.0 s divides by 1.5 GHz instead of 3 GHz; 4.5 s multiplies by 1.5 and by 3 rather than dividing by frequency."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un programa ejecuta 2×10⁹ instrucciones con un CPI medio de 1,5 en un procesador de 3 GHz. El tiempo de CPU es:",
+          "options": [
+            "2,0 s",
+            "1,0 s",
+            "4,5 s",
+            "0,67 s"
+          ],
+          "explanation": "Tiempo = instrucciones × CPI / frecuencia = 2e9 × 1,5 / 3e9 = 1,0 s. Incorrecto: 0,67 s omite el CPI; 2,0 s divide por 1,5 GHz en vez de 3 GHz; 4,5 s multiplica por 1,5 y por 3 en lugar de dividir por la frecuencia."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "c4fb9c4c-d3d3-7a3d-e88d-8709cb66e76d",
+      "source_hash": "1fa016f1226f2a737b3cce45b8f9b4a7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_processos_qualidade",
+      "family": "mixed_short_questions",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um órgão atende 800 solicitações em um mês, das quais 720 dentro do prazo-padrão. O indicador de cumprimento de prazo é de:",
+        "options": [
+          "80%",
+          "72%",
+          "10%",
+          "90%"
+        ],
+        "explanation": "Percentual = 720/800 = 0,90, ou 90%. O valor 72% sai de dividir 720 por 1.000 (base errada) e 80% de dividir 800 por 1.000; já 10% é o percentual de solicitações fora do prazo (80/800), não o de cumprimento."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An agency handles 800 requests in a month, 720 of them within the standard deadline. The deadline compliance indicator is:",
+          "options": [
+            "80%",
+            "72%",
+            "10%",
+            "90%"
+          ],
+          "explanation": "Percentage = 720/800 = 0.90, or 90%. The value 72% comes from dividing 720 by 1,000 (wrong base), and 80% from dividing 800 by 1,000; 10% is the percentage of late requests (80/800), not deadline compliance."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un organismo atiende 800 solicitudes en un mes, de las cuales 720 dentro del plazo estándar. El indicador de cumplimiento de plazo es:",
+          "options": [
+            "80%",
+            "72%",
+            "10%",
+            "90%"
+          ],
+          "explanation": "Porcentaje = 720/800 = 0,90, o 90%. El 72% resulta de dividir 720 por 1.000 (base incorrecta) y el 80% de dividir 800 por 1.000; el 10% es el porcentaje de solicitudes fuera de plazo (80/800), no el de cumplimiento."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "8b87920f-0c04-6f6a-0c04-adc1ec55201b",
+      "source_hash": "9323e6fd0a5801fcb14fabc46b3e09df",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Simplifique a expressão √72 + √18 − √8 e escolha o resultado correto.",
+        "options": [
+          "9√2",
+          "7√2",
+          "√82",
+          "5√2"
+        ],
+        "explanation": "Fatore: √72 = 6√2, √18 = 3√2 e √8 = 2√2. Então 6√2 + 3√2 − 2√2 = 7√2. Por que as demais estão erradas: √82 soma e subtrai os radicandos, o que só vale em produtos; 9√2 esquece de subtrair o terceiro radical; 5√2 erra o sinal ao combinar os coeficientes: 6 − 3 + 2."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Simplify the expression √72 + √18 − √8 and choose the correct result.",
+          "options": [
+            "9√2",
+            "7√2",
+            "√82",
+            "5√2"
+          ],
+          "explanation": "Factor: √72 = 6√2, √18 = 3√2 and √8 = 2√2. Then 6√2 + 3√2 − 2√2 = 7√2. Why the others are wrong: √82 adds and subtracts the radicands, which only works for products; 9√2 fails to subtract the third radical; 5√2 uses the wrong signs when combining coefficients: 6 − 3 + 2."
+        },
+        {
+          "locale": "es",
+          "prompt": "Simplifique la expresión √72 + √18 − √8 y elija el resultado correcto.",
+          "options": [
+            "9√2",
+            "7√2",
+            "√82",
+            "5√2"
+          ],
+          "explanation": "Factorice: √72 = 6√2, √18 = 3√2 y √8 = 2√2. Entonces 6√2 + 3√2 − 2√2 = 7√2. Por qué las demás son incorrectas: √82 suma y resta los radicandos, lo que solo vale en productos; 9√2 omite restar el tercer radical; 5√2 se equivoca de signo al combinar los coeficientes: 6 − 3 + 2."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Original afirma incorretamente que somar/subtrair radicandos vale em produtos; em produtos multiplicam-se os radicandos.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "18795eb9-7ac9-5718-9c20-3a8d07965e3d",
+      "source_hash": "4286e48b4d0e94af86a53d6b09f37136",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "arquitetura_computadores",
+      "family": "mixed_short_questions",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Quantos bits são necessários, no mínimo, para atribuir códigos binários distintos a 1000 símbolos?",
+        "options": [
+          "8",
+          "9",
+          "11",
+          "10"
+        ],
+        "explanation": "n bits geram 2ⁿ combinações; 2⁹ = 512 < 1000 ≤ 1024 = 2¹⁰, logo n = ceil(log2 1000) = 10. Errado: 9 bits oferecem só 512 códigos; 11 bits funcionam, mas não são o mínimo; 8 bits (256 códigos) seria o raciocínio de quem arredonda para um byte."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the minimum number of bits needed to assign distinct binary codes to 1000 symbols?",
+          "options": [
+            "8",
+            "9",
+            "11",
+            "10"
+          ],
+          "explanation": "n bits generate 2ⁿ combinations; 2⁹ = 512 < 1000 ≤ 1024 = 2¹⁰, so n = ceil(log2 1000) = 10. Incorrect: 9 bits provide only 512 codes; 11 bits work but are not the minimum; 8 bits (256 codes) reflects rounding to one byte."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuántos bits se necesitan como mínimo para asignar códigos binarios distintos a 1000 símbolos?",
+          "options": [
+            "8",
+            "9",
+            "11",
+            "10"
+          ],
+          "explanation": "n bits generan 2ⁿ combinaciones; 2⁹ = 512 < 1000 ≤ 1024 = 2¹⁰, por lo que n = ceil(log2 1000) = 10. Incorrecto: 9 bits ofrecen solo 512 códigos; 11 bits funcionan, pero no son el mínimo; 8 bits (256 códigos) corresponde a redondear a un byte."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "eea59937-c3f2-d1ff-6d37-baeadc289be9",
+      "source_hash": "5c4c743cae2ca8918d16c443e34890cf",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "quimica",
+      "family": "mixed_short_questions",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um produto desentupidor tem [OH⁻] = 1 × 10⁻³ mol/L a 25 °C, temperatura em que Kw = 1 × 10⁻¹⁴. O pH dessa solução é",
+        "options": [
+          "3",
+          "12",
+          "10",
+          "11"
+        ],
+        "explanation": "Com [OH⁻] = 10⁻³ mol/L, pOH = 3 e, como pH + pOH = 14, pH = 11, solução básica. O valor 3 é o pOH, confundido com pH. O valor 10 resulta de supor [OH⁻] = 10⁻⁴ mol/L, erro de expoente. O valor 12 resulta de supor [OH⁻] = 10⁻² mol/L."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A drain cleaner has [OH⁻] = 1 × 10⁻³ mol/L at 25 °C, a temperature at which Kw = 1 × 10⁻¹⁴. The pH of this solution is:",
+          "options": [
+            "3",
+            "12",
+            "10",
+            "11"
+          ],
+          "explanation": "With [OH⁻] = 10⁻³ mol/L, pOH = 3 and, since pH + pOH = 14, pH = 11, a basic solution. The value 3 is pOH, confused with pH. The value 10 results from assuming [OH⁻] = 10⁻⁴ mol/L, an exponent error. The value 12 results from assuming [OH⁻] = 10⁻² mol/L."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un producto desatascador tiene [OH⁻] = 1 × 10⁻³ mol/L a 25 °C, temperatura a la que Kw = 1 × 10⁻¹⁴. El pH de esta solución es:",
+          "options": [
+            "3",
+            "12",
+            "10",
+            "11"
+          ],
+          "explanation": "Con [OH⁻] = 10⁻³ mol/L, pOH = 3 y, como pH + pOH = 14, pH = 11, solución básica. El valor 3 es el pOH, confundido con el pH. El valor 10 resulta de suponer [OH⁻] = 10⁻⁴ mol/L, un error de exponente. El valor 12 resulta de suponer [OH⁻] = 10⁻² mol/L."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "db894640-78e2-cb36-9e77-d5667b984fdd",
+      "source_hash": "037a8ecf1679815c4474fd9ee6c5cd0a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "arquitetura_computadores",
+      "family": "mixed_short_questions",
+      "correct_index": 2,
+      "source": {
+        "prompt": "O valor de 32 bits 0x12345678 é armazenado em uma máquina little-endian a partir do endereço 0x100. Qual byte fica em 0x100?",
+        "options": [
+          "0x34",
+          "0x12",
+          "0x78",
+          "0x56"
+        ],
+        "explanation": "Em little-endian o byte menos significativo fica no menor endereço: 0x100=78, 0x101=56, 0x102=34, 0x103=12. Errado: 0x12 estaria em 0x100 em big-endian; 0x34 e 0x56 são bytes intermediários, que ocupam 0x102 e 0x101."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The 32-bit value 0x12345678 is stored on a little-endian machine starting at address 0x100. Which byte is at 0x100?",
+          "options": [
+            "0x34",
+            "0x12",
+            "0x78",
+            "0x56"
+          ],
+          "explanation": "In little-endian, the least significant byte is at the lowest address: 0x100=78, 0x101=56, 0x102=34, 0x103=12. Incorrect: 0x12 would be at 0x100 in big-endian; 0x34 and 0x56 are intermediate bytes at 0x102 and 0x101."
+        },
+        {
+          "locale": "es",
+          "prompt": "El valor de 32 bits 0x12345678 se almacena en una máquina little-endian a partir de la dirección 0x100. ¿Qué byte queda en 0x100?",
+          "options": [
+            "0x34",
+            "0x12",
+            "0x78",
+            "0x56"
+          ],
+          "explanation": "En little-endian el byte menos significativo queda en la dirección menor: 0x100=78, 0x101=56, 0x102=34, 0x103=12. Incorrecto: 0x12 estaría en 0x100 en big-endian; 0x34 y 0x56 son bytes intermedios que ocupan 0x102 y 0x101."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "46c89acf-9e1c-9474-d9da-9fea3a5ce696",
+      "source_hash": "4abaf9fa911e1f0cfdfbf13263857569",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Quantos divisores naturais tem o número 360?",
+        "options": [
+          "12",
+          "24",
+          "6",
+          "9"
+        ],
+        "explanation": "Fatorando, 360 = 2³ · 3² · 5¹. O número de divisores é o produto dos expoentes somados de 1: (3 + 1)(2 + 1)(1 + 1) = 4 · 3 · 2 = 24. O valor 12 esquece o fator 5. O valor 6 multiplica ou soma os expoentes sem somar 1 a cada um. O valor 9 é o número de divisores de 36, ou seja, de um número parecido com 360."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "How many positive integer divisors does 360 have?",
+          "options": [
+            "12",
+            "24",
+            "6",
+            "9"
+          ],
+          "explanation": "Factoring gives 360 = 2³ · 3² · 5¹. The number of divisors is the product of the exponents each increased by 1: (3 + 1)(2 + 1)(1 + 1) = 4 · 3 · 2 = 24. The value 12 omits the factor 5. The value 6 multiplies or adds the exponents without adding 1 to each. The value 9 is the number of divisors of 36, a number similar to 360."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuántos divisores naturales tiene el número 360?",
+          "options": [
+            "12",
+            "24",
+            "6",
+            "9"
+          ],
+          "explanation": "Factorizando, 360 = 2³ · 3² · 5¹. El número de divisores es el producto de los exponentes aumentados en 1: (3 + 1)(2 + 1)(1 + 1) = 4 · 3 · 2 = 24. El valor 12 olvida el factor 5. El valor 6 multiplica o suma los exponentes sin añadir 1 a cada uno. El valor 9 es el número de divisores de 36, un número parecido a 360."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "be472ba6-a2ff-d560-ba46-a07eb2f40938",
+      "source_hash": "a326c97050165e3e0c0838382fb47b2b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "arquitetura_computadores",
+      "family": "mixed_short_questions",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um pipeline ideal de 5 estágios, sem nenhum hazard, executa 100 instruções. Quantos ciclos são necessários?",
+        "options": [
+          "100",
+          "500",
+          "104",
+          "105"
+        ],
+        "explanation": "Ciclos = k + (n-1) = 5 + 99 = 104: o primeiro resultado sai após 5 ciclos e cada instrução seguinte termina 1 ciclo depois. Errado: 500 seria sem pipeline; 105 soma k+n-1 errando em 1 (5+100); 100 ignora o preenchimento inicial do pipeline."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An ideal 5-stage pipeline without any hazards executes 100 instructions. How many cycles are required?",
+          "options": [
+            "100",
+            "500",
+            "104",
+            "105"
+          ],
+          "explanation": "Cycles = k + (n-1) = 5 + 99 = 104: the first result emerges after 5 cycles and each subsequent instruction finishes 1 cycle later. Incorrect: 500 would apply without pipelining; 105 is an off-by-one error in k+n-1 (5+100); 100 ignores the initial filling of the pipeline."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un pipeline ideal de 5 etapas, sin ningún hazard, ejecuta 100 instrucciones. ¿Cuántos ciclos se necesitan?",
+          "options": [
+            "100",
+            "500",
+            "104",
+            "105"
+          ],
+          "explanation": "Ciclos = k + (n-1) = 5 + 99 = 104: el primer resultado sale tras 5 ciclos y cada instrucción siguiente termina 1 ciclo después. Incorrecto: 500 sería sin pipeline; 105 comete un error de 1 al sumar k+n-1 (5+100); 100 ignora el llenado inicial del pipeline."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "c3b1cfdc-2e72-6abd-e6e7-5642a5c5476f",
+      "source_hash": "25de44ba3c97015a151af74f1e1bc9be",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "artes",
+      "family": "mixed_short_questions",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Na música, a propriedade do som que permite distinguir um som grave de um som agudo é a",
+        "options": [
+          "intensidade",
+          "duração",
+          "altura",
+          "timbre"
+        ],
+        "explanation": "Resposta correta («altura»): altura depende da frequência da onda sonora. Por que as demais estão erradas: «intensidade»: é o volume (forte ou fraco). «timbre»: distingue a \"cor\" do som de cada fonte. «duração»: é o tempo de permanência do som."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In music, the property of sound that distinguishes a low sound from a high sound is:",
+          "options": [
+            "intensity",
+            "duration",
+            "pitch",
+            "timbre"
+          ],
+          "explanation": "Correct answer (\"pitch\"): pitch depends on the frequency of the sound wave. Why the others are wrong: \"intensity\": volume (loud or soft). \"Timbre\": distinguishes the \"color\" of the sound from each source. \"Duration\": how long the sound lasts."
+        },
+        {
+          "locale": "es",
+          "prompt": "En música, la propiedad del sonido que permite distinguir un sonido grave de uno agudo es:",
+          "options": [
+            "intensidad",
+            "duración",
+            "altura",
+            "timbre"
+          ],
+          "explanation": "Respuesta correcta («altura»): la altura depende de la frecuencia de la onda sonora. Por qué las demás son incorrectas: «intensidad»: es el volumen (fuerte o débil). «Timbre»: distingue el «color» del sonido de cada fuente. «Duración»: es el tiempo que permanece el sonido."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "59ad1d03-6adf-ba33-f7bb-e7dcdb1d55c9",
+      "source_hash": "5f37017ca760e2be68aff36506cceaeb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Sendo i a unidade imaginária, qual é o valor de (1 + i)¹⁰ ÷ (1 − i)⁶?",
+        "options": [
+          "4",
+          "4i",
+          "−4",
+          "2"
+        ],
+        "explanation": "Como (1 + i)² = 2i, tem-se (1 + i)¹⁰ = (2i)⁵ = 32i. Como (1 − i)² = −2i, (1 − i)⁶ = (−2i)³ = −8i³ = 8i. A razão é 32i / 8i = 4. O valor −4 vem de errar o sinal de i³ (tratando-o como +i); 4i mantém i no quociente em vez de cancelá-lo; 2 resulta de usar potências com os expoentes trocados."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Given that i is the imaginary unit, what is the value of (1 + i)¹⁰ ÷ (1 − i)⁶?",
+          "options": [
+            "4",
+            "4i",
+            "−4",
+            "2"
+          ],
+          "explanation": "Since (1 + i)² = 2i, (1 + i)¹⁰ = (2i)⁵ = 32i. Since (1 − i)² = −2i, (1 − i)⁶ = (−2i)³ = −8i³ = 8i. The ratio is 32i / 8i = 4. The value −4 comes from getting the sign of i³ wrong (treating it as +i); 4i retains i in the quotient instead of cancelling it; 2 results from using powers with swapped exponents."
+        },
+        {
+          "locale": "es",
+          "prompt": "Si i es la unidad imaginaria, ¿cuál es el valor de (1 + i)¹⁰ ÷ (1 − i)⁶?",
+          "options": [
+            "4",
+            "4i",
+            "−4",
+            "2"
+          ],
+          "explanation": "Como (1 + i)² = 2i, se tiene (1 + i)¹⁰ = (2i)⁵ = 32i. Como (1 − i)² = −2i, (1 − i)⁶ = (−2i)³ = −8i³ = 8i. El cociente es 32i / 8i = 4. El valor −4 procede de equivocarse en el signo de i³ (tratándolo como +i); 4i mantiene i en el cociente en lugar de cancelarlo; 2 resulta de usar potencias con los exponentes intercambiados."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Trocar os expoentes 10 e 6 gera 1/4, não 2; revisar distrator.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "4f378b55-67b7-c2a8-e96e-574a7eaa8748",
+      "source_hash": "d38747f5c29a5082b95bf08c16d3251c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "arquitetura_computadores",
+      "family": "mixed_short_questions",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Converta o número binário 10110110 (inteiro sem sinal, 8 bits) para decimal.",
+        "options": [
+          "109",
+          "182",
+          "183",
+          "218"
+        ],
+        "explanation": "Pesos: 128+32+16+4+2 = 182. Errado: 109 vem de ler os bits de trás para frente (01101101); 183 soma um peso a mais (o bit 0 está em zero); 218 vem de somar pesos de bits incorretos. Sempre some apenas os pesos das posições com bit 1, da direita para a esquerda (1, 2, 4, 8...)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Convert the binary number 10110110 (8-bit unsigned integer) to decimal.",
+          "options": [
+            "109",
+            "182",
+            "183",
+            "218"
+          ],
+          "explanation": "Place values: 128+32+16+4+2 = 182. Incorrect: 109 comes from reading the bits backwards (01101101); 183 adds an extra place value (bit 0 is zero); 218 comes from adding incorrect bit weights. Always add only the weights of positions with a 1 bit, from right to left (1, 2, 4, 8...)."
+        },
+        {
+          "locale": "es",
+          "prompt": "Convierta el número binario 10110110 (entero sin signo de 8 bits) a decimal.",
+          "options": [
+            "109",
+            "182",
+            "183",
+            "218"
+          ],
+          "explanation": "Pesos: 128+32+16+4+2 = 182. Incorrecto: 109 procede de leer los bits al revés (01101101); 183 suma un peso adicional (el bit 0 vale cero); 218 procede de sumar pesos de bits incorrectos. Sume siempre solo los pesos de las posiciones con bit 1, de derecha a izquierda (1, 2, 4, 8...)."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "07cecc6f-6223-acde-d708-38a1528cf2ad",
+      "source_hash": "32ce8a76a475e19e74ec720ea07f22ec",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "logistica",
+      "family": "mixed_short_questions",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um armazém possui 1.050 posições-palete e, em certo dia, 840 estão ocupadas. Qual é a taxa de ocupação do armazém?",
+        "options": [
+          "84%",
+          "80%",
+          "125%",
+          "20%"
+        ],
+        "explanation": "Taxa de ocupação = posições ocupadas / posições totais = 840/1.050 = 80%. 20% é a taxa de ociosidade (posições livres). 125% resulta de inverter a razão (1.050/840). 84% usa 1.000 como base, valor que não corresponde à capacidade informada."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A warehouse has 1,050 pallet positions, of which 840 are occupied on a certain day. What is the warehouse occupancy rate?",
+          "options": [
+            "84%",
+            "80%",
+            "125%",
+            "20%"
+          ],
+          "explanation": "Occupancy rate = occupied positions / total positions = 840/1,050 = 80%. 20% is the vacancy rate (free positions). 125% results from reversing the ratio (1,050/840). 84% uses 1,000 as the base, which is not the stated capacity."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un almacén tiene 1.050 posiciones de palé y, en un día determinado, 840 están ocupadas. ¿Cuál es la tasa de ocupación del almacén?",
+          "options": [
+            "84%",
+            "80%",
+            "125%",
+            "20%"
+          ],
+          "explanation": "Tasa de ocupación = posiciones ocupadas / posiciones totales = 840/1.050 = 80%. El 20% es la tasa de desocupación (posiciones libres). El 125% resulta de invertir la razón (1.050/840). El 84% utiliza 1.000 como base, valor que no corresponde a la capacidad indicada."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "27536adf-46d2-9f71-636d-d9cdb2e7eca0",
+      "source_hash": "321e9bda060cd558cda4b67527e5972c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Qual é o valor da expressão (2⁵ · 4³) ÷ 8²?",
+        "options": [
+          "64",
+          "32",
+          "16",
+          "4"
+        ],
+        "explanation": "Escrevendo tudo na base 2: 4³ = (2²)³ = 2⁶ e 8² = (2³)² = 2⁶. A expressão fica 2⁵ · 2⁶ ÷ 2⁶ = 2⁵ = 32. O valor 4 vem de trocar 4³ por 2³, esquecendo de converter a base. O valor 64 trata 8² como 2⁵ (somando 3 + 2 em vez de multiplicar). O valor 16 transforma 4³ em 2⁵, somando 2 + 3 em vez de multiplicar os expoentes."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the value of the expression (2⁵ · 4³) ÷ 8²?",
+          "options": [
+            "64",
+            "32",
+            "16",
+            "4"
+          ],
+          "explanation": "Writing everything in base 2: 4³ = (2²)³ = 2⁶ and 8² = (2³)² = 2⁶. The expression becomes 2⁵ · 2⁶ ÷ 2⁶ = 2⁵ = 32. The value 4 comes from replacing 4³ with 2³, forgetting to convert the base. The value 64 treats 8² as 2⁵ (adding 3 + 2 instead of multiplying). The value 16 converts 4³ to 2⁵, adding 2 + 3 instead of multiplying the exponents."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es el valor de la expresión (2⁵ · 4³) ÷ 8²?",
+          "options": [
+            "64",
+            "32",
+            "16",
+            "4"
+          ],
+          "explanation": "Escribiendo todo en base 2: 4³ = (2²)³ = 2⁶ y 8² = (2³)² = 2⁶. La expresión queda 2⁵ · 2⁶ ÷ 2⁶ = 2⁵ = 32. El valor 4 procede de sustituir 4³ por 2³, olvidando convertir la base. El valor 64 trata 8² como 2⁵ (sumando 3 + 2 en lugar de multiplicar). El valor 16 convierte 4³ en 2⁵, sumando 2 + 3 en vez de multiplicar los exponentes."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "6fb829ce-b976-6674-a503-75f73079169c",
+      "source_hash": "87ca6a061445dd269cb857d864c07434",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "conhecimentos_bancarios",
+      "family": "mixed_short_questions",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma ação é negociada a R$ 50,00 e pagou R$ 3,50 por ação em dividendos nos últimos 12 meses. O dividend yield nesse período foi de:",
+        "options": [
+          "7,0%",
+          "14,3%",
+          "3,5%",
+          "6,5%"
+        ],
+        "explanation": "O dividend yield é o dividendo por ação dividido pelo preço: 3,50 / 50,00 = 7,0%. 14,3% resulta de inverter a divisão (50 / 3,50). 3,5% confunde o valor em reais com o percentual. 6,5% não corresponde ao cálculo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A share trades at R$ 50.00 and paid R$ 3.50 per share in dividends over the last 12 months. Its dividend yield for that period was:",
+          "options": [
+            "7.0%",
+            "14.3%",
+            "3.5%",
+            "6.5%"
+          ],
+          "explanation": "Dividend yield is the dividend per share divided by the price: 3.50 / 50.00 = 7.0%. 14.3% results from reversing the division (50 / 3.50). 3.5% confuses the amount in reais with the percentage. 6.5% does not correspond to the calculation."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una acción cotiza a R$ 50,00 y pagó R$ 3,50 por acción en dividendos durante los últimos 12 meses. Su rentabilidad por dividendo (dividend yield) en ese período fue:",
+          "options": [
+            "7,0%",
+            "14,3%",
+            "3,5%",
+            "6,5%"
+          ],
+          "explanation": "La rentabilidad por dividendo es el dividendo por acción dividido por el precio: 3,50 / 50,00 = 7,0%. El 14,3% resulta de invertir la división (50 / 3,50). El 3,5% confunde el importe en reales con el porcentaje. El 6,5% no corresponde al cálculo."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Inversão 50/3,50 = 14,2857, não 14,3% sem conversão percentual; revisar explicação.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "40bb325a-03b9-4e30-c3d3-6cf2527dbbaa",
+      "source_hash": "8c49ed81519e84be6f732fd689ac5c1d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "raciocinio_logico",
+      "family": "mixed_short_questions",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Observe a sequência: 2, 5, 11, 23, 47, ... Seguindo o mesmo padrão de formação, qual é o próximo termo?",
+        "options": [
+          "71",
+          "95",
+          "94",
+          "96"
+        ],
+        "explanation": "Cada termo é o dobro do anterior mais 1: 47·2+1 = 95. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 94 é 2·47 sem somar 1; 71 soma 24 (diferença anterior) em vez de 48; 96 dobra e soma 2 em vez de 1."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Observe the sequence: 2, 5, 11, 23, 47, ... Following the same pattern, what is the next term?",
+          "options": [
+            "71",
+            "95",
+            "94",
+            "96"
+          ],
+          "explanation": "Each term is twice the previous one plus 1: 47·2+1 = 95. Always check the unit and interpretation of the question before choosing. Why the others are wrong: 94 is 2·47 without adding 1; 71 adds 24 (the previous difference) instead of 48; 96 doubles and adds 2 instead of 1."
+        },
+        {
+          "locale": "es",
+          "prompt": "Observe la secuencia: 2, 5, 11, 23, 47, ... Siguiendo el mismo patrón de formación, ¿cuál es el siguiente término?",
+          "options": [
+            "71",
+            "95",
+            "94",
+            "96"
+          ],
+          "explanation": "Cada término es el doble del anterior más 1: 47·2+1 = 95. Compruebe siempre la unidad y la interpretación del enunciado antes de elegir. Por qué las demás son incorrectas: 94 es 2·47 sin sumar 1; 71 suma 24 (la diferencia anterior) en lugar de 48; 96 duplica y suma 2 en vez de 1."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "80e11928-d459-5434-760b-9858bc9e4ac9",
+      "source_hash": "84a43df2a1097cffd2024c2419c11153",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "arquitetura_computadores",
+      "family": "mixed_short_questions",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um byte guarda o inteiro com sinal em complemento de 2 igual a 11110100. Qual é o valor decimal?",
+        "options": [
+          "-11",
+          "-116",
+          "-12",
+          "244"
+        ],
+        "explanation": "O bit de sinal é 1, então o número é negativo. Invertendo os bits (00001011) e somando 1 obtém-se 00001100 = 12, logo -12. Errado: -116 é a leitura em sinal-magnitude; -11 esquece de somar 1 (complemento de 1); 244 é a leitura sem sinal, ignorando o bit de sinal."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A byte stores the signed two's-complement integer 11110100. What is its decimal value?",
+          "options": [
+            "-11",
+            "-116",
+            "-12",
+            "244"
+          ],
+          "explanation": "The sign bit is 1, so the number is negative. Inverting the bits (00001011) and adding 1 gives 00001100 = 12, hence -12. Incorrect: -116 is the sign-magnitude interpretation; -11 omits adding 1 (one's complement); 244 is the unsigned interpretation, ignoring the sign bit."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un byte almacena el entero con signo en complemento a dos 11110100. ¿Cuál es su valor decimal?",
+          "options": [
+            "-11",
+            "-116",
+            "-12",
+            "244"
+          ],
+          "explanation": "El bit de signo es 1, por lo que el número es negativo. Invirtiendo los bits (00001011) y sumando 1 se obtiene 00001100 = 12, por tanto -12. Incorrecto: -116 es la lectura en signo y magnitud; -11 olvida sumar 1 (complemento a uno); 244 es la lectura sin signo, ignorando el bit de signo."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "d9df52db-8c40-f86d-8c61-9f67947914d3",
+      "source_hash": "5e4a137567415fa8d9807367efde9e34",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Qual é o determinante da matriz de ordem 3 com linhas (1, 2, 0), (0, 3, 1) e (2, 0, 1)?",
+        "options": [
+          "7",
+          "−1",
+          "−7",
+          "3"
+        ],
+        "explanation": "Expandindo pela primeira linha: 1·(3·1 − 1·0) − 2·(0·1 − 1·2) + 0 = 3 − 2·(−2) = 3 + 4 = 7. O valor −1 soma o termo +2·(−2) com o sinal trocado, esquecendo de alternar o sinal do cofator. O valor 3 considera só o primeiro termo da expansão. O valor −7 troca o sinal do resultado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the determinant of the 3×3 matrix with rows (1, 2, 0), (0, 3, 1) and (2, 0, 1)?",
+          "options": [
+            "7",
+            "−1",
+            "−7",
+            "3"
+          ],
+          "explanation": "Expanding along the first row: 1·(3·1 − 1·0) − 2·(0·1 − 1·2) + 0 = 3 − 2·(−2) = 3 + 4 = 7. The value −1 adds the term +2·(−2) with the wrong sign, forgetting to alternate the cofactor sign. The value 3 considers only the first term of the expansion. The value −7 reverses the result's sign."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es el determinante de la matriz de orden 3 con filas (1, 2, 0), (0, 3, 1) y (2, 0, 1)?",
+          "options": [
+            "7",
+            "−1",
+            "−7",
+            "3"
+          ],
+          "explanation": "Desarrollando por la primera fila: 1·(3·1 − 1·0) − 2·(0·1 − 1·2) + 0 = 3 − 2·(−2) = 3 + 4 = 7. El valor −1 suma el término +2·(−2) con el signo equivocado, olvidando alternar el signo del cofactor. El valor 3 considera solo el primer término del desarrollo. El valor −7 cambia el signo del resultado."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "910a1a89-4ff5-ad44-09a8-fd2e770d8257",
+      "source_hash": "a32e7d82e7da9a65251bf0c846f5aa15",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A dízima periódica 0,2777... (o algarismo 7 se repete indefinidamente) é igual a qual fração irredutível?",
+        "options": [
+          "25/99",
+          "27/100",
+          "7/25",
+          "5/18"
+        ],
+        "explanation": "Seja x = 0,2777...; então 10x = 2,777... e 100x = 27,777.... Subtraindo, 90x = 25, logo x = 25/90 = 5/18. A fração 25/99 trata todo o “27” como período; 27/100 é a aproximação 0,27 truncada; 7/25 = 0,28 é um arredondamento, que não é igual à dízima."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which irreducible fraction equals the recurring decimal 0.2777... (the digit 7 repeats indefinitely)?",
+          "options": [
+            "25/99",
+            "27/100",
+            "7/25",
+            "5/18"
+          ],
+          "explanation": "Let x = 0.2777...; then 10x = 2.777... and 100x = 27.777.... Subtracting gives 90x = 25, hence x = 25/90 = 5/18. The fraction 25/99 treats the entire “27” as the repeating block; 27/100 is the truncated approximation 0.27; 7/25 = 0.28 is a rounded value, not equal to the recurring decimal."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿A qué fracción irreducible equivale el decimal periódico 0,2777... (el dígito 7 se repite indefinidamente)?",
+          "options": [
+            "25/99",
+            "27/100",
+            "7/25",
+            "5/18"
+          ],
+          "explanation": "Sea x = 0,2777...; entonces 10x = 2,777... y 100x = 27,777.... Restando, 90x = 25, por tanto x = 25/90 = 5/18. La fracción 25/99 trata todo el «27» como período; 27/100 es la aproximación truncada 0,27; 7/25 = 0,28 es un redondeo, que no equivale al decimal periódico."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "a50702b1-3679-e559-136c-5bee03a6072b",
+      "source_hash": "ebbe92ccd59fa9d832bba2129463d80c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "sistemas_operacionais",
+      "family": "mixed_short_questions",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um arquivo tem permissões -rwxr-xr-- . Qual valor numérico (octal) corresponde a elas?",
+        "options": [
+          "754",
+          "745",
+          "755",
+          "644"
+        ],
+        "explanation": "rwx = 4+2+1 = 7 (dono), r-x = 4+1 = 5 (grupo) e r-- = 4 (outros), logo 754. 745 troca as posições de grupo e outros; 755 daria r-x também aos outros; 644 corresponde a rw-r--r--, que não dá execução ao dono. Cada trio é somado separadamente: leitura vale 4, escrita 2 e execução 1."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A file has permissions -rwxr-xr-- . Which numeric (octal) value corresponds to them?",
+          "options": [
+            "754",
+            "745",
+            "755",
+            "644"
+          ],
+          "explanation": "rwx = 4+2+1 = 7 (owner), r-x = 4+1 = 5 (group) and r-- = 4 (others), hence 754. 745 swaps the group and others positions; 755 would give r-x to others as well; 644 corresponds to rw-r--r--, which does not give execute permission to the owner. Each triplet is added separately: read is 4, write 2 and execute 1."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un archivo tiene permisos -rwxr-xr-- . ¿Qué valor numérico (octal) les corresponde?",
+          "options": [
+            "754",
+            "745",
+            "755",
+            "644"
+          ],
+          "explanation": "rwx = 4+2+1 = 7 (propietario), r-x = 4+1 = 5 (grupo) y r-- = 4 (otros), por tanto 754. 745 intercambia las posiciones de grupo y otros; 755 daría r-x también a otros; 644 corresponde a rw-r--r--, que no da ejecución al propietario. Cada trío se suma por separado: lectura vale 4, escritura 2 y ejecución 1."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "0ed368f6-5e94-470b-65de-3b3b81e44a90",
+      "source_hash": "0228f4b34507c6eb99d5bd1afb8635ff",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_materiais",
+      "family": "mixed_short_questions",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em um mês, foram recebidos 250 pedidos de requisição ao almoxarifado e 235 foram atendidos integralmente e no prazo. Qual é o nível de serviço do almoxarifado?",
+        "options": [
+          "15%",
+          "85%",
+          "94%",
+          "6%"
+        ],
+        "explanation": "Nível de serviço = pedidos atendidos / pedidos recebidos = 235/250 = 94%. 6% é a taxa de falha (complemento); 15 é a quantidade absoluta de pedidos não atendidos; 85% não resulta de nenhum cálculo com os dados."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a month, 250 stockroom requisitions were received and 235 were fulfilled completely and on time. What is the stockroom service level?",
+          "options": [
+            "15%",
+            "85%",
+            "94%",
+            "6%"
+          ],
+          "explanation": "Service level = fulfilled requests / received requests = 235/250 = 94%. 6% is the failure rate (complement); 15 is the absolute number of unfulfilled requests; 85% does not result from any calculation using the data."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un mes se recibieron 250 solicitudes al almacén y 235 se atendieron íntegramente y a tiempo. ¿Cuál es el nivel de servicio del almacén?",
+          "options": [
+            "15%",
+            "85%",
+            "94%",
+            "6%"
+          ],
+          "explanation": "Nivel de servicio = solicitudes atendidas / solicitudes recibidas = 235/250 = 94%. El 6% es la tasa de fallo (complemento); 15 es la cantidad absoluta de solicitudes no atendidas; el 85% no resulta de ningún cálculo con los datos."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "10eec386-5d09-815f-ad66-00811010ac4e",
+      "source_hash": "bb143077710770dfc46f0ce3c8817969",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "arquitetura_computadores",
+      "family": "mixed_short_questions",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um disco rígido gira a 7.200 rpm. A latência rotacional média (meia volta) é aproximadamente:",
+        "options": [
+          "2,08 ms",
+          "4,17 ms",
+          "8,33 ms",
+          "16,7 ms"
+        ],
+        "explanation": "Uma volta leva 60/7200 s = 8,33 ms; em média espera-se meia volta: 4,17 ms. Errado: 8,33 ms é a volta completa (pior caso); 2,08 ms é um quarto de volta; 16,7 ms é a volta completa de um disco de 3.600 rpm (60/3600 s), ou seja, usa a velocidade errada."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A hard disk rotates at 7,200 rpm. The average rotational latency (half a revolution) is approximately:",
+          "options": [
+            "2.08 ms",
+            "4.17 ms",
+            "8.33 ms",
+            "16.7 ms"
+          ],
+          "explanation": "One revolution takes 60/7200 s = 8.33 ms; on average, the wait is half a revolution: 4.17 ms. Incorrect: 8.33 ms is a full revolution (worst case); 2.08 ms is a quarter revolution; 16.7 ms is a full revolution of a 3,600 rpm disk (60/3600 s), i.e., it uses the wrong speed."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un disco duro gira a 7.200 rpm. La latencia rotacional media (media vuelta) es aproximadamente:",
+          "options": [
+            "2,08 ms",
+            "4,17 ms",
+            "8,33 ms",
+            "16,7 ms"
+          ],
+          "explanation": "Una vuelta tarda 60/7200 s = 8,33 ms; en promedio se espera media vuelta: 4,17 ms. Incorrecto: 8,33 ms es la vuelta completa (peor caso); 2,08 ms es un cuarto de vuelta; 16,7 ms es la vuelta completa de un disco de 3.600 rpm (60/3600 s), es decir, utiliza la velocidad incorrecta."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "ebdd6805-3696-fe04-ae42-811af6a60bc5",
+      "source_hash": "8f25e3d08a9bc7616b3bb737a031ada4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "fisica",
+      "family": "mixed_short_questions",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um carro a 20 m/s freia com desaceleração constante de 5 m/s² até parar. Qual é a distância percorrida durante a frenagem?",
+        "options": [
+          "4 m",
+          "80 m",
+          "20 m",
+          "40 m"
+        ],
+        "explanation": "Pela equação de Torricelli, 0 = v² − 2·a·Δs, logo Δs = v²/2a = 400/10 = 40 m. O valor 80 m omite o fator 2 do denominador. O valor 4 m é o tempo de frenagem, em segundos. O valor 20 m é a velocidade inicial, sem relação com a distância."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A car traveling at 20 m/s brakes with constant deceleration of 5 m/s² until it stops. What distance does it travel while braking?",
+          "options": [
+            "4 m",
+            "80 m",
+            "20 m",
+            "40 m"
+          ],
+          "explanation": "Using the time-independent kinematic equation (Torricelli's equation), 0 = v² − 2·a·Δs, so Δs = v²/2a = 400/10 = 40 m. The value 80 m omits the factor 2 in the denominator. The value 4 m is the braking time, in seconds. The value 20 m is the initial speed, unrelated to the distance."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un automóvil a 20 m/s frena con desaceleración constante de 5 m/s² hasta detenerse. ¿Cuál es la distancia recorrida durante el frenado?",
+          "options": [
+            "4 m",
+            "80 m",
+            "20 m",
+            "40 m"
+          ],
+          "explanation": "Por la ecuación de Torricelli, 0 = v² − 2·a·Δs, por tanto Δs = v²/2a = 400/10 = 40 m. El valor 80 m omite el factor 2 del denominador. El valor 4 m es el tiempo de frenado, en segundos. El valor 20 m es la velocidad inicial, sin relación con la distancia."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "ff315fb5-b115-d826-61e6-944f2130b2fc",
+      "source_hash": "41799eeedd59449fff888e49976d8c49",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica",
+      "family": "mixed_short_questions",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Na sequência 4, 9, 14, 19, ..., cada termo supera o anterior em cinco unidades. Qual é o 40º termo?",
+        "options": [
+          "199",
+          "209",
+          "204",
+          "200"
+        ],
+        "explanation": "É uma PA com a₁ = 4 e razão 5. O termo geral é aₙ = a₁ + (n − 1)r, então a₄₀ = 4 + 39·5 = 199. O valor 204 usa n em vez de n − 1, contando uma razão a mais. O valor 209 usa n + 1, contando duas razões a mais. O valor 200 ignora o primeiro termo e só multiplica 40 por 5."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the sequence 4, 9, 14, 19, ..., each term exceeds the previous one by five units. What is the 40th term?",
+          "options": [
+            "199",
+            "209",
+            "204",
+            "200"
+          ],
+          "explanation": "It is an arithmetic progression with a₁ = 4 and common difference 5. The general term is aₙ = a₁ + (n − 1)r, so a₄₀ = 4 + 39·5 = 199. The value 204 uses n instead of n − 1, counting one extra difference. The value 209 uses n + 1, counting two extra differences. The value 200 ignores the first term and simply multiplies 40 by 5."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la secuencia 4, 9, 14, 19, ..., cada término supera al anterior en cinco unidades. ¿Cuál es el término 40.º?",
+          "options": [
+            "199",
+            "209",
+            "204",
+            "200"
+          ],
+          "explanation": "Es una progresión aritmética con a₁ = 4 y diferencia 5. El término general es aₙ = a₁ + (n − 1)r, por lo que a₄₀ = 4 + 39·5 = 199. El valor 204 utiliza n en vez de n − 1, contando una diferencia de más. El valor 209 utiliza n + 1, contando dos diferencias de más. El valor 200 ignora el primer término y solo multiplica 40 por 5."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "e27610dc-9476-3a9b-c8c5-48c821e46ba9",
+      "source_hash": "f8c6cbf7c59ed560071683d76c6b9ecb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "sistemas_operacionais",
+      "family": "mixed_short_questions",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Qual é o diretório raiz da hierarquia de arquivos em sistemas Linux?",
+        "options": [
+          "/root.",
+          "/ (barra).",
+          "/etc.",
+          "/home."
+        ],
+        "explanation": "A raiz da árvore de diretórios é a barra (/), ponto de partida de todos os caminhos absolutos; os demais diretórios descendem dela. /root é o diretório pessoal do superusuário, e não a raiz; /home guarda os diretórios dos usuários comuns; /etc guarda arquivos de configuração do sistema."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the root directory of the file hierarchy on Linux systems?",
+          "options": [
+            "/root.",
+            "/ (slash).",
+            "/etc.",
+            "/home."
+          ],
+          "explanation": "The root of the directory tree is the slash (/), the starting point of all absolute paths; the other directories descend from it. /root is the superuser's home directory, not the root; /home contains ordinary users' home directories; /etc contains system configuration files."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es el directorio raíz de la jerarquía de archivos en sistemas Linux?",
+          "options": [
+            "/root.",
+            "/ (barra).",
+            "/etc.",
+            "/home."
+          ],
+          "explanation": "La raíz del árbol de directorios es la barra (/), punto de partida de todas las rutas absolutas; los demás directorios descienden de ella. /root es el directorio personal del superusuario, no la raíz; /home guarda los directorios de los usuarios comunes; /etc guarda archivos de configuración del sistema."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "7a4e9c0b-6af8-31fe-b01d-560b1cb921e6",
+      "source_hash": "aebf3c5cb1a3f76a2441947ced5c0b1f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "arquitetura_computadores",
+      "family": "mixed_short_questions",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um sistema usa memória virtual com endereços virtuais de 32 bits e páginas de 4 KiB. Quantas páginas virtuais existem no espaço de endereçamento?",
+        "options": [
+          "4.096",
+          "1.048.576",
+          "1.024",
+          "4.194.304"
+        ],
+        "explanation": "Páginas de 4 KiB usam offset de 12 bits; o número da página tem 32-12 = 20 bits, logo 2²⁰ = 1.048.576 páginas. Errado: 4.096 é o tamanho da página em bytes (2¹²); 4.194.304 é 2²² (offset de 10 bits); 1.024 é 2¹⁰."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A system uses virtual memory with 32-bit virtual addresses and 4 KiB pages. How many virtual pages exist in the address space?",
+          "options": [
+            "4,096",
+            "1,048,576",
+            "1,024",
+            "4,194,304"
+          ],
+          "explanation": "4 KiB pages use a 12-bit offset; the page number has 32-12 = 20 bits, hence 2²⁰ = 1,048,576 pages. Incorrect: 4,096 is the page size in bytes (2¹²); 4,194,304 is 2²² (10-bit offset); 1,024 is 2¹⁰."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un sistema utiliza memoria virtual con direcciones virtuales de 32 bits y páginas de 4 KiB. ¿Cuántas páginas virtuales existen en el espacio de direcciones?",
+          "options": [
+            "4.096",
+            "1.048.576",
+            "1.024",
+            "4.194.304"
+          ],
+          "explanation": "Las páginas de 4 KiB utilizan un desplazamiento de 12 bits; el número de página tiene 32-12 = 20 bits, por tanto 2²⁰ = 1.048.576 páginas. Incorrecto: 4.096 es el tamaño de página en bytes (2¹²); 4.194.304 es 2²² (desplazamiento de 10 bits); 1.024 es 2¹⁰."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    }
+  ]
+}
