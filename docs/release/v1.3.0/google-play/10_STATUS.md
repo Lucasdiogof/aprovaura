@@ -42,3 +42,12 @@ Limites e rótulos do console; classificação IARC real; Data safety atual; per
 - AAB final: `C:\Users\lucas\aura-release\1.3.0+12-comercial-d774168pp-release.aab` · SHA-256: `123ba634a08fa0d9a1650510a5a68826c9d3510c61861426b895be85f89e456e` · versionCode/versionName: 12 / 1.3.0 (assinado com a chave de upload; jarsigner OK; x-aura-client e Supabase de producao presentes)
 - APK de teste: `C:\Users\lucas\aura-release\1.3.0+12-comercial-d774168pp-release.apk` · SHA-256: `8b4311c3aa727c0fd1c8ca9ba6290ea85ee3a7032265c233d95e47fc0b535256`
 - Commit final: `d774168` (codigo-fonte do app inalterado desde `d45bbb1`)
+
+
+## Atualização 01/12/2026 — RTDN Google Play (executado)
+- Projeto GCP `gen-lang-client-0711282501`: API Pub/Sub ativada; tópico `aprovaura-play-rtdn`; publisher concedido a `google-play-developer-notifications@system.gserviceaccount.com`; assinatura push autenticada (OIDC, conta de serviço do cofre, audience = URL de `payments-google`); Pub/Sub service agent com TokenCreator nessa conta.
+- Secrets `GOOGLE_PUBSUB_SA_EMAIL` e `GOOGLE_PUBSUB_AUDIENCE` do Supabase alinhados com a assinatura.
+- Play Console > Configuração da rentabilização: RTDN ativado com o tópico acima, conteúdo "subscrições e compras anuladas"; notificação de teste enviada e alterações guardadas.
+- Validação: chamada com token OIDC válido gerado pela conta de serviço retorna 200 `{"ok":true,"ignored":"type"}`; sem token retorna 401. Conta de serviço consulta `subscriptionsv2` e `voidedpurchases` (autorizada).
+- Testadores de licença: lucasdiogo1234@gmail.com já na lista "Aprovaura testadores" (RESPOND_NORMALLY).
+- Pendente: compra de teste com o app instalado pelo Play (a 1.3.0 está em análise em produção), IA de redação (ver estado dos provedores), ativação das flags.
