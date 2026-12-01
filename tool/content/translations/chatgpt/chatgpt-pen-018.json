@@ -1,0 +1,828 @@
+{
+  "batch_id": "chatgpt-pen-018",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Brazilian Penal Code references preserved; no current-law audit. Full template translation and numeric verification; independent linguistic review pending.",
+  "count": 17,
+  "translations_count": 34,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "153292f5-16b4-0bd6-7283-e456633dc3ae",
+      "source_hash": "897e1e4836afafab08657baa98782ba1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_penal",
+      "family": "continuidade_delitiva",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um agente praticou 6 crimes da mesma espécie, em condições de tempo, lugar e maneira de execução semelhantes, com penas de 4 anos; 3 anos; 5 anos e 6 meses; 1 ano e 6 meses; 7 anos; 2 anos. Reconhecida a continuidade delitiva (art. 71, caput, do CP), o juiz fixou o aumento de 1/2, compatível com o número de crimes. Qual é a pena final, em meses?",
+        "options": [
+          "126 meses",
+          "294 meses",
+          "276 meses",
+          "144 meses"
+        ],
+        "explanation": "Resolução: CP, art. 71: aplica-se a pena do crime mais grave (diversas as penas), aumentada de 1/6 a 2/3. Pena base = 84 meses; aumento de 1/2 → 84·(1 + 1/2) = 126 meses (não excede a soma, 276). O valor correto é 126 meses. Os demais valores vêm de erros comuns de raciocínio: 294 meses resulta de quem aplicou a fração a cada crime além do primeiro, cumulando o aumento; 144 meses resulta de quem somou a menor pena à pena mais grave já aumentada; 276 meses resulta de quem somou as penas (concurso material). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An offender committed 6 offenses of the same kind under similar conditions of time, place and manner of execution, with sentences of 4 years; 3 years; 5 years and 6 months; 1 year and 6 months; 7 years; 2 years. Having recognized a continuing offense (Article 71, main provision, of the Brazilian Penal Code), the judge set an increase of 1/2, consistent with the number of offenses. What is the final sentence, in months?",
+          "options": [
+            "126 months",
+            "294 months",
+            "276 months",
+            "144 months"
+          ],
+          "explanation": "Solution: Penal Code, Article 71: the sentence for the most serious offense (where the sentences differ) is applied, increased by 1/6 to 2/3. Base sentence = 84 months; increase of 1/2 → 84·(1 + 1/2) = 126 months (does not exceed the sum, 276). The correct value is 126 months. The other values result from common reasoning errors: 294 months comes from someone who applied the fraction to each offense beyond the first, accumulating the increase; 144 months comes from someone who added the shortest sentence to the most serious sentence after increasing it; 276 months comes from someone who added the sentences (material concurrence of offenses). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un autor cometió 6 delitos de la misma especie, en condiciones semejantes de tiempo, lugar y modo de ejecución, con penas de 4 años; 3 años; 5 años y 6 meses; 1 año y 6 meses; 7 años; 2 años. Reconocida la continuidad delictiva (art. 71, disposición principal, del Código Penal brasileño), el juez fijó un aumento de 1/2, compatible con el número de delitos. ¿Cuál es la pena final, en meses?",
+          "options": [
+            "126 meses",
+            "294 meses",
+            "276 meses",
+            "144 meses"
+          ],
+          "explanation": "Resolución: Código Penal, art. 71: se aplica la pena del delito más grave (cuando las penas son distintas), aumentada de 1/6 a 2/3. Pena base = 84 meses; aumento de 1/2 → 84·(1 + 1/2) = 126 meses (no supera la suma, 276). El valor correcto es 126 meses. Los demás valores provienen de errores comunes de razonamiento: 294 meses resulta de quien aplicó la fracción a cada delito posterior al primero, acumulando el aumento; 144 meses resulta de quien sumó la pena menor a la pena más grave ya aumentada; 276 meses resulta de quien sumó las penas (concurso real de delitos). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "1a482da6-67b4-54c2-9329-6435cec82ca3",
+      "source_hash": "624c04f2922904a8b792e1842f70a67d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_penal",
+      "family": "continuidade_delitiva",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um agente praticou 6 crimes da mesma espécie, em condições de tempo, lugar e maneira de execução semelhantes, com penas de 6 anos; 2 anos; 4 anos e 6 meses; 7 anos e 6 meses; 5 anos e 6 meses; 3 anos e 6 meses. Reconhecida a continuidade delitiva (art. 71, caput, do CP), o juiz fixou o aumento de 1/2, compatível com o número de crimes. Qual é a pena final, em meses?",
+        "options": [
+          "315 meses",
+          "135 meses",
+          "90 meses",
+          "159 meses"
+        ],
+        "explanation": "Resolução: CP, art. 71: aplica-se a pena do crime mais grave (diversas as penas), aumentada de 1/6 a 2/3. Pena base = 90 meses; aumento de 1/2 → 90·(1 + 1/2) = 135 meses (não excede a soma, 348). O valor correto é 135 meses. Os demais valores vêm de erros comuns de raciocínio: 90 meses resulta de quem aplicou só a pena mais grave, sem o aumento; 159 meses resulta de quem somou a menor pena à pena mais grave já aumentada; 315 meses resulta de quem aplicou a fração a cada crime além do primeiro, cumulando o aumento. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An offender committed 6 offenses of the same kind under similar conditions of time, place and manner of execution, with sentences of 6 years; 2 years; 4 years and 6 months; 7 years and 6 months; 5 years and 6 months; 3 years and 6 months. Having recognized a continuing offense (Article 71, main provision, of the Brazilian Penal Code), the judge set an increase of 1/2, consistent with the number of offenses. What is the final sentence, in months?",
+          "options": [
+            "315 months",
+            "135 months",
+            "90 months",
+            "159 months"
+          ],
+          "explanation": "Solution: Penal Code, Article 71: the sentence for the most serious offense (where the sentences differ) is applied, increased by 1/6 to 2/3. Base sentence = 90 months; increase of 1/2 → 90·(1 + 1/2) = 135 months (does not exceed the sum, 348). The correct value is 135 months. The other values result from common reasoning errors: 90 months comes from someone who applied only the most serious sentence without the increase; 159 months comes from someone who added the shortest sentence to the most serious sentence after increasing it; 315 months comes from someone who applied the fraction to each offense beyond the first, accumulating the increase. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un autor cometió 6 delitos de la misma especie, en condiciones semejantes de tiempo, lugar y modo de ejecución, con penas de 6 años; 2 años; 4 años y 6 meses; 7 años y 6 meses; 5 años y 6 meses; 3 años y 6 meses. Reconocida la continuidad delictiva (art. 71, disposición principal, del Código Penal brasileño), el juez fijó un aumento de 1/2, compatible con el número de delitos. ¿Cuál es la pena final, en meses?",
+          "options": [
+            "315 meses",
+            "135 meses",
+            "90 meses",
+            "159 meses"
+          ],
+          "explanation": "Resolución: Código Penal, art. 71: se aplica la pena del delito más grave (cuando las penas son distintas), aumentada de 1/6 a 2/3. Pena base = 90 meses; aumento de 1/2 → 90·(1 + 1/2) = 135 meses (no supera la suma, 348). El valor correcto es 135 meses. Los demás valores provienen de errores comunes de razonamiento: 90 meses resulta de quien aplicó solo la pena más grave, sin el aumento; 159 meses resulta de quien sumó la pena menor a la pena más grave ya aumentada; 315 meses resulta de quien aplicó la fracción a cada delito posterior al primero, acumulando el aumento. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "292ca5d0-c07b-acc5-0fa2-bacae4da771d",
+      "source_hash": "1670ca4b640e954db2aa1b3ae1f8ca8d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_penal",
+      "family": "concurso_material",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um agente praticou, mediante mais de uma ação, 3 crimes distintos, e foram aplicadas as penas privativas de liberdade de 3 anos; 3 anos e 6 meses; 2 anos e 6 meses, respectivamente. Reconhecido o concurso material (art. 69 do CP), qual é a pena total, em meses?",
+        "options": [
+          "49 meses",
+          "36 meses",
+          "108 meses",
+          "126 meses"
+        ],
+        "explanation": "Resolução: CP, art. 69: no concurso material aplicam-se cumulativamente as penas. Soma = 36 + 42 + 30 = 108 meses. O valor correto é 108 meses. Os demais valores vêm de erros comuns de raciocínio: 49 meses resulta de quem aplicou continuidade delitiva (aumento de 1/6) em vez de somar as penas; 36 meses resulta de quem calculou a média das penas; 126 meses resulta de quem multiplicou a pena do crime mais grave pelo número de crimes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An offender committed 3 separate offenses through more than one act, and custodial sentences of 3 years; 3 years and 6 months; 2 years and 6 months were imposed, respectively. Given the recognition of material concurrence of offenses (Article 69 of the Brazilian Penal Code), what is the total sentence, in months?",
+          "options": [
+            "49 months",
+            "36 months",
+            "108 months",
+            "126 months"
+          ],
+          "explanation": "Solution: Penal Code, Article 69: in material concurrence of offenses, the sentences are applied cumulatively. Sum = 36 + 42 + 30 = 108 months. The correct value is 108 months. The other values result from common reasoning errors: 49 months comes from someone who applied the continuing-offense rule (an increase of 1/6) instead of adding the sentences; 36 months comes from someone who calculated the average of the sentences; 126 months comes from someone who multiplied the sentence for the most serious offense by the number of offenses. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un autor cometió, mediante más de una acción, 3 delitos distintos, y se impusieron penas privativas de libertad de 3 años; 3 años y 6 meses; 2 años y 6 meses, respectivamente. Reconocido el concurso real de delitos (art. 69 del Código Penal brasileño), ¿cuál es la pena total, en meses?",
+          "options": [
+            "49 meses",
+            "36 meses",
+            "108 meses",
+            "126 meses"
+          ],
+          "explanation": "Resolución: Código Penal, art. 69: en el concurso real se aplican las penas acumulativamente. Suma = 36 + 42 + 30 = 108 meses. El valor correcto es 108 meses. Los demás valores provienen de errores comunes de razonamiento: 49 meses resulta de quien aplicó la continuidad delictiva (aumento de 1/6) en lugar de sumar las penas; 36 meses resulta de quien calculó la media de las penas; 126 meses resulta de quien multiplicó la pena del delito más grave por el número de delitos. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "32fc0e7d-810b-cfe9-bda2-e5f0a0e7c81d",
+      "source_hash": "2a6847cab9ca419befc2ae094cfeeda3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_penal",
+      "family": "continuidade_delitiva",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um agente praticou 6 crimes da mesma espécie, em condições de tempo, lugar e maneira de execução semelhantes, com penas de 2 anos; 5 anos e 6 meses; 8 anos; 6 anos e 6 meses; 5 anos; 7 anos. Reconhecida a continuidade delitiva (art. 71, caput, do CP), o juiz fixou o aumento de 1/2, compatível com o número de crimes. Qual é a pena final, em meses?",
+        "options": [
+          "96 meses",
+          "48 meses",
+          "36 meses",
+          "144 meses"
+        ],
+        "explanation": "Resolução: CP, art. 71: aplica-se a pena do crime mais grave (diversas as penas), aumentada de 1/6 a 2/3. Pena base = 96 meses; aumento de 1/2 → 96·(1 + 1/2) = 144 meses (não excede a soma, 408). O valor correto é 144 meses. Os demais valores vêm de erros comuns de raciocínio: 48 meses resulta de quem calculou apenas o acréscimo, sem somar à pena base; 36 meses resulta de quem aplicou o aumento à menor pena; 96 meses resulta de quem aplicou só a pena mais grave, sem o aumento. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An offender committed 6 offenses of the same kind under similar conditions of time, place and manner of execution, with sentences of 2 years; 5 years and 6 months; 8 years; 6 years and 6 months; 5 years; 7 years. Having recognized a continuing offense (Article 71, main provision, of the Brazilian Penal Code), the judge set an increase of 1/2, consistent with the number of offenses. What is the final sentence, in months?",
+          "options": [
+            "96 months",
+            "48 months",
+            "36 months",
+            "144 months"
+          ],
+          "explanation": "Solution: Penal Code, Article 71: the sentence for the most serious offense (where the sentences differ) is applied, increased by 1/6 to 2/3. Base sentence = 96 months; increase of 1/2 → 96·(1 + 1/2) = 144 months (does not exceed the sum, 408). The correct value is 144 months. The other values result from common reasoning errors: 48 months comes from someone who calculated only the increase without adding it to the base sentence; 36 months comes from someone who applied the increase to the shortest sentence; 96 months comes from someone who applied only the most serious sentence without the increase. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un autor cometió 6 delitos de la misma especie, en condiciones semejantes de tiempo, lugar y modo de ejecución, con penas de 2 años; 5 años y 6 meses; 8 años; 6 años y 6 meses; 5 años; 7 años. Reconocida la continuidad delictiva (art. 71, disposición principal, del Código Penal brasileño), el juez fijó un aumento de 1/2, compatible con el número de delitos. ¿Cuál es la pena final, en meses?",
+          "options": [
+            "96 meses",
+            "48 meses",
+            "36 meses",
+            "144 meses"
+          ],
+          "explanation": "Resolución: Código Penal, art. 71: se aplica la pena del delito más grave (cuando las penas son distintas), aumentada de 1/6 a 2/3. Pena base = 96 meses; aumento de 1/2 → 96·(1 + 1/2) = 144 meses (no supera la suma, 408). El valor correcto es 144 meses. Los demás valores provienen de errores comunes de razonamiento: 48 meses resulta de quien calculó solo el incremento sin sumarlo a la pena base; 36 meses resulta de quien aplicó el aumento a la pena menor; 96 meses resulta de quien aplicó solo la pena más grave, sin el aumento. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "49863808-4650-b54f-3a4e-7ccd2f05bcc2",
+      "source_hash": "4c1c1e5cb6972191f857917ebd59b3fa",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_penal",
+      "family": "concurso_material",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um agente praticou, mediante mais de uma ação, 4 crimes distintos, e foram aplicadas as penas privativas de liberdade de 5 anos e 6 meses; 2 anos e 6 meses; 4 anos e 6 meses; 1 ano, respectivamente. Reconhecido o concurso material (art. 69 do CP), qual é a pena total, em meses?",
+        "options": [
+          "264 meses",
+          "150 meses",
+          "66 meses",
+          "162 meses"
+        ],
+        "explanation": "Resolução: CP, art. 69: no concurso material aplicam-se cumulativamente as penas. Soma = 66 + 30 + 54 + 12 = 162 meses. O valor correto é 162 meses. Os demais valores vêm de erros comuns de raciocínio: 66 meses resulta de quem considerou apenas a pena do crime mais grave, desprezando as demais; 150 meses resulta de quem desprezou a menor pena; 264 meses resulta de quem multiplicou a pena do crime mais grave pelo número de crimes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An offender committed 4 separate offenses through more than one act, and custodial sentences of 5 years and 6 months; 2 years and 6 months; 4 years and 6 months; 1 year were imposed, respectively. Given the recognition of material concurrence of offenses (Article 69 of the Brazilian Penal Code), what is the total sentence, in months?",
+          "options": [
+            "264 months",
+            "150 months",
+            "66 months",
+            "162 months"
+          ],
+          "explanation": "Solution: Penal Code, Article 69: in material concurrence of offenses, the sentences are applied cumulatively. Sum = 66 + 30 + 54 + 12 = 162 months. The correct value is 162 months. The other values result from common reasoning errors: 66 months comes from someone who considered only the sentence for the most serious offense, disregarding the others; 150 months comes from someone who disregarded the shortest sentence; 264 months comes from someone who multiplied the sentence for the most serious offense by the number of offenses. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un autor cometió, mediante más de una acción, 4 delitos distintos, y se impusieron penas privativas de libertad de 5 años y 6 meses; 2 años y 6 meses; 4 años y 6 meses; 1 año, respectivamente. Reconocido el concurso real de delitos (art. 69 del Código Penal brasileño), ¿cuál es la pena total, en meses?",
+          "options": [
+            "264 meses",
+            "150 meses",
+            "66 meses",
+            "162 meses"
+          ],
+          "explanation": "Resolución: Código Penal, art. 69: en el concurso real se aplican las penas acumulativamente. Suma = 66 + 30 + 54 + 12 = 162 meses. El valor correcto es 162 meses. Los demás valores provienen de errores comunes de razonamiento: 66 meses resulta de quien consideró solo la pena del delito más grave, descartando las demás; 150 meses resulta de quien descartó la pena menor; 264 meses resulta de quien multiplicó la pena del delito más grave por el número de delitos. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "6383b133-4b35-50a1-8bab-f8d55bc31a8e",
+      "source_hash": "fa7a2588ff7b97175db696f2d27f5323",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_penal",
+      "family": "concurso_material",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um agente praticou, mediante mais de uma ação, 4 crimes distintos, e foram aplicadas as penas privativas de liberdade de 1 ano e 6 meses; 4 anos; 3 anos; 5 anos, respectivamente. Reconhecido o concurso material (art. 69 do CP), qual é a pena total, em meses?",
+        "options": [
+          "144 meses",
+          "162 meses",
+          "70 meses",
+          "60 meses"
+        ],
+        "explanation": "Resolução: CP, art. 69: no concurso material aplicam-se cumulativamente as penas. Soma = 18 + 48 + 36 + 60 = 162 meses. O valor correto é 162 meses. Os demais valores vêm de erros comuns de raciocínio: 70 meses resulta de quem aplicou continuidade delitiva (aumento de 1/6) em vez de somar as penas; 60 meses resulta de quem considerou apenas a pena do crime mais grave, desprezando as demais; 144 meses resulta de quem desprezou a menor pena. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An offender committed 4 separate offenses through more than one act, and custodial sentences of 1 year and 6 months; 4 years; 3 years; 5 years were imposed, respectively. Given the recognition of material concurrence of offenses (Article 69 of the Brazilian Penal Code), what is the total sentence, in months?",
+          "options": [
+            "144 months",
+            "162 months",
+            "70 months",
+            "60 months"
+          ],
+          "explanation": "Solution: Penal Code, Article 69: in material concurrence of offenses, the sentences are applied cumulatively. Sum = 18 + 48 + 36 + 60 = 162 months. The correct value is 162 months. The other values result from common reasoning errors: 70 months comes from someone who applied the continuing-offense rule (an increase of 1/6) instead of adding the sentences; 60 months comes from someone who considered only the sentence for the most serious offense, disregarding the others; 144 months comes from someone who disregarded the shortest sentence. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un autor cometió, mediante más de una acción, 4 delitos distintos, y se impusieron penas privativas de libertad de 1 año y 6 meses; 4 años; 3 años; 5 años, respectivamente. Reconocido el concurso real de delitos (art. 69 del Código Penal brasileño), ¿cuál es la pena total, en meses?",
+          "options": [
+            "144 meses",
+            "162 meses",
+            "70 meses",
+            "60 meses"
+          ],
+          "explanation": "Resolución: Código Penal, art. 69: en el concurso real se aplican las penas acumulativamente. Suma = 18 + 48 + 36 + 60 = 162 meses. El valor correcto es 162 meses. Los demás valores provienen de errores comunes de razonamiento: 70 meses resulta de quien aplicó la continuidad delictiva (aumento de 1/6) en lugar de sumar las penas; 60 meses resulta de quien consideró solo la pena del delito más grave, descartando las demás; 144 meses resulta de quien descartó la pena menor. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "76031015-cad4-ed2f-95d6-c4dc24b7b328",
+      "source_hash": "e38b01369fdae576eb0bb56a3eef93ba",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_penal",
+      "family": "continuidade_delitiva",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um agente praticou 4 crimes da mesma espécie, em condições de tempo, lugar e maneira de execução semelhantes, com penas de 5 anos e 6 meses; 8 anos; 4 anos e 6 meses; 1 ano e 6 meses. Reconhecida a continuidade delitiva (art. 71, caput, do CP), o juiz fixou o aumento de 1/4, compatível com o número de crimes. Qual é a pena final, em meses?",
+        "options": [
+          "73,12 meses",
+          "234 meses",
+          "22,50 meses",
+          "120 meses"
+        ],
+        "explanation": "Resolução: CP, art. 71: aplica-se a pena do crime mais grave (diversas as penas), aumentada de 1/6 a 2/3. Pena base = 96 meses; aumento de 1/4 → 96·(1 + 1/4) = 120 meses (não excede a soma, 234). O valor correto é 120 meses. Os demais valores vêm de erros comuns de raciocínio: 22,50 meses resulta de quem aplicou o aumento à menor pena; 73,12 meses resulta de quem aumentou a média das penas; 234 meses resulta de quem somou as penas (concurso material). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An offender committed 4 offenses of the same kind under similar conditions of time, place and manner of execution, with sentences of 5 years and 6 months; 8 years; 4 years and 6 months; 1 year and 6 months. Having recognized a continuing offense (Article 71, main provision, of the Brazilian Penal Code), the judge set an increase of 1/4, consistent with the number of offenses. What is the final sentence, in months?",
+          "options": [
+            "73.12 months",
+            "234 months",
+            "22.50 months",
+            "120 months"
+          ],
+          "explanation": "Solution: Penal Code, Article 71: the sentence for the most serious offense (where the sentences differ) is applied, increased by 1/6 to 2/3. Base sentence = 96 months; increase of 1/4 → 96·(1 + 1/4) = 120 months (does not exceed the sum, 234). The correct value is 120 months. The other values result from common reasoning errors: 22.50 months comes from someone who applied the increase to the shortest sentence; 73.12 months comes from someone who increased the average of the sentences; 234 months comes from someone who added the sentences (material concurrence of offenses). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un autor cometió 4 delitos de la misma especie, en condiciones semejantes de tiempo, lugar y modo de ejecución, con penas de 5 años y 6 meses; 8 años; 4 años y 6 meses; 1 año y 6 meses. Reconocida la continuidad delictiva (art. 71, disposición principal, del Código Penal brasileño), el juez fijó un aumento de 1/4, compatible con el número de delitos. ¿Cuál es la pena final, en meses?",
+          "options": [
+            "73,12 meses",
+            "234 meses",
+            "22,50 meses",
+            "120 meses"
+          ],
+          "explanation": "Resolución: Código Penal, art. 71: se aplica la pena del delito más grave (cuando las penas son distintas), aumentada de 1/6 a 2/3. Pena base = 96 meses; aumento de 1/4 → 96·(1 + 1/4) = 120 meses (no supera la suma, 234). El valor correcto es 120 meses. Los demás valores provienen de errores comunes de razonamiento: 22,50 meses resulta de quien aplicó el aumento a la pena menor; 73,12 meses resulta de quien aumentó la media de las penas; 234 meses resulta de quien sumó las penas (concurso real de delitos). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "771c5b98-6de8-b498-d446-6bd9324339a3",
+      "source_hash": "f0c4f1f6ccae4c00724328a281328189",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_penal",
+      "family": "concurso_material",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um agente praticou, mediante mais de uma ação, 3 crimes distintos, e foram aplicadas as penas privativas de liberdade de 2 anos e 6 meses; 8 anos; 5 anos, respectivamente. Reconhecido o concurso material (art. 69 do CP), qual é a pena total, em meses?",
+        "options": [
+          "186 meses",
+          "62 meses",
+          "279 meses",
+          "96 meses"
+        ],
+        "explanation": "Resolução: CP, art. 69: no concurso material aplicam-se cumulativamente as penas. Soma = 30 + 96 + 60 = 186 meses. O valor correto é 186 meses. Os demais valores vêm de erros comuns de raciocínio: 96 meses resulta de quem considerou apenas a pena do crime mais grave, desprezando as demais; 62 meses resulta de quem calculou a média das penas; 279 meses resulta de quem somou as penas e aplicou aumento de 1/2. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An offender committed 3 separate offenses through more than one act, and custodial sentences of 2 years and 6 months; 8 years; 5 years were imposed, respectively. Given the recognition of material concurrence of offenses (Article 69 of the Brazilian Penal Code), what is the total sentence, in months?",
+          "options": [
+            "186 months",
+            "62 months",
+            "279 months",
+            "96 months"
+          ],
+          "explanation": "Solution: Penal Code, Article 69: in material concurrence of offenses, the sentences are applied cumulatively. Sum = 30 + 96 + 60 = 186 months. The correct value is 186 months. The other values result from common reasoning errors: 96 months comes from someone who considered only the sentence for the most serious offense, disregarding the others; 62 months comes from someone who calculated the average of the sentences; 279 months comes from someone who added the sentences and applied an increase of 1/2. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un autor cometió, mediante más de una acción, 3 delitos distintos, y se impusieron penas privativas de libertad de 2 años y 6 meses; 8 años; 5 años, respectivamente. Reconocido el concurso real de delitos (art. 69 del Código Penal brasileño), ¿cuál es la pena total, en meses?",
+          "options": [
+            "186 meses",
+            "62 meses",
+            "279 meses",
+            "96 meses"
+          ],
+          "explanation": "Resolución: Código Penal, art. 69: en el concurso real se aplican las penas acumulativamente. Suma = 30 + 96 + 60 = 186 meses. El valor correcto es 186 meses. Los demás valores provienen de errores comunes de razonamiento: 96 meses resulta de quien consideró solo la pena del delito más grave, descartando las demás; 62 meses resulta de quien calculó la media de las penas; 279 meses resulta de quien sumó las penas y aplicó un aumento de 1/2. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "771f7b5d-0b7a-a089-d2e7-b1a883a598c4",
+      "source_hash": "f1a7a7d833be5313f61c362b612ad60d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_penal",
+      "family": "continuidade_delitiva",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um agente praticou 5 crimes da mesma espécie, em condições de tempo, lugar e maneira de execução semelhantes, com penas de 7 anos e 6 meses; 6 anos e 6 meses; 2 anos e 6 meses; 2 anos; 1 ano e 6 meses. Reconhecida a continuidade delitiva (art. 71, caput, do CP), o juiz fixou o aumento de 1/3, compatível com o número de crimes. Qual é a pena final, em meses?",
+        "options": [
+          "120 meses",
+          "64 meses",
+          "210 meses",
+          "24 meses"
+        ],
+        "explanation": "Resolução: CP, art. 71: aplica-se a pena do crime mais grave (diversas as penas), aumentada de 1/6 a 2/3. Pena base = 90 meses; aumento de 1/3 → 90·(1 + 1/3) = 120 meses (não excede a soma, 240). O valor correto é 120 meses. Os demais valores vêm de erros comuns de raciocínio: 64 meses resulta de quem aumentou a média das penas; 24 meses resulta de quem aplicou o aumento à menor pena; 210 meses resulta de quem aplicou a fração a cada crime além do primeiro, cumulando o aumento. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An offender committed 5 offenses of the same kind under similar conditions of time, place and manner of execution, with sentences of 7 years and 6 months; 6 years and 6 months; 2 years and 6 months; 2 years; 1 year and 6 months. Having recognized a continuing offense (Article 71, main provision, of the Brazilian Penal Code), the judge set an increase of 1/3, consistent with the number of offenses. What is the final sentence, in months?",
+          "options": [
+            "120 months",
+            "64 months",
+            "210 months",
+            "24 months"
+          ],
+          "explanation": "Solution: Penal Code, Article 71: the sentence for the most serious offense (where the sentences differ) is applied, increased by 1/6 to 2/3. Base sentence = 90 months; increase of 1/3 → 90·(1 + 1/3) = 120 months (does not exceed the sum, 240). The correct value is 120 months. The other values result from common reasoning errors: 64 months comes from someone who increased the average of the sentences; 24 months comes from someone who applied the increase to the shortest sentence; 210 months comes from someone who applied the fraction to each offense beyond the first, accumulating the increase. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un autor cometió 5 delitos de la misma especie, en condiciones semejantes de tiempo, lugar y modo de ejecución, con penas de 7 años y 6 meses; 6 años y 6 meses; 2 años y 6 meses; 2 años; 1 año y 6 meses. Reconocida la continuidad delictiva (art. 71, disposición principal, del Código Penal brasileño), el juez fijó un aumento de 1/3, compatible con el número de delitos. ¿Cuál es la pena final, en meses?",
+          "options": [
+            "120 meses",
+            "64 meses",
+            "210 meses",
+            "24 meses"
+          ],
+          "explanation": "Resolución: Código Penal, art. 71: se aplica la pena del delito más grave (cuando las penas son distintas), aumentada de 1/6 a 2/3. Pena base = 90 meses; aumento de 1/3 → 90·(1 + 1/3) = 120 meses (no supera la suma, 240). El valor correcto es 120 meses. Los demás valores provienen de errores comunes de razonamiento: 64 meses resulta de quien aumentó la media de las penas; 24 meses resulta de quien aplicó el aumento a la pena menor; 210 meses resulta de quien aplicó la fracción a cada delito posterior al primero, acumulando el aumento. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "799b3fe3-e249-f23c-4137-9151f3f14d4a",
+      "source_hash": "26315ce4939eef252b292fab0b9af9e3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_penal",
+      "family": "concurso_material",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um agente praticou, mediante mais de uma ação, 4 crimes distintos, e foram aplicadas as penas privativas de liberdade de 3 anos e 6 meses; 5 anos; 1 ano e 6 meses; 2 anos, respectivamente. Reconhecido o concurso material (art. 69 do CP), qual é a pena total, em meses?",
+        "options": [
+          "216 meses",
+          "240 meses",
+          "144 meses",
+          "126 meses"
+        ],
+        "explanation": "Resolução: CP, art. 69: no concurso material aplicam-se cumulativamente as penas. Soma = 42 + 60 + 18 + 24 = 144 meses. O valor correto é 144 meses. Os demais valores vêm de erros comuns de raciocínio: 126 meses resulta de quem desprezou a menor pena; 216 meses resulta de quem somou as penas e aplicou aumento de 1/2; 240 meses resulta de quem multiplicou a pena do crime mais grave pelo número de crimes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An offender committed 4 separate offenses through more than one act, and custodial sentences of 3 years and 6 months; 5 years; 1 year and 6 months; 2 years were imposed, respectively. Given the recognition of material concurrence of offenses (Article 69 of the Brazilian Penal Code), what is the total sentence, in months?",
+          "options": [
+            "216 months",
+            "240 months",
+            "144 months",
+            "126 months"
+          ],
+          "explanation": "Solution: Penal Code, Article 69: in material concurrence of offenses, the sentences are applied cumulatively. Sum = 42 + 60 + 18 + 24 = 144 months. The correct value is 144 months. The other values result from common reasoning errors: 126 months comes from someone who disregarded the shortest sentence; 216 months comes from someone who added the sentences and applied an increase of 1/2; 240 months comes from someone who multiplied the sentence for the most serious offense by the number of offenses. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un autor cometió, mediante más de una acción, 4 delitos distintos, y se impusieron penas privativas de libertad de 3 años y 6 meses; 5 años; 1 año y 6 meses; 2 años, respectivamente. Reconocido el concurso real de delitos (art. 69 del Código Penal brasileño), ¿cuál es la pena total, en meses?",
+          "options": [
+            "216 meses",
+            "240 meses",
+            "144 meses",
+            "126 meses"
+          ],
+          "explanation": "Resolución: Código Penal, art. 69: en el concurso real se aplican las penas acumulativamente. Suma = 42 + 60 + 18 + 24 = 144 meses. El valor correcto es 144 meses. Los demás valores provienen de errores comunes de razonamiento: 126 meses resulta de quien descartó la pena menor; 216 meses resulta de quien sumó las penas y aplicó un aumento de 1/2; 240 meses resulta de quien multiplicó la pena del delito más grave por el número de delitos. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "868478cc-a18f-5b69-8ff3-d3325cf693bd",
+      "source_hash": "9058e7f4bce1d4c58f18299bfbef6b8e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_penal",
+      "family": "concurso_material",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um agente praticou, mediante mais de uma ação, 3 crimes distintos, e foram aplicadas as penas privativas de liberdade de 4 anos; 6 anos; 3 anos, respectivamente. Reconhecido o concurso material (art. 69 do CP), qual é a pena total, em meses?",
+        "options": [
+          "216 meses",
+          "156 meses",
+          "182 meses",
+          "234 meses"
+        ],
+        "explanation": "Resolução: CP, art. 69: no concurso material aplicam-se cumulativamente as penas. Soma = 48 + 72 + 36 = 156 meses. O valor correto é 156 meses. Os demais valores vêm de erros comuns de raciocínio: 216 meses resulta de quem multiplicou a pena do crime mais grave pelo número de crimes; 234 meses resulta de quem somou as penas e aplicou aumento de 1/2; 182 meses resulta de quem somou as penas e ainda aplicou o aumento de 1/6 da continuidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An offender committed 3 separate offenses through more than one act, and custodial sentences of 4 years; 6 years; 3 years were imposed, respectively. Given the recognition of material concurrence of offenses (Article 69 of the Brazilian Penal Code), what is the total sentence, in months?",
+          "options": [
+            "216 months",
+            "156 months",
+            "182 months",
+            "234 months"
+          ],
+          "explanation": "Solution: Penal Code, Article 69: in material concurrence of offenses, the sentences are applied cumulatively. Sum = 48 + 72 + 36 = 156 months. The correct value is 156 months. The other values result from common reasoning errors: 216 months comes from someone who multiplied the sentence for the most serious offense by the number of offenses; 234 months comes from someone who added the sentences and applied an increase of 1/2; 182 months comes from someone who added the sentences and also applied the 1/6 increase for a continuing offense. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un autor cometió, mediante más de una acción, 3 delitos distintos, y se impusieron penas privativas de libertad de 4 años; 6 años; 3 años, respectivamente. Reconocido el concurso real de delitos (art. 69 del Código Penal brasileño), ¿cuál es la pena total, en meses?",
+          "options": [
+            "216 meses",
+            "156 meses",
+            "182 meses",
+            "234 meses"
+          ],
+          "explanation": "Resolución: Código Penal, art. 69: en el concurso real se aplican las penas acumulativamente. Suma = 48 + 72 + 36 = 156 meses. El valor correcto es 156 meses. Los demás valores provienen de errores comunes de razonamiento: 216 meses resulta de quien multiplicó la pena del delito más grave por el número de delitos; 234 meses resulta de quien sumó las penas y aplicó un aumento de 1/2; 182 meses resulta de quien sumó las penas y además aplicó el aumento de 1/6 de la continuidad delictiva. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "9976892e-ab6d-f561-0511-c061565ed95e",
+      "source_hash": "32f60069e8c8bce4ce9e119779aabe2c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_penal",
+      "family": "concurso_material",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um agente praticou, mediante mais de uma ação, 4 crimes distintos, e foram aplicadas as penas privativas de liberdade de 2 anos e 6 meses; 4 anos; 2 anos; 6 anos, respectivamente. Reconhecido o concurso material (art. 69 do CP), qual é a pena total, em meses?",
+        "options": [
+          "174 meses",
+          "150 meses",
+          "43,50 meses",
+          "84 meses"
+        ],
+        "explanation": "Resolução: CP, art. 69: no concurso material aplicam-se cumulativamente as penas. Soma = 30 + 48 + 24 + 72 = 174 meses. O valor correto é 174 meses. Os demais valores vêm de erros comuns de raciocínio: 43,50 meses resulta de quem calculou a média das penas; 84 meses resulta de quem aplicou continuidade delitiva (aumento de 1/6) em vez de somar as penas; 150 meses resulta de quem desprezou a menor pena. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An offender committed 4 separate offenses through more than one act, and custodial sentences of 2 years and 6 months; 4 years; 2 years; 6 years were imposed, respectively. Given the recognition of material concurrence of offenses (Article 69 of the Brazilian Penal Code), what is the total sentence, in months?",
+          "options": [
+            "174 months",
+            "150 months",
+            "43.50 months",
+            "84 months"
+          ],
+          "explanation": "Solution: Penal Code, Article 69: in material concurrence of offenses, the sentences are applied cumulatively. Sum = 30 + 48 + 24 + 72 = 174 months. The correct value is 174 months. The other values result from common reasoning errors: 43.50 months comes from someone who calculated the average of the sentences; 84 months comes from someone who applied the continuing-offense rule (an increase of 1/6) instead of adding the sentences; 150 months comes from someone who disregarded the shortest sentence. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un autor cometió, mediante más de una acción, 4 delitos distintos, y se impusieron penas privativas de libertad de 2 años y 6 meses; 4 años; 2 años; 6 años, respectivamente. Reconocido el concurso real de delitos (art. 69 del Código Penal brasileño), ¿cuál es la pena total, en meses?",
+          "options": [
+            "174 meses",
+            "150 meses",
+            "43,50 meses",
+            "84 meses"
+          ],
+          "explanation": "Resolución: Código Penal, art. 69: en el concurso real se aplican las penas acumulativamente. Suma = 30 + 48 + 24 + 72 = 174 meses. El valor correcto es 174 meses. Los demás valores provienen de errores comunes de razonamiento: 43,50 meses resulta de quien calculó la media de las penas; 84 meses resulta de quien aplicó la continuidad delictiva (aumento de 1/6) en lugar de sumar las penas; 150 meses resulta de quien descartó la pena menor. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "9f000da2-3fe9-23df-9b75-6203081089b4",
+      "source_hash": "55e842b3f148e3e5e3fbdef83ad5bf7c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_penal",
+      "family": "concurso_material",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um agente praticou, mediante mais de uma ação, 4 crimes distintos, e foram aplicadas as penas privativas de liberdade de 1 ano; 6 anos; 5 anos; 2 anos e 6 meses, respectivamente. Reconhecido o concurso material (art. 69 do CP), qual é a pena total, em meses?",
+        "options": [
+          "162 meses",
+          "72 meses",
+          "174 meses",
+          "43,50 meses"
+        ],
+        "explanation": "Resolução: CP, art. 69: no concurso material aplicam-se cumulativamente as penas. Soma = 12 + 72 + 60 + 30 = 174 meses. O valor correto é 174 meses. Os demais valores vêm de erros comuns de raciocínio: 72 meses resulta de quem considerou apenas a pena do crime mais grave, desprezando as demais; 43,50 meses resulta de quem calculou a média das penas; 162 meses resulta de quem desprezou a menor pena. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An offender committed 4 separate offenses through more than one act, and custodial sentences of 1 year; 6 years; 5 years; 2 years and 6 months were imposed, respectively. Given the recognition of material concurrence of offenses (Article 69 of the Brazilian Penal Code), what is the total sentence, in months?",
+          "options": [
+            "162 months",
+            "72 months",
+            "174 months",
+            "43.50 months"
+          ],
+          "explanation": "Solution: Penal Code, Article 69: in material concurrence of offenses, the sentences are applied cumulatively. Sum = 12 + 72 + 60 + 30 = 174 months. The correct value is 174 months. The other values result from common reasoning errors: 72 months comes from someone who considered only the sentence for the most serious offense, disregarding the others; 43.50 months comes from someone who calculated the average of the sentences; 162 months comes from someone who disregarded the shortest sentence. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un autor cometió, mediante más de una acción, 4 delitos distintos, y se impusieron penas privativas de libertad de 1 año; 6 años; 5 años; 2 años y 6 meses, respectivamente. Reconocido el concurso real de delitos (art. 69 del Código Penal brasileño), ¿cuál es la pena total, en meses?",
+          "options": [
+            "162 meses",
+            "72 meses",
+            "174 meses",
+            "43,50 meses"
+          ],
+          "explanation": "Resolución: Código Penal, art. 69: en el concurso real se aplican las penas acumulativamente. Suma = 12 + 72 + 60 + 30 = 174 meses. El valor correcto es 174 meses. Los demás valores provienen de errores comunes de razonamiento: 72 meses resulta de quien consideró solo la pena del delito más grave, descartando las demás; 43,50 meses resulta de quien calculó la media de las penas; 162 meses resulta de quien descartó la pena menor. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "b4c543e5-bee4-54fb-9bf0-ef65955d1fc1",
+      "source_hash": "0e52d6cd334d17b0ce492e7194ac655c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_penal",
+      "family": "concurso_material",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um agente praticou, mediante mais de uma ação, 2 crimes distintos, e foram aplicadas as penas privativas de liberdade de 2 anos e 6 meses; 6 anos e 6 meses, respectivamente. Reconhecido o concurso material (art. 69 do CP), qual é a pena total, em meses?",
+        "options": [
+          "108 meses",
+          "186 meses",
+          "162 meses",
+          "126 meses"
+        ],
+        "explanation": "Resolução: CP, art. 69: no concurso material aplicam-se cumulativamente as penas. Soma = 30 + 78 = 108 meses. O valor correto é 108 meses. Os demais valores vêm de erros comuns de raciocínio: 186 meses resulta de quem contou a pena mais grave duas vezes; 126 meses resulta de quem somou as penas e ainda aplicou o aumento de 1/6 da continuidade; 162 meses resulta de quem somou as penas e aplicou aumento de 1/2. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An offender committed 2 separate offenses through more than one act, and custodial sentences of 2 years and 6 months; 6 years and 6 months were imposed, respectively. Given the recognition of material concurrence of offenses (Article 69 of the Brazilian Penal Code), what is the total sentence, in months?",
+          "options": [
+            "108 months",
+            "186 months",
+            "162 months",
+            "126 months"
+          ],
+          "explanation": "Solution: Penal Code, Article 69: in material concurrence of offenses, the sentences are applied cumulatively. Sum = 30 + 78 = 108 months. The correct value is 108 months. The other values result from common reasoning errors: 186 months comes from someone who counted the most serious sentence twice; 126 months comes from someone who added the sentences and also applied the 1/6 increase for a continuing offense; 162 months comes from someone who added the sentences and applied an increase of 1/2. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un autor cometió, mediante más de una acción, 2 delitos distintos, y se impusieron penas privativas de libertad de 2 años y 6 meses; 6 años y 6 meses, respectivamente. Reconocido el concurso real de delitos (art. 69 del Código Penal brasileño), ¿cuál es la pena total, en meses?",
+          "options": [
+            "108 meses",
+            "186 meses",
+            "162 meses",
+            "126 meses"
+          ],
+          "explanation": "Resolución: Código Penal, art. 69: en el concurso real se aplican las penas acumulativamente. Suma = 30 + 78 = 108 meses. El valor correcto es 108 meses. Los demás valores provienen de errores comunes de razonamiento: 186 meses resulta de quien contó dos veces la pena más grave; 126 meses resulta de quien sumó las penas y además aplicó el aumento de 1/6 de la continuidad delictiva; 162 meses resulta de quien sumó las penas y aplicó un aumento de 1/2. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "bc2e0715-5464-651e-f286-4dfca8fe7c43",
+      "source_hash": "fa8cbaee66c2bf3b964aa9bbe470f5c2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_penal",
+      "family": "continuidade_delitiva",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um agente praticou 2 crimes da mesma espécie, em condições de tempo, lugar e maneira de execução semelhantes, com penas de 4 anos; 5 anos e 6 meses. Reconhecida a continuidade delitiva (art. 71, caput, do CP), o juiz fixou o aumento de 1/6, compatível com o número de crimes. Qual é a pena final, em meses?",
+        "options": [
+          "125 meses",
+          "77 meses",
+          "114 meses",
+          "133 meses"
+        ],
+        "explanation": "Resolução: CP, art. 71: aplica-se a pena do crime mais grave (diversas as penas), aumentada de 1/6 a 2/3. Pena base = 66 meses; aumento de 1/6 → 66·(1 + 1/6) = 77 meses (não excede a soma, 114). O valor correto é 77 meses. Os demais valores vêm de erros comuns de raciocínio: 133 meses resulta de quem aumentou a soma das penas, e não a pena mais grave; 125 meses resulta de quem somou a menor pena à pena mais grave já aumentada; 114 meses resulta de quem somou as penas (concurso material). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An offender committed 2 offenses of the same kind under similar conditions of time, place and manner of execution, with sentences of 4 years; 5 years and 6 months. Having recognized a continuing offense (Article 71, main provision, of the Brazilian Penal Code), the judge set an increase of 1/6, consistent with the number of offenses. What is the final sentence, in months?",
+          "options": [
+            "125 months",
+            "77 months",
+            "114 months",
+            "133 months"
+          ],
+          "explanation": "Solution: Penal Code, Article 71: the sentence for the most serious offense (where the sentences differ) is applied, increased by 1/6 to 2/3. Base sentence = 66 months; increase of 1/6 → 66·(1 + 1/6) = 77 months (does not exceed the sum, 114). The correct value is 77 months. The other values result from common reasoning errors: 133 months comes from someone who increased the sum of the sentences rather than the most serious sentence; 125 months comes from someone who added the shortest sentence to the most serious sentence after increasing it; 114 months comes from someone who added the sentences (material concurrence of offenses). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un autor cometió 2 delitos de la misma especie, en condiciones semejantes de tiempo, lugar y modo de ejecución, con penas de 4 años; 5 años y 6 meses. Reconocida la continuidad delictiva (art. 71, disposición principal, del Código Penal brasileño), el juez fijó un aumento de 1/6, compatible con el número de delitos. ¿Cuál es la pena final, en meses?",
+          "options": [
+            "125 meses",
+            "77 meses",
+            "114 meses",
+            "133 meses"
+          ],
+          "explanation": "Resolución: Código Penal, art. 71: se aplica la pena del delito más grave (cuando las penas son distintas), aumentada de 1/6 a 2/3. Pena base = 66 meses; aumento de 1/6 → 66·(1 + 1/6) = 77 meses (no supera la suma, 114). El valor correcto es 77 meses. Los demás valores provienen de errores comunes de razonamiento: 133 meses resulta de quien aumentó la suma de las penas y no la pena más grave; 125 meses resulta de quien sumó la pena menor a la pena más grave ya aumentada; 114 meses resulta de quien sumó las penas (concurso real de delitos). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "c0d028de-9a2f-e331-fa3b-1dd4c5c79c52",
+      "source_hash": "9e35026234c483494dda6462dc07af7f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_penal",
+      "family": "concurso_material",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um agente praticou, mediante mais de uma ação, 3 crimes distintos, e foram aplicadas as penas privativas de liberdade de 8 anos; 4 anos e 6 meses; 1 ano, respectivamente. Reconhecido o concurso material (art. 69 do CP), qual é a pena total, em meses?",
+        "options": [
+          "96 meses",
+          "150 meses",
+          "288 meses",
+          "162 meses"
+        ],
+        "explanation": "Resolução: CP, art. 69: no concurso material aplicam-se cumulativamente as penas. Soma = 96 + 54 + 12 = 162 meses. O valor correto é 162 meses. Os demais valores vêm de erros comuns de raciocínio: 150 meses resulta de quem desprezou a menor pena; 96 meses resulta de quem considerou apenas a pena do crime mais grave, desprezando as demais; 288 meses resulta de quem multiplicou a pena do crime mais grave pelo número de crimes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An offender committed 3 separate offenses through more than one act, and custodial sentences of 8 years; 4 years and 6 months; 1 year were imposed, respectively. Given the recognition of material concurrence of offenses (Article 69 of the Brazilian Penal Code), what is the total sentence, in months?",
+          "options": [
+            "96 months",
+            "150 months",
+            "288 months",
+            "162 months"
+          ],
+          "explanation": "Solution: Penal Code, Article 69: in material concurrence of offenses, the sentences are applied cumulatively. Sum = 96 + 54 + 12 = 162 months. The correct value is 162 months. The other values result from common reasoning errors: 150 months comes from someone who disregarded the shortest sentence; 96 months comes from someone who considered only the sentence for the most serious offense, disregarding the others; 288 months comes from someone who multiplied the sentence for the most serious offense by the number of offenses. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un autor cometió, mediante más de una acción, 3 delitos distintos, y se impusieron penas privativas de libertad de 8 años; 4 años y 6 meses; 1 año, respectivamente. Reconocido el concurso real de delitos (art. 69 del Código Penal brasileño), ¿cuál es la pena total, en meses?",
+          "options": [
+            "96 meses",
+            "150 meses",
+            "288 meses",
+            "162 meses"
+          ],
+          "explanation": "Resolución: Código Penal, art. 69: en el concurso real se aplican las penas acumulativamente. Suma = 96 + 54 + 12 = 162 meses. El valor correcto es 162 meses. Los demás valores provienen de errores comunes de razonamiento: 150 meses resulta de quien descartó la pena menor; 96 meses resulta de quien consideró solo la pena del delito más grave, descartando las demás; 288 meses resulta de quien multiplicó la pena del delito más grave por el número de delitos. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "e5408458-1c8a-b857-06cb-9e454528b6f4",
+      "source_hash": "87bb926511da660332a265acc7b68a3e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_penal",
+      "family": "concurso_material",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um agente praticou, mediante mais de uma ação, 4 crimes distintos, e foram aplicadas as penas privativas de liberdade de 4 anos; 6 anos e 6 meses; 7 anos e 6 meses; 5 anos, respectivamente. Reconhecido o concurso material (art. 69 do CP), qual é a pena total, em meses?",
+        "options": [
+          "105 meses",
+          "228 meses",
+          "69 meses",
+          "276 meses"
+        ],
+        "explanation": "Resolução: CP, art. 69: no concurso material aplicam-se cumulativamente as penas. Soma = 48 + 78 + 90 + 60 = 276 meses. O valor correto é 276 meses. Os demais valores vêm de erros comuns de raciocínio: 105 meses resulta de quem aplicou continuidade delitiva (aumento de 1/6) em vez de somar as penas; 69 meses resulta de quem calculou a média das penas; 228 meses resulta de quem desprezou a menor pena. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An offender committed 4 separate offenses through more than one act, and custodial sentences of 4 years; 6 years and 6 months; 7 years and 6 months; 5 years were imposed, respectively. Given the recognition of material concurrence of offenses (Article 69 of the Brazilian Penal Code), what is the total sentence, in months?",
+          "options": [
+            "105 months",
+            "228 months",
+            "69 months",
+            "276 months"
+          ],
+          "explanation": "Solution: Penal Code, Article 69: in material concurrence of offenses, the sentences are applied cumulatively. Sum = 48 + 78 + 90 + 60 = 276 months. The correct value is 276 months. The other values result from common reasoning errors: 105 months comes from someone who applied the continuing-offense rule (an increase of 1/6) instead of adding the sentences; 69 months comes from someone who calculated the average of the sentences; 228 months comes from someone who disregarded the shortest sentence. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un autor cometió, mediante más de una acción, 4 delitos distintos, y se impusieron penas privativas de libertad de 4 años; 6 años y 6 meses; 7 años y 6 meses; 5 años, respectivamente. Reconocido el concurso real de delitos (art. 69 del Código Penal brasileño), ¿cuál es la pena total, en meses?",
+          "options": [
+            "105 meses",
+            "228 meses",
+            "69 meses",
+            "276 meses"
+          ],
+          "explanation": "Resolución: Código Penal, art. 69: en el concurso real se aplican las penas acumulativamente. Suma = 48 + 78 + 90 + 60 = 276 meses. El valor correcto es 276 meses. Los demás valores provienen de errores comunes de razonamiento: 105 meses resulta de quien aplicó la continuidad delictiva (aumento de 1/6) en lugar de sumar las penas; 69 meses resulta de quien calculó la media de las penas; 228 meses resulta de quien descartó la pena menor. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    }
+  ]
+}
