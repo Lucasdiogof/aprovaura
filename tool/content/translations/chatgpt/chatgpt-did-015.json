@@ -1,0 +1,603 @@
+{
+  "batch_id": "chatgpt-did-015",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Individual translations of conceptual teaching questions; source option order and correct index preserved. No numerical recalculation applicable. Independent linguistic review pending; no database writes.",
+  "count": 12,
+  "translations_count": 24,
+  "families": {
+    "didatica_conceitual": 12
+  },
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "711c004d-63fa-17bf-2637-cf61f9685c92",
+      "source_hash": "b0a4f376cd578f289d642d9a67ccd950",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "didatica",
+      "family": "didatica_conceitual",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Entre os níveis de planejamento educacional, o que tem maior abrangência é o planejamento",
+        "options": [
+          "de ensino, que organiza uma disciplina ao longo de um período letivo",
+          "de unidade, que organiza uma parte do conteúdo de uma disciplina específica",
+          "de aula, que detalha as atividades de um único encontro da disciplina",
+          "da escola ou institucional, que define metas gerais para a instituição"
+        ],
+        "explanation": "O planejamento da escola abrange a instituição inteira e orienta os demais. O planejamento de ensino trata de uma disciplina, o de unidade de parte dela e o de aula de um único encontro, em escalas cada vez menores."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Among the levels of educational planning, the broadest in scope is",
+          "options": [
+            "instructional planning, which organizes a subject over an academic term",
+            "unit planning, which organizes part of the content of a particular subject",
+            "lesson planning, which details the activities of a single class session",
+            "school-wide or institutional planning, which defines general goals for the institution"
+          ],
+          "explanation": "School-wide planning encompasses the entire institution and guides the other levels. Instructional planning deals with a subject, unit planning with part of it, and lesson planning with a single class session, on progressively smaller scales."
+        },
+        {
+          "locale": "es",
+          "prompt": "Entre los niveles de planificación educativa, el de mayor alcance es la planificación",
+          "options": [
+            "de la enseñanza, que organiza una asignatura a lo largo de un período lectivo",
+            "de unidad, que organiza una parte del contenido de una asignatura específica",
+            "de clase, que detalla las actividades de una única sesión de la asignatura",
+            "escolar o institucional, que define metas generales para la institución"
+          ],
+          "explanation": "La planificación escolar abarca toda la institución y orienta las demás. La planificación de la enseñanza se ocupa de una asignatura, la de unidad de una parte de ella y la de clase de una sola sesión, en escalas cada vez menores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_index_preserved": true,
+        "correct_answer_reviewed": true,
+        "individual_translation": true
+      }
+    },
+    {
+      "question_id": "9e092b0c-02f4-ded3-1ca1-3dbfb7c8e0ca",
+      "source_hash": "7b9224d0a4f0785b4cdbefc8d783853e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "didatica",
+      "family": "didatica_conceitual",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Na escolha dos recursos didáticos, o professor deve levar em conta, principalmente:",
+        "options": [
+          "os objetivos da aula e a adequação do recurso ao conteúdo e aos alunos",
+          "o recurso que ocupe maior tempo da aula, evitando improviso",
+          "o recurso mais moderno disponível, independentemente do objetivo",
+          "o recurso mais utilizado por outros professores da escola, sem análise"
+        ],
+        "explanation": "O recurso é um meio: sua escolha decorre dos objetivos, do conteúdo e do perfil da turma. Modernidade por si só não garante aprendizagem. Ocupar mais tempo não é critério pedagógico. E seguir o que os colegas fazem, sem análise, não assegura adequação ao contexto próprio."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "When choosing teaching resources, the teacher should primarily take into account:",
+          "options": [
+            "the lesson objectives and the resource's suitability for the content and students",
+            "the resource that occupies the most lesson time, avoiding improvisation",
+            "the most modern resource available, regardless of the objective",
+            "the resource most frequently used by other teachers at the school, without analysis"
+          ],
+          "explanation": "A resource is a means to an end: its selection follows from the objectives, content and characteristics of the class. Being modern does not in itself guarantee learning. Occupying more time is not a pedagogical criterion. And following what colleagues do without analysis does not ensure suitability for one's own context."
+        },
+        {
+          "locale": "es",
+          "prompt": "Al elegir los recursos didácticos, el docente debe tener en cuenta principalmente:",
+          "options": [
+            "los objetivos de la clase y la adecuación del recurso al contenido y a los alumnos",
+            "el recurso que ocupe más tiempo de la clase, evitando la improvisación",
+            "el recurso más moderno disponible, independientemente del objetivo",
+            "el recurso más utilizado por otros docentes de la escuela, sin analizarlo"
+          ],
+          "explanation": "El recurso es un medio: su elección deriva de los objetivos, del contenido y del perfil del grupo. La modernidad por sí sola no garantiza el aprendizaje. Ocupar más tiempo no es un criterio pedagógico. Y seguir lo que hacen los compañeros, sin analizarlo, no asegura la adecuación al propio contexto."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_index_preserved": true,
+        "correct_answer_reviewed": true,
+        "individual_translation": true
+      }
+    },
+    {
+      "question_id": "e3962a8c-a46f-5cb6-0f0f-89822b2dd855",
+      "source_hash": "b0b26cf2f73c6963ebbafb77dac3f3bc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "didatica",
+      "family": "didatica_conceitual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Na elaboração de um plano de ensino, os objetivos específicos diferem dos gerais porque",
+        "options": [
+          "dispensam a articulação com o conteúdo, pois tratam apenas de atitudes dos alunos",
+          "descrevem desempenhos esperados do aluno em cada unidade ou aula, de forma mais precisa",
+          "expressam as finalidades amplas da escola para toda a etapa de ensino, e não de uma aula",
+          "são definidos pelos alunos ao final do período, depois de avaliados pelo professor"
+        ],
+        "explanation": "Objetivos específicos detalham o que o aluno deve ser capaz de fazer em cada unidade ou aula. As finalidades amplas da escola correspondem aos objetivos gerais, e os específicos não dispensam o conteúdo nem são definidos pelos alunos ao final: orientam o planejamento desde o início."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "When preparing an instructional plan, specific objectives differ from general objectives because they",
+          "options": [
+            "do not need to be linked to the content, since they address only students' attitudes",
+            "describe students' expected performance in each unit or lesson more precisely",
+            "express the school's broad aims for an entire educational stage rather than a single lesson",
+            "are defined by students at the end of the term, after being assessed by the teacher"
+          ],
+          "explanation": "Specific objectives detail what students should be able to do in each unit or lesson. The school's broad aims correspond to general objectives. Specific objectives must still be linked to the content and are not defined by students at the end of the term: they guide planning from the outset."
+        },
+        {
+          "locale": "es",
+          "prompt": "Al elaborar un plan de enseñanza, los objetivos específicos se diferencian de los generales porque",
+          "options": [
+            "no requieren vincularse con el contenido, pues solo abordan las actitudes de los alumnos",
+            "describen de forma más precisa los desempeños esperados del alumno en cada unidad o clase",
+            "expresan las finalidades amplias de la escuela para toda la etapa educativa, y no para una clase",
+            "son definidos por los alumnos al final del período, después de ser evaluados por el docente"
+          ],
+          "explanation": "Los objetivos específicos detallan lo que el alumno debe ser capaz de hacer en cada unidad o clase. Las finalidades amplias de la escuela corresponden a los objetivos generales, y los específicos no prescinden del contenido ni son definidos por los alumnos al final: orientan la planificación desde el inicio."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_index_preserved": true,
+        "correct_answer_reviewed": true,
+        "individual_translation": true
+      }
+    },
+    {
+      "question_id": "110c8a54-c42c-267e-d182-489308f8b9e5",
+      "source_hash": "b0a09245d3645dfc1bc8df25879aad0e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "didatica",
+      "family": "didatica_conceitual",
+      "correct_index": 2,
+      "source": {
+        "prompt": "O estudo dirigido, como estratégia de ensino, consiste em",
+        "options": [
+          "distribuir papéis aos grupos para encenar uma situação e julgar o comportamento dos personagens envolvidos",
+          "reunir a turma para ouvir um convidado externo e fazer perguntas ao final da palestra sobre o tema",
+          "propor um roteiro de questões que oriente a leitura e a pesquisa autônoma, com acompanhamento do professor",
+          "fazer o aluno copiar do quadro o resumo elaborado pelo professor e reproduzi-lo fielmente na prova bimestral"
+        ],
+        "explanation": "O estudo dirigido orienta o trabalho do aluno com um roteiro de questões que guiam a leitura e a pesquisa, com a supervisão do professor. Copiar resumos e reproduzi-los é memorização mecânica, ouvir um convidado é palestra e a encenação com julgamento de personagens se aproxima do júri simulado ou da dramatização."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Guided study, as a teaching strategy, consists of",
+          "options": [
+            "assigning roles to groups to enact a situation and judge the behavior of the characters involved",
+            "bringing the class together to listen to an outside guest and ask questions at the end of a talk on the topic",
+            "providing a set of guiding questions for independent reading and research, with teacher supervision",
+            "having students copy the teacher's summary from the board and reproduce it faithfully on the two-month term exam"
+          ],
+          "explanation": "Guided study directs students' work through a set of questions that guide reading and research, under teacher supervision. Copying and reproducing summaries is rote memorization, listening to a guest is a lecture, and acting out situations while judging characters is closer to a mock trial or role-play."
+        },
+        {
+          "locale": "es",
+          "prompt": "El estudio dirigido, como estrategia de enseñanza, consiste en",
+          "options": [
+            "asignar papeles a los grupos para representar una situación y juzgar la conducta de los personajes implicados",
+            "reunir al grupo para escuchar a un invitado externo y formular preguntas al final de la conferencia sobre el tema",
+            "proponer una guía de preguntas que oriente la lectura y la investigación autónoma, con seguimiento del docente",
+            "hacer que el alumno copie de la pizarra el resumen elaborado por el docente y lo reproduzca fielmente en la prueba bimestral"
+          ],
+          "explanation": "El estudio dirigido orienta el trabajo del alumno mediante una guía de preguntas que encauzan la lectura y la investigación, con la supervisión del docente. Copiar resúmenes y reproducirlos es memorización mecánica, escuchar a un invitado es una conferencia y la representación con juicio de los personajes se aproxima al juicio simulado o a la dramatización."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_index_preserved": true,
+        "correct_answer_reviewed": true,
+        "individual_translation": true
+      }
+    },
+    {
+      "question_id": "0074011a-0cd3-62a3-7b6e-e7475836acd8",
+      "source_hash": "36943ae1b46efa08d4ddeaec243d7dcc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "didatica",
+      "family": "didatica_conceitual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Os critérios de avaliação de uma atividade devem ser:",
+        "options": [
+          "mantidos em sigilo, para que os alunos não os usem para se preparar",
+          "definidos no planejamento e comunicados aos alunos antes da tarefa, para orientar sua produção",
+          "definidos apenas após a entrega, conforme a impressão geral do professor",
+          "fixados sem relação com os objetivos, para garantir imparcialidade"
+        ],
+        "explanation": "Critérios claros e conhecidos de antemão orientam o aluno e tornam a avaliação mais justa e coerente com os objetivos. Defini-los depois da entrega favorece a arbitrariedade. Mantê-los em sigilo impede que o aluno saiba o que se espera dele. Eles devem derivar dos objetivos, pois só assim indicam se houve aprendizagem."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The assessment criteria for an activity should be:",
+          "options": [
+            "kept confidential so that students cannot use them to prepare",
+            "defined during planning and communicated to students before the task, to guide their work",
+            "defined only after submission, according to the teacher's overall impression",
+            "established without reference to the objectives, to ensure impartiality"
+          ],
+          "explanation": "Clear criteria known in advance guide students and make assessment fairer and more consistent with the objectives. Defining them after submission encourages arbitrariness. Keeping them confidential prevents students from knowing what is expected of them. The criteria must derive from the objectives, since only then can they indicate whether learning has occurred."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los criterios de evaluación de una actividad deben ser:",
+          "options": [
+            "mantenidos en secreto, para que los alumnos no los utilicen al prepararse",
+            "definidos en la planificación y comunicados a los alumnos antes de la tarea, para orientar su producción",
+            "definidos solo después de la entrega, según la impresión general del docente",
+            "establecidos sin relación con los objetivos, para garantizar la imparcialidad"
+          ],
+          "explanation": "Los criterios claros y conocidos de antemano orientan al alumno y hacen que la evaluación sea más justa y coherente con los objetivos. Definirlos después de la entrega favorece la arbitrariedad. Mantenerlos en secreto impide que el alumno sepa qué se espera de él. Deben derivar de los objetivos, pues solo así indican si hubo aprendizaje."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_index_preserved": true,
+        "correct_answer_reviewed": true,
+        "individual_translation": true
+      }
+    },
+    {
+      "question_id": "53a1e3d0-51ff-d59c-b60d-23af485d4a7d",
+      "source_hash": "f1214d264b9cc35bd9c788fc75800217",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "didatica",
+      "family": "didatica_conceitual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A escuta ativa do professor diante do relato de um aluno inclui:",
+        "options": [
+          "manter o foco apenas nos fatos que confirmem a opinião que o professor já tinha formado",
+          "retomar com suas palavras o que o aluno disse e confirmar o entendimento antes de responder",
+          "corrigir a forma de falar do aluno, para que o relato fique claro antes de ser considerado",
+          "responder de imediato com a solução que ele deveria adotar, para economizar o tempo da aula"
+        ],
+        "explanation": "Parafrasear e confirmar a compreensão demonstra interesse genuíno e evita mal-entendidos, favorecendo a confiança. Responder logo com a solução não considera o ponto de vista do aluno. Corrigir a fala interrompe o relato. Selecionar só o que confirma a opinião prévia é viés de confirmação e contraria a escuta."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Active listening by a teacher when a student recounts an experience includes:",
+          "options": [
+            "focusing only on facts that confirm the opinion the teacher had already formed",
+            "restating in one's own words what the student said and confirming understanding before responding",
+            "correcting the way the student speaks so that the account is clear before it is considered",
+            "responding immediately with the solution the student should adopt, to save lesson time"
+          ],
+          "explanation": "Paraphrasing and confirming understanding demonstrate genuine interest and prevent misunderstandings, fostering trust. Immediately offering a solution does not take the student's point of view into account. Correcting speech interrupts the account. Selecting only information that confirms a prior opinion is confirmation bias and runs counter to listening."
+        },
+        {
+          "locale": "es",
+          "prompt": "La escucha activa del docente ante el relato de un alumno incluye:",
+          "options": [
+            "centrarse solo en los hechos que confirmen la opinión que el docente ya había formado",
+            "reformular con sus propias palabras lo que dijo el alumno y confirmar la comprensión antes de responder",
+            "corregir la forma de hablar del alumno, para que el relato quede claro antes de considerarlo",
+            "responder de inmediato con la solución que el alumno debería adoptar, para ahorrar tiempo de clase"
+          ],
+          "explanation": "Parafrasear y confirmar la comprensión demuestra un interés genuino y evita malentendidos, favoreciendo la confianza. Responder enseguida con la solución no tiene en cuenta el punto de vista del alumno. Corregir su forma de hablar interrumpe el relato. Seleccionar solo lo que confirma la opinión previa es un sesgo de confirmación y contradice la escucha."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_index_preserved": true,
+        "correct_answer_reviewed": true,
+        "individual_translation": true
+      }
+    },
+    {
+      "question_id": "9b6bb4a1-7b04-f980-6f5c-4435dc0b8dc2",
+      "source_hash": "3c88600fa55aee813293133fd62d4218",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "didatica",
+      "family": "didatica_conceitual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma sequência didática é melhor definida como",
+        "options": [
+          "a distribuição das notas ao longo do bimestre, conforme o calendário escolar da instituição",
+          "um conjunto de atividades encadeadas, organizadas para atingir objetivos de aprendizagem definidos",
+          "a transcrição do conteúdo do livro didático em tópicos, para que os alunos o memorizem",
+          "uma lista de exercícios sem ordem definida, aplicada conforme a disponibilidade de tempo de cada aula"
+        ],
+        "explanation": "A sequência didática encadeia atividades com progressão, de modo que cada etapa prepara a seguinte rumo a objetivos definidos. Exercícios sem ordem não formam sequência, a transcrição do livro em tópicos não organiza atividades de aprendizagem e a distribuição de notas trata do registro da avaliação, não do planejamento do ensino."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An instructional sequence is best defined as",
+          "options": [
+            "the distribution of grades throughout a two-month term, according to the institution's school calendar",
+            "a set of connected activities organized to achieve defined learning objectives",
+            "the transcription of textbook content into bullet points for students to memorize",
+            "a list of exercises without a defined order, assigned according to the time available in each lesson"
+          ],
+          "explanation": "An instructional sequence links activities in a progression so that each stage prepares for the next, moving toward defined objectives. Unordered exercises do not form a sequence, transcribing textbook content into points does not organize learning activities, and distributing grades concerns assessment records rather than instructional planning."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una secuencia didáctica se define mejor como",
+          "options": [
+            "la distribución de las calificaciones a lo largo del bimestre, según el calendario escolar de la institución",
+            "un conjunto de actividades encadenadas, organizadas para alcanzar objetivos de aprendizaje definidos",
+            "la transcripción del contenido del libro de texto en apartados, para que los alumnos lo memoricen",
+            "una lista de ejercicios sin orden definido, aplicada según el tiempo disponible de cada clase"
+          ],
+          "explanation": "La secuencia didáctica encadena actividades con una progresión, de modo que cada etapa prepara la siguiente en dirección a objetivos definidos. Los ejercicios sin orden no forman una secuencia, transcribir el libro en apartados no organiza actividades de aprendizaje y la distribución de calificaciones se refiere al registro de la evaluación, no a la planificación de la enseñanza."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_index_preserved": true,
+        "correct_answer_reviewed": true,
+        "individual_translation": true
+      }
+    },
+    {
+      "question_id": "18eda4cc-e963-5ff3-c0a2-627d445d2b9f",
+      "source_hash": "c00a50e98bb5657adecf4d52eba04fb1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "didatica",
+      "family": "didatica_conceitual",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Sobre a natureza do plano de ensino, qual afirmação é adequada?",
+        "options": [
+          "O plano deve ser copiado de anos anteriores, para manter a uniformidade do ensino na escola.",
+          "O plano é um documento definitivo, e qualquer alteração indica falha de planejamento.",
+          "O plano é dispensável para professores experientes, que já sabem o que ensinar a cada turma.",
+          "O plano é um instrumento orientador, que pode ser revisto conforme a aprendizagem da turma."
+        ],
+        "explanation": "O plano de ensino orienta a prática, mas é flexível: replanejar a partir do que a turma aprende faz parte do processo. Tratá-lo como definitivo ou como documento a copiar ignora essa flexibilidade, e a experiência do professor não elimina a necessidade de organizar objetivos, conteúdos e avaliação para cada turma."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Regarding the nature of an instructional plan, which statement is appropriate?",
+          "options": [
+            "The plan should be copied from previous years to maintain uniformity of instruction at the school.",
+            "The plan is a definitive document, and any change indicates a planning failure.",
+            "The plan is unnecessary for experienced teachers, who already know what to teach each class.",
+            "The plan is a guiding tool that can be revised according to the class's learning."
+          ],
+          "explanation": "The instructional plan guides practice but is flexible: replanning on the basis of what the class learns is part of the process. Treating it as definitive or as a document to copy ignores this flexibility, and teacher experience does not eliminate the need to organize objectives, content and assessment for each class."
+        },
+        {
+          "locale": "es",
+          "prompt": "Sobre la naturaleza del plan de enseñanza, ¿qué afirmación es adecuada?",
+          "options": [
+            "El plan debe copiarse de años anteriores, para mantener la uniformidad de la enseñanza en la escuela.",
+            "El plan es un documento definitivo, y cualquier modificación indica una falla de planificación.",
+            "El plan es prescindible para los docentes experimentados, que ya saben qué enseñar a cada grupo.",
+            "El plan es un instrumento orientador que puede revisarse según el aprendizaje del grupo."
+          ],
+          "explanation": "El plan de enseñanza orienta la práctica, pero es flexible: volver a planificar a partir de lo que aprende el grupo forma parte del proceso. Tratarlo como definitivo o como documento que se debe copiar ignora esa flexibilidad, y la experiencia del docente no elimina la necesidad de organizar los objetivos, los contenidos y la evaluación para cada grupo."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_index_preserved": true,
+        "correct_answer_reviewed": true,
+        "individual_translation": true
+      }
+    },
+    {
+      "question_id": "c4752135-c3b4-3328-cdc4-d6c7267420e8",
+      "source_hash": "a74e0ae626c50d3ac70047546b87977a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "didatica",
+      "family": "didatica_conceitual",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Ao presenciar um episódio de bullying, o professor deve:",
+        "options": [
+          "orientar a vítima a evitar os colegas, de modo que o conflito deixe de ocorrer",
+          "considerar o fato brincadeira própria da idade e aguardar que os envolvidos resolvam sozinhos",
+          "intervir de imediato, acolher quem sofreu a agressão e acionar a equipe escolar",
+          "chamar apenas o agressor diante da turma e expô-lo como exemplo para os demais"
+        ],
+        "explanation": "O bullying exige intervenção imediata, proteção de quem foi atingido e trabalho educativo com os envolvidos e a turma, com apoio da equipe. Tratá-lo como brincadeira o naturaliza e o perpetua. Expor o agressor publicamente reproduz humilhação. Pedir que a vítima se afaste a responsabiliza por uma violência que ela sofre."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "When witnessing an episode of bullying, the teacher should:",
+          "options": [
+            "advise the victim to avoid classmates so that the conflict stops occurring",
+            "consider it age-appropriate joking and wait for those involved to resolve it on their own",
+            "intervene immediately, support the person who suffered the aggression and involve the school team",
+            "call out only the aggressor in front of the class and publicly make an example of them"
+          ],
+          "explanation": "Bullying requires immediate intervention, protection of the person targeted, and educational work with those involved and the class, with support from the school team. Treating it as a joke normalizes and perpetuates it. Publicly exposing the aggressor reproduces humiliation. Asking the victim to stay away makes them responsible for violence they are experiencing."
+        },
+        {
+          "locale": "es",
+          "prompt": "Al presenciar un episodio de acoso escolar, el docente debe:",
+          "options": [
+            "orientar a la víctima para que evite a sus compañeros, de modo que el conflicto deje de ocurrir",
+            "considerar el hecho una broma propia de la edad y esperar que los implicados lo resuelvan solos",
+            "intervenir de inmediato, acoger a quien sufrió la agresión y recurrir al equipo escolar",
+            "llamar únicamente al agresor delante del grupo y exponerlo como ejemplo para los demás"
+          ],
+          "explanation": "El acoso escolar exige una intervención inmediata, la protección de la persona afectada y un trabajo educativo con los implicados y el grupo, con apoyo del equipo escolar. Tratarlo como una broma lo normaliza y perpetúa. Exponer públicamente al agresor reproduce la humillación. Pedir a la víctima que se aleje la responsabiliza de una violencia que sufre."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_index_preserved": true,
+        "correct_answer_reviewed": true,
+        "individual_translation": true
+      }
+    },
+    {
+      "question_id": "7dc1db71-173b-f687-d954-ebd09f53241c",
+      "source_hash": "4901bed0510f2ae2ce36386eebf64f95",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "didatica",
+      "family": "didatica_conceitual",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Qual afirmação descreve corretamente a mediação pedagógica do professor?",
+        "options": [
+          "O professor responde a todas as dúvidas com a resposta pronta, para evitar que o aluno erre",
+          "O professor se afasta da atividade, deixando que o aluno encontre sozinho todos os caminhos",
+          "O professor organiza situações e apoios que aproximam o aluno do conhecimento sem fazer por ele",
+          "O professor transmite o conteúdo e cobra a repetição, pois a aprendizagem depende da memória"
+        ],
+        "explanation": "Mediar é planejar situações, fazer perguntas e oferecer apoios que aproximam o aluno do conhecimento, mantendo-o como sujeito da atividade. Dar respostas prontas retira esse papel, o afastamento total deixa o aluno sem orientação e a transmissão com cobrança de repetição descreve um ensino centrado na memorização."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which statement correctly describes the teacher's pedagogical mediation?",
+          "options": [
+            "The teacher provides ready-made answers to all questions so that students do not make mistakes",
+            "The teacher withdraws from the activity, leaving students to find all the approaches on their own",
+            "The teacher organizes situations and support that bring students closer to knowledge without doing the work for them",
+            "The teacher transmits content and requires repetition, since learning depends on memory"
+          ],
+          "explanation": "Mediation means planning situations, asking questions and providing support that brings students closer to knowledge while keeping them as active participants in the activity. Providing ready-made answers removes that role, complete withdrawal leaves students without guidance, and transmission followed by required repetition describes teaching centered on memorization."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué afirmación describe correctamente la mediación pedagógica del docente?",
+          "options": [
+            "El docente responde a todas las dudas con una respuesta ya elaborada, para evitar que el alumno se equivoque",
+            "El docente se aparta de la actividad y deja que el alumno encuentre por sí solo todos los caminos",
+            "El docente organiza situaciones y apoyos que acercan al alumno al conocimiento sin hacer el trabajo por él",
+            "El docente transmite el contenido y exige su repetición, pues el aprendizaje depende de la memoria"
+          ],
+          "explanation": "Mediar consiste en planificar situaciones, formular preguntas y ofrecer apoyos que acercan al alumno al conocimiento, manteniéndolo como sujeto activo de la actividad. Dar respuestas ya elaboradas le quita ese papel, el alejamiento total lo deja sin orientación y la transmisión con exigencia de repetición describe una enseñanza centrada en la memorización."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_index_preserved": true,
+        "correct_answer_reviewed": true,
+        "individual_translation": true
+      }
+    },
+    {
+      "question_id": "2a191107-e2f9-c4f9-d198-b166c6df8470",
+      "source_hash": "6e3d81807de4073596b3e2c66aea3cf7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "didatica",
+      "family": "didatica_conceitual",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Na tempestade de ideias, a recomendação para a fase inicial é",
+        "options": [
+          "eliminar de imediato as ideias inviáveis, para economizar tempo da turma",
+          "discutir cada ideia a fundo antes de aceitar a seguinte, garantindo a qualidade do conjunto",
+          "aceitar apenas as ideias que o professor considerar corretas, para evitar dispersão",
+          "gerar muitas ideias sem criticá-las, deixando a seleção para uma etapa posterior"
+        ],
+        "explanation": "A tempestade de ideias separa a geração da avaliação: primeiro se produzem muitas ideias sem julgamento, para estimular a criatividade; depois elas são organizadas e selecionadas. Eliminar ideias logo de início, filtrá-las pelo critério do professor ou discuti-las uma a uma interrompe o fluxo de produção e inibe a participação."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In brainstorming, the recommendation for the initial phase is to",
+          "options": [
+            "eliminate unfeasible ideas immediately to save class time",
+            "discuss each idea thoroughly before accepting the next one, ensuring the quality of the collection",
+            "accept only ideas the teacher considers correct, to avoid losing focus",
+            "generate many ideas without criticizing them, leaving selection for a later stage"
+          ],
+          "explanation": "Brainstorming separates generation from evaluation: first, many ideas are produced without judgment to stimulate creativity; then they are organized and selected. Eliminating ideas at the outset, filtering them according to the teacher's criteria, or discussing them one by one interrupts the flow of ideas and inhibits participation."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la lluvia de ideas, la recomendación para la fase inicial es",
+          "options": [
+            "eliminar de inmediato las ideas inviables, para ahorrar tiempo al grupo",
+            "discutir cada idea a fondo antes de aceptar la siguiente, garantizando la calidad del conjunto",
+            "aceptar solo las ideas que el docente considere correctas, para evitar la dispersión",
+            "generar muchas ideas sin criticarlas, dejando la selección para una etapa posterior"
+          ],
+          "explanation": "La lluvia de ideas separa la generación de la evaluación: primero se producen muchas ideas sin juzgarlas, para estimular la creatividad; después se organizan y seleccionan. Eliminar ideas desde el inicio, filtrarlas según el criterio del docente o discutirlas una por una interrumpe el flujo de producción e inhibe la participación."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_index_preserved": true,
+        "correct_answer_reviewed": true,
+        "individual_translation": true
+      }
+    },
+    {
+      "question_id": "4a2b94ed-13de-68a1-abc2-3207acf3f810",
+      "source_hash": "efd5089e44d0e802b13c0e326d6644a3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "didatica",
+      "family": "didatica_conceitual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em relação a afeto e exigência na relação professor-aluno, é correto afirmar que:",
+        "options": [
+          "o afeto exige que o professor reduza as exigências, para que os alunos se sintam amados",
+          "o vínculo de confiança e a exigência acadêmica coexistem, pois afeto não dispensa limites",
+          "limites claros são incompatíveis com o vínculo afetivo e devem ser evitados em sala",
+          "a exigência acadêmica só é possível quando o professor mantém distância emocional dos alunos"
+        ],
+        "explanation": "Boas relações pedagógicas combinam acolhimento e altas expectativas, com limites explicados. Reduzir as exigências em nome do afeto confunde cuidado com permissividade. Distância emocional não é condição para exigir. E limites claros, longe de romper o vínculo, oferecem segurança e previsibilidade aos alunos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Regarding warmth and academic expectations in the teacher-student relationship, it is correct to state that:",
+          "options": [
+            "warmth requires the teacher to lower expectations so that students feel loved",
+            "a relationship of trust and academic expectations coexist, since warmth does not eliminate the need for boundaries",
+            "clear boundaries are incompatible with an emotional connection and should be avoided in the classroom",
+            "academic expectations are possible only when the teacher maintains emotional distance from students"
+          ],
+          "explanation": "Good pedagogical relationships combine support and high expectations, with clearly explained boundaries. Lowering expectations in the name of warmth confuses caring with permissiveness. Emotional distance is not a prerequisite for setting expectations. And clear boundaries, far from breaking the relationship, provide students with security and predictability."
+        },
+        {
+          "locale": "es",
+          "prompt": "En relación con el afecto y la exigencia en la relación docente-alumno, es correcto afirmar que:",
+          "options": [
+            "el afecto exige que el docente reduzca las exigencias, para que los alumnos se sientan queridos",
+            "el vínculo de confianza y la exigencia académica coexisten, pues el afecto no prescinde de los límites",
+            "los límites claros son incompatibles con el vínculo afectivo y deben evitarse en el aula",
+            "la exigencia académica solo es posible cuando el docente mantiene distancia emocional de los alumnos"
+          ],
+          "explanation": "Las buenas relaciones pedagógicas combinan acogida y altas expectativas, con límites explicados. Reducir las exigencias en nombre del afecto confunde el cuidado con la permisividad. La distancia emocional no es condición para exigir. Y los límites claros, lejos de romper el vínculo, ofrecen seguridad y previsibilidad a los alumnos."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_index_preserved": true,
+        "correct_answer_reviewed": true,
+        "individual_translation": true
+      }
+    }
+  ]
+}
