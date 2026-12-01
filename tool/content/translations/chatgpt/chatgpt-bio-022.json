@@ -1,0 +1,790 @@
+{
+  "batch_id": "chatgpt-bio-022",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Manual translation; no changes to original questions. Source editorial concerns flagged and blocked for import. Both target locales absent in production at extraction. Cross-batch duplicate audit pending. Independent linguistic review required.",
+  "count": 16,
+  "translations_count": 32,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "0c36df37-6df1-d62d-46c7-d158c48ddb0b",
+      "source_hash": "cd0afba6134596d0af068051b8ea0850",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "biologia",
+      "family": "biologia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Anfíbios como rãs e salamandras vêm declinando em várias regiões e são considerados bons indicadores ambientais. Qual característica contribui para essa sensibilidade?",
+        "options": [
+          "A respiração branquial na vida adulta, que obriga os animais a filtrar grandes volumes de água contaminada.",
+          "A pele fina, úmida e permeável participa das trocas gasosas e absorve também substâncias dissolvidas, inclusive poluentes.",
+          "O ovo com casca calcária e membranas extraembrionárias, que ao entrar em contato com poluentes impede o desenvolvimento do embrião.",
+          "A endotermia, que obriga à alimentação constante e aumenta a ingestão de alimentos contaminados em ambientes poluídos."
+        ],
+        "explanation": "A pele dos anfíbios é fina, glandular e muito irrigada, e permite a respiração cutânea; por ser permeável, também absorve poluentes e agrotóxicos, e os ovos gelatinosos, sem casca, ficam expostos na água. O ovo com casca calcária é característico de répteis e aves. Anfíbios adultos respiram principalmente por pulmões e pela pele, e não por brânquias. São ectotérmicos, e não endotérmicos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Amphibians such as frogs and salamanders have been declining in several regions and are considered good environmental indicators. Which characteristic contributes to this sensitivity?",
+          "options": [
+            "Gill respiration in adulthood, which forces the animals to filter large volumes of contaminated water.",
+            "Their thin, moist, permeable skin participates in gas exchange and also absorbs dissolved substances, including pollutants.",
+            "The egg with a calcareous shell and extraembryonic membranes, which prevents embryonic development upon contact with pollutants.",
+            "Endothermy, which requires constant feeding and increases the intake of contaminated food in polluted environments."
+          ],
+          "explanation": "Amphibian skin is thin, glandular and richly supplied with blood vessels, allowing cutaneous respiration. Because it is permeable, it also absorbs pollutants and pesticides, and the gelatinous, shell-less eggs are exposed in water. Eggs with calcareous shells are characteristic of reptiles and birds. Adult amphibians breathe mainly through their lungs and skin, rather than gills. They are ectothermic, not endothermic."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los anfibios, como las ranas y las salamandras, están disminuyendo en varias regiones y se consideran buenos indicadores ambientales. ¿Qué característica contribuye a esta sensibilidad?",
+          "options": [
+            "La respiración branquial en la edad adulta, que obliga a los animales a filtrar grandes volúmenes de agua contaminada.",
+            "La piel fina, húmeda y permeable participa en el intercambio gaseoso y también absorbe sustancias disueltas, incluidos los contaminantes.",
+            "El huevo con cáscara calcárea y membranas extraembrionarias, que al entrar en contacto con contaminantes impide el desarrollo del embrión.",
+            "La endotermia, que obliga a alimentarse constantemente y aumenta la ingestión de alimentos contaminados en ambientes contaminados."
+          ],
+          "explanation": "La piel de los anfibios es fina, glandular y está muy vascularizada, lo que permite la respiración cutánea. Al ser permeable, también absorbe contaminantes y plaguicidas, y los huevos gelatinosos, sin cáscara, quedan expuestos en el agua. El huevo con cáscara calcárea es característico de reptiles y aves. Los anfibios adultos respiran principalmente por los pulmones y la piel, no por las branquias. Son ectotermos, no endotermos."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Generalização sobre ovos calcários de répteis; há exceções.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "2cdccdc4-c07a-eefe-dad5-fe1627e59700",
+      "source_hash": "f9659c8c3142f0c774cfae2d8ddd85e3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "biologia",
+      "family": "biologia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma pessoa com gripe toma, por conta própria, um antibiótico, na esperança de melhorar mais depressa. Por que o medicamento não tem efeito sobre a doença?",
+        "options": [
+          "A gripe é causada por bactérias que vivem dentro das células humanas, onde os antibióticos não penetram em nenhuma situação.",
+          "A gripe é causada por protozoários, que têm núcleo organizado e membranas, estruturas contra as quais os antibióticos não foram desenvolvidos.",
+          "A gripe é causada por fungos, cuja parede de quitina é impermeável ao antibiótico, e por isso sua ação é restrita às bactérias.",
+          "A gripe é causada por vírus, que não têm parede celular nem ribossomos próprios, alvos dos antibióticos, e usam a maquinaria da célula."
+        ],
+        "explanation": "Os antibióticos atuam em estruturas e processos bacterianos, como parede de peptidoglicano e ribossomos 70S. Vírus são acelulares e dependem da célula hospedeira para se multiplicar, e por isso não são afetados. A gripe não é causada por protozoários, nem por fungos, e não é uma infecção bacteriana. Mesmo bactérias intracelulares podem ser tratadas por antibióticos que penetram nas células."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A person with influenza takes an antibiotic without medical advice, hoping to recover more quickly. Why does the medication have no effect on the disease?",
+          "options": [
+            "Influenza is caused by bacteria that live inside human cells, which antibiotics can never penetrate.",
+            "Influenza is caused by protozoa, which have an organized nucleus and membranes, structures against which antibiotics were not developed.",
+            "Influenza is caused by fungi, whose chitin cell wall is impermeable to the antibiotic, so its action is restricted to bacteria.",
+            "Influenza is caused by viruses, which lack their own cell walls and ribosomes, the targets of antibiotics, and use the cell's machinery."
+          ],
+          "explanation": "Antibiotics act on bacterial structures and processes, such as peptidoglycan cell walls and 70S ribosomes. Viruses are acellular and depend on host cells to multiply, so they are unaffected. Influenza is not caused by protozoa or fungi, and it is not a bacterial infection. Even intracellular bacteria can be treated with antibiotics that penetrate cells."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una persona con gripe toma un antibiótico por su cuenta, con la esperanza de mejorar más rápidamente. ¿Por qué el medicamento no tiene efecto sobre la enfermedad?",
+          "options": [
+            "La gripe está causada por bacterias que viven dentro de las células humanas, donde los antibióticos no penetran en ninguna circunstancia.",
+            "La gripe está causada por protozoos, que tienen un núcleo organizado y membranas, estructuras contra las que no se desarrollaron los antibióticos.",
+            "La gripe está causada por hongos, cuya pared de quitina es impermeable al antibiótico, por lo que su acción se limita a las bacterias.",
+            "La gripe está causada por virus, que carecen de pared celular y ribosomas propios, dianas de los antibióticos, y utilizan la maquinaria de la célula."
+          ],
+          "explanation": "Los antibióticos actúan sobre estructuras y procesos bacterianos, como la pared de peptidoglucano y los ribosomas 70S. Los virus son acelulares y dependen de la célula huésped para multiplicarse, por lo que no se ven afectados. La gripe no está causada por protozoos ni por hongos y no es una infección bacteriana. Incluso las bacterias intracelulares pueden tratarse con antibióticos que penetran en las células."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "300592f9-456a-5962-5d53-36e1d68a25cd",
+      "source_hash": "2a49597d2f2ed993c80caa85a391f81a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "biologia",
+      "family": "biologia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Ao preparar pão, a massa com fermento biológico cresce e fica cheia de pequenas bolhas, e o cheiro de álcool diminui após o forno. Qual processo explica o crescimento da massa?",
+        "options": [
+          "Respiração aeróbia de bactérias, que oxidam o amido e liberam metano, o gás que expande a massa, além de água.",
+          "Fermentação láctica realizada por bactérias, que degradam açúcares e liberam O₂, o gás que expande a massa, além de ácido láctico.",
+          "Fotossíntese das leveduras, que usam a luz do ambiente para produzir glicose e liberam O₂, o gás que expande a massa.",
+          "Fermentação alcoólica de leveduras, que degradam açúcares sem oxigênio e liberam CO₂, o gás que expande a massa, além de etanol."
+        ],
+        "explanation": "As leveduras (Saccharomyces) fermentam açúcares da farinha em etanol e CO₂; o CO₂ fica retido na rede de glúten e faz a massa crescer, e o etanol evapora no forno. A fermentação láctica, além de não ser a do fermento, não libera gás. A respiração aeróbia de bactérias não produz metano. Leveduras são fungos heterótrofos e não realizam fotossíntese."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "When making bread, dough containing yeast rises and fills with small bubbles, and the smell of alcohol diminishes after baking. Which process explains the rising of the dough?",
+          "options": [
+            "Aerobic respiration by bacteria, which oxidize starch and release methane, the gas that expands the dough, as well as water.",
+            "Lactic acid fermentation by bacteria, which break down sugars and release O₂, the gas that expands the dough, as well as lactic acid.",
+            "Photosynthesis by yeasts, which use ambient light to produce glucose and release O₂, the gas that expands the dough.",
+            "Alcoholic fermentation by yeasts, which break down sugars without oxygen and release CO₂, the gas that expands the dough, as well as ethanol."
+          ],
+          "explanation": "Yeasts (Saccharomyces) ferment sugars from the flour into ethanol and CO₂. The CO₂ is trapped in the gluten network and makes the dough rise, while the ethanol evaporates in the oven. Lactic acid fermentation, besides not being the process performed by baker's yeast, does not release gas. Aerobic bacterial respiration does not produce methane. Yeasts are heterotrophic fungi and do not perform photosynthesis."
+        },
+        {
+          "locale": "es",
+          "prompt": "Al preparar pan, la masa con levadura crece y se llena de pequeñas burbujas, y el olor a alcohol disminuye después del horneado. ¿Qué proceso explica el crecimiento de la masa?",
+          "options": [
+            "Respiración aerobia de bacterias, que oxidan el almidón y liberan metano, el gas que expande la masa, además de agua.",
+            "Fermentación láctica realizada por bacterias, que degradan azúcares y liberan O₂, el gas que expande la masa, además de ácido láctico.",
+            "Fotosíntesis de las levaduras, que utilizan la luz ambiental para producir glucosa y liberan O₂, el gas que expande la masa.",
+            "Fermentación alcohólica de las levaduras, que degradan azúcares sin oxígeno y liberan CO₂, el gas que expande la masa, además de etanol."
+          ],
+          "explanation": "Las levaduras (Saccharomyces) fermentan los azúcares de la harina y producen etanol y CO₂. El CO₂ queda atrapado en la red de gluten y hace crecer la masa, mientras que el etanol se evapora en el horno. La fermentación láctica, además de no ser la que realiza la levadura de panadería, no libera gas. La respiración aerobia de las bacterias no produce metano. Las levaduras son hongos heterótrofos y no realizan fotosíntesis."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "A ausência de gás refere-se à fermentação homoláctica; há fermentação heteroláctica.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "37eeafcb-b7e9-3470-6ed8-4e6a04a31a57",
+      "source_hash": "56aac919c6689ea7340d5bb3e77f6c53",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "biologia",
+      "family": "biologia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Durante um surto de dengue em um bairro, a vigilância sanitária orienta moradores a eliminar recipientes que acumulam água parada, como pneus, pratos de vasos e calhas. Qual é o fundamento dessa medida?",
+        "options": [
+          "O mosquito Culex se desenvolve em água suja e rica em matéria orgânica, e eliminar esses focos interrompe a transmissão do vírus da dengue.",
+          "A água parada atrai os doentes e favorece o contágio direto entre pessoas, por isso deve ser eliminada para evitar o contato com eles.",
+          "O Aedes aegypti passa as fases de ovo, larva e pupa na água parada; sem criadouros, seu ciclo é interrompido e cai a transmissão do vírus.",
+          "O vírus da dengue se multiplica na água parada e infecta as pessoas por contato direto, por isso evitar água acumulada reduz a transmissão."
+        ],
+        "explanation": "A dengue é transmitida pela picada de fêmeas de Aedes aegypti, que depositam ovos em água limpa e parada; sem criadouros, a população do vetor diminui. O vírus não se multiplica na água, e não é transmitido por contato direto entre pessoas. O Culex, vetor de outras doenças, não é o transmissor da dengue, e o Aedes se desenvolve em água limpa, e não em água poluída."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "During a dengue outbreak in a neighborhood, public health authorities advise residents to eliminate containers that collect standing water, such as tires, plant pot saucers and gutters. What is the rationale for this measure?",
+          "options": [
+            "Culex mosquitoes develop in dirty water rich in organic matter, and eliminating these breeding sites interrupts dengue virus transmission.",
+            "Standing water attracts sick people and facilitates direct transmission between people, so it must be eliminated to avoid contact with them.",
+            "Aedes aegypti spends its egg, larval and pupal stages in standing water; without breeding sites, its life cycle is interrupted and virus transmission decreases.",
+            "The dengue virus multiplies in standing water and infects people through direct contact, so avoiding accumulated water reduces transmission."
+          ],
+          "explanation": "Dengue is transmitted through the bite of female Aedes aegypti mosquitoes, which lay eggs in clean, standing water. Without breeding sites, the vector population decreases. The virus does not multiply in water and is not transmitted through direct contact between people. Culex, a vector of other diseases, does not transmit dengue, and Aedes develops in clean rather than polluted water."
+        },
+        {
+          "locale": "es",
+          "prompt": "Durante un brote de dengue en un barrio, las autoridades sanitarias recomiendan a los vecinos eliminar los recipientes que acumulan agua estancada, como neumáticos, platos de macetas y canaletas. ¿Cuál es el fundamento de esta medida?",
+          "options": [
+            "El mosquito Culex se desarrolla en agua sucia y rica en materia orgánica, y eliminar esos criaderos interrumpe la transmisión del virus del dengue.",
+            "El agua estancada atrae a los enfermos y favorece el contagio directo entre personas, por lo que debe eliminarse para evitar el contacto con ellos.",
+            "Aedes aegypti pasa las fases de huevo, larva y pupa en agua estancada; sin criaderos se interrumpe su ciclo y disminuye la transmisión del virus.",
+            "El virus del dengue se multiplica en el agua estancada e infecta a las personas por contacto directo, por lo que evitar el agua acumulada reduce la transmisión."
+          ],
+          "explanation": "El dengue se transmite por la picadura de las hembras de Aedes aegypti, que depositan huevos en agua limpia y estancada. Sin criaderos, disminuye la población del vector. El virus no se multiplica en el agua ni se transmite por contacto directo entre personas. Culex, vector de otras enfermedades, no transmite el dengue, y Aedes se desarrolla en agua limpia, no contaminada."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Aedes pode utilizar água com matéria orgânica; postura geralmente nas paredes úmidas do recipiente, não necessariamente na água.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "4048fab7-8d5c-f840-128c-1cf21cbe09c4",
+      "source_hash": "0b0a183e4a4807b03be8b9588d671eb5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "biologia",
+      "family": "biologia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Tubarões e golfinhos têm corpo fusiforme e nadadeiras semelhantes, mas os tubarões são peixes cartilaginosos com brânquias, e os golfinhos, mamíferos com pulmões que amamentam os filhotes. Como interpretar a semelhança externa?",
+        "options": [
+          "Estruturas vestigiais, que perderam a função original e se mantêm por herança, sem relação com a vida no ambiente aquático.",
+          "Estruturas homólogas, herdadas de um ancestral comum recente em que já existiam o corpo fusiforme e as nadadeiras desses animais.",
+          "Estruturas análogas, fruto de evolução convergente em linhagens distintas sob pressões seletivas semelhantes do meio aquático.",
+          "Evidência de que os golfinhos descendem dos tubarões, pois a forma do corpo é o melhor critério para estabelecer parentesco."
+        ],
+        "explanation": "Tubarões e golfinhos pertencem a linhagens muito distantes; a forma semelhante surgiu de modo independente, pela seleção natural em um mesmo ambiente, o que caracteriza evolução convergente e estruturas análogas. Homologia exige origem embrionária e evolutiva comum, o que não ocorre. As estruturas são funcionais, e não vestigiais. O parentesco é estabelecido por características herdadas, e as diferenças em respiração e reprodução mostram que não há descendência direta."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Sharks and dolphins have streamlined bodies and similar fins, but sharks are cartilaginous fish with gills, while dolphins are mammals with lungs that nurse their young. How should their external similarity be interpreted?",
+          "options": [
+            "Vestigial structures that have lost their original function and persist through inheritance, unrelated to life in an aquatic environment.",
+            "Homologous structures inherited from a recent common ancestor that already had these animals' streamlined bodies and fins.",
+            "Analogous structures resulting from convergent evolution in distinct lineages under similar selective pressures in the aquatic environment.",
+            "Evidence that dolphins descend from sharks, since body shape is the best criterion for establishing relatedness."
+          ],
+          "explanation": "Sharks and dolphins belong to very distant lineages. Their similar shape arose independently through natural selection in the same environment, characterizing convergent evolution and analogous structures. Homology requires a common embryonic and evolutionary origin, which is not the case here. The structures are functional, not vestigial. Relatedness is established by inherited characteristics, and differences in respiration and reproduction show that there is no direct descent."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los tiburones y los delfines tienen un cuerpo fusiforme y aletas semejantes, pero los tiburones son peces cartilaginosos con branquias y los delfines son mamíferos con pulmones que amamantan a sus crías. ¿Cómo interpretar la semejanza externa?",
+          "options": [
+            "Estructuras vestigiales que han perdido su función original y se mantienen por herencia, sin relación con la vida en el medio acuático.",
+            "Estructuras homólogas, heredadas de un ancestro común reciente en el que ya existían el cuerpo fusiforme y las aletas de estos animales.",
+            "Estructuras análogas, fruto de la evolución convergente en linajes distintos bajo presiones selectivas semejantes del medio acuático.",
+            "Evidencia de que los delfines descienden de los tiburones, pues la forma del cuerpo es el mejor criterio para establecer parentesco."
+          ],
+          "explanation": "Los tiburones y los delfines pertenecen a linajes muy distantes. La forma semejante surgió de manera independiente mediante la selección natural en un mismo ambiente, lo que caracteriza la evolución convergente y las estructuras análogas. La homología exige un origen embrionario y evolutivo común, lo que no ocurre aquí. Las estructuras son funcionales, no vestigiales. El parentesco se establece mediante características heredadas, y las diferencias en respiración y reproducción muestran que no hay descendencia directa."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Distinguir analogia funcional da forma externa e homologia de estruturas vertebradas.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "54c8968d-08d9-a8d0-08d9-76280f687179",
+      "source_hash": "aeaacca5759e8676e851d25987d3c05d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "biologia",
+      "family": "biologia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um paciente com gripe, doença causada por vírus, toma antibiótico por conta própria e interrompe o tratamento ao se sentir melhor. Sobre essa conduta, é correto afirmar que:",
+        "options": [
+          "o antibiótico elimina o vírus da gripe ao romper sua parede celular, e o uso interrompido só reduz a velocidade da cura.",
+          "o antibiótico não age sobre vírus, e o uso inadequado ainda pode selecionar bactérias resistentes presentes no organismo da pessoa.",
+          "o antibiótico estimula a produção de anticorpos contra o vírus, o que torna a interrupção do tratamento a melhor decisão.",
+          "o antibiótico é eficaz contra vírus e bactérias, e o risco de resistência só existe quando a dose é aumentada além do indicado."
+        ],
+        "explanation": "Antibióticos atuam em estruturas ou processos bacterianos, como parede celular e síntese proteica, e não têm efeito sobre vírus, que não possuem parede celular nem metabolismo próprio. Seu uso desnecessário ou incompleto expõe as bactérias da microbiota a doses insuficientes, favorecendo a seleção natural de linhagens resistentes. Os antibióticos não estimulam a produção de anticorpos, e não existe ação sobre vírus. O risco de resistência não depende de aumentar a dose; ele cresce com o uso inadequado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A patient with influenza, a disease caused by a virus, takes an antibiotic without medical advice and stops treatment upon feeling better. Regarding this behavior, which statement is correct?",
+          "options": [
+            "the antibiotic eliminates the influenza virus by breaking down its cell wall, and stopping treatment only slows recovery.",
+            "the antibiotic does not act on viruses, and inappropriate use can also select for resistant bacteria already present in the person's body.",
+            "the antibiotic stimulates antibody production against the virus, making discontinuation of treatment the best decision.",
+            "the antibiotic is effective against viruses and bacteria, and the risk of resistance exists only when the dose is increased beyond the recommended amount."
+          ],
+          "explanation": "Antibiotics act on bacterial structures or processes, such as cell walls and protein synthesis, and have no effect on viruses, which lack cell walls and their own metabolism. Unnecessary or incomplete use exposes bacteria in the microbiota to insufficient doses, favoring the natural selection of resistant lineages. Antibiotics do not stimulate antibody production, nor do they act on viruses. The risk of resistance does not depend on increasing the dose; it increases with inappropriate use."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un paciente con gripe, enfermedad causada por virus, toma un antibiótico por su cuenta e interrumpe el tratamiento al sentirse mejor. Sobre esta conducta, es correcto afirmar que:",
+          "options": [
+            "el antibiótico elimina el virus de la gripe al romper su pared celular, y la interrupción del tratamiento solo reduce la velocidad de recuperación.",
+            "el antibiótico no actúa sobre los virus, y su uso inadecuado puede seleccionar bacterias resistentes presentes en el organismo de la persona.",
+            "el antibiótico estimula la producción de anticuerpos contra el virus, lo que convierte la interrupción del tratamiento en la mejor decisión.",
+            "el antibiótico es eficaz contra virus y bacterias, y el riesgo de resistencia solo existe cuando la dosis aumenta por encima de la indicada."
+          ],
+          "explanation": "Los antibióticos actúan sobre estructuras o procesos bacterianos, como la pared celular y la síntesis de proteínas, y no tienen efecto sobre los virus, que carecen de pared celular y metabolismo propio. Su uso innecesario o incompleto expone las bacterias de la microbiota a dosis insuficientes, favoreciendo la selección natural de linajes resistentes. Los antibióticos no estimulan la producción de anticuerpos ni actúan sobre los virus. El riesgo de resistencia no depende de aumentar la dosis; aumenta con el uso inadecuado."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar generalizações sobre doses insuficientes, duração do tratamento e seleção de resistência.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "7a4ab3ea-d75a-348d-66de-e3fd542f193f",
+      "source_hash": "cc8c2c238125fb792623af2cdac7a1e4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "biologia",
+      "family": "biologia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Os artrópodes, como insetos e crustáceos, possuem exoesqueleto de quitina. Como consequência dessa estrutura, o crescimento desses animais ocorre:",
+        "options": [
+          "por meio de trocas periódicas de esqueleto, chamadas de ecdises, nas quais o animal fica temporariamente vulnerável.",
+          "apenas na fase embrionária, e na fase adulta o tamanho do corpo permanece sempre o mesmo, até a morte.",
+          "por substituição do exoesqueleto por um endoesqueleto ósseo, que permite o aumento gradual do corpo do animal.",
+          "continuamente e sem interrupções, pois o exoesqueleto de quitina se expande junto com os tecidos moles."
+        ],
+        "explanation": "O exoesqueleto de quitina é rígido e não cresce com o animal. Por isso, os artrópodes crescem em etapas: eliminam o exoesqueleto velho na ecdise, aumentam de tamanho enquanto o novo ainda está mole e depois o endurecem; nesse intervalo ficam vulneráveis a predadores. O crescimento não é contínuo, pois a cutícula não se expande. Não se limita ao embrião, já que os jovens crescem por várias mudas. Também não há troca por endoesqueleto ósseo, característica de vertebrados."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Arthropods, such as insects and crustaceans, have a chitinous exoskeleton. As a consequence of this structure, these animals grow:",
+          "options": [
+            "through periodic replacement of the skeleton, called molting or ecdysis, during which the animal is temporarily vulnerable.",
+            "only during the embryonic stage; in adulthood the body size always remains unchanged until death.",
+            "by replacing the exoskeleton with a bony endoskeleton, which allows the animal's body to increase gradually in size.",
+            "continuously and without interruption, since the chitinous exoskeleton expands together with the soft tissues."
+          ],
+          "explanation": "The chitinous exoskeleton is rigid and does not grow with the animal. Therefore, arthropods grow in stages: they shed the old exoskeleton during ecdysis, increase in size while the new one is still soft, and then harden it. During this interval they are vulnerable to predators. Growth is not continuous, since the cuticle does not expand. It is not limited to the embryo, since young animals grow through multiple molts. Nor is the exoskeleton replaced by a bony endoskeleton, a characteristic of vertebrates."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los artrópodos, como los insectos y los crustáceos, poseen un exoesqueleto de quitina. Como consecuencia de esta estructura, el crecimiento de estos animales ocurre:",
+          "options": [
+            "mediante cambios periódicos del esqueleto, llamados mudas o ecdisis, durante los cuales el animal queda temporalmente vulnerable.",
+            "solo en la fase embrionaria, y en la fase adulta el tamaño del cuerpo permanece siempre igual hasta la muerte.",
+            "mediante la sustitución del exoesqueleto por un endoesqueleto óseo, que permite el aumento gradual del tamaño del cuerpo del animal.",
+            "de manera continua y sin interrupciones, pues el exoesqueleto de quitina se expande junto con los tejidos blandos."
+          ],
+          "explanation": "El exoesqueleto de quitina es rígido y no crece con el animal. Por ello, los artrópodos crecen por etapas: eliminan el exoesqueleto viejo durante la ecdisis, aumentan de tamaño mientras el nuevo todavía está blando y después lo endurecen. Durante ese intervalo quedan expuestos a los depredadores. El crecimiento no es continuo, pues la cutícula no se expande. No se limita al embrión, ya que los jóvenes crecen mediante varias mudas. Tampoco se sustituye por un endoesqueleto óseo, característico de los vertebrados."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "7b2a315d-15e1-97c2-a511-b65a2bed5d26",
+      "source_hash": "88d830ee1b3123fc63b4af2108902832",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "biologia",
+      "family": "biologia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma bactéria se divide por fissão binária a cada 20 minutos em condições ideais de cultura, sem mortalidade. Um frasco é inoculado com 5 bactérias. Quantas bactérias haverá no frasco após 3 horas?",
+        "options": [
+          "300 bactérias, pois a população cresce de forma linear, com 5 bactérias a mais a cada divisão.",
+          "2.560 bactérias, pois ocorrem 9 gerações e a população dobra a cada uma delas.",
+          "45 bactérias, pois a população soma 5 indivíduos a cada intervalo de 20 minutos.",
+          "5.120 bactérias, pois a população dobra a cada 20 minutos, durante 10 gerações."
+        ],
+        "explanation": "Em 3 horas (180 minutos) ocorrem 180/20 = 9 gerações. Como a população dobra a cada geração, N = 5 × 2⁹ = 5 × 512 = 2.560. O crescimento é exponencial, e não linear, o que descarta os valores de 300 e de 45, que somam um número fixo de indivíduos por intervalo. A resposta de 5.120 usa 10 gerações, contando uma a mais que o tempo permite, ou equivale a iniciar com 10 bactérias."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A bacterium divides by binary fission every 20 minutes under ideal culture conditions, with no mortality. A flask is inoculated with 5 bacteria. How many bacteria will be in the flask after 3 hours?",
+          "options": [
+            "300 bacteria, because the population grows linearly, with 5 more bacteria at each division.",
+            "2,560 bacteria, because 9 generations occur and the population doubles in each generation.",
+            "45 bacteria, because the population gains 5 individuals every 20 minutes.",
+            "5,120 bacteria, because the population doubles every 20 minutes for 10 generations."
+          ],
+          "explanation": "In 3 hours (180 minutes), 180/20 = 9 generations occur. Since the population doubles each generation, N = 5 × 2⁹ = 5 × 512 = 2,560. Growth is exponential, not linear, ruling out 300 and 45, which add a fixed number of individuals per interval. The answer 5,120 uses 10 generations, counting one more than the available time allows, or is equivalent to starting with 10 bacteria."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una bacteria se divide por fisión binaria cada 20 minutos en condiciones ideales de cultivo, sin mortalidad. Se inocula un matraz con 5 bacterias. ¿Cuántas bacterias habrá en el matraz después de 3 horas?",
+          "options": [
+            "300 bacterias, pues la población crece de forma lineal, con 5 bacterias más en cada división.",
+            "2.560 bacterias, pues ocurren 9 generaciones y la población se duplica en cada una.",
+            "45 bacterias, pues la población suma 5 individuos cada 20 minutos.",
+            "5.120 bacterias, pues la población se duplica cada 20 minutos durante 10 generaciones."
+          ],
+          "explanation": "En 3 horas (180 minutos) ocurren 180/20 = 9 generaciones. Como la población se duplica en cada generación, N = 5 × 2⁹ = 5 × 512 = 2.560. El crecimiento es exponencial, no lineal, lo que descarta los valores de 300 y 45, que suman un número fijo de individuos por intervalo. La respuesta de 5.120 utiliza 10 generaciones, contando una más de lo que permite el tiempo, o equivale a comenzar con 10 bacterias."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "O distrator 300 não corresponde a adicionar 5 indivíduos a cada uma das 9 divisões; explicação original incompleta.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "7d10f1da-17b7-9652-30b4-f6548bae398d",
+      "source_hash": "bddf86bd9ea97e0c8a710dccb5e8cf01",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "biologia",
+      "family": "biologia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um paciente com infecção bacteriana interrompe o antibiótico após três dias, quando os sintomas desaparecem, embora a receita indicasse dez dias. Dias depois, a infecção retorna e o mesmo medicamento já não funciona. Qual explicação evolutiva é mais adequada?",
+        "options": [
+          "O antibiótico eliminou as bactérias sensíveis, e as resistentes, já existentes na população, sobreviveram e se multiplicaram.",
+          "O organismo do paciente se tornou tolerante ao antibiótico, e por isso o medicamento deixou de atingir as bactérias na segunda vez.",
+          "As bactérias, ao serem expostas ao medicamento, produziram mutações específicas que as tornaram resistentes, ajustadas à substância.",
+          "As bactérias aprenderam a degradar o medicamento durante os três dias e transmitiram essa habilidade a todas as células da população."
+        ],
+        "explanation": "A população bacteriana tinha variabilidade, incluindo poucas células resistentes. O antibiótico atuou como agente de seleção: eliminou as sensíveis e deixou as resistentes se reproduzirem sem competição. As mutações surgem ao acaso, e não são induzidas pela substância. A tolerância do paciente não é o mecanismo, pois a resistência está nas bactérias. Bactérias não aprendem, e a resistência decorre de seleção e não de transmissão de uma habilidade adquirida."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A patient with a bacterial infection stops taking an antibiotic after three days, when the symptoms disappear, although the prescription specified ten days. Days later the infection returns, and the same medication no longer works. Which evolutionary explanation is most appropriate?",
+          "options": [
+            "The antibiotic eliminated susceptible bacteria, while resistant bacteria already present in the population survived and multiplied.",
+            "The patient's body became tolerant to the antibiotic, so the medication stopped reaching the bacteria the second time.",
+            "When exposed to the medication, the bacteria produced specific mutations that made them resistant, tailored to the substance.",
+            "The bacteria learned to break down the medication during the three days and transmitted this ability to every cell in the population."
+          ],
+          "explanation": "The bacterial population had variation, including a few resistant cells. The antibiotic acted as a selective agent, eliminating susceptible bacteria and allowing resistant ones to reproduce without competition. Mutations arise randomly rather than being induced by the substance. Patient tolerance is not the mechanism, because resistance resides in the bacteria. Bacteria do not learn, and resistance results from selection, not from the transmission of an acquired ability."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un paciente con una infección bacteriana interrumpe el antibiótico después de tres días, cuando desaparecen los síntomas, aunque la receta indicaba diez días. Días después, la infección reaparece y el mismo medicamento ya no funciona. ¿Qué explicación evolutiva es la más adecuada?",
+          "options": [
+            "El antibiótico eliminó las bacterias sensibles, y las resistentes, que ya existían en la población, sobrevivieron y se multiplicaron.",
+            "El organismo del paciente se volvió tolerante al antibiótico, por lo que el medicamento dejó de alcanzar a las bacterias la segunda vez.",
+            "Al exponerse al medicamento, las bacterias produjeron mutaciones específicas que las volvieron resistentes, adaptadas a la sustancia.",
+            "Las bacterias aprendieron a degradar el medicamento durante los tres días y transmitieron esa habilidad a todas las células de la población."
+          ],
+          "explanation": "La población bacteriana presentaba variabilidad, incluidas unas pocas células resistentes. El antibiótico actuó como agente de selección: eliminó las sensibles y permitió que las resistentes se reprodujeran sin competencia. Las mutaciones surgen al azar y no son inducidas por la sustancia. La tolerancia del paciente no es el mecanismo, pues la resistencia reside en las bacterias. Las bacterias no aprenden, y la resistencia deriva de la selección, no de la transmisión de una habilidad adquirida."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar generalizações sobre mutações, seleção e recorrência de infecção.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "90fa3360-a9f5-7c4b-6fbe-deb0e3de4673",
+      "source_hash": "22269ab0c2964e6c47e545cb9cd72ce5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "biologia",
+      "family": "biologia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Os anfíbios adultos apresentam coração com três câmaras (dois átrios e um ventrículo) e circulação dupla e incompleta. O que isso significa para o transporte de sangue no organismo desses animais?",
+        "options": [
+          "O sangue passa uma única vez pelo coração em cada volta completa, como nos peixes, e chega aos tecidos já pobre em oxigênio.",
+          "O sangue do coração é totalmente separado em oxigenado e desoxigenado, mas o fluxo para os pulmões é lento em razão do tamanho do ventrículo.",
+          "O sangue oxigenado e o desoxigenado se misturam parcialmente no ventrículo único, o que torna a oferta de oxigênio aos tecidos menos eficiente que nas aves.",
+          "O sangue só circula pelos pulmões e não irriga a pele, e por isso a respiração cutânea é irrelevante para esses animais."
+        ],
+        "explanation": "Na circulação dupla há um circuito pulmonar (ou cutâneo) e outro sistêmico, ambos passando pelo coração. Como o ventrículo é único, o sangue rico em oxigênio vindo dos pulmões se mistura em parte ao sangue pobre vindo do corpo, o que caracteriza a circulação incompleta e limita o suprimento de oxigênio. A passagem única pelo coração descreve os peixes, com circulação simples. Em aves e mamíferos, e não em anfíbios, a separação é total. Nos anfíbios a pele é um órgão respiratório importante."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Adult amphibians have a three-chambered heart (two atria and one ventricle) and double, incomplete circulation. What does this mean for blood transport in these animals?",
+          "options": [
+            "Blood passes through the heart only once in each complete circuit, as in fish, and reaches the tissues already low in oxygen.",
+            "The blood in the heart is completely separated into oxygenated and deoxygenated blood, but flow to the lungs is slow because of the size of the ventricle.",
+            "Oxygenated and deoxygenated blood partially mix in the single ventricle, making oxygen delivery to tissues less efficient than in birds.",
+            "Blood circulates only through the lungs and does not supply the skin, so cutaneous respiration is irrelevant in these animals."
+          ],
+          "explanation": "Double circulation includes a pulmonary (or cutaneous) circuit and a systemic circuit, both passing through the heart. Because there is a single ventricle, oxygen-rich blood from the lungs partially mixes with oxygen-poor blood from the body, characterizing incomplete circulation and limiting oxygen supply. Passing through the heart only once describes fish, which have single circulation. In birds and mammals, not amphibians, separation is complete. In amphibians the skin is an important respiratory organ."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los anfibios adultos presentan un corazón de tres cámaras (dos aurículas y un ventrículo) y una circulación doble e incompleta. ¿Qué significa esto para el transporte de sangre en el organismo de estos animales?",
+          "options": [
+            "La sangre pasa una sola vez por el corazón en cada circuito completo, como en los peces, y llega a los tejidos ya pobre en oxígeno.",
+            "La sangre del corazón está totalmente separada en oxigenada y desoxigenada, pero el flujo hacia los pulmones es lento debido al tamaño del ventrículo.",
+            "La sangre oxigenada y la desoxigenada se mezclan parcialmente en el ventrículo único, lo que hace que el aporte de oxígeno a los tejidos sea menos eficiente que en las aves.",
+            "La sangre solo circula por los pulmones y no irriga la piel, por lo que la respiración cutánea es irrelevante para estos animales."
+          ],
+          "explanation": "En la circulación doble existe un circuito pulmonar (o cutáneo) y otro sistémico, ambos pasando por el corazón. Como el ventrículo es único, la sangre rica en oxígeno procedente de los pulmones se mezcla en parte con la sangre pobre en oxígeno procedente del cuerpo, lo que caracteriza la circulación incompleta y limita el suministro de oxígeno. El paso único por el corazón describe a los peces, con circulación simple. En las aves y los mamíferos, no en los anfibios, la separación es total. En los anfibios, la piel es un órgano respiratorio importante."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "a0e6e4d8-8e7c-9899-4b7b-5b865c62c4d4",
+      "source_hash": "a81c5ab79c074051dc5e05a71e9819e8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "biologia",
+      "family": "biologia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "O ser humano adulto não tem notocorda nem fendas faringianas, mas é classificado como cordado. Qual justificativa é correta?",
+        "options": [
+          "Os cordados são definidos por tubo nervoso ventral e sistema circulatório aberto, e o ser humano tem ambos na fase adulta.",
+          "A classificação baseia-se na presença de coluna vertebral na fase adulta, e a notocorda do embrião é considerada irrelevante.",
+          "A classificação baseia-se na endotermia e na presença de pelos, e as fendas faringianas são comuns a todos os animais.",
+          "Os cordados têm notocorda, tubo nervoso dorsal e fendas faringianas em alguma fase da vida, e o embrião humano as exibe."
+        ],
+        "explanation": "O filo Chordata reúne animais que apresentam, em algum momento da vida, notocorda, tubo nervoso dorsal oco, fendas faringianas e cauda pós-anal. No ser humano, a notocorda é substituída pela coluna vertebral e as fendas desaparecem, mas o embrião as exibe. A coluna vertebral não define o filo, que inclui animais sem ela. O tubo nervoso dos cordados é dorsal, e o sistema circulatório humano é fechado. Endotermia e pelos não definem o filo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Adult humans have neither a notochord nor pharyngeal slits, but are classified as chordates. Which justification is correct?",
+          "options": [
+            "Chordates are defined by a ventral nerve cord and an open circulatory system, and humans have both in adulthood.",
+            "Classification is based on the presence of a vertebral column in adulthood, and the embryonic notochord is considered irrelevant.",
+            "Classification is based on endothermy and the presence of hair, and pharyngeal slits are common to all animals.",
+            "Chordates have a notochord, a dorsal nerve cord and pharyngeal slits at some stage of life, and the human embryo exhibits them."
+          ],
+          "explanation": "The phylum Chordata includes animals that exhibit, at some point in life, a notochord, a hollow dorsal nerve cord, pharyngeal slits and a post-anal tail. In humans, the notochord is replaced by the vertebral column and the slits disappear, but the embryo exhibits them. A vertebral column does not define the phylum, which includes animals without one. The chordate nerve cord is dorsal, and the human circulatory system is closed. Endothermy and hair do not define the phylum."
+        },
+        {
+          "locale": "es",
+          "prompt": "El ser humano adulto no tiene notocorda ni hendiduras faríngeas, pero se clasifica como cordado. ¿Qué justificación es correcta?",
+          "options": [
+            "Los cordados se definen por un tubo nervioso ventral y un sistema circulatorio abierto, y el ser humano posee ambos en la fase adulta.",
+            "La clasificación se basa en la presencia de columna vertebral en la fase adulta, y la notocorda del embrión se considera irrelevante.",
+            "La clasificación se basa en la endotermia y la presencia de pelo, y las hendiduras faríngeas son comunes a todos los animales.",
+            "Los cordados tienen notocorda, tubo nervioso dorsal y hendiduras faríngeas en alguna fase de la vida, y el embrión humano las presenta."
+          ],
+          "explanation": "El filo Chordata reúne animales que presentan, en algún momento de la vida, notocorda, tubo nervioso dorsal hueco, hendiduras faríngeas y cola postanal. En el ser humano, la notocorda es sustituida por la columna vertebral y las hendiduras desaparecen, pero el embrión las presenta. La columna vertebral no define el filo, que incluye animales sin ella. El tubo nervioso de los cordados es dorsal, y el sistema circulatorio humano es cerrado. La endotermia y el pelo no definen el filo."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar precisão sobre fendas/arcos faríngeos humanos e remanescentes da notocorda.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "a5edce91-fc26-9690-d164-739abb3a521b",
+      "source_hash": "00c150296bec820888fd972ab2e0693f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "biologia",
+      "family": "biologia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Aves e mamíferos têm coração de quatro câmaras, com separação completa entre sangue venoso e arterial, e mantêm a temperatura corporal constante. Qual relação entre essas características é adequada?",
+        "options": [
+          "A separação completa mantém os tecidos bem oxigenados, o que sustenta o metabolismo elevado necessário para gerar calor de forma contínua.",
+          "A separação completa diminui a pressão do sangue nos tecidos, o que reduz o consumo de oxigênio e favorece a manutenção da temperatura.",
+          "A separação completa elimina a necessidade de pulmões grandes, pois o sangue é reoxigenado diretamente nos tecidos periféricos.",
+          "A separação completa permite que parte do sangue desvie dos pulmões, o que reduz a perda de calor e economiza energia em ambientes frios."
+        ],
+        "explanation": "Sem mistura entre sangue venoso e arterial, os tecidos recebem sangue com alta saturação de oxigênio, o que sustenta a respiração celular intensa que gera calor em animais endotérmicos. O desvio de sangue dos pulmões ocorre em répteis, pelo coração de três câmaras, e reduz a oxigenação. A separação completa mantém pressões altas, em vez de reduzi-las. A oxigenação ocorre nos pulmões, e não nos tecidos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Birds and mammals have four-chambered hearts, with complete separation between venous and arterial blood, and maintain a constant body temperature. Which relationship between these characteristics is appropriate?",
+          "options": [
+            "Complete separation keeps tissues well oxygenated, supporting the high metabolic rate needed to generate heat continuously.",
+            "Complete separation lowers blood pressure in tissues, reducing oxygen consumption and helping maintain temperature.",
+            "Complete separation eliminates the need for large lungs, since blood is reoxygenated directly in peripheral tissues.",
+            "Complete separation allows some blood to bypass the lungs, reducing heat loss and saving energy in cold environments."
+          ],
+          "explanation": "Without mixing between venous and arterial blood, tissues receive blood with high oxygen saturation, supporting the intense cellular respiration that generates heat in endothermic animals. Blood bypassing the lungs occurs in reptiles because of their three-chambered heart and reduces oxygenation. Complete separation maintains high pressures rather than reducing them. Oxygenation occurs in the lungs, not in the tissues."
+        },
+        {
+          "locale": "es",
+          "prompt": "Las aves y los mamíferos tienen un corazón de cuatro cámaras, con separación completa entre la sangre venosa y la arterial, y mantienen constante la temperatura corporal. ¿Qué relación entre estas características es adecuada?",
+          "options": [
+            "La separación completa mantiene los tejidos bien oxigenados, lo que sustenta el metabolismo elevado necesario para generar calor de forma continua.",
+            "La separación completa disminuye la presión de la sangre en los tejidos, lo que reduce el consumo de oxígeno y favorece el mantenimiento de la temperatura.",
+            "La separación completa elimina la necesidad de pulmones grandes, pues la sangre se reoxigena directamente en los tejidos periféricos.",
+            "La separación completa permite que parte de la sangre evite los pulmones, lo que reduce la pérdida de calor y ahorra energía en ambientes fríos."
+          ],
+          "explanation": "Sin mezcla entre la sangre venosa y la arterial, los tejidos reciben sangre con alta saturación de oxígeno, lo que sustenta la respiración celular intensa que genera calor en animales endotermos. La desviación de sangre que evita los pulmones ocurre en los reptiles debido al corazón de tres cámaras y reduce la oxigenación. La separación completa mantiene presiones altas, en vez de reducirlas. La oxigenación ocurre en los pulmones, no en los tejidos."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar generalização sobre coração de répteis; crocodilianos têm quatro câmaras.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "b63b8530-233b-a646-2474-2b4fa7ac44f4",
+      "source_hash": "93321c82cbed1531fb344540cc72e13b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "biologia",
+      "family": "biologia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "As esponjas vivem fixas ao substrato e parecem plantas, mas são classificadas como animais. Que conjunto de características justifica essa classificação?",
+        "options": [
+          "Organismos unicelulares e heterótrofos, de células sem parede celular, que obtêm alimento por fagocitose de partículas do meio.",
+          "Organismos multicelulares e heterótrofos, com tecidos nervosos bem definidos, que obtêm alimento capturando presas com tentáculos.",
+          "Organismos multicelulares e heterótrofos, de células sem parede celular, que obtêm alimento filtrando partículas da água com seus coanócitos.",
+          "Organismos multicelulares e autótrofos, de células com parede de celulose, que obtêm alimento pela fotossíntese realizada por suas células."
+        ],
+        "explanation": "Poríferos são multicelulares, heterótrofos e de células sem parede, e filtram partículas de água que circula pelos poros, com ajuda dos coanócitos; essas são características de animais. Plantas, e não esponjas, são autótrofas e têm parede de celulose. Esponjas não são unicelulares como os protozoários. Elas não têm tecidos verdadeiros, nem sistema nervoso, e os tentáculos para captura de presas são típicos de cnidários."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Sponges live attached to the substrate and resemble plants, but are classified as animals. Which set of characteristics justifies this classification?",
+          "options": [
+            "Unicellular, heterotrophic organisms with cells lacking cell walls, which obtain food by phagocytosing particles from the environment.",
+            "Multicellular, heterotrophic organisms with well-defined nervous tissues, which obtain food by catching prey with tentacles.",
+            "Multicellular, heterotrophic organisms with cells lacking cell walls, which obtain food by filtering particles from water using their choanocytes.",
+            "Multicellular, autotrophic organisms with cellulose cell walls, which obtain food through photosynthesis performed by their cells."
+          ],
+          "explanation": "Sponges are multicellular and heterotrophic, their cells lack walls, and they filter particles from water circulating through their pores with the help of choanocytes; these are animal characteristics. Plants, not sponges, are autotrophic and have cellulose cell walls. Sponges are not unicellular like protozoa. They have neither true tissues nor a nervous system, and tentacles for capturing prey are typical of cnidarians."
+        },
+        {
+          "locale": "es",
+          "prompt": "Las esponjas viven fijas al sustrato y parecen plantas, pero se clasifican como animales. ¿Qué conjunto de características justifica esta clasificación?",
+          "options": [
+            "Organismos unicelulares y heterótrofos, con células sin pared celular, que obtienen alimento mediante la fagocitosis de partículas del medio.",
+            "Organismos multicelulares y heterótrofos, con tejidos nerviosos bien definidos, que obtienen alimento capturando presas con tentáculos.",
+            "Organismos multicelulares y heterótrofos, con células sin pared celular, que obtienen alimento filtrando partículas del agua con sus coanocitos.",
+            "Organismos multicelulares y autótrofos, con células con pared de celulosa, que obtienen alimento mediante la fotosíntesis realizada por sus células."
+          ],
+          "explanation": "Los poríferos son multicelulares y heterótrofos, sus células carecen de pared y filtran partículas del agua que circula por los poros con ayuda de los coanocitos; estas son características de los animales. Las plantas, no las esponjas, son autótrofas y tienen pared de celulosa. Las esponjas no son unicelulares como los protozoos. No tienen tejidos verdaderos ni sistema nervioso, y los tentáculos para capturar presas son típicos de los cnidarios."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "cac3039e-3a6b-5030-d104-d7d53615f74f",
+      "source_hash": "8e836f9b9e625fc2870120f7959164de",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "biologia",
+      "family": "biologia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Moradores de uma comunidade rural, que lavam roupa e se banham em uma lagoa com caramujos do gênero Biomphalaria, apresentaram vários casos de esquistossomose. Qual medida interrompe de modo mais direto a cadeia de transmissão?",
+        "options": [
+          "Saneamento que impeça o esgoto de chegar à lagoa, evitando o contato da pele com água contendo as larvas do parasita.",
+          "Uso de repelentes contra mosquitos e eliminação de águas paradas, que são os criadouros do vetor do parasita.",
+          "Vacinação anual de toda a população contra o verme causador da doença, que impede a penetração das larvas pela pele.",
+          "Cozimento rigoroso de peixes e carnes, que elimina os ovos do parasita presentes nos alimentos antes da ingestão."
+        ],
+        "explanation": "O Schistosoma mansoni tem ovos eliminados nas fezes; na água, as larvas infectam caramujos e depois liberam cercárias que penetram pela pele. O saneamento corta o ciclo ao evitar a contaminação da água e o contato com as larvas. Não existe vacina disponível contra a doença. A infecção não ocorre pela ingestão de carnes ou peixes. Não há mosquito vetor, e o hospedeiro intermediário é o caramujo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Residents of a rural community who wash clothes and bathe in a pond containing snails of the genus Biomphalaria have experienced several cases of schistosomiasis. Which measure most directly interrupts the chain of transmission?",
+          "options": [
+            "Sanitation that prevents sewage from reaching the pond, avoiding skin contact with water containing the parasite's larvae.",
+            "Using mosquito repellents and eliminating standing water, which serves as breeding sites for the parasite's vector.",
+            "Annual vaccination of the entire population against the worm that causes the disease, preventing larvae from penetrating the skin.",
+            "Thorough cooking of fish and meat, which eliminates parasite eggs present in food before ingestion."
+          ],
+          "explanation": "Schistosoma mansoni eggs are excreted in feces. In water, the larvae infect snails, after which cercariae are released and penetrate the skin. Sanitation interrupts the cycle by preventing water contamination and contact with the larvae. No vaccine against the disease is available. Infection does not occur through eating meat or fish. There is no mosquito vector; the intermediate host is the snail."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los habitantes de una comunidad rural que lavan ropa y se bañan en una laguna con caracoles del género Biomphalaria han presentado varios casos de esquistosomiasis. ¿Qué medida interrumpe de manera más directa la cadena de transmisión?",
+          "options": [
+            "Un saneamiento que impida que las aguas residuales lleguen a la laguna, evitando el contacto de la piel con agua que contenga las larvas del parásito.",
+            "El uso de repelentes contra mosquitos y la eliminación de aguas estancadas, que son los criaderos del vector del parásito.",
+            "La vacunación anual de toda la población contra el gusano causante de la enfermedad, que impide la penetración de las larvas por la piel.",
+            "La cocción rigurosa de pescados y carnes, que elimina los huevos del parásito presentes en los alimentos antes de su ingestión."
+          ],
+          "explanation": "Los huevos de Schistosoma mansoni se eliminan en las heces. En el agua, las larvas infectan a los caracoles y después se liberan cercarias que penetran por la piel. El saneamiento interrumpe el ciclo al evitar la contaminación del agua y el contacto con las larvas. No existe una vacuna disponible contra la enfermedad. La infección no se produce por la ingestión de carnes o pescados. No hay mosquito vector y el huésped intermediario es el caracol."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar afirmação sobre vacina conforme vigência; preservar fonte.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "dc570614-2735-3f3c-883c-5d142169c07f",
+      "source_hash": "b804280b1fed96d8109ae3fc771bc420",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "biologia",
+      "family": "biologia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma cultura começa com 5 × 10³ bactérias que se dividem por fissão binária a cada 20 minutos, sem mortes e com nutrientes em abundância. Qual é o número esperado de bactérias após 2 horas?",
+        "options": [
+          "2,0 × 10⁴",
+          "3,0 × 10⁴",
+          "6,4 × 10⁵",
+          "3,2 × 10⁵"
+        ],
+        "explanation": "Em 2 horas ocorrem 120/20 = 6 gerações, e a população dobra a cada uma: 5 × 10³ × 2⁶ = 5 × 10³ × 64 = 3,2 × 10⁵. O valor de 3,0 × 10⁴ vem de multiplicar por 6, tratando o crescimento como linear. O de 2,0 × 10⁴ confunde 2 horas com 2 gerações (fator 4). O de 6,4 × 10⁵ conta 7 gerações, por incluir o instante zero como uma divisão."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A culture starts with 5 × 10³ bacteria that divide by binary fission every 20 minutes, with no deaths and abundant nutrients. What is the expected number of bacteria after 2 hours?",
+          "options": [
+            "2.0 × 10⁴",
+            "3.0 × 10⁴",
+            "6.4 × 10⁵",
+            "3.2 × 10⁵"
+          ],
+          "explanation": "In 2 hours, 120/20 = 6 generations occur, and the population doubles in each: 5 × 10³ × 2⁶ = 5 × 10³ × 64 = 3.2 × 10⁵. The value 3.0 × 10⁴ comes from multiplying by 6, treating growth as linear. The value 2.0 × 10⁴ confuses 2 hours with 2 generations (a factor of 4). The value 6.4 × 10⁵ counts 7 generations by including time zero as a division."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un cultivo comienza con 5 × 10³ bacterias que se dividen por fisión binaria cada 20 minutos, sin muertes y con abundantes nutrientes. ¿Cuál es el número esperado de bacterias después de 2 horas?",
+          "options": [
+            "2,0 × 10⁴",
+            "3,0 × 10⁴",
+            "6,4 × 10⁵",
+            "3,2 × 10⁵"
+          ],
+          "explanation": "En 2 horas ocurren 120/20 = 6 generaciones, y la población se duplica en cada una: 5 × 10³ × 2⁶ = 5 × 10³ × 64 = 3,2 × 10⁵. El valor de 3,0 × 10⁴ procede de multiplicar por 6, tratando el crecimiento como lineal. El de 2,0 × 10⁴ confunde 2 horas con 2 generaciones (factor 4). El de 6,4 × 10⁵ cuenta 7 generaciones al incluir el instante cero como una división."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "e9217979-1221-3d56-e916-b52f09f8de36",
+      "source_hash": "3433693bc7066fb2fafe7ab7e85c9c56",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "biologia",
+      "family": "biologia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um caranguejo cresce em surtos: logo após se desfazer do esqueleto antigo, o corpo se expande rapidamente, e o animal fica vulnerável por algum tempo. Qual característica dos artrópodes explica esse padrão de crescimento?",
+        "options": [
+          "A ausência de esqueleto de sustentação faz o corpo depender do hidroesqueleto, e o crescimento ocorre com a ingestão de água.",
+          "O endoesqueleto calcário cresce por aposição contínua, e o animal só se expande quando absorve cálcio da água.",
+          "O exoesqueleto quitinoso é rígido e não acompanha o crescimento, por isso precisa ser trocado periodicamente (ecdise).",
+          "O sistema circulatório fechado limita o fluxo de sangue às extremidades, e por isso o corpo cresce em surtos."
+        ],
+        "explanation": "O exoesqueleto de quitina, endurecido por sais de cálcio, não se expande; para crescer, o artrópode o descarta (ecdise) e, enquanto o novo esqueleto está mole, o corpo aumenta e o animal fica desprotegido. Artrópodes não têm endoesqueleto calcário. O sistema circulatório é aberto, e não fechado. Eles têm esqueleto de sustentação externo, e o crescimento depende da muda, e não do hidroesqueleto."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A crab grows in spurts: immediately after shedding its old skeleton, its body expands rapidly and the animal remains vulnerable for some time. Which arthropod characteristic explains this growth pattern?",
+          "options": [
+            "The absence of a supporting skeleton makes the body depend on a hydrostatic skeleton, and growth occurs through water intake.",
+            "The calcareous endoskeleton grows by continuous apposition, and the animal expands only when it absorbs calcium from the water.",
+            "The chitinous exoskeleton is rigid and cannot keep pace with growth, so it must be replaced periodically (ecdysis).",
+            "The closed circulatory system limits blood flow to the extremities, causing the body to grow in spurts."
+          ],
+          "explanation": "The chitinous exoskeleton, hardened by calcium salts, does not expand. To grow, the arthropod sheds it (ecdysis), and while the new skeleton is soft, the body increases in size and the animal is unprotected. Arthropods do not have a calcareous endoskeleton. Their circulatory system is open, not closed. They have an external supporting skeleton, and growth depends on molting, not on a hydrostatic skeleton."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un cangrejo crece a saltos: inmediatamente después de desprenderse del esqueleto antiguo, el cuerpo se expande rápidamente y el animal queda vulnerable durante algún tiempo. ¿Qué característica de los artrópodos explica este patrón de crecimiento?",
+          "options": [
+            "La ausencia de un esqueleto de sostén hace que el cuerpo dependa de un hidroesqueleto, y el crecimiento ocurre mediante la ingestión de agua.",
+            "El endoesqueleto calcáreo crece por aposición continua, y el animal solo se expande cuando absorbe calcio del agua.",
+            "El exoesqueleto quitinoso es rígido y no acompaña el crecimiento, por lo que debe cambiarse periódicamente (ecdisis).",
+            "El sistema circulatorio cerrado limita el flujo de sangre hacia las extremidades, y por ello el cuerpo crece a saltos."
+          ],
+          "explanation": "El exoesqueleto de quitina, endurecido por sales de calcio, no se expande. Para crecer, el artrópodo lo desecha (ecdisis) y, mientras el nuevo esqueleto está blando, el cuerpo aumenta de tamaño y el animal queda desprotegido. Los artrópodos no tienen endoesqueleto calcáreo. El sistema circulatorio es abierto, no cerrado. Tienen un esqueleto de sostén externo, y el crecimiento depende de la muda, no del hidroesqueleto."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    }
+  ]
+}
