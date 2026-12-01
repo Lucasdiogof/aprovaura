@@ -16,7 +16,7 @@ const assert = (c: boolean, m: string) => { if (!c) throw new Error(m); };
 Deno.test('assinatura válida é aceita (id em maiúsculas é normalizado)', async () => {
   Deno.env.set('MP_WEBHOOK_SECRET', SECRET);
   const v1 = await sign('ABC123', 'rid-1', '1700000000');
-  assert(await verifySignature(req(`ts=1700000000,v1=${v1}`), 'ABC123'), 'deveria aceitar');
+  assert((await verifySignature(req(`ts=1700000000,v1=${v1}`), 'ABC123')) === 'production', 'deveria aceitar como producao');
 });
 
 Deno.test('assinatura adulterada, outro id, outro request-id e sem segredo são recusados', async () => {
@@ -47,13 +47,13 @@ Deno.test('sem x-request-id o manifesto omite a parte (regra oficial) e valida',
   Deno.env.set('MP_WEBHOOK_SECRET', SECRET);
   const v1 = await sign('abc', '', '1700000000');
   const r = new Request('https://x.test/hook', { method: 'POST', headers: { 'x-signature': `ts=1700000000,v1=${v1}` } });
-  assert(await verifySignature(r, 'abc'), 'sem request-id');
+  assert((await verifySignature(r, 'abc')) === 'production', 'sem request-id');
 });
 
 Deno.test('segredo da aplicação de teste (MP_SANDBOX_WEBHOOK_SECRET) também autentica; sem nenhum falha fechada', async () => {
   Deno.env.delete('MP_WEBHOOK_SECRET'); Deno.env.set('MP_SANDBOX_WEBHOOK_SECRET', 'segredo-sandbox');
   const v1 = await sign('abc', 'rid-1', '1700000000', 'segredo-sandbox');
-  assert(await verifySignature(req(`ts=1700000000,v1=${v1}`), 'abc'), 'sandbox');
+  assert((await verifySignature(req(`ts=1700000000,v1=${v1}`), 'abc')) === 'sandbox', 'segredo sandbox autentica SO como sandbox');
   Deno.env.set('MP_WEBHOOK_SECRET', SECRET);
   assert(!(await verifySignature(req(`ts=1700000000,v1=${await sign('abc', 'rid-1', '1700000000', 'x')}`), 'abc')), 'terceiro segredo');
   Deno.env.delete('MP_SANDBOX_WEBHOOK_SECRET'); Deno.env.delete('MP_WEBHOOK_SECRET');

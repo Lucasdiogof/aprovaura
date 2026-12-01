@@ -19,15 +19,15 @@ Deno.serve(async (req) => {
       const { data: c } = await db.from('mp_pending_charges').select('*').eq('user_id', me.user.id)
         .order('created_at', { ascending: false }).limit(1).maybeSingle();
       if (c?.status === 'pending' && c.method === 'pix' && c.mp_ref) {
-        await processPayment(db, c.mp_ref); // confirma de fato (idempotente)
-        const p = await mp(`/v1/payments/${c.mp_ref}`);
+        await processPayment(db, c.mp_ref, ENV()); // confirma de fato (idempotente)
+        const p = await mp(`/v1/payments/${c.mp_ref}`, {}, ENV());
         const st = p.status === 'approved' ? 'approved' : ['cancelled', 'expired'].includes(p.status) ? 'expired'
           : p.status === 'rejected' ? 'rejected' : 'pending';
         if (st !== 'pending') await db.from('mp_pending_charges').update({ status: st }).eq('id', c.id);
         return json({ status: st });
       }
       if (c?.status === 'pending' && c.method === 'card' && c.mp_ref) { // cartão: confirma no Mercado Pago (nunca pelo retorno do checkout)
-        await reconcilePreapproval(db, c.mp_ref).catch(() => {});
+        await reconcilePreapproval(db, c.mp_ref, ENV()).catch(() => {});
         const { data: c2 } = await db.from('mp_pending_charges').select('status').eq('id', c.id).single();
         return json({ status: c2?.status ?? 'pending' });
       }

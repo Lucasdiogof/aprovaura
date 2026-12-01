@@ -32,7 +32,7 @@ Deno.serve(async (req) => {
       } else if (s.provider === 'google') {
         await processGoogleToken(db, s.original_ref, `recon:google:${s.original_ref}:${new Date().toISOString().slice(0, 13)}`, new Date());
       } else if (s.original_ref.startsWith('pre:')) {
-        await reconcilePreapproval(db, s.original_ref.slice(4));
+        await reconcilePreapproval(db, s.original_ref.slice(4), s.environment);
       }
       out.checked++;
     } catch (e) {

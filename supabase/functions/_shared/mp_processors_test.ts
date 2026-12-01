@@ -38,8 +38,8 @@ const pix = (o: Record<string, unknown> = {}) => ({ id: 111, collector_id: 20750
   fee_details: [{ type: 'mercadopago_fee', amount: 0.12 }], ...o });
 
 async function withEnv<T>(f: () => Promise<T>) {
-  Deno.env.set('MP_ACCESS_TOKEN', 'x'); Deno.env.set('MP_COLLECTOR_ID', '207507198'); Deno.env.set('MP_SANDBOX_COLLECTOR_ID', '555');
-  try { return await f(); } finally { for (const k of ['MP_ACCESS_TOKEN', 'MP_COLLECTOR_ID', 'MP_SANDBOX_COLLECTOR_ID']) Deno.env.delete(k); }
+  Deno.env.set('MP_ACCESS_TOKEN', 'x'); Deno.env.set('MP_SANDBOX_ACCESS_TOKEN', 'y'); Deno.env.set('MP_COLLECTOR_ID', '207507198'); Deno.env.set('MP_SANDBOX_COLLECTOR_ID', '555');
+  try { return await f(); } finally { for (const k of ['MP_ACCESS_TOKEN', 'MP_SANDBOX_ACCESS_TOKEN', 'MP_COLLECTOR_ID', 'MP_SANDBOX_COLLECTOR_ID']) Deno.env.delete(k); }
 }
 
 Deno.test('Pix aprovado em produção: concede, taxa informada, bruto/plano do catálogo', () => withEnv(async () => {
@@ -61,7 +61,7 @@ Deno.test('Pix anual: bruto integral de R$ 189,90 e plano annual', () => withEnv
 
 Deno.test('conta de teste (mesmo com live_mode=true, como no MP real) vira sandbox; live_mode=false vira sandbox (financeiro do banco ignora sandbox)', () => withEnv(async () => {
   const api = stubApi({ '/v1/payments/113': pix({ id: 113, live_mode: false, collector_id: 555 }) }); const { db, rpcs } = fakeDb();
-  try { await processPayment(db, 113); eq(rpcs[0].p_env, 'sandbox', 'ambiente'); } finally { api.restore(); }
+  try { await processPayment(db, 113, 'sandbox'); eq(rpcs[0].p_env, 'sandbox', 'ambiente'); } finally { api.restore(); }
   // ambientes separados: teste com a conta de produção (ou real com a de teste) é recusado
   for (const o of [{ live_mode: false, collector_id: 207507198 }, { live_mode: true, collector_id: 999 }]) {
     const a2 = stubApi({ '/v1/payments/113': pix({ id: 113, ...o }) }); let e = '';
@@ -191,7 +191,7 @@ Deno.test('pagamento sem external_reference é ignorado como de outra origem', (
 
 Deno.test('vendedor de teste do MP opera com live_mode=true: ambiente sandbox pela conta recebedora', () => withEnv(async () => {
   const api = stubApi({ '/v1/payments/140': pix({ id: 140, live_mode: true, collector_id: 555 }) }); const { db, rpcs } = fakeDb();
-  try { await processPayment(db, 140); eq(rpcs[0].p_env, 'sandbox', 'ambiente'); } finally { api.restore(); }
+  try { await processPayment(db, 140, 'sandbox'); eq(rpcs[0].p_env, 'sandbox', 'ambiente'); } finally { api.restore(); }
 }));
 
 Deno.test('collector_id ausente: usa collector.id (formato real da API)', async () => {
@@ -205,34 +205,31 @@ Deno.test('collector_id ausente: usa collector.id (formato real da API)', async 
   } finally { api.restore(); }
 });
 
-Deno.test('pagamento de conta de teste: token de produção recebe 404, relê com MP_SANDBOX_ACCESS_TOKEN e classifica sandbox (cartão avulso: ignorado)', async () => {
+Deno.test('roteamento explicito: sem fallback entre tokens; recurso de outro ambiente nunca processa nem concede', async () => {
   Deno.env.set('MP_ACCESS_TOKEN', 'prod'); Deno.env.set('MP_SANDBOX_ACCESS_TOKEN', 'sbx'); Deno.env.set('MP_COLLECTOR_ID', '207507198'); Deno.env.set('MP_SANDBOX_COLLECTOR_ID', '3869775433');
   const orig = globalThis.fetch, auths: string[] = [];
-  globalThis.fetch = ((_u: string, init?: RequestInit) => {
-    const a = String((init?.headers as Record<string, string>).Authorization); auths.push(a);
-    return Promise.resolve(a.endsWith('sbx')
-      ? new Response(JSON.stringify(pix({ collector_id: 3869775433, payment_method_id: 'master' })), { status: 200 }) : new Response('{}', { status: 404 }));
-  }) as typeof fetch;
-  try {
-    const { db } = fakeDb();
-    eq(await processPayment(db, 111), 'ignored', 'cartão avulso não concede');
-    eq(auths, ['Bearer prod', 'Bearer sbx'], 'ordem dos tokens');
-  } finally { globalThis.fetch = orig; for (const k of ['MP_ACCESS_TOKEN', 'MP_SANDBOX_ACCESS_TOKEN', 'MP_COLLECTOR_ID', 'MP_SANDBOX_COLLECTOR_ID']) Deno.env.delete(k); }
-});
-
-Deno.test('fallback sandbox é só leitura: PUT/POST sem env não tenta o token sandbox; env explícito nunca troca de token', async () => {
-  Deno.env.set('MP_ACCESS_TOKEN', 'prod'); Deno.env.set('MP_SANDBOX_ACCESS_TOKEN', 'sbx');
-  const orig = globalThis.fetch, auths: string[] = [];
-  globalThis.fetch = ((_u: string, init?: RequestInit) => { auths.push(String((init?.headers as Record<string, string>).Authorization)); return Promise.resolve(new Response('{}', { status: 404 })); }) as typeof fetch;
+  let body: unknown = pix();
+  globalThis.fetch = ((_u: string, init?: RequestInit) => { auths.push(String((init?.headers as Record<string, string>).Authorization)); return Promise.resolve(new Response(JSON.stringify(body), { status: 200 })); }) as typeof fetch;
   const { mp } = await import('./mp.ts');
   try {
-    for (const m of ['PUT', 'POST']) { try { await mp('/preapproval/x', { method: m }); } catch { /* esperado */ } }
-    eq(auths, ['Bearer prod', 'Bearer prod'], 'escrita sem env não vaza para o sandbox');
-    auths.length = 0;
-    try { await mp('/v1/payments/1', {}, 'production'); } catch { /* esperado */ }
-    eq(auths, ['Bearer prod'], 'env production não cai no sandbox');
-    auths.length = 0;
-    try { await mp('/v1/payments/1', {}, 'sandbox'); } catch { /* esperado */ }
-    eq(auths, ['Bearer sbx'], 'env sandbox só usa o token sandbox');
-  } finally { globalThis.fetch = orig; for (const k of ['MP_ACCESS_TOKEN', 'MP_SANDBOX_ACCESS_TOKEN']) Deno.env.delete(k); }
+    await mp('/x', {}); await mp('/x', { method: 'PUT' }, 'production'); await mp('/x', { method: 'POST' }, 'sandbox');
+    eq(auths, ['Bearer prod', 'Bearer prod', 'Bearer sbx'], 'cada ambiente usa so o seu token');
+    // 404 do ambiente pedido NAO tenta o outro token
+    globalThis.fetch = ((_u: string, init?: RequestInit) => { auths.push(String((init?.headers as Record<string, string>).Authorization)); return Promise.resolve(new Response('{}', { status: 404 })); }) as typeof fetch;
+    auths.length = 0; try { await mp('/v1/payments/1'); } catch { /* esperado */ }
+    eq(auths, ['Bearer prod'], 'sem fallback em 404');
+    // pagamento de conta SANDBOX chegando pela rota de producao (ou o inverso): env_mismatch, nenhuma RPC de concessao
+    const { db, rpcs } = fakeDb();
+    for (const [coll, route] of [[3869775433, 'production'], [207507198, 'sandbox']] as const) {
+      globalThis.fetch = (() => Promise.resolve(new Response(JSON.stringify(pix({ collector_id: coll })), { status: 200 }))) as typeof fetch;
+      let e = ''; try { await processPayment(db, 111, route); } catch (x) { e = (x as Error).message; }
+      eq(e, 'env_mismatch', 'rota ' + route + ' com recurso do outro ambiente');
+    }
+    eq(rpcs.length, 0, 'nada concedido nem registrado');
+    // assinatura de um ambiente nunca e alterada pela rota do outro
+    const f2 = fakeDb({ provider_subscriptions: { plan: 'monthly', environment: 'production', period_end: null, state: 'active' } });
+    globalThis.fetch = (() => Promise.resolve(new Response(JSON.stringify({ id: 'p1', status: 'cancelled', last_modified: 'x' }), { status: 200 }))) as typeof fetch;
+    let e2 = ''; try { await processPreapproval(f2.db, 'p1', 'sandbox'); } catch (x) { e2 = (x as Error).message; }
+    eq([e2, f2.rpcs.length], ['env_mismatch', 0], 'preapproval de producao via rota sandbox');
+  } finally { globalThis.fetch = orig; for (const k of ['MP_ACCESS_TOKEN', 'MP_SANDBOX_ACCESS_TOKEN', 'MP_COLLECTOR_ID', 'MP_SANDBOX_COLLECTOR_ID']) Deno.env.delete(k); }
 });

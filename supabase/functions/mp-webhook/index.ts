@@ -10,13 +10,14 @@ Deno.serve(async (req) => {
   try { body = await req.json(); } catch { /* IPN antigo só com query */ }
   const id = String(url.searchParams.get('data.id') ?? body?.data?.id ?? '');
   const type = String(body?.type ?? url.searchParams.get('type') ?? '');
-  if (!id || !(await verifySignature(req, id))) return json({ error: 'unauthorized' }, 401);
+  const env = id ? await verifySignature(req, id) : null; // ambiente = segredo que assinou
+  if (!id || !env) return json({ error: 'unauthorized' }, 401);
   try {
     const db = admin();
-    const r = type === 'payment' ? await processPayment(db, id)
-      : type === 'subscription_authorized_payment' ? await processAuthorizedPayment(db, id)
-      : type === 'subscription_preapproval' ? await processPreapproval(db, id)
-      : ['topic_chargebacks_wh', 'chargebacks'].includes(type) ? await processChargeback(db, id) : 'ignored';
+    const r = type === 'payment' ? await processPayment(db, id, env)
+      : type === 'subscription_authorized_payment' ? await processAuthorizedPayment(db, id, env)
+      : type === 'subscription_preapproval' ? await processPreapproval(db, id, env)
+      : ['topic_chargebacks_wh', 'chargebacks'].includes(type) ? await processChargeback(db, id, env) : 'ignored';
     return json({ ok: true, result: r });
   } catch (e) {
     console.error('mp-webhook', type, (e as Error).message);

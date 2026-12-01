@@ -10,18 +10,13 @@ const call = async (tok: string, path: string, init: RequestInit) => {
   if (!r.ok) throw new Error('mp_api_' + r.status);
   return await r.json();
 };
-/** `env` explícito ('sandbox' ou 'production') usa SÓ o token daquele ambiente, sem fallback (todo POST/PUT passa env).
- *  Sem `env` (leitura de webhook, que serve os 2 ambientes): token de produção e, se o recurso não for dessa conta
- *  (401/403/404) e houver token sandbox, RELÊ com ele. O fallback é só GET: nunca cria nem altera recurso com o token errado. */
-export const mp = async (path: string, init: RequestInit = {}, env?: 'sandbox' | 'production') => {
-  const prod = Deno.env.get('MP_ACCESS_TOKEN'), sbx = Deno.env.get('MP_SANDBOX_ACCESS_TOKEN');
-  if (env === 'sandbox') { if (!sbx) throw new Error('mp_not_configured'); return await call(sbx, path, init); }
-  if (!prod) throw new Error('mp_not_configured');
-  if (env === 'production') return await call(prod, path, init);
-  try { return await call(prod, path, init); } catch (e) {
-    if (!sbx || (init.method ?? 'GET') !== 'GET' || !/^mp_api_(401|403|404)$/.test((e as Error).message)) throw e;
-    return await call(sbx, path, init);
-  }
+export type MpEnv = 'sandbox' | 'production';
+/** Roteamento EXPLÍCITO por ambiente: cada chamada usa só o token do ambiente pedido (padrão production). Não há fallback
+ *  entre tokens: consulta de produção nunca é lida/escrita com credencial sandbox e vice-versa. */
+export const mp = async (path: string, init: RequestInit = {}, env: MpEnv = 'production') => {
+  const tok = Deno.env.get(env === 'sandbox' ? 'MP_SANDBOX_ACCESS_TOKEN' : 'MP_ACCESS_TOKEN');
+  if (!tok) throw new Error('mp_not_configured');
+  return await call(tok, path, init);
 };
 
 /** Manifesto oficial: partes AUSENTES (ex.: sem x-request-id) são removidas, não enviadas vazias. */
@@ -29,30 +24,32 @@ export const manifest = (id: string, rid: string, ts: string) =>
   [id ? `id:${id.toLowerCase()};` : '', rid ? `request-id:${rid};` : '', ts ? `ts:${ts};` : ''].join('');
 
 /** HMAC oficial: manifest "id:<data.id>;request-id:<x-request-id>;ts:<ts>;" com o segredo do webhook. */
-export async function verifySignature(req: Request, dataId: string) {
+export async function verifySignature(req: Request, dataId: string): Promise<MpEnv | null> {
   const sig = req.headers.get('x-signature') ?? '', rid = req.headers.get('x-request-id') ?? '';
-  // Aplicação de teste tem segredo próprio; qualquer um dos dois autentica (o corpo nunca é confiado: o recurso é relido na API).
-  const secrets = [Deno.env.get('MP_WEBHOOK_SECRET'), Deno.env.get('MP_SANDBOX_WEBHOOK_SECRET')].filter((x): x is string => !!x);
-  if (!secrets.length || !sig) return false;
+  // O segredo que assina define o AMBIENTE do evento (segredo sandbox só autoriza evento sandbox); o corpo nunca é confiado.
+  const secrets = ([['production', Deno.env.get('MP_WEBHOOK_SECRET')], ['sandbox', Deno.env.get('MP_SANDBOX_WEBHOOK_SECRET')]] as [MpEnv, string | undefined][])
+    .filter((x): x is [MpEnv, string] => !!x[1]);
+  if (!secrets.length || !sig) return null;
   const parts = Object.fromEntries(sig.split(',').map((p) => p.trim().split('=') as [string, string]));
-  if (!parts.ts || !parts.v1) return false;
+  if (!parts.ts || !parts.v1) return null;
   const msg = new TextEncoder().encode(manifest(dataId, rid, parts.ts));
-  for (const secret of secrets) {
+  for (const [env, secret] of secrets) {
     const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
     const mac = new Uint8Array(await crypto.subtle.sign('HMAC', key, msg));
-    if (timingEqual([...mac].map((b) => b.toString(16).padStart(2, '0')).join(''), parts.v1)) return true;
+    if (timingEqual([...mac].map((b) => b.toString(16).padStart(2, '0')).join(''), parts.v1)) return env;
   }
-  return false;
+  return null;
 }
 
 // Falha fechada e ambientes separados, decididos pela CONTA RECEBEDORA (nunca só por live_mode: a conta vendedora de teste
 // do Mercado Pago opera com live_mode=true). MP_COLLECTOR_ID + live_mode → produção; MP_SANDBOX_COLLECTOR_ID → sandbox.
-function envOf(p: any): 'production' | 'sandbox' {
+function envOf(p: any, expected: MpEnv): MpEnv {
   const id = String(p.collector_id ?? p.collector?.id); // API atual: collector_id some em alguns formatos; usa collector.id
   const prod = Deno.env.get('MP_COLLECTOR_ID'), sbx = Deno.env.get('MP_SANDBOX_COLLECTOR_ID');
-  if (prod && id === prod && p.live_mode) return 'production';
-  if (sbx && id === sbx) return 'sandbox';
-  throw new Error('collector_mismatch');
+  const got: MpEnv | null = prod && id === prod && p.live_mode ? 'production' : sbx && id === sbx ? 'sandbox' : null;
+  if (!got) throw new Error('collector_mismatch');
+  if (got !== expected) throw new Error('env_mismatch'); // recurso de um ambiente chegando pela rota do outro: nunca processa
+  return got;
 }
 
 async function plans(db: SupabaseClient) {
@@ -87,9 +84,9 @@ async function ownToken(db: SupabaseClient, token: unknown) {
 }
 
 /** Pix avulso: aprovado concede período fixo; estorno/chargeback reverte. */
-export async function processPayment(db: SupabaseClient, id: string | number) {
-  const p = await mp(`/v1/payments/${id}`);
-  const env = envOf(p);
+export async function processPayment(db: SupabaseClient, id: string | number, envIn: MpEnv = 'production') {
+  const p = await mp(`/v1/payments/${id}`, {}, envIn);
+  const env = envOf(p, envIn);
   if (p.payment_method_id !== 'pix') return await processCardReversal(db, p); // aprovação do cartão chega por authorized_payments
   const cat = await plans(db);
   const row = cat.find((c) => Number(c.price_cents) === cents(p.transaction_amount));
@@ -139,20 +136,20 @@ async function processCardReversal(db: SupabaseClient, p: any) {
 }
 
 /** Chargeback (tópico próprio): relê o chargeback e reaplica cada pagamento afetado pelo mesmo caminho. */
-export async function processChargeback(db: SupabaseClient, id: string) {
-  const c = await mp(`/v1/chargebacks/${id}`);
+export async function processChargeback(db: SupabaseClient, id: string, env: MpEnv = 'production') {
+  const c = await mp(`/v1/chargebacks/${id}`, {}, env);
   const ids: string[] = (c.payments ?? []).map((x: any) => String(x?.id ?? x));
-  for (const pid of ids) await processPayment(db, pid);
+  for (const pid of ids) await processPayment(db, pid, env);
   return ids.length ? 'processed' : 'empty';
 }
 
 /** Cobrança recorrente de cartão (authorized_payment) → renovação/ativação. */
-export async function processAuthorizedPayment(db: SupabaseClient, id: string | number) {
-  const a = await mp(`/authorized_payments/${id}`);
+export async function processAuthorizedPayment(db: SupabaseClient, id: string | number, envIn: MpEnv = 'production') {
+  const a = await mp(`/authorized_payments/${id}`, {}, envIn);
   if (a.payment?.status !== 'approved') return a.payment?.status ?? 'pending';
-  const pay = await mp(`/v1/payments/${a.payment.id}`);
-  const env = envOf(pay);
-  const pre = await mp(`/preapproval/${a.preapproval_id}`);
+  const pay = await mp(`/v1/payments/${a.payment.id}`, {}, envIn);
+  const env = envOf(pay, envIn);
+  const pre = await mp(`/preapproval/${a.preapproval_id}`, {}, envIn);
   const row = (await plans(db)).find((c) => Number(c.price_cents) === cents(pay.transaction_amount));
   if (!(await ownToken(db, pre.external_reference))) return 'foreign';
   if (!row || pay.currency_id !== 'BRL') return 'invalid';
@@ -167,13 +164,13 @@ export async function processAuthorizedPayment(db: SupabaseClient, id: string | 
 }
 
 /** Recupera eventos perdidos de uma assinatura de cartão: reaplica cada cobrança aprovada (idempotente) e o estado. */
-export async function reconcilePreapproval(db: SupabaseClient, id: string) {
+export async function reconcilePreapproval(db: SupabaseClient, id: string, env: MpEnv = 'production') {
   let n = 0;
   try {
-    const s = await mp(`/authorized_payments/search?preapproval_id=${encodeURIComponent(id)}`);
-    for (const a of s.results ?? []) if (a?.payment?.status === 'approved') { await processAuthorizedPayment(db, a.id); n++; }
+    const s = await mp(`/authorized_payments/search?preapproval_id=${encodeURIComponent(id)}`, {}, env);
+    for (const a of s.results ?? []) if (a?.payment?.status === 'approved') { await processAuthorizedPayment(db, a.id, env); n++; }
   } catch (e) { console.error('mp-reconcile-search', (e as Error).message); }
-  await processPreapproval(db, id);
+  await processPreapproval(db, id, env);
   return n;
 }
 
@@ -187,7 +184,7 @@ export async function reconcileMpPending(db: SupabaseClient) {
     try {
       if (c.method === 'pix') {
         await processPayment(db, c.mp_ref);
-        const p = await mp(`/v1/payments/${c.mp_ref}`);
+        const p = await mp(`/v1/payments/${c.mp_ref}`, {}, 'production');
         if (['cancelled', 'expired', 'rejected'].includes(p.status)) await db.from('mp_pending_charges').update({ status: p.status === 'rejected' ? 'rejected' : 'expired' }).eq('id', c.id);
       } else await reconcilePreapproval(db, c.mp_ref);
       out.pending++;
@@ -197,10 +194,11 @@ export async function reconcileMpPending(db: SupabaseClient) {
 }
 
 /** Mudança de status da assinatura (cancelada/pausada): mantém acesso até o fim do período pago. */
-export async function processPreapproval(db: SupabaseClient, id: string) {
-  const pre = await mp(`/preapproval/${id}`);
+export async function processPreapproval(db: SupabaseClient, id: string, env: MpEnv = 'production') {
+  const pre = await mp(`/preapproval/${id}`, {}, env);
   const { data: sub } = await db.from('provider_subscriptions').select('plan,environment,period_end,state')
     .eq('provider', 'mercadopago').eq('original_ref', 'pre:' + pre.id).maybeSingle();
+  if (sub && sub.environment !== env) throw new Error('env_mismatch'); // assinatura de outro ambiente nunca e alterada por esta rota
   if (!sub) {
     if (['cancelled', 'paused'].includes(pre.status)) await closeCharge(db, String(pre.id), 'cancelled');
     return 'wait_first_payment'; // autorização sem cobrança aprovada não concede acesso
