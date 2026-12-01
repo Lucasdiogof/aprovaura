@@ -1,6 +1,6 @@
 # docs/legal — Minutas jurídicas do AprovaAura
 
-> Atualizada em 01/12/2026 para a 1.3.0 comercial (Premium, pagamentos, IA ativa, parceiros, login social, e-mail confirmado, público adulto). Lista das mudanças: `docs/release/v1.3.0/google-play/07_POLITICAS_PRIVACIDADE_E_TERMOS.md`.
+> Atualizada em 01/12/2026 para a 1.3.0 comercial (Premium, pagamentos, IA ativa, parceiros, login social, e-mail confirmado, app para todas as idades). Lista das mudanças: `docs/release/v1.3.0/google-play/07_POLITICAS_PRIVACIDADE_E_TERMOS.md`.
 > Minuta para revisão jurídica — não constitui parecer; versão 2026-12-01; vigência só após publicação coordenada.
 
 ## Índice
@@ -15,7 +15,7 @@ Fonte de fatos: `docs/release/FATOS_ETAPA09.md`. EN/ES são traduções do pt-BR
 ## Versionamento
 
 - **Versão**: `2026-12-01` (data de emissão da minuta). Cada documento publicado tem número de versão e data de vigência próprios.
-- **Vigência**: só após publicação coordenada com a ativação comercial (flags `enforcement_enabled`, confirmação de e-mail e provedores hoje desligados). Termos ainda não estão em `legal_documents`; privacidade publicada é a de 2026-09-28.
+- **Vigência**: a versão 2026-12-01 de Termos e Política entra em vigor com a ativação via `publish_legal_version(..., requires_reaccept => true)` (ver `docs/legal/ATIVACAO_2026-12-01.md`); exige novo aceite de todos os usuários.
 - **Idiomas**: pt-BR, en, es — publicar os três da mesma versão, juntos.
 - **Publicação**: RPC `publish_legal_version` (migration 20261201000100), que grava a versão em `legal_documents`.
 - **Re-aceite**: mudança material (preço, renovação, direitos/deveres, finalidades de dados) exige nova versão e novo aceite do usuário (registro de aceites por versão); mudança editorial não exige. Aviso prévio razoável antes da vigência.
@@ -26,13 +26,13 @@ Fonte de fatos: `docs/release/FATOS_ETAPA09.md`. EN/ES são traduções do pt-BR
 Dados do responsável (Termos e Política):
 1. Razão social: **preenchido** (Lucas Diogo Franca, marca Lucksrei, como no site oficial)
 2. CNPJ: **preenchido** (54.868.173/0001-55, do site oficial)
-3. Endereço: **ÚNICO dado indispensável ainda faltante (dono)**. Marcador nas minutas: `[ENDEREÇO DO CONTROLADOR — PENDENTE]` (reconhecido por `tool/legal/build_site_pages.py`; `--check` bloqueia a publicação enquanto existir). A Política vigente (2026-09-28) não cobre login com Google/Apple (verificado em 30/11/2026)
+3. Endereço: **preenchido pelo dono em 01/12/2026** (Rua CB-5, nº 77, Residencial Cléa Borges, CEP 74884-702, Goiânia/GO, Brasil). `tool/legal/build_site_pages.py --check` bloqueia a publicação se algum marcador `[PENDENTE-...]` voltar. A Política vigente em produção até a ativação (2026-09-28) não cobre login com Google/Apple
 4. Canal de suporte/privacidade: **preenchido** (marketing@lucksrei.com, já publicado em `…/support/`)
 5. Encarregado: minutas indicam o próprio controlador; dispensa a confirmar com advogado (Res. CD/ANPD 2/2022)
 
 Decisões bloqueadoras:
-6. Idade mínima do serviço. **Decidido (01/12/2026, versão 1.3.0 comercial): público ADULTO (18+)**; minutas atualizadas (Termos §1, Política §10). O aceite dos Termos é a declaração; a tela de cadastro deve dizer 18+ [CONFIRMAR, ajuste de UI fora de docs/]. Substitui a decisão de 24/11 ("não restrito a 18+")
-7. Menores: com público adulto, ficam só a regra de suspensão/exclusão de conta de menor identificado e o canal para responsáveis (Política §10). Vínculo com professor e assinatura por menores: não se aplicam; RIPD ainda pendente
+6. Idade: **Decidido (01/12/2026): o app é para TODAS as idades** (crianças, adolescentes e adultos); a classificação etária indicativa das lojas não equivale a maioridade; contratação de planos pagos por maior de 18 anos ou responsável legal (ou com sua autorização); sem CAPTCHA no cadastro. Termos §1 e Política §10 já refletem isso. Substitui a decisão anterior de público 18+
+7. Menores: professores parceiros acompanham alunos de qualquer idade mediante autorização registrada e elegibilidade verificada (responsável legal quando aplicável; Termos §13, Política §10); RIPD ainda pendente
 8. IA da redação: **atualizado em 01/12/2026**: disponível na 1.3.0 para Premium/teste, 3/dia, sem chatbot; provedores Groq + Cloudflare Workers AI (Gemini integrado e NÃO usado); sem identificadores; minutas (Política §5, Termos §12) descrevem a IA como ativa. Publicar os textos só junto com a ativação da IA no servidor. Ver `docs/qa/IA_CORRECAO_MULTIPROVEDOR.md`
 9. Informar na Política a camada/provedor efetivos **somente ao reativar o envio** (hoje: suspenso, nada é enviado)
 10. Prazo de guarda fiscal dos dados financeiros (contador)

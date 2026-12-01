@@ -16,6 +16,7 @@ class _Server {
   int status = 200;
   Object body = <String, Object?>{};
   final Map<String, Object> bodies = {};
+  final List<Map<String, dynamic>> acceptBodies = [];
   int rpcCalls = 0;
 
   Future<void> start([int port = 0]) async {
@@ -23,7 +24,10 @@ class _Server {
     _http.listen((req) async {
       rpcCalls++;
       final name = req.uri.pathSegments.last;
-      await utf8.decoder.bind(req).join();
+      final raw = await utf8.decoder.bind(req).join();
+      if (name == 'record_legal_acceptance') {
+        acceptBodies.add(jsonDecode(raw) as Map<String, dynamic>);
+      }
       req.response.statusCode = status;
       req.response.headers.contentType = ContentType.json;
       req.response.write(jsonEncode(bodies[name] ?? body));
@@ -176,6 +180,31 @@ void main() {
           expect(await repo.loadPendingLegal(), isEmpty);
         },
       );
+
+      test('aceite grava plataforma e o idioma ativo do app', () async {
+        SharedPreferences.setMockInitialValues({'app_language': 'spanish'});
+        final prefs = await SharedPreferences.getInstance();
+        final es = AccessRepositoryImpl(
+          await _client(server.port),
+          prefs,
+          const AccessGrantVerifier(),
+        );
+        const docs = [
+          PendingLegal(kind: 'terms', version: '2026-12-01'),
+          PendingLegal(kind: 'privacy', version: '2026-12-01'),
+        ];
+        expect(await es.acceptLegal(docs, 'web'), isTrue);
+        expect(server.acceptBodies.map((b) => b['p_language']), ['es', 'es']);
+        expect(server.acceptBodies.first, {
+          'p_kind': 'terms',
+          'p_version': '2026-12-01',
+          'p_platform': 'web',
+          'p_language': 'es',
+        });
+        await prefs.setString('app_language', 'english');
+        await es.acceptLegal(docs.take(1).toList(), 'android');
+        expect(server.acceptBodies.last['p_language'], 'en');
+      });
 
       test('aceitar offline falha (a tela de aceite continua)', () async {
         await server.stop();

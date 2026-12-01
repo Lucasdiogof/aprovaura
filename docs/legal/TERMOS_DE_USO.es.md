@@ -6,9 +6,9 @@ Versión 2026-12-01.
 
 ## 1. Quiénes somos
 
-AprovaAura (el "Servicio") es ofrecido por Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, con domicilio en **[ENDEREÇO DO CONTROLADOR — PENDENTE]** ("nosotros"). Atención: marketing@lucksrei.com y https://lucksrei.com/projects/aura/support/.
+AprovaAura (el "Servicio") es ofrecido por Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, con domicilio en Rua CB-5, n.º 77, Residencial Cléa Borges, CEP 74884-702, Goiânia, Goiás, Brasil ("nosotros"). Atención: marketing@lucksrei.com y https://lucksrei.com/projects/aura/support/.
 
-Al crear una cuenta o usar el Servicio, declaras haber leído estos Términos y la Política de Privacidad (https://lucksrei.com/projects/aura/privacy/). El Servicio está **destinado a personas de 18 años o más**. Al crear una cuenta declaras tener al menos 18 años.
+Al crear una cuenta o usar el Servicio, declaras haber leído estos Términos y la Política de Privacidad (https://lucksrei.com/projects/aura/privacy/). El Servicio puede ser usado por **personas de todas las edades**. Niños y adolescentes deben usarlo con conocimiento de sus padres o representante legal y, cuando la ley lo exija (LGPD, art. 14), con su autorización; la contratación de planes de pago debe hacerla una persona mayor de 18 años o un representante legal, o contar con su autorización. Ver la Política de Privacidad, punto 10.
 
 ## 2. Finalidad educativa
 
@@ -82,11 +82,11 @@ Podemos conceder períodos de acceso de cortesía (por ejemplo, por recomendaci�
 
 ## 13. Indicación de profesor y compartición de desempeño
 
-- Puedes, **opcionalmente**, vincularte a un profesor asociado, en el registro o después en **Mi cuenta**. El **vínculo comercial** es **distinto** de la **compartición de desempeño** y no depende de ella.
-- El profesor recibe comisión sobre pagos hechos **después** del vínculo; esto no cambia el precio que pagas. En el portal ve indicadores comerciales agregados, la situación comercial de cada vínculo bajo una etiqueta seudónima y sus comisiones, **sin** tus datos personales.
-- La compartición de desempeño viene **desactivada por defecto** y **no está disponible en esta versión de la app**; si se ofrece, solo podrás activarla tú, cuando tu **elegibilidad haya sido verificada**. La edad autodeclarada por sí sola no basta; la edad desconocida no cuenta como mayoría de edad y, sin elegibilidad verificada, la compartición queda bloqueada.
-- Con tu autorización el profesor ve tu nombre, usuario y estadísticas de desempeño; **nunca** correo, contraseña, credenciales, datos de pago ni redacciones completas.
-- Cuando exista, podrás **revocar** la autorización en cualquier momento. Revocar detiene el acceso individual, **no deshace el vínculo** y no borra comisiones ya generadas.
+- Puedes, **opcionalmente**, vincularte a un profesor aliado, al registrarte o después en **Mi cuenta**. El **vínculo comercial** es **distinto** de la **compartición de desempeño** y no depende de ella.
+- El profesor recibe comisión sobre los pagos hechos **después** del vínculo; esto no cambia el precio que pagas. En el portal ve indicadores comerciales agregados, la situación comercial de cada vínculo bajo una etiqueta seudónima y sus comisiones, **sin** tus datos personales.
+- El profesor solo sigue tu desempeño individual si la compartición está **autorizada**. Esto vale para usuarios de cualquier edad. En esta versión no hay un interruptor en la app: la autorización se solicita por el canal de soporte, se registra y su elegibilidad la verificamos nosotros. Para **menores de 18 años**, la autorización debe darla el **padre, la madre o el representante legal** y solo vale una vez verificada (método "consentimiento del responsable"). Sin autorización verificada, la compartición permanece bloqueada.
+- Con la autorización, el profesor ve: la identificación necesaria (nombre y nombre de usuario), preguntas respondidas, aciertos y errores, desempeño por materia, actividad, evolución y la situación Premium (prueba, suscripción, vencida o cortesía). **Nunca** ve correo, contraseña, credenciales, datos de pago u otros datos financieros, ni el texto completo de la redacción.
+- Tú (o el representante, si eres menor) puedes **revocar** la autorización en cualquier momento por el canal de soporte. La revocación detiene el acceso individual, **no deshace el vínculo** y no borra comisiones ya generadas.
 
 ## 14. Propiedad intelectual
 

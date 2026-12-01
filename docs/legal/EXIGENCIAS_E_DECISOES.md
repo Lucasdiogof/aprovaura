@@ -35,7 +35,7 @@ Os demais marcadores `[PENDENTE-DONO]` dependem de decisão ou de advogado, não
 Indicar encarregado por boa prática; elaborar RIPD simples (especialmente por causa de menores e IA); registrar o canal de privacidade também na Política; revisão por advogado de Termos e Política antes da ativação; manter a IA de redação desligada até o parecer.
 
 ## 6. Decisões comerciais suas
-Idade mínima do serviço (hoje o app **não** é restrito a 18+; faixa "menor de 13" aceita); manter ou não assinatura por menores de 18 (responsável paga via Family Sharing/Ask to Buy/Family Link); Apple anual em R$ 189,90 (feito) e demais lojas em R$ 190,00; plano pago do Resend; Small Business Program da Apple; PITR do banco.
+Idade (DECIDIDO em 01/12/2026: app para todas as idades, sem restrição a 18+); assinatura por menores de 18 (responsável paga via Family Sharing/Ask to Buy/Family Link); Apple anual em R$ 189,90 (feito) e demais lojas em R$ 190,00; plano pago do Resend; Small Business Program da Apple; PITR do banco.
 
 ## 7. O que realmente exige análise jurídica (única parte que pode custar)
 1. **Menores e ECA Digital:** idade mínima, necessidade de verificação de idade além da autodeclaração, consentimento parental para <12, vínculo com professor e assinatura para 16–17 anos.

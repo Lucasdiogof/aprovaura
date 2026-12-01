@@ -4,9 +4,9 @@ Versão 2026-12-01.
 
 ## 1. Quem somos
 
-O AprovaAura ("Serviço") é oferecido por Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, com sede em **[ENDEREÇO DO CONTROLADOR — PENDENTE]** ("nós"). Atendimento: marketing@lucksrei.com e https://lucksrei.com/projects/aura/support/.
+O AprovaAura ("Serviço") é oferecido por Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, com sede em Rua CB-5, nº 77, Residencial Cléa Borges, CEP 74884-702, Goiânia, Goiás, Brasil ("nós"). Atendimento: marketing@lucksrei.com e https://lucksrei.com/projects/aura/support/.
 
-Ao criar uma conta ou usar o Serviço, você declara ter lido estes Termos e a Política de Privacidade (https://lucksrei.com/projects/aura/privacy/). O Serviço é **destinado a pessoas com 18 anos ou mais**. Ao criar a conta, você declara ter 18 anos completos.
+Ao criar uma conta ou usar o Serviço, você declara ter lido estes Termos e a Política de Privacidade (https://lucksrei.com/projects/aura/privacy/). O Serviço pode ser usado por **pessoas de todas as idades**. Crianças e adolescentes devem usá-lo com ciência de pais ou responsável legal e, quando a lei exigir (LGPD, art. 14), com a autorização deles; a contratação de planos pagos deve ser feita por maior de 18 anos ou por responsável legal, ou com sua autorização. Veja a Política de Privacidade, item 10.
 
 ## 2. Finalidade educacional
 
@@ -82,9 +82,9 @@ Podemos conceder períodos de acesso de cortesia (por exemplo, por indicação o
 
 - Você pode, **opcionalmente**, vincular-se a um professor parceiro, no cadastro ou depois em **Minha conta**. O **vínculo comercial** é **distinto** do **compartilhamento de desempenho** e não depende dele.
 - O professor recebe comissão sobre pagamentos feitos **depois** do vínculo; isso não altera o preço que você paga. No portal ele vê indicadores comerciais agregados, a situação comercial de cada vínculo sob rótulo pseudônimo e suas comissões, **sem** seus dados pessoais.
-- O compartilhamento de desempenho vem **desligado por padrão** e **não está disponível nesta versão do aplicativo**; se vier a ser oferecido, só poderá ser ativado por você, depois que sua **elegibilidade for verificada**. A autodeclaração de idade sozinha não basta; idade desconhecida não vale como maioridade e, sem elegibilidade verificada, o compartilhamento fica bloqueado.
-- Com a autorização, o professor vê seu nome, usuário e estatísticas de desempenho; **nunca** e-mail, senha, credenciais, dados de pagamento ou redação completa.
-- Quando existir, você poderá **revogar** a autorização a qualquer momento. A revogação interrompe o acesso individual, **não desfaz o vínculo** e não apaga comissões já geradas.
+- O professor só acompanha seu desempenho individual se o compartilhamento estiver **autorizado**. Isso vale para usuários de qualquer idade. Nesta versão não há chave no app: a autorização é pedida pelo canal de suporte, registrada e sua elegibilidade é verificada por nós. Para **menores de 18 anos**, a autorização deve ser dada por **pai, mãe ou responsável legal** e só vale depois de verificada (método "consentimento do responsável"). Sem autorização verificada, o compartilhamento permanece bloqueado.
+- Com a autorização, o professor vê: a identificação necessária (nome e nome de usuário), questões respondidas, acertos e erros, desempenho por matéria, atividade, evolução e a situação Premium (teste, assinatura, expirado ou cortesia). **Nunca** vê e-mail, senha, credenciais, dados de pagamento ou outros dados financeiros, nem o texto completo da redação.
+- Você (ou o responsável, no caso de menor) pode **revogar** a autorização a qualquer momento pelo canal de suporte. A revogação interrompe o acesso individual, **não desfaz o vínculo** e não apaga comissões já geradas.
 
 ## 14. Propriedade intelectual
 

@@ -6,9 +6,9 @@ Version 2026-12-01.
 
 ## 1. Who we are
 
-AprovaAura (the "Service") is offered by Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, located at **[ENDEREÇO DO CONTROLADOR — PENDENTE]** ("we"). Support: marketing@lucksrei.com and https://lucksrei.com/projects/aura/support/.
+AprovaAura (the "Service") is offered by Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, located at Rua CB-5, No. 77, Residencial Cléa Borges, ZIP 74884-702, Goiânia, Goiás, Brazil ("we"). Support: marketing@lucksrei.com and https://lucksrei.com/projects/aura/support/.
 
-By creating an account or using the Service, you state that you have read these Terms and the Privacy Policy (https://lucksrei.com/projects/aura/privacy/). The Service is **intended for people aged 18 or over**. By creating an account you state that you are at least 18.
+By creating an account or using the Service, you state that you have read these Terms and the Privacy Policy (https://lucksrei.com/projects/aura/privacy/). The Service can be used by **people of all ages**. Children and teenagers should use it with the knowledge of a parent or legal guardian and, where the law requires (LGPD art. 14), with their authorization; paid plans must be bought by someone aged 18 or over, or by a legal guardian, or with their authorization. See the Privacy Policy, section 10.
 
 ## 2. Educational purpose
 
@@ -84,9 +84,9 @@ We may grant courtesy access periods (for example through referrals or promotion
 
 - You may, **optionally**, link to a partner teacher, at sign-up or later in **My account**. The **commercial link** is **separate** from **performance sharing** and does not depend on it.
 - The teacher earns commission on payments made **after** the link; this does not change the price you pay. In the portal the teacher sees aggregated commercial indicators, the commercial status of each link under a pseudonymous label, and their commissions, **without** your personal data.
-- Performance sharing is **off by default** and **is not available in this version of the app**; if offered, it can only be turned on by you, once your **eligibility has been verified**. Self-declared age alone is not enough; unknown age does not count as adulthood and, without verified eligibility, sharing stays blocked.
-- With your authorization the teacher sees your name, username and performance statistics; **never** email, password, credentials, payment data or full essays.
-- When available, you will be able to **revoke** the authorization at any time. Revoking stops individual access, **does not undo the link** and does not erase commissions already generated.
+- The teacher only follows your individual performance if sharing is **authorized**. This applies to users of any age. In this version there is no switch in the app: authorization is requested through the support channel, recorded, and its eligibility is verified by us. For **people under 18**, authorization must be given by a **parent or legal guardian** and counts only once verified ("guardian consent" method). Without verified authorization, sharing stays blocked.
+- With authorization, the teacher sees: the identification needed (name and username), questions answered, right and wrong answers, performance by subject, activity, progress and Premium status (trial, subscription, expired or courtesy). The teacher **never** sees email, password, credentials, payment or other financial data, or the full text of essays.
+- You (or the guardian, for a minor) may **revoke** the authorization at any time through the support channel. Revoking stops individual access, **does not undo the link** and does not erase commissions already generated.
 
 ## 14. Intellectual property
 

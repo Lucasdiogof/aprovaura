@@ -26,6 +26,13 @@ enum AppLanguage {
     AppLanguage.spanish => 'Español',
   };
 
+  /// Código gravado com o aceite legal (`legal_acceptances.language`): pt, en ou es.
+  String get legalCode => switch (this) {
+    AppLanguage.portuguese => 'pt',
+    AppLanguage.english => 'en',
+    AppLanguage.spanish => 'es',
+  };
+
   String get appName => 'Aprovaura';
 
   /// The `p_locale` value every locale-aware RPC expects (see

@@ -6,7 +6,7 @@ Esta Política explica quais dados o AprovaAura trata, para quê, com quem os co
 
 ## 1. Controlador e contato
 
-Controlador: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, **[ENDEREÇO DO CONTROLADOR — PENDENTE]**.
+Controlador: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, Rua CB-5, nº 77, Residencial Cléa Borges, CEP 74884-702, Goiânia, Goiás, Brasil.
 Encarregado pelo tratamento de dados: o próprio controlador, pelo canal marketing@lucksrei.com. Nos termos da Resolução CD/ANPD nº 2/2022, agentes de tratamento de pequeno porte podem ser dispensados de indicar encarregado, desde que mantenham canal de comunicação com os titulares, que é este.
 Canal de privacidade e suporte: marketing@lucksrei.com · https://lucksrei.com/projects/aura/support/
 
@@ -17,7 +17,7 @@ Canal de privacidade e suporte: marketing@lucksrei.com · https://lucksrei.com/p
 | Conta | e-mail, senha (**não é guardada em texto puro**; as credenciais são gerenciadas pelo serviço de autenticação), confirmação de e-mail |
 | Login com Google ou Apple | nome, e-mail e identificador único fornecidos pelo provedor; no Google, também o endereço (URL) da foto do perfil; no login com Apple, o e-mail real ou o endereço oculto ("Ocultar meu e-mail"). Detalhes no item 2.1 |
 | Perfil | nome e nome de usuário, objetivo de estudo (ENEM, Vestibulares ou Concursos), ano do exame; idioma e tema ficam só no aparelho. Contas antigas podem ter "matérias de interesse" salvas, que o app não usa mais |
-| Elegibilidade para compartilhar desempenho | só se você ativar o compartilhamento com professor, e depois de verificada a elegibilidade (critério em definição). Não perguntamos idade no cadastro e **não coletamos data de nascimento**; a autodeclaração de idade sozinha não basta. |
+| Autorização para compartilhar desempenho | só se houver pedido de compartilhamento com professor: registro da autorização e da verificação de elegibilidade (para menores, autorização do responsável legal). Não perguntamos idade no cadastro e **não coletamos data de nascimento**. |
 | Estudo | respostas, progresso por matéria/tópico, simulados, sequência de dias e pontos |
 | Redações | tema, texto, rascunho e resultado da correção (nota estimada e comentários) |
 | Professor | vínculo com professor parceiro (quando existir) e seus consentimentos. Se você for professor parceiro (por convite do administrador): nome de divulgação, código, percentual e chave Pix para pagar comissões, tratados no portal de professores |
@@ -104,18 +104,20 @@ Você pode excluir a conta **no app (Perfil → Excluir conta)** ou pelo link ht
 
 São coisas **separadas**:
 
-**Vínculo comercial (indicação)**: a indicação de professor é opcional e pode ser feita no cadastro ou depois, em **Minha conta**. O vínculo serve para calcular a comissão do professor sobre pagamentos feitos **depois** do vínculo; ela **não depende** do compartilhamento de desempenho e não muda o preço que você paga. O professor vê, no portal, **indicadores comerciais agregados**, a situação comercial de cada vínculo (teste, assinatura, expirado ou cortesia, e o plano) identificada apenas por um **rótulo pseudônimo**, e as suas comissões. **Não vê** nome, nome de usuário, e-mail, data de criação da conta, estatísticas de estudo, redações, respostas, credenciais nem dados de pagamento.
+**Vínculo comercial (indicação)**: a indicação de professor é opcional e pode ser feita no cadastro ou depois, em **Minha conta**. O vínculo serve para calcular a comissão do professor sobre pagamentos feitos **depois** do vínculo; ela **não depende** do compartilhamento de desempenho e não muda o preço que você paga. O professor vê, no portal, **indicadores comerciais agregados**, a situação comercial de cada vínculo (teste, assinatura, expirado ou cortesia, e o plano) identificada apenas por um **rótulo pseudônimo**, e as suas comissões. **Não vê** nome, e-mail, estatísticas de estudo, redações, respostas, credenciais nem dados de pagamento.
 
-**Compartilhamento de desempenho (autorização separada)**: vem **desligado por padrão** e **não está disponível nesta versão do aplicativo**; se vier a ser oferecido, só poderá ser ativado por **você**, depois que a sua **elegibilidade for verificada**. A autodeclaração de idade, isoladamente, **não** é considerada verificação suficiente, e **idade desconhecida não é tratada como maioridade**: sem elegibilidade verificada o compartilhamento fica **bloqueado**, e o professor não vê dados individuais seus. Não exigimos data de nascimento, documentos nem serviços pagos para isso. Quem se declarou menor de 18 anos não pode ativar o compartilhamento. Com a elegibilidade verificada e a sua autorização, o professor passa a ver seu **nome, nome de usuário e estatísticas de desempenho** (questões, acertos, atividade), e **nunca** redação completa, e-mail, senha, credenciais ou dados de pagamento. Quando existir, você poderá revogar **a qualquer momento**: a revogação interrompe o acesso do professor aos seus dados individuais, **sem desfazer o vínculo comercial** nem apagar comissões já geradas. Guardamos o histórico das autorizações, revogações e verificações para fins de comprovação.
+**Compartilhamento de desempenho (autorização separada)**: vale para usuários de **qualquer idade** e só ocorre com **autorização registrada e elegibilidade verificada** por nós. Nesta versão não há chave no app: o pedido é feito pelo canal de suporte. Para **menores de 18 anos**, a autorização deve ser do **pai, mãe ou responsável legal** (método "consentimento do responsável"); sem essa verificação o compartilhamento fica **bloqueado** e o professor não vê dados individuais. Com a autorização verificada, o professor vê a **identificação necessária (nome e nome de usuário), questões respondidas, acertos e erros, desempenho por matéria, atividade, evolução e a situação Premium**, e **nunca** e-mail, senha, credenciais, dados de pagamento ou financeiros, nem redação completa. A autorização (do titular ou do responsável) pode ser revogada **a qualquer momento** pelo canal de suporte: a revogação interrompe o acesso do professor aos dados individuais, **sem desfazer o vínculo comercial** nem apagar comissões já geradas. Guardamos o histórico das autorizações, revogações e verificações para fins de comprovação.
 
 ## 10. Crianças e adolescentes
 
-O AprovaAura é **destinado a pessoas com 18 anos ou mais**. Ao criar a conta e aceitar os Termos, você declara ter 18 anos completos. Não direcionamos o Serviço a crianças e adolescentes e não coletamos conscientemente dados de menores de 18 anos.
+O AprovaAura pode ser usado por **pessoas de todas as idades**, inclusive crianças e adolescentes. Tratamos os dados de crianças e adolescentes **em seu melhor interesse**, conforme o art. 14 da LGPD, e observamos o ECA Digital (Lei nº 15.211/2025) e as orientações da ANPD, em especial o Enunciado CD/ANPD nº 1/2023 sobre as hipóteses legais aplicáveis a esses dados.
 
-- **Não perguntamos idade nem pedimos data de nascimento ou documentos** no cadastro; a declaração ocorre pelo aceite dos Termos e não é verificação rigorosa.
-- Se soubermos que uma conta pertence a menor de 18 anos, poderemos suspendê-la e eliminar os dados, ressalvadas obrigações legais. Pais e responsáveis podem pedir a exclusão dos dados de um menor pelo canal de privacidade (marketing@lucksrei.com).
-- **Sem perfilamento comportamental e sem publicidade comportamental.** O app não usa recursos de uso compulsivo e não tem anúncios.
-- **Compartilhamento de desempenho com professor: não está disponível nesta versão**; se vier a ser oferecido, será desligado por padrão e dependerá de elegibilidade verificada e do seu consentimento.
+- **Coletamos o mínimo**: nome, nome de usuário, e-mail, objetivo de estudo e dados de estudo. Não pedimos data de nascimento, documentos, localização nem dados de contatos.
+- **Crianças (até 12 anos incompletos)**: o tratamento exige consentimento específico e em destaque de pelo menos um dos pais ou responsável legal. Como o cadastro não pergunta idade, se tomarmos conhecimento de que uma criança usa o Serviço sem essa autorização, poderemos pedir a confirmação do responsável, suspender a conta e eliminar os dados, ressalvadas obrigações legais.
+- **Adolescentes**: devem usar o Serviço com ciência de pais ou responsáveis. A contratação de planos pagos deve ser feita por maior de 18 anos ou por responsável legal, ou com sua autorização; nas lojas, valem os controles parentais da Apple e do Google.
+- **Direitos do responsável**: pais e responsáveis podem pedir acesso, correção, exclusão dos dados de um menor e revogar autorizações pelo canal de privacidade (marketing@lucksrei.com) ou excluindo a conta no app.
+- **Compartilhamento com professor**: para menores só com autorização verificada do responsável legal (item 9). A redação enviada à IA não leva identificadores (item 5).
+- **Sem perfilamento comportamental e sem publicidade comportamental.** O app não tem anúncios e não usa recursos de uso compulsivo.
 
 ## 11. Seus direitos
 

@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:aura/core/di/injection_container.dart';
+import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/network/request_guard.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/core/theme/app_spacing.dart';
@@ -177,6 +178,9 @@ class _PrivacyPageState extends State<PrivacyPage> {
                                                   'p_platform':
                                                       defaultTargetPlatform
                                                           .name,
+                                                  'p_language': sl<LocaleCubit>()
+                                                      .state
+                                                      .legalCode,
                                                 },
                                               )
                                               .withRequestTimeout(),

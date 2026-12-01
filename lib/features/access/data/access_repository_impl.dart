@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:ui' show PlatformDispatcher;
 
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
@@ -203,6 +204,18 @@ class AccessRepositoryImpl implements AccessRepository {
     }
   }
 
+  /// Idioma ativo do app (pt/en/es), gravado com o aceite para provar qual versão do texto foi exibida.
+  String _legalLanguage() => switch (_prefs.getString('app_language')) {
+    'english' => 'en',
+    'spanish' => 'es',
+    'portuguese' => 'pt',
+    _ => switch (PlatformDispatcher.instance.locale.languageCode) {
+      'en' => 'en',
+      'es' => 'es',
+      _ => 'pt',
+    },
+  };
+
   @override
   Future<bool> acceptLegal(List<PendingLegal> docs, String platform) async {
     try {
@@ -214,6 +227,7 @@ class AccessRepositoryImpl implements AccessRepository {
                 'p_kind': d.kind,
                 'p_version': d.version,
                 'p_platform': platform,
+                'p_language': _legalLanguage(),
               },
             )
             .withRequestTimeout();

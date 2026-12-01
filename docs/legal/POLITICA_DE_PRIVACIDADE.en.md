@@ -8,7 +8,7 @@ This Policy explains what data AprovaAura processes, why, with whom we share it 
 
 ## 1. Controller and contact
 
-Controller: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, **[ENDEREÇO DO CONTROLADOR — PENDENTE]**.
+Controller: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, Rua CB-5, No. 77, Residencial Cléa Borges, ZIP 74884-702, Goiânia, Goiás, Brazil.
 Data protection officer: the controller itself, through marketing@lucksrei.com. Under ANPD Resolution CD/ANPD No. 2/2022, small-scale processing agents may be exempt from appointing a data protection officer provided they keep a communication channel with data subjects, which is this one.
 Privacy and support channel: marketing@lucksrei.com · https://lucksrei.com/projects/aura/support/
 
@@ -19,7 +19,7 @@ Privacy and support channel: marketing@lucksrei.com · https://lucksrei.com/proj
 | Account | e-mail, password (**not stored in plain text**; credentials are managed by the authentication service), e-mail confirmation |
 | Sign in with Google or Apple | name, e-mail and a unique identifier provided by the provider; with Google, also the address (URL) of your profile photo; with Apple, your real e-mail or the hidden address ("Hide My Email"). Details in item 2.1 |
 | Profile | name and username, study goal (ENEM, Vestibulares or Concursos), exam year; language and theme stay on the device only. Older accounts may have saved "subjects of interest", which the app no longer uses |
-| Eligibility to share performance | only if you turn on sharing with a teacher, and after eligibility is verified (criteria being defined). We do not ask for age at sign-up and **do not collect date of birth**; self-declared age alone is not enough. |
+| Authorization to share performance | only if sharing with a teacher is requested: record of the authorization and of the eligibility check (for minors, the legal guardian's authorization). We do not ask for age at sign-up and **do not collect date of birth**. |
 | Study | answers, progress by subject/topic, mock exams, streak and points |
 | Essays | topic, text, draft and feedback result (estimated score and comments) |
 | Teacher | link to a partner teacher (when any) and your consents. If you are a partner teacher (by administrator invitation): display name, code, percentage and Pix key to pay commissions, handled in the teacher portal |
@@ -106,18 +106,20 @@ You may delete your account **in the app (Profile → Delete account)** or at ht
 
 These are **two separate things**:
 
-**Commercial link (referral)**: choosing a teacher is optional and can be done at sign-up or later in **My account**. The link is used to compute the teacher's commission on payments made **after** the link; it **does not depend** on sharing your performance and does not change the price you pay. In the portal the teacher sees **aggregated commercial indicators**, the commercial status of each link (trial, subscription, expired or courtesy, and the plan) identified only by a **pseudonymous label**, and their commissions. The teacher **does not see** your name, username, email, account creation date, study statistics, essays, answers, credentials or payment data.
+**Commercial link (referral)**: choosing a teacher is optional and can be done at sign-up or later in **My account**. The link is used to compute the teacher's commission on payments made **after** the link; it **does not depend** on sharing your performance and does not change the price you pay. In the portal the teacher sees **aggregated commercial indicators**, the commercial status of each link (trial, subscription, expired or courtesy, and the plan) identified only by a **pseudonymous label**, and their commissions. The teacher **does not see** your name, email, study statistics, essays, answers, credentials or payment data.
 
-**Performance sharing (separate authorization)**: **off by default** and **is not available in this version of the app**; if offered, it can only be turned on by **you**, once your **eligibility has been verified**. Self-declared age alone is **not** treated as sufficient verification, and **unknown age is not treated as adulthood**: without verified eligibility sharing stays **blocked** and the teacher sees none of your individual data. We do not require a date of birth, documents or paid services for this. **[PENDING-OWNER/lawyer: eligibility criteria and verification method, under study.]** People who declared themselves under 18 cannot turn sharing on. With verified eligibility and your authorization the teacher sees your **name, username and performance statistics** (questions, accuracy, activity), and **never** full essays, email, password, credentials or payment data. When available, you will be able to revoke **at any time**: revoking stops the teacher's access to your individual data **without undoing the commercial link** or erasing commissions already generated. We keep the history of authorizations, revocations and verifications as proof.
+**Performance sharing (separate authorization)**: applies to users of **any age** and happens only with **recorded authorization and eligibility verified** by us. In this version there is no switch in the app: the request is made through the support channel. For **people under 18**, authorization must come from a **parent or legal guardian** ("guardian consent" method); without that verification sharing stays **blocked** and the teacher sees none of your individual data. With verified authorization the teacher sees the **identification needed (name and username), questions answered, right and wrong answers, performance by subject, activity, progress and Premium status**, and **never** email, password, credentials, payment or financial data, or full essays. The authorization (from the data subject or the guardian) can be revoked **at any time** through the support channel: revoking stops the teacher's access to individual data **without undoing the commercial link** or erasing commissions already generated. We keep the history of authorizations, revocations and verifications as proof.
 
 ## 10. Children and teenagers
 
-AprovaAura is **intended for people aged 18 or over**. By creating an account and accepting the Terms you state that you are at least 18. We do not direct the Service to children or teenagers and do not knowingly collect data from people under 18.
+AprovaAura can be used by **people of all ages**, including children and teenagers. We process children's and teenagers' data **in their best interest**, as required by LGPD art. 14, and follow the Digital ECA (Law No. 15,211/2025) and ANPD guidance, in particular ANPD Statement CD/ANPD No. 1/2023 on the legal bases applicable to this data.
 
-- **We do not ask for age, date of birth or documents** at sign-up; the statement is made by accepting the Terms and is not rigorous verification.
-- If we learn that an account belongs to someone under 18, we may suspend it and delete the data, subject to legal obligations. Parents and guardians may ask for deletion of a minor's data through the privacy channel (marketing@lucksrei.com).
-- **No behavioral profiling and no behavioral advertising.** The app uses no compulsive-use features and has no ads.
-- **Sharing performance with a teacher: not available in this version**; if offered, it will be off by default and depend on verified eligibility and your consent.
+- **We collect the minimum**: name, username, email, study goal and study data. We do not ask for date of birth, documents, location or contacts.
+- **Children (under 12)**: processing requires specific, prominent consent from at least one parent or legal guardian. Because sign-up does not ask for age, if we learn that a child uses the Service without that authorization we may ask the guardian to confirm, suspend the account and delete the data, subject to legal obligations.
+- **Teenagers**: should use the Service with their parents' or guardians' knowledge. Paid plans must be bought by someone aged 18 or over, or by a legal guardian, or with their authorization; in the stores, Apple's and Google's parental controls apply.
+- **Guardian rights**: parents and guardians may request access, correction and deletion of a minor's data and revoke authorizations through the privacy channel (marketing@lucksrei.com) or by deleting the account in the app.
+- **Sharing with a teacher**: for minors only with the legal guardian's verified authorization (section 9). Essays sent to AI carry no identifiers (section 5).
+- **No behavioral profiling and no behavioral advertising.** The app has no ads and uses no compulsive-use features.
 
 ## 11. Your rights
 

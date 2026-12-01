@@ -417,6 +417,7 @@ class AuthRepositoryImpl implements AuthRepository {
           'p_username': username,
           'p_legal': legalAccept,
           'p_referral_partner': referralPartnerId,
+          'p_language': _langCode,
         },
       );
       return const Success(null);
