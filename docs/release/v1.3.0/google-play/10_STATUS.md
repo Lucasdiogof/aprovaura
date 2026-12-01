@@ -11,7 +11,7 @@
 - Leitura da Google Play Developer API (somente leitura): produção versionCode 11/1.2.0; ficha só pt-BR; assinatura com 2 base plans ativos (R$ 19,90 e R$ 190,00, BR), sem ofertas.
 
 ## 2. Homologado
-- Nada novo homologado por este agente. Anteriores (docs): homologação técnica de IA com dados sintéticos (26/11), pagamentos só com testes automatizados de Edge Functions, login Google/Apple implementado e NÃO homologado com contas reais (`docs/AUTH_SOCIAL_HOMOLOGACAO.md`). Compra real/sandbox no Play: **não feita**.
+- Nada novo homologado por este agente. Anteriores (docs): homologação técnica de IA com dados sintéticos (26/11), pagamentos só com testes automatizados de Edge Functions, login Apple HOMOLOGADO pelo dono em dispositivo real em 01/12/2026 (login Google: ver `docs/AUTH_SOCIAL_HOMOLOGACAO.md`). Compra real/sandbox no Play: **não feita**.
 
 ## 3. Depende do dono
 - Endereço do controlador (bloqueia publicar Termos/Política e o `--check`).

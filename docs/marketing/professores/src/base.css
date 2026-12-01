@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:'Poppins','Segoe UI',sans-serif;color:#fff;position:relative;
+background:radial-gradient(900px 700px at 85% 8%,#4b1fa8 0%,transparent 60%),radial-gradient(800px 800px at 0% 100%,#3a1a8c 0%,transparent 55%),linear-gradient(180deg,#120b36 0%,#0b0724 100%)}
+.logo{position:absolute;top:56px;left:50%;transform:translateX(-50%);height:104px}
+.acc{background:linear-gradient(90deg,#a259ff,#4f8bff 60%,#22d3ee);-webkit-background-clip:text;color:transparent}
+.glow{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55}
+.cta{position:absolute;bottom:58px;left:0;right:0;text-align:center;font-weight:700;font-size:46px}
+.cta:before{content:'';display:inline-block;width:8px;height:56px;background:#22d3ee;border-radius:4px;vertical-align:middle;margin-right:22px;box-shadow:0 0 18px #22d3ee}
+.card{background:linear-gradient(135deg,rgba(124,58,237,.28),rgba(255,255,255,.05));border:2px solid rgba(162,89,255,.55);border-radius:30px;box-shadow:0 0 30px rgba(124,58,237,.25) inset}
+.mas{position:absolute;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.12) 2px,transparent 2px);background-size:54px 54px;opacity:.5;-webkit-mask-image:linear-gradient(180deg,#000,transparent 70%)}
