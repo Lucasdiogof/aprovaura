@@ -1,5 +1,7 @@
 # Apple App Store — en
 
+> **HISTÓRICO (revisado em 01/12/2026; não usar como fonte para a 1.3.1):** ele descreve a 1.3.0 e/ou estados anteriores (por exemplo versão gratuita, IA desligada, teste de 3 dias, "sem cartão" em texto de loja, R$ 190,00, público exclusivamente adulto, ausência de fluxo de responsável e de professor). Fonte atual: `docs/release/APPLE_PROXIMA_VERSAO_PRONTO.md` (textos em pt-BR, en-US e es-MX, preços R$ 19,90/R$ 189,90, 72 h, sem "sem cartão", notas de revisão, classificação e App Privacy). Mantido apenas como registro.
+
 > Fonte: docs/release/FATOS_ETAPA09.md. Contagens verificadas por script. Limites de nome/descrição da assinatura e do grupo: [INCERTO — confirmar no App Store Connect]; os valores abaixo respeitam 30 (nome) e 45 (descrição) por prudência.
 
 ## Informações do app

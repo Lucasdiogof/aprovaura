@@ -1,5 +1,7 @@
 # Revisores e checklists de submissão — AprovaAura (Etapa 09)
 
+> **HISTÓRICO (revisado em 01/12/2026; não usar como fonte para a 1.3.1):** ele registra o estado de 24/11/2026 (IA suspensa, Gemini, teste de 3 dias, preço anual R$ 190,00, tratamento de menores em aberto). Fonte atual: `docs/release/INSTRUCOES_REVISORES.md`, `docs/release/PENDENCIAS_DO_DONO.md`, `docs/release/APPLE_PROXIMA_VERSAO_PRONTO.md` e `docs/release/GOOGLE_PLAY_DECLARACOES.md`. Mantido apenas como registro.
+
 > Fonte única: `docs/release/FATOS_ETAPA09.md` (24/11/2026) + leitura do repositório. Marcadores: **VERIFICADO** (código/FATOS), **PENDENTE** (falta ação/decisão), **[PENDENTE-DONO]**, **[INCERTO — confirmar no console]**. Nada aqui é promessa de aprovação. Nunca escrever senhas neste arquivo.
 
 ## 0. Divergências e bloqueadores encontrados

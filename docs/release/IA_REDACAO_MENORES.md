@@ -1,5 +1,7 @@
 # Correção de redação por IA e menores de idade
 
+> Atualização 01/12/2026 (2): termos oficiais de Groq e Cloudflare relidos e conclusões por provedor x faixa (comprovado / não comprovado) em `IA_PROVEDORES_MENORES.md`. Fatos novos: Groq Services Agreement atualizado em 22/06/2026; DPA da Groq vigente desde 15/10/2025, sem cláusula LGPD; ZDR descrito como ativável por "todos os clientes" em Data Controls (estado na conta NÃO verificado: sem sessão no painel); Cloudflare DPA versão 6.4 (03/04/2026), Self-Serve Agreement de 12/09/2025; AI Gateway tem logs ligados por padrão, mas o código chama a API direta do Workers AI (sem Gateway). Para menores, nenhum provedor tem conclusão "comprovada".
+
 Estado: **correção por IA continua DESATIVADA** (`ESSAY_AI_PROVIDER=disabled`; todos os provedores nascem `enabled=false` em `essay_ai_providers`). Este documento registra a pesquisa (2026-12-01), a matriz de decisão e o que foi implementado. Não é parecer jurídico.
 
 ## Decisão do dono (premissas)
@@ -86,7 +88,7 @@ Como admin autenticado: `select * from admin_list_essay_correction_reports('open
 ## Depende do dono / antes de ligar a IA
 
 1. ~~Integrar `_essay_ai_age_info`~~ (feito na 1.3.1). Confirmar a política para idade desconhecida (permitida para conta antiga; trocar por bloqueio é uma linha em `_essay_ai_age_info`) e o limiar 16 para 16–17 sem autorização.
-2. Groq: ativar Zero Data Retention em Data Controls; Cloudflare: confirmar que não há AI Gateway/log na conta.
+2. Groq: ativar Zero Data Retention em Data Controls; Cloudflare: confirmar que não há AI Gateway/log na conta (o código não usa o Gateway; verificação no painel pendente: sem sessão).
 3. Validar com assessoria jurídica: base legal e consentimento do responsável para menores (LGPD art. 14), transferência internacional (art. 33; sem cláusula Brasil identificada nos DPAs), aplicabilidade do ECA Digital, texto de privacidade (Apple 5.1.2(i)) e Data Safety do Google Play informando envio da redação a provedores de IA.
 4. Declarar corretamente o público-alvo no Play Console (Families) e responder o questionário de IA/UGC.
 5. Aplicar a migration `20270102000100` em produção e fazer deploy de `evaluate-essay` (nada foi publicado nem aplicado por este trabalho).

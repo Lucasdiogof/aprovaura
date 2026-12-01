@@ -1,0 +1,114 @@
+# Términos de Uso — AprovaAura
+
+Versión 2026-12-01.
+
+> (Traducción del texto en portugués de Brasil. En caso de divergencia, prevalece el texto pt-BR para consumidores brasileños.)
+
+## 1. Quiénes somos
+
+AprovaAura (el "Servicio") es ofrecido por Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, con domicilio en Rua CB-5, n.º 77, Residencial Cléa Borges, CEP 74884-702, Goiânia, Goiás, Brasil ("nosotros"). Atención: marketing@lucksrei.com y https://lucksrei.com/projects/aura/support/.
+
+Al crear una cuenta o usar el Servicio, declaras haber leído estos Términos y la Política de Privacidad (https://lucksrei.com/projects/aura/privacy/). El Servicio puede ser usado por **personas de todas las edades**. Niños y adolescentes deben usarlo con conocimiento de sus padres o representante legal y, cuando la ley lo exija (LGPD, art. 14), con su autorización; la contratación de planes de pago debe hacerla una persona mayor de 18 años o un representante legal, o contar con su autorización. Ver la Política de Privacidad, punto 10.
+
+## 2. Finalidad educativa
+
+AprovaAura es una herramienta de estudio (preguntas, simulacros, seguimiento del progreso y redacción, con corrección por IA) para ENEM, exámenes de ingreso universitario y concursos. **No prometemos aprobación, puntuación ni clasificación** en ningún examen. Los resultados dependen de tu esfuerzo y de factores fuera de nuestro control.
+
+## 3. Cuenta y confirmación de correo
+
+- Necesitas una cuenta con correo válido y contraseña, o puedes **entrar con Google o Apple**; en ese caso el proveedor nos informa tu nombre, correo e identificador (consulta la Política de Privacidad, punto 2.1). No hay opción para conectar o desconectar proveedores: entrar con el mismo correo ya comprobado de una cuenta existente abre esa cuenta; con un correo distinto, se crea una cuenta nueva. Puedes definir una contraseña después, en Perfil → Mi cuenta → Seguridad. Para dejar de usar el proveedor o borrar tus datos, consulta la Política de Privacidad (punto 2.1) y el punto 17. Mantén tus credenciales en secreto; eres responsable de lo que se haga con ellas, salvo que comuniques el uso indebido en cuanto lo sepas.
+- Podemos exigir la confirmación del correo mediante un código enviado a ti. La prueba gratuita comienza solo tras la confirmación efectiva del correo.
+- Usas una **cuenta única** en todas las plataformas (Android, iOS y Web). Proporciona datos verdaderos y actualizados.
+- No pedimos edad ni fecha de nacimiento al registrarte.
+
+## 4. Prueba gratuita de 72 horas
+
+- Duración: **72 horas** desde la confirmación efectiva del correo.
+- **Sin cobro automático** al final de la prueba: la prueba no exige un medio de pago. Al terminar, el acceso completo se suspende hasta que contrates un plan; no se cobra nada sin tu acción.
+- Elegibilidad: una prueba por cuenta nueva. **Los usuarios que ya existían antes de la entrada en vigor de estos Términos no reciben una nueva prueba.** No ofrecemos "gratis para siempre".
+
+## 5. Planes y precios
+
+AprovaAura Premium se ofrece en los planes siguientes; el acceso completo, incluida la corrección de redacciones por IA, depende de una suscripción activa o de la prueba del punto 4. Precios de referencia (Brasil):
+
+| Plan | Precio |
+|---|---|
+| Mensual | R$ 19,90 al mes |
+| Anual | R$ 189,90 al año en todas las plataformas (ahorro aproximado de 20% frente a 12 mensualidades) |
+
+La app muestra el precio de la tienda o del medio de pago antes de que contrates. Los precios pueden cambiar para períodos futuros, con aviso previo (punto 18); el cambio no afecta el período ya pagado.
+
+## 6. Medios de pago por plataforma
+
+- **Android**: Google Play Billing. **iOS**: App Store (StoreKit). En estas tiendas la suscripción se **renueva automáticamente** al final de cada período hasta que se cancele, con cargo al medio de pago que registraste en la tienda.
+- **Web**: Mercado Pago, con (a) **tarjeta con cobro recurrente** (renovación automática) o (b) **Pix avulso (pago único)**, que paga un período y tiene **renovación manual** (sin cobro automático; al final del período decides si pagas de nuevo).
+- No vemos ni almacenamos el número de tu tarjeta; el pago lo procesa la tienda o Mercado Pago.
+- Antes de contratar, mostramos con claridad el plan, el precio total del período, la renovación y cómo cancelar.
+
+## 7. Cancelación
+
+- **Tiendas (Google Play y App Store)**: cancela en los ajustes de suscripciones de la propia tienda (Google Play: "Pagos y suscripciones"; Apple: "Suscripciones" en tu ID de Apple). También te orientamos en **Mi suscripción**, dentro de la app.
+- **Web (tarjeta recurrente)**: cancela en pocos clics en **Mi suscripción**, en la app web, o por soporte. Atendemos la solicitud en un máximo de 5 días.
+- **Pix avulso**: no hay renovación automática; basta con no renovar.
+- Al cancelar, mantienes el acceso hasta el final del período ya pagado. La cancelación evita cobros futuros, pero por sí sola no genera reembolso del período en curso, salvo lo previsto en el apartado 8.
+
+## 8. Reembolso y derecho de arrepentimiento
+
+- **Arrepentimiento de 7 días**: en contrataciones a distancia, puedes desistir dentro de los 7 días siguientes a la contratación, con devolución íntegra de lo pagado (Código de Defensa del Consumidor brasileño, art. 49), por el mismo medio de contratación o por soporte.
+- **Compras en las tiendas (Apple/Google)**: el reembolso lo procesa la tienda según su política; la solicitud debe hacerse a la tienda. Cuando es posible, ayudamos con orientación. Esto no elimina tus derechos legales como consumidor.
+- **Web (Mercado Pago)**: las solicitudes de reembolso las tratamos nosotros, con devolución por el mismo medio de pago, en los plazos del procesador.
+- Nada en estos Términos te exige renunciar a derechos que la ley te garantiza.
+
+## 9. Acceso multiplataforma y vencimiento
+
+Una suscripción activa habilita el acceso en tu cuenta única, en cualquier plataforma. Al vencer o cancelarse al final del período, el acceso completo termina, pero **tu historial (progreso, respuestas, redacciones) se conserva** en la cuenta y reaparece si vuelves a contratar. Solo rige el uso sin conexión limitado del apartado 10.
+
+## 10. Uso sin conexión limitado
+
+Parte del contenido puede estar disponible sin conexión por tiempo limitado y se sincroniza cuando hay conexión. El acceso sin conexión no sustituye una suscripción activa: puede dejar de funcionar si el plan vence o si la app no puede revalidar el acceso durante mucho tiempo.
+
+## 11. Cortesías
+
+Podemos conceder períodos de acceso de cortesía (por ejemplo, por recomendación o promoción). Las cortesías no generan cobro, no tienen valor en dinero, no son transferibles y terminan en la fecha indicada.
+
+## 12. Inteligencia artificial y corrección de redacciones
+
+- La corrección de redacciones usa **inteligencia artificial** (proveedores externos, elegidos automáticamente), está disponible para quienes tienen acceso Premium o prueba activa y sirve **solo** para corregir redacciones (no hay chatbot), con límite de **3 correcciones por día**.
+- La nota y los comentarios son **apoyo al estudio y una estimación de práctica, no una nota oficial** ni un dictamen de una entidad evaluadora o de un profesor, y pueden contener errores o imprecisiones.
+- Para la corrección enviamos al proveedor solo el tema, los textos de apoyo, el texto de la redacción y los criterios, **sin tus identificadores** (nombre, correo, ID de cuenta). Los detalles y condiciones de uso de datos están en la Política de Privacidad.
+- No incluyas en la redacción datos personales tuyos o de terceros, información sensible o confidencial, ni contenido ilegal u ofensivo.
+- Para reportar una respuesta inadecuada de la IA, escribe a marketing@lucksrei.com.
+- Si la corrección no está disponible (límite diario, falla o cuota de los proveedores), tu texto sigue guardado y puedes intentarlo después; la cuota solo se consume en correcciones completadas.
+
+## 13. Indicación de profesor y compartición de desempeño
+
+- Puedes, **opcionalmente**, vincularte a un profesor aliado, al registrarte o después en **Mi cuenta**. El **vínculo comercial** es **distinto** de la **compartición de desempeño** y no depende de ella.
+- El profesor recibe comisión sobre los pagos hechos **después** del vínculo; esto no cambia el precio que pagas. En el portal ve indicadores comerciales agregados, la situación comercial de cada vínculo bajo una etiqueta seudónima y sus comisiones, **sin** tus datos personales.
+- El profesor solo sigue tu desempeño individual si la compartición está **autorizada**. Esto vale para usuarios de cualquier edad. En esta versión no hay un interruptor en la app: la autorización se solicita por el canal de soporte, se registra y su elegibilidad la verificamos nosotros. Para **menores de 18 años**, la autorización debe darla el **padre, la madre o el representante legal** y solo vale una vez verificada (método "consentimiento del responsable"). Sin autorización verificada, la compartición permanece bloqueada.
+- Con la autorización, el profesor ve: la identificación necesaria (nombre y nombre de usuario), preguntas respondidas, aciertos y errores, desempeño por materia, actividad, evolución y la situación Premium (prueba, suscripción, vencida o cortesía). **Nunca** ve correo, contraseña, credenciales, datos de pago u otros datos financieros, ni el texto completo de la redacción.
+- Tú (o el representante, si eres menor) puedes **revocar** la autorización en cualquier momento por el canal de soporte. La revocación detiene el acceso individual, **no deshace el vínculo** y no borra comisiones ya generadas.
+
+## 14. Propiedad intelectual
+
+El Servicio, su marca, textos, preguntas, diseño y código nos pertenecen a nosotros o a nuestros licenciantes y están protegidos por ley. Te concedemos una licencia personal, limitada, revocable e intransferible de uso. **El contenido que escribes (como tus redacciones) sigue siendo tuyo**; nos autorizas solo a tratarlo para prestar el Servicio (almacenarlo, mostrártelo y enviarlo a la corrección por IA cuando lo solicites).
+
+## 15. Uso aceptable
+
+No está permitido: compartir o revender tu cuenta; copiar, extraer en masa o redistribuir el contenido; usar robots o automatizaciones abusivas; intentar eludir el acceso, el cobro o la seguridad; enviar contenido ilegal u ofensivo o que vulnere derechos de terceros; sobrecargar o atacar el Servicio.
+
+## 16. Suspensión por abuso
+
+En caso de infracción grave, podemos suspender o cerrar tu cuenta. **Antes**, siempre que sea posible, te avisaremos indicando el motivo; ante riesgo urgente para la seguridad, la suspensión puede ser inmediata, con comunicación inmediatamente después. Tienes **derecho a impugnar** por soporte, y responderemos de forma fundamentada. Si la suspensión fue indebida, restablecemos el acceso y compensamos el período perdido.
+
+## 17. Eliminación de cuenta y soporte
+
+- Puedes eliminar tu cuenta **dentro de la app** (Perfil → Eliminar cuenta) o en https://lucksrei.com/projects/aura/data-deletion/. Lo que se borra, anonimiza o conserva por obligación legal se describe en la Política de Privacidad. **Eliminar la cuenta no cancela las suscripciones de las tiendas**: cancélalas en la tienda para evitar cobros.
+- Soporte: https://lucksrei.com/projects/aura/support/ y marketing@lucksrei.com.
+
+## 18. Cambios en estos Términos
+
+Podemos actualizar estos Términos. Para cambios **materiales** (precios, renovación, derechos y deberes), avisaremos con **antelación razonable** en la app o por correo y pediremos **nueva aceptación**; sin aceptación, podrás cancelar sin costo y seguir hasta el final del período ya pagado. Los cambios no son retroactivos en tu perjuicio. Cada versión tiene número y fecha de vigencia.
+
+## 19. Ley aplicable y fuero
+
+Estos Términos se rigen por las leyes de Brasil. Se elige el **fuero del domicilio del consumidor** para resolver cualquier controversia, sin perjuicio de los derechos legales del consumidor. Si alguna cláusula se considera inválida, las demás siguen vigentes.

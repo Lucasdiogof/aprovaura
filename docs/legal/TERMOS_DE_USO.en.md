@@ -1,6 +1,6 @@
 # Terms of Use — AprovaAura
 
-Version 2026-12-01.
+Version 2027-01-15.
 
 > (Translation of the Brazilian Portuguese text. In case of divergence, the pt-BR text prevails for Brazilian consumers.)
 
@@ -8,7 +8,7 @@ Version 2026-12-01.
 
 AprovaAura (the "Service") is offered by Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, located at Rua CB-5, No. 77, Residencial Cléa Borges, ZIP 74884-702, Goiânia, Goiás, Brazil ("we"). Support: marketing@lucksrei.com and https://lucksrei.com/projects/aura/support/.
 
-By creating an account or using the Service, you state that you have read these Terms and the Privacy Policy (https://lucksrei.com/projects/aura/privacy/). The Service can be used by **people of all ages**. Children and teenagers should use it with the knowledge of a parent or legal guardian and, where the law requires (LGPD art. 14), with their authorization; paid plans must be bought by someone aged 18 or over, or by a legal guardian, or with their authorization. See the Privacy Policy, section 10.
+By creating an account or using the Service, you state that you have read these Terms and the Privacy Policy (https://lucksrei.com/projects/aura/privacy/). The Service can be used by **people of all ages**. Children and teenagers should use it with the knowledge of a parent or legal guardian; for people under 16, use depends on the **guardian's authorization**, and for people under 18, sharing with a teacher and AI feedback also depend on it (item 3.1; current limits, configurable). Paid plans must be bought by someone aged 18 or over, or by a legal guardian, or with their authorization. See the Privacy Policy, section 10.
 
 ## 2. Educational purpose
 
@@ -19,11 +19,20 @@ AprovaAura is a study tool (questions, mock exams, progress tracking and essay w
 - You need an account with a valid e-mail and password, or you can **sign in with Google or Apple**; in that case the provider gives us your name, e-mail and identifier (see the Privacy Policy, item 2.1). There is no option to connect or disconnect providers: signing in with the same already-verified e-mail as an existing account opens that account; a different e-mail creates a new account. You can set a password later, in Profile → My account → Security. To stop using a provider or erase your data, see the Privacy Policy (item 2.1) and item 17. Keep your credentials secret; you are responsible for what is done with them, unless you report misuse as soon as you become aware of it.
 - We may require e-mail confirmation through a code sent to you. The free trial starts only once your e-mail is actually confirmed.
 - You use a **single account** across all platforms (Android, iOS and Web). Provide true and up-to-date information.
-- We do not ask for your age or date of birth at sign-up.
+- We ask for your **date of birth** on a dedicated screen (item 3.1). Enter your true date.
+
+### 3.1 Age and guardian authorization
+
+- Entering your date of birth lets us apply the age rules in this item. If you are under 16, access to content and purchases is only unlocked after a **parent or legal guardian** authorizes use, through a single-use link sent to the e-mail you provide (valid for 7 days). Until then you can only enter your age, request authorization, read these Terms and the Policy, sign out and delete the account.
+- For people under 18, **AI feedback** and **sharing performance with a teacher** depend on guardian authorizations that are **separate** from each other and from use of the app, and each can be revoked on its own. [CONDICIONAL-IA18: confirm the age-18 cutoff for AI on the 1.3.1 server.]
+- The person authorizing **declares to be over 18 and the minor's legal guardian**. A confirmed e-mail is **not identity verification**: we make reasonable efforts and do not claim that age or the guardian were "verified" (Privacy Policy, items 10.3 and 10.4).
+- Through the same link the guardian can see the status, revoke each authorization and delete the minor's account. Once the use authorization is revoked, the minor's access is blocked again.
+- Where authorization is required, the **72-hour trial starts only** after it. Minors without the required authorization cannot subscribe or restore plans.
+- Do not enter a false date of birth to get around these rules. We may suspend accounts where there is evidence of fraud, subject to item 16.
 
 ## 4. 72-hour free trial
 
-- Length: **72 hours** from actual e-mail confirmation.
+- Length: **72 hours** from actual e-mail confirmation and, if item 3.1 requires guardian authorization, from the moment that requirement is met.
 - **No automatic charge** at the end of the trial: the trial does not require a payment method. When it ends, full access is suspended until you subscribe; nothing is charged without your action.
 - Eligibility: one trial per new account. **Users who already existed before these Terms took effect do not get a new trial.** We do not offer "free forever".
 
@@ -43,6 +52,7 @@ The app shows the store or payment-method price before you subscribe. Prices may
 - **Android**: Google Play Billing. **iOS**: App Store (StoreKit). In these stores the subscription **renews automatically** at the end of each period until cancelled, charged to the payment method you registered with the store.
 - **Web**: Mercado Pago, with (a) **card with recurring billing** (automatic renewal) or (b) **one-off Pix**, which pays for one period and has **manual renewal** (no automatic charge; at the end of the period you decide whether to pay again).
 - We do not see or store your card number; payment is processed by the store or by Mercado Pago.
+- The store account or payment method must belong to a person aged 18 or over or to the legal guardian. The guardian is responsible for subscriptions made by a minor under their authorization; the stores offer parental controls (for example, purchase approval).
 - Before you subscribe, we clearly show the plan, the total price for the period, the renewal and how to cancel.
 
 ## 7. Cancellation
@@ -73,20 +83,21 @@ We may grant courtesy access periods (for example through referrals or promotion
 
 ## 12. Artificial intelligence and essay feedback
 
-- Essay feedback uses **artificial intelligence** (external providers, chosen automatically), is available to people with Premium access or an active trial and is used **only** to correct essays (there is no chatbot), limited to **3 corrections per day**.
-- The score and comments are **study support and a practice estimate, not an official score** nor an exam-board or teacher opinion, and may contain errors or inaccuracies.
-- For feedback we send the provider only the topic, supporting texts, essay text and criteria, **without your identifiers** (name, e-mail, account ID). Details and data-use conditions are in the Privacy Policy.
-- Do not put personal data about yourself or others, sensitive or confidential information, or illegal or offensive content in your essay.
-- To report an inappropriate AI response, write to marketing@lucksrei.com.
-- If feedback is unavailable (daily limit, failure or provider quota), your text stays saved and you can try later; the quota is only used by completed corrections.
+- Essay feedback uses **artificial intelligence** (external providers, chosen automatically: currently Groq and Cloudflare Workers AI), is available to people with Premium access or an active trial and is used **only** to correct essays (there is no chatbot), with a limit of **3 corrections per day**.
+- For **people under 18**, AI feedback is only available with the guardian's authorization (item 3.1). Without it, the essay stays saved and nothing is sent to the provider.
+- The score and comments are **study support and a practice estimate, not an official score** or an exam-board or teacher opinion, and may contain errors or inaccuracies.
+- For the correction we send the provider only the topic, supporting texts, the essay text and the criteria, **without your identifiers** (name, e-mail, account ID, date of birth). Details and data-use conditions are in the Privacy Policy.
+- Do not include in the essay personal data about yourself or others, sensitive or confidential information, or illegal or offensive content.
+- To report an inappropriate AI response, use the **"Report this marking"** button on the result or write to marketing@lucksrei.com.
+- If feedback becomes unavailable (daily limit, failure, missing authorization or provider quota), your text stays saved and you can try later; quota is only used by completed corrections.
 
 ## 13. Teacher referral and sharing of performance
 
 - You may, **optionally**, link to a partner teacher, at sign-up or later in **My account**. The **commercial link** is **separate** from **performance sharing** and does not depend on it.
 - The teacher earns commission on payments made **after** the link; this does not change the price you pay. In the portal the teacher sees aggregated commercial indicators, the commercial status of each link under a pseudonymous label, and their commissions, **without** your personal data.
-- The teacher only follows your individual performance if sharing is **authorized**. This applies to users of any age. In this version there is no switch in the app: authorization is requested through the support channel, recorded, and its eligibility is verified by us. For **people under 18**, authorization must be given by a **parent or legal guardian** and counts only once verified ("guardian consent" method). Without verified authorization, sharing stays blocked.
+- The teacher only follows your individual performance if sharing is **authorized**. This applies to users of any age. You switch sharing on or off in **My account → Teacher monitoring** [CONDICIONAL-UI: confirm the card name and path in the final app]. For **people under 18**, the **separate** authorization of a **parent or legal guardian** for this sharing is needed first (item 3.1); without it, sharing stays blocked. For adults, it depends on recorded authorization and eligibility verified by us.
 - With authorization, the teacher sees: the identification needed (name and username), questions answered, right and wrong answers, performance by subject, activity, progress and Premium status (trial, subscription, expired or courtesy). The teacher **never** sees email, password, credentials, payment or other financial data, or the full text of essays.
-- You (or the guardian, for a minor) may **revoke** the authorization at any time through the support channel. Revoking stops individual access, **does not undo the link** and does not erase commissions already generated.
+- You (or the guardian, for a minor) may **revoke** the authorization at any time, in the app, through the guardian link or through the support channel. Revoking stops individual access, **does not undo the link** and does not erase commissions already generated.
 
 ## 14. Intellectual property
 
@@ -102,7 +113,7 @@ In case of serious violation we may suspend or terminate your account. **Beforeh
 
 ## 17. Account deletion and support
 
-- You may delete your account **inside the app** (Profile → Delete account) or at https://lucksrei.com/projects/aura/data-deletion/. What is deleted, anonymized or retained by legal obligation is described in the Privacy Policy. **Deleting the account does not cancel store subscriptions**: cancel them in the store to avoid being charged.
+- You may delete your account **inside the app** (Profile → Delete account) or at https://lucksrei.com/projects/aura/data-deletion/. For a minor's account, the guardian can also delete it through the authorization link. What is deleted, anonymized or retained by legal obligation is described in the Privacy Policy. **Deleting the account does not cancel store subscriptions**: cancel them in the store to avoid being charged.
 - Support: https://lucksrei.com/projects/aura/support/ and marketing@lucksrei.com.
 
 ## 18. Changes to these Terms

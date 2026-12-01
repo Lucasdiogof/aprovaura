@@ -1,5 +1,7 @@
 # Fatos verificados — Etapa 09 (fonte única para todos os documentos)
 
+> **HISTÓRICO (revisado em 01/12/2026; não usar como fonte para a 1.3.1):** é a base de fatos da 1.3.0; trechos sobre público 18+, "sem cartão" em texto de loja, plano gratuito e ausência do fluxo de responsável foram superados. Fonte atual: `docs/release/ADEQUACAO_MENORES_1_3_1.md`, `docs/release/APPLE_PROXIMA_VERSAO_PRONTO.md`, `docs/release/GOOGLE_PLAY_DECLARACOES.md` e `docs/legal/` (minuta 2027-01-15). Mantido apenas como registro.
+
 > Data-base: 24/11/2026. Documentos derivados DEVEM citar estes fatos e NÃO inventar nada além deles.
 > Itens marcados **[PENDENTE-DONO]** ou **[INCERTO]** nunca viram afirmação nos textos finais.
 

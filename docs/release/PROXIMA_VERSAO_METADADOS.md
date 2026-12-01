@@ -12,7 +12,7 @@ Leitura no App Store Connect (app 6817047910; iOS 1.3.0 "Pronto para distribuiç
 ## A corrigir na PRÓXIMA versão (campos bloqueados agora)
 1. Texto promocional pt-BR: "...Comece com 3 dias de teste, sem cartão..." -> remover "sem cartão". Mesmo em en-US ("no card needed") e es-MX ("sin tarjeta").
 2. Descrição pt-BR: "Teste de 3 dias sem cartão..." (en: "with no card"; es: "sin tarjeta") -> remover a expressão.
-3. Questionário de classificação etária: responder as novas perguntas (compartilhamento de localização e encontros: Não) até 15/01/2027; reavaliar para que o resultado reflita só o conteúdo real.
+3. Questionário de classificação etária: responder as novas perguntas (compartilhamento de localização e namoro/relacionamentos: Não) até 12/01/2027 (fonte oficial Apple, aviso de 02/11/2026; descritores Shared Location e Dating and Relationships); reavaliar para que o resultado reflita só o conteúdo real.
 4. Declarações China continental (Avaliação de Segurança e conteúdo gerado por IA): só se for distribuir na China; senão ignorar (prazo 31/01/2027).
 5. URL das opções de privacidade; capturas antigas e notas de revisão conforme APPLE_POS_APROVACAO.md.
 Observação: "Novidades" e notas de revisão estão coerentes com 72 h/IA 3 por dia; a nota cita sandbox (remover quando o sandbox for desligado).

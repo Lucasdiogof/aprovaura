@@ -1,5 +1,7 @@
 # 05 — Declarações do Play Console (Conteúdo do app)
 
+> **HISTÓRICO (revisado em 01/12/2026; não usar como fonte para a 1.3.1):** a seção 1 dizia "somente 18+" e o público-alvo foi redefinido. Fonte atual: `docs/release/GOOGLE_PLAY_DECLARACOES.md` (público-alvo 13–15, 16–17 e 18+; sem "somente 18+" e sem 13+ como piso de uso). Mantido apenas como registro.
+
 > Versão 1.3.0 comercial, para TODAS as idades (decisão definitiva do dono, 01/12). **Fonte atual e campo a campo: `docs/release/GOOGLE_PLAY_DECLARACOES.md`; esta seção 1 foi substituída.** Base: AndroidManifest, `pubspec.yaml`, `docs/release/CHECKLIST_GOOGLE_PLAY_CONSOLE.md` §3–§5, 03 e 04. Rótulos do console mudam: [CONFIRMAR a redação exata de cada pergunta ao preencher].
 
 ## 1. Público-alvo e conteúdo

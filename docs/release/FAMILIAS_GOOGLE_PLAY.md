@@ -1,5 +1,7 @@
 # Política para Famílias do Google Play x AprovaAura (todas as idades)
 
+> **Atualização 01/12/2026 (1.3.1):** o plano das seções 5 e 6 foi em boa parte executado de outro modo: em vez de faixa (`set_my_age_band`) a 1.3.1 pede **data de nascimento neutra** e usa **autorização do responsável por e-mail** (`ADEQUACAO_MENORES_1_3_1.md`). A recomendação sobre faixas do Play passa a ser **13–15, 16–17 e 18+, sem faixas até 12 e sem 18+ exclusivo** (ver `GOOGLE_PLAY_DECLARACOES.md` §1); "todas as idades" é regra de uso, não de declaração. A produção do Play está **somente no Brasil**. Referências a "faixa etária", "13+" ou "3 dias" nas seções abaixo refletem o estado de planejamento e podem estar superadas.
+
 > Pesquisa de 01/12/2026. Fontes oficiais lidas nesta sessão; trechos parafraseados. **Não é aconselhamento jurídico.** Nada foi alterado no Play Console, no código ou em migrations. `[NÃO CONFIRMADO]` = não encontrado em fonte oficial nesta sessão.
 > Decisão do dono (definitiva): app para todas as idades, sem restringir a 13+ só para evitar requisitos, sem CAPTCHA, sem serviço pago, faixas do Play intactas até comprovar conformidade. Hoje o Play tem 13-15, 16-17 e 18+.
 

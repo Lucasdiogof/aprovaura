@@ -1,7 +1,7 @@
 # docs/legal — Minutas jurídicas do AprovaAura
 
 > Atualizada em 01/12/2026 para a 1.3.0 comercial (Premium, pagamentos, IA ativa, parceiros, login social, e-mail confirmado, app para todas as idades). Lista das mudanças: `docs/release/v1.3.0/google-play/07_POLITICAS_PRIVACIDADE_E_TERMOS.md`.
-> Minuta para revisão jurídica — não constitui parecer; versão 2026-12-01; vigência só após publicação coordenada.
+> Minuta para revisão jurídica — não constitui parecer. **Os arquivos desta pasta são a minuta da versão 2027-01-15 (1.3.1, NÃO publicada; procedimento em `ATIVACAO_2027-01-15.md`; contém marcadores `[CONDICIONAL-...]` que bloqueiam a publicação).** A versão vigente em produção (2026-12-01) está em `historico/2026-12-01/`.
 
 ## Índice
 
@@ -14,7 +14,7 @@ Fonte de fatos: `docs/release/FATOS_ETAPA09.md`. EN/ES são traduções do pt-BR
 
 ## Versionamento
 
-- **Versão**: `2026-12-01` (data de emissão da minuta). Cada documento publicado tem número de versão e data de vigência próprios.
+- **Versão**: `2027-01-15` (provisória; usar a data real da ativação). Vigente hoje: `2026-12-01` (snapshot em `historico/2026-12-01/`). Cada documento publicado tem número de versão e data de vigência próprios.
 - **Vigência**: a versão 2026-12-01 de Termos e Política entra em vigor com a ativação via `publish_legal_version(..., requires_reaccept => true)` (ver `docs/legal/ATIVACAO_2026-12-01.md`); exige novo aceite de todos os usuários.
 - **Idiomas**: pt-BR, en, es — publicar os três da mesma versão, juntos.
 - **Publicação**: RPC `publish_legal_version` (migration 20261201000100), que grava a versão em `legal_documents`.
