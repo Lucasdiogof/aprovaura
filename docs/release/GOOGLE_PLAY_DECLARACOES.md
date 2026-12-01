@@ -66,7 +66,7 @@ Detalhe completo em `v1.3.0/google-play/04_DATA_SAFETY_CAMPO_A_CAMPO.md`. Confer
 - Reporte de conteúdo gerado ofensivo (política Play de IA): hoje só e-mail (marketing@lucksrei.com). Se o formulário exigir fluxo no app, é lacuna de produto [CONFIRMAR no console]; para público infantil, vale priorizar.
 
 ## 6. Assinaturas e monetização
-- Produto `aprovaura_premium`, base plans `monthly` (R$ 19,90) e `annual` (ver preço em `PENDENCIAS_DO_DONO.md`: console lido em 01/12 mostra R$ 189,90), sem ofertas de loja (teste de 72 h é do app/servidor). Contém compras no app: **Sim**.
+- Produto `aprovaura_premium`, base plans `monthly` (R$ 19,90) e `annual` (R$ 189,90), sem ofertas de loja (teste de 72 h é do app/servidor). Contém compras no app: **Sim**.
 - Compra por menores: a assinatura é feita pela conta Google do titular; recomenda-se informar em texto que menores devem comprar com autorização do responsável (Family Link/Aprovar compras). Sem pagamento externo no app Android.
 - Recursos financeiros: **não oferece**. Perfil de pagamentos/comerciante: declarar até 01/02/2027 [DONO].
 - Programa de parceiros: comissão fora da loja; não altera o preço pago pelo aluno.

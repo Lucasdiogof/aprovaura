@@ -316,7 +316,10 @@ class _PaywallViewState extends State<_PaywallView> {
   Future<void> _buy(PaymentsCubit cubit, _PlanOption? sel, bool web) async {
     if (sel == null) return;
     if (web) {
-      await cubit.createCharge(sel.plan, _method);
+      await cubit.createCharge(
+        sel.plan,
+        cubit.state.pixUnavailable ? 'card' : _method,
+      );
     } else if (sel.store != null) {
       await cubit.buy(sel.store!);
     }
@@ -342,6 +345,7 @@ class _PaywallViewState extends State<_PaywallView> {
       child: Builder(
         builder: (context) {
           final s = pay.state;
+          if (s.pixUnavailable && _method == 'pix') _method = 'card'; // Pix recusado pelo servidor: segue no cartão
           if (_unlocked || s.phase == PayPhase.success) return _Unlocked(t: t);
           // Nada de componentes pela metade: só um loader até as assinaturas carregarem.
           if (s.phase == PayPhase.loading || s.phase == PayPhase.idle) {
@@ -529,7 +533,8 @@ class _PaywallViewState extends State<_PaywallView> {
                     const SizedBox(height: AppSpacing.lg),
                     _MethodPicker(
                       t: t,
-                      method: _method,
+                      method: s.pixUnavailable ? 'card' : _method,
+                      pixUnavailable: s.pixUnavailable,
                       onChanged: (m) => setState(() => _method = m),
                     ),
                   ],
@@ -864,9 +869,11 @@ class _MethodPicker extends StatelessWidget {
     required this.t,
     required this.method,
     required this.onChanged,
+    this.pixUnavailable = false,
   });
   final PortalStrings t;
   final String method;
+  final bool pixUnavailable;
   final ValueChanged<String> onChanged;
 
   @override
@@ -919,15 +926,31 @@ class _MethodPicker extends StatelessWidget {
           ),
         ),
         const SizedBox(height: AppSpacing.sm),
-        tile(
-          'pix',
-          t('Pix (avulso)', 'Pix (one-time)', 'Pix (único)'),
-          t(
-            'Paga uma vez, sem renovação automática.',
-            'Pay once, no automatic renewal.',
-            'Pagas una vez, sin renovación automática.',
+        if (pixUnavailable)
+          Opacity(
+            opacity: 0.6,
+            child: IgnorePointer(
+              child: tile(
+                'pix',
+                t('Pix (avulso)', 'Pix (one-time)', 'Pix (único)'),
+                t(
+                  'Pix temporariamente indisponível, use cartão.',
+                  'Pix temporarily unavailable, use card.',
+                  'Pix temporalmente no disponible, usa tarjeta.',
+                ),
+              ),
+            ),
+          )
+        else
+          tile(
+            'pix',
+            t('Pix (avulso)', 'Pix (one-time)', 'Pix (único)'),
+            t(
+              'Paga uma vez, sem renovação automática.',
+              'Pay once, no automatic renewal.',
+              'Pagas una vez, sin renovación automática.',
+            ),
           ),
-        ),
       ],
     );
   }

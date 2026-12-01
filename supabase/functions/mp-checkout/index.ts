@@ -96,6 +96,8 @@ Deno.serve(async (req) => {
     return json({ charge: c });
   } catch (e) {
     console.error('mp-checkout', (e as Error).message);
+    // Pix recusado pelo MP (ex.: conta sem chave Pix habilitada): sinal claro para a UI desabilitar só o Pix.
+    if (b?.action === 'create' && b?.method === 'pix' && /^mp_api_4/.test((e as Error).message)) return json({ error: 'pix_unavailable' }, 503);
     return json({ error: 'unavailable' }, 502);
   }
 });

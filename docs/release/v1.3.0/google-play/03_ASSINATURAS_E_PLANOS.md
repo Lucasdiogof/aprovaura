@@ -17,15 +17,15 @@
 ## 2. IDs reais usados no código
 - Produto: `aprovaura_premium`. Base plans: `monthly` e `annual`. Package: `com.lucasdiogof.aprovaura` (`GOOGLE_PACKAGE_NAME`).
 - (Apple, só para referência: `aprovaura_premium_monthly`, `aprovaura_premium_annual`; fora do escopo deste pacote.)
-- Catálogo no banco (`payment_catalog`): mensal 1990, anual 19000 (BRL, centavos), períodos de 30 e 365 dias para Pix na web.
+- Catálogo no banco (`payment_catalog`): mensal 1990, anual 18990 (BRL, centavos), períodos de 30 e 365 dias para Pix na web.
 - O app lê preço e produtos do servidor/loja; o preço exibido é o da loja.
 
 ## 3. Planos e preço (sugestão = o que já está no console e no código)
 | Plano | Base plan | Preço BR | Renovação |
 |---|---|---|---|
 | Mensal | `monthly` | R$ 19,90 | Automática, mensal |
-| Anual | `annual` | R$ 190,00 (≈ 20% menos que 12 × 19,90 = 238,80) | Automática, anual |
-Preço e plano anual mostrados também como total (R$ 190,00/ano) no paywall. Preços em outras regiões: não definidos (ver §1).
+| Anual | `annual` | R$ 189,90 (≈ 20% menos que 12 × 19,90 = 238,80) | Automática, anual |
+Preço e plano anual mostrados também como total (R$ 189,90/ano) no paywall. Preços em outras regiões: não definidos (ver §1).
 
 ## 4. Teste, ofertas, carência, retenção
 - **Teste de 72 h**: do próprio servidor (`maybe_grant_trial`, `commercial_config.trial_hours = 72`), a partir da confirmação do e-mail, sem cartão, sem cobrança. **Não criar oferta de teste no Play** e **não usar nome "Free Trial"** em SKU/oferta. Usuários criados antes do `launch_marker` não recebem teste.

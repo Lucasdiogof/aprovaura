@@ -79,7 +79,7 @@ Estado em 25/11/2026. Nenhum valor secreto neste documento. **Regra:** só está
 Entrada de teste: `--dart-define=BILLING_TEST_ENTRY=true` (só builds de teste; build de loja não define) **e** autorização do servidor: `payment_providers_config(apple, sandbox)` ligado **e** usuário em `payment_test_users`. Qualquer outro usuário não vê o checkout nem obtém token de compra. Monetização global (`enforcement_enabled`), e-mail obrigatório, cron comercial e `AUTO_DEPLOY` permaneceram desligados.
 
 ## 8. Pendências comerciais (dono)
-- Backup do `.p8`; decidir R$ 189,90 definitivo (catálogo/textos de loja ainda citam R$ 190,00 para Google/Mercado Pago).
+- Backup do `.p8`; R$ 189,90 definido como preço único (catálogo e textos já atualizados em 01/12).
 - Nível dos produtos no grupo (troca imediata vs na renovação), período de tolerância, Small Business Program (comissão efetiva depende das condições da conta; não assumir 15%).
 - Primeira assinatura precisa ir **com uma nova versão** enviada para revisão; localização do grupo, imagem e captura de tela de revisão ainda não preenchidas.
 - Relatórios financeiros da Apple (Sales and Trends / Payments and Financial Reports): conciliação comercial só com relatório real; **comissões continuam pendentes** até lá. Taxas/impostos não foram inventados.

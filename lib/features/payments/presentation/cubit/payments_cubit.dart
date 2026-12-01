@@ -30,11 +30,15 @@ class PaymentsState extends Equatable {
     this.charge,
     this.failure,
     this.restoreEmpty = false,
+    this.pixUnavailable = false,
   });
 
   /// "Restaurar compras" terminou sem encontrar nenhuma compra (a loja não
   /// emite evento nesse caso; o cubit detecta pelo tempo).
   final bool restoreEmpty;
+
+  /// O servidor recusou gerar Pix (ex.: conta MP sem chave Pix): o Pix fica indisponível, o cartão segue.
+  final bool pixUnavailable;
   final PayPhase phase;
   final PurchaseConfig config;
   final List<StorePlan> plans;
@@ -57,8 +61,10 @@ class PaymentsState extends Equatable {
     bool clearCharge = false,
     Failure? failure,
     bool restoreEmpty = false,
+    bool? pixUnavailable,
   }) => PaymentsState(
     restoreEmpty: restoreEmpty,
+    pixUnavailable: pixUnavailable ?? this.pixUnavailable,
     phase: phase ?? this.phase,
     config: config ?? this.config,
     plans: plans ?? this.plans,
@@ -76,6 +82,7 @@ class PaymentsState extends Equatable {
     charge,
     failure,
     restoreEmpty,
+    pixUnavailable,
   ];
 }
 
@@ -173,6 +180,8 @@ class PaymentsCubit extends Cubit<PaymentsState> {
     switch (r) {
       case Success<PixCharge?>(:final data):
         emit(state.copyWith(phase: PayPhase.pending, charge: data));
+      case Error<PixCharge?>(:final failure) when failure is PixUnavailableFailure:
+        emit(state.copyWith(phase: PayPhase.ready, pixUnavailable: true));
       case Error<PixCharge?>(:final failure):
         emit(
           state.copyWith(

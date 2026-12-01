@@ -52,7 +52,7 @@
 
 ## 5. Versão que ativar a cobrança (NÃO usar na 1.3.0)
 - **iOS (1.3.1 ou seguinte):** produtos anexados à versão; Apple ID **Sandbox** (App Store Connect › Usuários e Acesso › Sandbox; no aparelho: Ajustes › Desenvolvedor › Conta Sandbox) [VERIFICAR rótulos]; conta de revisão com Premium por cortesia ou compra sandbox; vídeo/captura do paywall por produto. Planos: Mensal R$ 19,90; Anual R$ 189,90 na App Store. Teste de 72 h do próprio app (servidor), sem cartão; não é oferta da Apple. **Restaurar compras** no paywall e em Minha assinatura.
-- **Android:** contas em License testers; produtos ativos; preços R$ 19,90/R$ 190,00. Compra de teste com 2ª conta [DONO].
+- **Android:** contas em License testers; produtos ativos; preços R$ 19,90/R$ 189,90. Compra de teste com 2ª conta [DONO].
 - **Web/Pix:** fora dos apps das lojas; o app iOS/Android não mostra link de pagamento externo.
 - Ordem completa: PLANO_ATIVACAO_COMERCIAL.md.
 

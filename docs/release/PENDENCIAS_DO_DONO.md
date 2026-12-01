@@ -3,11 +3,8 @@
 > Consolida o que só o dono pode fazer. Não repete o que já foi feito (RTDN/Pub/Sub, secrets, IA homologada com Groq e Cloudflare, login Apple testado, anual Apple e mensal/anual Google criados, endereço do controlador definido). Nenhum segredo aqui. Decisão definitiva: app para TODAS as idades, sem 18+, sem CAPTCHA.
 > Estado lido em 01/12 pela API do Google Play (somente leitura): produção versionCode 12 (1.3.0), release `completed`, notas em pt-BR/en-US/es-419; ficha textual só em pt-BR; assinatura `aprovaura_premium` com `monthly` R$ 19,90 e `annual` R$ 189,90 (BR), sem ofertas. A API não diz se o release está em análise ou liberado.
 
-## 0. Decisão de preço (divergência encontrada)
-O console do Google mostra o anual em **R$ 189,90**, mas o catálogo/migrations/testes do Google e do Web (`payment_catalog`, `google_processors_test`) ainda usam **19000 centavos (R$ 190,00)**; o relatório de 01/12 diz que o catálogo foi levado a 18990. Preço definitivo informado ao agente: Google/Web R$ 190,00.
-- Se o definitivo é R$ 190,00: Play Console > Monetizar > Assinaturas > aprovaura_premium > plano annual > editar preço BR para 190,00 (novos assinantes). Sem assinantes ainda, sem impacto.
-- Se o definitivo é R$ 189,90 em tudo: manter o console e atualizar o catálogo para 18990 (agente de comercial; configuração comercial não foi tocada aqui).
-Escolha uma e avise; o `payment_catalog` precisa bater com o console (senão `gross_cents` da conciliação fica errado).
+## 0. Decisão de preço (RESOLVIDA em 01/12)
+Preço definitivo: mensal R$ 19,90 e anual **R$ 189,90** em todas as lojas e na Web. Console do Google, `payment_catalog` (Apple, Google e MP = 18990) e testes conferem. Nada a fazer.
 
 ## 1. Google Play Console (https://play.google.com/console)
 1. **Público-alvo e conteúdo**: preencher conforme `docs/release/GOOGLE_PLAY_DECLARACOES.md` §1 (todas as idades). Salvar e reabrir as demais declarações que o console marcar (§0 do mesmo arquivo). Não clicar em enviar sem conferir.

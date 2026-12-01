@@ -4,7 +4,7 @@
 > Estado em 2026-11-30: **Etapas 01 a 08 concluídas em código (08 = paywall e integração final, §19). O modelo comercial e a confirmação obrigatória de e-mail estão DESLIGADOS em produção.**
 
 ## 1. Decisões comerciais definitivas
-- Premium **mensal R$ 19,90** e **anual R$ 190,00** (**exceção por plataforma: anual na App Store = R$ 189,90**, ponto de preço mais próximo disponível). Mercado inicial: Brasil (BRL). **Sem plano gratuito permanente.**
+- Premium **mensal R$ 19,90** e **anual R$ 189,90** (mesmo preço em todas as lojas e na Web; decisão de 01/12/2026). Mercado inicial: Brasil (BRL). **Sem plano gratuito permanente.**
 - Novos usuários: **72h de Premium** após confirmar o e-mail (uma vez por pessoa). Usuários existentes na transição: **sem teste**.
 - Admin: Premium permanente enquanto tiver o papel. Professor parceiro ativo: Premium grátis enquanto durar a parceria. Cortesia: concedida manualmente por admin.
 - Pagamento: Android = Google Play Billing; iOS = Apple StoreKit; Web = Mercado Pago (Pix quando suportado). **Conta única** nas 3 plataformas e no futuro portal.

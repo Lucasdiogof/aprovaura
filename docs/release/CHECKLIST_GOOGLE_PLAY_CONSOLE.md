@@ -88,13 +88,13 @@ Base: INFORMACOES_PRIVACIDADE.md §2–§4. Resposta proposta (confirmar com o d
 - [ ] Compras no app: a 1.3.0 é gratuita e não vende nada. Marcar "contains in-app purchases" pode ficar para o dia da ativação (feita no Google sem nova versão) [DONO].
 - [ ] **Assinaturas** (Monetizar › Produtos › Assinaturas): podem ser criadas **depois, sem nova versão** (o AAB 1.3.0 já tem Billing). Na 1.3.0 não ativar; provedor `google` de produção segue `enabled=false`:
   - Produto `aprovaura_premium` (IDs idênticos aos semeados em `supabase/migrations/20261129000100_payment_integrations.sql`; o app lê do servidor).
-  - Base plan `monthly`: renovação automática, 1 mês, **R$ 19,90**. Base plan `annual`: renovação automática, 1 ano, **R$ 190,00 definitivo informado; console lido em 01/12 mostra R$ 189,90, divergência em PENDENCIAS_DO_DONO.md** (≈20% menos que 12 × R$ 19,90). Moeda BRL; revisar conversões para outros países ou limitar a Brasil [VERIFICAR distribuição].
+  - Base plan `monthly`: renovação automática, 1 mês, **R$ 19,90**. Base plan `annual`: renovação automática, 1 ano, **R$ 189,90** (definitivo; console e catálogo conferem) (≈20% menos que 12 × R$ 19,90). Moeda BRL; revisar conversões para outros países ou limitar a Brasil [VERIFICAR distribuição].
   - **Sem oferta de teste no Play.** O teste de 72 h é do próprio app (servidor), sem cartão, sem cobrança. Não criar SKU/oferta "free trial".
   - Benefícios (≤ limite do console [VERIFICAR]): questões e simulados, revisão de erros e favoritos, mesma conta no celular e web. **Não listar IA/correção de redação.**
   - Cancelamento: Play Store › Perfil › Pagamentos e assinaturas › Assinaturas. Restaurar compras: botão no paywall e em Minha assinatura (V no código).
   - Período de carência/retenção, RTDN: **sem RTDN** por decisão (conciliação periódica cobre; agendamento ainda inexistente, PRONTIDAO §9-F) [DONO decide].
   - Conta de teste de licença (License testers) e **compra de teste com 2ª conta** [DONO].
-- [ ] Preço no paywall: anual sempre como total (R$ 190,00/ano) e com link do Subscription Center (V no desenho; reconfirmar com build final).
+- [ ] Preço no paywall: anual sempre como total (R$ 189,90/ano) e com link do Subscription Center (V no desenho; reconfirmar com build final).
 - [ ] Web/Mercado Pago/Pix: **não** oferecer link de pagamento externo dentro do app Android (Play exige Billing para bens digitais) [VERIFICAR a UI do build].
 
 ## 8. Testes e trilhas

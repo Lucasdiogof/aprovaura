@@ -61,7 +61,7 @@ Os produtos podem ser criados e deixados em "Ready to Submit" antes, mas a prime
 - [ ] **Grupo** "AprovaAura Premium" (nome de referência); localização do grupo e imagem/captura de revisão [DONO].
 - [ ] Produtos (IDs **idênticos** aos do catálogo do servidor):
   - `aprovaura_premium_monthly`: 1 mês, **R$ 19,90**. Nome "AprovaAura Premium Mensal" (≤30); descrição ≤45 [ver docs/store-listings/apple/*.md].
-  - `aprovaura_premium_annual`: 1 ano, **R$ 189,90** (a App Store não tem ponto de R$ 190,00; decisão aceita em 25/11). Web/Google: R$ 190,00 definitivo informado (Google lido em 01/12: R$ 189,90; ver PENDENCIAS_DO_DONO.md). O app sempre exibe o preço da loja.
+  - `aprovaura_premium_annual`: 1 ano, **R$ 189,90** (preço definitivo em todas as lojas e na Web, decisão de 01/12). O app sempre exibe o preço da loja.
   - **Sem oferta introdutória/teste gratuito da Apple**: o teste de 72 h é do app (servidor, após confirmar e-mail, sem cartão, sem cobrança).
 - [ ] Captura de tela de revisão do paywall em cada produto (diretriz 3.1.2): precisa mostrar preços e termos; **não existe no acervo** [PENDENTE].
 - [ ] A **primeira assinatura vai junto com uma nova versão do app** (1.3.1 ou seguinte; selecionar grupo/produtos na versão enviada). A 1.3.0 vai sem eles.

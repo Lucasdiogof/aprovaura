@@ -74,7 +74,7 @@ Todos devem ser definidos como **Supabase Secrets** (nunca no repositório, nunc
 | Contratos Paid Apps | NÃO CONFIRMADO | Aceitar contrato de Apps Pagos | App Store Connect › Business | Dono | Sim | Status "Active" |
 | Bancário/fiscal | NÃO CONFIRMADO | Dados bancários e fiscais | App Store Connect › Business | Dono | Sim | Status sem pendências |
 | Small Business Program | [INCERTO — não confirmado em página oficial] | Dono verificar elegibilidade e inscrever | App Store Connect | Dono | Não | Comissão reduzida refletida nos relatórios |
-| Produtos | Ids planejados `aprovaura_premium_monthly` / `_annual` (BRL, Brasil) | Criar assinaturas, localizações PT/EN/ES, preços R$ 19,90 / R$ 190,00, revisão | App Store Connect › Subscriptions | Dono (agente prepara textos) | Sim | Estado "Ready to Submit"/aprovado; `payment_catalog.verified=true` |
+| Produtos | Ids planejados `aprovaura_premium_monthly` / `_annual` (BRL, Brasil) | Criar assinaturas, localizações PT/EN/ES, preços R$ 19,90 / R$ 189,90, revisão | App Store Connect › Subscriptions | Dono (agente prepara textos) | Sim | Estado "Ready to Submit"/aprovado; `payment_catalog.verified=true` |
 | Grupo de assinatura | Planejado: um grupo único | Criar grupo; limites de nome/descrição [INCERTO — confirmar no App Store Connect] | App Store Connect | Dono | Sim | Grupo visível com as 2 assinaturas |
 | Chaves | Nenhuma chave `.p8` gerada | Chave In-App Purchase (.p8, Key ID, Issuer ID) → secrets `APPLE_IAP_*`; `APPLE_ROOT_CA_PEM` (Apple Root CA G3) e `APPLE_BUNDLE_ID` | App Store Connect › Users and Access › Integrations; Supabase Secrets | Dono gera; agente cadastra | Sim | `payments-apple` valida JWS de teste; consulta App Store Server API responde |
 | App Store Server API | Código pronto, sem chave | Chave acima | Secrets | Agente | Sim (reconciliação) | Reconciliação lê transação sandbox |
@@ -90,7 +90,7 @@ Todos devem ser definidos como **Supabase Secrets** (nunca no repositório, nunc
 | App publicado | Já na Play (`com.lucasdiogof.aprovaura`) | — | — | — | Não | — |
 | Perfil de pagamentos | NÃO CONFIRMADO | Perfil de pagamentos/fiscal | Play Console › Setup | Dono | Sim | Perfil ativo |
 | Produto | Planejado `aprovaura_premium` com base plans `monthly` / `annual` | Criar assinatura e base plans; nome do SKU não pode conter "Free Trial" | Play Console › Monetize › Subscriptions | Dono | Sim | Base plans "Ativos"; `payment_catalog.verified=true` |
-| Preços | Referência R$ 19,90 / R$ 190,00 | Definir BRL (mostrar anual também como total) | Play Console | Dono | Sim | Preço no app = preço da loja |
+| Preços | Referência R$ 19,90 / R$ 189,90 | Definir BRL (mostrar anual também como total) | Play Console | Dono | Sim | Preço no app = preço da loja |
 | Ofertas/trial | Trial é do app (72 h, sem cartão) | Não criar oferta gratuita de loja; [INCERTO] regras de ofertas — confirmar no console | Play Console | Dono | Não | Texto da assinatura não promete "grátis" |
 | Service account | Não criada | Criar SA com permissão de pedidos/assinaturas + Android Publisher API → `GOOGLE_SA_JSON` | Google Cloud + Play Console › API access | Dono cria; agente cadastra | Sim | `subscriptionsv2.get` retorna 200 com compra de teste |
 | Pub/Sub e RTDN | Não criados | Tópico + assinatura push OIDC → `…/functions/v1/payments-google`; `GOOGLE_PUBSUB_AUDIENCE`, `GOOGLE_PUBSUB_SA_EMAIL`; informar tópico no Play Console | Google Cloud Pub/Sub; Play Console › Monetization setup | Dono | Sim | Notificação de teste vira `payment_events` |

@@ -244,6 +244,8 @@ class PaymentsRepositoryImpl implements PaymentsRepository {
       return Error(
         e.status == 409
             ? const AlreadySubscribedFailure()
+            : e.status == 503 && '${e.details}'.contains('pix_unavailable')
+            ? const PixUnavailableFailure()
             : failureFromError(e),
       );
     } catch (e) {
@@ -269,6 +271,11 @@ class PaymentsRepositoryImpl implements PaymentsRepository {
       return Error(failureFromError(e));
     }
   }
+}
+
+/// O Mercado Pago não consegue gerar Pix agora (ex.: conta sem chave Pix): a UI desabilita só o Pix.
+class PixUnavailableFailure extends Failure {
+  const PixUnavailableFailure() : super('pix_unavailable');
 }
 
 /// Já existe assinatura vigente em outro provedor: orientar a gerenciar, nunca cancelar sozinho.

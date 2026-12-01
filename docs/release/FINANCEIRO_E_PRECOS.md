@@ -47,3 +47,7 @@ Observação financeira: no MP o imposto nunca vem da API e `tax_mode` está `pe
 1. Cadastrar chave Pix na conta Mercado Pago 207507198 (sem isso Pix falha em produção; cartão funciona).
 2. Atualizar os docs de loja/release listados no item 10 (outro agente).
 3. Primeiro pagamento real de cartão em produção: acompanhar o webhook (`payment_events`) e conciliar o imposto.
+
+## Atualização (01/12, tarde)
+- **Pix indisponível na UI (EXEC):** `mp-checkout` responde 503 `pix_unavailable` quando o MP recusa o Pix (4xx); o app desabilita a opção Pix, mostra 'Pix temporariamente indisponível, use cartão' e segue no cartão. Verificado em produção (deploy feito). Testes: `test/features/payments/pix_unavailable_test.dart`. Quando o dono cadastrar a chave Pix, a opção volta na próxima abertura do paywall.
+- **Docs comerciais atualizados:** 190,00/19000 trocados por 189,90/18990 nas linhas comerciais de docs/release, PREMIUM_PARTNERS, PRONTIDAO_LANCAMENTO, APPLE_STOREKIT_HOMOLOGACAO. Preservados: históricos de homologação (GOOGLE_PLAY e MERCADOPAGO), exemplo numérico de `FINANCEIRO_HOMOLOGACAO.md` e valores de transações. 'sem cartão' refere-se ao teste de 72 h do app (afirmação verdadeira), mantido.

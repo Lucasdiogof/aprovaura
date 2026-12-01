@@ -11,7 +11,7 @@
 | `commercial_config` | `enforcement_enabled=false`, `emergency_disable=false`, `launch_marker=null`, `legacy_grace_until=null`, `trial_hours=72`, `essay_daily_limit=3`, `offline_ttl_hours_user=168`, `offline_ttl_hours_staff=24`, `email_verification_required=false`, `default_commission_bps=5000`, `legacy_client_policy='allow'` (relido em 30/11/2026; migration `20261226000100` aplicada) |
 | `min_version_android/ios/web` | todos `null` (nada orienta atualização, nada bloqueia) |
 | `payment_providers_config` | `apple`/`google`/`mercadopago` em `production`: `enabled=false`. Sandbox: só `apple` `enabled=true` (vale apenas para quem está em `payment_test_users`); `google`/`mercadopago` sandbox desligados |
-| `payment_catalog` (production, `active=true`, `verified=false`) | Apple `aprovaura_premium_monthly` (1990) / `aprovaura_premium_annual` (18990); Google `aprovaura_premium` com base plans `monthly` (1990) / `annual` (19000); Mercado Pago `aprovaura_premium_monthly`/`_annual` (1990/19000) |
+| `payment_catalog` (production, `active=true`, `verified=false`) | Apple `aprovaura_premium_monthly` (1990) / `aprovaura_premium_annual` (18990); Google `aprovaura_premium` com base plans `monthly` (1990) / `annual` (18990); Mercado Pago `aprovaura_premium_monthly`/`_annual` (1990/18990) |
 | `essay_ai_providers` | `groq`, `cloudflare`, `google` todos `enabled=false`; Edge Function `evaluate-essay` ATIVA (v38); segredos de provedores existem no projeto |
 | Funções de pagamento | `payments-apple`, `payments-google`, `mp-checkout`, `mp-webhook`, `payments-reconcile` ATIVAS |
 
