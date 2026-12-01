@@ -12,7 +12,7 @@ import 'package:aura/shared/utils/external_link.dart';
 /// possible, which is what makes the decision easy rather than scary.
 ///
 /// It is also where the person learns, before deciding, that the text goes
-/// to Google's AI for grading (see the privacy policy's section 7): this
+/// to external AI providers for grading (see the privacy policy's section 7): this
 /// is the moment of consent, so the notice sits right above the button.
 ///
 /// Resolves to true only on "Enviar redação".

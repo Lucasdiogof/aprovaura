@@ -438,7 +438,7 @@ void main() {
       await tester.tap(find.text('Enviar para correção'));
       await tester.pumpAndSettle();
 
-      expect(find.textContaining('Gemini'), findsOneWidget);
+      expect(find.textContaining('Groq e Cloudflare'), findsOneWidget);
       expect(find.textContaining('Não escreva dados pessoais'), findsOneWidget);
       expect(find.text('Política de Privacidade'), findsOneWidget);
     });

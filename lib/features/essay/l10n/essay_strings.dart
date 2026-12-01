@@ -260,24 +260,24 @@ class EssayStrings {
   };
 
   /// Shown right above the final "send" button: the text goes to an
-  /// external AI provider, which on its free plan may use it -- the person
+  /// external AI provider (Groq/Cloudflare; see the privacy policy) -- the person
   /// should know that before deciding to send.
   String get aiCorrectionNotice => switch (language) {
     AppLanguage.portuguese =>
-      'A correção é feita por inteligência artificial do Google (Gemini). '
-          'Só o texto e o tema são enviados, sem seus dados de conta, mas o '
-          'Google pode usá-los para melhorar seus serviços. Não escreva dados '
-          'pessoais na redação.',
+      'A correção é feita por inteligência artificial de provedores externos '
+          '(Groq e Cloudflare). Só o texto e o tema são enviados, sem seus '
+          'dados de conta, e a escolha do provedor é automática. Não escreva '
+          'dados pessoais na redação.',
     AppLanguage.english =>
-      "Your essay is graded by Google's AI (Gemini). Only the text and the "
-          'topic are sent, without your account details, but Google may use '
-          "them to improve its services. Don't include personal data in your "
-          'essay.',
+      'Your essay is graded by AI from external providers (Groq and '
+          'Cloudflare). Only the text and the topic are sent, without your '
+          "account details, and the provider is chosen automatically. Don't "
+          'include personal data in your essay.',
     AppLanguage.spanish =>
-      'La corrección la hace la inteligencia artificial de Google (Gemini). '
-          'Solo se envían el texto y el tema, sin tus datos de cuenta, pero '
-          'Google puede usarlos para mejorar sus servicios. No escribas datos '
-          'personales en la redacción.',
+      'La corrección la hace inteligencia artificial de proveedores externos '
+          '(Groq y Cloudflare). Solo se envían el texto y el tema, sin tus '
+          'datos de cuenta, y el proveedor se elige automáticamente. No '
+          'escribas datos personales en la redacción.',
   };
 
   String get privacyPolicyLink => switch (language) {
