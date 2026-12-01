@@ -1,0 +1,540 @@
+{
+  "batch_id": "chatgpt-seq-020",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Recover earlier skipped arithmetic sequences after verifying multiplicative distractor uses doubling, not common difference. No source changes. Independent review pending.",
+  "count": 11,
+  "translations_count": 22,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "0e796469-7e8c-3cd3-9f97-909292eee964",
+      "source_hash": "001cc0984ed7d37f7666257d1874447b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "raciocinio_logico",
+      "family": "sequencia_pa",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Qual é o próximo termo da sequência 4, 11, 18, 25, 32, ...?",
+        "options": [
+          "38",
+          "39",
+          "64",
+          "46"
+        ],
+        "explanation": "Resolução: Razão 7; próximo = 32 + 7 = 39. O valor correto é 39. Os demais valores vêm de erros comuns de raciocínio: 46 resulta de quem pulou um termo da sequência; 64 resulta de quem supôs crescimento por multiplicação; 38 resulta de quem errou a razão da progressão em uma unidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the next term in the sequence 4, 11, 18, 25, 32, ...?",
+          "options": [
+            "38",
+            "39",
+            "64",
+            "46"
+          ],
+          "explanation": "Solution: Common difference 7; next term = 32 + 7 = 39. The correct value is 39. The other values result from common reasoning errors: 46 comes from someone who skipped a term in the sequence; 64 comes from someone who assumed multiplicative growth; 38 comes from someone who miscalculated the common difference by one. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es el siguiente término de la sucesión 4, 11, 18, 25, 32, ...?",
+          "options": [
+            "38",
+            "39",
+            "64",
+            "46"
+          ],
+          "explanation": "Resolución: Diferencia común 7; siguiente término = 32 + 7 = 39. El valor correcto es 39. Los demás valores provienen de errores comunes de razonamiento: 46 resulta de quien saltó un término de la sucesión; 64 resulta de quien supuso un crecimiento multiplicativo; 38 resulta de quien se equivocó en una unidad al calcular la diferencia común. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "4313a670-b697-0cb7-9fe3-ce04a30c8e86",
+      "source_hash": "c5d35fd473bb04135f41da943e62e8f7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "raciocinio_logico",
+      "family": "sequencia_pa",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Qual é o próximo termo da sequência 4, 10, 16, 22, 28, ...?",
+        "options": [
+          "33",
+          "56",
+          "34",
+          "40"
+        ],
+        "explanation": "Resolução: Razão 6; próximo = 28 + 6 = 34. O valor correto é 34. Os demais valores vêm de erros comuns de raciocínio: 40 resulta de quem pulou um termo da sequência; 56 resulta de quem supôs crescimento por multiplicação; 33 resulta de quem errou a razão da progressão em uma unidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the next term in the sequence 4, 10, 16, 22, 28, ...?",
+          "options": [
+            "33",
+            "56",
+            "34",
+            "40"
+          ],
+          "explanation": "Solution: Common difference 6; next term = 28 + 6 = 34. The correct value is 34. The other values result from common reasoning errors: 40 comes from someone who skipped a term in the sequence; 56 comes from someone who assumed multiplicative growth; 33 comes from someone who miscalculated the common difference by one. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es el siguiente término de la sucesión 4, 10, 16, 22, 28, ...?",
+          "options": [
+            "33",
+            "56",
+            "34",
+            "40"
+          ],
+          "explanation": "Resolución: Diferencia común 6; siguiente término = 28 + 6 = 34. El valor correcto es 34. Los demás valores provienen de errores comunes de razonamiento: 40 resulta de quien saltó un término de la sucesión; 56 resulta de quien supuso un crecimiento multiplicativo; 33 resulta de quien se equivocó en una unidad al calcular la diferencia común. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "4631f9a4-3883-20f8-9696-7ec912e96830",
+      "source_hash": "a6874516746901dc4f00e8dba0303a76",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "raciocinio_logico",
+      "family": "sequencia_pa",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Qual é o próximo termo da sequência 2, 8, 14, 20, 26, ...?",
+        "options": [
+          "31",
+          "38",
+          "52",
+          "32"
+        ],
+        "explanation": "Resolução: Razão 6; próximo = 26 + 6 = 32. O valor correto é 32. Os demais valores vêm de erros comuns de raciocínio: 38 resulta de quem pulou um termo da sequência; 52 resulta de quem supôs crescimento por multiplicação; 31 resulta de quem errou a razão da progressão em uma unidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the next term in the sequence 2, 8, 14, 20, 26, ...?",
+          "options": [
+            "31",
+            "38",
+            "52",
+            "32"
+          ],
+          "explanation": "Solution: Common difference 6; next term = 26 + 6 = 32. The correct value is 32. The other values result from common reasoning errors: 38 comes from someone who skipped a term in the sequence; 52 comes from someone who assumed multiplicative growth; 31 comes from someone who miscalculated the common difference by one. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es el siguiente término de la sucesión 2, 8, 14, 20, 26, ...?",
+          "options": [
+            "31",
+            "38",
+            "52",
+            "32"
+          ],
+          "explanation": "Resolución: Diferencia común 6; siguiente término = 26 + 6 = 32. El valor correcto es 32. Los demás valores provienen de errores comunes de razonamiento: 38 resulta de quien saltó un término de la sucesión; 52 resulta de quien supuso un crecimiento multiplicativo; 31 resulta de quien se equivocó en una unidad al calcular la diferencia común. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "511ccc1a-884f-dc12-0b78-a0adbd2beada",
+      "source_hash": "b36e1b8e8f1aa8456df9a371974ea370",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "raciocinio_logico",
+      "family": "sequencia_pa",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Qual é o próximo termo da sequência 5, 8, 11, 14, 17, ...?",
+        "options": [
+          "20",
+          "34",
+          "23",
+          "19"
+        ],
+        "explanation": "Resolução: Razão 3; próximo = 17 + 3 = 20. O valor correto é 20. Os demais valores vêm de erros comuns de raciocínio: 23 resulta de quem pulou um termo da sequência; 34 resulta de quem supôs crescimento por multiplicação; 19 resulta de quem errou a razão da progressão em uma unidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the next term in the sequence 5, 8, 11, 14, 17, ...?",
+          "options": [
+            "20",
+            "34",
+            "23",
+            "19"
+          ],
+          "explanation": "Solution: Common difference 3; next term = 17 + 3 = 20. The correct value is 20. The other values result from common reasoning errors: 23 comes from someone who skipped a term in the sequence; 34 comes from someone who assumed multiplicative growth; 19 comes from someone who miscalculated the common difference by one. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es el siguiente término de la sucesión 5, 8, 11, 14, 17, ...?",
+          "options": [
+            "20",
+            "34",
+            "23",
+            "19"
+          ],
+          "explanation": "Resolución: Diferencia común 3; siguiente término = 17 + 3 = 20. El valor correcto es 20. Los demás valores provienen de errores comunes de razonamiento: 23 resulta de quien saltó un término de la sucesión; 34 resulta de quien supuso un crecimiento multiplicativo; 19 resulta de quien se equivocó en una unidad al calcular la diferencia común. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "80a7b1ab-2d02-a9df-7469-ac10ece6f0e1",
+      "source_hash": "d8eae415442f648b7cc09b78529c1ae9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "raciocinio_logico",
+      "family": "sequencia_pa",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Qual é o próximo termo da sequência 2, 6, 10, 14, 18, ...?",
+        "options": [
+          "22",
+          "36",
+          "21",
+          "26"
+        ],
+        "explanation": "Resolução: Razão 4; próximo = 18 + 4 = 22. O valor correto é 22. Os demais valores vêm de erros comuns de raciocínio: 26 resulta de quem pulou um termo da sequência; 36 resulta de quem supôs crescimento por multiplicação; 21 resulta de quem errou a razão da progressão em uma unidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the next term in the sequence 2, 6, 10, 14, 18, ...?",
+          "options": [
+            "22",
+            "36",
+            "21",
+            "26"
+          ],
+          "explanation": "Solution: Common difference 4; next term = 18 + 4 = 22. The correct value is 22. The other values result from common reasoning errors: 26 comes from someone who skipped a term in the sequence; 36 comes from someone who assumed multiplicative growth; 21 comes from someone who miscalculated the common difference by one. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es el siguiente término de la sucesión 2, 6, 10, 14, 18, ...?",
+          "options": [
+            "22",
+            "36",
+            "21",
+            "26"
+          ],
+          "explanation": "Resolución: Diferencia común 4; siguiente término = 18 + 4 = 22. El valor correcto es 22. Los demás valores provienen de errores comunes de razonamiento: 26 resulta de quien saltó un término de la sucesión; 36 resulta de quien supuso un crecimiento multiplicativo; 21 resulta de quien se equivocó en una unidad al calcular la diferencia común. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "88afb311-5bcd-7b06-cfe7-287abdf34f82",
+      "source_hash": "8546da46bbb3abc34bdfc3112e77ca37",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "raciocinio_logico",
+      "family": "sequencia_pa",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Qual é o próximo termo da sequência 4, 8, 12, 16, 20, ...?",
+        "options": [
+          "23",
+          "24",
+          "28",
+          "40"
+        ],
+        "explanation": "Resolução: Razão 4; próximo = 20 + 4 = 24. O valor correto é 24. Os demais valores vêm de erros comuns de raciocínio: 28 resulta de quem pulou um termo da sequência; 40 resulta de quem supôs crescimento por multiplicação; 23 resulta de quem errou a razão da progressão em uma unidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the next term in the sequence 4, 8, 12, 16, 20, ...?",
+          "options": [
+            "23",
+            "24",
+            "28",
+            "40"
+          ],
+          "explanation": "Solution: Common difference 4; next term = 20 + 4 = 24. The correct value is 24. The other values result from common reasoning errors: 28 comes from someone who skipped a term in the sequence; 40 comes from someone who assumed multiplicative growth; 23 comes from someone who miscalculated the common difference by one. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es el siguiente término de la sucesión 4, 8, 12, 16, 20, ...?",
+          "options": [
+            "23",
+            "24",
+            "28",
+            "40"
+          ],
+          "explanation": "Resolución: Diferencia común 4; siguiente término = 20 + 4 = 24. El valor correcto es 24. Los demás valores provienen de errores comunes de razonamiento: 28 resulta de quien saltó un término de la sucesión; 40 resulta de quien supuso un crecimiento multiplicativo; 23 resulta de quien se equivocó en una unidad al calcular la diferencia común. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "aaac8f6e-71b0-5162-8ba8-b8cf60d8b6dd",
+      "source_hash": "b68e21dc60705bdd1f1b33697ac00e98",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "raciocinio_logico",
+      "family": "sequencia_pa",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Qual é o próximo termo da sequência 1, 5, 9, 13, 17, ...?",
+        "options": [
+          "25",
+          "20",
+          "21",
+          "34"
+        ],
+        "explanation": "Resolução: Razão 4; próximo = 17 + 4 = 21. O valor correto é 21. Os demais valores vêm de erros comuns de raciocínio: 25 resulta de quem pulou um termo da sequência; 34 resulta de quem supôs crescimento por multiplicação; 20 resulta de quem errou a razão da progressão em uma unidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the next term in the sequence 1, 5, 9, 13, 17, ...?",
+          "options": [
+            "25",
+            "20",
+            "21",
+            "34"
+          ],
+          "explanation": "Solution: Common difference 4; next term = 17 + 4 = 21. The correct value is 21. The other values result from common reasoning errors: 25 comes from someone who skipped a term in the sequence; 34 comes from someone who assumed multiplicative growth; 20 comes from someone who miscalculated the common difference by one. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es el siguiente término de la sucesión 1, 5, 9, 13, 17, ...?",
+          "options": [
+            "25",
+            "20",
+            "21",
+            "34"
+          ],
+          "explanation": "Resolución: Diferencia común 4; siguiente término = 17 + 4 = 21. El valor correcto es 21. Los demás valores provienen de errores comunes de razonamiento: 25 resulta de quien saltó un término de la sucesión; 34 resulta de quien supuso un crecimiento multiplicativo; 20 resulta de quien se equivocó en una unidad al calcular la diferencia común. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "ba205a84-8c67-8c0f-c517-4b9029a973a9",
+      "source_hash": "fdee1e8660628eac71c0536d80258762",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "raciocinio_logico",
+      "family": "sequencia_pa",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Qual é o próximo termo da sequência 4, 7, 10, 13, 16, ...?",
+        "options": [
+          "32",
+          "22",
+          "18",
+          "19"
+        ],
+        "explanation": "Resolução: Razão 3; próximo = 16 + 3 = 19. O valor correto é 19. Os demais valores vêm de erros comuns de raciocínio: 22 resulta de quem pulou um termo da sequência; 32 resulta de quem supôs crescimento por multiplicação; 18 resulta de quem errou a razão da progressão em uma unidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the next term in the sequence 4, 7, 10, 13, 16, ...?",
+          "options": [
+            "32",
+            "22",
+            "18",
+            "19"
+          ],
+          "explanation": "Solution: Common difference 3; next term = 16 + 3 = 19. The correct value is 19. The other values result from common reasoning errors: 22 comes from someone who skipped a term in the sequence; 32 comes from someone who assumed multiplicative growth; 18 comes from someone who miscalculated the common difference by one. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es el siguiente término de la sucesión 4, 7, 10, 13, 16, ...?",
+          "options": [
+            "32",
+            "22",
+            "18",
+            "19"
+          ],
+          "explanation": "Resolución: Diferencia común 3; siguiente término = 16 + 3 = 19. El valor correcto es 19. Los demás valores provienen de errores comunes de razonamiento: 22 resulta de quien saltó un término de la sucesión; 32 resulta de quien supuso un crecimiento multiplicativo; 18 resulta de quien se equivocó en una unidad al calcular la diferencia común. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "c0a6924d-0f53-3f15-f70a-9dec42b5d2fc",
+      "source_hash": "f4adb8d012694677fbfaf4b5ad53b133",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "raciocinio_logico",
+      "family": "sequencia_pa",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Qual é o próximo termo da sequência 2, 7, 12, 17, 22, ...?",
+        "options": [
+          "26",
+          "32",
+          "27",
+          "44"
+        ],
+        "explanation": "Resolução: Razão 5; próximo = 22 + 5 = 27. O valor correto é 27. Os demais valores vêm de erros comuns de raciocínio: 32 resulta de quem pulou um termo da sequência; 44 resulta de quem supôs crescimento por multiplicação; 26 resulta de quem errou a razão da progressão em uma unidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the next term in the sequence 2, 7, 12, 17, 22, ...?",
+          "options": [
+            "26",
+            "32",
+            "27",
+            "44"
+          ],
+          "explanation": "Solution: Common difference 5; next term = 22 + 5 = 27. The correct value is 27. The other values result from common reasoning errors: 32 comes from someone who skipped a term in the sequence; 44 comes from someone who assumed multiplicative growth; 26 comes from someone who miscalculated the common difference by one. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es el siguiente término de la sucesión 2, 7, 12, 17, 22, ...?",
+          "options": [
+            "26",
+            "32",
+            "27",
+            "44"
+          ],
+          "explanation": "Resolución: Diferencia común 5; siguiente término = 22 + 5 = 27. El valor correcto es 27. Los demás valores provienen de errores comunes de razonamiento: 32 resulta de quien saltó un término de la sucesión; 44 resulta de quien supuso un crecimiento multiplicativo; 26 resulta de quien se equivocó en una unidad al calcular la diferencia común. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "d999680a-a38c-af5c-78e5-ed3a7d2e2aef",
+      "source_hash": "d084b5bd1eaed8236ba7e1e819ff9608",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "raciocinio_logico",
+      "family": "sequencia_pa",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Qual é o próximo termo da sequência 3, 7, 11, 15, 19, ...?",
+        "options": [
+          "23",
+          "38",
+          "22",
+          "27"
+        ],
+        "explanation": "Resolução: Razão 4; próximo = 19 + 4 = 23. O valor correto é 23. Os demais valores vêm de erros comuns de raciocínio: 27 resulta de quem pulou um termo da sequência; 38 resulta de quem supôs crescimento por multiplicação; 22 resulta de quem errou a razão da progressão em uma unidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the next term in the sequence 3, 7, 11, 15, 19, ...?",
+          "options": [
+            "23",
+            "38",
+            "22",
+            "27"
+          ],
+          "explanation": "Solution: Common difference 4; next term = 19 + 4 = 23. The correct value is 23. The other values result from common reasoning errors: 27 comes from someone who skipped a term in the sequence; 38 comes from someone who assumed multiplicative growth; 22 comes from someone who miscalculated the common difference by one. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es el siguiente término de la sucesión 3, 7, 11, 15, 19, ...?",
+          "options": [
+            "23",
+            "38",
+            "22",
+            "27"
+          ],
+          "explanation": "Resolución: Diferencia común 4; siguiente término = 19 + 4 = 23. El valor correcto es 23. Los demás valores provienen de errores comunes de razonamiento: 27 resulta de quien saltó un término de la sucesión; 38 resulta de quien supuso un crecimiento multiplicativo; 22 resulta de quien se equivocó en una unidad al calcular la diferencia común. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "de42489c-f1e4-7f78-c902-601ba4dd158e",
+      "source_hash": "72cbce42d217ea1813c9c21993afe09a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "raciocinio_logico",
+      "family": "sequencia_pa",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Qual é o próximo termo da sequência 1, 6, 11, 16, 21, ...?",
+        "options": [
+          "26",
+          "25",
+          "31",
+          "42"
+        ],
+        "explanation": "Resolução: Razão 5; próximo = 21 + 5 = 26. O valor correto é 26. Os demais valores vêm de erros comuns de raciocínio: 31 resulta de quem pulou um termo da sequência; 42 resulta de quem supôs crescimento por multiplicação; 25 resulta de quem errou a razão da progressão em uma unidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the next term in the sequence 1, 6, 11, 16, 21, ...?",
+          "options": [
+            "26",
+            "25",
+            "31",
+            "42"
+          ],
+          "explanation": "Solution: Common difference 5; next term = 21 + 5 = 26. The correct value is 26. The other values result from common reasoning errors: 31 comes from someone who skipped a term in the sequence; 42 comes from someone who assumed multiplicative growth; 25 comes from someone who miscalculated the common difference by one. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es el siguiente término de la sucesión 1, 6, 11, 16, 21, ...?",
+          "options": [
+            "26",
+            "25",
+            "31",
+            "42"
+          ],
+          "explanation": "Resolución: Diferencia común 5; siguiente término = 21 + 5 = 26. El valor correcto es 26. Los demás valores provienen de errores comunes de razonamiento: 31 resulta de quien saltó un término de la sucesión; 42 resulta de quien supuso un crecimiento multiplicativo; 25 resulta de quien se equivocó en una unidad al calcular la diferencia común. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    }
+  ]
+}
