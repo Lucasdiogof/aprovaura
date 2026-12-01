@@ -67,6 +67,17 @@ drop trigger if exists guardian_grants_no_update on guardian_grants;
 create trigger guardian_grants_no_update before update on guardian_grants
   for each row execute function _guardian_grants_no_update();
 
+-- Correção: o histórico de consentimentos é append-only, mas a EXCLUSÃO DA CONTA (cascata de auth.users) precisa poder
+-- apagá-lo (LGPD / App Store 5.1.1(v)); com forbid_mutation a exclusão de quem já usou o compartilhamento falhava.
+create or replace function _sharing_consents_guard() returns trigger language plpgsql set search_path = public, pg_temp as $$
+begin
+  if tg_op = 'DELETE' and not exists (select 1 from auth.users where id = old.user_id) then return old; end if;
+  raise exception '% is append-only', tg_table_name using errcode = 'P0011';
+end $$;
+drop trigger if exists study_sharing_consents_immutable on study_sharing_consents;
+create trigger study_sharing_consents_immutable before update or delete on study_sharing_consents
+  for each row execute function _sharing_consents_guard();
+
 select app_lock_tables(array['age_policy', 'user_birth', 'guardian_requests', 'guardian_grants']);
 
 -- 2. Cálculos de idade ----------------------------------------------------------------------------------------------
@@ -111,10 +122,9 @@ begin
     return _guardian_scope_ok(p_user, 'share')
        and (_age_years(v_birth) >= v_pol.use_guardian_below or _guardian_scope_ok(p_user, 'use'));
   end if;
+  -- Regra do endurecimento de 01/12 (20261228): quem se declarou menor sem data conhecida não compartilha.
   return coalesce((select status = 'verified' from study_sharing_eligibility where user_id = p_user), false)
-     and coalesce((select a.age_band = 'adult' or e.method = 'guardian_consent'
-                     from user_age_declarations a, study_sharing_eligibility e
-                    where a.user_id = p_user and e.user_id = p_user), true);
+     and coalesce((select age_band = 'adult' from user_age_declarations where user_id = p_user), true);
 end $$;
 
 create or replace function _student_shares(p_student uuid) returns boolean
@@ -502,7 +512,7 @@ begin
 end $$;
 
 select app_grant_functions(array['_age_years', '_guardian_scope_ok', '_age_blocked', '_share_eligible', '_student_shares',
-  '_guardian_req', 'guardian_create_request', 'guardian_status', 'guardian_decide', 'guardian_set_scope',
+  '_sharing_consents_guard', '_guardian_req', 'guardian_create_request', 'guardian_status', 'guardian_decide', 'guardian_set_scope',
   'guardian_account_for_delete', 'guardian_email_for', 'guardian_cancel_request', '_guardian_grants_no_update',
   'maybe_grant_trial'], array[]::text[]);
 select app_grant_functions(array['set_my_birth_date', 'get_my_age_status', 'admin_set_age_policy', 'set_study_sharing',
