@@ -181,3 +181,12 @@ Melhor interesse e privacidade por padrão para menores; sem anúncios/perfilame
 - eCFR 16 CFR 312.5: https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-312/section-312.5
 - GDPR art. 8 (EUR-Lex; carregamento falhou, conferência parcial): https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32016R0679
 - Google Family Link: https://support.google.com/families/answer/7103338
+
+## 10. Atualização de 01/12/2026 (reconferência em fontes oficiais)
+
+- **Territórios**: Google Play Console (leitura, 01/12/2026): produção do Aprovaura segmentada para **1 país: Brasil**. App Store: países **a conferir** em App Store Connect > Disponibilidade (pendência do dono). Efeito: COPPA/GDPR não se aplicam enquanto não houver distribuição nos EUA/UE; a Política (10.8) diz isso e promete atualizar antes de qualquer expansão.
+- **ECA Digital**: vigência 17/03/2026 confirmada no texto do Planalto (art. 41-A). O art. 9º, §1º veda autodeclaração para verificar idade em acesso a conteúdo/serviço restrito; art. 24 permanece no capítulo "Das Redes Sociais".
+- **ANPD**: o guia definitivo de aferição de idade **não aparece como publicado** na página oficial do cronograma (consulta 01/12/2026); fiscalização focada em aferição de idade a partir de jan/2027. A frase "educacional = baixo risco" vem só da minuta de maio/2026 (não aparece na página oficial do cronograma).
+- **Play Age Signals**: página oficial de proteções regionais: "Starting January 2027" retorno **obrigatório** no Brasil (dia exato não informado); API ainda beta; notas de versão: retorno a usuários elegíveis no Brasil desde 17/03/2026.
+- **Apple, questionário de classificação**: a nota oficial de 02/11/2026 (https://developer.apple.com/news/?id=yxkh08us) diz que a App Store Connect passa a exibir, desde 16/11/2026, os novos descritores **Shared Location** e **Dating and Relationships**, com declaração obrigatória até **12/01/2027**. **O prazo "15/01/2027" citado em documentos anteriores não foi encontrado em fonte oficial; usar 12/01/2027.** O prazo anterior (31/01/2026) é de outra atualização.
+- **Contradição interna resolvida**: "todas as idades" é regra de **uso permitido** (com autorização do responsável quando aplicável), não de público-alvo declarado. Play: declarar 13–15, 16–17, 18+ (sem faixas até 12), como na seção 8; ver `GOOGLE_PLAY_DECLARACOES.md`.
