@@ -1,0 +1,786 @@
+{
+  "batch_id": "chatgpt-licit-026",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Manual translation of Brazilian procurement study questions. Retains distinct Portuguese statutory concepts, without independent current-law verification. No database writes. Global duplicate audit pending.",
+  "count": 16,
+  "translations_count": 32,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "02a23c8d-f446-0290-b0f9-0fdbad9b4548",
+      "source_hash": "f9a9b31446168fe7b314a848bbed909d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "licitacoes_contratos",
+      "family": "licitacoes_contratos",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Encerradas as fases de julgamento e habilitação e exauridos os recursos, a autoridade superior verifica ilegalidade insanável no processo licitatório. Qual providência a Lei 14.133/2021 prevê para esse caso?",
+        "options": [
+          "Determinar o retorno dos autos para saneamento de irregularidades, providência própria de vícios que podem ser corrigidos pelo órgão",
+          "Revogar a licitação por conveniência e oportunidade, que é a via adequada para sanar vício de legalidade do processo",
+          "Anular a licitação, de ofício ou por provocação de terceiros, pois o vício de legalidade não pode ser corrigido",
+          "Adjudicar e homologar o objeto, deixando a correção do vício para a fase de execução do contrato já assinado"
+        ],
+        "explanation": "O art. 71 prevê que a autoridade superior pode determinar o retorno dos autos para saneamento de irregularidades, revogar por conveniência e oportunidade, anular quando presente ilegalidade insanável ou adjudicar e homologar. Se o vício é de legalidade e não pode ser sanado, a medida é a anulação, de ofício ou por provocação de terceiros. A revogação decorre de juízo de conveniência e oportunidade, e não de ilegalidade. Homologar com vício contraria o dever de legalidade. E o saneamento é a via para irregularidades corrigíveis, o que o enunciado exclui ao falar em ilegalidade insanável."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Once the evaluation and qualification stages have ended and all appeals have been exhausted, the higher authority identifies an irremediable illegality in the procurement procedure. What measure does Brazilian Law 14,133/2021 provide for this case?",
+          "options": [
+            "Order the case file returned to remedy irregularities, a measure appropriate for defects that the agency can correct",
+            "Revoke the procurement on grounds of convenience and opportunity, which is the appropriate way to remedy a legal defect in the procedure",
+            "Annul the procurement, on its own initiative or at the request of third parties, because the legal defect cannot be remedied",
+            "Award and formally approve the contract object, leaving correction of the defect until the performance stage of the signed contract"
+          ],
+          "explanation": "Article 71 provides that the higher authority may order the case file returned to remedy irregularities, revoke the procurement on grounds of convenience and opportunity, annul it where there is irremediable illegality, or award and formally approve it. If the defect concerns legality and cannot be remedied, the measure is annulment, on the authority's own initiative or at the request of third parties. Revocation results from an assessment of convenience and opportunity, not illegality. Formal approval despite the defect violates the duty of legality. Remediation is the route for correctable irregularities, which the question excludes by specifying irremediable illegality."
+        },
+        {
+          "locale": "es",
+          "prompt": "Concluidas las fases de evaluación y habilitación y agotados los recursos, la autoridad superior detecta una ilegalidad insubsanable en el procedimiento de licitación. ¿Qué medida prevé la Ley brasileña 14.133/2021 para este caso?",
+          "options": [
+            "Ordenar la devolución del expediente para subsanar irregularidades, medida propia de los vicios que el organismo puede corregir",
+            "Revocar la licitación por conveniencia y oportunidad, que es la vía adecuada para subsanar un vicio de legalidad del procedimiento",
+            "Anular la licitación, de oficio o a instancia de terceros, pues el vicio de legalidad no puede subsanarse",
+            "Adjudicar y homologar el objeto, dejando la corrección del vicio para la fase de ejecución del contrato ya firmado"
+          ],
+          "explanation": "El art. 71 prevé que la autoridad superior puede ordenar la devolución del expediente para subsanar irregularidades, revocar por conveniencia y oportunidad, anular cuando exista una ilegalidad insubsanable o adjudicar y homologar. Si el vicio es de legalidad y no puede subsanarse, la medida es la anulación, de oficio o a instancia de terceros. La revocación deriva de un juicio de conveniencia y oportunidad, no de ilegalidad. Homologar pese al vicio contradice el deber de legalidad. La subsanación es la vía para irregularidades corregibles, lo que el enunciado excluye al indicar que la ilegalidad es insubsanable."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "0b5802a7-61c5-c64d-6ab9-dcb01c27f036",
+      "source_hash": "8ce9f942a170600abfce674b6eb72a58",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "licitacoes_contratos",
+      "family": "licitacoes_contratos",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um município deseja contratar um grupo musical consagrado pela crítica especializada, por meio de empresário exclusivo, para a festa da cidade. Nos termos da Lei nº 14.133/2021, a contratação direta se fundamenta em:",
+        "options": [
+          "Dispensa de licitação, por emergência caracterizada pela proximidade da data do evento.",
+          "Dispensa de licitação, por se tratar de contratação de valor inferior ao limite legal para compras e serviços.",
+          "Inexigibilidade de licitação, por se tratar de serviço técnico de natureza predominantemente intelectual.",
+          "Inexigibilidade, por inviabilidade de competição na contratação de profissional do setor artístico."
+        ],
+        "explanation": "O art. 74, II, prevê a inexigibilidade para a contratação de profissional do setor artístico, diretamente ou por empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública, pois a competição é inviável. A dispensa por valor (art. 75, II) depende de limite que o enunciado não informa, e o caso é tratado como inviabilidade de competição. A emergência (art. 75, VIII) exige urgência de atendimento de situação que possa causar prejuízo, não a simples proximidade de uma festa planejada. O serviço intelectual é outro inciso do art. 74 e não descreve o artista."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A municipality wishes to hire a musical group acclaimed by specialist critics, through its exclusive agent, for the town festival. Under Law No. 14,133/2021, the basis for direct contracting is:",
+          "options": [
+            "Exemption from competitive procurement (dispensa), due to an emergency arising from the proximity of the event date.",
+            "Exemption from competitive procurement, because the contract value is below the legal threshold for purchases and services.",
+            "Non-requirement of competitive procurement (inexigibilidade), because it is a predominantly intellectual technical service.",
+            "Non-requirement of competitive procurement, because competition is infeasible when hiring an artistic professional."
+          ],
+          "explanation": "Article 74, II, provides for non-requirement when hiring an artistic professional, directly or through an exclusive agent, provided that the artist is acclaimed by specialist critics or public opinion, because competition is infeasible. Exemption based on value (Article 75, II) depends on a threshold not specified in the question, and the case is treated as infeasibility of competition. An emergency (Article 75, VIII) requires urgent action in a situation that could cause harm, not merely the proximity of a planned festival. Intellectual services are covered by another item of Article 74 and do not describe the artist."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un municipio desea contratar a un grupo musical consagrado por la crítica especializada, mediante un representante exclusivo, para la fiesta de la ciudad. Según la Ley n.º 14.133/2021, la contratación directa se fundamenta en:",
+          "options": [
+            "Dispensa de licitación por una emergencia caracterizada por la proximidad de la fecha del evento.",
+            "Dispensa de licitación por tratarse de una contratación de valor inferior al límite legal para compras y servicios.",
+            "Inexigibilidad de licitación por tratarse de un servicio técnico de naturaleza predominantemente intelectual.",
+            "Inexigibilidad de licitación por inviabilidad de la competencia en la contratación de un profesional del sector artístico."
+          ],
+          "explanation": "El art. 74, II, prevé la inexigibilidad para contratar a un profesional del sector artístico, directamente o mediante un representante exclusivo, siempre que esté consagrado por la crítica especializada o la opinión pública, pues la competencia es inviable. La dispensa por valor (art. 75, II) depende de un límite que el enunciado no indica, y el caso se trata como inviabilidad de la competencia. La emergencia (art. 75, VIII) exige atender con urgencia una situación que pueda causar perjuicios, no la simple proximidad de una fiesta planificada. El servicio intelectual corresponde a otro inciso del art. 74 y no describe al artista."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "0e096739-b6ae-bacc-eabc-4fff019a3ad5",
+      "source_hash": "5625b890370ee9c60dfe66c17f0ec128",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "licitacoes_contratos",
+      "family": "licitacoes_contratos",
+      "correct_index": 1,
+      "source": {
+        "prompt": "O art. 29, parágrafo único, da Lei nº 14.133/2021 afasta o uso do pregão para determinado objeto. Qual dos objetos abaixo NÃO pode ser contratado por pregão?",
+        "options": [
+          "Serviço comum de limpeza e conservação com padrão objetivamente definido no edital.",
+          "Serviço técnico especializado de natureza predominantemente intelectual.",
+          "Fornecimento de material de escritório padronizado, com especificações usuais de mercado.",
+          "Aquisição de combustível com padrões de desempenho definidos em especificações usuais de mercado."
+        ],
+        "explanation": "Conforme o parágrafo único do art. 29, o pregão não se aplica às contratações de serviços técnicos especializados de natureza predominantemente intelectual. Combustível, limpeza e material de escritório são bens e serviços comuns, com padrões objetivamente definidos, e podem ser contratados por pregão."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Article 29, sole paragraph, of Law No. 14,133/2021 excludes the use of the competitive bidding procedure known as pregão for a certain contract object. Which of the following CANNOT be procured through pregão?",
+          "options": [
+            "Common cleaning and maintenance services with standards objectively defined in the tender notice.",
+            "Specialized technical services of a predominantly intellectual nature.",
+            "Supply of standardized office materials with customary market specifications.",
+            "Purchase of fuel with performance standards defined in customary market specifications."
+          ],
+          "explanation": "Under the sole paragraph of Article 29, pregão does not apply to the procurement of specialized technical services of a predominantly intellectual nature. Fuel, cleaning and office materials are common goods and services with objectively defined standards and can be procured through pregão."
+        },
+        {
+          "locale": "es",
+          "prompt": "El artículo 29, párrafo único, de la Ley n.º 14.133/2021 excluye el uso de la modalidad de licitación denominada pregão para determinado objeto. ¿Cuál de los siguientes objetos NO puede contratarse mediante pregão?",
+          "options": [
+            "Servicio común de limpieza y conservación con un estándar definido objetivamente en el pliego.",
+            "Servicio técnico especializado de naturaleza predominantemente intelectual.",
+            "Suministro de material de oficina estandarizado, con especificaciones habituales del mercado.",
+            "Adquisición de combustible con estándares de rendimiento definidos en especificaciones habituales del mercado."
+          ],
+          "explanation": "Conforme al párrafo único del art. 29, el pregão no se aplica a la contratación de servicios técnicos especializados de naturaleza predominantemente intelectual. El combustible, la limpieza y el material de oficina son bienes y servicios comunes, con estándares definidos objetivamente, y pueden contratarse mediante pregão."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "448f021d-3aaf-5db0-fdd9-07ecd3d5c1ad",
+      "source_hash": "1969a3a40cea2ac32435c99734e049d2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "licitacoes_contratos",
+      "family": "licitacoes_contratos",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um contrato de aquisição de bens tem valor inicial atualizado de R$ 800.000,00. A Administração pretende promover acréscimo quantitativo unilateral, e a situação não envolve reforma de edifício ou de equipamento. Qual é o valor máximo de acréscimo admitido pela Lei 14.133/2021?",
+        "options": [
+          "R$ 160.000,00, equivalente a 20% do valor inicial atualizado do contrato",
+          "R$ 200.000,00, equivalente a 25% do valor inicial atualizado do contrato",
+          "R$ 80.000,00, equivalente a 10% do valor inicial atualizado do contrato",
+          "R$ 400.000,00, equivalente a 50% do valor inicial atualizado do contrato"
+        ],
+        "explanation": "Nas alterações unilaterais, o contratado é obrigado a aceitar acréscimos ou supressões de até 25% do valor inicial atualizado do contrato (art. 125), e 25% de R$ 800.000,00 é R$ 200.000,00. O limite de 50% vale apenas para acréscimos em reforma de edifício ou de equipamento, situação que o enunciado exclui; por isso R$ 400.000,00 é o erro mais provável. Os valores de R$ 160.000,00 (20%) e R$ 80.000,00 (10%) não correspondem a nenhum limite fixado pela lei para essa alteração."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A goods procurement contract has an adjusted initial value of BRL 800,000.00. The Administration intends to impose a unilateral quantitative increase, and the situation does not involve refurbishment of a building or equipment. What is the maximum increase allowed by Law 14,133/2021?",
+          "options": [
+            "BRL 160,000.00, equivalent to 20% of the adjusted initial contract value",
+            "BRL 200,000.00, equivalent to 25% of the adjusted initial contract value",
+            "BRL 80,000.00, equivalent to 10% of the adjusted initial contract value",
+            "BRL 400,000.00, equivalent to 50% of the adjusted initial contract value"
+          ],
+          "explanation": "For unilateral amendments, the contractor is required to accept increases or reductions of up to 25% of the adjusted initial contract value (Article 125), and 25% of BRL 800,000.00 is BRL 200,000.00. The 50% limit applies only to increases in building or equipment refurbishment, a situation excluded by the question; thus BRL 400,000.00 is the most likely error. BRL 160,000.00 (20%) and BRL 80,000.00 (10%) do not correspond to any limit established by the law for this amendment."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un contrato de adquisición de bienes tiene un valor inicial actualizado de R$ 800.000,00. La Administración pretende efectuar un incremento cuantitativo unilateral y la situación no implica la reforma de un edificio o equipo. ¿Cuál es el valor máximo del incremento admitido por la Ley 14.133/2021?",
+          "options": [
+            "R$ 160.000,00, equivalente al 20% del valor inicial actualizado del contrato",
+            "R$ 200.000,00, equivalente al 25% del valor inicial actualizado del contrato",
+            "R$ 80.000,00, equivalente al 10% del valor inicial actualizado del contrato",
+            "R$ 400.000,00, equivalente al 50% del valor inicial actualizado del contrato"
+          ],
+          "explanation": "En las modificaciones unilaterales, el contratista está obligado a aceptar incrementos o reducciones de hasta el 25% del valor inicial actualizado del contrato (art. 125), y el 25% de R$ 800.000,00 es R$ 200.000,00. El límite del 50% solo se aplica a incrementos en reformas de edificios o equipos, situación que el enunciado excluye; por ello R$ 400.000,00 es el error más probable. Los valores de R$ 160.000,00 (20%) y R$ 80.000,00 (10%) no corresponden a ningún límite fijado por la ley para esta modificación."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true,
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true
+      }
+    },
+    {
+      "question_id": "496369a9-89a8-0ac1-d85d-1f9d41c0d8e8",
+      "source_hash": "e7dd36aabef1713cc1476e93a8daa7a5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "licitacoes_contratos",
+      "family": "licitacoes_contratos",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Qual afirmação distingue corretamente inexigibilidade e dispensa de licitação na Lei 14.133/2021?",
+        "options": [
+          "Na inexigibilidade o rol legal é taxativo e a competição é possível; na dispensa o rol é exemplificativo e a competição é inviável",
+          "Na inexigibilidade a competição é inviável e o rol é exemplificativo; na dispensa a competição é possível, mas a lei autoriza afastar a licitação",
+          "A inexigibilidade só se aplica a obras de engenharia, enquanto a dispensa só se aplica à compra de bens e serviços comuns",
+          "Na inexigibilidade e na dispensa a autoridade escolhe livremente o contratado, sem necessidade de qualquer processo de contratação direta"
+        ],
+        "explanation": "A inexigibilidade ocorre quando a competição é inviável, e o art. 74, caput, usa a expressão \"em especial\", o que mostra que seu rol é exemplificativo. A dispensa (art. 75) trata de hipóteses em que a competição seria possível, mas a lei autoriza contratar diretamente. A alternativa que inverte taxatividade e viabilidade troca os conceitos. A que afirma escolha livre e sem processo não tem respaldo: a contratação direta não é ato discricionário sem formalização. A que restringe cada instituto a um tipo de objeto também não tem respaldo na lei."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which statement correctly distinguishes non-requirement of competitive procurement (inexigibilidade) from exemption (dispensa) under Law 14,133/2021?",
+          "options": [
+            "For non-requirement, the statutory list is exhaustive and competition is possible; for exemption, the list is illustrative and competition is infeasible",
+            "For non-requirement, competition is infeasible and the list is illustrative; for exemption, competition is possible but the law authorizes dispensing with competitive procurement",
+            "Non-requirement applies only to engineering works, whereas exemption applies only to purchases of common goods and services",
+            "In both non-requirement and exemption, the authority freely chooses the contractor without needing any direct contracting procedure"
+          ],
+          "explanation": "Non-requirement occurs when competition is infeasible, and the opening paragraph of Article 74 uses the expression 'in particular,' indicating that its list is illustrative. Exemption (Article 75) covers cases in which competition would be possible, but the law authorizes direct contracting. The option that reverses exhaustiveness and feasibility switches the concepts. The claim of unrestricted choice without a procedure has no basis: direct contracting is not an unformalized discretionary act. Restricting each legal mechanism to a type of contract object also has no basis in the law."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué afirmación distingue correctamente la inexigibilidad y la dispensa de licitación en la Ley 14.133/2021?",
+          "options": [
+            "En la inexigibilidad, la lista legal es taxativa y la competencia es posible; en la dispensa, la lista es ejemplificativa y la competencia es inviable",
+            "En la inexigibilidad, la competencia es inviable y la lista es ejemplificativa; en la dispensa, la competencia es posible, pero la ley autoriza prescindir de la licitación",
+            "La inexigibilidad solo se aplica a obras de ingeniería, mientras que la dispensa solo se aplica a la compra de bienes y servicios comunes",
+            "En la inexigibilidad y la dispensa, la autoridad elige libremente al contratista sin necesidad de ningún procedimiento de contratación directa"
+          ],
+          "explanation": "La inexigibilidad se produce cuando la competencia es inviable, y el encabezamiento del art. 74 utiliza la expresión «en especial», lo que muestra que su lista es ejemplificativa. La dispensa (art. 75) comprende supuestos en que la competencia sería posible, pero la ley autoriza contratar directamente. La alternativa que invierte el carácter taxativo y la viabilidad intercambia los conceptos. La afirmación de que existe libre elección sin procedimiento carece de fundamento: la contratación directa no es un acto discrecional sin formalización. Restringir cada figura a un tipo de objeto tampoco tiene respaldo en la ley."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "5075704f-b05f-5374-0f7c-45fd5a6a5779",
+      "source_hash": "2dd0fafb0cb37a8f06a45715d3c1c149",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "licitacoes_contratos",
+      "family": "licitacoes_contratos",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um órgão público designa o mesmo servidor para elaborar o termo de referência, conduzir o julgamento das propostas e atestar o recebimento do objeto contratado. Esse arranjo contraria de forma mais direta qual princípio da Lei 14.133/2021?",
+        "options": [
+          "Celeridade, pois a atuação de um único agente tornaria o processo necessariamente mais lento que o conduzido por vários agentes",
+          "Publicidade, pois a concentração de tarefas impediria a divulgação dos atos do processo no Portal Nacional de Contratações Públicas",
+          "Segregação de funções, pois concentra em um só agente tarefas suscetíveis a riscos e dificulta detectar erros e fraudes",
+          "Vinculação ao edital, pois o servidor ficaria impedido de aplicar as regras previstas no instrumento convocatório da licitação"
+        ],
+        "explanation": "A Lei 14.133/2021 relaciona a segregação de funções entre os princípios e veda a designação do mesmo agente para atuar simultaneamente em funções mais suscetíveis a riscos, justamente para diminuir a possibilidade de ocultação de erros e fraudes. Elaborar o termo de referência, julgar e fiscalizar o recebimento é o exemplo típico. A vinculação ao edital trata de obedecer às regras do instrumento convocatório, o que não é afetado pela designação de um único agente. A publicidade diz respeito à divulgação dos atos, e nada no enunciado indica falha de divulgação. A celeridade busca rapidez e não é o valor ferido pela concentração de tarefas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A public agency assigns the same public servant to prepare the terms of reference, conduct the evaluation of proposals and certify receipt of the contracted object. Which principle of Law 14,133/2021 does this arrangement most directly violate?",
+          "options": [
+            "Expeditiousness, because the involvement of a single official would necessarily make the procedure slower than one conducted by several officials",
+            "Public disclosure, because concentrating tasks would prevent publication of procedural acts on the National Public Procurement Portal",
+            "Segregation of duties, because it concentrates risk-prone tasks in one official and makes errors and fraud harder to detect",
+            "Adherence to the tender notice, because the public servant would be unable to apply the rules established in the procurement notice"
+          ],
+          "explanation": "Law 14,133/2021 lists segregation of duties among its principles and prohibits assigning the same official to simultaneously perform duties more susceptible to risk, precisely to reduce the possibility of concealing errors and fraud. Preparing the terms of reference, evaluating proposals and overseeing receipt is a typical example. Adherence to the tender notice concerns compliance with its rules, which is not affected by assigning a single official. Public disclosure concerns publication of acts, and nothing in the question indicates a disclosure failure. Expeditiousness seeks speed and is not the principle harmed by concentrating tasks."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un organismo público designa al mismo servidor para elaborar los términos de referencia, evaluar las ofertas y certificar la recepción del objeto contratado. ¿Qué principio de la Ley 14.133/2021 contraviene de forma más directa esta organización?",
+          "options": [
+            "Celeridad, pues la actuación de un único agente haría que el procedimiento fuera necesariamente más lento que el conducido por varios agentes",
+            "Publicidad, pues la concentración de tareas impediría divulgar los actos del procedimiento en el Portal Nacional de Contrataciones Públicas",
+            "Segregación de funciones, pues concentra en un solo agente tareas susceptibles de riesgos y dificulta detectar errores y fraudes",
+            "Vinculación al pliego, pues el servidor no podría aplicar las reglas previstas en el instrumento de convocatoria de la licitación"
+          ],
+          "explanation": "La Ley 14.133/2021 incluye la segregación de funciones entre sus principios y prohíbe designar al mismo agente para actuar simultáneamente en funciones más susceptibles de riesgos, precisamente para disminuir la posibilidad de ocultar errores y fraudes. Elaborar los términos de referencia, evaluar las ofertas y supervisar la recepción es un ejemplo típico. La vinculación al pliego se refiere a obedecer las reglas del instrumento de convocatoria, lo que no se ve afectado por la designación de un solo agente. La publicidad se refiere a divulgar los actos y nada en el enunciado indica una falta de divulgación. La celeridad busca rapidez y no es el principio vulnerado por la concentración de tareas."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "59d592d5-2b7b-f3cc-e451-750297038eec",
+      "source_hash": "9a3396a9dcb24510a085c6e080b68628",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "licitacoes_contratos",
+      "family": "licitacoes_contratos",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Segundo o art. 17 da Lei nº 14.133/2021, a ordem das fases do processo de licitação, em regra, é:",
+        "options": [
+          "Preparatória, apresentação de propostas e lances, divulgação do edital, julgamento, habilitação, homologação e recursal.",
+          "Preparatória, divulgação do edital, apresentação de propostas e lances, julgamento, habilitação, recursal e homologação.",
+          "Divulgação do edital, preparatória, apresentação de propostas e lances, habilitação, julgamento, homologação e recursal.",
+          "Preparatória, divulgação do edital, habilitação, apresentação de propostas e lances, julgamento, recursal e homologação."
+        ],
+        "explanation": "O art. 17 fixa a sequência: preparatória, divulgação do edital, apresentação de propostas e lances, julgamento, habilitação, recursal e homologação. A habilitação antes das propostas é apenas exceção, possível se o edital expressamente a previr (art. 17, §1º), e não a regra. As outras alternativas invertem a posição da preparatória, da divulgação ou da fase recursal em relação à homologação, contrariando a ordem legal."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "According to Article 17 of Law No. 14,133/2021, what is the general order of the stages of the competitive procurement procedure?",
+          "options": [
+            "Preparation, submission of proposals and bids, publication of the tender notice, evaluation, qualification, formal approval and appeals.",
+            "Preparation, publication of the tender notice, submission of proposals and bids, evaluation, qualification, appeals and formal approval.",
+            "Publication of the tender notice, preparation, submission of proposals and bids, qualification, evaluation, formal approval and appeals.",
+            "Preparation, publication of the tender notice, qualification, submission of proposals and bids, evaluation, appeals and formal approval."
+          ],
+          "explanation": "Article 17 sets the sequence: preparation, publication of the tender notice, submission of proposals and bids, evaluation, qualification, appeals and formal approval. Qualification before proposals is only an exception, possible if expressly provided for in the tender notice (Article 17, paragraph 1), and is not the rule. The other options reverse the position of preparation, publication or the appeals stage relative to formal approval, contradicting the statutory order."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según el art. 17 de la Ley n.º 14.133/2021, ¿cuál es, como regla general, el orden de las fases del procedimiento de licitación?",
+          "options": [
+            "Preparación, presentación de propuestas y pujas, publicación del pliego, evaluación, habilitación, homologación y recursos.",
+            "Preparación, publicación del pliego, presentación de propuestas y pujas, evaluación, habilitación, recursos y homologación.",
+            "Publicación del pliego, preparación, presentación de propuestas y pujas, habilitación, evaluación, homologación y recursos.",
+            "Preparación, publicación del pliego, habilitación, presentación de propuestas y pujas, evaluación, recursos y homologación."
+          ],
+          "explanation": "El art. 17 fija la secuencia: preparación, publicación del pliego, presentación de propuestas y pujas, evaluación, habilitación, recursos y homologación. La habilitación antes de las propuestas es solo una excepción, posible si el pliego la prevé expresamente (art. 17, § 1), y no la regla. Las demás alternativas invierten la posición de la preparación, la publicación o la fase de recursos respecto a la homologación, contradiciendo el orden legal."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Explicação da exceção à ordem das fases menciona previsão expressa no edital sem explicitar ato motivado e benefícios; complementar na revisão.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "6fe24363-5e5f-7fbc-e3c6-705bf78d6fc9",
+      "source_hash": "7e707449f1e35b32222887320b96db63",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "licitacoes_contratos",
+      "family": "licitacoes_contratos",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em que condição a Lei 14.133/2021 admite que a fase de habilitação anteceda as fases de apresentação de propostas e lances e de julgamento?",
+        "options": [
+          "Quando houver recurso de algum licitante, caso em que a fase recursal é antecipada para o momento anterior às propostas",
+          "Quando o agente de contratação julgar conveniente durante a sessão, sem necessidade de previsão no edital nem de motivação formal",
+          "Em licitações de valor inferior ao limite de dispensa, hipótese em que as demais fases ficam suprimidas do processo",
+          "Mediante ato motivado, com explicitação dos benefícios decorrentes, e desde que isso esteja expressamente previsto no edital"
+        ],
+        "explanation": "A inversão de fases é exceção: o art. 17, § 1º, exige ato motivado, com explicitação dos benefícios, e previsão expressa no edital. Não basta a conveniência do agente durante a sessão, pois isso violaria a vinculação ao edital e a segurança jurídica dos licitantes. Também não existe regra que vincule a inversão ao valor inferior ao de dispensa, nem que suprima fases por isso. E a ocorrência de recurso não antecipa a fase recursal para antes das propostas, já que o recurso só é cabível após os atos que o motivam."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under what condition does Law 14,133/2021 allow the qualification stage to precede the submission of proposals and bids and their evaluation?",
+          "options": [
+            "When a bidder files an appeal, in which case the appeals stage is moved to before proposal submission",
+            "When the procurement officer considers it convenient during the session, without a provision in the tender notice or formal justification",
+            "In procurements below the exemption threshold, in which case the remaining stages are omitted from the procedure",
+            "Through a reasoned decision explaining the resulting benefits, provided that this is expressly stated in the tender notice"
+          ],
+          "explanation": "Reversing the stages is an exception: Article 17, paragraph 1, requires a reasoned decision explaining the benefits and an express provision in the tender notice. The officer's convenience during the session is not enough, since this would violate adherence to the tender notice and bidders' legal certainty. Nor is there a rule linking the reversal to a value below the exemption threshold or omitting stages for that reason. Filing an appeal does not move the appeals stage before proposals, since appeals are possible only after the acts that give rise to them."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿En qué condición admite la Ley 14.133/2021 que la fase de habilitación preceda a las fases de presentación de propuestas y pujas y de evaluación?",
+          "options": [
+            "Cuando algún licitador presente un recurso, en cuyo caso la fase de recursos se adelanta al momento anterior a las propuestas",
+            "Cuando el agente de contratación lo considere conveniente durante la sesión, sin necesidad de previsión en el pliego ni de motivación formal",
+            "En licitaciones de valor inferior al límite de dispensa, supuesto en el que se suprimen las demás fases del procedimiento",
+            "Mediante un acto motivado, con explicación de los beneficios resultantes, y siempre que esté expresamente previsto en el pliego"
+          ],
+          "explanation": "La inversión de fases es una excepción: el art. 17, § 1, exige un acto motivado, con explicación de los beneficios, y una previsión expresa en el pliego. No basta la conveniencia del agente durante la sesión, pues ello vulneraría la vinculación al pliego y la seguridad jurídica de los licitadores. Tampoco existe una regla que vincule la inversión a un valor inferior al de dispensa ni que suprima fases por ese motivo. La presentación de un recurso no adelanta la fase de recursos a antes de las propuestas, pues el recurso solo procede después de los actos que lo motivan."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "7b38d4dc-6de6-00c9-2c52-621de21a8c98",
+      "source_hash": "35839f0e8bca1be075f43e27fdf7b656",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "licitacoes_contratos",
+      "family": "licitacoes_contratos",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Entre as modalidades de licitação previstas na Lei nº 14.133/2021, NÃO consta:",
+        "options": [
+          "Diálogo competitivo.",
+          "Leilão.",
+          "Concurso.",
+          "Tomada de preços."
+        ],
+        "explanation": "O art. 28 da Lei 14.133/2021 enumera cinco modalidades: pregão, concorrência, concurso, leilão e diálogo competitivo. A tomada de preços (assim como o convite) pertencia à Lei 8.666/93 e não foi mantida na nova lei, que a revogou. Por isso, diálogo competitivo, leilão e concurso constam da lista legal e não são a resposta correta."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which of the following is NOT among the procurement methods established by Law No. 14,133/2021?",
+          "options": [
+            "Competitive dialogue (diálogo competitivo).",
+            "Auction (leilão).",
+            "Contest (concurso).",
+            "Price quotation procedure (tomada de preços)."
+          ],
+          "explanation": "Article 28 of Law 14,133/2021 lists five methods: pregão (competitive bidding for common goods and services), concorrência (competitive tendering), concurso (contest), leilão (auction) and competitive dialogue. The price quotation procedure (tomada de preços), like the invitation procedure (convite), belonged to Law 8,666/93 and was not retained in the new law, which repealed it. Thus competitive dialogue, auction and contest appear in the statutory list and are not the correct answer."
+        },
+        {
+          "locale": "es",
+          "prompt": "Entre las modalidades de licitación previstas en la Ley n.º 14.133/2021, NO figura:",
+          "options": [
+            "Diálogo competitivo.",
+            "Subasta (leilão).",
+            "Concurso.",
+            "Procedimiento de cotización de precios (tomada de preços)."
+          ],
+          "explanation": "El art. 28 de la Ley 14.133/2021 enumera cinco modalidades: pregão (licitación de bienes y servicios comunes), concorrência (licitación competitiva), concurso, leilão (subasta) y diálogo competitivo. La tomada de preços, al igual que el convite, pertenecía a la Ley 8.666/93 y no se mantuvo en la nueva ley, que la derogó. Por ello, el diálogo competitivo, la subasta y el concurso figuran en la lista legal y no son la respuesta correcta."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "7e0c9e42-cd48-e40f-d7eb-a138f072bbea",
+      "source_hash": "b2f923d72c28accce67347992b23ff95",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "licitacoes_contratos",
+      "family": "licitacoes_contratos",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Qual conjunto lista apenas modalidades de licitação previstas na Lei 14.133/2021?",
+        "options": [
+          "Pregão, concorrência, concurso, leilão e diálogo competitivo.",
+          "Pregão, concorrência, concurso, credenciamento e sistema de registro de preços.",
+          "Pregão, concorrência, tomada de preços, convite e leilão.",
+          "Pregão, tomada de preços, concorrência, diálogo competitivo e pré-qualificação."
+        ],
+        "explanation": "O art. 28 enumera cinco modalidades: pregão, concorrência, concurso, leilão e diálogo competitivo. Tomada de preços e convite deixaram de existir na lei nova e fazem parte do conjunto da legislação anterior. Credenciamento, sistema de registro de preços e pré-qualificação não são modalidades: são procedimentos auxiliares das licitações e das contratações diretas. Por isso, só o conjunto com pregão, concorrência, concurso, leilão e diálogo competitivo está correto, e os demais misturam institutos revogados ou procedimentos auxiliares."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which set lists only procurement methods established by Law 14,133/2021?",
+          "options": [
+            "Pregão, concorrência, contest, auction and competitive dialogue.",
+            "Pregão, concorrência, contest, accreditation and the price registration system.",
+            "Pregão, concorrência, the price quotation procedure (tomada de preços), the invitation procedure (convite) and auction.",
+            "Pregão, the price quotation procedure (tomada de preços), concorrência, competitive dialogue and prequalification."
+          ],
+          "explanation": "Article 28 lists five methods: pregão, concorrência, concurso (contest), leilão (auction) and competitive dialogue. Tomada de preços and convite ceased to exist under the new law and belong to the previous legislation. Accreditation, the price registration system and prequalification are not methods; they are auxiliary procedures for competitive procurement and direct contracting. Therefore only the set containing pregão, concorrência, contest, auction and competitive dialogue is correct; the others mix repealed mechanisms or auxiliary procedures."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué conjunto enumera únicamente modalidades de licitación previstas en la Ley 14.133/2021?",
+          "options": [
+            "Pregão, concorrência, concurso, subasta y diálogo competitivo.",
+            "Pregão, concorrência, concurso, acreditación y sistema de registro de precios.",
+            "Pregão, concorrência, cotización de precios (tomada de preços), invitación (convite) y subasta.",
+            "Pregão, cotización de precios (tomada de preços), concorrência, diálogo competitivo y precalificación."
+          ],
+          "explanation": "El art. 28 enumera cinco modalidades: pregão, concorrência, concurso, leilão (subasta) y diálogo competitivo. La tomada de preços y el convite dejaron de existir en la nueva ley y forman parte de la legislación anterior. La acreditación, el sistema de registro de precios y la precalificación no son modalidades, sino procedimientos auxiliares de las licitaciones y las contrataciones directas. Por ello, solo es correcto el conjunto con pregão, concorrência, concurso, subasta y diálogo competitivo; los demás mezclan figuras derogadas o procedimientos auxiliares."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "a62b0fd9-615d-f991-147a-f2d923818cd1",
+      "source_hash": "2cad0d43aa08034ecc4dc39fc15d2b47",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "licitacoes_contratos",
+      "family": "licitacoes_contratos",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Entre as sanções administrativas da Lei 14.133/2021, qual delas é fixada por prazo mínimo de 3 anos e máximo de 6 anos e produz efeitos perante todos os entes federativos?",
+        "options": [
+          "A declaração de inidoneidade para licitar ou contratar, imposta ao responsável pelas infrações administrativas mais graves da lei",
+          "A multa, fixada entre 3% e 6% do valor do contrato licitado ou contratado, com alcance em todos os entes da Federação",
+          "O impedimento de licitar e contratar, aplicado por prazo de 3 a 6 anos no âmbito do ente federativo do órgão sancionador",
+          "A advertência, que permanece registrada nos cadastros por 3 a 6 anos e impede a participação em certames de todos os entes"
+        ],
+        "explanation": "A declaração de inidoneidade é a sanção mais grave e impede licitar ou contratar com a Administração de todos os entes federativos, por prazo mínimo de 3 anos e máximo de 6. O impedimento de licitar tem prazo máximo de 3 anos e vale no âmbito do ente federativo do órgão ou entidade sancionador, por isso a versão de 3 a 6 anos está errada. A multa varia entre 0,5% e 30% do valor do contrato, e não entre 3% e 6%. A advertência é sanção mais branda, aplicada em infrações leves, e não tem prazo nem bloqueia a participação em certames."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Among the administrative sanctions in Law 14,133/2021, which is imposed for a minimum of 3 years and a maximum of 6 years and takes effect across all federative entities?",
+          "options": [
+            "The declaration of ineligibility to bid or contract (declaração de inidoneidade), imposed on those responsible for the most serious administrative offenses under the law",
+            "The fine, set between 3% and 6% of the value of the tendered or awarded contract, extending to all entities of the Federation",
+            "The prohibition on bidding and contracting (impedimento), imposed for 3 to 6 years within the federative entity of the sanctioning agency",
+            "The warning, which remains registered for 3 to 6 years and prevents participation in procurements of all entities"
+          ],
+          "explanation": "The declaration of ineligibility is the most serious sanction and prohibits bidding or contracting with the Administration of all federative entities for a minimum of 3 years and a maximum of 6 years. The prohibition on bidding has a maximum duration of 3 years and applies within the federative entity of the sanctioning agency or body, so the version of 3 to 6 years is wrong. The fine ranges from 0.5% to 30% of the contract value, not from 3% to 6%. A warning is a milder sanction, applied to minor offenses, and has no term or effect of barring participation in procurements."
+        },
+        {
+          "locale": "es",
+          "prompt": "Entre las sanciones administrativas de la Ley 14.133/2021, ¿cuál se fija por un plazo mínimo de 3 años y máximo de 6 años y produce efectos ante todos los entes federativos?",
+          "options": [
+            "La declaración de inhabilitación para licitar o contratar (declaração de inidoneidade), impuesta al responsable de las infracciones administrativas más graves de la ley",
+            "La multa, fijada entre el 3% y el 6% del valor del contrato licitado o celebrado, con alcance en todos los entes de la Federación",
+            "El impedimento para licitar y contratar, aplicado por un plazo de 3 a 6 años en el ámbito del ente federativo del organismo sancionador",
+            "La advertencia, que permanece inscrita en los registros durante 3 a 6 años e impide participar en licitaciones de todos los entes"
+          ],
+          "explanation": "La declaración de inhabilitación es la sanción más grave e impide licitar o contratar con la Administración de todos los entes federativos por un plazo mínimo de 3 años y máximo de 6. El impedimento para licitar tiene un plazo máximo de 3 años y rige en el ámbito del ente federativo del organismo o entidad sancionadora, por lo que la versión de 3 a 6 años es errónea. La multa varía entre el 0,5% y el 30% del valor del contrato, no entre el 3% y el 6%. La advertencia es una sanción más leve, aplicada en infracciones leves, y no tiene plazo ni impide participar en licitaciones."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar formulação genérica sobre advertência; art. 156 §2 vincula ao inciso I do art. 155 quando não se justificar sanção mais grave.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "b7344167-578a-639c-306f-bdc39d0f4dac",
+      "source_hash": "d22db057ab88e9533babdea4c4c394e1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "licitacoes_contratos",
+      "family": "licitacoes_contratos",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A Administração pretende contratar serviço contínuo de vigilância, necessário de forma permanente. Quanto à duração, a Lei 14.133/2021 admite que o contrato:",
+        "options": [
+          "Vigore por apenas 12 meses, vedada qualquer prorrogação, por ultrapassar o exercício financeiro do crédito orçamentário original",
+          "Seja celebrado por até 5 anos e prorrogado, respeitada a vigência máxima decenal, se demonstrada a vantagem econômica",
+          "Vigore por 5 anos improrrogáveis, após o que o objeto deve ser obrigatoriamente relicitado, ainda que haja vantagem na continuidade",
+          "Seja prorrogado indefinidamente enquanto houver interesse, pois serviços contínuos não estão sujeitos a limite máximo de vigência"
+        ],
+        "explanation": "Para serviços e fornecimentos contínuos, a lei permite contratos de até 5 anos e prorrogações sucessivas respeitada a vigência máxima decenal, com demonstração de vantagem econômica. A tese de 12 meses sem prorrogação ignora a regra especial dos contínuos. A de prorrogação indefinida ignora o teto de 10 anos. E a de 5 anos improrrogáveis cria uma vedação que a lei não impõe, pois a prorrogação até o limite decenal é expressamente admitida quando vantajosa para a Administração."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The Administration intends to contract ongoing security services needed on a permanent basis. Regarding duration, Law 14,133/2021 allows the contract to:",
+          "options": [
+            "Remain in force for only 12 months, with any extension prohibited because it would exceed the fiscal year of the original budget appropriation",
+            "Be concluded for up to 5 years and extended, subject to a maximum duration of ten years, if economic advantage is demonstrated",
+            "Remain in force for 5 nonrenewable years, after which the object must be retendered even if continuation is advantageous",
+            "Be extended indefinitely while there is interest, because ongoing services are not subject to a maximum duration"
+          ],
+          "explanation": "For ongoing services and supplies, the law permits contracts of up to 5 years and successive extensions subject to a maximum duration of ten years, with economic advantage demonstrated. The 12-month rule without extension ignores the special rule for ongoing contracts. Indefinite extension ignores the ten-year ceiling. The claim of 5 nonrenewable years creates a prohibition the law does not impose, since extension up to the ten-year limit is expressly permitted when advantageous to the Administration."
+        },
+        {
+          "locale": "es",
+          "prompt": "La Administración pretende contratar un servicio continuo de vigilancia, necesario de forma permanente. En cuanto a la duración, la Ley 14.133/2021 admite que el contrato:",
+          "options": [
+            "Tenga vigencia de solo 12 meses, prohibiéndose cualquier prórroga por superar el ejercicio financiero del crédito presupuestario original",
+            "Se celebre por hasta 5 años y se prorrogue, respetando la vigencia máxima de diez años, si se demuestra la ventaja económica",
+            "Tenga vigencia de 5 años improrrogables, tras los cuales el objeto deba licitarse obligatoriamente de nuevo, aunque exista una ventaja en la continuidad",
+            "Se prorrogue indefinidamente mientras exista interés, pues los servicios continuos no están sujetos a un límite máximo de vigencia"
+          ],
+          "explanation": "Para servicios y suministros continuos, la ley permite contratos de hasta 5 años y prórrogas sucesivas respetando la vigencia máxima de diez años, con demostración de ventaja económica. La tesis de 12 meses sin prórroga ignora la regla especial de los contratos continuos. La prórroga indefinida ignora el límite de 10 años. Y la tesis de 5 años improrrogables crea una prohibición que la ley no impone, pues la prórroga hasta el límite de diez años está expresamente admitida cuando resulta ventajosa para la Administración."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar condições adicionais de prorrogação e contratação plurianual previstas nos arts. 106 e 107; tradução preservada.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "c510b0bb-c8e9-b0d1-cfdb-67fecfe7e29e",
+      "source_hash": "013d7a5d896c1b047824cec837e883c7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "licitacoes_contratos",
+      "family": "licitacoes_contratos",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Quanto às sanções previstas no art. 156 da Lei nº 14.133/2021, a declaração de inidoneidade para licitar ou contratar:",
+        "options": [
+          "Impede o responsável de licitar ou contratar com todos os entes federativos, por prazo máximo de três anos.",
+          "Impede o responsável de licitar ou contratar apenas no âmbito do ente que a aplicou, por prazo mínimo de três e máximo de seis anos.",
+          "Impede o responsável de licitar ou contratar apenas no âmbito do ente que a aplicou, por prazo máximo de três anos.",
+          "Impede o responsável de licitar ou contratar com a Administração direta e indireta de todos os entes, por no mínimo três e no máximo seis anos."
+        ],
+        "explanation": "O art. 156 elenca advertência, multa, impedimento de licitar e contratar e declaração de inidoneidade. O impedimento vale no âmbito do ente que o aplicou, por até três anos. A inidoneidade tem alcance maior: administração direta e indireta de todos os entes federativos, por no mínimo três e no máximo seis anos. As demais alternativas misturam o alcance e o prazo das duas sanções."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Regarding the sanctions established by Article 156 of Law No. 14,133/2021, the declaration of ineligibility to bid or contract (declaração de inidoneidade):",
+          "options": [
+            "Prevents the responsible party from bidding or contracting with all federative entities for a maximum period of three years.",
+            "Prevents the responsible party from bidding or contracting only within the entity that imposed it, for a minimum of three and maximum of six years.",
+            "Prevents the responsible party from bidding or contracting only within the entity that imposed it, for a maximum of three years.",
+            "Prevents the responsible party from bidding or contracting with the direct and indirect Administration of all entities for at least three and at most six years."
+          ],
+          "explanation": "Article 156 lists warnings, fines, prohibition on bidding and contracting (impedimento) and declaration of ineligibility (inidoneidade). The prohibition applies within the entity that imposed it for up to three years. The declaration of ineligibility has broader scope: the direct and indirect Administration of all federative entities, for at least three and at most six years. The other options mix the scope and duration of the two sanctions."
+        },
+        {
+          "locale": "es",
+          "prompt": "En cuanto a las sanciones previstas en el art. 156 de la Ley n.º 14.133/2021, la declaración de inhabilitación para licitar o contratar (declaração de inidoneidade):",
+          "options": [
+            "Impide al responsable licitar o contratar con todos los entes federativos por un plazo máximo de tres años.",
+            "Impide al responsable licitar o contratar únicamente en el ámbito del ente que la aplicó, por un plazo mínimo de tres y máximo de seis años.",
+            "Impide al responsable licitar o contratar únicamente en el ámbito del ente que la aplicó, por un plazo máximo de tres años.",
+            "Impide al responsable licitar o contratar con la Administración directa e indirecta de todos los entes durante un mínimo de tres y un máximo de seis años."
+          ],
+          "explanation": "El art. 156 enumera la advertencia, la multa, el impedimento para licitar y contratar y la declaración de inhabilitación. El impedimento rige en el ámbito del ente que lo aplicó durante un máximo de tres años. La inhabilitación tiene un alcance mayor: la Administración directa e indirecta de todos los entes federativos, durante un mínimo de tres y un máximo de seis años. Las demás alternativas mezclan el alcance y el plazo de ambas sanciones."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "c6be7cb4-8ae6-1445-57af-6e65505c05ba",
+      "source_hash": "eb910eaffc23d80b3c9bbd79a2d8f017",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "licitacoes_contratos",
+      "family": "licitacoes_contratos",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Na Lei nº 14.133/2021, o princípio da segregação de funções, previsto entre os que devem ser observados na aplicação da lei, orienta que:",
+        "options": [
+          "Um mesmo agente não atue simultaneamente em funções mais suscetíveis a riscos, evitando concentrar etapas.",
+          "Os atos do processo sejam divulgados em sítio eletrônico oficial, para permitir o controle pela sociedade.",
+          "O julgamento das propostas siga critérios objetivos definidos previamente no instrumento convocatório.",
+          "O edital e seus anexos vinculem tanto a Administração quanto os licitantes, impedindo exigências não previstas."
+        ],
+        "explanation": "A segregação de funções, citada no art. 5º e desdobrada no art. 7º, §1º, impede que um mesmo agente concentre atribuições incompatíveis ou de maior risco, reduzindo a chance de erro e fraude. O caso do edital que vincula as partes corresponde ao princípio da vinculação ao edital. O de critérios definidos previamente é o julgamento objetivo. A divulgação para controle social expressa a transparência."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under Law No. 14,133/2021, the principle of segregation of duties, listed among the principles to be observed in applying the law, requires that:",
+          "options": [
+            "The same official not simultaneously perform duties more susceptible to risk, avoiding concentration of stages.",
+            "Procedural acts be published on an official website to enable oversight by society.",
+            "Proposal evaluation follow objective criteria previously established in the tender notice.",
+            "The tender notice and its annexes bind both the Administration and bidders, preventing requirements not provided for in them."
+          ],
+          "explanation": "Segregation of duties, mentioned in Article 5 and developed in Article 7, paragraph 1, prevents a single official from concentrating incompatible or higher-risk duties, reducing the chance of error and fraud. The tender notice binding the parties corresponds to adherence to the tender notice. Previously defined criteria concern objective evaluation. Publication for public oversight expresses transparency."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la Ley n.º 14.133/2021, el principio de segregación de funciones, previsto entre los que deben observarse al aplicar la ley, orienta a que:",
+          "options": [
+            "Un mismo agente no actúe simultáneamente en funciones más susceptibles de riesgos, evitando concentrar etapas.",
+            "Los actos del procedimiento se divulguen en un sitio web oficial, para permitir el control por parte de la sociedad.",
+            "La evaluación de las propuestas siga criterios objetivos definidos previamente en el instrumento de convocatoria.",
+            "El pliego y sus anexos vinculen tanto a la Administración como a los licitadores, impidiendo exigencias no previstas."
+          ],
+          "explanation": "La segregación de funciones, citada en el art. 5 y desarrollada en el art. 7, § 1, impide que un mismo agente concentre atribuciones incompatibles o de mayor riesgo, reduciendo la posibilidad de error y fraude. El caso del pliego que vincula a las partes corresponde al principio de vinculación al pliego. El de criterios definidos previamente corresponde a la evaluación objetiva. La divulgación para el control social expresa la transparencia."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "f3717b81-1074-3473-eab8-d5711c8aa87d",
+      "source_hash": "559ac8301e36e4258f2ad84977663b7b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "licitacoes_contratos",
+      "family": "licitacoes_contratos",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um órgão pretende contratar serviço técnico especializado de natureza predominantemente intelectual. Em relação à modalidade e ao critério de julgamento, a conduta adequada é:",
+        "options": [
+          "Não usar pregão e adotar concorrência, com critério de melhor técnica ou técnica e preço, adequado ao objeto",
+          "Utilizar pregão, por considerar que todo serviço intelectual possui padrões de desempenho definíveis objetivamente no edital",
+          "Utilizar concurso, que é modalidade obrigatória para qualquer serviço intelectual, independentemente de haver prêmio ou remuneração",
+          "Utilizar leilão, adotando o critério de maior lance, por ser a modalidade apropriada para serviços de natureza intelectual"
+        ],
+        "explanation": "O art. 29, parágrafo único, afasta o pregão para serviços técnicos especializados de natureza predominantemente intelectual, que não têm padrões de desempenho definíveis objetivamente por especificações usuais de mercado. Para esse objeto cabe a concorrência, com critério de julgamento por melhor técnica ou por técnica e preço (art. 33, III e IV); o art. 36, § 1º, I, indica a técnica e preço como critério preferencial para esses serviços. O leilão serve à alienação de bens e adota o maior lance, o que não se ajusta a serviço intelectual. O concurso destina-se à escolha de trabalho técnico, científico ou artístico, com prêmio ou remuneração ao vencedor, e não é obrigatório para todo serviço intelectual."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An agency intends to procure specialized technical services of a predominantly intellectual nature. Regarding procurement method and evaluation criterion, the appropriate course is to:",
+          "options": [
+            "Avoid pregão and adopt concorrência (competitive tendering), with best technical proposal or technical quality and price as the criterion appropriate to the object",
+            "Use pregão, considering that all intellectual services have performance standards that can be objectively defined in the tender notice",
+            "Use concurso (contest), which is mandatory for any intellectual service regardless of whether there is a prize or remuneration",
+            "Use leilão (auction), adopting the highest bid criterion because it is the appropriate method for intellectual services"
+          ],
+          "explanation": "Article 29, sole paragraph, excludes pregão for specialized technical services of a predominantly intellectual nature, which do not have performance standards objectively definable using customary market specifications. Concorrência is appropriate for this object, with evaluation based on the best technical proposal or technical quality and price (Article 33, III and IV); Article 36, paragraph 1, I, indicates technical quality and price as the preferred criterion for these services. Auction is used for disposal of assets and adopts the highest bid, which does not suit an intellectual service. A contest selects technical, scientific or artistic work with a prize or remuneration for the winner and is not mandatory for all intellectual services."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un organismo pretende contratar un servicio técnico especializado de naturaleza predominantemente intelectual. En relación con la modalidad y el criterio de evaluación, la conducta adecuada es:",
+          "options": [
+            "No utilizar pregão y adoptar concorrência (licitación competitiva), con el criterio de mejor técnica o de técnica y precio adecuado al objeto",
+            "Utilizar pregão, por considerar que todo servicio intelectual posee estándares de rendimiento definibles objetivamente en el pliego",
+            "Utilizar concurso, que es la modalidad obligatoria para cualquier servicio intelectual, independientemente de que exista premio o remuneración",
+            "Utilizar leilão (subasta), adoptando el criterio de mayor puja, por ser la modalidad apropiada para servicios de naturaleza intelectual"
+          ],
+          "explanation": "El art. 29, párrafo único, excluye el pregão para servicios técnicos especializados de naturaleza predominantemente intelectual, cuyos estándares de rendimiento no pueden definirse objetivamente mediante especificaciones habituales del mercado. Para este objeto procede la concorrência, con criterio de evaluación por mejor técnica o por técnica y precio (art. 33, III y IV); el art. 36, § 1, I, indica técnica y precio como criterio preferente para estos servicios. La subasta sirve para la enajenación de bienes y adopta la mayor puja, lo que no se ajusta a un servicio intelectual. El concurso se destina a elegir un trabajo técnico, científico o artístico, con premio o remuneración para el ganador, y no es obligatorio para todo servicio intelectual."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar generalização sobre critérios de julgamento e eventual contratação direta conforme objeto; sem modificar fonte.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "ffe20ed5-384c-1166-55e9-13a351066aa3",
+      "source_hash": "bd1378ea5393c117db30f3a1dff52279",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "licitacoes_contratos",
+      "family": "licitacoes_contratos",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Sobre o agente de contratação na Lei 14.133/2021, é correto afirmar que ele:",
+        "options": [
+          "É a autoridade máxima do órgão, que acumula necessariamente a condução da sessão, o julgamento dos recursos e a adjudicação do objeto",
+          "É servidor ou empregado contratado por prazo determinado, escolhido pela autoridade para decidir sozinho sobre a homologação dos certames do órgão",
+          "É membro do órgão de assessoramento jurídico, que conduz a sessão e, ao mesmo tempo, aprova as minutas de edital e de contrato",
+          "É pessoa designada pela autoridade competente entre servidores efetivos ou empregados públicos dos quadros permanentes, para conduzir a licitação"
+        ],
+        "explanation": "O art. 8º, caput, define o agente de contratação como pessoa designada pela autoridade competente, entre servidores efetivos ou empregados públicos dos quadros permanentes, para tomar decisões, acompanhar o trâmite e conduzir a licitação até a homologação. A hipótese de vínculo temporário contraria a exigência de quadros permanentes. A de membro da assessoria jurídica mistura funções distintas: quem analisa minutas não é quem conduz o certame. E a de autoridade máxima acumulando todas as etapas não corresponde à figura legal, que é uma pessoa designada pela autoridade."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Regarding the procurement officer under Law 14,133/2021, which statement is correct?",
+          "options": [
+            "The officer is the highest authority of the agency, necessarily combining conduct of the session, adjudication of appeals and award of the contract object",
+            "The officer is a public servant or employee hired for a fixed term, chosen by the authority to decide alone on formal approval of the agency's procurements",
+            "The officer is a member of the legal advisory body who conducts the session and simultaneously approves draft tender notices and contracts",
+            "The officer is a person designated by the competent authority from among tenured civil servants or permanent public employees to conduct the procurement"
+          ],
+          "explanation": "The opening paragraph of Article 8 defines the procurement officer as a person designated by the competent authority from among tenured civil servants or permanent public employees to make decisions, monitor progress and conduct the procurement until formal approval. Temporary employment contradicts the permanent staff requirement. The legal adviser option mixes distinct functions: the person reviewing drafts is not the one conducting the procurement. The highest authority accumulating all stages does not correspond to the statutory role, which is a person designated by the authority."
+        },
+        {
+          "locale": "es",
+          "prompt": "Sobre el agente de contratación en la Ley 14.133/2021, es correcto afirmar que:",
+          "options": [
+            "Es la máxima autoridad del organismo, que acumula necesariamente la conducción de la sesión, la resolución de los recursos y la adjudicación del objeto",
+            "Es un servidor o empleado contratado por un plazo determinado, elegido por la autoridad para decidir por sí solo sobre la homologación de las licitaciones del organismo",
+            "Es miembro del órgano de asesoramiento jurídico, que conduce la sesión y al mismo tiempo aprueba los borradores del pliego y del contrato",
+            "Es una persona designada por la autoridad competente entre servidores de carrera o empleados públicos de las plantillas permanentes, para conducir la licitación"
+          ],
+          "explanation": "El encabezamiento del art. 8 define al agente de contratación como una persona designada por la autoridad competente, entre servidores de carrera o empleados públicos de las plantillas permanentes, para tomar decisiones, acompañar la tramitación y conducir la licitación hasta la homologación. El supuesto de vínculo temporal contradice la exigencia de plantilla permanente. El de miembro de la asesoría jurídica mezcla funciones distintas: quien analiza los borradores no es quien conduce la licitación. Y el de la máxima autoridad acumulando todas las etapas no corresponde a la figura legal, que es una persona designada por la autoridad."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    }
+  ]
+}
