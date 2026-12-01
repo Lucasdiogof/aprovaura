@@ -1,0 +1,1455 @@
+{
+  "batch_id": "chatgpt-afo-014",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Brazilian legal references preserved as source content; no legal currency audit performed. Numeric checks; pending independent linguistic review. No database writes.",
+  "count": 30,
+  "translations_count": 60,
+  "families": {
+    "excesso_arrecadacao": 30
+  },
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "37723a3b-7482-0e1c-72af-6bec5d9a9ce8",
+      "source_hash": "c2a1e0e3960839bc47731d355e662ef4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 500, realizado 580; fev.: previsto 250, realizado 350; mar.: previsto 350, realizado 380; abr.: previsto 500, realizado 560. No exercício foram abertos R$ 130 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 140 mil",
+          "R$ 10 mil",
+          "R$ 50 mil",
+          "R$ 400 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 1870 − 1600 = 270; deduzidos os extraordinários (130): 140. O valor correto é R$ 140 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 400 mil resulta de quem somou os créditos extraordinários em vez de deduzi-los; R$ 50 mil resulta de quem acumulou só os dois primeiros meses do exercício; R$ 10 mil resulta de quem deduziu os créditos extraordinários em duplicidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 500, collected 580; Feb: projected 250, collected 350; Mar: projected 350, collected 380; Apr: projected 500, collected 560. During the fiscal year, extraordinary appropriations of R$ 130 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 140 thousand",
+            "R$ 10 thousand",
+            "R$ 50 thousand",
+            "R$ 400 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 1870 − 1600 = 270; deducting extraordinary appropriations (130): 140. The correct value is R$ 140 thousand. The other values result from common reasoning errors: R$ 400 thousand comes from someone who added extraordinary appropriations instead of deducting them; R$ 50 thousand comes from someone who accumulated only the first two months of the fiscal year; R$ 10 thousand comes from someone who deducted extraordinary appropriations twice. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 500, recaudado 580; feb: previsto 250, recaudado 350; mar: previsto 350, recaudado 380; abr: previsto 500, recaudado 560. Durante el ejercicio se abrieron créditos extraordinarios por R$ 130 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 140 mil",
+            "R$ 10 mil",
+            "R$ 50 mil",
+            "R$ 400 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 1870 − 1600 = 270; deducidos los créditos extraordinarios (130): 140. El valor correcto es R$ 140 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 400 mil resulta de quien sumó los créditos extraordinarios en lugar de deducirlos; R$ 50 mil resulta de quien acumuló solo los dos primeros meses del ejercicio; R$ 10 mil resulta de quien dedujo dos veces los créditos extraordinarios. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "41adbd2b-0c13-e58a-cdf9-9b190a14eadb",
+      "source_hash": "b8587fcee8aa88a4008a6a599ba48b04",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 400, realizado 430; fev.: previsto 200, realizado 190; mar.: previsto 450, realizado 440; abr.: previsto 100, realizado 180; mai.: previsto 450, realizado 500. No exercício foram abertos R$ 80 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 40 mil",
+          "R$ 60 mil",
+          "R$ 0 mil",
+          "R$ 12 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 1740 − 1600 = 140; deduzidos os extraordinários (80): 60. O valor correto é R$ 60 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 12 mil resulta de quem dividiu o excesso líquido pelo número de meses; R$ 0 mil resulta de quem considerou só o mês de maior excesso, sem acumular os demais; R$ 40 mil resulta de quem acumulou só os três últimos meses do exercício. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 400, collected 430; Feb: projected 200, collected 190; Mar: projected 450, collected 440; Apr: projected 100, collected 180; May: projected 450, collected 500. During the fiscal year, extraordinary appropriations of R$ 80 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 40 thousand",
+            "R$ 60 thousand",
+            "R$ 0 thousand",
+            "R$ 12 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 1740 − 1600 = 140; deducting extraordinary appropriations (80): 60. The correct value is R$ 60 thousand. The other values result from common reasoning errors: R$ 12 thousand comes from someone who divided the net excess by the number of months; R$ 0 thousand comes from someone who considered only the month with the largest excess, without accumulating the others; R$ 40 thousand comes from someone who accumulated only the last three months of the fiscal year. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 400, recaudado 430; feb: previsto 200, recaudado 190; mar: previsto 450, recaudado 440; abr: previsto 100, recaudado 180; may: previsto 450, recaudado 500. Durante el ejercicio se abrieron créditos extraordinarios por R$ 80 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 40 mil",
+            "R$ 60 mil",
+            "R$ 0 mil",
+            "R$ 12 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 1740 − 1600 = 140; deducidos los créditos extraordinarios (80): 60. El valor correcto es R$ 60 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 12 mil resulta de quien dividió el exceso neto entre el número de meses; R$ 0 mil resulta de quien consideró solo el mes de mayor exceso, sin acumular los demás; R$ 40 mil resulta de quien acumuló solo los tres últimos meses del ejercicio. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "4610e95a-0694-1672-c8a4-9ba1c0d5b5fb",
+      "source_hash": "5101182cdf58ccc858bfd3811af8bcff",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 450, realizado 550; fev.: previsto 450, realizado 530; mar.: previsto 200, realizado 290; abr.: previsto 200, realizado 230; mai.: previsto 250, realizado 280; jun.: previsto 500, realizado 530. No exercício foram abertos R$ 140 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 2.270 mil",
+          "R$ 220 mil",
+          "R$ 500 mil",
+          "R$ 360 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 2410 − 2050 = 360; deduzidos os extraordinários (140): 220. O valor correto é R$ 220 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 500 mil resulta de quem somou os créditos extraordinários em vez de deduzi-los; R$ 360 mil resulta de quem não deduziu os créditos extraordinários abertos no exercício; R$ 2.270 mil resulta de quem deduziu os extraordinários da arrecadação total, não do excesso. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 450, collected 550; Feb: projected 450, collected 530; Mar: projected 200, collected 290; Apr: projected 200, collected 230; May: projected 250, collected 280; Jun: projected 500, collected 530. During the fiscal year, extraordinary appropriations of R$ 140 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 2,270 thousand",
+            "R$ 220 thousand",
+            "R$ 500 thousand",
+            "R$ 360 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 2410 − 2050 = 360; deducting extraordinary appropriations (140): 220. The correct value is R$ 220 thousand. The other values result from common reasoning errors: R$ 500 thousand comes from someone who added extraordinary appropriations instead of deducting them; R$ 360 thousand comes from someone who did not deduct extraordinary appropriations opened during the fiscal year; R$ 2,270 thousand comes from someone who deducted extraordinary appropriations from total revenue collected rather than from the excess. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 450, recaudado 550; feb: previsto 450, recaudado 530; mar: previsto 200, recaudado 290; abr: previsto 200, recaudado 230; may: previsto 250, recaudado 280; jun: previsto 500, recaudado 530. Durante el ejercicio se abrieron créditos extraordinarios por R$ 140 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 2.270 mil",
+            "R$ 220 mil",
+            "R$ 500 mil",
+            "R$ 360 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 2410 − 2050 = 360; deducidos los créditos extraordinarios (140): 220. El valor correcto es R$ 220 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 500 mil resulta de quien sumó los créditos extraordinarios en lugar de deducirlos; R$ 360 mil resulta de quien no dedujo los créditos extraordinarios abiertos durante el ejercicio; R$ 2.270 mil resulta de quien dedujo los créditos extraordinarios de la recaudación total, no del exceso. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "4c833c80-6691-65d4-c071-c45f51083d69",
+      "source_hash": "2f2d08b8589afc224e37e6ccec7421b1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 150, realizado 200; fev.: previsto 250, realizado 390; mar.: previsto 450, realizado 600; abr.: previsto 450, realizado 420; mai.: previsto 450, realizado 550; jun.: previsto 300, realizado 430. No exercício foram abertos R$ 80 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 460 mil",
+          "R$ 120 mil",
+          "R$ 110 mil",
+          "R$ 76,67 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 2590 − 2050 = 540; deduzidos os extraordinários (80): 460. O valor correto é R$ 460 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 110 mil resulta de quem acumulou só os dois primeiros meses do exercício; R$ 76,67 mil resulta de quem dividiu o excesso líquido pelo número de meses; R$ 120 mil resulta de quem acumulou só os três últimos meses do exercício. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 150, collected 200; Feb: projected 250, collected 390; Mar: projected 450, collected 600; Apr: projected 450, collected 420; May: projected 450, collected 550; Jun: projected 300, collected 430. During the fiscal year, extraordinary appropriations of R$ 80 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 460 thousand",
+            "R$ 120 thousand",
+            "R$ 110 thousand",
+            "R$ 76.67 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 2590 − 2050 = 540; deducting extraordinary appropriations (80): 460. The correct value is R$ 460 thousand. The other values result from common reasoning errors: R$ 110 thousand comes from someone who accumulated only the first two months of the fiscal year; R$ 76.67 thousand comes from someone who divided the net excess by the number of months; R$ 120 thousand comes from someone who accumulated only the last three months of the fiscal year. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 150, recaudado 200; feb: previsto 250, recaudado 390; mar: previsto 450, recaudado 600; abr: previsto 450, recaudado 420; may: previsto 450, recaudado 550; jun: previsto 300, recaudado 430. Durante el ejercicio se abrieron créditos extraordinarios por R$ 80 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 460 mil",
+            "R$ 120 mil",
+            "R$ 110 mil",
+            "R$ 76,67 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 2590 − 2050 = 540; deducidos los créditos extraordinarios (80): 460. El valor correcto es R$ 460 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 110 mil resulta de quien acumuló solo los dos primeros meses del ejercicio; R$ 76,67 mil resulta de quien dividió el exceso neto entre el número de meses; R$ 120 mil resulta de quien acumuló solo los tres últimos meses del ejercicio. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "527caf02-8ea6-a176-cae8-ef14536cede1",
+      "source_hash": "c1b2c007aee639c5b5785081a012e357",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 450, realizado 520; fev.: previsto 300, realizado 420; mar.: previsto 500, realizado 610; abr.: previsto 150, realizado 260. No exercício foram abertos R$ 90 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 500 mil",
+          "R$ 320 mil",
+          "R$ 410 mil",
+          "R$ 1.720 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 1810 − 1400 = 410; deduzidos os extraordinários (90): 320. O valor correto é R$ 320 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 1.720 mil resulta de quem deduziu os extraordinários da arrecadação total, não do excesso; R$ 500 mil resulta de quem somou os créditos extraordinários em vez de deduzi-los; R$ 410 mil resulta de quem não deduziu os créditos extraordinários abertos no exercício. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 450, collected 520; Feb: projected 300, collected 420; Mar: projected 500, collected 610; Apr: projected 150, collected 260. During the fiscal year, extraordinary appropriations of R$ 90 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 500 thousand",
+            "R$ 320 thousand",
+            "R$ 410 thousand",
+            "R$ 1,720 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 1810 − 1400 = 410; deducting extraordinary appropriations (90): 320. The correct value is R$ 320 thousand. The other values result from common reasoning errors: R$ 1,720 thousand comes from someone who deducted extraordinary appropriations from total revenue collected rather than from the excess; R$ 500 thousand comes from someone who added extraordinary appropriations instead of deducting them; R$ 410 thousand comes from someone who did not deduct extraordinary appropriations opened during the fiscal year. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 450, recaudado 520; feb: previsto 300, recaudado 420; mar: previsto 500, recaudado 610; abr: previsto 150, recaudado 260. Durante el ejercicio se abrieron créditos extraordinarios por R$ 90 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 500 mil",
+            "R$ 320 mil",
+            "R$ 410 mil",
+            "R$ 1.720 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 1810 − 1400 = 410; deducidos los créditos extraordinarios (90): 320. El valor correcto es R$ 320 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 1.720 mil resulta de quien dedujo los créditos extraordinarios de la recaudación total, no del exceso; R$ 500 mil resulta de quien sumó los créditos extraordinarios en lugar de deducirlos; R$ 410 mil resulta de quien no dedujo los créditos extraordinarios abiertos durante el ejercicio. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "536e462c-68aa-2d13-6f3c-ca239f18d326",
+      "source_hash": "4786770065d4b650352e2c8019dee8d9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 250, realizado 340; fev.: previsto 400, realizado 400; mar.: previsto 400, realizado 400; abr.: previsto 100, realizado 140; mai.: previsto 100, realizado 150; jun.: previsto 450, realizado 600. No exercício foram abertos R$ 10 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 320 mil",
+          "R$ 230 mil",
+          "R$ 330 mil",
+          "R$ 340 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 2030 − 1700 = 330; deduzidos os extraordinários (10): 320. O valor correto é R$ 320 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 230 mil resulta de quem acumulou só os três últimos meses do exercício; R$ 340 mil resulta de quem somou os créditos extraordinários em vez de deduzi-los; R$ 330 mil resulta de quem não deduziu os créditos extraordinários abertos no exercício. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 250, collected 340; Feb: projected 400, collected 400; Mar: projected 400, collected 400; Apr: projected 100, collected 140; May: projected 100, collected 150; Jun: projected 450, collected 600. During the fiscal year, extraordinary appropriations of R$ 10 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 320 thousand",
+            "R$ 230 thousand",
+            "R$ 330 thousand",
+            "R$ 340 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 2030 − 1700 = 330; deducting extraordinary appropriations (10): 320. The correct value is R$ 320 thousand. The other values result from common reasoning errors: R$ 230 thousand comes from someone who accumulated only the last three months of the fiscal year; R$ 340 thousand comes from someone who added extraordinary appropriations instead of deducting them; R$ 330 thousand comes from someone who did not deduct extraordinary appropriations opened during the fiscal year. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 250, recaudado 340; feb: previsto 400, recaudado 400; mar: previsto 400, recaudado 400; abr: previsto 100, recaudado 140; may: previsto 100, recaudado 150; jun: previsto 450, recaudado 600. Durante el ejercicio se abrieron créditos extraordinarios por R$ 10 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 320 mil",
+            "R$ 230 mil",
+            "R$ 330 mil",
+            "R$ 340 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 2030 − 1700 = 330; deducidos los créditos extraordinarios (10): 320. El valor correcto es R$ 320 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 230 mil resulta de quien acumuló solo los tres últimos meses del ejercicio; R$ 340 mil resulta de quien sumó los créditos extraordinarios en lugar de deducirlos; R$ 330 mil resulta de quien no dedujo los créditos extraordinarios abiertos durante el ejercicio. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "5cd070c7-72cb-72f5-6465-75a90a3c66e7",
+      "source_hash": "e1e81acbbec615d18ef2388cf4c50605",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 450, realizado 550; fev.: previsto 100, realizado 220; mar.: previsto 300, realizado 400. No exercício foram abertos R$ 70 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 50 mil",
+          "R$ 36,67 mil",
+          "R$ 150 mil",
+          "R$ 250 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 1170 − 850 = 320; deduzidos os extraordinários (70): 250. O valor correto é R$ 250 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 150 mil resulta de quem acumulou só os dois primeiros meses do exercício; R$ 36,67 mil resulta de quem tomou a média mensal dos desvios, e não o acumulado do exercício; R$ 50 mil resulta de quem considerou só o mês de maior excesso, sem acumular os demais. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 450, collected 550; Feb: projected 100, collected 220; Mar: projected 300, collected 400. During the fiscal year, extraordinary appropriations of R$ 70 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 50 thousand",
+            "R$ 36.67 thousand",
+            "R$ 150 thousand",
+            "R$ 250 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 1170 − 850 = 320; deducting extraordinary appropriations (70): 250. The correct value is R$ 250 thousand. The other values result from common reasoning errors: R$ 150 thousand comes from someone who accumulated only the first two months of the fiscal year; R$ 36.67 thousand comes from someone who used the monthly average of deviations rather than the accumulated fiscal-year amount; R$ 50 thousand comes from someone who considered only the month with the largest excess, without accumulating the others. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 450, recaudado 550; feb: previsto 100, recaudado 220; mar: previsto 300, recaudado 400. Durante el ejercicio se abrieron créditos extraordinarios por R$ 70 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 50 mil",
+            "R$ 36,67 mil",
+            "R$ 150 mil",
+            "R$ 250 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 1170 − 850 = 320; deducidos los créditos extraordinarios (70): 250. El valor correcto es R$ 250 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 150 mil resulta de quien acumuló solo los dos primeros meses del ejercicio; R$ 36,67 mil resulta de quien tomó la media mensual de las desviaciones y no el acumulado del ejercicio; R$ 50 mil resulta de quien consideró solo el mes de mayor exceso, sin acumular los demás. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "60ab6cca-8721-a949-460b-a719714082ae",
+      "source_hash": "1f84b509a0c10a0d309739de930c18e0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 200, realizado 330; fev.: previsto 500, realizado 620; mar.: previsto 250, realizado 390; abr.: previsto 200, realizado 220; mai.: previsto 200, realizado 280. No exercício foram abertos R$ 110 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 490 mil",
+          "R$ 140 mil",
+          "R$ 380 mil",
+          "R$ 1.730 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 1840 − 1350 = 490; deduzidos os extraordinários (110): 380. O valor correto é R$ 380 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 1.730 mil resulta de quem deduziu os extraordinários da arrecadação total, não do excesso; R$ 490 mil resulta de quem não deduziu os créditos extraordinários abertos no exercício; R$ 140 mil resulta de quem acumulou só os dois primeiros meses do exercício. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 200, collected 330; Feb: projected 500, collected 620; Mar: projected 250, collected 390; Apr: projected 200, collected 220; May: projected 200, collected 280. During the fiscal year, extraordinary appropriations of R$ 110 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 490 thousand",
+            "R$ 140 thousand",
+            "R$ 380 thousand",
+            "R$ 1,730 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 1840 − 1350 = 490; deducting extraordinary appropriations (110): 380. The correct value is R$ 380 thousand. The other values result from common reasoning errors: R$ 1,730 thousand comes from someone who deducted extraordinary appropriations from total revenue collected rather than from the excess; R$ 490 thousand comes from someone who did not deduct extraordinary appropriations opened during the fiscal year; R$ 140 thousand comes from someone who accumulated only the first two months of the fiscal year. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 200, recaudado 330; feb: previsto 500, recaudado 620; mar: previsto 250, recaudado 390; abr: previsto 200, recaudado 220; may: previsto 200, recaudado 280. Durante el ejercicio se abrieron créditos extraordinarios por R$ 110 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 490 mil",
+            "R$ 140 mil",
+            "R$ 380 mil",
+            "R$ 1.730 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 1840 − 1350 = 490; deducidos los créditos extraordinarios (110): 380. El valor correcto es R$ 380 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 1.730 mil resulta de quien dedujo los créditos extraordinarios de la recaudación total, no del exceso; R$ 490 mil resulta de quien no dedujo los créditos extraordinarios abiertos durante el ejercicio; R$ 140 mil resulta de quien acumuló solo los dos primeros meses del ejercicio. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "62e7a7dd-b9cb-b12a-7cfd-9768b757e288",
+      "source_hash": "daa767f389554761a655dad2ee2088ef",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 350, realizado 400; fev.: previsto 400, realizado 440; mar.: previsto 450, realizado 520; abr.: previsto 350, realizado 470; mai.: previsto 300, realizado 450; jun.: previsto 450, realizado 440. No exercício foram abertos R$ 60 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 90 mil",
+          "R$ 60 mil",
+          "R$ 360 mil",
+          "R$ 200 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 2720 − 2300 = 420; deduzidos os extraordinários (60): 360. O valor correto é R$ 360 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 90 mil resulta de quem considerou só o mês de maior excesso, sem acumular os demais; R$ 200 mil resulta de quem acumulou só os três últimos meses do exercício; R$ 60 mil resulta de quem dividiu o excesso líquido pelo número de meses. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 350, collected 400; Feb: projected 400, collected 440; Mar: projected 450, collected 520; Apr: projected 350, collected 470; May: projected 300, collected 450; Jun: projected 450, collected 440. During the fiscal year, extraordinary appropriations of R$ 60 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 90 thousand",
+            "R$ 60 thousand",
+            "R$ 360 thousand",
+            "R$ 200 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 2720 − 2300 = 420; deducting extraordinary appropriations (60): 360. The correct value is R$ 360 thousand. The other values result from common reasoning errors: R$ 90 thousand comes from someone who considered only the month with the largest excess, without accumulating the others; R$ 200 thousand comes from someone who accumulated only the last three months of the fiscal year; R$ 60 thousand comes from someone who divided the net excess by the number of months. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 350, recaudado 400; feb: previsto 400, recaudado 440; mar: previsto 450, recaudado 520; abr: previsto 350, recaudado 470; may: previsto 300, recaudado 450; jun: previsto 450, recaudado 440. Durante el ejercicio se abrieron créditos extraordinarios por R$ 60 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 90 mil",
+            "R$ 60 mil",
+            "R$ 360 mil",
+            "R$ 200 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 2720 − 2300 = 420; deducidos los créditos extraordinarios (60): 360. El valor correcto es R$ 360 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 90 mil resulta de quien consideró solo el mes de mayor exceso, sin acumular los demás; R$ 200 mil resulta de quien acumuló solo los tres últimos meses del ejercicio; R$ 60 mil resulta de quien dividió el exceso neto entre el número de meses. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "654c4bbd-0282-e622-315f-31e71003df31",
+      "source_hash": "f37de912a8651eb087a0778b1938b630",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 150, realizado 160; fev.: previsto 150, realizado 290; mar.: previsto 500, realizado 540; abr.: previsto 300, realizado 300; mai.: previsto 500, realizado 520. No exercício foram abertos R$ 20 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 22 mil",
+          "R$ 170 mil",
+          "R$ 190 mil",
+          "R$ 130 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 1810 − 1600 = 210; deduzidos os extraordinários (20): 190. O valor correto é R$ 190 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 22 mil resulta de quem tomou a média mensal dos desvios, e não o acumulado do exercício; R$ 130 mil resulta de quem acumulou só os dois primeiros meses do exercício; R$ 170 mil resulta de quem deduziu os créditos extraordinários em duplicidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 150, collected 160; Feb: projected 150, collected 290; Mar: projected 500, collected 540; Apr: projected 300, collected 300; May: projected 500, collected 520. During the fiscal year, extraordinary appropriations of R$ 20 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 22 thousand",
+            "R$ 170 thousand",
+            "R$ 190 thousand",
+            "R$ 130 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 1810 − 1600 = 210; deducting extraordinary appropriations (20): 190. The correct value is R$ 190 thousand. The other values result from common reasoning errors: R$ 22 thousand comes from someone who used the monthly average of deviations rather than the accumulated fiscal-year amount; R$ 130 thousand comes from someone who accumulated only the first two months of the fiscal year; R$ 170 thousand comes from someone who deducted extraordinary appropriations twice. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 150, recaudado 160; feb: previsto 150, recaudado 290; mar: previsto 500, recaudado 540; abr: previsto 300, recaudado 300; may: previsto 500, recaudado 520. Durante el ejercicio se abrieron créditos extraordinarios por R$ 20 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 22 mil",
+            "R$ 170 mil",
+            "R$ 190 mil",
+            "R$ 130 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 1810 − 1600 = 210; deducidos los créditos extraordinarios (20): 190. El valor correcto es R$ 190 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 22 mil resulta de quien tomó la media mensual de las desviaciones y no el acumulado del ejercicio; R$ 130 mil resulta de quien acumuló solo los dos primeros meses del ejercicio; R$ 170 mil resulta de quien dedujo dos veces los créditos extraordinarios. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "6c348b5d-5a15-fcdd-0a24-8cdc88dc3a2a",
+      "source_hash": "9f3d0abdc035c0b14df71f2c63665504",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 250, realizado 400; fev.: previsto 500, realizado 530; mar.: previsto 200, realizado 190; abr.: previsto 350, realizado 340; mai.: previsto 350, realizado 490. No exercício foram abertos R$ 50 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 1.900 mil",
+          "R$ 350 mil",
+          "R$ 200 mil",
+          "R$ 250 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 1950 − 1650 = 300; deduzidos os extraordinários (50): 250. O valor correto é R$ 250 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 350 mil resulta de quem somou os créditos extraordinários em vez de deduzi-los; R$ 1.900 mil resulta de quem deduziu os extraordinários da arrecadação total, não do excesso; R$ 200 mil resulta de quem deduziu os créditos extraordinários em duplicidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 250, collected 400; Feb: projected 500, collected 530; Mar: projected 200, collected 190; Apr: projected 350, collected 340; May: projected 350, collected 490. During the fiscal year, extraordinary appropriations of R$ 50 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 1,900 thousand",
+            "R$ 350 thousand",
+            "R$ 200 thousand",
+            "R$ 250 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 1950 − 1650 = 300; deducting extraordinary appropriations (50): 250. The correct value is R$ 250 thousand. The other values result from common reasoning errors: R$ 350 thousand comes from someone who added extraordinary appropriations instead of deducting them; R$ 1,900 thousand comes from someone who deducted extraordinary appropriations from total revenue collected rather than from the excess; R$ 200 thousand comes from someone who deducted extraordinary appropriations twice. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 250, recaudado 400; feb: previsto 500, recaudado 530; mar: previsto 200, recaudado 190; abr: previsto 350, recaudado 340; may: previsto 350, recaudado 490. Durante el ejercicio se abrieron créditos extraordinarios por R$ 50 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 1.900 mil",
+            "R$ 350 mil",
+            "R$ 200 mil",
+            "R$ 250 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 1950 − 1650 = 300; deducidos los créditos extraordinarios (50): 250. El valor correcto es R$ 250 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 350 mil resulta de quien sumó los créditos extraordinarios en lugar de deducirlos; R$ 1.900 mil resulta de quien dedujo los créditos extraordinarios de la recaudación total, no del exceso; R$ 200 mil resulta de quien dedujo dos veces los créditos extraordinarios. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "70ee4de9-c51f-e0b1-0362-c24fcfeca120",
+      "source_hash": "f228bed1b99a5de2b49ed259d80c68de",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 350, realizado 490; fev.: previsto 450, realizado 580; mar.: previsto 250, realizado 350; abr.: previsto 150, realizado 180. No exercício foram abertos R$ 110 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 290 mil",
+          "R$ 1.490 mil",
+          "R$ 400 mil",
+          "R$ 510 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 1600 − 1200 = 400; deduzidos os extraordinários (110): 290. O valor correto é R$ 290 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 510 mil resulta de quem somou os créditos extraordinários em vez de deduzi-los; R$ 400 mil resulta de quem não deduziu os créditos extraordinários abertos no exercício; R$ 1.490 mil resulta de quem deduziu os extraordinários da arrecadação total, não do excesso. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 350, collected 490; Feb: projected 450, collected 580; Mar: projected 250, collected 350; Apr: projected 150, collected 180. During the fiscal year, extraordinary appropriations of R$ 110 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 290 thousand",
+            "R$ 1,490 thousand",
+            "R$ 400 thousand",
+            "R$ 510 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 1600 − 1200 = 400; deducting extraordinary appropriations (110): 290. The correct value is R$ 290 thousand. The other values result from common reasoning errors: R$ 510 thousand comes from someone who added extraordinary appropriations instead of deducting them; R$ 400 thousand comes from someone who did not deduct extraordinary appropriations opened during the fiscal year; R$ 1,490 thousand comes from someone who deducted extraordinary appropriations from total revenue collected rather than from the excess. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 350, recaudado 490; feb: previsto 450, recaudado 580; mar: previsto 250, recaudado 350; abr: previsto 150, recaudado 180. Durante el ejercicio se abrieron créditos extraordinarios por R$ 110 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 290 mil",
+            "R$ 1.490 mil",
+            "R$ 400 mil",
+            "R$ 510 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 1600 − 1200 = 400; deducidos los créditos extraordinarios (110): 290. El valor correcto es R$ 290 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 510 mil resulta de quien sumó los créditos extraordinarios en lugar de deducirlos; R$ 400 mil resulta de quien no dedujo los créditos extraordinarios abiertos durante el ejercicio; R$ 1.490 mil resulta de quien dedujo los créditos extraordinarios de la recaudación total, no del exceso. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "75814335-bf43-24f1-6555-f573966b3812",
+      "source_hash": "a00083764d0df7707264f6982921ef8f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 450, realizado 500; fev.: previsto 100, realizado 230; mar.: previsto 250, realizado 290. No exercício foram abertos R$ 110 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 110 mil",
+          "R$ 20 mil",
+          "R$ 36,67 mil",
+          "R$ 70 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 1020 − 800 = 220; deduzidos os extraordinários (110): 110. O valor correto é R$ 110 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 36,67 mil resulta de quem dividiu o excesso líquido pelo número de meses; R$ 20 mil resulta de quem considerou só o mês de maior excesso, sem acumular os demais; R$ 70 mil resulta de quem acumulou só os dois primeiros meses do exercício. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 450, collected 500; Feb: projected 100, collected 230; Mar: projected 250, collected 290. During the fiscal year, extraordinary appropriations of R$ 110 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 110 thousand",
+            "R$ 20 thousand",
+            "R$ 36.67 thousand",
+            "R$ 70 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 1020 − 800 = 220; deducting extraordinary appropriations (110): 110. The correct value is R$ 110 thousand. The other values result from common reasoning errors: R$ 36.67 thousand comes from someone who divided the net excess by the number of months; R$ 20 thousand comes from someone who considered only the month with the largest excess, without accumulating the others; R$ 70 thousand comes from someone who accumulated only the first two months of the fiscal year. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 450, recaudado 500; feb: previsto 100, recaudado 230; mar: previsto 250, recaudado 290. Durante el ejercicio se abrieron créditos extraordinarios por R$ 110 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 110 mil",
+            "R$ 20 mil",
+            "R$ 36,67 mil",
+            "R$ 70 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 1020 − 800 = 220; deducidos los créditos extraordinarios (110): 110. El valor correcto es R$ 110 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 36,67 mil resulta de quien dividió el exceso neto entre el número de meses; R$ 20 mil resulta de quien consideró solo el mes de mayor exceso, sin acumular los demás; R$ 70 mil resulta de quien acumuló solo los dos primeros meses del ejercicio. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "76be944b-9232-76b1-0f4e-bb1f9607f6fd",
+      "source_hash": "18eb66bfb8416f4703778246c078ad21",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 100, realizado 250; fev.: previsto 500, realizado 580; mar.: previsto 500, realizado 490; abr.: previsto 150, realizado 280. No exercício foram abertos R$ 70 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 60 mil",
+          "R$ 280 mil",
+          "R$ 1.530 mil",
+          "R$ 80 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 1600 − 1250 = 350; deduzidos os extraordinários (70): 280. O valor correto é R$ 280 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 80 mil resulta de quem considerou só o mês de maior excesso, sem acumular os demais; R$ 60 mil resulta de quem considerou só o último mês, sem acumular o exercício; R$ 1.530 mil resulta de quem deduziu os extraordinários da arrecadação total, não do excesso. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 100, collected 250; Feb: projected 500, collected 580; Mar: projected 500, collected 490; Apr: projected 150, collected 280. During the fiscal year, extraordinary appropriations of R$ 70 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 60 thousand",
+            "R$ 280 thousand",
+            "R$ 1,530 thousand",
+            "R$ 80 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 1600 − 1250 = 350; deducting extraordinary appropriations (70): 280. The correct value is R$ 280 thousand. The other values result from common reasoning errors: R$ 80 thousand comes from someone who considered only the month with the largest excess, without accumulating the others; R$ 60 thousand comes from someone who considered only the last month, without accumulating the fiscal year; R$ 1,530 thousand comes from someone who deducted extraordinary appropriations from total revenue collected rather than from the excess. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 100, recaudado 250; feb: previsto 500, recaudado 580; mar: previsto 500, recaudado 490; abr: previsto 150, recaudado 280. Durante el ejercicio se abrieron créditos extraordinarios por R$ 70 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 60 mil",
+            "R$ 280 mil",
+            "R$ 1.530 mil",
+            "R$ 80 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 1600 − 1250 = 350; deducidos los créditos extraordinarios (70): 280. El valor correcto es R$ 280 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 80 mil resulta de quien consideró solo el mes de mayor exceso, sin acumular los demás; R$ 60 mil resulta de quien consideró solo el último mes, sin acumular el ejercicio; R$ 1.530 mil resulta de quien dedujo los créditos extraordinarios de la recaudación total, no del exceso. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "78d6deda-17db-ff10-001e-03f612f0c016",
+      "source_hash": "19af2040ba3229e1377bee94a63ef72d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 500, realizado 540; fev.: previsto 200, realizado 210; mar.: previsto 300, realizado 390; abr.: previsto 450, realizado 520; mai.: previsto 250, realizado 340; jun.: previsto 100, realizado 250. No exercício foram abertos R$ 40 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 2.210 mil",
+          "R$ 410 mil",
+          "R$ 110 mil",
+          "R$ 68,33 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 2250 − 1800 = 450; deduzidos os extraordinários (40): 410. O valor correto é R$ 410 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 2.210 mil resulta de quem deduziu os extraordinários da arrecadação total, não do excesso; R$ 110 mil resulta de quem considerou só o mês de maior excesso, sem acumular os demais; R$ 68,33 mil resulta de quem dividiu o excesso líquido pelo número de meses. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 500, collected 540; Feb: projected 200, collected 210; Mar: projected 300, collected 390; Apr: projected 450, collected 520; May: projected 250, collected 340; Jun: projected 100, collected 250. During the fiscal year, extraordinary appropriations of R$ 40 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 2,210 thousand",
+            "R$ 410 thousand",
+            "R$ 110 thousand",
+            "R$ 68.33 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 2250 − 1800 = 450; deducting extraordinary appropriations (40): 410. The correct value is R$ 410 thousand. The other values result from common reasoning errors: R$ 2,210 thousand comes from someone who deducted extraordinary appropriations from total revenue collected rather than from the excess; R$ 110 thousand comes from someone who considered only the month with the largest excess, without accumulating the others; R$ 68.33 thousand comes from someone who divided the net excess by the number of months. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 500, recaudado 540; feb: previsto 200, recaudado 210; mar: previsto 300, recaudado 390; abr: previsto 450, recaudado 520; may: previsto 250, recaudado 340; jun: previsto 100, recaudado 250. Durante el ejercicio se abrieron créditos extraordinarios por R$ 40 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 2.210 mil",
+            "R$ 410 mil",
+            "R$ 110 mil",
+            "R$ 68,33 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 2250 − 1800 = 450; deducidos los créditos extraordinarios (40): 410. El valor correcto es R$ 410 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 2.210 mil resulta de quien dedujo los créditos extraordinarios de la recaudación total, no del exceso; R$ 110 mil resulta de quien consideró solo el mes de mayor exceso, sin acumular los demás; R$ 68,33 mil resulta de quien dividió el exceso neto entre el número de meses. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "892e0640-573c-f50a-b502-1dbd1a29363e",
+      "source_hash": "f05ed788d0f3ee8b525e8573f8d808bb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 500, realizado 570; fev.: previsto 500, realizado 550; mar.: previsto 500, realizado 580; abr.: previsto 200, realizado 340; mai.: previsto 450, realizado 460. No exercício foram abertos R$ 110 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 460 mil",
+          "R$ 350 mil",
+          "R$ 240 mil",
+          "R$ 2.390 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 2500 − 2150 = 350; deduzidos os extraordinários (110): 240. O valor correto é R$ 240 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 460 mil resulta de quem somou os créditos extraordinários em vez de deduzi-los; R$ 350 mil resulta de quem não deduziu os créditos extraordinários abertos no exercício; R$ 2.390 mil resulta de quem deduziu os extraordinários da arrecadação total, não do excesso. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 500, collected 570; Feb: projected 500, collected 550; Mar: projected 500, collected 580; Apr: projected 200, collected 340; May: projected 450, collected 460. During the fiscal year, extraordinary appropriations of R$ 110 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 460 thousand",
+            "R$ 350 thousand",
+            "R$ 240 thousand",
+            "R$ 2,390 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 2500 − 2150 = 350; deducting extraordinary appropriations (110): 240. The correct value is R$ 240 thousand. The other values result from common reasoning errors: R$ 460 thousand comes from someone who added extraordinary appropriations instead of deducting them; R$ 350 thousand comes from someone who did not deduct extraordinary appropriations opened during the fiscal year; R$ 2,390 thousand comes from someone who deducted extraordinary appropriations from total revenue collected rather than from the excess. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 500, recaudado 570; feb: previsto 500, recaudado 550; mar: previsto 500, recaudado 580; abr: previsto 200, recaudado 340; may: previsto 450, recaudado 460. Durante el ejercicio se abrieron créditos extraordinarios por R$ 110 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 460 mil",
+            "R$ 350 mil",
+            "R$ 240 mil",
+            "R$ 2.390 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 2500 − 2150 = 350; deducidos los créditos extraordinarios (110): 240. El valor correcto es R$ 240 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 460 mil resulta de quien sumó los créditos extraordinarios en lugar de deducirlos; R$ 350 mil resulta de quien no dedujo los créditos extraordinarios abiertos durante el ejercicio; R$ 2.390 mil resulta de quien dedujo los créditos extraordinarios de la recaudación total, no del exceso. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "8bf83860-195c-aaa2-de53-16db6deed48f",
+      "source_hash": "2a6d696db30e65300b2759bbea983fac",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 300, realizado 330; fev.: previsto 300, realizado 320; mar.: previsto 200, realizado 220. No exercício foram abertos R$ 30 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 840 mil",
+          "R$ 100 mil",
+          "R$ 40 mil",
+          "R$ 70 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 870 − 800 = 70; deduzidos os extraordinários (30): 40. O valor correto é R$ 40 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 100 mil resulta de quem somou os créditos extraordinários em vez de deduzi-los; R$ 70 mil resulta de quem não deduziu os créditos extraordinários abertos no exercício; R$ 840 mil resulta de quem deduziu os extraordinários da arrecadação total, não do excesso. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 300, collected 330; Feb: projected 300, collected 320; Mar: projected 200, collected 220. During the fiscal year, extraordinary appropriations of R$ 30 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 840 thousand",
+            "R$ 100 thousand",
+            "R$ 40 thousand",
+            "R$ 70 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 870 − 800 = 70; deducting extraordinary appropriations (30): 40. The correct value is R$ 40 thousand. The other values result from common reasoning errors: R$ 100 thousand comes from someone who added extraordinary appropriations instead of deducting them; R$ 70 thousand comes from someone who did not deduct extraordinary appropriations opened during the fiscal year; R$ 840 thousand comes from someone who deducted extraordinary appropriations from total revenue collected rather than from the excess. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 300, recaudado 330; feb: previsto 300, recaudado 320; mar: previsto 200, recaudado 220. Durante el ejercicio se abrieron créditos extraordinarios por R$ 30 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 840 mil",
+            "R$ 100 mil",
+            "R$ 40 mil",
+            "R$ 70 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 870 − 800 = 70; deducidos los créditos extraordinarios (30): 40. El valor correcto es R$ 40 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 100 mil resulta de quien sumó los créditos extraordinarios en lugar de deducirlos; R$ 70 mil resulta de quien no dedujo los créditos extraordinarios abiertos durante el ejercicio; R$ 840 mil resulta de quien dedujo los créditos extraordinarios de la recaudación total, no del exceso. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "996feb96-c0c9-b486-b03a-d5378e02e4a0",
+      "source_hash": "fd6a456ff9f2055d0692d7159e0e6b19",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 250, realizado 310; fev.: previsto 250, realizado 300; mar.: previsto 450, realizado 550; abr.: previsto 150, realizado 190; mai.: previsto 350, realizado 430. No exercício foram abertos R$ 10 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 320 mil",
+          "R$ 90 mil",
+          "R$ 100 mil",
+          "R$ 70 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 1780 − 1450 = 330; deduzidos os extraordinários (10): 320. O valor correto é R$ 320 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 70 mil resulta de quem considerou só o último mês, sem acumular o exercício; R$ 90 mil resulta de quem considerou só o mês de maior excesso, sem acumular os demais; R$ 100 mil resulta de quem acumulou só os dois primeiros meses do exercício. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 250, collected 310; Feb: projected 250, collected 300; Mar: projected 450, collected 550; Apr: projected 150, collected 190; May: projected 350, collected 430. During the fiscal year, extraordinary appropriations of R$ 10 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 320 thousand",
+            "R$ 90 thousand",
+            "R$ 100 thousand",
+            "R$ 70 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 1780 − 1450 = 330; deducting extraordinary appropriations (10): 320. The correct value is R$ 320 thousand. The other values result from common reasoning errors: R$ 70 thousand comes from someone who considered only the last month, without accumulating the fiscal year; R$ 90 thousand comes from someone who considered only the month with the largest excess, without accumulating the others; R$ 100 thousand comes from someone who accumulated only the first two months of the fiscal year. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 250, recaudado 310; feb: previsto 250, recaudado 300; mar: previsto 450, recaudado 550; abr: previsto 150, recaudado 190; may: previsto 350, recaudado 430. Durante el ejercicio se abrieron créditos extraordinarios por R$ 10 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 320 mil",
+            "R$ 90 mil",
+            "R$ 100 mil",
+            "R$ 70 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 1780 − 1450 = 330; deducidos los créditos extraordinarios (10): 320. El valor correcto es R$ 320 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 70 mil resulta de quien consideró solo el último mes, sin acumular el ejercicio; R$ 90 mil resulta de quien consideró solo el mes de mayor exceso, sin acumular los demás; R$ 100 mil resulta de quien acumuló solo los dos primeros meses del ejercicio. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "9aa3ae87-fea6-a29d-bd90-ece8c2ecee88",
+      "source_hash": "f52510046765b0c99ac68afdb020cc84",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 350, realizado 430; fev.: previsto 400, realizado 380; mar.: previsto 200, realizado 320; abr.: previsto 150, realizado 160. No exercício foram abertos R$ 110 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 1.180 mil",
+          "R$ 0 mil",
+          "R$ 80 mil",
+          "R$ 20 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 1290 − 1100 = 190; deduzidos os extraordinários (110): 80. O valor correto é R$ 80 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 20 mil resulta de quem dividiu o excesso líquido pelo número de meses; R$ 0 mil resulta de quem acumulou só os três últimos meses do exercício; R$ 1.180 mil resulta de quem deduziu os extraordinários da arrecadação total, não do excesso. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 350, collected 430; Feb: projected 400, collected 380; Mar: projected 200, collected 320; Apr: projected 150, collected 160. During the fiscal year, extraordinary appropriations of R$ 110 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 1,180 thousand",
+            "R$ 0 thousand",
+            "R$ 80 thousand",
+            "R$ 20 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 1290 − 1100 = 190; deducting extraordinary appropriations (110): 80. The correct value is R$ 80 thousand. The other values result from common reasoning errors: R$ 20 thousand comes from someone who divided the net excess by the number of months; R$ 0 thousand comes from someone who accumulated only the last three months of the fiscal year; R$ 1,180 thousand comes from someone who deducted extraordinary appropriations from total revenue collected rather than from the excess. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 350, recaudado 430; feb: previsto 400, recaudado 380; mar: previsto 200, recaudado 320; abr: previsto 150, recaudado 160. Durante el ejercicio se abrieron créditos extraordinarios por R$ 110 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 1.180 mil",
+            "R$ 0 mil",
+            "R$ 80 mil",
+            "R$ 20 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 1290 − 1100 = 190; deducidos los créditos extraordinarios (110): 80. El valor correcto es R$ 80 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 20 mil resulta de quien dividió el exceso neto entre el número de meses; R$ 0 mil resulta de quien acumuló solo los tres últimos meses del ejercicio; R$ 1.180 mil resulta de quien dedujo los créditos extraordinarios de la recaudación total, no del exceso. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "9d709420-0ce6-8252-5a87-a0e7bfc30c77",
+      "source_hash": "75e8867e412c170b5103ddedb412dfa7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 350, realizado 340; fev.: previsto 500, realizado 630; mar.: previsto 500, realizado 560; abr.: previsto 450, realizado 540. No exercício foram abertos R$ 90 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 270 mil",
+          "R$ 180 mil",
+          "R$ 1.980 mil",
+          "R$ 190 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 2070 − 1800 = 270; deduzidos os extraordinários (90): 180. O valor correto é R$ 180 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 270 mil resulta de quem não deduziu os créditos extraordinários abertos no exercício; R$ 1.980 mil resulta de quem deduziu os extraordinários da arrecadação total, não do excesso; R$ 190 mil resulta de quem somou só os meses com arrecadação acima da previsão, ignorando os meses deficitários. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 350, collected 340; Feb: projected 500, collected 630; Mar: projected 500, collected 560; Apr: projected 450, collected 540. During the fiscal year, extraordinary appropriations of R$ 90 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 270 thousand",
+            "R$ 180 thousand",
+            "R$ 1,980 thousand",
+            "R$ 190 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 2070 − 1800 = 270; deducting extraordinary appropriations (90): 180. The correct value is R$ 180 thousand. The other values result from common reasoning errors: R$ 270 thousand comes from someone who did not deduct extraordinary appropriations opened during the fiscal year; R$ 1,980 thousand comes from someone who deducted extraordinary appropriations from total revenue collected rather than from the excess; R$ 190 thousand comes from someone who added only months with collections above projections, ignoring months with shortfalls. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 350, recaudado 340; feb: previsto 500, recaudado 630; mar: previsto 500, recaudado 560; abr: previsto 450, recaudado 540. Durante el ejercicio se abrieron créditos extraordinarios por R$ 90 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 270 mil",
+            "R$ 180 mil",
+            "R$ 1.980 mil",
+            "R$ 190 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 2070 − 1800 = 270; deducidos los créditos extraordinarios (90): 180. El valor correcto es R$ 180 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 270 mil resulta de quien no dedujo los créditos extraordinarios abiertos durante el ejercicio; R$ 1.980 mil resulta de quien dedujo los créditos extraordinarios de la recaudación total, no del exceso; R$ 190 mil resulta de quien sumó solo los meses con recaudación superior a la prevista, ignorando los meses deficitarios. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "9ea8bba4-d64b-ad25-bcf6-01da58cbe9db",
+      "source_hash": "377e5e1846357e259f476ec8bf562594",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 100, realizado 220; fev.: previsto 150, realizado 200; mar.: previsto 150, realizado 260; abr.: previsto 200, realizado 180; mai.: previsto 150, realizado 280. No exercício foram abertos R$ 10 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 120 mil",
+          "R$ 390 mil",
+          "R$ 400 mil",
+          "R$ 380 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 1140 − 750 = 390; deduzidos os extraordinários (10): 380. O valor correto é R$ 380 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 390 mil resulta de quem não deduziu os créditos extraordinários abertos no exercício; R$ 120 mil resulta de quem considerou só o mês de maior excesso, sem acumular os demais; R$ 400 mil resulta de quem somou só os meses com arrecadação acima da previsão, ignorando os meses deficitários. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 100, collected 220; Feb: projected 150, collected 200; Mar: projected 150, collected 260; Apr: projected 200, collected 180; May: projected 150, collected 280. During the fiscal year, extraordinary appropriations of R$ 10 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 120 thousand",
+            "R$ 390 thousand",
+            "R$ 400 thousand",
+            "R$ 380 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 1140 − 750 = 390; deducting extraordinary appropriations (10): 380. The correct value is R$ 380 thousand. The other values result from common reasoning errors: R$ 390 thousand comes from someone who did not deduct extraordinary appropriations opened during the fiscal year; R$ 120 thousand comes from someone who considered only the month with the largest excess, without accumulating the others; R$ 400 thousand comes from someone who added only months with collections above projections, ignoring months with shortfalls. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 100, recaudado 220; feb: previsto 150, recaudado 200; mar: previsto 150, recaudado 260; abr: previsto 200, recaudado 180; may: previsto 150, recaudado 280. Durante el ejercicio se abrieron créditos extraordinarios por R$ 10 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 120 mil",
+            "R$ 390 mil",
+            "R$ 400 mil",
+            "R$ 380 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 1140 − 750 = 390; deducidos los créditos extraordinarios (10): 380. El valor correcto es R$ 380 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 390 mil resulta de quien no dedujo los créditos extraordinarios abiertos durante el ejercicio; R$ 120 mil resulta de quien consideró solo el mes de mayor exceso, sin acumular los demás; R$ 400 mil resulta de quien sumó solo los meses con recaudación superior a la prevista, ignorando los meses deficitarios. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "c5b1a3c8-8339-76e3-d08d-c072b5b6b2b2",
+      "source_hash": "e6c079aeed232c17d44810a56458c5a7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 400, realizado 550; fev.: previsto 300, realizado 450; mar.: previsto 350, realizado 490; abr.: previsto 400, realizado 480; mai.: previsto 450, realizado 500; jun.: previsto 200, realizado 290. No exercício foram abertos R$ 20 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 640 mil",
+          "R$ 660 mil",
+          "R$ 200 mil",
+          "R$ 106,67 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 2760 − 2100 = 660; deduzidos os extraordinários (20): 640. O valor correto é R$ 640 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 200 mil resulta de quem acumulou só os três últimos meses do exercício; R$ 660 mil resulta de quem não deduziu os créditos extraordinários abertos no exercício; R$ 106,67 mil resulta de quem dividiu o excesso líquido pelo número de meses. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 400, collected 550; Feb: projected 300, collected 450; Mar: projected 350, collected 490; Apr: projected 400, collected 480; May: projected 450, collected 500; Jun: projected 200, collected 290. During the fiscal year, extraordinary appropriations of R$ 20 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 640 thousand",
+            "R$ 660 thousand",
+            "R$ 200 thousand",
+            "R$ 106.67 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 2760 − 2100 = 660; deducting extraordinary appropriations (20): 640. The correct value is R$ 640 thousand. The other values result from common reasoning errors: R$ 200 thousand comes from someone who accumulated only the last three months of the fiscal year; R$ 660 thousand comes from someone who did not deduct extraordinary appropriations opened during the fiscal year; R$ 106.67 thousand comes from someone who divided the net excess by the number of months. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 400, recaudado 550; feb: previsto 300, recaudado 450; mar: previsto 350, recaudado 490; abr: previsto 400, recaudado 480; may: previsto 450, recaudado 500; jun: previsto 200, recaudado 290. Durante el ejercicio se abrieron créditos extraordinarios por R$ 20 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 640 mil",
+            "R$ 660 mil",
+            "R$ 200 mil",
+            "R$ 106,67 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 2760 − 2100 = 660; deducidos los créditos extraordinarios (20): 640. El valor correcto es R$ 640 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 200 mil resulta de quien acumuló solo los tres últimos meses del ejercicio; R$ 660 mil resulta de quien no dedujo los créditos extraordinarios abiertos durante el ejercicio; R$ 106,67 mil resulta de quien dividió el exceso neto entre el número de meses. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "d044e881-36c1-f4d0-94ed-a49ed0c42e78",
+      "source_hash": "a7bad04c769b657f802049ea66127517",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 450, realizado 470; fev.: previsto 250, realizado 340; mar.: previsto 350, realizado 460; abr.: previsto 350, realizado 320; mai.: previsto 300, realizado 340. No exercício foram abertos R$ 30 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 200 mil",
+          "R$ 1.900 mil",
+          "R$ 230 mil",
+          "R$ 260 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 1930 − 1700 = 230; deduzidos os extraordinários (30): 200. O valor correto é R$ 200 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 230 mil resulta de quem não deduziu os créditos extraordinários abertos no exercício; R$ 1.900 mil resulta de quem deduziu os extraordinários da arrecadação total, não do excesso; R$ 260 mil resulta de quem somou os créditos extraordinários em vez de deduzi-los. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 450, collected 470; Feb: projected 250, collected 340; Mar: projected 350, collected 460; Apr: projected 350, collected 320; May: projected 300, collected 340. During the fiscal year, extraordinary appropriations of R$ 30 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 200 thousand",
+            "R$ 1,900 thousand",
+            "R$ 230 thousand",
+            "R$ 260 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 1930 − 1700 = 230; deducting extraordinary appropriations (30): 200. The correct value is R$ 200 thousand. The other values result from common reasoning errors: R$ 230 thousand comes from someone who did not deduct extraordinary appropriations opened during the fiscal year; R$ 1,900 thousand comes from someone who deducted extraordinary appropriations from total revenue collected rather than from the excess; R$ 260 thousand comes from someone who added extraordinary appropriations instead of deducting them. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 450, recaudado 470; feb: previsto 250, recaudado 340; mar: previsto 350, recaudado 460; abr: previsto 350, recaudado 320; may: previsto 300, recaudado 340. Durante el ejercicio se abrieron créditos extraordinarios por R$ 30 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 200 mil",
+            "R$ 1.900 mil",
+            "R$ 230 mil",
+            "R$ 260 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 1930 − 1700 = 230; deducidos los créditos extraordinarios (30): 200. El valor correcto es R$ 200 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 230 mil resulta de quien no dedujo los créditos extraordinarios abiertos durante el ejercicio; R$ 1.900 mil resulta de quien dedujo los créditos extraordinarios de la recaudación total, no del exceso; R$ 260 mil resulta de quien sumó los créditos extraordinarios en lugar de deducirlos. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "d50891c7-7c0a-b569-cc77-35fb104e6463",
+      "source_hash": "f4555e2dbb71f2a517fd0974124e348b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 350, realizado 410; fev.: previsto 200, realizado 330; mar.: previsto 250, realizado 320. No exercício foram abertos R$ 50 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 160 mil",
+          "R$ 36,67 mil",
+          "R$ 140 mil",
+          "R$ 210 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 1060 − 800 = 260; deduzidos os extraordinários (50): 210. O valor correto é R$ 210 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 36,67 mil resulta de quem tomou a média mensal dos desvios, e não o acumulado do exercício; R$ 140 mil resulta de quem acumulou só os dois primeiros meses do exercício; R$ 160 mil resulta de quem deduziu os créditos extraordinários em duplicidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 350, collected 410; Feb: projected 200, collected 330; Mar: projected 250, collected 320. During the fiscal year, extraordinary appropriations of R$ 50 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 160 thousand",
+            "R$ 36.67 thousand",
+            "R$ 140 thousand",
+            "R$ 210 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 1060 − 800 = 260; deducting extraordinary appropriations (50): 210. The correct value is R$ 210 thousand. The other values result from common reasoning errors: R$ 36.67 thousand comes from someone who used the monthly average of deviations rather than the accumulated fiscal-year amount; R$ 140 thousand comes from someone who accumulated only the first two months of the fiscal year; R$ 160 thousand comes from someone who deducted extraordinary appropriations twice. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 350, recaudado 410; feb: previsto 200, recaudado 330; mar: previsto 250, recaudado 320. Durante el ejercicio se abrieron créditos extraordinarios por R$ 50 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 160 mil",
+            "R$ 36,67 mil",
+            "R$ 140 mil",
+            "R$ 210 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 1060 − 800 = 260; deducidos los créditos extraordinarios (50): 210. El valor correcto es R$ 210 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 36,67 mil resulta de quien tomó la media mensual de las desviaciones y no el acumulado del ejercicio; R$ 140 mil resulta de quien acumuló solo los dos primeros meses del ejercicio; R$ 160 mil resulta de quien dedujo dos veces los créditos extraordinarios. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "d7198f93-44ed-7dbd-918c-9717f1c301cd",
+      "source_hash": "9d00010101deaa45db55a0f253f69745",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 300, realizado 380; fev.: previsto 300, realizado 440; mar.: previsto 500, realizado 560. No exercício foram abertos R$ 70 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 210 mil",
+          "R$ 140 mil",
+          "R$ 70 mil",
+          "R$ 23,33 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 1380 − 1100 = 280; deduzidos os extraordinários (70): 210. O valor correto é R$ 210 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 140 mil resulta de quem deduziu os créditos extraordinários em duplicidade; R$ 23,33 mil resulta de quem tomou a média mensal dos desvios, e não o acumulado do exercício; R$ 70 mil resulta de quem considerou só o mês de maior excesso, sem acumular os demais. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 300, collected 380; Feb: projected 300, collected 440; Mar: projected 500, collected 560. During the fiscal year, extraordinary appropriations of R$ 70 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 210 thousand",
+            "R$ 140 thousand",
+            "R$ 70 thousand",
+            "R$ 23.33 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 1380 − 1100 = 280; deducting extraordinary appropriations (70): 210. The correct value is R$ 210 thousand. The other values result from common reasoning errors: R$ 140 thousand comes from someone who deducted extraordinary appropriations twice; R$ 23.33 thousand comes from someone who used the monthly average of deviations rather than the accumulated fiscal-year amount; R$ 70 thousand comes from someone who considered only the month with the largest excess, without accumulating the others. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 300, recaudado 380; feb: previsto 300, recaudado 440; mar: previsto 500, recaudado 560. Durante el ejercicio se abrieron créditos extraordinarios por R$ 70 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 210 mil",
+            "R$ 140 mil",
+            "R$ 70 mil",
+            "R$ 23,33 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 1380 − 1100 = 280; deducidos los créditos extraordinarios (70): 210. El valor correcto es R$ 210 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 140 mil resulta de quien dedujo dos veces los créditos extraordinarios; R$ 23,33 mil resulta de quien tomó la media mensual de las desviaciones y no el acumulado del ejercicio; R$ 70 mil resulta de quien consideró solo el mes de mayor exceso, sin acumular los demás. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "d77e914b-46ca-c6f0-5eb6-93334b64cc64",
+      "source_hash": "15aa815e545fd23afaa63d15443dfd8b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 150, realizado 290; fev.: previsto 100, realizado 120; mar.: previsto 150, realizado 160; abr.: previsto 450, realizado 490; mai.: previsto 450, realizado 530; jun.: previsto 500, realizado 500. No exercício foram abertos R$ 70 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 36,67 mil",
+          "R$ 220 mil",
+          "R$ 2.020 mil",
+          "R$ 360 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 2090 − 1800 = 290; deduzidos os extraordinários (70): 220. O valor correto é R$ 220 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 360 mil resulta de quem somou os créditos extraordinários em vez de deduzi-los; R$ 2.020 mil resulta de quem deduziu os extraordinários da arrecadação total, não do excesso; R$ 36,67 mil resulta de quem dividiu o excesso líquido pelo número de meses. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 150, collected 290; Feb: projected 100, collected 120; Mar: projected 150, collected 160; Apr: projected 450, collected 490; May: projected 450, collected 530; Jun: projected 500, collected 500. During the fiscal year, extraordinary appropriations of R$ 70 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 36.67 thousand",
+            "R$ 220 thousand",
+            "R$ 2,020 thousand",
+            "R$ 360 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 2090 − 1800 = 290; deducting extraordinary appropriations (70): 220. The correct value is R$ 220 thousand. The other values result from common reasoning errors: R$ 360 thousand comes from someone who added extraordinary appropriations instead of deducting them; R$ 2,020 thousand comes from someone who deducted extraordinary appropriations from total revenue collected rather than from the excess; R$ 36.67 thousand comes from someone who divided the net excess by the number of months. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 150, recaudado 290; feb: previsto 100, recaudado 120; mar: previsto 150, recaudado 160; abr: previsto 450, recaudado 490; may: previsto 450, recaudado 530; jun: previsto 500, recaudado 500. Durante el ejercicio se abrieron créditos extraordinarios por R$ 70 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 36,67 mil",
+            "R$ 220 mil",
+            "R$ 2.020 mil",
+            "R$ 360 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 2090 − 1800 = 290; deducidos los créditos extraordinarios (70): 220. El valor correcto es R$ 220 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 360 mil resulta de quien sumó los créditos extraordinarios en lugar de deducirlos; R$ 2.020 mil resulta de quien dedujo los créditos extraordinarios de la recaudación total, no del exceso; R$ 36,67 mil resulta de quien dividió el exceso neto entre el número de meses. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "ec2e1cc3-2d6d-972c-c1b3-055a9d2c276b",
+      "source_hash": "7e0a2ad15ece2c0d1bc1ef68450c0a2d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 500, realizado 580; fev.: previsto 150, realizado 270; mar.: previsto 150, realizado 170; abr.: previsto 100, realizado 100; mai.: previsto 500, realizado 600. No exercício foram abertos R$ 130 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 130 mil",
+          "R$ 190 mil",
+          "R$ 320 mil",
+          "R$ 450 mil"
+        ],
+        "explanation": "Pelo art. 43, § 3º, da Lei 4.320/1964, excesso de arrecadação é o saldo positivo das diferenças acumuladas mês a mês entre a arrecadação prevista e a realizada (aqui, desconsiderada a tendência). Diferenças: jan. +80, fev. +120, mar. +20, abr. 0, mai. +100; saldo acumulado = 320 (realizado 1.720 − previsto 1.400). Pelo § 4º, para apurar os recursos utilizáveis deduz-se a importância dos créditos extraordinários abertos no exercício: 320 − 130 = 190. Correta: R$ 190 mil. R$ 320 mil é o excesso bruto, sem a dedução do § 4º. R$ 450 mil resulta de somar os extraordinários (320 + 130) em vez de deduzi-los. R$ 130 mil é só o valor dos extraordinários, que é o dado a deduzir, e não o resultado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 500, collected 580; Feb: projected 150, collected 270; Mar: projected 150, collected 170; Apr: projected 100, collected 100; May: projected 500, collected 600. During the fiscal year, extraordinary appropriations of R$ 130 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 130 thousand",
+            "R$ 190 thousand",
+            "R$ 320 thousand",
+            "R$ 450 thousand"
+          ],
+          "explanation": "Under Article 43, paragraph 3, of Law 4.320/1964, excess revenue is the positive balance of the differences accumulated month by month between projected and collected revenue (here disregarding the trend). Differences: Jan +80, Feb +120, Mar +20, Apr 0, May +100; accumulated balance = 320 (collected 1,720 − projected 1,400). Under paragraph 4, to determine the resources available for use, the amount of extraordinary appropriations opened during the fiscal year is deducted: 320 − 130 = 190. Correct: R$ 190 thousand. R$ 320 thousand is the gross excess, without the deduction required by paragraph 4. R$ 450 thousand results from adding extraordinary appropriations (320 + 130) instead of deducting them. R$ 130 thousand is only the amount of extraordinary appropriations, which must be deducted, not the result."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 500, recaudado 580; feb: previsto 150, recaudado 270; mar: previsto 150, recaudado 170; abr: previsto 100, recaudado 100; may: previsto 500, recaudado 600. Durante el ejercicio se abrieron créditos extraordinarios por R$ 130 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 130 mil",
+            "R$ 190 mil",
+            "R$ 320 mil",
+            "R$ 450 mil"
+          ],
+          "explanation": "Según el art. 43, § 3, de la Ley 4.320/1964, el exceso de recaudación es el saldo positivo de las diferencias acumuladas mes a mes entre la recaudación prevista y la efectiva (aquí se prescinde de la tendencia). Diferencias: ene. +80, feb. +120, mar. +20, abr. 0, may. +100; saldo acumulado = 320 (recaudado 1.720 − previsto 1.400). Según el § 4, para determinar los recursos utilizables se deduce el importe de los créditos extraordinarios abiertos en el ejercicio: 320 − 130 = 190. Correcta: R$ 190 mil. R$ 320 mil es el exceso bruto, sin la deducción del § 4. R$ 450 mil resulta de sumar los créditos extraordinarios (320 + 130) en lugar de deducirlos. R$ 130 mil es solo el importe de los créditos extraordinarios, que se debe deducir, no el resultado."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "f20aefdd-cf9e-326e-81de-03f0eef9b4ed",
+      "source_hash": "db006a01a144067510f401ba6c19e7ac",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 300, realizado 450; fev.: previsto 400, realizado 500; mar.: previsto 300, realizado 360; abr.: previsto 250, realizado 220; mai.: previsto 150, realizado 170. No exercício foram abertos R$ 110 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 190 mil",
+          "R$ 1.590 mil",
+          "R$ 80 mil",
+          "R$ 38 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 1700 − 1400 = 300; deduzidos os extraordinários (110): 190. O valor correto é R$ 190 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 38 mil resulta de quem dividiu o excesso líquido pelo número de meses; R$ 80 mil resulta de quem deduziu os créditos extraordinários em duplicidade; R$ 1.590 mil resulta de quem deduziu os extraordinários da arrecadação total, não do excesso. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 300, collected 450; Feb: projected 400, collected 500; Mar: projected 300, collected 360; Apr: projected 250, collected 220; May: projected 150, collected 170. During the fiscal year, extraordinary appropriations of R$ 110 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 190 thousand",
+            "R$ 1,590 thousand",
+            "R$ 80 thousand",
+            "R$ 38 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 1700 − 1400 = 300; deducting extraordinary appropriations (110): 190. The correct value is R$ 190 thousand. The other values result from common reasoning errors: R$ 38 thousand comes from someone who divided the net excess by the number of months; R$ 80 thousand comes from someone who deducted extraordinary appropriations twice; R$ 1,590 thousand comes from someone who deducted extraordinary appropriations from total revenue collected rather than from the excess. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 300, recaudado 450; feb: previsto 400, recaudado 500; mar: previsto 300, recaudado 360; abr: previsto 250, recaudado 220; may: previsto 150, recaudado 170. Durante el ejercicio se abrieron créditos extraordinarios por R$ 110 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 190 mil",
+            "R$ 1.590 mil",
+            "R$ 80 mil",
+            "R$ 38 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 1700 − 1400 = 300; deducidos los créditos extraordinarios (110): 190. El valor correcto es R$ 190 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 38 mil resulta de quien dividió el exceso neto entre el número de meses; R$ 80 mil resulta de quien dedujo dos veces los créditos extraordinarios; R$ 1.590 mil resulta de quien dedujo los créditos extraordinarios de la recaudación total, no del exceso. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "f6e25b8b-b278-bee0-0c30-fd0368fdd52a",
+      "source_hash": "acdb40ab4927ebc5838d6aeeba6204eb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 200, realizado 170; fev.: previsto 200, realizado 250; mar.: previsto 450, realizado 500; abr.: previsto 200, realizado 300; mai.: previsto 200, realizado 290. No exercício foram abertos R$ 100 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 160 mil",
+          "R$ 140 mil",
+          "R$ 60 mil",
+          "R$ 32 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 1510 − 1250 = 260; deduzidos os extraordinários (100): 160. O valor correto é R$ 160 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 60 mil resulta de quem deduziu os créditos extraordinários em duplicidade; R$ 140 mil resulta de quem acumulou só os três últimos meses do exercício; R$ 32 mil resulta de quem dividiu o excesso líquido pelo número de meses. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 200, collected 170; Feb: projected 200, collected 250; Mar: projected 450, collected 500; Apr: projected 200, collected 300; May: projected 200, collected 290. During the fiscal year, extraordinary appropriations of R$ 100 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 160 thousand",
+            "R$ 140 thousand",
+            "R$ 60 thousand",
+            "R$ 32 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 1510 − 1250 = 260; deducting extraordinary appropriations (100): 160. The correct value is R$ 160 thousand. The other values result from common reasoning errors: R$ 60 thousand comes from someone who deducted extraordinary appropriations twice; R$ 140 thousand comes from someone who accumulated only the last three months of the fiscal year; R$ 32 thousand comes from someone who divided the net excess by the number of months. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 200, recaudado 170; feb: previsto 200, recaudado 250; mar: previsto 450, recaudado 500; abr: previsto 200, recaudado 300; may: previsto 200, recaudado 290. Durante el ejercicio se abrieron créditos extraordinarios por R$ 100 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 160 mil",
+            "R$ 140 mil",
+            "R$ 60 mil",
+            "R$ 32 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 1510 − 1250 = 260; deducidos los créditos extraordinarios (100): 160. El valor correcto es R$ 160 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 60 mil resulta de quien dedujo dos veces los créditos extraordinarios; R$ 140 mil resulta de quien acumuló solo los tres últimos meses del ejercicio; R$ 32 mil resulta de quien dividió el exceso neto entre el número de meses. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "fa05a3d2-8a0e-0dec-b067-623984226b93",
+      "source_hash": "fb0fa71e62a716d87f551729b10d3a77",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "afo",
+      "family": "excesso_arrecadacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A receita de um ente tem a seguinte execução mensal (R$ mil): jan.: previsto 450, realizado 440; fev.: previsto 500, realizado 590; mar.: previsto 200, realizado 310. No exercício foram abertos R$ 70 mil em créditos extraordinários. Conforme a Lei 4.320/1964, art. 43, §§ 3º e 4º, e desconsiderando a tendência do exercício, qual é o valor utilizável como fonte de crédito suplementar por excesso de arrecadação, em R$ mil?",
+        "options": [
+          "R$ 120 mil",
+          "R$ 260 mil",
+          "R$ 190 mil",
+          "R$ 50 mil"
+        ],
+        "explanation": "Resolução: Excesso = diferenças acumuladas entre realizado e previsto = 1340 − 1150 = 190; deduzidos os extraordinários (70): 120. O valor correto é R$ 120 mil. Os demais valores vêm de erros comuns de raciocínio: R$ 190 mil resulta de quem não deduziu os créditos extraordinários abertos no exercício; R$ 50 mil resulta de quem deduziu os créditos extraordinários em duplicidade; R$ 260 mil resulta de quem somou os créditos extraordinários em vez de deduzi-los. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A government entity's revenue has the following monthly budget execution (R$ thousands): Jan: projected 450, collected 440; Feb: projected 500, collected 590; Mar: projected 200, collected 310. During the fiscal year, extraordinary appropriations of R$ 70 thousand were opened. Under Brazilian Law 4.320/1964, Article 43, paragraphs 3 and 4, and disregarding the fiscal year's trend, what amount may be used as a funding source for supplementary appropriations from excess revenue, in thousands of reais?",
+          "options": [
+            "R$ 120 thousand",
+            "R$ 260 thousand",
+            "R$ 190 thousand",
+            "R$ 50 thousand"
+          ],
+          "explanation": "Solution: Excess = accumulated differences between collected and projected revenue = 1340 − 1150 = 190; deducting extraordinary appropriations (70): 120. The correct value is R$ 120 thousand. The other values result from common reasoning errors: R$ 190 thousand comes from someone who did not deduct extraordinary appropriations opened during the fiscal year; R$ 50 thousand comes from someone who deducted extraordinary appropriations twice; R$ 260 thousand comes from someone who added extraordinary appropriations instead of deducting them. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los ingresos de un ente público presentan la siguiente ejecución mensual (miles de R$): ene: previsto 450, recaudado 440; feb: previsto 500, recaudado 590; mar: previsto 200, recaudado 310. Durante el ejercicio se abrieron créditos extraordinarios por R$ 70 mil. Conforme a la Ley brasileña 4.320/1964, art. 43, §§ 3 y 4, y sin considerar la tendencia del ejercicio, ¿qué importe puede utilizarse como fuente de financiación de créditos suplementarios por exceso de recaudación, en miles de reales?",
+          "options": [
+            "R$ 120 mil",
+            "R$ 260 mil",
+            "R$ 190 mil",
+            "R$ 50 mil"
+          ],
+          "explanation": "Resolución: Exceso = diferencias acumuladas entre la recaudación efectiva y la prevista = 1340 − 1150 = 190; deducidos los créditos extraordinarios (70): 120. El valor correcto es R$ 120 mil. Los demás valores provienen de errores comunes de razonamiento: R$ 190 mil resulta de quien no dedujo los créditos extraordinarios abiertos durante el ejercicio; R$ 50 mil resulta de quien dedujo dos veces los créditos extraordinarios; R$ 260 mil resulta de quien sumó los créditos extraordinarios en lugar de deducirlos. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    }
+  ]
+}
