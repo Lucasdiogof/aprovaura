@@ -59,7 +59,7 @@ Docs existentes: `docs/store-listings/{apple,google}/{pt-BR,en,es}.md`, `REVISOR
 | Versão: `pubspec` 1.2.0+11 (checklist cita 1.0.4+7, desatualizado) | PENDENTE: atualizar checklist; builds só sob pedido (AAB/IPA não gerados) |
 | Conta demo de revisão (sem admin, e-mail confirmado) | DONO cria/guarda senha |
 | App Privacy (Apple) e Data Safety (Google) | PENDENTE no console; rótulos propostos em `REVISORES_E_CHECKLISTS.md` §3-4; **incluir login Google/Apple e identificador hasheado de provedor** (não constava) |
-| Classificação etária (Apple, IARC) | DONO responde (sugerido 16+ Apple; Play 13–15/16–17/18+, sem "crianças") |
+| Classificação etária (Apple, IARC) | DONO responde o questionário (classificação indicativa, não exige maioridade); público-alvo: todas as idades. Ver `docs/release/GOOGLE_PLAY_DECLARACOES.md` e `APPLE_POS_APROVACAO.md` |
 | Screenshots (iPhone 6,9", iPad 13", Play) | acervo existe; DONO escolhe/gera por loja |
 | Revisão sem paywall visível (`enforcement` off) | DONO decide opção (a)/(b)/(c) do checklist §1.4 |
 | Assinaturas: Apple (nova versão), Google (rascunho) | DONO |

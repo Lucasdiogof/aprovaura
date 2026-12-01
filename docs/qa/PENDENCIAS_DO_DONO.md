@@ -1,5 +1,7 @@
 # Pendências do dono: lista única e consolidada
 
+> **SUPERADO (01/12/2026):** a lista única atual é `docs/release/PENDENCIAS_DO_DONO.md`. Este arquivo é histórico; trechos sobre idade mínima/18+ foram encerrados (app para todas as idades).
+
 > Classificação completa por área (concluída/implementada/parcial/não implementada/dependente do dono/bloqueadora) e o que falta para ir ao ar: `docs/release/AUDITORIA_LANCAMENTO_COMERCIAL.md` (26/11/2026).
 
 Cada item: **Estado atual / Falta / Onde / Quem / Bloqueia lançamento? / Como validar.** Detalhe completo por serviço: `docs/release/PENDENCIAS_EXTERNAS.md`. Nenhum valor de credencial aqui.

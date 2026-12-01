@@ -17,7 +17,7 @@ All notable changes to this project are documented in this file.
 
 ### Added (Etapas 08–09: commercial preparation, inactive in production)
 - Mandatory paywall flow, access gate and "My subscription" (Etapa 08).
-- Versioned legal documents (effective date, languages, acceptance history, `publish_legal_version`), declared age range and safe-by-default teacher stat sharing (adults only), "Privacy and terms" screen in Profile.
+- Versioned legal documents (effective date, languages, acceptance history, `publish_legal_version`), declared age range and safe-by-default teacher stat sharing (all ages, subject to the applicable authorizations), "Privacy and terms" screen in Profile.
 - Admin reconciliation import for Google Play, Mercado Pago and Apple (aggregate check) reports: import only checks, applying is audited.
 - Release docs: legal drafts, store listings, activation plan and external-pendencies inventory under `docs/`.
 

@@ -27,8 +27,8 @@
 ## 3. Gemini API — termos oficiais (https://aistudio.google.com/docs/terms, "Effective March 23, 2026")
 - Camada gratuita: Google pode usar conteúdo/respostas para melhorar produtos; revisores humanos podem ler; diz para NÃO enviar dados pessoais/sensíveis/confidenciais; sem prazo geral de retenção informado.
 - Camada paga: Google afirma que não usa prompts/respostas para melhorar produtos; registra por período limitado para abuso/obrigações legais; dados podem ser armazenados em qualquer país onde o Google opere. Prazo exato dos logs: [INCERTO].
-- Termos exigem 18+ e vedam clientes da API "direcionados a ou provavelmente acessados por" menores de 18.
-- **BLOQUEADOR DE LANÇAMENTO [PENDENTE-DONO]**: (a) migrar para a camada paga antes de enviar redações de usuários reais em escala comercial; (b) decidir a posição quanto a menores de 18 anos × termos do Gemini (restringir correção por IA a 18+, ou parecer jurídico). Nos textos públicos NÃO afirmar "sem treinamento" para a camada atual.
+- Termos do Gemini (plano gratuito) exigem 18+ e vedam clientes da API "direcionados a ou provavelmente acessados por" menores de 18. [Histórico: Gemini segue DESLIGADO; produção usa Groq e Cloudflare.]
+- [Histórico, SUPERADO 01/12] Decisão do dono: o app é para todas as idades; Gemini permanece desligado; provedores ativos: Groq e Cloudflare. Nos textos públicos NÃO afirmar "sem treinamento" para a camada gratuita.
 
 ## 4. Menores — pesquisa legal (não é parecer jurídico)
 - ECA Digital (Lei 15.211/2025), em vigor desde 17/03/2026; Decreto 12.880/2026; ANPD regula/fiscaliza. Fiscalização prevista a partir de jan/2027 (confirmar). Aplica-se a serviços "direcionados a crianças e adolescentes ou de acesso provável por eles": app de ENEM/vestibular provavelmente se enquadra (inferência; a ANPD não confirmou por escrito [INCERTO]).
@@ -36,8 +36,8 @@
 - Obrigações prováveis: padrões de maior proteção, informação clara a responsáveis, design sem uso compulsivo/dark patterns, transparência de IA generativa, sem perfilamento comportamental para publicidade a menores, canal de denúncia, supervisão parental.
 - LGPD art. 14: melhor interesse; consentimento específico de ao menos um dos pais para CRIANÇAS (<12, ECA art. 2º); Enunciado CD/ANPD 1/2023: outras bases legais são possíveis se prevalecer o melhor interesse.
 - Código Civil: <16 absolutamente incapaz; 16–17 relativamente incapaz (contrato anulável sem assistência); art. 180.
-- Implementado (seguro por padrão): só quem declarou `adult` no servidor pode compartilhar estatísticas individuais; menor/desconhecido nunca compartilha; declarar-se menor encerra compartilhamento ativo. Não há data de nascimento, nem perfilamento, nem publicidade comportamental.
-- **DECISÕES DO DONO [PENDENTE-DONO] (bloqueadores)**: idade mínima do serviço (13? 16? 18?); permitir <12 e como obter consentimento parental; modelo de vínculo com professor para menores e base legal; assinatura por menores (pagamento por responsável: Family Sharing/Ask to Buy, Family Link); RIPD/DPO; revisão por advogado.
+- [Histórico, SUPERADO 01/12 pela migration 20261229] Antes: só quem declarou `adult` compartilhava. Agora: acompanhamento por professor para todas as idades mediante as autorizações aplicáveis. Não há data de nascimento, nem perfilamento, nem publicidade comportamental.
+- [Histórico, SUPERADO 01/12] Decisão definitiva do dono: todas as idades; sem 18+; sem CAPTCHA. Restam: RIPD/DPO e revisão de advogado sobre salvaguardas para menores.
 
 ## 5. Consumidor
 - CDC art. 49: arrependimento em 7 dias para contratação à distância, devolução integral. Aplicação a assinatura digital in-app: prática consolidada, mas [INCERTO] quanto a jurisprudência/Senacon. Compra via Apple/Google: reembolso é processado pela loja conforme a política dela [INCERTO].

@@ -7,7 +7,7 @@
 |---|---|---|---|
 | Produto de assinatura | `aprovaura_premium` ("Aprovaura Premium"), listagens pt-BR, en-US, es-419 | `external_product_id = aprovaura_premium` (Google) | Conferir; nome ok |
 | Base plan mensal | `monthly`, ACTIVE, P1M renovação automática, **R$ 19,90 só na região BR**, carência **P7D**, resubscribe ativo, `legacyCompatible=true` | `monthly`, 1990 centavos | Preço ok. Ver §4 (carência) |
-| Base plan anual | `annual`, ACTIVE, P1Y, **R$ 190,00 só na BR**, carência **P14D** | `annual`, 19000 centavos | Preço ok |
+| Base plan anual | `annual`, ACTIVE, P1Y, **R$ 189,90 só na BR** (leitura da API em 01/12 após a alteração do dono; antes era R$ 190,00), carência **P14D** | `annual`, 19000 centavos em `payment_catalog` (migrations) | **DIVERGÊNCIA a decidir**: ver `docs/release/PENDENCIAS_DO_DONO.md` (preço definitivo Google/Web informado: R$ 190,00) |
 | Ofertas (offers) | Nenhuma nos dois base plans | Sem oferta de teste da loja (decisão: teste de 72 h é do servidor) | Manter sem ofertas |
 | Benefícios cadastrados | 1 item por idioma ("Acesso Premium em Android, iOS e Web") | — | Substituir pelos textos do §6 [CONFIRMAR limite de itens/caracteres no console] |
 | Imposto/EEE | `WITHDRAWAL_RIGHT_SERVICE` | — | Irrelevante para BR; [CONFIRMAR] se distribuir fora do Brasil |

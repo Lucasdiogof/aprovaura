@@ -10,7 +10,7 @@
 
 ## 1. Texto para o campo "Instruções de acesso" (inglês, colar)
 ```text
-AprovaAura is a study app with practice questions for Brazilian exams (ENEM, college entrance exams, civil service exams), for adults (18+). Interface: Portuguese, English, Spanish; questions are in Portuguese.
+AprovaAura is a study app with practice questions for Brazilian exams (ENEM, college entrance exams, civil service exams), for all ages (children, teenagers and adults). Interface: Portuguese, English, Spanish; questions are in Portuguese.
 
 DEMO ACCOUNT (full Premium access, no ad or purchase needed):
 E-mail: [informar no Console]

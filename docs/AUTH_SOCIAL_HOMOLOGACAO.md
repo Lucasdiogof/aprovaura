@@ -118,7 +118,7 @@ Login tradicional revalidado após a ativação (conta confirmada de teste: logi
 - Apple oculta enquanto `APPLE_SIGNIN` não for definido no build (`kAppleSignInEnabled`).
 - Contas sociais já existentes com nome/usuário vazios são marcadas pendentes pela própria migration (a conta de teste do Google cai aqui).
 - Testes: `supabase/tests/local/test_social_signup.sql` (22 asserções) + gate/cubit/sugestão de usuário no Dart.
-- Faixa etária: REMOVIDA do social. O cadastro por e-mail não pergunta, então Google/Apple seguem a mesma regra; o compartilhamento com professor continua exigindo faixa adulta + consentimento (servidor). Nenhuma política de idade mínima nova.
+- Faixa etária: REMOVIDA do social. O cadastro por e-mail não pergunta, então Google/Apple seguem a mesma regra; o compartilhamento com professor exige consentimento + elegibilidade verificada (servidor), para qualquer idade (migration 20261229; menores via autorização do responsável). Nenhuma política de idade mínima nova.
 
 ## 13. Simplificação (30/11)
 - **Produção:** migration 20261211000300 aplicada (pré-checagem: 1 conta pendente por critério geral, 0 admins, 8 contas e-mail/senha intocadas; snapshot de entitlements/vínculos/admins/perfis/trials/questões idêntico). Portão provado com teste que desfaz tudo: pendente → conteúdo e admin PT403; cadastro liberado; conta completa passa. `caller()` das funções de pagamento recusa conta pendente (payments-apple v20, payments-google v19, mp-checkout v22; apple-token-store v2 aceita pendente de propósito). Backups: `~/.config/claude-secrets/backups/` (funções e auth-config antes).

@@ -21,7 +21,7 @@
 5. Comissão só vem de pagamento real confirmado e conciliado. Teste, cortesia e Premium de professor não geram comissão. Estornos e reembolsos geram ajuste negativo.
 
 ### Privacidade do aluno
-Da indicação você vê apenas nome, usuário, data do vínculo e situação comercial (necessários à comissão). Estatísticas de desempenho só dos alunos que autorizaram o compartilhamento e que são maiores de idade; nunca redações, senhas, dados financeiros ou respostas individuais desnecessárias. O aluno pode revogar a qualquer momento (isso não apaga comissões já conquistadas). Estatísticas agregadas só aparecem com pelo menos 5 alunos que compartilham.
+Da indicação você vê apenas nome, usuário, data do vínculo e situação comercial (necessários à comissão). Estatísticas de desempenho só dos alunos que autorizaram o compartilhamento (para menores, com a autorização aplicável do responsável); nunca redações, senhas, dados financeiros ou respostas individuais desnecessárias. O aluno pode revogar a qualquer momento (isso não apaga comissões já conquistadas). Estatísticas agregadas só aparecem com pelo menos 5 alunos que compartilham.
 
 ### Exemplo ILUSTRATIVO (valores hipotéticos, não é promessa nem resultado real)
 Suponha uma assinatura mensal de R$ 19,90 paga por um aluno indicado, com líquido hipotético de R$ 17,00 após taxas e impostos, e comissão de 50%: comissão = R$ 8,50. Os valores reais dependem do provedor de pagamento, de taxas e impostos efetivos e da conciliação.
@@ -54,7 +54,7 @@ Suponha uma assinatura mensal de R$ 19,90 paga por um aluno indicado, com líqui
 5. Commission comes only from real, confirmed and reconciled payments. Trials, courtesy and teacher Premium generate none. Refunds and chargebacks create a negative adjustment.
 
 ### Student privacy
-From a referral you see only name, username, link date and commercial status (needed for commission). Performance statistics only for students who consented to sharing and who are adults; never essays, passwords, financial data or unnecessary individual answers. Students can revoke at any time (this does not erase commissions already earned). Aggregate statistics appear only with at least 5 sharing students.
+From a referral you see only name, username, link date and commercial status (needed for commission). Performance statistics only for students who consented to sharing (for minors, with the applicable guardian authorization); never essays, passwords, financial data or unnecessary individual answers. Students can revoke at any time (this does not erase commissions already earned). Aggregate statistics appear only with at least 5 sharing students.
 
 ### ILLUSTRATIVE example (hypothetical figures, not a promise or actual result)
 Suppose a referred student pays a monthly subscription of R$ 19.90, with a hypothetical net of R$ 17.00 after fees and taxes, and a 50% commission: commission = R$ 8.50. Real values depend on the payment provider, effective fees and taxes, and reconciliation.
@@ -87,7 +87,7 @@ Suppose a referred student pays a monthly subscription of R$ 19.90, with a hypot
 5. La comisión solo proviene de pagos reales, confirmados y conciliados. Pruebas, cortesías y Premium de profesor no generan comisión. Reembolsos y contracargos crean un ajuste negativo.
 
 ### Privacidad del alumno
-De la indicación ves solo nombre, usuario, fecha del vínculo y situación comercial (necesarios para la comisión). Estadísticas de desempeño solo de alumnos que autorizaron compartirlas y que son mayores de edad; nunca redacciones, contraseñas, datos financieros ni respuestas individuales innecesarias. El alumno puede revocar en cualquier momento (esto no borra comisiones ya ganadas). Las estadísticas agregadas aparecen solo con al menos 5 alumnos que comparten.
+De la indicación ves solo nombre, usuario, fecha del vínculo y situación comercial (necesarios para la comisión). Estadísticas de desempeño solo de alumnos que autorizaron compartirlas (en menores, con la autorización aplicable del responsable); nunca redacciones, contraseñas, datos financieros ni respuestas individuales innecesarias. El alumno puede revocar en cualquier momento (esto no borra comisiones ya ganadas). Las estadísticas agregadas aparecen solo con al menos 5 alumnos que comparten.
 
 ### Ejemplo ILUSTRATIVO (cifras hipotéticas, no es promesa ni resultado real)
 Supón una suscripción mensual de R$ 19,90 pagada por un alumno indicado, con neto hipotético de R$ 17,00 tras tasas e impuestos, y comisión del 50%: comisión = R$ 8,50. Los valores reales dependen del proveedor de pago, tasas e impuestos efectivos y la conciliación.

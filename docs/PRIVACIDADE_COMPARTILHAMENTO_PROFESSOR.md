@@ -1,5 +1,7 @@
 # Vínculo com professor x compartilhamento de desempenho (30/11/2026)
 
+> **ATUALIZAÇÃO 01/12/2026 (decisão definitiva do dono):** o AprovaAura é para TODAS as idades; o acompanhamento por professor vale para qualquer idade mediante as autorizações aplicáveis (consentimento do aluno + elegibilidade verificada; para menores, `guardian_consent` = autorização do responsável). Migration `20261229000100_study_sharing_authorized_all_ages.sql` reverte a restrição "somente adultos". Trechos abaixo sobre "18+/somente adultos" são histórico.
+
 Estado: **migration aplicada em produção em 30/11/2026** (rollback em `supabase/rollbacks/`); app e portal rebuildados localmente, **não publicados**; minutas sincronizadas, **não publicadas**. Testes: `supabase/tests/local/test_study_sharing.sql` (SQL) e `test/features/partners/study_share_tile_test.dart` (interface).
 
 ## Regras em vigor (migration aplicada em produção em 30/11/2026)
@@ -19,7 +21,7 @@ Integridade idêntica antes/depois (partner_links, partners, entitlements, comis
 ## Alternativas de elegibilidade (para discutirmos; nada contratado)
 | Opção | Custo | Prós | Contras |
 |---|---|---|---|
-| A. Autodeclaração "18+" | zero | sem atrito | **descartada como critério único** (decisão do dono 30/11): não é verificação jurídica suficiente |
+| A. Autodeclaração "18+" | zero | sem atrito | descartada como critério único (30/11); superada em 01/12: elegibilidade por autorização, sem exigir maioridade |
 | B. Sinais de idade das plataformas (Apple Declared Age Range, Google Play Age Signals) | zero | mais confiável no app nativo, sem dado nosso | só Android/iOS; a Web ficaria sem método; depende de disponibilidade da API |
 | C. Consentimento de responsável para menores (e-mail do responsável com confirmação) | baixo (e-mail) | abriria o recurso a adolescentes | fluxo novo, validade jurídica a confirmar com advogado |
 | D. Verificação por terceiros (documento, selfie, cartão) | pago | mais forte | exige documentos/dados sensíveis; fora do que você quer hoje |

@@ -24,7 +24,7 @@
 | IA de redação | Estado anterior: [CONFIRMAR] (a ficha atual anuncia IA) | Correção por IA, 3/dia, só Premium/teste, Groq + Cloudflare, sem identificadores | Declaração de IA (05), Data safety (04), política §5 |
 | Programa de parceiros | — | Campo de código no cadastro/Minha conta; portal de professores (web) e portal admin (web) | Texto na ficha; política §9 |
 | Idiomas do app | PT/EN/ES | PT/EN/ES | Ficha en-US e es-419 NOVAS |
-| Público-alvo | [CONFIRMAR] (checklist antigo propunha 13+) | **18+** | Atualizar declaração de público-alvo (05) |
+| Público-alvo | [CONFIRMAR] (checklist antigo propunha 13+) | **Todas as idades** (decisão do dono 01/12) | Declarar público-alvo conforme `docs/release/GOOGLE_PLAY_DECLARACOES.md` |
 | Política de Privacidade | URL publicada versão 2026-09-28 (sem login social, ainda descreve Gemini) | Nova versão 2026-12-01 (07), ainda não publicada | Publicar (09) |
 | Termos | 404 | Novos Termos 2026-12-01 | Publicar (09) |
 | Data safety | [CONFIRMAR] | Ver 04: nome, e-mail, IDs, outras infos, histórico de compras, interações, conteúdo do usuário | Reenviar formulário |
@@ -36,7 +36,7 @@
 | Ficha | pt-BR "Aprovaura" | 01 (pt-BR, en-US, es-419) | Colar; título muda para "AprovaAura: ENEM e Vestibular" |
 | Cabeçalho `x-aura-client` | Ausente | Presente (política de apps antigos; `legacy_client_policy='allow'`) | Usar o AAB final 98079ca ou posterior |
 | Target/min SDK | [CONFIRMAR] | min 24, target/compile 36, páginas de 16 KB | Nada |
-| Acervo | menor | 10.578 questões servíveis, 82 matérias (30/11) | Texto da ficha |
+| Acervo | menor | 10.630 questões servidas (10.660 no banco), 82 matérias (30/11) | Texto da ficha |
 
 ## 3. Riscos de transição
 - Apps antigos (≤1.2.0) continuam com acesso enquanto `legacy_client_policy='allow'`; só passam a 402 com `'block'` (09, passo de endurecimento).

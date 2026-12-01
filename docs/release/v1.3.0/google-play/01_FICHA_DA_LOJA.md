@@ -1,8 +1,8 @@
 # 01 — Ficha da loja (Google Play)
 
-> Texto pronto para copiar e colar. Versão 1.3.0 (versionCode 12), comercial: Premium + teste 72 h + redação por IA 3/dia, público ADULTO. Contagens por script (caracteres Unicode; limites: título 30, descrição curta 80, completa 4000) e validadas. Idiomas: pt-BR (padrão), en-US, es-419. [CONFIRMAR no console se os limites mudaram.]
+> Texto pronto para copiar e colar. Versão 1.3.0 (versionCode 12), comercial: Premium + teste 72 h + redação por IA 3/dia, para todas as idades. Contagens por script (caracteres Unicode; limites: título 30, descrição curta 80, completa 4000) e validadas. Idiomas: pt-BR (padrão), en-US, es-419. [CONFIRMAR no console se os limites mudaram.]
 > Estado publicado (API, 01/12/2026): só existe a ficha pt-BR, título "Aprovaura", descrição de 2.055 caracteres (cita IA, mapas interativos e "matérias de interesse"); en-US e es-419 NÃO existem na ficha (a assinatura já tem listagens nos 3 idiomas). Contato publicado: marketing@lucksrei.com e https://lucksrei.com/projects/aura/. Categoria: Educação.
-> Antes de colar: reconferir "mais de 80 matérias / mais de 10 mil questões" (30/11: 82 matérias, 10.578 servíveis). A menção à redação por IA só vale com a IA LIGADA no servidor na data da publicação [CONFIRMAR; ver 09, ativação].
+> Antes de colar: reconferir "mais de 80 matérias / mais de 10 mil questões" (01/12: 82 matérias; 10.660 questões no banco, 10.630 servidas). A menção à redação por IA só vale com a IA LIGADA no servidor na data da publicação [CONFIRMAR; ver 09, ativação].
 > Sem promessa de aprovação, sem "grátis para sempre". O preço não está escrito no texto (o Play mostra o da assinatura e evita divergência) [CONFIRMAR se o dono prefere citar R$ 19,90 / R$ 190,00].
 
 ## pt-BR
@@ -19,7 +19,7 @@ Questões, simulados e redação com correção por IA para ENEM e concursos.
 
 **Descrição completa** (2391/4000)
 ```text
-AprovaAura é um app de estudos para adultos que se preparam para o ENEM, vestibulares e concursos. Escolha seu objetivo, pratique por matéria e acompanhe sua evolução.
+AprovaAura é um app de estudos para quem se prepara para o ENEM, vestibulares e concursos. Escolha seu objetivo, pratique por matéria e acompanhe sua evolução.
 
 O QUE VOCÊ FAZ NO APP
 • Escolha seu objetivo (ENEM, Vestibulares ou Concursos) e veja as matérias e questões desse objetivo
@@ -71,7 +71,7 @@ Practice questions, mock exams and AI essay feedback for Brazilian exams.
 
 **Descrição completa** (2382/4000)
 ```text
-AprovaAura is a study app for adults preparing for ENEM, college entrance exams and civil service exams in Brazil. Pick your goal, practice by subject and track your progress.
+AprovaAura is a study app for anyone preparing for ENEM, college entrance exams and civil service exams in Brazil. Pick your goal, practice by subject and track your progress.
 
 WHAT YOU CAN DO
 • Choose your goal (ENEM, Vestibulares or Concursos) and see the subjects and questions for it
@@ -123,7 +123,7 @@ Preguntas, simulacros y redacción con corrección por IA para ENEM y concursos.
 
 **Descrição completa** (2588/4000)
 ```text
-AprovaAura es una app de estudio para adultos que se preparan para el ENEM, exámenes de ingreso a la universidad y concursos públicos en Brasil. Elige tu objetivo, practica por materia y sigue tu progreso.
+AprovaAura es una app de estudio para quienes se preparan para el ENEM, exámenes de ingreso a la universidad y concursos públicos en Brasil. Elige tu objetivo, practica por materia y sigue tu progreso.
 
 QUÉ PUEDES HACER
 • Elige tu objetivo (ENEM, Vestibulares o Concursos) y ve las materias y preguntas de ese objetivo

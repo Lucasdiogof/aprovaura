@@ -116,7 +116,7 @@ Correção feita nesta homologação: o link de indicação `/?ref=CÓDIGO` abri
 - Links de app/universal links para o botão do e-mail de convite (hoje abre só o site).
 - Professor já indicado como aluno e depois promovido a parceiro mantém o vínculo antigo.
 - Cron de conciliação (`pg_cron`/`pg_net`): agendar só na ativação.
-- Compartilhamento de estatísticas para alunos menores de idade: hoje sempre bloqueado; decidir se haverá consentimento do responsável.
+- Compartilhamento de estatísticas para alunos menores de idade: liberado em 01/12 (migration 20261229) mediante autorização aplicável (`guardian_consent` verificado); falta o fluxo de coleta da autorização do responsável e parecer jurídico.
 
 ## Bloqueado (depende do dono ou de terceiro)
 - Endereço do responsável, idade mínima e revisão jurídica dos Termos e da política de menores.

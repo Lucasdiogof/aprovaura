@@ -12,7 +12,7 @@
 
 ## Fase B. Perfil de pagamentos e conta (Configurações)
 6. [DONO] Perfil de pagamentos/comerciante ativo; **declarar o estatuto de comerciante** (aviso: até 01/02/2027). Dados fiscais/bancários para receber.
-7. [DONO] Dados públicos do desenvolvedor (nome, e-mail marketing@lucksrei.com, endereço `[ENDEREÇO DO CONTROLADOR — PENDENTE]`, site).
+7. [DONO] Dados públicos do desenvolvedor (nome, e-mail marketing@lucksrei.com, endereço Rua CB-5, nº 77, Residencial Cléa Borges, CEP 74884-702, Goiânia/GO, Brasil, site).
 8. [DONO] Configurações > Testes de licença: adicionar e-mails dos testadores (03 §8).
 
 ## Fase C. Ficha principal (Crescer > Presença na loja > Ficha principal)
@@ -22,7 +22,7 @@
 12. [DONO] Política de privacidade: https://lucksrei.com/projects/aura/privacy/.
 
 ## Fase D. Conteúdo do app (Política > Conteúdo do app)
-13. [DONO] Público-alvo: **somente 18+** (05 §1).
+13. [DONO] Público-alvo: **todas as idades** (ver `docs/release/GOOGLE_PLAY_DECLARACOES.md` §1).
 14. [DONO] Segurança dos dados: preencher conforme 04 e **publicar** o formulário.
 15. [DONO] Acesso ao app: instruções de 06; e-mail e senha no campo seguro.
 16. [DONO] Classificação de conteúdo (IARC) conforme 05 §2; anexar o certificado resultante.

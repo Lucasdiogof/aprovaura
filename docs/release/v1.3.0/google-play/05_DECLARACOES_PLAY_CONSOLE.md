@@ -1,14 +1,14 @@
 # 05 — Declarações do Play Console (Conteúdo do app)
 
-> Versão 1.3.0 comercial, público ADULTO (decisão do dono; não reaberta). Base: AndroidManifest, `pubspec.yaml`, `docs/release/CHECKLIST_GOOGLE_PLAY_CONSOLE.md` §3–§5, 03 e 04. Rótulos do console mudam: [CONFIRMAR a redação exata de cada pergunta ao preencher].
+> Versão 1.3.0 comercial, para TODAS as idades (decisão definitiva do dono, 01/12). **Fonte atual e campo a campo: `docs/release/GOOGLE_PLAY_DECLARACOES.md`; esta seção 1 foi substituída.** Base: AndroidManifest, `pubspec.yaml`, `docs/release/CHECKLIST_GOOGLE_PLAY_CONSOLE.md` §3–§5, 03 e 04. Rótulos do console mudam: [CONFIRMAR a redação exata de cada pergunta ao preencher].
 
 ## 1. Público-alvo e conteúdo
 | Campo | Resposta | Nota |
 |---|---|---|
-| Faixas etárias de destino | **Somente 18 anos ou mais** | Não marcar nenhuma faixa menor. Alinha Termos/Política (07). O app não verifica idade; o aceite dos Termos declara 18+ [CONFIRMAR que a tela de cadastro/aceite diga 18+; hoje o texto de aceite foi escrito antes desta decisão — ajuste de UI fora deste pacote] |
-| O app atrai crianças inadvertidamente? | Não | Conteúdo de estudo para exames; mascote Aurudo é amigável mas o foco é adulto [CONFIRMAR leitura do console] |
+| Faixas etárias de destino | **Todas as idades** (ver GOOGLE_PLAY_DECLARACOES.md §1) | SUPERADO: antes dizia "somente 18+". Sem verificação de idade, sem CAPTCHA |
+| O app atrai crianças inadvertidamente? | Não | Conteúdo de estudo para exames; o público inclui crianças; ver GOOGLE_PLAY_DECLARACOES.md §1 |
 | Programa Famílias | Não se aplica | — |
-| Publicado na faixa atual: ficha atual do app | Já existente em produção (1.2.0) | Se o console tinha faixas menores marcadas, a mudança para 18+ exige reenvio da declaração |
+| Publicado na faixa atual: ficha atual do app | Já existente em produção (1.2.0) | Ampliar para todas as idades exige reenvio da declaração |
 
 ## 2. Classificação de conteúdo (IARC), campo a campo
 Categoria do questionário: **Referência, notícias ou educação** (não jogo, não rede social, não "utilitário/produtividade" puro) [CONFIRMAR nome da opção].
@@ -25,7 +25,7 @@ Categoria do questionário: **Referência, notícias ou educação** (não jogo,
 | Compras digitais | **Sim** | Assinatura Premium via Play Billing |
 | Acesso irrestrito à internet / navegador | Não | Links só para páginas próprias |
 | Conteúdo gerado por IA | Sim, se o questionário perguntar (correção de redação) [CONFIRMAR] | Ver §4 |
-Resultado esperado: classificação baixa (Livre/Everyone/PEGI 3/ClassInd Livre) [CONFIRMAR resultado real]. O público-alvo adulto é declaração separada e não depende da classificação.
+Resultado esperado: classificação baixa (Livre/Everyone/PEGI 3/ClassInd Livre) [CONFIRMAR resultado real]. O público-alvo é declaração separada e não depende da classificação.
 
 ## 3. Anúncios e acesso
 - **Anúncios**: "Não, meu app não contém anúncios" (sem SDK de anúncios; sem AD_ID).
@@ -60,5 +60,5 @@ Permissões sensíveis (SMS, chamadas, localização, câmera, microfone, arquiv
 - Exclusão de conta: caminho no app (Perfil > Excluir minha conta) + URL https://lucksrei.com/projects/aura/data-deletion/.
 - App de governo: Não (ressalva de independência no texto). Notícias: Não. COVID/saúde: Não. Encontros, jogos de azar, VPN: Não. Apps financeiros: Não.
 - Conformidade de exportação EUA: responder conforme padrão [CONFIRMAR].
-- Categoria: Educação. Contato: marketing@lucksrei.com · https://lucksrei.com/projects/aura/ · endereço público do desenvolvedor: `[ENDEREÇO DO CONTROLADOR — PENDENTE]` [DONO; o Play pode exigir endereço para contas de organização/comerciante].
+- Categoria: Educação. Contato: marketing@lucksrei.com · https://lucksrei.com/projects/aura/ · endereço público do desenvolvedor: Rua CB-5, nº 77, Residencial Cléa Borges, CEP 74884-702, Goiânia/GO, Brasil [DONO; o Play pode exigir endereço para contas de organização/comerciante].
 - Segurança dos dados: ver 04.

@@ -1,13 +1,13 @@
 # Textos das lojas — AprovaAura (versão 1.3.0+12)
 
-> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA 3/dia, parceiros, login social, e-mail confirmado), com público ADULTO (18+) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado", "IA desligada" e "público não restrito a 18+" estão **abandonadas**; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
+> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA 3/dia, parceiros, login social, e-mail confirmado), para TODAS as idades (decisão definitiva do dono, 01/12: sem restrição 18+, sem CAPTCHA; classificação etária indicativa não é exigência de maioridade) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado" e "IA desligada" estão **abandonadas**, assim como qualquer menção a público exclusivamente adulto/18+ ou a "13+" como piso; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
 
 > Rascunho para colar nos consoles. Nada foi publicado. Contagens calculadas por script (Apple: nome e subtítulo 30; texto promocional 170; palavras-chave 100 bytes UTF-8; descrição 4000. Google: título 30; descrição curta 80; completa 4000; notas 500). [VERIFICAR] se algum limite mudou no console ao colar.
 > Fiel ao produto real: **Premium e IA de redação estão desligados** (`enforcement_enabled=false`). Por isso o texto principal NÃO descreve preço, teste nem assinatura; há um **bloco Premium separado**, para acrescentar somente quando a cobrança for ativada e os produtos estiverem aprovados na loja. Redação/correção por IA **não é mencionada** (função desativada; a tela de redação mostra "indisponível" como estado planejado, não como erro). Sem promessa de aprovação e sem afirmação de afiliação com Inep/MEC/bancas.
-> Contagens de conteúdo: leitura de produção em 30/11/2026 (somente leitura): 10.660 questões, **10.578 servíveis** (22 em quarentena, 60 aposentadas), **82/82 matérias** com questão servível. Por isso o texto diz "mais de 80 matérias" e "mais de 10 mil questões" (arredondado para baixo; os números mudam com as rodadas de conteúdo e tradução em andamento). Reconferir na véspera do envio: se as servíveis caírem abaixo de 10.000, voltar a "milhares de questões".
+> Contagens de conteúdo: leitura de produção em 30/11/2026 (somente leitura): 10.660 questões, **10.630 servidas** (30 fora de circulação), **82/82 matérias** com questão servível. Por isso o texto diz "mais de 80 matérias" e "mais de 10 mil questões" (arredondado para baixo; os números mudam com as rodadas de conteúdo e tradução em andamento). Reconferir na véspera do envio: se as servíveis caírem abaixo de 10.000, voltar a "milhares de questões".
 > Modelo comercial: a 1.3.0 vai às lojas **gratuita** (`enforcement_enabled=false`, provedores de pagamento de produção desligados, sem assinaturas anexadas na Apple). Nenhum texto desta versão menciona preço, teste ou assinatura; o bloco Premium só entra na versão que ativar a cobrança (iOS: versão seguinte, ex. 1.3.1; ver CHECKLIST_APP_STORE_CONNECT §6).
 > Categoria: **Apple** primária Educação (Education), secundária opcional Referência (Reference) [VERIFICAR]. **Google Play** categoria Educação (Education); tags sugeridas: Educação, Preparação para exames [VERIFICAR a lista de tags do console].
-> Desenvolvedor: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, [ENDEREÇO DO CONTROLADOR PENDENTE]; suporte marketing@lucksrei.com. Bundle/applicationId `com.lucasdiogof.aprovaura`.
+> Desenvolvedor: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, Rua CB-5, nº 77, Residencial Cléa Borges, CEP 74884-702, Goiânia/GO, Brasil; suporte marketing@lucksrei.com. Bundle/applicationId `com.lucasdiogof.aprovaura`.
 > URLs: Privacidade https://lucksrei.com/projects/aura/privacy/ · Termos https://lucksrei.com/projects/aura/terms/ (404 até publicar; ver docs/PRONTIDAO_LANCAMENTO.md §4) · Suporte https://lucksrei.com/projects/aura/support/ · Exclusão https://lucksrei.com/projects/aura/data-deletion/ · Marketing https://lucksrei.com/projects/aura/ · Web https://aprovaura.lucksrei.com/
 
 
@@ -551,13 +551,13 @@ Novedades: entra con Google o Apple, contraseña opcional, recuperación de cont
 |---|---|---|
 | IDs | `aprovaura_premium_monthly`, `aprovaura_premium_annual` (grupo "AprovaAura Premium") | produto `aprovaura_premium`, base plans `monthly`, `annual` |
 | Mensal | R$ 19,90 | R$ 19,90 |
-| Anual | **R$ 189,90** (não existe ponto de R$ 189,90) | R$ 189,90 |
+| Anual | **R$ 189,90** (não existe ponto de R$ 190,00) | R$ 189,90 (API Play, leitura 01/12) |
 | Oferta de teste na loja | **Nenhuma** (o teste de 72 h é do app, calculado no servidor) | **Nenhuma** |
 Fonte: `docs/release/INFO_ASSINATURAS.md` e `docs/store-listings/{apple,google}/*.md` (nomes/descrições localizadas das assinaturas: reaproveitar; **[VERIFICAR]** que não anunciam IA).
 
 ## LACUNAS e [VERIFICAR] destes textos
-1. Números de conteúdo (corrigido em 30/11/2026): a leitura antiga de 2.609 questões estava desatualizada. Produção em 30/11/2026: 10.660 questões, 10.578 servíveis, 82/82 matérias. Texto usa "mais de 80 matérias" e "mais de 10 mil questões"; reconferir na véspera do envio (os números mudam).
-2. Idioma do conteúdo: em 30/11/2026, 3.970 das 10.578 questões servíveis (37,5%) têm tradução en e es; o restante aparece em português. O texto ("questões em português; inglês e espanhol sendo adicionados") continua correto.
+1. Números de conteúdo (corrigido em 30/11/2026): a leitura antiga de 2.609 questões estava desatualizada. Produção em 30/11/2026: 10.660 questões, 10.630 servidas, 82/82 matérias. Texto usa "mais de 80 matérias" e "mais de 10 mil questões"; reconferir na véspera do envio (os números mudam).
+2. Idioma do conteúdo: em 30/11/2026, 3.970 das 10.630 questões servidas (10.660 no banco) (37,5%) têm tradução en e es; o restante aparece em português. O texto ("questões em português; inglês e espanhol sendo adicionados") continua correto.
 3. "Sem anúncios": coerente com pubspec e AndroidManifest (nenhum SDK de anúncios); reconfirmar no binário final.
 4. As fichas antigas em `docs/store-listings/` citam redação com IA/"3 dias" de versões anteriores; este arquivo as substitui para a 1.3.0. Redação ficou fora do texto por honestidade (IA desativada).
 5. URL de Termos: 404 hoje; só usar na ficha depois que `tool/legal/publish_site.py` publicar (depende do endereço do controlador).

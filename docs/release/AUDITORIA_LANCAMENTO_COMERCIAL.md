@@ -26,7 +26,7 @@ Legenda: **C** Concluída e homologada · **I** Implementada, não homologada ·
 | Aviso "estimativa de treino, não é a nota oficial; ENEM oficial exige português" nos 3 idiomas | **I** | no código desta entrega; só chega ao aluno em nova versão do app |
 | Painel admin "Correção por IA" | **I** | 4 testes de widget + renders visuais + RPCs com 401/403 em produção; **nunca aberto logado** (a criação de admin de teste em produção foi negada e não foi contornada) |
 | Plano Free da conta Cloudflare e consumo compartilhado (10 mil neurons/dia na conta toda) | **D** | token limitado não lê plano (403). O `studio-worker` do Beard usa Workers AI e pode dividir a mesma cota; teto interno do AprovaAura = 6 mil neurons. Estouro = erro, não cobrança, mas pode derrubar o Plano B |
-| Parecer sobre menores + termos Groq (DPA) e Cloudflare | **D + B** (para ligar a IA a alunos reais) | `IA_REDACAO_E_MENORES.md`; app não restrito a 18+ |
+| Parecer sobre menores + termos Groq (DPA) e Cloudflare | **D + B** | `IA_REDACAO_E_MENORES.md`; app para todas as idades |
 | Ligar provedores no painel e `ESSAY_AI_PROVIDER=multi` | **D** | não bloqueia o lançamento: sem IA o app funciona e a redação fica salva |
 | Redação em outro idioma | **C** (decisão pedagógica) | pontua como prática; a nota diz que o ENEM oficial exige português |
 
@@ -74,7 +74,7 @@ Legenda: **C** Concluída e homologada · **I** Implementada, não homologada ·
 | HIBP e PITR | **D** (pagos) | decisão de custo do dono; não bloqueia |
 | Exclusão de conta no app | **C** | `delete-account` ativa |
 | Termos, privacidade, política de menores/DPO/RIPD | **P + D + B** | minutas com `[PENDENTE-DONO]` (CNPJ, razão social, endereço, contato, DPO) e **revisão de advogado**; idade mínima e modelo para menores indefinidos |
-| Compartilhamento com professor só para `adult` | **C** | regra no servidor |
+| Compartilhamento com professor | **C** | [SUPERADO 01/12] antes só `adult`; agora todas as idades mediante autorizações aplicáveis (regra no servidor) |
 
 ## 6. Experiência
 | Item | Rótulo | Estado |

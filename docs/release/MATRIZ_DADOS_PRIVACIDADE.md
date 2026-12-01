@@ -1,10 +1,10 @@
 # Matriz de dados e privacidade (AprovaAura)
 
-> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA 3/dia, parceiros, login social, e-mail confirmado), com público ADULTO (18+) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado", "IA desligada" e "público não restrito a 18+" estão **abandonadas**; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
+> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA 3/dia, parceiros, login social, e-mail confirmado), para TODAS as idades (decisão definitiva do dono, 01/12: sem restrição 18+, sem CAPTCHA; classificação etária indicativa não é exigência de maioridade) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado" e "IA desligada" estão **abandonadas**, assim como qualquer menção a público exclusivamente adulto/18+ ou a "13+" como piso; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
 
 > Data-base: 24/11/2026; **revisada em 30/11/2026** para a versão 1.3.0+12 (login social, IA de redação desligada, compartilhamento com professor indisponível). Base: migrations de `supabase/migrations/` (0100 a 20261201000200), `supabase/functions/`, `FATOS_ETAPA09.md` e `PREMIUM_PARTNERS.md`. Rascunho técnico para o RIPD e para advogado: NÃO é parecer jurídico.
 > Legenda: **V** = verificado no código/migration; **NV** = não verificado (precisa conferir antes de afirmar publicamente); **[PENDENTE-DONO]** = decisão do dono/jurídico. Bases legais abaixo são PROPOSTAS (LGPD art. 7º/14) a validar com advogado, não afirmações finais.
-> Controlador: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, endereço `[ENDEREÇO DO CONTROLADOR — PENDENTE]`; encarregado: o próprio controlador, via marketing@lucksrei.com (dispensa a confirmar com advogado).
+> Controlador: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, endereço Rua CB-5, nº 77, Residencial Cléa Borges, CEP 74884-702, Goiânia/GO, Brasil; encarregado: o próprio controlador, via marketing@lucksrei.com (dispensa a confirmar com advogado).
 
 ## Operadores e destinos
 | Operador | Papel | Dados | País/região |

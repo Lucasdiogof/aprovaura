@@ -6,8 +6,8 @@
 
 | # | Item | Situação |
 |---|---|---|
-| B1 | Gemini: termos exigem 18+ e vedam apps provavelmente acessados por menores | **ATENUADO (24/11)**: envio de redações suspenso (`ESSAY_AI_PROVIDER=disabled`), nenhum dado sai; fichas das lojas e paywall **não anunciam correção por IA** enquanto durar. Ao reativar: restaurar o texto de IA nas fichas (ver §0.1) e rever Data Safety/App Privacy. |
-| B2 | Menores: piso de idade, <12 e consentimento do responsável, assinatura por menores | **App não é 18+** (decisão do dono). Resta com advogado (§0.2). |
+| B1 | Gemini: termos do plano gratuito exigem 18+ | **Resolvido**: Gemini permanece DESLIGADO; produção usa Groq e Cloudflare (homologados 01/12). App para todas as idades. |
+| B2 | Menores | **Decidido (01/12): todas as idades, sem 18+, sem CAPTCHA.** Resta apenas parecer jurídico sobre salvaguardas (RIPD/DPO). |
 | B3 | Termos de Uso NÃO publicados em `legal_documents` (FATOS §8) | A URL de Termos/EULA só vale após `publish_legal_version` na ativação coordenada. Até lá, EULA padrão Apple. |
 | B4 | `PrivacyInfo.xcprivacy` | **RESOLVIDO**: manifesto declara e-mail, nome, ID de usuário, histórico de compras, conteúdo do usuário, interação com produto, diagnóstico e outros dados (todos vinculados, sem rastreamento, finalidade: funcionalidade). Conferir contra os rótulos no App Store Connect. |
 | B5 | Listagens descrevem teste de 3 dias + assinatura, mas `enforcement_enabled`, confirmação de e-mail obrigatória e provedores comerciais estão DESLIGADOS em produção (FATOS §8) | A ficha só deve ir ao ar na ativação coordenada; ver §1.4 e §9. |
@@ -29,8 +29,8 @@ Não exigem advogado (decisão operacional): endereço, canal de suporte, texto 
 
 ### 0.3 Rótulos e classificação (proposta, sem publicar)
 - **Apple App Privacy:** coleta vinculada ao usuário, sem rastreamento: e-mail, nome, ID de usuário, compras, conteúdo do usuário (redações, respostas), interação com o produto, diagnóstico, outros dados (faixa etária). Finalidade só funcionalidade do app. Gemini: **não declarar envio a terceiros enquanto suspenso**; declarar ao reativar.
-- **Apple idade:** responder o questionário com honestidade (sem conteúdo adulto, sem rede social, redações são privadas); NÃO usar Kids Category; público adolescente/adulto.
-- **Google Play:** público-alvo **13–15, 16–17 e 18+** (sem "crianças"); Data Safety: e-mail, nome, ID, compras, conteúdo do usuário, atividade no app; sem anúncios, sem compartilhamento com terceiros além de operadores; criptografia em trânsito; exclusão por app e link. Se o piso de idade ficar abaixo de 13, a Families Policy passa a se aplicar (decisão do item 1).
+- **Apple idade:** responder o questionário com honestidade (sem conteúdo adulto, sem rede social, redações são privadas); NÃO usar Kids Category; público: todas as idades. Faixa indicativa não exige maioridade.
+- **Google Play:** público-alvo: todas as idades (ver `docs/release/GOOGLE_PLAY_DECLARACOES.md`); Data Safety: e-mail, nome, ID, compras, conteúdo do usuário, atividade no app; sem anúncios; criptografia em trânsito; exclusão por app e link.
  (App Review Information)
 
 ### 1.1 Conta de revisão
@@ -82,7 +82,7 @@ Observação: não há regra específica conhecida para trial próprio em app de
 - URL de privacidade: https://lucksrei.com/projects/aura/privacy/ (não quebrar).
 
 ### Classificação etária Apple
-- Novo questionário (4+/9+/13+/16+/18+). Não há conteúdo adulto no app, mas FATOS §6 diz "web irrestrita → 16+". **Resposta final: [PENDENTE-DONO]**; sugestão de ponto de partida: responder o questionário com honestidade quanto a acesso web irrestrito e aceitar 16+ se o questionário indicar. Decisão de idade mínima (B2) pode elevar/alterar. Não usar Kids Category.
+- Novo questionário (4+/9+/13+/16+/18+): classificação indicativa; não implica restrição de cadastro. Resposta final e lista pós-aprovação: `docs/release/APPLE_POS_APROVACAO.md`. Não usar Kids Category.
 
 ## 4. Data Safety Google
 
@@ -145,7 +145,7 @@ Acervo existente (18 imagens `.webp`, por idioma): `docs/screenshots/{pt-BR,en,e
 7. Publicar a ficha (`google/*.md`) e a versão; coordenar com a ativação (§9).
 
 ## 8. Itens que o dono precisa fornecer
-Conta de revisão Apple e Play (sem senha neste arquivo), razão social/CNPJ/endereço/e-mail de suporte/DPO, decisão EULA, idade mínima e política para menores, migração do Gemini para camada paga (ou restrição a 18+), questionário IARC, classificação Apple, screenshots do paywall, feature graphic.
+Conta de revisão Apple e Play (sem senha neste arquivo), razão social/CNPJ/endereço/e-mail de suporte/DPO, decisão EULA, salvaguardas para menores (RIPD/DPO), questionário IARC, classificação Apple, screenshots do paywall, feature graphic.
 
 ## 9. Ativação coordenada (resumo)
 Antes de ligar `enforcement_enabled`: versões novas aprovadas nas duas lojas, Termos publicados via `publish_legal_version`, provedores comerciais configurados, `min_version_*` orientando atualização (docs/PREMIUM_PARTNERS.md §2). Nenhuma ação desse tipo foi executada nesta etapa.

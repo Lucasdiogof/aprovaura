@@ -11,7 +11,7 @@
 | Oferece forma de os usuários solicitarem exclusão dos dados? | **Sim** | No app: Perfil > Excluir minha conta; web: https://lucksrei.com/projects/aura/data-deletion/ |
 | URL de exclusão de conta | https://lucksrei.com/projects/aura/data-deletion/ | Página deve citar "AprovaAura / Lucksrei" como na ficha [CONFIRMAR] |
 | Política de Privacidade | https://lucksrei.com/projects/aura/privacy/ | Versão nova só após publicar (07 e 09) |
-| Segue a Política para Famílias? | Não se aplica | Público-alvo adulto, não infantil |
+| Segue a Política para Famílias? | Não se aplica | Público-alvo: todas as idades; ver GOOGLE_PLAY_DECLARACOES.md (Famílias: ver §1 lá) |
 | Validação independente de segurança (MASA)? | Não | — |
 
 ## B. Tipos de dados (para cada tipo: Coletado / Compartilhado / Efêmero / Obrigatório ou opcional / Finalidades)
@@ -30,7 +30,7 @@
 | Informações e desempenho do app (falhas, diagnósticos) | **Não** | — | — | — | — | Nenhum SDK de crash/analytics |
 | Dispositivo ou outros IDs | **Não** | — | — | — | — | Sem GAID/ANDROID_ID próprios; plataforma apenas como texto em `user_activity` |
 
-**Nota IA (redação):** o texto da redação, tema e critérios são enviados à Edge Function `evaluate-essay` e dela a Groq / Cloudflare Workers AI, **sem identificadores** (sem nome, e-mail, id). Resposta proposta: **Não compartilhado** (provedor agindo em nome do app, sem uso próprio; Groq: logs até 30 dias; Cloudflare: sem retenção/treino, segundo documentação de 26/11) [CONFIRMAR: termos do plano gratuito vigente e provedor efetivamente ligado na ativação]. Alternativa conservadora, se o jurídico preferir: marcar **Outro conteúdo gerado pelo usuário = Compartilhado**, finalidade Funcionalidade. Gemini permanece desligado (termos 18+/uso para melhorar produtos).
+**Nota IA (redação):** o texto da redação, tema e critérios são enviados à Edge Function `evaluate-essay` e dela a Groq / Cloudflare Workers AI, **sem identificadores** (sem nome, e-mail, id). Resposta proposta: **Não compartilhado** (provedor agindo em nome do app, sem uso próprio; Groq: logs até 30 dias; Cloudflare: sem retenção/treino, segundo documentação de 26/11) [CONFIRMAR: termos do plano gratuito vigente e provedor efetivamente ligado na ativação]. Alternativa conservadora, se o jurídico preferir: marcar **Outro conteúdo gerado pelo usuário = Compartilhado**, finalidade Funcionalidade. Gemini permanece desligado (termos do plano gratuito exigem 18+ e usam o conteúdo para melhorar produtos).
 
 ## C. Compartilhamento (campo "Dados compartilhados")
 Resposta: **nenhum tipo marcado como compartilhado**.

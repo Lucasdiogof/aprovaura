@@ -1,8 +1,8 @@
 # Instruções para revisores — AprovaAura (Google Play e App Store)
 
-> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA 3/dia, parceiros, login social, e-mail confirmado), com público ADULTO (18+) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado", "IA desligada" e "público não restrito a 18+" estão **abandonadas**; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
+> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA 3/dia, parceiros, login social, e-mail confirmado), para TODAS as idades (decisão definitiva do dono, 01/12: sem restrição 18+, sem CAPTCHA; classificação etária indicativa não é exigência de maioridade) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado" e "IA desligada" estão **abandonadas**, assim como qualquer menção a público exclusivamente adulto/18+ ou a "13+" como piso; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
 
-> Data-base: 30/11/2026 (consolidação para a versão **1.3.0 (12)**, `com.lucasdiogof.aprovaura`). Texto para colar nos campos "App access" (Google) e "Notes" (Apple), mais anotações internas do dono. **Nenhuma senha aparece aqui**: e-mail e senha da conta demo vão **somente** nos campos seguros dos consoles. Onde o texto precisa da senha, use o marcador `[SENHA FORNECIDA PELO DONO NO CONSOLE]` (nunca inventar nem copiar a senha para este repositório). Marcadores: **[DONO]**, **[VERIFICAR]**, `[ENDEREÇO DO CONTROLADOR — PENDENTE]`.
+> Data-base: 30/11/2026 (consolidação para a versão **1.3.0 (12)**, `com.lucasdiogof.aprovaura`). Texto para colar nos campos "App access" (Google) e "Notes" (Apple), mais anotações internas do dono. **Nenhuma senha aparece aqui**: e-mail e senha da conta demo vão **somente** nos campos seguros dos consoles. Onde o texto precisa da senha, use o marcador `[SENHA FORNECIDA PELO DONO NO CONSOLE]` (nunca inventar nem copiar a senha para este repositório). Marcadores: **[DONO]**, **[VERIFICAR]**, Rua CB-5, nº 77, Residencial Cléa Borges, CEP 74884-702, Goiânia/GO, Brasil.
 > Seções 1 a 3 e 6 são para colar. A seção 4 registra a estratégia comercial decidida; a seção 5 vale só para a versão que ativar a cobrança.
 
 ## 0. Antes de enviar [DONO]
@@ -38,7 +38,7 @@
 | Professor parceiro / indicação | No cadastro (campo opcional) ou **Perfil → Minha conta** (vínculo único, sem troca livre; não muda nada para o aluno nesta versão gratuita). Professor **não** vê dados de estudo do aluno (recurso indisponível nesta versão) |
 | Política de Privacidade e Termos no app | **Perfil → Política de Privacidade** (rota `/privacidade`; abre as páginas do site) |
 | Política (web) | https://lucksrei.com/projects/aura/privacy/ |
-| Termos (web) | https://lucksrei.com/projects/aura/terms/ (404 até publicar; `[ENDEREÇO DO CONTROLADOR — PENDENTE]`) |
+| Termos (web) | https://lucksrei.com/projects/aura/terms/ (404 até publicar; Rua CB-5, nº 77, Residencial Cléa Borges, CEP 74884-702, Goiânia/GO, Brasil) |
 | Suporte | https://lucksrei.com/projects/aura/support/ · marketing@lucksrei.com |
 | Redação | Tela de redação: escrever e salvar rascunho funciona; a correção automática aparece como **não habilitada no momento** (estado planejado, não erro; nenhuma redação é enviada a IA) |
 | Compras | **Nenhuma nesta versão.** Sem paywall, sem "Minha assinatura", sem botão de compra |
@@ -72,7 +72,7 @@ Para a Play (App access), versão curta: "Sign in with the e-mail and password p
 ## 7. Avisos honestos para quem prepara o envio
 - **Nada de "IA" na ficha nem nas notas como funcionalidade ativa**: a correção está desligada.
 - Não prometer aprovação em provas e não sugerir afiliação com Inep/MEC.
-- Menores: o app não é restrito a 18+; sem Kids Category; público declarado 13+ [VERIFICAR com advogado].
+- Público: o app é para todas as idades (crianças, adolescentes e adultos), sem restrição 18+; sem anúncios; sem rede social aberta; sem CAPTCHA. A classificação etária das lojas é indicativa, não exige maioridade para cadastro.
 - Login Apple ainda **não** exercido com conta Apple real (0 identidades Apple em produção); Google com 2 identidades reais. Homologar antes de pedir revisão: o revisor Apple espera que o botão funcione.
 - Redirect URL temporária `http://127.0.0.1:8099/` ainda na lista permitida do Auth; remover ao fim da homologação do Google (autorização do dono).
 - O link de Termos só pode ir para a ficha/notas depois de publicado; enquanto isso, na Apple vale o EULA padrão (CHECKLIST_APP_STORE_CONNECT §9).
