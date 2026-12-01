@@ -10,7 +10,7 @@ LEGAL = os.path.join(ROOT, "docs", "legal")
 SITE = os.path.join(ROOT, "docs", "site-lucksrei", "projects", "aura")
 DOCS = {"privacy": "POLITICA_DE_PRIVACIDADE", "terms": "TERMOS_DE_USO"}
 LANGS = {"pt-BR": "pt-BR", "en": "en", "es": "es"}
-PEND = re.compile(r"\[(PENDENTE[^\]]*|DECISÃO DO DONO[^\]]*|ENDEREÇO DO CONTROLADOR[^\]]*)\]")
+PEND = re.compile(r"\[(PENDENTE[^\]]*|CONDICIONAL[^\]]*|DECISÃO DO DONO[^\]]*|ENDEREÇO DO CONTROLADOR[^\]]*)\]")
 
 ADDRESS = None  # --address "..." substitui o marcador de endereço (único dado cadastral que só o dono fornece)
 ADDR = re.compile(r"\*\*\[(?:PENDENTE-DONO: (?:endereço|address|dirección)|ENDEREÇO DO CONTROLADOR — PENDENTE)\]\*\*")

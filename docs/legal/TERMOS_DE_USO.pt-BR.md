@@ -1,12 +1,12 @@
 # Termos de Uso — AprovaAura
 
-Versão 2026-12-01.
+Versão 2027-01-15.
 
 ## 1. Quem somos
 
 O AprovaAura ("Serviço") é oferecido por Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, com sede em Rua CB-5, nº 77, Residencial Cléa Borges, CEP 74884-702, Goiânia, Goiás, Brasil ("nós"). Atendimento: marketing@lucksrei.com e https://lucksrei.com/projects/aura/support/.
 
-Ao criar uma conta ou usar o Serviço, você declara ter lido estes Termos e a Política de Privacidade (https://lucksrei.com/projects/aura/privacy/). O Serviço pode ser usado por **pessoas de todas as idades**. Crianças e adolescentes devem usá-lo com ciência de pais ou responsável legal e, quando a lei exigir (LGPD, art. 14), com a autorização deles; a contratação de planos pagos deve ser feita por maior de 18 anos ou por responsável legal, ou com sua autorização. Veja a Política de Privacidade, item 10.
+Ao criar uma conta ou usar o Serviço, você declara ter lido estes Termos e a Política de Privacidade (https://lucksrei.com/projects/aura/privacy/). O Serviço pode ser usado por **pessoas de todas as idades**. Crianças e adolescentes devem usá-lo com ciência de pais ou responsável legal; para menores de 16 anos o uso depende de **autorização do responsável**, e para menores de 18 anos o compartilhamento com professor e a correção por IA também dependem dela (item 3.1; limites atuais, configuráveis). A contratação de planos pagos deve ser feita por maior de 18 anos ou por responsável legal, ou com sua autorização. Veja a Política de Privacidade, item 10.
 
 ## 2. Finalidade educacional
 
@@ -17,11 +17,20 @@ O AprovaAura é uma ferramenta de estudo (questões, simulados, acompanhamento d
 - Você precisa de uma conta com e-mail válido e senha, ou pode **entrar com Google ou Apple**; nesse caso o provedor nos informa seu nome, e-mail e identificador (veja a Política de Privacidade, item 2.1). Não há opção para conectar ou desconectar provedores: entrar com o mesmo e-mail já comprovado de uma conta existente abre essa conta; com e-mail diferente, cria uma conta nova. Você pode definir uma senha depois, em Perfil → Minha conta → Segurança. Para deixar de usar o provedor ou apagar seus dados, veja a Política de Privacidade (item 2.1) e o item 17. Mantenha suas credenciais em sigilo; você responde pelo que for feito com elas, salvo se comunicar o uso indevido assim que souber.
 - Podemos exigir a confirmação do e-mail por um código enviado a você. O teste gratuito começa somente após a confirmação efetiva do e-mail.
 - Você usa uma **conta única** em todas as plataformas (Android, iOS e Web). Informe dados verdadeiros e atualizados.
-- Não pedimos idade nem data de nascimento no cadastro.
+- Pedimos a **data de nascimento** em tela própria (item 3.1). Informe a data verdadeira.
+
+### 3.1 Idade e autorização do responsável
+
+- Informar a data de nascimento permite aplicar as regras de idade deste item. Se você é menor de 16 anos, o acesso ao conteúdo e às compras só é liberado depois que um **pai, mãe ou responsável legal** autorizar o uso, por um link de uso único enviado ao e-mail que você informar (válido por 7 dias). Antes disso você só pode informar a idade, pedir a autorização, ver estes Termos e a Política, sair e excluir a conta.
+- Para menores de 18 anos, a **correção por IA** e o **compartilhamento de desempenho com professor** dependem de autorizações do responsável, **separadas** entre si e do uso do app, e cada uma pode ser revogada isoladamente. [CONDICIONAL-IA18: confirmar o corte de 18 anos para a IA no servidor da 1.3.1.]
+- Quem autoriza **declara ser maior de 18 anos e responsável legal** pelo menor. Um e-mail confirmado **não é verificação de identidade**: fazemos esforços razoáveis, e não afirmamos que a idade ou o responsável foram "verificados" (Política de Privacidade, itens 10.3 e 10.4).
+- O responsável pode, pelo mesmo link, ver a situação, revogar cada autorização e excluir a conta do menor. Revogada a autorização de uso, o acesso do menor volta a ser bloqueado.
+- Nos casos em que a autorização é exigida, o **teste de 72 horas só começa** depois dela. Menores sem a autorização exigida não contratam nem restauram planos.
+- Não declare data de nascimento falsa para contornar estas regras. Podemos suspender contas quando houver indício de fraude, observado o item 16.
 
 ## 4. Teste gratuito de 72 horas
 
-- Duração: **72 horas** a partir da confirmação efetiva do e-mail.
+- Duração: **72 horas** a partir da confirmação efetiva do e-mail e, se o item 3.1 exigir autorização do responsável, a partir do cumprimento dessa exigência.
 - **Sem cobrança automática** ao final do teste: o teste não exige forma de pagamento. Terminado o prazo, o acesso completo é suspenso até você contratar um plano; nada é cobrado sem a sua ação.
 - Elegibilidade: um teste por conta nova. **Usuários que já existiam antes da vigência destes Termos não recebem novo teste.** Não oferecemos "grátis para sempre".
 
@@ -41,6 +50,7 @@ O app mostra o preço da loja ou do meio de pagamento antes de você contratar. 
 - **Android**: Google Play Billing. **iOS**: App Store (StoreKit). Nessas lojas a assinatura é **renovada automaticamente** ao fim de cada período, até ser cancelada, cobrada pela forma de pagamento que você cadastrou na loja.
 - **Web**: Mercado Pago, com (a) **cartão com cobrança recorrente** (renovação automática) ou (b) **Pix avulso**, que paga um período e tem **renovação manual** (não há cobrança automática; ao fim do período você decide se paga de novo).
 - Nós não vemos nem armazenamos o número do seu cartão; o pagamento é processado pela loja ou pelo Mercado Pago.
+- A conta de loja ou o meio de pagamento deve ser de pessoa maior de 18 anos ou do responsável legal. O responsável responde pelas assinaturas feitas por menor sob a sua autorização; as lojas oferecem controles parentais (por exemplo, aprovação de compras).
 - Antes de contratar, mostramos de forma clara o plano, o preço total do período, a renovação e como cancelar.
 
 ## 7. Cancelamento
@@ -71,20 +81,21 @@ Podemos conceder períodos de acesso de cortesia (por exemplo, por indicação o
 
 ## 12. Inteligência artificial e correção de redação
 
-- A correção de redação usa **inteligência artificial** (provedores externos, escolhidos automaticamente), está disponível para quem tem acesso Premium ou teste ativo e serve **somente** para corrigir redações (não há chatbot), com limite de **3 correções por dia**.
+- A correção de redação usa **inteligência artificial** (provedores externos, escolhidos automaticamente: hoje Groq e Cloudflare Workers AI), está disponível para quem tem acesso Premium ou teste ativo e serve **somente** para corrigir redações (não há chatbot), com limite de **3 correções por dia**.
+- Para **menores de 18 anos**, a correção por IA só é liberada com autorização do responsável (item 3.1). Sem ela, a redação fica salva e nada é enviado ao provedor.
 - A nota e os comentários são **apoio ao estudo e uma estimativa de treino, não uma nota oficial** nem um parecer de banca ou de professor, e podem conter erros ou imprecisões.
-- Para a correção, enviamos ao provedor apenas o tema, os textos de apoio, o texto da redação e os critérios, **sem seus identificadores** (nome, e-mail, ID de conta). Detalhes e condições de uso de dados estão na Política de Privacidade.
+- Para a correção, enviamos ao provedor apenas o tema, os textos de apoio, o texto da redação e os critérios, **sem seus identificadores** (nome, e-mail, ID de conta, data de nascimento). Detalhes e condições de uso de dados estão na Política de Privacidade.
 - Não envie na redação dados pessoais seus ou de terceiros, nem informações sensíveis ou confidenciais, nem conteúdo ilegal ou ofensivo.
-- Para reportar uma resposta inadequada da IA, escreva para marketing@lucksrei.com.
-- Se a correção ficar indisponível (limite diário, falha ou franquia dos provedores), seu texto continua salvo e você pode tentar depois; a cota só é consumida em correções concluídas.
+- Para reportar uma resposta inadequada da IA, use o botão **"Denunciar esta correção"** no resultado ou escreva para marketing@lucksrei.com.
+- Se a correção ficar indisponível (limite diário, falha, falta de autorização ou franquia dos provedores), seu texto continua salvo e você pode tentar depois; a cota só é consumida em correções concluídas.
 
 ## 13. Indicação de professor e compartilhamento de desempenho
 
 - Você pode, **opcionalmente**, vincular-se a um professor parceiro, no cadastro ou depois em **Minha conta**. O **vínculo comercial** é **distinto** do **compartilhamento de desempenho** e não depende dele.
 - O professor recebe comissão sobre pagamentos feitos **depois** do vínculo; isso não altera o preço que você paga. No portal ele vê indicadores comerciais agregados, a situação comercial de cada vínculo sob rótulo pseudônimo e suas comissões, **sem** seus dados pessoais.
-- O professor só acompanha seu desempenho individual se o compartilhamento estiver **autorizado**. Isso vale para usuários de qualquer idade. Nesta versão não há chave no app: a autorização é pedida pelo canal de suporte, registrada e sua elegibilidade é verificada por nós. Para **menores de 18 anos**, a autorização deve ser dada por **pai, mãe ou responsável legal** e só vale depois de verificada (método "consentimento do responsável"). Sem autorização verificada, o compartilhamento permanece bloqueado.
+- O professor só acompanha seu desempenho individual se o compartilhamento estiver **autorizado**. Isso vale para usuários de qualquer idade. Você liga ou desliga o compartilhamento em **Minha conta → Acompanhamento pelo professor** [CONDICIONAL-UI: confirmar o nome e o caminho do cartão na versão final do app]. Para **menores de 18 anos**, é preciso antes a autorização **separada** do **pai, mãe ou responsável legal** para esse compartilhamento (item 3.1); sem ela, o compartilhamento permanece bloqueado. Para adultos, depende da autorização registrada e da elegibilidade verificada por nós.
 - Com a autorização, o professor vê: a identificação necessária (nome e nome de usuário), questões respondidas, acertos e erros, desempenho por matéria, atividade, evolução e a situação Premium (teste, assinatura, expirado ou cortesia). **Nunca** vê e-mail, senha, credenciais, dados de pagamento ou outros dados financeiros, nem o texto completo da redação.
-- Você (ou o responsável, no caso de menor) pode **revogar** a autorização a qualquer momento pelo canal de suporte. A revogação interrompe o acesso individual, **não desfaz o vínculo** e não apaga comissões já geradas.
+- Você (ou o responsável, no caso de menor) pode **revogar** a autorização a qualquer momento, no app, pelo link do responsável ou pelo canal de suporte. A revogação interrompe o acesso individual, **não desfaz o vínculo** e não apaga comissões já geradas.
 
 ## 14. Propriedade intelectual
 
@@ -100,7 +111,7 @@ Em caso de violação grave, podemos suspender ou encerrar sua conta. **Antes**,
 
 ## 17. Exclusão de conta e suporte
 
-- Você pode excluir sua conta **dentro do app** (Perfil → Excluir conta) ou em https://lucksrei.com/projects/aura/data-deletion/. O que é apagado, anonimizado ou retido por obrigação legal está na Política de Privacidade. **Excluir a conta não cancela assinaturas nas lojas**: cancele-as na loja para não ser cobrado.
+- Você pode excluir sua conta **dentro do app** (Perfil → Excluir conta) ou em https://lucksrei.com/projects/aura/data-deletion/. Para conta de menor, o responsável também pode excluí-la pelo link de autorização. O que é apagado, anonimizado ou retido por obrigação legal está na Política de Privacidade. **Excluir a conta não cancela assinaturas nas lojas**: cancele-as na loja para não ser cobrado.
 - Suporte: https://lucksrei.com/projects/aura/support/ e marketing@lucksrei.com.
 
 ## 18. Alterações destes Termos
