@@ -1,0 +1,49 @@
+# Financeiro e preços: Mercado Pago em produção, Apple, Google (01/12/2026)
+
+Preços definitivos BR (todas as lojas e Web): **mensal R$ 19,90 (1990)** e **anual R$ 189,90 (18990)**, BRL.
+Legenda: **EXEC** = executado nesta rodada; **LIDO** = lido (somente leitura) em produção/código; **LOCAL** = teste automatizado em banco/Deno descartável.
+Nenhuma cobrança real foi feita; nenhum valor de segredo foi impresso (comparações por SHA-256 e por prefixo de app id).
+
+## Resumo e bloqueios
+
+| Item | Estado |
+|---|---|
+| Secrets MP de produção = app 7949818330766439 | OK (EXEC) |
+| Checkout cartão (preapproval) mensal/anual em produção | OK (EXEC), sem pagar, cancelado |
+| **Checkout Pix em produção** | **BLOQUEADO pelo dono**: a conta recebedora (LUCKSREI, id 207507198) não tem chave Pix habilitada. O MP responde 400 `13253 "Collector user without key enabled for QR render"`; a função devolve 502 `unavailable` e o app mostra falha. Ação do dono: cadastrar uma chave Pix na conta Mercado Pago (Seu negócio > Pix > Chaves). Pix de teste não é possível no sandbox ("Unauthorized use of live credentials"). Até lá, o botão Pix da Web falha com mensagem genérica (cartão funciona). |
+| Caminho de pagamento sem conceder acesso | Nenhum existe (EXEC/LOCAL, item 7) |
+| Catálogo Google/MP anual 18990 | Já estava 18990 em produção; migration nova registra (aplicada, no-op) |
+
+## Itens (evidência)
+
+**1. Secrets e credenciais (EXEC + LIDO).** Digests da API de secrets do Supabase comparados com o cofre: `MP_ACCESS_TOKEN` = `aprovaura.production.app-access-token` (APP_USR-7949818330766439, `/users/me` id 207507198, conta real, sem tag `test_user`); `MP_WEBHOOK_SECRET` = `app-webhook-secret-2026-12`; `MP_COLLECTOR_ID` = 207507198; `MP_NOTIFICATION_URL` = `https://cesuqfgrtcitatxvokez.supabase.co/functions/v1/mp-webhook`; `PORTAL_BACK_URL` = `https://aprovaura.lucksrei.com/minha-assinatura`. `MP_SANDBOX_ACCESS_TOKEN`/`MP_SANDBOX_WEBHOOK_SECRET`/`MP_SANDBOX_COLLECTOR_ID` = app de teste 6852559095776614 (usuário de teste 3869775433, tag `test_user`). Nenhum token de teste em `MP_ACCESS_TOKEN`. A função de produção roda com `MP_ENV` ausente = production; o token sandbox só é usado por `env='sandbox'` explícito ou, apenas em GET, para reler recurso de conta de teste no webhook.
+Endurecimento (EXEC, deploy de mp-checkout, mp-webhook, payments-reconcile): o fallback 401/403/404 para o token sandbox agora vale **somente GET sem env**; `env` explícito nunca troca de token; PUT/POST nunca caem no sandbox; o cancelamento de assinatura e o estorno passam o ambiente da assinatura. Teste novo em `mp_processors_test.ts` (LOCAL).
+
+**2. Checkout público de produção sem cobrar (EXEC).** Usuário QA `qa-redacao-aluno2` chamou `mp-checkout` (action `create`) em produção; MP lido por `GET /preapproval/{id}`: `application_id` 7949818330766439, `collector_id` 207507198, `status pending`, `back_url` = `https://aprovaura.lucksrei.com/minha-assinatura`, `external_reference` = token opaco de 36 caracteres (sem e-mail), `init_point` em `www.mercadopago.com.br/subscriptions/checkout?...`. Tudo cancelado depois (confirmado `cancelled`). Pix: ver bloqueio acima (usuário temporário com e-mail válido criado e removido).
+
+**3. Valores (EXEC).** Mensal: 19,90 BRL, frequência 1 mês (cobrança de 1990). Anual: 189,90 BRL, frequência 12 meses (18990). Valor, moeda e plano vêm de `payment_catalog` no servidor, nunca do cliente.
+
+**4. Pix (LOCAL; QR bloqueado em produção).** Criação do QR em produção não é possível sem chave Pix (acima). Webhook de Pix aprovado, expirado, reembolsado e chargeback: `mp_processors_test.ts` (21 testes ok), incluindo bruto/plano do catálogo, taxa informada, valor fora do catálogo = `invalid`, pagamento de outra origem = `foreign`.
+
+**5. Cartão recorrente (EXEC + LOCAL).** preapproval com `auto_recurring` correto (item 3). Aprovação via `authorized_payments`, renovação, cancelamento, reembolso/chargeback: testes locais; sandbox real homologado antes (ver `docs/qa/MERCADOPAGO_HOMOLOGACAO.md`). Troca de plano/método: a cobrança pendente antiga agora também é **cancelada no MP** (antes só o Pix era cancelado); verificado em produção.
+
+**6. back_urls (EXEC).** `https://aprovaura.lucksrei.com/minha-assinatura` e com `?status=failure`: HTTP 200 (rota SPA existente). O MP só aceita uma `back_url` por assinatura. O retorno do checkout nunca concede acesso: a tela chama `status`, que relê o MP e só o webhook/`reconcilePreapproval` concedem. Falha, cancelamento ou autorização sem cobrança aprovada = `wait_first_payment`, sem Premium.
+
+**7. Pagamento avulso sem acesso (EXEC + LOCAL).** Varredura em `supabase/functions`, `lib`, `web`: não existe criação de preferência/Checkout Pro nem `init_point` de preferência; `mp-checkout` só aceita `pix` (pagamento `/v1/payments`) e `card` (`/preapproval`), `payment_method_id` de cartão avulso no webhook é ignorado. Apenas `tool/qa/mp_prepare_checkout.py` (QA, conta de teste) cria preferência. Teste novo: `test/features/payments/no_standalone_checkout_test.dart` falha se qualquer código de produção passar a criar preferência ou enviar método diferente de pix/card.
+
+**8. Conciliação (EXEC leitura).** `payments-reconcile` exige `CRON_SECRET` (não lido) e escreve; não foi executada. Equivalente somente leitura: MP produção `payments/search` últimos 3 dias = 0 pagamentos; `preapproval/search` = 2 (ambos meus testes, cancelados, 0 autorizados); no banco: 0 `payments`, 0 `mp_pending_charges` pendentes, 0 `payment_conflicts`, 0 eventos fora de `processed`, 0 assinaturas MP production. Nada a reconciliar. Função redeployada com a mesma lógica.
+
+**9. Isolamento sandbox (LOCAL + LIDO + EXEC).** `payments_ingest_event` só grava `payments`, receita e comissão com `p_env='production'`; `compute_access` ignora `external_ref like 'sandbox:%'` salvo `payment_test_users`. Teste novo `supabase/tests/local/test_financeiro_provedores.sql` cobre (usuário comum não recebe acesso sandbox; usuário de teste recebe). Produção: 0 pagamentos; 8 entitlements sandbox (Apple, Google, MP de contas de teste); o do `qa-redacao-aluno` (MP) não está em `payment_test_users`, logo não vale.
+Limpeza (EXEC, backup em `C:\Users\lucas\tools\aura-backups\fin_20261201_qa_cleanup_rows.json`): removidas 2 linhas de `mp_pending_charges` e 2 tokens de compra (`qa-redacao-aluno`, `qa-redacao-aluno2`; o do aluno2 foi recriado e removido de novo ao final); usuário temporário `qa-mp-prodcheck` criado e deletado; `tool/qa/_mp_state.json` removido. **Mantidos** como evidência: assinaturas/entitlements sandbox, `payment_events` (2 MP, 40 Google, 12 Apple), `payment_test_users` (4, do dono) e a auditoria.
+
+**10. Auditoria de preços (EXEC).** Corrigido: `google_processors_test.ts` e `pix_payment_panel_test.dart` (19000/R$ 190,00 para 18990/R$ 189,90); `admin_get_config` (portal lia anual fixo 19000) agora lê `payment_catalog`; migration nova `20261231000400_annual_price_18990.sql` (UPDATE só em `payment_catalog` google/mercadopago anual production com `price_cents=19000`; aplicada em produção, no-op porque já estava 18990; backup em `C:\Users\lucas\tools\aura-backups\fin_20261201_catalog_cfg_adminconfig.json`). Valores históricos de transações não foram tocados. Migrations antigas (`20261129000100`, `20261126000100`) mantêm 19000 por serem históricas. Não alterados (fixtures de parser de relatório do Google, genéricos): `test/features/portal/report_parser_test.dart`. "sem cartão" só aparece como "72 h de teste sem cartão" (afirmação válida, fora do escopo de preço).
+Ainda desatualizado em **docs/release e docs gerais (listado, não editado)**: `docs/release/CHECKLIST_APP_STORE_CONNECT.md:64`, `CHECKLIST_GOOGLE_PLAY_CONSOLE.md:91,97`, `FATOS_ETAPA09.md:8`, `INSTRUCOES_REVISORES.md:55`, `PENDENCIAS_EXTERNAS.md:77,93`, `PENDENCIAS_DO_DONO.md:7-8`, `v1.3.0/google-play/03_ASSINATURAS_E_PLANOS.md:20,27,28`; fora de release: `docs/PREMIUM_PARTNERS.md:7`, `docs/PRONTIDAO_LANCAMENTO.md:31`, `docs/qa/APPLE_STOREKIT_HOMOLOGACAO.md:82`, `docs/qa/FINANCEIRO_HOMOLOGACAO.md:8` (exemplo 190,00), e históricos `docs/qa/GOOGLE_PLAY_HOMOLOGACAO.md` e `MERCADOPAGO_HOMOLOGACAO.md` (registram o que foi testado, manter). Termos de uso e textos de loja já dizem R$ 189,90.
+
+**11. Financeiro dos 3 provedores (LOCAL + LIDO).** Container próprio `pgtest_fin` (Postgres 17, `PGTEST_CONTAINER=pgtest_fin python supabase/tests/local/run_all_tests.py`): todos os grupos SQL passaram, incluindo o novo `test_financeiro_provedores.sql` (21 asserções): MP bruto 189,90, taxa 10,00, líquido, comissão de 50% do líquido (8995); imposto estimado deixa o pagamento `pending` e a comissão fora do razão até a conciliação; conciliação troca pelo oficial (8745) e lança o razão; reenvio do mesmo evento e do mesmo pagamento não duplica; reembolso parcial reverte comissão proporcional; chargeback zera; reenvio do mesmo reembolso não duplica; Google sem professor = sem comissão e taxa estimada; Apple 189,90 vem da transação, comissão reconciliada e revertida no reembolso total; token desconhecido e taxa maior que o bruto falham fechado; sandbox sem receita. Deno: mp (21), google (12), apple (8), assinatura MP, tudo ok (46+). Repasses e histórico: `test_partner_payout.sql` e fluxos de `commission_ledger` passaram (35 asserções).
+Observação financeira: no MP o imposto nunca vem da API e `tax_mode` está `pending`, então todo pagamento MP nasce `pending` de conciliação e a comissão só entra no razão após a conciliação (regra preservada, por desenho). Em produção ainda há 0 pagamentos reais.
+
+## Pendências do dono / próximos passos
+
+1. Cadastrar chave Pix na conta Mercado Pago 207507198 (sem isso Pix falha em produção; cartão funciona).
+2. Atualizar os docs de loja/release listados no item 10 (outro agente).
+3. Primeiro pagamento real de cartão em produção: acompanhar o webhook (`payment_events`) e conciliar o imposto.

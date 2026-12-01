@@ -34,11 +34,11 @@ Deno.serve(async (req) => {
       return json({ status: c?.status ?? 'none' });
     }
     if (action === 'cancel') { // cancela a assinatura de cartão; acesso segue até o fim do período
-      const { data: s } = await db.from('provider_subscriptions').select('original_ref')
+      const { data: s } = await db.from('provider_subscriptions').select('original_ref,environment')
         .eq('user_id', me.user.id).eq('provider', 'mercadopago').like('original_ref', 'pre:%')
         .in('state', ['active', 'grace']).maybeSingle();
       if (!s) return json({ error: 'no_subscription' }, 404);
-      await mp(`/preapproval/${s.original_ref.slice(4)}`, { method: 'PUT', body: JSON.stringify({ status: 'cancelled' }) });
+      await mp(`/preapproval/${s.original_ref.slice(4)}`, { method: 'PUT', body: JSON.stringify({ status: 'cancelled' }) }, s.environment);
       return json({ ok: true });
     }
     if (action !== 'create' || !['monthly', 'annual'].includes(b.plan) || !['pix', 'card'].includes(b.method)) {
@@ -69,7 +69,9 @@ Deno.serve(async (req) => {
     for (const o of old ?? []) { // mesma tentativa reaproveitada; plano/método novo substitui a antiga
       if (o.plan === b.plan && o.method === b.method && (!o.expires_at || new Date(o.expires_at) > new Date())) return json({ charge: o });
       await db.from('mp_pending_charges').update({ status: 'superseded' }).eq('id', o.id);
-      if (o.method === 'pix' && o.mp_ref) await mp(`/v1/payments/${o.mp_ref}`, { method: 'PUT', body: JSON.stringify({ status: 'cancelled' }) }).catch(() => {});
+      // Cancela no MP o que não vai mais ser usado (Pix pendente / assinatura ainda não autorizada); sempre no ambiente atual.
+      if (o.mp_ref) await mp(o.method === 'pix' ? `/v1/payments/${o.mp_ref}` : `/preapproval/${o.mp_ref}`,
+        { method: 'PUT', body: JSON.stringify({ status: 'cancelled' }) }, env).catch(() => {});
     }
     const pendingId = crypto.randomUUID();
     if (b.method === 'pix') {

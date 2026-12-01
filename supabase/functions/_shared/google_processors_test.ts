@@ -9,7 +9,7 @@ const eq = (a: unknown, b: unknown, m: string) => assert(JSON.stringify(a) === J
 
 const CAT = [
   { plan: 'monthly', external_product_id: 'aprovaura_premium', base_plan_id: 'monthly', price_cents: 1990 },
-  { plan: 'annual', external_product_id: 'aprovaura_premium', base_plan_id: 'annual', price_cents: 19000 },
+  { plan: 'annual', external_product_id: 'aprovaura_premium', base_plan_id: 'annual', price_cents: 18990 },
 ];
 
 function fakeDb(ingestResult = 'processed') {
@@ -55,10 +55,10 @@ Deno.test('ativa mensal: concede, paga 19,90 do catálogo e confirma (ack) só d
   assert(calls.some((c) => c.includes('subscriptions/aprovaura_premium/tokens/T:acknowledge')), 'ack enviado');
 }));
 
-Deno.test('anual: plano annual e R$ 190,00', () => run(sub({}, { offerDetails: { basePlanId: 'annual' } }), async () => {
+Deno.test('anual: plano annual e R$ 189,90', () => run(sub({}, { offerDetails: { basePlanId: 'annual' } }), async () => {
   const { db, rpcs } = fakeDb();
   await processGoogleToken(db, 'T', 'e', new Date());
-  eq([rpcs[0].p_plan, rpcs[0].p_payment.gross_cents], ['annual', 19000], 'anual');
+  eq([rpcs[0].p_plan, rpcs[0].p_payment.gross_cents], ['annual', 18990], 'anual');
 }));
 
 Deno.test('compra de teste: ambiente sandbox e SEM pagamento/comissão', () => run(sub({ testPurchase: {} }), async () => {

@@ -219,3 +219,20 @@ Deno.test('pagamento de conta de teste: token de produção recebe 404, relê co
     eq(auths, ['Bearer prod', 'Bearer sbx'], 'ordem dos tokens');
   } finally { globalThis.fetch = orig; for (const k of ['MP_ACCESS_TOKEN', 'MP_SANDBOX_ACCESS_TOKEN', 'MP_COLLECTOR_ID', 'MP_SANDBOX_COLLECTOR_ID']) Deno.env.delete(k); }
 });
+
+Deno.test('fallback sandbox é só leitura: PUT/POST sem env não tenta o token sandbox; env explícito nunca troca de token', async () => {
+  Deno.env.set('MP_ACCESS_TOKEN', 'prod'); Deno.env.set('MP_SANDBOX_ACCESS_TOKEN', 'sbx');
+  const orig = globalThis.fetch, auths: string[] = [];
+  globalThis.fetch = ((_u: string, init?: RequestInit) => { auths.push(String((init?.headers as Record<string, string>).Authorization)); return Promise.resolve(new Response('{}', { status: 404 })); }) as typeof fetch;
+  const { mp } = await import('./mp.ts');
+  try {
+    for (const m of ['PUT', 'POST']) { try { await mp('/preapproval/x', { method: m }); } catch { /* esperado */ } }
+    eq(auths, ['Bearer prod', 'Bearer prod'], 'escrita sem env não vaza para o sandbox');
+    auths.length = 0;
+    try { await mp('/v1/payments/1', {}, 'production'); } catch { /* esperado */ }
+    eq(auths, ['Bearer prod'], 'env production não cai no sandbox');
+    auths.length = 0;
+    try { await mp('/v1/payments/1', {}, 'sandbox'); } catch { /* esperado */ }
+    eq(auths, ['Bearer sbx'], 'env sandbox só usa o token sandbox');
+  } finally { globalThis.fetch = orig; for (const k of ['MP_ACCESS_TOKEN', 'MP_SANDBOX_ACCESS_TOKEN']) Deno.env.delete(k); }
+});

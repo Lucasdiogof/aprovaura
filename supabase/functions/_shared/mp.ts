@@ -10,15 +10,16 @@ const call = async (tok: string, path: string, init: RequestInit) => {
   if (!r.ok) throw new Error('mp_api_' + r.status);
   return await r.json();
 };
-/** `env` 'sandbox' usa o token da aplicação de teste (criação de checkout de teste). Sem `env`: token de produção e,
- *  se o recurso não for dessa conta (401/403/404) e houver token sandbox, relê/atualiza com ele (webhook serve os 2 ambientes).
- *  POST nunca cai no fallback: criar recurso na conta errada seria pior que falhar. */
+/** `env` explícito ('sandbox' ou 'production') usa SÓ o token daquele ambiente, sem fallback (todo POST/PUT passa env).
+ *  Sem `env` (leitura de webhook, que serve os 2 ambientes): token de produção e, se o recurso não for dessa conta
+ *  (401/403/404) e houver token sandbox, RELÊ com ele. O fallback é só GET: nunca cria nem altera recurso com o token errado. */
 export const mp = async (path: string, init: RequestInit = {}, env?: 'sandbox' | 'production') => {
   const prod = Deno.env.get('MP_ACCESS_TOKEN'), sbx = Deno.env.get('MP_SANDBOX_ACCESS_TOKEN');
   if (env === 'sandbox') { if (!sbx) throw new Error('mp_not_configured'); return await call(sbx, path, init); }
   if (!prod) throw new Error('mp_not_configured');
+  if (env === 'production') return await call(prod, path, init);
   try { return await call(prod, path, init); } catch (e) {
-    if (!sbx || (init.method ?? 'GET') === 'POST' || !/^mp_api_(401|403|404)$/.test((e as Error).message)) throw e;
+    if (!sbx || (init.method ?? 'GET') !== 'GET' || !/^mp_api_(401|403|404)$/.test((e as Error).message)) throw e;
     return await call(sbx, path, init);
   }
 };
@@ -133,7 +134,7 @@ async function processCardReversal(db: SupabaseClient, p: any) {
               refund_cents: full ? undefined : cents(p.transaction_amount_refunded), external_ref: `mp-refund:${p.id}:${p.transaction_amount_refunded}` } });
   if (r.status === 'failed') throw new Error('ingest_failed');
   // Estorno total/chargeback: interrompe novas cobranças da assinatura (o Mercado Pago não faz isso sozinho).
-  if (full) await mp(`/preapproval/${sub.original_ref.slice(4)}`, { method: 'PUT', body: JSON.stringify({ status: 'cancelled' }) }).catch(() => {});
+  if (full) await mp(`/preapproval/${sub.original_ref.slice(4)}`, { method: 'PUT', body: JSON.stringify({ status: 'cancelled' }) }, sub.environment).catch(() => {});
   return r.status;
 }
 

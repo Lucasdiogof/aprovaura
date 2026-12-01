@@ -20,7 +20,7 @@ PixCharge _charge({DateTime? expiresAt, PayPlan plan = PayPlan.monthly}) =>
       id: 'c1',
       plan: plan,
       method: 'pix',
-      amountCents: plan == PayPlan.annual ? 19000 : 1990,
+      amountCents: plan == PayPlan.annual ? 18990 : 1990,
       qrCode: '00020126PIXCOPIAECOLA',
       qrBase64: _png,
       expiresAt: expiresAt ?? DateTime.now().add(const Duration(minutes: 30)),
@@ -59,7 +59,7 @@ void main() {
         PixPaymentPanel(
           charge: _charge(plan: PayPlan.annual),
           planName: 'Premium anual',
-          priceLabel: 'R\$ 190,00',
+          priceLabel: 'R\$ 189,90',
           onCheck: () async => 'pending',
         ),
       ),
