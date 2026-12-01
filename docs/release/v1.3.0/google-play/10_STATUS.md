@@ -39,6 +39,6 @@ Não impedem, mas devem ser decididos: texto 18+ no cadastro; provedores de IA e
 Limites e rótulos do console; classificação IARC real; Data safety atual; permissões BILLING já na 1.2.0 (comparar AABs); enquadramento dos provedores de IA como não-compartilhamento; existência de botão de reporte de IA; pausa de assinatura desligada; regiões; preço citado na ficha; renomear §10 da Política; preço App Store nos Termos; texto de aceite 18+.
 
 ## 7. Artefatos e commit (preencher pelo coordenador)
-- AAB final: `[PLACEHOLDER: caminho]` · SHA-256: `[PLACEHOLDER]` · versionCode/versionName: `[PLACEHOLDER 12 / 1.3.0]`
-- APK de teste: `[PLACEHOLDER]` · SHA-256: `[PLACEHOLDER]`
-- Commit final: `[PLACEHOLDER: hash]`
+- AAB final: `C:\Users\lucas\aura-release\1.3.0+12-comercial-d774168pp-release.aab` · SHA-256: `123ba634a08fa0d9a1650510a5a68826c9d3510c61861426b895be85f89e456e` · versionCode/versionName: 12 / 1.3.0 (assinado com a chave de upload; jarsigner OK; x-aura-client e Supabase de producao presentes)
+- APK de teste: `C:\Users\lucas\aura-release\1.3.0+12-comercial-d774168pp-release.apk` · SHA-256: `8b4311c3aa727c0fd1c8ca9ba6290ea85ee3a7032265c233d95e47fc0b535256`
+- Commit final: `d774168` (codigo-fonte do app inalterado desde `d45bbb1`)
