@@ -11,6 +11,9 @@ import 'package:aura/shared/widgets/app_button.dart';
 
 const _privacyUrl = 'https://lucksrei.com/projects/aura/privacy/';
 
+/// Fragmento da URL capturado ANTES de o roteador reescrever o endereço (o go_router na web descarta o `#t=`).
+String guardianBootFragment = '';
+
 /// Token do link do e-mail: `?t=` ou, se vier no fragmento, `#t=`. Nunca é logado nem guardado.
 String guardianTokenFrom(Uri uri, String fragment) {
   final q = uri.queryParameters['t'];
@@ -224,7 +227,12 @@ class _DecisionState extends State<_Decision> {
             title: Text(s.shareOption),
             subtitle: v.wantShare ? Text(s.shareRequested) : null,
           ),
-        if (v.needsAi) _AiBox(strings: s, value: _ai, onChanged: (x) => setState(() => _ai = x)),
+        if (v.needsAi)
+          _AiBox(
+            strings: s,
+            value: _ai,
+            onChanged: (x) => setState(() => _ai = x),
+          ),
         const Divider(),
         CheckboxListTile(
           key: const Key('guardian-declaration'),
@@ -331,10 +339,7 @@ class _AiBox extends StatelessWidget {
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(
-          strings.aiBoxTitle,
-          style: Theme.of(context).textTheme.titleSmall,
-        ),
+        Text(strings.aiBoxTitle, style: Theme.of(context).textTheme.titleSmall),
         const SizedBox(height: 4),
         AgeBody(strings.aiSeparateNote),
         CheckboxListTile(

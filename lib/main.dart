@@ -1,3 +1,5 @@
+import 'package:aura/features/age/presentation/pages/guardian_portal_page.dart'
+    show guardianBootFragment;
 import 'package:flutter/foundation.dart';
 import 'package:flutter_web_plugins/url_strategy.dart';
 import 'package:material_ui/material_ui.dart';
@@ -27,6 +29,7 @@ import 'package:aura/features/xp/presentation/cubit/xp_cubit.dart';
 const auraClientHeader = 'x-aura-client';
 
 void main() async {
+  guardianBootFragment = Uri.base.fragment;
   // URLs sem '#': o portal precisa responder em /partners (acesso direto e F5).
   // Links antigos '#/rota' continuam funcionando (ver _initialLocation).
   usePathUrlStrategy();

@@ -337,7 +337,12 @@ final GoRouter appRouter = GoRouter(
     GoRoute(
       path: kGuardianPath,
       builder: (_, state) => GuardianPortalPage(
-        token: guardianTokenFrom(state.uri, Uri.base.fragment),
+        token: guardianTokenFrom(
+          state.uri,
+          guardianBootFragment.isNotEmpty
+              ? guardianBootFragment
+              : Uri.base.fragment,
+        ),
         language: guardianLanguage(state.uri),
         api: sl<GuardianPortalApi>(),
       ),
