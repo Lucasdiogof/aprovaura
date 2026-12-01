@@ -1,0 +1,482 @@
+{
+ "cd9e1f6b-6e0d-0ac9-02b7-8aaedb306934": {
+  "prompt": "Dos hilos rectilíneos, largos y paralelos, separados por 10 cm, conducen corrientes de 10 A y 20 A en el mismo sentido. Considerando μ₀ = 4π·10⁻⁷ T·m/A, ¿cuál es la intensidad de la fuerza por unidad de longitud entre ellos, en 10⁻⁴ N/m?",
+  "options": [
+   "8,0 · 10⁻⁴ N/m",
+   "40,0 · 10⁻⁴ N/m",
+   "2,0 · 10⁻⁴ N/m",
+   "4,0 · 10⁻⁴ N/m"
+  ],
+  "explanation": "La fuerza por unidad de longitud es F/L = μ₀·i₁·i₂/(2πd) = 2·10⁻⁷·200/0,1 = 4,0 · 10⁻⁴ N/m (en 10⁻⁴ N/m), de atracción, pues las corrientes tienen el mismo sentido. El valor 8,0 · 10⁻⁴ N/m omite el factor 2 del denominador. El valor 2,0 · 10⁻⁴ N/m divide el resultado entre 2. El valor 40,0 · 10⁻⁴ N/m se equivoca en la distancia por un factor 10."
+ },
+ "cde705e6-d9c0-60d5-0439-6dd1956e1d35": {
+  "prompt": "Un cuerpo macizo y homogéneo flota en agua (densidad 1.000 kg/m³) con el 60% de su volumen sumergido. ¿Cuál es la densidad del material del cuerpo?",
+  "options": [
+   "1.000 kg/m³, pues todo cuerpo que flota tiene la misma densidad que el agua.",
+   "400 kg/m³, pues la densidad del cuerpo es proporcional a la parte emergida, de 40%.",
+   "600 kg/m³, pues en el equilibrio el empuje iguala el peso y rho del cuerpo = 0,6 × 1.000.",
+   "1.600 kg/m³, pues la densidad del cuerpo es la del agua sumada al 60%."
+  ],
+  "explanation": "En equilibrio, el empuje equilibra el peso: rho_agua x V_sumergido x g = rho_cuerpo x V_total x g, luego rho_cuerpo = 1.000 × 0,6 = 600 kg/m³. La respuesta de 400 usa la fracción emergida, que es la que queda fuera del agua, y no la sumergida. La de 1.600 suma valores de naturaleza distinta, pero un cuerpo que flota es menos denso que el agua. La de 1.000 solo vale para un cuerpo que queda suspendido en el interior del líquido, y no para el que flota parcialmente sumergido."
+ },
+ "ceb61090-afd5-4cbc-a102-4f9e1974d1ce": {
+  "prompt": "El nombre del río das Almas aparece vinculado a la historia del poblamiento del:",
+  "options": [
+   "Pantanal de Goiás",
+   "Sertón nordestino",
+   "Norte/centro de Goiás, región de minería antigua",
+   "Litoral de Goiás"
+  ],
+  "explanation": "El río das Almas atraviesa el centro-norte de Goiás, zona vinculada a la antigua minería y al poblamiento colonial. El Pantanal, el sertón nordestino y el litoral no guardan relación con el origen de este nombre."
+ },
+ "cecbeaf1-d9fb-c128-918f-3552bd48fbcc": {
+  "prompt": "Una célula experimenta 3 divisiones mitóticas sucesivas. ¿Cuántas células hijas existen al final?",
+  "options": [
+   "9",
+   "6",
+   "8",
+   "4"
+  ],
+  "explanation": "Resolución: 2³ = 8. El valor correcto es 8. Los demás valores provienen de errores comunes de razonamiento: 6 resulta de quien multiplicó el número de divisiones por 2 en vez de elevar 2 a la potencia; 9 resulta de quien elevó al cuadrado el número de divisiones; 4 resulta de quien contó una división menos. Comprobar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "cf1a3e58-6ae4-2cb9-d4b5-3fff76facfb1": {
+  "prompt": "El agua de lluvia en regiones sin contaminación presenta un pH de alrededor de 5,6, es decir, levemente ácido. ¿Cuál es la causa más adecuada de este hecho?",
+  "options": [
+   "El agua de lluvia es pura, y valores de pH por debajo de 7 solo se dan por la presencia de metales pesados.",
+   "El nitrógeno presente en el aire forma una base débil en el agua de lluvia, que reduce el pH hasta 5,6.",
+   "El oxígeno atmosférico reacciona con el agua y forma ácido sulfúrico, que vuelve la lluvia naturalmente ácida.",
+   "El CO₂ atmosférico se disuelve en el agua y forma ácido carbónico, que se ioniza y libera iones H⁺."
+  ],
+  "explanation": "El CO₂ del aire se disuelve en el agua de lluvia: CO₂ + H₂O <=> H₂CO₃, un ácido débil que se ioniza y libera H⁺, llevando el pH a cerca de 5,6 incluso sin contaminación. El oxígeno no forma ácido sulfúrico, pues falta azufre; este proviene del SO₂ y del SO₃ de la quema de combustibles, y da lugar a la lluvia ácida propiamente dicha (pH menor). Una base reduciría la acidez, no la aumentaría. La lluvia en equilibrio con el aire nunca es agua pura, y los metales pesados no son la causa de esta acidez natural."
+ },
+ "d1d704a5-0fbf-3a2e-2bbe-97ec2812b568": {
+  "prompt": "En una población en equilibrio de Hardy-Weinberg con 1.000 individuos, una enfermedad genética recesiva afecta al 4% de ellos (aa). ¿Cuántos individuos heterocigotos (Aa) se esperan en esa población?",
+  "options": [
+   "320 individuos, pues q = 0,2, p = 0,8 y la frecuencia de heterocigotos es 2pq = 0,32.",
+   "40 individuos, pues la frecuencia de heterocigotos es la misma que la de los afectados, q².",
+   "400 individuos, pues la frecuencia de heterocigotos es 2q, es decir, el doble de q.",
+   "640 individuos, pues la frecuencia de heterocigotos es igual a la de homocigotos dominantes, p²."
+  ],
+  "explanation": "Si aa = q² = 0,04, entonces q = 0,2 y p = 1 − 0,2 = 0,8. La frecuencia esperada de heterocigotos es 2pq = 2 × 0,8 × 0,2 = 0,32, o 320 individuos de cada 1.000. La alternativa de 400 usa 2q (0,4), que no es la fórmula del equilibrio. La de 640 corresponde a p² = 0,64, el grupo AA, y no a los heterocigotos. La de 40 corresponde al grupo aa afectado (q²), y no a los portadores, que son ocho veces más numerosos."
+ },
+ "d242b9f4-fef4-7330-76cb-acb782b02583": {
+  "prompt": "En la pila de Daniell, el electrodo de cobre (E° = +0,34 V para Cu²⁺/Cu) y el de zinc (E° = -0,76 V para Zn²⁺/Zn) forman una celda galvánica. La diferencia de potencial estándar de la pila es",
+  "options": [
+   "2,20 V",
+   "0,42 V",
+   "0,76 V",
+   "1,10 V"
+  ],
+  "explanation": "La ddp es E°(cátodo) − E°(ánodo) = 0,34 − (-0,76) = 1,10 V; el cobre, de mayor potencial de reducción, es el cátodo. El valor 0,42 V suma los potenciales con signos, sin invertir el del ánodo. El valor 2,20 V multiplica la ddp por dos, por el número de electrones transferidos, pero el potencial estándar no depende de la cantidad de electrones. El valor 0,76 V es el potencial del zinc, y no el de la pila completa."
+ },
+ "d2624ec9-373e-9bbe-dde5-9d29f7a0b30c": {
+  "prompt": "Para el equilibrio 2 SO₂(g) + O₂(g) <=> 2 SO₃(g), las concentraciones en el equilibrio, en mol/L, son [SO₂] = 0,2; [O₂] = 0,5 y [SO₃] = 0,4. ¿Cuál es el valor de la constante de equilibrio Kc?",
+  "options": [
+   "0,125, pues Kc es el inverso de la razón entre producto y reactivos.",
+   "4, pues Kc = [SO₃] / ([SO₂] x [O₂]) sin usar los exponentes.",
+   "8, pues Kc = [SO₃]² / ([SO₂]² x [O₂]) = 0,16 / 0,02.",
+   "1,6, pues Kc = [SO₃]² / ([SO₂] x [O₂]), con el exponente solo en el producto."
+  ],
+  "explanation": "La expresión es Kc = [SO₃]² / ([SO₂]² [O₂]) = 0,4² / (0,2² × 0,5) = 0,16 / 0,02 = 8. La respuesta de 0,125 invierte la razón, lo que sería el valor para la reacción inversa. La de 4 ignora los exponentes, que provienen de los coeficientes estequiométricos. La de 1,6 aplica el exponente 2 solo al producto y lo olvida en el SO₂, contrariando la ley de acción de masas, que aplica el coeficiente a cada especie."
+ },
+ "d38a8508-1901-4496-f57a-d73e0318d7a1": {
+  "prompt": "El polietileno, usado en bolsas y envases, se obtiene por la reacción de muchas moléculas de eteno (CH₂=CH₂). En cambio, el nailon se forma por la reacción entre una diamina y un diácido, con liberación de agua. ¿Qué clasificación es adecuada?",
+  "options": [
+   "Ambos son polímeros de adición, pues todo polímero se forma por la suma de monómeros.",
+   "Ambos son polímeros de condensación, pues todo polímero libera moléculas de agua.",
+   "El polietileno es un polímero de adición, y el nailon es un polímero de condensación.",
+   "El polietileno es un polímero de condensación, y el nailon es un polímero de adición."
+  ],
+  "explanation": "En los polímeros de adición, los monómeros con doble enlace se suman sin perder átomos; es el caso del polietileno, formado a partir del eteno. En los de condensación, el enlace entre monómeros se forma con liberación de una molécula pequeña, como el agua, lo que ocurre en la formación del nailon. La inversión de esta clasificación es incorrecta. Tampoco es cierto que todo polímero sea de adición ni que todo polímero libere agua: existen los dos mecanismos."
+ },
+ "d4e76c7d-dee1-9c24-6042-d391907ef937": {
+  "prompt": "Una muestra radiactiva tiene 6.400 g de un isótopo cuya semivida es de 5 días. ¿Cuántos gramos quedan después de 15 días?",
+  "options": [
+   "400 g",
+   "800 g",
+   "3.200 g",
+   "2.133,33 g"
+  ],
+  "explanation": "Resolución: 15 días = 3 semividas; 6.400/2³ = 800,00 g. El valor correcto es 800 g. Los demás valores provienen de errores comunes de razonamiento: 2.133,33 g resulta de quien dividió la masa entre el número de semividas en lugar de dividir entre 2 en cada una; 3.200 g resulta de quien consideró solo una semivida; 400 g resulta de quien contó una semivida de más. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "d5192d65-5d5b-499d-a33b-fbb75bea809f": {
+  "prompt": "La Ley de Gravitación Universal, formulada por Newton, afirma que la fuerza gravitatoria entre dos cuerpos es:",
+  "options": [
+   "Constante, independientemente de la distancia",
+   "Directamente proporcional al producto de las masas e inversamente proporcional al cuadrado de la distancia entre ellos",
+   "Directamente proporcional a la distancia entre los cuerpos",
+   "Independiente de la masa de los cuerpos involucrados"
+  ],
+  "explanation": "La ley de Newton establece F = G·m₁·m₂/d²: la fuerza es directamente proporcional al producto de las masas e inversamente proporcional al cuadrado de la distancia. Por eso no es constante con la distancia, no es proporcional a la distancia (disminuye cuando la distancia aumenta) y sí depende de las masas de los cuerpos."
+ },
+ "d6b09e90-3cd9-a174-d04a-41efe97e2400": {
+  "prompt": "Un capital de R$ 5.500,00 alcanzó un monto de R$ 18.562,50 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "237,50%",
+   "23,46%",
+   "79,17%",
+   "50,00%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 18.562,50/5.500,00 = 3,3750; i = 50%. El valor correcto es 50,00%. Los demás valores provienen de errores comunes de razonamiento: 79,17% resulta de quien dividió la ganancia total por 3, como en interés simple; 237,50% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 23,46% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "d76871d9-9bfe-cb00-1848-4f839166feae": {
+  "prompt": "En un mapa a escala 1:250.000, dos ciudades distan 6 cm. ¿Cuál es la distancia real entre ellas, en km?",
+  "options": [
+   "150 km",
+   "2,50 km",
+   "0,15 km",
+   "15 km"
+  ],
+  "explanation": "Resolución: Distancia real = 6 cm × 250.000 = 1.500.000 cm = 15 km (1 km = 100.000 cm). El valor correcto es 15 km. Los demás valores provienen de errores comunes de razonamiento: 2,50 km resulta de quien convirtió solo la escala a km, sin multiplicar por la medida; 0,15 km resulta de quien dividió por 10.000.000, tomando 1 km como 10⁷ cm; 150 km resulta de quien dividió por 10.000, tomando 1 km como 10.000 cm. Comprobar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "d806c354-aad7-3880-1bb9-0f8a43baa358": {
+  "prompt": "Una nave se mueve con velocidad 0,6c respecto de la Tierra. Un reloj a bordo mide un intervalo de tiempo propio de 4 años. Considerando el factor de Lorentz gama = 1,25 para esa velocidad, ¿cuánto dura ese intervalo para observadores en la Tierra?",
+  "options": [
+   "3,2 años, pues el tiempo en la Tierra está contraído: delta t = delta t₀ / gama = 4 / 1,25.",
+   "6,25 años, pues el factor de Lorentz debe aplicarse dos veces: 4 × 1,25 × 1,25.",
+   "5 años, pues el tiempo medido en la Tierra está dilatado: delta t = gama x delta t₀ = 1,25 × 4.",
+   "4 años, pues el tiempo es absoluto e independiente de la velocidad del sistema de referencia."
+  ],
+  "explanation": "En la relatividad especial, el intervalo medido por quien ve el reloj en movimiento está dilatado respecto del tiempo propio: delta t = gama x delta t₀ = 1,25 × 4 = 5 años. Dividir entre gama (3,2 años) invierte la relación, como si la Tierra midiera el tiempo propio. Considerar el tiempo absoluto (4 años) es la visión newtoniana, que la relatividad descarta. Y aplicar el factor dos veces (6,25 años) no tiene fundamento: el factor multiplica el tiempo propio una sola vez."
+ },
+ "d8367a63-bb5d-0da9-6ec1-f11ed7ccf4fb": {
+  "prompt": "En la producción de margarina, aceites vegetales líquidos reaccionan con hidrógeno en presencia de níquel. Considere un triglicérido con tres dobles enlaces C=C en las cadenas, además de los tres carbonilos de éster. El número de moles de H₂ necesarios para saturar 1 mol de él, sin alterar los grupos éster, es",
+  "options": [
+   "9 mol, uno por cada carbono con hibridación sp2",
+   "6 mol, incluidos los tres carbonilos del éster",
+   "1 mol, uno por molécula de triglicérido",
+   "3 mol, uno por cada doble enlace C=C"
+  ],
+  "explanation": "Cada doble enlace C=C adiciona una molécula de H₂ en la hidrogenación catalítica, y el carbonilo del éster no se reduce en estas condiciones; con tres dobles enlaces, se necesitan 3 mol. Sumar los carbonilos daría 6, y el enunciado dice que los ésteres no se alteran. Un mol de H₂ por molécula ignora que hay tres dobles enlaces. Nueve moles corresponden a contar cada carbono sp2, pero cada H₂ satura un doble enlace, que involucra dos carbonos."
+ },
+ "da9586f9-1249-4d45-42b5-10f893982e53": {
+  "prompt": "Un fármaco hipotético tiene tres carbonos quirales (asimétricos), todos con ligandos diferentes entre sí, y ningún plano de simetría interno. El número de estereoisómeros ópticamente activos de este compuesto es",
+  "options": [
+   "6",
+   "9",
+   "8",
+   "4"
+  ],
+  "explanation": "Para n carbonos quirales diferentes, el número de isómeros ópticos es 2ⁿ; con n = 3 resultan 8, que son 4 pares de enantiómeros. El valor 6 proviene de multiplicar 2 por 3 en lugar de elevar. El valor 9 intercambia la base por el exponente y calcula 3². El valor 4 es el número de pares de enantiómeros (o de mezclas racémicas posibles), y no el total de isómeros activos."
+ },
+ "dbda181e-e3af-7969-b153-18c7cd93d075": {
+  "prompt": "Un cultivo de bacterias tiene 500 individuos y su población se multiplica por 2 cada hora. ¿Cuántos individuos habrá después de 6 horas?",
+  "options": [
+   "6.000 individuos",
+   "32.000 individuos",
+   "31.500 individuos",
+   "16.000 individuos"
+  ],
+  "explanation": "Resolución: P·kⁿ = 500·2⁶ = 32000. El valor correcto es 32.000 individuos. Los demás valores proceden de errores comunes de razonamiento: 6.000 individuos resulta de quien multiplicó por k·n en lugar de elevar k a n; 31.500 individuos resulta de quien restó 1 al factor, calculando únicamente el incremento; 16.000 individuos resulta de quien elevó k a n − 1 (contó un período menos). Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+ },
+ "dc0ef75e-321f-225b-b3ab-11e08f2d46a6": {
+  "prompt": "El óxido de calcio (cal viva, CaO) se añade al agua en las obras y reacciona formando Ca(OH)₂. Este comportamiento permite clasificar el CaO como:",
+  "options": [
+   "óxido básico, pues reacciona con agua formando una base.",
+   "óxido ácido, pues reacciona con agua formando un ácido.",
+   "óxido neutro, pues no reacciona con agua ni con ácidos o bases.",
+   "peróxido, pues posee oxígeno en un estado de oxidación -1."
+  ],
+  "explanation": "Los óxidos de metales alcalinos y alcalinotérreos, como el CaO, reaccionan con agua formando bases (CaO + H₂O -> Ca(OH)₂) y con ácidos formando sales: son óxidos básicos. Los óxidos ácidos, en general de no metales como SO₃ y CO₂, forman ácidos al reaccionar con agua. Los óxidos neutros, como el CO, no reaccionan con agua. Los peróxidos contienen el grupo O₂ con oxígeno de Nox -1, lo que no es el caso del CaO, en el que el oxígeno tiene Nox -2."
+ },
+ "dc6e1527-be72-ab5c-aeba-4e2bba43175d": {
+  "prompt": "Un cultivo de bacterias tiene 100 individuos y su población se multiplica por 2 cada hora. ¿Cuántos individuos habrá después de 5 horas?",
+  "options": [
+   "3.100 individuos",
+   "1.000 individuos",
+   "1.600 individuos",
+   "3.200 individuos"
+  ],
+  "explanation": "Resolución: P·kⁿ = 100·2⁵ = 3200. El valor correcto es 3.200 individuos. Los demás valores proceden de errores comunes de razonamiento: 1.000 individuos resulta de quien multiplicó por k·n en lugar de elevar k a n; 3.100 individuos resulta de quien restó 1 al factor, calculando únicamente el incremento; 1.600 individuos resulta de quien elevó k a n − 1 (contó un período menos). Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+ },
+ "dce38aa1-4a4b-41c9-a165-0f76fadabacf": {
+  "prompt": "En 2021, ¿qué organización pasó a reconocer el océano Austral como el quinto océano del mundo?",
+  "options": [
+   "UNESCO",
+   "ONU",
+   "NASA",
+   "National Geographic"
+  ],
+  "explanation": "En 2021, la National Geographic Society pasó a reconocer las aguas alrededor de la Antártida como un océano distinto, el Austral, delimitado por la Corriente Circumpolar Antártica. UNESCO, la ONU y la NASA no adoptaron este cambio."
+ },
+ "e33b3c50-d431-9a80-6739-20bd422ad979": {
+  "prompt": "En un auditorio, la primera fila tiene 10 butacas y cada fila siguiente tiene 2 butacas más que la anterior. ¿Cuántas butacas hay en total en 8 filas?",
+  "options": [
+   "272",
+   "112",
+   "192",
+   "136"
+  ],
+  "explanation": "Resolución: a₈ = 24; S = n·(a₁ + aₙ)/2 = 8·(10 + 24)/2 = 136. El valor correcto es 136. Los demás valores provienen de errores comunes de razonamiento: 192 resulta de quien multiplicó la cantidad de filas por el tamaño de la última, como si todas fueran iguales a ella; 272 resulta de quien olvidó dividir entre 2 en la fórmula de la suma; 112 resulta de quien olvidó contar la última fila. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "e63d7169-aa20-f16a-da33-e930cab66d22": {
+  "prompt": "En la reacción A + B → productos, las mediciones iniciales dieron: Exp. 1: [A] = 0,10 mol/L y [B] = 0,20 mol/L, v = 3,0 mol/(L·s); Exp. 2: [A] = 0,20 y [B] = 0,20, v = 3,0; Exp. 3: [A] = 0,10 y [B] = 0,60, v = 9,0. ¿Cuál será la velocidad, en mol/(L·s), cuando [A] = 0,40 mol/L y [B] = 0,60 mol/L?",
+  "options": [
+   "9 mol/(L·s)",
+   "36 mol/(L·s)",
+   "12 mol/(L·s)",
+   "3 mol/(L·s)"
+  ],
+  "explanation": "Resolución: Exp. 1→2 ([A]×2): v ×1 → orden 0 en A. Exp. 1→3 ([B]×3): v ×3 → orden 1 en B. Entonces v = 3,0·4⁰·3¹ = 9,0 mol/(L·s). El valor correcto es 9 mol/(L·s). Los demás valores provienen de errores comunes de razonamiento: 12 mol/(L·s) resulta de quien intercambió los órdenes de reacción de A y B; 36 mol/(L·s) resulta de quien supuso orden 1 para ambos reactivos (velocidad proporcional a cada concentración); 3 mol/(L·s) resulta de quien ignoró la influencia de [B] en la velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "e8b486ef-9bf0-90f3-446d-5f520f0977fc": {
+  "prompt": "Un programa ejecuta 2×10⁹ instrucciones con un CPI medio de 1,5 en un procesador de 3 GHz. El tiempo de CPU es:",
+  "options": [
+   "2,0 s",
+   "1,0 s",
+   "4,5 s",
+   "0,67 s"
+  ],
+  "explanation": "Tiempo = instrucciones × CPI / frecuencia = 2e9 × 1,5 / 3e9 = 1,0 s. Incorrecto: 0,67 s omite el CPI; 2,0 s divide por 1,5 GHz en vez de 3 GHz; 4,5 s multiplica por 1,5 y por 3 en lugar de dividir por la frecuencia."
+ },
+ "e8deebd6-f645-4ab6-947c-b3a57c09c7c6": {
+  "prompt": "Un capital de R$ 3.500,00 alcanzó un monto de R$ 11.812,50 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "23,46%",
+   "79,17%",
+   "50,00%",
+   "237,50%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 11.812,50/3.500,00 = 3,3750; i = 50%. El valor correcto es 50,00%. Los demás valores provienen de errores comunes de razonamiento: 79,17% resulta de quien dividió la ganancia total por 3, como en interés simple; 237,50% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 23,46% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "e903157e-ea44-1b80-58f6-5e800dc29e5c": {
+  "prompt": "En la reacción A + B → productos, las mediciones iniciales dieron: Exp. 1: [A] = 0,20 mol/L y [B] = 0,50 mol/L, v = 2,0 mol/(L·s); Exp. 2: [A] = 0,40 y [B] = 0,50, v = 2,0; Exp. 3: [A] = 0,20 y [B] = 1,50, v = 6,0. ¿Cuál será la velocidad, en mol/(L·s), cuando [A] = 0,60 mol/L y [B] = 1,00 mol/L?",
+  "options": [
+   "6 mol/(L·s)",
+   "2 mol/(L·s)",
+   "12 mol/(L·s)",
+   "4 mol/(L·s)"
+  ],
+  "explanation": "Resolución: Exp. 1→2 ([A]×2): v ×1 → orden 0 en A. Exp. 1→3 ([B]×3): v ×3 → orden 1 en B. Entonces v = 2,0·3⁰·2¹ = 4,0 mol/(L·s). El valor correcto es 4 mol/(L·s). Los demás valores provienen de errores comunes de razonamiento: 6 mol/(L·s) resulta de quien intercambió los órdenes de reacción de A y B; 12 mol/(L·s) resulta de quien supuso orden 1 para ambos reactivos (velocidad proporcional a cada concentración); 2 mol/(L·s) resulta de quien ignoró la influencia de [B] en la velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "e993301c-4ace-7da6-fb9f-fbd17c497e5c": {
+  "prompt": "Un capital de R$ 9.000,00 alcanzó un monto de R$ 30.375,00 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "50,00%",
+   "237,50%",
+   "79,17%",
+   "23,46%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 30.375,00/9.000,00 = 3,3750; i = 50%. El valor correcto es 50,00%. Los demás valores provienen de errores comunes de razonamiento: 79,17% resulta de quien dividió la ganancia total por 3, como en interés simple; 237,50% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 23,46% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "eacc2392-73e6-0da0-e774-b9402ac19804": {
+  "prompt": "El dodecano, hidrocarburo saturado de cadena abierta y normal con 12 carbonos, es uno de los componentes del queroseno de aviación. Su fórmula molecular es",
+  "options": [
+   "C₁₂H₂₈",
+   "C₁₂H₂₄",
+   "C₁₂H₂₆",
+   "C₁₂H₂₂"
+  ],
+  "explanation": "Los hidrocarburos saturados de cadena abierta siguen CnH2n+2; con n = 12 resultan 26 hidrógenos. La fórmula C₁₂H₂₄ corresponde a un alqueno o cicloalcano, con una insaturación o un anillo. C₁₂H₂₈ tendría más hidrógenos que el máximo posible para 12 carbonos. C₁₂H₂₂ indica dos insaturaciones, como un alquino o un dieno, y no una cadena saturada."
+ },
+ "ebe616f5-140f-9c0f-3af1-23ec97a796e2": {
+  "prompt": "Una persona apoya la mano en una olla caliente y la retira de inmediato, incluso antes de sentir el dolor. Este tipo de respuesta rápida e involuntaria se llama acto reflejo. En un acto reflejo simple, la respuesta es elaborada principalmente",
+  "options": [
+   "por el hipotálamo, que libera hormonas para contraer el músculo.",
+   "por la corteza cerebral, después de que la persona decide conscientemente retirar la mano.",
+   "por el cerebelo, responsable de la planificación de los movimientos voluntarios.",
+   "por la médula espinal, sin necesidad de pasar por la decisión consciente del cerebro."
+  ],
+  "explanation": "En el acto reflejo simple, la neurona sensitiva lleva el estímulo a la médula espinal, donde una neurona de asociación activa la neurona motora, que genera la respuesta; la sensación de dolor llega al cerebro después. La opción «por la corteza cerebral, después de que la persona decide conscientemente retirar la mano» describe un acto voluntario. La opción «por el cerebelo, responsable de la planificación de los movimientos voluntarios» atribuye al cerebelo funciones de coordinación y equilibrio, no de reflejo simple. La opción «por el hipotálamo, que libera hormonas para contraer el músculo» lo confunde con el control hormonal, que es más lento."
+ },
+ "ece1c9cf-c7eb-928e-9ff7-3234e9c598db": {
+  "prompt": "Un capital de R$ 4.500,00 alcanzó un monto de R$ 6.480,00 en 2 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "20,00%",
+   "15,28%",
+   "44,00%",
+   "22,00%"
+  ],
+  "explanation": "Resolución: (1+i)² = 6.480,00/4.500,00 = 1,4400; i = 20%. El valor correcto es 20,00%. Los demás valores provienen de errores comunes de razonamiento: 22,00% resulta de quien dividió la ganancia total por 2, como en interés simple; 44,00% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 15,28% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 2. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "ee61a948-713b-7d5e-586b-82ae8a06ebab": {
+  "prompt": "Un proyecto exige una inversión inicial de R$ 5.000 y genera un único retorno de R$ 7.560 dentro de 2 años. Con una tasa de descuento anual del 20%, ¿cuál es el valor actual neto (VAN)?",
+  "options": [
+   "R$ 2.560,00",
+   "R$ 5.886,40",
+   "R$ 400,00",
+   "R$ 250,00"
+  ],
+  "explanation": "Resolución: VAN = F/(1 + i)ⁿ − I = 7.560/(1 + 0,20)² − 5.000 = 250,00. El valor correcto es R$ 250,00. Los demás valores provienen de errores comunes de razonamiento: R$ 2.560,00 resulta de quien no descontó el retorno a valor presente; R$ 400,00 resulta de quien descontó el retorno con interés simple; R$ 5.886,40 resulta de quien capitalizó el retorno en lugar de descontarlo. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "eea59937-c3f2-d1ff-6d37-baeadc289be9": {
+  "prompt": "Un producto desatascador tiene [OH⁻] = 1 × 10⁻³ mol/L a 25 °C, temperatura a la que Kw = 1 × 10⁻¹⁴. El pH de esta solución es:",
+  "options": [
+   "3",
+   "12",
+   "10",
+   "11"
+  ],
+  "explanation": "Con [OH⁻] = 10⁻³ mol/L, pOH = 3 y, como pH + pOH = 14, pH = 11, solución básica. El valor 3 es el pOH, confundido con el pH. El valor 10 resulta de suponer [OH⁻] = 10⁻⁴ mol/L, un error de exponente. El valor 12 resulta de suponer [OH⁻] = 10⁻² mol/L."
+ },
+ "eefc76b1-ee5b-743a-6409-b19e0dcf5887": {
+  "prompt": "Una muestra radiactiva tiene 800 g de un isótopo cuya semivida es de 3 días. ¿Cuántos gramos quedan después de 9 días?",
+  "options": [
+   "100 g",
+   "266,67 g",
+   "50 g",
+   "400 g"
+  ],
+  "explanation": "Resolución: 9 días = 3 semividas; 800/2³ = 100,00 g. El valor correcto es 100 g. Los demás valores provienen de errores comunes de razonamiento: 266,67 g resulta de quien dividió la masa entre el número de semividas en lugar de dividir entre 2 en cada una; 400 g resulta de quien consideró solo una semivida; 50 g resulta de quien contó una semivida de más. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "f000c8a5-1c00-a140-e119-52050e5f61f6": {
+  "prompt": "Un capital de R$ 10.500,00 alcanzó un monto de R$ 18.144,00 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "72,80%",
+   "20,00%",
+   "24,27%",
+   "14,04%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 18.144,00/10.500,00 = 1,7280; i = 20%. El valor correcto es 20,00%. Los demás valores provienen de errores comunes de razonamiento: 24,27% resulta de quien dividió la ganancia total por 3, como en interés simple; 72,80% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 14,04% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "f2eef487-a41e-f273-4fde-6c0f7398f365": {
+  "prompt": "La metilamina (CH₃-NH₂) y la etanamida (CH₃-CO-NH₂) poseen nitrógeno, pero pertenecen a funciones orgánicas diferentes. ¿Cuál es la función de la metilamina?",
+  "options": [
+   "Amina, pues el nitrógeno no está unido a un carbonilo.",
+   "Amida, pues el nitrógeno está unido a un carbono.",
+   "Nitrocompuesto, pues posee nitrógeno e hidrógeno en la estructura.",
+   "Imina, pues el nitrógeno está unido a un carbono y a hidrógeno."
+  ],
+  "explanation": "En la metilamina, el nitrógeno está unido a un carbono saturado y a hidrógenos, sin carbonilo vecino: es una amina. La opción \"Amida, pues el nitrógeno está unido a un carbono\" confunde amida y amina: la amida exige el nitrógeno unido a un carbonilo (C=O), como en la etanamida; estar unido a un carbono no basta. La opción \"Imina, pues el nitrógeno está unido a un carbono y a hidrógeno\" falla porque la imina tiene un doble enlace C=N, ausente en CH₃-NH₂. La opción \"Nitrocompuesto, pues posee nitrógeno e hidrógeno en la estructura\" confunde con los nitrocompuestos, cuyo grupo característico es -NO₂."
+ },
+ "f44f34ae-0e71-4eee-ded4-88707fcc56b9": {
+  "prompt": "Una deuda de R$ 3.000 de crédito renovable de tarjeta se paga solo después de 2 meses, con interés compuesto del 5% mensual. ¿Cuánto pagó el consumidor en intereses?",
+  "options": [
+   "R$ 307,50",
+   "R$ 150,00",
+   "R$ 300,00",
+   "R$ 3.307,50"
+  ],
+  "explanation": "Resolución: Intereses = 3.000·(1 + 0,05)² − 3.000 = 307,50. El valor correcto es R$ 307,50. Los demás valores provienen de errores comunes de razonamiento: R$ 300,00 resulta de quien calculó el interés simple; R$ 3.307,50 resulta de quien indicó el monto sin deducir el capital; R$ 150,00 resulta de quien consideró solo un mes de intereses. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "f47a410a-5fc9-ff79-45e8-ba25adc1e055": {
+  "prompt": "En un mapa a escala 1:2.000.000, una reserva ambiental ocupa 20 cm². ¿Cuál es el área real de la reserva, en km²? (1 km² = 10¹⁰ cm²)",
+  "options": [
+   "800.000 km²",
+   "8.000 km²",
+   "80.000 km²",
+   "400 km²"
+  ],
+  "explanation": "Resolución: Las escalas de área varían con el cuadrado: 20·2.000.000² cm² = 80.000.000.000.000 cm² = 8.000 km². El valor correcto es 8.000 km². Los demás valores provienen de errores comunes de razonamiento: 400 km² resulta de quien multiplicó el área por la escala (sin elevar al cuadrado) y convirtió cm en km (÷ 100.000); 80.000 km² resulta de quien usó 1 km² = 10⁹ cm² por error; 800.000 km² resulta de quien usó 1 km² = 100.000.000 cm² por error. Comprobar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "f50dc22c-ecd2-6cb4-e284-7f2d544ea84e": {
+  "prompt": "La neurona es la célula básica del sistema nervioso. En su estructura típica, las dendritas y el axón tienen funciones diferentes en la transmisión del impulso nervioso. ¿Qué alternativa describe correctamente esas funciones?",
+  "options": [
+   "Las dendritas reciben estímulos y el axón conduce el impulso hacia otras células.",
+   "Las dendritas y el axón solo sostienen la neurona, sin conducir impulsos.",
+   "Las dendritas conducen el impulso lejos del cuerpo celular y el axón lo recibe.",
+   "Las dendritas producen hormonas y el axón almacena nutrientes."
+  ],
+  "explanation": "Las dendritas son prolongaciones que reciben estímulos de otras células y llevan el impulso al cuerpo celular; el axón conduce el impulso lejos, hasta otras células. La opción «Las dendritas producen hormonas y el axón almacena nutrientes» atribuye funciones endocrinas y de reserva que no son las principales de ellos. La opción «Las dendritas conducen el impulso lejos del cuerpo celular y el axón lo recibe» invierte las funciones. La opción «Las dendritas y el axón solo sostienen la neurona, sin conducir impulsos» es falsa, pues ambos participan directamente en la conducción del impulso."
+ },
+ "f5c02bc2-863f-497a-ddda-b65ca76ad85e": {
+  "prompt": "Para pagar una reforma, una persona necesitará R$ 14.641,00 dentro de 3 meses. Si invierte hoy a interés compuesto del 10% mensual, ¿cuánto debe invertir hoy (valor presente)?",
+  "options": [
+   "R$ 10.673,29",
+   "R$ 11.000,00",
+   "R$ 11.262,31",
+   "R$ 13.310,00"
+  ],
+  "explanation": "Resolución: C = M/(1+i)ⁿ = 14.641,00/1,3310 = R$ 11.000,00. El valor correcto es R$ 11.000,00. Los demás valores provienen de errores comunes de razonamiento: R$ 11.262,31 resulta de quien utilizó interés simple para descontar el monto; R$ 13.310,00 resulta de quien descontó un solo período, ignorando el plazo; R$ 10.673,29 resulta de quien aplicó el descuento de la tasa directamente sobre el monto cada mes. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "f74b3a32-eb1f-41f5-e338-8d32ec307b13": {
+  "prompt": "Una deuda de R$ 1.000 de crédito renovable de tarjeta se paga solo después de 3 meses, con interés compuesto del 12% mensual. ¿Cuál es el importe que debe pagar?",
+  "options": [
+   "R$ 1.404,93",
+   "R$ 1.120,00",
+   "R$ 1.360,00",
+   "R$ 360,00"
+  ],
+  "explanation": "Resolución: M = 1.000·(1 + 0,12)³ = 1.404,93. El valor correcto es R$ 1.404,93. Los demás valores provienen de errores comunes de razonamiento: R$ 1.360,00 resulta de quien aplicó interés simple en lugar de compuesto; R$ 1.120,00 resulta de quien consideró solo un mes de intereses; R$ 360,00 resulta de quien indicó solo los intereses simples sin el capital. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "f81151ea-8a4f-823f-1442-4496163729c0": {
+  "prompt": "Los alcoholes pueden oxidarse en medio ácido con permanganato de potasio: los primarios originan aldehídos y ácidos, y los secundarios originan cetonas. Entre los alcoholes siguientes, el que NO sufre oxidación en estas condiciones es el",
+  "options": [
+   "propan-2-ol, (CH₃)₂CH-OH",
+   "butan-1-ol, CH₃CH₂CH₂CH₂-OH",
+   "etanol, CH₃CH₂-OH",
+   "2-metilpropan-2-ol, (CH₃)₃C-OH"
+  ],
+  "explanation": "La oxidación requiere al menos un hidrógeno en el carbono que lleva el hidroxilo. El 2-metilpropan-2-ol es un alcohol terciario: el carbono del hidroxilo se une a tres carbonos y a ningún hidrógeno, así que resiste. El propan-2-ol, secundario, forma propanona. El butan-1-ol, primario, forma butanal y luego ácido butanoico. El etanol, primario, forma etanal y luego ácido acético."
+ },
+ "fa4ccc7c-52b9-1231-2f3f-d56eb95764aa": {
+  "prompt": "En la reacción A + B → productos, las mediciones iniciales dieron: Exp. 1: [A] = 0,10 mol/L y [B] = 0,20 mol/L, v = 2,0 mol/(L·s); Exp. 2: [A] = 0,20 y [B] = 0,20, v = 8,0; Exp. 3: [A] = 0,10 y [B] = 0,60, v = 6,0. ¿Cuál será la velocidad, en mol/(L·s), cuando [A] = 0,30 mol/L y [B] = 0,40 mol/L?",
+  "options": [
+   "24 mol/(L·s)",
+   "18 mol/(L·s)",
+   "12 mol/(L·s)",
+   "36 mol/(L·s)"
+  ],
+  "explanation": "Resolución: Exp. 1→2 ([A]×2): v ×4 → orden 2 en A. Exp. 1→3 ([B]×3): v ×3 → orden 1 en B. Entonces v = 2,0·3²·2¹ = 36,0 mol/(L·s). El valor correcto es 36 mol/(L·s). Los demás valores provienen de errores comunes de razonamiento: 24 mol/(L·s) resulta de quien intercambió los órdenes de reacción de A y B; 12 mol/(L·s) resulta de quien supuso orden 1 para ambos reactivos (velocidad proporcional a cada concentración); 18 mol/(L·s) resulta de quien ignoró la influencia de [B] en la velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "faa30945-6ad1-4fc6-9aa2-8eb61b903391": {
+  "prompt": "¿Cuál es el resultado de 3/4 − 1/4?",
+  "options": [
+   "1/2",
+   "3/4",
+   "1/4",
+   "4/4"
+  ],
+  "explanation": "Como los denominadores ya son iguales, basta con restar los numeradores: 3-1=2, entonces 2/4 = 1/2."
+ },
+ "fad15373-4df7-12f4-72d0-113a39d1508a": {
+  "prompt": "Un capital de R$ 12.000,00 alcanzó un monto de R$ 27.000,00 en 2 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "27,78%",
+   "125,00%",
+   "62,50%",
+   "50,00%"
+  ],
+  "explanation": "Resolución: (1+i)² = 27.000,00/12.000,00 = 2,2500; i = 50%. El valor correcto es 50,00%. Los demás valores provienen de errores comunes de razonamiento: 62,50% resulta de quien dividió la ganancia total por 2, como en interés simple; 125,00% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 27,78% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 2. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "fb20cee6-768b-339e-ad28-26271fab91b3": {
+  "prompt": "Los xilenos (C₈H₁₀) son solventes usados en pinturas y barnices; cada uno tiene dos grupos metilo unidos a un anillo bencénico. El número de isómeros de posición diferentes posibles para el dimetilbenceno es",
+  "options": [
+   "2, pues meta y orto serían equivalentes entre sí",
+   "3, pues orto, meta y para son distintos",
+   "6, uno por cada carbono del anillo bencénico",
+   "4, pues el vecinal difiere del orto en el anillo"
+  ],
+  "explanation": "Los dos metilos pueden ocupar posiciones vecinas (orto, 1,2), separadas por un carbono (meta, 1,3) u opuestas (para, 1,4), y ninguna otra disposición genera un compuesto nuevo, pues el anillo es simétrico. Considerar solo orto y para ignora el isómero meta. Vecinal es otro nombre de orto, y no un cuarto isómero. Contar seis es suponer que la posición del segundo metilo cambia con cada carbono, sin notar la simetría del anillo."
+ },
+ "fb3ac120-f6a9-fbea-e9e0-69cb8412f9c6": {
+  "prompt": "Una empresa toma prestados R$ 2.500 a interés compuesto del 5% mensual y liquida todo en un solo pago. ¿Cuál será el importe que deberá pagar después de 6 meses?",
+  "options": [
+   "R$ 850,24",
+   "R$ 3.517,75",
+   "R$ 3.350,24",
+   "R$ 3.250,00"
+  ],
+  "explanation": "Resolución: Monto = C·(1 + i)ⁿ = 2.500·(1,05)⁶ = R$ 3.350,24. El valor correcto es R$ 3.350,24. Los demás valores provienen de errores comunes de razonamiento: R$ 3.250,00 resulta de quien aplicó interés simple (C·(1 + i·n)), ignorando que los intereses de cada mes también generan intereses; R$ 850,24 resulta de quien calculó solo los intereses acumulados y olvidó sumar el capital inicial; R$ 3.517,75 resulta de quien capitalizó un período adicional (exponente n + 1 en lugar de n). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "fc94642c-74d0-b635-45a9-a2eb4dee6b37": {
+  "prompt": "Una empresa toma prestados R$ 5.000 a interés compuesto del 3% mensual y liquida todo en un solo pago. ¿Cuál será el importe que deberá pagar después de 6 meses?",
+  "options": [
+   "R$ 5.900,00",
+   "R$ 970,26",
+   "R$ 6.149,37",
+   "R$ 5.970,26"
+  ],
+  "explanation": "Resolución: Monto = C·(1 + i)ⁿ = 5.000·(1,03)⁶ = R$ 5.970,26. El valor correcto es R$ 5.970,26. Los demás valores provienen de errores comunes de razonamiento: R$ 5.900,00 resulta de quien aplicó interés simple (C·(1 + i·n)), ignorando que los intereses de cada mes también generan intereses; R$ 970,26 resulta de quien calculó solo los intereses acumulados y olvidó sumar el capital inicial; R$ 6.149,37 resulta de quien capitalizó un período adicional (exponente n + 1 en lugar de n). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "fcab9f0b-6d87-acc9-ba14-fabb9eaf7856": {
+  "prompt": "Para pagar una reforma, una persona necesitará R$ 2.073,60 dentro de 4 meses. Si invierte hoy a interés compuesto del 20% mensual, ¿cuánto debe invertir hoy (valor presente)?",
+  "options": [
+   "R$ 849,35",
+   "R$ 1.152,00",
+   "R$ 1.000,00",
+   "R$ 1.728,00"
+  ],
+  "explanation": "Resolución: C = M/(1+i)ⁿ = 2.073,60/2,0736 = R$ 1.000,00. El valor correcto es R$ 1.000,00. Los demás valores provienen de errores comunes de razonamiento: R$ 1.152,00 resulta de quien utilizó interés simple para descontar el monto; R$ 1.728,00 resulta de quien descontó un solo período, ignorando el plazo; R$ 849,35 resulta de quien aplicó el descuento de la tasa directamente sobre el monto cada mes. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "ff52cc03-ef7c-1553-8c87-e9d60fd9e416": {
+  "prompt": "Una muestra radiactiva tiene 3.200 g de un isótopo cuya semivida es de 5 días. ¿Cuántos gramos quedan después de 15 días?",
+  "options": [
+   "400 g",
+   "1.600 g",
+   "1.066,67 g",
+   "200 g"
+  ],
+  "explanation": "Resolución: 15 días = 3 semividas; 3.200/2³ = 400,00 g. El valor correcto es 400 g. Los demás valores provienen de errores comunes de razonamiento: 1.066,67 g resulta de quien dividió la masa entre el número de semividas en lugar de dividir entre 2 en cada una; 1.600 g resulta de quien consideró solo una semivida; 200 g resulta de quien contó una semivida de más. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ }
+}

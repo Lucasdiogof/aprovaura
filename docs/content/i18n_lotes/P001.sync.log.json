@@ -1,0 +1,270 @@
+{
+ "lote": "P001",
+ "atualizados": 12,
+ "antes": [
+  {
+   "question_id": "0bbb6a13-3d0c-5dc3-af62-325d39dc06ce",
+   "locale": "en",
+   "prompt": "Guimarães Rosa's language is marked by:",
+   "options": [
+    "Exclusively academic vocabulary",
+    "Faithful imitation of European Portuguese",
+    "Neologisms, archaisms and the re-creation of backlands speech",
+    "Absence of figures of speech"
+   ],
+   "explanation": "Guimarães Rosa recreates backlands speech: he invents words (neologisms), revives archaisms and reinvents syntax, turning the sertão (Brazilian backlands) into a universal space. Exclusively academic vocabulary and imitation of European Portuguese run against this work with the language of rural Brazil, and figures of speech are abundant in his prose, not absent.",
+   "antes": {
+    "prompt": "Guimarães Rosa's language is marked by:",
+    "options": [
+     "Exclusively academic vocabulary",
+     "Faithful imitation of European Portuguese",
+     "Neologisms, archaisms and the re-creation of backlands speech",
+     "Absence of figures of speech"
+    ],
+    "explanation": "Rosa creates words and reinvents syntax, making the backlands a universal space."
+   }
+  },
+  {
+   "question_id": "42607522-9914-48b9-a71e-1d12f2868148",
+   "locale": "en",
+   "prompt": "Choose the option with the preposition required by the Portuguese noun \"necessidade\":",
+   "options": [
+    "Ele tem necessidade de apoio profissional.",
+    "Ele tem necessidade em apoio profissional.",
+    "Ele tem necessidade para apoio profissional.",
+    "Ele tem necessidade com apoio profissional."
+   ],
+   "explanation": "The Portuguese noun \"necessidade\" governs the preposition \"de\": \"necessidade de apoio\". The prepositions \"em\", \"para\" and \"com\" are not governed by this noun and sound inappropriate in the standard (cultivated) norm.",
+   "antes": {
+    "prompt": "Choose the option with the preposition required by the Portuguese noun \"necessidade\":",
+    "options": [
+     "Ele tem necessidade de apoio profissional.",
+     "Ele tem necessidade em apoio profissional.",
+     "Ele tem necessidade para apoio profissional.",
+     "Ele tem necessidade com apoio profissional."
+    ],
+    "explanation": "The noun \"necessidade\" requires the preposition \"de\": \"necessidade de algo\"."
+   }
+  },
+  {
+   "question_id": "4a9cf844-b65e-b68b-1659-53d3ed0e61e3",
+   "locale": "en",
+   "prompt": "Plato compares the city to a ship whose sailors fight over the helm, ignoring that the pilot is the one who understands winds and routes, and call him a useless stargazer. The metaphor is used to criticize:",
+   "options": [
+    "The oligarchy of merchants, for allowing only the rich to take part in the city's decisions",
+    "Technocracy, for handing power to experts who do not listen to the opinion of citizens",
+    "Hereditary monarchy, for reserving power to those born into a royal family, without examining merit",
+    "Democracy, for entrusting government to those who have popularity, and not knowledge of the city's good"
+   ],
+   "explanation": "In the Republic (Book VI), the ship represents the city, in which the sailors fight over the helm without knowing the art of navigation and despise the pilot, the only one who understands winds and routes. Plato thus criticizes democracy: government handed to whoever wins popular support, not to whoever has knowledge of the city's good. Hereditary monarchy and the oligarchy of merchants are not the target of the image, and technocracy, on the contrary, comes close to the ideal of the philosopher-pilot.",
+   "antes": {
+    "prompt": "Plato compares the city to a ship whose sailors fight over the helm, ignoring that the pilot is the one who understands winds and routes, and call him a useless stargazer. The metaphor is used to criticize:",
+    "options": [
+     "The oligarchy of merchants, for allowing only the rich to take part in the city's decisions",
+     "Technocracy, for handing power to experts who do not listen to the opinion of citizens",
+     "Hereditary monarchy, for reserving power to those born into a royal family, without examining merit",
+     "Democracy, for entrusting government to those who have popularity, and not knowledge of the city's good"
+    ],
+    "explanation": "The metaphor of the ship (Republic, Book VI) criticizes democracy: the people contend for command without preparation, despising the one who knows, the philosopher. Criticizing hereditary monarchy is not the focus of the image. Technocracy would in fact be the approximate ideal of the pilot, not his target. And oligarchy is criticized in other passages, but not in this one."
+   }
+  },
+  {
+   "question_id": "4d5cc301-ff0f-c48c-02d3-3729e97027ed",
+   "locale": "en",
+   "prompt": "Given the enthalpies of combustion and formation (kJ/mol, at 25 °C): C(graphite) + O₂ → CO₂, ΔH = -394; H₂ + 1/2 O₂ → H₂O(l), ΔH = -286; combustion of CH₄ (forming CO₂ and H₂O(l)), ΔH = -890. What is the enthalpy of formation of CH₄ from C(graphite) and H₂?",
+   "options": [
+    "+210 kJ/mol",
+    "-1856 kJ/mol",
+    "-76 kJ/mol",
+    "+76 kJ/mol"
+   ],
+   "explanation": "By Hess's law, ΔHf(CH₄) = [ΔH(C + O₂ → CO₂) + 2 × ΔH(H₂ + 1/2 O₂ → H₂O)] − ΔH(comb. CH₄) = (−394 − 572) + 890 = −76 kJ/mol. The value +76 flips the sign. The value −1856 adds the three given values without reversing the methane combustion equation. The value +210 results from using only one mole of water (−394 − 286 + 890), forgetting to multiply the enthalpy of water by 2, since the formation of CH₄ requires 2 mol of H₂.",
+   "antes": {
+    "prompt": "Given the enthalpies of combustion and formation (kJ/mol, at 25 °C): C(graphite) + O₂ → CO₂, ΔH = -394; H₂ + 1/2 O₂ → H₂O(l), ΔH = -286; combustion of CH₄ (forming CO₂ and H₂O(l)), ΔH = -890. What is the enthalpy of formation of CH₄ from C(graphite) and H₂?",
+    "options": [
+     "+210 kJ/mol",
+     "-1856 kJ/mol",
+     "-76 kJ/mol",
+     "+76 kJ/mol"
+    ],
+    "explanation": "By Hess's law, ΔHf(CH₄) = [ΔH(CO₂) + 2 × ΔH(H₂O)] − ΔH(comb. CH₄) = (-394 − 572) + 890 = -76 kJ/mol. The value +76 flips the sign. The value -1856 adds the three given values without reversing the methane combustion equation. The value +210 results from using only one mole of water (-394 − 286 + 890), forgetting to multiply the enthalpy of water by 2, since the formation of CH₄ requires 2 mol of H₂."
+   }
+  },
+  {
+   "question_id": "5471907a-5614-486b-8eda-1d2deef9302c",
+   "locale": "en",
+   "prompt": "Most of the Brazilian population currently lives in:",
+   "options": [
+    "Forests",
+    "The open sea",
+    "Urban areas",
+    "Rural areas"
+   ],
+   "explanation": "According to IBGE's 2022 Census, 87.4% of Brazil's population lived in urban areas: the vast majority live in cities, the result of decades of urbanization. Forests and the open sea do not hold a significant population, and rural areas account for only a minority.",
+   "antes": {
+    "prompt": "Most of the Brazilian population currently lives in:",
+    "options": [
+     "Forests",
+     "The open sea",
+     "Urban areas",
+     "Rural areas"
+    ],
+    "explanation": "According to IBGE's 2022 Census, 87.4% of Brazil's population lived in urban areas."
+   }
+  },
+  {
+   "question_id": "54ea09cc-6eb3-489b-b523-ba92ef0659c0",
+   "locale": "en",
+   "prompt": "A 2 kg block launched at 10 m/s on a horizontal surface comes to a complete stop after sliding 10 m (g = 10 m/s²). What is the coefficient of kinetic friction?",
+   "options": [
+    "0.1",
+    "0.25",
+    "0.5",
+    "1.0"
+   ],
+   "explanation": "The kinetic energy is dissipated by friction: (m.v^2)/2 = mu.m.g.d. So 100 = mu × 200, and mu = 0.5.",
+   "antes": {
+    "prompt": "A 2 kg block launched at 10 m/s on a horizontal surface comes to a complete stop after sliding 10 m (g = 10 m/s²). What is the coefficient of kinetic friction?",
+    "options": [
+     "0.1",
+     "0.25",
+     "0.5",
+     "1.0"
+    ],
+    "explanation": "The kinetic energy is dissipated by friction: (m·v²)/2 = μ·m·g·d. So 100 = μ × 200, and μ = 0.5."
+   }
+  },
+  {
+   "question_id": "0bbb6a13-3d0c-5dc3-af62-325d39dc06ce",
+   "locale": "es",
+   "prompt": "El lenguaje de Guimarães Rosa está marcado por:",
+   "options": [
+    "Vocabulario exclusivamente académico",
+    "Imitación fiel del portugués de Portugal",
+    "Neologismos, arcaísmos y recreación del habla sertaneja",
+    "Ausencia de figuras retóricas"
+   ],
+   "explanation": "Guimarães Rosa recrea el habla sertaneja: inventa palabras (neologismos), rescata arcaísmos y reinventa la sintaxis, haciendo del sertón un espacio universal. El vocabulario exclusivamente académico y la imitación del portugués de Portugal contradicen ese trabajo con la lengua del Brasil rural, y las figuras retóricas son abundantes en su prosa, no ausentes.",
+   "antes": {
+    "prompt": "El lenguaje de Guimarães Rosa está marcado por:",
+    "options": [
+     "Vocabulario exclusivamente académico",
+     "Imitación fiel del portugués de Portugal",
+     "Neologismos, arcaísmos y recreación del habla sertaneja",
+     "Ausencia de figuras retóricas"
+    ],
+    "explanation": "Rosa crea palabras y reinventa la sintaxis, haciendo del sertón un espacio universal."
+   }
+  },
+  {
+   "question_id": "42607522-9914-48b9-a71e-1d12f2868148",
+   "locale": "es",
+   "prompt": "Señala la alternativa con la preposición que exige el sustantivo portugués \"necessidade\":",
+   "options": [
+    "Ele tem necessidade de apoio profissional.",
+    "Ele tem necessidade em apoio profissional.",
+    "Ele tem necessidade para apoio profissional.",
+    "Ele tem necessidade com apoio profissional."
+   ],
+   "explanation": "El sustantivo \"necessidade\" rige la preposición \"de\": \"necessidade de apoio\". Las preposiciones \"em\", \"para\" y \"com\" no son regidas por este sustantivo y suenan inadecuadas en la norma culta.",
+   "antes": {
+    "prompt": "Señala la alternativa con la preposición que exige el sustantivo portugués \"necessidade\":",
+    "options": [
+     "Ele tem necessidade de apoio profissional.",
+     "Ele tem necessidade em apoio profissional.",
+     "Ele tem necessidade para apoio profissional.",
+     "Ele tem necessidade com apoio profissional."
+    ],
+    "explanation": "El sustantivo \"necessidade\" rige la preposición \"de\": \"necessidade de algo\"."
+   }
+  },
+  {
+   "question_id": "4a9cf844-b65e-b68b-1659-53d3ed0e61e3",
+   "locale": "es",
+   "prompt": "Platón compara la ciudad con una nave cuyos marineros se disputan el timón, ignorando que el piloto es quien entiende de vientos y rutas, y lo llaman contemplador inútil. La metáfora se usa para criticar:",
+   "options": [
+    "La oligarquía de los mercaderes, por permitir que solo los ricos participen en las decisiones de la ciudad",
+    "La tecnocracia, por entregar el poder a especialistas que no escuchan la opinión de los ciudadanos",
+    "La monarquía hereditaria, por reservar el poder a quien nace en una familia real, sin examen de mérito",
+    "La democracia, por confiar el gobierno a quien tiene popularidad, y no conocimiento del bien de la ciudad"
+   ],
+   "explanation": "En la República (libro VI), la nave representa la ciudad en la que los marineros se disputan el timón sin conocer el arte de navegar y desprecian al piloto, el único que entiende de vientos y rutas. Platón critica, así, la democracia: el gobierno entregado a quien conquista apoyo popular, y no a quien posee conocimiento del bien de la ciudad. La monarquía hereditaria y la oligarquía de los mercaderes no son el blanco de la imagen, y la tecnocracia, al contrario, se acerca al ideal del piloto-filósofo.",
+   "antes": {
+    "prompt": "Platón compara la ciudad con una nave cuyos marineros se disputan el timón, ignorando que el piloto es quien entiende de vientos y rutas, y lo llaman contemplador inútil. La metáfora se usa para criticar:",
+    "options": [
+     "La oligarquía de los mercaderes, por permitir que solo los ricos participen en las decisiones de la ciudad",
+     "La tecnocracia, por entregar el poder a especialistas que no escuchan la opinión de los ciudadanos",
+     "La monarquía hereditaria, por reservar el poder a quien nace en una familia real, sin examen de mérito",
+     "La democracia, por confiar el gobierno a quien tiene popularidad, y no conocimiento del bien de la ciudad"
+    ],
+    "explanation": "La metáfora de la nave (República, libro VI) critica la democracia: el pueblo se disputa el mando sin preparación, despreciando a quien sabe, el filósofo. Criticar la monarquía hereditaria no es el foco de la imagen. La tecnocracia sería precisamente el ideal aproximado del piloto, y no su blanco. Y la oligarquía es criticada en otros pasajes, pero no en este."
+   }
+  },
+  {
+   "question_id": "4c8d02a4-517a-ff21-c911-00d331719a3b",
+   "locale": "es",
+   "prompt": "¿A qué tasa anual equivale una tasa de interés compuesto del 1% mensual? Redondee a dos decimales.",
+   "options": [
+    "12,00%",
+    "10,46%",
+    "12,68%",
+    "112,68%"
+   ],
+   "explanation": "Las tasas compuestas se combinan por multiplicación: (1 + iₐ) = (1,01)¹², por tanto iₐ = 1,126825 − 1 ≈ 12,68% anual. El valor 12,00% utiliza interés simple (12 × 1%), ignorando el efecto de los intereses sobre intereses; el 112,68% es el factor de capitalización, sin restar 1; el 10,46% utiliza solo 10 períodos en lugar de 12.",
+   "antes": {
+    "prompt": "Una tasa de interés compuesto del 1% mensual equivale a ¿qué tasa anual? Redondee a dos decimales.",
+    "options": [
+     "12,00%",
+     "10,46%",
+     "12,68%",
+     "112,68%"
+    ],
+    "explanation": "Las tasas compuestas se combinan por multiplicación: (1 + iₐ) = (1,01)¹², por tanto iₐ = 1,126825 − 1 ≈ 12,68% anual. El valor 12,00% utiliza interés simple (12 × 1%), ignorando el efecto de los intereses sobre intereses; el 112,68% es el factor de capitalización, sin restar 1; el 10,46% utiliza solo 10 períodos en lugar de 12."
+   }
+  },
+  {
+   "question_id": "4d5cc301-ff0f-c48c-02d3-3729e97027ed",
+   "locale": "es",
+   "prompt": "Dadas las entalpías de combustión y formación (kJ/mol, a 25 °C): C(grafito) + O₂ → CO₂, ΔH = -394; H₂ + 1/2 O₂ → H₂O(l), ΔH = -286; combustión del CH₄ (formando CO₂ y H₂O(l)), ΔH = -890. ¿Cuál es la entalpía de formación del CH₄ a partir de C(grafito) y H₂?",
+   "options": [
+    "+210 kJ/mol",
+    "-1856 kJ/mol",
+    "-76 kJ/mol",
+    "+76 kJ/mol"
+   ],
+   "explanation": "Según la ley de Hess, ΔHf(CH₄) = [ΔH(C + O₂ → CO₂) + 2 × ΔH(H₂ + 1/2 O₂ → H₂O)] − ΔH(comb. CH₄) = (−394 − 572) + 890 = −76 kJ/mol. El valor +76 invierte el signo. El valor −1856 suma los tres datos sin invertir la ecuación de combustión del metano. El valor +210 resulta de usar solo un mol de agua (−394 − 286 + 890), olvidando multiplicar por 2 la entalpía del agua, pues la formación del CH₄ exige 2 mol de H₂.",
+   "antes": {
+    "prompt": "Dadas las entalpías de combustión y formación (kJ/mol, a 25 °C): C(grafito) + O₂ → CO₂, ΔH = -394; H₂ + 1/2 O₂ → H₂O(l), ΔH = -286; combustión del CH₄ (formando CO₂ y H₂O(l)), ΔH = -890. ¿Cuál es la entalpía de formación del CH₄ a partir de C(grafito) y H₂?",
+    "options": [
+     "+210 kJ/mol",
+     "-1856 kJ/mol",
+     "-76 kJ/mol",
+     "+76 kJ/mol"
+    ],
+    "explanation": "Según la ley de Hess, ΔHf(CH₄) = [ΔH(CO₂) + 2 × ΔH(H₂O)] − ΔH(comb. CH₄) = (-394 − 572) + 890 = -76 kJ/mol. El valor +76 invierte el signo. El valor -1856 suma los tres datos sin invertir la ecuación de combustión del metano. El valor +210 resulta de usar solo un mol de agua (-394 − 286 + 890), olvidando multiplicar por 2 la entalpía del agua, pues la formación del CH₄ exige 2 mol de H₂."
+   }
+  },
+  {
+   "question_id": "5471907a-5614-486b-8eda-1d2deef9302c",
+   "locale": "es",
+   "prompt": "La mayor parte de la población brasileña vive actualmente en:",
+   "options": [
+    "Bosques",
+    "Alta mar",
+    "Áreas urbanas",
+    "Áreas rurales"
+   ],
+   "explanation": "Según el Censo 2022 del IBGE, el 87,4% de la población brasileña vivía en áreas urbanas: la gran mayoría reside en ciudades, resultado de décadas de urbanización. Los bosques y la alta mar no albergan población significativa, y las áreas rurales concentran solo a la minoría.",
+   "antes": {
+    "prompt": "La mayor parte de la población brasileña vive actualmente en:",
+    "options": [
+     "Bosques",
+     "Alta mar",
+     "Áreas urbanas",
+     "Áreas rurales"
+    ],
+    "explanation": "Según el Censo 2022 del IBGE, el 87,4% de la población brasileña vivía en áreas urbanas."
+   }
+  }
+ ]
+}

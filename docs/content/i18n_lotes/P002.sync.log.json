@@ -1,0 +1,204 @@
+{
+ "lote": "P002",
+ "atualizados": 9,
+ "antes": [
+  {
+   "question_id": "69d4126d-baa4-4a27-beb6-cda3e1a0759b",
+   "locale": "en",
+   "prompt": "In each cycle, the sodium-potassium pump typically transports:",
+   "options": [
+    "3 sodium ions in and 2 potassium ions out",
+    "2 sodium ions out and 3 potassium ions in",
+    "3 sodium ions out of the cell and 2 potassium ions in",
+    "1 sodium ion out and 1 potassium ion in"
+   ],
+   "explanation": "The classic ratio is 3 Na⁺ out and 2 K⁺ in for each ATP molecule consumed, which maintains the electrochemical gradient of the membrane. The options that reverse the direction of the ions or propose a 1-to-1 ratio do not describe the sodium-potassium pump.",
+   "antes": {
+    "prompt": "In each cycle, the sodium-potassium pump typically transports:",
+    "options": [
+     "3 sodium ions in and 2 potassium ions out",
+     "2 sodium ions out and 3 potassium ions in",
+     "3 sodium ions out of the cell and 2 potassium ions in",
+     "1 sodium ion out and 1 potassium ion in"
+    ],
+    "explanation": "The classic ratio is 3 Na⁺ out and 2 K⁺ in for each ATP molecule consumed."
+   }
+  },
+  {
+   "question_id": "812cafd6-adf9-46c7-861e-ac3ed6dab9a0",
+   "locale": "en",
+   "prompt": "Choose the option with the preposition required by the Portuguese adjective \"ansioso\":",
+   "options": [
+    "Os alunos estavam ansiosos com boas notícias.",
+    "Os alunos estavam ansiosos de boas notícias.",
+    "Os alunos estavam ansiosos por boas notícias.",
+    "Os alunos estavam ansiosos em boas notícias."
+   ],
+   "explanation": "The adjective \"ansioso\", in the sense of expectation, requires the preposition \"por\": \"ansioso por algo\". In standard school grammar, \"com\", \"de\", and \"em\" are not the expected government with this meaning.",
+   "antes": {
+    "prompt": "Choose the option with the preposition required by the Portuguese adjective \"ansioso\":",
+    "options": [
+     "Os alunos estavam ansiosos com boas notícias.",
+     "Os alunos estavam ansiosos de boas notícias.",
+     "Os alunos estavam ansiosos por boas notícias.",
+     "Os alunos estavam ansiosos em boas notícias."
+    ],
+    "explanation": "The adjective \"ansioso\", in the sense of expectation, requires the preposition \"por\": \"ansioso por algo\"."
+   }
+  },
+  {
+   "question_id": "8d2d15ab-d737-4632-aa34-d7d205cb3cb0",
+   "locale": "en",
+   "prompt": "What is 2/3 × 3/4?",
+   "options": [
+    "1/2",
+    "5/7",
+    "1/3",
+    "6/7"
+   ],
+   "explanation": "Multiply numerator by numerator and denominator by denominator: 6/12, which simplifies to 1/2.",
+   "antes": {
+    "prompt": "What is 2/3 × 3/4?",
+    "options": [
+     "1/2",
+     "5/7",
+     "2/4",
+     "6/7"
+    ],
+    "explanation": "Multiply numerator by numerator and denominator by denominator: 6/12, which simplifies to 1/2."
+   }
+  },
+  {
+   "question_id": "a989a0fd-bbd6-540d-b4ee-5606a181f43d",
+   "locale": "en",
+   "prompt": "The distinction between game and sport, in Physical Education, holds that sport:",
+   "options": [
+    "Has leisure and enjoyment as its only goal, with no pursuit of performance or results",
+    "Is always played outdoors",
+    "Has institutionalized rules and formal competition structures",
+    "Needs no rules at all"
+   ],
+   "explanation": "Sport is an institutionalized form of play: official rules, governing bodies, and regular competitions distinguish it from informal games.",
+   "antes": {
+    "prompt": "The distinction between game and sport, in Physical Education, holds that sport:",
+    "options": [
+     "Prioritizes performance and results but can also involve leisure and enjoyment",
+     "Is always played outdoors",
+     "Has institutionalized rules and formal competition structures",
+     "Needs no rules at all"
+    ],
+    "explanation": "Sport is an institutionalised form of play: official rules, governing bodies and regular competitions set it apart from traditional games."
+   }
+  },
+  {
+   "question_id": "af65ac52-56f5-c407-a5e8-7e55bfe78930",
+   "locale": "en",
+   "prompt": "On the Cartesian plane, what is the distance from the point P(2, −1) to the line with equation 3x − 4y + 5 = 0?",
+   "options": [
+    "15/7 of a unit",
+    "3 units",
+    "7/5 of a unit",
+    "15 units"
+   ],
+   "explanation": "The distance from P(x₀, y₀) to the line ax + by + c = 0 is |a·x₀ + b·y₀ + c| / √(a² + b²). Here: |3·2 − 4·(−1) + 5| / √(9+16) = |6 + 4 + 5| / 5 = 15/5 = 3. The value 15 forgets to divide by the root of a² + b². The value 7/5 comes from getting the sign of the term −4·(−1) wrong, obtaining 6 − 4 + 5 = 7. The value 15/7 divides by a + b = 7, instead of √(a² + b²) = 5.",
+   "antes": {
+    "prompt": "On the Cartesian plane, what is the distance from the point P(2, −1) to the line with equation 3x − 4y + 5 = 0?",
+    "options": [
+     "15/7 units",
+     "3 units",
+     "7/5 units",
+     "15 units"
+    ],
+    "explanation": "The distance from P(x0, y0) to the line ax + by + c = 0 is |a·x0 + b·y0 + c| / √(a² + b²). Here: |3·2 − 4·(−1) + 5| / √(9+16) = |6 + 4 + 5| / 5 = 15/5 = 3. The value 15 forgets to divide by the root of a² + b². The value 7/5 comes from getting the sign of the term −4·(−1) wrong, obtaining 6 − 4 + 5 = 7. The value 15/7 divides by a + b = 7, instead of √(a² + b²) = 5."
+   }
+  },
+  {
+   "question_id": "69d4126d-baa4-4a27-beb6-cda3e1a0759b",
+   "locale": "es",
+   "prompt": "En cada ciclo, la bomba de sodio y potasio transporta típicamente:",
+   "options": [
+    "3 iones sodio hacia dentro y 2 iones potasio hacia fuera",
+    "2 iones sodio hacia fuera y 3 iones potasio hacia dentro",
+    "3 iones de sodio hacia fuera y 2 iones de potasio hacia dentro de la célula",
+    "1 ion sodio hacia fuera y 1 ion potasio hacia dentro"
+   ],
+   "explanation": "La proporción clásica es de 3 Na⁺ hacia fuera y 2 K⁺ hacia dentro por cada molécula de ATP consumida, lo que mantiene el gradiente electroquímico de la membrana. Las alternativas que invierten el sentido de los iones o proponen una proporción de 1 a 1 no describen la bomba de sodio y potasio.",
+   "antes": {
+    "prompt": "En cada ciclo, la bomba de sodio y potasio transporta típicamente:",
+    "options": [
+     "3 iones sodio hacia dentro y 2 iones potasio hacia fuera",
+     "2 iones sodio hacia fuera y 3 iones potasio hacia dentro",
+     "3 iones de sodio hacia fuera y 2 iones de potasio hacia dentro de la célula",
+     "1 ion sodio hacia fuera y 1 ion potasio hacia dentro"
+    ],
+    "explanation": "La proporción clásica es de 3 Na⁺ hacia fuera y 2 K⁺ hacia dentro por cada molécula de ATP consumida."
+   }
+  },
+  {
+   "question_id": "812cafd6-adf9-46c7-861e-ac3ed6dab9a0",
+   "locale": "es",
+   "prompt": "Señala la alternativa con la preposición que exige el adjetivo portugués \"ansioso\":",
+   "options": [
+    "Os alunos estavam ansiosos com boas notícias.",
+    "Os alunos estavam ansiosos de boas notícias.",
+    "Os alunos estavam ansiosos por boas notícias.",
+    "Os alunos estavam ansiosos em boas notícias."
+   ],
+   "explanation": "El adjetivo \"ansioso\", en el sentido de expectativa, rige la preposición \"por\": \"ansioso por algo\". En la norma escolar, \"com\", \"de\" y \"em\" no son la regencia esperada con ese sentido.",
+   "antes": {
+    "prompt": "Señala la alternativa con la preposición que exige el adjetivo portugués \"ansioso\":",
+    "options": [
+     "Os alunos estavam ansiosos com boas notícias.",
+     "Os alunos estavam ansiosos de boas notícias.",
+     "Os alunos estavam ansiosos por boas notícias.",
+     "Os alunos estavam ansiosos em boas notícias."
+    ],
+    "explanation": "El adjetivo \"ansioso\", en el sentido de expectativa, rige la preposición \"por\": \"ansioso por algo\"."
+   }
+  },
+  {
+   "question_id": "8d2d15ab-d737-4632-aa34-d7d205cb3cb0",
+   "locale": "es",
+   "prompt": "¿Cuál es el resultado de 2/3 × 3/4?",
+   "options": [
+    "1/2",
+    "5/7",
+    "1/3",
+    "6/7"
+   ],
+   "explanation": "Se multiplica numerador por numerador y denominador por denominador: 6/12, que se simplifica a 1/2.",
+   "antes": {
+    "prompt": "¿Cuál es el resultado de 2/3 × 3/4?",
+    "options": [
+     "1/2",
+     "5/7",
+     "2/4",
+     "6/7"
+    ],
+    "explanation": "Se multiplica numerador por numerador y denominador por denominador: 6/12, que se simplifica a 1/2."
+   }
+  },
+  {
+   "question_id": "af65ac52-56f5-c407-a5e8-7e55bfe78930",
+   "locale": "es",
+   "prompt": "En el plano cartesiano, ¿cuál es la distancia del punto P(2, −1) a la recta de ecuación 3x − 4y + 5 = 0?",
+   "options": [
+    "15/7 de unidad",
+    "3 unidades",
+    "7/5 de unidad",
+    "15 unidades"
+   ],
+   "explanation": "La distancia de P(x₀, y₀) a la recta ax + by + c = 0 es |a·x₀ + b·y₀ + c| / √(a² + b²). Aquí: |3·2 − 4·(−1) + 5| / √(9+16) = |6 + 4 + 5| / 5 = 15/5 = 3. El valor 15 olvida dividir por la raíz de a² + b². El valor 7/5 viene de equivocar el signo del término −4·(−1), obteniendo 6 − 4 + 5 = 7. El valor 15/7 divide por a + b = 7, en lugar de √(a² + b²) = 5.",
+   "antes": {
+    "prompt": "En el plano cartesiano, ¿cuál es la distancia del punto P(2, −1) a la recta de ecuación 3x − 4y + 5 = 0?",
+    "options": [
+     "15/7 de unidad",
+     "3 unidades",
+     "7/5 de unidad",
+     "15 unidades"
+    ],
+    "explanation": "La distancia de P(x0, y0) a la recta ax + by + c = 0 es |a·x0 + b·y0 + c| / √(a² + b²). Aquí: |3·2 − 4·(−1) + 5| / √(9+16) = |6 + 4 + 5| / 5 = 15/5 = 3. El valor 15 olvida dividir por la raíz de a² + b². El valor 7/5 viene de equivocar el signo del término −4·(−1), obteniendo 6 − 4 + 5 = 7. El valor 15/7 divide por a + b = 7, en lugar de √(a² + b²) = 5."
+   }
+  }
+ ]
+}

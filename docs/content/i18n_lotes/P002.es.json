@@ -1,0 +1,1302 @@
+{
+ "66d50bfd-de4d-7604-6250-3881d29e601c": {
+  "prompt": "Un camión se mueve en línea recta con una velocidad de 4 m/s y comienza a acelerar uniformemente a 3 m/s². ¿Qué distancia, en metros, recorre en los 6 s siguientes?",
+  "options": [
+   "33 m",
+   "78 m",
+   "54 m",
+   "132 m"
+  ],
+  "explanation": "Resolución: d = v₀·t + a·t²/2 = 4·6 + 3·6²/2 = 78 m. El valor correcto es 78 m. Los demás valores provienen de errores comunes de razonamiento: 132 m resulta de quien olvidó el factor 1/2 del término de la aceleración; 33 m resulta de quien usó t en lugar de t² en el término de la aceleración; 54 m resulta de quien ignoró el desplazamiento causado por la velocidad inicial. Verificar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "6717b774-068b-3bcb-70e4-27b4caabe489": {
+  "prompt": "Un buzo está a 10 m de profundidad en el agua (masa específica 1.000 kg/m³). La presión atmosférica en la superficie es de 1,0 × 10⁵ Pa y g = 10 m/s². ¿Cuál es la presión absoluta en el lugar donde se encuentra?",
+  "options": [
+   "1,0 × 10⁵ Pa, pues la presión del agua ya equivale a la atmosférica.",
+   "1,1 × 10⁶ Pa, pues la columna de agua suma 10⁶ Pa a la atmosférica.",
+   "1,1 × 10⁵ Pa, pues cada metro de profundidad suma 1.000 Pa.",
+   "2,0 × 10⁵ Pa, pues P = P₀ + rho g h = 1,0 × 10⁵ + 1,0 × 10⁵."
+  ],
+  "explanation": "La presión absoluta es la suma de la atmosférica con la hidrostática: P = P₀ + rho g h = 1,0 × 10⁵ + 1.000 × 10 × 10 = 2,0 × 10⁵ Pa. La respuesta de 1,0 × 10⁵ Pa solo considera la columna de agua y olvida la atmósfera. La de 1,1 × 10⁶ Pa se equivoca en la potencia de diez de la columna (rho g h vale 10⁵, no 10⁶). La de 1,1 × 10⁵ Pa supone solo 1.000 Pa por metro, cuando cada metro de agua suma rho g = 10.000 Pa."
+ },
+ "67c302bb-9e68-c218-d579-26d68b5f78c7": {
+  "prompt": "En la reacción A + B → productos, las mediciones iniciales dieron: Exp. 1: [A] = 0,20 mol/L y [B] = 0,20 mol/L, v = 4,0 mol/(L·s); Exp. 2: [A] = 0,40 y [B] = 0,20, v = 4,0; Exp. 3: [A] = 0,20 y [B] = 0,60, v = 36,0. ¿Cuál será la velocidad, en mol/(L·s), cuando [A] = 0,60 mol/L y [B] = 0,40 mol/L?",
+  "options": [
+   "24 mol/(L·s)",
+   "4 mol/(L·s)",
+   "36 mol/(L·s)",
+   "16 mol/(L·s)"
+  ],
+  "explanation": "Resolución: Exp. 1→2 ([A]×2): v ×1 → orden 0 en A. Exp. 1→3 ([B]×3): v ×9 → orden 2 en B. Entonces v = 4,0·3⁰·2² = 16,0 mol/(L·s). El valor correcto es 16 mol/(L·s). Los demás valores provienen de errores comunes de razonamiento: 36 mol/(L·s) resulta de quien intercambió los órdenes de reacción de A y B; 24 mol/(L·s) resulta de quien supuso orden 1 para ambos reactivos (velocidad proporcional a cada concentración); 4 mol/(L·s) resulta de quien ignoró la influencia de [B] en la velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "6852e71a-b152-4670-9f3a-fbf6c0e0ff08": {
+  "prompt": "Un cubo macizo de 10 cm de arista está totalmente sumergido en agua (densidad 1000 kg/m³; g = 10 m/s²). ¿Cuál es el empuje sobre el cubo?",
+  "options": [
+   "0,1 N",
+   "1 N",
+   "10 N",
+   "100 N"
+  ],
+  "explanation": "El empuje es E = d·V·g. El volumen del cubo es (0,1 m)³ = 0,001 m³ y, como está totalmente sumergido, el volumen de agua desplazada es ese mismo. Así, E = 1000 × 0,001 × 10 = 10 N. Los valores 0,1 N, 1 N y 100 N resultan de errores de potencia de diez, como usar la arista en cm sin convertir a metros."
+ },
+ "68b54cb6-4b71-12dd-3f9a-65df86dacea9": {
+  "prompt": "Para liquidar una deuda, una persona necesitará R$ 9.504,00 dentro de 3 meses. Si invierte hoy a interés compuesto del 20% mensual, ¿cuánto debe invertir hoy (valor presente)?",
+  "options": [
+   "R$ 5.940,00",
+   "R$ 5.500,00",
+   "R$ 7.920,00",
+   "R$ 4.866,05"
+  ],
+  "explanation": "Resolución: C = M/(1+i)ⁿ = 9.504,00/1,7280 = R$ 5.500,00. El valor correcto es R$ 5.500,00. Los demás valores provienen de errores comunes de razonamiento: R$ 5.940,00 resulta de quien utilizó interés simple para descontar el monto; R$ 7.920,00 resulta de quien descontó un solo período, ignorando el plazo; R$ 4.866,05 resulta de quien aplicó el descuento de la tasa directamente sobre el monto cada mes. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "693d256f-bf81-92fe-ae19-830aa4314bb6": {
+  "prompt": "Un capital de R$ 7.500,00 alcanzó un monto de R$ 25.312,50 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "23,46%",
+   "50,00%",
+   "79,17%",
+   "237,50%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 25.312,50/7.500,00 = 3,3750; i = 50%. El valor correcto es 50,00%. Los demás valores provienen de errores comunes de razonamiento: 79,17% resulta de quien dividió la ganancia total por 3, como en interés simple; 237,50% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 23,46% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "69bf5571-81a1-8051-ef28-eb74271ef9d0": {
+  "prompt": "En un auditorio, la primera fila tiene 10 butacas y cada fila siguiente tiene 2 butacas más que la anterior. ¿Cuántas butacas tiene la fila 8?",
+  "options": [
+   "22",
+   "26",
+   "24",
+   "16"
+  ],
+  "explanation": "Resolución: aₙ = a₁ + (n − 1)·r = 10 + 7·2 = 24. El valor correcto es 24. Los demás valores provienen de errores comunes de razonamiento: 26 resulta de quien sumó n·r en lugar de (n − 1)·r (contó una diferencia de más); 22 resulta de quien usó n − 2 diferencias; 16 resulta de quien multiplicó el número de fila por la diferencia común, olvidando el primer término. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "69d4126d-baa4-4a27-beb6-cda3e1a0759b": {
+  "prompt": "En cada ciclo, la bomba de sodio y potasio transporta típicamente:",
+  "options": [
+   "3 iones sodio hacia dentro y 2 iones potasio hacia fuera",
+   "2 iones sodio hacia fuera y 3 iones potasio hacia dentro",
+   "3 iones de sodio hacia fuera y 2 iones de potasio hacia dentro de la célula",
+   "1 ion sodio hacia fuera y 1 ion potasio hacia dentro"
+  ],
+  "explanation": "La proporción clásica es de 3 Na⁺ hacia fuera y 2 K⁺ hacia dentro por cada molécula de ATP consumida, lo que mantiene el gradiente electroquímico de la membrana. Las alternativas que invierten el sentido de los iones o proponen una proporción de 1 a 1 no describen la bomba de sodio y potasio."
+ },
+ "6a49726d-589f-6f34-f17d-dca781fc7a04": {
+  "prompt": "Un capital de R$ 12.000,00 alcanzó un monto de R$ 15.972,00 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "33,10%",
+   "10,00%",
+   "11,03%",
+   "8,29%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 15.972,00/12.000,00 = 1,3310; i = 10%. El valor correcto es 10,00%. Los demás valores provienen de errores comunes de razonamiento: 11,03% resulta de quien dividió la ganancia total por 3, como en interés simple; 33,10% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 8,29% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "6c02dd06-91c5-c06d-2587-3e07ecbc3d65": {
+  "prompt": "Una muestra radiactiva tiene 1.600 g de un isótopo cuya semivida es de 3 días. ¿Cuántos gramos quedan después de 12 días?",
+  "options": [
+   "800 g",
+   "400 g",
+   "100 g",
+   "50 g"
+  ],
+  "explanation": "Resolución: 12 días = 4 semividas; 1.600/2⁴ = 100,00 g. El valor correcto es 100 g. Los demás valores provienen de errores comunes de razonamiento: 400 g resulta de quien dividió la masa entre el número de semividas en lugar de dividir entre 2 en cada una; 800 g resulta de quien consideró solo una semivida; 50 g resulta de quien contó una semivida de más. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "6d798f98-ec07-4bce-d242-99720a4cdd8d": {
+  "prompt": "Un capital de R$ 6.500,00 alcanzó un monto de R$ 8.651,50 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "33,10%",
+   "11,03%",
+   "8,29%",
+   "10,00%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 8.651,50/6.500,00 = 1,3310; i = 10%. El valor correcto es 10,00%. Los demás valores provienen de errores comunes de razonamiento: 11,03% resulta de quien dividió la ganancia total por 3, como en interés simple; 33,10% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 8,29% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "6ff9de4d-049b-1743-7436-3c6ac008ef2b": {
+  "prompt": "En biología, la célula se considera la unidad estructural y funcional de los seres vivos. Eso significa que, con excepción de los virus, que no son celulares:",
+  "options": [
+   "los seres vivos pluricelulares están formados por células, y los unicelulares, por orgánulos aislados.",
+   "los seres vivos están formados por una o más células, que realizan las funciones vitales.",
+   "los seres vivos están formados por células, y las funciones vitales las realiza el organismo, no la célula.",
+   "los seres vivos están formados por células, que se originan por generación espontánea a partir de materia bruta."
+  ],
+  "explanation": "La teoría celular afirma que los seres vivos están formados por una o más células, y es en la célula donde ocurren las funciones vitales. \"los seres vivos pluricelulares están formados por células, y los unicelulares, por orgánulos aislados\" es incorrecta: los organismos unicelulares son una única célula completa, y no orgánulos aislados. \"los seres vivos están formados por células, que se originan por generación espontánea a partir de materia bruta\" es incorrecta: toda célula se origina de otra célula preexistente, y la generación espontánea fue refutada. \"los seres vivos están formados por células, y las funciones vitales las realiza el organismo, no la célula\" es incorrecta: la célula es la unidad funcional, por eso las funciones vitales ocurren en ella."
+ },
+ "70978f95-5702-4fdd-0afb-d71afc6b54b7": {
+  "prompt": "Una máquina térmica de Carnot opera entre fuentes a 600 K y 300 K y recibe 1000 J de calor de la fuente caliente en cada ciclo. ¿Cuál es el trabajo realizado por ciclo?",
+  "options": [
+   "500 J",
+   "700 J",
+   "300 J",
+   "1000 J"
+  ],
+  "explanation": "El rendimiento de Carnot es η = 1 − T₂/T₁ = 1 − 300/600 = 0,5; el trabajo es W = η·Q₁ = 500 J. El valor 1000 J supone un rendimiento del 100%, imposible. El valor 300 J usa el rendimiento como 0,3, sin conexión con los datos. El valor 700 J usa η = 0,7, resultante de un error al calcular la razón de las temperaturas."
+ },
+ "72782f34-75d0-0045-48c2-0de145834ec7": {
+  "prompt": "En la reacción A + B → productos, las mediciones iniciales dieron: Exp. 1: [A] = 0,50 mol/L y [B] = 0,10 mol/L, v = 1,0 mol/(L·s); Exp. 2: [A] = 1,00 y [B] = 0,10, v = 1,0; Exp. 3: [A] = 0,50 y [B] = 0,30, v = 3,0. ¿Cuál será la velocidad, en mol/(L·s), cuando [A] = 2,00 mol/L y [B] = 0,30 mol/L?",
+  "options": [
+   "4 mol/(L·s)",
+   "1 mol/(L·s)",
+   "12 mol/(L·s)",
+   "3 mol/(L·s)"
+  ],
+  "explanation": "Resolución: Exp. 1→2 ([A]×2): v ×1 → orden 0 en A. Exp. 1→3 ([B]×3): v ×3 → orden 1 en B. Entonces v = 1,0·4⁰·3¹ = 3,0 mol/(L·s). El valor correcto es 3 mol/(L·s). Los demás valores provienen de errores comunes de razonamiento: 4 mol/(L·s) resulta de quien intercambió los órdenes de reacción de A y B; 12 mol/(L·s) resulta de quien supuso orden 1 para ambos reactivos (velocidad proporcional a cada concentración); 1 mol/(L·s) resulta de quien ignoró la influencia de [B] en la velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "727cee6b-e3e1-11ea-1e48-20e0a9ce0557": {
+  "prompt": "Una muestra radiactiva tiene 6.400 g de un isótopo cuya semivida es de 10 días. ¿Cuántos gramos quedan después de 40 días?",
+  "options": [
+   "400 g",
+   "3.200 g",
+   "1.600 g",
+   "200 g"
+  ],
+  "explanation": "Resolución: 40 días = 4 semividas; 6.400/2⁴ = 400,00 g. El valor correcto es 400 g. Los demás valores provienen de errores comunes de razonamiento: 1.600 g resulta de quien dividió la masa entre el número de semividas en lugar de dividir entre 2 en cada una; 3.200 g resulta de quien consideró solo una semivida; 200 g resulta de quien contó una semivida de más. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "743a30c1-43a6-04c4-79c8-f3d9f8071630": {
+  "prompt": "Un capital de R$ 1.000,00 alcanzó un monto de R$ 1.331,00 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "10,00%",
+   "8,29%",
+   "33,10%",
+   "11,03%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 1.331,00/1.000,00 = 1,3310; i = 10%. El valor correcto es 10,00%. Los demás valores provienen de errores comunes de razonamiento: 11,03% resulta de quien dividió la ganancia total por 3, como en interés simple; 33,10% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 8,29% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "74c79356-34f1-7e2e-1430-28a7b52ceab8": {
+  "prompt": "Un número IEEE 754 de precisión simple tiene signo 0, exponente 10000010 y mantisa 01000000000000000000000. Con sesgo 127, ¿cuál es su valor?",
+  "options": [
+   "8,25",
+   "5,0",
+   "20,0",
+   "10,0"
+  ],
+  "explanation": "Exponente 130-127 = 3; significando 1,01 (binario) = 1,25; valor = 1,25×2³ = 10. Incorrecto: 20 procede de utilizar sesgo 126; 5, sesgo 128; 8,25 suma 2³ y la fracción 0,25, olvidando multiplicar el significando (con el 1 implícito) por la potencia."
+ },
+ "753c0ed5-7601-fc2c-6ef3-72090bd3c630": {
+  "prompt": "En la reacción A + B → productos, las mediciones iniciales dieron: Exp. 1: [A] = 0,50 mol/L y [B] = 0,20 mol/L, v = 3,0 mol/(L·s); Exp. 2: [A] = 1,00 y [B] = 0,20, v = 3,0; Exp. 3: [A] = 0,50 y [B] = 0,60, v = 9,0. ¿Cuál será la velocidad, en mol/(L·s), cuando [A] = 2,00 mol/L y [B] = 0,60 mol/L?",
+  "options": [
+   "36 mol/(L·s)",
+   "9 mol/(L·s)",
+   "12 mol/(L·s)",
+   "3 mol/(L·s)"
+  ],
+  "explanation": "Resolución: Exp. 1→2 ([A]×2): v ×1 → orden 0 en A. Exp. 1→3 ([B]×3): v ×3 → orden 1 en B. Entonces v = 3,0·4⁰·3¹ = 9,0 mol/(L·s). El valor correcto es 9 mol/(L·s). Los demás valores provienen de errores comunes de razonamiento: 12 mol/(L·s) resulta de quien intercambió los órdenes de reacción de A y B; 36 mol/(L·s) resulta de quien supuso orden 1 para ambos reactivos (velocidad proporcional a cada concentración); 3 mol/(L·s) resulta de quien ignoró la influencia de [B] en la velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "75da77f4-bb67-abe4-b03e-9761db51ca8f": {
+  "prompt": "Se lanza una moneda equilibrada 9 veces. ¿Cuál es la probabilidad, en porcentaje, de obtener exactamente 1 cara?",
+  "options": [
+   "450,00%",
+   "1,76%",
+   "0,20%",
+   "11,11%"
+  ],
+  "explanation": "Resolución: P = C(9,1)/2⁹ = 9/512 = 1,76%. El valor correcto es 1,76%. Los demás valores provienen de errores comunes de razonamiento: 0,20% resulta de quien consideró una sola secuencia sin contar las combinaciones posibles; 11,11% resulta de quien indicó la proporción k/n en lugar de la probabilidad binomial; 450,00% resulta de quien dividió las combinaciones por 2^k en lugar de 2ⁿ. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "777ed7ff-8664-6c0a-c8fb-a7c3a836a9b8": {
+  "prompt": "En regiones industriales, la lluvia puede tener un pH muy inferior al de la lluvia natural. El principal origen de este fenómeno, asociado a la quema de combustibles fósiles con azufre, es",
+  "options": [
+   "la disolución del CO₂ en exceso, que por sí solo reduce el pH de la lluvia a valores cercanos a 2",
+   "la emisión de CFCs, que reaccionan con el agua de lluvia formando ácido clorhídrico",
+   "la evaporación de aguas marinas, que lanza NaCl a la atmósfera y acidifica la lluvia",
+   "la oxidación del SO₂ emitido a SO₃, que reacciona con el agua de lluvia formando ácido sulfúrico"
+  ],
+  "explanation": "La quema de combustibles con azufre libera SO₂, oxidado a SO₃, que con el agua forma H₂SO₄, ácido fuerte que reduce mucho el pH. El CO₂ forma ácido carbónico, débil, y lleva el pH de la lluvia natural a cerca de 5,6, lejos de 2. Los CFCs afectan la capa de ozono y no son una fuente relevante de acidez. El NaCl es una sal de ácido y base fuertes, y no altera de modo significativo el pH de la lluvia."
+ },
+ "789bb2c7-4985-5f2d-adad-d38ecdbe399b": {
+  "prompt": "En la reacción A + B → productos, las mediciones iniciales dieron: Exp. 1: [A] = 0,10 mol/L y [B] = 0,10 mol/L, v = 4,0 mol/(L·s); Exp. 2: [A] = 0,20 y [B] = 0,10, v = 16,0; Exp. 3: [A] = 0,10 y [B] = 0,30, v = 12,0. ¿Cuál será la velocidad, en mol/(L·s), cuando [A] = 0,40 mol/L y [B] = 0,30 mol/L?",
+  "options": [
+   "48 mol/(L·s)",
+   "64 mol/(L·s)",
+   "144 mol/(L·s)",
+   "192 mol/(L·s)"
+  ],
+  "explanation": "Resolución: Exp. 1→2 ([A]×2): v ×4 → orden 2 en A. Exp. 1→3 ([B]×3): v ×3 → orden 1 en B. Entonces v = 4,0·4²·3¹ = 192,0 mol/(L·s). El valor correcto es 192 mol/(L·s). Los demás valores provienen de errores comunes de razonamiento: 144 mol/(L·s) resulta de quien intercambió los órdenes de reacción de A y B; 48 mol/(L·s) resulta de quien supuso orden 1 para ambos reactivos (velocidad proporcional a cada concentración); 64 mol/(L·s) resulta de quien ignoró la influencia de [B] en la velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "789fdb4d-7756-989c-0660-2e979b8f4516": {
+  "prompt": "Ante una situación de peligro, una persona siente que el corazón se acelera, las pupilas se dilatan y la respiración se vuelve más rápida. Esas respuestas son comandadas principalmente por la división del sistema nervioso autónomo llamada",
+  "options": [
+   "entérica, que controla solamente los movimientos y las secreciones del tubo digestivo.",
+   "parasimpática, que prepara al organismo para el descanso y la digestión.",
+   "somática, que controla de forma voluntaria los músculos esqueléticos.",
+   "simpática, que prepara al organismo para situaciones de alerta y lucha o huida."
+  ],
+  "explanation": "La división simpática del sistema autónomo acelera el corazón, dilata las pupilas y aumenta la frecuencia respiratoria, preparando al cuerpo para reaccionar ante el peligro. La opción «parasimpática, que prepara al organismo para el descanso y la digestión» describe la parasimpática, que reduce los latidos y favorece la digestión y el reposo. La opción «somática, que controla de forma voluntaria los músculos esqueléticos» es la división somática, voluntaria, y las respuestas descritas son involuntarias. La opción «entérica, que controla solamente los movimientos y las secreciones del tubo digestivo» cita la división entérica, restringida al tubo digestivo, que no comanda corazón, pupilas ni respiración."
+ },
+ "78a9d641-5561-8d73-1dfb-44fa3c23f511": {
+  "prompt": "En la reacción A + B → productos, las mediciones iniciales dieron: Exp. 1: [A] = 0,10 mol/L y [B] = 0,10 mol/L, v = 2,0 mol/(L·s); Exp. 2: [A] = 0,20 y [B] = 0,10, v = 2,0; Exp. 3: [A] = 0,10 y [B] = 0,30, v = 18,0. ¿Cuál será la velocidad, en mol/(L·s), cuando [A] = 0,40 mol/L y [B] = 0,20 mol/L?",
+  "options": [
+   "2 mol/(L·s)",
+   "8 mol/(L·s)",
+   "32 mol/(L·s)",
+   "16 mol/(L·s)"
+  ],
+  "explanation": "Resolución: Exp. 1→2 ([A]×2): v ×1 → orden 0 en A. Exp. 1→3 ([B]×3): v ×9 → orden 2 en B. Entonces v = 2,0·4⁰·2² = 8,0 mol/(L·s). El valor correcto es 8 mol/(L·s). Los demás valores provienen de errores comunes de razonamiento: 32 mol/(L·s) resulta de quien intercambió los órdenes de reacción de A y B; 16 mol/(L·s) resulta de quien supuso orden 1 para ambos reactivos (velocidad proporcional a cada concentración); 2 mol/(L·s) resulta de quien ignoró la influencia de [B] en la velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "78aa1453-e911-4048-4a4e-b0ae83eb55d1": {
+  "prompt": "Un bus de datos de 64 bits funciona a 100 MHz, con una transferencia por ciclo y sin sobrecarga. La tasa máxima de transferencia es (1 MB = 10⁶ bytes):",
+  "options": [
+   "6.400 MB/s",
+   "1.600 MB/s",
+   "100 MB/s",
+   "800 MB/s"
+  ],
+  "explanation": "Tasa = ancho en bytes × frecuencia = 8 B × 100e6 = 800 MB/s. Incorrecto: 6.400 MB/s utiliza bits en lugar de bytes; 100 MB/s ignora el ancho del bus; 1.600 MB/s duplicaría la tasa, pero el enunciado fija una transferencia por ciclo."
+ },
+ "78c1a428-b3c8-c57d-ccb7-a060986d645a": {
+  "prompt": "Una red /22 se divide en subredes tomando prestados 6 bits de la parte de hosts. ¿Cuántas subredes se crean?",
+  "options": [
+   "64",
+   "6",
+   "128",
+   "62"
+  ],
+  "explanation": "Resolución: 2⁶ = 64 subredes. El valor correcto es 64. Los demás valores provienen de errores comunes de razonamiento: 6 resulta de quien indicó la cantidad de bits prestados; 62 resulta de quien restó 2 subredes según la regla antigua (CIDR las admite); 128 resulta de quien contó un bit prestado de más. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "79062779-5807-bbbb-88b1-8ec6bb7e429a": {
+  "prompt": "Un capital de R$ 4.500,00 alcanzó un monto de R$ 15.187,50 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "50,00%",
+   "23,46%",
+   "237,50%",
+   "79,17%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 15.187,50/4.500,00 = 3,3750; i = 50%. El valor correcto es 50,00%. Los demás valores provienen de errores comunes de razonamiento: 79,17% resulta de quien dividió la ganancia total por 3, como en interés simple; 237,50% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 23,46% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "79c71507-b462-4a6e-e28f-379ecf7d65b4": {
+  "prompt": "El agua fluye por un tubo de diámetro 10 cm con una velocidad de 2 m/s y pasa a un tramo de diámetro 5 cm. Considerando el flujo estacionario de un líquido incompresible, ¿cuál es la velocidad en el tramo más estrecho?",
+  "options": [
+   "4,0 m/s",
+   "2,0 m/s",
+   "8,0 m/s",
+   "16,0 m/s"
+  ],
+  "explanation": "Por continuidad, A₁·v₁ = A₂·v₂, y el área varía con el cuadrado del diámetro: v₂ = 2·(10/5)² = 8,0 m/s. El valor 4,0 m/s usa la razón entre los diámetros sin elevar al cuadrado. El valor 16,0 m/s eleva al cubo, confundiendo área con volumen. El valor 2,0 m/s supone velocidad constante, ignorando la reducción de la sección."
+ },
+ "7a4e9c0b-6af8-31fe-b01d-560b1cb921e6": {
+  "prompt": "Un sistema utiliza memoria virtual con direcciones virtuales de 32 bits y páginas de 4 KiB. ¿Cuántas páginas virtuales existen en el espacio de direcciones?",
+  "options": [
+   "4.096",
+   "1.048.576",
+   "1.024",
+   "4.194.304"
+  ],
+  "explanation": "Las páginas de 4 KiB utilizan un desplazamiento de 12 bits; el número de página tiene 32-12 = 20 bits, por tanto 2²⁰ = 1.048.576 páginas. Incorrecto: 4.096 es el tamaño de página en bytes (2¹²); 4.194.304 es 2²² (desplazamiento de 10 bits); 1.024 es 2¹⁰."
+ },
+ "7b2a315d-15e1-97c2-a511-b65a2bed5d26": {
+  "prompt": "Una bacteria se divide por fisión binaria cada 20 minutos en condiciones ideales de cultivo, sin mortalidad. Se inocula un matraz con 5 bacterias. ¿Cuántas bacterias habrá en el matraz después de 3 horas?",
+  "options": [
+   "300 bacterias, pues la población crece de forma lineal, y no por duplicación en cada generación.",
+   "2.560 bacterias, pues ocurren 9 generaciones y la población se duplica en cada una.",
+   "45 bacterias, pues la población suma 5 individuos cada 20 minutos.",
+   "5.120 bacterias, pues la población se duplica cada 20 minutos durante 10 generaciones."
+  ],
+  "explanation": "En 3 horas (180 minutos) ocurren 180/20 = 9 generaciones. Como la población se duplica en cada generación, N = 5 × 2⁹ = 5 × 512 = 2.560. El crecimiento es exponencial, no lineal, lo que descarta los valores de 300 y 45, que tratan el crecimiento como lineal y no como duplicación. La respuesta de 5.120 utiliza 10 generaciones, contando una más de lo que permite el tiempo, o equivale a comenzar con 10 bacterias."
+ },
+ "7b63c9ab-b4be-4e6d-8dcb-0fb0fb95c867": {
+  "prompt": "Un proyectil se lanza a 20 m/s formando 30 grados con la horizontal (g = 10 m/s², sen 30° = 0,5). ¿Cuál es la altura máxima alcanzada?",
+  "options": [
+   "2,5 m",
+   "5 m",
+   "10 m",
+   "20 m"
+  ],
+  "explanation": "Solo la componente vertical de la velocidad determina la altura máxima: vy = 20 × sen 30° = 20 × 0,5 = 10 m/s. En el punto más alto vy = 0, entonces vy² = 2·g·h y h = vy²/(2g) = 100/20 = 5 m. Usar la velocidad total de 20 m/s daría 20 m, valor que ignora la inclinación del lanzamiento, y 10 m y 2,5 m vienen de errores al aplicar la fórmula."
+ },
+ "7bf1c7ba-b36f-dfec-67bd-89ecbd3126d0": {
+  "prompt": "Para liquidar una deuda, una persona necesitará R$ 9.982,50 dentro de 3 meses. Si invierte hoy a interés compuesto del 10% mensual, ¿cuánto debe invertir hoy (valor presente)?",
+  "options": [
+   "R$ 7.500,00",
+   "R$ 7.678,85",
+   "R$ 9.075,00",
+   "R$ 7.277,24"
+  ],
+  "explanation": "Resolución: C = M/(1+i)ⁿ = 9.982,50/1,3310 = R$ 7.500,00. El valor correcto es R$ 7.500,00. Los demás valores provienen de errores comunes de razonamiento: R$ 7.678,85 resulta de quien utilizó interés simple para descontar el monto; R$ 9.075,00 resulta de quien descontó un solo período, ignorando el plazo; R$ 7.277,24 resulta de quien aplicó el descuento de la tasa directamente sobre el monto cada mes. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "7bfb1103-2d79-fd59-0ba7-0ba790052012": {
+  "prompt": "¿Cuál es el nombre oficial (IUPAC) del hidrocarburo de fórmula estructural CH₃-CH₂-CH(CH₃)-CH₂-CH₃?",
+  "options": [
+   "3-metilhexano, pues la cadena principal tiene seis carbonos y el metilo está en el carbono 3.",
+   "2-metilpentano, pues la cadena principal tiene cinco carbonos y el metilo está en el carbono 2.",
+   "3-metilpentano, pues la cadena principal tiene cinco carbonos y el metilo está en el carbono 3.",
+   "2-etilbutano, pues la cadena principal tiene cuatro carbonos y hay un etilo en el carbono 2."
+  ],
+  "explanation": "La cadena continua más larga tiene cinco carbonos (pentano), y la ramificación metilo está en el carbono central, el tercero, tanto contando desde la izquierda como desde la derecha: 3-metilpentano. En 2-etilbutano, se elige una cadena principal menor que la más larga, lo que contradice la regla. En 2-metilpentano, el metilo quedaría en un carbono distinto del que muestra la fórmula. En 3-metilhexano, habría un carbono más de los que contiene el compuesto."
+ },
+ "7ea569d0-c281-2388-a24d-2ca5e40c2d41": {
+  "prompt": "Una muestra radiactiva tiene 1.600 g de un isótopo cuya semivida es de 10 días. ¿Cuántos gramos quedan después de 30 días?",
+  "options": [
+   "800 g",
+   "533,33 g",
+   "100 g",
+   "200 g"
+  ],
+  "explanation": "Resolución: 30 días = 3 semividas; 1.600/2³ = 200,00 g. El valor correcto es 200 g. Los demás valores provienen de errores comunes de razonamiento: 533,33 g resulta de quien dividió la masa entre el número de semividas en lugar de dividir entre 2 en cada una; 800 g resulta de quien consideró solo una semivida; 100 g resulta de quien contó una semivida de más. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "7fd2ba0a-8861-442a-fa2c-bbb295ab73be": {
+  "prompt": "Un capital de R$ 9.500,00 alcanzó un monto de R$ 12.644,50 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "33,10%",
+   "11,03%",
+   "10,00%",
+   "8,29%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 12.644,50/9.500,00 = 1,3310; i = 10%. El valor correcto es 10,00%. Los demás valores provienen de errores comunes de razonamiento: 11,03% resulta de quien dividió la ganancia total por 3, como en interés simple; 33,10% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 8,29% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "7fe02879-081f-2765-d142-d3fea9c6c8b4": {
+  "prompt": "Por la tercera ley de Kepler, el cuadrado del período orbital T de un planeta es proporcional al cubo del radio medio a de su órbita. En unidades de años y unidades astronómicas (UA), se cumple T² = a³. Un planeta hipotético de un sistema con una estrella semejante al Sol tiene un período de 8 años. ¿Cuál es el radio medio de su órbita?",
+  "options": [
+   "8 UA, pues el radio medio, en UA, es igual al período en años.",
+   "4 UA, pues a³ = 8 × 8 = 64 y la raíz cúbica de 64 es 4.",
+   "64 UA, pues el radio es igual al cuadrado del período, T².",
+   "2 UA, pues el radio es la raíz cúbica del período, es decir, de 8."
+  ],
+  "explanation": "Con T = 8 años, T² = 64, y como T² = a³, el radio vale a = raíz cúbica de 64 = 4 UA. La respuesta de 8 UA supone, sin fundamento, que el radio es igual al período. La de 2 UA aplica la raíz cúbica al período y olvida elevarlo al cuadrado antes. La de 64 UA confunde T² con a, olvidando que ese valor es a³ y que aún falta extraer la raíz cúbica."
+ },
+ "7fe418b2-a413-bd1d-60ef-3593e9ec686b": {
+  "prompt": "En la reacción A + B → productos, las mediciones iniciales dieron: Exp. 1: [A] = 0,50 mol/L y [B] = 0,50 mol/L, v = 4,0 mol/(L·s); Exp. 2: [A] = 1,00 y [B] = 0,50, v = 8,0; Exp. 3: [A] = 0,50 y [B] = 1,50, v = 36,0. ¿Cuál será la velocidad, en mol/(L·s), cuando [A] = 2,00 mol/L y [B] = 1,00 mol/L?",
+  "options": [
+   "64 mol/(L·s)",
+   "16 mol/(L·s)",
+   "32 mol/(L·s)",
+   "128 mol/(L·s)"
+  ],
+  "explanation": "Resolución: Exp. 1→2 ([A]×2): v ×2 → orden 1 en A. Exp. 1→3 ([B]×3): v ×9 → orden 2 en B. Entonces v = 4,0·4¹·2² = 64,0 mol/(L·s). El valor correcto es 64 mol/(L·s). Los demás valores provienen de errores comunes de razonamiento: 128 mol/(L·s) resulta de quien intercambió los órdenes de reacción de A y B; 32 mol/(L·s) resulta de quien supuso orden 1 para ambos reactivos (velocidad proporcional a cada concentración); 16 mol/(L·s) resulta de quien ignoró la influencia de [B] en la velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "80773202-b182-fecc-2df3-3fffe01cc832": {
+  "prompt": "Dos cargas puntuales, de 3 µC y 4 µC, están separadas por 0,3 m en el vacío. Considerando k = 9·10⁹ N·m²/C², ¿cuál es la intensidad de la fuerza de interacción entre ellas?",
+  "options": [
+   "0,12 N",
+   "10,80 N",
+   "1,20 N",
+   "0,36 N"
+  ],
+  "explanation": "Por la ley de Coulomb, F = k·q₁·q₂/d² = 9·10⁹·12·10⁻¹²/0,09 = 1,20 N. El valor 0,36 N no eleva la distancia al cuadrado. El valor 10,80 N usa d = 0,1 m. El valor 0,12 N comete un error en la potencia de diez del denominador."
+ },
+ "812cafd6-adf9-46c7-861e-ac3ed6dab9a0": {
+  "prompt": "Señala la alternativa con la preposición que exige el adjetivo portugués \"ansioso\":",
+  "options": [
+   "Os alunos estavam ansiosos com boas notícias.",
+   "Os alunos estavam ansiosos de boas notícias.",
+   "Os alunos estavam ansiosos por boas notícias.",
+   "Os alunos estavam ansiosos em boas notícias."
+  ],
+  "explanation": "El adjetivo \"ansioso\", en el sentido de expectativa, rige la preposición \"por\": \"ansioso por algo\". En la norma escolar, \"com\", \"de\" y \"em\" no son la regencia esperada con ese sentido."
+ },
+ "816f5d22-bd2e-316d-a0e8-5acec7c14016": {
+  "prompt": "En la reacción A + B → productos, las mediciones iniciales dieron: Exp. 1: [A] = 0,10 mol/L y [B] = 0,50 mol/L, v = 2,0 mol/(L·s); Exp. 2: [A] = 0,20 y [B] = 0,50, v = 4,0; Exp. 3: [A] = 0,10 y [B] = 1,50, v = 18,0. ¿Cuál será la velocidad, en mol/(L·s), cuando [A] = 0,40 mol/L y [B] = 1,00 mol/L?",
+  "options": [
+   "8 mol/(L·s)",
+   "16 mol/(L·s)",
+   "64 mol/(L·s)",
+   "32 mol/(L·s)"
+  ],
+  "explanation": "Resolución: Exp. 1→2 ([A]×2): v ×2 → orden 1 en A. Exp. 1→3 ([B]×3): v ×9 → orden 2 en B. Entonces v = 2,0·4¹·2² = 32,0 mol/(L·s). El valor correcto es 32 mol/(L·s). Los demás valores provienen de errores comunes de razonamiento: 64 mol/(L·s) resulta de quien intercambió los órdenes de reacción de A y B; 16 mol/(L·s) resulta de quien supuso orden 1 para ambos reactivos (velocidad proporcional a cada concentración); 8 mol/(L·s) resulta de quien ignoró la influencia de [B] en la velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "81d2beea-44ca-5bf3-f348-bca9e26bfc02": {
+  "prompt": "Una red /8 se divide en subredes tomando prestados 3 bits de la parte de hosts. ¿Cuántas subredes se crean?",
+  "options": [
+   "3",
+   "6",
+   "16",
+   "8"
+  ],
+  "explanation": "Resolución: 2³ = 8 subredes. El valor correcto es 8. Los demás valores provienen de errores comunes de razonamiento: 3 resulta de quien indicó la cantidad de bits prestados; 6 resulta de quien restó 2 subredes según la regla antigua (CIDR las admite); 16 resulta de quien contó un bit prestado de más. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "81e6204a-1133-1829-6875-a2e7a1cf0b26": {
+  "prompt": "¿Cuántas filas tiene la tabla de verdad de una proposición compuesta formada por 3 proposiciones simples distintas?",
+  "options": [
+   "8",
+   "6",
+   "9",
+   "7"
+  ],
+  "explanation": "Resolución: Cantidad de filas = 2³ = 8. El valor correcto es 8. Los demás valores provienen de errores comunes de razonamiento: 6 resulta de quien multiplicó la cantidad de proposiciones por 2; 9 resulta de quien elevó al cuadrado la cantidad de proposiciones; 7 resulta de quien restó una fila. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "82bdbecc-84d9-4189-fa1e-36f6604a8a00": {
+  "prompt": "El paracetamol es un analgésico cuyo anillo bencénico tiene, en posiciones opuestas, un grupo -OH y un grupo -NH-CO-CH₃. Las funciones orgánicas correspondientes a esos grupos son, respectivamente,",
+  "options": [
+   "alcohol y amida",
+   "alcohol y amina",
+   "fenol y amina",
+   "fenol y amida"
+  ],
+  "explanation": "Un hidroxilo unido directamente a un carbono del anillo aromático caracteriza al fenol. El nitrógeno unido a un carbonilo (-NH-CO-) forma una amida. Llamar alcohol al hidroxilo ignora que está unido al anillo, y no a un carbono saturado. Llamar amina al grupo nitrogenado ignora el carbonilo vecino, que cambia el comportamiento químico del nitrógeno."
+ },
+ "83aab43d-34a9-6e28-a2b7-3f41a3ef9557": {
+  "prompt": "El gas de cocina contiene propano (C₃H₈), que se quema completamente en oxígeno: C₃H₈ + O₂ → CO₂ + H₂O. Sumando los menores coeficientes enteros que balancean la ecuación, se obtiene",
+  "options": [
+   "11",
+   "13",
+   "12",
+   "26"
+  ],
+  "explanation": "Balanceando: 3 carbonos forman 3 CO₂; 8 hidrógenos forman 4 H₂O; los oxígenos del producto son 6 + 4 = 10, lo que exige 5 O₂. Los coeficientes son 1, 5, 3 y 4, y suman 13. El valor 11 resulta de usar 3 O₂, balanceando solo el oxígeno del CO₂. El valor 12 resulta de usar 4 O₂. El valor 26 suma coeficientes de una ecuación duplicada, que no son los menores enteros."
+ },
+ "848c17da-5373-f54a-a977-4b9e398bfb86": {
+  "prompt": "En un auditorio, la primera fila tiene 12 butacas y cada fila siguiente tiene 3 butacas más que la anterior. ¿Cuántas butacas tiene la fila 10?",
+  "options": [
+   "30",
+   "36",
+   "42",
+   "39"
+  ],
+  "explanation": "Resolución: aₙ = a₁ + (n − 1)·r = 12 + 9·3 = 39. El valor correcto es 39. Los demás valores provienen de errores comunes de razonamiento: 42 resulta de quien sumó n·r en lugar de (n − 1)·r (contó una diferencia de más); 36 resulta de quien usó n − 2 diferencias; 30 resulta de quien multiplicó el número de fila por la diferencia común, olvidando el primer término. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "84fc2d14-a36a-093a-4baa-2eabf39ea428": {
+  "prompt": "Para pagar una reforma, una persona necesitará R$ 10.248,70 dentro de 4 meses. Si invierte hoy a interés compuesto del 10% mensual, ¿cuánto debe invertir hoy (valor presente)?",
+  "options": [
+   "R$ 9.317,00",
+   "R$ 6.724,17",
+   "R$ 7.000,00",
+   "R$ 7.320,50"
+  ],
+  "explanation": "Resolución: C = M/(1+i)ⁿ = 10.248,70/1,4641 = R$ 7.000,00. El valor correcto es R$ 7.000,00. Los demás valores provienen de errores comunes de razonamiento: R$ 7.320,50 resulta de quien utilizó interés simple para descontar el monto; R$ 9.317,00 resulta de quien descontó un solo período, ignorando el plazo; R$ 6.724,17 resulta de quien aplicó el descuento de la tasa directamente sobre el monto cada mes. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "859e9aba-858e-5da0-1d71-306d4f5af2d3": {
+  "prompt": "Un capital de R$ 2.500,00 alcanzó un monto de R$ 8.437,50 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "237,50%",
+   "79,17%",
+   "23,46%",
+   "50,00%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 8.437,50/2.500,00 = 3,3750; i = 50%. El valor correcto es 50,00%. Los demás valores provienen de errores comunes de razonamiento: 79,17% resulta de quien dividió la ganancia total por 3, como en interés simple; 237,50% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 23,46% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "85aec0aa-e5c1-ac04-7329-a8c605ccef50": {
+  "prompt": "Una red /20 se divide en subredes tomando prestados 4 bits de la parte de hosts. ¿Cuántas subredes se crean?",
+  "options": [
+   "32",
+   "16",
+   "14",
+   "4"
+  ],
+  "explanation": "Resolución: 2⁴ = 16 subredes. El valor correcto es 16. Los demás valores provienen de errores comunes de razonamiento: 4 resulta de quien indicó la cantidad de bits prestados; 14 resulta de quien restó 2 subredes según la regla antigua (CIDR las admite); 32 resulta de quien contó un bit prestado de más. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "887e8221-a4f2-cef4-e5f9-9363e6f70492": {
+  "prompt": "El metano se quema según CH₄ + 2 O₂ → CO₂ + 2 H₂O. Masas molares: CH₄ = 16 g/mol, CO₂ = 44 g/mol y H₂O = 18 g/mol. ¿Cuál es la masa de CO₂ producida en la combustión completa de 32 g de metano?",
+  "options": [
+   "44 g",
+   "88 g",
+   "176 g",
+   "72 g"
+  ],
+  "explanation": "32 g de CH₄ corresponden a 2 mol, y la proporción es de 1 CH₄ para 1 CO₂, luego se forman 2 mol de CO₂, o 2 × 44 = 88 g. El valor 44 g considera solo 1 mol. El valor 176 g multiplica por el coeficiente 2 del agua, usando una proporción equivocada. El valor 72 g es la masa de agua formada (4 mol x 18 g/mol), y no la de dióxido de carbono pedida."
+ },
+ "89a1d9a3-f30c-656d-98c4-4aed0ec1f0fa": {
+  "prompt": "Una persona invierte R$ 2.500 a interés compuesto del 4% mensual, sin nuevos depósitos. ¿Cuál será el monto al final de 6 meses?",
+  "options": [
+   "R$ 3.100,00",
+   "R$ 663,30",
+   "R$ 3.289,83",
+   "R$ 3.163,30"
+  ],
+  "explanation": "Resolución: Monto = C·(1 + i)ⁿ = 2.500·(1,04)⁶ = R$ 3.163,30. El valor correcto es R$ 3.163,30. Los demás valores provienen de errores comunes de razonamiento: R$ 3.100,00 resulta de quien aplicó interés simple (C·(1 + i·n)), ignorando que los intereses de cada mes también generan intereses; R$ 663,30 resulta de quien calculó solo los intereses acumulados y olvidó sumar el capital inicial; R$ 3.289,83 resulta de quien capitalizó un período adicional (exponente n + 1 en lugar de n). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "8afd804f-14b7-6aa1-070c-54ab1db54323": {
+  "prompt": "Un capital de R$ 11.500,00 alcanzó un monto de R$ 16.560,00 en 2 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "15,28%",
+   "44,00%",
+   "22,00%",
+   "20,00%"
+  ],
+  "explanation": "Resolución: (1+i)² = 16.560,00/11.500,00 = 1,4400; i = 20%. El valor correcto es 20,00%. Los demás valores provienen de errores comunes de razonamiento: 22,00% resulta de quien dividió la ganancia total por 2, como en interés simple; 44,00% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 15,28% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 2. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "8b315526-caba-0b59-d885-b5c7757b3bea": {
+  "prompt": "En la reacción A + B → productos, las mediciones iniciales dieron: Exp. 1: [A] = 0,50 mol/L y [B] = 0,10 mol/L, v = 2,0 mol/(L·s); Exp. 2: [A] = 1,00 y [B] = 0,10, v = 4,0; Exp. 3: [A] = 0,50 y [B] = 0,30, v = 18,0. ¿Cuál será la velocidad, en mol/(L·s), cuando [A] = 2,00 mol/L y [B] = 0,20 mol/L?",
+  "options": [
+   "8 mol/(L·s)",
+   "64 mol/(L·s)",
+   "16 mol/(L·s)",
+   "32 mol/(L·s)"
+  ],
+  "explanation": "Resolución: Exp. 1→2 ([A]×2): v ×2 → orden 1 en A. Exp. 1→3 ([B]×3): v ×9 → orden 2 en B. Entonces v = 2,0·4¹·2² = 32,0 mol/(L·s). El valor correcto es 32 mol/(L·s). Los demás valores provienen de errores comunes de razonamiento: 64 mol/(L·s) resulta de quien intercambió los órdenes de reacción de A y B; 16 mol/(L·s) resulta de quien supuso orden 1 para ambos reactivos (velocidad proporcional a cada concentración); 8 mol/(L·s) resulta de quien ignoró la influencia de [B] en la velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "8c3b47bb-7800-7011-a739-0357a30c1d16": {
+  "prompt": "Considere una disolución preparada en laboratorio de ácido sulfúrico (H₂SO₄) 0,0100 mol/L a 25 °C, admitiendo ionización total en las dos etapas. Dado: log 2 = 0,30. ¿Cuál es el pH de la disolución?",
+  "options": [
+   "2,30",
+   "1,70",
+   "12,30",
+   "2,00"
+  ],
+  "explanation": "Resolución: [H⁺] = 2·0,0100 = 0,0200 mol/L; como [H⁺] = 2·10⁻², pH = 2 − log 2 = 2 − 0,30 = 1,70. El valor correcto es 1,70. Los demás valores provienen de errores comunes de razonamiento: 2,00 resulta de quien consideró [H⁺] igual a la concentración del ácido, olvidando que cada mol libera 2 mol de H⁺; 12,30 resulta de quien calculó el pOH y lo tomó como pH; 2,30 resulta de quien dividió la concentración entre 2 en lugar de multiplicar. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "8d2d15ab-d737-4632-aa34-d7d205cb3cb0": {
+  "prompt": "¿Cuál es el resultado de 2/3 × 3/4?",
+  "options": [
+   "1/2",
+   "5/7",
+   "1/3",
+   "6/7"
+  ],
+  "explanation": "Se multiplica numerador por numerador y denominador por denominador: 6/12, que se simplifica a 1/2."
+ },
+ "8d708341-f909-c150-22e0-7acdf44eddc2": {
+  "prompt": "Un capital de R$ 7.000,00 alcanzó un monto de R$ 9.317,00 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "8,29%",
+   "33,10%",
+   "10,00%",
+   "11,03%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 9.317,00/7.000,00 = 1,3310; i = 10%. El valor correcto es 10,00%. Los demás valores provienen de errores comunes de razonamiento: 11,03% resulta de quien dividió la ganancia total por 3, como en interés simple; 33,10% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 8,29% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "8dcebcce-9650-edd1-e4de-851b518175db": {
+  "prompt": "Para comprar un equipo, una persona necesitará R$ 19.008,00 dentro de 3 meses. Si invierte hoy a interés compuesto del 20% mensual, ¿cuánto debe invertir hoy (valor presente)?",
+  "options": [
+   "R$ 11.880,00",
+   "R$ 15.840,00",
+   "R$ 11.000,00",
+   "R$ 9.732,10"
+  ],
+  "explanation": "Resolución: C = M/(1+i)ⁿ = 19.008,00/1,7280 = R$ 11.000,00. El valor correcto es R$ 11.000,00. Los demás valores provienen de errores comunes de razonamiento: R$ 11.880,00 resulta de quien utilizó interés simple para descontar el monto; R$ 15.840,00 resulta de quien descontó un solo período, ignorando el plazo; R$ 9.732,10 resulta de quien aplicó el descuento de la tasa directamente sobre el monto cada mes. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "90ae3e1d-4bb7-281b-96f6-b554dfb33970": {
+  "prompt": "En un auditorio, la primera fila tiene 15 butacas y cada fila siguiente tiene 4 butacas más que la anterior. ¿Cuántas butacas hay en total en 10 filas?",
+  "options": [
+   "660",
+   "279",
+   "330",
+   "510"
+  ],
+  "explanation": "Resolución: a₁₀ = 51; S = n·(a₁ + aₙ)/2 = 10·(15 + 51)/2 = 330. El valor correcto es 330. Los demás valores provienen de errores comunes de razonamiento: 510 resulta de quien multiplicó la cantidad de filas por el tamaño de la última, como si todas fueran iguales a ella; 660 resulta de quien olvidó dividir entre 2 en la fórmula de la suma; 279 resulta de quien olvidó contar la última fila. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "919673fe-d034-41d3-a1a0-d6432c8cefc7": {
+  "prompt": "Un bloque desciende por un plano inclinado de 37 grados (sen 37° = 0,6; cos 37° = 0,8) con un coeficiente de rozamiento cinético de 0,25 (g = 10 m/s²). ¿Cuál es la aceleración del bloque?",
+  "options": [
+   "2 m/s²",
+   "3 m/s²",
+   "4 m/s²",
+   "6 m/s²"
+  ],
+  "explanation": "A lo largo del plano, la fuerza resultante es P·sen θ menos el rozamiento, que vale μ·P·cos θ. Dividiendo por la masa: a = g(sen θ − μ·cos θ) = 10 × (0,6 − 0,25 × 0,8) = 10 × (0,6 − 0,2) = 4 m/s². Sin considerar el rozamiento, el valor sería g·sen θ = 6 m/s², que es mayor, pues el rozamiento reduce la aceleración del bloque."
+ },
+ "919dfc19-02a5-da23-c261-c1a6a4513079": {
+  "prompt": "Considere una muestra de ácido sulfúrico (H₂SO₄) 0,1000 mol/L a 25 °C, admitiendo ionización total en las dos etapas. Dado: log 2 = 0,30. ¿Cuál es el pH de la disolución?",
+  "options": [
+   "1,30",
+   "1,00",
+   "13,30",
+   "0,70"
+  ],
+  "explanation": "Resolución: [H⁺] = 2·0,1000 = 0,2000 mol/L; como [H⁺] = 2·10⁻¹, pH = 1 − log 2 = 1 − 0,30 = 0,70. El valor correcto es 0,70. Los demás valores provienen de errores comunes de razonamiento: 1,00 resulta de quien consideró [H⁺] igual a la concentración del ácido, olvidando que cada mol libera 2 mol de H⁺; 13,30 resulta de quien calculó el pOH y lo tomó como pH; 1,30 resulta de quien dividió la concentración entre 2 en lugar de multiplicar. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "9217967b-6d5d-4e14-9c9a-9ec10b35944b": {
+  "prompt": "¿Cuál es el 5.º término de la PA que empieza en 2 con diferencia 3?",
+  "options": [
+   "11",
+   "14",
+   "12",
+   "17"
+  ],
+  "explanation": "En una PA, cada término es el anterior más la razón. Comenzando en 2 con razón 3: 2, 5, 8, 11, 14, entonces el quinto término es 14. Por la fórmula, a₅ = 2 + 4 × 3 = 14. El valor 11 es el cuarto término, y 12 y 17 no aparecen en la secuencia."
+ },
+ "9350a4f9-664b-535d-52f3-cd7eb4f552ad": {
+  "prompt": "En un auditorio, la primera fila tiene 20 butacas y cada fila siguiente tiene 5 butacas más que la anterior. ¿Cuántas butacas hay en total en 10 filas?",
+  "options": [
+   "650",
+   "425",
+   "360",
+   "850"
+  ],
+  "explanation": "Resolución: a₁₀ = 65; S = n·(a₁ + aₙ)/2 = 10·(20 + 65)/2 = 425. El valor correcto es 425. Los demás valores provienen de errores comunes de razonamiento: 650 resulta de quien multiplicó la cantidad de filas por el tamaño de la última, como si todas fueran iguales a ella; 850 resulta de quien olvidó dividir entre 2 en la fórmula de la suma; 360 resulta de quien olvidó contar la última fila. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "94035b2b-8e76-eeb9-2134-ec665db0240a": {
+  "prompt": "En un auditorio, la primera fila tiene 20 butacas y cada fila siguiente tiene 2 butacas más que la anterior. ¿Cuántas butacas hay en total en 12 filas?",
+  "options": [
+   "330",
+   "744",
+   "372",
+   "504"
+  ],
+  "explanation": "Resolución: a₁₂ = 42; S = n·(a₁ + aₙ)/2 = 12·(20 + 42)/2 = 372. El valor correcto es 372. Los demás valores provienen de errores comunes de razonamiento: 504 resulta de quien multiplicó la cantidad de filas por el tamaño de la última, como si todas fueran iguales a ella; 744 resulta de quien olvidó dividir entre 2 en la fórmula de la suma; 330 resulta de quien olvidó contar la última fila. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "9492a9e6-52b3-d98d-18d7-5925642107b9": {
+  "prompt": "Un capital de R$ 7.500,00 alcanzó un monto de R$ 9.075,00 en 2 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "10,00%",
+   "10,50%",
+   "21,00%",
+   "8,68%"
+  ],
+  "explanation": "Resolución: (1+i)² = 9.075,00/7.500,00 = 1,2100; i = 10%. El valor correcto es 10,00%. Los demás valores provienen de errores comunes de razonamiento: 10,50% resulta de quien dividió la ganancia total por 2, como en interés simple; 21,00% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 8,68% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 2. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "9614f624-6099-45fb-77d7-28d2cefacca7": {
+  "prompt": "Un capital de R$ 1.500,00 alcanzó un monto de R$ 2.592,00 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "24,27%",
+   "72,80%",
+   "20,00%",
+   "14,04%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 2.592,00/1.500,00 = 1,7280; i = 20%. El valor correcto es 20,00%. Los demás valores provienen de errores comunes de razonamiento: 24,27% resulta de quien dividió la ganancia total por 3, como en interés simple; 72,80% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 14,04% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "96d25d75-197c-d8e7-7f2f-e7809070f6bd": {
+  "prompt": "Para comprar un equipo, una persona necesitará R$ 16.105,10 dentro de 4 meses. Si invierte hoy a interés compuesto del 10% mensual, ¿cuánto debe invertir hoy (valor presente)?",
+  "options": [
+   "R$ 11.000,00",
+   "R$ 11.503,64",
+   "R$ 14.641,00",
+   "R$ 10.566,56"
+  ],
+  "explanation": "Resolución: C = M/(1+i)ⁿ = 16.105,10/1,4641 = R$ 11.000,00. El valor correcto es R$ 11.000,00. Los demás valores provienen de errores comunes de razonamiento: R$ 11.503,64 resulta de quien utilizó interés simple para descontar el monto; R$ 14.641,00 resulta de quien descontó un solo período, ignorando el plazo; R$ 10.566,56 resulta de quien aplicó el descuento de la tasa directamente sobre el monto cada mes. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "97a477a5-b11f-d359-dc03-1977d6b30a19": {
+  "prompt": "La picadura de hormigas provoca ardor a causa del ácido metanoico (fórmico). La fórmula que representa este compuesto, perteneciente a la función ácido carboxílico, es",
+  "options": [
+   "H-COO-CH₃, con oxígeno unido a un grupo metilo",
+   "H-CHO, con el carbonilo en el extremo",
+   "CH₃-OH, con el hidroxilo en un carbono saturado",
+   "H-COOH, con el carboxilo unido al hidrógeno"
+  ],
+  "explanation": "El ácido metanoico tiene un carbono, con carbonilo e hidroxilo en el mismo carbono (carboxilo), unido a un hidrógeno. H-CHO es el metanal, un aldehído. CH₃-OH es el metanol, un alcohol. H-COO-CH₃ es el metanoato de metilo, un éster, en el que el hidrógeno del carboxilo fue sustituido por un grupo metilo."
+ },
+ "991c8120-0578-f15e-c12f-d84baf50cd39": {
+  "prompt": "El ácido acetilsalicílico (aspirina) posee un anillo bencénico con dos sustituyentes vecinos: un grupo -COOH y un grupo -O-CO-CH₃. Los grupos funcionales presentes en esta molécula corresponden a las funciones",
+  "options": [
+   "ácido carboxílico y cetona",
+   "ácido carboxílico y éster",
+   "fenol y éster",
+   "ácido carboxílico y éter"
+  ],
+  "explanation": "El grupo -COOH es característico de ácido carboxílico. El grupo -O-CO-CH₃ tiene un oxígeno unido a un carbono aromático de un lado y a un carbonilo del otro: es un éster (de ácido acético y fenol). Tratarlo como éter ignora el carbonilo unido al oxígeno. La aspirina no tiene fenol libre, pues el hidroxilo del ácido salicílico fue acetilado. El carbonilo no está entre dos carbonos, así que no es cetona."
+ },
+ "9aac232b-ab35-4985-4aed-e33232ea4888": {
+  "prompt": "Un capital de R$ 4.000,00 alcanzó un monto de R$ 6.760,00 en 2 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "34,50%",
+   "20,41%",
+   "69,00%",
+   "30,00%"
+  ],
+  "explanation": "Resolución: (1+i)² = 6.760,00/4.000,00 = 1,6900; i = 30%. El valor correcto es 30,00%. Los demás valores provienen de errores comunes de razonamiento: 34,50% resulta de quien dividió la ganancia total por 2, como en interés simple; 69,00% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 20,41% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 2. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "9acd679b-304f-3ce2-4407-09c8d96f2b21": {
+  "prompt": "Una deuda de R$ 5.000 de crédito renovable de tarjeta se paga solo después de 2 meses, con interés compuesto del 8% mensual. ¿Cuánto pagó el consumidor en intereses?",
+  "options": [
+   "R$ 800,00",
+   "R$ 400,00",
+   "R$ 5.832,00",
+   "R$ 832,00"
+  ],
+  "explanation": "Resolución: Intereses = 5.000·(1 + 0,08)² − 5.000 = 832,00. El valor correcto es R$ 832,00. Los demás valores provienen de errores comunes de razonamiento: R$ 800,00 resulta de quien calculó el interés simple; R$ 5.832,00 resulta de quien indicó el monto sin deducir el capital; R$ 400,00 resulta de quien consideró solo un mes de intereses. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "9c9fc4a4-168f-734e-0ba6-974ae5af019f": {
+  "prompt": "En Brasil, el tombamento de un bien cultural tiene como finalidad principal",
+  "options": [
+   "congelar el valor de mercado del bien para evitar la especulación.",
+   "prohibir cualquier visita al bien para garantizar su conservación.",
+   "transferir obligatoriamente la propiedad del bien al poder público.",
+   "evitar la destrucción o la desnaturalización del bien, preservando su valor."
+  ],
+  "explanation": "Respuesta correcta («evitar la destrucción o la desnaturalización del bien, preservando su valor»): el tombamento (protección patrimonial) protege bienes de valor histórico, artístico o cultural; el propietario conserva la posesión. Por qué las demás son incorrectas: «transferir obligatoriamente la propiedad del bien al poder público»: el tombamento no transfiere la propiedad. «prohibir cualquier visita al bien para garantizar su conservación»: no prohíbe las visitas; restringe las alteraciones. «congelar el valor de mercado del bien para evitar la especulación»: la finalidad es la preservación, no el control de precios."
+ },
+ "9cc5e056-2084-86ac-ba23-7d223a6b1ee7": {
+  "prompt": "Una partícula de carga 2 microculombios (2 × 10⁻⁶ C) se mueve con una velocidad de 3 × 10³ m/s perpendicularmente a un campo magnético uniforme de 0,5 T. ¿Cuál es la intensidad de la fuerza magnética sobre ella?",
+  "options": [
+   "1,2 × 10⁻² N, pues F = q v / B, dividiendo por el campo magnético.",
+   "3 × 10⁻³ N, pues F = q v B sen(90) = 2 × 10⁻⁶ × 3 × 10³ × 0,5.",
+   "6 × 10⁻³ N, pues F = q v = 2 × 10⁻⁶ × 3 × 10³, sin usar el campo.",
+   "3 × 10⁻² N, pues F = q v B = 2 × 10⁻⁶ × 3 × 10³ × 5, leyendo el campo como 5 T."
+  ],
+  "explanation": "Para una velocidad perpendicular al campo, sen(90) = 1 y F = q v B = 2 × 10⁻⁶ × 3 × 10³ × 0,5 = 3 × 10⁻³ N. La respuesta de 6 × 10⁻³ N omite el campo B, que también multiplica. La de 1,2 × 10⁻² N divide por B en lugar de multiplicar. La de 3 × 10⁻² N usa B = 5 T en lugar de 0,5 T, multiplicando por diez el resultado correcto."
+ },
+ "9cfd42f4-9e0f-4081-f3ce-3ff250e96ff5": {
+  "prompt": "Un capital de R$ 11.000,00 alcanzó un monto de R$ 37.125,00 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "79,17%",
+   "237,50%",
+   "50,00%",
+   "23,46%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 37.125,00/11.000,00 = 3,3750; i = 50%. El valor correcto es 50,00%. Los demás valores provienen de errores comunes de razonamiento: 79,17% resulta de quien dividió la ganancia total por 3, como en interés simple; 237,50% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 23,46% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "9d666a29-af58-6eb8-a6fa-ee76001b2d9d": {
+  "prompt": "Una deuda de R$ 2.000 de crédito renovable de tarjeta se paga solo después de 3 meses, con interés compuesto del 5% mensual. ¿Cuánto pagó el consumidor en intereses?",
+  "options": [
+   "R$ 100,00",
+   "R$ 315,25",
+   "R$ 2.315,25",
+   "R$ 300,00"
+  ],
+  "explanation": "Resolución: Intereses = 2.000·(1 + 0,05)³ − 2.000 = 315,25. El valor correcto es R$ 315,25. Los demás valores provienen de errores comunes de razonamiento: R$ 300,00 resulta de quien calculó el interés simple; R$ 2.315,25 resulta de quien indicó el monto sin deducir el capital; R$ 100,00 resulta de quien consideró solo un mes de intereses. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "9e955017-3cab-ec00-927c-8279b8e586d6": {
+  "prompt": "La cal viva (CaO) se añade a suelos ácidos y se usa para encalar paredes. Al reaccionar con agua, forma Ca(OH)₂, y la solución obtenida colorea de rosa la fenolftaleína. Este comportamiento clasifica al CaO como",
+  "options": [
+   "óxido anfótero, que reacciona con ácidos y bases, pero no reacciona con agua",
+   "óxido ácido, que reacciona con agua formando ácido y con bases formando sal",
+   "óxido básico, que reacciona con agua formando base y con ácidos formando sal",
+   "óxido neutro, que no reacciona con agua, ácidos ni bases"
+  ],
+  "explanation": "La formación de Ca(OH)₂ en agua, base que vuelve rosa la fenolftaleína, caracteriza un óxido básico, típico de metales alcalinos y alcalinotérreos; también neutraliza ácidos formando sal y agua. Un óxido ácido formaría ácido en agua, como el SO₃. Los óxidos anfóteros, como el ZnO, no reaccionan con agua. Los óxidos neutros, como el CO, no reaccionan con agua, ácidos ni bases, y el CaO sí reacciona."
+ },
+ "9f2ff6d2-1633-250a-1fe1-3d4d80dcfffc": {
+  "prompt": "En complemento a dos de 6 bits, ¿cuál es el valor absoluto del menor valor (más negativo) representable?",
+  "options": [
+   "32",
+   "31",
+   "64",
+   "63"
+  ],
+  "explanation": "Resolución: El menor valor es −2⁵; valor absoluto = 32. El valor correcto es 32. Los demás valores provienen de errores comunes de razonamiento: 31 resulta de quien usó el valor absoluto del mayor positivo (el rango es asimétrico); 63 resulta de quien usó el rango sin signo; 64 resulta de quien indicó la cantidad de combinaciones. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "9f58f3d3-524d-0a70-4927-f3cd440797d6": {
+  "prompt": "Una deuda de R$ 3.000 de crédito renovable de tarjeta se paga solo después de 3 meses, con interés compuesto del 10% mensual. ¿Cuánto pagó el consumidor en intereses?",
+  "options": [
+   "R$ 3.993,00",
+   "R$ 993,00",
+   "R$ 300,00",
+   "R$ 900,00"
+  ],
+  "explanation": "Resolución: Intereses = 3.000·(1 + 0,10)³ − 3.000 = 993,00. El valor correcto es R$ 993,00. Los demás valores provienen de errores comunes de razonamiento: R$ 900,00 resulta de quien calculó el interés simple; R$ 3.993,00 resulta de quien indicó el monto sin deducir el capital; R$ 300,00 resulta de quien consideró solo un mes de intereses. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "9fc1c68c-1cd1-9acd-7562-9e533fe6f12c": {
+  "prompt": "Una muestra radiactiva tiene 6.400 g de un isótopo cuya semivida es de 3 días. ¿Cuántos gramos quedan después de 12 días?",
+  "options": [
+   "200 g",
+   "1.600 g",
+   "400 g",
+   "3.200 g"
+  ],
+  "explanation": "Resolución: 12 días = 4 semividas; 6.400/2⁴ = 400,00 g. El valor correcto es 400 g. Los demás valores provienen de errores comunes de razonamiento: 1.600 g resulta de quien dividió la masa entre el número de semividas en lugar de dividir entre 2 en cada una; 3.200 g resulta de quien consideró solo una semivida; 200 g resulta de quien contó una semivida de más. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "a0123e0c-e7c5-06aa-7800-e36062c8984f": {
+  "prompt": "Un capital de R$ 10.500,00 alcanzó un monto de R$ 35.437,50 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "50,00%",
+   "237,50%",
+   "79,17%",
+   "23,46%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 35.437,50/10.500,00 = 3,3750; i = 50%. El valor correcto es 50,00%. Los demás valores provienen de errores comunes de razonamiento: 79,17% resulta de quien dividió la ganancia total por 3, como en interés simple; 237,50% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 23,46% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "a027929d-a6c7-70f8-5610-0a7bc5fa6ad5": {
+  "prompt": "¿Cuál es el menor número de términos de la progresión aritmética 5, 8, 11, ... cuya suma supera 500?",
+  "options": [
+   "16",
+   "19",
+   "17",
+   "18"
+  ],
+  "explanation": "Con a₁ = 5 y diferencia r = 3, Sn = n(10 + 3(n − 1))/2 = n(3n + 7)/2. Para n = 17, S = 17·58/2 = 493 (no supera 500); para n = 18, S = 18·61/2 = 549 > 500. El menor n es 18. El valor 17 resulta de redondear hacia abajo la solución de la ecuación cuadrática; 19 y 16 son valores cercanos sin justificación en la suma."
+ },
+ "a358a9a7-ba25-6fba-3c91-b5dc0cda5004": {
+  "prompt": "En un auditorio, la primera fila tiene 15 butacas y cada fila siguiente tiene 2 butacas más que la anterior. ¿Cuántas butacas hay en total en 15 filas?",
+  "options": [
+   "435",
+   "392",
+   "870",
+   "645"
+  ],
+  "explanation": "Resolución: a₁₅ = 43; S = n·(a₁ + aₙ)/2 = 15·(15 + 43)/2 = 435. El valor correcto es 435. Los demás valores provienen de errores comunes de razonamiento: 645 resulta de quien multiplicó la cantidad de filas por el tamaño de la última, como si todas fueran iguales a ella; 870 resulta de quien olvidó dividir entre 2 en la fórmula de la suma; 392 resulta de quien olvidó contar la última fila. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "a3df33f5-e6f3-0e8b-8da8-fc114a7d837d": {
+  "prompt": "Una empresa toma prestados R$ 3.000 a interés compuesto del 4% mensual y liquida todo en un solo pago. ¿Cuál será el importe que deberá pagar después de 6 meses?",
+  "options": [
+   "R$ 3.795,96",
+   "R$ 795,96",
+   "R$ 3.947,80",
+   "R$ 3.720,00"
+  ],
+  "explanation": "Resolución: Monto = C·(1 + i)ⁿ = 3.000·(1,04)⁶ = R$ 3.795,96. El valor correcto es R$ 3.795,96. Los demás valores provienen de errores comunes de razonamiento: R$ 3.720,00 resulta de quien aplicó interés simple (C·(1 + i·n)), ignorando que los intereses de cada mes también generan intereses; R$ 795,96 resulta de quien calculó solo los intereses acumulados y olvidó sumar el capital inicial; R$ 3.947,80 resulta de quien capitalizó un período adicional (exponente n + 1 en lugar de n). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "a429ed33-bbb0-afda-b7db-2f481ea1b458": {
+  "prompt": "Para pagar una reforma, una persona necesitará R$ 10.368,00 dentro de 3 meses. Si invierte hoy a interés compuesto del 20% mensual, ¿cuánto debe invertir hoy (valor presente)?",
+  "options": [
+   "R$ 6.000,00",
+   "R$ 8.640,00",
+   "R$ 5.308,42",
+   "R$ 6.480,00"
+  ],
+  "explanation": "Resolución: C = M/(1+i)ⁿ = 10.368,00/1,7280 = R$ 6.000,00. El valor correcto es R$ 6.000,00. Los demás valores provienen de errores comunes de razonamiento: R$ 6.480,00 resulta de quien utilizó interés simple para descontar el monto; R$ 8.640,00 resulta de quien descontó un solo período, ignorando el plazo; R$ 5.308,42 resulta de quien aplicó el descuento de la tasa directamente sobre el monto cada mes. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "a6b1adb5-e9a2-0437-02a1-a49e1c1fa2a8": {
+  "prompt": "Un capital de R$ 11.500,00 alcanzó un monto de R$ 92.000,00 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "233,33%",
+   "29,17%",
+   "100,00%",
+   "700,00%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 92.000,00/11.500,00 = 8,0000; i = 100%. El valor correcto es 100,00%. Los demás valores provienen de errores comunes de razonamiento: 233,33% resulta de quien dividió la ganancia total por 3, como en interés simple; 700,00% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 29,17% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "a7eedcf0-263f-0bb1-11e1-e217e52bb449": {
+  "prompt": "En un auditorio, la primera fila tiene 20 butacas y cada fila siguiente tiene 2 butacas más que la anterior. ¿Cuántas butacas tiene la fila 10?",
+  "options": [
+   "38",
+   "40",
+   "36",
+   "20"
+  ],
+  "explanation": "Resolución: aₙ = a₁ + (n − 1)·r = 20 + 9·2 = 38. El valor correcto es 38. Los demás valores provienen de errores comunes de razonamiento: 40 resulta de quien sumó n·r en lugar de (n − 1)·r (contó una diferencia de más); 36 resulta de quien usó n − 2 diferencias; 20 resulta de quien multiplicó el número de fila por la diferencia común, olvidando el primer término. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "a931a66d-158b-9ef5-c770-543939260340": {
+  "prompt": "Una empresa toma prestados R$ 5.000 a interés compuesto del 5% mensual y liquida todo en un solo pago. ¿Cuál será el importe que deberá pagar después de 5 meses?",
+  "options": [
+   "R$ 6.700,48",
+   "R$ 1.381,41",
+   "R$ 6.250,00",
+   "R$ 6.381,41"
+  ],
+  "explanation": "Resolución: Monto = C·(1 + i)ⁿ = 5.000·(1,05)⁵ = R$ 6.381,41. El valor correcto es R$ 6.381,41. Los demás valores provienen de errores comunes de razonamiento: R$ 6.250,00 resulta de quien aplicó interés simple (C·(1 + i·n)), ignorando que los intereses de cada mes también generan intereses; R$ 1.381,41 resulta de quien calculó solo los intereses acumulados y olvidó sumar el capital inicial; R$ 6.700,48 resulta de quien capitalizó un período adicional (exponente n + 1 en lugar de n). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "a989a0fd-bbd6-540d-b4ee-5606a181f43d": {
+  "prompt": "La distinción entre juego y deporte, en la Educación Física, considera que el deporte:",
+  "options": [
+   "Prioriza rendimiento y resultado, pero también puede incluir ocio y disfrute",
+   "Se practica siempre al aire libre",
+   "Posee reglas institucionalizadas y estructuras formales de competición",
+   "Prescinde de cualquier tipo de regla"
+  ],
+  "explanation": "El deporte es una forma de juego institucionalizada: reglas oficiales, entidades organizadoras y competiciones regulares lo distinguen del juego popular."
+ },
+ "ab680683-43bd-eca5-7bb0-8e2be805f453": {
+  "prompt": "Un capital de R$ 9.000,00 alcanzó un monto de R$ 15.210,00 en 2 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "20,41%",
+   "69,00%",
+   "30,00%",
+   "34,50%"
+  ],
+  "explanation": "Resolución: (1+i)² = 15.210,00/9.000,00 = 1,6900; i = 30%. El valor correcto es 30,00%. Los demás valores provienen de errores comunes de razonamiento: 34,50% resulta de quien dividió la ganancia total por 2, como en interés simple; 69,00% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 20,41% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 2. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "abb6c1e4-de4e-ee83-f4f1-780df2d76172": {
+  "prompt": "Dos recipientes de formas muy diferentes, uno ancho y otro estrecho, contienen el mismo líquido en equilibrio hasta la misma altura. Comparando la presión en puntos del fondo de los recipientes, ¿qué se puede afirmar?",
+  "options": [
+   "La presión es proporcional al área del fondo, de modo que el recipiente de mayor área somete al líquido a mayor compresión.",
+   "La presión es mayor en el recipiente ancho, pues contiene mayor volumen de líquido y, por lo tanto, mayor peso total sobre el fondo.",
+   "La presión es mayor en el recipiente estrecho, pues el peso del líquido se concentra en un área menor del fondo del recipiente.",
+   "La presión es la misma en ambos, pues depende de la densidad del líquido, de la gravedad y de la profundidad, y no de la forma del recipiente."
+  ],
+  "explanation": "Según la ley de Stevin, p = p₀ + ρgh: la presión en un punto depende de la profundidad, no del volumen total ni del ancho del recipiente (paradoja hidrostática). El recipiente ancho tiene más peso, pero también más área, y la razón fuerza/área no cambia. Argumentar por la concentración de peso en el fondo estrecho comete el error opuesto. La presión no es proporcional al área del fondo."
+ },
+ "ac13fcaa-84ac-e9a0-14c8-c9bd51daebfc": {
+  "prompt": "Una deuda de R$ 5.000 de crédito renovable de tarjeta se paga solo después de 3 meses, con interés compuesto del 12% mensual. ¿Cuánto pagó el consumidor en intereses?",
+  "options": [
+   "R$ 600,00",
+   "R$ 2.024,64",
+   "R$ 7.024,64",
+   "R$ 1.800,00"
+  ],
+  "explanation": "Resolución: Intereses = 5.000·(1 + 0,12)³ − 5.000 = 2.024,64. El valor correcto es R$ 2.024,64. Los demás valores provienen de errores comunes de razonamiento: R$ 1.800,00 resulta de quien calculó el interés simple; R$ 7.024,64 resulta de quien indicó el monto sin deducir el capital; R$ 600,00 resulta de quien consideró solo un mes de intereses. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "ac6f2c80-3897-bdba-2720-74b99db01feb": {
+  "prompt": "Un capital de R$ 8.000,00 alcanzó un monto de R$ 13.824,00 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "72,80%",
+   "24,27%",
+   "20,00%",
+   "14,04%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 13.824,00/8.000,00 = 1,7280; i = 20%. El valor correcto es 20,00%. Los demás valores provienen de errores comunes de razonamiento: 24,27% resulta de quien dividió la ganancia total por 3, como en interés simple; 72,80% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 14,04% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "aea5828f-ab63-f24a-80e2-2fd436fa960b": {
+  "prompt": "Un capital de R$ 10.500,00 alcanzó un monto de R$ 12.705,00 en 2 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "10,50%",
+   "10,00%",
+   "21,00%",
+   "8,68%"
+  ],
+  "explanation": "Resolución: (1+i)² = 12.705,00/10.500,00 = 1,2100; i = 10%. El valor correcto es 10,00%. Los demás valores provienen de errores comunes de razonamiento: 10,50% resulta de quien dividió la ganancia total por 2, como en interés simple; 21,00% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 8,68% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 2. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "af65ac52-56f5-c407-a5e8-7e55bfe78930": {
+  "prompt": "En el plano cartesiano, ¿cuál es la distancia del punto P(2, −1) a la recta de ecuación 3x − 4y + 5 = 0?",
+  "options": [
+   "15/7 de unidad",
+   "3 unidades",
+   "7/5 de unidad",
+   "15 unidades"
+  ],
+  "explanation": "La distancia de P(x₀, y₀) a la recta ax + by + c = 0 es |a·x₀ + b·y₀ + c| / √(a² + b²). Aquí: |3·2 − 4·(−1) + 5| / √(9+16) = |6 + 4 + 5| / 5 = 15/5 = 3. El valor 15 olvida dividir por la raíz de a² + b². El valor 7/5 viene de equivocar el signo del término −4·(−1), obteniendo 6 − 4 + 5 = 7. El valor 15/7 divide por a + b = 7, en lugar de √(a² + b²) = 5."
+ },
+ "affbe885-5138-d6ce-68a3-9fd35486bd79": {
+  "prompt": "En la combustión completa del carbono, C + O₂ → CO₂, 12 g de carbono reaccionan con 32 g de oxígeno. Al mezclar 12 g de carbono con 40 g de oxígeno, la masa de CO₂ formada y lo que sobra sin reaccionar son",
+  "options": [
+   "52 g de CO₂, sin sobra de reactivos",
+   "40 g de CO₂, sobrando 12 g de C",
+   "44 g de CO₂, sobrando 8 g de C",
+   "44 g de CO₂, sobrando 8 g de O₂"
+  ],
+  "explanation": "La proporción en masa es fija (ley de Proust): 12 g de C consumen 32 g de O₂ y forman 44 g de CO₂. De los 40 g de O₂ colocados, 8 g sobran. El valor 52 g suma las masas sin respetar la proporción. La opción con 8 g de C en exceso invierte el reactivo en exceso: el carbono es el limitante. La opción con 40 g de CO₂ y 12 g de C sobrante trata el oxígeno como limitante e ignora la proporción."
+ },
+ "b3e95d89-09bc-c3d2-eb34-69d26b50a538": {
+  "prompt": "La reducción de la capa de ozono estratosférica está asociada al uso, en el pasado, de CFCs en aerosoles y refrigeradores. El mecanismo principal involucrado es",
+  "options": [
+   "la ruptura del CFC por la radiación UV libera átomos de cloro, que catalizan la descomposición del O₃ en O₂",
+   "la reacción directa del CFC con el O₂, que consume el oxígeno e impide la formación de O₃",
+   "la disolución del CFC en vapor de agua, formando un ácido que corroe la capa de ozono",
+   "la absorción de calor por el CFC, que calienta la estratosfera y convierte O₃ en O₂"
+  ],
+  "explanation": "En la estratosfera, la radiación UV rompe el enlace C-Cl de los CFCs y libera átomos de cloro, que reaccionan con O₃ y se regeneran, de modo que cada átomo destruye muchas moléculas, como un catalizador. El calentamiento por absorción de calor es característico del efecto invernadero, otro fenómeno. La formación de O₃ depende de O₂ y UV, y el CFC no consume O₂. La estratosfera es muy seca, y no hay formación de ácido corrosivo."
+ },
+ "b4b84f58-ea44-d1d2-5c24-11f9fa565157": {
+  "prompt": "Una célula experimenta 5 divisiones mitóticas sucesivas. ¿Cuántas células hijas existen al final?",
+  "options": [
+   "25",
+   "32",
+   "16",
+   "10"
+  ],
+  "explanation": "Resolución: 2⁵ = 32. El valor correcto es 32. Los demás valores provienen de errores comunes de razonamiento: 10 resulta de quien multiplicó el número de divisiones por 2 en vez de elevar 2 a la potencia; 25 resulta de quien elevó al cuadrado el número de divisiones; 16 resulta de quien contó una división menos. Comprobar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "b537e340-62e1-1b92-2691-9c5a9c72a5c1": {
+  "prompt": "El isooctano, referencia del octanaje de la gasolina, tiene fórmula estructural (CH₃)₃C-CH₂-CH(CH₃)₂. En esta molécula, el número de carbonos primarios, secundarios, terciarios y cuaternarios, en ese orden, es",
+  "options": [
+   "5, 0, 2 y 1",
+   "5, 1, 1 y 1",
+   "6, 0, 1 y 1",
+   "4, 2, 1 y 1"
+  ],
+  "explanation": "La clasificación depende de cuántos otros carbonos están unidos a cada átomo. Los cinco grupos CH₃ se unen a un solo carbono (primarios). El CH₂ se une a dos (secundario). El CH del final se une a tres (terciario). El carbono central del grupo (CH₃)₃C se une a cuatro (cuaternario). Contar cuatro primarios o seis primarios no coincide con los cinco grupos metilo de la fórmula, y dos terciarios no existen, pues solo hay un carbono con un hidrógeno."
+ },
+ "b5ec7040-5a83-1e2e-2f18-179a26f7364e": {
+  "prompt": "Una muestra radiactiva tiene 3.200 g de un isótopo cuya semivida es de 3 días. ¿Cuántos gramos quedan después de 12 días?",
+  "options": [
+   "100 g",
+   "200 g",
+   "1.600 g",
+   "800 g"
+  ],
+  "explanation": "Resolución: 12 días = 4 semividas; 3.200/2⁴ = 200,00 g. El valor correcto es 200 g. Los demás valores provienen de errores comunes de razonamiento: 800 g resulta de quien dividió la masa entre el número de semividas en lugar de dividir entre 2 en cada una; 1.600 g resulta de quien consideró solo una semivida; 100 g resulta de quien contó una semivida de más. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "b6c5b5fe-98dc-d5fa-6ed3-805a541ff4bb": {
+  "prompt": "En un auditorio, la primera fila tiene 15 butacas y cada fila siguiente tiene 4 butacas más que la anterior. ¿Cuántas butacas tiene la fila 10?",
+  "options": [
+   "40",
+   "55",
+   "47",
+   "51"
+  ],
+  "explanation": "Resolución: aₙ = a₁ + (n − 1)·r = 15 + 9·4 = 51. El valor correcto es 51. Los demás valores provienen de errores comunes de razonamiento: 55 resulta de quien sumó n·r en lugar de (n − 1)·r (contó una diferencia de más); 47 resulta de quien usó n − 2 diferencias; 40 resulta de quien multiplicó el número de fila por la diferencia común, olvidando el primer término. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "b844f59e-a234-caa2-d428-083664aeaeb7": {
+  "prompt": "En la reacción A + B → productos, las mediciones iniciales dieron: Exp. 1: [A] = 0,10 mol/L y [B] = 0,50 mol/L, v = 4,0 mol/(L·s); Exp. 2: [A] = 0,20 y [B] = 0,50, v = 16,0; Exp. 3: [A] = 0,10 y [B] = 1,50, v = 12,0. ¿Cuál será la velocidad, en mol/(L·s), cuando [A] = 0,30 mol/L y [B] = 1,00 mol/L?",
+  "options": [
+   "48 mol/(L·s)",
+   "36 mol/(L·s)",
+   "24 mol/(L·s)",
+   "72 mol/(L·s)"
+  ],
+  "explanation": "Resolución: Exp. 1→2 ([A]×2): v ×4 → orden 2 en A. Exp. 1→3 ([B]×3): v ×3 → orden 1 en B. Entonces v = 4,0·3²·2¹ = 72,0 mol/(L·s). El valor correcto es 72 mol/(L·s). Los demás valores provienen de errores comunes de razonamiento: 48 mol/(L·s) resulta de quien intercambió los órdenes de reacción de A y B; 24 mol/(L·s) resulta de quien supuso orden 1 para ambos reactivos (velocidad proporcional a cada concentración); 36 mol/(L·s) resulta de quien ignoró la influencia de [B] en la velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "b8aa1a82-84a8-958b-c30d-4a7fd710696c": {
+  "prompt": "Para comprar un equipo, una persona necesitará R$ 9.331,20 dentro de 4 meses. Si invierte hoy a interés compuesto del 20% mensual, ¿cuánto debe invertir hoy (valor presente)?",
+  "options": [
+   "R$ 3.822,06",
+   "R$ 4.500,00",
+   "R$ 7.776,00",
+   "R$ 5.184,00"
+  ],
+  "explanation": "Resolución: C = M/(1+i)ⁿ = 9.331,20/2,0736 = R$ 4.500,00. El valor correcto es R$ 4.500,00. Los demás valores provienen de errores comunes de razonamiento: R$ 5.184,00 resulta de quien utilizó interés simple para descontar el monto; R$ 7.776,00 resulta de quien descontó un solo período, ignorando el plazo; R$ 3.822,06 resulta de quien aplicó el descuento de la tasa directamente sobre el monto cada mes. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "b9a739ec-f89e-d02a-305c-f95266cd845a": {
+  "prompt": "Para comprar un equipo, una persona necesitará R$ 6.480,00 dentro de 2 meses. Si invierte hoy a interés compuesto del 20% mensual, ¿cuánto debe invertir hoy (valor presente)?",
+  "options": [
+   "R$ 4.628,57",
+   "R$ 5.400,00",
+   "R$ 4.147,20",
+   "R$ 4.500,00"
+  ],
+  "explanation": "Resolución: C = M/(1+i)ⁿ = 6.480,00/1,4400 = R$ 4.500,00. El valor correcto es R$ 4.500,00. Los demás valores provienen de errores comunes de razonamiento: R$ 4.628,57 resulta de quien utilizó interés simple para descontar el monto; R$ 5.400,00 resulta de quien descontó un solo período, ignorando el plazo; R$ 4.147,20 resulta de quien aplicó el descuento de la tasa directamente sobre el monto cada mes. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "b9e7c9a0-3675-6971-824e-7c5fb40e382a": {
+  "prompt": "La lejía contiene hipoclorito de sodio, sal del ácido hipocloroso (HClO), usado como desinfectante. La fórmula de esta sal y el número de oxidación del cloro en ella son",
+  "options": [
+   "NaClO₂, con Nox del cloro igual a +3",
+   "NaClO, con Nox del cloro igual a +1",
+   "NaCl, con Nox del cloro igual a -1",
+   "NaClO₃, con Nox del cloro igual a +5"
+  ],
+  "explanation": "El prefijo hipo indica el menor Nox entre los oxianiones de cloro: en NaClO, Na es +1 y O es -2, luego el cloro es +1. El clorito, NaClO₂, tiene cloro +3. El clorato, NaClO₃, tiene cloro +5. El cloruro, NaCl, no tiene oxígeno y el cloro es -1; se trata de la sal de cocina, y no del desinfectante."
+ },
+ "bb97253b-df9f-959c-b835-f782835c8588": {
+  "prompt": "Un capital de R$ 3.000,00 alcanzó un monto de R$ 10.125,00 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "237,50%",
+   "23,46%",
+   "79,17%",
+   "50,00%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 10.125,00/3.000,00 = 3,3750; i = 50%. El valor correcto es 50,00%. Los demás valores provienen de errores comunes de razonamiento: 79,17% resulta de quien dividió la ganancia total por 3, como en interés simple; 237,50% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 23,46% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "bbf034bd-9244-a0f7-5825-198e3e7406fe": {
+  "prompt": "Se lanza una moneda equilibrada 3 veces. ¿Cuál es la probabilidad, en porcentaje, de obtener exactamente 1 cara?",
+  "options": [
+   "33,33%",
+   "37,50%",
+   "150,00%",
+   "12,50%"
+  ],
+  "explanation": "Resolución: P = C(3,1)/2³ = 3/8 = 37,50%. El valor correcto es 37,50%. Los demás valores provienen de errores comunes de razonamiento: 12,50% resulta de quien consideró una sola secuencia sin contar las combinaciones posibles; 33,33% resulta de quien indicó la proporción k/n en lugar de la probabilidad binomial; 150,00% resulta de quien dividió las combinaciones por 2^k en lugar de 2ⁿ. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "bd14e798-50fe-a10e-b9f1-2f9edabfc286": {
+  "prompt": "Un capital de R$ 6.500,00 alcanzó un monto de R$ 52.000,00 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "233,33%",
+   "100,00%",
+   "29,17%",
+   "700,00%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 52.000,00/6.500,00 = 8,0000; i = 100%. El valor correcto es 100,00%. Los demás valores provienen de errores comunes de razonamiento: 233,33% resulta de quien dividió la ganancia total por 3, como en interés simple; 700,00% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 29,17% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "bd8de6b4-195b-eca7-2d6a-11e53efa23d2": {
+  "prompt": "Una deuda de R$ 1.000 de crédito renovable de tarjeta se paga solo después de 3 meses, con interés compuesto del 8% mensual. ¿Cuánto pagó el consumidor en intereses?",
+  "options": [
+   "R$ 259,71",
+   "R$ 240,00",
+   "R$ 1.259,71",
+   "R$ 80,00"
+  ],
+  "explanation": "Resolución: Intereses = 1.000·(1 + 0,08)³ − 1.000 = 259,71. El valor correcto es R$ 259,71. Los demás valores provienen de errores comunes de razonamiento: R$ 240,00 resulta de quien calculó el interés simple; R$ 1.259,71 resulta de quien indicó el monto sin deducir el capital; R$ 80,00 resulta de quien consideró solo un mes de intereses. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "be8a1822-bf21-a948-1a4c-7057ea4b6e6c": {
+  "prompt": "Un capital de R$ 9.500,00 alcanzó un monto de R$ 13.680,00 en 2 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "20,00%",
+   "44,00%",
+   "22,00%",
+   "15,28%"
+  ],
+  "explanation": "Resolución: (1+i)² = 13.680,00/9.500,00 = 1,4400; i = 20%. El valor correcto es 20,00%. Los demás valores provienen de errores comunes de razonamiento: 22,00% resulta de quien dividió la ganancia total por 2, como en interés simple; 44,00% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 15,28% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 2. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "bf0ac98d-d70d-c0ce-8d93-38bbbf56b805": {
+  "prompt": "Una disolución de ácido clorhídrico (ácido fuerte, totalmente ionizado) tiene una concentración de 0,001 mol/L y se diluye con agua hasta quedar 100 veces más diluida. ¿Cuál es el pH de la disolución final, a 25 grados Celsius?",
+  "options": [
+   "3, pues la dilución altera el volumen, pero el pH sigue siendo el mismo.",
+   "7, pues una dilución grande hace siempre neutra la disolución.",
+   "1, pues al diluir cien veces el pH disminuye dos unidades, a partir de 3.",
+   "5, pues [H⁺] pasa de 10⁻³ a 10⁻⁵ mol/L y pH = -log[H⁺]."
+  ],
+  "explanation": "Como el HCl es un ácido fuerte, [H⁺] = 10⁻³ mol/L inicialmente (pH 3). Al diluir 100 veces, [H⁺] = 10⁻⁵ mol/L y pH = -log(10⁻⁵) = 5. El pH no permanece en 3, pues la concentración de H⁺ disminuyó. El valor 1 es incorrecto: diluir un ácido aumenta el pH, no lo disminuye. El pH 7 también es incorrecto: la disolución final sigue siendo ácida, pues [H⁺] = 10⁻⁵ mol/L es mucho mayor que los 10⁻⁷ mol/L del agua pura; la dilución solo acerca el pH a 7, sin alcanzarlo."
+ },
+ "c089707f-50c5-4198-a5e6-bf196807ddde": {
+  "prompt": "Un auto a 20 m/s frena con desaceleración constante y se detiene después de recorrer 40 m. ¿Cuál es el módulo de la desaceleración?",
+  "options": [
+   "2 m/s²",
+   "5 m/s²",
+   "8 m/s²",
+   "10 m/s²"
+  ],
+  "explanation": "Por la ecuación de Torricelli, v² = v0² − 2·a·d, con v = 0, v0 = 20 m/s y d = 40 m. Así 0 = 400 − 80a, entonces a = 400/80 = 5 m/s². Con 8 o 10 m/s², el auto se detendría en 25 m o 20 m, menos que los 40 m recorridos, y con 2 m/s² necesitaría 100 m."
+ },
+ "c0ad653f-f264-5819-4d64-35bed0cbebf7": {
+  "prompt": "Un capital de R$ 1.000,00 alcanzó un monto de R$ 1.210,00 en 2 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "10,50%",
+   "10,00%",
+   "21,00%",
+   "8,68%"
+  ],
+  "explanation": "Resolución: (1+i)² = 1.210,00/1.000,00 = 1,2100; i = 10%. El valor correcto es 10,00%. Los demás valores provienen de errores comunes de razonamiento: 10,50% resulta de quien dividió la ganancia total por 2, como en interés simple; 21,00% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 8,68% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 2. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "c1371283-1586-19e3-d18e-807c5d44f284": {
+  "prompt": "Una persona invierte R$ 2.000 a interés compuesto del 5% mensual, sin nuevos depósitos. ¿Cuál será el monto al final de 6 meses?",
+  "options": [
+   "R$ 2.680,19",
+   "R$ 2.600,00",
+   "R$ 680,19",
+   "R$ 2.814,20"
+  ],
+  "explanation": "Resolución: Monto = C·(1 + i)ⁿ = 2.000·(1,05)⁶ = R$ 2.680,19. El valor correcto es R$ 2.680,19. Los demás valores provienen de errores comunes de razonamiento: R$ 2.600,00 resulta de quien aplicó interés simple (C·(1 + i·n)), ignorando que los intereses de cada mes también generan intereses; R$ 680,19 resulta de quien calculó solo los intereses acumulados y olvidó sumar el capital inicial; R$ 2.814,20 resulta de quien capitalizó un período adicional (exponente n + 1 en lugar de n). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "c195908d-c400-9c17-32ff-a9568d18b251": {
+  "prompt": "Una muestra de polietileno, formado por unidades repetidas de eteno (C₂H₄), tiene una masa molar media de 56000 g/mol. Considere C = 12 g/mol y H = 1 g/mol. El grado de polimerización medio, es decir, el número de unidades de eteno por cadena, es",
+  "options": [
+   "2000",
+   "1867",
+   "4000",
+   "1000"
+  ],
+  "explanation": "La masa del monómero C₂H₄ es 28 g/mol, y el grado de polimerización es 56000 / 28 = 2000. El valor 4000 proviene de usar la masa de un grupo CH₂ (14 g/mol) como unidad. El valor 1000 proviene de usar 56 g/mol, el doble de la masa del monómero. El valor 1867 proviene de usar la masa del etano, C₂H₆ (30 g/mol), en lugar de la del eteno, y redondear 1866,7 hacia arriba."
+ },
+ "c2bd5f88-d85a-9095-6d3a-ad00a4972e3b": {
+  "prompt": "Un capital de R$ 2.000,00 alcanzó un monto de R$ 3.920,00 en 2 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "40,00%",
+   "24,49%",
+   "96,00%",
+   "48,00%"
+  ],
+  "explanation": "Resolución: (1+i)² = 3.920,00/2.000,00 = 1,9600; i = 40%. El valor correcto es 40,00%. Los demás valores provienen de errores comunes de razonamiento: 48,00% resulta de quien dividió la ganancia total por 2, como en interés simple; 96,00% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 24,49% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 2. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "c2d08899-b483-7301-52c0-a25d701c28ed": {
+  "prompt": "En un mapa a escala 1:25.000, dos ciudades distan 10 cm. ¿Cuál es la distancia real entre ellas, en km?",
+  "options": [
+   "0,03 km",
+   "2.500 km",
+   "10 km",
+   "2,50 km"
+  ],
+  "explanation": "Resolución: Distancia real = 10 cm × 25.000 = 250.000 cm = 2,50 km (1 km = 100.000 cm). El valor correcto es 2,50 km. Los demás valores provienen de errores comunes de razonamiento: 0,03 km resulta de quien dividió por 10.000.000, tomando 1 km como 10⁷ cm; 10 km resulta de quien informó la medida del mapa sin aplicar la escala; 2.500 km resulta de quien dividió por 100 (convirtió cm en m, y no en km). Comprobar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+ },
+ "c352d293-c0cb-d3a7-b05e-3e4803f7e2c7": {
+  "prompt": "Un capital de R$ 2.000,00 alcanzó un monto de R$ 16.000,00 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "100,00%",
+   "29,17%",
+   "700,00%",
+   "233,33%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 16.000,00/2.000,00 = 8,0000; i = 100%. El valor correcto es 100,00%. Los demás valores provienen de errores comunes de razonamiento: 233,33% resulta de quien dividió la ganancia total por 3, como en interés simple; 700,00% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 29,17% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "c3a1dcf0-283d-957f-66c9-9eb0db611531": {
+  "prompt": "El agua se forma por la reacción 2 H₂ + O₂ -> 2 H₂O. Considerando masas molares H = 1 g/mol y O = 16 g/mol, ¿qué masa de agua se forma en la reacción completa de 4 g de H₂ con exceso de O₂?",
+  "options": [
+   "36 g, pues 4 g de H₂ son 2 mol, que producen 2 mol de H₂O (18 g/mol).",
+   "72 g, pues 4 g de H₂ son 2 mol y cada mol forma 36 g de agua.",
+   "32 g, pues la masa de agua es igual a la masa de oxígeno consumido.",
+   "18 g, pues 4 g de H₂ forman 1 mol de H₂O, en la proporción de 4 a 1."
+  ],
+  "explanation": "La masa molar del H₂ es 2 g/mol, entonces 4 g corresponden a 2 mol. Por la proporción 2:2 de la ecuación, se forman 2 mol de H₂O, y como la masa molar del agua es 18 g/mol, la masa es 2 × 18 = 36 g. La respuesta de 18 g considera solo 1 mol de agua y yerra la proporción estequiométrica. La de 72 g usa 36 g por mol, que corresponde a la masa de dos moles de agua. La de 32 g trata la masa de agua como igual a la masa de O₂ consumido, y las masas no son iguales, pues los reactivos y el producto tienen masas molares diferentes."
+ },
+ "c3c70ae0-d9d7-e328-56cc-ea86a7e27dd8": {
+  "prompt": "Un capital de R$ 5.500,00 alcanzó un monto de R$ 44.000,00 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "100,00%",
+   "700,00%",
+   "233,33%",
+   "29,17%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 44.000,00/5.500,00 = 8,0000; i = 100%. El valor correcto es 100,00%. Los demás valores provienen de errores comunes de razonamiento: 233,33% resulta de quien dividió la ganancia total por 3, como en interés simple; 700,00% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 29,17% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "c4b7dedd-8715-b54e-1dea-aa874dccdfa6": {
+  "prompt": "Para liquidar una deuda, una persona necesitará R$ 13.176,90 dentro de 4 meses. Si invierte hoy a interés compuesto del 10% mensual, ¿cuánto debe invertir hoy (valor presente)?",
+  "options": [
+   "R$ 8.645,36",
+   "R$ 9.000,00",
+   "R$ 9.412,07",
+   "R$ 11.979,00"
+  ],
+  "explanation": "Resolución: C = M/(1+i)ⁿ = 13.176,90/1,4641 = R$ 9.000,00. El valor correcto es R$ 9.000,00. Los demás valores provienen de errores comunes de razonamiento: R$ 9.412,07 resulta de quien utilizó interés simple para descontar el monto; R$ 11.979,00 resulta de quien descontó un solo período, ignorando el plazo; R$ 8.645,36 resulta de quien aplicó el descuento de la tasa directamente sobre el monto cada mes. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "c4e715c4-406c-b838-070f-4d41c5a5547f": {
+  "prompt": "Una lámina de hierro sumergida en una solución azul de sulfato de cobre(II) queda recubierta por una capa rojiza, y la solución pierde gradualmente el color azul. Este resultado se explica porque",
+  "options": [
+   "el hierro actúa como catalizador y no sufre alteración, mientras el Cu²⁺ se descompone",
+   "el hierro es más reactivo que el cobre: se oxida a Fe²⁺ y reduce el Cu²⁺ a cobre metálico",
+   "el cobre es más reactivo que el hierro y desplaza al hierro, que se deposita en la lámina",
+   "ocurre una doble sustitución con formación de sulfato de hierro sólido, de color rojizo"
+  ],
+  "explanation": "En la serie de reactividad, el hierro está por encima del cobre: Fe + Cu²⁺ → Fe²⁺ + Cu. El cobre depositado es rojo anaranjado, y el azul desaparece porque se consumen los iones Cu²⁺. Si el cobre fuera más reactivo, no le ocurriría nada al hierro. La doble sustitución entre sales no explica el depósito metálico, y el sulfato de hierro(II) es soluble. El hierro es un reactivo y pasa a Fe²⁺, por lo tanto no es un catalizador."
+ },
+ "c6978462-397a-6417-3016-00055278a162": {
+  "prompt": "Una deuda de R$ 2.000 de crédito renovable de tarjeta se paga solo después de 2 meses, con interés compuesto del 12% mensual. ¿Cuánto pagó el consumidor en intereses?",
+  "options": [
+   "R$ 240,00",
+   "R$ 508,80",
+   "R$ 2.508,80",
+   "R$ 480,00"
+  ],
+  "explanation": "Resolución: Intereses = 2.000·(1 + 0,12)² − 2.000 = 508,80. El valor correcto es R$ 508,80. Los demás valores provienen de errores comunes de razonamiento: R$ 480,00 resulta de quien calculó el interés simple; R$ 2.508,80 resulta de quien indicó el monto sin deducir el capital; R$ 240,00 resulta de quien consideró solo un mes de intereses. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "c71a5974-37be-da09-abb2-d40be29d1c67": {
+  "prompt": "En la siderurgia, el óxido de hierro(III) es reducido por el monóxido de carbono: Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂. A partir de 160 g de Fe₂O₃ (160 g/mol), se obtuvieron 89,6 g de hierro (56 g/mol). El rendimiento de la reacción fue de",
+  "options": [
+   "125%",
+   "56%",
+   "40%",
+   "80%"
+  ],
+  "explanation": "Un mol de Fe₂O₃ (160 g) debería generar 2 mol de Fe, o 112 g (rendimiento teórico); lo obtenido fue 89,6 g, y 89,6 / 112 = 0,80, o 80%. El valor 56% divide entre la masa del óxido, y no entre la del hierro teórico. El valor 125% invierte la razón entre teórico y real. El valor 40% compara con 224 g, valor que resulta de duplicar el rendimiento teórico, olvidando que 2 mol de Fe valen 112 g."
+ },
+ "c773499c-676a-6e26-3e46-458467603ce0": {
+  "prompt": "La cadena carbonada del compuesto 2-metilbutano, CH₃-CH(CH₃)-CH₂-CH₃, puede clasificarse como:",
+  "options": [
+   "normal, saturada y homogénea.",
+   "ramificada, insaturada y heterogénea.",
+   "ramificada, saturada y homogénea.",
+   "normal, insaturada y homogénea."
+  ],
+  "explanation": "El 2-metilbutano tiene una ramificación metilo unida al segundo carbono de la cadena principal, y por eso es ramificada. Solo hay enlaces simples entre carbonos, luego es saturada, y solo hay átomos de carbono en la cadena, de modo que es homogénea. Clasificarla como normal ignora la ramificación. Llamarla insaturada exigiría un doble o triple enlace entre carbonos, y heterogénea exigiría un heteroátomo, como O o N, entre carbonos, lo que no existe en esta molécula."
+ },
+ "c845a6d2-ea49-27e1-4ee9-d565a3e33156": {
+  "prompt": "El propano y el isobutano se usan como gases propelentes en aerosoles y encendedores. Entre las moléculas siguientes, la que posee un carbono terciario, es decir, unido a exactamente otros tres carbonos, es",
+  "options": [
+   "el etano, CH₃-CH₃",
+   "el propano, CH₃-CH₂-CH₃",
+   "el neopentano (2,2-dimetilpropano), C(CH₃)₄",
+   "el isobutano (2-metilpropano), (CH₃)₃CH"
+  ],
+  "explanation": "En el isobutano el carbono central se une a tres grupos metilo y a un hidrógeno, por lo tanto es terciario. En el propano hay dos carbonos primarios y uno secundario. En el neopentano el carbono central se une a cuatro carbonos, y es cuaternario, no terciario. En el etano los dos carbonos se unen a un solo carbono cada uno, y son primarios."
+ },
+ "c95b5c1d-ac3c-db19-3a82-a29f3f6dbbc2": {
+  "prompt": "Considere una disolución preparada en laboratorio de hidróxido de bario (Ba(OH)₂) 0,0010 mol/L a 25 °C, admitiendo disociación total. Dado: log 2 = 0,30. ¿Cuál es el pH de la disolución?",
+  "options": [
+   "10,70",
+   "11,00",
+   "2,70",
+   "11,30"
+  ],
+  "explanation": "Resolución: [OH⁻] = 2·0,0010 = 0,0020 mol/L; como [OH⁻] = 2·10⁻³, pOH = 3 − log 2 = 3 − 0,30 = 2,70; pH = 14 − pOH = 11,30. El valor correcto es 11,30. Los demás valores provienen de errores comunes de razonamiento: 11,00 resulta de quien consideró [OH⁻] igual a la concentración de la base, olvidando que cada mol libera 2 mol de OH⁻; 2,70 resulta de quien calculó el pOH y lo tomó como pH; 10,70 resulta de quien dividió la concentración entre 2 en lugar de multiplicar. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "c95ebcab-0d1c-c8dc-f250-166aef7dbf85": {
+  "prompt": "Una muestra radiactiva tiene 6.400 g de un isótopo cuya semivida es de 2 días. ¿Cuántos gramos quedan después de 6 días?",
+  "options": [
+   "800 g",
+   "2.133,33 g",
+   "3.200 g",
+   "400 g"
+  ],
+  "explanation": "Resolución: 6 días = 3 semividas; 6.400/2³ = 800,00 g. El valor correcto es 800 g. Los demás valores provienen de errores comunes de razonamiento: 2.133,33 g resulta de quien dividió la masa entre el número de semividas en lugar de dividir entre 2 en cada una; 3.200 g resulta de quien consideró solo una semivida; 400 g resulta de quien contó una semivida de más. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "c97fd090-6084-a1fd-a362-cace5bf2dc89": {
+  "prompt": "En un auditorio, la primera fila tiene 12 butacas y cada fila siguiente tiene 5 butacas más que la anterior. ¿Cuántas butacas tiene la fila 15?",
+  "options": [
+   "82",
+   "75",
+   "87",
+   "77"
+  ],
+  "explanation": "Resolución: aₙ = a₁ + (n − 1)·r = 12 + 14·5 = 82. El valor correcto es 82. Los demás valores provienen de errores comunes de razonamiento: 87 resulta de quien sumó n·r en lugar de (n − 1)·r (contó una diferencia de más); 77 resulta de quien usó n − 2 diferencias; 75 resulta de quien multiplicó el número de fila por la diferencia común, olvidando el primer término. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "c9b11ca1-c66d-b6fc-a0be-ba7340932003": {
+  "prompt": "En un auditorio, la primera fila tiene 10 butacas y cada fila siguiente tiene 4 butacas más que la anterior. ¿Cuántas butacas hay en total en 12 filas?",
+  "options": [
+   "384",
+   "648",
+   "768",
+   "330"
+  ],
+  "explanation": "Resolución: a₁₂ = 54; S = n·(a₁ + aₙ)/2 = 12·(10 + 54)/2 = 384. El valor correcto es 384. Los demás valores provienen de errores comunes de razonamiento: 648 resulta de quien multiplicó la cantidad de filas por el tamaño de la última, como si todas fueran iguales a ella; 768 resulta de quien olvidó dividir entre 2 en la fórmula de la suma; 330 resulta de quien olvidó contar la última fila. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "cc5bcce7-0077-170c-9c7e-8dc04ee73f89": {
+  "prompt": "En la reacción A + B → productos, las mediciones iniciales dieron: Exp. 1: [A] = 0,50 mol/L y [B] = 0,10 mol/L, v = 5,0 mol/(L·s); Exp. 2: [A] = 1,00 y [B] = 0,10, v = 5,0; Exp. 3: [A] = 0,50 y [B] = 0,30, v = 15,0. ¿Cuál será la velocidad, en mol/(L·s), cuando [A] = 1,50 mol/L y [B] = 0,20 mol/L?",
+  "options": [
+   "5 mol/(L·s)",
+   "15 mol/(L·s)",
+   "30 mol/(L·s)",
+   "10 mol/(L·s)"
+  ],
+  "explanation": "Resolución: Exp. 1→2 ([A]×2): v ×1 → orden 0 en A. Exp. 1→3 ([B]×3): v ×3 → orden 1 en B. Entonces v = 5,0·3⁰·2¹ = 10,0 mol/(L·s). El valor correcto es 10 mol/(L·s). Los demás valores provienen de errores comunes de razonamiento: 15 mol/(L·s) resulta de quien intercambió los órdenes de reacción de A y B; 30 mol/(L·s) resulta de quien supuso orden 1 para ambos reactivos (velocidad proporcional a cada concentración); 5 mol/(L·s) resulta de quien ignoró la influencia de [B] en la velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+ },
+ "cca815f0-0f7e-f7d1-1003-48dfae9eb46c": {
+  "prompt": "Un capital de R$ 6.000,00 alcanzó un monto de R$ 20.250,00 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+  "options": [
+   "23,46%",
+   "237,50%",
+   "50,00%",
+   "79,17%"
+  ],
+  "explanation": "Resolución: (1+i)³ = 20.250,00/6.000,00 = 3,3750; i = 50%. El valor correcto es 50,00%. Los demás valores provienen de errores comunes de razonamiento: 79,17% resulta de quien dividió la ganancia total por 3, como en interés simple; 237,50% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 23,46% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "ccec4dde-5844-8db7-e157-79f10953da32": {
+  "prompt": "Se lanza una moneda equilibrada 4 veces. ¿Cuál es la probabilidad, en porcentaje, de obtener exactamente 2 caras?",
+  "options": [
+   "50,00%",
+   "150,00%",
+   "37,50%",
+   "6,25%"
+  ],
+  "explanation": "Resolución: P = C(4,2)/2⁴ = 6/16 = 37,50%. El valor correcto es 37,50%. Los demás valores provienen de errores comunes de razonamiento: 6,25% resulta de quien consideró una sola secuencia sin contar las combinaciones posibles; 50,00% resulta de quien indicó la proporción k/n en lugar de la probabilidad binomial; 150,00% resulta de quien dividió las combinaciones por 2^k en lugar de 2ⁿ. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ },
+ "cd404107-8219-4401-e57b-bdcecbc9a99f": {
+  "prompt": "En complemento a dos de 5 bits, ¿cuál es el valor absoluto del menor valor (más negativo) representable?",
+  "options": [
+   "32",
+   "31",
+   "15",
+   "16"
+  ],
+  "explanation": "Resolución: El menor valor es −2⁴; valor absoluto = 16. El valor correcto es 16. Los demás valores provienen de errores comunes de razonamiento: 15 resulta de quien usó el valor absoluto del mayor positivo (el rango es asimétrico); 31 resulta de quien usó el rango sin signo; 32 resulta de quien indicó la cantidad de combinaciones. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+ }
+}

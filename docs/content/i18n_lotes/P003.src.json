@@ -1,0 +1,1586 @@
+[
+ {
+  "id": "cd9e1f6b-6e0d-0ac9-02b7-8aaedb306934",
+  "prompt": "Dois fios retilíneos, longos e paralelos, separados por 10 cm, conduzem correntes de 10 A e 20 A no mesmo sentido. Considerando μ₀ = 4π·10⁻⁷ T·m/A, qual é a intensidade da força por unidade de comprimento entre eles, em 10⁻⁴ N/m?",
+  "options": [
+   "8,0 · 10⁻⁴ N/m",
+   "40,0 · 10⁻⁴ N/m",
+   "2,0 · 10⁻⁴ N/m",
+   "4,0 · 10⁻⁴ N/m"
+  ],
+  "correct_index": 3,
+  "explanation": "A força por comprimento é F/L = μ₀·i₁·i₂/(2πd) = 2·10⁻⁷·200/0,1 = 4,0 · 10⁻⁴ N/m (em 10⁻⁴ N/m), de atração, pois as correntes têm o mesmo sentido. O valor 8,0 · 10⁻⁴ N/m omite o fator 2 do denominador. O valor 2,0 · 10⁻⁴ N/m divide o resultado por 2. O valor 40,0 · 10⁻⁴ N/m erra a distância em um fator 10.",
+  "en": {
+   "prompt": "Two long, straight, parallel wires, 10 cm apart, carry currents of 10 A and 20 A in the same direction. Taking μ₀ = 4π·10⁻⁷ T·m/A, what is the magnitude of the force per unit length between them, in 10⁻⁴ N/m?",
+   "options": [
+    "8.0 · 10⁻⁴ N/m",
+    "40.0 · 10⁻⁴ N/m",
+    "2.0 · 10⁻⁴ N/m",
+    "4.0 · 10⁻⁴ N/m"
+   ],
+   "explanation": "The force per length is F/L = μ₀·i₁·i₂/(2πd) = 2·10⁻⁷·200/0.1 = 4.0 · 10⁻⁴ N/m (in 10⁻⁴ N/m), attractive, since the currents are in the same direction. The value 8.0 · 10⁻⁴ N/m omits the factor of 2 in the denominator. The value 2.0 · 10⁻⁴ N/m divides the result by 2. The value 40.0 · 10⁻⁴ N/m gets the distance wrong by a factor of 10."
+  },
+  "es": {
+   "prompt": "Dos hilos rectilíneos, largos y paralelos, separados por 10 cm, conducen corrientes de 10 A y 20 A en el mismo sentido. Considerando μ₀ = 4π·10⁻⁷ T·m/A, ¿cuál es la intensidad de la fuerza por unidad de longitud entre ellos, en 10⁻⁴ N/m?",
+   "options": [
+    "8,0 · 10⁻⁴ N/m",
+    "40,0 · 10⁻⁴ N/m",
+    "2,0 · 10⁻⁴ N/m",
+    "4,0 · 10⁻⁴ N/m"
+   ],
+   "explanation": "La fuerza por unidad de longitud es F/L = μ₀·i₁·i₂/(2πd) = 2·10⁻⁷·200/0,1 = 4,0 · 10⁻⁴ N/m (en 10⁻⁴ N/m), de atracción, pues las corrientes tienen el mismo sentido. El valor 8,0 · 10⁻⁴ N/m omite el factor 2 del denominador. El valor 2,0 · 10⁻⁴ N/m divide el resultado entre 2. El valor 40,0 · 10⁻⁴ N/m se equivoca en la distancia por un factor 10."
+  },
+  "pt_hash": "1f61e2a520206b36"
+ },
+ {
+  "id": "cde705e6-d9c0-60d5-0439-6dd1956e1d35",
+  "prompt": "Um corpo maciço e homogêneo flutua em água (massa específica 1.000 kg/m³) com 60% do seu volume imerso. Qual é a massa específica do material do corpo?",
+  "options": [
+   "1.000 kg/m³, pois todo corpo que flutua tem a mesma massa específica da água.",
+   "400 kg/m³, pois a massa específica do corpo é proporcional à parte emersa, de 40%.",
+   "600 kg/m³, pois no equilíbrio o empuxo iguala o peso e rho do corpo = 0,6 × 1.000.",
+   "1.600 kg/m³, pois a massa específica do corpo é a da água somada a 60%."
+  ],
+  "correct_index": 2,
+  "explanation": "Em equilíbrio, o empuxo equilibra o peso: rho_água x V_imerso x g = rho_corpo x V_total x g, logo rho_corpo = 1.000 × 0,6 = 600 kg/m³. A resposta de 400 usa a fração emersa, que é a que fica fora da água, e não a imersa. A de 1.600 soma valores de natureza diferentes, mas um corpo que flutua é menos denso que a água. A de 1.000 só vale para um corpo que fica suspenso no interior do líquido, e não para o que flutua parcialmente imerso.",
+  "en": {
+   "prompt": "A solid, homogeneous body floats in water (density 1,000 kg/m³) with 60% of its volume submerged. What is the density of the body's material?",
+   "options": [
+    "1,000 kg/m³, because every body that floats has the same density as water.",
+    "400 kg/m³, because the body's density is proportional to the emerged part, 40%.",
+    "600 kg/m³, because at equilibrium the buoyant force equals the weight and rho of the body = 0.6 × 1,000.",
+    "1,600 kg/m³, because the body's density is that of water plus 60%."
+   ],
+   "explanation": "At equilibrium, the buoyant force balances the weight: rho_water x V_submerged x g = rho_body x V_total x g, so rho_body = 1,000 × 0.6 = 600 kg/m³. The answer of 400 uses the emerged fraction, which is the part that stays out of the water, not the submerged one. The one of 1,600 adds quantities of different natures, but a body that floats is less dense than water. The one of 1,000 only holds for a body that stays suspended inside the liquid, not for one that floats partly submerged."
+  },
+  "es": {
+   "prompt": "Un cuerpo macizo y homogéneo flota en agua (densidad 1.000 kg/m³) con el 60% de su volumen sumergido. ¿Cuál es la densidad del material del cuerpo?",
+   "options": [
+    "1.000 kg/m³, pues todo cuerpo que flota tiene la misma densidad que el agua.",
+    "400 kg/m³, pues la densidad del cuerpo es proporcional a la parte emergida, de 40%.",
+    "600 kg/m³, pues en el equilibrio el empuje iguala el peso y rho del cuerpo = 0,6 × 1.000.",
+    "1.600 kg/m³, pues la densidad del cuerpo es la del agua sumada al 60%."
+   ],
+   "explanation": "En equilibrio, el empuje equilibra el peso: rho_agua x V_sumergido x g = rho_cuerpo x V_total x g, luego rho_cuerpo = 1.000 × 0,6 = 600 kg/m³. La respuesta de 400 usa la fracción emergida, que es la que queda fuera del agua, y no la sumergida. La de 1.600 suma valores de naturaleza distinta, pero un cuerpo que flota es menos denso que el agua. La de 1.000 solo vale para un cuerpo que queda suspendido en el interior del líquido, y no para el que flota parcialmente sumergido."
+  },
+  "pt_hash": "f0affe02d290971d"
+ },
+ {
+  "id": "ceb61090-afd5-4cbc-a102-4f9e1974d1ce",
+  "prompt": "O nome do Rio das Almas aparece ligado à história de povoamento do:",
+  "options": [
+   "Pantanal goiano",
+   "Sertão nordestino",
+   "Norte/centro de Goiás, região de mineração antiga",
+   "Litoral goiano"
+  ],
+  "correct_index": 2,
+  "explanation": "O Rio das Almas corta o centro-norte goiano, área ligada à antiga mineração e ao povoamento colonial. Pantanal, sertão nordestino e litoral não têm relação com a origem desse nome.",
+  "en": {
+   "prompt": "The name of the Das Almas River is linked to the settlement history of:",
+   "options": [
+    "The Pantanal of Goiás",
+    "The northeastern sertão",
+    "North/central Goiás, an old mining region",
+    "The coast of Goiás"
+   ],
+   "explanation": "The Das Almas crosses north-central Goiás, an area tied to old mining and colonial settlement."
+  },
+  "es": {
+   "prompt": "El nombre del río das Almas aparece vinculado a la historia del poblamiento del:",
+   "options": [
+    "Pantanal de Goiás",
+    "Sertón nordestino",
+    "Norte/centro de Goiás, región de minería antigua",
+    "Litoral de Goiás"
+   ],
+   "explanation": "El das Almas atraviesa el centro-norte de Goiás, zona vinculada a la antigua minería y al poblamiento colonial."
+  },
+  "pt_hash": "acbb3bcfff1bf817"
+ },
+ {
+  "id": "cecbeaf1-d9fb-c128-918f-3552bd48fbcc",
+  "prompt": "Uma célula sofre 3 divisões mitóticas sucessivas. Quantas células-filhas existem ao final?",
+  "options": [
+   "9",
+   "6",
+   "8",
+   "4"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: 2³ = 8. O valor correto é 8. Os demais valores vêm de erros comuns de raciocínio: 6 resulta de quem multiplicou o número de divisões por 2 em vez de elevar 2 à potência; 9 resulta de quem elevou o número de divisões ao quadrado; 4 resulta de quem contou uma divisão a menos. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "A cell undergoes 3 successive mitotic divisions. How many daughter cells exist at the end?",
+   "options": [
+    "9",
+    "6",
+    "8",
+    "4"
+   ],
+   "explanation": "Solution: 2³ = 8. The correct value is 8. The other values come from common reasoning errors: 6 comes from multiplying the number of divisions by 2 instead of raising 2 to the power; 9 comes from squaring the number of divisions; 4 comes from counting one division too few. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "es": {
+   "prompt": "Una célula experimenta 3 divisiones mitóticas sucesivas. ¿Cuántas células hijas existen al final?",
+   "options": [
+    "9",
+    "6",
+    "8",
+    "4"
+   ],
+   "explanation": "Resolución: 2³ = 8. El valor correcto es 8. Los demás valores provienen de errores comunes de razonamiento: 6 resulta de quien multiplicó el número de divisiones por 2 en vez de elevar 2 a la potencia; 9 resulta de quien elevó al cuadrado el número de divisiones; 4 resulta de quien contó una división menos. Comprobar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "pt_hash": "dc8587f2fca07af9"
+ },
+ {
+  "id": "cf1a3e58-6ae4-2cb9-d4b5-3fff76facfb1",
+  "prompt": "A água da chuva em regiões sem poluição apresenta pH em torno de 5,6, ou seja, levemente ácido. Qual é a causa mais adequada desse fato?",
+  "options": [
+   "A água da chuva é pura, e valores de pH abaixo de 7 só ocorrem pela presença de metais pesados.",
+   "O nitrogênio presente no ar forma uma base fraca na água da chuva, que reduz o pH até 5,6.",
+   "O oxigênio atmosférico reage com a água e forma ácido sulfúrico, que torna a chuva naturalmente ácida.",
+   "O CO₂ atmosférico se dissolve na água e forma ácido carbônico, que se ioniza e libera íons H⁺."
+  ],
+  "correct_index": 3,
+  "explanation": "O CO₂ do ar se dissolve na água da chuva: CO₂ + H₂O <=> H₂CO₃, um ácido fraco que se ioniza e libera H⁺, levando o pH a cerca de 5,6 mesmo sem poluição. O oxigênio não forma ácido sulfúrico, pois falta enxofre; este surge de SO₂ e SO₃ de queima de combustíveis, e leva à chuva ácida propriamente dita (pH menor). Uma base reduziria a acidez, e não a aumentaria. A chuva em equilíbrio com o ar nunca é água pura, e metais pesados não são a causa dessa acidez natural.",
+  "en": {
+   "prompt": "Rainwater in unpolluted regions has a pH of around 5.6, that is, slightly acidic. What is the most appropriate cause of this fact?",
+   "options": [
+    "Rainwater is pure, and pH values below 7 occur only due to the presence of heavy metals.",
+    "The nitrogen present in the air forms a weak base in rainwater, which lowers the pH to 5.6.",
+    "Atmospheric oxygen reacts with water and forms sulfuric acid, which makes rain naturally acidic.",
+    "Atmospheric CO₂ dissolves in water and forms carbonic acid, which ionizes and releases H⁺ ions."
+   ],
+   "explanation": "CO₂ from the air dissolves in rainwater: CO₂ + H₂O <=> H₂CO₃, a weak acid that ionizes and releases H⁺, bringing the pH to about 5.6 even without pollution. Oxygen does not form sulfuric acid, since sulfur is lacking; that acid arises from SO₂ and SO₃ from fuel combustion, and leads to acid rain proper (lower pH). A base would reduce acidity, not increase it. Rain in equilibrium with air is never pure water, and heavy metals are not the cause of this natural acidity."
+  },
+  "es": {
+   "prompt": "El agua de lluvia en regiones sin contaminación presenta un pH de alrededor de 5,6, es decir, levemente ácido. ¿Cuál es la causa más adecuada de este hecho?",
+   "options": [
+    "El agua de lluvia es pura, y valores de pH por debajo de 7 solo se dan por la presencia de metales pesados.",
+    "El nitrógeno presente en el aire forma una base débil en el agua de lluvia, que reduce el pH hasta 5,6.",
+    "El oxígeno atmosférico reacciona con el agua y forma ácido sulfúrico, que vuelve la lluvia naturalmente ácida.",
+    "El CO₂ atmosférico se disuelve en el agua y forma ácido carbónico, que se ioniza y libera iones H⁺."
+   ],
+   "explanation": "El CO₂ del aire se disuelve en el agua de lluvia: CO₂ + H₂O <=> H₂CO₃, un ácido débil que se ioniza y libera H⁺, llevando el pH a cerca de 5,6 incluso sin contaminación. El oxígeno no forma ácido sulfúrico, pues falta azufre; este proviene del SO₂ y del SO₃ de la quema de combustibles, y da lugar a la lluvia ácida propiamente dicha (pH menor). Una base reduciría la acidez, no la aumentaría. La lluvia en equilibrio con el aire nunca es agua pura, y los metales pesados no son la causa de esta acidez natural."
+  },
+  "pt_hash": "9497e8bbe15b5785"
+ },
+ {
+  "id": "d1d704a5-0fbf-3a2e-2bbe-97ec2812b568",
+  "prompt": "Em uma população em equilíbrio de Hardy-Weinberg com 1.000 indivíduos, uma doença genética recessiva afeta 4% deles (aa). Quantos indivíduos heterozigotos (Aa) são esperados nessa população?",
+  "options": [
+   "320 indivíduos, pois q = 0,2, p = 0,8 e a frequência de heterozigotos é 2pq = 0,32.",
+   "40 indivíduos, pois a frequência de heterozigotos é a mesma dos afetados, q².",
+   "400 indivíduos, pois a frequência de heterozigotos é 2q, ou seja, o dobro de q.",
+   "640 indivíduos, pois a frequência de heterozigotos é igual à de homozigotos dominantes, p²."
+  ],
+  "correct_index": 0,
+  "explanation": "Se aa = q² = 0,04, então q = 0,2 e p = 1 − 0,2 = 0,8. A frequência esperada de heterozigotos é 2pq = 2 × 0,8 × 0,2 = 0,32, ou 320 indivíduos em 1.000. A alternativa de 400 usa 2q (0,4), que não é a fórmula do equilíbrio. A de 640 corresponde a p² = 0,64, o grupo AA, e não aos heterozigotos. A de 40 corresponde ao grupo aa afetado (q²), e não aos portadores, que são oito vezes mais numerosos.",
+  "en": {
+   "prompt": "In a population in Hardy-Weinberg equilibrium with 1,000 individuals, a recessive genetic disease affects 4% of them (aa). How many heterozygous (Aa) individuals are expected in this population?",
+   "options": [
+    "320 individuals, since q = 0.2, p = 0.8 and the frequency of heterozygotes is 2pq = 0.32.",
+    "40 individuals, since the frequency of heterozygotes is the same as that of the affected, q².",
+    "400 individuals, since the frequency of heterozygotes is 2q, that is, twice q.",
+    "640 individuals, since the frequency of heterozygotes is equal to that of dominant homozygotes, p²."
+   ],
+   "explanation": "If aa = q² = 0.04, then q = 0.2 and p = 1 − 0.2 = 0.8. The expected frequency of heterozygotes is 2pq = 2 × 0.8 × 0.2 = 0.32, or 320 individuals out of 1,000. The option of 400 uses 2q (0.4), which is not the equilibrium formula. The one of 640 corresponds to p² = 0.64, the AA group, and not to the heterozygotes. The one of 40 corresponds to the affected aa group (q²), and not to the carriers, who are eight times more numerous."
+  },
+  "es": {
+   "prompt": "En una población en equilibrio de Hardy-Weinberg con 1.000 individuos, una enfermedad genética recesiva afecta al 4% de ellos (aa). ¿Cuántos individuos heterocigotos (Aa) se esperan en esa población?",
+   "options": [
+    "320 individuos, pues q = 0,2, p = 0,8 y la frecuencia de heterocigotos es 2pq = 0,32.",
+    "40 individuos, pues la frecuencia de heterocigotos es la misma que la de los afectados, q².",
+    "400 individuos, pues la frecuencia de heterocigotos es 2q, es decir, el doble de q.",
+    "640 individuos, pues la frecuencia de heterocigotos es igual a la de homocigotos dominantes, p²."
+   ],
+   "explanation": "Si aa = q² = 0,04, entonces q = 0,2 y p = 1 − 0,2 = 0,8. La frecuencia esperada de heterocigotos es 2pq = 2 × 0,8 × 0,2 = 0,32, o 320 individuos de cada 1.000. La alternativa de 400 usa 2q (0,4), que no es la fórmula del equilibrio. La de 640 corresponde a p² = 0,64, el grupo AA, y no a los heterocigotos. La de 40 corresponde al grupo aa afectado (q²), y no a los portadores, que son ocho veces más numerosos."
+  },
+  "pt_hash": "9c4a323fd1156966"
+ },
+ {
+  "id": "d242b9f4-fef4-7330-76cb-acb782b02583",
+  "prompt": "Na pilha de Daniell, o eletrodo de cobre (E° = +0,34 V para Cu²⁺/Cu) e o de zinco (E° = -0,76 V para Zn²⁺/Zn) formam uma célula galvânica. A diferença de potencial padrão da pilha é",
+  "options": [
+   "2,20 V",
+   "0,42 V",
+   "0,76 V",
+   "1,10 V"
+  ],
+  "correct_index": 3,
+  "explanation": "A ddp é E°(cátodo) − E°(ânodo) = 0,34 − (-0,76) = 1,10 V; o cobre, de maior potencial de redução, é o cátodo. O valor 0,42 V soma os potenciais com sinais, sem inverter o do ânodo. O valor 2,20 V multiplica a ddp por dois, pelo número de elétrons transferidos, mas potencial padrão não depende da quantidade de elétrons. O valor 0,76 V é o potencial do zinco, e não da pilha completa.",
+  "en": {
+   "prompt": "In the Daniell cell, the copper electrode (E° = +0.34 V for Cu²⁺/Cu) and the zinc electrode (E° = -0.76 V for Zn²⁺/Zn) form a galvanic cell. The standard potential difference of the cell is",
+   "options": [
+    "2.20 V",
+    "0.42 V",
+    "0.76 V",
+    "1.10 V"
+   ],
+   "explanation": "The potential difference is E°(cathode) − E°(anode) = 0.34 − (-0.76) = 1.10 V; copper, which has the higher reduction potential, is the cathode. The value 0.42 V adds the potentials with their signs, without reversing that of the anode. The value 2.20 V multiplies the potential difference by two, for the number of electrons transferred, but standard potential does not depend on the number of electrons. The value 0.76 V is the potential of zinc, not of the complete cell."
+  },
+  "es": {
+   "prompt": "En la pila de Daniell, el electrodo de cobre (E° = +0,34 V para Cu²⁺/Cu) y el de zinc (E° = -0,76 V para Zn²⁺/Zn) forman una celda galvánica. La diferencia de potencial estándar de la pila es",
+   "options": [
+    "2,20 V",
+    "0,42 V",
+    "0,76 V",
+    "1,10 V"
+   ],
+   "explanation": "La ddp es E°(cátodo) − E°(ánodo) = 0,34 − (-0,76) = 1,10 V; el cobre, de mayor potencial de reducción, es el cátodo. El valor 0,42 V suma los potenciales con signos, sin invertir el del ánodo. El valor 2,20 V multiplica la ddp por dos, por el número de electrones transferidos, pero el potencial estándar no depende de la cantidad de electrones. El valor 0,76 V es el potencial del zinc, y no el de la pila completa."
+  },
+  "pt_hash": "994505ff31c0a056"
+ },
+ {
+  "id": "d2624ec9-373e-9bbe-dde5-9d29f7a0b30c",
+  "prompt": "Para o equilíbrio 2 SO₂(g) + O₂(g) <=> 2 SO₃(g), as concentrações no equilíbrio, em mol/L, são [SO₂] = 0,2; [O₂] = 0,5 e [SO₃] = 0,4. Qual o valor da constante de equilíbrio Kc?",
+  "options": [
+   "0,125, pois Kc é o inverso da razão entre produto e reagentes.",
+   "4, pois Kc = [SO₃] / ([SO₂] x [O₂]) sem usar os expoentes.",
+   "8, pois Kc = [SO₃]² / ([SO₂]² x [O₂]) = 0,16 / 0,02.",
+   "1,6, pois Kc = [SO₃]² / ([SO₂] x [O₂]), com o expoente só no produto."
+  ],
+  "correct_index": 2,
+  "explanation": "A expressão é Kc = [SO₃]² / ([SO₂]² [O₂]) = 0,4² / (0,2² × 0,5) = 0,16 / 0,02 = 8. A resposta de 0,125 inverte a razão, o que seria o valor para a reação inversa. A de 4 ignora os expoentes, que vêm dos coeficientes estequiométricos. A de 1,6 aplica o expoente 2 apenas ao produto e esquece-o no SO₂, contrariando a lei da ação das massas, que aplica o coeficiente a cada espécie.",
+  "en": {
+   "prompt": "For the equilibrium 2 SO₂(g) + O₂(g) <=> 2 SO₃(g), the equilibrium concentrations, in mol/L, are [SO₂] = 0.2; [O₂] = 0.5 and [SO₃] = 0.4. What is the value of the equilibrium constant Kc?",
+   "options": [
+    "0.125, since Kc is the inverse of the ratio of product to reactants.",
+    "4, since Kc = [SO₃] / ([SO₂] x [O₂]) without using the exponents.",
+    "8, since Kc = [SO₃]² / ([SO₂]² x [O₂]) = 0.16 / 0.02.",
+    "1.6, since Kc = [SO₃]² / ([SO₂] x [O₂]), with the exponent only on the product."
+   ],
+   "explanation": "The expression is Kc = [SO₃]² / ([SO₂]² [O₂]) = 0.4² / (0.2² × 0.5) = 0.16 / 0.02 = 8. The answer of 0.125 inverts the ratio, which would be the value for the reverse reaction. The answer of 4 ignores the exponents, which come from the stoichiometric coefficients. The answer of 1.6 applies the exponent 2 only to the product and forgets it on SO₂, contradicting the law of mass action, which applies the coefficient to each species."
+  },
+  "es": {
+   "prompt": "Para el equilibrio 2 SO₂(g) + O₂(g) <=> 2 SO₃(g), las concentraciones en el equilibrio, en mol/L, son [SO₂] = 0,2; [O₂] = 0,5 y [SO₃] = 0,4. ¿Cuál es el valor de la constante de equilibrio Kc?",
+   "options": [
+    "0,125, pues Kc es el inverso de la razón entre producto y reactivos.",
+    "4, pues Kc = [SO₃] / ([SO₂] x [O₂]) sin usar los exponentes.",
+    "8, pues Kc = [SO₃]² / ([SO₂]² x [O₂]) = 0,16 / 0,02.",
+    "1,6, pues Kc = [SO₃]² / ([SO₂] x [O₂]), con el exponente solo en el producto."
+   ],
+   "explanation": "La expresión es Kc = [SO₃]² / ([SO₂]² [O₂]) = 0,4² / (0,2² × 0,5) = 0,16 / 0,02 = 8. La respuesta de 0,125 invierte la razón, lo que sería el valor para la reacción inversa. La de 4 ignora los exponentes, que provienen de los coeficientes estequiométricos. La de 1,6 aplica el exponente 2 solo al producto y lo olvida en el SO₂, contrariando la ley de acción de masas, que aplica el coeficiente a cada especie."
+  },
+  "pt_hash": "febf657240fa3cca"
+ },
+ {
+  "id": "d38a8508-1901-4496-f57a-d73e0318d7a1",
+  "prompt": "O polietileno, usado em sacolas e embalagens, é obtido pela reação de muitas moléculas de eteno (CH₂=CH₂). Já o náilon é formado pela reação entre uma diamina e um diácido, com liberação de água. Qual classificação é adequada?",
+  "options": [
+   "Ambos são polímeros de adição, pois todo polímero se forma pela soma de monômeros.",
+   "Ambos são polímeros de condensação, pois todo polímero libera moléculas de água.",
+   "Polietileno é polímero de adição, e o náilon é polímero de condensação.",
+   "Polietileno é polímero de condensação, e o náilon é polímero de adição."
+  ],
+  "correct_index": 2,
+  "explanation": "Nos polímeros de adição, os monômeros com ligação dupla se somam sem perder átomos; é o caso do polietileno, formado a partir do eteno. Nos de condensação, a ligação entre monômeros ocorre com liberação de uma molécula pequena, como a água, o que ocorre na formação do náilon. A inversão dessa classificação é incorreta. Também não é verdade que todo polímero seja de adição ou que todo polímero libere água: os dois mecanismos existem.",
+  "en": {
+   "prompt": "Polyethylene, used in bags and packaging, is obtained by the reaction of many molecules of ethene (CH₂=CH₂). Nylon, on the other hand, is formed by the reaction between a diamine and a diacid, with release of water. Which classification is appropriate?",
+   "options": [
+    "Both are addition polymers, since every polymer is formed by the sum of monomers.",
+    "Both are condensation polymers, since every polymer releases water molecules.",
+    "Polyethylene is an addition polymer, and nylon is a condensation polymer.",
+    "Polyethylene is a condensation polymer, and nylon is an addition polymer."
+   ],
+   "explanation": "In addition polymers, monomers with a double bond add together without losing atoms; this is the case of polyethylene, formed from ethene. In condensation polymers, the bond between monomers occurs with the release of a small molecule, such as water, which occurs in the formation of nylon. Reversing this classification is incorrect. It is also not true that every polymer is an addition polymer or that every polymer releases water: both mechanisms exist."
+  },
+  "es": {
+   "prompt": "El polietileno, usado en bolsas y envases, se obtiene por la reacción de muchas moléculas de eteno (CH₂=CH₂). En cambio, el nailon se forma por la reacción entre una diamina y un diácido, con liberación de agua. ¿Qué clasificación es adecuada?",
+   "options": [
+    "Ambos son polímeros de adición, pues todo polímero se forma por la suma de monómeros.",
+    "Ambos son polímeros de condensación, pues todo polímero libera moléculas de agua.",
+    "El polietileno es un polímero de adición, y el nailon es un polímero de condensación.",
+    "El polietileno es un polímero de condensación, y el nailon es un polímero de adición."
+   ],
+   "explanation": "En los polímeros de adición, los monómeros con doble enlace se suman sin perder átomos; es el caso del polietileno, formado a partir del eteno. En los de condensación, el enlace entre monómeros se forma con liberación de una molécula pequeña, como el agua, lo que ocurre en la formación del nailon. La inversión de esta clasificación es incorrecta. Tampoco es cierto que todo polímero sea de adición ni que todo polímero libere agua: existen los dos mecanismos."
+  },
+  "pt_hash": "f5cc8edc6a1ad393"
+ },
+ {
+  "id": "d4e76c7d-dee1-9c24-6042-d391907ef937",
+  "prompt": "Uma amostra radioativa tem 6.400 g de um isótopo cuja meia-vida é de 5 dias. Quantos gramas restam após 15 dias?",
+  "options": [
+   "400 g",
+   "800 g",
+   "3.200 g",
+   "2.133,33 g"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: 15 dias = 3 meias-vidas; 6.400/2³ = 800,00 g. O valor correto é 800 g. Os demais valores vêm de erros comuns de raciocínio: 2.133,33 g resulta de quem dividiu a massa pelo número de meias-vidas em vez de dividir por 2 a cada uma; 3.200 g resulta de quem considerou apenas uma meia-vida; 400 g resulta de quem contou uma meia-vida a mais. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "A radioactive sample contains 6,400 g of an isotope whose half-life is 5 days. How many grams remain after 15 days?",
+   "options": [
+    "400 g",
+    "800 g",
+    "3,200 g",
+    "2,133.33 g"
+   ],
+   "explanation": "Solution: 15 days = 3 half-lives; 6,400/2³ = 800.00 g. The correct value is 800 g. The other values come from common reasoning errors: 2,133.33 g comes from dividing the mass by the number of half-lives instead of dividing by 2 for each one; 3,200 g comes from counting only one half-life; 400 g comes from counting one half-life too many. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "es": {
+   "prompt": "Una muestra radiactiva tiene 6.400 g de un isótopo cuya semivida es de 5 días. ¿Cuántos gramos quedan después de 15 días?",
+   "options": [
+    "400 g",
+    "800 g",
+    "3.200 g",
+    "2.133,33 g"
+   ],
+   "explanation": "Resolución: 15 días = 3 semividas; 6.400/2³ = 800,00 g. El valor correcto es 800 g. Los demás valores provienen de errores comunes de razonamiento: 2.133,33 g resulta de quien dividió la masa entre el número de semividas en lugar de dividir entre 2 en cada una; 3.200 g resulta de quien consideró solo una semivida; 400 g resulta de quien contó una semivida de más. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+  },
+  "pt_hash": "1a6cd07b5115508d"
+ },
+ {
+  "id": "d5192d65-5d5b-499d-a33b-fbb75bea809f",
+  "prompt": "A Lei da Gravitação Universal, formulada por Newton, afirma que a força gravitacional entre dois corpos é:",
+  "options": [
+   "Constante, independentemente da distância",
+   "Diretamente proporcional ao produto das massas e inversamente proporcional ao quadrado da distância entre eles",
+   "Diretamente proporcional à distância entre os corpos",
+   "Independente da massa dos corpos envolvidos"
+  ],
+  "correct_index": 1,
+  "explanation": "A lei de Newton estabelece F = G·m₁·m₂/d²: a força é diretamente proporcional ao produto das massas e inversamente proporcional ao quadrado da distância. Por isso ela não é constante com a distância, não é proporcional à distância (diminui quando a distância aumenta) e depende, sim, das massas dos corpos.",
+  "en": {
+   "prompt": "Newton's Law of Universal Gravitation states that the gravitational force between two bodies is:",
+   "options": [
+    "Constant, regardless of distance",
+    "Directly proportional to the product of their masses and inversely proportional to the square of the distance between them",
+    "Directly proportional to the distance between the bodies",
+    "Independent of the masses of the bodies involved"
+   ],
+   "explanation": "Newton's law establishes F = G·m₁·m₂/d²: the force is directly proportional to the product of the masses and inversely proportional to the square of the distance. Therefore it is not constant with distance, it is not proportional to distance (it decreases as the distance increases) and it does depend on the masses of the bodies."
+  },
+  "es": {
+   "prompt": "La Ley de Gravitación Universal, formulada por Newton, afirma que la fuerza gravitatoria entre dos cuerpos es:",
+   "options": [
+    "Constante, independientemente de la distancia",
+    "Directamente proporcional al producto de las masas e inversamente proporcional al cuadrado de la distancia entre ellos",
+    "Directamente proporcional a la distancia entre los cuerpos",
+    "Independiente de la masa de los cuerpos involucrados"
+   ],
+   "explanation": "La ley de Newton establece F = G·m₁·m₂/d²: la fuerza es directamente proporcional al producto de las masas e inversamente proporcional al cuadrado de la distancia. Por eso no es constante con la distancia, no es proporcional a la distancia (disminuye cuando la distancia aumenta) y sí depende de las masas de los cuerpos."
+  },
+  "pt_hash": "d560330ab4a9b586"
+ },
+ {
+  "id": "d6b09e90-3cd9-a174-d04a-41efe97e2400",
+  "prompt": "Um capital de R$ 5.500,00 rendeu um montante de R$ 18.562,50 em 3 meses, a juros compostos. Qual foi a taxa mensal, em %?",
+  "options": [
+   "237,50%",
+   "23,46%",
+   "79,17%",
+   "50,00%"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: (1+i)³ = 18.562,50/5.500,00 = 3,3750; i = 50%. O valor correto é 50,00%. Os demais valores vêm de erros comuns de raciocínio: 79,17% resulta de quem dividiu o ganho total por 3, como em juros simples; 237,50% resulta de quem informou a taxa acumulada no período em vez da mensal; 23,46% resulta de quem tomou o montante como base de cálculo e dividiu por 3. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "A principal of R$ 5,500.00 grew to R$ 18,562.50 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+   "options": [
+    "237.50%",
+    "23.46%",
+    "79.17%",
+    "50.00%"
+   ],
+   "explanation": "Solution: (1+i)³ = 18,562.50/5,500.00 = 3.3750; i = 50%. The correct value is 50.00%. The other values result from common reasoning errors: 79.17% comes from someone who divided the total gain by 3, as with simple interest; 237.50% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 23.46% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+  },
+  "es": {
+   "prompt": "Un capital de R$ 5.500,00 alcanzó un monto de R$ 18.562,50 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+   "options": [
+    "237,50%",
+    "23,46%",
+    "79,17%",
+    "50,00%"
+   ],
+   "explanation": "Resolución: (1+i)³ = 18.562,50/5.500,00 = 3,3750; i = 50%. El valor correcto es 50,00%. Los demás valores provienen de errores comunes de razonamiento: 79,17% resulta de quien dividió la ganancia total por 3, como en interés simple; 237,50% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 23,46% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+  },
+  "pt_hash": "0d47ab466d1edf68"
+ },
+ {
+  "id": "d76871d9-9bfe-cb00-1848-4f839166feae",
+  "prompt": "Em um mapa na escala 1:250.000, duas cidades distam 6 cm. Qual é a distância real entre elas, em km?",
+  "options": [
+   "150 km",
+   "2,50 km",
+   "0,15 km",
+   "15 km"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Distância real = 6 cm × 250.000 = 1.500.000 cm = 15 km (1 km = 100.000 cm). O valor correto é 15 km. Os demais valores vêm de erros comuns de raciocínio: 2,50 km resulta de quem converteu apenas a escala em km, sem multiplicar pela medida; 0,15 km resulta de quem dividiu por 10.000.000, tratando 1 km como 10⁷ cm; 150 km resulta de quem dividiu por 10.000, tratando 1 km como 10.000 cm. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "On a map at a scale of 1:250,000, two cities are 6 cm apart. What is the real distance between them, in km?",
+   "options": [
+    "150 km",
+    "2.50 km",
+    "0.15 km",
+    "15 km"
+   ],
+   "explanation": "Solution: Real distance = 6 cm × 250,000 = 1,500,000 cm = 15 km (1 km = 100,000 cm). The correct value is 15 km. The other values come from common reasoning errors: 2.50 km comes from converting only the scale to km, without multiplying by the measurement; 0.15 km comes from dividing by 10,000,000, treating 1 km as 10⁷ cm; 150 km comes from dividing by 10,000, treating 1 km as 10,000 cm. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "es": {
+   "prompt": "En un mapa a escala 1:250.000, dos ciudades distan 6 cm. ¿Cuál es la distancia real entre ellas, en km?",
+   "options": [
+    "150 km",
+    "2,50 km",
+    "0,15 km",
+    "15 km"
+   ],
+   "explanation": "Resolución: Distancia real = 6 cm × 250.000 = 1.500.000 cm = 15 km (1 km = 100.000 cm). El valor correcto es 15 km. Los demás valores provienen de errores comunes de razonamiento: 2,50 km resulta de quien convirtió solo la escala a km, sin multiplicar por la medida; 0,15 km resulta de quien dividió por 10.000.000, tomando 1 km como 10⁷ cm; 150 km resulta de quien dividió por 10.000, tomando 1 km como 10.000 cm. Comprobar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "pt_hash": "6e2804b35ca445bd"
+ },
+ {
+  "id": "d806c354-aad7-3880-1bb9-0f8a43baa358",
+  "prompt": "Uma nave se move com velocidade 0,6c em relação à Terra. Um relógio a bordo mede um intervalo de tempo próprio de 4 anos. Considerando o fator de Lorentz gama = 1,25 para essa velocidade, quanto tempo esse intervalo dura para observadores na Terra?",
+  "options": [
+   "3,2 anos, pois o tempo na Terra é contraído: delta t = delta t₀ / gama = 4 / 1,25.",
+   "6,25 anos, pois o fator de Lorentz deve ser aplicado duas vezes: 4 × 1,25 × 1,25.",
+   "5 anos, pois o tempo medido na Terra é dilatado: delta t = gama x delta t₀ = 1,25 × 4.",
+   "4 anos, pois o tempo é absoluto e independe da velocidade do referencial."
+  ],
+  "correct_index": 2,
+  "explanation": "Na relatividade restrita, o intervalo medido por quem vê o relógio em movimento é dilatado em relação ao tempo próprio: delta t = gama x delta t₀ = 1,25 × 4 = 5 anos. Dividir por gama (3,2 anos) inverte a relação, como se a Terra medisse o tempo próprio. Considerar o tempo absoluto (4 anos) é a visão newtoniana, que a relatividade descarta. E aplicar o fator duas vezes (6,25 anos) não tem fundamento: o fator multiplica o tempo próprio uma única vez.",
+  "en": {
+   "prompt": "A spaceship moves at speed 0.6c relative to Earth. A clock on board measures a proper time interval of 4 years. Considering the Lorentz factor gamma = 1.25 for this speed, how long does this interval last for observers on Earth?",
+   "options": [
+    "3.2 years, since time on Earth is contracted: delta t = delta t₀ / gamma = 4 / 1.25.",
+    "6.25 years, since the Lorentz factor must be applied twice: 4 × 1.25 × 1.25.",
+    "5 years, since the time measured on Earth is dilated: delta t = gamma x delta t₀ = 1.25 × 4.",
+    "4 years, since time is absolute and independent of the speed of the reference frame."
+   ],
+   "explanation": "In special relativity, the interval measured by someone who sees the clock in motion is dilated relative to the proper time: delta t = gamma x delta t₀ = 1.25 × 4 = 5 years. Dividing by gamma (3.2 years) inverts the relation, as if Earth measured the proper time. Treating time as absolute (4 years) is the Newtonian view, which relativity discards. And applying the factor twice (6.25 years) has no basis: the factor multiplies the proper time only once."
+  },
+  "es": {
+   "prompt": "Una nave se mueve con velocidad 0,6c respecto de la Tierra. Un reloj a bordo mide un intervalo de tiempo propio de 4 años. Considerando el factor de Lorentz gama = 1,25 para esa velocidad, ¿cuánto dura ese intervalo para observadores en la Tierra?",
+   "options": [
+    "3,2 años, pues el tiempo en la Tierra está contraído: delta t = delta t₀ / gama = 4 / 1,25.",
+    "6,25 años, pues el factor de Lorentz debe aplicarse dos veces: 4 × 1,25 × 1,25.",
+    "5 años, pues el tiempo medido en la Tierra está dilatado: delta t = gama x delta t₀ = 1,25 × 4.",
+    "4 años, pues el tiempo es absoluto e independiente de la velocidad del sistema de referencia."
+   ],
+   "explanation": "En la relatividad especial, el intervalo medido por quien ve el reloj en movimiento está dilatado respecto del tiempo propio: delta t = gama x delta t₀ = 1,25 × 4 = 5 años. Dividir entre gama (3,2 años) invierte la relación, como si la Tierra midiera el tiempo propio. Considerar el tiempo absoluto (4 años) es la visión newtoniana, que la relatividad descarta. Y aplicar el factor dos veces (6,25 años) no tiene fundamento: el factor multiplica el tiempo propio una sola vez."
+  },
+  "pt_hash": "11124af4441fbabf"
+ },
+ {
+  "id": "d8367a63-bb5d-0da9-6ec1-f11ed7ccf4fb",
+  "prompt": "Na produção de margarina, óleos vegetais líquidos reagem com hidrogênio na presença de níquel. Considere um triglicerídeo com três ligações duplas C=C nas cadeias, além das três carbonilas de éster. O número de mols de H₂ necessários para saturar 1 mol dele, sem alterar os grupos éster, é",
+  "options": [
+   "9 mol, um para cada carbono com hibridização sp2",
+   "6 mol, incluindo as três carbonilas do éster",
+   "1 mol, um por molécula de triglicerídeo",
+   "3 mol, um para cada ligação dupla C=C"
+  ],
+  "correct_index": 3,
+  "explanation": "Cada ligação dupla C=C adiciona uma molécula de H₂ na hidrogenação catalítica, e a carbonila do éster não é reduzida nessas condições; com três duplas, são necessários 3 mol. Somar as carbonilas daria 6, e o enunciado diz que os ésteres não se alteram. Um mol de H₂ por molécula ignora que há três duplas. Nove mol correspondem a contar cada carbono sp2, mas cada H₂ satura uma dupla, que envolve dois carbonos.",
+  "en": {
+   "prompt": "In margarine production, liquid vegetable oils react with hydrogen in the presence of nickel. Consider a triglyceride with three C=C double bonds in the chains, in addition to the three ester carbonyls. The number of moles of H₂ needed to saturate 1 mol of it, without altering the ester groups, is",
+   "options": [
+    "9 mol, one for each sp2-hybridized carbon",
+    "6 mol, including the three ester carbonyls",
+    "1 mol, one per triglyceride molecule",
+    "3 mol, one for each C=C double bond"
+   ],
+   "explanation": "Each C=C double bond adds one molecule of H₂ in catalytic hydrogenation, and the ester carbonyl is not reduced under these conditions; with three double bonds, 3 mol are needed. Adding the carbonyls would give 6, and the problem states that the esters are not altered. One mole of H₂ per molecule ignores that there are three double bonds. Nine moles correspond to counting each sp2 carbon, but each H₂ saturates one double bond, which involves two carbons."
+  },
+  "es": {
+   "prompt": "En la producción de margarina, aceites vegetales líquidos reaccionan con hidrógeno en presencia de níquel. Considere un triglicérido con tres dobles enlaces C=C en las cadenas, además de los tres carbonilos de éster. El número de moles de H₂ necesarios para saturar 1 mol de él, sin alterar los grupos éster, es",
+   "options": [
+    "9 mol, uno por cada carbono con hibridación sp2",
+    "6 mol, incluidos los tres carbonilos del éster",
+    "1 mol, uno por molécula de triglicérido",
+    "3 mol, uno por cada doble enlace C=C"
+   ],
+   "explanation": "Cada doble enlace C=C adiciona una molécula de H₂ en la hidrogenación catalítica, y el carbonilo del éster no se reduce en estas condiciones; con tres dobles enlaces, se necesitan 3 mol. Sumar los carbonilos daría 6, y el enunciado dice que los ésteres no se alteran. Un mol de H₂ por molécula ignora que hay tres dobles enlaces. Nueve moles corresponden a contar cada carbono sp2, pero cada H₂ satura un doble enlace, que involucra dos carbonos."
+  },
+  "pt_hash": "8a6f0e013e198836"
+ },
+ {
+  "id": "da9586f9-1249-4d45-42b5-10f893982e53",
+  "prompt": "Um fármaco hipotético tem três carbonos quirais (assimétricos), todos com ligantes diferentes entre si, e nenhum plano de simetria interno. O número de estereoisômeros opticamente ativos desse composto é",
+  "options": [
+   "6",
+   "9",
+   "8",
+   "4"
+  ],
+  "correct_index": 2,
+  "explanation": "Para n carbonos quirais diferentes, o número de isômeros ópticos é 2ⁿ; com n = 3 resultam 8, sendo 4 pares de enantiômeros. O valor 6 vem de multiplicar 2 por 3 em vez de elevar. O valor 9 troca a base pelo expoente e calcula 3². O valor 4 é o número de pares de enantiômeros (ou de misturas racêmicas possíveis), e não o total de isômeros ativos.",
+  "en": {
+   "prompt": "A hypothetical drug has three chiral (asymmetric) carbons, all with substituents different from one another, and no internal plane of symmetry. The number of optically active stereoisomers of this compound is",
+   "options": [
+    "6",
+    "9",
+    "8",
+    "4"
+   ],
+   "explanation": "For n different chiral carbons, the number of optical isomers is 2ⁿ; with n = 3 the result is 8, which make up 4 pairs of enantiomers. The value 6 comes from multiplying 2 by 3 instead of raising it to a power. The value 9 swaps the base and the exponent and calculates 3². The value 4 is the number of pairs of enantiomers (or of possible racemic mixtures), not the total of active isomers."
+  },
+  "es": {
+   "prompt": "Un fármaco hipotético tiene tres carbonos quirales (asimétricos), todos con ligandos diferentes entre sí, y ningún plano de simetría interno. El número de estereoisómeros ópticamente activos de este compuesto es",
+   "options": [
+    "6",
+    "9",
+    "8",
+    "4"
+   ],
+   "explanation": "Para n carbonos quirales diferentes, el número de isómeros ópticos es 2ⁿ; con n = 3 resultan 8, que son 4 pares de enantiómeros. El valor 6 proviene de multiplicar 2 por 3 en lugar de elevar. El valor 9 intercambia la base por el exponente y calcula 3². El valor 4 es el número de pares de enantiómeros (o de mezclas racémicas posibles), y no el total de isómeros activos."
+  },
+  "pt_hash": "48d3ff84a7cedcbb"
+ },
+ {
+  "id": "dbda181e-e3af-7969-b153-18c7cd93d075",
+  "prompt": "Uma cultura de bactérias tem 500 indivíduos e seu número multiplica por 2 a cada hora. Quantos indivíduos haverá após 6 horas?",
+  "options": [
+   "6.000 indivíduos",
+   "32.000 indivíduos",
+   "31.500 indivíduos",
+   "16.000 indivíduos"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: P·kⁿ = 500·2⁶ = 32000. O valor correto é 32.000 indivíduos. Os demais valores vêm de erros comuns de raciocínio: 6.000 indivíduos resulta de quem multiplicou por k·n em vez de elevar k a n; 31.500 indivíduos resulta de quem subtraiu 1 do fator, calculando apenas o acréscimo; 16.000 indivíduos resulta de quem elevou k a n − 1 (contou um período a menos). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "A bacterial culture has 500 individuals and its population is multiplied by 2 every hour. How many individuals will there be after 6 hours?",
+   "options": [
+    "6,000 individuals",
+    "32,000 individuals",
+    "31,500 individuals",
+    "16,000 individuals"
+   ],
+   "explanation": "Solution: P·kⁿ = 500·2⁶ = 32000. The correct value is 32,000 individuals. The other values arise from common reasoning errors: 6,000 individuals results from someone who multiplied by k·n instead of raising k to the power n; 31,500 individuals results from someone who subtracted 1 from the factor, calculating only the increase; 16,000 individuals results from someone who raised k to the power n − 1 (counted one fewer period). Checking which concept applies to the question before calculating helps avoid these errors."
+  },
+  "es": {
+   "prompt": "Un cultivo de bacterias tiene 500 individuos y su población se multiplica por 2 cada hora. ¿Cuántos individuos habrá después de 6 horas?",
+   "options": [
+    "6.000 individuos",
+    "32.000 individuos",
+    "31.500 individuos",
+    "16.000 individuos"
+   ],
+   "explanation": "Resolución: P·kⁿ = 500·2⁶ = 32000. El valor correcto es 32.000 individuos. Los demás valores proceden de errores comunes de razonamiento: 6.000 individuos resulta de quien multiplicó por k·n en lugar de elevar k a n; 31.500 individuos resulta de quien restó 1 al factor, calculando únicamente el incremento; 16.000 individuos resulta de quien elevó k a n − 1 (contó un período menos). Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+  },
+  "pt_hash": "c4e24465d9fba59c"
+ },
+ {
+  "id": "dc0ef75e-321f-225b-b3ab-11e08f2d46a6",
+  "prompt": "O óxido de cálcio (cal virgem, CaO) é adicionado à água em obras e reage formando Ca(OH)₂. Esse comportamento permite classificar o CaO como:",
+  "options": [
+   "óxido básico, pois reage com água formando uma base.",
+   "óxido ácido, pois reage com água formando um ácido.",
+   "óxido neutro, pois não reage com água nem com ácidos ou bases.",
+   "peróxido, pois possui oxigênio em um estado de oxidação -1."
+  ],
+  "correct_index": 0,
+  "explanation": "Óxidos de metais alcalinos e alcalino-terrosos, como o CaO, reagem com água formando bases (CaO + H₂O -> Ca(OH)₂) e com ácidos formando sais: são óxidos básicos. Óxidos ácidos, em geral de ametais como SO₃ e CO₂, formam ácidos ao reagir com água. Óxidos neutros, como CO, não reagem com água. Peróxidos contêm o grupo O₂ com oxigênio de Nox -1, o que não é o caso no CaO, em que o oxigênio tem Nox -2.",
+  "en": {
+   "prompt": "Calcium oxide (quicklime, CaO) is added to water at construction sites and reacts forming Ca(OH)₂. This behavior makes it possible to classify CaO as:",
+   "options": [
+    "a basic oxide, since it reacts with water forming a base.",
+    "an acidic oxide, since it reacts with water forming an acid.",
+    "a neutral oxide, since it does not react with water or with acids or bases.",
+    "a peroxide, since it has oxygen in an oxidation state of -1."
+   ],
+   "explanation": "Oxides of alkali and alkaline earth metals, like CaO, react with water forming bases (CaO + H₂O -> Ca(OH)₂) and with acids forming salts: they are basic oxides. Acidic oxides, generally of nonmetals such as SO₃ and CO₂, form acids when reacting with water. Neutral oxides, like CO, do not react with water. Peroxides contain the O₂ group with oxygen at oxidation number -1, which is not the case in CaO, in which oxygen has oxidation number -2."
+  },
+  "es": {
+   "prompt": "El óxido de calcio (cal viva, CaO) se añade al agua en las obras y reacciona formando Ca(OH)₂. Este comportamiento permite clasificar el CaO como:",
+   "options": [
+    "óxido básico, pues reacciona con agua formando una base.",
+    "óxido ácido, pues reacciona con agua formando un ácido.",
+    "óxido neutro, pues no reacciona con agua ni con ácidos o bases.",
+    "peróxido, pues posee oxígeno en un estado de oxidación -1."
+   ],
+   "explanation": "Los óxidos de metales alcalinos y alcalinotérreos, como el CaO, reaccionan con agua formando bases (CaO + H₂O -> Ca(OH)₂) y con ácidos formando sales: son óxidos básicos. Los óxidos ácidos, en general de no metales como SO₃ y CO₂, forman ácidos al reaccionar con agua. Los óxidos neutros, como el CO, no reaccionan con agua. Los peróxidos contienen el grupo O₂ con oxígeno de Nox -1, lo que no es el caso del CaO, en el que el oxígeno tiene Nox -2."
+  },
+  "pt_hash": "55c4343b835e655b"
+ },
+ {
+  "id": "dc6e1527-be72-ab5c-aeba-4e2bba43175d",
+  "prompt": "Uma cultura de bactérias tem 100 indivíduos e seu número multiplica por 2 a cada hora. Quantos indivíduos haverá após 5 horas?",
+  "options": [
+   "3.100 indivíduos",
+   "1.000 indivíduos",
+   "1.600 indivíduos",
+   "3.200 indivíduos"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: P·kⁿ = 100·2⁵ = 3200. O valor correto é 3.200 indivíduos. Os demais valores vêm de erros comuns de raciocínio: 1.000 indivíduos resulta de quem multiplicou por k·n em vez de elevar k a n; 3.100 indivíduos resulta de quem subtraiu 1 do fator, calculando apenas o acréscimo; 1.600 indivíduos resulta de quem elevou k a n − 1 (contou um período a menos). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "A bacterial culture has 100 individuals and its population is multiplied by 2 every hour. How many individuals will there be after 5 hours?",
+   "options": [
+    "3,100 individuals",
+    "1,000 individuals",
+    "1,600 individuals",
+    "3,200 individuals"
+   ],
+   "explanation": "Solution: P·kⁿ = 100·2⁵ = 3200. The correct value is 3,200 individuals. The other values arise from common reasoning errors: 1,000 individuals results from someone who multiplied by k·n instead of raising k to the power n; 3,100 individuals results from someone who subtracted 1 from the factor, calculating only the increase; 1,600 individuals results from someone who raised k to the power n − 1 (counted one fewer period). Checking which concept applies to the question before calculating helps avoid these errors."
+  },
+  "es": {
+   "prompt": "Un cultivo de bacterias tiene 100 individuos y su población se multiplica por 2 cada hora. ¿Cuántos individuos habrá después de 5 horas?",
+   "options": [
+    "3.100 individuos",
+    "1.000 individuos",
+    "1.600 individuos",
+    "3.200 individuos"
+   ],
+   "explanation": "Resolución: P·kⁿ = 100·2⁵ = 3200. El valor correcto es 3.200 individuos. Los demás valores proceden de errores comunes de razonamiento: 1.000 individuos resulta de quien multiplicó por k·n en lugar de elevar k a n; 3.100 individuos resulta de quien restó 1 al factor, calculando únicamente el incremento; 1.600 individuos resulta de quien elevó k a n − 1 (contó un período menos). Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+  },
+  "pt_hash": "b58f1401870668b3"
+ },
+ {
+  "id": "dce38aa1-4a4b-41c9-a165-0f76fadabacf",
+  "prompt": "Em 2021, qual organização passou a reconhecer o Oceano Austral como o quinto oceano do mundo?",
+  "options": [
+   "UNESCO",
+   "ONU",
+   "NASA",
+   "National Geographic"
+  ],
+  "correct_index": 3,
+  "explanation": "Em 2021 a National Geographic Society passou a reconhecer as águas ao redor da Antártida como um oceano distinto, o Austral, delimitado pela Corrente Circumpolar Antártica. UNESCO, ONU e NASA não adotaram essa mudança.",
+  "en": {
+   "prompt": "In 2021, which organization officially began recognizing the Southern Ocean as the world's fifth ocean?",
+   "options": [
+    "UNESCO",
+    "UN",
+    "NASA",
+    "National Geographic"
+   ],
+   "explanation": "The cold waters around Antarctica were recognized as a distinct ocean region."
+  },
+  "es": {
+   "prompt": "En 2021, ¿qué organización pasó a reconocer oficialmente el océano Austral como el quinto océano del mundo?",
+   "options": [
+    "UNESCO",
+    "ONU",
+    "NASA",
+    "National Geographic"
+   ],
+   "explanation": "Las aguas frías alrededor de la Antártida fueron reconocidas como una región oceánica distinta."
+  },
+  "pt_hash": "075e360b5a63acdc"
+ },
+ {
+  "id": "e33b3c50-d431-9a80-6739-20bd422ad979",
+  "prompt": "Em um auditório, a primeira fileira tem 10 poltronas e cada fileira seguinte tem 2 poltronas a mais que a anterior. Quantas poltronas há no total em 8 fileiras?",
+  "options": [
+   "272",
+   "112",
+   "192",
+   "136"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: a₈ = 24; S = n·(a₁ + aₙ)/2 = 8·(10 + 24)/2 = 136. O valor correto é 136. Os demais valores vêm de erros comuns de raciocínio: 192 resulta de quem multiplicou o número de fileiras pelo tamanho da última, como se todas fossem iguais a ela; 272 resulta de quem esqueceu de dividir por 2 na fórmula da soma; 112 resulta de quem esqueceu de contar a última fileira. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "In an auditorium, the first row has 10 seats and each following row has 2 more seats than the preceding one. How many seats are there in total across 8 rows?",
+   "options": [
+    "272",
+    "112",
+    "192",
+    "136"
+   ],
+   "explanation": "Solution: a₈ = 24; S = n·(a₁ + aₙ)/2 = 8·(10 + 24)/2 = 136. The correct value is 136. The other values result from common reasoning errors: 192 comes from someone who multiplied the number of rows by the size of the last row, as if all rows had that size; 272 comes from someone who forgot to divide by 2 in the sum formula; 112 comes from someone who forgot to count the last row. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+  },
+  "es": {
+   "prompt": "En un auditorio, la primera fila tiene 10 butacas y cada fila siguiente tiene 2 butacas más que la anterior. ¿Cuántas butacas hay en total en 8 filas?",
+   "options": [
+    "272",
+    "112",
+    "192",
+    "136"
+   ],
+   "explanation": "Resolución: a₈ = 24; S = n·(a₁ + aₙ)/2 = 8·(10 + 24)/2 = 136. El valor correcto es 136. Los demás valores provienen de errores comunes de razonamiento: 192 resulta de quien multiplicó la cantidad de filas por el tamaño de la última, como si todas fueran iguales a ella; 272 resulta de quien olvidó dividir entre 2 en la fórmula de la suma; 112 resulta de quien olvidó contar la última fila. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+  },
+  "pt_hash": "9429cf92e1298f16"
+ },
+ {
+  "id": "e63d7169-aa20-f16a-da33-e930cab66d22",
+  "prompt": "Na reação A + B → produtos, medidas iniciais deram: Exp. 1: [A] = 0,10 mol/L e [B] = 0,20 mol/L, v = 3,0 mol/(L·s); Exp. 2: [A] = 0,20 e [B] = 0,20, v = 3,0; Exp. 3: [A] = 0,10 e [B] = 0,60, v = 9,0. Qual será a velocidade, em mol/(L·s), quando [A] = 0,40 mol/L e [B] = 0,60 mol/L?",
+  "options": [
+   "9 mol/(L·s)",
+   "36 mol/(L·s)",
+   "12 mol/(L·s)",
+   "3 mol/(L·s)"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: Exp. 1→2 ([A]×2): v ×1 → ordem 0 em A. Exp. 1→3 ([B]×3): v ×3 → ordem 1 em B. Então v = 3,0·4⁰·3¹ = 9,0 mol/(L·s). O valor correto é 9 mol/(L·s). Os demais valores vêm de erros comuns de raciocínio: 12 mol/(L·s) resulta de quem trocou as ordens de reação de A e B; 36 mol/(L·s) resulta de quem supôs ordem 1 para ambos os reagentes (velocidade proporcional a cada concentração); 3 mol/(L·s) resulta de quem ignorou a influência de [B] na velocidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "For the reaction A + B → products, initial measurements gave: Exp. 1: [A] = 0.10 mol/L and [B] = 0.20 mol/L, v = 3.0 mol/(L·s); Exp. 2: [A] = 0.20 and [B] = 0.20, v = 3.0; Exp. 3: [A] = 0.10 and [B] = 0.60, v = 9.0. What will the rate be, in mol/(L·s), when [A] = 0.40 mol/L and [B] = 0.60 mol/L?",
+   "options": [
+    "9 mol/(L·s)",
+    "36 mol/(L·s)",
+    "12 mol/(L·s)",
+    "3 mol/(L·s)"
+   ],
+   "explanation": "Solution: Exp. 1→2 ([A]×2): v ×1 → order 0 in A. Exp. 1→3 ([B]×3): v ×3 → order 1 in B. Then v = 3.0·4⁰·3¹ = 9.0 mol/(L·s). The correct value is 9 mol/(L·s). The other values come from common reasoning errors: 12 mol/(L·s) comes from swapping the reaction orders of A and B; 36 mol/(L·s) comes from assuming order 1 for both reactants (rate proportional to each concentration); 3 mol/(L·s) comes from ignoring the influence of [B] on the rate. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "es": {
+   "prompt": "En la reacción A + B → productos, las mediciones iniciales dieron: Exp. 1: [A] = 0,10 mol/L y [B] = 0,20 mol/L, v = 3,0 mol/(L·s); Exp. 2: [A] = 0,20 y [B] = 0,20, v = 3,0; Exp. 3: [A] = 0,10 y [B] = 0,60, v = 9,0. ¿Cuál será la velocidad, en mol/(L·s), cuando [A] = 0,40 mol/L y [B] = 0,60 mol/L?",
+   "options": [
+    "9 mol/(L·s)",
+    "36 mol/(L·s)",
+    "12 mol/(L·s)",
+    "3 mol/(L·s)"
+   ],
+   "explanation": "Resolución: Exp. 1→2 ([A]×2): v ×1 → orden 0 en A. Exp. 1→3 ([B]×3): v ×3 → orden 1 en B. Entonces v = 3,0·4⁰·3¹ = 9,0 mol/(L·s). El valor correcto es 9 mol/(L·s). Los demás valores provienen de errores comunes de razonamiento: 12 mol/(L·s) resulta de quien intercambió los órdenes de reacción de A y B; 36 mol/(L·s) resulta de quien supuso orden 1 para ambos reactivos (velocidad proporcional a cada concentración); 3 mol/(L·s) resulta de quien ignoró la influencia de [B] en la velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+  },
+  "pt_hash": "e8be4e8b0f360a7a"
+ },
+ {
+  "id": "e8b486ef-9bf0-90f3-446d-5f520f0977fc",
+  "prompt": "Um programa executa 2×10⁹ instruções com CPI médio de 1,5 em um processador de 3 GHz. O tempo de CPU é:",
+  "options": [
+   "2,0 s",
+   "1,0 s",
+   "4,5 s",
+   "0,67 s"
+  ],
+  "correct_index": 1,
+  "explanation": "Tempo = instruções × CPI / frequência = 2e9 × 1,5 / 3e9 = 1,0 s. Errado: 0,67 s esquece o CPI; 2,0 s divide por 1,5 GHz em vez de 3 GHz; 4,5 s multiplica por 1,5 e por 3, em vez de dividir pela frequência.",
+  "en": {
+   "prompt": "A program executes 2×10⁹ instructions with an average CPI of 1.5 on a 3 GHz processor. The CPU time is:",
+   "options": [
+    "2.0 s",
+    "1.0 s",
+    "4.5 s",
+    "0.67 s"
+   ],
+   "explanation": "Time = instructions × CPI / frequency = 2e9 × 1.5 / 3e9 = 1.0 s. Incorrect: 0.67 s omits CPI; 2.0 s divides by 1.5 GHz instead of 3 GHz; 4.5 s multiplies by 1.5 and by 3 rather than dividing by frequency."
+  },
+  "es": {
+   "prompt": "Un programa ejecuta 2×10⁹ instrucciones con un CPI medio de 1,5 en un procesador de 3 GHz. El tiempo de CPU es:",
+   "options": [
+    "2,0 s",
+    "1,0 s",
+    "4,5 s",
+    "0,67 s"
+   ],
+   "explanation": "Tiempo = instrucciones × CPI / frecuencia = 2e9 × 1,5 / 3e9 = 1,0 s. Incorrecto: 0,67 s omite el CPI; 2,0 s divide por 1,5 GHz en vez de 3 GHz; 4,5 s multiplica por 1,5 y por 3 en lugar de dividir por la frecuencia."
+  },
+  "pt_hash": "34bf26c366a87c95"
+ },
+ {
+  "id": "e8deebd6-f645-4ab6-947c-b3a57c09c7c6",
+  "prompt": "Um capital de R$ 3.500,00 rendeu um montante de R$ 11.812,50 em 3 meses, a juros compostos. Qual foi a taxa mensal, em %?",
+  "options": [
+   "23,46%",
+   "79,17%",
+   "50,00%",
+   "237,50%"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: (1+i)³ = 11.812,50/3.500,00 = 3,3750; i = 50%. O valor correto é 50,00%. Os demais valores vêm de erros comuns de raciocínio: 79,17% resulta de quem dividiu o ganho total por 3, como em juros simples; 237,50% resulta de quem informou a taxa acumulada no período em vez da mensal; 23,46% resulta de quem tomou o montante como base de cálculo e dividiu por 3. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "A principal of R$ 3,500.00 grew to R$ 11,812.50 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+   "options": [
+    "23.46%",
+    "79.17%",
+    "50.00%",
+    "237.50%"
+   ],
+   "explanation": "Solution: (1+i)³ = 11,812.50/3,500.00 = 3.3750; i = 50%. The correct value is 50.00%. The other values result from common reasoning errors: 79.17% comes from someone who divided the total gain by 3, as with simple interest; 237.50% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 23.46% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+  },
+  "es": {
+   "prompt": "Un capital de R$ 3.500,00 alcanzó un monto de R$ 11.812,50 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+   "options": [
+    "23,46%",
+    "79,17%",
+    "50,00%",
+    "237,50%"
+   ],
+   "explanation": "Resolución: (1+i)³ = 11.812,50/3.500,00 = 3,3750; i = 50%. El valor correcto es 50,00%. Los demás valores provienen de errores comunes de razonamiento: 79,17% resulta de quien dividió la ganancia total por 3, como en interés simple; 237,50% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 23,46% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+  },
+  "pt_hash": "464aa81fcd485fd1"
+ },
+ {
+  "id": "e903157e-ea44-1b80-58f6-5e800dc29e5c",
+  "prompt": "Na reação A + B → produtos, medidas iniciais deram: Exp. 1: [A] = 0,20 mol/L e [B] = 0,50 mol/L, v = 2,0 mol/(L·s); Exp. 2: [A] = 0,40 e [B] = 0,50, v = 2,0; Exp. 3: [A] = 0,20 e [B] = 1,50, v = 6,0. Qual será a velocidade, em mol/(L·s), quando [A] = 0,60 mol/L e [B] = 1,00 mol/L?",
+  "options": [
+   "6 mol/(L·s)",
+   "2 mol/(L·s)",
+   "12 mol/(L·s)",
+   "4 mol/(L·s)"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Exp. 1→2 ([A]×2): v ×1 → ordem 0 em A. Exp. 1→3 ([B]×3): v ×3 → ordem 1 em B. Então v = 2,0·3⁰·2¹ = 4,0 mol/(L·s). O valor correto é 4 mol/(L·s). Os demais valores vêm de erros comuns de raciocínio: 6 mol/(L·s) resulta de quem trocou as ordens de reação de A e B; 12 mol/(L·s) resulta de quem supôs ordem 1 para ambos os reagentes (velocidade proporcional a cada concentração); 2 mol/(L·s) resulta de quem ignorou a influência de [B] na velocidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "For the reaction A + B → products, initial measurements gave: Exp. 1: [A] = 0.20 mol/L and [B] = 0.50 mol/L, v = 2.0 mol/(L·s); Exp. 2: [A] = 0.40 and [B] = 0.50, v = 2.0; Exp. 3: [A] = 0.20 and [B] = 1.50, v = 6.0. What will the rate be, in mol/(L·s), when [A] = 0.60 mol/L and [B] = 1.00 mol/L?",
+   "options": [
+    "6 mol/(L·s)",
+    "2 mol/(L·s)",
+    "12 mol/(L·s)",
+    "4 mol/(L·s)"
+   ],
+   "explanation": "Solution: Exp. 1→2 ([A]×2): v ×1 → order 0 in A. Exp. 1→3 ([B]×3): v ×3 → order 1 in B. Then v = 2.0·3⁰·2¹ = 4.0 mol/(L·s). The correct value is 4 mol/(L·s). The other values come from common reasoning errors: 6 mol/(L·s) comes from swapping the reaction orders of A and B; 12 mol/(L·s) comes from assuming order 1 for both reactants (rate proportional to each concentration); 2 mol/(L·s) comes from ignoring the influence of [B] on the rate. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "es": {
+   "prompt": "En la reacción A + B → productos, las mediciones iniciales dieron: Exp. 1: [A] = 0,20 mol/L y [B] = 0,50 mol/L, v = 2,0 mol/(L·s); Exp. 2: [A] = 0,40 y [B] = 0,50, v = 2,0; Exp. 3: [A] = 0,20 y [B] = 1,50, v = 6,0. ¿Cuál será la velocidad, en mol/(L·s), cuando [A] = 0,60 mol/L y [B] = 1,00 mol/L?",
+   "options": [
+    "6 mol/(L·s)",
+    "2 mol/(L·s)",
+    "12 mol/(L·s)",
+    "4 mol/(L·s)"
+   ],
+   "explanation": "Resolución: Exp. 1→2 ([A]×2): v ×1 → orden 0 en A. Exp. 1→3 ([B]×3): v ×3 → orden 1 en B. Entonces v = 2,0·3⁰·2¹ = 4,0 mol/(L·s). El valor correcto es 4 mol/(L·s). Los demás valores provienen de errores comunes de razonamiento: 6 mol/(L·s) resulta de quien intercambió los órdenes de reacción de A y B; 12 mol/(L·s) resulta de quien supuso orden 1 para ambos reactivos (velocidad proporcional a cada concentración); 2 mol/(L·s) resulta de quien ignoró la influencia de [B] en la velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+  },
+  "pt_hash": "cd2a0bacff542489"
+ },
+ {
+  "id": "e993301c-4ace-7da6-fb9f-fbd17c497e5c",
+  "prompt": "Um capital de R$ 9.000,00 rendeu um montante de R$ 30.375,00 em 3 meses, a juros compostos. Qual foi a taxa mensal, em %?",
+  "options": [
+   "50,00%",
+   "237,50%",
+   "79,17%",
+   "23,46%"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: (1+i)³ = 30.375,00/9.000,00 = 3,3750; i = 50%. O valor correto é 50,00%. Os demais valores vêm de erros comuns de raciocínio: 79,17% resulta de quem dividiu o ganho total por 3, como em juros simples; 237,50% resulta de quem informou a taxa acumulada no período em vez da mensal; 23,46% resulta de quem tomou o montante como base de cálculo e dividiu por 3. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "A principal of R$ 9,000.00 grew to R$ 30,375.00 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+   "options": [
+    "50.00%",
+    "237.50%",
+    "79.17%",
+    "23.46%"
+   ],
+   "explanation": "Solution: (1+i)³ = 30,375.00/9,000.00 = 3.3750; i = 50%. The correct value is 50.00%. The other values result from common reasoning errors: 79.17% comes from someone who divided the total gain by 3, as with simple interest; 237.50% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 23.46% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+  },
+  "es": {
+   "prompt": "Un capital de R$ 9.000,00 alcanzó un monto de R$ 30.375,00 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+   "options": [
+    "50,00%",
+    "237,50%",
+    "79,17%",
+    "23,46%"
+   ],
+   "explanation": "Resolución: (1+i)³ = 30.375,00/9.000,00 = 3,3750; i = 50%. El valor correcto es 50,00%. Los demás valores provienen de errores comunes de razonamiento: 79,17% resulta de quien dividió la ganancia total por 3, como en interés simple; 237,50% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 23,46% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+  },
+  "pt_hash": "ab1d3196717ba025"
+ },
+ {
+  "id": "eacc2392-73e6-0da0-e774-b9402ac19804",
+  "prompt": "O dodecano, hidrocarboneto saturado de cadeia aberta e normal com 12 carbonos, é um dos componentes do querosene de aviação. Sua fórmula molecular é",
+  "options": [
+   "C₁₂H₂₈",
+   "C₁₂H₂₄",
+   "C₁₂H₂₆",
+   "C₁₂H₂₂"
+  ],
+  "correct_index": 2,
+  "explanation": "Hidrocarbonetos saturados de cadeia aberta seguem CnH2n+2; com n = 12 resultam 26 hidrogênios. A fórmula C₁₂H₂₄ corresponde a um alceno ou ciclano, com uma insaturação ou um anel. C₁₂H₂₈ teria mais hidrogênios do que o máximo possível para 12 carbonos. C₁₂H₂₂ indica duas insaturações, como um alcino ou um dieno, e não uma cadeia saturada.",
+  "en": {
+   "prompt": "Dodecane, a saturated open-chain, normal hydrocarbon with 12 carbons, is one of the components of aviation kerosene. Its molecular formula is",
+   "options": [
+    "C₁₂H₂₈",
+    "C₁₂H₂₄",
+    "C₁₂H₂₆",
+    "C₁₂H₂₂"
+   ],
+   "explanation": "Saturated open-chain hydrocarbons follow CnH2n+2; with n = 12 the result is 26 hydrogens. The formula C₁₂H₂₄ corresponds to an alkene or cycloalkane, with one unsaturation or one ring. C₁₂H₂₈ would have more hydrogens than the maximum possible for 12 carbons. C₁₂H₂₂ indicates two unsaturations, like an alkyne or a diene, and not a saturated chain."
+  },
+  "es": {
+   "prompt": "El dodecano, hidrocarburo saturado de cadena abierta y normal con 12 carbonos, es uno de los componentes del queroseno de aviación. Su fórmula molecular es",
+   "options": [
+    "C₁₂H₂₈",
+    "C₁₂H₂₄",
+    "C₁₂H₂₆",
+    "C₁₂H₂₂"
+   ],
+   "explanation": "Los hidrocarburos saturados de cadena abierta siguen CnH2n+2; con n = 12 resultan 26 hidrógenos. La fórmula C₁₂H₂₄ corresponde a un alqueno o cicloalcano, con una insaturación o un anillo. C₁₂H₂₈ tendría más hidrógenos que el máximo posible para 12 carbonos. C₁₂H₂₂ indica dos insaturaciones, como un alquino o un dieno, y no una cadena saturada."
+  },
+  "pt_hash": "490363f61b82b146"
+ },
+ {
+  "id": "ebe616f5-140f-9c0f-3af1-23ec97a796e2",
+  "prompt": "Uma pessoa encosta a mão em uma panela quente e a retira imediatamente, antes mesmo de sentir a dor. Esse tipo de resposta rápida e involuntária é chamado de ato reflexo. Em um ato reflexo simples, a resposta é elaborada principalmente",
+  "options": [
+   "pelo hipotálamo, que libera hormônios para contrair o músculo.",
+   "pelo córtex cerebral, após a pessoa decidir conscientemente retirar a mão.",
+   "pelo cerebelo, responsável pelo planejamento dos movimentos voluntários.",
+   "pela medula espinal, sem necessidade de passar pela decisão consciente do cérebro."
+  ],
+  "correct_index": 3,
+  "explanation": "No ato reflexo simples, o neurônio sensitivo leva o estímulo à medula espinal, onde um neurônio de associação ativa o neurônio motor, que gera a resposta; a sensação de dor chega ao cérebro depois. A opção «pelo córtex cerebral, após a pessoa decidir conscientemente retirar a mão» descreve um ato voluntário. A opção «pelo cerebelo, responsável pelo planejamento dos movimentos voluntários» atribui ao cerebelo funções de coordenação e equilíbrio, não de reflexo simples. A opção «pelo hipotálamo, que libera hormônios para contrair o músculo» confunde com o controle hormonal, que é mais lento.",
+  "en": {
+   "prompt": "A person touches a hot pan and pulls the hand away immediately, even before feeling the pain. This type of fast, involuntary response is called a reflex act. In a simple reflex act, the response is mainly produced",
+   "options": [
+    "by the hypothalamus, which releases hormones to contract the muscle.",
+    "by the cerebral cortex, after the person consciously decides to withdraw the hand.",
+    "by the cerebellum, responsible for planning voluntary movements.",
+    "by the spinal cord, without needing to pass through the brain's conscious decision."
+   ],
+   "explanation": "In the simple reflex act, the sensory neuron carries the stimulus to the spinal cord, where an association neuron activates the motor neuron, which produces the response; the sensation of pain reaches the brain afterward. The option «by the cerebral cortex, after the person consciously decides to withdraw the hand» describes a voluntary act. The option «by the cerebellum, responsible for planning voluntary movements» attributes to the cerebellum functions of coordination and balance, not of simple reflexes. The option «by the hypothalamus, which releases hormones to contract the muscle» confuses it with hormonal control, which is slower."
+  },
+  "es": {
+   "prompt": "Una persona apoya la mano en una olla caliente y la retira de inmediato, incluso antes de sentir el dolor. Este tipo de respuesta rápida e involuntaria se llama acto reflejo. En un acto reflejo simple, la respuesta es elaborada principalmente",
+   "options": [
+    "por el hipotálamo, que libera hormonas para contraer el músculo.",
+    "por la corteza cerebral, después de que la persona decide conscientemente retirar la mano.",
+    "por el cerebelo, responsable de la planificación de los movimientos voluntarios.",
+    "por la médula espinal, sin necesidad de pasar por la decisión consciente del cerebro."
+   ],
+   "explanation": "En el acto reflejo simple, la neurona sensitiva lleva el estímulo a la médula espinal, donde una neurona de asociación activa la neurona motora, que genera la respuesta; la sensación de dolor llega al cerebro después. La opción «por la corteza cerebral, después de que la persona decide conscientemente retirar la mano» describe un acto voluntario. La opción «por el cerebelo, responsable de la planificación de los movimientos voluntarios» atribuye al cerebelo funciones de coordinación y equilibrio, no de reflejo simple. La opción «por el hipotálamo, que libera hormonas para contraer el músculo» lo confunde con el control hormonal, que es más lento."
+  },
+  "pt_hash": "b606b6af42c8ac23"
+ },
+ {
+  "id": "ece1c9cf-c7eb-928e-9ff7-3234e9c598db",
+  "prompt": "Um capital de R$ 4.500,00 rendeu um montante de R$ 6.480,00 em 2 meses, a juros compostos. Qual foi a taxa mensal, em %?",
+  "options": [
+   "20,00%",
+   "15,28%",
+   "44,00%",
+   "22,00%"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: (1+i)² = 6.480,00/4.500,00 = 1,4400; i = 20%. O valor correto é 20,00%. Os demais valores vêm de erros comuns de raciocínio: 22,00% resulta de quem dividiu o ganho total por 2, como em juros simples; 44,00% resulta de quem informou a taxa acumulada no período em vez da mensal; 15,28% resulta de quem tomou o montante como base de cálculo e dividiu por 2. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "A principal of R$ 4,500.00 grew to R$ 6,480.00 in 2 months at compound interest. What was the monthly interest rate, as a percentage?",
+   "options": [
+    "20.00%",
+    "15.28%",
+    "44.00%",
+    "22.00%"
+   ],
+   "explanation": "Solution: (1+i)² = 6,480.00/4,500.00 = 1.4400; i = 20%. The correct value is 20.00%. The other values result from common reasoning errors: 22.00% comes from someone who divided the total gain by 2, as with simple interest; 44.00% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 15.28% comes from someone who used the accumulated amount as the calculation base and divided by 2. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+  },
+  "es": {
+   "prompt": "Un capital de R$ 4.500,00 alcanzó un monto de R$ 6.480,00 en 2 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+   "options": [
+    "20,00%",
+    "15,28%",
+    "44,00%",
+    "22,00%"
+   ],
+   "explanation": "Resolución: (1+i)² = 6.480,00/4.500,00 = 1,4400; i = 20%. El valor correcto es 20,00%. Los demás valores provienen de errores comunes de razonamiento: 22,00% resulta de quien dividió la ganancia total por 2, como en interés simple; 44,00% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 15,28% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 2. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+  },
+  "pt_hash": "873e8ac64288ca86"
+ },
+ {
+  "id": "ee61a948-713b-7d5e-586b-82ae8a06ebab",
+  "prompt": "Um projeto exige investimento inicial de R$ 5.000 e gera um único retorno de R$ 7.560 daqui a 2 anos. Com taxa de desconto de 20% ao ano, qual é o valor presente líquido (VPL)?",
+  "options": [
+   "R$ 2.560,00",
+   "R$ 5.886,40",
+   "R$ 400,00",
+   "R$ 250,00"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: VPL = F/(1 + i)ⁿ − I = 7.560/(1 + 0,20)² − 5.000 = 250,00. O valor correto é R$ 250,00. Os demais valores vêm de erros comuns de raciocínio: R$ 2.560,00 resulta de quem não descontou o retorno a valor presente; R$ 400,00 resulta de quem descontou o retorno pelo regime simples; R$ 5.886,40 resulta de quem capitalizou o retorno em vez de descontá-lo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "A project requires an initial investment of R$ 5,000 and generates a single return of R$ 7,560 in 2 years. At an annual discount rate of 20%, what is the net present value (NPV)?",
+   "options": [
+    "R$ 2,560.00",
+    "R$ 5,886.40",
+    "R$ 400.00",
+    "R$ 250.00"
+   ],
+   "explanation": "Solution: NPV = F/(1 + i)ⁿ − I = 7,560/(1 + 0.20)² − 5,000 = 250.00. The correct value is R$ 250.00. The other values result from common reasoning errors: R$ 2,560.00 comes from someone who did not discount the return to present value; R$ 400.00 comes from someone who discounted the return using simple interest; R$ 5,886.40 comes from someone who compounded the return rather than discounting it. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+  },
+  "es": {
+   "prompt": "Un proyecto exige una inversión inicial de R$ 5.000 y genera un único retorno de R$ 7.560 dentro de 2 años. Con una tasa de descuento anual del 20%, ¿cuál es el valor actual neto (VAN)?",
+   "options": [
+    "R$ 2.560,00",
+    "R$ 5.886,40",
+    "R$ 400,00",
+    "R$ 250,00"
+   ],
+   "explanation": "Resolución: VAN = F/(1 + i)ⁿ − I = 7.560/(1 + 0,20)² − 5.000 = 250,00. El valor correcto es R$ 250,00. Los demás valores provienen de errores comunes de razonamiento: R$ 2.560,00 resulta de quien no descontó el retorno a valor presente; R$ 400,00 resulta de quien descontó el retorno con interés simple; R$ 5.886,40 resulta de quien capitalizó el retorno en lugar de descontarlo. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+  },
+  "pt_hash": "ca19af8df7ba45a6"
+ },
+ {
+  "id": "eea59937-c3f2-d1ff-6d37-baeadc289be9",
+  "prompt": "Um produto desentupidor tem [OH⁻] = 1 × 10⁻³ mol/L a 25 °C, temperatura em que Kw = 1 × 10⁻¹⁴. O pH dessa solução é",
+  "options": [
+   "3",
+   "12",
+   "10",
+   "11"
+  ],
+  "correct_index": 3,
+  "explanation": "Com [OH⁻] = 10⁻³ mol/L, pOH = 3 e, como pH + pOH = 14, pH = 11, solução básica. O valor 3 é o pOH, confundido com pH. O valor 10 resulta de supor [OH⁻] = 10⁻⁴ mol/L, erro de expoente. O valor 12 resulta de supor [OH⁻] = 10⁻² mol/L.",
+  "en": {
+   "prompt": "A drain cleaner has [OH⁻] = 1 × 10⁻³ mol/L at 25 °C, a temperature at which Kw = 1 × 10⁻¹⁴. The pH of this solution is:",
+   "options": [
+    "3",
+    "12",
+    "10",
+    "11"
+   ],
+   "explanation": "With [OH⁻] = 10⁻³ mol/L, pOH = 3 and, since pH + pOH = 14, pH = 11, a basic solution. The value 3 is pOH, confused with pH. The value 10 results from assuming [OH⁻] = 10⁻⁴ mol/L, an exponent error. The value 12 results from assuming [OH⁻] = 10⁻² mol/L."
+  },
+  "es": {
+   "prompt": "Un producto desatascador tiene [OH⁻] = 1 × 10⁻³ mol/L a 25 °C, temperatura a la que Kw = 1 × 10⁻¹⁴. El pH de esta solución es:",
+   "options": [
+    "3",
+    "12",
+    "10",
+    "11"
+   ],
+   "explanation": "Con [OH⁻] = 10⁻³ mol/L, pOH = 3 y, como pH + pOH = 14, pH = 11, solución básica. El valor 3 es el pOH, confundido con el pH. El valor 10 resulta de suponer [OH⁻] = 10⁻⁴ mol/L, un error de exponente. El valor 12 resulta de suponer [OH⁻] = 10⁻² mol/L."
+  },
+  "pt_hash": "d5abb44906252958"
+ },
+ {
+  "id": "eefc76b1-ee5b-743a-6409-b19e0dcf5887",
+  "prompt": "Uma amostra radioativa tem 800 g de um isótopo cuja meia-vida é de 3 dias. Quantos gramas restam após 9 dias?",
+  "options": [
+   "100 g",
+   "266,67 g",
+   "50 g",
+   "400 g"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: 9 dias = 3 meias-vidas; 800/2³ = 100,00 g. O valor correto é 100 g. Os demais valores vêm de erros comuns de raciocínio: 266,67 g resulta de quem dividiu a massa pelo número de meias-vidas em vez de dividir por 2 a cada uma; 400 g resulta de quem considerou apenas uma meia-vida; 50 g resulta de quem contou uma meia-vida a mais. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "A radioactive sample contains 800 g of an isotope whose half-life is 3 days. How many grams remain after 9 days?",
+   "options": [
+    "100 g",
+    "266.67 g",
+    "50 g",
+    "400 g"
+   ],
+   "explanation": "Solution: 9 days = 3 half-lives; 800/2³ = 100.00 g. The correct value is 100 g. The other values come from common reasoning errors: 266.67 g comes from dividing the mass by the number of half-lives instead of dividing by 2 for each one; 400 g comes from counting only one half-life; 50 g comes from counting one half-life too many. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "es": {
+   "prompt": "Una muestra radiactiva tiene 800 g de un isótopo cuya semivida es de 3 días. ¿Cuántos gramos quedan después de 9 días?",
+   "options": [
+    "100 g",
+    "266,67 g",
+    "50 g",
+    "400 g"
+   ],
+   "explanation": "Resolución: 9 días = 3 semividas; 800/2³ = 100,00 g. El valor correcto es 100 g. Los demás valores provienen de errores comunes de razonamiento: 266,67 g resulta de quien dividió la masa entre el número de semividas en lugar de dividir entre 2 en cada una; 400 g resulta de quien consideró solo una semivida; 50 g resulta de quien contó una semivida de más. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+  },
+  "pt_hash": "826fb4884e856740"
+ },
+ {
+  "id": "f000c8a5-1c00-a140-e119-52050e5f61f6",
+  "prompt": "Um capital de R$ 10.500,00 rendeu um montante de R$ 18.144,00 em 3 meses, a juros compostos. Qual foi a taxa mensal, em %?",
+  "options": [
+   "72,80%",
+   "20,00%",
+   "24,27%",
+   "14,04%"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: (1+i)³ = 18.144,00/10.500,00 = 1,7280; i = 20%. O valor correto é 20,00%. Os demais valores vêm de erros comuns de raciocínio: 24,27% resulta de quem dividiu o ganho total por 3, como em juros simples; 72,80% resulta de quem informou a taxa acumulada no período em vez da mensal; 14,04% resulta de quem tomou o montante como base de cálculo e dividiu por 3. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "A principal of R$ 10,500.00 grew to R$ 18,144.00 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+   "options": [
+    "72.80%",
+    "20.00%",
+    "24.27%",
+    "14.04%"
+   ],
+   "explanation": "Solution: (1+i)³ = 18,144.00/10,500.00 = 1.7280; i = 20%. The correct value is 20.00%. The other values result from common reasoning errors: 24.27% comes from someone who divided the total gain by 3, as with simple interest; 72.80% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 14.04% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+  },
+  "es": {
+   "prompt": "Un capital de R$ 10.500,00 alcanzó un monto de R$ 18.144,00 en 3 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+   "options": [
+    "72,80%",
+    "20,00%",
+    "24,27%",
+    "14,04%"
+   ],
+   "explanation": "Resolución: (1+i)³ = 18.144,00/10.500,00 = 1,7280; i = 20%. El valor correcto es 20,00%. Los demás valores provienen de errores comunes de razonamiento: 24,27% resulta de quien dividió la ganancia total por 3, como en interés simple; 72,80% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 14,04% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 3. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+  },
+  "pt_hash": "4efa49db64663578"
+ },
+ {
+  "id": "f2eef487-a41e-f273-4fde-6c0f7398f365",
+  "prompt": "A metilamina (CH₃-NH₂) e a etanamida (CH₃-CO-NH₂) possuem nitrogênio, mas pertencem a funções orgânicas diferentes. Qual é a função da metilamina?",
+  "options": [
+   "Amina, pois o nitrogênio não está ligado a carbonila.",
+   "Amida, pois o nitrogênio está ligado a um carbono.",
+   "Nitrocomposto, pois possui nitrogênio e hidrogênio na estrutura.",
+   "Imina, pois o nitrogênio está ligado a um carbono e a hidrogênio."
+  ],
+  "correct_index": 0,
+  "explanation": "Na metilamina, o nitrogênio está ligado a um carbono saturado e a hidrogênios, sem carbonila vizinha: é uma amina. A opção «Amida, pois o nitrogênio está ligado a um carbono» confunde amida e amina: a amida exige o nitrogênio ligado a uma carbonila (C=O), como na etanamida; estar ligado a carbono não basta. A opção «Imina, pois o nitrogênio está ligado a um carbono e a hidrogênio» erra porque a imina tem ligação dupla C=N, ausente em CH₃-NH₂. A opção «Nitrocomposto, pois possui nitrogênio e hidrogênio na estrutura» confunde com os nitrocompostos, cujo grupo característico é -NO₂.",
+  "en": {
+   "prompt": "Methylamine (CH₃-NH₂) and ethanamide (CH₃-CO-NH₂) contain nitrogen, but belong to different organic functions. What is the function of methylamine?",
+   "options": [
+    "Amine, since the nitrogen is not bonded to a carbonyl.",
+    "Amide, since the nitrogen is bonded to a carbon.",
+    "Nitro compound, since it has nitrogen and hydrogen in its structure.",
+    "Imine, since the nitrogen is bonded to a carbon and to hydrogen."
+   ],
+   "explanation": "In methylamine, the nitrogen is bonded to a saturated carbon and to hydrogens, with no neighboring carbonyl: it is an amine. The option \"Amide, since the nitrogen is bonded to a carbon\" confuses amide and amine: an amide requires the nitrogen bonded to a carbonyl (C=O), as in ethanamide; being bonded to carbon is not enough. The option \"Imine, since the nitrogen is bonded to a carbon and to hydrogen\" is wrong because an imine has a C=N double bond, absent in CH₃-NH₂. The option \"Nitro compound, since it has nitrogen and hydrogen in its structure\" confuses it with nitro compounds, whose characteristic group is -NO₂."
+  },
+  "es": {
+   "prompt": "La metilamina (CH₃-NH₂) y la etanamida (CH₃-CO-NH₂) poseen nitrógeno, pero pertenecen a funciones orgánicas diferentes. ¿Cuál es la función de la metilamina?",
+   "options": [
+    "Amina, pues el nitrógeno no está unido a un carbonilo.",
+    "Amida, pues el nitrógeno está unido a un carbono.",
+    "Nitrocompuesto, pues posee nitrógeno e hidrógeno en la estructura.",
+    "Imina, pues el nitrógeno está unido a un carbono y a hidrógeno."
+   ],
+   "explanation": "En la metilamina, el nitrógeno está unido a un carbono saturado y a hidrógenos, sin carbonilo vecino: es una amina. La opción \"Amida, pues el nitrógeno está unido a un carbono\" confunde amida y amina: la amida exige el nitrógeno unido a un carbonilo (C=O), como en la etanamida; estar unido a un carbono no basta. La opción \"Imina, pues el nitrógeno está unido a un carbono y a hidrógeno\" falla porque la imina tiene un doble enlace C=N, ausente en CH₃-NH₂. La opción \"Nitrocompuesto, pues posee nitrógeno e hidrógeno en la estructura\" confunde con los nitrocompuestos, cuyo grupo característico es -NO₂."
+  },
+  "pt_hash": "3fef5606470233b0"
+ },
+ {
+  "id": "f44f34ae-0e71-4eee-ded4-88707fcc56b9",
+  "prompt": "Uma dívida de R$ 3.000 no cartão de crédito rotativo é paga só após 2 meses, com juros compostos de 5% ao mês. Quanto o consumidor pagou de juros?",
+  "options": [
+   "R$ 307,50",
+   "R$ 150,00",
+   "R$ 300,00",
+   "R$ 3.307,50"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: Juros = 3.000·(1 + 0,05)² − 3.000 = 307,50. O valor correto é R$ 307,50. Os demais valores vêm de erros comuns de raciocínio: R$ 300,00 resulta de quem calculou os juros pelo regime simples; R$ 3.307,50 resulta de quem informou o montante, sem descontar o principal; R$ 150,00 resulta de quem considerou apenas um mês de juros. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "A revolving credit card debt of R$ 3,000 is paid only after 2 months, at compound interest of 5% per month. How much interest did the consumer pay?",
+   "options": [
+    "R$ 307.50",
+    "R$ 150.00",
+    "R$ 300.00",
+    "R$ 3,307.50"
+   ],
+   "explanation": "Solution: Interest = 3,000·(1 + 0.05)² − 3,000 = 307.50. The correct value is R$ 307.50. The other values result from common reasoning errors: R$ 300.00 comes from someone who calculated simple interest; R$ 3,307.50 comes from someone who reported the accumulated amount without subtracting principal; R$ 150.00 comes from someone who considered only one month of interest. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+  },
+  "es": {
+   "prompt": "Una deuda de R$ 3.000 de crédito renovable de tarjeta se paga solo después de 2 meses, con interés compuesto del 5% mensual. ¿Cuánto pagó el consumidor en intereses?",
+   "options": [
+    "R$ 307,50",
+    "R$ 150,00",
+    "R$ 300,00",
+    "R$ 3.307,50"
+   ],
+   "explanation": "Resolución: Intereses = 3.000·(1 + 0,05)² − 3.000 = 307,50. El valor correcto es R$ 307,50. Los demás valores provienen de errores comunes de razonamiento: R$ 300,00 resulta de quien calculó el interés simple; R$ 3.307,50 resulta de quien indicó el monto sin deducir el capital; R$ 150,00 resulta de quien consideró solo un mes de intereses. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+  },
+  "pt_hash": "f5df9bf713469f60"
+ },
+ {
+  "id": "f47a410a-5fc9-ff79-45e8-ba25adc1e055",
+  "prompt": "Em um mapa na escala 1:2.000.000, uma reserva ambiental ocupa 20 cm². Qual é a área real da reserva, em km²? (1 km² = 10¹⁰ cm²)",
+  "options": [
+   "800.000 km²",
+   "8.000 km²",
+   "80.000 km²",
+   "400 km²"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Escalas de área variam com o quadrado: 20·2.000.000² cm² = 80.000.000.000.000 cm² = 8.000 km². O valor correto é 8.000 km². Os demais valores vêm de erros comuns de raciocínio: 400 km² resulta de quem multiplicou a área pela escala (sem elevar ao quadrado) e converteu cm em km (÷ 100.000); 80.000 km² resulta de quem usou 1 km² = 10⁹ cm² por engano; 800.000 km² resulta de quem usou 1 km² = 100.000.000 cm² por engano. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "On a map at a scale of 1:2,000,000, an environmental reserve occupies 20 cm². What is the real area of the reserve, in km²? (1 km² = 10¹⁰ cm²)",
+   "options": [
+    "800,000 km²",
+    "8,000 km²",
+    "80,000 km²",
+    "400 km²"
+   ],
+   "explanation": "Solution: Area scales vary with the square: 20·2,000,000² cm² = 80,000,000,000,000 cm² = 8,000 km². The correct value is 8,000 km². The other values come from common reasoning errors: 400 km² comes from multiplying the area by the scale (without squaring) and converting cm to km (÷ 100,000); 80,000 km² comes from mistakenly using 1 km² = 10⁹ cm²; 800,000 km² comes from mistakenly using 1 km² = 100,000,000 cm². Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "es": {
+   "prompt": "En un mapa a escala 1:2.000.000, una reserva ambiental ocupa 20 cm². ¿Cuál es el área real de la reserva, en km²? (1 km² = 10¹⁰ cm²)",
+   "options": [
+    "800.000 km²",
+    "8.000 km²",
+    "80.000 km²",
+    "400 km²"
+   ],
+   "explanation": "Resolución: Las escalas de área varían con el cuadrado: 20·2.000.000² cm² = 80.000.000.000.000 cm² = 8.000 km². El valor correcto es 8.000 km². Los demás valores provienen de errores comunes de razonamiento: 400 km² resulta de quien multiplicó el área por la escala (sin elevar al cuadrado) y convirtió cm en km (÷ 100.000); 80.000 km² resulta de quien usó 1 km² = 10⁹ cm² por error; 800.000 km² resulta de quien usó 1 km² = 100.000.000 cm² por error. Comprobar qué concepto se aplica al enunciado antes de operar evita esos desvíos."
+  },
+  "pt_hash": "f96e0c91efea2db0"
+ },
+ {
+  "id": "f50dc22c-ecd2-6cb4-e284-7f2d544ea84e",
+  "prompt": "O neurônio é a célula básica do sistema nervoso. Em sua estrutura típica, os dendritos e o axônio têm funções diferentes na transmissão do impulso nervoso. Qual alternativa descreve corretamente essas funções?",
+  "options": [
+   "Os dendritos recebem estímulos e o axônio conduz o impulso para outras células.",
+   "Os dendritos e o axônio apenas sustentam o neurônio, sem conduzir impulsos.",
+   "Os dendritos conduzem o impulso para longe do corpo celular e o axônio o recebe.",
+   "Os dendritos produzem hormônios e o axônio armazena nutrientes."
+  ],
+  "correct_index": 0,
+  "explanation": "Os dendritos são prolongamentos que recebem estímulos de outras células e levam o impulso ao corpo celular; o axônio conduz o impulso para longe, até outras células. A opção «Os dendritos produzem hormônios e o axônio armazena nutrientes» atribui funções endócrinas e de reserva que não são as principais deles. A opção «Os dendritos conduzem o impulso para longe do corpo celular e o axônio o recebe» inverte as funções. A opção «Os dendritos e o axônio apenas sustentam o neurônio, sem conduzir impulsos» é falsa, pois ambos participam diretamente da condução do impulso.",
+  "en": {
+   "prompt": "The neuron is the basic cell of the nervous system. In its typical structure, the dendrites and the axon have different functions in the transmission of the nerve impulse. Which option correctly describes these functions?",
+   "options": [
+    "The dendrites receive stimuli and the axon conducts the impulse to other cells.",
+    "The dendrites and the axon only support the neuron, without conducting impulses.",
+    "The dendrites conduct the impulse away from the cell body and the axon receives it.",
+    "The dendrites produce hormones and the axon stores nutrients."
+   ],
+   "explanation": "Dendrites are extensions that receive stimuli from other cells and carry the impulse to the cell body; the axon conducts the impulse away, to other cells. The option «The dendrites produce hormones and the axon stores nutrients» attributes endocrine and storage functions that are not their main ones. The option «The dendrites conduct the impulse away from the cell body and the axon receives it» reverses the functions. The option «The dendrites and the axon only support the neuron, without conducting impulses» is false, since both take part directly in conducting the impulse."
+  },
+  "es": {
+   "prompt": "La neurona es la célula básica del sistema nervioso. En su estructura típica, las dendritas y el axón tienen funciones diferentes en la transmisión del impulso nervioso. ¿Qué alternativa describe correctamente esas funciones?",
+   "options": [
+    "Las dendritas reciben estímulos y el axón conduce el impulso hacia otras células.",
+    "Las dendritas y el axón solo sostienen la neurona, sin conducir impulsos.",
+    "Las dendritas conducen el impulso lejos del cuerpo celular y el axón lo recibe.",
+    "Las dendritas producen hormonas y el axón almacena nutrientes."
+   ],
+   "explanation": "Las dendritas son prolongaciones que reciben estímulos de otras células y llevan el impulso al cuerpo celular; el axón conduce el impulso lejos, hasta otras células. La opción «Las dendritas producen hormonas y el axón almacena nutrientes» atribuye funciones endocrinas y de reserva que no son las principales de ellos. La opción «Las dendritas conducen el impulso lejos del cuerpo celular y el axón lo recibe» invierte las funciones. La opción «Las dendritas y el axón solo sostienen la neurona, sin conducir impulsos» es falsa, pues ambos participan directamente en la conducción del impulso."
+  },
+  "pt_hash": "e52c9bce9ececcc3"
+ },
+ {
+  "id": "f5c02bc2-863f-497a-ddda-b65ca76ad85e",
+  "prompt": "Para pagar uma reforma, uma pessoa precisará ter R$ 14.641,00 daqui a 3 meses. Se aplicar hoje a juros compostos de 10% ao mês, quanto precisa investir hoje (valor presente)?",
+  "options": [
+   "R$ 10.673,29",
+   "R$ 11.000,00",
+   "R$ 11.262,31",
+   "R$ 13.310,00"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: C = M/(1+i)ⁿ = 14.641,00/1,3310 = R$ 11.000,00. O valor correto é R$ 11.000,00. Os demais valores vêm de erros comuns de raciocínio: R$ 11.262,31 resulta de quem usou juros simples para descontar o montante; R$ 13.310,00 resulta de quem descontou apenas um período, ignorando o prazo; R$ 10.673,29 resulta de quem aplicou o desconto da taxa diretamente sobre o montante em cada mês. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "To pay for a renovation, a person will need R$ 14,641.00 in 3 months. If the person invests today at 10% compound interest per month, how much must be invested today (present value)?",
+   "options": [
+    "R$ 10,673.29",
+    "R$ 11,000.00",
+    "R$ 11,262.31",
+    "R$ 13,310.00"
+   ],
+   "explanation": "Solution: C = M/(1+i)ⁿ = 14,641.00/1.3310 = R$ 11,000.00. The correct value is R$ 11,000.00. The other values result from common reasoning errors: R$ 11,262.31 comes from someone who used simple interest to discount the future amount; R$ 13,310.00 comes from someone who discounted only one period, ignoring the full term; R$ 10,673.29 comes from someone who applied the rate as a direct discount on the amount each month. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+  },
+  "es": {
+   "prompt": "Para pagar una reforma, una persona necesitará R$ 14.641,00 dentro de 3 meses. Si invierte hoy a interés compuesto del 10% mensual, ¿cuánto debe invertir hoy (valor presente)?",
+   "options": [
+    "R$ 10.673,29",
+    "R$ 11.000,00",
+    "R$ 11.262,31",
+    "R$ 13.310,00"
+   ],
+   "explanation": "Resolución: C = M/(1+i)ⁿ = 14.641,00/1,3310 = R$ 11.000,00. El valor correcto es R$ 11.000,00. Los demás valores provienen de errores comunes de razonamiento: R$ 11.262,31 resulta de quien utilizó interés simple para descontar el monto; R$ 13.310,00 resulta de quien descontó un solo período, ignorando el plazo; R$ 10.673,29 resulta de quien aplicó el descuento de la tasa directamente sobre el monto cada mes. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+  },
+  "pt_hash": "8871f1a10b8d8754"
+ },
+ {
+  "id": "f74b3a32-eb1f-41f5-e338-8d32ec307b13",
+  "prompt": "Uma dívida de R$ 1.000 no cartão de crédito rotativo é paga só após 3 meses, com juros compostos de 12% ao mês. Qual é o valor a pagar?",
+  "options": [
+   "R$ 1.404,93",
+   "R$ 1.120,00",
+   "R$ 1.360,00",
+   "R$ 360,00"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: M = 1.000·(1 + 0,12)³ = 1.404,93. O valor correto é R$ 1.404,93. Os demais valores vêm de erros comuns de raciocínio: R$ 1.360,00 resulta de quem aplicou juros simples em vez de compostos; R$ 1.120,00 resulta de quem considerou apenas um mês de juros; R$ 360,00 resulta de quem informou apenas os juros simples, sem o principal. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "A revolving credit card debt of R$ 1,000 is paid only after 3 months, at compound interest of 12% per month. What amount must be paid?",
+   "options": [
+    "R$ 1,404.93",
+    "R$ 1,120.00",
+    "R$ 1,360.00",
+    "R$ 360.00"
+   ],
+   "explanation": "Solution: M = 1,000·(1 + 0.12)³ = 1,404.93. The correct value is R$ 1,404.93. The other values result from common reasoning errors: R$ 1,360.00 comes from someone who applied simple interest instead of compound interest; R$ 1,120.00 comes from someone who considered only one month of interest; R$ 360.00 comes from someone who reported only the simple interest without principal. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+  },
+  "es": {
+   "prompt": "Una deuda de R$ 1.000 de crédito renovable de tarjeta se paga solo después de 3 meses, con interés compuesto del 12% mensual. ¿Cuál es el importe que debe pagar?",
+   "options": [
+    "R$ 1.404,93",
+    "R$ 1.120,00",
+    "R$ 1.360,00",
+    "R$ 360,00"
+   ],
+   "explanation": "Resolución: M = 1.000·(1 + 0,12)³ = 1.404,93. El valor correcto es R$ 1.404,93. Los demás valores provienen de errores comunes de razonamiento: R$ 1.360,00 resulta de quien aplicó interés simple en lugar de compuesto; R$ 1.120,00 resulta de quien consideró solo un mes de intereses; R$ 360,00 resulta de quien indicó solo los intereses simples sin el capital. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+  },
+  "pt_hash": "011232df8497f051"
+ },
+ {
+  "id": "f81151ea-8a4f-823f-1442-4496163729c0",
+  "prompt": "Álcoois podem ser oxidados em meio ácido por permanganato de potássio: os primários originam aldeídos e ácidos, e os secundários originam cetonas. Entre os álcoois abaixo, o que NÃO sofre oxidação nessas condições é o",
+  "options": [
+   "propan-2-ol, (CH₃)₂CH-OH",
+   "butan-1-ol, CH₃CH₂CH₂CH₂-OH",
+   "etanol, CH₃CH₂-OH",
+   "2-metilpropan-2-ol, (CH₃)₃C-OH"
+  ],
+  "correct_index": 3,
+  "explanation": "A oxidação requer ao menos um hidrogênio no carbono que carrega a hidroxila. O 2-metilpropan-2-ol é álcool terciário: o carbono da hidroxila liga-se a três carbonos e a nenhum hidrogênio, então resiste. O propan-2-ol, secundário, forma propanona. O butan-1-ol, primário, forma butanal e depois ácido butanoico. O etanol, primário, forma etanal e depois ácido acético.",
+  "en": {
+   "prompt": "Alcohols can be oxidized in an acidic medium by potassium permanganate: primary alcohols give aldehydes and acids, and secondary alcohols give ketones. Among the alcohols below, the one that does NOT undergo oxidation under these conditions is",
+   "options": [
+    "propan-2-ol, (CH₃)₂CH-OH",
+    "butan-1-ol, CH₃CH₂CH₂CH₂-OH",
+    "ethanol, CH₃CH₂-OH",
+    "2-methylpropan-2-ol, (CH₃)₃C-OH"
+   ],
+   "explanation": "Oxidation requires at least one hydrogen on the carbon that carries the hydroxyl. 2-Methylpropan-2-ol is a tertiary alcohol: the hydroxyl carbon is bonded to three carbons and to no hydrogen, so it resists. Propan-2-ol, secondary, forms propanone. Butan-1-ol, primary, forms butanal and then butanoic acid. Ethanol, primary, forms ethanal and then acetic acid."
+  },
+  "es": {
+   "prompt": "Los alcoholes pueden oxidarse en medio ácido con permanganato de potasio: los primarios originan aldehídos y ácidos, y los secundarios originan cetonas. Entre los alcoholes siguientes, el que NO sufre oxidación en estas condiciones es el",
+   "options": [
+    "propan-2-ol, (CH₃)₂CH-OH",
+    "butan-1-ol, CH₃CH₂CH₂CH₂-OH",
+    "etanol, CH₃CH₂-OH",
+    "2-metilpropan-2-ol, (CH₃)₃C-OH"
+   ],
+   "explanation": "La oxidación requiere al menos un hidrógeno en el carbono que lleva el hidroxilo. El 2-metilpropan-2-ol es un alcohol terciario: el carbono del hidroxilo se une a tres carbonos y a ningún hidrógeno, así que resiste. El propan-2-ol, secundario, forma propanona. El butan-1-ol, primario, forma butanal y luego ácido butanoico. El etanol, primario, forma etanal y luego ácido acético."
+  },
+  "pt_hash": "c53d0872844efa12"
+ },
+ {
+  "id": "fa4ccc7c-52b9-1231-2f3f-d56eb95764aa",
+  "prompt": "Na reação A + B → produtos, medidas iniciais deram: Exp. 1: [A] = 0,10 mol/L e [B] = 0,20 mol/L, v = 2,0 mol/(L·s); Exp. 2: [A] = 0,20 e [B] = 0,20, v = 8,0; Exp. 3: [A] = 0,10 e [B] = 0,60, v = 6,0. Qual será a velocidade, em mol/(L·s), quando [A] = 0,30 mol/L e [B] = 0,40 mol/L?",
+  "options": [
+   "24 mol/(L·s)",
+   "18 mol/(L·s)",
+   "12 mol/(L·s)",
+   "36 mol/(L·s)"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Exp. 1→2 ([A]×2): v ×4 → ordem 2 em A. Exp. 1→3 ([B]×3): v ×3 → ordem 1 em B. Então v = 2,0·3²·2¹ = 36,0 mol/(L·s). O valor correto é 36 mol/(L·s). Os demais valores vêm de erros comuns de raciocínio: 24 mol/(L·s) resulta de quem trocou as ordens de reação de A e B; 12 mol/(L·s) resulta de quem supôs ordem 1 para ambos os reagentes (velocidade proporcional a cada concentração); 18 mol/(L·s) resulta de quem ignorou a influência de [B] na velocidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "For the reaction A + B → products, initial measurements gave: Exp. 1: [A] = 0.10 mol/L and [B] = 0.20 mol/L, v = 2.0 mol/(L·s); Exp. 2: [A] = 0.20 and [B] = 0.20, v = 8.0; Exp. 3: [A] = 0.10 and [B] = 0.60, v = 6.0. What will the rate be, in mol/(L·s), when [A] = 0.30 mol/L and [B] = 0.40 mol/L?",
+   "options": [
+    "24 mol/(L·s)",
+    "18 mol/(L·s)",
+    "12 mol/(L·s)",
+    "36 mol/(L·s)"
+   ],
+   "explanation": "Solution: Exp. 1→2 ([A]×2): v ×4 → order 2 in A. Exp. 1→3 ([B]×3): v ×3 → order 1 in B. Then v = 2.0·3²·2¹ = 36.0 mol/(L·s). The correct value is 36 mol/(L·s). The other values come from common reasoning errors: 24 mol/(L·s) comes from swapping the reaction orders of A and B; 12 mol/(L·s) comes from assuming order 1 for both reactants (rate proportional to each concentration); 18 mol/(L·s) comes from ignoring the influence of [B] on the rate. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "es": {
+   "prompt": "En la reacción A + B → productos, las mediciones iniciales dieron: Exp. 1: [A] = 0,10 mol/L y [B] = 0,20 mol/L, v = 2,0 mol/(L·s); Exp. 2: [A] = 0,20 y [B] = 0,20, v = 8,0; Exp. 3: [A] = 0,10 y [B] = 0,60, v = 6,0. ¿Cuál será la velocidad, en mol/(L·s), cuando [A] = 0,30 mol/L y [B] = 0,40 mol/L?",
+   "options": [
+    "24 mol/(L·s)",
+    "18 mol/(L·s)",
+    "12 mol/(L·s)",
+    "36 mol/(L·s)"
+   ],
+   "explanation": "Resolución: Exp. 1→2 ([A]×2): v ×4 → orden 2 en A. Exp. 1→3 ([B]×3): v ×3 → orden 1 en B. Entonces v = 2,0·3²·2¹ = 36,0 mol/(L·s). El valor correcto es 36 mol/(L·s). Los demás valores provienen de errores comunes de razonamiento: 24 mol/(L·s) resulta de quien intercambió los órdenes de reacción de A y B; 12 mol/(L·s) resulta de quien supuso orden 1 para ambos reactivos (velocidad proporcional a cada concentración); 18 mol/(L·s) resulta de quien ignoró la influencia de [B] en la velocidad. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+  },
+  "pt_hash": "85c489bbd19959fa"
+ },
+ {
+  "id": "faa30945-6ad1-4fc6-9aa2-8eb61b903391",
+  "prompt": "Qual é o resultado de 3/4 − 1/4?",
+  "options": [
+   "1/2",
+   "3/4",
+   "1/4",
+   "4/4"
+  ],
+  "correct_index": 0,
+  "explanation": "Como os denominadores já são iguais, basta subtrair os numeradores: 3-1=2, então 2/4 = 1/2.",
+  "en": {
+   "prompt": "What is 3/4 − 1/4?",
+   "options": [
+    "1/2",
+    "2/4",
+    "1/4",
+    "4/4"
+   ],
+   "explanation": "Since the denominators are already equal, just subtract the numerators: 3-1=2, so 2/4 = 1/2."
+  },
+  "es": {
+   "prompt": "¿Cuál es el resultado de 3/4 − 1/4?",
+   "options": [
+    "1/2",
+    "2/4",
+    "1/4",
+    "4/4"
+   ],
+   "explanation": "Como los denominadores ya son iguales, basta con restar los numeradores: 3-1=2, entonces 2/4 = 1/2."
+  },
+  "pt_hash": "c4fa9e2f1cc41baa"
+ },
+ {
+  "id": "fad15373-4df7-12f4-72d0-113a39d1508a",
+  "prompt": "Um capital de R$ 12.000,00 rendeu um montante de R$ 27.000,00 em 2 meses, a juros compostos. Qual foi a taxa mensal, em %?",
+  "options": [
+   "27,78%",
+   "125,00%",
+   "62,50%",
+   "50,00%"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: (1+i)² = 27.000,00/12.000,00 = 2,2500; i = 50%. O valor correto é 50,00%. Os demais valores vêm de erros comuns de raciocínio: 62,50% resulta de quem dividiu o ganho total por 2, como em juros simples; 125,00% resulta de quem informou a taxa acumulada no período em vez da mensal; 27,78% resulta de quem tomou o montante como base de cálculo e dividiu por 2. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "A principal of R$ 12,000.00 grew to R$ 27,000.00 in 2 months at compound interest. What was the monthly interest rate, as a percentage?",
+   "options": [
+    "27.78%",
+    "125.00%",
+    "62.50%",
+    "50.00%"
+   ],
+   "explanation": "Solution: (1+i)² = 27,000.00/12,000.00 = 2.2500; i = 50%. The correct value is 50.00%. The other values result from common reasoning errors: 62.50% comes from someone who divided the total gain by 2, as with simple interest; 125.00% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 27.78% comes from someone who used the accumulated amount as the calculation base and divided by 2. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+  },
+  "es": {
+   "prompt": "Un capital de R$ 12.000,00 alcanzó un monto de R$ 27.000,00 en 2 meses, a interés compuesto. ¿Cuál fue la tasa mensual, en porcentaje?",
+   "options": [
+    "27,78%",
+    "125,00%",
+    "62,50%",
+    "50,00%"
+   ],
+   "explanation": "Resolución: (1+i)² = 27.000,00/12.000,00 = 2,2500; i = 50%. El valor correcto es 50,00%. Los demás valores provienen de errores comunes de razonamiento: 62,50% resulta de quien dividió la ganancia total por 2, como en interés simple; 125,00% resulta de quien indicó la tasa acumulada del período en lugar de la mensual; 27,78% resulta de quien tomó el monto acumulado como base de cálculo y dividió por 2. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+  },
+  "pt_hash": "eb70002b3f49b961"
+ },
+ {
+  "id": "fb20cee6-768b-339e-ad28-26271fab91b3",
+  "prompt": "Os xilenos (C₈H₁₀) são solventes usados em tintas e vernizes; cada um tem dois grupos metil ligados a um anel benzênico. O número de isômeros de posição diferentes possíveis para o dimetilbenzeno é",
+  "options": [
+   "2, pois meta e orto seriam equivalentes entre si",
+   "3, pois orto, meta e para são distintos",
+   "6, um para cada carbono do anel benzênico",
+   "4, pois o vicinal difere do orto no anel"
+  ],
+  "correct_index": 1,
+  "explanation": "Os dois metil podem ocupar posições vizinhas (orto, 1,2), separadas por um carbono (meta, 1,3) ou opostas (para, 1,4), e nenhuma outra disposição gera composto novo, pois o anel é simétrico. Considerar só orto e para ignora o isômero meta. Vicinal é outro nome para orto, e não um quarto isômero. Contar seis é supor que a posição do segundo metil muda a cada carbono, sem notar a simetria do anel.",
+  "en": {
+   "prompt": "Xylenes (C₈H₁₀) are solvents used in paints and varnishes; each has two methyl groups bonded to a benzene ring. The number of different possible positional isomers for dimethylbenzene is",
+   "options": [
+    "2, since meta and ortho would be equivalent to each other",
+    "3, since ortho, meta, and para are distinct",
+    "6, one for each carbon of the benzene ring",
+    "4, since vicinal differs from ortho on the ring"
+   ],
+   "explanation": "The two methyls can occupy neighboring positions (ortho, 1,2), positions separated by one carbon (meta, 1,3), or opposite positions (para, 1,4), and no other arrangement generates a new compound, since the ring is symmetric. Considering only ortho and para ignores the meta isomer. Vicinal is another name for ortho, not a fourth isomer. Counting six means assuming that the position of the second methyl changes with each carbon, without noticing the symmetry of the ring."
+  },
+  "es": {
+   "prompt": "Los xilenos (C₈H₁₀) son solventes usados en pinturas y barnices; cada uno tiene dos grupos metilo unidos a un anillo bencénico. El número de isómeros de posición diferentes posibles para el dimetilbenceno es",
+   "options": [
+    "2, pues meta y orto serían equivalentes entre sí",
+    "3, pues orto, meta y para son distintos",
+    "6, uno por cada carbono del anillo bencénico",
+    "4, pues el vecinal difiere del orto en el anillo"
+   ],
+   "explanation": "Los dos metilos pueden ocupar posiciones vecinas (orto, 1,2), separadas por un carbono (meta, 1,3) u opuestas (para, 1,4), y ninguna otra disposición genera un compuesto nuevo, pues el anillo es simétrico. Considerar solo orto y para ignora el isómero meta. Vecinal es otro nombre de orto, y no un cuarto isómero. Contar seis es suponer que la posición del segundo metilo cambia con cada carbono, sin notar la simetría del anillo."
+  },
+  "pt_hash": "daf0fb0708dd2688"
+ },
+ {
+  "id": "fb3ac120-f6a9-fbea-e9e0-69cb8412f9c6",
+  "prompt": "Uma empresa toma R$ 2.500 emprestados a juros compostos de 5% ao mês e quita tudo de uma só vez. Qual será o valor a pagar após 6 meses?",
+  "options": [
+   "R$ 850,24",
+   "R$ 3.517,75",
+   "R$ 3.350,24",
+   "R$ 3.250,00"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Montante = C·(1 + i)ⁿ = 2.500·(1,05)⁶ = R$ 3.350,24. O valor correto é R$ 3.350,24. Os demais valores vêm de erros comuns de raciocínio: R$ 3.250,00 resulta de quem aplicou juros simples (C·(1 + i·n)), ignorando que os juros de cada mês também rendem; R$ 850,24 resulta de quem calculou só os juros acumulados e esqueceu de somar o capital inicial; R$ 3.517,75 resulta de quem capitalizou um período a mais (expoente n + 1 em vez de n). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "A company borrows R$ 2,500 at compound interest of 5% per month and repays everything in a single payment. What amount will be payable after 6 months?",
+   "options": [
+    "R$ 850.24",
+    "R$ 3,517.75",
+    "R$ 3,350.24",
+    "R$ 3,250.00"
+   ],
+   "explanation": "Solution: Accumulated amount = C·(1 + i)ⁿ = 2,500·(1.05)⁶ = R$ 3,350.24. The correct value is R$ 3,350.24. The other values result from common reasoning errors: R$ 3,250.00 comes from someone who applied simple interest (C·(1 + i·n)), ignoring that each month's interest also earns interest; R$ 850.24 comes from someone who calculated only accumulated interest and forgot to add the initial principal; R$ 3,517.75 comes from someone who compounded one extra period (exponent n + 1 instead of n). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+  },
+  "es": {
+   "prompt": "Una empresa toma prestados R$ 2.500 a interés compuesto del 5% mensual y liquida todo en un solo pago. ¿Cuál será el importe que deberá pagar después de 6 meses?",
+   "options": [
+    "R$ 850,24",
+    "R$ 3.517,75",
+    "R$ 3.350,24",
+    "R$ 3.250,00"
+   ],
+   "explanation": "Resolución: Monto = C·(1 + i)ⁿ = 2.500·(1,05)⁶ = R$ 3.350,24. El valor correcto es R$ 3.350,24. Los demás valores provienen de errores comunes de razonamiento: R$ 3.250,00 resulta de quien aplicó interés simple (C·(1 + i·n)), ignorando que los intereses de cada mes también generan intereses; R$ 850,24 resulta de quien calculó solo los intereses acumulados y olvidó sumar el capital inicial; R$ 3.517,75 resulta de quien capitalizó un período adicional (exponente n + 1 en lugar de n). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+  },
+  "pt_hash": "9f0d308c920c56d5"
+ },
+ {
+  "id": "fc94642c-74d0-b635-45a9-a2eb4dee6b37",
+  "prompt": "Uma empresa toma R$ 5.000 emprestados a juros compostos de 3% ao mês e quita tudo de uma só vez. Qual será o valor a pagar após 6 meses?",
+  "options": [
+   "R$ 5.900,00",
+   "R$ 970,26",
+   "R$ 6.149,37",
+   "R$ 5.970,26"
+  ],
+  "correct_index": 3,
+  "explanation": "Resolução: Montante = C·(1 + i)ⁿ = 5.000·(1,03)⁶ = R$ 5.970,26. O valor correto é R$ 5.970,26. Os demais valores vêm de erros comuns de raciocínio: R$ 5.900,00 resulta de quem aplicou juros simples (C·(1 + i·n)), ignorando que os juros de cada mês também rendem; R$ 970,26 resulta de quem calculou só os juros acumulados e esqueceu de somar o capital inicial; R$ 6.149,37 resulta de quem capitalizou um período a mais (expoente n + 1 em vez de n). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "A company borrows R$ 5,000 at compound interest of 3% per month and repays everything in a single payment. What amount will be payable after 6 months?",
+   "options": [
+    "R$ 5,900.00",
+    "R$ 970.26",
+    "R$ 6,149.37",
+    "R$ 5,970.26"
+   ],
+   "explanation": "Solution: Accumulated amount = C·(1 + i)ⁿ = 5,000·(1.03)⁶ = R$ 5,970.26. The correct value is R$ 5,970.26. The other values result from common reasoning errors: R$ 5,900.00 comes from someone who applied simple interest (C·(1 + i·n)), ignoring that each month's interest also earns interest; R$ 970.26 comes from someone who calculated only accumulated interest and forgot to add the initial principal; R$ 6,149.37 comes from someone who compounded one extra period (exponent n + 1 instead of n). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+  },
+  "es": {
+   "prompt": "Una empresa toma prestados R$ 5.000 a interés compuesto del 3% mensual y liquida todo en un solo pago. ¿Cuál será el importe que deberá pagar después de 6 meses?",
+   "options": [
+    "R$ 5.900,00",
+    "R$ 970,26",
+    "R$ 6.149,37",
+    "R$ 5.970,26"
+   ],
+   "explanation": "Resolución: Monto = C·(1 + i)ⁿ = 5.000·(1,03)⁶ = R$ 5.970,26. El valor correcto es R$ 5.970,26. Los demás valores provienen de errores comunes de razonamiento: R$ 5.900,00 resulta de quien aplicó interés simple (C·(1 + i·n)), ignorando que los intereses de cada mes también generan intereses; R$ 970,26 resulta de quien calculó solo los intereses acumulados y olvidó sumar el capital inicial; R$ 6.149,37 resulta de quien capitalizó un período adicional (exponente n + 1 en lugar de n). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+  },
+  "pt_hash": "86507481a1bf2c49"
+ },
+ {
+  "id": "fcab9f0b-6d87-acc9-ba14-fabb9eaf7856",
+  "prompt": "Para pagar uma reforma, uma pessoa precisará ter R$ 2.073,60 daqui a 4 meses. Se aplicar hoje a juros compostos de 20% ao mês, quanto precisa investir hoje (valor presente)?",
+  "options": [
+   "R$ 849,35",
+   "R$ 1.152,00",
+   "R$ 1.000,00",
+   "R$ 1.728,00"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: C = M/(1+i)ⁿ = 2.073,60/2,0736 = R$ 1.000,00. O valor correto é R$ 1.000,00. Os demais valores vêm de erros comuns de raciocínio: R$ 1.152,00 resulta de quem usou juros simples para descontar o montante; R$ 1.728,00 resulta de quem descontou apenas um período, ignorando o prazo; R$ 849,35 resulta de quem aplicou o desconto da taxa diretamente sobre o montante em cada mês. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "To pay for a renovation, a person will need R$ 2,073.60 in 4 months. If the person invests today at 20% compound interest per month, how much must be invested today (present value)?",
+   "options": [
+    "R$ 849.35",
+    "R$ 1,152.00",
+    "R$ 1,000.00",
+    "R$ 1,728.00"
+   ],
+   "explanation": "Solution: C = M/(1+i)ⁿ = 2,073.60/2.0736 = R$ 1,000.00. The correct value is R$ 1,000.00. The other values result from common reasoning errors: R$ 1,152.00 comes from someone who used simple interest to discount the future amount; R$ 1,728.00 comes from someone who discounted only one period, ignoring the full term; R$ 849.35 comes from someone who applied the rate as a direct discount on the amount each month. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+  },
+  "es": {
+   "prompt": "Para pagar una reforma, una persona necesitará R$ 2.073,60 dentro de 4 meses. Si invierte hoy a interés compuesto del 20% mensual, ¿cuánto debe invertir hoy (valor presente)?",
+   "options": [
+    "R$ 849,35",
+    "R$ 1.152,00",
+    "R$ 1.000,00",
+    "R$ 1.728,00"
+   ],
+   "explanation": "Resolución: C = M/(1+i)ⁿ = 2.073,60/2,0736 = R$ 1.000,00. El valor correcto es R$ 1.000,00. Los demás valores provienen de errores comunes de razonamiento: R$ 1.152,00 resulta de quien utilizó interés simple para descontar el monto; R$ 1.728,00 resulta de quien descontó un solo período, ignorando el plazo; R$ 849,35 resulta de quien aplicó el descuento de la tasa directamente sobre el monto cada mes. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+  },
+  "pt_hash": "f686691cd3625217"
+ },
+ {
+  "id": "ff52cc03-ef7c-1553-8c87-e9d60fd9e416",
+  "prompt": "Uma amostra radioativa tem 3.200 g de um isótopo cuja meia-vida é de 5 dias. Quantos gramas restam após 15 dias?",
+  "options": [
+   "400 g",
+   "1.600 g",
+   "1.066,67 g",
+   "200 g"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: 15 dias = 3 meias-vidas; 3.200/2³ = 400,00 g. O valor correto é 400 g. Os demais valores vêm de erros comuns de raciocínio: 1.066,67 g resulta de quem dividiu a massa pelo número de meias-vidas em vez de dividir por 2 a cada uma; 1.600 g resulta de quem considerou apenas uma meia-vida; 200 g resulta de quem contou uma meia-vida a mais. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "en": {
+   "prompt": "A radioactive sample contains 3,200 g of an isotope whose half-life is 5 days. How many grams remain after 15 days?",
+   "options": [
+    "400 g",
+    "1,600 g",
+    "1,066.67 g",
+    "200 g"
+   ],
+   "explanation": "Solution: 15 days = 3 half-lives; 3,200/2³ = 400.00 g. The correct value is 400 g. The other values come from common reasoning errors: 1,066.67 g comes from dividing the mass by the number of half-lives instead of dividing by 2 for each one; 1,600 g comes from counting only one half-life; 200 g comes from counting one half-life too many. Checking which concept applies to the problem statement before calculating avoids these slips."
+  },
+  "es": {
+   "prompt": "Una muestra radiactiva tiene 3.200 g de un isótopo cuya semivida es de 5 días. ¿Cuántos gramos quedan después de 15 días?",
+   "options": [
+    "400 g",
+    "1.600 g",
+    "1.066,67 g",
+    "200 g"
+   ],
+   "explanation": "Resolución: 15 días = 3 semividas; 3.200/2³ = 400,00 g. El valor correcto es 400 g. Los demás valores provienen de errores comunes de razonamiento: 1.066,67 g resulta de quien dividió la masa entre el número de semividas en lugar de dividir entre 2 en cada una; 1.600 g resulta de quien consideró solo una semivida; 200 g resulta de quien contó una semivida de más. Verificar qué concepto se aplica al enunciado antes de operar evita estas desviaciones."
+  },
+  "pt_hash": "366877cc774d1624"
+ }
+]

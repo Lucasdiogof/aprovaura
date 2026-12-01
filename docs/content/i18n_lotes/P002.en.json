@@ -1,0 +1,1302 @@
+{
+ "66d50bfd-de4d-7604-6250-3881d29e601c": {
+  "prompt": "A truck moves in a straight line at a velocity of 4 m/s and begins to accelerate uniformly at 3 m/s². What distance, in meters, does it travel in the next 6 s?",
+  "options": [
+   "33 m",
+   "78 m",
+   "54 m",
+   "132 m"
+  ],
+  "explanation": "Solution: d = v₀·t + a·t²/2 = 4·6 + 3·6²/2 = 78 m. The correct value is 78 m. The other values come from common reasoning errors: 132 m comes from someone who forgot the factor 1/2 in the acceleration term; 33 m comes from someone who used t instead of t² in the acceleration term; 54 m comes from someone who ignored the displacement caused by the initial velocity. Checking which concept applies to the statement before calculating avoids these slips."
+ },
+ "6717b774-068b-3bcb-70e4-27b4caabe489": {
+  "prompt": "A diver is at a depth of 10 m in water (density 1,000 kg/m³). The atmospheric pressure at the surface is 1.0 × 10⁵ Pa and g = 10 m/s². What is the absolute pressure at the diver's location?",
+  "options": [
+   "1.0 × 10⁵ Pa, since the water pressure already equals atmospheric pressure.",
+   "1.1 × 10⁶ Pa, since the water column adds 10⁶ Pa to atmospheric pressure.",
+   "1.1 × 10⁵ Pa, since each meter of depth adds 1,000 Pa.",
+   "2.0 × 10⁵ Pa, since P = P₀ + rho g h = 1.0 × 10⁵ + 1.0 × 10⁵."
+  ],
+  "explanation": "Absolute pressure is the sum of atmospheric and hydrostatic pressure: P = P₀ + rho g h = 1.0 × 10⁵ + 1,000 × 10 × 10 = 2.0 × 10⁵ Pa. The answer of 1.0 × 10⁵ Pa considers only the water column and forgets the atmosphere. The answer of 1.1 × 10⁶ Pa gets the power of ten of the column wrong (rho g h is 10⁵, not 10⁶). The answer of 1.1 × 10⁵ Pa assumes only 1,000 Pa per meter, when each meter of water adds rho g = 10,000 Pa."
+ },
+ "67c302bb-9e68-c218-d579-26d68b5f78c7": {
+  "prompt": "For the reaction A + B → products, initial measurements gave: Exp. 1: [A] = 0.20 mol/L and [B] = 0.20 mol/L, v = 4.0 mol/(L·s); Exp. 2: [A] = 0.40 and [B] = 0.20, v = 4.0; Exp. 3: [A] = 0.20 and [B] = 0.60, v = 36.0. What will the rate be, in mol/(L·s), when [A] = 0.60 mol/L and [B] = 0.40 mol/L?",
+  "options": [
+   "24 mol/(L·s)",
+   "4 mol/(L·s)",
+   "36 mol/(L·s)",
+   "16 mol/(L·s)"
+  ],
+  "explanation": "Solution: Exp. 1→2 ([A]×2): v ×1 → order 0 in A. Exp. 1→3 ([B]×3): v ×9 → order 2 in B. Then v = 4.0·3⁰·2² = 16.0 mol/(L·s). The correct value is 16 mol/(L·s). The other values come from common reasoning errors: 36 mol/(L·s) comes from swapping the reaction orders of A and B; 24 mol/(L·s) comes from assuming order 1 for both reactants (rate proportional to each concentration); 4 mol/(L·s) comes from ignoring the influence of [B] on the rate. Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "6852e71a-b152-4670-9f3a-fbf6c0e0ff08": {
+  "prompt": "A solid cube with 10 cm edges is fully immersed in water (density 1000 kg/m³; g = 10 m/s²). What is the buoyant force on the cube?",
+  "options": [
+   "0.1 N",
+   "1 N",
+   "10 N",
+   "100 N"
+  ],
+  "explanation": "Buoyancy is E = d·V·g. The volume of the cube is (0.1 m)³ = 0.001 m³, and since it is fully submerged, the volume of water displaced is that same volume. Thus, E = 1000 × 0.001 × 10 = 10 N. The values 0.1 N, 1 N, and 100 N result from power-of-ten errors, such as using the edge in cm without converting to meters."
+ },
+ "68b54cb6-4b71-12dd-3f9a-65df86dacea9": {
+  "prompt": "To pay off a debt, a person will need R$ 9,504.00 in 3 months. If the person invests today at 20% compound interest per month, how much must be invested today (present value)?",
+  "options": [
+   "R$ 5,940.00",
+   "R$ 5,500.00",
+   "R$ 7,920.00",
+   "R$ 4,866.05"
+  ],
+  "explanation": "Solution: C = M/(1+i)ⁿ = 9,504.00/1.7280 = R$ 5,500.00. The correct value is R$ 5,500.00. The other values result from common reasoning errors: R$ 5,940.00 comes from someone who used simple interest to discount the future amount; R$ 7,920.00 comes from someone who discounted only one period, ignoring the full term; R$ 4,866.05 comes from someone who applied the rate as a direct discount on the amount each month. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "693d256f-bf81-92fe-ae19-830aa4314bb6": {
+  "prompt": "A principal of R$ 7,500.00 grew to R$ 25,312.50 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "23.46%",
+   "50.00%",
+   "79.17%",
+   "237.50%"
+  ],
+  "explanation": "Solution: (1+i)³ = 25,312.50/7,500.00 = 3.3750; i = 50%. The correct value is 50.00%. The other values result from common reasoning errors: 79.17% comes from someone who divided the total gain by 3, as with simple interest; 237.50% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 23.46% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "69bf5571-81a1-8051-ef28-eb74271ef9d0": {
+  "prompt": "In an auditorium, the first row has 10 seats and each following row has 2 more seats than the preceding one. How many seats are in row 8?",
+  "options": [
+   "22",
+   "26",
+   "24",
+   "16"
+  ],
+  "explanation": "Solution: aₙ = a₁ + (n − 1)·r = 10 + 7·2 = 24. The correct value is 24. The other values result from common reasoning errors: 26 comes from someone who added n·r instead of (n − 1)·r (counted one extra difference); 22 comes from someone who used n − 2 differences; 16 comes from someone who multiplied the row number by the common difference, forgetting the first term. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "69d4126d-baa4-4a27-beb6-cda3e1a0759b": {
+  "prompt": "In each cycle, the sodium-potassium pump typically transports:",
+  "options": [
+   "3 sodium ions in and 2 potassium ions out",
+   "2 sodium ions out and 3 potassium ions in",
+   "3 sodium ions out of the cell and 2 potassium ions in",
+   "1 sodium ion out and 1 potassium ion in"
+  ],
+  "explanation": "The classic ratio is 3 Na⁺ out and 2 K⁺ in for each ATP molecule consumed, which maintains the electrochemical gradient of the membrane. The options that reverse the direction of the ions or propose a 1-to-1 ratio do not describe the sodium-potassium pump."
+ },
+ "6a49726d-589f-6f34-f17d-dca781fc7a04": {
+  "prompt": "A principal of R$ 12,000.00 grew to R$ 15,972.00 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "33.10%",
+   "10.00%",
+   "11.03%",
+   "8.29%"
+  ],
+  "explanation": "Solution: (1+i)³ = 15,972.00/12,000.00 = 1.3310; i = 10%. The correct value is 10.00%. The other values result from common reasoning errors: 11.03% comes from someone who divided the total gain by 3, as with simple interest; 33.10% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 8.29% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "6c02dd06-91c5-c06d-2587-3e07ecbc3d65": {
+  "prompt": "A radioactive sample contains 1,600 g of an isotope whose half-life is 3 days. How many grams remain after 12 days?",
+  "options": [
+   "800 g",
+   "400 g",
+   "100 g",
+   "50 g"
+  ],
+  "explanation": "Solution: 12 days = 4 half-lives; 1,600/2⁴ = 100.00 g. The correct value is 100 g. The other values come from common reasoning errors: 400 g comes from dividing the mass by the number of half-lives instead of dividing by 2 for each one; 800 g comes from counting only one half-life; 50 g comes from counting one half-life too many. Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "6d798f98-ec07-4bce-d242-99720a4cdd8d": {
+  "prompt": "A principal of R$ 6,500.00 grew to R$ 8,651.50 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "33.10%",
+   "11.03%",
+   "8.29%",
+   "10.00%"
+  ],
+  "explanation": "Solution: (1+i)³ = 8,651.50/6,500.00 = 1.3310; i = 10%. The correct value is 10.00%. The other values result from common reasoning errors: 11.03% comes from someone who divided the total gain by 3, as with simple interest; 33.10% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 8.29% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "6ff9de4d-049b-1743-7436-3c6ac008ef2b": {
+  "prompt": "In biology, the cell is considered the structural and functional unit of living beings. This means that, with the exception of viruses, which are not cellular:",
+  "options": [
+   "multicellular living beings are made of cells, and unicellular ones are made of isolated organelles.",
+   "living beings are made of one or more cells, which carry out the vital functions.",
+   "living beings are made of cells, and the vital functions are carried out by the organism, not by the cell.",
+   "living beings are made of cells, which originate by spontaneous generation from raw matter."
+  ],
+  "explanation": "Cell theory states that living beings are made of one or more cells, and it is in the cell that the vital functions take place. \"multicellular living beings are made of cells, and unicellular ones are made of isolated organelles\" is wrong: unicellular organisms are a single complete cell, not isolated organelles. \"living beings are made of cells, which originate by spontaneous generation from raw matter\" is wrong: every cell originates from a preexisting cell, and spontaneous generation has been refuted. \"living beings are made of cells, and the vital functions are carried out by the organism, not by the cell\" is wrong: the cell is the functional unit, so the vital functions take place in it."
+ },
+ "70978f95-5702-4fdd-0afb-d71afc6b54b7": {
+  "prompt": "A Carnot heat engine operates between reservoirs at 600 K and 300 K and receives 1000 J of heat from the hot reservoir in each cycle. What is the work done per cycle?",
+  "options": [
+   "500 J",
+   "700 J",
+   "300 J",
+   "1000 J"
+  ],
+  "explanation": "The Carnot efficiency is η = 1 − T₂/T₁ = 1 − 300/600 = 0.5; the work is W = η·Q₁ = 500 J. The value 1000 J assumes 100% efficiency, which is impossible. The value 300 J uses the efficiency as 0.3, with no connection to the data. The value 700 J uses η = 0.7, resulting from an error in calculating the temperature ratio."
+ },
+ "72782f34-75d0-0045-48c2-0de145834ec7": {
+  "prompt": "For the reaction A + B → products, initial measurements gave: Exp. 1: [A] = 0.50 mol/L and [B] = 0.10 mol/L, v = 1.0 mol/(L·s); Exp. 2: [A] = 1.00 and [B] = 0.10, v = 1.0; Exp. 3: [A] = 0.50 and [B] = 0.30, v = 3.0. What will the rate be, in mol/(L·s), when [A] = 2.00 mol/L and [B] = 0.30 mol/L?",
+  "options": [
+   "4 mol/(L·s)",
+   "1 mol/(L·s)",
+   "12 mol/(L·s)",
+   "3 mol/(L·s)"
+  ],
+  "explanation": "Solution: Exp. 1→2 ([A]×2): v ×1 → order 0 in A. Exp. 1→3 ([B]×3): v ×3 → order 1 in B. Then v = 1.0·4⁰·3¹ = 3.0 mol/(L·s). The correct value is 3 mol/(L·s). The other values come from common reasoning errors: 4 mol/(L·s) comes from swapping the reaction orders of A and B; 12 mol/(L·s) comes from assuming order 1 for both reactants (rate proportional to each concentration); 1 mol/(L·s) comes from ignoring the influence of [B] on the rate. Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "727cee6b-e3e1-11ea-1e48-20e0a9ce0557": {
+  "prompt": "A radioactive sample contains 6,400 g of an isotope whose half-life is 10 days. How many grams remain after 40 days?",
+  "options": [
+   "400 g",
+   "3,200 g",
+   "1,600 g",
+   "200 g"
+  ],
+  "explanation": "Solution: 40 days = 4 half-lives; 6,400/2⁴ = 400.00 g. The correct value is 400 g. The other values come from common reasoning errors: 1,600 g comes from dividing the mass by the number of half-lives instead of dividing by 2 for each one; 3,200 g comes from counting only one half-life; 200 g comes from counting one half-life too many. Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "743a30c1-43a6-04c4-79c8-f3d9f8071630": {
+  "prompt": "A principal of R$ 1,000.00 grew to R$ 1,331.00 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "10.00%",
+   "8.29%",
+   "33.10%",
+   "11.03%"
+  ],
+  "explanation": "Solution: (1+i)³ = 1,331.00/1,000.00 = 1.3310; i = 10%. The correct value is 10.00%. The other values result from common reasoning errors: 11.03% comes from someone who divided the total gain by 3, as with simple interest; 33.10% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 8.29% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "74c79356-34f1-7e2e-1430-28a7b52ceab8": {
+  "prompt": "An IEEE 754 single-precision number has sign 0, exponent 10000010 and mantissa 01000000000000000000000. With bias 127, what is its value?",
+  "options": [
+   "8.25",
+   "5.0",
+   "20.0",
+   "10.0"
+  ],
+  "explanation": "Exponent 130-127 = 3; significand 1.01 (binary) = 1.25; value = 1.25×2³ = 10. Incorrect: 20 comes from using bias 126; 5 from bias 128; 8.25 adds 2³ to the fraction 0.25, omitting multiplication of the significand (with the implicit 1) by the power."
+ },
+ "753c0ed5-7601-fc2c-6ef3-72090bd3c630": {
+  "prompt": "For the reaction A + B → products, initial measurements gave: Exp. 1: [A] = 0.50 mol/L and [B] = 0.20 mol/L, v = 3.0 mol/(L·s); Exp. 2: [A] = 1.00 and [B] = 0.20, v = 3.0; Exp. 3: [A] = 0.50 and [B] = 0.60, v = 9.0. What will the rate be, in mol/(L·s), when [A] = 2.00 mol/L and [B] = 0.60 mol/L?",
+  "options": [
+   "36 mol/(L·s)",
+   "9 mol/(L·s)",
+   "12 mol/(L·s)",
+   "3 mol/(L·s)"
+  ],
+  "explanation": "Solution: Exp. 1→2 ([A]×2): v ×1 → order 0 in A. Exp. 1→3 ([B]×3): v ×3 → order 1 in B. Then v = 3.0·4⁰·3¹ = 9.0 mol/(L·s). The correct value is 9 mol/(L·s). The other values come from common reasoning errors: 12 mol/(L·s) comes from swapping the reaction orders of A and B; 36 mol/(L·s) comes from assuming order 1 for both reactants (rate proportional to each concentration); 3 mol/(L·s) comes from ignoring the influence of [B] on the rate. Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "75da77f4-bb67-abe4-b03e-9761db51ca8f": {
+  "prompt": "A fair coin is tossed 9 times. What is the probability, as a percentage, of getting exactly 1 head?",
+  "options": [
+   "450.00%",
+   "1.76%",
+   "0.20%",
+   "11.11%"
+  ],
+  "explanation": "Solution: P = C(9.1)/2⁹ = 9/512 = 1.76%. The correct value is 1.76%. The other values result from common reasoning errors: 0.20% comes from someone who considered only one sequence without counting the possible combinations; 11.11% comes from someone who reported the ratio k/n instead of the binomial probability; 450.00% comes from someone who divided the combinations by 2^k instead of 2ⁿ. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "777ed7ff-8664-6c0a-c8fb-a7c3a836a9b8": {
+  "prompt": "In industrial regions, rain can have a pH much lower than that of natural rain. The main origin of this phenomenon, associated with the burning of fossil fuels containing sulfur, is",
+  "options": [
+   "the dissolution of excess CO₂, which alone lowers the pH of rain to values close to 2",
+   "the emission of CFCs, which react with rainwater forming hydrochloric acid",
+   "the evaporation of seawater, which releases NaCl into the atmosphere and acidifies rain",
+   "the oxidation of emitted SO₂ to SO₃, which reacts with rainwater forming sulfuric acid"
+  ],
+  "explanation": "Burning fuels containing sulfur releases SO₂, which is oxidized to SO₃, which with water forms H₂SO₄, a strong acid that greatly lowers the pH. CO₂ forms carbonic acid, which is weak, and brings the pH of natural rain to about 5.6, far from 2. CFCs affect the ozone layer and are not a relevant source of acidity. NaCl is a salt of a strong acid and a strong base, and does not significantly change the pH of rain."
+ },
+ "789bb2c7-4985-5f2d-adad-d38ecdbe399b": {
+  "prompt": "For the reaction A + B → products, initial measurements gave: Exp. 1: [A] = 0.10 mol/L and [B] = 0.10 mol/L, v = 4.0 mol/(L·s); Exp. 2: [A] = 0.20 and [B] = 0.10, v = 16.0; Exp. 3: [A] = 0.10 and [B] = 0.30, v = 12.0. What will the rate be, in mol/(L·s), when [A] = 0.40 mol/L and [B] = 0.30 mol/L?",
+  "options": [
+   "48 mol/(L·s)",
+   "64 mol/(L·s)",
+   "144 mol/(L·s)",
+   "192 mol/(L·s)"
+  ],
+  "explanation": "Solution: Exp. 1→2 ([A]×2): v ×4 → order 2 in A. Exp. 1→3 ([B]×3): v ×3 → order 1 in B. Then v = 4.0·4²·3¹ = 192.0 mol/(L·s). The correct value is 192 mol/(L·s). The other values come from common reasoning errors: 144 mol/(L·s) comes from swapping the reaction orders of A and B; 48 mol/(L·s) comes from assuming order 1 for both reactants (rate proportional to each concentration); 64 mol/(L·s) comes from ignoring the influence of [B] on the rate. Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "789fdb4d-7756-989c-0660-2e979b8f4516": {
+  "prompt": "In a dangerous situation, a person feels the heart speed up, the pupils dilate, and breathing become faster. These responses are mainly commanded by the division of the autonomic nervous system called the",
+  "options": [
+   "enteric, which controls only the movements and secretions of the digestive tract.",
+   "parasympathetic, which prepares the body for rest and digestion.",
+   "somatic, which voluntarily controls the skeletal muscles.",
+   "sympathetic, which prepares the body for situations of alert and fight or flight."
+  ],
+  "explanation": "The sympathetic division of the autonomic system speeds up the heart, dilates the pupils, and increases the respiratory rate, preparing the body to react to danger. The option «parasympathetic, which prepares the body for rest and digestion» describes the parasympathetic division, which slows the heartbeat and favors digestion and rest. The option «somatic, which voluntarily controls the skeletal muscles» is the somatic division, which is voluntary, and the responses described are involuntary. The option «enteric, which controls only the movements and secretions of the digestive tract» refers to the enteric division, restricted to the digestive tract, which does not command the heart, pupils, or breathing."
+ },
+ "78a9d641-5561-8d73-1dfb-44fa3c23f511": {
+  "prompt": "For the reaction A + B → products, initial measurements gave: Exp. 1: [A] = 0.10 mol/L and [B] = 0.10 mol/L, v = 2.0 mol/(L·s); Exp. 2: [A] = 0.20 and [B] = 0.10, v = 2.0; Exp. 3: [A] = 0.10 and [B] = 0.30, v = 18.0. What will the rate be, in mol/(L·s), when [A] = 0.40 mol/L and [B] = 0.20 mol/L?",
+  "options": [
+   "2 mol/(L·s)",
+   "8 mol/(L·s)",
+   "32 mol/(L·s)",
+   "16 mol/(L·s)"
+  ],
+  "explanation": "Solution: Exp. 1→2 ([A]×2): v ×1 → order 0 in A. Exp. 1→3 ([B]×3): v ×9 → order 2 in B. Then v = 2.0·4⁰·2² = 8.0 mol/(L·s). The correct value is 8 mol/(L·s). The other values come from common reasoning errors: 32 mol/(L·s) comes from swapping the reaction orders of A and B; 16 mol/(L·s) comes from assuming order 1 for both reactants (rate proportional to each concentration); 2 mol/(L·s) comes from ignoring the influence of [B] on the rate. Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "78aa1453-e911-4048-4a4e-b0ae83eb55d1": {
+  "prompt": "A 64-bit data bus operates at 100 MHz, with one transfer per cycle and no overhead. The maximum transfer rate is (1 MB = 10⁶ bytes):",
+  "options": [
+   "6,400 MB/s",
+   "1,600 MB/s",
+   "100 MB/s",
+   "800 MB/s"
+  ],
+  "explanation": "Rate = width in bytes × frequency = 8 B × 100e6 = 800 MB/s. Incorrect: 6,400 MB/s uses bits instead of bytes; 100 MB/s ignores the bus width; 1,600 MB/s would double the rate, but the question specifies one transfer per cycle."
+ },
+ "78c1a428-b3c8-c57d-ccb7-a060986d645a": {
+  "prompt": "A /22 network is divided into subnets by borrowing 6 bits from the host portion. How many subnets are created?",
+  "options": [
+   "64",
+   "6",
+   "128",
+   "62"
+  ],
+  "explanation": "Solution: 2⁶ = 64 subnets. The correct value is 64. The other values result from common reasoning errors: 6 comes from someone who reported the number of borrowed bits; 62 comes from someone who deducted 2 subnets under the old rule (CIDR allows them); 128 comes from someone who counted one extra borrowed bit. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "79062779-5807-bbbb-88b1-8ec6bb7e429a": {
+  "prompt": "A principal of R$ 4,500.00 grew to R$ 15,187.50 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "50.00%",
+   "23.46%",
+   "237.50%",
+   "79.17%"
+  ],
+  "explanation": "Solution: (1+i)³ = 15,187.50/4,500.00 = 3.3750; i = 50%. The correct value is 50.00%. The other values result from common reasoning errors: 79.17% comes from someone who divided the total gain by 3, as with simple interest; 237.50% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 23.46% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "79c71507-b462-4a6e-e28f-379ecf7d65b4": {
+  "prompt": "Water flows through a pipe of diameter 10 cm at a speed of 2 m/s and passes into a section of diameter 5 cm. Considering steady flow of an incompressible liquid, what is the speed in the narrower section?",
+  "options": [
+   "4.0 m/s",
+   "2.0 m/s",
+   "8.0 m/s",
+   "16.0 m/s"
+  ],
+  "explanation": "By continuity, A₁·v₁ = A₂·v₂, and area varies with the square of the diameter: v₂ = 2·(10/5)² = 8.0 m/s. The value 4.0 m/s uses the ratio of the diameters without squaring it. The value 16.0 m/s raises it to the cube, confusing area with volume. The value 2.0 m/s assumes constant speed, ignoring the reduction in cross section."
+ },
+ "7a4e9c0b-6af8-31fe-b01d-560b1cb921e6": {
+  "prompt": "A system uses virtual memory with 32-bit virtual addresses and 4 KiB pages. How many virtual pages exist in the address space?",
+  "options": [
+   "4,096",
+   "1,048,576",
+   "1,024",
+   "4,194,304"
+  ],
+  "explanation": "4 KiB pages use a 12-bit offset; the page number has 32-12 = 20 bits, hence 2²⁰ = 1,048,576 pages. Incorrect: 4,096 is the page size in bytes (2¹²); 4,194,304 is 2²² (10-bit offset); 1,024 is 2¹⁰."
+ },
+ "7b2a315d-15e1-97c2-a511-b65a2bed5d26": {
+  "prompt": "A bacterium divides by binary fission every 20 minutes under ideal culture conditions, with no mortality. A flask is inoculated with 5 bacteria. How many bacteria will be in the flask after 3 hours?",
+  "options": [
+   "300 bacteria, because the population grows linearly, rather than doubling each generation.",
+   "2,560 bacteria, because 9 generations occur and the population doubles in each generation.",
+   "45 bacteria, because the population gains 5 individuals every 20 minutes.",
+   "5,120 bacteria, because the population doubles every 20 minutes for 10 generations."
+  ],
+  "explanation": "In 3 hours (180 minutes), 180/20 = 9 generations occur. Since the population doubles each generation, N = 5 × 2⁹ = 5 × 512 = 2,560. Growth is exponential, not linear, ruling out 300 and 45, which treat growth as linear rather than as doubling. The answer 5,120 uses 10 generations, counting one more than the available time allows, or is equivalent to starting with 10 bacteria."
+ },
+ "7b63c9ab-b4be-4e6d-8dcb-0fb0fb95c867": {
+  "prompt": "A projectile is launched at 20 m/s at 30 degrees to the horizontal (g = 10 m/s², sin 30° = 0.5). What maximum height does it reach?",
+  "options": [
+   "2.5 m",
+   "5 m",
+   "10 m",
+   "20 m"
+  ],
+  "explanation": "Only the vertical component of the velocity determines the maximum height: vy = 20 × sin 30° = 20 × 0.5 = 10 m/s. At the highest point vy = 0, so vy² = 2·g·h and h = vy²/(2g) = 100/20 = 5 m. Using the total velocity of 20 m/s would give 20 m, a value that ignores the launch angle, and 10 m and 2.5 m come from errors in applying the formula."
+ },
+ "7bf1c7ba-b36f-dfec-67bd-89ecbd3126d0": {
+  "prompt": "To pay off a debt, a person will need R$ 9,982.50 in 3 months. If the person invests today at 10% compound interest per month, how much must be invested today (present value)?",
+  "options": [
+   "R$ 7,500.00",
+   "R$ 7,678.85",
+   "R$ 9,075.00",
+   "R$ 7,277.24"
+  ],
+  "explanation": "Solution: C = M/(1+i)ⁿ = 9,982.50/1.3310 = R$ 7,500.00. The correct value is R$ 7,500.00. The other values result from common reasoning errors: R$ 7,678.85 comes from someone who used simple interest to discount the future amount; R$ 9,075.00 comes from someone who discounted only one period, ignoring the full term; R$ 7,277.24 comes from someone who applied the rate as a direct discount on the amount each month. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "7bfb1103-2d79-fd59-0ba7-0ba790052012": {
+  "prompt": "What is the official (IUPAC) name of the hydrocarbon with the structural formula CH₃-CH₂-CH(CH₃)-CH₂-CH₃?",
+  "options": [
+   "3-methylhexane, since the main chain has six carbons and the methyl is on carbon 3.",
+   "2-methylpentane, since the main chain has five carbons and the methyl is on carbon 2.",
+   "3-methylpentane, since the main chain has five carbons and the methyl is on carbon 3.",
+   "2-ethylbutane, since the main chain has four carbons and there is an ethyl on carbon 2."
+  ],
+  "explanation": "The longest continuous chain has five carbons (pentane), and the methyl branch is on the central carbon, the third, counting from either the left or the right: 3-methylpentane. In 2-ethylbutane, a main chain shorter than the longest one is chosen, which goes against the rule. In 2-methylpentane, the methyl would be on a different carbon from what the formula shows. In 3-methylhexane, there would be one more carbon than the compound contains."
+ },
+ "7ea569d0-c281-2388-a24d-2ca5e40c2d41": {
+  "prompt": "A radioactive sample contains 1,600 g of an isotope whose half-life is 10 days. How many grams remain after 30 days?",
+  "options": [
+   "800 g",
+   "533.33 g",
+   "100 g",
+   "200 g"
+  ],
+  "explanation": "Solution: 30 days = 3 half-lives; 1,600/2³ = 200.00 g. The correct value is 200 g. The other values come from common reasoning errors: 533.33 g comes from dividing the mass by the number of half-lives instead of dividing by 2 for each one; 800 g comes from counting only one half-life; 100 g comes from counting one half-life too many. Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "7fd2ba0a-8861-442a-fa2c-bbb295ab73be": {
+  "prompt": "A principal of R$ 9,500.00 grew to R$ 12,644.50 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "33.10%",
+   "11.03%",
+   "10.00%",
+   "8.29%"
+  ],
+  "explanation": "Solution: (1+i)³ = 12,644.50/9,500.00 = 1.3310; i = 10%. The correct value is 10.00%. The other values result from common reasoning errors: 11.03% comes from someone who divided the total gain by 3, as with simple interest; 33.10% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 8.29% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "7fe02879-081f-2765-d142-d3fea9c6c8b4": {
+  "prompt": "By Kepler's third law, the square of a planet's orbital period T is proportional to the cube of the mean radius a of its orbit. In units of years and astronomical units (AU), T² = a³. A hypothetical planet in a system with a Sun-like star has a period of 8 years. What is the mean radius of its orbit?",
+  "options": [
+   "8 AU, because the mean radius, in AU, is equal to the period in years.",
+   "4 AU, because a³ = 8 × 8 = 64 and the cube root of 64 is 4.",
+   "64 AU, because the radius is equal to the square of the period, T².",
+   "2 AU, because the radius is the cube root of the period, that is, of 8."
+  ],
+  "explanation": "With T = 8 years, T² = 64, and since T² = a³, the radius is a = cube root of 64 = 4 AU. The 8 AU answer assumes, without basis, that the radius is equal to the period. The 2 AU answer applies the cube root to the period and forgets to square it first. The 64 AU answer confuses T² with a, forgetting that this value is a³ and that the cube root still has to be taken."
+ },
+ "7fe418b2-a413-bd1d-60ef-3593e9ec686b": {
+  "prompt": "For the reaction A + B → products, initial measurements gave: Exp. 1: [A] = 0.50 mol/L and [B] = 0.50 mol/L, v = 4.0 mol/(L·s); Exp. 2: [A] = 1.00 and [B] = 0.50, v = 8.0; Exp. 3: [A] = 0.50 and [B] = 1.50, v = 36.0. What will the rate be, in mol/(L·s), when [A] = 2.00 mol/L and [B] = 1.00 mol/L?",
+  "options": [
+   "64 mol/(L·s)",
+   "16 mol/(L·s)",
+   "32 mol/(L·s)",
+   "128 mol/(L·s)"
+  ],
+  "explanation": "Solution: Exp. 1→2 ([A]×2): v ×2 → order 1 in A. Exp. 1→3 ([B]×3): v ×9 → order 2 in B. Then v = 4.0·4¹·2² = 64.0 mol/(L·s). The correct value is 64 mol/(L·s). The other values come from common reasoning errors: 128 mol/(L·s) comes from swapping the reaction orders of A and B; 32 mol/(L·s) comes from assuming order 1 for both reactants (rate proportional to each concentration); 16 mol/(L·s) comes from ignoring the influence of [B] on the rate. Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "80773202-b182-fecc-2df3-3fffe01cc832": {
+  "prompt": "Two point charges, of 3 µC and 4 µC, are separated by 0.3 m in a vacuum. Considering k = 9·10⁹ N·m²/C², what is the magnitude of the interaction force between them?",
+  "options": [
+   "0.12 N",
+   "10.80 N",
+   "1.20 N",
+   "0.36 N"
+  ],
+  "explanation": "By Coulomb's law, F = k·q₁·q₂/d² = 9·10⁹·12·10⁻¹²/0.09 = 1.20 N. The value 0.36 N does not square the distance. The value 10.80 N uses d = 0.1 m. The value 0.12 N gets the power of ten in the denominator wrong."
+ },
+ "812cafd6-adf9-46c7-861e-ac3ed6dab9a0": {
+  "prompt": "Choose the option with the preposition required by the Portuguese adjective \"ansioso\":",
+  "options": [
+   "Os alunos estavam ansiosos com boas notícias.",
+   "Os alunos estavam ansiosos de boas notícias.",
+   "Os alunos estavam ansiosos por boas notícias.",
+   "Os alunos estavam ansiosos em boas notícias."
+  ],
+  "explanation": "The adjective \"ansioso\", in the sense of expectation, requires the preposition \"por\": \"ansioso por algo\". In standard school grammar, \"com\", \"de\", and \"em\" are not the expected government with this meaning."
+ },
+ "816f5d22-bd2e-316d-a0e8-5acec7c14016": {
+  "prompt": "For the reaction A + B → products, initial measurements gave: Exp. 1: [A] = 0.10 mol/L and [B] = 0.50 mol/L, v = 2.0 mol/(L·s); Exp. 2: [A] = 0.20 and [B] = 0.50, v = 4.0; Exp. 3: [A] = 0.10 and [B] = 1.50, v = 18.0. What will the rate be, in mol/(L·s), when [A] = 0.40 mol/L and [B] = 1.00 mol/L?",
+  "options": [
+   "8 mol/(L·s)",
+   "16 mol/(L·s)",
+   "64 mol/(L·s)",
+   "32 mol/(L·s)"
+  ],
+  "explanation": "Solution: Exp. 1→2 ([A]×2): v ×2 → order 1 in A. Exp. 1→3 ([B]×3): v ×9 → order 2 in B. Then v = 2.0·4¹·2² = 32.0 mol/(L·s). The correct value is 32 mol/(L·s). The other values come from common reasoning errors: 64 mol/(L·s) comes from swapping the reaction orders of A and B; 16 mol/(L·s) comes from assuming order 1 for both reactants (rate proportional to each concentration); 8 mol/(L·s) comes from ignoring the influence of [B] on the rate. Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "81d2beea-44ca-5bf3-f348-bca9e26bfc02": {
+  "prompt": "A /8 network is divided into subnets by borrowing 3 bits from the host portion. How many subnets are created?",
+  "options": [
+   "3",
+   "6",
+   "16",
+   "8"
+  ],
+  "explanation": "Solution: 2³ = 8 subnets. The correct value is 8. The other values result from common reasoning errors: 3 comes from someone who reported the number of borrowed bits; 6 comes from someone who deducted 2 subnets under the old rule (CIDR allows them); 16 comes from someone who counted one extra borrowed bit. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "81e6204a-1133-1829-6875-a2e7a1cf0b26": {
+  "prompt": "How many rows are in the truth table of a compound proposition formed from 3 distinct simple propositions?",
+  "options": [
+   "8",
+   "6",
+   "9",
+   "7"
+  ],
+  "explanation": "Solution: Number of rows = 2³ = 8. The correct value is 8. The other values result from common reasoning errors: 6 comes from someone who multiplied the number of propositions by 2; 9 comes from someone who squared the number of propositions; 7 comes from someone who deducted one row. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "82bdbecc-84d9-4189-fa1e-36f6604a8a00": {
+  "prompt": "Paracetamol is an analgesic whose benzene ring has, in opposite positions, an -OH group and an -NH-CO-CH₃ group. The organic functions corresponding to these groups are, respectively,",
+  "options": [
+   "alcohol and amide",
+   "alcohol and amine",
+   "phenol and amine",
+   "phenol and amide"
+  ],
+  "explanation": "A hydroxyl bonded directly to a carbon of the aromatic ring characterizes a phenol. Nitrogen bonded to a carbonyl (-NH-CO-) forms an amide. Calling the hydroxyl an alcohol ignores that it is attached to the ring, not to a saturated carbon. Calling the nitrogen group an amine ignores the neighboring carbonyl, which changes the chemical behavior of the nitrogen."
+ },
+ "83aab43d-34a9-6e28-a2b7-3f41a3ef9557": {
+  "prompt": "Cooking gas contains propane (C₃H₈), which burns completely in oxygen: C₃H₈ + O₂ → CO₂ + H₂O. Adding up the smallest whole-number coefficients that balance the equation gives",
+  "options": [
+   "11",
+   "13",
+   "12",
+   "26"
+  ],
+  "explanation": "Balancing: 3 carbons form 3 CO₂; 8 hydrogens form 4 H₂O; the oxygens in the products are 6 + 4 = 10, which requires 5 O₂. The coefficients are 1, 5, 3, and 4, and they add up to 13. The value 11 results from using 3 O₂, balancing only the oxygen of CO₂. The value 12 results from using 4 O₂. The value 26 adds the coefficients of a doubled equation, which are not the smallest integers."
+ },
+ "848c17da-5373-f54a-a977-4b9e398bfb86": {
+  "prompt": "In an auditorium, the first row has 12 seats and each following row has 3 more seats than the preceding one. How many seats are in row 10?",
+  "options": [
+   "30",
+   "36",
+   "42",
+   "39"
+  ],
+  "explanation": "Solution: aₙ = a₁ + (n − 1)·r = 12 + 9·3 = 39. The correct value is 39. The other values result from common reasoning errors: 42 comes from someone who added n·r instead of (n − 1)·r (counted one extra difference); 36 comes from someone who used n − 2 differences; 30 comes from someone who multiplied the row number by the common difference, forgetting the first term. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "84fc2d14-a36a-093a-4baa-2eabf39ea428": {
+  "prompt": "To pay for a renovation, a person will need R$ 10,248.70 in 4 months. If the person invests today at 10% compound interest per month, how much must be invested today (present value)?",
+  "options": [
+   "R$ 9,317.00",
+   "R$ 6,724.17",
+   "R$ 7,000.00",
+   "R$ 7,320.50"
+  ],
+  "explanation": "Solution: C = M/(1+i)ⁿ = 10,248.70/1.4641 = R$ 7,000.00. The correct value is R$ 7,000.00. The other values result from common reasoning errors: R$ 7,320.50 comes from someone who used simple interest to discount the future amount; R$ 9,317.00 comes from someone who discounted only one period, ignoring the full term; R$ 6,724.17 comes from someone who applied the rate as a direct discount on the amount each month. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "859e9aba-858e-5da0-1d71-306d4f5af2d3": {
+  "prompt": "A principal of R$ 2,500.00 grew to R$ 8,437.50 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "237.50%",
+   "79.17%",
+   "23.46%",
+   "50.00%"
+  ],
+  "explanation": "Solution: (1+i)³ = 8,437.50/2,500.00 = 3.3750; i = 50%. The correct value is 50.00%. The other values result from common reasoning errors: 79.17% comes from someone who divided the total gain by 3, as with simple interest; 237.50% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 23.46% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "85aec0aa-e5c1-ac04-7329-a8c605ccef50": {
+  "prompt": "A /20 network is divided into subnets by borrowing 4 bits from the host portion. How many subnets are created?",
+  "options": [
+   "32",
+   "16",
+   "14",
+   "4"
+  ],
+  "explanation": "Solution: 2⁴ = 16 subnets. The correct value is 16. The other values result from common reasoning errors: 4 comes from someone who reported the number of borrowed bits; 14 comes from someone who deducted 2 subnets under the old rule (CIDR allows them); 32 comes from someone who counted one extra borrowed bit. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "887e8221-a4f2-cef4-e5f9-9363e6f70492": {
+  "prompt": "Methane burns according to CH₄ + 2 O₂ → CO₂ + 2 H₂O. Molar masses: CH₄ = 16 g/mol, CO₂ = 44 g/mol, and H₂O = 18 g/mol. What is the mass of CO₂ produced in the complete combustion of 32 g of methane?",
+  "options": [
+   "44 g",
+   "88 g",
+   "176 g",
+   "72 g"
+  ],
+  "explanation": "32 g of CH₄ corresponds to 2 mol, and the ratio is 1 CH₄ to 1 CO₂, so 2 mol of CO₂ are formed, or 2 × 44 = 88 g. The value 44 g considers only 1 mol. The value 176 g multiplies by the coefficient 2 of water, using the wrong ratio. The value 72 g is the mass of water formed (4 mol x 18 g/mol), and not that of the requested carbon dioxide."
+ },
+ "89a1d9a3-f30c-656d-98c4-4aed0ec1f0fa": {
+  "prompt": "A person invests R$ 2,500 at compound interest of 4% per month, with no new deposits. What will the accumulated amount be after 6 months?",
+  "options": [
+   "R$ 3,100.00",
+   "R$ 663.30",
+   "R$ 3,289.83",
+   "R$ 3,163.30"
+  ],
+  "explanation": "Solution: Accumulated amount = C·(1 + i)ⁿ = 2,500·(1.04)⁶ = R$ 3,163.30. The correct value is R$ 3,163.30. The other values result from common reasoning errors: R$ 3,100.00 comes from someone who applied simple interest (C·(1 + i·n)), ignoring that each month's interest also earns interest; R$ 663.30 comes from someone who calculated only accumulated interest and forgot to add the initial principal; R$ 3,289.83 comes from someone who compounded one extra period (exponent n + 1 instead of n). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "8afd804f-14b7-6aa1-070c-54ab1db54323": {
+  "prompt": "A principal of R$ 11,500.00 grew to R$ 16,560.00 in 2 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "15.28%",
+   "44.00%",
+   "22.00%",
+   "20.00%"
+  ],
+  "explanation": "Solution: (1+i)² = 16,560.00/11,500.00 = 1.4400; i = 20%. The correct value is 20.00%. The other values result from common reasoning errors: 22.00% comes from someone who divided the total gain by 2, as with simple interest; 44.00% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 15.28% comes from someone who used the accumulated amount as the calculation base and divided by 2. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "8b315526-caba-0b59-d885-b5c7757b3bea": {
+  "prompt": "For the reaction A + B → products, initial measurements gave: Exp. 1: [A] = 0.50 mol/L and [B] = 0.10 mol/L, v = 2.0 mol/(L·s); Exp. 2: [A] = 1.00 and [B] = 0.10, v = 4.0; Exp. 3: [A] = 0.50 and [B] = 0.30, v = 18.0. What will the rate be, in mol/(L·s), when [A] = 2.00 mol/L and [B] = 0.20 mol/L?",
+  "options": [
+   "8 mol/(L·s)",
+   "64 mol/(L·s)",
+   "16 mol/(L·s)",
+   "32 mol/(L·s)"
+  ],
+  "explanation": "Solution: Exp. 1→2 ([A]×2): v ×2 → order 1 in A. Exp. 1→3 ([B]×3): v ×9 → order 2 in B. Then v = 2.0·4¹·2² = 32.0 mol/(L·s). The correct value is 32 mol/(L·s). The other values come from common reasoning errors: 64 mol/(L·s) comes from swapping the reaction orders of A and B; 16 mol/(L·s) comes from assuming order 1 for both reactants (rate proportional to each concentration); 8 mol/(L·s) comes from ignoring the influence of [B] on the rate. Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "8c3b47bb-7800-7011-a739-0357a30c1d16": {
+  "prompt": "Consider a laboratory-prepared solution of sulfuric acid (H₂SO₄) 0.0100 mol/L at 25 °C, assuming complete ionization in both steps. Given: log 2 = 0.30. What is the pH of the solution?",
+  "options": [
+   "2.30",
+   "1.70",
+   "12.30",
+   "2.00"
+  ],
+  "explanation": "Solution: [H⁺] = 2·0.0100 = 0.0200 mol/L; since [H⁺] = 2·10⁻², pH = 2 − log 2 = 2 − 0.30 = 1.70. The correct value is 1.70. The other values come from common reasoning errors: 2.00 comes from taking [H⁺] to equal the concentration of the acid, forgetting that each mole releases 2 mol of H⁺; 12.30 comes from calculating the pOH and took it as the pH; 2.30 comes from dividing the concentration by 2 instead of multiplying. Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "8d2d15ab-d737-4632-aa34-d7d205cb3cb0": {
+  "prompt": "What is 2/3 × 3/4?",
+  "options": [
+   "1/2",
+   "5/7",
+   "1/3",
+   "6/7"
+  ],
+  "explanation": "Multiply numerator by numerator and denominator by denominator: 6/12, which simplifies to 1/2."
+ },
+ "8d708341-f909-c150-22e0-7acdf44eddc2": {
+  "prompt": "A principal of R$ 7,000.00 grew to R$ 9,317.00 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "8.29%",
+   "33.10%",
+   "10.00%",
+   "11.03%"
+  ],
+  "explanation": "Solution: (1+i)³ = 9,317.00/7,000.00 = 1.3310; i = 10%. The correct value is 10.00%. The other values result from common reasoning errors: 11.03% comes from someone who divided the total gain by 3, as with simple interest; 33.10% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 8.29% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "8dcebcce-9650-edd1-e4de-851b518175db": {
+  "prompt": "To buy a piece of equipment, a person will need R$ 19,008.00 in 3 months. If the person invests today at 20% compound interest per month, how much must be invested today (present value)?",
+  "options": [
+   "R$ 11,880.00",
+   "R$ 15,840.00",
+   "R$ 11,000.00",
+   "R$ 9,732.10"
+  ],
+  "explanation": "Solution: C = M/(1+i)ⁿ = 19,008.00/1.7280 = R$ 11,000.00. The correct value is R$ 11,000.00. The other values result from common reasoning errors: R$ 11,880.00 comes from someone who used simple interest to discount the future amount; R$ 15,840.00 comes from someone who discounted only one period, ignoring the full term; R$ 9,732.10 comes from someone who applied the rate as a direct discount on the amount each month. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "90ae3e1d-4bb7-281b-96f6-b554dfb33970": {
+  "prompt": "In an auditorium, the first row has 15 seats and each following row has 4 more seats than the preceding one. How many seats are there in total across 10 rows?",
+  "options": [
+   "660",
+   "279",
+   "330",
+   "510"
+  ],
+  "explanation": "Solution: a₁₀ = 51; S = n·(a₁ + aₙ)/2 = 10·(15 + 51)/2 = 330. The correct value is 330. The other values result from common reasoning errors: 510 comes from someone who multiplied the number of rows by the size of the last row, as if all rows had that size; 660 comes from someone who forgot to divide by 2 in the sum formula; 279 comes from someone who forgot to count the last row. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "919673fe-d034-41d3-a1a0-d6432c8cefc7": {
+  "prompt": "A block slides down a 37-degree incline (sin 37° = 0.6; cos 37° = 0.8) with a coefficient of kinetic friction of 0.25 (g = 10 m/s²). What is the block's acceleration?",
+  "options": [
+   "2 m/s²",
+   "3 m/s²",
+   "4 m/s²",
+   "6 m/s²"
+  ],
+  "explanation": "Along the plane, the net force is P·sin θ minus the friction, which equals μ·P·cos θ. Dividing by the mass: a = g(sin θ − μ·cos θ) = 10 × (0.6 − 0.25 × 0.8) = 10 × (0.6 − 0.2) = 4 m/s². Ignoring friction, the value would be g·sin θ = 6 m/s², which is larger, since friction reduces the block's acceleration."
+ },
+ "919dfc19-02a5-da23-c261-c1a6a4513079": {
+  "prompt": "Consider a sample of sulfuric acid (H₂SO₄) 0.1000 mol/L at 25 °C, assuming complete ionization in both steps. Given: log 2 = 0.30. What is the pH of the solution?",
+  "options": [
+   "1.30",
+   "1.00",
+   "13.30",
+   "0.70"
+  ],
+  "explanation": "Solution: [H⁺] = 2·0.1000 = 0.2000 mol/L; since [H⁺] = 2·10⁻¹, pH = 1 − log 2 = 1 − 0.30 = 0.70. The correct value is 0.70. The other values come from common reasoning errors: 1.00 comes from taking [H⁺] to equal the concentration of the acid, forgetting that each mole releases 2 mol of H⁺; 13.30 comes from calculating the pOH and took it as the pH; 1.30 comes from dividing the concentration by 2 instead of multiplying. Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "9217967b-6d5d-4e14-9c9a-9ec10b35944b": {
+  "prompt": "What is the 5th term of the AP that starts at 2 with a common difference of 3?",
+  "options": [
+   "11",
+   "14",
+   "12",
+   "17"
+  ],
+  "explanation": "In an arithmetic progression, each term is the previous one plus the common difference. Starting at 2 with common difference 3: 2, 5, 8, 11, 14, so the fifth term is 14. By the formula, a₅ = 2 + 4 × 3 = 14. The value 11 is the fourth term, and 12 and 17 do not appear in the sequence."
+ },
+ "9350a4f9-664b-535d-52f3-cd7eb4f552ad": {
+  "prompt": "In an auditorium, the first row has 20 seats and each following row has 5 more seats than the preceding one. How many seats are there in total across 10 rows?",
+  "options": [
+   "650",
+   "425",
+   "360",
+   "850"
+  ],
+  "explanation": "Solution: a₁₀ = 65; S = n·(a₁ + aₙ)/2 = 10·(20 + 65)/2 = 425. The correct value is 425. The other values result from common reasoning errors: 650 comes from someone who multiplied the number of rows by the size of the last row, as if all rows had that size; 850 comes from someone who forgot to divide by 2 in the sum formula; 360 comes from someone who forgot to count the last row. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "94035b2b-8e76-eeb9-2134-ec665db0240a": {
+  "prompt": "In an auditorium, the first row has 20 seats and each following row has 2 more seats than the preceding one. How many seats are there in total across 12 rows?",
+  "options": [
+   "330",
+   "744",
+   "372",
+   "504"
+  ],
+  "explanation": "Solution: a₁₂ = 42; S = n·(a₁ + aₙ)/2 = 12·(20 + 42)/2 = 372. The correct value is 372. The other values result from common reasoning errors: 504 comes from someone who multiplied the number of rows by the size of the last row, as if all rows had that size; 744 comes from someone who forgot to divide by 2 in the sum formula; 330 comes from someone who forgot to count the last row. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "9492a9e6-52b3-d98d-18d7-5925642107b9": {
+  "prompt": "A principal of R$ 7,500.00 grew to R$ 9,075.00 in 2 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "10.00%",
+   "10.50%",
+   "21.00%",
+   "8.68%"
+  ],
+  "explanation": "Solution: (1+i)² = 9,075.00/7,500.00 = 1.2100; i = 10%. The correct value is 10.00%. The other values result from common reasoning errors: 10.50% comes from someone who divided the total gain by 2, as with simple interest; 21.00% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 8.68% comes from someone who used the accumulated amount as the calculation base and divided by 2. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "9614f624-6099-45fb-77d7-28d2cefacca7": {
+  "prompt": "A principal of R$ 1,500.00 grew to R$ 2,592.00 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "24.27%",
+   "72.80%",
+   "20.00%",
+   "14.04%"
+  ],
+  "explanation": "Solution: (1+i)³ = 2,592.00/1,500.00 = 1.7280; i = 20%. The correct value is 20.00%. The other values result from common reasoning errors: 24.27% comes from someone who divided the total gain by 3, as with simple interest; 72.80% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 14.04% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "96d25d75-197c-d8e7-7f2f-e7809070f6bd": {
+  "prompt": "To buy a piece of equipment, a person will need R$ 16,105.10 in 4 months. If the person invests today at 10% compound interest per month, how much must be invested today (present value)?",
+  "options": [
+   "R$ 11,000.00",
+   "R$ 11,503.64",
+   "R$ 14,641.00",
+   "R$ 10,566.56"
+  ],
+  "explanation": "Solution: C = M/(1+i)ⁿ = 16,105.10/1.4641 = R$ 11,000.00. The correct value is R$ 11,000.00. The other values result from common reasoning errors: R$ 11,503.64 comes from someone who used simple interest to discount the future amount; R$ 14,641.00 comes from someone who discounted only one period, ignoring the full term; R$ 10,566.56 comes from someone who applied the rate as a direct discount on the amount each month. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "97a477a5-b11f-d359-dc03-1977d6b30a19": {
+  "prompt": "Ant bites cause a burning sensation because of methanoic (formic) acid. The formula that represents this compound, which belongs to the carboxylic acid function, is",
+  "options": [
+   "H-COO-CH₃, with oxygen bonded to a methyl group",
+   "H-CHO, with the carbonyl at the end",
+   "CH₃-OH, with the hydroxyl on a saturated carbon",
+   "H-COOH, with the carboxyl bonded to hydrogen"
+  ],
+  "explanation": "Methanoic acid has one carbon, with a carbonyl and a hydroxyl on the same carbon (carboxyl), bonded to a hydrogen. H-CHO is methanal, an aldehyde. CH₃-OH is methanol, an alcohol. H-COO-CH₃ is methyl methanoate, an ester, in which the hydrogen of the carboxyl has been replaced by a methyl group."
+ },
+ "991c8120-0578-f15e-c12f-d84baf50cd39": {
+  "prompt": "Acetylsalicylic acid (aspirin) has a benzene ring with two adjacent substituents: a -COOH group and an -O-CO-CH₃ group. The functional groups present in this molecule correspond to the functions",
+  "options": [
+   "carboxylic acid and ketone",
+   "carboxylic acid and ester",
+   "phenol and ester",
+   "carboxylic acid and ether"
+  ],
+  "explanation": "The -COOH group is characteristic of a carboxylic acid. The -O-CO-CH₃ group has oxygen bonded to an aromatic carbon on one side and to a carbonyl on the other: it is an ester (of acetic acid and phenol). Treating it as an ether ignores the carbonyl bonded to the oxygen. Aspirin has no free phenol, since the hydroxyl of salicylic acid has been acetylated. The carbonyl is not between two carbons, so it is not a ketone."
+ },
+ "9aac232b-ab35-4985-4aed-e33232ea4888": {
+  "prompt": "A principal of R$ 4,000.00 grew to R$ 6,760.00 in 2 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "34.50%",
+   "20.41%",
+   "69.00%",
+   "30.00%"
+  ],
+  "explanation": "Solution: (1+i)² = 6,760.00/4,000.00 = 1.6900; i = 30%. The correct value is 30.00%. The other values result from common reasoning errors: 34.50% comes from someone who divided the total gain by 2, as with simple interest; 69.00% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 20.41% comes from someone who used the accumulated amount as the calculation base and divided by 2. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "9acd679b-304f-3ce2-4407-09c8d96f2b21": {
+  "prompt": "A revolving credit card debt of R$ 5,000 is paid only after 2 months, at compound interest of 8% per month. How much interest did the consumer pay?",
+  "options": [
+   "R$ 800.00",
+   "R$ 400.00",
+   "R$ 5,832.00",
+   "R$ 832.00"
+  ],
+  "explanation": "Solution: Interest = 5,000·(1 + 0.08)² − 5,000 = 832.00. The correct value is R$ 832.00. The other values result from common reasoning errors: R$ 800.00 comes from someone who calculated simple interest; R$ 5,832.00 comes from someone who reported the accumulated amount without subtracting principal; R$ 400.00 comes from someone who considered only one month of interest. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "9c9fc4a4-168f-734e-0ba6-974ae5af019f": {
+  "prompt": "In Brazil, the main purpose of the tombamento (heritage listing) of a cultural asset is",
+  "options": [
+   "to freeze the market value of the asset to prevent speculation.",
+   "to prohibit any visitation to the asset in order to ensure its conservation.",
+   "to mandatorily transfer ownership of the asset to the government.",
+   "to prevent the destruction or alteration of the character of the asset, preserving its value."
+  ],
+  "explanation": "Correct answer («to prevent the destruction or alteration of the character of the asset, preserving its value»): tombamento (heritage listing) protects assets of historical, artistic, or cultural value; the owner keeps possession. Why the others are wrong: «to mandatorily transfer ownership of the asset to the government»: tombamento does not transfer ownership. «to prohibit any visitation to the asset in order to ensure its conservation»: it does not prohibit visitation; it restricts alterations. «to freeze the market value of the asset to prevent speculation»: the purpose is preservation, not price control."
+ },
+ "9cc5e056-2084-86ac-ba23-7d223a6b1ee7": {
+  "prompt": "A particle with a charge of 2 microcoulombs (2 × 10⁻⁶ C) moves at a speed of 3 × 10³ m/s perpendicular to a uniform magnetic field of 0.5 T. What is the magnitude of the magnetic force on it?",
+  "options": [
+   "1.2 × 10⁻² N, since F = q v / B, dividing by the magnetic field.",
+   "3 × 10⁻³ N, since F = q v B sin(90) = 2 × 10⁻⁶ × 3 × 10³ × 0.5.",
+   "6 × 10⁻³ N, since F = q v = 2 × 10⁻⁶ × 3 × 10³, without using the field.",
+   "3 × 10⁻² N, since F = q v B = 2 × 10⁻⁶ × 3 × 10³ × 5, reading the field as 5 T."
+  ],
+  "explanation": "For velocity perpendicular to the field, sin(90) = 1 and F = q v B = 2 × 10⁻⁶ × 3 × 10³ × 0.5 = 3 × 10⁻³ N. The answer of 6 × 10⁻³ N omits the field B, which also multiplies. The answer of 1.2 × 10⁻² N divides by B instead of multiplying. The answer of 3 × 10⁻² N uses B = 5 T instead of 0.5 T, multiplying the correct result by ten."
+ },
+ "9cfd42f4-9e0f-4081-f3ce-3ff250e96ff5": {
+  "prompt": "A principal of R$ 11,000.00 grew to R$ 37,125.00 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "79.17%",
+   "237.50%",
+   "50.00%",
+   "23.46%"
+  ],
+  "explanation": "Solution: (1+i)³ = 37,125.00/11,000.00 = 3.3750; i = 50%. The correct value is 50.00%. The other values result from common reasoning errors: 79.17% comes from someone who divided the total gain by 3, as with simple interest; 237.50% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 23.46% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "9d666a29-af58-6eb8-a6fa-ee76001b2d9d": {
+  "prompt": "A revolving credit card debt of R$ 2,000 is paid only after 3 months, at compound interest of 5% per month. How much interest did the consumer pay?",
+  "options": [
+   "R$ 100.00",
+   "R$ 315.25",
+   "R$ 2,315.25",
+   "R$ 300.00"
+  ],
+  "explanation": "Solution: Interest = 2,000·(1 + 0.05)³ − 2,000 = 315.25. The correct value is R$ 315.25. The other values result from common reasoning errors: R$ 300.00 comes from someone who calculated simple interest; R$ 2,315.25 comes from someone who reported the accumulated amount without subtracting principal; R$ 100.00 comes from someone who considered only one month of interest. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "9e955017-3cab-ec00-927c-8279b8e586d6": {
+  "prompt": "Quicklime (CaO) is added to acidic soils and used in whitewashing walls. When it reacts with water, it forms Ca(OH)₂, and the resulting solution turns phenolphthalein pink. This behavior classifies CaO as",
+  "options": [
+   "an amphoteric oxide, which reacts with acids and bases, but does not react with water",
+   "an acidic oxide, which reacts with water forming an acid and with bases forming a salt",
+   "a basic oxide, which reacts with water forming a base and with acids forming a salt",
+   "a neutral oxide, which does not react with water, acids, or bases"
+  ],
+  "explanation": "The formation of Ca(OH)₂ in water, a base that turns phenolphthalein pink, characterizes a basic oxide, typical of alkali and alkaline earth metals; it also neutralizes acids forming salt and water. An acidic oxide would form an acid in water, like SO₃. Amphoteric oxides, like ZnO, do not react with water. Neutral oxides, like CO, do not react with water, acids, or bases, and CaO does react."
+ },
+ "9f2ff6d2-1633-250a-1fe1-3d4d80dcfffc": {
+  "prompt": "In 6-bit two's complement, what is the absolute value of the smallest (most negative) representable number?",
+  "options": [
+   "32",
+   "31",
+   "64",
+   "63"
+  ],
+  "explanation": "Solution: The smallest value is −2⁵; absolute value = 32. The correct value is 32. The other values result from common reasoning errors: 31 comes from someone who used the absolute value of the largest positive number (the range is asymmetric); 63 comes from someone who used the unsigned range; 64 comes from someone who reported the number of combinations. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "9f58f3d3-524d-0a70-4927-f3cd440797d6": {
+  "prompt": "A revolving credit card debt of R$ 3,000 is paid only after 3 months, at compound interest of 10% per month. How much interest did the consumer pay?",
+  "options": [
+   "R$ 3,993.00",
+   "R$ 993.00",
+   "R$ 300.00",
+   "R$ 900.00"
+  ],
+  "explanation": "Solution: Interest = 3,000·(1 + 0.10)³ − 3,000 = 993.00. The correct value is R$ 993.00. The other values result from common reasoning errors: R$ 900.00 comes from someone who calculated simple interest; R$ 3,993.00 comes from someone who reported the accumulated amount without subtracting principal; R$ 300.00 comes from someone who considered only one month of interest. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "9fc1c68c-1cd1-9acd-7562-9e533fe6f12c": {
+  "prompt": "A radioactive sample contains 6,400 g of an isotope whose half-life is 3 days. How many grams remain after 12 days?",
+  "options": [
+   "200 g",
+   "1,600 g",
+   "400 g",
+   "3,200 g"
+  ],
+  "explanation": "Solution: 12 days = 4 half-lives; 6,400/2⁴ = 400.00 g. The correct value is 400 g. The other values come from common reasoning errors: 1,600 g comes from dividing the mass by the number of half-lives instead of dividing by 2 for each one; 3,200 g comes from counting only one half-life; 200 g comes from counting one half-life too many. Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "a0123e0c-e7c5-06aa-7800-e36062c8984f": {
+  "prompt": "A principal of R$ 10,500.00 grew to R$ 35,437.50 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "50.00%",
+   "237.50%",
+   "79.17%",
+   "23.46%"
+  ],
+  "explanation": "Solution: (1+i)³ = 35,437.50/10,500.00 = 3.3750; i = 50%. The correct value is 50.00%. The other values result from common reasoning errors: 79.17% comes from someone who divided the total gain by 3, as with simple interest; 237.50% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 23.46% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "a027929d-a6c7-70f8-5610-0a7bc5fa6ad5": {
+  "prompt": "What is the smallest number of terms of the arithmetic progression 5, 8, 11, ... whose sum exceeds 500?",
+  "options": [
+   "16",
+   "19",
+   "17",
+   "18"
+  ],
+  "explanation": "With a₁ = 5 and common difference r = 3, Sn = n(10 + 3(n − 1))/2 = n(3n + 7)/2. For n = 17, S = 17·58/2 = 493 (not above 500); for n = 18, S = 18·61/2 = 549 > 500. The smallest n is 18. The value 17 comes from rounding the quadratic equation's solution down; 19 and 16 are nearby values without justification in the sum."
+ },
+ "a358a9a7-ba25-6fba-3c91-b5dc0cda5004": {
+  "prompt": "In an auditorium, the first row has 15 seats and each following row has 2 more seats than the preceding one. How many seats are there in total across 15 rows?",
+  "options": [
+   "435",
+   "392",
+   "870",
+   "645"
+  ],
+  "explanation": "Solution: a₁₅ = 43; S = n·(a₁ + aₙ)/2 = 15·(15 + 43)/2 = 435. The correct value is 435. The other values result from common reasoning errors: 645 comes from someone who multiplied the number of rows by the size of the last row, as if all rows had that size; 870 comes from someone who forgot to divide by 2 in the sum formula; 392 comes from someone who forgot to count the last row. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "a3df33f5-e6f3-0e8b-8da8-fc114a7d837d": {
+  "prompt": "A company borrows R$ 3,000 at compound interest of 4% per month and repays everything in a single payment. What amount will be payable after 6 months?",
+  "options": [
+   "R$ 3,795.96",
+   "R$ 795.96",
+   "R$ 3,947.80",
+   "R$ 3,720.00"
+  ],
+  "explanation": "Solution: Accumulated amount = C·(1 + i)ⁿ = 3,000·(1.04)⁶ = R$ 3,795.96. The correct value is R$ 3,795.96. The other values result from common reasoning errors: R$ 3,720.00 comes from someone who applied simple interest (C·(1 + i·n)), ignoring that each month's interest also earns interest; R$ 795.96 comes from someone who calculated only accumulated interest and forgot to add the initial principal; R$ 3,947.80 comes from someone who compounded one extra period (exponent n + 1 instead of n). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "a429ed33-bbb0-afda-b7db-2f481ea1b458": {
+  "prompt": "To pay for a renovation, a person will need R$ 10,368.00 in 3 months. If the person invests today at 20% compound interest per month, how much must be invested today (present value)?",
+  "options": [
+   "R$ 6,000.00",
+   "R$ 8,640.00",
+   "R$ 5,308.42",
+   "R$ 6,480.00"
+  ],
+  "explanation": "Solution: C = M/(1+i)ⁿ = 10,368.00/1.7280 = R$ 6,000.00. The correct value is R$ 6,000.00. The other values result from common reasoning errors: R$ 6,480.00 comes from someone who used simple interest to discount the future amount; R$ 8,640.00 comes from someone who discounted only one period, ignoring the full term; R$ 5,308.42 comes from someone who applied the rate as a direct discount on the amount each month. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "a6b1adb5-e9a2-0437-02a1-a49e1c1fa2a8": {
+  "prompt": "A principal of R$ 11,500.00 grew to R$ 92,000.00 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "233.33%",
+   "29.17%",
+   "100.00%",
+   "700.00%"
+  ],
+  "explanation": "Solution: (1+i)³ = 92,000.00/11,500.00 = 8.0000; i = 100%. The correct value is 100.00%. The other values result from common reasoning errors: 233.33% comes from someone who divided the total gain by 3, as with simple interest; 700.00% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 29.17% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "a7eedcf0-263f-0bb1-11e1-e217e52bb449": {
+  "prompt": "In an auditorium, the first row has 20 seats and each following row has 2 more seats than the preceding one. How many seats are in row 10?",
+  "options": [
+   "38",
+   "40",
+   "36",
+   "20"
+  ],
+  "explanation": "Solution: aₙ = a₁ + (n − 1)·r = 20 + 9·2 = 38. The correct value is 38. The other values result from common reasoning errors: 40 comes from someone who added n·r instead of (n − 1)·r (counted one extra difference); 36 comes from someone who used n − 2 differences; 20 comes from someone who multiplied the row number by the common difference, forgetting the first term. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "a931a66d-158b-9ef5-c770-543939260340": {
+  "prompt": "A company borrows R$ 5,000 at compound interest of 5% per month and repays everything in a single payment. What amount will be payable after 5 months?",
+  "options": [
+   "R$ 6,700.48",
+   "R$ 1,381.41",
+   "R$ 6,250.00",
+   "R$ 6,381.41"
+  ],
+  "explanation": "Solution: Accumulated amount = C·(1 + i)ⁿ = 5,000·(1.05)⁵ = R$ 6,381.41. The correct value is R$ 6,381.41. The other values result from common reasoning errors: R$ 6,250.00 comes from someone who applied simple interest (C·(1 + i·n)), ignoring that each month's interest also earns interest; R$ 1,381.41 comes from someone who calculated only accumulated interest and forgot to add the initial principal; R$ 6,700.48 comes from someone who compounded one extra period (exponent n + 1 instead of n). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "a989a0fd-bbd6-540d-b4ee-5606a181f43d": {
+  "prompt": "The distinction between game and sport, in Physical Education, holds that sport:",
+  "options": [
+   "Has leisure and enjoyment as its only goal, with no pursuit of performance or results",
+   "Is always played outdoors",
+   "Has institutionalized rules and formal competition structures",
+   "Needs no rules at all"
+  ],
+  "explanation": "Sport is an institutionalized form of play: official rules, governing bodies, and regular competitions distinguish it from informal games."
+ },
+ "ab680683-43bd-eca5-7bb0-8e2be805f453": {
+  "prompt": "A principal of R$ 9,000.00 grew to R$ 15,210.00 in 2 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "20.41%",
+   "69.00%",
+   "30.00%",
+   "34.50%"
+  ],
+  "explanation": "Solution: (1+i)² = 15,210.00/9,000.00 = 1.6900; i = 30%. The correct value is 30.00%. The other values result from common reasoning errors: 34.50% comes from someone who divided the total gain by 2, as with simple interest; 69.00% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 20.41% comes from someone who used the accumulated amount as the calculation base and divided by 2. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "abb6c1e4-de4e-ee83-f4f1-780df2d76172": {
+  "prompt": "Two containers of very different shapes, one wide and one narrow, hold the same liquid in equilibrium up to the same height. Comparing the pressure at points on the bottom of the containers, what can be stated?",
+  "options": [
+   "The pressure is proportional to the area of the bottom, so the container with the larger area subjects the liquid to greater compression.",
+   "The pressure is greater in the wide container, since it holds a larger volume of liquid and therefore a greater total weight on the bottom.",
+   "The pressure is greater in the narrow container, since the weight of the liquid is concentrated on a smaller area of the container's bottom.",
+   "The pressure is the same in both, since it depends on the density of the liquid, gravity, and depth, and not on the shape of the container."
+  ],
+  "explanation": "By Stevin's law, p = p₀ + ρgh: the pressure at a point depends on depth, not on the total volume or the width of the vessel (hydrostatic paradox). The wide container has more weight, but also more area, and the force/area ratio does not change. Arguing that weight is concentrated at the bottom of the narrow one makes the opposite mistake. The pressure is not proportional to the area of the bottom."
+ },
+ "ac13fcaa-84ac-e9a0-14c8-c9bd51daebfc": {
+  "prompt": "A revolving credit card debt of R$ 5,000 is paid only after 3 months, at compound interest of 12% per month. How much interest did the consumer pay?",
+  "options": [
+   "R$ 600.00",
+   "R$ 2,024.64",
+   "R$ 7,024.64",
+   "R$ 1,800.00"
+  ],
+  "explanation": "Solution: Interest = 5,000·(1 + 0.12)³ − 5,000 = 2,024.64. The correct value is R$ 2,024.64. The other values result from common reasoning errors: R$ 1,800.00 comes from someone who calculated simple interest; R$ 7,024.64 comes from someone who reported the accumulated amount without subtracting principal; R$ 600.00 comes from someone who considered only one month of interest. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "ac6f2c80-3897-bdba-2720-74b99db01feb": {
+  "prompt": "A principal of R$ 8,000.00 grew to R$ 13,824.00 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "72.80%",
+   "24.27%",
+   "20.00%",
+   "14.04%"
+  ],
+  "explanation": "Solution: (1+i)³ = 13,824.00/8,000.00 = 1.7280; i = 20%. The correct value is 20.00%. The other values result from common reasoning errors: 24.27% comes from someone who divided the total gain by 3, as with simple interest; 72.80% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 14.04% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "aea5828f-ab63-f24a-80e2-2fd436fa960b": {
+  "prompt": "A principal of R$ 10,500.00 grew to R$ 12,705.00 in 2 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "10.50%",
+   "10.00%",
+   "21.00%",
+   "8.68%"
+  ],
+  "explanation": "Solution: (1+i)² = 12,705.00/10,500.00 = 1.2100; i = 10%. The correct value is 10.00%. The other values result from common reasoning errors: 10.50% comes from someone who divided the total gain by 2, as with simple interest; 21.00% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 8.68% comes from someone who used the accumulated amount as the calculation base and divided by 2. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "af65ac52-56f5-c407-a5e8-7e55bfe78930": {
+  "prompt": "On the Cartesian plane, what is the distance from the point P(2, −1) to the line with equation 3x − 4y + 5 = 0?",
+  "options": [
+   "15/7 of a unit",
+   "3 units",
+   "7/5 of a unit",
+   "15 units"
+  ],
+  "explanation": "The distance from P(x₀, y₀) to the line ax + by + c = 0 is |a·x₀ + b·y₀ + c| / √(a² + b²). Here: |3·2 − 4·(−1) + 5| / √(9+16) = |6 + 4 + 5| / 5 = 15/5 = 3. The value 15 forgets to divide by the root of a² + b². The value 7/5 comes from getting the sign of the term −4·(−1) wrong, obtaining 6 − 4 + 5 = 7. The value 15/7 divides by a + b = 7, instead of √(a² + b²) = 5."
+ },
+ "affbe885-5138-d6ce-68a3-9fd35486bd79": {
+  "prompt": "In the complete combustion of carbon, C + O₂ → CO₂, 12 g of carbon reacts with 32 g of oxygen. When 12 g of carbon is mixed with 40 g of oxygen, the mass of CO₂ formed and what is left unreacted are",
+  "options": [
+   "52 g of CO₂, with no leftover reactants",
+   "40 g of CO₂, with 12 g of C left over",
+   "44 g of CO₂, with 8 g of C left over",
+   "44 g of CO₂, with 8 g of O₂ left over"
+  ],
+  "explanation": "The mass ratio is fixed (Proust's law): 12 g of C consumes 32 g of O₂ and forms 44 g of CO₂. Of the 40 g of O₂ supplied, 8 g are in excess. The value 52 g adds the masses without respecting the ratio. The option with 8 g of C in excess inverts the excess reactant: carbon is the limiting one. The option with 40 g of CO₂ and 12 g of C left over treats oxygen as limiting and ignores the ratio."
+ },
+ "b3e95d89-09bc-c3d2-eb34-69d26b50a538": {
+  "prompt": "The depletion of the stratospheric ozone layer is associated with the past use of CFCs in aerosols and refrigerators. The main mechanism involved is",
+  "options": [
+   "the breakdown of CFC by UV releases chlorine atoms, which catalyze the decomposition of O₃ into O₂",
+   "the direct reaction of CFC with O₂, which consumes oxygen and prevents the formation of O₃",
+   "the dissolution of CFC in water vapor, forming an acid that corrodes the ozone layer",
+   "the absorption of heat by CFC, which warms the stratosphere and converts O₃ into O₂"
+  ],
+  "explanation": "In the stratosphere, UV radiation breaks the C-Cl bond of CFCs and releases chlorine atoms, which react with O₃ and are regenerated, so that each atom destroys many molecules, like a catalyst. Warming by heat absorption is a characteristic of the greenhouse effect, a different phenomenon. The formation of O₃ depends on O₂ and UV, and CFC does not consume O₂. The stratosphere is very dry, and no corrosive acid is formed."
+ },
+ "b4b84f58-ea44-d1d2-5c24-11f9fa565157": {
+  "prompt": "A cell undergoes 5 successive mitotic divisions. How many daughter cells exist at the end?",
+  "options": [
+   "25",
+   "32",
+   "16",
+   "10"
+  ],
+  "explanation": "Solution: 2⁵ = 32. The correct value is 32. The other values come from common reasoning errors: 10 comes from multiplying the number of divisions by 2 instead of raising 2 to the power; 25 comes from squaring the number of divisions; 16 comes from counting one division too few. Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "b537e340-62e1-1b92-2691-9c5a9c72a5c1": {
+  "prompt": "Isooctane, the octane rating reference for gasoline, has the structural formula (CH₃)₃C-CH₂-CH(CH₃)₂. In this molecule, the number of primary, secondary, tertiary, and quaternary carbons, in that order, is",
+  "options": [
+   "5, 0, 2, and 1",
+   "5, 1, 1, and 1",
+   "6, 0, 1, and 1",
+   "4, 2, 1, and 1"
+  ],
+  "explanation": "The classification depends on how many other carbons are bonded to each atom. The five CH₃ groups are bonded to only one carbon (primary). The CH₂ is bonded to two (secondary). The CH at the end is bonded to three (tertiary). The central carbon of the (CH₃)₃C group is bonded to four (quaternary). Counting four primary or six primary does not match the five methyl groups in the formula, and two tertiary carbons do not exist, since there is only one carbon with one hydrogen."
+ },
+ "b5ec7040-5a83-1e2e-2f18-179a26f7364e": {
+  "prompt": "A radioactive sample contains 3,200 g of an isotope whose half-life is 3 days. How many grams remain after 12 days?",
+  "options": [
+   "100 g",
+   "200 g",
+   "1,600 g",
+   "800 g"
+  ],
+  "explanation": "Solution: 12 days = 4 half-lives; 3,200/2⁴ = 200.00 g. The correct value is 200 g. The other values come from common reasoning errors: 800 g comes from dividing the mass by the number of half-lives instead of dividing by 2 for each one; 1,600 g comes from counting only one half-life; 100 g comes from counting one half-life too many. Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "b6c5b5fe-98dc-d5fa-6ed3-805a541ff4bb": {
+  "prompt": "In an auditorium, the first row has 15 seats and each following row has 4 more seats than the preceding one. How many seats are in row 10?",
+  "options": [
+   "40",
+   "55",
+   "47",
+   "51"
+  ],
+  "explanation": "Solution: aₙ = a₁ + (n − 1)·r = 15 + 9·4 = 51. The correct value is 51. The other values result from common reasoning errors: 55 comes from someone who added n·r instead of (n − 1)·r (counted one extra difference); 47 comes from someone who used n − 2 differences; 40 comes from someone who multiplied the row number by the common difference, forgetting the first term. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "b844f59e-a234-caa2-d428-083664aeaeb7": {
+  "prompt": "For the reaction A + B → products, initial measurements gave: Exp. 1: [A] = 0.10 mol/L and [B] = 0.50 mol/L, v = 4.0 mol/(L·s); Exp. 2: [A] = 0.20 and [B] = 0.50, v = 16.0; Exp. 3: [A] = 0.10 and [B] = 1.50, v = 12.0. What will the rate be, in mol/(L·s), when [A] = 0.30 mol/L and [B] = 1.00 mol/L?",
+  "options": [
+   "48 mol/(L·s)",
+   "36 mol/(L·s)",
+   "24 mol/(L·s)",
+   "72 mol/(L·s)"
+  ],
+  "explanation": "Solution: Exp. 1→2 ([A]×2): v ×4 → order 2 in A. Exp. 1→3 ([B]×3): v ×3 → order 1 in B. Then v = 4.0·3²·2¹ = 72.0 mol/(L·s). The correct value is 72 mol/(L·s). The other values come from common reasoning errors: 48 mol/(L·s) comes from swapping the reaction orders of A and B; 24 mol/(L·s) comes from assuming order 1 for both reactants (rate proportional to each concentration); 36 mol/(L·s) comes from ignoring the influence of [B] on the rate. Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "b8aa1a82-84a8-958b-c30d-4a7fd710696c": {
+  "prompt": "To buy a piece of equipment, a person will need R$ 9,331.20 in 4 months. If the person invests today at 20% compound interest per month, how much must be invested today (present value)?",
+  "options": [
+   "R$ 3,822.06",
+   "R$ 4,500.00",
+   "R$ 7,776.00",
+   "R$ 5,184.00"
+  ],
+  "explanation": "Solution: C = M/(1+i)ⁿ = 9,331.20/2.0736 = R$ 4,500.00. The correct value is R$ 4,500.00. The other values result from common reasoning errors: R$ 5,184.00 comes from someone who used simple interest to discount the future amount; R$ 7,776.00 comes from someone who discounted only one period, ignoring the full term; R$ 3,822.06 comes from someone who applied the rate as a direct discount on the amount each month. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "b9a739ec-f89e-d02a-305c-f95266cd845a": {
+  "prompt": "To buy a piece of equipment, a person will need R$ 6,480.00 in 2 months. If the person invests today at 20% compound interest per month, how much must be invested today (present value)?",
+  "options": [
+   "R$ 4,628.57",
+   "R$ 5,400.00",
+   "R$ 4,147.20",
+   "R$ 4,500.00"
+  ],
+  "explanation": "Solution: C = M/(1+i)ⁿ = 6,480.00/1.4400 = R$ 4,500.00. The correct value is R$ 4,500.00. The other values result from common reasoning errors: R$ 4,628.57 comes from someone who used simple interest to discount the future amount; R$ 5,400.00 comes from someone who discounted only one period, ignoring the full term; R$ 4,147.20 comes from someone who applied the rate as a direct discount on the amount each month. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "b9e7c9a0-3675-6971-824e-7c5fb40e382a": {
+  "prompt": "Household bleach contains sodium hypochlorite, a salt of hypochlorous acid (HClO), used as a disinfectant. The formula of this salt and the oxidation number of chlorine in it are",
+  "options": [
+   "NaClO₂, with chlorine oxidation number equal to +3",
+   "NaClO, with chlorine oxidation number equal to +1",
+   "NaCl, with chlorine oxidation number equal to -1",
+   "NaClO₃, with chlorine oxidation number equal to +5"
+  ],
+  "explanation": "The prefix hypo indicates the lowest oxidation number among the chlorine oxyanions: in NaClO, Na is +1 and O is -2, so chlorine is +1. Chlorite, NaClO₂, has chlorine at +3. Chlorate, NaClO₃, has chlorine at +5. Chloride, NaCl, has no oxygen and chlorine is -1; it is table salt, not the disinfectant."
+ },
+ "bb97253b-df9f-959c-b835-f782835c8588": {
+  "prompt": "A principal of R$ 3,000.00 grew to R$ 10,125.00 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "237.50%",
+   "23.46%",
+   "79.17%",
+   "50.00%"
+  ],
+  "explanation": "Solution: (1+i)³ = 10,125.00/3,000.00 = 3.3750; i = 50%. The correct value is 50.00%. The other values result from common reasoning errors: 79.17% comes from someone who divided the total gain by 3, as with simple interest; 237.50% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 23.46% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "bbf034bd-9244-a0f7-5825-198e3e7406fe": {
+  "prompt": "A fair coin is tossed 3 times. What is the probability, as a percentage, of getting exactly 1 head?",
+  "options": [
+   "33.33%",
+   "37.50%",
+   "150.00%",
+   "12.50%"
+  ],
+  "explanation": "Solution: P = C(3.1)/2³ = 3/8 = 37.50%. The correct value is 37.50%. The other values result from common reasoning errors: 12.50% comes from someone who considered only one sequence without counting the possible combinations; 33.33% comes from someone who reported the ratio k/n instead of the binomial probability; 150.00% comes from someone who divided the combinations by 2^k instead of 2ⁿ. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "bd14e798-50fe-a10e-b9f1-2f9edabfc286": {
+  "prompt": "A principal of R$ 6,500.00 grew to R$ 52,000.00 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "233.33%",
+   "100.00%",
+   "29.17%",
+   "700.00%"
+  ],
+  "explanation": "Solution: (1+i)³ = 52,000.00/6,500.00 = 8.0000; i = 100%. The correct value is 100.00%. The other values result from common reasoning errors: 233.33% comes from someone who divided the total gain by 3, as with simple interest; 700.00% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 29.17% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "bd8de6b4-195b-eca7-2d6a-11e53efa23d2": {
+  "prompt": "A revolving credit card debt of R$ 1,000 is paid only after 3 months, at compound interest of 8% per month. How much interest did the consumer pay?",
+  "options": [
+   "R$ 259.71",
+   "R$ 240.00",
+   "R$ 1,259.71",
+   "R$ 80.00"
+  ],
+  "explanation": "Solution: Interest = 1,000·(1 + 0.08)³ − 1,000 = 259.71. The correct value is R$ 259.71. The other values result from common reasoning errors: R$ 240.00 comes from someone who calculated simple interest; R$ 1,259.71 comes from someone who reported the accumulated amount without subtracting principal; R$ 80.00 comes from someone who considered only one month of interest. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "be8a1822-bf21-a948-1a4c-7057ea4b6e6c": {
+  "prompt": "A principal of R$ 9,500.00 grew to R$ 13,680.00 in 2 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "20.00%",
+   "44.00%",
+   "22.00%",
+   "15.28%"
+  ],
+  "explanation": "Solution: (1+i)² = 13,680.00/9,500.00 = 1.4400; i = 20%. The correct value is 20.00%. The other values result from common reasoning errors: 22.00% comes from someone who divided the total gain by 2, as with simple interest; 44.00% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 15.28% comes from someone who used the accumulated amount as the calculation base and divided by 2. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "bf0ac98d-d70d-c0ce-8d93-38bbbf56b805": {
+  "prompt": "A hydrochloric acid solution (strong acid, fully ionized) has a concentration of 0.001 mol/L and is diluted with water until it is 100 times more dilute. What is the pH of the final solution, at 25 degrees Celsius?",
+  "options": [
+   "3, since dilution changes the volume, but the pH stays the same.",
+   "7, since a large dilution always makes the solution neutral.",
+   "1, since when diluting a hundredfold the pH decreases by two units, starting from 3.",
+   "5, since [H⁺] goes from 10⁻³ to 10⁻⁵ mol/L and pH = -log[H⁺]."
+  ],
+  "explanation": "Since HCl is a strong acid, [H⁺] = 10⁻³ mol/L initially (pH 3). Diluting 100 times, [H⁺] = 10⁻⁵ mol/L and pH = -log(10⁻⁵) = 5. The pH does not remain at 3, since the H⁺ concentration decreased. The value 1 is wrong: diluting an acid raises the pH, it does not lower it. A pH of 7 is also wrong: the final solution is still acidic, since [H⁺] = 10⁻⁵ mol/L is much greater than the 10⁻⁷ mol/L of pure water; dilution only brings the pH closer to 7, without reaching it."
+ },
+ "c089707f-50c5-4198-a5e6-bf196807ddde": {
+  "prompt": "A car at 20 m/s brakes with constant deceleration and stops after traveling 40 m. What is the magnitude of the deceleration?",
+  "options": [
+   "2 m/s²",
+   "5 m/s²",
+   "8 m/s²",
+   "10 m/s²"
+  ],
+  "explanation": "By Torricelli's equation, v² = v0² − 2·a·d, with v = 0, v0 = 20 m/s, and d = 40 m. Thus 0 = 400 − 80a, so a = 400/80 = 5 m/s². With 8 or 10 m/s², the car would stop in 25 m or 20 m, less than the 40 m traveled, and with 2 m/s² it would need 100 m."
+ },
+ "c0ad653f-f264-5819-4d64-35bed0cbebf7": {
+  "prompt": "A principal of R$ 1,000.00 grew to R$ 1,210.00 in 2 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "10.50%",
+   "10.00%",
+   "21.00%",
+   "8.68%"
+  ],
+  "explanation": "Solution: (1+i)² = 1,210.00/1,000.00 = 1.2100; i = 10%. The correct value is 10.00%. The other values result from common reasoning errors: 10.50% comes from someone who divided the total gain by 2, as with simple interest; 21.00% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 8.68% comes from someone who used the accumulated amount as the calculation base and divided by 2. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "c1371283-1586-19e3-d18e-807c5d44f284": {
+  "prompt": "A person invests R$ 2,000 at compound interest of 5% per month, with no new deposits. What will the accumulated amount be after 6 months?",
+  "options": [
+   "R$ 2,680.19",
+   "R$ 2,600.00",
+   "R$ 680.19",
+   "R$ 2,814.20"
+  ],
+  "explanation": "Solution: Accumulated amount = C·(1 + i)ⁿ = 2,000·(1.05)⁶ = R$ 2,680.19. The correct value is R$ 2,680.19. The other values result from common reasoning errors: R$ 2,600.00 comes from someone who applied simple interest (C·(1 + i·n)), ignoring that each month's interest also earns interest; R$ 680.19 comes from someone who calculated only accumulated interest and forgot to add the initial principal; R$ 2,814.20 comes from someone who compounded one extra period (exponent n + 1 instead of n). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "c195908d-c400-9c17-32ff-a9568d18b251": {
+  "prompt": "A sample of polyethylene, formed by repeating units of ethene (C₂H₄), has an average molar mass of 56000 g/mol. Consider C = 12 g/mol and H = 1 g/mol. The average degree of polymerization, that is, the number of ethene units per chain, is",
+  "options": [
+   "2000",
+   "1867",
+   "4000",
+   "1000"
+  ],
+  "explanation": "The mass of the C₂H₄ monomer is 28 g/mol, and the degree of polymerization is 56000 / 28 = 2000. The value 4000 comes from using the mass of a CH₂ group (14 g/mol) as the unit. The value 1000 comes from using 56 g/mol, twice the mass of the monomer. The value 1867 comes from using the mass of ethane, C₂H₆ (30 g/mol), instead of that of ethene, and rounding 1866.7 up."
+ },
+ "c2bd5f88-d85a-9095-6d3a-ad00a4972e3b": {
+  "prompt": "A principal of R$ 2,000.00 grew to R$ 3,920.00 in 2 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "40.00%",
+   "24.49%",
+   "96.00%",
+   "48.00%"
+  ],
+  "explanation": "Solution: (1+i)² = 3,920.00/2,000.00 = 1.9600; i = 40%. The correct value is 40.00%. The other values result from common reasoning errors: 48.00% comes from someone who divided the total gain by 2, as with simple interest; 96.00% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 24.49% comes from someone who used the accumulated amount as the calculation base and divided by 2. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "c2d08899-b483-7301-52c0-a25d701c28ed": {
+  "prompt": "On a map at a scale of 1:25,000, two cities are 10 cm apart. What is the real distance between them, in km?",
+  "options": [
+   "0.03 km",
+   "2,500 km",
+   "10 km",
+   "2.50 km"
+  ],
+  "explanation": "Solution: Real distance = 10 cm × 25,000 = 250,000 cm = 2.50 km (1 km = 100,000 cm). The correct value is 2.50 km. The other values come from common reasoning errors: 0.03 km comes from dividing by 10,000,000, treating 1 km as 10⁷ cm; 10 km comes from giving the map measurement without applying the scale; 2,500 km comes from dividing by 100 (converting cm to m, not to km). Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "c352d293-c0cb-d3a7-b05e-3e4803f7e2c7": {
+  "prompt": "A principal of R$ 2,000.00 grew to R$ 16,000.00 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "100.00%",
+   "29.17%",
+   "700.00%",
+   "233.33%"
+  ],
+  "explanation": "Solution: (1+i)³ = 16,000.00/2,000.00 = 8.0000; i = 100%. The correct value is 100.00%. The other values result from common reasoning errors: 233.33% comes from someone who divided the total gain by 3, as with simple interest; 700.00% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 29.17% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "c3a1dcf0-283d-957f-66c9-9eb0db611531": {
+  "prompt": "Water is formed by the reaction 2 H₂ + O₂ -> 2 H₂O. Considering molar masses H = 1 g/mol and O = 16 g/mol, what mass of water forms in the complete reaction of 4 g of H₂ with excess O₂?",
+  "options": [
+   "36 g, since 4 g of H₂ is 2 mol, which produce 2 mol of H₂O (18 g/mol).",
+   "72 g, since 4 g of H₂ is 2 mol and each mol forms 36 g of water.",
+   "32 g, since the mass of water is equal to the mass of oxygen consumed.",
+   "18 g, since 4 g of H₂ forms 1 mol of H₂O, in the ratio of 4 to 1."
+  ],
+  "explanation": "The molar mass of H₂ is 2 g/mol, so 4 g corresponds to 2 mol. By the 2:2 ratio of the equation, 2 mol of H₂O are formed, and since the molar mass of water is 18 g/mol, the mass is 2 × 18 = 36 g. The answer of 18 g considers only 1 mol of water and gets the stoichiometric ratio wrong. The answer of 72 g uses 36 g per mol, which corresponds to the mass of two moles of water. The answer of 32 g treats the mass of water as equal to the mass of O₂ consumed, and the masses are not equal, since reactants and product have different molar masses."
+ },
+ "c3c70ae0-d9d7-e328-56cc-ea86a7e27dd8": {
+  "prompt": "A principal of R$ 5,500.00 grew to R$ 44,000.00 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "100.00%",
+   "700.00%",
+   "233.33%",
+   "29.17%"
+  ],
+  "explanation": "Solution: (1+i)³ = 44,000.00/5,500.00 = 8.0000; i = 100%. The correct value is 100.00%. The other values result from common reasoning errors: 233.33% comes from someone who divided the total gain by 3, as with simple interest; 700.00% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 29.17% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "c4b7dedd-8715-b54e-1dea-aa874dccdfa6": {
+  "prompt": "To pay off a debt, a person will need R$ 13,176.90 in 4 months. If the person invests today at 10% compound interest per month, how much must be invested today (present value)?",
+  "options": [
+   "R$ 8,645.36",
+   "R$ 9,000.00",
+   "R$ 9,412.07",
+   "R$ 11,979.00"
+  ],
+  "explanation": "Solution: C = M/(1+i)ⁿ = 13,176.90/1.4641 = R$ 9,000.00. The correct value is R$ 9,000.00. The other values result from common reasoning errors: R$ 9,412.07 comes from someone who used simple interest to discount the future amount; R$ 11,979.00 comes from someone who discounted only one period, ignoring the full term; R$ 8,645.36 comes from someone who applied the rate as a direct discount on the amount each month. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "c4e715c4-406c-b838-070f-4d41c5a5547f": {
+  "prompt": "An iron plate immersed in a blue solution of copper(II) sulfate becomes covered with a reddish layer, and the solution gradually loses its blue color. This result can be explained because",
+  "options": [
+   "iron acts as a catalyst and undergoes no change, while Cu²⁺ decomposes",
+   "iron is more reactive than copper: it is oxidized to Fe²⁺ and reduces Cu²⁺ to metallic copper",
+   "copper is more reactive than iron and displaces the iron, which is deposited on the plate",
+   "a double displacement occurs with the formation of solid iron sulfate, reddish in color"
+  ],
+  "explanation": "In the reactivity series, iron is above copper: Fe + Cu²⁺ → Fe²⁺ + Cu. The deposited copper is reddish-orange, and the blue disappears because the Cu²⁺ ions are consumed. If copper were more reactive, nothing would happen to the iron. A double displacement between salts does not explain the metallic deposit, and iron(II) sulfate is soluble. Iron is a reactant and becomes Fe²⁺, so it is not a catalyst."
+ },
+ "c6978462-397a-6417-3016-00055278a162": {
+  "prompt": "A revolving credit card debt of R$ 2,000 is paid only after 2 months, at compound interest of 12% per month. How much interest did the consumer pay?",
+  "options": [
+   "R$ 240.00",
+   "R$ 508.80",
+   "R$ 2,508.80",
+   "R$ 480.00"
+  ],
+  "explanation": "Solution: Interest = 2,000·(1 + 0.12)² − 2,000 = 508.80. The correct value is R$ 508.80. The other values result from common reasoning errors: R$ 480.00 comes from someone who calculated simple interest; R$ 2,508.80 comes from someone who reported the accumulated amount without subtracting principal; R$ 240.00 comes from someone who considered only one month of interest. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "c71a5974-37be-da09-abb2-d40be29d1c67": {
+  "prompt": "In steelmaking, iron(III) oxide is reduced by carbon monoxide: Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂. From 160 g of Fe₂O₃ (160 g/mol), 89.6 g of iron (56 g/mol) was obtained. The yield of the reaction was",
+  "options": [
+   "125%",
+   "56%",
+   "40%",
+   "80%"
+  ],
+  "explanation": "One mol of Fe₂O₃ (160 g) should generate 2 mol of Fe, or 112 g (theoretical yield); the amount obtained was 89.6 g, and 89.6 / 112 = 0.80, or 80%. The value 56% divides by the mass of the oxide, and not by that of the theoretical iron. The value 125% inverts the ratio between theoretical and actual. The value 40% compares with 224 g, a value that results from doubling the theoretical yield, forgetting that 2 mol of Fe is worth 112 g."
+ },
+ "c773499c-676a-6e26-3e46-458467603ce0": {
+  "prompt": "The carbon chain of the compound 2-methylbutane, CH₃-CH(CH₃)-CH₂-CH₃, can be classified as:",
+  "options": [
+   "normal, saturated, and homogeneous.",
+   "branched, unsaturated, and heterogeneous.",
+   "branched, saturated, and homogeneous.",
+   "normal, unsaturated, and homogeneous."
+  ],
+  "explanation": "2-Methylbutane has a methyl branch bonded to the second carbon of the main chain, and is therefore branched. There are only single bonds between carbons, so it is saturated, and there are only carbon atoms in the chain, so it is homogeneous. Classifying it as normal ignores the branch. Calling it unsaturated would require a double or triple bond between carbons, and heterogeneous would require a heteroatom, such as O or N, between carbons, which does not exist in this molecule."
+ },
+ "c845a6d2-ea49-27e1-4ee9-d565a3e33156": {
+  "prompt": "Propane and isobutane are used as propellant gases in aerosols and lighters. Among the molecules below, the one that has a tertiary carbon, that is, bonded to exactly three other carbons, is",
+  "options": [
+   "ethane, CH₃-CH₃",
+   "propane, CH₃-CH₂-CH₃",
+   "neopentane (2,2-dimethylpropane), C(CH₃)₄",
+   "isobutane (2-methylpropane), (CH₃)₃CH"
+  ],
+  "explanation": "In isobutane the central carbon is bonded to three methyl groups and one hydrogen, so it is tertiary. In propane there are two primary carbons and one secondary. In neopentane the central carbon is bonded to four carbons, and it is quaternary, not tertiary. In ethane the two carbons are each bonded to only one carbon, being primary."
+ },
+ "c95b5c1d-ac3c-db19-3a82-a29f3f6dbbc2": {
+  "prompt": "Consider a laboratory-prepared solution of barium hydroxide (Ba(OH)₂) 0.0010 mol/L at 25 °C, assuming complete dissociation. Given: log 2 = 0.30. What is the pH of the solution?",
+  "options": [
+   "10.70",
+   "11.00",
+   "2.70",
+   "11.30"
+  ],
+  "explanation": "Solution: [OH⁻] = 2·0.0010 = 0.0020 mol/L; since [OH⁻] = 2·10⁻³, pOH = 3 − log 2 = 3 − 0.30 = 2.70; pH = 14 − pOH = 11.30. The correct value is 11.30. The other values come from common reasoning errors: 11.00 comes from taking [OH⁻] to equal the concentration of the base, forgetting that each mole releases 2 mol of OH⁻; 2.70 comes from calculating the pOH and took it as the pH; 10.70 comes from dividing the concentration by 2 instead of multiplying. Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "c95ebcab-0d1c-c8dc-f250-166aef7dbf85": {
+  "prompt": "A radioactive sample contains 6,400 g of an isotope whose half-life is 2 days. How many grams remain after 6 days?",
+  "options": [
+   "800 g",
+   "2,133.33 g",
+   "3,200 g",
+   "400 g"
+  ],
+  "explanation": "Solution: 6 days = 3 half-lives; 6,400/2³ = 800.00 g. The correct value is 800 g. The other values come from common reasoning errors: 2,133.33 g comes from dividing the mass by the number of half-lives instead of dividing by 2 for each one; 3,200 g comes from counting only one half-life; 400 g comes from counting one half-life too many. Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "c97fd090-6084-a1fd-a362-cace5bf2dc89": {
+  "prompt": "In an auditorium, the first row has 12 seats and each following row has 5 more seats than the preceding one. How many seats are in row 15?",
+  "options": [
+   "82",
+   "75",
+   "87",
+   "77"
+  ],
+  "explanation": "Solution: aₙ = a₁ + (n − 1)·r = 12 + 14·5 = 82. The correct value is 82. The other values result from common reasoning errors: 87 comes from someone who added n·r instead of (n − 1)·r (counted one extra difference); 77 comes from someone who used n − 2 differences; 75 comes from someone who multiplied the row number by the common difference, forgetting the first term. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "c9b11ca1-c66d-b6fc-a0be-ba7340932003": {
+  "prompt": "In an auditorium, the first row has 10 seats and each following row has 4 more seats than the preceding one. How many seats are there in total across 12 rows?",
+  "options": [
+   "384",
+   "648",
+   "768",
+   "330"
+  ],
+  "explanation": "Solution: a₁₂ = 54; S = n·(a₁ + aₙ)/2 = 12·(10 + 54)/2 = 384. The correct value is 384. The other values result from common reasoning errors: 648 comes from someone who multiplied the number of rows by the size of the last row, as if all rows had that size; 768 comes from someone who forgot to divide by 2 in the sum formula; 330 comes from someone who forgot to count the last row. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "cc5bcce7-0077-170c-9c7e-8dc04ee73f89": {
+  "prompt": "For the reaction A + B → products, initial measurements gave: Exp. 1: [A] = 0.50 mol/L and [B] = 0.10 mol/L, v = 5.0 mol/(L·s); Exp. 2: [A] = 1.00 and [B] = 0.10, v = 5.0; Exp. 3: [A] = 0.50 and [B] = 0.30, v = 15.0. What will the rate be, in mol/(L·s), when [A] = 1.50 mol/L and [B] = 0.20 mol/L?",
+  "options": [
+   "5 mol/(L·s)",
+   "15 mol/(L·s)",
+   "30 mol/(L·s)",
+   "10 mol/(L·s)"
+  ],
+  "explanation": "Solution: Exp. 1→2 ([A]×2): v ×1 → order 0 in A. Exp. 1→3 ([B]×3): v ×3 → order 1 in B. Then v = 5.0·3⁰·2¹ = 10.0 mol/(L·s). The correct value is 10 mol/(L·s). The other values come from common reasoning errors: 15 mol/(L·s) comes from swapping the reaction orders of A and B; 30 mol/(L·s) comes from assuming order 1 for both reactants (rate proportional to each concentration); 5 mol/(L·s) comes from ignoring the influence of [B] on the rate. Checking which concept applies to the problem statement before calculating avoids these slips."
+ },
+ "cca815f0-0f7e-f7d1-1003-48dfae9eb46c": {
+  "prompt": "A principal of R$ 6,000.00 grew to R$ 20,250.00 in 3 months at compound interest. What was the monthly interest rate, as a percentage?",
+  "options": [
+   "23.46%",
+   "237.50%",
+   "50.00%",
+   "79.17%"
+  ],
+  "explanation": "Solution: (1+i)³ = 20,250.00/6,000.00 = 3.3750; i = 50%. The correct value is 50.00%. The other values result from common reasoning errors: 79.17% comes from someone who divided the total gain by 3, as with simple interest; 237.50% comes from someone who reported the cumulative rate for the period instead of the monthly rate; 23.46% comes from someone who used the accumulated amount as the calculation base and divided by 3. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "ccec4dde-5844-8db7-e157-79f10953da32": {
+  "prompt": "A fair coin is tossed 4 times. What is the probability, as a percentage, of getting exactly 2 heads?",
+  "options": [
+   "50.00%",
+   "150.00%",
+   "37.50%",
+   "6.25%"
+  ],
+  "explanation": "Solution: P = C(4.2)/2⁴ = 6/16 = 37.50%. The correct value is 37.50%. The other values result from common reasoning errors: 6.25% comes from someone who considered only one sequence without counting the possible combinations; 50.00% comes from someone who reported the ratio k/n instead of the binomial probability; 150.00% comes from someone who divided the combinations by 2^k instead of 2ⁿ. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ },
+ "cd404107-8219-4401-e57b-bdcecbc9a99f": {
+  "prompt": "In 5-bit two's complement, what is the absolute value of the smallest (most negative) representable number?",
+  "options": [
+   "32",
+   "31",
+   "15",
+   "16"
+  ],
+  "explanation": "Solution: The smallest value is −2⁴; absolute value = 16. The correct value is 16. The other values result from common reasoning errors: 15 comes from someone who used the absolute value of the largest positive number (the range is asymmetric); 31 comes from someone who used the unsigned range; 32 comes from someone who reported the number of combinations. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+ }
+}

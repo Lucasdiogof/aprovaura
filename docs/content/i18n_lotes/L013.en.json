@@ -1,1002 +1,1002 @@
 {
- "47ecd8af-fa3a-b2e9-f907-68cb2aec5aa0": {
-  "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 120°. One walks 9 km and the other 15 km. What is the distance between them, in km?",
-  "options": [
-   "17.49 km",
-   "13.08 km",
-   "21 km",
-   "24 km"
-  ],
-  "explanation": "Solution: c² = 9² + 15² − 2·9·15·cos 120° = 81 + 225 + 135 = 441; c = 21. The correct value is 21 km. The other values come from common reasoning errors: 13.08 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 17.49 km comes from applying Pythagoras as if the angle were 90°; 24 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "493328de-1cc8-6bf8-4199-8e145ad63135": {
-  "prompt": "A 13 m long ladder touches a vertical wall at a height of 12 m. How far from the wall is the foot of the ladder, in meters?",
-  "options": [
-   "5 m",
-   "17.69 m",
-   "25 m",
-   "1 m"
-  ],
-  "explanation": "Solution: d² = 13² − 12² = 25 → d = 5 m. The correct value is 5 m. The other values come from common reasoning errors: 1 m comes from subtracting the measurements instead of applying the Pythagorean theorem; 25 m comes from adding the measurements instead of applying the Pythagorean theorem; 17.69 m comes from adding the squares instead of subtracting them. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "4cf22f30-61b0-dfe9-2fa1-96080bc2a7fd": {
-  "prompt": "A circular plaza of radius 6 m has, at its center, a lake that is also circular, of radius 2 m. Using π = 3.14, what is the area of the lawn around the lake, in m²?",
-  "options": [
-   "12.56 m²",
-   "113.04 m²",
-   "100.48 m²",
-   "50.24 m²"
-  ],
-  "explanation": "Solution: A = π(R² − r²) = 3.14·(36 − 4) = 100.48 m². The correct value is 100.48 m². The other values come from common reasoning errors: 50.24 m² comes from squaring the difference of the radii instead of subtracting the squares; 113.04 m² comes from calculating the area of the whole plaza, without subtracting the lake; 12.56 m² comes from calculating only the area of the lake. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "4d6a75c1-028c-1da5-e464-f0d0086c7cfd": {
-  "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 120°. One walks 39 km and the other 16 km. What is the distance between them, in km?",
-  "options": [
-   "42.15 km",
-   "33.96 km",
-   "55 km",
-   "49 km"
-  ],
-  "explanation": "Solution: c² = 39² + 16² − 2·39·16·cos 120° = 1521 + 256 + 624 = 2401; c = 49. The correct value is 49 km. The other values come from common reasoning errors: 33.96 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 42.15 km comes from applying Pythagoras as if the angle were 90°; 55 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "4d865fb4-9b9b-6c68-6f8f-22103819ee17": {
-  "prompt": "On a Cartesian plane (units in meters), a straight fence has equation 8x + 15y − 1 = 0; a post is fixed at (-5, -1). What is the shortest distance from the post to the fence, in meters?",
-  "options": [
-   "2.43 m",
-   "56 m",
-   "3.29 m",
-   "0.19 m"
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(-5) + 15·(-1) + (-1)|/√(64 + 225) = 56/17 = 3.29. The correct value is 3.29 m. The other values come from common reasoning errors: 56 m comes from forgetting to divide the absolute value by the square root of a² + b²; 2.43 m comes from dividing by a + b instead of √(a² + b²); 0.19 m comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "4dba8659-41a3-bfcb-3d30-49d5d3db2956": {
-  "prompt": "What is the slope of the line that passes through points A(1, 7) and B(13, 23)?",
-  "options": [
-   "28.00",
-   "4.00",
-   "1.33",
-   "0.75"
-  ],
-  "explanation": "Solution: m = Δy/Δx = 16/12 = 1.33. The correct value is 1.33. The other values come from common reasoning errors: 0.75 comes from inverting the ratio (Δx/Δy); 4.00 comes from subtracting the differences instead of dividing; 28.00 comes from adding the differences instead of dividing. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "4dd36847-11c7-e54c-43a0-c22f3984481d": {
-  "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 120°. One walks 33 km and the other 7 km. What is the distance between them, in km?",
-  "options": [
-   "37 km",
-   "40 km",
-   "30.12 km",
-   "33.73 km"
-  ],
-  "explanation": "Solution: c² = 33² + 7² − 2·33·7·cos 120° = 1089 + 49 + 231 = 1369; c = 37. The correct value is 37 km. The other values come from common reasoning errors: 30.12 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 33.73 km comes from applying Pythagoras as if the angle were 90°; 40 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "4e4811cf-82b5-8fd5-52cb-3ff82b3b5fc1": {
-  "prompt": "On a Cartesian plane (units in meters), a straight fence has equation 8x + 15y + 2 = 0; a post is fixed at (-5, -5). What is the shortest distance from the post to the fence, in meters?",
-  "options": [
-   "0.39 m",
-   "4.91 m",
-   "113 m",
-   "6.65 m"
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(-5) + 15·(-5) + (2)|/√(64 + 225) = 113/17 = 6.65. The correct value is 6.65 m. The other values come from common reasoning errors: 113 m comes from forgetting to divide the absolute value by the square root of a² + b²; 4.91 m comes from dividing by a + b instead of √(a² + b²); 0.39 m comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "4f2043fb-d8e8-93a1-9907-d7cad2b3174e": {
-  "prompt": "Two ships leave the same port on straight routes that form an angle of 60° with each other. After a few hours, they are 30 km and 14 km from the port. What is the distance between them, in km?",
-  "options": [
-   "38.94 km",
-   "26 km",
-   "44 km",
-   "33.11 km"
-  ],
-  "explanation": "Solution: c² = 30² + 14² − 2·30·14·cos 60° = 900 + 196 − 420 = 676; c = 26. The correct value is 26 km. The other values come from common reasoning errors: 38.94 km comes from using the opposite sign on the cosine term (cos 60° has a positive sign); 33.11 km comes from applying Pythagoras as if the angle were 90°; 44 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "4fdbfc25-97ad-d98b-bb7f-fd49472ccbe8": {
-  "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 120°. One walks 21 km and the other 99 km. What is the distance between them, in km?",
-  "options": [
-   "101.20 km",
-   "90.35 km",
-   "111 km",
-   "120 km"
-  ],
-  "explanation": "Solution: c² = 21² + 99² − 2·21·99·cos 120° = 441 + 9801 + 2079 = 12321; c = 111. The correct value is 111 km. The other values come from common reasoning errors: 90.35 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 101.20 km comes from applying Pythagoras as if the angle were 90°; 120 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "5004ee1d-0da5-6556-2a0d-3b1679e40a3e": {
-  "prompt": "A cube has an edge of 5 cm. If the edge is multiplied by 2, how many times larger does the volume of the cube become?",
-  "options": [
-   "6 times",
-   "8 times",
-   "4 times",
-   "2 times"
-  ],
-  "explanation": "Solution: V = a³; (k·a)³ = k³·a³ → the volume becomes 8 times larger. The correct value is 8 times. The other values come from common reasoning errors: 2 times comes from assuming the volume grows at the same ratio as the edge; 4 times comes from using the area ratio (k²) instead of the volume ratio; 6 times comes from multiplying the factor by 3 instead of cubing it. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "50abf50d-0a31-bf02-a1f7-4498f2e72c93": {
-  "prompt": "A circular flower bed has a radius of 7 m. Using π = 3.14, what is the area of the flower bed, in m²?",
-  "options": [
-   "43.96 m²",
-   "49.00 m²",
-   "153.86 m²",
-   "615.44 m²"
-  ],
-  "explanation": "A = πr² = 3.14·49 = 153.86 m². Always check the unit and the interpretation of the problem before choosing. Why the others are wrong: 43.96 m² is the circumference 2πr, not the area; 615.44 m² uses the diameter (14) instead of the radius; 49.00 m² computes only r², forgetting π."
- },
- "516c5b29-d971-2cc8-d0cc-4139c0a58a9d": {
-  "prompt": "On a Cartesian plane, what is the distance between points A(8, 7) and B(23, 27)?",
-  "options": [
-   "35",
-   "20",
-   "625",
-   "25"
-  ],
-  "explanation": "Solution: d = √((23 − 8)² + (27 − 7)²) = √(225 + 400) = 25. The correct value is 25. The other values come from common reasoning errors: 35 comes from adding the coordinate differences, without applying Pythagoras; 625 comes from forgetting to take the square root; 20 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "52056188-9b1b-7f94-5ac0-065c84d33afd": {
-  "prompt": "A right circular cone has a base radius of 6 cm and a slant height of 10 cm. What is its volume?",
-  "options": [
-   "120π cm³",
-   "48π cm³",
-   "96π cm³",
-   "288π cm³"
-  ],
-  "explanation": "The height comes from the right triangle formed by the radius, the height, and the slant height: h = √(10² − 6²) = 8. The volume is V = (1/3)·π·r²·h = (1/3)·π·36·8 = 96π. The value 288π forgets the 1/3 factor of the cone's volume. The value 120π uses the slant height as if it were the height: (1/3)·π·36·10. The value 48π computes the height as g − r = 4, which does not follow from the Pythagorean theorem."
- },
- "522b178f-b421-4192-2bd6-e29cc4c61209": {
-  "prompt": "Two ships leave the same port on straight routes that form an angle of 60° with each other. After a few hours, they are 21 km and 16 km from the port. What is the distance between them, in km?",
-  "options": [
-   "37 km",
-   "32.14 km",
-   "19 km",
-   "26.40 km"
-  ],
-  "explanation": "Solution: c² = 21² + 16² − 2·21·16·cos 60° = 441 + 256 − 336 = 361; c = 19. The correct value is 19 km. The other values come from common reasoning errors: 32.14 km comes from using the opposite sign on the cosine term (cos 60° has a positive sign); 26.40 km comes from applying Pythagoras as if the angle were 90°; 37 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "529cfedf-f3be-5a8b-9ab0-f921c3aa289a": {
-  "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 120°. One walks 16 km and the other 39 km. What is the distance between them, in km?",
-  "options": [
-   "49 km",
-   "55 km",
-   "42.15 km",
-   "33.96 km"
-  ],
-  "explanation": "Solution: c² = 16² + 39² − 2·16·39·cos 120° = 256 + 1521 + 624 = 2401; c = 49. The correct value is 49 km. The other values come from common reasoning errors: 33.96 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 42.15 km comes from applying Pythagoras as if the angle were 90°; 55 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "559b0260-3e06-dac6-eef4-0df0e0d845cd": {
-  "prompt": "On a Cartesian plane, line r has equation 8x + 6y + 14 = 0; the point P = (8, -6). What is the distance from P to r, in units?",
-  "options": [
-   "3 u.c.",
-   "4.20 u.c.",
-   "0.42 u.c.",
-   "42 u.c."
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(8) + 6·(-6) + (14)|/√(64 + 36) = 42/10 = 4.20. The correct value is 4.20 u.c.. The other values come from common reasoning errors: 42 u.c. comes from forgetting to divide the absolute value by the square root of a² + b²; 3 u.c. comes from dividing by a + b instead of √(a² + b²); 0.42 u.c. comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "5633f484-4c25-5124-277b-29b7ffc77ca0": {
-  "prompt": "On a Cartesian plane, what is the distance between points A(5, 9) and B(10, 21)?",
-  "options": [
-   "13",
-   "169",
-   "17",
-   "12"
-  ],
-  "explanation": "Solution: d = √((10 − 5)² + (21 − 9)²) = √(25 + 144) = 13. The correct value is 13. The other values come from common reasoning errors: 17 comes from adding the coordinate differences, without applying Pythagoras; 169 comes from forgetting to take the square root; 12 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "56c2dcec-a1e2-e187-37a9-604219bfd18a": {
-  "prompt": "Two ships leave the same port on straight routes that form an angle of 120° with each other. After a few hours, they are 11 km and 24 km from the port. What is the distance between them, in km?",
-  "options": [
-   "35 km",
-   "31 km",
-   "20.81 km",
-   "26.40 km"
-  ],
-  "explanation": "Solution: c² = 11² + 24² − 2·11·24·cos 120° = 121 + 576 + 264 = 961; c = 31. The correct value is 31 km. The other values come from common reasoning errors: 20.81 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 26.40 km comes from applying Pythagoras as if the angle were 90°; 35 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "5845a9f6-dddd-70eb-4ac4-7fdecafebb9c": {
-  "prompt": "On a Cartesian plane (units in meters), a straight fence has equation 15x + 8y − 14 = 0; a post is fixed at (-4, -6). What is the shortest distance from the post to the fence, in meters?",
-  "options": [
-   "5.30 m",
-   "122 m",
-   "0.42 m",
-   "7.18 m"
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |15·(-4) + 8·(-6) + (-14)|/√(225 + 64) = 122/17 = 7.18. The correct value is 7.18 m. The other values come from common reasoning errors: 122 m comes from forgetting to divide the absolute value by the square root of a² + b²; 5.30 m comes from dividing by a + b instead of √(a² + b²); 0.42 m comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "5a0fc706-b5b3-dee1-845b-b845dcfd2102": {
-  "prompt": "Two ships leave the same port on straight routes that form an angle of 120° with each other. After a few hours, they are 35 km and 13 km from the port. What is the distance between them, in km?",
-  "options": [
-   "37.34 km",
-   "43 km",
-   "48 km",
-   "30.64 km"
-  ],
-  "explanation": "Solution: c² = 35² + 13² − 2·35·13·cos 120° = 1225 + 169 + 455 = 1849; c = 43. The correct value is 43 km. The other values come from common reasoning errors: 30.64 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 37.34 km comes from applying Pythagoras as if the angle were 90°; 48 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "5b44e0ec-ba52-7c46-a05c-1d0a441cebf9": {
-  "prompt": "Knowing that sin x = 3/5 and that x is in the second quadrant, what is the value of tan x?",
-  "options": [
-   "−4/3",
-   "3/4",
-   "4/3",
-   "−3/4"
-  ],
-  "explanation": "cos²x = 1 − 9/25 = 16/25, and in the second quadrant cos x = −4/5. Then tan x = sin x / cos x = (3/5)/(−4/5) = −3/4. Why the others are wrong: 3/4 ignores the negative sign of the cosine in the second quadrant; −4/3 inverts the ratio, computing cos x / sin x; 4/3 inverts the ratio and also ignores the sign of the cosine."
- },
- "5bdee8b4-da09-72aa-a0a9-84cc7fd5f5a5": {
-  "prompt": "On a Cartesian plane, line r has equation 8x + 15y + 13 = 0; the point P = (-2, -2). What is the distance from P to r, in units?",
-  "options": [
-   "33 u.c.",
-   "1.94 u.c.",
-   "1.43 u.c.",
-   "0.11 u.c."
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(-2) + 15·(-2) + 13|/√(64 + 225) = 33/17 ≈ 1.94. The correct value is 1.94 u.c. The other values come from common errors: 33 u.c. comes from forgetting to divide the absolute value by √(a² + b²); 1.43 u.c. comes from dividing by a + b (33/23) instead of √(a² + b²); 0.11 u.c. comes from dividing by a² + b² (33/289), without taking the root. Before calculating, check which formula applies to the problem."
- },
- "5fb06c68-6e76-4692-ece7-b4c7de1eb130": {
-  "prompt": "A line passes through the points (1, 3) and (4, 9). At what point does it intersect the x-axis?",
-  "options": [
-   "(−2, 0)",
-   "(0, 1)",
-   "(1/2, 0)",
-   "(−1/2, 0)"
-  ],
-  "explanation": "Slope: m = (9 − 3)/(4 − 1) = 2. Equation: y − 3 = 2(x − 1), that is, y = 2x + 1. With y = 0: x = −1/2. The point is (−1/2, 0). Why the others are wrong: (1/2, 0) gets the sign wrong when solving for x in 2x + 1 = 0; (0, 1) is the intersection with the y-axis, not with the x-axis; (−2, 0) multiplies by 2 instead of dividing when solving for x."
- },
- "61792e23-a92c-efc4-ad27-0ece9982ba73": {
-  "prompt": "A 13 m long ladder leans against a vertical wall, with its foot 5 m from the wall. At what height on the wall does the ladder touch, in meters?",
-  "options": [
-   "13.93 m",
-   "8 m",
-   "12 m",
-   "18 m"
-  ],
-  "explanation": "Solution: h² = 13² − 5² = 144 → h = 12 m. The correct value is 12 m. The other values come from common reasoning errors: 8 m comes from subtracting the measurements instead of applying the Pythagorean theorem; 18 m comes from adding the measurements instead of applying the Pythagorean theorem; 13.93 m comes from adding the squares instead of subtracting them (treating the ladder as a leg). Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "62a213f4-90f6-92ba-6df2-84ac143bd963": {
-  "prompt": "A flower bed is shaped like a trapezoid with bases of 20 m and 10 m and a height of 8 m. What is the area of the flower bed, in m²?",
-  "options": [
-   "23 m²",
-   "120 m²",
-   "240 m²",
-   "800 m²"
-  ],
-  "explanation": "Solution: A = (B + b)·h/2 = (20 + 10)·8/2 = 120 m². The correct value is 120 m². The other values come from common reasoning errors: 240 m² comes from forgetting to divide by 2; 800 m² comes from multiplying the bases instead of adding them; 23 m² comes from adding the average of the bases to the height instead of multiplying. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "63af3c74-0ceb-e2cd-3636-cbc612d40851": {
-  "prompt": "On a Cartesian plane, line r has equation 4x + 3y + 19 = 0; the point P = (4, 5). What is the distance from P to r, in units?",
-  "options": [
-   "2 u.c.",
-   "50 u.c.",
-   "10 u.c.",
-   "7.14 u.c."
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |4·(4) + 3·(5) + (19)|/√(16 + 9) = 50/5 = 10.00. The correct value is 10 u.c.. The other values come from common reasoning errors: 50 u.c. comes from forgetting to divide the absolute value by the square root of a² + b²; 7.14 u.c. comes from dividing by a + b instead of √(a² + b²); 2 u.c. comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "67a50f62-6414-5400-9cc6-65a4c21c603d": {
-  "prompt": "On a Cartesian plane, what is the distance between points A(2, 4) and B(11, 16)?",
-  "options": [
-   "225",
-   "12",
-   "15",
-   "21"
-  ],
-  "explanation": "Solution: d = √((11 − 2)² + (16 − 4)²) = √(81 + 144) = 15. The correct value is 15. The other values come from common reasoning errors: 21 comes from adding the coordinate differences, without applying Pythagoras; 225 comes from forgetting to take the square root; 12 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "67e1e116-08ed-91f8-f14e-b5467dd206f9": {
-  "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 60°. One walks 72 km and the other 105 km. What is the distance between them, in km?",
-  "options": [
-   "127.31 km",
-   "154.17 km",
-   "177 km",
-   "93 km"
-  ],
-  "explanation": "Solution: c² = 72² + 105² − 2·72·105·cos 60° = 5184 + 11025 − 7560 = 8649; c = 93. The correct value is 93 km. The other values come from common reasoning errors: 154.17 km comes from using the opposite sign on the cosine term (cos 60° has a positive sign); 127.31 km comes from applying Pythagoras as if the angle were 90°; 177 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "68061863-837e-24bc-bf2c-4beae6922ae6": {
-  "prompt": "On a Cartesian plane, line r has equation 12x + 5y + 14 = 0; the point P = (5, 2). What is the distance from P to r, in units?",
-  "options": [
-   "0.50 u.c.",
-   "4.94 u.c.",
-   "84 u.c.",
-   "6.46 u.c."
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |12·(5) + 5·(2) + (14)|/√(144 + 25) = 84/13 = 6.46. The correct value is 6.46 u.c.. The other values come from common reasoning errors: 84 u.c. comes from forgetting to divide the absolute value by the square root of a² + b²; 4.94 u.c. comes from dividing by a + b instead of √(a² + b²); 0.50 u.c. comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "68458e58-f55b-6f82-b3fa-243ba0b30d8f": {
-  "prompt": "What is the radius of the circle with equation x² + y² − 6x + 4y − 12 = 0?",
-  "options": [
-   "5",
-   "√17",
-   "25",
-   "2√3"
-  ],
-  "explanation": "Completing the squares: (x − 3)² + (y + 2)² = 12 + 9 + 4 = 25. The center is (3, −2) and the radius is √25 = 5. Why the others are wrong: 25 is the value of r², without taking the square root; 2√3 ignores the constants 9 and 4 added when completing the squares; √17 subtracts 4 instead of adding it when completing the square in y."
- },
- "685c571c-fb38-3d79-2bf5-13683af872d1": {
-  "prompt": "A flower bed is shaped like a trapezoid with bases of 20 m and 6 m and a height of 6 m. What is the area of the flower bed, in m²?",
-  "options": [
-   "156 m²",
-   "360 m²",
-   "78 m²",
-   "19 m²"
-  ],
-  "explanation": "Solution: A = (B + b)·h/2 = (20 + 6)·6/2 = 78 m². The correct value is 78 m². The other values come from common reasoning errors: 156 m² comes from forgetting to divide by 2; 360 m² comes from multiplying the bases instead of adding them; 19 m² comes from adding the average of the bases to the height instead of multiplying. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "696f5179-d7b6-f856-5388-70029462c5e1": {
-  "prompt": "On a Cartesian plane (units in meters), a straight fence has equation 4x + 3y + 8 = 0; a post is fixed at (-6, 3). What is the shortest distance from the post to the fence, in meters?",
-  "options": [
-   "1 m",
-   "1.40 m",
-   "7 m",
-   "0.28 m"
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |4·(-6) + 3·(3) + (8)|/√(16 + 9) = 7/5 = 1.40. The correct value is 1.40 m. The other values come from common reasoning errors: 7 m comes from forgetting to divide the absolute value by the square root of a² + b²; 1 m comes from dividing by a + b instead of √(a² + b²); 0.28 m comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "69a75baa-47bf-6892-e97a-8f9a8337eda0": {
-  "prompt": "A sphere is inscribed in a cube with an edge of 6 cm. Using π = 3.14, what is the volume, in cm³, of the region of the cube outside the sphere?",
-  "options": [
-   "102.96",
-   "131.22",
-   "113.04",
-   "178.32"
-  ],
-  "explanation": "The inscribed sphere has radius 3 cm and volume (4/3)·3.14·27 = 113.04 cm³. The volume of the cube is 216 cm³, so the outside region measures 216 − 113.04 = 102.96 cm³. The value 113.04 is only the volume of the sphere; 178.32 uses r² instead of r³ in the sphere's volume; 131.22 forgets the 4/3 factor."
- },
- "6a1b37a0-a1db-42c6-aee5-2a8f02e7ee67": {
-  "prompt": "On a Cartesian plane, what is the distance between points A(4, 8) and B(16, 24)?",
-  "options": [
-   "28",
-   "400",
-   "20",
-   "16"
-  ],
-  "explanation": "Solution: d = √((16 − 4)² + (24 − 8)²) = √(144 + 256) = 20. The correct value is 20. The other values come from common reasoning errors: 28 comes from adding the coordinate differences, without applying Pythagoras; 400 comes from forgetting to take the square root; 16 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "6abd0f25-b9e4-dc04-3c5d-03504499b4a1": {
-  "prompt": "A 10 m long ladder leans against a vertical wall, with its foot 6 m from the wall. At what height on the wall does the ladder touch, in meters?",
-  "options": [
-   "4 m",
-   "11.66 m",
-   "8 m",
-   "16 m"
-  ],
-  "explanation": "Solution: h² = 10² − 6² = 64 → h = 8 m. The correct value is 8 m. The other values come from common reasoning errors: 4 m comes from subtracting the measurements instead of applying the Pythagorean theorem; 16 m comes from adding the measurements instead of applying the Pythagorean theorem; 11.66 m comes from adding the squares instead of subtracting them (treating the ladder as a leg). Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "6b73d2ad-9bf6-8ab2-e4cb-2afc126001c4": {
-  "prompt": "On a Cartesian plane (units in meters), a straight fence has equation 6x + 8y − 17 = 0; a post is fixed at (-2, 2). What is the shortest distance from the post to the fence, in meters?",
-  "options": [
-   "0.93 m",
-   "0.13 m",
-   "13 m",
-   "1.30 m"
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |6·(-2) + 8·(2) + (-17)|/√(36 + 64) = 13/10 = 1.30. The correct value is 1.30 m. The other values come from common reasoning errors: 13 m comes from forgetting to divide the absolute value by the square root of a² + b²; 0.93 m comes from dividing by a + b instead of √(a² + b²); 0.13 m comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "71aea86f-6d42-bf00-41f1-6de2794953e8": {
-  "prompt": "On a Cartesian plane, what is the distance between points A(8, 5) and B(20, 10)?",
-  "options": [
-   "12",
-   "169",
-   "13",
-   "17"
-  ],
-  "explanation": "Solution: d = √((20 − 8)² + (10 − 5)²) = √(144 + 25) = 13. The correct value is 13. The other values come from common reasoning errors: 17 comes from adding the coordinate differences, without applying Pythagoras; 169 comes from forgetting to take the square root; 12 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "71ddf710-765c-d3be-7d72-00c60605f7f8": {
-  "prompt": "A water tank is shaped like a rectangular box 2 m long, 5 m wide, and 2 m high. How many liters of water does it hold when full? (1 m³ = 1,000 L)",
-  "options": [
-   "48,000 L",
-   "2,000 L",
-   "20 L",
-   "20,000 L"
-  ],
-  "explanation": "Solution: V = 2·5·2 = 20 m³ = 20,000 L. The correct value is 20,000 L. The other values come from common reasoning errors: 20 L comes from giving the volume in m³, without converting to liters; 48,000 L comes from calculating the surface area instead of the volume; 2,000 L comes from converting m³ to liters by multiplying by 100. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "7332048e-4370-89e6-6fe8-5d5cd112abb2": {
-  "prompt": "On a Cartesian plane, line r has equation 4x + 3y − 12 = 0; the point P = (-4, 2). What is the distance from P to r, in units?",
-  "options": [
-   "22 u.c.",
-   "0.88 u.c.",
-   "4.40 u.c.",
-   "3.14 u.c."
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |4·(-4) + 3·(2) + (-12)|/√(16 + 9) = 22/5 = 4.40. The correct value is 4.40 u.c.. The other values come from common reasoning errors: 22 u.c. comes from forgetting to divide the absolute value by the square root of a² + b²; 3.14 u.c. comes from dividing by a + b instead of √(a² + b²); 0.88 u.c. comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "742f3fd5-cba6-c74d-82ea-e12ece787f85": {
-  "prompt": "What is the x-coordinate (abscissa) of the midpoint of the segment with endpoints A(9, 5) and B(21, 21)?",
-  "options": [
-   "15",
-   "12",
-   "13",
-   "30"
-  ],
-  "explanation": "Solution: xₘ = (9 + 21)/2 = 15. The correct value is 15. The other values come from common reasoning errors: 30 comes from adding the x-coordinates without dividing by 2; 12 comes from giving the difference between the x-coordinates; 13 comes from calculating the y-coordinate of the midpoint. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "74dfa3d3-db83-6331-118c-007961e5ff77": {
-  "prompt": "On a map with a scale of 1 unit = 1 km, a straight road has equation 6x + 8y − 17 = 0; a city is located at (-3, -4). What is the shortest distance from the city to the road, in km?",
-  "options": [
-   "4.79 km",
-   "0.67 km",
-   "6.70 km",
-   "67 km"
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |6·(-3) + 8·(-4) + (-17)|/√(36 + 64) = 67/10 = 6.70. The correct value is 6.70 km. The other values come from common reasoning errors: 67 km comes from forgetting to divide the absolute value by the square root of a² + b²; 4.79 km comes from dividing by a + b instead of √(a² + b²); 0.67 km comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "76a6f92c-58c5-a5d9-440d-ee6b7ba8ad1b": {
-  "prompt": "On a Cartesian plane, line r has equation 15x + 8y + 0 = 0; the point P = (2, 6). What is the distance from P to r, in units?",
-  "options": [
-   "4.59 u.c.",
-   "0.27 u.c.",
-   "78 u.c.",
-   "3.39 u.c."
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |15·(2) + 8·(6) + (0)|/√(225 + 64) = 78/17 = 4.59. The correct value is 4.59 u.c.. The other values come from common reasoning errors: 78 u.c. comes from forgetting to divide the absolute value by the square root of a² + b²; 3.39 u.c. comes from dividing by a + b instead of √(a² + b²); 0.27 u.c. comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "76ee6e4a-4f25-ee9b-700a-c46588e86954": {
-  "prompt": "A ramp 30 m long forms a 30° angle with the ground. Given: sin 30° = 0.5 and cos 30° = 0.87. What height does the ramp reach, in meters?",
-  "options": [
-   "26.10 m",
-   "30 m",
-   "15 m",
-   "60 m"
-  ],
-  "explanation": "Solution: height = c·sin 30° = 30·0.5 = 15.00 m. The correct value is 15 m. The other values come from common reasoning errors: 26.10 m comes from swapping sine for cosine; 60 m comes from dividing the length by the trigonometric ratio instead of multiplying; 30 m comes from taking the length of the ramp as the requested measure. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "770193b4-68d6-9f7d-c865-2f890f070b27": {
-  "prompt": "Two steel cables of 22 m and 70 m run from the top of a mast to the ground, forming an angle of 60° with each other at the top. What is the distance, in meters, between the points where they touch the ground (assume the three points are in the same plane)?",
-  "options": [
-   "73.38 m",
-   "83.21 m",
-   "62 m",
-   "92 m"
-  ],
-  "explanation": "Solution: c² = 22² + 70² − 2·22·70·cos 60° = 484 + 4900 − 1540 = 3844; c = 62. The correct value is 62 m. The other values come from common reasoning errors: 83.21 m comes from using the opposite sign on the cosine term (cos 60° has a positive sign); 73.38 m comes from applying Pythagoras as if the angle were 90°; 92 m comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "775c8114-85c5-56db-0a46-33da16059239": {
-  "prompt": "The line that passes through the points (1, 3) and (4, 9) intersects the y-axis at which ordinate?",
-  "options": [
-   "1",
-   "2",
-   "3",
-   "−1"
-  ],
-  "explanation": "The slope is (9 − 3)/(4 − 1) = 2, and the equation is y − 3 = 2(x − 1), that is, y = 2x + 1. At x = 0, y = 1. The value 2 is the slope, not the y-intercept; 3 is the ordinate of the first point, which is not on the y-axis; −1 comes from getting the sign wrong when isolating the constant term (3 − 2 = 1, not −1)."
- },
- "77bf4638-3dae-647d-f1a2-1c69d35550d2": {
-  "prompt": "Two ships leave the same port on straight routes that form an angle of 60° with each other. After a few hours, they are 3 km and 3 km from the port. What is the distance between them, in km?",
-  "options": [
-   "4.24 km",
-   "5.20 km",
-   "3 km",
-   "6 km"
-  ],
-  "explanation": "Solution: c² = 3² + 3² − 2·3·3·cos 60° = 9 + 9 − 9 = 9; c = 3. The correct value is 3 km. The other values come from common reasoning errors: 5.20 km comes from using the opposite sign on the cosine term (cos 60° has a positive sign); 4.24 km comes from applying Pythagoras as if the angle were 90°; 6 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "77e24201-94ba-60e0-3848-2d1e6ff75739": {
-  "prompt": "What is the slope of the line that passes through points A(6, 4) and B(21, 24)?",
-  "options": [
-   "5.00",
-   "0.75",
-   "35.00",
-   "1.33"
-  ],
-  "explanation": "Solution: m = Δy/Δx = 20/15 = 1.33. The correct value is 1.33. The other values come from common reasoning errors: 0.75 comes from inverting the ratio (Δx/Δy); 5.00 comes from subtracting the differences instead of dividing; 35.00 comes from adding the differences instead of dividing. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "793ddcfe-740e-e1f6-9e1d-1b93503cd379": {
-  "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 120°. One walks 15 km and the other 9 km. What is the distance between them, in km?",
-  "options": [
-   "13.08 km",
-   "17.49 km",
-   "21 km",
-   "24 km"
-  ],
-  "explanation": "Solution: c² = 15² + 9² − 2·15·9·cos 120° = 225 + 81 + 135 = 441; c = 21. The correct value is 21 km. The other values come from common reasoning errors: 13.08 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 17.49 km comes from applying Pythagoras as if the angle were 90°; 24 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "7bc4d8de-dbb2-64cd-65ad-0c552f54b943": {
-  "prompt": "On a Cartesian plane (units in meters), a straight fence has equation 12x + 5y − 7 = 0; a post is fixed at (4, 0). What is the shortest distance from the post to the fence, in meters?",
-  "options": [
-   "0.24 m",
-   "3.15 m",
-   "2.41 m",
-   "41 m"
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |12·(4) + 5·(0) + (-7)|/√(144 + 25) = 41/13 = 3.15. The correct value is 3.15 m. The other values come from common reasoning errors: 41 m comes from forgetting to divide the absolute value by the square root of a² + b²; 2.41 m comes from dividing by a + b instead of √(a² + b²); 0.24 m comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "7c693e62-efb3-788d-20c6-c65a8f9cb5f1": {
-  "prompt": "A flower bed is shaped like a trapezoid with bases of 14 m and 10 m and a height of 5 m. What is the area of the flower bed, in m²?",
-  "options": [
-   "350 m²",
-   "120 m²",
-   "17 m²",
-   "60 m²"
-  ],
-  "explanation": "Solution: A = (B + b)·h/2 = (14 + 10)·5/2 = 60 m². The correct value is 60 m². The other values come from common reasoning errors: 120 m² comes from forgetting to divide by 2; 350 m² comes from multiplying the bases instead of adding them; 17 m² comes from adding the average of the bases to the height instead of multiplying. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "7df3d015-f48f-0c77-57bc-c05ee6dae982": {
-  "prompt": "A cone has a base radius of 3 cm and a height of 4 cm. Using π = 3.14, what is its volume, in cm³?",
-  "options": [
-   "37.68",
-   "113.04",
-   "12.56",
-   "18.84"
-  ],
-  "explanation": "The volume of the cone is V = (1/3)·π·r²·h = (1/3)·3.14·9·4 = 37.68 cm³. The value 113.04 is the volume of the cylinder, without the 1/3 factor; 12.56 uses r instead of r²; 18.84 corresponds to the circumference of the base (2πr), a different quantity."
- },
- "7e592a0b-29bf-533e-6d23-88a60fed2de2": {
-  "prompt": "Consider the equation 2sin²x − sin x − 1 = 0 on the interval 0 ≤ x < 2π. What is the sum of all the solutions?",
-  "options": [
-   "3π",
-   "9π/2",
-   "7π/2",
-   "3π/2"
-  ],
-  "explanation": "With s = sin x, the equation 2s² − s − 1 = 0 has roots s = 1 and s = −1/2. For sin x = 1: x = π/2. For sin x = −1/2: x = 7π/6 and x = 11π/6. The sum is π/2 + 7π/6 + 11π/6 = 3π/6 + 7π/6 + 11π/6 = 21π/6 = 7π/2. The value 3π ignores the root sin x = 1 and adds only the two solutions of sin x = −1/2. The value 3π/2 comes from using sin x = 1/2 instead of −1/2 (solutions π/6 and 5π/6, plus π/2). The value 9π/2 swaps sin x = 1 for sin x = −1, including 3π/2."
- },
- "80f09dee-8834-4200-8b85-c3197994215a": {
-  "prompt": "On a Cartesian plane, what is the distance between points A(2, 7) and B(11, 19)?",
-  "options": [
-   "15",
-   "225",
-   "12",
-   "21"
-  ],
-  "explanation": "Solution: d = √((11 − 2)² + (19 − 7)²) = √(81 + 144) = 15. The correct value is 15. The other values come from common reasoning errors: 21 comes from adding the coordinate differences, without applying Pythagoras; 225 comes from forgetting to take the square root; 12 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "823a0650-ed85-58bc-a2a2-5877e7282b7b": {
-  "prompt": "A circular plaza of radius 10 m has, at its center, a lake that is also circular, of radius 3 m. Using π = 3.14, what is the area of the lawn around the lake, in m²?",
-  "options": [
-   "153.86 m²",
-   "314 m²",
-   "28.26 m²",
-   "285.74 m²"
-  ],
-  "explanation": "Solution: A = π(R² − r²) = 3.14·(100 − 9) = 285.74 m². The correct value is 285.74 m². The other values come from common reasoning errors: 153.86 m² comes from squaring the difference of the radii instead of subtracting the squares; 314 m² comes from calculating the area of the whole plaza, without subtracting the lake; 28.26 m² comes from calculating only the area of the lake. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "8331e395-d07a-e9ee-7994-1ade4775450c": {
-  "prompt": "The perimeter of a rectangular lot is 72 m and its length exceeds its width by 6 m. What is the area of the lot, in m²?",
-  "options": [
-   "36 m²",
-   "216 m²",
-   "315 m²",
-   "324 m²"
-  ],
-  "explanation": "Solution: Width x and length x + 6: 2(2x + 6) = 72 → x = 15. Area = 15·21 = 315 m². The correct value is 315 m². The other values come from common reasoning errors: 324 m² comes from treating the lot as a square with side equal to P/4; 216 m² comes from multiplying the semiperimeter by the difference between the sides; 36 m² comes from giving the sum of the sides (semiperimeter) instead of the area. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "84cf31c3-9aaa-7a5d-5475-f6ccd69e33d9": {
-  "prompt": "On a Cartesian plane, line r has equation 8x + 6y − 4 = 0; the point P = (7, -6). What is the distance from P to r, in units?",
-  "options": [
-   "16 u.c.",
-   "1.14 u.c.",
-   "0.16 u.c.",
-   "1.60 u.c."
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(7) + 6·(-6) + (-4)|/√(64 + 36) = 16/10 = 1.60. The correct value is 1.60 u.c.. The other values come from common reasoning errors: 16 u.c. comes from forgetting to divide the absolute value by the square root of a² + b²; 1.14 u.c. comes from dividing by a + b instead of √(a² + b²); 0.16 u.c. comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "853edae3-9045-5d10-b55c-32701623a4ed": {
-  "prompt": "On a Cartesian plane, line r has equation 8x + 15y − 8 = 0; the point P = (0, 8). What is the distance from P to r, in units?",
-  "options": [
-   "4.87 u.c.",
-   "112 u.c.",
-   "6.59 u.c.",
-   "0.39 u.c."
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(0) + 15·(8) + (-8)|/√(64 + 225) = 112/17 = 6.59. The correct value is 6.59 u.c.. The other values come from common reasoning errors: 112 u.c. comes from forgetting to divide the absolute value by the square root of a² + b²; 4.87 u.c. comes from dividing by a + b instead of √(a² + b²); 0.39 u.c. comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "86af80a4-a1f1-464b-905a-5115689e02e2": {
-  "prompt": "On a Cartesian plane, line r has equation 3x + 4y − 3 = 0; the point P = (5, 3). What is the distance from P to r, in units?",
-  "options": [
-   "3.43 u.c.",
-   "0.96 u.c.",
-   "4.80 u.c.",
-   "24 u.c."
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |3·(5) + 4·(3) + (-3)|/√(9 + 16) = 24/5 = 4.80. The correct value is 4.80 u.c.. The other values come from common reasoning errors: 24 u.c. comes from forgetting to divide the absolute value by the square root of a² + b²; 3.43 u.c. comes from dividing by a + b instead of √(a² + b²); 0.96 u.c. comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "87ed3c48-54d2-a957-233b-ceaf3e0c8858": {
-  "prompt": "What is the x-coordinate (abscissa) of the midpoint of the segment with endpoints A(6, 1) and B(10, 4)?",
-  "options": [
-   "2.50",
-   "8",
-   "16",
-   "4"
-  ],
-  "explanation": "Solution: xₘ = (6 + 10)/2 = 8. The correct value is 8. The other values come from common reasoning errors: 16 comes from adding the x-coordinates without dividing by 2; 4 comes from giving the difference between the x-coordinates; 2.50 comes from calculating the y-coordinate of the midpoint. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "895ce17e-43ff-65be-af6f-e44955174548": {
-  "prompt": "A 5 m long ladder touches a vertical wall at a height of 4 m. How far from the wall is the foot of the ladder, in meters?",
-  "options": [
-   "3 m",
-   "9 m",
-   "1 m",
-   "6.40 m"
-  ],
-  "explanation": "Solution: d² = 5² − 4² = 9 → d = 3 m. The correct value is 3 m. The other values come from common reasoning errors: 1 m comes from subtracting the measurements instead of applying the Pythagorean theorem; 9 m comes from adding the measurements instead of applying the Pythagorean theorem; 6.40 m comes from adding the squares instead of subtracting them. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "8ac90f16-ba96-93d6-5cba-05810861267f": {
-  "prompt": "On a Cartesian plane, line r has equation 5x + 12y − 2 = 0; the point P = (-1, -6). What is the distance from P to r, in units?",
-  "options": [
-   "4.65 u.c.",
-   "6.08 u.c.",
-   "0.47 u.c.",
-   "79 u.c."
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |5·(-1) + 12·(-6) + (-2)|/√(25 + 144) = 79/13 = 6.08. The correct value is 6.08 u.c.. The other values come from common reasoning errors: 79 u.c. comes from forgetting to divide the absolute value by the square root of a² + b²; 4.65 u.c. comes from dividing by a + b instead of √(a² + b²); 0.47 u.c. comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "8af86f65-8bd1-2339-e1df-c4ad32901962": {
-  "prompt": "On a Cartesian plane, what is the distance between points A(3, 9) and B(18, 29)?",
-  "options": [
-   "20",
-   "25",
-   "625",
-   "35"
-  ],
-  "explanation": "Solution: d = √((18 − 3)² + (29 − 9)²) = √(225 + 400) = 25. The correct value is 25. The other values come from common reasoning errors: 35 comes from adding the coordinate differences, without applying Pythagoras; 625 comes from forgetting to take the square root; 20 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "8d9ec990-a09c-c1b2-96c4-6d333dc3e20f": {
-  "prompt": "What is the x-coordinate (abscissa) of the midpoint of the segment with endpoints A(4, 0) and B(16, 5)?",
-  "options": [
-   "20",
-   "10",
-   "2.50",
-   "12"
-  ],
-  "explanation": "Solution: xₘ = (4 + 16)/2 = 10. The correct value is 10. The other values come from common reasoning errors: 20 comes from adding the x-coordinates without dividing by 2; 12 comes from giving the difference between the x-coordinates; 2.50 comes from calculating the y-coordinate of the midpoint. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "8ef40f6e-2f1b-373f-a100-c29c4d9b9a1a": {
-  "prompt": "A right prism has a right triangle with legs of 6 cm and 8 cm as its base and a height of 10 cm. What is the volume of the prism?",
-  "options": [
-   "300 cm³",
-   "480 cm³",
-   "80 cm³",
-   "240 cm³"
-  ],
-  "explanation": "The area of the base is half the product of the legs: 6 · 8 ÷ 2 = 24 cm². The volume is the base area times the height: 24 · 10 = 240 cm³. The value 480 forgets the 1/2 factor of the triangle's area. The value 80 uses the 1/3 factor, which belongs to the pyramid. The value 300 uses the prism's height (10) as if it were a leg in the base area."
- },
- "8fb1d46d-be17-9e58-0076-421a7fe5f6d7": {
-  "prompt": "A 10 m cable is stretched from the top of a pole to the ground, forming a 60° angle with the ground. What is the horizontal distance between the base of the pole and the end of the cable, in meters? (cos 60° = 0.5)",
-  "options": [
-   "20 m",
-   "5 m",
-   "9.50 m",
-   "8.70 m"
-  ],
-  "explanation": "Solution: distance = 10·cos 60° = 5 m. The correct value is 5 m. The other values come from common reasoning errors: 8.70 m comes from using the sine of 60° (0.87) instead of the cosine; 20 m comes from dividing the cable length by cos 60° instead of multiplying; 9.50 m comes from subtracting the cosine value from the length. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "901ca9dd-e9ab-cec9-9152-0ba6666d54a5": {
-  "prompt": "On a map with a scale of 1 unit = 1 km, a straight road has equation 12x + 5y − 11 = 0; a city is located at (4, 7). What is the shortest distance from the city to the road, in km?",
-  "options": [
-   "5.54 km",
-   "4.24 km",
-   "72 km",
-   "0.43 km"
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |12·(4) + 5·(7) + (-11)|/√(144 + 25) = 72/13 = 5.54. The correct value is 5.54 km. The other values come from common reasoning errors: 72 km comes from forgetting to divide the absolute value by the square root of a² + b²; 4.24 km comes from dividing by a + b instead of √(a² + b²); 0.43 km comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "9026b15c-6d95-b8ae-fd24-4e9ded4132a7": {
-  "prompt": "Two steel cables of 66 m and 14 m run from the top of a mast to the ground, forming an angle of 120° with each other at the top. What is the distance, in meters, between the points where they touch the ground (assume the three points are in the same plane)?",
-  "options": [
-   "74 m",
-   "67.47 m",
-   "80 m",
-   "60.23 m"
-  ],
-  "explanation": "Solution: c² = 66² + 14² − 2·66·14·cos 120° = 4356 + 196 + 924 = 5476; c = 74. The correct value is 74 m. The other values come from common reasoning errors: 60.23 m comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 67.47 m comes from applying Pythagoras as if the angle were 90°; 80 m comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "932ee97c-9fac-63f1-0559-0328ffd0b1e0": {
-  "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 60°. One walks 32 km and the other 42 km. What is the distance between them, in km?",
-  "options": [
-   "38 km",
-   "74 km",
-   "52.80 km",
-   "64.28 km"
-  ],
-  "explanation": "Solution: c² = 32² + 42² − 2·32·42·cos 60° = 1024 + 1764 − 1344 = 1444; c = 38. The correct value is 38 km. The other values come from common reasoning errors: 64.28 km comes from using the opposite sign on the cosine term (cos 60° has a positive sign); 52.80 km comes from applying Pythagoras as if the angle were 90°; 74 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "934859f4-dd99-2c9f-690d-411fa827549f": {
-  "prompt": "A triangle has sides of 13 cm, 14 cm, and 15 cm. What is the radius of its inscribed circle?",
-  "options": [
-   "12 cm",
-   "4 cm",
-   "5.6 cm",
-   "8.125 cm"
-  ],
-  "explanation": "Semiperimeter s = 21. By Heron's formula, A = √(21·8·7·6) = 84 cm². The inradius is r = A/s = 84/21 = 4 cm. Why the others are wrong: 8.125 cm is the radius of the circumscribed circle (abc/4A), not of the inscribed one; 12 cm is the altitude to the 14 cm side; 5.6 cm divides the area by a side instead of by the semiperimeter."
- },
- "938a2339-bfa4-b302-d693-3087c2173c87": {
-  "prompt": "On a Cartesian plane, what is the distance between points A(1, 8) and B(6, 20)?",
-  "options": [
-   "169",
-   "12",
-   "13",
-   "17"
-  ],
-  "explanation": "Solution: d = √((6 − 1)² + (20 − 8)²) = √(25 + 144) = 13. The correct value is 13. The other values come from common reasoning errors: 17 comes from adding the coordinate differences, without applying Pythagoras; 169 comes from forgetting to take the square root; 12 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "93ffc820-4e58-0560-cd23-c8cb5409713e": {
-  "prompt": "On a Cartesian plane, line r has equation 3x + 4y − 10 = 0; the point P = (2, 5). What is the distance from P to r, in units?",
-  "options": [
-   "0.64 u.c.",
-   "2.29 u.c.",
-   "16 u.c.",
-   "3.20 u.c."
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |3·(2) + 4·(5) + (-10)|/√(9 + 16) = 16/5 = 3.20. The correct value is 3.20 u.c.. The other values come from common reasoning errors: 16 u.c. comes from forgetting to divide the absolute value by the square root of a² + b²; 2.29 u.c. comes from dividing by a + b instead of √(a² + b²); 0.64 u.c. comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "95953e48-cbf8-789f-9fe4-dffd4edd15be": {
-  "prompt": "On a Cartesian plane, what is the distance between points A(1, 0) and B(13, 16)?",
-  "options": [
-   "16",
-   "20",
-   "28",
-   "400"
-  ],
-  "explanation": "Solution: d = √((13 − 1)² + (16 − 0)²) = √(144 + 256) = 20. The correct value is 20. The other values come from common reasoning errors: 28 comes from adding the coordinate differences, without applying Pythagoras; 400 comes from forgetting to take the square root; 16 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "96176aee-8ec8-5614-d980-31e30dcf86cd": {
-  "prompt": "Two ships leave the same port on straight routes that form an angle of 60° with each other. After a few hours, they are 105 km and 33 km from the port. What is the distance between them, in km?",
-  "options": [
-   "138 km",
-   "124.82 km",
-   "110.06 km",
-   "93 km"
-  ],
-  "explanation": "Solution: c² = 105² + 33² − 2·105·33·cos 60° = 11025 + 1089 − 3465 = 8649; c = 93. The correct value is 93 km. The other values come from common reasoning errors: 124.82 km comes from using the opposite sign on the cosine term (cos 60° has a positive sign); 110.06 km comes from applying Pythagoras as if the angle were 90°; 138 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "98ccc248-b994-ef6c-b23a-65eb4014afd2": {
-  "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 120°. One walks 7 km and the other 33 km. What is the distance between them, in km?",
-  "options": [
-   "40 km",
-   "33.73 km",
-   "37 km",
-   "30.12 km"
-  ],
-  "explanation": "Solution: c² = 7² + 33² − 2·7·33·cos 120° = 49 + 1089 + 231 = 1369; c = 37. The correct value is 37 km. The other values come from common reasoning errors: 30.12 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 33.73 km comes from applying Pythagoras as if the angle were 90°; 40 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "9a3bae90-402e-40a3-d3b0-5975dafde081": {
-  "prompt": "Two ships leave the same port on straight routes that form an angle of 60° with each other. After a few hours, they are 15 km and 8 km from the port. What is the distance between them, in km?",
-  "options": [
-   "23 km",
-   "17 km",
-   "20.22 km",
-   "13 km"
-  ],
-  "explanation": "Solution: c² = 15² + 8² − 2·15·8·cos 60° = 225 + 64 − 120 = 169; c = 13. The correct value is 13 km. The other values come from common reasoning errors: 20.22 km comes from using the opposite sign on the cosine term (cos 60° has a positive sign); 17 km comes from applying Pythagoras as if the angle were 90°; 23 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "9c3ef5e5-9044-ea96-8e7a-0c124b012adc": {
-  "prompt": "A circular plaza of radius 5 m has, at its center, a lake that is also circular, of radius 4 m. Using π = 3.14, what is the area of the lawn around the lake, in m²?",
-  "options": [
-   "28.26 m²",
-   "50.24 m²",
-   "3.14 m²",
-   "78.50 m²"
-  ],
-  "explanation": "Solution: A = π(R² − r²) = 3.14·(25 − 16) = 28.26 m². The correct value is 28.26 m². The other values come from common reasoning errors: 3.14 m² comes from squaring the difference of the radii instead of subtracting the squares; 78.50 m² comes from calculating the area of the whole plaza, without subtracting the lake; 50.24 m² comes from calculating only the area of the lake. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "9c9a96ba-8a59-20cc-bc7f-00d17b92e866": {
-  "prompt": "On a Cartesian plane, what is the distance between points A(9, 2) and B(17, 17)?",
-  "options": [
-   "23",
-   "289",
-   "17",
-   "15"
-  ],
-  "explanation": "Solution: d = √((17 − 9)² + (17 − 2)²) = √(64 + 225) = 17. The correct value is 17. The other values come from common reasoning errors: 23 comes from adding the coordinate differences, without applying Pythagoras; 289 comes from forgetting to take the square root; 15 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "9fc7aa9a-546b-f238-99bc-023350ed5a92": {
-  "prompt": "On a Cartesian plane, line r has equation 6x + 8y + 3 = 0; the point P = (5, 0). What is the distance from P to r, in units?",
-  "options": [
-   "2.36 u.c.",
-   "33 u.c.",
-   "3.30 u.c.",
-   "0.33 u.c."
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |6·(5) + 8·(0) + (3)|/√(36 + 64) = 33/10 = 3.30. The correct value is 3.30 u.c.. The other values come from common reasoning errors: 33 u.c. comes from forgetting to divide the absolute value by the square root of a² + b²; 2.36 u.c. comes from dividing by a + b instead of √(a² + b²); 0.33 u.c. comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "a0126bca-4077-6804-56b1-6219a729ea20": {
-  "prompt": "On a Cartesian plane, line r has equation 12x + 5y + 2 = 0; the point P = (0, -5). What is the distance from P to r, in units?",
-  "options": [
-   "1.77 u.c.",
-   "1.35 u.c.",
-   "23 u.c.",
-   "0.14 u.c."
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |12·(0) + 5·(-5) + (2)|/√(144 + 25) = 23/13 = 1.77. The correct value is 1.77 u.c.. The other values come from common reasoning errors: 23 u.c. comes from forgetting to divide the absolute value by the square root of a² + b²; 1.35 u.c. comes from dividing by a + b instead of √(a² + b²); 0.14 u.c. comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "a076b50a-caf2-3711-1b8b-5464b1fe3d40": {
-  "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 120°. One walks 35 km and the other 13 km. What is the distance between them, in km?",
-  "options": [
-   "37.34 km",
-   "48 km",
-   "43 km",
-   "30.64 km"
-  ],
-  "explanation": "Solution: c² = 35² + 13² − 2·35·13·cos 120° = 1225 + 169 + 455 = 1849; c = 43. The correct value is 43 km. The other values come from common reasoning errors: 30.64 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 37.34 km comes from applying Pythagoras as if the angle were 90°; 48 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "a2b86f50-69cd-c0ce-1b89-331f75d4c34c": {
-  "prompt": "On a Cartesian plane (units in meters), a straight fence has equation 15x + 8y − 15 = 0; a post is fixed at (-3, -2). What is the shortest distance from the post to the fence, in meters?",
-  "options": [
-   "3.30 m",
-   "4.47 m",
-   "76 m",
-   "0.26 m"
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |15·(-3) + 8·(-2) + (-15)|/√(225 + 64) = 76/17 = 4.47. The correct value is 4.47 m. The other values come from common reasoning errors: 76 m comes from forgetting to divide the absolute value by the square root of a² + b²; 3.30 m comes from dividing by a + b instead of √(a² + b²); 0.26 m comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "a37ae94d-23e5-30fa-5a25-3e3072d2497b": {
-  "prompt": "A segment has endpoints A(−3, 4) and B(5, −2) on the Cartesian plane. What are the coordinates of the midpoint of this segment?",
-  "options": [
-   "(2, 2)",
-   "(1, 1)",
-   "(4, −3)",
-   "(−1, −1)"
-  ],
-  "explanation": "The midpoint has coordinates equal to the averages of the endpoints: x = (−3 + 5)/2 = 1 and y = (4 + (−2))/2 = 1, that is, (1, 1). The pair (2, 2) adds the coordinates without dividing by 2; (4, −3) is half the vector from A to B, which gives the displacement and not the position of the midpoint; (−1, −1) flips the signs of the correct result."
- },
- "a64e871d-b206-6903-d4ae-76a5a24bc092": {
-  "prompt": "What is the slope of the line that passes through points A(7, 5) and B(13, 13)?",
-  "options": [
-   "2.00",
-   "1.33",
-   "14.00",
-   "0.75"
-  ],
-  "explanation": "Solution: m = Δy/Δx = 8/6 = 1.33. The correct value is 1.33. The other values come from common reasoning errors: 0.75 comes from inverting the ratio (Δx/Δy); 2.00 comes from subtracting the differences instead of dividing; 14.00 comes from adding the differences instead of dividing. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "a771f4df-dcb5-97fe-699e-576f07fe90d5": {
-  "prompt": "What is the slope of the line that passes through points A(7, 9) and B(22, 29)?",
-  "options": [
-   "1.33",
-   "5.00",
-   "0.75",
-   "35.00"
-  ],
-  "explanation": "Solution: m = Δy/Δx = 20/15 = 1.33. The correct value is 1.33. The other values come from common reasoning errors: 0.75 comes from inverting the ratio (Δx/Δy); 5.00 comes from subtracting the differences instead of dividing; 35.00 comes from adding the differences instead of dividing. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "a86e4b8f-c34a-5637-1c04-cc3835c3f2fb": {
-  "prompt": "A flower bed is shaped like a trapezoid with bases of 14 m and 8 m and a height of 6 m. What is the area of the flower bed, in m²?",
-  "options": [
-   "17 m²",
-   "132 m²",
-   "66 m²",
-   "336 m²"
-  ],
-  "explanation": "Solution: A = (B + b)·h/2 = (14 + 8)·6/2 = 66 m². The correct value is 66 m². The other values come from common reasoning errors: 132 m² comes from forgetting to divide by 2; 336 m² comes from multiplying the bases instead of adding them; 17 m² comes from adding the average of the bases to the height instead of multiplying. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "ab313394-5dd1-ec36-5d30-bf68613c0fe8": {
-  "prompt": "On a map with a scale of 1 unit = 1 km, a straight road has equation 6x + 8y + 6 = 0; a city is located at (-5, 8). What is the shortest distance from the city to the road, in km?",
-  "options": [
-   "2.86 km",
-   "4 km",
-   "40 km",
-   "0.40 km"
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |6·(-5) + 8·(8) + (6)|/√(36 + 64) = 40/10 = 4.00. The correct value is 4 km. The other values come from common reasoning errors: 40 km comes from forgetting to divide the absolute value by the square root of a² + b²; 2.86 km comes from dividing by a + b instead of √(a² + b²); 0.40 km comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "ad9c61c9-8b01-88f3-c4f6-1850914ee1e5": {
-  "prompt": "What is the x-coordinate (abscissa) of the midpoint of the segment with endpoints A(8, 9) and B(20, 25)?",
-  "options": [
-   "17",
-   "14",
-   "28",
-   "12"
-  ],
-  "explanation": "Solution: xₘ = (8 + 20)/2 = 14. The correct value is 14. The other values come from common reasoning errors: 28 comes from adding the x-coordinates without dividing by 2; 12 comes from giving the difference between the x-coordinates; 17 comes from calculating the y-coordinate of the midpoint. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "aecb8a8f-3f14-e66e-2fe6-c40b85754bae": {
-  "prompt": "A cube-shaped water tank with an edge of 2 m is full and is emptied into an empty cylindrical reservoir with a base radius of 1 m. Using π = 3.14, what will be the height of the water in the cylinder, in meters, to two decimal places?",
-  "options": [
-   "2.55",
-   "1.27",
-   "25.12",
-   "8.00"
-  ],
-  "explanation": "The volume of the cube is 2³ = 8 m³. In the cylinder, π·r²·h = 8, that is, h = 8/3.14 ≈ 2.55 m. The value 8.00 ignores the base area π·r²; 1.27 divides by 2π (confusing it with the circumference of the base); 25.12 multiplies 8 by π instead of dividing."
- },
- "af65ac52-56f5-c407-a5e8-7e55bfe78930": {
-  "prompt": "On the Cartesian plane, what is the distance from the point P(2, −1) to the line with equation 3x − 4y + 5 = 0?",
-  "options": [
-   "15/7 units",
-   "3 units",
-   "7/5 units",
-   "15 units"
-  ],
-  "explanation": "The distance from P(x0, y0) to the line ax + by + c = 0 is |a·x0 + b·y0 + c| / √(a² + b²). Here: |3·2 − 4·(−1) + 5| / √(9+16) = |6 + 4 + 5| / 5 = 15/5 = 3. The value 15 forgets to divide by the root of a² + b². The value 7/5 comes from getting the sign of the term −4·(−1) wrong, obtaining 6 − 4 + 5 = 7. The value 15/7 divides by a + b = 7, instead of √(a² + b²) = 5."
- },
- "af71d393-3f7c-5faa-0b88-a1de7d8e8482": {
-  "prompt": "A water tank is shaped like a rectangular box 2 m long, 1.5 m wide, and 1 m high. Knowing that 1 m³ equals 1,000 liters, what is its capacity?",
-  "options": [
-   "3,000 liters",
-   "4,500 liters",
-   "300 liters",
-   "30,000 liters"
-  ],
-  "explanation": "V = 2 × 1.5 × 1 = 3 m³. Since 1 m³ = 1,000 L, the capacity is 3,000 liters. Why the others are wrong: 300 liters uses 1 m³ = 100 L, getting the unit conversion wrong; 30,000 liters shifts two more places in the conversion; 4,500 liters adds the dimensions instead of multiplying them."
- },
- "afeb61ba-affa-ec4b-c774-b6645e7e547b": {
-  "prompt": "What is the x-coordinate (abscissa) of the midpoint of the segment with endpoints A(6, 4) and B(10, 7)?",
-  "options": [
-   "4",
-   "16",
-   "8",
-   "5.50"
-  ],
-  "explanation": "Solution: xₘ = (6 + 10)/2 = 8. The correct value is 8. The other values come from common reasoning errors: 16 comes from adding the x-coordinates without dividing by 2; 4 comes from giving the difference between the x-coordinates; 5.50 comes from calculating the y-coordinate of the midpoint. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "b09c8780-07e5-fb54-7b1f-88d9d97645a9": {
-  "prompt": "Two ships leave the same port on straight routes that form an angle of 60° with each other. After a few hours, they are 10 km and 42 km from the port. What is the distance between them, in km?",
-  "options": [
-   "47.79 km",
-   "38 km",
-   "43.17 km",
-   "52 km"
-  ],
-  "explanation": "Solution: c² = 10² + 42² − 2·10·42·cos 60° = 100 + 1764 − 420 = 1444; c = 38. The correct value is 38 km. The other values come from common reasoning errors: 47.79 km comes from using the opposite sign on the cosine term (cos 60° has a positive sign); 43.17 km comes from applying Pythagoras as if the angle were 90°; 52 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "b189b56e-9c21-4035-0012-b0c246fa2248": {
-  "prompt": "On a map with a scale of 1 unit = 1 km, a straight road has equation 8x + 6y + 11 = 0; a city is located at (3, 6). What is the shortest distance from the city to the road, in km?",
-  "options": [
-   "5.07 km",
-   "0.71 km",
-   "7.10 km",
-   "71 km"
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(3) + 6·(6) + (11)|/√(64 + 36) = 71/10 = 7.10. The correct value is 7.10 km. The other values come from common reasoning errors: 71 km comes from forgetting to divide the absolute value by the square root of a² + b²; 5.07 km comes from dividing by a + b instead of √(a² + b²); 0.71 km comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "b2361c92-98a3-129b-92ad-22ce9c5e08e2": {
-  "prompt": "On a Cartesian plane, line r has equation 3x + 4y − 16 = 0; the point P = (-1, -1). What is the distance from P to r, in units?",
-  "options": [
-   "3.29 u.c.",
-   "4.60 u.c.",
-   "23 u.c.",
-   "0.92 u.c."
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |3·(-1) + 4·(-1) + (-16)|/√(9 + 16) = 23/5 = 4.60. The correct value is 4.60 u.c.. The other values come from common reasoning errors: 23 u.c. comes from forgetting to divide the absolute value by the square root of a² + b²; 3.29 u.c. comes from dividing by a + b instead of √(a² + b²); 0.92 u.c. comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "b474f656-6ca1-fe6a-1b82-8b218cad1de7": {
-  "prompt": "Two sides of a triangular lot measure 7 m and 8 m and form a 60° angle between them. What is the measure of the third side?",
-  "options": [
-   "√57 m",
-   "1 m",
-   "√113 m",
-   "13 m"
-  ],
-  "explanation": "By the law of cosines: a² = 7² + 8² − 2·7·8·cos 60° = 49 + 64 − 56 = 57. The third side measures √57 m (≈ 7.55 m). Why the others are wrong: √113 m omits the term −2ab·cos 60°, applying Pythagoras to a triangle that is not right-angled; 13 m adds the term 2ab·cos 60° instead of subtracting it; 1 m uses cos 60° = 1 instead of 1/2."
- },
- "b5228a4c-d4c2-e43f-d098-87fc6e3582da": {
-  "prompt": "What is the x-coordinate (abscissa) of the midpoint of the segment with endpoints A(1, 8) and B(16, 28)?",
-  "options": [
-   "18",
-   "8.50",
-   "17",
-   "15"
-  ],
-  "explanation": "Solution: xₘ = (1 + 16)/2 = 8.50. The correct value is 8.50. The other values come from common reasoning errors: 17 comes from adding the x-coordinates without dividing by 2; 15 comes from giving the difference between the x-coordinates; 18 comes from calculating the y-coordinate of the midpoint. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "b5d21063-f5ec-bc9b-7732-ba2108a270fe": {
-  "prompt": "What is the slope of the line that passes through points A(0, 8) and B(6, 16)?",
-  "options": [
-   "1.33",
-   "0.75",
-   "14.00",
-   "2.00"
-  ],
-  "explanation": "Solution: m = Δy/Δx = 8/6 = 1.33. The correct value is 1.33. The other values come from common reasoning errors: 0.75 comes from inverting the ratio (Δx/Δy); 2.00 comes from subtracting the differences instead of dividing; 14.00 comes from adding the differences instead of dividing. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "b5d37051-67e1-2112-6e5f-9da645c6c9ae": {
-  "prompt": "Two ships leave the same port on straight routes that form an angle of 120° with each other. After a few hours, they are 16 km and 39 km from the port. What is the distance between them, in km?",
-  "options": [
-   "42.15 km",
-   "55 km",
-   "49 km",
-   "33.96 km"
-  ],
-  "explanation": "Solution: c² = 16² + 39² − 2·16·39·cos 120° = 256 + 1521 + 624 = 2401; c = 49. The correct value is 49 km. The other values come from common reasoning errors: 33.96 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 42.15 km comes from applying Pythagoras as if the angle were 90°; 55 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
- },
- "b5fc036d-29fa-1e88-c104-4ed6f9d4baf9": {
-  "prompt": "On a Cartesian plane (units in meters), a straight fence has equation 4x + 3y + 18 = 0; a post is fixed at (-6, 1). What is the shortest distance from the post to the fence, in meters?",
-  "options": [
-   "3 m",
-   "0.43 m",
-   "0.60 m",
-   "0.12 m"
-  ],
-  "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |4·(-6) + 3·(1) + (18)|/√(16 + 9) = 3/5 = 0.60. The correct value is 0.60 m. The other values come from common reasoning errors: 3 m comes from forgetting to divide the absolute value by the square root of a² + b²; 0.43 m comes from dividing by a + b instead of √(a² + b²); 0.12 m comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
- }
+  "47ecd8af-fa3a-b2e9-f907-68cb2aec5aa0": {
+    "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 120°. One walks 9 km and the other 15 km. What is the distance between them, in km?",
+    "options": [
+      "17.49 km",
+      "13.08 km",
+      "21 km",
+      "24 km"
+    ],
+    "explanation": "Solution: c² = 9² + 15² − 2·9·15·cos 120° = 81 + 225 + 135 = 441; c = 21. The correct value is 21 km. The other values come from common reasoning errors: 13.08 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 17.49 km comes from applying Pythagoras as if the angle were 90°; 24 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "493328de-1cc8-6bf8-4199-8e145ad63135": {
+    "prompt": "A 13 m long ladder touches a vertical wall at a height of 12 m. How far from the wall is the foot of the ladder, in meters?",
+    "options": [
+      "5 m",
+      "17.69 m",
+      "25 m",
+      "1 m"
+    ],
+    "explanation": "Solution: d² = 13² − 12² = 25 → d = 5 m. The correct value is 5 m. The other values come from common reasoning errors: 1 m comes from subtracting the measurements instead of applying the Pythagorean theorem; 25 m comes from adding the measurements instead of applying the Pythagorean theorem; 17.69 m comes from adding the squares instead of subtracting them. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "4cf22f30-61b0-dfe9-2fa1-96080bc2a7fd": {
+    "prompt": "A circular plaza of radius 6 m has, at its center, a lake that is also circular, of radius 2 m. Using π = 3.14, what is the area of the lawn around the lake, in m²?",
+    "options": [
+      "12.56 m²",
+      "113.04 m²",
+      "100.48 m²",
+      "50.24 m²"
+    ],
+    "explanation": "Solution: A = π(R² − r²) = 3.14·(36 − 4) = 100.48 m². The correct value is 100.48 m². The other values come from common reasoning errors: 50.24 m² comes from squaring the difference of the radii instead of subtracting the squares; 113.04 m² comes from calculating the area of the whole plaza, without subtracting the lake; 12.56 m² comes from calculating only the area of the lake. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "4d6a75c1-028c-1da5-e464-f0d0086c7cfd": {
+    "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 120°. One walks 39 km and the other 16 km. What is the distance between them, in km?",
+    "options": [
+      "42.15 km",
+      "33.96 km",
+      "55 km",
+      "49 km"
+    ],
+    "explanation": "Solution: c² = 39² + 16² − 2·39·16·cos 120° = 1521 + 256 + 624 = 2401; c = 49. The correct value is 49 km. The other values come from common reasoning errors: 33.96 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 42.15 km comes from applying Pythagoras as if the angle were 90°; 55 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "4d865fb4-9b9b-6c68-6f8f-22103819ee17": {
+    "prompt": "On a Cartesian plane (units in meters), a straight fence has equation 8x + 15y − 1 = 0; a post is fixed at (-5, -1). What is the shortest distance from the post to the fence, in meters?",
+    "options": [
+      "2.43 m",
+      "56 m",
+      "3.29 m",
+      "0.19 m"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(-5) + 15·(-1) + (-1)|/√(64 + 225) = 56/17 = 3.29. The correct value is 3.29 m. The other values come from common reasoning errors: 56 m comes from forgetting to divide the absolute value by the square root of a² + b²; 2.43 m comes from dividing by a + b instead of √(a² + b²); 0.19 m comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "4dba8659-41a3-bfcb-3d30-49d5d3db2956": {
+    "prompt": "What is the slope of the line that passes through points A(1, 7) and B(13, 23)?",
+    "options": [
+      "28.00",
+      "4.00",
+      "1.33",
+      "0.75"
+    ],
+    "explanation": "Solution: m = Δy/Δx = 16/12 = 1.33. The correct value is 1.33. The other values come from common reasoning errors: 0.75 comes from inverting the ratio (Δx/Δy); 4.00 comes from subtracting the differences instead of dividing; 28.00 comes from adding the differences instead of dividing. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "4dd36847-11c7-e54c-43a0-c22f3984481d": {
+    "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 120°. One walks 33 km and the other 7 km. What is the distance between them, in km?",
+    "options": [
+      "37 km",
+      "40 km",
+      "30.12 km",
+      "33.73 km"
+    ],
+    "explanation": "Solution: c² = 33² + 7² − 2·33·7·cos 120° = 1089 + 49 + 231 = 1369; c = 37. The correct value is 37 km. The other values come from common reasoning errors: 30.12 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 33.73 km comes from applying Pythagoras as if the angle were 90°; 40 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "4e4811cf-82b5-8fd5-52cb-3ff82b3b5fc1": {
+    "prompt": "On a Cartesian plane (units in meters), a straight fence has equation 8x + 15y + 2 = 0; a post is fixed at (-5, -5). What is the shortest distance from the post to the fence, in meters?",
+    "options": [
+      "0.39 m",
+      "4.91 m",
+      "113 m",
+      "6.65 m"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(-5) + 15·(-5) + (2)|/√(64 + 225) = 113/17 = 6.65. The correct value is 6.65 m. The other values come from common reasoning errors: 113 m comes from forgetting to divide the absolute value by the square root of a² + b²; 4.91 m comes from dividing by a + b instead of √(a² + b²); 0.39 m comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "4f2043fb-d8e8-93a1-9907-d7cad2b3174e": {
+    "prompt": "Two ships leave the same port on straight routes that form an angle of 60° with each other. After a few hours, they are 30 km and 14 km from the port. What is the distance between them, in km?",
+    "options": [
+      "38.94 km",
+      "26 km",
+      "44 km",
+      "33.11 km"
+    ],
+    "explanation": "Solution: c² = 30² + 14² − 2·30·14·cos 60° = 900 + 196 − 420 = 676; c = 26. The correct value is 26 km. The other values come from common reasoning errors: 38.94 km comes from using the opposite sign on the cosine term (cos 60° has a positive sign); 33.11 km comes from applying Pythagoras as if the angle were 90°; 44 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "4fdbfc25-97ad-d98b-bb7f-fd49472ccbe8": {
+    "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 120°. One walks 21 km and the other 99 km. What is the distance between them, in km?",
+    "options": [
+      "101.20 km",
+      "90.35 km",
+      "111 km",
+      "120 km"
+    ],
+    "explanation": "Solution: c² = 21² + 99² − 2·21·99·cos 120° = 441 + 9801 + 2079 = 12321; c = 111. The correct value is 111 km. The other values come from common reasoning errors: 90.35 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 101.20 km comes from applying Pythagoras as if the angle were 90°; 120 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "5004ee1d-0da5-6556-2a0d-3b1679e40a3e": {
+    "prompt": "A cube has an edge of 5 cm. If the edge is multiplied by 2, how many times larger does the volume of the cube become?",
+    "options": [
+      "6 times",
+      "8 times",
+      "4 times",
+      "2 times"
+    ],
+    "explanation": "Solution: V = a³; (k·a)³ = k³·a³ → the volume becomes 8 times larger. The correct value is 8 times. The other values come from common reasoning errors: 2 times comes from assuming the volume grows at the same ratio as the edge; 4 times comes from using the area ratio (k²) instead of the volume ratio; 6 times comes from multiplying the factor by 3 instead of cubing it. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "50abf50d-0a31-bf02-a1f7-4498f2e72c93": {
+    "prompt": "A circular flower bed has a radius of 7 m. Using π = 3.14, what is the area of the flower bed, in m²?",
+    "options": [
+      "43.96 m²",
+      "49.00 m²",
+      "153.86 m²",
+      "615.44 m²"
+    ],
+    "explanation": "A = πr² = 3.14·49 = 153.86 m². Always check the unit and the interpretation of the problem before choosing. Why the others are wrong: 43.96 m² is the circumference 2πr, not the area; 615.44 m² uses the diameter (14) instead of the radius; 49.00 m² computes only r², forgetting π."
+  },
+  "516c5b29-d971-2cc8-d0cc-4139c0a58a9d": {
+    "prompt": "On a Cartesian plane, what is the distance between points A(8, 7) and B(23, 27)?",
+    "options": [
+      "35",
+      "20",
+      "625",
+      "25"
+    ],
+    "explanation": "Solution: d = √((23 − 8)² + (27 − 7)²) = √(225 + 400) = 25. The correct value is 25. The other values come from common reasoning errors: 35 comes from adding the coordinate differences, without applying Pythagoras; 625 comes from forgetting to take the square root; 20 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "52056188-9b1b-7f94-5ac0-065c84d33afd": {
+    "prompt": "A right circular cone has a base radius of 6 cm and a slant height of 10 cm. What is its volume?",
+    "options": [
+      "120π cm³",
+      "48π cm³",
+      "96π cm³",
+      "288π cm³"
+    ],
+    "explanation": "The height comes from the right triangle formed by the radius, the height, and the slant height: h = √(10² − 6²) = 8. The volume is V = (1/3)·π·r²·h = (1/3)·π·36·8 = 96π. The value 288π forgets the 1/3 factor of the cone's volume. The value 120π uses the slant height as if it were the height: (1/3)·π·36·10. The value 48π computes the height as g − r = 4, which does not follow from the Pythagorean theorem."
+  },
+  "522b178f-b421-4192-2bd6-e29cc4c61209": {
+    "prompt": "Two ships leave the same port on straight routes that form an angle of 60° with each other. After a few hours, they are 21 km and 16 km from the port. What is the distance between them, in km?",
+    "options": [
+      "37 km",
+      "32.14 km",
+      "19 km",
+      "26.40 km"
+    ],
+    "explanation": "Solution: c² = 21² + 16² − 2·21·16·cos 60° = 441 + 256 − 336 = 361; c = 19. The correct value is 19 km. The other values come from common reasoning errors: 32.14 km comes from using the opposite sign on the cosine term (cos 60° has a positive sign); 26.40 km comes from applying Pythagoras as if the angle were 90°; 37 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "529cfedf-f3be-5a8b-9ab0-f921c3aa289a": {
+    "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 120°. One walks 16 km and the other 39 km. What is the distance between them, in km?",
+    "options": [
+      "49 km",
+      "55 km",
+      "42.15 km",
+      "33.96 km"
+    ],
+    "explanation": "Solution: c² = 16² + 39² − 2·16·39·cos 120° = 256 + 1521 + 624 = 2401; c = 49. The correct value is 49 km. The other values come from common reasoning errors: 33.96 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 42.15 km comes from applying Pythagoras as if the angle were 90°; 55 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "559b0260-3e06-dac6-eef4-0df0e0d845cd": {
+    "prompt": "On a Cartesian plane, line r has equation 8x + 6y + 14 = 0; the point P = (8, -6). What is the distance from P to r, in units?",
+    "options": [
+      "3 units",
+      "4.20 units",
+      "0.42 units",
+      "42 units"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(8) + 6·(-6) + (14)|/√(64 + 36) = 42/10 = 4.20. The correct value is 4.20 units. The other values come from common reasoning errors: 42 units comes from forgetting to divide the absolute value by the square root of a² + b²; 3 units comes from dividing by a + b instead of √(a² + b²); 0.42 units comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "5633f484-4c25-5124-277b-29b7ffc77ca0": {
+    "prompt": "On a Cartesian plane, what is the distance between points A(5, 9) and B(10, 21)?",
+    "options": [
+      "13",
+      "169",
+      "17",
+      "12"
+    ],
+    "explanation": "Solution: d = √((10 − 5)² + (21 − 9)²) = √(25 + 144) = 13. The correct value is 13. The other values come from common reasoning errors: 17 comes from adding the coordinate differences, without applying Pythagoras; 169 comes from forgetting to take the square root; 12 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "56c2dcec-a1e2-e187-37a9-604219bfd18a": {
+    "prompt": "Two ships leave the same port on straight routes that form an angle of 120° with each other. After a few hours, they are 11 km and 24 km from the port. What is the distance between them, in km?",
+    "options": [
+      "35 km",
+      "31 km",
+      "20.81 km",
+      "26.40 km"
+    ],
+    "explanation": "Solution: c² = 11² + 24² − 2·11·24·cos 120° = 121 + 576 + 264 = 961; c = 31. The correct value is 31 km. The other values come from common reasoning errors: 20.81 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 26.40 km comes from applying Pythagoras as if the angle were 90°; 35 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "5845a9f6-dddd-70eb-4ac4-7fdecafebb9c": {
+    "prompt": "On a Cartesian plane (units in meters), a straight fence has equation 15x + 8y − 14 = 0; a post is fixed at (-4, -6). What is the shortest distance from the post to the fence, in meters?",
+    "options": [
+      "5.30 m",
+      "122 m",
+      "0.42 m",
+      "7.18 m"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |15·(-4) + 8·(-6) + (-14)|/√(225 + 64) = 122/17 = 7.18. The correct value is 7.18 m. The other values come from common reasoning errors: 122 m comes from forgetting to divide the absolute value by the square root of a² + b²; 5.30 m comes from dividing by a + b instead of √(a² + b²); 0.42 m comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "5a0fc706-b5b3-dee1-845b-b845dcfd2102": {
+    "prompt": "Two ships leave the same port on straight routes that form an angle of 120° with each other. After a few hours, they are 35 km and 13 km from the port. What is the distance between them, in km?",
+    "options": [
+      "37.34 km",
+      "43 km",
+      "48 km",
+      "30.64 km"
+    ],
+    "explanation": "Solution: c² = 35² + 13² − 2·35·13·cos 120° = 1225 + 169 + 455 = 1849; c = 43. The correct value is 43 km. The other values come from common reasoning errors: 30.64 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 37.34 km comes from applying Pythagoras as if the angle were 90°; 48 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "5b44e0ec-ba52-7c46-a05c-1d0a441cebf9": {
+    "prompt": "Knowing that sin x = 3/5 and that x is in the second quadrant, what is the value of tan x?",
+    "options": [
+      "−4/3",
+      "3/4",
+      "4/3",
+      "−3/4"
+    ],
+    "explanation": "cos²x = 1 − 9/25 = 16/25, and in the second quadrant cos x = −4/5. Then tan x = sin x / cos x = (3/5)/(−4/5) = −3/4. Why the others are wrong: 3/4 ignores the negative sign of the cosine in the second quadrant; −4/3 inverts the ratio, computing cos x / sin x; 4/3 inverts the ratio and also ignores the sign of the cosine."
+  },
+  "5bdee8b4-da09-72aa-a0a9-84cc7fd5f5a5": {
+    "prompt": "On a Cartesian plane, line r has equation 8x + 15y + 13 = 0; the point P = (-2, -2). What is the distance from P to r, in units?",
+    "options": [
+      "33 units",
+      "1.94 units",
+      "1.43 units",
+      "0.11 units"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(-2) + 15·(-2) + 13|/√(64 + 225) = 33/17 ≈ 1.94. The correct value is 1.94 units The other values come from common errors: 33 units comes from forgetting to divide the absolute value by √(a² + b²); 1.43 units comes from dividing by a + b (33/23) instead of √(a² + b²); 0.11 units comes from dividing by a² + b² (33/289), without taking the root. Before calculating, check which formula applies to the problem."
+  },
+  "5fb06c68-6e76-4692-ece7-b4c7de1eb130": {
+    "prompt": "A line passes through the points (1, 3) and (4, 9). At what point does it intersect the x-axis?",
+    "options": [
+      "(−2, 0)",
+      "(0, 1)",
+      "(1/2, 0)",
+      "(−1/2, 0)"
+    ],
+    "explanation": "Slope: m = (9 − 3)/(4 − 1) = 2. Equation: y − 3 = 2(x − 1), that is, y = 2x + 1. With y = 0: x = −1/2. The point is (−1/2, 0). Why the others are wrong: (1/2, 0) gets the sign wrong when solving for x in 2x + 1 = 0; (0, 1) is the intersection with the y-axis, not with the x-axis; (−2, 0) multiplies by 2 instead of dividing when solving for x."
+  },
+  "61792e23-a92c-efc4-ad27-0ece9982ba73": {
+    "prompt": "A 13 m long ladder leans against a vertical wall, with its foot 5 m from the wall. At what height on the wall does the ladder touch, in meters?",
+    "options": [
+      "13.93 m",
+      "8 m",
+      "12 m",
+      "18 m"
+    ],
+    "explanation": "Solution: h² = 13² − 5² = 144 → h = 12 m. The correct value is 12 m. The other values come from common reasoning errors: 8 m comes from subtracting the measurements instead of applying the Pythagorean theorem; 18 m comes from adding the measurements instead of applying the Pythagorean theorem; 13.93 m comes from adding the squares instead of subtracting them (treating the ladder as a leg). Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "62a213f4-90f6-92ba-6df2-84ac143bd963": {
+    "prompt": "A flower bed is shaped like a trapezoid with bases of 20 m and 10 m and a height of 8 m. What is the area of the flower bed, in m²?",
+    "options": [
+      "23 m²",
+      "120 m²",
+      "240 m²",
+      "800 m²"
+    ],
+    "explanation": "Solution: A = (B + b)·h/2 = (20 + 10)·8/2 = 120 m². The correct value is 120 m². The other values come from common reasoning errors: 240 m² comes from forgetting to divide by 2; 800 m² comes from multiplying the bases instead of adding them; 23 m² comes from adding the average of the bases to the height instead of multiplying. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "63af3c74-0ceb-e2cd-3636-cbc612d40851": {
+    "prompt": "On a Cartesian plane, line r has equation 4x + 3y + 19 = 0; the point P = (4, 5). What is the distance from P to r, in units?",
+    "options": [
+      "2 units",
+      "50 units",
+      "10 units",
+      "7.14 units"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |4·(4) + 3·(5) + (19)|/√(16 + 9) = 50/5 = 10.00. The correct value is 10 units. The other values come from common reasoning errors: 50 units comes from forgetting to divide the absolute value by the square root of a² + b²; 7.14 units comes from dividing by a + b instead of √(a² + b²); 2 units comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "67a50f62-6414-5400-9cc6-65a4c21c603d": {
+    "prompt": "On a Cartesian plane, what is the distance between points A(2, 4) and B(11, 16)?",
+    "options": [
+      "225",
+      "12",
+      "15",
+      "21"
+    ],
+    "explanation": "Solution: d = √((11 − 2)² + (16 − 4)²) = √(81 + 144) = 15. The correct value is 15. The other values come from common reasoning errors: 21 comes from adding the coordinate differences, without applying Pythagoras; 225 comes from forgetting to take the square root; 12 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "67e1e116-08ed-91f8-f14e-b5467dd206f9": {
+    "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 60°. One walks 72 km and the other 105 km. What is the distance between them, in km?",
+    "options": [
+      "127.31 km",
+      "154.17 km",
+      "177 km",
+      "93 km"
+    ],
+    "explanation": "Solution: c² = 72² + 105² − 2·72·105·cos 60° = 5184 + 11025 − 7560 = 8649; c = 93. The correct value is 93 km. The other values come from common reasoning errors: 154.17 km comes from using the opposite sign on the cosine term (cos 60° has a positive sign); 127.31 km comes from applying Pythagoras as if the angle were 90°; 177 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "68061863-837e-24bc-bf2c-4beae6922ae6": {
+    "prompt": "On a Cartesian plane, line r has equation 12x + 5y + 14 = 0; the point P = (5, 2). What is the distance from P to r, in units?",
+    "options": [
+      "0.50 units",
+      "4.94 units",
+      "84 units",
+      "6.46 units"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |12·(5) + 5·(2) + (14)|/√(144 + 25) = 84/13 = 6.46. The correct value is 6.46 units. The other values come from common reasoning errors: 84 units comes from forgetting to divide the absolute value by the square root of a² + b²; 4.94 units comes from dividing by a + b instead of √(a² + b²); 0.50 units comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "68458e58-f55b-6f82-b3fa-243ba0b30d8f": {
+    "prompt": "What is the radius of the circle with equation x² + y² − 6x + 4y − 12 = 0?",
+    "options": [
+      "5",
+      "√17",
+      "25",
+      "2√3"
+    ],
+    "explanation": "Completing the squares: (x − 3)² + (y + 2)² = 12 + 9 + 4 = 25. The center is (3, −2) and the radius is √25 = 5. Why the others are wrong: 25 is the value of r², without taking the square root; 2√3 ignores the constants 9 and 4 added when completing the squares; √17 subtracts 4 instead of adding it when completing the square in y."
+  },
+  "685c571c-fb38-3d79-2bf5-13683af872d1": {
+    "prompt": "A flower bed is shaped like a trapezoid with bases of 20 m and 6 m and a height of 6 m. What is the area of the flower bed, in m²?",
+    "options": [
+      "156 m²",
+      "360 m²",
+      "78 m²",
+      "19 m²"
+    ],
+    "explanation": "Solution: A = (B + b)·h/2 = (20 + 6)·6/2 = 78 m². The correct value is 78 m². The other values come from common reasoning errors: 156 m² comes from forgetting to divide by 2; 360 m² comes from multiplying the bases instead of adding them; 19 m² comes from adding the average of the bases to the height instead of multiplying. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "696f5179-d7b6-f856-5388-70029462c5e1": {
+    "prompt": "On a Cartesian plane (units in meters), a straight fence has equation 4x + 3y + 8 = 0; a post is fixed at (-6, 3). What is the shortest distance from the post to the fence, in meters?",
+    "options": [
+      "1 m",
+      "1.40 m",
+      "7 m",
+      "0.28 m"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |4·(-6) + 3·(3) + (8)|/√(16 + 9) = 7/5 = 1.40. The correct value is 1.40 m. The other values come from common reasoning errors: 7 m comes from forgetting to divide the absolute value by the square root of a² + b²; 1 m comes from dividing by a + b instead of √(a² + b²); 0.28 m comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "69a75baa-47bf-6892-e97a-8f9a8337eda0": {
+    "prompt": "A sphere is inscribed in a cube with an edge of 6 cm. Using π = 3.14, what is the volume, in cm³, of the region of the cube outside the sphere?",
+    "options": [
+      "102.96",
+      "131.22",
+      "113.04",
+      "178.32"
+    ],
+    "explanation": "The inscribed sphere has radius 3 cm and volume (4/3)·3.14·27 = 113.04 cm³. The volume of the cube is 216 cm³, so the outside region measures 216 − 113.04 = 102.96 cm³. The value 113.04 is only the volume of the sphere; 178.32 uses r² instead of r³ in the sphere's volume; 131.22 forgets the 4/3 factor."
+  },
+  "6a1b37a0-a1db-42c6-aee5-2a8f02e7ee67": {
+    "prompt": "On a Cartesian plane, what is the distance between points A(4, 8) and B(16, 24)?",
+    "options": [
+      "28",
+      "400",
+      "20",
+      "16"
+    ],
+    "explanation": "Solution: d = √((16 − 4)² + (24 − 8)²) = √(144 + 256) = 20. The correct value is 20. The other values come from common reasoning errors: 28 comes from adding the coordinate differences, without applying Pythagoras; 400 comes from forgetting to take the square root; 16 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "6abd0f25-b9e4-dc04-3c5d-03504499b4a1": {
+    "prompt": "A 10 m long ladder leans against a vertical wall, with its foot 6 m from the wall. At what height on the wall does the ladder touch, in meters?",
+    "options": [
+      "4 m",
+      "11.66 m",
+      "8 m",
+      "16 m"
+    ],
+    "explanation": "Solution: h² = 10² − 6² = 64 → h = 8 m. The correct value is 8 m. The other values come from common reasoning errors: 4 m comes from subtracting the measurements instead of applying the Pythagorean theorem; 16 m comes from adding the measurements instead of applying the Pythagorean theorem; 11.66 m comes from adding the squares instead of subtracting them (treating the ladder as a leg). Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "6b73d2ad-9bf6-8ab2-e4cb-2afc126001c4": {
+    "prompt": "On a Cartesian plane (units in meters), a straight fence has equation 6x + 8y − 17 = 0; a post is fixed at (-2, 2). What is the shortest distance from the post to the fence, in meters?",
+    "options": [
+      "0.93 m",
+      "0.13 m",
+      "13 m",
+      "1.30 m"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |6·(-2) + 8·(2) + (-17)|/√(36 + 64) = 13/10 = 1.30. The correct value is 1.30 m. The other values come from common reasoning errors: 13 m comes from forgetting to divide the absolute value by the square root of a² + b²; 0.93 m comes from dividing by a + b instead of √(a² + b²); 0.13 m comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "71aea86f-6d42-bf00-41f1-6de2794953e8": {
+    "prompt": "On a Cartesian plane, what is the distance between points A(8, 5) and B(20, 10)?",
+    "options": [
+      "12",
+      "169",
+      "13",
+      "17"
+    ],
+    "explanation": "Solution: d = √((20 − 8)² + (10 − 5)²) = √(144 + 25) = 13. The correct value is 13. The other values come from common reasoning errors: 17 comes from adding the coordinate differences, without applying Pythagoras; 169 comes from forgetting to take the square root; 12 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "71ddf710-765c-d3be-7d72-00c60605f7f8": {
+    "prompt": "A water tank is shaped like a rectangular box 2 m long, 5 m wide, and 2 m high. How many liters of water does it hold when full? (1 m³ = 1,000 L)",
+    "options": [
+      "48,000 L",
+      "2,000 L",
+      "20 L",
+      "20,000 L"
+    ],
+    "explanation": "Solution: V = 2·5·2 = 20 m³ = 20,000 L. The correct value is 20,000 L. The other values come from common reasoning errors: 20 L comes from giving the volume in m³, without converting to liters; 48,000 L comes from calculating the surface area instead of the volume; 2,000 L comes from converting m³ to liters by multiplying by 100. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "7332048e-4370-89e6-6fe8-5d5cd112abb2": {
+    "prompt": "On a Cartesian plane, line r has equation 4x + 3y − 12 = 0; the point P = (-4, 2). What is the distance from P to r, in units?",
+    "options": [
+      "22 units",
+      "0.88 units",
+      "4.40 units",
+      "3.14 units"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |4·(-4) + 3·(2) + (-12)|/√(16 + 9) = 22/5 = 4.40. The correct value is 4.40 units. The other values come from common reasoning errors: 22 units comes from forgetting to divide the absolute value by the square root of a² + b²; 3.14 units comes from dividing by a + b instead of √(a² + b²); 0.88 units comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "742f3fd5-cba6-c74d-82ea-e12ece787f85": {
+    "prompt": "What is the x-coordinate (abscissa) of the midpoint of the segment with endpoints A(9, 5) and B(21, 21)?",
+    "options": [
+      "15",
+      "12",
+      "13",
+      "30"
+    ],
+    "explanation": "Solution: xₘ = (9 + 21)/2 = 15. The correct value is 15. The other values come from common reasoning errors: 30 comes from adding the x-coordinates without dividing by 2; 12 comes from giving the difference between the x-coordinates; 13 comes from calculating the y-coordinate of the midpoint. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "74dfa3d3-db83-6331-118c-007961e5ff77": {
+    "prompt": "On a map with a scale of 1 unit = 1 km, a straight road has equation 6x + 8y − 17 = 0; a city is located at (-3, -4). What is the shortest distance from the city to the road, in km?",
+    "options": [
+      "4.79 km",
+      "0.67 km",
+      "6.70 km",
+      "67 km"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |6·(-3) + 8·(-4) + (-17)|/√(36 + 64) = 67/10 = 6.70. The correct value is 6.70 km. The other values come from common reasoning errors: 67 km comes from forgetting to divide the absolute value by the square root of a² + b²; 4.79 km comes from dividing by a + b instead of √(a² + b²); 0.67 km comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "76a6f92c-58c5-a5d9-440d-ee6b7ba8ad1b": {
+    "prompt": "On a Cartesian plane, line r has equation 15x + 8y + 0 = 0; the point P = (2, 6). What is the distance from P to r, in units?",
+    "options": [
+      "4.59 units",
+      "0.27 units",
+      "78 units",
+      "3.39 units"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |15·(2) + 8·(6) + (0)|/√(225 + 64) = 78/17 = 4.59. The correct value is 4.59 units. The other values come from common reasoning errors: 78 units comes from forgetting to divide the absolute value by the square root of a² + b²; 3.39 units comes from dividing by a + b instead of √(a² + b²); 0.27 units comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "76ee6e4a-4f25-ee9b-700a-c46588e86954": {
+    "prompt": "A ramp 30 m long forms a 30° angle with the ground. Given: sin 30° = 0.5 and cos 30° = 0.87. What height does the ramp reach, in meters?",
+    "options": [
+      "26.10 m",
+      "30 m",
+      "15 m",
+      "60 m"
+    ],
+    "explanation": "Solution: height = c·sin 30° = 30·0.5 = 15.00 m. The correct value is 15 m. The other values come from common reasoning errors: 26.10 m comes from swapping sine for cosine; 60 m comes from dividing the length by the trigonometric ratio instead of multiplying; 30 m comes from taking the length of the ramp as the requested measure. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "770193b4-68d6-9f7d-c865-2f890f070b27": {
+    "prompt": "Two steel cables of 22 m and 70 m run from the top of a mast to the ground, forming an angle of 60° with each other at the top. What is the distance, in meters, between the points where they touch the ground (assume the three points are in the same plane)?",
+    "options": [
+      "73.38 m",
+      "83.21 m",
+      "62 m",
+      "92 m"
+    ],
+    "explanation": "Solution: c² = 22² + 70² − 2·22·70·cos 60° = 484 + 4900 − 1540 = 3844; c = 62. The correct value is 62 m. The other values come from common reasoning errors: 83.21 m comes from using the opposite sign on the cosine term (cos 60° has a positive sign); 73.38 m comes from applying Pythagoras as if the angle were 90°; 92 m comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "775c8114-85c5-56db-0a46-33da16059239": {
+    "prompt": "The line that passes through the points (1, 3) and (4, 9) intersects the y-axis at which ordinate?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "−1"
+    ],
+    "explanation": "The slope is (9 − 3)/(4 − 1) = 2, and the equation is y − 3 = 2(x − 1), that is, y = 2x + 1. At x = 0, y = 1. The value 2 is the slope, not the y-intercept; 3 is the ordinate of the first point, which is not on the y-axis; −1 comes from getting the sign wrong when isolating the constant term (3 − 2 = 1, not −1)."
+  },
+  "77bf4638-3dae-647d-f1a2-1c69d35550d2": {
+    "prompt": "Two ships leave the same port on straight routes that form an angle of 60° with each other. After a few hours, they are 3 km and 3 km from the port. What is the distance between them, in km?",
+    "options": [
+      "4.24 km",
+      "5.20 km",
+      "3 km",
+      "6 km"
+    ],
+    "explanation": "Solution: c² = 3² + 3² − 2·3·3·cos 60° = 9 + 9 − 9 = 9; c = 3. The correct value is 3 km. The other values come from common reasoning errors: 5.20 km comes from using the opposite sign on the cosine term (cos 60° has a positive sign); 4.24 km comes from applying Pythagoras as if the angle were 90°; 6 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "77e24201-94ba-60e0-3848-2d1e6ff75739": {
+    "prompt": "What is the slope of the line that passes through points A(6, 4) and B(21, 24)?",
+    "options": [
+      "5.00",
+      "0.75",
+      "35.00",
+      "1.33"
+    ],
+    "explanation": "Solution: m = Δy/Δx = 20/15 = 1.33. The correct value is 1.33. The other values come from common reasoning errors: 0.75 comes from inverting the ratio (Δx/Δy); 5.00 comes from subtracting the differences instead of dividing; 35.00 comes from adding the differences instead of dividing. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "793ddcfe-740e-e1f6-9e1d-1b93503cd379": {
+    "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 120°. One walks 15 km and the other 9 km. What is the distance between them, in km?",
+    "options": [
+      "13.08 km",
+      "17.49 km",
+      "21 km",
+      "24 km"
+    ],
+    "explanation": "Solution: c² = 15² + 9² − 2·15·9·cos 120° = 225 + 81 + 135 = 441; c = 21. The correct value is 21 km. The other values come from common reasoning errors: 13.08 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 17.49 km comes from applying Pythagoras as if the angle were 90°; 24 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "7bc4d8de-dbb2-64cd-65ad-0c552f54b943": {
+    "prompt": "On a Cartesian plane (units in meters), a straight fence has equation 12x + 5y − 7 = 0; a post is fixed at (4, 0). What is the shortest distance from the post to the fence, in meters?",
+    "options": [
+      "0.24 m",
+      "3.15 m",
+      "2.41 m",
+      "41 m"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |12·(4) + 5·(0) + (-7)|/√(144 + 25) = 41/13 = 3.15. The correct value is 3.15 m. The other values come from common reasoning errors: 41 m comes from forgetting to divide the absolute value by the square root of a² + b²; 2.41 m comes from dividing by a + b instead of √(a² + b²); 0.24 m comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "7c693e62-efb3-788d-20c6-c65a8f9cb5f1": {
+    "prompt": "A flower bed is shaped like a trapezoid with bases of 14 m and 10 m and a height of 5 m. What is the area of the flower bed, in m²?",
+    "options": [
+      "350 m²",
+      "120 m²",
+      "17 m²",
+      "60 m²"
+    ],
+    "explanation": "Solution: A = (B + b)·h/2 = (14 + 10)·5/2 = 60 m². The correct value is 60 m². The other values come from common reasoning errors: 120 m² comes from forgetting to divide by 2; 350 m² comes from multiplying the bases instead of adding them; 17 m² comes from adding the average of the bases to the height instead of multiplying. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "7df3d015-f48f-0c77-57bc-c05ee6dae982": {
+    "prompt": "A cone has a base radius of 3 cm and a height of 4 cm. Using π = 3.14, what is its volume, in cm³?",
+    "options": [
+      "37.68",
+      "113.04",
+      "12.56",
+      "18.84"
+    ],
+    "explanation": "The volume of the cone is V = (1/3)·π·r²·h = (1/3)·3.14·9·4 = 37.68 cm³. The value 113.04 is the volume of the cylinder, without the 1/3 factor; 12.56 uses r instead of r²; 18.84 corresponds to the circumference of the base (2πr), a different quantity."
+  },
+  "7e592a0b-29bf-533e-6d23-88a60fed2de2": {
+    "prompt": "Consider the equation 2sin²x − sin x − 1 = 0 on the interval 0 ≤ x < 2π. What is the sum of all the solutions?",
+    "options": [
+      "3π",
+      "9π/2",
+      "7π/2",
+      "3π/2"
+    ],
+    "explanation": "With s = sin x, the equation 2s² − s − 1 = 0 has roots s = 1 and s = −1/2. For sin x = 1: x = π/2. For sin x = −1/2: x = 7π/6 and x = 11π/6. The sum is π/2 + 7π/6 + 11π/6 = 3π/6 + 7π/6 + 11π/6 = 21π/6 = 7π/2. The value 3π ignores the root sin x = 1 and adds only the two solutions of sin x = −1/2. The value 3π/2 comes from using sin x = 1/2 instead of −1/2 (solutions π/6 and 5π/6, plus π/2). The value 9π/2 swaps sin x = 1 for sin x = −1, including 3π/2."
+  },
+  "80f09dee-8834-4200-8b85-c3197994215a": {
+    "prompt": "On a Cartesian plane, what is the distance between points A(2, 7) and B(11, 19)?",
+    "options": [
+      "15",
+      "225",
+      "12",
+      "21"
+    ],
+    "explanation": "Solution: d = √((11 − 2)² + (19 − 7)²) = √(81 + 144) = 15. The correct value is 15. The other values come from common reasoning errors: 21 comes from adding the coordinate differences, without applying Pythagoras; 225 comes from forgetting to take the square root; 12 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "823a0650-ed85-58bc-a2a2-5877e7282b7b": {
+    "prompt": "A circular plaza of radius 10 m has, at its center, a lake that is also circular, of radius 3 m. Using π = 3.14, what is the area of the lawn around the lake, in m²?",
+    "options": [
+      "153.86 m²",
+      "314 m²",
+      "28.26 m²",
+      "285.74 m²"
+    ],
+    "explanation": "Solution: A = π(R² − r²) = 3.14·(100 − 9) = 285.74 m². The correct value is 285.74 m². The other values come from common reasoning errors: 153.86 m² comes from squaring the difference of the radii instead of subtracting the squares; 314 m² comes from calculating the area of the whole plaza, without subtracting the lake; 28.26 m² comes from calculating only the area of the lake. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "8331e395-d07a-e9ee-7994-1ade4775450c": {
+    "prompt": "The perimeter of a rectangular lot is 72 m and its length exceeds its width by 6 m. What is the area of the lot, in m²?",
+    "options": [
+      "36 m²",
+      "216 m²",
+      "315 m²",
+      "324 m²"
+    ],
+    "explanation": "Solution: Width x and length x + 6: 2(2x + 6) = 72 → x = 15. Area = 15·21 = 315 m². The correct value is 315 m². The other values come from common reasoning errors: 324 m² comes from treating the lot as a square with side equal to P/4; 216 m² comes from multiplying the semiperimeter by the difference between the sides; 36 m² comes from giving the sum of the sides (semiperimeter) instead of the area. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "84cf31c3-9aaa-7a5d-5475-f6ccd69e33d9": {
+    "prompt": "On a Cartesian plane, line r has equation 8x + 6y − 4 = 0; the point P = (7, -6). What is the distance from P to r, in units?",
+    "options": [
+      "16 units",
+      "1.14 units",
+      "0.16 units",
+      "1.60 units"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(7) + 6·(-6) + (-4)|/√(64 + 36) = 16/10 = 1.60. The correct value is 1.60 units. The other values come from common reasoning errors: 16 units comes from forgetting to divide the absolute value by the square root of a² + b²; 1.14 units comes from dividing by a + b instead of √(a² + b²); 0.16 units comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "853edae3-9045-5d10-b55c-32701623a4ed": {
+    "prompt": "On a Cartesian plane, line r has equation 8x + 15y − 8 = 0; the point P = (0, 8). What is the distance from P to r, in units?",
+    "options": [
+      "4.87 units",
+      "112 units",
+      "6.59 units",
+      "0.39 units"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(0) + 15·(8) + (-8)|/√(64 + 225) = 112/17 = 6.59. The correct value is 6.59 units. The other values come from common reasoning errors: 112 units comes from forgetting to divide the absolute value by the square root of a² + b²; 4.87 units comes from dividing by a + b instead of √(a² + b²); 0.39 units comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "86af80a4-a1f1-464b-905a-5115689e02e2": {
+    "prompt": "On a Cartesian plane, line r has equation 3x + 4y − 3 = 0; the point P = (5, 3). What is the distance from P to r, in units?",
+    "options": [
+      "3.43 units",
+      "0.96 units",
+      "4.80 units",
+      "24 units"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |3·(5) + 4·(3) + (-3)|/√(9 + 16) = 24/5 = 4.80. The correct value is 4.80 units. The other values come from common reasoning errors: 24 units comes from forgetting to divide the absolute value by the square root of a² + b²; 3.43 units comes from dividing by a + b instead of √(a² + b²); 0.96 units comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "87ed3c48-54d2-a957-233b-ceaf3e0c8858": {
+    "prompt": "What is the x-coordinate (abscissa) of the midpoint of the segment with endpoints A(6, 1) and B(10, 4)?",
+    "options": [
+      "2.50",
+      "8",
+      "16",
+      "4"
+    ],
+    "explanation": "Solution: xₘ = (6 + 10)/2 = 8. The correct value is 8. The other values come from common reasoning errors: 16 comes from adding the x-coordinates without dividing by 2; 4 comes from giving the difference between the x-coordinates; 2.50 comes from calculating the y-coordinate of the midpoint. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "895ce17e-43ff-65be-af6f-e44955174548": {
+    "prompt": "A 5 m long ladder touches a vertical wall at a height of 4 m. How far from the wall is the foot of the ladder, in meters?",
+    "options": [
+      "3 m",
+      "9 m",
+      "1 m",
+      "6.40 m"
+    ],
+    "explanation": "Solution: d² = 5² − 4² = 9 → d = 3 m. The correct value is 3 m. The other values come from common reasoning errors: 1 m comes from subtracting the measurements instead of applying the Pythagorean theorem; 9 m comes from adding the measurements instead of applying the Pythagorean theorem; 6.40 m comes from adding the squares instead of subtracting them. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "8ac90f16-ba96-93d6-5cba-05810861267f": {
+    "prompt": "On a Cartesian plane, line r has equation 5x + 12y − 2 = 0; the point P = (-1, -6). What is the distance from P to r, in units?",
+    "options": [
+      "4.65 units",
+      "6.08 units",
+      "0.47 units",
+      "79 units"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |5·(-1) + 12·(-6) + (-2)|/√(25 + 144) = 79/13 = 6.08. The correct value is 6.08 units. The other values come from common reasoning errors: 79 units comes from forgetting to divide the absolute value by the square root of a² + b²; 4.65 units comes from dividing by a + b instead of √(a² + b²); 0.47 units comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "8af86f65-8bd1-2339-e1df-c4ad32901962": {
+    "prompt": "On a Cartesian plane, what is the distance between points A(3, 9) and B(18, 29)?",
+    "options": [
+      "20",
+      "25",
+      "625",
+      "35"
+    ],
+    "explanation": "Solution: d = √((18 − 3)² + (29 − 9)²) = √(225 + 400) = 25. The correct value is 25. The other values come from common reasoning errors: 35 comes from adding the coordinate differences, without applying Pythagoras; 625 comes from forgetting to take the square root; 20 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "8d9ec990-a09c-c1b2-96c4-6d333dc3e20f": {
+    "prompt": "What is the x-coordinate (abscissa) of the midpoint of the segment with endpoints A(4, 0) and B(16, 5)?",
+    "options": [
+      "20",
+      "10",
+      "2.50",
+      "12"
+    ],
+    "explanation": "Solution: xₘ = (4 + 16)/2 = 10. The correct value is 10. The other values come from common reasoning errors: 20 comes from adding the x-coordinates without dividing by 2; 12 comes from giving the difference between the x-coordinates; 2.50 comes from calculating the y-coordinate of the midpoint. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "8ef40f6e-2f1b-373f-a100-c29c4d9b9a1a": {
+    "prompt": "A right prism has a right triangle with legs of 6 cm and 8 cm as its base and a height of 10 cm. What is the volume of the prism?",
+    "options": [
+      "300 cm³",
+      "480 cm³",
+      "80 cm³",
+      "240 cm³"
+    ],
+    "explanation": "The area of the base is half the product of the legs: 6 · 8 ÷ 2 = 24 cm². The volume is the base area times the height: 24 · 10 = 240 cm³. The value 480 forgets the 1/2 factor of the triangle's area. The value 80 uses the 1/3 factor, which belongs to the pyramid. The value 300 uses the prism's height (10) as if it were a leg in the base area."
+  },
+  "8fb1d46d-be17-9e58-0076-421a7fe5f6d7": {
+    "prompt": "A 10 m cable is stretched from the top of a pole to the ground, forming a 60° angle with the ground. What is the horizontal distance between the base of the pole and the end of the cable, in meters? (cos 60° = 0.5)",
+    "options": [
+      "20 m",
+      "5 m",
+      "9.50 m",
+      "8.70 m"
+    ],
+    "explanation": "Solution: distance = 10·cos 60° = 5 m. The correct value is 5 m. The other values come from common reasoning errors: 8.70 m comes from using the sine of 60° (0.87) instead of the cosine; 20 m comes from dividing the cable length by cos 60° instead of multiplying; 9.50 m comes from subtracting the cosine value from the length. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "901ca9dd-e9ab-cec9-9152-0ba6666d54a5": {
+    "prompt": "On a map with a scale of 1 unit = 1 km, a straight road has equation 12x + 5y − 11 = 0; a city is located at (4, 7). What is the shortest distance from the city to the road, in km?",
+    "options": [
+      "5.54 km",
+      "4.24 km",
+      "72 km",
+      "0.43 km"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |12·(4) + 5·(7) + (-11)|/√(144 + 25) = 72/13 = 5.54. The correct value is 5.54 km. The other values come from common reasoning errors: 72 km comes from forgetting to divide the absolute value by the square root of a² + b²; 4.24 km comes from dividing by a + b instead of √(a² + b²); 0.43 km comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "9026b15c-6d95-b8ae-fd24-4e9ded4132a7": {
+    "prompt": "Two steel cables of 66 m and 14 m run from the top of a mast to the ground, forming an angle of 120° with each other at the top. What is the distance, in meters, between the points where they touch the ground (assume the three points are in the same plane)?",
+    "options": [
+      "74 m",
+      "67.47 m",
+      "80 m",
+      "60.23 m"
+    ],
+    "explanation": "Solution: c² = 66² + 14² − 2·66·14·cos 120° = 4356 + 196 + 924 = 5476; c = 74. The correct value is 74 m. The other values come from common reasoning errors: 60.23 m comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 67.47 m comes from applying Pythagoras as if the angle were 90°; 80 m comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "932ee97c-9fac-63f1-0559-0328ffd0b1e0": {
+    "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 60°. One walks 32 km and the other 42 km. What is the distance between them, in km?",
+    "options": [
+      "38 km",
+      "74 km",
+      "52.80 km",
+      "64.28 km"
+    ],
+    "explanation": "Solution: c² = 32² + 42² − 2·32·42·cos 60° = 1024 + 1764 − 1344 = 1444; c = 38. The correct value is 38 km. The other values come from common reasoning errors: 64.28 km comes from using the opposite sign on the cosine term (cos 60° has a positive sign); 52.80 km comes from applying Pythagoras as if the angle were 90°; 74 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "934859f4-dd99-2c9f-690d-411fa827549f": {
+    "prompt": "A triangle has sides of 13 cm, 14 cm, and 15 cm. What is the radius of its inscribed circle?",
+    "options": [
+      "12 cm",
+      "4 cm",
+      "5.6 cm",
+      "8.125 cm"
+    ],
+    "explanation": "Semiperimeter s = 21. By Heron's formula, A = √(21·8·7·6) = 84 cm². The inradius is r = A/s = 84/21 = 4 cm. Why the others are wrong: 8.125 cm is the radius of the circumscribed circle (abc/4A), not of the inscribed one; 12 cm is the altitude to the 14 cm side; 5.6 cm divides the area by a side instead of by the semiperimeter."
+  },
+  "938a2339-bfa4-b302-d693-3087c2173c87": {
+    "prompt": "On a Cartesian plane, what is the distance between points A(1, 8) and B(6, 20)?",
+    "options": [
+      "169",
+      "12",
+      "13",
+      "17"
+    ],
+    "explanation": "Solution: d = √((6 − 1)² + (20 − 8)²) = √(25 + 144) = 13. The correct value is 13. The other values come from common reasoning errors: 17 comes from adding the coordinate differences, without applying Pythagoras; 169 comes from forgetting to take the square root; 12 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "93ffc820-4e58-0560-cd23-c8cb5409713e": {
+    "prompt": "On a Cartesian plane, line r has equation 3x + 4y − 10 = 0; the point P = (2, 5). What is the distance from P to r, in units?",
+    "options": [
+      "0.64 units",
+      "2.29 units",
+      "16 units",
+      "3.20 units"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |3·(2) + 4·(5) + (-10)|/√(9 + 16) = 16/5 = 3.20. The correct value is 3.20 units. The other values come from common reasoning errors: 16 units comes from forgetting to divide the absolute value by the square root of a² + b²; 2.29 units comes from dividing by a + b instead of √(a² + b²); 0.64 units comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "95953e48-cbf8-789f-9fe4-dffd4edd15be": {
+    "prompt": "On a Cartesian plane, what is the distance between points A(1, 0) and B(13, 16)?",
+    "options": [
+      "16",
+      "20",
+      "28",
+      "400"
+    ],
+    "explanation": "Solution: d = √((13 − 1)² + (16 − 0)²) = √(144 + 256) = 20. The correct value is 20. The other values come from common reasoning errors: 28 comes from adding the coordinate differences, without applying Pythagoras; 400 comes from forgetting to take the square root; 16 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "96176aee-8ec8-5614-d980-31e30dcf86cd": {
+    "prompt": "Two ships leave the same port on straight routes that form an angle of 60° with each other. After a few hours, they are 105 km and 33 km from the port. What is the distance between them, in km?",
+    "options": [
+      "138 km",
+      "124.82 km",
+      "110.06 km",
+      "93 km"
+    ],
+    "explanation": "Solution: c² = 105² + 33² − 2·105·33·cos 60° = 11025 + 1089 − 3465 = 8649; c = 93. The correct value is 93 km. The other values come from common reasoning errors: 124.82 km comes from using the opposite sign on the cosine term (cos 60° has a positive sign); 110.06 km comes from applying Pythagoras as if the angle were 90°; 138 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "98ccc248-b994-ef6c-b23a-65eb4014afd2": {
+    "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 120°. One walks 7 km and the other 33 km. What is the distance between them, in km?",
+    "options": [
+      "40 km",
+      "33.73 km",
+      "37 km",
+      "30.12 km"
+    ],
+    "explanation": "Solution: c² = 7² + 33² − 2·7·33·cos 120° = 49 + 1089 + 231 = 1369; c = 37. The correct value is 37 km. The other values come from common reasoning errors: 30.12 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 33.73 km comes from applying Pythagoras as if the angle were 90°; 40 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "9a3bae90-402e-40a3-d3b0-5975dafde081": {
+    "prompt": "Two ships leave the same port on straight routes that form an angle of 60° with each other. After a few hours, they are 15 km and 8 km from the port. What is the distance between them, in km?",
+    "options": [
+      "23 km",
+      "17 km",
+      "20.22 km",
+      "13 km"
+    ],
+    "explanation": "Solution: c² = 15² + 8² − 2·15·8·cos 60° = 225 + 64 − 120 = 169; c = 13. The correct value is 13 km. The other values come from common reasoning errors: 20.22 km comes from using the opposite sign on the cosine term (cos 60° has a positive sign); 17 km comes from applying Pythagoras as if the angle were 90°; 23 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "9c3ef5e5-9044-ea96-8e7a-0c124b012adc": {
+    "prompt": "A circular plaza of radius 5 m has, at its center, a lake that is also circular, of radius 4 m. Using π = 3.14, what is the area of the lawn around the lake, in m²?",
+    "options": [
+      "28.26 m²",
+      "50.24 m²",
+      "3.14 m²",
+      "78.50 m²"
+    ],
+    "explanation": "Solution: A = π(R² − r²) = 3.14·(25 − 16) = 28.26 m². The correct value is 28.26 m². The other values come from common reasoning errors: 3.14 m² comes from squaring the difference of the radii instead of subtracting the squares; 78.50 m² comes from calculating the area of the whole plaza, without subtracting the lake; 50.24 m² comes from calculating only the area of the lake. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "9c9a96ba-8a59-20cc-bc7f-00d17b92e866": {
+    "prompt": "On a Cartesian plane, what is the distance between points A(9, 2) and B(17, 17)?",
+    "options": [
+      "23",
+      "289",
+      "17",
+      "15"
+    ],
+    "explanation": "Solution: d = √((17 − 9)² + (17 − 2)²) = √(64 + 225) = 17. The correct value is 17. The other values come from common reasoning errors: 23 comes from adding the coordinate differences, without applying Pythagoras; 289 comes from forgetting to take the square root; 15 comes from taking only the larger coordinate difference. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "9fc7aa9a-546b-f238-99bc-023350ed5a92": {
+    "prompt": "On a Cartesian plane, line r has equation 6x + 8y + 3 = 0; the point P = (5, 0). What is the distance from P to r, in units?",
+    "options": [
+      "2.36 units",
+      "33 units",
+      "3.30 units",
+      "0.33 units"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |6·(5) + 8·(0) + (3)|/√(36 + 64) = 33/10 = 3.30. The correct value is 3.30 units. The other values come from common reasoning errors: 33 units comes from forgetting to divide the absolute value by the square root of a² + b²; 2.36 units comes from dividing by a + b instead of √(a² + b²); 0.33 units comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "a0126bca-4077-6804-56b1-6219a729ea20": {
+    "prompt": "On a Cartesian plane, line r has equation 12x + 5y + 2 = 0; the point P = (0, -5). What is the distance from P to r, in units?",
+    "options": [
+      "1.77 units",
+      "1.35 units",
+      "23 units",
+      "0.14 units"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |12·(0) + 5·(-5) + (2)|/√(144 + 25) = 23/13 = 1.77. The correct value is 1.77 units. The other values come from common reasoning errors: 23 units comes from forgetting to divide the absolute value by the square root of a² + b²; 1.35 units comes from dividing by a + b instead of √(a² + b²); 0.14 units comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "a076b50a-caf2-3711-1b8b-5464b1fe3d40": {
+    "prompt": "Two hikers leave the same campsite along straight paths that form an angle of 120°. One walks 35 km and the other 13 km. What is the distance between them, in km?",
+    "options": [
+      "37.34 km",
+      "48 km",
+      "43 km",
+      "30.64 km"
+    ],
+    "explanation": "Solution: c² = 35² + 13² − 2·35·13·cos 120° = 1225 + 169 + 455 = 1849; c = 43. The correct value is 43 km. The other values come from common reasoning errors: 30.64 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 37.34 km comes from applying Pythagoras as if the angle were 90°; 48 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "a2b86f50-69cd-c0ce-1b89-331f75d4c34c": {
+    "prompt": "On a Cartesian plane (units in meters), a straight fence has equation 15x + 8y − 15 = 0; a post is fixed at (-3, -2). What is the shortest distance from the post to the fence, in meters?",
+    "options": [
+      "3.30 m",
+      "4.47 m",
+      "76 m",
+      "0.26 m"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |15·(-3) + 8·(-2) + (-15)|/√(225 + 64) = 76/17 = 4.47. The correct value is 4.47 m. The other values come from common reasoning errors: 76 m comes from forgetting to divide the absolute value by the square root of a² + b²; 3.30 m comes from dividing by a + b instead of √(a² + b²); 0.26 m comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "a37ae94d-23e5-30fa-5a25-3e3072d2497b": {
+    "prompt": "A segment has endpoints A(−3, 4) and B(5, −2) on the Cartesian plane. What are the coordinates of the midpoint of this segment?",
+    "options": [
+      "(2, 2)",
+      "(1, 1)",
+      "(4, −3)",
+      "(−1, −1)"
+    ],
+    "explanation": "The midpoint has coordinates equal to the averages of the endpoints: x = (−3 + 5)/2 = 1 and y = (4 + (−2))/2 = 1, that is, (1, 1). The pair (2, 2) adds the coordinates without dividing by 2; (4, −3) is half the vector from A to B, which gives the displacement and not the position of the midpoint; (−1, −1) flips the signs of the correct result."
+  },
+  "a64e871d-b206-6903-d4ae-76a5a24bc092": {
+    "prompt": "What is the slope of the line that passes through points A(7, 5) and B(13, 13)?",
+    "options": [
+      "2.00",
+      "1.33",
+      "14.00",
+      "0.75"
+    ],
+    "explanation": "Solution: m = Δy/Δx = 8/6 = 1.33. The correct value is 1.33. The other values come from common reasoning errors: 0.75 comes from inverting the ratio (Δx/Δy); 2.00 comes from subtracting the differences instead of dividing; 14.00 comes from adding the differences instead of dividing. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "a771f4df-dcb5-97fe-699e-576f07fe90d5": {
+    "prompt": "What is the slope of the line that passes through points A(7, 9) and B(22, 29)?",
+    "options": [
+      "1.33",
+      "5.00",
+      "0.75",
+      "35.00"
+    ],
+    "explanation": "Solution: m = Δy/Δx = 20/15 = 1.33. The correct value is 1.33. The other values come from common reasoning errors: 0.75 comes from inverting the ratio (Δx/Δy); 5.00 comes from subtracting the differences instead of dividing; 35.00 comes from adding the differences instead of dividing. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "a86e4b8f-c34a-5637-1c04-cc3835c3f2fb": {
+    "prompt": "A flower bed is shaped like a trapezoid with bases of 14 m and 8 m and a height of 6 m. What is the area of the flower bed, in m²?",
+    "options": [
+      "17 m²",
+      "132 m²",
+      "66 m²",
+      "336 m²"
+    ],
+    "explanation": "Solution: A = (B + b)·h/2 = (14 + 8)·6/2 = 66 m². The correct value is 66 m². The other values come from common reasoning errors: 132 m² comes from forgetting to divide by 2; 336 m² comes from multiplying the bases instead of adding them; 17 m² comes from adding the average of the bases to the height instead of multiplying. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "ab313394-5dd1-ec36-5d30-bf68613c0fe8": {
+    "prompt": "On a map with a scale of 1 unit = 1 km, a straight road has equation 6x + 8y + 6 = 0; a city is located at (-5, 8). What is the shortest distance from the city to the road, in km?",
+    "options": [
+      "2.86 km",
+      "4 km",
+      "40 km",
+      "0.40 km"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |6·(-5) + 8·(8) + (6)|/√(36 + 64) = 40/10 = 4.00. The correct value is 4 km. The other values come from common reasoning errors: 40 km comes from forgetting to divide the absolute value by the square root of a² + b²; 2.86 km comes from dividing by a + b instead of √(a² + b²); 0.40 km comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "ad9c61c9-8b01-88f3-c4f6-1850914ee1e5": {
+    "prompt": "What is the x-coordinate (abscissa) of the midpoint of the segment with endpoints A(8, 9) and B(20, 25)?",
+    "options": [
+      "17",
+      "14",
+      "28",
+      "12"
+    ],
+    "explanation": "Solution: xₘ = (8 + 20)/2 = 14. The correct value is 14. The other values come from common reasoning errors: 28 comes from adding the x-coordinates without dividing by 2; 12 comes from giving the difference between the x-coordinates; 17 comes from calculating the y-coordinate of the midpoint. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "aecb8a8f-3f14-e66e-2fe6-c40b85754bae": {
+    "prompt": "A cube-shaped water tank with an edge of 2 m is full and is emptied into an empty cylindrical reservoir with a base radius of 1 m. Using π = 3.14, what will be the height of the water in the cylinder, in meters, to two decimal places?",
+    "options": [
+      "2.55",
+      "1.27",
+      "25.12",
+      "8.00"
+    ],
+    "explanation": "The volume of the cube is 2³ = 8 m³. In the cylinder, π·r²·h = 8, that is, h = 8/3.14 ≈ 2.55 m. The value 8.00 ignores the base area π·r²; 1.27 divides by 2π (confusing it with the circumference of the base); 25.12 multiplies 8 by π instead of dividing."
+  },
+  "af65ac52-56f5-c407-a5e8-7e55bfe78930": {
+    "prompt": "On the Cartesian plane, what is the distance from the point P(2, −1) to the line with equation 3x − 4y + 5 = 0?",
+    "options": [
+      "15/7 units",
+      "3 units",
+      "7/5 units",
+      "15 units"
+    ],
+    "explanation": "The distance from P(x0, y0) to the line ax + by + c = 0 is |a·x0 + b·y0 + c| / √(a² + b²). Here: |3·2 − 4·(−1) + 5| / √(9+16) = |6 + 4 + 5| / 5 = 15/5 = 3. The value 15 forgets to divide by the root of a² + b². The value 7/5 comes from getting the sign of the term −4·(−1) wrong, obtaining 6 − 4 + 5 = 7. The value 15/7 divides by a + b = 7, instead of √(a² + b²) = 5."
+  },
+  "af71d393-3f7c-5faa-0b88-a1de7d8e8482": {
+    "prompt": "A water tank is shaped like a rectangular box 2 m long, 1.5 m wide, and 1 m high. Knowing that 1 m³ equals 1,000 liters, what is its capacity?",
+    "options": [
+      "3,000 liters",
+      "4,500 liters",
+      "300 liters",
+      "30,000 liters"
+    ],
+    "explanation": "V = 2 × 1.5 × 1 = 3 m³. Since 1 m³ = 1,000 L, the capacity is 3,000 liters. Why the others are wrong: 300 liters uses 1 m³ = 100 L, getting the unit conversion wrong; 30,000 liters shifts two more places in the conversion; 4,500 liters adds the dimensions instead of multiplying them."
+  },
+  "afeb61ba-affa-ec4b-c774-b6645e7e547b": {
+    "prompt": "What is the x-coordinate (abscissa) of the midpoint of the segment with endpoints A(6, 4) and B(10, 7)?",
+    "options": [
+      "4",
+      "16",
+      "8",
+      "5.50"
+    ],
+    "explanation": "Solution: xₘ = (6 + 10)/2 = 8. The correct value is 8. The other values come from common reasoning errors: 16 comes from adding the x-coordinates without dividing by 2; 4 comes from giving the difference between the x-coordinates; 5.50 comes from calculating the y-coordinate of the midpoint. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "b09c8780-07e5-fb54-7b1f-88d9d97645a9": {
+    "prompt": "Two ships leave the same port on straight routes that form an angle of 60° with each other. After a few hours, they are 10 km and 42 km from the port. What is the distance between them, in km?",
+    "options": [
+      "47.79 km",
+      "38 km",
+      "43.17 km",
+      "52 km"
+    ],
+    "explanation": "Solution: c² = 10² + 42² − 2·10·42·cos 60° = 100 + 1764 − 420 = 1444; c = 38. The correct value is 38 km. The other values come from common reasoning errors: 47.79 km comes from using the opposite sign on the cosine term (cos 60° has a positive sign); 43.17 km comes from applying Pythagoras as if the angle were 90°; 52 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "b189b56e-9c21-4035-0012-b0c246fa2248": {
+    "prompt": "On a map with a scale of 1 unit = 1 km, a straight road has equation 8x + 6y + 11 = 0; a city is located at (3, 6). What is the shortest distance from the city to the road, in km?",
+    "options": [
+      "5.07 km",
+      "0.71 km",
+      "7.10 km",
+      "71 km"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |8·(3) + 6·(6) + (11)|/√(64 + 36) = 71/10 = 7.10. The correct value is 7.10 km. The other values come from common reasoning errors: 71 km comes from forgetting to divide the absolute value by the square root of a² + b²; 5.07 km comes from dividing by a + b instead of √(a² + b²); 0.71 km comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "b2361c92-98a3-129b-92ad-22ce9c5e08e2": {
+    "prompt": "On a Cartesian plane, line r has equation 3x + 4y − 16 = 0; the point P = (-1, -1). What is the distance from P to r, in units?",
+    "options": [
+      "3.29 units",
+      "4.60 units",
+      "23 units",
+      "0.92 units"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |3·(-1) + 4·(-1) + (-16)|/√(9 + 16) = 23/5 = 4.60. The correct value is 4.60 units. The other values come from common reasoning errors: 23 units comes from forgetting to divide the absolute value by the square root of a² + b²; 3.29 units comes from dividing by a + b instead of √(a² + b²); 0.92 units comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "b474f656-6ca1-fe6a-1b82-8b218cad1de7": {
+    "prompt": "Two sides of a triangular lot measure 7 m and 8 m and form a 60° angle between them. What is the measure of the third side?",
+    "options": [
+      "√57 m",
+      "1 m",
+      "√113 m",
+      "13 m"
+    ],
+    "explanation": "By the law of cosines: a² = 7² + 8² − 2·7·8·cos 60° = 49 + 64 − 56 = 57. The third side measures √57 m (≈ 7.55 m). Why the others are wrong: √113 m omits the term −2ab·cos 60°, applying Pythagoras to a triangle that is not right-angled; 13 m adds the term 2ab·cos 60° instead of subtracting it; 1 m uses cos 60° = 1 instead of 1/2."
+  },
+  "b5228a4c-d4c2-e43f-d098-87fc6e3582da": {
+    "prompt": "What is the x-coordinate (abscissa) of the midpoint of the segment with endpoints A(1, 8) and B(16, 28)?",
+    "options": [
+      "18",
+      "8.50",
+      "17",
+      "15"
+    ],
+    "explanation": "Solution: xₘ = (1 + 16)/2 = 8.50. The correct value is 8.50. The other values come from common reasoning errors: 17 comes from adding the x-coordinates without dividing by 2; 15 comes from giving the difference between the x-coordinates; 18 comes from calculating the y-coordinate of the midpoint. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "b5d21063-f5ec-bc9b-7732-ba2108a270fe": {
+    "prompt": "What is the slope of the line that passes through points A(0, 8) and B(6, 16)?",
+    "options": [
+      "1.33",
+      "0.75",
+      "14.00",
+      "2.00"
+    ],
+    "explanation": "Solution: m = Δy/Δx = 8/6 = 1.33. The correct value is 1.33. The other values come from common reasoning errors: 0.75 comes from inverting the ratio (Δx/Δy); 2.00 comes from subtracting the differences instead of dividing; 14.00 comes from adding the differences instead of dividing. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "b5d37051-67e1-2112-6e5f-9da645c6c9ae": {
+    "prompt": "Two ships leave the same port on straight routes that form an angle of 120° with each other. After a few hours, they are 16 km and 39 km from the port. What is the distance between them, in km?",
+    "options": [
+      "42.15 km",
+      "55 km",
+      "49 km",
+      "33.96 km"
+    ],
+    "explanation": "Solution: c² = 16² + 39² − 2·16·39·cos 120° = 256 + 1521 + 624 = 2401; c = 49. The correct value is 49 km. The other values come from common reasoning errors: 33.96 km comes from using the opposite sign on the cosine term (cos 120° has a negative sign); 42.15 km comes from applying Pythagoras as if the angle were 90°; 55 km comes from adding the two sides, ignoring the angle. Checking which concept applies to the problem before calculating avoids these mistakes."
+  },
+  "b5fc036d-29fa-1e88-c104-4ed6f9d4baf9": {
+    "prompt": "On a Cartesian plane (units in meters), a straight fence has equation 4x + 3y + 18 = 0; a post is fixed at (-6, 1). What is the shortest distance from the post to the fence, in meters?",
+    "options": [
+      "3 m",
+      "0.43 m",
+      "0.60 m",
+      "0.12 m"
+    ],
+    "explanation": "Solution: d = |a·x₀ + b·y₀ + c|/√(a² + b²) = |4·(-6) + 3·(1) + (18)|/√(16 + 9) = 3/5 = 0.60. The correct value is 0.60 m. The other values come from common reasoning errors: 3 m comes from forgetting to divide the absolute value by the square root of a² + b²; 0.43 m comes from dividing by a + b instead of √(a² + b²); 0.12 m comes from dividing by a² + b², without taking the root. Checking which concept applies to the problem before calculating avoids these mistakes."
+  }
 }
