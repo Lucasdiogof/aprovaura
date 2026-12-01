@@ -465,6 +465,72 @@ class EssayStrings {
           'Inténtalo de nuevo en unos instantes.',
   };
 
+  String get evaluationNotAllowed => switch (language) {
+    AppLanguage.portuguese => 'A correção automática não está disponível para esta conta no momento. Sua redação foi salva e continua no seu histórico.',
+    AppLanguage.english => 'Automatic marking is not available for this account right now. Your essay is saved in your history.',
+    AppLanguage.spanish => 'La corrección automática no está disponible para esta cuenta por ahora. Tu redacción quedó guardada en tu historial.',
+  };
+
+  String get reportAction => switch (language) {
+    AppLanguage.portuguese => 'Denunciar esta correção',
+    AppLanguage.english => 'Report this marking',
+    AppLanguage.spanish => 'Denunciar esta corrección',
+  };
+
+  String get reportTitle => switch (language) {
+    AppLanguage.portuguese => 'O que há de errado com esta correção?',
+    AppLanguage.english => 'What is wrong with this marking?',
+    AppLanguage.spanish => '¿Qué tiene de malo esta corrección?',
+  };
+
+  String get reportReasonIncorrect => switch (language) {
+    AppLanguage.portuguese => 'Está incorreta',
+    AppLanguage.english => 'It is incorrect',
+    AppLanguage.spanish => 'Es incorrecta',
+  };
+
+  String get reportReasonOffensive => switch (language) {
+    AppLanguage.portuguese => 'Está ofensiva',
+    AppLanguage.english => 'It is offensive',
+    AppLanguage.spanish => 'Es ofensiva',
+  };
+
+  String get reportReasonInappropriate => switch (language) {
+    AppLanguage.portuguese => 'Está inadequada',
+    AppLanguage.english => 'It is inappropriate',
+    AppLanguage.spanish => 'Es inapropiada',
+  };
+
+  String get reportReasonOther => switch (language) {
+    AppLanguage.portuguese => 'Outro motivo',
+    AppLanguage.english => 'Another reason',
+    AppLanguage.spanish => 'Otro motivo',
+  };
+
+  String get reportDetailsHint => switch (language) {
+    AppLanguage.portuguese => 'Conte mais (opcional, até 500 caracteres)',
+    AppLanguage.english => 'Tell us more (optional, up to 500 characters)',
+    AppLanguage.spanish => 'Cuéntanos más (opcional, hasta 500 caracteres)',
+  };
+
+  String get reportSend => switch (language) {
+    AppLanguage.portuguese => 'Enviar denúncia',
+    AppLanguage.english => 'Send report',
+    AppLanguage.spanish => 'Enviar denuncia',
+  };
+
+  String get reportSent => switch (language) {
+    AppLanguage.portuguese => 'Denúncia recebida. Obrigado: vamos analisar.',
+    AppLanguage.english => 'Report received. Thank you: we will review it.',
+    AppLanguage.spanish => 'Denuncia recibida. Gracias: la vamos a revisar.',
+  };
+
+  String get reportFailed => switch (language) {
+    AppLanguage.portuguese => 'Não foi possível enviar agora. Tente novamente.',
+    AppLanguage.english => 'Could not send right now. Please try again.',
+    AppLanguage.spanish => 'No se pudo enviar ahora. Inténtalo de nuevo.',
+  };
+
   String get evaluationNotConfigured => switch (language) {
     AppLanguage.portuguese =>
       'A correção automática de redações não está habilitada no momento. '

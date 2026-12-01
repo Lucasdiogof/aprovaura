@@ -58,4 +58,18 @@ abstract class EssayRepository {
   /// Returns the failure reason when the server could not go through with
   /// it; the submission and its text are untouched either way.
   Future<Result<void>> requestEvaluation(String submissionId);
+
+  /// Reports a marking as wrong, offensive or inappropriate (one report per
+  /// marking; reporting twice counts as success). [reason] is one of
+  /// `incorrect`, `offensive`, `inappropriate`, `other`; [details] is
+  /// optional free text, cut to 500 characters by the server.
+  Future<Result<void>> reportCorrection(
+    String submissionId,
+    String reason, {
+    String? details,
+  });
+
+  /// Status of this person's report on the marking (`open`, `reviewing`,
+  /// `resolved`, `dismissed`), or null when none was sent.
+  Future<Result<String?>> getCorrectionReportStatus(String submissionId);
 }

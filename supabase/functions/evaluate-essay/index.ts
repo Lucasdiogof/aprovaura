@@ -57,6 +57,13 @@ Deno.serve(async (req) => {
     return json({ error: 'provider suspended', reason: 'not_configured' }, 503);
   }
 
+  // Gate de idade/autorização (essay_ai_allowed_for_user): ANTES de cota, plano e qualquer envio externo.
+  // Falha fechada: erro ao consultar = não envia. Docs: docs/release/IA_REDACAO_MENORES.md
+  const gateClient = createClient(supabaseUrl, secretKey(), { auth: { persistSession: false } });
+  const { data: allowed, error: gateError } = await gateClient.rpc('essay_ai_allowed_for_user', { p_user: userData.user.id });
+  if (gateError) return json({ error: 'temporarily unavailable', reason: 'provider_unavailable' }, 503);
+  if (allowed !== true) return json({ error: 'not allowed', reason: 'not_allowed' }, 403);
+
   let submissionId: string | undefined;
   let locale = parseLocale(undefined);
   try {
@@ -70,7 +77,7 @@ Deno.serve(async (req) => {
 
   // Plano de provedores (config + breaker + franquia, tudo no banco). Antes de debitar qualquer cota:
   // sem provedor disponível a submission nem é tocada.
-  const admin = createClient(supabaseUrl, secretKey(), { auth: { persistSession: false } });
+  const admin = gateClient;
   const { data: planData, error: planError } = await admin.rpc('essay_ai_plan');
   if (planError) {
     console.error('evaluate-essay plan failed');
