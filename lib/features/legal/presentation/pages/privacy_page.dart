@@ -178,9 +178,10 @@ class _PrivacyPageState extends State<PrivacyPage> {
                                                   'p_platform':
                                                       defaultTargetPlatform
                                                           .name,
-                                                  'p_language': sl<LocaleCubit>()
-                                                      .state
-                                                      .legalCode,
+                                                  'p_language':
+                                                      sl<LocaleCubit>()
+                                                          .state
+                                                          .legalCode,
                                                 },
                                               )
                                               .withRequestTimeout(),

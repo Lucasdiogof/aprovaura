@@ -1,3 +1,5 @@
+> **HISTÓRICO / OBSOLETO** — fluxo de idade e responsável removido na 1.3.1 (ver SIMPLIFICACAO_1_3_1.md). Não implementar.
+
 # App Flutter 1.3.1: compartilhamento acadêmico, IA para idade/menor e denúncias admin
 
 Branch `feat/1.3.1-flutter` (sobre `feat/1.3.1`). Nada publicado.

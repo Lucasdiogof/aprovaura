@@ -1,3 +1,5 @@
+> **HISTÓRICO / OBSOLETO** — fluxo de idade e responsável removido na 1.3.1 (ver SIMPLIFICACAO_1_3_1.md). Não implementar.
+
 # Correção de redação por IA e menores de idade
 
 > Atualização 01/12/2026 (2): termos oficiais de Groq e Cloudflare relidos e conclusões por provedor x faixa (comprovado / não comprovado) em `IA_PROVEDORES_MENORES.md`. Fatos novos: Groq Services Agreement atualizado em 22/06/2026; DPA da Groq vigente desde 15/10/2025, sem cláusula LGPD; ZDR descrito como ativável por "todos os clientes" em Data Controls (estado na conta NÃO verificado: sem sessão no painel); Cloudflare DPA versão 6.4 (03/04/2026), Self-Serve Agreement de 12/09/2025; AI Gateway tem logs ligados por padrão, mas o código chama a API direta do Workers AI (sem Gateway). Para menores, nenhum provedor tem conclusão "comprovada".

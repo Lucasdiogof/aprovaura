@@ -1,3 +1,5 @@
+> **HISTÓRICO / OBSOLETO** — fluxo de idade e responsável removido na 1.3.1 (ver SIMPLIFICACAO_1_3_1.md). Não implementar.
+
 # IA da redação: provedores x adultos x menores (termos oficiais verificados em 01/12/2026)
 
 > Não é parecer jurídico. Leitura automática das páginas oficiais (parafraseada, citações curtas). **Regra de conclusão**: "comprovado" = há texto oficial que sustenta; "não comprovado" = ausência de proibição **não é prova** de adequação. IA para menores continua **NÃO ativada** por este trabalho. Complementa `IA_REDACAO_MENORES.md`.

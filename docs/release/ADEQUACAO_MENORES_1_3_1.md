@@ -1,3 +1,5 @@
+> **HISTÓRICO / OBSOLETO** — fluxo de idade e responsável removido na 1.3.1 (ver SIMPLIFICACAO_1_3_1.md). Não implementar.
+
 # Adequação para menores — Aprovaura 1.3.1
 
 Branch de integração `feat/1.3.1` (merge de `feat/1.3.1-menores`, `-ia` e `-lojas` sobre a main 593e7a2). **Nada foi publicado, enviado ao remoto ou aplicado em produção.** Base legal e das lojas: `FAMILIAS_REQUISITOS_OFICIAIS.md` (pesquisa em fontes oficiais; não é parecer jurídico).

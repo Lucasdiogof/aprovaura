@@ -25,10 +25,10 @@ class StudySharingRepositoryImpl implements StudySharingRepository {
   }
 
   @override
-  Future<bool> setSharing(bool on) =>
-      _ok(() => _db.rpc<dynamic>('set_study_sharing', params: {'p_granted': on, 'p_version': 'app-v1'}));
-
-  @override
-  Future<bool> authorizeAdult() =>
-      _ok(() => _db.rpc<dynamic>('authorize_adult_sharing', params: {'p_version': 'app-v1'}));
+  Future<bool> setSharing(bool on) => _ok(
+    () => _db.rpc<dynamic>(
+      'set_study_sharing',
+      params: {'p_granted': on, 'p_version': 'app-v1'},
+    ),
+  );
 }

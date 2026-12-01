@@ -12,9 +12,6 @@ import 'package:aura/core/sync/pending_sync_queue.dart';
 import 'package:aura/features/streak/presentation/cubit/streak_cubit.dart';
 import 'package:aura/features/xp/presentation/cubit/xp_cubit.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
-import 'package:aura/features/age/data/age_repository_impl.dart';
-import 'package:aura/features/age/domain/age_repository.dart';
-import 'package:aura/features/age/presentation/age_cubit.dart';
 import 'package:aura/features/access/data/access_grant_verifier.dart';
 import 'package:aura/features/access/data/access_repository_impl.dart';
 import 'package:aura/features/access/domain/repositories/access_repository.dart';
@@ -24,7 +21,6 @@ import 'package:aura/features/payments/data/payments_repository_impl.dart';
 import 'package:aura/features/payments/domain/payments.dart';
 import 'package:aura/features/payments/presentation/cubit/payments_cubit.dart';
 import 'package:aura/core/router/app_router.dart';
-import 'package:aura/features/age/data/platform_age_signal.dart';
 import 'package:aura/features/partners/data/partners_repository_impl.dart';
 import 'package:aura/features/partners/data/study_sharing_repository_impl.dart';
 import 'package:aura/features/partners/domain/study_sharing.dart';
@@ -202,18 +198,6 @@ void registerSupabaseDependencies() {
   sl.registerLazySingleton<AccessCubit>(
     () => AccessCubit(sl<AccessRepository>()),
   );
-  sl.registerLazySingleton<AgeRepository>(() => AgeRepositoryImpl(sl()));
-  sl.registerFactory<AgeCubit>(
-    () =>
-        AgeCubit(
-          sl<AgeRepository>(),
-          onChanged: sl<AccessCubit>().refreshAge,
-          signals: const MethodChannelAgeSignalSource(),
-        ),
-  );
-  sl.registerLazySingleton<GuardianPortalApi>(
-    () => GuardianPortalApiImpl(sl()),
-  );
   sl.registerLazySingleton<PartnersRepository>(
     () => PartnersRepositoryImpl(sl()),
   );
@@ -235,7 +219,6 @@ void registerSupabaseDependencies() {
 void wireAccessSupport() {
   final cubit = sl<AccessCubit>();
   onPremiumRequired = () => unawaited(cubit.refresh(force: true));
-  onAgeBlocked = () => unawaited(cubit.refreshAge());
   // E-mail sem prova: sai da conta e o login retoma pelo código de 6 dígitos.
   onEmailUnverified = () => unawaited(() async {
     await sl<AuthRepository>().signOut();

@@ -1,3 +1,5 @@
+> **HISTÓRICO / OBSOLETO** — fluxo de idade e responsável removido na 1.3.1 (ver SIMPLIFICACAO_1_3_1.md). Não implementar.
+
 # Age Signals (Google Play) e Declared Age Range (Apple) no AprovaAura 1.3.1
 
 Pesquisa em fontes oficiais em **01/12/2026**. Não é parecer jurídico; o desenvolvedor responde pelo cumprimento.

@@ -335,14 +335,27 @@ class PortalApi {
   // ----- Denúncias de correção por IA (contrato com o backend 1.3.1) -----
   /// `admin_list_essay_correction_reports(p_status, p_limit)`: sem o texto da redação (só motivo/detalhe do aluno,
   /// provedor, modelo e nota). [status] null = todas.
-  Future<List<Map<String, dynamic>>> essayCorrectionReports({String? status = 'open', int limit = 50}) async {
-    final r = await _rpc<List<dynamic>>('admin_list_essay_correction_reports', {'p_status': status, 'p_limit': limit});
+  Future<List<Map<String, dynamic>>> essayCorrectionReports({
+    String? status = 'open',
+    int limit = 50,
+  }) async {
+    final r = await _rpc<List<dynamic>>('admin_list_essay_correction_reports', {
+      'p_status': status,
+      'p_limit': limit,
+    });
     return [for (final e in r) Map<String, dynamic>.from(e as Map)];
   }
 
   /// `admin_resolve_essay_correction_report(p_id, p_status, p_note)`; status: open | reviewing | resolved | dismissed.
-  Future<void> resolveEssayCorrectionReport(String id, String status, {String? note}) =>
-      _rpc<dynamic>('admin_resolve_essay_correction_report', {'p_id': id, 'p_status': status, 'p_note': note});
+  Future<void> resolveEssayCorrectionReport(
+    String id,
+    String status, {
+    String? note,
+  }) => _rpc<dynamic>('admin_resolve_essay_correction_report', {
+    'p_id': id,
+    'p_status': status,
+    'p_note': note,
+  });
 
   // ----- Integrações de pagamento (Etapa 07) -----
   Future<Map<String, dynamic>> paymentsStatus() =>

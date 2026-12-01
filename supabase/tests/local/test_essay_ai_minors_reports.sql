@@ -22,44 +22,9 @@ insert into auth.users (id, email, email_confirmed_at) values
 insert into email_verifications (user_id, verified_at, method) values ('00000000-0000-0000-0000-0000000000a1', now(), 'otp') on conflict do nothing;
 insert into app_admins (user_id) values ('00000000-0000-0000-0000-0000000000a1') on conflict do nothing;
 
--- ---- gate ----------------------------------------------------------------------------------------------
-\set B '''00000000-0000-0000-0000-0000000000b1'''
-select t_ok(not essay_ai_allowed_for_user(:B) and essay_ai_gate(:B)->>'code' = 'age_required', 'sem nenhum dado: idade desconhecida NAO libera a IA (age_required)');
-insert into user_birth (user_id, birth_date) values (:B, (current_date - interval '12 years')::date);
-select t_ok(essay_ai_gate(:B)->>'code' = 'guardian_required', '12 anos sem responsavel => guardian_required');
-insert into guardian_grants (user_id, scope, granted, text_version) values (:B, 'use', true, 'g1');
-select t_ok(not essay_ai_allowed_for_user(:B), 'autorizacao de USO do app nao autoriza a IA (escopo separado)');
-insert into guardian_grants (user_id, scope, granted, text_version) values (:B, 'ai', true, 'g1');
-select t_ok(essay_ai_allowed_for_user(:B) and (essay_ai_gate(:B)->>'adult')::boolean = false, '12 anos com escopo ai => permitido, mas nao adulto (sem Gemini)');
-insert into guardian_grants (user_id, scope, granted, text_version) values (:B, 'ai', false, 'g1');
-select t_ok(not essay_ai_allowed_for_user(:B), 'responsavel revogou a IA => bloqueado');
-update user_birth set birth_date = (current_date - interval '17 years')::date where user_id = :B;
-select t_ok(not essay_ai_allowed_for_user(:B) and essay_ai_gate(:B)->>'code' = 'guardian_required', '16-17 anos SEM autorizacao => IA bloqueada (corte de IA = 18, nao 16)');
-insert into guardian_grants (user_id, scope, granted, text_version) values (:B, 'ai', true, 'g1');
-select t_ok(essay_ai_allowed_for_user(:B), '17 anos com autorizacao ai => permitido');
-update age_policy set ai_guardian_below = 16;
-select t_ok(essay_ai_allowed_for_user(:B), 'politica configuravel: corte 16 libera 17 anos');
-update age_policy set ai_guardian_below = 18;
-delete from guardian_grants where user_id = :B;
-select t_ok(not essay_ai_allowed_for_user(:B), '17 anos, sem grant, corte volta a 18 => bloqueado');
-update user_birth set birth_date = (current_date - interval '30 years')::date where user_id = :B;
-select t_ok(essay_ai_allowed_for_user(:B) and (essay_ai_gate(:B)->>'adult')::boolean, 'adulto => permitido (e pode Gemini)');
-delete from user_birth where user_id = :B;
-insert into user_age_declarations (user_id, age_band) values (:B, '13_15');
-select t_ok(essay_ai_gate(:B)->>'code' = 'age_required', 'sem data, faixa de menor => age_required');
-update user_age_declarations set age_band = 'adult' where user_id = :B;
-select t_ok(essay_ai_allowed_for_user(:B), 'faixa adulta declarada => permitido');
-delete from user_age_declarations where user_id = :B;
-update age_policy set unknown_blocked_since = '2020-01-01';
-select t_ok(not essay_ai_allowed_for_user(:B), 'com politica de corte ativa continua bloqueado');
-update age_policy set unknown_blocked_since = null;
-select t_ok(not essay_ai_allowed_for_user(null), 'usuario nulo => bloqueado');
-select t_ok(essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000a1') = false, 'conta sem idade (mesmo admin) => bloqueada ate informar');
-set role authenticated;
+-- ---- gate (uma unica categoria: sem criterio de idade) -------------------------------------------------
+select t_ok(essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000a1') and essay_ai_gate('00000000-0000-0000-0000-0000000000a1')->>'code' = 'ok', 'IA liberada para todos (sem criterio de idade)');
 select t_err($$select essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000a1')$$, '42501', 'cliente nao chama o gate');
-set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000a1';
-select t_ok(get_my_essay_ai_status()->>'code' = 'age_required' and not (get_my_essay_ai_status() ? 'adult'), 'app consulta o proprio estado (sem campo adult)');
-reset role;
 
 -- ---- denúncia ------------------------------------------------------------------------------------------
 insert into essay_themes (id, title, prompt) values ('00000000-0000-0000-0000-00000000d001', 'T', 'P');

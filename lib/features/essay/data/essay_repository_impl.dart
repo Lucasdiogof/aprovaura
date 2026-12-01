@@ -255,9 +255,7 @@ class EssayRepositoryImpl implements EssayRepository {
   }
 
   @override
-  Future<Result<String?>> getCorrectionReportStatus(
-    String submissionId,
-  ) async {
+  Future<Result<String?>> getCorrectionReportStatus(String submissionId) async {
     try {
       final status = await _client.rpc<String?>(
         'get_essay_correction_report_status',

@@ -1,3 +1,5 @@
+> **HISTÓRICO / OBSOLETO** — fluxo de idade e responsável removido na 1.3.1 (ver SIMPLIFICACAO_1_3_1.md). Não implementar.
+
 # Aprovaura: requisitos oficiais para menores, famílias e consentimento parental
 
 > Data da pesquisa: 01/12/2026. Pesquisa em fontes oficiais. **Não é parecer jurídico e não houve revisão por advogado.** Tudo que depende de interpretação está marcado. Legenda de natureza de cada item: **[LEI]** obrigação legal; **[CONTRATO]** termos de desenvolvedor/API; **[LOJA]** política da loja; **[REC]** recomendação nossa. `[NÃO CONFIRMADO]` = não achado ou não lido no texto oficial integral.

@@ -1,3 +1,5 @@
+> **HISTÓRICO / OBSOLETO** — fluxo de idade e responsável removido na 1.3.1 (ver SIMPLIFICACAO_1_3_1.md). Não implementar.
+
 # E-mail do responsável (menores) — estado e passos do dono
 
 Data: 01/12/2026 · Branch `feat/1.3.1-email` · Edge `guardian-authorization` · Projeto Supabase `cesuqfgrtcitatxvokez`.

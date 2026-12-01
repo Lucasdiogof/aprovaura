@@ -15,10 +15,7 @@ class MySubscriptionTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final t = PortalStrings.watch(context);
-    final access = context.watch<AccessCubit>().state;
-    final s = access.status;
-    // Menores: sem contagem regressiva nem urgência do teste.
-    final minor = access.age?.minor == true;
+    final s = context.watch<AccessCubit>().state.status;
     if (!s.enforced) {
       if (!EnvConfig.billingTestEntry) return const SizedBox.shrink();
       return SettingsTile(
@@ -40,12 +37,6 @@ class MySubscriptionTile extends StatelessWidget {
             'Vinculado à parceria ativa',
             'Tied to the active partnership',
             'Vinculado a la alianza activa',
-          )
-        : s.trialOnly && minor
-        ? t(
-            'Experiência Premium incluída',
-            'Premium experience included',
-            'Experiencia Premium incluida',
           )
         : s.trialOnly && until != null
         ? t(

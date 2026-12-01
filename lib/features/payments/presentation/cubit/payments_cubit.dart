@@ -101,7 +101,9 @@ class PaymentsCubit extends Cubit<PaymentsState> {
   PayProvider get provider => _repo.nativeProvider;
 
   Future<void> load() async {
-    emit(state.copyWith(phase: PayPhase.loading, pixUnavailable: false)); // reabrir/atualizar tenta o Pix de novo
+    emit(
+      state.copyWith(phase: PayPhase.loading, pixUnavailable: false),
+    ); // reabrir/atualizar tenta o Pix de novo
     final cfg = await _repo.config();
     if (cfg is Error<PurchaseConfig>) {
       return emit(state.copyWith(phase: PayPhase.failed, failure: cfg.failure));
@@ -180,7 +182,8 @@ class PaymentsCubit extends Cubit<PaymentsState> {
     switch (r) {
       case Success<PixCharge?>(:final data):
         emit(state.copyWith(phase: PayPhase.pending, charge: data));
-      case Error<PixCharge?>(:final failure) when failure is PixUnavailableFailure:
+      case Error<PixCharge?>(:final failure)
+          when failure is PixUnavailableFailure:
         emit(state.copyWith(phase: PayPhase.ready, pixUnavailable: true));
       case Error<PixCharge?>(:final failure):
         emit(

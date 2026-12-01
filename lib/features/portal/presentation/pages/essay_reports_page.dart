@@ -28,13 +28,23 @@ class _EssayReportsPageState extends State<EssayReportsPage> {
   };
 
   String _reasonLabel(PortalStrings t, String r) => switch (r) {
-    'incorrect' => t('Correção incorreta', 'Incorrect marking', 'Corrección incorrecta'),
+    'incorrect' => t(
+      'Correção incorreta',
+      'Incorrect marking',
+      'Corrección incorrecta',
+    ),
     'offensive' => t('Ofensiva', 'Offensive', 'Ofensiva'),
     'inappropriate' => t('Inadequada', 'Inappropriate', 'Inadecuada'),
     _ => t('Outro', 'Other', 'Otro'),
   };
 
-  Future<void> _update(BuildContext context, PortalApi api, Map<String, dynamic> r, String status, Future<void> Function() reload) async {
+  Future<void> _update(
+    BuildContext context,
+    PortalApi api,
+    Map<String, dynamic> r,
+    String status,
+    Future<void> Function() reload,
+  ) async {
     final t = PortalStrings.read(context);
     final text = await showDialog<String>(
       context: context,
@@ -43,7 +53,11 @@ class _EssayReportsPageState extends State<EssayReportsPage> {
     if (text == null || !context.mounted) return;
     if (await runAction(
       context,
-      () => api.resolveEssayCorrectionReport('${r['id']}', status, note: text.isEmpty ? null : text),
+      () => api.resolveEssayCorrectionReport(
+        '${r['id']}',
+        status,
+        note: text.isEmpty ? null : text,
+      ),
       success: t('Atualizado.', 'Updated.', 'Actualizado.'),
     )) {
       await reload();
@@ -59,7 +73,11 @@ class _EssayReportsPageState extends State<EssayReportsPage> {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         PageHeader(
-          title: t('Denúncias da correção por IA', 'AI marking reports', 'Denuncias de la corrección por IA'),
+          title: t(
+            'Denúncias da correção por IA',
+            'AI marking reports',
+            'Denuncias de la corrección por IA',
+          ),
           subtitle: t(
             'Sem o texto da redação: só o motivo informado pelo aluno e dados da correção.',
             'No essay text: only the reason given by the student and the marking data.',
@@ -84,7 +102,13 @@ class _EssayReportsPageState extends State<EssayReportsPage> {
           loader: () => api.essayCorrectionReports(status: _status),
           builder: (context, rows, reload) {
             if (rows.isEmpty) {
-              return EmptyState(message: t('Nenhuma denúncia neste filtro.', 'No reports in this filter.', 'Ninguna denuncia en este filtro.'));
+              return EmptyState(
+                message: t(
+                  'Nenhuma denúncia neste filtro.',
+                  'No reports in this filter.',
+                  'Ninguna denuncia en este filtro.',
+                ),
+              );
             }
             return Column(
               children: [
@@ -107,27 +131,56 @@ class _EssayReportsPageState extends State<EssayReportsPage> {
                           runSpacing: 6,
                           crossAxisAlignment: WrapCrossAlignment.center,
                           children: [
-                            StatusBadge(_reasonLabel(t, '${r['reason']}'), tone: r['reason'] == 'offensive' ? Tone.bad : Tone.warn),
-                            StatusBadge(_statusLabel(t, '${r['status']}'), tone: r['status'] == 'open' ? Tone.info : Tone.neutral),
-                            Text(t.dateTimeOf(r['created_at']), style: TextStyle(fontSize: 12.5, color: c.textSecondary)),
+                            StatusBadge(
+                              _reasonLabel(t, '${r['reason']}'),
+                              tone: r['reason'] == 'offensive'
+                                  ? Tone.bad
+                                  : Tone.warn,
+                            ),
+                            StatusBadge(
+                              _statusLabel(t, '${r['status']}'),
+                              tone: r['status'] == 'open'
+                                  ? Tone.info
+                                  : Tone.neutral,
+                            ),
+                            Text(
+                              t.dateTimeOf(r['created_at']),
+                              style: TextStyle(
+                                fontSize: 12.5,
+                                color: c.textSecondary,
+                              ),
+                            ),
                           ],
                         ),
                         const SizedBox(height: 8),
                         Text(
                           (r['details'] as String?)?.trim().isNotEmpty == true
                               ? '${r['details']}'
-                              : t('Sem texto do aluno.', 'No text from the student.', 'Sin texto del alumno.'),
+                              : t(
+                                  'Sem texto do aluno.',
+                                  'No text from the student.',
+                                  'Sin texto del alumno.',
+                                ),
                           style: TextStyle(color: c.textPrimary),
                         ),
                         const SizedBox(height: 6),
                         Text(
                           '${r['provider'] ?? '—'} · ${r['model'] ?? '—'} · ${t('nota', 'score', 'nota')} ${r['total_score'] ?? '—'} · prompt ${r['prompt_version'] ?? '—'}',
-                          style: TextStyle(fontSize: 12.5, color: c.textSecondary),
+                          style: TextStyle(
+                            fontSize: 12.5,
+                            color: c.textSecondary,
+                          ),
                         ),
                         if ((r['resolution'] as String?)?.isNotEmpty == true)
                           Padding(
                             padding: const EdgeInsets.only(top: 6),
-                            child: Text('${t('Nota', 'Note', 'Nota')}: ${r['resolution']}', style: TextStyle(fontSize: 12.5, color: c.textSecondary)),
+                            child: Text(
+                              '${t('Nota', 'Note', 'Nota')}: ${r['resolution']}',
+                              style: TextStyle(
+                                fontSize: 12.5,
+                                color: c.textSecondary,
+                              ),
+                            ),
                           ),
                         const SizedBox(height: 8),
                         Wrap(
@@ -136,20 +189,48 @@ class _EssayReportsPageState extends State<EssayReportsPage> {
                             if (r['status'] == 'open')
                               OutlinedButton(
                                 key: Key('reviewing-${r['id']}'),
-                                onPressed: () => _update(context, api, r, 'reviewing', reload),
-                                child: Text(t('Em análise', 'In review', 'En análisis')),
+                                onPressed: () => _update(
+                                  context,
+                                  api,
+                                  r,
+                                  'reviewing',
+                                  reload,
+                                ),
+                                child: Text(
+                                  t('Em análise', 'In review', 'En análisis'),
+                                ),
                               ),
                             if (r['status'] != 'resolved')
                               FilledButton(
                                 key: Key('resolve-${r['id']}'),
-                                onPressed: () => _update(context, api, r, 'resolved', reload),
-                                child: Text(t('Marcar como tratada', 'Mark as resolved', 'Marcar como tratada')),
+                                onPressed: () => _update(
+                                  context,
+                                  api,
+                                  r,
+                                  'resolved',
+                                  reload,
+                                ),
+                                child: Text(
+                                  t(
+                                    'Marcar como tratada',
+                                    'Mark as resolved',
+                                    'Marcar como tratada',
+                                  ),
+                                ),
                               ),
                             if (r['status'] != 'dismissed')
                               TextButton(
                                 key: Key('dismiss-${r['id']}'),
-                                onPressed: () => _update(context, api, r, 'dismissed', reload),
-                                child: Text(t('Descartar', 'Dismiss', 'Descartar')),
+                                onPressed: () => _update(
+                                  context,
+                                  api,
+                                  r,
+                                  'dismissed',
+                                  reload,
+                                ),
+                                child: Text(
+                                  t('Descartar', 'Dismiss', 'Descartar'),
+                                ),
                               ),
                           ],
                         ),
@@ -195,11 +276,20 @@ class _NoteDialogState extends State<_NoteDialog> {
           controller: _note,
           maxLines: 3,
           maxLength: 1000,
-          decoration: InputDecoration(hintText: t('Nota (opcional)', 'Note (optional)', 'Nota (opcional)')),
+          decoration: InputDecoration(
+            hintText: t(
+              'Nota (opcional)',
+              'Note (optional)',
+              'Nota (opcional)',
+            ),
+          ),
         ),
       ),
       actions: [
-        TextButton(onPressed: () => Navigator.pop(context), child: Text(t('Cancelar', 'Cancel', 'Cancelar'))),
+        TextButton(
+          onPressed: () => Navigator.pop(context),
+          child: Text(t('Cancelar', 'Cancel', 'Cancelar')),
+        ),
         TextButton(
           key: const Key('report-confirm'),
           onPressed: () => Navigator.pop(context, _note.text.trim()),

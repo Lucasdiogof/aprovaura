@@ -1,3 +1,5 @@
+> **HISTÓRICO / OBSOLETO** — fluxo de idade e responsável removido na 1.3.1 (ver SIMPLIFICACAO_1_3_1.md). Não implementar.
+
 # Verificação do responsável: opções gratuitas, limites e conclusão (01/12/2026)
 
 > Não é parecer jurídico nem revisão profissional. Fontes oficiais e datas: ver `FAMILIAS_REQUISITOS_OFICIAIS.md` (pesquisa de 01/12/2026) e a seção 5 abaixo (reconferência do mesmo dia). **Premissas fixas do dono**: app para todas as idades; sem CAPTCHA; sem serviço pago; limites 16/18 são **configuração provisória** (`age_policy`), **não exigência universal**.

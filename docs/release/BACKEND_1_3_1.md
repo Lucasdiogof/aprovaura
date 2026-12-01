@@ -1,3 +1,5 @@
+> **HISTÓRICO / OBSOLETO** — fluxo de idade e responsável removido na 1.3.1 (ver SIMPLIFICACAO_1_3_1.md). Não implementar.
+
 # Backend 1.3.1 — revisão, ensaio de migração, rollback e contratos
 
 Branch `feat/1.3.1-backend` (sobre `feat/1.3.1`). Nada aplicado em produção. Backup lógico em `C:\dev\aura-backups\1.3.1\` (fora do repo, contém PII; `tool/qa/backup_131.py`, só leitura, `SHA256SUMS.txt`).

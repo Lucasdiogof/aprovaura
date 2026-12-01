@@ -345,7 +345,8 @@ class _PaywallViewState extends State<_PaywallView> {
       child: Builder(
         builder: (context) {
           final s = pay.state;
-          if (s.pixUnavailable && _method == 'pix') _method = 'card'; // Pix recusado pelo servidor: segue no cartão
+          if (s.pixUnavailable && _method == 'pix')
+            _method = 'card'; // Pix recusado pelo servidor: segue no cartão
           if (_unlocked || s.phase == PayPhase.success) return _Unlocked(t: t);
           // Nada de componentes pela metade: só um loader até as assinaturas carregarem.
           if (s.phase == PayPhase.loading || s.phase == PayPhase.idle) {

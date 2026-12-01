@@ -2,7 +2,6 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/error/result.dart';
 import 'package:aura/features/access/domain/entities/access_status.dart';
-import 'package:aura/features/age/domain/age_status.dart';
 import 'package:aura/features/access/domain/repositories/access_repository.dart';
 import 'package:aura/features/access/presentation/cubit/access_cubit.dart';
 
@@ -32,10 +31,6 @@ class _Repo implements AccessRepository {
 
   @override
   Future<bool?> loadSignupPending() async => signup;
-
-  AgeStatus? age;
-  @override
-  Future<AgeStatus?> loadAgeStatus() async => age;
 
   @override
   Future<List<PendingLegal>?> loadPendingLegal() async => legal;

@@ -151,31 +151,6 @@ class EmailUnverifiedFailure extends Failure {
   };
 }
 
-/// O servidor recusou (PT403 'age_required'): a conta ainda não informou a data de nascimento.
-class AgeRequiredFailure extends Failure {
-  AgeRequiredFailure([String? message]) : super(message ?? _defaultMessage());
-
-  static String _defaultMessage() => switch (_currentLanguage()) {
-    AppLanguage.portuguese => 'Informe sua data de nascimento para continuar.',
-    AppLanguage.english => 'Enter your date of birth to continue.',
-    AppLanguage.spanish => 'Indica tu fecha de nacimiento para continuar.',
-  };
-}
-
-/// O servidor recusou (PT403 'guardian_required'): o uso depende da autorização de um responsável.
-class GuardianRequiredFailure extends Failure {
-  GuardianRequiredFailure([String? message])
-    : super(message ?? _defaultMessage());
-
-  static String _defaultMessage() => switch (_currentLanguage()) {
-    AppLanguage.portuguese =>
-      'Este uso depende da autorização de um responsável.',
-    AppLanguage.english => "This use depends on a guardian's authorization.",
-    AppLanguage.spanish =>
-      'Este uso depende de la autorización de un responsable.',
-  };
-}
-
 /// True for failures caused by the connection rather than by the server or
 /// the data — the cases where already-saved content is a valid substitute.
 bool isConnectionFailure(Failure failure) =>

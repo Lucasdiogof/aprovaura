@@ -98,10 +98,6 @@ kotlin {
     }
 }
 
-dependencies {
-    // Play Age Signals (oficial, gratuita): docs/release/AGE_SIGNALS.md
-    implementation("com.google.android.play:age-signals:0.0.6")
-}
 
 flutter {
     source = "../.."

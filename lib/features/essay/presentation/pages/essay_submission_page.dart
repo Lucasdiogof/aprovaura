@@ -13,12 +13,6 @@ import 'package:aura/features/aurudo_reaction/domain/entities/aurudo_reaction.da
 import 'package:aura/features/aurudo_reaction/presentation/aurudo_essay_reactions.dart';
 import 'package:aura/features/aurudo_reaction/presentation/aurudo_reaction_sequence.dart';
 import 'package:aura/features/aurudo_reaction/presentation/aurudo_reaction_stage.dart';
-import 'package:aura/features/access/presentation/cubit/access_cubit.dart';
-import 'package:aura/features/age/l10n/age_strings.dart';
-import 'package:aura/features/age/presentation/pages/age_page.dart';
-import 'package:aura/features/age/presentation/pages/guardian_request_page.dart';
-import 'package:aura/features/auth/domain/repositories/auth_repository.dart';
-import 'package:aura/features/essay/presentation/widgets/essay_ai_access_note.dart';
 import 'package:aura/features/essay/domain/entities/essay_attempt.dart';
 import 'package:aura/features/essay/domain/entities/essay_theme_summary.dart';
 import 'package:aura/features/essay/domain/repositories/essay_repository.dart';
@@ -199,28 +193,6 @@ class _SubmissionViewState extends State<_SubmissionView> {
     _ => strings.evaluationUnavailable,
   };
 
-  /// Atalhos do aviso de idade: a redação continua salva e nada consome cota enquanto o gate recusa.
-  Future<void> _informAge() async {
-    await showBirthDatePage(context);
-    if (!mounted) return;
-    if (sl.isRegistered<AccessCubit>()) await sl<AccessCubit>().refreshAge();
-    if (!mounted) return;
-    setState(() {});
-    // O servidor decide de novo; se continuar recusando, o aviso muda sem gastar cota.
-    unawaited(context.read<EssaySubmissionCubit>().requestEvaluation());
-  }
-
-  Future<void> _askGuardian() async {
-    await showGuardianRequestSheet(
-      context,
-      ownEmail: sl<AuthRepository>().currentUser?.email,
-      wantShare: false,
-      intro: AgeStrings(context.read<LocaleCubit>().state).aiGuardianIntro,
-    );
-    if (sl.isRegistered<AccessCubit>()) await sl<AccessCubit>().refreshAge();
-    if (mounted) setState(() {});
-  }
-
   @override
   Widget build(BuildContext context) {
     final colors = context.colors;
@@ -324,16 +296,7 @@ class _SubmissionViewState extends State<_SubmissionView> {
         // redação" while a fresh retry is in flight.
         if (!isRequesting && failure != null) ...[
           const SizedBox(height: AppSpacing.md),
-          if (failure == EssayEvaluationFailure.notAllowed)
-            EssayAiAccessNote(
-              strings: strings,
-              age: sl.isRegistered<AccessCubit>() ? sl<AccessCubit>().state.age : null,
-              fallback: _failureMessage(),
-              onInformAge: _informAge,
-              onAskGuardian: _askGuardian,
-            )
-          else
-            _FailureNote(message: _failureMessage(), neutral: _aiOff),
+          _FailureNote(message: _failureMessage(), neutral: _aiOff),
         ],
         // Offered whenever nothing is running and the attempt has no
         // result: a failed marking, or one the daily limit turned away.
