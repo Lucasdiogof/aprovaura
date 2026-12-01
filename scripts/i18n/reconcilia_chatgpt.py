@@ -22,8 +22,9 @@ for i in range(0, len(ids), 400):
       (select array_agg(locale) from question_translations t where t.question_id=q.id) locs,
       exists(select 1 from servable_questions s where s.id=q.id) srv from questions q where q.id in ({lst})""")
     for r in rows: cur[r["id"]] = r
+from _norm import norm
 _mil = lambda s: re.sub(r"\b([1-9]\d{0,2})[.,\s ](\d{3})\b", r"\1\2", s)
-n = lambda s: sorted(x.replace(",",".") for x in re.findall(r"\d+(?:[.,]\d+)?", _mil(s)))
+n = norm
 ok, rej = [], []
 for f, d in batches.items():
     for q in d["questions"]:
@@ -45,7 +46,7 @@ for f, d in batches.items():
                 if t["prompt"].strip() == c["prompt"].strip() and len(c["prompt"])>40: why.append(loc+":igual_pt")
         rec = {"id": q["question_id"], "lote": os.path.basename(f), "status": q.get("review_status") or d.get("status"), "translations": q["translations"]}
         (rej if why else ok).append({**rec, "why": why} if why else rec)
-out = "tool/content/translations/chatgpt_import"
+out = "tool/content/translations/chatgpt_import/recheck"; os.makedirs(out, exist_ok=True)
 json.dump(ok, open(out+"/aprovadas.json","w",encoding="utf-8"), ensure_ascii=False)
 json.dump(rej, open(out+"/rejeitadas.json","w",encoding="utf-8"), ensure_ascii=False, indent=0)
 from collections import Counter

@@ -1,6 +1,8 @@
 """Valida traducoes de um lote. Uso: validar_lote.py NOME  (le NOME.src.json, NOME.en.json, NOME.es.json)
 Formato .en/.es.json: {id: {"prompt":..., "options":[...], "explanation": opcional}} ou {id:{"nao_traduzir":"motivo"}}"""
 import sys, json, re, os
+sys.path.insert(0, os.path.dirname(__file__))
+from _norm import norm
 base = os.path.join("docs","content","i18n_lotes",sys.argv[1])
 src = json.load(open(base+".src.json",encoding="utf-8"))
 _mil = lambda s: re.sub(r"\b([1-9]\d{0,2})[.,\s ](\d{3})\b", r"\1\2", s)  # 5 040 = 5.040 = 5,040
@@ -17,7 +19,7 @@ for loc in ("en","es"):
         if not t["prompt"].strip() or any(not o.strip() for o in t["options"]): errs.append("vazio")
         pt_all = r["prompt"]+" "+" ".join(r["options"]); tr_all = t["prompt"]+" "+" ".join(t["options"])
         # numeros: comparar ignorando separador decimal
-        n = lambda s: sorted(x.replace(",",".") for x in nums(s))
+        n = norm
         if n(pt_all)!=n(tr_all): errs.append("numeros")
         for o,p in zip(t["options"],r["options"]):
             if not 0.3 < (len(o)+1)/(len(p)+1) < 3.5: errs.append("tamanho_opcao"); break
