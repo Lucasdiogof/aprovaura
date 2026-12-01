@@ -23,6 +23,9 @@ export async function caller(req: Request, opts: { allowPending?: boolean } = {}
   if (!opts.allowPending) {
     const { data: pending, error: pe } = await admin().rpc('social_signup_pending', { p_user: data.user.id });
     if (pe || pending === true) return null;
+    // Menor sem autorização do responsável (ou idade exigida e não informada) não compra nem restaura compra.
+    const { data: blocked, error: be } = await admin().rpc('_age_blocked', { p_user: data.user.id });
+    if (be || blocked) return null;
   }
   return { client: c, user: data.user };
 }

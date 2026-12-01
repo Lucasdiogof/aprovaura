@@ -33,7 +33,7 @@ Portal único: `https://aprovaura.lucksrei.com/partners` (admin e professor usam
 1. `/admin` gerava GoException (rota inexistente) — redireciona para `/partners`.
 2. Convite de professor: com `email_verification_required=true` (produção) o professor nunca passava do login (prova de e-mail ausente). Latente em produção. Migration `20261231000300_invite_email_proof` (+ rollback + teste).
 3. Professor que digitava URL administrativa via shell sem dados; agora vai para o portal do professor.
-4. Não havia como o aluno autorizar o acompanhamento nem consentimento de responsável: `20261231000200_guardian_consent` (token sha256, 7 dias, 1 pendente por aluno, limite 5/24h, revogável pelo mesmo link, auditado), Edge `guardian-consent-request`, página `/responsavel`, cartão "Acompanhamento pelo professor" em Minha conta.
+4. Não havia como o aluno autorizar o acompanhamento nem consentimento de responsável: `20261231000200_guardian_consent` (token sha256, 7 dias, 1 pendente por aluno, limite 5/24h, revogável pelo mesmo link, auditado), Edge `guardian-consent-request` (SUBSTITUÍDA na 1.3.1 por `guardian-authorization`; a migration 20261231000200 já está aplicada em produção e foi migrada por 20270101000200), página `/responsavel` (hoje única: `GuardianPortalPage`), cartão "Acompanhamento pelo professor" em Minha conta.
 5. `payouts` aceitava DELETE/TRUNCATE: `20261231000100_payouts_hardening` (só INSERT como `paid`; UPDATE só `paid -> reversed` com motivo, demais colunas imutáveis; DELETE/TRUNCATE bloqueados; TRUNCATE também no `commission_ledger`). Reversão legítima segue funcionando (F11) e foi testada sob concorrência.
 6. Lacuna de UI: conciliação de imposto pendente só pelo RPC — botão "Informar imposto" (F16).
 

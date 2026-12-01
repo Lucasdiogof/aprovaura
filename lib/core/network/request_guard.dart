@@ -23,6 +23,10 @@ void Function()? onPremiumRequired;
 /// retoma a confirmação.
 void Function()? onEmailUnverified;
 
+/// Chamado quando o servidor barra por idade (PT403 age_required / guardian_required): o AccessCubit
+/// refresca a situação de idade e o gate leva à tela certa.
+void Function()? onAgeBlocked;
+
 /// Maps anything a Supabase call can throw to the [Failure] that tells the
 /// person what actually happened.
 Failure failureFromError(Object error) {
@@ -30,6 +34,9 @@ Failure failureFromError(Object error) {
   if (isConnectionFailure(failure)) onRequestFailure?.call(failure);
   if (failure is PremiumRequiredFailure) onPremiumRequired?.call();
   if (failure is EmailUnverifiedFailure) onEmailUnverified?.call();
+  if (failure is AgeRequiredFailure || failure is GuardianRequiredFailure) {
+    onAgeBlocked?.call();
+  }
   return failure;
 }
 
@@ -38,7 +45,11 @@ Failure _classify(Object error) {
   if (error is PostgrestException) {
     return switch (error.code) {
       'PT402' => PremiumRequiredFailure(),
-      'PT403' => EmailUnverifiedFailure(),
+      'PT403' => switch (error.message) {
+        'age_required' => AgeRequiredFailure(),
+        'guardian_required' => GuardianRequiredFailure(),
+        _ => EmailUnverifiedFailure(),
+      },
       _ => ServerFailure(),
     };
   }

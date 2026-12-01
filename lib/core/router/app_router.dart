@@ -8,6 +8,11 @@ import 'package:go_router/go_router.dart';
 import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/core/router/app_route_observer.dart';
 import 'package:aura/features/access/domain/entities/access_status.dart';
+import 'package:aura/features/age/domain/age_repository.dart';
+import 'package:aura/features/age/presentation/age_cubit.dart';
+import 'package:aura/features/age/presentation/pages/age_page.dart';
+import 'package:aura/features/age/presentation/pages/guardian_portal_page.dart';
+import 'package:aura/features/age/presentation/pages/guardian_request_page.dart';
 import 'package:aura/features/access/presentation/cubit/access_cubit.dart';
 import 'package:aura/features/paywall/presentation/pages/access_gate_pages.dart';
 import 'package:aura/features/legal/presentation/pages/legal_acceptance_page.dart';
@@ -25,7 +30,6 @@ import 'package:aura/features/home/presentation/pages/home_shell_page.dart';
 import 'package:aura/features/intro/data/intro_store.dart';
 import 'package:aura/features/intro/presentation/pages/intro_page.dart';
 import 'package:aura/features/onboarding/presentation/pages/onboarding_page.dart';
-import 'package:aura/features/partners/presentation/pages/guardian_consent_page.dart';
 import 'package:aura/features/portal/presentation/pages/admin_pages.dart';
 import 'package:aura/features/portal/presentation/pages/dashboard_page.dart';
 import 'package:aura/features/portal/presentation/pages/essay_ai_page.dart';
@@ -51,7 +55,12 @@ const _sessionOnlyRoutes = {
   '/conectar',
   '/atualizar',
   '/completar-cadastro',
+  '/idade',
+  '/autorizacao-responsavel',
 };
+
+/// Página pública do responsável (token no link do e-mail).
+const kGuardianPath = '/responsavel';
 
 final rootNavigatorKey = GlobalKey<NavigatorState>();
 
@@ -68,7 +77,9 @@ class _AccessGateRefresh extends ChangeNotifier {
       if (g == AccessGate.paywall ||
           g == AccessGate.connectionRequired ||
           g == AccessGate.updateRequired ||
-          g == AccessGate.signupRequired) {
+          g == AccessGate.signupRequired ||
+          g == AccessGate.ageRequired ||
+          g == AccessGate.guardianRequired) {
         rootNavigatorKey.currentState?.popUntil(
           (r) => r.settings is Page<dynamic>,
         );
@@ -105,7 +116,8 @@ String? gateRedirect({
   String? fullLocation,
   String? to,
 }) {
-  if (isPortalPath(location)) return null;
+  // Página pública do responsável: sem sessão, fora de qualquer gate.
+  if (location == kGuardianPath || isPortalPath(location)) return null;
   switch (gate) {
     case AccessGate.resolving:
       if (location == '/verificando') return null;
@@ -120,7 +132,9 @@ String? gateRedirect({
       return location == '/conectar' ||
               location == '/atualizar' ||
               location == '/aceite-legal' ||
-              location == '/completar-cadastro'
+              location == '/completar-cadastro' ||
+              location == '/idade' ||
+              location == '/autorizacao-responsavel'
           ? '/home'
           : null;
     case AccessGate.paywall:
@@ -143,6 +157,16 @@ String? gateRedirect({
       return location == '/aceite-legal' || location == '/privacidade'
           ? null
           : '/aceite-legal';
+    case AccessGate.ageRequired:
+      // Só a tela de idade e a política (leitura); o rodapé da própria tela tem "sair".
+      return location == '/idade' || location == '/privacidade'
+          ? null
+          : '/idade';
+    case AccessGate.guardianRequired:
+      return location == '/autorizacao-responsavel' ||
+              location == '/privacidade'
+          ? null
+          : '/autorizacao-responsavel';
   }
 }
 
@@ -158,7 +182,7 @@ String? authRedirect({
   String? fullLocation,
 }) {
   // Botão do e-mail de convite: a própria tela troca a sessão e decide o destino.
-  if (location == '/convite' || location == '/responsavel') return null;
+  if (location == '/convite' || location == kGuardianPath) return null;
   if (!hasSession && isPortalPath(location)) {
     return '/login?next=${Uri.encodeComponent(fullLocation ?? location)}';
   }
@@ -194,7 +218,7 @@ String _initialLocation() {
   if (!kIsWeb) return '/login';
   final u = Uri.base;
   if (u.fragment.startsWith('/')) return u.fragment;
-  if (isPortalPath(u.path) || u.path == '/convite' || u.path == '/responsavel')
+  if (isPortalPath(u.path) || u.path == '/convite' || u.path == kGuardianPath)
     return '${u.path}${u.hasQuery ? '?${u.query}' : ''}';
   return '/login';
 }
@@ -255,11 +279,6 @@ final GoRouter appRouter = GoRouter(
           InvitePage(tokenHash: state.uri.queryParameters['th']),
     ),
     GoRoute(
-      path: '/responsavel',
-      builder: (context, state) =>
-          GuardianConsentPage(token: state.uri.queryParameters['t']),
-    ),
-    GoRoute(
       path: '/cadastro',
       builder: (context, state) => BlocProvider(
         create: (_) => sl<AuthCubit>(),
@@ -292,6 +311,34 @@ final GoRouter appRouter = GoRouter(
     GoRoute(
       path: '/completar-cadastro',
       builder: (_, _) => const SocialSignupPage(),
+    ),
+    GoRoute(
+      path: '/idade',
+      builder: (_, _) => BlocProvider(
+        create: (_) => sl<AgeCubit>(),
+        child: AgePage(
+          onSignOut: () => unawaited(sl<AuthRepository>().signOut()),
+        ),
+      ),
+    ),
+    GoRoute(
+      path: '/autorizacao-responsavel',
+      builder: (_, _) => BlocProvider(
+        create: (_) => sl<AgeCubit>(),
+        child: GuardianRequestPage(
+          ownEmail: sl<AuthRepository>().currentUser?.email,
+          onSignOut: () => unawaited(sl<AuthRepository>().signOut()),
+        ),
+      ),
+    ),
+    // Pública: o responsável abre o link do e-mail sem conta (token em ?t= ou #t=).
+    GoRoute(
+      path: kGuardianPath,
+      builder: (_, state) => GuardianPortalPage(
+        token: guardianTokenFrom(state.uri, Uri.base.fragment),
+        language: guardianLanguage(state.uri),
+        api: sl<GuardianPortalApi>(),
+      ),
     ),
     GoRoute(
       path: '/aceite-legal',

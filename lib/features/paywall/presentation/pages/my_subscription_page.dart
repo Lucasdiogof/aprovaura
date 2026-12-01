@@ -299,6 +299,7 @@ class _ViewState extends State<_View> {
                     if (st.enforced &&
                         st.allowed &&
                         st.trialOnly &&
+                        access.age?.minor != true &&
                         st.accessUntil != null) ...[
                       const SizedBox(height: AppSpacing.md),
                       TrialSummaryCard(status: st),

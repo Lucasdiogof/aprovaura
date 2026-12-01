@@ -2,13 +2,16 @@ import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_colors.dart';
+import 'package:aura/features/access/presentation/cubit/access_cubit.dart';
+import 'package:aura/features/age/presentation/pages/guardian_request_page.dart';
+import 'package:aura/features/auth/domain/repositories/auth_repository.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 /// "Acompanhamento pelo professor" em Minha conta (só para quem tem professor vinculado). Todas as idades:
-/// adulto autoriza por si; menor pede a autorização do RESPONSÁVEL, que chega por e-mail com link (Edge Function
-/// guardian-consent-request + página pública /responsavel). A regra é do banco; aqui só a interface.
+/// adulto autoriza por si; menor pede a autorização do RESPONSÁVEL pelo cadastro assistido (Edge Function
+/// guardian-authorization + página pública única /responsavel). A regra é do banco; aqui só a interface.
 class StudySharingSection extends StatefulWidget {
   const StudySharingSection({super.key});
 
@@ -58,99 +61,47 @@ class _StudySharingSectionState extends State<StudySharingSection> {
     pick('Não foi possível alterar.', 'Could not change it.', 'No se pudo cambiar.'),
   );
 
-  Future<void> _authorize(String Function(String, String, String) pick, String lang) async {
-    final emailCtl = TextEditingController();
-    var band = 'adult';
+  /// Menor (exige o responsável pelo cadastro assistido): o pedido é o MESMO da conta (e-mail do responsável,
+  /// página única /responsavel). Adulto: autoriza por si, sem ocupar o responsável.
+  Future<void> _authorize(String Function(String, String, String) pick) async {
+    final age = sl.isRegistered<AccessCubit>() ? sl<AccessCubit>().state.age : null;
+    if (age?.needsShare == true) {
+      await showGuardianRequestSheet(context, ownEmail: sl<AuthRepository>().currentUser?.email);
+      if (sl.isRegistered<AccessCubit>()) await sl<AccessCubit>().refreshAge();
+      await _load();
+      return;
+    }
     final go = await showDialog<bool>(
       context: context,
-      builder: (ctx) => StatefulBuilder(
-        builder: (ctx, setD) => AlertDialog(
-          title: Text(pick('Autorizar acompanhamento', 'Authorize monitoring', 'Autorizar acompañamiento')),
-          content: SingleChildScrollView(
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(pick(
-                  'Seu professor poderá ver seu nome e suas estatísticas de estudo. Você pode desligar quando quiser.',
-                  'Your teacher will be able to see your name and study statistics. You can turn it off any time.',
-                  'Tu profesor podrá ver tu nombre y tus estadísticas de estudio. Puedes desactivarlo cuando quieras.',
-                )),
-                const SizedBox(height: 12),
-                Text(pick('Sua idade', 'Your age', 'Tu edad'), style: const TextStyle(fontWeight: FontWeight.w700)),
-                for (final o in const ['adult', '16_17', '13_15', 'under_13'])
-                  ListTile(
-                    key: Key('band-$o'),
-                    dense: true,
-                    contentPadding: EdgeInsets.zero,
-                    leading: Icon(band == o ? Icons.radio_button_checked : Icons.radio_button_off),
-                    title: Text(switch (o) {
-                      'adult' => pick('18 anos ou mais', '18 or older', '18 años o más'),
-                      '16_17' => pick('16 a 17 anos', '16 to 17', '16 a 17 años'),
-                      '13_15' => pick('13 a 15 anos', '13 to 15', '13 a 15 años'),
-                      _ => pick('Menos de 13 anos', 'Under 13', 'Menos de 13 años'),
-                    }),
-                    onTap: () => setD(() => band = o),
-                  ),
-                if (band != 'adult') ...[
-                  const SizedBox(height: 8),
-                  Text(pick(
-                    'Para menores, o responsável precisa autorizar. Enviaremos um link para o e-mail dele(a).',
-                    'For minors, a guardian must authorize. We will send a link to their e-mail.',
-                    'Para menores, el responsable debe autorizar. Enviaremos un enlace a su correo.',
-                  )),
-                  TextField(
-                    key: const Key('guardian-email'),
-                    controller: emailCtl,
-                    keyboardType: TextInputType.emailAddress,
-                    decoration: InputDecoration(labelText: pick('E-mail do responsável', 'Guardian e-mail', 'Correo del responsable')),
-                  ),
-                ],
-              ],
-            ),
+      builder: (ctx) => AlertDialog(
+        title: Text(pick('Autorizar acompanhamento', 'Authorize monitoring', 'Autorizar acompañamiento')),
+        content: Text(pick(
+          'Seu professor poderá ver seu nome e suas estatísticas de estudo. Você pode desligar quando quiser.',
+          'Your teacher will be able to see your name and study statistics. You can turn it off any time.',
+          'Tu profesor podrá ver tu nombre y tus estadísticas de estudio. Puedes desactivarlo cuando quieras.',
+        )),
+        actions: [
+          TextButton(onPressed: () => Navigator.of(ctx).pop(), child: Text(MaterialLocalizations.of(ctx).cancelButtonLabel)),
+          FilledButton(
+            key: const Key('sharing-confirm'),
+            onPressed: () => Navigator.of(ctx).pop(true),
+            child: Text(pick('Autorizar', 'Authorize', 'Autorizar')),
           ),
-          actions: [
-            TextButton(onPressed: () => Navigator.of(ctx).pop(), child: Text(MaterialLocalizations.of(ctx).cancelButtonLabel)),
-            FilledButton(
-              key: const Key('sharing-confirm'),
-              onPressed: () => Navigator.of(ctx).pop(true),
-              child: Text(band == 'adult' ? pick('Autorizar', 'Authorize', 'Autorizar') : pick('Enviar pedido', 'Send request', 'Enviar solicitud')),
-            ),
-          ],
-        ),
+        ],
       ),
     );
     if (go != true || !mounted) return;
-    if (band == 'adult') {
-      await _run(
-        () async {
-          await _db.rpc<dynamic>('set_my_age_band', params: {'p_band': 'adult'});
-          await _db.rpc<dynamic>('authorize_adult_sharing', params: {'p_version': 'app-v1'});
-        },
-        pick('Acompanhamento autorizado.', 'Monitoring authorized.', 'Acompañamiento autorizado.'),
-        pick(
-          'Não foi possível autorizar. Se você já se declarou menor, fale com o suporte.',
-          'Could not authorize. If you already declared yourself a minor, contact support.',
-          'No se pudo autorizar. Si ya te declaraste menor, contacta a soporte.',
-        ),
-      );
-    } else {
-      await _run(
-        () async {
-          final r = await _db.functions.invoke(
-            'guardian-consent-request',
-            body: {'age_band': band, 'guardian_email': emailCtl.text.trim(), 'lang': lang},
-          );
-          if (r.status != 200) throw StateError('request');
-        },
-        pick('Pedido enviado ao responsável.', 'Request sent to your guardian.', 'Solicitud enviada al responsable.'),
-        pick(
-          'Não foi possível enviar. Confira o e-mail (diferente do seu) e tente de novo.',
-          'Could not send. Check the e-mail (different from yours) and try again.',
-          'No se pudo enviar. Revisa el correo (distinto del tuyo) e inténtalo de nuevo.',
-        ),
-      );
-    }
+    await _run(
+      () async {
+        await _db.rpc<dynamic>('authorize_adult_sharing', params: {'p_version': 'app-v1'});
+      },
+      pick('Acompanhamento autorizado.', 'Monitoring authorized.', 'Acompañamiento autorizado.'),
+      pick(
+        'Não foi possível autorizar. Se você é menor de 18 anos, peça ao seu responsável.',
+        'Could not authorize. If you are under 18, ask your guardian.',
+        'No se pudo autorizar. Si eres menor de 18 años, pide a tu responsable.',
+      ),
+    );
   }
 
   @override
@@ -160,11 +111,6 @@ class _StudySharingSectionState extends State<StudySharingSection> {
       AppLanguage.portuguese => pt,
       AppLanguage.english => en,
       AppLanguage.spanish => es,
-    };
-    final lang = switch (language) {
-      AppLanguage.portuguese => 'pt',
-      AppLanguage.english => 'en',
-      AppLanguage.spanish => 'es',
     };
     final s = _s;
     if (s == null || s['has_partner'] != true) return const SizedBox.shrink();
@@ -185,11 +131,11 @@ class _StudySharingSectionState extends State<StudySharingSection> {
     } else if (pending != null) {
       subtitle = pick('Aguardando o responsável (${pending['email_masked']}).', 'Waiting for your guardian (${pending['email_masked']}).', 'Esperando al responsable (${pending['email_masked']}).');
       actionLabel = pick('Reenviar', 'Resend', 'Reenviar');
-      action = () => _authorize(pick, lang);
+      action = () => _authorize(pick);
     } else {
       subtitle = pick('Desligado. O professor vê só o status de assinatura.', 'Off. The teacher only sees subscription status.', 'Desactivado. El profesor solo ve el estado de suscripción.');
       actionLabel = pick('Autorizar', 'Authorize', 'Autorizar');
-      action = () => _authorize(pick, lang);
+      action = () => _authorize(pick);
     }
     return Padding(
       padding: const EdgeInsets.only(bottom: 16),

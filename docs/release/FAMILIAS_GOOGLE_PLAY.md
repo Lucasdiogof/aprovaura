@@ -54,12 +54,12 @@ Plugins reais do `pubspec.lock`: google_sign_in 7.2.0 (android 7.2.19), sign_in_
 | url_launcher, share_plus | Abre navegador/folha de compartilhamento do SO; sem dados de criança enviados pelo app | ok | Nenhuma (garantir que o compartilhamento não inclua dados pessoais) |
 | Mercado Pago (Web, `mp-checkout`/`mp-webhook`) | Fora do escopo do Play (não está no APK Android; sem pagamento externo no app Android). Termos do Mercado Pago exigem pagador capaz `[NÃO CONFIRMADO]` | Cobrança do titular adulto | Web: exigir declaração "sou o responsável/maior de 18" antes do checkout. Esforço P |
 | Provedores de IA (Groq, Cloudflare Workers AI; Gemini desligado) | F1: API/SDK tem de ser aprovada p/ crianças; F5: texto da redação é compartilhado; F7: denúncia | Habilitados no banco desde 01/12; termos de uso por idade `[NÃO CONFIRMADO]` (nos docs: Gemini exige 18+) | Desativar IA para menor de 13/idade desconhecida; para 13-17 só com autorização e após ler termos Groq/Cloudflare; botão "denunciar" no resultado. Esforço M |
-| Edge Functions (`guardian-consent-request`, `delete-account`, pagamentos) | Operador; minimização | Token só com hash; função de exclusão existe | Manter; ver §4 |
+| Edge Functions (`guardian-authorization`, `delete-account`, pagamentos) | Operador; minimização | Token só com hash; função de exclusão existe | Manter; ver §4 |
 | Resend (e-mail ao responsável) | Operador; recebe e-mail do responsável (adulto) | ok | Registrar na política |
 | Biometria (USE_BIOMETRIC) | Local; sem coleta | vem de plugin transitivo | Conferir qual plugin; sem ação se for local |
 
 ## 4. Acompanhamento por professores (implicações e lacunas)
-**Fluxo real** (migrations 20261213, 20261229, 20261231000200; `guardian_consent_page.dart`; `study_sharing_section.dart`):
+**Fluxo real** (migrations 20261213, 20261229, 20261231000200, unificada em 20270101000100/200; `guardian_portal_page.dart`; `study_sharing_section.dart`). ATUALIZADO na 1.3.1: fluxo do responsável único (ver `ADEQUACAO_MENORES_1_3_1.md`):
 - Compartilhamento desligado por padrão e revogável. Sem autorização o professor vê só pseudônimo, data do vínculo, assinatura e comissões; com autorização e elegibilidade vê nome, usuário, desempenho (coorte mínima 5 em agregados).
 - Adulto: `set_my_age_band('adult')` + `authorize_adult_sharing` (autodeclaração). Menor: a Edge Function envia link ao **e-mail do responsável** (token 256 bits, só o hash no banco, validade 7 dias, 5 pedidos/24 h, e-mail do responsável diferente do aluno); o responsável abre `/responsavel?t=...`, confirma, recusa ou revoga depois, sem login. Idade desconhecida = bloqueado; quem se declarou menor não volta a adulto.
 

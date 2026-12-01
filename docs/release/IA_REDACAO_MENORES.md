@@ -66,7 +66,7 @@ Regra operacional (backend): a função `essay_ai_allowed_for_user(uid)` decide 
 
 1. **Gate no backend**: migration `20270102000100_essay_ai_minors_gate_and_reports.sql`.
    - `essay_ai_allowed_for_user(p_user uuid) -> boolean`, `service_role` apenas, fail-closed para usuário nulo.
-   - Ponto de integração: `_essay_ai_age_info(p_user) -> (is_minor, guardian_authorized)`. Hoje é um stub que devolve `(null, null)` (idade desconhecida => permitido, para não quebrar usuários atuais). O cadastro assistido (migrations `20270101*`) deve substituir **só essa função** (`create or replace`) lendo data de nascimento e autorização do responsável.
+   - Ponto de integração: `_essay_ai_age_info(p_user) -> (is_minor, guardian_authorized)`. INTEGRADA ao cadastro assistido na 1.3.1: lê `user_birth`, `age_policy` e `guardian_grants`. Menor com data: autorizado se o responsável concedeu o escopo `use` ou se a idade já passou de `use_guardian_below` (16). Sem data mas com faixa declarada: faixa de menor bloqueia; `adult` libera. Sem nenhum dado: idade desconhecida (permitida, conta antiga), exceto se a política de corte (`unknown_blocked_since`) barraria a conta por falta de data (aí bloqueia, fail-closed).
    - `evaluate-essay` consulta o gate logo após autenticar e antes de cota/plano/envio: `403 {reason:"not_allowed"}` quando recusado; erro de consulta => `503` (fail-closed). O app mostra mensagem neutra (nova falha `notAllowed`), a redação continua salva e **nenhuma cota é debitada**.
 2. **Minimização**: o prompt usa lista branca (`tema`, `proposta`, `textos motivadores`, `redação`); cabeçalhos ao provedor são só `Content-Type`, `Authorization` e `x-goog-api-key`; os adaptadores não enviam `user`, `metadata`, `safety_identifier` nem IP. Teste Deno novo (`essay_ai_test.ts`) falha se `user_id`, e-mail, `submission_id` ou IP aparecerem no corpo, na URL ou em cabeçalho extra, mesmo se o RPC devolver colunas extras. Logs: só código do motivo e contagens (inalterado); `essay_ai_usage` guarda só agregados.
 3. **Denúncia in-app**: tabela `essay_correction_reports` (sem acesso direto; 1 por avaliação por `unique(evaluation_id)`; teto de 10/dia por usuário), RPCs `report_essay_correction`, `get_essay_correction_report_status` (dono), `admin_list_essay_correction_reports` e `admin_update_essay_correction_report` (admin, auditada via `audit_event`; a lista traz provedor/modelo/prompt/nota, **sem o texto da redação**). UI: botão "Denunciar esta correção" no resultado, motivos (incorreta/ofensiva/inadequada/outro), texto opcional até 500 caracteres, confirmação de recebimento; pt/en/es. Atender denúncias: ver abaixo.
@@ -78,14 +78,14 @@ Como admin autenticado: `select * from admin_list_essay_correction_reports('open
 
 ## Limitações
 
-- O gate vale tanto quanto o dado de idade: enquanto `_essay_ai_age_info` for stub, **ninguém é tratado como menor**. Por isso a IA **não deve ser ligada** antes da integração com o cadastro assistido.
+- O gate vale tanto quanto o dado de idade: contas antigas que ainda não informaram a data (o app 1.3.1 pede no próximo login) seguem como idade desconhecida (permitida). Ligue a IA só depois de ativar `unknown_blocked_since` e de a maior parte das contas ter informado a data.
 - Gemini não é separado por idade no gate; mantê-lo desligado.
 - Contas legadas sem data de nascimento são tratadas como adultas pelo gate (escolha explícita para não quebrar usuários); alternativa mais conservadora é trocar `return true` por `false` na função quando idade desconhecida, ao custo de bloquear todos até informarem a idade.
 - Verificação de idade "confiável" do ECA Digital não é resolvida aqui.
 
 ## Depende do dono / antes de ligar a IA
 
-1. Integrar `_essay_ai_age_info` ao cadastro assistido (outro trabalho em andamento) e decidir a política para idade desconhecida.
+1. ~~Integrar `_essay_ai_age_info`~~ (feito na 1.3.1). Confirmar a política para idade desconhecida (permitida para conta antiga; trocar por bloqueio é uma linha em `_essay_ai_age_info`) e o limiar 16 para 16–17 sem autorização.
 2. Groq: ativar Zero Data Retention em Data Controls; Cloudflare: confirmar que não há AI Gateway/log na conta.
 3. Validar com assessoria jurídica: base legal e consentimento do responsável para menores (LGPD art. 14), transferência internacional (art. 33; sem cláusula Brasil identificada nos DPAs), aplicabilidade do ECA Digital, texto de privacidade (Apple 5.1.2(i)) e Data Safety do Google Play informando envio da redação a provedores de IA.
 4. Declarar corretamente o público-alvo no Play Console (Families) e responder o questionário de IA/UGC.

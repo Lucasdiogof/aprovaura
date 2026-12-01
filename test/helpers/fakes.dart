@@ -1,5 +1,6 @@
 import 'package:aura/core/error/result.dart';
 import 'package:aura/features/access/domain/entities/access_status.dart';
+import 'package:aura/features/age/domain/age_status.dart';
 import 'package:aura/features/access/domain/repositories/access_repository.dart';
 import 'package:aura/features/access/presentation/cubit/access_cubit.dart';
 import 'package:aura/features/auth/domain/entities/app_user.dart';
@@ -60,6 +61,9 @@ class FakeAccessRepository implements AccessRepository {
 
   @override
   Future<bool?> loadSignupPending() async => false;
+
+  @override
+  Future<AgeStatus?> loadAgeStatus() async => null;
 
   @override
   Future<bool> acceptLegal(List<PendingLegal> docs, String platform) async =>

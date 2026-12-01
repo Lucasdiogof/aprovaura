@@ -23,7 +23,27 @@ insert into email_verifications (user_id, verified_at, method) values ('00000000
 insert into app_admins (user_id) values ('00000000-0000-0000-0000-0000000000a1') on conflict do nothing;
 
 -- ---- gate ----------------------------------------------------------------------------------------------
-select t_ok(essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000b1'), 'stub: idade desconhecida => permitido (conta legada)');
+select t_ok(essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000b1'), 'idade desconhecida (conta legada, política inativa) => permitido');
+-- Integração real com o cadastro assistido (antes de substituir a função por um simulacro mais abaixo).
+select t_ok((select is_minor is null from _essay_ai_age_info('00000000-0000-0000-0000-0000000000b1')), 'sem dado algum: idade desconhecida (null)');
+insert into user_birth (user_id, birth_date) values ('00000000-0000-0000-0000-0000000000b1', (current_date - interval '12 years')::date);
+select t_ok(not essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000b1'), 'data real: 12 anos sem responsável => bloqueado');
+insert into guardian_grants (user_id, scope, granted, text_version) values ('00000000-0000-0000-0000-0000000000b1', 'use', true, 'g1');
+select t_ok(essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000b1'), 'data real: 12 anos com autorização de uso => permitido');
+insert into guardian_grants (user_id, scope, granted, text_version) values ('00000000-0000-0000-0000-0000000000b1', 'use', false, 'g1');
+select t_ok(not essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000b1'), 'responsável revogou o uso => bloqueado');
+update user_birth set birth_date = (current_date - interval '17 years')::date where user_id = '00000000-0000-0000-0000-0000000000b1';
+select t_ok(essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000b1'), '17 anos (acima do limiar de uso) => permitido');
+update user_birth set birth_date = (current_date - interval '30 years')::date where user_id = '00000000-0000-0000-0000-0000000000b1';
+select t_ok(essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000b1'), 'adulto => permitido');
+delete from user_birth where user_id = '00000000-0000-0000-0000-0000000000b1';
+insert into user_age_declarations (user_id, age_band) values ('00000000-0000-0000-0000-0000000000b1', '13_15');
+select t_ok(not essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000b1'), 'sem data, faixa de menor declarada => bloqueado');
+delete from user_age_declarations where user_id = '00000000-0000-0000-0000-0000000000b1';
+update age_policy set unknown_blocked_since = '2020-01-01';
+select t_ok(not essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000b1'), 'idade desconhecida em conta que a política barraria => bloqueado (fail-closed)');
+update age_policy set unknown_blocked_since = null;
+select t_ok(essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000b1'), 'política inativa: volta a idade desconhecida => permitido');
 select t_ok(not essay_ai_allowed_for_user(null), 'usuário nulo => bloqueado (fail-closed)');
 -- Simula a integração do cadastro assistido: menor sem autorização, menor autorizado, adulto.
 create or replace function _essay_ai_age_info(p_user uuid) returns table (is_minor boolean, guardian_authorized boolean)

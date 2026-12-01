@@ -4,16 +4,38 @@
 -- Rollback: supabase/rollbacks/20270102000100_essay_ai_minors_gate_and_reports.down.sql
 
 -- 1. Gate ----------------------------------------------------------------------------------------------
--- PONTO DE INTEGRAÇÃO com o cadastro assistido (migrations 20270101*): quando existirem data de nascimento
--- e autorização do responsável, SUBSTITUIR apenas esta função (create or replace), mantendo a assinatura.
+-- INTEGRADO ao cadastro assistido (20270101*): lê user_birth, age_policy e guardian_grants (mesma assinatura do stub original).
 --   is_minor              null = idade desconhecida; true/false = menor / adulto
 --   guardian_authorized   true = autorização do responsável válida para o uso desta IA
--- Stub atual: idade desconhecida para todos (nenhuma regra de idade existe ainda no banco).
+-- Política (documentada em docs/release/IA_REDACAO_MENORES.md):
+--   * data de nascimento conhecida: menor se < 18; autorizado se o responsável concedeu o escopo 'use' OU a idade já passou de
+--     age_policy.use_guardian_below (limiar em que o app deixa de exigir responsável para o uso);
+--   * sem data, mas com faixa declarada (user_age_declarations): faixa de menor => menor sem autorização; 'adult' => adulto;
+--   * sem nenhum dado: conta ANTIGA (ou política ainda não ativada) => desconhecida (null, tratada como permitida pelo gate);
+--     conta que a política de idade barraria por falta de data (age_policy.unknown_blocked_since) => menor sem autorização (fail-closed).
 create or replace function _essay_ai_age_info(p_user uuid)
 returns table (is_minor boolean, guardian_authorized boolean)
-language sql stable security definer set search_path = public, pg_temp as $$
-  select null::boolean, null::boolean;
-$$;
+language plpgsql stable security definer set search_path = public, pg_temp as $$
+declare v_birth date; v_band text; v_age integer; v_pol age_policy%rowtype;
+begin
+  select * into v_pol from age_policy;
+  select birth_date into v_birth from user_birth where user_id = p_user;
+  if v_birth is not null then
+    v_age := _age_years(v_birth);
+    return query select v_age < 18, (v_age >= 18 or v_age >= v_pol.use_guardian_below or _guardian_scope_ok(p_user, 'use'));
+    return;
+  end if;
+  select age_band into v_band from user_age_declarations where user_id = p_user;
+  if v_band is not null then
+    return query select v_band <> 'adult', (v_band = 'adult');
+    return;
+  end if;
+  if _age_blocked(p_user) = 'age_required' then
+    return query select true, false;
+    return;
+  end if;
+  return query select null::boolean, null::boolean;
+end $$;
 
 -- true = pode enviar a redação a um provedor externo de IA.
 -- Regra: idade desconhecida (conta legada, ainda sem dado) => true, para não quebrar usuários atuais;
