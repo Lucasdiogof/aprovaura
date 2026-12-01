@@ -1,0 +1,2192 @@
+{
+  "batch_id": "chatgpt-fin-011",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Existing drafts excluded by ID. Source numeric solution and distractors checked. Pending independent linguistic review. No database writes.",
+  "count": 45,
+  "translations_count": 90,
+  "families": {
+    "sac_parcela": 4,
+    "taxa_mensal": 7,
+    "salario_real": 3,
+    "taxa_anual": 7,
+    "desconto_racional": 4,
+    "preco_antes_aumento": 5,
+    "valor_presente": 9,
+    "sac_saldo": 2,
+    "ganho_real": 4
+  },
+  "skipped": [
+    {
+      "id": "2aedbdd5-b036-848d-fc88-9a7d2b52ae3b",
+      "reason": "Error: outside validated templates"
+    },
+    {
+      "id": "4eeb6647-c527-2ef9-c62c-60d32a7ab327",
+      "reason": "Error: outside validated templates"
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "0eb22d89-ff6e-958a-b451-bb2328167424",
+      "source_hash": "da5408936c81ef5d02ca04e286421830",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "sac_parcela",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um financiamento de R$ 36.000 é pago em 12 parcelas mensais pelo Sistema de Amortização Constante (SAC), com juros de 1% ao mês sobre o saldo devedor; a 1ª parcela vence um mês após a contratação. Qual é o valor da 4ª parcela?",
+        "options": [
+          "R$ 3.270,00",
+          "R$ 3.198,56",
+          "R$ 3.360,00",
+          "R$ 3.000,00"
+        ],
+        "explanation": "Resolução: Amortização = 36.000/12 = 3.000,00; saldo antes da parcela 4 = 27.000,00; juros = 270,00; parcela = 3.270,00. O valor correto é R$ 3.270,00. Os demais valores vêm de erros comuns de raciocínio: R$ 3.360,00 resulta de quem calculou os juros sobre o saldo inicial (valor da 1ª parcela); R$ 3.000,00 resulta de quem informou apenas a amortização, sem os juros; R$ 3.198,56 resulta de quem usou a parcela fixa do sistema Price. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A loan of R$ 36,000 is repaid in 12 monthly installments under the Constant Amortization System (SAC), with interest of 1% per month on the outstanding balance; the first installment is due one month after signing. What is the amount of installment 4?",
+          "options": [
+            "R$ 3,270.00",
+            "R$ 3,198.56",
+            "R$ 3,360.00",
+            "R$ 3,000.00"
+          ],
+          "explanation": "Solution: Amortization = 36,000/12 = 3,000.00; balance before installment 4 = 27,000.00; interest = 270.00; installment = 3,270.00. The correct value is R$ 3,270.00. The other values result from common reasoning errors: R$ 3,360.00 comes from someone who calculated interest on the initial balance (first installment amount); R$ 3,000.00 comes from someone who reported only amortization, without interest; R$ 3,198.56 comes from someone who used the fixed installment of the Price system. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un préstamo de R$ 36.000 se paga en 12 cuotas mensuales mediante el Sistema de Amortización Constante (SAC), con intereses del 1% mensual sobre el saldo pendiente; la primera cuota vence un mes después de la contratación. ¿Cuál es el importe de la cuota 4?",
+          "options": [
+            "R$ 3.270,00",
+            "R$ 3.198,56",
+            "R$ 3.360,00",
+            "R$ 3.000,00"
+          ],
+          "explanation": "Resolución: Amortización = 36.000/12 = 3.000,00; saldo antes de la cuota 4 = 27.000,00; intereses = 270,00; cuota = 3.270,00. El valor correcto es R$ 3.270,00. Los demás valores provienen de errores comunes de razonamiento: R$ 3.360,00 resulta de quien calculó los intereses sobre el saldo inicial (importe de la primera cuota); R$ 3.000,00 resulta de quien indicó solo la amortización, sin intereses; R$ 3.198,56 resulta de quien usó la cuota fija del sistema francés (Price). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "14defa80-c5cb-f8fb-9074-b1368bba7951",
+      "source_hash": "a5c3816785698cb8c0ef98017bbbd8c8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "taxa_mensal",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um título rende 15% ao ano, em juros compostos. Dado: (1 + 0,15)^(1/12) = 1,0117. Qual é a taxa mensal equivalente, em %?",
+        "options": [
+          "435,03%",
+          "1,25%",
+          "1,17%",
+          "101,17%"
+        ],
+        "explanation": "Resolução: i mensal = (1 + 0,15)^(1/12) − 1 = 1,0117 − 1 = 0,0117 → 1,17% ao mês. O valor correto é 1,17%. Os demais valores vêm de erros comuns de raciocínio: 1,25% resulta de quem dividiu a taxa anual por 12 (regime simples); 435,03% resulta de quem elevou a 12 em vez de extrair a raiz de índice 12; 101,17% resulta de quem extraiu a raiz de índice 12 mas esqueceu de subtrair 1 (100%). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A bond yields 15% annually under compound interest. Given: (1 + 0.15)^(1/12) = 1.0117. What is the equivalent monthly rate, as a percentage?",
+          "options": [
+            "435.03%",
+            "1.25%",
+            "1.17%",
+            "101.17%"
+          ],
+          "explanation": "Solution: Monthly i = (1 + 0.15)^(1/12) − 1 = 1.0117 − 1 = 0.0117 → 1.17% per month. The correct value is 1.17%. The other values result from common reasoning errors: 1.25% comes from someone who divided the annual rate by 12 (simple interest); 435.03% comes from someone who raised to the 12th power instead of taking the 12th root; 101.17% comes from someone who took the 12th root but forgot to subtract 1 (100%). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un título rinde el 15% anual a interés compuesto. Dado: (1 + 0,15)^(1/12) = 1,0117. ¿Cuál es la tasa mensual equivalente, en porcentaje?",
+          "options": [
+            "435,03%",
+            "1,25%",
+            "1,17%",
+            "101,17%"
+          ],
+          "explanation": "Resolución: i mensual = (1 + 0,15)^(1/12) − 1 = 1,0117 − 1 = 0,0117 → 1,17% al mes. El valor correcto es 1,17%. Los demás valores provienen de errores comunes de razonamiento: 1,25% resulta de quien dividió la tasa anual entre 12 (interés simple); 435,03% resulta de quien elevó a 12 en lugar de extraer la raíz de índice 12; 101,17% resulta de quien extrajo la raíz de índice 12 pero olvidó restar 1 (100%). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "18599270-b7a5-7a82-afdf-10f32e704c4e",
+      "source_hash": "2e43183a4376bc8cdebb3e8b9a7fe77a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "educacao_financeira",
+      "family": "salario_real",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um trabalhador recebe R$ 3.000 por mês, e os preços subiram 20% no período sem reajuste do salário. Qual é o valor do salário em reais de poder de compra do período anterior?",
+        "options": [
+          "R$ 2.500,00",
+          "R$ 2.400,00",
+          "R$ 3.600,00",
+          "R$ 2.980,00"
+        ],
+        "explanation": "Resolução: Salário real = 3.000/1,20 = R$ 2.500,00. O valor correto é R$ 2.500,00. Os demais valores vêm de erros comuns de raciocínio: R$ 2.400,00 resulta de quem descontou a inflação diretamente do salário em vez de dividir pelo fator de preços; R$ 2.980,00 resulta de quem subtraiu o percentual como se fosse valor em reais; R$ 3.600,00 resulta de quem multiplicou pelo fator de inflação em vez de dividir. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A worker earns R$ 3,000 per month, and prices increased by 20% during the period without a salary adjustment. What is the salary worth in reais of the previous period's purchasing power?",
+          "options": [
+            "R$ 2,500.00",
+            "R$ 2,400.00",
+            "R$ 3,600.00",
+            "R$ 2,980.00"
+          ],
+          "explanation": "Solution: Real salary = 3,000/1.20 = R$ 2,500.00. The correct value is R$ 2,500.00. The other values result from common reasoning errors: R$ 2,400.00 comes from someone who deducted inflation directly from salary instead of dividing by the price factor; R$ 2,980.00 comes from someone who subtracted the percentage as if it were an amount in reais; R$ 3,600.00 comes from someone who multiplied by the inflation factor instead of dividing. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un trabajador recibe R$ 3.000 al mes y los precios subieron un 20% durante el período sin un reajuste salarial. ¿Cuál es el valor del salario en reales con el poder adquisitivo del período anterior?",
+          "options": [
+            "R$ 2.500,00",
+            "R$ 2.400,00",
+            "R$ 3.600,00",
+            "R$ 2.980,00"
+          ],
+          "explanation": "Resolución: Salario real = 3.000/1,20 = R$ 2.500,00. El valor correcto es R$ 2.500,00. Los demás valores provienen de errores comunes de razonamiento: R$ 2.400,00 resulta de quien descontó la inflación directamente del salario en lugar de dividir entre el factor de precios; R$ 2.980,00 resulta de quien restó el porcentaje como si fuera un importe en reales; R$ 3.600,00 resulta de quien multiplicó por el factor de inflación en lugar de dividir. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "19278bc6-17d3-cfbd-ed6c-2d1a6f6965ec",
+      "source_hash": "e6db0e789d525410dfcb06ed5b84a2ad",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "taxa_anual",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma aplicação rende 5,0% ao mês, em juros compostos. Dado: (1 + 0,050)¹² = 1,7959. Qual é a taxa anual equivalente, em %?",
+        "options": [
+          "179,59%",
+          "34,01%",
+          "60,00%",
+          "79,59%"
+        ],
+        "explanation": "Resolução: i anual = (1 + 0,050)¹² − 1 = 1,7959 − 1 = 0,7959 → 79,59% ao ano. O valor correto é 79,59%. Os demais valores vêm de erros comuns de raciocínio: 60,00% resulta de quem multiplicou a taxa mensal por 12 (regime simples); 179,59% resulta de quem informou o fator de capitalização em percentual, sem subtrair 100%; 34,01% resulta de quem capitalizou por 6 períodos em vez de 12. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An investment yields 5.0% per month under compound interest. Given: (1 + 0.050)¹² = 1.7959. What is the equivalent annual rate, as a percentage?",
+          "options": [
+            "179.59%",
+            "34.01%",
+            "60.00%",
+            "79.59%"
+          ],
+          "explanation": "Solution: Annual i = (1 + 0.050)¹² − 1 = 1.7959 − 1 = 0.7959 → 79.59% per year. The correct value is 79.59%. The other values result from common reasoning errors: 60.00% comes from someone who multiplied the monthly rate by 12 (simple interest); 179.59% comes from someone who reported the compounding factor as a percentage without subtracting 100%; 34.01% comes from someone who compounded for 6 periods instead of 12. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una inversión rinde el 5,0% mensual a interés compuesto. Dado: (1 + 0,050)¹² = 1,7959. ¿Cuál es la tasa anual equivalente, en porcentaje?",
+          "options": [
+            "179,59%",
+            "34,01%",
+            "60,00%",
+            "79,59%"
+          ],
+          "explanation": "Resolución: i anual = (1 + 0,050)¹² − 1 = 1,7959 − 1 = 0,7959 → 79,59% al año. El valor correcto es 79,59%. Los demás valores provienen de errores comunes de razonamiento: 60,00% resulta de quien multiplicó la tasa mensual por 12 (interés simple); 179,59% resulta de quien indicó el factor de capitalización como porcentaje sin restar el 100%; 34,01% resulta de quien capitalizó durante 6 períodos en lugar de 12. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "1e78abe0-bd4e-b71f-0aa6-001604319d45",
+      "source_hash": "2e257a40d53709e4082725e546994336",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "educacao_financeira",
+      "family": "salario_real",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um trabalhador recebe R$ 2.400 por mês, e os preços subiram 10% no período sem reajuste do salário. Qual é o valor do salário em reais de poder de compra do período anterior?",
+        "options": [
+          "R$ 2.181,82",
+          "R$ 2.390,00",
+          "R$ 2.160,00",
+          "R$ 2.640,00"
+        ],
+        "explanation": "Resolução: Salário real = 2.400/1,10 = R$ 2.181,82. O valor correto é R$ 2.181,82. Os demais valores vêm de erros comuns de raciocínio: R$ 2.160,00 resulta de quem descontou a inflação diretamente do salário em vez de dividir pelo fator de preços; R$ 2.390,00 resulta de quem subtraiu o percentual como se fosse valor em reais; R$ 2.640,00 resulta de quem multiplicou pelo fator de inflação em vez de dividir. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A worker earns R$ 2,400 per month, and prices increased by 10% during the period without a salary adjustment. What is the salary worth in reais of the previous period's purchasing power?",
+          "options": [
+            "R$ 2,181.82",
+            "R$ 2,390.00",
+            "R$ 2,160.00",
+            "R$ 2,640.00"
+          ],
+          "explanation": "Solution: Real salary = 2,400/1.10 = R$ 2,181.82. The correct value is R$ 2,181.82. The other values result from common reasoning errors: R$ 2,160.00 comes from someone who deducted inflation directly from salary instead of dividing by the price factor; R$ 2,390.00 comes from someone who subtracted the percentage as if it were an amount in reais; R$ 2,640.00 comes from someone who multiplied by the inflation factor instead of dividing. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un trabajador recibe R$ 2.400 al mes y los precios subieron un 10% durante el período sin un reajuste salarial. ¿Cuál es el valor del salario en reales con el poder adquisitivo del período anterior?",
+          "options": [
+            "R$ 2.181,82",
+            "R$ 2.390,00",
+            "R$ 2.160,00",
+            "R$ 2.640,00"
+          ],
+          "explanation": "Resolución: Salario real = 2.400/1,10 = R$ 2.181,82. El valor correcto es R$ 2.181,82. Los demás valores provienen de errores comunes de razonamiento: R$ 2.160,00 resulta de quien descontó la inflación directamente del salario en lugar de dividir entre el factor de precios; R$ 2.390,00 resulta de quien restó el porcentaje como si fuera un importe en reales; R$ 2.640,00 resulta de quien multiplicó por el factor de inflación en lugar de dividir. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "1efe4349-2694-0449-fbff-21d7ca7fc261",
+      "source_hash": "6c24221871dbb81e1409156d7151d07e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "desconto_racional",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um título de R$ 10.000 vence em 6 meses. Com desconto racional (por dentro) simples à taxa de 5% ao mês, qual é o valor atual do título?",
+        "options": [
+          "R$ 13.000,00",
+          "R$ 7.692,31",
+          "R$ 7.462,15",
+          "R$ 7.000,00"
+        ],
+        "explanation": "Resolução: Vr = N/(1 + i·n) = 10.000/(1 + 0,05·6) = 7.692,31. O valor correto é R$ 7.692,31. Os demais valores vêm de erros comuns de raciocínio: R$ 7.000,00 resulta de quem aplicou o desconto comercial (por fora) em vez do racional; R$ 7.462,15 resulta de quem aplicou o desconto composto em vez do simples; R$ 13.000,00 resulta de quem capitalizou o valor em vez de descontá-lo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A security with face value R$ 10,000 matures in 6 months. With simple rational discount (discount on present value) at 5% per month, what is its present value?",
+          "options": [
+            "R$ 13,000.00",
+            "R$ 7,692.31",
+            "R$ 7,462.15",
+            "R$ 7,000.00"
+          ],
+          "explanation": "Solution: Vr = N/(1 + i·n) = 10,000/(1 + 0.05·6) = 7,692.31. The correct value is R$ 7,692.31. The other values result from common reasoning errors: R$ 7,000.00 comes from someone who applied commercial discount (on face value) instead of rational discount; R$ 7,462.15 comes from someone who applied compound discount instead of simple discount; R$ 13,000.00 comes from someone who capitalized the amount instead of discounting it. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un título de R$ 10.000 vence en 6 meses. Con descuento racional simple (por dentro) a una tasa del 5% mensual, ¿cuál es el valor actual del título?",
+          "options": [
+            "R$ 13.000,00",
+            "R$ 7.692,31",
+            "R$ 7.462,15",
+            "R$ 7.000,00"
+          ],
+          "explanation": "Resolución: Vr = N/(1 + i·n) = 10.000/(1 + 0,05·6) = 7.692,31. El valor correcto es R$ 7.692,31. Los demás valores provienen de errores comunes de razonamiento: R$ 7.000,00 resulta de quien aplicó el descuento comercial (por fuera) en lugar del racional; R$ 7.462,15 resulta de quien aplicó el descuento compuesto en lugar del simple; R$ 13.000,00 resulta de quien capitalizó el importe en lugar de descontarlo. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "29d487cc-433d-1162-b199-da4503a5f84a",
+      "source_hash": "bc02880d9d81b4537791d95a005acd8d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "taxa_mensal",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um título rende 26% ao ano, em juros compostos. Dado: (1 + 0,26)^(1/12) = 1,0194. Qual é a taxa mensal equivalente, em %?",
+        "options": [
+          "1,94%",
+          "1.501,20%",
+          "101,94%",
+          "2,17%"
+        ],
+        "explanation": "Resolução: i mensal = (1 + 0,26)^(1/12) − 1 = 1,0194 − 1 = 0,0194 → 1,94% ao mês. O valor correto é 1,94%. Os demais valores vêm de erros comuns de raciocínio: 2,17% resulta de quem dividiu a taxa anual por 12 (regime simples); 1.501,20% resulta de quem elevou a 12 em vez de extrair a raiz de índice 12; 101,94% resulta de quem extraiu a raiz de índice 12 mas esqueceu de subtrair 1 (100%). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A bond yields 26% annually under compound interest. Given: (1 + 0.26)^(1/12) = 1.0194. What is the equivalent monthly rate, as a percentage?",
+          "options": [
+            "1.94%",
+            "1,501.20%",
+            "101.94%",
+            "2.17%"
+          ],
+          "explanation": "Solution: Monthly i = (1 + 0.26)^(1/12) − 1 = 1.0194 − 1 = 0.0194 → 1.94% per month. The correct value is 1.94%. The other values result from common reasoning errors: 2.17% comes from someone who divided the annual rate by 12 (simple interest); 1,501.20% comes from someone who raised to the 12th power instead of taking the 12th root; 101.94% comes from someone who took the 12th root but forgot to subtract 1 (100%). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un título rinde el 26% anual a interés compuesto. Dado: (1 + 0,26)^(1/12) = 1,0194. ¿Cuál es la tasa mensual equivalente, en porcentaje?",
+          "options": [
+            "1,94%",
+            "1.501,20%",
+            "101,94%",
+            "2,17%"
+          ],
+          "explanation": "Resolución: i mensual = (1 + 0,26)^(1/12) − 1 = 1,0194 − 1 = 0,0194 → 1,94% al mes. El valor correcto es 1,94%. Los demás valores provienen de errores comunes de razonamiento: 2,17% resulta de quien dividió la tasa anual entre 12 (interés simple); 1.501,20% resulta de quien elevó a 12 en lugar de extraer la raíz de índice 12; 101,94% resulta de quien extrajo la raíz de índice 12 pero olvidó restar 1 (100%). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "303ed8a3-1a35-2062-cfbb-759ded1cfecf",
+      "source_hash": "1c3827c3406ea36842d99a2d0b8efe75",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "preco_antes_aumento",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Após um aumento de 20%, o preço de um produto passou a ser R$ 300,00. Qual era o preço antes do aumento?",
+        "options": [
+          "R$ 240,00",
+          "R$ 280,00",
+          "R$ 270,00",
+          "R$ 250,00"
+        ],
+        "explanation": "Resolução: preço inicial = 300,00/1,20 = 250,00. O valor correto é R$ 250,00. Os demais valores vêm de erros comuns de raciocínio: R$ 240,00 resulta de quem descontou 20% do preço final em vez de dividir pelo fator; R$ 280,00 resulta de quem subtraiu o percentual como se fosse valor em reais; R$ 270,00 resulta de quem somou o percentual ao preço original calculado. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "After a 20% increase, a product's price became R$ 300.00. What was the price before the increase?",
+          "options": [
+            "R$ 240.00",
+            "R$ 280.00",
+            "R$ 270.00",
+            "R$ 250.00"
+          ],
+          "explanation": "Solution: initial price = 300.00/1.20 = 250.00. The correct value is R$ 250.00. The other values result from common reasoning errors: R$ 240.00 comes from someone who deducted 20% from the final price instead of dividing by the factor; R$ 280.00 comes from someone who subtracted the percentage as if it were an amount in reais; R$ 270.00 comes from someone who added the percentage to the calculated original price. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Después de un aumento del 20%, el precio de un producto pasó a ser R$ 300,00. ¿Cuál era el precio antes del aumento?",
+          "options": [
+            "R$ 240,00",
+            "R$ 280,00",
+            "R$ 270,00",
+            "R$ 250,00"
+          ],
+          "explanation": "Resolución: precio inicial = 300,00/1,20 = 250,00. El valor correcto es R$ 250,00. Los demás valores provienen de errores comunes de razonamiento: R$ 240,00 resulta de quien descontó el 20% del precio final en lugar de dividir entre el factor; R$ 280,00 resulta de quien restó el porcentaje como si fuera un importe en reales; R$ 270,00 resulta de quien sumó el porcentaje al precio original calculado. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "3559f260-dbc3-4cf8-2860-3fd042702fbb",
+      "source_hash": "0b77cff02d44a42b8ecabe09e18846e3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "sac_parcela",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um financiamento de R$ 12.000 é pago em 24 parcelas mensais pelo Sistema de Amortização Constante (SAC), com juros de 2% ao mês sobre o saldo devedor; a 1ª parcela vence um mês após a contratação. Qual é o valor da 4ª parcela?",
+        "options": [
+          "R$ 710,00",
+          "R$ 740,00",
+          "R$ 500,00",
+          "R$ 634,45"
+        ],
+        "explanation": "Resolução: Amortização = 12.000/24 = 500,00; saldo antes da parcela 4 = 10.500,00; juros = 210,00; parcela = 710,00. O valor correto é R$ 710,00. Os demais valores vêm de erros comuns de raciocínio: R$ 740,00 resulta de quem calculou os juros sobre o saldo inicial (valor da 1ª parcela); R$ 500,00 resulta de quem informou apenas a amortização, sem os juros; R$ 634,45 resulta de quem usou a parcela fixa do sistema Price. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A loan of R$ 12,000 is repaid in 24 monthly installments under the Constant Amortization System (SAC), with interest of 2% per month on the outstanding balance; the first installment is due one month after signing. What is the amount of installment 4?",
+          "options": [
+            "R$ 710.00",
+            "R$ 740.00",
+            "R$ 500.00",
+            "R$ 634.45"
+          ],
+          "explanation": "Solution: Amortization = 12,000/24 = 500.00; balance before installment 4 = 10,500.00; interest = 210.00; installment = 710.00. The correct value is R$ 710.00. The other values result from common reasoning errors: R$ 740.00 comes from someone who calculated interest on the initial balance (first installment amount); R$ 500.00 comes from someone who reported only amortization, without interest; R$ 634.45 comes from someone who used the fixed installment of the Price system. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un préstamo de R$ 12.000 se paga en 24 cuotas mensuales mediante el Sistema de Amortización Constante (SAC), con intereses del 2% mensual sobre el saldo pendiente; la primera cuota vence un mes después de la contratación. ¿Cuál es el importe de la cuota 4?",
+          "options": [
+            "R$ 710,00",
+            "R$ 740,00",
+            "R$ 500,00",
+            "R$ 634,45"
+          ],
+          "explanation": "Resolución: Amortización = 12.000/24 = 500,00; saldo antes de la cuota 4 = 10.500,00; intereses = 210,00; cuota = 710,00. El valor correcto es R$ 710,00. Los demás valores provienen de errores comunes de razonamiento: R$ 740,00 resulta de quien calculó los intereses sobre el saldo inicial (importe de la primera cuota); R$ 500,00 resulta de quien indicó solo la amortización, sin intereses; R$ 634,45 resulta de quien usó la cuota fija del sistema francés (Price). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "3baea8c5-ad5d-4b8f-1e0e-46f0cb4621c7",
+      "source_hash": "94ee424f49a09b41e0b787d88ae63f89",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "taxa_anual",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma aplicação rende 1,0% ao mês, em juros compostos. Dado: (1 + 0,010)¹² = 1,1268. Qual é a taxa anual equivalente, em %?",
+        "options": [
+          "112,68%",
+          "6,15%",
+          "12,68%",
+          "12,00%"
+        ],
+        "explanation": "Resolução: i anual = (1 + 0,010)¹² − 1 = 1,1268 − 1 = 0,1268 → 12,68% ao ano. O valor correto é 12,68%. Os demais valores vêm de erros comuns de raciocínio: 12,00% resulta de quem multiplicou a taxa mensal por 12 (regime simples); 112,68% resulta de quem informou o fator de capitalização em percentual, sem subtrair 100%; 6,15% resulta de quem capitalizou por 6 períodos em vez de 12. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An investment yields 1.0% per month under compound interest. Given: (1 + 0.010)¹² = 1.1268. What is the equivalent annual rate, as a percentage?",
+          "options": [
+            "112.68%",
+            "6.15%",
+            "12.68%",
+            "12.00%"
+          ],
+          "explanation": "Solution: Annual i = (1 + 0.010)¹² − 1 = 1.1268 − 1 = 0.1268 → 12.68% per year. The correct value is 12.68%. The other values result from common reasoning errors: 12.00% comes from someone who multiplied the monthly rate by 12 (simple interest); 112.68% comes from someone who reported the compounding factor as a percentage without subtracting 100%; 6.15% comes from someone who compounded for 6 periods instead of 12. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una inversión rinde el 1,0% mensual a interés compuesto. Dado: (1 + 0,010)¹² = 1,1268. ¿Cuál es la tasa anual equivalente, en porcentaje?",
+          "options": [
+            "112,68%",
+            "6,15%",
+            "12,68%",
+            "12,00%"
+          ],
+          "explanation": "Resolución: i anual = (1 + 0,010)¹² − 1 = 1,1268 − 1 = 0,1268 → 12,68% al año. El valor correcto es 12,68%. Los demás valores provienen de errores comunes de razonamiento: 12,00% resulta de quien multiplicó la tasa mensual por 12 (interés simple); 112,68% resulta de quien indicó el factor de capitalización como porcentaje sin restar el 100%; 6,15% resulta de quien capitalizó durante 6 períodos en lugar de 12. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "48c1a85a-b4dd-1f52-61ed-fb8566d9a318",
+      "source_hash": "6b7bc6c2a095267142e9b433abe41df6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "valor_presente",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um bem é financiado em 4 prestações mensais iguais e postecipadas de R$ 200, com taxa de 2% ao mês (juros compostos). Qual é o valor à vista equivalente? (Fator de valor presente a 2% por 4 meses = 3,8077.)",
+        "options": [
+          "R$ 10.000,00",
+          "R$ 761,54",
+          "R$ 800,00",
+          "R$ 824,32"
+        ],
+        "explanation": "Resolução: PV = PMT · fator = 200 · 3,8077 = 761,54. O valor correto é R$ 761,54. Os demais valores vêm de erros comuns de raciocínio: R$ 800,00 resulta de quem somou as prestações, sem descontar os juros; R$ 824,32 resulta de quem calculou o valor futuro em vez do presente; R$ 10.000,00 resulta de quem tratou a série como perpetuidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An asset is financed in 4 equal monthly end-of-period installments of R$ 200, at 2% monthly compound interest. What is the equivalent cash price? (Present value factor at 2% for 4 months = 3.8077.)",
+          "options": [
+            "R$ 10,000.00",
+            "R$ 761.54",
+            "R$ 800.00",
+            "R$ 824.32"
+          ],
+          "explanation": "Solution: PV = PMT · factor = 200 · 3.8077 = 761.54. The correct value is R$ 761.54. The other values result from common reasoning errors: R$ 800.00 comes from someone who added the installments without discounting interest; R$ 824.32 comes from someone who calculated future value instead of present value; R$ 10,000.00 comes from someone who treated the series as a perpetuity. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un bien se financia en 4 cuotas mensuales iguales y vencidas de R$ 200, con una tasa del 2% mensual (interés compuesto). ¿Cuál es el precio equivalente al contado? (Factor de valor presente al 2% durante 4 meses = 3,8077.)",
+          "options": [
+            "R$ 10.000,00",
+            "R$ 761,54",
+            "R$ 800,00",
+            "R$ 824,32"
+          ],
+          "explanation": "Resolución: PV = PMT · factor = 200 · 3,8077 = 761,54. El valor correcto es R$ 761,54. Los demás valores provienen de errores comunes de razonamiento: R$ 800,00 resulta de quien sumó las cuotas sin descontar los intereses; R$ 824,32 resulta de quien calculó el valor futuro en lugar del presente; R$ 10.000,00 resulta de quien trató la serie como una perpetuidad. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "4be7a92e-d09e-8941-62a6-8b2119ff87cf",
+      "source_hash": "bd9e77a51d8777f74d0e8f6dc671bb91",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "valor_presente",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um bem é financiado em 6 prestações mensais iguais e postecipadas de R$ 500, com taxa de 1% ao mês (juros compostos). Qual é o valor à vista equivalente? (Fator de valor presente a 1% por 6 meses = 5,7955.)",
+        "options": [
+          "R$ 3.076,01",
+          "R$ 2.897,75",
+          "R$ 3.000,00",
+          "R$ 50.000,00"
+        ],
+        "explanation": "Resolução: PV = PMT · fator = 500 · 5,7955 = 2.897,75. O valor correto é R$ 2.897,75. Os demais valores vêm de erros comuns de raciocínio: R$ 3.000,00 resulta de quem somou as prestações, sem descontar os juros; R$ 3.076,01 resulta de quem calculou o valor futuro em vez do presente; R$ 50.000,00 resulta de quem tratou a série como perpetuidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An asset is financed in 6 equal monthly end-of-period installments of R$ 500, at 1% monthly compound interest. What is the equivalent cash price? (Present value factor at 1% for 6 months = 5.7955.)",
+          "options": [
+            "R$ 3,076.01",
+            "R$ 2,897.75",
+            "R$ 3,000.00",
+            "R$ 50,000.00"
+          ],
+          "explanation": "Solution: PV = PMT · factor = 500 · 5.7955 = 2,897.75. The correct value is R$ 2,897.75. The other values result from common reasoning errors: R$ 3,000.00 comes from someone who added the installments without discounting interest; R$ 3,076.01 comes from someone who calculated future value instead of present value; R$ 50,000.00 comes from someone who treated the series as a perpetuity. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un bien se financia en 6 cuotas mensuales iguales y vencidas de R$ 500, con una tasa del 1% mensual (interés compuesto). ¿Cuál es el precio equivalente al contado? (Factor de valor presente al 1% durante 6 meses = 5,7955.)",
+          "options": [
+            "R$ 3.076,01",
+            "R$ 2.897,75",
+            "R$ 3.000,00",
+            "R$ 50.000,00"
+          ],
+          "explanation": "Resolución: PV = PMT · factor = 500 · 5,7955 = 2.897,75. El valor correcto es R$ 2.897,75. Los demás valores provienen de errores comunes de razonamiento: R$ 3.000,00 resulta de quien sumó las cuotas sin descontar los intereses; R$ 3.076,01 resulta de quien calculó el valor futuro en lugar del presente; R$ 50.000,00 resulta de quien trató la serie como una perpetuidad. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "4e881d8e-5581-913c-ad91-363cba14154b",
+      "source_hash": "c0ab70e1e80f51d2cb9e3050f367a7d3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "taxa_anual",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma aplicação rende 2,5% ao mês, em juros compostos. Dado: (1 + 0,025)¹² = 1,3449. Qual é a taxa anual equivalente, em %?",
+        "options": [
+          "134,49%",
+          "30,00%",
+          "15,97%",
+          "34,49%"
+        ],
+        "explanation": "Resolução: i anual = (1 + 0,025)¹² − 1 = 1,3449 − 1 = 0,3449 → 34,49% ao ano. O valor correto é 34,49%. Os demais valores vêm de erros comuns de raciocínio: 30,00% resulta de quem multiplicou a taxa mensal por 12 (regime simples); 134,49% resulta de quem informou o fator de capitalização em percentual, sem subtrair 100%; 15,97% resulta de quem capitalizou por 6 períodos em vez de 12. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An investment yields 2.5% per month under compound interest. Given: (1 + 0.025)¹² = 1.3449. What is the equivalent annual rate, as a percentage?",
+          "options": [
+            "134.49%",
+            "30.00%",
+            "15.97%",
+            "34.49%"
+          ],
+          "explanation": "Solution: Annual i = (1 + 0.025)¹² − 1 = 1.3449 − 1 = 0.3449 → 34.49% per year. The correct value is 34.49%. The other values result from common reasoning errors: 30.00% comes from someone who multiplied the monthly rate by 12 (simple interest); 134.49% comes from someone who reported the compounding factor as a percentage without subtracting 100%; 15.97% comes from someone who compounded for 6 periods instead of 12. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una inversión rinde el 2,5% mensual a interés compuesto. Dado: (1 + 0,025)¹² = 1,3449. ¿Cuál es la tasa anual equivalente, en porcentaje?",
+          "options": [
+            "134,49%",
+            "30,00%",
+            "15,97%",
+            "34,49%"
+          ],
+          "explanation": "Resolución: i anual = (1 + 0,025)¹² − 1 = 1,3449 − 1 = 0,3449 → 34,49% al año. El valor correcto es 34,49%. Los demás valores provienen de errores comunes de razonamiento: 30,00% resulta de quien multiplicó la tasa mensual por 12 (interés simple); 134,49% resulta de quien indicó el factor de capitalización como porcentaje sin restar el 100%; 15,97% resulta de quien capitalizó durante 6 períodos en lugar de 12. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "50c15932-a00b-d61e-879e-a1aa42419276",
+      "source_hash": "276b0c72ec6f1fd5a3f76459413478ff",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "desconto_racional",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um título de R$ 1.000 vence em 6 meses. Com desconto racional (por dentro) simples à taxa de 3% ao mês, qual é o valor atual do título?",
+        "options": [
+          "R$ 837,48",
+          "R$ 1.180,00",
+          "R$ 820,00",
+          "R$ 847,46"
+        ],
+        "explanation": "Resolução: Vr = N/(1 + i·n) = 1.000/(1 + 0,03·6) = 847,46. O valor correto é R$ 847,46. Os demais valores vêm de erros comuns de raciocínio: R$ 820,00 resulta de quem aplicou o desconto comercial (por fora) em vez do racional; R$ 837,48 resulta de quem aplicou o desconto composto em vez do simples; R$ 1.180,00 resulta de quem capitalizou o valor em vez de descontá-lo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A security with face value R$ 1,000 matures in 6 months. With simple rational discount (discount on present value) at 3% per month, what is its present value?",
+          "options": [
+            "R$ 837.48",
+            "R$ 1,180.00",
+            "R$ 820.00",
+            "R$ 847.46"
+          ],
+          "explanation": "Solution: Vr = N/(1 + i·n) = 1,000/(1 + 0.03·6) = 847.46. The correct value is R$ 847.46. The other values result from common reasoning errors: R$ 820.00 comes from someone who applied commercial discount (on face value) instead of rational discount; R$ 837.48 comes from someone who applied compound discount instead of simple discount; R$ 1,180.00 comes from someone who capitalized the amount instead of discounting it. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un título de R$ 1.000 vence en 6 meses. Con descuento racional simple (por dentro) a una tasa del 3% mensual, ¿cuál es el valor actual del título?",
+          "options": [
+            "R$ 837,48",
+            "R$ 1.180,00",
+            "R$ 820,00",
+            "R$ 847,46"
+          ],
+          "explanation": "Resolución: Vr = N/(1 + i·n) = 1.000/(1 + 0,03·6) = 847,46. El valor correcto es R$ 847,46. Los demás valores provienen de errores comunes de razonamiento: R$ 820,00 resulta de quien aplicó el descuento comercial (por fuera) en lugar del racional; R$ 837,48 resulta de quien aplicó el descuento compuesto en lugar del simple; R$ 1.180,00 resulta de quien capitalizó el importe en lugar de descontarlo. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "54d127f7-21bf-1980-1e31-4687f6b02d94",
+      "source_hash": "ef148fbdc5d0afd07b29650bdefd4911",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "preco_antes_aumento",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Após um aumento de 10%, o preço de um produto passou a ser R$ 132,00. Qual era o preço antes do aumento?",
+        "options": [
+          "R$ 130,00",
+          "R$ 122,00",
+          "R$ 120,00",
+          "R$ 118,80"
+        ],
+        "explanation": "Resolução: preço inicial = 132,00/1,10 = 120,00. O valor correto é R$ 120,00. Os demais valores vêm de erros comuns de raciocínio: R$ 118,80 resulta de quem descontou 10% do preço final em vez de dividir pelo fator; R$ 122,00 resulta de quem subtraiu o percentual como se fosse valor em reais; R$ 130,00 resulta de quem somou o percentual ao preço original calculado. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "After a 10% increase, a product's price became R$ 132.00. What was the price before the increase?",
+          "options": [
+            "R$ 130.00",
+            "R$ 122.00",
+            "R$ 120.00",
+            "R$ 118.80"
+          ],
+          "explanation": "Solution: initial price = 132.00/1.10 = 120.00. The correct value is R$ 120.00. The other values result from common reasoning errors: R$ 118.80 comes from someone who deducted 10% from the final price instead of dividing by the factor; R$ 122.00 comes from someone who subtracted the percentage as if it were an amount in reais; R$ 130.00 comes from someone who added the percentage to the calculated original price. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Después de un aumento del 10%, el precio de un producto pasó a ser R$ 132,00. ¿Cuál era el precio antes del aumento?",
+          "options": [
+            "R$ 130,00",
+            "R$ 122,00",
+            "R$ 120,00",
+            "R$ 118,80"
+          ],
+          "explanation": "Resolución: precio inicial = 132,00/1,10 = 120,00. El valor correcto es R$ 120,00. Los demás valores provienen de errores comunes de razonamiento: R$ 118,80 resulta de quien descontó el 10% del precio final en lugar de dividir entre el factor; R$ 122,00 resulta de quien restó el porcentaje como si fuera un importe en reales; R$ 130,00 resulta de quien sumó el porcentaje al precio original calculado. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "57025dc9-fb66-f8c3-5880-f2d73b2e640f",
+      "source_hash": "ad739c11aee5bf3818b440691bd8a752",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "sac_parcela",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um financiamento de R$ 24.000 é pago em 36 parcelas mensais pelo Sistema de Amortização Constante (SAC), com juros de 2% ao mês sobre o saldo devedor; a 1ª parcela vence um mês após a contratação. Qual é o valor da 2ª parcela?",
+        "options": [
+          "R$ 1.146,67",
+          "R$ 1.133,33",
+          "R$ 941,59",
+          "R$ 666,67"
+        ],
+        "explanation": "Resolução: Amortização = 24.000/36 = 666,67; saldo antes da parcela 2 = 23.333,33; juros = 466,67; parcela = 1.133,33. O valor correto é R$ 1.133,33. Os demais valores vêm de erros comuns de raciocínio: R$ 1.146,67 resulta de quem calculou os juros sobre o saldo inicial (valor da 1ª parcela); R$ 666,67 resulta de quem informou apenas a amortização, sem os juros; R$ 941,59 resulta de quem usou a parcela fixa do sistema Price. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A loan of R$ 24,000 is repaid in 36 monthly installments under the Constant Amortization System (SAC), with interest of 2% per month on the outstanding balance; the first installment is due one month after signing. What is the amount of installment 2?",
+          "options": [
+            "R$ 1,146.67",
+            "R$ 1,133.33",
+            "R$ 941.59",
+            "R$ 666.67"
+          ],
+          "explanation": "Solution: Amortization = 24,000/36 = 666.67; balance before installment 2 = 23,333.33; interest = 466.67; installment = 1,133.33. The correct value is R$ 1,133.33. The other values result from common reasoning errors: R$ 1,146.67 comes from someone who calculated interest on the initial balance (first installment amount); R$ 666.67 comes from someone who reported only amortization, without interest; R$ 941.59 comes from someone who used the fixed installment of the Price system. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un préstamo de R$ 24.000 se paga en 36 cuotas mensuales mediante el Sistema de Amortización Constante (SAC), con intereses del 2% mensual sobre el saldo pendiente; la primera cuota vence un mes después de la contratación. ¿Cuál es el importe de la cuota 2?",
+          "options": [
+            "R$ 1.146,67",
+            "R$ 1.133,33",
+            "R$ 941,59",
+            "R$ 666,67"
+          ],
+          "explanation": "Resolución: Amortización = 24.000/36 = 666,67; saldo antes de la cuota 2 = 23.333,33; intereses = 466,67; cuota = 1.133,33. El valor correcto es R$ 1.133,33. Los demás valores provienen de errores comunes de razonamiento: R$ 1.146,67 resulta de quien calculó los intereses sobre el saldo inicial (importe de la primera cuota); R$ 666,67 resulta de quien indicó solo la amortización, sin intereses; R$ 941,59 resulta de quien usó la cuota fija del sistema francés (Price). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "5c5085c6-0c80-e50e-cd1f-6f91248f65b9",
+      "source_hash": "be7331885104b4056fd62c56ff286197",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "desconto_racional",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um título de R$ 5.000 vence em 4 meses. Com desconto racional (por dentro) simples à taxa de 5% ao mês, qual é o valor atual do título?",
+        "options": [
+          "R$ 6.000,00",
+          "R$ 4.166,67",
+          "R$ 4.113,51",
+          "R$ 4.000,00"
+        ],
+        "explanation": "Resolução: Vr = N/(1 + i·n) = 5.000/(1 + 0,05·4) = 4.166,67. O valor correto é R$ 4.166,67. Os demais valores vêm de erros comuns de raciocínio: R$ 4.000,00 resulta de quem aplicou o desconto comercial (por fora) em vez do racional; R$ 4.113,51 resulta de quem aplicou o desconto composto em vez do simples; R$ 6.000,00 resulta de quem capitalizou o valor em vez de descontá-lo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A security with face value R$ 5,000 matures in 4 months. With simple rational discount (discount on present value) at 5% per month, what is its present value?",
+          "options": [
+            "R$ 6,000.00",
+            "R$ 4,166.67",
+            "R$ 4,113.51",
+            "R$ 4,000.00"
+          ],
+          "explanation": "Solution: Vr = N/(1 + i·n) = 5,000/(1 + 0.05·4) = 4,166.67. The correct value is R$ 4,166.67. The other values result from common reasoning errors: R$ 4,000.00 comes from someone who applied commercial discount (on face value) instead of rational discount; R$ 4,113.51 comes from someone who applied compound discount instead of simple discount; R$ 6,000.00 comes from someone who capitalized the amount instead of discounting it. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un título de R$ 5.000 vence en 4 meses. Con descuento racional simple (por dentro) a una tasa del 5% mensual, ¿cuál es el valor actual del título?",
+          "options": [
+            "R$ 6.000,00",
+            "R$ 4.166,67",
+            "R$ 4.113,51",
+            "R$ 4.000,00"
+          ],
+          "explanation": "Resolución: Vr = N/(1 + i·n) = 5.000/(1 + 0,05·4) = 4.166,67. El valor correcto es R$ 4.166,67. Los demás valores provienen de errores comunes de razonamiento: R$ 4.000,00 resulta de quien aplicó el descuento comercial (por fuera) en lugar del racional; R$ 4.113,51 resulta de quien aplicó el descuento compuesto en lugar del simple; R$ 6.000,00 resulta de quien capitalizó el importe en lugar de descontarlo. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "5e3e9919-7b6f-72f0-b173-080ea7128db4",
+      "source_hash": "5490925c2d2723d3ce45fcf4a61c84d9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "sac_saldo",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um financiamento de R$ 36.000 é pago em 24 parcelas mensais pelo Sistema de Amortização Constante (SAC), com juros de 1% ao mês sobre o saldo devedor; a 1ª parcela vence um mês após a contratação. Qual é o saldo devedor imediatamente antes do pagamento da 6ª parcela?",
+        "options": [
+          "R$ 27.000,00",
+          "R$ 28.500,00",
+          "R$ 36.000,00",
+          "R$ 30.000,00"
+        ],
+        "explanation": "Resolução: Amortização = 1.500,00; já foram pagas 5 parcelas → saldo = 36.000,00 − 5·1.500,00 = 28.500,00. O valor correto é R$ 28.500,00. Os demais valores vêm de erros comuns de raciocínio: R$ 27.000,00 resulta de quem descontou também a amortização da própria parcela k; R$ 36.000,00 resulta de quem manteve o saldo inicial (não descontou as amortizações já pagas); R$ 30.000,00 resulta de quem descontou uma amortização a menos. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A loan of R$ 36,000 is repaid in 24 monthly installments under the Constant Amortization System (SAC), with interest of 1% per month on the outstanding balance; the first installment is due one month after signing. What is the outstanding balance immediately before payment of installment 6?",
+          "options": [
+            "R$ 27,000.00",
+            "R$ 28,500.00",
+            "R$ 36,000.00",
+            "R$ 30,000.00"
+          ],
+          "explanation": "Solution: Amortization = 1,500.00; 5 installments have been paid → balance = 36,000.00 − 5·1,500.00 = 28,500.00. The correct value is R$ 28,500.00. The other values result from common reasoning errors: R$ 27,000.00 comes from someone who also deducted the amortization of installment k itself; R$ 36,000.00 comes from someone who kept the initial balance (did not deduct amortization already paid); R$ 30,000.00 comes from someone who deducted one fewer amortization payment. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un préstamo de R$ 36.000 se paga en 24 cuotas mensuales mediante el Sistema de Amortización Constante (SAC), con intereses del 1% mensual sobre el saldo pendiente; la primera cuota vence un mes después de la contratación. ¿Cuál es el saldo pendiente inmediatamente antes del pago de la cuota 6?",
+          "options": [
+            "R$ 27.000,00",
+            "R$ 28.500,00",
+            "R$ 36.000,00",
+            "R$ 30.000,00"
+          ],
+          "explanation": "Resolución: Amortización = 1.500,00; ya se pagaron 5 cuotas → saldo = 36.000,00 − 5·1.500,00 = 28.500,00. El valor correcto es R$ 28.500,00. Los demás valores provienen de errores comunes de razonamiento: R$ 27.000,00 resulta de quien dedujo también la amortización de la propia cuota k; R$ 36.000,00 resulta de quien mantuvo el saldo inicial (no dedujo las amortizaciones ya pagadas); R$ 30.000,00 resulta de quien dedujo una amortización de menos. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "63a139f9-c3c6-ac8d-d7b3-6990744a77c5",
+      "source_hash": "1f8fcb0730e51a94f7be0e27c87eb0b4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "taxa_mensal",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um título rende 8% ao ano, em juros compostos. Dado: (1 + 0,08)^(1/12) = 1,0064. Qual é a taxa mensal equivalente, em %?",
+        "options": [
+          "0,64%",
+          "0,67%",
+          "100,64%",
+          "151,82%"
+        ],
+        "explanation": "Resolução: i mensal = (1 + 0,08)^(1/12) − 1 = 1,0064 − 1 = 0,0064 → 0,64% ao mês. O valor correto é 0,64%. Os demais valores vêm de erros comuns de raciocínio: 0,67% resulta de quem dividiu a taxa anual por 12 (regime simples); 151,82% resulta de quem elevou a 12 em vez de extrair a raiz de índice 12; 100,64% resulta de quem extraiu a raiz de índice 12 mas esqueceu de subtrair 1 (100%). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A bond yields 8% annually under compound interest. Given: (1 + 0.08)^(1/12) = 1.0064. What is the equivalent monthly rate, as a percentage?",
+          "options": [
+            "0.64%",
+            "0.67%",
+            "100.64%",
+            "151.82%"
+          ],
+          "explanation": "Solution: Monthly i = (1 + 0.08)^(1/12) − 1 = 1.0064 − 1 = 0.0064 → 0.64% per month. The correct value is 0.64%. The other values result from common reasoning errors: 0.67% comes from someone who divided the annual rate by 12 (simple interest); 151.82% comes from someone who raised to the 12th power instead of taking the 12th root; 100.64% comes from someone who took the 12th root but forgot to subtract 1 (100%). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un título rinde el 8% anual a interés compuesto. Dado: (1 + 0,08)^(1/12) = 1,0064. ¿Cuál es la tasa mensual equivalente, en porcentaje?",
+          "options": [
+            "0,64%",
+            "0,67%",
+            "100,64%",
+            "151,82%"
+          ],
+          "explanation": "Resolución: i mensual = (1 + 0,08)^(1/12) − 1 = 1,0064 − 1 = 0,0064 → 0,64% al mes. El valor correcto es 0,64%. Los demás valores provienen de errores comunes de razonamiento: 0,67% resulta de quien dividió la tasa anual entre 12 (interés simple); 151,82% resulta de quien elevó a 12 en lugar de extraer la raíz de índice 12; 100,64% resulta de quien extrajo la raíz de índice 12 pero olvidó restar 1 (100%). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "6f840309-a842-4398-3aa5-b181c3f593ab",
+      "source_hash": "d6f4542feb4796ed4e194eda867a4765",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "taxa_anual",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma aplicação rende 2,0% ao mês, em juros compostos. Dado: (1 + 0,020)¹² = 1,2682. Qual é a taxa anual equivalente, em %?",
+        "options": [
+          "26,82%",
+          "24,00%",
+          "12,62%",
+          "126,82%"
+        ],
+        "explanation": "Resolução: i anual = (1 + 0,020)¹² − 1 = 1,2682 − 1 = 0,2682 → 26,82% ao ano. O valor correto é 26,82%. Os demais valores vêm de erros comuns de raciocínio: 24,00% resulta de quem multiplicou a taxa mensal por 12 (regime simples); 126,82% resulta de quem informou o fator de capitalização em percentual, sem subtrair 100%; 12,62% resulta de quem capitalizou por 6 períodos em vez de 12. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An investment yields 2.0% per month under compound interest. Given: (1 + 0.020)¹² = 1.2682. What is the equivalent annual rate, as a percentage?",
+          "options": [
+            "26.82%",
+            "24.00%",
+            "12.62%",
+            "126.82%"
+          ],
+          "explanation": "Solution: Annual i = (1 + 0.020)¹² − 1 = 1.2682 − 1 = 0.2682 → 26.82% per year. The correct value is 26.82%. The other values result from common reasoning errors: 24.00% comes from someone who multiplied the monthly rate by 12 (simple interest); 126.82% comes from someone who reported the compounding factor as a percentage without subtracting 100%; 12.62% comes from someone who compounded for 6 periods instead of 12. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una inversión rinde el 2,0% mensual a interés compuesto. Dado: (1 + 0,020)¹² = 1,2682. ¿Cuál es la tasa anual equivalente, en porcentaje?",
+          "options": [
+            "26,82%",
+            "24,00%",
+            "12,62%",
+            "126,82%"
+          ],
+          "explanation": "Resolución: i anual = (1 + 0,020)¹² − 1 = 1,2682 − 1 = 0,2682 → 26,82% al año. El valor correcto es 26,82%. Los demás valores provienen de errores comunes de razonamiento: 24,00% resulta de quien multiplicó la tasa mensual por 12 (interés simple); 126,82% resulta de quien indicó el factor de capitalización como porcentaje sin restar el 100%; 12,62% resulta de quien capitalizó durante 6 períodos en lugar de 12. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "759a1678-003a-4b0f-ae4e-547c7c8696f5",
+      "source_hash": "6b1ae75c83cf6d71554bff1e9a22336e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "taxa_anual",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma aplicação rende 1,5% ao mês, em juros compostos. Dado: (1 + 0,015)¹² = 1,1956. Qual é a taxa anual equivalente, em %?",
+        "options": [
+          "18,00%",
+          "119,56%",
+          "9,34%",
+          "19,56%"
+        ],
+        "explanation": "Resolução: i anual = (1 + 0,015)¹² − 1 = 1,1956 − 1 = 0,1956 → 19,56% ao ano. O valor correto é 19,56%. Os demais valores vêm de erros comuns de raciocínio: 18,00% resulta de quem multiplicou a taxa mensal por 12 (regime simples); 119,56% resulta de quem informou o fator de capitalização em percentual, sem subtrair 100%; 9,34% resulta de quem capitalizou por 6 períodos em vez de 12. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An investment yields 1.5% per month under compound interest. Given: (1 + 0.015)¹² = 1.1956. What is the equivalent annual rate, as a percentage?",
+          "options": [
+            "18.00%",
+            "119.56%",
+            "9.34%",
+            "19.56%"
+          ],
+          "explanation": "Solution: Annual i = (1 + 0.015)¹² − 1 = 1.1956 − 1 = 0.1956 → 19.56% per year. The correct value is 19.56%. The other values result from common reasoning errors: 18.00% comes from someone who multiplied the monthly rate by 12 (simple interest); 119.56% comes from someone who reported the compounding factor as a percentage without subtracting 100%; 9.34% comes from someone who compounded for 6 periods instead of 12. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una inversión rinde el 1,5% mensual a interés compuesto. Dado: (1 + 0,015)¹² = 1,1956. ¿Cuál es la tasa anual equivalente, en porcentaje?",
+          "options": [
+            "18,00%",
+            "119,56%",
+            "9,34%",
+            "19,56%"
+          ],
+          "explanation": "Resolución: i anual = (1 + 0,015)¹² − 1 = 1,1956 − 1 = 0,1956 → 19,56% al año. El valor correcto es 19,56%. Los demás valores provienen de errores comunes de razonamiento: 18,00% resulta de quien multiplicó la tasa mensual por 12 (interés simple); 119,56% resulta de quien indicó el factor de capitalización como porcentaje sin restar el 100%; 9,34% resulta de quien capitalizó durante 6 períodos en lugar de 12. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "7dcad21c-7ca2-9377-924a-77c5872d50e3",
+      "source_hash": "1be38e19152b39005ba8f3453a2b3434",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "valor_presente",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um bem é financiado em 3 prestações mensais iguais e postecipadas de R$ 200, com taxa de 5% ao mês (juros compostos). Qual é o valor à vista equivalente? (Fator de valor presente a 5% por 3 meses = 2,7232.)",
+        "options": [
+          "R$ 600,00",
+          "R$ 4.000,00",
+          "R$ 630,50",
+          "R$ 544,64"
+        ],
+        "explanation": "Resolução: PV = PMT · fator = 200 · 2,7232 = 544,64. O valor correto é R$ 544,64. Os demais valores vêm de erros comuns de raciocínio: R$ 600,00 resulta de quem somou as prestações, sem descontar os juros; R$ 630,50 resulta de quem calculou o valor futuro em vez do presente; R$ 4.000,00 resulta de quem tratou a série como perpetuidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An asset is financed in 3 equal monthly end-of-period installments of R$ 200, at 5% monthly compound interest. What is the equivalent cash price? (Present value factor at 5% for 3 months = 2.7232.)",
+          "options": [
+            "R$ 600.00",
+            "R$ 4,000.00",
+            "R$ 630.50",
+            "R$ 544.64"
+          ],
+          "explanation": "Solution: PV = PMT · factor = 200 · 2.7232 = 544.64. The correct value is R$ 544.64. The other values result from common reasoning errors: R$ 600.00 comes from someone who added the installments without discounting interest; R$ 630.50 comes from someone who calculated future value instead of present value; R$ 4,000.00 comes from someone who treated the series as a perpetuity. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un bien se financia en 3 cuotas mensuales iguales y vencidas de R$ 200, con una tasa del 5% mensual (interés compuesto). ¿Cuál es el precio equivalente al contado? (Factor de valor presente al 5% durante 3 meses = 2,7232.)",
+          "options": [
+            "R$ 600,00",
+            "R$ 4.000,00",
+            "R$ 630,50",
+            "R$ 544,64"
+          ],
+          "explanation": "Resolución: PV = PMT · factor = 200 · 2,7232 = 544,64. El valor correcto es R$ 544,64. Los demás valores provienen de errores comunes de razonamiento: R$ 600,00 resulta de quien sumó las cuotas sin descontar los intereses; R$ 630,50 resulta de quien calculó el valor futuro en lugar del presente; R$ 4.000,00 resulta de quien trató la serie como una perpetuidad. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "80359efa-6459-09cd-23a4-ce7194764391",
+      "source_hash": "b0cf439a315918e0ab20071707b188ff",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "taxa_mensal",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um título rende 10% ao ano, em juros compostos. Dado: (1 + 0,10)^(1/12) = 1,0080. Qual é a taxa mensal equivalente, em %?",
+        "options": [
+          "213,84%",
+          "0,83%",
+          "100,80%",
+          "0,80%"
+        ],
+        "explanation": "Resolução: i mensal = (1 + 0,10)^(1/12) − 1 = 1,0080 − 1 = 0,0080 → 0,80% ao mês. O valor correto é 0,80%. Os demais valores vêm de erros comuns de raciocínio: 0,83% resulta de quem dividiu a taxa anual por 12 (regime simples); 213,84% resulta de quem elevou a 12 em vez de extrair a raiz de índice 12; 100,80% resulta de quem extraiu a raiz de índice 12 mas esqueceu de subtrair 1 (100%). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A bond yields 10% annually under compound interest. Given: (1 + 0.10)^(1/12) = 1.0080. What is the equivalent monthly rate, as a percentage?",
+          "options": [
+            "213.84%",
+            "0.83%",
+            "100.80%",
+            "0.80%"
+          ],
+          "explanation": "Solution: Monthly i = (1 + 0.10)^(1/12) − 1 = 1.0080 − 1 = 0.0080 → 0.80% per month. The correct value is 0.80%. The other values result from common reasoning errors: 0.83% comes from someone who divided the annual rate by 12 (simple interest); 213.84% comes from someone who raised to the 12th power instead of taking the 12th root; 100.80% comes from someone who took the 12th root but forgot to subtract 1 (100%). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un título rinde el 10% anual a interés compuesto. Dado: (1 + 0,10)^(1/12) = 1,0080. ¿Cuál es la tasa mensual equivalente, en porcentaje?",
+          "options": [
+            "213,84%",
+            "0,83%",
+            "100,80%",
+            "0,80%"
+          ],
+          "explanation": "Resolución: i mensual = (1 + 0,10)^(1/12) − 1 = 1,0080 − 1 = 0,0080 → 0,80% al mes. El valor correcto es 0,80%. Los demás valores provienen de errores comunes de razonamiento: 0,83% resulta de quien dividió la tasa anual entre 12 (interés simple); 213,84% resulta de quien elevó a 12 en lugar de extraer la raíz de índice 12; 100,80% resulta de quien extrajo la raíz de índice 12 pero olvidó restar 1 (100%). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "8b3b524a-f126-f916-941b-edfc1bcfd8b9",
+      "source_hash": "aa9db72babc198cda7da5bd326373cf8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "valor_presente",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um bem é financiado em 6 prestações mensais iguais e postecipadas de R$ 500, com taxa de 2% ao mês (juros compostos). Qual é o valor à vista equivalente? (Fator de valor presente a 2% por 6 meses = 5,6014.)",
+        "options": [
+          "R$ 25.000,00",
+          "R$ 2.800,70",
+          "R$ 3.154,06",
+          "R$ 3.000,00"
+        ],
+        "explanation": "Resolução: PV = PMT · fator = 500 · 5,6014 = 2.800,70. O valor correto é R$ 2.800,70. Os demais valores vêm de erros comuns de raciocínio: R$ 3.000,00 resulta de quem somou as prestações, sem descontar os juros; R$ 3.154,06 resulta de quem calculou o valor futuro em vez do presente; R$ 25.000,00 resulta de quem tratou a série como perpetuidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An asset is financed in 6 equal monthly end-of-period installments of R$ 500, at 2% monthly compound interest. What is the equivalent cash price? (Present value factor at 2% for 6 months = 5.6014.)",
+          "options": [
+            "R$ 25,000.00",
+            "R$ 2,800.70",
+            "R$ 3,154.06",
+            "R$ 3,000.00"
+          ],
+          "explanation": "Solution: PV = PMT · factor = 500 · 5.6014 = 2,800.70. The correct value is R$ 2,800.70. The other values result from common reasoning errors: R$ 3,000.00 comes from someone who added the installments without discounting interest; R$ 3,154.06 comes from someone who calculated future value instead of present value; R$ 25,000.00 comes from someone who treated the series as a perpetuity. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un bien se financia en 6 cuotas mensuales iguales y vencidas de R$ 500, con una tasa del 2% mensual (interés compuesto). ¿Cuál es el precio equivalente al contado? (Factor de valor presente al 2% durante 6 meses = 5,6014.)",
+          "options": [
+            "R$ 25.000,00",
+            "R$ 2.800,70",
+            "R$ 3.154,06",
+            "R$ 3.000,00"
+          ],
+          "explanation": "Resolución: PV = PMT · factor = 500 · 5,6014 = 2.800,70. El valor correcto es R$ 2.800,70. Los demás valores provienen de errores comunes de razonamiento: R$ 3.000,00 resulta de quien sumó las cuotas sin descontar los intereses; R$ 3.154,06 resulta de quien calculó el valor futuro en lugar del presente; R$ 25.000,00 resulta de quien trató la serie como una perpetuidad. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "8dd5e11c-57f3-5c20-111b-0b0217d41223",
+      "source_hash": "eb9e96d93d0fc38c2757563deab903d7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "valor_presente",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um bem é financiado em 3 prestações mensais iguais e postecipadas de R$ 500, com taxa de 1% ao mês (juros compostos). Qual é o valor à vista equivalente? (Fator de valor presente a 1% por 3 meses = 2,9410.)",
+        "options": [
+          "R$ 1.500,00",
+          "R$ 1.515,05",
+          "R$ 50.000,00",
+          "R$ 1.470,50"
+        ],
+        "explanation": "Resolução: PV = PMT · fator = 500 · 2,9410 = 1.470,50. O valor correto é R$ 1.470,50. Os demais valores vêm de erros comuns de raciocínio: R$ 1.500,00 resulta de quem somou as prestações, sem descontar os juros; R$ 1.515,05 resulta de quem calculou o valor futuro em vez do presente; R$ 50.000,00 resulta de quem tratou a série como perpetuidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An asset is financed in 3 equal monthly end-of-period installments of R$ 500, at 1% monthly compound interest. What is the equivalent cash price? (Present value factor at 1% for 3 months = 2.9410.)",
+          "options": [
+            "R$ 1,500.00",
+            "R$ 1,515.05",
+            "R$ 50,000.00",
+            "R$ 1,470.50"
+          ],
+          "explanation": "Solution: PV = PMT · factor = 500 · 2.9410 = 1,470.50. The correct value is R$ 1,470.50. The other values result from common reasoning errors: R$ 1,500.00 comes from someone who added the installments without discounting interest; R$ 1,515.05 comes from someone who calculated future value instead of present value; R$ 50,000.00 comes from someone who treated the series as a perpetuity. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un bien se financia en 3 cuotas mensuales iguales y vencidas de R$ 500, con una tasa del 1% mensual (interés compuesto). ¿Cuál es el precio equivalente al contado? (Factor de valor presente al 1% durante 3 meses = 2,9410.)",
+          "options": [
+            "R$ 1.500,00",
+            "R$ 1.515,05",
+            "R$ 50.000,00",
+            "R$ 1.470,50"
+          ],
+          "explanation": "Resolución: PV = PMT · factor = 500 · 2,9410 = 1.470,50. El valor correcto es R$ 1.470,50. Los demás valores provienen de errores comunes de razonamiento: R$ 1.500,00 resulta de quien sumó las cuotas sin descontar los intereses; R$ 1.515,05 resulta de quien calculó el valor futuro en lugar del presente; R$ 50.000,00 resulta de quien trató la serie como una perpetuidad. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "917a3d55-aebc-d257-e5f5-8a6bac102f41",
+      "source_hash": "cfba01296cded00d45d19bd34d122e2c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "ganho_real",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um trabalhador teve reajuste salarial de 10% em um ano em que a inflação foi de 5%. Qual foi o ganho real do salário, em %? (Arredonde para duas casas decimais.)",
+        "options": [
+          "4,76%",
+          "5,55%",
+          "9,52%",
+          "5,00%"
+        ],
+        "explanation": "Resolução: (1 + 0,10)/(1 + 0,05) − 1 = 0,0476 → 4,76%. O valor correto é 4,76%. Os demais valores vêm de erros comuns de raciocínio: 5,00% resulta de quem subtraiu as taxas em vez de dividir os fatores de correção; 9,52% resulta de quem dividiu a taxa de reajuste pelo fator de inflação sem subtrair 1; 5,55% resulta de quem inverteu os fatores de correção e somou 1 ponto. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A worker received a 10% salary increase in a year when inflation was 5%. What was the real salary gain, as a percentage? (Round to two decimal places.)",
+          "options": [
+            "4.76%",
+            "5.55%",
+            "9.52%",
+            "5.00%"
+          ],
+          "explanation": "Solution: (1 + 0.10)/(1 + 0.05) − 1 = 0.0476 → 4.76%. The correct value is 4.76%. The other values result from common reasoning errors: 5.00% comes from someone who subtracted the rates instead of dividing the adjustment factors; 9.52% comes from someone who divided the adjustment rate by the inflation factor without subtracting 1; 5.55% comes from someone who inverted the adjustment factors and added 1 percentage point. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un trabajador recibió un aumento salarial del 10% en un año en que la inflación fue del 5%. ¿Cuál fue la ganancia real del salario, en porcentaje? (Redondea a dos decimales.)",
+          "options": [
+            "4,76%",
+            "5,55%",
+            "9,52%",
+            "5,00%"
+          ],
+          "explanation": "Resolución: (1 + 0,10)/(1 + 0,05) − 1 = 0,0476 → 4,76%. El valor correcto es 4,76%. Los demás valores provienen de errores comunes de razonamiento: 5,00% resulta de quien restó las tasas en lugar de dividir los factores de corrección; 9,52% resulta de quien dividió la tasa de reajuste entre el factor de inflación sin restar 1; 5,55% resulta de quien invirtió los factores de corrección y sumó 1 punto porcentual. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "92b988a7-ae85-b173-bc9d-eab68617dee8",
+      "source_hash": "e9ef0aa7bafdde8302fd0fa49b410ce1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "valor_presente",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um bem é financiado em 6 prestações mensais iguais e postecipadas de R$ 500, com taxa de 5% ao mês (juros compostos). Qual é o valor à vista equivalente? (Fator de valor presente a 5% por 6 meses = 5,0757.)",
+        "options": [
+          "R$ 2.537,85",
+          "R$ 3.400,96",
+          "R$ 10.000,00",
+          "R$ 3.000,00"
+        ],
+        "explanation": "Resolução: PV = PMT · fator = 500 · 5,0757 = 2.537,85. O valor correto é R$ 2.537,85. Os demais valores vêm de erros comuns de raciocínio: R$ 3.000,00 resulta de quem somou as prestações, sem descontar os juros; R$ 3.400,96 resulta de quem calculou o valor futuro em vez do presente; R$ 10.000,00 resulta de quem tratou a série como perpetuidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An asset is financed in 6 equal monthly end-of-period installments of R$ 500, at 5% monthly compound interest. What is the equivalent cash price? (Present value factor at 5% for 6 months = 5.0757.)",
+          "options": [
+            "R$ 2,537.85",
+            "R$ 3,400.96",
+            "R$ 10,000.00",
+            "R$ 3,000.00"
+          ],
+          "explanation": "Solution: PV = PMT · factor = 500 · 5.0757 = 2,537.85. The correct value is R$ 2,537.85. The other values result from common reasoning errors: R$ 3,000.00 comes from someone who added the installments without discounting interest; R$ 3,400.96 comes from someone who calculated future value instead of present value; R$ 10,000.00 comes from someone who treated the series as a perpetuity. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un bien se financia en 6 cuotas mensuales iguales y vencidas de R$ 500, con una tasa del 5% mensual (interés compuesto). ¿Cuál es el precio equivalente al contado? (Factor de valor presente al 5% durante 6 meses = 5,0757.)",
+          "options": [
+            "R$ 2.537,85",
+            "R$ 3.400,96",
+            "R$ 10.000,00",
+            "R$ 3.000,00"
+          ],
+          "explanation": "Resolución: PV = PMT · factor = 500 · 5,0757 = 2.537,85. El valor correcto es R$ 2.537,85. Los demás valores provienen de errores comunes de razonamiento: R$ 3.000,00 resulta de quien sumó las cuotas sin descontar los intereses; R$ 3.400,96 resulta de quien calculó el valor futuro en lugar del presente; R$ 10.000,00 resulta de quien trató la serie como una perpetuidad. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "968efaf3-78cf-8358-3e78-809753cc5d50",
+      "source_hash": "f1df531787e63ab519dd64c0ab7a5950",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "taxa_mensal",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um título rende 20% ao ano, em juros compostos. Dado: (1 + 0,20)^(1/12) = 1,0153. Qual é a taxa mensal equivalente, em %?",
+        "options": [
+          "1,53%",
+          "1,67%",
+          "101,53%",
+          "791,61%"
+        ],
+        "explanation": "Resolução: i mensal = (1 + 0,20)^(1/12) − 1 = 1,0153 − 1 = 0,0153 → 1,53% ao mês. O valor correto é 1,53%. Os demais valores vêm de erros comuns de raciocínio: 1,67% resulta de quem dividiu a taxa anual por 12 (regime simples); 791,61% resulta de quem elevou a 12 em vez de extrair a raiz de índice 12; 101,53% resulta de quem extraiu a raiz de índice 12 mas esqueceu de subtrair 1 (100%). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A bond yields 20% annually under compound interest. Given: (1 + 0.20)^(1/12) = 1.0153. What is the equivalent monthly rate, as a percentage?",
+          "options": [
+            "1.53%",
+            "1.67%",
+            "101.53%",
+            "791.61%"
+          ],
+          "explanation": "Solution: Monthly i = (1 + 0.20)^(1/12) − 1 = 1.0153 − 1 = 0.0153 → 1.53% per month. The correct value is 1.53%. The other values result from common reasoning errors: 1.67% comes from someone who divided the annual rate by 12 (simple interest); 791.61% comes from someone who raised to the 12th power instead of taking the 12th root; 101.53% comes from someone who took the 12th root but forgot to subtract 1 (100%). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un título rinde el 20% anual a interés compuesto. Dado: (1 + 0,20)^(1/12) = 1,0153. ¿Cuál es la tasa mensual equivalente, en porcentaje?",
+          "options": [
+            "1,53%",
+            "1,67%",
+            "101,53%",
+            "791,61%"
+          ],
+          "explanation": "Resolución: i mensual = (1 + 0,20)^(1/12) − 1 = 1,0153 − 1 = 0,0153 → 1,53% al mes. El valor correcto es 1,53%. Los demás valores provienen de errores comunes de razonamiento: 1,67% resulta de quien dividió la tasa anual entre 12 (interés simple); 791,61% resulta de quien elevó a 12 en lugar de extraer la raíz de índice 12; 101,53% resulta de quien extrajo la raíz de índice 12 pero olvidó restar 1 (100%). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "99934802-57b0-0ad9-2b42-35c4ce121172",
+      "source_hash": "4c07676952e4824fa5128c13e140b29b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "ganho_real",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um trabalhador teve reajuste salarial de 6% em um ano em que a inflação foi de 3%. Qual foi o ganho real do salário, em %? (Arredonde para duas casas decimais.)",
+        "options": [
+          "2,91%",
+          "3,00%",
+          "5,83%",
+          "3,83%"
+        ],
+        "explanation": "Resolução: (1 + 0,06)/(1 + 0,03) − 1 = 0,0291 → 2,91%. O valor correto é 2,91%. Os demais valores vêm de erros comuns de raciocínio: 3,00% resulta de quem subtraiu as taxas em vez de dividir os fatores de correção; 5,83% resulta de quem dividiu a taxa de reajuste pelo fator de inflação sem subtrair 1; 3,83% resulta de quem inverteu os fatores de correção e somou 1 ponto. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A worker received a 6% salary increase in a year when inflation was 3%. What was the real salary gain, as a percentage? (Round to two decimal places.)",
+          "options": [
+            "2.91%",
+            "3.00%",
+            "5.83%",
+            "3.83%"
+          ],
+          "explanation": "Solution: (1 + 0.06)/(1 + 0.03) − 1 = 0.0291 → 2.91%. The correct value is 2.91%. The other values result from common reasoning errors: 3.00% comes from someone who subtracted the rates instead of dividing the adjustment factors; 5.83% comes from someone who divided the adjustment rate by the inflation factor without subtracting 1; 3.83% comes from someone who inverted the adjustment factors and added 1 percentage point. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un trabajador recibió un aumento salarial del 6% en un año en que la inflación fue del 3%. ¿Cuál fue la ganancia real del salario, en porcentaje? (Redondea a dos decimales.)",
+          "options": [
+            "2,91%",
+            "3,00%",
+            "5,83%",
+            "3,83%"
+          ],
+          "explanation": "Resolución: (1 + 0,06)/(1 + 0,03) − 1 = 0,0291 → 2,91%. El valor correcto es 2,91%. Los demás valores provienen de errores comunes de razonamiento: 3,00% resulta de quien restó las tasas en lugar de dividir los factores de corrección; 5,83% resulta de quien dividió la tasa de reajuste entre el factor de inflación sin restar 1; 3,83% resulta de quien invirtió los factores de corrección y sumó 1 punto porcentual. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "9b5e175d-6c32-886d-40db-2c241d838043",
+      "source_hash": "3c9394491b5069eb8c94b7805c6d61dd",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "sac_saldo",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um financiamento de R$ 12.000 é pago em 36 parcelas mensais pelo Sistema de Amortização Constante (SAC), com juros de 2% ao mês sobre o saldo devedor; a 1ª parcela vence um mês após a contratação. Qual é o saldo devedor imediatamente antes do pagamento da 4ª parcela?",
+        "options": [
+          "R$ 11.000,00",
+          "R$ 11.333,33",
+          "R$ 12.000,00",
+          "R$ 10.666,67"
+        ],
+        "explanation": "Resolução: Amortização = 333,33; já foram pagas 3 parcelas → saldo = 12.000,00 − 3·333,33 = 11.000,00. O valor correto é R$ 11.000,00. Os demais valores vêm de erros comuns de raciocínio: R$ 10.666,67 resulta de quem descontou também a amortização da própria parcela k; R$ 12.000,00 resulta de quem manteve o saldo inicial (não descontou as amortizações já pagas); R$ 11.333,33 resulta de quem descontou uma amortização a menos. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A loan of R$ 12,000 is repaid in 36 monthly installments under the Constant Amortization System (SAC), with interest of 2% per month on the outstanding balance; the first installment is due one month after signing. What is the outstanding balance immediately before payment of installment 4?",
+          "options": [
+            "R$ 11,000.00",
+            "R$ 11,333.33",
+            "R$ 12,000.00",
+            "R$ 10,666.67"
+          ],
+          "explanation": "Solution: Amortization = 333.33; 3 installments have been paid → balance = 12,000.00 − 3·333.33 = 11,000.00. The correct value is R$ 11,000.00. The other values result from common reasoning errors: R$ 10,666.67 comes from someone who also deducted the amortization of installment k itself; R$ 12,000.00 comes from someone who kept the initial balance (did not deduct amortization already paid); R$ 11,333.33 comes from someone who deducted one fewer amortization payment. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un préstamo de R$ 12.000 se paga en 36 cuotas mensuales mediante el Sistema de Amortización Constante (SAC), con intereses del 2% mensual sobre el saldo pendiente; la primera cuota vence un mes después de la contratación. ¿Cuál es el saldo pendiente inmediatamente antes del pago de la cuota 4?",
+          "options": [
+            "R$ 11.000,00",
+            "R$ 11.333,33",
+            "R$ 12.000,00",
+            "R$ 10.666,67"
+          ],
+          "explanation": "Resolución: Amortización = 333,33; ya se pagaron 3 cuotas → saldo = 12.000,00 − 3·333,33 = 11.000,00. El valor correcto es R$ 11.000,00. Los demás valores provienen de errores comunes de razonamiento: R$ 10.666,67 resulta de quien dedujo también la amortización de la propia cuota k; R$ 12.000,00 resulta de quien mantuvo el saldo inicial (no dedujo las amortizaciones ya pagadas); R$ 11.333,33 resulta de quien dedujo una amortización de menos. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "a7c26403-f8ab-f524-6d80-66cdca27c667",
+      "source_hash": "f3fbae972234fe213708b19f70dc2492",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "preco_antes_aumento",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Após um aumento de 25%, o preço de um produto passou a ser R$ 312,50. Qual era o preço antes do aumento?",
+        "options": [
+          "R$ 250,00",
+          "R$ 275,00",
+          "R$ 287,50",
+          "R$ 234,38"
+        ],
+        "explanation": "Resolução: preço inicial = 312,50/1,25 = 250,00. O valor correto é R$ 250,00. Os demais valores vêm de erros comuns de raciocínio: R$ 234,38 resulta de quem descontou 25% do preço final em vez de dividir pelo fator; R$ 287,50 resulta de quem subtraiu o percentual como se fosse valor em reais; R$ 275,00 resulta de quem somou o percentual ao preço original calculado. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "After a 25% increase, a product's price became R$ 312.50. What was the price before the increase?",
+          "options": [
+            "R$ 250.00",
+            "R$ 275.00",
+            "R$ 287.50",
+            "R$ 234.38"
+          ],
+          "explanation": "Solution: initial price = 312.50/1.25 = 250.00. The correct value is R$ 250.00. The other values result from common reasoning errors: R$ 234.38 comes from someone who deducted 25% from the final price instead of dividing by the factor; R$ 287.50 comes from someone who subtracted the percentage as if it were an amount in reais; R$ 275.00 comes from someone who added the percentage to the calculated original price. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Después de un aumento del 25%, el precio de un producto pasó a ser R$ 312,50. ¿Cuál era el precio antes del aumento?",
+          "options": [
+            "R$ 250,00",
+            "R$ 275,00",
+            "R$ 287,50",
+            "R$ 234,38"
+          ],
+          "explanation": "Resolución: precio inicial = 312,50/1,25 = 250,00. El valor correcto es R$ 250,00. Los demás valores provienen de errores comunes de razonamiento: R$ 234,38 resulta de quien descontó el 25% del precio final en lugar de dividir entre el factor; R$ 287,50 resulta de quien restó el porcentaje como si fuera un importe en reales; R$ 275,00 resulta de quien sumó el porcentaje al precio original calculado. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "a8cd4347-49b1-a8cf-4d73-e05aa085e39b",
+      "source_hash": "9cc5dd5ab93b2b91f0a3bd3bee93dcd8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "valor_presente",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um bem é financiado em 3 prestações mensais iguais e postecipadas de R$ 500, com taxa de 2% ao mês (juros compostos). Qual é o valor à vista equivalente? (Fator de valor presente a 2% por 3 meses = 2,8839.)",
+        "options": [
+          "R$ 25.000,00",
+          "R$ 1.530,20",
+          "R$ 1.500,00",
+          "R$ 1.441,95"
+        ],
+        "explanation": "Resolução: PV = PMT · fator = 500 · 2,8839 = 1.441,95. O valor correto é R$ 1.441,95. Os demais valores vêm de erros comuns de raciocínio: R$ 1.500,00 resulta de quem somou as prestações, sem descontar os juros; R$ 1.530,20 resulta de quem calculou o valor futuro em vez do presente; R$ 25.000,00 resulta de quem tratou a série como perpetuidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An asset is financed in 3 equal monthly end-of-period installments of R$ 500, at 2% monthly compound interest. What is the equivalent cash price? (Present value factor at 2% for 3 months = 2.8839.)",
+          "options": [
+            "R$ 25,000.00",
+            "R$ 1,530.20",
+            "R$ 1,500.00",
+            "R$ 1,441.95"
+          ],
+          "explanation": "Solution: PV = PMT · factor = 500 · 2.8839 = 1,441.95. The correct value is R$ 1,441.95. The other values result from common reasoning errors: R$ 1,500.00 comes from someone who added the installments without discounting interest; R$ 1,530.20 comes from someone who calculated future value instead of present value; R$ 25,000.00 comes from someone who treated the series as a perpetuity. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un bien se financia en 3 cuotas mensuales iguales y vencidas de R$ 500, con una tasa del 2% mensual (interés compuesto). ¿Cuál es el precio equivalente al contado? (Factor de valor presente al 2% durante 3 meses = 2,8839.)",
+          "options": [
+            "R$ 25.000,00",
+            "R$ 1.530,20",
+            "R$ 1.500,00",
+            "R$ 1.441,95"
+          ],
+          "explanation": "Resolución: PV = PMT · factor = 500 · 2,8839 = 1.441,95. El valor correcto es R$ 1.441,95. Los demás valores provienen de errores comunes de razonamiento: R$ 1.500,00 resulta de quien sumó las cuotas sin descontar los intereses; R$ 1.530,20 resulta de quien calculó el valor futuro en lugar del presente; R$ 25.000,00 resulta de quien trató la serie como una perpetuidad. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "afb9e519-bf35-a62a-5b18-775ff2f2c777",
+      "source_hash": "f0c91cf8961b01b333aa20abc68bd4a6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "ganho_real",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um trabalhador teve reajuste salarial de 9% em um ano em que a inflação foi de 6%. Qual foi o ganho real do salário, em %? (Arredonde para duas casas decimais.)",
+        "options": [
+          "3,00%",
+          "3,75%",
+          "2,83%",
+          "8,49%"
+        ],
+        "explanation": "Resolução: (1 + 0,09)/(1 + 0,06) − 1 = 0,0283 → 2,83%. O valor correto é 2,83%. Os demais valores vêm de erros comuns de raciocínio: 3,00% resulta de quem subtraiu as taxas em vez de dividir os fatores de correção; 8,49% resulta de quem dividiu a taxa de reajuste pelo fator de inflação sem subtrair 1; 3,75% resulta de quem inverteu os fatores de correção e somou 1 ponto. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A worker received a 9% salary increase in a year when inflation was 6%. What was the real salary gain, as a percentage? (Round to two decimal places.)",
+          "options": [
+            "3.00%",
+            "3.75%",
+            "2.83%",
+            "8.49%"
+          ],
+          "explanation": "Solution: (1 + 0.09)/(1 + 0.06) − 1 = 0.0283 → 2.83%. The correct value is 2.83%. The other values result from common reasoning errors: 3.00% comes from someone who subtracted the rates instead of dividing the adjustment factors; 8.49% comes from someone who divided the adjustment rate by the inflation factor without subtracting 1; 3.75% comes from someone who inverted the adjustment factors and added 1 percentage point. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un trabajador recibió un aumento salarial del 9% en un año en que la inflación fue del 6%. ¿Cuál fue la ganancia real del salario, en porcentaje? (Redondea a dos decimales.)",
+          "options": [
+            "3,00%",
+            "3,75%",
+            "2,83%",
+            "8,49%"
+          ],
+          "explanation": "Resolución: (1 + 0,09)/(1 + 0,06) − 1 = 0,0283 → 2,83%. El valor correcto es 2,83%. Los demás valores provienen de errores comunes de razonamiento: 3,00% resulta de quien restó las tasas en lugar de dividir los factores de corrección; 8,49% resulta de quien dividió la tasa de reajuste entre el factor de inflación sin restar 1; 3,75% resulta de quien invirtió los factores de corrección y sumó 1 punto porcentual. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "b4c5438a-9798-9b87-6b85-30171e95f437",
+      "source_hash": "ac0fe7cc4c5556541859e0713fd6f8e2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "preco_antes_aumento",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Após um aumento de 30%, o preço de um produto passou a ser R$ 65,00. Qual era o preço antes do aumento?",
+        "options": [
+          "R$ 45,50",
+          "R$ 35,00",
+          "R$ 80,00",
+          "R$ 50,00"
+        ],
+        "explanation": "Resolução: preço inicial = 65,00/1,30 = 50,00. O valor correto é R$ 50,00. Os demais valores vêm de erros comuns de raciocínio: R$ 45,50 resulta de quem descontou 30% do preço final em vez de dividir pelo fator; R$ 35,00 resulta de quem subtraiu o percentual como se fosse valor em reais; R$ 80,00 resulta de quem somou o percentual ao preço original calculado. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "After a 30% increase, a product's price became R$ 65.00. What was the price before the increase?",
+          "options": [
+            "R$ 45.50",
+            "R$ 35.00",
+            "R$ 80.00",
+            "R$ 50.00"
+          ],
+          "explanation": "Solution: initial price = 65.00/1.30 = 50.00. The correct value is R$ 50.00. The other values result from common reasoning errors: R$ 45.50 comes from someone who deducted 30% from the final price instead of dividing by the factor; R$ 35.00 comes from someone who subtracted the percentage as if it were an amount in reais; R$ 80.00 comes from someone who added the percentage to the calculated original price. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Después de un aumento del 30%, el precio de un producto pasó a ser R$ 65,00. ¿Cuál era el precio antes del aumento?",
+          "options": [
+            "R$ 45,50",
+            "R$ 35,00",
+            "R$ 80,00",
+            "R$ 50,00"
+          ],
+          "explanation": "Resolución: precio inicial = 65,00/1,30 = 50,00. El valor correcto es R$ 50,00. Los demás valores provienen de errores comunes de razonamiento: R$ 45,50 resulta de quien descontó el 30% del precio final en lugar de dividir entre el factor; R$ 35,00 resulta de quien restó el porcentaje como si fuera un importe en reales; R$ 80,00 resulta de quien sumó el porcentaje al precio original calculado. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "bdb982fe-aa70-b083-c3b0-9077148aff10",
+      "source_hash": "bd1b16bf9f0c3c63e4437f8d086fb8cc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "preco_antes_aumento",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Após um aumento de 25%, o preço de um produto passou a ser R$ 150,00. Qual era o preço antes do aumento?",
+        "options": [
+          "R$ 120,00",
+          "R$ 125,00",
+          "R$ 145,00",
+          "R$ 112,50"
+        ],
+        "explanation": "Resolução: preço inicial = 150,00/1,25 = 120,00. O valor correto é R$ 120,00. Os demais valores vêm de erros comuns de raciocínio: R$ 112,50 resulta de quem descontou 25% do preço final em vez de dividir pelo fator; R$ 125,00 resulta de quem subtraiu o percentual como se fosse valor em reais; R$ 145,00 resulta de quem somou o percentual ao preço original calculado. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "After a 25% increase, a product's price became R$ 150.00. What was the price before the increase?",
+          "options": [
+            "R$ 120.00",
+            "R$ 125.00",
+            "R$ 145.00",
+            "R$ 112.50"
+          ],
+          "explanation": "Solution: initial price = 150.00/1.25 = 120.00. The correct value is R$ 120.00. The other values result from common reasoning errors: R$ 112.50 comes from someone who deducted 25% from the final price instead of dividing by the factor; R$ 125.00 comes from someone who subtracted the percentage as if it were an amount in reais; R$ 145.00 comes from someone who added the percentage to the calculated original price. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Después de un aumento del 25%, el precio de un producto pasó a ser R$ 150,00. ¿Cuál era el precio antes del aumento?",
+          "options": [
+            "R$ 120,00",
+            "R$ 125,00",
+            "R$ 145,00",
+            "R$ 112,50"
+          ],
+          "explanation": "Resolución: precio inicial = 150,00/1,25 = 120,00. El valor correcto es R$ 120,00. Los demás valores provienen de errores comunes de razonamiento: R$ 112,50 resulta de quien descontó el 25% del precio final en lugar de dividir entre el factor; R$ 125,00 resulta de quien restó el porcentaje como si fuera un importe en reales; R$ 145,00 resulta de quien sumó el porcentaje al precio original calculado. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "c7413603-50c5-1792-16d0-cdd42e875e09",
+      "source_hash": "d091f1e1d67db4f8b106a138631d1adc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "ganho_real",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um trabalhador teve reajuste salarial de 7% em um ano em que a inflação foi de 4%. Qual foi o ganho real do salário, em %? (Arredonde para duas casas decimais.)",
+        "options": [
+          "3,80%",
+          "3,00%",
+          "2,88%",
+          "6,73%"
+        ],
+        "explanation": "Resolução: (1 + 0,07)/(1 + 0,04) − 1 = 0,0288 → 2,88%. O valor correto é 2,88%. Os demais valores vêm de erros comuns de raciocínio: 3,00% resulta de quem subtraiu as taxas em vez de dividir os fatores de correção; 6,73% resulta de quem dividiu a taxa de reajuste pelo fator de inflação sem subtrair 1; 3,80% resulta de quem inverteu os fatores de correção e somou 1 ponto. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A worker received a 7% salary increase in a year when inflation was 4%. What was the real salary gain, as a percentage? (Round to two decimal places.)",
+          "options": [
+            "3.80%",
+            "3.00%",
+            "2.88%",
+            "6.73%"
+          ],
+          "explanation": "Solution: (1 + 0.07)/(1 + 0.04) − 1 = 0.0288 → 2.88%. The correct value is 2.88%. The other values result from common reasoning errors: 3.00% comes from someone who subtracted the rates instead of dividing the adjustment factors; 6.73% comes from someone who divided the adjustment rate by the inflation factor without subtracting 1; 3.80% comes from someone who inverted the adjustment factors and added 1 percentage point. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un trabajador recibió un aumento salarial del 7% en un año en que la inflación fue del 4%. ¿Cuál fue la ganancia real del salario, en porcentaje? (Redondea a dos decimales.)",
+          "options": [
+            "3,80%",
+            "3,00%",
+            "2,88%",
+            "6,73%"
+          ],
+          "explanation": "Resolución: (1 + 0,07)/(1 + 0,04) − 1 = 0,0288 → 2,88%. El valor correcto es 2,88%. Los demás valores provienen de errores comunes de razonamiento: 3,00% resulta de quien restó las tasas en lugar de dividir los factores de corrección; 6,73% resulta de quien dividió la tasa de reajuste entre el factor de inflación sin restar 1; 3,80% resulta de quien invirtió los factores de corrección y sumó 1 punto porcentual. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "cb1f0d3e-34d1-8a84-4ffa-cf2fb2da6b3e",
+      "source_hash": "f49af5c32090b2671ea1269dc53aa73f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "taxa_mensal",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um título rende 12% ao ano, em juros compostos. Dado: (1 + 0,12)^(1/12) = 1,0095. Qual é a taxa mensal equivalente, em %?",
+        "options": [
+          "0,95%",
+          "289,60%",
+          "1,00%",
+          "100,95%"
+        ],
+        "explanation": "Resolução: i mensal = (1 + 0,12)^(1/12) − 1 = 1,0095 − 1 = 0,0095 → 0,95% ao mês. O valor correto é 0,95%. Os demais valores vêm de erros comuns de raciocínio: 1,00% resulta de quem dividiu a taxa anual por 12 (regime simples); 289,60% resulta de quem elevou a 12 em vez de extrair a raiz de índice 12; 100,95% resulta de quem extraiu a raiz de índice 12 mas esqueceu de subtrair 1 (100%). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A bond yields 12% annually under compound interest. Given: (1 + 0.12)^(1/12) = 1.0095. What is the equivalent monthly rate, as a percentage?",
+          "options": [
+            "0.95%",
+            "289.60%",
+            "1.00%",
+            "100.95%"
+          ],
+          "explanation": "Solution: Monthly i = (1 + 0.12)^(1/12) − 1 = 1.0095 − 1 = 0.0095 → 0.95% per month. The correct value is 0.95%. The other values result from common reasoning errors: 1.00% comes from someone who divided the annual rate by 12 (simple interest); 289.60% comes from someone who raised to the 12th power instead of taking the 12th root; 100.95% comes from someone who took the 12th root but forgot to subtract 1 (100%). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un título rinde el 12% anual a interés compuesto. Dado: (1 + 0,12)^(1/12) = 1,0095. ¿Cuál es la tasa mensual equivalente, en porcentaje?",
+          "options": [
+            "0,95%",
+            "289,60%",
+            "1,00%",
+            "100,95%"
+          ],
+          "explanation": "Resolución: i mensual = (1 + 0,12)^(1/12) − 1 = 1,0095 − 1 = 0,0095 → 0,95% al mes. El valor correcto es 0,95%. Los demás valores provienen de errores comunes de razonamiento: 1,00% resulta de quien dividió la tasa anual entre 12 (interés simple); 289,60% resulta de quien elevó a 12 en lugar de extraer la raíz de índice 12; 100,95% resulta de quien extrajo la raíz de índice 12 pero olvidó restar 1 (100%). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "dbbd3b82-b946-9b95-5767-3672df00529d",
+      "source_hash": "2a5a83dc5eb3510515d1e33477628198",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "sac_parcela",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um financiamento de R$ 24.000 é pago em 24 parcelas mensais pelo Sistema de Amortização Constante (SAC), com juros de 1% ao mês sobre o saldo devedor; a 1ª parcela vence um mês após a contratação. Qual é o valor da 3ª parcela?",
+        "options": [
+          "R$ 1.220,00",
+          "R$ 1.129,76",
+          "R$ 1.240,00",
+          "R$ 1.000,00"
+        ],
+        "explanation": "Resolução: Amortização = 24.000/24 = 1.000,00; saldo antes da parcela 3 = 22.000,00; juros = 220,00; parcela = 1.220,00. O valor correto é R$ 1.220,00. Os demais valores vêm de erros comuns de raciocínio: R$ 1.240,00 resulta de quem calculou os juros sobre o saldo inicial (valor da 1ª parcela); R$ 1.000,00 resulta de quem informou apenas a amortização, sem os juros; R$ 1.129,76 resulta de quem usou a parcela fixa do sistema Price. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A loan of R$ 24,000 is repaid in 24 monthly installments under the Constant Amortization System (SAC), with interest of 1% per month on the outstanding balance; the first installment is due one month after signing. What is the amount of installment 3?",
+          "options": [
+            "R$ 1,220.00",
+            "R$ 1,129.76",
+            "R$ 1,240.00",
+            "R$ 1,000.00"
+          ],
+          "explanation": "Solution: Amortization = 24,000/24 = 1,000.00; balance before installment 3 = 22,000.00; interest = 220.00; installment = 1,220.00. The correct value is R$ 1,220.00. The other values result from common reasoning errors: R$ 1,240.00 comes from someone who calculated interest on the initial balance (first installment amount); R$ 1,000.00 comes from someone who reported only amortization, without interest; R$ 1,129.76 comes from someone who used the fixed installment of the Price system. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un préstamo de R$ 24.000 se paga en 24 cuotas mensuales mediante el Sistema de Amortización Constante (SAC), con intereses del 1% mensual sobre el saldo pendiente; la primera cuota vence un mes después de la contratación. ¿Cuál es el importe de la cuota 3?",
+          "options": [
+            "R$ 1.220,00",
+            "R$ 1.129,76",
+            "R$ 1.240,00",
+            "R$ 1.000,00"
+          ],
+          "explanation": "Resolución: Amortización = 24.000/24 = 1.000,00; saldo antes de la cuota 3 = 22.000,00; intereses = 220,00; cuota = 1.220,00. El valor correcto es R$ 1.220,00. Los demás valores provienen de errores comunes de razonamiento: R$ 1.240,00 resulta de quien calculó los intereses sobre el saldo inicial (importe de la primera cuota); R$ 1.000,00 resulta de quien indicó solo la amortización, sin intereses; R$ 1.129,76 resulta de quien usó la cuota fija del sistema francés (Price). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "e0e1f7f6-6b53-d591-d6ab-9703eff81cfa",
+      "source_hash": "ca8867ab17e5b8e0bdd66131f8260365",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "taxa_anual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma aplicação rende 4,0% ao mês, em juros compostos. Dado: (1 + 0,040)¹² = 1,6010. Qual é a taxa anual equivalente, em %?",
+        "options": [
+          "160,10%",
+          "60,10%",
+          "26,53%",
+          "48,00%"
+        ],
+        "explanation": "Resolução: i anual = (1 + 0,040)¹² − 1 = 1,6010 − 1 = 0,6010 → 60,10% ao ano. O valor correto é 60,10%. Os demais valores vêm de erros comuns de raciocínio: 48,00% resulta de quem multiplicou a taxa mensal por 12 (regime simples); 160,10% resulta de quem informou o fator de capitalização em percentual, sem subtrair 100%; 26,53% resulta de quem capitalizou por 6 períodos em vez de 12. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An investment yields 4.0% per month under compound interest. Given: (1 + 0.040)¹² = 1.6010. What is the equivalent annual rate, as a percentage?",
+          "options": [
+            "160.10%",
+            "60.10%",
+            "26.53%",
+            "48.00%"
+          ],
+          "explanation": "Solution: Annual i = (1 + 0.040)¹² − 1 = 1.6010 − 1 = 0.6010 → 60.10% per year. The correct value is 60.10%. The other values result from common reasoning errors: 48.00% comes from someone who multiplied the monthly rate by 12 (simple interest); 160.10% comes from someone who reported the compounding factor as a percentage without subtracting 100%; 26.53% comes from someone who compounded for 6 periods instead of 12. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una inversión rinde el 4,0% mensual a interés compuesto. Dado: (1 + 0,040)¹² = 1,6010. ¿Cuál es la tasa anual equivalente, en porcentaje?",
+          "options": [
+            "160,10%",
+            "60,10%",
+            "26,53%",
+            "48,00%"
+          ],
+          "explanation": "Resolución: i anual = (1 + 0,040)¹² − 1 = 1,6010 − 1 = 0,6010 → 60,10% al año. El valor correcto es 60,10%. Los demás valores provienen de errores comunes de razonamiento: 48,00% resulta de quien multiplicó la tasa mensual por 12 (interés simple); 160,10% resulta de quien indicó el factor de capitalización como porcentaje sin restar el 100%; 26,53% resulta de quien capitalizó durante 6 períodos en lugar de 12. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "e3700b0f-9072-9ea1-d041-d4b1d9aac68e",
+      "source_hash": "2f3ca213e20aa306ee1a7ae42eb31fd4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "valor_presente",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um bem é financiado em 4 prestações mensais iguais e postecipadas de R$ 100, com taxa de 5% ao mês (juros compostos). Qual é o valor à vista equivalente? (Fator de valor presente a 5% por 4 meses = 3,5460.)",
+        "options": [
+          "R$ 431,01",
+          "R$ 2.000,00",
+          "R$ 400,00",
+          "R$ 354,60"
+        ],
+        "explanation": "Resolução: PV = PMT · fator = 100 · 3,5460 = 354,60. O valor correto é R$ 354,60. Os demais valores vêm de erros comuns de raciocínio: R$ 400,00 resulta de quem somou as prestações, sem descontar os juros; R$ 431,01 resulta de quem calculou o valor futuro em vez do presente; R$ 2.000,00 resulta de quem tratou a série como perpetuidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An asset is financed in 4 equal monthly end-of-period installments of R$ 100, at 5% monthly compound interest. What is the equivalent cash price? (Present value factor at 5% for 4 months = 3.5460.)",
+          "options": [
+            "R$ 431.01",
+            "R$ 2,000.00",
+            "R$ 400.00",
+            "R$ 354.60"
+          ],
+          "explanation": "Solution: PV = PMT · factor = 100 · 3.5460 = 354.60. The correct value is R$ 354.60. The other values result from common reasoning errors: R$ 400.00 comes from someone who added the installments without discounting interest; R$ 431.01 comes from someone who calculated future value instead of present value; R$ 2,000.00 comes from someone who treated the series as a perpetuity. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un bien se financia en 4 cuotas mensuales iguales y vencidas de R$ 100, con una tasa del 5% mensual (interés compuesto). ¿Cuál es el precio equivalente al contado? (Factor de valor presente al 5% durante 4 meses = 3,5460.)",
+          "options": [
+            "R$ 431,01",
+            "R$ 2.000,00",
+            "R$ 400,00",
+            "R$ 354,60"
+          ],
+          "explanation": "Resolución: PV = PMT · factor = 100 · 3,5460 = 354,60. El valor correcto es R$ 354,60. Los demás valores provienen de errores comunes de razonamiento: R$ 400,00 resulta de quien sumó las cuotas sin descontar los intereses; R$ 431,01 resulta de quien calculó el valor futuro en lugar del presente; R$ 2.000,00 resulta de quien trató la serie como una perpetuidad. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "e4e43714-9d9a-25ae-abe1-cb834643d925",
+      "source_hash": "5e1acb9d24d4c3eb4f3fb34bfd4bd4a2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "taxa_anual",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma aplicação rende 3,0% ao mês, em juros compostos. Dado: (1 + 0,030)¹² = 1,4258. Qual é a taxa anual equivalente, em %?",
+        "options": [
+          "42,58%",
+          "142,58%",
+          "19,41%",
+          "36,00%"
+        ],
+        "explanation": "Resolução: i anual = (1 + 0,030)¹² − 1 = 1,4258 − 1 = 0,4258 → 42,58% ao ano. O valor correto é 42,58%. Os demais valores vêm de erros comuns de raciocínio: 36,00% resulta de quem multiplicou a taxa mensal por 12 (regime simples); 142,58% resulta de quem informou o fator de capitalização em percentual, sem subtrair 100%; 19,41% resulta de quem capitalizou por 6 períodos em vez de 12. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An investment yields 3.0% per month under compound interest. Given: (1 + 0.030)¹² = 1.4258. What is the equivalent annual rate, as a percentage?",
+          "options": [
+            "42.58%",
+            "142.58%",
+            "19.41%",
+            "36.00%"
+          ],
+          "explanation": "Solution: Annual i = (1 + 0.030)¹² − 1 = 1.4258 − 1 = 0.4258 → 42.58% per year. The correct value is 42.58%. The other values result from common reasoning errors: 36.00% comes from someone who multiplied the monthly rate by 12 (simple interest); 142.58% comes from someone who reported the compounding factor as a percentage without subtracting 100%; 19.41% comes from someone who compounded for 6 periods instead of 12. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una inversión rinde el 3,0% mensual a interés compuesto. Dado: (1 + 0,030)¹² = 1,4258. ¿Cuál es la tasa anual equivalente, en porcentaje?",
+          "options": [
+            "42,58%",
+            "142,58%",
+            "19,41%",
+            "36,00%"
+          ],
+          "explanation": "Resolución: i anual = (1 + 0,030)¹² − 1 = 1,4258 − 1 = 0,4258 → 42,58% al año. El valor correcto es 42,58%. Los demás valores provienen de errores comunes de razonamiento: 36,00% resulta de quien multiplicó la tasa mensual por 12 (interés simple); 142,58% resulta de quien indicó el factor de capitalización como porcentaje sin restar el 100%; 19,41% resulta de quien capitalizó durante 6 períodos en lugar de 12. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "e7baac6c-d481-a372-d5d8-f6b4681ed393",
+      "source_hash": "e27a608bf3888164daa4c795c5ea7af1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "valor_presente",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um bem é financiado em 4 prestações mensais iguais e postecipadas de R$ 100, com taxa de 1% ao mês (juros compostos). Qual é o valor à vista equivalente? (Fator de valor presente a 1% por 4 meses = 3,9020.)",
+        "options": [
+          "R$ 406,04",
+          "R$ 10.000,00",
+          "R$ 400,00",
+          "R$ 390,20"
+        ],
+        "explanation": "Resolução: PV = PMT · fator = 100 · 3,9020 = 390,20. O valor correto é R$ 390,20. Os demais valores vêm de erros comuns de raciocínio: R$ 400,00 resulta de quem somou as prestações, sem descontar os juros; R$ 406,04 resulta de quem calculou o valor futuro em vez do presente; R$ 10.000,00 resulta de quem tratou a série como perpetuidade. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An asset is financed in 4 equal monthly end-of-period installments of R$ 100, at 1% monthly compound interest. What is the equivalent cash price? (Present value factor at 1% for 4 months = 3.9020.)",
+          "options": [
+            "R$ 406.04",
+            "R$ 10,000.00",
+            "R$ 400.00",
+            "R$ 390.20"
+          ],
+          "explanation": "Solution: PV = PMT · factor = 100 · 3.9020 = 390.20. The correct value is R$ 390.20. The other values result from common reasoning errors: R$ 400.00 comes from someone who added the installments without discounting interest; R$ 406.04 comes from someone who calculated future value instead of present value; R$ 10,000.00 comes from someone who treated the series as a perpetuity. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un bien se financia en 4 cuotas mensuales iguales y vencidas de R$ 100, con una tasa del 1% mensual (interés compuesto). ¿Cuál es el precio equivalente al contado? (Factor de valor presente al 1% durante 4 meses = 3,9020.)",
+          "options": [
+            "R$ 406,04",
+            "R$ 10.000,00",
+            "R$ 400,00",
+            "R$ 390,20"
+          ],
+          "explanation": "Resolución: PV = PMT · factor = 100 · 3,9020 = 390,20. El valor correcto es R$ 390,20. Los demás valores provienen de errores comunes de razonamiento: R$ 400,00 resulta de quien sumó las cuotas sin descontar los intereses; R$ 406,04 resulta de quien calculó el valor futuro en lugar del presente; R$ 10.000,00 resulta de quien trató la serie como una perpetuidad. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "f8fcdb86-de78-d30a-ee3b-43f99e89d6ba",
+      "source_hash": "7fc4a8595f389499fe4ae04981265b9b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "educacao_financeira",
+      "family": "salario_real",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um trabalhador recebe R$ 3.500 por mês, e os preços subiram 12% no período sem reajuste do salário. Qual é o valor do salário em reais de poder de compra do período anterior?",
+        "options": [
+          "R$ 3.488,00",
+          "R$ 3.920,00",
+          "R$ 3.080,00",
+          "R$ 3.125,00"
+        ],
+        "explanation": "Resolução: Salário real = 3.500/1,12 = R$ 3.125,00. O valor correto é R$ 3.125,00. Os demais valores vêm de erros comuns de raciocínio: R$ 3.080,00 resulta de quem descontou a inflação diretamente do salário em vez de dividir pelo fator de preços; R$ 3.488,00 resulta de quem subtraiu o percentual como se fosse valor em reais; R$ 3.920,00 resulta de quem multiplicou pelo fator de inflação em vez de dividir. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A worker earns R$ 3,500 per month, and prices increased by 12% during the period without a salary adjustment. What is the salary worth in reais of the previous period's purchasing power?",
+          "options": [
+            "R$ 3,488.00",
+            "R$ 3,920.00",
+            "R$ 3,080.00",
+            "R$ 3,125.00"
+          ],
+          "explanation": "Solution: Real salary = 3,500/1.12 = R$ 3,125.00. The correct value is R$ 3,125.00. The other values result from common reasoning errors: R$ 3,080.00 comes from someone who deducted inflation directly from salary instead of dividing by the price factor; R$ 3,488.00 comes from someone who subtracted the percentage as if it were an amount in reais; R$ 3,920.00 comes from someone who multiplied by the inflation factor instead of dividing. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un trabajador recibe R$ 3.500 al mes y los precios subieron un 12% durante el período sin un reajuste salarial. ¿Cuál es el valor del salario en reales con el poder adquisitivo del período anterior?",
+          "options": [
+            "R$ 3.488,00",
+            "R$ 3.920,00",
+            "R$ 3.080,00",
+            "R$ 3.125,00"
+          ],
+          "explanation": "Resolución: Salario real = 3.500/1,12 = R$ 3.125,00. El valor correcto es R$ 3.125,00. Los demás valores provienen de errores comunes de razonamiento: R$ 3.080,00 resulta de quien descontó la inflación directamente del salario en lugar de dividir entre el factor de precios; R$ 3.488,00 resulta de quien restó el porcentaje como si fuera un importe en reales; R$ 3.920,00 resulta de quien multiplicó por el factor de inflación en lugar de dividir. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "fb4a9a1a-95df-7820-bd5a-72a5aab6f073",
+      "source_hash": "8daba5661039bade3fc554dd9a64223a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "taxa_mensal",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um título rende 6% ao ano, em juros compostos. Dado: (1 + 0,06)^(1/12) = 1,0049. Qual é a taxa mensal equivalente, em %?",
+        "options": [
+          "100,49%",
+          "101,22%",
+          "0,50%",
+          "0,49%"
+        ],
+        "explanation": "Resolução: i mensal = (1 + 0,06)^(1/12) − 1 = 1,0049 − 1 = 0,0049 → 0,49% ao mês. O valor correto é 0,49%. Os demais valores vêm de erros comuns de raciocínio: 0,50% resulta de quem dividiu a taxa anual por 12 (regime simples); 101,22% resulta de quem elevou a 12 em vez de extrair a raiz de índice 12; 100,49% resulta de quem extraiu a raiz de índice 12 mas esqueceu de subtrair 1 (100%). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A bond yields 6% annually under compound interest. Given: (1 + 0.06)^(1/12) = 1.0049. What is the equivalent monthly rate, as a percentage?",
+          "options": [
+            "100.49%",
+            "101.22%",
+            "0.50%",
+            "0.49%"
+          ],
+          "explanation": "Solution: Monthly i = (1 + 0.06)^(1/12) − 1 = 1.0049 − 1 = 0.0049 → 0.49% per month. The correct value is 0.49%. The other values result from common reasoning errors: 0.50% comes from someone who divided the annual rate by 12 (simple interest); 101.22% comes from someone who raised to the 12th power instead of taking the 12th root; 100.49% comes from someone who took the 12th root but forgot to subtract 1 (100%). Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un título rinde el 6% anual a interés compuesto. Dado: (1 + 0,06)^(1/12) = 1,0049. ¿Cuál es la tasa mensual equivalente, en porcentaje?",
+          "options": [
+            "100,49%",
+            "101,22%",
+            "0,50%",
+            "0,49%"
+          ],
+          "explanation": "Resolución: i mensual = (1 + 0,06)^(1/12) − 1 = 1,0049 − 1 = 0,0049 → 0,49% al mes. El valor correcto es 0,49%. Los demás valores provienen de errores comunes de razonamiento: 0,50% resulta de quien dividió la tasa anual entre 12 (interés simple); 101,22% resulta de quien elevó a 12 en lugar de extraer la raíz de índice 12; 100,49% resulta de quien extrajo la raíz de índice 12 pero olvidó restar 1 (100%). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    },
+    {
+      "question_id": "fd2df9ef-8b73-6f35-91ed-9b1c45256590",
+      "source_hash": "457f31dc74446e584b2ee3949acb29f2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "matematica_financeira",
+      "family": "desconto_racional",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um título de R$ 2.000 vence em 6 meses. Com desconto racional (por dentro) simples à taxa de 4% ao mês, qual é o valor atual do título?",
+        "options": [
+          "R$ 1.612,90",
+          "R$ 2.480,00",
+          "R$ 1.520,00",
+          "R$ 1.580,63"
+        ],
+        "explanation": "Resolução: Vr = N/(1 + i·n) = 2.000/(1 + 0,04·6) = 1.612,90. O valor correto é R$ 1.612,90. Os demais valores vêm de erros comuns de raciocínio: R$ 1.520,00 resulta de quem aplicou o desconto comercial (por fora) em vez do racional; R$ 1.580,63 resulta de quem aplicou o desconto composto em vez do simples; R$ 2.480,00 resulta de quem capitalizou o valor em vez de descontá-lo. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A security with face value R$ 2,000 matures in 6 months. With simple rational discount (discount on present value) at 4% per month, what is its present value?",
+          "options": [
+            "R$ 1,612.90",
+            "R$ 2,480.00",
+            "R$ 1,520.00",
+            "R$ 1,580.63"
+          ],
+          "explanation": "Solution: Vr = N/(1 + i·n) = 2,000/(1 + 0.04·6) = 1,612.90. The correct value is R$ 1,612.90. The other values result from common reasoning errors: R$ 1,520.00 comes from someone who applied commercial discount (on face value) instead of rational discount; R$ 1,580.63 comes from someone who applied compound discount instead of simple discount; R$ 2,480.00 comes from someone who capitalized the amount instead of discounting it. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un título de R$ 2.000 vence en 6 meses. Con descuento racional simple (por dentro) a una tasa del 4% mensual, ¿cuál es el valor actual del título?",
+          "options": [
+            "R$ 1.612,90",
+            "R$ 2.480,00",
+            "R$ 1.520,00",
+            "R$ 1.580,63"
+          ],
+          "explanation": "Resolución: Vr = N/(1 + i·n) = 2.000/(1 + 0,04·6) = 1.612,90. El valor correcto es R$ 1.612,90. Los demás valores provienen de errores comunes de razonamiento: R$ 1.520,00 resulta de quien aplicó el descuento comercial (por fuera) en lugar del racional; R$ 1.580,63 resulta de quien aplicó el descuento compuesto en lugar del simple; R$ 2.480,00 resulta de quien capitalizó el importe en lugar de descontarlo. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true
+      }
+    }
+  ]
+}
