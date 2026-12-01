@@ -1,0 +1,495 @@
+{
+  "batch_id": "chatgpt-civil-031",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Manual EN/ES translation preserving Brazilian civil law terminology. No current-law audit. Independent linguistic and global duplicate review pending.",
+  "count": 10,
+  "translations_count": 20,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "0b5ed1e2-37ee-20b0-6454-f7598376b635",
+      "source_hash": "9a366663a7463b978f9bbc2dec988c56",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_civil",
+      "family": "direito_civil_conceitual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Casados sob o regime da comunhão parcial de bens, durante o casamento Ana recebeu de seus pais, por doação, um imóvel, e seu marido Bruno adquiriu a título oneroso, na constância do casamento, um veículo registrado só em seu nome. Segundo os arts. 1.659, I, e 1.660, I, do Código Civil:",
+        "options": [
+          "O imóvel doado a Ana se comunica, por ter sido recebido na constância do casamento, e o veículo de Bruno fica excluído por estar registrado apenas em nome dele.",
+          "O imóvel doado a Ana fica excluído da comunhão, e o veículo adquirido onerosamente na constância do casamento comunica-se, ainda que em nome de apenas um dos cônjuges.",
+          "Ambos os bens ficam excluídos da comunhão, pois só entram na comunhão parcial os bens adquiridos por ambos os cônjuges em conjunto e registrados em nome dos dois.",
+          "Ambos os bens se comunicam, pois no regime da comunhão parcial tudo o que for adquirido por qualquer título após o casamento entra na comunhão de bens."
+        ],
+        "explanation": "Na comunhão parcial, ficam excluídos da comunhão os bens que sobrevierem a cada cônjuge, na constância do casamento, por doação ou sucessão (art. 1.659, I), e entram na comunhão os bens adquiridos na constância do casamento por título oneroso, ainda que só em nome de um dos cônjuges (art. 1.660, I). O imóvel doado só a Ana é bem particular, e a titularidade registral do veículo não impede sua comunicação. Doação e sucessão são hipóteses expressas de exclusão da comunhão, e o regime não comunica indistintamente tudo que se adquire após o casamento. A comunicação dos bens onerosos independe de aquisição conjunta ou de registro em nome de ambos, conforme o art. 1.660, I."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Ana and Bruno are married under the partial community of property regime. During the marriage, Ana received real estate as a gift from her parents, and Bruno purchased a vehicle registered solely in his name. Under Articles 1,659(I) and 1,660(I) of the Brazilian Civil Code:",
+          "options": [
+            "The property donated to Ana becomes community property because she received it during the marriage, while Bruno's vehicle is excluded because it is registered solely in his name.",
+            "The property donated to Ana is excluded from the community property, while the vehicle acquired for consideration during the marriage is included, even if registered in only one spouse's name.",
+            "Both assets are excluded from community property because partial community covers only assets acquired jointly and registered in both spouses' names.",
+            "Both assets become community property because under partial community everything acquired on any legal basis after marriage is included."
+          ],
+          "explanation": "Under partial community, assets acquired by either spouse during marriage through gift or succession are excluded (Article 1,659(I)), whereas assets acquired for consideration during marriage are included, even if registered in only one spouse's name (Article 1,660(I)). The real estate donated solely to Ana is her separate property, and the vehicle's registered ownership does not prevent its inclusion in community property. Gifts and succession are express exclusions, and the regime does not indiscriminately include everything acquired after marriage. Inclusion of assets acquired for consideration does not depend on joint acquisition or registration in both names, as Article 1,660(I) provides."
+        },
+        {
+          "locale": "es",
+          "prompt": "Ana y Bruno están casados bajo el régimen de comunidad parcial de bienes. Durante el matrimonio, Ana recibió de sus padres un inmueble en donación y Bruno adquirió a título oneroso un vehículo registrado únicamente a su nombre. Según los arts. 1.659, I, y 1.660, I, del Código Civil brasileño:",
+          "options": [
+            "El inmueble donado a Ana se incorpora a la comunidad por haberse recibido durante el matrimonio y el vehículo de Bruno queda excluido por estar registrado únicamente a su nombre.",
+            "El inmueble donado a Ana queda excluido de la comunidad y el vehículo adquirido a título oneroso durante el matrimonio se incorpora a ella, aunque esté a nombre de un solo cónyuge.",
+            "Ambos bienes quedan excluidos de la comunidad, pues solo se incorporan a la comunidad parcial los bienes adquiridos conjuntamente por ambos cónyuges y registrados a nombre de los dos.",
+            "Ambos bienes se incorporan a la comunidad, pues en el régimen de comunidad parcial todo lo adquirido por cualquier título después del matrimonio se convierte en bien común."
+          ],
+          "explanation": "En la comunidad parcial se excluyen los bienes que adquiere cada cónyuge durante el matrimonio por donación o sucesión (art. 1.659, I), y se incorporan los adquiridos a título oneroso durante el matrimonio, aunque estén a nombre de un solo cónyuge (art. 1.660, I). El inmueble donado únicamente a Ana es un bien privativo y la titularidad registral del vehículo no impide su incorporación a la comunidad. La donación y la sucesión son supuestos expresos de exclusión, y el régimen no incorpora indistintamente todo lo adquirido tras el matrimonio. La incorporación de los bienes adquiridos a título oneroso no depende de su adquisición conjunta ni de su registro a nombre de ambos, conforme al art. 1.660, I."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "270071de-6cce-43b7-e417-a0e120221b11",
+      "source_hash": "4f04cec9b2bf31e6b4c21c988b00c1b4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_civil",
+      "family": "direito_civil_conceitual",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Carlos teve o veículo danificado em colisão causada por Daniel, em 2 de março de 2021. A culpa de Daniel é incontroversa e não houve acordo, protesto interruptivo nem causa suspensiva do prazo. Carlos propôs ação de reparação civil contra Daniel em 15 de maio de 2025. Considerando o art. 206 do Código Civil, a pretensão de Carlos está:",
+        "options": [
+          "viva, pois a reparação civil prescreve em cinco anos e a ação foi proposta antes de completados quatro anos e três meses.",
+          "viva, pois o prazo só começa a correr após o trânsito em julgado de eventual sentença penal, ainda inexistente.",
+          "prescrita, pois a reparação civil prescreve em três anos e a ação veio mais de quatro anos depois do dano.",
+          "prescrita só quanto aos danos morais, pois os danos materiais sofrem decadência e podem ser cobrados a qualquer tempo."
+        ],
+        "explanation": "O art. 206, § 3º, V, do CC fixa em três anos o prazo prescricional da pretensão de reparação civil. Contado do dano (março de 2021), terminou em março de 2024, antes do ajuizamento em maio de 2025, sem causa que o alterasse. O prazo de cinco anos não é o aplicável; a vinculação ao trânsito em julgado penal não consta do enunciado; e separar danos morais e materiais entre prescrição e decadência não tem respaldo legal."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Carlos's vehicle was damaged in a collision caused by Daniel on March 2, 2021. Daniel's fault is undisputed, and there was no settlement, formal protest interrupting the limitation period, or ground for suspending it. Carlos filed a civil damages action against Daniel on May 15, 2025. Under Article 206 of the Brazilian Civil Code, Carlos's claim is:",
+          "options": [
+            "still enforceable because civil damages claims have a five-year limitation period and the action was filed before four years and three months had elapsed.",
+            "still enforceable because the period only begins upon a final criminal judgment, which has not yet been issued.",
+            "time-barred because civil damages claims have a three-year limitation period and the action was brought more than four years after the damage occurred.",
+            "time-barred only with respect to nonpecuniary damage, because material damage is subject to forfeiture of rights and can be claimed at any time."
+          ],
+          "explanation": "Article 206, paragraph 3(V), of the Civil Code establishes a three-year limitation period for civil damages claims. Calculated from the damage (March 2021), it expired in March 2024, before the action was filed in May 2025, with no ground for altering it. The five-year period does not apply; a connection to a final criminal judgment is not established in the question; and dividing nonpecuniary and material damage between limitation and forfeiture of rights has no legal basis."
+        },
+        {
+          "locale": "es",
+          "prompt": "El vehículo de Carlos sufrió daños en una colisión causada por Daniel el 2 de marzo de 2021. La culpa de Daniel es incontrovertida y no hubo acuerdo, protesta interruptiva ni causa de suspensión del plazo. Carlos interpuso una acción de reparación civil contra Daniel el 15 de mayo de 2025. Considerando el art. 206 del Código Civil brasileño, la pretensión de Carlos está:",
+          "options": [
+            "vigente, pues la reparación civil prescribe a los cinco años y la acción se interpuso antes de cumplirse cuatro años y tres meses.",
+            "vigente, pues el plazo solo empieza a correr cuando adquiere firmeza una eventual sentencia penal, aún inexistente.",
+            "prescrita, pues la reparación civil prescribe a los tres años y la acción se interpuso más de cuatro años después del daño.",
+            "prescrita solo en cuanto a los daños morales, pues los daños materiales están sujetos a caducidad y pueden reclamarse en cualquier momento."
+          ],
+          "explanation": "El art. 206, § 3, V, del Código Civil fija en tres años el plazo de prescripción de la pretensión de reparación civil. Contado desde el daño (marzo de 2021), terminó en marzo de 2024, antes de la interposición de la acción en mayo de 2025, sin causa que lo modificara. El plazo de cinco años no es el aplicable; la vinculación con la firmeza de una sentencia penal no consta en el enunciado; y separar los daños morales y materiales entre prescripción y caducidad carece de respaldo legal."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Alternativa que combina decadência com possibilidade de cobrança a qualquer tempo é contraditória; conferir qualidade editorial.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "3561f9ff-87c3-581f-378f-8658e8c74d0a",
+      "source_hash": "d3b737e5e1b39802a414ee647fa614d7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_civil",
+      "family": "direito_civil_conceitual",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em uma relação civil comum, regida apenas pelo Código Civil, um credor pretende estender a execução ao patrimônio de uma sociedade, alegando apenas que ela integra o mesmo grupo econômico da devedora. Segundo o art. 50 do Código Civil, a desconsideração da personalidade jurídica nessa hipótese:",
+        "options": [
+          "Não é autorizada pela mera existência de grupo econômico, sem a comprovação do abuso da personalidade caracterizado por desvio de finalidade ou confusão patrimonial.",
+          "Exige apenas a demonstração da insolvência da devedora, dispensando qualquer prova de abuso da personalidade, pois a insuficiência patrimonial já basta para estender a execução.",
+          "É sempre autorizada pela existência de grupo econômico, pois as sociedades do grupo respondem solidariamente pelas dívidas de qualquer delas, sem necessidade de provar abuso.",
+          "Só pode ser decretada por iniciativa do Ministério Público, que tem legitimidade exclusiva para requerê-la, ficando vedado ao credor formular esse pedido ao juiz."
+        ],
+        "explanation": "O art. 50 do CC admite a desconsideração, a requerimento da parte ou do Ministério Público, quando houver abuso da personalidade, caracterizado pelo desvio de finalidade ou pela confusão patrimonial. O § 4º dispõe que a mera existência de grupo econômico sem a presença dos requisitos do caput não autoriza a desconsideração. Não há solidariedade automática entre sociedades do mesmo grupo no regime do art. 50; exige-se abuso da personalidade. O caput legitima a parte, ou o Ministério Público quando lhe couber intervir, e não apenas este. O texto legal exige desvio de finalidade ou confusão patrimonial; a simples insolvência ou insuficiência patrimonial não basta nesta hipótese."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In an ordinary civil relationship governed solely by the Brazilian Civil Code, a creditor seeks to extend enforcement to the assets of a company, arguing only that it belongs to the same economic group as the debtor. Under Article 50 of the Civil Code, piercing the corporate veil in this situation:",
+          "options": [
+            "Is not authorized by the mere existence of an economic group without proof of abuse of legal personality characterized by misuse of purpose or commingling of assets.",
+            "Requires only proof of the debtor's insolvency, without proof of abuse of legal personality, because insufficient assets alone suffice to extend enforcement.",
+            "Is always authorized by the existence of an economic group because group companies are jointly and severally liable for one another's debts without proof of abuse.",
+            "Can be ordered only on the initiative of the Public Prosecutor's Office, which has exclusive standing to request it, preventing the creditor from making the request to the judge."
+          ],
+          "explanation": "Article 50 of the Civil Code permits piercing the corporate veil at the request of a party or the Public Prosecutor's Office when there is abuse of legal personality characterized by misuse of purpose or commingling of assets. Paragraph 4 provides that the mere existence of an economic group without the requirements of the opening paragraph does not authorize piercing the veil. There is no automatic joint and several liability between companies in the same group under Article 50; abuse of legal personality is required. The opening paragraph grants standing to the party, or to the Public Prosecutor's Office where it is entitled to intervene, not exclusively to the latter. The law requires misuse of purpose or commingling of assets; simple insolvency or insufficient assets does not suffice in this situation."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una relación civil común, regida únicamente por el Código Civil brasileño, un acreedor pretende extender la ejecución al patrimonio de una sociedad alegando solamente que integra el mismo grupo económico que la deudora. Según el art. 50 del Código Civil, el levantamiento del velo de la personalidad jurídica en este supuesto:",
+          "options": [
+            "No se autoriza por la mera existencia de un grupo económico sin acreditar el abuso de la personalidad jurídica caracterizado por desviación de finalidad o confusión patrimonial.",
+            "Exige únicamente demostrar la insolvencia de la deudora, sin prueba de abuso de la personalidad jurídica, pues basta la insuficiencia patrimonial para extender la ejecución.",
+            "Se autoriza siempre por la existencia de un grupo económico, pues las sociedades del grupo responden solidariamente por las deudas de cualquiera de ellas sin necesidad de probar el abuso.",
+            "Solo puede decretarse a iniciativa del Ministerio Público, que tiene legitimación exclusiva para solicitarlo, quedando vedado al acreedor formular esa petición al juez."
+          ],
+          "explanation": "El art. 50 del Código Civil admite el levantamiento del velo a petición de parte o del Ministerio Público cuando exista abuso de la personalidad jurídica caracterizado por desviación de finalidad o confusión patrimonial. El § 4 dispone que la mera existencia de un grupo económico sin los requisitos del encabezamiento del artículo no autoriza el levantamiento del velo. No hay solidaridad automática entre sociedades de un mismo grupo bajo el régimen del art. 50; se exige abuso de la personalidad jurídica. El encabezamiento legitima a la parte o al Ministerio Público cuando le corresponda intervenir, no únicamente a este último. El texto legal exige desviación de finalidad o confusión patrimonial; la simple insolvencia o insuficiencia patrimonial no basta en este supuesto."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "716664c2-3efb-100d-09c8-db985421bace",
+      "source_hash": "3ed1bda2fd52bffc309c90aacb0b3958",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_civil",
+      "family": "direito_civil_conceitual",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Ana, solteira e sem filhos, faleceu deixando os pais vivos e um irmão. Ela não deixou testamento. Sobre quem figura entre os herdeiros necessários de Ana, segundo o Código Civil:",
+        "options": [
+          "ninguém é herdeiro necessário, porque a categoria só existe quando o falecido deixa cônjuge ou descendentes vivos.",
+          "só a mãe de Ana é herdeira necessária, pois a lei restringe a categoria ao ascendente mais próximo e exclui o pai.",
+          "os pais de Ana são herdeiros necessários, por serem ascendentes, e o irmão não integra essa categoria.",
+          "o irmão de Ana é herdeiro necessário, como os pais, pois os colaterais de segundo grau integram a categoria na falta de filhos."
+        ],
+        "explanation": "O art. 1.845 do CC dispõe que são herdeiros necessários os descendentes, os ascendentes e o cônjuge. Como Ana não tinha descendentes nem cônjuge, os ascendentes (pais) ocupam a condição. Os colaterais, como o irmão, não são herdeiros necessários, embora possam ser herdeiros legítimos. A existência de herdeiros necessários independe de haver filhos ou cônjuge, e a lei não distingue pai e mãe."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Ana, unmarried and childless, died leaving both parents and a brother alive. She left no will. According to the Brazilian Civil Code, which statement about Ana's forced heirs is correct?",
+          "options": [
+            "Nobody is a forced heir because that category exists only when the deceased leaves a living spouse or descendants.",
+            "Only Ana's mother is a forced heir because the law restricts the category to the closest ascendant and excludes the father.",
+            "Ana's parents are forced heirs because they are ascendants, and her brother does not belong to this category.",
+            "Ana's brother is a forced heir, like her parents, because second-degree collateral relatives belong to this category in the absence of children."
+          ],
+          "explanation": "Article 1,845 of the Civil Code establishes that descendants, ascendants and the spouse are forced heirs. Since Ana had neither descendants nor a spouse, the ascendants (her parents) qualify. Collateral relatives such as her brother are not forced heirs, although they may be statutory heirs. The existence of forced heirs does not depend on the presence of children or a spouse, and the law does not distinguish between father and mother."
+        },
+        {
+          "locale": "es",
+          "prompt": "Ana, soltera y sin hijos, falleció dejando vivos a sus padres y a un hermano. No dejó testamento. Según el Código Civil brasileño, ¿qué afirmación sobre los herederos forzosos de Ana es correcta?",
+          "options": [
+            "Nadie es heredero forzoso, porque esta categoría solo existe cuando el fallecido deja cónyuge o descendientes vivos.",
+            "Solo la madre de Ana es heredera forzosa, pues la ley restringe la categoría al ascendiente más próximo y excluye al padre.",
+            "Los padres de Ana son herederos forzosos por ser ascendientes, y el hermano no integra esta categoría.",
+            "El hermano de Ana es heredero forzoso, igual que sus padres, pues los colaterales de segundo grado integran la categoría a falta de hijos."
+          ],
+          "explanation": "El art. 1.845 del Código Civil dispone que son herederos forzosos los descendientes, los ascendientes y el cónyuge. Como Ana no tenía descendientes ni cónyuge, los ascendientes (sus padres) reúnen esa condición. Los colaterales, como el hermano, no son herederos forzosos, aunque pueden ser herederos legales. La existencia de herederos forzosos no depende de que haya hijos o cónyuge, y la ley no distingue entre padre y madre."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "75044993-0648-8596-6f51-912b6a327d5a",
+      "source_hash": "caa417e84ac0e78efb6fc4aa8b265f6b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_civil",
+      "family": "direito_civil_conceitual",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Joana, casada com Hélio, faleceu sem deixar descendentes, mas com pai e mãe vivos. Deixou herança líquida de R$ 900.000,00 em bens que são todos herdáveis. Segundo os arts. 1.829, II, e 1.837 do Código Civil, a divisão da herança é:",
+        "options": [
+          "R$ 900.000,00 ao cônjuge, que exclui os ascendentes da sucessão, pois o cônjuge ocupa posição preferencial na ordem de vocação hereditária.",
+          "R$ 450.000,00 ao cônjuge e R$ 225.000,00 a cada um dos genitores, pois o cônjuge recebe sempre a metade da herança quando concorre com ascendentes.",
+          "R$ 300.000,00 ao cônjuge e R$ 300.000,00 a cada um dos genitores, pois o cônjuge, concorrendo com ascendente em primeiro grau, recebe um terço da herança.",
+          "R$ 150.000,00 ao cônjuge e R$ 375.000,00 a cada genitor, pois o cônjuge concorre com ascendentes em cota igual à metade da cota de cada ascendente."
+        ],
+        "explanation": "Na falta de descendentes, o art. 1.829, II, chama os ascendentes em concorrência com o cônjuge. O art. 1.837 fixa que, concorrendo com ascendente em primeiro grau, ao cônjuge tocará um terço da herança (a metade, se houver um só ascendente ou se maior for o grau). Assim: R$ 300.000,00 ao cônjuge e o restante, R$ 600.000,00, aos pais, R$ 300.000,00 para cada. A metade da herança ao cônjuge só ocorre se houver um só ascendente ou se maior for o grau, o que não é o caso, pois há pai e mãe. Na existência de ascendentes, o cônjuge concorre com eles, e só recebe a herança inteira se não houver descendentes nem ascendentes. O Código não fixa a cota do cônjuge em metade da cota de cada ascendente, e sim em um terço da herança quando concorre com ascendentes de primeiro grau."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Joana, married to Hélio, died leaving no descendants but both parents alive. She left a net estate of R$ 900,000.00 consisting entirely of inheritable assets. Under Articles 1,829(II) and 1,837 of the Brazilian Civil Code, the estate is divided as follows:",
+          "options": [
+            "R$ 900,000.00 to the spouse, who excludes the ascendants from succession because the spouse has priority in the statutory order of inheritance.",
+            "R$ 450,000.00 to the spouse and R$ 225,000.00 to each parent because the spouse always receives half the estate when inheriting alongside ascendants.",
+            "R$ 300,000.00 to the spouse and R$ 300,000.00 to each parent because the spouse receives one third of the estate when inheriting alongside first-degree ascendants.",
+            "R$ 150,000.00 to the spouse and R$ 375,000.00 to each parent because the spouse inherits a share equal to half the share of each ascendant."
+          ],
+          "explanation": "In the absence of descendants, Article 1,829(II) calls the ascendants to inherit alongside the spouse. Article 1,837 establishes that when inheriting alongside first-degree ascendants, the spouse receives one third of the estate (one half if there is only one ascendant or if the degree is more remote). Thus: R$ 300,000.00 to the spouse and the remaining R$ 600,000.00 to the parents, R$ 300,000.00 each. The spouse receives half only if there is one ascendant or the ascendants are more remote, which is not the case because both parents are alive. When ascendants exist, the spouse inherits alongside them and receives the entire estate only if there are neither descendants nor ascendants. The Code does not set the spouse's share at half of each ascendant's share, but at one third of the estate when inheriting alongside first-degree ascendants."
+        },
+        {
+          "locale": "es",
+          "prompt": "Joana, casada con Hélio, falleció sin dejar descendientes, pero con su padre y su madre vivos. Dejó una herencia neta de R$ 900.000,00 en bienes íntegramente hereditarios. Según los arts. 1.829, II, y 1.837 del Código Civil brasileño, la división de la herencia es:",
+          "options": [
+            "R$ 900.000,00 al cónyuge, que excluye a los ascendientes de la sucesión, pues ocupa una posición preferente en el orden de llamamiento hereditario.",
+            "R$ 450.000,00 al cónyuge y R$ 225.000,00 a cada progenitor, pues el cónyuge recibe siempre la mitad de la herencia cuando concurre con ascendientes.",
+            "R$ 300.000,00 al cónyuge y R$ 300.000,00 a cada progenitor, pues el cónyuge, al concurrir con ascendientes de primer grado, recibe un tercio de la herencia.",
+            "R$ 150.000,00 al cónyuge y R$ 375.000,00 a cada progenitor, pues el cónyuge concurre con los ascendientes con una cuota igual a la mitad de la de cada ascendiente."
+          ],
+          "explanation": "A falta de descendientes, el art. 1.829, II, llama a los ascendientes a concurrir con el cónyuge. El art. 1.837 establece que, al concurrir con ascendientes de primer grado, corresponde al cónyuge un tercio de la herencia (la mitad si hay un solo ascendiente o si el grado es más remoto). Así, corresponden R$ 300.000,00 al cónyuge y el resto, R$ 600.000,00, a los padres, R$ 300.000,00 a cada uno. La mitad de la herencia corresponde al cónyuge solo si hay un único ascendiente o si el grado es más remoto, lo que no ocurre aquí, pues viven el padre y la madre. En presencia de ascendientes, el cónyuge concurre con ellos y solo recibe toda la herencia si no hay descendientes ni ascendientes. El Código no fija la cuota del cónyuge en la mitad de la cuota de cada ascendiente, sino en un tercio de la herencia cuando concurre con ascendientes de primer grado."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true,
+        "correct_answer_recalculated": true
+      }
+    },
+    {
+      "question_id": "82b6fcb6-0e2d-4b60-acac-a561b62bffc2",
+      "source_hash": "74b1b3634b71bfa7152d096092930b86",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_civil",
+      "family": "direito_civil_conceitual",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em contrato de execução diferida, acontecimento extraordinário e imprevisível tornou excessivamente onerosa a prestação do devedor, com extrema vantagem para o credor. Segundo os arts. 478 e 479 do Código Civil:",
+        "options": [
+          "O devedor pode pedir a resolução por qualquer fato superveniente que encareça a prestação, ainda que previsível, bastando demonstrar perda patrimonial relevante.",
+          "O devedor não pode pedir a resolução, pois o princípio da força obrigatória dos contratos impede qualquer alteração do vínculo diante de fatos supervenientes.",
+          "O devedor pode pedir a resolução, cujos efeitos retroagem à data da celebração do contrato, e o réu não tem a faculdade de evitá-la por meio de proposta de modificação.",
+          "O devedor pode pedir a resolução do contrato, cujos efeitos retroagem à data da citação, e o réu pode evitá-la oferecendo-se a modificar equitativamente as condições do contrato."
+        ],
+        "explanation": "Pelos arts. 478 e 479 do CC, nos contratos de execução continuada ou diferida, se a prestação de uma das partes se tornar excessivamente onerosa, com extrema vantagem para a outra, em virtude de acontecimentos extraordinários e imprevisíveis, o devedor pode pedir a resolução; a sentença retroage à data da citação, e a resolução pode ser evitada se o réu se oferecer a modificar equitativamente as condições. A teoria da imprevisão positivada no Código admite a resolução em caso de onerosidade excessiva por acontecimentos extraordinários e imprevisíveis. O Código exige acontecimentos extraordinários e imprevisíveis e extrema vantagem para a outra parte; fato previsível ou mera perda não bastam. A retroação da sentença é à data da citação, e o art. 479 confere ao réu a faculdade de evitar a resolução."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a contract with deferred performance, an extraordinary and unforeseeable event made the debtor's performance excessively onerous, with an extreme advantage for the creditor. Under Articles 478 and 479 of the Brazilian Civil Code:",
+          "options": [
+            "The debtor may request termination for any subsequent event that increases the cost of performance, even if foreseeable, provided that significant financial loss is demonstrated.",
+            "The debtor may not request termination because the binding force of contracts prevents any alteration of the contractual relationship due to subsequent events.",
+            "The debtor may request termination, the effects of which relate back to the date the contract was concluded, and the defendant cannot avoid it by proposing a modification.",
+            "The debtor may request termination of the contract, the effects of which relate back to the date of service of process, and the defendant may avoid it by offering to modify the contractual terms equitably."
+          ],
+          "explanation": "Under Articles 478 and 479 of the Civil Code, in contracts with continuous or deferred performance, if one party's performance becomes excessively onerous, with extreme advantage to the other, due to extraordinary and unforeseeable events, the debtor may request termination. The judgment takes effect retroactively from the date of service of process, and termination may be avoided if the defendant offers to modify the terms equitably. The doctrine of unforeseen circumstances enacted in the Code allows termination for excessive hardship caused by extraordinary and unforeseeable events. The Code requires such events and extreme advantage to the other party; a foreseeable event or mere loss is insufficient. The judgment relates back to service of process, and Article 479 grants the defendant the option of avoiding termination."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un contrato de ejecución diferida, un acontecimiento extraordinario e imprevisible hizo excesivamente onerosa la prestación del deudor, con una ventaja extrema para el acreedor. Según los arts. 478 y 479 del Código Civil brasileño:",
+          "options": [
+            "El deudor puede pedir la resolución por cualquier hecho sobrevenido que encarezca la prestación, aunque sea previsible, bastando demostrar una pérdida patrimonial relevante.",
+            "El deudor no puede pedir la resolución, pues el principio de fuerza obligatoria de los contratos impide cualquier modificación del vínculo ante hechos sobrevenidos.",
+            "El deudor puede pedir la resolución, cuyos efectos se retrotraen a la fecha de celebración del contrato, y el demandado no tiene la facultad de evitarla mediante una propuesta de modificación.",
+            "El deudor puede pedir la resolución del contrato, cuyos efectos se retrotraen a la fecha del emplazamiento, y el demandado puede evitarla ofreciéndose a modificar equitativamente las condiciones contractuales."
+          ],
+          "explanation": "Según los arts. 478 y 479 del Código Civil, en los contratos de ejecución continuada o diferida, si la prestación de una de las partes se vuelve excesivamente onerosa, con ventaja extrema para la otra, debido a acontecimientos extraordinarios e imprevisibles, el deudor puede pedir la resolución. La sentencia se retrotrae a la fecha del emplazamiento y la resolución puede evitarse si el demandado se ofrece a modificar equitativamente las condiciones. La teoría de la imprevisión incorporada al Código admite la resolución por excesiva onerosidad causada por acontecimientos extraordinarios e imprevisibles. El Código exige tales acontecimientos y una ventaja extrema para la otra parte; un hecho previsible o una mera pérdida no bastan. La retroacción de la sentencia se produce a la fecha del emplazamiento, y el art. 479 faculta al demandado para evitar la resolución."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "86457440-37cd-1836-82c9-83ac1c1fe5c5",
+      "source_hash": "c32401ddb2db4e05f0e3d7ae1dcd17be",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_civil",
+      "family": "direito_civil_conceitual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "O art. 1.240 do Código Civil trata da usucapião especial urbana. Qual das situações abaixo satisfaz seus requisitos?",
+        "options": [
+          "Paulo ocupa, há cinco anos, como seu, sem oposição, casa urbana de 180 m² em que reside com os filhos, mas é proprietário de uma fazenda em outro município.",
+          "Marta usa, há cinco anos, como sua, sem oposição, casa urbana de 200 m² em que mora com a família, e não é proprietária de outro imóvel urbano ou rural.",
+          "Davi usa, há quatro anos, como seu, sem oposição, casa urbana de 100 m² para sua moradia, e não é proprietário de nenhum outro imóvel urbano ou rural.",
+          "Carla possui, há dez anos, como sua, sem oposição, terreno urbano de 400 m² em que mora, e não é proprietária de nenhum outro imóvel urbano ou rural."
+        ],
+        "explanation": "O art. 1.240 do CC exige posse como sua, por cinco anos ininterruptos e sem oposição, de área urbana de até 250 m², utilizada para moradia própria ou da família, e que o possuidor não seja proprietário de outro imóvel urbano ou rural. Marta reúne todos esses requisitos. Paulo é proprietário de outro imóvel (a fazenda), o que impede a usucapião especial urbana. A área de 400 m² excede o limite de 250 m² do art. 1.240, ainda que o tempo de posse seja maior. O prazo de quatro anos é inferior aos cinco anos ininterruptos exigidos pelo dispositivo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Article 1,240 of the Brazilian Civil Code deals with special urban acquisitive prescription (usucapião). Which of the following situations meets its requirements?",
+          "options": [
+            "Paulo has possessed as his own, without opposition, an urban house of 180 m² for five years, living there with his children, but owns a farm in another municipality.",
+            "Marta has used as her own, without opposition, an urban house of 200 m² for five years, living there with her family, and owns no other urban or rural property.",
+            "Davi has used as his own, without opposition, an urban house of 100 m² as his residence for four years and owns no other urban or rural property.",
+            "Carla has possessed as her own, without opposition, an urban plot of 400 m² where she lives for ten years and owns no other urban or rural property."
+          ],
+          "explanation": "Article 1,240 of the Civil Code requires possession as one's own, for five uninterrupted years and without opposition, of an urban area of up to 250 m² used as one's own or the family's residence, and requires that the possessor own no other urban or rural property. Marta meets all these requirements. Paulo owns another property (the farm), which prevents special urban acquisitive prescription. The 400 m² area exceeds the 250 m² limit of Article 1,240 even if the possession period is longer. Four years is shorter than the five uninterrupted years required by the provision."
+        },
+        {
+          "locale": "es",
+          "prompt": "El art. 1.240 del Código Civil brasileño regula la usucapión especial urbana. ¿Cuál de las siguientes situaciones cumple sus requisitos?",
+          "options": [
+            "Paulo ocupa desde hace cinco años, como propia y sin oposición, una casa urbana de 180 m² en la que reside con sus hijos, pero es propietario de una finca rural en otro municipio.",
+            "Marta utiliza desde hace cinco años, como propia y sin oposición, una casa urbana de 200 m² en la que vive con su familia, y no es propietaria de otro inmueble urbano o rural.",
+            "Davi utiliza desde hace cuatro años, como propia y sin oposición, una casa urbana de 100 m² como vivienda, y no es propietario de ningún otro inmueble urbano o rural.",
+            "Carla posee desde hace diez años, como propio y sin oposición, un terreno urbano de 400 m² en el que vive, y no es propietaria de ningún otro inmueble urbano o rural."
+          ],
+          "explanation": "El art. 1.240 del Código Civil exige posesión en concepto de dueño, durante cinco años ininterrumpidos y sin oposición, de una superficie urbana de hasta 250 m² utilizada como vivienda propia o familiar, y que el poseedor no sea propietario de otro inmueble urbano o rural. Marta reúne todos estos requisitos. Paulo es propietario de otro inmueble (la finca rural), lo que impide la usucapión especial urbana. La superficie de 400 m² supera el límite de 250 m² del art. 1.240, aunque el tiempo de posesión sea mayor. El plazo de cuatro años es inferior a los cinco años ininterrumpidos exigidos por la disposición."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "9ccf92bb-8afa-c501-3f91-c408c9c7fc16",
+      "source_hash": "40af89f0c5b3dc6325342b1608ccaae7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_civil",
+      "family": "direito_civil_conceitual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em contrato de empréstimo entre particulares, Lúcia comprometeu-se a pagar R$ 5.000,00 a Hugo no dia 10 de agosto, data certa fixada no instrumento. Lúcia não pagou na data. Hugo ainda não enviou notificação nem ajuizou ação. Quanto à mora de Lúcia, o Código Civil dispõe que:",
+        "options": [
+          "a mora só se constitui passados trinta dias do vencimento, prazo de tolerância legal nas obrigações entre particulares.",
+          "o inadimplemento de obrigação positiva e líquida, no seu termo, constitui o devedor em mora de pleno direito.",
+          "a mora só se constitui depois que Hugo interpelar Lúcia, judicial ou extrajudicialmente, mesmo havendo data certa.",
+          "a mora só se constitui com a citação válida em ação de cobrança, quando se fixam juros e correção monetária."
+        ],
+        "explanation": "O art. 397, caput, do CC estabelece que, sendo a obrigação positiva e líquida e havendo termo, o simples inadimplemento no vencimento coloca o devedor em mora de pleno direito. A interpelação (parágrafo único do art. 397) só é exigida quando não há termo. Não existe prazo legal de tolerância de trinta dias, e a citação não é o marco inicial da mora em dívida com data certa."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under a loan agreement between private individuals, Lúcia undertook to pay Hugo R$ 5,000.00 on August 10, a definite date specified in the instrument. Lúcia failed to pay on that date. Hugo has not yet sent a notice or filed an action. Regarding Lúcia's default, the Brazilian Civil Code provides that:",
+          "options": [
+            "default arises only thirty days after maturity, the statutory grace period for obligations between private individuals.",
+            "failure to perform an affirmative obligation of a liquidated amount at its due date automatically places the debtor in default by operation of law.",
+            "default arises only after Hugo makes a judicial or extrajudicial demand on Lúcia, even when a definite date exists.",
+            "default arises only upon valid service of process in a collection action, when interest and monetary adjustment are determined."
+          ],
+          "explanation": "The opening paragraph of Article 397 of the Civil Code establishes that where an obligation is affirmative and liquidated and has a due date, mere nonperformance at maturity places the debtor in default by operation of law. A demand (sole paragraph of Article 397) is required only when there is no due date. There is no statutory thirty-day grace period, and service of process is not the starting point of default for a debt with a definite due date."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un contrato de préstamo entre particulares, Lúcia se comprometió a pagar R$ 5.000,00 a Hugo el 10 de agosto, fecha cierta fijada en el documento. Lúcia no pagó en esa fecha. Hugo aún no ha enviado una notificación ni interpuesto una acción. En cuanto a la mora de Lúcia, el Código Civil brasileño dispone que:",
+          "options": [
+            "la mora solo se constituye transcurridos treinta días desde el vencimiento, plazo de tolerancia legal de las obligaciones entre particulares.",
+            "el incumplimiento de una obligación positiva y líquida en su vencimiento constituye al deudor en mora de pleno derecho.",
+            "la mora solo se constituye después de que Hugo requiera a Lúcia judicial o extrajudicialmente, aun cuando exista fecha cierta.",
+            "la mora solo se constituye con el emplazamiento válido en una acción de cobro, cuando se fijan los intereses y la actualización monetaria."
+          ],
+          "explanation": "El encabezamiento del art. 397 del Código Civil establece que, siendo la obligación positiva y líquida y existiendo un vencimiento, el simple incumplimiento en dicho vencimiento coloca al deudor en mora de pleno derecho. El requerimiento (párrafo único del art. 397) solo se exige cuando no hay plazo de vencimiento. No existe un plazo legal de tolerancia de treinta días y el emplazamiento no es el inicio de la mora en una deuda con fecha cierta."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "bda19eed-abdb-9d85-1973-866dfcccabd1",
+      "source_hash": "12c16b961156d6ffadac68b4133d9a4c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_civil",
+      "family": "direito_civil_conceitual",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Marta vendeu um apartamento a Rui por escritura pública, recebeu integralmente o preço e entregou as chaves. Rui, porém, ainda não levou a escritura ao cartório de registro de imóveis. Antes do registro, um credor de Marta penhorou o imóvel. Com base no Código Civil, quanto à propriedade do bem nesse momento:",
+        "options": [
+          "Marta ainda é havida como dona, pois a propriedade imóvel entre vivos só se transfere com o registro do título.",
+          "O imóvel pertence aos dois em condomínio, pois a escritura transferiu metade do domínio e o registro a outra metade.",
+          "A propriedade passou a Rui com a escritura, e a penhora é nula mesmo que o registro seja providência posterior.",
+          "Rui já é proprietário, porque o preço pago e a entrega das chaves transferem o domínio e o registro é mera publicidade."
+        ],
+        "explanation": "Segundo o art. 1.245, caput e § 1º, do CC, transfere-se entre vivos a propriedade imóvel mediante o registro do título translativo no registro de imóveis, e, enquanto não se registrar o título, o alienante continua a ser havido como dono. Por isso a penhora do credor de Marta é possível. Dizer que pagamento e entrega das chaves bastam confunde regra de móveis com imóveis; afirmar que a escritura sozinha transfere o domínio ignora o registro; e condomínio parcial não tem base legal."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Marta sold an apartment to Rui by public deed, received the entire price and handed over the keys. Rui, however, has not yet registered the deed with the land registry. Before registration, one of Marta's creditors attached the property. Under the Brazilian Civil Code, regarding ownership of the property at that moment:",
+          "options": [
+            "Marta is still regarded as the owner because ownership of real estate between living persons transfers only upon registration of the title.",
+            "The property belongs to both as co-owners because the deed transferred half the ownership and registration transfers the other half.",
+            "Ownership passed to Rui through the deed, and the attachment is void even if registration takes place later.",
+            "Rui is already the owner because payment of the price and delivery of the keys transfer ownership, and registration merely gives public notice."
+          ],
+          "explanation": "Under Article 1,245, opening paragraph and paragraph 1, of the Civil Code, ownership of real estate transfers between living persons through registration of the conveyance title in the land registry, and until the title is registered the transferor continues to be regarded as the owner. Therefore attachment by Marta's creditor is possible. Saying payment and delivery of the keys suffice confuses the rule for movable property with that for real estate; saying the deed alone transfers ownership ignores registration; and partial co-ownership has no legal basis."
+        },
+        {
+          "locale": "es",
+          "prompt": "Marta vendió un apartamento a Rui mediante escritura pública, recibió íntegramente el precio y entregó las llaves. Sin embargo, Rui aún no ha inscrito la escritura en el Registro de la Propiedad. Antes de la inscripción, un acreedor de Marta embargó el inmueble. Según el Código Civil brasileño, en cuanto a la propiedad del bien en ese momento:",
+          "options": [
+            "Marta todavía es considerada propietaria, pues la propiedad inmobiliaria entre vivos solo se transmite mediante la inscripción del título.",
+            "El inmueble pertenece a ambos en copropiedad, pues la escritura transmitió la mitad del dominio y la inscripción transmite la otra mitad.",
+            "La propiedad pasó a Rui con la escritura y el embargo es nulo, aunque la inscripción sea un trámite posterior.",
+            "Rui ya es propietario, porque el pago del precio y la entrega de las llaves transmiten el dominio y la inscripción es mera publicidad."
+          ],
+          "explanation": "Según el art. 1.245, encabezamiento y § 1, del Código Civil, la propiedad inmobiliaria entre vivos se transmite mediante la inscripción del título traslativo en el Registro de la Propiedad, y mientras no se inscriba el título el transmitente sigue siendo considerado propietario. Por ello es posible el embargo por el acreedor de Marta. Afirmar que bastan el pago y la entrega de las llaves confunde la regla de los bienes muebles con la de los inmuebles; afirmar que la escritura por sí sola transmite el dominio ignora la inscripción; y la copropiedad parcial carece de fundamento legal."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "A conclusão sobre domínio registral é distinta da possibilidade de proteger a posse do comprador por embargos de terceiro; revisar afirmação sobre penhora à luz da Súmula 84 do STJ.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "c2308d6c-fc4b-2ee0-647e-7dc00f3f10a8",
+      "source_hash": "d46130755581816f2d6ce7cba935b4a4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_civil",
+      "family": "direito_civil_conceitual",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma pretensão de natureza pessoal não tem, em lei especial ou em outro dispositivo do Código Civil, prazo prescricional específico. Segundo o art. 205 do Código Civil, o prazo geral de prescrição é de:",
+        "options": [
+          "Cinco anos, prazo residual aplicável às pretensões pessoais não regulamentadas por lei.",
+          "Dez anos, quando a lei não lhe haja fixado prazo menor, sendo esse o prazo geral do Código Civil.",
+          "Vinte anos, prazo geral herdado do regime anterior, mantido para as pretensões pessoais sem previsão específica.",
+          "Três anos, prazo geral para pretensões de cunho patrimonial, com redução proporcional para pessoa jurídica."
+        ],
+        "explanation": "O art. 205 do CC fixa o prazo prescricional geral de dez anos, aplicável quando a lei não houver estabelecido prazo menor. Os prazos específicos, menores, estão no art. 206. O prazo de cinco anos existe para certas pretensões específicas do art. 206, e não como prazo geral. O prazo de três anos também é específico do art. 206 (como o da reparação civil) e não geral. O Código Civil de 2002 não mantém o prazo geral de vinte anos, e fixa o prazo geral em dez anos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A claim of a personal nature has no specific limitation period in a special law or another provision of the Brazilian Civil Code. Under Article 205 of the Civil Code, the general limitation period is:",
+          "options": [
+            "Five years, the residual period applicable to personal claims not regulated by law.",
+            "Ten years, where the law has not established a shorter period, this being the Civil Code's general period.",
+            "Twenty years, the general period inherited from the previous regime and maintained for personal claims without a specific provision.",
+            "Three years, the general period for claims of a financial nature, with a proportional reduction for legal entities."
+          ],
+          "explanation": "Article 205 of the Civil Code sets the general limitation period at ten years, applicable where the law has not established a shorter period. Specific shorter periods are in Article 206. The five-year period exists for certain specific claims under Article 206, not as the general period. The three-year period is likewise specific to Article 206 (as for civil damages) and is not general. The 2002 Civil Code does not retain the twenty-year general period; it sets the general period at ten years."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una pretensión de naturaleza personal no tiene un plazo de prescripción específico en una ley especial ni en otra disposición del Código Civil brasileño. Según el art. 205 del Código Civil, el plazo general de prescripción es de:",
+          "options": [
+            "Cinco años, plazo residual aplicable a las pretensiones personales no reguladas por ley.",
+            "Diez años, cuando la ley no haya fijado un plazo menor, siendo este el plazo general del Código Civil.",
+            "Veinte años, plazo general heredado del régimen anterior y mantenido para las pretensiones personales sin previsión específica.",
+            "Tres años, plazo general para pretensiones de índole patrimonial, con reducción proporcional para las personas jurídicas."
+          ],
+          "explanation": "El art. 205 del Código Civil fija el plazo general de prescripción en diez años, aplicable cuando la ley no haya establecido un plazo menor. Los plazos específicos, más breves, se recogen en el art. 206. El plazo de cinco años existe para ciertas pretensiones específicas del art. 206, no como plazo general. El de tres años también es específico del art. 206 (como el de reparación civil), no general. El Código Civil de 2002 no mantiene el plazo general de veinte años, sino que lo fija en diez años."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    }
+  ]
+}
