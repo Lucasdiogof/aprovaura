@@ -1,0 +1,601 @@
+{
+  "batch_id": "chatgpt-variants-037",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Exact template translations; correct answers and distractors recalculated from source values. Independent review pending.",
+  "count": 12,
+  "translations_count": 24,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "11a42e7e-7e5b-2eb6-ac65-cca92708a3a7",
+      "source_hash": "bf0798d03d1199772acca6088bfbc4af",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "cartesian_product",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A tabela CLIENTE tem 10 linhas e a tabela PRODUTO tem 4 linhas. Quantas linhas retorna a consulta SELECT * FROM CLIENTE, PRODUTO; (sem cláusula WHERE nem JOIN com condição)?",
+        "options": [
+          "14",
+          "10",
+          "40",
+          "4"
+        ],
+        "explanation": "Resolução: Sem condição, cada linha de uma tabela combina com todas da outra: 10·4 = 40. O valor correto é 40. Os demais valores vêm de erros comuns de raciocínio: 14 resulta de quem somou as linhas das tabelas (comportamento de UNION ALL, não de produto cartesiano); 10 resulta de quem supôs que só as linhas da maior tabela são retornadas; 4 resulta de quem supôs que só as linhas da menor tabela são retornadas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The CLIENTE table has 10 rows and the PRODUTO table has 4 rows. How many rows does the query SELECT * FROM CLIENTE, PRODUTO; return (without a WHERE clause or a JOIN condition)?",
+          "options": [
+            "14",
+            "10",
+            "40",
+            "4"
+          ],
+          "explanation": "Solution: Without a condition, each row of one table combines with every row of the other: 10·4 = 40. The correct value is 40. The other values arise from common reasoning errors: 14 results from someone who added the row counts of the tables (the behavior of UNION ALL, not a Cartesian product); 10 results from someone who assumed that only rows of the larger table are returned; 4 results from someone who assumed that only rows of the smaller table are returned. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla CLIENTE tiene 10 filas y la tabla PRODUTO tiene 4 filas. ¿Cuántas filas devuelve la consulta SELECT * FROM CLIENTE, PRODUTO; (sin cláusula WHERE ni JOIN con condición)?",
+          "options": [
+            "14",
+            "10",
+            "40",
+            "4"
+          ],
+          "explanation": "Resolución: Sin condición, cada fila de una tabla se combina con todas las de la otra: 10·4 = 40. El valor correcto es 40. Los demás valores proceden de errores comunes de razonamiento: 14 resulta de quien sumó las filas de las tablas (comportamiento de UNION ALL, no de un producto cartesiano); 10 resulta de quien supuso que solo se devuelven las filas de la tabla mayor; 4 resulta de quien supuso que solo se devuelven las filas de la tabla menor. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "8e324132-4595-f57b-7699-9b2d220f54ea",
+      "source_hash": "664517274aabedf850f5ed61320a5237",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "cartesian_product",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A tabela CLIENTE tem 5 linhas e a tabela PRODUTO tem 6 linhas. Quantas linhas retorna a consulta SELECT * FROM CLIENTE, PRODUTO; (sem cláusula WHERE nem JOIN com condição)?",
+        "options": [
+          "5",
+          "11",
+          "6",
+          "30"
+        ],
+        "explanation": "Resolução: Sem condição, cada linha de uma tabela combina com todas da outra: 5·6 = 30. O valor correto é 30. Os demais valores vêm de erros comuns de raciocínio: 11 resulta de quem somou as linhas das tabelas (comportamento de UNION ALL, não de produto cartesiano); 6 resulta de quem supôs que só as linhas da maior tabela são retornadas; 5 resulta de quem supôs que só as linhas da menor tabela são retornadas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The CLIENTE table has 5 rows and the PRODUTO table has 6 rows. How many rows does the query SELECT * FROM CLIENTE, PRODUTO; return (without a WHERE clause or a JOIN condition)?",
+          "options": [
+            "5",
+            "11",
+            "6",
+            "30"
+          ],
+          "explanation": "Solution: Without a condition, each row of one table combines with every row of the other: 5·6 = 30. The correct value is 30. The other values arise from common reasoning errors: 11 results from someone who added the row counts of the tables (the behavior of UNION ALL, not a Cartesian product); 6 results from someone who assumed that only rows of the larger table are returned; 5 results from someone who assumed that only rows of the smaller table are returned. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla CLIENTE tiene 5 filas y la tabla PRODUTO tiene 6 filas. ¿Cuántas filas devuelve la consulta SELECT * FROM CLIENTE, PRODUTO; (sin cláusula WHERE ni JOIN con condición)?",
+          "options": [
+            "5",
+            "11",
+            "6",
+            "30"
+          ],
+          "explanation": "Resolución: Sin condición, cada fila de una tabla se combina con todas las de la otra: 5·6 = 30. El valor correcto es 30. Los demás valores proceden de errores comunes de razonamiento: 11 resulta de quien sumó las filas de las tablas (comportamiento de UNION ALL, no de un producto cartesiano); 6 resulta de quien supuso que solo se devuelven las filas de la tabla mayor; 5 resulta de quien supuso que solo se devuelven las filas de la tabla menor. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "eaacb1ad-a55e-c682-e8c3-b14ee2d9d52a",
+      "source_hash": "dd9e7486ec1ac80baeca1c57dfda3617",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "cartesian_product",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A tabela CLIENTE tem 6 linhas e a tabela PRODUTO tem 10 linhas. Quantas linhas retorna a consulta SELECT * FROM CLIENTE, PRODUTO; (sem cláusula WHERE nem JOIN com condição)?",
+        "options": [
+          "10",
+          "16",
+          "60",
+          "6"
+        ],
+        "explanation": "Resolução: Sem condição, cada linha de uma tabela combina com todas da outra: 6·10 = 60. O valor correto é 60. Os demais valores vêm de erros comuns de raciocínio: 16 resulta de quem somou as linhas das tabelas (comportamento de UNION ALL, não de produto cartesiano); 10 resulta de quem supôs que só as linhas da maior tabela são retornadas; 6 resulta de quem supôs que só as linhas da menor tabela são retornadas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The CLIENTE table has 6 rows and the PRODUTO table has 10 rows. How many rows does the query SELECT * FROM CLIENTE, PRODUTO; return (without a WHERE clause or a JOIN condition)?",
+          "options": [
+            "10",
+            "16",
+            "60",
+            "6"
+          ],
+          "explanation": "Solution: Without a condition, each row of one table combines with every row of the other: 6·10 = 60. The correct value is 60. The other values arise from common reasoning errors: 16 results from someone who added the row counts of the tables (the behavior of UNION ALL, not a Cartesian product); 10 results from someone who assumed that only rows of the larger table are returned; 6 results from someone who assumed that only rows of the smaller table are returned. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla CLIENTE tiene 6 filas y la tabla PRODUTO tiene 10 filas. ¿Cuántas filas devuelve la consulta SELECT * FROM CLIENTE, PRODUTO; (sin cláusula WHERE ni JOIN con condición)?",
+          "options": [
+            "10",
+            "16",
+            "60",
+            "6"
+          ],
+          "explanation": "Resolución: Sin condición, cada fila de una tabla se combina con todas las de la otra: 6·10 = 60. El valor correcto es 60. Los demás valores proceden de errores comunes de razonamiento: 16 resulta de quien sumó las filas de las tablas (comportamiento de UNION ALL, no de un producto cartesiano); 10 resulta de quien supuso que solo se devuelven las filas de la tabla mayor; 6 resulta de quien supuso que solo se devuelven las filas de la tabla menor. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "7caba522-75c5-7a53-86d1-c81effa6aedb",
+      "source_hash": "8aced1e3e55345efa48479609abbb6b7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "group_by",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A tabela PEDIDO tem 20 linhas e a coluna cidade assume 6 valores distintos (sem nulos). Quantas linhas retorna SELECT cidade, COUNT(*) FROM PEDIDO GROUP BY cidade;?",
+        "options": [
+          "14",
+          "6",
+          "5",
+          "20"
+        ],
+        "explanation": "Resolução: O GROUP BY produz uma linha por valor distinto de cidade: 6. O valor correto é 6. Os demais valores vêm de erros comuns de raciocínio: 20 resulta de quem supôs que o GROUP BY mantém uma linha por registro; 5 resulta de quem descontou um grupo sem motivo; 14 resulta de quem subtraiu o número de grupos do total de linhas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The PEDIDO table has 20 rows and the cidade column has 6 distinct values (no nulls). How many rows does SELECT cidade, COUNT(*) FROM PEDIDO GROUP BY cidade; return?",
+          "options": [
+            "14",
+            "6",
+            "5",
+            "20"
+          ],
+          "explanation": "Solution: GROUP BY produces one row per distinct value of cidade: 6. The correct value is 6. The other values arise from common reasoning errors: 20 results from someone who assumed that GROUP BY retains one row per record; 5 results from someone who subtracted one group without justification; 14 results from someone who subtracted the number of groups from the total row count. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla PEDIDO tiene 20 filas y la columna cidade tiene 6 valores distintos (sin nulos). ¿Cuántas filas devuelve SELECT cidade, COUNT(*) FROM PEDIDO GROUP BY cidade;?",
+          "options": [
+            "14",
+            "6",
+            "5",
+            "20"
+          ],
+          "explanation": "Resolución: GROUP BY produce una fila por cada valor distinto de cidade: 6. El valor correcto es 6. Los demás valores proceden de errores comunes de razonamiento: 20 resulta de quien supuso que GROUP BY conserva una fila por registro; 5 resulta de quien descontó un grupo sin motivo; 14 resulta de quien restó el número de grupos del total de filas. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "5bff1496-85a6-0b85-8c2b-78008bad22e6",
+      "source_hash": "719e0464e6471896edf3703439fc1464",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "group_by",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela PEDIDO tem 40 linhas e a coluna cidade assume 4 valores distintos (sem nulos). Quantas linhas retorna SELECT cidade, COUNT(*) FROM PEDIDO GROUP BY cidade;?",
+        "options": [
+          "4",
+          "3",
+          "40",
+          "36"
+        ],
+        "explanation": "Resolução: O GROUP BY produz uma linha por valor distinto de cidade: 4. O valor correto é 4. Os demais valores vêm de erros comuns de raciocínio: 40 resulta de quem supôs que o GROUP BY mantém uma linha por registro; 3 resulta de quem descontou um grupo sem motivo; 36 resulta de quem subtraiu o número de grupos do total de linhas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The PEDIDO table has 40 rows and the cidade column has 4 distinct values (no nulls). How many rows does SELECT cidade, COUNT(*) FROM PEDIDO GROUP BY cidade; return?",
+          "options": [
+            "4",
+            "3",
+            "40",
+            "36"
+          ],
+          "explanation": "Solution: GROUP BY produces one row per distinct value of cidade: 4. The correct value is 4. The other values arise from common reasoning errors: 40 results from someone who assumed that GROUP BY retains one row per record; 3 results from someone who subtracted one group without justification; 36 results from someone who subtracted the number of groups from the total row count. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla PEDIDO tiene 40 filas y la columna cidade tiene 4 valores distintos (sin nulos). ¿Cuántas filas devuelve SELECT cidade, COUNT(*) FROM PEDIDO GROUP BY cidade;?",
+          "options": [
+            "4",
+            "3",
+            "40",
+            "36"
+          ],
+          "explanation": "Resolución: GROUP BY produce una fila por cada valor distinto de cidade: 4. El valor correcto es 4. Los demás valores proceden de errores comunes de razonamiento: 40 resulta de quien supuso que GROUP BY conserva una fila por registro; 3 resulta de quien descontó un grupo sin motivo; 36 resulta de quien restó el número de grupos del total de filas. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "56d1a329-3dad-b967-f15f-53a17f0fc00c",
+      "source_hash": "d08c237563b640d3a336f299c195ed19",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "banco_dados",
+      "family": "group_by",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela PEDIDO tem 50 linhas e a coluna cidade assume 7 valores distintos (sem nulos). Quantas linhas retorna SELECT cidade, COUNT(*) FROM PEDIDO GROUP BY cidade;?",
+        "options": [
+          "7",
+          "50",
+          "6",
+          "43"
+        ],
+        "explanation": "Resolução: O GROUP BY produz uma linha por valor distinto de cidade: 7. O valor correto é 7. Os demais valores vêm de erros comuns de raciocínio: 50 resulta de quem supôs que o GROUP BY mantém uma linha por registro; 6 resulta de quem descontou um grupo sem motivo; 43 resulta de quem subtraiu o número de grupos do total de linhas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The PEDIDO table has 50 rows and the cidade column has 7 distinct values (no nulls). How many rows does SELECT cidade, COUNT(*) FROM PEDIDO GROUP BY cidade; return?",
+          "options": [
+            "7",
+            "50",
+            "6",
+            "43"
+          ],
+          "explanation": "Solution: GROUP BY produces one row per distinct value of cidade: 7. The correct value is 7. The other values arise from common reasoning errors: 50 results from someone who assumed that GROUP BY retains one row per record; 6 results from someone who subtracted one group without justification; 43 results from someone who subtracted the number of groups from the total row count. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla PEDIDO tiene 50 filas y la columna cidade tiene 7 valores distintos (sin nulos). ¿Cuántas filas devuelve SELECT cidade, COUNT(*) FROM PEDIDO GROUP BY cidade;?",
+          "options": [
+            "7",
+            "50",
+            "6",
+            "43"
+          ],
+          "explanation": "Resolución: GROUP BY produce una fila por cada valor distinto de cidade: 7. El valor correcto es 7. Los demás valores proceden de errores comunes de razonamiento: 50 resulta de quien supuso que GROUP BY conserva una fila por registro; 6 resulta de quien descontó un grupo sin motivo; 43 resulta de quien restó el número de grupos del total de filas. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "4dbcaa2b-82f9-6136-2a47-22531de255fb",
+      "source_hash": "53df9b6de04c2d525e82017889fc4d52",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "fisica",
+      "family": "standing_wave",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um fio de aço esticado entre dois suportes fixos mede 0,6 m. As ondas se propagam nele com velocidade de 200 m/s. Qual é a frequência, em Hz, do 2º harmônico (onda estacionária com 2 ventres)?",
+        "options": [
+          "166,67 Hz",
+          "666,67 Hz",
+          "333,33 Hz",
+          "120 Hz"
+        ],
+        "explanation": "Resolução: λ = 2L/n = 0,600 m; f = v/λ = 200/0,600 = 333,33 Hz. O valor correto é 333,33 Hz. Os demais valores vêm de erros comuns de raciocínio: 666,67 Hz resulta de quem usou λ = L/n em vez de λ = 2L/n; 166,67 Hz resulta de quem informou a frequência fundamental (1º harmônico); 120 Hz resulta de quem multiplicou a velocidade pelo comprimento de onda em vez de dividir. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A steel wire stretched between two fixed supports is 0.6 m long. Waves travel along it at 200 m/s. What is the frequency, in Hz, of the 2nd harmonic (standing wave with 2 antinodes)?",
+          "options": [
+            "166.67 Hz",
+            "666.67 Hz",
+            "333.33 Hz",
+            "120 Hz"
+          ],
+          "explanation": "Solution: λ = 2L/n = 0.600 m; f = v/λ = 200/0.600 = 333.33 Hz. The correct value is 333.33 Hz. The other values arise from common reasoning errors: 666.67 Hz results from someone who used λ = L/n instead of λ = 2L/n; 166.67 Hz results from someone who reported the fundamental frequency (1st harmonic); 120 Hz results from someone who multiplied the speed by the wavelength instead of dividing. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un hilo de acero tensado entre dos soportes fijos mide 0,6 m. Las ondas se propagan por él a 200 m/s. ¿Cuál es la frecuencia, en Hz, del 2.º armónico (onda estacionaria con 2 vientres)?",
+          "options": [
+            "166,67 Hz",
+            "666,67 Hz",
+            "333,33 Hz",
+            "120 Hz"
+          ],
+          "explanation": "Resolución: λ = 2L/n = 0,600 m; f = v/λ = 200/0,600 = 333,33 Hz. El valor correcto es 333,33 Hz. Los demás valores proceden de errores comunes de razonamiento: 666,67 Hz resulta de quien utilizó λ = L/n en vez de λ = 2L/n; 166,67 Hz resulta de quien indicó la frecuencia fundamental (1.er armónico); 120 Hz resulta de quien multiplicó la velocidad por la longitud de onda en vez de dividir. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "eb92a7f8-74c6-9816-65f0-3943102b7519",
+      "source_hash": "9fa9055bbffef130ac00b19db47c691c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "fisica",
+      "family": "standing_wave",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um fio de aço esticado entre dois suportes fixos mede 0,8 m. As ondas se propagam nele com velocidade de 120 m/s. Qual é a frequência, em Hz, do 5º harmônico (onda estacionária com 5 ventres)?",
+        "options": [
+          "750 Hz",
+          "375 Hz",
+          "38,40 Hz",
+          "75 Hz"
+        ],
+        "explanation": "Resolução: λ = 2L/n = 0,320 m; f = v/λ = 120/0,320 = 375,00 Hz. O valor correto é 375 Hz. Os demais valores vêm de erros comuns de raciocínio: 750 Hz resulta de quem usou λ = L/n em vez de λ = 2L/n; 75 Hz resulta de quem informou a frequência fundamental (1º harmônico); 38,40 Hz resulta de quem multiplicou a velocidade pelo comprimento de onda em vez de dividir. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A steel wire stretched between two fixed supports is 0.8 m long. Waves travel along it at 120 m/s. What is the frequency, in Hz, of the 5th harmonic (standing wave with 5 antinodes)?",
+          "options": [
+            "750 Hz",
+            "375 Hz",
+            "38.40 Hz",
+            "75 Hz"
+          ],
+          "explanation": "Solution: λ = 2L/n = 0.320 m; f = v/λ = 120/0.320 = 375.00 Hz. The correct value is 375 Hz. The other values arise from common reasoning errors: 750 Hz results from someone who used λ = L/n instead of λ = 2L/n; 75 Hz results from someone who reported the fundamental frequency (1st harmonic); 38.40 Hz results from someone who multiplied the speed by the wavelength instead of dividing. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un hilo de acero tensado entre dos soportes fijos mide 0,8 m. Las ondas se propagan por él a 120 m/s. ¿Cuál es la frecuencia, en Hz, del 5.º armónico (onda estacionaria con 5 vientres)?",
+          "options": [
+            "750 Hz",
+            "375 Hz",
+            "38,40 Hz",
+            "75 Hz"
+          ],
+          "explanation": "Resolución: λ = 2L/n = 0,320 m; f = v/λ = 120/0,320 = 375,00 Hz. El valor correcto es 375 Hz. Los demás valores proceden de errores comunes de razonamiento: 750 Hz resulta de quien utilizó λ = L/n en vez de λ = 2L/n; 75 Hz resulta de quien indicó la frecuencia fundamental (1.er armónico); 38,40 Hz resulta de quien multiplicó la velocidad por la longitud de onda en vez de dividir. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "86304ca7-1dcc-2c02-c443-4f5a14ecfaf6",
+      "source_hash": "7624c83d2e5458550950b5150c2bbef8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "fisica",
+      "family": "standing_wave",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um fio de aço esticado entre dois suportes fixos mede 0,8 m. As ondas se propagam nele com velocidade de 400 m/s. Qual é a frequência, em Hz, do 3º harmônico (onda estacionária com 3 ventres)?",
+        "options": [
+          "213,33 Hz",
+          "750 Hz",
+          "250 Hz",
+          "1.500 Hz"
+        ],
+        "explanation": "Resolução: λ = 2L/n = 0,533 m; f = v/λ = 400/0,533 = 750,00 Hz. O valor correto é 750 Hz. Os demais valores vêm de erros comuns de raciocínio: 1.500 Hz resulta de quem usou λ = L/n em vez de λ = 2L/n; 250 Hz resulta de quem informou a frequência fundamental (1º harmônico); 213,33 Hz resulta de quem multiplicou a velocidade pelo comprimento de onda em vez de dividir. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A steel wire stretched between two fixed supports is 0.8 m long. Waves travel along it at 400 m/s. What is the frequency, in Hz, of the 3rd harmonic (standing wave with 3 antinodes)?",
+          "options": [
+            "213.33 Hz",
+            "750 Hz",
+            "250 Hz",
+            "1,500 Hz"
+          ],
+          "explanation": "Solution: λ = 2L/n = 0.533 m; f = v/λ = 400/0.533 = 750.00 Hz. The correct value is 750 Hz. The other values arise from common reasoning errors: 1,500 Hz results from someone who used λ = L/n instead of λ = 2L/n; 250 Hz results from someone who reported the fundamental frequency (1st harmonic); 213.33 Hz results from someone who multiplied the speed by the wavelength instead of dividing. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un hilo de acero tensado entre dos soportes fijos mide 0,8 m. Las ondas se propagan por él a 400 m/s. ¿Cuál es la frecuencia, en Hz, del 3.º armónico (onda estacionaria con 3 vientres)?",
+          "options": [
+            "213,33 Hz",
+            "750 Hz",
+            "250 Hz",
+            "1.500 Hz"
+          ],
+          "explanation": "Resolución: λ = 2L/n = 0,533 m; f = v/λ = 400/0,533 = 750,00 Hz. El valor correcto es 750 Hz. Los demás valores proceden de errores comunes de razonamiento: 1.500 Hz resulta de quien utilizó λ = L/n en vez de λ = 2L/n; 250 Hz resulta de quien indicó la frecuencia fundamental (1.er armónico); 213,33 Hz resulta de quien multiplicó la velocidad por la longitud de onda en vez de dividir. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Comprimento de onda arredondado a 0,533 m antes da divisão exibida; frequência 750 Hz é correta usando valor exato. Recomenda-se indicar aproximação.",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "0fa0d73f-3555-9daf-104f-41f1a7059db6",
+      "source_hash": "8c764358763df1a0b1b0d581df468741",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "fisica",
+      "family": "standing_wave",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um fio de aço esticado entre dois suportes fixos mede 1,2 m. As ondas se propagam nele com velocidade de 400 m/s. Qual é a frequência, em Hz, do 2º harmônico (onda estacionária com 2 ventres)?",
+        "options": [
+          "480 Hz",
+          "166,67 Hz",
+          "666,67 Hz",
+          "333,33 Hz"
+        ],
+        "explanation": "Resolução: λ = 2L/n = 1,200 m; f = v/λ = 400/1,200 = 333,33 Hz. O valor correto é 333,33 Hz. Os demais valores vêm de erros comuns de raciocínio: 666,67 Hz resulta de quem usou λ = L/n em vez de λ = 2L/n; 166,67 Hz resulta de quem informou a frequência fundamental (1º harmônico); 480 Hz resulta de quem multiplicou a velocidade pelo comprimento de onda em vez de dividir. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A steel wire stretched between two fixed supports is 1.2 m long. Waves travel along it at 400 m/s. What is the frequency, in Hz, of the 2nd harmonic (standing wave with 2 antinodes)?",
+          "options": [
+            "480 Hz",
+            "166.67 Hz",
+            "666.67 Hz",
+            "333.33 Hz"
+          ],
+          "explanation": "Solution: λ = 2L/n = 1.200 m; f = v/λ = 400/1.200 = 333.33 Hz. The correct value is 333.33 Hz. The other values arise from common reasoning errors: 666.67 Hz results from someone who used λ = L/n instead of λ = 2L/n; 166.67 Hz results from someone who reported the fundamental frequency (1st harmonic); 480 Hz results from someone who multiplied the speed by the wavelength instead of dividing. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un hilo de acero tensado entre dos soportes fijos mide 1,2 m. Las ondas se propagan por él a 400 m/s. ¿Cuál es la frecuencia, en Hz, del 2.º armónico (onda estacionaria con 2 vientres)?",
+          "options": [
+            "480 Hz",
+            "166,67 Hz",
+            "666,67 Hz",
+            "333,33 Hz"
+          ],
+          "explanation": "Resolución: λ = 2L/n = 1,200 m; f = v/λ = 400/1,200 = 333,33 Hz. El valor correcto es 333,33 Hz. Los demás valores proceden de errores comunes de razonamiento: 666,67 Hz resulta de quien utilizó λ = L/n en vez de λ = 2L/n; 166,67 Hz resulta de quien indicó la frecuencia fundamental (1.er armónico); 480 Hz resulta de quien multiplicó la velocidad por la longitud de onda en vez de dividir. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "16f10745-fb8b-5edd-018c-90d25ae8eccf",
+      "source_hash": "8b6dd93be2746621b1c3ed7fc5061e79",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "fisica",
+      "family": "standing_wave",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um fio de aço esticado entre dois suportes fixos mede 1,5 m. As ondas se propagam nele com velocidade de 120 m/s. Qual é a frequência, em Hz, do 4º harmônico (onda estacionária com 4 ventres)?",
+        "options": [
+          "40 Hz",
+          "320 Hz",
+          "160 Hz",
+          "90 Hz"
+        ],
+        "explanation": "Resolução: λ = 2L/n = 0,750 m; f = v/λ = 120/0,750 = 160,00 Hz. O valor correto é 160 Hz. Os demais valores vêm de erros comuns de raciocínio: 320 Hz resulta de quem usou λ = L/n em vez de λ = 2L/n; 40 Hz resulta de quem informou a frequência fundamental (1º harmônico); 90 Hz resulta de quem multiplicou a velocidade pelo comprimento de onda em vez de dividir. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A steel wire stretched between two fixed supports is 1.5 m long. Waves travel along it at 120 m/s. What is the frequency, in Hz, of the 4th harmonic (standing wave with 4 antinodes)?",
+          "options": [
+            "40 Hz",
+            "320 Hz",
+            "160 Hz",
+            "90 Hz"
+          ],
+          "explanation": "Solution: λ = 2L/n = 0.750 m; f = v/λ = 120/0.750 = 160.00 Hz. The correct value is 160 Hz. The other values arise from common reasoning errors: 320 Hz results from someone who used λ = L/n instead of λ = 2L/n; 40 Hz results from someone who reported the fundamental frequency (1st harmonic); 90 Hz results from someone who multiplied the speed by the wavelength instead of dividing. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un hilo de acero tensado entre dos soportes fijos mide 1,5 m. Las ondas se propagan por él a 120 m/s. ¿Cuál es la frecuencia, en Hz, del 4.º armónico (onda estacionaria con 4 vientres)?",
+          "options": [
+            "40 Hz",
+            "320 Hz",
+            "160 Hz",
+            "90 Hz"
+          ],
+          "explanation": "Resolución: λ = 2L/n = 0,750 m; f = v/λ = 120/0,750 = 160,00 Hz. El valor correcto es 160 Hz. Los demás valores proceden de errores comunes de razonamiento: 320 Hz resulta de quien utilizó λ = L/n en vez de λ = 2L/n; 40 Hz resulta de quien indicó la frecuencia fundamental (1.er armónico); 90 Hz resulta de quien multiplicó la velocidad por la longitud de onda en vez de dividir. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "8848f6de-6537-765c-a5d0-584bfa9390bd",
+      "source_hash": "71e61b982859388f3fc5aa424cfa37e3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "fisica",
+      "family": "standing_wave",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um fio de aço esticado entre dois suportes fixos mede 1,5 m. As ondas se propagam nele com velocidade de 240 m/s. Qual é a frequência, em Hz, do 5º harmônico (onda estacionária com 5 ventres)?",
+        "options": [
+          "80 Hz",
+          "144 Hz",
+          "800 Hz",
+          "400 Hz"
+        ],
+        "explanation": "Resolução: λ = 2L/n = 0,600 m; f = v/λ = 240/0,600 = 400,00 Hz. O valor correto é 400 Hz. Os demais valores vêm de erros comuns de raciocínio: 800 Hz resulta de quem usou λ = L/n em vez de λ = 2L/n; 80 Hz resulta de quem informou a frequência fundamental (1º harmônico); 144 Hz resulta de quem multiplicou a velocidade pelo comprimento de onda em vez de dividir. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A steel wire stretched between two fixed supports is 1.5 m long. Waves travel along it at 240 m/s. What is the frequency, in Hz, of the 5th harmonic (standing wave with 5 antinodes)?",
+          "options": [
+            "80 Hz",
+            "144 Hz",
+            "800 Hz",
+            "400 Hz"
+          ],
+          "explanation": "Solution: λ = 2L/n = 0.600 m; f = v/λ = 240/0.600 = 400.00 Hz. The correct value is 400 Hz. The other values arise from common reasoning errors: 800 Hz results from someone who used λ = L/n instead of λ = 2L/n; 80 Hz results from someone who reported the fundamental frequency (1st harmonic); 144 Hz results from someone who multiplied the speed by the wavelength instead of dividing. Checking which concept applies to the question before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un hilo de acero tensado entre dos soportes fijos mide 1,5 m. Las ondas se propagan por él a 240 m/s. ¿Cuál es la frecuencia, en Hz, del 5.º armónico (onda estacionaria con 5 vientres)?",
+          "options": [
+            "80 Hz",
+            "144 Hz",
+            "800 Hz",
+            "400 Hz"
+          ],
+          "explanation": "Resolución: λ = 2L/n = 0,600 m; f = v/λ = 240/0,600 = 400,00 Hz. El valor correcto es 400 Hz. Los demás valores proceden de errores comunes de razonamiento: 800 Hz resulta de quien utilizó λ = L/n en vez de λ = 2L/n; 80 Hz resulta de quien indicó la frecuencia fundamental (1.er armónico); 144 Hz resulta de quien multiplicó la velocidad por la longitud de onda en vez de dividir. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "correct_answer_recalculated": true,
+        "distractors_recalculated": true,
+        "option_order_preserved": true,
+        "source_hash_verified": true
+      }
+    }
+  ]
+}
