@@ -8,7 +8,7 @@ import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.47.10';
 import { publishableKey } from '../_shared/keys.ts';
 import { admin, json } from '../_shared/common.ts';
 import { openToken, revokeRefreshToken } from '../_shared/apple_signin.ts';
-import { doneMail, guardianLink, mapRpcError, normLang, requestMail, sendMail } from '../_shared/guardian_mail.ts';
+import { deletedMail, doneMail, guardianLink, mapRpcError, normLang, requestMail, revokedMail, sendMail } from '../_shared/guardian_mail.ts';
 
 const BASE = () => Deno.env.get('GUARDIAN_PAGE_BASE') ?? 'https://aprovaura.lucksrei.com';
 const err = (code: string, status: number) => json({ error: code }, status);
@@ -47,7 +47,7 @@ async function handle(req: Request): Promise<Response> {
     const { data: token, error: e } = await db.rpc('guardian_create_request', {
       p_user: data.user.id, p_email: email, p_want_share: b.want_share === true, p_ip_hash: await ipHash(req) });
     if (e || typeof token !== 'string') { const [code, st] = mapRpcError(e?.code, e?.message); return err(code, st); }
-    const sent = await sendMail(email.trim().toLowerCase(), requestMail(lang, guardianLink(BASE(), token, lang)));
+    const sent = await sendMail(email.trim().toLowerCase(), requestMail(lang, guardianLink(BASE(), token, lang), 7, b.want_share === true ? 'academic' : 'use'));
     if (!sent) {
       await db.rpc('guardian_cancel_request', { p_token: token });
       return err('mail_unavailable', 503);
@@ -64,9 +64,10 @@ async function handle(req: Request): Promise<Response> {
     return json(data ?? { ok: true });
   };
   // E-mail de confirmação ao responsável: melhor esforço, nunca falha a ação.
-  const confirm = async () => {
+  const confirm = async (revoked = false) => {
     const { data: to } = await db.rpc('guardian_email_for', { p_token: token });
-    if (typeof to === 'string' && to) await sendMail(to, doneMail(lang, guardianLink(BASE(), token, lang)));
+    const link = guardianLink(BASE(), token, lang);
+    if (typeof to === 'string' && to) await sendMail(to, revoked ? revokedMail(lang, link) : doneMail(lang, link));
   };
 
   switch (action) {
@@ -80,10 +81,11 @@ async function handle(req: Request): Promise<Response> {
     case 'set_scope': {
       const r = await rpc('guardian_set_scope', { p_token: token, p_scope: String(b.scope ?? ''),
         p_granted: b.granted === true, p_ip_hash: ip });
-      if (r.ok) await confirm();
+      if (r.ok) await confirm(b.granted !== true);
       return r;
     }
     case 'delete': {
+      const { data: to } = await db.rpc('guardian_email_for', { p_token: token }); // antes: a conta some junto
       const { data: uid, error } = await db.rpc('guardian_account_for_delete', { p_token: token });
       if (error || typeof uid !== 'string') { const [code, st] = mapRpcError(error?.code, error?.message); return err(code, st); }
       // Apple (5.1.1(v)): revoga antes de apagar; se a Apple falhar a conta fica intacta e dá para tentar de novo.
@@ -94,6 +96,7 @@ async function handle(req: Request): Promise<Response> {
       }
       const { error: de } = await db.auth.admin.deleteUser(uid);
       if (de) return err('server_error', 500);
+      if (typeof to === 'string' && to) await sendMail(to, deletedMail(lang));
       return json({ ok: true, deleted: true });
     }
     default: return err('bad_request', 400);
