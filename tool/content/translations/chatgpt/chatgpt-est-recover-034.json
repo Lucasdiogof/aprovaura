@@ -1,0 +1,978 @@
+{
+  "batch_id": "chatgpt-est-recover-034",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Manual EN/ES translations of statistical questions absent from batches 002 and 010. Source editorial and independent linguistic review pending.",
+  "count": 20,
+  "translations_count": 40,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "013c1cd0-904b-1e57-e215-6d96567f5c6a",
+      "source_hash": "55d9577b3d9111e3867030b619cfb301",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 2,
+      "source": {
+        "prompt": "As alturas de um grande grupo de adultos seguem aproximadamente uma distribuição normal, com média 170 cm e desvio padrão 6 cm. Pela regra empírica (68–95–99,7), que porcentagem aproximada do grupo tem altura entre 164 cm e 176 cm?",
+        "options": [
+          "Cerca de 50%, pois o intervalo contém a média e esta divide o grupo em duas metades",
+          "Cerca de 34%, pois só foi considerado o lado da média em que estão os valores acima dela",
+          "Cerca de 68%, pois os limites 164 e 176 estão a um desvio padrão da média, abaixo e acima",
+          "Cerca de 95%, pois os limites foram interpretados como estando a dois desvios padrão da média"
+        ],
+        "explanation": "Os limites são 170 − 6 = 164 e 170 + 6 = 176, isto é, média ± 1 desvio padrão, faixa que na normal concentra cerca de 68% dos valores. A faixa de 95% exigiria média ± 2 desvios (158 a 182). Os 34% são só a metade da faixa (de 170 a 176). A afirmação de 50% mistura a simetria da normal, que divide a distribuição na média, com o conteúdo do intervalo, que é simétrico em torno da média e cobre mais do que a metade."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The heights of a large group of adults follow an approximately normal distribution with mean 170 cm and standard deviation 6 cm. Using the empirical rule (68–95–99.7), approximately what percentage of the group is between 164 and 176 cm tall?",
+          "options": [
+            "About 50%, because the interval contains the mean, which divides the group into two halves",
+            "About 34%, because only the side of the mean containing values above it was considered",
+            "About 68%, because the limits 164 and 176 are one standard deviation below and above the mean",
+            "About 95%, because the limits were interpreted as two standard deviations from the mean"
+          ],
+          "explanation": "The limits are 170 − 6 = 164 and 170 + 6 = 176, i.e., mean ± 1 standard deviation, which contains about 68% of normally distributed values. The 95% interval would require mean ± 2 standard deviations (158 to 182). The 34% represents only half the interval (170 to 176). The 50% claim confuses the symmetry of the normal distribution, which divides it at the mean, with the contents of an interval symmetric around the mean that covers more than half."
+        },
+        {
+          "locale": "es",
+          "prompt": "Las estaturas de un grupo numeroso de adultos siguen aproximadamente una distribución normal, con media de 170 cm y desviación estándar de 6 cm. Según la regla empírica (68–95–99,7), ¿qué porcentaje aproximado del grupo mide entre 164 y 176 cm?",
+          "options": [
+            "Cerca del 50%, pues el intervalo contiene la media, que divide el grupo en dos mitades",
+            "Cerca del 34%, pues solo se consideró el lado de la media donde están los valores superiores",
+            "Cerca del 68%, pues los límites 164 y 176 están a una desviación estándar por debajo y por encima de la media",
+            "Cerca del 95%, pues se interpretó que los límites estaban a dos desviaciones estándar de la media"
+          ],
+          "explanation": "Los límites son 170 − 6 = 164 y 170 + 6 = 176, es decir, media ± 1 desviación estándar, intervalo que concentra cerca del 68% de los valores en la normal. El intervalo del 95% exigiría media ± 2 desviaciones (158 a 182). El 34% es solo la mitad del intervalo (de 170 a 176). La afirmación del 50% confunde la simetría de la normal, que divide la distribución en la media, con el contenido del intervalo simétrico alrededor de la media, que cubre más de la mitad."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "032b53d0-f75b-20eb-357a-550ea4448eef",
+      "source_hash": "dc9c2d38cdd03e10da200f77bcc6b355",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Os tempos de casa, em anos, dos cinco funcionários de uma pequena oficina são 3, 5, 7, 9 e 11. Como esses cinco funcionários formam toda a população de interesse, qual é a variância populacional desses tempos?",
+        "options": [
+          "10 anos², pois a soma 40 foi dividida por n − 1 = 4, divisor próprio de amostras",
+          "2,83 anos², valor obtido ao extrair a raiz quadrada da variância, ou seja, o desvio padrão",
+          "40 anos², pois a soma dos quadrados dos desvios foi tomada sem dividir por nenhum número",
+          "8 anos², pois a soma dos quadrados dos desvios, 40, é dividida por n = 5"
+        ],
+        "explanation": "A média é 7 e os desvios são −4, −2, 0, 2 e 4, cujos quadrados somam 16 + 4 + 0 + 4 + 16 = 40. Em uma população completa, divide-se por n: 40/5 = 8 anos². Dividir por n − 1 (resultado 10) é o ajuste para amostras, que não vale aqui. O valor 40 é apenas a soma dos quadrados, sem a divisão. O valor 2,83 é √8, que é o desvio padrão (em anos), e não a variância."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The five employees of a small workshop have worked there for 3, 5, 7, 9 and 11 years. Since these five employees constitute the entire population of interest, what is the population variance of their lengths of service?",
+          "options": [
+            "10 years², because the sum 40 was divided by n − 1 = 4, the divisor used for samples",
+            "2.83 years², obtained by taking the square root of the variance, i.e., the standard deviation",
+            "40 years², because the sum of squared deviations was taken without dividing by any number",
+            "8 years², because the sum of squared deviations, 40, is divided by n = 5"
+          ],
+          "explanation": "The mean is 7 and the deviations are −4, −2, 0, 2 and 4, whose squares sum to 16 + 4 + 0 + 4 + 16 = 40. For a complete population, divide by n: 40/5 = 8 years². Dividing by n − 1 (giving 10) is the sample adjustment, which does not apply here. The value 40 is merely the sum of squares without division. The value 2.83 is √8, the standard deviation (in years), not the variance."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los tiempos de antigüedad, en años, de los cinco empleados de un pequeño taller son 3, 5, 7, 9 y 11. Como estos cinco empleados forman toda la población de interés, ¿cuál es la varianza poblacional de esos tiempos?",
+          "options": [
+            "10 años², pues la suma 40 se dividió por n − 1 = 4, divisor propio de las muestras",
+            "2,83 años², valor obtenido al extraer la raíz cuadrada de la varianza, es decir, la desviación estándar",
+            "40 años², pues se tomó la suma de los cuadrados de las desviaciones sin dividir por ningún número",
+            "8 años², pues la suma de los cuadrados de las desviaciones, 40, se divide por n = 5"
+          ],
+          "explanation": "La media es 7 y las desviaciones son −4, −2, 0, 2 y 4, cuyos cuadrados suman 16 + 4 + 0 + 4 + 16 = 40. En una población completa se divide por n: 40/5 = 8 años². Dividir por n − 1 (resultado 10) es el ajuste para muestras, que no corresponde aquí. El valor 40 es solo la suma de cuadrados, sin división. El valor 2,83 es √8, la desviación estándar (en años), no la varianza."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Distrator de desvio padrão tem unidade anos² no original, não anos.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "0cce83cb-9309-75cb-388c-6acfb5d8236b",
+      "source_hash": "0618be7c2b7175b8d2f0eef68c674649",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em uma amostra de 10 observações, a soma dos valores é 50 e a soma dos quadrados dos valores é 290. A variância amostral (divisor n − 1), com duas casas decimais, é:",
+        "options": [
+          "4,44, pois a soma dos quadrados dos desvios é 290 − 50²/10 = 40, dividida por n − 1 = 9",
+          "29,00, pois foi usada a média dos quadrados dos valores, sem subtrair o quadrado da média",
+          "4,00, pois a soma dos quadrados dos desvios, 40, foi dividida por n = 10, o que dá a variância populacional",
+          "7,22, pois 290 foi dividido por 9 e depois foi subtraído o quadrado da média, 25"
+        ],
+        "explanation": "A soma dos quadrados dos desvios é Σx² − (Σx)²/n = 290 − 2.500/10 = 40. Na variância amostral divide-se por n − 1 = 9, resultando em 40/9 ≈ 4,44. Dividir por 10 dá 4,00, que seria a variância caso os dados fossem toda a população. Usar 290/10 = 29 esquece de descontar a média, e a variância mede a dispersão em torno dela. O valor 7,22 mistura divisores: aplica n − 1 ao primeiro termo e a média calculada com n ao segundo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a sample of 10 observations, the sum of the values is 50 and the sum of their squares is 290. The sample variance (divisor n − 1), to two decimal places, is:",
+          "options": [
+            "4.44, because the sum of squared deviations is 290 − 50²/10 = 40, divided by n − 1 = 9",
+            "29.00, because the mean of the squared values was used without subtracting the square of the mean",
+            "4.00, because the sum of squared deviations, 40, was divided by n = 10, giving the population variance",
+            "7.22, because 290 was divided by 9 and then the square of the mean, 25, was subtracted"
+          ],
+          "explanation": "The sum of squared deviations is Σx² − (Σx)²/n = 290 − 2,500/10 = 40. For sample variance, divide by n − 1 = 9, giving 40/9 ≈ 4.44. Dividing by 10 gives 4.00, the variance if the data represented the entire population. Using 290/10 = 29 fails to subtract the squared mean, whereas variance measures dispersion around it. The value 7.22 mixes divisors: n − 1 is applied to the first term and the mean calculated using n to the second."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una muestra de 10 observaciones, la suma de los valores es 50 y la suma de sus cuadrados es 290. La varianza muestral (divisor n − 1), con dos decimales, es:",
+          "options": [
+            "4,44, pues la suma de los cuadrados de las desviaciones es 290 − 50²/10 = 40, dividida por n − 1 = 9",
+            "29,00, pues se utilizó la media de los cuadrados de los valores sin restar el cuadrado de la media",
+            "4,00, pues la suma de los cuadrados de las desviaciones, 40, se dividió por n = 10, lo que da la varianza poblacional",
+            "7,22, pues se dividió 290 por 9 y después se restó el cuadrado de la media, 25"
+          ],
+          "explanation": "La suma de los cuadrados de las desviaciones es Σx² − (Σx)²/n = 290 − 2.500/10 = 40. En la varianza muestral se divide por n − 1 = 9, obteniendo 40/9 ≈ 4,44. Dividir por 10 da 4,00, que sería la varianza si los datos fueran toda la población. Utilizar 290/10 = 29 omite descontar el cuadrado de la media, y la varianza mide la dispersión alrededor de ella. El valor 7,22 mezcla divisores: aplica n − 1 al primer término y la media calculada con n al segundo."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "0f8e2272-612d-32a1-cbe1-d36302e4ec81",
+      "source_hash": "4cc224067c6526ed190ba40919f575c8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um teste tem 5 questões de múltipla escolha, cada uma com 4 alternativas e uma só correta. Um aluno responde todas ao acaso. A probabilidade de ele acertar exatamente 2 questões é, aproximadamente:",
+        "options": [
+          "26,4%, pois C(5,2) × (1/4)² × (3/4)³ = 10 × 0,0625 × 0,4219",
+          "2,6%, pois foi esquecido o fator C(5,2) = 10, que conta as maneiras de escolher quais questões são acertadas",
+          "62,5%, pois foi omitido o fator (3/4)³ referente às três questões erradas",
+          "8,8%, pois as probabilidades de acerto e erro foram trocadas, 10 × (3/4)² × (1/4)³"
+        ],
+        "explanation": "Trata-se de uma binomial com n = 5 e p = 1/4: P(X = 2) = C(5,2) · (1/4)² · (3/4)³ = 10 × 0,0625 × 0,421875 ≈ 0,264. Sem o coeficiente binomial (2,6%), contaria apenas uma ordem de acertos. Sem o fator das três erradas (62,5%), esquece-se que as outras questões precisam ser erradas. Trocar p por 1 − p (8,8%) calcula, na verdade, a probabilidade de exatamente 3 acertos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A test contains 5 multiple-choice questions, each with 4 options and only one correct answer. A student answers all questions at random. The probability of answering exactly 2 correctly is approximately:",
+          "options": [
+            "26.4%, because C(5,2) × (1/4)² × (3/4)³ = 10 × 0.0625 × 0.4219",
+            "2.6%, because the factor C(5,2) = 10, counting the ways to choose which questions are answered correctly, was omitted",
+            "62.5%, because the factor (3/4)³ for the three incorrect answers was omitted",
+            "8.8%, because the probabilities of correct and incorrect answers were swapped, 10 × (3/4)² × (1/4)³"
+          ],
+          "explanation": "This is a binomial distribution with n = 5 and p = 1/4: P(X = 2) = C(5,2) · (1/4)² · (3/4)³ = 10 × 0.0625 × 0.421875 ≈ 0.264. Without the binomial coefficient (2.6%), only one ordering of correct answers would be counted. Omitting the factor for three incorrect answers (62.5%) ignores that the remaining questions must be answered incorrectly. Replacing p by 1 − p (8.8%) actually calculates the probability of exactly 3 correct answers."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una prueba tiene 5 preguntas de opción múltiple, cada una con 4 alternativas y una sola correcta. Un alumno responde todas al azar. La probabilidad de acertar exactamente 2 preguntas es, aproximadamente:",
+          "options": [
+            "26,4%, pues C(5,2) × (1/4)² × (3/4)³ = 10 × 0,0625 × 0,4219",
+            "2,6%, pues se omitió el factor C(5,2) = 10, que cuenta las maneras de elegir las preguntas acertadas",
+            "62,5%, pues se omitió el factor (3/4)³ correspondiente a las tres preguntas incorrectas",
+            "8,8%, pues se intercambiaron las probabilidades de acierto y error, 10 × (3/4)² × (1/4)³"
+          ],
+          "explanation": "Se trata de una binomial con n = 5 y p = 1/4: P(X = 2) = C(5,2) · (1/4)² · (3/4)³ = 10 × 0,0625 × 0,421875 ≈ 0,264. Sin el coeficiente binomial (2,6%), solo se contaría un orden de aciertos. Sin el factor de las tres incorrectas (62,5%), se olvida que las demás preguntas deben responderse incorrectamente. Cambiar p por 1 − p (8,8%) calcula en realidad la probabilidad de exactamente 3 aciertos."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Distrator 8,8% corresponde a 3 acertos arredondado; verificar arredondamento de 26,4% (26,367%).",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "136ddb21-2981-2d9f-b2e5-595cd9071de0",
+      "source_hash": "0c46c67b368d59d60fbcb32db8b8b2f7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma escola tem 600 alunos no Ensino Fundamental, 300 no Ensino Médio e 100 no Ensino Superior. Em uma amostra estratificada proporcional de 120 alunos, quantos devem ser do Ensino Médio?",
+        "options": [
+          "40 alunos",
+          "36 alunos",
+          "84 alunos",
+          "30 alunos"
+        ],
+        "explanation": "Resolução: 120·300/1000 = 36 alunos. O valor correto é 36 alunos. Os demais valores vêm de erros comuns de raciocínio: 40 alunos resulta de quem dividiu a amostra igualmente entre os três estratos; 30 alunos resulta de quem tomou 10% do estrato sem relação com o tamanho da amostra; 84 alunos resulta de quem informou a quantidade dos demais estratos. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A school has 600 students in primary and lower secondary education, 300 in upper secondary education and 100 in higher education. In a proportionally stratified sample of 120 students, how many should be from upper secondary education?",
+          "options": [
+            "40 students",
+            "36 students",
+            "84 students",
+            "30 students"
+          ],
+          "explanation": "Solution: 120·300/1000 = 36 students. The correct value is 36 students. The other values arise from common reasoning errors: 40 students results from dividing the sample equally among the three strata; 30 students results from taking 10% of the stratum irrespective of the sample size; 84 students results from reporting the number from the other strata. Checking which concept applies before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una escuela tiene 600 alumnos de enseñanza fundamental, 300 de enseñanza media y 100 de enseñanza superior. En una muestra estratificada proporcional de 120 alumnos, ¿cuántos deben ser de enseñanza media?",
+          "options": [
+            "40 alumnos",
+            "36 alumnos",
+            "84 alumnos",
+            "30 alumnos"
+          ],
+          "explanation": "Resolución: 120·300/1000 = 36 alumnos. El valor correcto es 36 alumnos. Los demás valores proceden de errores comunes de razonamiento: 40 alumnos resulta de dividir la muestra por igual entre los tres estratos; 30 alumnos resulta de tomar el 10% del estrato sin relación con el tamaño de la muestra; 84 alumnos resulta de indicar la cantidad de los demás estratos. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar contexto de escola com ensino superior; tradução mantém estrutura educacional brasileira.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "2b609e61-6fd7-7376-a265-c895467be24a",
+      "source_hash": "a5d84ddb97907150225d8b33d9ebb554",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma doença atinge 2% da população. Um teste dá resultado positivo em 90% dos doentes e em 5% dos não doentes. Para uma pessoa com teste positivo, qual é a probabilidade de realmente ter a doença? Dê o resultado em porcentagem, com uma casa decimal.",
+        "options": [
+          "90,0%",
+          "1,8%",
+          "26,9%",
+          "6,7%"
+        ],
+        "explanation": "Pelo teorema de Bayes: P(D|+) = 0,018/(0,018+0,049) ≈ 0,269, ou 26,9%. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 90,0% é a sensibilidade, P(+|D), e não a probabilidade pedida; 6,7% é a probabilidade total de um positivo; 1,8% é a de ser doente e testar positivo juntos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A disease affects 2% of the population. A test is positive in 90% of people with the disease and 5% of those without it. For someone with a positive result, what is the probability of actually having the disease? Give the percentage to one decimal place.",
+          "options": [
+            "90.0%",
+            "1.8%",
+            "26.9%",
+            "6.7%"
+          ],
+          "explanation": "By Bayes' theorem: P(D|+) = 0.018/(0.018+0.049) ≈ 0.269, or 26.9%. Always check the unit and interpretation of the question before choosing. Why the others are wrong: 90.0% is the sensitivity, P(+|D), not the requested probability; 6.7% is the total probability of a positive result; 1.8% is the joint probability of having the disease and testing positive."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una enfermedad afecta al 2% de la población. Una prueba da positivo en el 90% de los enfermos y en el 5% de los no enfermos. Para una persona con resultado positivo, ¿cuál es la probabilidad de tener realmente la enfermedad? Dé el resultado en porcentaje con un decimal.",
+          "options": [
+            "90,0%",
+            "1,8%",
+            "26,9%",
+            "6,7%"
+          ],
+          "explanation": "Por el teorema de Bayes: P(D|+) = 0,018/(0,018+0,049) ≈ 0,269, o 26,9%. Compruebe siempre la unidad y la interpretación del enunciado antes de elegir. Por qué las demás son incorrectas: 90,0% es la sensibilidad, P(+|D), y no la probabilidad solicitada; 6,7% es la probabilidad total de un positivo; 1,8% es la probabilidad conjunta de estar enfermo y dar positivo."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "33e8b23e-87aa-4b58-d398-c2e899f07ebd",
+      "source_hash": "5cc0d7bbcad6c0c2bcbd3d22ca9d2e80",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma regressão linear estimou o gasto mensal y com lazer (em R$ mil) em função da renda mensal x (em R$ mil) de uma família: ŷ = 4 + 0,6x. Qual é o gasto previsto para uma renda de 30?",
+        "options": [
+          "18",
+          "120,60",
+          "22",
+          "34,60"
+        ],
+        "explanation": "Resolução: ŷ = 4 + 0,6·30 = 22. O valor correto é 22. Os demais valores vêm de erros comuns de raciocínio: 18 resulta de quem ignorou o intercepto da reta; 120,60 resulta de quem trocou os papéis do intercepto e do coeficiente angular; 34,60 resulta de quem somou os três números sem multiplicar. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A linear regression estimated a family's monthly leisure expenditure y (in thousands of BRL) as a function of monthly income x (in thousands of BRL): ŷ = 4 + 0.6x. What is the predicted expenditure for an income of 30?",
+          "options": [
+            "18",
+            "120.60",
+            "22",
+            "34.60"
+          ],
+          "explanation": "Solution: ŷ = 4 + 0.6·30 = 22. The correct value is 22. The other values arise from common reasoning errors: 18 results from ignoring the line's intercept; 120.60 results from swapping the roles of the intercept and slope; 34.60 results from adding the three numbers without multiplying. Checking which concept applies before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una regresión lineal estimó el gasto mensual y en ocio (en miles de R$) en función de la renta mensual x (en miles de R$) de una familia: ŷ = 4 + 0,6x. ¿Cuál es el gasto previsto para una renta de 30?",
+          "options": [
+            "18",
+            "120,60",
+            "22",
+            "34,60"
+          ],
+          "explanation": "Resolución: ŷ = 4 + 0,6·30 = 22. El valor correcto es 22. Los demás valores proceden de errores comunes de razonamiento: 18 resulta de ignorar la ordenada en el origen de la recta; 120,60 resulta de intercambiar las funciones de la ordenada en el origen y la pendiente; 34,60 resulta de sumar los tres números sin multiplicar. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "36948a1e-7400-95c9-3afe-61aa4d4725e4",
+      "source_hash": "c4460edb4f4fb15bc24939dca12ae018",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em um estudo, o coeficiente de correlação linear entre as horas semanais de estudo e a nota em uma prova foi r = −0,8 (dados fictícios). O coeficiente de determinação r², interpretado como a parcela da variação das notas explicada linearmente pelas horas de estudo, vale:",
+        "options": [
+          "64%, pois r² = (−0,8)² = 0,64, valor que independe do sinal da correlação",
+          "80%, pois o módulo de r foi lido diretamente como a porcentagem da variação explicada",
+          "36%, pois foi calculado 1 − r², que corresponde à parcela não explicada pela reta",
+          "20%, pois foi calculado 1 − |r|, tratando o restante como a parte explicada"
+        ],
+        "explanation": "O coeficiente de determinação é o quadrado da correlação: r² = (−0,8)² = 0,64, ou seja, 64% da variação das notas é explicada linearmente pelas horas. O sinal negativo indica só o sentido da relação e some ao elevar ao quadrado. Os 80% usam |r| como se fosse proporção, o que superestima a explicação. Os 20% aplicam 1 − |r|, uma conta sem significado estatístico. Os 36% são 1 − r², a fração da variação que a reta não explica, e não a explicada."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a study, the linear correlation coefficient between weekly study hours and an examination score was r = −0.8 (fictional data). The coefficient of determination r², interpreted as the proportion of score variation explained linearly by study hours, is:",
+          "options": [
+            "64%, because r² = (−0.8)² = 0.64, irrespective of the sign of the correlation",
+            "80%, because the absolute value of r was read directly as the percentage of variation explained",
+            "36%, because 1 − r² was calculated, corresponding to the proportion not explained by the line",
+            "20%, because 1 − |r| was calculated, treating the remainder as the explained proportion"
+          ],
+          "explanation": "The coefficient of determination is the square of the correlation: r² = (−0.8)² = 0.64, so 64% of score variation is explained linearly by study hours. The negative sign indicates only the direction of the relationship and disappears upon squaring. The 80% treats |r| as a proportion, overstating the explained variation. The 20% uses 1 − |r|, a calculation with no statistical meaning here. The 36% is 1 − r², the proportion of variation not explained by the line rather than the explained proportion."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un estudio, el coeficiente de correlación lineal entre las horas semanales de estudio y la nota de una prueba fue r = −0,8 (datos ficticios). El coeficiente de determinación r², interpretado como la proporción de la variación de las notas explicada linealmente por las horas de estudio, vale:",
+          "options": [
+            "64%, pues r² = (−0,8)² = 0,64, valor independiente del signo de la correlación",
+            "80%, pues el valor absoluto de r se interpretó directamente como el porcentaje de variación explicada",
+            "36%, pues se calculó 1 − r², que corresponde a la parte no explicada por la recta",
+            "20%, pues se calculó 1 − |r|, considerando el resto como la parte explicada"
+          ],
+          "explanation": "El coeficiente de determinación es el cuadrado de la correlación: r² = (−0,8)² = 0,64, es decir, el 64% de la variación de las notas se explica linealmente por las horas de estudio. El signo negativo solo indica el sentido de la relación y desaparece al elevar al cuadrado. El 80% utiliza |r| como proporción, sobreestimando la explicación. El 20% aplica 1 − |r|, cálculo sin significado estadístico en este contexto. El 36% es 1 − r², la fracción de variación que la recta no explica, y no la explicada."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Interpretação de r² pressupõe regressão linear simples com intercepto; evitar causalidade.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "381f7414-845a-f30c-8fea-c1614ea957b1",
+      "source_hash": "df42ecb59916a05d6ca330911fca5262",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma escola tem 400 alunos no Ensino Fundamental, 400 no Ensino Médio e 200 no Ensino Superior. Em uma amostra estratificada proporcional de 200 alunos, quantos devem ser do Ensino Fundamental?",
+        "options": [
+          "80 alunos",
+          "40 alunos",
+          "66,67 alunos",
+          "120 alunos"
+        ],
+        "explanation": "Resolução: 200·400/1000 = 80 alunos. O valor correto é 80 alunos. Os demais valores vêm de erros comuns de raciocínio: 66,67 alunos resulta de quem dividiu a amostra igualmente entre os três estratos; 40 alunos resulta de quem tomou 10% do estrato sem relação com o tamanho da amostra; 120 alunos resulta de quem informou a quantidade dos demais estratos. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A school has 400 students in primary and lower secondary education, 400 in upper secondary education and 200 in higher education. In a proportionally stratified sample of 200 students, how many should be from primary and lower secondary education?",
+          "options": [
+            "80 students",
+            "40 students",
+            "66.67 students",
+            "120 students"
+          ],
+          "explanation": "Solution: 200·400/1000 = 80 students. The correct value is 80 students. The other values arise from common reasoning errors: 66.67 students results from dividing the sample equally among the three strata; 40 students results from taking 10% of the stratum irrespective of sample size; 120 students results from reporting the number from the other strata. Checking which concept applies before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una escuela tiene 400 alumnos de enseñanza fundamental, 400 de enseñanza media y 200 de enseñanza superior. En una muestra estratificada proporcional de 200 alumnos, ¿cuántos deben ser de enseñanza fundamental?",
+          "options": [
+            "80 alumnos",
+            "40 alumnos",
+            "66,67 alumnos",
+            "120 alumnos"
+          ],
+          "explanation": "Resolución: 200·400/1000 = 80 alumnos. El valor correcto es 80 alumnos. Los demás valores proceden de errores comunes de razonamiento: 66,67 alumnos resulta de dividir la muestra por igual entre los tres estratos; 40 alumnos resulta de tomar el 10% del estrato sin relación con el tamaño de la muestra; 120 alumnos resulta de indicar la cantidad de los demás estratos. Comprobar qué concepto se aplica al enunciado antes de operar ayuda a evitar estos errores."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Distrator fracionário para contagem de alunos e contexto escolar; manter original para revisão.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "4056d781-3f7c-2f60-da8f-8a79fcfdb842",
+      "source_hash": "7f2acc0f79be687a1a249e6b5b21c73a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em uma pesquisa com 1.500 respondentes, um gráfico de setores mostra que o setor da resposta \"transporte público\" tem ângulo central de 54°. Quantos respondentes escolheram essa resposta?",
+        "options": [
+          "225 respondentes, pois 54° é 15% da circunferência de 360° e 15% de 1.500 é 225",
+          "810 respondentes, pois o ângulo de 54° foi tratado como se fosse 54% do total",
+          "54 respondentes, pois o valor do ângulo indica diretamente a quantidade de pessoas",
+          "28 respondentes, pois o total de 1.500 foi dividido pelo ângulo de 54°"
+        ],
+        "explanation": "No gráfico de setores, o ângulo é proporcional à frequência: a circunferência toda (360°) representa o total. A fração do setor é 54/360 = 0,15, e 0,15 × 1.500 = 225. Tomar o ângulo como contagem (54 pessoas) ignora a proporcionalidade. Ler 54° como 54% leva a 810, mas o ângulo só vira porcentagem depois de dividido por 360°. Dividir 1.500 por 54 não corresponde a nenhuma relação entre ângulo e frequência e dá um valor sem significado (cerca de 28)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a survey of 1,500 respondents, a pie chart shows that the sector for the answer \"public transport\" has a central angle of 54°. How many respondents chose this answer?",
+          "options": [
+            "225 respondents, because 54° is 15% of the 360° circle, and 15% of 1,500 is 225",
+            "810 respondents, because the 54° angle was treated as 54% of the total",
+            "54 respondents, because the angle directly indicates the number of people",
+            "28 respondents, because the total of 1,500 was divided by the angle of 54°"
+          ],
+          "explanation": "In a pie chart, the angle is proportional to frequency: the full circle (360°) represents the total. The sector's fraction is 54/360 = 0.15, and 0.15 × 1,500 = 225. Treating the angle as a count (54 people) ignores proportionality. Reading 54° as 54% gives 810, but an angle becomes a percentage only after division by 360°. Dividing 1,500 by 54 does not correspond to any relationship between angle and frequency and gives a meaningless value (about 28)."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una encuesta de 1.500 encuestados, un gráfico de sectores muestra que el sector de la respuesta «transporte público» tiene un ángulo central de 54°. ¿Cuántos encuestados eligieron esa respuesta?",
+          "options": [
+            "225 encuestados, pues 54° es el 15% de la circunferencia de 360° y el 15% de 1.500 es 225",
+            "810 encuestados, pues se trató el ángulo de 54° como si fuera el 54% del total",
+            "54 encuestados, pues el valor del ángulo indica directamente el número de personas",
+            "28 encuestados, pues se dividió el total de 1.500 por el ángulo de 54°"
+          ],
+          "explanation": "En el gráfico de sectores, el ángulo es proporcional a la frecuencia: la circunferencia completa (360°) representa el total. La fracción del sector es 54/360 = 0,15, y 0,15 × 1.500 = 225. Tomar el ángulo como recuento (54 personas) ignora la proporcionalidad. Interpretar 54° como 54% lleva a 810, pero el ángulo solo se convierte en porcentaje tras dividirlo por 360°. Dividir 1.500 por 54 no corresponde a ninguna relación entre ángulo y frecuencia y da un valor sin significado (cerca de 28)."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "44b08bf0-507e-c124-9d8e-e5b5afb0f6a7",
+      "source_hash": "5cbf2e90c5eaca77922549554f6942d2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 2,
+      "source": {
+        "prompt": "As notas de seis alunos em uma prova, na ordem de correção, foram: 12, 3, 9, 5, 10 e 8. Qual é a mediana dessas notas?",
+        "options": [
+          "7,83",
+          "9,00",
+          "8,50",
+          "7,00"
+        ],
+        "explanation": "Ordenando: 3, 5, 8, 9, 10, 12. Com 6 valores, a mediana é a média dos centrais: (8+9)/2 = 8,5. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 7,83 é a média aritmética, não a mediana; 7,00 são os dois valores centrais da lista desordenada, sem ordenar; 9,00 é só o 4º valor, sem fazer a média dos dois centrais."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The scores of six students on a test, in grading order, were 12, 3, 9, 5, 10 and 8. What is the median score?",
+          "options": [
+            "7.83",
+            "9.00",
+            "8.50",
+            "7.00"
+          ],
+          "explanation": "Sorted: 3, 5, 8, 9, 10, 12. With 6 values, the median is the mean of the two middle values: (8+9)/2 = 8.5. Always check the unit and interpretation before choosing. Why the others are wrong: 7.83 is the arithmetic mean, not the median; 7.00 is the mean of the two middle values of the unsorted list; 9.00 is just the fourth value, without averaging the two middle values."
+        },
+        {
+          "locale": "es",
+          "prompt": "Las notas de seis alumnos en una prueba, por orden de corrección, fueron 12, 3, 9, 5, 10 y 8. ¿Cuál es la mediana de esas notas?",
+          "options": [
+            "7,83",
+            "9,00",
+            "8,50",
+            "7,00"
+          ],
+          "explanation": "Ordenando: 3, 5, 8, 9, 10, 12. Con 6 valores, la mediana es la media de los centrales: (8+9)/2 = 8,5. Compruebe siempre la unidad y la interpretación del enunciado antes de elegir. Por qué las demás son incorrectas: 7,83 es la media aritmética, no la mediana; 7,00 es la media de los dos valores centrales de la lista sin ordenar; 9,00 es solo el cuarto valor, sin calcular la media de los dos centrales."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "45642b0f-e522-67f3-2c93-122ca2f35bc0",
+      "source_hash": "1cdf5b134a130aa88d9642f08e3a1463",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A média de 10 números é 8. Acrescentando-se um décimo primeiro número ao conjunto, a média passa a ser 9. Qual é o número acrescentado?",
+        "options": [
+          "9, pois o número acrescentado deve ser igual à nova média do conjunto",
+          "11, pois a nova soma, 99, menos a soma anterior, 88, dá o valor acrescentado",
+          "19, pois a nova soma, 99, menos a soma anterior, 80, dá o valor acrescentado",
+          "10, pois a média subiu 1 unidade e o conjunto original tinha 10 números"
+        ],
+        "explanation": "Como média = soma/quantidade, a soma original era 10 × 8 = 80 e a nova soma é 11 × 9 = 99. O número incluído é a diferença: 99 − 80 = 19. A resposta 9 supõe que o novo número deva ser igual à nova média, mas então a soma seria 80 + 9 = 89, e 89/11 ≈ 8,09, não 9. A resposta 10 multiplica o aumento de 1 pelos 10 elementos antigos, esquecendo que o novo conjunto tem 11 elementos e que o novo valor também entra na soma. A resposta 11 toma como soma anterior 11 × 8 = 88, mas a soma antiga tinha só 10 elementos (80), pois o número novo ainda não fazia parte do conjunto."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The mean of 10 numbers is 8. When an eleventh number is added to the set, the mean becomes 9. What number was added?",
+          "options": [
+            "9, because the added number must equal the new mean of the set",
+            "11, because the new sum, 99, minus the previous sum, 88, gives the added value",
+            "19, because the new sum, 99, minus the previous sum, 80, gives the added value",
+            "10, because the mean increased by 1 and the original set contained 10 numbers"
+          ],
+          "explanation": "Since mean = sum/count, the original sum was 10 × 8 = 80 and the new sum is 11 × 9 = 99. The added number is the difference: 99 − 80 = 19. Answer 9 assumes the new number must equal the new mean, but then the sum would be 80 + 9 = 89, and 89/11 ≈ 8.09, not 9. Answer 10 multiplies the increase of 1 by the 10 original elements, forgetting that the new set has 11 elements and that the new value also enters the sum. Answer 11 uses 11 × 8 = 88 as the previous sum, but the old set had only 10 elements (80), since the new number was not yet included."
+        },
+        {
+          "locale": "es",
+          "prompt": "La media de 10 números es 8. Al añadir un undécimo número al conjunto, la media pasa a ser 9. ¿Cuál es el número añadido?",
+          "options": [
+            "9, pues el número añadido debe ser igual a la nueva media del conjunto",
+            "11, pues la nueva suma, 99, menos la suma anterior, 88, da el valor añadido",
+            "19, pues la nueva suma, 99, menos la suma anterior, 80, da el valor añadido",
+            "10, pues la media aumentó 1 unidad y el conjunto original tenía 10 números"
+          ],
+          "explanation": "Como media = suma/cantidad, la suma original era 10 × 8 = 80 y la nueva suma es 11 × 9 = 99. El número incluido es la diferencia: 99 − 80 = 19. La respuesta 9 supone que el nuevo número debe ser igual a la nueva media, pero entonces la suma sería 80 + 9 = 89, y 89/11 ≈ 8,09, no 9. La respuesta 10 multiplica el aumento de 1 por los 10 elementos antiguos, olvidando que el nuevo conjunto tiene 11 elementos y que el nuevo valor también entra en la suma. La respuesta 11 toma como suma anterior 11 × 8 = 88, pero el conjunto anterior solo tenía 10 elementos (80), pues el número nuevo aún no formaba parte de él."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "4864f670-9fec-96b9-cd34-7d8893ed6400",
+      "source_hash": "53557b515c8f6c0628668edbf8c33eff",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma comissão de 3 pessoas será sorteada, sem reposição, entre 6 homens e 4 mulheres. A probabilidade de que a comissão tenha pelo menos uma mulher é:",
+        "options": [
+          "50%, pois foi calculada apenas a probabilidade de exatamente uma mulher, 4 × C(6,2)/120",
+          "cerca de 16,7%, pois foi calculada a probabilidade de nenhuma mulher e o complemento não foi tomado",
+          "5/6 (cerca de 83,3%), pois P(nenhuma mulher) = C(6,3)/C(10,3) = 1/6 e se toma o complemento",
+          "cerca de 78,4%, pois foi usado o complemento com reposição, 1 − (6/10)³"
+        ],
+        "explanation": "\"Pelo menos uma mulher\" é o complemento de \"nenhuma mulher\". Escolher 3 homens: C(6,3) = 20 dentre C(10,3) = 120 comissões, probabilidade 1/6. Então P = 1 − 1/6 = 5/6 ≈ 83,3%. O valor de 78,4% usaria sorteios com reposição, o que não vale para comissões de pessoas distintas. O valor de 50% conta só as comissões com exatamente uma mulher (60 de 120), omitindo as com duas ou três. O valor de 16,7% é a probabilidade de nenhuma mulher, o próprio complemento."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A committee of 3 people will be selected at random, without replacement, from 6 men and 4 women. The probability that the committee includes at least one woman is:",
+          "options": [
+            "50%, because only the probability of exactly one woman was calculated, 4 × C(6,2)/120",
+            "about 16.7%, because the probability of no women was calculated without taking its complement",
+            "5/6 (about 83.3%), because P(no women) = C(6,3)/C(10,3) = 1/6 and the complement is taken",
+            "about 78.4%, because the complement with replacement was used, 1 − (6/10)³"
+          ],
+          "explanation": "\"At least one woman\" is the complement of \"no women\". Choosing 3 men: C(6,3) = 20 out of C(10,3) = 120 committees, probability 1/6. Thus P = 1 − 1/6 = 5/6 ≈ 83.3%. The value 78.4% uses sampling with replacement, inappropriate for committees of distinct people. The 50% counts only committees with exactly one woman (60 out of 120), omitting those with two or three. The 16.7% is the probability of no women, the complementary event itself."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una comisión de 3 personas se sorteará sin reposición entre 6 hombres y 4 mujeres. La probabilidad de que la comisión tenga al menos una mujer es:",
+          "options": [
+            "50%, pues solo se calculó la probabilidad de exactamente una mujer, 4 × C(6,2)/120",
+            "cerca del 16,7%, pues se calculó la probabilidad de ninguna mujer sin tomar el complemento",
+            "5/6 (cerca del 83,3%), pues P(ninguna mujer) = C(6,3)/C(10,3) = 1/6 y se toma el complemento",
+            "cerca del 78,4%, pues se utilizó el complemento con reposición, 1 − (6/10)³"
+          ],
+          "explanation": "«Al menos una mujer» es el complemento de «ninguna mujer». Elegir 3 hombres: C(6,3) = 20 de C(10,3) = 120 comisiones, probabilidad 1/6. Entonces P = 1 − 1/6 = 5/6 ≈ 83,3%. El valor del 78,4% utiliza sorteos con reposición, lo que no corresponde a comisiones de personas distintas. El 50% cuenta solo las comisiones con exactamente una mujer (60 de 120), omitiendo las de dos o tres. El 16,7% es la probabilidad de ninguna mujer, el propio evento complementario."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "4a307aad-28fa-6b9f-75e5-a6827d9e494c",
+      "source_hash": "42c17e1e9c8ea939bedc3f46de1120a5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "O desvio padrão populacional de uma variável é σ = 20. Retiram-se amostras aleatórias simples de tamanho n = 100 e calcula-se a média de cada uma. O erro padrão da média amostral é:",
+        "options": [
+          "2, obtido dividindo σ pela raiz quadrada de n, isto é, 20/10",
+          "200, obtido multiplicando σ pela raiz quadrada de n, isto é, 20 × 10",
+          "20, pois o erro padrão da média é igual ao desvio padrão populacional, qualquer que seja o tamanho da amostra",
+          "0,2, obtido dividindo σ pelo próprio tamanho da amostra, isto é, 20/100"
+        ],
+        "explanation": "O erro padrão da média é σ/√n = 20/√100 = 20/10 = 2: quanto maior a amostra, menor a variação das médias amostrais, mas a redução é proporcional à raiz de n. Manter 20 ignora o efeito do tamanho da amostra. Dividir por n (0,2) usa o divisor errado, pois o erro cai com √n e não com n. Multiplicar por √n (200) faz o erro crescer com n, o que contraria a ideia de que mais dados dão estimativas mais precisas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The population standard deviation of a variable is σ = 20. Simple random samples of size n = 100 are drawn and each sample mean is calculated. The standard error of the sample mean is:",
+          "options": [
+            "2, obtained by dividing σ by the square root of n, i.e., 20/10",
+            "200, obtained by multiplying σ by the square root of n, i.e., 20 × 10",
+            "20, because the standard error of the mean equals the population standard deviation regardless of sample size",
+            "0.2, obtained by dividing σ by the sample size itself, i.e., 20/100"
+          ],
+          "explanation": "The standard error of the mean is σ/√n = 20/√100 = 20/10 = 2: the larger the sample, the less variation in sample means, but the reduction follows the square root of n. Keeping 20 ignores the effect of sample size. Dividing by n (0.2) uses the wrong divisor, since error decreases with √n rather than n. Multiplying by √n (200) makes the error grow with n, contrary to the idea that more data give more precise estimates."
+        },
+        {
+          "locale": "es",
+          "prompt": "La desviación estándar poblacional de una variable es σ = 20. Se extraen muestras aleatorias simples de tamaño n = 100 y se calcula la media de cada una. El error estándar de la media muestral es:",
+          "options": [
+            "2, obtenido al dividir σ por la raíz cuadrada de n, es decir, 20/10",
+            "200, obtenido al multiplicar σ por la raíz cuadrada de n, es decir, 20 × 10",
+            "20, pues el error estándar de la media es igual a la desviación estándar poblacional, cualquiera que sea el tamaño de la muestra",
+            "0,2, obtenido al dividir σ por el propio tamaño de la muestra, es decir, 20/100"
+          ],
+          "explanation": "El error estándar de la media es σ/√n = 20/√100 = 20/10 = 2: cuanto mayor es la muestra, menor es la variación de las medias muestrales, pero la reducción sigue la raíz de n. Mantener 20 ignora el efecto del tamaño de la muestra. Dividir por n (0,2) utiliza el divisor incorrecto, pues el error disminuye con √n y no con n. Multiplicar por √n (200) hace que el error aumente con n, contrario a la idea de que más datos ofrecen estimaciones más precisas."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Fórmula pressupõe observações independentes ou população suficientemente grande; correção de população finita não discutida.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "4cf24e77-4a77-1fd4-cff6-7bdb152819b7",
+      "source_hash": "a529b37bfe47bab821b5f9b26f8c61c7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um gráfico de barras compara a produção de duas fábricas, X e Y, mas o eixo vertical começa em 80 unidades, e não em zero. A barra de X marca 90 e a de Y marca 100. Visualmente, a barra de Y parece ter o dobro da altura da barra de X. Qual é o aumento percentual real da produção de Y em relação à de X?",
+        "options": [
+          "20%, pois a altura visível de Y, com 20 unidades, é dividida pelo valor total de 100 unidades da própria barra",
+          "100%, pois a altura visível de Y, com 20 unidades acima de 80, é o dobro da altura visível de X, com 10 unidades",
+          "10%, pois a diferença de 10 unidades entre as barras é lida diretamente como se fosse uma porcentagem",
+          "Cerca de 11,1%, pois a diferença de 10 unidades deve ser dividida pelas 90 unidades de X"
+        ],
+        "explanation": "Quando o eixo não começa em zero, a razão entre alturas visuais deixa de refletir a razão entre os valores. A comparação correta usa os valores reais: (100 − 90)/90 ≈ 0,111, ou seja, 11,1% de aumento. Dizer 100% é cair na ilusão do eixo truncado: compara 20 com 10 unidades visíveis. Os 10% tomam a diferença absoluta como porcentagem, sem relacioná-la à base. Os 20% dividem uma altura visível por um valor real, misturando duas escalas diferentes."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A bar chart compares the output of two factories, X and Y, but its vertical axis starts at 80 units rather than zero. X's bar indicates 90 and Y's 100. Visually, Y's bar appears twice as tall as X's. What is the actual percentage increase in Y's output relative to X's?",
+          "options": [
+            "20%, because Y's visible height of 20 units is divided by the bar's total value of 100 units",
+            "100%, because Y's visible height of 20 units above 80 is twice X's visible height of 10 units",
+            "10%, because the difference of 10 units between the bars is read directly as a percentage",
+            "About 11.1%, because the difference of 10 units must be divided by X's 90 units"
+          ],
+          "explanation": "When the axis does not start at zero, the ratio of visible heights no longer reflects the ratio of actual values. The correct comparison uses actual values: (100 − 90)/90 ≈ 0.111, an increase of 11.1%. Saying 100% falls for the truncated-axis illusion: it compares 20 with 10 visible units. The 10% treats the absolute difference as a percentage without relating it to the base. The 20% divides a visible height by an actual value, mixing two scales."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un gráfico de barras compara la producción de dos fábricas, X e Y, pero el eje vertical comienza en 80 unidades y no en cero. La barra de X marca 90 y la de Y, 100. Visualmente, la barra de Y parece tener el doble de altura que la de X. ¿Cuál es el aumento porcentual real de la producción de Y respecto de X?",
+          "options": [
+            "20%, pues la altura visible de Y, de 20 unidades, se divide por el valor total de 100 unidades de la propia barra",
+            "100%, pues la altura visible de Y, de 20 unidades por encima de 80, es el doble de la altura visible de X, de 10 unidades",
+            "10%, pues la diferencia de 10 unidades entre las barras se interpreta directamente como porcentaje",
+            "Cerca del 11,1%, pues la diferencia de 10 unidades debe dividirse por las 90 unidades de X"
+          ],
+          "explanation": "Cuando el eje no comienza en cero, la razón entre alturas visuales deja de reflejar la razón entre los valores. La comparación correcta utiliza los valores reales: (100 − 90)/90 ≈ 0,111, es decir, un aumento del 11,1%. Decir 100% es caer en la ilusión del eje truncado: compara 20 con 10 unidades visibles. El 10% toma la diferencia absoluta como porcentaje, sin relacionarla con la base. El 20% divide una altura visible por un valor real, mezclando dos escalas."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "54614ce9-eafb-9595-5a3c-431b3e2f5c72",
+      "source_hash": "c0e612563eeb5656ebf104ac5efc956c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em uma disciplina, a média final é ponderada: prova 1 (nota 6) tem peso 2, prova 2 (nota 8) tem peso 3 e prova 3 (nota 9) tem peso 5. Qual é a média final?",
+        "options": [
+          "8,50",
+          "8,10",
+          "7,50",
+          "7,67"
+        ],
+        "explanation": "Média ponderada = (6·2 + 8·3 + 9·5)/(2+3+5) = 81/10 = 8,1. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 7,67 é a média simples, ignorando os pesos; 8,50 é a média de 8 e 9 apenas, desprezando a primeira prova; 7,50 é a média de 6 e 9 apenas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a course, the final grade is a weighted mean: test 1 (grade 6) has weight 2, test 2 (grade 8) has weight 3 and test 3 (grade 9) has weight 5. What is the final grade?",
+          "options": [
+            "8.50",
+            "8.10",
+            "7.50",
+            "7.67"
+          ],
+          "explanation": "Weighted mean = (6·2 + 8·3 + 9·5)/(2+3+5) = 81/10 = 8.1. Always check the unit and interpretation of the question before choosing. Why the others are wrong: 7.67 is the unweighted mean, ignoring weights; 8.50 is the mean of only 8 and 9, omitting the first test; 7.50 is the mean of only 6 and 9."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una asignatura, la media final es ponderada: la prueba 1 (nota 6) tiene peso 2, la prueba 2 (nota 8) tiene peso 3 y la prueba 3 (nota 9) tiene peso 5. ¿Cuál es la media final?",
+          "options": [
+            "8,50",
+            "8,10",
+            "7,50",
+            "7,67"
+          ],
+          "explanation": "Media ponderada = (6·2 + 8·3 + 9·5)/(2+3+5) = 81/10 = 8,1. Compruebe siempre la unidad y la interpretación del enunciado antes de elegir. Por qué las demás son incorrectas: 7,67 es la media simple, ignorando los pesos; 8,50 es la media de solo 8 y 9, omitiendo la primera prueba; 7,50 es la media de solo 6 y 9."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "67ff01c7-b322-3705-a146-47fa5a945aef",
+      "source_hash": "768db0f8d0c231420b22d2e7ccc99f7f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma urna contém 5 bolas vermelhas, 3 azuis e 2 verdes, todas iguais ao tato. Retirando-se uma bola ao acaso, qual é a probabilidade de que ela não seja azul?",
+        "options": [
+          "20%, pois apenas as 2 bolas verdes foram contadas como favoráveis",
+          "30%, pois essa é a probabilidade de a bola ser azul, que é o evento complementar",
+          "50%, pois apenas as 5 bolas vermelhas foram contadas como favoráveis",
+          "70%, pois há 7 bolas favoráveis, vermelhas ou verdes, entre as 10 da urna"
+        ],
+        "explanation": "Há 5 + 3 + 2 = 10 bolas igualmente prováveis. \"Não ser azul\" inclui as vermelhas e as verdes, 5 + 2 = 7 casos favoráveis, e a probabilidade é 7/10 = 70%. O valor de 30% é a probabilidade de sair azul, o complemento do evento pedido. Os valores de 50% e 20% consideram só uma das duas cores favoráveis, esquecendo que os dois casos (vermelha e verde) satisfazem a condição."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An urn contains 5 red, 3 blue and 2 green balls, all identical to the touch. If one ball is drawn at random, what is the probability that it is not blue?",
+          "options": [
+            "20%, because only the 2 green balls were counted as favorable",
+            "30%, because that is the probability of drawing a blue ball, the complementary event",
+            "50%, because only the 5 red balls were counted as favorable",
+            "70%, because there are 7 favorable balls, red or green, among the 10 in the urn"
+          ],
+          "explanation": "There are 5 + 3 + 2 = 10 equally likely balls. \"Not blue\" includes red and green, 5 + 2 = 7 favorable outcomes, and the probability is 7/10 = 70%. The value 30% is the probability of drawing blue, the complement of the requested event. The values 50% and 20% consider only one of the two favorable colors, forgetting that both cases (red and green) satisfy the condition."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una urna contiene 5 bolas rojas, 3 azules y 2 verdes, todas iguales al tacto. Si se extrae una bola al azar, ¿cuál es la probabilidad de que no sea azul?",
+          "options": [
+            "20%, pues solo se contaron como favorables las 2 bolas verdes",
+            "30%, pues esa es la probabilidad de que la bola sea azul, el evento complementario",
+            "50%, pues solo se contaron como favorables las 5 bolas rojas",
+            "70%, pues hay 7 bolas favorables, rojas o verdes, entre las 10 de la urna"
+          ],
+          "explanation": "Hay 5 + 3 + 2 = 10 bolas igualmente probables. «No ser azul» incluye las rojas y las verdes, 5 + 2 = 7 casos favorables, y la probabilidad es 7/10 = 70%. El 30% es la probabilidad de extraer una azul, el complemento del evento solicitado. Los valores del 50% y 20% consideran solo uno de los dos colores favorables, olvidando que ambos casos (rojo y verde) satisfacen la condición."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "6c222bae-8632-7540-88d9-28ccb6bca7e4",
+      "source_hash": "ea1805da6274ab9b74a2cd64cecfc254",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Considere o conjunto de dados 2, 4, 4, 4, 5, 5, 7, 9, tratado como população. Qual é o desvio-padrão populacional?",
+        "options": [
+          "4,00",
+          "5,00",
+          "2,14",
+          "2,00"
+        ],
+        "explanation": "Média 5; desvios ao quadrado somam 32; variância populacional = 32/8 = 4; desvio-padrão = 2. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 4,00 é a variância, sem extrair a raiz; 2,14 é o desvio-padrão amostral (divisão por n-1); 5,00 é a média, e não uma medida de dispersão."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the data set 2, 4, 4, 4, 5, 5, 7, 9, treated as a population. What is its population standard deviation?",
+          "options": [
+            "4.00",
+            "5.00",
+            "2.14",
+            "2.00"
+          ],
+          "explanation": "Mean 5; squared deviations sum to 32; population variance = 32/8 = 4; standard deviation = 2. Always check the unit and interpretation before choosing. Why the others are wrong: 4.00 is the variance without taking the square root; 2.14 is the sample standard deviation (division by n−1); 5.00 is the mean, not a measure of dispersion."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considere el conjunto de datos 2, 4, 4, 4, 5, 5, 7, 9, tratado como población. ¿Cuál es la desviación estándar poblacional?",
+          "options": [
+            "4,00",
+            "5,00",
+            "2,14",
+            "2,00"
+          ],
+          "explanation": "Media 5; los cuadrados de las desviaciones suman 32; varianza poblacional = 32/8 = 4; desviación estándar = 2. Compruebe siempre la unidad y la interpretación del enunciado antes de elegir. Por qué las demás son incorrectas: 4,00 es la varianza, sin extraer la raíz; 2,14 es la desviación estándar muestral (división por n−1); 5,00 es la media, no una medida de dispersión."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "6eb8877d-4094-bcc9-b9f7-97ff317ca937",
+      "source_hash": "ac1dc7f6bdfbc816a0fe29af418b3ad7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Os pares (x, y) observados foram (1, 3), (2, 5), (3, 6) e (4, 10). A reta de mínimos quadrados é ŷ = a + b·x. Qual é o valor previsto por essa reta para x = 6?",
+        "options": [
+          "13,70",
+          "14,67",
+          "15,00",
+          "6,00"
+        ],
+        "explanation": "Com b = 2,2 e a = 0,5, ŷ(6) = 0,5 + 2,2·6 = 13,7. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 6,00 é a média de y, que ignora a relação com x; 15,00 extrapola a razão y/x do último ponto, sem ajuste; 14,67 usa a reta por apenas dois pontos extremos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The observed pairs (x, y) were (1, 3), (2, 5), (3, 6) and (4, 10). The least-squares line is ŷ = a + b·x. What value does this line predict for x = 6?",
+          "options": [
+            "13.70",
+            "14.67",
+            "15.00",
+            "6.00"
+          ],
+          "explanation": "With b = 2.2 and a = 0.5, ŷ(6) = 0.5 + 2.2·6 = 13.7. Always check the unit and interpretation before choosing. Why the others are wrong: 6.00 is the mean of y, ignoring its relationship with x; 15.00 extrapolates the y/x ratio from the last point without fitting; 14.67 uses a line through only the two extreme points."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los pares (x, y) observados fueron (1, 3), (2, 5), (3, 6) y (4, 10). La recta de mínimos cuadrados es ŷ = a + b·x. ¿Cuál es el valor previsto por esa recta para x = 6?",
+          "options": [
+            "13,70",
+            "14,67",
+            "15,00",
+            "6,00"
+          ],
+          "explanation": "Con b = 2,2 y a = 0,5, ŷ(6) = 0,5 + 2,2·6 = 13,7. Compruebe siempre la unidad y la interpretación del enunciado antes de elegir. Por qué las demás son incorrectas: 6,00 es la media de y, que ignora la relación con x; 15,00 extrapola la razón y/x del último punto, sin ajuste; 14,67 utiliza la recta que pasa solo por los dos puntos extremos."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "749a38c1-ebd0-6c9c-3359-50aa9e1aa3f3",
+      "source_hash": "d5b84d8e0319a38892435a56e46d8d9e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "estatistica",
+      "family": "estatistica_recuperacao",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma moeda honesta é lançada 4 vezes. Qual é a probabilidade de obter pelo menos 2 caras?",
+        "options": [
+          "1/2",
+          "11/16",
+          "3/8",
+          "1/4"
+        ],
+        "explanation": "Pelo menos 2 caras: C(4,2)+C(4,3)+C(4,4) = 6+4+1 = 11 casos em 16; P = 11/16. O valor 1/4 equivale a 4/16, isto é, apenas o caso de exatamente 1 cara (ou exatamente 3), sem somar os demais. O valor 1/2 supõe, sem base, que metade dos casos satisfaz a condição. O valor 3/8 é a probabilidade de exatamente 2 caras (6/16), sem somar os casos de 3 e 4 caras."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A fair coin is tossed 4 times. What is the probability of obtaining at least 2 heads?",
+          "options": [
+            "1/2",
+            "11/16",
+            "3/8",
+            "1/4"
+          ],
+          "explanation": "At least 2 heads: C(4,2)+C(4,3)+C(4,4) = 6+4+1 = 11 outcomes out of 16; P = 11/16. The value 1/4 equals 4/16, i.e., exactly 1 head (or exactly 3), without adding the other cases. The value 1/2 assumes without justification that half the outcomes satisfy the condition. The value 3/8 is the probability of exactly 2 heads (6/16), without adding the cases of 3 and 4 heads."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se lanza una moneda equilibrada 4 veces. ¿Cuál es la probabilidad de obtener al menos 2 caras?",
+          "options": [
+            "1/2",
+            "11/16",
+            "3/8",
+            "1/4"
+          ],
+          "explanation": "Al menos 2 caras: C(4,2)+C(4,3)+C(4,4) = 6+4+1 = 11 casos de 16; P = 11/16. El valor 1/4 equivale a 4/16, es decir, solo el caso de exactamente 1 cara (o exactamente 3), sin sumar los demás. El valor 1/2 supone, sin fundamento, que la mitad de los casos satisface la condición. El valor 3/8 es la probabilidad de exactamente 2 caras (6/16), sin sumar los casos de 3 y 4 caras."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    }
+  ]
+}
