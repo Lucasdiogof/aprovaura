@@ -2,7 +2,7 @@
 
 Versão 2026-12-01.
 
-Esta Política explica quais dados o AprovaAura trata, para quê, com quem os compartilhamos e quais são seus direitos (Lei Geral de Proteção de Dados — LGPD). Substitui a política de 28/09/2026
+Esta Política explica quais dados o AprovaAura trata, para quê, com quem os compartilhamos e quais são seus direitos (Lei Geral de Proteção de Dados — LGPD). Substitui a política de 28/09/2026.
 
 ## 1. Controlador e contato
 
@@ -22,7 +22,7 @@ Canal de privacidade e suporte: marketing@lucksrei.com · https://lucksrei.com/p
 | Redações | tema, texto, rascunho e resultado da correção (nota estimada e comentários) |
 | Professor | vínculo com professor parceiro (quando existir) e seus consentimentos. Se você for professor parceiro (por convite do administrador): nome de divulgação, código, percentual e chave Pix para pagar comissões, tratados no portal de professores |
 | Assinatura e pagamentos | plano, período, valores e identificadores de transação. **Não recebemos nem guardamos número de cartão.** |
-| Aceites | registro de qual versão dos Termos e desta Política você aceitou, e quando |
+| Aceites | registro de qual versão dos Termos e desta Política você aceitou, quando, por qual meio (cadastro ou app) e em qual plataforma (Android, iOS ou Web) |
 | Registros de acesso | endereço IP e data/hora de acesso, conforme exige a lei |
 
 ### 2.1 Login com Google ou Apple, senha e recuperação de conta
@@ -80,7 +80,7 @@ Também podemos divulgar dados quando a lei ou ordem de autoridade exigir.
 
 ## 6. Transferência internacional
 
-O banco de dados e a autenticação (Supabase) ficam na região São Paulo (sa-east-1, AWS). Nossos provedores (como Supabase, Cloudflare, Resend, Google, Apple, Mercado Pago e, quando a correção por IA estiver disponível, Groq) podem processar dados em outros países, inclusive fora do Brasil, como os Estados Unidos. Essas transferências observam os arts. 33 e seguintes da LGPD e a Resolução CD/ANPD nº 19/2024, e dependem dos termos de tratamento de dados que cada provedor publica (acordos de tratamento de dados com cláusulas contratuais de proteção). Você pode pedir mais informações sobre esse tema pelo canal de atendimento.
+O banco de dados e a autenticação (Supabase) ficam na região São Paulo (sa-east-1, AWS). Nossos provedores (como Supabase, Cloudflare, Resend, Google, Apple, Mercado Pago e, para a correção por IA, Groq e Cloudflare) podem processar dados em outros países, inclusive fora do Brasil, como os Estados Unidos. Essas transferências observam os arts. 33 e seguintes da LGPD e a Resolução CD/ANPD nº 19/2024, e dependem dos termos de tratamento de dados que cada provedor publica (acordos de tratamento de dados com cláusulas contratuais de proteção). Você pode pedir mais informações sobre esse tema pelo canal de atendimento.
 
 ## 7. Retenção
 

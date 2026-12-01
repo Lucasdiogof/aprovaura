@@ -4,7 +4,7 @@ Versión 2026-12-01.
 
 > (Traducción del texto en portugués de Brasil. En caso de divergencia, prevalece el texto pt-BR.)
 
-Esta Política explica qué datos trata AprovaAura, para qué, con quién los compartimos y cuáles son tus derechos (Ley General de Protección de Datos de Brasil — LGPD). Sustituye a la política del 28/09/2026
+Esta Política explica qué datos trata AprovaAura, para qué, con quién los compartimos y cuáles son tus derechos (Ley General de Protección de Datos de Brasil — LGPD). Sustituye a la política del 28/09/2026.
 
 ## 1. Responsable y contacto
 
@@ -24,7 +24,7 @@ Canal de privacidad y soporte: marketing@lucksrei.com · https://lucksrei.com/pr
 | Redacciones | tema, texto, borrador y resultado de la corrección (nota estimada y comentarios) |
 | Profesor | vínculo con un profesor asociado (cuando exista) y tus consentimientos. Si eres profesor asociado (por invitación del administrador): nombre de difusión, código, porcentaje y clave Pix para pagar comisiones, tratados en el portal de profesores |
 | Suscripción y pagos | plan, período, importes e identificadores de transacción. **No recibimos ni guardamos números de tarjeta.** |
-| Aceptaciones | registro de qué versión de los Términos y de esta Política aceptaste, y cuándo |
+| Aceptaciones | registro de qué versión de los Términos y de esta Política aceptaste, cuándo, por qué vía (registro o app) y en qué plataforma (Android, iOS o Web) |
 | Registros de acceso | dirección IP y fecha/hora de acceso, según exige la ley |
 
 ### 2.1 Acceso con Google o Apple, contraseña y recuperación de cuenta
@@ -82,7 +82,7 @@ También podemos divulgar datos cuando la ley o una orden de autoridad lo exija.
 
 ## 6. Transferencia internacional
 
-La base de datos y la autenticación (Supabase) están alojadas en la región São Paulo (sa-east-1, AWS). Nuestros proveedores (como Supabase, Cloudflare, Resend, Google, Apple, Mercado Pago y, cuando la corrección por IA esté disponible, Groq) pueden procesar datos en otros países, incluso fuera de Brasil, como Estados Unidos. Estas transferencias observan los arts. 33 y siguientes de la LGPD y la Resolución CD/ANPD n.º 19/2024, y se apoyan en los términos de tratamiento de datos que cada proveedor publica (acuerdos de tratamiento de datos con cláusulas contractuales de protección). Puedes pedir más información por el canal de atención.
+La base de datos y la autenticación (Supabase) están alojadas en la región São Paulo (sa-east-1, AWS). Nuestros proveedores (como Supabase, Cloudflare, Resend, Google, Apple, Mercado Pago y, para la corrección por IA, Groq y Cloudflare) pueden procesar datos en otros países, incluso fuera de Brasil, como Estados Unidos. Estas transferencias observan los arts. 33 y siguientes de la LGPD y la Resolución CD/ANPD n.º 19/2024, y se apoyan en los términos de tratamiento de datos que cada proveedor publica (acuerdos de tratamiento de datos con cláusulas contractuales de protección). Puedes pedir más información por el canal de atención.
 
 ## 7. Conservación
 

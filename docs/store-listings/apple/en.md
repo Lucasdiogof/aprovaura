@@ -16,7 +16,7 @@ ENEM mock exams & essays
 
 ### Texto promocional (146/170 chars)
 ```text
-Questions, mock exams, mistake review and essay practice for Brazil's ENEM. Start with a 3-day trial, no card needed. Optional subscription after.
+Questions, mock exams, mistake review and essay practice for Brazil's ENEM. Start with a 3-day trial with no automatic charge. Optional subscription after.
 ```
 
 ### Palavras-chave (bytes UTF-8, sem espaços) (89/100 bytes)
@@ -39,8 +39,8 @@ WHAT YOU CAN DO
 • One account on your phone and on the web
 
 PREMIUM SUBSCRIPTION
-• 3-day trial with no card, after you confirm your email (once per person).
-• After the trial, full access is by subscription: R$ 19.90 per month or R$ 190.00 per year (about 20% less than 12 months).
+• 3-day trial with no automatic charge, after you confirm your email (once per person).
+• After the trial, full access is by subscription: R$ 19.90 per month or R$ 189.90 per year (about 20% less than 12 months).
 • The subscription renews automatically unless canceled at least 24 hours before the end of the period. Payment is charged to your Apple account. Manage or cancel in iPhone Settings > your name > Subscriptions.
 
 LINKS
@@ -69,7 +69,7 @@ General performance and stability improvements. Quick practice with new question
 
 - Grupo de assinatura (nome de referência): AprovaAura Premium
 - Product IDs (catálogo semeado em `supabase/migrations/20261129000100_payment_integrations.sql`; confirmar que o ID criado no App Store Connect é idêntico): `aprovaura_premium_monthly`, `aprovaura_premium_annual`.
-- Sem oferta introdutória Apple: o teste de 72h é do próprio app (sem cartão) e não é cadastrado na Apple.
+- Sem oferta introdutória Apple: o teste de 72h é do próprio app (sem cobrança automática) e não é cadastrado na Apple.
 
 #### `aprovaura_premium_monthly` — duração 1 mês, preço-base BRL R$ 19,90
 ### Nome de exibição (26/30 chars)
@@ -82,7 +82,7 @@ AprovaAura Premium Monthly
 Full access, renews monthly
 ```
 
-#### `aprovaura_premium_annual` — duração 1 ano, preço-base BRL R$ 190,00
+#### `aprovaura_premium_annual` — duração 1 ano, preço-base BRL R$ 189,90
 ### Nome de exibição (25/30 chars)
 ```text
 AprovaAura Premium Yearly

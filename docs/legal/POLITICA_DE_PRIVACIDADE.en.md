@@ -4,7 +4,7 @@ Version 2026-12-01.
 
 > (Translation of the Brazilian Portuguese text. In case of divergence, the pt-BR text prevails.)
 
-This Policy explains what data AprovaAura processes, why, with whom we share it and what your rights are (Brazil's General Data Protection Law — LGPD). It replaces the 28/09/2026 policy
+This Policy explains what data AprovaAura processes, why, with whom we share it and what your rights are (Brazil's General Data Protection Law — LGPD). It replaces the 28/09/2026 policy.
 
 ## 1. Controller and contact
 
@@ -24,7 +24,7 @@ Privacy and support channel: marketing@lucksrei.com · https://lucksrei.com/proj
 | Essays | topic, text, draft and feedback result (estimated score and comments) |
 | Teacher | link to a partner teacher (when any) and your consents. If you are a partner teacher (by administrator invitation): display name, code, percentage and Pix key to pay commissions, handled in the teacher portal |
 | Subscription and payments | plan, period, amounts and transaction identifiers. **We do not receive or store card numbers.** |
-| Acceptances | record of which version of the Terms and this Policy you accepted, and when |
+| Acceptances | record of which version of the Terms and this Policy you accepted, when, by which route (sign-up or app) and on which platform (Android, iOS or Web) |
 | Access logs | IP address and access date/time, as required by law |
 
 ### 2.1 Sign in with Google or Apple, password and account recovery
@@ -82,7 +82,7 @@ We may also disclose data when required by law or authority order.
 
 ## 6. International transfer
 
-The database and authentication (Supabase) are hosted in the São Paulo region (sa-east-1, AWS). Our providers (such as Supabase, Cloudflare, Resend, Google, Apple, Mercado Pago and, once AI feedback is available, Groq) may process data in other countries, including outside Brazil, such as the United States. These transfers follow arts. 33 et seq. of the LGPD and CD/ANPD Resolution No. 19/2024, and rely on the data-processing terms each provider publishes (data processing agreements with contractual data-protection clauses). You can ask for more information on this through our support channel.
+The database and authentication (Supabase) are hosted in the São Paulo region (sa-east-1, AWS). Our providers (such as Supabase, Cloudflare, Resend, Google, Apple, Mercado Pago and, for AI essay feedback, Groq and Cloudflare) may process data in other countries, including outside Brazil, such as the United States. These transfers follow arts. 33 et seq. of the LGPD and CD/ANPD Resolution No. 19/2024, and rely on the data-processing terms each provider publishes (data processing agreements with contractual data-protection clauses). You can ask for more information on this through our support channel.
 
 ## 7. Retention
 

@@ -31,8 +31,8 @@ WHAT YOU CAN DO
 • One account on your phone and on the web
 
 PREMIUM SUBSCRIPTION
-• 3-day trial with no card, after you confirm your email (once per person).
-• After the trial, full access is by subscription: R$ 19.90 per month or R$ 190.00 per year (about 20% less than 12 months).
+• 3-day trial with no automatic charge, after you confirm your email (once per person).
+• After the trial, full access is by subscription: R$ 19.90 per month or R$ 189.90 per year (about 20% less than 12 months).
 • The subscription renews automatically until canceled. Payment is charged to your Google Play account. Manage or cancel anytime in Play Store > Profile > Payments & subscriptions > Subscriptions.
 
 LINKS
@@ -50,7 +50,7 @@ Performance and stability improvements. Quick practice with questions you have n
 
 - Produto de assinatura (ID do catálogo semeado em `supabase/migrations/20261129000100_payment_integrations.sql`; confirmar no Play Console): `aprovaura_premium`, com dois base plans: `monthly` e `annual`.
 - Os dois base plans: renovação automática (auto-renewing), moeda BRL.
-- **Não criar oferta nem SKU chamado "free trial".** O teste de 72h é do próprio app (sem cartão, sem cobrança automática) e NÃO é oferta da loja.
+- **Não criar oferta nem SKU chamado "free trial".** O teste de 72h é do próprio app (sem cobrança automática, sem cobrança automática) e NÃO é oferta da loja.
 
 ### Nome do produto (18/55 chars)
 ```text
@@ -71,6 +71,6 @@ Full access to AprovaAura, with automatic renewal.
 | Base plan | Preço (BRL) | Período | Texto de apoio |
 |---|---|---|---|
 | `monthly` | 19,90 | 1 mês, renovação automática | Monthly: R$ 19.90, renews every month |
-| `annual` | 190,00 | 1 ano, renovação automática | Yearly: R$ 190.00, renews every year |
+| `annual` | 190,00 | 1 ano, renovação automática | Yearly: R$ 189.90, renews every year |
 
-O plano anual deve aparecer também como preço total (R$ 190,00/ano) no paywall; link de cancelamento: Play Store > Pagamentos e assinaturas > Assinaturas.
+O plano anual deve aparecer também como preço total (R$ 189,90/ano) no paywall; link de cancelamento: Play Store > Pagamentos e assinaturas > Assinaturas.

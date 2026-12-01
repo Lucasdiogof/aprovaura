@@ -24,7 +24,7 @@ AprovaAura es una herramienta de estudio (preguntas, simulacros, seguimiento del
 ## 4. Prueba gratuita de 72 horas
 
 - Duración: **72 horas** desde la confirmación efectiva del correo.
-- **Sin tarjeta de crédito y sin cobro automático** al final de la prueba. Al terminar, el acceso completo se suspende hasta que contrates un plan; no se cobra nada sin tu acción.
+- **Sin cobro automático** al final de la prueba: la prueba no exige un medio de pago. Al terminar, el acceso completo se suspende hasta que contrates un plan; no se cobra nada sin tu acción.
 - Elegibilidad: una prueba por cuenta nueva. **Los usuarios que ya existían antes de la entrada en vigor de estos Términos no reciben una nueva prueba.** No ofrecemos "gratis para siempre".
 
 ## 5. Planes y precios
@@ -34,7 +34,7 @@ AprovaAura Premium se ofrece en los planes siguientes; el acceso completo, inclu
 | Plan | Precio |
 |---|---|
 | Mensual | R$ 19,90 al mes |
-| Anual | R$ 190,00 al año (ahorro aproximado de 20% frente a 12 mensualidades); en la App Store, R$ 189,90 (punto de precio de la tienda) |
+| Anual | R$ 189,90 al año en todas las plataformas (ahorro aproximado de 20% frente a 12 mensualidades) |
 
 La app muestra el precio de la tienda o del medio de pago antes de que contrates. Los precios pueden cambiar para períodos futuros, con aviso previo (punto 18); el cambio no afecta el período ya pagado.
 

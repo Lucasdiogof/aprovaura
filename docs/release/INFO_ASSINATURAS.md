@@ -9,7 +9,7 @@
 | Item | Valor |
 |---|---|
 | Mensal | R$ 19,90 |
-| Anual | R$ 190,00 (cerca de 20% menos que 12 × R$ 19,90 = R$ 238,80). **Apple: R$ 189,90** (a App Store não tem o ponto R$ 190,00); o app sempre mostra o preço da loja |
+| Anual | R$ 189,90 (cerca de 20% menos que 12 × R$ 19,90 = R$ 238,80). **Apple: R$ 189,90** (a App Store não tem o ponto R$ 189,90); o app sempre mostra o preço da loja |
 | Teste | 72 horas, a partir da confirmação do e-mail; sem cartão; sem cobrança automática |
 | Usuários já existentes | Não recebem teste novo |
 | Android | Google Play Billing |
@@ -21,7 +21,7 @@
 
 ## Português (Brasil)
 
-**Planos.** AprovaAura Premium: R$ 19,90 por mês ou R$ 190,00 por ano (cerca de 20% de economia em relação a 12 meses no plano mensal). Na App Store o anual é R$ 189,90 (ponto de preço da loja); o app mostra sempre o preço da loja.
+**Planos.** AprovaAura Premium: R$ 19,90 por mês ou R$ 189,90 por ano (cerca de 20% de economia em relação a 12 meses no plano mensal). O app mostra sempre o preço da loja.
 
 **Teste.** Novas contas têm 72 horas de Premium, contadas a partir da confirmação do e-mail. Não pedimos cartão e não há cobrança automática no fim do teste. Quem já tinha conta antes da mudança não recebe um novo teste.
 
@@ -46,7 +46,7 @@ Excluir a conta NÃO cancela assinaturas das lojas ou do Mercado Pago; cancele a
 
 ## English
 
-**Plans.** AprovaAura Premium: R$ 19.90 per month or R$ 190.00 per year (about 20% less than 12 months on the monthly plan); on the App Store the yearly plan is R$ 189.90 (store price point). Prices are in Brazilian reais; the app shows the store price.
+**Plans.** AprovaAura Premium: R$ 19.90 per month or R$ 189.90 per year (about 20% less than 12 months on the monthly plan) . Prices are in Brazilian reais; the app shows the store price.
 
 **Trial.** New accounts get 72 hours of Premium, counted from e-mail confirmation. No card is required and nothing is charged automatically when the trial ends. People who already had an account before this change do not get a new trial.
 
@@ -71,7 +71,7 @@ Deleting your account does NOT cancel store or Mercado Pago subscriptions; cance
 
 ## Español
 
-**Planes.** AprovaAura Premium: R$ 19,90 al mes o R$ 190,00 al año (alrededor de 20% menos que 12 meses del plan mensual); en la App Store el plan anual cuesta R$ 189,90 (punto de precio de la tienda). Los precios están en reales brasileños; la app muestra el precio de la tienda.
+**Planes.** AprovaAura Premium: R$ 19,90 al mes o R$ 189,90 al año (alrededor de 20% menos que 12 meses del plan mensual); . Los precios están en reales brasileños; la app muestra el precio de la tienda.
 
 **Prueba.** Las cuentas nuevas tienen 72 horas de Premium, contadas desde la confirmación del correo. No se pide tarjeta y no hay cobro automático al terminar la prueba. Quienes ya tenían cuenta antes del cambio no reciben una nueva prueba.
 

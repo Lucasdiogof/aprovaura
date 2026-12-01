@@ -24,7 +24,7 @@ AprovaAura is a study tool (questions, mock exams, progress tracking and essay w
 ## 4. 72-hour free trial
 
 - Length: **72 hours** from actual e-mail confirmation.
-- **No credit card and no automatic charge** at the end of the trial. When it ends, full access is suspended until you subscribe; nothing is charged without your action.
+- **No automatic charge** at the end of the trial: the trial does not require a payment method. When it ends, full access is suspended until you subscribe; nothing is charged without your action.
 - Eligibility: one trial per new account. **Users who already existed before these Terms took effect do not get a new trial.** We do not offer "free forever".
 
 ## 5. Plans and prices
@@ -34,7 +34,7 @@ AprovaAura Premium is offered in the plans below; full access, including AI essa
 | Plan | Price |
 |---|---|
 | Monthly | R$ 19.90 per month |
-| Annual | R$ 190.00 per year (about 20% less than 12 monthly payments); on the App Store, R$ 189.90 (store price point) |
+| Annual | R$ 189.90 per year on all platforms (about 20% less than 12 monthly payments) |
 
 The app shows the store or payment-method price before you subscribe. Prices may change for future periods, with prior notice (section 18); a change does not affect a period already paid.
 

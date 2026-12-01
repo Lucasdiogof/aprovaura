@@ -6,7 +6,7 @@ import { paymentInfo, processAuthorizedPayment, processChargeback, processPaymen
 const assert = (c: boolean, m: string) => { if (!c) throw new Error(m); };
 const eq = (a: unknown, b: unknown, m: string) => assert(JSON.stringify(a) === JSON.stringify(b), `${m}: ${JSON.stringify(a)} != ${JSON.stringify(b)}`);
 
-const CAT = [{ plan: 'monthly', price_cents: 1990 }, { plan: 'annual', price_cents: 19000 }];
+const CAT = [{ plan: 'monthly', price_cents: 1990 }, { plan: 'annual', price_cents: 18990 }];
 
 function fakeDb(tables: Record<string, unknown> = {}) {
   const rpcs: any[] = [], updates: any[] = [];
@@ -54,9 +54,9 @@ Deno.test('Pix aprovado em produção: concede, taxa informada, bruto/plano do c
   } finally { api.restore(); }
 }));
 
-Deno.test('Pix anual: bruto integral de R$ 190,00 e plano annual', () => withEnv(async () => {
-  const api = stubApi({ '/v1/payments/112': pix({ id: 112, transaction_amount: 190 }) }); const { db, rpcs } = fakeDb();
-  try { await processPayment(db, 112); eq([rpcs[0].p_plan, rpcs[0].p_payment.gross_cents], ['annual', 19000], 'anual'); } finally { api.restore(); }
+Deno.test('Pix anual: bruto integral de R$ 189,90 e plano annual', () => withEnv(async () => {
+  const api = stubApi({ '/v1/payments/112': pix({ id: 112, transaction_amount: 189.9 }) }); const { db, rpcs } = fakeDb();
+  try { await processPayment(db, 112); eq([rpcs[0].p_plan, rpcs[0].p_payment.gross_cents], ['annual', 18990], 'anual'); } finally { api.restore(); }
 }));
 
 Deno.test('conta de teste (mesmo com live_mode=true, como no MP real) vira sandbox; live_mode=false vira sandbox (financeiro do banco ignora sandbox)', () => withEnv(async () => {
@@ -118,13 +118,13 @@ Deno.test('Pix reembolsado/chargeback: total encerra acesso; parcial mantém at�
 
 const pre = (o: Record<string, unknown> = {}) => ({ id: 'pre-1', status: 'authorized', external_reference: 'tok-1', next_payment_date: '2026-12-24T00:00:00Z', last_modified: '2026-11-24T10:00:00Z', ...o });
 
-Deno.test('cartão: cobrança aprovada ativa/renova (anual = 190,00) e fecha a cobrança aberta', () => withEnv(async () => {
+Deno.test('cartão: cobrança aprovada ativa/renova (anual = 189,90) e fecha a cobrança aberta', () => withEnv(async () => {
   const api = stubApi({ '/authorized_payments/9': { id: 9, preapproval_id: 'pre-1', payment: { id: 500, status: 'approved' } },
-    '/v1/payments/500': pix({ id: 500, payment_method_id: 'visa', transaction_amount: 190 }), '/preapproval/pre-1': pre() });
+    '/v1/payments/500': pix({ id: 500, payment_method_id: 'visa', transaction_amount: 189.9 }), '/preapproval/pre-1': pre() });
   const { db, rpcs, updates } = fakeDb();
   try {
     await processAuthorizedPayment(db, 9);
-    eq([rpcs[0].p_type, rpcs[0].p_plan, rpcs[0].p_payment.gross_cents, rpcs[0].p_auto_renew, rpcs[0].p_original_ref], ['card_paid', 'annual', 19000, true, 'pre:pre-1'], 'cartão');
+    eq([rpcs[0].p_type, rpcs[0].p_plan, rpcs[0].p_payment.gross_cents, rpcs[0].p_auto_renew, rpcs[0].p_original_ref], ['card_paid', 'annual', 18990, true, 'pre:pre-1'], 'cartão');
     assert(updates.some((u) => u.v.status === 'approved'), 'cobrança fechada');
   } finally { api.restore(); }
 }));

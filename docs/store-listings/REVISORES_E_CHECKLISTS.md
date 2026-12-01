@@ -46,7 +46,7 @@ Não exigem advogado (decisão operacional): endereço, canal de suporte, texto 
 - **Minha assinatura**: status, cancelamento e restauração.
 
 ### 1.3 Como funciona o teste de 72h (texto sugerido para as Review Notes)
-> O AprovaAura dá a cada novo usuário 72 horas de acesso completo após a confirmação efetiva do e-mail, sem cartão e sem cobrança automática. Isso é um teste próprio do app, calculado no servidor; NÃO é uma oferta introdutória da Apple e não há cobrança ao fim dele. Usuários já existentes não recebem novo teste. Depois do teste, o acesso é por assinatura via In-App Purchase (mensal ou anual), com renovação automática gerenciada pela Apple. O paywall descreve o que o usuário recebe antes de pedir a assinatura. Restaurar compras: botão no paywall e em "Minha assinatura".
+> O AprovaAura dá a cada novo usuário 72 horas de acesso completo após a confirmação efetiva do e-mail, sem cobrança automática e sem cobrança automática. Isso é um teste próprio do app, calculado no servidor; NÃO é uma oferta introdutória da Apple e não há cobrança ao fim dele. Usuários já existentes não recebem novo teste. Depois do teste, o acesso é por assinatura via In-App Purchase (mensal ou anual), com renovação automática gerenciada pela Apple. O paywall descreve o que o usuário recebe antes de pedir a assinatura. Restaurar compras: botão no paywall e em "Minha assinatura".
 
 Observação: não há regra específica conhecida para trial próprio em app de assinatura [INCERTO]; por isso a descrição explícita acima e no paywall.
 
@@ -70,7 +70,7 @@ Observação: não há regra específica conhecida para trial próprio em app de
 
 **VERIFICADO (FATOS §2 + código):**
 - Rastreamento (tracking): NÃO. Sem SDK de anúncios/analytics no `pubspec.yaml`; `NSPrivacyTracking` = false.
-- Dados tratados e vinculados à conta (Supabase): e-mail/conta (identificador de usuário), conteúdo do usuário (redações, respostas, progresso), histórico de compras (valores/ids de transação; sem cartão), aceites de documentos/consentimentos, faixa etária declarada (não a data de nascimento).
+- Dados tratados e vinculados à conta (Supabase): e-mail/conta (identificador de usuário), conteúdo do usuário (redações, respostas, progresso), histórico de compras (valores/ids de transação; sem cobrança automática), aceites de documentos/consentimentos, faixa etária declarada (não a data de nascimento).
 - Finalidade: funcionalidade do app; sem publicidade e sem perfilamento comportamental.
 - Terceiros: Supabase, Cloudflare, Resend (e-mails; a configurar), Apple/Google/Mercado Pago (cobrança; app não vê cartão), Google Gemini (texto de redação sem identificadores do usuário).
 

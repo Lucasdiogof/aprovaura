@@ -90,7 +90,7 @@ BOM SABER
 • Sem anúncios.
 
 ASSINATURA PREMIUM (bloco para usar SOMENTE quando a cobrança for ativada)
-• Contas novas têm 72 horas de teste, sem cartão, a partir da confirmação do e-mail (uma vez por pessoa).
+• Contas novas têm 72 horas de teste, sem cobrança automática, a partir da confirmação do e-mail (uma vez por pessoa).
 • Depois, o acesso completo é por assinatura: R$ 19,90 por mês ou R$ 189,90 por ano.
 • A assinatura renova automaticamente, a menos que seja cancelada ao menos 24 horas antes do fim do período. O pagamento é cobrado na sua conta da Apple. Gerencie ou cancele em Ajustes > seu nome > Assinaturas.
 
@@ -171,8 +171,8 @@ BOM SABER
 • Sem anúncios.
 
 ASSINATURA PREMIUM (bloco para usar SOMENTE quando a cobrança for ativada)
-• Contas novas têm 72 horas de teste, sem cartão, a partir da confirmação do e-mail (uma vez por pessoa).
-• Depois, o acesso completo é por assinatura: R$ 19,90 por mês ou R$ 190,00 por ano.
+• Contas novas têm 72 horas de teste, sem cobrança automática, a partir da confirmação do e-mail (uma vez por pessoa).
+• Depois, o acesso completo é por assinatura: R$ 19,90 por mês ou R$ 189,90 por ano.
 • A assinatura renova automaticamente até ser cancelada. O pagamento é cobrado na sua conta do Google Play. Gerencie ou cancele em Play Store > Perfil > Pagamentos e assinaturas > Assinaturas.
 
 LINKS
@@ -266,7 +266,7 @@ GOOD TO KNOW
 • No ads.
 
 PREMIUM SUBSCRIPTION (block to use ONLY when billing is switched on)
-• New accounts get a 72-hour trial, no card needed, counted from e-mail confirmation (once per person).
+• New accounts get a 72-hour trial, with no automatic charge, counted from e-mail confirmation (once per person).
 • After that, full access is by subscription: R$ 19.90 per month or R$ 189.90 per year (prices in Brazilian reais).
 • The subscription renews automatically unless canceled at least 24 hours before the end of the period. Payment is charged to your Apple account. Manage or cancel in Settings > your name > Subscriptions.
 
@@ -347,8 +347,8 @@ GOOD TO KNOW
 • No ads.
 
 PREMIUM SUBSCRIPTION (block to use ONLY when billing is switched on)
-• New accounts get a 72-hour trial, no card needed, counted from e-mail confirmation (once per person).
-• After that, full access is by subscription: R$ 19.90 per month or R$ 190.00 per year (prices in Brazilian reais).
+• New accounts get a 72-hour trial, with no automatic charge, counted from e-mail confirmation (once per person).
+• After that, full access is by subscription: R$ 19.90 per month or R$ 189.90 per year (prices in Brazilian reais).
 • The subscription renews automatically until canceled. Payment is charged to your Google Play account. Manage or cancel in Play Store > Profile > Payments & subscriptions > Subscriptions.
 
 LINKS
@@ -442,7 +442,7 @@ BUENO SABER
 • Sin anuncios.
 
 SUSCRIPCIÓN PREMIUM (bloque para usar SOLO cuando se active el cobro)
-• Las cuentas nuevas tienen 72 horas de prueba, sin tarjeta, desde la confirmación del correo (una vez por persona).
+• Las cuentas nuevas tienen 72 horas de prueba, sin cobro automático, desde la confirmación del correo (una vez por persona).
 • Después, el acceso completo es por suscripción: R$ 19,90 al mes o R$ 189,90 al año (precios en reales brasileños).
 • La suscripción se renueva automáticamente, salvo que se cancele al menos 24 horas antes del fin del período. El pago se carga a tu cuenta de Apple. Gestiona o cancela en Ajustes > tu nombre > Suscripciones.
 
@@ -523,8 +523,8 @@ BUENO SABER
 • Sin anuncios.
 
 SUSCRIPCIÓN PREMIUM (bloque para usar SOLO cuando se active el cobro)
-• Las cuentas nuevas tienen 72 horas de prueba, sin tarjeta, desde la confirmación del correo (una vez por persona).
-• Después, el acceso completo es por suscripción: R$ 19,90 al mes o R$ 190,00 al año (precios en reales brasileños).
+• Las cuentas nuevas tienen 72 horas de prueba, sin cobro automático, desde la confirmación del correo (una vez por persona).
+• Después, el acceso completo es por suscripción: R$ 19,90 al mes o R$ 189,90 al año (precios en reales brasileños).
 • La suscripción se renueva automáticamente hasta que se cancele. El pago se carga a tu cuenta de Google Play. Gestiona o cancela en Play Store > Perfil > Pagos y suscripciones > Suscripciones.
 
 ENLACES
@@ -551,7 +551,7 @@ Novedades: entra con Google o Apple, contraseña opcional, recuperación de cont
 |---|---|---|
 | IDs | `aprovaura_premium_monthly`, `aprovaura_premium_annual` (grupo "AprovaAura Premium") | produto `aprovaura_premium`, base plans `monthly`, `annual` |
 | Mensal | R$ 19,90 | R$ 19,90 |
-| Anual | **R$ 189,90** (não existe ponto de R$ 190,00) | R$ 190,00 |
+| Anual | **R$ 189,90** (não existe ponto de R$ 189,90) | R$ 189,90 |
 | Oferta de teste na loja | **Nenhuma** (o teste de 72 h é do app, calculado no servidor) | **Nenhuma** |
 Fonte: `docs/release/INFO_ASSINATURAS.md` e `docs/store-listings/{apple,google}/*.md` (nomes/descrições localizadas das assinaturas: reaproveitar; **[VERIFICAR]** que não anunciam IA).
 
