@@ -45,8 +45,11 @@ class GuardianPortalCubit extends Cubit<GuardianPortalState> {
     );
   }
 
-  Future<void> decide({required bool use, required bool share}) =>
-      _act(() => _api.decide(token, use: use, share: share));
+  Future<void> decide({
+    required bool use,
+    required bool share,
+    bool ai = false,
+  }) => _act(() => _api.decide(token, use: use, share: share, ai: ai));
 
   Future<void> setScope(String scope, bool granted) =>
       _act(() => _api.setScope(token, scope: scope, granted: granted));

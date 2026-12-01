@@ -128,8 +128,8 @@ class _GuardianPortalPageState extends State<GuardianPortalPage> {
                       view: v,
                       strings: s,
                       busy: st.busy,
-                      onDecide: (use, share) =>
-                          _cubit.decide(use: use, share: share),
+                      onDecide: (use, share, ai) =>
+                          _cubit.decide(use: use, share: share, ai: ai),
                     )
                   : _Manage(
                       view: v,
@@ -181,19 +181,21 @@ class _Decision extends StatefulWidget {
   final GuardianView view;
   final AgeStrings strings;
   final bool busy;
-  final void Function(bool use, bool share) onDecide;
+  final void Function(bool use, bool share, bool ai) onDecide;
 
   @override
   State<_Decision> createState() => _DecisionState();
 }
 
 class _DecisionState extends State<_Decision> {
-  bool _declared = false, _use = false, _share = false;
+  bool _declared = false, _use = false, _share = false, _ai = false;
 
   bool get _canSend {
     if (!_declared || widget.busy) return false;
     // Menor de 16 (needs_use): a autorização de uso é obrigatória. Senão basta uma opção marcada.
-    return widget.view.needsUse ? _use : (_share && widget.view.needsShare);
+    return widget.view.needsUse
+        ? _use
+        : ((_share && widget.view.needsShare) || (_ai && widget.view.needsAi));
   }
 
   @override
@@ -222,6 +224,7 @@ class _DecisionState extends State<_Decision> {
             title: Text(s.shareOption),
             subtitle: v.wantShare ? Text(s.shareRequested) : null,
           ),
+        if (v.needsAi) _AiBox(strings: s, value: _ai, onChanged: (x) => setState(() => _ai = x)),
         const Divider(),
         CheckboxListTile(
           key: const Key('guardian-declaration'),
@@ -237,8 +240,11 @@ class _DecisionState extends State<_Decision> {
           label: s.authorize,
           isLoading: widget.busy,
           onPressed: _canSend
-              ? () =>
-                    widget.onDecide(v.needsUse && _use, v.needsShare && _share)
+              ? () => widget.onDecide(
+                  v.needsUse && _use,
+                  v.needsShare && _share,
+                  v.needsAi && _ai,
+                )
               : null,
         ),
       ],
@@ -291,6 +297,55 @@ class _Manage extends StatelessWidget {
         _row(context, 'use', strings.useScope, view.useGranted),
       if (view.needsShare)
         _row(context, 'share', strings.shareScope, view.shareGranted),
+      if (view.needsAi) ...[
+        const Divider(),
+        Text(strings.aiBoxTitle, style: Theme.of(context).textTheme.titleSmall),
+        const SizedBox(height: 4),
+        AgeBody(strings.aiSeparateNote),
+        _row(context, 'ai', strings.aiScope, view.aiGranted),
+      ],
     ],
+  );
+}
+
+/// Caixa própria da IA de correção: escopo separado de uso e de compartilhamento, sempre opcional.
+class _AiBox extends StatelessWidget {
+  const _AiBox({
+    required this.strings,
+    required this.value,
+    required this.onChanged,
+  });
+  final AgeStrings strings;
+  final bool value;
+  final ValueChanged<bool> onChanged;
+
+  @override
+  Widget build(BuildContext context) => Container(
+    key: const Key('guardian-ai-box'),
+    margin: const EdgeInsets.only(top: 8),
+    padding: const EdgeInsets.all(12),
+    decoration: BoxDecoration(
+      border: Border.all(color: context.colors.border),
+      borderRadius: BorderRadius.circular(12),
+    ),
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(
+          strings.aiBoxTitle,
+          style: Theme.of(context).textTheme.titleSmall,
+        ),
+        const SizedBox(height: 4),
+        AgeBody(strings.aiSeparateNote),
+        CheckboxListTile(
+          key: const Key('guardian-ai'),
+          contentPadding: EdgeInsets.zero,
+          controlAffinity: ListTileControlAffinity.leading,
+          value: value,
+          onChanged: (x) => onChanged(x ?? false),
+          title: Text(strings.aiOption),
+        ),
+      ],
+    ),
   );
 }

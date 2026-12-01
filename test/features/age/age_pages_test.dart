@@ -50,15 +50,18 @@ class _Api implements GuardianPortalApi {
     String token, {
     required bool use,
     required bool share,
+    bool ai = false,
   }) async {
-    calls.add('decide use=$use share=$share');
+    calls.add('decide use=$use share=$share${ai ? ' ai=true' : ''}');
     view = GuardianView(
       state: 'granted',
       childName: 'Ana',
       needsUse: true,
       needsShare: true,
       useGranted: use,
+      needsAi: view.needsAi,
       shareGranted: share,
+      aiGranted: ai,
     );
     return GuardianReply(view: view);
   }
@@ -231,6 +234,82 @@ void main() {
       expect(find.byKey(const Key('guardian-scope-share')), findsOneWidget);
     });
 
+    testWidgets('sem needs_ai a caixa da IA não aparece', (t) async {
+      await pump(t);
+      expect(find.byKey(const Key('guardian-ai-box')), findsNothing);
+    });
+
+    testWidgets('needs_ai: caixa separada, desmarcada e opcional', (t) async {
+      tall(t);
+      final api = _Api()
+        ..view = const GuardianView(
+          state: 'pending',
+          childName: 'Ana',
+          needsUse: true,
+          needsShare: true,
+          needsAi: true,
+        );
+      await t.pumpWidget(
+        MaterialApp(
+          theme: AppTheme.light,
+          home: GuardianPortalPage(
+            token: 'tok',
+            language: AppLanguage.portuguese,
+            api: api,
+          ),
+        ),
+      );
+      await t.pumpAndSettle();
+      expect(find.text('IA de correção'), findsOneWidget);
+      expect(find.textContaining('separada do uso'), findsOneWidget);
+      expect(
+        t.widget<CheckboxListTile>(find.byKey(const Key('guardian-ai'))).value,
+        isFalse,
+      );
+      await t.tap(find.byKey(const Key('guardian-use')));
+      await t.tap(find.byKey(const Key('guardian-declaration')));
+      await t.pump();
+      await t.ensureVisible(find.byKey(const Key('guardian-authorize')));
+      await t.tap(find.byKey(const Key('guardian-authorize')));
+      await t.pumpAndSettle();
+      expect(api.calls, ['decide use=true share=false']); // IA não marcada = não enviada
+      expect(find.byKey(const Key('guardian-scope-ai')), findsOneWidget);
+    });
+
+    testWidgets('needs_ai marcada vai como ai=true; revogar a IA usa set_scope', (t) async {
+      tall(t);
+      final api = _Api()
+        ..view = const GuardianView(
+          state: 'pending',
+          needsUse: true,
+          needsAi: true,
+        );
+      await t.pumpWidget(
+        MaterialApp(
+          theme: AppTheme.light,
+          home: GuardianPortalPage(
+            token: 'tok',
+            language: AppLanguage.english,
+            api: api,
+          ),
+        ),
+      );
+      await t.pumpAndSettle();
+      await t.tap(find.byKey(const Key('guardian-use')));
+      await t.tap(find.byKey(const Key('guardian-ai')));
+      await t.tap(find.byKey(const Key('guardian-declaration')));
+      await t.pump();
+      await t.ensureVisible(find.byKey(const Key('guardian-authorize')));
+      await t.tap(find.byKey(const Key('guardian-authorize')));
+      await t.pumpAndSettle();
+      expect(api.calls, ['decide use=true share=false ai=true']);
+      expect(find.text('AI marking'), findsOneWidget);
+      await t.ensureVisible(find.byKey(const Key('guardian-scope-ai')));
+      await t.tap(find.byKey(const Key('guardian-scope-ai')));
+      await t.pumpAndSettle();
+      expect(api.calls.last, 'scope ai false');
+    });
+
     testWidgets('compartilhar é opção separada e não vem marcada', (t) async {
       await pump(t);
       final share = t.widget<CheckboxListTile>(
@@ -295,6 +374,15 @@ void main() {
       expect(find.textContaining('expired'), findsOneWidget);
       expect(find.byKey(const Key('guardian-authorize')), findsNothing);
     });
+  });
+
+  test('needs_ai/ai_granted entram no AgeStatus e no GuardianView', () {
+    final st = AgeStatus.fromJson({'known': true, 'minor': true, 'needs_ai': true, 'ai_granted': true});
+    expect(st.needsAi && st.aiGranted, isTrue);
+    expect(AgeStatus.fromJson({'known': true}).needsAi, isFalse);
+    final v = GuardianView.fromJson({'state': 'pending', 'needs_ai': true});
+    expect(v.needsAi, isTrue);
+    expect(v.aiGranted, isFalse);
   });
 
   test('token vem de ?t= ou do fragmento', () {

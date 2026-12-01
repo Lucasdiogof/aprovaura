@@ -229,6 +229,12 @@ class AgeStrings {
     'Depende de la autorización del responsable.',
   );
 
+  String get aiScope => _t(
+    'Correção de redação por IA',
+    'AI essay marking',
+    'Corrección de redacción con IA',
+  );
+
   // ---- Página pública do responsável ----
   String get portalTitle => _t(
     'Autorização do responsável',
@@ -270,6 +276,18 @@ class AgeStrings {
     'Autorizo compartilhar o desempenho de estudo desta pessoa com o professor dela (opcional).',
     'I authorize sharing this person\'s study performance with their teacher (optional).',
     'Autorizo compartir el desempeño de estudio de esta persona con su profesor (opcional).',
+  );
+  String get aiBoxTitle =>
+      _t('IA de correção', 'AI marking', 'IA de corrección');
+  String get aiOption => _t(
+    'Autorizo enviar as redações desta pessoa a um provedor externo de inteligência artificial, só para gerar a correção.',
+    'I authorize sending this person\'s essays to an external artificial intelligence provider, only to produce the marking.',
+    'Autorizo enviar las redacciones de esta persona a un proveedor externo de inteligencia artificial, solo para generar la corrección.',
+  );
+  String get aiSeparateNote => _t(
+    'Esta autorização é separada do uso do aplicativo e do compartilhamento com o professor: você pode dar uma e negar as outras, e revogar quando quiser.',
+    'This authorization is separate from using the app and from sharing with the teacher: you can grant one and deny the others, and revoke at any time.',
+    'Esta autorización es independiente del uso de la aplicación y de compartir con el profesor: puedes dar una y negar las otras, y revocar cuando quieras.',
   );
   String get shareRequested => _t(
     'A pessoa pediu também esta autorização.',

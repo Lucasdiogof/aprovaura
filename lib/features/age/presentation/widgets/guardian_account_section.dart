@@ -70,6 +70,22 @@ class GuardianAccountSection extends StatelessWidget {
                   child: Text(s.askGuardian),
                 ),
               ),
+              // Separada de uso e de compartilhamento: mesmo pedido/e-mail, a página do responsável mostra a caixa da IA.
+              row(
+                s.aiScope,
+                age.needsAi,
+                age.aiGranted,
+                action: TextButton(
+                  key: const Key('guardian-ask-ai'),
+                  onPressed: () => showGuardianRequestSheet(
+                    context,
+                    ownEmail: sl<AuthRepository>().currentUser?.email,
+                    wantShare: false,
+                    intro: s.aiGuardianIntro,
+                  ),
+                  child: Text(s.askGuardian),
+                ),
+              ),
             ],
           ),
         );

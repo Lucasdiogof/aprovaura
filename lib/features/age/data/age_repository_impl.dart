@@ -110,12 +110,14 @@ class GuardianPortalApiImpl implements GuardianPortalApi {
     String token, {
     required bool use,
     required bool share,
+    bool ai = false,
   }) async => _then(
     await _call({
       'action': 'decide',
       'token': token,
       'use': use,
       'share': share,
+      'ai': ai,
       'declared': true,
     }),
     token,

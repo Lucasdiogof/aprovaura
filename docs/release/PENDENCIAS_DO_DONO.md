@@ -39,11 +39,27 @@ Depois de a 1.3.0 estar liberada nas duas lojas: ordem de `docs/release/FLAGS_E_
 - Mecanismo de reporte de conteúdo de IA dentro do app (a política de IA do Google pode exigir); hoje só e-mail.
 - Tela neutra de idade para login Google/Apple só se o Google exigir por causa do público infantil (hoje não há pergunta de idade).
 
-## 1.3.1: pendências do dono da frente jurídico/lojas (01/12/2026)
-1. **Groq ZDR**: ativar em console.groq.com > Settings > Data Controls (sem sessão no navegador do agente; nada habilitado). Depois resolver `CONDICIONAL-ZDR` nos textos legais. Ver `IA_PROVEDORES_MENORES.md`.
-2. **Cloudflare**: conferir em AI > AI Gateway que nenhum gateway é usado pelo AprovaAura (o código chama a API direta).
-3. **IA para menores**: decidir se a autorização do responsável basta (provedores: "não comprovado") e o corte (hoje 16 no código; pretendido 18). Continua desativada.
-4. **Verificação do responsável**: aceitar o risco residual do e-mail e escolher a restrição de `VERIFICACAO_RESPONSAVEL.md` §4 (compartilhamento com professor para menores).
-5. **Textos legais 2027-01-15**: resolver os marcadores `[CONDICIONAL-...]`, revisar pt/en/es, executar `ATIVACAO_2027-01-15.md` só depois de backend, web e app no ar.
-6. **Apple**: questionário com Shared Location e Dating and Relationships até **12/01/2027** (não 15/01); conferir países em Disponibilidade; capturas iOS exigem Mac (roteiro em `APPLE_PROXIMA_VERSAO_PRONTO.md` §4); registrar data de nascimento adulta na conta demo; App Privacy com Other Data Types (data de nascimento) e `PrivacyInfo.xcprivacy` (frente iOS).
-7. **Google Play** (só depois de publicar a 1.3.1): público-alvo 13–15, 16–17, 18+; Data Safety com data de nascimento, e-mail do responsável e compartilhamento com professor; reenviar IARC; confirmar o detalhe do aviso edge-to-edge (o Console só mostrou o título); integrar Play Age Signals antes de jan/2027 (frente Flutter).
+## 1.3.1: LISTA ÚNICA do que só o dono pode fazer (atualizada em 01/12/2026, branch `feat/1.3.1-final`)
+Nada abaixo foi executado pelos agentes. A ORDEM de execução está em `ADEQUACAO_MENORES_1_3_1.md` ("Ordem exata de publicação").
+
+**Segredos e provedores**
+1. **Resend**: criar/copiar a chave de envio e cadastrar nas secrets da edge `guardian-authorization`: `RESEND_API_KEY`, `GUARDIAN_MAIL_FROM` (remetente de domínio verificado); opcionais `GUARDIAN_PAGE_BASE`, `GUARDIAN_IP_SALT`. Sem elas o pedido devolve 503 (seguro, nada é simulado).
+2. **DMARC/SPF/DKIM** do domínio remetente (`EMAIL_RESPONSAVEL.md`): sem alinhamento o e-mail do responsável cai em spam.
+3. **Groq ZDR**: ativar em console.groq.com > Settings > Data Controls (sem sessão no navegador do agente). Depois resolver `CONDICIONAL-ZDR` nos 3 idiomas da Política. Ver `IA_PROVEDORES_MENORES.md`.
+4. **Cloudflare**: conferir em AI > AI Gateway que nenhum gateway é usado pelo AprovaAura (o código chama a API direta).
+
+**Decisões**
+5. **IA para menores**: o servidor agora corta aos **18** (`age_policy.ai_guardian_below=18`, configurável) e exige o escopo `ai` do responsável, dado em caixa própria na página `/responsavel`. Falta decidir se a autorização do responsável basta (provedores: "não comprovado"). A IA só é reativada para menores depois disso.
+6. **Verificação do responsável**: aceitar o risco residual do e-mail e escolher a restrição de `VERIFICACAO_RESPONSAVEL.md` §4 (compartilhamento com professor para menores).
+7. **Textos legais 2027-01-15**: os marcadores `CONDICIONAL-IA18` e `CONDICIONAL-UI` já foram resolvidos (corte 18 no servidor; cartão "Acompanhamento pelo professor" e e-mail de confirmação ao responsável existem). **Restam `CONDICIONAL-ZDR` (item 3) e `CONDICIONAL-TERRITORIO` (item 9)**, mais a revisão humana pt/en/es e a de advogado; só então `ATIVACAO_2027-01-15.md`, depois de backend, web e app no ar.
+
+**Apple**
+8. **Capability "Declared Age Range"** no Xcode (Signing & Capabilities) e `PrivacyInfo.xcprivacy` conferido; **capturas iOS/Mac** exigem Mac (roteiro em `APPLE_PROXIMA_VERSAO_PRONTO.md` §4); registrar data de nascimento adulta na conta demo.
+9. **App Store Connect**: países em Disponibilidade (resolve `CONDICIONAL-TERRITORIO`); **App Privacy** com Other Data Types (data de nascimento) e e-mail de contato; **questionário de classificação etária (Shared Location, Dating and Relationships) até 12/01/2027** (não 15/01); testar compra sandbox após aprovação.
+
+**Google Play** (só depois de publicar a 1.3.1)
+10. Público-alvo 13–15, 16–17, 18+; Data Safety com data de nascimento, e-mail do responsável, compartilhamento com professor e envio da redação a IA; reenviar IARC; confirmar o aviso edge-to-edge (o Console só mostrou o título); integrar/validar Play Age Signals antes de jan/2027; ficha en-US/es-419 e capturas na nova identidade.
+
+**Publicação e ativação**
+11. Backup, migrations, secrets, deploys, homologação do fluxo real e ativação (`unknown_blocked_since`, `min_version_*`, IA): ver a ordem em `ADEQUACAO_MENORES_1_3_1.md`. Teste ponta a ponta humano do fluxo real (criar conta de 10 anos, pedido, link do e-mail, autorizar com e sem IA, revogar cada escopo, excluir) continua **não executado**.
+12. Gerar AAB/IPA só por pedido; versão proposta `1.3.1+13`.

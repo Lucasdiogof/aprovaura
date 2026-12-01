@@ -37,6 +37,8 @@ class AgeStatus extends Equatable {
     this.useGranted = false,
     this.needsShare = false,
     this.shareGranted = false,
+    this.needsAi = false,
+    this.aiGranted = false,
     this.blocked,
     this.request,
   });
@@ -50,6 +52,10 @@ class AgeStatus extends Equatable {
   final bool useGranted;
   final bool needsShare;
   final bool shareGranted;
+
+  /// Correção por IA (provedor externo): escopo próprio, separado de uso e de compartilhamento.
+  final bool needsAi;
+  final bool aiGranted;
 
   /// null | 'age_required' | 'guardian_required'.
   final String? blocked;
@@ -68,6 +74,8 @@ class AgeStatus extends Equatable {
       useGranted: j['use_granted'] == true,
       needsShare: j['needs_share'] == true,
       shareGranted: j['share_granted'] == true,
+      needsAi: j['needs_ai'] == true,
+      aiGranted: j['ai_granted'] == true,
       blocked: j['blocked'] is String ? j['blocked'] as String : null,
       request: r is Map
           ? GuardianRequestInfo.fromJson(Map<String, dynamic>.from(r))
@@ -83,6 +91,8 @@ class AgeStatus extends Equatable {
     useGranted,
     needsShare,
     shareGranted,
+    needsAi,
+    aiGranted,
     blocked,
     request,
   ];

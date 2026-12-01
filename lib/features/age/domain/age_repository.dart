@@ -25,6 +25,8 @@ class GuardianView extends Equatable {
     this.wantShare = false,
     this.useGranted = false,
     this.shareGranted = false,
+    this.needsAi = false,
+    this.aiGranted = false,
     this.expiresAt,
   });
 
@@ -37,6 +39,8 @@ class GuardianView extends Equatable {
   final bool wantShare;
   final bool useGranted;
   final bool shareGranted;
+  final bool needsAi;
+  final bool aiGranted;
   final DateTime? expiresAt;
 
   factory GuardianView.fromJson(Map<String, dynamic> j) => GuardianView(
@@ -48,6 +52,8 @@ class GuardianView extends Equatable {
     wantShare: j['want_share'] == true,
     useGranted: j['use_granted'] == true,
     shareGranted: j['share_granted'] == true,
+    needsAi: j['needs_ai'] == true,
+    aiGranted: j['ai_granted'] == true,
     expiresAt: j['expires_at'] is String
         ? DateTime.tryParse(j['expires_at'] as String)
         : null,
@@ -63,6 +69,8 @@ class GuardianView extends Equatable {
     wantShare,
     useGranted,
     shareGranted,
+    needsAi,
+    aiGranted,
     expiresAt,
   ];
 }
@@ -86,6 +94,7 @@ abstract class GuardianPortalApi {
     String token, {
     required bool use,
     required bool share,
+    bool ai = false,
   });
   Future<GuardianReply> setScope(
     String token, {
