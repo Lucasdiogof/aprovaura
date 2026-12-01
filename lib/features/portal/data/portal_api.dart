@@ -11,6 +11,30 @@ class PortalException implements Exception {
   String toString() => message;
 }
 
+enum PasswordFailure { wrongCurrent, weak, same, rateLimited, network, unknown }
+
+class PasswordChangeException implements Exception {
+  PasswordChangeException(this.kind);
+  final PasswordFailure kind;
+  @override
+  String toString() => 'PasswordChangeException($kind)';
+}
+
+PasswordFailure classifyPasswordError(AuthException e) {
+  if (e is AuthRetryableFetchException) return PasswordFailure.network;
+  return switch (e.code) {
+    'invalid_credentials' => PasswordFailure.wrongCurrent,
+    'weak_password' => PasswordFailure.weak,
+    'same_password' => PasswordFailure.same,
+    'over_request_rate_limit' ||
+    'over_email_send_rate_limit' => PasswordFailure.rateLimited,
+    _ =>
+      e.statusCode == '429'
+          ? PasswordFailure.rateLimited
+          : PasswordFailure.unknown,
+  };
+}
+
 /// Único ponto de contato do portal com o servidor. Só chama RPCs `admin_*`
 /// (cada uma valida o administrador no banco) e a Edge Function de
 /// provisionamento. Nenhuma chave privilegiada existe no cliente.
@@ -47,6 +71,30 @@ class PortalApi {
 
   /// Papéis lidos direto do servidor (nunca da autorização offline).
   Future<Map<String, dynamic>> me() => _map('get_my_access');
+
+  /// Nome de exibição do PRÓPRIO usuário (a RPC grava só `profiles.name` de auth.uid()).
+  Future<String> updateMyName(String name) =>
+      _rpc<String>('update_my_profile_name', {'p_name': name});
+
+  /// Troca a senha do usuário logado. Reautentica com a senha atual (signInWithPassword na sessão do portal) e então
+  /// updateUser(password): a sessão recém-criada satisfaz o "secure password change" do projeto sem código por e-mail.
+  /// O GoTrue encerra as OUTRAS sessões da conta ao trocar a senha; esta, a nova, é a que continua válida. A senha
+  /// nunca é guardada nem registrada.
+  Future<void> changePassword({
+    required String current,
+    required String next,
+  }) async {
+    final email = _client.auth.currentUser?.email;
+    if (email == null) throw PasswordChangeException(PasswordFailure.unknown);
+    try {
+      await _client.auth.signInWithPassword(email: email, password: current);
+      await _client.auth.updateUser(UserAttributes(password: next));
+    } on AuthException catch (e) {
+      throw PasswordChangeException(classifyPasswordError(e));
+    } catch (_) {
+      throw PasswordChangeException(PasswordFailure.network);
+    }
+  }
 
   Future<int> pendingRequests() async =>
       (await _rpc<num>('admin_pending_change_count')).toInt();
@@ -350,12 +398,15 @@ class PortalApi {
   Future<Map<String, dynamic>> payment(String id) =>
       _map('admin_get_payment', {'p_id': id});
 
-  Future<void> reconcilePaymentTax(String provider, String externalId, int cents) =>
-      _rpc<dynamic>('admin_reconcile_payment_tax', {
-        'p_provider': provider,
-        'p_external_id': externalId,
-        'p_tax_cents': cents,
-      });
+  Future<void> reconcilePaymentTax(
+    String provider,
+    String externalId,
+    int cents,
+  ) => _rpc<dynamic>('admin_reconcile_payment_tax', {
+    'p_provider': provider,
+    'p_external_id': externalId,
+    'p_tax_cents': cents,
+  });
 
   Future<Map<String, dynamic>> closing(
     DateTime competence, {

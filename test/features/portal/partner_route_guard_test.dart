@@ -11,6 +11,8 @@ void main() {
       '/partners/finance',
       '/partners/referrals',
       '/partners/me',
+      '/partners/profile',
+      '/partners/password',
     ]) {
       expect(partnerMayOpen(ok), isTrue, reason: ok);
     }
