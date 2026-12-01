@@ -1,0 +1,542 @@
+{
+  "batch_id": "chatgpt-etica-023",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Manual translation of Brazilian legal study questions, not independent verification of current law. Preserve source references and answer key; no production writes. Global cross-batch duplicate audit pending.",
+  "count": 11,
+  "translations_count": 22,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "31371eb4-6e1f-25ea-e30e-1a4f6faa9fe4",
+      "source_hash": "aeac70e1515827630fe92f09c3b83da3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_servico_publico",
+      "family": "etica_servico_publico",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Segundo o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal (Decreto nº 1.171/1994), ao decidir, o servidor deve ter em conta que sua conduta não se limita à distinção entre legal e ilegal, mas deve considerar principalmente a distinção entre:",
+        "options": [
+          "O justo e o injusto.",
+          "O oportuno e o inoportuno.",
+          "O honesto e o desonesto.",
+          "O conveniente e o inconveniente."
+        ],
+        "explanation": "O Anexo ao Decreto 1.171/1994 (Cap. I, Seção I, item II) diz que o servidor não terá que decidir somente entre o legal e o ilegal, o justo e o injusto, o conveniente e o inconveniente, o oportuno e o inoportuno, mas principalmente entre o honesto e o desonesto. Os três pares dos distratores constam do dispositivo, porém como critérios secundários; o enunciado pede o par destacado como principal, que é o honesto e o desonesto."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "According to the Code of Professional Ethics for Civil Public Servants of the Federal Executive Branch (Brazilian Decree No. 1,171/1994), when making decisions, a public servant must bear in mind that their conduct is not limited to distinguishing between legal and illegal, but must primarily consider the distinction between:",
+          "options": [
+            "Right and wrong in terms of justice.",
+            "Timely and untimely.",
+            "Honest and dishonest.",
+            "Convenient and inconvenient."
+          ],
+          "explanation": "The Annex to Decree 1,171/1994 (Chapter I, Section I, item II) states that the public servant must decide not only between legal and illegal, just and unjust, convenient and inconvenient, timely and untimely, but above all between honest and dishonest. The three distractor pairs appear in the provision, but as secondary criteria; the question asks for the pair emphasized as primary, namely honest and dishonest."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según el Código de Ética Profesional del Servidor Público Civil del Poder Ejecutivo Federal (Decreto brasileño n.º 1.171/1994), al decidir, el servidor debe tener en cuenta que su conducta no se limita a distinguir entre lo legal y lo ilegal, sino que debe considerar principalmente la distinción entre:",
+          "options": [
+            "Lo justo y lo injusto.",
+            "Lo oportuno y lo inoportuno.",
+            "Lo honesto y lo deshonesto.",
+            "Lo conveniente y lo inconveniente."
+          ],
+          "explanation": "El Anexo del Decreto 1.171/1994 (cap. I, sección I, apartado II) dice que el servidor no tendrá que decidir solamente entre lo legal y lo ilegal, lo justo y lo injusto, lo conveniente y lo inconveniente, lo oportuno y lo inoportuno, sino principalmente entre lo honesto y lo deshonesto. Los tres pares de los distractores figuran en la disposición, pero como criterios secundarios; el enunciado pide el par destacado como principal, que es lo honesto y lo deshonesto."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "352d2a70-48fa-0992-3178-0142b8535e13",
+      "source_hash": "ee2681b3c2125b703fa43314e8477491",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_servico_publico",
+      "family": "etica_servico_publico",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Segundo o Código de Ética do Servidor Público (Decreto nº 1.171/1994), a respeito da relação entre vida privada e função pública, é correto afirmar que:",
+        "options": [
+          "os atos da vida privada repercutem na vida funcional se resultarem em condenação criminal transitada em julgado contra o servidor.",
+          "a função pública integra-se à vida particular do servidor, e os atos de sua vida privada podem acrescer ou diminuir seu bom conceito funcional.",
+          "essa relação se aplica aos ocupantes de cargos em comissão, pois os servidores efetivos têm a vida privada protegida por estabilidade.",
+          "a vida privada é irrelevante para a função pública, e o servidor responde eticamente pelos atos praticados no expediente."
+        ],
+        "explanation": "O item VI do Anexo ao Decreto 1.171/94 afirma que a função pública integra a vida particular do servidor e que fatos da vida privada podem acrescer ou diminuir seu bom conceito funcional. Considerar a vida privada irrelevante, exigir condenação criminal ou restringir a comissionados não encontra apoio no texto, que não distingue o tipo de vínculo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "According to the Public Servant Code of Ethics (Decree No. 1,171/1994), which statement regarding the relationship between private life and public office is correct?",
+          "options": [
+            "acts in private life affect professional life if they result in a final criminal conviction against the public servant.",
+            "public office is integrated into the public servant's private life, and acts in private life may enhance or diminish their professional reputation.",
+            "this relationship applies to holders of commissioned positions, since permanent public servants have their private lives protected by tenure.",
+            "private life is irrelevant to public office, and the public servant is ethically accountable for acts performed during working hours."
+          ],
+          "explanation": "Item VI of the Annex to Decree 1,171/94 states that public office forms part of the public servant's private life and that events in private life may enhance or diminish their professional reputation. Treating private life as irrelevant, requiring a criminal conviction, or limiting the rule to commissioned officials finds no support in the text, which does not distinguish between types of employment."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según el Código de Ética del Servidor Público (Decreto n.º 1.171/1994), con respecto a la relación entre la vida privada y la función pública, es correcto afirmar que:",
+          "options": [
+            "los actos de la vida privada repercuten en la vida profesional si dan lugar a una condena penal firme contra el servidor.",
+            "la función pública se integra en la vida particular del servidor, y los actos de su vida privada pueden mejorar o disminuir su buena reputación profesional.",
+            "esta relación se aplica a quienes ocupan cargos de libre designación, pues los servidores de carrera tienen la vida privada protegida por la estabilidad laboral.",
+            "la vida privada es irrelevante para la función pública, y el servidor responde éticamente por los actos realizados durante la jornada laboral."
+          ],
+          "explanation": "El apartado VI del Anexo del Decreto 1.171/94 afirma que la función pública integra la vida particular del servidor y que los hechos de su vida privada pueden mejorar o disminuir su buena reputación profesional. Considerar irrelevante la vida privada, exigir una condena penal o restringir la norma a los cargos de libre designación no encuentra respaldo en el texto, que no distingue el tipo de vínculo laboral."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "44f040f8-4ef1-7a0f-f8a1-2e7a5cc94cc7",
+      "source_hash": "da14f02e494d24380d82496eeba2e1a2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_servico_publico",
+      "family": "etica_servico_publico",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um servidor usa a amizade com o chefe de outro setor para agilizar o andamento de um processo de interesse de seu primo, embora o processo esteja regular. Segundo o Decreto nº 1.171/1994, essa conduta:",
+        "options": [
+          "é permitida, pois o processo está regular e o servidor não recebeu nenhuma vantagem financeira em troca da ajuda prestada.",
+          "é vedada, pois o servidor não pode usar o cargo, as amizades e as influências para obter favorecimento para si ou para outrem.",
+          "é permitida, pois o dever de solidariedade com os familiares prevalece sobre o dever de impessoalidade no trato dos processos.",
+          "é vedada apenas se o primo for servidor do mesmo órgão, pois a proibição só alcança o favorecimento entre colegas de trabalho."
+        ],
+        "explanation": "O item XV, alínea a, veda o uso do cargo, de facilidades, amizades, tempo, posição e influências para obter qualquer favorecimento, para si ou para outrem. A regularidade do processo ou a ausência de pagamento não afasta a vedação. Solidariedade familiar não prevalece sobre a impessoalidade, e a proibição não se limita a colegas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A public servant uses their friendship with the head of another department to expedite a proceeding of interest to their cousin, even though the proceeding is in order. According to Decree No. 1,171/1994, this conduct:",
+          "options": [
+            "is permitted, since the proceeding is in order and the public servant received no financial benefit in exchange for the help provided.",
+            "is prohibited, since the public servant may not use their position, friendships or influence to obtain preferential treatment for themselves or others.",
+            "is permitted, since the duty of solidarity with relatives takes precedence over the duty of impartiality in handling proceedings.",
+            "is prohibited only if the cousin works for the same agency, since the prohibition applies only to favoritism among colleagues."
+          ],
+          "explanation": "Item XV(a) prohibits using one's position, privileges, friendships, time, standing and influence to obtain any preferential treatment for oneself or others. The regularity of the proceeding or the absence of payment does not remove the prohibition. Family solidarity does not take precedence over impartiality, and the prohibition is not limited to colleagues."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un servidor utiliza su amistad con el jefe de otro sector para agilizar un procedimiento de interés para su primo, aunque el procedimiento esté en regla. Según el Decreto n.º 1.171/1994, esta conducta:",
+          "options": [
+            "está permitida, pues el procedimiento está en regla y el servidor no recibió ninguna ventaja económica a cambio de la ayuda prestada.",
+            "está prohibida, pues el servidor no puede utilizar su cargo, sus amistades ni sus influencias para obtener un trato de favor para sí o para terceros.",
+            "está permitida, pues el deber de solidaridad con los familiares prevalece sobre el deber de imparcialidad en la tramitación de los procedimientos.",
+            "está prohibida únicamente si el primo trabaja en el mismo organismo, pues la prohibición solo abarca el favoritismo entre compañeros de trabajo."
+          ],
+          "explanation": "El apartado XV, letra a, prohíbe utilizar el cargo, las facilidades, las amistades, el tiempo, la posición y las influencias para obtener cualquier trato de favor, para sí o para terceros. La regularidad del procedimiento o la ausencia de pago no elimina la prohibición. La solidaridad familiar no prevalece sobre la imparcialidad y la prohibición no se limita a los compañeros de trabajo."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "7410368e-8f0b-f598-f6c4-2afabc864a98",
+      "source_hash": "2460edc70b4c19a394294fb3281fe5a2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_servico_publico",
+      "family": "etica_servico_publico",
+      "correct_index": 0,
+      "source": {
+        "prompt": "O Código de Ética do Servidor Público Civil do Poder Executivo Federal (Decreto nº 1.171/1994) estabelece que toda pessoa tem direito à verdade. Em consequência, o servidor:",
+        "options": [
+          "Não pode omiti-la ou falseá-la, ainda que contrária aos interesses do interessado ou da Administração.",
+          "Deve revelá-la apenas ao superior hierárquico, a quem cabe decidir sobre a comunicação aos interessados.",
+          "Pode omiti-la quando sua divulgação prejudicar a imagem do órgão em que atua perante a população.",
+          "Pode falseá-la parcialmente quando a medida tiver por finalidade evitar conflitos com o público."
+        ],
+        "explanation": "O texto do item VIII da Seção I do Anexo ao Decreto 1.171/94 é direto: o servidor não pode omitir nem falsear a verdade, mesmo que ela seja contrária aos interesses do interessado ou da própria Administração. Por isso são incorretas as ideias de omitir para proteger a imagem do órgão, de restringir a verdade ao superior e de falseá-la parcialmente para evitar conflitos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The Code of Ethics for Civil Public Servants of the Federal Executive Branch (Decree No. 1,171/1994) establishes that everyone has the right to the truth. Consequently, the public servant:",
+          "options": [
+            "Must not conceal or distort it, even if it is contrary to the interests of the person concerned or the Administration.",
+            "Must disclose it only to their hierarchical superior, who decides whether to communicate it to the interested parties.",
+            "May conceal it when disclosure would damage the public image of the agency in which they work.",
+            "May partially distort it when the purpose is to avoid conflicts with the public."
+          ],
+          "explanation": "The wording of item VIII of Section I of the Annex to Decree 1,171/94 is direct: the public servant may neither conceal nor distort the truth, even if it is contrary to the interests of the person concerned or the Administration itself. Thus, concealing it to protect the agency's image, restricting the truth to a superior, and partially distorting it to avoid conflicts are all incorrect."
+        },
+        {
+          "locale": "es",
+          "prompt": "El Código de Ética del Servidor Público Civil del Poder Ejecutivo Federal (Decreto n.º 1.171/1994) establece que toda persona tiene derecho a la verdad. En consecuencia, el servidor:",
+          "options": [
+            "No puede ocultarla ni falsearla, aunque sea contraria a los intereses de la persona interesada o de la Administración.",
+            "Debe revelarla únicamente al superior jerárquico, a quien corresponde decidir sobre su comunicación a los interesados.",
+            "Puede ocultarla cuando su divulgación perjudique la imagen del organismo en el que trabaja ante la población.",
+            "Puede falsearla parcialmente cuando la medida tenga por finalidad evitar conflictos con el público."
+          ],
+          "explanation": "El texto del apartado VIII de la sección I del Anexo del Decreto 1.171/94 es directo: el servidor no puede ocultar ni falsear la verdad, aunque sea contraria a los intereses de la persona interesada o de la propia Administración. Por ello son incorrectas las ideas de ocultarla para proteger la imagen del organismo, restringir la verdad al superior y falsearla parcialmente para evitar conflictos."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar ressalvas legais de sigilo na aplicação do dever de veracidade; texto preservado.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "7ee6f3a6-9916-bf8c-84c3-08a493351923",
+      "source_hash": "466f2f0e91e647ba86915b97b37e6c53",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_servico_publico",
+      "family": "etica_servico_publico",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um servidor federal aceita de uma empresa, que tem contrato em análise pelo setor onde ele trabalha, uma cesta de presentes de alto valor, sem prometer nenhum favor em troca. Segundo a Lei nº 8.112/1990, essa conduta:",
+        "options": [
+          "é proibida, pois o servidor não pode receber propina, comissão, presente ou vantagem de qualquer espécie em razão de suas atribuições.",
+          "é proibida somente se o valor ultrapassar o limite do salário mensal do servidor, pois presentes de menor valor são toleráveis.",
+          "é permitida desde que o servidor comunique o recebimento ao chefe imediato, o que afasta qualquer impedimento legal.",
+          "é permitida, pois, sem promessa de favor em troca, o presente não configura vantagem em razão das atribuições do servidor."
+        ],
+        "explanation": "O art. 117, XII, proíbe receber propina, comissão, presente ou vantagem de qualquer espécie em razão das atribuições. A ausência de promessa de favor não afasta a proibição, e o dispositivo não condiciona a vedação ao valor do presente nem permite a conduta mediante comunicação ao chefe. O contrato em análise reforça o conflito de interesses."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A federal public servant accepts a high-value gift basket from a company whose contract is being reviewed by the department where they work, without promising any favor in return. According to Law No. 8,112/1990, this conduct:",
+          "options": [
+            "is prohibited, since the public servant may not receive a bribe, commission, gift or benefit of any kind by virtue of their duties.",
+            "is prohibited only if the value exceeds the public servant's monthly salary, since lower-value gifts are acceptable.",
+            "is permitted provided that the public servant reports receipt to their immediate supervisor, which removes any legal impediment.",
+            "is permitted, since without a promise of a favor in return the gift does not constitute a benefit arising from the public servant's duties."
+          ],
+          "explanation": "Article 117, XII, prohibits receiving a bribe, commission, gift or benefit of any kind by virtue of one's duties. The absence of a promise of a favor does not remove the prohibition, and the provision does not make the prohibition dependent on the gift's value or permit the conduct upon notifying a supervisor. The contract under review reinforces the conflict of interest."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un servidor federal acepta de una empresa, cuyo contrato está siendo analizado por el sector donde trabaja, una cesta de regalos de alto valor, sin prometer ningún favor a cambio. Según la Ley n.º 8.112/1990, esta conducta:",
+          "options": [
+            "está prohibida, pues el servidor no puede recibir sobornos, comisiones, regalos ni ventajas de ningún tipo en razón de sus atribuciones.",
+            "está prohibida únicamente si el valor supera el salario mensual del servidor, pues los regalos de menor valor son tolerables.",
+            "está permitida siempre que el servidor comunique la recepción a su jefe inmediato, lo que elimina cualquier impedimento legal.",
+            "está permitida, pues, sin promesa de un favor a cambio, el regalo no constituye una ventaja en razón de las atribuciones del servidor."
+          ],
+          "explanation": "El art. 117, inciso XII, prohíbe recibir sobornos, comisiones, regalos o ventajas de cualquier tipo en razón de las atribuciones. La ausencia de una promesa de favor no elimina la prohibición, y la disposición no la condiciona al valor del regalo ni permite la conducta mediante una comunicación al jefe. El contrato en análisis refuerza el conflicto de intereses."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "8235a0a5-265f-4779-293a-a6c0829284bd",
+      "source_hash": "b3148bdb7ca76ca9da65a1df80f83e4a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_servico_publico",
+      "family": "etica_servico_publico",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um servidor federal usa a impressora e o papel da repartição para imprimir folhetos do salão de festas de um familiar. Segundo o art. 117 da Lei nº 8.112/1990, ele violou a proibição de:",
+        "options": [
+          "recusar fé a documentos públicos, deixando de reconhecer sua validade perante o público atendido.",
+          "retirar da repartição documento ou objeto sem anuência prévia da autoridade competente para autorizar.",
+          "utilizar pessoal ou recursos materiais da repartição em serviços ou atividades particulares.",
+          "ausentar-se do serviço durante o expediente sem prévia autorização do chefe imediato da repartição."
+        ],
+        "explanation": "O art. 117, XVI, proíbe utilizar pessoal ou recursos materiais da repartição em serviços ou atividades particulares, como imprimir folhetos de interesse privado com impressora e papel do órgão. Ausentar-se sem autorização, retirar documento ou objeto sem anuência e recusar fé a documentos públicos são outras proibições, que não correspondem ao caso."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A federal public servant uses the office printer and paper to print flyers for a relative's event venue. Under Article 117 of Law No. 8,112/1990, they have violated the prohibition against:",
+          "options": [
+            "refusing to recognize the authenticity of public documents, failing to acknowledge their validity before the public served.",
+            "removing a document or object from the office without prior consent from the competent authorizing authority.",
+            "using office personnel or material resources for private services or activities.",
+            "being absent from work during working hours without prior authorization from the immediate supervisor."
+          ],
+          "explanation": "Article 117, XVI, prohibits using office personnel or material resources for private services or activities, such as printing privately beneficial flyers with the agency's printer and paper. Being absent without authorization, removing a document or object without consent and refusing to recognize the authenticity of public documents are other prohibitions that do not correspond to this case."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un servidor federal utiliza la impresora y el papel de la oficina pública para imprimir folletos del salón de fiestas de un familiar. Según el art. 117 de la Ley n.º 8.112/1990, ha infringido la prohibición de:",
+          "options": [
+            "negar fe a documentos públicos, dejando de reconocer su validez ante el público atendido.",
+            "retirar de la oficina un documento u objeto sin el consentimiento previo de la autoridad competente para autorizarlo.",
+            "utilizar personal o recursos materiales de la oficina pública en servicios o actividades particulares.",
+            "ausentarse del servicio durante la jornada laboral sin autorización previa del jefe inmediato de la oficina."
+          ],
+          "explanation": "El art. 117, inciso XVI, prohíbe utilizar personal o recursos materiales de la oficina pública en servicios o actividades particulares, como imprimir folletos de interés privado con la impresora y el papel del organismo. Ausentarse sin autorización, retirar documentos u objetos sin consentimiento y negar fe a documentos públicos son otras prohibiciones que no corresponden al caso."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "da51f31e-d00e-8745-b73e-005a7c48a189",
+      "source_hash": "46e04179e329d20b94022d1bba6b1d04",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_servico_publico",
+      "family": "etica_servico_publico",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Segundo o Decreto nº 1.171/1994, a pena aplicável ao servidor público pela Comissão de Ética é a de:",
+        "options": [
+          "demissão do serviço público, proposta pela comissão em parecer e executada pelo dirigente máximo do órgão do servidor.",
+          "suspensão por até noventa dias, aplicada diretamente pela comissão após a análise da conduta do servidor investigado.",
+          "censura, fundamentada em parecer assinado por todos os integrantes da comissão, com ciência do faltoso.",
+          "advertência por escrito, registrada nos assentamentos funcionais e aplicada pelo presidente da comissão sem necessidade de parecer."
+        ],
+        "explanation": "O item XXII do Anexo limita a pena da Comissão de Ética à censura, com fundamentação em parecer assinado por todos os integrantes e ciência do faltoso. Suspensão, advertência com registro funcional e demissão são penalidades disciplinares aplicadas em processo administrativo disciplinar, e não pela comissão de ética."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "According to Decree No. 1,171/1994, the penalty that the Ethics Commission may impose on a public servant is:",
+          "options": [
+            "dismissal from public service, proposed by the commission in an opinion and carried out by the head of the public servant's agency.",
+            "suspension for up to ninety days, imposed directly by the commission after examining the conduct under investigation.",
+            "censure, supported by an opinion signed by all commission members, with the offender notified.",
+            "a written warning, recorded in the personnel records and imposed by the commission chair without requiring an opinion."
+          ],
+          "explanation": "Item XXII of the Annex limits the Ethics Commission's penalty to censure, supported by an opinion signed by all members and notified to the offender. Suspension, warnings recorded in personnel records, and dismissal are disciplinary penalties imposed through administrative disciplinary proceedings, not by the Ethics Commission."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según el Decreto n.º 1.171/1994, la sanción que puede aplicar la Comisión de Ética al servidor público es la de:",
+          "options": [
+            "destitución del servicio público, propuesta por la comisión en un dictamen y ejecutada por el máximo dirigente del organismo del servidor.",
+            "suspensión de hasta noventa días, aplicada directamente por la comisión tras analizar la conducta del servidor investigado.",
+            "censura, fundamentada en un dictamen firmado por todos los integrantes de la comisión, con notificación al infractor.",
+            "advertencia por escrito, registrada en el expediente profesional y aplicada por el presidente de la comisión sin necesidad de dictamen."
+          ],
+          "explanation": "El apartado XXII del Anexo limita la sanción de la Comisión de Ética a la censura, fundamentada en un dictamen firmado por todos sus integrantes y notificada al infractor. La suspensión, la advertencia con registro en el expediente profesional y la destitución son sanciones disciplinarias aplicadas en un procedimiento administrativo disciplinario, no por la Comisión de Ética."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "db907e18-67d9-e96f-f206-44e78f3c5890",
+      "source_hash": "3bec9fe31d22026894dd345499b40b76",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_servico_publico",
+      "family": "etica_servico_publico",
+      "correct_index": 2,
+      "source": {
+        "prompt": "De acordo com o Decreto nº 1.171/1994, a publicidade de qualquer ato administrativo é tratada como:",
+        "options": [
+          "Mera faculdade do administrador, que decide caso a caso, conforme sua conveniência, se o ato merece divulgação.",
+          "Requisito de validade dos atos normativos de caráter geral, dispensada nos atos de efeito individual.",
+          "Requisito de eficácia e moralidade, salvo segurança nacional, investigação policial ou interesse superior do Estado, em processo sigiloso.",
+          "Dever que cede quando o servidor entender que a divulgação possa gerar dúvida ou desconfiança na população."
+        ],
+        "explanation": "O Anexo ao Decreto 1.171/94 afirma que a publicidade de qualquer ato administrativo constitui requisito de eficácia e moralidade, com ressalvas para segurança nacional, investigações policiais ou interesse superior do Estado e da Administração, em processo previamente declarado sigiloso nos termos da lei. Não é faculdade do administrador, não se limita a atos normativos e não pode ser afastada por avaliação subjetiva do servidor sobre a reação popular."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under Decree No. 1,171/1994, public disclosure of any administrative act is treated as:",
+          "options": [
+            "A mere discretionary power of the administrator, who decides case by case, according to convenience, whether the act deserves disclosure.",
+            "A requirement for the validity of general regulatory acts, waived for acts with individual effect.",
+            "A requirement for effectiveness and ethical propriety, except for national security, police investigations or overriding state interests, in confidential proceedings.",
+            "A duty that yields whenever the public servant believes disclosure could generate doubt or distrust among the population."
+          ],
+          "explanation": "The Annex to Decree 1,171/94 states that public disclosure of any administrative act constitutes a requirement for effectiveness and ethical propriety, with exceptions for national security, police investigations or overriding interests of the State and Administration, in proceedings previously declared confidential under the law. It is not a discretionary power of the administrator, is not limited to regulatory acts, and cannot be set aside based on the public servant's subjective assessment of the public reaction."
+        },
+        {
+          "locale": "es",
+          "prompt": "De acuerdo con el Decreto n.º 1.171/1994, la publicidad de cualquier acto administrativo se considera:",
+          "options": [
+            "Una mera facultad del administrador, que decide caso por caso, según su conveniencia, si el acto merece divulgación.",
+            "Un requisito de validez de los actos normativos de carácter general, dispensado en los actos de efecto individual.",
+            "Un requisito de eficacia y moralidad, salvo por seguridad nacional, investigación policial o interés superior del Estado, en procedimiento reservado.",
+            "Un deber que cede cuando el servidor considera que la divulgación puede generar dudas o desconfianza entre la población."
+          ],
+          "explanation": "El Anexo del Decreto 1.171/94 afirma que la publicidad de cualquier acto administrativo constituye un requisito de eficacia y moralidad, con excepciones por seguridad nacional, investigaciones policiales o interés superior del Estado y de la Administración, en un procedimiento previamente declarado reservado conforme a la ley. No es una facultad del administrador, no se limita a actos normativos y no puede dejarse de lado por una valoración subjetiva del servidor sobre la reacción popular."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "df34d1cc-58bc-215b-f403-72c01d289cf6",
+      "source_hash": "f02e2b72af2ed586adc19d25d6331fc8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_servico_publico",
+      "family": "etica_servico_publico",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Segundo o Código de Ética do Servidor Público (Decreto nº 1.171/1994), a moralidade da Administração Pública:",
+        "options": [
+          "equivale à legalidade do ato: cumprida a lei, o ato é moral, e a finalidade pública é questão alheia à moralidade.",
+          "depende da conveniência e da oportunidade do administrador, que define o bem comum conforme o juízo de cada chefia.",
+          "restringe-se à distinção entre o bem e o mal, bastando ao servidor ter boas intenções, independentemente do resultado para a coletividade.",
+          "vai além da distinção entre o bem e o mal e exige que o fim seja sempre o bem comum, em equilíbrio com a legalidade."
+        ],
+        "explanation": "O item III do Anexo ao Decreto 1.171/94 afirma que a moralidade administrativa não se limita à distinção entre bem e mal: deve incluir a ideia de que o fim é sempre o bem comum, e o equilíbrio entre legalidade e finalidade é o que a consolida. Restringi-la ao bem e ao mal com boas intenções desconsidera o resultado coletivo; igualá-la à legalidade elimina a finalidade pública; e subordiná-la ao juízo de cada chefia troca um fim objetivo, o bem comum, por critério pessoal."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "According to the Public Servant Code of Ethics (Decree No. 1,171/1994), ethical propriety in public administration:",
+          "options": [
+            "is equivalent to the legality of the act: once the law is complied with, the act is ethical, and public purpose is unrelated to ethical propriety.",
+            "depends on the administrator's convenience and timing, with the common good defined according to the judgment of each supervisor.",
+            "is limited to distinguishing between good and evil; good intentions are sufficient, regardless of the outcome for the community.",
+            "goes beyond distinguishing between good and evil and requires that the aim always be the common good, in balance with legality."
+          ],
+          "explanation": "Item III of the Annex to Decree 1,171/94 states that administrative ethical propriety is not limited to the distinction between good and evil: it must include the idea that the aim is always the common good, and the balance between legality and purpose is what establishes it. Restricting it to good and evil with good intentions disregards the collective outcome; equating it with legality eliminates public purpose; and subordinating it to each supervisor's judgment replaces an objective aim, the common good, with a personal criterion."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según el Código de Ética del Servidor Público (Decreto n.º 1.171/1994), la moralidad de la Administración Pública:",
+          "options": [
+            "equivale a la legalidad del acto: una vez cumplida la ley, el acto es moral, y la finalidad pública es una cuestión ajena a la moralidad.",
+            "depende de la conveniencia y la oportunidad del administrador, que define el bien común según el criterio de cada jefatura.",
+            "se limita a distinguir entre el bien y el mal, y basta con que el servidor tenga buenas intenciones, independientemente del resultado para la colectividad.",
+            "va más allá de la distinción entre el bien y el mal y exige que el fin sea siempre el bien común, en equilibrio con la legalidad."
+          ],
+          "explanation": "El apartado III del Anexo del Decreto 1.171/94 afirma que la moralidad administrativa no se limita a distinguir entre el bien y el mal: debe incluir la idea de que el fin es siempre el bien común, y el equilibrio entre legalidad y finalidad es lo que la consolida. Limitarla al bien y al mal con buenas intenciones desconoce el resultado colectivo; equipararla a la legalidad elimina la finalidad pública; y subordinarla al criterio de cada jefatura sustituye un fin objetivo, el bien común, por un criterio personal."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "e971beae-4cf0-3c47-6aec-3e1dc5a4a12e",
+      "source_hash": "68af9e4f89fde95ce6f5e8e99a1b0616",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_servico_publico",
+      "family": "etica_servico_publico",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um servidor de um órgão federal usou sua posição e suas amizades para conseguir vaga prioritária de atendimento para um conhecido. Conforme o Decreto nº 1.171/1994, a conduta se enquadra entre as vedações ao servidor, especificamente a de:",
+        "options": [
+          "Ausentar-se de seu local de trabalho sem justificativa, durante o horário regular de expediente na repartição.",
+          "Prestar atenção insuficiente às ordens legais de seus superiores, causando erros repetidos no serviço.",
+          "Usar cargo, facilidades, amizades, posição e influências para obter favorecimento para si ou para outrem.",
+          "Deixar o servidor qualquer pessoa à espera de solução que compete ao setor, mantendo-a em longa fila."
+        ],
+        "explanation": "O Anexo ao Decreto 1.171/94, Seção III, item XV, alínea a, veda o uso do cargo, facilidades, amizades, tempo, posição e influências para obter favorecimento para si ou para outrem, que é exatamente o caso. Deixar pessoas esperando, ausentar-se sem justificativa e dar pouca atenção às ordens legais são condutas tratadas em outros itens do Código como faltas éticas, mas não descrevem a concessão de vantagem a conhecido pelo uso do cargo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A public servant at a federal agency used their position and friendships to secure a priority service appointment for an acquaintance. Under Decree No. 1,171/1994, this conduct falls under the prohibitions applicable to public servants, specifically that against:",
+          "options": [
+            "Being absent from the workplace without justification during regular office hours.",
+            "Paying insufficient attention to lawful orders from superiors, causing repeated errors in the service.",
+            "Using one's office, privileges, friendships, position and influence to obtain preferential treatment for oneself or others.",
+            "Leaving any person waiting for a solution that falls within the department's responsibilities, keeping them in a long queue."
+          ],
+          "explanation": "The Annex to Decree 1,171/94, Section III, item XV(a), prohibits using one's office, privileges, friendships, time, position and influence to obtain preferential treatment for oneself or others, which is exactly the case here. Leaving people waiting, being absent without justification and paying little attention to lawful orders are treated in other items of the Code as ethical violations, but do not describe granting an advantage to an acquaintance through the use of public office."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un servidor de un organismo federal utilizó su posición y sus amistades para conseguir una plaza de atención prioritaria para un conocido. Conforme al Decreto n.º 1.171/1994, la conducta se encuadra entre las prohibiciones aplicables al servidor, específicamente la de:",
+          "options": [
+            "Ausentarse de su lugar de trabajo sin justificación durante el horario habitual de atención de la oficina.",
+            "Prestar atención insuficiente a las órdenes legales de sus superiores, causando errores repetidos en el servicio.",
+            "Utilizar el cargo, las facilidades, las amistades, la posición y las influencias para obtener un trato de favor para sí o para terceros.",
+            "Dejar a cualquier persona a la espera de una solución que corresponde al sector, manteniéndola en una larga fila."
+          ],
+          "explanation": "El Anexo del Decreto 1.171/94, sección III, apartado XV, letra a, prohíbe utilizar el cargo, las facilidades, las amistades, el tiempo, la posición y las influencias para obtener un trato de favor para sí o para terceros, que es exactamente el caso. Dejar a personas esperando, ausentarse sin justificación y prestar poca atención a las órdenes legales son conductas tratadas en otros apartados del Código como faltas éticas, pero no describen la concesión de una ventaja a un conocido mediante el uso del cargo."
+        }
+      ],
+      "review_status": "pending_independent_linguistic_review",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    },
+    {
+      "question_id": "f4ebbe23-c989-7772-1064-ce383a811710",
+      "source_hash": "b06cc8fe29e8cd2eaaa37ce082af8a4e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "etica_servico_publico",
+      "family": "etica_servico_publico",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um servidor sabe que determinada informação, se revelada, desfavorecerá a imagem do órgão em que trabalha. Segundo o Decreto nº 1.171/1994, ao ser questionado pelo interessado, ele:",
+        "options": [
+          "pode apresentar versão alterada, desde que a mudança não cause prejuízo financeiro direto ao erário nem ao interessado.",
+          "deve proteger o superior hierárquico, entregando apenas as informações aprovadas por ele, ainda que incompletas ou imprecisas.",
+          "não pode omiti-la nem falseá-la, pois toda pessoa tem direito à verdade, mesmo contrária aos interesses da Administração.",
+          "pode omitir a informação, porque a preservação da imagem do órgão se sobrepõe ao direito de a pessoa conhecer a verdade."
+        ],
+        "explanation": "O item VIII do Anexo diz que toda pessoa tem direito à verdade e que o servidor não pode omiti-la ou falseá-la, ainda que contrária aos interesses do interessado ou da Administração. Preservar a imagem do órgão, alterar a versão quando não há prejuízo financeiro ou proteger o superior hierárquico não autoriza ocultar ou deturpar a informação."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A public servant knows that a piece of information, if revealed, will harm the image of the agency where they work. According to Decree No. 1,171/1994, when questioned by the interested person, the public servant:",
+          "options": [
+            "may present an altered version, provided the change causes no direct financial loss to the public treasury or the interested person.",
+            "must protect their hierarchical superior by providing only the information approved by that superior, even if incomplete or inaccurate.",
+            "must not conceal or distort it, since everyone has the right to the truth, even when it is contrary to the Administration's interests.",
+            "may conceal the information, because preserving the agency's image takes precedence over the person's right to know the truth."
+          ],
+          "explanation": "Item VIII of the Annex states that everyone has the right to the truth and that the public servant may not conceal or distort it, even when it is contrary to the interests of the interested person or the Administration. Preserving the agency's image, altering the account when there is no financial loss, or protecting a hierarchical superior does not authorize concealing or misrepresenting the information."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un servidor sabe que determinada información, si se revela, perjudicará la imagen del organismo en el que trabaja. Según el Decreto n.º 1.171/1994, al ser interrogado por la persona interesada, el servidor:",
+          "options": [
+            "puede presentar una versión alterada, siempre que el cambio no cause un perjuicio económico directo al erario ni a la persona interesada.",
+            "debe proteger al superior jerárquico, entregando únicamente la información aprobada por él, aunque sea incompleta o imprecisa.",
+            "no puede ocultarla ni falsearla, pues toda persona tiene derecho a la verdad, aunque sea contraria a los intereses de la Administración.",
+            "puede ocultar la información, porque preservar la imagen del organismo prevalece sobre el derecho de la persona a conocer la verdad."
+          ],
+          "explanation": "El apartado VIII del Anexo dice que toda persona tiene derecho a la verdad y que el servidor no puede ocultarla ni falsearla, aunque sea contraria a los intereses de la persona interesada o de la Administración. Preservar la imagen del organismo, alterar la versión cuando no hay perjuicio económico o proteger al superior jerárquico no autoriza ocultar ni tergiversar la información."
+        }
+      ],
+      "review_status": "blocked_pending_source_editorial_review",
+      "source_review_note": "Revisar ressalvas legais de sigilo na aplicação do dever de veracidade; texto preservado.",
+      "checks": {
+        "option_order_preserved": true,
+        "correct_answer_reviewed": true,
+        "source_hash_verified": true
+      }
+    }
+  ]
+}
