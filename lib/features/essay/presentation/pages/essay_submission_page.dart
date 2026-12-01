@@ -22,6 +22,7 @@ import 'package:aura/features/essay/presentation/cubit/essay_submission_state.da
 import 'package:aura/features/essay/domain/entities/essay_theme.dart';
 import 'package:aura/features/essay/presentation/pages/essay_editor_page.dart';
 import 'package:aura/features/essay/presentation/widgets/essay_attempt_status_label.dart';
+import 'package:aura/features/essay/presentation/widgets/essay_report_correction.dart';
 import 'package:aura/features/essay/presentation/widgets/essay_result_view.dart';
 import 'package:aura/shared/widgets/app_info_bottom_sheet.dart';
 import 'package:aura/shared/widgets/app_button.dart';
@@ -179,13 +180,16 @@ class _SubmissionViewState extends State<_SubmissionView> {
   }
 
   /// Correção por IA desligada: indisponibilidade planejada, não erro.
-  bool get _aiOff => failure == EssayEvaluationFailure.notConfigured;
+  bool get _aiOff =>
+      failure == EssayEvaluationFailure.notConfigured ||
+      failure == EssayEvaluationFailure.notAllowed;
 
   String _failureMessage() => switch (failure) {
     EssayEvaluationFailure.dailyLimitReached => strings.evaluationDailyLimit,
     EssayEvaluationFailure.providerUnavailable => strings.evaluationUnavailable,
     EssayEvaluationFailure.invalidOutput => strings.evaluationInvalidOutput,
     EssayEvaluationFailure.notConfigured => strings.evaluationNotConfigured,
+    EssayEvaluationFailure.notAllowed => strings.evaluationNotAllowed,
     _ => strings.evaluationUnavailable,
   };
 
@@ -341,6 +345,12 @@ class _SubmissionViewState extends State<_SubmissionView> {
             const SizedBox(height: AppSpacing.xxl),
             // The attempt is frozen; the way forward is another one, which
             // never touches this one.
+            EssayReportCorrection(
+              submissionId: submission.id,
+              repository: sl<EssayRepository>(),
+              strings: strings,
+            ),
+            const SizedBox(height: AppSpacing.md),
             _WriteAnotherButton(themeId: submission.themeId, strings: strings),
           ],
         ],

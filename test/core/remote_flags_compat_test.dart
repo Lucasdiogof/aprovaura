@@ -114,6 +114,10 @@ void main() {
         EssayEvaluationFailure.dailyLimitReached,
       );
       expect(
+        EssayEvaluationFailure.fromReason('not_allowed'),
+        EssayEvaluationFailure.notAllowed,
+      );
+      expect(
         EssayEvaluationFailure.fromReason('motivo_novo'),
         EssayEvaluationFailure.unexpected,
       );

@@ -50,6 +50,10 @@ enum EssayEvaluationFailure {
   /// No API key configured on the server yet.
   notConfigured,
 
+  /// The server's age/authorization gate refused to send this essay to an
+  /// external AI provider (essay_ai_allowed_for_user).
+  notAllowed,
+
   /// Anything else, including a marking already in flight.
   unexpected;
 
@@ -59,6 +63,7 @@ enum EssayEvaluationFailure {
     'provider_unavailable' => EssayEvaluationFailure.providerUnavailable,
     'invalid_output' => EssayEvaluationFailure.invalidOutput,
     'not_configured' => EssayEvaluationFailure.notConfigured,
+    'not_allowed' => EssayEvaluationFailure.notAllowed,
     _ => EssayEvaluationFailure.unexpected,
   };
 }

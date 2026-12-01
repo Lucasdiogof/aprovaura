@@ -229,6 +229,48 @@ class EssayRepositoryImpl implements EssayRepository {
     }
   }
 
+  @override
+  Future<Result<void>> reportCorrection(
+    String submissionId,
+    String reason, {
+    String? details,
+  }) async {
+    try {
+      await _client.rpc<void>(
+        'report_essay_correction',
+        params: {
+          'p_submission_id': submissionId,
+          'p_reason': reason,
+          'p_details': details,
+        },
+      );
+      return const Success(null);
+    } on PostgrestException catch (e) {
+      // P0041: already reported -- the person's goal is met.
+      if (e.code == 'P0041') return const Success(null);
+      return Error(ServerFailure());
+    } catch (_) {
+      return Error(UnexpectedFailure());
+    }
+  }
+
+  @override
+  Future<Result<String?>> getCorrectionReportStatus(
+    String submissionId,
+  ) async {
+    try {
+      final status = await _client.rpc<String?>(
+        'get_essay_correction_report_status',
+        params: {'p_submission_id': submissionId},
+      );
+      return Success(status);
+    } on PostgrestException {
+      return Error(ServerFailure());
+    } catch (_) {
+      return Error(UnexpectedFailure());
+    }
+  }
+
   String? _reasonOf(Object? data) =>
       data is Map && data['reason'] is String ? data['reason'] as String : null;
 

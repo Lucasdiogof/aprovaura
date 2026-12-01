@@ -234,3 +234,29 @@ Deno.test('detecta tentativa de manipulação sem acusar redação normal', () =
   assertEquals(looksLikeInjection('O trabalho de cuidado é invisível e a sociedade ignora essa realidade. A nota do IBGE mostra o problema.'), false);
   assertEquals(looksLikeInjection(buildMessages({ body: 'texto normal', theme_title: 'T', theme_prompt: 'P', supporting_texts: [] }, 'pt-BR').user), false);
 });
+
+// ---- minimização: nenhum identificador no que sai para o provedor --------------------------------------
+Deno.test('payload e cabeçalhos ao provedor não levam identificadores (user_id, e-mail, submission, IP)', async () => {
+  const ids = ['11111111-aaaa-4bbb-8ccc-222222222222', 'aluno.secreto@exemplo.com', '33333333-aaaa-4bbb-8ccc-444444444444', '203.0.113.7'];
+  // O RPC pode devolver colunas extras: o prompt só pode usar a lista branca de EssayInput.
+  const row = {
+    body: 'Redação sobre o tema.', theme_title: 'Tema', theme_prompt: 'Proposta', supporting_texts: [],
+    user_id: ids[0], email: ids[1], submission_id: ids[2], ip: ids[3],
+  };
+  const { system, user } = buildMessages(row, 'pt-BR');
+  Deno.env.set('GROQ_API_KEY', 'k'); Deno.env.set('CLOUDFLARE_AI_TOKEN', 't'); Deno.env.set('CLOUDFLARE_ACCOUNT_ID', 'acc'); Deno.env.set('GEMINI_API_KEY', 'g');
+  const seen: { url: string; body: string; headers: string[] }[] = [];
+  const fake = ((url: string, init: RequestInit) => {
+    seen.push({ url, body: String(init.body), headers: Object.keys(init.headers as Record<string, string>).map((h) => h.toLowerCase()) });
+    return Promise.resolve(new Response('{}', { status: 500 })); // só interessa o que foi enviado
+  }) as unknown as typeof fetch;
+  for (const ad of [groq, cloudflare, google]) {
+    await ad({ model: 'm', system, user, timeoutMs: 1000 }, fake).catch(() => {});
+  }
+  assertEquals(seen.length, 3);
+  for (const s of seen) {
+    for (const id of ids) assert(!s.body.includes(id) && !s.url.includes(id), `identificador ${id} vazou para ${s.url}`);
+    assert(s.headers.every((h) => ['content-type', 'authorization', 'x-goog-api-key'].includes(h)), `cabeçalho extra: ${s.headers}`);
+    assert(!/"(user|user_id|email|submission_id|metadata|safety_identifier)"\s*:/.test(s.body), 'campo identificador no corpo');
+  }
+});

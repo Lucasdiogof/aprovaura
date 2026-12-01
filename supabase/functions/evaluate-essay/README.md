@@ -43,6 +43,7 @@ Quem roda, em que ordem, modelo, timeouts, tetos gratuitos e breaker ficam na ta
 | `502 {status: "failed", reason: "provider_unavailable"}` | todos os provedores falharam; texto salvo, **cota devolvida** |
 | `503 {reason: "provider_unavailable"}` | sem provedor elegível agora (franquia/breaker); nada foi debitado |
 | `503 {reason: "not_configured"}` | suspensa ou sem chaves |
+| `403 {reason: "not_allowed"}` | gate `essay_ai_allowed_for_user` recusou (menor sem autorização do responsável); nada debitado nem enviado |
 
 O app recebe sempre o mesmo motivo para qualquer falha; o detalhe (código, modelo, latência) fica no banco.
 
@@ -51,7 +52,7 @@ O app recebe sempre o mesmo motivo para qualquer falha; o detalhe (código, mode
 O prompt leva só tema, proposta, textos motivadores e redação, sem nome, e-mail, `user_id` ou
 `submission_id`. Redação e resposta do provedor não são logadas (só o código do motivo e contagens de uso).
 O Gemini no plano gratuito exige 18+ e usa o conteúdo para melhorar produtos: por isso fica desligado.
-A política de privacidade (`docs/legal`) descreve o processamento por IA.
+Menores e provedores: ver [`docs/release/IA_REDACAO_MENORES.md`](../../../docs/release/IA_REDACAO_MENORES.md). A política de privacidade (`docs/legal`) descreve o processamento por IA.
 
 ## Testes
 
