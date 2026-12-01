@@ -57,3 +57,13 @@ Limites e rótulos do console; classificação IARC real; Data safety atual; per
 - Homologação com redações sintéticas (`tool/qa/essay_ai_e2e.py`, usuário de teste do cofre): Groq avaliou (status `evaluated`, 4,5 s); com a Groq desligada, o fallback Cloudflare avaliou (status `evaluated`, 41,5 s) e a Groq foi religada; 3ª correção avaliada; 4ª retornou 409 `daily_limit_reached` (limite de 3/dia confirmado em produção).
 - RTDN: mensagens publicadas no tópico foram entregues pela assinatura push e confirmadas (métrica `push_request_count` classe `ack`, Cloud Monitoring). A notificação de teste do Play devolve `ignored: type` por desenho.
 - Pendente: compra de teste com o app instalado pelo Play (trilha interna), restauração e cancelamento; ativação das flags comerciais.
+
+## Atualização 01/12/2026 (3) — Homologação de compra Google Play (emulador, licença de teste)
+- APK local de teste `BILLING_TEST_ENTRY=true` (mesmo applicationId, `env.json` de produção; não é o AAB da loja; fora do repositório em `aura-release/homologacao-billing-test`). `enforcement_enabled=false`, sem `launch_marker`, carência intacta; provedor `google/sandbox` habilitado só durante o teste (vale apenas para `payment_test_users`) e DESLIGADO ao final.
+- Compra mensal com cartão de teste do Play (assinatura de teste, renova a cada 5 min): app registrou `google:client`, RTDN real do Pub/Sub chegou e foi processado (`google:rtdn`, 12:28:05); entitlement `google` ativo criado; tela "Premium ativado".
+- Renovação: RTDN `subscription_state_active` às 12:33:06, `ends_at` avançou 12:32:59 → 12:37:59.
+- Cancelamento (API do Play): RTDN `subscription_state_canceled` às 12:33:51; assinatura `canceled`, `auto_renew=false`, acesso até o fim do período; "Minha assinatura" mostra "Cancelada — vale até o fim do período".
+- Restauração: "Restaurar compras" reconciliou sem duplicar entitlement.
+- RTDN ponta a ponta (Play → Pub/Sub → Supabase) comprovado.
+- Limitação: a conta usada é administrador e tem cortesia, logo a liberação do Premium para aluno comum não foi isolada nesta conta (a origem `google` do entitlement foi comprovada).
+- Backlog visual (a pedido do dono, sem novo build antes de ~2 dias): confirmação "Premium ativado!" como bottom sheet.
