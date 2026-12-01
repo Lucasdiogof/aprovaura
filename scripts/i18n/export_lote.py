@@ -13,13 +13,12 @@ import glob
 usados = {r["id"] for f in glob.glob("docs/content/i18n_lotes/*.src.json") for r in json.load(open(f,encoding="utf-8"))}
 import csv
 usados |= {r["id"] for r in csv.DictReader(open("docs/content/i18n_lotes/nao_traduzir.csv",encoding="utf-8"))}
-# ids ja traduzidos pelo ChatGPT (importados a parte pelo coordenador)
-for _f in ("aprovadas","rejeitadas"):
+# ids tratados pelo fluxo ChatGPT (importados/pendentes a parte): qualquer uuid nesses arquivos
+_uuid = re.compile(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}")
+for _f in ("aprovadas","rejeitadas","pendencias_chatgpt"):
     _p = f"tool/content/translations/chatgpt_import/{_f}.json"
     if os.path.exists(_p):
-        _d = json.load(open(_p,encoding="utf-8"))
-        _d = _d if isinstance(_d,list) else next(v for v in _d.values() if isinstance(v,list))
-        usados |= {x["id"] for x in _d}
+        usados |= set(_uuid.findall(open(_p,encoding="utf-8").read()))
 rows = [r for r in run(sql.replace(f"limit {n}", "")) if r["id"] not in usados][:n]
 for r in rows:
     r["pt_hash"] = hashlib.sha256(json.dumps([r["prompt"],r["options"],r["explanation"]],ensure_ascii=False).encode()).hexdigest()[:16]
