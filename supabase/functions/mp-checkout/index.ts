@@ -46,7 +46,9 @@ Deno.serve(async (req) => {
     }
     const env = ENV();
     // Falha fechada ANTES de criar qualquer cobrança: sem conta recebedora/segredo do webhook o pagamento nunca seria creditado.
-    if (!Deno.env.get(env === 'sandbox' ? 'MP_SANDBOX_COLLECTOR_ID' : 'MP_COLLECTOR_ID') || !Deno.env.get('MP_WEBHOOK_SECRET')) return json({ error: 'provider_disabled' }, 403);
+    const sbx = env === 'sandbox';
+    if (!Deno.env.get(sbx ? 'MP_SANDBOX_COLLECTOR_ID' : 'MP_COLLECTOR_ID') || !Deno.env.get('MP_WEBHOOK_SECRET') && !Deno.env.get('MP_SANDBOX_WEBHOOK_SECRET')
+      || sbx && !Deno.env.get('MP_SANDBOX_ACCESS_TOKEN')) return json({ error: 'provider_disabled' }, 403);
     const { data: cfg } = await db.from('payment_providers_config').select('enabled').eq('provider', 'mercadopago').eq('environment', env).single();
     if (!cfg?.enabled) return json({ error: 'provider_disabled' }, 403);
     // Gate de e-mail confirmado + token opaco (sem e-mail/nome no external_reference).
@@ -75,7 +77,7 @@ Deno.serve(async (req) => {
       const p = await mp('/v1/payments', { method: 'POST', headers: { 'X-Idempotency-Key': pendingId }, body: JSON.stringify({
         transaction_amount: amount, description: `Aprovaura Premium (${b.plan})`, payment_method_id: 'pix',
         payer: { email: me.user.email }, external_reference: token, notification_url: Deno.env.get('MP_NOTIFICATION_URL'),
-        date_of_expiration: exp.toISOString().replace('Z', '+00:00') }) });
+        date_of_expiration: exp.toISOString().replace('Z', '+00:00') }) }, env);
       const t = p.point_of_interaction?.transaction_data;
       const { data: c } = await db.from('mp_pending_charges').insert({ id: pendingId, user_id: me.user.id, plan: b.plan,
         method: 'pix', mp_ref: String(p.id), amount_cents: row.price_cents, qr_code: t?.qr_code, qr_base64: t?.qr_code_base64,
@@ -85,7 +87,7 @@ Deno.serve(async (req) => {
     const pre = await mp('/preapproval', { method: 'POST', body: JSON.stringify({
       reason: `Aprovaura Premium (${b.plan})`, external_reference: token, payer_email: me.user.email, back_url: origin,
       status: 'pending', auto_recurring: { frequency: b.plan === 'annual' ? 12 : 1, frequency_type: 'months',
-        transaction_amount: amount, currency_id: 'BRL' } }) });
+        transaction_amount: amount, currency_id: 'BRL' } }) }, env);
     const { data: c } = await db.from('mp_pending_charges').insert({ id: pendingId, user_id: me.user.id, plan: b.plan,
       method: 'card', mp_ref: String(pre.id), amount_cents: row.price_cents, checkout_url: pre.init_point,
       expires_at: new Date(Date.now() + 24 * 3_600_000).toISOString() }).select().single();

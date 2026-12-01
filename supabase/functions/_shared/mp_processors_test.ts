@@ -193,3 +193,29 @@ Deno.test('vendedor de teste do MP opera com live_mode=true: ambiente sandbox pe
   const api = stubApi({ '/v1/payments/140': pix({ id: 140, live_mode: true, collector_id: 555 }) }); const { db, rpcs } = fakeDb();
   try { await processPayment(db, 140); eq(rpcs[0].p_env, 'sandbox', 'ambiente'); } finally { api.restore(); }
 }));
+
+Deno.test('collector_id ausente: usa collector.id (formato real da API)', async () => {
+  Deno.env.set('MP_COLLECTOR_ID', '207507198'); Deno.env.set('MP_ACCESS_TOKEN', 't');
+  const ok = pix({ id: 150, live_mode: true }); delete (ok as any).collector_id; (ok as any).collector = { id: 207507198 };
+  const bad = pix({ id: 151, live_mode: true }); delete (bad as any).collector_id; (bad as any).collector = { id: 999 };
+  const api = stubApi({ '/v1/payments/150': ok, '/v1/payments/151': bad }); const { db } = fakeDb();
+  try {
+    let e = ''; try { await processPayment(db, 150); } catch (x) { e = (x as Error).message; } assert(e !== 'collector_mismatch', 'collector.id valido deve passar');
+    e = ''; try { await processPayment(db, 151); } catch (x) { e = (x as Error).message; } eq(e, 'collector_mismatch', 'collector.id errado');
+  } finally { api.restore(); }
+});
+
+Deno.test('pagamento de conta de teste: token de produção recebe 404, relê com MP_SANDBOX_ACCESS_TOKEN e classifica sandbox (cartão avulso: ignorado)', async () => {
+  Deno.env.set('MP_ACCESS_TOKEN', 'prod'); Deno.env.set('MP_SANDBOX_ACCESS_TOKEN', 'sbx'); Deno.env.set('MP_COLLECTOR_ID', '207507198'); Deno.env.set('MP_SANDBOX_COLLECTOR_ID', '3869775433');
+  const orig = globalThis.fetch, auths: string[] = [];
+  globalThis.fetch = ((_u: string, init?: RequestInit) => {
+    const a = String((init?.headers as Record<string, string>).Authorization); auths.push(a);
+    return Promise.resolve(a.endsWith('sbx')
+      ? new Response(JSON.stringify(pix({ collector_id: 3869775433, payment_method_id: 'master' })), { status: 200 }) : new Response('{}', { status: 404 }));
+  }) as typeof fetch;
+  try {
+    const { db } = fakeDb();
+    eq(await processPayment(db, 111), 'ignored', 'cartão avulso não concede');
+    eq(auths, ['Bearer prod', 'Bearer sbx'], 'ordem dos tokens');
+  } finally { globalThis.fetch = orig; for (const k of ['MP_ACCESS_TOKEN', 'MP_SANDBOX_ACCESS_TOKEN', 'MP_COLLECTOR_ID', 'MP_SANDBOX_COLLECTOR_ID']) Deno.env.delete(k); }
+});

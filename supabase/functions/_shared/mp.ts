@@ -5,12 +5,22 @@ import { SupabaseClient } from 'https://esm.sh/@supabase/supabase-js@2.47.10';
 import { catalogRows, Ev, ingest, timingEqual } from './common.ts';
 
 const BASE = 'https://api.mercadopago.com';
-export const mp = async (path: string, init: RequestInit = {}) => {
-  const tok = Deno.env.get('MP_ACCESS_TOKEN');
-  if (!tok) throw new Error('mp_not_configured');
+const call = async (tok: string, path: string, init: RequestInit) => {
   const r = await fetch(BASE + path, { ...init, headers: { Authorization: 'Bearer ' + tok, 'content-type': 'application/json', ...(init.headers ?? {}) } });
   if (!r.ok) throw new Error('mp_api_' + r.status);
   return await r.json();
+};
+/** `env` 'sandbox' usa o token da aplicação de teste (criação de checkout de teste). Sem `env`: token de produção e,
+ *  se o recurso não for dessa conta (401/403/404) e houver token sandbox, relê/atualiza com ele (webhook serve os 2 ambientes).
+ *  POST nunca cai no fallback: criar recurso na conta errada seria pior que falhar. */
+export const mp = async (path: string, init: RequestInit = {}, env?: 'sandbox' | 'production') => {
+  const prod = Deno.env.get('MP_ACCESS_TOKEN'), sbx = Deno.env.get('MP_SANDBOX_ACCESS_TOKEN');
+  if (env === 'sandbox') { if (!sbx) throw new Error('mp_not_configured'); return await call(sbx, path, init); }
+  if (!prod) throw new Error('mp_not_configured');
+  try { return await call(prod, path, init); } catch (e) {
+    if (!sbx || (init.method ?? 'GET') === 'POST' || !/^mp_api_(401|403|404)$/.test((e as Error).message)) throw e;
+    return await call(sbx, path, init);
+  }
 };
 
 /** Manifesto oficial: partes AUSENTES (ex.: sem x-request-id) são removidas, não enviadas vazias. */
@@ -19,21 +29,25 @@ export const manifest = (id: string, rid: string, ts: string) =>
 
 /** HMAC oficial: manifest "id:<data.id>;request-id:<x-request-id>;ts:<ts>;" com o segredo do webhook. */
 export async function verifySignature(req: Request, dataId: string) {
-  const secret = Deno.env.get('MP_WEBHOOK_SECRET');
   const sig = req.headers.get('x-signature') ?? '', rid = req.headers.get('x-request-id') ?? '';
-  if (!secret || !sig) return false;
+  // Aplicação de teste tem segredo próprio; qualquer um dos dois autentica (o corpo nunca é confiado: o recurso é relido na API).
+  const secrets = [Deno.env.get('MP_WEBHOOK_SECRET'), Deno.env.get('MP_SANDBOX_WEBHOOK_SECRET')].filter((x): x is string => !!x);
+  if (!secrets.length || !sig) return false;
   const parts = Object.fromEntries(sig.split(',').map((p) => p.trim().split('=') as [string, string]));
   if (!parts.ts || !parts.v1) return false;
-  const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
-  const mac = new Uint8Array(await crypto.subtle.sign('HMAC', key,
-    new TextEncoder().encode(manifest(dataId, rid, parts.ts))));
-  return timingEqual([...mac].map((b) => b.toString(16).padStart(2, '0')).join(''), parts.v1);
+  const msg = new TextEncoder().encode(manifest(dataId, rid, parts.ts));
+  for (const secret of secrets) {
+    const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+    const mac = new Uint8Array(await crypto.subtle.sign('HMAC', key, msg));
+    if (timingEqual([...mac].map((b) => b.toString(16).padStart(2, '0')).join(''), parts.v1)) return true;
+  }
+  return false;
 }
 
 // Falha fechada e ambientes separados, decididos pela CONTA RECEBEDORA (nunca só por live_mode: a conta vendedora de teste
 // do Mercado Pago opera com live_mode=true). MP_COLLECTOR_ID + live_mode → produção; MP_SANDBOX_COLLECTOR_ID → sandbox.
 function envOf(p: any): 'production' | 'sandbox' {
-  const id = String(p.collector_id);
+  const id = String(p.collector_id ?? p.collector?.id); // API atual: collector_id some em alguns formatos; usa collector.id
   const prod = Deno.env.get('MP_COLLECTOR_ID'), sbx = Deno.env.get('MP_SANDBOX_COLLECTOR_ID');
   if (prod && id === prod && p.live_mode) return 'production';
   if (sbx && id === sbx) return 'sandbox';

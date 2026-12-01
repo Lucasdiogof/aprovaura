@@ -49,3 +49,13 @@ Deno.test('sem x-request-id o manifesto omite a parte (regra oficial) e valida',
   const r = new Request('https://x.test/hook', { method: 'POST', headers: { 'x-signature': `ts=1700000000,v1=${v1}` } });
   assert(await verifySignature(r, 'abc'), 'sem request-id');
 });
+
+Deno.test('segredo da aplicação de teste (MP_SANDBOX_WEBHOOK_SECRET) também autentica; sem nenhum falha fechada', async () => {
+  Deno.env.delete('MP_WEBHOOK_SECRET'); Deno.env.set('MP_SANDBOX_WEBHOOK_SECRET', 'segredo-sandbox');
+  const v1 = await sign('abc', 'rid-1', '1700000000', 'segredo-sandbox');
+  assert(await verifySignature(req(`ts=1700000000,v1=${v1}`), 'abc'), 'sandbox');
+  Deno.env.set('MP_WEBHOOK_SECRET', SECRET);
+  assert(!(await verifySignature(req(`ts=1700000000,v1=${await sign('abc', 'rid-1', '1700000000', 'x')}`), 'abc')), 'terceiro segredo');
+  Deno.env.delete('MP_SANDBOX_WEBHOOK_SECRET'); Deno.env.delete('MP_WEBHOOK_SECRET');
+  assert(!(await verifySignature(req(`ts=1700000000,v1=${v1}`), 'abc')), 'nenhum');
+});
