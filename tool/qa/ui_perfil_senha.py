@@ -83,7 +83,11 @@ class S:
     def login(self, email, password, path="/partners", wait=9000):
         self.goto("/login?next=" + path, 7000)
         self.type_into(self.p.locator("input").nth(0), email)
-        self.type_into(self.p.locator("input").nth(1), password)
+        self.p.wait_for_timeout(800)  # o aviso de e-mail muda o layout; Tab evita clicar em coordenada velha
+        self.p.keyboard.press("Tab")
+        self.p.wait_for_timeout(300)
+        self.p.keyboard.type(password, delay=15)
+        self.p.wait_for_timeout(300)
         self.p.keyboard.press("Enter")
         self.p.wait_for_timeout(wait)
         self.sem()
@@ -118,7 +122,7 @@ def run():
                 rec("professor: perfil mostra status da parceria", s.has("Status da parceria", "Ativa"))
             s.shot(f"perfil-{label}-03-meu-perfil-1280-pt-light")
             # editar nome
-            novo = c["name"].split(" (")[0] + " Editado (TESTE)"
+            novo = c["name"].split(" (")[0] + " Editado " + secrets.token_hex(2) + " (TESTE)"  # sempre difere do nome salvo
             s.fill("Nome completo", novo)
             s.click("Salvar alterações")
             s.p.wait_for_timeout(2000)
