@@ -1,5 +1,7 @@
 # Checklist — Google Play Console (AprovaAura 1.3.0+12)
 
+> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA 3/dia, parceiros, login social, e-mail confirmado), com público ADULTO (18+) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado", "IA desligada" e "público não restrito a 18+" estão **abandonadas**; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
+
 > Data-base: 30/11/2026. Rascunho de preenchimento; **nada foi enviado ao console**. Marcadores: **[DONO]** ação só do dono; **[VERIFICAR]** não confirmado; **`[ENDEREÇO DO CONTROLADOR — PENDENTE]`**. Nenhuma senha neste arquivo: credenciais de teste vão no campo seguro do console. Textos: TEXTOS_DAS_LOJAS.md. Dados: INFORMACOES_PRIVACIDADE.md. Revisor: INSTRUCOES_REVISORES.md. Rótulos de console mudam; confirmar ao preencher.
 > Fatos (RELEASE_CANDIDATO, 30/11): applicationId `com.lucasdiogof.aprovaura`; `versionName 1.3.0`, `versionCode 12` (pubspec `1.3.0+12`; produção atual = 11/1.2.0); minSdk 24; target/compile 36; Play Billing Library 9.1.0 (via `in_app_purchase_android 0.5.5`) [VERIFICAR no AAB]. Permissões finais: INTERNET, `com.android.vending.BILLING`, ACCESS_NETWORK_STATE, USE_BIOMETRIC/USE_FINGERPRINT (vêm do `flutter_secure_storage`; o app não usa biometria). **Usar o AAB que envia `x-aura-client`** (a cópia das 18:39 não envia; ver RELEASE_CANDIDATO §2).
 

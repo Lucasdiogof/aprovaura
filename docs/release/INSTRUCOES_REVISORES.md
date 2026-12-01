@@ -1,5 +1,7 @@
 # Instruções para revisores — AprovaAura (Google Play e App Store)
 
+> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA 3/dia, parceiros, login social, e-mail confirmado), com público ADULTO (18+) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado", "IA desligada" e "público não restrito a 18+" estão **abandonadas**; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
+
 > Data-base: 30/11/2026 (consolidação para a versão **1.3.0 (12)**, `com.lucasdiogof.aprovaura`). Texto para colar nos campos "App access" (Google) e "Notes" (Apple), mais anotações internas do dono. **Nenhuma senha aparece aqui**: e-mail e senha da conta demo vão **somente** nos campos seguros dos consoles. Onde o texto precisa da senha, use o marcador `[SENHA FORNECIDA PELO DONO NO CONSOLE]` (nunca inventar nem copiar a senha para este repositório). Marcadores: **[DONO]**, **[VERIFICAR]**, `[ENDEREÇO DO CONTROLADOR — PENDENTE]`.
 > Seções 1 a 3 e 6 são para colar. A seção 4 registra a estratégia comercial decidida; a seção 5 vale só para a versão que ativar a cobrança.
 

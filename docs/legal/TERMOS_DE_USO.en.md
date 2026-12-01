@@ -8,11 +8,11 @@ Version 2026-12-01.
 
 AprovaAura (the "Service") is offered by Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, located at **[ENDEREÇO DO CONTROLADOR — PENDENTE]** ("we"). Support: marketing@lucksrei.com and https://lucksrei.com/projects/aura/support/.
 
-By creating an account or using the Service, you state that you have read these Terms and the Privacy Policy (https://lucksrei.com/projects/aura/privacy/). The Service is aimed at students (ENEM and university-entrance exams) and is **not restricted to users over 18**. Minors should use it with the knowledge and guidance of a parent or legal guardian; paid subscriptions by minors require the guardian's agreement.
+By creating an account or using the Service, you state that you have read these Terms and the Privacy Policy (https://lucksrei.com/projects/aura/privacy/). The Service is **intended for people aged 18 or over**. By creating an account you state that you are at least 18.
 
 ## 2. Educational purpose
 
-AprovaAura is a study tool (questions, mock exams, progress tracking and essay writing, with AI feedback when available) for ENEM, university entrance exams and public-service exams. **We do not promise approval, any score or any ranking** in any exam. Results depend on your effort and on factors beyond our control.
+AprovaAura is a study tool (questions, mock exams, progress tracking and essay writing, with AI feedback) for ENEM, university entrance exams and public-service exams. **We do not promise approval, any score or any ranking** in any exam. Results depend on your effort and on factors beyond our control.
 
 ## 3. Account and e-mail confirmation
 
@@ -29,14 +29,14 @@ AprovaAura is a study tool (questions, mock exams, progress tracking and essay w
 
 ## 5. Plans and prices
 
-**Current status: paid plans are not yet active for billing.** Sections 4 to 9 apply once billing is activated, with prior notice in the app. Planned prices:
+AprovaAura Premium is offered in the plans below; full access, including AI essay feedback, requires an active subscription or the trial in section 4. Reference prices (Brazil):
 
 | Plan | Price |
 |---|---|
-| Monthly | BRL 19.90 per month |
-| Annual | BRL 190.00 per year (about 20% savings compared with 12 monthly payments); on the App Store, BRL 189.90 (store price point) |
+| Monthly | R$ 19.90 per month |
+| Annual | R$ 190.00 per year (about 20% less than 12 monthly payments); on the App Store, R$ 189.90 (store price point) |
 
-Prices may change for future periods with prior notice (section 18); a change does not affect a period already paid.
+The app shows the store or payment-method price before you subscribe. Prices may change for future periods, with prior notice (section 18); a change does not affect a period already paid.
 
 ## 6. Payment methods by platform
 
@@ -73,10 +73,12 @@ We may grant courtesy access periods (for example through referrals or promotion
 
 ## 12. Artificial intelligence and essay feedback
 
-- When switched on, essay feedback uses **artificial intelligence** (external free-tier providers, chosen automatically). The score and comments are **study support and a practice estimate, not an official score**, nor an opinion of an exam board or teacher, and may contain errors or inaccuracies.
-- For feedback, we send the provider only the topic, supporting texts, essay text and criteria, **without your identifiers** (name, e-mail, account ID). Details and data-use conditions are in the Privacy Policy.
-- Do not include personal data about yourself or others, or sensitive or confidential information, in your essay.
-- AI feedback is **temporarily suspended**: no essay is sent to AI providers. It serves **only** essay correction (no chatbot), limited to **3 corrections per day**. It will be reactivated only with a solution compatible with the provider's terms and with a teenage audience, after notice in these Terms and the Privacy Policy.
+- Essay feedback uses **artificial intelligence** (external providers, chosen automatically), is available to people with Premium access or an active trial and is used **only** to correct essays (there is no chatbot), limited to **3 corrections per day**.
+- The score and comments are **study support and a practice estimate, not an official score** nor an exam-board or teacher opinion, and may contain errors or inaccuracies.
+- For feedback we send the provider only the topic, supporting texts, essay text and criteria, **without your identifiers** (name, e-mail, account ID). Details and data-use conditions are in the Privacy Policy.
+- Do not put personal data about yourself or others, sensitive or confidential information, or illegal or offensive content in your essay.
+- To report an inappropriate AI response, write to marketing@lucksrei.com.
+- If feedback is unavailable (daily limit, failure or provider quota), your text stays saved and you can try later; the quota is only used by completed corrections.
 
 ## 13. Teacher referral and sharing of performance
 

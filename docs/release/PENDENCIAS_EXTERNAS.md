@@ -1,5 +1,7 @@
 # Pendências externas — inventário definitivo (AprovaAura)
 
+> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA 3/dia, parceiros, login social, e-mail confirmado), com público ADULTO (18+) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado", "IA desligada" e "público não restrito a 18+" estão **abandonadas**; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
+
 > Data-base: 24/11/2026. Fontes: `docs/release/FATOS_ETAPA09.md`, `docs/PREMIUM_PARTNERS.md` (§12–§19), `supabase/functions/`, `.github/workflows/deploy.yml`, `wrangler.toml`, `supabase/migrations/`.
 > Marcadores: **[PENDENTE-DONO]** = decisão/dado só do dono; **[INCERTO]** = não confirmado em fonte oficial ou no console; **NÃO CONFIRMADO** = sem acesso ao painel.
 > Este documento NÃO contém valores de credenciais. **Antes de pedir qualquer chave ao dono, rodar `vault.ps1 find` (cofre global) por serviço + projeto `aura`/`aprovaura` + ambiente.** Credenciais já no cofre não são re-solicitadas; as marcadas `unassigned` exigem confirmação de titularidade, não nova entrega.

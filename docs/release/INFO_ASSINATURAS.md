@@ -1,5 +1,7 @@
 # Informações de assinatura — resumo canônico (PT-BR / EN / ES)
 
+> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA 3/dia, parceiros, login social, e-mail confirmado), com público ADULTO (18+) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado", "IA desligada" e "público não restrito a 18+" estão **abandonadas**; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
+
 > Data-base: 24/11/2026. Fonte: `FATOS_ETAPA09.md`. Os três idiomas usam os MESMOS números. O preço exibido no app é o da loja/servidor; os valores abaixo são de referência (BRL, Brasil). Dados do responsável: Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, suporte marketing@lucksrei.com, endereço `[ENDEREÇO DO CONTROLADOR — PENDENTE]`. Revisão jurídica pendente.
 > **Estado na versão 1.3.0+12 (30/11/2026):** o app vai às lojas **gratuito**, com o modelo comercial desligado (`enforcement_enabled=false`, provedores de produção desligados). Nada abaixo aparece para o usuário nesta versão. Google: os produtos podem ser criados e ligados depois, sem nova versão. **Apple: a primeira assinatura auto-renovável precisa ir junto com uma versão do app; a 1.3.0 vai sem assinaturas, então vender no iOS exige uma versão seguinte (ex.: 1.3.1) com o grupo e os produtos anexados.** Este texto vale a partir dessa ativação.
 

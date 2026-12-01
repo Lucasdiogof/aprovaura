@@ -1,5 +1,7 @@
 # Flags remotas e compatibilidade (versão 1.3.0+12)
 
+> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA 3/dia, parceiros, login social, e-mail confirmado), com público ADULTO (18+) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado", "IA desligada" e "público não restrito a 18+" estão **abandonadas**; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
+
 > Data-base: 30/11/2026 (revisado na consolidação de publicação). Objetivo: a versão 1.3.0 vai às lojas **gratuita** (modelo comercial desligado) e permite ativar o modelo depois **sem nova versão no Google Play e na Web**; no **iOS a ativação exige enviar uma versão seguinte** (ex.: 1.3.1, mesmo código, novo build) com o grupo de assinaturas e os produtos anexados, porque a Apple exige que a primeira assinatura auto-renovável seja enviada junto com uma versão do app. A correção de redação por IA pode ser ligada depois sem nova versão. Apps antigos seguem funcionando (`legacy_client_policy`, seção 4). Complementa `PLANO_ATIVACAO_COMERCIAL.md` (ordem das ações) e `PENDENCIAS_EXTERNAS.md`. Nenhum segredo aqui.
 
 ## 1. Estado atual de produção (lido em 30/11, somente leitura)

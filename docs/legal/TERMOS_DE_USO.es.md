@@ -8,11 +8,11 @@ Versión 2026-12-01.
 
 AprovaAura (el "Servicio") es ofrecido por Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, con domicilio en **[ENDEREÇO DO CONTROLADOR — PENDENTE]** ("nosotros"). Atención: marketing@lucksrei.com y https://lucksrei.com/projects/aura/support/.
 
-Al crear una cuenta o usar el Servicio, declaras haber leído estos Términos y la Política de Privacidad (https://lucksrei.com/projects/aura/privacy/). El Servicio está dirigido a estudiantes (ENEM y vestibulares) y **no está restringido a mayores de 18 años**. Los menores deben usarlo con el conocimiento y la orientación de su madre, padre o responsable legal; las suscripciones de pago de menores requieren la conformidad del responsable.
+Al crear una cuenta o usar el Servicio, declaras haber leído estos Términos y la Política de Privacidad (https://lucksrei.com/projects/aura/privacy/). El Servicio está **destinado a personas de 18 años o más**. Al crear una cuenta declaras tener al menos 18 años.
 
 ## 2. Finalidad educativa
 
-AprovaAura es una herramienta de estudio (preguntas, simulacros, seguimiento del progreso y redacción, con corrección por IA cuando esté disponible) para ENEM, exámenes de ingreso universitario y concursos. **No prometemos aprobación, puntuación ni clasificación** en ningún examen. Los resultados dependen de tu esfuerzo y de factores fuera de nuestro control.
+AprovaAura es una herramienta de estudio (preguntas, simulacros, seguimiento del progreso y redacción, con corrección por IA) para ENEM, exámenes de ingreso universitario y concursos. **No prometemos aprobación, puntuación ni clasificación** en ningún examen. Los resultados dependen de tu esfuerzo y de factores fuera de nuestro control.
 
 ## 3. Cuenta y confirmación de correo
 
@@ -29,14 +29,14 @@ AprovaAura es una herramienta de estudio (preguntas, simulacros, seguimiento del
 
 ## 5. Planes y precios
 
-**Situación actual: el cobro de planes de pago aún no está activo.** Los apartados 4 a 9 rigen cuando se active, con aviso previo en la app. Precios previstos:
+AprovaAura Premium se ofrece en los planes siguientes; el acceso completo, incluida la corrección de redacciones por IA, depende de una suscripción activa o de la prueba del punto 4. Precios de referencia (Brasil):
 
 | Plan | Precio |
 |---|---|
 | Mensual | R$ 19,90 al mes |
-| Anual | R$ 190,00 al año (ahorro aproximado del 20 % frente a 12 mensualidades); en la App Store, R$ 189,90 (punto de precio de la tienda) |
+| Anual | R$ 190,00 al año (ahorro aproximado de 20% frente a 12 mensualidades); en la App Store, R$ 189,90 (punto de precio de la tienda) |
 
-Los precios pueden cambiar para períodos futuros, con aviso previo (apartado 18); el cambio no afecta al período ya pagado.
+La app muestra el precio de la tienda o del medio de pago antes de que contrates. Los precios pueden cambiar para períodos futuros, con aviso previo (punto 18); el cambio no afecta el período ya pagado.
 
 ## 6. Medios de pago por plataforma
 
@@ -73,10 +73,12 @@ Podemos conceder períodos de acceso de cortesía (por ejemplo, por recomendaci�
 
 ## 12. Inteligencia artificial y corrección de redacciones
 
-- Al activarse, la corrección de redacciones usa **inteligencia artificial** (proveedores externos en plan gratuito, elegidos automáticamente). La nota y los comentarios son **apoyo al estudio y una estimación de práctica, no una nota oficial** ni un dictamen de tribunal o profesor, y pueden contener errores o imprecisiones.
-- Para la corrección, enviamos al proveedor solo el tema, los textos de apoyo, el texto de la redacción y los criterios, **sin tus identificadores** (nombre, correo, ID de cuenta). Los detalles y condiciones de uso de datos están en la Política de Privacidad.
-- No incluyas en la redacción datos personales tuyos o de terceros, ni información sensible o confidencial.
-- La corrección por IA está **temporalmente suspendida**: ninguna redacción se envía a proveedores de IA. Sirve **solo** para corregir redacciones (sin chatbot), con límite de **3 correcciones por día**. Se reactivará solo con una solución compatible con los términos del proveedor y con el público adolescente, previo aviso en estos Términos y en la Política de Privacidad.
+- La corrección de redacciones usa **inteligencia artificial** (proveedores externos, elegidos automáticamente), está disponible para quienes tienen acceso Premium o prueba activa y sirve **solo** para corregir redacciones (no hay chatbot), con límite de **3 correcciones por día**.
+- La nota y los comentarios son **apoyo al estudio y una estimación de práctica, no una nota oficial** ni un dictamen de una entidad evaluadora o de un profesor, y pueden contener errores o imprecisiones.
+- Para la corrección enviamos al proveedor solo el tema, los textos de apoyo, el texto de la redacción y los criterios, **sin tus identificadores** (nombre, correo, ID de cuenta). Los detalles y condiciones de uso de datos están en la Política de Privacidad.
+- No incluyas en la redacción datos personales tuyos o de terceros, información sensible o confidencial, ni contenido ilegal u ofensivo.
+- Para reportar una respuesta inadecuada de la IA, escribe a marketing@lucksrei.com.
+- Si la corrección no está disponible (límite diario, falla o cuota de los proveedores), tu texto sigue guardado y puedes intentarlo después; la cuota solo se consume en correcciones completadas.
 
 ## 13. Indicación de profesor y compartición de desempeño
 

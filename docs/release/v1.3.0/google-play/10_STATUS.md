@@ -1,0 +1,44 @@
+# 10 — Status (Google Play, 1.3.0 comercial)
+
+> Atualizado em 01/12/2026. Estado técnico: ver `00_ESTADO_TECNICO.md` (outro agente). Decisões do dono incorporadas: 1.3.0 comercial, público adulto, foco Google Play. Nada foi enviado ao Play Console.
+
+## 1. Já executado (nesta entrega, só docs/ e tool/legal)
+- 01 ficha (pt-BR, en-US, es-419) e 02 notas, com contagem e validação de limites por script (título ≤30, curta ≤80, completa ≤4000, notas ≤500).
+- 03 assinaturas com ids reais do código e estado real do console lido pela API (produto `aprovaura_premium` existente).
+- 04 Data safety, 05 declarações, 06 acesso, 07 mudanças legais, 08 comparativo, 09 roteiro.
+- `docs/legal/*` PT/EN/ES atualizados (Termos §1, §2, §5, §12; Política §2, §4, §5, §10; README) e páginas do site regeneradas (`tool/legal/build_site_pages.py`; sobram só os marcadores do endereço). Nada publicado.
+- Documentos antigos de `docs/release/*` marcados como substituídos (estratégia "gratuita" abandonada) com apontamento para esta pasta; histórico preservado.
+- Leitura da Google Play Developer API (somente leitura): produção versionCode 11/1.2.0; ficha só pt-BR; assinatura com 2 base plans ativos (R$ 19,90 e R$ 190,00, BR), sem ofertas.
+
+## 2. Homologado
+- Nada novo homologado por este agente. Anteriores (docs): homologação técnica de IA com dados sintéticos (26/11), pagamentos só com testes automatizados de Edge Functions, login Google/Apple implementado e NÃO homologado com contas reais (`docs/AUTH_SOCIAL_HOMOLOGACAO.md`). Compra real/sandbox no Play: **não feita**.
+
+## 3. Depende do dono
+- Endereço do controlador (bloqueia publicar Termos/Política e o `--check`).
+- Senha da conta de revisão (só no console) e criação/cortesia da conta.
+- Perfil de pagamentos/comerciante (declarar até 01/02/2027), dados fiscais.
+- Service account financeira, Pub/Sub, RTDN, license testers.
+- Feature graphic, ícone e capturas na nova identidade.
+- Aprovar textos (01/02), decisões de 18+ no cadastro, retenções (contador), revisão por advogado/RIPD.
+- Autorizar a ativação coordenada dos flags (09 Fase H).
+
+## 4. Configurar no Play Console
+Seguir 09 (Fases B a F, H). Itens: ficha en-US/es-419, público 18+, Data safety, IARC, acesso, declarações, benefícios da assinatura, RTDN, testes de licença, release interno → produção.
+
+## 5. O que impede de fato a publicação
+1. Política/Termos novos não publicados e endereço pendente (a política do site contradiz o app).
+2. Perfil de pagamentos/merchant e `payment_catalog.verified` (sem isso não vende).
+3. Edge Functions de pagamento e Pub/Sub/RTDN ainda não publicados/criados (PENDENCIAS_EXTERNAS §4), e secrets do Google.
+4. Compra de teste ainda não validada ponta a ponta.
+5. Política Play de IA: possível exigência de reporte de conteúdo gerado dentro do app [CONFIRMAR].
+6. Capturas e feature graphic inexistentes.
+7. Conta de revisão e acesso (06).
+Não impedem, mas devem ser decididos: texto 18+ no cadastro; provedores de IA efetivos e termos do plano gratuito; regiões da assinatura além do Brasil.
+
+## 6. [CONFIRMAR] (lista consolidada)
+Limites e rótulos do console; classificação IARC real; Data safety atual; permissões BILLING já na 1.2.0 (comparar AABs); enquadramento dos provedores de IA como não-compartilhamento; existência de botão de reporte de IA; pausa de assinatura desligada; regiões; preço citado na ficha; renomear §10 da Política; preço App Store nos Termos; texto de aceite 18+.
+
+## 7. Artefatos e commit (preencher pelo coordenador)
+- AAB final: `[PLACEHOLDER: caminho]` · SHA-256: `[PLACEHOLDER]` · versionCode/versionName: `[PLACEHOLDER 12 / 1.3.0]`
+- APK de teste: `[PLACEHOLDER]` · SHA-256: `[PLACEHOLDER]`
+- Commit final: `[PLACEHOLDER: hash]`

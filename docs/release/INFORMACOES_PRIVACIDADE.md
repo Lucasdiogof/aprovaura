@@ -1,5 +1,7 @@
 # Informações de privacidade — AprovaAura 1.3.0+12 (mapa de dados para as lojas)
 
+> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA 3/dia, parceiros, login social, e-mail confirmado), com público ADULTO (18+) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado", "IA desligada" e "público não restrito a 18+" estão **abandonadas**; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
+
 > Data-base: 30/11/2026 (revisado na consolidação de publicação: grep em `lib/` por analytics, crash, login social, e-mail, redação e compartilhamento). Base: `lib/`, `pubspec.yaml`, `AndroidManifest.xml`, `Info.plist`, `PrivacyInfo.xcprivacy`, `supabase/functions/`, `docs/legal/POLITICA_DE_PRIVACIDADE.pt-BR.md` (minuta 2026-12-01, NÃO publicada), `docs/release/MATRIZ_DADOS_PRIVACIDADE.md`, `docs/PRIVACIDADE_COMPARTILHAMENTO_PROFESSOR.md`.
 > Legenda: **V** verificado no código/doc lido; **[VERIFICAR]** não confirmado; `[ENDEREÇO DO CONTROLADOR — PENDENTE]`. Isto NÃO é parecer jurídico. Em conflito entre este mapa e a Política publicada, vale a Política; corrigir o que divergir (ver §9).
 > Este arquivo alimenta o Data Safety (Google) e o App Privacy (Apple): ver CHECKLIST_GOOGLE_PLAY_CONSOLE.md §6 e CHECKLIST_APP_STORE_CONNECT.md §5.

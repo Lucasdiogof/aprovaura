@@ -1,5 +1,6 @@
 # docs/legal — Minutas jurídicas do AprovaAura
 
+> Atualizada em 01/12/2026 para a 1.3.0 comercial (Premium, pagamentos, IA ativa, parceiros, login social, e-mail confirmado, público adulto). Lista das mudanças: `docs/release/v1.3.0/google-play/07_POLITICAS_PRIVACIDADE_E_TERMOS.md`.
 > Minuta para revisão jurídica — não constitui parecer; versão 2026-12-01; vigência só após publicação coordenada.
 
 ## Índice
@@ -30,9 +31,9 @@ Dados do responsável (Termos e Política):
 5. Encarregado: minutas indicam o próprio controlador; dispensa a confirmar com advogado (Res. CD/ANPD 2/2022)
 
 Decisões bloqueadoras:
-6. Idade mínima do serviço. **Decidido (24/11): app NÃO restrito a 18+** (público ENEM/vestibular, inclui adolescentes). Resta definir o piso (hoje o app aceita a faixa "menor de 13") com advogado
-7. Regras para menores de 18 anos; uso por menores de 12 e consentimento dos responsáveis; vínculo com professor para menores; assinatura por menores (Family Sharing/Ask to Buy, Family Link)
-8. IA da redação: **atualizado em 26/11**: multi-provedor gratuito com fallback (Groq + Cloudflare Workers AI; Gemini preservado e desligado por padrão), envio SUSPENSO até homologação real e parecer sobre menores; sem IA paga; IA só para correção de redação (sem chatbot), 3/dia. Minutas atualizadas (seção 5); texto do site só muda na ativação. Ver `docs/qa/IA_CORRECAO_MULTIPROVEDOR.md`.
+6. Idade mínima do serviço. **Decidido (01/12/2026, versão 1.3.0 comercial): público ADULTO (18+)**; minutas atualizadas (Termos §1, Política §10). O aceite dos Termos é a declaração; a tela de cadastro deve dizer 18+ [CONFIRMAR, ajuste de UI fora de docs/]. Substitui a decisão de 24/11 ("não restrito a 18+")
+7. Menores: com público adulto, ficam só a regra de suspensão/exclusão de conta de menor identificado e o canal para responsáveis (Política §10). Vínculo com professor e assinatura por menores: não se aplicam; RIPD ainda pendente
+8. IA da redação: **atualizado em 01/12/2026**: disponível na 1.3.0 para Premium/teste, 3/dia, sem chatbot; provedores Groq + Cloudflare Workers AI (Gemini integrado e NÃO usado); sem identificadores; minutas (Política §5, Termos §12) descrevem a IA como ativa. Publicar os textos só junto com a ativação da IA no servidor. Ver `docs/qa/IA_CORRECAO_MULTIPROVEDOR.md`
 9. Informar na Política a camada/provedor efetivos **somente ao reativar o envio** (hoje: suspenso, nada é enviado)
 10. Prazo de guarda fiscal dos dados financeiros (contador)
 11. Prazo de guarda do registro de aceites

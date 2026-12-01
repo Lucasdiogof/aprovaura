@@ -20,7 +20,7 @@ Canal de privacidade e suporte: marketing@lucksrei.com · https://lucksrei.com/p
 | Elegibilidade para compartilhar desempenho | só se você ativar o compartilhamento com professor, e depois de verificada a elegibilidade (critério em definição). Não perguntamos idade no cadastro e **não coletamos data de nascimento**; a autodeclaração de idade sozinha não basta. |
 | Estudo | respostas, progresso por matéria/tópico, simulados, sequência de dias e pontos |
 | Redações | tema, texto, rascunho e resultado da correção (nota estimada e comentários) |
-| Professor | vínculo com professor parceiro (quando existir) e seus consentimentos |
+| Professor | vínculo com professor parceiro (quando existir) e seus consentimentos. Se você for professor parceiro (por convite do administrador): nome de divulgação, código, percentual e chave Pix para pagar comissões, tratados no portal de professores |
 | Assinatura e pagamentos | plano, período, valores e identificadores de transação. **Não recebemos nem guardamos número de cartão.** |
 | Aceites | registro de qual versão dos Termos e desta Política você aceitou, e quando |
 | Registros de acesso | endereço IP e data/hora de acesso, conforme exige a lei |
@@ -61,7 +61,7 @@ Estes provedores tratam dados em nosso nome, na medida necessária:
 |---|---|
 | **Supabase** (banco, autenticação, funções, armazenamento) | conta, perfil, progresso, respostas, redações, vínculo com professor, consentimentos, registros de pagamento (valores e IDs de transação, sem cartão) e aceites |
 | **Cloudflare** (hospedagem web e entrega de conteúdo) | dados de rede necessários para entregar o app web (como IP), conteúdo servido |
-| **Provedores de IA gratuitos** (Groq e Cloudflare Workers AI; Google Gemini só se for habilitado) | apenas tema, textos de apoio, texto da redação e critérios, **sem seus identificadores** |
+| **Provedores de IA** (Groq e Cloudflare Workers AI; o Google Gemini não é usado) | apenas tema, textos de apoio, texto da redação e critérios, **sem seus identificadores** |
 | **Resend** (e-mails transacionais) | seu e-mail e o conteúdo da mensagem (por exemplo, o código de confirmação) |
 | **Google** e **Apple** (login) | os provedores recebem o pedido de login e nos devolvem nome, e-mail e identificador, conforme sua autorização; a Apple também recebe a revogação do token quando você exclui a conta. Valem as políticas deles |
 | **Apple (App Store)** e **Google Play** | dados da compra/assinatura feita na respectiva loja, conforme as políticas delas; não vemos seu cartão |
@@ -72,11 +72,11 @@ Também podemos divulgar dados quando a lei ou ordem de autoridade exigir.
 
 ## 5. Correção de redação e provedores de IA
 
-- **Situação atual: a correção de redação por IA está desativada e nenhuma redação é enviada a provedores de IA.** O recurso só será ativado depois de homologado e de atualizarmos este texto. A IA serve **exclusivamente** para corrigir redações: não há chatbot nem conversa livre. O limite é de **3 correções por dia** por usuário, somado entre todos os provedores.
-- Quando ativada, a correção usa **provedores de IA em plano gratuito**, em ordem de prioridade, com troca automática se o primeiro estiver indisponível ou sem franquia: **Groq** e **Cloudflare Workers AI**. O **Google Gemini** permanece integrado, mas **desabilitado por padrão**, porque os termos do plano gratuito do Google exigem 18 anos ou mais e permitem o uso do conteúdo para melhorar produtos. Você não precisa saber qual provedor processou a sua redação; a escolha é interna.
-- Enviamos **sem identificadores**: nenhum nome, e-mail, ID de conta ou nome de usuário. O texto da redação, porém, é conteúdo que **você escreveu**; evite incluir dados pessoais seus ou de terceiros. Não registramos em nossos logs o texto da redação nem a resposta completa da IA; guardamos apenas contagens de uso e códigos de erro, sem conteúdo.
-- Segundo a documentação oficial consultada em 26/11/2026: a Cloudflare informa que o conteúdo enviado ao Workers AI não é usado para treinar modelos e não é retido após a resposta; a Groq informa que, por padrão, entradas e saídas não são retidas, podendo haver logs por até 30 dias para confiabilidade e prevenção de abuso. Esses provedores podem processar dados fora do Brasil.** Antes de ativar a correção por IA para o público, revisaremos os termos desses provedores quanto a menores de idade e à LGPD e atualizaremos esta Política.
-- A nota é **apoio ao estudo e estimativa de treino, não nota oficial do ENEM**. Se preferir, não use a correção por IA: o restante do app não depende dela.
+- **Situação atual: a correção de redação por IA está disponível** para quem tem acesso Premium ou teste ativo. A IA serve **exclusivamente** para corrigir redações que você enviar: não há chatbot nem conversa livre. O limite é de **3 correções por dia** por usuário, somado entre todos os provedores.
+- A correção usa **provedores de IA externos**, em ordem de prioridade, com troca automática se o primeiro estiver indisponível ou sem franquia: hoje **Groq** e **Cloudflare Workers AI**. O **Google Gemini** permanece integrado, mas **não é usado** (seus termos do plano gratuito usam o conteúdo para melhorar produtos). Se mudarmos de provedor, atualizaremos esta Política antes. A escolha entre eles é interna.
+- Enviamos **sem identificadores**: nenhum nome, e-mail, ID de conta ou nome de usuário. O texto da redação, porém, é conteúdo que **você escreveu**; **evite incluir dados pessoais seus ou de terceiros**. Não registramos em nossos logs o texto da redação nem a resposta completa da IA; guardamos apenas contagens de uso e códigos de erro, sem conteúdo. A redação e a correção ficam guardadas na sua conta para seu histórico.
+- Segundo a documentação oficial consultada em 26/11/2026: a Cloudflare informa que o conteúdo enviado ao Workers AI não é usado para treinar modelos e não é retido após a resposta; a Groq informa que, por padrão, entradas e saídas não são retidas, podendo haver logs por até 30 dias para confiabilidade e prevenção de abuso. Esses provedores podem processar dados fora do Brasil. Não controlamos esses prazos.
+- A correção é **gerada por inteligência artificial**, pode conter erros e é **apoio ao estudo e estimativa de treino, não nota oficial do ENEM** nem parecer de banca ou professor. Se preferir, não use a correção por IA: o restante do app não depende dela. Para reportar uma resposta inadequada, escreva para marketing@lucksrei.com.
 
 ## 6. Transferência internacional
 
@@ -110,14 +110,12 @@ São coisas **separadas**:
 
 ## 10. Crianças e adolescentes
 
-Tratamos dados de crianças e adolescentes no seu **melhor interesse** (LGPD, art. 14) e conforme a legislação aplicável (incluindo o ECA Digital, Lei 15.211/2025).
+O AprovaAura é **destinado a pessoas com 18 anos ou mais**. Ao criar a conta e aceitar os Termos, você declara ter 18 anos completos. Não direcionamos o Serviço a crianças e adolescentes e não coletamos conscientemente dados de menores de 18 anos.
 
-- **Não perguntamos idade no cadastro** nem exigimos data de nascimento ou documentos. A autodeclaração de idade não é verificação rigorosa e, isoladamente, não libera nenhum recurso que dependa de maioridade.
-- **Sem perfilamento comportamental e sem publicidade comportamental.** O app não usa recursos de uso compulsivo.
-- **Compartilhamento de desempenho com professor: desligado por padrão e bloqueado até a elegibilidade ser verificada; idade desconhecida não vale como maioridade.**
-- O AprovaAura **não é restrito a maiores de 18 anos**: atende estudantes do ENEM e vestibulandos, inclusive adolescentes. Decisão do dono (24/11/2026).
-- Para crianças (menores de 12 anos), a LGPD pede consentimento específico de ao menos um dos pais ou responsável legal. Por isso, o uso por crianças menores de 12 anos deve ocorrer com o consentimento e o acompanhamento de pai, mãe ou responsável legal, que podem pedir acesso, correção ou exclusão dos dados pelo canal de privacidade. Assinaturas pagas por menores exigem a concordância do responsável.
-- Responsáveis podem solicitar acesso, correção ou exclusão dos dados de um menor pelo canal de privacidade.
+- **Não perguntamos idade nem pedimos data de nascimento ou documentos** no cadastro; a declaração ocorre pelo aceite dos Termos e não é verificação rigorosa.
+- Se soubermos que uma conta pertence a menor de 18 anos, poderemos suspendê-la e eliminar os dados, ressalvadas obrigações legais. Pais e responsáveis podem pedir a exclusão dos dados de um menor pelo canal de privacidade (marketing@lucksrei.com).
+- **Sem perfilamento comportamental e sem publicidade comportamental.** O app não usa recursos de uso compulsivo e não tem anúncios.
+- **Compartilhamento de desempenho com professor: não está disponível nesta versão**; se vier a ser oferecido, será desligado por padrão e dependerá de elegibilidade verificada e do seu consentimento.
 
 ## 11. Seus direitos
 

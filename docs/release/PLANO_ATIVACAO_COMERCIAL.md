@@ -1,5 +1,7 @@
 # Plano de ativação comercial — 20 passos
 
+> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA 3/dia, parceiros, login social, e-mail confirmado), com público ADULTO (18+) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado", "IA desligada" e "público não restrito a 18+" estão **abandonadas**; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
+
 > Data-base: 24/11/2026. Base: `FATOS_ETAPA09.md`, `PREMIUM_PARTNERS.md` §9, §12, §13.9, §18.12, §19.12, `PENDENCIAS_EXTERNAS.md`.
 > Regra geral: nada é ligado antes de a versão compatível estar aprovada e publicada. Credenciais: consultar `vault.ps1 find` antes de pedir ao dono. Sem segredos neste documento.
 > Estado inicial: `enforcement_enabled`, confirmação obrigatória de e-mail, provedores de pagamento e `AUTO_DEPLOY` DESLIGADOS.

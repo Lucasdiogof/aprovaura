@@ -1,5 +1,7 @@
 # Notas da versão — AprovaAura 1.3.0 (build 12)
 
+> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA 3/dia, parceiros, login social, e-mail confirmado), com público ADULTO (18+) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado", "IA desligada" e "público não restrito a 18+" estão **abandonadas**; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
+
 > Curtas e honestas. Não prometem IA de redação nem cobrança ativa (Premium desligado por flag remota; correção por IA desativada). Limites: Google Play 500 caracteres por idioma; Apple "Novidades" 4000. Contagens por script.
 > Versão de referência: `pubspec.yaml` 1.3.0+12 (Play em produção: versionCode 11 = 1.2.0; 12 > 11). Conferido no Git: login Google/Apple, cadastro social, objetivos ENEM/Vestibulares/Concursos com as 82 matérias e o filtro por objetivo em simulados/revisão/favoritos entraram DEPOIS do commit `508dfbb` (1.2.0+11); por isso aparecem como novidades.
 > Modelo comercial: a 1.3.0 é **gratuita** nas lojas (sem paywall, sem compra). As notas não citam Premium, preço nem teste.

@@ -22,7 +22,7 @@ Privacy and support channel: marketing@lucksrei.com · https://lucksrei.com/proj
 | Eligibility to share performance | only if you turn on sharing with a teacher, and after eligibility is verified (criteria being defined). We do not ask for age at sign-up and **do not collect date of birth**; self-declared age alone is not enough. |
 | Study | answers, progress by subject/topic, mock exams, streak and points |
 | Essays | topic, text, draft and feedback result (estimated score and comments) |
-| Teacher | link to a partner teacher (when any) and your consents |
+| Teacher | link to a partner teacher (when any) and your consents. If you are a partner teacher (by administrator invitation): display name, code, percentage and Pix key to pay commissions, handled in the teacher portal |
 | Subscription and payments | plan, period, amounts and transaction identifiers. **We do not receive or store card numbers.** |
 | Acceptances | record of which version of the Terms and this Policy you accepted, and when |
 | Access logs | IP address and access date/time, as required by law |
@@ -63,7 +63,7 @@ These providers process data on our behalf, as necessary:
 |---|---|
 | **Supabase** (database, authentication, functions, storage) | account, profile, progress, answers, essays, teacher link, consents, payment records (amounts and transaction IDs, no card) and acceptances |
 | **Cloudflare** (web hosting and content delivery) | network data needed to deliver the web app (such as IP), served content |
-| **Free AI providers** (Groq and Cloudflare Workers AI; Google Gemini only if enabled) | only topic, supporting texts, essay text and criteria, **without your identifiers** |
+| **AI providers** (Groq and Cloudflare Workers AI; Google Gemini is not used) | only topic, supporting texts, essay text and criteria, **without your identifiers** |
 | **Resend** (transactional e-mail) | your e-mail and the message content (for example, the confirmation code) |
 | **Google** and **Apple** (sign-in) | the providers receive the sign-in request and return your name, e-mail and identifier, as you authorize; Apple also receives the token revocation when you delete your account. Their own policies apply |
 | **Apple (App Store)** and **Google Play** | data of the purchase/subscription made in the respective store, under their policies; we do not see your card |
@@ -74,11 +74,11 @@ We may also disclose data when required by law or authority order.
 
 ## 5. Essay feedback and AI providers
 
-- **Current status: AI essay feedback is switched off and no essay is sent to AI providers.** It will be switched on only after it is validated and this text is updated. AI is used **exclusively** to give essay feedback: there is no chatbot or free conversation. The limit is **3 corrections per day** per user, shared across all providers.
-- When switched on, feedback uses **free-tier AI providers**, in priority order, switching automatically if the first is unavailable or out of allowance: **Groq** and **Cloudflare Workers AI**. **Google Gemini** stays integrated but **disabled by default**, because Google's free-tier terms require users aged 18 or over and allow content to be used to improve products. You do not need to know which provider processed your essay; the choice is internal.
-- We send it **without identifiers**: no name, e-mail, account ID or username. The essay text, however, is content **you wrote**; avoid including personal data of yours or of others. We do not log the essay text or the full AI response; we keep only usage counts and error codes, without content.
-- According to the official documentation read on 2026-11-26: Cloudflare states that content sent to Workers AI is not used to train models and is not retained after the response; Groq states that inputs and outputs are not retained by default, with logs possibly kept up to 30 days for reliability and abuse prevention. These providers may process data outside Brazil.** Before enabling AI feedback for the public, we will review these providers' terms regarding minors and the LGPD and update this Policy.
-- The score is **study support and a practice estimate, not an official ENEM score**. If you prefer, do not use AI feedback: the rest of the app does not depend on it.
+- **Current status: AI essay feedback is available** to people with Premium access or an active trial. AI is used **only** to correct essays you submit: there is no chatbot or free conversation. The limit is **3 corrections per day** per user, across all providers.
+- Feedback uses **external AI providers**, in priority order, switching automatically if the first is unavailable or out of quota: currently **Groq** and **Cloudflare Workers AI**. **Google Gemini** remains integrated but is **not used** (its free-tier terms allow content to be used to improve products). If we change providers we will update this Policy first. Which one processes an essay is an internal choice.
+- We send **no identifiers**: no name, e-mail, account ID or username. The essay text, however, is content **you wrote**; **avoid including personal data about yourself or others**. We do not record the essay text or the full AI response in our logs; we keep only usage counts and error codes, without content. The essay and its feedback are stored in your account as your history.
+- According to the official documentation read on 2026-11-26: Cloudflare states that content sent to Workers AI is not used to train models and is not retained after the response; Groq states that, by default, inputs and outputs are not retained, and logs may be kept for up to 30 days for reliability and abuse prevention. These providers may process data outside Brazil. We do not control these periods.
+- Feedback is **generated by artificial intelligence**, may contain errors and is **study support and a practice estimate, not an official ENEM score** or an exam-board or teacher opinion. If you prefer, do not use AI feedback: the rest of the app does not depend on it. To report an inappropriate response, write to marketing@lucksrei.com.
 
 ## 6. International transfer
 
@@ -112,14 +112,12 @@ These are **two separate things**:
 
 ## 10. Children and teenagers
 
-We process children's and teenagers' data in their **best interest** (LGPD, art. 14) and under applicable law (including the Digital ECA, Law 15,211/2025).
+AprovaAura is **intended for people aged 18 or over**. By creating an account and accepting the Terms you state that you are at least 18. We do not direct the Service to children or teenagers and do not knowingly collect data from people under 18.
 
-- **We do not ask for age at sign-up** nor require a date of birth or documents. Self-declared age is not rigorous verification and, alone, unlocks nothing that depends on adulthood.
-- **No behavioral profiling and no behavioral advertising.** The app does not use compulsive-use features.
-- **Performance sharing with a teacher: off by default and blocked until eligibility is verified; unknown age does not count as adulthood.**
-- AprovaAura is **not restricted to users over 18**: it serves ENEM and university-entrance students, including teenagers (owner decision, 2026-11-24).
-- For children (under 12), the LGPD requires specific consent from at least one parent or legal guardian. For that reason, use by children under 12 must take place with the consent and supervision of a parent or legal guardian, who may request access, correction or deletion of the data through the privacy channel. Paid subscriptions by minors require the guardian's agreement.
-- Guardians may request access, correction or deletion of a minor's data through the privacy channel.
+- **We do not ask for age, date of birth or documents** at sign-up; the statement is made by accepting the Terms and is not rigorous verification.
+- If we learn that an account belongs to someone under 18, we may suspend it and delete the data, subject to legal obligations. Parents and guardians may ask for deletion of a minor's data through the privacy channel (marketing@lucksrei.com).
+- **No behavioral profiling and no behavioral advertising.** The app uses no compulsive-use features and has no ads.
+- **Sharing performance with a teacher: not available in this version**; if offered, it will be off by default and depend on verified eligibility and your consent.
 
 ## 11. Your rights
 

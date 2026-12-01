@@ -6,11 +6,11 @@ Versão 2026-12-01.
 
 O AprovaAura ("Serviço") é oferecido por Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, com sede em **[ENDEREÇO DO CONTROLADOR — PENDENTE]** ("nós"). Atendimento: marketing@lucksrei.com e https://lucksrei.com/projects/aura/support/.
 
-Ao criar uma conta ou usar o Serviço, você declara ter lido estes Termos e a Política de Privacidade (https://lucksrei.com/projects/aura/privacy/). O Serviço é voltado a estudantes (ENEM e vestibulares) e **não é restrito a maiores de 18 anos**. Menores de idade devem usar com o conhecimento e a orientação de pai, mãe ou responsável legal; assinaturas pagas por menores exigem a concordância do responsável.
+Ao criar uma conta ou usar o Serviço, você declara ter lido estes Termos e a Política de Privacidade (https://lucksrei.com/projects/aura/privacy/). O Serviço é **destinado a pessoas com 18 anos ou mais**. Ao criar a conta, você declara ter 18 anos completos.
 
 ## 2. Finalidade educacional
 
-O AprovaAura é uma ferramenta de estudo (questões, simulados, acompanhamento de progresso e redação, com correção por IA quando disponível) para ENEM, vestibulares e concursos. **Não prometemos aprovação, nota ou classificação** em nenhum exame. Os resultados dependem do seu esforço e de fatores fora do nosso controle.
+O AprovaAura é uma ferramenta de estudo (questões, simulados, acompanhamento de progresso e redação, com correção por IA) para ENEM, vestibulares e concursos. **Não prometemos aprovação, nota ou classificação** em nenhum exame. Os resultados dependem do seu esforço e de fatores fora do nosso controle.
 
 ## 3. Conta e confirmação de e-mail
 
@@ -27,14 +27,14 @@ O AprovaAura é uma ferramenta de estudo (questões, simulados, acompanhamento d
 
 ## 5. Planos e preços
 
-**Situação atual: a cobrança de planos pagos ainda não está ativa.** Os itens 4 a 9 passam a valer quando ela for ativada, com aviso prévio no aplicativo. Valores previstos:
+O AprovaAura Premium é oferecido nos planos abaixo; o acesso completo, incluindo a correção de redação por IA, depende de assinatura ativa ou do teste do item 4. Preços de referência (Brasil):
 
 | Plano | Preço |
 |---|---|
 | Mensal | R$ 19,90 por mês |
 | Anual | R$ 190,00 por ano (economia aproximada de 20% em relação a 12 mensalidades); na App Store, R$ 189,90 (ponto de preço da loja) |
 
-Os preços podem mudar para períodos futuros, com aviso prévio (item 18); a mudança não afeta o período já pago.
+O app mostra o preço da loja ou do meio de pagamento antes de você contratar. Os preços podem mudar para períodos futuros, com aviso prévio (item 18); a mudança não afeta o período já pago.
 
 ## 6. Meios de pagamento por plataforma
 
@@ -71,11 +71,12 @@ Podemos conceder períodos de acesso de cortesia (por exemplo, por indicação o
 
 ## 12. Inteligência artificial e correção de redação
 
-- **A correção por IA está temporariamente suspensa.** Enquanto durar, nenhuma redação é enviada a provedores de IA; você pode escrever e salvar redações normalmente. A IA serve **somente** para corrigir redações (não há chatbot), com limite de **3 correções por dia**.
-- Quando ativada, a correção de redação usa **inteligência artificial** (provedores externos em plano gratuito, escolhidos automaticamente). A nota e os comentários são **apoio ao estudo e uma estimativa de treino, não uma nota oficial** nem um parecer de banca ou de professor, e podem conter erros ou imprecisões.
+- A correção de redação usa **inteligência artificial** (provedores externos, escolhidos automaticamente), está disponível para quem tem acesso Premium ou teste ativo e serve **somente** para corrigir redações (não há chatbot), com limite de **3 correções por dia**.
+- A nota e os comentários são **apoio ao estudo e uma estimativa de treino, não uma nota oficial** nem um parecer de banca ou de professor, e podem conter erros ou imprecisões.
 - Para a correção, enviamos ao provedor apenas o tema, os textos de apoio, o texto da redação e os critérios, **sem seus identificadores** (nome, e-mail, ID de conta). Detalhes e condições de uso de dados estão na Política de Privacidade.
-- Não envie na redação dados pessoais seus ou de terceiros, nem informações sensíveis ou confidenciais.
-- A reativação só ocorrerá com solução compatível com os termos do provedor e com o público adolescente, e após aviso nestes Termos e na Política de Privacidade.
+- Não envie na redação dados pessoais seus ou de terceiros, nem informações sensíveis ou confidenciais, nem conteúdo ilegal ou ofensivo.
+- Para reportar uma resposta inadequada da IA, escreva para marketing@lucksrei.com.
+- Se a correção ficar indisponível (limite diário, falha ou franquia dos provedores), seu texto continua salvo e você pode tentar depois; a cota só é consumida em correções concluídas.
 
 ## 13. Indicação de professor e compartilhamento de desempenho
 

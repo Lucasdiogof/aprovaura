@@ -42,7 +42,7 @@ Resultado esperado: classificação baixa (Livre/Everyone/PEGI 3/ClassInd Livre)
 | Permissão (APK final, conferida em RELEASE_CANDIDATO) | Uso | Declaração |
 |---|---|---|
 | `INTERNET` | Supabase | Normal; nada a declarar |
-| `com.android.vending.BILLING` | Assinaturas Play Billing (biblioteca 9.1.0 via `in_app_purchase_android`) | **Nova em relação à 1.2.0** (08); normal; sem formulário |
+| `com.android.vending.BILLING` | Assinaturas Play Billing (biblioteca 9.1.0 via `in_app_purchase_android`) | Provavelmente JÁ estava na 1.2.0 (o plugin `in_app_purchase` consta no commit 508dfbb) [CONFIRMAR com `aapt2 dump permissions` no AAB 11 e no 12; ver 08]; normal; sem formulário |
 | `ACCESS_NETWORK_STATE` | Plugin de rede | Normal |
 | `USE_BIOMETRIC` / `USE_FINGERPRINT` | Vêm do `flutter_secure_storage`; o app não usa biometria | Sem formulário; removíveis com `tools:node="remove"` se o Play questionar [CONFIRMAR no AAB final] |
 Permissões sensíveis (SMS, chamadas, localização, câmera, microfone, arquivos amplos, QUERY_ALL_PACKAGES, VPN, Acessibilidade): **nenhuma**. Serviço em primeiro plano, alarme exato, full-screen intent, Health Connect: não se aplica.
