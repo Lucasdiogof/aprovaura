@@ -1,5 +1,7 @@
 # Apple App Store: próxima versão (1.3.1), pacote copiar-colar (01/12/2026)
 
+> **Revisado em 01/12/2026 (frente jurídico/lojas):** prazo do questionário corrigido para **12/01/2027** (fonte oficial Apple, 02/11/2026; o "15/01/2027" anterior não foi encontrado em fonte oficial); novos descritores Shared Location e Dating and Relationships; classificação revisada contra o acervo real (§5); texto para menores/responsável nas descrições, nos "Novidades" e na nota de revisão; App Privacy com data de nascimento (§6); investigação de capturas iOS (§4). Nada foi enviado ao App Store Connect.
+
 > Fontes: PROXIMA_VERSAO_METADADOS.md, `docs/store-listings/apple/*`, `v1.3.0/google-play/01_FICHA_DA_LOJA.md`, INFO_ASSINATURAS.md, código e `PrivacyInfo.xcprivacy`. Nada foi enviado ao App Store Connect. Textos validados por script (limites: nome/subtítulo 30, promocional 170, palavras-chave 100 bytes, descrição/novidades 4000). A expressão "sem cartão" (e "no card"/"sin tarjeta") foi removida de promocional e descrição nos 3 idiomas. O teste é descrito como "72 horas" (o publicado dizia "3 dias"; o real é 72 h pós-confirmação de e-mail). [CONFIRMAR] = checar no console.
 
 ## 1. Preços e URLs (todos os idiomas)
@@ -63,6 +65,7 @@ A nota e os comentários são apoio ao estudo e uma estimativa de treino; não s
 BOM SABER
 • As questões estão em português; questões em inglês e espanhol estão sendo adicionadas.
 • O AprovaAura é um app independente de estudos. Não é afiliado ao Inep, ao MEC nem a bancas organizadoras e não garante aprovação em provas.
+• Para menores de 16 anos, o uso depende de autorização do responsável, pedida por e-mail no app. Para menores de 18, a correção por IA e o compartilhamento com professor também dependem dela.
 • Sem anúncios e sem rastreamento.
 
 Política de Privacidade: https://lucksrei.com/projects/aura/privacy/
@@ -126,6 +129,7 @@ The score and comments are study support and a practice estimate, not an officia
 GOOD TO KNOW
 • Questions are in Portuguese; English and Spanish questions are being added.
 • AprovaAura is an independent study app. It is not affiliated with Inep, the Brazilian Ministry of Education or exam boards, and does not guarantee approval in any exam.
+• For people under 16, use depends on a guardian's authorization, requested by e-mail in the app. For people under 18, AI feedback and sharing with a teacher also depend on it.
 • No ads and no tracking.
 
 Privacy Policy: https://lucksrei.com/projects/aura/privacy/
@@ -189,6 +193,7 @@ La nota y los comentarios son apoyo al estudio y una estimación de práctica; n
 BUENO SABER
 • Las preguntas están en portugués; se están agregando preguntas en inglés y español.
 • AprovaAura es una app de estudio independiente. No está afiliada al Inep, al Ministerio de Educación de Brasil ni a las entidades organizadoras de exámenes, y no garantiza aprobación en ningún examen.
+• Para menores de 16 años, el uso depende de la autorización del responsable, solicitada por correo en la app. Para menores de 18, la corrección por IA y la compartición con un profesor también dependen de ella.
 • Sin anuncios y sin rastreo.
 
 Política de Privacidad: https://lucksrei.com/projects/aura/privacy/
@@ -215,14 +220,18 @@ Account deletion: Profile > scroll to the bottom > "Excluir minha conta" (Delete
 
 Partner teachers: users may optionally enter a teacher's referral code at sign-up or in My account; it does not change the price.
 
+Age and guardian authorization (new in 1.3.1): after sign-in the app asks for the date of birth on a neutral screen. The demo account is an adult account (date of birth already on file), so the review is not interrupted. To see the minor flow, create a NEW account (any e-mail you control) and enter a date of birth that makes the user under 16: the app asks for a guardian e-mail (use an inbox you control), sends a single-use link valid for 7 days to https://aprovaura.lucksrei.com/responsavel (public page: guardian declares to be over 18, chooses separately "use of the app" and "sharing performance with a teacher", can revoke each one and can delete the account in two steps). Until authorized, a minor account can only enter the age, request authorization, read the terms, sign out and delete the account. This is a self-declared age and an e-mail link: we make reasonable efforts and do not claim identity verification. The app is for all ages, is not in the Kids Category and has no ads, chat or user-to-user features.
+Teacher monitoring: My account > Teacher monitoring lets an adult student share performance with a referring teacher; for minors it needs the guardian's separate authorization. AI essay feedback for minors also needs the guardian's authorization.
+
 Encryption: only standard HTTPS/TLS (ITSAppUsesNonExemptEncryption = NO).
 Support: https://lucksrei.com/projects/aura/support/ · Privacy: https://lucksrei.com/projects/aura/privacy/
 ```
-Removida a menção a sandbox da nota anterior. Atenção: `payment_test_users` e `apple/sandbox` seguem ligados em produção (ver PROXIMA_VERSAO_METADADOS); decisão do dono, nada alterado. Antes de enviar: trocar a senha da conta demo e confirmar que ela existe.
+Removida a menção a sandbox da nota anterior. Atenção: `payment_test_users` e `apple/sandbox` seguem ligados em produção (ver PROXIMA_VERSAO_METADADOS); decisão do dono, nada alterado. Antes de enviar: trocar a senha da conta demo, confirmar que ela existe e **garantir que ela tenha data de nascimento adulta já registrada** (conta antiga sem data cairia na tela de idade no primeiro login do revisor; como menor não pode "envelhecer" a data, o dono deve registrá-la como adulta, por exemplo logando uma vez no app 1.3.1 e informando uma data de adulto). Ver também `INSTRUCOES_REVISORES.md`.
 
 ## 4. Capturas de tela (checklist)
 Tamanhos exigidos [CONFIRMAR no console]: iPhone 6,9" 1320×2868 (aceita 1290×2796 ou 1260×2736), 1 a 10 imagens, obrigatório; iPad 13" 2064×2752 (ou 2048×2732), obrigatório se o app roda em iPad; PNG/JPEG RGB sem alfa. iPhone 6,5" só se não houver 6,9". Um conjunto por localização (pt-BR, en-US, es-MX). Mais uma captura do paywall por produto para a revisão da assinatura (existe `C:\Users\lucas\aura-release\apple-review\paywall-assinaturas-1242x2688.png`; reconferir R$ 19,90 e R$ 189,90 e a identidade atual).
 Telas (ROTEIRO_SCREENSHOTS.md; agora a redação por IA pode aparecer): 1 objetivo/onboarding, 2 Home, 3 matérias, 4 questão, 5 gabarito e explicação, 6 simulado, 7 revisão de erros, 8 progresso, 9 redação com nota por competência, 10 assinatura. Não reutilizar `docs/screenshots/*` (identidade antiga).
+**Investigação (01/12/2026):** este PC é Windows; não há Mac, simulador iOS nem dispositivo iOS conectado; as únicas imagens iOS existentes são `C:\Users\lucas\aura-release\apple-review\paywall-assinaturas-1242x2688.png` (anexo de revisão da assinatura) e nada mais em `aura-release`; `docs/screenshots/*` (webp) é da identidade antiga e de origem não-iOS. **Roteiro (exige Mac, pendência do dono):** `bash tool/release/ios_build.sh` não é necessário para capturas; usar `flutter run` em um simulador iPhone de 6,9 polegadas e em um iPad de 13 polegadas com `env.json`, logar com a conta demo (adulta), seguir as 10 telas abaixo, `xcrun simctl io booted screenshot arquivo.png` (resoluções exigidas conferidas no console), um conjunto por idioma trocando o idioma do app; PNG sem alfa. Alternativa sem custo a avaliar: runner macOS do GitHub Actions (grátis em repositório público; o projeto tem `.github/workflows/ios-build.yml` manual, sem assinatura; simulador roda sem assinatura) para gerar as capturas; não configurado. **Não apresentar capturas Android ou Flutter Web como iOS.**
 **Não geradas:** a Apple exige capturas de iPhone/iPad; o único emulador disponível é Android (API 37) e este PC não tem simulador iOS. Capturas Android ou Flutter Web seriam de outra plataforma, então não foram feitas. Pendente: gerar no simulador iOS (Mac) com o build 1.3.1 e conta demo. As evidências Android de edge-to-edge (`docs/release/evidencias_edge_to_edge/`) não servem para a loja.
 
 ## 5. Classificação etária: questionário revisado
@@ -230,7 +239,7 @@ Respostas coerentes com o app real (questões escolares, redação privada, sem 
 
 | Pergunta | Resposta |
 |---|---|
-| Controles parentais no app | Não |
+| Controles parentais no app | Sim (autorização/revogação pelo responsável) |
 | Verificação/garantia de idade no app | Não |
 | Acesso irrestrito à web | Não (links abrem o navegador externo; não há WebView no `pubspec.yaml`) |
 | Conteúdo gerado por usuário compartilhado | Não (redações são privadas) |
@@ -238,18 +247,38 @@ Respostas coerentes com o app real (questões escolares, redação privada, sem 
 | Publicidade | Não |
 | Informação médica/de tratamento; temas de saúde e bem-estar | Não (conteúdo escolar de Biologia) |
 | Nudez, sexo, temas adultos ou sugestivos | Nenhum |
-| Violência realista/prolongada, desenho/fantasia, armas | Nenhum; ou "pouco frequente/leve" se a amostra de História/Literatura/Geografia justificar |
+| Violência realista/prolongada, desenho/fantasia, armas | **Pouco frequente** (realista, histórica; ver revisão do acervo abaixo); prolongada/gráfica: Nenhum; armas: Nenhum |
 | Linguagem imprópria / humor grosseiro | Nenhum |
 | Terror / temas de medo | Nenhum |
-| Álcool, tabaco, drogas (referências) | Nenhum; ou "pouco frequente/leve" (Química, Biologia, Sociologia) |
+| Álcool, tabaco, drogas (referências) | **Pouco frequente** (educativo; ver revisão do acervo abaixo) |
 | Jogos de azar simulados / jogos de azar / concursos com prêmio | Nenhum |
 | Compras no app | Sim (assinaturas) |
 
-**Novas perguntas obrigatórias (prazo 15/01/2027), conforme PROXIMA_VERSAO_METADADOS: compartilhamento de localização e encontros entre usuários = NÃO.** O app não pede localização (sem `NS*UsageDescription` nem permissão), não tem perfis públicos, busca de pessoas, chat nem encontros. Qualquer outra pergunta nova sobre recursos que o app não possui = Não. Não usar Kids Category; público: todas as idades.
+**Prazo e novos descritores (fonte oficial Apple: https://developer.apple.com/news/?id=yxkh08us, aviso de 02/11/2026):** a App Store Connect passou a mostrar em 16/11/2026 os descritores **Shared Location** (compartilhar localização real com outra pessoa ou grupo) e **Dating and Relationships** (recursos de namoro/relacionamento entre pessoas reais ou companheiro virtual com conteúdo sexual/romântico), e **todos os apps devem declará-los até 12/01/2027** (a declaração é pedida ao enviar atualização ou mudar o questionário). **Respostas: Shared Location = Não; Dating and Relationships = Não** (o app não pede localização, não tem perfis, busca de pessoas, chat nem encontros; verificado em `lib/` e `Info.plist`).
+
+**Revisão do acervo real (produção, somente leitura, 01/12/2026; 10.660 questões; contagem por termos em enunciado e explicação, sem copiar texto):**
+
+| Tema | Enunciado | Explicação | Natureza do que aparece |
+|---|---|---|---|
+| Violência realista (tortura, genocídio, massacre, assassinato, homicídio, holocausto) | 15 | 24 | História, Sociologia e Atualidades, tratadas de forma didática |
+| Guerra, batalha, bombardeio | 40 | n/c | História/Geografia |
+| Escravidão, ditadura, campos de concentração | 19 | n/c | História |
+| Drogas, tabaco, bebidas alcoólicas | 5 | 4 | Sociologia (políticas públicas), Química/Biologia (etanol) |
+| Suicídio | 5 | 6 | Durkheim (Sociologia) e episódio histórico (Getúlio Vargas); sem método ou incentivo |
+| Sexualidade/nudez/erótico/pornografia | 0 | 0 | nenhum |
+| Palavrão/linguagem chula | 0 | 0 | nenhum |
+| Jogos de azar/cassino/loteria | 0 | 0 | nenhum |
+| Terror/horror | 0 | n/c | nenhum |
+
+(Busca por palavras-chave: pode haver menções em opções de resposta e variações não capturadas; é um **levantamento estatístico, não leitura integral das 10.660 questões**.)
+
+**Resposta factual ao questionário:** violência realista = **pouco frequente** (histórica/educativa, menos de 0,5% das questões); álcool/tabaco/drogas = **pouco frequente** (referências educativas); sexo/nudez, linguagem imprópria, terror, jogos de azar = **nenhum**; informação médica = não é o foco (Biologia escolar; manter "Não" salvo se o console definir "informação médica" de modo que inclua conteúdo escolar; **[CONFIRMAR definição no console]**). Pelo mapeamento oficial da Apple (https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions/), **"pouco frequente" em violência realista e em álcool/tabaco/drogas resulta em 13+**, o mesmo valor global já publicado; responder "Nenhum" para obter classificação menor não refletiria o acervo. Brasil: o console aplica a classificação própria (hoje 12 no Brasil). A classificação é indicativa e **não é limite de idade** para usar o app.
+Capacidades: **Parental Controls**: Sim (o responsável autoriza e revoga o uso do menor) e **Age Assurance**: Não (data de nascimento autodeclarada e e-mail não são verificação) [CONFIRMAR definições no console; ambas as capacidades não elevam a faixa 4+]; Conteúdo gerado por usuário compartilhado: Não; Social Media: Não; Mensagens: Não.
 
 ## 6. App Privacy (rótulos) e divergências
 Publicado em 01/12/2026 (vinculado, sem rastreamento, finalidade Funcionalidade do app): User ID, Customer Support, Name, E-mail, Purchase History, Other User Content, Product Interaction. Sem Other Diagnostic Data.
-**Decisão: manter exatamente o publicado** e corrigir os documentos e o manifesto, que divergiam:
+**Atualização para a 1.3.1 (a conferir pelo dono antes de enviar):** a versão coleta **data de nascimento** (Apple não tem categoria própria: marcar **Other Data Types**, vinculado ao usuário, finalidade Funcionalidade do app, sem rastreamento) e o **e-mail do responsável**, que é informado pelo menor (já coberto por **Email Address**, vinculado, Funcionalidade; é dado de terceiro apagado ao vencer o pedido). Isso também pede `NSPrivacyCollectedDataTypeOtherDataTypes` em `ios/Runner/PrivacyInfo.xcprivacy` (arquivo fora do escopo desta frente: **tarefa para a frente Flutter/iOS**). Denúncias de correção/questão: Customer Support (já listado). Sem rastreamento, sem publicidade, sem uso de sinais de idade das lojas. IA: o texto da redação segue como Other User Content; a Política cita os provedores e retenções consultados em 01/12/2026 (`IA_PROVEDORES_MENORES.md`): sem treino contratual (Groq) e sem treino (Cloudflare), portanto sem marcação adicional de compartilhamento para treinamento. Mantém-se o risco já registrado.
+**Decisão para o que já está publicado: manter exatamente o publicado** e corrigir os documentos e o manifesto, que divergiam:
 
 | Item | Antes | Agora | Motivo |
 |---|---|---|---|
@@ -261,5 +290,5 @@ Compartilhamento: Supabase, Cloudflare, Resend e Apple/Google/Mercado Pago atuam
 
 ## 7. Pendências do dono
 1. Criar a versão 1.3.1 no App Store Connect, colar os campos acima e anexar o build iOS novo (exige Mac).
-2. Responder o questionário de classificação até 15/01/2027. China continental (segurança e IA): só se distribuir lá (31/01/2027).
+2. Responder o questionário de classificação, incluindo Shared Location e Dating and Relationships, **até 12/01/2027** (Apple, 02/11/2026). China continental (segurança e IA): só se distribuir lá (31/01/2027).
 3. Capturas iOS e conferência dos rótulos (§4, §6); trocar a senha da conta demo e decidir sobre `apple/sandbox`.
