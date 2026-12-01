@@ -1,0 +1,772 @@
+{
+ "d034933e-bc7e-161d-9fa8-66a4e37794d5": {
+  "prompt": "Una ambulancia con una sirena de 700 Hz se acerca a un observador en reposo, con velocidad de 30 m/s. La velocidad del sonido en el aire es 340 m/s. ¿Cuál es la frecuencia percibida por el observador?",
+  "options": [
+   "767,7 Hz",
+   "643,2 Hz",
+   "670,0 Hz",
+   "730,0 Hz"
+  ],
+  "explanation": "Con la fuente acercándose, la frecuencia percibida es f' = f·v/(v − vs) = 700·340/310 = 767,7 Hz. El valor 643,2 Hz usa v + vs, que vale en la situación de alejamiento. El valor 730,0 Hz suma la velocidad de la fuente a la frecuencia, mezclando magnitudes de naturaleza distinta. El valor 670,0 Hz resta la velocidad de la fuente a la frecuencia, el mismo error con signo opuesto."
+ },
+ "f5a5a688-c826-8ef8-fece-59e85adf3809": {
+  "prompt": "Dos ondas sonoras de igual frecuencia e igual amplitud llegan a un punto en oposición de fase, y el sonido se reduce mucho en ese lugar. ¿Qué ocurrió con la energía de las ondas?",
+  "options": [
+   "La energía de las ondas se destruyó en el punto, pues dos movimientos opuestos se aniquilan y dejan de existir.",
+   "La energía se redistribuyó hacia otras regiones del espacio, donde hay interferencia constructiva, y el total se conserva.",
+   "La energía se transfirió a la frecuencia, que aumentó en ese punto, lo que explica la reducción de la amplitud.",
+   "La energía fue absorbida por el aire de ese punto, que se calienta lo suficiente para anular por completo las dos ondas."
+  ],
+  "explanation": "En la interferencia destructiva la amplitud resultante es nula, pero la energía no desaparece: se concentra en otros puntos, donde la interferencia es constructiva, y el balance total se mantiene. La idea de aniquilación viola la conservación. La frecuencia de las ondas no cambia con la superposición. El aire no necesita calentarse, pues no hay energía absorbida en el punto de silencio."
+ },
+ "06239041-4159-f31d-92be-80ae42ca6cfa": {
+  "prompt": "Dos lentes delgadas convergentes, de distancias focales 20 cm y 30 cm, se colocan juntas, con los ejes coincidentes. ¿Cuál es la distancia focal del sistema?",
+  "options": [
+   "50,0 cm",
+   "25,0 cm",
+   "10,0 cm",
+   "12,0 cm"
+  ],
+  "explanation": "En lentes yuxtapuestas las vergencias se suman: 1/f = 1/20 + 1/30 = 1/12, luego f = 12,0 cm. El valor 25,0 cm es la media aritmética de las distancias focales. El valor 50,0 cm suma las distancias focales, en lugar de las vergencias. El valor 10,0 cm resta las distancias focales, lo que no corresponde a ningún sistema de lentes convergentes."
+ },
+ "115a0445-0415-18f1-5606-4a6c259ce7fd": {
+  "prompt": "Una lupa simple es una lente convergente de distancia focal 10 cm. Un insecto de 3 cm de altura se coloca a 15 cm de la lente, sobre el eje. ¿Cuál es el módulo de la altura de la imagen formada?",
+  "options": [
+   "4,5 cm",
+   "1,5 cm",
+   "6,0 cm",
+   "9,0 cm"
+  ],
+  "explanation": "Por Gauss, 1/p' = 1/10 − 1/15 = 1/30, entonces p' = 30 cm. El aumento es A = -p'/p = -2, y la altura de la imagen es 2 × 3 = 6 cm (real e invertida). El valor 1,5 cm resulta de usar el inverso del aumento. El valor 9 cm usa p'/f en lugar de p'/p. El valor 4,5 cm usa p/f como aumento. En todos el error está en la razón usada para calcular el aumento lineal."
+ },
+ "1454c50d-37e1-df29-208c-acc4ff2c4c1f": {
+  "prompt": "Un espejo cóncavo tiene una distancia focal de 20 cm. Un objeto está a 80 cm del espejo. ¿A qué distancia del espejo se forma la imagen, en cm? (1/f = 1/p + 1/p′)",
+  "options": [
+   "26,67 cm",
+   "60 cm",
+   "100 cm",
+   "16 cm"
+  ],
+  "explanation": "Resolución: 1/p′ = 1/20 − 1/80 → p′ = 26,67 cm. El valor correcto es 26,67 cm. Los demás valores provienen de errores comunes de razonamiento: 60 cm resulta de restar las distancias en lugar de aplicar la ecuación de Gauss; 100 cm resulta de sumar las distancias en lugar de aplicar la ecuación de Gauss; 16 cm resulta de usar p + f en el denominador. Verificar qué concepto se aplica al enunciado antes de operar evita esas desviaciones."
+ },
+ "153af7ad-06c8-8541-8d66-432744198e2f": {
+  "prompt": "Una lente convergente delgada tiene una distancia focal de 20 cm. Un objeto real se coloca a 30 cm de la lente, sobre el eje principal. ¿Cuál es la distancia de la imagen a la lente?",
+  "options": [
+   "60,0 cm",
+   "12,0 cm",
+   "10,0 cm",
+   "50,0 cm"
+  ],
+  "explanation": "Por la ecuación de Gauss, 1/p' = 1/f − 1/p = 1/20 − 1/30 = 1/60, luego p' = 60,0 cm, imagen real. El valor 12,0 cm resulta de sumar 1/f y 1/p en lugar de restar. El valor 50,0 cm suma las distancias, sin usar la ecuación. El valor 10,0 cm supone que la imagen se forma a la mitad de la distancia focal, lo que no ocurre con un objeto fuera del foco."
+ },
+ "30a994e4-ddb4-5f19-61b8-414c3ecf202d": {
+  "prompt": "Una lupa es una lente convergente usada para leer letras muy pequeñas. ¿Cuáles son las características de la imagen obtenida y la posición del objeto respecto de la lente?",
+  "options": [
+   "Imagen virtual, invertida y menor que el objeto, con el objeto situado entre el foco y la lente.",
+   "Imagen real, invertida y mayor que el objeto, con el objeto situado entre el foco y la lente.",
+   "Imagen virtual, derecha y mayor que el objeto, con el objeto situado entre el foco y la lente.",
+   "Imagen real, derecha y mayor que el objeto, con el objeto situado más allá del doble de la distancia focal."
+  ],
+  "explanation": "Con el objeto entre el foco y la lente convergente, los rayos emergentes divergen; el ojo ve la prolongación de esos rayos, que forma una imagen virtual, derecha y ampliada. Una imagen real exigiría el objeto más allá del foco, y sería invertida. Una imagen menor es característica de una lente divergente, no de la lupa. Una imagen virtual invertida no existe en una lente delgada, y una imagen real derecha tampoco."
+ },
+ "3f2afb72-c5a9-5de0-a95c-be28b8576b51": {
+  "prompt": "Un espejo esférico cóncavo tiene una distancia focal de 20 cm. Un objeto se coloca a 30 cm del vértice del espejo, sobre el eje principal. ¿A qué distancia del espejo se forma la imagen?",
+  "options": [
+   "10 cm",
+   "12 cm",
+   "50 cm",
+   "60 cm"
+  ],
+  "explanation": "Por la ecuación de Gauss, 1/f = 1/p + 1/p', luego 1/p' = 1/20 − 1/30 = 1/60 y p' = 60 cm, imagen real e invertida, delante del espejo. El valor 12 cm resulta de tratar el espejo como convexo (f negativo). El valor 50 cm proviene de sumar f y p, lo que la ecuación no prevé. El valor 10 cm resulta de restar las distancias en lugar de usar los inversos."
+ },
+ "5e214d23-14ba-7e78-98c5-9bf967577be7": {
+  "prompt": "Un espejo esférico forma, de un objeto situado a 30 cm de su vértice, una imagen real e invertida del doble del tamaño del objeto. ¿Cuál es la distancia focal del espejo?",
+  "options": [
+   "20,0 cm",
+   "10,0 cm",
+   "60,0 cm",
+   "45,0 cm"
+  ],
+  "explanation": "El aumento −2 da p' = 60 cm. Por la ecuación de Gauss, 1/f = 1/30 + 1/60 = 1/20, y f = 20,0 cm. El valor 60,0 cm es la posición de la imagen, confundida con la distancia focal. El valor 45,0 cm es la media entre las posiciones del objeto y de la imagen. El valor 10,0 cm supone que el objeto está a tres distancias focales, lo que daría un aumento distinto de −2."
+ },
+ "66b0f30a-faf0-0297-7ddd-e68bcb606f6e": {
+  "prompt": "Un horno solar utiliza un espejo cóncavo parabólico para concentrar la luz del Sol, cuyos rayos llegan paralelos al eje, y la olla se fija en el foco. Si el radio de curvatura del espejo es 2,4 m, ¿a qué distancia del vértice debe quedar la olla?",
+  "options": [
+   "2,4 m",
+   "0,6 m",
+   "1,2 m",
+   "4,8 m"
+  ],
+  "explanation": "Los rayos paralelos al eje convergen en el foco, que está a f = R/2 = 1,2 m del vértice. El valor 2,4 m coloca la olla en el centro de curvatura, donde la luz no está concentrada. El valor 0,6 m divide el radio entre 4, como si f = R/4. El valor 4,8 m duplica el radio, alejando la olla más allá del centro."
+ },
+ "77ff8976-0a07-2690-4d55-040d0b6ef504": {
+  "prompt": "Un espejo cóncavo de distancia focal 30 cm se usa como espejo de afeitar: el rostro queda a 10 cm del vértice. ¿Cuál es el aumento lineal transversal, con signo positivo para imagen derecha?",
+  "options": [
+   "-1,5",
+   "3,0",
+   "0,7",
+   "1,5"
+  ],
+  "explanation": "La imagen queda en p' = −15 cm (virtual). El aumento es A = −p'/p = 1,5: derecha y una vez y media mayor que el rostro. El valor -1,5 cambia el signo, indicando imagen invertida, lo que solo ocurriría con el objeto más allá del foco. El valor 3,0 divide la distancia focal entre la del objeto, sin usar la posición de la imagen. El valor 0,7 invierte la razón y mantiene el signo, confundiendo el aumento con su recíproco."
+ },
+ "7ab7d08f-81d1-c2c3-c61e-701031531065": {
+  "prompt": "Un proyector de diapositivas usa una lente convergente de distancia focal 10 cm y produce la imagen nítida en una pantalla situada a 110 cm de la lente. ¿A qué distancia de la lente debe estar la diapositiva?",
+  "options": [
+   "120,0 cm",
+   "100,0 cm",
+   "11,0 cm",
+   "10,0 cm"
+  ],
+  "explanation": "La pantalla da la posición de la imagen real (p' = 110 cm). Gauss da 1/p = 1/10 − 1/110 = 10/110, luego p = 11,0 cm, ligeramente más allá del foco. El valor 10,0 cm supone la diapositiva exactamente en el foco, cuando la imagen iría al infinito. El valor 100,0 cm resta las distancias en lugar de usar la ecuación. El valor 120,0 cm suma las distancias, resultado sin sentido para la ecuación de Gauss."
+ },
+ "8e6d520c-d7a9-48d4-46ec-e14869150b4f": {
+  "prompt": "Los espejos retrovisores externos de muchos vehículos son convexos y llevan la inscripción de que los objetos están más cerca de lo que parecen. ¿Qué característica del espejo explica esta advertencia?",
+  "options": [
+   "La imagen es virtual, derecha y menor que el objeto, y el espejo ofrece un campo visual más amplio que el de un espejo plano.",
+   "La imagen es virtual, derecha y del mismo tamaño que el objeto, y el espejo ofrece el mismo campo visual que un espejo plano.",
+   "La imagen es real, invertida y menor que el objeto, y el espejo ofrece un campo visual más amplio que el de un espejo plano.",
+   "La imagen es virtual, derecha y mayor que el objeto, y el espejo ofrece un campo visual más estrecho que el de un espejo plano."
+  ],
+  "explanation": "El espejo convexo siempre forma una imagen virtual, derecha y menor; como la imagen está reducida, el conductor juzga el objeto más lejano, de ahí la advertencia, y el campo visual aumenta. Una imagen real e invertida no se da en un espejo convexo con objeto real. Una imagen mayor con campo estrecho describe un espejo cóncavo. Una imagen del mismo tamaño y un campo igual son la característica del espejo plano."
+ },
+ "92a10bb7-0ab1-9343-0268-f1dff64f8e14": {
+  "prompt": "Una lente convergente tiene una distancia focal de 24 cm. Un objeto se coloca a 34 cm de la lente. ¿A qué distancia de la lente se forma la imagen, en cm? (Use 1/f = 1/p + 1/p′.)",
+  "options": [
+   "58 cm",
+   "10 cm",
+   "14,07 cm",
+   "81,60 cm"
+  ],
+  "explanation": "Resolución: 1/p′ = 1/24 − 1/34 → p′ = 24·34/(34 − 24) = 81,60 cm. El valor correcto es 81,60 cm. Los demás valores provienen de errores comunes de razonamiento: 10 cm resulta de restar las distancias en lugar de aplicar la ecuación de Gauss; 58 cm resulta de sumar las distancias en lugar de aplicar la ecuación de Gauss; 14,07 cm resulta de sumar los inversos con el signo cambiado (usar p + f en el denominador). Verificar qué concepto se aplica al enunciado antes de operar evita esas desviaciones."
+ },
+ "abcda3b8-270b-5124-1b71-cff77703a56b": {
+  "prompt": "Un espejo esférico cóncavo tiene una distancia focal de 15 cm. Un objeto se coloca a 45 cm del vértice, sobre el eje principal. ¿Cuál es la posición de la imagen, con signo positivo para imagen real?",
+  "options": [
+   "60,0 cm",
+   "22,5 cm",
+   "-22,5 cm",
+   "30,0 cm"
+  ],
+  "explanation": "Por la ecuación de Gauss, 1/p' = 1/15 − 1/45 = 2/45, de modo que p' = 22,5 cm, imagen real, delante del espejo. El valor -22,5 cm tiene el módulo correcto, pero el signo invierte la naturaleza de la imagen. El valor 60,0 cm suma las distancias, sin usar la ecuación. El valor 30,0 cm toma la media entre la distancia focal y la del objeto, sin fundamento óptico."
+ },
+ "ae19f2d6-16de-7f6e-3a45-17fbe1f50215": {
+  "prompt": "Un espejo esférico convexo tiene un radio de curvatura de 60 cm. Un objeto real se coloca a 30 cm del vértice. Adoptando signo negativo para distancias del lado virtual, ¿cuál es la posición de la imagen?",
+  "options": [
+   "15,0 cm",
+   "60,0 cm",
+   "-15,0 cm",
+   "-30,0 cm"
+  ],
+  "explanation": "En el espejo convexo f = −R/2 = −30 cm. Por la ecuación de Gauss, 1/p' = −1/30 − 1/30 = −1/15, es decir, p' = -15,0 cm, imagen virtual detrás del espejo. El valor 15,0 cm tiene el signo cambiado, lo que indicaría una imagen real, imposible en los convexos. El valor -30,0 cm repite la distancia focal, como si la imagen se formara en el foco. El valor 60,0 cm es el radio de curvatura, que no es la posición de la imagen."
+ },
+ "bc3ead0a-8cff-2ab5-d432-0299a63314ce": {
+  "prompt": "Un oftalmólogo receta anteojos para hipermetropía con lente convergente de distancia focal igual a 25 cm. ¿Cuál es la vergencia (graduación) de esa lente, en dioptrías?",
+  "options": [
+   "-4,00 di",
+   "25,00 di",
+   "4,00 di",
+   "0,25 di"
+  ],
+  "explanation": "La vergencia es el inverso de la distancia focal en metros: V = 1/0,25 = 4,00 di, positiva por ser una lente convergente. El valor 0,25 di es la propia distancia focal en metros, sin invertir. El valor 25,00 di usa f en centímetros, sin convertir la unidad. El valor -4,00 di tiene el módulo correcto, pero signo negativo, típico de lente divergente, lo que contradice la lente convergente recetada."
+ },
+ "bfee3495-79b5-2750-468a-4a2a64624be2": {
+  "prompt": "Un espejo esférico cóncavo tiene un radio de curvatura de 60 cm. ¿Cuál es su distancia focal, en cm?",
+  "options": [
+   "90 cm",
+   "30 cm",
+   "60 cm",
+   "120 cm"
+  ],
+  "explanation": "Resolución: f = R/2 = 60/2 = 30 cm. El valor correcto es 30 cm. Los demás valores provienen de errores comunes de razonamiento: 60 cm resulta de confundir el radio de curvatura con la distancia focal; 120 cm resulta de multiplicar el radio por 2; 90 cm resulta de sumar el radio y la distancia focal. Verificar qué concepto se aplica al enunciado antes de operar evita esas desviaciones."
+ },
+ "d70a628e-9218-6bc0-017e-46cdcdf132c5": {
+  "prompt": "Un niño hipermétrope solo ve con nitidez objetos lejanos; al leer, la imagen se forma, en su ojo, detrás de la retina. ¿Qué lente corrige el problema y por qué?",
+  "options": [
+   "Lente divergente, que disminuye la convergencia de los rayos y acerca la imagen formada hacia la retina.",
+   "Lente convergente, que aumenta la convergencia de los rayos y lleva la imagen a la retina.",
+   "Lente convergente, que compensa un globo ocular alargado y aleja la imagen formada dentro del ojo.",
+   "Lente de caras paralelas, que desplaza lateralmente los rayos y corrige la posición de la imagen en la retina."
+  ],
+  "explanation": "En la hipermetropía el ojo converge poco para objetos cercanos; una lente convergente suma vergencia y adelanta la formación de la imagen sobre la retina. La divergente es la corrección de la miopía y alejaría aún más la imagen. El globo alargado es causa de la miopía, no de la hipermetropía. Una lámina de caras paralelas solo desplaza el rayo, sin alterar la convergencia del haz."
+ },
+ "ec493144-c024-bd02-3f83-7d7aa1422ba9": {
+  "prompt": "Una persona miope no ve con nitidez objetos más allá de 50 cm del ojo (punto remoto). Para ver con nitidez objetos lejanos, necesita una lente que forme la imagen de objetos en el infinito en ese punto remoto. ¿Cuál es la vergencia de la lente correctora, en dioptrías?",
+  "options": [
+   "-2,00 di",
+   "-0,50 di",
+   "2,00 di",
+   "-0,02 di"
+  ],
+  "explanation": "La lente debe tener el foco en el punto remoto, con imagen virtual del mismo lado del objeto: f = −0,5 m y V = 1/f = -2,00 di. El valor 2,00 di tiene signo contrario, de lente convergente, que agravaría la miopía. El valor -0,50 di usa la distancia en metros como si fuera la vergencia, sin invertir. El valor -0,02 di invierte el valor en centímetros, sin convertir a metros."
+ },
+ "f47535f6-a4cf-ff08-5821-90f961b528ed": {
+  "prompt": "Un objeto de 4 cm de altura se coloca a 15 cm de una lente convergente de distancia focal 10 cm. Considerando la altura positiva cuando la imagen es derecha, ¿cuál es la altura de la imagen?",
+  "options": [
+   "-12,0 cm",
+   "-8,0 cm",
+   "8,0 cm",
+   "-2,0 cm"
+  ],
+  "explanation": "La imagen queda en p' = 30 cm, y el aumento es A = −p'/p = −2. La altura es 4 × (−2) = -8,0 cm, con signo negativo por ser invertida (imagen real). El valor 8,0 cm olvida registrar la inversión. El valor -2,0 cm es el propio aumento, sin multiplicar por la altura del objeto. El valor -12,0 cm divide entre f en lugar de p, al calcular el aumento."
+ },
+ "fa66fb43-bb22-f8e5-28d7-fc46a23b7aee": {
+  "prompt": "Un objeto real se coloca exactamente sobre el centro de curvatura de un espejo esférico cóncavo, de radio R. ¿Qué afirmación describe correctamente la imagen?",
+  "options": [
+   "La imagen es real, invertida y menor que el objeto, y se forma entre el foco y el centro de curvatura del espejo.",
+   "La imagen es real, invertida, del mismo tamaño que el objeto y se forma en el propio centro de curvatura.",
+   "La imagen es virtual, derecha y mayor que el objeto, y se forma detrás del vértice del espejo cóncavo usado.",
+   "La imagen no se forma, pues los rayos reflejados salen paralelos al eje principal después de la reflexión."
+  ],
+  "explanation": "Con p = R = 2f, la ecuación de Gauss da p' = 2f = R y el aumento vale −1: imagen real, invertida y del mismo tamaño, en el mismo punto. La imagen menor entre el foco y el centro se da cuando el objeto está más allá del centro. Una imagen virtual mayor exige el objeto entre el foco y el vértice. Los rayos reflejados paralelos al eje se dan cuando el objeto está sobre el foco."
+ },
+ "fce04b21-54c5-7305-6c2d-375f4b3aab66": {
+  "prompt": "Un maquillador busca un espejo que proporcione una imagen ampliada del rostro, manteniéndola derecha. ¿Qué elección de espejo y de posición cumple este requisito?",
+  "options": [
+   "Espejo cóncavo, con el rostro colocado más allá del centro de curvatura, de modo que la imagen sea virtual, derecha y mayor.",
+   "Espejo cóncavo, con el rostro colocado entre el foco y el vértice, de modo que la imagen sea virtual, derecha y mayor.",
+   "Espejo cóncavo, con el rostro colocado exactamente sobre el foco, de modo que la imagen sea real, invertida y mayor.",
+   "Espejo convexo, con el rostro colocado en cualquier posición frente a él, de modo que la imagen sea virtual, derecha y mayor."
+  ],
+  "explanation": "El cóncavo con el objeto entre el foco y el vértice produce una imagen virtual, derecha y ampliada. Con el rostro más allá del centro de curvatura la imagen es real, invertida y menor, no virtual y mayor. El convexo solo genera imágenes reducidas. Con el objeto sobre el foco los rayos reflejados salen paralelos, y no se forma imagen real a distancia finita."
+ },
+ "2e42aac7-a8ff-b90e-7e25-70a379e4a986": {
+  "prompt": "El reciclaje de latas de aluminio se considera ambientalmente ventajoso. Desde el punto de vista químico y energético, la principal razón es que el reciclaje",
+  "options": [
+   "evita que el aluminio se descomponga en el suelo en alúmina, que contamina las aguas subterráneas",
+   "prescinde de la electrólisis de la alúmina, que gasta mucha energía, pues el metal solo se refunde",
+   "elimina el oxígeno de la aleación en la fusión y da un metal más puro que el extraído de la bauxita",
+   "convierte el aluminio en hierro, que exige menos energía en la etapa de fabricación siguiente"
+  ],
+  "explanation": "El aluminio se obtiene de la alúmina (Al₂O₃) por electrólisis, proceso que consume mucha energía eléctrica. El metal de la lata ya está reducido, y basta fundirlo, con un gran ahorro de energía y de materia prima. La fusión no purifica el metal en comparación con el de la bauxita. No hay conversión de aluminio en hierro. El aluminio forma una capa de óxido protectora y no se descompone de modo que contamine las aguas subterráneas."
+ },
+ "3eac8fb9-4e2c-2deb-22ef-3558a41913ff": {
+  "prompt": "Cerca de centrales que queman carbón y fueloil con alto contenido de azufre, se observó que la lluvia empezó a corroer estatuas de mármol y a acidificar lagos. ¿Cuál es el principal contaminante responsable de este efecto y la transformación que lo explica?",
+  "options": [
+   "CO, que se une al agua en la atmósfera formando ácido fórmico en gran cantidad",
+   "SO₂, que reacciona con agua y oxígeno en la atmósfera formando ácido sulfúrico",
+   "CFCs, que reaccionan con el agua en la atmósfera formando ácido clorhídrico y fluorhídrico",
+   "CH₄, que reacciona con el oxígeno en la atmósfera formando ácido carbónico concentrado"
+  ],
+  "explanation": "La quema del combustible con azufre libera SO₂, que, al reaccionar con oxígeno y agua de la atmósfera, forma ácido sulfúrico (y los óxidos de nitrógeno forman ácido nítrico), fuertemente ácido y capaz de atacar el carbonato de calcio del mármol. Los CFCs destruyen la capa de ozono y no acidifican la lluvia. El metano contribuye al efecto invernadero. El CO es tóxico por unirse a la hemoglobina, y no es el principal causante de la acidez de la lluvia."
+ },
+ "66df7cd5-a5cf-90a3-9e1c-8c655894d20f": {
+  "prompt": "Se recolectaron dos muestras de lluvia: una con pH 4, en una región industrial, y otra con pH 6, en una región rural. Considerando pH = -log[H⁺], la concentración de iones H⁺ en la muestra de pH 4 es mayor que en la de pH 6 en",
+  "options": [
+   "1,5 veces",
+   "100 veces",
+   "2 veces",
+   "10 veces"
+  ],
+  "explanation": "La escala de pH es logarítmica: cada unidad menos multiplica por 10 la concentración de H⁺. Entre pH 6 y pH 4 hay dos unidades, de modo que la razón es 10² = 100. Responder 2 trata la escala como lineal, usando la diferencia de los valores. Responder 10 considera solo una unidad de diferencia. Responder 1,5 divide 6 entre 4, lo que no tiene sentido en una escala logarítmica."
+ },
+ "777ed7ff-8664-6c0a-c8fb-a7c3a836a9b8": {
+  "prompt": "En regiones industriales, la lluvia puede tener un pH muy inferior al de la lluvia natural. El principal origen de este fenómeno, asociado a la quema de combustibles fósiles con azufre, es",
+  "options": [
+   "la disolución del CO₂ en exceso, que por sí solo reduce el pH de la lluvia a valores cercanos a 2",
+   "la emisión de CFCs, que reaccionan con el agua de lluvia formando ácido clorhídrico",
+   "la evaporación de aguas marinas, que lanza NaCl a la atmósfera y acidifica la lluvia",
+   "la oxidación del SO₂ emitido a SO₃, que reacciona con el agua de lluvia formando ácido sulfúrico"
+  ],
+  "explanation": "La quema de combustibles con azufre libera SO₂, oxidado a SO₃, que con el agua forma H₂SO₄, ácido fuerte que reduce mucho el pH. El CO₂ forma ácido carbónico, débil, y lleva el pH de la lluvia natural a cerca de 5,6, lejos de 2. Los CFCs afectan la capa de ozono y no son una fuente relevante de acidez. El NaCl es una sal de ácido y base fuertes, y no altera de modo significativo el pH de la lluvia."
+ },
+ "b3e95d89-09bc-c3d2-eb34-69d26b50a538": {
+  "prompt": "La reducción de la capa de ozono estratosférica está asociada al uso, en el pasado, de CFCs en aerosoles y refrigeradores. El mecanismo principal involucrado es",
+  "options": [
+   "la ruptura del CFC por la radiación UV libera átomos de cloro, que catalizan la descomposición del O₃ en O₂",
+   "la reacción directa del CFC con el O₂, que consume el oxígeno e impide la formación de O₃",
+   "la disolución del CFC en vapor de agua, formando un ácido que corroe la capa de ozono",
+   "la absorción de calor por el CFC, que calienta la estratosfera y convierte O₃ en O₂"
+  ],
+  "explanation": "En la estratosfera, la radiación UV rompe el enlace C-Cl de los CFCs y libera átomos de cloro, que reaccionan con O₃ y se regeneran, de modo que cada átomo destruye muchas moléculas, como un catalizador. El calentamiento por absorción de calor es característico del efecto invernadero, otro fenómeno. La formación de O₃ depende de O₂ y UV, y el CFC no consume O₂. La estratosfera es muy seca, y no hay formación de ácido corrosivo."
+ },
+ "cf1a3e58-6ae4-2cb9-d4b5-3fff76facfb1": {
+  "prompt": "El agua de lluvia en regiones sin contaminación presenta un pH de alrededor de 5,6, es decir, levemente ácido. ¿Cuál es la causa más adecuada de este hecho?",
+  "options": [
+   "El agua de lluvia es pura, y valores de pH por debajo de 7 solo se dan por la presencia de metales pesados.",
+   "El nitrógeno presente en el aire forma una base débil en el agua de lluvia, que reduce el pH hasta 5,6.",
+   "El oxígeno atmosférico reacciona con el agua y forma ácido sulfúrico, que vuelve la lluvia naturalmente ácida.",
+   "El CO₂ atmosférico se disuelve en el agua y forma ácido carbónico, que se ioniza y libera iones H⁺."
+  ],
+  "explanation": "El CO₂ del aire se disuelve en el agua de lluvia: CO₂ + H₂O <=> H₂CO₃, un ácido débil que se ioniza y libera H⁺, llevando el pH a cerca de 5,6 incluso sin contaminación. El oxígeno no forma ácido sulfúrico, pues falta azufre; este proviene del SO₂ y del SO₃ de la quema de combustibles, y da lugar a la lluvia ácida propiamente dicha (pH menor). Una base reduciría la acidez, no la aumentaría. La lluvia en equilibrio con el aire nunca es agua pura, y los metales pesados no son la causa de esta acidez natural."
+ },
+ "4122a5ce-331e-85ad-05b8-cef358d1c1a6": {
+  "prompt": "La leche de magnesia, suspensión de Mg(OH)₂, neutraliza el exceso de ácido clorhídrico del estómago. La ecuación balanceada de esta neutralización es",
+  "options": [
+   "Mg(OH)₂ + 2 HCl → MgCl + 2 H₂O",
+   "Mg(OH)₂ + 2 HCl → MgCl₂ + 2 H₂O",
+   "Mg(OH)₂ + 2 HCl → MgCl₂ + H₂",
+   "Mg(OH)₂ + HCl → MgCl + H₂O"
+  ],
+  "explanation": "Ácido más base forma sal y agua. El magnesio tiene carga 2+ y el cloruro 1-, así que la sal es MgCl₂, y la cuenta de átomos cierra con 2 HCl y 2 H₂O. Las fórmulas con MgCl no respetan la neutralidad de la sal. Liberar H₂ es característico de un metal que reacciona con un ácido, y no de una base neutralizada, además de que la ecuación no queda balanceada en hidrógeno y oxígeno."
+ },
+ "9e955017-3cab-ec00-927c-8279b8e586d6": {
+  "prompt": "La cal viva (CaO) se añade a suelos ácidos y se usa para encalar paredes. Al reaccionar con agua, forma Ca(OH)₂, y la solución obtenida colorea de rosa la fenolftaleína. Este comportamiento clasifica al CaO como",
+  "options": [
+   "óxido anfótero, que reacciona con ácidos y bases, pero no reacciona con agua",
+   "óxido ácido, que reacciona con agua formando ácido y con bases formando sal",
+   "óxido básico, que reacciona con agua formando base y con ácidos formando sal",
+   "óxido neutro, que no reacciona con agua, ácidos ni bases"
+  ],
+  "explanation": "La formación de Ca(OH)₂ en agua, base que vuelve rosa la fenolftaleína, caracteriza un óxido básico, típico de metales alcalinos y alcalinotérreos; también neutraliza ácidos formando sal y agua. Un óxido ácido formaría ácido en agua, como el SO₃. Los óxidos anfóteros, como el ZnO, no reaccionan con agua. Los óxidos neutros, como el CO, no reaccionan con agua, ácidos ni bases, y el CaO sí reacciona."
+ },
+ "b9e7c9a0-3675-6971-824e-7c5fb40e382a": {
+  "prompt": "La lejía contiene hipoclorito de sodio, sal del ácido hipocloroso (HClO), usado como desinfectante. La fórmula de esta sal y el número de oxidación del cloro en ella son",
+  "options": [
+   "NaClO₂, con Nox del cloro igual a +3",
+   "NaClO, con Nox del cloro igual a +1",
+   "NaCl, con Nox del cloro igual a -1",
+   "NaClO₃, con Nox del cloro igual a +5"
+  ],
+  "explanation": "El prefijo hipo indica el menor Nox entre los oxianiones de cloro: en NaClO, Na es +1 y O es -2, luego el cloro es +1. El clorito, NaClO₂, tiene cloro +3. El clorato, NaClO₃, tiene cloro +5. El cloruro, NaCl, no tiene oxígeno y el cloro es -1; se trata de la sal de cocina, y no del desinfectante."
+ },
+ "c4e715c4-406c-b838-070f-4d41c5a5547f": {
+  "prompt": "Una lámina de hierro sumergida en una solución azul de sulfato de cobre(II) queda recubierta por una capa rojiza, y la solución pierde gradualmente el color azul. Este resultado se explica porque",
+  "options": [
+   "el hierro actúa como catalizador y no sufre alteración, mientras el Cu²⁺ se descompone",
+   "el hierro es más reactivo que el cobre: se oxida a Fe²⁺ y reduce el Cu²⁺ a cobre metálico",
+   "el cobre es más reactivo que el hierro y desplaza al hierro, que se deposita en la lámina",
+   "ocurre una doble sustitución con formación de sulfato de hierro sólido, de color rojizo"
+  ],
+  "explanation": "En la serie de reactividad, el hierro está por encima del cobre: Fe + Cu²⁺ → Fe²⁺ + Cu. El cobre depositado es rojo anaranjado, y el azul desaparece porque se consumen los iones Cu²⁺. Si el cobre fuera más reactivo, no le ocurriría nada al hierro. La doble sustitución entre sales no explica el depósito metálico, y el sulfato de hierro(II) es soluble. El hierro es un reactivo y pasa a Fe²⁺, por lo tanto no es un catalizador."
+ },
+ "dc0ef75e-321f-225b-b3ab-11e08f2d46a6": {
+  "prompt": "El óxido de calcio (cal viva, CaO) se añade al agua en las obras y reacciona formando Ca(OH)₂. Este comportamiento permite clasificar el CaO como:",
+  "options": [
+   "óxido básico, pues reacciona con agua formando una base.",
+   "óxido ácido, pues reacciona con agua formando un ácido.",
+   "óxido neutro, pues no reacciona con agua ni con ácidos o bases.",
+   "peróxido, pues posee oxígeno en un estado de oxidación -1."
+  ],
+  "explanation": "Los óxidos de metales alcalinos y alcalinotérreos, como el CaO, reaccionan con agua formando bases (CaO + H₂O -> Ca(OH)₂) y con ácidos formando sales: son óxidos básicos. Los óxidos ácidos, en general de no metales como SO₃ y CO₂, forman ácidos al reaccionar con agua. Los óxidos neutros, como el CO, no reaccionan con agua. Los peróxidos contienen el grupo O₂ con oxígeno de Nox -1, lo que no es el caso del CaO, en el que el oxígeno tiene Nox -2."
+ },
+ "063c5f5e-f59e-13c8-5bd9-1e062b957a60": {
+  "prompt": "El propeno reacciona con HBr, y el producto principal sigue la regla de Markovnikov: el hidrógeno se une al carbono del doble enlace que ya tiene más hidrógenos. El producto principal de la reacción es el",
+  "options": [
+   "2,2-dibromopropano",
+   "2-bromopropano",
+   "1-bromopropano",
+   "1,2-dibromopropano"
+  ],
+  "explanation": "En CH₂=CH-CH₃ el carbono 1 tiene dos hidrógenos, y el carbono 2 tiene uno. El H se adiciona al carbono 1 y el bromo al carbono 2, formando CH₃-CHBr-CH₃, el 2-bromopropano. El 1-bromopropano sería el producto contrario a la regla. Los dibromopropanos exigirían dos moléculas de bromo y una reacción con Br₂, y no con HBr, pues la adición de HBr introduce un único átomo de bromo."
+ },
+ "0a94b6a5-99fa-6e33-dfab-380349e81ca1": {
+  "prompt": "El ácido acético reacciona con el etanol, en medio ácido y con calentamiento, formando acetato de etilo (aroma a fruta) y agua. Esta reacción se clasifica como:",
+  "options": [
+   "combustión, reacción con oxígeno que forma dióxido de carbono y agua.",
+   "hidrogenación, reacción de adición de H₂ a un doble enlace carbono-carbono.",
+   "esterificación, reacción entre ácido carboxílico y alcohol que produce éster y agua.",
+   "saponificación, reacción de un éster con base fuerte que produce sal y alcohol."
+  ],
+  "explanation": "La reacción de un ácido carboxílico con un alcohol, con formación de éster y agua, es la esterificación. La hidrogenación es la adición de H₂ a insaturaciones, y aquí no hay doble enlace C=C. La saponificación es la hidrólisis básica de un éster, la reacción inversa en condiciones diferentes, que produce sal de ácido carboxílico y alcohol. La combustión exigiría oxígeno como reactivo y liberaría CO₂ y H₂O, lo que no ocurre en este caso."
+ },
+ "0af3250a-2bd8-2afe-d731-ee0ea10ed1cc": {
+  "prompt": "El reciclaje mecánico consiste en fundir y volver a moldear el plástico usado. Es viable para el polietileno, pero inviable para la baquelita, usada en mangos de ollas. Esta diferencia se explica porque",
+  "options": [
+   "el polietileno tiene enlaces cruzados fuertes entre las cadenas, que se rompen con el calor",
+   "el polietileno tiene cadenas sin enlaces cruzados y se ablanda; la baquelita forma una red que no funde",
+   "el polietileno es un polímero de condensación y la baquelita es de adición, y solo los de condensación funden",
+   "la baquelita tiene cadenas lineales cortas, que se descomponen antes de cualquier calentamiento"
+  ],
+  "explanation": "El polietileno es termoplástico: sus cadenas, sin enlaces cruzados, se deslizan unas sobre otras con el calentamiento y permiten un nuevo moldeado. La baquelita es termoestable: forma una red tridimensional de enlaces covalentes que se descompone antes de fundir. El tipo de reacción de formación no determina si funde. La baquelita no tiene cadenas lineales cortas. Los enlaces cruzados fuertes son de la baquelita, y no del polietileno."
+ },
+ "1769ab06-ec09-c3f3-42e8-3ca5b6001b3c": {
+  "prompt": "El caucho natural, poliisopreno, es poco resistente y pegajoso. En la vulcanización, se calienta con azufre, y el material se vuelve más elástico y resistente, como en los neumáticos. En este proceso, el azufre actúa",
+  "options": [
+   "como catalizador, sin incorporarse al caucho al final del proceso de calentamiento",
+   "formando puentes entre cadenas vecinas, que aumentan la resistencia y la elasticidad",
+   "rompiendo las cadenas en unidades menores, que dejan el caucho más blando y pegajoso",
+   "saturando todos los dobles enlaces y convirtiendo el caucho en polietileno común"
+  ],
+  "explanation": "Los puentes de azufre unen cadenas vecinas (enlaces cruzados), limitando el deslizamiento entre ellas y haciendo que el material vuelva a su forma original tras un esfuerzo. Romper cadenas reduciría la resistencia. El azufre no convierte el caucho en polietileno, y solo se usa una parte de los dobles enlaces. El azufre queda incorporado al material en los puentes y no actúa como catalizador."
+ },
+ "244ac66f-4e55-c0ee-40fe-a975d524ac6a": {
+  "prompt": "Los quitaesmaltes y los pegamentos contienen solventes como la butanona. La fórmula estructural de la butanona es",
+  "options": [
+   "CH₃-CH₂-CH₂-CHO",
+   "CH₃-CH₂-CH(OH)-CH₃",
+   "CH₃-CH₂-CH₂-COOH",
+   "CH₃-CO-CH₂-CH₃"
+  ],
+  "explanation": "El sufijo -ona indica cetona, con un carbonilo unido a dos carbonos; en CH₃-CO-CH₂-CH₃ el carbonilo está en el segundo carbono de una cadena de cuatro. La fórmula con CHO terminal es de un aldehído (butanal). La fórmula con OH en un carbono saturado es de un alcohol (butan-2-ol). La fórmula con COOH terminal es de un ácido carboxílico (ácido butanoico)."
+ },
+ "2a6dd372-17a2-762c-5be5-665d1a23951c": {
+  "prompt": "El propeno, CH₂=CH-CH₃, es la materia prima del polipropileno. Considerando todos los enlaces presentes en la molécula, el número de enlaces sigma (σ) y pi (π) es, respectivamente,",
+  "options": [
+   "8 sigma y 1 pi",
+   "7 sigma y 2 pi",
+   "9 sigma y 1 pi",
+   "8 sigma y 2 pi"
+  ],
+  "explanation": "El doble enlace C=C contiene un sigma y un pi. Se suman un sigma del enlace simple C-C y seis sigmas de los enlaces C-H, con un total de 8 sigmas y 1 pi. Dar 9 sigmas es contar el doble enlace como dos sigmas además del pi. Dar 2 pi supone un segundo enlace pi que no existe, pues solo hay un doble enlace. Dar 7 sigmas olvida uno de los enlaces C-H o el enlace simple C-C."
+ },
+ "2af9a975-cbb6-0c13-02aa-199dcbf9b60e": {
+  "prompt": "El ácido acético, presente en el vinagre, tiene fórmula CH₃-COOH. Su grupo funcional está formado por un carbonilo (C=O) y un hidroxilo (-OH) unidos al mismo carbono. Este grupo se denomina carboxilo y caracteriza la función",
+  "options": [
+   "cetona, pues posee un carbonilo entre dos carbonos.",
+   "ácido carboxílico, pues el carboxilo está en el extremo de la cadena.",
+   "alcohol, pues posee un hidroxilo unido al carbono.",
+   "éster, pues posee oxígeno unido a otro grupo de carbono."
+  ],
+  "explanation": "El grupo -COOH, carbonilo e hidroxilo en el mismo carbono, define los ácidos carboxílicos. La opción \"alcohol, pues posee un hidroxilo unido al carbono\" ignora el carbonilo: en el alcohol, el hidroxilo está en un carbono saturado, sin C=O. La opción \"cetona, pues posee un carbonilo entre dos carbonos\" describe la cetona, en la que el carbonilo está entre dos carbonos y sin hidroxilo. La opción \"éster, pues posee oxígeno unido a otro grupo de carbono\" describe el éster, en el que el hidrógeno del hidroxilo fue sustituido por un grupo de carbono (-COO-R)."
+ },
+ "314260e2-6e15-9493-2ea6-38240ee77f4b": {
+  "prompt": "El etanol, usado como combustible y en bebidas, tiene fórmula estructural CH₃-CH₂-OH. El grupo funcional presente en su molécula, unido a un carbono saturado, caracteriza la función",
+  "options": [
+   "éter, cuyo grupo es un oxígeno entre dos carbonos.",
+   "alcohol, cuyo grupo funcional es el hidroxilo (-OH).",
+   "ácido carboxílico, cuyo grupo es -COOH.",
+   "aldehído, cuyo grupo funcional es -CHO."
+  ],
+  "explanation": "Un alcohol tiene el grupo hidroxilo (-OH) unido a un carbono saturado, como en el etanol. La opción \"éter, cuyo grupo es un oxígeno entre dos carbonos\" describe el éter, con un oxígeno entre dos carbonos (C-O-C), distinto del -OH terminal. La opción \"ácido carboxílico, cuyo grupo es -COOH\" exigiría el carboxilo, formado por carbonilo e hidroxilo en el mismo carbono. La opción \"aldehído, cuyo grupo funcional es -CHO\" exigiría el carbonilo en el extremo de la cadena, con hidrógeno unido al carbono del grupo."
+ },
+ "3b3fde86-4642-ddcb-e67d-1bac50d06bf0": {
+  "prompt": "Muchos aromas de frutas se deben a ésteres, como el acetato de etilo (CH₃-COO-CH₂-CH₃). En un éster, el grupo funcional es -COO-, unido a grupos de carbono a ambos lados. Este compuesto puede formarse por la reacción entre",
+  "options": [
+   "un aldehído y una cetona, con liberación de gas oxígeno.",
+   "una amina y un alcohol, con formación de una amida.",
+   "un ácido carboxílico y un alcohol, con liberación de agua.",
+   "dos ácidos carboxílicos, con liberación de agua."
+  ],
+  "explanation": "La esterificación es la reacción entre ácido carboxílico y alcohol, que produce éster y agua; en el ejemplo, ácido acético y etanol. La opción \"un aldehído y una cetona, con liberación de gas oxígeno\" no corresponde a ninguna ruta de formación de ésteres. La opción \"una amina y un alcohol, con formación de una amida\" cita una amina, que formaría amida con un ácido, no con un alcohol. La opción \"dos ácidos carboxílicos, con liberación de agua\" parte de dos ácidos, y no hay grupo -OR para componer el éster, pues falta el alcohol."
+ },
+ "3ed212d0-5545-841a-3d4c-ff4f24dce37f": {
+  "prompt": "La reacción de sustitución del propano con cloro, bajo luz ultravioleta, cambia un único hidrógeno por un átomo de cloro. El número de productos monoclorados diferentes, isómeros de posición, que pueden formarse es",
+  "options": [
+   "8, uno por cada hidrógeno de la molécula",
+   "3, uno por cada carbono de la cadena",
+   "1, pues todos los hidrógenos son equivalentes",
+   "2, el 1-cloropropano y el 2-cloropropano"
+  ],
+  "explanation": "El propano tiene hidrógenos en dos entornos: seis en los carbonos de los extremos, equivalentes entre sí, y dos en el carbono central. Resultan dos productos, 1-cloropropano y 2-cloropropano. Contar uno por carbono ignora que los extremos son iguales. Decir que todos los hidrógenos son equivalentes ignora la diferencia entre carbono primario y secundario. Contar uno por hidrógeno no considera la simetría de la molécula."
+ },
+ "40a835e9-f926-fb50-82aa-a428f51c9834": {
+  "prompt": "Las botellas de PET se fabrican con poli(tereftalato de etileno), obtenido por la reacción entre el ácido tereftálico (un diácido) y el etilenglicol (un dialcohol). El enlace que une las unidades repetidas y lo que se libera en la reacción son, respectivamente,",
+  "options": [
+   "enlace amida, con liberación de agua",
+   "enlace éster, con liberación de agua",
+   "enlace éster, sin liberación de subproducto",
+   "enlace éter, con liberación de hidrógeno"
+  ],
+  "explanation": "Ácido carboxílico y alcohol reaccionan formando éster, con eliminación de agua, y la repetición de esta reacción entre diácido y dialcohol origina un poliéster. El enlace amida resulta de la reacción entre ácido y amina, como en el nailon. Sin subproducto sería una polimerización por adición, que no es el caso. Un enlace éter con liberación de hidrógeno no corresponde a ninguna reacción entre estos grupos."
+ },
+ "47681a9d-ace9-60de-bc22-862d8e5415db": {
+  "prompt": "Las bolsas plásticas comunes son de polietileno, formado por la unión de muchas moléculas de eteno (CH₂=CH₂). Esta reacción de formación del polímero se clasifica como",
+  "options": [
+   "copolimerización, pues involucra dos monómeros diferentes",
+   "transesterificación, con liberación de alcohol en cada enlace",
+   "polimerización por adición, sin formación de subproducto",
+   "polimerización por condensación, con liberación de agua en cada enlace"
+  ],
+  "explanation": "En el polietileno, los dobles enlaces del eteno se abren y los monómeros se unen en secuencia, sin pérdida de átomos: es una poliadición. En la condensación, cada enlace formado libera una molécula pequeña, como el agua, lo que no ocurre aquí. La copolimerización exige dos monómeros diferentes, y aquí solo hay eteno. La transesterificación involucra ésteres y alcoholes, funciones ausentes en el eteno."
+ },
+ "4886dc94-a2fa-cf59-7584-1989012f40fd": {
+  "prompt": "El etanol (CH₃CH₂OH) y el éter dimetílico (CH₃OCH₃) tienen la misma fórmula molecular, C₂H₆O, pero propiedades muy diferentes. ¿Qué tipo de isomería existe entre ellos?",
+  "options": [
+   "Isomería geométrica, pues los dos compuestos tienen dobles enlaces con grupos en lados opuestos.",
+   "Isomería de cadena, pues las cadenas carbonadas de los dos compuestos tienen tamaños diferentes.",
+   "Isomería de posición, pues el grupo funcional ocupa posiciones distintas en la misma cadena.",
+   "Isomería de función, pues pertenecen a funciones orgánicas diferentes, alcohol y éter."
+  ],
+  "explanation": "Cuando compuestos de igual fórmula molecular pertenecen a funciones orgánicas diferentes, como el alcohol (grupo OH) y el éter (grupo C-O-C), hay isomería de función. En los dos casos hay dos carbonos, de modo que la isomería no es de cadena. En la de posición, el grupo funcional es el mismo y cambia de lugar, lo que no ocurre aquí. La geométrica exige un doble enlace o un anillo, y ninguno de los dos compuestos los posee."
+ },
+ "528f8b34-49ea-ea9f-99b8-4f561bc56742": {
+  "prompt": "Al gas de cocina, inodoro, se le añade un compuesto de olor fuerte, como el etanotiol (CH₃CH₂SH), para que se perciban las fugas. El grupo funcional característico de este compuesto es el",
+  "options": [
+   "sulfonato (-SO₃H), con azufre unido a tres oxígenos",
+   "alcohol (-OH), con oxígeno unido a un carbono saturado",
+   "tiol (-SH), análogo azufrado del grupo hidroxilo",
+   "éter (-O-), con oxígeno entre dos carbonos"
+  ],
+  "explanation": "En los tioles el azufre sustituye al oxígeno del hidroxilo, formando el grupo -SH, responsable del olor intenso. El alcohol tiene oxígeno en lugar de azufre. En el éter, el oxígeno está entre dos carbonos. El grupo sulfonato tiene tres oxígenos unidos al azufre y no corresponde a la fórmula CH₃CH₂SH, que tiene un único átomo de azufre unido a hidrógeno."
+ },
+ "60a226a0-bf42-7f33-965e-359806f29d45": {
+  "prompt": "La trimetilamina, (CH₃)₃N, es responsable del olor característico del pescado en descomposición. En cuanto a su clasificación, se trata de una",
+  "options": [
+   "amida terciaria, pues el nitrógeno está unido a tres grupos metilo",
+   "amina secundaria, pues el nitrógeno está unido a dos carbonos y a un hidrógeno",
+   "amina terciaria, pues el nitrógeno está unido a tres carbonos",
+   "amina primaria, pues posee un único átomo de nitrógeno"
+  ],
+  "explanation": "Las aminas se clasifican por el número de carbonos unidos al nitrógeno: uno (primaria), dos (secundaria) o tres (terciaria). En la trimetilamina son tres metilos. El número de átomos de nitrógeno no define la clase. En la amina secundaria hay un hidrógeno unido al nitrógeno, ausente aquí. Una amida exigiría un carbonilo unido al nitrógeno, que no existe en este compuesto."
+ },
+ "6c445bff-ab88-56e9-12a1-00da1125ab3f": {
+  "prompt": "El butanoato de etilo, éster con aroma a piña, se obtiene por la reacción entre un ácido carboxílico y un alcohol en medio ácido. Para obtenerlo, los reactivos son",
+  "options": [
+   "ácido etanoico y butan-1-ol, con formación de agua como subproducto",
+   "ácido butanoico y etanol, con formación de agua como subproducto",
+   "ácido butanoico y etanal, con formación de agua como subproducto",
+   "butanal y etanol, con formación de agua como subproducto"
+  ],
+  "explanation": "En el nombre de un éster, la primera parte proviene del ácido (butanoato, de cuatro carbonos) y la segunda del alcohol (etilo, de dos carbonos), y la esterificación libera agua. Ácido etanoico con butanol daría etanoato de butilo, otro éster. El butanal es un aldehído, que no forma éster con alcohol por este mecanismo. El etanal es un aldehído y no un alcohol, por lo tanto tampoco forma el éster pedido."
+ },
+ "7bfb1103-2d79-fd59-0ba7-0ba790052012": {
+  "prompt": "¿Cuál es el nombre oficial (IUPAC) del hidrocarburo de fórmula estructural CH₃-CH₂-CH(CH₃)-CH₂-CH₃?",
+  "options": [
+   "3-metilhexano, pues la cadena principal tiene seis carbonos y el metilo está en el carbono 3.",
+   "2-metilpentano, pues la cadena principal tiene cinco carbonos y el metilo está en el carbono 2.",
+   "3-metilpentano, pues la cadena principal tiene cinco carbonos y el metilo está en el carbono 3.",
+   "2-etilbutano, pues la cadena principal tiene cuatro carbonos y hay un etilo en el carbono 2."
+  ],
+  "explanation": "La cadena continua más larga tiene cinco carbonos (pentano), y la ramificación metilo está en el carbono central, el tercero, tanto contando desde la izquierda como desde la derecha: 3-metilpentano. En 2-etilbutano, se elige una cadena principal menor que la más larga, lo que contradice la regla. En 2-metilpentano, el metilo quedaría en un carbono distinto del que muestra la fórmula. En 3-metilhexano, habría un carbono más de los que contiene el compuesto."
+ },
+ "82bdbecc-84d9-4189-fa1e-36f6604a8a00": {
+  "prompt": "El paracetamol es un analgésico cuyo anillo bencénico tiene, en posiciones opuestas, un grupo -OH y un grupo -NH-CO-CH₃. Las funciones orgánicas correspondientes a esos grupos son, respectivamente,",
+  "options": [
+   "alcohol y amida",
+   "alcohol y amina",
+   "fenol y amina",
+   "fenol y amida"
+  ],
+  "explanation": "Un hidroxilo unido directamente a un carbono del anillo aromático caracteriza al fenol. El nitrógeno unido a un carbonilo (-NH-CO-) forma una amida. Llamar alcohol al hidroxilo ignora que está unido al anillo, y no a un carbono saturado. Llamar amina al grupo nitrogenado ignora el carbonilo vecino, que cambia el comportamiento químico del nitrógeno."
+ },
+ "976ce0f7-ebf5-23ff-cbe0-9842a28e7468": {
+  "prompt": "El ácido láctico, CH₃-CH(OH)-COOH, se acumula en los músculos durante ejercicios intensos. Sobre su isomería óptica, es correcto afirmar que",
+  "options": [
+   "el carbono central es quiral, pero los dos enantiómeros desvían la luz polarizada en el mismo sentido",
+   "el carbono central es quiral, y los dos enantiómeros desvían la luz polarizada en sentidos opuestos",
+   "no hay carbono quiral, pues el carbono central tiene un hidrógeno unido, y la molécula es ópticamente inactiva",
+   "hay dos carbonos quirales, pues el hidroxilo y el carboxilo generan, cada uno, un centro asimétrico"
+  ],
+  "explanation": "El carbono central se une a cuatro grupos diferentes (H, OH, CH₃ y COOH), por lo tanto es quiral, y la molécula tiene un par de enantiómeros, que desvían el plano de la luz en sentidos opuestos, con el mismo módulo. Tener hidrógeno no elimina la quiralidad; cuenta como uno de los cuatro ligandos. El carbono del carboxilo y el del metilo no tienen cuatro ligandos diferentes, luego no hay un segundo centro. Los enantiómeros desvían la luz siempre en sentidos contrarios."
+ },
+ "97a477a5-b11f-d359-dc03-1977d6b30a19": {
+  "prompt": "La picadura de hormigas provoca ardor a causa del ácido metanoico (fórmico). La fórmula que representa este compuesto, perteneciente a la función ácido carboxílico, es",
+  "options": [
+   "H-COO-CH₃, con oxígeno unido a un grupo metilo",
+   "H-CHO, con el carbonilo en el extremo",
+   "CH₃-OH, con el hidroxilo en un carbono saturado",
+   "H-COOH, con el carboxilo unido al hidrógeno"
+  ],
+  "explanation": "El ácido metanoico tiene un carbono, con carbonilo e hidroxilo en el mismo carbono (carboxilo), unido a un hidrógeno. H-CHO es el metanal, un aldehído. CH₃-OH es el metanol, un alcohol. H-COO-CH₃ es el metanoato de metilo, un éster, en el que el hidrógeno del carboxilo fue sustituido por un grupo metilo."
+ },
+ "991c8120-0578-f15e-c12f-d84baf50cd39": {
+  "prompt": "El ácido acetilsalicílico (aspirina) posee un anillo bencénico con dos sustituyentes vecinos: un grupo -COOH y un grupo -O-CO-CH₃. Los grupos funcionales presentes en esta molécula corresponden a las funciones",
+  "options": [
+   "ácido carboxílico y cetona",
+   "ácido carboxílico y éster",
+   "fenol y éster",
+   "ácido carboxílico y éter"
+  ],
+  "explanation": "El grupo -COOH es característico de ácido carboxílico. El grupo -O-CO-CH₃ tiene un oxígeno unido a un carbono aromático de un lado y a un carbonilo del otro: es un éster (de ácido acético y fenol). Tratarlo como éter ignora el carbonilo unido al oxígeno. La aspirina no tiene fenol libre, pues el hidroxilo del ácido salicílico fue acetilado. El carbonilo no está entre dos carbonos, así que no es cetona."
+ },
+ "b537e340-62e1-1b92-2691-9c5a9c72a5c1": {
+  "prompt": "El isooctano, referencia del octanaje de la gasolina, tiene fórmula estructural (CH₃)₃C-CH₂-CH(CH₃)₂. En esta molécula, el número de carbonos primarios, secundarios, terciarios y cuaternarios, en ese orden, es",
+  "options": [
+   "5, 0, 2 y 1",
+   "5, 1, 1 y 1",
+   "6, 0, 1 y 1",
+   "4, 2, 1 y 1"
+  ],
+  "explanation": "La clasificación depende de cuántos otros carbonos están unidos a cada átomo. Los cinco grupos CH₃ se unen a un solo carbono (primarios). El CH₂ se une a dos (secundario). El CH del final se une a tres (terciario). El carbono central del grupo (CH₃)₃C se une a cuatro (cuaternario). Contar cuatro primarios o seis primarios no coincide con los cinco grupos metilo de la fórmula, y dos terciarios no existen, pues solo hay un carbono con un hidrógeno."
+ },
+ "b8452fac-e2fe-bfec-6d9e-3095b76876ec": {
+  "prompt": "El jabón se produce por la reacción de grasas y aceites (triglicéridos) con una solución acuosa de hidróxido de sodio, con calentamiento. Los productos de esta reacción, denominada saponificación, son",
+  "options": [
+   "glicerol y ésteres metílicos de ácidos grasos",
+   "glicerol y alcoholes grasos de cadena larga",
+   "glicerol y sales de sodio de ácidos grasos",
+   "glicerol y ácidos grasos libres"
+  ],
+  "explanation": "En la hidrólisis básica de un triglicérido, se libera el glicerol y cada cadena de ácido graso forma un carboxilato de sodio, que es el jabón. Los ácidos grasos libres surgen en la hidrólisis ácida, y no en medio básico. Los ésteres metílicos son el biodiésel, obtenido por transesterificación con metanol. Los alcoholes grasos exigirían la reducción de los carboxilos, y no la hidrólisis por NaOH."
+ },
+ "c195908d-c400-9c17-32ff-a9568d18b251": {
+  "prompt": "Una muestra de polietileno, formado por unidades repetidas de eteno (C₂H₄), tiene una masa molar media de 56000 g/mol. Considere C = 12 g/mol y H = 1 g/mol. El grado de polimerización medio, es decir, el número de unidades de eteno por cadena, es",
+  "options": [
+   "2000",
+   "1867",
+   "4000",
+   "1000"
+  ],
+  "explanation": "La masa del monómero C₂H₄ es 28 g/mol, y el grado de polimerización es 56000 / 28 = 2000. El valor 4000 proviene de usar la masa de un grupo CH₂ (14 g/mol) como unidad. El valor 1000 proviene de usar 56 g/mol, el doble de la masa del monómero. El valor 1867 proviene de usar la masa del etano, C₂H₆ (30 g/mol), en lugar de la del eteno, y redondear 1866,7 hacia arriba."
+ },
+ "c773499c-676a-6e26-3e46-458467603ce0": {
+  "prompt": "La cadena carbonada del compuesto 2-metilbutano, CH₃-CH(CH₃)-CH₂-CH₃, puede clasificarse como:",
+  "options": [
+   "normal, saturada y homogénea.",
+   "ramificada, insaturada y heterogénea.",
+   "ramificada, saturada y homogénea.",
+   "normal, insaturada y homogénea."
+  ],
+  "explanation": "El 2-metilbutano tiene una ramificación metilo unida al segundo carbono de la cadena principal, y por eso es ramificada. Solo hay enlaces simples entre carbonos, luego es saturada, y solo hay átomos de carbono en la cadena, de modo que es homogénea. Clasificarla como normal ignora la ramificación. Llamarla insaturada exigiría un doble o triple enlace entre carbonos, y heterogénea exigiría un heteroátomo, como O o N, entre carbonos, lo que no existe en esta molécula."
+ },
+ "c845a6d2-ea49-27e1-4ee9-d565a3e33156": {
+  "prompt": "El propano y el isobutano se usan como gases propelentes en aerosoles y encendedores. Entre las moléculas siguientes, la que posee un carbono terciario, es decir, unido a exactamente otros tres carbonos, es",
+  "options": [
+   "el etano, CH₃-CH₃",
+   "el propano, CH₃-CH₂-CH₃",
+   "el neopentano (2,2-dimetilpropano), C(CH₃)₄",
+   "el isobutano (2-metilpropano), (CH₃)₃CH"
+  ],
+  "explanation": "En el isobutano el carbono central se une a tres grupos metilo y a un hidrógeno, por lo tanto es terciario. En el propano hay dos carbonos primarios y uno secundario. En el neopentano el carbono central se une a cuatro carbonos, y es cuaternario, no terciario. En el etano los dos carbonos se unen a un solo carbono cada uno, y son primarios."
+ },
+ "cc28167f-bc85-9627-211a-82d0a54d6180": {
+  "prompt": "El vino expuesto al aire durante mucho tiempo se agria y se transforma en vinagre, por la acción de bacterias que actúan sobre el etanol. La transformación química responsable del agriado es la",
+  "options": [
+   "esterificación del etanol con el ácido tartárico del vino, formando un éster de olor dulce",
+   "deshidratación del etanol a eteno, con pérdida de agua",
+   "oxidación del etanol a ácido etanoico (acético)",
+   "reducción del etanol a etano, con consumo de agua"
+  ],
+  "explanation": "Con el oxígeno del aire, el alcohol primario etanol se oxida a etanal y luego a ácido acético, que da el sabor agrio del vinagre. La reducción a etano no ocurre en condiciones ambientales y no agria el vino. La deshidratación a eteno exige ácido concentrado y calor intenso. La esterificación produciría ésteres de aroma agradable, y no la acidez típica del vinagre."
+ },
+ "d38a8508-1901-4496-f57a-d73e0318d7a1": {
+  "prompt": "El polietileno, usado en bolsas y envases, se obtiene por la reacción de muchas moléculas de eteno (CH₂=CH₂). En cambio, el nailon se forma por la reacción entre una diamina y un diácido, con liberación de agua. ¿Qué clasificación es adecuada?",
+  "options": [
+   "Ambos son polímeros de adición, pues todo polímero se forma por la suma de monómeros.",
+   "Ambos son polímeros de condensación, pues todo polímero libera moléculas de agua.",
+   "El polietileno es un polímero de adición, y el nailon es un polímero de condensación.",
+   "El polietileno es un polímero de condensación, y el nailon es un polímero de adición."
+  ],
+  "explanation": "En los polímeros de adición, los monómeros con doble enlace se suman sin perder átomos; es el caso del polietileno, formado a partir del eteno. En los de condensación, el enlace entre monómeros se forma con liberación de una molécula pequeña, como el agua, lo que ocurre en la formación del nailon. La inversión de esta clasificación es incorrecta. Tampoco es cierto que todo polímero sea de adición ni que todo polímero libere agua: existen los dos mecanismos."
+ },
+ "d8367a63-bb5d-0da9-6ec1-f11ed7ccf4fb": {
+  "prompt": "En la producción de margarina, aceites vegetales líquidos reaccionan con hidrógeno en presencia de níquel. Considere un triglicérido con tres dobles enlaces C=C en las cadenas, además de los tres carbonilos de éster. El número de moles de H₂ necesarios para saturar 1 mol de él, sin alterar los grupos éster, es",
+  "options": [
+   "9 mol, uno por cada carbono con hibridación sp2",
+   "6 mol, incluidos los tres carbonilos del éster",
+   "1 mol, uno por molécula de triglicérido",
+   "3 mol, uno por cada doble enlace C=C"
+  ],
+  "explanation": "Cada doble enlace C=C adiciona una molécula de H₂ en la hidrogenación catalítica, y el carbonilo del éster no se reduce en estas condiciones; con tres dobles enlaces, se necesitan 3 mol. Sumar los carbonilos daría 6, y el enunciado dice que los ésteres no se alteran. Un mol de H₂ por molécula ignora que hay tres dobles enlaces. Nueve moles corresponden a contar cada carbono sp2, pero cada H₂ satura un doble enlace, que involucra dos carbonos."
+ },
+ "da9586f9-1249-4d45-42b5-10f893982e53": {
+  "prompt": "Un fármaco hipotético tiene tres carbonos quirales (asimétricos), todos con ligandos diferentes entre sí, y ningún plano de simetría interno. El número de estereoisómeros ópticamente activos de este compuesto es",
+  "options": [
+   "6",
+   "9",
+   "8",
+   "4"
+  ],
+  "explanation": "Para n carbonos quirales diferentes, el número de isómeros ópticos es 2ⁿ; con n = 3 resultan 8, que son 4 pares de enantiómeros. El valor 6 proviene de multiplicar 2 por 3 en lugar de elevar. El valor 9 intercambia la base por el exponente y calcula 3². El valor 4 es el número de pares de enantiómeros (o de mezclas racémicas posibles), y no el total de isómeros activos."
+ },
+ "eacc2392-73e6-0da0-e774-b9402ac19804": {
+  "prompt": "El dodecano, hidrocarburo saturado de cadena abierta y normal con 12 carbonos, es uno de los componentes del queroseno de aviación. Su fórmula molecular es",
+  "options": [
+   "C₁₂H₂₈",
+   "C₁₂H₂₄",
+   "C₁₂H₂₆",
+   "C₁₂H₂₂"
+  ],
+  "explanation": "Los hidrocarburos saturados de cadena abierta siguen CnH2n+2; con n = 12 resultan 26 hidrógenos. La fórmula C₁₂H₂₄ corresponde a un alqueno o cicloalcano, con una insaturación o un anillo. C₁₂H₂₈ tendría más hidrógenos que el máximo posible para 12 carbonos. C₁₂H₂₂ indica dos insaturaciones, como un alquino o un dieno, y no una cadena saturada."
+ },
+ "f2eef487-a41e-f273-4fde-6c0f7398f365": {
+  "prompt": "La metilamina (CH₃-NH₂) y la etanamida (CH₃-CO-NH₂) poseen nitrógeno, pero pertenecen a funciones orgánicas diferentes. ¿Cuál es la función de la metilamina?",
+  "options": [
+   "Amina, pues el nitrógeno no está unido a un carbonilo.",
+   "Amida, pues el nitrógeno está unido a un carbono.",
+   "Nitrocompuesto, pues posee nitrógeno e hidrógeno en la estructura.",
+   "Imina, pues el nitrógeno está unido a un carbono y a hidrógeno."
+  ],
+  "explanation": "En la metilamina, el nitrógeno está unido a un carbono saturado y a hidrógenos, sin carbonilo vecino: es una amina. La opción \"Amida, pues el nitrógeno está unido a un carbono\" confunde amida y amina: la amida exige el nitrógeno unido a un carbonilo (C=O), como en la etanamida; estar unido a un carbono no basta. La opción \"Imina, pues el nitrógeno está unido a un carbono y a hidrógeno\" falla porque la imina tiene un doble enlace C=N, ausente en CH₃-NH₂. La opción \"Nitrocompuesto, pues posee nitrógeno e hidrógeno en la estructura\" confunde con los nitrocompuestos, cuyo grupo característico es -NO₂."
+ },
+ "f81151ea-8a4f-823f-1442-4496163729c0": {
+  "prompt": "Los alcoholes pueden oxidarse en medio ácido con permanganato de potasio: los primarios originan aldehídos y ácidos, y los secundarios originan cetonas. Entre los alcoholes siguientes, el que NO sufre oxidación en estas condiciones es el",
+  "options": [
+   "propan-2-ol, (CH₃)₂CH-OH",
+   "butan-1-ol, CH₃CH₂CH₂CH₂-OH",
+   "etanol, CH₃CH₂-OH",
+   "2-metilpropan-2-ol, (CH₃)₃C-OH"
+  ],
+  "explanation": "La oxidación requiere al menos un hidrógeno en el carbono que lleva el hidroxilo. El 2-metilpropan-2-ol es un alcohol terciario: el carbono del hidroxilo se une a tres carbonos y a ningún hidrógeno, así que resiste. El propan-2-ol, secundario, forma propanona. El butan-1-ol, primario, forma butanal y luego ácido butanoico. El etanol, primario, forma etanal y luego ácido acético."
+ },
+ "f9957874-3a26-1352-113d-655445380dee": {
+  "prompt": "En los ácidos grasos insaturados, la geometría del doble enlace define si la grasa es cis o trans, lo que influye en el punto de fusión y en la salud cardiovascular. Para que un alqueno presente isomería geométrica (cis-trans), es necesario que",
+  "options": [
+   "los dos carbonos del doble enlace estén unidos, cada uno, a dos átomos de hidrógeno",
+   "cada carbono del doble enlace esté unido a dos grupos diferentes entre sí",
+   "la molécula tenga un doble enlace entre carbonos, cualesquiera que sean los grupos unidos",
+   "la molécula posea al menos un carbono unido a cuatro grupos diferentes entre sí"
+  ],
+  "explanation": "La rotación en torno al doble enlace está impedida, y los isómeros cis y trans solo existen si cada carbono del doble enlace tiene dos ligandos diferentes; en el but-2-eno esto ocurre, en el but-1-eno no. Tener un doble enlace cualquiera no basta: el eteno y el but-1-eno no tienen isómeros geométricos. Un carbono con cuatro grupos diferentes es la condición de la isomería óptica. Dos hidrógenos en cada carbono vuelven iguales los ligandos e impiden la isomería."
+ },
+ "fb20cee6-768b-339e-ad28-26271fab91b3": {
+  "prompt": "Los xilenos (C₈H₁₀) son solventes usados en pinturas y barnices; cada uno tiene dos grupos metilo unidos a un anillo bencénico. El número de isómeros de posición diferentes posibles para el dimetilbenceno es",
+  "options": [
+   "2, pues meta y orto serían equivalentes entre sí",
+   "3, pues orto, meta y para son distintos",
+   "6, uno por cada carbono del anillo bencénico",
+   "4, pues el vecinal difiere del orto en el anillo"
+  ],
+  "explanation": "Los dos metilos pueden ocupar posiciones vecinas (orto, 1,2), separadas por un carbono (meta, 1,3) u opuestas (para, 1,4), y ninguna otra disposición genera un compuesto nuevo, pues el anillo es simétrico. Considerar solo orto y para ignora el isómero meta. Vecinal es otro nombre de orto, y no un cuarto isómero. Contar seis es suponer que la posición del segundo metilo cambia con cada carbono, sin notar la simetría del anillo."
+ },
+ "003f8e62-b0f8-dc43-e9e1-57e0a16ad751": {
+  "prompt": "Se mezclan 200 g de agua a 20 °C con 100 g de agua a 70 °C, en un recipiente aislado. ¿Cuál es la temperatura final de equilibrio, en °C?",
+  "options": [
+   "45 °C",
+   "53,33 °C",
+   "90 °C",
+   "36,67 °C"
+  ],
+  "explanation": "Resolución: T = (200·20 + 100·70)/(200 + 100) = 36,67 °C. El valor correcto es 36,67 °C. Los demás valores provienen de errores comunes de razonamiento: 45 °C resulta de calcular la media simple de las temperaturas, ignorando las masas; 90 °C resulta de sumar las temperaturas; 53,33 °C resulta de intercambiar las masas al ponderar las temperaturas. Verificar qué concepto se aplica al enunciado antes de operar evita esas desviaciones."
+ },
+ "38851d3a-5488-b73f-e21c-a32dc50b7931": {
+  "prompt": "Se mezclan 200 g de agua a 80 °C con 300 g de agua a 20 °C en un recipiente térmicamente aislado. Despreciando la capacidad térmica del recipiente, ¿cuál es la temperatura de equilibrio?",
+  "options": [
+   "56,0 °C",
+   "44,0 °C",
+   "50,0 °C",
+   "60,0 °C"
+  ],
+  "explanation": "Con el sistema aislado, el calor cedido es igual al absorbido: 200(80 − T) = 300(T − 20), lo que da T = 44,0 °C. El valor 50,0 °C es la media simple de las temperaturas, que solo valdría con masas iguales. El valor 56,0 °C intercambia las masas, dando más peso al agua más caliente. El valor 60,0 °C es una estimación sin relación con la razón de las masas."
+ },
+ "4c56ec36-0681-920f-3fbd-496372f7cd16": {
+  "prompt": "En un recipiente térmicamente aislado, 300 g de agua a 80 grados Celsius se mezclan con 100 g de agua a 20 grados Celsius. Despreciando los intercambios de calor con el recipiente y el ambiente, ¿cuál es la temperatura final de equilibrio?",
+  "options": [
+   "35 grados Celsius, pues el agua más fría, por tener menor masa, impone la temperatura final.",
+   "50 grados Celsius, pues la temperatura final es la media simple de las dos temperaturas iniciales.",
+   "65 grados Celsius, pues la suma de las cantidades de calor intercambiadas es nula: 300 (T − 80) + 100 (T − 20) = 0.",
+   "80 grados Celsius, pues el agua caliente mantiene la temperatura y calienta el agua fría."
+  ],
+  "explanation": "En el equilibrio, Q₁ + Q₂ = 0: 300 (T − 80) + 100 (T − 20) = 0, luego 400 T = 24.000 + 2.000 = 26.000 y T = 65 grados Celsius. El resultado queda más cerca de 80 porque la masa caliente es mayor. La media simple (50) solo vale para masas iguales. El valor de 35 invierte los pesos, como si dominara la masa menor. Y el agua caliente no mantiene la temperatura: también cede calor y se enfría hasta el equilibrio térmico."
+ },
+ "51287472-c2d8-a3d0-7499-cd4d43bac499": {
+  "prompt": "En un día frío, un picaporte de metal parece más frío al tacto que una puerta de madera, aunque ambos estén a la misma temperatura. ¿Cuál es la explicación?",
+  "options": [
+   "La madera tiene un calor específico mayor, y por eso contiene más calor que el metal y calienta la mano con más intensidad.",
+   "El metal tiene mayor conductividad térmica y retira calor de la mano más rápidamente, lo que causa la sensación de más frío.",
+   "El metal emite más radiación térmica que la madera, y por eso enfría rápidamente la piel que lo toca durante el contacto.",
+   "El metal está a una temperatura menor que la de la madera, pues conduce mejor el frío del ambiente externo hacia sí."
+  ],
+  "explanation": "La sensación depende de la tasa de intercambio de calor: los metales, con alta conductividad, retiran calor de la piel rápidamente, y la madera, aislante, no. Ambos están en equilibrio térmico con el ambiente, luego a la misma temperatura. El calor específico de la madera no explica el efecto. La diferencia de emisión radiativa es despreciable frente a la conducción en el contacto."
+ },
+ "52ac96d0-0adc-ff92-1439-fee1584d8511": {
+  "prompt": "En un experimento, 200 g de agua a 20 °C reciben 6000 cal de una resistencia eléctrica, sin pérdidas. El calor específico del agua es 1 cal/(g·°C). ¿Cuál es la temperatura final del agua?",
+  "options": [
+   "40 °C",
+   "30 °C",
+   "50 °C",
+   "80 °C"
+  ],
+  "explanation": "Por la calorimetría, Q = m c ΔT, luego ΔT = 6000/(200 × 1) = 30 °C, y la temperatura final es 20 + 30 = 50 °C. El valor 30 °C es solo la variación, sin sumar la temperatura inicial. El valor 40 °C corresponde a usar 300 g en la cuenta, y 80 °C a usar 100 g. En ambos hay un error en el valor de la masa usada en el cálculo de la variación."
+ },
+ "569d644b-f557-b61e-1ae1-7a58f4f6a8b2": {
+  "prompt": "¿Qué cantidad de calor, en kilocalorías, se necesita para calentar 500 g de agua de 20 °C a 80 °C? El calor específico del agua es 1 cal/(g·°C).",
+  "options": [
+   "50,0 kcal",
+   "40,0 kcal",
+   "10,0 kcal",
+   "30,0 kcal"
+  ],
+  "explanation": "El calor sensible es Q = m·c·ΔT = 500·1·60 = 30 000 cal = 30,0 kcal. El valor 40,0 kcal usa la temperatura final como si fuera la variación. El valor 10,0 kcal usa solo la temperatura inicial. El valor 50,0 kcal suma las temperaturas, en lugar de restarlas."
+ },
+ "70978f95-5702-4fdd-0afb-d71afc6b54b7": {
+  "prompt": "Una máquina térmica de Carnot opera entre fuentes a 600 K y 300 K y recibe 1000 J de calor de la fuente caliente en cada ciclo. ¿Cuál es el trabajo realizado por ciclo?",
+  "options": [
+   "500 J",
+   "700 J",
+   "300 J",
+   "1000 J"
+  ],
+  "explanation": "El rendimiento de Carnot es η = 1 − T₂/T₁ = 1 − 300/600 = 0,5; el trabajo es W = η·Q₁ = 500 J. El valor 1000 J supone un rendimiento del 100%, imposible. El valor 300 J usa el rendimiento como 0,3, sin conexión con los datos. El valor 700 J usa η = 0,7, resultante de un error al calcular la razón de las temperaturas."
+ },
+ "77520bb6-7716-dbd1-c618-95670b21638e": {
+  "prompt": "Un gas recibe 500 J de calor de una fuente y, al expandirse, realiza 200 J de trabajo sobre el entorno. ¿Cuál es la variación de la energía interna del gas?",
+  "options": [
+   "-300 J",
+   "700 J",
+   "500 J",
+   "300 J"
+  ],
+  "explanation": "Por la primera ley de la termodinámica, ΔU = Q − W = 500 − 200 = 300 J. El valor 700 J suma el trabajo, como si se realizara sobre el gas. El valor -300 J invierte la diferencia y el signo. El valor 500 J ignora el trabajo de expansión, suponiendo que todo el calor se convierte en energía interna."
+ }
+}

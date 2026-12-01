@@ -1,0 +1,772 @@
+{
+ "d034933e-bc7e-161d-9fa8-66a4e37794d5": {
+  "prompt": "An ambulance with a 700 Hz siren approaches a stationary observer at a speed of 30 m/s. The speed of sound in air is 340 m/s. What frequency does the observer perceive?",
+  "options": [
+   "767.7 Hz",
+   "643.2 Hz",
+   "670.0 Hz",
+   "730.0 Hz"
+  ],
+  "explanation": "With the source approaching, the perceived frequency is f' = f·v/(v − vs) = 700·340/310 = 767.7 Hz. The value 643.2 Hz uses v + vs, which applies when the source is moving away. The value 730.0 Hz adds the source speed to the frequency, mixing quantities of different nature. The value 670.0 Hz subtracts the source speed from the frequency, the same error with the opposite sign."
+ },
+ "f5a5a688-c826-8ef8-fece-59e85adf3809": {
+  "prompt": "Two sound waves of the same frequency and same amplitude reach a point in phase opposition, and the sound is greatly reduced there. What happened to the energy of the waves?",
+  "options": [
+   "The energy of the waves was destroyed at the point, since two opposite motions annihilate each other and cease to exist.",
+   "The energy was redistributed to other regions of space, where constructive interference occurs, and the total is conserved.",
+   "The energy was transferred to the frequency, which increased at that point, which explains the reduction in amplitude.",
+   "The energy was absorbed by the air at that point, which heats up enough to completely cancel the two waves."
+  ],
+  "explanation": "In destructive interference the resulting amplitude is zero, but the energy does not disappear: it is concentrated at other points, where interference is constructive, and the overall balance is maintained. The idea of annihilation violates conservation. The frequency of the waves does not change with superposition. The air does not need to heat up, since no energy is absorbed at the point of silence."
+ },
+ "06239041-4159-f31d-92be-80ae42ca6cfa": {
+  "prompt": "Two thin converging lenses, with focal lengths of 20 cm and 30 cm, are placed in contact, with coinciding axes. What is the focal length of the combination?",
+  "options": [
+   "50.0 cm",
+   "25.0 cm",
+   "10.0 cm",
+   "12.0 cm"
+  ],
+  "explanation": "For lenses in contact, the optical powers add: 1/f = 1/20 + 1/30 = 1/12, so f = 12.0 cm. The value 25.0 cm is the arithmetic mean of the focal lengths. The value 50.0 cm adds the focal lengths instead of the powers. The value 10.0 cm subtracts the focal lengths, which does not correspond to any combination of converging lenses."
+ },
+ "115a0445-0415-18f1-5606-4a6c259ce7fd": {
+  "prompt": "A simple magnifying glass is a converging lens with a focal length of 10 cm. An insect 3 cm tall is placed 15 cm from the lens, on the axis. What is the magnitude of the height of the image formed?",
+  "options": [
+   "4.5 cm",
+   "1.5 cm",
+   "6.0 cm",
+   "9.0 cm"
+  ],
+  "explanation": "By Gauss, 1/p' = 1/10 − 1/15 = 1/30, so p' = 30 cm. The magnification is A = -p'/p = -2, and the image height is 2 × 3 = 6 cm (real and inverted). The value 1.5 cm results from using the inverse of the magnification. The value 9 cm uses p'/f instead of p'/p. The value 4.5 cm uses p/f as the magnification. In all of them the error lies in the ratio used to calculate the linear magnification."
+ },
+ "1454c50d-37e1-df29-208c-acc4ff2c4c1f": {
+  "prompt": "A concave mirror has a focal length of 20 cm. An object is 80 cm from the mirror. At what distance from the mirror is the image formed, in cm? (1/f = 1/p + 1/p′)",
+  "options": [
+   "26.67 cm",
+   "60 cm",
+   "100 cm",
+   "16 cm"
+  ],
+  "explanation": "Solution: 1/p′ = 1/20 − 1/80 → p′ = 26.67 cm. The correct value is 26.67 cm. The other values come from common reasoning errors: 60 cm results from subtracting the distances instead of applying the Gauss equation; 100 cm results from adding the distances instead of applying the Gauss equation; 16 cm results from using p + f in the denominator. Checking which concept applies to the problem before calculating avoids these mistakes."
+ },
+ "153af7ad-06c8-8541-8d66-432744198e2f": {
+  "prompt": "A thin converging lens has a focal length of 20 cm. A real object is placed 30 cm from the lens, on the principal axis. What is the distance from the image to the lens?",
+  "options": [
+   "60.0 cm",
+   "12.0 cm",
+   "10.0 cm",
+   "50.0 cm"
+  ],
+  "explanation": "By the Gauss equation, 1/p' = 1/f − 1/p = 1/20 − 1/30 = 1/60, so p' = 60.0 cm, a real image. The value 12.0 cm results from adding 1/f and 1/p instead of subtracting. The value 50.0 cm adds the distances, without using the equation. The value 10.0 cm assumes the image forms at half the focal length, which does not happen for an object outside the focus."
+ },
+ "30a994e4-ddb4-5f19-61b8-414c3ecf202d": {
+  "prompt": "A magnifying glass is a converging lens used to read very small letters. What are the characteristics of the image obtained and the position of the object relative to the lens?",
+  "options": [
+   "Virtual, inverted image smaller than the object, with the object positioned between the focus and the lens.",
+   "Real, inverted image larger than the object, with the object positioned between the focus and the lens.",
+   "Virtual, upright image larger than the object, with the object positioned between the focus and the lens.",
+   "Real, upright image larger than the object, with the object positioned beyond twice the focal length."
+  ],
+  "explanation": "With the object between the focus and the converging lens, the emerging rays diverge; the eye sees the extension of these rays, which forms a virtual, upright, and magnified image. A real image would require the object beyond the focus, and it would be inverted. A smaller image is characteristic of a diverging lens, not of the magnifying glass. A virtual inverted image does not exist in a thin lens, and neither does a real upright image."
+ },
+ "3f2afb72-c5a9-5de0-a95c-be28b8576b51": {
+  "prompt": "A concave spherical mirror has a focal length of 20 cm. An object is placed 30 cm from the vertex of the mirror, on the principal axis. At what distance from the mirror is the image formed?",
+  "options": [
+   "10 cm",
+   "12 cm",
+   "50 cm",
+   "60 cm"
+  ],
+  "explanation": "By the Gauss equation, 1/f = 1/p + 1/p', so 1/p' = 1/20 − 1/30 = 1/60 and p' = 60 cm, a real and inverted image, in front of the mirror. The value 12 cm results from treating the mirror as convex (negative f). The value 50 cm comes from adding f and p, which is not provided for in the equation. The value 10 cm results from subtracting the distances instead of using the reciprocals."
+ },
+ "5e214d23-14ba-7e78-98c5-9bf967577be7": {
+  "prompt": "A spherical mirror forms, from an object located 30 cm from its vertex, a real and inverted image twice the size of the object. What is the focal length of the mirror?",
+  "options": [
+   "20.0 cm",
+   "10.0 cm",
+   "60.0 cm",
+   "45.0 cm"
+  ],
+  "explanation": "The magnification −2 gives p' = 60 cm. By the Gauss equation, 1/f = 1/30 + 1/60 = 1/20, and f = 20.0 cm. The value 60.0 cm is the position of the image, confused with the focal length. The value 45.0 cm is the mean between the positions of the object and the image. The value 10.0 cm assumes the object is at three focal lengths, which would give a magnification different from −2."
+ },
+ "66b0f30a-faf0-0297-7ddd-e68bcb606f6e": {
+  "prompt": "A solar oven uses a parabolic concave mirror to concentrate sunlight, whose rays arrive parallel to the axis, and the pot is fixed at the focus. If the radius of curvature of the mirror is 2.4 m, how far from the vertex should the pot be?",
+  "options": [
+   "2.4 m",
+   "0.6 m",
+   "1.2 m",
+   "4.8 m"
+  ],
+  "explanation": "Rays parallel to the axis converge to the focus, which is at f = R/2 = 1.2 m from the vertex. The value 2.4 m places the pot at the center of curvature, where the light is not concentrated. The value 0.6 m divides the radius by 4, as if f = R/4. The value 4.8 m doubles the radius, moving the pot beyond the center."
+ },
+ "77ff8976-0a07-2690-4d55-040d0b6ef504": {
+  "prompt": "A concave mirror with a focal length of 30 cm is used as a shaving mirror: the face is 10 cm from the vertex. What is the transverse linear magnification, with a positive sign for an upright image?",
+  "options": [
+   "-1.5",
+   "3.0",
+   "0.7",
+   "1.5"
+  ],
+  "explanation": "The image is at p' = −15 cm (virtual). The magnification is A = −p'/p = 1.5: upright and one and a half times larger than the face. The value -1.5 changes the sign, indicating an inverted image, which would occur only with the object beyond the focus. The value 3.0 divides the focal length by the object distance, without using the image position. The value 0.7 inverts the ratio and keeps the sign, confusing the magnification with its reciprocal."
+ },
+ "7ab7d08f-81d1-c2c3-c61e-701031531065": {
+  "prompt": "A slide projector uses a converging lens with a focal length of 10 cm and produces a sharp image on a screen located 110 cm from the lens. How far from the lens should the slide be?",
+  "options": [
+   "120.0 cm",
+   "100.0 cm",
+   "11.0 cm",
+   "10.0 cm"
+  ],
+  "explanation": "The screen gives the position of the real image (p' = 110 cm). Gauss gives 1/p = 1/10 − 1/110 = 10/110, so p = 11.0 cm, slightly beyond the focus. The value 10.0 cm assumes the slide is exactly at the focus, when the image would go to infinity. The value 100.0 cm subtracts the distances instead of using the equation. The value 120.0 cm adds the distances, a result that makes no sense for the Gauss equation."
+ },
+ "8e6d520c-d7a9-48d4-46ec-e14869150b4f": {
+  "prompt": "The exterior rearview mirrors of many vehicles are convex and carry the inscription that objects are closer than they appear. What characteristic of the mirror explains this warning?",
+  "options": [
+   "The image is virtual, upright, and smaller than the object, and the mirror offers a wider field of view than a plane mirror.",
+   "The image is virtual, upright, and the same size as the object, and the mirror offers the same field of view as a plane mirror.",
+   "The image is real, inverted, and smaller than the object, and the mirror offers a wider field of view than a plane mirror.",
+   "The image is virtual, upright, and larger than the object, and the mirror offers a narrower field of view than a plane mirror."
+  ],
+  "explanation": "A convex mirror always forms a virtual, upright, and smaller image; since the image is reduced, the driver judges the object to be farther away, hence the warning, and the field of view increases. A real and inverted image does not occur in a convex mirror with a real object. A larger image with a narrow field describes a concave mirror. An image of the same size and an equal field is the characteristic of a plane mirror."
+ },
+ "92a10bb7-0ab1-9343-0268-f1dff64f8e14": {
+  "prompt": "A converging lens has a focal length of 24 cm. An object is placed 34 cm from the lens. At what distance from the lens is the image formed, in cm? (Use 1/f = 1/p + 1/p′.)",
+  "options": [
+   "58 cm",
+   "10 cm",
+   "14.07 cm",
+   "81.60 cm"
+  ],
+  "explanation": "Solution: 1/p′ = 1/24 − 1/34 → p′ = 24·34/(34 − 24) = 81.60 cm. The correct value is 81.60 cm. The other values come from common reasoning errors: 10 cm results from subtracting the distances instead of applying the Gauss equation; 58 cm results from adding the distances instead of applying the Gauss equation; 14.07 cm results from adding the reciprocals with the wrong sign (using p + f in the denominator). Checking which concept applies to the problem before calculating avoids these mistakes."
+ },
+ "abcda3b8-270b-5124-1b71-cff77703a56b": {
+  "prompt": "A concave spherical mirror has a focal length of 15 cm. An object is placed 45 cm from the vertex, on the principal axis. What is the position of the image, with a positive sign for a real image?",
+  "options": [
+   "60.0 cm",
+   "22.5 cm",
+   "-22.5 cm",
+   "30.0 cm"
+  ],
+  "explanation": "By the Gauss equation, 1/p' = 1/15 − 1/45 = 2/45, so p' = 22.5 cm, a real image, in front of the mirror. The value -22.5 cm has the right magnitude, but the sign inverts the nature of the image. The value 60.0 cm adds the distances, without using the equation. The value 30.0 cm takes the mean between the focal length and the object distance, with no optical basis."
+ },
+ "ae19f2d6-16de-7f6e-3a45-17fbe1f50215": {
+  "prompt": "A convex spherical mirror has a radius of curvature of 60 cm. A real object is placed 30 cm from the vertex. Adopting a negative sign for distances on the virtual side, what is the position of the image?",
+  "options": [
+   "15.0 cm",
+   "60.0 cm",
+   "-15.0 cm",
+   "-30.0 cm"
+  ],
+  "explanation": "In a convex mirror f = −R/2 = −30 cm. By the Gauss equation, 1/p' = −1/30 − 1/30 = −1/15, that is, p' = -15.0 cm, a virtual image behind the mirror. The value 15.0 cm has the wrong sign, which would indicate a real image, impossible in convex mirrors. The value -30.0 cm repeats the focal length, as if the image were formed at the focus. The value 60.0 cm is the radius of curvature, which is not the position of the image."
+ },
+ "bc3ead0a-8cff-2ab5-d432-0299a63314ce": {
+  "prompt": "An ophthalmologist prescribes glasses for hyperopia with a converging lens of focal length equal to 25 cm. What is the optical power (prescription) of this lens, in diopters?",
+  "options": [
+   "-4.00 di",
+   "25.00 di",
+   "4.00 di",
+   "0.25 di"
+  ],
+  "explanation": "The optical power is the reciprocal of the focal length in meters: V = 1/0.25 = 4.00 di, positive because it is a converging lens. The value 0.25 di is the focal length itself in meters, without inverting. The value 25.00 di uses f in centimeters, without converting the unit. The value -4.00 di has the right magnitude, but a negative sign, typical of a diverging lens, which contradicts the prescribed converging lens."
+ },
+ "bfee3495-79b5-2750-468a-4a2a64624be2": {
+  "prompt": "A concave spherical mirror has a radius of curvature of 60 cm. What is its focal length, in cm?",
+  "options": [
+   "90 cm",
+   "30 cm",
+   "60 cm",
+   "120 cm"
+  ],
+  "explanation": "Solution: f = R/2 = 60/2 = 30 cm. The correct value is 30 cm. The other values come from common reasoning errors: 60 cm results from confusing the radius of curvature with the focal length; 120 cm results from multiplying the radius by 2; 90 cm results from adding the radius and the focal length. Checking which concept applies to the problem before calculating avoids these mistakes."
+ },
+ "d70a628e-9218-6bc0-017e-46cdcdf132c5": {
+  "prompt": "A hyperopic child sees only distant objects clearly; when reading, the image forms, in their eye, behind the retina. Which lens corrects the problem and why?",
+  "options": [
+   "A diverging lens, which reduces the convergence of the rays and brings the formed image toward the retina.",
+   "A converging lens, which increases the convergence of the rays and brings the image onto the retina.",
+   "A converging lens, which compensates for an elongated eyeball and moves the image formed inside the eye farther away.",
+   "A parallel-faced lens, which shifts the rays laterally and corrects the position of the image on the retina."
+  ],
+  "explanation": "In hyperopia the eye converges too little for nearby objects; a converging lens adds optical power and brings the image formation forward onto the retina. The diverging lens is the correction for myopia and would push the image even farther back. The elongated eyeball is a cause of myopia, not hyperopia. A parallel-faced plate only shifts the ray, without changing the convergence of the beam."
+ },
+ "ec493144-c024-bd02-3f83-7d7aa1422ba9": {
+  "prompt": "A myopic person cannot see clearly objects beyond 50 cm from the eye (far point). For distant objects to be seen clearly, they need a lens that forms the image of objects at infinity at this far point. What is the optical power of the corrective lens, in diopters?",
+  "options": [
+   "-2.00 di",
+   "-0.50 di",
+   "2.00 di",
+   "-0.02 di"
+  ],
+  "explanation": "The lens must have its focus at the far point, with a virtual image on the same side as the object: f = −0.5 m and V = 1/f = -2.00 di. The value 2.00 di has the opposite sign, that of a converging lens, which would worsen the myopia. The value -0.50 di uses the distance in meters as if it were the optical power, without inverting. The value -0.02 di inverts the value in centimeters, without converting to meters."
+ },
+ "f47535f6-a4cf-ff08-5821-90f961b528ed": {
+  "prompt": "An object 4 cm tall is placed 15 cm from a converging lens with a focal length of 10 cm. Considering the height positive when the image is upright, what is the height of the image?",
+  "options": [
+   "-12.0 cm",
+   "-8.0 cm",
+   "8.0 cm",
+   "-2.0 cm"
+  ],
+  "explanation": "The image is at p' = 30 cm, and the magnification is A = −p'/p = −2. The height is 4 × (−2) = -8.0 cm, negative because it is inverted (real image). The value 8.0 cm forgets to record the inversion. The value -2.0 cm is the magnification itself, without multiplying by the object height. The value -12.0 cm divides by f instead of p when calculating the magnification."
+ },
+ "fa66fb43-bb22-f8e5-28d7-fc46a23b7aee": {
+  "prompt": "A real object is placed exactly at the center of curvature of a concave spherical mirror of radius R. Which statement correctly describes the image?",
+  "options": [
+   "The image is real, inverted, and smaller than the object, forming between the focus and the center of curvature of the mirror.",
+   "The image is real, inverted, the same size as the object, and forms at the center of curvature itself.",
+   "The image is virtual, upright, and larger than the object, forming behind the vertex of the concave mirror used.",
+   "The image does not form, since the reflected rays leave parallel to the principal axis after reflection."
+  ],
+  "explanation": "With p = R = 2f, the Gauss equation gives p' = 2f = R and the magnification equals −1: a real, inverted image of the same size, at the same point. The smaller image between the focus and the center occurs when the object is beyond the center. A larger virtual image requires the object between the focus and the vertex. Reflected rays parallel to the axis occur when the object is at the focus."
+ },
+ "fce04b21-54c5-7305-6c2d-375f4b3aab66": {
+  "prompt": "A makeup artist is looking for a mirror that provides a magnified image of the face while keeping it upright. Which choice of mirror and position meets this requirement?",
+  "options": [
+   "A concave mirror, with the face placed beyond the center of curvature, so that the image is virtual, upright, and larger.",
+   "A concave mirror, with the face placed between the focus and the vertex, so that the image is virtual, upright, and larger.",
+   "A concave mirror, with the face placed exactly at the focus, so that the image is real, inverted, and larger.",
+   "A convex mirror, with the face placed in any position in front of it, so that the image is virtual, upright, and larger."
+  ],
+  "explanation": "A concave mirror with the object between the focus and the vertex produces a virtual, upright, and magnified image. With the face beyond the center of curvature the image is real, inverted, and smaller, not virtual and larger. A convex mirror only produces reduced images. With the object at the focus the reflected rays leave parallel, and no real image is formed at a finite distance."
+ },
+ "2e42aac7-a8ff-b90e-7e25-70a379e4a986": {
+  "prompt": "Recycling aluminum cans is considered environmentally advantageous. From a chemical and energy standpoint, the main reason is that recycling",
+  "options": [
+   "prevents aluminum from decomposing in the soil into alumina, which contaminates groundwater",
+   "eliminates the need for electrolysis of alumina, which uses a lot of energy, since the metal is only remelted",
+   "removes oxygen from the alloy during melting and yields a purer metal than that extracted from bauxite",
+   "converts aluminum into iron, which requires less energy in the next manufacturing step"
+  ],
+  "explanation": "Aluminum is obtained from alumina (Al₂O₃) by electrolysis, a process that consumes a lot of electrical energy. The metal in the can is already reduced, and it only needs to be melted, with great savings of energy and raw material. Melting does not purify the metal relative to that from bauxite. There is no conversion of aluminum into iron. Aluminum forms a protective oxide layer and does not decompose in a way that contaminates groundwater."
+ },
+ "3eac8fb9-4e2c-2deb-22ef-3558a41913ff": {
+  "prompt": "Near power plants that burn coal and fuel oil with a high sulfur content, it was observed that rain began to corrode marble statues and acidify lakes. What is the main pollutant responsible for this effect and the transformation that explains it?",
+  "options": [
+   "CO, which binds to water in the atmosphere forming formic acid in large quantities",
+   "SO₂, which reacts with water and oxygen in the atmosphere forming sulfuric acid",
+   "CFCs, which react with water in the atmosphere forming hydrochloric and hydrofluoric acid",
+   "CH₄, which reacts with oxygen in the atmosphere forming concentrated carbonic acid"
+  ],
+  "explanation": "Burning fuel containing sulfur releases SO₂, which, when reacting with oxygen and water in the atmosphere, forms sulfuric acid (and nitrogen oxides form nitric acid), strongly acidic and capable of attacking the calcium carbonate in marble. CFCs destroy the ozone layer and do not acidify rain. Methane contributes to the greenhouse effect. CO is toxic because it binds to hemoglobin, and it is not the main cause of rain acidity."
+ },
+ "66df7cd5-a5cf-90a3-9e1c-8c655894d20f": {
+  "prompt": "Two rain samples were collected: one with pH 4, in an industrial region, and another with pH 6, in a rural region. Considering pH = -log[H⁺], the concentration of H⁺ ions in the pH 4 sample is greater than in the pH 6 sample by a factor of",
+  "options": [
+   "1.5",
+   "100",
+   "2",
+   "10"
+  ],
+  "explanation": "The pH scale is logarithmic: each unit less multiplies the H⁺ concentration by 10. Between pH 6 and pH 4 there are two units, so the ratio is 10² = 100. Answering 2 treats the scale as linear, using the difference of the values. Answering 10 considers only one unit of difference. Answering 1.5 divides 6 by 4, which makes no sense on a logarithmic scale."
+ },
+ "777ed7ff-8664-6c0a-c8fb-a7c3a836a9b8": {
+  "prompt": "In industrial regions, rain can have a pH much lower than that of natural rain. The main origin of this phenomenon, associated with the burning of fossil fuels containing sulfur, is",
+  "options": [
+   "the dissolution of excess CO₂, which alone lowers the pH of rain to values close to 2",
+   "the emission of CFCs, which react with rainwater forming hydrochloric acid",
+   "the evaporation of seawater, which releases NaCl into the atmosphere and acidifies rain",
+   "the oxidation of emitted SO₂ to SO₃, which reacts with rainwater forming sulfuric acid"
+  ],
+  "explanation": "Burning fuels containing sulfur releases SO₂, which is oxidized to SO₃, which with water forms H₂SO₄, a strong acid that greatly lowers the pH. CO₂ forms carbonic acid, which is weak, and brings the pH of natural rain to about 5.6, far from 2. CFCs affect the ozone layer and are not a relevant source of acidity. NaCl is a salt of a strong acid and a strong base, and does not significantly change the pH of rain."
+ },
+ "b3e95d89-09bc-c3d2-eb34-69d26b50a538": {
+  "prompt": "The depletion of the stratospheric ozone layer is associated with the past use of CFCs in aerosols and refrigerators. The main mechanism involved is",
+  "options": [
+   "the breakdown of CFC by UV releases chlorine atoms, which catalyze the decomposition of O₃ into O₂",
+   "the direct reaction of CFC with O₂, which consumes oxygen and prevents the formation of O₃",
+   "the dissolution of CFC in water vapor, forming an acid that corrodes the ozone layer",
+   "the absorption of heat by CFC, which warms the stratosphere and converts O₃ into O₂"
+  ],
+  "explanation": "In the stratosphere, UV radiation breaks the C-Cl bond of CFCs and releases chlorine atoms, which react with O₃ and are regenerated, so that each atom destroys many molecules, like a catalyst. Warming by heat absorption is a characteristic of the greenhouse effect, a different phenomenon. The formation of O₃ depends on O₂ and UV, and CFC does not consume O₂. The stratosphere is very dry, and no corrosive acid is formed."
+ },
+ "cf1a3e58-6ae4-2cb9-d4b5-3fff76facfb1": {
+  "prompt": "Rainwater in unpolluted regions has a pH of around 5.6, that is, slightly acidic. What is the most appropriate cause of this fact?",
+  "options": [
+   "Rainwater is pure, and pH values below 7 occur only due to the presence of heavy metals.",
+   "The nitrogen present in the air forms a weak base in rainwater, which lowers the pH to 5.6.",
+   "Atmospheric oxygen reacts with water and forms sulfuric acid, which makes rain naturally acidic.",
+   "Atmospheric CO₂ dissolves in water and forms carbonic acid, which ionizes and releases H⁺ ions."
+  ],
+  "explanation": "CO₂ from the air dissolves in rainwater: CO₂ + H₂O <=> H₂CO₃, a weak acid that ionizes and releases H⁺, bringing the pH to about 5.6 even without pollution. Oxygen does not form sulfuric acid, since sulfur is lacking; that acid arises from SO₂ and SO₃ from fuel combustion, and leads to acid rain proper (lower pH). A base would reduce acidity, not increase it. Rain in equilibrium with air is never pure water, and heavy metals are not the cause of this natural acidity."
+ },
+ "4122a5ce-331e-85ad-05b8-cef358d1c1a6": {
+  "prompt": "Milk of magnesia, a suspension of Mg(OH)₂, neutralizes excess hydrochloric acid in the stomach. The balanced equation for this neutralization is",
+  "options": [
+   "Mg(OH)₂ + 2 HCl → MgCl + 2 H₂O",
+   "Mg(OH)₂ + 2 HCl → MgCl₂ + 2 H₂O",
+   "Mg(OH)₂ + 2 HCl → MgCl₂ + H₂",
+   "Mg(OH)₂ + HCl → MgCl + H₂O"
+  ],
+  "explanation": "Acid plus base forms salt and water. Magnesium has a 2+ charge and chloride 1-, so the salt is MgCl₂, and the atom count balances with 2 HCl and 2 H₂O. Formulas with MgCl do not respect the neutrality of the salt. Releasing H₂ is characteristic of a metal reacting with an acid, not of a neutralized base, and in addition the equation would not be balanced in hydrogen and oxygen."
+ },
+ "9e955017-3cab-ec00-927c-8279b8e586d6": {
+  "prompt": "Quicklime (CaO) is added to acidic soils and used in whitewashing walls. When it reacts with water, it forms Ca(OH)₂, and the resulting solution turns phenolphthalein pink. This behavior classifies CaO as",
+  "options": [
+   "an amphoteric oxide, which reacts with acids and bases, but does not react with water",
+   "an acidic oxide, which reacts with water forming an acid and with bases forming a salt",
+   "a basic oxide, which reacts with water forming a base and with acids forming a salt",
+   "a neutral oxide, which does not react with water, acids, or bases"
+  ],
+  "explanation": "The formation of Ca(OH)₂ in water, a base that turns phenolphthalein pink, characterizes a basic oxide, typical of alkali and alkaline earth metals; it also neutralizes acids forming salt and water. An acidic oxide would form an acid in water, like SO₃. Amphoteric oxides, like ZnO, do not react with water. Neutral oxides, like CO, do not react with water, acids, or bases, and CaO does react."
+ },
+ "b9e7c9a0-3675-6971-824e-7c5fb40e382a": {
+  "prompt": "Household bleach contains sodium hypochlorite, a salt of hypochlorous acid (HClO), used as a disinfectant. The formula of this salt and the oxidation number of chlorine in it are",
+  "options": [
+   "NaClO₂, with chlorine oxidation number equal to +3",
+   "NaClO, with chlorine oxidation number equal to +1",
+   "NaCl, with chlorine oxidation number equal to -1",
+   "NaClO₃, with chlorine oxidation number equal to +5"
+  ],
+  "explanation": "The prefix hypo indicates the lowest oxidation number among the chlorine oxyanions: in NaClO, Na is +1 and O is -2, so chlorine is +1. Chlorite, NaClO₂, has chlorine at +3. Chlorate, NaClO₃, has chlorine at +5. Chloride, NaCl, has no oxygen and chlorine is -1; it is table salt, not the disinfectant."
+ },
+ "c4e715c4-406c-b838-070f-4d41c5a5547f": {
+  "prompt": "An iron plate immersed in a blue solution of copper(II) sulfate becomes covered with a reddish layer, and the solution gradually loses its blue color. This result can be explained because",
+  "options": [
+   "iron acts as a catalyst and undergoes no change, while Cu²⁺ decomposes",
+   "iron is more reactive than copper: it is oxidized to Fe²⁺ and reduces Cu²⁺ to metallic copper",
+   "copper is more reactive than iron and displaces the iron, which is deposited on the plate",
+   "a double displacement occurs with the formation of solid iron sulfate, reddish in color"
+  ],
+  "explanation": "In the reactivity series, iron is above copper: Fe + Cu²⁺ → Fe²⁺ + Cu. The deposited copper is reddish-orange, and the blue disappears because the Cu²⁺ ions are consumed. If copper were more reactive, nothing would happen to the iron. A double displacement between salts does not explain the metallic deposit, and iron(II) sulfate is soluble. Iron is a reactant and becomes Fe²⁺, so it is not a catalyst."
+ },
+ "dc0ef75e-321f-225b-b3ab-11e08f2d46a6": {
+  "prompt": "Calcium oxide (quicklime, CaO) is added to water at construction sites and reacts forming Ca(OH)₂. This behavior makes it possible to classify CaO as:",
+  "options": [
+   "a basic oxide, since it reacts with water forming a base.",
+   "an acidic oxide, since it reacts with water forming an acid.",
+   "a neutral oxide, since it does not react with water or with acids or bases.",
+   "a peroxide, since it has oxygen in an oxidation state of -1."
+  ],
+  "explanation": "Oxides of alkali and alkaline earth metals, like CaO, react with water forming bases (CaO + H₂O -> Ca(OH)₂) and with acids forming salts: they are basic oxides. Acidic oxides, generally of nonmetals such as SO₃ and CO₂, form acids when reacting with water. Neutral oxides, like CO, do not react with water. Peroxides contain the O₂ group with oxygen at oxidation number -1, which is not the case in CaO, in which oxygen has oxidation number -2."
+ },
+ "063c5f5e-f59e-13c8-5bd9-1e062b957a60": {
+  "prompt": "Propene reacts with HBr, and the main product follows Markovnikov's rule: the hydrogen bonds to the carbon of the double bond that already has more hydrogens. The main product of the reaction is",
+  "options": [
+   "2,2-dibromopropane",
+   "2-bromopropane",
+   "1-bromopropane",
+   "1,2-dibromopropane"
+  ],
+  "explanation": "In CH₂=CH-CH₃, carbon 1 has two hydrogens, and carbon 2 has one. The H adds to carbon 1 and the bromine to carbon 2, forming CH₃-CHBr-CH₃, 2-bromopropane. 1-Bromopropane would be the product contrary to the rule. The dibromopropanes would require two molecules of bromine and a reaction with Br₂, not with HBr, since the addition of HBr introduces a single bromine atom."
+ },
+ "0a94b6a5-99fa-6e33-dfab-380349e81ca1": {
+  "prompt": "Acetic acid reacts with ethanol, in an acidic medium and with heating, forming ethyl acetate (fruity aroma) and water. This reaction is classified as:",
+  "options": [
+   "combustion, a reaction with oxygen that forms carbon dioxide and water.",
+   "hydrogenation, an addition reaction of H₂ to a carbon-carbon double bond.",
+   "esterification, a reaction between a carboxylic acid and an alcohol that produces an ester and water.",
+   "saponification, a reaction of an ester with a strong base that produces a salt and an alcohol."
+  ],
+  "explanation": "The reaction of a carboxylic acid with an alcohol, forming an ester and water, is esterification. Hydrogenation is the addition of H₂ to unsaturations, and here there is no C=C double bond. Saponification is the basic hydrolysis of an ester, the reverse reaction under different conditions, which produces a carboxylic acid salt and an alcohol. Combustion would require oxygen as a reactant and would release CO₂ and H₂O, which does not happen in this case."
+ },
+ "0af3250a-2bd8-2afe-d731-ee0ea10ed1cc": {
+  "prompt": "Mechanical recycling consists of melting and remolding used plastic. It is feasible for polyethylene, but not for Bakelite, used in pan handles. This difference is explained because",
+  "options": [
+   "polyethylene has strong cross-links between chains, which break with heat",
+   "polyethylene has chains without cross-links and softens; Bakelite forms a network that does not melt",
+   "polyethylene is a condensation polymer and Bakelite is an addition polymer, and only condensation polymers melt",
+   "Bakelite has short linear chains, which decompose before any heating"
+  ],
+  "explanation": "Polyethylene is a thermoplastic: its chains, without cross-links, slide over one another when heated and allow remolding. Bakelite is a thermoset: it forms a three-dimensional network of covalent bonds that decomposes before melting. The type of formation reaction does not determine whether it melts. Bakelite does not have short linear chains. The strong cross-links belong to Bakelite, not to polyethylene."
+ },
+ "1769ab06-ec09-c3f3-42e8-3ca5b6001b3c": {
+  "prompt": "Natural rubber, polyisoprene, has little resistance and is sticky. In vulcanization, it is heated with sulfur, and the material becomes more elastic and resistant, as in tires. In this process, sulfur acts",
+  "options": [
+   "as a catalyst, without being incorporated into the rubber at the end of the heating process",
+   "by forming bridges between neighboring chains, which increase resistance and elasticity",
+   "by breaking the chains into smaller units, which make the rubber softer and stickier",
+   "by saturating all the double bonds and converting the rubber into ordinary polyethylene"
+  ],
+  "explanation": "The sulfur bridges link neighboring chains (cross-links), limiting sliding between them and making the material return to its original shape after stress. Breaking chains would reduce resistance. Sulfur does not convert rubber into polyethylene, and only some of the double bonds are used. Sulfur remains incorporated into the material in the bridges and does not act as a catalyst."
+ },
+ "244ac66f-4e55-c0ee-40fe-a975d524ac6a": {
+  "prompt": "Nail polish removers and glues contain solvents such as butanone. The structural formula of butanone is",
+  "options": [
+   "CH₃-CH₂-CH₂-CHO",
+   "CH₃-CH₂-CH(OH)-CH₃",
+   "CH₃-CH₂-CH₂-COOH",
+   "CH₃-CO-CH₂-CH₃"
+  ],
+  "explanation": "The suffix -one indicates a ketone, with a carbonyl bonded to two carbons; in CH₃-CO-CH₂-CH₃ the carbonyl is on the second carbon of a four-carbon chain. The formula with a terminal CHO is that of an aldehyde (butanal). The formula with OH on a saturated carbon is that of an alcohol (butan-2-ol). The formula with a terminal COOH is that of a carboxylic acid (butanoic acid)."
+ },
+ "2a6dd372-17a2-762c-5be5-665d1a23951c": {
+  "prompt": "Propene, CH₂=CH-CH₃, is the raw material for polypropylene. Considering all the bonds present in the molecule, the number of sigma (σ) and pi (π) bonds is, respectively,",
+  "options": [
+   "8 sigma and 1 pi",
+   "7 sigma and 2 pi",
+   "9 sigma and 1 pi",
+   "8 sigma and 2 pi"
+  ],
+  "explanation": "The C=C double bond contains one sigma and one pi. Add one sigma from the C-C single bond and six sigmas from the C-H bonds, totaling 8 sigmas and 1 pi. Giving 9 sigmas means counting the double bond as two sigmas in addition to the pi. Giving 2 pi assumes a second pi bond that does not exist, since there is only one double bond. Giving 7 sigmas forgets one of the C-H bonds or the C-C single bond."
+ },
+ "2af9a975-cbb6-0c13-02aa-199dcbf9b60e": {
+  "prompt": "Acetic acid, present in vinegar, has the formula CH₃-COOH. Its functional group is formed by a carbonyl (C=O) and a hydroxyl (-OH) bonded to the same carbon. This group is called carboxyl and characterizes the function",
+  "options": [
+   "ketone, since it has a carbonyl between two carbons.",
+   "carboxylic acid, since the carboxyl is at the end of the chain.",
+   "alcohol, since it has a hydroxyl bonded to the carbon.",
+   "ester, since it has oxygen bonded to another carbon group."
+  ],
+  "explanation": "The -COOH group, carbonyl and hydroxyl on the same carbon, defines carboxylic acids. The option \"alcohol, since it has a hydroxyl bonded to the carbon\" ignores the carbonyl: in an alcohol, the hydroxyl is on a saturated carbon, without C=O. The option \"ketone, since it has a carbonyl between two carbons\" describes a ketone, in which the carbonyl is between two carbons and without a hydroxyl. The option \"ester, since it has oxygen bonded to another carbon group\" describes an ester, in which the hydrogen of the hydroxyl has been replaced by a carbon group (-COO-R)."
+ },
+ "314260e2-6e15-9493-2ea6-38240ee77f4b": {
+  "prompt": "Ethanol, used as fuel and in beverages, has the structural formula CH₃-CH₂-OH. The functional group present in its molecule, bonded to a saturated carbon, characterizes the function",
+  "options": [
+   "ether, whose group is an oxygen between two carbons.",
+   "alcohol, whose functional group is the hydroxyl (-OH).",
+   "carboxylic acid, whose group is -COOH.",
+   "aldehyde, whose functional group is -CHO."
+  ],
+  "explanation": "An alcohol has the hydroxyl group (-OH) bonded to a saturated carbon, as in ethanol. The option \"ether, whose group is an oxygen between two carbons\" describes an ether, with oxygen between two carbons (C-O-C), different from the terminal -OH. The option \"carboxylic acid, whose group is -COOH\" would require the carboxyl, formed by a carbonyl and a hydroxyl on the same carbon. The option \"aldehyde, whose functional group is -CHO\" would require the carbonyl at the end of the chain, with a hydrogen bonded to the carbon of the group."
+ },
+ "3b3fde86-4642-ddcb-e67d-1bac50d06bf0": {
+  "prompt": "Many fruit aromas are due to esters, such as ethyl acetate (CH₃-COO-CH₂-CH₃). In an ester, the functional group is -COO-, bonded to carbon groups on both sides. This compound can be formed by the reaction between",
+  "options": [
+   "an aldehyde and a ketone, with release of oxygen gas.",
+   "an amine and an alcohol, with formation of an amide.",
+   "a carboxylic acid and an alcohol, with release of water.",
+   "two carboxylic acids, with release of water."
+  ],
+  "explanation": "Esterification is the reaction between a carboxylic acid and an alcohol, which produces an ester and water; in the example, acetic acid and ethanol. The option \"an aldehyde and a ketone, with release of oxygen gas\" does not correspond to any ester formation route. The option \"an amine and an alcohol, with formation of an amide\" mentions an amine, which would form an amide with an acid, not with an alcohol. The option \"two carboxylic acids, with release of water\" starts from two acids, and there is no -OR group to make up the ester, since the alcohol is missing."
+ },
+ "3ed212d0-5545-841a-3d4c-ff4f24dce37f": {
+  "prompt": "The substitution reaction of propane with chlorine, under ultraviolet light, replaces a single hydrogen with a chlorine atom. The number of different monochlorinated products, positional isomers, that can be formed is",
+  "options": [
+   "8, one for each hydrogen in the molecule",
+   "3, one for each carbon in the chain",
+   "1, since all the hydrogens are equivalent",
+   "2, 1-chloropropane and 2-chloropropane"
+  ],
+  "explanation": "Propane has hydrogens in two environments: six on the end carbons, equivalent to each other, and two on the central carbon. Two products result, 1-chloropropane and 2-chloropropane. Counting one per carbon ignores that the ends are the same. Saying that all hydrogens are equivalent ignores the difference between primary and secondary carbon. Counting one per hydrogen disregards the symmetry of the molecule."
+ },
+ "40a835e9-f926-fb50-82aa-a428f51c9834": {
+  "prompt": "PET bottles are made of poly(ethylene terephthalate), obtained by the reaction between terephthalic acid (a diacid) and ethylene glycol (a diol). The bond that joins the repeating units and what is released in the reaction are, respectively,",
+  "options": [
+   "amide bond, with release of water",
+   "ester bond, with release of water",
+   "ester bond, without release of a byproduct",
+   "ether bond, with release of hydrogen"
+  ],
+  "explanation": "A carboxylic acid and an alcohol react forming an ester, with elimination of water, and the repetition of this reaction between a diacid and a diol gives rise to a polyester. The amide bond results from the reaction between an acid and an amine, as in nylon. Without a byproduct it would be addition polymerization, which is not the case. An ether bond with release of hydrogen does not correspond to any reaction between these groups."
+ },
+ "47681a9d-ace9-60de-bc22-862d8e5415db": {
+  "prompt": "Common plastic bags are made of polyethylene, formed by joining many molecules of ethene (CH₂=CH₂). This polymer formation reaction is classified as",
+  "options": [
+   "copolymerization, since it involves two different monomers",
+   "transesterification, with release of alcohol at each bond",
+   "addition polymerization, without formation of a byproduct",
+   "condensation polymerization, with release of water at each bond"
+  ],
+  "explanation": "In polyethylene, the double bonds of ethene open and the monomers bond in sequence, without loss of atoms: it is addition polymerization. In condensation, each bond formed releases a small molecule, such as water, which does not happen here. Copolymerization requires two different monomers, and here there is only ethene. Transesterification involves esters and alcohols, functions absent in ethene."
+ },
+ "4886dc94-a2fa-cf59-7584-1989012f40fd": {
+  "prompt": "Ethanol (CH₃CH₂OH) and dimethyl ether (CH₃OCH₃) have the same molecular formula, C₂H₆O, but very different properties. What type of isomerism exists between them?",
+  "options": [
+   "Geometric isomerism, since the two compounds have double bonds with groups on opposite sides.",
+   "Chain isomerism, since the carbon chains of the two compounds have different sizes.",
+   "Positional isomerism, since the functional group occupies different positions on the same chain.",
+   "Functional isomerism, since they belong to different organic functions, alcohol and ether."
+  ],
+  "explanation": "When compounds with the same molecular formula belong to different organic functions, such as alcohol (OH group) and ether (C-O-C group), there is functional isomerism. In both cases there are two carbons, so the isomerism is not chain isomerism. In positional isomerism, the functional group is the same and changes place, which does not happen here. Geometric isomerism requires a double bond or a ring, and neither compound has them."
+ },
+ "528f8b34-49ea-ea9f-99b8-4f561bc56742": {
+  "prompt": "An odorous compound, such as ethanethiol (CH₃CH₂SH), is added to odorless cooking gas so that leaks can be noticed. The characteristic functional group of this compound is",
+  "options": [
+   "sulfonate (-SO₃H), with sulfur bonded to three oxygens",
+   "alcohol (-OH), with oxygen bonded to a saturated carbon",
+   "thiol (-SH), the sulfur analog of the hydroxyl group",
+   "ether (-O-), with oxygen between two carbons"
+  ],
+  "explanation": "In thiols, sulfur replaces the oxygen of the hydroxyl, forming the -SH group, responsible for the intense odor. An alcohol has oxygen in place of sulfur. In an ether, the oxygen is between two carbons. The sulfonate group has three oxygens bonded to sulfur and does not correspond to the formula CH₃CH₂SH, which has a single sulfur atom bonded to hydrogen."
+ },
+ "60a226a0-bf42-7f33-965e-359806f29d45": {
+  "prompt": "Trimethylamine, (CH₃)₃N, is responsible for the characteristic smell of decomposing fish. As for its classification, it is a",
+  "options": [
+   "tertiary amide, since the nitrogen is bonded to three methyl groups",
+   "secondary amine, since the nitrogen is bonded to two carbons and one hydrogen",
+   "tertiary amine, since the nitrogen is bonded to three carbons",
+   "primary amine, since it has a single nitrogen atom"
+  ],
+  "explanation": "Amines are classified by the number of carbons bonded to the nitrogen: one (primary), two (secondary), or three (tertiary). In trimethylamine there are three methyls. The number of nitrogen atoms does not define the class. In a secondary amine there is a hydrogen bonded to the nitrogen, absent here. An amide would require a carbonyl bonded to the nitrogen, which does not exist in this compound."
+ },
+ "6c445bff-ab88-56e9-12a1-00da1125ab3f": {
+  "prompt": "Ethyl butanoate, an ester with a pineapple aroma, is obtained by the reaction between a carboxylic acid and an alcohol in an acidic medium. To obtain it, the reactants are",
+  "options": [
+   "ethanoic acid and butan-1-ol, with formation of water as a byproduct",
+   "butanoic acid and ethanol, with formation of water as a byproduct",
+   "butanoic acid and ethanal, with formation of water as a byproduct",
+   "butanal and ethanol, with formation of water as a byproduct"
+  ],
+  "explanation": "In the name of an ester, the first part comes from the acid (butanoate, four carbons) and the second from the alcohol (ethyl, two carbons), and esterification releases water. Ethanoic acid with butanol would give butyl ethanoate, a different ester. Butanal is an aldehyde, which does not form an ester with an alcohol by this mechanism. Ethanal is an aldehyde and not an alcohol, so it also does not form the requested ester."
+ },
+ "7bfb1103-2d79-fd59-0ba7-0ba790052012": {
+  "prompt": "What is the official (IUPAC) name of the hydrocarbon with the structural formula CH₃-CH₂-CH(CH₃)-CH₂-CH₃?",
+  "options": [
+   "3-methylhexane, since the main chain has six carbons and the methyl is on carbon 3.",
+   "2-methylpentane, since the main chain has five carbons and the methyl is on carbon 2.",
+   "3-methylpentane, since the main chain has five carbons and the methyl is on carbon 3.",
+   "2-ethylbutane, since the main chain has four carbons and there is an ethyl on carbon 2."
+  ],
+  "explanation": "The longest continuous chain has five carbons (pentane), and the methyl branch is on the central carbon, the third, counting from either the left or the right: 3-methylpentane. In 2-ethylbutane, a main chain shorter than the longest one is chosen, which goes against the rule. In 2-methylpentane, the methyl would be on a different carbon from what the formula shows. In 3-methylhexane, there would be one more carbon than the compound contains."
+ },
+ "82bdbecc-84d9-4189-fa1e-36f6604a8a00": {
+  "prompt": "Paracetamol is an analgesic whose benzene ring has, in opposite positions, an -OH group and an -NH-CO-CH₃ group. The organic functions corresponding to these groups are, respectively,",
+  "options": [
+   "alcohol and amide",
+   "alcohol and amine",
+   "phenol and amine",
+   "phenol and amide"
+  ],
+  "explanation": "A hydroxyl bonded directly to a carbon of the aromatic ring characterizes a phenol. Nitrogen bonded to a carbonyl (-NH-CO-) forms an amide. Calling the hydroxyl an alcohol ignores that it is attached to the ring, not to a saturated carbon. Calling the nitrogen group an amine ignores the neighboring carbonyl, which changes the chemical behavior of the nitrogen."
+ },
+ "976ce0f7-ebf5-23ff-cbe0-9842a28e7468": {
+  "prompt": "Lactic acid, CH₃-CH(OH)-COOH, accumulates in the muscles during intense exercise. Regarding its optical isomerism, it is correct to state that",
+  "options": [
+   "the central carbon is chiral, but the two enantiomers rotate polarized light in the same direction",
+   "the central carbon is chiral, and the two enantiomers rotate polarized light in opposite directions",
+   "there is no chiral carbon, since the central carbon has a hydrogen bonded to it, and the molecule is optically inactive",
+   "there are two chiral carbons, since the hydroxyl and the carboxyl each generate an asymmetric center"
+  ],
+  "explanation": "The central carbon is bonded to four different groups (H, OH, CH₃, and COOH), so it is chiral, and the molecule has a pair of enantiomers, which rotate the plane of light in opposite directions, with the same magnitude. Having a hydrogen does not eliminate chirality; it counts as one of the four substituents. The carboxyl carbon and the methyl carbon do not have four different substituents, so there is no second center. Enantiomers always rotate light in opposite directions."
+ },
+ "97a477a5-b11f-d359-dc03-1977d6b30a19": {
+  "prompt": "Ant bites cause a burning sensation because of methanoic (formic) acid. The formula that represents this compound, which belongs to the carboxylic acid function, is",
+  "options": [
+   "H-COO-CH₃, with oxygen bonded to a methyl group",
+   "H-CHO, with the carbonyl at the end",
+   "CH₃-OH, with the hydroxyl on a saturated carbon",
+   "H-COOH, with the carboxyl bonded to hydrogen"
+  ],
+  "explanation": "Methanoic acid has one carbon, with a carbonyl and a hydroxyl on the same carbon (carboxyl), bonded to a hydrogen. H-CHO is methanal, an aldehyde. CH₃-OH is methanol, an alcohol. H-COO-CH₃ is methyl methanoate, an ester, in which the hydrogen of the carboxyl has been replaced by a methyl group."
+ },
+ "991c8120-0578-f15e-c12f-d84baf50cd39": {
+  "prompt": "Acetylsalicylic acid (aspirin) has a benzene ring with two adjacent substituents: a -COOH group and an -O-CO-CH₃ group. The functional groups present in this molecule correspond to the functions",
+  "options": [
+   "carboxylic acid and ketone",
+   "carboxylic acid and ester",
+   "phenol and ester",
+   "carboxylic acid and ether"
+  ],
+  "explanation": "The -COOH group is characteristic of a carboxylic acid. The -O-CO-CH₃ group has oxygen bonded to an aromatic carbon on one side and to a carbonyl on the other: it is an ester (of acetic acid and phenol). Treating it as an ether ignores the carbonyl bonded to the oxygen. Aspirin has no free phenol, since the hydroxyl of salicylic acid has been acetylated. The carbonyl is not between two carbons, so it is not a ketone."
+ },
+ "b537e340-62e1-1b92-2691-9c5a9c72a5c1": {
+  "prompt": "Isooctane, the octane rating reference for gasoline, has the structural formula (CH₃)₃C-CH₂-CH(CH₃)₂. In this molecule, the number of primary, secondary, tertiary, and quaternary carbons, in that order, is",
+  "options": [
+   "5, 0, 2, and 1",
+   "5, 1, 1, and 1",
+   "6, 0, 1, and 1",
+   "4, 2, 1, and 1"
+  ],
+  "explanation": "The classification depends on how many other carbons are bonded to each atom. The five CH₃ groups are bonded to only one carbon (primary). The CH₂ is bonded to two (secondary). The CH at the end is bonded to three (tertiary). The central carbon of the (CH₃)₃C group is bonded to four (quaternary). Counting four primary or six primary does not match the five methyl groups in the formula, and two tertiary carbons do not exist, since there is only one carbon with one hydrogen."
+ },
+ "b8452fac-e2fe-bfec-6d9e-3095b76876ec": {
+  "prompt": "Soap is produced by the reaction of fats and oils (triglycerides) with an aqueous solution of sodium hydroxide, under heating. The products of this reaction, called saponification, are",
+  "options": [
+   "glycerol and methyl esters of fatty acids",
+   "glycerol and long-chain fatty alcohols",
+   "glycerol and sodium salts of fatty acids",
+   "glycerol and free fatty acids"
+  ],
+  "explanation": "In the basic hydrolysis of a triglyceride, glycerol is released and each fatty acid chain forms a sodium carboxylate, which is soap. Free fatty acids arise in acid hydrolysis, not in a basic medium. Methyl esters are biodiesel, obtained by transesterification with methanol. Fatty alcohols would require reduction of the carboxyls, not hydrolysis by NaOH."
+ },
+ "c195908d-c400-9c17-32ff-a9568d18b251": {
+  "prompt": "A sample of polyethylene, formed by repeating units of ethene (C₂H₄), has an average molar mass of 56000 g/mol. Consider C = 12 g/mol and H = 1 g/mol. The average degree of polymerization, that is, the number of ethene units per chain, is",
+  "options": [
+   "2000",
+   "1867",
+   "4000",
+   "1000"
+  ],
+  "explanation": "The mass of the C₂H₄ monomer is 28 g/mol, and the degree of polymerization is 56000 / 28 = 2000. The value 4000 comes from using the mass of a CH₂ group (14 g/mol) as the unit. The value 1000 comes from using 56 g/mol, twice the mass of the monomer. The value 1867 comes from using the mass of ethane, C₂H₆ (30 g/mol), instead of that of ethene, and rounding 1866.7 up."
+ },
+ "c773499c-676a-6e26-3e46-458467603ce0": {
+  "prompt": "The carbon chain of the compound 2-methylbutane, CH₃-CH(CH₃)-CH₂-CH₃, can be classified as:",
+  "options": [
+   "normal, saturated, and homogeneous.",
+   "branched, unsaturated, and heterogeneous.",
+   "branched, saturated, and homogeneous.",
+   "normal, unsaturated, and homogeneous."
+  ],
+  "explanation": "2-Methylbutane has a methyl branch bonded to the second carbon of the main chain, and is therefore branched. There are only single bonds between carbons, so it is saturated, and there are only carbon atoms in the chain, so it is homogeneous. Classifying it as normal ignores the branch. Calling it unsaturated would require a double or triple bond between carbons, and heterogeneous would require a heteroatom, such as O or N, between carbons, which does not exist in this molecule."
+ },
+ "c845a6d2-ea49-27e1-4ee9-d565a3e33156": {
+  "prompt": "Propane and isobutane are used as propellant gases in aerosols and lighters. Among the molecules below, the one that has a tertiary carbon, that is, bonded to exactly three other carbons, is",
+  "options": [
+   "ethane, CH₃-CH₃",
+   "propane, CH₃-CH₂-CH₃",
+   "neopentane (2,2-dimethylpropane), C(CH₃)₄",
+   "isobutane (2-methylpropane), (CH₃)₃CH"
+  ],
+  "explanation": "In isobutane the central carbon is bonded to three methyl groups and one hydrogen, so it is tertiary. In propane there are two primary carbons and one secondary. In neopentane the central carbon is bonded to four carbons, and it is quaternary, not tertiary. In ethane the two carbons are each bonded to only one carbon, being primary."
+ },
+ "cc28167f-bc85-9627-211a-82d0a54d6180": {
+  "prompt": "Wine exposed to air for a long time turns sour and becomes vinegar, through the action of bacteria acting on ethanol. The chemical transformation responsible for the souring is the",
+  "options": [
+   "esterification of ethanol with the tartaric acid of the wine, forming a sweet-smelling ester",
+   "dehydration of ethanol to ethene, with loss of water",
+   "oxidation of ethanol to ethanoic (acetic) acid",
+   "reduction of ethanol to ethane, with consumption of water"
+  ],
+  "explanation": "With oxygen from the air, the primary alcohol ethanol is oxidized to ethanal and then to acetic acid, which gives vinegar its sour taste. Reduction to ethane does not occur under ambient conditions and does not sour the wine. Dehydration to ethene requires concentrated acid and intense heat. Esterification would produce esters with a pleasant aroma, not the typical acidity of vinegar."
+ },
+ "d38a8508-1901-4496-f57a-d73e0318d7a1": {
+  "prompt": "Polyethylene, used in bags and packaging, is obtained by the reaction of many molecules of ethene (CH₂=CH₂). Nylon, on the other hand, is formed by the reaction between a diamine and a diacid, with release of water. Which classification is appropriate?",
+  "options": [
+   "Both are addition polymers, since every polymer is formed by the sum of monomers.",
+   "Both are condensation polymers, since every polymer releases water molecules.",
+   "Polyethylene is an addition polymer, and nylon is a condensation polymer.",
+   "Polyethylene is a condensation polymer, and nylon is an addition polymer."
+  ],
+  "explanation": "In addition polymers, monomers with a double bond add together without losing atoms; this is the case of polyethylene, formed from ethene. In condensation polymers, the bond between monomers occurs with the release of a small molecule, such as water, which occurs in the formation of nylon. Reversing this classification is incorrect. It is also not true that every polymer is an addition polymer or that every polymer releases water: both mechanisms exist."
+ },
+ "d8367a63-bb5d-0da9-6ec1-f11ed7ccf4fb": {
+  "prompt": "In margarine production, liquid vegetable oils react with hydrogen in the presence of nickel. Consider a triglyceride with three C=C double bonds in the chains, in addition to the three ester carbonyls. The number of moles of H₂ needed to saturate 1 mol of it, without altering the ester groups, is",
+  "options": [
+   "9 mol, one for each sp2-hybridized carbon",
+   "6 mol, including the three ester carbonyls",
+   "1 mol, one per triglyceride molecule",
+   "3 mol, one for each C=C double bond"
+  ],
+  "explanation": "Each C=C double bond adds one molecule of H₂ in catalytic hydrogenation, and the ester carbonyl is not reduced under these conditions; with three double bonds, 3 mol are needed. Adding the carbonyls would give 6, and the problem states that the esters are not altered. One mole of H₂ per molecule ignores that there are three double bonds. Nine moles correspond to counting each sp2 carbon, but each H₂ saturates one double bond, which involves two carbons."
+ },
+ "da9586f9-1249-4d45-42b5-10f893982e53": {
+  "prompt": "A hypothetical drug has three chiral (asymmetric) carbons, all with substituents different from one another, and no internal plane of symmetry. The number of optically active stereoisomers of this compound is",
+  "options": [
+   "6",
+   "9",
+   "8",
+   "4"
+  ],
+  "explanation": "For n different chiral carbons, the number of optical isomers is 2ⁿ; with n = 3 the result is 8, which make up 4 pairs of enantiomers. The value 6 comes from multiplying 2 by 3 instead of raising it to a power. The value 9 swaps the base and the exponent and calculates 3². The value 4 is the number of pairs of enantiomers (or of possible racemic mixtures), not the total of active isomers."
+ },
+ "eacc2392-73e6-0da0-e774-b9402ac19804": {
+  "prompt": "Dodecane, a saturated open-chain, normal hydrocarbon with 12 carbons, is one of the components of aviation kerosene. Its molecular formula is",
+  "options": [
+   "C₁₂H₂₈",
+   "C₁₂H₂₄",
+   "C₁₂H₂₆",
+   "C₁₂H₂₂"
+  ],
+  "explanation": "Saturated open-chain hydrocarbons follow CnH2n+2; with n = 12 the result is 26 hydrogens. The formula C₁₂H₂₄ corresponds to an alkene or cycloalkane, with one unsaturation or one ring. C₁₂H₂₈ would have more hydrogens than the maximum possible for 12 carbons. C₁₂H₂₂ indicates two unsaturations, like an alkyne or a diene, and not a saturated chain."
+ },
+ "f2eef487-a41e-f273-4fde-6c0f7398f365": {
+  "prompt": "Methylamine (CH₃-NH₂) and ethanamide (CH₃-CO-NH₂) contain nitrogen, but belong to different organic functions. What is the function of methylamine?",
+  "options": [
+   "Amine, since the nitrogen is not bonded to a carbonyl.",
+   "Amide, since the nitrogen is bonded to a carbon.",
+   "Nitro compound, since it has nitrogen and hydrogen in its structure.",
+   "Imine, since the nitrogen is bonded to a carbon and to hydrogen."
+  ],
+  "explanation": "In methylamine, the nitrogen is bonded to a saturated carbon and to hydrogens, with no neighboring carbonyl: it is an amine. The option \"Amide, since the nitrogen is bonded to a carbon\" confuses amide and amine: an amide requires the nitrogen bonded to a carbonyl (C=O), as in ethanamide; being bonded to carbon is not enough. The option \"Imine, since the nitrogen is bonded to a carbon and to hydrogen\" is wrong because an imine has a C=N double bond, absent in CH₃-NH₂. The option \"Nitro compound, since it has nitrogen and hydrogen in its structure\" confuses it with nitro compounds, whose characteristic group is -NO₂."
+ },
+ "f81151ea-8a4f-823f-1442-4496163729c0": {
+  "prompt": "Alcohols can be oxidized in an acidic medium by potassium permanganate: primary alcohols give aldehydes and acids, and secondary alcohols give ketones. Among the alcohols below, the one that does NOT undergo oxidation under these conditions is",
+  "options": [
+   "propan-2-ol, (CH₃)₂CH-OH",
+   "butan-1-ol, CH₃CH₂CH₂CH₂-OH",
+   "ethanol, CH₃CH₂-OH",
+   "2-methylpropan-2-ol, (CH₃)₃C-OH"
+  ],
+  "explanation": "Oxidation requires at least one hydrogen on the carbon that carries the hydroxyl. 2-Methylpropan-2-ol is a tertiary alcohol: the hydroxyl carbon is bonded to three carbons and to no hydrogen, so it resists. Propan-2-ol, secondary, forms propanone. Butan-1-ol, primary, forms butanal and then butanoic acid. Ethanol, primary, forms ethanal and then acetic acid."
+ },
+ "f9957874-3a26-1352-113d-655445380dee": {
+  "prompt": "In unsaturated fatty acids, the geometry of the double bond defines whether the fat is cis or trans, which influences the melting point and cardiovascular health. For an alkene to exhibit geometric (cis-trans) isomerism, it is necessary that",
+  "options": [
+   "the two carbons of the double bond each be bonded to two hydrogen atoms",
+   "each carbon of the double bond be bonded to two groups different from each other",
+   "the molecule have a double bond between carbons, whatever the groups bonded to it",
+   "the molecule have at least one carbon bonded to four groups different from one another"
+  ],
+  "explanation": "Rotation around the double bond is restricted, and cis and trans isomers exist only if each carbon of the double bond has two different substituents; in but-2-ene this occurs, in but-1-ene it does not. Having any double bond is not enough: ethene and but-1-ene have no geometric isomers. A carbon with four different groups is the condition for optical isomerism. Two hydrogens on each carbon make the substituents identical and prevent isomerism."
+ },
+ "fb20cee6-768b-339e-ad28-26271fab91b3": {
+  "prompt": "Xylenes (C₈H₁₀) are solvents used in paints and varnishes; each has two methyl groups bonded to a benzene ring. The number of different possible positional isomers for dimethylbenzene is",
+  "options": [
+   "2, since meta and ortho would be equivalent to each other",
+   "3, since ortho, meta, and para are distinct",
+   "6, one for each carbon of the benzene ring",
+   "4, since vicinal differs from ortho on the ring"
+  ],
+  "explanation": "The two methyls can occupy neighboring positions (ortho, 1,2), positions separated by one carbon (meta, 1,3), or opposite positions (para, 1,4), and no other arrangement generates a new compound, since the ring is symmetric. Considering only ortho and para ignores the meta isomer. Vicinal is another name for ortho, not a fourth isomer. Counting six means assuming that the position of the second methyl changes with each carbon, without noticing the symmetry of the ring."
+ },
+ "003f8e62-b0f8-dc43-e9e1-57e0a16ad751": {
+  "prompt": "200 g of water at 20 °C are mixed with 100 g of water at 70 °C, in an insulated container. What is the final equilibrium temperature, in °C?",
+  "options": [
+   "45 °C",
+   "53.33 °C",
+   "90 °C",
+   "36.67 °C"
+  ],
+  "explanation": "Solution: T = (200·20 + 100·70)/(200 + 100) = 36.67 °C. The correct value is 36.67 °C. The other values come from common reasoning errors: 45 °C results from calculating the simple mean of the temperatures, ignoring the masses; 90 °C results from adding the temperatures; 53.33 °C results from swapping the masses when weighting the temperatures. Checking which concept applies to the problem before calculating avoids these mistakes."
+ },
+ "38851d3a-5488-b73f-e21c-a32dc50b7931": {
+  "prompt": "200 g of water at 80 °C are mixed with 300 g of water at 20 °C in a thermally insulated container. Neglecting the heat capacity of the container, what is the equilibrium temperature?",
+  "options": [
+   "56.0 °C",
+   "44.0 °C",
+   "50.0 °C",
+   "60.0 °C"
+  ],
+  "explanation": "With the system insulated, the heat given off equals the heat absorbed: 200(80 − T) = 300(T − 20), which gives T = 44.0 °C. The value 50.0 °C is the simple mean of the temperatures, which would only hold for equal masses. The value 56.0 °C swaps the masses, giving more weight to the hotter water. The value 60.0 °C is an estimate unrelated to the ratio of the masses."
+ },
+ "4c56ec36-0681-920f-3fbd-496372f7cd16": {
+  "prompt": "In a thermally insulated container, 300 g of water at 80 degrees Celsius are mixed with 100 g of water at 20 degrees Celsius. Neglecting heat exchanges with the container and the environment, what is the final equilibrium temperature?",
+  "options": [
+   "35 degrees Celsius, since the colder water, having a smaller mass, imposes the final temperature.",
+   "50 degrees Celsius, since the final temperature is the simple mean of the two initial temperatures.",
+   "65 degrees Celsius, since the sum of the quantities of heat exchanged is zero: 300 (T − 80) + 100 (T − 20) = 0.",
+   "80 degrees Celsius, since the hot water keeps its temperature and heats the cold water."
+  ],
+  "explanation": "At equilibrium, Q₁ + Q₂ = 0: 300 (T − 80) + 100 (T − 20) = 0, so 400 T = 24,000 + 2,000 = 26,000 and T = 65 degrees Celsius. The result is closer to 80 because the hot mass is larger. The simple mean (50) only holds for equal masses. The value of 35 inverts the weights, as if the smaller mass dominated. And the hot water does not keep its temperature: it also gives off heat and cools down until thermal equilibrium."
+ },
+ "51287472-c2d8-a3d0-7499-cd4d43bac499": {
+  "prompt": "On a cold day, a metal doorknob feels colder to the touch than a wooden door, even though both are at the same temperature. What is the explanation?",
+  "options": [
+   "Wood has a higher specific heat, and therefore contains more heat than metal and warms the hand more intensely.",
+   "Metal has a higher thermal conductivity and removes heat from the hand more quickly, which causes the sensation of greater cold.",
+   "Metal emits more thermal radiation than wood, and therefore rapidly cools the skin that touches it during contact.",
+   "Metal is at a lower temperature than wood, since it better conducts the cold from the external environment to itself."
+  ],
+  "explanation": "The sensation depends on the rate of heat exchange: metals, with high conductivity, remove heat from the skin quickly, and wood, an insulator, does not. Both are in thermal equilibrium with the environment, and therefore at the same temperature. The specific heat of wood does not explain the effect. The difference in radiative emission is negligible compared to conduction on contact."
+ },
+ "52ac96d0-0adc-ff92-1439-fee1584d8511": {
+  "prompt": "In an experiment, 200 g of water at 20 °C receive 6000 cal from an electrical resistor, without losses. The specific heat of water is 1 cal/(g·°C). What is the final temperature of the water?",
+  "options": [
+   "40 °C",
+   "30 °C",
+   "50 °C",
+   "80 °C"
+  ],
+  "explanation": "By calorimetry, Q = m c ΔT, so ΔT = 6000/(200 × 1) = 30 °C, and the final temperature is 20 + 30 = 50 °C. The value 30 °C is only the change, without adding the initial temperature. The value 40 °C corresponds to using 300 g in the calculation, and 80 °C to using 100 g. In both there is an error in the mass value used to calculate the change."
+ },
+ "569d644b-f557-b61e-1ae1-7a58f4f6a8b2": {
+  "prompt": "What quantity of heat, in kilocalories, is needed to heat 500 g of water from 20 °C to 80 °C? The specific heat of water is 1 cal/(g·°C).",
+  "options": [
+   "50.0 kcal",
+   "40.0 kcal",
+   "10.0 kcal",
+   "30.0 kcal"
+  ],
+  "explanation": "The sensible heat is Q = m·c·ΔT = 500·1·60 = 30,000 cal = 30.0 kcal. The value 40.0 kcal uses the final temperature as if it were the change. The value 10.0 kcal uses only the initial temperature. The value 50.0 kcal adds the temperatures instead of subtracting them."
+ },
+ "70978f95-5702-4fdd-0afb-d71afc6b54b7": {
+  "prompt": "A Carnot heat engine operates between reservoirs at 600 K and 300 K and receives 1000 J of heat from the hot reservoir in each cycle. What is the work done per cycle?",
+  "options": [
+   "500 J",
+   "700 J",
+   "300 J",
+   "1000 J"
+  ],
+  "explanation": "The Carnot efficiency is η = 1 − T₂/T₁ = 1 − 300/600 = 0.5; the work is W = η·Q₁ = 500 J. The value 1000 J assumes 100% efficiency, which is impossible. The value 300 J uses the efficiency as 0.3, with no connection to the data. The value 700 J uses η = 0.7, resulting from an error in calculating the temperature ratio."
+ },
+ "77520bb6-7716-dbd1-c618-95670b21638e": {
+  "prompt": "A gas receives 500 J of heat from a source and, as it expands, does 200 J of work on the surroundings. What is the change in the internal energy of the gas?",
+  "options": [
+   "-300 J",
+   "700 J",
+   "500 J",
+   "300 J"
+  ],
+  "explanation": "By the first law of thermodynamics, ΔU = Q − W = 500 − 200 = 300 J. The value 700 J adds the work, as if it were done on the gas. The value -300 J inverts the difference and the sign. The value 500 J ignores the expansion work, assuming that all the heat becomes internal energy."
+ }
+}

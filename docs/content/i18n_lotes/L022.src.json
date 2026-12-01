@@ -1,0 +1,2102 @@
+[
+ {
+  "id": "787a8790-37c0-86c9-eac7-05c4897b94ed",
+  "root": "Classificação de materiais e curva ABC",
+  "prompt": "Na classificação ABC de estoques por valor de consumo, qual é a característica típica dos itens da classe C?",
+  "options": [
+   "Itens de maior criticidade operacional, independentemente do valor",
+   "Muitos itens, pequena parcela do valor total e controle simplificado",
+   "Itens obsoletos que devem ser baixados do estoque imediatamente",
+   "Poucos itens, grande parcela do valor total e controle rigoroso com revisões frequentes"
+  ],
+  "correct_index": 1,
+  "explanation": "Na curva ABC a classe C reúne muitos itens que respondem por pequena parcela do valor, justificando controles simples e lotes maiores. A descrição de poucos itens com grande valor e controle rigoroso é a da classe A; criticidade é tema da classificação XYZ ou de análise própria; classe C não significa obsolescência.",
+  "pt_hash": "03bf9554194e1365"
+ },
+ {
+  "id": "b3991c6b-a026-f317-15a7-73f2c6f509b9",
+  "root": "Classificação de materiais e curva ABC",
+  "prompt": "Um parafuso especial custa pouco (classe C na curva ABC), mas sua falta paralisa a linha de produção inteira. Qual é a conduta de gestão mais adequada?",
+  "options": [
+   "Tratá-lo como crítico, com estoque de segurança maior apesar da classe C",
+   "Mantê-lo com estoque mínimo, porque a classe C exige controle simplificado",
+   "Eliminar o estoque e comprar somente quando houver pedido de produção",
+   "Reclassificá-lo na classe A, pois o valor de consumo passa a ser alto"
+  ],
+  "correct_index": 0,
+  "explanation": "A classe ABC mede valor, não criticidade. Item barato e essencial exige estoque de segurança que proteja a operação, pois o custo de manter é baixo frente ao da parada. Estoque mínimo e compra sob demanda expõem a ruptura; reclassificar como A distorce a curva, já que o valor de consumo não mudou.",
+  "pt_hash": "e98d3c6e6a694e93"
+ },
+ {
+  "id": "b5a17ccd-edf0-8eb8-e8cb-23582c7695fb",
+  "root": "Classificação de materiais e curva ABC",
+  "prompt": "O estoque de peças de uma fábrica controla 12 itens, com consumo anual (quantidade × preço unitário): P1: 2.650 un. × R$ 45,00; P2: 550 un. × R$ 3,50; P3: 1.150 un. × R$ 3,50; P4: 1.750 un. × R$ 5,00; P5: 900 un. × R$ 2,00; P6: 800 un. × R$ 5,00; P7: 300 un. × R$ 2,00; P8: 1.400 un. × R$ 45,00; P9: 450 un. × R$ 8,00; P10: 2.950 un. × R$ 3,50; P11: 2.150 un. × R$ 45,00; P12: 600 un. × R$ 8,00. Na curva ABC, a classe A reúne os itens de maior valor anual, em ordem decrescente, necessários para acumular pelo menos 80% do valor total consumido. Quantos itens pertencem à classe A?",
+  "options": [
+   "1 item",
+   "2 itens",
+   "3 itens",
+   "5 itens"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Valor anual de cada item = quantidade × preço; total = R$ 318.825,00. Em ordem decrescente de valor, o acumulado só alcança 80% (R$ 255.060,00) com 3 itens. O valor correto é 3 itens. Os demais valores vêm de erros comuns de raciocínio: 5 itens resulta de quem ordenou os itens pela quantidade consumida e não pelo valor anual; 1 item resulta de quem parou dois itens antes de atingir os 80%; 2 itens resulta de quem contou só os itens cujo acumulado ainda ficava abaixo de 80%, sem incluir o que atinge o limite. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "bfeb2f4810446bbd"
+ },
+ {
+  "id": "608281ef-c23d-c9b6-e431-2e48a4add5a0",
+  "root": "Classificação e avaliação",
+  "prompt": "Segundo a Lei nº 8.159/1991, a eliminação de documentos produzidos por instituições públicas e de caráter público deve ocorrer:",
+  "options": [
+   "Mediante autorização do órgão de controle interno, independentemente da avaliação arquivística.",
+   "Automaticamente, ao fim do prazo de cinco anos de guarda contado da data de produção do documento.",
+   "Mediante autorização da instituição arquivística pública, em sua esfera de competência.",
+   "Por decisão do dirigente do órgão produtor, desde que os documentos tenham sido digitalizados."
+  ],
+  "correct_index": 2,
+  "explanation": "O art. 9º da Lei 8.159/91 condiciona a eliminação de documentos públicos à autorização da instituição arquivística pública na respectiva esfera de competência, após o processo de avaliação. A decisão isolada do dirigente, mesmo com digitalização, não basta. A lei não fixa prazo uniforme de cinco anos com eliminação automática, pois os prazos vêm da tabela de temporalidade. O controle interno não substitui a instituição arquivística nem dispensa a avaliação.",
+  "pt_hash": "d411f1ae70e18eca"
+ },
+ {
+  "id": "764288e2-2414-ade5-7c5e-a0f8bc7503ea",
+  "root": "Classificação e avaliação",
+  "prompt": "Uma ata de fundação de associação, antiga e já sem utilidade administrativa, será preservada por seu interesse para a pesquisa histórica. Isso decorre do reconhecimento de que ela possui valor:",
+  "options": [
+   "nulo, pois documentos sem utilidade administrativa não possuem valor arquivístico e devem ser eliminados após a avaliação.",
+   "corrente, que existe apenas enquanto o documento está na fase corrente e permanece em uso para as atividades do produtor.",
+   "primário, ligado às razões administrativas, legais e fiscais que motivaram a criação do documento pelo órgão produtor.",
+   "secundário, ligado ao valor probatório e informativo para além da finalidade para a qual o documento foi criado."
+  ],
+  "correct_index": 3,
+  "explanation": "A ata, sem uso administrativo, será preservada por seu interesse histórico e de pesquisa, isto é, por valor secundário (probatório e informativo, além da finalidade que originou o documento). A Lei 8.159, art. 8º, § 3º, define como permanentes os documentos de valor histórico, probatório e informativo que devem ser definitivamente preservados; os termos 'valor primário' e 'secundário' vêm da doutrina arquivística, não do texto legal. O valor primário liga-se às razões administrativas, legais e fiscais da criação, já esgotadas aqui. 'Corrente' designa a idade do documento em uso, não um valor. Valor 'nulo' não existe como categoria: documento sem uso administrativo pode ter valor secundário, e por isso não se elimina automaticamente.",
+  "pt_hash": "53191f58b80285e9"
+ },
+ {
+  "id": "12bd03d6-b1fa-5189-5eee-55c8048956cd",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "Em uma fábrica de móveis, o salário do supervisor que coordena três linhas de produção ao mesmo tempo é classificado, quanto à apropriação aos produtos e quanto ao comportamento, como:",
+  "options": [
+   "custo indireto e variável",
+   "custo direto e fixo",
+   "custo indireto e fixo",
+   "custo direto e variável"
+  ],
+  "correct_index": 2,
+  "explanation": "O supervisor atende várias linhas e não há medição objetiva de quanto serve a cada produto, logo o custo é indireto e depende de rateio; seu salário não oscila com o volume, logo é fixo. Chamá-lo direto e fixo supõe apropriação inequívoca ao produto; indireto e variável supõe que o salário cresça com a produção; direto e variável erra os dois critérios.",
+  "pt_hash": "d1b9f8432b15b7cf"
+ },
+ {
+  "id": "212ffced-3825-0854-1f61-cc4dd0f4f73b",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "Uma máquina é depreciada pelo método das unidades produzidas (quota por unidade fabricada). Quanto ao comportamento em relação ao volume de produção, essa depreciação se comporta como:",
+  "options": [
+   "custo misto, pois tem parcela fixa e parcela variável",
+   "custo fixo, pois toda depreciação é constante no período",
+   "custo semifixo, pois varia em degraus de capacidade",
+   "custo variável, pois acompanha o volume"
+  ],
+  "correct_index": 3,
+  "explanation": "Nesse método a quota é proporcional às unidades produzidas: o total cresce com o volume e o valor por unidade é constante, comportamento de custo variável. Dizer que toda depreciação é fixa vale para o método linear, não para este; custo semifixo exigiria saltos por faixa de capacidade; custo misto exigiria uma parcela fixa independente do volume, que aqui não existe.",
+  "pt_hash": "6ec5bf51a657abd8"
+ },
+ {
+  "id": "37881029-1b26-b701-752e-9407992efb17",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "Ao avaliar um pedido adicional que usará capacidade ociosa, o gestor discute quais gastos devem pesar na decisão. É correto excluir da análise, por irrelevantes, os gastos:",
+  "options": [
+   "variáveis adicionais de materiais exigidos especificamente pelo pedido aceito",
+   "de comissão que passará a ser paga sobre a receita adicional do pedido",
+   "já incorridos e irrecuperáveis, como a compra de máquina existente",
+   "novos com mão de obra temporária contratada só para atender o pedido"
+  ],
+  "correct_index": 2,
+  "explanation": "Custos afundados já ocorreram e não mudam se o pedido for aceito ou recusado, portanto não são relevantes. Os demais mudam com a decisão: materiais adicionais, mão de obra temporária contratada para o pedido e comissão sobre a nova receita são custos diferenciais e entram na análise.",
+  "pt_hash": "610bc8a4c6ec3279"
+ },
+ {
+  "id": "40693c01-04f4-fb36-f89d-6a36561b53c1",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "Uma indústria iniciou o mês com R$ 20.000 em produtos acabados, concluiu produção cujo custo foi de R$ 150.000 e terminou o mês com R$ 35.000 em produtos acabados. O custo dos produtos vendidos (CPV) foi:",
+  "options": [
+   "R$ 170.000",
+   "R$ 165.000",
+   "R$ 135.000",
+   "R$ 150.000"
+  ],
+  "correct_index": 2,
+  "explanation": "CPV = estoque inicial + custo da produção acabada - estoque final = 20.000 + 150.000 − 35.000 = R$ 135.000. R$ 150.000 ignora a variação dos estoques; R$ 165.000 inverte os sinais da variação; R$ 170.000 soma o estoque inicial mas esquece de abater o final.",
+  "pt_hash": "d8f61bf6a8da2c3c"
+ },
+ {
+  "id": "48e25551-cab7-be9b-45d2-baeb7f463e06",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "A capacidade normal é de 12.000 un./período, e a produção foi de 9.000 un. Os custos fixos são R$ 240.000,00. Qual o custo da capacidade ociosa?",
+  "options": [
+   "R$ 60.000",
+   "R$ 240.000",
+   "R$ 180.000",
+   "R$ 80.000"
+  ],
+  "correct_index": 0,
+  "explanation": "A ociosidade é 25% da capacidade (3.000 de 12.000); sobre 240.000 resulta R$ 60.000. R$ 180.000 é a parcela fixa absorvida pela produção efetiva; R$ 80.000 divide a ociosidade pela produção realizada (3.000 ÷ 9.000), e não pela capacidade; R$ 240.000 é o total dos custos fixos, sem separar a parcela ociosa.",
+  "pt_hash": "480f2b9e1ecddf77"
+ },
+ {
+  "id": "5551a443-efc6-b0a3-dc56-f341e1158f70",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "Estoque inicial de produtos em elaboração R$ 10.000; custos do período R$ 80.000; estoque final de produtos em elaboração R$ 15.000. Estoque inicial de produtos acabados R$ 20.000; final R$ 12.000. Qual o custo dos produtos vendidos?",
+  "options": [
+   "R$ 83.000",
+   "R$ 75.000",
+   "R$ 88.000",
+   "R$ 67.000"
+  ],
+  "correct_index": 0,
+  "explanation": "Custo da produção acabada = 10.000 + 80.000 − 15.000 = 75.000; CPV = 20.000 + 75.000 − 12.000 = R$ 83.000. R$ 75.000 para no custo da produção acabada, sem estoques de acabados; R$ 88.000 ignora os estoques de produtos em elaboração; R$ 67.000 inverte o sinal dos estoques de acabados.",
+  "pt_hash": "9b99e79a075ca9d0"
+ },
+ {
+  "id": "5e9ddd80-1758-e6ac-8ef8-186ce10ed9f3",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "A comissão de 3% sobre o faturamento, paga aos vendedores de uma indústria, deve ser classificada como:",
+  "options": [
+   "despesa variável de vendas, levada ao resultado",
+   "custo indireto fixo de produção, rateado",
+   "despesa fixa administrativa do período",
+   "custo direto variável, incorporado ao estoque"
+  ],
+  "correct_index": 0,
+  "explanation": "A comissão depende do faturamento, portanto varia com as vendas, e remunera o esforço comercial, não a fabricação: é despesa variável de vendas e vai direto ao resultado. Não é custo de produção, então não entra no estoque; também não é fixa, porque o valor muda conforme o faturamento.",
+  "pt_hash": "61fc1051c191cee4"
+ },
+ {
+  "id": "64b0aba7-073d-1156-0370-ae088d3a0fc3",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "Os custos fixos de R$ 200.000,00 são constantes na faixa relevante. Com produção de 10.000 unidades e custo variável de R$ 40,00/un., qual o custo total unitário?",
+  "options": [
+   "R$ 20,00",
+   "R$ 60,00",
+   "R$ 40,00",
+   "R$ 240,00"
+  ],
+  "correct_index": 1,
+  "explanation": "O custo fixo unitário cai com o volume: 200.000 ÷ 10.000 = 20, que somado ao variável de 40 dá R$ 60,00. R$ 40,00 ignora o custo fixo; R$ 20,00 ignora o custo variável; R$ 240,00 resulta de dividir os fixos por 1.000 unidades em vez de 10.000, erro de escala no rateio.",
+  "pt_hash": "f4c80db5862e9236"
+ },
+ {
+  "id": "818db91f-d63b-37d2-d0c8-b6641bc2bcb4",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "Uma fábrica tem CIF orçados de R$ 480.000,00 para 40.000 horas de mão de obra direta, e aplica-os por essa base. No período foram trabalhadas 38.000 horas e os CIF reais foram R$ 470.000,00. Qual o resultado da aplicação?",
+  "options": [
+   "R$ 14.000 subaplicado",
+   "R$ 10.000 subaplicado",
+   "R$ 24.000 subaplicado",
+   "R$ 14.000 superaplicado"
+  ],
+  "correct_index": 0,
+  "explanation": "A taxa é 12 por hora e o aplicado é 38.000 × 12 = 456.000; como o real (470.000) supera o aplicado, os CIF ficaram subaplicados em 14.000, ou seja, R$ 14.000 subaplicado. O mesmo valor como superaplicado (R$ 14.000 superaplicado) inverte o sinal; R$ 10.000 subaplicado compara o orçado com o real, e não o aplicado; R$ 24.000 subaplicado compara orçado com aplicado, ignorando o custo real.",
+  "pt_hash": "edff4178fe000ba5"
+ },
+ {
+  "id": "9c0b6e95-573f-d132-fe01-8d054fd34f34",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "Os custos fixos comuns da fábrica somam R$ 80.000,00 e continuam existindo mesmo que uma linha seja encerrada. A linha gera margem de contribuição de R$ 30.000,00 e custos fixos específicos evitáveis de R$ 22.000,00. Qual o efeito no resultado de encerrar a linha?",
+  "options": [
+   "R$ 30.000 de aumento",
+   "R$ 22.000 de aumento",
+   "R$ 72.000 de aumento",
+   "R$ 8.000 de redução"
+  ],
+  "correct_index": 3,
+  "explanation": "Só os valores evitáveis importam: encerrar a linha elimina a margem de contribuição (−30.000) e os custos fixos específicos (+22.000), com efeito líquido de redução de 8.000. Os fixos comuns de 80.000 continuam existindo e não entram na decisão. Ver só a margem daria 30.000; incluir os fixos comuns trataria custo inevitável como evitável; considerar apenas a economia dos fixos específicos daria 22.000, sem a perda da margem.",
+  "pt_hash": "b7771f098e383c33"
+ },
+ {
+  "id": "9c3ea6bb-36d1-523b-4fab-11cdaaf4aac3",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "As comissões pagas aos vendedores sobre as vendas efetuadas devem ser classificadas, na contabilidade de custos, como:",
+  "options": [
+   "despesa fixa, por ocorrer todos os meses",
+   "custo indireto de fabricação, por ser rateado",
+   "despesa variável, por ser gasto de venda",
+   "custo direto de produção, por variar com o volume"
+  ],
+  "correct_index": 2,
+  "explanation": "A comissão é gasto com a venda, e não com a produção: é despesa, e varia com a receita, portanto é variável. Tratá-la como custo direto de produção confunde comportamento com natureza do gasto; como custo indireto de fabricação, ela não é gasto fabril; despesa fixa erra o comportamento, já que o valor depende das vendas do mês.",
+  "pt_hash": "096d95ac2e421d20"
+ },
+ {
+  "id": "a280ec81-2eda-31fe-6170-5de2e16f1d52",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "Em determinado mês, o custo unitário de um produto compõe-se de R$ 50 de matéria-prima, R$ 30 de mão de obra direta e R$ 20 de custos indiretos de fabricação. O custo de transformação (conversão) por unidade é:",
+  "options": [
+   "R$ 80",
+   "R$ 50",
+   "R$ 70",
+   "R$ 100"
+  ],
+  "correct_index": 1,
+  "explanation": "Custo de transformação é o esforço da fábrica para converter o material em produto: mão de obra direta mais custos indiretos, 30 + 20 = R$ 50. R$ 80 é o custo primário (matéria-prima mais mão de obra direta); R$ 70 mistura matéria-prima com indiretos, combinação que não tem nome técnico; R$ 100 é o custo total de fabricação.",
+  "pt_hash": "1ed7343257969cf2"
+ },
+ {
+  "id": "aa573243-5339-5082-fce8-e880b88c67b2",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "Quanto ao comportamento em relação ao volume de produção dentro da faixa relevante, a matéria-prima consumida e o aluguel da fábrica são, respectivamente, custos:",
+  "options": [
+   "variável e variável",
+   "variável e fixo",
+   "fixo e variável",
+   "fixo e fixo"
+  ],
+  "correct_index": 1,
+  "explanation": "A matéria-prima consumida cresce com as unidades produzidas, logo é variável; o aluguel da fábrica é contratado por valor mensal que independe do volume, logo é fixo. Inverter a ordem troca os comportamentos; chamar ambos de variáveis ou ambos de fixos ignora que cada gasto reage de forma diferente ao volume.",
+  "pt_hash": "c1ff8c8f979e82cf"
+ },
+ {
+  "id": "ad2ddd68-fddb-8e43-b61d-1bbc4153660c",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "Os custos indiretos de R$ 90.000,00 são rateados por horas-máquina. O produto A usou 2.000 horas e o produto B, 1.000 horas. Quanto é atribuído ao produto A?",
+  "options": [
+   "R$ 45.000",
+   "R$ 30.000",
+   "R$ 90.000",
+   "R$ 60.000"
+  ],
+  "correct_index": 3,
+  "explanation": "A taxa é 90.000 ÷ 3.000 h = 30 por hora, e A recebe 2.000 × 30 = R$ 60.000. R$ 30.000 seria a parte de B; R$ 45.000 divide igualmente entre os dois produtos, ignorando o uso; R$ 90.000 atribui todo o custo a A, sem divisão.",
+  "pt_hash": "c5aba7f085ff0666"
+ },
+ {
+  "id": "b04d3e5e-ef36-aeaf-7ae8-db4bd24537f7",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "Sobre a diferença entre custo e despesa na contabilidade de custos, é correto afirmar que:",
+  "options": [
+   "o custo é gasto ligado à produção, integra o estoque e só vai ao resultado quando o produto é vendido",
+   "o custo vai ao resultado no mês em que ocorre, enquanto a despesa integra o valor do estoque",
+   "o custo e a despesa vão ao resultado no mês do pagamento, sem passar pelo estoque",
+   "o custo corresponde ao gasto em administração e vendas, e a despesa ao gasto em produção"
+  ],
+  "correct_index": 0,
+  "explanation": "Custo é o gasto na fabricação do bem: fica no estoque e se transforma em CPV na venda. Despesa é gasto para administrar e vender, que vai ao resultado do período. Trocar os tratamentos inverte as definições; atribuir administração e vendas ao custo troca os conceitos; e levar tudo ao resultado no pagamento desconsidera o regime de competência e o estoque.",
+  "pt_hash": "657b1554470cd1ff"
+ },
+ {
+  "id": "b9d036bf-0e83-b553-9bb0-a52413419bcc",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "Uma empresa apropria custos de produção de R$ 40.000,00 em materiais diretos, R$ 25.000,00 em mão de obra direta e R$ 35.000,00 em custos indiretos de fabricação. Qual o custo de conversão?",
+  "options": [
+   "R$ 100.000",
+   "R$ 75.000",
+   "R$ 65.000",
+   "R$ 60.000"
+  ],
+  "correct_index": 3,
+  "explanation": "Custo de conversão é o esforço para transformar o material: mão de obra direta + custos indiretos = R$ 60.000. R$ 65.000 é o custo primário (material + mão de obra direta); R$ 100.000 é o custo total de produção; R$ 75.000 soma material e indiretos, combinação sem nome técnico.",
+  "pt_hash": "7c301dd2cac72e49"
+ },
+ {
+  "id": "cabfed98-15b2-1e87-9c42-16a6c4ad46c4",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "Uma empresa contrata um novo fiscal de qualidade a cada 20 operadores adicionais na produção; entre uma contratação e outra, o gasto total com fiscais não muda. Esse comportamento caracteriza um custo:",
+  "options": [
+   "fixo em degraus (escalonado), constante dentro de cada faixa de atividade",
+   "variável proporcional, pois acompanha a contratação de operadores",
+   "semivariável, composto de parcela fixa e parcela proporcional",
+   "indireto variável, por depender do número de operadores"
+  ],
+  "correct_index": 0,
+  "explanation": "O gasto se mantém estável em cada faixa de atividade e salta quando o volume cruza o limite da faixa: é custo fixo escalonado. Não é variável proporcional porque não cresce unidade a unidade; não é semivariável porque não há parcela que cresça de forma contínua com o volume; e depender do número de operadores não o torna variável, pois o gasto continua em degraus.",
+  "pt_hash": "eeb81047f8240664"
+ },
+ {
+  "id": "d133f2ba-1856-85a2-03c6-b2189134cc93",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "Um incêndio fortuito destruiu parte da matéria-prima armazenada por uma indústria, fato fora do padrão normal de operação. O valor do material destruído deve ser tratado como:",
+  "options": [
+   "investimento, mantido no ativo até a próxima venda",
+   "perda do período, lançada diretamente no resultado",
+   "despesa de vendas, pois reduz o estoque disponível",
+   "custo de produção, incorporado aos produtos em elaboração"
+  ],
+  "correct_index": 1,
+  "explanation": "Perda é o gasto anormal e involuntário, sem relação com a atividade normal de produção; vai ao resultado do período e não encarece os produtos. Incorporá-la ao custo de produção faria o cliente pagar por um sinistro, e mantê-la no ativo seria sustentar um estoque que já não existe. Despesa de vendas é gasto para vender, o que não ocorreu aqui.",
+  "pt_hash": "b3cbbcd7e5a37ff3"
+ },
+ {
+  "id": "d3ea0116-cd84-11b6-ea9a-974571ee1d50",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "Gastos do mês de uma indústria: aluguel da fábrica R$ 10.000; salários da administração R$ 8.000; matéria-prima consumida R$ 30.000; comissões de vendas R$ 5.000; energia da produção R$ 4.000; juros bancários R$ 2.000. O total que compõe os custos de produção do mês é:",
+  "options": [
+   "R$ 44.000",
+   "R$ 59.000",
+   "R$ 52.000",
+   "R$ 49.000"
+  ],
+  "correct_index": 0,
+  "explanation": "Custos de produção são aluguel da fábrica, matéria-prima consumida e energia da produção: 10.000 + 30.000 + 4.000 = R$ 44.000. Salários da administração, comissões e juros são despesas (administrativas, de vendas e financeiras). R$ 52.000 inclui a administração; R$ 49.000 inclui as comissões; R$ 59.000 soma todos os gastos sem distinguir custo de despesa.",
+  "pt_hash": "e11c6884808a8e6e"
+ },
+ {
+  "id": "e1211172-4add-642f-15f7-85b008777bc0",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "Uma empresa já pagou R$ 300.000,00 por uma máquina antiga, não revendável, e avalia substituí-la por outra. Na análise da decisão, o valor pago pela máquina antiga deve ser tratado como:",
+  "options": [
+   "custo relevante, pois é o maior valor envolvido",
+   "custo de oportunidade, que deve entrar na comparação",
+   "custo evitável, porque a substituição o elimina",
+   "custo afundado, irrelevante na decisão"
+  ],
+  "correct_index": 3,
+  "explanation": "Gasto passado e irreversível é custo afundado: não muda com nenhuma alternativa e não deve influenciar a escolha. Não é custo de oportunidade, que mede o benefício da melhor alternativa abandonada; o tamanho do valor não o torna relevante; e a substituição não elimina o desembolso já feito, portanto ele não é evitável.",
+  "pt_hash": "cdc3766c9f11948f"
+ },
+ {
+  "id": "f56f4683-e244-57e0-d88c-3d4ea5b360cb",
+  "root": "Classificação e terminologia de custos",
+  "prompt": "Em uma fábrica de móveis, o supervisor de produção coordena três linhas de montagem diferentes e recebe salário mensal fixo. Para fins de apropriação aos produtos, esse salário é classificado como custo:",
+  "options": [
+   "direto e variável",
+   "indireto e variável",
+   "direto e fixo",
+   "indireto e fixo"
+  ],
+  "correct_index": 3,
+  "explanation": "O salário do supervisor beneficia várias linhas ao mesmo tempo e não pode ser identificado a um produto sem rateio, logo é indireto; como o valor mensal não muda com o volume produzido, é fixo. Classificá-lo como direto ignora que atende vários produtos; tratá-lo como variável confunde salário fixo com gasto que cresce proporcionalmente à produção.",
+  "pt_hash": "23d11226379d4ce3"
+ },
+ {
+  "id": "4f30d368-a7da-8c0e-57f1-fd93f55e8c22",
+  "root": "Coesão e coerência",
+  "prompt": "Leia: 'A escola deve ensinar educação financeira. Ela ajuda os jovens a evitar dívidas. Ela também prepara para o futuro. Ela é necessária.' Qual reescrita elimina a repetição do pronome 'Ela' e a ambiguidade de seu referente, mantendo as quatro ideias originais sem acrescentar relação lógica nova?",
+  "options": [
+   "A escola deve ensinar educação financeira. Ela ajuda os jovens a evitar dívidas, prepara-os para o futuro e ela é necessária hoje.",
+   "A escola deve ensinar educação financeira; entretanto, ela ajuda os jovens a evitar dívidas e, portanto, não os prepara para o futuro.",
+   "A escola deve ensinar educação financeira, e esse conteúdo ajuda os jovens a evitar dívidas, prepara-os para o futuro e é necessário.",
+   "A escola deve ensinar educação financeira. Educação financeira ajuda jovens a evitar dívidas. Educação financeira prepara jovens e é necessária."
+  ],
+  "correct_index": 2,
+  "explanation": "A versão correta retoma o termo anterior por expressão nominal ('esse conteúdo'), usa o pronome 'os', une as ideias com 'e' e preserva as quatro informações sem criar relação nova. A opção que repete 'Educação financeira' troca o pronome por repetição do mesmo substantivo, o que gera monotonia lexical e perde a informação sobre o futuro; a que mantém 'ela' preserva a ambiguidade do referente (escola ou educação financeira) e acrescenta 'hoje'; a que usa 'entretanto' e 'portanto' introduz conectivos de oposição e conclusão que contradizem o sentido original.",
+  "pt_hash": "72692818ed61eb6c"
+ },
+ {
+  "id": "503dbe80-1077-f04e-636f-dc97e5e1e080",
+  "root": "Coesão e coerência",
+  "prompt": "Qual dos trechos apresenta problema de coerência (e não apenas de coesão)?",
+  "options": [
+   "'Houve redução do desemprego; contudo, os salários médios ficaram praticamente estagnados no período.'",
+   "'O país reduziu o desemprego, e mais famílias passaram a ter fonte de renda estável no mesmo período.'",
+   "'O país reduziu o desemprego; por isso, mais famílias perderam sua fonte de renda no mesmo período.'",
+   "'Embora o país tenha reduzido o desemprego, a informalidade ainda atinge muitos trabalhadores brasileiros.'"
+  ],
+  "correct_index": 2,
+  "explanation": "Coerência diz respeito ao sentido: reduzir o desemprego e, 'por isso', mais famílias perderem renda é uma relação causal contraditória, ainda que o conectivo esteja gramaticalmente bem usado. As outras opções mantêm relações lógicas possíveis: adição coerente, concessão e oposição entre desemprego e salários ou informalidade.",
+  "pt_hash": "f9cbdc5e8a58a9d5"
+ },
+ {
+  "id": "51197f3c-d383-79e7-e9ac-5bdb85c9517e",
+  "root": "Coesão e coerência",
+  "prompt": "No trecho 'O uso excessivo de telas prejudica o sono; ____, muitos adolescentes dormem pouco.', qual conectivo estabelece corretamente a relação de consequência entre as orações?",
+  "options": [
+   "No entanto",
+   "Embora",
+   "Por conseguinte",
+   "Porquanto"
+  ],
+  "correct_index": 2,
+  "explanation": "A segunda oração (dormir pouco) é efeito do uso excessivo de telas, portanto o conectivo conclusivo 'por conseguinte' é adequado. 'No entanto' é adversativo e contraria uma expectativa; 'embora' é concessivo e introduz oração subordinada, não conclusão; 'porquanto' é causal e inverteria a relação, tornando causa o que é consequência.",
+  "pt_hash": "1183819d4dc5a649"
+ },
+ {
+  "id": "9306f129-0d71-6777-81e9-1b69295c61a1",
+  "root": "Coesão e coerência",
+  "prompt": "Na frase 'Os alunos que estudaram de forma contínua obtiveram melhor desempenho, uma vez que a constância favorece a memorização', o trecho iniciado por 'uma vez que' expressa qual relação, e qual substituição preserva o sentido?",
+  "options": [
+   "Consequência; pode ser substituído por 'de modo que' sem alterar a relação de sentido.",
+   "Causa ou explicação; pode ser substituído por 'embora' sem alterar o sentido.",
+   "Concessão ou oposição; pode ser substituído por 'visto que' sem alterar o sentido.",
+   "Causa ou explicação; pode ser substituído por 'visto que' sem alterar o sentido."
+  ],
+  "correct_index": 3,
+  "explanation": "'Uma vez que' é locução conjuntiva causal/explicativa, equivalente a 'visto que', 'já que', 'porque'. Identificar só a relação não basta: 'embora' é concessivo e inverteria a lógica; 'visto que' não é substituto de uma concessão; 'de modo que' expressa consequência, não causa. O trecho justifica o melhor desempenho pela constância dos estudos.",
+  "pt_hash": "9f2b65767c5f48d0"
+ },
+ {
+  "id": "432e02cb-3392-ba7f-db33-7dba996f0654",
+  "root": "Competência da Justiça Militar e conflitos com a Justiça comum; crimes dolosos contra a vida",
+  "prompt": "Um sargento da ativa é acusado de crime militar, mas não é possível determinar o lugar da infração. Segundo o CPPM, para o militar da ativa, o lugar da infração será",
+  "options": [
+   "o de sua residência ou domicílio civil, aplicando-se o critério da prevenção entre Auditorias",
+   "o do local onde for encontrado, aplicando-se a prevenção entre quaisquer Auditorias",
+   "o da sede do Superior Tribunal Militar em Brasília, por não haver lugar certo da infração",
+   "o da unidade, navio, força ou órgão em que estiver servindo, sem prevenção entre Auditorias"
+  ],
+  "correct_index": 3,
+  "explanation": "O art. 96 do CPPM estabelece que, para o militar da ativa, quando não puder ser determinado o lugar da infração, considera-se o lugar da unidade, navio, força ou órgão em que serve, sem aplicar o critério da prevenção, salvo entre Auditorias da mesma sede e atendida a especialização. A residência civil é critério geral subsidiário (art. 93), afastado para o militar em atividade.",
+  "pt_hash": "a84479f1b8d03b97"
+ },
+ {
+  "id": "53a6115c-ac7d-da13-65b5-e7879a7232f4",
+  "root": "Competência da Justiça Militar e conflitos com a Justiça comum; crimes dolosos contra a vida",
+  "prompt": "Um militar das Forças Armadas, em missão no exterior, comete crime militar fora do território nacional. Segundo o CPPM, esses crimes são, de regra, processados",
+  "options": [
+   "no Superior Tribunal Militar, em instância originária, por se tratar de missão no exterior",
+   "na Auditoria da última unidade em que o militar serviu em território nacional",
+   "na Auditoria da Circunscrição em que o militar nasceu ou foi alistado",
+   "em Auditoria da Capital da União, observada a regra do artigo seguinte"
+  ],
+  "correct_index": 3,
+  "explanation": "O art. 91 do CPPM determina que os crimes militares cometidos fora do território nacional sejam, de regra, processados em Auditoria da Capital da União, observadas as regras do artigo seguinte para crimes cometidos em parte no território nacional. Local de nascimento e última unidade não são critérios, e o STM não tem competência originária para esse processamento.",
+  "pt_hash": "cceb314cb37878a8"
+ },
+ {
+  "id": "8df4c155-42d0-3213-778e-8d3348fa6023",
+  "root": "Competência da Justiça Militar e conflitos com a Justiça comum; crimes dolosos contra a vida",
+  "prompt": "Em um crime militar tentado, a execução teve início em Brasília e o último ato de execução foi praticado em Goiânia, onde o resultado não se consumou. Pelo critério do CPPM para competência do foro militar, no caso de tentativa, a competência é determinada",
+  "options": [
+   "pela residência ou domicílio do acusado, em qualquer hipótese",
+   "pelo lugar em que for praticado o último ato de execução",
+   "pelo lugar em que deveria produzir-se o resultado",
+   "pelo lugar em que foi praticado o primeiro ato de execução"
+  ],
+  "correct_index": 1,
+  "explanation": "O art. 88 do CPPM determina que a competência é, de regra, fixada pelo lugar da infração e, no caso de tentativa, pelo lugar em que for praticado o último ato de execução. O primeiro ato de execução e o lugar do resultado pretendido não são os critérios, e a residência do acusado é critério subsidiário, aplicável quando se desconhece o lugar da infração (art. 93).",
+  "pt_hash": "64708cf158a3d290"
+ },
+ {
+  "id": "a53df5b0-b9c0-174a-1636-57df06de3af5",
+  "root": "Competência e jurisdição",
+  "prompt": "Em um crime que não chegou a se consumar, o agente iniciou a execução na cidade X e praticou o último ato de execução na cidade Y, onde o resultado foi impedido por circunstâncias alheias à sua vontade. Segundo o art. 70 do Código de Processo Penal, a competência territorial será determinada:",
+  "options": [
+   "pelo lugar em que se encontra a vítima ao tempo do processo, em razão do princípio da proteção da vítima na fixação do foro.",
+   "pelo domicílio ou residência do réu, por não ter havido consumação, que é o critério de fixação que se aplica à tentativa.",
+   "pelo lugar em que foi iniciada a execução, ou seja, a cidade X, por ser o local em que surgiu o perigo ao bem jurídico.",
+   "pelo lugar em que for praticado o último ato de execução, ou seja, a cidade Y."
+  ],
+  "correct_index": 3,
+  "explanation": "O art. 70, caput, do CPP fixa, de regra, a competência pelo lugar em que se consumar a infração e, no caso de tentativa, pelo lugar em que for praticado o último ato de execução. Como o crime foi tentado, a competência é da cidade Y. O local do início da execução e o domicílio do réu (critério subsidiário, quando ignorado o lugar da infração) não são os parâmetros para a tentativa, e a residência atual da vítima não é critério de competência.",
+  "pt_hash": "77d865a3d0d01158"
+ },
+ {
+  "id": "07c3b319-f105-cc39-cd71-021725869b6b",
+  "root": "Competência legislativa em matéria financeira e normas gerais (CF art. 24, I e 163)",
+  "prompt": "Um Município de pequeno porte deseja detalhar, para a sua realidade, normas gerais federais sobre elaboração do orçamento. Qual é o fundamento constitucional da competência do Município para suplementar a legislação federal e a estadual?",
+  "options": [
+   "O art. 24, I, que inclui os Municípios entre os entes com competência concorrente em matéria de direito financeiro.",
+   "O art. 163, que autoriza o Município a editar lei complementar própria sobre finanças públicas locais.",
+   "O art. 24, § 3º, que confere aos Municípios competência legislativa plena na ausência de lei federal de normas gerais.",
+   "O art. 30, II, que lhes atribui competência para suplementar a legislação federal e a estadual, no que couber."
+  ],
+  "correct_index": 3,
+  "explanation": "A competência municipal para suplementar a legislação federal e estadual decorre do art. 30, II, da CF. O art. 24 enumera apenas União, Estados e Distrito Federal como titulares da competência concorrente, de modo que não inclui os Municípios nem lhes confere competência plena. O art. 163 trata de matérias reservadas a lei complementar da União, e não de lei complementar municipal sobre finanças locais.",
+  "pt_hash": "7de1262230a34b7f"
+ },
+ {
+  "id": "9d88f4bd-f4a2-1886-e580-ef7772a698b4",
+  "root": "Competência legislativa em matéria financeira e normas gerais (CF art. 24, I e 163)",
+  "prompt": "Na ausência de lei federal sobre normas gerais de determinada matéria de direito financeiro, o Estado Alfa editou lei sobre o tema. Tempos depois, sobreveio lei federal de normas gerais contrária a dois dispositivos da lei estadual. Qual é o efeito da lei federal sobre a lei estadual?",
+  "options": [
+   "Suspende a eficácia da lei estadual, apenas no que for contrário às normas gerais federais.",
+   "Revoga integral e imediatamente a lei estadual, que perde a validade em todos os seus dispositivos.",
+   "Mantém a lei estadual íntegra, em razão da competência legislativa plena exercida pelo Estado.",
+   "Torna a lei estadual inconstitucional desde a origem, por usurpação de competência da União."
+  ],
+  "correct_index": 0,
+  "explanation": "Pelo art. 24, § 3º, a inexistência de lei federal de normas gerais autoriza os Estados a exercer competência plena, de modo que a lei estadual era válida quando editada. O § 4º prevê que a superveniência de lei federal de normas gerais suspende a eficácia da lei estadual no que lhe for contrário. A suspensão é parcial e não implica revogação integral, nem inconstitucionalidade originária, nem prevalência da lei estadual.",
+  "pt_hash": "355b853636f21e10"
+ },
+ {
+  "id": "b9098cd9-8f84-cd80-74e0-b019a7241fc7",
+  "root": "Competência legislativa em matéria financeira e normas gerais (CF art. 24, I e 163)",
+  "prompt": "Uma lei municipal fixou, para o Município, limite de dívida consolidada inferior ao previsto para os demais Municípios nas normas federais. Segundo a Lei de Responsabilidade Fiscal, essa lei é:",
+  "options": [
+   "válida se o limite for superior ao federal, pois os parâmetros nacionais funcionam como piso para os Municípios.",
+   "válida se o Senado Federal aprovar, por resolução, a redução solicitada pelo Município interessado.",
+   "inválida, pois os limites são fixados pelo Senado Federal e valem de modo uniforme, sem margem para redução pelo ente.",
+   "válida, pois a LRF permite que lei estadual ou municipal fixe limites inferiores para dívida, crédito e garantias."
+  ],
+  "correct_index": 3,
+  "explanation": "O art. 60 da LRF autoriza expressamente leis estaduais ou municipais a fixar limites inferiores aos da lei complementar para as dívidas consolidada e mobiliária, operações de crédito e concessão de garantias. Os limites do Senado e da LRF são máximos, não pisos, e a regra mais restritiva do ente não depende de aprovação do Senado. A tese da uniformidade absoluta ignora a possibilidade de o ente adotar parâmetros mais rigorosos.",
+  "pt_hash": "690033d70eac4451"
+ },
+ {
+  "id": "bec7e278-3d2b-af7f-c9f8-60ccdcf85dfe",
+  "root": "Competência legislativa em matéria financeira e normas gerais (CF art. 24, I e 163)",
+  "prompt": "Entre as matérias que o art. 165, § 9º, da Constituição Federal reserva à lei complementar, encontra-se:",
+  "options": [
+   "a autorização para abertura de créditos suplementares e especiais, a ser concedida em cada exercício.",
+   "a iniciativa dos projetos de lei orçamentária, atribuída ao chefe do Poder Executivo de cada ente.",
+   "o estabelecimento de normas de gestão financeira e patrimonial e de condições para o funcionamento de fundos.",
+   "as alterações na legislação tributária a vigorar no exercício, com a política das agências oficiais de fomento."
+  ],
+  "correct_index": 2,
+  "explanation": "O art. 165, § 9º, atribui à lei complementar dispor sobre exercício financeiro, vigência, prazos, elaboração e organização do PPA, da LDO e da LOA, além de normas de gestão financeira e patrimonial e condições para instituição e funcionamento de fundos. As alterações na legislação tributária e a política das agências de fomento são conteúdo da LDO (art. 165, § 2º). Créditos adicionais são autorizados por lei ordinária, e a iniciativa dos projetos decorre do art. 165, caput.",
+  "pt_hash": "bfe404ac9f033149"
+ },
+ {
+  "id": "cf6a8ae4-bdb0-46be-37c3-335cd4f6f43d",
+  "root": "Competência legislativa em matéria financeira e normas gerais (CF art. 24, I e 163)",
+  "prompt": "Um Estado pretende legislar sobre normas de direito financeiro e sobre orçamento. Segundo o art. 24 da Constituição Federal, a competência legislativa sobre essas matérias é:",
+  "options": [
+   "privativa da União, podendo os Estados legislar se houver delegação prevista em lei complementar.",
+   "própria dos Estados e do Distrito Federal, cabendo à União legislar sobre o orçamento federal.",
+   "comum aos entes federativos, sem distinção entre normas gerais e normas específicas de cada esfera.",
+   "concorrente entre União, Estados e Distrito Federal, limitando-se a União a estabelecer normas gerais."
+  ],
+  "correct_index": 3,
+  "explanation": "O art. 24, I e II, inclui o direito financeiro e o orçamento na competência legislativa concorrente da União, dos Estados e do Distrito Federal, e o § 1º limita a atuação da União às normas gerais. Não se trata de competência privativa da União nem exclusiva dos Estados. A competência comum diz respeito à atuação administrativa (art. 23), não à produção legislativa, e o regime concorrente distingue normas gerais e específicas.",
+  "pt_hash": "dc6f2bd31291ab88"
+ },
+ {
+  "id": "7eebc77a-1a10-c348-29ac-b746382bbc32",
+  "root": "Competência tributária e repartição",
+  "prompt": "Um município deixa de instituir, por lei, o imposto sobre a propriedade predial e territorial urbana (IPTU). Diante da omissão, o estado em que o município se localiza edita lei estadual instituindo e cobrando o IPTU nesse município, sob o argumento de que o titular da competência não a exerceu. Segundo o CTN, a pretensão do estado:",
+  "options": [
+   "é válida, pois a omissão do titular da competência autoriza o estado a exercê-la em caráter supletivo, enquanto perdurar a inércia do município.",
+   "é válida se houver convênio com o município, porque a competência tributária é delegável a outro ente mediante ato bilateral de natureza administrativa.",
+   "é inválida, pois o não exercício da competência tributária pelo município não a transfere ao estado, que não detém competência constitucional para instituir esse imposto.",
+   "é inválida apenas porque faltaria lei complementar federal autorizadora, que permitiria ao estado exercer a competência do município em caso de omissão."
+  ],
+  "correct_index": 2,
+  "explanation": "O art. 8º do CTN estabelece que o não exercício da competência tributária não a defere a pessoa jurídica de direito público diversa daquela a que a Constituição a tenha atribuído. A competência para o IPTU é do município; a inércia dele não abre espaço para que o estado a exerça, nem supletivamente. A ideia de delegação por convênio esbarra no art. 7º do CTN, segundo o qual a competência tributária é indelegável, só sendo possível atribuir funções de arrecadar ou fiscalizar. E não existe lei complementar que autorize a transferência de competência por omissão, de modo que a falta dela não é o motivo da invalidade: o motivo é a ausência de competência constitucional do estado.",
+  "pt_hash": "07c649b3c38fad2c"
+ },
+ {
+  "id": "f723625f-2fec-f9d5-0160-df57b4e55d6e",
+  "root": "Competência tributária e repartição",
+  "prompt": "Um município edita lei atribuindo a uma instituição financeira privada, mediante contrato, a função de arrecadar o IPTU, que continua a ser instituído e regulado pelo próprio município. Quanto à natureza dessa atribuição, o CTN estabelece que:",
+  "options": [
+   "há delegação da competência tributária, pois quem arrecada o tributo passa a ser titular do poder de instituí-lo, de majorá-lo e de definir os elementos de sua incidência.",
+   "há delegação parcial da competência, restrita ao poder de legislar sobre o imposto, que o município pode revogar a qualquer tempo por ato unilateral e sem indenização.",
+   "há delegação válida apenas se a instituição financeira for pessoa jurídica de direito público, pois pessoas de direito privado não podem receber qualquer função arrecadatória.",
+   "não há delegação de competência tributária, pois o cometimento, a pessoa de direito privado, do encargo de arrecadar tributos não transfere a titularidade para instituir o imposto."
+  ],
+  "correct_index": 3,
+  "explanation": "O art. 7º do CTN afirma que a competência tributária é indelegável, ressalvada a atribuição das funções de arrecadar ou fiscalizar tributos, e o § 3º esclarece que não constitui delegação de competência o cometimento, a pessoas de direito privado, do encargo ou da função de arrecadar tributos. Assim, o banco apenas executa a arrecadação, enquanto o município segue como titular da competência de instituir o IPTU. Quem arrecada não adquire poder de instituir ou majorar tributo. Também não é verdade que só entidade de direito público possa arrecadar, pois o § 3º admite pessoa de direito privado. Por fim, não existe delegação parcial do poder de legislar: mesmo a atribuição de funções de arrecadar ou fiscalizar entre pessoas jurídicas de direito público, que pode ser revogada a qualquer tempo por ato unilateral (§ 2º), não transfere a competência de instituir ou regular o tributo.",
+  "pt_hash": "20463ba4a0198e97"
+ },
+ {
+  "id": "02f02e65-7f56-5c6c-984d-ade3db0daee8",
+  "root": "Complexidade de algoritmos",
+  "prompt": "No pior caso, quantas comparações a busca binária faz em uma lista ordenada de 1.024 elementos? (Considere ⌊log₂ n⌋ + 1.)",
+  "options": [
+   "11",
+   "1.024",
+   "512",
+   "10"
+  ],
+  "correct_index": 0,
+  "explanation": "Resolução: ⌊log₂ 1.024⌋ + 1 = 10 + 1 = 11. O valor correto é 11. Os demais valores vêm de erros comuns de raciocínio: 1.024 resulta de quem supôs busca linear; 512 resulta de quem supôs que a busca verifica metade dos itens; 10 resulta de quem esqueceu de somar 1. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "601dc22d23679634"
+ },
+ {
+  "id": "1408729f-2a0b-5237-f01e-251360897e42",
+  "root": "Complexidade de algoritmos",
+  "prompt": "Entre os algoritmos de ordenação por comparação a seguir, aquele que tem complexidade de tempo O(n log n) mesmo no pior caso é o:",
+  "options": [
+   "merge sort, que divide o vetor ao meio de forma balanceada e intercala as metades ordenadas",
+   "bubble sort, que atinge O(n log n) em todos os casos por trocar pares adjacentes até a ordenação",
+   "insertion sort, que mantém O(n log n) no pior caso por inserir cada elemento por busca binária no prefixo ordenado",
+   "quicksort, que mantém O(n log n) no pior caso porque sempre divide o vetor exatamente ao meio"
+  ],
+  "correct_index": 0,
+  "explanation": "O merge sort divide sempre em duas metades (log n níveis) e a intercalação custa O(n) por nível, resultando em O(n log n) em todos os casos, ao custo de memória auxiliar. O quicksort tem caso médio O(n log n), mas, com pivôs ruins (por exemplo, em vetor já ordenado e pivô nas pontas), degenera para O(n²); a divisão ao meio não é garantida. O insertion sort tem pior caso O(n²) pois os deslocamentos dos elementos continuam custando O(n) por inserção, mesmo com busca binária. O bubble sort tem pior caso O(n²).",
+  "pt_hash": "5f9ff07f9558cb6c"
+ },
+ {
+  "id": "1f3c1f78-72ed-82ee-2e2c-1ae3a6da7e81",
+  "root": "Complexidade de algoritmos",
+  "prompt": "No pior caso, quantas comparações a busca binária faz em uma lista ordenada de 256 elementos? (Considere ⌊log₂ n⌋ + 1.)",
+  "options": [
+   "128",
+   "9",
+   "8",
+   "256"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: ⌊log₂ 256⌋ + 1 = 8 + 1 = 9. O valor correto é 9. Os demais valores vêm de erros comuns de raciocínio: 256 resulta de quem supôs busca linear; 128 resulta de quem supôs que a busca verifica metade dos itens; 8 resulta de quem esqueceu de somar 1. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "fd668970e464edcc"
+ },
+ {
+  "id": "40526c4a-9cc0-870e-faab-c9d6e310f955",
+  "root": "Complexidade de algoritmos",
+  "prompt": "No trecho PARA i DE 1 ATÉ n FAÇA PARA j DE i ATÉ n FAÇA corpo (custo constante), quantas vezes o corpo é executado quando n = 100?",
+  "options": [
+   "5050",
+   "200",
+   "10000",
+   "4950"
+  ],
+  "correct_index": 0,
+  "explanation": "Para cada i, o laço interno roda n − i + 1 vezes; somando de i = 1 a n obtém-se n + (n-1) + ... + 1 = n(n+1)/2 = 5050 para n = 100, o que indica complexidade quadrática O(n²). O valor 10000 corresponderia a j variando de 1 a n em todas as voltas, ou seja, n x n. O valor 4950 seria o resultado de j começar em i + 1, e não em i. O valor 200 sugere erroneamente uma soma de laços independentes (n + n), e não aninhados.",
+  "pt_hash": "09c7ed826702f4d2"
+ },
+ {
+  "id": "418c132c-0ec4-34a7-f5f3-5a174ea683b7",
+  "root": "Complexidade de algoritmos",
+  "prompt": "Um algoritmo compara cada item de uma lista de 100 itens com todos os itens da lista (laços aninhados completos). Quantas comparações são feitas?",
+  "options": [
+   "4.950",
+   "200",
+   "10.000",
+   "100"
+  ],
+  "correct_index": 2,
+  "explanation": "Resolução: Dois laços completos: 100·100 = 10000. O valor correto é 10.000. Os demais valores vêm de erros comuns de raciocínio: 100 resulta de quem supôs um único laço; 4.950 resulta de quem contou cada par apenas uma vez; 200 resulta de quem somou os dois laços em vez de multiplicar. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "39b40f90edc49dbc"
+ },
+ {
+  "id": "a9eef4c5-7579-969e-31e1-67afcc5df727",
+  "root": "Complexidade de algoritmos",
+  "prompt": "Um algoritmo percorre uma lista de 100 itens uma única vez, executando uma operação por item. Quantas operações são feitas no total?",
+  "options": [
+   "50",
+   "100",
+   "101",
+   "10.000"
+  ],
+  "correct_index": 1,
+  "explanation": "Resolução: Complexidade O(n): 100 operações. O valor correto é 100. Os demais valores vêm de erros comuns de raciocínio: 10.000 resulta de quem supôs complexidade quadrática; 50 resulta de quem considerou apenas metade dos itens; 101 resulta de quem contou uma operação extra. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios.",
+  "pt_hash": "5ecab307c7bb6fae"
+ },
+ {
+  "id": "05e549a0-b467-7bbd-5da5-4d5fe8708aa1",
+  "root": "Comportamento do consumidor e processo de decisão de compra",
+  "prompt": "Um adolescente passa a usar determinada marca de tênis depois que seus colegas de time e um atleta que ele admira aparecem calçando o modelo. O principal fator que influencia a decisão, entre os que moldam o comportamento do consumidor, é",
+  "options": [
+   "pessoal, por meio da ocupação e da situação econômica do consumidor",
+   "social, por meio de grupos de referência e pessoas que servem de modelo",
+   "psicológico, por meio da percepção, da motivação e da aprendizagem individual",
+   "cultural, por meio dos valores e costumes gerais da sociedade em que vive"
+  ],
+  "correct_index": 1,
+  "explanation": "Grupos de referência, como colegas de time e ídolos, integram os fatores sociais. Os fatores culturais abarcam valores e subculturas amplos, sem foco em grupos específicos. Os pessoais envolvem idade, ocupação, renda e estilo de vida. Os psicológicos tratam de processos internos, como motivação e percepção. Aqui, o gatilho é a influência de pessoas concretas ligadas ao adolescente.",
+  "pt_hash": "81088bf6106bcba5"
+ },
+ {
+  "id": "28f677fb-9650-9337-cf97-f1144e5c1628",
+  "root": "Comportamento do consumidor e processo de decisão de compra",
+  "prompt": "Uma seguradora anuncia planos de seguro de vida com o apelo de que a família ficará protegida se algo acontecer ao provedor. Segundo a hierarquia de necessidades de Maslow, o anúncio dirige-se principalmente à necessidade de",
+  "options": [
+   "autorrealização, que envolve desenvolver o potencial pessoal e criativo",
+   "estima, que envolve reconhecimento, status e respeito de outras pessoas",
+   "fisiológicas, que envolvem alimentação, sono e demais funções corporais básicas",
+   "segurança, que envolve proteção contra riscos e estabilidade futura"
+  ],
+  "correct_index": 3,
+  "explanation": "O apelo da proteção da família diante de riscos e da busca de estabilidade corresponde à necessidade de segurança. Autorrealização trata de crescimento pessoal e estima de status e reconhecimento; nenhuma é o foco do anúncio. As necessidades fisiológicas estão na base e envolvem funções do corpo, não proteção patrimonial ou familiar.",
+  "pt_hash": "15581378bd8e2874"
+ },
+ {
+  "id": "803d1812-30f8-08ce-a40d-34f123e1c556",
+  "root": "Comportamento do consumidor e processo de decisão de compra",
+  "prompt": "Um consumidor, convicto de que a marca X de eletrônicos tem baixa qualidade, não retém as informações de um anúncio de grande destaque da marca, mas lembra de forma detalhada de uma crítica a ela. Esse processo ilustra",
+  "options": [
+   "o papel de iniciador na compra, em que alguém sugere primeiro a ideia de adquirir o produto",
+   "a percepção seletiva, na qual crenças prévias filtram o que se atenta, retém e interpreta",
+   "a aprendizagem por reforço, em que a experiência positiva repetida aumenta a probabilidade de compra",
+   "a dissonância pós-compra, em que o consumidor se arrepende de escolha já feita"
+  ],
+  "correct_index": 1,
+  "explanation": "Percepção seletiva envolve atenção, distorção e retenção seletivas: o indivíduo filtra mensagens de acordo com crenças e atitudes anteriores. Por isso descarta o anúncio e retém a crítica que confirma o que pensa. A aprendizagem por reforço depende de experiência positiva repetida, que não existe aqui. O papel de iniciador pertence à análise de decisão em grupo. E dissonância pós-compra exige uma compra já realizada.",
+  "pt_hash": "e0cc706468b40437"
+ },
+ {
+  "id": "83d238c5-a030-a9fb-6b86-e4aba917a528",
+  "root": "Comportamento do consumidor e processo de decisão de compra",
+  "prompt": "Para um consumidor que compra fósforos, há pouca diferença entre marcas e baixíssimo envolvimento; ele pega o que estiver à vista na prateleira, sem pesquisar nem comparar. Esse padrão corresponde ao comportamento de compra",
+  "options": [
+   "complexo, típico de produtos caros, arriscados e com diferenças significativas entre marcas",
+   "habitual, típico de baixo envolvimento e poucas diferenças percebidas entre as marcas",
+   "com dissonância reduzida, típico de compras caras em que as marcas parecem semelhantes",
+   "de busca de variedade, em que a troca de marca se dá pelo desejo de experimentar algo novo"
+  ],
+  "correct_index": 1,
+  "explanation": "Baixo envolvimento e pouca diferença entre marcas levam à compra habitual, guiada por familiaridade ou disponibilidade. A compra complexa exige alto envolvimento e diferenças marcantes. A compra com dissonância reduzida também tem alto envolvimento, mas marcas parecidas. Na busca de variedade, a diferença entre marcas existe e o consumidor troca por curiosidade, o que não é o caso dos fósforos pegos no balcão.",
+  "pt_hash": "6c78a481ef608b4a"
+ },
+ {
+  "id": "914f6cc5-cc26-3bdb-9399-5f59caf37185",
+  "root": "Comportamento do consumidor e processo de decisão de compra",
+  "prompt": "Após comprar um carro de alto valor, o consumidor passa semanas lendo avaliações positivas do modelo e evita matérias que apontam defeitos. Segundo a teoria do comportamento pós-compra, essa conduta revela",
+  "options": [
+   "lealdade à marca, e a empresa dispensa qualquer ação pós-venda com esse cliente",
+   "compra por impulso, e a empresa deve reduzir o intervalo entre propaganda e compra",
+   "dissonância cognitiva, e a empresa pode reforçar a decisão com garantia e comunicação",
+   "busca de variedade, e a empresa deve lançar novidades para manter o interesse dele"
+  ],
+  "correct_index": 2,
+  "explanation": "Após compras caras, de alto envolvimento e com alternativas atraentes, é comum o desconforto de ter escolhido errado, a dissonância cognitiva; o consumidor busca informações que confirmem a escolha. A empresa ajuda com garantias, suporte e comunicação que reforcem a decisão. Busca de variedade envolve trocar de marca por tédio. Lealdade não explica o esforço de se tranquilizar, e compra por impulso não envolve semanas de pesquisa posterior.",
+  "pt_hash": "e62c9730d0310de5"
+ },
+ {
+  "id": "e0e988e5-3408-af1f-c677-8292e3e53f49",
+  "root": "Comportamento do consumidor e processo de decisão de compra",
+  "prompt": "Uma consumidora quer trocar de notebook. Na loja virtual, abre três modelos em abas, compara memória, peso, bateria e preço, e monta uma planilha para pontuar cada atributo. Em que etapa do processo de decisão de compra ela está?",
+  "options": [
+   "Reconhecimento da necessidade, em que percebe a diferença entre situação atual e desejada",
+   "Avaliação das alternativas, em que compara marcas e atributos segundo seus critérios",
+   "Busca de informações, em que ainda coleta dados para conhecer quais opções existem",
+   "Comportamento pós-compra, em que mede a satisfação com o produto já adquirido"
+  ],
+  "correct_index": 1,
+  "explanation": "Comparar atributos e pontuar opções já identificadas é a avaliação de alternativas. O reconhecimento da necessidade ocorreu antes, quando decidiu trocar o equipamento. A busca seria a coleta das opções, que a consumidora já tem em mãos. O pós-compra ocorre depois da aquisição, e nada indica que ela tenha comprado.",
+  "pt_hash": "11d5693dd343db47"
+ },
+ {
+  "id": "fce3647a-fdfc-1bdc-1e1a-c49f2c2d019e",
+  "root": "Comportamento do consumidor e processo de decisão de compra",
+  "prompt": "Uma fabricante de pneus vende a montadoras. O diretor comercial nota que, quando a demanda por carros novos cai 10%, as encomendas de pneus caem proporcionalmente mais e as compras passam por um comitê com engenheiros, jurídico e financeiro. Em relação ao mercado de consumo, essas características indicam, respectivamente,",
+  "options": [
+   "demanda inelástica, que independe do mercado final, e compra por impulso com análise mínima",
+   "demanda elástica, que reage ao preço, e decisão individual centralizada em um único comprador",
+   "demanda latente, ainda não ativada, e decisão de compra habitual repetida sem avaliação",
+   "demanda derivada, que depende da demanda final, e compra organizacional com vários participantes"
+  ],
+  "correct_index": 3,
+  "explanation": "No mercado organizacional, a demanda é derivada da demanda dos consumidores finais (daí o efeito amplificado), e a compra costuma envolver centro de compras com várias áreas. Demanda elástica se refere à sensibilidade ao preço, e a decisão aqui não é individual. Demanda inelástica independe do preço, não do mercado final. Demanda latente é a que ainda não encontrou oferta, o que não ocorre com pneus, e comitês não decidem por hábito.",
+  "pt_hash": "93f0581e16c77bc6"
+ },
+ {
+  "id": "04d86bc0-2380-48ee-9340-1fc00abdecdf",
+  "root": "Comportamento organizacional e clima",
+  "prompt": "Segundo a hierarquia de necessidades de Maslow, a preocupação de um empregado com estabilidade no cargo e com condições seguras de trabalho corresponde à necessidade de:",
+  "options": [
+   "fisiologia, que trata de alimento, descanso e demais condições básicas de sobrevivência",
+   "autorrealização, que trata do pleno desenvolvimento do potencial pessoal e criativo",
+   "estima, que trata de reconhecimento, status e sentimento de valor perante os outros",
+   "segurança, que trata da proteção contra ameaças e da previsibilidade do ambiente"
+  ],
+  "correct_index": 3,
+  "explanation": "Estabilidade e ambiente seguro correspondem ao nível de segurança. As necessidades fisiológicas são as mais básicas, como alimentação e descanso. A estima envolve reconhecimento e status. A autorrealização está no topo e trata do desenvolvimento pleno do potencial. Por isso a preocupação com estabilidade não se encaixa nesses níveis.",
+  "pt_hash": "c0a13d6060a51924"
+ },
+ {
+  "id": "092ab13e-93e8-7ef2-9e9e-dbf6a8133855",
+  "root": "Comportamento organizacional e clima",
+  "prompt": "Uma empregada descobre que um colega com a mesma função e menos experiência recebe o mesmo salário que ela, mas faz menos entregas. Passa a se esforçar menos. Esse comportamento é explicado pela teoria",
+  "options": [
+   "da equidade, que trata da comparação entre resultados e insumos de pessoas semelhantes",
+   "das necessidades, que trata da ordem em que as necessidades são satisfeitas",
+   "dos dois fatores, que trata da diferença entre fatores higiênicos e motivacionais",
+   "da fixação de metas, que trata do efeito de metas específicas sobre o desempenho"
+  ],
+  "correct_index": 0,
+  "explanation": "A teoria da equidade diz que as pessoas comparam a relação entre o que contribuem e o que recebem com a de outras; ao perceber desigualdade, tendem a reduzir esforço ou buscar compensação, como no caso. A teoria dos dois fatores separa higiene e motivação. A das necessidades ordena as necessidades humanas. A fixação de metas trata do efeito de metas claras, e nenhuma explica a comparação com o colega.",
+  "pt_hash": "6b8e847faf02b6fc"
+ },
+ {
+  "id": "0a77ad5b-5863-c9b8-81df-8bd1a73966d5",
+  "root": "Comportamento organizacional e clima",
+  "prompt": "Segundo a teoria dos dois fatores de Herzberg, salário, condições físicas de trabalho e políticas da empresa são classificados como:",
+  "options": [
+   "Fatores higiênicos, que evitam a insatisfação, mas por si sós não geram motivação duradoura",
+   "Fatores motivacionais, que produzem satisfação profunda ao se vincularem ao conteúdo do cargo e ao reconhecimento",
+   "Necessidades de crescimento, que se relacionam ao desenvolvimento pessoal e ao uso pleno das capacidades do indivíduo",
+   "Necessidades adquiridas de poder, afiliação e realização, que se formam ao longo da vida conforme a experiência"
+  ],
+  "correct_index": 0,
+  "explanation": "Para Herzberg, os fatores higiênicos são extrínsecos ao trabalho, como salário, condições físicas e políticas da empresa, e sua ausência causa insatisfação, mas sua presença não motiva de forma duradoura. Os motivacionais estão ligados ao conteúdo do cargo, como realização e reconhecimento. As necessidades de crescimento pertencem à teoria ERG, de Alderfer, e as necessidades de poder, afiliação e realização à teoria de McClelland. São teorias diferentes, que não devem ser atribuídas a Herzberg.",
+  "pt_hash": "f3ef73ba660953e0"
+ },
+ {
+  "id": "270283dd-8c8f-c1e6-a07a-f811cc1099d8",
+  "root": "Comportamento organizacional e clima",
+  "prompt": "Em uma pesquisa de clima organizacional, a medida que mais contribui para que a ação gere credibilidade é",
+  "options": [
+   "divulgar os resultados aos empregados e transformá-los em plano de ação acompanhado",
+   "repetir a pesquisa todo mês, sem tratar os pontos fracos revelados nas anteriores",
+   "manter os resultados restritos à diretoria, para evitar mal-estar entre as equipes",
+   "aplicar o questionário com identificação, para cobrar respostas individuais dos gestores"
+  ],
+  "correct_index": 0,
+  "explanation": "Pesquisa de clima só gera confiança quando os resultados são devolvidos e originam ações acompanhadas; sem retorno, os empregados deixam de participar. A identificação nas respostas reduz a sinceridade. Restringir resultados à diretoria é o oposto da transparência esperada. Repetir a pesquisa sem tratar os problemas aumenta o ceticismo e não melhora o clima.",
+  "pt_hash": "c550ad5392765ad6"
+ },
+ {
+  "id": "40f38ba3-d54d-69e5-2ce6-235a1708df8b",
+  "root": "Comportamento organizacional e clima",
+  "prompt": "Um gestor acredita que as pessoas, em geral, gostam de trabalhar, aceitam responsabilidades e são capazes de se autodirigir quando têm objetivos com os quais se comprometem. Esse pressuposto corresponde à",
+  "options": [
+   "Teoria Y, que vê o trabalho como natural e as pessoas como capazes de autocontrole",
+   "Teoria X, que vê as pessoas como avessas ao trabalho e que precisam de controle externo",
+   "hierarquia das necessidades, que vê a motivação como escala de necessidades humanas",
+   "Teoria da equidade, que vê o desempenho como função da comparação com os colegas"
+  ],
+  "correct_index": 0,
+  "explanation": "A Teoria Y parte do pressuposto de que o esforço no trabalho é natural e de que as pessoas se autodirigem quando se comprometem com objetivos, o que o gestor do caso expressa. A Teoria X é o oposto: supõe aversão ao trabalho e necessidade de controle. Equidade e hierarquia das necessidades são teorias de motivação que não tratam desse conjunto de pressupostos sobre a natureza humana.",
+  "pt_hash": "4739ad4f00ff0293"
+ },
+ {
+  "id": "4cf7001c-86cf-4287-e89d-86cfd4eaaccb",
+  "root": "Comportamento organizacional e clima",
+  "prompt": "Uma gerente combina com a equipe uma meta de reduzir em 15% o tempo de atendimento em seis meses, acompanha o progresso e dá retorno a cada mês. Segundo a teoria da fixação de metas, esse arranjo tende a elevar o desempenho porque a meta é",
+  "options": [
+   "vaga e fácil de atingir, o que evita frustração e aumenta a satisfação imediata",
+   "sigilosa e não medida, o que evita comparação entre os membros do grupo",
+   "específica e desafiadora, aceita pela equipe e acompanhada de feedback",
+   "imposta sem explicação, o que reforça a obediência e dispensa compromisso"
+  ],
+  "correct_index": 2,
+  "explanation": "A teoria da fixação de metas afirma que metas específicas e desafiadoras, aceitas pelas pessoas e acompanhadas de feedback, geram desempenho maior que metas vagas ou fáceis. Metas vagas e fáceis não mobilizam esforço. Metas impostas sem explicação reduzem o compromisso. Metas sigilosas e não medidas impedem acompanhamento e feedback, que são condições do efeito positivo.",
+  "pt_hash": "63acbb8cd9af4ae6"
+ },
+ {
+  "id": "4f577aeb-12ae-039b-9188-2e97cf448e53",
+  "root": "Comportamento organizacional e clima",
+  "prompt": "Uma equipe recém-formada passa a discutir intensamente quem lidera e como as tarefas serão divididas, gerando atritos e resistência à autoridade do coordenador. Segundo o modelo de Tuckman, a equipe se encontra na fase de:",
+  "options": [
+   "normatização, em que se consolidam regras, coesão e senso de identidade do grupo",
+   "formação, em que os membros se conhecem, mostram cautela e dependem da orientação do líder",
+   "tormenta, em que surgem conflitos sobre papéis, poder e métodos de trabalho",
+   "desempenho, em que o grupo trabalha de forma integrada e focada no alcance dos resultados"
+  ],
+  "correct_index": 2,
+  "explanation": "Disputas por papéis e resistência à liderança caracterizam a fase de tormenta (storming) do modelo de Tuckman, em que surgem conflitos sobre poder e métodos de trabalho. Na formação, predominam a cautela e a dependência do líder. Na normatização, os conflitos são superados e surgem regras e coesão. No desempenho, o grupo já é integrado e produtivo, o que não corresponde aos atritos descritos.",
+  "pt_hash": "4a865da1f57cdbdb"
+ },
+ {
+  "id": "64bdc29a-4b30-80a1-9c55-f765bac51130",
+  "root": "Comportamento organizacional e clima",
+  "prompt": "Segundo a teoria da expectativa de Vroom, a motivação para um esforço é maior quando o empregado acredita que:",
+  "options": [
+   "o esforço levará ao desempenho, o desempenho levará a recompensas e essas recompensas são valorizadas por ele",
+   "a empresa oferecerá a todos os mesmos benefícios, independentemente do desempenho individual",
+   "suas necessidades básicas já estão atendidas, o que o leva a buscar a satisfação de necessidades de ordem superior",
+   "seus colegas recebem recompensas proporcionais às suas, o que torna justa a relação entre o que dá e o que recebe"
+  ],
+  "correct_index": 0,
+  "explanation": "A teoria articula três crenças: o esforço leva ao desempenho, o desempenho leva à recompensa e a recompensa tem valor para a pessoa. Benefícios iguais para todos rompem a relação entre desempenho e recompensa. Julgar a justiça comparando o que se dá e o que se recebe com os colegas é a lógica da teoria da equidade. A passagem de necessidades básicas atendidas para as de ordem superior pertence às teorias de hierarquia de necessidades.",
+  "pt_hash": "dd594488882ec87f"
+ },
+ {
+  "id": "72185d15-4a8b-2590-c3c8-927ad91c06e1",
+  "root": "Comportamento organizacional e clima",
+  "prompt": "Em equipes de trabalho, um nível moderado de conflito sobre a forma de executar tarefas pode ser benéfico quando:",
+  "options": [
+   "impede que a equipe questione as decisões do líder, garantindo rapidez nas deliberações",
+   "se concentra em desavenças pessoais, pois isso fortalece o vínculo emocional do grupo",
+   "leva os membros a evitar qualquer divergência, para que o relacionamento se mantenha estável e o grupo evite desgaste",
+   "estimula a discussão de alternativas e a revisão de ideias, sem se transformar em ataque pessoal"
+  ],
+  "correct_index": 3,
+  "explanation": "O conflito de tarefa, em dose moderada e sem hostilidade pessoal, estimula a análise de alternativas e pode melhorar decisões. Evitar toda divergência empobrece o debate. Conflito centrado em desavenças pessoais costuma prejudicar o relacionamento e o desempenho. Impedir questionamentos ao líder suprime o benefício do debate.",
+  "pt_hash": "d93ceed4801ee9ca"
+ },
+ {
+  "id": "7cbd4d34-ff50-e952-7139-32e628282937",
+  "root": "Comportamento organizacional e clima",
+  "prompt": "Dois analistas com a mesma função e dedicação semelhantes descobrem que um deles recebe gratificação maior, sem justificativa de resultados. O analista que ganha menos reduz seu esforço. Segundo a teoria da equidade, isso ocorre porque ele:",
+  "options": [
+   "compara a relação entre seus insumos e resultados com a do colega e, percebendo desigualdade, busca equilibrá-la",
+   "tem suas necessidades de realização plenamente atendidas e, por isso, reduz o esforço em busca de novos desafios",
+   "avalia o valor absoluto da própria remuneração e reage à sua variação ao longo do tempo, sem comparar-se a ninguém",
+   "acredita que o esforço não leva ao desempenho, o que reduz a motivação independentemente de comparações"
+  ],
+  "correct_index": 0,
+  "explanation": "Na teoria da equidade, a pessoa compara a razão entre o que oferece e o que recebe com a razão de outra pessoa; percebendo injustiça, pode reduzir o esforço para reequilibrar. Considerar só o valor absoluto da remuneração ignora o elemento central, a comparação com o outro. O caso não indica necessidades de realização plenamente atendidas. Tampouco indica descrença na relação entre esforço e desempenho, que é a lógica da teoria da expectativa.",
+  "pt_hash": "39011840e1f07b3c"
+ },
+ {
+  "id": "8841cb2a-847c-77cb-8b7b-8ff7cd05f3f1",
+  "root": "Comportamento organizacional e clima",
+  "prompt": "No modelo de mudança em três etapas (descongelar, mudar e recongelar), frequentemente atribuído a Lewin, uma empresa realiza treinamentos, reorganiza processos e, depois, institui políticas e rituais para que o novo modo de trabalhar se torne rotina. A etapa final, que busca estabilizar a mudança, é:",
+  "options": [
+   "a implantação piloto, que testa as novas práticas em uma área antes de estendê-las a toda a empresa",
+   "o descongelamento, que prepara o sistema ao questionar as práticas vigentes e reduzir resistências",
+   "a mudança propriamente dita, que introduz novos processos e comportamentos na organização",
+   "o recongelamento, que consolida as novas práticas por meio de reforço e institucionalização"
+  ],
+  "correct_index": 3,
+  "explanation": "Fixar o novo padrão por meio de políticas, rituais e reforços é o recongelamento, última etapa do modelo. O descongelamento é a primeira, ao questionar o padrão atual. A mudança é a fase intermediária, em que as novas práticas são introduzidas. Um piloto testa as práticas em escala reduzida e ocorre durante a introdução da mudança, não ao final, e não busca estabilizar o novo padrão.",
+  "pt_hash": "6323b9fdb5aa5f42"
+ },
+ {
+  "id": "98e0cb81-f785-f6f8-4744-a1b3e543c71a",
+  "root": "Comportamento organizacional e clima",
+  "prompt": "O clima organizacional pode ser entendido como:",
+  "options": [
+   "a percepção coletiva dos empregados sobre o ambiente de trabalho e seus efeitos na satisfação",
+   "o conjunto de normas e políticas formais que definem os direitos e deveres dos empregados",
+   "os valores e pressupostos de longa duração que moldam a identidade e a forma de agir da empresa",
+   "o grau de adequação das instalações e dos equipamentos às tarefas de cada área da empresa"
+  ],
+  "correct_index": 0,
+  "explanation": "Clima é a percepção compartilhada dos membros sobre aspectos do ambiente, como liderança, comunicação e relacionamento, e afeta satisfação e comportamento. Normas e políticas formais compõem o regulamento da empresa, não a percepção dos empregados. Instalações e equipamentos são apenas um dos fatores que podem influenciar essa percepção. Valores e pressupostos duradouros que moldam a identidade da organização descrevem a cultura organizacional, conceito próximo, mas distinto.",
+  "pt_hash": "38ca8e48f59da100"
+ },
+ {
+  "id": "9d76a240-8294-a122-5520-f387ad944fe8",
+  "root": "Comportamento organizacional e clima",
+  "prompt": "Um líder observa que a equipe de uma nova unidade é pouco experiente e insegura; por isso passa a dar instruções detalhadas e acompanha de perto. À medida que o grupo ganha autonomia, reduz o controle e delega mais. Esse comportamento ilustra a liderança",
+  "options": [
+   "laissez-faire, em que o líder se omite e deixa o grupo decidir sozinho",
+   "transacional, em que a liderança baseia-se na troca de recompensas por desempenho",
+   "carismática, em que a influência vem do magnetismo pessoal do líder",
+   "situacional, em que o estilo se adapta ao nível de maturidade dos liderados"
+  ],
+  "correct_index": 3,
+  "explanation": "Na liderança situacional, o líder ajusta o estilo (mais diretivo ou mais delegador) à maturidade e à autonomia do grupo, como ocorre no caso. A carismática depende do magnetismo do líder, a transacional se funda em troca de recompensas por desempenho, e a laissez-faire é a omissão constante, o que não combina com o acompanhamento próximo inicial descrito.",
+  "pt_hash": "4b67485e531e34f7"
+ },
+ {
+  "id": "9f56f96e-9901-fb38-f959-69e8cf70249e",
+  "root": "Comportamento organizacional e clima",
+  "prompt": "Um gestor acredita que as pessoas evitam o trabalho sempre que possível e, por isso, mantém supervisão rígida e controle detalhado. Segundo a classificação de McGregor, esse gestor adota pressupostos da:",
+  "options": [
+   "Teoria da equidade, que explica a motivação pela comparação entre insumos e resultados",
+   "Teoria Y, que vê o trabalho como natural e o trabalhador como capaz de autocontrole e iniciativa",
+   "Teoria X, que vê o trabalhador como avesso ao trabalho e dependente de controle externo",
+   "Teoria Z, que enfatiza o emprego de longo prazo e a decisão consensual na organização"
+  ],
+  "correct_index": 2,
+  "explanation": "A visão de aversão ao trabalho e a necessidade de controle rígido são os pressupostos da Teoria X. A Teoria Y parte do oposto, com autonomia e iniciativa. A Teoria Z aborda outra perspectiva, centrada em estabilidade e consenso. A teoria da equidade não é de McGregor e trata de comparação social, não de estilo de supervisão.",
+  "pt_hash": "75339c8aa6cbf498"
+ },
+ {
+  "id": "a3d452c0-1b74-2928-addc-78a61302d7d8",
+  "root": "Comportamento organizacional e clima",
+  "prompt": "Ao diferenciar clima organizacional de cultura organizacional, é correto afirmar que a pesquisa de clima mede:",
+  "options": [
+   "Os valores e crenças profundos, em grande parte inconscientes, que moldam a identidade da organização",
+   "O conjunto estável de pressupostos e valores compartilhados que orienta o modo de agir e muda lentamente com o tempo",
+   "Os ritos, os símbolos e as histórias que expressam a identidade da organização desde a sua fundação",
+   "A percepção atual dos membros sobre liderança, comunicação e condições de trabalho, que pode mudar com relativa rapidez"
+  ],
+  "correct_index": 3,
+  "explanation": "O clima organizacional reflete a percepção dos membros em dado momento sobre aspectos como liderança, comunicação e condições de trabalho, e pode variar rapidamente com eventos e decisões. A descrição de pressupostos e valores estáveis, que mudam lentamente, corresponde à cultura organizacional. Ritos, símbolos e histórias que expressam a identidade são manifestações da cultura, não o objeto da pesquisa de clima. Valores e crenças profundos, em grande parte inconscientes, também pertencem ao nível mais profundo da cultura.",
+  "pt_hash": "488b7678264a800d"
+ },
+ {
+  "id": "cd5412fc-d24f-15b1-cfdb-96f8448c0b90",
+  "root": "Comportamento organizacional e clima",
+  "prompt": "No modelo de Schein sobre cultura organizacional, os pressupostos básicos compartilhados correspondem a:",
+  "options": [
+   "crenças tão assimiladas que são tidas como naturais e raramente percebidas ou questionadas pelos membros",
+   "elementos visíveis como layout, código de vestimenta e rituais, facilmente observados por qualquer visitante da empresa",
+   "declarações formais de missão e valores divulgadas nos documentos e nas campanhas da empresa",
+   "indicadores de desempenho apresentados nos relatórios gerenciais ao final de cada trimestre"
+  ],
+  "correct_index": 0,
+  "explanation": "No nível mais profundo da cultura estão os pressupostos básicos, crenças tidas como evidentes que orientam a ação sem serem questionadas. Elementos visíveis, como layout e rituais, são os artefatos. Missão e valores divulgados são os valores expostos. Indicadores gerenciais são medidas de gestão e não compõem os níveis da cultura.",
+  "pt_hash": "2cd48b54b68240ff"
+ },
+ {
+  "id": "de095042-e1c2-4b95-4a15-ddd52ccf74e7",
+  "root": "Comportamento organizacional e clima",
+  "prompt": "Sobre clima e cultura organizacional, é correto afirmar que",
+  "options": [
+   "o clima expressa a percepção atual dos empregados, e a cultura reúne valores mais duradouros",
+   "clima e cultura são sinônimos, pois ambos se referem ao mesmo fenômeno e se mudam do mesmo modo",
+   "o clima é definido pela diretoria e a cultura é formada somente pelos empregados novos",
+   "o clima reúne valores e pressupostos estáveis, e a cultura expressa o humor momentâneo dos empregados"
+  ],
+  "correct_index": 0,
+  "explanation": "O clima é mais mutável: reflete como os empregados percebem o ambiente hoje (liderança, relacionamento, condições). A cultura é composta por valores, crenças e pressupostos compartilhados e estáveis, que levam anos a mudar. Trocar os conceitos inverte sua natureza. Tratá-los como sinônimos ignora a diferença de profundidade e estabilidade, e a origem da cultura não se restringe aos empregados novos nem à diretoria.",
+  "pt_hash": "ca501d6ee63deb36"
+ },
+ {
+  "id": "e342456d-7a45-d5ff-0ced-eaf939b4e629",
+  "root": "Comportamento organizacional e clima",
+  "prompt": "Na teoria dos dois fatores de Herzberg, a melhoria do salário e do ambiente físico, por si só, tende a:",
+  "options": [
+   "gerar motivação duradoura, pois são os principais fatores motivacionais presentes no trabalho do empregado",
+   "reduzir a insatisfação, sem gerar necessariamente motivação duradoura, pois são fatores apenas higiênicos",
+   "aumentar a satisfação com o próprio trabalho, pois atendem às necessidades de realização do empregado",
+   "aumentar a insatisfação, pois o empregado passa a esperar melhorias cada vez maiores no ambiente e no salário"
+  ],
+  "correct_index": 1,
+  "explanation": "Para Herzberg, salário, condições físicas e supervisão são fatores higiênicos: sua falta gera insatisfação, mas sua melhoria apenas evita a insatisfação, sem produzir motivação duradoura. Considerá-los os principais motivadores é confundi-los com os fatores motivacionais, como realização, reconhecimento e o próprio trabalho. Dizer que atendem a necessidades de realização faz a mesma troca. E a melhoria deles não gera insatisfação: apenas deixa de produzi-la, sem criar motivação.",
+  "pt_hash": "b64b3fbc8ab8e95f"
+ },
+ {
+  "id": "ebdec470-78ff-551d-f256-cc3d88e434bf",
+  "root": "Comportamento organizacional e clima",
+  "prompt": "Uma equipe recém-formada passa por uma fase em que os membros disputam papéis, questionam a liderança e divergem sobre a forma de trabalhar, mas ainda não têm normas estabelecidas. Em um modelo de estágios do desenvolvimento de grupos, essa fase é a de",
+  "options": [
+   "formação, marcada pela cautela inicial e pela busca de orientação",
+   "normatização, marcada pelo acordo sobre regras e pela coesão do grupo",
+   "desempenho, marcada pelo foco na tarefa e pela cooperação plena",
+   "tormenta, marcada por conflito sobre papéis e liderança"
+  ],
+  "correct_index": 3,
+  "explanation": "Na fase de tormenta, os membros testam limites, disputam papéis e questionam a liderança. Na formação há cautela e dependência de orientação. Na normatização o grupo acorda regras e fortalece a coesão. No desempenho a equipe, já madura, concentra-se na tarefa. O conflito sobre papéis sem normas definidas só se encaixa na tormenta.",
+  "pt_hash": "3b4b70f6ff808349"
+ },
+ {
+  "id": "ecfe96f6-1199-b061-18aa-678ea471c17f",
+  "root": "Comportamento organizacional e clima",
+  "prompt": "Em comportamento organizacional, a liderança pode ser definida como:",
+  "options": [
+   "o controle rígido sobre as tarefas, com o uso de punições para obter conformidade dos liderados",
+   "a distribuição das tarefas de acordo com a ordem de chegada dos colaboradores na organização",
+   "a ocupação formal de um cargo de chefia, que garante por si só a adesão dos subordinados",
+   "a capacidade de influenciar pessoas e grupos para que se empenhem na realização dos objetivos"
+  ],
+  "correct_index": 3,
+  "explanation": "Liderança está ligada à influência exercida sobre pessoas e grupos em direção a objetivos, não depende apenas do cargo. Ter posição formal de chefia não garante adesão. O controle rígido com punição descreve apenas um estilo de gestão. Distribuir tarefas pela ordem de chegada é um critério administrativo, não uma definição de liderança.",
+  "pt_hash": "bc6fcf8ccfb7bcd4"
+ },
+ {
+  "id": "12b885a9-03ae-de5b-58b3-1d8529db87bc",
+  "root": "Compras e gestão patrimonial",
+  "prompt": "Na gestão patrimonial, o que é o tombamento de um bem permanente?",
+  "options": [
+   "O cálculo do valor perdido do bem por desgaste de uso",
+   "O registro do bem no controle patrimonial, com numeração",
+   "A contagem física anual dos bens de uma unidade administrativa",
+   "A venda do bem em leilão quando se torna inservível"
+  ],
+  "correct_index": 1,
+  "explanation": "Tombar é registrar o bem permanente no cadastro patrimonial, atribuindo-lhe número (plaqueta) e responsável, o que permite controle e rastreio. A venda é alienação, a contagem anual é o inventário patrimonial e o cálculo da perda de valor é a depreciação.",
+  "pt_hash": "5c3baedd32efffcc"
+ },
+ {
+  "id": "218c0dd6-2abe-be6b-61f6-d018817fe668",
+  "root": "Compras e gestão patrimonial",
+  "prompt": "Um equipamento custou R$ 120.000,00, tem valor residual estimado de R$ 12.000,00 e vida útil de 10 anos. Pelo método linear (quotas constantes), qual é a quota anual de depreciação?",
+  "options": [
+   "R$ 13.200,00",
+   "R$ 12.000,00",
+   "R$ 10.800,00",
+   "R$ 1.080,00"
+  ],
+  "correct_index": 2,
+  "explanation": "Valor depreciável = 120.000 − 12.000 = 108.000; quota = 108.000/10 = R$ 10.800 por ano. R$ 12.000 ignora o valor residual (120.000/10); R$ 13.200 soma o residual ao custo em vez de subtrair; R$ 1.080 erra a casa decimal.",
+  "pt_hash": "d45ce8fb0b566e35"
+ },
+ {
+  "id": "313e1927-0f9c-df23-a785-d8e7e63aaa29",
+  "root": "Compras e gestão patrimonial",
+  "prompt": "No recebimento de materiais, qual é o procedimento correto antes do aceite definitivo?",
+  "options": [
+   "Conferir quantidade e qualidade em relação ao pedido e à nota fiscal",
+   "Dispensar a conferência para materiais de baixo valor unitário",
+   "Aceitar a entrega com base na nota fiscal, sem abrir os volumes",
+   "Receber o material e conferir apenas se houver reclamação do usuário"
+  ],
+  "correct_index": 0,
+  "explanation": "O recebimento inclui conferência quantitativa e qualitativa do material contra o pedido de compra e a nota fiscal, antes do aceite e da entrada no estoque. Aceitar sem verificar, conferir só após reclamação ou dispensar a conferência por baixo valor expõe a organização a pagar por material faltante ou defeituoso.",
+  "pt_hash": "fdd5b2192d1658d4"
+ },
+ {
+  "id": "35f459c1-a313-3096-d038-e32214c3ef68",
+  "root": "Compras e gestão patrimonial",
+  "prompt": "Em qual situação a baixa patrimonial de um bem permanente é cabível?",
+  "options": [
+   "Quando o bem é alienado, torna-se inservível ou é extraviado, após apuração formal",
+   "Quando o bem é substituído por modelo novo, mas o antigo, ainda funcional, segue em uso",
+   "Quando o bem é transferido de setor dentro da mesma instituição, com troca de responsável",
+   "Quando o bem atinge o fim da vida útil contábil, mas continua em condições de uso"
+  ],
+  "correct_index": 0,
+  "explanation": "A baixa retira o bem do cadastro por alienação, inservibilidade, perecimento, extravio ou outro motivo formalizado e apurado. A transferência entre setores exige apenas atualizar a localização e o responsável; um bem funcional ou ainda em uso continua registrado, ainda que totalmente depreciado.",
+  "pt_hash": "59c2bec8530ee013"
+ },
+ {
+  "id": "4cf872de-b0f4-6b71-dd52-5e7014f54b73",
+  "root": "Compras e gestão patrimonial",
+  "prompt": "Qual é uma vantagem típica da compra centralizada em relação à compra descentralizada?",
+  "options": [
+   "Maior poder de negociação pela consolidação de volumes e padronização de itens",
+   "Menor necessidade de padronizar as especificações técnicas dos itens comprados",
+   "Atendimento mais rápido de urgências locais, sem passar por trâmite central",
+   "Eliminação completa do estoque de materiais em todas as unidades atendidas"
+  ],
+  "correct_index": 0,
+  "explanation": "Ao consolidar as demandas, a compra centralizada ganha escala, padroniza itens e simplifica o controle. A rapidez para urgências locais é vantagem da compra descentralizada; centralizar exige mais padronização, e não elimina estoques nas unidades.",
+  "pt_hash": "4d0fab4347f439a7"
+ },
+ {
+  "id": "528484fa-6616-5cc7-f529-08778accc86f",
+  "root": "Compras e gestão patrimonial",
+  "prompt": "Qual é a conceituação adequada de depreciação de um bem patrimonial?",
+  "options": [
+   "Aumento do valor do bem por valorização de mercado ao longo do tempo",
+   "Perda de valor do bem por desgaste, ação da natureza ou obsolescência",
+   "Venda do bem por valor inferior ao de aquisição, com prejuízo",
+   "Registro do bem no cadastro patrimonial no momento da sua compra"
+  ],
+  "correct_index": 1,
+  "explanation": "Depreciação é a alocação, ao longo da vida útil, da perda de valor do bem por desgaste, ação da natureza ou obsolescência. Valorização é o oposto; registrar no cadastro é tombamento; vender abaixo do custo é resultado de alienação, não depreciação.",
+  "pt_hash": "f42121a61947fd71"
+ },
+ {
+  "id": "b11e0ac6-cb18-f6e6-616e-7aac30c321ee",
+  "root": "Compras e gestão patrimonial",
+  "prompt": "Qual é a finalidade principal do inventário patrimonial periódico?",
+  "options": [
+   "Determinar o lote econômico de compra dos bens da unidade",
+   "Calcular a quota anual de depreciação de cada bem registrado no cadastro",
+   "Classificar os bens pela curva ABC de valor de consumo anual",
+   "Conferir existência, estado e local dos bens frente ao cadastro"
+  ],
+  "correct_index": 3,
+  "explanation": "O inventário patrimonial confronta o cadastro com a realidade física: confirma existência, estado de conservação, localização e responsável, apontando divergências a regularizar. LEC, curva ABC e depreciação são instrumentos de gestão de estoques e contabilidade, não finalidade do inventário.",
+  "pt_hash": "39863d94ec659b3b"
+ },
+ {
+  "id": "bece9754-6268-32ae-664b-b859ecfbe3c9",
+  "root": "Compras e gestão patrimonial",
+  "prompt": "Para um equipamento com custo de R$ 120.000,00, valor residual de R$ 12.000,00, vida útil de 10 anos e depreciação linear, qual é o valor contábil líquido ao fim do 4º ano de uso?",
+  "options": [
+   "R$ 72.000,00",
+   "R$ 43.200,00",
+   "R$ 64.800,00",
+   "R$ 76.800,00"
+  ],
+  "correct_index": 3,
+  "explanation": "Quota anual = (120.000 − 12.000) ÷ 10 = 10.800; depreciação acumulada em 4 anos = 43.200; valor líquido = 120.000 − 43.200 = 76.800. R$ 72.000 usa quota de 12.000 (ignora o residual); R$ 64.800 subtrai a acumulada do valor depreciável (108.000), não do custo; R$ 43.200 é a depreciação acumulada, não o saldo.",
+  "pt_hash": "da3b05be49f00d9c"
+ },
+ {
+  "id": "e5984d86-9be6-ed47-4051-78d3900714c6",
+  "root": "Compras e gestão patrimonial",
+  "prompt": "Antes de incluir um fornecedor no cadastro de compras, qual procedimento reduz o risco de contratar quem não entrega com qualidade e prazo?",
+  "options": [
+   "Pesquisa de satisfação interna sobre o fornecedor atual, mantendo-o sem nova avaliação",
+   "Visita comercial do fornecedor, avaliando a qualidade da apresentação e do material de divulgação",
+   "Qualificação do fornecedor, avaliando capacidade produtiva, histórico de entregas e regularidade",
+   "Cotação de preços com os fornecedores, escolhendo sempre a proposta de menor valor unitário"
+  ],
+  "correct_index": 2,
+  "explanation": "A qualificação avalia capacidade produtiva, histórico de entregas, qualidade e regularidade antes do cadastro, reduzindo o risco de falhas no suprimento. A cotação de menor preço compara apenas valor e ignora a capacidade de entregar com qualidade e prazo; a visita comercial mede a apresentação, não o desempenho de entrega; a pesquisa interna sobre o fornecedor atual não avalia um candidato novo e dispensa a verificação de capacidade.",
+  "pt_hash": "d185355b53a3831f"
+ },
+ {
+  "id": "fd343c8e-f4cf-0410-a8de-c09d8fdba64a",
+  "root": "Compras e gestão patrimonial",
+  "prompt": "Uma organização decide, para um item de baixo valor estratégico e demanda irregular, comprar somente para uso imediato (sem estoque regular). Qual é o principal risco dessa decisão?",
+  "options": [
+   "Aumento do capital imobilizado em estoque parado no almoxarifado",
+   "Dependência do prazo do fornecedor, com possível atraso na operação",
+   "Impossibilidade de apurar o consumo, pois sem estoque não há registro de saídas",
+   "Elevação dos custos de armazenagem e de seguro dos materiais"
+  ],
+  "correct_index": 1,
+  "explanation": "Sem estoque, a organização fica sujeita ao prazo e à disponibilidade do fornecedor, e atrasos refletem direto na operação. Capital imobilizado, armazenagem e seguros são custos de manter estoque, que deixam de existir nessa estratégia. O consumo pode ser registrado por requisição ou pedido, mesmo sem estoque regular.",
+  "pt_hash": "ca15144fca731ac1"
+ },
+ {
+  "id": "1ae75b2e-c310-c950-90d7-5b48215b57f5",
+  "root": "Conceito e evolução do marketing (orientações de mercado)",
+  "prompt": "Uma rede de academias passou a registrar sistematicamente as preferências e o histórico de cada aluno, oferecendo planos e contatos personalizados para que ele permaneça por anos, em vez de focar apenas em captar novas matrículas por campanhas de verão. Em relação ao marketing transacional, essa mudança significa",
+  "options": [
+   "retornar à orientação para a produção, concentrando recursos em ampliar a capacidade das unidades",
+   "migrar o foco da venda isolada para a construção de vínculos duradouros e rentáveis com cada cliente",
+   "abandonar o planejamento do mix de marketing, já que o relacionamento substitui preço, produto e praça",
+   "adotar o marketing societal, com a prioridade passando a ser o bem-estar geral e não o resultado da rede"
+  ],
+  "correct_index": 1,
+  "explanation": "Marketing de relacionamento procura manter clientes e aumentar seu valor ao longo do tempo, ao contrário do enfoque transacional, em que cada venda é um evento isolado. Isso não elimina o mix, que continua organizando as decisões. Também não se confunde com orientação para a produção, pois nada indica foco em capacidade. E o marketing societal envolveria o bem-estar coletivo, ausente do caso, no qual o objetivo é reter alunos.",
+  "pt_hash": "a2fcb4f0737f76ad"
+ },
+ {
+  "id": "33259a6d-e70d-3f36-b7ff-87d2b40b202a",
+  "root": "Conceito e evolução do marketing (orientações de mercado)",
+  "prompt": "Dois clientes escolhem entre duas transportadoras que cobram igual pelo frete. A primeira entrega em até três dias e rastreia o pacote; a segunda leva sete dias e não informa o trajeto. Ambos escolhem a primeira. Na lógica do valor para o cliente, a escolha se explica porque o valor percebido é a diferença entre",
+  "options": [
+   "o preço de venda da transportadora e o preço médio cobrado pelos concorrentes do mesmo mercado",
+   "a necessidade do cliente e o desejo que a propaganda desperta nele ao conhecer a marca anunciada",
+   "o preço de venda praticado e o custo total que a empresa tem para produzir o serviço entregue",
+   "os benefícios percebidos pelo cliente e os custos percebidos, incluindo tempo e incerteza"
+  ],
+  "correct_index": 3,
+  "explanation": "Valor percebido é a comparação, feita pelo cliente, entre o conjunto de benefícios que recebe e o conjunto de custos que assume, que inclui dinheiro, tempo, esforço e risco. Com preços iguais, prazo e rastreio mudam esse balanço. A diferença entre preço e custo de produção é margem da empresa, não valor para o cliente. Comparar com o preço dos concorrentes é referência de preço, não valor. E a distinção entre necessidade e desejo descreve outra ideia, a da origem da demanda.",
+  "pt_hash": "c435ee12055cd575"
+ },
+ {
+  "id": "47abb2ec-7182-e788-e7f0-aab2883437c7",
+  "root": "Conceito e evolução do marketing (orientações de mercado)",
+  "prompt": "Uma distribuidora de bebidas acumula estoque parado. Sem consultar o mercado, a diretoria aumenta a comissão dos vendedores, lança promoções do tipo leve três e pague dois e amplia a visita a bares. As vendas sobem um trimestre, mas crescem as devoluções e as reclamações por produtos que o cliente não queria. A melhor interpretação é que a empresa",
+  "options": [
+   "agiu com orientação para a produção, pois o problema decorre de excesso de oferta e custo unitário alto",
+   "agiu com orientação para vendas, e o ganho de curto prazo mascarou o desajuste do portfólio às necessidades",
+   "agiu com orientação para marketing, pois ouviu o cliente por meio das reclamações antes de promover",
+   "aplicou marketing de relacionamento, porque aumentou a frequência de contato com os clientes antigos"
+  ],
+  "correct_index": 1,
+  "explanation": "O esforço de empurrar o estoque existente com incentivos e comissão, sem partir das necessidades do mercado, é típico da orientação para vendas. A alta temporária das vendas esconde o desajuste, que reaparece como devoluções e reclamações. As reclamações surgem depois, como consequência, não como insumo da decisão, o que descarta a orientação para marketing. A orientação para a produção buscaria escala e custo, não promoção. E contato frequente sem personalização ou vínculo não configura marketing de relacionamento.",
+  "pt_hash": "44e2834578022260"
+ },
+ {
+  "id": "69942601-0612-222c-3af3-2932069420bf",
+  "root": "Conceito e evolução do marketing (orientações de mercado)",
+  "prompt": "Sobre os conceitos de necessidade, desejo e demanda, considere a seguinte situação: um estudante com sede quer especificamente água de coco gelada, mas o valor que lhe resta no cartão só permite comprar uma garrafa de água mineral. Ele compra a garrafa de água. Essa sequência mostra, respectivamente,",
+  "options": [
+   "desejo (sede), necessidade (água de coco) e demanda (vontade de comprar qualquer bebida disponível)",
+   "necessidade (água de coco), demanda (sede) e desejo (compra da garrafa de água mineral)",
+   "necessidade (sede), desejo (água de coco) e demanda (compra que o poder de compra permite)",
+   "demanda (sede), desejo (garrafa de água) e necessidade (água de coco que não pôde ser adquirida)"
+  ],
+  "correct_index": 2,
+  "explanation": "Necessidade é a privação básica sentida (sede). Desejo é a forma específica que a necessidade assume, moldada por cultura e gosto (água de coco). Demanda é o desejo apoiado em poder de compra: o que de fato pode ser adquirido, aqui a água mineral. As outras ordens trocam os conceitos: tratar a sede como desejo, ou a vontade de beber como demanda, ignora que demanda exige capacidade de pagar.",
+  "pt_hash": "31ab4e62d415972b"
+ },
+ {
+  "id": "723c73fa-2f19-c1cc-36a7-7cd59ff3ba9c",
+  "root": "Conceito e evolução do marketing (orientações de mercado)",
+  "prompt": "Uma marca de embalagens descartáveis percebe que seu copo de plástico fino agrada pela conveniência e pelo preço, mas gera resíduos que prejudicam a cidade onde opera. Decide desenvolver um copo compostável, mesmo com margem menor, para atender o cliente sem agravar o impacto ambiental. Esse movimento ilustra o conceito de",
+  "options": [
+   "marketing societal, que considera desejos do cliente, lucro e bem-estar de longo prazo da sociedade",
+   "orientação para vendas, que estimula a compra por meio de incentivos temporários ao consumidor",
+   "marketing de relacionamento, que busca reter clientes com programas de benefícios contínuos",
+   "endomarketing, que trata os colaboradores como clientes internos para melhorar o atendimento"
+  ],
+  "correct_index": 0,
+  "explanation": "A mudança equilibra três interesses: desejo do consumidor (conveniência), resultado da empresa e bem-estar da sociedade no longo prazo, o que define o marketing societal. Marketing de relacionamento trata de vínculo duradouro com o cliente, tema ausente no caso. Orientação para vendas empurra a oferta existente sem rever o produto. Endomarketing é voltado ao público interno, e nada no texto envolve funcionários.",
+  "pt_hash": "890c7eafc54d9471"
+ },
+ {
+  "id": "0ec6b6ba-acaf-c3f4-8d0e-7cbef42a5db9",
+  "root": "Conceito, objeto e funções da criminologia; relação com Direito Penal e Política Criminal",
+  "prompt": "Na distinção clássica entre Direito Penal e criminologia, é correto afirmar que:",
+  "options": [
+   "o primeiro é ciência empírica, do ser, e a segunda é ciência normativa, que prescreve condutas ao legislador",
+   "ambos são ciências normativas, e se diferenciam pela gravidade das condutas que estudam",
+   "o primeiro é ciência normativa, do dever ser, e a segunda é ciência empírica, que observa o ser",
+   "ambos são ciências empíricas, e se diferenciam pelo órgão estatal que usa seus resultados"
+  ],
+  "correct_index": 2,
+  "explanation": "O Direito Penal trabalha com normas e com o que deve ser: define crimes, penas e a forma de aplicá-las. A criminologia observa o que de fato ocorre, ou seja, o ser, com método empírico. A alternativa que inverte os papéis atribui à criminologia a função de prescrever condutas, o que é próprio do Direito. As que tratam as duas como normativas ou como empíricas apagam justamente a diferença metodológica que as separa.",
+  "pt_hash": "098bb0fc8d29c936"
+ },
+ {
+  "id": "494758a7-60e2-c73d-0a5c-2a12394df158",
+  "root": "Conceito, objeto e funções da criminologia; relação com Direito Penal e Política Criminal",
+  "prompt": "Considere três atividades: (I) o legislador eleva a pena do furto de celular após debate público; (II) uma pesquisadora cruza registros policiais e entrevistas para verificar se a elevação reduziu os furtos; (III) o juiz aplica a pena nos limites fixados em lei. A atividade (II), de avaliar com dados se a elevação reduziu os furtos, é típica da:",
+  "options": [
+   "criminologia, ciência empírica que avalia efeitos de medidas com dados da realidade",
+   "execução penal, que gere o cumprimento das sanções impostas pelo juiz",
+   "dogmática penal, que interpreta e sistematiza as normas penais vigentes",
+   "política criminal, que decide sobre reformas e estratégias de resposta ao crime e à violência"
+  ],
+  "correct_index": 0,
+  "explanation": "Elevar a pena é decisão de política criminal materializada em lei, e aplicá-la nos limites legais cabe ao juiz. Medir com dados da realidade se a elevação reduziu os furtos é estudo empírico de avaliação, próprio da criminologia. Não é política criminal, que decide e propõe reformas, nem dogmática penal, que interpreta as normas vigentes sem medir efeitos. Também não é execução penal, que trata da gestão do cumprimento das sanções já impostas.",
+  "pt_hash": "8142b1ea4a6209c1"
+ },
+ {
+  "id": "51ba9cd9-7a51-8e1e-481a-977155db9c35",
+  "root": "Conceito, objeto e funções da criminologia; relação com Direito Penal e Política Criminal",
+  "prompt": "Entre as funções comumente atribuídas à criminologia está:",
+  "options": [
+   "decidir sobre a legitimidade constitucional das normas penais submetidas ao controle de constitucionalidade",
+   "tipificar as condutas consideradas socialmente danosas e cominar as respectivas sanções penais e processuais",
+   "fixar, em cada processo, a pena proporcional à culpabilidade do agente dentro dos limites previstos em lei",
+   "fornecer informação válida e contrastada sobre delito, infrator, vítima e controle social, para subsidiar a prevenção"
+  ],
+  "correct_index": 3,
+  "explanation": "A criminologia produz conhecimento empírico sobre o fenômeno criminal, que serve de base para a prevenção e para a intervenção. Dosar a pena no caso concreto é atribuição do juiz, segundo a lei. Tipificar condutas e cominar sanções cabe ao legislador. Julgar a validade constitucional das normas é função do controle de constitucionalidade exercido pelo Judiciário, e não de uma ciência empírica.",
+  "pt_hash": "7b6713e812d893af"
+ },
+ {
+  "id": "65b6854d-ec76-9845-818e-35cd0ccfd022",
+  "root": "Conceito, objeto e funções da criminologia; relação com Direito Penal e Política Criminal",
+  "prompt": "Um professor cruza registros de ocorrência com dados de iluminação pública para medir se os furtos variaram nos bairros que receberam novos postes. Sem discutir a validade das normas penais nem propor mudança legislativa, ele apenas descreve e explica o fenômeno. O trabalho é, predominantemente, de natureza:",
+  "options": [
+   "de política criminal, pois recomenda a adoção de uma nova estratégia estatal",
+   "processual penal, pois examina a regularidade dos registros policiais",
+   "criminológica, pois observa e explica um fenômeno da realidade social",
+   "dogmático-penal, pois delimita os elementos objetivos do tipo de furto"
+  ],
+  "correct_index": 2,
+  "explanation": "A pesquisa descreve e explica a variação de um fenômeno social com dados empíricos, o que caracteriza o trabalho criminológico. Não é dogmática, que interpreta a norma sem medir a realidade. Não é política criminal, que decide e propõe respostas e reformas, algo que o enunciado exclui. Também não é processual penal, pois os registros servem como dado e a regularidade deles não é o objeto de estudo.",
+  "pt_hash": "906beb857a2d15c6"
+ },
+ {
+  "id": "973de569-4405-c3ec-d6f2-98c30dbe1103",
+  "root": "Conceito, objeto e funções da criminologia; relação com Direito Penal e Política Criminal",
+  "prompt": "Para a criminologia, o conceito de crime:",
+  "options": [
+   "reduz-se ao fato típico, ilícito e culpável tal como construído pela dogmática penal",
+   "restringe-se às condutas de maior gravidade, como as definidas na lei como crimes hediondos",
+   "pode ser tomado como problema social e fenômeno comunitário, sem se limitar ao conceito jurídico-formal",
+   "só existe após a condenação transitada em julgado, quando a conduta se torna oficialmente criminosa e punível"
+  ],
+  "correct_index": 2,
+  "explanation": "A criminologia não se prende à definição legal: trata o crime como fenômeno social, com incidência, distribuição e custos que podem ser estudados mesmo quando a conduta não chegou a ser processada. A noção de fato típico, ilícito e culpável é da dogmática. Exigir condenação definitiva ignora a cifra oculta e as condutas não punidas. Limitar-se aos crimes hediondos recorta arbitrariamente o objeto, que abrange toda a gama de condutas.",
+  "pt_hash": "dc022562efae646f"
+ },
+ {
+  "id": "c0b255ee-5110-e0f4-1a05-57d0f554b5c2",
+  "root": "Conceito, objeto e funções da criminologia; relação com Direito Penal e Política Criminal",
+  "prompt": "Ao caracterizar a criminologia como ciência empírica, afirma-se que seu conhecimento parte:",
+  "options": [
+   "da escolha de princípios filosóficos sobre o livre-arbítrio, que serão aplicados aos casos julgados pelos tribunais",
+   "da interpretação sistemática das leis penais para extrair o sentido do tipo",
+   "da fixação prévia de valores jurídicos que orientam a punição dos infratores",
+   "da observação e da análise da realidade criminal, e não da dedução a partir de normas abstratas"
+  ],
+  "correct_index": 3,
+  "explanation": "Empírica significa fundada na experiência: a criminologia observa, mede e analisa o fenômeno criminal. Extrair o sentido do tipo por interpretação sistemática é método da dogmática. Partir de valores jurídicos previamente fixados é raciocínio normativo. Aplicar princípios filosóficos sobre o livre-arbítrio aos julgados remete ao debate das escolas, não ao método empírico.",
+  "pt_hash": "b50db4c67dcb2c6f"
+ },
+ {
+  "id": "fcc7251b-e6c4-feec-418b-133ae2fcca3f",
+  "root": "Conceito, objeto e funções da criminologia; relação com Direito Penal e Política Criminal",
+  "prompt": "Qual alternativa descreve corretamente o objeto da criminologia contemporânea?",
+  "options": [
+   "A interpretação sistemática dos tipos penais para definir os limites de sua aplicação ao caso concreto",
+   "A formulação de estratégias legislativas e institucionais para o enfrentamento do crime",
+   "O estudo empírico e interdisciplinar do delito, do infrator, da vítima e do controle social",
+   "A investigação das causas biológicas e psíquicas que predispõem o indivíduo a delinquir"
+  ],
+  "correct_index": 2,
+  "explanation": "A criminologia contemporânea volta-se ao delito, ao infrator, à vítima e ao controle social, com método empírico e diálogo entre disciplinas. Interpretar tipos penais é tarefa da dogmática penal. Formular estratégias de enfrentamento do crime é função da política criminal. Restringir-se a causas biológicas e psíquicas do indivíduo é o recorte da criminologia positivista antiga, hoje superado por um objeto muito mais amplo.",
+  "pt_hash": "0049692b18407c50"
+ },
+ {
+  "id": "20464fa3-0ba6-fedb-0ac1-fb55767da51b",
+  "root": "Conceitos básicos, escassez e fluxo circular",
+  "prompt": "A fronteira de possibilidades de produção de uma economia que produz dois bens costuma ser desenhada côncava (arqueada para fora). Essa forma indica que:",
+  "options": [
+   "o preço dos fatores de produção sobe a cada unidade produzida, o que desloca a fronteira para dentro ao longo do tempo",
+   "a demanda por um dos bens diminui conforme a produção aumenta, o que força a queda gradual do preço desse bem",
+   "os recursos não servem igualmente a todos os usos, e por isso o custo de oportunidade de um bem cresce com a sua produção",
+   "o progresso tecnológico é mais rápido no setor em que o país mais produz, o que o leva a ampliar a fronteira nesse setor"
+  ],
+  "correct_index": 2,
+  "explanation": "A concavidade reflete custos de oportunidade crescentes: ao transferir recursos de um bem para outro, primeiro se usam os recursos mais adequados ao novo bem, e depois os menos adequados, exigindo sacrificar cada vez mais do bem original. A fronteira descreve possibilidades técnicas, não a demanda nem os preços, por isso a explicação baseada na queda de preço por menor demanda está errada. Variação de preços dos fatores não desloca a fronteira por si só. O progresso tecnológico desloca a fronteira, mas não explica seu formato.",
+  "pt_hash": "e7ec7b86bc4547d5"
+ },
+ {
+  "id": "217c7e52-7fa9-ee6d-f0ba-0b9ebf8b3edb",
+  "root": "Conceitos básicos, escassez e fluxo circular",
+  "prompt": "Uma prefeitura dispõe de verba fixa e precisa escolher entre construir uma creche ou reformar um posto de saúde, pois o dinheiro não cobre as duas obras. Esse dilema ilustra principalmente:",
+  "options": [
+   "a escassez de recursos frente a necessidades ilimitadas, que obriga a escolher e a renunciar a algo",
+   "a ocorrência de inflação de demanda, que surge sempre que o governo gasta mais do que arrecada em impostos",
+   "o problema do carona, que decorre de os beneficiários usarem os serviços sem poderem ser identificados",
+   "uma falha de mercado típica, que só aparece quando o setor privado se recusa a oferecer serviços públicos"
+  ],
+  "correct_index": 0,
+  "explanation": "O dilema nasce da escassez: recursos limitados frente a necessidades ilimitadas obrigam a escolher, e escolher uma obra significa abrir mão da outra (custo de oportunidade). Gastar além da arrecadação não define o dilema e não é inflação de demanda por si só. Falha de mercado trata de ineficiência na alocação pelos mercados, o que não está em jogo. O carona refere-se a quem usa um bem público sem pagar, situação que não descreve a escolha entre duas obras.",
+  "pt_hash": "36345fade00b3713"
+ },
+ {
+  "id": "35ef6c61-b230-98df-338c-4b06eb2d9693",
+  "root": "Conceitos básicos, escassez e fluxo circular",
+  "prompt": "Uma tarde livre pode ser usada de três formas: trabalho temporário (ganho de R$ 150), aula particular (R$ 110) ou venda de doces (R$ 90). Pedro escolhe o trabalho temporário. O custo de oportunidade dessa escolha é:",
+  "options": [
+   "R$ 350, a soma dos ganhos de todas as opções oferecidas na tarde, as escolhidas e as abandonadas",
+   "R$ 110, o valor da melhor alternativa que foi abandonada, a aula particular",
+   "R$ 90, o valor da pior alternativa abandonada, a venda de doces, por ser a de menor ganho",
+   "R$ 150, o próprio ganho obtido com a opção escolhida, que é o trabalho temporário"
+  ],
+  "correct_index": 1,
+  "explanation": "Custo de oportunidade é o valor da melhor alternativa à qual se renuncia ao fazer uma escolha. Ao escolher o trabalho temporário, Pedro abre mão da aula particular (R$ 110) e da venda de doces (R$ 90); a melhor delas é a aula, logo o custo é R$ 110. Somar as opções (R$ 350) conta como perdido mais do que ele poderia ter obtido, pois só uma poderia ser feita. O valor de R$ 90 escolhe a pior renúncia. O valor de R$ 150 é o benefício da opção escolhida, e não o que foi sacrificado.",
+  "pt_hash": "2a11772c11496669"
+ },
+ {
+  "id": "8b1b911d-a0d1-f026-8e84-656cf479a59d",
+  "root": "Conceitos básicos, escassez e fluxo circular",
+  "prompt": "No modelo do fluxo circular da renda com apenas famílias e empresas (sem governo, sem setor externo e sem poupança), é correto afirmar que:",
+  "options": [
+   "as empresas compram bens finais no mercado de fatores e, em contrapartida, pagam às famílias com a receita das vendas",
+   "o valor total da produção das empresas supera sempre a renda das famílias, porque parte do valor adicionado fica fora do circuito",
+   "as famílias oferecem fatores de produção no mercado de fatores e gastam a renda no mercado de bens e serviços",
+   "as famílias vendem bens e serviços finais no mercado de bens e, em troca, recebem das empresas salários, aluguéis e lucros"
+  ],
+  "correct_index": 2,
+  "explanation": "No fluxo circular simples, as famílias ofertam trabalho, terra e capital às empresas (mercado de fatores) e recebem salários, aluguéis, juros e lucros; com essa renda, compram bens e serviços (mercado de bens), fechando o circuito. Dizer que as famílias vendem bens finais inverte os papéis dos agentes. Dizer que as empresas compram bens finais no mercado de fatores confunde os dois mercados. Afirmar que o produto supera a renda contraria a identidade produto = renda, pois todo valor produzido vira renda de alguém.",
+  "pt_hash": "ed59f2b39e6064b4"
+ },
+ {
+  "id": "8d401d5d-d508-545f-588d-2c1b8bf814e8",
+  "root": "Conceitos básicos, escassez e fluxo circular",
+  "prompt": "Uma economia produz alimentos e máquinas. Três pontos da sua fronteira de possibilidades de produção, em unidades, são: A (100 alimentos e 0 máquinas), B (80 alimentos e 20 máquinas) e C (50 alimentos e 40 máquinas). Ao passar do ponto B para o ponto C, o custo de oportunidade de cada máquina adicional é de:",
+  "options": [
+   "1,5 unidade de alimento por máquina, pois se renuncia a 30 alimentos para obter 20 máquinas",
+   "30 unidades de alimento por máquina, que é a perda total de alimentos sem dividir pelas máquinas obtidas",
+   "0,67 unidade de alimento por máquina, que é a razão entre as máquinas obtidas e os alimentos perdidos",
+   "1,0 unidade de alimento por máquina, que é o custo da passagem do ponto A para o ponto B"
+  ],
+  "correct_index": 0,
+  "explanation": "De B para C, a economia perde 80 − 50 = 30 alimentos e ganha 40 − 20 = 20 máquinas. O custo de oportunidade por máquina é 30/20 = 1,5 alimento, maior do que o da passagem de A para B (20/20 = 1,0), o que ilustra o custo de oportunidade crescente da fronteira côncava. O valor de 0,67 inverte a razão e mede o custo do alimento em máquinas. O valor de 30 é a perda total, que não foi dividida pela quantidade de máquinas obtidas.",
+  "pt_hash": "f22cf6a6bf4a6f13"
+ },
+ {
+  "id": "94fed2fd-eaa3-bef4-1ecf-f14561b7aba2",
+  "root": "Conceitos básicos, escassez e fluxo circular",
+  "prompt": "Joana ganha R$ 40,00 por hora dando aulas particulares. Ela decide fazer um curso de 3 horas, cuja inscrição custa R$ 90,00 e cujo material custa R$ 30,00. Ao fazer o curso, deixa de dar aulas durante essas 3 horas. Considerando custos explícitos e implícitos, o custo econômico total do curso para Joana é de:",
+  "options": [
+   "R$ 360,00",
+   "R$ 120,00",
+   "R$ 240,00",
+   "R$ 160,00"
+  ],
+  "correct_index": 2,
+  "explanation": "O custo econômico soma o custo explícito (R$ 90,00 de inscrição + R$ 30,00 de material = R$ 120,00) ao custo implícito, que é o custo de oportunidade do tempo (3 h x R$ 40,00 = R$ 120,00): R$ 240,00 no total. Os R$ 120,00 contam apenas o desembolso e ignoram a renda sacrificada. Os R$ 160,00 somam apenas uma hora de aula perdida aos custos explícitos. Os R$ 360,00 contam o tempo duas vezes ou somam valores sem base no enunciado.",
+  "pt_hash": "9c9bad35143108db"
+ },
+ {
+  "id": "a8cab740-f17e-f232-f596-d0ac97e8d607",
+  "root": "Conceitos básicos, escassez e fluxo circular",
+  "prompt": "Uma economia opera em um ponto no interior da sua fronteira de possibilidades de produção (abaixo da curva). A interpretação mais adequada é que:",
+  "options": [
+   "há recursos ociosos ou mal usados, e seria possível produzir mais de um bem sem reduzir a quantidade do outro",
+   "esse ponto é inalcançável com os recursos e a tecnologia atuais, sendo possível apenas se houver comércio com outros países",
+   "a fronteira deslocou-se para dentro, pois a população diminuiu, e por isso a economia passou a produzir menos que antes",
+   "a economia atingiu eficiência máxima, e qualquer aumento de um bem só será possível reduzindo a produção do outro bem"
+  ],
+  "correct_index": 0,
+  "explanation": "Pontos no interior da fronteira são alcançáveis, porém ineficientes: desemprego ou ociosidade de recursos permitem expandir a produção sem sacrificar nada. O trade-off entre bens só surge sobre a curva, onde há eficiência, e não dentro dela. Pontos inalcançáveis ficam fora da fronteira, não dentro. Redução da população deslocaria a curva, mas nada no enunciado indica que ela se moveu; o que se descreve é a posição da economia em relação à curva.",
+  "pt_hash": "f21a97fddb3e3b87"
+ },
+ {
+  "id": "afbf9305-83bf-e4f7-f5bf-46d43b9ff7cf",
+  "root": "Conceitos básicos, escassez e fluxo circular",
+  "prompt": "Em uma hora, a cooperativa A produz 6 tecidos ou 3 vinhos; a cooperativa B produz, no mesmo tempo, 2 tecidos ou 2 vinhos. Com base nessas informações, é correto afirmar que:",
+  "options": [
+   "A tem vantagem comparativa nos dois bens, pois produz mais de cada um e por isso deve produzir ambos sozinha",
+   "A tem vantagem absoluta nos dois bens, mas comparativa em tecidos; B tem vantagem comparativa em vinhos",
+   "B tem vantagem absoluta em vinhos, pois seu custo de oportunidade do vinho é de dois tecidos, menor que o de A",
+   "B tem vantagem comparativa em tecidos, pois cada tecido custa a B um vinho, valor menor que o custo para A"
+  ],
+  "correct_index": 1,
+  "explanation": "O custo de oportunidade do vinho é 2 tecidos para A (6/3) e 1 tecido para B (2/2); logo B tem vantagem comparativa em vinhos. O do tecido é 0,5 vinho para A e 1 vinho para B; logo A tem vantagem comparativa em tecidos. Como A produz mais de ambos por hora, tem vantagem absoluta nos dois, o que não impede ganhos de especialização. Trocar os custos de A e B inverte as conclusões, e a vantagem comparativa não pode existir para o mesmo agente nos dois bens ao mesmo tempo.",
+  "pt_hash": "867fb5d59fa30767"
+ },
+ {
+  "id": "c67d1240-fe25-020b-8991-7923518eceb9",
+  "root": "Conceitos básicos, escassez e fluxo circular",
+  "prompt": "Uma padaria compra um forno novo para ampliar a produção de pães nos próximos anos. Na classificação dos bens usada na análise econômica, esse forno é um:",
+  "options": [
+   "bem de capital, pois é usado repetidamente na produção de outros bens e não é consumido de uma só vez",
+   "bem intermediário, pois é incorporado integralmente ao valor dos pães produzidos no ano em que foi comprado",
+   "bem livre, pois pode ser utilizado por vários processos de produção sem que a padaria precise abrir mão de outros usos",
+   "bem de consumo final, pois será adquirido para satisfazer diretamente uma necessidade dos clientes da padaria"
+  ],
+  "correct_index": 0,
+  "explanation": "Bens de capital (máquinas, fornos, equipamentos) são duráveis e servem à produção de outros bens ao longo de vários períodos. Bens de consumo final atendem diretamente ao consumidor, o que não é o caso do forno. Bens intermediários, como a farinha, são consumidos ou transformados no próprio processo produtivo do período, ao passo que o forno se desgasta aos poucos. Bem livre é o que não é escasso e não tem custo, o que não vale para um forno, que exige recursos para ser produzido.",
+  "pt_hash": "94426fe1cb65538d"
+ },
+ {
+  "id": "000ccddb-2cca-1f9f-8700-b90b616d3c01",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Sobre a relação entre COBIT e ITIL em uma organização, é correto afirmar que",
+  "options": [
+   "o COBIT define objetivos de governança e gestão, e o ITIL detalha práticas de serviços que os apoiam",
+   "os dois são concorrentes, e a adoção de um exige o abandono completo do outro dentro da organização",
+   "o COBIT descreve os processos de suporte ao usuário, e o ITIL descreve a auditoria externa da TI",
+   "o ITIL substitui o COBIT, pois cobre a governança corporativa e também a gestão de serviços de TI"
+  ],
+  "correct_index": 0,
+  "explanation": "Os frameworks se complementam: o COBIT oferece uma visão de governança e gestão corporativa de TI, e o ITIL detalha práticas de gestão de serviços que podem operacionalizar objetivos do COBIT. Não há substituição nem exclusão mútua, e a troca de papéis (COBIT como suporte ao usuário, ITIL como auditoria) inverte o escopo real de cada um.",
+  "pt_hash": "0c0ed6694198cebb"
+ },
+ {
+  "id": "053b96c5-f1ae-5280-f2e4-6df450bd28e1",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Qual é o papel da auditoria interna de TI no sistema de governança?",
+  "options": [
+   "Executar os controles operacionais do dia a dia e corrigir as falhas encontradas na infraestrutura",
+   "Avaliar de forma independente a eficácia dos controles e dos processos de governança",
+   "Definir a estratégia de TI e aprovar o orçamento dos projetos de investimento da organização",
+   "Operar a central de serviços e resolver os incidentes abertos pelos usuários da organização"
+  ],
+  "correct_index": 1,
+  "explanation": "A auditoria interna oferece avaliação independente e objetiva sobre governança, riscos e controles, sem executar os controles auditados. Executar controles e operar o suporte é função da gestão, e definir estratégia e orçamento cabe à alta administração; assumir essas tarefas comprometeria a independência da auditoria.",
+  "pt_hash": "bf15ee0fb6f2d01f"
+ },
+ {
+  "id": "0a399d38-b874-fd30-ffe2-e03d558498e7",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Qual dos itens a seguir NÃO é objetivo de governança do domínio EDM do COBIT 2019?",
+  "options": [
+   "Gerenciar incidentes e restabelecer o serviço normal",
+   "Assegurar o engajamento das partes interessadas",
+   "Assegurar a otimização de recursos",
+   "Assegurar a entrega de benefícios"
+  ],
+  "correct_index": 0,
+  "explanation": "O domínio EDM reúne objetivos de governança: estrutura de governança, entrega de benefícios, otimização de risco, otimização de recursos e engajamento das partes interessadas. Gerenciar incidentes e restabelecer o serviço é um objetivo de gestão, no domínio de entrega, serviço e suporte (DSS).",
+  "pt_hash": "f6d3864a99aa4a4a"
+ },
+ {
+  "id": "220205ea-45dc-42c2-e4ca-459a9a3f1ba0",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Um comitê avalia quatro projetos de TI com a ponderação: alinhamento estratégico 60%, retorno 30% e facilidade de implantação 10%, com notas de 0 a 10. Projeto A: 9, 5 e 5. Projeto B: 6, 9 e 9. Projeto C: 7, 8 e 7. Projeto D: 8, 6 e 4. Qual projeto deve ser priorizado pela pontuação ponderada?",
+  "options": [
+   "Projeto B, com 7,2 pontos",
+   "Projeto A, com 7,4 pontos",
+   "Projeto C, com 7,3 pontos",
+   "Projeto D, com 7,0 pontos"
+  ],
+  "correct_index": 1,
+  "explanation": "A pontuação ponderada é a soma de nota x peso: A = 5,4 + 1,5 + 0,5 = 7,4; B = 3,6 + 2,7 + 0,9 = 7,2; C = 4,2 + 2,4 + 0,7 = 7,3; D = 4,8 + 1,8 + 0,4 = 7,0. O projeto A lidera. Quem usa a média simples elege o projeto B (8,0) e ignora que o alinhamento estratégico pesa mais; C e D ficam abaixo de A mesmo com a ponderação correta.",
+  "pt_hash": "94d81d5329717395"
+ },
+ {
+  "id": "34d1cf5f-c58b-db98-cc4b-fd98ade4fd73",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Um comitê de TI (ou comitê estratégico de TI) tem como papel típico:",
+  "options": [
+   "Substituir a auditoria interna e externa na verificação da conformidade da organização com a legislação aplicável.",
+   "Atuar como instância de punição disciplinar dos servidores que cometam erros em sistemas durante a operação.",
+   "Reunir representantes da direção e do negócio para priorizar investimentos e acompanhar o alinhamento da TI à estratégia.",
+   "Executar diretamente a manutenção dos equipamentos, substituindo a equipe de suporte técnico na rotina de atendimento."
+  ],
+  "correct_index": 2,
+  "explanation": "O comitê de TI é instância de decisão e priorização, com participação da direção e das áreas de negócio, que acompanha o alinhamento da TI à estratégia. Não executa manutenção (função do suporte técnico), não é órgão disciplinar e não substitui a auditoria, que verifica conformidade de forma independente.",
+  "pt_hash": "84abf49712725c26"
+ },
+ {
+  "id": "4c3388bd-bd2a-0f69-d96f-1e72b6f66000",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Uma organização determina que seus sistemas atendam às leis de proteção de dados e às normas internas, e passa a monitorar periodicamente a aderência. Essa prática reflete o princípio da ISO/IEC 38500 chamado",
+  "options": [
+   "Comportamento humano",
+   "Conformidade",
+   "Estratégia",
+   "Aquisição"
+  ],
+  "correct_index": 1,
+  "explanation": "Conformidade é o princípio pelo qual o uso da TI deve obedecer às leis, regulamentos e políticas internas, com monitoramento da aderência. Aquisição refere-se à justificativa das compras, Estratégia à coerência dos planos de TI com o negócio, e Comportamento humano ao respeito às necessidades das pessoas envolvidas.",
+  "pt_hash": "b38b2d408b05a990"
+ },
+ {
+  "id": "4e4a6f77-7c3e-c6d0-e305-89c8937bc56d",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Um processo de TI é executado de forma planejada, monitorada e ajustada, com produtos de trabalho controlados, mas cada equipe o faz do seu jeito, sem um padrão organizacional único. Em uma escala de capacidade de 0 a 5 como a do COBIT 2019, esse processo está no nível",
+  "options": [
+   "1, executado",
+   "3, definido",
+   "2, gerenciado",
+   "4, mensurado"
+  ],
+  "correct_index": 2,
+  "explanation": "No nível 2 o processo é planejado, monitorado, ajustado e seus produtos de trabalho são controlados, ainda que cada equipe o conduza à sua maneira. O nível 1 apenas atinge seu propósito sem esse controle; o nível 3 exige um processo padrão da organização adaptado por cada equipe; o nível 4 exige medição quantitativa do desempenho do processo.",
+  "pt_hash": "f5aa73aad7f0959b"
+ },
+ {
+  "id": "5b8c3ca0-fd4f-98ce-8ee8-1dae9c6e9d7d",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Entre os princípios do sistema de governança do COBIT 2019, qual afirma que o sistema deve ser ajustado ao porte, ao setor e aos riscos de cada organização?",
+  "options": [
+   "Governança distinta da gestão, que separa as atividades de direção e monitoramento das de planejamento e execução.",
+   "Sob medida para as necessidades da organização, que usa fatores de projeto para personalizar o sistema.",
+   "Valor para as partes interessadas, que orienta o sistema a converter as necessidades delas em estratégia acionável.",
+   "Abordagem holística, que considera componentes interligados, como processos, estruturas, informação e pessoas."
+  ],
+  "correct_index": 1,
+  "explanation": "O COBIT 2019 define princípios para o sistema de governança, entre eles o de ser feito sob medida (tailored): fatores de projeto, como estratégia, porte e perfil de risco, orientam a personalização. A abordagem holística trata da interligação dos componentes; 'governança distinta da gestão' trata da separação de papéis; e 'valor para as partes interessadas' trata de converter necessidades em estratégia. Nenhum desses três enfatiza ajustar o sistema ao contexto específico da organização.",
+  "pt_hash": "a6558d1df04eec27"
+ },
+ {
+  "id": "5e49cb30-2136-7d37-9699-022e71b1a366",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Sobre o apetite a risco e a tolerância a risco em governança de TI, é correto afirmar que:",
+  "options": [
+   "A tolerância é fixada pela equipe técnica a cada projeto, sem vínculo com o apetite aprovado pela alta direção.",
+   "O apetite é o nível de risco que a organização aceita buscar; a tolerância é o desvio aceitável em torno desse nível.",
+   "O apetite a risco se aplica a investimentos financeiros, e não a projetos ou serviços de TI da organização.",
+   "Apetite e tolerância são sinônimos, de modo que basta a organização definir um deles formalmente, e o outro vale por consequência."
+  ],
+  "correct_index": 1,
+  "explanation": "Apetite é o quanto de risco a organização aceita assumir para atingir seus objetivos; tolerância é a margem de variação admitida em torno desse nível. Ambos são definidos pela alta direção e valem também para projetos e serviços de TI. Tratá-los como sinônimos apaga a diferença entre nível desejado e margem aceitável; delegar a tolerância à equipe técnica a desvincula do apetite aprovado; e limitá-lo a investimentos financeiros ignora seu uso em TI.",
+  "pt_hash": "2ce6e7ba74e44231"
+ },
+ {
+  "id": "5ff3f45c-9f0a-6d2a-d60c-f351cb6a9798",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "No COBIT 2019, o domínio cujos objetivos são de governança (e não de gestão) é o EDM, que significa",
+  "options": [
+   "Alinhar, Planejar e Organizar, com foco em estratégia e arquitetura",
+   "Avaliar, Dirigir e Monitorar, conduzido pela alta administração",
+   "Construir, Adquirir e Implementar, com foco em soluções e mudanças",
+   "Entregar, Serviço e Suporte, com foco na operação dos serviços"
+  ],
+  "correct_index": 1,
+  "explanation": "Os objetivos do domínio EDM (avaliar, dirigir e monitorar) formam a camada de governança, que cabe ao corpo diretivo. APO (alinhar, planejar e organizar), DSS (entregar, serviço e suporte) e BAI (construir, adquirir e implementar) são domínios de gestão: tratam de estratégia operacional, operação de serviços e implantação de soluções, executados pela gerência.",
+  "pt_hash": "66cf1fb4291acd72"
+ },
+ {
+  "id": "6a73a89b-98a2-eaff-5a42-b182eef79279",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Em modelos de governança, o conceito de partes interessadas (stakeholders) refere-se a:",
+  "options": [
+   "Fornecedores de hardware e software contratados pela área de TI, por manterem relação comercial direta com ela.",
+   "Pessoas, grupos ou organizações que têm interesse na TI, afetando ou sendo afetados por suas decisões e resultados.",
+   "Servidores e empregados do departamento de TI, por executarem as atividades técnicas e conhecerem os sistemas.",
+   "Órgãos de controle externo, responsáveis por auditar a conformidade da organização com leis e normas."
+  ],
+  "correct_index": 1,
+  "explanation": "Partes interessadas são todos os que afetam ou são afetados pelas decisões e resultados da TI: alta direção, áreas de negócio, usuários, clientes, fornecedores, reguladores e a própria equipe de TI. Restringir o conceito aos fornecedores, à equipe técnica ou aos órgãos de controle trata um subgrupo como se fosse o todo e deixa de fora quem mais depende dos serviços de TI, como usuários e clientes.",
+  "pt_hash": "fc3d9382580f9b56"
+ },
+ {
+  "id": "6c2194c5-9536-2cbb-bd59-e38a9459879e",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Um comitê executivo passa a exigir que todo projeto de TI tenha um patrocinador de negócio nomeado, responsável pelos benefícios e riscos. Esse arranjo atende principalmente ao princípio da ISO/IEC 38500 denominado",
+  "options": [
+   "Responsabilidade, ao definir quem responde pelas decisões e pelos resultados",
+   "Conformidade, ao assegurar aderência a leis e normas internas",
+   "Desempenho, ao medir a capacidade da TI de sustentar o negócio",
+   "Aquisição, ao exigir análise de custos e alternativas antes de comprar"
+  ],
+  "correct_index": 0,
+  "explanation": "O princípio da Responsabilidade determina que papéis e obrigações pelo uso e pela oferta de TI sejam compreendidos e atribuídos; nomear um patrocinador que responde por benefícios e riscos é exatamente isso. Aquisição trata de justificar compras, Conformidade trata de aderência a leis e políticas, e Desempenho trata de a TI atender ao negócio com qualidade, nenhum dos quais descreve a nomeação de responsáveis.",
+  "pt_hash": "9cb3b2698e41d301"
+ },
+ {
+  "id": "6f45a3c1-72e0-4c23-b01b-1f6b650ea065",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Em modelos que separam governança de gestão de TI, qual atividade é típica da governança?",
+  "options": [
+   "Administrar o orçamento operacional e as escalas de trabalho da área de TI",
+   "Planejar o cronograma e alocar equipes para entregar os projetos já aprovados",
+   "Operar o suporte aos usuários e resolver os chamados abertos no dia a dia",
+   "Avaliar, dirigir e monitorar o uso da TI para que ela gere valor ao negócio"
+  ],
+  "correct_index": 3,
+  "explanation": "Governança é o nível de direção: a alta administração avalia as necessidades, dá direcionamento e monitora resultados para que a TI gere valor. Planejar cronogramas e alocar equipes, administrar orçamento e escalas e operar o suporte são atividades de gestão, que executam e controlam dentro do direcionamento recebido da governança.",
+  "pt_hash": "3d45642bfeae3c0c"
+ },
+ {
+  "id": "73e13f53-676f-d5a5-43f7-90051fb6bb0d",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Uma auditoria constata que a área de TI define sozinha suas prioridades, sem consultar as áreas de negócio nem os executivos. A principal fragilidade de governança evidenciada é",
+  "options": [
+   "o excesso de padronização dos processos de atendimento",
+   "a ausência de controles de segurança nos servidores de produção",
+   "a duplicidade entre a auditoria interna e a gestão de riscos",
+   "a falta de engajamento das partes interessadas no direcionamento da TI"
+  ],
+  "correct_index": 3,
+  "explanation": "Governança exige que quem é afetado pela TI participe do direcionamento; quando a TI decide sozinha, as prioridades deixam de refletir as necessidades do negócio, o que caracteriza falha de engajamento das partes interessadas. O caso não fala de controles de segurança, de padronização excessiva nem de sobreposição entre auditoria e riscos.",
+  "pt_hash": "d0f7b4b206fdec42"
+ },
+ {
+  "id": "798124a8-66ce-36c6-b012-7857a79c5123",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "No COBIT 2019, EDM, APO, BAI, DSS e MEA são domínios. Qual afirmação descreve corretamente a relação entre domínios, objetivos e práticas?",
+  "options": [
+   "Domínios são níveis de maturidade, e cada objetivo corresponde a um nível de capacidade dos processos.",
+   "EDM e MEA são domínios de governança, e APO, BAI e DSS são práticas do domínio EDM.",
+   "Domínios são processos de TI, e EDM é o domínio de gestão responsável pelas operações diárias.",
+   "Cada domínio agrupa objetivos de governança ou de gestão, e cada objetivo reúne práticas e atividades."
+  ],
+  "correct_index": 3,
+  "explanation": "No COBIT 2019, os domínios agrupam objetivos de governança e gestão: EDM (avaliar, dirigir e monitorar) reúne objetivos de governança; APO, BAI, DSS e MEA reúnem objetivos de gestão. Cada objetivo contém práticas, com atividades associadas. Domínio não é processo nem nível de maturidade, EDM é de governança e não de gestão, e APO, BAI e DSS são domínios, não práticas de EDM.",
+  "pt_hash": "5193fd466bd73a2c"
+ },
+ {
+  "id": "8106b215-397d-c37e-fd31-8d9d63bb413c",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Qual alternativa lista apenas componentes do sistema de governança do COBIT 2019?",
+  "options": [
+   "Níveis de maturidade, ciclo PDCA, matriz RACI, plano de continuidade e indicadores de custo",
+   "Princípios e políticas, estruturas, fluxos de informação, cultura e pessoas",
+   "Catálogo de serviços, base de erros conhecidos, acordos de nível, CMDB e painel de incidentes",
+   "Processos, orçamento anual, contratos de suporte, relatórios de auditoria e metas financeiras"
+  ],
+  "correct_index": 1,
+  "explanation": "O sistema de governança do COBIT 2019 é formado por componentes como processos, estruturas organizacionais, princípios e políticas, fluxos de informação, cultura e comportamento, pessoas e competências, serviços e infraestrutura. As demais listas misturam instrumentos de medição, ferramentas gerais de gestão, artefatos contratuais ou artefatos de gestão de serviços do ITIL, que não são componentes definidos pelo COBIT.",
+  "pt_hash": "da847d3c3a0bea8c"
+ },
+ {
+  "id": "8e2c6961-cffb-19f3-af92-b4ac2cf1960e",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Em um balanced scorecard de TI, o indicador 'percentual de profissionais de TI com certificação técnica' pertence, em geral, à perspectiva de",
+  "options": [
+   "clientes, usuários e satisfação",
+   "aprendizado e crescimento",
+   "financeira, custo e retorno",
+   "processos internos e eficiência"
+  ],
+  "correct_index": 1,
+  "explanation": "A perspectiva de aprendizado e crescimento reúne indicadores sobre competências, capacitação e cultura da equipe, e a certificação técnica se enquadra nela. Processos internos medem a eficiência dos processos, clientes medem a satisfação e o atendimento, e a financeira mede custos e retorno.",
+  "pt_hash": "a979b9c2ae0ffa61"
+ },
+ {
+  "id": "95206203-4e8f-b50c-5041-e1258443ac3a",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "A norma ABNT NBR ISO/IEC 38500 trata, em termos gerais, de:",
+  "options": [
+   "Requisitos de um sistema de gestão da segurança da informação, com controles e certificação.",
+   "Princípios e modelo de governança de TI, orientando dirigentes a avaliar, dirigir e monitorar.",
+   "Boas práticas de gestão de serviços de TI, organizadas em cadeia de valor e práticas.",
+   "Requisitos para sistemas de gestão da qualidade em organizações de qualquer porte."
+  ],
+  "correct_index": 1,
+  "explanation": "A ISO/IEC 38500 define princípios de governança de TI e o modelo avaliar-dirigir-monitorar, voltado à alta direção, que responde pelo uso da TI. Requisitos de sistema de gestão da segurança da informação são da ISO/IEC 27001; a gestão de serviços em cadeia de valor e práticas é o ITIL 4; e os requisitos de gestão da qualidade são da ISO 9001.",
+  "pt_hash": "ceda9dbbdfbcf159"
+ },
+ {
+  "id": "acad552a-7afe-e991-f783-7ee2aed8d6c9",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Antes de adquirir uma nova plataforma, a organização compara alternativas, avalia custos, benefícios e riscos de curto e longo prazo e registra de forma transparente a decisão. Esse comportamento corresponde ao princípio da ISO/IEC 38500 chamado",
+  "options": [
+   "Estratégia",
+   "Aquisição",
+   "Conformidade",
+   "Desempenho"
+  ],
+  "correct_index": 1,
+  "explanation": "O princípio da Aquisição pede que as compras de TI se baseiem em análise apropriada e contínua, com decisões claras e transparentes sobre benefícios, custos e riscos. Desempenho trata de a TI atender ao negócio na qualidade exigida, Estratégia trata de planos coerentes com as metas do negócio, e Conformidade trata da aderência a leis e políticas internas.",
+  "pt_hash": "8b46545877731922"
+ },
+ {
+  "id": "ad617558-9314-240d-44b6-3427184e52ff",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "A gestão de riscos de TI, no contexto da governança, consiste em:",
+  "options": [
+   "Eliminar os riscos de TI por meio da aquisição de ferramentas de segurança adequadas ao ambiente.",
+   "Registrar os riscos que se concretizaram em incidentes, usando o histórico para orientar a resposta.",
+   "Transferir os riscos aos fornecedores por contrato, acompanhando o cumprimento das cláusulas contratuais.",
+   "Identificar, avaliar e tratar os riscos que ameaçam os objetivos, mantendo-os em nível aceitável."
+  ],
+  "correct_index": 3,
+  "explanation": "Gerir riscos é identificar, avaliar e tratar os riscos que ameaçam os objetivos, levando-os a um nível aceitável (apetite a risco) e monitorando-os. Eliminar todo risco com ferramentas é inviável; a transferência contratual não retira da organização a responsabilidade pelo risco; e registrar só os riscos já concretizados é postura reativa, que não previne nem prioriza.",
+  "pt_hash": "baf3ba0aa636cfe0"
+ },
+ {
+  "id": "aeee8e2f-8170-becb-49f3-0d5eb811d130",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Qual é o objetivo central da governança de TI em uma organização?",
+  "options": [
+   "Garantir que a TI gere valor ao negócio, com riscos aceitáveis e uso adequado dos recursos, alinhada aos objetivos estratégicos.",
+   "Adotar a tecnologia mais recente do mercado de forma prioritária, como meio de manter a TI competitiva perante concorrentes.",
+   "Concentrar as decisões de TI no departamento técnico, que conhece melhor os sistemas e pode decidir com agilidade.",
+   "Reduzir o custo de TI ao menor patamar possível, priorizando a economia imediata sobre os benefícios entregues ao negócio."
+  ],
+  "correct_index": 0,
+  "explanation": "A governança de TI busca alinhamento estratégico, entrega de valor, gestão de riscos, uso adequado de recursos e medição de desempenho. Adotar a tecnologia mais recente sem ligação com as metas da organização gera gasto sem valor; concentrar decisões na área técnica exclui negócio e alta direção, que definem as prioridades; e cortar custos a qualquer preço sacrifica a entrega de valor. Só a alternativa que une valor, risco aceitável, recursos e alinhamento descreve o objetivo central.",
+  "pt_hash": "18512d01f9341fe3"
+ },
+ {
+  "id": "b5ab61a9-99a1-afc5-a871-c386766c8531",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Uma empresa percebe que seus indicadores de TI mostram bom desempenho técnico (disponibilidade de 99,9%), mas as áreas de negócio reclamam que os sistemas não apoiam as novas estratégias comerciais. Qual conceito de governança está mais comprometido?",
+  "options": [
+   "Conformidade regulatória, pois a TI estaria descumprindo controles exigidos para o setor da empresa.",
+   "Gestão de recursos, pois equipes e orçamento de TI estariam mal dimensionados para atender o negócio.",
+   "Gestão de riscos, pois a TI não identificou as ameaças às novas estratégias comerciais da empresa.",
+   "Alinhamento estratégico entre TI e negócio, pois o bom desempenho técnico não apoia as estratégias comerciais."
+  ],
+  "correct_index": 3,
+  "explanation": "Há indicador técnico bom (disponibilidade de 99,9%), mas as áreas de negócio dizem que os sistemas não apoiam as novas estratégias: falta conexão entre TI e estratégia, isto é, falha de alinhamento estratégico. Nada no cenário indica dimensionamento inadequado de equipes ou orçamento, descumprimento de norma ou falha na identificação de ameaças; o problema é a TI entregar bom desempenho técnico desligado dos resultados de negócio.",
+  "pt_hash": "bf402091e288013d"
+ },
+ {
+  "id": "b5f0732a-3ef9-60f9-6bcb-89762cfce2a9",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "A diretoria percebe que investimentos em TI são aprovados sem que, depois, se verifique se os benefícios previstos no estudo de viabilidade foram realmente obtidos. A área de foco da governança de TI mais diretamente fragilizada é",
+  "options": [
+   "o alinhamento estratégico, por ausência de metas de negócio definidas",
+   "a gestão de recursos, por uso inadequado de pessoas e infraestrutura",
+   "a entrega de valor, por falta de acompanhamento da realização de benefícios",
+   "a gestão de riscos, por falta de identificação de ameaças aos ativos"
+  ],
+  "correct_index": 2,
+  "explanation": "Entrega de valor trata de assegurar que a TI produza os benefícios prometidos e de acompanhá-los após a aprovação do investimento; sem essa verificação, o valor não é gerenciado. Riscos tratam de ameaças e incertezas, recursos tratam da otimização de pessoas e infraestrutura, e alinhamento estratégico trata da coerência com as metas do negócio, que o enunciado não questiona.",
+  "pt_hash": "e1a304bb95e1d9ec"
+ },
+ {
+  "id": "ba4c67be-cc55-46c8-944b-50c0ce7ef0c4",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Qual situação ilustra atividade de gestão de TI, e não de governança?",
+  "options": [
+   "O conselho define o apetite a risco da organização para os sistemas críticos",
+   "O comitê executivo monitora se o portfólio entregou os benefícios prometidos",
+   "A diretoria avalia opções estratégicas e direciona os investimentos em TI",
+   "O gerente de TI planeja a migração e aloca a equipe para entregar o projeto aprovado"
+  ],
+  "correct_index": 3,
+  "explanation": "Gestão é planejar, construir, executar e controlar as atividades dentro do direcionamento definido; planejar a migração e alocar a equipe é trabalho do gerente. Definir apetite a risco, direcionar investimentos e monitorar benefícios do portfólio são atividades de avaliação, direcionamento e monitoramento, próprias da governança.",
+  "pt_hash": "18a16b7742334d6c"
+ },
+ {
+  "id": "ba91869a-5e37-ccc0-19bd-e2b1ba5a838c",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Nos níveis de capacidade de processos do COBIT 2019, o aumento do nível de capacidade de um processo indica:",
+  "options": [
+   "Maior número de ferramentas adquiridas pela área de TI, independentemente de como os processos são executados.",
+   "Processos executados de forma progressivamente mais previsível, definida e gerenciada, até serem medidos e otimizados.",
+   "Substituição gradual do planejamento por improvisação, o que aumenta a flexibilidade das equipes na execução.",
+   "Maior quantidade de profissionais na área de TI, já que a capacidade do processo depende do tamanho da equipe."
+  ],
+  "correct_index": 1,
+  "explanation": "Os níveis de capacidade do COBIT 2019 vão do processo incompleto ou ad hoc até o processo otimizado, passando por níveis em que ele é executado, gerenciado, estabelecido e previsível. Subir de nível significa processos mais definidos, medidos e controlados. Não depende do número de ferramentas nem de pessoas, e a improvisação corresponde aos níveis baixos, não aos altos.",
+  "pt_hash": "e0206791be09f7da"
+ },
+ {
+  "id": "d596cb10-d072-8c73-b0f5-bca9daac654a",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Quem detém a responsabilidade final pela governança de TI em uma organização?",
+  "options": [
+   "A equipe de suporte, que atende os usuários no primeiro nível",
+   "O gerente de infraestrutura, que mantém os servidores e a rede",
+   "O fornecedor terceirizado que presta os serviços de tecnologia",
+   "A alta administração, que direciona e monitora o uso da TI"
+  ],
+  "correct_index": 3,
+  "explanation": "A governança de TI é parte da governança corporativa: compete à alta administração (conselho ou diretoria) definir direção e monitorar resultados. Gerentes e equipes técnicas executam e reportam, e fornecedores entregam serviços contratados, mas nenhum deles assume a responsabilidade final por direcionar e prestar contas do uso da TI.",
+  "pt_hash": "a617a313d1e51df6"
+ },
+ {
+  "id": "d9c3d078-4293-8126-4ee3-0093ae4eb2a3",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Em governança corporativa de TI, qual é a principal diferença entre governança e gestão, conforme a distinção adotada em modelos como o COBIT?",
+  "options": [
+   "A governança avalia, dirige e monitora o direcionamento; a gestão planeja, constrói e executa as atividades para cumpri-lo.",
+   "A governança cuida da segurança da informação e a gestão cuida da infraestrutura e do atendimento aos usuários.",
+   "Governança e gestão são termos equivalentes no COBIT, distinguindo-se pelo porte da organização em que são aplicados.",
+   "A governança executa as atividades operacionais diárias da TI, enquanto a gestão avalia e dirige o rumo da organização."
+  ],
+  "correct_index": 0,
+  "explanation": "No COBIT, governança é papel do órgão de direção: avaliar, dirigir e monitorar. Gestão é planejar, construir, executar e monitorar as atividades dentro do direcionamento recebido. Atribuir à governança a operação diária e à gestão o rumo é erro de papéis; tratar os termos como equivalentes ignora que são atividades distintas, com responsáveis distintos; e dividi-los por área (segurança versus infraestrutura) confunde a distinção de papéis com a divisão temática da TI.",
+  "pt_hash": "82cfbb53a06eb218"
+ },
+ {
+  "id": "df9fb063-b355-c160-38b1-aba77446db96",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Na cascata de objetivos do COBIT 2019, as necessidades das partes interessadas são traduzidas em objetivos corporativos, depois em objetivos de ______ e, por fim, em objetivos de governança e gestão.",
+  "options": [
+   "capacidade",
+   "maturidade",
+   "alinhamento",
+   "conformidade"
+  ],
+  "correct_index": 2,
+  "explanation": "A cascata do COBIT 2019 parte das necessidades das partes interessadas, passa pelos objetivos corporativos e pelos objetivos de alinhamento (que relacionam o negócio à TI) e chega aos objetivos de governança e gestão. Maturidade e capacidade são medidas de desempenho de processos, e conformidade é um tema a tratar, não uma etapa intermediária da cascata.",
+  "pt_hash": "768142281797a48e"
+ },
+ {
+  "id": "e230f7bd-d3ad-d588-4938-3dc9fcebcb67",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Em um ano, 24 projetos de TI foram iniciados e 20 foram concluídos. Entre os concluídos, 15 atingiram os benefícios previstos. Qual é a taxa de realização de benefícios entre os projetos concluídos?",
+  "options": [
+   "83,3%",
+   "25,0%",
+   "75,0%",
+   "62,5%"
+  ],
+  "correct_index": 2,
+  "explanation": "A taxa de realização de benefícios mede os projetos que atingiram os benefícios em relação aos concluídos: 15 / 20 = 75%. Dividir por 24 (62,5%) inclui projetos ainda em andamento; 20 / 24 (83,3%) é a taxa de conclusão; 25% é a parcela de concluídos que não entregou o benefício (5 / 20).",
+  "pt_hash": "30617b48c0b448a4"
+ },
+ {
+  "id": "ec3fbd9a-9c85-1159-03c0-93d1611083d7",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "Em uma estrutura de governança, a separação entre quem decide as prioridades de TI e quem as executa contribui principalmente para:",
+  "options": [
+   "Aumento da velocidade de entrega, já que quem decide não precisa conhecer detalhes da execução dos serviços.",
+   "Prestação de contas e controle, evitando que um mesmo grupo decida, execute e avalie sem supervisão independente.",
+   "Redução da necessidade de indicadores, porque a separação de papéis já garante por si a qualidade dos resultados.",
+   "Eliminação dos riscos de TI, pois a execução passa a ser terceirizada a fornecedores especializados."
+  ],
+  "correct_index": 1,
+  "explanation": "A segregação de funções fortalece a prestação de contas (accountability) e os controles, pois ninguém decide, executa e avalia o próprio trabalho sem supervisão. Ela não aumenta por si a velocidade de entrega, não dispensa indicadores para acompanhar resultados e não elimina riscos nem implica terceirizar a execução.",
+  "pt_hash": "e4916ec4858bf6b6"
+ },
+ {
+  "id": "f778614b-251a-dbb0-8eb7-ab37c6ca004c",
+  "root": "Conceitos de governança e gestão de TI",
+  "prompt": "No COBIT, o que significa a cascata de objetivos (goals cascade)?",
+  "options": [
+   "Encadear os incidentes de serviço, de modo que cada falha gere automaticamente um novo chamado para a equipe de nível superior.",
+   "Ordenar os projetos de TI por data de início, concluindo primeiro os mais antigos antes de começar os demais.",
+   "Traduzir necessidades das partes interessadas em objetivos corporativos, de alinhamento e de governança e gestão.",
+   "Distribuir o orçamento de TI de cima para baixo, repassando verbas de cada departamento para o seguinte conforme a hierarquia."
+  ],
+  "correct_index": 2,
+  "explanation": "A cascata de objetivos liga as necessidades das partes interessadas aos objetivos corporativos, de alinhamento e aos objetivos de governança e gestão, garantindo rastreabilidade entre estratégia e TI. Não se trata de repasse de verbas, de escalonamento de incidentes nem de ordenação cronológica de projetos.",
+  "pt_hash": "d7ce0ef3e703a27a"
+ },
+ {
+  "id": "2a8da7e4-a0cc-3649-73b9-8017d1bdee83",
+  "root": "Conceitos e princípios arquivísticos",
+  "prompt": "Um escritório particular de advocacia mantém, em meio digital e em papel, os documentos que produz e recebe na prestação de seus serviços. À luz da Lei nº 8.159/1991, esse material",
+  "options": [
+   "constitui arquivo depois que o material for recolhido a uma instituição arquivística pública, que o reconhece como tal",
+   "não constitui arquivo, pois a lei trata como arquivo os conjuntos de documentos produzidos por órgãos e entidades públicas",
+   "não constitui arquivo, pois a lei alcança os documentos produzidos em suporte de papel, e não os digitais ou de outra natureza documental",
+   "constitui arquivo, pois a lei inclui os conjuntos de documentos de entidades privadas e de pessoas físicas, em qualquer suporte"
+  ],
+  "correct_index": 3,
+  "explanation": "O art. 2º define arquivos como conjuntos de documentos produzidos e recebidos por órgãos públicos, instituições de caráter público, entidades privadas e pessoas físicas, em razão de suas atividades e em qualquer suporte. Por isso o escritório tem arquivo. A restrição ao setor público, ao papel ou ao recolhimento prévio não consta da definição legal.",
+  "pt_hash": "6da47b95235322f8"
+ },
+ {
+  "id": "2d18c99c-1940-1df2-8ff4-bd929f9b3d55",
+  "root": "Conceitos e princípios arquivísticos",
+  "prompt": "Uma cidadã solicita a um órgão público informações de interesse coletivo constantes de seus arquivos. À luz da Lei nº 8.159/1991, como deve ser tratado o pedido?",
+  "options": [
+   "Só é possível depois da transferência do documento para o arquivo permanente da própria instituição",
+   "Depende da demonstração de vínculo funcional com o órgão, por serem os arquivos de uso interno",
+   "É livre e sem ressalvas, pois a informação arquivada não pode ser protegida por nenhum tipo de sigilo",
+   "É assegurado a todos, com ressalva do sigilo imprescindível à segurança da sociedade e do Estado"
+  ],
+  "correct_index": 3,
+  "explanation": "A lei garante a todos o direito de receber informações de interesse particular, coletivo ou geral, com a ressalva do sigilo imprescindível à segurança da sociedade e do Estado e à intimidade, vida privada, honra e imagem. Exigir vínculo funcional nega esse direito geral. Dizer que não há exceções ignora a ressalva expressa. Condicionar o acesso ao recolhimento ao permanente cria requisito que o texto não prevê.",
+  "pt_hash": "6821ec7427b4f394"
+ },
+ {
+  "id": "343bfe85-ac7b-6de2-6b74-0bc7b3c0b970",
+  "root": "Conceitos e princípios arquivísticos",
+  "prompt": "Segundo a Lei nº 8.159/1991, assinale a afirmação correta sobre os arquivos públicos.",
+  "options": [
+   "Conjuntos mantidos pelo Poder Executivo federal, pois os demais entes federados não podem criar arquivos próprios",
+   "Documentos de entidades privadas que tenham mais de trinta anos de existência e valor cultural",
+   "Conjuntos de documentos produzidos e recebidos por órgãos públicos das esferas federal, estadual, distrital e municipal",
+   "Documentos já declarados de valor permanente por uma instituição arquivística pública competente"
+  ],
+  "correct_index": 2,
+  "explanation": "O conceito de arquivo público abrange a produção e o recebimento de documentos pelos órgãos públicos de todas as esferas federativas, no exercício de suas funções. Restringir ao Executivo federal desconsidera estados, Distrito Federal e municípios. Entidades privadas não se enquadram, salvo as que gerenciam serviços públicos, e isso não depende de idade do acervo. A condição de público não exige declaração de valor permanente.",
+  "pt_hash": "54f2670126fce94e"
+ },
+ {
+  "id": "34ad23f4-8caf-154d-bf73-dfad55c31c92",
+  "root": "Conceitos e princípios arquivísticos",
+  "prompt": "Segundo a Lei nº 8.159/1991, aquele que desfigurar ou destruir documentos de valor permanente ou considerados de interesse público e social:",
+  "options": [
+   "responde somente na esfera civil, mediante reparação por perdas e danos ao Estado.",
+   "responde apenas administrativamente, pois a lei remete a sanção penal a norma específica sobre crimes contra o patrimônio.",
+   "fica sujeito à responsabilidade penal, civil e administrativa, na forma da legislação em vigor.",
+   "só responde se a destruição for dolosa, ficando isento de qualquer sanção quando houver apenas negligência."
+  ],
+  "correct_index": 2,
+  "explanation": "O art. 25 sujeita quem desfigurar ou destruir documentos de valor permanente ou de interesse público e social à responsabilidade penal, civil e administrativa, conforme a legislação em vigor. Limitar a uma só esfera (administrativa ou civil) contraria a previsão de cumulação, e o dispositivo não condiciona a responsabilidade ao dolo.",
+  "pt_hash": "2fdba3364e780529"
+ },
+ {
+  "id": "4b19592b-4e7d-de9c-a990-d4974395da84",
+  "root": "Conceitos e princípios arquivísticos",
+  "prompt": "De acordo com a Lei nº 8.159/1991, consideram-se arquivos:",
+  "options": [
+   "os conjuntos de documentos produzidos e recebidos por órgãos públicos, instituições de caráter público e entidades privadas, em decorrência do exercício de atividades específicas, bem como por pessoa física, qualquer que seja o suporte.",
+   "os conjuntos de documentos produzidos por pessoas jurídicas de direito público, em decorrência de suas atividades-fim, qualquer que seja o suporte da informação ou a natureza dos documentos.",
+   "os conjuntos de documentos de valor permanente recolhidos às instituições arquivísticas públicas, depois de cumpridos os prazos de guarda nas fases corrente e intermediária.",
+   "os conjuntos de documentos em suporte papel produzidos e recebidos por órgãos públicos federais, estaduais e municipais, no exercício de suas funções administrativas e legislativas."
+  ],
+  "correct_index": 0,
+  "explanation": "O art. 2º da Lei 8.159/1991 define arquivos como os conjuntos de documentos produzidos e recebidos por órgãos públicos, instituições de caráter público e entidades privadas, em decorrência de atividades específicas, e também por pessoa física, qualquer que seja o suporte. «os conjuntos de documentos produzidos por pessoas jurídicas de direito público, em decorrência de suas atividades-fim, qualquer que seja o suporte da informação ou a natureza dos documentos» está errada: restringe o produtor a pessoas jurídicas de direito público. «os conjuntos de documentos de valor permanente recolhidos às instituições arquivísticas públicas, depois de cumpridos os prazos de guarda nas fases corrente e intermediária» está errada: descreve o arquivo permanente, apenas uma fase. «os conjuntos de documentos em suporte papel produzidos e recebidos por órgãos públicos federais, estaduais e municipais, no exercício de suas funções administrativas e legislativas» está errada: limita o suporte ao papel e o produtor ao poder público.",
+  "pt_hash": "278a2d003035af68"
+ },
+ {
+  "id": "4d200f9c-e51b-386a-5370-2309ff0f637b",
+  "root": "Conceitos e princípios arquivísticos",
+  "prompt": "Sobre arquivos privados, a Lei nº 8.159/1991 prevê que eles",
+  "options": [
+   "podem ser identificados pelo Poder Público como de interesse público e social, se forem fontes relevantes para a história e o desenvolvimento científico nacional",
+   "tornam-se de interesse público e social por declaração do próprio proprietário, que dispensa qualquer manifestação do Poder Público sobre o assunto",
+   "são de interesse público e social quando produzidos por pessoa jurídica de direito privado de grande porte e longa existência no país",
+   "passam a ser arquivos públicos assim que reunidos em instituição arquivística, independentemente da origem e da relevância dos documentos"
+  ],
+  "correct_index": 0,
+  "explanation": "O art. 12 diz que arquivos privados podem ser identificados pelo Poder Público como de interesse público e social, quando constituem conjuntos de fontes relevantes para a história e o desenvolvimento científico nacional. A identificação cabe ao Poder Público, não ao dono; o depósito em instituição não muda a natureza privada; e o tipo de produtor não é o critério.",
+  "pt_hash": "0ed5fd52dba55373"
+ },
+ {
+  "id": "54057965-ca76-7750-7763-00114dd0a4e8",
+  "root": "Conceitos e princípios arquivísticos",
+  "prompt": "Segundo a Lei nº 8.159/1991, os documentos produzidos e recebidos por uma empresa privada são considerados públicos quando:",
+  "options": [
+   "a empresa é encarregada da gestão de serviço público e os produz ou recebe no exercício dessas atividades.",
+   "a empresa tem sede em prédio pertencente ao poder público, o que atribui natureza pública a todo o acervo ali produzido.",
+   "a empresa fornece bens ou serviços ao governo por meio de contrato administrativo, ainda que sem relação com serviço público.",
+   "a empresa recebe incentivo fiscal do governo, pois o benefício torna públicos todos os documentos produzidos por ela."
+  ],
+  "correct_index": 0,
+  "explanation": "O art. 7º, § 1º, considera públicos também os documentos de entidades privadas encarregadas da gestão de serviços públicos, no exercício dessas atividades. Ser fornecedora do governo, receber incentivo fiscal ou ocupar imóvel público não transforma o acervo em público, porque o critério legal é a gestão de serviço público e a atividade correspondente.",
+  "pt_hash": "723402e40829cc07"
+ },
+ {
+  "id": "56594674-a7f0-dadf-8025-06306fbbab71",
+  "root": "Conceitos e princípios arquivísticos",
+  "prompt": "Sobre a responsabilidade do Poder Público quanto aos documentos de arquivo, a Lei nº 8.159/1991 estabelece que:",
+  "options": [
+   "A proteção especial cabe apenas às entidades privadas, que mantêm arquivos de interesse cultural",
+   "É dever do Poder Público a gestão documental e a proteção especial aos documentos de arquivos",
+   "A guarda de documentos é faculdade do administrador, que decide caso a caso o que preservar",
+   "A gestão documental é atribuição exclusiva do arquivo nacional, vedada aos demais órgãos públicos"
+  ],
+  "correct_index": 1,
+  "explanation": "O texto legal impõe ao Poder Público o dever de gestão documental e de proteção especial, o que afasta a ideia de simples faculdade. Atribuir a proteção só ao setor privado inverte a regra. Já a gestão não é exclusiva de um órgão central: os órgãos produtores participam dela, e as instituições arquivísticas recebem e administram a documentação em suas esferas.",
+  "pt_hash": "76646829f2a3be10"
+ },
+ {
+  "id": "637dce0d-b102-d053-1f80-95d435c4e97e",
+  "root": "Conceitos e princípios arquivísticos",
+  "prompt": "Os herdeiros de um escritor querem vender o arquivo pessoal dele a um colecionador no exterior, em lotes separados. O Poder Público já havia identificado o arquivo como de interesse público e social. Segundo a Lei nº 8.159/1991, a venda nessas condições",
+  "options": [
+   "é possível para o exterior, desde que o Poder Público abra mão de seu direito de preferência na compra do conjunto",
+   "é possível, desde que o preço ofertado seja superior ao da avaliação feita por instituição arquivística oficial",
+   "não é possível: o arquivo não pode ser alienado com dispersão ou perda da unidade documental, nem transferido ao exterior",
+   "é possível, pois o arquivo continua privado e seus proprietários dispõem livremente dele como de qualquer bem"
+  ],
+  "correct_index": 2,
+  "explanation": "Pelo art. 13, os arquivos privados identificados como de interesse público e social não podem ser alienados com dispersão ou perda da unidade documental, nem transferidos para o exterior; na alienação, o Poder Público tem preferência. Por isso a venda em lotes e para fora do país não é admitida. O preço e a natureza privada do dono não afastam a restrição.",
+  "pt_hash": "5772972dcb712bb2"
+ },
+ {
+  "id": "6954b59d-c2e4-4270-95c8-65904931de78",
+  "root": "Conceitos e princípios arquivísticos",
+  "prompt": "Para a Lei nº 8.159/1991, a gestão de documentos abrange:",
+  "options": [
+   "Procedimentos e operações técnicas de produção, tramitação, uso, avaliação e arquivamento até a destinação final",
+   "Conjunto de ações restritas ao arquivamento físico dos documentos, após a conclusão do processo administrativo",
+   "Conjunto de ações de restauração dos documentos históricos, executadas pela instituição de cada esfera",
+   "Conjunto de ações voltadas à digitalização dos acervos, com o objetivo de reduzir o espaço ocupado"
+  ],
+  "correct_index": 0,
+  "explanation": "A gestão de documentos é o conjunto de procedimentos e operações técnicas ligados ao ciclo documental, da produção ao destino final, que pode ser eliminação ou recolhimento para guarda permanente. Reduzi-la ao arquivamento ignora produção e tramitação. Digitalização é uma técnica possível, não o conceito. Restauração é ação de preservação, que não esgota a gestão.",
+  "pt_hash": "ae7a184337481de1"
+ },
+ {
+  "id": "a18830f7-a9d3-d0ae-0f95-9212a6f5d911",
+  "root": "Conceitos e princípios arquivísticos",
+  "prompt": "De acordo com a Lei nº 8.159/1991, o que são arquivos privados?",
+  "options": [
+   "Documentos de empresas que ficam dispensados de qualquer política de arquivo por serem de direito privado",
+   "Conjuntos de documentos produzidos ou recebidos por pessoas físicas ou jurídicas no exercício de suas atividades",
+   "Acervos pessoais de interesse coletivo que não podem ser declarados de interesse público ou social em hipótese alguma",
+   "Documentos de órgãos públicos cuja consulta foi restringida por decisão fundamentada da chefia do setor"
+  ],
+  "correct_index": 1,
+  "explanation": "A lei conceitua arquivos privados pela origem: documentos produzidos ou recebidos por pessoas físicas ou jurídicas de direito privado em suas atividades. Restrição de acesso a documento público não o transforma em privado. A legislação admite a identificação de arquivos privados como de interesse público e social. Ser privado não significa estar à margem da política nacional de arquivos.",
+  "pt_hash": "0e1dddf86e0f94f3"
+ },
+ {
+  "id": "a2583342-0be8-e5d1-84b9-f3f873199598",
+  "root": "Conceitos e princípios arquivísticos",
+  "prompt": "De acordo com a Lei nº 8.159/1991, o que se entende por arquivos?",
+  "options": [
+   "Conjuntos de documentos bibliográficos adquiridos por instituições para consulta do público em geral",
+   "Conjuntos de documentos que já cumpriram o prazo administrativo e têm valor histórico reconhecido",
+   "Conjuntos de documentos em papel guardados por órgãos públicos em prédios construídos para essa finalidade",
+   "Conjuntos de documentos produzidos ou recebidos por órgãos, instituições e pessoas, em qualquer suporte"
+  ],
+  "correct_index": 3,
+  "explanation": "A lei define arquivos de modo abrangente, alcançando documentos produzidos ou recebidos por entes públicos, instituições de caráter público, entidades privadas e pessoas físicas, em qualquer suporte. A restrição ao papel contraria a expressão independentemente do suporte. Limitar a documentos históricos exclui os correntes e intermediários. Acervo bibliográfico adquirido é outra natureza, não o conceito de arquivo.",
+  "pt_hash": "82ef2c1d7d0f0d8e"
+ },
+ {
+  "id": "ac4d80f4-5d20-f132-2ff4-329be0184dc0",
+  "root": "Conceitos e princípios arquivísticos",
+  "prompt": "Uma autarquia estadual foi extinta por lei e não teve sucessora. Segundo a Lei nº 8.159/1991, a documentação que ela produziu e recebeu deve ser",
+  "options": [
+   "mantida sob a guarda dos antigos dirigentes da autarquia, que respondem pelos atos praticados e conhecem os documentos",
+   "recolhida à instituição arquivística pública, pois a cessação das atividades implica recolhimento ou transferência à sucessora",
+   "transferida a uma entidade privada, que passa a ser proprietária do acervo e responsável por sua guarda e conservação",
+   "destruída por ato do liquidante, pois sem o produtor o conjunto perde o valor administrativo e a utilidade para o Estado e a sociedade"
+  ],
+  "correct_index": 1,
+  "explanation": "O art. 7º, § 2º, determina que a cessação de atividades de instituições públicas e de caráter público implica o recolhimento da documentação à instituição arquivística pública ou sua transferência à instituição sucessora. A destruição exigiria avaliação e autorização; a guarda por ex-dirigentes e a entrega a entidade privada não têm respaldo legal.",
+  "pt_hash": "2f78434433a57e8c"
+ },
+ {
+  "id": "d508e85a-ae40-109d-7118-13a45c47b8c7",
+  "root": "Conceitos e princípios arquivísticos",
+  "prompt": "O Conselho Nacional de Arquivos (Conarq), criado pela Lei nº 8.159/1991, é",
+  "options": [
+   "entidade privada sem fins lucrativos, que certifica a autenticidade dos arquivos de pessoas físicas e jurídicas do país",
+   "órgão vinculado ao Arquivo Nacional, que define a política nacional de arquivos e é órgão central do Sistema Nacional de Arquivos",
+   "órgão do Poder Judiciário, que decide sobre a eliminação de documentos de todos os poderes da República e dos entes federados brasileiros",
+   "unidade interna do Arquivo Nacional, que guarda os documentos permanentes do Poder Executivo Federal e de suas autarquias"
+  ],
+  "correct_index": 1,
+  "explanation": "O art. 26 cria o Conarq como órgão vinculado ao Arquivo Nacional, responsável por definir a política nacional de arquivos e órgão central do Sinar. Não é órgão do Judiciário nem decide eliminações; a guarda dos documentos do Executivo Federal cabe ao Arquivo Nacional; e não se trata de entidade privada certificadora.",
+  "pt_hash": "0eec943a7ae9d05e"
+ }
+]
