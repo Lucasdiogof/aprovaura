@@ -1,0 +1,123 @@
+{
+ "resumo": {
+  "itens_revisados": 60,
+  "itens_com_problema_critico": 1,
+  "taxa_critico": 0.0167,
+  "itens_com_algum_problema": 12,
+  "observacao": "Numeros, formulas, funcoes de planilha localizadas, SQL, pseudocodigo, termos tecnicos e conteudo das explicacoes foram fieis; nenhuma traducao revela a resposta nem omite conteudo. Unico critico: palavra PT residual em ES."
+ },
+ "achados": [
+  {
+   "id": "dbda181e-e3af-7969-b153-18c7cd93d075",
+   "locale": "es",
+   "gravidade": "critico",
+   "problema": "Palavra portuguesa \"indivíduos\" (com acento) não traduzida nas 4 opções e na explicação (5 ocorrências).",
+   "correcao_sugerida": "Trocar \"indivíduos\" por \"individuos\" nas opções e na explicação."
+  },
+  {
+   "id": "a421581d-9948-52b6-11ef-ab71d89fefdf",
+   "locale": "es",
+   "gravidade": "menor",
+   "problema": "Na explicação, \"status\" traduzido como \"estado\" (\"Filas con estado 'aberto'\"), mas a coluna/identificador SQL permanece \"status\".",
+   "correcao_sugerida": "Usar \"Filas con status 'aberto'\" para coincidir com o nome da coluna."
+  },
+  {
+   "id": "aa8734f3-3fea-b873-9bf1-a380bed83e4b",
+   "locale": "es",
+   "gravidade": "menor",
+   "problema": "Na explicação, \"status\" traduzido como \"estado\" (\"Filas con estado 'aberto'\"), mas a coluna/identificador SQL permanece \"status\".",
+   "correcao_sugerida": "Usar \"Filas con status 'aberto'\" para coincidir com o nome da coluna."
+  },
+  {
+   "id": "b35d791c-61f9-6370-3151-fd3b316945c9",
+   "locale": "es",
+   "gravidade": "menor",
+   "problema": "Na explicação, \"status\" traduzido como \"estado\" (\"Filas con estado 'aberto'\"), mas a coluna/identificador SQL permanece \"status\".",
+   "correcao_sugerida": "Usar \"Filas con status 'aberto'\" para coincidir com o nome da coluna."
+  },
+  {
+   "id": "83c7e6bb-96e0-0002-270c-25c55806a1ee",
+   "locale": "es",
+   "gravidade": "menor",
+   "problema": "Na explicação, \"status\" traduzido como \"estado\" (\"Filas con estado 'aberto'\"), mas a coluna/identificador SQL permanece \"status\".",
+   "correcao_sugerida": "Usar \"Filas con status 'aberto'\" para coincidir com o nome da coluna."
+  },
+  {
+   "id": "777bdc76-a6c7-baf0-5f2b-31d44d9f3483",
+   "locale": "es",
+   "gravidade": "menor",
+   "problema": "Na explicação, \"status\" traduzido como \"estado\" (\"Filas con estado 'aberto'\"), mas a coluna/identificador SQL permanece \"status\".",
+   "correcao_sugerida": "Usar \"Filas con status 'aberto'\" para coincidir com o nome da coluna."
+  },
+  {
+   "id": "abbc55fc-e2eb-2285-2e1f-ffd2a4ab7f12",
+   "locale": "es",
+   "gravidade": "menor",
+   "problema": "Na explicação, \"status\" traduzido como \"estado\" (\"Filas con estado 'aberto'\"), mas a coluna/identificador SQL permanece \"status\".",
+   "correcao_sugerida": "Usar \"Filas con status 'aberto'\" para coincidir com o nome da coluna."
+  },
+  {
+   "id": "c9b11ca1-c66d-b6fc-a0be-ba7340932003",
+   "locale": "es",
+   "gravidade": "menor",
+   "problema": "\"butacas\" regionalista (mais comum na Espanha/México).",
+   "correcao_sugerida": "Usar \"asientos\"."
+  },
+  {
+   "id": "df98245b-72ef-d485-1de4-a09e607f2de8",
+   "locale": "es",
+   "gravidade": "menor",
+   "problema": "\"ayuntamiento\" é regional (Espanha); espanhol neutro prefere termo geral.",
+   "correcao_sugerida": "Usar \"municipalidad\" ou \"alcaldía\"/\"gobierno municipal\"."
+  },
+  {
+   "id": "b9cbe573-e91b-7bc3-62bd-0262e9f987a9",
+   "locale": "es",
+   "gravidade": "menor",
+   "problema": "\"sobra\" traduzido como \"saldo\": perde o sentido de excedente do orçamento.",
+   "correcao_sugerida": "Usar \"sobrante\" ou \"excedente mensual del presupuesto\"."
+  },
+  {
+   "id": "45c0e5b1-822c-874b-54c6-4851d9370eaa",
+   "locale": "en",
+   "gravidade": "menor",
+   "problema": "Frase final/conector da explicação difere do padrão dos demais itens (ex.: \"arise from\"/\"question\"/\"errors\"; ES \"proceden\"/\"Comprobar\"); sem perda de sentido, só inconsistência de estilo.",
+   "correcao_sugerida": "Padronizar com \"result from\"/\"problem\"/\"mistakes\"; ES \"provienen\"/\"Identificar\"."
+  },
+  {
+   "id": "45c0e5b1-822c-874b-54c6-4851d9370eaa",
+   "locale": "es",
+   "gravidade": "menor",
+   "problema": "Frase final/conector da explicação difere do padrão dos demais itens (ex.: \"arise from\"/\"question\"/\"errors\"; ES \"proceden\"/\"Comprobar\"); sem perda de sentido, só inconsistência de estilo.",
+   "correcao_sugerida": "Padronizar com \"result from\"/\"problem\"/\"mistakes\"; ES \"provienen\"/\"Identificar\"."
+  },
+  {
+   "id": "dbda181e-e3af-7969-b153-18c7cd93d075",
+   "locale": "en",
+   "gravidade": "menor",
+   "problema": "Frase final/conector da explicação difere do padrão dos demais itens (ex.: \"arise from\"/\"question\"/\"errors\"; ES \"proceden\"/\"Comprobar\"); sem perda de sentido, só inconsistência de estilo.",
+   "correcao_sugerida": "Padronizar com \"result from\"/\"problem\"/\"mistakes\"; ES \"provienen\"/\"Identificar\"."
+  },
+  {
+   "id": "dbda181e-e3af-7969-b153-18c7cd93d075",
+   "locale": "es",
+   "gravidade": "menor",
+   "problema": "Frase final/conector da explicação difere do padrão dos demais itens (ex.: \"arise from\"/\"question\"/\"errors\"; ES \"proceden\"/\"Comprobar\"); sem perda de sentido, só inconsistência de estilo.",
+   "correcao_sugerida": "Padronizar com \"result from\"/\"problem\"/\"mistakes\"; ES \"provienen\"/\"Identificar\"."
+  },
+  {
+   "id": "3cd200a9-8b6d-421d-984a-fb081e1110b4",
+   "locale": "en",
+   "gravidade": "menor",
+   "problema": "Frase final/conector da explicação difere do padrão dos demais itens (ex.: \"arise from\"/\"question\"/\"errors\"; ES \"proceden\"/\"Comprobar\"); sem perda de sentido, só inconsistência de estilo.",
+   "correcao_sugerida": "Padronizar com \"result from\"/\"problem\"/\"mistakes\"; ES \"provienen\"/\"Identificar\"."
+  },
+  {
+   "id": "3cd200a9-8b6d-421d-984a-fb081e1110b4",
+   "locale": "es",
+   "gravidade": "menor",
+   "problema": "Frase final/conector da explicação difere do padrão dos demais itens (ex.: \"arise from\"/\"question\"/\"errors\"; ES \"proceden\"/\"Comprobar\"); sem perda de sentido, só inconsistência de estilo.",
+   "correcao_sugerida": "Padronizar com \"result from\"/\"problem\"/\"mistakes\"; ES \"provienen\"/\"Identificar\"."
+  }
+ ]
+}

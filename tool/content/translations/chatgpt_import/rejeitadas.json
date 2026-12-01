@@ -1,0 +1,779 @@
+[
+{
+"id": "4fe60aeb-1e0b-eb49-9e12-a5b118370473",
+"lote": "chatgpt-cpub-030.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "On December 31, a public entity reported financial assets of R$ 520,000.00, permanent assets of R$ 700,000.00, financial liabilities of R$ 380,000.00 and permanent liabilities of R$ 200,000.00. Disregarding transferred additional appropriation balances and linked credit operations, what is the financial surplus determined in the balance sheet under Law No. 4,320/1964?",
+"options": [
+"R$ 140,000.00",
+"R$ 320,000.00",
+"R$ 500,000.00",
+"R$ 640,000.00"
+],
+"explanation": "Article 43, paragraph 2, of Law 4,320/1964 defines the financial surplus as the positive difference between financial assets and financial liabilities: 520,000 minus 380,000, equal to 140,000. R$ 640,000.00 is net assets (1,220,000 in total assets minus 580,000 in total liabilities); R$ 500,000.00 is the difference between the permanent groups (700,000 minus 200,000); R$ 320,000.00 mixes permanent assets with financial liabilities. None of these compares the financial groups."
+},
+{
+"locale": "es",
+"prompt": "El 31 de diciembre, una entidad determinó un activo financiero de R$ 520.000,00, un activo permanente de R$ 700.000,00, un pasivo financiero de R$ 380.000,00 y un pasivo permanente de R$ 200.000,00. Sin considerar los saldos de créditos adicionales transferidos ni las operaciones de crédito vinculadas, ¿cuál es el superávit financiero determinado en el balance patrimonial según la Ley n.º 4.320/1964?",
+"options": [
+"R$ 140.000,00",
+"R$ 320.000,00",
+"R$ 500.000,00",
+"R$ 640.000,00"
+],
+"explanation": "El art. 43, § 2, de la Ley 4.320/1964 define el superávit financiero como la diferencia positiva entre el activo financiero y el pasivo financiero: 520.000 menos 380.000, igual a 140.000. R$ 640.000,00 es el saldo patrimonial (1.220.000 de activo total menos 580.000 de pasivo total); R$ 500.000,00 es la diferencia entre los grupos permanentes (700.000 menos 200.000); R$ 320.000,00 mezcla el activo permanente con el pasivo financiero. Ninguno de estos compara los grupos financieros."
+}
+],
+"why": [
+"en:numeros",
+"es:numeros"
+]
+},
+{
+"id": "bc700289-73c5-ea19-e756-79524c910f2a",
+"lote": "chatgpt-est-recover-035.json",
+"status": "blocked_pending_source_editorial_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "A municipal government wants to estimate the proportion of residents of a city of 200,000 inhabitants who support building a bridge. Which data collection plan would in principle produce the most representative sample?",
+"options": [
+"Interview 1,500 residents selected from neighbors of the construction site, as they are most affected",
+"Randomly select 1,500 addresses from the municipal property register and interview one resident at each",
+"Interview 1,500 people passing the entrance to the city's largest shopping mall on a Saturday afternoon",
+"Share a survey link on social media and use the first 1,500 voluntary responses received"
+],
+"explanation": "Representativeness comes from random selection: if all residents have a known chance of inclusion, random selection avoids selection bias, and the property register covers the entire city. Collection at the mall reaches only people who visit that place at that time. A voluntary survey gathers those with access and an interest in responding (self-selection). Finally, interviewing only neighbors of the construction site reflects the views of a particular group, not the entire city, even with 1,500 responses: a large sample does not correct bias."
+},
+{
+"locale": "es",
+"prompt": "Un ayuntamiento quiere estimar la proporción de habitantes de una ciudad de 200 mil habitantes que apoya la construcción de un puente. ¿Cuál de los planes de recogida de datos produce, en principio, la muestra más representativa de la población?",
+"options": [
+"Entrevistar a 1.500 residentes elegidos entre los vecinos de la obra, por ser los más afectados",
+"Sortear 1.500 direcciones al azar en el registro de inmuebles del municipio y entrevistar a un residente de cada una",
+"Entrevistar a 1.500 personas que pasan, un sábado por la tarde, por la entrada del mayor centro comercial de la ciudad",
+"Difundir un enlace de encuesta en redes sociales y utilizar las primeras 1.500 respuestas voluntarias recibidas"
+],
+"explanation": "La representatividad proviene del sorteo: si todos los residentes tienen una probabilidad conocida de inclusión, el azar evita el sesgo de selección y el registro de inmuebles abarca toda la ciudad. La recogida en el centro comercial solo alcanza a quienes frecuentan ese lugar a esa hora. La encuesta voluntaria reúne a quienes tienen acceso e interés en responder (autoselección). Por último, entrevistar solo a vecinos de la obra refleja la opinión de un grupo específico y no de toda la ciudad, aun con 1.500 respuestas: un tamaño grande no corrige el sesgo."
+}
+],
+"why": [
+"en:numeros"
+]
+},
+{
+"id": "0eb22d89-ff6e-958a-b451-bb2328167424",
+"lote": "chatgpt-fin-011.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "A loan of R$ 36,000 is repaid in 12 monthly installments under the Constant Amortization System (SAC), with interest of 1% per month on the outstanding balance; the first installment is due one month after signing. What is the amount of installment 4?",
+"options": [
+"R$ 3,270.00",
+"R$ 3,198.56",
+"R$ 3,360.00",
+"R$ 3,000.00"
+],
+"explanation": "Solution: Amortization = 36,000/12 = 3,000.00; balance before installment 4 = 27,000.00; interest = 270.00; installment = 3,270.00. The correct value is R$ 3,270.00. The other values result from common reasoning errors: R$ 3,360.00 comes from someone who calculated interest on the initial balance (first installment amount); R$ 3,000.00 comes from someone who reported only amortization, without interest; R$ 3,198.56 comes from someone who used the fixed installment of the Price system. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+},
+{
+"locale": "es",
+"prompt": "Un préstamo de R$ 36.000 se paga en 12 cuotas mensuales mediante el Sistema de Amortización Constante (SAC), con intereses del 1% mensual sobre el saldo pendiente; la primera cuota vence un mes después de la contratación. ¿Cuál es el importe de la cuota 4?",
+"options": [
+"R$ 3.270,00",
+"R$ 3.198,56",
+"R$ 3.360,00",
+"R$ 3.000,00"
+],
+"explanation": "Resolución: Amortización = 36.000/12 = 3.000,00; saldo antes de la cuota 4 = 27.000,00; intereses = 270,00; cuota = 3.270,00. El valor correcto es R$ 3.270,00. Los demás valores provienen de errores comunes de razonamiento: R$ 3.360,00 resulta de quien calculó los intereses sobre el saldo inicial (importe de la primera cuota); R$ 3.000,00 resulta de quien indicó solo la amortización, sin intereses; R$ 3.198,56 resulta de quien usó la cuota fija del sistema francés (Price). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+}
+],
+"why": [
+"en:numeros",
+"es:numeros"
+]
+},
+{
+"id": "3559f260-dbc3-4cf8-2860-3fd042702fbb",
+"lote": "chatgpt-fin-011.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "A loan of R$ 12,000 is repaid in 24 monthly installments under the Constant Amortization System (SAC), with interest of 2% per month on the outstanding balance; the first installment is due one month after signing. What is the amount of installment 4?",
+"options": [
+"R$ 710.00",
+"R$ 740.00",
+"R$ 500.00",
+"R$ 634.45"
+],
+"explanation": "Solution: Amortization = 12,000/24 = 500.00; balance before installment 4 = 10,500.00; interest = 210.00; installment = 710.00. The correct value is R$ 710.00. The other values result from common reasoning errors: R$ 740.00 comes from someone who calculated interest on the initial balance (first installment amount); R$ 500.00 comes from someone who reported only amortization, without interest; R$ 634.45 comes from someone who used the fixed installment of the Price system. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+},
+{
+"locale": "es",
+"prompt": "Un préstamo de R$ 12.000 se paga en 24 cuotas mensuales mediante el Sistema de Amortización Constante (SAC), con intereses del 2% mensual sobre el saldo pendiente; la primera cuota vence un mes después de la contratación. ¿Cuál es el importe de la cuota 4?",
+"options": [
+"R$ 710,00",
+"R$ 740,00",
+"R$ 500,00",
+"R$ 634,45"
+],
+"explanation": "Resolución: Amortización = 12.000/24 = 500,00; saldo antes de la cuota 4 = 10.500,00; intereses = 210,00; cuota = 710,00. El valor correcto es R$ 710,00. Los demás valores provienen de errores comunes de razonamiento: R$ 740,00 resulta de quien calculó los intereses sobre el saldo inicial (importe de la primera cuota); R$ 500,00 resulta de quien indicó solo la amortización, sin intereses; R$ 634,45 resulta de quien usó la cuota fija del sistema francés (Price). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+}
+],
+"why": [
+"en:numeros",
+"es:numeros"
+]
+},
+{
+"id": "57025dc9-fb66-f8c3-5880-f2d73b2e640f",
+"lote": "chatgpt-fin-011.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "A loan of R$ 24,000 is repaid in 36 monthly installments under the Constant Amortization System (SAC), with interest of 2% per month on the outstanding balance; the first installment is due one month after signing. What is the amount of installment 2?",
+"options": [
+"R$ 1,146.67",
+"R$ 1,133.33",
+"R$ 941.59",
+"R$ 666.67"
+],
+"explanation": "Solution: Amortization = 24,000/36 = 666.67; balance before installment 2 = 23,333.33; interest = 466.67; installment = 1,133.33. The correct value is R$ 1,133.33. The other values result from common reasoning errors: R$ 1,146.67 comes from someone who calculated interest on the initial balance (first installment amount); R$ 666.67 comes from someone who reported only amortization, without interest; R$ 941.59 comes from someone who used the fixed installment of the Price system. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+},
+{
+"locale": "es",
+"prompt": "Un préstamo de R$ 24.000 se paga en 36 cuotas mensuales mediante el Sistema de Amortización Constante (SAC), con intereses del 2% mensual sobre el saldo pendiente; la primera cuota vence un mes después de la contratación. ¿Cuál es el importe de la cuota 2?",
+"options": [
+"R$ 1.146,67",
+"R$ 1.133,33",
+"R$ 941,59",
+"R$ 666,67"
+],
+"explanation": "Resolución: Amortización = 24.000/36 = 666,67; saldo antes de la cuota 2 = 23.333,33; intereses = 466,67; cuota = 1.133,33. El valor correcto es R$ 1.133,33. Los demás valores provienen de errores comunes de razonamiento: R$ 1.146,67 resulta de quien calculó los intereses sobre el saldo inicial (importe de la primera cuota); R$ 666,67 resulta de quien indicó solo la amortización, sin intereses; R$ 941,59 resulta de quien usó la cuota fija del sistema francés (Price). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+}
+],
+"why": [
+"en:numeros",
+"es:numeros"
+]
+},
+{
+"id": "5e3e9919-7b6f-72f0-b173-080ea7128db4",
+"lote": "chatgpt-fin-011.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "A loan of R$ 36,000 is repaid in 24 monthly installments under the Constant Amortization System (SAC), with interest of 1% per month on the outstanding balance; the first installment is due one month after signing. What is the outstanding balance immediately before payment of installment 6?",
+"options": [
+"R$ 27,000.00",
+"R$ 28,500.00",
+"R$ 36,000.00",
+"R$ 30,000.00"
+],
+"explanation": "Solution: Amortization = 1,500.00; 5 installments have been paid → balance = 36,000.00 − 5·1,500.00 = 28,500.00. The correct value is R$ 28,500.00. The other values result from common reasoning errors: R$ 27,000.00 comes from someone who also deducted the amortization of installment k itself; R$ 36,000.00 comes from someone who kept the initial balance (did not deduct amortization already paid); R$ 30,000.00 comes from someone who deducted one fewer amortization payment. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+},
+{
+"locale": "es",
+"prompt": "Un préstamo de R$ 36.000 se paga en 24 cuotas mensuales mediante el Sistema de Amortización Constante (SAC), con intereses del 1% mensual sobre el saldo pendiente; la primera cuota vence un mes después de la contratación. ¿Cuál es el saldo pendiente inmediatamente antes del pago de la cuota 6?",
+"options": [
+"R$ 27.000,00",
+"R$ 28.500,00",
+"R$ 36.000,00",
+"R$ 30.000,00"
+],
+"explanation": "Resolución: Amortización = 1.500,00; ya se pagaron 5 cuotas → saldo = 36.000,00 − 5·1.500,00 = 28.500,00. El valor correcto es R$ 28.500,00. Los demás valores provienen de errores comunes de razonamiento: R$ 27.000,00 resulta de quien dedujo también la amortización de la propia cuota k; R$ 36.000,00 resulta de quien mantuvo el saldo inicial (no dedujo las amortizaciones ya pagadas); R$ 30.000,00 resulta de quien dedujo una amortización de menos. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+}
+],
+"why": [
+"en:numeros",
+"es:numeros"
+]
+},
+{
+"id": "9b5e175d-6c32-886d-40db-2c241d838043",
+"lote": "chatgpt-fin-011.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "A loan of R$ 12,000 is repaid in 36 monthly installments under the Constant Amortization System (SAC), with interest of 2% per month on the outstanding balance; the first installment is due one month after signing. What is the outstanding balance immediately before payment of installment 4?",
+"options": [
+"R$ 11,000.00",
+"R$ 11,333.33",
+"R$ 12,000.00",
+"R$ 10,666.67"
+],
+"explanation": "Solution: Amortization = 333.33; 3 installments have been paid → balance = 12,000.00 − 3·333.33 = 11,000.00. The correct value is R$ 11,000.00. The other values result from common reasoning errors: R$ 10,666.67 comes from someone who also deducted the amortization of installment k itself; R$ 12,000.00 comes from someone who kept the initial balance (did not deduct amortization already paid); R$ 11,333.33 comes from someone who deducted one fewer amortization payment. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+},
+{
+"locale": "es",
+"prompt": "Un préstamo de R$ 12.000 se paga en 36 cuotas mensuales mediante el Sistema de Amortización Constante (SAC), con intereses del 2% mensual sobre el saldo pendiente; la primera cuota vence un mes después de la contratación. ¿Cuál es el saldo pendiente inmediatamente antes del pago de la cuota 4?",
+"options": [
+"R$ 11.000,00",
+"R$ 11.333,33",
+"R$ 12.000,00",
+"R$ 10.666,67"
+],
+"explanation": "Resolución: Amortización = 333,33; ya se pagaron 3 cuotas → saldo = 12.000,00 − 3·333,33 = 11.000,00. El valor correcto es R$ 11.000,00. Los demás valores provienen de errores comunes de razonamiento: R$ 10.666,67 resulta de quien dedujo también la amortización de la propia cuota k; R$ 12.000,00 resulta de quien mantuvo el saldo inicial (no dedujo las amortizaciones ya pagadas); R$ 11.333,33 resulta de quien dedujo una amortización de menos. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+}
+],
+"why": [
+"en:numeros",
+"es:numeros"
+]
+},
+{
+"id": "dbbd3b82-b946-9b95-5767-3672df00529d",
+"lote": "chatgpt-fin-011.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "A loan of R$ 24,000 is repaid in 24 monthly installments under the Constant Amortization System (SAC), with interest of 1% per month on the outstanding balance; the first installment is due one month after signing. What is the amount of installment 3?",
+"options": [
+"R$ 1,220.00",
+"R$ 1,129.76",
+"R$ 1,240.00",
+"R$ 1,000.00"
+],
+"explanation": "Solution: Amortization = 24,000/24 = 1,000.00; balance before installment 3 = 22,000.00; interest = 220.00; installment = 1,220.00. The correct value is R$ 1,220.00. The other values result from common reasoning errors: R$ 1,240.00 comes from someone who calculated interest on the initial balance (first installment amount); R$ 1,000.00 comes from someone who reported only amortization, without interest; R$ 1,129.76 comes from someone who used the fixed installment of the Price system. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+},
+{
+"locale": "es",
+"prompt": "Un préstamo de R$ 24.000 se paga en 24 cuotas mensuales mediante el Sistema de Amortización Constante (SAC), con intereses del 1% mensual sobre el saldo pendiente; la primera cuota vence un mes después de la contratación. ¿Cuál es el importe de la cuota 3?",
+"options": [
+"R$ 1.220,00",
+"R$ 1.129,76",
+"R$ 1.240,00",
+"R$ 1.000,00"
+],
+"explanation": "Resolución: Amortización = 24.000/24 = 1.000,00; saldo antes de la cuota 3 = 22.000,00; intereses = 220,00; cuota = 1.220,00. El valor correcto es R$ 1.220,00. Los demás valores provienen de errores comunes de razonamiento: R$ 1.240,00 resulta de quien calculó los intereses sobre el saldo inicial (importe de la primera cuota); R$ 1.000,00 resulta de quien indicó solo la amortización, sin intereses; R$ 1.129,76 resulta de quien usó la cuota fija del sistema francés (Price). Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+}
+],
+"why": [
+"en:numeros",
+"es:numeros"
+]
+},
+{
+"id": "59e10165-41d7-90fc-a723-6855717fd314",
+"lote": "chatgpt-hist-021.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "From the 16th century onward, Europeans justified the enslavement of Africans using religious arguments and later theories that attributed inferiority to Black populations. According to contemporary historiography, modern racism",
+"options": [
+"is a natural characteristic of human societies that has always existed in the same form in every era",
+"was invented after the abolition of slavery, with no connection to the economic exploitation of Africans",
+"was constructed historically and socially as an ideology to legitimize exploitation, rather than arising from biological differences",
+"has a proven scientific origin, since biology demonstrates the existence of superior and inferior human races"
+],
+"explanation": "Racism developed alongside the Atlantic slave trade and colonization as a justification for exploitation, and acquired a scientific appearance in the 19th century through theories that have now been refuted. It is neither natural nor unchanging, taking different historical forms. It did not arise only after abolition. Genetics also shows that there are no hierarchically ranked biological human races."
+},
+{
+"locale": "es",
+"prompt": "A partir del siglo XVI, los europeos justificaron la esclavización de africanos con argumentos religiosos y, posteriormente, con teorías que atribuían inferioridad a las poblaciones negras. Para la historiografía actual, el racismo moderno",
+"options": [
+"es una característica natural de las sociedades humanas que siempre ha existido de la misma forma en todas las épocas",
+"fue inventado después de la abolición de la esclavitud, sin relación con la explotación económica de los africanos",
+"fue construido histórica y socialmente como ideología de legitimación de la explotación, y no por diferencias biológicas",
+"tiene un origen científico comprobado, pues la biología demuestra la existencia de razas humanas superiores e inferiores"
+],
+"explanation": "El racismo se estructuró junto con el tráfico atlántico de esclavos y la colonización como justificación de la explotación, y adquirió una apariencia científica en el siglo XIX mediante teorías hoy refutadas. No es natural ni invariable, sino que adopta diferentes formas históricas. No surgió únicamente después de la abolición. Además, la genética demuestra que no existen razas biológicas humanas jerarquizadas."
+}
+],
+"why": [
+"en:numeros"
+]
+},
+{
+"id": "c8c7b884-25ec-605d-a7fb-db39d7489c6f",
+"lote": "chatgpt-hist-021.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "In 1948, the UN General Assembly adopted the Universal Declaration of Human Rights. In what historical context did it emerge?",
+"options": [
+"During the First World War, when the victors imposed it on the defeated through the Treaty of Versailles",
+"In the aftermath of the Second World War, in response to mass violations of rights, such as the Holocaust, and the search for common standards for states",
+"At the end of the Cold War, with the fall of the Berlin Wall, to guide the transition of socialist countries",
+"During African decolonization in the 1960s, after dozens of countries on the continent gained independence"
+],
+"explanation": "The Declaration emerged shortly after the Second World War, marked by the Holocaust and mass crimes, when the newly created UN sought a set of rights applicable to all people. It predates the end of the Cold War, which occurred between 1989 and 1991; it was not imposed at Versailles, which dates to 1919; and it predates the wave of African independence in the 1960s, although those movements subsequently invoked it."
+},
+{
+"locale": "es",
+"prompt": "En 1948, la Asamblea General de la ONU aprobó la Declaración Universal de Derechos Humanos. ¿En qué contexto histórico surgió?",
+"options": [
+"Durante la Primera Guerra Mundial, cuando los vencedores la impusieron a los derrotados mediante el Tratado de Versalles",
+"En la posguerra de la Segunda Guerra Mundial, ante las violaciones masivas de derechos, como el Holocausto, y la búsqueda de normas comunes para los Estados",
+"Al final de la Guerra Fría, con la caída del Muro de Berlín, para orientar la transición de los países socialistas",
+"Durante la descolonización africana de los años sesenta, tras la independencia de decenas de países del continente"
+],
+"explanation": "La Declaración nació poco después de la Segunda Guerra Mundial, marcada por el Holocausto y los crímenes masivos, cuando la recién creada ONU buscaba un conjunto de derechos válido para todas las personas. Es anterior al fin de la Guerra Fría, que ocurrió entre 1989 y 1991; no fue impuesta en Versalles, que data de 1919; y precede a la oleada de independencias africanas de los años sesenta, aunque esos movimientos la invocaron posteriormente."
+}
+],
+"why": [
+"es:numeros"
+]
+},
+{
+"id": "dd69acd6-7495-6857-1d1b-383bc10e70c4",
+"lote": "chatgpt-hist-021.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "On December 10, 1948, the UN General Assembly adopted the Universal Declaration of Human Rights, which states that all human beings are born free and equal in dignity and rights. The drafting of the document was influenced",
+"options": [
+"by the atrocities of the Second World War, such as the Holocaust, which led to the search for common standards of protection",
+"by the Cold War, which had already ended in 1948 and allowed complete consensus among the great powers",
+"by the victory of Nazism, which determined the creation of a world order based on racial superiority",
+"by the Industrial Revolution of the 18th century, which ended slavery and created the first charter of rights"
+],
+"explanation": "The document emerged from the effort to prevent the recurrence of mass violations, such as those perpetrated by the Nazi regime, and consolidated the idea of universal rights. Nazism was defeated in 1945. The Cold War began in the second half of the 1940s, not after 1990. And the Industrial Revolution did not end slavery."
+},
+{
+"locale": "es",
+"prompt": "El 10 de diciembre de 1948, la Asamblea General de la ONU aprobó la Declaración Universal de Derechos Humanos, que afirma que todos los seres humanos nacen libres e iguales en dignidad y derechos. La elaboración del documento estuvo influida",
+"options": [
+"por las atrocidades de la Segunda Guerra Mundial, como el Holocausto, que llevaron a buscar normas comunes de protección",
+"por la Guerra Fría, que ya había terminado en 1948 y permitía un consenso total entre las grandes potencias",
+"por la victoria del nazismo, que determinó la creación de un orden mundial basado en la superioridad racial",
+"por la Revolución Industrial del siglo XVIII, que puso fin a la esclavitud y creó la primera carta de derechos"
+],
+"explanation": "El documento nació del esfuerzo por evitar que se repitieran violaciones masivas, como las perpetradas por el régimen nazi, y consolidó la idea de los derechos universales. El nazismo fue derrotado en 1945. La Guerra Fría comenzó en la segunda mitad de la década de 1940, y no después de 1990. Y la Revolución Industrial no puso fin a la esclavitud."
+}
+],
+"why": [
+"en:numeros"
+]
+},
+{
+"id": "20156bd8-b210-82ae-b894-ce382ef74389",
+"lote": "chatgpt-mat-001.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "Two buses depart from the same stop at 6 a.m.: one passes every 14 min and the other every 21 min. After how many minutes will they meet at that stop again for the first time?",
+"options": [
+"294 min",
+"35 min",
+"42 min",
+"7 min"
+],
+"explanation": "Solution: LCM(14, 21) = 42 min. The correct value is 42 min. The other values result from common reasoning errors: 7 min comes from someone who calculated the GCD instead of the LCM; 294 min comes from someone who multiplied the intervals without dividing by the GCD; 35 min comes from someone who added the intervals. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+},
+{
+"locale": "es",
+"prompt": "Dos autobuses salen de la misma parada a las 6:00: uno pasa cada 14 min y el otro cada 21 min. ¿Después de cuántos minutos volverán a coincidir por primera vez en esa parada?",
+"options": [
+"294 min",
+"35 min",
+"42 min",
+"7 min"
+],
+"explanation": "Resolución: mcm(14, 21) = 42 min. El valor correcto es 42 min. Los demás valores provienen de errores comunes de razonamiento: 7 min resulta de quien calculó el mcd en vez del mcm; 294 min resulta de quien multiplicó los intervalos sin dividir por el mcd; 35 min resulta de quien sumó los intervalos. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+}
+],
+"why": [
+"es:numeros"
+]
+},
+{
+"id": "729a916c-0d15-66c3-acdb-e0668c397f82",
+"lote": "chatgpt-mat-001.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "Buses on two routes leave the terminal together at 6 a.m. One route has a departure every 20 minutes and the other every 30 minutes. After how many minutes will departures coincide again for the first time?",
+"options": [
+"600",
+"10",
+"50",
+"60"
+],
+"explanation": "Solution: They coincide at common multiples; the first is the LCM(20, 30) = 60. The correct value is 60. The other values result from common reasoning errors: 600 comes from someone who multiplied the periods, which gives the LCM only when they are coprime; 10 comes from someone who calculated the GCD instead of the LCM; 50 comes from someone who added the periods. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+},
+{
+"locale": "es",
+"prompt": "Dos líneas de autobús salen juntas de la terminal a las 6:00. Una tiene una salida cada 20 minutos y la otra cada 30 minutos. ¿Después de cuántos minutos volverán a coincidir las salidas por primera vez?",
+"options": [
+"600",
+"10",
+"50",
+"60"
+],
+"explanation": "Resolución: Coinciden en los múltiplos comunes; el primero es el mcm(20, 30) = 60. El valor correcto es 60. Los demás valores provienen de errores comunes de razonamiento: 600 resulta de quien multiplicó los períodos, lo que solo da el mcm cuando son coprimos; 10 resulta de quien calculó el mcd en vez del mcm; 50 resulta de quien sumó los períodos. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+}
+],
+"why": [
+"es:numeros"
+]
+},
+{
+"id": "72d68b3b-86db-b050-02da-a13123fff3ab",
+"lote": "chatgpt-mat-001.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "Buses on two routes leave the terminal together at 6 a.m. One route has a departure every 6 minutes and the other every 8 minutes. After how many minutes will departures coincide again for the first time?",
+"options": [
+"2",
+"48",
+"24",
+"14"
+],
+"explanation": "Solution: They coincide at common multiples; the first is the LCM(6, 8) = 24. The correct value is 24. The other values result from common reasoning errors: 48 comes from someone who multiplied the periods, which gives the LCM only when they are coprime; 2 comes from someone who calculated the GCD instead of the LCM; 14 comes from someone who added the periods. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+},
+{
+"locale": "es",
+"prompt": "Dos líneas de autobús salen juntas de la terminal a las 6:00. Una tiene una salida cada 6 minutos y la otra cada 8 minutos. ¿Después de cuántos minutos volverán a coincidir las salidas por primera vez?",
+"options": [
+"2",
+"48",
+"24",
+"14"
+],
+"explanation": "Resolución: Coinciden en los múltiplos comunes; el primero es el mcm(6, 8) = 24. El valor correcto es 24. Los demás valores provienen de errores comunes de razonamiento: 48 resulta de quien multiplicó los períodos, lo que solo da el mcm cuando son coprimos; 2 resulta de quien calculó el mcd en vez del mcm; 14 resulta de quien sumó los períodos. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+}
+],
+"why": [
+"es:numeros"
+]
+},
+{
+"id": "7a18d745-7691-1c0d-a006-f1e31e9374ae",
+"lote": "chatgpt-mat-001.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "Two buses depart from the same stop at 6 a.m.: one passes every 15 min and the other every 20 min. After how many minutes will they meet at that stop again for the first time?",
+"options": [
+"300 min",
+"60 min",
+"35 min",
+"5 min"
+],
+"explanation": "Solution: LCM(15, 20) = 60 min. The correct value is 60 min. The other values result from common reasoning errors: 5 min comes from someone who calculated the GCD instead of the LCM; 300 min comes from someone who multiplied the intervals without dividing by the GCD; 35 min comes from someone who added the intervals. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+},
+{
+"locale": "es",
+"prompt": "Dos autobuses salen de la misma parada a las 6:00: uno pasa cada 15 min y el otro cada 20 min. ¿Después de cuántos minutos volverán a coincidir por primera vez en esa parada?",
+"options": [
+"300 min",
+"60 min",
+"35 min",
+"5 min"
+],
+"explanation": "Resolución: mcm(15, 20) = 60 min. El valor correcto es 60 min. Los demás valores provienen de errores comunes de razonamiento: 5 min resulta de quien calculó el mcd en vez del mcm; 300 min resulta de quien multiplicó los intervalos sin dividir por el mcd; 35 min resulta de quien sumó los intervalos. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+}
+],
+"why": [
+"es:numeros"
+]
+},
+{
+"id": "9a3869a6-b3de-433a-e669-d91685cc776e",
+"lote": "chatgpt-mat-001.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "Two buses depart from the same stop at 6 a.m.: one passes every 8 min and the other every 12 min. After how many minutes will they meet at that stop again for the first time?",
+"options": [
+"4 min",
+"20 min",
+"24 min",
+"96 min"
+],
+"explanation": "Solution: LCM(8, 12) = 24 min. The correct value is 24 min. The other values result from common reasoning errors: 4 min comes from someone who calculated the GCD instead of the LCM; 96 min comes from someone who multiplied the intervals without dividing by the GCD; 20 min comes from someone who added the intervals. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+},
+{
+"locale": "es",
+"prompt": "Dos autobuses salen de la misma parada a las 6:00: uno pasa cada 8 min y el otro cada 12 min. ¿Después de cuántos minutos volverán a coincidir por primera vez en esa parada?",
+"options": [
+"4 min",
+"20 min",
+"24 min",
+"96 min"
+],
+"explanation": "Resolución: mcm(8, 12) = 24 min. El valor correcto es 24 min. Los demás valores provienen de errores comunes de razonamiento: 4 min resulta de quien calculó el mcd en vez del mcm; 96 min resulta de quien multiplicó los intervalos sin dividir por el mcd; 20 min resulta de quien sumó los intervalos. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+}
+],
+"why": [
+"es:numeros"
+]
+},
+{
+"id": "c57f7be9-6718-e02b-9039-85f46c60a325",
+"lote": "chatgpt-mat-001.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "Two buses depart from the same stop at 6 a.m.: one passes every 24 min and the other every 36 min. After how many minutes will they meet at that stop again for the first time?",
+"options": [
+"12 min",
+"60 min",
+"864 min",
+"72 min"
+],
+"explanation": "Solution: LCM(24, 36) = 72 min. The correct value is 72 min. The other values result from common reasoning errors: 12 min comes from someone who calculated the GCD instead of the LCM; 864 min comes from someone who multiplied the intervals without dividing by the GCD; 60 min comes from someone who added the intervals. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+},
+{
+"locale": "es",
+"prompt": "Dos autobuses salen de la misma parada a las 6:00: uno pasa cada 24 min y el otro cada 36 min. ¿Después de cuántos minutos volverán a coincidir por primera vez en esa parada?",
+"options": [
+"12 min",
+"60 min",
+"864 min",
+"72 min"
+],
+"explanation": "Resolución: mcm(24, 36) = 72 min. El valor correcto es 72 min. Los demás valores provienen de errores comunes de razonamiento: 12 min resulta de quien calculó el mcd en vez del mcm; 864 min resulta de quien multiplicó los intervalos sin dividir por el mcd; 60 min resulta de quien sumó los intervalos. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+}
+],
+"why": [
+"es:numeros"
+]
+},
+{
+"id": "c5e2c978-a0e7-09d2-109f-033ce18cc194",
+"lote": "chatgpt-mat-001.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "Buses on two routes leave the terminal together at 6 a.m. One route has a departure every 9 minutes and the other every 12 minutes. After how many minutes will departures coincide again for the first time?",
+"options": [
+"21",
+"36",
+"108",
+"3"
+],
+"explanation": "Solution: They coincide at common multiples; the first is the LCM(9, 12) = 36. The correct value is 36. The other values result from common reasoning errors: 108 comes from someone who multiplied the periods, which gives the LCM only when they are coprime; 3 comes from someone who calculated the GCD instead of the LCM; 21 comes from someone who added the periods. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+},
+{
+"locale": "es",
+"prompt": "Dos líneas de autobús salen juntas de la terminal a las 6:00. Una tiene una salida cada 9 minutos y la otra cada 12 minutos. ¿Después de cuántos minutos volverán a coincidir las salidas por primera vez?",
+"options": [
+"21",
+"36",
+"108",
+"3"
+],
+"explanation": "Resolución: Coinciden en los múltiplos comunes; el primero es el mcm(9, 12) = 36. El valor correcto es 36. Los demás valores provienen de errores comunes de razonamiento: 108 resulta de quien multiplicó los períodos, lo que solo da el mcm cuando son coprimos; 3 resulta de quien calculó el mcd en vez del mcm; 21 resulta de quien sumó los períodos. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+}
+],
+"why": [
+"es:numeros"
+]
+},
+{
+"id": "d3c30629-2e09-3f07-ba42-703bbc160047",
+"lote": "chatgpt-mat-001.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "Buses on two routes leave the terminal together at 6 a.m. One route has a departure every 10 minutes and the other every 15 minutes. After how many minutes will departures coincide again for the first time?",
+"options": [
+"5",
+"30",
+"150",
+"25"
+],
+"explanation": "Solution: They coincide at common multiples; the first is the LCM(10, 15) = 30. The correct value is 30. The other values result from common reasoning errors: 150 comes from someone who multiplied the periods, which gives the LCM only when they are coprime; 5 comes from someone who calculated the GCD instead of the LCM; 25 comes from someone who added the periods. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+},
+{
+"locale": "es",
+"prompt": "Dos líneas de autobús salen juntas de la terminal a las 6:00. Una tiene una salida cada 10 minutos y la otra cada 15 minutos. ¿Después de cuántos minutos volverán a coincidir las salidas por primera vez?",
+"options": [
+"5",
+"30",
+"150",
+"25"
+],
+"explanation": "Resolución: Coinciden en los múltiplos comunes; el primero es el mcm(10, 15) = 30. El valor correcto es 30. Los demás valores provienen de errores comunes de razonamiento: 150 resulta de quien multiplicó los períodos, lo que solo da el mcm cuando son coprimos; 5 resulta de quien calculó el mcd en vez del mcm; 25 resulta de quien sumó los períodos. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+}
+],
+"why": [
+"es:numeros"
+]
+},
+{
+"id": "dc5e9232-ca4d-e7e5-a75c-2bd8994b6dca",
+"lote": "chatgpt-mat-001.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "Two buses depart from the same stop at 6 a.m.: one passes every 10 min and the other every 25 min. After how many minutes will they meet at that stop again for the first time?",
+"options": [
+"250 min",
+"35 min",
+"50 min",
+"5 min"
+],
+"explanation": "Solution: LCM(10, 25) = 50 min. The correct value is 50 min. The other values result from common reasoning errors: 5 min comes from someone who calculated the GCD instead of the LCM; 250 min comes from someone who multiplied the intervals without dividing by the GCD; 35 min comes from someone who added the intervals. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+},
+{
+"locale": "es",
+"prompt": "Dos autobuses salen de la misma parada a las 6:00: uno pasa cada 10 min y el otro cada 25 min. ¿Después de cuántos minutos volverán a coincidir por primera vez en esa parada?",
+"options": [
+"250 min",
+"35 min",
+"50 min",
+"5 min"
+],
+"explanation": "Resolución: mcm(10, 25) = 50 min. El valor correcto es 50 min. Los demás valores provienen de errores comunes de razonamiento: 5 min resulta de quien calculó el mcd en vez del mcm; 250 min resulta de quien multiplicó los intervalos sin dividir por el mcd; 35 min resulta de quien sumó los intervalos. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+}
+],
+"why": [
+"es:numeros"
+]
+},
+{
+"id": "fd73c2fa-3e0b-3275-b8e2-489bcab82599",
+"lote": "chatgpt-mat-001.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "Two buses depart from the same stop at 6 a.m.: one passes every 18 min and the other every 30 min. After how many minutes will they meet at that stop again for the first time?",
+"options": [
+"48 min",
+"90 min",
+"540 min",
+"6 min"
+],
+"explanation": "Solution: LCM(18, 30) = 90 min. The correct value is 90 min. The other values result from common reasoning errors: 6 min comes from someone who calculated the GCD instead of the LCM; 540 min comes from someone who multiplied the intervals without dividing by the GCD; 48 min comes from someone who added the intervals. Checking which concept applies to the problem before calculating helps avoid these mistakes."
+},
+{
+"locale": "es",
+"prompt": "Dos autobuses salen de la misma parada a las 6:00: uno pasa cada 18 min y el otro cada 30 min. ¿Después de cuántos minutos volverán a coincidir por primera vez en esa parada?",
+"options": [
+"48 min",
+"90 min",
+"540 min",
+"6 min"
+],
+"explanation": "Resolución: mcm(18, 30) = 90 min. El valor correcto es 90 min. Los demás valores provienen de errores comunes de razonamiento: 6 min resulta de quien calculó el mcd en vez del mcm; 540 min resulta de quien multiplicó los intervalos sin dividir por el mcd; 48 min resulta de quien sumó los intervalos. Identificar qué concepto se aplica al enunciado antes de calcular ayuda a evitar estos errores."
+}
+],
+"why": [
+"es:numeros"
+]
+},
+{
+"id": "80e11928-d459-5434-760b-9858bc9e4ac9",
+"lote": "chatgpt-short-036.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "A byte stores the signed two's-complement integer 11110100. What is its decimal value?",
+"options": [
+"-11",
+"-116",
+"-12",
+"244"
+],
+"explanation": "The sign bit is 1, so the number is negative. Inverting the bits (00001011) and adding 1 gives 00001100 = 12, hence -12. Incorrect: -116 is the sign-magnitude interpretation; -11 omits adding 1 (one's complement); 244 is the unsigned interpretation, ignoring the sign bit."
+},
+{
+"locale": "es",
+"prompt": "Un byte almacena el entero con signo en complemento a dos 11110100. ¿Cuál es su valor decimal?",
+"options": [
+"-11",
+"-116",
+"-12",
+"244"
+],
+"explanation": "El bit de signo es 1, por lo que el número es negativo. Invirtiendo los bits (00001011) y sumando 1 se obtiene 00001100 = 12, por tanto -12. Incorrecto: -116 es la lectura en signo y magnitud; -11 olvida sumar 1 (complemento a uno); 244 es la lectura sin signo, ignorando el bit de signo."
+}
+],
+"why": [
+"en:numeros",
+"es:numeros"
+]
+},
+{
+"id": "d9df52db-8c40-f86d-8c61-9f67947914d3",
+"lote": "chatgpt-short-036.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "What is the determinant of the 3×3 matrix with rows (1, 2, 0), (0, 3, 1) and (2, 0, 1)?",
+"options": [
+"7",
+"−1",
+"−7",
+"3"
+],
+"explanation": "Expanding along the first row: 1·(3·1 − 1·0) − 2·(0·1 − 1·2) + 0 = 3 − 2·(−2) = 3 + 4 = 7. The value −1 adds the term +2·(−2) with the wrong sign, forgetting to alternate the cofactor sign. The value 3 considers only the first term of the expansion. The value −7 reverses the result's sign."
+},
+{
+"locale": "es",
+"prompt": "¿Cuál es el determinante de la matriz de orden 3 con filas (1, 2, 0), (0, 3, 1) y (2, 0, 1)?",
+"options": [
+"7",
+"−1",
+"−7",
+"3"
+],
+"explanation": "Desarrollando por la primera fila: 1·(3·1 − 1·0) − 2·(0·1 − 1·2) + 0 = 3 − 2·(−2) = 3 + 4 = 7. El valor −1 suma el término +2·(−2) con el signo equivocado, olvidando alternar el signo del cofactor. El valor 3 considera solo el primer término del desarrollo. El valor −7 cambia el signo del resultado."
+}
+],
+"why": [
+"en:numeros"
+]
+},
+{
+"id": "5aed8cab-08a4-1b6a-10e4-3b70b1d56382",
+"lote": "chatgpt-short-038.json",
+"status": "pending_independent_linguistic_review",
+"translations": [
+{
+"locale": "en",
+"prompt": "What is the 8-bit two's-complement representation of -37?",
+"options": [
+"11011010",
+"01011011",
+"10100101",
+"11011011"
+],
+"explanation": "37 = 00100101; invert all bits: 11011010; add 1: 11011011. Incorrect: 11011010 stops at one's complement (omits adding 1); 10100101 is -37 in sign-magnitude (only the sign bit is set in addition to the magnitude); 01011011 is +91, a positive value that does not result from any correct step, serving as a distractor for incorrect bit inversion."
+},
+{
+"locale": "es",
+"prompt": "¿Cuál es la representación de -37 en complemento a dos de 8 bits?",
+"options": [
+"11011010",
+"01011011",
+"10100101",
+"11011011"
+],
+"explanation": "37 = 00100101; invirtiendo todos los bits: 11011010; sumando 1: 11011011. Incorrecto: 11011010 se queda en el complemento a uno (falta sumar 1); 10100101 es -37 en signo y magnitud (solo se activa el bit de signo además de la magnitud); 01011011 es +91, valor positivo que no resulta de ningún paso correcto y sirve de distractor para quien se equivoca al invertir los bits."
+}
+],
+"why": [
+"en:numeros",
+"es:numeros"
+]
+}
+]
