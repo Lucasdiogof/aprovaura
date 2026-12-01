@@ -1,5 +1,7 @@
 # 01 — Ficha da loja (Google Play)
 
+> **1.3.1 (01/12/2026):** a ficha acima é da 1.3.0. Para a 1.3.1, acrescentar a linha sobre menores/responsável (marcada [1.3.1]) e conferir os limites de caracteres; declarações do Console: `docs/release/GOOGLE_PLAY_DECLARACOES.md`. O trecho "sem cartão" foi removido do texto público.
+
 > Texto pronto para copiar e colar. Versão 1.3.0 (versionCode 12), comercial: Premium + teste 72 h + redação por IA 3/dia, para todas as idades. Contagens por script (caracteres Unicode; limites: título 30, descrição curta 80, completa 4000) e validadas. Idiomas: pt-BR (padrão), en-US, es-419. [CONFIRMAR no console se os limites mudaram.]
 > Estado publicado (API, 01/12/2026): só existe a ficha pt-BR, título "Aprovaura", descrição de 2.055 caracteres (cita IA, mapas interativos e "matérias de interesse"); en-US e es-419 NÃO existem na ficha (a assinatura já tem listagens nos 3 idiomas). Contato publicado: marketing@lucksrei.com e https://lucksrei.com/projects/aura/. Categoria: Educação.
 > Antes de colar: reconferir "mais de 80 matérias / mais de 10 mil questões" (01/12: 82 matérias; 10.660 questões no banco, 10.630 servidas). A menção à redação por IA só vale com a IA LIGADA no servidor na data da publicação [CONFIRMAR; ver 09, ativação].
@@ -33,7 +35,7 @@ O QUE VOCÊ FAZ NO APP
 • Mesma conta no celular e na web
 
 ASSINATURA PREMIUM
-• Contas novas têm 72 horas de teste, sem cartão, contadas a partir da confirmação do e-mail (uma vez por pessoa).
+• Contas novas têm 72 horas de teste, contadas a partir da confirmação do e-mail (uma vez por pessoa).
 • Depois do teste, o acesso completo é por assinatura: Mensal ou Anual. Os preços aparecem na tela de assinatura, na moeda da sua conta do Google Play.
 • A assinatura renova automaticamente até ser cancelada e é cobrada na sua conta do Google Play. Gerencie ou cancele em Play Store > Perfil > Pagamentos e assinaturas > Assinaturas.
 • Quem já tinha conta antes do modelo Premium mantém o histórico; o acesso completo passa a depender da assinatura.
@@ -48,6 +50,7 @@ BOM SABER
 • As questões estão em português; questões em inglês e espanhol estão sendo adicionadas.
 • O AprovaAura é um app independente de estudos. Não é afiliado ao Inep, ao MEC nem a bancas organizadoras e não garante aprovação em provas.
 • Sem anúncios. Exclusão de conta dentro do app.
+• Para menores de 16 anos, o uso depende de autorização do responsável, pedida por e-mail no app; para menores de 18, a correção por IA e o compartilhamento com professor também dependem dela. [1.3.1; só colar quando a 1.3.1 estiver publicada]
 
 LINKS
 Política de Privacidade: https://lucksrei.com/projects/aura/privacy/
@@ -85,7 +88,7 @@ WHAT YOU CAN DO
 • Same account on your phone and on the web
 
 PREMIUM SUBSCRIPTION
-• New accounts get a 72-hour trial, no card required, counted from your e-mail confirmation (once per person).
+• New accounts get a 72-hour trial, counted from your e-mail confirmation (once per person).
 • After the trial, full access is by subscription: Monthly or Annual. Prices are shown on the subscription screen, in your Google Play account currency.
 • The subscription renews automatically until canceled and is charged to your Google Play account. Manage or cancel in Play Store > Profile > Payments & subscriptions > Subscriptions.
 • People who had an account before the Premium model keep their history; full access now depends on a subscription.
@@ -100,6 +103,7 @@ GOOD TO KNOW
 • Questions are in Portuguese; English and Spanish questions are being added.
 • AprovaAura is an independent study app. It is not affiliated with Inep, the Brazilian Ministry of Education or exam boards, and does not guarantee approval in any exam.
 • No ads. Account deletion inside the app.
+• For people under 16, use depends on a guardian's authorization, requested by e-mail in the app; for people under 18, AI feedback and sharing with a teacher also depend on it. [1.3.1; paste only once 1.3.1 is published]
 
 LINKS
 Privacy Policy: https://lucksrei.com/projects/aura/privacy/
@@ -137,7 +141,7 @@ QUÉ PUEDES HACER
 • La misma cuenta en el celular y en la web
 
 SUSCRIPCIÓN PREMIUM
-• Las cuentas nuevas tienen 72 horas de prueba, sin tarjeta, contadas desde la confirmación del correo (una vez por persona).
+• Las cuentas nuevas tienen 72 horas de prueba, contadas desde la confirmación del correo (una vez por persona).
 • Después de la prueba, el acceso completo es por suscripción: Mensual o Anual. Los precios aparecen en la pantalla de suscripción, en la moneda de tu cuenta de Google Play.
 • La suscripción se renueva automáticamente hasta que la canceles y se cobra en tu cuenta de Google Play. Administra o cancela en Play Store > Perfil > Pagos y suscripciones > Suscripciones.
 • Quienes ya tenían cuenta antes del modelo Premium conservan su historial; el acceso completo pasa a depender de la suscripción.
@@ -152,6 +156,7 @@ BUENO SABER
 • Las preguntas están en portugués; se están agregando preguntas en inglés y español.
 • AprovaAura es una app de estudio independiente. No está afiliada al Inep, al Ministerio de Educación de Brasil ni a las entidades organizadoras de exámenes, y no garantiza aprobación en ningún examen.
 • Sin anuncios. Eliminación de cuenta dentro de la app.
+• Para menores de 16 años, el uso depende de la autorización del responsable, solicitada por correo en la app; para menores de 18, la corrección por IA y la compartición con un profesor también dependen de ella. [1.3.1; pegar solo cuando la 1.3.1 esté publicada]
 
 ENLACES
 Política de Privacidad: https://lucksrei.com/projects/aura/privacy/
