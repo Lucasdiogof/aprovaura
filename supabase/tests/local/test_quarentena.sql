@@ -28,7 +28,9 @@ set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000a1';
 select t_ok((select count(*) from get_quick_practice_questions(10)) = 2, 'pratica rapida sem quarentena');
 select t_ok((select available_count from get_mock_exam_availability() where subject = 'matematica' and difficulty = 'misto') = 2, 'simulado: disponibilidade sem quarentena');
 select t_ok((select count(*) from user_question_progress) = 1, 'historico do usuario preservado');
-set role anon; select t_ok((select count(*) from servable_questions) = 2, 'anon le a view (flags fechadas a ele, view do postgres)'); reset role;
+-- 20261230000102: anon perde o SELECT na view (gate de conteudo); a view segue sem vazar flags a authenticated
+do $$ begin set local role anon; perform 1 from servable_questions; reset role; raise exception 'FALHOU - anon ainda le servable_questions';
+exception when insufficient_privilege then reset role; raise notice 'ok - anon sem SELECT em servable_questions'; end $$;
 -- saiu da quarentena => volta
 update question_quality_flags set estado = 'corrigida' where question_id = '00000000-0000-0000-0000-0000000000a3';
 select t_ok((select count(*) from servable_questions) = 3, 'corrigida volta a ser servida');
