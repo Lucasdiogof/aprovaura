@@ -51,3 +51,9 @@ Limites e rótulos do console; classificação IARC real; Data safety atual; per
 - Validação: chamada com token OIDC válido gerado pela conta de serviço retorna 200 `{"ok":true,"ignored":"type"}`; sem token retorna 401. Conta de serviço consulta `subscriptionsv2` e `voidedpurchases` (autorizada).
 - Testadores de licença: lucasdiogo1234@gmail.com já na lista "Aprovaura testadores" (RESPOND_NORMALLY).
 - Pendente: compra de teste com o app instalado pelo Play (a 1.3.0 está em análise em produção), IA de redação (ver estado dos provedores), ativação das flags.
+
+## Atualização 01/12/2026 (2) — IA de redação e RTDN (homologado)
+- Secrets `GROQ_API_KEY`, `CLOUDFLARE_AI_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` atualizados a partir do cofre (autorização do dono); `ESSAY_AI_PROVIDER=multi`; provedores `groq` (prioridade 1) e `cloudflare` (2) habilitados em `essay_ai_providers`; Gemini segue desligado.
+- Homologação com redações sintéticas (`tool/qa/essay_ai_e2e.py`, usuário de teste do cofre): Groq avaliou (status `evaluated`, 4,5 s); com a Groq desligada, o fallback Cloudflare avaliou (status `evaluated`, 41,5 s) e a Groq foi religada; 3ª correção avaliada; 4ª retornou 409 `daily_limit_reached` (limite de 3/dia confirmado em produção).
+- RTDN: mensagens publicadas no tópico foram entregues pela assinatura push e confirmadas (métrica `push_request_count` classe `ack`, Cloud Monitoring). A notificação de teste do Play devolve `ignored: type` por desenho.
+- Pendente: compra de teste com o app instalado pelo Play (trilha interna), restauração e cancelamento; ativação das flags comerciais.
