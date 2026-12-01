@@ -13,6 +13,7 @@ import 'package:aura/core/theme/theme_cubit.dart';
 import 'package:aura/features/auth/domain/repositories/auth_repository.dart';
 import 'package:aura/features/portal/data/portal_api.dart';
 import 'package:aura/features/portal/l10n/portal_strings.dart';
+import 'package:aura/features/portal/presentation/widgets/account_menu.dart';
 import 'package:aura/features/portal/presentation/widgets/portal_widgets.dart';
 import 'package:aura/shared/widgets/app_logo.dart';
 
@@ -118,6 +119,17 @@ class PortalSession extends Cubit<PortalSessionState> {
     }
   }
 
+  /// Nome recém-salvo em Meu perfil: o cabeçalho e o menu lateral refletem na hora.
+  void setName(String name) => emit(
+    PortalSessionState(
+      state.role,
+      email: state.email,
+      name: name,
+      pending: state.pending,
+      partnerActive: state.partnerActive,
+    ),
+  );
+
   Future<void> refreshPending() async {
     if (state.role != PortalRole.admin) return;
     try {
@@ -151,6 +163,8 @@ bool partnerMayOpen(String location) =>
       '/partners/finance',
       '/partners/referrals',
       '/partners/me',
+      '/partners/profile',
+      '/partners/password',
     }.contains(location) ||
     location.startsWith('/partners/students/');
 
@@ -598,17 +612,7 @@ class PortalShell extends StatelessWidget {
                 children: [
                   Row(
                     children: [
-                      CircleAvatar(
-                        radius: 16,
-                        backgroundColor: c.primary.withValues(alpha: 0.16),
-                        child: Text(
-                          (name ?? email ?? '?').substring(0, 1).toUpperCase(),
-                          style: TextStyle(
-                            fontWeight: FontWeight.w800,
-                            color: c.primary,
-                          ),
-                        ),
-                      ),
+                      PortalAvatar(name: name, email: email),
                       const SizedBox(width: 10),
                       Expanded(
                         child: Column(
@@ -724,6 +728,7 @@ class PortalShell extends StatelessWidget {
             ),
           ),
           if (themeMode == ThemeMode.system) const SizedBox.shrink(),
+          AccountMenu(admin: admin, signOut: signOut),
         ],
       ),
     );

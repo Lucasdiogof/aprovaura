@@ -26,6 +26,7 @@ import 'package:aura/features/intro/data/intro_store.dart';
 import 'package:aura/features/intro/presentation/pages/intro_page.dart';
 import 'package:aura/features/onboarding/presentation/pages/onboarding_page.dart';
 import 'package:aura/features/partners/presentation/pages/guardian_consent_page.dart';
+import 'package:aura/features/portal/presentation/pages/account_pages.dart';
 import 'package:aura/features/portal/presentation/pages/admin_pages.dart';
 import 'package:aura/features/portal/presentation/pages/dashboard_page.dart';
 import 'package:aura/features/portal/presentation/pages/essay_ai_page.dart';
@@ -359,6 +360,14 @@ final GoRouter appRouter = GoRouter(
         GoRoute(
           path: '/partners/me',
           builder: (_, _) => const PartnerProfilePage(),
+        ),
+        GoRoute(
+          path: '/partners/profile',
+          builder: (_, _) => const MyProfilePage(),
+        ),
+        GoRoute(
+          path: '/partners/password',
+          builder: (_, _) => const ChangePasswordPage(),
         ),
         GoRoute(path: '/partners/users', builder: (_, _) => const UsersPage()),
         GoRoute(
