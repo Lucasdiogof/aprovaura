@@ -1,0 +1,150 @@
+{
+  "batch_id": "work-portugues-03",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Exceção pedagógica registrada por ID. Validação de hash, unicidade, posição do gabarito, completude e proporção de tamanho aplicada.",
+  "count": 3,
+  "translations_count": 6,
+  "skipped": [
+    {
+      "question_id": "7b253af9-da32-64fd-d886-fd01c2b9b8a9",
+      "reason": "A explicação original considera que o erro de “previlégio” está na segunda sílaba, mas a divergência em relação a “privilégio” está na primeira (pre/pri). Mantida para revisão editorial."
+    },
+    {
+      "question_id": "e9864022-8465-3688-f16a-d6e253bdb6bd",
+      "reason": "O original atribui a “leêm” um “e” adicional, mas há dois “e” tanto em “leêm” quanto em “leem”. O problema é o circunflexo. Manter para revisão editorial."
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "369c072a-30e0-52d6-8fc1-e880b32c6b2f",
+      "source_hash": "35c3943c816adb5dea9b62f05aa8e031",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Ortografia e acentuação",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Assinale a alternativa em que todas as palavras estão grafadas corretamente.",
+        "options": [
+          "Exceção, discussão, assenção",
+          "Exeção, discussão, ascensão",
+          "Exceção, discussão, ascensão",
+          "Exceção, discução, ascensão"
+        ],
+        "explanation": "Resposta correta («Exceção, discussão, ascensão»): as três seguem a grafia correta: exceção (c+ç), discussão (ss) e ascensão (sc). Por que as demais estão erradas: «Exeção, discussão, ascensão»: \"exeção\" está errada; o certo é \"exceção\". «Exceção, discução, ascensão»: \"discução\" está errada; o certo é \"discussão\". «Exceção, discussão, assenção»: \"assenção\" está errada; o certo é \"ascensão\"."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Select the option in which every word is spelled correctly.",
+          "options": [
+            "Exceção, discussão, assenção",
+            "Exeção, discussão, ascensão",
+            "Exceção, discussão, ascensão",
+            "Exceção, discução, ascensão"
+          ],
+          "explanation": "The correct answer is “Exceção, discussão, ascensão.” All three follow the correct spelling: “exceção” with c+ç, “discussão” with ss, and “ascensão” with sc. “Exeção, discussão, ascensão” is incorrect because “exeção” should be “exceção.” “Exceção, discução, ascensão” is incorrect because “discução” should be “discussão.” “Exceção, discussão, assenção” is incorrect because “assenção” should be “ascensão.”"
+        },
+        {
+          "locale": "es",
+          "prompt": "Selecciona la opción en la que todas las palabras están escritas correctamente.",
+          "options": [
+            "Exceção, discussão, assenção",
+            "Exeção, discussão, ascensão",
+            "Exceção, discussão, ascensão",
+            "Exceção, discução, ascensão"
+          ],
+          "explanation": "La respuesta correcta es “Exceção, discussão, ascensão”. Las tres palabras siguen la grafía correcta: “exceção” con c+ç, “discussão” con ss y “ascensão” con sc. “Exeção, discussão, ascensão” es incorrecta porque “exeção” debería escribirse “exceção”. “Exceção, discução, ascensão” es incorrecta porque “discução” debería escribirse “discussão”. “Exceção, discussão, assenção” es incorrecta porque “assenção” debería escribirse “ascensão”."
+        }
+      ]
+    },
+    {
+      "question_id": "c9581661-6ce7-6e28-ffd0-f06566c3cee8",
+      "source_hash": "d45ec9bc50f1185b75e89fcc6e7706b8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Ortografia e acentuação",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Assinale a série em que todas as palavras são oxítonas e estão corretamente acentuadas.",
+        "options": [
+          "Cafés, jacaré, parabéns, também",
+          "Jacaré, cipó, açúcar, também",
+          "Avô, paletó, lápis, você",
+          "Herói, papéis, mártir, ninguém"
+        ],
+        "explanation": "São acentuadas as oxítonas terminadas em a(s), e(s), o(s) e em/ens: cafés, jacaré, parabéns, também. 'Açúcar', 'mártir' e 'lápis' são paroxítonas, acentuadas por outras regras (terminadas em r, em l e em i/is), e por isso rompem a série de oxítonas."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Select the list in which every word is stressed on the final syllable and correctly accented.",
+          "options": [
+            "Cafés, jacaré, parabéns, também",
+            "Jacaré, cipó, açúcar, também",
+            "Avô, paletó, lápis, você",
+            "Herói, papéis, mártir, ninguém"
+          ],
+          "explanation": "Final-stressed words ending in “a(s), e(s), o(s)” or “em/ens” carry an accent mark, as in “cafés,” “jacaré,” “parabéns” and “também.” “Açúcar,” “mártir” and “lápis” are stressed on the penultimate syllable. They carry accent marks under other rules for penultimate-stressed words, such as those for endings in “r,” “l” and “i/is.” They therefore break the pattern of final stress."
+        },
+        {
+          "locale": "es",
+          "prompt": "Selecciona la serie en la que todas las palabras son agudas y están acentuadas correctamente.",
+          "options": [
+            "Cafés, jacaré, parabéns, também",
+            "Jacaré, cipó, açúcar, também",
+            "Avô, paletó, lápis, você",
+            "Herói, papéis, mártir, ninguém"
+          ],
+          "explanation": "En portugués, llevan tilde las palabras agudas que terminan en “a(s), e(s), o(s)” o “em/ens”, como “cafés”, “jacaré”, “parabéns” y “também”. “Açúcar”, “mártir” y “lápis” son palabras llanas y llevan tilde por otras reglas, como las de las terminaciones en “r”, “l” e “i/is”. Por eso rompen la serie de palabras agudas."
+        }
+      ]
+    },
+    {
+      "question_id": "dbf6c205-0f78-274d-374d-4db2df17435c",
+      "source_hash": "7f3892749b8a677b29824987de99fb8b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Ortografia e acentuação",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Assinale a série em que todas as palavras estão grafadas conforme o Acordo Ortográfico em vigor.",
+        "options": [
+          "Autoescola, anti-inflamatório, microsistema, contrarregra",
+          "Autoescola, anti-inflamatório, microssistema, contrarregra",
+          "Autoescola, antiinflamatório, microssistema, contrarregra",
+          "Auto-escola, anti-inflamatório, microssistema, contrarregra"
+        ],
+        "explanation": "Prefixo terminado em vogal seguido de vogal diferente não leva hífen (autoescola); prefixo terminado em i diante de i leva hífen (anti-inflamatório); prefixo terminado em vogal diante de s ou r dobra a consoante (microssistema, contrarregra). As demais séries violam uma dessas regras."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Select the list in which every word is spelled according to the Portuguese Language Orthographic Agreement currently in force.",
+          "options": [
+            "Autoescola, anti-inflamatório, microsistema, contrarregra",
+            "Autoescola, anti-inflamatório, microssistema, contrarregra",
+            "Autoescola, antiinflamatório, microssistema, contrarregra",
+            "Auto-escola, anti-inflamatório, microssistema, contrarregra"
+          ],
+          "explanation": "A prefix ending in a vowel followed by a different vowel takes no hyphen, as in “autoescola.” A prefix ending in “i” followed by another “i” takes a hyphen, as in “anti-inflamatório.” A prefix ending in a vowel followed by “s” or “r” doubles that consonant, as in “microssistema” and “contrarregra.” Each of the other lists breaks one of these rules."
+        },
+        {
+          "locale": "es",
+          "prompt": "Selecciona la serie en la que todas las palabras se escriben de acuerdo con el Acuerdo Ortográfico de la Lengua Portuguesa vigente.",
+          "options": [
+            "Autoescola, anti-inflamatório, microsistema, contrarregra",
+            "Autoescola, anti-inflamatório, microssistema, contrarregra",
+            "Autoescola, antiinflamatório, microssistema, contrarregra",
+            "Auto-escola, anti-inflamatório, microssistema, contrarregra"
+          ],
+          "explanation": "Un prefijo terminado en vocal seguido de una vocal distinta se escribe sin guion, como en “autoescola”. Un prefijo terminado en “i” seguido de otra “i” lleva guion, como en “anti-inflamatório”. Cuando un prefijo termina en vocal y va seguido de “s” o “r”, se duplica esa consonante, como en “microssistema” y “contrarregra”. Las demás series incumplen alguna de estas reglas."
+        }
+      ]
+    }
+  ]
+}
