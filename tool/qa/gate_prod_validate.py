@@ -60,7 +60,7 @@ try:
     # essenciais ao expirado
     for ep in ("get_my_access","get_purchase_config","get_my_subscription","get_legal_status"):
         s,t=http("POST",B+"/rest/v1/rpc/"+ep,PUB,users["expired"][1],{},H0); res.append((s==200,f"EXPIRADO essencial {ep}",s,t[:60]))
-    s,t=http("GET",B+"/rest/v1/catalog_nodes?select=id&limit=1",PUB,users["expired"][1],None,H0); res.append((s==200,"EXPIRADO catalog_nodes via RLS publico? (hook bloqueia: 402)",s,t[:40]))
+    s,t=http("GET",B+"/rest/v1/catalog_nodes?select=id&limit=1",PUB,users["expired"][1],None,H0); res.append((s==402,"EXPIRADO catalog_nodes bloqueado pelo hook (402 PT402)",s,t[:40]))
     s,t=http("POST",B+"/rest/v1/rpc/get_catalog_questions",PUB,users["expired"][1],{"p_catalog_node_id":qid},H0); sample=t
     # detalhe estruturado
     res.append(("premium_required" in sample and "update_url" in sample,"EXPIRADO 402 details estruturado",s,sample[:300]))
