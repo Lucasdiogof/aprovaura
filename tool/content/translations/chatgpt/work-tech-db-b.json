@@ -1,0 +1,472 @@
+{
+  "batch_id": "work-tech-db-b",
+  "status": "reviewed_pending_import",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "count": 11,
+  "translations_count": 22,
+  "notes": "EN/ES revisados pelo coordenador antes do reinício. Hashes e estrutura conferidos no restauro.",
+  "skipped": [
+    {
+      "id": "dffdc203-ff4a-3f6b-6ca4-b80b5ead7d0c",
+      "reason": "O enunciado pede acessos a nós, mas a solução conta arestas e omite o nó raiz."
+    },
+    {
+      "id": "f9d575a3-f1a1-5d49-8690-e9fe06cc2edd",
+      "reason": "O enunciado pede acessos a nós, mas a solução conta arestas e omite o nó raiz."
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "a8418fcb-1f4b-6911-ce52-3821d8067bb7",
+      "subject": "banco_dados",
+      "source_hash": "93def389efb17b86ee3aede50a1bf4f7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A relação R(A, B, C, D) tem chave primária composta (A, B) e as dependências funcionais (A, B) -> C, (A, B) -> D e A -> D. Sobre o grau de normalização de R, é correto afirmar que:",
+        "options": [
+          "está na FNBC, pois A é determinante e é parte da chave composta de R",
+          "está na 1FN, mas não na 2FN, pois o atributo D depende apenas de A, que é parte da chave",
+          "está na 3FN, pois todas as dependências partem de atributos que pertencem à chave primária",
+          "está na 2FN, mas não na 3FN, pois D depende transitivamente de C por meio da chave composta"
+        ],
+        "explanation": "Há dependência parcial: A -> D, com A sendo apenas parte da chave (A, B). A 2FN proíbe atributos não chave dependentes de parte da chave, então R não está na 2FN, embora esteja na 1FN. Dizer que está na 2FN, mas não na 3FN inventa uma dependência transitiva C -> D que não existe. Dizer que está na 3FN ignora que a 3FN pressupõe a 2FN. Dizer que está na FNBC erra porque A é determinante mas não é superchave, e a FNBC exige que todo determinante seja superchave. A solução é decompor em R1(A, D) e R2(A, B, C)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Relation R(A, B, C, D) has the composite primary key (A, B) and the functional dependencies (A, B) -> C, (A, B) -> D, and A -> D. Which statement about the degree of normalization of R is correct?",
+          "options": [
+            "It is in BCNF because A is a determinant and part of the composite key of R.",
+            "It is in 1NF but not in 2NF because attribute D depends only on A, which is part of the key.",
+            "It is in 3NF because all dependencies originate from attributes belonging to the primary key.",
+            "It is in 2NF but not in 3NF because D depends transitively on C through the composite key."
+          ],
+          "explanation": "There is a partial dependency, A -> D, because A is only part of the key (A, B). 2NF prohibits non-key attributes from depending on part of a key. Thus R is in 1NF but fails 2NF. Claiming that R is in 2NF but not in 3NF invents a transitive dependency C -> D that does not exist. Claiming that it is in 3NF overlooks that 3NF presupposes 2NF. Claiming that it is in BCNF is incorrect because A is a determinant but is not a superkey, and BCNF requires all determinants to be superkeys. The solution is to decompose R into R1(A, D) and R2(A, B, C)."
+        },
+        {
+          "locale": "es",
+          "prompt": "La relación R(A, B, C, D) tiene la clave primaria compuesta (A, B) y las dependencias funcionales (A, B) -> C, (A, B) -> D y A -> D. ¿Qué afirmación sobre el grado de normalización de R es correcta?",
+          "options": [
+            "Está en FNBC porque A es determinante y forma parte de la clave compuesta de R.",
+            "Está en 1FN, pero no en 2FN, porque el atributo D depende solo de A, que forma parte de la clave.",
+            "Está en 3FN porque todas las dependencias parten de atributos que pertenecen a la clave primaria.",
+            "Está en 2FN, pero no en 3FN, porque D depende transitivamente de C mediante la clave compuesta."
+          ],
+          "explanation": "Hay una dependencia parcial, A -> D, porque A es solo una parte de la clave (A, B). La 2FN prohíbe que los atributos que no son clave dependan de una parte de la clave. Por eso R está en 1FN, pero no en 2FN. Afirmar que está en 2FN, pero no en 3FN, inventa una dependencia transitiva C -> D que no existe. Afirmar que está en 3FN pasa por alto que la 3FN presupone la 2FN. Afirmar que está en FNBC es incorrecto porque A es determinante, pero no es superclave, y la FNBC exige que todo determinante sea superclave. La solución es descomponer R en R1(A, D) y R2(A, B, C)."
+        }
+      ]
+    },
+    {
+      "question_id": "b99a4649-ccff-e216-1fa1-855d5311ba1c",
+      "subject": "banco_dados",
+      "source_hash": "f5db1a039623ef563e5b979dc172e517",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma tabela com 10 milhões de linhas tem a coluna ativo indexada, com o valor 'S' em 99,9% das linhas. A consulta WHERE ativo = 'S' retornaria quase toda a tabela. O comportamento mais provável de um otimizador baseado em custo é:",
+        "options": [
+          "usar o índice somente se a coluna for a chave primária, único caso em que há ordenação física dos dados",
+          "optar por varredura sequencial da tabela, pois ler quase todas as linhas via índice custaria mais acessos aleatórios",
+          "recusar a execução da consulta por a coluna indexada não ser única nem chave primária",
+          "usar sempre o índice, já que ele nunca é mais custoso do que a leitura completa da tabela"
+        ],
+        "explanation": "Índices valem a pena para predicados seletivos. Quando o filtro retorna quase todas as linhas, percorrer o índice e saltar para cada linha da tabela gera muitos acessos aleatórios, e a varredura sequencial é mais barata; o otimizador decide por estimativa de custo com estatísticas de seletividade. A ideia de que o índice nunca é pior ignora esse custo. Nenhum SGBD exige unicidade para executar uma consulta, e não há regra de usar o índice apenas na chave primária, pois a ordenação física depende do tipo de tabela ou índice agrupado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A table with 10 million rows has an index on the ativo column, with the value 'S' in 99.9% of its rows. The query WHERE ativo = 'S' would return almost the entire table. A cost-based optimizer would most likely:",
+          "options": [
+            "use the index only if the column is the primary key, the only case in which the data are physically sorted",
+            "choose a sequential table scan because reading almost all the rows through the index would require more random accesses",
+            "refuse to execute the query because the indexed column is neither unique nor a primary key",
+            "always use the index because it can never cost more than reading the entire table"
+          ],
+          "explanation": "Indexes pay off for selective predicates. When a filter returns nearly all rows, traversing the index and jumping to each table row results in many random accesses, making a sequential scan cheaper. The optimizer estimates costs using selectivity statistics. The idea that an index is never worse overlooks this cost. No DBMS requires uniqueness to execute a query, and there is no rule that an index can only be used on the primary key, because the physical order depends on the type of table or clustered index."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una tabla de 10 millones de filas tiene indexada la columna ativo, con el valor 'S' en el 99,9% de las filas. La consulta WHERE ativo = 'S' devolvería casi toda la tabla. El comportamiento más probable de un optimizador basado en costos es:",
+          "options": [
+            "usar el índice solo si la columna es la clave primaria, el único caso en que los datos están ordenados físicamente",
+            "optar por un recorrido secuencial de la tabla, porque leer casi todas las filas mediante el índice costaría más accesos aleatorios",
+            "negarse a ejecutar la consulta porque la columna indexada no es única ni es clave primaria",
+            "usar siempre el índice, porque nunca resulta más costoso que leer toda la tabla"
+          ],
+          "explanation": "Los índices resultan convenientes para predicados selectivos. Cuando un filtro devuelve casi todas las filas, recorrer el índice y saltar a cada fila de la tabla genera muchos accesos aleatorios, y un recorrido secuencial cuesta menos. El optimizador estima el costo con estadísticas de selectividad. La idea de que el índice nunca es peor pasa por alto este costo. Ningún SGBD exige unicidad para ejecutar una consulta y no existe una regla que limite el uso del índice a la clave primaria, porque el orden físico depende del tipo de tabla o índice agrupado."
+        }
+      ]
+    },
+    {
+      "question_id": "babe3c35-b810-898d-91ce-d01f9db9f31f",
+      "subject": "banco_dados",
+      "source_hash": "88cadc0fca0b6382f2bd4f375eb528c1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A tabela CLIENTE(id, nome, telefones) armazena, na coluna telefones, valores como '(62) 90000-0001; (62) 90000-0002' na mesma célula. Qual forma normal é violada de imediato?",
+        "options": [
+          "Segunda forma normal, porque há atributo dependendo de apenas parte de uma chave composta.",
+          "Terceira forma normal, porque existe dependência transitiva entre atributos não chave.",
+          "Forma normal de Boyce-Codd, porque existe um determinante que não é superchave.",
+          "Primeira forma normal, porque o atributo telefones não é atômico."
+        ],
+        "explanation": "A 1FN exige atributos atômicos, sem grupos repetidos ou multivalorados; guardar vários telefones numa célula a viola. A 2FN trata de dependência parcial em chave composta, e aqui a chave é simples (id). A 3FN trata de dependência transitiva entre não chaves, o que não é descrito. A FNBC exige que todo determinante seja superchave. As formas superiores pressupõem a 1FN, de modo que o primeiro problema a corrigir é a atomicidade, por exemplo criando uma tabela TELEFONE(cliente_id, numero)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table CLIENTE(id, nome, telefones) stores values such as '(62) 90000-0001; (62) 90000-0002' in a single cell of the telefones column. Which normal form does this immediately violate?",
+          "options": [
+            "Second normal form, because an attribute depends on only part of a composite key.",
+            "Third normal form, because there is a transitive dependency between non-key attributes.",
+            "Boyce–Codd normal form, because a determinant is not a superkey.",
+            "First normal form, because the telefones attribute is not atomic."
+          ],
+          "explanation": "1NF requires atomic attributes, with no repeating or multivalued groups. Storing multiple phone numbers in one cell violates it. 2NF concerns partial dependency on a composite key, but here the key is simple (id). 3NF concerns transitive dependency between non-key attributes, which is not described. BCNF requires every determinant to be a superkey. Higher normal forms presuppose 1NF, so the first issue to address is atomicity, for example by creating a TELEFONE(cliente_id, numero) table."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla CLIENTE(id, nome, telefones) almacena valores como '(62) 90000-0001; (62) 90000-0002' en una misma celda de la columna telefones. ¿Qué forma normal se viola de inmediato?",
+          "options": [
+            "Segunda forma normal, porque hay un atributo que depende solo de una parte de una clave compuesta.",
+            "Tercera forma normal, porque existe una dependencia transitiva entre atributos que no son clave.",
+            "Forma normal de Boyce-Codd, porque existe un determinante que no es superclave.",
+            "Primera forma normal, porque el atributo telefones no es atómico."
+          ],
+          "explanation": "La 1FN exige atributos atómicos, sin grupos repetidos o multivaluados. Guardar varios números telefónicos en una celda la viola. La 2FN trata de las dependencias parciales en una clave compuesta, pero aquí la clave es simple (id). La 3FN trata de las dependencias transitivas entre atributos que no son clave, lo que no se describe. La FNBC exige que cada determinante sea una superclave. Las formas superiores presuponen la 1FN, de modo que lo primero que se debe corregir es la atomicidad, por ejemplo creando una tabla TELEFONE(cliente_id, numero)."
+        }
+      ]
+    },
+    {
+      "question_id": "c09e6e21-201e-0322-08b8-110fdb288b84",
+      "subject": "banco_dados",
+      "source_hash": "1a13c2066c184760ed1b1d90bcbc9687",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Sobre bancos de dados NoSQL do tipo chave-valor, é correto afirmar que:",
+        "options": [
+          "organizam entidades como nós e arestas com propriedades, sendo otimizados para percorrer relacionamentos entre elas",
+          "armazenam dados em tabelas normalizadas, com junções declaradas por chaves estrangeiras obrigatórias entre elas",
+          "associam cada chave única a um valor, acessado diretamente pela chave, sem impor esquema rígido ao conteúdo do valor",
+          "guardam cubos multidimensionais de fatos e dimensões, voltados a consultas analíticas com agregações pesadas"
+        ],
+        "explanation": "O modelo chave-valor é o mais simples: um dicionário distribuído em que a chave localiza o valor, que o banco trata como opaco e sem esquema fixo, o que favorece escalabilidade e baixa latência. Tabelas normalizadas com chaves estrangeiras descrevem o modelo relacional. Nós e arestas com propriedades descrevem bancos de grafos. Cubos de fatos e dimensões descrevem estruturas de data warehouse e OLAP, que atendem a análise e não ao acesso direto por chave."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which statement about key-value NoSQL databases is correct?",
+          "options": [
+            "They organize entities as nodes and edges with properties and are optimized for traversing the relationships between them.",
+            "They store data in normalized tables with joins declared through mandatory foreign keys between them.",
+            "They associate each unique key with a value, accessed directly by the key, without imposing a rigid schema on the value's contents.",
+            "They store multidimensional cubes of facts and dimensions for analytical queries with heavy aggregation."
+          ],
+          "explanation": "The key-value model is the simplest: a distributed dictionary in which the key locates a value that the database treats as opaque and without a fixed schema, supporting scalability and low latency. Normalized tables with foreign keys describe the relational model. Nodes and edges with properties describe graph databases. Cubes with facts and dimensions describe data warehouse and OLAP structures, which serve analysis rather than direct key lookup."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué afirmación sobre las bases de datos NoSQL de tipo clave-valor es correcta?",
+          "options": [
+            "Organizan las entidades como nodos y aristas con propiedades y están optimizadas para recorrer las relaciones entre ellas.",
+            "Almacenan datos en tablas normalizadas con uniones declaradas mediante claves foráneas obligatorias entre ellas.",
+            "Asocian cada clave única con un valor al que se accede directamente mediante la clave, sin imponer un esquema rígido al contenido del valor.",
+            "Guardan cubos multidimensionales de hechos y dimensiones para consultas analíticas con agregaciones intensivas."
+          ],
+          "explanation": "El modelo clave-valor es el más simple: un diccionario distribuido en el que la clave localiza un valor que la base trata como opaco y sin esquema fijo, lo que favorece la escalabilidad y la baja latencia. Las tablas normalizadas con claves foráneas describen el modelo relacional. Los nodos y aristas con propiedades describen bases de grafos. Los cubos de hechos y dimensiones describen estructuras de almacenes de datos y OLAP, que sirven para el análisis en lugar del acceso directo por clave."
+        }
+      ]
+    },
+    {
+      "question_id": "c7206f95-e8ae-82a7-25b0-0d7d835be387",
+      "subject": "banco_dados",
+      "source_hash": "053fe9b40a91bad661df785dffaaa6cc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "As tabelas A(id) e B(a_id) contêm A = {1, 2, 3} e B = {1, NULL}. Quantas linhas retorna a consulta SELECT * FROM a WHERE id NOT IN (SELECT a_id FROM b)?",
+        "options": [
+          "1",
+          "3",
+          "2",
+          "0"
+        ],
+        "explanation": "Com NOT IN, a comparação id <> todos os valores da subconsulta é feita com AND lógico. Como B contém NULL, para os ids 2 e 3 a comparação com NULL resulta em desconhecido; o AND de verdadeiro (diferente de 1) com desconhecido é desconhecido, e o WHERE só retém linhas verdadeiras. O id 1 é eliminado porque está em B. Resultado: 0 linhas. Responder 1 corresponde a ler a consulta como IN (linhas de A que estão em B), e não como NOT IN. Responder 2 seria esperar que os ids 2 e 3 sobrevivessem, ignorando o nulo. Responder 3 equivale a supor que a subconsulta não elimina nenhuma linha de A, ignorando o id 1 presente em B. Por isso NOT EXISTS é mais seguro quando a coluna pode ter nulos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Tables A(id) and B(a_id) contain A = {1, 2, 3} and B = {1, NULL}. How many rows does the query SELECT * FROM a WHERE id NOT IN (SELECT a_id FROM b) return?",
+          "options": [
+            "1",
+            "3",
+            "2",
+            "0"
+          ],
+          "explanation": "With NOT IN, the comparisons of id <> each subquery value are combined with logical AND. Because B contains NULL, the comparison with NULL evaluates to unknown for IDs 2 and 3. The AND of true (different from 1) and unknown is unknown, and WHERE keeps only true rows. ID 1 is eliminated because it is in B. The result is 0 rows. An answer of 1 reads the query as IN (rows of A that are in B) instead of NOT IN. An answer of 2 expects IDs 2 and 3 to remain, ignoring the null. An answer of 3 assumes that the subquery does not eliminate any row from A, ignoring ID 1 in B. That is why NOT EXISTS is safer when the column can contain nulls."
+        },
+        {
+          "locale": "es",
+          "prompt": "Las tablas A(id) y B(a_id) contienen A = {1, 2, 3} y B = {1, NULL}. ¿Cuántas filas devuelve la consulta SELECT * FROM a WHERE id NOT IN (SELECT a_id FROM b)?",
+          "options": [
+            "1",
+            "3",
+            "2",
+            "0"
+          ],
+          "explanation": "Con NOT IN, las comparaciones id <> cada valor de la subconsulta se combinan con un AND lógico. Como B contiene NULL, para los identificadores 2 y 3 la comparación con NULL da un resultado desconocido. El AND de verdadero (distinto de 1) y desconocido es desconocido, y WHERE solo conserva las filas con resultado verdadero. El identificador 1 se elimina porque está en B. El resultado es de 0 filas. Responder 1 equivale a leer la consulta como IN (filas de A que están en B) en lugar de NOT IN. Responder 2 supone que se conservan los identificadores 2 y 3, pasando por alto el nulo. Responder 3 supone que la subconsulta no elimina ninguna fila de A y pasa por alto que el identificador 1 está en B. Por eso NOT EXISTS es más seguro cuando la columna puede contener nulos."
+        }
+      ]
+    },
+    {
+      "question_id": "c8eb7882-3fe1-8982-7b59-04b22b6c0ff9",
+      "subject": "banco_dados",
+      "source_hash": "f28c73685fc607a085662f0f3cc8fea0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "As tabelas A(id) e B(a_id) contêm: A = {1, 2, 3} e B = {1, 1, 3}. Quantas linhas retorna SELECT COUNT(*) FROM a LEFT JOIN b ON b.a_id = a.id, ou seja, qual o valor de COUNT(*)?",
+        "options": [
+          "3",
+          "4",
+          "2",
+          "9"
+        ],
+        "explanation": "O LEFT JOIN preserva todas as linhas de A: o id 1 casa com duas linhas de B (2 linhas), o id 2 não casa e aparece uma vez com colunas de B nulas (1 linha) e o id 3 casa uma vez (1 linha), totalizando 4. COUNT(*) conta linhas, inclusive a de id 2. O valor 3 seria o do INNER JOIN, que descarta o id 2, ou o de COUNT(b.a_id), que ignora nulos. O valor 2 contaria apenas os ids distintos que casam. O valor 9 corresponde a um produto cartesiano 3x3, sem condição de junção."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Tables A(id) and B(a_id) contain A = {1, 2, 3} and B = {1, 1, 3}. How many rows are counted by SELECT COUNT(*) FROM a LEFT JOIN b ON b.a_id = a.id, that is, what is the value of COUNT(*)?",
+          "options": [
+            "3",
+            "4",
+            "2",
+            "9"
+          ],
+          "explanation": "The LEFT JOIN preserves every row of A: ID 1 matches two rows of B (2 rows), ID 2 has no match and appears once with null B columns (1 row), and ID 3 matches once (1 row), for a total of 4. COUNT(*) counts rows, including the row with ID 2. The value 3 would result from INNER JOIN, which drops ID 2, or COUNT(b.a_id), which ignores nulls. The value 2 would count only distinct matching IDs. The value 9 corresponds to a 3x3 Cartesian product with no join condition."
+        },
+        {
+          "locale": "es",
+          "prompt": "Las tablas A(id) y B(a_id) contienen A = {1, 2, 3} y B = {1, 1, 3}. ¿Cuántas filas cuenta SELECT COUNT(*) FROM a LEFT JOIN b ON b.a_id = a.id, es decir, cuál es el valor de COUNT(*)?",
+          "options": [
+            "3",
+            "4",
+            "2",
+            "9"
+          ],
+          "explanation": "El LEFT JOIN conserva todas las filas de A: el identificador 1 coincide con dos filas de B (2 filas), el identificador 2 no tiene coincidencia y aparece una vez con las columnas de B nulas (1 fila), y el identificador 3 coincide una vez (1 fila), para un total de 4. COUNT(*) cuenta filas, incluida la del identificador 2. El valor 3 correspondería a INNER JOIN, que descarta el identificador 2, o a COUNT(b.a_id), que ignora los nulos. El valor 2 contaría solo los identificadores distintos que coinciden. El valor 9 corresponde a un producto cartesiano 3x3 sin condición de unión."
+        }
+      ]
+    },
+    {
+      "question_id": "d4a41d05-077e-d35b-3d07-666cacf020f6",
+      "subject": "banco_dados",
+      "source_hash": "49a7e1cdfbabe6dfc0b500cd434d63a4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "T1 obtém bloqueio exclusivo sobre o registro X e depois solicita o registro Y. T2 obtém bloqueio exclusivo sobre Y e depois solicita X. Ambas ficam esperando indefinidamente. Entre as ações de um SGBD, a que trata corretamente esse deadlock é:",
+        "options": [
+          "converter automaticamente os bloqueios exclusivos em compartilhados, o que permite a ambas gravar sem esperar",
+          "detectar o ciclo no grafo de espera e abortar uma das transações vítima, desfazendo suas alterações para liberar os bloqueios",
+          "confirmar parcialmente as duas transações para liberar os bloqueios e depois reexecutar apenas as operações pendentes",
+          "manter as duas esperando até o fim da sessão do cliente, pois o protocolo de bloqueio em duas fases impede qualquer ciclo"
+        ],
+        "explanation": "Deadlock é um ciclo de esperas entre transações. A abordagem usual é detecção (ciclo no grafo de espera) seguida do aborto de uma vítima, com rollback que libera seus bloqueios para a outra seguir; outra técnica é a prevenção por ordenação ou timeout. Converter bloqueios exclusivos em compartilhados destruiria a exclusão mútua necessária à escrita. Confirmar parcialmente viola a atomicidade. O bloqueio em duas fases garante serializabilidade, mas não evita deadlock, portanto esperar indefinidamente não é solução."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "T1 acquires an exclusive lock on record X and then requests record Y. T2 acquires an exclusive lock on Y and then requests X. Both wait indefinitely. Which DBMS action correctly handles this deadlock?",
+          "options": [
+            "automatically convert the exclusive locks to shared locks, allowing both transactions to write without waiting",
+            "detect the cycle in the wait-for graph and abort one transaction as the victim, undoing its changes to release its locks",
+            "partially commit both transactions to release the locks and then retry only the remaining operations",
+            "leave both waiting until the client session ends because two-phase locking prevents all cycles"
+          ],
+          "explanation": "A deadlock is a cycle of waits among transactions. The usual approach is detection (a cycle in the wait-for graph) followed by aborting a victim with a rollback that releases its locks so that the other transaction can proceed. Other techniques include prevention by imposing an order, or using a timeout. Converting exclusive locks to shared locks would destroy the mutual exclusion required for writing. A partial commit violates atomicity. Two-phase locking guarantees serializability but does not prevent deadlocks, so waiting indefinitely is not a solution."
+        },
+        {
+          "locale": "es",
+          "prompt": "T1 obtiene un bloqueo exclusivo sobre el registro X y luego solicita el registro Y. T2 obtiene un bloqueo exclusivo sobre Y y luego solicita X. Ambas transacciones quedan esperando indefinidamente. ¿Qué acción del SGBD trata correctamente este interbloqueo?",
+          "options": [
+            "convertir automáticamente los bloqueos exclusivos en compartidos, lo que permite que ambas transacciones escriban sin esperar",
+            "detectar el ciclo en el grafo de espera y abortar una transacción como víctima, deshaciendo sus cambios para liberar los bloqueos",
+            "confirmar parcialmente las dos transacciones para liberar los bloqueos y volver a ejecutar solo las operaciones pendientes",
+            "mantener las dos transacciones en espera hasta el fin de la sesión del cliente, porque el bloqueo en dos fases impide cualquier ciclo"
+          ],
+          "explanation": "Un interbloqueo es un ciclo de esperas entre transacciones. El método habitual consiste en detectarlo (mediante un ciclo en el grafo de espera) y abortar una transacción víctima con un rollback que libera sus bloqueos para que la otra pueda continuar. Otras técnicas incluyen prevenirlo mediante un orden de acceso o usar un tiempo de espera máximo. Convertir los bloqueos exclusivos en compartidos eliminaría la exclusión mutua necesaria para escribir. Confirmar parcialmente viola la atomicidad. El bloqueo en dos fases garantiza la serialización, pero no evita los interbloqueos, por lo que esperar indefinidamente no es una solución."
+        }
+      ]
+    },
+    {
+      "question_id": "e4d0ee59-91fa-2f1d-2a9a-177268997979",
+      "subject": "banco_dados",
+      "source_hash": "9cc9d1c2c181e631c1888a4c4da8d9a0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A transação T1 lê o saldo de uma conta duas vezes. Entre as duas leituras, a transação T2 altera esse saldo e confirma. T1 obtém valores diferentes para a mesma linha. Esse fenômeno de concorrência é chamado de:",
+        "options": [
+          "leitura suja, em que uma transação lê dado alterado por outra que ainda não confirmou",
+          "atualização perdida, em que a escrita de uma transação é sobrescrita por outra sem que haja nova leitura",
+          "leitura não repetível, em que a mesma linha lida novamente apresenta valor diferente",
+          "leitura fantasma, em que uma consulta repetida por predicado passa a retornar linhas novas"
+        ],
+        "explanation": "Leitura não repetível ocorre quando a mesma linha, lida duas vezes na mesma transação, muda porque outra transação a alterou e confirmou entre as leituras. Leitura suja exigiria que T2 ainda não tivesse confirmado, e o enunciado diz que ela confirmou. Leitura fantasma envolve aparecimento ou sumiço de linhas em uma consulta por condição, não mudança de valor de uma linha já lida. Atualização perdida envolve duas escritas que se sobrepõem, o que não é descrito. Níveis como REPEATABLE READ e SERIALIZABLE evitam a leitura não repetível."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Transaction T1 reads an account balance twice. Between the two reads, transaction T2 changes the balance and commits. T1 obtains different values for the same row. This concurrency phenomenon is called:",
+          "options": [
+            "a dirty read, in which a transaction reads data modified by another transaction that has not committed yet",
+            "a lost update, in which one transaction's write is overwritten by another without a new read",
+            "a non-repeatable read, in which reading the same row again produces a different value",
+            "a phantom read, in which rerunning a predicate query returns new rows"
+          ],
+          "explanation": "A non-repeatable read occurs when the same row, read twice in one transaction, changes because another transaction modified it and committed between the reads. A dirty read would require T2 not to have committed yet, but the question says it did. A phantom read involves rows appearing or disappearing from a query based on a condition, rather than a change to a value in a previously read row. A lost update involves two writes that overwrite one another, which is not described. Levels such as REPEATABLE READ and SERIALIZABLE prevent non-repeatable reads."
+        },
+        {
+          "locale": "es",
+          "prompt": "La transacción T1 lee dos veces el saldo de una cuenta. Entre las dos lecturas, la transacción T2 modifica el saldo y confirma el cambio. T1 obtiene valores distintos para la misma fila. Este fenómeno de concurrencia se denomina:",
+          "options": [
+            "lectura sucia, en la que una transacción lee datos modificados por otra que aún no ha confirmado los cambios",
+            "actualización perdida, en la que otra transacción sobrescribe la escritura de una primera sin realizar otra lectura",
+            "lectura no repetible, en la que volver a leer la misma fila devuelve un valor distinto",
+            "lectura fantasma, en la que una consulta repetida por predicado pasa a devolver filas nuevas"
+          ],
+          "explanation": "Hay una lectura no repetible cuando la misma fila, leída dos veces dentro de la misma transacción, cambia porque otra transacción la modificó y confirmó entre ambas lecturas. Una lectura sucia requeriría que T2 todavía no hubiera confirmado, y el enunciado indica que sí lo hizo. Una lectura fantasma implica la aparición o desaparición de filas en una consulta por condición, en vez de un cambio de valor en una fila que ya se leyó. Una actualización perdida implica dos escrituras que se sobrescriben, lo que no se describe aquí. Niveles como REPEATABLE READ y SERIALIZABLE evitan la lectura no repetible."
+        }
+      ]
+    },
+    {
+      "question_id": "e8b29628-3e33-29bd-b01b-e021ff773fad",
+      "subject": "banco_dados",
+      "source_hash": "e1a51fc6c9939a9581718d607f8dcbb8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Ao converter um modelo entidade-relacionamento para o modelo relacional, o relacionamento muitos-para-muitos entre as entidades ALUNO e DISCIPLINA é normalmente implementado por:",
+        "options": [
+          "uma única chave estrangeira em DISCIPLINA apontando para ALUNO, suficiente para registrar todas as matrículas possíveis",
+          "uma coluna multivalorada em ALUNO que guarda, na mesma célula, a lista dos códigos das disciplinas cursadas",
+          "uma tabela associativa que contém, como chaves estrangeiras, as chaves primárias de ALUNO e de DISCIPLINA",
+          "duas tabelas sem nenhuma chave em comum, cuja ligação é feita apenas pela coincidência dos nomes das colunas"
+        ],
+        "explanation": "No mapeamento de um relacionamento N:N é preciso criar uma tabela associativa com as chaves primárias das duas entidades como chaves estrangeiras (e, se houver, atributos do relacionamento, como a nota). Uma única chave estrangeira em DISCIPLINA só representa a relação 1:N, pois cada disciplina apontaria para um aluno apenas. Guardar a lista de códigos em uma célula viola a atomicidade (1FN) e impede junções e integridade referencial. Tabelas ligadas só por nomes iguais de colunas não têm restrição declarada, logo não garantem integridade nem representam o vínculo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "When converting an entity–relationship model to the relational model, how is the many-to-many relationship between ALUNO and DISCIPLINA normally implemented?",
+          "options": [
+            "with a single foreign key in DISCIPLINA pointing to ALUNO, sufficient to record every possible enrollment",
+            "with a multivalued column in ALUNO that stores the course codes in a single cell",
+            "with an associative table containing the primary keys of ALUNO and DISCIPLINA as foreign keys",
+            "with two tables that share no key and are linked only by matching column names"
+          ],
+          "explanation": "Mapping an N:N relationship requires an associative table containing the primary keys of the two entities as foreign keys (plus any relationship attributes, such as the grade). A single foreign key in DISCIPLINA represents only a 1:N relationship, since each course would point to just one student. Storing the list of codes in one cell violates atomicity (1NF) and prevents joins and referential integrity. Tables linked solely through matching column names have no declared constraint, so they neither guarantee integrity nor represent the relationship."
+        },
+        {
+          "locale": "es",
+          "prompt": "Al convertir un modelo entidad-relación al modelo relacional, ¿cómo se implementa normalmente la relación de muchos a muchos entre ALUNO y DISCIPLINA?",
+          "options": [
+            "con una sola clave foránea en DISCIPLINA que apunte a ALUNO y que baste para registrar todas las matrículas posibles",
+            "con una columna multivaluada en ALUNO que guarde en una misma celda la lista de los códigos de las asignaturas cursadas",
+            "con una tabla asociativa que contenga como claves foráneas las claves primarias de ALUNO y de DISCIPLINA",
+            "con dos tablas que no tengan ninguna clave en común y cuyo vínculo dependa solo de que coincidan los nombres de las columnas"
+          ],
+          "explanation": "Para representar una relación N:N, es necesario crear una tabla asociativa que tenga las claves primarias de ambas entidades como claves foráneas (y, si los hay, atributos de la relación como la nota). Una sola clave foránea en DISCIPLINA representa únicamente una relación 1:N, porque cada asignatura apuntaría a un solo estudiante. Guardar la lista de códigos en una celda viola la atomicidad (1FN) e impide las uniones y la integridad referencial. Las tablas vinculadas solo por nombres de columna iguales no tienen ninguna restricción declarada, por lo que no garantizan la integridad ni representan el vínculo."
+        }
+      ]
+    },
+    {
+      "question_id": "e92d7a6b-ff5d-634c-bb65-0f145f555351",
+      "subject": "banco_dados",
+      "source_hash": "91d1638f5a2a33d335aa0c9ddd49618d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em um modelo entidade-relacionamento, um aluno pode se matricular em várias disciplinas e cada disciplina pode ter vários alunos. Na implementação em um banco de dados relacional, esse relacionamento muitos-para-muitos é tratado, em regra, com",
+        "options": [
+          "uma tabela associativa contendo as chaves estrangeiras de aluno e de disciplina.",
+          "uma chave estrangeira de aluno dentro da tabela de disciplina, em coluna única.",
+          "a fusão das duas entidades em uma única tabela com colunas repetidas por matrícula.",
+          "uma chave estrangeira de disciplina dentro da tabela de aluno, em coluna única."
+        ],
+        "explanation": "Relacionamentos N:N exigem uma terceira tabela (associativa) que guarda as chaves das duas entidades, com cada linha representando uma ocorrência do relacionamento. Uma só chave estrangeira em uma das tabelas permitiria apenas relação 1:N, limitando o aluno a uma disciplina ou a disciplina a um aluno. Fundir as entidades com colunas repetidas viola a atomicidade (primeira forma normal), gera redundância e impõe um número máximo fixo de matrículas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In an entity–relationship model, a student can enroll in several courses and each course can have several students. When implemented in a relational database, this many-to-many relationship is usually represented by",
+          "options": [
+            "an associative table containing foreign keys for the student and the course.",
+            "a foreign key for the student in a single column of the course table.",
+            "merging the two entities into a single table with repeating columns for each enrollment.",
+            "a foreign key for the course in a single column of the student table."
+          ],
+          "explanation": "N:N relationships require a third (associative) table that stores the keys of both entities, with each row representing an instance of the relationship. A single foreign key in either table would support only a 1:N relationship, limiting students to one course or courses to one student. Merging the entities with repeated columns violates atomicity (first normal form), introduces redundancy, and imposes a fixed upper limit on enrollments."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un modelo entidad-relación, un estudiante puede matricularse en varias asignaturas y cada asignatura puede tener varios estudiantes. Al implementar el modelo en una base de datos relacional, esta relación de muchos a muchos se representa normalmente mediante",
+          "options": [
+            "una tabla asociativa que contiene las claves foráneas del estudiante y de la asignatura.",
+            "una clave foránea del estudiante en una sola columna de la tabla de asignaturas.",
+            "la fusión de las dos entidades en una sola tabla con columnas repetidas por cada matrícula.",
+            "una clave foránea de la asignatura en una sola columna de la tabla de estudiantes."
+          ],
+          "explanation": "Las relaciones N:N requieren una tercera tabla (asociativa) que guarda las claves de las dos entidades, con una fila por cada instancia de la relación. Una sola clave foránea en cualquiera de las tablas admitiría únicamente una relación 1:N, lo que limitaría cada estudiante a una asignatura o cada asignatura a un estudiante. Fusionar las entidades con columnas repetidas viola la atomicidad (primera forma normal), genera redundancia e impone un número máximo fijo de matrículas."
+        }
+      ]
+    },
+    {
+      "question_id": "f3e4bf15-8b39-ab77-0513-7caeaa7c0b37",
+      "subject": "banco_dados",
+      "source_hash": "9457ee01a182eceade200fcc14eb8ea7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela CLIENTE tem 8 linhas e a tabela PEDIDO tem 6 linhas. Cada pedido pertence a exatamente um cliente, e cada cliente tem no máximo um pedido. Quantas linhas retorna CLIENTE LEFT JOIN PEDIDO pela chave do cliente?",
+        "options": [
+          "8",
+          "6",
+          "48",
+          "14"
+        ],
+        "explanation": "Resolução: LEFT JOIN mantém todas as linhas de CLIENTE: 8. O valor correto é 8. Os demais valores vêm de erros comuns de raciocínio: 6 resulta de quem contou só as linhas que casam (INNER JOIN); 48 resulta de quem supôs produto cartesiano; 14 resulta de quem somou as linhas das duas tabelas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The CLIENTE table has 8 rows and the PEDIDO table has 6 rows. Each order belongs to exactly one customer, and each customer has at most one order. How many rows does CLIENTE LEFT JOIN PEDIDO on the customer key return?",
+          "options": [
+            "8",
+            "6",
+            "48",
+            "14"
+          ],
+          "explanation": "Solution: LEFT JOIN retains every row of CLIENTE: 8. The correct value is 8. The other values reflect common mistakes: 6 counts only matching rows (INNER JOIN), 48 assumes a Cartesian product, and 14 adds the row counts of the two tables. Identify the concept that applies before performing the operation to avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla CLIENTE tiene 8 filas y la tabla PEDIDO tiene 6 filas. Cada pedido pertenece a un solo cliente y cada cliente tiene como máximo un pedido. ¿Cuántas filas devuelve CLIENTE LEFT JOIN PEDIDO por la clave del cliente?",
+          "options": [
+            "8",
+            "6",
+            "48",
+            "14"
+          ],
+          "explanation": "Resolución: LEFT JOIN conserva todas las filas de CLIENTE: 8. El valor correcto es 8. Los demás valores reflejan errores habituales: 6 cuenta solo las filas que coinciden (INNER JOIN), 48 supone un producto cartesiano y 14 suma las filas de las dos tablas. Identificar el concepto aplicable antes de realizar la operación evita estos errores."
+        }
+      ]
+    }
+  ]
+}
