@@ -1,0 +1,381 @@
+{
+  "batch_id": "chatgpt-work-adm-geral-002",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Translated in Work from the original, with option order and answer index retained. Independent review pending.",
+  "count": 9,
+  "translations_count": 18,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "00e22813-69fc-1c8f-c446-1867db3712ae",
+      "source_hash": "d1f8a36b07990fed3d0d8aa6cc3e712e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_geral",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma diretora delega a um gerente a decisão sobre descontos em contratos de até determinado valor. Sobre a delegação, o princípio correto é que",
+        "options": [
+          "a delegação só é válida se o gerente puder redelegar toda a decisão a seus próprios subordinados",
+          "a autoridade e a responsabilidade final são transferidas integralmente, e quem delegou fica isento",
+          "a responsabilidade pode ser transferida, mas a autoridade para decidir deve permanecer com quem delegou",
+          "a autoridade pode ser delegada, mas a responsabilidade final pelos resultados permanece com quem delegou"
+        ],
+        "explanation": "Delegar é transferir autoridade para decidir e agir, acompanhada da exigência de prestação de contas do delegado, mas quem delegou continua respondendo pelos resultados perante seus superiores. Transferir tudo e ficar isento esvazia a responsabilidade gerencial. Manter a autoridade e repassar só a responsabilidade inverte o princípio. A redelegação irrestrita não é condição de validade da delegação."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A director gives a manager authority to decide on discounts for contracts up to a specified value. Which principle of delegation applies?",
+          "options": [
+            "delegation is valid only if the manager can pass the entire decision on to their own subordinates",
+            "authority and ultimate responsibility are transferred in full, freeing the person who delegated from responsibility",
+            "responsibility can be transferred, but decision-making authority must stay with the person who delegated",
+            "authority can be delegated, but ultimate responsibility for the results stays with the person who delegated"
+          ],
+          "explanation": "Delegation transfers the authority to decide and act and requires the delegate to be accountable. The person who delegated, however, still answers to their superiors for the results. Transferring everything and accepting no further accountability undermines managerial responsibility. Keeping authority while passing on responsibility alone reverses the principle. Unrestricted redelegation is no condition of valid delegation."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una directora delega a un gerente la decisión sobre descuentos en contratos de hasta cierto valor. ¿Qué principio de delegación se aplica?",
+          "options": [
+            "la delegación solo es válida si el gerente puede volver a delegar toda la decisión en sus propios subordinados",
+            "la autoridad y la responsabilidad final se transfieren por completo y quien delega queda exento",
+            "la responsabilidad puede transferirse, pero la autoridad para decidir debe quedar en manos de quien delega",
+            "la autoridad puede delegarse, pero la responsabilidad final por los resultados permanece en manos de quien delega"
+          ],
+          "explanation": "Delegar es transferir la autoridad para decidir y actuar, con la exigencia de que quien la recibe rinda cuentas. Quien delega, sin embargo, sigue respondiendo por los resultados ante sus superiores. Transferir todo y quedar exento vacía de sentido la responsabilidad gerencial. Conservar la autoridad y transferir solo la responsabilidad invierte el principio. Poder volver a delegar sin restricciones no es una condición para que la delegación sea válida."
+        }
+      ]
+    },
+    {
+      "question_id": "5017a2b0-3f10-9ad4-4007-941d30b31349",
+      "source_hash": "acbe26cf8ed6d2c90c2e8a9224465921",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_geral",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma indústria passou a inspecionar a matéria-prima recebida dos fornecedores antes de liberá-la para a linha de produção, para evitar defeitos no produto final. Essa inspeção é um exemplo de controle:",
+        "options": [
+          "por exceção, que só reporta ao gestor os desvios relevantes em relação ao padrão, dispensando o exame das situações normais.",
+          "preventivo, que atua antes da execução, sobre insumos e condições, para impedir que o problema ocorra.",
+          "concomitante, que acompanha a atividade enquanto ela é executada e permite corrigir desvios no momento em que surgem.",
+          "corretivo, que avalia o resultado depois de concluído e busca reparar o desvio ou evitar sua repetição em ciclos futuros."
+        ],
+        "explanation": "Verificar os insumos antes de entrarem no processo atua sobre a causa potencial do defeito, ou seja, é controle preventivo. O concomitante acompanha a execução em andamento. O corretivo age após o resultado. O controle por exceção é uma forma de selecionar informação para o gestor e não define o momento da ação, que aqui é anterior à produção."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A manufacturer began inspecting raw materials from suppliers before releasing them to the production line to prevent defects in the finished product. What type of control is this inspection?",
+          "options": [
+            "control by exception, which reports only significant deviations from the standard to the manager and skips routine cases",
+            "preventive control, which addresses inputs and conditions before work begins so the problem does not occur",
+            "concurrent control, which monitors an activity while it is underway and allows deviations to be corrected as they arise",
+            "corrective control, which reviews the outcome after the work is complete and seeks to correct the deviation or prevent it from recurring in future cycles"
+          ],
+          "explanation": "Checking inputs before they enter the process addresses a potential cause of defects, so it is preventive control. Concurrent control monitors work in progress. Corrective control takes place after the outcome. Control by exception is a way of deciding what information to report to the manager. It does not define when action takes place, which here is before production."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una fábrica comenzó a inspeccionar las materias primas recibidas de los proveedores antes de enviarlas a la línea de producción para evitar defectos en el producto final. ¿Qué tipo de control ejemplifica esta inspección?",
+          "options": [
+            "control por excepción, que solo comunica al gerente las desviaciones importantes respecto del estándar y prescinde de examinar las situaciones normales",
+            "control preventivo, que interviene antes de la ejecución sobre los insumos y las condiciones para impedir que ocurra el problema",
+            "control concurrente, que supervisa la actividad mientras se ejecuta y permite corregir las desviaciones cuando aparecen",
+            "control correctivo, que evalúa el resultado una vez concluido el trabajo y busca corregir la desviación o evitar que se repita en ciclos futuros"
+          ],
+          "explanation": "Verificar los insumos antes de que entren en el proceso actúa sobre una causa potencial del defecto, por lo que es un control preventivo. El concurrente supervisa la ejecución en marcha. El correctivo actúa después de obtener el resultado. El control por excepción es una forma de seleccionar la información que recibe el gerente. No define el momento de la acción, que aquí es anterior a la producción."
+        }
+      ]
+    },
+    {
+      "question_id": "cdb84e2b-92bb-21e5-32f2-5f333a89e9d7",
+      "source_hash": "00b33c7976173c73c7417d35d2ab1ac0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_geral",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma empresa agrupou suas atividades em diretorias de produção, finanças, recursos humanos e marketing. Esse critério de agrupamento é chamado de departamentalização:",
+        "options": [
+          "funcional, que reúne atividades afins por especialidade e favorece a economia da especialização, embora possa gerar visão estreita.",
+          "territorial, que organiza as unidades por região geográfica de atuação, aproximando a decisão das condições locais de cada mercado.",
+          "por clientela, que cria unidades voltadas a cada tipo de cliente, com atendimento adaptado às necessidades de cada segmento.",
+          "por produto ou serviço, que forma unidades responsáveis por uma linha de produtos, com todas as funções necessárias a cada uma."
+        ],
+        "explanation": "Agrupar por atividades especializadas (produção, finanças, pessoal, marketing) é a departamentalização funcional. A por produto reuniria em cada unidade as funções necessárias a uma linha de produtos. A territorial separaria por regiões, e a por clientela, por tipo de cliente. Nenhum desses critérios aparece no caso, em que as diretorias correspondem a funções organizacionais clássicas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company has grouped its activities into production, finance, human resources, and marketing departments. What kind of departmentalization does this grouping represent?",
+          "options": [
+            "functional, which groups related activities by specialty and provides economies of specialization, although it may produce a narrow perspective",
+            "geographic, which organizes units by operating region and brings decisions closer to conditions in each local market",
+            "customer-based, which creates units focused on different customer types with services tailored to each segment's needs",
+            "product- or service-based, which forms units responsible for a product line and gives each unit all the functions it needs"
+          ],
+          "explanation": "Grouping by specialized activity (production, finance, human resources, and marketing) is functional departmentalization. Product departmentalization would give each unit all the functions it needs for one product line. Geographic departmentalization would separate operations by region, and customer departmentalization would separate them by customer type. None of those criteria applies here, as the departments correspond to classic organizational functions."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa agrupó sus actividades en direcciones de producción, finanzas, recursos humanos y marketing. ¿Qué tipo de departamentalización representa este criterio de agrupación?",
+          "options": [
+            "funcional, que reúne actividades afines por especialidad y favorece las economías de la especialización, aunque puede generar una visión limitada",
+            "territorial, que organiza las unidades por región geográfica y acerca la toma de decisiones a las condiciones locales de cada mercado",
+            "por tipo de cliente, que crea unidades para cada tipo de cliente y adapta la atención a las necesidades de cada segmento",
+            "por producto o servicio, que crea unidades responsables de una línea de productos y reúne en cada una las funciones que necesita"
+          ],
+          "explanation": "Agrupar por actividades especializadas (producción, finanzas, personal y marketing) es la departamentalización funcional. La departamentalización por producto reuniría en cada unidad las funciones necesarias para una línea de productos. La territorial separaría por regiones y la de clientes por tipo de cliente. Ninguno de esos criterios aparece en el caso, donde las direcciones corresponden a funciones organizacionales clásicas."
+        }
+      ]
+    },
+    {
+      "question_id": "450565bb-e7ba-79ea-9e8d-1218dc76eabc",
+      "source_hash": "584a0cd008aab612d7f02a751491471e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_geral",
+      "correct_index": 2,
+      "source": {
+        "prompt": "No Grid Gerencial de Blake e Mouton, o estilo 9,9 (equipe) caracteriza o gestor que:",
+        "options": [
+          "Demonstra mínima preocupação com a produção e elevada preocupação com as pessoas, priorizando o clima agradável.",
+          "Demonstra elevada preocupação com a produção e mínima preocupação com as pessoas, impondo ordens e controles.",
+          "Demonstra alta preocupação com a produção e com as pessoas, buscando comprometimento mútuo.",
+          "Demonstra preocupação mediana com a produção e com as pessoas, buscando um equilíbrio de compromisso."
+        ],
+        "explanation": "No Grid, o primeiro número mede a preocupação com a produção e o segundo, a preocupação com as pessoas, ambos de 1 a 9. O estilo 9,9 combina o máximo nas duas dimensões, com foco em comprometimento e integração. O estilo 9,1 (autoridade-obediência) é o de alta produção e baixa preocupação com pessoas. O 1,9 (clube campestre) privilegia o clima em detrimento da produção. O 5,5 (homem organizacional) é o do equilíbrio mediano e do compromisso, e não o estilo de equipe."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "On Blake and Mouton's Managerial Grid, the 9,9 style (team management) describes a manager who:",
+          "options": [
+            "Shows little concern for production and great concern for people, prioritizing a pleasant work climate.",
+            "Shows great concern for production and little concern for people, imposing orders and controls.",
+            "Shows great concern for both production and people, seeking mutual commitment.",
+            "Shows moderate concern for both production and people, seeking a balance through compromise."
+          ],
+          "explanation": "In the grid, the first number measures concern for production, and the second measures concern for people, both on a scale of 1 to 9. The 9,9 style combines the highest concern on both dimensions and focuses on commitment and integration. The 9,1 style (authority-obedience) shows high concern for production and low concern for people. The 1,9 style (country club management) prioritizes the work climate at the expense of production. The 5,5 style (organization man management) strikes a middle-ground balance through compromise, which differs from team management."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la rejilla gerencial de Blake y Mouton, el estilo 9,9 (dirección en equipo) caracteriza al gerente que:",
+          "options": [
+            "Muestra una preocupación mínima por la producción y una gran preocupación por las personas, dando prioridad a un clima agradable.",
+            "Muestra una gran preocupación por la producción y una preocupación mínima por las personas, e impone órdenes y controles.",
+            "Muestra una gran preocupación tanto por la producción como por las personas y busca el compromiso mutuo.",
+            "Muestra una preocupación moderada por la producción y por las personas y busca un punto medio de compromiso."
+          ],
+          "explanation": "En la rejilla, el primer número mide la preocupación por la producción y el segundo, por las personas. Ambos van del 1 al 9. El estilo 9,9 combina el máximo en ambas dimensiones y se centra en el compromiso y la integración. El 9,1 (autoridad-obediencia) se caracteriza por una alta preocupación por la producción y poca por las personas. El 1,9 (club campestre) privilegia el clima en detrimento de la producción. El 5,5 (dirección del hombre de organización) corresponde al equilibrio intermedio y de compromiso, no al estilo de equipo."
+        }
+      ]
+    },
+    {
+      "question_id": "3d1f741f-493e-4e93-08a1-5c2023d4fe13",
+      "source_hash": "cff5b802b3aab894d0416d620e03abe2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_geral",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em uma empresa, os empregados contam com orgulho a história do fundador, que começou em uma garagem e atendia pessoalmente cada cliente nos primeiros anos. Para a análise da cultura organizacional, essas narrativas funcionam como",
+        "options": [
+          "normas formais, que regulam por escrito a conduta dos empregados e as sanções cabíveis",
+          "fluxos de trabalho, que descrevem a sequência das etapas dos processos produtivos",
+          "indicadores de desempenho, que medem os resultados financeiros das unidades da empresa",
+          "histórias e mitos, que transmitem valores e reforçam a identidade e o comportamento esperado"
+        ],
+        "explanation": "Histórias sobre fundadores e feitos exemplares são elementos da cultura: transmitem valores, constroem identidade e orientam condutas. Não medem desempenho nem regulam condutas por escrito, e tampouco descrevem processos produtivos. Ritos, símbolos, heróis e mitos são formas de expressão e de transmissão da cultura organizacional."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Employees at a company proudly tell the story of its founder, who started out in a garage and personally served every customer in the early years. In organizational culture analysis, these narratives function as",
+          "options": [
+            "formal rules that prescribe employee conduct and applicable penalties in writing",
+            "workflows that describe the sequence of steps in production processes",
+            "performance indicators that measure the financial results of business units",
+            "stories and myths that pass on values and reinforce identity and expected behavior"
+          ],
+          "explanation": "Stories about founders and exemplary achievements are elements of culture. They pass on values, build identity, and guide behavior. They do not measure performance or regulate conduct in writing, and they do not describe production processes. Rituals, symbols, heroes, and myths are ways of expressing and passing on organizational culture."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una empresa, los empleados cuentan con orgullo la historia del fundador, que empezó en un garaje y atendía personalmente a cada cliente durante los primeros años. Al analizar la cultura organizacional, estas narraciones funcionan como",
+          "options": [
+            "normas formales que regulan por escrito la conducta de los empleados y las sanciones aplicables",
+            "flujos de trabajo que describen la secuencia de etapas de los procesos productivos",
+            "indicadores de desempeño que miden los resultados financieros de las unidades de la empresa",
+            "historias y mitos que transmiten valores y refuerzan la identidad y la conducta esperada"
+          ],
+          "explanation": "Las historias sobre fundadores y logros ejemplares son elementos de la cultura: transmiten valores, construyen identidad y orientan conductas. No miden el desempeño ni regulan la conducta por escrito, y tampoco describen los procesos productivos. Los ritos, los símbolos, los héroes y los mitos son formas de expresión y transmisión de la cultura organizacional."
+        }
+      ]
+    },
+    {
+      "question_id": "0db73fc7-9b04-3924-4659-30d53f3f0bef",
+      "source_hash": "6d83f7054ba113441de2a3000f0cf12a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_geral",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um engenheiro de uma empresa responde simultaneamente ao gerente de sua área funcional e ao gerente do projeto no qual trabalha, o que gera conflitos de prioridades entre as duas chefias. Essa configuração é típica da estrutura",
+        "options": [
+          "linear, em que cada empregado responde a um único chefe em linha de autoridade direta",
+          "funcional pura, que concentra a autoridade em chefias de especialidade sem projetos paralelos",
+          "divisional, em que cada divisão opera com autonomia e é completa quanto às suas funções",
+          "matricial, que combina critérios funcional e por projeto e relativiza a unidade de comando"
+        ],
+        "explanation": "Na estrutura matricial, o empregado se subordina ao mesmo tempo a um gestor funcional e a um gestor de projeto ou produto, o que relativiza a unidade de comando e exige negociação de prioridades. Na funcional pura e na linear há chefia única. Na divisional, cada divisão é autônoma e reúne suas funções, sem dupla subordinação do empregado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company's engineer reports to both the manager of his functional area and the manager of the project he works on, creating conflicts over priorities between the two managers. This arrangement is typical of which structure?",
+          "options": [
+            "line structure, in which each employee reports to one manager in a direct line of authority",
+            "pure functional structure, in which authority is concentrated in managers of specialized functions, without parallel projects",
+            "divisional structure, in which each division operates independently and has all the functions it needs",
+            "matrix structure, which combines functional and project-based organization and relaxes unity of command"
+          ],
+          "explanation": "In a matrix structure, the employee reports simultaneously to a functional manager and a project or product manager. This relaxes unity of command and requires negotiating priorities. In the pure functional and line structures, there is only one supervisor. In a divisional structure, each division operates independently and has its own functions, without employees reporting to two managers."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un ingeniero de una empresa responde a la vez al gerente de su área funcional y al gerente del proyecto en el que trabaja, lo que genera conflictos de prioridades entre ambos. ¿De qué estructura es típica esta configuración?",
+          "options": [
+            "lineal, en la que cada empleado responde a un solo jefe mediante una línea directa de autoridad",
+            "funcional pura, que concentra la autoridad en jefaturas especializadas sin proyectos paralelos",
+            "divisional, en la que cada división opera con autonomía y dispone de todas sus funciones",
+            "matricial, que combina criterios funcionales y por proyecto y flexibiliza la unidad de mando"
+          ],
+          "explanation": "En la estructura matricial, el empleado depende al mismo tiempo de un gerente funcional y de otro de proyecto o producto. Esto flexibiliza la unidad de mando y exige negociar las prioridades. En la funcional pura y en la lineal hay una sola jefatura. En la divisional, cada división es autónoma y reúne sus funciones, sin que el empleado tenga una doble dependencia."
+        }
+      ]
+    },
+    {
+      "question_id": "edabc9c6-7040-6f5e-3f66-c39b1fbe6a90",
+      "source_hash": "cec6148acfd812556edeb63652d25398",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_geral",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma gerente fixa para a equipe a meta de reduzir em 15% o tempo de atendimento em três meses, com acompanhamento semanal e feedback. A prática se apoia na teoria de Locke, segundo a qual",
+        "options": [
+          "metas fáceis, sem acompanhamento, tendem a produzir desempenho superior ao das desafiadoras",
+          "metas impostas, sem aceitação do empregado, sempre elevam o desempenho individual",
+          "metas vagas do tipo 'faça o melhor possível' tendem a produzir desempenho superior",
+          "metas específicas e desafiadoras, com feedback, tendem a produzir desempenho superior"
+        ],
+        "explanation": "Na teoria da fixação de objetivos (Locke), metas claras, específicas e desafiadoras, aceitas pelos empregados e acompanhadas de feedback, elevam o desempenho. Metas vagas orientam pouco, e metas muito fáceis exigem pouco esforço. A imposição sem aceitação reduz o comprometimento, e o efeito depende também de capacidade e de feedback; afirmar que sempre eleva o desempenho é incorreto."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A manager sets a target for her team of reducing service time by 15% in three months, with weekly monitoring and feedback. This practice draws on Locke's theory, which holds that",
+          "options": [
+            "easy goals without monitoring tend to result in better performance than challenging goals",
+            "goals imposed without employee acceptance always improve individual performance",
+            "vague goals such as “do your best” tend to result in better performance",
+            "specific, challenging goals with feedback tend to result in better performance"
+          ],
+          "explanation": "In Locke's goal-setting theory, clear, specific, and challenging goals that employees accept and receive feedback on improve performance. Vague goals provide little guidance, and goals that are too easy require little effort. Imposing goals without acceptance reduces commitment. The effect also depends on ability and feedback, so claiming that it always improves performance is incorrect."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una gerente fija al equipo la meta de reducir en un 15% el tiempo de atención en tres meses, con seguimiento semanal y retroalimentación. Esta práctica se apoya en la teoría de Locke, según la cual",
+          "options": [
+            "las metas fáciles, sin seguimiento, tienden a generar un desempeño superior al de las metas desafiantes",
+            "las metas impuestas, sin aceptación del empleado, siempre mejoran el desempeño individual",
+            "las metas vagas como «hazlo lo mejor que puedas» tienden a generar un desempeño superior",
+            "las metas específicas y desafiantes, con retroalimentación, tienden a generar un desempeño superior"
+          ],
+          "explanation": "Según la teoría de la fijación de metas de Locke, las metas claras, específicas y desafiantes, aceptadas por los empleados y acompañadas de retroalimentación, mejoran el desempeño. Las metas vagas orientan poco y las demasiado fáciles exigen poco esfuerzo. La imposición sin aceptación reduce el compromiso, y el efecto depende también de la capacidad y de la retroalimentación. Afirmar que siempre mejora el desempeño es incorrecto."
+        }
+      ]
+    },
+    {
+      "question_id": "a0709923-f251-1af6-9963-b8b9334e189a",
+      "source_hash": "e8e641ed3b1b5a637aff7bc30148e9a9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_geral",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma empresa tem um presidente, cada gestor supervisiona exatamente 3 subordinados diretos e a hierarquia possui 4 níveis no total, contando o presidente como primeiro nível. Considerando que todos os níveis estão completos, o número total de pessoas na estrutura é",
+        "options": [
+          "27, número de ocupantes do nível mais baixo",
+          "13, resultado da soma 1 + 3 + 9",
+          "81, resultado de 3 elevado ao número de níveis",
+          "40, resultado da soma 1 + 3 + 9 + 27"
+        ],
+        "explanation": "Com amplitude 3 e 4 níveis completos, há 1 presidente, 3 no segundo nível, 9 no terceiro e 27 no quarto: 1 + 3 + 9 + 27 = 40. Contar só o último nível dá 27. Somar apenas três níveis dá 13. Elevar 3 a 4 dá 81 e ignora que a estrutura cresce de forma cumulativa, nível a nível, a partir de um único presidente."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company has one president, each manager supervises exactly 3 direct reports, and the hierarchy has 4 levels in total, counting the president as the first level. If all levels are full, how many people are in the structure?",
+          "options": [
+            "27, the number of people at the lowest level",
+            "13, the sum of 1 + 3 + 9",
+            "81, the result of raising 3 to the power of the number of levels",
+            "40, the sum of 1 + 3 + 9 + 27"
+          ],
+          "explanation": "With a span of 3 and 4 full levels, there is 1 president, 3 people at the second level, 9 at the third, and 27 at the fourth: 1 + 3 + 9 + 27 = 40. Counting only the last level gives 27. Adding only three levels gives 13. Raising 3 to the power of 4 gives 81 and ignores that the structure adds each level's headcount, starting with just one president."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa tiene un presidente, cada gerente supervisa exactamente a 3 subordinados directos y la jerarquía tiene 4 niveles en total, contando al presidente como primer nivel. Si todos los niveles están completos, ¿cuántas personas hay en la estructura?",
+          "options": [
+            "27, el número de personas del nivel más bajo",
+            "13, el resultado de la suma 1 + 3 + 9",
+            "81, el resultado de elevar 3 al número de niveles",
+            "40, el resultado de la suma 1 + 3 + 9 + 27"
+          ],
+          "explanation": "Con una amplitud de control de 3 y 4 niveles completos, hay 1 presidente, 3 personas en el segundo nivel, 9 en el tercero y 27 en el cuarto: 1 + 3 + 9 + 27 = 40. Contar solo el último nivel da 27. Sumar solo tres niveles da 13. Elevar 3 a 4 da 81 y no tiene en cuenta que la estructura acumula las personas de cada nivel a partir de un solo presidente."
+        }
+      ]
+    },
+    {
+      "question_id": "74a21c38-98fc-f388-31cb-38f2732362ef",
+      "source_hash": "d4f098d403600826584020a159f1313b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_geral",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Na grade gerencial de Blake e Mouton, um gestor se preocupa intensamente com a produção e pouco com as pessoas: exige resultados, controla prazos e dá pouca atenção ao clima da equipe. Esse estilo corresponde à posição",
+        "options": [
+          "9,9, de alta ênfase na produção e nas pessoas, conhecido como administração de equipe",
+          "1,9, de baixa ênfase na produção e alta ênfase nas pessoas, conhecido como administração de clube",
+          "9,1, de alta ênfase na produção e baixa ênfase nas pessoas, conhecido como autoridade-obediência",
+          "1,1, de baixa ênfase na produção e nas pessoas, conhecido como administração empobrecida"
+        ],
+        "explanation": "Na grade, o primeiro número indica a preocupação com a produção e o segundo, com as pessoas. Alta produção e baixa ênfase nas pessoas é 9,1 (autoridade-obediência). O 1,9 privilegia o clima, o 1,1 é o estilo de omissão e o 9,9 integra resultados e pessoas. O caso descreve cobrança de resultados sem atenção ao clima, o que só se encaixa no primeiro estilo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "On Blake and Mouton's Managerial Grid, a manager shows strong concern for production and little concern for people. The manager demands results, keeps close track of deadlines, and pays little attention to the team's work climate. Which position corresponds to this style?",
+          "options": [
+            "9,9, with high concern for production and people, known as team management",
+            "1,9, with low concern for production and high concern for people, known as country club management",
+            "9,1, with high concern for production and low concern for people, known as authority-obedience",
+            "1,1, with low concern for production and people, known as impoverished management"
+          ],
+          "explanation": "On the grid, the first number is concern for production, and the second is concern for people. High concern for production and low concern for people is 9,1 (authority-obedience). Style 1,9 prioritizes the work climate, 1,1 is the hands-off style, and 9,9 integrates results and people. The manager here demands results and gives little attention to the team's work climate, which fits only the first style discussed."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la rejilla gerencial de Blake y Mouton, un gerente se preocupa intensamente por la producción y poco por las personas: exige resultados, controla los plazos y presta poca atención al clima del equipo. ¿A qué posición corresponde este estilo?",
+          "options": [
+            "9,9, con gran énfasis en la producción y en las personas, conocido como dirección en equipo",
+            "1,9, con poco énfasis en la producción y gran énfasis en las personas, conocido como dirección de club campestre",
+            "9,1, con gran énfasis en la producción y poco énfasis en las personas, conocido como autoridad-obediencia",
+            "1,1, con poco énfasis en la producción y en las personas, conocido como dirección empobrecida"
+          ],
+          "explanation": "En la rejilla, el primer número indica la preocupación por la producción y el segundo, por las personas. La alta preocupación por la producción y la baja preocupación por las personas corresponden al 9,1 (autoridad-obediencia). El 1,9 privilegia el clima, el 1,1 es el estilo de omisión y el 9,9 integra resultados y personas. El caso describe una exigencia de resultados que deja de lado el clima, algo que solo encaja con el primer estilo explicado."
+        }
+      ]
+    }
+  ]
+}
