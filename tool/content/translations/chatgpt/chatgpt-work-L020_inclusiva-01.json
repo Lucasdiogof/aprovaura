@@ -1,0 +1,642 @@
+{
+  "batch_id": "chatgpt-work-L020_inclusiva-01",
+  "status": "independently_reviewed",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "English from main L020, reviewed against production source text. Spanish localized and independently reviewed before recovery. Recreated from that reviewed translation after workspace reset; both locales checked for completeness, option order, article references, and exact source match.",
+  "count": 15,
+  "translations_count": 30,
+  "questions": [
+    {
+      "question_id": "02f19120-1889-7314-3f75-1a80e2c76b58",
+      "subject": "educacao_inclusiva",
+      "family": "L020_inclusiva",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Quanto à formação de professores, a LBI estabelece a adoção de:",
+        "options": [
+          "formação inclusiva na etapa continuada, vedada sua inclusão nos cursos de formação inicial",
+          "cursos facultativos oferecidos por iniciativa de cada professor, sem integrar programas oficiais",
+          "formação inclusiva voltada aos professores de educação especial, dispensados os demais docentes",
+          "práticas pedagógicas inclusivas pelos programas de formação inicial e continuada de professores"
+        ],
+        "explanation": "O art. 28, X, determina práticas pedagógicas inclusivas nos programas de formação inicial e continuada de professores, o que alcança todos os docentes, não só os de educação especial. Formação só continuada ou facultativa e desvinculada de programas oficiais não atende ao dispositivo."
+      },
+      "source_hash": "dcb713b04aeb7fc7dbdb16c108c292fe",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Regarding teacher training, the LBI (Lei Brasileira de Inclusão, the Brazilian Inclusion Law) establishes the adoption of:",
+          "options": [
+            "inclusive training only as part of continuing education, with its inclusion in initial teacher training programs prohibited",
+            "optional courses offered on each teacher’s initiative, outside official programs",
+            "inclusive training aimed at special education teachers, with other teachers exempted",
+            "inclusive teaching practices in initial and continuing teacher training programs"
+          ],
+          "explanation": "Art. 28, X, requires inclusive teaching practices in initial and continuing teacher training programs. This applies to all teachers, including special education teachers. Providing training only as continuing education, or making it optional and offering it outside official programs, does not satisfy the provision."
+        },
+        {
+          "locale": "es",
+          "prompt": "En cuanto a la formación docente, la LBI (Lei Brasileira de Inclusão) establece la adopción de",
+          "options": [
+            "formación inclusiva en la etapa de formación continua, con prohibición de incluirla en los cursos de formación inicial",
+            "cursos optativos ofrecidos por iniciativa de cada profesor, fuera de los programas oficiales",
+            "formación inclusiva dirigida a los profesores de educación especial, con exención para los demás docentes",
+            "prácticas pedagógicas inclusivas en los programas de formación inicial y continua de docentes"
+          ],
+          "explanation": "El art. 28, X, establece prácticas pedagógicas inclusivas en los programas de formación inicial y continua de docentes, lo que abarca a todos los docentes, incluidos los de educación especial. La formación exclusivamente continua o la formación optativa al margen de los programas oficiales no cumple la disposición."
+        }
+      ]
+    },
+    {
+      "question_id": "1c777ddd-8e9a-0b22-3dc2-f06813de6553",
+      "subject": "educacao_inclusiva",
+      "family": "L020_inclusiva",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Constitui incumbência do poder público, prevista no art. 28 da LBI, assegurar o ensino de Libras, do Sistema Braille e de uso de recursos de tecnologia assistiva, com o objetivo de:",
+        "options": [
+          "condicionar a matrícula do estudante ao domínio prévio desses recursos",
+          "substituir o currículo comum por conteúdos funcionais para estudantes com deficiência",
+          "ampliar habilidades funcionais dos estudantes, promovendo sua autonomia e participação",
+          "restringir o uso desses recursos às salas de AEE, vedada sua utilização na classe comum"
+        ],
+        "explanation": "O art. 28, XII, prevê ensino de Libras, Braille e uso de tecnologia assistiva para ampliar habilidades funcionais e promover autonomia e participação. Os recursos devem ser acessíveis em todo o ambiente escolar; não substituem o currículo nem são condição para a matrícula."
+      },
+      "source_hash": "853dc1ddd2eb67f30a08a486d29c6c2b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "It is a duty of the government, provided for in art. 28 of the LBI (Lei Brasileira de Inclusão, the Brazilian Inclusion Law), to ensure the teaching of Libras (Brazilian Sign Language), the Braille System, and the use of assistive technology resources, with the aim of:",
+          "options": [
+            "conditioning the student's enrollment on prior mastery of these resources",
+            "replacing the common curriculum with functional content for students with disabilities",
+            "expanding students' functional skills, promoting their autonomy and participation",
+            "restricting the use of these resources to AEE rooms, with their use in the regular classroom prohibited"
+          ],
+          "explanation": "Art. 28, XII, provides for the teaching of Libras, Braille, and the use of assistive technology to expand functional skills and promote autonomy and participation. The resources must be accessible throughout the school environment; they do not replace the curriculum nor are they a condition for enrollment."
+        },
+        {
+          "locale": "es",
+          "prompt": "Es responsabilidad del poder público, según el art. 28 de la LBI (Lei Brasileira de Inclusão), garantizar la enseñanza de Libras (lengua de señas brasileña), del sistema braille y del uso de recursos de tecnología de apoyo con el objetivo de",
+          "options": [
+            "condicionar la matrícula del estudiante al dominio previo de esos recursos",
+            "sustituir el currículo común por contenidos funcionales para estudiantes con discapacidad",
+            "ampliar las habilidades funcionales de los estudiantes y promover su autonomía y participación",
+            "restringir el uso de esos recursos a las salas de AEE (Atendimento Educacional Especializado) y prohibirlo en el aula común"
+          ],
+          "explanation": "El art. 28, XII, prevé la enseñanza de Libras, del braille y del uso de tecnología de apoyo para ampliar las habilidades funcionales y promover la autonomía y la participación. Los recursos deben ser accesibles en todo el entorno escolar. No sustituyen el currículo ni son condición para la matrícula."
+        }
+      ]
+    },
+    {
+      "question_id": "35dd9587-8835-42d2-bedb-f9d5748bc433",
+      "subject": "educacao_inclusiva",
+      "family": "L020_inclusiva",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A LBI define profissional de apoio escolar como a pessoa que exerce atividades de:",
+        "options": [
+          "tradução e interpretação de Libras, exclusivamente em atividades de sala de aula",
+          "avaliação diagnóstica e elaboração do plano de AEE, em substituição ao professor especializado",
+          "alimentação, higiene e locomoção do estudante, atuando em todas as atividades escolares em que for necessário",
+          "ensino de conteúdos curriculares, substituindo o professor regente nas turmas em que há estudante com deficiência"
+        ],
+        "explanation": "O art. 3º, XIII, descreve o profissional de apoio escolar como quem cuida de alimentação, higiene e locomoção e atua nas atividades escolares em que for necessário. Não substitui o professor, não elabora o plano de AEE (função do professor especializado) e não se confunde com o intérprete de Libras."
+      },
+      "source_hash": "1113228a09f6e4f734fab75347b8b4c5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The LBI (Lei Brasileira de Inclusão, the Brazilian Inclusion Law) defines a school support professional as the person who performs activities of:",
+          "options": [
+            "Libras (Brazilian Sign Language) translation and interpretation, exclusively in classroom activities",
+            "diagnostic assessment and preparation of the AEE (specialized educational support) plan in place of the specialist teacher",
+            "assisting the student with eating, hygiene, and mobility in all school activities where needed",
+            "teaching curricular content in place of the classroom teacher in classes with a student with a disability"
+          ],
+          "explanation": "Art. 3º, XIII, describes the school support professional as someone who takes care of feeding, hygiene, and mobility and acts in school activities where needed. They do not replace the teacher, do not prepare the AEE (specialized educational support) plan (a function of the specialized teacher), and are not to be confused with the Libras interpreter."
+        },
+        {
+          "locale": "es",
+          "prompt": "La LBI (Lei Brasileira de Inclusão) define al profesional de apoyo escolar como la persona que realiza actividades de",
+          "options": [
+            "traducción e interpretación de Libras (lengua de señas brasileña), exclusivamente en actividades de aula",
+            "evaluación diagnóstica y elaboración del plan de AEE (Atendimento Educacional Especializado), en sustitución del profesor especializado",
+            "alimentación, higiene y desplazamiento del estudiante, con intervención en todas las actividades escolares en las que sea necesario",
+            "enseñanza de contenidos curriculares, en sustitución del profesor a cargo del grupo cuando hay un estudiante con discapacidad"
+          ],
+          "explanation": "El art. 3º, XIII, describe al profesional de apoyo escolar como quien se ocupa de la alimentación, la higiene y el desplazamiento del estudiante y participa en todas las actividades escolares en las que sea necesario. No sustituye al profesor, no elabora el plan de AEE (función del profesor especializado) y no debe confundirse con el intérprete de Libras."
+        }
+      ]
+    },
+    {
+      "question_id": "57e697bb-10d0-df6e-7187-08c3a88279bb",
+      "subject": "educacao_inclusiva",
+      "family": "L020_inclusiva",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A LBI prevê medidas de apoio que favoreçam o desenvolvimento dos aspectos linguísticos, culturais, vocacionais e profissionais, levando em conta:",
+        "options": [
+          "o talento, a criatividade, as habilidades e os interesses do estudante com deficiência",
+          "a vontade exclusiva da família quanto ao percurso formativo do estudante",
+          "o grau de comprometimento atestado em laudo médico e a expectativa de produtividade futura",
+          "a disponibilidade orçamentária da escola e a demanda das empresas locais"
+        ],
+        "explanation": "O art. 28, IX, orienta o apoio ao desenvolvimento linguístico, cultural, vocacional e profissional segundo talento, criatividade, habilidades e interesses do estudante. Laudo, orçamento, mercado local ou vontade exclusiva da família deslocam o foco do protagonismo do estudante."
+      },
+      "source_hash": "1aec0ba1128d5c45d5deb7fd180019ab",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The LBI (Lei Brasileira de Inclusão, the Brazilian Inclusion Law) provides for support measures that foster the development of linguistic, cultural, vocational, and professional aspects, taking into account:",
+          "options": [
+            "the talent, creativity, skills, and interests of the student with a disability",
+            "the exclusive wishes of the family regarding the student's educational path",
+            "the degree of impairment attested in a medical report and the expectation of future productivity",
+            "the school's budget availability and the demand of local companies"
+          ],
+          "explanation": "Art. 28, IX, guides support for linguistic, cultural, vocational, and professional development according to the student's talent, creativity, skills, and interests. A medical report, budget, local market, or the family's exclusive wishes shift the focus away from the student's agency."
+        },
+        {
+          "locale": "es",
+          "prompt": "La LBI (Lei Brasileira de Inclusão) prevé medidas de apoyo que favorezcan el desarrollo de los aspectos lingüísticos, culturales, vocacionales y profesionales, teniendo en cuenta",
+          "options": [
+            "el talento, la creatividad, las habilidades y los intereses del estudiante con discapacidad",
+            "la voluntad exclusiva de la familia en cuanto a la trayectoria formativa del estudiante",
+            "el grado de afectación acreditado en el informe médico y la expectativa de productividad futura",
+            "la disponibilidad presupuestaria de la escuela y la demanda de las empresas locales"
+          ],
+          "explanation": "El art. 28, IX, orienta el apoyo al desarrollo lingüístico, cultural, vocacional y profesional de acuerdo con el talento, la creatividad, las habilidades y los intereses del estudiante. El informe médico, el presupuesto, el mercado local o la voluntad exclusiva de la familia desplazan al estudiante como protagonista."
+        }
+      ]
+    },
+    {
+      "question_id": "5ea637d1-1a5b-9542-7816-52124d43372f",
+      "subject": "educacao_inclusiva",
+      "family": "L020_inclusiva",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Segundo a LDB, o atendimento educacional em classes, escolas ou serviços especializados será feito quando:",
+        "options": [
+          "a escola regular não dispuser de sala de recursos, ainda que o aluno consiga participar da classe comum",
+          "houver diagnóstico de deficiência, como regra geral para todos os casos de matrícula",
+          "a integração nas classes comuns não for possível, em razão das condições específicas dos alunos",
+          "a família requerer a matrícula em escola especial, independentemente das condições do aluno"
+        ],
+        "explanation": "O art. 58, §2º, admite o atendimento especializado fora da classe comum apenas quando, por condições específicas do aluno, não for possível a integração. A regra é a matrícula na rede regular; vontade da família, falta de sala de recursos ou o simples diagnóstico não justificam segregação."
+      },
+      "source_hash": "e410ee0129725b1f373b63bb4dcb2aa5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under the LDB (Lei de Diretrizes e Bases da Educação Nacional, the Brazilian National Education Guidelines and Bases Law), educational services in specialized classes, schools, or services will be provided when:",
+          "options": [
+            "the regular school does not have a resource room, even if the student is able to participate in the regular class",
+            "there is a diagnosis of disability, as a general rule for all enrollment cases",
+            "integration into regular classes is not possible, due to the specific conditions of the students",
+            "the family requests enrollment in a special school, regardless of the student's conditions"
+          ],
+          "explanation": "Art. 58, §2º, permits specialized educational services outside the regular classroom only when the student’s specific circumstances make integration impossible. The general rule is enrollment in the regular school system. The family’s wishes, a lack of a resource room, or a diagnosis alone do not justify segregation."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según la LDB (Lei de Diretrizes e Bases da Educação Nacional), la atención educativa en clases, escuelas o servicios especializados se prestará cuando",
+          "options": [
+            "la escuela regular no disponga de una sala de recursos, aunque el estudiante pueda participar en el aula común",
+            "exista un diagnóstico de discapacidad, como regla general para todos los casos de matrícula",
+            "la integración en las aulas comunes no sea posible debido a las condiciones específicas de los estudiantes",
+            "la familia solicite la matrícula en una escuela especial, independientemente de las condiciones del estudiante"
+          ],
+          "explanation": "El art. 58, §2º, admite la atención especializada fuera del aula común solo cuando las condiciones específicas del estudiante impiden la integración. La regla es la matrícula en la red regular. La voluntad de la familia, la falta de una sala de recursos o el mero diagnóstico no justifican la segregación."
+        }
+      ]
+    },
+    {
+      "question_id": "69ad0364-eb5d-a9b0-9fc5-9242908d4688",
+      "subject": "educacao_inclusiva",
+      "family": "L020_inclusiva",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Conforme a LDB (Lei 9.394/1996), a educação especial é definida como:",
+        "options": [
+          "etapa da educação básica oferecida em instituições especializadas, para estudantes com deficiência e com dificuldades de aprendizagem",
+          "modalidade escolar, preferencialmente na rede regular, para educandos com deficiência, TGD e altas habilidades",
+          "programa assistencial da área de saúde, ofertado fora do sistema de ensino, para estudantes com deficiência",
+          "nível de ensino posterior ao ensino médio, voltado à formação profissional de pessoas com deficiência"
+        ],
+        "explanation": "O art. 58 da LDB define educação especial como modalidade de educação escolar, preferencialmente na rede regular, para esse público. Não é etapa (educação infantil, fundamental e média), nem programa de saúde, nem nível posterior ao ensino médio."
+      },
+      "source_hash": "77e41a1c3d56a20dd7f46562c797c757",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under the LDB (Lei 9.394/1996, the Brazilian National Education Guidelines and Bases Law), special education is defined as:",
+          "options": [
+            "a stage of basic education offered in specialized institutions to students with disabilities and learning difficulties",
+            "a type of school education, preferably provided in the regular school system, for students with disabilities, TGD (pervasive developmental disorders), or high abilities",
+            "a welfare program in the health sector, provided outside the education system for students with disabilities",
+            "a level of education after high school that provides vocational training to people with disabilities"
+          ],
+          "explanation": "Art. 58 of the LDB defines special education as a mode of school education, preferably in the regular system, for this population. It is not a stage (early childhood, elementary, and secondary education), nor a health program, nor a level after high school."
+        },
+        {
+          "locale": "es",
+          "prompt": "Conforme a la LDB (Lei 9.394/1996), la educación especial se define como",
+          "options": [
+            "una etapa de la educación básica ofrecida en instituciones especializadas a estudiantes con discapacidad y dificultades de aprendizaje",
+            "una modalidad de educación escolar, preferentemente en la red regular, para estudiantes con discapacidad, TGD (trastornos generalizados del desarrollo) y altas capacidades",
+            "un programa asistencial del área de salud, ofrecido fuera del sistema educativo a estudiantes con discapacidad",
+            "un nivel educativo posterior a la educación media orientado a la formación profesional de personas con discapacidad"
+          ],
+          "explanation": "El art. 58 de la LDB define la educación especial como una modalidad de educación escolar, preferentemente en la red regular, destinada a esa población. No es una etapa (educación infantil, fundamental o media), un programa de salud ni un nivel posterior a la educación media."
+        }
+      ]
+    },
+    {
+      "question_id": "6a331868-19ac-ac43-ff7e-97300ccc2200",
+      "subject": "educacao_inclusiva",
+      "family": "L020_inclusiva",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Sobre os professores para o atendimento de educandos da educação especial, a LDB assegura:",
+        "options": [
+          "professores especializados para o AEE e professores da classe comum capacitados para integrá-los",
+          "voluntários com experiência prática, preferencialmente indicados pela família do educando",
+          "professores do ensino regular com formação em Pedagogia, dispensando qualquer especialização adicional",
+          "apenas professores especializados, ficando os professores da classe comum dispensados de participar do processo"
+        ],
+        "explanation": "O art. 59, III, exige professores com especialização adequada, em nível médio ou superior, para o atendimento especializado, e professores do ensino regular capacitados para a integração. Dispensar o professor da classe comum, a especialização ou usar voluntários contraria a norma."
+      },
+      "source_hash": "c94cf037b328f938048d62f97db54739",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Regarding teachers for serving special education students, the LDB (Lei de Diretrizes e Bases da Educação Nacional, the Brazilian National Education Guidelines and Bases Law) ensures:",
+          "options": [
+            "specialized teachers for AEE and regular-class teachers trained to integrate them",
+            "volunteers with practical experience, preferably referred by the student's family",
+            "regular-education teachers with a degree in Pedagogy, with no additional specialization required",
+            "only specialized teachers, with regular-class teachers exempted from taking part in the process"
+          ],
+          "explanation": "Art. 59, III, requires appropriately specialized teachers, trained at the secondary or higher education level, for specialized educational services, and regular teachers trained to integrate these students. Dispensing with the classroom teacher or with specialist training, or relying on volunteers, would violate the provision."
+        },
+        {
+          "locale": "es",
+          "prompt": "En relación con los docentes que atienden a estudiantes de educación especial, la LDB (Lei de Diretrizes e Bases da Educação Nacional) garantiza",
+          "options": [
+            "profesores especializados para el AEE (Atendimento Educacional Especializado) y profesores del aula común capacitados para integrar a los estudiantes",
+            "voluntarios con experiencia práctica, preferentemente propuestos por la familia del estudiante",
+            "profesores de la enseñanza regular con formación en Pedagogía, sin necesidad de especialización adicional",
+            "solo profesores especializados, con exención de participar para los profesores del aula común"
+          ],
+          "explanation": "El art. 59, III, exige profesores con especialización adecuada, de nivel medio o superior, para la atención especializada y profesores de la enseñanza regular capacitados para la integración. Prescindir del profesor del aula común o de la especialización, o recurrir a voluntarios, contraviene la norma."
+        }
+      ]
+    },
+    {
+      "question_id": "70c93d61-6c5d-e867-48ee-f8e63c4ee926",
+      "subject": "educacao_inclusiva",
+      "family": "L020_inclusiva",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A LBI prevê a participação dos estudantes com deficiência e de suas famílias:",
+        "options": [
+          "na etapa de matrícula, momento em que a família elabora o plano de AEE do estudante",
+          "por meio de representantes indicados pelo poder público, sem escolha da comunidade escolar",
+          "nas reuniões de pais, em caráter consultivo e sem voz nos colegiados da escola",
+          "nas diversas instâncias de atuação da comunidade escolar"
+        ],
+        "explanation": "O art. 28, VIII, assegura participação de estudantes com deficiência e famílias nas diversas instâncias de atuação da comunidade escolar. Não se limita a reuniões de pais, à matrícula ou a representantes indicados pelo poder público."
+      },
+      "source_hash": "a30c6a7c9c8081b5f6e01bfe53d75d28",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The LBI (Lei Brasileira de Inclusão, the Brazilian Inclusion Law) provides for the participation of students with disabilities and their families:",
+          "options": [
+            "at the enrollment stage, when the family prepares the student's AEE plan",
+            "through representatives appointed by the government, without choice by the school community",
+            "in parent meetings, in an advisory capacity and with no voice in the school's collegiate bodies",
+            "in the various bodies through which the school community acts"
+          ],
+          "explanation": "Art. 28, VIII, ensures the participation of students with disabilities and their families in the various bodies through which the school community acts. It is not limited to parent meetings, enrollment, or representatives appointed by the government."
+        },
+        {
+          "locale": "es",
+          "prompt": "La LBI (Lei Brasileira de Inclusão) prevé la participación de los estudiantes con discapacidad y de sus familias",
+          "options": [
+            "en la etapa de matrícula, cuando la familia elabora el plan de AEE (Atendimento Educacional Especializado) del estudiante",
+            "a través de representantes designados por el poder público sin que los elija la comunidad escolar",
+            "en las reuniones de padres, con carácter consultivo y sin voz en los órganos colegiados de la escuela",
+            "en los distintos ámbitos de actuación de la comunidad escolar"
+          ],
+          "explanation": "El art. 28, VIII, garantiza la participación de estudiantes con discapacidad y sus familias en los distintos ámbitos de actuación de la comunidad escolar. No se limita a las reuniones de padres, a la matrícula ni a representantes designados por el poder público."
+        }
+      ]
+    },
+    {
+      "question_id": "a684a29f-1a98-59a7-3e22-980f32b1508d",
+      "subject": "educacao_inclusiva",
+      "family": "L020_inclusiva",
+      "correct_index": 3,
+      "source": {
+        "prompt": "O art. 28, VII, da LBI trata do planejamento de estudo de caso, de elaboração de plano de atendimento educacional especializado, de organização de recursos e serviços de acessibilidade e de:",
+        "options": [
+          "aplicação de avaliação padronizada única, sem adaptação de instrumentos, a todos os estudantes",
+          "exigência de laudo médico como condição para a matrícula e o atendimento do estudante",
+          "oferta de turmas separadas por tipo de impedimento, para facilitar o atendimento especializado",
+          "disponibilização e usabilidade pedagógica de recursos de tecnologia assistiva"
+        ],
+        "explanation": "O inciso VII une planejamento (estudo de caso e plano de AEE) à organização de recursos de acessibilidade e à disponibilização e usabilidade pedagógica de tecnologia assistiva: o plano só se concretiza se os recursos chegam ao estudante e são usados no ensino. Turmas separadas, laudo como condição de matrícula e avaliação sem adaptação não constam do inciso e contrariam a lógica inclusiva."
+      },
+      "source_hash": "87c27b06049410b966a25656a6894460",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Art. 28, VII, of the LBI (Lei Brasileira de Inclusão, the Brazilian Inclusion Law) deals with case-study planning, preparation of a specialized educational support (AEE) plan, organization of accessibility resources and services, and:",
+          "options": [
+            "application of a single standardized assessment, with no adaptation of instruments, to all students",
+            "requirement of a medical report as a condition for the student's enrollment and services",
+            "offering of classes separated by type of impairment, to facilitate specialized services",
+            "provision and pedagogical usability of assistive technology resources"
+          ],
+          "explanation": "Item VII links planning (case study and AEE plan) to the organization of accessibility resources and to the provision and pedagogical usability of assistive technology: the plan only materializes if the resources reach the student and are used in teaching. Separate classes, a medical report as a condition for enrollment, and assessment without adaptation are not in the item and go against the inclusive logic."
+        },
+        {
+          "locale": "es",
+          "prompt": "El art. 28, VII, de la LBI (Lei Brasileira de Inclusão) trata de la planificación de estudios de caso, la elaboración de planes de atención educativa especializada, la organización de recursos y servicios de accesibilidad y",
+          "options": [
+            "la aplicación de una evaluación estandarizada única, sin adaptar los instrumentos, a todos los estudiantes",
+            "la exigencia de un informe médico como condición para la matrícula y la atención del estudiante",
+            "la oferta de grupos separados por tipo de limitación, para facilitar la atención especializada",
+            "la disponibilidad y la posibilidad de uso pedagógico de los recursos de tecnología de apoyo"
+          ],
+          "explanation": "El inciso VII vincula la planificación (estudio de caso y plan de AEE, Atendimento Educacional Especializado) con la organización de recursos de accesibilidad y con la disponibilidad y la posibilidad de uso pedagógico de la tecnología de apoyo. El plan se lleva a la práctica cuando los recursos llegan al estudiante y se usan en la enseñanza. Los grupos separados, el informe médico como requisito de matrícula y la evaluación sin ajustes no figuran en el inciso y contradicen el enfoque inclusivo."
+        }
+      ]
+    },
+    {
+      "question_id": "bdda9944-edc7-53fa-6e23-c4d92d67254a",
+      "subject": "educacao_inclusiva",
+      "family": "L020_inclusiva",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A LBI determina a inclusão, em conteúdos curriculares de cursos de nível superior e de educação profissional técnica e tecnológica, de:",
+        "options": [
+          "estágio supervisionado obrigatório em escolas especiais, em todos os cursos de licenciatura",
+          "conteúdos sobre deficiência apenas nos cursos de Pedagogia e Psicologia",
+          "disciplina obrigatória de Braille para todos os cursos, com carga horária mínima de 120 horas",
+          "temas relacionados à pessoa com deficiência, nos respectivos campos de conhecimento"
+        ],
+        "explanation": "O art. 28, XIV, prevê inclusão de temas relacionados à pessoa com deficiência nos conteúdos curriculares dos cursos superiores e técnicos, nos respectivos campos de conhecimento. Carga horária fixa de Braille, estágio em escolas especiais e restrição a Pedagogia e Psicologia não constam."
+      },
+      "source_hash": "24fa201f2b1e76e2db9aca7289f911ad",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The LBI (Lei Brasileira de Inclusão, the Brazilian Inclusion Law) requires the inclusion, in the curricular content of higher education courses and of technical and technological vocational education, of:",
+          "options": [
+            "a mandatory supervised internship in special schools, in all teaching degree courses",
+            "content on disability only in Pedagogy and Psychology courses",
+            "a mandatory Braille course for all programs, with a minimum workload of 120 hours",
+            "topics related to persons with disabilities, in the respective fields of knowledge"
+          ],
+          "explanation": "Art. 28, XIV, provides for the inclusion of topics related to persons with disabilities in the curricular content of higher education and technical courses, in the respective fields of knowledge. A fixed Braille workload, internships in special schools, and restriction to Pedagogy and Psychology are not in the provision."
+        },
+        {
+          "locale": "es",
+          "prompt": "La LBI (Lei Brasileira de Inclusão) establece que en los contenidos curriculares de los programas de educación superior y de formación profesional técnica y tecnológica se incluyan",
+          "options": [
+            "prácticas supervisadas obligatorias en escuelas especiales en todos los programas de formación inicial docente",
+            "contenidos sobre discapacidad solo en los programas de Pedagogía y Psicología",
+            "una asignatura obligatoria de braille para todos los programas, de al menos 120 horas",
+            "temas relacionados con las personas con discapacidad en los respectivos campos del conocimiento"
+          ],
+          "explanation": "El art. 28, XIV, prevé incluir temas relacionados con las personas con discapacidad en los contenidos curriculares de los programas de nivel superior y técnicos, en sus respectivos campos del conocimiento. La carga horaria fija de braille, las prácticas en escuelas especiales y la restricción a Pedagogía y Psicología no figuran en la disposición."
+        }
+      ]
+    },
+    {
+      "question_id": "cef8bf93-e2fc-b217-cd32-2790a2fb0a50",
+      "subject": "educacao_inclusiva",
+      "family": "L020_inclusiva",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Nos termos da LBI, incumbe ao poder público assegurar projeto pedagógico que institucionalize:",
+        "options": [
+          "o atendimento educacional especializado como substituto da escolarização na classe comum",
+          "o AEE, os serviços de apoio e as adaptações razoáveis necessários aos estudantes",
+          "a adaptação razoável apenas quando requerida judicialmente pela família do estudante",
+          "os serviços de apoio somente nas escolas da rede privada, mediante pagamento adicional"
+        ],
+        "explanation": "O art. 28, III, exige projeto pedagógico que institucionalize o AEE, serviços e adaptações razoáveis, em prol da participação e aprendizagem. O AEE complementa a escolarização; não depende de ordem judicial nem é restrito à rede privada ou condicionado a pagamento."
+      },
+      "source_hash": "89669441334a18801b470ef59ece1e7a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under the LBI (Lei Brasileira de Inclusão, the Brazilian Inclusion Law), it is the government's duty to ensure a pedagogical project that institutionalizes:",
+          "options": [
+            "specialized educational support (AEE) as a substitute for schooling in the regular class",
+            "AEE, support services, and the reasonable accommodations needed by students",
+            "reasonable accommodation only when requested in court by the student's family",
+            "support services only in private schools, upon additional payment"
+          ],
+          "explanation": "Art. 28, III, requires a pedagogical project that institutionalizes AEE, services, and reasonable accommodations, in favor of participation and learning. AEE complements schooling; it does not depend on a court order nor is it restricted to private schools or conditioned on payment."
+        },
+        {
+          "locale": "es",
+          "prompt": "En los términos de la LBI (Lei Brasileira de Inclusão), corresponde al poder público garantizar un proyecto pedagógico que institucionalice",
+          "options": [
+            "la atención educativa especializada como sustituto de la escolarización en el aula común",
+            "el AEE (Atendimento Educacional Especializado), los servicios de apoyo y los ajustes razonables necesarios para los estudiantes",
+            "el ajuste razonable únicamente cuando la familia del estudiante lo solicite por vía judicial",
+            "los servicios de apoyo solo en las escuelas de la red privada, mediante pago adicional"
+          ],
+          "explanation": "El art. 28, III, exige un proyecto pedagógico que institucionalice el AEE, los servicios y los ajustes razonables para favorecer la participación y el aprendizaje. El AEE complementa la escolarización. No depende de una orden judicial, no se restringe a la red privada ni se condiciona a un pago."
+        }
+      ]
+    },
+    {
+      "question_id": "e25f94c5-5172-36e9-bad7-73c33de82fe3",
+      "subject": "educacao_inclusiva",
+      "family": "L020_inclusiva",
+      "correct_index": 1,
+      "source": {
+        "prompt": "De acordo com a redação atual do art. 58, §3º, da LDB, a oferta de educação especial:",
+        "options": [
+          "restringe-se à educação básica e encerra-se com a conclusão do ensino médio",
+          "tem início na educação infantil e estende-se ao longo da vida",
+          "inicia-se aos quatro anos, na pré-escola, e depende de diagnóstico prévio",
+          "inicia-se aos seis anos, com a matrícula no primeiro ano do ensino fundamental"
+        ],
+        "explanation": "O art. 58, §3º, na redação da Lei 13.632/2018, fixa que a oferta tem início na educação infantil e se estende ao longo da vida. As demais alternativas condicionam o início a idade posterior ou a diagnóstico, ou encerram o atendimento na educação básica, restringindo indevidamente o direito."
+      },
+      "source_hash": "3d38da74f0fe055472057c34f2c58547",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "According to the current wording of art. 58, §3º, of the LDB (Lei de Diretrizes e Bases da Educação Nacional, the Brazilian National Education Guidelines and Bases Law), the provision of special education:",
+          "options": [
+            "is restricted to basic education and ends with the completion of high school",
+            "begins in early childhood education and extends throughout life",
+            "begins at age four, in preschool, and depends on a prior diagnosis",
+            "begins at age six, with enrollment in the first year of elementary school"
+          ],
+          "explanation": "Art. 58, §3º, as worded by Lei 13.632/2018, establishes that provision begins in early childhood education and extends throughout life. The other options condition the start on a later age or on a diagnosis, or end services at basic education, unduly restricting the right."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según la redacción actual del art. 58, §3º, de la LDB (Lei de Diretrizes e Bases da Educação Nacional), la oferta de educación especial",
+          "options": [
+            "se restringe a la educación básica y termina al concluir la educación media",
+            "comienza en la educación infantil y se extiende a lo largo de toda la vida",
+            "comienza a los cuatro años, en preescolar, y depende de un diagnóstico previo",
+            "comienza a los seis años, con la matrícula en el primer año de la educación fundamental"
+          ],
+          "explanation": "El art. 58, §3º, en la redacción de la Lei 13.632/2018, establece que la oferta comienza en la educación infantil y se extiende a lo largo de la vida. Las demás alternativas supeditan el inicio a una edad posterior o a un diagnóstico, o sitúan el fin de la atención en la educación básica, con lo que restringen indebidamente el derecho."
+        }
+      ]
+    },
+    {
+      "question_id": "f30e7986-8320-28e4-504b-5ba804af6cda",
+      "subject": "educacao_inclusiva",
+      "family": "L020_inclusiva",
+      "correct_index": 1,
+      "source": {
+        "prompt": "No que se refere à acessibilidade, o art. 28 da LBI determina ao poder público assegurar:",
+        "options": [
+          "acessibilidade nas salas de aula, excluídas as áreas comuns e as atividades extracurriculares",
+          "acessibilidade a edificações, ambiente e atividades de todos os níveis, para toda a comunidade escolar",
+          "acessibilidade aos estudantes com deficiência matriculados, sem alcance aos trabalhadores da educação",
+          "acessibilidade nas edificações novas, ficando dispensadas as escolas construídas antes da lei"
+        ],
+        "explanation": "O art. 28, XVI, estende a acessibilidade a todos os estudantes, trabalhadores da educação e demais integrantes da comunidade escolar, a edificações, ambiente e atividades em todas as etapas e níveis. As alternativas excluem escolas antigas, trabalhadores ou áreas comuns, o que a lei não faz."
+      },
+      "source_hash": "c1bffb27a304cf97a5911d3df1685ee6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Regarding accessibility, art. 28 of the LBI (Lei Brasileira de Inclusão, the Brazilian Inclusion Law) requires the government to ensure:",
+          "options": [
+            "accessibility in classrooms, excluding common areas and extracurricular activities",
+            "accessibility to buildings, environment, and activities at all levels, for the entire school community",
+            "accessibility for enrolled students with disabilities, not extending to education workers",
+            "accessibility in new buildings, with schools built before the law exempted"
+          ],
+          "explanation": "Art. 28, XVI, provides access to buildings, environments, and activities at all stages and levels for all students, education workers, and other members of the school community. The other choices exclude older schools, workers, or common areas. The law makes no such exclusions."
+        },
+        {
+          "locale": "es",
+          "prompt": "En materia de accesibilidad, el art. 28 de la LBI (Lei Brasileira de Inclusão) exige al poder público garantizar",
+          "options": [
+            "la accesibilidad en las aulas, con exclusión de las áreas comunes y las actividades extracurriculares",
+            "la accesibilidad a los edificios, el entorno y las actividades de todos los niveles para toda la comunidad escolar",
+            "la accesibilidad a los estudiantes con discapacidad matriculados, sin incluir a los trabajadores de la educación",
+            "la accesibilidad en edificios nuevos, con exención para las escuelas construidas antes de la ley"
+          ],
+          "explanation": "El art. 28, XVI, extiende la accesibilidad de los edificios, el entorno y las actividades de todas las etapas y niveles a todos los estudiantes, trabajadores de la educación y demás integrantes de la comunidad escolar. Las demás alternativas excluyen a las escuelas antiguas, a los trabajadores o a las áreas comunes, exclusiones que la ley no establece."
+        }
+      ]
+    },
+    {
+      "question_id": "fb2cd30c-9408-1e28-9cbd-816021896d30",
+      "subject": "educacao_inclusiva",
+      "family": "L020_inclusiva",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A LBI prevê a adoção de medidas individualizadas e coletivas em ambientes que:",
+        "options": [
+          "priorizem a socialização do estudante, dispensando-o de metas de aprendizagem",
+          "maximizem o desenvolvimento acadêmico e social, favorecendo o acesso, a permanência e a aprendizagem",
+          "reduzam a exigência curricular de toda a turma, a fim de evitar diferenças de desempenho",
+          "concentrem os estudantes com deficiência em turmas especiais, para facilitar a organização escolar"
+        ],
+        "explanation": "O art. 28, V, prevê medidas individualizadas e coletivas que maximizem desenvolvimento acadêmico e social, favorecendo acesso, permanência, participação e aprendizagem. Turmas especiais, rebaixamento do currículo para todos e dispensa de metas de aprendizagem contrariam a ideia de inclusão com aprendizagem."
+      },
+      "source_hash": "7220a796ff0e3ef71a6263b9155cb9e9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The LBI (Lei Brasileira de Inclusão, the Brazilian Inclusion Law) provides for the adoption of individualized and collective measures in environments that:",
+          "options": [
+            "prioritize the student's socialization, exempting them from learning goals",
+            "maximize academic and social development, fostering access, retention, and learning",
+            "reduce the curricular demands on the whole class, in order to avoid performance differences",
+            "concentrate students with disabilities in special classes, to facilitate school organization"
+          ],
+          "explanation": "Art. 28, V, provides for individualized and collective measures that maximize academic and social development, fostering access, retention, participation, and learning. Special classes, lowering the curriculum for everyone, and exemption from learning goals go against the idea of inclusion with learning."
+        },
+        {
+          "locale": "es",
+          "prompt": "La LBI (Lei Brasileira de Inclusão) prevé medidas individualizadas y colectivas en entornos que",
+          "options": [
+            "prioricen la socialización del estudiante, eximiéndolo de las metas de aprendizaje",
+            "maximicen el desarrollo académico y social y favorezcan el acceso, la permanencia y el aprendizaje",
+            "reduzcan la exigencia curricular de todo el grupo para evitar diferencias de desempeño",
+            "concentren a los estudiantes con discapacidad en grupos especiales para facilitar la organización escolar"
+          ],
+          "explanation": "El art. 28, V, prevé medidas individualizadas y colectivas que maximicen el desarrollo académico y social y favorezcan el acceso, la permanencia, la participación y el aprendizaje. Los grupos especiales, la reducción del nivel curricular para todos y la exención de las metas de aprendizaje contravienen la idea de una inclusión en la que se aprende."
+        }
+      ]
+    },
+    {
+      "question_id": "fc20fd43-bf2e-b782-91cf-90e15c2570fd",
+      "subject": "educacao_inclusiva",
+      "family": "L020_inclusiva",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Segundo a LBI, o profissional de apoio escolar NÃO deve exercer:",
+        "options": [
+          "procedimentos privativos de profissões regulamentadas, como os de enfermagem",
+          "apoio à alimentação e à higiene do estudante durante sua permanência na escola",
+          "acompanhamento do estudante nas atividades escolares em que seja necessário apoio",
+          "apoio à locomoção do estudante nos espaços da escola"
+        ],
+        "explanation": "O art. 3º, XIII, define o profissional de apoio escolar como quem exerce atividades de alimentação, higiene e locomoção e atua em todas as atividades escolares em que for necessário, excluídas as técnicas ou procedimentos identificados com profissões legalmente estabelecidas, como os de enfermagem. As demais alternativas descrevem atribuições previstas."
+      },
+      "source_hash": "50b3409a3d37e6c61f8ec34ecedebc91",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under the LBI (Lei Brasileira de Inclusão, the Brazilian Inclusion Law), the school support professional must NOT perform:",
+          "options": [
+            "procedures restricted to regulated professions, such as nursing procedures",
+            "support with the student's feeding and hygiene while at school",
+            "accompanying the student in school activities where support is needed",
+            "support with the student's mobility in the school's spaces"
+          ],
+          "explanation": "Art. 3º, XIII, defines the school support professional as someone who performs feeding, hygiene, and mobility activities and acts in all school activities where needed, excluding techniques or procedures identified with legally established professions, such as nursing. The other options describe duties provided for."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según la LBI (Lei Brasileira de Inclusão), el profesional de apoyo escolar NO debe realizar",
+          "options": [
+            "procedimientos reservados a profesiones reguladas, como los de enfermería",
+            "tareas de apoyo a la alimentación y la higiene del estudiante durante su permanencia en la escuela",
+            "tareas de acompañamiento del estudiante en las actividades escolares en las que sea necesario el apoyo",
+            "tareas de apoyo al desplazamiento del estudiante en los espacios de la escuela"
+          ],
+          "explanation": "El art. 3º, XIII, define al profesional de apoyo escolar como quien realiza actividades de alimentación, higiene y desplazamiento y participa en todas las actividades escolares en las que es necesario. Se excluyen las técnicas o los procedimientos propios de profesiones establecidas por ley, como los de enfermería. Las demás alternativas describen funciones previstas."
+        }
+      ]
+    }
+  ],
+  "skipped": []
+}
