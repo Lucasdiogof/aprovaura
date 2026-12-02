@@ -1,0 +1,614 @@
+{
+  "batch_id": "work-espanhol-04",
+  "status": "independently_reviewed",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Exceção pedagógica registrada por ID. Validação de hash, unicidade, posição do gabarito, completude e proporção de tamanho aplicada.",
+  "count": 14,
+  "translations_count": 28,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "50eca542-1a00-1795-dc86-ad84f3972705",
+      "source_hash": "48e5362bc2c9563e4d9368d42e37a007",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Skimming e scanning",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Leyendo en diagonal: 'Mucha gente cree que el café es malo para la salud. Sin embargo, algunos estudios indican que tres tazas al día pueden proteger el corazón de la mayoría de los adultos. Aun así, las embarazadas deben tomar menos.' ¿De qué trata el texto en general?",
+        "options": [
+          "De cómo preparar café en casa",
+          "De la mejor hora para tomar café",
+          "De por qué las embarazadas no beben nada",
+          "De los posibles efectos de beber café"
+        ],
+        "explanation": "Skimming busca a ideia geral: o texto trata dos possíveis efeitos do café na saúde. «De cómo preparar café en casa» está errada: não há receita. «De por qué las embarazadas no beben nada» está errada: só se recomenda tomar menos café na gravidez, e não evitar todas as bebidas. «De la mejor hora para tomar café» está errada: horário não é mencionado."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Leyendo en diagonal: 'Mucha gente cree que el café es malo para la salud. Sin embargo, algunos estudios indican que tres tazas al día pueden proteger el corazón de la mayoría de los adultos. Aun así, las embarazadas deben tomar menos.' ¿De qué trata el texto en general?",
+          "options": [
+            "De cómo preparar café en casa",
+            "De la mejor hora para tomar café",
+            "De por qué las embarazadas no beben nada",
+            "De los posibles efectos de beber café"
+          ],
+          "explanation": "Skimming means looking for the main idea. The text deals with the potential health effects of coffee. “De cómo preparar café en casa” is incorrect because there is no recipe. “De por qué las embarazadas no beben nada” is incorrect because the text recommends only drinking less coffee during pregnancy, without suggesting avoiding all drinks. “De la mejor hora para tomar café” is incorrect because no time of day is mentioned."
+        },
+        {
+          "locale": "es",
+          "prompt": "Leyendo en diagonal: 'Mucha gente cree que el café es malo para la salud. Sin embargo, algunos estudios indican que tres tazas al día pueden proteger el corazón de la mayoría de los adultos. Aun así, las embarazadas deben tomar menos.' ¿De qué trata el texto en general?",
+          "options": [
+            "De cómo preparar café en casa",
+            "De la mejor hora para tomar café",
+            "De por qué las embarazadas no beben nada",
+            "De los posibles efectos de beber café"
+          ],
+          "explanation": "El skimming busca la idea general. El texto trata de los posibles efectos del café en la salud. “De cómo preparar café en casa” es incorrecta porque no hay una receta. “De por qué las embarazadas no beben nada” es incorrecta porque solo se recomienda tomar menos café durante el embarazo, no evitar todas las bebidas. “De la mejor hora para tomar café” es incorrecta porque el texto no menciona ninguna hora."
+        }
+      ]
+    },
+    {
+      "question_id": "e4c97050-3dc4-e099-5415-388338481887",
+      "source_hash": "58c6e655117328fe55031348686d2e46",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Skimming e scanning",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Horario de la biblioteca: lunes a viernes, de 8:00 a 20:00; sábados, de 10:00 a 16:00; domingos, cerrado. Buscando solo el dato pedido, ¿a qué hora cierra la biblioteca los sábados?",
+        "options": [
+          "A las 16:00",
+          "A las 10:00",
+          "A las 20:00",
+          "No abre ese día"
+        ],
+        "explanation": "Em scanning busca-se o dado específico: aos sábados a biblioteca funciona de 10:00 às 16:00. «A las 20:00» está errada: 20:00 é o fechamento de segunda a sexta. «A las 10:00» está errada: 10:00 é a abertura no sábado. «No abre ese día» está errada: só fica fechada aos domingos."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Horario de la biblioteca: lunes a viernes, de 8:00 a 20:00; sábados, de 10:00 a 16:00; domingos, cerrado. Buscando solo el dato pedido, ¿a qué hora cierra la biblioteca los sábados?",
+          "options": [
+            "A las 16:00",
+            "A las 10:00",
+            "A las 20:00",
+            "No abre ese día"
+          ],
+          "explanation": "Scanning means looking for a specific piece of information. On Saturdays the library is open from 10:00 to 16:00. “A las 20:00” is incorrect because 20:00 is the closing time Monday through Friday. “A las 10:00” is incorrect because 10:00 is the opening time on Saturdays. “No abre ese día” is incorrect because the library only closes for the whole day on Sundays."
+        },
+        {
+          "locale": "es",
+          "prompt": "Horario de la biblioteca: lunes a viernes, de 8:00 a 20:00; sábados, de 10:00 a 16:00; domingos, cerrado. Buscando solo el dato pedido, ¿a qué hora cierra la biblioteca los sábados?",
+          "options": [
+            "A las 16:00",
+            "A las 10:00",
+            "A las 20:00",
+            "No abre ese día"
+          ],
+          "explanation": "El scanning consiste en buscar un dato concreto. Los sábados, la biblioteca funciona de 10:00 a 16:00. “A las 20:00” es incorrecta porque las 20:00 son la hora de cierre de lunes a viernes. “A las 10:00” es incorrecta porque las 10:00 son la hora de apertura del sábado. “No abre ese día” es incorrecta porque la biblioteca solo está cerrada todo el día los domingos."
+        }
+      ]
+    },
+    {
+      "question_id": "f838bab9-32d8-9b45-c9b5-f9c24fd2d3c7",
+      "source_hash": "d63d962dcdde1adf16d336443ccb42df",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Skimming e scanning",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Correo: 'Asunto: Cambio de aula. La clase de español del jueves será ahora en el aula 12, en lugar del aula 4. El horario no cambia: 14:00. Avisa a tus compañeros.' ¿Qué cambió?",
+        "options": [
+          "El día de la clase",
+          "El lugar de la clase",
+          "El horario de la clase",
+          "El profesor de la clase"
+        ],
+        "explanation": "O e-mail informa que a sala mudou da 4 para a 12, portanto mudou o lugar. «El horario de la clase» está errada: o horário continua 14:00. «El día de la clase» está errada: segue sendo quinta-feira. «El profesor de la clase» está errada: não se fala em troca de professor. O assunto e a primeira frase já bastam em uma leitura rápida."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Correo: 'Asunto: Cambio de aula. La clase de español del jueves será ahora en el aula 12, en lugar del aula 4. El horario no cambia: 14:00. Avisa a tus compañeros.' ¿Qué cambió?",
+          "options": [
+            "El día de la clase",
+            "El lugar de la clase",
+            "El horario de la clase",
+            "El profesor de la clase"
+          ],
+          "explanation": "The email says the class moved from Room 4 to Room 12, so the location changed. “El horario de la clase” is incorrect because the time remains 14:00. “El día de la clase” is incorrect because the class is still on Thursday. “El profesor de la clase” is incorrect because no change of teacher is mentioned. A quick reading of the subject line and the first sentence is enough."
+        },
+        {
+          "locale": "es",
+          "prompt": "Correo: 'Asunto: Cambio de aula. La clase de español del jueves será ahora en el aula 12, en lugar del aula 4. El horario no cambia: 14:00. Avisa a tus compañeros.' ¿Qué cambió?",
+          "options": [
+            "El día de la clase",
+            "El lugar de la clase",
+            "El horario de la clase",
+            "El profesor de la clase"
+          ],
+          "explanation": "El correo informa que la clase pasó del aula 4 al aula 12, por lo que cambió el lugar. “El horario de la clase” es incorrecta porque la hora sigue siendo las 14:00. “El día de la clase” es incorrecta porque la clase sigue siendo el jueves. “El profesor de la clase” es incorrecta porque no se menciona un cambio de docente. Basta con leer rápidamente el asunto y la primera frase."
+        }
+      ]
+    },
+    {
+      "question_id": "3021b3ee-ab93-3299-2c0b-f150319dfb76",
+      "source_hash": "21ec7aa7ef5851f62fac6b2cd2cc7fe0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Textos de opinião e argumentativos",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Lea: \"Algunos sostienen que prohibir los celulares en las aulas es la única solución. Sin embargo, quien los prohíbe sin enseñar a usarlos solo posterga el problema: el estudiante saldrá de la escuela igual de desprotegido ante las pantallas.\" La postura del autor es que la prohibición",
+        "options": [
+          "es insuficiente si no se educa para un uso responsable",
+          "es la única vía eficaz para proteger a los estudiantes",
+          "es innecesaria porque los celulares mejoran siempre el rendimiento escolar",
+          "es irrelevante porque las pantallas no afectan a los estudiantes"
+        ],
+        "explanation": "\"Sin embargo\" contrapone la idea de que la prohibición basta; el autor dice que sin educación solo se \"posterga el problema\". Por que as demais estão erradas: \"es la única vía eficaz para proteger a los estudiantes\": Eso es lo que sostienen \"algunos\", y el autor lo refuta con \"sin embargo\". \"es innecesaria porque los celulares mejoran siempre el rendimiento escolar\": El autor no afirma que el celular mejore el rendimiento, ni que sea innecesario regularlo. \"es irrelevante porque las pantallas no afectan a los estudiantes\": Dice que el estudiante saldrá \"desprotegido ante las pantallas\", o sea, sí hay un riesgo."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Lea: \"Algunos sostienen que prohibir los celulares en las aulas es la única solución. Sin embargo, quien los prohíbe sin enseñar a usarlos solo posterga el problema: el estudiante saldrá de la escuela igual de desprotegido ante las pantallas.\" La postura del autor es que la prohibición",
+          "options": [
+            "es insuficiente si no se educa para un uso responsable",
+            "es la única vía eficaz para proteger a los estudiantes",
+            "es innecesaria porque los celulares mejoran siempre el rendimiento escolar",
+            "es irrelevante porque las pantallas no afectan a los estudiantes"
+          ],
+          "explanation": "“Sin embargo” challenges the idea that a ban alone is sufficient. The author says that without education it merely “posterga el problema.” “Es la única vía eficaz para proteger a los estudiantes” states the view of “algunos,” which the author rebuts with “sin embargo.” “Es innecesaria porque los celulares mejoran siempre el rendimiento escolar” is incorrect because the author does not claim that cell phones improve performance or that regulation is unnecessary. “Es irrelevante porque las pantallas no afectan a los estudiantes” is incorrect because the author says students will leave “desprotegido ante las pantallas,” which indicates a risk."
+        },
+        {
+          "locale": "es",
+          "prompt": "Lea: \"Algunos sostienen que prohibir los celulares en las aulas es la única solución. Sin embargo, quien los prohíbe sin enseñar a usarlos solo posterga el problema: el estudiante saldrá de la escuela igual de desprotegido ante las pantallas.\" La postura del autor es que la prohibición",
+          "options": [
+            "es insuficiente si no se educa para un uso responsable",
+            "es la única vía eficaz para proteger a los estudiantes",
+            "es innecesaria porque los celulares mejoran siempre el rendimiento escolar",
+            "es irrelevante porque las pantallas no afectan a los estudiantes"
+          ],
+          "explanation": "“Sin embargo” contrasta con la idea de que la prohibición es suficiente. El autor dice que, sin educación, solo se “posterga el problema”. “Es la única vía eficaz para proteger a los estudiantes” es lo que sostienen “algunos”, y el autor lo refuta con “sin embargo”. “Es innecesaria porque los celulares mejoran siempre el rendimiento escolar” es incorrecta porque el autor no afirma que los celulares mejoren el rendimiento ni que sea innecesario regularlos. “Es irrelevante porque las pantallas no afectan a los estudiantes” es incorrecta porque el autor dice que el estudiante saldrá “desprotegido ante las pantallas”, lo que indica que sí hay un riesgo."
+        }
+      ]
+    },
+    {
+      "question_id": "0f7133b6-e4a2-187a-4f03-05175aa32063",
+      "source_hash": "275a261b40d6a67bacc1916b6f6aae47",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Textos informativos e científicos",
+      "correct_index": 0,
+      "source": {
+        "prompt": "'Las plantas fabrican su alimento mediante la fotosíntesis. Con la luz del sol, transforman agua y dióxido de carbono en azúcar y liberan oxígeno.' ¿Qué gas liberan las plantas en este proceso?",
+        "options": [
+          "Oxígeno",
+          "Dióxido de carbono",
+          "Hidrógeno",
+          "Nitrógeno"
+        ],
+        "explanation": "O texto diz que as plantas 'liberan oxígeno' na fotossíntese. «Dióxido de carbono» está errada: o dióxido de carbono é absorvido, uma das matérias-primas. «Nitrógeno» está errada: o nitrogênio é o gás mais abundante do ar, mas não é liberado na fotossíntese. «Hidrógeno» está errada: o hidrogênio faz parte da água e do açúcar, mas não é liberado como gás nesse processo."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Las plantas fabrican su alimento mediante la fotosíntesis. Con la luz del sol, transforman agua y dióxido de carbono en azúcar y liberan oxígeno.' ¿Qué gas liberan las plantas en este proceso?",
+          "options": [
+            "Oxígeno",
+            "Dióxido de carbono",
+            "Hidrógeno",
+            "Nitrógeno"
+          ],
+          "explanation": "The text says that plants “liberan oxígeno,” or release oxygen, during photosynthesis. “Dióxido de carbono” is incorrect because carbon dioxide is absorbed as one of the raw materials. “Nitrógeno” is incorrect because nitrogen is the most abundant gas in the air but is not released during photosynthesis. “Hidrógeno” is incorrect because hydrogen is part of water and sugar and is not released as a gas in the process."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Las plantas fabrican su alimento mediante la fotosíntesis. Con la luz del sol, transforman agua y dióxido de carbono en azúcar y liberan oxígeno.' ¿Qué gas liberan las plantas en este proceso?",
+          "options": [
+            "Oxígeno",
+            "Dióxido de carbono",
+            "Hidrógeno",
+            "Nitrógeno"
+          ],
+          "explanation": "El texto dice que las plantas “liberan oxígeno” durante la fotosíntesis. “Dióxido de carbono” es incorrecta porque el dióxido de carbono se absorbe y es una de las materias primas. “Nitrógeno” es incorrecta porque, aunque el nitrógeno es el gas más abundante en el aire, no se libera durante la fotosíntesis. “Hidrógeno” es incorrecta porque el hidrógeno forma parte del agua y del azúcar, pero no se libera como gas en este proceso."
+        }
+      ]
+    },
+    {
+      "question_id": "38c636df-7d9b-1f88-9d5b-4d956372ac6e",
+      "source_hash": "c3a3898827c156acae881e56af5e1357",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Textos informativos e científicos",
+      "correct_index": 1,
+      "source": {
+        "prompt": "'Las abejas se comunican con un movimiento especial llamado danza del meneo. La dirección y la duración de la danza indican a las demás dónde hay flores.' ¿Qué comunica la danza?",
+        "options": [
+          "La edad de la abeja reina",
+          "El lugar donde hay alimento",
+          "La amenaza de lluvia",
+          "El número de abejas de la colmena"
+        ],
+        "explanation": "O texto diz que a direção e a duração da dança indicam onde há flores, isto é, a localização do alimento. «La edad de la abeja reina» está errada: a idade da rainha não é citada. «El número de abejas de la colmena» está errada: o número de abelhas não é informado. «La amenaza de lluvia» está errada: não se fala de chuva."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Las abejas se comunican con un movimiento especial llamado danza del meneo. La dirección y la duración de la danza indican a las demás dónde hay flores.' ¿Qué comunica la danza?",
+          "options": [
+            "La edad de la abeja reina",
+            "El lugar donde hay alimento",
+            "La amenaza de lluvia",
+            "El número de abejas de la colmena"
+          ],
+          "explanation": "The text says that the direction and duration of the dance indicate where there are flowers, in other words, where to find food. “La edad de la abeja reina” is incorrect because the queen's age is not mentioned. “El número de abejas de la colmena” is incorrect because the number of bees is not given. “La amenaza de lluvia” is incorrect because the text does not mention rain."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Las abejas se comunican con un movimiento especial llamado danza del meneo. La dirección y la duración de la danza indican a las demás dónde hay flores.' ¿Qué comunica la danza?",
+          "options": [
+            "La edad de la abeja reina",
+            "El lugar donde hay alimento",
+            "La amenaza de lluvia",
+            "El número de abejas de la colmena"
+          ],
+          "explanation": "El texto dice que la dirección y la duración de la danza indican dónde hay flores, es decir, dónde está el alimento. “La edad de la abeja reina” es incorrecta porque no se menciona la edad de la reina. “El número de abejas de la colmena” es incorrecta porque no se indica el número de abejas. “La amenaza de lluvia” es incorrecta porque no se habla de lluvia."
+        }
+      ]
+    },
+    {
+      "question_id": "7aecc2df-625b-c8fc-fa58-007784c18827",
+      "source_hash": "32f527d4f742f603170b9c3607c83259",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Textos informativos e científicos",
+      "correct_index": 2,
+      "source": {
+        "prompt": "'Los antibióticos son medicamentos que matan bacterias. No actúan contra los virus, por lo que no sirven para curar un resfriado ni la gripe.' ¿Qué se puede concluir del texto?",
+        "options": [
+          "El resfriado lo causan bacterias.",
+          "Los virus son más grandes que las bacterias.",
+          "Los antibióticos no sirven para tratar la gripe.",
+          "Los antibióticos sirven para curar infecciones virales."
+        ],
+        "explanation": "Como antibióticos só atuam sobre bactérias e a gripe é causada por vírus, eles não servem para tratá-la: «Los antibióticos no sirven para tratar la gripe» está correta. «Los antibióticos sirven para curar infecciones virales» está errada: o texto diz que não atuam contra vírus. «El resfriado lo causan bacterias» está errada: resfriado e gripe são exemplos em que antibióticos não funcionam, logo não são causados por bactérias. «Los virus son más grandes que las bacterias» está errada: o texto não compara tamanhos de vírus e bactérias."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Los antibióticos son medicamentos que matan bacterias. No actúan contra los virus, por lo que no sirven para curar un resfriado ni la gripe.' ¿Qué se puede concluir del texto?",
+          "options": [
+            "El resfriado lo causan bacterias.",
+            "Los virus son más grandes que las bacterias.",
+            "Los antibióticos no sirven para tratar la gripe.",
+            "Los antibióticos sirven para curar infecciones virales."
+          ],
+          "explanation": "Antibiotics only work against bacteria, and a virus causes the flu, so antibiotics cannot treat it. “Los antibióticos no sirven para tratar la gripe” is correct. “Los antibióticos sirven para curar infecciones virales” is incorrect because the text says antibiotics do not work against viruses. “El resfriado lo causan bacterias” is incorrect because colds and flu are presented as illnesses antibiotics do not work against, so they are not caused by bacteria. “Los virus son más grandes que las bacterias” is incorrect because the text does not compare the sizes of viruses and bacteria."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Los antibióticos son medicamentos que matan bacterias. No actúan contra los virus, por lo que no sirven para curar un resfriado ni la gripe.' ¿Qué se puede concluir del texto?",
+          "options": [
+            "El resfriado lo causan bacterias.",
+            "Los virus son más grandes que las bacterias.",
+            "Los antibióticos no sirven para tratar la gripe.",
+            "Los antibióticos sirven para curar infecciones virales."
+          ],
+          "explanation": "Como los antibióticos solo actúan contra bacterias y la gripe está causada por un virus, no sirven para tratarla. “Los antibióticos no sirven para tratar la gripe” es correcta. “Los antibióticos sirven para curar infecciones virales” es incorrecta porque el texto dice que no actúan contra virus. “El resfriado lo causan bacterias” es incorrecta porque se dan el resfriado y la gripe como ejemplos de enfermedades en las que los antibióticos no funcionan, así que no están causadas por bacterias. “Los virus son más grandes que las bacterias” es incorrecta porque no se compara el tamaño de los virus y las bacterias."
+        }
+      ]
+    },
+    {
+      "question_id": "b0467bfd-7863-8ee0-59fb-cc65b3890dee",
+      "source_hash": "49a12c94a9984383b6df7e76fa9d1c0c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Textos informativos e científicos",
+      "correct_index": 0,
+      "source": {
+        "prompt": "'Las mareas se deben sobre todo a la gravedad de la Luna sobre los océanos. Cuando el Sol, la Tierra y la Luna están alineados, en luna nueva o llena, las mareas son especialmente fuertes.' ¿Qué afirmación se apoya en el texto?",
+        "options": [
+          "Las mareas son más fuertes con los tres astros alineados.",
+          "El Sol influye más que la Luna en las mareas.",
+          "Las mareas fuertes ocurren en cuarto creciente.",
+          "Las mareas las produce sobre todo el viento."
+        ],
+        "explanation": "O texto diz que, com o alinhamento Sol-Terra-Lua (lua nova ou cheia), as marés são especialmente fortes: «Las mareas son más fuertes con los tres astros alineados» está correta. «Las mareas las produce sobre todo el viento» está errada: a causa principal citada é a gravidade da Lua, não o vento. «Las mareas fuertes ocurren en cuarto creciente» está errada: o texto associa as marés fortes à lua nova e cheia, não ao quarto crescente. «El Sol influye más que la Luna en las mareas» está errada: o texto atribui o efeito principal à Lua; o Sol apenas participa do alinhamento."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Las mareas se deben sobre todo a la gravedad de la Luna sobre los océanos. Cuando el Sol, la Tierra y la Luna están alineados, en luna nueva o llena, las mareas son especialmente fuertes.' ¿Qué afirmación se apoya en el texto?",
+          "options": [
+            "Las mareas son más fuertes con los tres astros alineados.",
+            "El Sol influye más que la Luna en las mareas.",
+            "Las mareas fuertes ocurren en cuarto creciente.",
+            "Las mareas las produce sobre todo el viento."
+          ],
+          "explanation": "The text says tides are especially strong when the Sun, Earth and Moon align at a new or full moon, so “Las mareas son más fuertes con los tres astros alineados” is correct. “Las mareas las produce sobre todo el viento” is incorrect because the text identifies the Moon's gravity as the main cause. “Las mareas fuertes ocurren en cuarto creciente” is incorrect because the text connects strong tides with the new and full moons, rather than with the first quarter. “El Sol influye más que la Luna en las mareas” is incorrect because the text attributes the main effect to the Moon. The Sun is only part of the alignment."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Las mareas se deben sobre todo a la gravedad de la Luna sobre los océanos. Cuando el Sol, la Tierra y la Luna están alineados, en luna nueva o llena, las mareas son especialmente fuertes.' ¿Qué afirmación se apoya en el texto?",
+          "options": [
+            "Las mareas son más fuertes con los tres astros alineados.",
+            "El Sol influye más que la Luna en las mareas.",
+            "Las mareas fuertes ocurren en cuarto creciente.",
+            "Las mareas las produce sobre todo el viento."
+          ],
+          "explanation": "El texto dice que las mareas son especialmente fuertes cuando se alinean el Sol, la Tierra y la Luna, en luna nueva o llena. Por eso, “Las mareas son más fuertes con los tres astros alineados” es correcta. “Las mareas las produce sobre todo el viento” es incorrecta porque la causa principal que se menciona es la gravedad de la Luna. “Las mareas fuertes ocurren en cuarto creciente” es incorrecta porque el texto relaciona las mareas fuertes con la luna nueva y la llena, no con el cuarto creciente. “El Sol influye más que la Luna en las mareas” es incorrecta porque el texto atribuye el efecto principal a la Luna. El Sol solo interviene en la alineación."
+        }
+      ]
+    },
+    {
+      "question_id": "d1ad34fb-3eff-c82b-355f-3e0d3f3cea06",
+      "source_hash": "b4e7c6785e4a8dcc943ed5aeeaf48245",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Textos informativos e científicos",
+      "correct_index": 1,
+      "source": {
+        "prompt": "'Los adolescentes necesitan entre ocho y diez horas de sueño por noche. Dormir poco afecta la memoria, el estado de ánimo y el rendimiento escolar.' Según el texto, ¿qué consecuencia tiene dormir poco?",
+        "options": [
+          "Crecer más rápido",
+          "Tener problemas de memoria y de ánimo",
+          "Mejorar las notas escolares",
+          "Necesitar menos horas de descanso"
+        ],
+        "explanation": "O texto cita memória, estado de ânimo e rendimento escolar como áreas afetadas pela falta de sono. «Crecer más rápido» está errada: crescimento não é mencionado. «Mejorar las notas escolares» está errada: o rendimento piora, não melhora. «Necesitar menos horas de descanso» está errada: o texto afirma que adolescentes precisam de oito a dez horas."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Los adolescentes necesitan entre ocho y diez horas de sueño por noche. Dormir poco afecta la memoria, el estado de ánimo y el rendimiento escolar.' Según el texto, ¿qué consecuencia tiene dormir poco?",
+          "options": [
+            "Crecer más rápido",
+            "Tener problemas de memoria y de ánimo",
+            "Mejorar las notas escolares",
+            "Necesitar menos horas de descanso"
+          ],
+          "explanation": "The text lists memory, mood and school performance as areas affected by a lack of sleep. “Crecer más rápido” is incorrect because growth is not mentioned. “Mejorar las notas escolares” is incorrect because performance worsens rather than improves. “Necesitar menos horas de descanso” is incorrect because the text says that teenagers need eight to ten hours of sleep."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Los adolescentes necesitan entre ocho y diez horas de sueño por noche. Dormir poco afecta la memoria, el estado de ánimo y el rendimiento escolar.' Según el texto, ¿qué consecuencia tiene dormir poco?",
+          "options": [
+            "Crecer más rápido",
+            "Tener problemas de memoria y de ánimo",
+            "Mejorar las notas escolares",
+            "Necesitar menos horas de descanso"
+          ],
+          "explanation": "El texto cita la memoria, el estado de ánimo y el rendimiento escolar como aspectos afectados por la falta de sueño. “Crecer más rápido” es incorrecta porque no se menciona el crecimiento. “Mejorar las notas escolares” es incorrecta porque el rendimiento empeora en vez de mejorar. “Necesitar menos horas de descanso” es incorrecta porque el texto afirma que los adolescentes necesitan entre ocho y diez horas de sueño."
+        }
+      ]
+    },
+    {
+      "question_id": "029f83e5-2da2-4963-a56b-4711dab14236",
+      "source_hash": "a1a11381120859e87ccdbf5056470a43",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Trechos literários",
+      "correct_index": 2,
+      "source": {
+        "prompt": "'Cuando llegó el verano, el pueblo se vació de risas: los niños se fueron a la ciudad y las calles quedaron hablando solas.' ¿Qué recurso expresivo aparece en 'las calles quedaron hablando solas' y qué efecto produce?",
+        "options": [
+          "Una enumeración que muestra mucha actividad",
+          "Una definición científica sobre la soledad",
+          "Una personificación que refuerza la sensación de vacío",
+          "Una comparación que exagera el ruido del pueblo"
+        ],
+        "explanation": "As ruas 'falando sozinhas' é personificação, e reforça a sensação de vazio depois que as crianças partem. «Una comparación que exagera el ruido del pueblo» está errada: não há comparação com 'como' e o sentido é de silêncio, não de ruído. «Una definición científica sobre la soledad» está errada: é linguagem figurada, não definição científica. «Una enumeración que muestra mucha actividad» está errada: não se trata de enumeração, e o clima é de pouca atividade."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Cuando llegó el verano, el pueblo se vació de risas: los niños se fueron a la ciudad y las calles quedaron hablando solas.' ¿Qué recurso expresivo aparece en 'las calles quedaron hablando solas' y qué efecto produce?",
+          "options": [
+            "Una enumeración que muestra mucha actividad",
+            "Una definición científica sobre la soledad",
+            "Una personificación que refuerza la sensación de vacío",
+            "Una comparación que exagera el ruido del pueblo"
+          ],
+          "explanation": "The streets “speaking to themselves” is personification and reinforces the sense of emptiness after the children leave. “Una comparación que exagera el ruido del pueblo” is incorrect because there is no comparison using “como” and the passage conveys silence rather than noise. “Una definición científica sobre la soledad” is incorrect because the language is figurative rather than a scientific definition. “Una enumeración que muestra mucha actividad” is incorrect because there is no list of items and the atmosphere suggests little activity."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Cuando llegó el verano, el pueblo se vació de risas: los niños se fueron a la ciudad y las calles quedaron hablando solas.' ¿Qué recurso expresivo aparece en 'las calles quedaron hablando solas' y qué efecto produce?",
+          "options": [
+            "Una enumeración que muestra mucha actividad",
+            "Una definición científica sobre la soledad",
+            "Una personificación que refuerza la sensación de vacío",
+            "Una comparación que exagera el ruido del pueblo"
+          ],
+          "explanation": "Que las calles “hablen solas” es una personificación que refuerza la sensación de vacío tras la partida de los niños. “Una comparación que exagera el ruido del pueblo” es incorrecta porque no hay una comparación con “como” y el sentido es de silencio, no de ruido. “Una definición científica sobre la soledad” es incorrecta porque se trata de lenguaje figurado y no de una definición científica. “Una enumeración que muestra mucha actividad” es incorrecta porque no hay enumeración y el ambiente sugiere poca actividad."
+        }
+      ]
+    },
+    {
+      "question_id": "363251ce-901f-ddb3-5374-3af4c261118c",
+      "source_hash": "66571e25bd611586b5f0c695dcdb735b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Trechos literários",
+      "correct_index": 0,
+      "source": {
+        "prompt": "'Mi abuelo hablaba poco, pero sus manos, ásperas de tanto trabajar la tierra, contaban toda su historia.' ¿Qué sugiere la imagen de las manos ásperas?",
+        "options": [
+          "Que su vida fue de esfuerzo y trabajo",
+          "Que odiaba el trabajo en el campo",
+          "Que el abuelo era muy hablador",
+          "Que no sabía hacer ningún trabajo"
+        ],
+        "explanation": "As mãos ásperas por trabalhar a terra revelam uma vida de esforço, e o texto diz que elas 'contaban su historia'. «Que el abuelo era muy hablador» está errada: o texto diz que o avô falava pouco. «Que no sabía hacer ningún trabajo» está errada: ele trabalhava a terra. «Que odiaba el trabajo en el campo» está errada: não há indício de ódio ao campo, só do desgaste do trabalho."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Mi abuelo hablaba poco, pero sus manos, ásperas de tanto trabajar la tierra, contaban toda su historia.' ¿Qué sugiere la imagen de las manos ásperas?",
+          "options": [
+            "Que su vida fue de esfuerzo y trabajo",
+            "Que odiaba el trabajo en el campo",
+            "Que el abuelo era muy hablador",
+            "Que no sabía hacer ningún trabajo"
+          ],
+          "explanation": "Hands made rough by working the land reveal a life of hard work. The text says they “contaban su historia,” or told his story. “Que el abuelo era muy hablador” is incorrect because the text says the grandfather spoke little. “Que no sabía hacer ningún trabajo” is incorrect because he worked the land. “Que odiaba el trabajo en el campo” is incorrect because there is no sign that he hated fieldwork. The text only shows the toll it took on him."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Mi abuelo hablaba poco, pero sus manos, ásperas de tanto trabajar la tierra, contaban toda su historia.' ¿Qué sugiere la imagen de las manos ásperas?",
+          "options": [
+            "Que su vida fue de esfuerzo y trabajo",
+            "Que odiaba el trabajo en el campo",
+            "Que el abuelo era muy hablador",
+            "Que no sabía hacer ningún trabajo"
+          ],
+          "explanation": "Las manos ásperas por trabajar la tierra revelan una vida de esfuerzo, y el texto dice que “contaban su historia”. “Que el abuelo era muy hablador” es incorrecta porque el texto dice que hablaba poco. “Que no sabía hacer ningún trabajo” es incorrecta porque trabajaba la tierra. “Que odiaba el trabajo en el campo” es incorrecta porque no hay indicios de que odiara el trabajo en el campo. Solo se muestra el desgaste que le causaba el trabajo."
+        }
+      ]
+    },
+    {
+      "question_id": "85eaf880-0592-a0ec-9eda-f67249477bec",
+      "source_hash": "b0e0b436c3fa64ae4784593f452ba5f3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Trechos literários",
+      "correct_index": 1,
+      "source": {
+        "prompt": "'La anciana abrió la ventana y miró el mar. Hacía años que esperaba la barca de su hijo, y cada tarde repetía el mismo gesto, con la esperanza intacta.' ¿Qué sentimiento domina el fragmento?",
+        "options": [
+          "Alegría por una fiesta",
+          "Espera llena de esperanza",
+          "Rabia contra el vecindario",
+          "Indiferencia ante el mar"
+        ],
+        "explanation": "A anciã espera há anos a barca do filho e mantém 'la esperanza intacta': sentimento de espera esperançosa. «Rabia contra el vecindario» está errada: não há raiva nem vizinhos. «Alegría por una fiesta» está errada: não há festa, o clima é de saudade. «Indiferencia ante el mar» está errada: ela olha o mar todos os dias com expectativa, não com indiferença."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'La anciana abrió la ventana y miró el mar. Hacía años que esperaba la barca de su hijo, y cada tarde repetía el mismo gesto, con la esperanza intacta.' ¿Qué sentimiento domina el fragmento?",
+          "options": [
+            "Alegría por una fiesta",
+            "Espera llena de esperanza",
+            "Rabia contra el vecindario",
+            "Indiferencia ante el mar"
+          ],
+          "explanation": "The elderly woman has been waiting for her son's boat for years and keeps “la esperanza intacta,” which conveys a feeling of waiting in hope. “Rabia contra el vecindario” is incorrect because there is no anger and no neighbors appear. “Alegría por una fiesta” is incorrect because there is no party and the atmosphere is one of longing. “Indiferencia ante el mar” is incorrect because she looks at the sea every day with anticipation rather than indifference."
+        },
+        {
+          "locale": "es",
+          "prompt": "'La anciana abrió la ventana y miró el mar. Hacía años que esperaba la barca de su hijo, y cada tarde repetía el mismo gesto, con la esperanza intacta.' ¿Qué sentimiento domina el fragmento?",
+          "options": [
+            "Alegría por una fiesta",
+            "Espera llena de esperanza",
+            "Rabia contra el vecindario",
+            "Indiferencia ante el mar"
+          ],
+          "explanation": "La anciana lleva años esperando la barca de su hijo y mantiene “la esperanza intacta”, lo que transmite una espera esperanzada. “Rabia contra el vecindario” es incorrecta porque no hay enojo ni aparecen vecinos. “Alegría por una fiesta” es incorrecta porque no hay fiesta y el ambiente expresa añoranza. “Indiferencia ante el mar” es incorrecta porque la mujer lo mira todos los días con expectación, no con indiferencia."
+        }
+      ]
+    },
+    {
+      "question_id": "bfa35db3-96a6-2c1b-5029-81bf4a7bd33e",
+      "source_hash": "401c6382d5ba3c794346f63e4a3334ae",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Trechos literários",
+      "correct_index": 1,
+      "source": {
+        "prompt": "'El viento golpeaba la puerta como un viejo conocido que exigía entrar.' En este fragmento, la expresión 'como un viejo conocido que exigía entrar' es un recurso que",
+        "options": [
+          "explica con datos la fuerza del viento",
+          "describe el viento como si fuera una persona",
+          "indica que alguien visitaba la casa",
+          "muestra que la puerta estaba abierta"
+        ],
+        "explanation": "Ao comparar o vento a um velho conhecido que exige entrar, o autor o personifica: usa uma comparação que atribui ao vento comportamento humano. «explica con datos la fuerza del viento» está errada: não há dados, a linguagem é figurada. «indica que alguien visitaba la casa» está errada: o visitante é só uma imagem, não uma pessoa real. «muestra que la puerta estaba abierta» está errada: o vento golpeia a porta, o que indica que ela está fechada."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'El viento golpeaba la puerta como un viejo conocido que exigía entrar.' En este fragmento, la expresión 'como un viejo conocido que exigía entrar' es un recurso que",
+          "options": [
+            "explica con datos la fuerza del viento",
+            "describe el viento como si fuera una persona",
+            "indica que alguien visitaba la casa",
+            "muestra que la puerta estaba abierta"
+          ],
+          "explanation": "The author compares the wind to an old acquaintance demanding to come in and thus personifies it. The comparison gives the wind human behavior. “Explica con datos la fuerza del viento” is incorrect because there are no data and the language is figurative. “Indica que alguien visitaba la casa” is incorrect because the visitor is an image rather than a real person. “Muestra que la puerta estaba abierta” is incorrect because the wind beats against the door, suggesting that it is closed."
+        },
+        {
+          "locale": "es",
+          "prompt": "'El viento golpeaba la puerta como un viejo conocido que exigía entrar.' En este fragmento, la expresión 'como un viejo conocido que exigía entrar' es un recurso que",
+          "options": [
+            "explica con datos la fuerza del viento",
+            "describe el viento como si fuera una persona",
+            "indica que alguien visitaba la casa",
+            "muestra que la puerta estaba abierta"
+          ],
+          "explanation": "Al comparar el viento con un viejo conocido que exige entrar, el autor lo personifica. La comparación atribuye al viento un comportamiento humano. “Explica con datos la fuerza del viento” es incorrecta porque no hay datos y el lenguaje es figurado. “Indica que alguien visitaba la casa” es incorrecta porque la visita es solo una imagen, no una persona real. “Muestra que la puerta estaba abierta” es incorrecta porque el viento golpea la puerta, lo que indica que está cerrada."
+        }
+      ]
+    },
+    {
+      "question_id": "c7628e4b-edee-baf5-f30d-25fa53d191fd",
+      "source_hash": "c46ec13b9c869593f1dbd290676bed02",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Trechos literários",
+      "correct_index": 2,
+      "source": {
+        "prompt": "'Era una ciudad de calles estrechas y fachadas descoloridas, donde el tiempo parecía detenido. Los relojes marcaban siempre la misma hora, y nadie se atrevía a corregirlos.' ¿Qué atmósfera crea el narrador?",
+        "options": [
+          "De prisa y modernidad",
+          "De fiesta y de alegría",
+          "De inmovilidad y nostalgia",
+          "De peligro y de violencia"
+        ],
+        "explanation": "Fachadas descoloridas, tempo detido e relógios parados constroem clima de imobilidade e nostalgia. «De prisa y modernidad» está errada: nada sugere pressa ou modernidade. «De peligro y de violencia» está errada: não há ameaça nem violência. «De fiesta y de alegría» está errada: as cores desbotadas e o tempo parado não indicam festa."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Era una ciudad de calles estrechas y fachadas descoloridas, donde el tiempo parecía detenido. Los relojes marcaban siempre la misma hora, y nadie se atrevía a corregirlos.' ¿Qué atmósfera crea el narrador?",
+          "options": [
+            "De prisa y modernidad",
+            "De fiesta y de alegría",
+            "De inmovilidad y nostalgia",
+            "De peligro y de violencia"
+          ],
+          "explanation": "Faded façades, time standing still and stopped clocks create an atmosphere of stillness and nostalgia. “De prisa y modernidad” is incorrect because nothing suggests hurry or modernity. “De peligro y de violencia” is incorrect because there is no threat or violence. “De fiesta y de alegría” is incorrect because the faded colors and motionless time do not suggest a celebration."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Era una ciudad de calles estrechas y fachadas descoloridas, donde el tiempo parecía detenido. Los relojes marcaban siempre la misma hora, y nadie se atrevía a corregirlos.' ¿Qué atmósfera crea el narrador?",
+          "options": [
+            "De prisa y modernidad",
+            "De fiesta y de alegría",
+            "De inmovilidad y nostalgia",
+            "De peligro y de violencia"
+          ],
+          "explanation": "Las fachadas descoloridas, el tiempo detenido y los relojes parados crean una atmósfera de inmovilidad y nostalgia. “De prisa y modernidad” es incorrecta porque nada sugiere prisa ni modernidad. “De peligro y de violencia” es incorrecta porque no hay amenazas ni violencia. “De fiesta y de alegría” es incorrecta porque los colores apagados y el tiempo detenido no evocan una celebración."
+        }
+      ]
+    }
+  ]
+}
