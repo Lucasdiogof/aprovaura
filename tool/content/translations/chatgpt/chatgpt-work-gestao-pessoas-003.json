@@ -1,0 +1,504 @@
+{
+  "batch_id": "chatgpt-work-gestao-pessoas-003",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Translated in Work from the original, with option order and answer index retained. Independent review pending.",
+  "count": 12,
+  "translations_count": 24,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "792e913d-19f1-ac0f-e60a-bb3a4b107bdc",
+      "source_hash": "d3946ba4f02ccf7b20b56bb20e71e771",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em um plano de desenvolvimento individual (PDI), o conjunto de ações previstas deve se basear principalmente:",
+        "options": [
+          "nas lacunas entre as competências atuais da pessoa e as exigidas para o cargo, com metas e prazos",
+          "nos interesses do próprio empregado, que escolhe os cursos de acordo com sua afinidade pessoal",
+          "nos cursos mais procurados do mercado, para manter o empregado atualizado em tendências gerais",
+          "nas preferências do gestor imediato, que indica os cursos conforme a afinidade com cada empregado"
+        ],
+        "explanation": "O PDI parte do confronto entre competências atuais e as desejadas para o cargo ou carreira, define ações, metas e prazos e é acompanhado ao longo do tempo. Indicar cursos por afinidade do gestor não mede lacunas reais. Seguir os cursos mais procurados do mercado atende a tendências gerais, não à necessidade da pessoa. Basear-se só no interesse do empregado ignora o que o cargo e a organização exigem."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In an individual development plan (IDP), the planned set of actions should be based primarily on:",
+          "options": [
+            "the gaps between the person's current competencies and those required for the job, with goals and deadlines",
+            "the employee's own interests, with courses chosen according to personal preferences",
+            "the most popular courses on the market, to keep the employee up to date on general trends",
+            "the direct manager's preferences, with courses assigned according to their affinity with each employee"
+          ],
+          "explanation": "An IDP compares current competencies with those sought for the job or career, defines actions, goals, and deadlines, and is monitored over time. Assigning courses based on the manager's affinity with employees does not measure real gaps. Following the most popular courses addresses general trends rather than the person's needs. Basing the plan solely on the employee's interests ignores the requirements of the job and the organization."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un plan de desarrollo individual (PDI), las acciones previstas deben basarse principalmente en:",
+          "options": [
+            "las brechas entre las competencias actuales de la persona y las que exige el puesto, con metas y plazos",
+            "los intereses del propio empleado, que elige los cursos según sus preferencias personales",
+            "los cursos más demandados del mercado, para mantener al empleado al día sobre las tendencias generales",
+            "las preferencias del jefe inmediato, que indica los cursos según su afinidad con cada empleado"
+          ],
+          "explanation": "El PDI compara las competencias actuales con las deseadas para el puesto o la trayectoria profesional, define acciones, metas y plazos, y se monitorea con el tiempo. Indicar cursos por afinidad del gerente con cada persona no mide las brechas reales. Seguir los cursos más demandados en el mercado responde a tendencias generales, no a las necesidades de la persona. Basarse solo en el interés del empleado pasa por alto lo que exigen el puesto y la organización."
+        }
+      ]
+    },
+    {
+      "question_id": "59bf51fd-05a2-176b-5f3a-849791e49961",
+      "source_hash": "7f7e790d957a14f805520f760e7d51d4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 0,
+      "source": {
+        "prompt": "No Balanced Scorecard, os indicadores relativos à capacitação dos empregados e ao desenvolvimento de competências estão associados à perspectiva de",
+        "options": [
+          "aprendizado e crescimento, que sustenta as demais perspectivas",
+          "finanças, que trata dos resultados econômicos para os acionistas",
+          "clientes, que trata da satisfação e retenção de quem compra",
+          "processos internos, que trata da eficiência das operações"
+        ],
+        "explanation": "No Balanced Scorecard, a perspectiva de aprendizado e crescimento abrange pessoas, sistemas e cultura, e é a base das outras. Clientes mede satisfação e retenção; processos internos mede eficiência e qualidade das operações; finanças mede resultado econômico. Capacitação de empregados é insumo para essas três, mas o indicador em si pertence a aprendizado e crescimento."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the Balanced Scorecard, indicators related to employee training and competency development are associated with the perspective of",
+          "options": [
+            "learning and growth, which supports the other perspectives",
+            "finance, which deals with economic results for shareholders",
+            "customers, which deals with customer satisfaction and retention",
+            "internal processes, which deals with operating efficiency"
+          ],
+          "explanation": "In the Balanced Scorecard, the learning and growth perspective covers people, systems, and culture and is the foundation for the others. The customer perspective measures satisfaction and retention. Internal processes measures operating efficiency and quality, and finance measures economic results. Employee training contributes to all three, but the indicator itself belongs to learning and growth."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el Cuadro de Mando Integral, los indicadores sobre capacitación de los empleados y desarrollo de competencias se asocian con la perspectiva de",
+          "options": [
+            "aprendizaje y crecimiento, que sostiene a las demás perspectivas",
+            "finanzas, que se ocupa de los resultados económicos para los accionistas",
+            "clientes, que se ocupa de la satisfacción y la retención de quienes compran",
+            "procesos internos, que se ocupa de la eficiencia de las operaciones"
+          ],
+          "explanation": "En el Cuadro de Mando Integral, la perspectiva de aprendizaje y crecimiento abarca a las personas, los sistemas y la cultura, y es la base de las demás. La de clientes mide la satisfacción y la retención, la de procesos internos mide la eficiencia y la calidad de las operaciones, y la financiera mide el resultado económico. La capacitación contribuye a las tres, pero el indicador en sí corresponde a aprendizaje y crecimiento."
+        }
+      ]
+    },
+    {
+      "question_id": "3c36a4bf-d195-424a-aca3-8204ad6f9d87",
+      "source_hash": "95919ea922bc12002928025b3e204119",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 0,
+      "source": {
+        "prompt": "No ciclo de treinamento, a etapa que busca identificar quais lacunas de conhecimentos, habilidades e atitudes precisam ser supridas, antes de planejar qualquer ação, é a de:",
+        "options": [
+          "diagnóstico ou levantamento de necessidades de treinamento",
+          "contratação de instrutores, em que se escolhem os responsáveis pelas aulas",
+          "execução, em que o programa é conduzido junto ao público-alvo",
+          "avaliação de resultados, em que se mede o efeito do programa já concluído"
+        ],
+        "explanation": "O ciclo de treinamento começa pelo diagnóstico, que aponta as lacunas a serem supridas e orienta objetivos e conteúdos. Só depois vêm programação e execução. A avaliação ocorre ao final, para verificar efeitos, e a escolha de instrutores é parte do planejamento, não a identificação das lacunas. Treinar sem diagnóstico arrisca desperdiçar recursos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the training cycle, which stage identifies gaps in knowledge, skills, and attitudes that need to be addressed before any action is planned?",
+          "options": [
+            "diagnosis or training needs assessment",
+            "hiring instructors, when those responsible for teaching are chosen",
+            "delivery, when the program is conducted with its target audience",
+            "results evaluation, when the effects of the completed program are measured"
+          ],
+          "explanation": "The training cycle begins with diagnosis, which identifies gaps to address and guides the choice of objectives and content. Scheduling and delivery follow. Evaluation takes place at the end to check the effects. Choosing instructors is part of planning, rather than of identifying gaps. Training without a diagnosis risks wasting resources."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el ciclo de capacitación, ¿qué etapa busca identificar las brechas de conocimientos, habilidades y actitudes que deben cubrirse antes de planificar cualquier acción?",
+          "options": [
+            "diagnóstico o detección de necesidades de capacitación",
+            "contratación de instructores, en la que se elige a las personas responsables de las clases",
+            "ejecución, en la que se imparte el programa al público objetivo",
+            "evaluación de resultados, en la que se mide el efecto del programa una vez concluido"
+          ],
+          "explanation": "El ciclo de capacitación comienza con el diagnóstico, que señala las brechas que deben cubrirse y orienta los objetivos y contenidos. Solo después vienen la programación y la ejecución. La evaluación ocurre al final, para verificar los efectos. Elegir instructores corresponde a la planificación y no a la identificación de brechas. Capacitar sin diagnóstico supone el riesgo de desperdiciar recursos."
+        }
+      ]
+    },
+    {
+      "question_id": "98e0cb81-f785-f6f8-4744-a1b3e543c71a",
+      "source_hash": "5731450930717c315f9948a39eeed2c3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 0,
+      "source": {
+        "prompt": "O clima organizacional pode ser entendido como:",
+        "options": [
+          "a percepção coletiva dos empregados sobre o ambiente de trabalho e seus efeitos na satisfação",
+          "o conjunto de normas e políticas formais que definem os direitos e deveres dos empregados",
+          "os valores e pressupostos de longa duração que moldam a identidade e a forma de agir da empresa",
+          "o grau de adequação das instalações e dos equipamentos às tarefas de cada área da empresa"
+        ],
+        "explanation": "Clima é a percepção compartilhada dos membros sobre aspectos do ambiente, como liderança, comunicação e relacionamento, e afeta satisfação e comportamento. Normas e políticas formais compõem o regulamento da empresa, não a percepção dos empregados. Instalações e equipamentos são apenas um dos fatores que podem influenciar essa percepção. Valores e pressupostos duradouros que moldam a identidade da organização descrevem a cultura organizacional, conceito próximo, mas distinto."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Organizational climate can be understood as:",
+          "options": [
+            "employees' shared perception of the work environment and its effects on satisfaction",
+            "the formal rules and policies that define employees' rights and duties",
+            "the longstanding values and assumptions that shape the company's identity and behavior",
+            "how well the facilities and equipment suit the tasks in each department"
+          ],
+          "explanation": "Climate is members' shared perception of aspects of the work environment, such as leadership, communication, and relationships. It affects satisfaction and behavior. Formal rules and policies make up the company's regulations rather than employees' perceptions. Facilities and equipment are only one of the factors that may influence that perception. Lasting values and assumptions that shape organizational identity describe organizational culture, a related but distinct concept."
+        },
+        {
+          "locale": "es",
+          "prompt": "El clima organizacional puede entenderse como:",
+          "options": [
+            "la percepción compartida de los empleados sobre el entorno de trabajo y sus efectos en la satisfacción",
+            "el conjunto de normas y políticas formales que definen los derechos y deberes de los empleados",
+            "los valores y supuestos duraderos que moldean la identidad y la forma de actuar de la empresa",
+            "el grado de adecuación de las instalaciones y los equipos a las tareas de cada área de la empresa"
+          ],
+          "explanation": "El clima es la percepción compartida por los miembros sobre aspectos del entorno de trabajo como el liderazgo, la comunicación y las relaciones. Afecta a la satisfacción y la conducta. Las normas y las políticas formales conforman el reglamento de la empresa, no la percepción de los empleados. Las instalaciones y los equipos son solo uno de los factores que pueden influir en esa percepción. Los valores y supuestos duraderos que moldean la identidad describen la cultura organizacional, un concepto relacionado pero distinto."
+        }
+      ]
+    },
+    {
+      "question_id": "196c94d8-6156-2f90-aa0d-31552fbc5bb9",
+      "source_hash": "055370cf19330cb49949a7b562dc6e24",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Depois de aprovar um candidato nas entrevistas e nos testes, a empresa contata ex-empregadores para confirmar cargos e períodos informados no currículo. Essa etapa é chamada de:",
+        "options": [
+          "integração do novo colaborador à cultura e às rotinas da organização",
+          "verificação de referências e de informações do candidato",
+          "levantamento de necessidades de treinamento do ocupante já contratado",
+          "dinâmica de grupo, usada para observar a convivência entre os finalistas"
+        ],
+        "explanation": "A checagem de referências busca confirmar dados fornecidos, como cargos, períodos e conduta, ajudando a reduzir o risco de uma contratação equivocada. Integração acontece após a admissão. Dinâmica de grupo observa interação em tempo real, não confirma dados. O levantamento de necessidades de treinamento ocorre depois, com o empregado já em atividade."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "After a candidate passes the interviews and tests, a company contacts former employers to confirm job titles and employment dates listed on the résumé. What is this step called?",
+          "options": [
+            "onboarding the new employee into the organization's culture and routines",
+            "checking the candidate's references and background information",
+            "assessing the training needs of the person who has already been hired",
+            "a group exercise used to observe how the finalists interact"
+          ],
+          "explanation": "A reference check verifies information supplied by the candidate, such as job titles, dates, and conduct, helping reduce the risk of making the wrong hire. Onboarding follows hiring. A group exercise observes interaction in real time rather than verifying information. Assessing training needs takes place later, once the employee has started work."
+        },
+        {
+          "locale": "es",
+          "prompt": "Después de que un candidato supera las entrevistas y las pruebas, la empresa contacta a sus antiguos empleadores para confirmar los puestos y períodos indicados en el currículum. ¿Cómo se llama esta etapa?",
+          "options": [
+            "incorporación del nuevo colaborador a la cultura y a las rutinas de la organización",
+            "verificación de las referencias y de los datos del candidato",
+            "detección de necesidades de capacitación de la persona que ya fue contratada",
+            "dinámica de grupo, utilizada para observar cómo interactúan los finalistas"
+          ],
+          "explanation": "La verificación de referencias busca confirmar datos facilitados, como puestos, períodos y conducta, lo que ayuda a reducir el riesgo de una contratación equivocada. La incorporación ocurre tras la contratación. La dinámica de grupo observa la interacción en tiempo real, pero no confirma datos. La detección de necesidades de capacitación ocurre después, cuando el empleado ya está trabajando."
+        }
+      ]
+    },
+    {
+      "question_id": "852d3946-eeb5-b2bd-34e2-eebe51a70837",
+      "source_hash": "4fe624148d538a234974121ce23b9409",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 2,
+      "source": {
+        "prompt": "No ciclo de treinamento e desenvolvimento, qual etapa antecede o desenho do programa de treinamento?",
+        "options": [
+          "A definição do cronograma de aulas, que deve ser fixado antes de saber quem será treinado e em quê",
+          "A avaliação dos resultados, que mede o efeito do treinamento no desempenho dos participantes depois da aplicação",
+          "O diagnóstico das necessidades, comparando desempenho atual e desejado para definir quem treinar e em quê",
+          "A execução do programa, que consiste na aplicação do conteúdo pelos instrutores aos participantes selecionados"
+        ],
+        "explanation": "O ciclo de T&D começa pelo diagnóstico, ou levantamento de necessidades, que compara o desempenho atual com o esperado e define público e conteúdo. Só então se desenha e programa o treinamento. A execução e a avaliação de resultados vêm depois do desenho. E fixar o cronograma de aulas antes de saber quem e o que treinar inverte a lógica, pois o calendário depende do público e do conteúdo definidos no diagnóstico e no desenho."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the training and development cycle, which stage comes before designing the training program?",
+          "options": [
+            "Setting the class schedule before finding out who will be trained and in what.",
+            "Evaluating results to measure the effect of training on participants' performance after delivery.",
+            "Assessing needs by comparing current and desired performance to determine who should be trained and in what.",
+            "Delivering the program, in which instructors teach the content to the selected participants."
+          ],
+          "explanation": "The training and development cycle starts with diagnosis, or needs assessment, which compares current performance with expectations and defines the audience and content. Only then is the training designed and scheduled. Delivery and results evaluation follow design. Setting the class schedule before knowing who and what to train reverses the logic, since the calendar depends on the audience and content identified through diagnosis and design."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el ciclo de capacitación y desarrollo, ¿qué etapa precede al diseño del programa de capacitación?",
+          "options": [
+            "Definir el calendario de clases antes de saber a quién se capacitará y sobre qué tema.",
+            "Evaluar los resultados para medir el efecto de la capacitación en el desempeño de los participantes después de impartirla.",
+            "Diagnosticar las necesidades comparando el desempeño actual y el deseado para determinar a quién capacitar y sobre qué tema.",
+            "Ejecutar el programa, lo que consiste en que los instructores impartan el contenido a los participantes seleccionados."
+          ],
+          "explanation": "El ciclo de capacitación y desarrollo comienza con el diagnóstico, o detección de necesidades, que compara el desempeño actual con el esperado y define el público y el contenido. Solo entonces se diseña y programa la capacitación. La ejecución y la evaluación de resultados vienen después del diseño. Fijar el calendario antes de saber a quién y en qué capacitar invierte la lógica, ya que el calendario depende del público y el contenido definidos en el diagnóstico y el diseño."
+        }
+      ]
+    },
+    {
+      "question_id": "9f56f96e-9901-fb38-f959-69e8cf70249e",
+      "source_hash": "e81f5e5130a3ce801710bc81d0562765",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um gestor acredita que as pessoas evitam o trabalho sempre que possível e, por isso, mantém supervisão rígida e controle detalhado. Segundo a classificação de McGregor, esse gestor adota pressupostos da:",
+        "options": [
+          "Teoria da equidade, que explica a motivação pela comparação entre insumos e resultados",
+          "Teoria Y, que vê o trabalho como natural e o trabalhador como capaz de autocontrole e iniciativa",
+          "Teoria X, que vê o trabalhador como avesso ao trabalho e dependente de controle externo",
+          "Teoria Z, que enfatiza o emprego de longo prazo e a decisão consensual na organização"
+        ],
+        "explanation": "A visão de aversão ao trabalho e a necessidade de controle rígido são os pressupostos da Teoria X. A Teoria Y parte do oposto, com autonomia e iniciativa. A Teoria Z aborda outra perspectiva, centrada em estabilidade e consenso. A teoria da equidade não é de McGregor e trata de comparação social, não de estilo de supervisão."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A manager believes people avoid work whenever possible and therefore keeps tight supervision and detailed controls. According to McGregor's classification, this manager adopts the assumptions of:",
+          "options": [
+            "equity theory, which explains motivation through comparisons between inputs and outcomes",
+            "Theory Y, which sees work as natural and workers as capable of self-control and initiative",
+            "Theory X, which views workers as averse to work and dependent on external control",
+            "Theory Z, which emphasizes long-term employment and consensus decision-making"
+          ],
+          "explanation": "A dislike of work and the need for tight control are the assumptions of Theory X. Theory Y starts from the opposite view, emphasizing autonomy and initiative. Theory Z takes another perspective centered on stability and consensus. Equity theory is not McGregor's and concerns social comparison rather than supervision style."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un gerente cree que las personas evitan trabajar siempre que pueden y, por eso, mantiene una supervisión rígida y un control detallado. Según la clasificación de McGregor, este gerente adopta los supuestos de:",
+          "options": [
+            "la teoría de la equidad, que explica la motivación por la comparación entre aportes y resultados",
+            "la teoría Y, que considera natural el trabajo y ve al trabajador como capaz de autocontrol e iniciativa",
+            "la teoría X, que considera al trabajador reacio a trabajar y dependiente del control externo",
+            "la teoría Z, que enfatiza el empleo a largo plazo y la toma de decisiones por consenso en la organización"
+          ],
+          "explanation": "La aversión al trabajo y la necesidad de un control estricto son supuestos de la teoría X. La teoría Y parte de la postura opuesta, con autonomía e iniciativa. La teoría Z aborda otra perspectiva, centrada en la estabilidad y el consenso. La teoría de la equidad no es de McGregor y se ocupa de la comparación social, no del estilo de supervisión."
+        }
+      ]
+    },
+    {
+      "question_id": "5a44830d-28b1-feee-54e8-735ec764d60a",
+      "source_hash": "e36c874bed4e7bcea693f6e96bd46a60",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma empresa descobre que a maioria de suas contratações vem de indicações de empregados e que o quadro ficou muito parecido em formação e perfil. O principal risco dessa fonte é",
+        "options": [
+          "a impossibilidade de avaliar os candidatos nas etapas seguintes da seleção",
+          "o custo elevado de divulgação, que exige anúncios em veículos de grande alcance",
+          "o desconhecimento total da cultura da empresa por parte dos candidatos",
+          "a homogeneidade do quadro, que reduz a diversidade de perspectivas"
+        ],
+        "explanation": "Indicações de empregados costumam reproduzir o perfil de quem indica, o que reduz diversidade de perspectivas, e esse é o risco principal. O custo de divulgação costuma ser baixo nessa fonte, e não alto. Os indicados costumam conhecer a cultura por meio de quem os indicou. A indicação não impede as demais etapas de seleção, que continuam obrigatórias."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company finds that most hires come from employee referrals and that employees now have very similar backgrounds and profiles. What is the main risk of this source?",
+          "options": [
+            "the inability to assess applicants later in the selection process",
+            "the high cost of publicity, which requires advertisements in widely circulated media",
+            "applicants' complete unfamiliarity with company culture",
+            "a homogeneous workforce, which reduces the diversity of perspectives"
+          ],
+          "explanation": "Employee referrals tend to reproduce the profile of the people making them, reducing the diversity of perspectives. That is the primary risk. Publicity costs for this source are typically low. Referred candidates usually learn about the culture from the person who referred them. Referral does not prevent the other selection steps, which remain mandatory."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa descubre que la mayoría de sus contrataciones provienen de recomendaciones de empleados y que la plantilla se ha vuelto muy similar en formación y perfil. ¿Cuál es el principal riesgo de esta fuente?",
+          "options": [
+            "la imposibilidad de evaluar a los candidatos en las etapas posteriores de la selección",
+            "el elevado costo de la difusión, que exige anuncios en medios de gran alcance",
+            "el desconocimiento total de la cultura de la empresa por parte de los candidatos",
+            "la homogeneidad de la plantilla, que reduce la diversidad de perspectivas"
+          ],
+          "explanation": "Las recomendaciones de empleados suelen reproducir el perfil de quien recomienda, lo cual reduce la diversidad de perspectivas. Ese es el riesgo principal. El costo de difusión de esta fuente suele ser bajo, no alto. Los candidatos recomendados suelen conocer la cultura a través de quien los recomendó. La recomendación no impide las demás etapas de selección, que siguen siendo obligatorias."
+        }
+      ]
+    },
+    {
+      "question_id": "bd52b232-28c4-74b4-f43b-38cf3f6a0dfa",
+      "source_hash": "ce188a76c9348506f4988dce7c0938c0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 0,
+      "source": {
+        "prompt": "O que caracteriza a gestão estratégica de pessoas?",
+        "options": [
+          "Alinhar políticas e práticas de pessoas à estratégia da organização, tratando-as como parceiras nos resultados",
+          "Concentrar as atividades da área em rotinas administrativas, como folha de pagamento e controle de frequência dos servidores",
+          "Reduzir custos com pessoal como objetivo único, independentemente dos objetivos e das metas definidos pela organização",
+          "Tratar a área de pessoas como órgão de apoio isolado, que apenas fiscaliza o cumprimento de normas disciplinares internas"
+        ],
+        "explanation": "A gestão estratégica de pessoas integra as práticas de recrutamento, desenvolvimento, desempenho e reconhecimento aos objetivos da organização, e vê as pessoas como parceiras. Limitar a atuação à folha e ao controle de frequência retrata a visão operacional e burocrática da área. Tratá-la como órgão apenas disciplinar também é visão tradicional e isolada. E reduzir custos como único objetivo desconsidera a estratégia, podendo comprometer capacidades necessárias aos resultados."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What characterizes strategic people management?",
+          "options": [
+            "Aligning people policies and practices with the organization's strategy and treating employees as partners in achieving results.",
+            "Focusing the department on administrative routines, such as payroll and attendance tracking for public employees.",
+            "Reducing personnel costs as the sole aim regardless of the organization's objectives and goals.",
+            "Treating the people department as an isolated support unit that only enforces internal disciplinary rules."
+          ],
+          "explanation": "Strategic people management aligns recruitment, development, performance, and recognition practices with organizational objectives and sees people as partners. Limiting the department to payroll and attendance checking reflects an operational, bureaucratic view. Treating it solely as a disciplinary body is also traditional and isolated. Making cost reduction the only objective disregards strategy and may undermine the capabilities needed to achieve results."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué caracteriza a la gestión estratégica de personas?",
+          "options": [
+            "Alinear las políticas y prácticas de gestión de personas con la estrategia de la organización y tratar a las personas como aliadas para lograr resultados.",
+            "Centrar las actividades del área en rutinas administrativas, como la nómina y el control de asistencia de los empleados públicos.",
+            "Reducir los costos de personal como único objetivo, independientemente de los objetivos y las metas de la organización.",
+            "Tratar el área de gestión de personas como un órgano de apoyo aislado que solo fiscaliza el cumplimiento de las normas disciplinarias internas."
+          ],
+          "explanation": "La gestión estratégica de personas integra las prácticas de reclutamiento, desarrollo, desempeño y reconocimiento con los objetivos de la organización, y considera a las personas como aliadas. Limitar la actuación a la nómina y al control de asistencia refleja una visión operativa y burocrática. Tratar el área como un órgano exclusivamente disciplinario también refleja una visión tradicional y aislada. Reducir costos como único objetivo no tiene en cuenta la estrategia y puede debilitar las capacidades necesarias para lograr resultados."
+        }
+      ]
+    },
+    {
+      "question_id": "66c2e47d-1e51-7317-5053-e52846802a4f",
+      "source_hash": "45fd8ed953d1c5c75a7fd0e8e440586b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Quanto à distinção entre treinamento e desenvolvimento, é correto afirmar que o treinamento",
+        "options": [
+          "tem foco no cargo atual, e o desenvolvimento, no crescimento futuro",
+          "tem foco em habilidades de liderança, e o desenvolvimento, em procedimentos de segurança",
+          "tem foco exclusivo nos gestores, e o desenvolvimento é dirigido apenas aos operários",
+          "tem foco no cargo atual e o desenvolvimento também, diferindo só na duração dos programas"
+        ],
+        "explanation": "O treinamento prepara a pessoa para tarefas do cargo atual, com resultados de curto prazo; o desenvolvimento amplia competências para papéis futuros e crescimento mais amplo. Atribuir ao treinamento liderança e ao desenvolvimento segurança confunde os conceitos com temas de curso. Dizer que ambos focam o cargo atual apaga a diferença. Restringir cada um a um público (gestores ou operários) não tem base: os dois podem atender a qualquer nível."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which statement correctly distinguishes training from development?",
+          "options": [
+            "Training focuses on the current job, while development focuses on future growth.",
+            "Training focuses on leadership skills, while development focuses on safety procedures.",
+            "Training focuses exclusively on managers, while development is aimed exclusively at manual workers.",
+            "Training and development both focus on the current job and differ only in program length."
+          ],
+          "explanation": "Training prepares a person for the tasks of their current job, with short-term results. Development expands competencies for future roles and broader growth. Assigning leadership to training and safety to development confuses the concepts with course topics. Saying both focus on the current job erases the distinction. Restricting each to one audience, managers or workers, is unfounded, since both can serve any level."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué afirmación distingue correctamente la capacitación del desarrollo?",
+          "options": [
+            "La capacitación se centra en el puesto actual, y el desarrollo, en el crecimiento futuro.",
+            "La capacitación se centra en las habilidades de liderazgo, y el desarrollo, en los procedimientos de seguridad.",
+            "La capacitación se centra exclusivamente en los gerentes, y el desarrollo se dirige únicamente a los operarios.",
+            "La capacitación y el desarrollo se centran en el puesto actual y solo se distinguen por la duración de los programas."
+          ],
+          "explanation": "La capacitación prepara a la persona para las tareas del puesto actual, con resultados a corto plazo. El desarrollo amplía las competencias para funciones futuras y para un crecimiento más amplio. Atribuir el liderazgo a la capacitación y la seguridad al desarrollo confunde los conceptos con los temas de los cursos. Decir que ambos se centran en el puesto actual borra la diferencia. Limitar cada uno a un público, gerentes u operarios, carece de fundamento, pues ambos pueden dirigirse a cualquier nivel."
+        }
+      ]
+    },
+    {
+      "question_id": "fea0b331-241f-8514-7a62-389fe40cc11f",
+      "source_hash": "3a0e019690409d691e16850448564f66",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Para selecionar gestores, uma empresa reúne os candidatos em atividades simuladas, como dinâmica de grupo e estudo de caso, e os observa com avaliadores treinados. Essa técnica é o",
+        "options": [
+          "teste de personalidade, que descreve traços por meio de questionários padronizados",
+          "assessment center, que observa comportamentos em situações simuladas relacionadas ao cargo",
+          "exame de referências, que consulta empregadores anteriores sobre o histórico",
+          "teste de conhecimentos, que mede o domínio de conteúdos por meio de provas escritas"
+        ],
+        "explanation": "O assessment center combina simulações (dinâmicas, jogos, estudos de caso) com observação por avaliadores treinados, para inferir competências comportamentais. O teste de conhecimentos usa provas escritas de conteúdo. O teste de personalidade usa questionários de traços. O exame de referências consulta terceiros. Nenhum deles envolve simulações observadas em grupo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "To select managers, a company has candidates take part in simulations such as group exercises and case studies, which trained assessors observe. What technique is this?",
+          "options": [
+            "personality testing, which describes traits through standardized questionnaires",
+            "an assessment center, which observes behaviors in simulations related to the job",
+            "a reference check, which asks previous employers about the candidate's history",
+            "a knowledge test, which measures mastery of subject matter through written tests"
+          ],
+          "explanation": "An assessment center combines simulations, such as group exercises, games, and case studies, with observation by trained assessors to infer behavioral competencies. Knowledge tests use written tests on subject matter. Personality testing uses questionnaires on traits. Reference checks consult third parties. None of these other techniques involves observed group simulations."
+        },
+        {
+          "locale": "es",
+          "prompt": "Para seleccionar gerentes, una empresa reúne a los candidatos en actividades simuladas, como dinámicas de grupo y estudios de caso, y encarga a evaluadores capacitados que los observen. ¿Qué técnica utiliza?",
+          "options": [
+            "test de personalidad, que describe rasgos mediante cuestionarios estandarizados",
+            "centro de evaluación (assessment center), que observa conductas en situaciones simuladas relacionadas con el puesto",
+            "verificación de referencias, que consulta a empleadores anteriores sobre la trayectoria del candidato",
+            "prueba de conocimientos, que mide el dominio de contenidos mediante pruebas escritas"
+          ],
+          "explanation": "El centro de evaluación combina simulaciones (dinámicas, juegos, estudios de caso) con la observación de evaluadores capacitados para inferir competencias conductuales. La prueba de conocimientos utiliza exámenes escritos sobre contenidos. El test de personalidad emplea cuestionarios sobre rasgos. La verificación de referencias consulta a terceros. Ninguna de estas otras técnicas implica simulaciones grupales observadas."
+        }
+      ]
+    },
+    {
+      "question_id": "64bdc29a-4b30-80a1-9c55-f765bac51130",
+      "source_hash": "a1f534e7affb356cd46199851c3107b0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Segundo a teoria da expectativa de Vroom, a motivação para um esforço é maior quando o empregado acredita que:",
+        "options": [
+          "o esforço levará ao desempenho, o desempenho levará a recompensas e essas recompensas são valorizadas por ele",
+          "a empresa oferecerá a todos os mesmos benefícios, independentemente do desempenho individual",
+          "suas necessidades básicas já estão atendidas, o que o leva a buscar a satisfação de necessidades de ordem superior",
+          "seus colegas recebem recompensas proporcionais às suas, o que torna justa a relação entre o que dá e o que recebe"
+        ],
+        "explanation": "A teoria articula três crenças: o esforço leva ao desempenho, o desempenho leva à recompensa e a recompensa tem valor para a pessoa. Benefícios iguais para todos rompem a relação entre desempenho e recompensa. Julgar a justiça comparando o que se dá e o que se recebe com os colegas é a lógica da teoria da equidade. A passagem de necessidades básicas atendidas para as de ordem superior pertence às teorias de hierarquia de necessidades."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "According to Vroom's expectancy theory, an employee is more motivated to put in effort when they believe that:",
+          "options": [
+            "effort will lead to performance, performance will lead to rewards, and they value those rewards",
+            "the company will offer the same benefits to everyone regardless of individual performance",
+            "their basic needs are already met, which leads them to seek to satisfy higher-order needs",
+            "their coworkers receive rewards proportional to their own, making the relationship between what they give and what they receive fair"
+          ],
+          "explanation": "The theory links three beliefs: effort leads to performance, performance leads to reward, and the reward has value for the person. Equal benefits for everyone break the link between performance and reward. Judging fairness by comparing what people give and receive with what coworkers give and receive is the logic of equity theory. Moving from satisfied basic needs to higher-order needs belongs to needs hierarchy theories."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según la teoría de las expectativas de Vroom, un empleado está más motivado para esforzarse cuando cree que:",
+          "options": [
+            "el esfuerzo llevará al desempeño, el desempeño conducirá a recompensas y esas recompensas tienen valor para él",
+            "la empresa ofrecerá los mismos beneficios a todos, independientemente del desempeño individual",
+            "sus necesidades básicas ya están satisfechas, lo que lo lleva a buscar la satisfacción de necesidades de orden superior",
+            "sus colegas reciben recompensas proporcionales a las suyas, lo que hace justa la relación entre lo que aporta y lo que recibe"
+          ],
+          "explanation": "La teoría vincula tres creencias: el esfuerzo lleva al desempeño, el desempeño conduce a la recompensa y la recompensa tiene valor para la persona. Los mismos beneficios para todos rompen la relación entre el desempeño y la recompensa. Evaluar la justicia comparando lo que se aporta y recibe con lo que aportan y reciben los colegas es la lógica de la teoría de la equidad. Pasar de necesidades básicas satisfechas a necesidades de orden superior corresponde a las teorías de jerarquía de necesidades."
+        }
+      ]
+    }
+  ]
+}
