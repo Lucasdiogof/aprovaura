@@ -1,0 +1,227 @@
+{
+  "batch_id": "work-portugues-02",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Exceção pedagógica registrada por ID. Validação de hash, unicidade, posição do gabarito, completude e proporção de tamanho aplicada.",
+  "count": 5,
+  "translations_count": 10,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "635fa1b8-98bf-a68a-1b39-e29a9999d4a6",
+      "source_hash": "857feb73afb43d381076d73dc754d15f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Gramática",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Assinale a frase em que a forma verbal está de acordo com a norma-padrão.",
+        "options": [
+          "Se eles intervirem na discussão, tudo se resolverá rapidamente.",
+          "Se você ver o diretor, avise-o de que a reunião foi adiada.",
+          "Se você vir o diretor, avise-o de que a reunião foi adiada.",
+          "Quando ele reaver o dinheiro, quitará a dívida com o banco."
+        ],
+        "explanation": "'Ver' no futuro do subjuntivo é 'vir' (quando eu vir, você vir). 'Ver' é infinitivo e não cabe após 'se'. 'Reaver' segue 'haver', logo o correto é 'reouver'. 'Intervir' segue 'vir', e o futuro do subjuntivo é 'intervierem'; 'intervirem' é infinitivo pessoal."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Select the sentence that uses the verb form required by standard Brazilian Portuguese.",
+          "options": [
+            "Se eles intervirem na discussão, tudo se resolverá rapidamente.",
+            "Se você ver o diretor, avise-o de que a reunião foi adiada.",
+            "Se você vir o diretor, avise-o de que a reunião foi adiada.",
+            "Quando ele reaver o dinheiro, quitará a dívida com o banco."
+          ],
+          "explanation": "The future subjunctive of “ver” is “vir,” as in “quando eu vir” and “você vir.” “Ver” is the infinitive and does not fit after “se” here. “Reaver” follows the conjugation of “haver,” so the correct form is “reouver.” “Intervir” follows “vir,” and its future subjunctive is “intervierem,” whereas “intervirem” is the personal infinitive."
+        },
+        {
+          "locale": "es",
+          "prompt": "Selecciona la oración en la que la forma verbal se ajusta a la norma estándar del portugués brasileño.",
+          "options": [
+            "Se eles intervirem na discussão, tudo se resolverá rapidamente.",
+            "Se você ver o diretor, avise-o de que a reunião foi adiada.",
+            "Se você vir o diretor, avise-o de que a reunião foi adiada.",
+            "Quando ele reaver o dinheiro, quitará a dívida com o banco."
+          ],
+          "explanation": "El futuro de subjuntivo de “ver” es “vir”, como en “quando eu vir” y “você vir”. “Ver” es el infinitivo y no corresponde después de “se” en este caso. “Reaver” se conjuga como “haver”, por lo que la forma correcta es “reouver”. “Intervir” se conjuga como “vir”, y su futuro de subjuntivo es “intervierem”. “Intervirem” es el infinitivo personal."
+        }
+      ]
+    },
+    {
+      "question_id": "7131fec2-98fd-6a61-2335-b9bd5d3b7643",
+      "source_hash": "a8892c0a2816cb285d058301233ccc3c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Gramática",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em 'A casa foi vendida pelos herdeiros', a voz verbal é",
+        "options": [
+          "passiva analítica, formada por 'ser' mais particípio.",
+          "passiva sintética, formada pelo pronome apassivador 'se'.",
+          "reflexiva, pois o sujeito pratica a ação sobre si mesmo.",
+          "ativa, pois o sujeito pratica a ação de vender."
+        ],
+        "explanation": "O sujeito 'a casa' sofre a ação, e o agente 'pelos herdeiros' aparece, com 'foi vendida' (ser + particípio): passiva analítica. Na voz ativa o sujeito praticaria a ação; na reflexiva ele agiria sobre si; na passiva sintética haveria o 'se' apassivador, ausente aqui."
+      },
+      "pedagogical_exception": "Frase e termos analisados preservados em português. Comando, alternativas analíticas e explicação localizados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In “A casa foi vendida pelos herdeiros,” which grammatical voice is used?",
+          "options": [
+            "analytic passive, formed with 'ser' plus a participle.",
+            "synthetic passive, formed with the passive marker 'se'.",
+            "reflexive, because the subject performs the action on itself.",
+            "active, because the subject performs the action of selling."
+          ],
+          "explanation": "The subject “a casa” undergoes the action, and the agent “pelos herdeiros” appears with “foi vendida” (“ser” + participle), which is the analytic passive. In the active voice the subject would perform the action. In the reflexive voice it would act on itself. The synthetic passive would use the passive marker “se,” which is absent here."
+        },
+        {
+          "locale": "es",
+          "prompt": "En “A casa foi vendida pelos herdeiros”, ¿qué voz verbal se utiliza?",
+          "options": [
+            "pasiva perifrástica, formada por 'ser' más participio.",
+            "pasiva refleja, formada por la marca de pasiva 'se'.",
+            "reflexiva, porque el sujeto realiza la acción sobre sí mismo.",
+            "activa, porque el sujeto realiza la acción de vender."
+          ],
+          "explanation": "El sujeto “a casa” recibe la acción y el agente “pelos herdeiros” aparece junto a “foi vendida” (“ser” + participio), lo que constituye una pasiva perifrástica. En la voz activa, el sujeto realizaría la acción. En la reflexiva, actuaría sobre sí mismo. La pasiva refleja llevaría la marca de pasiva “se”, que aquí no aparece."
+        }
+      ]
+    },
+    {
+      "question_id": "bae31bbc-e360-3f69-c57a-3c03bc2631a2",
+      "source_hash": "3d34bff6ca5fe314d841967677d462c9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Gramática",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em 'Marina chegou muito cansada ao trabalho', a palavra 'muito' classifica-se como",
+        "options": [
+          "substantivo, pois nomeia o estado físico de Marina.",
+          "pronome indefinido, pois indica a quantidade de pessoas ou de coisas.",
+          "adjetivo, pois qualifica o substantivo 'trabalho'.",
+          "advérbio de intensidade, pois modifica o adjetivo 'cansada'."
+        ],
+        "explanation": "'Muito' vem antes de 'cansada' e intensifica o adjetivo, função típica do advérbio de intensidade, que é invariável. Não qualifica 'trabalho' (adjetivo), não acompanha substantivo para indicar quantidade (pronome indefinido) e não nomeia nenhum ser ou estado (substantivo)."
+      },
+      "pedagogical_exception": "Frase e termos analisados preservados em português. Comando, alternativas analíticas e explicação localizados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In “Marina chegou muito cansada ao trabalho,” how is the word “muito” classified?",
+          "options": [
+            "noun, because it names Marina's physical state.",
+            "indefinite pronoun, because it indicates how many people or things there are.",
+            "adjective, because it describes the noun 'trabalho'.",
+            "adverb of degree, because it modifies the adjective 'cansada'."
+          ],
+          "explanation": "“Muito” precedes “cansada” and intensifies the adjective. This is the typical function of an adverb of degree, which does not change form. It does not describe “trabalho” as an adjective would, accompany a noun to indicate quantity as an indefinite pronoun would, or name an entity or state as a noun would."
+        },
+        {
+          "locale": "es",
+          "prompt": "En “Marina chegou muito cansada ao trabalho”, ¿cómo se clasifica la palabra “muito”?",
+          "options": [
+            "sustantivo, porque nombra el estado físico de Marina.",
+            "pronombre indefinido, porque indica la cantidad de personas o cosas.",
+            "adjetivo, porque califica al sustantivo 'trabalho'.",
+            "adverbio de intensidad, porque modifica el adjetivo 'cansada'."
+          ],
+          "explanation": "“Muito” se antepone a “cansada” e intensifica el adjetivo. Es la función típica de un adverbio de intensidad, que es invariable. No califica a “trabalho” como adjetivo, no acompaña a un sustantivo para indicar cantidad como pronombre indefinido, ni nombra ningún ser o estado como sustantivo."
+        }
+      ]
+    },
+    {
+      "question_id": "bed678a8-0fc3-3e73-2286-b1ea56560382",
+      "source_hash": "a2b91aeccf77da92180667a9a7515ad5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Gramática",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Assinale a alternativa em que a vírgula foi empregada corretamente.",
+        "options": [
+          "O prefeito anunciou, que a nova praça será entregue à população em maio.",
+          "Quando o sinal tocou, os estudantes saíram em silêncio para o pátio.",
+          "Os estudantes, saíram em silêncio para o pátio quando o sinal tocou.",
+          "A professora trouxe, livros, revistas e jornais para a aula de leitura."
+        ],
+        "explanation": "Resposta correta («Quando o sinal tocou, os estudantes saíram em silêncio para o pátio»): A oração adverbial antecipada (\"Quando o sinal tocou\") é separada por vírgula da oração principal. Por que as demais estão erradas: «Os estudantes, saíram em silêncio para o pátio quando o sinal tocou»: não se separa o sujeito (\"Os estudantes\") do verbo com vírgula isolada. «O prefeito anunciou, que a nova praça será entregue à população em maio»: não se separa o verbo da oração subordinada substantiva que funciona como objeto direto. «A professora trouxe, livros, revistas e jornais para a aula de leitura»: a primeira vírgula separa o verbo de seu objeto; só os itens da enumeração se separam entre si."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Select the option in which the comma is used correctly.",
+          "options": [
+            "O prefeito anunciou, que a nova praça será entregue à população em maio.",
+            "Quando o sinal tocou, os estudantes saíram em silêncio para o pátio.",
+            "Os estudantes, saíram em silêncio para o pátio quando o sinal tocou.",
+            "A professora trouxe, livros, revistas e jornais para a aula de leitura."
+          ],
+          "explanation": "The correct answer is “Quando o sinal tocou, os estudantes saíram em silêncio para o pátio.” The introductory adverbial clause, “Quando o sinal tocou,” is separated from the main clause by a comma. “Os estudantes, saíram em silêncio para o pátio quando o sinal tocou” is incorrect because a single comma does not separate the subject “Os estudantes” from the verb. “O prefeito anunciou, que a nova praça será entregue à população em maio” is incorrect because a comma does not separate the verb from a subordinate noun clause functioning as its direct object. “A professora trouxe, livros, revistas e jornais para a aula de leitura” is incorrect because the first comma separates the verb from its object. Only the items in the list are separated from one another."
+        },
+        {
+          "locale": "es",
+          "prompt": "Selecciona la opción en la que la coma se emplea correctamente.",
+          "options": [
+            "O prefeito anunciou, que a nova praça será entregue à população em maio.",
+            "Quando o sinal tocou, os estudantes saíram em silêncio para o pátio.",
+            "Os estudantes, saíram em silêncio para o pátio quando o sinal tocou.",
+            "A professora trouxe, livros, revistas e jornais para a aula de leitura."
+          ],
+          "explanation": "La respuesta correcta es “Quando o sinal tocou, os estudantes saíram em silêncio para o pátio”. La oración subordinada adverbial antepuesta, “Quando o sinal tocou”, se separa de la principal con una coma. “Os estudantes, saíram em silêncio para o pátio quando o sinal tocou” es incorrecta porque una coma aislada no separa el sujeto “Os estudantes” del verbo. “O prefeito anunciou, que a nova praça será entregue à população em maio” es incorrecta porque no se separa el verbo de la subordinada sustantiva que funciona como complemento directo. “A professora trouxe, livros, revistas e jornais para a aula de leitura” es incorrecta porque la primera coma separa el verbo de su complemento directo. Solo se separan entre sí los elementos de la enumeración."
+        }
+      ]
+    },
+    {
+      "question_id": "c6a8f80f-eeb0-7220-23fb-b6b7a4d228bd",
+      "source_hash": "966de905191c589cae76585af77f2953",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Gramática",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Assinale a frase em que o pronome relativo está empregado conforme a norma-padrão.",
+        "options": [
+          "O autor cujo o livro li ontem nasceu no interior do Rio Grande do Sul.",
+          "O filme que assistimos ontem recebeu vários prêmios internacionais.",
+          "A cidade que moro é pequena e fica perto da divisa dos estados.",
+          "O filme a que assistimos ontem recebeu vários prêmios internacionais."
+        ],
+        "explanation": "'Assistir' (ver) rege a preposição 'a', e o relativo precisa trazê-la: 'a que'. Sem a preposição, o uso é comum na fala, mas foge da norma-padrão. 'Cujo' dispensa artigo: 'cujo livro'. 'Morar' pede 'em': 'a cidade em que moro'."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Select the sentence that uses the relative pronoun according to standard Brazilian Portuguese.",
+          "options": [
+            "O autor cujo o livro li ontem nasceu no interior do Rio Grande do Sul.",
+            "O filme que assistimos ontem recebeu vários prêmios internacionais.",
+            "A cidade que moro é pequena e fica perto da divisa dos estados.",
+            "O filme a que assistimos ontem recebeu vários prêmios internacionais."
+          ],
+          "explanation": "“Assistir” in the sense of “to watch” governs the preposition “a,” which must appear with the relative pronoun as “a que.” Omitting the preposition is common in speech but falls outside the standard. “Cujo” takes no article, as in “cujo livro.” “Morar” requires “em,” as in “a cidade em que moro.”"
+        },
+        {
+          "locale": "es",
+          "prompt": "Selecciona la oración que emplea el pronombre relativo según la norma estándar del portugués brasileño.",
+          "options": [
+            "O autor cujo o livro li ontem nasceu no interior do Rio Grande do Sul.",
+            "O filme que assistimos ontem recebeu vários prêmios internacionais.",
+            "A cidade que moro é pequena e fica perto da divisa dos estados.",
+            "O filme a que assistimos ontem recebeu vários prêmios internacionais."
+          ],
+          "explanation": "“Assistir”, con el sentido de “ver”, rige la preposición “a”, que debe aparecer con el pronombre relativo en “a que”. Omitir la preposición es común en el habla, pero no se ajusta a la norma estándar. “Cujo” no lleva artículo, como en “cujo livro”. “Morar” exige “em”, como en “a cidade em que moro”."
+        }
+      ]
+    }
+  ]
+}
