@@ -1,0 +1,432 @@
+{
+  "batch_id": "work-legal-direitos_humanos-manual-01",
+  "status": "prepared_self_reviewed",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Tradução ChatGPT EN/ES com conferência de fonte, estrutura, ordem, gabarito e valores. Revisão linguística independente pendente.",
+  "count": 10,
+  "translations_count": 20,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "1536a17c-f27b-55a6-0143-e2a64dc710d4",
+      "source_hash": "0ed5e38ed70173f742242cf72b69b836",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "direitos_humanos",
+      "family": "direitos_humanos",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Segundo o art. 5º, XLIII, da CF/88, a prática de tortura é crime:",
+        "options": [
+          "inafiançável e insuscetível de graça ou anistia, respondendo mandantes, executores e omissos.",
+          "inafiançável, mas passível de anistia, que o Congresso Nacional pode conceder por lei específica.",
+          "afiançável, desde que o agente seja primário, e insuscetível de graça, mas não de anistia.",
+          "inafiançável e insuscetível de graça ou anistia, respondendo apenas o executor material do crime."
+        ],
+        "explanation": "O art. 5º, XLIII, torna a tortura, o tráfico ilícito de entorpecentes, o terrorismo e os crimes hediondos inafiançáveis e insuscetíveis de graça ou anistia, e determina que respondam mandantes, executores e os que, podendo evitá-lo, se omitirem. As alternativas que admitem anistia ou fiança, ou que limitam a responsabilidade ao executor, contrariam o texto."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under art. 5, XLIII, of the CF/88 (Brazil's Federal Constitution), torture is an offense that is:",
+          "options": [
+            "not subject to bail, individual pardon, or amnesty, with liability for those who order it, carry it out, or fail to prevent it when able to do so.",
+            "not subject to bail but eligible for amnesty, which the National Congress may grant by a specific law.",
+            "subject to bail if the offender has no prior convictions and ineligible for individual pardon, but eligible for amnesty.",
+            "not subject to bail, individual pardon, or amnesty, with liability only for the person who actually commits the offense."
+          ],
+          "explanation": "Art. 5, XLIII, makes torture, illicit drug trafficking, terrorism, and heinous crimes ineligible for bail, individual pardon, or amnesty. It holds liable those who order or carry out the offense and those who fail to prevent it when they could have done so. The options allowing amnesty or bail, or limiting liability to the person who actually commits the offense, contradict the text."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según el art. 5, XLIII, de la CF/88 (Constitución Federal de Brasil), la tortura es un delito:",
+          "options": [
+            "no susceptible de fianza, gracia ni amnistía, por el que responden quienes lo ordenan, lo ejecutan o se abstienen de impedirlo pudiendo hacerlo.",
+            "no susceptible de fianza, pero sí de amnistía, que el Congreso Nacional puede conceder mediante una ley específica.",
+            "susceptible de fianza si el autor no tiene condenas previas, y no susceptible de gracia, aunque sí de amnistía.",
+            "no susceptible de fianza, gracia ni amnistía, por el que responde únicamente el ejecutor material del delito."
+          ],
+          "explanation": "El art. 5, XLIII, establece que la tortura, el tráfico ilícito de estupefacientes, el terrorismo y los delitos atroces no son susceptibles de fianza, gracia ni amnistía. Responden quienes ordenan o ejecutan el delito y quienes se abstienen de impedirlo pudiendo hacerlo. Las opciones que admiten amnistía o fianza o limitan la responsabilidad al ejecutor contradicen el texto."
+        }
+      ]
+    },
+    {
+      "question_id": "22ca9b01-22ac-1173-ca46-81cb4b97736b",
+      "source_hash": "ae8831677b27b33aed1caeebaa503423",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "direitos_humanos",
+      "family": "direitos_humanos",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um processo se arrasta por anos sem causa razoável. Qual garantia do art. 5º, LXXVIII, da CF/88 é invocada pela parte?",
+        "options": [
+          "A gratuidade de todos os atos processuais, independentemente da condição econômica da parte.",
+          "A inversão automática do ônus da prova em favor de quem sofre a demora.",
+          "A irrecorribilidade das decisões, para encerrar o processo no menor prazo possível.",
+          "A razoável duração do processo e os meios que garantam a celeridade de sua tramitação."
+        ],
+        "explanation": "O art. 5º, LXXVIII, assegura, no âmbito judicial e administrativo, a razoável duração do processo e os meios que garantam a celeridade de sua tramitação. Não prevê gratuidade irrestrita de atos processuais, nem irrecorribilidade das decisões, o que sacrificaria a ampla defesa, nem inversão automática do ônus da prova em favor de quem sofre a demora."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A case drags on for years without reasonable cause. Which guarantee in art. 5, LXXVIII, of the CF/88 (Brazil's Federal Constitution) does the party invoke?",
+          "options": [
+            "All procedural acts are free of charge, regardless of the party's financial circumstances.",
+            "The burden of proof shifts automatically in favor of the party affected by the delay.",
+            "Decisions cannot be appealed, so the case can end as soon as possible.",
+            "The right to proceedings of reasonable duration and to means that ensure their swift progress."
+          ],
+          "explanation": "Art. 5, LXXVIII, guarantees proceedings of reasonable duration and means that ensure their swift progress in both judicial and administrative matters. It does not provide for procedural acts to be free of charge without restriction, make decisions unappealable at the expense of the right to a full defense, or automatically shift the burden of proof in favor of the party affected by the delay."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un proceso se prolonga durante años sin causa razonable. ¿Qué garantía del art. 5, LXXVIII, de la CF/88 (Constitución Federal de Brasil) invoca la parte?",
+          "options": [
+            "La gratuidad de todos los actos procesales, con independencia de la situación económica de la parte.",
+            "La inversión automática de la carga de la prueba a favor de quien sufre la demora.",
+            "La imposibilidad de recurrir las resoluciones, para concluir el proceso en el menor plazo posible.",
+            "La duración razonable del proceso y los medios que garantizan la celeridad de su tramitación."
+          ],
+          "explanation": "El art. 5, LXXVIII, garantiza en el ámbito judicial y administrativo la duración razonable del proceso y los medios que aseguran la celeridad de su tramitación. No prevé la gratuidad irrestricta de los actos procesales, la imposibilidad de recurrir las resoluciones, que sacrificaría el derecho a una defensa plena, ni la inversión automática de la carga de la prueba a favor de quien sufre la demora."
+        }
+      ]
+    },
+    {
+      "question_id": "347447e9-7ba0-c372-a9aa-e70e51639219",
+      "source_hash": "95ce024df9db0ffb18481024b563e0b0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "direitos_humanos",
+      "family": "direitos_humanos",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A Constituição de 1988 elenca fundamentos da República no art. 1º. Qual das opções NÃO corresponde a um desses fundamentos?",
+        "options": [
+          "A dignidade da pessoa humana, valor central do Estado Democrático de Direito brasileiro.",
+          "O pluralismo político, que expressa a diversidade de ideias na sociedade brasileira.",
+          "A erradicação da pobreza e da marginalização, com a redução das desigualdades sociais.",
+          "Os valores sociais do trabalho e da livre iniciativa, base da ordem econômica e social do país."
+        ],
+        "explanation": "O art. 1º da CF/88 enumera como fundamentos da República a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa e o pluralismo político. Erradicar a pobreza e a marginalização e reduzir desigualdades é finalidade a ser perseguida pelo Estado e está no rol de objetivos do art. 3º, e não no de fundamentos; por isso é a que não corresponde ao art. 1º. A dignidade da pessoa humana, o pluralismo político e os valores sociais do trabalho e da livre iniciativa são fundamentos expressos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Art. 1 of Brazil's 1988 Constitution lists the foundations of the Republic. Which option does NOT correspond to one of those foundations?",
+          "options": [
+            "Human dignity, a central value of Brazil's democratic state governed by the rule of law.",
+            "Political pluralism, which expresses the diversity of ideas in Brazilian society.",
+            "Eradicating poverty and marginalization and reducing social inequalities.",
+            "The social values of labor and free enterprise, which underpin the country's economic and social order."
+          ],
+          "explanation": "Art. 1 of the CF/88 lists sovereignty, citizenship, human dignity, the social values of labor and free enterprise, and political pluralism as the foundations of the Republic. Eradicating poverty and marginalization and reducing inequalities is a goal the State must pursue. It is listed among the objectives of art. 3, so it does not correspond to one of the foundations in art. 1. Human dignity, political pluralism, and the social values of labor and free enterprise are expressly listed as foundations."
+        },
+        {
+          "locale": "es",
+          "prompt": "La Constitución de Brasil de 1988 enumera los fundamentos de la República en el art. 1. ¿Cuál de las opciones NO corresponde a uno de esos fundamentos?",
+          "options": [
+            "La dignidad de la persona humana, valor central del Estado democrático de derecho brasileño.",
+            "El pluralismo político, que expresa la diversidad de ideas en la sociedad brasileña.",
+            "La erradicación de la pobreza y la marginación, junto con la reducción de las desigualdades sociales.",
+            "Los valores sociales del trabajo y de la libre iniciativa, base del orden económico y social del país."
+          ],
+          "explanation": "El art. 1 de la CF/88 enumera como fundamentos de la República la soberanía, la ciudadanía, la dignidad de la persona humana, los valores sociales del trabajo y de la libre iniciativa y el pluralismo político. Erradicar la pobreza y la marginación y reducir las desigualdades es una finalidad que debe perseguir el Estado. Figura entre los objetivos del art. 3 y, por ello, no corresponde a uno de los fundamentos del art. 1. La dignidad humana, el pluralismo político y los valores sociales del trabajo y de la libre iniciativa son fundamentos expresos."
+        }
+      ]
+    },
+    {
+      "question_id": "77bcd0bf-89ca-4b02-d2ab-414c9ca76bf9",
+      "source_hash": "c7f438c4b8a86ef6f255750eedc8a63b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "direitos_humanos",
+      "family": "direitos_humanos",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Para que um tratado de direitos humanos equivalha a emenda constitucional, a CF/88 (art. 5º, §3º) exige aprovação:",
+        "options": [
+          "em cada Casa do Congresso Nacional, em turno único, por três quintos dos votos dos respectivos membros.",
+          "em cada Casa do Congresso Nacional, em dois turnos, por dois terços dos votos dos respectivos membros.",
+          "em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros.",
+          "em cada Casa, em dois turnos, por maioria absoluta, seguida de sanção do Presidente da República."
+        ],
+        "explanation": "O art. 5º, § 3º, exige aprovação em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros; só então o tratado de direitos humanos equivale a emenda constitucional. Turno único, mesmo com três quintos, não cumpre o rito. Dois terços é quórum diferente do fixado no dispositivo. Maioria absoluta seguida de sanção ignora que o rito é o das emendas, que dispensa sanção presidencial."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "For a human rights treaty to have the same standing as a constitutional amendment, the CF/88 (Brazil's Federal Constitution), art. 5, § 3, requires approval:",
+          "options": [
+            "in each house of the National Congress, in one round, by three-fifths of its members' votes.",
+            "in each house of the National Congress, in two rounds, by two-thirds of its members' votes.",
+            "in each house of the National Congress, in two rounds, by three-fifths of its members' votes.",
+            "in each house, in two rounds, by an absolute majority, followed by assent from the President of the Republic."
+          ],
+          "explanation": "Art. 5, § 3, requires each house of the National Congress to approve the treaty in two rounds by three-fifths of its members' votes. Only then is a human rights treaty equivalent to a constitutional amendment. A single round, even with three-fifths, does not meet the procedural requirements. Two-thirds is a different threshold from the one set in the provision. An absolute majority followed by assent disregards the amendment procedure, which does not require presidential assent."
+        },
+        {
+          "locale": "es",
+          "prompt": "Para que un tratado de derechos humanos tenga rango equivalente al de una enmienda constitucional, la CF/88 (Constitución Federal de Brasil), art. 5, § 3, exige su aprobación:",
+          "options": [
+            "en cada cámara del Congreso Nacional, en una sola ronda, por tres quintos de los votos de sus respectivos miembros.",
+            "en cada cámara del Congreso Nacional, en dos rondas, por dos tercios de los votos de sus respectivos miembros.",
+            "en cada cámara del Congreso Nacional, en dos rondas, por tres quintos de los votos de sus respectivos miembros.",
+            "en cada cámara, en dos rondas, por mayoría absoluta, seguida de la sanción del presidente de la República."
+          ],
+          "explanation": "El art. 5, § 3, exige que cada cámara del Congreso Nacional apruebe el tratado en dos rondas por tres quintos de los votos de sus respectivos miembros. Solo entonces un tratado de derechos humanos equivale a una enmienda constitucional. Una sola ronda, incluso con tres quintos, no cumple el procedimiento. Dos tercios es un umbral distinto del que fija la disposición. La mayoría absoluta seguida de sanción desconoce el procedimiento de enmienda, que no exige sanción presidencial."
+        }
+      ]
+    },
+    {
+      "question_id": "a05fe3de-1f97-ba36-2700-ba9096be4b8b",
+      "source_hash": "7634ab497efd749ca17678891a7a6645",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "direitos_humanos",
+      "family": "direitos_humanos",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Segundo o art. 205 da CF/88, a educação é direito de quem?",
+        "options": [
+          "De todos, sendo dever somente da família, com ajuda eventual da escola e da comunidade.",
+          "De todos, sendo dever das famílias, cabendo ao Estado apenas fiscalizar e incentivar a oferta.",
+          "De todos, sendo dever do Estado e da família, promovida com a colaboração da sociedade.",
+          "De todos, sendo dever exclusivo do Estado, que a oferece apenas nas escolas públicas."
+        ],
+        "explanation": "O art. 205 da CF/88 prevê a educação como direito de todos e dever do Estado e da família, promovida e incentivada com a colaboração da sociedade. Atribuir o dever só ao Estado desconsidera a família. Dizer que cabe às famílias, com o Estado apenas fiscalizando, ou somente à família, ignora a responsabilidade conjunta do Estado e da família fixada no artigo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under art. 205 of the CF/88 (Brazil's Federal Constitution), who has the right to education?",
+          "options": [
+            "Everyone. It is the duty of the family alone, with occasional assistance from schools and the community.",
+            "Everyone. It is the duty of families, and the State merely oversees and encourages its provision.",
+            "Everyone. It is the duty of the State and the family, and is promoted with society's cooperation.",
+            "Everyone. It is the exclusive duty of the State, which provides it only in public schools."
+          ],
+          "explanation": "Art. 205 of the CF/88 establishes education as everyone's right and a duty of the State and the family, to be promoted and encouraged with society's cooperation. Assigning the duty solely to the State disregards the family. Assigning it solely to the family, or assigning it to families with the State merely exercising oversight, overlooks the joint responsibility of the State and the family set out in the article."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según el art. 205 de la CF/88 (Constitución Federal de Brasil), ¿de quién es el derecho a la educación?",
+          "options": [
+            "De todos. Es deber exclusivo de la familia, con la ayuda eventual de la escuela y de la comunidad.",
+            "De todos. Es deber de las familias, y al Estado solo le corresponde fiscalizar e incentivar la oferta.",
+            "De todos. Es deber del Estado y de la familia y se promueve con la colaboración de la sociedad.",
+            "De todos. Es deber exclusivo del Estado, que solo la ofrece en las escuelas públicas."
+          ],
+          "explanation": "El art. 205 de la CF/88 establece la educación como derecho de todos y deber del Estado y de la familia, que debe promoverse e incentivarse con la colaboración de la sociedad. Atribuir el deber solo al Estado desconoce a la familia. Atribuirlo a las familias con un Estado que únicamente fiscaliza, o solo a la familia, desconoce la responsabilidad conjunta del Estado y de la familia establecida en el artículo."
+        }
+      ]
+    },
+    {
+      "question_id": "d570e7eb-8915-1d2a-32ef-8b25de7c1835",
+      "source_hash": "3b1f0b1e5bccc14b467fb9fde85d9b58",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "direitos_humanos",
+      "family": "direitos_humanos",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Segundo o art. 196 da CF/88, como o direito à saúde é garantido?",
+        "options": [
+          "Por políticas sociais e econômicas e por acesso universal e igualitário às ações e serviços.",
+          "Por acesso restrito a quem tenha vínculo de emprego formal, organizado por categoria profissional.",
+          "Por contribuição individual obrigatória, com acesso proporcional ao valor pago por cada pessoa.",
+          "Por convênios privados, ficando o Estado dispensado de formular e executar políticas públicas."
+        ],
+        "explanation": "O art. 196 da CF/88 diz que a saúde é garantida mediante políticas sociais e econômicas e acesso universal e igualitário. Atrelar o acesso a contribuição individual transforma o direito em seguro. Dispensar o Estado de políticas públicas contraria o dever estatal expresso. Exigir vínculo empregatício elimina a universalidade, que é o traço central do artigo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under art. 196 of the CF/88 (Brazil's Federal Constitution), how is the right to health guaranteed?",
+          "options": [
+            "Through social and economic policies and through universal and equal access to actions and services.",
+            "Through access limited to those in formal employment, organized by occupational category.",
+            "Through mandatory individual contributions, with access proportional to each person's payment.",
+            "Through private agreements, with the State exempt from devising and implementing public policies."
+          ],
+          "explanation": "Art. 196 of the CF/88 provides that health is guaranteed through social and economic policies and through universal and equal access. Tying access to individual contributions turns the right into insurance. Exempting the State from public policy contradicts its express duty. Requiring an employment relationship eliminates universality, the central feature of the article."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según el art. 196 de la CF/88 (Constitución Federal de Brasil), ¿cómo se garantiza el derecho a la salud?",
+          "options": [
+            "Mediante políticas sociales y económicas y el acceso universal e igualitario a las acciones y los servicios.",
+            "Mediante un acceso limitado a quienes tengan un vínculo laboral formal, organizado por categoría profesional.",
+            "Mediante contribuciones individuales obligatorias, con acceso proporcional al importe abonado por cada persona.",
+            "Mediante convenios privados, quedando el Estado exento de formular y ejecutar políticas públicas."
+          ],
+          "explanation": "El art. 196 de la CF/88 establece que la salud se garantiza mediante políticas sociales y económicas y el acceso universal e igualitario. Vincular el acceso a una contribución individual convierte el derecho en un seguro. Eximir al Estado de las políticas públicas contradice su deber expreso. Exigir un vínculo laboral elimina la universalidad, que es la característica central del artículo."
+        }
+      ]
+    },
+    {
+      "question_id": "ec414d9e-6163-6d38-82b6-99003e061739",
+      "source_hash": "629fa806eb0ed8e5a4ac816d9eb6ef55",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "direitos_humanos",
+      "family": "direitos_humanos",
+      "correct_index": 3,
+      "source": {
+        "prompt": "O art. 5º, caput, da CF/88 garante a inviolabilidade de certos direitos a brasileiros e a estrangeiros residentes no País. Entre eles está o direito:",
+        "options": [
+          "ao exercício de cargo privativo de brasileiro nato, após residência comprovada.",
+          "ao voto, ao mandato eletivo, à iniciativa de lei e à filiação partidária.",
+          "à gratuidade do transporte coletivo urbano, sem limite de idade.",
+          "à vida, à liberdade, à igualdade, à segurança e à propriedade."
+        ],
+        "explanation": "O art. 5º, caput, assegura a brasileiros e estrangeiros residentes a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade. Direitos políticos, como voto e mandato, têm regime próprio. A gratuidade do transporte coletivo urbano aparece, para maiores de 65 anos, no art. 230. Cargos privativos de brasileiro nato não se abrem por mera residência."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The main provision of art. 5 of the CF/88 (Brazil's Federal Constitution) guarantees the inviolability of certain rights of Brazilians and foreigners residing in the country. These include the right:",
+          "options": [
+            "to hold a position restricted to native-born Brazilians after proving residence.",
+            "to vote, hold elected office, introduce legislation, and join a political party.",
+            "to free urban public transportation, with no age limit.",
+            "to life, liberty, equality, security, and property."
+          ],
+          "explanation": "The main provision of art. 5 guarantees Brazilians and foreign residents the inviolability of the rights to life, liberty, equality, security, and property. Political rights such as voting and holding elected office are subject to separate rules. Free urban public transportation for people over 65 is provided for in art. 230. Simply residing in the country does not make someone eligible for positions reserved for native-born Brazilians."
+        },
+        {
+          "locale": "es",
+          "prompt": "El encabezado del art. 5 de la CF/88 (Constitución Federal de Brasil) garantiza a los brasileños y a los extranjeros residentes en el país la inviolabilidad de ciertos derechos. Entre ellos se encuentra el derecho:",
+          "options": [
+            "a ocupar un cargo reservado a los brasileños de nacimiento, una vez acreditada la residencia.",
+            "al voto, al mandato electivo, a la iniciativa de ley y a la afiliación partidaria.",
+            "a la gratuidad del transporte colectivo urbano, sin límite de edad.",
+            "a la vida, a la libertad, a la igualdad, a la seguridad y a la propiedad."
+          ],
+          "explanation": "El encabezado del art. 5 garantiza a los brasileños y a los extranjeros residentes la inviolabilidad de los derechos a la vida, la libertad, la igualdad, la seguridad y la propiedad. Los derechos políticos, como el voto y el mandato electivo, tienen su propio régimen. El art. 230 prevé la gratuidad del transporte colectivo urbano para mayores de 65 años. Acreditar la mera residencia no da acceso a los cargos reservados a brasileños de nacimiento."
+        }
+      ]
+    },
+    {
+      "question_id": "0a1f2c94-91f4-e626-7eff-df7817407d3d",
+      "source_hash": "3af85036a97e72300e0c14444f47898b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "direitos_humanos",
+      "family": "direitos_humanos",
+      "correct_index": 3,
+      "source": {
+        "prompt": "De acordo com o ECA, art. 2º, considera-se criança a pessoa:",
+        "options": [
+          "até treze anos de idade incompletos.",
+          "até dezesseis anos de idade incompletos.",
+          "até quatorze anos de idade completos.",
+          "até doze anos de idade incompletos."
+        ],
+        "explanation": "O art. 2º do ECA define criança como a pessoa até doze anos de idade incompletos e adolescente como aquela entre doze e dezoito anos. Os limites de treze e de dezesseis anos incompletos, assim como o de quatorze anos completos, ampliam indevidamente a infância e não correspondem ao texto legal. O parágrafo único prevê, excepcionalmente e nos casos expressos em lei, a aplicação do Estatuto a pessoas entre dezoito e vinte e um anos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under art. 2 of the ECA (Brazil's Child and Adolescent Statute), a child is a person:",
+          "options": [
+            "under thirteen years of age.",
+            "under sixteen years of age.",
+            "up to and including fourteen years of age.",
+            "under twelve years of age."
+          ],
+          "explanation": "Art. 2 of the ECA defines a child as a person under twelve years of age and an adolescent as one between twelve and eighteen. The thresholds of under thirteen and under sixteen, as well as the threshold that includes fourteen-year-olds, improperly extend childhood and do not match the legal text. Its sole paragraph provides that, exceptionally and in cases expressly prescribed by law, the Statute applies to persons between eighteen and twenty-one years of age."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según el art. 2 del ECA (Estatuto de la Niñez y la Adolescencia de Brasil), se considera niño a quien tiene:",
+          "options": [
+            "menos de trece años.",
+            "menos de dieciséis años.",
+            "hasta catorce años cumplidos.",
+            "menos de doce años."
+          ],
+          "explanation": "El art. 2 del ECA define como niño a quien tiene menos de doce años y como adolescente a quien tiene entre doce y dieciocho. Los límites de menos de trece y de menos de dieciséis años, así como el de catorce años cumplidos, amplían indebidamente la niñez y no se ajustan al texto legal. El párrafo único prevé que, excepcionalmente y en los casos expresos en la ley, el Estatuto se aplique a personas de entre dieciocho y veintiún años."
+        }
+      ]
+    },
+    {
+      "question_id": "4fca73b9-290c-6a2c-9757-2a9dd26069fc",
+      "source_hash": "44cc9bfc0961a14726ba1d34d4c38f05",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "direitos_humanos",
+      "family": "direitos_humanos",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma escola humilha publicamente um aluno por baixo rendimento, expondo-o ao ridículo. Qual dispositivo do ECA é mais diretamente afrontado?",
+        "options": [
+          "Art. 3º, parágrafo único: direitos aplicáveis sem discriminação de condição econômica ou ambiente social.",
+          "Art. 2º: criança é a pessoa até doze anos incompletos, e adolescente a que tem entre doze e dezoito anos.",
+          "Art. 19: toda criança tem direito de ser criada no seio da família, e excepcionalmente em família substituta.",
+          "Art. 18: dever de todos de velar pela dignidade da criança, a salvo de tratamento vexatório ou constrangedor."
+        ],
+        "explanation": "O art. 18 do ECA impõe a todos o dever de velar pela dignidade da criança e do adolescente, pondo-os a salvo de tratamento desumano, violento, aterrorizante, vexatório ou constrangedor, o que descreve a humilhação pública do aluno. O art. 2º apenas define as faixas etárias. O art. 19 trata do direito à convivência familiar. O parágrafo único do art. 3º veda discriminação na aplicação dos direitos do Estatuto, o que não é o caso de expor alguém ao ridículo por seu rendimento."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A school humiliates a student in public for poor academic performance and exposes the student to ridicule. Which provision of the ECA (Brazil's Child and Adolescent Statute) is most directly violated?",
+          "options": [
+            "Art. 3, sole paragraph: Rights apply without discrimination based on economic status or social environment.",
+            "Art. 2: A child is a person under twelve, and an adolescent is a person between twelve and eighteen.",
+            "Art. 19: Every child has a right to be raised within their family or, exceptionally, in a substitute family.",
+            "Art. 18: Everyone has a duty to safeguard children's dignity and protect them from humiliating or degrading treatment."
+          ],
+          "explanation": "Art. 18 of the ECA requires everyone to safeguard the dignity of children and adolescents by protecting them from inhuman, violent, terrifying, humiliating, or degrading treatment. This describes what happened when the student was publicly humiliated. Art. 2 merely defines age groups. Art. 19 addresses the right to family life. The sole paragraph of art. 3 prohibits discrimination in applying the rights under the Statute. It does not concern the act of exposing a student to ridicule for their performance as described here."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una escuela humilla públicamente a un alumno por su bajo rendimiento y lo expone al ridículo. ¿Qué disposición del ECA (Estatuto de la Niñez y la Adolescencia de Brasil) se vulnera de forma más directa?",
+          "options": [
+            "Art. 3, párrafo único: Los derechos se aplican sin discriminación por condición económica o entorno social.",
+            "Art. 2: Es niño quien tiene menos de doce años y adolescente quien tiene entre doce y dieciocho.",
+            "Art. 19: Todo niño tiene derecho a ser criado en el seno de su familia y, excepcionalmente, en una familia sustituta.",
+            "Art. 18: Todos tienen el deber de velar por la dignidad del niño y protegerlo del trato vejatorio o humillante."
+          ],
+          "explanation": "El art. 18 del ECA impone a todos el deber de velar por la dignidad de los niños y adolescentes y protegerlos del trato inhumano, violento, aterrorizante, vejatorio o humillante. Esto describe lo sucedido al humillar públicamente al alumno. El art. 2 solo define las franjas de edad. El art. 19 trata del derecho a la convivencia familiar. El párrafo único del art. 3 prohíbe la discriminación al aplicar los derechos del Estatuto y no se refiere al supuesto descrito de exponer a alguien al ridículo por su rendimiento."
+        }
+      ]
+    },
+    {
+      "question_id": "a0eeaa07-91b0-1414-72f2-5e8872860f48",
+      "source_hash": "097addc87631c3d29b31f265696c4cf6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "direitos_humanos",
+      "family": "direitos_humanos",
+      "correct_index": 2,
+      "source": {
+        "prompt": "O art. 15 do ECA reconhece à criança e ao adolescente, como pessoas em desenvolvimento, os direitos à liberdade, ao respeito e à dignidade na condição de:",
+        "options": [
+          "dependentes dos pais, que exercem sozinhos os direitos civis.",
+          "objetos de proteção, sem titularidade de direitos civis.",
+          "sujeitos de direitos civis, humanos e sociais.",
+          "titulares de direitos humanos, mas não de direitos sociais."
+        ],
+        "explanation": "O art. 15 do ECA afirma que a criança e o adolescente têm direito à liberdade, ao respeito e à dignidade como pessoas em desenvolvimento e como sujeitos de direitos civis, humanos e sociais. Tratá-los como meros objetos de proteção nega a condição de sujeitos. Excluir os direitos sociais reduz o rol do artigo. Dizer que os pais exercem sozinhos os direitos civis ignora a titularidade própria da criança."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Art. 15 of the ECA (Brazil's Child and Adolescent Statute) recognizes the rights of children and adolescents, as developing persons, to freedom, respect, and dignity in their capacity as:",
+          "options": [
+            "dependents of their parents, who exercise civil rights on their own.",
+            "objects of protection who do not hold civil rights.",
+            "holders of civil, human, and social rights.",
+            "holders of human rights but not social rights."
+          ],
+          "explanation": "Art. 15 of the ECA states that children and adolescents have the right to freedom, respect, and dignity as developing persons and as holders of civil, human, and social rights. Treating them merely as objects of protection denies their status as rights holders. Excluding social rights narrows the list in the article. Saying that parents alone exercise civil rights overlooks children's status as holders of rights in their own right."
+        },
+        {
+          "locale": "es",
+          "prompt": "El art. 15 del ECA (Estatuto de la Niñez y la Adolescencia de Brasil) reconoce a los niños y adolescentes, como personas en desarrollo, los derechos a la libertad, al respeto y a la dignidad en su condición de:",
+          "options": [
+            "dependientes de sus padres, quienes ejercen por sí solos los derechos civiles.",
+            "objetos de protección, sin titularidad de derechos civiles.",
+            "sujetos de derechos civiles, humanos y sociales.",
+            "titulares de derechos humanos, pero no de derechos sociales."
+          ],
+          "explanation": "El art. 15 del ECA establece que los niños y adolescentes tienen derecho a la libertad, al respeto y a la dignidad como personas en desarrollo y como sujetos de derechos civiles, humanos y sociales. Tratarlos como meros objetos de protección niega su condición de sujetos de derechos. Excluir los derechos sociales reduce el alcance previsto en el artículo. Afirmar que solo los padres ejercen los derechos civiles desconoce que los niños son titulares de derechos propios."
+        }
+      ]
+    }
+  ]
+}
