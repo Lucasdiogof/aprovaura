@@ -12,12 +12,11 @@ import 'package:aura/features/access/presentation/cubit/access_cubit.dart';
 import 'package:aura/features/payments/domain/payments.dart';
 import 'package:aura/features/payments/presentation/cubit/payments_cubit.dart';
 import 'package:aura/features/payments/presentation/widgets/pix_payment_panel.dart';
+import 'package:aura/features/paywall/presentation/payment_result.dart';
 import 'package:aura/features/paywall/presentation/widgets/paywall_common.dart';
 import 'package:aura/features/portal/l10n/portal_strings.dart';
 import 'package:aura/shared/utils/external_link.dart';
-import 'package:aura/shared/widgets/app_button.dart';
 import 'package:aura/features/aurudo_reaction/presentation/aura_particles.dart';
-import 'package:aura/shared/widgets/app_info_bottom_sheet.dart';
 import 'package:aura/shared/widgets/aura_glow_button.dart';
 import 'package:aura/shared/widgets/aura/aurudo_illustration.dart';
 
@@ -43,7 +42,6 @@ enum _Variant {
   none,
   voluntary,
   pending,
-  validating,
   declined,
   unavailable,
   active,
@@ -195,58 +193,6 @@ class _PaywallViewState extends State<_PaywallView> {
       ),
       AurudoPose.farmingAura,
     ),
-    _Variant.pending => (
-      t(
-        'Pagamento aguardando confirmação',
-        'Payment awaiting confirmation',
-        'Pago pendiente de confirmación',
-      ),
-      t(
-        'Ainda estamos aguardando a confirmação do pagamento. Não é preciso pagar de novo: o acesso é liberado assim que for confirmado.',
-        'We are still waiting for the payment to be confirmed. There is no need to pay again: access is released as soon as it is confirmed.',
-        'Aún esperamos la confirmación del pago. No hace falta pagar de nuevo: el acceso se libera en cuanto se confirme.',
-      ),
-      AurudoPose.thinking,
-    ),
-    _Variant.validating => (
-      t(
-        'Confirmando seu pagamento…',
-        'Confirming your payment…',
-        'Confirmando tu pago…',
-      ),
-      t(
-        'Estamos validando a compra no nosso servidor. Seu acesso só é liberado depois da confirmação.',
-        'We are validating the purchase on our server. Your access is only released after confirmation.',
-        'Estamos validando la compra en nuestro servidor. Tu acceso solo se libera después de la confirmación.',
-      ),
-      AurudoPose.thinking,
-    ),
-    _Variant.declined => (
-      t(
-        'O pagamento não foi concluído',
-        'The payment was not completed',
-        'El pago no se completó',
-      ),
-      t(
-        'Você pode tentar novamente ou escolher outro método disponível. Nenhum acesso é liberado sem a confirmação do pagamento.',
-        'You can try again or choose another available method. No access is released without payment confirmation.',
-        'Puedes intentarlo de nuevo o elegir otro método disponible. No se libera ningún acceso sin la confirmación del pago.',
-      ),
-      AurudoPose.frustrated,
-    ),
-    _Variant.unavailable => (
-      t(
-        'Assinatura indisponível no momento',
-        'Subscription unavailable right now',
-        'Suscripción no disponible por ahora',
-      ),
-      t(
-        'Não conseguimos carregar as opções de assinatura agora. Tente de novo em alguns minutos. Nenhuma cobrança foi feita.',
-        'We could not load the subscription options right now. Try again in a few minutes. No charge was made.',
-        'No pudimos cargar las opciones de suscripción ahora. Inténtalo de nuevo en unos minutos. No se hizo ningún cobro.',
-      ),
-      AurudoPose.thinking,
-    ),
     _Variant.active => (
       t(
         'Seu Premium está ativo',
@@ -260,6 +206,8 @@ class _PaywallViewState extends State<_PaywallView> {
       ),
       AurudoPose.celebrating,
     ),
+    // pending/declined/unavailable viram bottom sheet (payment_result.dart).
+    _ => ('', '', AurudoPose.neutral),
   };
 
   List<(IconData, String)> _benefits(PortalStrings t) => [
@@ -314,60 +262,17 @@ class _PaywallViewState extends State<_PaywallView> {
   ];
 
   String _action = 'buy'; // 'buy' | 'restore': distingue a falha mostrada
-  bool _sheetOpen = false;
-  bool _successOpen = false;
-  bool _popping = false;
-  bool _reopen = false;
+  bool _done = false;
 
-  // Pequenos avisos (pagamento aguardando / Premium ativado) são bottom sheets
-  // sobre a tela, no padrão AppInfoBottomSheet. Fechar leva à Home, sem logout.
-  void _showSheet(
-    BuildContext context, {
-    required bool success,
-    required String title,
-    required String body,
-    required String primary,
-    VoidCallback? onPrimary,
-    String? secondary,
-    VoidCallback? onSecondary,
-  }) {
-    if (_sheetOpen) return;
-    _sheetOpen = true;
-    WidgetsBinding.instance.addPostFrameCallback((_) async {
-      if (!mounted) return;
-      final show = success
-          ? AppInfoBottomSheet.showSuccess
-          : AppInfoBottomSheet.showInfo;
-      _successOpen = success;
-      await show(
-        context,
-        title: title,
-        description: body,
-        primaryActionLabel: primary,
-        onPrimaryAction: onPrimary,
-        secondaryActionLabel: secondary,
-        onSecondaryAction: onSecondary,
-      );
-      _afterSheet(success);
+  // Fim do fluxo: fecha o paywall e mostra o resultado como sheet sobre a Home.
+  // Uma vez só; não faz nada se a tela já foi descartada.
+  void _finish(PaymentResult r, PortalStrings t, bool store) {
+    if (_done) return;
+    _done = true;
+    final router = GoRouter.of(context);
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) showPaymentResult(router, r, t, store: store);
     });
-  }
-
-  // Depois de qualquer sheet: reabre se pedido, segue para o sucesso se o
-  // acesso abriu enquanto ele estava aberto, ou fecha a tela (Home, sem logout).
-  void _afterSheet(bool wasSuccess) {
-    _sheetOpen = false;
-    _successOpen = false;
-    _popping = false;
-    if (!mounted) return;
-    final unlocked =
-        _unlocked ||
-        context.read<PaymentsCubit>().state.phase == PayPhase.success;
-    if (_reopen || (unlocked && !wasSuccess)) {
-      _reopen = false;
-      setState(() {});
-    } else {
-      _close(context);
-    }
   }
 
   // Só fecha a tela (a sessão continua): volta ao que estava ou vai à Home.
@@ -409,40 +314,7 @@ class _PaywallViewState extends State<_PaywallView> {
           if (s.pixUnavailable && _method == 'pix')
             _method = 'card'; // Pix recusado pelo servidor: segue no cartão
           if (_unlocked || s.phase == PayPhase.success) {
-            if (_sheetOpen && !_successOpen) {
-              if (!_popping) {
-                _popping = true;
-                WidgetsBinding.instance.addPostFrameCallback((_) {
-                  if (mounted) {
-                    Navigator.of(context, rootNavigator: true).maybePop();
-                  }
-                });
-              }
-              return const PaywallFrame(
-                showMark: false,
-                showMascot: false,
-                children: [],
-              );
-            }
-            _showSheet(
-              context,
-              success: true,
-              title: t(
-                'Premium ativado!',
-                'Premium activated!',
-                '¡Premium activado!',
-              ),
-              body: t(
-                'Pagamento confirmado. Seu acesso completo já está liberado e todo o seu progresso segue exatamente de onde você parou.',
-                'Payment confirmed. Your full access is unlocked and all your progress is right where you left it.',
-                'Pago confirmado. Tu acceso completo ya está habilitado y todo tu progreso sigue justo donde lo dejaste.',
-              ),
-              primary: t(
-                'Continuar estudando',
-                'Keep studying',
-                'Seguir estudiando',
-              ),
-            );
+            _finish(PaymentResult.success, t, !web);
             return const PaywallFrame(
               showMark: false,
               showMascot: false,
@@ -501,45 +373,14 @@ class _PaywallViewState extends State<_PaywallView> {
           );
           // Já assinante: a tela é "Minha assinatura" (não existe uma tela "Premium ativo" separada).
           if (variant == _Variant.active) return const _GoToMySubscription();
-          if (variant == _Variant.pending && s.charge == null) {
-            final cb = context.read<PaymentsCubit>();
-            _showSheet(
-              context,
-              success: false,
-              title: t(
-                'Pagamento aguardando confirmação',
-                'Payment awaiting confirmation',
-                'Pago pendiente de confirmación',
-              ),
-              body: t(
-                'Ainda estamos aguardando a confirmação do pagamento. Não é preciso pagar de novo: o acesso é liberado assim que for confirmado.',
-                'We are still waiting for the payment to be confirmed. There is no need to pay again: access is released as soon as it is confirmed.',
-                'Aún esperamos la confirmación del pago. No hace falta pagar de nuevo: el acceso se libera en cuanto se confirme.',
-              ),
-              primary: t(
-                'Atualizar status',
-                'Refresh status',
-                'Actualizar estado',
-              ),
-              onPrimary: () {
-                _reopen = true;
-                unawaited(() async {
-                  await cb.load();
-                  await access.refresh(force: true);
-                }());
-              },
-              secondary: here == PayProvider.mercadopago
-                  ? null
-                  : t(
-                      'Restaurar compras',
-                      'Restore purchases',
-                      'Restaurar compras',
-                    ),
-              onSecondary: () {
-                _reopen = true;
-                unawaited(cb.restore());
-              },
-            );
+          final result = _resultFor(
+            s,
+            variant,
+            providerReady,
+            options.isNotEmpty,
+          );
+          if (result != null) {
+            _finish(result, t, !web);
             return PaywallFrame(
               showMark: false,
               showMascot: false,
@@ -547,62 +388,7 @@ class _PaywallViewState extends State<_PaywallView> {
               onClose: () => _close(context),
             );
           }
-          var (title, body, pose) = _copy(t, variant);
-          // Mensagens distintas por causa: recusa, erro ao contratar, erro ao restaurar.
-          if (variant == _Variant.declined && s.failure != null) {
-            if (_action == 'restore') {
-              title = t(
-                'Não foi possível restaurar',
-                'Could not restore purchases',
-                'No se pudo restaurar',
-              );
-              body = t(
-                'Não conseguimos consultar suas compras agora. Confira se está na mesma conta da loja e tente de novo. Nada foi cobrado.',
-                'We could not check your purchases right now. Make sure you are on the same store account and try again. Nothing was charged.',
-                'No pudimos consultar tus compras ahora. Comprueba que estás en la misma cuenta de la tienda e inténtalo de nuevo. No se cobró nada.',
-              );
-            } else {
-              title = t(
-                'Não foi possível concluir a contratação',
-                'Could not complete the subscription',
-                'No se pudo completar la contratación',
-              );
-              body = t(
-                'Ocorreu um erro ao contratar. Tente de novo em instantes; se o valor aparecer cobrado, use "Restaurar compras". Nenhum acesso é liberado sem a confirmação.',
-                'An error occurred while subscribing. Try again shortly; if you see a charge, use "Restore purchases". No access is released without confirmation.',
-                'Ocurrió un error al contratar. Inténtalo de nuevo en unos instantes; si ves un cobro, usa "Restaurar compras". No se libera acceso sin la confirmación.',
-              );
-            }
-          }
-          // Sem falha de carregamento: nenhuma forma de pagamento está ativa neste app (ainda não é erro de rede).
-          final notOffered =
-              variant == _Variant.unavailable && s.failure == null;
-          if (notOffered) {
-            if (providerReady && options.isEmpty) {
-              // Provedor liberado, mas a loja não devolveu os preços.
-              title = t(
-                'Não foi possível carregar os preços',
-                'Could not load the prices',
-                'No se pudieron cargar los precios',
-              );
-              body = t(
-                'A loja não retornou os planos agora. Verifique sua conexão e sua conta da loja e tente de novo. Nada foi cobrado.',
-                'The store did not return the plans right now. Check your connection and store account and try again. Nothing was charged.',
-                'La tienda no devolvió los planes ahora. Revisa tu conexión y tu cuenta de la tienda e inténtalo de nuevo. No se cobró nada.',
-              );
-            } else {
-              title = t(
-                'Assinaturas ainda não disponíveis',
-                'Subscriptions not available yet',
-                'Suscripciones aún no disponibles',
-              );
-              body = t(
-                'A assinatura Premium ainda não está aberta neste aplicativo. Nada foi cobrado e o seu acesso e o seu progresso continuam como estão.',
-                'Premium subscriptions are not open in this app yet. Nothing was charged and your access and progress stay as they are.',
-                'La suscripción Premium aún no está abierta en esta aplicación. No se cobró nada y tu acceso y tu progreso siguen como están.',
-              );
-            }
-          }
+          final (title, body, pose) = _copy(t, variant);
           final sel =
               options.where((o) => o.plan == _plan).firstOrNull ??
               options.firstOrNull;
@@ -656,29 +442,6 @@ class _PaywallViewState extends State<_PaywallView> {
             onClose: () => _close(context),
             showInfo: true,
             children: [
-              if (variant == _Variant.unavailable)
-                Padding(
-                  padding: const EdgeInsets.only(bottom: AppSpacing.lg),
-                  child: Center(
-                    child: Container(
-                      width: 72,
-                      height: 72,
-                      decoration: BoxDecoration(
-                        color: context.colors.auraViolet.withValues(
-                          alpha: 0.14,
-                        ),
-                        shape: BoxShape.circle,
-                      ),
-                      child: Icon(
-                        notOffered
-                            ? Icons.lock_clock_rounded
-                            : Icons.cloud_off_rounded,
-                        size: 34,
-                        color: context.colors.auraViolet,
-                      ),
-                    ),
-                  ),
-                ),
               PaywallHeading(title: title, body: body),
               SizedBox(
                 height: variant == _Variant.active
@@ -686,38 +449,12 @@ class _PaywallViewState extends State<_PaywallView> {
                     : AppSpacing.xl,
               ),
               ...[
-                if (s.phase == PayPhase.failed &&
-                    s.failure != null &&
-                    isConnectionFailure(s.failure!))
-                  _Notice(
-                    t(
-                      'Sem conexão. Verifique sua internet e tente de novo.',
-                      'No connection. Check your internet and try again.',
-                      'Sin conexión. Revisa tu internet e inténtalo de nuevo.',
-                    ),
-                  ),
                 if (s.phase == PayPhase.cancelled)
                   _Notice(
                     t(
                       'Compra cancelada. Nada foi cobrado.',
                       'Purchase cancelled. Nothing was charged.',
                       'Compra cancelada. No se cobró nada.',
-                    ),
-                  ),
-                if (s.phase == PayPhase.conflict)
-                  _Notice(
-                    t(
-                      'Esta assinatura já está associada a outra conta Aprovaura. Entre nessa conta ou fale com o suporte.',
-                      'This subscription is already linked to another Aprovaura account. Sign in to that account or contact support.',
-                      'Esta suscripción ya está asociada a otra cuenta de Aprovaura. Entra en esa cuenta o contacta con soporte.',
-                    ),
-                  ),
-                if (s.restoreEmpty)
-                  _Notice(
-                    t(
-                      'Nenhuma compra encontrada para restaurar nesta conta da loja.',
-                      'No purchases found to restore on this store account.',
-                      'No se encontraron compras para restaurar en esta cuenta de la tienda.',
                     ),
                   ),
               ],
@@ -813,24 +550,6 @@ class _PaywallViewState extends State<_PaywallView> {
                     cubit: cubit,
                   ),
                 ],
-                if (variant == _Variant.unavailable)
-                  Padding(
-                    padding: const EdgeInsets.only(top: AppSpacing.sm),
-                    child: AppButton(
-                      label: notOffered
-                          ? t(
-                              'Verificar de novo',
-                              'Check again',
-                              'Verificar de nuevo',
-                            )
-                          : t(
-                              'Tentar de novo',
-                              'Try again',
-                              'Intentar de nuevo',
-                            ),
-                      onPressed: () => unawaited(cubit.load()),
-                    ),
-                  ),
               ],
               if (variant != _Variant.active) ...[
                 const SizedBox(height: AppSpacing.md),
@@ -861,6 +580,37 @@ class _PaywallViewState extends State<_PaywallView> {
         },
       ),
     );
+  }
+
+  // Desfechos finais viram bottom sheet sobre a Home; "cancelada" só volta aos planos.
+  PaymentResult? _resultFor(
+    PaymentsState s,
+    _Variant v,
+    bool providerReady,
+    bool hasPlans,
+  ) {
+    if (v == _Variant.pending && s.charge == null) return PaymentResult.pending;
+    if (s.phase == PayPhase.conflict) return PaymentResult.conflict;
+    if (s.restoreEmpty) return PaymentResult.restoreEmpty;
+    if (s.phase == PayPhase.failed &&
+        s.failure != null &&
+        isConnectionFailure(s.failure!)) {
+      return PaymentResult.noConnection;
+    }
+    if (v == _Variant.declined) {
+      return s.failure == null
+          ? PaymentResult.declined
+          : _action == 'restore'
+          ? PaymentResult.restoreError
+          : PaymentResult.subscribeError;
+    }
+    if (v == _Variant.unavailable) {
+      if (s.failure != null) return PaymentResult.providerUnavailable;
+      return providerReady && !hasPlans
+          ? PaymentResult.pricesUnavailable
+          : PaymentResult.notOffered;
+    }
+    return null;
   }
 
   String _cta(PortalStrings t, bool web, _PlanOption? sel, bool retry) {
