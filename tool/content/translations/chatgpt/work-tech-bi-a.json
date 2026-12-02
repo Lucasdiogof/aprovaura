@@ -1,0 +1,422 @@
+{
+  "batch_id": "work-tech-bi-a",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "count": 10,
+  "translations_count": 20,
+  "notes": "EN/ES produzidos no Work. Campos, ordem e hashes conferidos; revisão independente pendente.",
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "08a27100-cd6d-f9d1-227a-542f9da0dbbd",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "2aab9345107489af02ab6dc842c81613",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um conjunto de pontos de localização forma regiões densas de formato irregular, com alguns pontos isolados que devem ser tratados como ruído. Entre as técnicas de agrupamento, a mais indicada é",
+        "options": [
+          "regressão logística, que estima a probabilidade de pertencer a uma classe rotulada",
+          "k-means, que assume grupos aproximadamente esféricos e atribui todo ponto a algum grupo",
+          "apriori, que identifica conjuntos de itens frequentes em transações",
+          "DBSCAN, que agrupa por densidade e marca pontos isolados como ruído"
+        ],
+        "explanation": "DBSCAN identifica regiões densas de forma arbitrária e classifica pontos em áreas esparsas como ruído, atendendo ao caso. O k-means favorece grupos compactos e força todo ponto a um grupo, inclusive os ruídos. Apriori é para regras de associação, e regressão logística é supervisionada, exigindo rótulos que o enunciado não menciona."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A set of location points forms dense, irregularly shaped regions, with a few isolated points that should be treated as noise. Which clustering technique is most suitable?",
+          "options": [
+            "logistic regression, which estimates the probability of belonging to a labeled class",
+            "k-means, which assumes roughly spherical groups and assigns every point to a group",
+            "Apriori, which identifies frequent itemsets in transactions",
+            "DBSCAN, which clusters by density and marks isolated points as noise"
+          ],
+          "explanation": "DBSCAN identifies dense regions of arbitrary shape and treats points in sparse areas as noise, matching the scenario. K-means favors compact clusters and forces every point into a cluster, including noise points. Apriori is for association rules. Logistic regression is supervised and requires labels that the question does not mention."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un conjunto de puntos de ubicación forma regiones densas de forma irregular, con algunos puntos aislados que deben tratarse como ruido. ¿Qué técnica de agrupamiento es la más adecuada?",
+          "options": [
+            "regresión logística, que estima la probabilidad de pertenecer a una clase etiquetada",
+            "k-means, que supone grupos aproximadamente esféricos y asigna cada punto a algún grupo",
+            "Apriori, que identifica conjuntos frecuentes de elementos en transacciones",
+            "DBSCAN, que agrupa por densidad y marca los puntos aislados como ruido"
+          ],
+          "explanation": "DBSCAN identifica regiones densas de forma arbitraria y clasifica como ruido los puntos de las áreas dispersas, lo que se ajusta al caso. K-means favorece los grupos compactos y asigna todos los puntos a algún grupo, incluso los puntos de ruido. Apriori sirve para reglas de asociación. La regresión logística es supervisada y exige etiquetas que el enunciado no menciona."
+        }
+      ]
+    },
+    {
+      "question_id": "0a0b3926-8145-b4d9-238b-989ab16c75d2",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "2efccaad353b97245cc7b2d05bab0368",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em um data warehouse, o endereço de um cliente muda e a empresa precisa preservar o histórico para que vendas passadas continuem associadas ao endereço antigo. A estratégia de dimensão de variação lenta adequada é aquela que",
+        "options": [
+          "insere nova linha para o cliente, com marcação de vigência, e mantém a linha antiga",
+          "exclui o cliente da dimensão e recria o registro na próxima carga completa",
+          "sobrescreve o endereço antigo pelo novo, perdendo o valor anterior do atributo na dimensão",
+          "adiciona uma coluna com o endereço anterior, guardando uma única versão passada"
+        ],
+        "explanation": "A dimensão de variação lenta do tipo 2 cria uma nova linha a cada mudança, com datas de vigência, o que preserva todo o histórico e mantém cada fato ligado à versão válida na época. Sobrescrever (tipo 1) apaga o passado. Guardar só o valor anterior em coluna extra (tipo 3) limita o histórico a uma versão. Excluir e recriar o registro quebra a ligação com os fatos já carregados."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a data warehouse, a customer's address changes and the company needs to preserve the history so that past sales stay associated with the former address. The appropriate slowly changing dimension strategy is one that",
+          "options": [
+            "inserts a new row for the customer with an effective period and keeps the old row",
+            "removes the customer from the dimension and recreates the record at the next full load",
+            "overwrites the old address with the new one, losing the previous attribute value in the dimension",
+            "adds a column for the former address, keeping only one past version"
+          ],
+          "explanation": "A type 2 slowly changing dimension creates a new row at each change, with effective dates. This preserves the full history and keeps each fact linked to the version valid at the time. Overwriting (type 1) erases the past. Keeping just the previous value in a separate column (type 3) limits the history to one version. Deleting and recreating the record breaks the link to the facts already loaded."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un almacén de datos, cambia la dirección de un cliente y la empresa necesita conservar el historial para que las ventas pasadas sigan asociadas con la dirección anterior. La estrategia adecuada de dimensión de cambio lento es la que",
+          "options": [
+            "inserta una nueva fila para el cliente con un período de vigencia y conserva la fila anterior",
+            "elimina al cliente de la dimensión y vuelve a crear el registro en la siguiente carga completa",
+            "sobrescribe la dirección anterior con la nueva y pierde el valor anterior del atributo de la dimensión",
+            "añade una columna con la dirección anterior y guarda una sola versión pasada"
+          ],
+          "explanation": "Una dimensión de cambio lento de tipo 2 crea una fila nueva con fechas de vigencia en cada cambio. Esto conserva todo el historial y mantiene cada hecho vinculado a la versión vigente en ese momento. Sobrescribir (tipo 1) borra el pasado. Guardar solo el valor anterior en una columna adicional (tipo 3) limita el historial a una versión. Eliminar y volver a crear el registro rompe el vínculo con los hechos ya cargados."
+        }
+      ]
+    },
+    {
+      "question_id": "15fbb087-8554-f739-8408-6167e335a48e",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "1152c88aebdd3b0f9708d7574d925f1c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma rede de lojas quer um repositório analítico voltado apenas ao setor comercial, com dados de vendas e clientes organizados para consultas rápidas desse setor. Esse repositório é mais bem classificado como",
+        "options": [
+          "área de staging, usada como passagem temporária na etapa de carga",
+          "sistema OLTP, otimizado para registrar cada venda no momento em que ocorre",
+          "data lake, que guarda os dados brutos da empresa sem estrutura prévia",
+          "data mart, subconjunto temático do data warehouse voltado a uma área específica"
+        ],
+        "explanation": "O data mart é um repositório analítico focado em uma área ou departamento, geralmente derivado do data warehouse corporativo. O OLTP serve a transações do dia a dia, com muitas gravações pequenas. O data lake abrange dados brutos de toda a organização, sem foco departamental. A área de staging guarda dados temporariamente durante o ETL e não é consultada para análise."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A retail chain wants an analytical repository solely for its sales department, with sales and customer data organized so the department can query it quickly. How is this repository best classified?",
+          "options": [
+            "a staging area, used for temporary storage during loading",
+            "an OLTP system, optimized to record each sale as it occurs",
+            "a data lake, which holds the company's raw data without any predefined structure",
+            "a data mart, a subject-specific subset of the data warehouse intended for one area"
+          ],
+          "explanation": "A data mart is an analytical repository focused on an area or department and is generally derived from the enterprise data warehouse. OLTP supports routine transactions with many small writes. A data lake includes raw data from across the organization, without a departmental focus. The staging area stores data temporarily during ETL and is not queried for analysis."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una cadena de tiendas quiere un repositorio analítico exclusivo para el área comercial, con datos de ventas y clientes organizados para que esta área pueda consultarlos rápidamente. ¿Cómo se clasifica mejor este repositorio?",
+          "options": [
+            "un área de staging, que se usa como paso temporal durante la carga",
+            "un sistema OLTP, optimizado para registrar cada venta en el momento en que ocurre",
+            "un lago de datos, que almacena los datos sin procesar de la empresa sin estructura previa",
+            "un data mart, un subconjunto temático del almacén de datos orientado a un área específica"
+          ],
+          "explanation": "El data mart es un repositorio analítico enfocado en un área o departamento y generalmente se deriva del almacén de datos corporativo. OLTP sirve para las transacciones diarias, con muchas escrituras pequeñas. El lago de datos reúne datos sin procesar de toda la organización, sin un enfoque departamental. El área de staging almacena datos temporalmente durante la ETL y no se consulta para análisis."
+        }
+      ]
+    },
+    {
+      "question_id": "205b67d8-0d4f-3a39-d4a7-ce670709bc9b",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "f5ab05c6796982a0bb1cad8ac878782b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma varejista quer segmentar seus clientes em perfis de compra sem possuir rótulos prévios dos perfis. Qual tarefa de mineração de dados é a mais adequada?",
+        "options": [
+          "Previsão de séries temporais, que projeta as vendas futuras ao longo do tempo.",
+          "Agrupamento (clustering), que forma grupos por similaridade sem rótulos.",
+          "Regressão linear, que prevê um valor numérico contínuo para cada cliente.",
+          "Classificação supervisionada, que exige rótulos de perfil para treinar o modelo."
+        ],
+        "explanation": "Sem rótulos, a tarefa é não supervisionada: o agrupamento (clustering) forma grupos de clientes semelhantes, por exemplo com k-means. A classificação supervisionada precisaria de perfis já rotulados. A regressão prevê um valor contínuo, não forma segmentos. A previsão de séries temporais projeta valores ao longo do tempo e não segmenta clientes em perfis."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A retailer wants to segment its customers into purchasing profiles without any preexisting profile labels. Which data mining task is most appropriate?",
+          "options": [
+            "Time-series forecasting, which projects future sales over time.",
+            "Clustering, which forms groups by similarity without labels.",
+            "Linear regression, which predicts a continuous numerical value for each customer.",
+            "Supervised classification, which requires profile labels to train the model."
+          ],
+          "explanation": "With no labels, the task is unsupervised. Clustering forms groups of similar customers, for example with k-means. Supervised classification would require labeled profiles. Regression predicts a continuous value and does not form segments. Time-series forecasting projects values over time and does not segment customers into profiles."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa minorista quiere segmentar a sus clientes en perfiles de compra sin contar con etiquetas previas para dichos perfiles. ¿Qué tarea de minería de datos es la más adecuada?",
+          "options": [
+            "Predicción de series temporales, que proyecta las ventas futuras a lo largo del tiempo.",
+            "Agrupamiento (clustering), que forma grupos por similitud sin etiquetas.",
+            "Regresión lineal, que predice un valor numérico continuo para cada cliente.",
+            "Clasificación supervisada, que exige etiquetas de perfil para entrenar el modelo."
+          ],
+          "explanation": "Sin etiquetas, la tarea es no supervisada. El agrupamiento (clustering) forma grupos de clientes similares, por ejemplo, con k-means. La clasificación supervisada requeriría perfiles ya etiquetados. La regresión predice un valor continuo y no forma segmentos. La predicción de series temporales proyecta valores a lo largo del tiempo y no segmenta a los clientes en perfiles."
+        }
+      ]
+    },
+    {
+      "question_id": "2696e49c-3bf1-37c4-b3b1-c40f99267943",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "9ec0bfc332e8b682685c377ed990553e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em uma base de notas, a média é 70 e o desvio padrão é 10. Qual é o escore z de uma observação igual a 85?",
+        "options": [
+          "1,5",
+          "0,15",
+          "15",
+          "2,5"
+        ],
+        "explanation": "Escore z = (x − média)/desvio padrão = (85 − 70)/10 = 1,5: a observação está 1,5 desvio padrão acima da média. O valor 15 é só a diferença bruta, sem dividir pelo desvio. O valor 0,15 resulta de dividir a diferença por 100, o quadrado do desvio. O valor 2,5 resulta de somar 10 a 15 e dividir por 10, tratando o desvio como acréscimo à diferença."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a dataset of grades, the mean is 70 and the standard deviation is 10. What is the z-score of an observation equal to 85?",
+          "options": [
+            "1.5",
+            "0.15",
+            "15",
+            "2.5"
+          ],
+          "explanation": "Z-score = (x − mean)/standard deviation = (85 − 70)/10 = 1.5. The observation is 1.5 standard deviations above the mean. The value 15 is only the raw difference, without dividing by the standard deviation. The value 0.15 comes from dividing the difference by 100, the square of the standard deviation. The value 2.5 comes from adding 10 to 15 and dividing by 10, treating the standard deviation as an addition to the difference."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una base de calificaciones, la media es 70 y la desviación estándar es 10. ¿Cuál es la puntuación z de una observación igual a 85?",
+          "options": [
+            "1,5",
+            "0,15",
+            "15",
+            "2,5"
+          ],
+          "explanation": "Puntuación z = (x − media)/desviación estándar = (85 − 70)/10 = 1,5. La observación está 1,5 desviaciones estándar por encima de la media. El valor 15 es solo la diferencia bruta, sin dividirla por la desviación. El valor 0,15 resulta de dividir la diferencia por 100, el cuadrado de la desviación. El valor 2,5 resulta de sumar 10 a 15 y dividir entre 10, como si la desviación fuera un valor que hay que añadir a la diferencia."
+        }
+      ]
+    },
+    {
+      "question_id": "2a6b992c-f845-de89-a050-0001a41ecd0a",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "09dc7b1304e6378a98069d773539f0c2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "No k-means, o ponto P = (3, 4) deve ser atribuído ao centroide mais próximo pela distância euclidiana. Os centroides são C1 = (1, 1), C2 = (5, 5), C3 = (3, 0) e C4 = (0, 4). A qual centroide P é atribuído?",
+        "options": [
+          "C3 = (3, 0)",
+          "C2 = (5, 5)",
+          "C4 = (0, 4)",
+          "C1 = (1, 1)"
+        ],
+        "explanation": "As distâncias são: a C2, √(4+1) ≈ 2,24; a C4, √(9+0) = 3; a C1, √(4+9) ≈ 3,61; a C3, √(0+16) = 4. A menor é a de C2, logo P pertence ao seu grupo. C4 é a segunda mais próxima, com distância 3; C1 e C3 estão mais distantes, e escolhê-los resulta de comparar apenas uma coordenada em vez da distância completa."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In k-means, point P = (3, 4) is assigned to the nearest centroid by Euclidean distance. The centroids are C1 = (1, 1), C2 = (5, 5), C3 = (3, 0), and C4 = (0, 4). Which centroid is P assigned to?",
+          "options": [
+            "C3 = (3, 0)",
+            "C2 = (5, 5)",
+            "C4 = (0, 4)",
+            "C1 = (1, 1)"
+          ],
+          "explanation": "The distances are as follows: to C2, √(4+1) ≈ 2.24; to C4, √(9+0) = 3; to C1, √(4+9) ≈ 3.61; to C3, √(0+16) = 4. C2 has the smallest distance, so P belongs to its cluster. C4 is the second closest, at a distance of 3. C1 and C3 are farther away, and choosing them results from comparing just one coordinate instead of using the full distance."
+        },
+        {
+          "locale": "es",
+          "prompt": "En k-means, el punto P = (3, 4) se debe asignar al centroide más cercano según la distancia euclidiana. Los centroides son C1 = (1, 1), C2 = (5, 5), C3 = (3, 0) y C4 = (0, 4). ¿A qué centroide se asigna P?",
+          "options": [
+            "C3 = (3, 0)",
+            "C2 = (5, 5)",
+            "C4 = (0, 4)",
+            "C1 = (1, 1)"
+          ],
+          "explanation": "Las distancias son las siguientes: a C2, √(4+1) ≈ 2,24; a C4, √(9+0) = 3; a C1, √(4+9) ≈ 3,61; a C3, √(0+16) = 4. La menor es la de C2, así que P pertenece a su grupo. C4 es el segundo más cercano, a una distancia de 3. C1 y C3 están más lejos, y elegirlos resulta de comparar una sola coordenada en lugar de usar la distancia completa."
+        }
+      ]
+    },
+    {
+      "question_id": "2abaa975-604d-5c03-0fe6-cc59e7a71689",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "b606f5bcd8fa37779c31781894f790fb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em um projeto conduzido segundo o CRISP-DM, o modelo já foi construído e testado tecnicamente. Antes da implantação, a equipe verifica se os resultados atendem aos objetivos de negócio definidos no início. Essa atividade corresponde à fase de",
+        "options": [
+          "avaliação, que confronta os resultados com os objetivos de negócio",
+          "compreensão dos dados, que explora e verifica a qualidade da base",
+          "modelagem, que seleciona técnicas e ajusta parâmetros do modelo",
+          "preparação dos dados, que constrói a base final usada na modelagem"
+        ],
+        "explanation": "No CRISP-DM, a fase de avaliação revisa o modelo e o processo à luz dos objetivos de negócio, decidindo se segue para implantação. Preparação dos dados constrói a base final para modelagem, compreensão dos dados explora e verifica sua qualidade, e modelagem seleciona técnicas e ajusta parâmetros; todas ocorrem antes da verificação descrita."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a project conducted according to CRISP-DM, the model has already been built and technically tested. Before deployment, the team checks whether the results meet the business objectives set at the start. Which phase does this activity belong to?",
+          "options": [
+            "evaluation, which compares results against business objectives",
+            "data understanding, which explores the dataset and checks its quality",
+            "modeling, which selects techniques and tunes model parameters",
+            "data preparation, which builds the final dataset used in modeling"
+          ],
+          "explanation": "In CRISP-DM, the evaluation phase reviews the model and the process against the business objectives and determines whether to proceed with deployment. Data preparation builds the final dataset for modeling. Data understanding explores the data and checks their quality. Modeling selects techniques and tunes parameters. All three take place before the check described."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un proyecto que sigue CRISP-DM, el modelo ya se construyó y se sometió a pruebas técnicas. Antes de su implementación, el equipo verifica si los resultados cumplen los objetivos de negocio definidos al principio. ¿A qué fase corresponde esta actividad?",
+          "options": [
+            "evaluación, que contrasta los resultados con los objetivos de negocio",
+            "comprensión de los datos, que explora la base y verifica su calidad",
+            "modelado, que selecciona técnicas y ajusta los parámetros del modelo",
+            "preparación de los datos, que crea la base final utilizada en el modelado"
+          ],
+          "explanation": "En CRISP-DM, la fase de evaluación revisa el modelo y el proceso en función de los objetivos de negocio y decide si se avanza a la implementación. La preparación de los datos crea la base final para el modelado. La comprensión de los datos explora la base y verifica su calidad. El modelado selecciona técnicas y ajusta parámetros. Las tres fases tienen lugar antes de la verificación descrita."
+        }
+      ]
+    },
+    {
+      "question_id": "351b1c74-cc12-7d30-a083-b23190bc2e76",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "eb903609d2d11b3111c76b0df40099b1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Na etapa ETL de um projeto de BI, o que ocorre na fase de transformação?",
+        "options": [
+          "Gravação final dos dados no data warehouse, com criação dos índices.",
+          "Apresentação dos indicadores aos usuários finais em painéis interativos.",
+          "Cópia bruta dos dados das fontes para a área de análise, sem qualquer alteração.",
+          "Limpeza, padronização e integração dos dados de várias fontes."
+        ],
+        "explanation": "ETL = extração, transformação e carga. A transformação ajusta formatos, remove duplicidades, aplica regras de negócio e integra fontes. A cópia bruta é a extração. Gravar no warehouse é a carga. Painéis são consumo posterior, já na camada de apresentação."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the ETL stage of a BI project, what happens in the transformation phase?",
+          "options": [
+            "The data are written to the data warehouse and indexes are created.",
+            "The indicators are presented to end users in interactive dashboards.",
+            "Raw data are copied from the sources to the analysis area without any changes.",
+            "Data from multiple sources are cleaned, standardized, and integrated."
+          ],
+          "explanation": "ETL stands for extraction, transformation, and loading. Transformation adjusts formats, removes duplicates, applies business rules, and integrates sources. Copying raw data is extraction. Writing to the warehouse is loading. Dashboards consume the data later, in the presentation layer."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la etapa de ETL de un proyecto de BI, ¿qué ocurre en la fase de transformación?",
+          "options": [
+            "Se guardan los datos en el almacén de datos y se crean los índices.",
+            "Se presentan los indicadores a los usuarios finales mediante paneles interactivos.",
+            "Se copian los datos de las fuentes al área de análisis sin procesarlos ni modificarlos.",
+            "Se limpian, se estandarizan y se integran datos de varias fuentes."
+          ],
+          "explanation": "ETL significa extracción, transformación y carga. La transformación ajusta formatos, elimina duplicados, aplica reglas de negocio e integra las fuentes. La copia de datos sin procesar es la extracción. Guardar en el almacén de datos es la carga. Los paneles utilizan los datos después, en la capa de presentación."
+        }
+      ]
+    },
+    {
+      "question_id": "37d5bddd-9fab-448a-99a1-c6ca0cbc6383",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "975876ae57ea4e75f2f5b3b3f863f93f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Qual operação de pré-processamento trata dados faltantes substituindo-os por valores estimados, como a média ou a mediana do atributo?",
+        "options": [
+          "Discretização de atributos contínuos.",
+          "Amostragem estratificada da base.",
+          "Imputação de valores ausentes.",
+          "Redução de dimensionalidade por componentes principais."
+        ],
+        "explanation": "A imputação preenche lacunas com estimativas (média, mediana, moda ou modelos). A discretização transforma contínuos em faixas. A amostragem estratificada seleciona subconjuntos preservando proporções das classes. A análise de componentes principais reduz dimensões criando novas variáveis, não preenche lacunas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which preprocessing operation handles missing data by replacing them with estimated values, such as the mean or median of the feature?",
+          "options": [
+            "Discretization of continuous features.",
+            "Stratified sampling of the dataset.",
+            "Imputation of missing values.",
+            "Dimensionality reduction using principal components."
+          ],
+          "explanation": "Imputation fills gaps with estimates (mean, median, mode, or models). Discretization turns continuous values into ranges. Stratified sampling selects subsets while preserving class proportions. Principal component analysis reduces dimensionality by creating new variables and does not fill gaps."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué operación de preprocesamiento trata los datos faltantes sustituyéndolos por valores estimados, como la media o la mediana del atributo?",
+          "options": [
+            "Discretización de atributos continuos.",
+            "Muestreo estratificado de la base.",
+            "Imputación de valores faltantes.",
+            "Reducción de dimensionalidad mediante componentes principales."
+          ],
+          "explanation": "La imputación rellena los vacíos con estimaciones (media, mediana, moda o modelos). La discretización convierte valores continuos en intervalos. El muestreo estratificado selecciona subconjuntos conservando las proporciones de las clases. El análisis de componentes principales reduce la dimensionalidad creando nuevas variables y no rellena valores faltantes."
+        }
+      ]
+    },
+    {
+      "question_id": "388b5523-6240-989b-314e-9561f3322584",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "eb3cda05160a08a2b0eda6d9524a779d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em modelagem dimensional para BI, o que caracteriza uma tabela fato em um esquema estrela?",
+        "options": [
+          "Armazena as consultas mais frequentes para acelerar relatórios futuros.",
+          "Armazena apenas metadados sobre as cargas de ETL realizadas.",
+          "Guarda medidas numéricas do negócio e chaves para as dimensões.",
+          "Armazena atributos descritivos como nome e categoria do produto, em tabelas desnormalizadas."
+        ],
+        "explanation": "A tabela fato guarda métricas (quantidade, valor) no nível de granularidade definido e referencia as dimensões por chaves. Os atributos descritivos pertencem às dimensões. Metadados de ETL ficam em repositório de metadados/logs. Guardar consultas frequentes lembra cache ou visões materializadas, não a tabela fato."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In dimensional modeling for BI, what characterizes a fact table in a star schema?",
+          "options": [
+            "It stores the most frequent queries to speed up future reports.",
+            "It stores only metadata about ETL loads that have been performed.",
+            "It stores numerical business measures and keys to the dimensions.",
+            "It stores descriptive attributes such as product name and category in denormalized tables."
+          ],
+          "explanation": "The fact table stores metrics (quantity, value) at the defined grain and references the dimensions with keys. Descriptive attributes belong to the dimensions. ETL metadata are kept in a metadata repository or logs. Storing frequently used queries resembles a cache or materialized views rather than a fact table."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el modelado dimensional para BI, ¿qué caracteriza a una tabla de hechos en un esquema en estrella?",
+          "options": [
+            "Almacena las consultas más frecuentes para acelerar los informes futuros.",
+            "Almacena solo metadatos sobre las cargas de ETL realizadas.",
+            "Guarda medidas numéricas del negocio y claves hacia las dimensiones.",
+            "Almacena atributos descriptivos, como el nombre y la categoría del producto, en tablas desnormalizadas."
+          ],
+          "explanation": "La tabla de hechos guarda métricas (cantidad, valor) en el nivel de granularidad definido y hace referencia a las dimensiones mediante claves. Los atributos descriptivos pertenecen a las dimensiones. Los metadatos de ETL quedan en un repositorio de metadatos o registros. Guardar consultas frecuentes se parece a una caché o a vistas materializadas, no a una tabla de hechos."
+        }
+      ]
+    }
+  ]
+}
