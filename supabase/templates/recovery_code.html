@@ -1,20 +1,20 @@
 <div style="margin:0;padding:32px 16px;background:#F8FAFE;font-family:Arial,Helvetica,sans-serif;">
   <div style="max-width:440px;margin:0 auto;">
     <div style="text-align:center;padding:0 0 18px;">
-      <img src="{{ .SiteURL }}/email/aprovaura-mark.png" width="56" alt="AprovaAura" style="display:inline-block;border:0;height:auto;font-size:20px;font-weight:700;color:#7B6CF2;">
-      <div style="margin-top:8px;font-size:20px;font-weight:700;color:#7B6CF2;letter-spacing:.3px;">AprovaAura</div>
+      <img src="{{ .SiteURL }}/email/aprovaura-mark.png" width="56" alt="AprovAura" style="display:inline-block;border:0;height:auto;font-size:20px;font-weight:700;color:#7B6CF2;">
+      <div style="margin-top:8px;font-size:20px;font-weight:700;color:#7B6CF2;letter-spacing:.3px;">AprovAura</div>
     </div>
     <div style="background:#FFFFFF;border:1px solid #E2DAF7;border-radius:20px;padding:30px 26px;">
 {{ if .Data.invite }}{{ if eq .Data.lang "en" }}<p style="margin:0 0 14px;font-size:20px;font-weight:700;color:#141A45;">Welcome to the Teacher Portal</p>
-<p style="margin:0 0 20px;font-size:15px;line-height:24px;color:#3B4163;">You have been registered as an AprovaAura partner teacher. Tap the button below to create your password: you will be signed in to the portal right after.</p>
+<p style="margin:0 0 20px;font-size:15px;line-height:24px;color:#3B4163;">You have been registered as an AprovAura partner teacher. Tap the button below to create your password: you will be signed in to the portal right after.</p>
 <p style="margin:26px 0 28px;text-align:center;"><a href="{{ .SiteURL }}/convite?th={{ .TokenHash }}" style="display:inline-block;padding:15px 34px;background:#7B6CF2;color:#FFFFFF;font-size:15px;font-weight:700;text-decoration:none;border-radius:12px;">Create my password</a></p>
 <p style="margin:0 0 12px;font-size:13px;line-height:20px;color:#6B7090;">The link is valid for 1 hour and can be used once.</p>
 <p style="margin:0;font-size:13px;line-height:19px;color:#6B7090;">If you weren't expecting this invitation, you can ignore this email. If the link expires, ask the administrator for a new invitation.</p>{{ else if eq .Data.lang "es" }}<p style="margin:0 0 14px;font-size:20px;font-weight:700;color:#141A45;">Bienvenido al Portal del Profesor</p>
-<p style="margin:0 0 20px;font-size:15px;line-height:24px;color:#3B4163;">Te registraron como profesor asociado de AprovaAura. Toca el botón de abajo para crear tu contraseña: entrarás al portal enseguida.</p>
+<p style="margin:0 0 20px;font-size:15px;line-height:24px;color:#3B4163;">Te registraron como profesor asociado de AprovAura. Toca el botón de abajo para crear tu contraseña: entrarás al portal enseguida.</p>
 <p style="margin:26px 0 28px;text-align:center;"><a href="{{ .SiteURL }}/convite?th={{ .TokenHash }}" style="display:inline-block;padding:15px 34px;background:#7B6CF2;color:#FFFFFF;font-size:15px;font-weight:700;text-decoration:none;border-radius:12px;">Crear mi contraseña</a></p>
 <p style="margin:0 0 12px;font-size:13px;line-height:20px;color:#6B7090;">El enlace es válido por 1 hora y se usa una sola vez.</p>
 <p style="margin:0;font-size:13px;line-height:19px;color:#6B7090;">Si no esperabas esta invitación, puedes ignorar este correo. Si el enlace vence, pide una nueva invitación al administrador.</p>{{ else }}<p style="margin:0 0 14px;font-size:20px;font-weight:700;color:#141A45;">Bem-vindo ao Portal do Professor</p>
-<p style="margin:0 0 20px;font-size:15px;line-height:24px;color:#3B4163;">Você foi cadastrado como professor parceiro do AprovaAura. Toque no botão abaixo para criar sua senha: você já entra no portal em seguida.</p>
+<p style="margin:0 0 20px;font-size:15px;line-height:24px;color:#3B4163;">Você foi cadastrado como professor parceiro do AprovAura. Toque no botão abaixo para criar sua senha: você já entra no portal em seguida.</p>
 <p style="margin:26px 0 28px;text-align:center;"><a href="{{ .SiteURL }}/convite?th={{ .TokenHash }}" style="display:inline-block;padding:15px 34px;background:#7B6CF2;color:#FFFFFF;font-size:15px;font-weight:700;text-decoration:none;border-radius:12px;">Criar minha senha</a></p>
 <p style="margin:0 0 12px;font-size:13px;line-height:20px;color:#6B7090;">O link vale por 1 hora e só pode ser usado uma vez.</p>
 <p style="margin:0;font-size:13px;line-height:19px;color:#6B7090;">Se você não esperava este convite, pode ignorar este e-mail. Se o link expirar, peça um novo convite ao administrador.</p>{{ end }}{{ else }}{{ if eq .Data.lang "en" }}<p style="margin:0 0 14px;font-size:20px;font-weight:700;color:#141A45;">Reset your password</p>
@@ -31,6 +31,6 @@
 <p style="margin:0 0 12px;font-size:13px;line-height:20px;color:#6B7090;">O código vale por 1 hora.</p>
 <p style="margin:0;font-size:13px;line-height:19px;color:#6B7090;">Se você não pediu a recuperação, ignore este e-mail: sua senha continua a mesma.</p>{{ end }}{{ end }}
     </div>
-    <p style="margin:18px 8px 0;text-align:center;font-size:12px;line-height:18px;color:#8A8EA8;">{{ if eq .Data.lang "en" }}AprovaAura is a Lucksrei Systems product. This is an automated email, please do not reply.{{ else if eq .Data.lang "es" }}AprovaAura es un producto de Lucksrei Systems. Este es un correo automático, no respondas.{{ else }}AprovaAura é um produto Lucksrei Systems. Este é um e-mail automático, não responda.{{ end }}</p>
+    <p style="margin:18px 8px 0;text-align:center;font-size:12px;line-height:18px;color:#8A8EA8;">{{ if eq .Data.lang "en" }}AprovAura is a Lucksrei Systems product. This is an automated email, please do not reply.{{ else if eq .Data.lang "es" }}AprovAura es un producto de Lucksrei Systems. Este es un correo automático, no respondas.{{ else }}AprovAura é um produto Lucksrei Systems. Este é um e-mail automático, não responda.{{ end }}</p>
   </div>
 </div>

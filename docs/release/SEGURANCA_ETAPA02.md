@@ -34,3 +34,10 @@ Nenhuma tem SELECT para anon/authenticated; o app (lib/) nao as acessa direto. A
 
 ## Testes (producao, JWTs reais; `tool/qa/etapa02_validate.py`, `gate_prod_validate.py`, `servable_invoker_validate.py`)
 etapa02: 61/106 antes (45 falhas = exposicao confirmada) -> 106/106 depois. gate: 58/58 (expectativa de `catalog_nodes` para conta vencida corrigida para 402, mais estrita). servable: 16/16. Usuarios de teste e linhas em partners/app_admins removidos (0 restantes).
+
+## Fechamento (02/12/2026)
+- **Marca nos e-mails de autenticacao:** `AprovaAura` -> `AprovAura` em `supabase/templates/build_templates.py` (gerador), nos 13 HTMLs PT/EN/ES e em `subjects.json`; aplicado em producao com `apply_templates.py --apply` (26 chaves; 0 ocorrencias da grafia errada, 26 corretas). Diff so de marca: layout, variaveis (`.Token`, `.ConfirmationURL`, `.Data.lang`...) e links preservados; assuntos conferidos nos 3 idiomas. Pendente fora do escopo: `smtp_sender_name` ainda e "AprovaAura" (nome do remetente) e `docs/AUTH_SOCIAL.md` cita a grafia antiga.
+- **CREATE no schema public:** confirmado que PUBLIC, anon, authenticated e service_role NAO tem CREATE em `public`, `app_private` nem `extensions`; todas as funcoes SECURITY DEFINER tem `search_path` fixo.
+- **Pendencia tecnica (proxima atualizacao do app):** `award_quiz_xp` aceita `p_correct_count` do cliente; conta autenticada pode inflar o proprio XP. Corrigir exige calcular o XP no servidor a partir do simulado/quiz, o que muda o contrato do app. Sem efeito comercial/Premium.
+- **Pendencia operacional:** validar uma importacao real de questoes (novas linhas nascem ocultas/servaveis conforme `question_provenance`) na proxima importacao normal, sem interferir nos trabalhos paralelos; service_role/postgres ja foram provados com leitura das ocultas.
+- Proxima etapa de seguranca: nenhuma aberta. Senhas vazadas (HIBP) dependem do plano Pro; nao contratado.
