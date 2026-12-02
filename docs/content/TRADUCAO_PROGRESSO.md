@@ -1,5 +1,15 @@
 # Tradução do acervo en/es: progresso e processo (01/12/2026)
 
+## Work — inventário em produção (02/12/2026)
+
+- Referência inicial: 6.799 de 10.569 questões serváveis com EN e ES completos (64,33%), 3.770 sem os dois idiomas.
+- Checagem atual: **6.863 de 10.569 (64,94%)** com enunciado, alternativas e explicações completos nos dois idiomas. Pendentes: 3.706. Zero pares duplicados, traduções parciais ou explicações ausentes em traduções existentes.
+- Catálogo: 998 títulos nos dois idiomas, com todas as descrições aplicáveis.
+- Os 38 lotes anteriores da branch contêm 2.523 IDs únicos, todos com EN e ES em produção. O hash do original coincide em 2.460; 63 originais mudaram e exigem cotejo com a tradução que está em produção para identificar atualizações necessárias.
+- L018/L019 da `main`: 64 questões reaproveitadas e 128 linhas inseridas e conferidas. Foram retidas 13 questões por problemas no original, com os motivos nos arquivos de validação. A importação usa hash da origem e insere somente quando ambos os idiomas estão ausentes.
+- Evidência por matéria, logs de validação e manifestos de importação em `tool/content/translations/audit/`. Os manifestos registam os pares efetivamente inseridos e a assinatura do conteúdo para reversão condicional.
+
+
 ## Inventário (antes)
 - 10.500 questões; 2.609 com en+es (todas completas, mesmo nº de alternativas, explicação presente); 7.891 sem tradução (~6,2M caracteres pt).
 - catalog_node_translations: 993/993 nós em en e es (item 5 já estava completo; nada a fazer).
