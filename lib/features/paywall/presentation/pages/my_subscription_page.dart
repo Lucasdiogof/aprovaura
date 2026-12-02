@@ -450,7 +450,22 @@ class _ViewState extends State<_View> {
       onPrimaryAction: () => ok = true,
       secondaryActionLabel: t('Voltar', 'Back', 'Volver'),
     );
-    if (ok) await pay.cancelCard();
+    if (!ok) return;
+    final done = await pay.cancelCard();
+    if (done || !context.mounted) return;
+    await AppInfoBottomSheet.showError(
+      context,
+      title: t(
+        'Não foi possível cancelar',
+        'Could not cancel',
+        'No se pudo cancelar',
+      ),
+      description: t(
+        'Sua assinatura continua ativa e nada mudou. Tente de novo em instantes.',
+        'Your subscription is still active and nothing changed. Please try again shortly.',
+        'Tu suscripción sigue activa y nada cambió. Inténtalo de nuevo en unos instantes.',
+      ),
+    );
   }
 }
 
@@ -523,9 +538,8 @@ class _SubscriptionCard extends StatelessWidget {
             ),
           const SizedBox(height: 6),
           Text(info.text, style: const TextStyle(fontSize: 13)),
-          if (sub.provider == PayProvider.mercadopago &&
-              here == PayProvider.mercadopago &&
-              renews)
+          // Cartão MP se cancela pelo backend em qualquer plataforma (Apple/Google, só na loja).
+          if (sub.provider == PayProvider.mercadopago && renews)
             TextButton(
               onPressed: onCancelCard,
               child: Text(

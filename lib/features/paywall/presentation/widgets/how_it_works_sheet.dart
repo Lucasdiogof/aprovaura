@@ -1,8 +1,11 @@
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:aura/core/config/app_info.dart';
 import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/features/auth/domain/repositories/auth_repository.dart';
+import 'package:aura/features/payments/domain/payments.dart';
+import 'package:aura/features/payments/presentation/cubit/payments_cubit.dart';
 import 'package:aura/features/portal/l10n/portal_strings.dart';
 import 'package:aura/shared/utils/external_link.dart';
 
@@ -25,19 +28,71 @@ class HowItWorksButton extends StatelessWidget {
   }
 }
 
-Future<void> showHowItWorksSheet(BuildContext context) =>
-    showModalBottomSheet<void>(
-      context: context,
-      useRootNavigator: true,
-      isScrollControlled: true,
-      showDragHandle: true,
-      backgroundColor: context.colors.surfaceElevated,
-      constraints: const BoxConstraints(maxWidth: 640),
-      builder: (_) => const HowItWorksSheet(),
+/// Preços por plano, do mesmo catálogo que o paywall exibe (Mercado Pago: valor
+/// do servidor; lojas: preço real da loja). Vazio enquanto o catálogo não carregou.
+Map<PayPlan, String> howItWorksPrices(
+  PaymentsState s,
+  PayProvider here,
+  PortalStrings t,
+) => here == PayProvider.mercadopago
+    ? {
+        for (final o in s.config.catalog)
+          if (o.provider == PayProvider.mercadopago && o.priceCents != null)
+            o.plan: t.money(o.priceCents!),
+      }
+    : {for (final p in s.plans) p.offer.plan: p.priceLabel};
+
+Future<void> showHowItWorksSheet(BuildContext context) {
+  var prices = const <PayPlan, String>{};
+  try {
+    final pay = context.read<PaymentsCubit>();
+    prices = howItWorksPrices(
+      pay.state,
+      pay.provider,
+      PortalStrings.read(context),
     );
+  } catch (_) {
+    // Fora de um PaymentsCubit: o texto simplesmente não cita valores.
+  }
+  return showModalBottomSheet<void>(
+    context: context,
+    useRootNavigator: true,
+    isScrollControlled: true,
+    showDragHandle: true,
+    backgroundColor: context.colors.surfaceElevated,
+    constraints: const BoxConstraints(maxWidth: 640),
+    builder: (_) => HowItWorksSheet(prices: prices),
+  );
+}
 
 class HowItWorksSheet extends StatelessWidget {
-  const HowItWorksSheet({super.key});
+  const HowItWorksSheet({super.key, this.prices = const {}});
+
+  final Map<PayPlan, String> prices;
+
+  String _plansText(PortalStrings t) {
+    final m = prices[PayPlan.monthly], a = prices[PayPlan.annual];
+    final values = m != null && a != null
+        ? t(
+            'Mensal por $m e anual por $a',
+            'Monthly for $m and annual for $a',
+            'Mensual por $m y anual por $a',
+          )
+        : m != null
+        ? t('Plano mensal por $m', 'Monthly plan for $m', 'Plan mensual por $m')
+        : a != null
+        ? t('Plano anual por $a', 'Annual plan for $a', 'Plan anual por $a')
+        : t(
+            'Há plano mensal e plano anual; os valores aparecem na tela de assinatura',
+            'There are monthly and annual plans; prices are shown on the subscription screen',
+            'Hay plan mensual y plan anual; los valores aparecen en la pantalla de suscripción',
+          );
+    return t(
+      '$values (o preço final é o exibido na compra e pode variar conforme a loja e o país). O Premium libera questões e simulados, revisão de erros e favoritos, mapas, atualidades, trilhas, estatísticas e metas, com a mesma conta no Android, iOS e Web. A correção de redações está incluída no Premium, sujeita à disponibilidade do serviço de correção.',
+      '$values (the final price is the one shown at purchase and may vary by store and country). Premium unlocks questions and mock exams, mistake review and favorites, maps, current affairs, tracks, stats and goals, with one account on Android, iOS and Web. Essay correction is included in Premium, subject to the availability of the correction service.',
+      '$values (el precio final es el mostrado al comprar y puede variar según la tienda y el país). Premium habilita preguntas y simulacros, revisión de errores y favoritos, mapas, actualidades, rutas, estadísticas y metas, con la misma cuenta en Android, iOS y Web. La corrección de redacciones está incluida en Premium, sujeta a la disponibilidad del servicio de corrección.',
+    );
+  }
 
   // Só afirma o que o app/servidor implementam hoje.
   List<(String, String)> _faq(PortalStrings t) => [
@@ -59,11 +114,7 @@ class HowItWorksSheet extends StatelessWidget {
         'What are the plans?',
         '¿Cuáles son los planes?',
       ),
-      t(
-        'Mensal por R\$ 19,90 e anual por R\$ 189,90 (valores do Mercado Pago; nas lojas, o preço exibido na compra pode variar conforme o país). O Premium libera questões e simulados, redações, revisão de erros e favoritos, mapas, atualidades, trilhas, estatísticas e metas, com a mesma conta no Android, iOS e Web.',
-        'Monthly for R\$ 19.90 and annual for R\$ 189.90 (Mercado Pago prices; in the stores the price shown at purchase may vary by country). Premium unlocks questions and mock exams, essays, mistake review and favorites, maps, current affairs, tracks, stats and goals, with one account on Android, iOS and Web.',
-        'Mensual por R\$ 19,90 y anual por R\$ 189,90 (valores de Mercado Pago; en las tiendas el precio mostrado al comprar puede variar según el país). Premium habilita preguntas y simulacros, redacciones, revisión de errores y favoritos, mapas, actualidades, rutas, estadísticas y metas, con la misma cuenta en Android, iOS y Web.',
-      ),
+      _plansText(t),
     ),
     (
       t(
@@ -80,9 +131,9 @@ class HowItWorksSheet extends StatelessWidget {
     (
       t('Como cancelo?', 'How do I cancel?', '¿Cómo cancelo?'),
       t(
-        'Loja: cancele na própria loja (App Store ou Google Play). Cartão do Mercado Pago: toque em "Cancelar renovação" em Minha assinatura, na Web. Pix: não há o que cancelar, ele não renova. Depois de cancelar, o acesso vale até o fim do período já pago.',
-        'Store: cancel in the store itself (App Store or Google Play). Mercado Pago card: tap "Cancel renewal" in My subscription, on the Web. Pix: nothing to cancel, it does not renew. After cancelling, access lasts until the end of the paid period.',
-        'Tienda: cancela en la propia tienda (App Store o Google Play). Tarjeta de Mercado Pago: toca "Cancelar renovación" en Mi suscripción, en la Web. Pix: no hay nada que cancelar, no se renueva. Tras cancelar, el acceso vale hasta el fin del período pagado.',
+        'Loja: cancele na própria loja (App Store ou Google Play). Cartão do Mercado Pago: toque em "Cancelar renovação" em Minha assinatura (no app ou na Web). Pix: não há o que cancelar, ele não renova. Depois de cancelar, o acesso vale até o fim do período já pago.',
+        'Store: cancel in the store itself (App Store or Google Play). Mercado Pago card: tap "Cancel renewal" in My subscription (in the app or on the Web). Pix: nothing to cancel, it does not renew. After cancelling, access lasts until the end of the paid period.',
+        'Tienda: cancela en la propia tienda (App Store o Google Play). Tarjeta de Mercado Pago: toca "Cancelar renovación" en Mi suscripción (en la app o en la Web). Pix: no hay nada que cancelar, no se renueva. Tras cancelar, el acceso vale hasta el fin del período pagado.',
       ),
     ),
     (

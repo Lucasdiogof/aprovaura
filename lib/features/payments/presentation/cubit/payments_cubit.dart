@@ -214,9 +214,12 @@ class PaymentsCubit extends Cubit<PaymentsState> {
     return st;
   }
 
-  Future<void> cancelCard() async {
+  /// `false` = o servidor não cancelou (a assinatura segue ativa); a UI avisa.
+  Future<bool> cancelCard() async {
     final r = await _repo.cancelCard();
-    if (r is Success<void>) await _refreshAccess();
+    if (r is! Success<void>) return false;
+    await _refreshAccess();
+    return true;
   }
 
   @override
