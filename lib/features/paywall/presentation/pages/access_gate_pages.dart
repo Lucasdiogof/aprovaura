@@ -162,9 +162,9 @@ class _UpdateRequiredPageState extends State<UpdateRequiredPage> {
           AppInfoBottomSheet.showBlocking(
             context,
             title: t(
-              'Atualize o AprovaAura',
-              'Update AprovaAura',
-              'Actualiza AprovaAura',
+              'Atualize o Aprovaura',
+              'Update Aprovaura',
+              'Actualiza Aprovaura',
             ),
             description: kIsWeb
                 ? t(

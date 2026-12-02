@@ -56,9 +56,9 @@ class _TeacherAccountSectionState extends State<TeacherAccountSection> {
         title: Text(partner.displayName),
         content: Text(
           pick(
-            'Foi este professor que indicou o AprovaAura? O vínculo é único e não pode ser trocado depois. Ele vale só daqui para frente: não gera comissão sobre pagamentos anteriores.',
-            'Did this teacher recommend AprovaAura? The link is one-time and cannot be changed later. It only applies going forward: no commission on earlier payments.',
-            '¿Este profesor te recomendó AprovaAura? El vínculo es único y no se puede cambiar después. Solo vale hacia adelante: sin comisión por pagos anteriores.',
+            'Foi este professor que indicou o Aprovaura? O vínculo é único e não pode ser trocado depois. Ele vale só daqui para frente: não gera comissão sobre pagamentos anteriores.',
+            'Did this teacher recommend Aprovaura? The link is one-time and cannot be changed later. It only applies going forward: no commission on earlier payments.',
+            '¿Este profesor te recomendó Aprovaura? El vínculo es único y no se puede cambiar después. Solo vale hacia adelante: sin comisión por pagos anteriores.',
           ),
         ),
         actions: [

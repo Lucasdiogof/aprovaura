@@ -183,9 +183,9 @@ class _ViewState extends State<_View> {
       origin(
         t('Período de transição', 'Transition period', 'Período de transición'),
         t(
-          'Acesso temporário para quem já usava o AprovaAura.',
+          'Acesso temporário para quem já usava o Aprovaura.',
           'Temporary access for existing users.',
-          'Acceso temporal para quienes ya usaban AprovaAura.',
+          'Acceso temporal para quienes ya usaban Aprovaura.',
         ),
       );
     }
@@ -368,53 +368,30 @@ class _ViewState extends State<_View> {
                           color: context.colors.textSecondary,
                         ),
                       ),
-                    const SizedBox(height: AppSpacing.xl),
-                    Text(
-                      t(
-                        'Histórico de pagamentos',
-                        'Payment history',
-                        'Historial de pagos',
-                      ),
-                      style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                        fontWeight: FontWeight.w700,
-                      ),
-                    ),
-                    const SizedBox(height: AppSpacing.sm),
+                    // Sem pagamentos (ou sem conseguir carregar), a seção inteira some.
                     FutureBuilder(
                       future: _history,
                       builder: (context, snap) {
                         final r = snap.data;
-                        if (r == null)
-                          return const Center(
-                            child: Padding(
-                              padding: EdgeInsets.all(12),
-                              child: LinearProgressIndicator(),
-                            ),
-                          );
-                        if (r is Error<List<PaymentRecord>>) {
-                          return Text(
-                            t(
-                              'Não foi possível carregar o histórico agora.',
-                              'Could not load the history right now.',
-                              'No se pudo cargar el historial ahora.',
-                            ),
-                          );
+                        if (r is! Success<List<PaymentRecord>> ||
+                            r.data.isEmpty) {
+                          return const SizedBox.shrink();
                         }
-                        final items = (r as Success<List<PaymentRecord>>).data;
-                        if (items.isEmpty) {
-                          return Text(
-                            t(
-                              'Nenhum pagamento registrado.',
-                              'No payments recorded.',
-                              'Ningún pago registrado.',
-                            ),
-                            style: TextStyle(
-                              color: context.colors.textSecondary,
-                            ),
-                          );
-                        }
+                        final items = r.data;
                         return Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
+                            const SizedBox(height: AppSpacing.xl),
+                            Text(
+                              t(
+                                'Histórico de pagamentos',
+                                'Payment history',
+                                'Historial de pagos',
+                              ),
+                              style: Theme.of(context).textTheme.titleMedium
+                                  ?.copyWith(fontWeight: FontWeight.w700),
+                            ),
+                            const SizedBox(height: AppSpacing.sm),
                             for (final p in items)
                               ListTile(
                                 contentPadding: EdgeInsets.zero,

@@ -134,9 +134,9 @@ const _evidence = <_Evidence>[
       'Implementada (mp-checkout, mp-webhook con HMAC, payments-reconcile).',
     ),
     credentials: (
-      'Produção própria do AprovaAura NÃO definida (token e segredo de webhook de produção ausentes, de propósito); não verificável pelo portal.',
-      'AprovaAura production credentials NOT set (production token and webhook secret absent on purpose); not verifiable from the portal.',
-      'Producción propia de AprovaAura NO definida (token y secreto de webhook de producción ausentes, a propósito); no verificable desde el portal.',
+      'Produção própria do Aprovaura NÃO definida (token e segredo de webhook de produção ausentes, de propósito); não verificável pelo portal.',
+      'Aprovaura production credentials NOT set (production token and webhook secret absent on purpose); not verifiable from the portal.',
+      'Producción propia de Aprovaura NO definida (token y secreto de webhook de producción ausentes, a propósito); no verificable desde el portal.',
     ),
     sandbox: (
       'Sandbox real: cartão mensal/anual, HMAC, cancelamento, recusa, idempotência e entitlement homologados; Pix e reembolso só em mocks/SQL (401 do sandbox).',

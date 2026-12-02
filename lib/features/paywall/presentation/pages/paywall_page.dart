@@ -162,22 +162,22 @@ class _PaywallViewState extends State<_PaywallView> {
     ),
     _Variant.existingUser => (
       t(
-        'Conheça o novo AprovaAura Premium',
-        'Meet the new AprovaAura Premium',
-        'Conoce el nuevo AprovaAura Premium',
+        'Conheça o Aprovaura Premium',
+        'Meet Aprovaura Premium',
+        'Conoce Aprovaura Premium',
       ),
       t(
-        'O AprovaAura agora funciona por assinatura. Seu histórico, seu progresso e suas conquistas continuam preservados e voltam assim que você assinar.',
-        'AprovaAura now works by subscription. Your history, progress and achievements are preserved and come back as soon as you subscribe.',
-        'AprovaAura ahora funciona por suscripción. Tu historial, tu progreso y tus logros siguen preservados y vuelven en cuanto te suscribas.',
+        'O Aprovaura agora funciona por assinatura. Seu histórico, seu progresso e suas conquistas continuam preservados e voltam assim que você assinar.',
+        'Aprovaura now works by subscription. Your history, progress and achievements are preserved and come back as soon as you subscribe.',
+        'Aprovaura ahora funciona por suscripción. Tu historial, tu progreso y tus logros siguen preservados y vuelven en cuanto te suscribas.',
       ),
       AurudoPose.neutral,
     ),
     _Variant.none => (
       t(
-        'Assine o AprovaAura Premium',
-        'Subscribe to AprovaAura Premium',
-        'Suscríbete a AprovaAura Premium',
+        'Assine o Aprovaura Premium',
+        'Subscribe to Aprovaura Premium',
+        'Suscríbete a Aprovaura Premium',
       ),
       t(
         'Questões, simulados, redações e revisão dos seus erros, em todos os seus aparelhos com a mesma conta.',
@@ -549,7 +549,8 @@ class _PaywallViewState extends State<_PaywallView> {
               },
             );
             return PaywallFrame(
-              pose: AurudoPose.thinking,
+              showMark: false,
+              showMascot: false,
               children: const [],
               onClose: () => _close(context),
             );
@@ -714,9 +715,9 @@ class _PaywallViewState extends State<_PaywallView> {
                 if (s.phase == PayPhase.conflict)
                   _Notice(
                     t(
-                      'Esta assinatura já está associada a outra conta AprovaAura. Entre nessa conta ou fale com o suporte.',
-                      'This subscription is already linked to another AprovaAura account. Sign in to that account or contact support.',
-                      'Esta suscripción ya está asociada a otra cuenta de AprovaAura. Entra en esa cuenta o contacta con soporte.',
+                      'Esta assinatura já está associada a outra conta Aprovaura. Entre nessa conta ou fale com o suporte.',
+                      'This subscription is already linked to another Aprovaura account. Sign in to that account or contact support.',
+                      'Esta suscripción ya está asociada a otra cuenta de Aprovaura. Entra en esa cuenta o contacta con soporte.',
                     ),
                   ),
                 if (s.restoreEmpty)
@@ -921,9 +922,9 @@ class _PaywallViewState extends State<_PaywallView> {
                 'Pix único: pagas una vez y obtienes $days días de acceso. No se renueva solo: para continuar, genera un nuevo Pix. El período se suma al que ya tienes.',
               )
             : t(
-                'Cobrança recorrente no cartão pelo Mercado Pago: renova automaticamente até você cancelar, aqui na sua conta. O pagamento acontece no checkout oficial; o AprovaAura não vê os dados do cartão.',
-                'Recurring card billing through Mercado Pago: renews automatically until you cancel, here in your account. Payment happens on the official checkout; AprovaAura never sees your card data.',
-                'Cobro recurrente con tarjeta por Mercado Pago: se renueva automáticamente hasta que canceles, aquí en tu cuenta. El pago ocurre en el checkout oficial; AprovaAura no ve los datos de tu tarjeta.',
+                'Cobrança recorrente no cartão pelo Mercado Pago: renova automaticamente até você cancelar, aqui na sua conta. O pagamento acontece no checkout oficial; o Aprovaura não vê os dados do cartão.',
+                'Recurring card billing through Mercado Pago: renews automatically until you cancel, here in your account. Payment happens on the official checkout; Aprovaura never sees your card data.',
+                'Cobro recurrente con tarjeta por Mercado Pago: se renueva automáticamente hasta que canceles, aquí en tu cuenta. El pago ocurre en el checkout oficial; Aprovaura no ve los datos de tu tarjeta.',
               );
     }
   }

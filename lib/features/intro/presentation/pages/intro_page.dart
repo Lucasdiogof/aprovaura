@@ -196,7 +196,7 @@ class _IntroPageState extends State<IntroPage> {
     if (i == 3) return t.t4Note;
     if (i == 4) {
       final c = _config;
-      return c != null && c.enforced ? t.trialLine(c.trialDays) : t.t5Cta;
+      return c != null && c.enforced ? t.trialLine(c.trialHours) : t.t5Cta;
     }
     return null;
   }

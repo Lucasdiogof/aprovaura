@@ -31,9 +31,9 @@ class IntroStrings {
 
   // --- 1 ---
   String get t1Title => _t(
-    'Bem-vindo ao AprovaAura',
-    'Welcome to AprovaAura',
-    'Bienvenido a AprovaAura',
+    'Bem-vindo ao Aprovaura',
+    'Welcome to Aprovaura',
+    'Bienvenido a Aprovaura',
   );
   String get t1Body => _t(
     'Estude, pratique e evolua na sua preparação para provas, com o Aurudo ao seu lado.',
@@ -121,9 +121,9 @@ class IntroStrings {
 
   /// Only shown when the commercial model is active on the server; never
   /// claims the trial already started.
-  String trialLine(int days) => _t(
-    'Novas contas ganham $days dias de acesso grátis, a partir da confirmação do e-mail.',
-    'New accounts get $days free days, starting once the email is confirmed.',
-    'Las cuentas nuevas tienen $days días gratis, desde la confirmación del correo.',
+  String trialLine(int hours) => _t(
+    'Novas contas ganham $hours horas de acesso grátis, a partir da confirmação do e-mail.',
+    'New accounts get $hours free hours, starting once the email is confirmed.',
+    'Las cuentas nuevas tienen $hours horas gratis, desde la confirmación del correo.',
   );
 }
