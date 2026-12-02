@@ -9,7 +9,7 @@ Estado: **correção por IA continua DESATIVADA** (`ESSAY_AI_PROVIDER=disabled`;
 ## Decisão do dono (premissas)
 
 - A correção automática é importante: **não** remover de menores de forma indiscriminada.
-- Limite de **3 correções por dia** mantido (`essay_daily_evaluation_limit()`, `commercial_config.essay_daily_limit`, padrão 3).
+- Sem limite diário (migration 20270104000100): uma correção em voo por usuário + `commercial_config.essay_min_interval_seconds` (padrão 20 s). `essay_daily_limit` ficou só como coluna legada.
 - Desativada por flag até os requisitos abaixo estarem cumpridos.
 - Minimizar dados enviados; sem identificadores junto da redação.
 - Denúncia de correção inadequada dentro do app, simples, sem serviço pago.

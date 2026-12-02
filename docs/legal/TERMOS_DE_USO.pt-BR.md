@@ -81,7 +81,7 @@ Podemos conceder períodos de acesso de cortesia (por exemplo, por indicação o
 
 ## 12. Inteligência artificial e correção de redação
 
-- A correção de redação usa **inteligência artificial** (provedores externos, escolhidos automaticamente: hoje Groq e Cloudflare Workers AI), está disponível para quem tem acesso Premium ou teste ativo e serve **somente** para corrigir redações (não há chatbot), com limite de **3 correções por dia**.
+- A correção de redação usa **inteligência artificial** (provedores externos, escolhidos automaticamente: hoje Groq e Cloudflare Workers AI), está disponível para quem tem acesso Premium ou teste ativo e serve **somente** para corrigir redações (não há chatbot), sem limite diário (uma correção por vez, com intervalo mínimo entre envios, para evitar abuso).
 - Para **menores de 18 anos**, a correção por IA só é liberada com autorização do responsável (item 3.1). Sem ela, a redação fica salva e nada é enviado ao provedor.
 - A nota e os comentários são **apoio ao estudo e uma estimativa de treino, não uma nota oficial** nem um parecer de banca ou de professor, e podem conter erros ou imprecisões.
 - Para a correção, enviamos ao provedor apenas o tema, os textos de apoio, o texto da redação e os critérios, **sem seus identificadores** (nome, e-mail, ID de conta, data de nascimento). Detalhes e condições de uso de dados estão na Política de Privacidade.

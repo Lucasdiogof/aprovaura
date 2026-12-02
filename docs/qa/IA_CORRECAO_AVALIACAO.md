@@ -7,7 +7,7 @@ Data: 2026-11-24. Redações **sintéticas** apenas; nenhum dado de aluno. Scrip
 - Não contratar OpenAI nem qualquer serviço de IA pago; não procurar novos provedores pagos.
 - **Gemini mantido como integração existente**, com a chave compartilhada com o ia-audio; **envio de redações SUSPENSO** (`ESSAY_AI_PROVIDER=disabled`) até existir solução compatível com os termos do provedor e com o público adolescente.
 - O AprovaAura **não** vira app exclusivo para 18+: preserva estudantes do ENEM e vestibulandos.
-- IA **somente** para correção de redações; limite configurável de **3 correções/dia** preservado; **sem chatbot ou conversa livre**.
+- IA **somente** para correção de redações; **sem limite diário** (uma correção por vez + intervalo mínimo configurável); **sem chatbot ou conversa livre**.
 - Monetização e AUTO_DEPLOY seguem desativados; nenhum custo gerado.
 
 ## 1. Estado atual: correção externa SUSPENSA
@@ -50,7 +50,7 @@ Redações reais maiores (900+ palavras) aumentam a entrada; esperar ~2.500–3.
 
 ## 5. Cota, concorrência e abuso (produção, usuário temporário; 9/9 OK)
 
-- Teto: `essay_daily_evaluation_limit() = 3` por usuário/dia. A 4ª correção falha com `P0006`.
+- Sem teto diário (`essay_daily_evaluation_limit()` é NULL). Anti-abuso: uma em voo por usuário e `commercial_config.essay_min_interval_seconds` (padrão 20 s); recusa com `P0009` / HTTP 429 `too_frequent`.
 - Retentativa da mesma redação que falhou **não** debita de novo.
 - Uma correção em voo por usuário: índice único parcial `essay_submissions_one_in_flight_per_user`; sob duas
   chamadas simultâneas, uma passa e a outra recebe `23505` (a função traduz para `already_evaluating`).

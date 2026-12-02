@@ -83,7 +83,7 @@ We may grant courtesy access periods (for example through referrals or promotion
 
 ## 12. Artificial intelligence and essay feedback
 
-- Essay feedback uses **artificial intelligence** (external providers, chosen automatically: currently Groq and Cloudflare Workers AI), is available to people with Premium access or an active trial and is used **only** to correct essays (there is no chatbot), with a limit of **3 corrections per day**.
+- Essay feedback uses **artificial intelligence** (external providers, chosen automatically: currently Groq and Cloudflare Workers AI), is available to people with Premium access or an active trial and is used **only** to correct essays (there is no chatbot), with no daily limit (one correction at a time and a minimum interval between submissions, to prevent abuse).
 - For **people under 18**, AI feedback is only available with the guardian's authorization (item 3.1). Without it, the essay stays saved and nothing is sent to the provider.
 - The score and comments are **study support and a practice estimate, not an official score** or an exam-board or teacher opinion, and may contain errors or inaccuracies.
 - For the correction we send the provider only the topic, supporting texts, the essay text and the criteria, **without your identifiers** (name, e-mail, account ID, date of birth). Details and data-use conditions are in the Privacy Policy.

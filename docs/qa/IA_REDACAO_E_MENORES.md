@@ -6,11 +6,11 @@
 - Não contratar OpenAI nem qualquer serviço de IA pago; não procurar novos provedores pagos.
 - **Gemini mantido como integração existente**, com a chave compartilhada com o ia-audio; **envio de redações SUSPENSO** (`ESSAY_AI_PROVIDER=disabled`) até existir solução compatível com os termos do provedor e com o público adolescente.
 - O AprovaAura **não** vira app exclusivo para 18+: preserva estudantes do ENEM e vestibulandos.
-- IA **somente** para correção de redações; limite configurável de **3 correções/dia** preservado; **sem chatbot ou conversa livre**.
+- IA **somente** para correção de redações; **sem limite diário** (anti-abuso: uma por vez + intervalo mínimo); **sem chatbot ou conversa livre**.
 - Monetização e AUTO_DEPLOY seguem desativados; nenhum custo gerado.
 
 ## Estado atual
-`evaluate-essay` usa Gemini (`GEMINI_MODEL`, camada gratuita). No prompt vão só proposta, textos motivadores e redação (sem identificadores). O limite de 3 correções/dia continua configurável no admin. Documentação do Google (registrada em `docs/release/FATOS_ETAPA09.md`): na camada gratuita o conteúdo pode ser usado para melhorar produtos e revisado por humanos, e o serviço é para 18+.
+`evaluate-essay` usa Gemini (`GEMINI_MODEL`, camada gratuita). No prompt vão só proposta, textos motivadores e redação (sem identificadores). O intervalo mínimo entre correções é configurável no admin (sem limite diário). Documentação do Google (registrada em `docs/release/FATOS_ETAPA09.md`): na camada gratuita o conteúdo pode ser usado para melhorar produtos e revisado por humanos, e o serviço é para 18+.
 
 ## Preparado nesta etapa
 - **Interruptor:** `ESSAY_AI_PROVIDER=disabled` (Supabase Secret) faz a função responder `not_configured` (o app já trata) **antes** de debitar cota ou enviar texto. Valor desconhecido também suspende (falha fechada). Para voltar: `google`. Código em `supabase/functions/_shared/essay_provider.ts` (testado). **Pendente:** publicar a função (precisa de PAT).
