@@ -38,6 +38,10 @@ void main() {
 
   group(AppAuraLoader, () {
     testWidgets('renders at its named sizes, in both themes', (tester) async {
+      // Em celular o grande mede o nome; em tela grande ele cresce (outro teste).
+      tester.view.physicalSize = const Size(390, 844);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
       for (final theme in [AppTheme.light, AppTheme.dark]) {
         for (final (loader, size) in [
           (const AppAuraLoader.small(), AppAuraLoader.smallSize),

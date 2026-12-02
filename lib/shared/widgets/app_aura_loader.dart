@@ -130,11 +130,16 @@ class _AppAuraLoaderState extends State<AppAuraLoader>
                 single.withValues(alpha: 0.75),
                 single.withValues(alpha: 0.6),
               ]);
+    // O loader grande (tela inteira) cresce com a tela, sem passar de 1,8x.
+    final dimension = widget.size == AppAuraLoader.largeSize
+        ? widget.size *
+              (MediaQuery.sizeOf(context).shortestSide / 400).clamp(1.0, 1.8)
+        : widget.size;
     return Semantics(
       label: widget.semanticsLabel ?? _defaultLabel(),
       child: RepaintBoundary(
         child: SizedBox.square(
-          dimension: widget.size,
+          dimension: dimension,
           child: CustomPaint(
             painter: _SparklesPainter(
               progress:

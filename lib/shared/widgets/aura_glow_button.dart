@@ -15,8 +15,11 @@ class AuraGlowButton extends StatelessWidget {
     required this.label,
     required this.onPressed,
     this.isLoading = false,
+    this.loadingLabel,
     super.key,
   });
+
+  final String? loadingLabel;
 
   final String label;
   final VoidCallback? onPressed;
@@ -50,6 +53,7 @@ class AuraGlowButton extends StatelessWidget {
           label: label,
           onPressed: onPressed,
           isLoading: isLoading,
+          loadingLabel: loadingLabel,
         ),
       ),
     );

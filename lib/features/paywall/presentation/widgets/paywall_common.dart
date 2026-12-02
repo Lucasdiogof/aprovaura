@@ -36,8 +36,12 @@ class PaywallFrame extends StatelessWidget {
     this.bottom,
     this.onClose,
     this.showInfo = false,
+    this.alignTop = false,
     super.key,
   });
+
+  /// Conteúdo colado ao topo (telas altas), em vez de centralizado na vertical.
+  final bool alignTop;
 
   /// Botão "i" (Como funciona) ao lado do X.
   final bool showInfo;
@@ -88,11 +92,19 @@ class PaywallFrame extends StatelessWidget {
               child: Column(
                 children: [
                   Expanded(
-                    child: Center(
+                    child: Align(
+                      alignment: alignTop
+                          ? Alignment.topCenter
+                          : Alignment.center,
                       child: SingleChildScrollView(
-                        padding: const EdgeInsets.symmetric(
-                          horizontal: AppSpacing.pageHorizontal,
-                          vertical: AppSpacing.xxl,
+                        // Com botão fixo, folga extra no fim: o último card nunca fica colado nele.
+                        padding: EdgeInsets.fromLTRB(
+                          AppSpacing.pageHorizontal,
+                          alignTop ? AppSpacing.lg : AppSpacing.xxl,
+                          AppSpacing.pageHorizontal,
+                          bottom != null
+                              ? AppSpacing.xxl + AppSpacing.xl
+                              : AppSpacing.xxl,
                         ),
                         child: ConstrainedBox(
                           constraints: const BoxConstraints(maxWidth: 600),
@@ -489,7 +501,7 @@ class PaywallLoading extends StatelessWidget {
         backgroundColor: context.colors.background,
         body: Stack(
           children: [
-            const Center(child: AppAuraLoader.medium()),
+            const Center(child: AppAuraLoader.large()),
             if (onClose != null)
               Positioned(
                 top: 0,

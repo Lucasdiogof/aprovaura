@@ -11,8 +11,11 @@ class AppButton extends StatelessWidget {
     required this.onPressed,
     super.key,
     this.isLoading = false,
+    this.loadingLabel,
   });
 
+  /// Texto curto ao lado dos brilhos enquanto carrega ("Processando…").
+  final String? loadingLabel;
   final String label;
   final VoidCallback? onPressed;
   final bool isLoading;
@@ -46,7 +49,8 @@ class AppButton extends StatelessWidget {
         // Same height either way: the loader is smaller than the text line,
         // so the button never jumps.
         child: isLoading
-            ? AppAuraLoader.small(
+            ? LoadingLabel(
+                loadingLabel,
                 palette: [
                   colors.onPrimary,
                   colors.onPrimary.withValues(alpha: 0.8),
@@ -55,6 +59,29 @@ class AppButton extends StatelessWidget {
               )
             : Text(label),
       ),
+    );
+  }
+}
+
+/// Brilhos pequenos + texto curto (quando há) para botões em andamento.
+class LoadingLabel extends StatelessWidget {
+  const LoadingLabel(this.text, {this.palette, super.key});
+
+  final String? text;
+  final List<Color>? palette;
+
+  @override
+  Widget build(BuildContext context) {
+    final loader = AppAuraLoader.small(palette: palette);
+    final text = this.text;
+    if (text == null) return loader;
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        loader,
+        const SizedBox(width: 10),
+        Flexible(child: Text(text, overflow: TextOverflow.ellipsis)),
+      ],
     );
   }
 }

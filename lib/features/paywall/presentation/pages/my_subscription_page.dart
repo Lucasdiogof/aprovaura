@@ -41,6 +41,9 @@ class _View extends StatefulWidget {
 }
 
 class _ViewState extends State<_View> {
+  /// 'restore' | 'cancel' enquanto a operação roda: botão com brilhos + texto.
+  String? _busy;
+
   Future<Result<List<PaymentRecord>>> _history = sl<PaymentsRepository>()
       .history();
 
@@ -51,11 +54,8 @@ class _ViewState extends State<_View> {
       'In grace period (payment to fix)',
       'En gracia (pago por regularizar)',
     ),
-    'canceled' => t(
-      'Cancelada — vale até o fim do período',
-      'Cancelled — valid until the period ends',
-      'Cancelada — vale hasta el fin del período',
-    ),
+    // O "vale até..." já está na linha "Acesso até" e no texto do cartão.
+    'canceled' => t('Cancelada', 'Cancelled', 'Cancelada'),
     'pending' => t(
       'Aguardando confirmação',
       'Awaiting confirmation',
@@ -322,8 +322,10 @@ class _ViewState extends State<_View> {
                         stateLabel: _stateLabel(t, sub.state),
                         plan: _plan(t, sub.plan),
                         row: _row,
-                        onCancelCard: () =>
-                            unawaited(_confirmCancel(context, pay, t)),
+                        cancelling: _busy == 'cancel',
+                        onCancelCard: _busy != null
+                            ? null
+                            : () => unawaited(_confirmCancel(context, pay, t)),
                       ),
                     ],
                     if (live.length > 1)
@@ -350,14 +352,24 @@ class _ViewState extends State<_View> {
                     ],
                     if (here != PayProvider.mercadopago)
                       TextButton(
-                        onPressed: () => unawaited(_restore(context, pay, t)),
-                        child: Text(
-                          t(
-                            'Restaurar compras',
-                            'Restore purchases',
-                            'Restaurar compras',
-                          ),
+                        onPressed: _busy != null
+                            ? null
+                            : () => unawaited(_restore(context, pay, t)),
+                        style: TextButton.styleFrom(
+                          disabledForegroundColor:
+                              context.colors.textSecondary,
                         ),
+                        child: _busy == 'restore'
+                            ? LoadingLabel(
+                                t('Restaurando…', 'Restoring…', 'Restaurando…'),
+                              )
+                            : Text(
+                                t(
+                                  'Restaurar compras',
+                                  'Restore purchases',
+                                  'Restaurar compras',
+                                ),
+                              ),
                       ),
                     if (s.restoreEmpty)
                       Text(
@@ -471,7 +483,9 @@ class _ViewState extends State<_View> {
     PaymentsCubit pay,
     PortalStrings t,
   ) async {
+    setState(() => _busy = 'restore');
     await pay.restore();
+    if (mounted) setState(() => _busy = null);
     if (!context.mounted || pay.state.phase != PayPhase.failed) return;
     await AppInfoBottomSheet.showError(
       context,
@@ -515,7 +529,9 @@ class _ViewState extends State<_View> {
       secondaryActionLabel: t('Voltar', 'Back', 'Volver'),
     );
     if (!ok) return;
+    setState(() => _busy = 'cancel');
     final done = await pay.cancelCard();
+    if (mounted) setState(() => _busy = null);
     if (done || !context.mounted) return;
     await AppInfoBottomSheet.showError(
       context,
@@ -542,6 +558,7 @@ class _SubscriptionCard extends StatelessWidget {
     required this.plan,
     required this.row,
     required this.onCancelCard,
+    required this.cancelling,
   });
   final PortalStrings t;
   final SubscriptionInfo sub;
@@ -549,7 +566,8 @@ class _SubscriptionCard extends StatelessWidget {
   final String stateLabel;
   final String plan;
   final Widget Function(BuildContext, String, String) row;
-  final VoidCallback onCancelCard;
+  final VoidCallback? onCancelCard;
+  final bool cancelling;
 
   @override
   Widget build(BuildContext context) {
@@ -606,13 +624,20 @@ class _SubscriptionCard extends StatelessWidget {
           if (sub.provider == PayProvider.mercadopago && renews)
             TextButton(
               onPressed: onCancelCard,
-              child: Text(
-                t(
-                  'Cancelar renovação',
-                  'Cancel renewal',
-                  'Cancelar renovación',
-                ),
+              style: TextButton.styleFrom(
+                disabledForegroundColor: context.colors.textSecondary,
               ),
+              child: cancelling
+                  ? LoadingLabel(
+                      t('Cancelando…', 'Cancelling…', 'Cancelando…'),
+                    )
+                  : Text(
+                      t(
+                        'Cancelar renovação',
+                        'Cancel renewal',
+                        'Cancelar renovación',
+                      ),
+                    ),
             ),
         ],
       ),

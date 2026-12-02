@@ -17,6 +17,7 @@ import 'package:aura/features/paywall/presentation/widgets/paywall_common.dart';
 import 'package:aura/features/portal/l10n/portal_strings.dart';
 import 'package:aura/shared/utils/external_link.dart';
 import 'package:aura/features/aurudo_reaction/presentation/aura_particles.dart';
+import 'package:aura/shared/widgets/app_button.dart' show LoadingLabel;
 import 'package:aura/shared/widgets/aura_glow_button.dart';
 import 'package:aura/shared/widgets/modern_app_bar.dart';
 import 'package:aura/shared/widgets/aura/aurudo_illustration.dart';
@@ -493,6 +494,7 @@ class _PaywallViewState extends State<_PaywallView> {
               ? AuraGlowButton(
                   label: _cta(t, web, sel, variant == _Variant.declined),
                   isLoading: busy,
+                  loadingLabel: t('Processando…', 'Processing…', 'Procesando…'),
                   onPressed: canBuy
                       ? () => unawaited(_buy(cubit, sel, web))
                       : null,
@@ -504,6 +506,7 @@ class _PaywallViewState extends State<_PaywallView> {
             showMark: false,
             showMascot: false,
             bottom: pinnedCta,
+            alignTop: true,
             aurudoSize: variant == _Variant.active ? 200 : 168,
             onClose: () => _close(context),
             showInfo: true,
@@ -636,13 +639,21 @@ class _PaywallViewState extends State<_PaywallView> {
                                 _action = 'restore';
                                 unawaited(cubit.restore());
                               },
-                        child: Text(
-                          t(
-                            'Restaurar compras',
-                            'Restore purchases',
-                            'Restaurar compras',
-                          ),
+                        style: TextButton.styleFrom(
+                          disabledForegroundColor:
+                              context.colors.textSecondary,
                         ),
+                        child: busy && _action == 'restore'
+                            ? LoadingLabel(
+                                t('Restaurando…', 'Restoring…', 'Restaurando…'),
+                              )
+                            : Text(
+                                t(
+                                  'Restaurar compras',
+                                  'Restore purchases',
+                                  'Restaurar compras',
+                                ),
+                              ),
                       ),
                   ],
                 ),
