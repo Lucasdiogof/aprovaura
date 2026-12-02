@@ -33,4 +33,4 @@ Executado na Etapa 10B com **sessões reais simultâneas** em Postgres descartá
 - eventos fora de ordem (reembolso/conciliação/ajuste antes do pagamento, reembolso repetido, conciliação tardia): sem saldo indevido.
 
 ## Provedores
-Apple, Google Play e Mercado Pago: **NÃO HOMOLOGADOS** (sem credenciais/consoles do AprovaAura; as de Mercado Pago `unassigned` não foram usadas). Conta única entre plataformas: regra no banco (entitlement por conta) coberta pelas migrações; compra cruzada real depende da homologação.
+Apple, Google Play e Mercado Pago: **NÃO HOMOLOGADOS** (sem credenciais/consoles do AprovAura; as de Mercado Pago `unassigned` não foram usadas). Conta única entre plataformas: regra no banco (entitlement por conta) coberta pelas migrações; compra cruzada real depende da homologação.

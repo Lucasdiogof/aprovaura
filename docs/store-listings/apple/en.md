@@ -6,9 +6,9 @@
 
 ## Informações do app
 
-### Nome (10/30 chars)
+### Nome (9/30 chars)
 ```text
-AprovaAura
+AprovAura
 ```
 
 ### Subtítulo (24/30 chars)
@@ -16,7 +16,7 @@ AprovaAura
 ENEM mock exams & essays
 ```
 
-### Texto promocional (146/170 chars)
+### Texto promocional (155/170 chars)
 ```text
 Questions, mock exams, mistake review and essay practice for Brazil's ENEM. Start with a 3-day trial with no automatic charge. Optional subscription after.
 ```
@@ -26,9 +26,9 @@ Questions, mock exams, mistake review and essay practice for Brazil's ENEM. Star
 enem,vestibular,mock exam,essay,questions,study,exam prep,review,mistakes,brazil,practice
 ```
 
-### Descrição (1358/4000 chars)
+### Descrição (1369/4000 chars)
 ```text
-AprovaAura is a study app for Brazil's ENEM, university entrance exams and other tests. Questions, mock exams, mistake review and essay writing in a single study flow.
+AprovAura is a study app for Brazil's ENEM, university entrance exams and other tests. Questions, mock exams, mistake review and essay writing in a single study flow.
 
 WHAT YOU CAN DO
 • Questions by subject and topic, with subject paths and a difficulty filter
@@ -69,14 +69,14 @@ General performance and stability improvements. Quick practice with new question
 
 ## Assinaturas (grupo e produtos)
 
-- Grupo de assinatura (nome de referência): AprovaAura Premium
+- Grupo de assinatura (nome de referência): AprovAura Premium
 - Product IDs (catálogo semeado em `supabase/migrations/20261129000100_payment_integrations.sql`; confirmar que o ID criado no App Store Connect é idêntico): `aprovaura_premium_monthly`, `aprovaura_premium_annual`.
 - Sem oferta introdutória Apple: o teste de 72h é do próprio app (sem cobrança automática) e não é cadastrado na Apple.
 
 #### `aprovaura_premium_monthly` — duração 1 mês, preço-base BRL R$ 19,90
-### Nome de exibição (26/30 chars)
+### Nome de exibição (25/30 chars)
 ```text
-AprovaAura Premium Monthly
+AprovAura Premium Monthly
 ```
 
 ### Descrição (27/45 chars)
@@ -85,9 +85,9 @@ Full access, renews monthly
 ```
 
 #### `aprovaura_premium_annual` — duração 1 ano, preço-base BRL R$ 189,90
-### Nome de exibição (25/30 chars)
+### Nome de exibição (24/30 chars)
 ```text
-AprovaAura Premium Yearly
+AprovAura Premium Yearly
 ```
 
 ### Descrição (26/45 chars)

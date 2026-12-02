@@ -1,4 +1,4 @@
-# Informações de privacidade — AprovaAura 1.3.0+12 (mapa de dados para as lojas)
+# Informações de privacidade — AprovAura 1.3.0+12 (mapa de dados para as lojas)
 
 > **Atualização 1.3.1 (01/12/2026), prevalece sobre o texto abaixo onde divergir:**
 > - **Dados novos**: data de nascimento (dia/mês/ano, autodeclarada); e-mail do responsável (informado pelo menor; apagado ao vencer em 7 dias, cancelar ou substituir, e com a conta); registro da autorização (escopos "uso" e "compartilhamento", data/hora, versão do texto `g1`, método, hash de IP, hash do token e do e-mail); denúncias de correção de IA e de questão.
@@ -8,7 +8,7 @@
 > - **Professor**: compartilhamento pelo cartão "Acompanhamento pelo professor" no app, com autorização separada do responsável para menores de 18 (não é mais só pelo suporte).
 > - **Lojas**: Apple App Privacy: acrescentar Other Data Types (data de nascimento) e conferir `PrivacyInfo.xcprivacy` (tarefa da frente iOS); Play Data Safety: ver `GOOGLE_PLAY_DECLARACOES.md` §4. Textos legais: `docs/legal/` (minuta 2027-01-15, não publicada).
 
-> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA 3/dia, parceiros, login social, e-mail confirmado), para TODAS as idades (decisão definitiva do dono, 01/12: sem restrição 18+, sem CAPTCHA; classificação etária indicativa não é exigência de maioridade) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado" e "IA desligada" estão **abandonadas**, assim como qualquer menção a público exclusivamente adulto/18+ ou a "13+" como piso; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
+> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA sem limite diário, parceiros, login social, e-mail confirmado), para TODAS as idades (decisão definitiva do dono, 01/12: sem restrição 18+, sem CAPTCHA; classificação etária indicativa não é exigência de maioridade) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado" e "IA desligada" estão **abandonadas**, assim como qualquer menção a público exclusivamente adulto/18+ ou a "13+" como piso; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
 
 > Data-base: 30/11/2026 (revisado na consolidação de publicação: grep em `lib/` por analytics, crash, login social, e-mail, redação e compartilhamento). Base: `lib/`, `pubspec.yaml`, `AndroidManifest.xml`, `Info.plist`, `PrivacyInfo.xcprivacy`, `supabase/functions/`, `docs/legal/POLITICA_DE_PRIVACIDADE.pt-BR.md` (minuta 2026-12-01, NÃO publicada), `docs/release/MATRIZ_DADOS_PRIVACIDADE.md`, `docs/PRIVACIDADE_COMPARTILHAMENTO_PROFESSOR.md`.
 > Legenda: **V** verificado no código/doc lido; **[VERIFICAR]** não confirmado; Rua CB-5, nº 77, Residencial Cléa Borges, CEP 74884-702, Goiânia/GO, Brasil. Isto NÃO é parecer jurídico. Em conflito entre este mapa e a Política publicada, vale a Política; corrigir o que divergir (ver §9).
@@ -29,7 +29,7 @@ Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, Rua CB-5, nº 77, 
 | Armazenamento local | `shared_preferences` (tema, idioma, `intro_seen`, confirmação pendente, código de professor pendente, instante visto, autorização offline assinada pelo servidor); `flutter_secure_storage` (sessão) |
 | Upload de arquivos/fotos | Nenhum. A 1.3.0 não tem campo de foto na interface (`avatar_url` só é lido do banco). O Google informa a URL da foto do perfil, que o serviço de autenticação grava nos metadados da conta; o app não usa nem exibe |
 | Compra | Apple StoreKit / Google Play Billing; o app não vê cartão. Web (fora das lojas): Mercado Pago |
-| IA de redação | **Ativa na 1.3.0 (3 correções/dia; Groq e Cloudflare Workers AI, Gemini desligado; ver docs/release/v1.3.0/google-play/)**. [Texto de 30/11 abaixo sobre "desligada" está superado]: nenhum texto de redação sai do Supabase. O app trata a resposta `not_configured` como "correção não habilitada no momento" |
+| IA de redação | **Ativa na 1.3.0 (sem limite diário por usuário; Groq e Cloudflare Workers AI, Gemini não usado; ver docs/release/v1.3.0/google-play/)**. [Texto de 30/11 abaixo sobre "desligada" está superado]: nenhum texto de redação sai do Supabase. O app trata a resposta `not_configured` como "correção não habilitada no momento" |
 | Compartilhamento pelo app | Só o portal do professor usa `share_plus` (compartilhar o próprio link de indicação). Nada de dados de aluno é compartilhado pelo app |
 
 ## 3. Mapa de dados
@@ -67,7 +67,7 @@ Coluna "Opcional?": se o usuário pode usar o app sem fornecer o dado.
 | Google, Apple | Login social; Apple também recebe revogação de token | Pedido de login → nome, e-mail, id | — |
 | Apple App Store, Google Play | Cobrança in-app | Dados da compra na loja | — |
 | Mercado Pago | Cobrança web (cartão/Pix) | Dados de pagamento na web (fora do app das lojas) | — |
-| Groq, Cloudflare Workers AI (Gemini desligado) | **Somente quando a IA de redação for ativada** (hoje não recebem nada) | Texto da redação sem identificadores | Possível fora do Brasil |
+| Groq, Cloudflare Workers AI (Gemini não usado) | **Ao usar a correção de redação por IA (ativa; o AprovAura já opera comercialmente)** | Texto da redação sem identificadores | Possível fora do Brasil |
 | Professor parceiro | Só com consentimento + elegibilidade verificada (hoje bloqueado) | Nome, usuário, estatísticas | — |
 
 ## 5. Menores

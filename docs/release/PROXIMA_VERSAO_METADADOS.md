@@ -3,7 +3,7 @@
 Leitura no App Store Connect (app 6817047910; iOS 1.3.0 "Pronto para distribuição"). Nada foi alterado: todos os campos da versão 1.3.0 estão bloqueados (somente leitura; "Salvar" desabilitado) e não foi criada nova versão.
 
 ## Conferido (OK)
-- Assinaturas (grupo AprovaAura Premium, ambas Aprovadas): mensal `aprovaura_premium_monthly` R$ 19,90; anual R$ 189,90 (Brasil). Nome/descrição pt-BR, en-US, es-ES corretos, sem "free trial".
+- Assinaturas (grupo AprovAura Premium, ambas Aprovadas): mensal `aprovaura_premium_monthly` R$ 19,90; anual R$ 189,90 (Brasil). Nome/descrição pt-BR, en-US, es-ES corretos, sem "free trial".
 - Textos en-US/es-MX/pt-BR: preços citados R$ 19,90/R$ 189,90 (não há "190,00" em nenhum idioma).
 - App Privacy publicada há ~2 h: ID de usuário, suporte ao cliente, nome, e-mail, histórico de compras, outros conteúdos do usuário, interações com o produto (todos vinculados, uso: funcionalidade). Diferença para INFORMACOES_PRIVACIDADE.md: lista tem "Suporte ao cliente"; "Other Diagnostic Data" não aparece (conferir se é intencional). URL de privacidade: https://lucksrei.com/projects/aura/privacy/. URL "opções de privacidade do usuário": vazia (sugerido https://lucksrei.com/projects/aura/data-deletion/; mudança de URL de política exige nova versão).
 - Classificação etária: 13+ global (172 regiões), 16+ Vietnã, 12 Brasil (A12), 12+ Coreia. Não é 18+. Atenção: o 13+ global sugere resposta anterior (ex.: conteúdo de usuário ou web); refazer o questionário novo na próxima versão (ver abaixo).

@@ -28,7 +28,7 @@
 Preço e plano anual mostrados também como total (R$ 189,90/ano) no paywall. Preços em outras regiões: não definidos (ver §1).
 
 ## 4. Teste, ofertas, carência, retenção
-- **Teste de 72 h**: do próprio servidor (`maybe_grant_trial`, `commercial_config.trial_hours = 72`), a partir da confirmação do e-mail, sem cartão, sem cobrança. **Não criar oferta de teste no Play** e **não usar nome "Free Trial"** em SKU/oferta. Usuários criados antes do `launch_marker` não recebem teste.
+- **Teste de 72 h**: do próprio servidor (`maybe_grant_trial`, `commercial_config.trial_hours = 72`), a partir da confirmação do e-mail, sem cobrança. **Não criar oferta de teste no Play** e **não usar nome "Free Trial"** em SKU/oferta. Usuários criados antes do `launch_marker` não recebem teste.
 - **Período de carência (grace period)**: o servidor trata `SUBSCRIPTION_STATE_IN_GRACE_PERIOD` como acesso ativo (`grace`); `ON_HOLD` e `PAUSED` viram expirado. Console atual: mensal 7 dias, anual 14 dias (padrões razoáveis; mantenha). Recomendação: **desativar "pausar assinatura"** (se estiver ligado) para evitar estado `PAUSED` [CONFIRMAR no console]. Conta em espera (account hold): manter padrão do Play (até 30 dias) [CONFIRMAR].
 - **Resubscribe**: ativo (ok).
 - **Upgrade/downgrade (proration)**: `CHARGE_ON_NEXT_BILLING_DATE` já definido; como os dois planos estão no mesmo produto, troca mensal↔anual é suportada pelo Play [CONFIRMAR o comportamento no teste do §9 da lista de testes].
@@ -45,23 +45,23 @@ Preço e plano anual mostrados também como total (R$ 189,90/ano) no paywall. Pr
 Fonte: lista do paywall do app (`paywall_page.dart`). Se o console limitar caracteres por item, usar as versões curtas [CONFIRMAR limite].
 **pt-BR**
 - Banco completo de questões e simulados
-- Redação com correção por IA (3 por dia)
+- Redação com correção por IA (sem limite diário)
 - Revisão dos seus erros e favoritos
 - Estatísticas, metas diárias e sequência
 - Uma conta no Android, iOS e Web
 **en-US**
 - Full question bank and mock exams
-- AI essay feedback (3 per day)
+- AI essay feedback (no daily limit)
 - Review of your mistakes and favorites
 - Stats, daily goals and study streak
 - One account on Android, iOS and Web
 **es-419**
 - Banco completo de preguntas y simulacros
-- Corrección de redacción por IA (3 por día)
+- Corrección de redacción por IA (sin límite diario)
 - Repaso de tus errores y favoritos
 - Estadísticas, metas diarias y racha
 - Una cuenta en Android, iOS y Web
-Descrição do produto (≤80): pt "Acesso completo ao AprovaAura, com renovação automática." (56) · en "Full access to AprovaAura, with automatic renewal." (50) · es "Acceso completo a AprovaAura, con renovación automática." (56).
+Descrição do produto (≤80): pt "Acesso completo ao AprovAura, com renovação automática." (56) · en "Full access to AprovAura, with automatic renewal." (50) · es "Acceso completo a AprovAura, con renovación automática." (56).
 
 ## 7. RTDN / Pub/Sub / service account (não existem ainda; ver PENDENCIAS_EXTERNAS §4)
 1. Google Cloud (projeto do app): ativar **Google Play Android Developer API** e **Cloud Pub/Sub API**.

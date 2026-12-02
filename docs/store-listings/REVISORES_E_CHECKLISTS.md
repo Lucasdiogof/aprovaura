@@ -1,4 +1,4 @@
-# Revisores e checklists de submissão — AprovaAura (Etapa 09)
+# Revisores e checklists de submissão — AprovAura (Etapa 09)
 
 > **HISTÓRICO (revisado em 01/12/2026; não usar como fonte para a 1.3.1):** ele registra o estado de 24/11/2026 (IA suspensa, Gemini, teste de 3 dias, preço anual R$ 190,00, tratamento de menores em aberto). Fonte atual: `docs/release/INSTRUCOES_REVISORES.md`, `docs/release/PENDENCIAS_DO_DONO.md`, `docs/release/APPLE_PROXIMA_VERSAO_PRONTO.md` e `docs/release/GOOGLE_PLAY_DECLARACOES.md`. Mantido apenas como registro.
 
@@ -48,7 +48,7 @@ Não exigem advogado (decisão operacional): endereço, canal de suporte, texto 
 - **Minha assinatura**: status, cancelamento e restauração.
 
 ### 1.3 Como funciona o teste de 72h (texto sugerido para as Review Notes)
-> O AprovaAura dá a cada novo usuário 72 horas de acesso completo após a confirmação efetiva do e-mail, sem cobrança automática e sem cobrança automática. Isso é um teste próprio do app, calculado no servidor; NÃO é uma oferta introdutória da Apple e não há cobrança ao fim dele. Usuários já existentes não recebem novo teste. Depois do teste, o acesso é por assinatura via In-App Purchase (mensal ou anual), com renovação automática gerenciada pela Apple. O paywall descreve o que o usuário recebe antes de pedir a assinatura. Restaurar compras: botão no paywall e em "Minha assinatura".
+> O AprovAura dá a cada novo usuário 72 horas de acesso completo após a confirmação efetiva do e-mail, sem cobrança automática e sem cobrança automática. Isso é um teste próprio do app, calculado no servidor; NÃO é uma oferta introdutória da Apple e não há cobrança ao fim dele. Usuários já existentes não recebem novo teste. Depois do teste, o acesso é por assinatura via In-App Purchase (mensal ou anual), com renovação automática gerenciada pela Apple. O paywall descreve o que o usuário recebe antes de pedir a assinatura. Restaurar compras: botão no paywall e em "Minha assinatura".
 
 Observação: não há regra específica conhecida para trial próprio em app de assinatura [INCERTO]; por isso a descrição explícita acima e no paywall.
 
@@ -130,7 +130,7 @@ Acervo existente (18 imagens `.webp`, por idioma): `docs/screenshots/{pt-BR,en,e
 
 ### Apple (FATOS §6)
 1. Dono cria a conta de revisão sem admin (§1.1) e confirma Contrato de Apps Pagos (Paid Apps Agreement), dados bancários e fiscais **[PENDENTE-DONO]**.
-2. App Store Connect → Monetização → criar **grupo de assinatura** "AprovaAura Premium" e as duas assinaturas `aprovaura_premium_monthly` (1 mês) e `aprovaura_premium_annual` (1 ano), preço-base BRL 19,90 e 190,00, nomes/descrições localizados (`apple/*.md`). Sem oferta introdutória.
+2. App Store Connect → Monetização → criar **grupo de assinatura** "AprovAura Premium" e as duas assinaturas `aprovaura_premium_monthly` (1 mês) e `aprovaura_premium_annual` (1 ano), preço-base BRL 19,90 e 190,00, nomes/descrições localizados (`apple/*.md`). Sem oferta introdutória.
 3. Anexar captura de tela de revisão do paywall em cada assinatura (guideline 3.1.2) e localizações.
 4. Gerar **nova versão do app** (build > 1.0.4+7) que inclua IAP/restaurar compras.
 5. Na versão, selecionar o grupo + ao menos uma assinatura na MESMA submissão (a primeira assinatura só vai com nova versão); as demais podem ir depois sem nova versão.

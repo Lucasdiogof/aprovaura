@@ -33,7 +33,7 @@
 | Exclusão de conta | [CONFIRMAR] | App + URL | Declarar (04/05) |
 | Assinatura no Play | Existe sem uso | Em uso | Conferir/ajustar (03), RTDN, license testers |
 | Notas da versão | "Melhorias nas questões" | 02 (3 idiomas) | Colar |
-| Ficha | pt-BR "Aprovaura" | 01 (pt-BR, en-US, es-419) | Colar; título muda para "AprovaAura: ENEM e Vestibular" |
+| Ficha | pt-BR "Aprovaura" | 01 (pt-BR, en-US, es-419) | Colar; título muda para "AprovAura: ENEM e Vestibular" |
 | Cabeçalho `x-aura-client` | Ausente | Presente (política de apps antigos; `legacy_client_policy='allow'`) | Usar o AAB final 98079ca ou posterior |
 | Target/min SDK | [CONFIRMAR] | min 24, target/compile 36, páginas de 16 KB | Nada |
 | Acervo | menor | 10.630 questões servidas (10.660 no banco), 82 matérias (30/11) | Texto da ficha |

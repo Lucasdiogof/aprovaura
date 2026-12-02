@@ -1,6 +1,6 @@
-# Checklist — App Store Connect (AprovaAura 1.3.0, build 12)
+# Checklist — App Store Connect (AprovAura 1.3.0, build 12)
 
-> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA 3/dia, parceiros, login social, e-mail confirmado), para TODAS as idades (decisão definitiva do dono, 01/12: sem restrição 18+, sem CAPTCHA; classificação etária indicativa não é exigência de maioridade) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado" e "IA desligada" estão **abandonadas**, assim como qualquer menção a público exclusivamente adulto/18+ ou a "13+" como piso; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
+> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA sem limite diário, parceiros, login social, e-mail confirmado), para TODAS as idades (decisão definitiva do dono, 01/12: sem restrição 18+, sem CAPTCHA; classificação etária indicativa não é exigência de maioridade) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado" e "IA desligada" estão **abandonadas**, assim como qualquer menção a público exclusivamente adulto/18+ ou a "13+" como piso; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
 
 > Data-base: 30/11/2026. Rascunho de preenchimento; **nada foi enviado**. Marcadores: **[DONO]**, **[VERIFICAR]**, **Rua CB-5, nº 77, Residencial Cléa Borges, CEP 74884-702, Goiânia/GO, Brasil**. Sem senhas neste arquivo (credenciais da conta demo vão no campo seguro "Sign-in required" do App Review Information). Textos: TEXTOS_DAS_LOJAS.md. Dados: INFORMACOES_PRIVACIDADE.md. Revisor: INSTRUCOES_REVISORES.md. Telas do console mudam; confirmar ao preencher.
 > Fatos: Bundle ID `com.lucasdiogof.aprovaura`; Services ID de login web/Android `com.lucasdiogof.aprovaura.signin`; App Store ID `6817047910` (URL `apps.apple.com/br/app/aprovaura/id6817047910` no código); `CFBundleDisplayName` "Aprovaura"; versão `1.3.0` build `12` (pubspec 1.3.0+12; versão/build atual na App Store NÃO confirmados, sem chave do App Store Connect no cofre; se o build for recusado, aumentar o `+N`); iOS deployment target 15.0; dispositivos iPhone e iPad (`TARGETED_DEVICE_FAMILY 1,2`); SDK/Xcode exigido pela Apple (Xcode 26/iOS 26 SDK desde 28/04/2026 segundo FATOS_ETAPA09) [VERIFICAR a máquina de build]. IPA não gerado nesta tarefa.
@@ -16,7 +16,7 @@
 - [ ] Backup do arquivo `.p8` (chave de Sign in with Apple) e anotar a data de geração do **client secret JWT** do provedor Apple no Supabase (expira em ≤180 dias; renovar com `apple-client-secret.ps1`, senão login Apple em Android/Web quebra).
 
 ## 2. Informações do app
-- [ ] Nome: AprovaAura (≤30). Subtítulo (≤30), texto promocional (≤170), descrição (≤4000), palavras-chave (≤100 bytes), novidades: TEXTOS_DAS_LOJAS.md (pt-BR principal; en-US e es como localizações).
+- [ ] Nome: AprovAura (≤30). Subtítulo (≤30), texto promocional (≤170), descrição (≤4000), palavras-chave (≤100 bytes), novidades: TEXTOS_DAS_LOJAS.md (pt-BR principal; en-US e es como localizações).
 - [ ] Categoria primária: **Educação**; secundária opcional [VERIFICAR].
 - [ ] URLs: Suporte https://lucksrei.com/projects/aura/support/ · Marketing https://lucksrei.com/projects/aura/ · **Privacidade (obrigatória) https://lucksrei.com/projects/aura/privacy/**. Termos/EULA: ver §9.
 - [ ] Direitos autorais: © 2026 Lucas Diogo Franca (Lucksrei) [VERIFICAR texto].
@@ -57,11 +57,11 @@ Resultado esperado: baixa (ex.: 4+ ou 9+); a sugestão antiga era 16+ por prudê
 
 ## 6. Assinaturas — NÃO anexar na 1.3.0; anexar na versão seguinte (ex.: 1.3.1) que ativar a cobrança
 Os produtos podem ser criados e deixados em "Ready to Submit" antes, mas a primeira assinatura só vai à revisão junto com uma versão do app. Checklist dessa versão:
-- [ ] **Grupo** "AprovaAura Premium" (nome de referência); localização do grupo e imagem/captura de revisão [DONO].
+- [ ] **Grupo** "AprovAura Premium" (nome de referência); localização do grupo e imagem/captura de revisão [DONO].
 - [ ] Produtos (IDs **idênticos** aos do catálogo do servidor):
-  - `aprovaura_premium_monthly`: 1 mês, **R$ 19,90**. Nome "AprovaAura Premium Mensal" (≤30); descrição ≤45 [ver docs/store-listings/apple/*.md].
+  - `aprovaura_premium_monthly`: 1 mês, **R$ 19,90**. Nome "AprovAura Premium Mensal" (≤30); descrição ≤45 [ver docs/store-listings/apple/*.md].
   - `aprovaura_premium_annual`: 1 ano, **R$ 189,90** (preço definitivo em todas as lojas e na Web, decisão de 01/12). O app sempre exibe o preço da loja.
-  - **Sem oferta introdutória/teste gratuito da Apple**: o teste de 72 h é do app (servidor, após confirmar e-mail, sem cartão, sem cobrança).
+  - **Sem oferta introdutória/teste gratuito da Apple**: o teste de 72 h é do app (servidor, após confirmar e-mail, sem cobrança).
 - [ ] Captura de tela de revisão do paywall em cada produto (diretriz 3.1.2): precisa mostrar preços e termos; **não existe no acervo** [PENDENTE].
 - [ ] A **primeira assinatura vai junto com uma nova versão do app** (1.3.1 ou seguinte; selecionar grupo/produtos na versão enviada). A 1.3.0 vai sem eles.
 - [ ] Conta de revisão da 1.3.1 com acesso ao paywall (cortesia ou sandbox) e, no servidor, a ativação coordenada (PLANO_ATIVACAO_COMERCIAL).

@@ -33,7 +33,7 @@ Lidas em 24/11/2026 por agentes de leitura (resumos conferidos por mim contra o 
 
 **Políticas de uso (vigentes desde 20/11/2026):** proíbem expor menores a conteúdo impróprio, mas **não proíbem uso educacional**. Proíbem facilitar fraude acadêmica. Há uma regra sobre **ações automatizadas de alto impacto em áreas sensíveis (inclui educação) sem revisão humana** e uma proibição de **inferir emoções em contexto educacional**. Nada trata de correção de redação diretamente, nem exige aviso de "conteúdo gerado por IA" ao usuário final (só recomendado para menores).
 
-**Leitura para o AprovaAura:**
+**Leitura para o AprovAura:**
 - A correção é **formativa**: a nota é "estimativa de treino, não a nota oficial do ENEM" (o prompt já diz isso). Isso a afasta de "decisão de alto impacto", mas o texto precisa ficar **visível na tela do aluno**, e o portal do professor **não** pode usar a nota da IA como avaliação formal.
 - O prompt não infere emoções e não deve passar a fazê-lo.
 - Proposta de regra por faixa etária (já existem as faixas no banco: `get_my_age_band`):
@@ -160,7 +160,7 @@ Na mistura esperada o custo é 0,6% (luna), 6,3% (terra) e 12,6% (sol) do líqui
 | Falhas 429/5xx | já é erro recuperável (502) e não debita cota; reaproveitar |
 | Nota tratada como oficial | rótulo "estimativa de treino" visível; portal do professor sem a nota da IA |
 | Mudança de preço/modelo/descontinuação | modelo e provedor em Secrets; reconferir a página de preços e a de descontinuações a cada trimestre |
-| Chave | chave própria do AprovaAura (a do `ia-audio` é só para o Gemini e não deve ser usada aqui); no cofre com `project=aprovaura` |
+| Chave | chave própria do AprovAura (a do `ia-audio` é só para o Gemini e não deve ser usada aqui); no cofre com `project=aprovaura` |
 
 ## 11. Condições para reativar a correção (nenhuma cumprida hoje)
 

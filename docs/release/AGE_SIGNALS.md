@@ -1,6 +1,6 @@
 > **HISTÓRICO / OBSOLETO** — fluxo de idade e responsável removido na 1.3.1 (ver SIMPLIFICACAO_1_3_1.md). Não implementar.
 
-# Age Signals (Google Play) e Declared Age Range (Apple) no AprovaAura 1.3.1
+# Age Signals (Google Play) e Declared Age Range (Apple) no AprovAura 1.3.1
 
 Pesquisa em fontes oficiais em **01/12/2026**. Não é parecer jurídico; o desenvolvedor responde pelo cumprimento.
 
@@ -12,7 +12,7 @@ Pesquisa em fontes oficiais em **01/12/2026**. Não é parecer jurídico; o dese
 - Apple Declared Age Range: https://developer.apple.com/documentation/declaredagerange (iOS/iPadOS/macOS **26.0**+)
 - Apple, requisitos por região: https://developer.apple.com/news/?id=f5zj08ey (24/02/2026)
 
-## Aplicabilidade ao AprovaAura
+## Aplicabilidade ao AprovAura
 | Item | Google Play | Apple |
 |---|---|---|
 | Status da API | **beta** | API e "Significant Update Action" em beta |

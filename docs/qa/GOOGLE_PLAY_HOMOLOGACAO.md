@@ -7,7 +7,7 @@
 - App existente: **Aprovaura**, `com.lucasdiogof.aprovaura` (id interno `4972959530782676385`), produção publicada, último lançamento de produção em 29/10/2026, sem alterações pendentes de publicação.
 - **Subscrições: bloqueadas.** A página exige conta de comerciante do Google Payments; a conta não tem **Perfil de pagamentos** ("Crie um perfil de pagamentos para começar"). Sem isso não é possível criar produto de assinatura nem base plans.
 - Aviso do console: declarar estatuto de comerciante até 01/02/2027.
-- Google Cloud: projetos existentes (`lucksrei-growth-os`, `goias-app-…`, etc.); **nenhum projeto exclusivo do AprovaAura**. Cofre global: **sem credenciais Google Play/Cloud**.
+- Google Cloud: projetos existentes (`lucksrei-growth-os`, `goias-app-…`, etc.); **nenhum projeto exclusivo do AprovAura**. Cofre global: **sem credenciais Google Play/Cloud**.
 
 ## 2. Catálogo já definido no backend (a ser reaproveitado)
 Produto `aprovaura_premium` com base plans `monthly` (R$ 19,90, 30 dias) e `annual` (R$ 190,00, 365 dias), BRL, `payment_catalog` provider `google`. `external_product_id` e `base_plan_id` precisam ser criados idênticos no console.
@@ -19,7 +19,7 @@ Produto `aprovaura_premium` com base plans `monthly` (R$ 19,90, 30 dias) e `annu
 - **Nada disso foi homologado.** Sem compra real de teste, tudo segue "validado só em mocks/SQL".
 
 ## 3b. Google Cloud preparado (25/11, sem custo)
-- `gcloud` autenticado como a conta do dono. Criar projeto novo falhou (cota de projetos excedida); reaproveitado o projeto **Aura** (`gen-lang-client-0711282501`, sem faturamento) que já era do AprovaAura.
+- `gcloud` autenticado como a conta do dono. Criar projeto novo falhou (cota de projetos excedida); reaproveitado o projeto **Aura** (`gen-lang-client-0711282501`, sem faturamento) que já era do AprovAura.
 - API habilitada: **Google Play Android Developer API** (`androidpublisher`, gratuita). Nenhum outro serviço habilitado; **faturamento não vinculado**.
 - Conta de serviço exclusiva `aprovaura-play-billing@gen-lang-client-0711282501.iam.gserviceaccount.com`, **sem nenhum papel IAM no projeto** (as permissões virão do convite no Play Console, restritas ao app). Chave JSON guardada só no cofre: `googleplay.aprovaura.production.service-account-json` / `…service-account-email` (nada em arquivo; o arquivo temporário foi apagado).
 - **Pub/Sub/RTDN: não habilitado** (projeto sem faturamento; depende de autorização do dono).

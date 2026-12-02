@@ -2,15 +2,15 @@
 
 > **HISTÓRICO (revisado em 01/12/2026; não usar como fonte para a 1.3.1):** ele descreve a 1.3.0 e/ou estados anteriores (por exemplo versão gratuita, IA desligada, teste de 3 dias, "sem cartão" em texto de loja, R$ 190,00, público exclusivamente adulto, ausência de fluxo de responsável e de professor). Fonte atual: `docs/release/v1.3.0/google-play/01_FICHA_DA_LOJA.md` (ficha) e `docs/release/GOOGLE_PLAY_DECLARACOES.md` (declarações 1.3.1). Mantido apenas como registro.
 
-> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA 3/dia, parceiros, login social, e-mail confirmado), para TODAS as idades (decisão definitiva do dono, 01/12: sem restrição 18+, sem CAPTCHA; classificação etária indicativa não é exigência de maioridade) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado" e "IA desligada" estão **abandonadas**, assim como qualquer menção a público exclusivamente adulto/18+ ou a "13+" como piso; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
+> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA sem limite diário, parceiros, login social, e-mail confirmado), para TODAS as idades (decisão definitiva do dono, 01/12: sem restrição 18+, sem CAPTCHA; classificação etária indicativa não é exigência de maioridade) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado" e "IA desligada" estão **abandonadas**, assim como qualquer menção a público exclusivamente adulto/18+ ou a "13+" como piso; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
 
 > Fonte: docs/release/FATOS_ETAPA09.md. Contagens verificadas por script. Limite das notas da versão (500) e limites de nome/benefícios da assinatura: [INCERTO — confirmar no Play Console].
 
 ## Ficha principal
 
-### Título (26/30 chars)
+### Título (25/30 chars)
 ```text
-AprovaAura: ENEM Exam Prep
+AprovAura: ENEM Exam Prep
 ```
 
 ### Descrição curta (75/80 chars)
@@ -18,9 +18,9 @@ AprovaAura: ENEM Exam Prep
 Questions, mock exams, mistake review and essay practice for Brazil's ENEM.
 ```
 
-### Descrição completa (1344/4000 chars)
+### Descrição completa (1355/4000 chars)
 ```text
-AprovaAura is a study app for Brazil's ENEM, university entrance exams and other tests. Questions, mock exams, mistake review and essay writing in a single study flow.
+AprovAura is a study app for Brazil's ENEM, university entrance exams and other tests. Questions, mock exams, mistake review and essay writing in a single study flow.
 
 WHAT YOU CAN DO
 • Questions by subject and topic, with subject paths and a difficulty filter
@@ -54,9 +54,9 @@ Performance and stability improvements. Quick practice with questions you have n
 - Os dois base plans: renovação automática (auto-renewing), moeda BRL.
 - **Não criar oferta nem SKU chamado "free trial".** O teste de 72h é do próprio app (sem cobrança automática, sem cobrança automática) e NÃO é oferta da loja.
 
-### Nome do produto (18/55 chars)
+### Nome do produto (17/55 chars)
 ```text
-AprovaAura Premium
+AprovAura Premium
 ```
 
 Benefícios (limite por item [INCERTO — confirmar no Play Console]; mantidos em 40 caracteres ou menos):
@@ -65,9 +65,9 @@ Benefícios (limite por item [INCERTO — confirmar no Play Console]; mantidos e
 - Mistake review and favorites (28/40 chars)
 - One account on phone and web (28/40 chars)
 
-### Descrição do produto (50/80 chars)
+### Descrição do produto (49/80 chars)
 ```text
-Full access to AprovaAura, with automatic renewal.
+Full access to AprovAura, with automatic renewal.
 ```
 
 | Base plan | Preço (BRL) | Período | Texto de apoio |

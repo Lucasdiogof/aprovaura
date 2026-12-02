@@ -6,9 +6,9 @@
 
 ## Informações do app
 
-### Nome (10/30 chars)
+### Nome (9/30 chars)
 ```text
-AprovaAura
+AprovAura
 ```
 
 ### Subtítulo (28/30 chars)
@@ -16,9 +16,9 @@ AprovaAura
 ENEM, simulacros y redacción
 ```
 
-### Texto promocional (126/170 chars)
+### Texto promocional (137/170 chars)
 ```text
-Preguntas, simulacros, repaso de errores y redacción para el ENEM. 3 días de prueba sin cobro automático. Suscripción opcional después.
+Preguntas, simulacros, repaso de errores y redacción para el ENEM. 72 horas de prueba sin cobro automático. Suscripción opcional después.
 ```
 
 ### Palavras-chave (bytes UTF-8, sem espaços) (83/100 bytes)
@@ -26,9 +26,9 @@ Preguntas, simulacros, repaso de errores y redacción para el ENEM. 3 días de p
 enem,vestibular,simulacro,redacción,preguntas,estudio,examen,repaso,errores,brasil
 ```
 
-### Descrição (1450/4000 chars)
+### Descrição (1460/4000 chars)
 ```text
-AprovaAura es la app de estudio para quien se prepara para el ENEM, exámenes de ingreso universitario y otras pruebas en Brasil. Preguntas, simulacros, repaso de errores y redacción en un solo flujo de estudio.
+AprovAura es la app de estudio para quien se prepara para el ENEM, exámenes de ingreso universitario y otras pruebas en Brasil. Preguntas, simulacros, repaso de errores y redacción en un solo flujo de estudio.
 
 QUÉ PUEDES HACER
 • Preguntas por materia y por tema, con rutas por asunto y filtro de dificultad
@@ -41,7 +41,7 @@ QUÉ PUEDES HACER
 • Una misma cuenta en el móvil y en la web
 
 SUSCRIPCIÓN PREMIUM
-• Prueba de 3 días sin cobro automático, después de confirmar tu correo (una vez por persona).
+• Prueba de 72 horas sin cobro automático, después de confirmar tu correo (una vez por persona).
 • Pasada la prueba, el acceso completo es por suscripción: R$ 19,90 al mes o R$ 189,90 al año (cerca de 20% menos que 12 meses).
 • La suscripción se renueva automáticamente salvo que se cancele al menos 24 horas antes del fin del período. El pago se carga a tu cuenta de Apple. Gestiona o cancela en Ajustes del iPhone > tu nombre > Suscripciones.
 
@@ -69,14 +69,14 @@ Mejoras generales de rendimiento y estabilidad. Práctica rápida con preguntas 
 
 ## Assinaturas (grupo e produtos)
 
-- Grupo de assinatura (nome de referência): AprovaAura Premium
+- Grupo de assinatura (nome de referência): AprovAura Premium
 - Product IDs (catálogo semeado em `supabase/migrations/20261129000100_payment_integrations.sql`; confirmar que o ID criado no App Store Connect é idêntico): `aprovaura_premium_monthly`, `aprovaura_premium_annual`.
 - Sem oferta introdutória Apple: o teste de 72h é do próprio app (sem cobrança automática) e não é cadastrado na Apple.
 
 #### `aprovaura_premium_monthly` — duração 1 mês, preço-base BRL R$ 19,90
-### Nome de exibição (26/30 chars)
+### Nome de exibição (25/30 chars)
 ```text
-AprovaAura Premium Mensual
+AprovAura Premium Mensual
 ```
 
 ### Descrição (34/45 chars)
@@ -85,9 +85,9 @@ Acceso completo, se renueva al mes
 ```
 
 #### `aprovaura_premium_annual` — duração 1 ano, preço-base BRL R$ 189,90
-### Nome de exibição (24/30 chars)
+### Nome de exibição (23/30 chars)
 ```text
-AprovaAura Premium Anual
+AprovAura Premium Anual
 ```
 
 ### Descrição (34/45 chars)

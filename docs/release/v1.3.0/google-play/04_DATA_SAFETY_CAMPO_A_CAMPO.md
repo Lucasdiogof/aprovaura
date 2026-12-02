@@ -9,7 +9,7 @@
 | O app coleta ou compartilha algum dos tipos de dados exigidos? | **Sim** | Conta, estudo, redações, compras |
 | Todos os dados coletados são criptografados em trânsito? | **Sim** | HTTPS/TLS com Supabase, Cloudflare, provedores. [CONFIRMAR ausência de tráfego em claro no AAB final] |
 | Oferece forma de os usuários solicitarem exclusão dos dados? | **Sim** | No app: Perfil > Excluir minha conta; web: https://lucksrei.com/projects/aura/data-deletion/ |
-| URL de exclusão de conta | https://lucksrei.com/projects/aura/data-deletion/ | Página deve citar "AprovaAura / Lucksrei" como na ficha [CONFIRMAR] |
+| URL de exclusão de conta | https://lucksrei.com/projects/aura/data-deletion/ | Página deve citar "AprovAura / Lucksrei" como na ficha [CONFIRMAR] |
 | Política de Privacidade | https://lucksrei.com/projects/aura/privacy/ | Versão nova só após publicar (07 e 09) |
 | Segue a Política para Famílias? | Não se aplica | Público-alvo: todas as idades; ver GOOGLE_PLAY_DECLARACOES.md (Famílias: ver §1 lá) |
 | Validação independente de segurança (MASA)? | Não | — |

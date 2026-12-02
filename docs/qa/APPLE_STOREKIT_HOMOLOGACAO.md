@@ -12,7 +12,7 @@ Estado em 25/11/2026. Nenhum valor secreto neste documento. **Regra:** só está
 ## 2. App Store Connect (app 6817047910, bundle `com.lucasdiogof.aprovaura`)
 - Versões: 1.0.4 pronta para distribuição; 1.1.0 aguardando revisão (já estava assim; **nada foi enviado por este serviço**).
 - Contratos: Paid Apps e Free Apps ativos; conta bancária e formulários fiscais ativos. Nada aceito nem alterado por mim.
-- Grupo de assinatura **AprovaAura Premium** (22619471). Sem oferta introdutória, cupom, plano familiar ou vitalício; trial de 72 h continua no backend.
+- Grupo de assinatura **AprovAura Premium** (22619471). Sem oferta introdutória, cupom, plano familiar ou vitalício; trial de 72 h continua no backend.
 
 | Produto | ID do produto | ID Apple | Duração | Preço (BRL) |
 |---|---|---|---|---|
@@ -24,7 +24,7 @@ Estado em 25/11/2026. Nenhum valor secreto neste documento. **Regra:** só está
 - O app mostra o preço localizado do StoreKit (`ProductDetails.price`), nunca valor fixo: no iPhone com Sandbox brasileiro apareceu R$ 189,90/ano e R$ 19,90/mês com "economize 20%"; no simulador (loja dos EUA) apareceu $29,99/$2,99.
 
 ## 3. App Store Server API, chave e Secrets (projeto `cesuqfgrtcitatxvokez`)
-- Chave In-App Purchase criada (nome "AprovaAura Supabase IAP", Key ID `9P65LP4X23`, Issuer `58e52e59-9add-4149-b558-03be3253dbf3`). `.p8` em `~/.aprovaaura-secrets/` (pasta 700, arquivo 600, fora de repositórios; download único: **fazer backup**).
+- Chave In-App Purchase criada (nome "AprovAura Supabase IAP", Key ID `9P65LP4X23`, Issuer `58e52e59-9add-4149-b558-03be3253dbf3`). `.p8` em `~/.aprovaaura-secrets/` (pasta 700, arquivo 600, fora de repositórios; download único: **fazer backup**).
 - Secrets (nomes): `APPLE_BUNDLE_ID`, `APPLE_ROOT_CA_PEM` (Apple Root CA G3, SHA-256 `63:34:3A:BF:…:91:79`), `APPLE_IAP_PRIVATE_KEY`, `APPLE_IAP_KEY_ID`, `APPLE_IAP_ISSUER_ID`.
 - PAT do Supabase restrito ao projeto `aura`; **não** foi gravado em disco nem Keychain (usado só em variável de ambiente).
 
