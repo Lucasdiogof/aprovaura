@@ -1,0 +1,422 @@
+{
+  "batch_id": "chatgpt-work-adm-geral-001",
+  "status": "reviewed_for_import",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Translated in Work from the original, with option order and answer index retained. Independent review pending.",
+  "count": 10,
+  "translations_count": 20,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "616ce39a-01a8-d8fe-cb22-6361f0c11ac8",
+      "source_hash": "bf5211c5f861fd0fc566df56289b6a16",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_geral",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Sobre o organograma de uma empresa, é correto afirmar que ele",
+        "options": [
+          "revela as redes informais de comunicação e de influência existentes entre os empregados",
+          "representa a estrutura formal, mostrando níveis hierárquicos, órgãos e relações de subordinação",
+          "mostra o fluxo detalhado das etapas de um processo, com decisões e responsáveis por cada passo",
+          "descreve a cultura da organização, incluindo seus valores, ritos, símbolos e pressupostos"
+        ],
+        "explanation": "O organograma é a representação gráfica da estrutura formal: órgãos, níveis e subordinação. O fluxo de etapas, decisões e responsáveis de um processo é mostrado pelo fluxograma. Redes informais não aparecem no organograma, justamente por não serem formais, e a cultura (valores, ritos, símbolos) é fenômeno distinto, tratado por outros instrumentos de diagnóstico."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which statement about a company's organization chart is correct?",
+          "options": [
+            "It reveals the informal networks of communication and influence among employees.",
+            "It represents the formal structure, showing levels of hierarchy, organizational units, and reporting relationships.",
+            "It shows the detailed sequence of steps in a process, along with decisions and who is responsible at each step.",
+            "It describes the organizational culture, including its values, rituals, symbols, and assumptions."
+          ],
+          "explanation": "An organization chart depicts the formal structure: units, levels, and reporting relationships. A flowchart shows the steps and decisions in a process and who is responsible for them. Informal networks are absent from an organization chart precisely because they are informal. Culture, including values, rituals, and symbols, is a separate phenomenon assessed with other diagnostic tools."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál de las siguientes afirmaciones sobre el organigrama de una empresa es correcta?",
+          "options": [
+            "Revela las redes informales de comunicación e influencia que existen entre los empleados.",
+            "Representa la estructura formal y muestra niveles jerárquicos, unidades y relaciones de subordinación.",
+            "Muestra el flujo detallado de etapas de un proceso, con las decisiones y las personas responsables de cada paso.",
+            "Describe la cultura de la organización, incluidos sus valores, ritos, símbolos y supuestos."
+          ],
+          "explanation": "El organigrama representa gráficamente la estructura formal: unidades, niveles y relaciones de subordinación. El diagrama de flujo muestra las etapas de un proceso, las decisiones y quién se encarga de cada paso. Las redes informales no aparecen en el organigrama precisamente porque no son formales. La cultura, con sus valores, ritos y símbolos, es un fenómeno distinto que se estudia con otras herramientas de diagnóstico."
+        }
+      ]
+    },
+    {
+      "question_id": "745b4329-da88-d61c-9e6a-97f27cf15564",
+      "source_hash": "09406de127d9d109298870d0f27f9cbc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_geral",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Segundo a matriz produto-mercado de Ansoff, uma indústria de cosméticos que lança uma linha inédita de produtos para os mesmos clientes que já atende está adotando a estratégia de",
+        "options": [
+          "penetração de mercado, com maior volume dos produtos atuais vendido aos mercados atuais",
+          "desenvolvimento de mercado, com os produtos atuais oferecidos a novos mercados ou segmentos",
+          "desenvolvimento de produtos, com novos produtos oferecidos aos mercados atuais da empresa",
+          "diversificação, com novos produtos oferecidos a mercados também novos para a empresa"
+        ],
+        "explanation": "Na matriz de Ansoff, produtos novos para mercados existentes caracterizam o desenvolvimento de produtos. Penetração de mercado mantém produto e mercado. Desenvolvimento de mercado leva o produto atual a novos mercados. Diversificação combina produto novo e mercado novo, o que não ocorre, pois os clientes são os mesmos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In Ansoff's product-market matrix, which strategy is a cosmetics manufacturer adopting if it launches an entirely new line for customers it already serves?",
+          "options": [
+            "market penetration, with a larger volume of existing products sold to existing markets",
+            "market development, with existing products offered to new markets or segments",
+            "product development, with new products offered to the company's existing markets",
+            "diversification, with new products offered to markets that are also new to the company"
+          ],
+          "explanation": "In Ansoff's matrix, offering new products to existing markets is product development. Market penetration keeps both the product and the market unchanged. Market development takes an existing product into new markets. Diversification pairs a new product with a new market. That is not what is happening here because the customers are the same."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según la matriz producto-mercado de Ansoff, ¿qué estrategia adopta un fabricante de cosméticos que lanza una línea inédita de productos para los mismos clientes que ya atiende?",
+          "options": [
+            "penetración de mercado, con un mayor volumen de los productos actuales vendido a los mercados actuales",
+            "desarrollo de mercado, con los productos actuales ofrecidos a nuevos mercados o segmentos",
+            "desarrollo de productos, con nuevos productos ofrecidos a los mercados actuales de la empresa",
+            "diversificación, con nuevos productos ofrecidos a mercados también nuevos para la empresa"
+          ],
+          "explanation": "En la matriz de Ansoff, ofrecer productos nuevos a mercados existentes es desarrollo de productos. La penetración de mercado mantiene el producto y el mercado. El desarrollo de mercado lleva el producto actual a mercados nuevos. La diversificación combina un producto nuevo con un mercado nuevo, lo que no sucede aquí porque los clientes son los mismos."
+        }
+      ]
+    },
+    {
+      "question_id": "ab81792e-df04-0b29-2fe8-819586a0491e",
+      "source_hash": "f8f5feb11edcc0de8a13fd2063521ae3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_geral",
+      "correct_index": 0,
+      "source": {
+        "prompt": "No Balanced Scorecard, o indicador 'horas anuais de capacitação por empregado' está associado, em regra, a qual perspectiva?",
+        "options": [
+          "Aprendizado e crescimento, que trata das competências das pessoas, dos sistemas de informação e do clima para a inovação.",
+          "Clientes, que mede a satisfação, a retenção e a participação de mercado nos segmentos em que a organização atua.",
+          "Processos internos, que mede a qualidade, o tempo de ciclo e a eficiência das atividades críticas para a entrega do valor.",
+          "Financeira, que mede o resultado econômico, como lucratividade, retorno sobre o investimento e crescimento da receita."
+        ],
+        "explanation": "A capacitação dos empregados é típica da perspectiva de aprendizado e crescimento, que reúne pessoas, sistemas e cultura como alicerces do desempenho futuro. A financeira mede resultados econômicos. A de clientes, satisfação e retenção. A de processos internos, qualidade e tempo de ciclo. Horas de treinamento são indicador de capacidade, e não de resultado, cliente ou processo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the Balanced Scorecard, which perspective is typically associated with the indicator “annual training hours per employee”?",
+          "options": [
+            "Learning and growth, which deals with employee competencies, information systems, and the climate for innovation.",
+            "Customer, which measures satisfaction, retention, and market share in the segments where the organization operates.",
+            "Internal process, which measures the quality, cycle time, and efficiency of activities critical to delivering value.",
+            "Financial, which measures economic outcomes such as profitability, return on investment, and revenue growth."
+          ],
+          "explanation": "Employee training belongs to the learning and growth perspective, which treats people, systems, and culture as foundations for future performance. The financial perspective measures economic outcomes. The customer perspective measures satisfaction and retention. The internal process perspective measures quality and cycle time. Training hours are an indicator of capacity rather than of outcomes, customers, or processes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el Cuadro de Mando Integral, ¿con qué perspectiva suele asociarse el indicador «horas anuales de capacitación por empleado»?",
+          "options": [
+            "Aprendizaje y crecimiento, que se ocupa de las competencias de las personas, los sistemas de información y el clima para la innovación.",
+            "Clientes, que mide la satisfacción, la retención y la cuota de mercado en los segmentos en los que opera la organización.",
+            "Procesos internos, que mide la calidad, el tiempo de ciclo y la eficiencia de las actividades críticas para entregar valor.",
+            "Financiera, que mide los resultados económicos, como la rentabilidad, el rendimiento de la inversión y el crecimiento de los ingresos."
+          ],
+          "explanation": "La capacitación del personal es propia de la perspectiva de aprendizaje y crecimiento, que reúne a las personas, los sistemas y la cultura como bases del desempeño futuro. La perspectiva financiera mide los resultados económicos. La de clientes mide la satisfacción y la retención. La de procesos internos mide la calidad y el tiempo de ciclo. Las horas de capacitación son un indicador de capacidad, no de resultados, clientes ni procesos."
+        }
+      ]
+    },
+    {
+      "question_id": "28763bcc-81fe-ee48-2aa8-316c67797804",
+      "source_hash": "bcf658da74018911bd1ca4d9781b3270",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_geral",
+      "correct_index": 0,
+      "source": {
+        "prompt": "No modelo de oito etapas de John Kotter para liderar mudanças, a primeira etapa, anterior à formação da coalizão e à definição da visão, consiste em",
+        "options": [
+          "estabelecer um senso de urgência, mostrando às pessoas a necessidade da mudança",
+          "ancorar as novas abordagens na cultura, para que se tornem parte do modo de trabalhar",
+          "comunicar a visão da mudança, de modo repetido e por meio de ações coerentes",
+          "gerar vitórias de curto prazo, para demonstrar que a mudança já produz resultados"
+        ],
+        "explanation": "Para Kotter, a mudança começa com a criação de um senso de urgência, que mobiliza as pessoas a sair da acomodação. Seguem-se a coalizão orientadora, a visão e estratégia, a comunicação da visão, a remoção de obstáculos, as vitórias de curto prazo, a consolidação dos ganhos e, por fim, a ancoragem na cultura. As demais alternativas descrevem etapas posteriores."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In John Kotter's eight-step model for leading change, what is the first step, before forming a coalition and defining the vision?",
+          "options": [
+            "establish a sense of urgency by showing people why change is needed",
+            "anchor the new approaches in the culture so they become part of the way people work",
+            "communicate the vision for change repeatedly and through consistent actions",
+            "generate short-term wins to demonstrate that the change is already producing results"
+          ],
+          "explanation": "For Kotter, change begins with creating a sense of urgency that moves people out of complacency. Then come the guiding coalition, vision and strategy, communication of the vision, removal of obstacles, short-term wins, consolidation of gains, and finally anchoring the changes in the culture. The other options describe later steps."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el modelo de ocho etapas de John Kotter para liderar el cambio, ¿en qué consiste la primera etapa, anterior a la formación de la coalición y a la definición de la visión?",
+          "options": [
+            "establecer un sentido de urgencia y mostrar a las personas la necesidad del cambio",
+            "afianzar los nuevos enfoques en la cultura para que se integren en la forma de trabajar",
+            "comunicar la visión del cambio de manera reiterada y mediante acciones coherentes",
+            "generar logros a corto plazo para demostrar que el cambio ya produce resultados"
+          ],
+          "explanation": "Para Kotter, el cambio comienza por crear un sentido de urgencia que movilice a las personas para salir de la complacencia. Le siguen la coalición orientadora, la visión y la estrategia, la comunicación de la visión, la eliminación de obstáculos, los logros a corto plazo, la consolidación de los avances y, por último, su afianzamiento en la cultura. Las demás opciones describen etapas posteriores."
+        }
+      ]
+    },
+    {
+      "question_id": "0d5ffa9c-01c1-a101-ae54-824faf571838",
+      "source_hash": "fc1c89814c699e4ec4e12fe61313bd99",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_geral",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma empresa tem custos fixos mensais de R$ 120.000, preço de venda unitário de R$ 50 e custo variável unitário de R$ 30. Para fins de planejamento, o ponto de equilíbrio operacional, em unidades por mês, é de",
+        "options": [
+          "2.400 unidades, quantidade obtida ao dividir os custos fixos pelo preço de venda unitário",
+          "6.000 unidades, quantidade em que a margem de contribuição total cobre os custos fixos",
+          "4.000 unidades, quantidade obtida ao dividir os custos fixos pelo custo variável unitário",
+          "1.500 unidades, quantidade obtida ao dividir os custos fixos pela soma de preço e custo variável"
+        ],
+        "explanation": "Ponto de equilíbrio = custos fixos / margem de contribuição unitária. A margem é 50 − 30 = 20, logo 120.000 / 20 = 6.000 unidades. Dividir pelo preço (2.400) ignora o custo variável; dividir pelo custo variável (4.000) ignora a receita; dividir pela soma 80 (1.500) usa uma soma que não tem significado econômico."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company has monthly fixed costs of R$ 120,000, a selling price of R$ 50 per unit, and a variable cost of R$ 30 per unit. For planning purposes, what is its operating break-even point in units per month?",
+          "options": [
+            "2,400 units, found by dividing fixed costs by the selling price per unit",
+            "6,000 units, the quantity at which total contribution margin covers fixed costs",
+            "4,000 units, found by dividing fixed costs by the variable cost per unit",
+            "1,500 units, found by dividing fixed costs by the sum of price and variable cost"
+          ],
+          "explanation": "Break-even point = fixed costs / contribution margin per unit. The margin is 50 − 30 = 20, so 120,000 / 20 = 6,000 units. Dividing by the selling price (2,400) ignores variable cost. Dividing by variable cost (4,000) ignores revenue. Dividing by the sum of 80 (1,500) uses a sum that has no economic meaning."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa tiene costos fijos mensuales de R$ 120.000, un precio de venta unitario de R$ 50 y un costo variable unitario de R$ 30. A efectos de planificación, ¿cuál es su punto de equilibrio operativo en unidades por mes?",
+          "options": [
+            "2.400 unidades, cantidad obtenida al dividir los costos fijos por el precio de venta unitario",
+            "6.000 unidades, cantidad en la que el margen de contribución total cubre los costos fijos",
+            "4.000 unidades, cantidad obtenida al dividir los costos fijos por el costo variable unitario",
+            "1.500 unidades, cantidad obtenida al dividir los costos fijos por la suma del precio y el costo variable"
+          ],
+          "explanation": "Punto de equilibrio = costos fijos / margen de contribución unitario. El margen es 50 − 30 = 20, así que 120.000 / 20 = 6.000 unidades. Dividir por el precio (2.400) ignora el costo variable. Dividir por el costo variable (4.000) ignora los ingresos. Dividir por la suma de 80 (1.500) utiliza una suma que carece de sentido económico."
+        }
+      ]
+    },
+    {
+      "question_id": "56c7b8e4-1301-b3fa-4eab-20d78a6f05fb",
+      "source_hash": "ec998498294253a5bb0b2046507e015e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_geral",
+      "correct_index": 2,
+      "source": {
+        "prompt": "O orçamento previsto de um setor para o trimestre era R$ 80.000, e o gasto realizado foi de R$ 92.000. O desvio orçamentário, em relação ao previsto, é de",
+        "options": [
+          "15% abaixo do orçado, desvio favorável em relação ao padrão",
+          "12% acima do orçado, desvio calculado em milhares de reais",
+          "15% acima do orçado, desvio desfavorável em relação ao padrão",
+          "13% acima do orçado, desvio calculado sobre o valor realizado"
+        ],
+        "explanation": "O desvio é (realizado − previsto) / previsto = (92.000 − 80.000) / 80.000 = 15%, acima do orçado, portanto desfavorável (gastou-se mais que o previsto). Calcular sobre o realizado dá cerca de 13%, base errada para medir desvio do padrão. Os 12 mil são o desvio em valor, e não em porcentagem. Dizer 'abaixo do orçado' inverte o sentido, pois o gasto superou o previsto."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A department's quarterly budget was R$ 80,000, and actual spending was R$ 92,000. What is the variance relative to the budgeted amount?",
+          "options": [
+            "15% below budget, a favorable variance against the benchmark",
+            "12% over budget, a variance calculated in thousands of reais",
+            "15% over budget, an unfavorable variance against the benchmark",
+            "13% over budget, a variance calculated using actual spending as the base"
+          ],
+          "explanation": "The variance is (actual − budgeted) / budgeted = (92,000 − 80,000) / 80,000 = 15%, over budget and therefore unfavorable because spending exceeded the plan. Using actual spending as the base gives about 13%, but this is the wrong base for measuring variance from the benchmark. The 12 thousand is the variance in currency units, rather than as a percentage. Saying “below budget” reverses the direction because spending exceeded the budget."
+        },
+        {
+          "locale": "es",
+          "prompt": "El presupuesto trimestral de un área era de R$ 80.000 y el gasto real fue de R$ 92.000. ¿Cuál es la desviación con respecto a lo presupuestado?",
+          "options": [
+            "15% por debajo del presupuesto, una desviación favorable con respecto al valor de referencia",
+            "12% por encima del presupuesto, una desviación calculada en miles de reales",
+            "15% por encima del presupuesto, una desviación desfavorable con respecto al valor de referencia",
+            "13% por encima del presupuesto, una desviación calculada sobre el gasto real"
+          ],
+          "explanation": "La desviación es (real − previsto) / previsto = (92.000 − 80.000) / 80.000 = 15%, por encima de lo presupuestado y, por tanto, desfavorable, pues se gastó más de lo previsto. Calcularla sobre el gasto real da cerca del 13%, pero esa base es incorrecta para medir la desviación con respecto al valor de referencia. Los 12 mil son la desviación en dinero y no en porcentaje. Decir «por debajo del presupuesto» invierte el sentido porque se superó el gasto previsto."
+        }
+      ]
+    },
+    {
+      "question_id": "bb964cfc-40dd-2944-8a12-ad8b2148001f",
+      "source_hash": "78d90b1a4cb413a6bd22f8bd26ffa908",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_geral",
+      "correct_index": 1,
+      "source": {
+        "prompt": "No modelo de Edgar Schein, a cultura organizacional se manifesta em três níveis. O layout dos escritórios, o código de vestimenta e os logotipos de uma empresa correspondem ao nível dos",
+        "options": [
+          "pressupostos básicos, que são crenças inconscientes aceitas como verdade pelo grupo",
+          "artefatos, que são as manifestações visíveis, de fácil observação e difícil interpretação",
+          "valores éticos, que são os padrões legais exigidos de todas as organizações do mercado",
+          "valores expostos, que são as estratégias, metas e filosofias declaradas pela organização"
+        ],
+        "explanation": "Para Schein, artefatos são o nível visível: ambiente físico, vestimenta, símbolos, rituais e linguagem, fáceis de observar e difíceis de decifrar. Valores expostos são as justificativas e filosofias declaradas. Pressupostos básicos são as crenças tácitas que sustentam tudo. 'Valores éticos' como padrão legal não é um dos níveis do modelo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In Edgar Schein's model, organizational culture is expressed at three levels. Which level includes a company's office layout, dress code, and logos?",
+          "options": [
+            "basic assumptions, which are unconscious beliefs the group accepts as true",
+            "artifacts, which are visible manifestations that are easy to observe and hard to interpret",
+            "ethical values, which are legal standards required of all organizations in the market",
+            "espoused values, which are the strategies, goals, and philosophies declared by the organization"
+          ],
+          "explanation": "For Schein, artifacts are the visible level: physical surroundings, clothing, symbols, rituals, and language, which are easy to observe and difficult to decipher. Espoused values are stated rationales and philosophies. Basic assumptions are tacit beliefs that underpin everything. “Ethical values” as a legal standard are outside the three levels of the model."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el modelo de Edgar Schein, la cultura organizacional se manifiesta en tres niveles. ¿A qué nivel corresponden la distribución de las oficinas, el código de vestimenta y los logotipos de una empresa?",
+          "options": [
+            "supuestos básicos, que son creencias inconscientes que el grupo acepta como verdaderas",
+            "artefactos, que son manifestaciones visibles, fáciles de observar y difíciles de interpretar",
+            "valores éticos, que son los estándares legales exigidos a todas las organizaciones del mercado",
+            "valores declarados, que son las estrategias, metas y filosofías que enuncia la organización"
+          ],
+          "explanation": "Para Schein, los artefactos son el nivel visible: el entorno físico, la vestimenta, los símbolos, los rituales y el lenguaje, fáciles de observar y difíciles de descifrar. Los valores declarados son las justificaciones y filosofías expresadas. Los supuestos básicos son las creencias tácitas que sostienen todo lo demás. Los «valores éticos» como estándar legal no son un nivel del modelo."
+        }
+      ]
+    },
+    {
+      "question_id": "d0d8f509-e405-a4da-ce0b-6f917d61dc78",
+      "source_hash": "1c0f0ea0c5eb48daef9471d8612b7f56",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_geral",
+      "correct_index": 2,
+      "source": {
+        "prompt": "No ciclo PDCA de melhoria contínua, uma equipe compara os resultados de um piloto com as metas previstas no plano para decidir se o novo procedimento deve ser padronizado. Essa comparação corresponde à etapa",
+        "options": [
+          "Plan (planejar), que define objetivos, metas e métodos a serem utilizados",
+          "Do (executar), que aplica o plano de forma controlada e coleta dados",
+          "Check (verificar), que confronta resultados obtidos e metas planejadas",
+          "Act (agir), que padroniza o que deu certo ou corrige as causas dos desvios"
+        ],
+        "explanation": "No PDCA, 'Check' é a etapa de verificação: confrontar os resultados obtidos com os planejados. 'Plan' define objetivos e métodos; 'Do' executa o plano e coleta dados; 'Act' age com base na verificação, padronizando o que funcionou ou corrigindo as causas. O caso descreve a comparação entre resultado e meta, que é a verificação."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the PDCA continuous improvement cycle, a team compares the results of a pilot with the targets in the plan to decide whether to standardize the new procedure. Which step does this comparison correspond to?",
+          "options": [
+            "Plan, which sets the objectives and targets and defines the methods to use",
+            "Do, which implements the plan under controlled conditions and collects data",
+            "Check, which compares actual results with planned targets",
+            "Act, which standardizes what worked or addresses the causes of deviations"
+          ],
+          "explanation": "In PDCA, “Check” is the verification step, when actual and planned results are compared. “Plan” defines objectives and methods. “Do” implements the plan and collects data. “Act” uses the findings from verification to standardize what worked or correct the root causes of deviations. Here the team compares the result with the target, which is verification."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el ciclo PDCA de mejora continua, un equipo compara los resultados de una prueba piloto con las metas previstas en el plan para decidir si debe estandarizar el nuevo procedimiento. ¿A qué etapa corresponde esta comparación?",
+          "options": [
+            "Plan (planificar), que establece los objetivos, las metas y los métodos que se utilizarán",
+            "Do (ejecutar), que aplica el plan de forma controlada y recopila datos",
+            "Check (verificar), que compara los resultados obtenidos con las metas previstas",
+            "Act (actuar), que estandariza lo que funcionó o corrige las causas de las desviaciones"
+          ],
+          "explanation": "En el PDCA, «Check» es la etapa de verificación, en la que se comparan los resultados obtenidos y los previstos. «Plan» define los objetivos y los métodos. «Do» ejecuta el plan y recopila datos. «Act» parte de la verificación para estandarizar lo que funcionó o corregir las causas. El caso describe la comparación entre el resultado y la meta, que corresponde a la verificación."
+        }
+      ]
+    },
+    {
+      "question_id": "87e7e040-214b-c435-478d-0d0f7627a4eb",
+      "source_hash": "6188a91bc6de5580ea1caf17891e69a3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_geral",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Segundo a teoria dos dois fatores de Herzberg, qual afirmação sobre salário e condições físicas de trabalho está correta?",
+        "options": [
+          "São fatores motivacionais: sua presença eleva a satisfação de forma duradoura e dispensa qualquer ação de enriquecimento do cargo.",
+          "Formam, com o reconhecimento e a responsabilidade, um único contínuo, em que mais salário gera satisfação na mesma proporção.",
+          "São fatores higiênicos: sua ausência gera insatisfação, mas sua melhoria apenas evita a insatisfação, sem produzir motivação duradoura.",
+          "São fatores intrínsecos ao conteúdo do cargo, e por isso sua melhoria é o meio mais eficaz de aumentar a motivação para a tarefa."
+        ],
+        "explanation": "Para Herzberg, salário e condições físicas são fatores higiênicos, ligados ao contexto do trabalho: faltando, geram insatisfação; presentes, apenas a evitam. A motivação vem de fatores motivacionais, como realização e reconhecimento. Chamá-los de motivacionais inverte a teoria. A tese de um contínuo único contradiz a ideia de dois fatores independentes. Dizer que são intrínsecos ao cargo confunde contexto com conteúdo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "According to Herzberg's two-factor theory, which statement about salary and physical working conditions is correct?",
+          "options": [
+            "They are motivators: their presence increases satisfaction in the long term and makes job enrichment unnecessary.",
+            "Together with recognition and responsibility, they form a single continuum on which higher pay produces a proportional increase in satisfaction.",
+            "They are hygiene factors: their absence causes dissatisfaction, but improving them only prevents dissatisfaction without producing lasting motivation.",
+            "They are factors intrinsic to job content, so improving them is the most effective way to increase motivation for the task."
+          ],
+          "explanation": "For Herzberg, salary and physical conditions are hygiene factors, which concern the job context. Their absence causes dissatisfaction, while their presence merely prevents it. Motivation comes from motivators such as achievement and recognition. Calling them motivators reverses the theory. A single continuum contradicts the idea of two independent factors. Calling them intrinsic to the job confuses context with content."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según la teoría de los dos factores de Herzberg, ¿qué afirmación sobre el salario y las condiciones físicas de trabajo es correcta?",
+          "options": [
+            "Son factores motivacionales: su presencia eleva la satisfacción de forma duradera y hace innecesaria cualquier acción de enriquecimiento del puesto.",
+            "Forman, junto con el reconocimiento y la responsabilidad, un solo continuo en el que un mayor salario produce satisfacción en la misma proporción.",
+            "Son factores higiénicos: su ausencia genera insatisfacción, pero mejorarlos solo evita la insatisfacción, sin producir motivación duradera.",
+            "Son factores intrínsecos al contenido del puesto, por lo que mejorarlos es la manera más eficaz de aumentar la motivación para la tarea."
+          ],
+          "explanation": "Para Herzberg, el salario y las condiciones físicas son factores higiénicos vinculados al contexto laboral. Si faltan, generan insatisfacción, y si están presentes, solo la evitan. La motivación proviene de factores motivacionales como el logro y el reconocimiento. Llamarlos motivacionales invierte la teoría. Un solo continuo contradice la idea de dos factores independientes. Decir que son intrínsecos al puesto confunde el contexto con el contenido."
+        }
+      ]
+    },
+    {
+      "question_id": "c4c1b8ad-e928-eeca-713c-e7a9b80b28e3",
+      "source_hash": "a1cdd0f19260e91d1f219480a8a47575",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "adm_geral",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma empresa de eletrodomésticos opera com grande escala, controle rigoroso de custos e margens estreitas, e vende pelo menor preço do setor para um mercado amplo. Entre as estratégias genéricas de Porter, essa empresa adota a de",
+        "options": [
+          "enfoque em diferenciação, que busca vantagem competitiva por produtos exclusivos a um nicho",
+          "liderança em custo, que busca vantagem competitiva por meio da eficiência e do preço baixo",
+          "diferenciação, que busca vantagem competitiva por meio de atributos percebidos como únicos",
+          "enfoque em custo, que busca vantagem competitiva atendendo a um segmento estreito do mercado"
+        ],
+        "explanation": "Escala, controle de custos e menor preço para mercado amplo caracterizam a liderança em custo. Diferenciação exigiria atributos únicos, que sustentam preço-prêmio. As estratégias de enfoque (em custo ou em diferenciação) pressupõem alvo restrito, um segmento ou nicho; no caso, o mercado é amplo, o que as descarta."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An appliance company operates at a large scale, keeps tight control of costs, and runs on thin margins. It charges the lowest price in the industry and sells to a broad market. Which of Porter's generic strategies is it using?",
+          "options": [
+            "differentiation focus, which seeks a competitive advantage by offering distinctive products to a niche",
+            "cost leadership, which seeks a competitive advantage through efficiency and low prices",
+            "differentiation, which seeks a competitive advantage through attributes perceived as unique",
+            "cost focus, which seeks a competitive advantage by serving a narrow segment of the market"
+          ],
+          "explanation": "Scale, cost control, and the lowest price in a broad market characterize cost leadership. Differentiation would require unique attributes that support a premium price. Focus strategies, whether cost focus or differentiation focus, target a narrow segment or niche. The market in this case is broad, which rules them out."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa de electrodomésticos opera a gran escala, controla sus costos rigurosamente, tiene márgenes estrechos y vende al precio más bajo del sector en un mercado amplio. ¿Cuál de las estrategias genéricas de Porter adopta?",
+          "options": [
+            "enfoque en diferenciación, que busca una ventaja competitiva al ofrecer productos exclusivos a un nicho",
+            "liderazgo en costos, que busca una ventaja competitiva mediante la eficiencia y los precios bajos",
+            "diferenciación, que busca una ventaja competitiva mediante atributos percibidos como únicos",
+            "enfoque en costos, que busca una ventaja competitiva al atender un segmento estrecho del mercado"
+          ],
+          "explanation": "La escala, el control de costos y el precio más bajo en un mercado amplio caracterizan el liderazgo en costos. La diferenciación exigiría atributos únicos que justifiquen un precio superior. Las estrategias de enfoque, tanto en costos como en diferenciación, se dirigen a un segmento estrecho o nicho. En el caso descrito, el mercado es amplio, lo que las descarta."
+        }
+      ]
+    }
+  ]
+}

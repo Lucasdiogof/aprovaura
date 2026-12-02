@@ -1,6 +1,6 @@
 {
   "batch_id": "work-familias-modelos",
-  "status": "draft_pending_independent_review",
+  "status": "reviewed_for_import",
   "source": "Supabase public.servable_questions",
   "source_project": "cesuqfgrtcitatxvokez",
   "notes": "Nove questões de raciocínio lógico com gabaritos recalculados. Itens de L018/L019 ausentes. Revisão independente pendente.",
@@ -39,7 +39,7 @@
         },
         {
           "locale": "es",
-          "prompt": "Se rompió una ventana del laboratorio, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Foi Diego\"; Bruno dice: \"Fui yo\"; Carla dice: \"Foi Diego\"; Diego dice: \"Foi Carla\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
+          "prompt": "Se rompió una ventana del laboratorio, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Fue Diego\"; Bruno dice: \"Fui yo\"; Carla dice: \"Fue Diego\"; Diego dice: \"Fue Carla\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
           "options": [
             "Diego",
             "Bruno",
@@ -81,7 +81,7 @@
         },
         {
           "locale": "es",
-          "prompt": "Desapareció un pastel de la sala de descanso de la oficina, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Fui yo\"; Bruno dice: \"Foi Carla\"; Carla dice: \"Foi Bruno\"; Diego dice: \"Foi Ana\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
+          "prompt": "Desapareció un pastel de la sala de descanso de la oficina, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Fui yo\"; Bruno dice: \"Fue Carla\"; Carla dice: \"Fue Bruno\"; Diego dice: \"Fue Ana\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
           "options": [
             "Diego",
             "Ana",
@@ -123,7 +123,7 @@
         },
         {
           "locale": "es",
-          "prompt": "Se borró un archivo confidencial del servidor de la empresa, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Foi Carla\"; Bruno dice: \"Fui yo\"; Carla dice: \"Foi Diego\"; Diego dice: \"Foi Bruno\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
+          "prompt": "Se borró un archivo confidencial del servidor de la empresa, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Fue Carla\"; Bruno dice: \"Fui yo\"; Carla dice: \"Fue Diego\"; Diego dice: \"Fue Bruno\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
           "options": [
             "Carla",
             "Bruno",
@@ -165,7 +165,7 @@
         },
         {
           "locale": "es",
-          "prompt": "Se rompió una ventana del laboratorio, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Foi Bruno\"; Bruno dice: \"Foi Ana\"; Carla dice: \"Foi Diego\"; Diego dice: \"Fui yo\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
+          "prompt": "Se rompió una ventana del laboratorio, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Fue Bruno\"; Bruno dice: \"Fue Ana\"; Carla dice: \"Fue Diego\"; Diego dice: \"Fui yo\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
           "options": [
             "Diego",
             "Bruno",
@@ -207,7 +207,7 @@
         },
         {
           "locale": "es",
-          "prompt": "Desapareció un pastel de la sala de descanso de la oficina, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Foi Bruno\"; Bruno dice: \"Fui yo\"; Carla dice: \"Fui yo\"; Diego dice: \"Fui yo\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
+          "prompt": "Desapareció un pastel de la sala de descanso de la oficina, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Fue Bruno\"; Bruno dice: \"Fui yo\"; Carla dice: \"Fui yo\"; Diego dice: \"Fui yo\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
           "options": [
             "Bruno",
             "Carla",
@@ -249,7 +249,7 @@
         },
         {
           "locale": "es",
-          "prompt": "Se borró un archivo confidencial del servidor de la empresa, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Foi Bruno\"; Bruno dice: \"Foi Carla\"; Carla dice: \"Foi Ana\"; Diego dice: \"Foi Ana\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
+          "prompt": "Se borró un archivo confidencial del servidor de la empresa, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Fue Bruno\"; Bruno dice: \"Fue Carla\"; Carla dice: \"Fue Ana\"; Diego dice: \"Fue Ana\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
           "options": [
             "Carla",
             "Ana",
@@ -291,7 +291,7 @@
         },
         {
           "locale": "es",
-          "prompt": "Desapareció un pastel de la sala de descanso de la oficina, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Foi Carla\"; Bruno dice: \"Foi Diego\"; Carla dice: \"Foi Diego\"; Diego dice: \"Foi Bruno\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
+          "prompt": "Desapareció un pastel de la sala de descanso de la oficina, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Fue Carla\"; Bruno dice: \"Fue Diego\"; Carla dice: \"Fue Diego\"; Diego dice: \"Fue Bruno\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
           "options": [
             "Carla",
             "Ana",
@@ -333,7 +333,7 @@
         },
         {
           "locale": "es",
-          "prompt": "Se rompió una ventana del laboratorio, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Fui yo\"; Bruno dice: \"Foi Diego\"; Carla dice: \"Foi Ana\"; Diego dice: \"Foi Bruno\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
+          "prompt": "Se rompió una ventana del laboratorio, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Fui yo\"; Bruno dice: \"Fue Diego\"; Carla dice: \"Fue Ana\"; Diego dice: \"Fue Bruno\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
           "options": [
             "Diego",
             "Bruno",
@@ -375,7 +375,7 @@
         },
         {
           "locale": "es",
-          "prompt": "Se borró un archivo confidencial del servidor de la empresa, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Fui yo\"; Bruno dice: \"Foi Diego\"; Carla dice: \"Fui yo\"; Diego dice: \"Foi Carla\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
+          "prompt": "Se borró un archivo confidencial del servidor de la empresa, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Fui yo\"; Bruno dice: \"Fue Diego\"; Carla dice: \"Fui yo\"; Diego dice: \"Fue Carla\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
           "options": [
             "Bruno",
             "Carla",

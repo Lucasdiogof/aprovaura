@@ -1,6 +1,6 @@
 {
   "batch_id": "work-tech-l20-b",
-  "status": "draft_pending_independent_review",
+  "status": "reviewed_for_import",
   "source": "Supabase public.servable_questions; recovered EN from L020",
   "source_project": "cesuqfgrtcitatxvokez",
   "count": 18,
@@ -271,7 +271,7 @@
       "translations": [
         {
           "locale": "en",
-          "prompt": "A warehouse robot learns to choose routes by trial and error: it earns points when it delivers quickly and loses points when it collides, with no prior examples of the correct route. This paradigm is",
+          "prompt": "A warehouse robot learns to choose routes by trial and error: it earns points when it delivers quickly and loses points when it collides, with no prior examples of the correct route. This paradigm is known as",
           "options": [
             "unsupervised learning, in which structure is sought without labels",
             "supervised learning, in which there are examples with the correct answer",
@@ -315,7 +315,7 @@
           "prompt": "Dropout, used in deep neural networks, is a technique that",
           "options": [
             "normalizes the inputs of each layer to zero mean and unit variance during training",
-            "randomly deactivates part of the neurons at each training step, reducing overfitting",
+            "randomly deactivates some of the neurons at each training step, reducing overfitting",
             "permanently removes, after training, the layers with the worst validation performance",
             "enlarges the training set through transformations applied to the original images"
           ],
@@ -744,5 +744,6 @@
         }
       ]
     }
-  ]
+  ],
+  "skipped": []
 }

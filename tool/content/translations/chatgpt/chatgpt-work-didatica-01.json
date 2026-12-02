@@ -1,0 +1,599 @@
+{
+  "batch_id": "chatgpt-work-didatica-01",
+  "status": "reviewed_for_import",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "count": 14,
+  "translations_count": 28,
+  "questions": [
+    {
+      "question_id": "01a95713-1e7e-eb6b-e232-9cd979bf6f56",
+      "subject": "didatica",
+      "family": "didatica",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um professor chega à sala, expõe o conteúdo, pede que os alunos copiem e recita as respostas que devem memorizar, sem considerar suas experiências. Para a pedagogia de Paulo Freire, essa relação corresponde à",
+        "options": [
+          "educação bancária, em que o professor deposita conteúdos e o aluno é receptor passivo",
+          "educação libertadora, em que o aluno é sujeito do próprio processo de aprender",
+          "educação dialógica, em que professor e aluno constroem o conhecimento pelo diálogo",
+          "educação problematizadora, em que a realidade do aluno orienta a análise crítica"
+        ],
+        "explanation": "Na educação bancária, o professor transfere conteúdos e o aluno os recebe passivamente, sem considerar sua experiência. A educação dialógica, a problematizadora e a libertadora são as propostas freireanas opostas, nas quais professor e aluno constroem o conhecimento a partir da realidade e do diálogo."
+      },
+      "source_hash": "17e46b5992d00fdaef977270a01a736c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A teacher comes into the classroom, presents the material, asks the students to copy it, and recites the answers they must memorize, without considering their experiences. In Paulo Freire's pedagogy, this relationship corresponds to",
+          "options": [
+            "banking education, in which the teacher deposits content and the student is a passive recipient",
+            "liberating education, in which the student takes an active role in their own learning",
+            "dialogic education, in which teacher and student build knowledge through dialogue",
+            "problem-posing education, in which the student's reality guides critical analysis"
+          ],
+          "explanation": "In banking education, the teacher transfers content and the student receives it passively, with no consideration for their experience. Dialogic, problem-posing, and liberating education are Freire's opposing approaches, in which teacher and student build knowledge through dialogue grounded in their reality."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un profesor llega al aula, expone el contenido, pide a los estudiantes que lo copien y recita las respuestas que deben memorizar, sin tener en cuenta sus experiencias. Para la pedagogía de Paulo Freire, esta relación corresponde a la",
+          "options": [
+            "educación bancaria, en la que el profesor deposita contenidos y el estudiante es un receptor pasivo",
+            "educación liberadora, en la que el estudiante es sujeto de su propio proceso de aprendizaje",
+            "educación dialógica, en la que profesor y estudiante construyen el conocimiento mediante el diálogo",
+            "educación problematizadora, en la que la realidad del estudiante orienta el análisis crítico"
+          ],
+          "explanation": "En la educación bancaria, el profesor transmite contenidos y el estudiante los recibe de forma pasiva, sin que se tenga en cuenta su experiencia. La educación dialógica, la problematizadora y la liberadora son las propuestas freireanas opuestas, en las que profesor y estudiante construyen el conocimiento a partir de la realidad y del diálogo."
+        }
+      ]
+    },
+    {
+      "question_id": "02224f9a-a88e-ed00-54db-cb39cdf3c858",
+      "subject": "didatica",
+      "family": "didatica",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Ao utilizar a dramatização (role-playing) como estratégia, o cuidado necessário para que ela gere aprendizagem é:",
+        "options": [
+          "propor a encenação como momento de descontração, sem vínculo explícito com os objetivos da aula",
+          "avaliar a qualidade artística da cena, pois a desenvoltura indica a aprendizagem",
+          "escolher os alunos mais desinibidos para os papéis, para garantir que a cena seja bem executada",
+          "conduzir, após a encenação, um momento de discussão e sistematização dos conceitos envolvidos"
+        ],
+        "explanation": "A encenação cria experiência, mas só se converte em aprendizagem quando o professor conduz a reflexão e sistematiza os conceitos vivenciados. Usá-la como descontração sem relação com os objetivos a desvincula da disciplina. Restringir os papéis aos mais desinibidos exclui justamente quem mais ganharia com a experiência de assumir outras perspectivas. Avaliar a qualidade artística confunde desempenho cênico com aprendizagem, que precisa ser verificada em relação aos conceitos trabalhados."
+      },
+      "source_hash": "9f5ff2f0a706930e518b0a81c7c3e907",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "When using role-playing as a teaching strategy, what is necessary to ensure that it leads to learning?",
+          "options": [
+            "offer the role-play as a lighthearted break with no explicit connection to the lesson objectives",
+            "assess the artistic quality of the scene, because confidence in acting indicates learning",
+            "give the roles to the most outgoing students to ensure the scene is well performed",
+            "lead a discussion after the role-play and help students organize the concepts involved"
+          ],
+          "explanation": "Role-playing creates an experience, but it becomes learning only when the teacher guides reflection and helps students organize the concepts they encountered. Using it merely as a break, with no link to the objectives, disconnects it from the subject. Giving roles only to outgoing students excludes the very students who would benefit most from taking on other perspectives. Judging artistic quality confuses acting performance with learning, which should be assessed in relation to the concepts covered."
+        },
+        {
+          "locale": "es",
+          "prompt": "Al utilizar la dramatización (role-playing) como estrategia, ¿qué se debe hacer para que genere aprendizaje?",
+          "options": [
+            "proponer la dramatización como un momento de distensión, sin un vínculo explícito con los objetivos de la clase",
+            "evaluar la calidad artística de la escena, pues la desenvoltura indica que hubo aprendizaje",
+            "asignar los papeles a los estudiantes más desinhibidos para garantizar que la escena esté bien interpretada",
+            "dirigir, después de la dramatización, un momento de discusión y sistematización de los conceptos abordados"
+          ],
+          "explanation": "La dramatización genera una experiencia, pero solo se convierte en aprendizaje cuando el profesor guía la reflexión y sistematiza los conceptos experimentados. Usarla como distracción sin relación con los objetivos la desvincula de la asignatura. Reservar los papeles a los más desinhibidos excluye precisamente a quienes más se beneficiarían de asumir otras perspectivas. Evaluar la calidad artística confunde el desempeño escénico con el aprendizaje, que debe comprobarse en relación con los conceptos trabajados."
+        }
+      ]
+    },
+    {
+      "question_id": "06bfee31-2410-2e6f-f75c-272053f2dc4e",
+      "subject": "didatica",
+      "family": "didatica",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um professor apresenta vários exemplos particulares de substâncias que conduzem eletricidade e pede que os alunos, comparando-os, formulem uma regra geral. O raciocínio que orienta essa estratégia é:",
+        "options": [
+          "memorístico, pois exige que os alunos decorem os exemplos na ordem em que foram apresentados",
+          "indutivo, pois parte de casos particulares observados pelos alunos para chegar a uma generalização",
+          "dedutivo, pois parte de uma lei geral previamente enunciada e a aplica a casos particulares",
+          "expositivo, pois o professor enuncia a regra antes de qualquer exemplo apresentado aos alunos"
+        ],
+        "explanation": "No método indutivo os alunos observam casos particulares e, por comparação, constroem a generalização. O dedutivo faz o caminho inverso, da regra geral para os casos. Não se trata de memorização, pois o aluno compara e elabora. Também não é exposição, porque a regra é construída ao final, e não anunciada antes dos exemplos."
+      },
+      "source_hash": "07ac105ddf69d11070ffbd07443e95aa",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A teacher presents several specific examples of substances that conduct electricity and asks students to compare them and formulate a general rule. The reasoning behind this strategy is",
+          "options": [
+            "rote-based, because it requires students to memorize the examples in the order in which they were presented",
+            "inductive, because it starts from particular cases observed by the students to arrive at a generalization",
+            "deductive, because it starts with an established general law and applies it to particular cases",
+            "expository, because the teacher states the rule before presenting any examples"
+          ],
+          "explanation": "In the inductive method, students observe particular cases and compare them to reach a generalization. Deduction goes in the opposite direction, from a general rule to specific cases. It is not memorization because students compare the examples and work out a rule. It is not exposition either because they formulate the rule at the end rather than hearing it before the examples."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un profesor presenta varios ejemplos particulares de sustancias que conducen la electricidad y pide a los estudiantes que los comparen y formulen una regla general. El razonamiento que orienta esta estrategia es",
+          "options": [
+            "memorístico, porque exige que los estudiantes memoricen los ejemplos en el orden en que se presentaron",
+            "inductivo, porque parte de casos particulares observados por los estudiantes para llegar a una generalización",
+            "deductivo, porque parte de una ley general previamente enunciada y la aplica a casos particulares",
+            "expositivo, porque el profesor enuncia la regla antes de presentar cualquier ejemplo a los estudiantes"
+          ],
+          "explanation": "En el método inductivo, los estudiantes observan casos particulares y los comparan para construir una generalización. El método deductivo sigue el camino inverso, de la regla general a los casos particulares. No se trata de memorización, pues el estudiante compara y elabora la regla. Tampoco es exposición, porque la regla se construye al final y no se anuncia antes de los ejemplos."
+        }
+      ]
+    },
+    {
+      "question_id": "084d0d42-0fe7-c6cd-4586-c7c3e0e9be6e",
+      "subject": "didatica",
+      "family": "didatica",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Dois alunos discutem e se agridem verbalmente durante o intervalo. Uma intervenção mediadora do professor consiste em:",
+        "options": [
+          "aplicar de imediato a mesma punição aos dois, sem ouvir as versões, para encerrar o assunto",
+          "afastar os dois da escola até que as famílias resolvam o conflito entre si",
+          "ouvir cada um, ajudá-los a refletir e a construir uma solução que repare a relação",
+          "decidir quem tem razão com base na versão do aluno de melhor desempenho escolar"
+        ],
+        "explanation": "Mediar um conflito é dar voz às partes, promover a reflexão sobre consequências e buscar acordo que repare a relação, com função educativa. Punição idêntica e sem escuta desconsidera o que ocorreu. O desempenho escolar não é critério para julgar o conflito. O afastamento transfere para a família uma situação que a escola deve acompanhar."
+      },
+      "source_hash": "5e30910461bdfc1177c1dc2b41838986",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Two students argue and verbally attack each other during recess. One way for the teacher to mediate is to",
+          "options": [
+            "immediately give both the same punishment without hearing their accounts, to settle the matter",
+            "remove both from school until their families resolve the conflict between themselves",
+            "hear both students out and help them reflect and find a solution that repairs their relationship",
+            "decide who is right based on the account of the student who performs better at school"
+          ],
+          "explanation": "Mediating a conflict means letting both sides speak, encouraging them to reflect on the consequences, and seeking an agreement that repairs the relationship and serves an educational purpose. Giving identical punishments without hearing them out disregards what happened. Academic performance is no basis for judging the conflict. Removing them hands the families a situation that the school should help address."
+        },
+        {
+          "locale": "es",
+          "prompt": "Dos estudiantes discuten y se agreden verbalmente durante el recreo. Una intervención mediadora del profesor consiste en",
+          "options": [
+            "aplicar de inmediato el mismo castigo a ambos, sin escuchar sus versiones, para cerrar el asunto",
+            "apartar a ambos de la escuela hasta que las familias resuelvan el conflicto entre sí",
+            "escuchar a cada uno y ayudarlos a reflexionar y construir una solución que repare la relación",
+            "decidir quién tiene razón según la versión del estudiante con mejor desempeño escolar"
+          ],
+          "explanation": "Mediar en un conflicto implica dar voz a las partes, fomentar la reflexión sobre las consecuencias y buscar un acuerdo que repare la relación y cumpla una función educativa. Aplicar el mismo castigo sin escuchar a los estudiantes pasa por alto lo ocurrido. El desempeño escolar no es un criterio para juzgar el conflicto. Apartarlos transfiere a la familia una situación que debe atender la escuela."
+        }
+      ]
+    },
+    {
+      "question_id": "0a181aab-47c7-1cdc-9424-53f66565da22",
+      "subject": "didatica",
+      "family": "didatica",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma aluna muito tímida quase nunca fala nas discussões coletivas. A estratégia mediadora mais adequada é:",
+        "options": [
+          "exigir que ela fale em todas as aulas diante da turma, para que a repetição reduza a timidez",
+          "comentar com a turma que ela precisa participar mais, para que o grupo a incentive a falar",
+          "avaliar a participação dela só por escrito, sem convidá-la a atividades orais, para preservar seu conforto",
+          "propor formatos graduais, como duplas e pequenos grupos, antes da fala diante de toda a turma"
+        ],
+        "explanation": "A participação pode ser ampliada com etapas que reduzam a exposição e aumentem a segurança, como pares e grupos pequenos antes do grande grupo. Exigir a fala em público de forma sistemática tende a aumentar a ansiedade. Avaliar só por escrito evita o desconforto, mas retira a chance de desenvolver a expressão oral. Expor a aluna diante dos colegas, mesmo com boa intenção, constrange e contraria a relação de confiança."
+      },
+      "source_hash": "acbb9c4fcf6568326c478303ccab3767",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A very shy student seldom speaks in whole-class discussions. The most appropriate way to support her participation is to",
+          "options": [
+            "require her to speak in front of the class in every lesson, so that repetition reduces her shyness",
+            "tell the class she needs to participate more, so the group encourages her to speak",
+            "assess her participation only in writing, without inviting her to speaking activities, to keep her comfortable",
+            "introduce gradually more demanding formats, such as pairs and small groups, before she speaks to the class"
+          ],
+          "explanation": "Participation can grow through steps that reduce how exposed the student feels and build her confidence, such as speaking in pairs and small groups before addressing the class. Repeatedly requiring public speaking tends to heighten anxiety. Assessing her only in writing avoids discomfort but takes away the chance to develop oral communication. Singling her out in front of classmates, even with good intentions, embarrasses her and undermines trust."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una estudiante muy tímida casi nunca habla en las discusiones de toda la clase. La estrategia de mediación más adecuada es",
+          "options": [
+            "exigirle que hable delante de la clase en todas las sesiones para que la repetición reduzca su timidez",
+            "comentar al grupo que necesita participar más para que sus compañeros la animen a hablar",
+            "evaluar su participación solo por escrito, sin invitarla a actividades orales, para que se sienta cómoda",
+            "proponer formatos graduales, como parejas y grupos pequeños, antes de que hable frente a toda la clase"
+          ],
+          "explanation": "La participación puede ampliarse con etapas que reduzcan la exposición y aumenten la seguridad, como participar en parejas y grupos pequeños antes de hablar ante un grupo grande. Exigir que hable en público de manera sistemática tiende a aumentar la ansiedad. Evaluarla solo por escrito evita la incomodidad, pero le quita la oportunidad de desarrollar la expresión oral. Exponerla ante sus compañeros, incluso con buena intención, la incomoda y va en contra de la relación de confianza."
+        }
+      ]
+    },
+    {
+      "question_id": "1351930b-ae03-7d5c-74f1-ac4d2944e735",
+      "subject": "didatica",
+      "family": "didatica",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Na abordagem centrada no aluno de Carl Rogers, o professor atua como facilitador da aprendizagem. Para isso, são atitudes fundamentais",
+        "options": [
+          "empatia, aceitação positiva e autenticidade na relação com os alunos",
+          "avaliação comparativa, ranking de desempenhos e competição entre os alunos",
+          "transmissão do conteúdo, ênfase na memorização e passividade do aluno",
+          "controle rigoroso, ênfase na punição e distanciamento afetivo"
+        ],
+        "explanation": "Para Rogers, o facilitador cria um clima de confiança por meio de empatia, aceitação positiva e autenticidade. Controle rigoroso, punição e distanciamento são o oposto desse clima, a competição e o ranking desviam o foco da aprendizagem pessoal e a transmissão com memorização remete a um ensino diretivo."
+      },
+      "source_hash": "55464bfe8659b8eae7729bdc17812c3c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In Carl Rogers's student-centered approach, the teacher facilitates learning. The following attitudes are essential to this role",
+          "options": [
+            "empathy, positive regard, and genuineness in relationships with students",
+            "comparative assessment, ranking performance, and competition among students",
+            "transmitting content, emphasizing memorization, and keeping students passive",
+            "strict control, an emphasis on punishment, and emotional distance"
+          ],
+          "explanation": "For Rogers, the facilitator builds trust through empathy, positive regard, and genuineness. Strict control, punishment, and emotional distance are the opposite of this climate. Competition and ranking shift the focus away from personal learning, while transmission and memorization are characteristic of directive teaching."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el enfoque centrado en el estudiante de Carl Rogers, el profesor actúa como facilitador del aprendizaje. Para ello, son actitudes fundamentales",
+          "options": [
+            "la empatía, la aceptación positiva y la autenticidad en la relación con los estudiantes",
+            "la evaluación comparativa, la clasificación por desempeño y la competencia entre los estudiantes",
+            "la transmisión de los contenidos, el énfasis en la memorización y la pasividad del estudiante",
+            "el control riguroso, el énfasis en el castigo y el distanciamiento afectivo"
+          ],
+          "explanation": "Para Rogers, el facilitador crea un clima de confianza mediante la empatía, la aceptación positiva y la autenticidad. El control riguroso, el castigo y el distanciamiento son lo opuesto a ese clima. La competencia y la clasificación desvían el foco del aprendizaje personal, y la transmisión basada en la memorización remite a una enseñanza directiva."
+        }
+      ]
+    },
+    {
+      "question_id": "14759c17-1f6a-9186-e77c-0cff8dd16d93",
+      "subject": "didatica",
+      "family": "didatica",
+      "correct_index": 1,
+      "source": {
+        "prompt": "O professor explica passo a passo uma estratégia de resolução, depois propõe que o aluno resolva com dicas pontuais e, aos poucos, reduz as dicas até que ele resolva sozinho. Essa condução ilustra:",
+        "options": [
+          "ensino por modelagem, em que o professor demonstra e o aluno imita sem receber ajuda adicional",
+          "apoio gradual (andaime) na zona de desenvolvimento proximal, com retirada progressiva do auxílio",
+          "avaliação somativa, porque o professor verifica ao final se o aluno resolve a tarefa sem apoio",
+          "ensino por descoberta pura, em que o aluno investiga sem informação inicial do professor"
+        ],
+        "explanation": "A retirada progressiva do apoio, à medida que o aluno ganha autonomia, é o que se chama de andaime na zona de desenvolvimento proximal. Na modelagem sem ajuda adicional o professor apenas demonstra, o que não inclui as dicas pontuais descritas. Na descoberta pura não há orientação inicial, o que não ocorre na situação. A avaliação somativa se ocupa de atribuir um resultado ao final, e não de apoiar a aprendizagem durante a tarefa."
+      },
+      "source_hash": "747c25aff69e083352f7d2d0022ec292",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The teacher explains a problem-solving strategy step by step, then asks the student to solve the problem with occasional hints and gradually reduces the hints until the student can solve it alone. This approach illustrates",
+          "options": [
+            "instruction through modeling, in which the teacher demonstrates and the student imitates without additional help",
+            "scaffolding in the zone of proximal development, with support gradually withdrawn",
+            "summative assessment, because the teacher checks at the end whether the student can complete the task independently",
+            "pure discovery learning, in which the student investigates without any initial information from the teacher"
+          ],
+          "explanation": "Gradually removing support as a student gains independence is known as scaffolding in the zone of proximal development. Modeling without additional support means that the teacher only demonstrates, so it does not include the occasional hints described. Pure discovery has no initial guidance, which is present here. Summative assessment assigns an outcome at the end rather than supporting learning during the task."
+        },
+        {
+          "locale": "es",
+          "prompt": "El profesor explica paso a paso una estrategia de resolución. Después, plantea al estudiante que resuelva el problema con pistas puntuales y va reduciendo las pistas hasta que pueda resolverlo por sí solo. Esta forma de actuar ilustra",
+          "options": [
+            "la enseñanza por modelado, en la que el profesor demuestra y el estudiante imita sin recibir ayuda adicional",
+            "el andamiaje en la zona de desarrollo próximo, con retirada progresiva de la ayuda",
+            "la evaluación sumativa, porque al final el profesor verifica si el estudiante resuelve la tarea sin apoyo",
+            "la enseñanza por descubrimiento puro, en la que el estudiante investiga sin información inicial del profesor"
+          ],
+          "explanation": "La retirada progresiva de la ayuda a medida que el estudiante gana autonomía se conoce como andamiaje en la zona de desarrollo próximo. En el modelado sin ayuda adicional, el profesor solo realiza una demostración, lo que no incluye las pistas puntuales descritas. En el descubrimiento puro no se ofrece orientación inicial, lo que no ocurre en esta situación. La evaluación sumativa se ocupa de asignar un resultado al final y no de apoyar el aprendizaje durante la tarea."
+        }
+      ]
+    },
+    {
+      "question_id": "14c3870d-d741-55c8-7c7b-1058688c5483",
+      "subject": "didatica",
+      "family": "didatica",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um aluno apresenta comportamentos agressivos repetidos com colegas. A conduta profissional mais coerente é:",
+        "options": [
+          "tratar cada episódio como caso isolado, aplicando a mesma advertência sem análise do contexto",
+          "registrar que o comportamento é traço de personalidade do aluno e propor sua transferência de turma",
+          "expor os episódios do aluno diante da turma, para que a pressão do grupo o leve a mudar",
+          "observar o contexto, buscar apoio da coordenação e da família e planejar sem rotular"
+        ],
+        "explanation": "Comportamentos persistentes pedem observação do contexto, trabalho em equipe e ações planejadas, evitando rótulos que fixam o aluno em uma identidade negativa. Tratar a agressividade como traço de personalidade e transferir o aluno apenas desloca o problema. Advertir cada episódio sem analisar o contexto não enfrenta as causas. Expor o aluno diante da turma o humilha e tende a agravar o conflito, sem ensinar outra conduta."
+      },
+      "source_hash": "4aa5f7a731bd7b8925db5013ea049ff0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A student repeatedly acts aggressively toward classmates. The most appropriate professional response is to",
+          "options": [
+            "treat each incident as an isolated case, issuing the same warning without considering the context",
+            "record the behavior as a personality trait and propose moving the student to another class",
+            "publicize the student's incidents in front of the class so peer pressure makes the student change",
+            "observe the context, seek support from the school coordinators and family, and plan interventions without labeling the student"
+          ],
+          "explanation": "Persistent behavior calls for observing the context, working as a team, and planning interventions without imposing labels that lock the student into a negative identity. Treating aggression as a personality trait and transferring the student just moves the problem elsewhere. Issuing a warning for each incident without examining its context does not address the causes. Singling the student out in front of the class humiliates them and tends to worsen the conflict without teaching another way to behave."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un estudiante presenta conductas agresivas reiteradas con sus compañeros. La conducta profesional más adecuada es",
+          "options": [
+            "tratar cada episodio como un caso aislado, aplicando la misma advertencia sin analizar el contexto",
+            "registrar que la conducta es un rasgo de personalidad del estudiante y proponer que se le cambie de clase",
+            "exponer los episodios del estudiante delante de la clase para que la presión del grupo lo lleve a cambiar",
+            "observar el contexto, buscar apoyo de la coordinación escolar y de la familia, y planificar sin etiquetar al estudiante"
+          ],
+          "explanation": "Las conductas persistentes requieren observar el contexto, trabajar en equipo y planificar acciones que eviten etiquetas que encasillen al estudiante en una identidad negativa. Tratar la agresividad como rasgo de personalidad y cambiar al estudiante de clase solo desplaza el problema. Advertir en cada episodio sin analizar el contexto no aborda las causas. Exponer al estudiante delante de la clase lo humilla y tiende a agravar el conflicto, sin enseñarle otra conducta."
+        }
+      ]
+    },
+    {
+      "question_id": "1520c10a-6753-a023-1da4-4eb48c0af790",
+      "subject": "didatica",
+      "family": "didatica",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Na estratégia em que cada aluno pensa individualmente sobre uma pergunta, depois discute a resposta com um colega e, por fim, compartilha com a turma, o momento intermediário tem como finalidade principal",
+        "options": [
+          "reduzir a participação, pois os alunos só falam diante do grupo maior",
+          "avaliar o aluno com nota, pois a discussão em dupla substitui a prova individual",
+          "encerrar o assunto, já que o professor passa a explicar apenas o que a dupla decidir",
+          "confrontar ideias em dupla, aprimorando a resposta antes da exposição à turma"
+        ],
+        "explanation": "A discussão em dupla permite testar a própria resposta, ouvir outra visão e ganhar segurança antes de falar para todos, o que amplia a participação. Ela não é instrumento de nota nem encerra o assunto: o professor continua conduzindo a síntese. Ao contrário de reduzir a participação, a etapa dá voz a todos os alunos."
+      },
+      "source_hash": "49e473c16e8c1ee778a4773af1cd6ed0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a strategy where each student thinks about a question individually, discusses the answer with a classmate, and then shares it with the class, the main purpose of the middle step is to",
+          "options": [
+            "reduce participation, since students speak only in front of the larger group",
+            "grade the student, since the paired discussion replaces the individual test",
+            "close the topic, since the teacher then explains only what the pair decides",
+            "compare ideas in pairs and refine the answer before sharing it with the class"
+          ],
+          "explanation": "Talking in pairs lets students test their answers, hear another perspective, and gain confidence before speaking to everyone, increasing participation. This step is neither a grading tool nor the end of the topic. The teacher continues to lead the synthesis. Instead of reducing participation, the step gives all students a voice."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la estrategia en la que cada estudiante reflexiona individualmente sobre una pregunta, luego analiza la respuesta con un compañero y finalmente la comparte con la clase, el momento intermedio tiene como finalidad principal",
+          "options": [
+            "reducir la participación, ya que los estudiantes solo hablan ante el grupo grande",
+            "calificar al estudiante, pues la discusión en pareja reemplaza la prueba individual",
+            "dar por terminado el tema, ya que el profesor pasa a explicar solo lo que decida la pareja",
+            "contrastar ideas en pareja y perfeccionar la respuesta antes de compartirla con la clase"
+          ],
+          "explanation": "La discusión en pareja permite poner a prueba la propia respuesta, escuchar otro punto de vista y ganar confianza antes de hablar ante todos, lo que amplía la participación. No es un instrumento de calificación ni pone fin al tema. El profesor sigue dirigiendo la síntesis. En lugar de reducir la participación, esta etapa da voz a todos los estudiantes."
+        }
+      ]
+    },
+    {
+      "question_id": "15cd7832-dd46-6df5-e97e-6b732aeebc49",
+      "subject": "didatica",
+      "family": "didatica",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Quando a avaliação mostra que boa parte da turma não alcançou um objetivo, o planejamento, por seu caráter flexível, deve:",
+        "options": [
+          "ser substituído pelo plano de outro professor, sem adaptação à turma",
+          "ser mantido integralmente, pois alterar o plano compromete a organização do ano",
+          "ser abandonado, já que o resultado prova que planejar é inútil",
+          "ser revisto, com ajustes nas estratégias e retomada do conteúdo que não foi aprendido"
+        ],
+        "explanation": "Planejar é processo contínuo: os resultados da avaliação realimentam o plano, levando a retomar conteúdos e a mudar estratégias. Manter o plano sem alteração ignora a evidência de que o objetivo não foi atingido. O insucesso pontual não invalida o planejamento. E copiar o plano de outro professor desconsidera o contexto da turma."
+      },
+      "source_hash": "bec35d3cfdf002e0debdd9004b0484e5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "When assessment shows that a large part of the class has not achieved an objective, the flexibility of lesson planning calls for",
+          "options": [
+            "replacing the plan with another teacher's plan without adapting it to the class",
+            "keeping the entire plan unchanged because changes undermine the organization of the school year",
+            "abandoning the plan because the result proves that planning is pointless",
+            "revising the plan, adjusting strategies, and returning to the material students have not learned"
+          ],
+          "explanation": "Planning is a continuous process. Assessment results feed back into the plan, prompting the teacher to revisit content and change strategies. Keeping the plan unchanged ignores evidence that the objective was not met. A single setback does not invalidate planning. Copying another teacher's plan disregards this class's circumstances."
+        },
+        {
+          "locale": "es",
+          "prompt": "Cuando la evaluación muestra que buena parte de la clase no alcanzó un objetivo, la planificación, por su carácter flexible, debe",
+          "options": [
+            "ser sustituida por la planificación de otro profesor, sin adaptarla a la clase",
+            "mantenerse íntegramente, pues modificarla compromete la organización del año escolar",
+            "abandonarse, pues el resultado demuestra que planificar es inútil",
+            "revisarse, ajustando las estrategias y retomando el contenido que no se aprendió"
+          ],
+          "explanation": "Planificar es un proceso continuo. Los resultados de la evaluación realimentan la planificación y llevan a retomar contenidos y cambiar estrategias. Mantener la planificación sin cambios ignora la evidencia de que no se alcanzó el objetivo. Un fallo puntual no invalida la planificación. Copiar el plan de otro profesor no tiene en cuenta las circunstancias de la clase."
+        }
+      ]
+    },
+    {
+      "question_id": "15ffd7c2-bd96-4b91-54ad-b33147220672",
+      "subject": "didatica",
+      "family": "didatica",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Ao devolver uma prova, a conduta do professor que melhor preserva a relação pedagógica é:",
+        "options": [
+          "ler em voz alta as notas, em ordem decrescente, para estimular a competição saudável entre todos",
+          "entregar as provas em silêncio, sem comentários, para evitar discussões sobre a nota",
+          "comparar publicamente cada aluno com a média da turma, destacando quem ficou abaixo",
+          "entregar o resultado de modo individual, com comentários sobre o progresso do aluno"
+        ],
+        "explanation": "A devolutiva individual, centrada no percurso de cada aluno e em orientações de estudo, valoriza a aprendizagem e preserva a imagem de si. Ranquear em voz alta e comparar publicamente expõem e desmotivam, em especial quem tem mais dificuldade. Entregar em silêncio, sem comentários, desperdiça o potencial formativo da avaliação e deixa dúvidas sem resposta."
+      },
+      "source_hash": "70f7da1771b2df5e16eb82bf693922c3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "When handing back a test, the teacher's action that best preserves the educational relationship is to",
+          "options": [
+            "read the grades aloud, from highest to lowest, to encourage healthy competition among all students",
+            "hand back the tests silently and without feedback to avoid discussions about grades",
+            "publicly compare each student with the class average and point out those who scored below it",
+            "give each student their result privately, with feedback on their progress"
+          ],
+          "explanation": "Individual feedback that focuses on each student's progress and offers study guidance supports learning and protects their self-image. Reading out rankings and making public comparisons singles students out and demotivates them, especially those with greater difficulty. Handing tests back in silence and without feedback wastes the formative potential of assessment and leaves questions unanswered."
+        },
+        {
+          "locale": "es",
+          "prompt": "Al devolver una prueba, la conducta del profesor que mejor preserva la relación pedagógica es",
+          "options": [
+            "leer las calificaciones en voz alta, de mayor a menor, para fomentar una competencia sana entre todos",
+            "entregar las pruebas en silencio, sin comentarios, para evitar discusiones sobre la calificación",
+            "comparar públicamente a cada estudiante con el promedio de la clase y señalar a quien quede por debajo",
+            "entregar el resultado de forma individual, con comentarios sobre el progreso del estudiante"
+          ],
+          "explanation": "La retroalimentación individual, centrada en la trayectoria de cada estudiante y en orientaciones de estudio, favorece el aprendizaje y protege la imagen que tiene de sí mismo. Clasificar a los estudiantes en voz alta y compararlos públicamente los expone y desmotiva, en especial a quienes tienen más dificultades. Entregar las pruebas en silencio y sin comentarios desperdicia el potencial formativo de la evaluación y deja dudas sin resolver."
+        }
+      ]
+    },
+    {
+      "question_id": "17420ccb-8d38-d0cd-f240-9a96d8317072",
+      "subject": "didatica",
+      "family": "didatica",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em uma aula baseada em problemas, a ordem típica das etapas é",
+        "options": [
+          "distribuir o texto-base, cobrar a leitura individual e aplicar uma prova sobre o conteúdo lido",
+          "apresentar o problema, listar o que se sabe e o que falta saber, pesquisar e sistematizar com o professor",
+          "propor a atividade em grupo, deixar os alunos sem orientação e avaliar apenas o produto final entregue",
+          "explicar a teoria completa, aplicar exercícios de fixação e só então propor o problema como fechamento"
+        ],
+        "explanation": "Na aprendizagem baseada em problemas o problema vem antes da sistematização: os alunos identificam o que sabem e o que precisam aprender, pesquisam e depois consolidam com o professor. Explicar a teoria antes e deixar o problema para o final inverte a lógica e vira aplicação de conteúdo. Leitura seguida de prova não envolve problema, e deixar os grupos sem orientação ignora o papel mediador do professor."
+      },
+      "source_hash": "759cfacb07b78cbd3c2116db391a7352",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a problem-based lesson, the typical sequence of steps is to",
+          "options": [
+            "hand out the source text, require students to read it individually, and give a test on its contents",
+            "present the problem, list what is known and what remains to be learned, research, and organize the findings with the teacher",
+            "assign group work, leave students without guidance, and assess only the final product they submit",
+            "explain the entire theory, assign practice exercises, and only then present the problem as a wrap-up"
+          ],
+          "explanation": "In problem-based learning, the problem comes before formalizing the knowledge. Students identify what they know and what they need to learn, conduct research, and then consolidate their findings with the teacher. Explaining the theory first and saving the problem for the end reverses this sequence and turns the activity into an application of content. Reading followed by a test involves no problem, and leaving groups unguided overlooks the teacher's role as mediator."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una clase basada en problemas, el orden típico de las etapas es",
+          "options": [
+            "repartir el texto base, exigir su lectura individual y aplicar una prueba sobre su contenido",
+            "presentar el problema, enumerar lo que se sabe y lo que falta saber, investigar y sistematizar con el profesor",
+            "proponer la actividad en grupo, dejar a los estudiantes sin orientación y evaluar solo el producto final entregado",
+            "explicar toda la teoría, aplicar ejercicios de consolidación y solo entonces proponer el problema como cierre"
+          ],
+          "explanation": "En el aprendizaje basado en problemas, el problema precede a la sistematización. Los estudiantes identifican lo que saben y lo que necesitan aprender, investigan y luego consolidan lo aprendido con el profesor. Explicar la teoría primero y dejar el problema para el final invierte la lógica y convierte la actividad en una aplicación del contenido. La lectura seguida de una prueba no plantea un problema, y dejar a los grupos sin orientación ignora el papel mediador del profesor."
+        }
+      ]
+    },
+    {
+      "question_id": "18d46091-1889-c594-7521-82bd8357e615",
+      "subject": "didatica",
+      "family": "didatica",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Durante uma atividade, um aluno trava ao resolver um problema. Qual atitude do professor é mais coerente com o papel de mediador?",
+        "options": [
+          "Esperar que o aluno peça ajuda formalmente e, até lá, não intervir, para não interferir no processo individual de descoberta.",
+          "Fazer perguntas que ajudem o aluno a reorganizar o raciocínio, dar pistas e retirar o apoio aos poucos, conforme ele avança.",
+          "Pedir que outro colega entregue a resposta pronta, para que o aluno compare o resultado e passe logo para a questão seguinte.",
+          "Resolver o problema no quadro, em silêncio, para que o aluno copie o procedimento e o reproduza nos exercícios seguintes."
+        ],
+        "explanation": "O mediador ajuda o aluno a construir a solução: faz perguntas, dá pistas e retira o apoio aos poucos, favorecendo a autonomia. Resolver tudo no quadro para ser copiado transmite o procedimento pronto e não promove compreensão. Abster-se de intervir até um pedido formal deixa o aluno sem apoio quando precisa. Entregar a resposta pronta por meio de um colega também substitui o raciocínio do aluno em vez de apoiá-lo."
+      },
+      "source_hash": "070ee6f3e7dd4133bfcb27c39160846d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "During an activity, a student gets stuck while solving a problem. What action by the teacher is most consistent with the role of a mediator?",
+          "options": [
+            "Wait for the student to formally request help and do not intervene until then, so as not to interfere with the student's own discovery process.",
+            "Ask questions that help the student reorganize their thinking, offer clues, and gradually withdraw support as the student progresses.",
+            "Ask a classmate to hand over the finished answer so the student can compare results and move on to the next question quickly.",
+            "Solve the problem on the board in silence so the student can copy the procedure and reproduce it in later exercises."
+          ],
+          "explanation": "A mediator helps the student construct a solution by asking questions, offering clues, and gradually withdrawing support, which fosters independence. Solving everything on the board for the student to copy gives them a ready-made procedure and does not promote understanding. Waiting for a formal request leaves the student without support when they need it. Having a classmate hand over the answer likewise replaces the student's reasoning instead of supporting it."
+        },
+        {
+          "locale": "es",
+          "prompt": "Durante una actividad, un estudiante se atasca al resolver un problema. ¿Qué acción del profesor es más coherente con su papel de mediador?",
+          "options": [
+            "Esperar a que el estudiante pida ayuda formalmente y, hasta entonces, no intervenir para no interferir en su proceso individual de descubrimiento.",
+            "Hacer preguntas que ayuden al estudiante a reorganizar su razonamiento, dar pistas y retirar el apoyo poco a poco a medida que avance.",
+            "Pedir a un compañero que entregue la respuesta ya resuelta para que el estudiante compare el resultado y pase pronto a la siguiente pregunta.",
+            "Resolver el problema en la pizarra, en silencio, para que el estudiante copie el procedimiento y lo reproduzca en los siguientes ejercicios."
+          ],
+          "explanation": "El mediador ayuda al estudiante a construir la solución. Hace preguntas, da pistas y retira el apoyo poco a poco, favoreciendo la autonomía. Resolver todo en la pizarra para que se copie transmite un procedimiento ya elaborado y no promueve la comprensión. Abstenerse de intervenir hasta que haya una solicitud formal deja al estudiante sin apoyo cuando lo necesita. Hacer que un compañero entregue la respuesta ya resuelta también sustituye el razonamiento del estudiante en lugar de apoyarlo."
+        }
+      ]
+    },
+    {
+      "question_id": "195364bd-164a-d375-d3e1-581eea1cbc63",
+      "subject": "didatica",
+      "family": "didatica",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em uma turma de ensino médio, o objetivo é que os estudantes aprendam a defender posições com argumentos e a considerar pontos de vista opostos. Entre as estratégias abaixo, a mais coerente com esse objetivo é:",
+        "options": [
+          "debate estruturado com papéis definidos, regras de fala e síntese final mediada pelo professor",
+          "produção de um resumo individual com as conclusões do texto-base, entregue ao professor para correção",
+          "aula expositiva em que o professor apresenta os principais argumentos de cada posição sobre o tema",
+          "questionário objetivo sobre o tema, corrigido em sala com a divulgação do gabarito para a turma"
+        ],
+        "explanation": "O objetivo é argumentar e confrontar pontos de vista, o que pede uma estratégia em que os alunos pratiquem essas ações. O debate estruturado, com papéis, regras e síntese final, cria essa oportunidade e permite avaliar a qualidade dos argumentos. A exposição do professor mostra argumentos, mas não leva o aluno a produzi-los nem a confrontá-los. O resumo individual e o questionário objetivo verificam compreensão e recordação, sem exigir que o estudante defenda posições diante de ideias opostas."
+      },
+      "source_hash": "e71f58f7dea974d07e5ec6babad598bb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a high school class, the objective is for students to learn to defend positions with arguments and consider opposing viewpoints. Which strategy best matches that objective?",
+          "options": [
+            "a structured debate with defined roles, speaking rules, and a closing synthesis facilitated by the teacher",
+            "an individual summary of the conclusions from the source text, submitted to the teacher for correction",
+            "a lecture in which the teacher presents the main arguments for each position on the topic",
+            "a quiz with fixed answers, corrected in class by sharing the answer key with the group"
+          ],
+          "explanation": "The objective is to argue and engage with opposing viewpoints, so students need a strategy in which they practice those actions. A structured debate with roles, rules, and a closing synthesis creates that opportunity and lets the teacher assess the quality of the arguments. A lecture presents arguments but does not have students produce or challenge them. An individual summary and a quiz test comprehension and recall without requiring students to defend their positions against opposing ideas."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una clase de educación media, el objetivo es que los estudiantes aprendan a defender posturas con argumentos y a considerar puntos de vista opuestos. De las estrategias siguientes, la más coherente con ese objetivo es",
+          "options": [
+            "un debate estructurado con roles definidos, reglas de intervención y una síntesis final mediada por el profesor",
+            "la elaboración de un resumen individual con las conclusiones del texto base, entregado al profesor para su corrección",
+            "una clase expositiva en la que el profesor presenta los principales argumentos de cada postura sobre el tema",
+            "un cuestionario con respuestas cerradas, corregido en clase al compartir con el grupo la clave de respuestas"
+          ],
+          "explanation": "El objetivo es argumentar y contrastar puntos de vista, lo que requiere una estrategia en la que los estudiantes practiquen estas acciones. El debate estructurado, con roles, reglas y síntesis final, crea esa oportunidad y permite evaluar la calidad de los argumentos. La exposición del profesor muestra argumentos, pero no lleva a los estudiantes a producirlos ni a contrastarlos. El resumen individual y el cuestionario comprueban la comprensión y el recuerdo sin exigir que los estudiantes defiendan sus posturas frente a ideas opuestas."
+        }
+      ]
+    }
+  ],
+  "skipped": []
+}

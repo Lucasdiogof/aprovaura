@@ -1,0 +1,571 @@
+{
+  "batch_id": "work-espanhol-01",
+  "status": "reviewed_for_import",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Exceção pedagógica registrada por ID. Enunciado e alternativas preservados exatamente, explicações traduzidas para EN/ES. Validação de hash, unicidade, posição do gabarito, completude e proporção de tamanho aplicada.",
+  "count": 13,
+  "translations_count": 26,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "10801c02-99c6-9b05-ba31-afdb9066a87e",
+      "source_hash": "80bcf8b85ca8cdbdba0fd490fef615ab",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Anúncios e infográficos",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Lee el aviso: 'Se busca gato. Pequeño, de color gris, con collar azul. Desapareció el lunes cerca del parque. Se ofrece recompensa. Llamar al 555-0143.' ¿Cuál es el objetivo principal del texto?",
+        "options": [
+          "Pedir ayuda para localizar un animal perdido",
+          "Ofrecer un gato en adopción a una familia",
+          "Avisar de que se encontró un animal en el parque",
+          "Anunciar una recompensa por un objeto hallado"
+        ],
+        "explanation": "'Se busca' e 'se ofrece recompensa' mostram que o aviso pede ajuda para localizar um animal perdido. «Ofrecer un gato en adopción a una familia» está errada: não há adoção nem oferta do gato. «Avisar de que se encontró un animal en el parque» está errada: inverte a situação, pois o gato desapareceu e ainda não foi encontrado. «Anunciar una recompensa por un objeto hallado» está errada: a recompensa é só um incentivo para quem ajudar a achar o gato, não o objetivo do texto, que não trata de objeto achado."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Lee el aviso: 'Se busca gato. Pequeño, de color gris, con collar azul. Desapareció el lunes cerca del parque. Se ofrece recompensa. Llamar al 555-0143.' ¿Cuál es el objetivo principal del texto?",
+          "options": [
+            "Pedir ayuda para localizar un animal perdido",
+            "Ofrecer un gato en adopción a una familia",
+            "Avisar de que se encontró un animal en el parque",
+            "Anunciar una recompensa por un objeto hallado"
+          ],
+          "explanation": "“Se busca” and “se ofrece recompensa” show that the notice is asking for help finding a lost animal. “Ofrecer un gato en adopción a una familia” is incorrect because the cat is not being offered for adoption. “Avisar de que se encontró un animal en el parque” reverses the situation. The cat is missing and has not yet been found. “Anunciar una recompensa por un objeto hallado” is incorrect because the reward is an incentive for helping find the cat. Announcing a reward for a found object is not the point of the notice, and it does not mention a found object."
+        },
+        {
+          "locale": "es",
+          "prompt": "Lee el aviso: 'Se busca gato. Pequeño, de color gris, con collar azul. Desapareció el lunes cerca del parque. Se ofrece recompensa. Llamar al 555-0143.' ¿Cuál es el objetivo principal del texto?",
+          "options": [
+            "Pedir ayuda para localizar un animal perdido",
+            "Ofrecer un gato en adopción a una familia",
+            "Avisar de que se encontró un animal en el parque",
+            "Anunciar una recompensa por un objeto hallado"
+          ],
+          "explanation": "“Se busca” y “se ofrece recompensa” muestran que el aviso pide ayuda para localizar a un animal perdido. “Ofrecer un gato en adopción a una familia” es incorrecta porque no se ofrece al gato en adopción. “Avisar de que se encontró un animal en el parque” invierte la situación. El gato desapareció y aún no lo encuentran. “Anunciar una recompensa por un objeto hallado” es incorrecta porque la recompensa solo incentiva a quien ayude a encontrar al gato. El aviso no tiene por objeto anunciar el hallazgo de un objeto ni menciona ninguno."
+        }
+      ]
+    },
+    {
+      "question_id": "42b58a9f-80c8-a937-756b-fd52a7b2097b",
+      "source_hash": "f08597831641fb5e54924681926f04a0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Anúncios e infográficos",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Infografía: 'Consumo de agua en casa: ducha 35%, inodoro 28%, lavadora 20%, cocina 10%, otros 7%.' Según la infografía, ¿qué actividad gasta menos agua entre las cuatro primeras?",
+        "options": [
+          "La lavadora",
+          "La ducha",
+          "El inodoro",
+          "La cocina"
+        ],
+        "explanation": "Entre ducha (35%), inodoro (28%), lavadora (20%) e cocina (10%), a menor porcentagem é a cocina. «La ducha» está errada: a ducha é a que mais gasta. «La lavadora» está errada: a lavadora tem 20%, mais que a cocina. «El inodoro» está errada: o inodoro tem 28%, o segundo maior consumo. 'Otros' não entra na comparação pedida."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Infografía: 'Consumo de agua en casa: ducha 35%, inodoro 28%, lavadora 20%, cocina 10%, otros 7%.' Según la infografía, ¿qué actividad gasta menos agua entre las cuatro primeras?",
+          "options": [
+            "La lavadora",
+            "La ducha",
+            "El inodoro",
+            "La cocina"
+          ],
+          "explanation": "Of the shower (ducha, 35%), toilet (inodoro, 28%), washing machine (lavadora, 20%) and kitchen (cocina, 10%), the kitchen has the lowest percentage. “La ducha” is incorrect because the shower uses the most water. “La lavadora” is incorrect because the washing machine accounts for 20%, more than the kitchen. “El inodoro” is incorrect because the toilet accounts for 28%, the second-highest use. “Otros” is outside the scope of the comparison requested."
+        },
+        {
+          "locale": "es",
+          "prompt": "Infografía: 'Consumo de agua en casa: ducha 35%, inodoro 28%, lavadora 20%, cocina 10%, otros 7%.' Según la infografía, ¿qué actividad gasta menos agua entre las cuatro primeras?",
+          "options": [
+            "La lavadora",
+            "La ducha",
+            "El inodoro",
+            "La cocina"
+          ],
+          "explanation": "Entre ducha (35%), inodoro (28%), lavadora (20%) y cocina (10%), la cocina tiene el porcentaje más bajo. “La ducha” es incorrecta porque es la que más agua consume. “La lavadora” es incorrecta porque representa el 20%, más que la cocina. “El inodoro” es incorrecta porque representa el 28%, el segundo consumo más alto. “Otros” queda fuera de la comparación solicitada."
+        }
+      ]
+    },
+    {
+      "question_id": "99e7d619-9029-019f-a078-a355c6a65cf7",
+      "source_hash": "7a55daf316f4bf6a283540f5a96c0649",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Anúncios e infográficos",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Lee el anuncio: 'Gimnasio Vida Activa. Matrícula gratis este mes. Clases de yoga y natación de lunes a viernes. Abierto de 6:00 a 22:00.' Según el anuncio, ¿qué ventaja ofrece el gimnasio este mes?",
+        "options": [
+          "Inscripción gratuita durante este mes",
+          "Horario ampliado de 6:00 a 24:00",
+          "Clases de yoga sin costo este mes",
+          "Natación gratuita de lunes a viernes"
+        ],
+        "explanation": "O anúncio diz 'Matrícula gratis este mes', ou seja, inscrição gratuita durante o mês. «Clases de yoga sin costo este mes» está errada: só a matrícula é gratuita, não as aulas de yoga. «Natación gratuita de lunes a viernes» está errada: yoga e natação são oferecidas de segunda a sexta, mas nada indica que sejam gratuitas. «Horario ampliado de 6:00 a 24:00» está errada: o horário informado é de 6:00 às 22:00, sem ampliação. Em anúncios, localize a oferta destacada e não a estenda a outros itens."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Lee el anuncio: 'Gimnasio Vida Activa. Matrícula gratis este mes. Clases de yoga y natación de lunes a viernes. Abierto de 6:00 a 22:00.' Según el anuncio, ¿qué ventaja ofrece el gimnasio este mes?",
+          "options": [
+            "Inscripción gratuita durante este mes",
+            "Horario ampliado de 6:00 a 24:00",
+            "Clases de yoga sin costo este mes",
+            "Natación gratuita de lunes a viernes"
+          ],
+          "explanation": "The ad says “Matrícula gratis este mes,” meaning that enrollment is free throughout the month. “Clases de yoga sin costo este mes” is incorrect because only enrollment is free, not yoga classes. “Natación gratuita de lunes a viernes” is incorrect because yoga and swimming are available Monday through Friday, but there is no indication that they are free. “Horario ampliado de 6:00 a 24:00” is incorrect because the stated hours are 6:00 to 22:00, without any extension. In ads, locate the featured offer and avoid applying it to other items."
+        },
+        {
+          "locale": "es",
+          "prompt": "Lee el anuncio: 'Gimnasio Vida Activa. Matrícula gratis este mes. Clases de yoga y natación de lunes a viernes. Abierto de 6:00 a 22:00.' Según el anuncio, ¿qué ventaja ofrece el gimnasio este mes?",
+          "options": [
+            "Inscripción gratuita durante este mes",
+            "Horario ampliado de 6:00 a 24:00",
+            "Clases de yoga sin costo este mes",
+            "Natación gratuita de lunes a viernes"
+          ],
+          "explanation": "El anuncio dice “Matrícula gratis este mes”, es decir, que la inscripción es gratuita durante el mes. “Clases de yoga sin costo este mes” es incorrecta porque solo la inscripción es gratuita, no las clases de yoga. “Natación gratuita de lunes a viernes” es incorrecta porque se ofrecen yoga y natación de lunes a viernes, pero nada indica que sean gratuitos. “Horario ampliado de 6:00 a 24:00” es incorrecta porque el horario anunciado es de 6:00 a 22:00, sin ampliación. En los anuncios, identifica la oferta destacada y evita extenderla a otros servicios."
+        }
+      ]
+    },
+    {
+      "question_id": "9a268b56-2646-596e-5e5c-bce1705966a1",
+      "source_hash": "d85e9e3968e892b689b844c685102516",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Anúncios e infográficos",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Anuncio: 'Aprende inglés en línea. Grupos de hasta seis alumnos. Primera clase gratuita. Planes desde 40 euros al mes. Sin permanencia: cancela cuando quieras.' ¿Qué afirmación se desprende del anuncio?",
+        "options": [
+          "El alumno puede dejar el curso cuando lo desee.",
+          "La primera clase se paga con descuento.",
+          "Los grupos tienen más de seis alumnos.",
+          "El plan más barato cuesta 40 euros al año."
+        ],
+        "explanation": "'Sin permanencia: cancela cuando quieras' indica que o aluno pode sair a qualquer momento. «La primera clase se paga con descuento» está errada: a primeira aula é gratuita, não com desconto. «Los grupos tienen más de seis alumnos» está errada: 'hasta seis' é o máximo. «El plan más barato cuesta 40 euros al año» está errada: o preço é por mês ('al mes'), não por ano. Atenção às expressões de quantidade e tempo."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Anuncio: 'Aprende inglés en línea. Grupos de hasta seis alumnos. Primera clase gratuita. Planes desde 40 euros al mes. Sin permanencia: cancela cuando quieras.' ¿Qué afirmación se desprende del anuncio?",
+          "options": [
+            "El alumno puede dejar el curso cuando lo desee.",
+            "La primera clase se paga con descuento.",
+            "Los grupos tienen más de seis alumnos.",
+            "El plan más barato cuesta 40 euros al año."
+          ],
+          "explanation": "“Sin permanencia: cancela cuando quieras” means students can leave at any time. “La primera clase se paga con descuento” is incorrect because the first class is free rather than discounted. “Los grupos tienen más de seis alumnos” is incorrect because “hasta seis” sets the maximum. “El plan más barato cuesta 40 euros al año” is incorrect because the price is per month (“al mes”), rather than per year. Pay attention to expressions of quantity and time."
+        },
+        {
+          "locale": "es",
+          "prompt": "Anuncio: 'Aprende inglés en línea. Grupos de hasta seis alumnos. Primera clase gratuita. Planes desde 40 euros al mes. Sin permanencia: cancela cuando quieras.' ¿Qué afirmación se desprende del anuncio?",
+          "options": [
+            "El alumno puede dejar el curso cuando lo desee.",
+            "La primera clase se paga con descuento.",
+            "Los grupos tienen más de seis alumnos.",
+            "El plan más barato cuesta 40 euros al año."
+          ],
+          "explanation": "“Sin permanencia: cancela cuando quieras” indica que el estudiante puede dejar el curso en cualquier momento. “La primera clase se paga con descuento” es incorrecta porque la primera clase es gratis y no tiene un precio con descuento. “Los grupos tienen más de seis alumnos” es incorrecta porque “hasta seis” indica el máximo. “El plan más barato cuesta 40 euros al año” es incorrecta porque el precio se indica “al mes” y no al año. Presta atención a las expresiones de cantidad y tiempo."
+        }
+      ]
+    },
+    {
+      "question_id": "2184aed9-2b92-4768-ed14-b257d4de0d9d",
+      "source_hash": "a632c55f98a6cbd9d6dab22b3c15b2cf",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Comparativo e superlativo",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Elige la opción correcta: \"Este restaurante es muy bueno, pero el de la esquina es ______.\"",
+        "options": [
+          "más mejor",
+          "más bueno",
+          "mejor",
+          "muy mejor"
+        ],
+        "explanation": "Resposta correta («mejor»): \"mejor\" es el comparativo irregular de \"bueno\". Por que as demais estão erradas: «más bueno»: \"más bueno\" es incorrecto; se usa \"mejor\". «muy mejor»: \"muy\" no se combina con \"mejor\"; se dice \"mucho mejor\". «más mejor»: \"más mejor\" es doble comparativo, incorrecto."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Elige la opción correcta: \"Este restaurante es muy bueno, pero el de la esquina es ______.\"",
+          "options": [
+            "más mejor",
+            "más bueno",
+            "mejor",
+            "muy mejor"
+          ],
+          "explanation": "The correct answer is “mejor,” the irregular comparative of “bueno.” “Más bueno” is incorrect here because the comparative form is “mejor.” “Muy mejor” is incorrect because “muy” does not combine with “mejor.” The expression is “mucho mejor.” “Más mejor” is incorrect because it is a double comparative."
+        },
+        {
+          "locale": "es",
+          "prompt": "Elige la opción correcta: \"Este restaurante es muy bueno, pero el de la esquina es ______.\"",
+          "options": [
+            "más mejor",
+            "más bueno",
+            "mejor",
+            "muy mejor"
+          ],
+          "explanation": "La respuesta correcta es “mejor”, comparativo irregular de “bueno”. “Más bueno” no es adecuado aquí porque se usa “mejor”. “Muy mejor” es incorrecto porque “muy” no se combina con “mejor”. Se dice “mucho mejor”. “Más mejor” es incorrecto porque es un doble comparativo."
+        }
+      ]
+    },
+    {
+      "question_id": "be2f688a-ed02-39df-7aad-0d6364737f0c",
+      "source_hash": "f150e37f841696e13f68c23e9b09e3ef",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Comparativo e superlativo",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Complete: \"Mis calificaciones de este año fueron ____ que las del año pasado, por eso me felicitaron.\"",
+        "options": [
+          "más buenas",
+          "más mejores",
+          "mejores",
+          "tan buenas"
+        ],
+        "explanation": "El comparativo de \"buenas\" es irregular: \"mejores\". Concuerda en plural con \"calificaciones\" y exige \"que\" a continuación. Por que as demais estão erradas: \"más buenas\": \"Más buenas\" no se usa en la norma estándar; existe la forma irregular \"mejores\". \"más mejores\": \"Más mejores\" duplica el comparativo, pues \"mejores\" ya incluye la idea de \"más buenas\". \"tan buenas\": \"Tan buenas\" indicaría igualdad, pero la frase compara con \"que\" y hubo felicitación por mejoría."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Complete: \"Mis calificaciones de este año fueron ____ que las del año pasado, por eso me felicitaron.\"",
+          "options": [
+            "más buenas",
+            "más mejores",
+            "mejores",
+            "tan buenas"
+          ],
+          "explanation": "The comparative of “buenas” is irregular: “mejores.” It agrees in number with the plural “calificaciones” and takes “que” next. “Más buenas” is not used here in standard Spanish because the irregular form “mejores” exists. “Más mejores” doubles the comparative because “mejores” already conveys the idea of “más buenas.” “Tan buenas” would signal equality, but the sentence uses “que” to compare and the congratulations were for an improvement."
+        },
+        {
+          "locale": "es",
+          "prompt": "Complete: \"Mis calificaciones de este año fueron ____ que las del año pasado, por eso me felicitaron.\"",
+          "options": [
+            "más buenas",
+            "más mejores",
+            "mejores",
+            "tan buenas"
+          ],
+          "explanation": "El comparativo de “buenas” es irregular: “mejores”. Concuerda en plural con “calificaciones” y va seguido de “que”. “Más buenas” no se usa aquí en la norma estándar porque existe la forma irregular “mejores”. “Más mejores” duplica el comparativo, pues “mejores” ya expresa la idea de “más buenas”. “Tan buenas” indicaría igualdad, pero la frase compara con “que” y la felicitación fue por la mejora."
+        }
+      ]
+    },
+    {
+      "question_id": "cee5ae3d-efd6-e882-7220-d9a82dfa8544",
+      "source_hash": "7b62ec77aa8220bc968869e5e6edddde",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Conectores e conjunções",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Complete con el conector adecuado: \"Hacía mucho frío; ____, salimos a caminar por la playa.\"",
+        "options": [
+          "por eso",
+          "además",
+          "aun así",
+          "es decir"
+        ],
+        "explanation": "El frío haría esperar que no saliéramos; salir contradice la expectativa. \"Aun así\" expresa esa concesión. Por que as demais estão erradas: \"por eso\": \"Por eso\" indica consecuencia, y salir no es consecuencia del frío. \"además\": \"Además\" suma ideas de la misma dirección, lo que no ocurre. \"es decir\": \"Es decir\" reformula lo anterior, pero la segunda oración añade un hecho nuevo."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Complete con el conector adecuado: \"Hacía mucho frío; ____, salimos a caminar por la playa.\"",
+          "options": [
+            "por eso",
+            "además",
+            "aun así",
+            "es decir"
+          ],
+          "explanation": "The cold would lead us to expect that we would stay in, but going out goes against that expectation. “Aun así” expresses that concession. “Por eso” expresses a consequence, and going out is not a consequence of the cold. “Además” adds a point that goes in the same direction, which does not happen here. “Es decir” restates the previous idea, but the second sentence adds a new fact."
+        },
+        {
+          "locale": "es",
+          "prompt": "Complete con el conector adecuado: \"Hacía mucho frío; ____, salimos a caminar por la playa.\"",
+          "options": [
+            "por eso",
+            "además",
+            "aun así",
+            "es decir"
+          ],
+          "explanation": "El frío haría esperar que nos quedáramos en casa, pero salir contradice esa expectativa. “Aun así” expresa esa concesión. “Por eso” indica una consecuencia, y salir no es consecuencia del frío. “Además” suma ideas que apuntan en la misma dirección, lo cual no ocurre aquí. “Es decir” reformula lo anterior, pero la segunda oración aporta un hecho nuevo."
+        }
+      ]
+    },
+    {
+      "question_id": "087de9c6-3ba4-fffe-6c94-e40ec945b88c",
+      "source_hash": "610bbe33ec91d20c5b3bc32150e1a27b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Deduzindo sentido pelo contexto",
+      "correct_index": 0,
+      "source": {
+        "prompt": "'Aunque el examen era difícil, Marta lo afrontó con calma y salió confiada.' Por el contexto, 'afrontar' significa",
+        "options": [
+          "enfrentar con valentía",
+          "dejar para después",
+          "copiar de otra persona",
+          "evitar con miedo"
+        ],
+        "explanation": "O conector 'aunque' contrasta a dificuldade da prova com a calma de Marta, e 'afrontar' quer dizer enfrentar. «evitar con miedo» está errada: evitar contradiz 'con calma y salió confiada'. «copiar de otra persona» está errada: copiar não aparece no texto. «dejar para después» está errada: deixar para depois não combina com 'salió confiada', que supõe que ela fez a prova."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Aunque el examen era difícil, Marta lo afrontó con calma y salió confiada.' Por el contexto, 'afrontar' significa",
+          "options": [
+            "enfrentar con valentía",
+            "dejar para después",
+            "copiar de otra persona",
+            "evitar con miedo"
+          ],
+          "explanation": "The connector “aunque” contrasts the difficulty of the exam with Marta's composure, and “afrontar” means to face something. “Evitar con miedo” is incorrect because avoiding the exam contradicts “con calma y salió confiada.” “Copiar de otra persona” is incorrect because the text does not mention copying. “Dejar para después” is incorrect because putting it off does not fit “salió confiada,” which implies that she took the exam."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Aunque el examen era difícil, Marta lo afrontó con calma y salió confiada.' Por el contexto, 'afrontar' significa",
+          "options": [
+            "enfrentar con valentía",
+            "dejar para después",
+            "copiar de otra persona",
+            "evitar con miedo"
+          ],
+          "explanation": "El conector “aunque” contrasta la dificultad del examen con la calma de Marta, y “afrontar” significa hacer frente a algo. “Evitar con miedo” es incorrecta porque evitar el examen contradice “con calma y salió confiada”. “Copiar de otra persona” es incorrecta porque el texto no menciona que haya copiado. “Dejar para después” es incorrecta porque posponer el examen no encaja con “salió confiada”, que da a entender que lo hizo."
+        }
+      ]
+    },
+    {
+      "question_id": "a7529109-a9e5-d2dc-9f9f-45c75fad6c43",
+      "source_hash": "12cade0a09c00b9e900339a668d2f267",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Deduzindo sentido pelo contexto",
+      "correct_index": 2,
+      "source": {
+        "prompt": "'El pueblo quedó aislado porque la nevada bloqueó la carretera; nadie podía entrar ni salir.' En el texto, 'aislado' quiere decir",
+        "options": [
+          "muy iluminado",
+          "bien protegido",
+          "sin comunicación",
+          "muy poblado"
+        ],
+        "explanation": "A oração 'nadie podía entrar ni salir' mostra que o povoado ficou isolado, ou seja, sem comunicação com o exterior. «muy iluminado» está errada: iluminação não é citada. «bien protegido» está errada: 'bien protegido' teria sentido positivo, e o texto descreve um problema. «muy poblado» está errada: 'muy poblado' contradiz a ideia de isolamento, e o texto não fala da população."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'El pueblo quedó aislado porque la nevada bloqueó la carretera; nadie podía entrar ni salir.' En el texto, 'aislado' quiere decir",
+          "options": [
+            "muy iluminado",
+            "bien protegido",
+            "sin comunicación",
+            "muy poblado"
+          ],
+          "explanation": "The clause “nadie podía entrar ni salir” shows that the village was cut off, without contact with the outside world. “Muy iluminado” is incorrect because the text does not mention lighting. “Bien protegido” would have a positive meaning, but the text describes a problem. “Muy poblado” is incorrect because the idea of being heavily populated conflicts with the sense of isolation discussed here, and the text says nothing about the population."
+        },
+        {
+          "locale": "es",
+          "prompt": "'El pueblo quedó aislado porque la nevada bloqueó la carretera; nadie podía entrar ni salir.' En el texto, 'aislado' quiere decir",
+          "options": [
+            "muy iluminado",
+            "bien protegido",
+            "sin comunicación",
+            "muy poblado"
+          ],
+          "explanation": "La oración “nadie podía entrar ni salir” muestra que el pueblo quedó aislado, sin comunicación con el exterior. “Muy iluminado” es incorrecta porque no se menciona la iluminación. “Bien protegido” tendría un sentido positivo y el texto describe un problema. “Muy poblado” es incorrecta porque la idea de un pueblo muy poblado no concuerda con el sentido de aislamiento que se plantea aquí, y el texto no menciona la población."
+        }
+      ]
+    },
+    {
+      "question_id": "e8f7a71b-1851-932c-1f6f-2b6659509efd",
+      "source_hash": "77a8b9b45431b0ab51e35e9bcbcfdaaa",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Deduzindo sentido pelo contexto",
+      "correct_index": 0,
+      "source": {
+        "prompt": "'El alcalde dijo que la obra era un derroche: gastaron el triple del presupuesto y aún no terminaron.' ¿Qué significa 'derroche' en este contexto?",
+        "options": [
+          "Un gasto excesivo e innecesario",
+          "Un proyecto terminado a tiempo",
+          "Un ahorro importante",
+          "Una inversión bien planificada"
+        ],
+        "explanation": "Gastar o triplo do orçamento sem concluir a obra caracteriza desperdício, ou seja, 'derroche'. «Un ahorro importante» está errada: ahorro é economia, o oposto. «Una inversión bien planificada» está errada: planejada contradiz o estouro do orçamento. «Un proyecto terminado a tiempo» está errada: o texto diz 'aún no terminaron', logo não foi concluído a tempo."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'El alcalde dijo que la obra era un derroche: gastaron el triple del presupuesto y aún no terminaron.' ¿Qué significa 'derroche' en este contexto?",
+          "options": [
+            "Un gasto excesivo e innecesario",
+            "Un proyecto terminado a tiempo",
+            "Un ahorro importante",
+            "Una inversión bien planificada"
+          ],
+          "explanation": "Spending triple the budget without finishing the work is wasteful, which is what “derroche” means. “Un ahorro importante” is incorrect because savings (“ahorro”) are the opposite of waste. “Una inversión bien planificada” is incorrect because careful planning is at odds with exceeding the budget. “Un proyecto terminado a tiempo” is incorrect because “aún no terminaron” shows that the project was not completed on time."
+        },
+        {
+          "locale": "es",
+          "prompt": "'El alcalde dijo que la obra era un derroche: gastaron el triple del presupuesto y aún no terminaron.' ¿Qué significa 'derroche' en este contexto?",
+          "options": [
+            "Un gasto excesivo e innecesario",
+            "Un proyecto terminado a tiempo",
+            "Un ahorro importante",
+            "Una inversión bien planificada"
+          ],
+          "explanation": "Gastar el triple del presupuesto sin terminar la obra es un desperdicio, es decir, un “derroche”. “Un ahorro importante” es incorrecta porque el ahorro es lo contrario del desperdicio. “Una inversión bien planificada” es incorrecta porque la buena planificación no concuerda con haber rebasado el presupuesto. “Un proyecto terminado a tiempo” es incorrecta porque “aún no terminaron” muestra que el proyecto no se acabó a tiempo."
+        }
+      ]
+    },
+    {
+      "question_id": "f63cdc74-c062-abde-f5f0-208f0d0b15d0",
+      "source_hash": "4d5bedd8d2f27d95d28750c32eb4534a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Deduzindo sentido pelo contexto",
+      "correct_index": 0,
+      "source": {
+        "prompt": "'Era tan tímido que se ruborizaba cada vez que alguien le dirigía la palabra.' Por el contexto, 'ruborizarse' significa",
+        "options": [
+          "ponerse rojo por vergüenza",
+          "temblar de frío en la sala",
+          "ponerse a llorar de tristeza",
+          "ponerse pálido por miedo"
+        ],
+        "explanation": "'Ruborizarse' é ficar vermelho, corar, e o contexto (timidez diante de quem lhe dirige a palavra) indica vergonha. «ponerse pálido por miedo» está errada: ficar pálido é reação ao medo, outra mudança de cor. «temblar de frío en la sala» está errada: tremer de frio não se liga a ser tratado por alguém. «ponerse a llorar de tristeza» está errada: chorar é outra reação emocional e 'ruborizarse' não designa choro."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Era tan tímido que se ruborizaba cada vez que alguien le dirigía la palabra.' Por el contexto, 'ruborizarse' significa",
+          "options": [
+            "ponerse rojo por vergüenza",
+            "temblar de frío en la sala",
+            "ponerse a llorar de tristeza",
+            "ponerse pálido por miedo"
+          ],
+          "explanation": "“Ruborizarse” means to go red or blush. The context, in which the person feels shy when someone speaks to them, indicates embarrassment. “Ponerse pálido por miedo” is incorrect because turning pale out of fear is a different change in color. “Temblar de frío en la sala” is incorrect because shivering from the cold has nothing to do with someone speaking to the person. “Ponerse a llorar de tristeza” is incorrect because crying is a different emotional response and is not what “ruborizarse” means."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Era tan tímido que se ruborizaba cada vez que alguien le dirigía la palabra.' Por el contexto, 'ruborizarse' significa",
+          "options": [
+            "ponerse rojo por vergüenza",
+            "temblar de frío en la sala",
+            "ponerse a llorar de tristeza",
+            "ponerse pálido por miedo"
+          ],
+          "explanation": "“Ruborizarse” significa ponerse rojo o sonrojarse. El contexto, en el que la persona siente timidez cuando le dirigen la palabra, indica vergüenza. “Ponerse pálido por miedo” es incorrecta porque palidecer por miedo supone otro cambio de color. “Temblar de frío en la sala” es incorrecta porque tiritar de frío no tiene que ver con que alguien le hable. “Ponerse a llorar de tristeza” es incorrecta porque llorar es otra reacción emocional y “ruborizarse” no significa llorar."
+        }
+      ]
+    },
+    {
+      "question_id": "1cd4f2b7-d692-7129-3a62-630a5f8846c4",
+      "source_hash": "5a6ef94cad78b7067b2ac3daadc49cee",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Falsos amigos com o português",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Lee: \"Ana está embarazada y espera un bebé para mayo.\" En este texto, \"embarazada\" significa",
+        "options": [
+          "doente",
+          "cansada",
+          "grávida",
+          "envergonhada"
+        ],
+        "explanation": "Resposta correta («grávida»): \"embarazada\" es falso amigo: significa \"grávida\". Por que as demais estão erradas: «envergonhada»: falso amigo del portugués: \"avergonzada\" sería la correcta. «cansada»: no tiene relación con el sentido del texto. «doente»: la frase habla de un bebé, no de enfermedad."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Lee: \"Ana está embarazada y espera un bebé para mayo.\" En este texto, \"embarazada\" significa",
+          "options": [
+            "doente",
+            "cansada",
+            "grávida",
+            "envergonhada"
+          ],
+          "explanation": "The correct answer is “grávida.” “Embarazada” is a false friend and means “grávida” in Portuguese. “Envergonhada” is the Portuguese false-friend trap. The Spanish equivalent of “envergonhada” would be “avergonzada.” “Cansada” has nothing to do with the meaning of the text. “Doente” is incorrect because the sentence is about a baby, rather than an illness."
+        },
+        {
+          "locale": "es",
+          "prompt": "Lee: \"Ana está embarazada y espera un bebé para mayo.\" En este texto, \"embarazada\" significa",
+          "options": [
+            "doente",
+            "cansada",
+            "grávida",
+            "envergonhada"
+          ],
+          "explanation": "La respuesta correcta es “grávida”. “Embarazada” es un falso amigo y significa “grávida” en portugués. “Envergonhada” es la trampa del falso amigo del portugués. Su equivalente en español sería “avergonzada”. “Cansada” no tiene relación con el sentido del texto. “Doente” es incorrecta porque la frase habla de un bebé, no de una enfermedad."
+        }
+      ]
+    },
+    {
+      "question_id": "d48f4519-6dc6-47c8-1c94-cbd8c529abfc",
+      "source_hash": "fb250dafad0f6c07981b787ccaabdd8a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Falsos amigos com o português",
+      "correct_index": 0,
+      "source": {
+        "prompt": "En \"Espérame un rato, ya salgo\", la palabra \"rato\" significa",
+        "options": [
+          "un período breve de tiempo",
+          "una tontería sin importancia ni sentido",
+          "un roedor pequeño que vive en las casas",
+          "un enojo repentino por una molestia"
+        ],
+        "explanation": "En español \"rato\" es un lapso de tiempo corto, equivalente a \"momento\" en portugués. Es un falso amigo del \"rato\" (roedor) portugués. Por que as demais estão erradas: \"un roedor pequeño que vive en las casas\": El roedor se llama \"rata\" o \"ratón\" en español; \"rato\" es otra palabra. \"un enojo repentino por una molestia\": El contexto de espera no sugiere enojo; solo pide un momento. \"una tontería sin importancia ni sentido\": \"Tontería\" no corresponde, pues el hablante pide tiempo y no habla de cosas sin sentido."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "En \"Espérame un rato, ya salgo\", la palabra \"rato\" significa",
+          "options": [
+            "un período breve de tiempo",
+            "una tontería sin importancia ni sentido",
+            "un roedor pequeño que vive en las casas",
+            "un enojo repentino por una molestia"
+          ],
+          "explanation": "In Spanish, “rato” means a short period of time, equivalent to “momento” in Portuguese. It is a false friend of the Portuguese “rato,” meaning a rodent. “Un roedor pequeño que vive en las casas” is incorrect because the rodent is called “rata” or “ratón” in Spanish, and “rato” is a different word. “Un enojo repentino por una molestia” is incorrect because the request to wait only asks for a moment, with no indication of anger. “Una tontería sin importancia ni sentido” is incorrect because the speaker is asking for time and says nothing about something silly or pointless."
+        },
+        {
+          "locale": "es",
+          "prompt": "En \"Espérame un rato, ya salgo\", la palabra \"rato\" significa",
+          "options": [
+            "un período breve de tiempo",
+            "una tontería sin importancia ni sentido",
+            "un roedor pequeño que vive en las casas",
+            "un enojo repentino por una molestia"
+          ],
+          "explanation": "En español, “rato” es un lapso de tiempo corto, equivalente a “momento” en portugués. Es un falso amigo de “rato” en portugués, que designa un roedor. “Un roedor pequeño que vive en las casas” es incorrecta porque el roedor se llama “rata” o “ratón” en español, y “rato” es otra palabra. “Un enojo repentino por una molestia” es incorrecta porque en el contexto solo se pide que se espere un momento, sin indicios de enojo. “Una tontería sin importancia ni sentido” es incorrecta porque el hablante pide tiempo y no habla de nada absurdo ni sin sentido."
+        }
+      ]
+    }
+  ]
+}

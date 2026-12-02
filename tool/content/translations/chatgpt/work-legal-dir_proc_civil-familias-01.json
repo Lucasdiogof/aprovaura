@@ -1,6 +1,6 @@
 {
   "batch_id": "work-legal-dir_proc_civil-familias-01",
-  "status": "prepared_self_reviewed",
+  "status": "reviewed_for_import",
   "source": "Supabase public.servable_questions",
   "source_project": "cesuqfgrtcitatxvokez",
   "notes": "Tradução ChatGPT EN/ES com conferência de fonte, estrutura, ordem, gabarito e valores. Revisão linguística independente pendente.",
@@ -154,7 +154,7 @@
       "translations": [
         {
           "locale": "en",
-          "prompt": "In a civil case, the attorney was notified of the judgment on 06/11/2025, a Thursday (a business day treated as the publication date). The judge set a 8-day deadline to submit a response. Assume there are no holidays or suspensions of deadlines, Saturdays and Sundays are not business days, and the deadline falls on a business day. How many calendar days elapse from the publication date up to and including the last day of the time limit?",
+          "prompt": "In a civil case, the attorney was notified of the judgment on 06/11/2025, a Thursday (a business day treated as the publication date). The judge set an 8-day deadline to submit a response. Assume there are no holidays or suspensions of deadlines, Saturdays and Sundays are not business days, and the deadline falls on a business day. How many calendar days elapse from the publication date up to and including the last day of the time limit?",
           "options": [
             "12 days",
             "9 days",

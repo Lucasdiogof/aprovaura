@@ -1,0 +1,642 @@
+{
+  "batch_id": "work-legal-dir_consumidor-manual-01",
+  "status": "reviewed_for_import",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Tradução ChatGPT EN/ES com conferência de fonte, estrutura, ordem, gabarito e valores. Revisão linguística independente pendente.",
+  "count": 15,
+  "translations_count": 30,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "3023f65f-b47c-7e63-136a-99f5bf4538db",
+      "source_hash": "f1c17103989964f214e2c9c8fcaae302",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_consumidor",
+      "family": "direito_do_consumidor",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Quanto ao rol de práticas abusivas do art. 39 do CDC, é correto afirmar que ele:",
+        "options": [
+          "é exemplificativo, de modo que condutas não listadas também podem ser consideradas abusivas",
+          "aplica-se somente a fornecedores de serviços, e não a quem vende produtos",
+          "é taxativo, de modo que só as condutas expressamente descritas nos incisos podem ser tratadas como abusivas pelo intérprete",
+          "vale apenas para contratos escritos, ficando de fora vendas feitas verbalmente"
+        ],
+        "explanation": "O art. 39 veda as práticas listadas \"entre outras\", o que revela rol exemplificativo, e outras condutas podem ser tidas como abusivas. Não é taxativo. O dispositivo não se limita a contratos escritos nem a serviços: a venda casada, por exemplo, alcança o fornecimento de produto ou serviço condicionado a outro."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which statement about the list of abusive practices in art. 39 of the CDC (Brazilian Consumer Protection Code) is correct?",
+          "options": [
+            "It is illustrative, so conduct not listed may also be considered abusive.",
+            "It applies only to providers of services, not to sellers of products.",
+            "It is exhaustive, so only conduct expressly described in the items may be treated as abusive by the person interpreting the law.",
+            "It applies only to written contracts, leaving out sales made orally."
+          ],
+          "explanation": "Art. 39 prohibits the listed practices “among others,” so the list is illustrative and other conduct may be considered abusive. The list is not exhaustive. The provision is not limited to written contracts or to services. A tied sale, for example, can make the supply of one product or service conditional on acquiring another."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál de las siguientes afirmaciones sobre la lista de prácticas abusivas del art. 39 del CDC (Código de Defensa del Consumidor de Brasil) es correcta?",
+          "options": [
+            "Es enunciativa, por lo que también pueden considerarse abusivas conductas que no figuran en ella.",
+            "Se aplica únicamente a proveedores de servicios, no a vendedores de productos.",
+            "Es taxativa, por lo que quien interpreta la ley solo puede tratar como abusivas las conductas descritas expresamente en los incisos.",
+            "Solo rige para contratos escritos, de modo que quedan excluidas las ventas celebradas verbalmente."
+          ],
+          "explanation": "El art. 39 prohíbe las prácticas enumeradas «entre otras», lo que muestra que la lista es enunciativa y que otras conductas pueden considerarse abusivas. No es taxativa. La disposición no se limita a contratos escritos ni a servicios: la venta atada, por ejemplo, abarca el suministro de un producto o servicio condicionado a la adquisición de otro."
+        }
+      ]
+    },
+    {
+      "question_id": "8fd798c6-7a24-991d-86e1-ac7835bc12f8",
+      "source_hash": "5bf93c18ca8917d77da2678ebb9f7684",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_consumidor",
+      "family": "direito_do_consumidor",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Segundo o art. 39 do CDC, exigir do consumidor vantagem manifestamente excessiva constitui:",
+        "options": [
+          "infração de natureza apenas administrativa, sem efeito sobre o contrato firmado",
+          "conduta válida se a vantagem constar de cláusula clara do contrato de adesão",
+          "prática abusiva vedada ao fornecedor, que integra o rol de condutas do art. 39",
+          "prática tolerada enquanto o consumidor não comprovar prejuízo patrimonial efetivo"
+        ],
+        "explanation": "O art. 39, V, inclui a exigência de vantagem manifestamente excessiva entre as práticas vedadas ao fornecedor. Prever a vantagem em cláusula clara de adesão não a legitima, pois a abusividade está no desequilíbrio e não na falta de informação. Tratá-la como infração só administrativa ignora que a vedação protege a relação de consumo e pode repercutir no contrato. Exigir prova de prejuízo efetivo acrescenta requisito que o inciso não traz."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under art. 39 of the CDC (Brazilian Consumer Protection Code), demanding a manifestly excessive advantage from the consumer constitutes:",
+          "options": [
+            "an administrative violation only, with no effect on the contract entered into",
+            "permissible conduct if the advantage appears in a clear clause of the adhesion contract",
+            "an abusive practice prohibited for suppliers and included in the list of conduct in art. 39",
+            "a practice that is allowed unless the consumer proves actual financial loss"
+          ],
+          "explanation": "Art. 39, V, lists demanding a manifestly excessive advantage among the prohibited practices for suppliers. Including the advantage in a clearly worded clause of an adhesion contract does not make it lawful, because it is abusive due to the imbalance, rather than a lack of information. Treating it as an administrative violation alone overlooks that the prohibition protects the consumer relationship and can affect the contract. Requiring proof of actual loss would add a condition the provision does not contain."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según el art. 39 del CDC (Código de Defensa del Consumidor de Brasil), exigir al consumidor una ventaja manifiestamente excesiva constituye:",
+          "options": [
+            "una infracción exclusivamente administrativa, sin efecto sobre el contrato celebrado",
+            "una conducta válida si la ventaja figura en una cláusula clara del contrato de adhesión",
+            "una práctica abusiva prohibida al proveedor, incluida en la lista de conductas del art. 39",
+            "una práctica tolerada mientras el consumidor no pruebe un perjuicio patrimonial efectivo"
+          ],
+          "explanation": "El art. 39, V, incluye la exigencia de una ventaja manifiestamente excesiva entre las prácticas prohibidas al proveedor. Incluir la ventaja en una cláusula clara de un contrato de adhesión no la legitima, pues el carácter abusivo se debe al desequilibrio y no a la falta de información. Tratarla como una infracción exclusivamente administrativa pasa por alto que la prohibición protege la relación de consumo y puede repercutir en el contrato. Exigir prueba de un perjuicio efectivo añade un requisito que el inciso no contempla."
+        }
+      ]
+    },
+    {
+      "question_id": "d085c2dc-5041-7641-301d-b7799b34691f",
+      "source_hash": "36a764188e52c5cf1e2f9abdde6ac66c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_consumidor",
+      "family": "direito_do_consumidor",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Qual das situações abaixo configura venda casada, nos termos do Código de Defesa do Consumidor?",
+        "options": [
+          "Loja que informa com clareza que determinado modelo de televisor é vendido apenas na cor preta",
+          "Mercado que anuncia desconto no segundo pacote de café, deixando o cliente livre para comprar apenas um",
+          "Restaurante que só serve o prato principal se o cliente pedir, obrigatoriamente, a sobremesa da casa",
+          "Padaria que oferece pão de queijo gratuito a quem compra um litro de leite, sem obrigar a compra"
+        ],
+        "explanation": "Só o restaurante condiciona o fornecimento de um produto (o prato) à aquisição de outro (a sobremesa), o que é venda casada do art. 39, I. O desconto no segundo pacote deixa o cliente livre para comprar um só. A limitação de cor trata da oferta disponível, sem exigir outro produto. O brinde opcional não subordina a venda do leite a nenhuma compra adicional."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which of the following situations constitutes a tied sale under Brazil's Consumer Protection Code?",
+          "options": [
+            "A store clearly informs customers that a particular television model is available only in black.",
+            "A grocery store offers a discount on the second package of coffee, leaving customers free to buy just one.",
+            "A restaurant serves the main course only if the customer also orders the house dessert.",
+            "A bakery offers free pão de queijo (cheese bread) to anyone who buys a liter of milk, without requiring that purchase."
+          ],
+          "explanation": "Only the restaurant makes supplying one product (the main course) conditional on buying another (the dessert), which is a tied sale under art. 39, I. The discount on the second package leaves the customer free to buy just one. The color restriction concerns what is available and does not require another product. The optional free item does not make selling the milk conditional on any additional purchase."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál de las siguientes situaciones constituye una venta atada según el Código de Defensa del Consumidor de Brasil?",
+          "options": [
+            "Una tienda informa claramente que determinado modelo de televisor solo se vende en negro.",
+            "Un supermercado anuncia un descuento en el segundo paquete de café, dejando al cliente en libertad de comprar uno solo.",
+            "Un restaurante solo sirve el plato principal si el cliente pide obligatoriamente el postre de la casa.",
+            "Una panadería ofrece pão de queijo (pan de queso) gratis a quien compre un litro de leche, sin obligar a realizar esa compra."
+          ],
+          "explanation": "Solo el restaurante condiciona el suministro de un producto (el plato) a la adquisición de otro (el postre), lo que constituye una venta atada según el art. 39, I. El descuento en el segundo paquete permite al cliente comprar uno solo. La limitación de color se refiere a la oferta disponible y no exige otro producto. El obsequio opcional no condiciona la venta de la leche a ninguna compra adicional."
+        }
+      ]
+    },
+    {
+      "question_id": "24601d2c-08bc-3337-f773-e083898b21ac",
+      "source_hash": "d9bac0a5664028eae276e21ff9944de5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_consumidor",
+      "family": "direito_do_consumidor",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um consumidor devia R$ 380,00, mas foi cobrado e pagou R$ 500,00, sem engano justificável por parte do fornecedor. Pelo art. 42, parágrafo único, ele tem direito à repetição de:",
+        "options": [
+          "R$ 240,00, que é o dobro do que pagou em excesso (R$ 120,00)",
+          "R$ 760,00, que é o dobro do valor que realmente devia",
+          "R$ 120,00, que é apenas o valor pago em excesso",
+          "R$ 1.000,00, que é o dobro do valor total que pagou"
+        ],
+        "explanation": "O excesso foi de R$ 500,00 menos R$ 380,00, ou seja, R$ 120,00. A lei manda devolver o dobro do que foi pago em excesso: R$ 240,00. Devolver só R$ 120,00 ignora o dobro. Dobrar o total pago ou a dívida real aplica o dobro à base errada, pois a regra incide apenas sobre o excesso."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A consumer owed R$ 380.00 but was charged and paid R$ 500.00, with no justifiable error by the supplier. Under the sole paragraph of art. 42, the consumer is entitled to recover:",
+          "options": [
+            "R$ 240.00, which is twice the amount overpaid (R$ 120.00)",
+            "R$ 760.00, which is twice the amount actually owed",
+            "R$ 120.00, which is only the amount overpaid",
+            "R$ 1,000.00, which is twice the total amount paid"
+          ],
+          "explanation": "The overpayment was R$ 500.00 minus R$ 380.00, or R$ 120.00. The law requires a refund of twice the amount overpaid: R$ 240.00. Refunding only R$ 120.00 fails to double the excess. Doubling the total payment or the amount actually owed uses the wrong base because the rule applies only to the overpayment."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un consumidor debía R$ 380,00, pero le cobraron y pagó R$ 500,00, sin que mediara un error justificable del proveedor. Según el párrafo único del art. 42, tiene derecho a recuperar:",
+          "options": [
+            "R$ 240,00, que es el doble de lo que pagó en exceso (R$ 120,00)",
+            "R$ 760,00, que es el doble de lo que realmente debía",
+            "R$ 120,00, que corresponde solo al exceso pagado",
+            "R$ 1.000,00, que es el doble del total que pagó"
+          ],
+          "explanation": "El exceso fue de R$ 500,00 menos R$ 380,00, es decir, R$ 120,00. La ley ordena devolver el doble de lo pagado en exceso: R$ 240,00. Devolver solo R$ 120,00 omite aplicar el doble. Duplicar el pago total o la deuda real aplica el factor a una base incorrecta, porque la regla se aplica únicamente al exceso."
+        }
+      ]
+    },
+    {
+      "question_id": "275c4266-fa39-39b9-3e63-b8835ebb8913",
+      "source_hash": "1b6253fec96b3fa1141a2a8996f0fab3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_consumidor",
+      "family": "direito_do_consumidor",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Segundo o art. 42 do CDC, na cobrança de débitos o consumidor inadimplente:",
+        "options": [
+          "pode ser cobrado por qualquer meio, desde que o débito seja líquido",
+          "não será exposto a ridículo, nem submetido a constrangimento",
+          "pode ter seu nome divulgado entre vizinhos, para forçar o pagamento",
+          "perde a proteção do CDC enquanto a dívida não for quitada"
+        ],
+        "explanation": "O art. 42, caput, veda a exposição do devedor a ridículo e a qualquer constrangimento na cobrança. A liquidez da dívida não autoriza qualquer meio de cobrança. Divulgar o débito entre vizinhos é exatamente a exposição que a norma proíbe. A inadimplência não retira a proteção do CDC do consumidor."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under art. 42 of the CDC (Brazilian Consumer Protection Code), when a debt is being collected, a consumer in default:",
+          "options": [
+            "may be pursued by any means as long as the amount owed is ascertainable",
+            "must not be exposed to ridicule or subjected to harassment",
+            "may have their name disclosed to neighbors to force payment",
+            "loses the protection of the CDC until the debt is paid"
+          ],
+          "explanation": "The main provision of art. 42 prohibits exposing the debtor to ridicule or subjecting them to any harassment during collection. An ascertainable debt does not permit unrestricted methods of collection. Disclosing the debt to neighbors is exactly the sort of exposure the provision prohibits. Default does not deprive the consumer of protection under the CDC."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según el art. 42 del CDC (Código de Defensa del Consumidor de Brasil), durante el cobro de deudas, el consumidor moroso:",
+          "options": [
+            "puede ser objeto de cobro por cualquier medio, siempre que la deuda sea líquida",
+            "no será expuesto al ridículo ni sometido a presiones indebidas",
+            "puede ver divulgado su nombre entre los vecinos para forzar el pago",
+            "pierde la protección del CDC mientras no liquide la deuda"
+          ],
+          "explanation": "El encabezado del art. 42 prohíbe exponer al deudor al ridículo o someterlo a cualquier forma de presión indebida durante el cobro. La liquidez de la deuda no autoriza cualquier medio de cobro. Divulgar la deuda entre los vecinos es precisamente la exposición que prohíbe la norma. La mora no priva al consumidor de la protección del CDC."
+        }
+      ]
+    },
+    {
+      "question_id": "314c3c01-14c6-7937-436b-1fafa072fd87",
+      "source_hash": "ec656f75fc5f9420f94c4265a087fec4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_consumidor",
+      "family": "direito_do_consumidor",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma empresa de cobrança telefona ao empregador de um devedor e diz, na frente dos colegas, que ele é caloteiro. Essa conduta:",
+        "options": [
+          "é vedada apenas se a dívida for de valor inferior a um salário mínimo",
+          "é lícita, pois a dívida existe e o credor pode usar qualquer meio para receber",
+          "é lícita se o contrato de adesão previu a ligação ao local de trabalho",
+          "é vedada, pois o devedor não pode ser exposto a ridículo nem constrangido na cobrança"
+        ],
+        "explanation": "Expor o devedor perante colegas como caloteiro é o ridículo e o constrangimento que o art. 42, caput, proíbe. A existência da dívida não autoriza qualquer meio de cobrança. Cláusula contratual não afasta a proibição, e o dispositivo não faz distinção por valor da dívida, de modo que o limite de um salário mínimo não existe."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A debt collection company calls a debtor's employer and calls the debtor a deadbeat in front of the debtor's colleagues. This conduct:",
+          "options": [
+            "is prohibited only if the debt is less than one minimum wage",
+            "is lawful because the debt exists and the creditor may use any means to collect it",
+            "is lawful if the adhesion contract provided for calls to the workplace",
+            "is prohibited because the debtor must not be exposed to ridicule or harassed during collection"
+          ],
+          "explanation": "Calling the debtor a deadbeat in front of colleagues subjects the debtor to the ridicule and harassment prohibited by the main provision of art. 42. The fact that a debt exists does not authorize any means of collection. A contract term does not override the prohibition, and the provision makes no distinction based on the amount owed, so there is no one-minimum-wage threshold."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa de cobranza llama al empleador de un deudor y, delante de sus compañeros, afirma que el deudor es un mal pagador. Esta conducta:",
+          "options": [
+            "solo está prohibida si la deuda es inferior a un salario mínimo",
+            "es lícita, pues la deuda existe y el acreedor puede emplear cualquier medio para cobrarla",
+            "es lícita si el contrato de adhesión preveía la llamada al lugar de trabajo",
+            "está prohibida, pues durante el cobro no se puede exponer al deudor al ridículo ni ejercer presiones indebidas sobre él"
+          ],
+          "explanation": "Calificar al deudor de mal pagador ante sus compañeros constituye la exposición al ridículo y la presión indebida que prohíbe el encabezado del art. 42. La existencia de la deuda no autoriza cualquier medio de cobro. Una cláusula contractual no desplaza la prohibición, y la disposición no distingue en función del importe de la deuda. Por tanto, no existe un umbral de un salario mínimo."
+        }
+      ]
+    },
+    {
+      "question_id": "715a62d9-b922-d2ce-8df4-a2f70b0fde75",
+      "source_hash": "dc1fae69f594b6b76034da0b37eaf0bf",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_consumidor",
+      "family": "direito_do_consumidor",
+      "correct_index": 0,
+      "source": {
+        "prompt": "O art. 54, § 3º, do CDC (redação da Lei 11.785/2008) determina que os contratos de adesão sejam escritos com fonte:",
+        "options": [
+          "não inferior ao corpo doze",
+          "em negrito apenas nas cláusulas favoráveis ao fornecedor",
+          "não superior ao corpo oito",
+          "em tamanho livre, desde que haja resumo ao final"
+        ],
+        "explanation": "O dispositivo exige caracteres ostensivos e legíveis, com fonte não inferior ao corpo doze. Um limite superior de corpo oito inverteria a lógica da legibilidade. A lei não manda destacar em negrito as cláusulas favoráveis ao fornecedor, e o tamanho da fonte não é livre, nem supre a exigência por meio de resumo ao final do contrato."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Art. 54, § 3, of the CDC (Brazilian Consumer Protection Code), as worded by Law 11.785/2008, requires adhesion contracts to be written in:",
+          "options": [
+            "at least twelve-point type",
+            "bold type only in the clauses that favor the supplier",
+            "type no larger than eight points",
+            "any type size, provided there is a summary at the end"
+          ],
+          "explanation": "The provision requires conspicuous, legible characters in type no smaller than twelve points. A maximum size of eight points would work against legibility. The law does not require clauses favoring the supplier to appear in bold. Type size is not unrestricted, and a summary at the end of the contract does not meet the requirement."
+        },
+        {
+          "locale": "es",
+          "prompt": "El art. 54, § 3, del CDC (Código de Defensa del Consumidor de Brasil), según la redacción de la Ley 11.785/2008, ordena que los contratos de adhesión se escriban con letra:",
+          "options": [
+            "de un tamaño no inferior a doce puntos",
+            "en negrita únicamente en las cláusulas favorables al proveedor",
+            "de un tamaño no superior a ocho puntos",
+            "de cualquier tamaño, siempre que haya un resumen al final"
+          ],
+          "explanation": "La disposición exige caracteres visibles y legibles, con letra de al menos doce puntos. Un máximo de ocho puntos invertiría la lógica de la legibilidad. La ley no obliga a resaltar en negrita las cláusulas favorables al proveedor, y el tamaño de letra no es libre. Un resumen al final del contrato tampoco satisface la exigencia."
+        }
+      ]
+    },
+    {
+      "question_id": "a1b521da-1c77-2787-5c86-ce0b8dcb2820",
+      "source_hash": "e0a91884841401ad19044770253792ba",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_consumidor",
+      "family": "direito_do_consumidor",
+      "correct_index": 1,
+      "source": {
+        "prompt": "De acordo com o parágrafo único do art. 42 do CDC, o consumidor cobrado que pagou quantia indevida tem direito à devolução:",
+        "options": [
+          "em valor igual ao triplo do total pago, em qualquer hipótese",
+          "em valor igual ao dobro do que pagou em excesso, salvo engano justificável",
+          "do valor simples, acrescido de multa de 10%, salvo prova de má-fé",
+          "do dobro do valor total da dívida, ainda que parte fosse devida"
+        ],
+        "explanation": "O art. 42, parágrafo único, assegura a repetição do indébito pelo dobro do que foi pago em excesso, salvo engano justificável. O triplo não está previsto. Não há multa de 10% nem exigência de prova de má-fé. E o dobro incide sobre o excesso, não sobre o valor total da dívida, parte da qual era devida."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under the sole paragraph of art. 42 of the CDC (Brazilian Consumer Protection Code), a consumer who has been charged and has paid an amount not owed is entitled to a refund:",
+          "options": [
+            "equal to three times the total amount paid, in all cases",
+            "equal to twice the amount overpaid, unless there was a justifiable error",
+            "of the amount alone plus a 10% penalty, unless bad faith is proven",
+            "of twice the total debt, even if part of it was owed"
+          ],
+          "explanation": "The sole paragraph of art. 42 allows recovery of twice the amount overpaid, unless there was a justifiable error. It does not provide for triple repayment. There is no 10% penalty or requirement to prove bad faith. Doubling applies to the overpayment, rather than to the full debt, part of which was owed."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según el párrafo único del art. 42 del CDC (Código de Defensa del Consumidor de Brasil), el consumidor al que se le cobró y que pagó una suma indebida tiene derecho a una devolución:",
+          "options": [
+            "igual al triple del total pagado, en cualquier caso",
+            "igual al doble de lo pagado en exceso, salvo error justificable",
+            "por el importe simple más una multa del 10%, salvo que se pruebe mala fe",
+            "por el doble del valor total de la deuda, aunque una parte fuera debida"
+          ],
+          "explanation": "El párrafo único del art. 42 garantiza la repetición de lo indebido por el doble del importe pagado en exceso, salvo error justificable. No se prevé el triple. Tampoco hay una multa del 10% ni se exige probar mala fe. El doble se aplica al exceso, no al importe total de la deuda, parte de la cual sí era debida."
+        }
+      ]
+    },
+    {
+      "question_id": "ca90e1f3-6d51-367d-a271-78a1b83be5c1",
+      "source_hash": "62b03f8cd2e9967095f4395e8c635b87",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_consumidor",
+      "family": "direito_do_consumidor",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Segundo o CDC, é contrato de adesão aquele cujas cláusulas foram:",
+        "options": [
+          "fixadas por decisão judicial, em ação coletiva de consumo",
+          "negociadas uma a uma entre fornecedor e consumidor, com igualdade formal",
+          "redigidas pelo consumidor e submetidas à aprovação do fornecedor",
+          "estabelecidas unilateralmente pelo fornecedor, para aplicação uniforme"
+        ],
+        "explanation": "O art. 54, caput, define o contrato de adesão como aquele cujas cláusulas foram estabelecidas unilateralmente, sem negociação individual. Cláusulas negociadas uma a uma caracterizam outra modalidade contratual. Contrato de adesão não depende de decisão judicial, e a elaboração pelo consumidor inverteria a figura, pois quem redige é o fornecedor."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under the CDC (Brazilian Consumer Protection Code), an adhesion contract is one whose terms were:",
+          "options": [
+            "set by a judicial decision in a collective consumer action",
+            "negotiated individually by the supplier and the consumer on a formally equal footing",
+            "drafted by the consumer and submitted to the supplier for approval",
+            "set unilaterally by the supplier for uniform application"
+          ],
+          "explanation": "The main provision of art. 54 defines an adhesion contract as one whose terms were set unilaterally, without individual negotiation. Individually negotiated terms characterize a different type of contract. An adhesion contract does not depend on a court decision. Having the consumer draft the terms would reverse the roles, since it is the supplier who drafts them."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según el CDC (Código de Defensa del Consumidor de Brasil), es contrato de adhesión aquel cuyas cláusulas fueron:",
+          "options": [
+            "fijadas mediante una decisión judicial en una acción colectiva de consumo",
+            "negociadas una a una entre el proveedor y el consumidor en condiciones de igualdad formal",
+            "redactadas por el consumidor y sometidas a la aprobación del proveedor",
+            "establecidas unilateralmente por el proveedor para aplicarlas de manera uniforme"
+          ],
+          "explanation": "El encabezado del art. 54 define el contrato de adhesión como aquel cuyas cláusulas se establecieron unilateralmente, sin negociación individual. Las cláusulas negociadas una a una caracterizan otra modalidad contractual. El contrato de adhesión no depende de una decisión judicial, y si el consumidor redactara las cláusulas se invertirían los papeles, pues quien las redacta es el proveedor."
+        }
+      ]
+    },
+    {
+      "question_id": "0772ad5f-a84e-688b-dd3a-71f947af5369",
+      "source_hash": "f0a4e67080a5d6484fb90ac53d39aded",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_consumidor",
+      "family": "direito_do_consumidor",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Segundo o conceito do art. 2º, caput, do CDC, consumidor é:",
+        "options": [
+          "quem celebra contrato escrito de compra e venda com fornecedor estabelecido no mercado",
+          "toda pessoa que desenvolve atividade de produção, montagem, importação ou distribuição de produtos",
+          "toda pessoa física ou jurídica que adquire ou utiliza produto ou serviço como destinatário final",
+          "a pessoa física que adquire produto ou serviço, ficando a pessoa jurídica fora do conceito"
+        ],
+        "explanation": "O art. 2º, caput, define consumidor como pessoa física ou jurídica que adquire ou utiliza produto ou serviço como destinatário final. A exclusão da pessoa jurídica contraria o texto, que a inclui expressamente. Contrato escrito não é requisito do conceito. Quem desenvolve atividade de produção, montagem, importação ou distribuição de produtos descreve o fornecedor (art. 3º, caput), que está do outro lado da relação."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under the definition in the main provision of art. 2 of the CDC (Brazilian Consumer Protection Code), a consumer is:",
+          "options": [
+            "anyone who enters into a written sales contract with an established supplier in the market",
+            "any person engaged in the production, assembly, import, or distribution of products",
+            "any natural or legal person who acquires or uses a product or service as its final recipient",
+            "a natural person who acquires a product or service, with legal persons excluded from the definition"
+          ],
+          "explanation": "The main provision of art. 2 defines a consumer as a natural or legal person who acquires or uses a product or service as its final recipient. Excluding legal persons contradicts the text, which expressly includes them. A written contract is not required. A person engaged in the production, assembly, import, or distribution of products is described as the supplier (main provision of art. 3), on the other side of the relationship."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según la definición del encabezado del art. 2 del CDC (Código de Defensa del Consumidor de Brasil), consumidor es:",
+          "options": [
+            "quien celebra un contrato escrito de compraventa con un proveedor establecido en el mercado",
+            "toda persona que desarrolla actividades de producción, montaje, importación o distribución de productos",
+            "toda persona física o jurídica que adquiere o utiliza un producto o servicio como destinatario final",
+            "la persona física que adquiere un producto o servicio, quedando la persona jurídica fuera de la definición"
+          ],
+          "explanation": "El encabezado del art. 2 define al consumidor como la persona física o jurídica que adquiere o utiliza un producto o servicio como destinatario final. Excluir a la persona jurídica contradice el texto, que la incluye expresamente. El contrato escrito no es un requisito. Quien desarrolla actividades de producción, montaje, importación o distribución de productos se ajusta a la descripción del proveedor (encabezado del art. 3), que está del otro lado de la relación."
+        }
+      ]
+    },
+    {
+      "question_id": "21e76d09-0ccc-c8b8-b3a6-92f9ed224c1a",
+      "source_hash": "8218b7982fcfb583cd649334825d0cf0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_consumidor",
+      "family": "direito_do_consumidor",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Segundo o art. 170, V, da Constituição Federal, a defesa do consumidor é:",
+        "options": [
+          "atribuição exclusiva da Defensoria Pública, que representa os consumidores em juízo",
+          "limite à livre iniciativa, que a afasta nas relações entre fornecedores e consumidores",
+          "competência privativa da União, vedado aos Estados legislar sobre dano ao consumidor",
+          "princípio da ordem econômica, que a atividade econômica em geral deve observar"
+        ],
+        "explanation": "O art. 170, V, da CF/88 inclui a defesa do consumidor entre os princípios da ordem econômica, que a atividade econômica deve observar. Não é um limite que afasta a livre iniciativa: livre iniciativa e defesa do consumidor convivem na ordem econômica. A legislação sobre responsabilidade por dano ao consumidor é competência concorrente (art. 24, VIII), e não privativa da União. A defesa do consumidor também não é atribuição exclusiva da Defensoria Pública."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under art. 170, V, of Brazil's Federal Constitution, consumer protection is:",
+          "options": [
+            "an exclusive function of the Defensoria Pública (Public Defender's Office), which represents consumers in court",
+            "a restriction on free enterprise that displaces it in dealings between suppliers and consumers",
+            "an exclusive legislative power of the Union, barring states from legislating on harm to consumers",
+            "a principle of the economic order that economic activity in general must observe"
+          ],
+          "explanation": "Art. 170, V, of the 1988 Federal Constitution includes consumer protection among the principles of the economic order that economic activity must observe. It does not displace free enterprise, as free enterprise and consumer protection coexist in the economic order. Legislation on liability for harm to consumers is a concurrent legislative power (art. 24, VIII), rather than an exclusive power of the Union. Consumer protection is also not an exclusive function of the Public Defender's Office."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según el art. 170, V, de la Constitución Federal de Brasil, la defensa del consumidor es:",
+          "options": [
+            "una atribución exclusiva de la Defensoria Pública (Defensoría Pública), que representa a los consumidores ante los tribunales",
+            "un límite a la libre iniciativa que la desplaza en las relaciones entre proveedores y consumidores",
+            "una competencia privativa de la Unión, por la que se prohíbe a los estados legislar sobre daños al consumidor",
+            "un principio del orden económico que la actividad económica en general debe observar"
+          ],
+          "explanation": "El art. 170, V, de la Constitución Federal de 1988 incluye la defensa del consumidor entre los principios del orden económico que la actividad económica debe observar. No desplaza a la libre iniciativa, pues ambas coexisten en el orden económico. La legislación sobre responsabilidad por daños al consumidor es de competencia concurrente (art. 24, VIII) y no privativa de la Unión. La defensa del consumidor tampoco es una atribución exclusiva de la Defensoría Pública."
+        }
+      ]
+    },
+    {
+      "question_id": "37a4a2c5-a03a-9da8-2652-8ea8a75b812d",
+      "source_hash": "c696eca57f8bf779fa99a4bafe800d7a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_consumidor",
+      "family": "direito_do_consumidor",
+      "correct_index": 2,
+      "source": {
+        "prompt": "O reconhecimento da vulnerabilidade do consumidor no mercado de consumo é, no CDC, um:",
+        "options": [
+          "efeito da inversão do ônus da prova, aplicada nas ações de consumo em geral",
+          "requisito para que alguém seja considerado consumidor, a ser provado em juízo",
+          "princípio da Política Nacional das Relações de Consumo, que orienta a atuação estatal",
+          "privilégio concedido ao consumidor pessoa física de baixa renda, em razão da renda"
+        ],
+        "explanation": "O art. 4º, I, inclui o reconhecimento da vulnerabilidade do consumidor entre os princípios da Política Nacional das Relações de Consumo. Não é requisito de prova para ser consumidor, que se define como destinatário final (art. 2º). Não se limita a pessoas de baixa renda nem decorre da inversão do ônus da prova, que é regra processual distinta (art. 6º, VIII)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under the CDC (Brazilian Consumer Protection Code), recognition of consumer vulnerability in the consumer market is:",
+          "options": [
+            "an effect of shifting the burden of proof, applied in consumer actions generally",
+            "a requirement for recognition as a consumer that must be proven in court",
+            "a principle of the Política Nacional das Relações de Consumo (National Policy on Consumer Relations), which guides government action",
+            "a privilege granted to low-income consumers who are natural persons, based on their income"
+          ],
+          "explanation": "Art. 4, I, includes recognition of consumer vulnerability among the principles of the National Policy on Consumer Relations. To qualify as a consumer, there is no requirement to prove vulnerability: a consumer is defined as a final recipient (art. 2). The principle is not limited to people with low incomes, and it does not arise from shifting the burden of proof, which is a separate procedural rule (art. 6, VIII)."
+        },
+        {
+          "locale": "es",
+          "prompt": "El reconocimiento de la vulnerabilidad del consumidor en el mercado de consumo es, según el CDC (Código de Defensa del Consumidor de Brasil):",
+          "options": [
+            "un efecto de la inversión de la carga de la prueba, aplicada en las acciones de consumo en general",
+            "un requisito para que alguien sea considerado consumidor, que debe probarse ante el juez",
+            "un principio de la Política Nacional das Relações de Consumo (Política Nacional de Relaciones de Consumo), que orienta la actuación estatal",
+            "un privilegio concedido al consumidor que es persona física de bajos ingresos, en función de sus ingresos"
+          ],
+          "explanation": "El art. 4, I, incluye el reconocimiento de la vulnerabilidad del consumidor entre los principios de la Política Nacional de Relaciones de Consumo. No es un requisito que se deba probar para ser consumidor, pues el consumidor se define como destinatario final (art. 2). No se limita a las personas de bajos ingresos ni deriva de la inversión de la carga de la prueba, que es una regla procesal distinta (art. 6, VIII)."
+        }
+      ]
+    },
+    {
+      "question_id": "45a66def-303c-d3bd-c191-48166e55f48b",
+      "source_hash": "aa28c02c100ca02de3133c430bed2616",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_consumidor",
+      "family": "direito_do_consumidor",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A Constituição Federal estabelece, entre os direitos e garantias fundamentais, que:",
+        "options": [
+          "a defesa do consumidor só terá efeito após regulamentação contratual entre as partes",
+          "a defesa do consumidor é matéria de competência exclusiva dos Estados, e não da União",
+          "a defesa do consumidor é diretriz da ordem econômica, sem status de direito fundamental",
+          "o Estado promoverá, na forma da lei, a defesa do consumidor, direito fundamental"
+        ],
+        "explanation": "O art. 5º, XXXII, da CF/88 determina que o Estado promoverá, na forma da lei, a defesa do consumidor, o que a coloca entre os direitos e garantias fundamentais. A defesa do consumidor também é princípio da ordem econômica (art. 170, V), mas isso não lhe retira a condição de direito fundamental. Não é competência exclusiva dos Estados, pois há competência concorrente (art. 24, VIII). E não depende de acordo entre as partes: é dever estatal."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Among the fundamental rights and guarantees, Brazil's Federal Constitution provides that:",
+          "options": [
+            "consumer protection takes effect only once the parties have regulated it by contract",
+            "consumer protection is a matter within the exclusive legislative power of the states, not the Union",
+            "consumer protection is a guideline of the economic order, without the status of a fundamental right",
+            "the State shall promote consumer protection, a fundamental right, as provided by law"
+          ],
+          "explanation": "Art. 5, XXXII, of the 1988 Federal Constitution requires the State to promote consumer protection as provided by law, placing it among the fundamental rights and guarantees. Consumer protection is also a principle of the economic order (art. 170, V), which does not deprive it of its status as a fundamental right. It is not within the exclusive power of the states, since the legislative power is concurrent (art. 24, VIII). It does not depend on agreement between the parties, as it is a duty of the State."
+        },
+        {
+          "locale": "es",
+          "prompt": "La Constitución Federal de Brasil establece, entre los derechos y garantías fundamentales, que:",
+          "options": [
+            "la defensa del consumidor solo surtirá efecto después de que las partes la regulen por contrato",
+            "la defensa del consumidor es materia de competencia exclusiva de los estados y no de la Unión",
+            "la defensa del consumidor es una directriz del orden económico, sin condición de derecho fundamental",
+            "el Estado promoverá, en la forma prevista por la ley, la defensa del consumidor, que es un derecho fundamental"
+          ],
+          "explanation": "El art. 5, XXXII, de la Constitución Federal de 1988 ordena al Estado promover, en la forma prevista por la ley, la defensa del consumidor, lo que la sitúa entre los derechos y garantías fundamentales. La defensa del consumidor también es un principio del orden económico (art. 170, V), pero eso no le quita su condición de derecho fundamental. No es una competencia exclusiva de los estados, pues existe competencia concurrente (art. 24, VIII). Tampoco depende de un acuerdo entre las partes, pues es un deber estatal."
+        }
+      ]
+    },
+    {
+      "question_id": "442e98e9-27bc-a428-5c37-d94f0da12f42",
+      "source_hash": "91ae12dc7a4b4202099d3f31f83dd570",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_consumidor",
+      "family": "direito_do_consumidor",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Carla recebeu um pacote de biscoitos, produto não durável, com vício aparente, e reclamou 45 dias depois de recebê-lo. Pelo art. 26 do CDC, seu direito de reclamar:",
+        "options": [
+          "não decaiu, pois o prazo do art. 26 só vale para vícios ocultos, e não para os aparentes",
+          "ainda não decaiu, pois o prazo para qualquer vício aparente é de 90 dias",
+          "ainda não decaiu, pois se aplica o prazo prescricional de cinco anos do art. 27",
+          "já decaiu, pois para produto não durável o prazo de decadência é de 30 dias"
+        ],
+        "explanation": "O art. 26, I, fixa em 30 dias o prazo de decadência para reclamar de vícios aparentes de produtos não duráveis, e 45 dias já o ultrapassam. O prazo de 90 dias vale para duráveis. Os cinco anos do art. 27 tratam da pretensão de reparação por fato do produto. E o art. 26 trata justamente dos vícios aparentes, como o caso."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Carla received a package of cookies, a nondurable product, with an obvious defect and complained 45 days after receiving it. Under art. 26 of the CDC (Brazilian Consumer Protection Code), her right to complain:",
+          "options": [
+            "has not expired, because the time limit in art. 26 applies only to hidden defects, not obvious ones",
+            "has not yet expired, because the time limit for any obvious defect is 90 days",
+            "has not yet expired, because the five-year limitation period in art. 27 applies",
+            "has already expired, because for a nondurable product the right lapses after 30 days"
+          ],
+          "explanation": "Art. 26, I, sets a 30-day time limit after which the right to complain about an obvious defect in a nondurable product lapses, and 45 days exceeds it. The 90-day period applies to durable products. The five-year period in art. 27 concerns claims for compensation for harm caused by a product. Art. 26 specifically addresses obvious defects such as the one in this case."
+        },
+        {
+          "locale": "es",
+          "prompt": "Carla recibió un paquete de galletas, un producto no duradero, con un defecto aparente y reclamó 45 días después de recibirlo. Según el art. 26 del CDC (Código de Defensa del Consumidor de Brasil), su derecho a reclamar:",
+          "options": [
+            "no ha caducado, pues el plazo del art. 26 solo se aplica a los defectos ocultos y no a los aparentes",
+            "aún no ha caducado, pues el plazo para cualquier defecto aparente es de 90 días",
+            "aún no ha caducado, pues se aplica el plazo de prescripción de cinco años del art. 27",
+            "ya ha caducado, pues en el caso de un producto no duradero el plazo de caducidad es de 30 días"
+          ],
+          "explanation": "El art. 26, I, fija en 30 días el plazo de caducidad para reclamar por defectos aparentes en productos no duraderos, y 45 días ya lo exceden. El plazo de 90 días se aplica a los productos duraderos. Los cinco años del art. 27 se refieren a la pretensión de reparación por daños causados por un producto. El art. 26 se refiere precisamente a defectos aparentes como el de este caso."
+        }
+      ]
+    },
+    {
+      "question_id": "71d0e2ac-1802-9b1d-4834-984f017424e5",
+      "source_hash": "7585205e607911b826a439c553357d64",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_consumidor",
+      "family": "direito_do_consumidor",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Segundo o art. 27, caput, do CDC, a pretensão à reparação pelos danos causados por fato do produto ou do serviço prescreve em:",
+        "options": [
+          "90 dias, contados da entrega do produto ou do término da execução do serviço contratado",
+          "dez anos, contados da data da compra, independentemente do momento em que o dano foi conhecido",
+          "30 dias, contados da data em que o consumidor adquiriu o produto ou contratou o serviço",
+          "cinco anos, contados a partir do conhecimento do dano e de sua autoria pelo consumidor"
+        ],
+        "explanation": "O art. 27, caput, fixa em cinco anos a prescrição da pretensão à reparação por fato do produto ou do serviço, com contagem do conhecimento do dano e de sua autoria. Os prazos de 30 e 90 dias são os de decadência para reclamar de vícios aparentes (art. 26). Dez anos não é prazo do dispositivo, e a contagem não parte da compra."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under the main provision of art. 27 of the CDC (Brazilian Consumer Protection Code), a claim for compensation for harm caused by a product or service is time-barred after:",
+          "options": [
+            "90 days from delivery of the product or completion of the contracted service",
+            "ten years from the purchase date, regardless of when the harm became known",
+            "30 days from the date on which the consumer acquired the product or contracted for the service",
+            "five years from when the consumer became aware of the harm and who caused it"
+          ],
+          "explanation": "The main provision of art. 27 establishes a five-year limitation period for a claim for compensation for harm caused by a product or service, starting when the harm and the party who caused it become known. The 30- and 90-day periods are the periods after which the right to complain about obvious defects lapses (art. 26). The provision does not set a ten-year period, and the period does not start at purchase."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según el encabezado del art. 27 del CDC (Código de Defensa del Consumidor de Brasil), la pretensión de reparación por daños causados por un producto o servicio prescribe a los:",
+          "options": [
+            "90 días, contados desde la entrega del producto o desde la finalización del servicio contratado",
+            "diez años, contados desde la fecha de compra, independientemente de cuándo se conoció el daño",
+            "30 días, contados desde la fecha en que el consumidor adquirió el producto o contrató el servicio",
+            "cinco años, contados desde que el consumidor conoció el daño y quién lo causó"
+          ],
+          "explanation": "El encabezado del art. 27 fija en cinco años la prescripción de la pretensión de reparación por daños causados por un producto o servicio, a partir del conocimiento del daño y de quién lo causó. Los plazos de 30 y 90 días son de caducidad para reclamar por defectos aparentes (art. 26). La disposición no fija un plazo de diez años y el cómputo no se inicia con la compra."
+        }
+      ]
+    }
+  ]
+}

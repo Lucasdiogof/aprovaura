@@ -1,0 +1,28 @@
+{
+  "batch_id": "work-tech-l20-b",
+  "approved": 18,
+  "checked": 18,
+  "source_file": "work-tech-l20-b.json",
+  "source_file_sha256": "ca872963f079c796d13fa00cdc4b4ba69463e4615061144cac858d8ebab6709d",
+  "review": "Revisão independente pelo coordenador. Cotejou enunciados, distratores e justificativas com o original; recalculou precisão, perda logarítmica, RMSE, sensibilidade e tamanho dos conjuntos.",
+  "reviewed_at": "2026-12-02T12:06:30.721645+00:00",
+  "flags_reviewed": [],
+  "adjustments": [
+    {
+      "question_id": "a5145bef-dc7f-c05f-d96e-e5638b4c78b5",
+      "locale": "en",
+      "field": "prompt",
+      "before": "This paradigm is",
+      "after": "This paradigm is known as"
+    },
+    {
+      "question_id": "a9a908cd-f357-d4fb-cd0d-fb923b192002",
+      "locale": "en",
+      "field": "option:1",
+      "before": "deactivates part of the neurons",
+      "after": "deactivates some of the neurons"
+    }
+  ],
+  "held": [],
+  "source_skips": []
+}

@@ -1,0 +1,731 @@
+{
+  "batch_id": "work-familias-logica",
+  "status": "reviewed_for_import",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Tradução individual EN/ES de Raciocínio Lógico. Hash, conteúdo completo e ordem conferidos. Revisão independente pendente.",
+  "count": 17,
+  "translations_count": 34,
+  "skipped": [
+    {
+      "id": "bbeb3788-07b1-1427-a741-3141ebc9e294",
+      "reason": "O original afirma que ¬p ∧ q difere de p→q em três linhas, mas difere em duas (p=q=V e p=q=F)."
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "00afb75c-82bd-7210-4f92-b5a24ed7981d",
+      "source_hash": "6a3d523a11a8df960d63531048502709",
+      "subject": "raciocinio_logico",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Em uma turma de 40 alunos, 25 praticam futebol, 22 praticam vôlei e 3 não praticam nenhum dos dois esportes. Quantos alunos praticam exatamente um desses esportes?",
+        "options": [
+          "10 alunos",
+          "47 alunos",
+          "37 alunos",
+          "27 alunos"
+        ],
+        "explanation": "Praticam pelo menos um esporte 40 − 3 = 37. Como 25 + 22 = 47, a interseção é 47 − 37 = 10. Só futebol: 25 − 10 = 15; só vôlei: 22 − 10 = 12; exatamente um: 15 + 12 = 27. Por que as demais estão erradas: 37 é quem pratica pelo menos um; 47 é a soma 25 + 22, que conta duas vezes os praticantes dos dois; 10 é a interseção, quem pratica os dois, e não os que praticam apenas um."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a class of 40 students, 25 play soccer, 22 play volleyball, and 3 play neither sport. How many students play exactly one of these sports?",
+          "options": [
+            "10 students",
+            "47 students",
+            "37 students",
+            "27 students"
+          ],
+          "explanation": "The number who play at least one sport is 40 − 3 = 37. Since 25 + 22 = 47, the intersection is 47 − 37 = 10. Soccer only: 25 − 10 = 15; volleyball only: 22 − 10 = 12; exactly one: 15 + 12 = 27. The other answers are wrong because 37 is the number who play at least one; 47 is the sum 25 + 22, which counts those who play both twice; 10 is the intersection, the number who play both rather than just one."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una clase de 40 estudiantes, 25 practican fútbol, 22 practican voleibol y 3 no practican ninguno de los dos deportes. ¿Cuántos estudiantes practican exactamente uno de estos deportes?",
+          "options": [
+            "10 estudiantes",
+            "47 estudiantes",
+            "37 estudiantes",
+            "27 estudiantes"
+          ],
+          "explanation": "Practican al menos un deporte 40 − 3 = 37 estudiantes. Como 25 + 22 = 47, la intersección es 47 − 37 = 10. Solo fútbol: 25 − 10 = 15; solo voleibol: 22 − 10 = 12; exactamente uno: 15 + 12 = 27. Las demás respuestas son incorrectas porque 37 es la cantidad de quienes practican al menos uno; 47 es la suma 25 + 22, que cuenta dos veces a quienes practican ambos; 10 es la intersección, es decir, quienes practican los dos y no solo uno."
+        }
+      ]
+    },
+    {
+      "question_id": "8af58e6b-c641-aa31-51b7-a664a2a06ad2",
+      "source_hash": "2721123275cea7164f87b6631546a3b3",
+      "subject": "raciocinio_logico",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Em um grupo de 50 pessoas, 30 gostam de café, 25 gostam de chá e 10 gostam dos dois. Quantas pessoas do grupo não gostam de nenhuma das duas bebidas?",
+        "options": [
+          "10 pessoas",
+          "15 pessoas",
+          "0 pessoa",
+          "5 pessoas"
+        ],
+        "explanation": "Pelo princípio da inclusão e exclusão, quem gosta de pelo menos uma bebida é 30 + 25 − 10 = 45. Os que não gostam de nenhuma são 50 − 45 = 5. Por que as demais estão erradas: 15 resulta de 50 − 25 − 10, ignorando os 30 do café; 10 resulta de 50 − 30 − 10, ignorando os 25 do chá; 0 vem de somar 30 + 25 = 55, que passa de 50, sem descontar a interseção contada duas vezes."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a group of 50 people, 30 like coffee, 25 like tea, and 10 like both. How many people in the group like neither drink?",
+          "options": [
+            "10 people",
+            "15 people",
+            "0 people",
+            "5 people"
+          ],
+          "explanation": "By the inclusion-exclusion principle, 30 + 25 − 10 = 45 people like at least one drink. Those who like neither number 50 − 45 = 5. The other answers are wrong because 15 comes from 50 − 25 − 10, ignoring the 30 who like coffee; 10 comes from 50 − 30 − 10, ignoring the 25 who like tea; 0 comes from adding 30 + 25 = 55, which exceeds 50, without subtracting the overlap counted twice."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un grupo de 50 personas, a 30 les gusta el café, a 25 les gusta el té y a 10 les gustan ambas bebidas. ¿A cuántas personas del grupo no les gusta ninguna de las dos bebidas?",
+          "options": [
+            "10 personas",
+            "15 personas",
+            "0 personas",
+            "5 personas"
+          ],
+          "explanation": "Por el principio de inclusión y exclusión, a 30 + 25 − 10 = 45 personas les gusta al menos una bebida. A 50 − 45 = 5 no les gusta ninguna. Las demás respuestas son incorrectas porque 15 resulta de 50 − 25 − 10 e ignora a las 30 personas a las que les gusta el café; 10 resulta de 50 − 30 − 10 e ignora a las 25 personas a las que les gusta el té; 0 resulta de sumar 30 + 25 = 55, que supera 50, sin restar la intersección que se contó dos veces."
+        }
+      ]
+    },
+    {
+      "question_id": "d4145959-4f44-3e30-15aa-2b7a94eec609",
+      "source_hash": "2c8ba88a5bdb8c9da9f8d4f5af3ce303",
+      "subject": "raciocinio_logico",
+      "correct_index": 2,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Em um grupo de 120 pessoas, 70 falam inglês, 50 falam espanhol e 20 falam os dois idiomas. Quantas pessoas do grupo não falam nenhum dos dois idiomas?",
+        "options": [
+          "50 pessoas",
+          "0 pessoas",
+          "20 pessoas",
+          "30 pessoas"
+        ],
+        "explanation": "|A∪B| = 70+50-20 = 100, logo 120-100 = 20 não falam nenhum. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 0 pessoas soma 70+50 sem descontar a interseção; 30 pessoas subtrai 70 e 20 do total, ignorando os 50; 50 pessoas subtrai só os 70 que falam inglês."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a group of 120 people, 70 speak English, 50 speak Spanish, and 20 speak both languages. How many people in the group speak neither language?",
+          "options": [
+            "50 people",
+            "0 people",
+            "20 people",
+            "30 people"
+          ],
+          "explanation": "|A∪B| = 70+50-20 = 100, so 120-100 = 20 speak neither. Always check the unit and how the question is interpreted before choosing. The other answers are wrong because the answer of 0 people comes from adding 70+50 without subtracting the intersection; the answer of 30 people comes from subtracting 70 and 20 from the total, ignoring the 50; the answer of 50 people comes from subtracting only the 70 English speakers."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un grupo de 120 personas, 70 hablan inglés, 50 hablan español y 20 hablan ambos idiomas. ¿Cuántas personas del grupo no hablan ninguno de los dos idiomas?",
+          "options": [
+            "50 personas",
+            "0 personas",
+            "20 personas",
+            "30 personas"
+          ],
+          "explanation": "|A∪B| = 70+50-20 = 100, de modo que 120-100 = 20 no hablan ninguno. Comprueba siempre la unidad y la interpretación del enunciado antes de elegir. Las demás respuestas son incorrectas porque la respuesta de 0 personas resulta de sumar 70+50 sin restar la intersección; la respuesta de 30 personas resulta de restar 70 y 20 del total e ignorar a las 50; la respuesta de 50 personas resulta de restar solo a las 70 que hablan inglés."
+        }
+      ]
+    },
+    {
+      "question_id": "df5fa5f3-ca4a-0db3-0fd2-53c06b9fb69f",
+      "source_hash": "377a81bde4606d155148eb895a2dfee8",
+      "subject": "raciocinio_logico",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Numa pesquisa com 120 pessoas sobre a leitura de três revistas, A, B e C, obteve-se: 70 leem A, 60 leem B, 50 leem C, 30 leem A e B, 25 leem A e C, 20 leem B e C e 10 leem as três. Quantas pessoas leem exatamente uma das três revistas?",
+        "options": [
+          "45 pessoas",
+          "115 pessoas",
+          "105 pessoas",
+          "60 pessoas"
+        ],
+        "explanation": "Só A: 70 − 30 − 25 + 10 = 25; só B: 60 − 30 − 20 + 10 = 20; só C: 50 − 25 − 20 + 10 = 15. Total: 25 + 20 + 15 = 60. Por que as demais estão erradas: 115 é o número de leitores de pelo menos uma revista (70 + 60 + 50 − 30 − 25 − 20 + 10); 105 esquece de somar de volta os 10 que leem as três; 45 é o número dos que leem exatamente duas (20 + 15 + 10), outra pergunta."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A survey of 120 people about readership of three magazines, A, B, and C, found that 70 read A, 60 read B, 50 read C, 30 read A and B, 25 read A and C, 20 read B and C, and 10 read all three. How many people read exactly one of the three magazines?",
+          "options": [
+            "45 people",
+            "115 people",
+            "105 people",
+            "60 people"
+          ],
+          "explanation": "A only: 70 − 30 − 25 + 10 = 25; B only: 60 − 30 − 20 + 10 = 20; C only: 50 − 25 − 20 + 10 = 15. Total: 25 + 20 + 15 = 60. The other answers are wrong because 115 is the number who read at least one magazine (70 + 60 + 50 − 30 − 25 − 20 + 10); 105 fails to add back the 10 who read all three; 45 is the number who read exactly two (20 + 15 + 10), which is a different question."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una encuesta a 120 personas sobre la lectura de tres revistas, A, B y C, se encontró que 70 leen A, 60 leen B, 50 leen C, 30 leen A y B, 25 leen A y C, 20 leen B y C, y 10 leen las tres. ¿Cuántas personas leen exactamente una de las tres revistas?",
+          "options": [
+            "45 personas",
+            "115 personas",
+            "105 personas",
+            "60 personas"
+          ],
+          "explanation": "Solo A: 70 − 30 − 25 + 10 = 25; solo B: 60 − 30 − 20 + 10 = 20; solo C: 50 − 25 − 20 + 10 = 15. Total: 25 + 20 + 15 = 60. Las demás respuestas son incorrectas porque 115 es el número de lectores de al menos una revista (70 + 60 + 50 − 30 − 25 − 20 + 10); 105 olvida volver a sumar a las 10 personas que leen las tres; 45 es el número de quienes leen exactamente dos (20 + 15 + 10), que es otra pregunta."
+        }
+      ]
+    },
+    {
+      "question_id": "8c9f00a7-facc-1fb3-972b-7327dae3a8b1",
+      "source_hash": "d9c7e284bff5fc6126f99547e638da37",
+      "subject": "raciocinio_logico",
+      "correct_index": 2,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Qual é a negação da proposição \"Se o preço sobe, então a demanda cai\"?",
+        "options": [
+          "O preço não sobe ou a demanda cai.",
+          "Se a demanda não cai, então o preço não sobe.",
+          "O preço sobe e a demanda não cai.",
+          "Se o preço não sobe, então a demanda não cai."
+        ],
+        "explanation": "A negação de p→q é p ∧ ¬q, porque a condicional só falha quando o antecedente ocorre e o consequente não: o preço sobe e a demanda não cai. Por que as demais estão erradas: \"se o preço não sobe, então a demanda não cai\" é a inversa e não nega a original; \"o preço não sobe ou a demanda cai\" é a forma ¬p ∨ q, ou seja, equivalente à própria condicional; \"se a demanda não cai, então o preço não sobe\" é a contrapositiva, também equivalente à original."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the negation of the proposition “If the price rises, then demand falls”?",
+          "options": [
+            "The price does not rise or demand falls.",
+            "If demand does not fall, then the price does not rise.",
+            "The price rises and demand does not fall.",
+            "If the price does not rise, then demand does not fall."
+          ],
+          "explanation": "The negation of p→q is p ∧ ¬q because the conditional fails only when the antecedent holds and the consequent does not: the price rises and demand does not fall. The other answers are wrong because “if the price does not rise, then demand does not fall” is the inverse and does not negate the original; “the price does not rise or demand falls” is the form ¬p ∨ q, equivalent to the conditional itself; “if demand does not fall, then the price does not rise” is the contrapositive, also equivalent to the original."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es la negación de la proposición \"Si sube el precio, entonces baja la demanda\"?",
+          "options": [
+            "El precio no sube o la demanda baja.",
+            "Si la demanda no baja, entonces el precio no sube.",
+            "El precio sube y la demanda no baja.",
+            "Si el precio no sube, entonces la demanda no baja."
+          ],
+          "explanation": "La negación de p→q es p ∧ ¬q porque la condicional solo falla cuando se cumple el antecedente y no el consecuente: el precio sube y la demanda no baja. Las demás respuestas son incorrectas porque \"si el precio no sube, entonces la demanda no baja\" es la inversa y no niega la original; \"el precio no sube o la demanda baja\" tiene la forma ¬p ∨ q, equivalente a la propia condicional; \"si la demanda no baja, entonces el precio no sube\" es la contrapositiva, también equivalente a la original."
+        }
+      ]
+    },
+    {
+      "question_id": "9ba52011-ee1d-94cf-bff1-fe80dcae59f7",
+      "source_hash": "670aea97b1a131b53c13eaa97d95b4ac",
+      "subject": "raciocinio_logico",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Qual é a negação lógica da proposição \"Todos os alunos da turma foram aprovados\"?",
+        "options": [
+          "Pelo menos um aluno da turma foi aprovado.",
+          "Nenhum aluno da turma foi aprovado.",
+          "Todos os alunos da turma foram reprovados.",
+          "Pelo menos um aluno da turma não foi aprovado."
+        ],
+        "explanation": "A negação de \"todo\" é \"existe pelo menos um que não\": basta um aluno não aprovado para tornar falsa a afirmação original. Por que as demais estão erradas: \"nenhum aluno foi aprovado\" é forte demais, é o contrário e não a negação, pois a original também seria falsa com apenas um reprovado; \"todos foram reprovados\" tem o mesmo defeito, é afirmação universal oposta; \"pelo menos um foi aprovado\" pode ser verdadeira junto com a original, então não a nega."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the logical negation of “All the students in the class passed”?",
+          "options": [
+            "At least one student in the class passed.",
+            "No student in the class passed.",
+            "All the students in the class failed.",
+            "At least one student in the class did not pass."
+          ],
+          "explanation": "The negation of “all” is “there is at least one who does not”: a single student who did not pass is enough to make the original statement false. The other answers are wrong because “no student passed” is too strong, the contrary rather than the negation, since the original would also be false if just one student failed; “all students failed” has the same problem and is an opposite universal statement; “at least one passed” can be true alongside the original, so it does not negate it."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es la negación lógica de la proposición \"Todos los estudiantes de la clase aprobaron\"?",
+          "options": [
+            "Al menos un estudiante de la clase aprobó.",
+            "Ningún estudiante de la clase aprobó.",
+            "Todos los estudiantes de la clase reprobaron.",
+            "Al menos un estudiante de la clase no aprobó."
+          ],
+          "explanation": "La negación de \"todos\" es \"existe al menos uno que no\": basta con que un estudiante no apruebe para que la afirmación original sea falsa. Las demás respuestas son incorrectas porque \"ningún estudiante aprobó\" es demasiado fuerte, pues es la afirmación contraria y no la negación, ya que la original también sería falsa si reprobara uno solo; \"todos reprobaron\" presenta el mismo problema y es la afirmación universal opuesta; \"al menos uno aprobó\" puede ser verdadera junto con la original, por lo que no la niega."
+        }
+      ]
+    },
+    {
+      "question_id": "f3ac2e96-e03f-6add-a98d-b61db56f37f8",
+      "source_hash": "d0c6683e9b7d9a448d931ef232586dc8",
+      "subject": "raciocinio_logico",
+      "correct_index": 2,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Qual é a negação da proposição \"Todo cliente da loja é fiel e satisfeito\"?",
+        "options": [
+          "Todo cliente da loja é infiel ou insatisfeito.",
+          "Nenhum cliente da loja é fiel ou satisfeito.",
+          "Algum cliente da loja não é fiel ou não é satisfeito.",
+          "Algum cliente da loja não é fiel e não é satisfeito."
+        ],
+        "explanation": "Nega-se o quantificador universal por \"existe\" e nega-se a conjunção com De Morgan: ¬(fiel ∧ satisfeito) = não fiel ∨ não satisfeito. Resulta: algum cliente não é fiel ou não é satisfeito. Por que as demais estão erradas: \"não é fiel e não é satisfeito\" troca o ou por e, exigindo as duas falhas ao mesmo tempo; \"nenhum cliente é fiel ou satisfeito\" afirma que todos falham nos dois quesitos, forte demais; \"todo cliente é infiel ou insatisfeito\" mantém o quantificador universal, em vez de trocá-lo por existencial."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the negation of the statement “Every customer of the store is loyal and satisfied”?",
+          "options": [
+            "Every customer of the store is disloyal or dissatisfied.",
+            "No customer of the store is loyal or satisfied.",
+            "Some customer of the store is not loyal or is not satisfied.",
+            "Some customer of the store is not loyal and is not satisfied."
+          ],
+          "explanation": "Negate the universal quantifier using “there exists” and negate the conjunction using De Morgan’s law: ¬(loyal ∧ satisfied) = not loyal ∨ not satisfied. The result is that some customer is not loyal or is not satisfied. The other answers are wrong because “is not loyal and is not satisfied” replaces or with and, requiring both conditions to fail at once; “no customer is loyal or satisfied” claims that all customers fail both conditions, which is too strong; “every customer is disloyal or dissatisfied” keeps the universal quantifier instead of changing it to an existential quantifier."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es la negación de la proposición \"Todo cliente de la tienda es fiel y está satisfecho\"?",
+          "options": [
+            "Todo cliente de la tienda es infiel o está insatisfecho.",
+            "Ningún cliente de la tienda es fiel o está satisfecho.",
+            "Algún cliente de la tienda no es fiel o no está satisfecho.",
+            "Algún cliente de la tienda no es fiel y no está satisfecho."
+          ],
+          "explanation": "El cuantificador universal se niega con \"existe\" y la conjunción se niega mediante la ley de De Morgan: ¬(fiel ∧ satisfecho) = no fiel ∨ no satisfecho. El resultado es que algún cliente no es fiel o no está satisfecho. Las demás respuestas son incorrectas porque \"no es fiel y no está satisfecho\" sustituye o por y y exige que ambas condiciones fallen a la vez; \"ningún cliente es fiel o está satisfecho\" afirma que todos incumplen ambas condiciones, lo cual es demasiado fuerte; \"todo cliente es infiel o está insatisfecho\" conserva el cuantificador universal en vez de cambiarlo por uno existencial."
+        }
+      ]
+    },
+    {
+      "question_id": "9eb60a97-77e3-0f58-0baa-cc2402e7c414",
+      "source_hash": "2091e7e17c022fd870e46cf322269222",
+      "subject": "raciocinio_logico",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Sabe-se que p é verdadeira, q é falsa e r é verdadeira. Qual das proposições compostas abaixo é verdadeira?",
+        "options": [
+          "p ↔ q",
+          "(q → r) ∧ p",
+          "(p → q) ∨ ¬r",
+          "(p ∧ q) ∨ (¬p ∧ r)"
+        ],
+        "explanation": "Com p=V, q=F, r=V: (q→r) é V (antecedente falso) e p é V, então a conjunção é V. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: (p ∧ q) ∨ (¬p ∧ r) é falsa porque p∧q e ¬p∧r são ambas falsas; (p → q) ∨ ¬r é falsa: p→q é falsa e ¬r também; p ↔ q é falsa: o bicondicional exige valores iguais e p e q diferem."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Given that p is true, q is false, and r is true, which of the following compound propositions is true?",
+          "options": [
+            "p ↔ q",
+            "(q → r) ∧ p",
+            "(p → q) ∨ ¬r",
+            "(p ∧ q) ∨ (¬p ∧ r)"
+          ],
+          "explanation": "With p=T, q=F, and r=T, (q→r) is T (false antecedent) and p is T, so the conjunction is T. Always check the unit and how the question is interpreted before choosing. The other answers are wrong because (p ∧ q) ∨ (¬p ∧ r) is false because p∧q and ¬p∧r are both false; (p → q) ∨ ¬r is false because p→q is false and so is ¬r; p ↔ q is false because a biconditional requires matching truth values, and p and q differ."
+        },
+        {
+          "locale": "es",
+          "prompt": "Sabiendo que p es verdadera, q es falsa y r es verdadera, ¿cuál de las siguientes proposiciones compuestas es verdadera?",
+          "options": [
+            "p ↔ q",
+            "(q → r) ∧ p",
+            "(p → q) ∨ ¬r",
+            "(p ∧ q) ∨ (¬p ∧ r)"
+          ],
+          "explanation": "Con p=V, q=F y r=V, (q→r) es V (antecedente falso) y p es V, de modo que la conjunción es V. Comprueba siempre la unidad y la interpretación del enunciado antes de elegir. Las demás son incorrectas porque (p ∧ q) ∨ (¬p ∧ r) es falsa porque p∧q y ¬p∧r son ambas falsas; (p → q) ∨ ¬r es falsa porque p→q es falsa y ¬r también; p ↔ q es falsa porque el bicondicional exige valores iguales y p y q difieren."
+        }
+      ]
+    },
+    {
+      "question_id": "171b23c5-dd2a-14b6-7484-c2b2c05bba9a",
+      "source_hash": "2cb373e074a930b98e7ff3821a86b7a7",
+      "subject": "raciocinio_logico",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "A sequência 5, 9, 13, 17, ... é uma progressão aritmética. Qual é o 10º termo dessa sequência?",
+        "options": [
+          "37",
+          "41",
+          "40",
+          "45"
+        ],
+        "explanation": "A razão é 4 e o primeiro termo é 5. O termo geral é aₙ = 5 + (n − 1)·4, então a₁₀ = 5 + 9·4 = 41. Por que as demais estão erradas: 45 vem de usar n em vez de n − 1, isto é, 5 + 10·4; 37 é o 9º termo, quando se para uma posição antes; 40 resulta de multiplicar 10 por 4 e ignorar o primeiro termo, sem somar 5 e sem corrigir a contagem."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The sequence 5, 9, 13, 17, ... is an arithmetic progression. What is its 10th term?",
+          "options": [
+            "37",
+            "41",
+            "40",
+            "45"
+          ],
+          "explanation": "The common difference is 4 and the first term is 5. The general term is aₙ = 5 + (n − 1)·4, so a₁₀ = 5 + 9·4 = 41. The other answers are wrong because 45 comes from using n instead of n − 1, that is, 5 + 10·4; 37 is the 9th term, one position too early; 40 comes from multiplying 10 by 4 and ignoring the first term, without adding 5 or adjusting the count."
+        },
+        {
+          "locale": "es",
+          "prompt": "La sucesión 5, 9, 13, 17, ... es una progresión aritmética. ¿Cuál es su 10.º término?",
+          "options": [
+            "37",
+            "41",
+            "40",
+            "45"
+          ],
+          "explanation": "La diferencia común es 4 y el primer término es 5. El término general es aₙ = 5 + (n − 1)·4, por lo que a₁₀ = 5 + 9·4 = 41. Las demás respuestas son incorrectas porque 45 resulta de usar n en vez de n − 1, es decir, 5 + 10·4; 37 es el 9.º término, una posición antes; 40 resulta de multiplicar 10 por 4 e ignorar el primer término, sin sumar 5 ni corregir el conteo."
+        }
+      ]
+    },
+    {
+      "question_id": "c5f8a591-3d1f-3809-0e37-1f6546fbaef1",
+      "source_hash": "e4ec417fc2e381ea1c744184649a2cb7",
+      "subject": "raciocinio_logico",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Na sequência 2, 6, 18, 54, ..., cada termo é o triplo do anterior. Qual é o 8º termo?",
+        "options": [
+          "1458",
+          "2187",
+          "13122",
+          "4374"
+        ],
+        "explanation": "É uma progressão geométrica de primeiro termo 2 e razão 3: aₙ = 2·3^(n−1). Então a₈ = 2·3⁷ = 2·2187 = 4374. Por que as demais estão erradas: 13122 é 2·3⁸, que equivale ao 9º termo por usar o expoente n em vez de n − 1; 2187 é só 3⁷, esquecendo de multiplicar pelo primeiro termo 2; 1458 é 2·3⁶, isto é, o 7º termo, uma posição antes do pedido."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the sequence 2, 6, 18, 54, ..., each term is three times the previous one. What is the 8th term?",
+          "options": [
+            "1458",
+            "2187",
+            "13122",
+            "4374"
+          ],
+          "explanation": "This is a geometric progression with first term 2 and common ratio 3: aₙ = 2·3^(n−1). Thus a₈ = 2·3⁷ = 2·2187 = 4374. The other answers are wrong because 13122 is 2·3⁸, the 9th term, because the exponent n is used in place of n − 1; 2187 is only 3⁷ and omits multiplication by the first term, 2; 1458 is 2·3⁶, the 7th term, one position before the requested term."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la sucesión 2, 6, 18, 54, ..., cada término es el triple del anterior. ¿Cuál es el 8.º término?",
+          "options": [
+            "1458",
+            "2187",
+            "13122",
+            "4374"
+          ],
+          "explanation": "Es una progresión geométrica de primer término 2 y razón 3: aₙ = 2·3^(n−1). Entonces a₈ = 2·3⁷ = 2·2187 = 4374. Las demás respuestas son incorrectas porque 13122 es 2·3⁸, que equivale al 9.º término por usar el exponente n en vez de n − 1; 2187 es solo 3⁷ y omite multiplicar por el primer término, 2; 1458 es 2·3⁶, es decir, el 7.º término, una posición antes del solicitado."
+        }
+      ]
+    },
+    {
+      "question_id": "fdc9fc78-80ad-a12f-d9b6-8ce61f13b4a3",
+      "source_hash": "a251827662dd7d84dfef79b41ea544a9",
+      "subject": "raciocinio_logico",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Na sequência 2, 3, 5, 8, 13, 21, ..., cada termo, a partir do terceiro, é a soma dos dois termos anteriores. Qual é o 10º termo?",
+        "options": [
+          "89",
+          "233",
+          "76",
+          "144"
+        ],
+        "explanation": "Continuando a regra: 21 + 13 = 34 (7º); 34 + 21 = 55 (8º); 55 + 34 = 89 (9º); 89 + 55 = 144 (10º). Por que as demais estão erradas: 89 é o 9º termo, de quem para uma posição antes; 233 é o 11º termo (144 + 89), de quem passa uma posição; 76 resulta de somar 55 + 21, termos não consecutivos, em vez dos dois imediatamente anteriores (55 + 34)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the sequence 2, 3, 5, 8, 13, 21, ..., each term starting with the third is the sum of the two preceding terms. What is the 10th term?",
+          "options": [
+            "89",
+            "233",
+            "76",
+            "144"
+          ],
+          "explanation": "Continuing the rule gives 21 + 13 = 34 (7th); 34 + 21 = 55 (8th); 55 + 34 = 89 (9th); 89 + 55 = 144 (10th). The other answers are wrong because 89 is the 9th term, one position too early; 233 is the 11th term (144 + 89), one position too far; 76 comes from adding nonconsecutive terms, 55 + 21, instead of the two immediately preceding terms (55 + 34)."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la sucesión 2, 3, 5, 8, 13, 21, ..., cada término a partir del tercero es la suma de los dos términos anteriores. ¿Cuál es el 10.º término?",
+          "options": [
+            "89",
+            "233",
+            "76",
+            "144"
+          ],
+          "explanation": "Al continuar la regla se obtiene 21 + 13 = 34 (7.º); 34 + 21 = 55 (8.º); 55 + 34 = 89 (9.º); 89 + 55 = 144 (10.º). Las demás respuestas son incorrectas porque 89 es el 9.º término, una posición antes; 233 es el 11.º término (144 + 89), una posición después; 76 resulta de sumar 55 + 21, términos no consecutivos, en vez de los dos inmediatamente anteriores (55 + 34)."
+        }
+      ]
+    },
+    {
+      "question_id": "36332cf6-184e-209a-7a01-4f9092dff6a3",
+      "source_hash": "65adaa705debda024e17b47adb31f9ee",
+      "subject": "raciocinio_logico",
+      "correct_index": 0,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Na tabela-verdade da proposição (p ∧ q) → r, com três proposições simples, em quantas das 8 linhas o valor lógico é verdadeiro?",
+        "options": [
+          "7",
+          "8",
+          "4",
+          "6"
+        ],
+        "explanation": "A condicional só é falsa quando o antecedente é V e o consequente é F: p=V, q=V, r=F (1 linha). Logo são 7 linhas verdadeiras. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 4 conta apenas as linhas em que r é verdadeiro; 6 descarta duas linhas de antecedente falso; 8 supõe que a condicional é sempre verdadeira."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the truth table for (p ∧ q) → r, which has three simple propositions, in how many of the 8 rows is the truth value true?",
+          "options": [
+            "7",
+            "8",
+            "4",
+            "6"
+          ],
+          "explanation": "A conditional is false only when the antecedent is T and the consequent is F: p=T, q=T, r=F (1 row). Therefore, 7 rows are true. Always check the unit and how the question is interpreted before choosing. The other answers are wrong because 4 counts only rows where r is true; 6 rules out two rows with a false antecedent; 8 assumes the conditional is always true."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la tabla de verdad de la proposición (p ∧ q) → r, con tres proposiciones simples, ¿en cuántas de las 8 filas el valor de verdad es verdadero?",
+          "options": [
+            "7",
+            "8",
+            "4",
+            "6"
+          ],
+          "explanation": "La condicional solo es falsa cuando el antecedente es V y el consecuente es F: p=V, q=V, r=F (1 fila). Por lo tanto, 7 filas son verdaderas. Comprueba siempre la unidad y la interpretación del enunciado antes de elegir. Las demás respuestas son incorrectas porque 4 cuenta solo las filas en las que r es verdadera; 6 descarta dos filas con antecedente falso; 8 supone que la condicional siempre es verdadera."
+        }
+      ]
+    },
+    {
+      "question_id": "36a1089f-0635-5306-306c-c701fd7260db",
+      "source_hash": "267bf24f97f5a9540d71e48513473fb5",
+      "subject": "raciocinio_logico",
+      "correct_index": 0,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Uma proposição composta é formada por 4 proposições simples distintas. Quantas linhas tem a sua tabela-verdade completa?",
+        "options": [
+          "16 linhas",
+          "12 linhas",
+          "8 linhas",
+          "4 linhas"
+        ],
+        "explanation": "Cada proposição simples assume dois valores (V ou F) de modo independente, então o número de linhas é 2 elevado ao número de proposições: 2⁴ = 16. Por que as outras estão erradas: 8 linhas corresponde a 2³, que vale para apenas 3 proposições; 12 linhas vem de multiplicar 4 por 3, que não tem relação com a combinação dos valores lógicos; 4 linhas só repete a quantidade de proposições, esquecendo que é preciso listar todas as combinações possíveis."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A compound proposition consists of 4 distinct simple propositions. How many rows are in its complete truth table?",
+          "options": [
+            "16 rows",
+            "12 rows",
+            "8 rows",
+            "4 rows"
+          ],
+          "explanation": "Each simple proposition can independently take either value (T or F), so the number of rows is 2 raised to the number of propositions: 2⁴ = 16. The other answers are wrong because 8 rows corresponds to 2³, which applies to just 3 propositions; 12 rows comes from multiplying 4 by 3, which is unrelated to combinations of truth values; 4 rows simply repeats the number of propositions and overlooks the need to list all possible combinations."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una proposición compuesta consta de 4 proposiciones simples distintas. ¿Cuántas filas tiene su tabla de verdad completa?",
+          "options": [
+            "16 filas",
+            "12 filas",
+            "8 filas",
+            "4 filas"
+          ],
+          "explanation": "Cada proposición simple toma dos valores (V o F) de manera independiente, así que el número de filas es 2 elevado al número de proposiciones: 2⁴ = 16. Las demás respuestas son incorrectas porque 8 filas corresponde a 2³, que vale para solo 3 proposiciones; 12 filas resulta de multiplicar 4 por 3, lo que no guarda relación con las combinaciones de valores de verdad; 4 filas solo repite la cantidad de proposiciones y olvida que hay que enumerar todas las combinaciones posibles."
+        }
+      ]
+    },
+    {
+      "question_id": "48b86f9c-4edc-bbb0-244a-c90f0616d3a2",
+      "source_hash": "c96feb0ed0571d55e4eb800815335030",
+      "subject": "raciocinio_logico",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Classifique a proposição composta (p ∧ q) → (p ∨ r) quanto aos valores que assume na tabela-verdade de suas 8 linhas.",
+        "options": [
+          "Contingência: falsa somente quando p é verdadeira e r é falsa.",
+          "Tautologia: nenhuma das 8 linhas resulta em falso.",
+          "Contingência: falsa somente quando p é falsa e q é verdadeira.",
+          "Contradição: as 8 linhas resultam todas em falso."
+        ],
+        "explanation": "Para a condicional ser falsa, o antecedente (p ∧ q) teria de ser V e o consequente (p ∨ r) F. Mas p ∧ q verdadeiro obriga p = V, e então p ∨ r é V. Nunca ocorre V→F, logo a proposição é tautologia. Por que as outras estão erradas: contradição exigiria falso em todas as linhas, mas, por exemplo, com p falso a condicional é verdadeira; falsa só com p falsa e q verdadeira é impossível, pois p falso torna o antecedente falso; falsa só com p verdadeira e r falsa também não ocorre, pois p verdadeiro torna p ∨ r verdadeiro."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Classify the compound proposition (p ∧ q) → (p ∨ r) according to the values it takes in its 8-row truth table.",
+          "options": [
+            "Contingency: false only when p is true and r is false.",
+            "Tautology: none of the 8 rows is false.",
+            "Contingency: false only when p is false and q is true.",
+            "Contradiction: all 8 rows are false."
+          ],
+          "explanation": "For the conditional to be false, the antecedent (p ∧ q) would have to be T and the consequent (p ∨ r) F. But p ∧ q being true forces p = T, and then p ∨ r is T. T→F never occurs, so the proposition is a tautology. The other answers are wrong because a contradiction would require false in all rows, but, for example, the conditional is true with p false. It cannot be false only with p false and q true, since p false makes the antecedent false. It is also not false when p is true and r is false, since p true makes p ∨ r true."
+        },
+        {
+          "locale": "es",
+          "prompt": "Clasifica la proposición compuesta (p ∧ q) → (p ∨ r) según los valores que toma en las 8 filas de su tabla de verdad.",
+          "options": [
+            "Contingencia: es falsa solo cuando p es verdadera y r es falsa.",
+            "Tautología: ninguna de las 8 filas da como resultado falso.",
+            "Contingencia: es falsa solo cuando p es falsa y q es verdadera.",
+            "Contradicción: las 8 filas dan como resultado falso."
+          ],
+          "explanation": "Para que la condicional fuera falsa, el antecedente (p ∧ q) tendría que ser V y el consecuente (p ∨ r), F. Pero si p ∧ q es verdadera, p = V y, por tanto, p ∨ r es V. Nunca ocurre V→F, así que la proposición es una tautología. Las demás respuestas son incorrectas porque una contradicción exigiría que todas las filas fueran falsas, pero, por ejemplo, con p falsa la condicional es verdadera; no puede ser falsa solo con p falsa y q verdadera, pues p falsa vuelve falso el antecedente; tampoco es falsa cuando p es verdadera y r es falsa, pues p verdadera hace que p ∨ r sea verdadera."
+        }
+      ]
+    },
+    {
+      "question_id": "a3733849-c03e-49bb-85b8-2f4d5a04d8eb",
+      "source_hash": "40fd3360de2e7af9506377a5cfdd781f",
+      "subject": "raciocinio_logico",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Na tabela-verdade da conjunção de 7 proposições simples distintas (p ∧ q ∧ ...), em quantas linhas o resultado é verdadeiro?",
+        "options": [
+          "127",
+          "64",
+          "7",
+          "1"
+        ],
+        "explanation": "Resolução: A conjunção só é verdadeira quando TODAS as proposições são verdadeiras: 1 linha. O valor correto é 1. Os demais valores vêm de erros comuns de raciocínio: 127 resulta de quem contou as linhas com resultado falso; 7 resulta de quem informou o número de proposições; 64 resulta de quem contou metade das linhas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the truth table for the conjunction of 7 distinct simple propositions (p ∧ q ∧ ...), in how many rows is the result true?",
+          "options": [
+            "127",
+            "64",
+            "7",
+            "1"
+          ],
+          "explanation": "Solution: The conjunction is true only when ALL the propositions are true: 1 row. The correct value is 1. The other values come from common reasoning errors: 127 counts the rows with a false result; 7 gives the number of propositions; 64 counts half the rows. Identifying the applicable concept before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la tabla de verdad de la conjunción de 7 proposiciones simples distintas (p ∧ q ∧ ...), ¿en cuántas filas el resultado es verdadero?",
+          "options": [
+            "127",
+            "64",
+            "7",
+            "1"
+          ],
+          "explanation": "Resolución: La conjunción solo es verdadera cuando TODAS las proposiciones son verdaderas: 1 fila. El valor correcto es 1. Los demás valores se deben a errores comunes de razonamiento: 127 cuenta las filas con resultado falso; 7 indica el número de proposiciones; 64 cuenta la mitad de las filas. Identificar qué concepto se aplica antes de calcular ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "a6efef98-1a7e-b397-e367-3f1b95f023b7",
+      "source_hash": "814f677dedcb683388b81762f1e507d4",
+      "subject": "raciocinio_logico",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Qual das proposições abaixo é uma tautologia, isto é, tem valor lógico verdadeiro para quaisquer valores de p e q?",
+        "options": [
+          "(p ∧ q) → ¬p",
+          "(p → q) ∨ (q → p)",
+          "(p → q) ∧ (q → p)",
+          "p → (p ∧ q)"
+        ],
+        "explanation": "Se p→q é falsa (p=V, q=F), então q→p é verdadeira; logo a disjunção nunca é falsa. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: (p → q) ∧ (q → p) é um bicondicional, falso quando p e q diferem; p → (p ∧ q) é falsa com p=V e q=F; (p ∧ q) → ¬p é falsa com p=V e q=V."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which of the following propositions is a tautology, meaning that it is true for all truth values of p and q?",
+          "options": [
+            "(p ∧ q) → ¬p",
+            "(p → q) ∨ (q → p)",
+            "(p → q) ∧ (q → p)",
+            "p → (p ∧ q)"
+          ],
+          "explanation": "If p→q is false (p=T, q=F), then q→p is true, so the disjunction is never false. Always check the unit and how the question is interpreted before choosing. The others are wrong because (p → q) ∧ (q → p) is a biconditional, false if p and q differ; p → (p ∧ q) is false with p=T and q=F; (p ∧ q) → ¬p is false with p=T and q=T."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál de las siguientes proposiciones es una tautología, es decir, es verdadera para cualquier par de valores de p y q?",
+          "options": [
+            "(p ∧ q) → ¬p",
+            "(p → q) ∨ (q → p)",
+            "(p → q) ∧ (q → p)",
+            "p → (p ∧ q)"
+          ],
+          "explanation": "Si p→q es falsa (p=V, q=F), entonces q→p es verdadera, por lo que la disyunción nunca es falsa. Comprueba siempre la unidad y la interpretación del enunciado antes de elegir. Las demás son incorrectas porque (p → q) ∧ (q → p) es un bicondicional, falso cuando p y q son diferentes; p → (p ∧ q) es falsa con p=V y q=F; (p ∧ q) → ¬p es falsa con p=V y q=V."
+        }
+      ]
+    },
+    {
+      "question_id": "a8dab4e0-5cb5-6b4b-04c0-7c1515e700fb",
+      "source_hash": "81caa958754d4d546537513b4fb2fb8f",
+      "subject": "raciocinio_logico",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Na tabela-verdade da disjunção de 4 proposições simples distintas (p ∨ q ∨ ...), em quantas linhas o resultado é verdadeiro?",
+        "options": [
+          "16",
+          "8",
+          "1",
+          "15"
+        ],
+        "explanation": "Resolução: A disjunção só é falsa quando TODAS são falsas (1 linha): 2⁴ − 1 = 15. O valor correto é 15. Os demais valores vêm de erros comuns de raciocínio: 1 resulta de quem contou apenas a linha em que todas são verdadeiras; 16 resulta de quem contou todas as linhas, inclusive a de resultado falso; 8 resulta de quem contou metade das linhas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the truth table for the disjunction of 4 distinct simple propositions (p ∨ q ∨ ...), in how many rows is the result true?",
+          "options": [
+            "16",
+            "8",
+            "1",
+            "15"
+          ],
+          "explanation": "Solution: The disjunction is false only when ALL the propositions are false (1 row): 2⁴ − 1 = 15. The correct value is 15. The other values come from common reasoning errors: 1 counts only the row in which all are true; 16 counts every row, including the one whose result is false; 8 counts half the rows. Identifying the applicable concept before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la tabla de verdad de la disyunción de 4 proposiciones simples distintas (p ∨ q ∨ ...), ¿en cuántas filas el resultado es verdadero?",
+          "options": [
+            "16",
+            "8",
+            "1",
+            "15"
+          ],
+          "explanation": "Resolución: La disyunción solo es falsa cuando TODAS las proposiciones son falsas (1 fila): 2⁴ − 1 = 15. El valor correcto es 15. Los demás valores se deben a errores comunes de razonamiento: 1 cuenta únicamente la fila en que todas son verdaderas; 16 cuenta todas las filas, incluida la de resultado falso; 8 cuenta la mitad de las filas. Identificar qué concepto se aplica antes de calcular ayuda a evitar estos errores."
+        }
+      ]
+    }
+  ]
+}

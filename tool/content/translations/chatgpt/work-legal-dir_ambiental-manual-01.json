@@ -1,0 +1,432 @@
+{
+  "batch_id": "work-legal-dir_ambiental-manual-01",
+  "status": "reviewed_for_import",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Tradução ChatGPT EN/ES com conferência de fonte, estrutura, ordem, gabarito e valores. Revisão linguística independente pendente.",
+  "count": 10,
+  "translations_count": 20,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "55fefe0a-4e60-0671-b306-d6fb3a6a1a82",
+      "source_hash": "ea788631755c6445369b8de32db07d7a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_ambiental",
+      "family": "direito_ambiental",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Qual dos itens abaixo é instrumento da Política Nacional do Meio Ambiente previsto na Lei 6.938/1981?",
+        "options": [
+          "A outorga de direito de uso de recursos hídricos, instrumento próprio da política de recursos hídricos.",
+          "O tombamento de bens de valor histórico e paisagístico, instrumento de proteção do patrimônio cultural.",
+          "O plano diretor municipal, instrumento básico da política de desenvolvimento e expansão urbana.",
+          "O licenciamento e a revisão de atividades efetiva ou potencialmente poluidoras, previstos na própria lei."
+        ],
+        "explanation": "O art. 9º, IV, relaciona o licenciamento e a revisão de atividades efetiva ou potencialmente poluidoras entre os instrumentos da PNMA. Outorga de uso de recursos hídricos, tombamento e plano diretor são instrumentos reais, mas de outras políticas públicas (águas, patrimônio cultural, urbanismo); confundi-los com a PNMA é erro comum, e eles não constam do rol do art. 9º."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which of the following is an instrument of the Política Nacional do Meio Ambiente (National Environmental Policy) provided for in Law 6.938/1981?",
+          "options": [
+            "Granting water-use rights, an instrument of water resources policy.",
+            "Listing property of historical and landscape value for protection, an instrument for safeguarding cultural heritage.",
+            "The municipal master plan, the basic instrument for urban development and expansion policy.",
+            "Licensing and reviewing activities that actually or potentially cause pollution, as provided for in the law itself."
+          ],
+          "explanation": "Art. 9, IV, lists licensing and reviewing activities that actually or potentially cause pollution among the instruments of the PNMA. Granting water-use rights, heritage listing, and master planning are genuine tools of other public policies (water, cultural heritage, and urban planning). Mistaking them for PNMA instruments is a common error, and they do not appear in art. 9."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál de los siguientes es un instrumento de la Política Nacional do Meio Ambiente (Política Nacional del Medio Ambiente), previsto en la Ley 6.938/1981?",
+          "options": [
+            "El otorgamiento del derecho de uso de recursos hídricos, instrumento propio de la política de recursos hídricos.",
+            "La declaración de protección de bienes de valor histórico y paisajístico, instrumento de protección del patrimonio cultural.",
+            "El plan director municipal, instrumento básico de la política de desarrollo y expansión urbana.",
+            "El licenciamiento y la revisión de actividades efectiva o potencialmente contaminantes, previstos en la propia ley."
+          ],
+          "explanation": "El art. 9, IV, incluye el licenciamiento y la revisión de actividades efectiva o potencialmente contaminantes entre los instrumentos de la PNMA. El otorgamiento de derechos de uso de recursos hídricos, la declaración de protección patrimonial y el plan director son instrumentos reales de otras políticas públicas (aguas, patrimonio cultural y urbanismo). Confundirlos con instrumentos de la PNMA es un error frecuente y no figuran en la lista del art. 9."
+        }
+      ]
+    },
+    {
+      "question_id": "8c4ad1e9-4299-a0eb-04c0-a06ae1183d0e",
+      "source_hash": "6e49a9fec503dad4c3e0d5d3236839c4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_ambiental",
+      "family": "direito_ambiental",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma empresa funciona há anos sem licença ambiental e alega que nunca houve dano comprovado. Segundo a Lei 6.938/1981, a alegação:",
+        "options": [
+          "afasta a exigência após cinco anos de funcionamento sem reclamação de terceiros ou do órgão ambiental competente para a região do empreendimento.",
+          "afasta a exigência, pois a licença só é devida quando o dano ambiental estiver comprovado.",
+          "afasta a exigência se a empresa possuir alvará municipal regular de funcionamento.",
+          "não afasta a exigência, pois o funcionamento de atividade efetiva ou potencialmente poluidora depende de prévio licenciamento."
+        ],
+        "explanation": "O art. 10 exige licenciamento prévio para o funcionamento de atividades que utilizem recursos ambientais e sejam efetiva ou potencialmente poluidoras ou capazes de causar degradação. O dano comprovado não é requisito, não há prazo que convalide a ausência de licença, e alvará municipal comum não substitui o licenciamento ambiental."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company has been operating for years without an environmental license and claims that no harm has ever been proven. Under Law 6.938/1981, this claim:",
+          "options": [
+            "removes the requirement after five years of operations without complaints from third parties or from the environmental authority with jurisdiction over the project's region.",
+            "removes the requirement, since a license is only required once environmental harm is proven.",
+            "removes the requirement if the company has a valid municipal operating permit.",
+            "does not remove the requirement, since operations that actually or potentially cause pollution require prior environmental licensing."
+          ],
+          "explanation": "Art. 10 requires prior licensing to operate activities that use environmental resources and actually or potentially cause pollution or are capable of causing degradation. Proven harm is not a prerequisite. No period of time cures the absence of a license, and an ordinary municipal operating permit does not replace environmental licensing."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa lleva años funcionando sin licencia ambiental y sostiene que nunca se ha comprobado un daño. Según la Ley 6.938/1981, esa alegación:",
+          "options": [
+            "elimina la exigencia después de cinco años de funcionamiento sin reclamaciones de terceros ni del organismo ambiental competente en la región del proyecto.",
+            "elimina la exigencia, pues la licencia solo es necesaria cuando se comprueba el daño ambiental.",
+            "elimina la exigencia si la empresa cuenta con un permiso municipal de funcionamiento válido.",
+            "no elimina la exigencia, pues el funcionamiento de una actividad efectiva o potencialmente contaminante requiere licenciamiento previo."
+          ],
+          "explanation": "El art. 10 exige licenciamiento previo para el funcionamiento de actividades que utilizan recursos ambientales y son efectiva o potencialmente contaminantes o capaces de causar degradación. El daño comprobado no es un requisito, ningún plazo subsana la falta de licencia y un permiso municipal ordinario no sustituye el licenciamiento ambiental."
+        }
+      ]
+    },
+    {
+      "question_id": "184d6292-b703-1059-b6f1-35af89898c08",
+      "source_hash": "a87c87baa1a4d4e4f1cb740bbe494330",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_ambiental",
+      "family": "direito_ambiental",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A Política Nacional do Meio Ambiente visa impor ao poluidor e ao predador, e ao usuário de recursos ambientais com fins econômicos, respectivamente:",
+        "options": [
+          "a obrigação de contribuir pela utilização dos recursos, e a de recuperar os danos causados pelo usuário.",
+          "a obrigação de indenizar apenas o poluidor, ficando o predador e o usuário isentos de qualquer encargo legal.",
+          "a obrigação de recuperar e/ou indenizar os danos causados, e a contribuição pela utilização desses recursos.",
+          "a obrigação de recuperar os danos, estendendo-se ao usuário a gratuidade no uso dos recursos ambientais."
+        ],
+        "explanation": "O art. 4º, VII, impõe ao poluidor e ao predador a obrigação de recuperar e/ou indenizar os danos e ao usuário a contribuição pela utilização de recursos ambientais com fins econômicos. As alternativas invertem os encargos, isentam o predador e o usuário, ou preveem gratuidade que a lei não confere."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The Política Nacional do Meio Ambiente (National Environmental Policy) aims to impose on polluters and those who deplete environmental resources, and on those who use environmental resources for economic purposes, respectively:",
+          "options": [
+            "the duty to contribute for the use of resources, and the duty to repair the harm caused by the user.",
+            "the duty to compensate only the polluter, with those who deplete the resources and those who use them exempt from any legal obligation.",
+            "the duty to repair and/or compensate for the harm caused, and a contribution for the use of those resources.",
+            "the duty to repair harm, with users entitled to use environmental resources free of charge."
+          ],
+          "explanation": "Art. 4, VII, requires polluters and those who deplete environmental resources to repair and/or compensate for the harm, and requires users to contribute when using environmental resources for economic purposes. The other choices reverse the obligations, exempt those who deplete resources and those who use them, or make resource use free of charge, which the law does not provide for."
+        },
+        {
+          "locale": "es",
+          "prompt": "La Política Nacional do Meio Ambiente (Política Nacional del Medio Ambiente) procura imponer al contaminador y a quien depreda los recursos, y al usuario de recursos ambientales con fines económicos, respectivamente:",
+          "options": [
+            "la obligación de contribuir por el uso de los recursos y la de reparar los daños causados por el usuario.",
+            "la obligación de indemnizar únicamente al contaminador, quedando quien depreda los recursos y el usuario exentos de toda carga legal.",
+            "la obligación de reparar y/o indemnizar los daños causados y una contribución por el uso de esos recursos.",
+            "la obligación de reparar los daños, permitiendo al usuario utilizar gratuitamente los recursos ambientales."
+          ],
+          "explanation": "El art. 4, VII, impone al contaminador y a quien depreda los recursos la obligación de reparar y/o indemnizar los daños, y al usuario una contribución por el uso de recursos ambientales con fines económicos. Las demás opciones invierten las obligaciones, eximen a quien depreda los recursos y al usuario, o prevén una gratuidad que la ley no otorga."
+        }
+      ]
+    },
+    {
+      "question_id": "2f51b33c-f2c3-37cd-a906-7a0794fee93d",
+      "source_hash": "12d19ed47f2097db6a5e308022cf4978",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_ambiental",
+      "family": "direito_ambiental",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Quem constitui o Sistema Nacional do Meio Ambiente, nos termos da Lei 6.938/1981?",
+        "options": [
+          "Os órgãos e entidades da União, dos Estados, do Distrito Federal, dos Territórios e dos Municípios, além das fundações instituídas pelo Poder Público.",
+          "Os órgãos e entidades da União e dos Estados, excluídos o Distrito Federal, os Territórios e os Municípios, que atuam em regime de colaboração entre si e com a União.",
+          "Apenas os órgãos federais responsáveis pela proteção ambiental, atuando os demais entes federados somente por delegação da União.",
+          "Os órgãos ambientais da União e dos Estados, em conjunto com o Conselho Nacional do Meio Ambiente e o Ministério Público."
+        ],
+        "explanation": "O art. 6º, caput, forma o Sisnama com órgãos e entidades da União, dos Estados, do Distrito Federal, dos Territórios e dos Municípios, mais as fundações instituídas pelo Poder Público, responsáveis pela proteção e melhoria da qualidade ambiental. Não se limita à União nem à União e aos Estados, e o Conselho Nacional e o Ministério Público não substituem a participação dos demais entes na composição do sistema."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which bodies make up the Sistema Nacional do Meio Ambiente (National Environmental System) under Law 6.938/1981?",
+          "options": [
+            "The agencies and entities of the Union, the States, the Federal District, the Territories, and the Municipalities, as well as foundations established by public authorities.",
+            "The agencies and entities of the Union and the States, excluding the Federal District, the Territories, and the Municipalities, which cooperate with each other and with the Union.",
+            "Only the federal agencies responsible for environmental protection, with the other federative entities acting only under delegated authority from the Union.",
+            "The environmental agencies of the Union and the States, together with the Conselho Nacional do Meio Ambiente (National Environmental Council) and the Ministério Público (Public Prosecution Service)."
+          ],
+          "explanation": "The main provision of art. 6 establishes Sisnama as comprising the agencies and entities of the Union, the States, the Federal District, the Territories, and the Municipalities, plus foundations established by public authorities, responsible for protecting and improving environmental quality. The system is not limited to the Union or to the Union and the States. The National Council and the Public Prosecution Service do not take the place of the other entities in the system."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Quiénes integran el Sistema Nacional do Meio Ambiente (Sistema Nacional del Medio Ambiente) según la Ley 6.938/1981?",
+          "options": [
+            "Los órganos y entidades de la Unión, los Estados, el Distrito Federal, los Territorios y los Municipios, además de las fundaciones constituidas por el Poder Público.",
+            "Los órganos y entidades de la Unión y los Estados, con exclusión del Distrito Federal, los Territorios y los Municipios, que actúan en régimen de colaboración entre sí y con la Unión.",
+            "Únicamente los órganos federales responsables de la protección ambiental, mientras que los demás entes federados actúan solo por delegación de la Unión.",
+            "Los órganos ambientales de la Unión y los Estados, junto con el Conselho Nacional do Meio Ambiente (Consejo Nacional del Medio Ambiente) y el Ministério Público (Ministerio Público)."
+          ],
+          "explanation": "El encabezado del art. 6 integra en el Sisnama a los órganos y entidades de la Unión, los Estados, el Distrito Federal, los Territorios y los Municipios, más las fundaciones constituidas por el Poder Público, responsables de proteger y mejorar la calidad ambiental. No se limita a la Unión ni a la Unión y los Estados. El Consejo Nacional y el Ministerio Público no sustituyen la participación de los demás entes en la composición del sistema."
+        }
+      ]
+    },
+    {
+      "question_id": "46b7c60c-0aaa-1168-6cb2-936cc894ab45",
+      "source_hash": "1e87ed623c7a437a7a0a2df39f6a1200",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_ambiental",
+      "family": "direito_ambiental",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um Município é responsável indiretamente por atividade que causa degradação ambiental. Nos termos da Lei 6.938/1981, ele:",
+        "options": [
+          "só seria poluidor se fosse pessoa jurídica de direito privado exploradora de atividade econômica.",
+          "não pode ser poluidor, pois o conceito se aplica apenas a pessoas físicas e jurídicas de direito privado.",
+          "só seria poluidor se fosse responsável direto pela atividade, sendo irrelevante a responsabilidade indireta ou por omissão no dever de fiscalizar.",
+          "pode ser considerado poluidor, pois o conceito inclui pessoa de direito público responsável, direta ou indiretamente, pela atividade."
+        ],
+        "explanation": "O art. 3º, IV, define poluidor como pessoa física ou jurídica, de direito público ou privado, responsável direta ou indiretamente por atividade causadora de degradação ambiental. Logo, o ente público entra no conceito, e a responsabilidade indireta basta. As demais alternativas restringem indevidamente o conceito."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A municipality is indirectly responsible for an activity that causes environmental degradation. Under Law 6.938/1981, it:",
+          "options": [
+            "would be a polluter only if it were a private-law legal entity engaged in economic activity.",
+            "cannot be a polluter because the concept applies only to natural persons and private-law legal entities.",
+            "would be a polluter only if it were directly responsible for the activity, since indirect responsibility or failure to fulfill a duty to monitor is irrelevant.",
+            "can be considered a polluter because the concept includes a public-law entity directly or indirectly responsible for the activity."
+          ],
+          "explanation": "Art. 3, IV, defines a polluter as a natural or legal person, under public or private law, directly or indirectly responsible for an activity that causes environmental degradation. A public entity therefore falls within the concept, and indirect responsibility is sufficient. The other choices unduly narrow the concept."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un municipio es indirectamente responsable de una actividad que causa degradación ambiental. Según la Ley 6.938/1981:",
+          "options": [
+            "solo sería contaminador si fuera una persona jurídica de derecho privado que desarrolla una actividad económica.",
+            "no puede ser contaminador, pues el concepto solo se aplica a personas físicas y jurídicas de derecho privado.",
+            "solo sería contaminador si fuera responsable directo de la actividad, ya que la responsabilidad indirecta o por incumplimiento del deber de fiscalizar es irrelevante.",
+            "puede considerarse contaminador, pues el concepto incluye a la persona de derecho público responsable, directa o indirectamente, de la actividad."
+          ],
+          "explanation": "El art. 3, IV, define al contaminador como la persona física o jurídica, de derecho público o privado, responsable directa o indirectamente de una actividad que causa degradación ambiental. Por lo tanto, la entidad pública entra en el concepto y basta la responsabilidad indirecta. Las demás opciones restringen indebidamente el concepto."
+        }
+      ]
+    },
+    {
+      "question_id": "777fb529-1a78-5048-9df3-bfde63a4eeda",
+      "source_hash": "6371926019fc4081c6ef8064cd7d0682",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_ambiental",
+      "family": "direito_ambiental",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Segundo a Lei 6.938/1981, meio ambiente é:",
+        "options": [
+          "o conjunto dos bens de uso comum do povo cuja titularidade pertence à União e aos Estados, como águas e terras devolutas.",
+          "o conjunto de condições, leis, influências e interações de ordem física, química e biológica que rege a vida em todas as suas formas.",
+          "o conjunto dos recursos naturais bióticos de um território, como fauna e flora, excluídos os elementos físicos e químicos.",
+          "o conjunto das áreas legalmente protegidas, públicas ou privadas, existentes no território nacional, como as unidades de conservação."
+        ],
+        "explanation": "O art. 3º, I, define meio ambiente de modo amplo, abrangendo condições, leis, influências e interações físicas, químicas e biológicas que abrigam e regem a vida em todas as formas. A definição não se restringe a recursos bióticos, nem a áreas protegidas, nem a bens de titularidade pública."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Under Law 6.938/1981, the environment is:",
+          "options": [
+            "the collection of assets for common public use that belong to the Union and the States, such as waters and unallocated public lands (terras devolutas).",
+            "the set of physical, chemical, and biological conditions, laws, influences, and interactions that governs life in all its forms.",
+            "the biotic natural resources of a territory, such as fauna and flora, excluding physical and chemical elements.",
+            "the legally protected areas, public or private, within the national territory, such as conservation units."
+          ],
+          "explanation": "Art. 3, I, defines the environment broadly, encompassing physical, chemical, and biological conditions, laws, influences, and interactions that support and govern life in all its forms. It is not limited to biotic resources, protected areas, or publicly owned assets."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según la Ley 6.938/1981, el medio ambiente es:",
+          "options": [
+            "el conjunto de bienes de uso común del pueblo cuya titularidad corresponde a la Unión y a los Estados, como las aguas y las tierras públicas sin destino específico (terras devolutas).",
+            "el conjunto de condiciones, leyes, influencias e interacciones de orden físico, químico y biológico que rige la vida en todas sus formas.",
+            "el conjunto de los recursos naturales bióticos de un territorio, como la fauna y la flora, con exclusión de los elementos físicos y químicos.",
+            "el conjunto de las áreas legalmente protegidas, públicas o privadas, que existen dentro del territorio nacional, como las unidades de conservación."
+          ],
+          "explanation": "El art. 3, I, define el medio ambiente en sentido amplio e incluye las condiciones, leyes, influencias e interacciones físicas, químicas y biológicas que sustentan y rigen la vida en todas sus formas. La definición no se limita a los recursos bióticos, a las áreas protegidas ni a los bienes de titularidad pública."
+        }
+      ]
+    },
+    {
+      "question_id": "9f1b5f2d-dc84-1658-611f-d560d75b0e49",
+      "source_hash": "c1f2a2aa1480c4983606525fa45b1377",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_ambiental",
+      "family": "direito_ambiental",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Entre os elementos abaixo, qual integra o conceito de recursos ambientais da Lei 6.938/1981?",
+        "options": [
+          "Os créditos de carbono negociados no mercado voluntário de compensação de emissões de gases de efeito estufa.",
+          "Os edifícios tombados, em razão do valor histórico e arquitetônico que possuem.",
+          "Os estuários, ao lado de atmosfera, águas, mar territorial, solo, subsolo, fauna e flora.",
+          "Os monumentos culturais, que a lei equipara à fauna e à flora para fins de proteção."
+        ],
+        "explanation": "O art. 3º, V, enumera como recursos ambientais a atmosfera, as águas interiores superficiais e subterrâneas, os estuários, o mar territorial, o solo, o subsolo, os elementos da biosfera, a fauna e a flora. Edifícios tombados, créditos de carbono e monumentos culturais não constam da enumeração."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which of the following is included in the definition of environmental resources in Law 6.938/1981?",
+          "options": [
+            "Carbon credits traded in the voluntary market for offsetting greenhouse gas emissions.",
+            "Listed buildings, given their historical and architectural value.",
+            "Estuaries, along with the atmosphere, waters, territorial sea, soil, subsoil, fauna, and flora.",
+            "Cultural monuments, which the law treats as equivalent to fauna and flora for protection purposes."
+          ],
+          "explanation": "Art. 3, V, lists the atmosphere, inland surface waters and groundwater, estuaries, territorial sea, soil, subsoil, elements of the biosphere, fauna, and flora as environmental resources. Listed buildings, carbon credits, and cultural monuments are not in the list."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál de los siguientes elementos forma parte del concepto de recursos ambientales de la Ley 6.938/1981?",
+          "options": [
+            "Los créditos de carbono negociados en el mercado voluntario de compensación de emisiones de gases de efecto invernadero.",
+            "Los edificios declarados bienes protegidos, debido a su valor histórico y arquitectónico.",
+            "Los estuarios, junto con la atmósfera, las aguas, el mar territorial, el suelo, el subsuelo, la fauna y la flora.",
+            "Los monumentos culturales, que la ley equipara a la fauna y la flora a efectos de protección."
+          ],
+          "explanation": "El art. 3, V, enumera como recursos ambientales la atmósfera, las aguas interiores superficiales y subterráneas, los estuarios, el mar territorial, el suelo, el subsuelo, los elementos de la biosfera, la fauna y la flora. Los edificios declarados bienes protegidos, los créditos de carbono y los monumentos culturales no figuran en la enumeración."
+        }
+      ]
+    },
+    {
+      "question_id": "ea9f9f88-c24b-4855-0bff-d7e15217b6cc",
+      "source_hash": "984c8eeef02ea79df17af62bc2e15979",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_ambiental",
+      "family": "direito_ambiental",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Qual diretriz a Lei 6.938/1981 estabelece quanto à relação entre desenvolvimento econômico e meio ambiente?",
+        "options": [
+          "A compatibilização do desenvolvimento econômico-social com a preservação da qualidade ambiental e do equilíbrio ecológico.",
+          "A prevalência absoluta do desenvolvimento econômico sobre a qualidade ambiental, quando houver conflito.",
+          "A preservação integral do ambiente, com vedação a qualquer atividade econômica que utilize recursos naturais, mesmo licenciada.",
+          "A subordinação do equilíbrio ecológico às metas de arrecadação definidas pelos entes federativos."
+        ],
+        "explanation": "O art. 4º, I, prevê a compatibilização do desenvolvimento econômico-social com a preservação da qualidade do meio ambiente e do equilíbrio ecológico. Não há prevalência absoluta de um lado, nem proibição geral de atividades econômicas, nem subordinação a metas de arrecadação."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What guideline does Law 6.938/1981 establish for the relationship between economic development and the environment?",
+          "options": [
+            "Economic and social development must be reconciled with the preservation of environmental quality and ecological balance.",
+            "Economic development must take absolute priority over environmental quality whenever there is a conflict.",
+            "The environment must be preserved in its entirety by prohibiting all economic activity that uses natural resources, even if licensed.",
+            "Ecological balance must be subordinated to revenue targets set by the federative entities."
+          ],
+          "explanation": "Art. 4, I, provides for reconciling economic and social development with preserving environmental quality and ecological balance. Neither side has absolute priority. There is no general ban on economic activities or subordination to revenue targets."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué directriz establece la Ley 6.938/1981 sobre la relación entre el desarrollo económico y el medio ambiente?",
+          "options": [
+            "La compatibilización del desarrollo económico y social con la preservación de la calidad ambiental y del equilibrio ecológico.",
+            "La prevalencia absoluta del desarrollo económico sobre la calidad ambiental en caso de conflicto.",
+            "La preservación integral del ambiente, con prohibición de toda actividad económica que utilice recursos naturales, incluso si está autorizada.",
+            "La subordinación del equilibrio ecológico a las metas de recaudación fijadas por los entes federados."
+          ],
+          "explanation": "El art. 4, I, prevé compatibilizar el desarrollo económico y social con la preservación de la calidad del medio ambiente y del equilibrio ecológico. No hay prevalencia absoluta de una parte, prohibición general de actividades económicas ni subordinación a metas de recaudación."
+        }
+      ]
+    },
+    {
+      "question_id": "0938534c-79b7-af55-94ec-f1156b4583a5",
+      "source_hash": "91543a7a5b49f6b951c2a3f7ebb6c98a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_ambiental",
+      "family": "direito_ambiental",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma associação empresarial sustenta que a defesa e a preservação do meio ambiente ecologicamente equilibrado seriam tarefa exclusiva dos órgãos estatais. Segundo o art. 225, caput, da Constituição Federal, a quem cabe esse dever?",
+        "options": [
+          "Ao Poder Público e à coletividade, que respondem em conjunto pelo dever de defender e preservar o meio ambiente equilibrado.",
+          "Exclusivamente ao Poder Público, por meio dos órgãos integrantes do sistema ambiental, cabendo à coletividade apenas fiscalizar.",
+          "Apenas aos proprietários e possuidores das áreas onde se localizam os recursos naturais, por serem os titulares do bem.",
+          "Somente à União, que concentra a tutela do ambiente, cabendo aos demais entes e aos particulares um papel meramente auxiliar."
+        ],
+        "explanation": "O art. 225, caput, impõe ao Poder Público e à coletividade o dever de defender e preservar o meio ambiente. Por isso a tarefa não é exclusiva do Estado, nem da União, nem de proprietários: empresas e cidadãos também são destinatários do dever."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A business association claims that defending and preserving an ecologically balanced environment is the exclusive task of state agencies. Under the main provision of art. 225 of Brazil's Federal Constitution, who bears this duty?",
+          "options": [
+            "The public authorities and the community, which jointly bear the duty to defend and preserve a balanced environment.",
+            "The public authorities exclusively, acting through the bodies that make up the environmental system, with the community responsible only for monitoring.",
+            "Only owners and possessors of areas where natural resources are located, because they hold the property.",
+            "The Union alone, which holds centralized authority for environmental protection, with other entities and private parties playing only a supporting role."
+          ],
+          "explanation": "The main provision of art. 225 imposes on the public authorities and the community a duty to defend and preserve the environment. The task therefore does not belong exclusively to the State, the Union, or owners. Businesses and citizens are also subject to that duty."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una asociación empresarial sostiene que la defensa y la preservación de un medio ambiente ecológicamente equilibrado son tarea exclusiva de los órganos estatales. Según el encabezado del art. 225 de la Constitución Federal de Brasil, ¿a quién corresponde este deber?",
+          "options": [
+            "Al Poder Público y a la colectividad, que comparten el deber de defender y preservar un medio ambiente equilibrado.",
+            "Exclusivamente al Poder Público, mediante los órganos del sistema ambiental, correspondiendo a la colectividad únicamente fiscalizar.",
+            "Solo a los propietarios y poseedores de las áreas donde se encuentran los recursos naturales, por ser los titulares del bien.",
+            "Únicamente a la Unión, que concentra la protección del medio ambiente, mientras que los demás entes y los particulares tienen una función meramente auxiliar."
+          ],
+          "explanation": "El encabezado del art. 225 impone al Poder Público y a la colectividad el deber de defender y preservar el medio ambiente. Por eso, la tarea no es exclusiva del Estado, de la Unión ni de los propietarios. Las empresas y la ciudadanía también tienen ese deber."
+        }
+      ]
+    },
+    {
+      "question_id": "0a0d4207-d32f-2163-bc6b-7f39914ac988",
+      "source_hash": "44d78fdd4178901649c91d01752afc20",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_ambiental",
+      "family": "direito_ambiental",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma empresa pretende comercializar uma substância cujo emprego comporta risco para o meio ambiente e argumenta que só poderia ser controlada depois de comprovado um dano concreto. Segundo o art. 225, § 1º, V, da Constituição Federal:",
+        "options": [
+          "O controle é facultativo e depende de lei que o autorize caso a caso, não decorrendo diretamente do texto constitucional.",
+          "O controle alcança apenas a produção da substância, ficando a comercialização e o emprego fora do alcance do Poder Público.",
+          "Incumbe ao Poder Público controlar a produção, a comercialização e o emprego de substâncias de risco, sem exigir dano consumado.",
+          "O controle estatal só é cabível depois de comprovado o dano ambiental, pois antes disso prevalece a livre iniciativa econômica."
+        ],
+        "explanation": "O art. 225, § 1º, V, manda controlar a produção, a comercialização e o emprego de técnicas, métodos e substâncias que comportem risco. O gatilho é o risco, não o dano consumado, e o controle abrange as três etapas citadas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company intends to market a substance whose use poses a risk to the environment and argues that it can be regulated only after concrete harm is proven. Under art. 225, § 1, V, of Brazil's Federal Constitution:",
+          "options": [
+            "Regulation is optional and requires a law authorizing it case by case, rather than following directly from the Constitution.",
+            "Regulation applies only to production of the substance, leaving its marketing and use outside the authority of the government.",
+            "Public authorities must regulate the production, marketing, and use of substances that pose a risk without requiring harm to have already occurred.",
+            "Government regulation is permitted only after environmental harm is proven, because until then free enterprise takes precedence."
+          ],
+          "explanation": "Art. 225, § 1, V, requires public authorities to regulate the production, marketing, and use of risk-bearing techniques, methods, and substances. Risk triggers regulation, without waiting for harm to occur, and all three stages fall within its scope."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa pretende comercializar una sustancia cuyo uso supone un riesgo para el medio ambiente y sostiene que solo podría controlarse después de comprobarse un daño concreto. Según el art. 225, § 1, V, de la Constitución Federal de Brasil:",
+          "options": [
+            "El control es facultativo y depende de una ley que lo autorice caso por caso, pues no deriva directamente del texto constitucional.",
+            "El control abarca únicamente la producción de la sustancia, por lo que la comercialización y el uso quedan fuera del alcance del Poder Público.",
+            "Corresponde al Poder Público controlar la producción, la comercialización y el uso de sustancias de riesgo, sin exigir que el daño ya se haya producido.",
+            "El control estatal solo procede después de comprobarse el daño ambiental, porque hasta entonces prevalece la libre iniciativa económica."
+          ],
+          "explanation": "El art. 225, § 1, V, ordena controlar la producción, la comercialización y el uso de técnicas, métodos y sustancias que supongan un riesgo. El riesgo basta para activar el control sin esperar a que se produzca un daño, y el control abarca las tres etapas citadas."
+        }
+      ]
+    }
+  ]
+}

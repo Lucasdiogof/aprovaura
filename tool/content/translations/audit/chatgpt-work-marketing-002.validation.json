@@ -1,0 +1,56 @@
+{
+  "batch_id": "chatgpt-work-marketing-002",
+  "approved": 11,
+  "checked": 11,
+  "source_file": "chatgpt-work-marketing-002.json",
+  "source_file_sha256": "aaf1723b4df84a02b98b084e2f7ef43c8ff9276d0ed2c8292679e985e4e28277",
+  "review": "Revisão independente por agente de Direito, com ajustes de completude e paralelismo aplicados pelo coordenador.",
+  "reviewed_at": "2026-12-02T12:07:28.373715+00:00",
+  "flags_reviewed": [],
+  "adjustments": [
+    {
+      "question_id": "28f677fb-9650-9337-cf97-f1144e5c1628",
+      "locale": "en",
+      "field": "prompt",
+      "before": "In Maslow's hierarchy of needs, the ad primarily appeals to the need for",
+      "after": "Which level of Maslow's hierarchy of needs does the ad primarily appeal to?"
+    },
+    {
+      "question_id": "28f677fb-9650-9337-cf97-f1144e5c1628",
+      "locale": "es",
+      "field": "prompt",
+      "before": "Según la jerarquía de necesidades de Maslow, el anuncio apela principalmente a la necesidad de",
+      "after": "¿A qué nivel de la jerarquía de necesidades de Maslow apela principalmente el anuncio?"
+    },
+    {
+      "question_id": "28f677fb-9650-9337-cf97-f1144e5c1628",
+      "locale": "en",
+      "field": "option:2",
+      "before": "physiological necessities",
+      "after": "physiological needs"
+    },
+    {
+      "question_id": "28f677fb-9650-9337-cf97-f1144e5c1628",
+      "locale": "es",
+      "field": "option:2",
+      "before": "satisfacer necesidades fisiológicas, como",
+      "after": "necesidades fisiológicas, que abarcan"
+    },
+    {
+      "question_id": "f0404dcb-2381-88c0-ff73-258d1f05f0a2",
+      "locale": "en",
+      "field": "prompt",
+      "before": "A laundry detergent brand",
+      "after": "A powdered laundry detergent brand"
+    },
+    {
+      "question_id": "684a9853-0891-c08f-7969-f7f2b710859d",
+      "locale": "en",
+      "field": "prompt",
+      "before": "continuous-use medications",
+      "after": "medications taken regularly on an ongoing basis"
+    }
+  ],
+  "held": [],
+  "source_skips": []
+}

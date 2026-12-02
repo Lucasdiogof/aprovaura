@@ -1,0 +1,590 @@
+{
+  "batch_id": "work-tech-db-a",
+  "status": "reviewed_for_import",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "count": 14,
+  "translations_count": 28,
+  "questions": [
+    {
+      "question_id": "19681c93-23d2-53c6-1253-2c5563eebf59",
+      "subject": "banco_dados",
+      "source_hash": "b4d36ae6c1f8f9c957fc67c4ad63f272",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Existe um índice B-tree composto sobre (cidade, data_nasc) na tabela PESSOA. Qual das consultas a seguir pode aproveitar esse índice por busca a partir do prefixo da chave?",
+        "options": [
+          "WHERE data_nasc = '2000-01-01', sem qualquer restrição sobre a coluna cidade",
+          "WHERE UPPER(cidade) = 'GOIÂNIA', aplicando função sobre a coluna indexada",
+          "WHERE cidade = 'Goiânia' AND data_nasc > '2000-01-01'",
+          "WHERE cidade LIKE '%ânia', com curinga no início do padrão de busca"
+        ],
+        "explanation": "Um índice composto ordena primeiro por cidade e, dentro dela, por data_nasc; a busca eficiente exige restrição sobre o prefixo (cidade), podendo seguir com a coluna seguinte. Filtrar só por data_nasc ignora o prefixo, e as datas ficam espalhadas pela árvore. Aplicar UPPER sobre a coluna impede o uso do índice, a menos que exista índice funcional equivalente. Um LIKE com curinga inicial não permite navegar pelos valores ordenados, pois não se conhece o começo do valor."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A composite B-tree index on (cidade, data_nasc) exists on the PESSOA table. Which of the following queries can use this index by searching from the key prefix?",
+          "options": [
+            "WHERE data_nasc = '2000-01-01', with no restriction on the cidade column",
+            "WHERE UPPER(cidade) = 'GOIÂNIA', applying a function to the indexed column",
+            "WHERE cidade = 'Goiânia' AND data_nasc > '2000-01-01'",
+            "WHERE cidade LIKE '%ânia', with a wildcard at the start of the search pattern"
+          ],
+          "explanation": "A composite index sorts first by cidade and then by data_nasc within each city. An efficient search requires a restriction on the prefix (cidade) and can continue with the next column. Filtering only on data_nasc ignores the prefix and leaves the dates scattered throughout the tree. Applying UPPER to the column prevents use of the index unless an equivalent expression index exists. A LIKE pattern with a leading wildcard cannot navigate the sorted values because their starting characters are unknown."
+        },
+        {
+          "locale": "es",
+          "prompt": "Existe un índice B-tree compuesto sobre (cidade, data_nasc) en la tabla PESSOA. ¿Cuál de las siguientes consultas puede aprovechar este índice mediante una búsqueda desde el prefijo de la clave?",
+          "options": [
+            "WHERE data_nasc = '2000-01-01', sin ninguna restricción sobre la columna cidade",
+            "WHERE UPPER(cidade) = 'GOIÂNIA', aplicando una función a la columna indexada",
+            "WHERE cidade = 'Goiânia' AND data_nasc > '2000-01-01'",
+            "WHERE cidade LIKE '%ânia', con un comodín al principio del patrón de búsqueda"
+          ],
+          "explanation": "Un índice compuesto ordena primero por cidade y después, dentro de cada ciudad, por data_nasc. Para realizar una búsqueda eficiente, se debe restringir el prefijo (cidade) y luego se puede usar la columna siguiente. Filtrar solo por data_nasc pasa por alto el prefijo y las fechas quedan dispersas por el árbol. Aplicar UPPER a la columna impide usar el índice, salvo que exista un índice funcional equivalente. Un LIKE con un comodín inicial no permite recorrer los valores ordenados porque se desconoce cómo comienza el valor."
+        }
+      ]
+    },
+    {
+      "question_id": "2db51a35-b2c3-3e0d-9370-164ded928b42",
+      "subject": "banco_dados",
+      "source_hash": "4146eb932fcc166823e3536ab5c05362",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Considere uma árvore de busca balanceada e cheia, com fator de ramificação 10 (cada nó interno tem 10 filhos), em que cada folha guarda uma única entrada. Para indexar 1.000 entradas, quantos níveis de ramificação (arestas) a busca percorre da raiz até uma folha?",
+        "options": [
+          "4",
+          "2",
+          "100",
+          "3"
+        ],
+        "explanation": "Cada nível multiplica o número de nós por 10: 1 nó na raiz, 10 no nível seguinte, 100 no outro e 1.000 folhas. Portanto, são 3 arestas percorridas da raiz à folha, pois 10³ = 1.000 e log₁₀(1.000) = 3. A alternativa 4 resulta de contar também a raiz como um nível de ramificação. A alternativa 2 resulta de parar antes das folhas, em 100 nós. A alternativa 100 confunde o número de nós de um nível com o número de níveis. Em índices reais, a altura de uma B+ é aproximadamente log base fanout do número de folhas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider a full, balanced search tree with a branching factor of 10 (each internal node has 10 children), where each leaf holds exactly one entry. To index 1,000 entries, how many branching levels (edges) does a search traverse from the root to a leaf?",
+          "options": [
+            "4",
+            "2",
+            "100",
+            "3"
+          ],
+          "explanation": "Each level multiplies the number of nodes by 10: 1 node at the root, 10 at the next level, 100 at the following level, and 1,000 leaves. A search therefore traverses 3 edges from root to leaf, since 10³ = 1,000 and log₁₀(1,000) = 3. The option 4 counts the root itself as a branching level. The option 2 stops before the leaves, at 100 nodes. The option 100 confuses the number of nodes at one level with the number of levels. In real indexes, the height of a B+ tree is approximately the logarithm of the number of leaves to the base of the fanout."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera un árbol de búsqueda completo y equilibrado con un factor de ramificación de 10 (cada nodo interno tiene 10 hijos), en el que cada hoja guarda una sola entrada. Para indexar 1.000 entradas, ¿cuántos niveles de ramificación (aristas) recorre la búsqueda desde la raíz hasta una hoja?",
+          "options": [
+            "4",
+            "2",
+            "100",
+            "3"
+          ],
+          "explanation": "Cada nivel multiplica por 10 el número de nodos: 1 nodo en la raíz, 10 en el nivel siguiente, 100 en el siguiente y 1.000 hojas. Por tanto, se recorren 3 aristas de la raíz a una hoja, pues 10³ = 1.000 y log₁₀(1.000) = 3. La opción 4 cuenta también la raíz como nivel de ramificación. La opción 2 se detiene antes de las hojas, en 100 nodos. La opción 100 confunde el número de nodos de un nivel con el número de niveles. En índices reales, la altura de un árbol B+ es aproximadamente el logaritmo del número de hojas en la base del factor de ramificación."
+        }
+      ]
+    },
+    {
+      "question_id": "47e5a2cb-7bd3-fd51-4364-9e2b2aefd08c",
+      "subject": "banco_dados",
+      "source_hash": "c0846b247f6be3206ea0c76b7514e0de",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela CLIENTE tem 5 linhas e a tabela PEDIDO tem 4 linhas. Cada pedido pertence a exatamente um cliente, e cada cliente tem no máximo um pedido. Quantas linhas retorna CLIENTE INNER JOIN PEDIDO pela chave do cliente?",
+        "options": [
+          "4",
+          "5",
+          "20",
+          "9"
+        ],
+        "explanation": "Resolução: O INNER JOIN retorna uma linha por pedido (cada um casa com um cliente): 4. O valor correto é 4. Os demais valores vêm de erros comuns de raciocínio: 5 resulta de quem contou todas as linhas de CLIENTE; 20 resulta de quem supôs produto cartesiano; 9 resulta de quem somou as linhas das duas tabelas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The CLIENTE table has 5 rows and the PEDIDO table has 4 rows. Each order belongs to exactly one customer, and each customer has at most one order. How many rows does CLIENTE INNER JOIN PEDIDO on the customer key return?",
+          "options": [
+            "4",
+            "5",
+            "20",
+            "9"
+          ],
+          "explanation": "Solution: The INNER JOIN returns one row per order (each order matches a customer): 4. The correct value is 4. The other values reflect common mistakes: 5 counts all rows in CLIENTE, 20 assumes a Cartesian product, and 9 adds the row counts of the two tables. Identify the concept that applies before performing the operation to avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla CLIENTE tiene 5 filas y la tabla PEDIDO tiene 4 filas. Cada pedido pertenece a un solo cliente y cada cliente tiene como máximo un pedido. ¿Cuántas filas devuelve CLIENTE INNER JOIN PEDIDO por la clave del cliente?",
+          "options": [
+            "4",
+            "5",
+            "20",
+            "9"
+          ],
+          "explanation": "Resolución: El INNER JOIN devuelve una fila por pedido (cada pedido coincide con un cliente): 4. El valor correcto es 4. Los demás valores reflejan errores habituales: 5 cuenta todas las filas de CLIENTE, 20 supone un producto cartesiano y 9 suma las filas de las dos tablas. Identificar el concepto aplicable antes de realizar la operación evita estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "50124dce-9997-41f1-bebb-1692b9cff581",
+      "subject": "banco_dados",
+      "source_hash": "0dc7f9c0bed517f2810027472046568b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A consulta SELECT nome FROM A UNION SELECT nome FROM B; combina duas tabelas com 15 e 12 linhas, entre as quais há 3 nomes em comum (sem duplicatas internas em cada tabela). Quantas linhas retorna?",
+        "options": [
+          "15",
+          "27",
+          "21",
+          "24"
+        ],
+        "explanation": "Resolução: UNION elimina duplicatas: 15 + 12 − 3 = 24. O valor correto é 24. Os demais valores vêm de erros comuns de raciocínio: 27 resulta de quem supôs UNION ALL, que mantém as duplicatas; 15 resulta de quem supôs que o resultado tem o tamanho da maior tabela; 21 resulta de quem subtraiu os nomes em comum duas vezes. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The query SELECT nome FROM A UNION SELECT nome FROM B; combines two tables with 15 and 12 rows that have 3 names in common (with no internal duplicates in either table). How many rows does it return?",
+          "options": [
+            "15",
+            "27",
+            "21",
+            "24"
+          ],
+          "explanation": "Solution: UNION removes duplicates: 15 + 12 − 3 = 24. The correct value is 24. The other values reflect common mistakes: 27 assumes UNION ALL, which retains duplicates; 15 assumes that the result has the same size as the larger table; and 21 subtracts the names in common twice. Identify the concept that applies before performing the operation to avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "La consulta SELECT nome FROM A UNION SELECT nome FROM B; combina dos tablas con 15 y 12 filas, con 3 nombres en común (sin duplicados internos en ninguna tabla). ¿Cuántas filas devuelve?",
+          "options": [
+            "15",
+            "27",
+            "21",
+            "24"
+          ],
+          "explanation": "Resolución: UNION elimina los duplicados: 15 + 12 − 3 = 24. El valor correcto es 24. Los demás valores reflejan errores habituales: 27 supone UNION ALL, que conserva los duplicados; 15 supone que el resultado tiene el tamaño de la tabla mayor, y 21 resta dos veces los nombres en común. Identificar el concepto aplicable antes de realizar la operación evita estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "53198891-1c07-ea4a-8678-59bfbd3941c2",
+      "subject": "banco_dados",
+      "source_hash": "41c90f52e389edd1dab2ae9ee184c72f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Considere a tabela pedido(id, cliente, valor), com as linhas (1,'A',100), (2,'A',50), (3,'B',200), (4,'C',30), (5,'B',20) e (6,'A',70). Executa-se: SELECT COUNT(*) FROM (SELECT cliente FROM pedido GROUP BY cliente HAVING SUM(valor) >= 200). O resultado dessa consulta é",
+        "options": [
+          "3",
+          "1",
+          "6",
+          "2"
+        ],
+        "explanation": "A subconsulta agrupa por cliente: A soma 220, B soma 220 e C soma 30; o HAVING mantém A e B, e o COUNT(*) externo conta 2 linhas. O valor 1 ignora um dos dois clientes que alcançam o limite. O valor 3 conta todos os grupos, como se o HAVING não filtrasse. O valor 6 é o número de linhas da tabela, resultado de contar sem agrupar, o que não é o que a consulta faz."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the table pedido(id, cliente, valor), with the rows (1,'A',100), (2,'A',50), (3,'B',200), (4,'C',30), (5,'B',20), and (6,'A',70). The following query is run: SELECT COUNT(*) FROM (SELECT cliente FROM pedido GROUP BY cliente HAVING SUM(valor) >= 200). The result of this query is",
+          "options": [
+            "3",
+            "1",
+            "6",
+            "2"
+          ],
+          "explanation": "The subquery groups by customer: A totals 220, B totals 220, and C totals 30. HAVING keeps A and B, and the outer COUNT(*) counts 2 rows. A value of 1 ignores one of the two customers who reach the threshold. A value of 3 counts every group as if HAVING did not filter them. A value of 6 equals the number of rows in the table and results from counting without grouping, which is not what the query does."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera la tabla pedido(id, cliente, valor), con las filas (1,'A',100), (2,'A',50), (3,'B',200), (4,'C',30), (5,'B',20) y (6,'A',70). Se ejecuta: SELECT COUNT(*) FROM (SELECT cliente FROM pedido GROUP BY cliente HAVING SUM(valor) >= 200). El resultado de esta consulta es",
+          "options": [
+            "3",
+            "1",
+            "6",
+            "2"
+          ],
+          "explanation": "La subconsulta agrupa por cliente: A suma 220, B suma 220 y C suma 30. HAVING conserva A y B, y el COUNT(*) externo cuenta 2 filas. El valor 1 pasa por alto a uno de los dos clientes que alcanzan el límite. El valor 3 cuenta todos los grupos como si HAVING no filtrara. El valor 6 corresponde al número de filas de la tabla y resulta de contarlas sin agruparlas, que no es lo que hace la consulta."
+        }
+      ]
+    },
+    {
+      "question_id": "5f2edc85-af6e-bffc-ac9d-b185d9fea1da",
+      "subject": "banco_dados",
+      "source_hash": "40a451c38661864d0140936dda0ba946",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A tabela a possui os ids 1, 2, 3 e 4. A tabela b possui a coluna a_id com os valores 1, 2 e NULL. Executa-se: SELECT COUNT(*) FROM a WHERE id NOT IN (SELECT a_id FROM b). O resultado é",
+        "options": [
+          "0",
+          "4",
+          "2",
+          "3"
+        ],
+        "explanation": "Com NOT IN, se a subconsulta devolve algum NULL, a comparação id <> NULL resulta em desconhecido para os ids que não casam com valores não nulos; assim nenhuma linha satisfaz o predicado e o COUNT é 0. O valor 2 seria o esperado se o NULL fosse ignorado (ids 3 e 4), erro comum de quem aplica lógica de dois valores. O valor 3 e o valor 4 supõem filtros que não correspondem à lógica de três valores do SQL."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Table a has the IDs 1, 2, 3, and 4. Table b has an a_id column with values 1, 2, and NULL. The following query is run: SELECT COUNT(*) FROM a WHERE id NOT IN (SELECT a_id FROM b). The result is",
+          "options": [
+            "0",
+            "4",
+            "2",
+            "3"
+          ],
+          "explanation": "With NOT IN, if the subquery returns a NULL, the comparison id <> NULL evaluates to unknown for IDs that do not match non-null values. Thus no rows satisfy the predicate and COUNT is 0. A value of 2 would be expected if NULL were ignored (IDs 3 and 4), a common mistake when applying two-valued logic. The values 3 and 4 assume filter behavior that does not correspond to SQL's three-valued logic."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla a tiene los identificadores 1, 2, 3 y 4. La tabla b tiene la columna a_id con los valores 1, 2 y NULL. Se ejecuta: SELECT COUNT(*) FROM a WHERE id NOT IN (SELECT a_id FROM b). El resultado es",
+          "options": [
+            "0",
+            "4",
+            "2",
+            "3"
+          ],
+          "explanation": "Con NOT IN, si la subconsulta devuelve algún NULL, la comparación id <> NULL da un resultado desconocido para los identificadores que no coinciden con valores no nulos. Por tanto, ninguna fila satisface el predicado y COUNT es 0. Se esperaría un valor de 2 si se ignorara el NULL (identificadores 3 y 4), un error habitual al aplicar una lógica de dos valores. Los valores 3 y 4 suponen filtros que no corresponden a la lógica de tres valores de SQL."
+        }
+      ]
+    },
+    {
+      "question_id": "732ba3e4-2df9-d1a0-1b49-b02ec5fa41cc",
+      "subject": "banco_dados",
+      "source_hash": "a55463f2b13bf2985e0e578820e403a4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em um projeto de banco de dados, a entidade DEPENDENTE existe apenas associada a um FUNCIONARIO e seu identificador isolado (um número sequencial por funcionário) não basta para distingui-la. Segundo o modelo ER, DEPENDENTE é uma:",
+        "options": [
+          "entidade associativa, que existe somente para resolver um relacionamento muitos-para-muitos entre duas entidades fortes",
+          "entidade supertipo, da qual FUNCIONARIO herda os atributos por meio de uma especialização total",
+          "entidade fraca, identificada pela combinação da chave do FUNCIONARIO proprietário com seu identificador parcial",
+          "entidade forte, pois qualquer entidade que possua atributo identificador próprio é forte, mesmo quando ele repete entre funcionários"
+        ],
+        "explanation": "Entidade fraca é aquela cuja identificação depende da chave de outra entidade (a proprietária): a chave de DEPENDENTE é composta pela chave de FUNCIONARIO mais o identificador parcial (discriminador). A ideia de entidade forte com identificador próprio não se aplica, porque o número sequencial repete entre funcionários e não é único por si só. Entidade associativa surge de um relacionamento N:N tratado como entidade, o que não é o caso. Supertipo pertence à generalização/especialização, que trata herança de atributos, e não dependência de identificação."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a database design, the DEPENDENTE entity exists only in association with a FUNCIONARIO, and its identifier alone (a sequential number per employee) is insufficient to distinguish it. In the ER model, DEPENDENTE is a:",
+          "options": [
+            "associative entity, which exists solely to resolve a many-to-many relationship between two strong entities",
+            "supertype entity from which FUNCIONARIO inherits attributes through total specialization",
+            "weak entity, identified by combining the owning FUNCIONARIO's key with its partial identifier",
+            "strong entity, because any entity with its own identifying attribute is strong, even if it repeats across employees"
+          ],
+          "explanation": "A weak entity depends on the key of another entity (the owner) for identification: DEPENDENTE's key combines the FUNCIONARIO key with the partial identifier (discriminator). The idea of a strong entity with an identifier of its own does not apply because the sequential number repeats across employees and is not unique on its own. An associative entity comes from a many-to-many relationship treated as an entity, which is not the case here. A supertype belongs to generalization and specialization, which deal with attribute inheritance rather than identification dependence."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un diseño de base de datos, la entidad DEPENDENTE existe únicamente asociada a un FUNCIONARIO, y su identificador por sí solo (un número secuencial por empleado) no basta para distinguirla. Según el modelo ER, DEPENDENTE es una:",
+          "options": [
+            "entidad asociativa, que existe únicamente para resolver una relación de muchos a muchos entre dos entidades fuertes",
+            "entidad supertipo, de la cual FUNCIONARIO hereda los atributos mediante una especialización total",
+            "entidad débil, identificada por la combinación de la clave del FUNCIONARIO propietario y su identificador parcial",
+            "entidad fuerte, porque cualquier entidad con un atributo identificador propio es fuerte, incluso si este se repite entre empleados"
+          ],
+          "explanation": "La identificación de una entidad débil depende de la clave de otra entidad (la propietaria). La clave de DEPENDENTE está formada por la clave de FUNCIONARIO y el identificador parcial (discriminador). La idea de una entidad fuerte con identificador propio no se aplica porque el número secuencial se repite entre empleados y no es único por sí solo. Una entidad asociativa surge de una relación de muchos a muchos tratada como entidad, lo que no ocurre en este caso. El supertipo pertenece a la generalización y la especialización, que tratan la herencia de atributos y no la dependencia de identificación."
+        }
+      ]
+    },
+    {
+      "question_id": "7729e72a-1a05-a2af-76f2-055bddbc1fb4",
+      "subject": "banco_dados",
+      "source_hash": "0a5754bc3200598e36bd1b3dde4e54bf",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A tabela PEDIDO(id, cliente, valor) contém as linhas (1,'Ana',100), (2,'Bia',200), (3,'Ana',50), (4,'Caio',NULL) e (5,'Bia',150). Quantas linhas retorna a consulta SELECT cliente FROM pedido GROUP BY cliente HAVING SUM(valor) > 100?",
+        "options": [
+          "5",
+          "2",
+          "3",
+          "1"
+        ],
+        "explanation": "Os grupos são Ana (soma 150), Bia (soma 350) e Caio (soma NULL, pois só há um valor nulo e SUM ignora nulos, resultando em NULL). A condição SUM(valor) > 100 é verdadeira para Ana e Bia; para Caio, NULL > 100 é desconhecido e o grupo é descartado, logo o resultado é 2 linhas. O valor 1 ignoraria Ana, cuja soma 150 supera 100. O valor 3 contaria o grupo de Caio como se NULL passasse no teste. O valor 5 é o total de linhas da tabela, ignorando que GROUP BY agrupa por cliente."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The table PEDIDO(id, cliente, valor) contains the rows (1,'Ana',100), (2,'Bia',200), (3,'Ana',50), (4,'Caio',NULL), and (5,'Bia',150). How many rows does the query SELECT cliente FROM pedido GROUP BY cliente HAVING SUM(valor) > 100 return?",
+          "options": [
+            "5",
+            "2",
+            "3",
+            "1"
+          ],
+          "explanation": "The groups are Ana (sum 150), Bia (sum 350), and Caio (sum NULL, because there is only a null value and SUM ignores nulls, yielding NULL). SUM(valor) > 100 is true for Ana and Bia. For Caio, NULL > 100 is unknown and the group is discarded, so the result is 2 rows. A value of 1 would omit Ana, whose sum of 150 exceeds 100. A value of 3 would count Caio's group as though NULL had passed the test. A value of 5 is the total number of table rows and ignores the fact that GROUP BY groups by customer."
+        },
+        {
+          "locale": "es",
+          "prompt": "La tabla PEDIDO(id, cliente, valor) contiene las filas (1,'Ana',100), (2,'Bia',200), (3,'Ana',50), (4,'Caio',NULL) y (5,'Bia',150). ¿Cuántas filas devuelve la consulta SELECT cliente FROM pedido GROUP BY cliente HAVING SUM(valor) > 100?",
+          "options": [
+            "5",
+            "2",
+            "3",
+            "1"
+          ],
+          "explanation": "Los grupos son Ana (suma 150), Bia (suma 350) y Caio (suma NULL, porque solo hay un valor nulo y SUM ignora los nulos, lo que da NULL). La condición SUM(valor) > 100 es verdadera para Ana y Bia. Para Caio, NULL > 100 es desconocido y el grupo se descarta, por lo que el resultado es de 2 filas. El valor 1 omitiría a Ana, cuya suma de 150 supera 100. El valor 3 contaría el grupo de Caio como si NULL cumpliera la condición. El valor 5 es el total de filas de la tabla e ignora que GROUP BY agrupa por cliente."
+        }
+      ]
+    },
+    {
+      "question_id": "7f91a2ac-2080-3e1d-9963-904606b5b467",
+      "subject": "banco_dados",
+      "source_hash": "2b9f9499cbafaff95b096004a4eed346",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Considere a especialização de PESSOA em PESSOA_FISICA e PESSOA_JURIDICA, definida como total e disjunta. Nesse contexto, é correto afirmar que:",
+        "options": [
+          "pode haver ocorrências de PESSOA em nenhuma subclasse, já que a restrição disjunta apenas impede a herança dos atributos comuns",
+          "uma ocorrência de PESSOA pode pertencer às duas subclasses simultaneamente, pois a participação total implica sobreposição",
+          "as subclasses não herdam os atributos da superclasse e, por isso, precisam redeclarar nome e endereço em cada subclasse",
+          "toda ocorrência de PESSOA deve pertencer a exatamente uma das duas subclasses, nunca a nenhuma nem às duas ao mesmo tempo"
+        ],
+        "explanation": "Total significa que toda instância da superclasse participa de alguma subclasse; disjunta significa que não participa de mais de uma. Juntas, resultam em exatamente uma subclasse por instância. Dizer que total implica sobreposição confunde com a restrição de sobreposição (overlapping), que é o oposto de disjunta. Dizer que pode haver instância sem subclasse contradiz o caráter total (isso seria especialização parcial). Quanto à herança, subclasses herdam os atributos e relacionamentos da superclasse, de modo que não precisam repeti-los no modelo conceitual."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the specialization of PESSOA into PESSOA_FISICA and PESSOA_JURIDICA, defined as total and disjoint. In this context, which statement is correct?",
+          "options": [
+            "some PESSOA instances may belong to neither subclass because disjointness only prevents inheritance of shared attributes",
+            "a PESSOA instance may belong to both subclasses at the same time because total participation implies overlap",
+            "the subclasses do not inherit the superclass attributes and must therefore redeclare name and address in each subclass",
+            "every PESSOA instance must belong to exactly one of the two subclasses with no instances belonging to both or to neither"
+          ],
+          "explanation": "Total means that every superclass instance belongs to some subclass. Disjoint means that it cannot belong to more than one. Together they yield exactly one subclass per instance. The claim that total implies overlap confuses totality with the overlapping constraint, which is the opposite of disjointness. The claim that an instance may have no subclass conflicts with totality (that would be partial specialization). Subclasses inherit the superclass attributes and relationships, so they do not need to repeat them in the conceptual model."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera la especialización de PESSOA en PESSOA_FISICA y PESSOA_JURIDICA, definida como total y disjunta. En este contexto, ¿qué afirmación es correcta?",
+          "options": [
+            "puede haber instancias de PESSOA que no pertenezcan a ninguna subclase, ya que la disyunción solo impide la herencia de los atributos comunes",
+            "una instancia de PESSOA puede pertenecer a las dos subclases al mismo tiempo, pues la participación total implica superposición",
+            "las subclases no heredan los atributos de la superclase, por lo que deben volver a declarar el nombre y la dirección en cada subclase",
+            "toda instancia de PESSOA debe pertenecer a exactamente una de las dos subclases, nunca a ninguna ni a ambas a la vez"
+          ],
+          "explanation": "Total significa que toda instancia de la superclase pertenece a alguna subclase. Disjunta significa que no pertenece a más de una. Juntas, las dos restricciones dan como resultado exactamente una subclase por instancia. Afirmar que la totalidad implica superposición confunde la totalidad con la restricción de superposición (overlapping), que es lo contrario de la disyunción. Afirmar que puede haber instancias sin subclase contradice el carácter total (eso sería una especialización parcial). Las subclases heredan los atributos y las relaciones de la superclase, por lo que no necesitan repetirlos en el modelo conceptual."
+        }
+      ]
+    },
+    {
+      "question_id": "80dd6b3e-9845-ccda-d50e-543488e38117",
+      "subject": "banco_dados",
+      "source_hash": "724a38eb8fe251f7b6458b67b72444b4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em uma consulta SELECT com as cláusulas FROM, WHERE, GROUP BY, HAVING, SELECT e ORDER BY, a ordem lógica de avaliação (conceitual) pelo SGBD é:",
+        "options": [
+          "FROM, SELECT, WHERE, GROUP BY, HAVING, ORDER BY",
+          "SELECT, FROM, WHERE, GROUP BY, ORDER BY, HAVING",
+          "FROM, GROUP BY, WHERE, HAVING, SELECT, ORDER BY",
+          "FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY"
+        ],
+        "explanation": "Logicamente, primeiro se determinam as tabelas (FROM), depois se filtram linhas individuais (WHERE), formam-se os grupos (GROUP BY), filtram-se os grupos (HAVING), calculam-se as colunas de saída (SELECT) e por fim ordena-se (ORDER BY). Por isso um alias definido no SELECT não pode ser usado no WHERE. A sequência que avalia SELECT logo após FROM inverte essa dependência. A que começa por SELECT confunde a ordem de escrita com a de avaliação. A que agrupa antes de filtrar com WHERE ignora que o WHERE reduz as linhas antes do agrupamento."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a SELECT query with the clauses FROM, WHERE, GROUP BY, HAVING, SELECT, and ORDER BY, the logical (conceptual) order of evaluation by the DBMS is:",
+          "options": [
+            "FROM, SELECT, WHERE, GROUP BY, HAVING, ORDER BY",
+            "SELECT, FROM, WHERE, GROUP BY, ORDER BY, HAVING",
+            "FROM, GROUP BY, WHERE, HAVING, SELECT, ORDER BY",
+            "FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY"
+          ],
+          "explanation": "Logically, first the tables are determined (FROM), then individual rows are filtered (WHERE), groups are formed (GROUP BY), groups are filtered (HAVING), output columns are computed (SELECT), and the results are finally sorted (ORDER BY). That is why an alias defined in SELECT cannot be used in WHERE. Evaluating SELECT immediately after FROM reverses this dependency. Starting with SELECT confuses the written order with the evaluation order. Grouping before filtering with WHERE ignores that WHERE reduces the rows before grouping."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una consulta SELECT con las cláusulas FROM, WHERE, GROUP BY, HAVING, SELECT y ORDER BY, el orden lógico (conceptual) de evaluación del SGBD es:",
+          "options": [
+            "FROM, SELECT, WHERE, GROUP BY, HAVING, ORDER BY",
+            "SELECT, FROM, WHERE, GROUP BY, ORDER BY, HAVING",
+            "FROM, GROUP BY, WHERE, HAVING, SELECT, ORDER BY",
+            "FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY"
+          ],
+          "explanation": "En términos lógicos, primero se determinan las tablas (FROM), después se filtran las filas individuales (WHERE), se forman los grupos (GROUP BY), se filtran los grupos (HAVING), se calculan las columnas de salida (SELECT) y, por último, se ordenan los resultados (ORDER BY). Por eso un alias definido en SELECT no se puede usar en WHERE. La secuencia que evalúa SELECT inmediatamente después de FROM invierte esta dependencia. La que comienza por SELECT confunde el orden de escritura con el de evaluación. Agrupar antes de filtrar con WHERE pasa por alto que WHERE reduce las filas antes de agrupar."
+        }
+      ]
+    },
+    {
+      "question_id": "83fd30f7-22df-8254-8562-0e0bb1c4fd6c",
+      "subject": "banco_dados",
+      "source_hash": "12650825fd0450ff418622d268d0f51e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma tabela de clientes com milhões de linhas é consultada com frequência por meio de filtros de igualdade na coluna cpf, mas recebe poucas inserções. A medida mais adequada para melhorar o desempenho dessas consultas, com o custo de ocupar espaço adicional e tornar as escritas um pouco mais lentas, é",
+        "options": [
+          "remover a chave primária, pois a verificação de unicidade torna lentas as consultas de leitura.",
+          "desnormalizar a tabela duplicando a coluna cpf em todas as linhas, para acelerar a busca.",
+          "criar um índice sobre a coluna cpf, evitando a leitura sequencial de toda a tabela.",
+          "criar uma visão sobre a tabela, pois a visão armazena os dados fisicamente ordenados por cpf."
+        ],
+        "explanation": "Um índice (por exemplo, B-tree) em cpf permite localizar linhas sem varrer a tabela inteira, ao custo de espaço e de manutenção nas escritas, aceitável em tabela pouco alterada. Uma visão comum é apenas uma consulta nomeada e não armazena nem ordena dados. Remover a chave primária não acelera buscas por cpf e prejudica a integridade. Duplicar a coluna cpf já existente não cria caminho de acesso mais rápido e só aumenta a redundância."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A customer table with millions of rows is frequently queried using equality filters on the cpf column, but it receives few inserts. The best measure for improving these queries at the cost of additional space and slightly slower writes is to",
+          "options": [
+            "remove the primary key, because checking uniqueness slows read queries.",
+            "denormalize the table by duplicating the cpf column in every row to speed up searches.",
+            "create an index on the cpf column to avoid sequentially reading the entire table.",
+            "create a view over the table, because a view physically stores the data sorted by cpf."
+          ],
+          "explanation": "An index (for example, a B-tree) on cpf makes it possible to locate rows without scanning the entire table, at the cost of storage and maintenance during writes. That is acceptable for a table that changes infrequently. A regular view is only a named query and does not store or sort data. Removing the primary key does not speed up cpf lookups and harms integrity. Duplicating the existing cpf column does not create a faster access path and only increases redundancy."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una tabla de clientes con millones de filas se consulta con frecuencia mediante filtros de igualdad en la columna cpf, pero recibe pocas inserciones. La medida más adecuada para mejorar el rendimiento de estas consultas, a cambio de ocupar espacio adicional y ralentizar un poco las escrituras, es",
+          "options": [
+            "eliminar la clave primaria, porque la verificación de unicidad ralentiza las consultas de lectura.",
+            "desnormalizar la tabla duplicando la columna cpf en todas las filas para acelerar la búsqueda.",
+            "crear un índice en la columna cpf para evitar la lectura secuencial de toda la tabla.",
+            "crear una vista sobre la tabla, porque la vista almacena físicamente los datos ordenados por cpf."
+          ],
+          "explanation": "Un índice (por ejemplo, B-tree) en cpf permite localizar filas sin recorrer toda la tabla, a cambio de espacio y mantenimiento durante las escrituras. Ese costo es aceptable en una tabla que cambia poco. Una vista común es solo una consulta con nombre y no almacena ni ordena datos. Eliminar la clave primaria no acelera las búsquedas por cpf y perjudica la integridad. Duplicar la columna cpf existente no genera una vía de acceso más rápida y solo incrementa la redundancia."
+        }
+      ]
+    },
+    {
+      "question_id": "87ba67ae-1635-35f6-a49b-adfb0220732b",
+      "subject": "banco_dados",
+      "source_hash": "ff0a5be3bbb4429c616dd7f4744cb058",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Qual propriedade ACID assegura que as alterações de uma transação já confirmada (COMMIT) não sejam perdidas mesmo que o sistema falhe logo em seguida?",
+        "options": [
+          "Atomicidade: todas as operações da transação são aplicadas ou nenhuma delas é aplicada",
+          "Durabilidade: os efeitos de transações confirmadas sobrevivem a quedas do sistema",
+          "Consistência: a transação leva o banco de um estado válido para outro estado válido",
+          "Isolamento: transações concorrentes não observam os efeitos intermediários umas das outras"
+        ],
+        "explanation": "A durabilidade garante persistência após o COMMIT, normalmente por registro em log de transações em armazenamento estável, permitindo recuperação após falhas. A atomicidade trata do tudo ou nada em caso de erro antes do commit. A consistência trata de preservar as regras de integridade entre estados válidos. O isolamento trata da visibilidade entre transações concorrentes. Nenhuma dessas três descreve a sobrevivência de dados já confirmados a uma falha posterior, que é o foco da pergunta."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which ACID property ensures that the changes from a committed transaction (COMMIT) are not lost even if the system fails immediately afterward?",
+          "options": [
+            "Atomicity: either all the transaction's operations are applied or none are",
+            "Durability: the effects of committed transactions survive system crashes",
+            "Consistency: a transaction takes the database from one valid state to another valid state",
+            "Isolation: concurrent transactions do not observe one another's intermediate effects"
+          ],
+          "explanation": "Durability ensures persistence after COMMIT, typically by writing to a transaction log on stable storage so that recovery is possible after a failure. Atomicity concerns the all-or-nothing outcome of an error before commit. Consistency preserves integrity rules between valid states. Isolation concerns visibility between concurrent transactions. None of these three describes committed data surviving a later failure, which is what the question asks."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué propiedad ACID garantiza que los cambios de una transacción ya confirmada (COMMIT) no se pierdan aunque el sistema falle inmediatamente después?",
+          "options": [
+            "Atomicidad: se aplican todas las operaciones de la transacción o no se aplica ninguna",
+            "Durabilidad: los efectos de las transacciones confirmadas sobreviven a caídas del sistema",
+            "Consistencia: la transacción lleva la base de datos de un estado válido a otro estado válido",
+            "Aislamiento: las transacciones concurrentes no observan los efectos intermedios de las demás"
+          ],
+          "explanation": "La durabilidad garantiza la persistencia después del COMMIT, normalmente mediante un registro de transacciones en almacenamiento estable, lo que permite la recuperación tras un fallo. La atomicidad trata del todo o nada cuando ocurre un error antes de la confirmación. La consistencia preserva las reglas de integridad entre estados válidos. El aislamiento trata de la visibilidad entre transacciones concurrentes. Ninguna de estas tres propiedades describe la supervivencia de datos ya confirmados ante un fallo posterior, que es el tema de la pregunta."
+        }
+      ]
+    },
+    {
+      "question_id": "90539e14-2fbd-f05a-94c8-c70f71c34bb2",
+      "subject": "banco_dados",
+      "source_hash": "7c74ce8640a25d528def323f1cdcc327",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em uma transferência bancária, o sistema debitou R$ 500,00 da conta de origem, mas uma falha impediu o crédito na conta de destino. Para que o banco permaneça consistente, a transação deve ser desfeita por inteiro (rollback). Essa exigência decorre da propriedade ACID chamada",
+        "options": [
+          "durabilidade, pois dados confirmados devem sobreviver a falhas posteriores do sistema.",
+          "isolamento, pois transações concorrentes não podem enxergar dados parciais.",
+          "consistência, pois todo estado final deve ser idêntico ao estado inicial da transação.",
+          "atomicidade, pois a transação é executada integralmente ou não é executada."
+        ],
+        "explanation": "Atomicidade define que as operações de uma transação formam uma unidade indivisível: ou todas valem, ou nenhuma, por isso o débito é desfeito se o crédito falha. O isolamento trata da visibilidade entre transações simultâneas. A durabilidade garante a permanência do que foi confirmado (commit), e aqui nada foi confirmado. Consistência exige estado final válido segundo as regras, não idêntico ao inicial; uma transferência bem-sucedida altera saldos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "During a bank transfer, the system debited R$ 500.00 from the source account, but a failure prevented the destination account from being credited. To keep the database consistent, the entire transaction must be undone (rollback). This requirement follows from the ACID property called",
+          "options": [
+            "durability, because committed data must survive later system failures.",
+            "isolation, because concurrent transactions must not see partial data.",
+            "consistency, because every final state must be identical to the initial state of the transaction.",
+            "atomicity, because either the entire transaction is carried out or none of it is."
+          ],
+          "explanation": "Atomicity means that the operations of a transaction form an indivisible unit: all take effect or none do. That is why the debit is undone if the credit fails. Isolation governs visibility among simultaneous transactions. Durability ensures that committed changes persist, and here nothing was committed. Consistency requires a final state that is valid under the rules, rather than one identical to the initial state. A successful transfer changes account balances."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una transferencia bancaria, el sistema debitó R$ 500,00 de la cuenta de origen, pero un fallo impidió acreditar el importe en la cuenta de destino. Para que la base de datos mantenga su consistencia, se debe deshacer la transacción en su totalidad (rollback). Esta exigencia se deriva de la propiedad ACID llamada",
+          "options": [
+            "durabilidad, porque los datos confirmados deben sobrevivir a fallos posteriores del sistema.",
+            "aislamiento, porque las transacciones concurrentes no deben ver datos parciales.",
+            "consistencia, porque todo estado final debe ser idéntico al estado inicial de la transacción.",
+            "atomicidad, porque la transacción se ejecuta por completo o no se ejecuta."
+          ],
+          "explanation": "La atomicidad establece que las operaciones de una transacción forman una unidad indivisible: todas surten efecto o ninguna lo hace. Por eso el débito se deshace si falla la acreditación. El aislamiento trata de la visibilidad entre transacciones simultáneas. La durabilidad garantiza la permanencia de los cambios confirmados, y aquí no se confirmó nada. La consistencia exige un estado final válido según las reglas, aunque sea distinto del inicial. Una transferencia exitosa cambia los saldos."
+        }
+      ]
+    },
+    {
+      "question_id": "9de4eb27-fdc9-4ba5-7453-c93a6663258a",
+      "subject": "banco_dados",
+      "source_hash": "d70314ad6df1926b6be0bde7b3f13726",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em um data warehouse modelado em esquema estrela, a tabela fato:",
+        "options": [
+          "contém os atributos descritivos como nome do produto e região, repetidos em cada linha para evitar junções",
+          "armazena as medidas numéricas do processo analisado e chaves estrangeiras que a ligam às tabelas de dimensão",
+          "é obrigatoriamente decomposta em várias tabelas encadeadas até a terceira forma normal, característica do esquema estrela",
+          "registra somente as mudanças de esquema do banco transacional de origem, para fins de auditoria técnica"
+        ],
+        "explanation": "No esquema estrela, a tabela fato guarda medidas (quantidade, valor de venda) no grão definido e chaves das dimensões (tempo, produto, cliente), que concentram os atributos descritivos usados para filtrar e agrupar. Os atributos descritivos repetidos pertencem às dimensões, não ao fato. Registrar mudanças de esquema não é função da tabela fato. A decomposição das dimensões em várias tabelas normalizadas é característica do esquema floco de neve (snowflake), e não do estrela, cujas dimensões são em geral desnormalizadas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a data warehouse modeled using a star schema, the fact table:",
+          "options": [
+            "contains descriptive attributes such as product name and region, repeated in each row to avoid joins",
+            "stores the numerical measures of the process under analysis and foreign keys that link it to dimension tables",
+            "must be decomposed into several linked tables up to third normal form, a characteristic of the star schema",
+            "records only schema changes in the source transactional database for technical auditing"
+          ],
+          "explanation": "In a star schema, the fact table stores measures (quantity, sales value) at the defined grain and dimension keys (time, product, customer). The dimensions hold the descriptive attributes used to filter and group. Repeated descriptive attributes belong to the dimensions, rather than to the fact table. Recording schema changes is not a fact table function. Decomposing dimensions into multiple normalized tables is a characteristic of the snowflake schema. Star schema dimensions are generally denormalized."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un almacén de datos modelado con un esquema en estrella, la tabla de hechos:",
+          "options": [
+            "contiene atributos descriptivos, como el nombre del producto y la región, repetidos en cada fila para evitar operaciones JOIN",
+            "almacena medidas numéricas del proceso analizado y claves foráneas que la vinculan con las tablas de dimensiones",
+            "debe descomponerse en varias tablas encadenadas hasta la tercera forma normal, característica del esquema en estrella",
+            "solo registra los cambios de esquema de la base transaccional de origen para fines de auditoría técnica"
+          ],
+          "explanation": "En el esquema en estrella, la tabla de hechos guarda medidas (cantidad, valor de venta) en el nivel de granularidad definido, además de claves de las dimensiones (tiempo, producto, cliente). Las dimensiones concentran los atributos descriptivos utilizados para filtrar y agrupar. Los atributos descriptivos repetidos pertenecen a las dimensiones y no a los hechos. Registrar los cambios de esquema no es una función de la tabla de hechos. Descomponer las dimensiones en varias tablas normalizadas es una característica del esquema en copo de nieve (snowflake). Las dimensiones del esquema en estrella suelen estar desnormalizadas."
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "id": "3f6668cb-2dcc-161e-bdea-84a93d5c38b9",
+      "reason": "Source B+ tree question asks for node accesses but its key and explanation calculate branching edges, omitting the root node."
+    }
+  ]
+}

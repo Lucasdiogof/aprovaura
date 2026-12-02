@@ -1,0 +1,463 @@
+{
+  "batch_id": "chatgpt-work-marketing-002",
+  "status": "reviewed_for_import",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Translated in Work from the original, with option order and answer index retained. Independent review pending.",
+  "count": 11,
+  "translations_count": 22,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "c79cf9a4-f774-b177-01da-8e5eb94a8c0d",
+      "source_hash": "8662c8e3a8f0af76d9d2e84fba47ad79",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma gráfica tem custos fixos mensais de R$ 48.000. Cada kit impresso é vendido por R$ 50,00, com custo variável de R$ 30,00 por unidade. A quantidade mensal de equilíbrio, em que o lucro é zero, é",
+        "options": [
+          "1.600 kits, resultado de 48.000 dividido pelo custo variável de R$ 30",
+          "2.400 kits, resultado de 48.000 dividido pela margem de contribuição de R$ 20",
+          "960 kits, resultado de 48.000 dividido pelo preço de venda de R$ 50",
+          "4.800 kits, resultado de 48.000 dividido por R$ 10, a diferença entre preço e custo médio"
+        ],
+        "explanation": "O ponto de equilíbrio é custos fixos divididos pela margem de contribuição unitária (preço menos custo variável): 48.000 ÷ 20 = 2.400. Dividir pelo preço ignora que parte do preço cobre custo variável. Dividir pelo custo variável não tem significado econômico. A diferença de 10 usada na última não corresponde a nenhum dado do problema."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A print shop has fixed monthly costs of R$ 48,000. Each printed kit sells for R$ 50.00 and has a variable cost of R$ 30.00 per unit. What monthly quantity breaks even, yielding zero profit?",
+          "options": [
+            "1,600 kits, found by dividing 48,000 by the variable cost of R$ 30",
+            "2,400 kits, found by dividing 48,000 by the contribution margin of R$ 20",
+            "960 kits, found by dividing 48,000 by the selling price of R$ 50",
+            "4,800 kits, found by dividing 48,000 by R$ 10, the difference between price and average cost"
+          ],
+          "explanation": "The break-even point is fixed costs divided by unit contribution margin (price minus variable cost): 48,000 ÷ 20 = 2,400. Dividing by the selling price ignores the share of the price that covers variable cost. Dividing by the variable cost has no economic meaning. The difference of 10 used in the last alternative does not come from any of the figures given."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una imprenta tiene costos fijos mensuales de R$ 48.000. Cada juego impreso se vende a R$ 50,00, con un costo variable de R$ 30,00 por unidad. ¿Cuál es la cantidad mensual de equilibrio, en la que la ganancia es cero?",
+          "options": [
+            "1.600 juegos, resultado de dividir 48.000 por el costo variable de R$ 30",
+            "2.400 juegos, resultado de dividir 48.000 por el margen de contribución de R$ 20",
+            "960 juegos, resultado de dividir 48.000 por el precio de venta de R$ 50",
+            "4.800 juegos, resultado de dividir 48.000 por R$ 10, la diferencia entre el precio y el costo medio"
+          ],
+          "explanation": "El punto de equilibrio se obtiene dividiendo los costos fijos por el margen de contribución unitario (precio menos costo variable): 48.000 ÷ 20 = 2.400. Dividir por el precio pasa por alto que parte del precio cubre el costo variable. Dividir por el costo variable no tiene significado económico. La diferencia de 10 usada en la última opción no corresponde a ningún dato del problema."
+        }
+      ]
+    },
+    {
+      "question_id": "e0e988e5-3408-af1f-c677-8292e3e53f49",
+      "source_hash": "1160812366ade3327124aba033531012",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma consumidora quer trocar de notebook. Na loja virtual, abre três modelos em abas, compara memória, peso, bateria e preço, e monta uma planilha para pontuar cada atributo. Em que etapa do processo de decisão de compra ela está?",
+        "options": [
+          "Reconhecimento da necessidade, em que percebe a diferença entre situação atual e desejada",
+          "Avaliação das alternativas, em que compara marcas e atributos segundo seus critérios",
+          "Busca de informações, em que ainda coleta dados para conhecer quais opções existem",
+          "Comportamento pós-compra, em que mede a satisfação com o produto já adquirido"
+        ],
+        "explanation": "Comparar atributos e pontuar opções já identificadas é a avaliação de alternativas. O reconhecimento da necessidade ocorreu antes, quando decidiu trocar o equipamento. A busca seria a coleta das opções, que a consumidora já tem em mãos. O pós-compra ocorre depois da aquisição, e nada indica que ela tenha comprado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A consumer wants to replace her laptop. In an online store, she opens three models in separate tabs, compares memory, weight, battery, and price, and creates a spreadsheet to score each attribute. Which stage of the purchase decision process is she in?",
+          "options": [
+            "Need recognition, when she notices a difference between her current and desired situation",
+            "Evaluation of alternatives, when she compares brands and attributes using her criteria",
+            "Information search, when she is still gathering information to find out what options are available",
+            "Postpurchase behavior, when she assesses her satisfaction with the product she has already bought"
+          ],
+          "explanation": "Comparing attributes and scoring options already identified is evaluation of alternatives. Need recognition took place earlier, when she decided to replace her laptop. Information search would involve finding the options, which she already has. Postpurchase behavior comes after buying, and there is no indication that she has bought anything."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una consumidora quiere cambiar de computadora portátil. En la tienda en línea abre tres modelos en pestañas, compara memoria, peso, batería y precio, y crea una hoja de cálculo para puntuar cada atributo. ¿En qué etapa del proceso de decisión de compra se encuentra?",
+          "options": [
+            "Reconocimiento de la necesidad, cuando percibe la diferencia entre la situación actual y la deseada",
+            "Evaluación de las alternativas, cuando compara marcas y atributos según sus criterios",
+            "Búsqueda de información, cuando aún recopila datos para conocer las opciones disponibles",
+            "Comportamiento posterior a la compra, cuando mide su satisfacción con el producto que ya adquirió"
+          ],
+          "explanation": "Comparar atributos y puntuar opciones ya identificadas es evaluar las alternativas. El reconocimiento de la necesidad ocurrió antes, cuando decidió cambiar de equipo. La búsqueda consistiría en reunir las opciones, que la consumidora ya tiene. El comportamiento posterior a la compra se da después de la adquisición, y nada indica que ya haya comprado."
+        }
+      ]
+    },
+    {
+      "question_id": "28f677fb-9650-9337-cf97-f1144e5c1628",
+      "source_hash": "4e423878e5ba98268ceaffdb22cff2bd",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma seguradora anuncia planos de seguro de vida com o apelo de que a família ficará protegida se algo acontecer ao provedor. Segundo a hierarquia de necessidades de Maslow, o anúncio dirige-se principalmente à necessidade de",
+        "options": [
+          "autorrealização, que envolve desenvolver o potencial pessoal e criativo",
+          "estima, que envolve reconhecimento, status e respeito de outras pessoas",
+          "fisiológicas, que envolvem alimentação, sono e demais funções corporais básicas",
+          "segurança, que envolve proteção contra riscos e estabilidade futura"
+        ],
+        "explanation": "O apelo da proteção da família diante de riscos e da busca de estabilidade corresponde à necessidade de segurança. Autorrealização trata de crescimento pessoal e estima de status e reconhecimento; nenhuma é o foco do anúncio. As necessidades fisiológicas estão na base e envolvem funções do corpo, não proteção patrimonial ou familiar."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An insurer advertises life insurance plans by promising that a family will be protected if something happens to the breadwinner. Which level of Maslow's hierarchy of needs does the ad primarily appeal to?",
+          "options": [
+            "self-actualization, which involves developing one's personal and creative potential",
+            "esteem, which involves recognition, status, and respect from others",
+            "physiological needs, which include food, sleep, and other basic bodily functions",
+            "safety, which involves protection from risks and future stability"
+          ],
+          "explanation": "The promise of protecting the family from risks and securing stability corresponds to the need for safety. Self-actualization concerns personal growth, and esteem concerns status and recognition. Neither is the focus of the advertisement. Physiological needs are at the base of the hierarchy and involve bodily functions rather than protecting property or family."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una aseguradora anuncia planes de seguro de vida con la promesa de que la familia quedará protegida si le sucede algo a quien la sostiene económicamente. ¿A qué nivel de la jerarquía de necesidades de Maslow apela principalmente el anuncio?",
+          "options": [
+            "autorrealización, que implica desarrollar el potencial personal y creativo",
+            "estima, que implica reconocimiento, estatus y respeto de otras personas",
+            "necesidades fisiológicas, que abarcan la alimentación, el sueño y otras funciones corporales básicas",
+            "seguridad, que implica protección frente a riesgos y estabilidad futura"
+          ],
+          "explanation": "La protección de la familia frente a riesgos y la búsqueda de estabilidad corresponden a la necesidad de seguridad. La autorrealización se refiere al crecimiento personal, y la estima al estatus y el reconocimiento. Ninguna de las dos es el foco del anuncio. Las necesidades fisiológicas están en la base e implican funciones del cuerpo, no la protección del patrimonio o de la familia."
+        }
+      ]
+    },
+    {
+      "question_id": "91f0777b-8487-0aa7-67c6-fe3fa7bd5138",
+      "source_hash": "fbbed2f8c136bf7fa0d4898d380eadbe",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em uma agência bancária, o atendente chama o cliente pelo nome, lembra que ele costuma pagar contas no fim do mês e oferece ajuda para planejar um financiamento. Pelas dimensões da qualidade em serviços, esse comportamento é um exemplo de",
+        "options": [
+          "segurança, que envolve competência e cortesia transmitindo confiança ao cliente",
+          "empatia, que envolve atenção individualizada e compreensão das necessidades do cliente",
+          "responsividade, que envolve disposição rápida para ajudar e dar resposta imediata",
+          "confiabilidade, que envolve executar o serviço prometido com exatidão e dentro do prazo"
+        ],
+        "explanation": "Empatia é cuidado e atenção personalizada ao cliente, como reconhecer seu histórico e suas necessidades. Confiabilidade é fazer o prometido corretamente, responsividade é rapidez e boa vontade para atender, e segurança é conhecimento e cortesia que inspiram confiança. O comportamento descrito é, sobretudo, personalização."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "At a bank branch, an employee addresses a customer by name, remembers that the customer usually pays bills at the end of the month, and offers to help plan a loan. Which dimension of service quality does this behavior illustrate?",
+          "options": [
+            "assurance, which involves competence and courtesy that instill confidence in the customer",
+            "empathy, which involves giving customers individual attention and understanding their needs",
+            "responsiveness, which involves a readiness to help quickly and provide an immediate response",
+            "reliability, which involves delivering the promised service accurately and on time"
+          ],
+          "explanation": "Empathy is showing care and giving the customer personal attention, as in recognizing their history and needs. Reliability means doing what was promised correctly. Responsiveness means promptness and willingness to help, and assurance means demonstrating knowledge and courtesy that inspire confidence. The behavior described is primarily about personalized attention."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una sucursal bancaria, el empleado llama al cliente por su nombre, recuerda que suele pagar las cuentas a fin de mes y le ofrece ayuda para planificar un financiamiento. Según las dimensiones de la calidad del servicio, ¿qué ejemplifica este comportamiento?",
+          "options": [
+            "seguridad, que implica competencia y cortesía para transmitir confianza al cliente",
+            "empatía, que implica atención individualizada y comprensión de las necesidades del cliente",
+            "capacidad de respuesta, que implica disposición para ayudar con rapidez y responder de inmediato",
+            "fiabilidad, que implica prestar el servicio prometido con exactitud y dentro del plazo"
+          ],
+          "explanation": "La empatía supone brindar al cliente cuidado y atención personalizada, como reconocer su historial y sus necesidades. La fiabilidad consiste en cumplir correctamente lo prometido. La capacidad de respuesta se refiere a la rapidez y a la disposición para atender, y la seguridad supone conocimientos y cortesía que inspiran confianza. El comportamiento descrito es principalmente de atención personalizada."
+        }
+      ]
+    },
+    {
+      "question_id": "bbd4b04c-3a11-acab-eebc-9d609614855a",
+      "source_hash": "e20e16876443f15138f1a61b21f91fed",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma rede de hotéis treina seus recepcionistas, camareiras e porteiros para tratar os hóspedes de modo cortês e resolver problemas na hora, e melhora salários e condições de trabalho para reduzir a rotatividade. Segundo o triângulo de marketing de serviços, esse esforço é de",
+        "options": [
+          "marketing de massa, que busca atingir o maior público possível com uma única mensagem",
+          "marketing interno, que prepara e motiva os funcionários para cumprir a promessa",
+          "marketing externo, que estabelece a promessa por meio de propaganda e preço do serviço",
+          "marketing interativo, que ocorre no momento em que cliente e prestador se encontram"
+        ],
+        "explanation": "O marketing interno prepara e motiva quem presta o serviço para que a promessa seja cumprida. O marketing externo faz a promessa ao cliente, e o interativo é a entrega no momento do contato, depende do que foi feito antes. Marketing de massa não é um dos vértices do triângulo de serviços."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A hotel chain trains receptionists, housekeepers, and doormen to treat guests courteously and solve problems on the spot. It also improves pay and working conditions to reduce turnover. In the services marketing triangle, this is an example of",
+          "options": [
+            "mass marketing, which aims to reach the largest possible audience with a single message",
+            "internal marketing, which prepares and motivates employees to deliver on the promise",
+            "external marketing, which makes the promise through advertising and service pricing",
+            "interactive marketing, which happens when the customer and service provider meet"
+          ],
+          "explanation": "Internal marketing prepares and motivates service providers to deliver on the promise. External marketing makes the promise to the customer. Interactive marketing is the delivery of the service at the point of contact and depends on the preparation that came before it. Mass marketing is not a vertex of the services marketing triangle."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una cadena hotelera capacita al personal de recepción, limpieza de habitaciones y portería para tratar a los huéspedes con cortesía y resolver problemas en el momento. También mejora los salarios y las condiciones laborales para reducir la rotación. Según el triángulo de marketing de servicios, es un ejemplo de",
+          "options": [
+            "marketing masivo, que busca llegar al mayor público posible con un solo mensaje",
+            "marketing interno, que prepara y motiva a los empleados para cumplir la promesa",
+            "marketing externo, que establece la promesa por medio de la publicidad y el precio del servicio",
+            "marketing interactivo, que ocurre cuando se encuentran el cliente y el prestador del servicio"
+          ],
+          "explanation": "El marketing interno prepara y motiva a quienes prestan el servicio para cumplir la promesa. El marketing externo hace la promesa al cliente. El interactivo es la entrega del servicio en el momento del contacto y depende de la preparación previa. El marketing masivo no es un vértice del triángulo de marketing de servicios."
+        }
+      ]
+    },
+    {
+      "question_id": "6180f540-b8ff-283d-ec31-b216c99b046a",
+      "source_hash": "cb9598b30358355f27f52017e53166ea",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A escala de lealdade classifica relacionamentos em estágios: suspeito, prospecto, cliente, cliente fiel, defensor e parceiro. Um consumidor que compra regularmente de uma livraria on-line, indica a loja espontaneamente para amigos e defende a marca nas redes é, nessa escala, um",
+        "options": [
+          "defensor, que compra de forma contínua e recomenda a empresa ativamente a outras pessoas",
+          "cliente, que compra do negócio ao menos uma vez, mas sem vínculo duradouro ou recomendação",
+          "prospecto, que ainda não comprou, mas tem o perfil e demonstra interesse na empresa",
+          "parceiro, que mantém relação de cooperação e compartilha riscos e decisões com a empresa"
+        ],
+        "explanation": "Defensor é o cliente fiel que também recomenda a empresa e fala bem dela. O prospecto ainda não comprou, e o cliente apenas comprou, sem a atitude de recomendação. O parceiro participa de decisões e riscos em uma relação de cooperação estruturada, o que vai além do comportamento descrito."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The loyalty ladder classifies relationships by stage: suspect, prospect, customer, loyal customer, advocate, and partner. A consumer regularly buys from an online bookstore, recommends it to friends without prompting, and defends the brand on social media. On this ladder, the consumer is a(n)",
+          "options": [
+            "advocate, who buys regularly and actively recommends the company to others",
+            "customer, who buys from the business at least once but has no lasting connection to it and does not recommend it",
+            "prospect, who has not yet made a purchase but fits the target profile and shows an interest in the business",
+            "partner, who maintains a cooperative relationship and shares risks and decisions with the company"
+          ],
+          "explanation": "An advocate is a loyal customer who also recommends the business and speaks well of it. The prospect has not yet bought anything, while a customer has made a purchase without taking the step of recommending the business. A partner shares in decisions and risks through a structured cooperative relationship, which goes beyond the behavior described."
+        },
+        {
+          "locale": "es",
+          "prompt": "La escala de lealtad clasifica las relaciones en etapas: cliente potencial sin confirmar, prospecto, cliente, cliente fiel, defensor y socio. Una persona compra regularmente en una librería en línea, recomienda espontáneamente la tienda a sus amistades y defiende la marca en redes sociales. ¿Qué posición ocupa en esta escala?",
+          "options": [
+            "defensor, que compra de forma continua y recomienda activamente la empresa a otras personas",
+            "cliente, que compra al menos una vez, pero sin establecer un vínculo duradero ni recomendar la empresa",
+            "prospecto, que aún no ha comprado, pero tiene el perfil y muestra interés por la empresa",
+            "socio, que mantiene una relación de cooperación y comparte riesgos y decisiones con la empresa"
+          ],
+          "explanation": "El defensor es un cliente fiel que además recomienda la empresa y habla bien de ella. El prospecto aún no ha comprado, y el cliente se ha limitado a comprar, sin llegar a recomendar el negocio. El socio participa en decisiones y riesgos mediante una relación de cooperación estructurada, que va más allá de la conducta descrita."
+        }
+      ]
+    },
+    {
+      "question_id": "bf064f1f-ecc0-9a91-a4a6-709240e71084",
+      "source_hash": "fc308e6ba890d66ca7ffbf37fc08f0a8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma fabricante de chocolates investe fortemente em propaganda na televisão, para que os consumidores pressionem os supermercados a manter a marca nas prateleiras. Em relação ao canal de distribuição, essa é uma estratégia",
+        "options": [
+          "push (de empurrar), que incentiva intermediários com descontos e apoio para repassar o produto adiante",
+          "pull (de puxar), que estimula a demanda do consumidor para que ele peça o produto ao varejista",
+          "de marketing direto, que dispensa os intermediários e vende diretamente ao cliente",
+          "de integração vertical, que passa a controlar a produção e a venda em todas as etapas"
+        ],
+        "explanation": "Na estratégia pull, a empresa direciona promoção e propaganda ao consumidor final, que gera demanda e puxa o produto pelo canal. Na push, os esforços (descontos, treinamento, bonificações) são voltados aos intermediários. Integração vertical trata de propriedade de etapas da cadeia, e marketing direto elimina intermediários, o que não ocorre aqui."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A chocolate manufacturer invests heavily in television advertising so consumers will pressure supermarkets to keep its brand on the shelves. In terms of the distribution channel, this is a",
+          "options": [
+            "push strategy, which encourages intermediaries to move the product along by offering them discounts and support",
+            "pull strategy, which stimulates consumer demand so consumers ask the retailer for the product",
+            "direct marketing strategy, which does away with intermediaries and sells straight to customers",
+            "vertical integration strategy, which takes control of production and sales at every stage"
+          ],
+          "explanation": "In a pull strategy, the company directs promotions and advertising at end consumers, who create demand and pull the product through the channel. In a push strategy, efforts such as discounts, training, and bonuses target intermediaries. Vertical integration concerns ownership of stages in the supply chain, while direct marketing eliminates intermediaries. Neither is happening here."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un fabricante de chocolates invierte mucho en publicidad televisiva para que los consumidores presionen a los supermercados a mantener la marca en los estantes. Desde el punto de vista del canal de distribución, es una estrategia",
+          "options": [
+            "push (de empuje), que incentiva a los intermediarios con descuentos y apoyo para que hagan llegar el producto al siguiente eslabón",
+            "pull (de atracción), que estimula la demanda del consumidor para que pida el producto al minorista",
+            "de marketing directo, que prescinde de intermediarios y vende directamente al cliente",
+            "de integración vertical, que pasa a controlar la producción y la venta en todas las etapas"
+          ],
+          "explanation": "En la estrategia pull, la empresa dirige la promoción y la publicidad al consumidor final, que genera demanda e impulsa el paso del producto por el canal. En la estrategia push, acciones como descuentos, capacitación y bonificaciones se dirigen a los intermediarios. La integración vertical se refiere a la propiedad de etapas de la cadena, y el marketing directo elimina intermediarios. Ninguno de los dos ocurre aquí."
+        }
+      ]
+    },
+    {
+      "question_id": "f0404dcb-2381-88c0-ff73-258d1f05f0a2",
+      "source_hash": "023d0acd2e84a92b3af809189af60416",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma marca de sabão em pó, líder há décadas, vê o mercado saturado. Para estender a maturidade do produto, a gerência avalia ações. A que corresponde a modificar o mercado, e não o produto ou o mix, é",
+        "options": [
+          "reduzir o preço e ampliar a promoção em pontos de venda para elevar o giro",
+          "alterar embalagem e formato do refil para facilitar o uso e a armazenagem pelo cliente",
+          "estimular o uso mais frequente e atrair não usuários, como lavar roupa de cama toda semana",
+          "lançar nova fórmula com maior poder de remoção de manchas e fragrância renovada"
+        ],
+        "explanation": "Na maturidade, a empresa pode modificar o mercado (mais usuários, mais uso, novos usos), o produto (qualidade, características, estilo) ou o mix (preço, distribuição, promoção). Estimular lavagem mais frequente e conquistar novos consumidores altera o mercado. Nova fórmula e novo formato de embalagem modificam o produto, enquanto a redução de preço com promoção mexe no mix."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A powdered laundry detergent brand that has led the market for decades finds the market is saturated. Management considers ways to extend the product's maturity stage. Which action would modify the market rather than the product or the marketing mix?",
+          "options": [
+            "lower the price and expand point-of-sale promotion to increase turnover",
+            "change the packaging and refill format to make the detergent easier for customers to use and store",
+            "encourage more frequent use, such as washing bed linen weekly, and attract nonusers",
+            "launch a new formula with better stain removal and a new fragrance"
+          ],
+          "explanation": "At maturity, companies can modify the market (more users, more frequent use, new uses), the product (quality, features, style), or the mix (price, distribution, promotion). Encouraging people to do laundry more often and attracting new consumers changes the market. A new formula and a new packaging format modify the product. Lowering the price and increasing promotion change the mix."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una marca de detergente en polvo, líder desde hace décadas, observa que el mercado se ha saturado. Para prolongar la etapa de madurez del producto, la gerencia evalúa varias acciones. ¿Cuál modifica el mercado y no el producto o la mezcla de marketing?",
+          "options": [
+            "reducir el precio y ampliar la promoción en puntos de venta para elevar la rotación",
+            "cambiar el envase y el formato de recarga para que al cliente le resulte más fácil usar y almacenar el detergente",
+            "fomentar un uso más frecuente, como lavar la ropa de cama cada semana, y atraer a quienes aún no lo usan",
+            "lanzar una fórmula nueva con mayor poder para quitar manchas y una fragancia renovada"
+          ],
+          "explanation": "En la madurez, la empresa puede modificar el mercado (más usuarios, más uso y nuevos usos), el producto (calidad, características y estilo) o la mezcla (precio, distribución y promoción). Fomentar el lavado más frecuente y atraer a nuevos consumidores modifica el mercado. Una nueva fórmula y otro formato de envase modifican el producto. La reducción del precio y el aumento de la promoción cambian la mezcla."
+        }
+      ]
+    },
+    {
+      "question_id": "64b0fe71-971e-4a4d-b4e9-ad5fc60d2643",
+      "source_hash": "1b6ebf74db911d26bbddbca915e06aeb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma fabricante de cosméticos recebeu críticas em reportagens e em associações de defesa do consumidor sobre a composição de um xampu. Mídia, associações e órgãos reguladores são, no ambiente de marketing, exemplos de",
+        "options": [
+          "intermediários de marketing, pois ajudam a empresa a promover, vender e distribuir o produto",
+          "concorrentes diretos, pois oferecem substitutos e disputam a atenção do cliente com a empresa",
+          "fornecedores, pois entregam à empresa insumos, informações e serviços usados na produção",
+          "públicos, grupos do microambiente com interesse ou poder de influência sobre a empresa"
+        ],
+        "explanation": "Públicos são grupos que têm interesse ou poder de influência sobre a empresa, como mídia, governo, associações de consumidores e comunidade local, e fazem parte do microambiente. Não são concorrentes, pois não oferecem produtos substitutos. Também não são intermediários, que atuam em promoção e distribuição, nem fornecedores, que entregam insumos para a produção."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A cosmetics manufacturer received criticism in news reports and from consumer protection associations about the composition of a shampoo. The media, associations, and regulatory agencies are, in the marketing environment, examples of",
+          "options": [
+            "marketing intermediaries, since they help the company promote, sell, and distribute the product",
+            "direct competitors, since they offer substitutes and compete with the company for the customer's attention",
+            "suppliers, since they provide the company with inputs, information, and services used in production",
+            "publics, microenvironment groups with an interest in or power to influence the company"
+          ],
+          "explanation": "Publics are groups that have an interest in or power to influence the company, such as the media, government, consumer associations, and the local community, and they are part of the microenvironment. They are not competitors, since they do not offer substitute products. Nor are they intermediaries, which work in promotion and distribution, or suppliers, which provide inputs for production."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un fabricante de cosméticos recibió críticas en reportajes y por parte de asociaciones de defensa del consumidor sobre la composición de un champú. En el entorno del marketing, los medios, las asociaciones y los organismos reguladores son ejemplos de",
+          "options": [
+            "intermediarios de marketing, pues ayudan a la empresa a promover, vender y distribuir el producto",
+            "competidores directos, pues ofrecen sustitutos y disputan a la empresa la atención del cliente",
+            "proveedores, pues entregan a la empresa insumos, información y servicios utilizados en la producción",
+            "públicos, grupos del microentorno con interés en la empresa o capacidad para influir en ella"
+          ],
+          "explanation": "Los públicos son grupos que tienen interés en la empresa o capacidad para influir en ella, como los medios, el gobierno, las asociaciones de consumidores y la comunidad local. Forman parte del microentorno. No son competidores, pues no ofrecen productos sustitutos. Tampoco son intermediarios, que se dedican a la promoción y la distribución, ni proveedores, que entregan insumos para la producción."
+        }
+      ]
+    },
+    {
+      "question_id": "521a993f-51c8-2e45-03e9-90e58727d4a0",
+      "source_hash": "700a1c52322fff4998eec5cca7669fb0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma rede de padarias que importa trigo registra, na matriz SWOT, os itens: (1) marca conhecida no bairro; (2) alta de 18% no dólar, encarecendo o insumo; (3) equipe com alta rotatividade; (4) novo bairro residencial em construção ao lado. Qual classificação está correta?",
+        "options": [
+          "Item 2 é fraqueza e item 4 é força.",
+          "Item 2 é ameaça e item 3 é oportunidade.",
+          "Item 1 é oportunidade e item 3 é ameaça.",
+          "Item 2 é ameaça e item 4 é oportunidade."
+        ],
+        "explanation": "Forças e fraquezas são internas (marca conhecida é força; rotatividade é fraqueza). Oportunidades e ameaças são externas: o câmbio que encarece o insumo é ameaça, e o novo bairro residencial é oportunidade de demanda. Tratar o dólar como fraqueza confunde fator externo com interno. Marca conhecida e rotatividade são características da empresa, não do ambiente, por isso não são oportunidade ou ameaça."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A chain of bakeries that imports wheat records the following items in its SWOT matrix: (1) well-known brand in the neighborhood; (2) an 18% rise in the dollar, making the input more expensive; (3) high staff turnover; (4) a new residential neighborhood under construction next door. Which classification is correct?",
+          "options": [
+            "Item 2 is a weakness and item 4 is a strength.",
+            "Item 2 is a threat and item 3 is an opportunity.",
+            "Item 1 is an opportunity and item 3 is a threat.",
+            "Item 2 is a threat and item 4 is an opportunity."
+          ],
+          "explanation": "Strengths and weaknesses are internal (a well-known brand is a strength; turnover is a weakness). Opportunities and threats are external: the exchange rate that makes the input more expensive is a threat, and the new residential neighborhood is a demand opportunity. Treating the dollar as a weakness confuses an external factor with an internal one. A well-known brand and turnover are characteristics of the company, not of the environment, so they are not an opportunity or a threat."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una cadena de panaderías que importa trigo anota en su matriz SWOT los siguientes puntos: (1) marca conocida en el barrio; (2) alza del 18% en el dólar, que encarece el insumo; (3) equipo con alta rotación; (4) nuevo barrio residencial en construcción al lado. ¿Qué clasificación es correcta?",
+          "options": [
+            "El punto 2 es una debilidad y el punto 4 es una fortaleza.",
+            "El punto 2 es una amenaza y el punto 3 es una oportunidad.",
+            "El punto 1 es una oportunidad y el punto 3 es una amenaza.",
+            "El punto 2 es una amenaza y el punto 4 es una oportunidad."
+          ],
+          "explanation": "Las fortalezas y las debilidades son internas: la marca conocida es una fortaleza y la rotación es una debilidad. Las oportunidades y las amenazas son externas: el tipo de cambio que encarece el insumo es una amenaza y el nuevo barrio residencial es una oportunidad de aumento de la demanda. Considerar el dólar una debilidad confunde un factor externo con uno interno. La marca conocida y la rotación son características de la empresa, no de su entorno, por lo que no constituyen una oportunidad ni una amenaza."
+        }
+      ]
+    },
+    {
+      "question_id": "684a9853-0891-c08f-7969-f7f2b710859d",
+      "source_hash": "30c630599328d51e69ec940bed8595e3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 0,
+      "source": {
+        "prompt": "O envelhecimento da população brasileira, com aumento da proporção de pessoas acima de 60 anos, leva uma rede de farmácias a ampliar serviços de aferição de pressão e entrega de medicamentos de uso contínuo. O fator do macroambiente que motivou essa decisão é o",
+        "options": [
+          "demográfico, por alterar o tamanho e a composição etária do mercado",
+          "econômico, por modificar o poder de compra e a renda dos consumidores",
+          "sociocultural, por mudar valores e crenças sobre saúde em toda a sociedade",
+          "tecnológico, por permitir novos equipamentos de monitoramento remoto"
+        ],
+        "explanation": "A mudança na estrutura etária é fator demográfico, que afeta o tamanho e o perfil dos mercados. O fator sociocultural trata de valores e comportamentos, não de composição populacional. O econômico envolve renda, inflação e crédito, que não foram mencionados. O tecnológico seria relevante se a decisão viesse de uma inovação, o que o texto não indica; a causa foi a alteração do perfil dos clientes."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The aging of the Brazilian population, with an increase in the proportion of people over 60, leads a pharmacy chain to expand blood pressure measurement services and delivery of medications taken regularly on an ongoing basis. The macroenvironment factor that motivated this decision is the",
+          "options": [
+            "demographic factor, as it changes the size and age composition of the market",
+            "economic factor, as it changes consumers' purchasing power and income",
+            "sociocultural factor, as it changes values and beliefs about health throughout society",
+            "technological factor, as it enables new remote monitoring equipment"
+          ],
+          "explanation": "The change in age structure is a demographic factor, which affects the size and profile of markets. The sociocultural factor deals with values and behaviors, not population composition. The economic factor involves income, inflation, and credit, which were not mentioned. The technological factor would be relevant if the decision came from an innovation, which the text does not indicate; the cause was the change in the customer profile."
+        },
+        {
+          "locale": "es",
+          "prompt": "El envejecimiento de la población brasileña, con el aumento de la proporción de personas mayores de 60 años, lleva a una cadena de farmacias a ampliar sus servicios de medición de la presión arterial y de entrega de medicamentos de uso continuo. El factor del macroentorno que motivó esta decisión es el",
+          "options": [
+            "factor demográfico, porque altera el tamaño y la composición por edades del mercado",
+            "factor económico, porque modifica el poder adquisitivo y los ingresos de los consumidores",
+            "factor sociocultural, porque cambia los valores y las creencias sobre la salud en toda la sociedad",
+            "factor tecnológico, porque permite incorporar nuevos equipos de monitoreo remoto"
+          ],
+          "explanation": "El cambio en la estructura por edades es un factor demográfico que influye en el tamaño y el perfil de los mercados. El factor sociocultural se refiere a valores y comportamientos, no a la composición de la población. El factor económico abarca los ingresos, la inflación y el crédito, que no se mencionan. El tecnológico sería pertinente si la decisión se debiera a una innovación, cosa que el texto no indica. La causa fue el cambio en el perfil de los clientes."
+        }
+      ]
+    }
+  ]
+}
