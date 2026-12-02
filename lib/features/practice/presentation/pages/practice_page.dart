@@ -1,3 +1,4 @@
+import 'package:aura/core/router/app_router.dart';
 import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
@@ -77,6 +78,7 @@ class _PracticePageState extends State<PracticePage> {
     SubjectLike subject,
     AppLanguage language,
   ) {
+    if (openPaywallIfBlocked(context)) return;
     if (subject.key == Subject.atualidades.key) {
       Navigator.of(context).push(
         MaterialPageRoute<void>(builder: (_) => const AtualidadesAreasPage()),

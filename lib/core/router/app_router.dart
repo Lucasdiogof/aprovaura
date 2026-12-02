@@ -99,7 +99,7 @@ bool isPortalPath(String? p) =>
 
 /// Decisão ÚNICA de acesso para quem tem sessão. O portal (/partners) tem o
 /// próprio gate por papel e nunca é barrado pelo paywall. Com bloqueio só
-/// ficam acessíveis o destino do bloqueio e "Minha assinatura".
+/// ficam acessíveis o destino do bloqueio, "Minha assinatura" e (paywall) a Home.
 String? gateRedirect({
   required AccessGate gate,
   required String location,
@@ -125,9 +125,18 @@ String? gateRedirect({
           ? '/home'
           : null;
     case AccessGate.paywall:
+      // Gate suave (UX; o servidor segue sendo a verdade): a Home e o Perfil
+      // ficam abertos; o conteúdo é interceptado em [openPaywallIfBlocked].
+      if (location == '/verificando') {
+        return to != null && to.startsWith('/') && !to.startsWith('//')
+            ? to
+            : '/home';
+      }
       return location == '/assinatura' ||
               location == '/minha-assinatura' ||
-              location == '/privacidade'
+              location == '/privacidade' ||
+              location == '/home' ||
+              location == '/onboarding'
           ? null
           : '/assinatura';
     case AccessGate.connectionRequired:
@@ -407,3 +416,14 @@ final GoRouter appRouter = GoRouter(
     ),
   ],
 );
+
+/// Gate suave de conteúdo: sem acesso (paywall) abre a tela de assinatura em
+/// vez do conteúdo. Devolve true quando interceptou (o chamador não navega).
+bool openPaywallIfBlocked(BuildContext context) {
+  if (!sl.isRegistered<AccessCubit>() ||
+      sl<AccessCubit>().gate != AccessGate.paywall) {
+    return false;
+  }
+  unawaited(context.push('/assinatura'));
+  return true;
+}

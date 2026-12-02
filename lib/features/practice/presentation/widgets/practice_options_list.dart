@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/core/error/result.dart';
+import 'package:aura/core/router/app_router.dart';
 import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/features/error_review/presentation/pages/error_review_list_page.dart';
@@ -30,6 +31,7 @@ class PracticeOptionsList extends StatelessWidget {
   const PracticeOptionsList({super.key});
 
   void _push(BuildContext context, Widget page) {
+    if (openPaywallIfBlocked(context)) return;
     Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => page));
   }
 
