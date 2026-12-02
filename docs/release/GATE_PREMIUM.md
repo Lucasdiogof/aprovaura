@@ -9,6 +9,7 @@ Objetivo: ninguem le conteudo Premium apenas omitindo ou falsificando `x-aura-cl
 | 20261230000100_homologacao_fixes | JA ESTAVA em producao (funcoes identicas ao arquivo; aplicada antes por SQL, sem registro). Arquivo agora versionado. | set_study_sharing (menor com guardian_consent), admin_promote/create_partner (P0026) |
 | 20261230000101_legacy_client_telemetry | aplicada 01/12 | `user_activity.last_header_at/last_headerless_at` via touch_activity. So mede. |
 | 20261230000102_content_gate | aplicada 01/12 | hook sem atalho por cabecalho + RLS + view servable_questions + erro PT402 estruturado |
+| 20270105000100_servable_questions_security_invoker | aplicada 02/12 | view servable_questions passa a security_invoker; ids ocultos via app_private.hidden_question_ids() (definer, schema nao exposto); rollback em supabase/rollbacks/ |
 | legacy_client_policy | `block` (UPDATE direto) | ver decisao abaixo |
 
 Backup pre-aplicacao: `C:\dev\aura-backups\gate_2026-12-01\pre_state.json` (funcoes, policies, view, config, colunas).
@@ -16,7 +17,7 @@ Backup pre-aplicacao: `C:\dev\aura-backups\gate_2026-12-01\pre_state.json` (func
 ## Camadas do gate
 1. `app_pre_request` (PostgREST, toda requisicao): sem `access_allowed` => PT402. A antiga excecao "sem x-aura-client" agora exige JWT de conta anterior ao `launch_marker` E `legacy_grace_until` aberta (mesma populacao que ja passa pela fonte `transition`; redundante e inofensiva). Anonimo e conta nova nunca sao isentos.
 2. RLS: policies `*_premium_read` usam `content_access_ok()` (papel anon/authenticated => `access_allowed(auth.uid())`; service_role/postgres => true). Defende leitura direta fora do hook.
-3. View `servable_questions` (dona ignora RLS) embute `content_access_ok()`; `anon` perdeu SELECT.
+3. View `servable_questions` (security_invoker desde 02/12; RLS de questions vale para o chamador) embute `content_access_ok()`; `anon` perdeu SELECT.
 4. Chave de emergencia: `emergency_disable=true` abre hook e RLS no ato.
 
 ## 13 tabelas com policy SELECT `true` em producao: 9 gateadas, 4 nao
@@ -59,3 +60,7 @@ Aplicado. Apos o 102 a excecao do cabecalho so alcanca contas legadas dentro da 
 ## Rollback exato
 Rapido (sem DDL): `update commercial_config set emergency_disable = true;` (abre hook e RLS) ou `enforcement_enabled=false`.
 Completo, via `$TEMP\qw.py <arquivo> write`: `supabase/rollbacks/20261230000102_content_gate.down.sql` (restaura policies publicas, view anterior com GRANT anon e hook original), depois, se quiser remover a telemetria, `supabase/rollbacks/20261230000101_legacy_client_telemetry.down.sql`, e `update commercial_config set legacy_client_policy='allow'`. O `down` 102 reabre o buraco do cabecalho: so em emergencia.
+
+## Correcao Security Definer View (02/12)
+- Advisor 0010 (ERROR) em `servable_questions` eliminado (0 ERROR). Validacao em producao: `tool/qa/servable_invoker_validate.py` (anon/expirado negados; trial, premium e service_role = 10.569 ids, identico ao baseline; 0 ocultas vazadas; RPCs dependentes 200).
+- Risco residual: usuario COM acesso ainda le `questions` inteira (inclui retidas/quarentena) direto pela REST, pois a policy da tabela so checa `content_access_ok()`. Restringir exige ajustar RPCs que leem `questions` (historico, favoritos, simulado).
