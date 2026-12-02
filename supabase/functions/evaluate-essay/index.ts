@@ -1,5 +1,5 @@
 // Correção de redação: lê a submission, corrige com o primeiro provedor de IA gratuito disponível (com
-// fallback automático para o seguinte) e grava o resultado. Tudo que decide (posse, cota, idempotência,
+// fallback automático para o seguinte) e grava o resultado. Tudo que decide (posse, intervalo, idempotência,
 // nota, Aura) mora nas RPCs do essays.sql -- esta função só orquestra.
 //
 // SEGURANÇA
@@ -36,7 +36,7 @@ function startFailureReason(code: string | undefined): string {
     case 'P0002': return 'not_found';
     case 'P0004': return 'already_evaluated';
     case 'P0005': return 'already_evaluating';
-    case 'P0006': return 'daily_limit_reached';
+    case 'P0009': return 'too_frequent'; // intervalo mínimo entre correções
     case '23505': return 'already_evaluating'; // uma correção em voo por usuário
     default: return 'unexpected';
   }

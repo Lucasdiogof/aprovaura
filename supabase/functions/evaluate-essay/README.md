@@ -38,10 +38,11 @@ Quem roda, em que ordem, modelo, timeouts, tetos gratuitos e breaker ficam na ta
 | Resposta | Situação |
 |---|---|
 | `200 {status: "evaluated", total_score}` | corrigida e gravada (provider/model/prompt_version na avaliação) |
-| `409 {reason}` | `already_evaluated`, `already_evaluating`, `daily_limit_reached` |
+| `409 {reason}` | `already_evaluated`, `already_evaluating` (sem limite diário; uma em voo por usuário) |
+| `429 {reason: "too_frequent"}` | intervalo mínimo entre correções (`commercial_config.essay_min_interval_seconds`); nada foi debitado |
 | `404 {reason: "not_found"}` | a submission não é sua ou não existe |
 | `502 {status: "failed", reason: "provider_unavailable"}` | todos os provedores falharam; texto salvo, **cota devolvida** |
-| `503 {reason: "provider_unavailable"}` | sem provedor elegível agora (franquia/breaker); nada foi debitado |
+| `503 {reason: "provider_unavailable"}` | franquias gratuitas esgotadas/breaker: o app mostra "muitas correções agora, tente em alguns minutos"; nada foi debitado |
 | `503 {reason: "not_configured"}` | suspensa ou sem chaves |
 | `403 {reason: "not_allowed", code}` | gate `essay_ai_gate` recusou: `code` = `age_required` (idade desconhecida) \| `guardian_required` (menor de 18 sem autorização `ai`) \| `denied`; nada debitado nem enviado; Gemini só para adulto |
 
