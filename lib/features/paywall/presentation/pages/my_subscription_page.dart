@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:aura/features/paywall/presentation/widgets/how_it_works_sheet.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:aura/core/di/injection_container.dart';
@@ -224,6 +225,7 @@ class _ViewState extends State<_View> {
           ModernAppBar(
             title: t('Minha assinatura', 'My subscription', 'Mi suscripción'),
             showBackButton: true,
+            trailing: const HowItWorksButton(),
             onBack: () =>
                 context.canPop() ? context.pop() : context.go('/home'),
           ),
@@ -431,9 +433,6 @@ class _ViewState extends State<_View> {
                         );
                       },
                     ),
-                    const SizedBox(height: AppSpacing.lg),
-                    // Sair e excluir conta ficam no Perfil; aqui só os documentos legais da assinatura.
-                    const AccountFooter(showSignOut: false, showDelete: false),
                   ],
                 ),
               ),

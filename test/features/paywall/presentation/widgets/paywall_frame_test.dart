@@ -1,11 +1,20 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:aura/shared/widgets/app_aura_loader.dart';
+import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/theme/app_theme.dart';
 import 'package:aura/shared/widgets/aura/aurudo_illustration.dart';
 import 'package:aura/features/paywall/presentation/widgets/paywall_common.dart';
 
 void main() {
-  Widget host(Widget child) => MaterialApp(theme: AppTheme.light, home: child);
+  setUp(() => SharedPreferences.setMockInitialValues({}));
+
+  Widget host(Widget child) => BlocProvider(
+    create: (_) => LocaleCubit(),
+    child: MaterialApp(theme: AppTheme.light, home: child),
+  );
 
   testWidgets(
     'o X toca mesmo com conteúdo rolável por cima (regressão: o conteúdo engolia o toque)',
@@ -22,6 +31,7 @@ void main() {
           ),
         ),
       );
+      expect(find.byTooltip(RegExp('Fechar|Close|Cerrar')), findsOneWidget);
       await tester.tap(find.byIcon(Icons.close));
       expect(closed, 1);
     },
@@ -36,7 +46,7 @@ void main() {
 
   testWidgets('PaywallLoading mostra só o indicador', (tester) async {
     await tester.pumpWidget(host(const PaywallLoading()));
-    expect(find.byType(CircularProgressIndicator), findsOneWidget);
+    expect(find.byType(AppAuraLoader), findsOneWidget);
     expect(find.text('Restaurar compras'), findsNothing);
   });
 

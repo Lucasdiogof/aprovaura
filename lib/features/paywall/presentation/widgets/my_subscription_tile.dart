@@ -40,9 +40,9 @@ class MySubscriptionTile extends StatelessWidget {
           )
         : s.trialOnly && until != null
         ? t(
-            'Experiência Premium · restam ${remainingLabel(t, until.difference(DateTime.now()))}',
-            'Premium experience · ${remainingLabel(t, until.difference(DateTime.now()))} left',
-            'Experiencia Premium · quedan ${remainingLabel(t, until.difference(DateTime.now()))}',
+            'Premium · restam ${remainingLabel(t, until.difference(DateTime.now()))}',
+            'Premium · ${remainingLabel(t, until.difference(DateTime.now()))} left',
+            'Premium · quedan ${remainingLabel(t, until.difference(DateTime.now()))}',
           )
         : s.allowed
         ? t('Premium ativo', 'Premium active', 'Premium activo')

@@ -36,9 +36,9 @@ class TrialSummaryCard extends StatelessWidget {
               children: [
                 Text(
                   t(
-                    'Experiência Premium · restam ${remainingLabel(t, remaining)}',
-                    'Premium experience · ${remainingLabel(t, remaining)} left',
-                    'Experiencia Premium · quedan ${remainingLabel(t, remaining)}',
+                    'Premium · restam ${remainingLabel(t, remaining)}',
+                    'Premium · ${remainingLabel(t, remaining)} left',
+                    'Premium · quedan ${remainingLabel(t, remaining)}',
                   ),
                   style: TextStyle(
                     fontWeight: FontWeight.w700,

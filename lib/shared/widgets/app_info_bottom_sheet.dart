@@ -17,6 +17,8 @@ class AppInfoBottomSheet extends StatelessWidget {
     this.onPrimaryAction,
     this.secondaryActionLabel,
     this.onSecondaryAction,
+    this.closeOnAction = true,
+    this.footer,
   });
 
   final String? title;
@@ -28,6 +30,40 @@ class AppInfoBottomSheet extends StatelessWidget {
   final VoidCallback? onPrimaryAction;
   final String? secondaryActionLabel;
   final VoidCallback? onSecondaryAction;
+
+  // false: bloqueio obrigatório, os botões não fecham o sheet.
+  final bool closeOnAction;
+  final Widget? footer;
+
+  /// Bloqueio obrigatório: não dispensável (sem arrastar, sem toque fora, sem voltar).
+  static Future<void> showBlocking(
+    BuildContext context, {
+    required String description,
+    required String title,
+    required String primaryActionLabel,
+    required VoidCallback onPrimaryAction,
+    Widget? footer,
+  }) => showModalBottomSheet<void>(
+    context: context,
+    useRootNavigator: true,
+    isScrollControlled: true,
+    isDismissible: false,
+    enableDrag: false,
+    backgroundColor: Colors.transparent,
+    barrierColor: Colors.black.withValues(alpha: 0.35),
+    builder: (_) => PopScope(
+      canPop: false,
+      child: AppInfoBottomSheet(
+        title: title,
+        description: description,
+        variant: AppInfoBottomSheetVariant.info,
+        primaryActionLabel: primaryActionLabel,
+        onPrimaryAction: onPrimaryAction,
+        closeOnAction: false,
+        footer: footer,
+      ),
+    ),
+  );
 
   static Future<void> showError(
     BuildContext context, {
@@ -64,6 +100,25 @@ class AppInfoBottomSheet extends StatelessWidget {
     title: title,
     description: description,
     variant: AppInfoBottomSheetVariant.info,
+    primaryActionLabel: primaryActionLabel,
+    onPrimaryAction: onPrimaryAction,
+    secondaryActionLabel: secondaryActionLabel,
+    onSecondaryAction: onSecondaryAction,
+  );
+
+  static Future<void> showSuccess(
+    BuildContext context, {
+    required String description,
+    String? title,
+    String? primaryActionLabel,
+    VoidCallback? onPrimaryAction,
+    String? secondaryActionLabel,
+    VoidCallback? onSecondaryAction,
+  }) => _show(
+    context,
+    title: title,
+    description: description,
+    variant: AppInfoBottomSheetVariant.success,
     primaryActionLabel: primaryActionLabel,
     onPrimaryAction: onPrimaryAction,
     secondaryActionLabel: secondaryActionLabel,
@@ -177,7 +232,7 @@ class AppInfoBottomSheet extends StatelessWidget {
               AppButton(
                 label: primaryActionLabel ?? strings.understood,
                 onPressed: () {
-                  Navigator.of(context).pop();
+                  if (closeOnAction) Navigator.of(context).pop();
                   onPrimaryAction?.call();
                 },
               ),
@@ -189,6 +244,7 @@ class AppInfoBottomSheet extends StatelessWidget {
                   },
                   child: Text(secondaryActionLabel!),
                 ),
+              ?footer,
             ],
           ),
         ),

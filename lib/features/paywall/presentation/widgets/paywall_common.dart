@@ -1,3 +1,5 @@
+import 'package:aura/features/paywall/presentation/widgets/how_it_works_sheet.dart';
+import 'package:aura/shared/widgets/app_aura_loader.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
@@ -33,8 +35,12 @@ class PaywallFrame extends StatelessWidget {
     this.particleCount = 6,
     this.bottom,
     this.onClose,
+    this.showInfo = false,
     super.key,
   });
+
+  /// Botão "i" (Como funciona) ao lado do X.
+  final bool showInfo;
 
   /// The "A" monogram above the mascot. The purchase screens leave it out:
   /// Aurudo already carries the brand there.
@@ -89,7 +95,7 @@ class PaywallFrame extends StatelessWidget {
                           vertical: AppSpacing.xxl,
                         ),
                         child: ConstrainedBox(
-                          constraints: const BoxConstraints(maxWidth: 520),
+                          constraints: const BoxConstraints(maxWidth: 600),
                           child: Column(
                             mainAxisSize: MainAxisSize.min,
                             crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -142,7 +148,7 @@ class PaywallFrame extends StatelessWidget {
                         AppSpacing.xl,
                       ),
                       child: ConstrainedBox(
-                        constraints: const BoxConstraints(maxWidth: 520),
+                        constraints: const BoxConstraints(maxWidth: 600),
                         child: bottom,
                       ),
                     ),
@@ -150,17 +156,26 @@ class PaywallFrame extends StatelessWidget {
               ),
             ),
             // Por último no Stack: acima do conteúdo rolável, senão ele engole o toque do X.
-            if (onClose != null)
+            if (onClose != null || showInfo)
               Positioned(
                 top: 0,
                 right: 0,
                 child: SafeArea(
-                  child: IconButton(
-                    tooltip: MaterialLocalizations.of(
-                      context,
-                    ).closeButtonTooltip,
-                    icon: const Icon(Icons.close),
-                    onPressed: onClose,
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      if (showInfo) const HowItWorksButton(),
+                      if (onClose != null)
+                        IconButton(
+                          tooltip: PortalStrings.watch(context)(
+                            'Fechar',
+                            'Close',
+                            'Cerrar',
+                          ),
+                          icon: const Icon(Icons.close),
+                          onPressed: onClose,
+                        ),
+                    ],
                   ),
                 ),
               ),
@@ -213,9 +228,10 @@ String remainingLabel(PortalStrings t, Duration d) {
   final days = d.inDays;
   final hours = d.inHours % 24;
   final minutes = d.inMinutes % 60;
-  if (days > 0) return '$days d${hours > 0 ? ' $hours h' : ''}';
-  if (hours > 0) return '$hours h${minutes > 0 ? ' $minutes min' : ''}';
-  return '${d.inMinutes.clamp(1, 59)} min';
+  if (days > 0) return '$days\u00A0d${hours > 0 ? '\u00A0$hours\u00A0h' : ''}';
+  if (hours > 0)
+    return '$hours\u00A0h${minutes > 0 ? '\u00A0$minutes\u00A0min' : ''}';
+  return '${d.inMinutes.clamp(1, 59)}\u00A0min';
 }
 
 String providerName(PortalStrings t, PayProvider p) => switch (p) {
@@ -243,9 +259,9 @@ ManageInfo manageFor(PortalStrings t, SubscriptionInfo sub, PayProvider here) {
       return here == PayProvider.apple
           ? ManageInfo(
               t(
-                'Gerencie ou cancele nos ajustes da Apple.',
-                'Manage or cancel in your Apple settings.',
-                'Gestiona o cancela en los ajustes de Apple.',
+                'Cancele na App Store, nos ajustes da Apple.',
+                'Cancel in the App Store, in your Apple settings.',
+                'Cancela en la App Store, en los ajustes de Apple.',
               ),
               url: 'https://apps.apple.com/account/subscriptions',
             )
@@ -260,9 +276,9 @@ ManageInfo manageFor(PortalStrings t, SubscriptionInfo sub, PayProvider here) {
       return here == PayProvider.google || kIsWeb
           ? ManageInfo(
               t(
-                'Gerencie ou cancele no Google Play.',
-                'Manage or cancel in Google Play.',
-                'Gestiona o cancela en Google Play.',
+                'Cancele no Google Play.',
+                'Cancel in Google Play.',
+                'Cancela en Google Play.',
               ),
               url: 'https://play.google.com/store/account/subscriptions',
             )
@@ -274,17 +290,18 @@ ManageInfo manageFor(PortalStrings t, SubscriptionInfo sub, PayProvider here) {
               ),
             );
     case PayProvider.mercadopago:
+      // Pix avulso não renova; cartão se gerencia no app ou na Web.
       return ManageInfo(
-        here == PayProvider.mercadopago
+        sub.autoRenew == true
             ? t(
-                'Gerencie nesta tela.',
-                'Manage it on this screen.',
-                'Gestiónala en esta pantalla.',
+                'Gerencie em Perfil → Minha assinatura, no app ou em aprovaura.lucksrei.com.',
+                'Manage it in Profile → My subscription, in the app or at aprovaura.lucksrei.com.',
+                'Gestiónala en Perfil → Mi suscripción, en la app o en aprovaura.lucksrei.com.',
               )
             : t(
-                'Assinatura feita pela Web: gerencie em aprovaura.lucksrei.com, na sua conta.',
-                'Subscribed on the Web: manage it at aprovaura.lucksrei.com with your account.',
-                'Suscripción hecha en la Web: gestiónala en aprovaura.lucksrei.com con tu cuenta.',
+                'Pix avulso: não renova. Para continuar, faça uma nova compra ao fim do período.',
+                'One-time Pix: does not renew. To continue, make a new purchase when the period ends.',
+                'Pix único: no se renueva. Para continuar, haz una nueva compra al final del período.',
               ),
       );
   }
@@ -448,16 +465,18 @@ class PaywallLoading extends StatelessWidget {
         backgroundColor: context.colors.background,
         body: Stack(
           children: [
-            const Center(child: CircularProgressIndicator()),
+            const Center(child: AppAuraLoader.medium()),
             if (onClose != null)
               Positioned(
                 top: 0,
                 right: 0,
                 child: SafeArea(
                   child: IconButton(
-                    tooltip: MaterialLocalizations.of(
-                      context,
-                    ).closeButtonTooltip,
+                    tooltip: PortalStrings.watch(context)(
+                      'Fechar',
+                      'Close',
+                      'Cerrar',
+                    ),
                     icon: const Icon(Icons.close),
                     onPressed: onClose,
                   ),

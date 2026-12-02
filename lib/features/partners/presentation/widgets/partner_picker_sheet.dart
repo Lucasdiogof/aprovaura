@@ -1,3 +1,4 @@
+import 'package:aura/shared/widgets/app_aura_loader.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:aura/features/auth/l10n/email_verification_strings.dart';
@@ -91,7 +92,7 @@ class _PickerBodyState extends State<_PickerBody> {
                     );
                   }
                   if (s.loading && s.items.isEmpty) {
-                    return const Center(child: CircularProgressIndicator());
+                    return const Center(child: AppAuraLoader.medium());
                   }
                   if (s.items.isEmpty) {
                     return Center(child: Text(t.referralEmpty));

@@ -1,3 +1,4 @@
+import 'package:aura/shared/widgets/app_aura_loader.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
@@ -139,7 +140,7 @@ class _InvitePageState extends State<InvitePage> {
                     ],
                     const SizedBox(height: 24),
                     if (_step == _Step.opening)
-                      const Center(child: CircularProgressIndicator()),
+                      const Center(child: AppAuraLoader.large()),
                     if (_step == _Step.invalid)
                       AuthSubmitButton(
                         layout: AuthLayout.regular,

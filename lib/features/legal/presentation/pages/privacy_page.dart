@@ -1,3 +1,4 @@
+import 'package:aura/shared/widgets/app_aura_loader.dart';
 import 'package:flutter/foundation.dart' show defaultTargetPlatform;
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -104,7 +105,7 @@ class _PrivacyPageState extends State<PrivacyPage> {
           ),
           Expanded(
             child: _loading
-                ? const Center(child: CircularProgressIndicator())
+                ? const Center(child: AppAuraLoader.large())
                 : Center(
                     child: ConstrainedBox(
                       constraints: const BoxConstraints(maxWidth: 640),

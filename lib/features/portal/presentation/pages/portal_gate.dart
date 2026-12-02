@@ -1,3 +1,4 @@
+import 'package:aura/shared/widgets/app_aura_loader.dart';
 import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'dart:async';
 
@@ -217,7 +218,7 @@ class _PortalGateState extends State<PortalGate> {
             switch (s.role) {
               case PortalRole.loading:
                 return const Scaffold(
-                  body: Center(child: CircularProgressIndicator()),
+                  body: Center(child: AppAuraLoader.large()),
                 );
               case PortalRole.error:
                 return _Message(
