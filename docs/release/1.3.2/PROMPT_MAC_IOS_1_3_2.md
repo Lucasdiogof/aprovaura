@@ -1,6 +1,6 @@
 # Prompt para o Claude no Mac: IPA do AprovAura 1.3.2+14
 
-> Copie TODO o bloco abaixo (da linha "Você é o Claude…" até "FIM DO PROMPT") e cole no Claude Code aberto numa pasta vazia do Mac, por exemplo `~/dev`. O texto é autossuficiente. **Antes de entregar ao dono:** o coordenador substitui `{{COMMIT_FINAL}}` pelo hash completo do commit final (aparece em vários lugares). Copie também do Windows o `env.json` de produção (não está no git) para `~/Desktop/env.json` (AirDrop, pendrive ou mensagem para si mesmo): só URL do Supabase, chave publicável e Google Web Client ID, nada secreto de servidor.
+> Copie TODO o bloco abaixo (da linha "Você é o Claude…" até "FIM DO PROMPT") e cole no Claude Code aberto numa pasta vazia do Mac, por exemplo `~/dev`. O texto é autossuficiente. **Antes de entregar ao dono:** o coordenador substitui `8e7243a9bb42f06f2b21fc6e3f04b8a83207f336` pelo hash completo do commit final (aparece em vários lugares). Copie também do Windows o `env.json` de produção (não está no git) para `~/Desktop/env.json` (AirDrop, pendrive ou mensagem para si mesmo): só URL do Supabase, chave publicável e Google Web Client ID, nada secreto de servidor.
 
 ---
 
@@ -17,7 +17,7 @@ Você é o Claude Code rodando num Mac, com Xcode e Flutter. Sua missão: gerar 
 
 ## 1. Sincronização e commit exato
 1. `git clone https://github.com/Lucasdiogof/aprovaura.git aura && cd aura && git fetch origin && git checkout main && git pull --ff-only`
-2. `git rev-parse HEAD` deve ser exatamente **`{{COMMIT_FINAL}}`**. Se for outro, rode `git diff --stat {{COMMIT_FINAL}}..HEAD`: só aceite se mexer apenas em `docs/`; mudança em `lib/`, `ios/`, `pubspec.*`, `assets/` ou `supabase/` exige parar e avisar o dono. Se `{{COMMIT_FINAL}}` ainda estiver literal (sem substituição), PARE e avise o dono. Registre o hash usado.
+2. `git rev-parse HEAD` deve ser exatamente **`8e7243a9bb42f06f2b21fc6e3f04b8a83207f336`**. Se for outro, rode `git diff --stat 8e7243a9bb42f06f2b21fc6e3f04b8a83207f336..HEAD`: só aceite se mexer apenas em `docs/`; mudança em `lib/`, `ios/`, `pubspec.*`, `assets/` ou `supabase/` exige parar e avisar o dono. Se `8e7243a9bb42f06f2b21fc6e3f04b8a83207f336` ainda estiver literal (sem substituição), PARE e avise o dono. Registre o hash usado.
 3. `git status` limpo. Confira `pubspec.yaml`: **`version: 1.3.2+14`** (se for outro, pare).
 4. Leia `docs/release/IOS_BUILD_ROTEIRO.md` e `tool/release/ios_build.sh` (valem 1.3.2+14 onde citarem versões antigas).
 
@@ -65,7 +65,7 @@ Crie `~/Desktop/AprovAura-1.3.2+14/` e copie:
 - `SHA256SUMS.txt` (`shasum -a 256` do IPA);
 - `build.log` (log do build, sem segredos);
 - `release-symbols-ios/` (para desofuscar crashes);
-- `RELATORIO_IOS.md`: versões de macOS/Xcode/Flutter/CocoaPods, hash do commit (`{{COMMIT_FINAL}}`), resultado de cada validação e de cada teste, pendências.
+- `RELATORIO_IOS.md`: versões de macOS/Xcode/Flutter/CocoaPods, hash do commit (`8e7243a9bb42f06f2b21fc6e3f04b8a83207f336`), resultado de cada validação e de cada teste, pendências.
 Abra a pasta no Finder (`open`), mas **não abra o IPA** nem envie nada.
 
 ## 7. Notas e metadados (preparar, não enviar)
