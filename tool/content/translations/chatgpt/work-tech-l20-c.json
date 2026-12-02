@@ -1,0 +1,509 @@
+{
+  "batch_id": "work-tech-l20-c",
+  "status": "reviewed_pending_import",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "count": 12,
+  "translations_count": 24,
+  "notes": "EN reaproveitado de L020, ES produzido no Work, revisão independente por Idiomas e hash confirmado em produção.",
+  "skipped": [
+    {
+      "id": "21130fd0-77c2-8d3e-fd05-783f30e1ca4d",
+      "reason": "Instrução operacional sobre evasão de bloqueio de autenticação no enunciado; manter fora da tradução automatizada."
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "002e0892-a71d-4f09-f4d7-e719269405aa",
+      "subject": "seguranca_informacao",
+      "source_hash": "ebf978834d89d6aa1f62c311635991be",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em uma empresa, os arquivos de vários computadores aparecem renomeados e ilegíveis, e uma mensagem na tela exige pagamento em criptomoeda para fornecer a chave de recuperação. Esse comportamento é típico de:",
+        "options": [
+          "Spyware, que coleta discretamente hábitos de navegação e os envia a terceiros",
+          "Rootkit, que oculta processos maliciosos mantendo acesso privilegiado ao sistema",
+          "Ransomware, que cifra os dados da vítima e exige resgate para liberá-los",
+          "Adware, que exibe propagandas indesejadas enquanto o usuário navega"
+        ],
+        "explanation": "O ransomware sequestra dados por cifragem e condiciona a liberação ao pagamento, exatamente o quadro descrito. O spyware atua em silêncio coletando informações, sem tornar arquivos ilegíveis. O adware apenas exibe anúncios. O rootkit busca esconder a presença do invasor e manter privilégios, não cifrar arquivos para cobrar resgate."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "At a company, the files on several computers appear renamed and unreadable, and a message on the screen demands payment in cryptocurrency to provide the recovery key. This behavior is typical of:",
+          "options": [
+            "Spyware, which discreetly collects browsing habits and sends them to third parties",
+            "Rootkit, which hides malicious processes while maintaining privileged access to the system",
+            "Ransomware, which encrypts the victim's data and demands a ransom to release it",
+            "Adware, which displays unwanted advertising while the user browses"
+          ],
+          "explanation": "Ransomware hijacks data through encryption and conditions its release on payment, exactly the situation described. Spyware works silently collecting information, without making files unreadable. Adware only displays ads. A rootkit seeks to hide the intruder's presence and maintain privileges, not to encrypt files to collect a ransom."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una empresa, los archivos de varias computadoras aparecen con nombres cambiados e ilegibles, y un mensaje en pantalla exige un pago en criptomoneda para entregar la clave de recuperación. Este comportamiento es típico de:",
+          "options": [
+            "Spyware, que recopila discretamente los hábitos de navegación y los envía a terceros",
+            "Rootkit, que oculta procesos maliciosos mientras conserva acceso privilegiado al sistema",
+            "Ransomware, que cifra los datos de la víctima y exige un rescate para liberarlos",
+            "Adware, que muestra publicidad no deseada mientras el usuario navega"
+          ],
+          "explanation": "El ransomware secuestra los datos mediante el cifrado y condiciona su liberación al pago, exactamente la situación descrita. El spyware actúa en silencio y recopila información sin volver ilegibles los archivos. El adware se limita a mostrar anuncios. El rootkit busca ocultar la presencia del intruso y conservar privilegios, sin cifrar archivos para exigir un rescate."
+        }
+      ]
+    },
+    {
+      "question_id": "0291ee82-ed44-1cd0-2acc-92c9ecb1b258",
+      "subject": "seguranca_informacao",
+      "source_hash": "40c0aec9b08bb6d00b133710c0fbf13d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em uma rede sem fio aberta, um invasor se posicionou entre o computador da vítima e o servidor, retransmitindo as mensagens e podendo lê-las ou alterá-las sem que as partes percebessem. Esse ataque é chamado de:",
+        "options": [
+          "homem no meio (man-in-the-middle), em que o atacante intercepta e retransmite a comunicação entre as partes.",
+          "negação de serviço distribuída, em que vários equipamentos enviam tráfego em massa para tornar um serviço indisponível.",
+          "varredura de portas, em que o atacante apenas consulta quais serviços estão ativos em um equipamento, sem interceptar mensagens.",
+          "ransomware, em que o atacante cifra os dados da vítima e exige pagamento para fornecer a chave de recuperação."
+        ],
+        "explanation": "No ataque do homem no meio, o invasor intercepta, e pode alterar, as mensagens trocadas entre duas partes que acreditam estar se comunicando diretamente, o que é favorecido por redes abertas. A negação de serviço distribuída busca indisponibilidade, e não interceptação. O ransomware sequestra dados por cifragem. A varredura de portas apenas identifica serviços abertos e não se interpõe na comunicação nem altera mensagens."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "On an open wireless network, an attacker positioned themselves between the victim's computer and the server, relaying the messages and being able to read or alter them without the parties noticing. This attack is called:",
+          "options": [
+            "man-in-the-middle, in which the attacker intercepts and relays the communication between the parties.",
+            "distributed denial of service, in which several devices send massive traffic to make a service unavailable.",
+            "port scanning, in which the attacker merely checks which services are active on a device, without intercepting messages.",
+            "ransomware, in which the attacker encrypts the victim's data and demands payment to provide the recovery key."
+          ],
+          "explanation": "In the man-in-the-middle attack, the intruder intercepts, and may alter, the messages exchanged between two parties who believe they are communicating directly, which is facilitated by open networks. Distributed denial of service seeks unavailability, not interception. Ransomware hijacks data through encryption. Port scanning only identifies open services and does not insert itself into the communication or alter messages."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una red inalámbrica abierta, un intruso se situó entre la computadora de la víctima y el servidor, retransmitiendo los mensajes y pudiendo leerlos o alterarlos sin que las partes se dieran cuenta. Este ataque se denomina:",
+          "options": [
+            "intermediario (man-in-the-middle), en el que el atacante intercepta y retransmite la comunicación entre las partes.",
+            "denegación de servicio distribuida, en la que varios dispositivos envían tráfico masivo para dejar un servicio fuera de funcionamiento.",
+            "escaneo de puertos, en el que el atacante solo consulta qué servicios están activos en un equipo, sin interceptar mensajes.",
+            "ransomware, en el que el atacante cifra los datos de la víctima y exige un pago para entregar la clave de recuperación."
+          ],
+          "explanation": "En el ataque de intermediario, el intruso intercepta y puede modificar los mensajes que intercambian dos partes que creen comunicarse directamente. Las redes abiertas favorecen este ataque. La denegación de servicio distribuida busca dejar el servicio fuera de funcionamiento, sin interceptar la comunicación. El ransomware secuestra datos mediante el cifrado. El escaneo de puertos solo identifica los servicios abiertos y no se interpone en la comunicación ni modifica los mensajes."
+        }
+      ]
+    },
+    {
+      "question_id": "0fe9b038-cec2-a0a6-54d9-ba06db122e1b",
+      "subject": "seguranca_informacao",
+      "source_hash": "eeb6f6bead7cdf2230a5c12c12c76420",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma pessoa liga para um funcionário dizendo ser do suporte técnico e pede a senha para 'corrigir um problema urgente' na conta dele. Esse golpe baseia-se principalmente em:",
+        "options": [
+          "Engenharia social, que explora a confiança e a pressa da vítima em vez de falhas técnicas",
+          "Ataque de negação de serviço, que impede o acesso legítimo ao sistema corporativo",
+          "Força bruta, que testa sistematicamente combinações de senha até encontrar a correta",
+          "Exploração de vulnerabilidade zero-day, que dispensa qualquer contato com a vítima"
+        ],
+        "explanation": "A engenharia social manipula pessoas, aqui por falsa autoridade e urgência, para obter informações. Não depende de falha técnica. Um zero-day é uma vulnerabilidade desconhecida explorada por meio técnico, sem ligação à vítima. A força bruta é automatizada e testa senhas, sem conversa. Negação de serviço visa tirar o sistema do ar, não obter credenciais."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A person calls an employee claiming to be from technical support and asks for the password to \"fix an urgent problem\" in their account. This scam relies mainly on:",
+          "options": [
+            "Social engineering, which exploits the victim's trust and haste instead of technical flaws",
+            "Denial-of-service attack, which prevents legitimate access to the corporate system",
+            "Brute force, which systematically tests password combinations until it finds the right one",
+            "Exploitation of a zero-day vulnerability, which requires no contact with the victim"
+          ],
+          "explanation": "Social engineering manipulates people, here through false authority and urgency, to obtain information. It does not depend on a technical flaw. A zero-day is an unknown vulnerability exploited by technical means, without calling the victim. Brute force is automated and tests passwords, without conversation. Denial of service aims to take the system offline, not to obtain credentials."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una persona llama a un empleado diciendo que pertenece al soporte técnico y pide su contraseña para \"corregir un problema urgente\" en su cuenta. Esta estafa se basa principalmente en:",
+          "options": [
+            "Ingeniería social, que explota la confianza y la prisa de la víctima en vez de fallas técnicas",
+            "Ataque de denegación de servicio, que impide el acceso legítimo al sistema corporativo",
+            "Fuerza bruta, que prueba sistemáticamente combinaciones de contraseñas hasta encontrar la correcta",
+            "Explotación de una vulnerabilidad de día cero, que no requiere contacto alguno con la víctima"
+          ],
+          "explanation": "La ingeniería social manipula a las personas, en este caso mediante una falsa autoridad y un sentido de urgencia, para obtener información. No depende de fallas técnicas. Una vulnerabilidad de día cero es una falla desconocida que se explota por medios técnicos, sin llamar a la víctima. La fuerza bruta automatiza las pruebas de contraseñas, sin conversar con nadie. La denegación de servicio busca dejar el sistema fuera de funcionamiento, sin obtener credenciales."
+        }
+      ]
+    },
+    {
+      "question_id": "106756e6-13b3-56e8-f1f0-c294598e4289",
+      "subject": "seguranca_informacao",
+      "source_hash": "d1c67037b28d64c70509fc2b762e2fc8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um usuário abriu um anexo de e-mail e, minutos depois, todos os seus documentos ficaram inacessíveis, com uma mensagem exigindo pagamento para a liberação. O tipo de código malicioso que melhor descreve esse comportamento é o:",
+        "options": [
+          "adware, que exibe propaganda indesejada e altera a página inicial do navegador.",
+          "spyware, que coleta em segredo informações do usuário e as envia a terceiros.",
+          "ransomware, que cifra os dados da vítima e exige resgate para devolver o acesso.",
+          "worm, que se propaga sozinho pelas redes explorando falhas, sem depender de anexos."
+        ],
+        "explanation": "O quadro descrito (arquivos inacessíveis e exigência de pagamento) caracteriza o ransomware, que usa criptografia para sequestrar dados. O spyware atua de modo discreto, espionando, sem bloquear arquivos nem exigir pagamento. O worm se destaca pela autopropagação sem ação do usuário, o que não é o ponto do caso. O adware causa incômodo publicitário e não torna os documentos inacessíveis nem pede resgate."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A user opened an email attachment and, minutes later, all of their documents became inaccessible, with a message demanding payment for their release. The type of malicious code that best describes this behavior is:",
+          "options": [
+            "adware, which displays unwanted advertising and changes the browser's home page.",
+            "spyware, which secretly collects the user's information and sends it to third parties.",
+            "ransomware, which encrypts the victim's data and demands a ransom to restore access.",
+            "worm, which spreads by itself across networks by exploiting flaws, without relying on attachments."
+          ],
+          "explanation": "The situation described (inaccessible files and a demand for payment) characterizes ransomware, which uses encryption to hijack data. Spyware works discreetly, spying, without blocking files or demanding payment. A worm stands out for self-propagation without user action, which is not the point of the case. Adware causes advertising annoyance and does not make documents inaccessible or ask for a ransom."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un usuario abrió un archivo adjunto de correo electrónico y, minutos después, todos sus documentos quedaron inaccesibles. Un mensaje exigía un pago para desbloquearlos. El tipo de código malicioso que mejor describe este comportamiento es:",
+          "options": [
+            "adware, que muestra publicidad no deseada y modifica la página de inicio del navegador.",
+            "spyware, que recopila en secreto información del usuario y la envía a terceros.",
+            "ransomware, que cifra los datos de la víctima y exige un rescate para devolverle el acceso.",
+            "gusano, que se propaga por sí solo por las redes aprovechando fallas, sin depender de archivos adjuntos."
+          ],
+          "explanation": "La situación descrita (archivos inaccesibles y exigencia de pago) caracteriza al ransomware, que usa el cifrado para secuestrar datos. El spyware actúa discretamente, espiando sin bloquear archivos ni exigir pagos. El gusano se caracteriza por propagarse sin intervención del usuario, algo que no es el aspecto central del caso. El adware resulta molesto por su publicidad, pero no vuelve inaccesibles los documentos ni pide un rescate."
+        }
+      ]
+    },
+    {
+      "question_id": "217ce793-2c53-e093-2b16-0df86a4a18f7",
+      "subject": "seguranca_informacao",
+      "source_hash": "2f994bc4236840dc869817787d22ba22",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um sistema web monta suas consultas ao banco concatenando o texto digitado no formulário de login, e um atacante consegue acessar contas sem conhecer a senha. A medida principal para eliminar a causa dessa vulnerabilidade é:",
+        "options": [
+          "aplicar HTTPS ao site, pois o canal cifrado impede que o servidor receba entradas maliciosas enviadas pelo navegador.",
+          "limitar o tamanho dos campos do formulário, pois entradas curtas não conseguem carregar comandos para o banco.",
+          "usar consultas parametrizadas, que separam os dados digitados do comando SQL, junto com a validação das entradas.",
+          "exigir senhas mais longas aos usuários, pois a complexidade da senha impede que o comando injetado seja executado."
+        ],
+        "explanation": "O problema descrito é a injeção de SQL, que ocorre quando a entrada vira parte do comando. Consultas parametrizadas tratam a entrada sempre como dado, eliminando a causa. Limitar o tamanho dificulta, mas não resolve, pois comandos curtos ainda funcionam. O HTTPS protege o trânsito, mas não filtra o conteúdo enviado pelo próprio atacante. E a senha forte do usuário é irrelevante quando a consulta é manipulada."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A web system builds its database queries by concatenating the text typed in the login form, and an attacker manages to access accounts without knowing the password. The main measure to eliminate the cause of this vulnerability is:",
+          "options": [
+            "applying HTTPS to the site, since the encrypted channel prevents the server from receiving malicious input sent by the browser.",
+            "limiting the size of the form fields, since short input cannot carry commands to the database.",
+            "using parameterized queries, which separate the typed data from the SQL command, together with input validation.",
+            "requiring longer passwords from users, since password complexity prevents the injected command from being executed."
+          ],
+          "explanation": "The problem described is SQL injection, which occurs when the input becomes part of the command. Parameterized queries always treat input as data, eliminating the cause. Limiting size makes it harder but does not solve it, since short commands still work. HTTPS protects data in transit but does not filter the content sent by the attacker themselves. And the user's strong password is irrelevant when the query is manipulated."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un sistema web construye las consultas a su base de datos concatenando el texto ingresado en el formulario de inicio de sesión, y un atacante logra acceder a cuentas sin conocer su contraseña. La principal medida para eliminar la causa de esta vulnerabilidad es:",
+          "options": [
+            "aplicar HTTPS al sitio, ya que el canal cifrado impide que el servidor reciba entradas maliciosas enviadas desde el navegador.",
+            "limitar el tamaño de los campos del formulario, porque las entradas cortas no pueden contener comandos para la base de datos.",
+            "usar consultas parametrizadas que separen los datos ingresados del comando SQL, junto con la validación de las entradas.",
+            "exigir contraseñas más largas, porque la complejidad de la contraseña impide que se ejecute el comando inyectado."
+          ],
+          "explanation": "El problema descrito es la inyección de SQL, que ocurre cuando la entrada pasa a formar parte del comando. Las consultas parametrizadas siempre tratan la entrada como un dato, lo que elimina la causa. Limitar el tamaño dificulta el ataque, pero no lo resuelve, porque los comandos cortos aún funcionan. HTTPS protege los datos en tránsito, pero no filtra el contenido que envía el propio atacante. Una contraseña robusta es irrelevante cuando se manipula la consulta."
+        }
+      ]
+    },
+    {
+      "question_id": "45ad4e55-c86c-afb5-1884-d8023baf169c",
+      "subject": "seguranca_informacao",
+      "source_hash": "b8b4da0e3d29e7666ed6bbaec46b089e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma página de login monta a consulta ao banco concatenando o texto digitado pelo usuário. Um atacante digita um trecho de comando SQL no campo de usuário e consegue acessar contas sem senha. Qual é a defesa mais eficaz contra essa técnica?",
+        "options": [
+          "Aumentar o tamanho mínimo da senha exigida de todos os usuários do sistema",
+          "Usar consultas parametrizadas, que tratam a entrada como dado e nunca como código",
+          "Aplicar o protocolo HTTPS no tráfego entre o navegador e o servidor da aplicação",
+          "Exibir mensagens de erro detalhadas para que os usuários corrijam o que digitam"
+        ],
+        "explanation": "Em SQL injection, a entrada do usuário é interpretada como parte do comando. Consultas parametrizadas separam código e dados e eliminam a causa. Senhas mais longas não ajudam, pois a consulta nem chega a comparar a senha. Mensagens detalhadas de erro ainda facilitam o ataque. HTTPS protege o trânsito, mas o atacante envia a entrada maliciosa por conexão legítima e cifrada."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A login page builds the database query by concatenating the text typed by the user. An attacker types a snippet of SQL command in the username field and manages to access accounts without a password. What is the most effective defense against this technique?",
+          "options": [
+            "Increasing the minimum password length required of all system users",
+            "Using parameterized queries, which treat input as data and never as code",
+            "Applying the HTTPS protocol to traffic between the browser and the application server",
+            "Displaying detailed error messages so that users correct what they type"
+          ],
+          "explanation": "In SQL injection, user input is interpreted as part of the command. Parameterized queries separate code and data and eliminate the cause. Longer passwords do not help, since the query does not even get to compare the password. Detailed error messages actually make the attack easier. HTTPS protects data in transit, but the attacker sends the malicious input over a legitimate, encrypted connection."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una página de inicio de sesión construye la consulta a la base de datos concatenando el texto ingresado por el usuario. Un atacante escribe un fragmento de un comando SQL en el campo de usuario y consigue acceder a cuentas sin contraseña. ¿Cuál es la defensa más eficaz contra esta técnica?",
+          "options": [
+            "Aumentar la longitud mínima de las contraseñas que se exigen a todos los usuarios del sistema",
+            "Usar consultas parametrizadas que traten la entrada como datos y nunca como código",
+            "Aplicar el protocolo HTTPS al tráfico entre el navegador y el servidor de la aplicación",
+            "Mostrar mensajes de error detallados para que los usuarios corrijan lo que ingresan"
+          ],
+          "explanation": "En la inyección de SQL, la entrada del usuario se interpreta como parte del comando. Las consultas parametrizadas separan el código de los datos y eliminan la causa. Las contraseñas más largas no ayudan porque la consulta ni siquiera llega a compararlas. Los mensajes de error detallados facilitan aún más el ataque. HTTPS protege los datos en tránsito, pero el atacante envía la entrada maliciosa por una conexión legítima y cifrada."
+        }
+      ]
+    },
+    {
+      "question_id": "4e081f2c-f228-776c-ab52-616ba56efd9b",
+      "subject": "seguranca_informacao",
+      "source_hash": "e9046c63760639b0e78aec91067098db",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um programa malicioso se espalhou por toda a rede da empresa copiando-se de computador para computador, sem precisar de um arquivo hospedeiro nem de ação do usuário. Esse comportamento é típico de um:",
+        "options": [
+          "cavalo de troia, que se apresenta como programa legítimo e depende de o usuário instalá-lo voluntariamente.",
+          "spyware, que apenas monitora a atividade do usuário e envia as informações coletadas, sem se replicar.",
+          "worm, que se propaga de forma autônoma pela rede explorando falhas e se replicando sozinho.",
+          "vírus clássico, que depende de ser anexado a outro arquivo e de que um usuário execute esse arquivo."
+        ],
+        "explanation": "O worm é o malware que se propaga sozinho pela rede, replicando-se sem hospedeiro e sem ação do usuário. O vírus clássico se anexa a arquivos e depende de execução. O cavalo de troia se disfarça de programa útil e exige que o usuário o instale, e não se replica sozinho. O spyware tem como foco coletar informações do usuário e não se define pela replicação autônoma."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A malicious program spread across the entire company network by copying itself from computer to computer, without needing a host file or user action. This behavior is typical of a:",
+          "options": [
+            "Trojan horse, which presents itself as a legitimate program and depends on the user installing it voluntarily.",
+            "spyware, which only monitors user activity and sends the collected information, without replicating.",
+            "worm, which propagates autonomously across the network by exploiting flaws and replicating by itself.",
+            "classic virus, which depends on being attached to another file and on a user executing that file."
+          ],
+          "explanation": "The worm is the malware that spreads by itself across the network, replicating without a host and without user action. The classic virus attaches to files and depends on execution. The Trojan horse disguises itself as a useful program and requires the user to install it, and it does not replicate by itself. Spyware focuses on collecting user information and is not defined by autonomous replication."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un programa malicioso se extendió por toda la red de la empresa copiándose de una computadora a otra, sin necesidad de un archivo anfitrión ni de intervención del usuario. Este comportamiento es típico de:",
+          "options": [
+            "un troyano, que se presenta como un programa legítimo y depende de que el usuario lo instale voluntariamente.",
+            "spyware, que solo monitorea la actividad del usuario y envía la información recopilada, sin replicarse.",
+            "un gusano, que se propaga de forma autónoma por la red aprovechando fallas y replicándose por sí solo.",
+            "un virus clásico, que necesita adjuntarse a otro archivo y que un usuario ejecute ese archivo."
+          ],
+          "explanation": "El gusano es el software malicioso que se propaga por sí solo en la red y se replica sin un anfitrión ni intervención del usuario. El virus clásico se adjunta a archivos y depende de su ejecución. El troyano se disfraza de programa útil y necesita que el usuario lo instale. No se replica por sí solo. El spyware busca recopilar información del usuario y no se define por la replicación autónoma."
+        }
+      ]
+    },
+    {
+      "question_id": "6192588f-e4e5-c904-1acc-80297f55b29d",
+      "subject": "seguranca_informacao",
+      "source_hash": "5a50b45be623ca6a4f055971bc0f238b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em um fórum, um atacante posta um comentário com um trecho de script. Quando outros usuários abrem a página, o script é executado em seus navegadores e rouba os cookies de sessão. Esse ataque e sua principal contramedida são:",
+        "options": [
+          "Cross-site scripting (XSS); tratar e codificar na saída o conteúdo fornecido pelos usuários",
+          "Negação de serviço (DoS); filtrar os pacotes que chegam ao servidor de aplicação",
+          "Injeção de SQL; trocar a senha do administrador do banco de dados periodicamente",
+          "Cross-site scripting (XSS); aumentar a capacidade do servidor para suportar mais acessos"
+        ],
+        "explanation": "O script inserido em conteúdo exibido a outros usuários e executado no navegador deles caracteriza o XSS, mitigado por validação da entrada e codificação da saída. Ampliar a capacidade do servidor não impede a execução do script no cliente. Não há sobrecarga de acessos, logo não é negação de serviço. E o alvo é o navegador, não o banco, o que descarta a injeção de SQL."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "On a forum, an attacker posts a comment containing a script snippet. When other users open the page, the script runs in their browsers and steals session cookies. This attack and its main countermeasure are:",
+          "options": [
+            "Cross-site scripting (XSS); sanitizing and encoding user-supplied content on output",
+            "Denial of service (DoS); filtering packets arriving at the application server",
+            "SQL injection; changing the database administrator's password periodically",
+            "Cross-site scripting (XSS); increasing server capacity to handle more traffic"
+          ],
+          "explanation": "A script inserted into content displayed to other users and executed in their browsers characterizes XSS, mitigated by input validation and output encoding. Increasing server capacity does not prevent the script from running on the client. There is no traffic overload, so it is not denial of service. And the target is the browser, not the database, which rules out SQL injection."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un foro, un atacante publica un comentario con un fragmento de script. Cuando otros usuarios abren la página, el script se ejecuta en sus navegadores y roba las cookies de sesión. ¿Cuáles son el ataque y su principal contramedida?",
+          "options": [
+            "Cross-site scripting (XSS): procesar y codificar en la salida el contenido que proporcionan los usuarios",
+            "Denegación de servicio (DoS): filtrar los paquetes que llegan al servidor de la aplicación",
+            "Inyección de SQL: cambiar periódicamente la contraseña del administrador de la base de datos",
+            "Cross-site scripting (XSS): aumentar la capacidad del servidor para soportar más accesos"
+          ],
+          "explanation": "Un script insertado en contenido que se muestra a otros usuarios y que se ejecuta en sus navegadores caracteriza el XSS. Validar la entrada y codificar la salida mitigan este ataque. Aumentar la capacidad del servidor no impide que el script se ejecute en el cliente. No hay una sobrecarga de accesos, así que no es una denegación de servicio. El objetivo es el navegador y no la base de datos, lo que descarta la inyección de SQL."
+        }
+      ]
+    },
+    {
+      "question_id": "7ed91bd9-fdd5-bf6e-2bea-e68ac6e0e5fc",
+      "subject": "seguranca_informacao",
+      "source_hash": "7ded6ea10c57c53ea62c16b43af4610e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "O diretor financeiro recebe um e-mail que cita um projeto interno real, usa o nome de seu assistente e traz um link para uma suposta planilha de aprovações. Trata-se de uma mensagem personalizada para ele. Esse ataque é denominado:",
+        "options": [
+          "Pharming, que redireciona o usuário a sites falsos alterando a resolução de nomes",
+          "Spear phishing, que usa informações do alvo para tornar a fraude mais convincente",
+          "Spam, que consiste no envio de mensagens comerciais não solicitadas em larga escala",
+          "Phishing em massa, que envia a mesma mensagem genérica a milhares de destinatários"
+        ],
+        "explanation": "O spear phishing é direcionado a uma pessoa ou grupo e aproveita dados reais, como projetos e nomes, para ganhar credibilidade. O phishing em massa usa mensagens genéricas. O pharming manipula a resolução de nomes para levar a páginas falsas, sem depender de isca por e-mail personalizada. Spam é volume de mensagens indesejadas, sem o objetivo de enganar um alvo específico."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The chief financial officer receives an email that mentions a real internal project, uses his assistant's name, and includes a link to a supposed approvals spreadsheet. It is a message personalized for him. This attack is called:",
+          "options": [
+            "Pharming, which redirects the user to fake sites by altering name resolution",
+            "Spear phishing, which uses information about the target to make the fraud more convincing",
+            "Spam, which consists of sending unsolicited commercial messages on a large scale",
+            "Mass phishing, which sends the same generic message to thousands of recipients"
+          ],
+          "explanation": "Spear phishing is directed at a person or group and uses real data, such as projects and names, to gain credibility. Mass phishing uses generic messages. Pharming manipulates name resolution to lead to fake pages, without relying on a personalized email bait. Spam is a volume of unwanted messages, without the goal of deceiving a specific target."
+        },
+        {
+          "locale": "es",
+          "prompt": "El director financiero recibe un correo electrónico que menciona un proyecto interno real, usa el nombre de su asistente e incluye un enlace a una supuesta hoja de cálculo de aprobaciones. Es un mensaje personalizado para él. Este ataque se denomina:",
+          "options": [
+            "Pharming, que redirige al usuario a sitios falsos alterando la resolución de nombres",
+            "Spear phishing, que utiliza información del objetivo para que el fraude resulte más convincente",
+            "Spam, que consiste en el envío a gran escala de mensajes comerciales no solicitados",
+            "Phishing masivo, que envía el mismo mensaje genérico a miles de destinatarios"
+          ],
+          "explanation": "El spear phishing se dirige a una persona o a un grupo y aprovecha datos reales, como proyectos y nombres, para ganar credibilidad. El phishing masivo utiliza mensajes genéricos. El pharming manipula la resolución de nombres para llevar a páginas falsas, sin depender de un correo electrónico personalizado como señuelo. El spam consiste en un volumen de mensajes no deseados, sin el objetivo de engañar a una persona en particular."
+        }
+      ]
+    },
+    {
+      "question_id": "9d42f1cb-4e73-f724-1f62-d4b0d677d785",
+      "subject": "seguranca_informacao",
+      "source_hash": "f097fd66ddb394c0f404329adc3c1c3f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma pessoa liga para um funcionário dizendo ser do suporte técnico e pede a senha de rede, alegando uma emergência que causaria bloqueio da conta. Esse tipo de ataque, baseado em manipulação psicológica, é conhecido como:",
+        "options": [
+          "injeção de SQL, que insere comandos maliciosos em campos de entrada para manipular o banco de dados.",
+          "negação de serviço, que sobrecarrega os recursos de um servidor para impedir o acesso de usuários legítimos.",
+          "engenharia social, que explora a confiança e a pressa das pessoas para obter informações ou acessos.",
+          "força bruta, que testa de forma automática um grande número de combinações de senhas até acertar a correta."
+        ],
+        "explanation": "A engenharia social se vale da manipulação das pessoas, com falso senso de urgência e autoridade, para obter dados. A força bruta é um ataque técnico que testa senhas automaticamente, sem conversar com a vítima. A injeção de SQL explora falhas em aplicações web que processam entradas. A negação de serviço sobrecarrega recursos para tirar um serviço do ar e não busca obter senhas pela persuasão."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A person calls an employee claiming to be from technical support and asks for the network password, alleging an emergency that would cause the account to be locked. This type of attack, based on psychological manipulation, is known as:",
+          "options": [
+            "SQL injection, which inserts malicious commands into input fields to manipulate the database.",
+            "denial of service, which overloads a server's resources to prevent legitimate users from accessing it.",
+            "social engineering, which exploits people's trust and haste to obtain information or access.",
+            "brute force, which automatically tests a large number of password combinations until it finds the right one."
+          ],
+          "explanation": "Social engineering relies on manipulating people, with a false sense of urgency and authority, to obtain data. Brute force is a technical attack that tests passwords automatically, without talking to the victim. SQL injection exploits flaws in web applications that process input. Denial of service overloads resources to take a service offline and does not seek to obtain passwords through persuasion."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una persona llama a un empleado diciendo que pertenece al soporte técnico y le pide la contraseña de la red, alegando una emergencia que provocaría el bloqueo de su cuenta. Este tipo de ataque, basado en la manipulación psicológica, se conoce como:",
+          "options": [
+            "inyección de SQL, que introduce comandos maliciosos en campos de entrada para manipular la base de datos.",
+            "denegación de servicio, que sobrecarga los recursos de un servidor para impedir el acceso de usuarios legítimos.",
+            "ingeniería social, que explota la confianza y la prisa de las personas para obtener información o acceso.",
+            "fuerza bruta, que prueba automáticamente muchas combinaciones de contraseñas hasta acertar la correcta."
+          ],
+          "explanation": "La ingeniería social manipula a las personas con una falsa sensación de urgencia y autoridad para obtener datos. La fuerza bruta es un ataque técnico que prueba contraseñas automáticamente, sin hablar con la víctima. La inyección de SQL aprovecha fallas de aplicaciones web que procesan entradas. La denegación de servicio sobrecarga los recursos para dejar un servicio fuera de funcionamiento y no busca obtener contraseñas por persuasión."
+        }
+      ]
+    },
+    {
+      "question_id": "be175901-14e3-95e9-33a6-44c07f23ecf1",
+      "subject": "seguranca_informacao",
+      "source_hash": "777f6abcdf0383ff438db370dd294bad",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um código malicioso explora uma falha em serviço de rede e, sem qualquer ação do usuário e sem precisar se anexar a um arquivo hospedeiro, copia-se para outros computadores da rede interna. Como esse malware é classificado?",
+        "options": [
+          "Worm, que se propaga sozinho pela rede, de forma autônoma e sem hospedeiro",
+          "Vírus, que depende da execução de um arquivo infectado para se espalhar a outros",
+          "Cavalo de Troia, que se disfarça de programa legítimo para ser instalado pela vítima",
+          "Keylogger, que registra as teclas digitadas e as envia ao atacante remotamente"
+        ],
+        "explanation": "A característica distintiva do worm é replicar-se pela rede sem hospedeiro e sem intervenção humana, explorando vulnerabilidades. O vírus precisa de um arquivo ou programa infectado e de uma ação para executá-lo. O cavalo de Troia depende de a vítima instalá-lo, acreditando ser útil. O keylogger captura digitação e não se caracteriza por propagação automática."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Malicious code exploits a flaw in a network service and, without any user action and without needing to attach itself to a host file, copies itself to other computers on the internal network. How is this malware classified?",
+          "options": [
+            "Worm, which spreads by itself across the network, autonomously and without a host",
+            "Virus, which depends on the execution of an infected file to spread to others",
+            "Trojan Horse, which disguises itself as a legitimate program to be installed by the victim",
+            "Keylogger, which records typed keystrokes and sends them to the attacker remotely"
+          ],
+          "explanation": "The distinctive feature of the worm is replicating across the network without a host and without human intervention, exploiting vulnerabilities. The virus needs an infected file or program and an action to execute it. The Trojan Horse depends on the victim installing it, believing it to be useful. The keylogger captures typing and is not characterized by automatic propagation."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un código malicioso aprovecha una falla en un servicio de red y, sin intervención del usuario y sin necesidad de adjuntarse a un archivo anfitrión, se copia a otras computadoras de la red interna. ¿Cómo se clasifica este malware?",
+          "options": [
+            "Gusano, que se propaga por sí solo por la red, de forma autónoma y sin anfitrión",
+            "Virus, que depende de la ejecución de un archivo infectado para extenderse a otros",
+            "Troyano, que se disfraza de programa legítimo para que la víctima lo instale",
+            "Registrador de teclas, que registra las teclas pulsadas y las envía al atacante de forma remota"
+          ],
+          "explanation": "La característica distintiva del gusano es replicarse por la red sin un anfitrión ni intervención humana, aprovechando vulnerabilidades. El virus requiere un archivo o programa infectado y una acción para ejecutarlo. El troyano depende de que la víctima lo instale creyendo que es útil. El registrador de teclas captura las pulsaciones y no se caracteriza por propagarse automáticamente."
+        }
+      ]
+    },
+    {
+      "question_id": "deeaf4e0-17a4-cfa3-e0ec-f8c408afb790",
+      "subject": "seguranca_informacao",
+      "source_hash": "b12bee04d3b343b3d4f4ae12bd7b14af",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma vulnerabilidade desconhecida do fabricante é explorada em ataques reais antes de existir correção disponível. A organização não pode corrigi-la ainda. Qual abordagem é mais adequada para reduzir o risco enquanto a correção não sai?",
+        "options": [
+          "Aguardar a publicação da correção sem alterar o ambiente, pois não há ação possível enquanto o fabricante não age",
+          "Aplicar defesa em profundidade: segmentar a rede, restringir a exposição do serviço e monitorar comportamento anômalo",
+          "Instalar uma atualização antiga do mesmo produto, que elimina falhas desconhecidas pelo fabricante",
+          "Desativar o antivírus para evitar conflito entre assinaturas, já que ele detecta ameaças conhecidas"
+        ],
+        "explanation": "Falha explorada antes da correção é um zero-day. Sem patch, o risco se reduz com camadas: segmentar a rede, limitar a exposição do serviço afetado e monitorar sinais de comportamento anormal, aceitando o risco residual. Esperar sem agir deixa o ambiente exposto. Versões antigas costumam ter ainda mais falhas. Desativar o antivírus remove uma camada de proteção, mesmo que ele dependa de assinaturas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A vulnerability unknown to the vendor is exploited in real attacks before a fix is available. The organization cannot patch it yet. Which approach is most appropriate to reduce the risk while the fix is not released?",
+          "options": [
+            "Wait for the fix to be published without changing the environment, since no action is possible until the vendor acts",
+            "Apply defense in depth: segment the network, restrict the service's exposure, and monitor anomalous behavior",
+            "Install an old update of the same product, which eliminates flaws unknown to the vendor",
+            "Disable the antivirus to avoid signature conflicts, since it detects known threats"
+          ],
+          "explanation": "A flaw exploited before a fix exists is a zero-day. Without a patch, risk is reduced with layers: segmenting the network, limiting the exposure of the affected service, and monitoring for signs of abnormal behavior, accepting the residual risk. Waiting without acting leaves the environment exposed. Old versions usually have even more flaws. Disabling the antivirus removes a layer of protection, even if it relies on signatures."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una vulnerabilidad desconocida por el fabricante se explota en ataques reales antes de que haya una corrección disponible. La organización aún no puede corregirla. ¿Qué enfoque es el más adecuado para reducir el riesgo mientras se publica la corrección?",
+          "options": [
+            "Esperar a que se publique la corrección sin modificar el entorno, ya que no se puede hacer nada mientras el fabricante no actúe",
+            "Aplicar defensa en profundidad: segmentar la red, limitar la exposición del servicio y monitorear comportamientos anómalos",
+            "Instalar una actualización antigua del mismo producto, que elimina fallas que el fabricante desconoce",
+            "Desactivar el antivirus para evitar conflictos entre firmas, ya que detecta amenazas conocidas"
+          ],
+          "explanation": "Una falla que se explota antes de que exista una corrección es una vulnerabilidad de día cero. Sin un parche, el riesgo se reduce mediante varias capas: segmentar la red, limitar la exposición del servicio afectado y monitorear indicios de comportamiento anormal, aceptando el riesgo residual. Esperar sin actuar deja el entorno expuesto. Las versiones antiguas suelen tener aún más fallas. Desactivar el antivirus elimina una capa de protección, aunque dependa de firmas."
+        }
+      ]
+    }
+  ]
+}
