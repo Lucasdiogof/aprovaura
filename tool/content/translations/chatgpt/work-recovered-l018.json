@@ -1,0 +1,49 @@
+{
+  "batch_id": "work-recovered-l018",
+  "status": "reviewed_for_import",
+  "recovered_from": "origin/main:docs/content/i18n_lotes/L018",
+  "count": 1,
+  "questions": [
+    {
+      "question_id": "66df7cd5-a5cf-90a3-9e1c-8c655894d20f",
+      "source_hash": "3b3f771b34042028d0d58b70c6f6bd78",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "quimica",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Duas amostras de chuva foram coletadas: uma com pH 4, em região industrial, e outra com pH 6, em região rural. Considerando pH = -log[H⁺], a concentração de íons H⁺ na amostra de pH 4 é maior que na de pH 6 em",
+        "options": [
+          "1,5 vez",
+          "100 vezes",
+          "2 vezes",
+          "10 vezes"
+        ],
+        "explanation": "A escala de pH é logarítmica: cada unidade a menos multiplica por 10 a concentração de H⁺. Entre pH 6 e pH 4 há duas unidades, de modo que a razão é 10² = 100. Responder 2 trata a escala como linear, usando a diferença dos valores. Responder 10 considera apenas uma unidade de diferença. Responder 1,5 divide 6 por 4, o que não tem sentido em escala logarítmica."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Two rain samples were collected: one with pH 4, in an industrial region, and another with pH 6, in a rural region. Considering pH = -log[H⁺], the concentration of H⁺ ions in the pH 4 sample is greater than in the pH 6 sample by a factor of",
+          "options": [
+            "1.5",
+            "100",
+            "2",
+            "10"
+          ],
+          "explanation": "The pH scale is logarithmic: each unit less multiplies the H⁺ concentration by 10. Between pH 6 and pH 4 there are two units, so the ratio is 10² = 100. Answering 2 treats the scale as linear, using the difference of the values. Answering 10 considers only one unit of difference. Answering 1.5 divides 6 by 4, which makes no sense on a logarithmic scale."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se recolectaron dos muestras de lluvia: una con pH 4, en una región industrial, y otra con pH 6, en una región rural. Considerando pH = -log[H⁺], la concentración de iones H⁺ en la muestra de pH 4 es mayor que en la de pH 6 en",
+          "options": [
+            "1,5 veces",
+            "100 veces",
+            "2 veces",
+            "10 veces"
+          ],
+          "explanation": "La escala de pH es logarítmica: cada unidad menos multiplica por 10 la concentración de H⁺. Entre pH 6 y pH 4 hay dos unidades, de modo que la razón es 10² = 100. Responder 2 trata la escala como lineal, usando la diferencia de los valores. Responder 10 considera solo una unidad de diferencia. Responder 1,5 divide 6 entre 4, lo que no tiene sentido en una escala logarítmica."
+        }
+      ]
+    }
+  ]
+}
