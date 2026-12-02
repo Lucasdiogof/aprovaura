@@ -3,7 +3,7 @@
 NÃO chama o Gemini: exercita só as RPCs start/fail_essay_evaluation e submit_essay_draft com texto sintético.
 Uso: SUPA_URL=... SUPA_PUB=<publishable> SUPA_SEC=<secret> python tool/qa/essay_quota_check.py
 Cobre: submit idempotente (mesmo client_request_id), uma correção em voo por usuário sob concorrência,
-teto de 3 correções/dia, retentativa da mesma redação sem novo débito, limpeza. Nunca imprime chaves.
+ausência de teto diário (P0006) com intervalo mínimo P0009, retentativa da mesma redação sem novo débito, limpeza. Nunca imprime chaves.
 """
 import json, os, secrets, sys, threading, urllib.error, urllib.request, uuid
 
@@ -73,7 +73,7 @@ try:
     won = [k for k in res if res[k][0] == 200][0]
     lost = 1 - won
     lc = res[lost][1].get("code") if isinstance(res[lost][1], dict) else None
-    check("a perdedora recebe erro de 'já corrigindo' (23505/P0005)", lc in ("23505", "P0005"), lc)
+    check("a perdedora recebe erro de 'já corrigindo' (23505/P0005/P0009)", lc in ("23505", "P0005", "P0009"), lc)
     s, _ = rpc("start_essay_evaluation", {"p_submission_id": subs[won]})
     check("repetir a mesma redação em voo é recusada", s >= 400, s)
 
@@ -91,7 +91,8 @@ try:
         ok_codes.append(s if s == 200 else (r or {}).get("code"))
         if s == 200:
             rpc("fail_essay_evaluation", {"p_submission_id": subs[k], "p_reason": "provider_unavailable"})
-    check("2ª e 3ª correções do dia passam; a 4ª bate no teto (P0006)", ok_codes[:1] == [200] and ok_codes[-1] == "P0006", ok_codes)
+    # sem teto diário: só o intervalo mínimo (P0009) pode recusar; nunca P0006
+    check("sem limite diário: nenhuma recusa P0006", "P0006" not in ok_codes, ok_codes)
 finally:
     call("DELETE", f"/auth/v1/admin/users/{uid}", SEC, SEC)
     print("usuário temporário apagado")

@@ -12,6 +12,9 @@ end $$;
 create or replace function _plan() returns text language sql as $$
   select coalesce(string_agg(provider, ',' order by ord), '') from (select provider, row_number() over () ord from essay_ai_plan()) x $$;
 
+-- Intervalo mínimo desligado nos cenários abaixo; a seção 8b liga de volta e testa P0009.
+update commercial_config set essay_min_interval_seconds = 0;
+
 -- 1. Tudo nasce desligado
 select _t('nasce tudo desligado: plano vazio', _plan() = '');
 
@@ -104,7 +107,7 @@ select _t('provider/model gravados na avaliação', (select provider = 'cloudfla
 select _t('duplicata não regrava nem recobra',
   (select total_score = 600 from complete_essay_evaluation('00000000-0000-0000-0000-0000000000c1', '{"c1":{"score":0},"c2":{"score":0},"c3":{"score":0},"c4":{"score":0},"c5":{"score":0}}'::jsonb, 'groq', 'x', 'v')));
 
--- 8b. Três correções diárias compartilhadas, concorrência e duplicidade
+-- 8b. Sem limite diário, concorrência, duplicidade e intervalo mínimo
 insert into essay_submissions (id, user_id, theme_id, body, word_count)
 select ('00000000-0000-0000-0000-0000000000d' || i)::uuid, '00000000-0000-0000-0000-0000000000a1',
        '00000000-0000-0000-0000-0000000000b1', 'texto sintético ' || i, 3 from generate_series(3, 5) i;
@@ -123,12 +126,19 @@ select count(*) from start_essay_evaluation('00000000-0000-0000-0000-0000000000d
 select complete_essay_evaluation('00000000-0000-0000-0000-0000000000d3',
   '{"c1":{"score":80},"c2":{"score":80},"c3":{"score":80},"c4":{"score":80},"c5":{"score":80},"competencies":[],"general_feedback":"ok"}'::jsonb,
   'cloudflare', '@cf/meta/llama-3.3-70b-instruct-fp8-fast', 'essay-enem-v4');
-select _t('três correções (A, B e A de novo) = limite diário atingido', (select used = 3 and total = 3 from get_essay_quota()));
+select _t('três correções (A, B e A de novo) contadas, total NULL = sem limite diário', (select used = 3 and total is null from get_essay_quota()));
+select count(*) from start_essay_evaluation('00000000-0000-0000-0000-0000000000d4');
+select _t('4ª correção do dia aceita (sem teto) e registrada', (select used = 4 from get_essay_quota()));
+select complete_essay_evaluation('00000000-0000-0000-0000-0000000000d4',
+  '{"c1":{"score":80},"c2":{"score":80},"c3":{"score":80},"c4":{"score":80},"c5":{"score":80},"competencies":[],"general_feedback":"ok"}'::jsonb,
+  'groq', 'openai/gpt-oss-120b', 'essay-enem-v4');
+update commercial_config set essay_min_interval_seconds = 60;
 do $$ begin
-  begin perform start_essay_evaluation('00000000-0000-0000-0000-0000000000d4'); raise exception 'quarta aceita';
-  exception when sqlstate 'P0006' then raise notice 'ok   4ª correção do dia recusada, sem chamar provedor'; end;
+  begin perform start_essay_evaluation('00000000-0000-0000-0000-0000000000d5'); raise exception 'intervalo ignorado';
+  exception when sqlstate 'P0009' then raise notice 'ok   envio logo após outro recusado (P0009), sem chamar provedor'; end;
 end $$;
-select _t('recusa por limite não deixa débito', (select used = 3 from get_essay_quota()));
+select _t('recusa por intervalo não deixa débito', (select used = 4 from get_essay_quota()));
+update commercial_config set essay_min_interval_seconds = 0;
 
 -- 9. Administração: só admin; ajustes auditados
 select set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-0000000000a1', true);

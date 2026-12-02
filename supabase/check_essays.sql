@@ -132,8 +132,8 @@ select 1, 'rpc: reading functions are NOT security definer', case
   then 'ok' else 'a read-only RPC has elevated privilege it does not need' end
 
 union all
-select 1, 'config: daily limit is 3', case
-  when essay_daily_evaluation_limit() = 3
+select 1, 'config: no daily limit', case
+  when essay_daily_evaluation_limit() is null
   then 'ok' else 'limit is ' || essay_daily_evaluation_limit()::text end
 
 union all
@@ -190,14 +190,6 @@ select 2, 'data: at most one evaluation in flight per user', case
     where status = 'evaluating'
     group by user_id having count(*) > 1)
   then 'ok' else 'a user has two evaluations in flight' end
-
-union all
-select 2, 'data: nobody exceeded the daily limit', case
-  when not exists (
-    select 1 from essay_evaluation_quota
-    group by user_id, quota_date
-    having count(*) > essay_daily_evaluation_limit())
-  then 'ok' else 'a user got more evaluations in a day than the limit' end
 
 union all
 select 2, 'data: Aura credited at most once per submission', case
