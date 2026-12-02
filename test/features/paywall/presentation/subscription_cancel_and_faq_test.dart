@@ -47,6 +47,8 @@ class _PayRepo implements PaymentsRepository {
   final PayProvider provider;
   SubscriptionInfo overviewNow;
   bool cancelOk = true;
+  bool historyOk = true;
+  bool restoreOk = true;
   int cancels = 0;
 
   @override
@@ -58,14 +60,16 @@ class _PayRepo implements PaymentsRepository {
   Future<Result<SubscriptionOverview>> overview() async =>
       Success(SubscriptionOverview(subscriptions: [overviewNow]));
   @override
-  Future<Result<List<PaymentRecord>>> history() async => const Success([]);
+  Future<Result<List<PaymentRecord>>> history() async =>
+      historyOk ? const Success([]) : const Error(_Fail());
   @override
   Future<Result<List<StorePlan>>> storePlans(PurchaseConfig c) async =>
       const Success([]);
   @override
   Future<Result<void>> buy(StorePlan plan) async => const Success(null);
   @override
-  Future<Result<void>> restore() async => const Success(null);
+  Future<Result<void>> restore() async =>
+      restoreOk ? const Success(null) : const Error(_Fail());
   @override
   Stream<StoreOutcome> get outcomes => const Stream.empty();
   @override
@@ -119,9 +123,10 @@ void main() {
   Future<_PayRepo> openPage(
     WidgetTester tester,
     PayProvider here,
-    SubscriptionInfo sub,
-  ) async {
-    final repo = _PayRepo(here, sub);
+    SubscriptionInfo sub, {
+    _PayRepo? repoIn,
+  }) async {
+    final repo = repoIn ?? _PayRepo(here, sub);
     final access = AccessCubit(_AccessRepo());
     sl.registerSingleton<PaymentsRepository>(repo);
     sl.registerFactory<PaymentsCubit>(() => PaymentsCubit(repo, access));
@@ -148,6 +153,91 @@ void main() {
   }
 
   final cancelBtn = find.text('Cancelar renovação');
+
+  group('Texto por provedor/método', () {
+    String info(AppLanguage l, SubscriptionInfo s) =>
+        manageFor(PortalStrings(l), s, s.provider).text;
+    final canceled = _sub(
+      PayProvider.mercadopago,
+      state: 'canceled',
+      autoRenew: false,
+    );
+    test('cartão ativo', () {
+      expect(
+        info(AppLanguage.portuguese, _sub(PayProvider.mercadopago)),
+        contains('Minha assinatura'),
+      );
+    });
+    test('cartão cancelado nos 3 idiomas, sem texto de Pix', () {
+      expect(
+        info(AppLanguage.portuguese, canceled),
+        contains('Renovação cancelada. Você mantém o Premium até'),
+      );
+      expect(
+        info(AppLanguage.english, canceled),
+        contains('Renewal cancelled. You keep Premium until'),
+      );
+      expect(
+        info(AppLanguage.spanish, canceled),
+        contains('Renovación cancelada. Mantienes Premium hasta'),
+      );
+      expect(info(AppLanguage.portuguese, canceled), isNot(contains('Pix')));
+    });
+    test('Pix, Apple, Google', () {
+      expect(
+        info(
+          AppLanguage.english,
+          _sub(PayProvider.mercadopago, autoRenew: false),
+        ),
+        contains('One-time Pix'),
+      );
+      expect(
+        info(AppLanguage.spanish, _sub(PayProvider.apple)),
+        contains('Apple'),
+      );
+      expect(
+        info(AppLanguage.english, _sub(PayProvider.google)),
+        contains('Google Play'),
+      );
+    });
+  });
+
+  group('Erros em Minha assinatura', () {
+    testWidgets('histórico com erro: mensagem e Tentar de novo', (
+      tester,
+    ) async {
+      final repo = _PayRepo(PayProvider.google, _sub(PayProvider.google))
+        ..historyOk = false;
+      await openPage(
+        tester,
+        PayProvider.google,
+        _sub(PayProvider.google),
+        repoIn: repo,
+      );
+      expect(find.text('Histórico de pagamentos'), findsOneWidget);
+      expect(find.text('Tentar de novo'), findsOneWidget);
+    });
+
+    testWidgets('histórico vazio continua escondido', (tester) async {
+      await openPage(tester, PayProvider.google, _sub(PayProvider.google));
+      expect(find.text('Histórico de pagamentos'), findsNothing);
+    });
+
+    testWidgets('restaurar com erro mostra mensagem', (tester) async {
+      final repo = _PayRepo(PayProvider.google, _sub(PayProvider.google))
+        ..restoreOk = false;
+      await openPage(
+        tester,
+        PayProvider.google,
+        _sub(PayProvider.google),
+        repoIn: repo,
+      );
+      await tester.tap(find.text('Restaurar compras'));
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 500));
+      expect(find.text('Não foi possível restaurar'), findsOneWidget);
+    });
+  });
 
   group('Cancelar renovação', () {
     for (final here in [PayProvider.mercadopago, PayProvider.google]) {

@@ -304,6 +304,17 @@ ManageInfo manageFor(PortalStrings t, SubscriptionInfo sub, PayProvider here) {
             );
     case PayProvider.mercadopago:
       // Pix avulso não renova; cartão se gerencia no app ou na Web.
+      if (sub.state == 'canceled') {
+        // Cartão com renovação cancelada: mantém o Premium até o fim do período.
+        final d = t.date(sub.periodEnd);
+        return ManageInfo(
+          t(
+            'Renovação cancelada. Você mantém o Premium até $d.',
+            'Renewal cancelled. You keep Premium until $d.',
+            'Renovación cancelada. Mantienes Premium hasta el $d.',
+          ),
+        );
+      }
       return ManageInfo(
         sub.autoRenew == true
             ? t(

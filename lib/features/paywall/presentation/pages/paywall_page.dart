@@ -390,6 +390,45 @@ class _PaywallViewState extends State<_PaywallView> {
               ),
             );
           }
+          if (web && s.charge != null && s.charge!.method != 'pix') {
+            // Checkout pendente (cartão MP): mesma linguagem da tela do Pix.
+            return Scaffold(
+              backgroundColor: context.colors.background,
+              body: Column(
+                children: [
+                  ModernAppBar(
+                    title: t(
+                      'Aguardando confirmação',
+                      'Awaiting confirmation',
+                      'Esperando confirmación',
+                    ),
+                    showBackButton: true,
+                    onBack: () => _close(context),
+                  ),
+                  Expanded(
+                    child: Center(
+                      child: ConstrainedBox(
+                        constraints: const BoxConstraints(maxWidth: 640),
+                        child: ListView(
+                          padding: const EdgeInsets.all(
+                            AppSpacing.pageHorizontal,
+                          ),
+                          children: [
+                            _PendingCharge(
+                              t: t,
+                              charge: s.charge!,
+                              options: const [],
+                              cubit: context.read<PaymentsCubit>(),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            );
+          }
           final options = _options(s, t, here);
           final providerReady = s.canBuy(here);
           final variant = _variant(
@@ -994,41 +1033,45 @@ class _PendingCharge extends StatelessWidget {
         ),
       );
     }
-    return PaywallCard(
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          Text(
-            '$name · $label',
-            style: Theme.of(context).textTheme.titleMedium,
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Text(
+          t(
+            'Finalize no Mercado Pago',
+            'Finish on Mercado Pago',
+            'Finaliza en Mercado Pago',
           ),
-          const SizedBox(height: AppSpacing.sm),
-          Text(
+          style: Theme.of(context).textTheme.titleLarge,
+        ),
+        const SizedBox(height: AppSpacing.xs),
+        Text('$name · $label', style: Theme.of(context).textTheme.titleMedium),
+        const SizedBox(height: AppSpacing.sm),
+        Text(
+          t(
+            'Conclua a assinatura no checkout oficial do Mercado Pago. Depois, volte aqui e toque em verificar: o acesso só é liberado quando o servidor confirmar.',
+            'Finish the subscription on the official Mercado Pago checkout. Then come back and tap check: access is only released once the server confirms.',
+            'Completa la suscripción en el checkout oficial de Mercado Pago. Luego vuelve aquí y toca verificar: el acceso solo se libera cuando el servidor lo confirme.',
+          ),
+        ),
+        const SizedBox(height: AppSpacing.md),
+        if (charge.checkoutUrl != null)
+          AuraGlowButton(
+            label: t('Abrir checkout', 'Open checkout', 'Abrir checkout'),
+            onPressed: () =>
+                unawaited(openExternalLink(context, charge.checkoutUrl!)),
+          ),
+        TextButton(
+          onPressed: () => unawaited(cubit.checkCharge()),
+          child: Text(
             t(
-              'Conclua a assinatura no checkout oficial do Mercado Pago. Depois, volte aqui e toque em verificar: o acesso só é liberado quando o servidor confirmar.',
-              'Finish the subscription on the official Mercado Pago checkout. Then come back and tap check: access is only released once the server confirms.',
-              'Completa la suscripción en el checkout oficial de Mercado Pago. Luego vuelve aquí y toca verificar: el acceso solo se libera cuando el servidor lo confirme.',
+              'Já concluí — verificar',
+              'I finished — check',
+              'Ya terminé — verificar',
             ),
           ),
-          const SizedBox(height: AppSpacing.md),
-          if (charge.checkoutUrl != null)
-            AuraGlowButton(
-              label: t('Abrir checkout', 'Open checkout', 'Abrir checkout'),
-              onPressed: () =>
-                  unawaited(openExternalLink(context, charge.checkoutUrl!)),
-            ),
-          TextButton(
-            onPressed: () => unawaited(cubit.checkCharge()),
-            child: Text(
-              t(
-                'Já concluí — verificar',
-                'I finished — check',
-                'Ya terminé — verificar',
-              ),
-            ),
-          ),
-        ],
-      ),
+        ),
+      ],
     );
   }
 }

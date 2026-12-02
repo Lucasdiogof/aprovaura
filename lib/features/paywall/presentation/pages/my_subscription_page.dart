@@ -41,8 +41,8 @@ class _View extends StatefulWidget {
 }
 
 class _ViewState extends State<_View> {
-  late final Future<Result<List<PaymentRecord>>> _history =
-      sl<PaymentsRepository>().history();
+  Future<Result<List<PaymentRecord>>> _history = sl<PaymentsRepository>()
+      .history();
 
   String _stateLabel(PortalStrings t, String s) => switch (s) {
     'active' => t('Ativa', 'Active', 'Activa'),
@@ -350,7 +350,7 @@ class _ViewState extends State<_View> {
                     ],
                     if (here != PayProvider.mercadopago)
                       TextButton(
-                        onPressed: () => unawaited(pay.restore()),
+                        onPressed: () => unawaited(_restore(context, pay, t)),
                         child: Text(
                           t(
                             'Restaurar compras',
@@ -372,11 +372,53 @@ class _ViewState extends State<_View> {
                           color: context.colors.textSecondary,
                         ),
                       ),
-                    // Sem pagamentos (ou sem conseguir carregar), a seção inteira some.
+                    // Sem pagamentos a seção some; em erro mostra mensagem e "Tentar de novo".
                     FutureBuilder(
                       future: _history,
                       builder: (context, snap) {
                         final r = snap.data;
+                        if (r is Error<List<PaymentRecord>>) {
+                          return Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              const SizedBox(height: AppSpacing.xl),
+                              Text(
+                                t(
+                                  'Histórico de pagamentos',
+                                  'Payment history',
+                                  'Historial de pagos',
+                                ),
+                                style: Theme.of(context).textTheme.titleMedium
+                                    ?.copyWith(fontWeight: FontWeight.w700),
+                              ),
+                              const SizedBox(height: AppSpacing.sm),
+                              Text(
+                                t(
+                                  'Não foi possível carregar o histórico.',
+                                  'Could not load the history.',
+                                  'No se pudo cargar el historial.',
+                                ),
+                                style: TextStyle(
+                                  fontSize: 13,
+                                  color: context.colors.textSecondary,
+                                ),
+                              ),
+                              TextButton(
+                                onPressed: () => setState(
+                                  () => _history = sl<PaymentsRepository>()
+                                      .history(),
+                                ),
+                                child: Text(
+                                  t(
+                                    'Tentar de novo',
+                                    'Try again',
+                                    'Intentar de nuevo',
+                                  ),
+                                ),
+                              ),
+                            ],
+                          );
+                        }
                         if (r is! Success<List<PaymentRecord>> ||
                             r.data.isEmpty) {
                           return const SizedBox.shrink();
@@ -420,6 +462,28 @@ class _ViewState extends State<_View> {
             ),
           ),
         ],
+      ),
+    );
+  }
+
+  Future<void> _restore(
+    BuildContext context,
+    PaymentsCubit pay,
+    PortalStrings t,
+  ) async {
+    await pay.restore();
+    if (!context.mounted || pay.state.phase != PayPhase.failed) return;
+    await AppInfoBottomSheet.showError(
+      context,
+      title: t(
+        'Não foi possível restaurar',
+        'Could not restore',
+        'No se pudo restaurar',
+      ),
+      description: t(
+        'Não conseguimos restaurar suas compras agora. Tente de novo em instantes.',
+        'We could not restore your purchases right now. Please try again shortly.',
+        'No pudimos restaurar tus compras ahora. Inténtalo de nuevo en unos instantes.',
       ),
     );
   }
