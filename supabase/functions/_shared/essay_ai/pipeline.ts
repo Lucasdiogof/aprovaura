@@ -31,7 +31,7 @@ export async function evaluatePipeline(d: PipelineDeps): Promise<PipelineResult>
   const plan = planForGate(full, gate, d.hasCredentials);
   if (plan.length === 0) return { status: 503, body: { error: 'no provider available', reason: 'provider_unavailable' } };
   const s = await d.start();
-  if (!s.ok) return { status: s.reason === 'not_found' ? 404 : 409, body: { error: 'cannot start evaluation', reason: s.reason } };
+  if (!s.ok) return { status: s.reason === 'not_found' ? 404 : s.reason === 'too_frequent' ? 429 : 409, body: { error: 'cannot start evaluation', reason: s.reason } };
   const r = await d.run(plan);
   return r.ok ? { status: 200, body: { status: 'evaluated' } } : { status: 502, body: { status: 'failed', reason: 'provider_unavailable' } };
 }

@@ -126,7 +126,7 @@ void main() {
       when(() => repository.requestEvaluation('s1')).thenAnswer(
         (_) async => const Error(
           EssayEvaluationFailureWrapper(
-            EssayEvaluationFailure.dailyLimitReached,
+            EssayEvaluationFailure.tooFrequent,
           ),
         ),
       );
@@ -138,7 +138,7 @@ void main() {
       await tester.pump();
 
       expect(
-        find.textContaining('limite de correções de hoje'),
+        find.textContaining('Aguarde alguns instantes'),
         findsOneWidget,
       );
       // Nothing about quotas, providers or API keys reaches the screen.

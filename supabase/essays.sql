@@ -259,16 +259,12 @@ create policy "users read their own quota"
 -- 2. Constantes da feature
 -- ---------------------------------------------------------------------------
 
--- Um lugar só para os números que as RPCs abaixo compartilham. Trocar o
--- teto diário é trocar esta função (e rodar o arquivo de novo).
--- Vem de commercial_config.essay_daily_limit (migration 20261124000500);
--- 3 é o padrão e o fallback. plpgsql: o corpo só é resolvido na execução.
+-- Sem teto diário de correções (NULL = ilimitado); o anti-abuso é a uma-em-voo
+-- + commercial_config.essay_min_interval_seconds (migration 20270104000100).
 create or replace function essay_daily_evaluation_limit()
-returns integer language plpgsql stable security definer
-set search_path = public, pg_temp as $$
-begin
-  return coalesce((select essay_daily_limit from commercial_config), 3);
-end $$;
+returns integer language sql stable security definer set search_path = public, pg_temp as $$
+  select null::integer
+$$;
 
 create or replace function essay_award_amount()
 returns integer language sql immutable as $$ select 50 $$;
@@ -600,7 +596,7 @@ as $$
     select count(*)::int from essay_evaluation_quota q
     where q.user_id = auth.uid()
       and q.quota_date = (now() at time zone 'America/Sao_Paulo')::date
-  ), essay_daily_evaluation_limit();
+  ), essay_daily_evaluation_limit();  -- total NULL = sem limite diário
 $$;
 
 -- ---------------------------------------------------------------------------
@@ -610,7 +606,7 @@ $$;
 -- 4.1 Reivindica a submission para correção e devolve o que o modelo
 -- precisa ler. Concentra as quatro recusas que evitam chamada inútil ao
 -- provider: não é sua, já está corrigida, já tem uma correção em voo, ou
--- acabou a cota do dia.
+-- veio cedo demais após outra correção (P0009).
 --
 -- A cota é debitada AQUI, antes da chamada: a linha em
 -- essay_evaluation_quota é por submission, então retentar a mesma redação
@@ -633,8 +629,7 @@ declare
   v_user_id uuid := auth.uid();
   v_status text;
   v_today date := (now() at time zone 'America/Sao_Paulo')::date;
-  v_used integer;
-  v_inserted boolean;
+  v_interval integer;
 begin
   if v_user_id is null then
     raise exception 'not authenticated';
@@ -666,26 +661,20 @@ begin
     raise exception 'already evaluating' using errcode = 'P0005';
   end if;
 
-  -- Debita a cota (ou reencontra o débito desta mesma submission).
+  -- Intervalo mínimo entre envios (anti-abuso/automação): vale entre submissions diferentes.
+  select essay_min_interval_seconds into v_interval from commercial_config;
+  if coalesce(v_interval, 0) > 0 and exists (
+    select 1 from essay_submissions o
+    where o.user_id = v_user_id and o.id <> p_submission_id
+      and o.evaluation_started_at > now() - make_interval(secs => v_interval)
+  ) then
+    raise exception 'too frequent' using errcode = 'P0009';
+  end if;
+
+  -- Sem teto diário: o uso continua registrado (relatórios), idempotente por submission.
   insert into essay_evaluation_quota (user_id, quota_date, submission_id)
   values (v_user_id, v_today, p_submission_id)
   on conflict (user_id, quota_date, submission_id) do nothing;
-  v_inserted := found;
-
-  if v_inserted then
-    select count(*)::int into v_used
-    from essay_evaluation_quota q
-    where q.user_id = v_user_id and q.quota_date = v_today;
-
-    if v_used > essay_daily_evaluation_limit() then
-      -- Devolve a cota que acabou de ser debitada: esta correção não vai
-      -- acontecer, então não pode ficar contada contra o usuário.
-      delete from essay_evaluation_quota
-      where user_id = v_user_id and quota_date = v_today
-        and submission_id = p_submission_id;
-      raise exception 'daily limit reached' using errcode = 'P0006';
-    end if;
-  end if;
 
   update essay_submissions
   set status = 'evaluating',

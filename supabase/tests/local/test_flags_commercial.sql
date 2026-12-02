@@ -33,9 +33,9 @@ insert into email_verifications (user_id, verified_at, method) values
 -- 1. ESTADO ATUAL DE PRODUCAO: tudo desligado ---------------------------------------------------------------------
 select t_ok(not commercial_enforced(), 'padrao: modelo desligado');
 select t_ok((select enforcement_enabled = false and emergency_disable = false and launch_marker is null
-             and email_verification_required = false and trial_hours = 72 and essay_daily_limit = 3
+             and email_verification_required = false and trial_hours = 72 and essay_min_interval_seconds = 20
              and min_version_android is null and min_version_ios is null and min_version_web is null
-             from commercial_config), 'config padrao: sem flags ligadas, trial 72h, redacao 3/dia, sem min_version');
+             from commercial_config), 'config padrao: sem flags ligadas, trial 72h, redacao intervalo 20s, sem min_version');
 set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000b1'; set role authenticated;
 select t_ok((get_my_access()->>'enforced')::boolean = false and (get_my_access()->>'allowed')::boolean, 'desligado: usuario antigo sem assinatura = allowed');
 select t_ok(get_my_access()->'min_version' = '{"android":null,"ios":null,"web":null}'::jsonb, 'desligado: min_version nulos');
@@ -47,7 +47,7 @@ select t_ok((select count(*) from entitlements) = 0, 'desligado: nenhum trial/en
 select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/questions') = '', 'desligado: gate libera conteudo (/questions)');
 select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_catalog_questions') = '', 'desligado: gate libera RPC de conteudo');
 select t_ok(t_gate('00000000-0000-0000-0000-0000000000b3', '/rpc/get_catalog_questions') = '', 'desligado: usuario sem prova de e-mail NAO e barrado (email_verification_required=false)');
-select t_ok(essay_daily_evaluation_limit() = 3, 'redacao: limite diario padrao 3');
+select t_ok(essay_daily_evaluation_limit() is null, 'redacao: sem limite diario (NULL = ilimitado)');
 -- paywall/precos: provedores desligados em producao => get_purchase_config nao habilita nenhum
 set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000b1'; set role authenticated;
 select t_ok(not exists (select 1 from jsonb_each(get_purchase_config()->'enabled') e where e.value = 'true'::jsonb), 'desligado: nenhum provedor habilitado (UI mostra indisponivel, nao preco enganoso)');
@@ -143,10 +143,10 @@ select t_ok(t_gate('00000000-0000-0000-0000-0000000000b3', '/rpc/get_catalog_que
 select t_ok(t_gate('00000000-0000-0000-0000-0000000000b1', '/rpc/get_catalog_questions') = '', 'email_verification_required: conta ANTIGA nao e barrada (sem deadline)');
 update commercial_config set email_verification_required = false;
 
--- 4. Redacao: limite configuravel por flag remota -----------------------------------------------------------------
-update commercial_config set essay_daily_limit = 5;
-select t_ok(essay_daily_evaluation_limit() = 5, 'redacao: essay_daily_limit remoto vale sem novo app');
-update commercial_config set essay_daily_limit = 3;
+-- 4. Redacao: sem limite diario; intervalo minimo configuravel por flag remota -----------------------------------------
+update commercial_config set essay_min_interval_seconds = 5;
+select t_ok((select essay_min_interval_seconds = 5 from commercial_config), 'redacao: essay_min_interval_seconds remoto vale sem novo app');
+update commercial_config set essay_min_interval_seconds = 20;
 -- Provedores de IA desligados por padrao: plano vazio (a Edge Function responde not_configured, a UI mostra "em breve")
 select t_ok((select count(*) from essay_ai_plan()) = 0, 'redacao IA: nenhum provedor habilitado => plano vazio (indisponibilidade planejada)');
 update essay_ai_providers set enabled = true where provider = 'groq';

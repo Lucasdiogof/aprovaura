@@ -110,8 +110,8 @@ void main() {
         EssayEvaluationFailure.providerUnavailable,
       );
       expect(
-        EssayEvaluationFailure.fromReason('daily_limit_reached'),
-        EssayEvaluationFailure.dailyLimitReached,
+        EssayEvaluationFailure.fromReason('too_frequent'),
+        EssayEvaluationFailure.tooFrequent,
       );
       expect(
         EssayEvaluationFailure.fromReason('not_allowed'),

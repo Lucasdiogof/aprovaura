@@ -627,7 +627,7 @@ class _SettingsBody extends StatefulWidget {
 class _SettingsBodyState extends State<_SettingsBody> {
   // Limites aceitos (os mesmos de antes; o servidor revalida).
   static const _trialMax = 720;
-  static const _essayMax = 50;
+  static const _essayMax = 600;
   static const _ttlUserMax = 720;
   static const _ttlStaffMax = 168;
   static const _pctMax = 100;
@@ -640,7 +640,7 @@ class _SettingsBodyState extends State<_SettingsBody> {
     text: '${widget.config['trial_hours']}',
   );
   late final _essay = TextEditingController(
-    text: '${widget.config['essay_daily_limit']}',
+    text: '${widget.config['essay_min_interval_seconds']}',
   );
   late final _ttlUser = TextEditingController(
     text: '${widget.config['offline_ttl_hours_user']}',
@@ -766,9 +766,9 @@ class _SettingsBodyState extends State<_SettingsBody> {
       t('Comissão padrão', 'Default commission', 'Comisión predeterminada'),
       t('Duração do teste', 'Trial length', 'Duración de la prueba'),
       t(
-        'Limite diário de redações',
-        'Daily essay limit',
-        'Límite diario de redacciones',
+        'Intervalo entre correções de redação',
+        'Interval between essay markings',
+        'Intervalo entre correcciones de redacción',
       ),
       t('Offline (usuários)', 'Offline (users)', 'Offline (usuarios)'),
       t('Offline (equipe)', 'Offline (staff)', 'Offline (equipo)'),
@@ -806,7 +806,7 @@ class _SettingsBodyState extends State<_SettingsBody> {
       context,
       () => widget.api.updateConfig({
         'trial_hours': trial,
-        'essay_daily_limit': essay,
+        'essay_min_interval_seconds': essay,
         'offline_ttl_hours_user': ttlU,
         'offline_ttl_hours_staff': ttlS,
         'default_commission_bps': (pct * 100).round(),
@@ -1202,18 +1202,18 @@ class _SettingsBodyState extends State<_SettingsBody> {
             ),
             _num(
               t(
-                'Limite diário de redações',
-                'Daily essay limit',
-                'Límite diario de redacciones',
+                'Intervalo entre correções de redação',
+                'Interval between essay markings',
+                'Intervalo entre correcciones de redacción',
               ),
               _essay,
               ok: _intOk(_essay, 0, _essayMax),
-              suffix: t('por dia', 'per day', 'por día'),
+              suffix: t('segundos', 'seconds', 'segundos'),
               error: range,
               helper: t(
-                '0 = sem redações.',
-                '0 = no essays.',
-                '0 = sin redacciones.',
+                'Sem limite diário. 0 = sem intervalo.',
+                'No daily limit. 0 = no interval.',
+                'Sin límite diario. 0 = sin intervalo.',
               ),
             ),
             _num(

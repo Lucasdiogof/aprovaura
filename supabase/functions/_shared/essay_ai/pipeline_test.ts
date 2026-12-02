@@ -70,9 +70,10 @@ Deno.test('menor autorizado com só Gemini configurado: sem provedor, cota intac
   assertEquals(h.calls.includes('provider'), false);
 });
 
-Deno.test('cota recusada: nenhum provedor é chamado', async () => {
-  const h = harness({ code: 'ok', adult: true }, { start: () => Promise.resolve({ ok: false, reason: 'daily_limit_reached' }) });
+Deno.test('intervalo mínimo recusado: 429 too_frequent, nenhum provedor é chamado', async () => {
+  const h = harness({ code: 'ok', adult: true }, { start: () => Promise.resolve({ ok: false, reason: 'too_frequent' }) });
   const r = await evaluatePipeline(h.deps);
-  assertEquals(r.status, 409);
+  assertEquals(r.status, 429);
+  assertEquals(r.body.reason, 'too_frequent');
   assertEquals(h.calls.includes('provider'), false);
 });

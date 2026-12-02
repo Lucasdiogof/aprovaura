@@ -185,7 +185,7 @@ class _SubmissionViewState extends State<_SubmissionView> {
       failure == EssayEvaluationFailure.notAllowed;
 
   String _failureMessage() => switch (failure) {
-    EssayEvaluationFailure.dailyLimitReached => strings.evaluationDailyLimit,
+    EssayEvaluationFailure.tooFrequent => strings.evaluationTooFrequent,
     EssayEvaluationFailure.providerUnavailable => strings.evaluationUnavailable,
     EssayEvaluationFailure.invalidOutput => strings.evaluationInvalidOutput,
     EssayEvaluationFailure.notConfigured => strings.evaluationNotConfigured,

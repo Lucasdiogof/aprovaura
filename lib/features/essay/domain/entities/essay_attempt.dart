@@ -38,8 +38,8 @@ class EssayAttempt extends Equatable {
 /// Why a marking could not start or finish. The UI turns this into a
 /// sentence -- the provider's own message never reaches the screen.
 enum EssayEvaluationFailure {
-  /// The daily free allowance is spent.
-  dailyLimitReached,
+  /// Two markings requested too close together (anti-abuse interval).
+  tooFrequent,
 
   /// Gemini refused for now (rate limit) or was unreachable.
   providerUnavailable,
@@ -58,7 +58,7 @@ enum EssayEvaluationFailure {
   unexpected;
 
   static EssayEvaluationFailure fromReason(String? reason) => switch (reason) {
-    'daily_limit_reached' => EssayEvaluationFailure.dailyLimitReached,
+    'too_frequent' => EssayEvaluationFailure.tooFrequent,
     'rate_limited' ||
     'provider_unavailable' => EssayEvaluationFailure.providerUnavailable,
     'invalid_output' => EssayEvaluationFailure.invalidOutput,
