@@ -1,0 +1,609 @@
+{
+  "batch_id": "work-familias-math-02",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Traduções EN/ES de proporção, progressões e probabilidade. Revisão independente pendente.",
+  "count": 14,
+  "translations_count": 28,
+  "skipped": [
+    {
+      "id": "720ca422",
+      "reason": "Original fala em costureiras no enunciado e máquinas na explicação."
+    },
+    {
+      "id": "61260e0c",
+      "reason": "No distrator 48 m, explicação não explicita que a queda inicial de 8 m deve ficar de fora."
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "202c8d64-38c7-ecb9-ab28-6d1d4efdce8e",
+      "source_hash": "1b56691906f2ce3f6d0f0b40ebe1f25c",
+      "subject": "matematica",
+      "correct_index": 2,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "direct_proportion_recipe",
+      "source": {
+        "prompt": "Uma receita para 6 pessoas usa 450 g de farinha. Quantos gramas são necessários para 10 pessoas, mantendo a proporção?",
+        "options": [
+          "4.500 g",
+          "460 g",
+          "750 g",
+          "270 g"
+        ],
+        "explanation": "Resolução: 450/6 = 75 g por pessoa; 75·10 = 750 g. O valor correto é 750 g. Os demais valores vêm de erros comuns de raciocínio: 460 g resulta de quem somou o número de pessoas à quantidade de farinha; 270 g resulta de quem inverteu a proporção (regra de três inversa indevida); 4.500 g resulta de quem multiplicou a quantidade pela nova quantidade de pessoas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A recipe for 6 people uses 450 g of flour. How many grams are needed for 10 people if the proportions stay the same?",
+          "options": [
+            "4,500 g",
+            "460 g",
+            "750 g",
+            "270 g"
+          ],
+          "explanation": "Solution: 450/6 = 75 g per person; 75·10 = 750 g. The correct value is 750 g. The other values come from common reasoning errors: 460 g adds the number of people to the amount of flour; 270 g reverses the ratio (incorrectly assumes inverse proportionality); 4,500 g multiplies the amount of flour by the new number of people. Identifying the applicable concept before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una receta para 6 personas usa 450 g de harina. ¿Cuántos gramos se necesitan para 10 personas si se mantiene la proporción?",
+          "options": [
+            "4.500 g",
+            "460 g",
+            "750 g",
+            "270 g"
+          ],
+          "explanation": "Resolución: 450/6 = 75 g por persona; 75·10 = 750 g. El valor correcto es 750 g. Los demás valores se deben a errores comunes de razonamiento: 460 g suma el número de personas a la cantidad de harina; 270 g invierte la proporción (aplica indebidamente una regla de tres inversa); 4.500 g multiplica la cantidad de harina por el nuevo número de personas. Identificar qué concepto se aplica antes de calcular ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "22c07a2f-0e80-1302-ceca-b90c92dde810",
+      "source_hash": "7563ae08378d47bc8d948416dcc77096",
+      "subject": "matematica",
+      "correct_index": 2,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "O preço de um produto, R$ 200,00, sofre um aumento de 20% e, em seguida, um desconto de 20% sobre o novo preço. Qual é o preço final?",
+        "options": [
+          "R$ 240,00",
+          "R$ 200,00",
+          "R$ 192,00",
+          "R$ 160,00"
+        ],
+        "explanation": "Após o aumento, o preço é 200 · 1,2 = 240. O desconto de 20% incide sobre 240: 240 · 0,8 = 192. Os percentuais iguais não se anulam, porque as bases são diferentes. O valor R$ 200,00 supõe que +20% e −20% se anulam. O valor R$ 160,00 aplica apenas o desconto ao preço original. O valor R$ 240,00 aplica apenas o aumento."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A product’s price of R$ 200.00 is increased by 20%, then the new price is discounted by 20%. What is the final price?",
+          "options": [
+            "R$ 240.00",
+            "R$ 200.00",
+            "R$ 192.00",
+            "R$ 160.00"
+          ],
+          "explanation": "After the increase, the price is 200 · 1.2 = 240. The 20% discount applies to 240: 240 · 0.8 = 192. Equal percentages do not cancel because the bases differ. R$ 200.00 assumes +20% and −20% cancel. R$ 160.00 applies only the discount to the original price. R$ 240.00 applies only the increase."
+        },
+        {
+          "locale": "es",
+          "prompt": "El precio de un producto, R$ 200,00, aumenta un 20% y, después, se aplica un descuento del 20% al nuevo precio. ¿Cuál es el precio final?",
+          "options": [
+            "R$ 240,00",
+            "R$ 200,00",
+            "R$ 192,00",
+            "R$ 160,00"
+          ],
+          "explanation": "Después del aumento, el precio es 200 · 1,2 = 240. El descuento del 20% se aplica a 240: 240 · 0,8 = 192. Los porcentajes iguales no se anulan porque las bases son distintas. R$ 200,00 supone que +20% y −20% se anulan. R$ 160,00 solo aplica el descuento al precio inicial. R$ 240,00 solo aplica el aumento."
+        }
+      ]
+    },
+    {
+      "question_id": "3833fa46-50c4-9fff-d0d0-5a8af5ea0eb5",
+      "source_hash": "72e264fcd19d97b9f7730d66f5f896f8",
+      "subject": "matematica",
+      "correct_index": 0,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Qual é a soma de todos os números inteiros múltiplos de 7 que estão entre 100 e 500?",
+        "options": [
+          "17.157",
+          "16.660",
+          "17.255",
+          "16.856"
+        ],
+        "explanation": "O primeiro múltiplo de 7 acima de 100 é 105 e o último abaixo de 500 é 497. Os termos formam uma PA de razão 7 com n = (497 − 105)/7 + 1 = 57 termos, e a soma é (105 + 497)·57/2 = 17.157. O valor 16.856 usa n = 56, esquecendo de somar 1 ao dividir a diferença pela razão. O valor 16.660 deixa de fora o último termo, 497. O valor 17.255 inclui indevidamente o 98, que é menor que 100."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the sum of all integers between 100 and 500 that are multiples of 7?",
+          "options": [
+            "17,157",
+            "16,660",
+            "17,255",
+            "16,856"
+          ],
+          "explanation": "The first multiple of 7 above 100 is 105, and the last below 500 is 497. The terms form an arithmetic progression with common difference 7 and n = (497 − 105)/7 + 1 = 57 terms. The sum is (105 + 497)·57/2 = 17,157. The value 16,856 uses n = 56, omitting the 1 to be added after dividing the difference by the common difference. The value 16,660 leaves out the last term, 497. The value 17,255 incorrectly includes 98, which is less than 100."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es la suma de todos los números enteros múltiplos de 7 que están entre 100 y 500?",
+          "options": [
+            "17.157",
+            "16.660",
+            "17.255",
+            "16.856"
+          ],
+          "explanation": "El primer múltiplo de 7 por encima de 100 es 105 y el último por debajo de 500 es 497. Los términos forman una progresión aritmética de diferencia común 7, con n = (497 − 105)/7 + 1 = 57 términos. La suma es (105 + 497)·57/2 = 17.157. El valor 16.856 usa n = 56 y omite sumar 1 después de dividir la diferencia entre la diferencia común. El valor 16.660 deja fuera el último término, 497. El valor 17.255 incluye indebidamente 98, que es menor que 100."
+        }
+      ]
+    },
+    {
+      "question_id": "4593eda7-452a-5d49-7023-24e4a93ba2f4",
+      "source_hash": "75470ea333a7733c832e56dc0c5fa4e2",
+      "subject": "matematica",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Dois dados comuns e honestos são lançados. Qual é a probabilidade de a soma dos resultados ser igual a 8?",
+        "options": [
+          "1/8",
+          "5/36",
+          "1/6",
+          "1/9"
+        ],
+        "explanation": "Os pares com soma 8 são (2,6),(3,5),(4,4),(5,3),(6,2): 5 casos em 36, ou seja, 5/36. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 1/6 corresponde a 6 casos favoráveis (soma 7); 1/9 corresponde a apenas 4 casos, omitindo um par; 1/8 divide por 8, o valor da soma, e não pelo total 36."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Two standard fair dice are rolled. What is the probability that their results add up to 8?",
+          "options": [
+            "1/8",
+            "5/36",
+            "1/6",
+            "1/9"
+          ],
+          "explanation": "The pairs that add up to 8 are (2,6),(3,5),(4,4),(5,3),(6,2): 5 outcomes out of 36, or 5/36. Always check the unit and how the question is interpreted before choosing. The other answers are wrong because 1/6 corresponds to 6 favorable outcomes (sum of 7); 1/9 corresponds to only 4 outcomes, omitting one pair; 1/8 divides by 8, the sum, rather than by the total of 36."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se lanzan dos dados comunes y equilibrados. ¿Cuál es la probabilidad de que la suma de los resultados sea igual a 8?",
+          "options": [
+            "1/8",
+            "5/36",
+            "1/6",
+            "1/9"
+          ],
+          "explanation": "Los pares que suman 8 son (2,6),(3,5),(4,4),(5,3),(6,2): 5 casos de 36, es decir, 5/36. Comprueba siempre la unidad y la interpretación del enunciado antes de elegir. Las demás respuestas son incorrectas porque 1/6 corresponde a 6 casos favorables (suma de 7); 1/9 corresponde a solo 4 casos y omite un par; 1/8 divide entre 8, el valor de la suma, en vez de dividir entre el total de 36."
+        }
+      ]
+    },
+    {
+      "question_id": "49c43a63-e534-2278-453c-497b631a3dad",
+      "source_hash": "16da57c596960f851120b995406e50bb",
+      "subject": "matematica",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Um plano de assinatura começa com mensalidade de R$ 120,00 e aumenta R$ 15,00 a cada mês. Quanto o assinante paga ao todo nos 12 primeiros meses?",
+        "options": [
+          "R$ 2.145,00",
+          "R$ 1.440,00",
+          "R$ 1.710,00",
+          "R$ 2.430,00"
+        ],
+        "explanation": "As mensalidades formam uma PA de primeiro termo 120 e razão 15. O 12º termo é 120 + 11·15 = 285. A soma é (120 + 285)·12 ÷ 2 = 2.430 reais. O valor R$ 2.145,00 soma só 11 meses, esquecendo o último. O valor R$ 1.710,00 usa apenas o último termo na fórmula da soma, sem somar o primeiro. O valor R$ 1.440,00 multiplica o primeiro termo por 12, ignorando os aumentos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A subscription plan starts at R$ 120.00 per month and increases by R$ 15.00 each month. How much does the subscriber pay in total over the first 12 months?",
+          "options": [
+            "R$ 2,145.00",
+            "R$ 1,440.00",
+            "R$ 1,710.00",
+            "R$ 2,430.00"
+          ],
+          "explanation": "The monthly fees form an arithmetic progression with first term 120 and common difference 15. The 12th term is 120 + 11·15 = 285. The sum is (120 + 285)·12 ÷ 2 = 2,430 reais. R$ 2,145.00 adds only 11 months, omitting the last. R$ 1,710.00 uses only the last term in the sum formula, without adding the first. R$ 1,440.00 multiplies the first term by 12 and ignores the increases."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un plan de suscripción comienza con una cuota mensual de R$ 120,00 y aumenta R$ 15,00 cada mes. ¿Cuánto paga la persona suscrita en total durante los primeros 12 meses?",
+          "options": [
+            "R$ 2.145,00",
+            "R$ 1.440,00",
+            "R$ 1.710,00",
+            "R$ 2.430,00"
+          ],
+          "explanation": "Las cuotas forman una progresión aritmética de primer término 120 y diferencia común 15. El 12.º término es 120 + 11·15 = 285. La suma es (120 + 285)·12 ÷ 2 = 2.430 reales. R$ 2.145,00 suma solo 11 meses y omite el último. R$ 1.710,00 usa solo el último término en la fórmula de la suma, sin sumar el primero. R$ 1.440,00 multiplica el primer término por 12 e ignora los aumentos."
+        }
+      ]
+    },
+    {
+      "question_id": "4a084a2a-6f76-a83e-9c03-02b7f2eaea89",
+      "source_hash": "72123c0a3c96c02fb35f0f7b5cefff49",
+      "subject": "matematica",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Uma máquina comprada por R$ 50.000,00 perde 20% do seu valor atual a cada ano. Qual será seu valor, em reais, ao final do 3º ano?",
+        "options": [
+          "R$ 20.000,00",
+          "R$ 32.000,00",
+          "R$ 40.000,00",
+          "R$ 25.600,00"
+        ],
+        "explanation": "A depreciação é geométrica: V = 50.000·0,8³ = 50.000·0,512 = 25.600. O valor R$ 20.000,00 trata a perda como linear (3 × 20% do valor inicial, restando 40%). O valor R$ 32.000,00 vale apenas após 2 anos (0,8²). O valor R$ 40.000,00 vale apenas após 1 ano (0,8¹)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A machine purchased for R$ 50,000.00 loses 20% of its current value each year. What will it be worth, in reais, at the end of the 3rd year?",
+          "options": [
+            "R$ 20,000.00",
+            "R$ 32,000.00",
+            "R$ 40,000.00",
+            "R$ 25,600.00"
+          ],
+          "explanation": "Depreciation is geometric: V = 50,000·0.8³ = 50,000·0.512 = 25,600. R$ 20,000.00 treats the loss as linear (3 × 20% of the initial value, leaving 40%). R$ 32,000.00 is the value after just 2 years (0.8²). R$ 40,000.00 is the value after just 1 year (0.8¹)."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una máquina que costó R$ 50.000,00 pierde cada año el 20% de su valor actual. ¿Cuál será su valor, en reales, al final del 3.er año?",
+          "options": [
+            "R$ 20.000,00",
+            "R$ 32.000,00",
+            "R$ 40.000,00",
+            "R$ 25.600,00"
+          ],
+          "explanation": "La depreciación es geométrica: V = 50.000·0,8³ = 50.000·0,512 = 25.600. R$ 20.000,00 trata la pérdida como lineal (3 × 20% del valor inicial, con un 40% restante). R$ 32.000,00 es el valor después de solo 2 años (0,8²). R$ 40.000,00 es el valor después de solo 1 año (0,8¹)."
+        }
+      ]
+    },
+    {
+      "question_id": "728f96d0-e15a-8e1f-7a45-68c29d5477b6",
+      "source_hash": "22b119e184db3272ff5878313ec5c326",
+      "subject": "matematica",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "direct_proportion_recipe",
+      "source": {
+        "prompt": "Uma receita para 4 pessoas usa 450 g de farinha. Quantos gramas são necessários para 14 pessoas, mantendo a proporção?",
+        "options": [
+          "6.300 g",
+          "464 g",
+          "128,57 g",
+          "1.575 g"
+        ],
+        "explanation": "Resolução: 450/4 = 112,50 g por pessoa; 112,50·14 = 1.575 g. O valor correto é 1.575 g. Os demais valores vêm de erros comuns de raciocínio: 464 g resulta de quem somou o número de pessoas à quantidade de farinha; 128,57 g resulta de quem inverteu a proporção (regra de três inversa indevida); 6.300 g resulta de quem multiplicou a quantidade pela nova quantidade de pessoas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A recipe for 4 people uses 450 g of flour. How many grams are needed for 14 people if the proportions stay the same?",
+          "options": [
+            "6,300 g",
+            "464 g",
+            "128.57 g",
+            "1,575 g"
+          ],
+          "explanation": "Solution: 450/4 = 112.50 g per person; 112.50·14 = 1,575 g. The correct value is 1,575 g. The other values come from common reasoning errors: 464 g adds the number of people to the amount of flour; 128.57 g reverses the ratio (incorrectly assumes inverse proportionality); 6,300 g multiplies the amount of flour by the new number of people. Identifying the applicable concept before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una receta para 4 personas usa 450 g de harina. ¿Cuántos gramos se necesitan para 14 personas si se mantiene la proporción?",
+          "options": [
+            "6.300 g",
+            "464 g",
+            "128,57 g",
+            "1.575 g"
+          ],
+          "explanation": "Resolución: 450/4 = 112,50 g por persona; 112,50·14 = 1.575 g. El valor correcto es 1.575 g. Los demás valores se deben a errores comunes de razonamiento: 464 g suma el número de personas a la cantidad de harina; 128,57 g invierte la proporción (aplica indebidamente una regla de tres inversa); 6.300 g multiplica la cantidad de harina por el nuevo número de personas. Identificar qué concepto se aplica antes de calcular ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "72fe7e8c-749a-2669-9867-811ca454ff8d",
+      "source_hash": "fa02aa1fb207a661a10ac046c464e8a2",
+      "subject": "matematica",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Uma cultura de bactérias começa com 500 indivíduos e dobra de tamanho a cada hora. Quantas bactérias existem após 6 horas?",
+        "options": [
+          "64.000 bactérias",
+          "3000 bactérias",
+          "16.000 bactérias",
+          "32.000 bactérias"
+        ],
+        "explanation": "O crescimento é uma PG de razão 2: após 6 horas, 500 · 2⁶ = 500 · 64 = 32.000. O valor 3.000 trata o crescimento como linear (500 · 6). O valor 16.000 usa 2⁵, contando uma hora a menos. O valor 64.000 usa 2⁷, contando uma hora a mais."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A bacterial culture starts with 500 bacteria and doubles in size every hour. How many bacteria are there after 6 hours?",
+          "options": [
+            "64,000 bacteria",
+            "3000 bacteria",
+            "16,000 bacteria",
+            "32,000 bacteria"
+          ],
+          "explanation": "The growth follows a geometric progression with common ratio 2. After 6 hours, 500 · 2⁶ = 500 · 64 = 32,000. The value 3,000 treats growth as linear (500 · 6). The value 16,000 uses 2⁵, counting one hour too few. The value 64,000 uses 2⁷, counting one hour too many."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un cultivo de bacterias comienza con 500 individuos y duplica su tamaño cada hora. ¿Cuántas bacterias hay después de 6 horas?",
+          "options": [
+            "64.000 bactérias",
+            "3000 bactérias",
+            "16.000 bactérias",
+            "32.000 bactérias"
+          ],
+          "explanation": "El crecimiento sigue una progresión geométrica de razón 2. Después de 6 horas, 500 · 2⁶ = 500 · 64 = 32.000. El valor 3.000 trata el crecimiento como lineal (500 · 6). El valor 16.000 usa 2⁵ y cuenta una hora de menos. El valor 64.000 usa 2⁷ y cuenta una hora de más."
+        }
+      ]
+    },
+    {
+      "question_id": "7618621a-8eb5-5aa7-e71f-31a4ef71cae6",
+      "source_hash": "5e151db7a32417b599b4657728b4623e",
+      "subject": "matematica",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Após receber um desconto de 15%, um produto passou a custar R$ 340,00. Qual era o preço original?",
+        "options": [
+          "R$ 355,00",
+          "R$ 391,00",
+          "R$ 2.266,67",
+          "R$ 400,00"
+        ],
+        "explanation": "Com 15% de desconto, o preço pago é 85% do original: 0,85 · P = 340, logo P = 340 ÷ 0,85 = 400. O valor R$ 391,00 acrescenta 15% sobre o preço com desconto, mas a base do desconto era o preço original. O valor R$ 355,00 soma 15 reais, confundindo porcentagem com valor em reais. O valor R$ 2.266,67 divide por 0,15, tomando o desconto como se fosse o preço pago."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "After a 15% discount, a product cost R$ 340.00. What was the original price?",
+          "options": [
+            "R$ 355.00",
+            "R$ 391.00",
+            "R$ 2,266.67",
+            "R$ 400.00"
+          ],
+          "explanation": "With a 15% discount, the price paid is 85% of the original: 0.85 · P = 340, so P = 340 ÷ 0.85 = 400. R$ 391.00 adds 15% to the discounted price, but the discount was based on the original price. R$ 355.00 adds 15 reais, confusing a percentage with an amount in reais. R$ 2,266.67 divides by 0.15, treating the discount as if it were the price paid."
+        },
+        {
+          "locale": "es",
+          "prompt": "Después de un descuento del 15%, un producto pasó a costar R$ 340,00. ¿Cuál era el precio inicial?",
+          "options": [
+            "R$ 355,00",
+            "R$ 391,00",
+            "R$ 2.266,67",
+            "R$ 400,00"
+          ],
+          "explanation": "Con un descuento del 15%, el precio pagado es el 85% del inicial: 0,85 · P = 340, de modo que P = 340 ÷ 0,85 = 400. R$ 391,00 añade 15% al precio con descuento, pero la base del descuento era el precio inicial. R$ 355,00 suma 15 reales y confunde el porcentaje con un importe en reales. R$ 2.266,67 divide entre 0,15 y trata el descuento como si fuera el precio pagado."
+        }
+      ]
+    },
+    {
+      "question_id": "9b440812-9bf8-96e1-7349-89624a36d4a9",
+      "source_hash": "087378e7885f0c91eefb4ef9c848c065",
+      "subject": "matematica",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Em um mapa com escala 1:100.000, a distância entre duas cidades é 12 cm. Qual é a distância real, em quilômetros? (1 km = 100.000 cm)",
+        "options": [
+          "1.200 km",
+          "12 km",
+          "1.200.000 km",
+          "120 km"
+        ],
+        "explanation": "Resolução: 12·100.000 = 1.200.000 cm = 12 km. O valor correto é 12 km. Os demais valores vêm de erros comuns de raciocínio: 1.200 km resulta de quem converteu centímetros em quilômetros dividindo por 1.000 em vez de 100.000; 1.200.000 km resulta de quem informou a distância em centímetros, sem converter; 120 km resulta de quem errou uma casa decimal na conversão (dividiu por 10.000 em vez de 100.000). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "On a map with a scale of 1:100,000, the distance between two cities is 12 cm. What is the actual distance in kilometers? (1 km = 100,000 cm)",
+          "options": [
+            "1,200 km",
+            "12 km",
+            "1,200,000 km",
+            "120 km"
+          ],
+          "explanation": "Solution: 12·100,000 = 1,200,000 cm = 12 km. The correct value is 12 km. The other values come from common reasoning errors: 1,200 km converts centimeters to kilometers by dividing by 1,000 instead of 100,000; 1,200,000 km gives the distance in centimeters without converting; 120 km misplaces the decimal point by one place (dividing by 10,000 instead of 100,000). Identifying the applicable concept before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un mapa con escala 1:100.000, la distancia entre dos ciudades es de 12 cm. ¿Cuál es la distancia real en kilómetros? (1 km = 100.000 cm)",
+          "options": [
+            "1.200 km",
+            "12 km",
+            "1.200.000 km",
+            "120 km"
+          ],
+          "explanation": "Resolución: 12·100.000 = 1.200.000 cm = 12 km. El valor correcto es 12 km. Los demás valores se deben a errores comunes de razonamiento: 1.200 km convierte de centímetros a kilómetros dividiendo entre 1.000 en lugar de 100.000; 1.200.000 km indica la distancia en centímetros sin convertirla; 120 km desplaza la coma un lugar en la conversión (divide entre 10.000 en lugar de 100.000). Identificar qué concepto se aplica antes de calcular ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "9b78b101-2202-f195-aac5-f5ff6b3e7906",
+      "source_hash": "5af258e4695fec0b93d1ec7c6b345c39",
+      "subject": "matematica",
+      "correct_index": 2,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Cinco máquinas iguais produzem 600 peças em 4 dias. Mantido o mesmo ritmo por máquina, quantas peças 8 dessas máquinas produzirão em 6 dias?",
+        "options": [
+          "640 peças",
+          "960 peças",
+          "1440 peças",
+          "900 peças"
+        ],
+        "explanation": "Tanto o número de máquinas quanto o de dias são grandezas diretamente proporcionais à produção. Então 600 · (8/5) · (6/4) = 600 · 1,6 · 1,5 = 1.440 peças. O valor 960 considera só o aumento de máquinas. O valor 900 considera só o aumento de dias. O valor 640 inverte a razão dos dias, tratando-os como inversamente proporcionais."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Five identical machines produce 600 parts in 4 days. If each machine keeps working at the same rate, how many parts will 8 of these machines produce in 6 days?",
+          "options": [
+            "640 parts",
+            "960 parts",
+            "1440 parts",
+            "900 parts"
+          ],
+          "explanation": "Both the number of machines and the number of days are directly proportional to output. Thus 600 · (8/5) · (6/4) = 600 · 1.6 · 1.5 = 1,440 parts. The value 960 accounts only for the increase in machines. The value 900 accounts only for the increase in days. The value 640 reverses the ratio for days, treating them as inversely proportional."
+        },
+        {
+          "locale": "es",
+          "prompt": "Cinco máquinas idénticas producen 600 piezas en 4 días. Si cada máquina mantiene el mismo ritmo, ¿cuántas piezas producirán 8 de esas máquinas en 6 días?",
+          "options": [
+            "640 peças",
+            "960 peças",
+            "1440 peças",
+            "900 peças"
+          ],
+          "explanation": "Tanto el número de máquinas como el de días son magnitudes directamente proporcionales a la producción. Entonces 600 · (8/5) · (6/4) = 600 · 1,6 · 1,5 = 1.440 piezas. El valor 960 solo considera el aumento de máquinas. El valor 900 solo considera el aumento de días. El valor 640 invierte la razón de los días y los trata como inversamente proporcionales."
+        }
+      ]
+    },
+    {
+      "question_id": "d2dad74d-a2bb-3398-75cb-63d677199780",
+      "source_hash": "061133e364625a69ccb426b10a027a89",
+      "subject": "matematica",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Dois dados honestos de seis faces são lançados. Qual é a probabilidade de a soma dos resultados ser 8?",
+        "options": [
+          "5/18",
+          "5/11",
+          "1/6",
+          "5/36"
+        ],
+        "explanation": "O espaço amostral tem 6 × 6 = 36 resultados equiprováveis. Somam 8 os pares (2,6), (3,5), (4,4), (5,3) e (6,2): 5 casos. A probabilidade é 5/36. O valor 5/18 (10/36) dobra o número de casos favoráveis, contando a ordem dos dados duas vezes. O valor 5/11 trata as 11 somas possíveis (2 a 12) como igualmente prováveis, o que não ocorre. O valor 1/6 (6/36) é a probabilidade de soma 7, não 8."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Two fair six-sided dice are rolled. What is the probability that their results add up to 8?",
+          "options": [
+            "5/18",
+            "5/11",
+            "1/6",
+            "5/36"
+          ],
+          "explanation": "The sample space has 6 × 6 = 36 equally likely outcomes. The pairs (2,6), (3,5), (4,4), (5,3), and (6,2) add up to 8, giving 5 favorable outcomes. The probability is 5/36. The value 5/18 (10/36) doubles the number of favorable outcomes by counting the order of the dice twice. The value 5/11 treats the 11 possible sums (2 through 12) as equally likely, which they are not. The value 1/6 (6/36) is the probability of a sum of 7, not 8."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se lanzan dos dados equilibrados de seis caras. ¿Cuál es la probabilidad de que la suma de los resultados sea 8?",
+          "options": [
+            "5/18",
+            "5/11",
+            "1/6",
+            "5/36"
+          ],
+          "explanation": "El espacio muestral tiene 6 × 6 = 36 resultados equiprobables. Suman 8 los pares (2,6), (3,5), (4,4), (5,3) y (6,2), lo que da 5 casos favorables. La probabilidad es 5/36. El valor 5/18 (10/36) duplica el número de casos favorables al contar dos veces el orden de los dados. El valor 5/11 trata las 11 sumas posibles (de 2 a 12) como equiprobables, lo cual no ocurre. El valor 1/6 (6/36) es la probabilidad de una suma de 7, no de 8."
+        }
+      ]
+    },
+    {
+      "question_id": "df2b6202-fd6e-e32b-4a1a-0f15d1d46171",
+      "source_hash": "d6aeef4fbb97c17e73fbb55ac6c29400",
+      "subject": "matematica",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Uma receita usa 3 xícaras de farinha para fazer 8 bolinhos. Mantendo a mesma proporção, quantas xícaras de farinha são necessárias para fazer 36 bolinhos?",
+        "options": [
+          "4,5 xícaras",
+          "31,0 xícaras",
+          "12,0 xícaras",
+          "13,5 xícaras"
+        ],
+        "explanation": "A quantidade de farinha é diretamente proporcional ao número de bolinhos: 3/8 = x/36, logo x = 36·3/8 = 13,5 xícaras. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 12,0 xícaras resulta de dividir 36 por 3, ignorando a proporção com os 8 bolinhos; 4,5 xícaras é só 36/8, esquecendo de multiplicar pelas 3 xícaras; 31,0 xícaras vem de raciocínio aditivo (somar a diferença 28 a 3), que não conserva a proporção."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A recipe uses 3 cups of flour to make 8 small cakes. Keeping the same proportions, how many cups of flour are needed to make 36 small cakes?",
+          "options": [
+            "4.5 cups",
+            "31.0 cups",
+            "12.0 cups",
+            "13.5 cups"
+          ],
+          "explanation": "The amount of flour is directly proportional to the number of small cakes: 3/8 = x/36, so x = 36·3/8 = 13.5 cups. Always check the unit and how the question is interpreted before choosing. The other answers are wrong because 12.0 cups divides 36 by 3 and ignores the ratio involving the 8 small cakes; 4.5 cups gives only 36/8 and omits multiplication by 3 cups; 31.0 cups uses additive reasoning (adding the difference of 28 to 3), which does not preserve the ratio."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una receta usa 3 tazas de harina para hacer 8 pastelitos. Si se mantiene la misma proporción, ¿cuántas tazas de harina se necesitan para hacer 36 pastelitos?",
+          "options": [
+            "4,5 xícaras",
+            "31,0 xícaras",
+            "12,0 xícaras",
+            "13,5 xícaras"
+          ],
+          "explanation": "La cantidad de harina es directamente proporcional al número de pastelitos: 3/8 = x/36, de modo que x = 36·3/8 = 13,5 tazas. Comprueba siempre la unidad y la interpretación del enunciado antes de elegir. Las demás respuestas son incorrectas porque 12,0 tazas divide 36 entre 3 e ignora la proporción con los 8 pastelitos; 4,5 tazas resulta solo de 36/8 y olvida multiplicar por las 3 tazas; 31,0 tazas usa un razonamiento aditivo (sumar la diferencia de 28 a 3), que no conserva la proporción."
+        }
+      ]
+    },
+    {
+      "question_id": "ec32083f-6dc0-54eb-3d46-b4543aaedd5f",
+      "source_hash": "e17cdec88f5efe1f71508bd650d2b291",
+      "subject": "matematica",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Em uma progressão aritmética, o primeiro termo é 5 e a razão é 4. Qual é a soma dos 20 primeiros termos?",
+        "options": [
+          "900",
+          "860",
+          "1720",
+          "810"
+        ],
+        "explanation": "O 20º termo é 5+19·4 = 81. A soma é (5+81)·20/2 = 860. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 1720 esquece de dividir por 2 na fórmula da soma; 900 usa a20=85 (20 razões em vez de 19); 810 calcula (81·20)/2 e omite o primeiro termo na média."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In an arithmetic progression, the first term is 5 and the common difference is 4. What is the sum of the first 20 terms?",
+          "options": [
+            "900",
+            "860",
+            "1720",
+            "810"
+          ],
+          "explanation": "The 20th term is 5+19·4 = 81. The sum is (5+81)·20/2 = 860. Always check the unit and how the question is interpreted before choosing. The other answers are wrong because 1720 omits division by 2 in the sum formula; 900 uses a20=85 (20 increments instead of 19); 810 calculates (81·20)/2 and omits the first term in the average."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una progresión aritmética, el primer término es 5 y la diferencia común es 4. ¿Cuál es la suma de los primeros 20 términos?",
+          "options": [
+            "900",
+            "860",
+            "1720",
+            "810"
+          ],
+          "explanation": "El 20.º término es 5+19·4 = 81. La suma es (5+81)·20/2 = 860. Comprueba siempre la unidad y la interpretación del enunciado antes de elegir. Las demás respuestas son incorrectas porque 1720 olvida dividir entre 2 en la fórmula de la suma; 900 usa a20=85 (20 incrementos en vez de 19); 810 calcula (81·20)/2 y omite el primer término en el promedio."
+        }
+      ]
+    }
+  ]
+}
