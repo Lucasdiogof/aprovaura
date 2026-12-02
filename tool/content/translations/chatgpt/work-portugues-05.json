@@ -1,0 +1,275 @@
+{
+  "batch_id": "work-portugues-05",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Exceção pedagógica registrada por ID. Validação de hash, unicidade, posição do gabarito, completude e proporção de tamanho aplicada.",
+  "count": 6,
+  "translations_count": 12,
+  "skipped": [
+    {
+      "question_id": "92a71624-e1fa-7fa6-95d5-be00d89cf299",
+      "reason": "A explicação original afirma que o predicativo do sujeito exige verbo de ligação. Há predicativos com verbo de ação, inclusive no item vizinho “A plateia saiu emocionada do teatro”. Revisar a explicação sem alterar o gabarito."
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "036b7581-f521-4c66-f252-47fe9f9eaf60",
+      "source_hash": "181dee5b2deb34d854da727376e99da5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Sintaxe",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em \"Os alunos entregaram ao diretor um abaixo-assinado\", o termo \"ao diretor\" exerce a função sintática de",
+        "options": [
+          "objeto direto, pois completa o verbo sem preposição e indica o que foi entregue",
+          "objeto indireto, pois completa o verbo \"entregar\" por meio de preposição",
+          "adjunto adverbial de lugar, pois indica o local para onde o abaixo-assinado foi levado",
+          "complemento nominal, pois completa o sentido de um substantivo da frase"
+        ],
+        "explanation": "\"Entregar\" é transitivo direto e indireto: \"um abaixo-assinado\" é o objeto direto (o que se entrega) e \"ao diretor\", introduzido pela preposição \"a\", é o objeto indireto (a quem). Por que as demais estão erradas: \"objeto direto, pois completa o verbo sem preposição e indica o que foi entregue\": O termo vem com a preposição \"a\"; o objeto direto, nesta frase, é \"um abaixo-assinado\". \"complemento nominal, pois completa o sentido de um substantivo da frase\": Complemento nominal completa substantivo, adjetivo ou advérbio; aqui o termo completa o verbo \"entregaram\". \"adjunto adverbial de lugar, pois indica o local para onde o abaixo-assinado foi levado\": O termo designa o destinatário, não um lugar; a ideia de local seria expressa por algo como \"na sala\"."
+      },
+      "pedagogical_exception": "Frase e trechos analisados preservados em português. Comando, alternativas analíticas e explicação localizados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In “Os alunos entregaram ao diretor um abaixo-assinado,” what is the syntactic function of “ao diretor”?",
+          "options": [
+            "direct object, because it completes the verb without a preposition and identifies what was submitted",
+            "indirect object, because it completes “entregar” by means of a preposition",
+            "adverbial of place, because it identifies where the petition was taken",
+            "nominal complement, because it completes the meaning of a noun in the sentence"
+          ],
+          "explanation": "“Entregar” takes both a direct and an indirect object. “Um abaixo-assinado” is the direct object, indicating what was submitted, and “ao diretor,” introduced by the preposition “a,” is the indirect object, indicating to whom it was submitted. The first option is incorrect because the phrase uses “a,” and the direct object here is “um abaixo-assinado.” A nominal complement completes the meaning of a noun, adjective, or adverb. Here the phrase completes the verb “entregaram.” The option about an adverbial of place is incorrect because the phrase names the recipient. A place would be expressed by a phrase such as “na sala.”"
+        },
+        {
+          "locale": "es",
+          "prompt": "En “Os alunos entregaram ao diretor um abaixo-assinado”, ¿qué función sintáctica cumple “ao diretor”?",
+          "options": [
+            "complemento directo, porque completa el verbo sin preposición e indica qué se entregó",
+            "complemento indirecto, porque completa el verbo “entregar” por medio de una preposición",
+            "complemento circunstancial de lugar, porque indica el lugar al que se llevó la petición",
+            "complemento nominal, porque completa el sentido de un sustantivo de la oración"
+          ],
+          "explanation": "“Entregar” lleva un complemento directo y otro indirecto. “Um abaixo-assinado” es el complemento directo e indica lo que se entregó. “Ao diretor”, introducido por la preposición “a”, es el complemento indirecto e indica a quién. La opción de complemento directo es incorrecta porque el término lleva la preposición “a”, y el complemento directo en esta frase es “um abaixo-assinado”. Un complemento nominal completa el sentido de un sustantivo, un adjetivo o un adverbio. Aquí el término completa el verbo “entregaram”. La opción de complemento circunstancial de lugar es incorrecta porque el término designa al destinatario. Para expresar un lugar se usaría algo como “na sala”."
+        }
+      ]
+    },
+    {
+      "question_id": "16e7c33b-944f-46c2-4961-30435aec6a0f",
+      "source_hash": "d596d29a14682b5587a4c8bb6bfc3e8d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Sintaxe",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em \"Os jurados consideraram brilhante a apresentação da jovem\", o termo \"brilhante\" exerce a função sintática de",
+        "options": [
+          "predicativo do objeto",
+          "adjunto adnominal",
+          "predicativo do sujeito",
+          "complemento nominal"
+        ],
+        "explanation": "Resposta correta («predicativo do objeto»): \"a apresentação da jovem\" é o objeto direto; \"brilhante\" atribui a ele uma qualidade por meio do verbo \"considerar\". Por que as demais estão erradas: «predicativo do sujeito»: o sujeito é \"Os jurados\"; \"brilhante\" qualifica o objeto, não o sujeito. «adjunto adnominal»: não é adjunto adnominal: a qualificação vem por meio do verbo, formando predicado com o objeto. «complemento nominal»: complemento nominal completa o sentido de um nome abstrato e vem com preposição; não é o caso."
+      },
+      "pedagogical_exception": "Frase e trechos analisados preservados em português. Comando, alternativas analíticas e explicação localizados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In “Os jurados consideraram brilhante a apresentação da jovem,” what is the syntactic function of “brilhante”?",
+          "options": [
+            "object complement",
+            "adnominal modifier",
+            "subject complement",
+            "nominal complement"
+          ],
+          "explanation": "The correct answer is object complement. “A apresentação da jovem” is the direct object, and “brilhante” attributes a quality to it through “considerar.” “Subject complement” is incorrect because the subject is “Os jurados” and “brilhante” describes the object. It is not an adnominal modifier because the description comes through the verb and forms a predicate with the object. A nominal complement completes the meaning of an abstract noun and is introduced by a preposition, which does not apply here."
+        },
+        {
+          "locale": "es",
+          "prompt": "En “Os jurados consideraram brilhante a apresentação da jovem”, ¿qué función sintáctica cumple “brilhante”?",
+          "options": [
+            "complemento predicativo del objeto",
+            "modificador adnominal",
+            "complemento predicativo del sujeto",
+            "complemento nominal"
+          ],
+          "explanation": "La respuesta correcta es complemento predicativo del objeto. “A apresentação da jovem” es el complemento directo, y “brilhante” le atribuye una cualidad mediante el verbo “considerar”. “Predicativo del sujeto” es incorrecto porque el sujeto es “Os jurados” y “brilhante” califica al objeto. Tampoco es un modificador adnominal, porque la cualidad se atribuye por medio del verbo y forma una predicación con el objeto. Un complemento nominal completa el sentido de un nombre abstracto y lleva preposición, lo que no ocurre aquí."
+        }
+      ]
+    },
+    {
+      "question_id": "1cfbc675-f42e-1e0c-2029-da2b72c8e1f3",
+      "source_hash": "5fe0e4a34fd93564749823639ff03f5a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Sintaxe",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em 'Os alunos entregaram o trabalho ao professor', os termos 'o trabalho' e 'ao professor' exercem, respectivamente, a função de",
+        "options": [
+          "objeto direto e complemento nominal.",
+          "objeto indireto e objeto direto.",
+          "objeto direto e objeto indireto.",
+          "objeto direto e adjunto adverbial."
+        ],
+        "explanation": "'Entregar' é transitivo direto e indireto: 'o trabalho' completa o verbo sem preposição (objeto direto) e 'ao professor' o completa com a preposição 'a' (objeto indireto). «objeto indireto e objeto direto»: inverte os papéis. «objeto direto e adjunto adverbial» está errada: 'ao professor' é exigido pela regência do verbo, não é circunstância. «objeto direto e complemento nominal» está errada: complemento nominal completa um nome (substantivo, adjetivo), e não um verbo."
+      },
+      "pedagogical_exception": "Frase e trechos analisados preservados em português. Comando, alternativas analíticas e explicação localizados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In “Os alunos entregaram o trabalho ao professor,” what are the respective functions of “o trabalho” and “ao professor”?",
+          "options": [
+            "direct object and nominal complement.",
+            "indirect object and direct object.",
+            "direct object and indirect object.",
+            "direct object and adverbial."
+          ],
+          "explanation": "“Entregar” takes both a direct and an indirect object. “O trabalho” completes the verb without a preposition, making it the direct object. “Ao professor” completes the verb with the preposition “a,” making it the indirect object. “Indirect object and direct object” reverses these roles. “Direct object and adverbial” is incorrect because “ao professor” is required by the verb and does not express a circumstance. “Direct object and nominal complement” is incorrect because a nominal complement completes a noun or adjective rather than a verb."
+        },
+        {
+          "locale": "es",
+          "prompt": "En “Os alunos entregaram o trabalho ao professor”, ¿qué funciones cumplen respectivamente “o trabalho” y “ao professor”?",
+          "options": [
+            "complemento directo y complemento nominal.",
+            "complemento indirecto y complemento directo.",
+            "complemento directo y complemento indirecto.",
+            "complemento directo y complemento circunstancial."
+          ],
+          "explanation": "“Entregar” lleva un complemento directo y otro indirecto. “O trabalho” completa el verbo sin preposición y es el complemento directo. “Ao professor” lo completa con la preposición “a” y es el complemento indirecto. “Complemento indirecto y complemento directo” invierte las funciones. “Complemento directo y complemento circunstancial” es incorrecta porque “ao professor” viene exigido por el régimen del verbo y no expresa una circunstancia. “Complemento directo y complemento nominal” es incorrecta porque el complemento nominal completa un sustantivo o un adjetivo, no un verbo."
+        }
+      ]
+    },
+    {
+      "question_id": "5c4bb113-7863-9f41-f53b-a18b9c1c10ca",
+      "source_hash": "c875009226951c82d66b43c295455ee9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Sintaxe",
+      "correct_index": 0,
+      "source": {
+        "prompt": "No período 'Disse que viria, mas não apareceu', a oração 'que viria' classifica-se como",
+        "options": [
+          "oração subordinada substantiva objetiva direta, que completa o verbo 'disse'.",
+          "oração subordinada adjetiva restritiva, que restringe um substantivo anterior.",
+          "oração subordinada adverbial concessiva, que indica oposição.",
+          "oração coordenada sindética adversativa, introduzida por 'mas'."
+        ],
+        "explanation": "'Que viria' completa o verbo 'dizer' (disse o quê?) e equivale a um substantivo na função de objeto direto. A adversativa é a oração seguinte, 'mas não apareceu'. Não há ideia de concessão nem termo antecedente que a oração caracterize, como exigiria a adjetiva."
+      },
+      "pedagogical_exception": "Frase e trechos analisados preservados em português. Comando, alternativas analíticas e explicação localizados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In “Disse que viria, mas não apareceu,” how is the clause “que viria” classified?",
+          "options": [
+            "subordinate noun clause functioning as the direct object of “disse.”",
+            "restrictive relative clause that limits the reference of a preceding noun.",
+            "subordinate concessive adverbial clause that indicates opposition.",
+            "coordinated adversative clause introduced by “mas.”"
+          ],
+          "explanation": "“Que viria” completes the verb “dizer” by answering “disse o quê?” It functions like a noun in the role of direct object. The adversative clause is the next one, “mas não apareceu.” There is no concessive sense and no antecedent for the clause to describe, as a relative clause would require."
+        },
+        {
+          "locale": "es",
+          "prompt": "En “Disse que viria, mas não apareceu”, ¿cómo se clasifica la oración “que viria”?",
+          "options": [
+            "subordinada sustantiva de complemento directo, que completa el verbo “disse”.",
+            "subordinada adjetiva restrictiva, que delimita el sentido de un sustantivo anterior.",
+            "subordinada adverbial concesiva, que indica oposición.",
+            "coordinada adversativa, introducida por “mas”."
+          ],
+          "explanation": "“Que viria” completa el verbo “dizer” y responde a “disse o quê?”. Equivale a un sustantivo que funciona como complemento directo. La oración adversativa es la siguiente, “mas não apareceu”. No hay una idea de concesión ni un antecedente al que la oración caracterice, como exigiría una subordinada adjetiva."
+        }
+      ]
+    },
+    {
+      "question_id": "8df2c0e3-06e3-bd27-3d48-2292bd214291",
+      "source_hash": "220fc7a0578b29247b1ab8e1466c7f35",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Sintaxe",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em 'Choveu muito durante a madrugada', quanto à classificação do sujeito, trata-se de",
+        "options": [
+          "sujeito simples, representado pelo termo 'a madrugada', no fim da frase.",
+          "oração sem sujeito, pois o verbo indica fenômeno da natureza.",
+          "sujeito indeterminado, pois não se sabe quem choveu.",
+          "sujeito oculto, que se recupera pelo contexto da frase."
+        ],
+        "explanation": "Verbos que indicam fenômenos da natureza são impessoais e formam oração sem sujeito. 'A madrugada' faz parte de adjunto adverbial de tempo; não há sujeito oculto a recuperar, nem agente desconhecido, como no sujeito indeterminado."
+      },
+      "pedagogical_exception": "Frase e trechos analisados preservados em português. Comando, alternativas analíticas e explicação localizados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "How is the subject classified in the sentence “Choveu muito durante a madrugada”?",
+          "options": [
+            "simple subject, represented by “a madrugada” at the end of the sentence.",
+            "subjectless clause, because the verb describes a natural phenomenon.",
+            "indefinite subject, because it is unknown who rained.",
+            "implicit subject, which can be recovered from the context."
+          ],
+          "explanation": "Verbs describing natural phenomena are impersonal and form clauses without a subject. “A madrugada” is part of an adverbial of time. There is no implicit subject to recover and no unidentified agent of the kind found with an indefinite subject."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cómo se clasifica el sujeto en la oración “Choveu muito durante a madrugada”?",
+          "options": [
+            "sujeto simple, representado por “a madrugada” al final de la frase.",
+            "oración sin sujeto, porque el verbo indica un fenómeno natural.",
+            "sujeto indeterminado, porque no se sabe quién llovió.",
+            "sujeto tácito, que se puede recuperar del contexto."
+          ],
+          "explanation": "Los verbos que indican fenómenos naturales son impersonales y forman oraciones sin sujeto. “A madrugada” forma parte de un complemento circunstancial de tiempo. No hay un sujeto tácito que se pueda recuperar ni un agente desconocido como en el caso de un sujeto indeterminado."
+        }
+      ]
+    },
+    {
+      "question_id": "db1a51bb-79be-306e-f71e-a9296d101a5f",
+      "source_hash": "7e493ffe2d49b50c9c3d1b8dfaaa3c02",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Sintaxe",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em 'A plateia saiu emocionada do teatro', o termo 'emocionada' exerce a função de",
+        "options": [
+          "objeto direto, pois completa o sentido do verbo 'sair'.",
+          "adjunto adnominal, pois caracteriza o substantivo 'teatro'.",
+          "adjunto adverbial de lugar, pois indica o ponto de saída.",
+          "predicativo do sujeito, pois atribui um estado à 'plateia'."
+        ],
+        "explanation": "'Emocionada' concorda com 'plateia' e informa o estado dela ao sair: predicativo do sujeito. Não concorda com 'teatro', 'sair' não pede objeto direto e o lugar é indicado por 'do teatro', não por 'emocionada'."
+      },
+      "pedagogical_exception": "Frase e trechos analisados preservados em português. Comando, alternativas analíticas e explicação localizados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In “A plateia saiu emocionada do teatro,” what is the function of “emocionada”?",
+          "options": [
+            "direct object, because it completes the meaning of the verb “sair.”",
+            "adnominal modifier, because it describes the noun “teatro.”",
+            "adverbial of place, because it indicates the point of departure.",
+            "subject complement, because it describes the state of the “plateia.”"
+          ],
+          "explanation": "“Emocionada” agrees with “plateia” and indicates its emotional state when leaving. It is a subject complement. It does not agree with “teatro,” “sair” takes no direct object, and “do teatro” describes the place from which the audience left."
+        },
+        {
+          "locale": "es",
+          "prompt": "En “A plateia saiu emocionada do teatro”, ¿qué función cumple “emocionada”?",
+          "options": [
+            "complemento directo, porque completa el sentido del verbo “sair”.",
+            "modificador adnominal, porque caracteriza el sustantivo “teatro”.",
+            "complemento circunstancial de lugar, porque indica el punto de partida.",
+            "complemento predicativo del sujeto, porque atribuye un estado a la “plateia”."
+          ],
+          "explanation": "“Emocionada” concuerda con “plateia” e indica su estado al salir. Es un complemento predicativo del sujeto. No concuerda con “teatro”, “sair” no lleva complemento directo y el lugar de salida se indica con “do teatro”."
+        }
+      ]
+    }
+  ]
+}
