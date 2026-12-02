@@ -1,0 +1,381 @@
+{
+  "batch_id": "work-tech-bi-c",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "count": 9,
+  "translations_count": 18,
+  "notes": "EN/ES produzidos no Work. Campos, ordem e hashes conferidos; revisão independente pendente.",
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "c34e50df-3a1c-bd70-6bfe-d71d534b7451",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "8f3ff0fb77ca0830e98b75e161d46ee6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma empresa guarda arquivos de logs, imagens e planilhas em formato bruto e define a estrutura somente no momento da consulta (schema-on-read). Em contraste, o data warehouse tradicional",
+        "options": [
+          "exige estrutura definida antes da carga (schema-on-write), com dados já tratados",
+          "armazena dados não estruturados, como imagens e áudios, sem usar tabelas",
+          "dispensa definição de estrutura e guarda arquivos brutos, como logs e imagens, sem tratamento",
+          "processa dados em tempo real, sem manter histórico para as consultas analíticas"
+        ],
+        "explanation": "O data lake adota schema-on-read, aplicando a estrutura na leitura; o data warehouse tradicional usa schema-on-write, carregando dados já limpos e modelados, o que favorece consultas analíticas consistentes. Dispensar estrutura descreve o lake, não o warehouse. O warehouse atende sobretudo dados estruturados, e sua função é justamente manter histórico para análise."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company stores log files, images, and spreadsheets in raw form and defines their structure only when they are queried (schema-on-read). By contrast, a traditional data warehouse",
+          "options": [
+            "requires the structure to be defined before loading (schema-on-write), with data that have already been processed",
+            "stores unstructured data, such as images and audio, without using tables",
+            "dispenses with a defined structure and stores raw files, such as logs and images, without processing",
+            "processes data in real time without keeping history for analytical queries"
+          ],
+          "explanation": "A data lake uses schema-on-read, applying the structure when data are read. A traditional data warehouse uses schema-on-write, loading data that have already been cleaned and modeled. This supports consistent analytical queries. Dispensing with a predefined structure describes the lake, rather than the warehouse. The warehouse serves mainly structured data and is specifically designed to retain history for analysis."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa guarda archivos de registro, imágenes y hojas de cálculo en formato bruto y define su estructura solo al consultarlos (schema-on-read). En cambio, un almacén de datos tradicional",
+          "options": [
+            "requiere definir la estructura antes de la carga (schema-on-write), con datos ya procesados",
+            "almacena datos no estructurados, como imágenes y audios, sin usar tablas",
+            "prescinde de una estructura definida y guarda archivos en bruto, como registros e imágenes, sin procesarlos",
+            "procesa datos en tiempo real sin mantener un historial para consultas analíticas"
+          ],
+          "explanation": "Un lago de datos utiliza schema-on-read, es decir, aplica la estructura al leer los datos. El almacén de datos tradicional utiliza schema-on-write y carga datos ya depurados y modelados, lo que favorece consultas analíticas consistentes. Prescindir de una estructura previa describe al lago y no al almacén. El almacén sirve principalmente a datos estructurados y su función es precisamente mantener un historial para el análisis."
+        }
+      ]
+    },
+    {
+      "question_id": "cc0e8c73-0726-4116-dce8-188ad20cdb30",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "a9f9a7128dfc8e83381ac10f5a921898",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "No processo KDD (descoberta de conhecimento em bases de dados) descrito por Fayyad, com as etapas seleção, pré-processamento, transformação, mineração e interpretação/avaliação, qual etapa vem imediatamente antes da mineração de dados propriamente dita?",
+        "options": [
+          "Seleção do conjunto de dados-alvo a partir das bases disponíveis.",
+          "Interpretação e avaliação dos padrões encontrados pelo analista.",
+          "Limpeza dos dados, com tratamento de ruídos e valores ausentes.",
+          "Transformação dos dados, com normalização e redução de dimensões."
+        ],
+        "explanation": "No modelo de cinco etapas, a ordem é seleção, pré-processamento, transformação, mineração e interpretação/avaliação. Assim, a transformação (normalização, redução de dimensões) é a etapa imediatamente anterior à mineração. A interpretação e avaliação dos padrões vêm depois da mineração, pois dependem dos padrões já encontrados. A limpeza de ruídos e valores ausentes é o pré-processamento, que precede a transformação, mas não é a etapa adjacente. A seleção do conjunto-alvo é a primeira etapa do processo, bem distante da mineração."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In Fayyad's KDD (knowledge discovery in databases) process, which comprises selection, preprocessing, transformation, mining, and interpretation/evaluation, which step comes immediately before data mining itself?",
+          "options": [
+            "Selection of the target dataset from the available databases.",
+            "Interpretation and evaluation of the patterns found by the analyst.",
+            "Data cleaning, including handling noise and missing values.",
+            "Data transformation, including normalization and dimensionality reduction."
+          ],
+          "explanation": "In the five-step model, the order is selection, preprocessing, transformation, mining, and interpretation/evaluation. Therefore, transformation (normalization and dimensionality reduction) is the step immediately before mining. Interpreting and evaluating patterns comes after mining, because the patterns must already have been found. Cleaning noise and handling missing values belong to preprocessing, which precedes transformation but does not immediately precede mining. Selecting the target dataset is the first step, well before mining."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el proceso KDD (descubrimiento de conocimiento en bases de datos) descrito por Fayyad, con las etapas de selección, preprocesamiento, transformación, minería e interpretación/evaluación, ¿qué etapa viene inmediatamente antes de la minería de datos propiamente dicha?",
+          "options": [
+            "Selección del conjunto de datos objetivo a partir de las bases disponibles.",
+            "Interpretación y evaluación de los patrones encontrados por el analista.",
+            "Limpieza de los datos, con tratamiento del ruido y de los valores faltantes.",
+            "Transformación de los datos, con normalización y reducción de la dimensionalidad."
+          ],
+          "explanation": "En el modelo de cinco etapas, el orden es selección, preprocesamiento, transformación, minería e interpretación/evaluación. Así, la transformación (normalización y reducción de la dimensionalidad) es la etapa inmediatamente anterior a la minería. La interpretación y evaluación de los patrones vienen después de la minería porque dependen de que ya se hayan encontrado los patrones. La limpieza del ruido y el tratamiento de los valores faltantes corresponden al preprocesamiento, que precede a la transformación y no inmediatamente a la minería. La selección del conjunto objetivo es la primera etapa del proceso, mucho antes de la minería."
+        }
+      ]
+    },
+    {
+      "question_id": "cd291f20-3267-53fb-52fb-cee2dcfad8b1",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "b50c407134fd6c02963ae15d2c54cd60",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma variável 'cor do veículo' (azul, preto, branco) é nominal e será usada em um algoritmo que trabalha com distâncias numéricas. Para não induzir uma ordem artificial entre as cores, o pré-processamento mais adequado é",
+        "options": [
+          "codificação one-hot, com uma coluna binária para cada categoria",
+          "codificar as cores como 1, 2 e 3 em uma única coluna numérica",
+          "remover a variável quando ela for do tipo categórico",
+          "substituir a cor pela média de todos os valores numéricos da base"
+        ],
+        "explanation": "Em variáveis nominais, a codificação one-hot cria colunas 0/1 que evitam relações de ordem ou distância entre categorias. Rotular como 1, 2, 3 sugere que branco está 'mais longe' de azul do que preto, o que não existe. A média de valores numéricos não representa uma cor. Excluir toda variável categórica descarta informação potencialmente útil."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A nominal variable, \"vehicle color\" (blue, black, white), will be used in an algorithm that works with numerical distances. What preprocessing method is best for avoiding an artificial order among the colors?",
+          "options": [
+            "one-hot encoding, with one binary column per category",
+            "encoding the colors as 1, 2, and 3 in a single numerical column",
+            "removing the variable when it is categorical",
+            "replacing the color with the mean of all numerical values in the dataset"
+          ],
+          "explanation": "For nominal variables, one-hot encoding creates 0/1 columns that avoid imposing order or artificial distances among categories. Using the labels 1, 2, and 3 suggests that white is \"farther\" from blue than black is, although no such relationship exists. The mean of numerical values does not represent a color. Excluding every categorical variable discards potentially useful information."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una variable nominal, \"color del vehículo\" (azul, negro, blanco), se usará en un algoritmo que trabaja con distancias numéricas. ¿Qué preprocesamiento es el más adecuado para evitar un orden artificial entre los colores?",
+          "options": [
+            "codificación one-hot, con una columna binaria por categoría",
+            "codificar los colores como 1, 2 y 3 en una sola columna numérica",
+            "eliminar la variable cuando sea categórica",
+            "sustituir el color por la media de todos los valores numéricos de la base"
+          ],
+          "explanation": "Para las variables nominales, la codificación one-hot crea columnas de 0/1 que evitan imponer un orden o distancias artificiales entre categorías. Etiquetar con 1, 2 y 3 sugiere que el blanco está \"más lejos\" del azul que el negro, aunque esa relación no existe. La media de los valores numéricos no representa un color. Excluir toda variable categórica descarta información potencialmente útil."
+        }
+      ]
+    },
+    {
+      "question_id": "d0bdcbd4-306c-39d6-6cb9-bb8961d001cf",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "eb304b6c56132c31ab1425cac1b2da2f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em uma análise exploratória, os valores de uma variável têm primeiro quartil Q1 = 20 e terceiro quartil Q3 = 40. Pelo critério do intervalo interquartil (1,5 × IQR), qual é o limite superior acima do qual um valor é sinalizado como possível outlier?",
+        "options": [
+          "80",
+          "70",
+          "55",
+          "60"
+        ],
+        "explanation": "IQR = Q3 − Q1 = 20. O limite superior é Q3 + 1,5 × IQR = 40 + 30 = 70. O valor 60 vem de somar apenas 1 × IQR a Q3. O valor 55 resulta de somar 0,75 × IQR, e 80 de usar 2 × IQR. Em todos os casos o multiplicador do critério foi trocado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In an exploratory analysis, the values of a variable have a first quartile of Q1 = 20 and a third quartile of Q3 = 40. Under the interquartile range rule (1.5 × IQR), what is the upper threshold above which a value is flagged as a possible outlier?",
+          "options": [
+            "80",
+            "70",
+            "55",
+            "60"
+          ],
+          "explanation": "IQR = Q3 − Q1 = 20. The upper threshold is Q3 + 1.5 × IQR = 40 + 30 = 70. The value 60 comes from adding just 1 × IQR to Q3. The value 55 comes from adding 0.75 × IQR, and 80 comes from using 2 × IQR. In each case, the rule's multiplier was changed."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un análisis exploratorio, los valores de una variable tienen un primer cuartil Q1 = 20 y un tercer cuartil Q3 = 40. Según el criterio del rango intercuartílico (1,5 × IQR), ¿cuál es el límite superior por encima del cual se marca un valor como posible valor atípico?",
+          "options": [
+            "80",
+            "70",
+            "55",
+            "60"
+          ],
+          "explanation": "IQR = Q3 − Q1 = 20. El límite superior es Q3 + 1,5 × IQR = 40 + 30 = 70. El valor 60 resulta de sumar solo 1 × IQR a Q3. El valor 55 resulta de sumar 0,75 × IQR, y 80 de usar 2 × IQR. En todos esos casos se cambió el multiplicador del criterio."
+        }
+      ]
+    },
+    {
+      "question_id": "d69a4b22-c352-69de-9daa-28624ece48a7",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "33d403cd61bc70d8468872331ed22035",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em um data warehouse, qual é a diferença essencial entre o processamento OLTP e o OLAP?",
+        "options": [
+          "OLTP registra transações correntes; OLAP apoia análises sobre histórico.",
+          "OLTP trabalha só com dados não estruturados; OLAP trabalha só com dados estruturados.",
+          "OLTP consolida dados históricos para análise; OLAP registra as transações do dia a dia.",
+          "OLTP é a tecnologia dos bancos relacionais; OLAP é a dos bancos NoSQL."
+        ],
+        "explanation": "OLTP atende operações (vendas, cadastros) com muitas transações curtas; OLAP serve a consultas analíticas (drill-down, roll-up, slice) sobre dados históricos agregados. A opção que inverte os papéis está errada. A divisão entre estruturados e não estruturados não define a diferença. Associar OLTP a bancos relacionais e OLAP a NoSQL também é incorreto: ambos podem usar diferentes tecnologias de armazenamento."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a data warehouse context, what is the essential difference between OLTP and OLAP processing?",
+          "options": [
+            "OLTP records current transactions. OLAP supports analysis of historical data.",
+            "OLTP works only with unstructured data. OLAP works only with structured data.",
+            "OLTP consolidates historical data for analysis. OLAP records day-to-day transactions.",
+            "OLTP is the technology of relational databases. OLAP is the technology of NoSQL databases."
+          ],
+          "explanation": "OLTP supports operations (sales, registrations) with many short transactions. OLAP serves analytical queries (drill-down, roll-up, slice) over aggregated historical data. The option that reverses the roles is wrong. Dividing data into structured and unstructured does not define the difference. Associating OLTP with relational databases and OLAP with NoSQL is also incorrect: both can use different storage technologies."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el contexto de un almacén de datos, ¿cuál es la diferencia esencial entre el procesamiento OLTP y el OLAP?",
+          "options": [
+            "OLTP registra transacciones actuales. OLAP admite análisis de datos históricos.",
+            "OLTP solo trabaja con datos no estructurados. OLAP solo trabaja con datos estructurados.",
+            "OLTP consolida datos históricos para el análisis. OLAP registra las transacciones diarias.",
+            "OLTP es la tecnología de las bases relacionales. OLAP es la de las bases NoSQL."
+          ],
+          "explanation": "OLTP atiende operaciones (ventas, registros) mediante muchas transacciones cortas. OLAP sirve para consultas analíticas (drill-down, roll-up, slice) sobre datos históricos agregados. La opción que invierte las funciones es incorrecta. La distinción entre datos estructurados y no estructurados no define la diferencia. Asociar OLTP con bases de datos relacionales y OLAP con NoSQL también es incorrecto: ambos pueden usar distintas tecnologías de almacenamiento."
+        }
+      ]
+    },
+    {
+      "question_id": "e46f35e0-fc65-ab07-a49a-8408332c5a83",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "b76f0ac1416314b76faa8d1cb76800c3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Sobre tarefas de mineração de dados, é correto afirmar que",
+        "options": [
+          "classificação e agrupamento são tarefas descritivas, pois ambas dispensam o uso de um conjunto de treinamento",
+          "regras de associação e agrupamento são tarefas descritivas, enquanto classificação e regressão são preditivas",
+          "regressão e regras de associação são tarefas preditivas, pois ambas estimam valores futuros de uma variável-alvo",
+          "agrupamento é uma tarefa preditiva, pois exige que cada registro tenha uma classe rotulada previamente"
+        ],
+        "explanation": "Tarefas descritivas (associação, agrupamento) revelam padrões na base sem variável-alvo; as preditivas (classificação, regressão) usam exemplos com resposta conhecida para prever a de novos casos. Classificação não é descritiva e depende de treino rotulado. Regras de associação não preveem variável-alvo. Agrupamento não usa rótulos prévios, justamente por ser não supervisionado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which statement about data mining tasks is correct?",
+          "options": [
+            "Classification and clustering are descriptive tasks because both do without a training set.",
+            "Association rules and clustering are descriptive tasks, while classification and regression are predictive.",
+            "Regression and association rules are predictive tasks because both estimate future values of a target variable.",
+            "Clustering is a predictive task because each record must have a class label beforehand."
+          ],
+          "explanation": "Descriptive tasks (association, clustering) reveal patterns in the dataset without a target variable. Predictive tasks (classification, regression) use examples with known answers to predict the answers for new cases. Classification is not descriptive and relies on labeled training data. Association rules do not predict a target variable. Clustering does not use preexisting labels precisely because it is unsupervised."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué afirmación sobre las tareas de minería de datos es correcta?",
+          "options": [
+            "La clasificación y el agrupamiento son tareas descriptivas porque ambas prescinden de un conjunto de entrenamiento.",
+            "Las reglas de asociación y el agrupamiento son tareas descriptivas, mientras que la clasificación y la regresión son predictivas.",
+            "La regresión y las reglas de asociación son tareas predictivas porque ambas estiman valores futuros de una variable objetivo.",
+            "El agrupamiento es una tarea predictiva porque exige que cada registro tenga una clase etiquetada de antemano."
+          ],
+          "explanation": "Las tareas descriptivas (asociación, agrupamiento) revelan patrones en la base sin una variable objetivo. Las predictivas (clasificación, regresión) usan ejemplos con respuestas conocidas para predecir la respuesta de casos nuevos. La clasificación no es descriptiva y depende de un entrenamiento con etiquetas. Las reglas de asociación no predicen una variable objetivo. El agrupamiento no usa etiquetas previas precisamente porque es no supervisado."
+        }
+      ]
+    },
+    {
+      "question_id": "e4ba779b-b2dd-3b98-eb7b-c5272737ffcf",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "7e1c694c6528cbd6914d34f057cd2b85",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em uma análise com centenas de atributos correlacionados, qual técnica cria poucas novas variáveis não correlacionadas que preservam grande parte da variância dos dados?",
+        "options": [
+          "Análise de componentes principais (PCA).",
+          "Validação cruzada estratificada.",
+          "Regras de associação com suporte mínimo.",
+          "Imputação pela moda do atributo."
+        ],
+        "explanation": "A PCA projeta os dados em componentes ortogonais ordenados pela variância explicada, reduzindo a dimensionalidade com pouca perda de informação. Regras de associação encontram co-ocorrências. A imputação preenche ausentes. A validação cruzada é método de avaliação de modelos, não de transformação de atributos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In an analysis with hundreds of correlated features, which technique creates a small number of new, uncorrelated variables that preserve much of the data's variance?",
+          "options": [
+            "Principal component analysis (PCA).",
+            "Stratified cross-validation.",
+            "Association rules with minimum support.",
+            "Imputation using the mode of the feature."
+          ],
+          "explanation": "PCA projects the data onto orthogonal components ordered by explained variance, reducing dimensionality with little loss of information. Association rules identify co-occurrences. Imputation fills in missing values. Cross-validation is a method for evaluating models and does not transform features."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un análisis con cientos de atributos correlacionados, ¿qué técnica crea unas pocas variables nuevas no correlacionadas que conservan gran parte de la varianza de los datos?",
+          "options": [
+            "Análisis de componentes principales (PCA).",
+            "Validación cruzada estratificada.",
+            "Reglas de asociación con soporte mínimo.",
+            "Imputación mediante la moda del atributo."
+          ],
+          "explanation": "El PCA proyecta los datos en componentes ortogonales ordenados por varianza explicada, lo que reduce la dimensionalidad con poca pérdida de información. Las reglas de asociación encuentran ocurrencias conjuntas. La imputación rellena los valores faltantes. La validación cruzada es un método de evaluación de modelos y no transforma los atributos."
+        }
+      ]
+    },
+    {
+      "question_id": "f41bf002-bb1d-af15-583b-9c88e42b583b",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "5337d78693c1a74760e77adf4dfcbc44",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Qual técnica é a mais indicada para identificar transações bancárias fora do padrão histórico de um cliente, quando quase não há exemplos rotulados de fraude?",
+        "options": [
+          "Detecção de anomalias, que modela o padrão normal e sinaliza desvios.",
+          "Classificação supervisionada, que exige muitos exemplos rotulados de cada classe.",
+          "Regras de associação, que revelam itens comprados juntos com frequência.",
+          "Estatística descritiva agregada, que resume o histórico em médias mensais."
+        ],
+        "explanation": "Com pouquíssimos rótulos, abordagens não supervisionadas ou semissupervisionadas de detecção de anomalias aprendem o padrão normal e destacam desvios. Regras de associação descrevem co-ocorrência de itens, não desvio. A classificação supervisionada depende de muitos exemplos de cada classe, que aqui não existem para fraude. A estatística descritiva agregada apenas resume o histórico e não sinaliza transações individuais fora do padrão."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which technique is most appropriate for identifying banking transactions that depart from a customer's historical pattern when almost no labeled examples of fraud are available?",
+          "options": [
+            "Anomaly detection, which models normal behavior and flags deviations.",
+            "Supervised classification, which requires many labeled examples of each class.",
+            "Association rules, which reveal items frequently bought together.",
+            "Aggregate descriptive statistics, which summarize historical data in monthly averages."
+          ],
+          "explanation": "With very few labels, unsupervised or semi-supervised anomaly detection approaches learn normal patterns and flag deviations. Association rules describe which items occur together, rather than deviations. Supervised classification requires many examples of each class, which are not available for fraud in this case. Aggregate descriptive statistics only summarize the history and do not flag individual transactions outside the normal pattern."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué técnica es la más adecuada para identificar transacciones bancarias que se apartan del patrón histórico de un cliente, cuando casi no hay ejemplos etiquetados de fraude?",
+          "options": [
+            "Detección de anomalías, que modela el patrón normal y señala las desviaciones.",
+            "Clasificación supervisada, que exige muchos ejemplos etiquetados de cada clase.",
+            "Reglas de asociación, que revelan elementos comprados juntos con frecuencia.",
+            "Estadística descriptiva agregada, que resume el historial en medias mensuales."
+          ],
+          "explanation": "Con muy pocas etiquetas, los enfoques no supervisados o semisupervisados de detección de anomalías aprenden el patrón normal y destacan las desviaciones. Las reglas de asociación describen ocurrencias conjuntas de elementos, no desviaciones. La clasificación supervisada depende de muchos ejemplos de cada clase, que en este caso no existen para el fraude. La estadística descriptiva agregada solo resume el historial y no señala transacciones individuales que se salen del patrón."
+        }
+      ]
+    },
+    {
+      "question_id": "f5e1d45c-a26c-2dc4-3b1c-c12ccc9c6a1a",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "64ce40dcd7fe399d772ef78a9c332f88",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Na mineração de regras de associação, o que mede o suporte (support) de um conjunto de itens?",
+        "options": [
+          "A probabilidade de o consequente ocorrer dado que o antecedente ocorreu.",
+          "O número de grupos distintos formados a partir das transações.",
+          "A razão entre a confiança da regra e a frequência esperada do consequente.",
+          "A proporção de transações da base em que o conjunto de itens aparece."
+        ],
+        "explanation": "Suporte = transações contendo o conjunto / total de transações; serve para descartar padrões raros. A probabilidade condicional do consequente dado o antecedente é a confiança. A razão entre confiança e frequência do consequente é o lift. Contar grupos refere-se a agrupamento (clustering), outra tarefa de mineração."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In association rule mining, what does the support of an itemset measure?",
+          "options": [
+            "The probability that the consequent occurs given that the antecedent occurred.",
+            "The number of distinct groups formed from the transactions.",
+            "The ratio of the rule's confidence to the expected frequency of the consequent.",
+            "The proportion of transactions in the dataset in which the itemset appears."
+          ],
+          "explanation": "Support = transactions containing the itemset / total transactions. It is used to discard rare patterns. The conditional probability of the consequent given the antecedent is confidence. The ratio of confidence to the frequency of the consequent is lift. Counting groups relates to clustering, a different data mining task."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la minería de reglas de asociación, ¿qué mide el soporte (support) de un conjunto de elementos?",
+          "options": [
+            "La probabilidad de que ocurra el consecuente dado que ocurrió el antecedente.",
+            "El número de grupos distintos formados a partir de las transacciones.",
+            "El cociente entre la confianza de la regla y la frecuencia esperada del consecuente.",
+            "La proporción de transacciones de la base en las que aparece el conjunto de elementos."
+          ],
+          "explanation": "Soporte = transacciones que contienen el conjunto / total de transacciones. Sirve para descartar patrones poco frecuentes. La probabilidad condicional del consecuente dado el antecedente es la confianza. El cociente entre la confianza y la frecuencia del consecuente es el lift. Contar grupos corresponde al agrupamiento (clustering), otra tarea de minería."
+        }
+      ]
+    }
+  ]
+}
