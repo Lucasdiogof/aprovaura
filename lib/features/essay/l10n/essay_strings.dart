@@ -431,26 +431,28 @@ class EssayStrings {
     AppLanguage.spanish => 'Intentar corregir de nuevo',
   };
 
-  String get evaluationDailyLimit => switch (language) {
+  String get evaluationTooFrequent => switch (language) {
     AppLanguage.portuguese =>
-      'Você atingiu o limite de correções de hoje. Tente novamente amanhã.',
+      'Aguarde alguns instantes antes de enviar outra correção. Seu texto '
+          'está salvo.',
     AppLanguage.english =>
-      "You've reached today's marking limit. Try again tomorrow.",
+      'Please wait a moment before requesting another marking. Your text '
+          'is saved.',
     AppLanguage.spanish =>
-      'Alcanzaste el límite de correcciones de hoy. Intenta de nuevo '
-          'mañana.',
+      'Espera unos instantes antes de pedir otra corrección. Tu texto está '
+          'guardado.',
   };
 
   String get evaluationUnavailable => switch (language) {
     AppLanguage.portuguese =>
-      'Não foi possível corrigir sua redação agora. Seu texto está salvo. '
-          'Tente novamente em alguns instantes.',
+      'Muitas correções agora. Seu texto está salvo; tente novamente em '
+          'alguns minutos.',
     AppLanguage.english =>
-      "We couldn't mark your essay right now. Your text is saved. Please "
-          'try again in a few moments.',
+      'Lots of essays are being marked right now. Your text is saved; '
+          'please try again in a few minutes.',
     AppLanguage.spanish =>
-      'No fue posible corregir tu redacción ahora. Tu texto está guardado. '
-          'Inténtalo de nuevo en unos instantes.',
+      'Muchas correcciones en este momento. Tu texto está guardado; '
+          'inténtalo de nuevo en unos minutos.',
   };
 
   String get evaluationInvalidOutput => switch (language) {

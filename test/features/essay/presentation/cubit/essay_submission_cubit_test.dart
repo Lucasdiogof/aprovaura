@@ -111,7 +111,7 @@ void main() {
       when(() => repository.requestEvaluation('s1')).thenAnswer(
         (_) async => const Error(
           EssayEvaluationFailureWrapper(
-            EssayEvaluationFailure.dailyLimitReached,
+            EssayEvaluationFailure.tooFrequent,
           ),
         ),
       );
@@ -120,7 +120,7 @@ void main() {
       await Future<void>.delayed(const Duration(milliseconds: 200));
 
       final state = cubit.state as EssaySubmissionLoaded;
-      expect(state.failure, EssayEvaluationFailure.dailyLimitReached);
+      expect(state.failure, EssayEvaluationFailure.tooFrequent);
       // The attempt itself is untouched -- only the marking did not run.
       expect(state.submission.status, EssaySubmissionStatus.submitted);
       await cubit.close();

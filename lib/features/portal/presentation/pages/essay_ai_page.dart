@@ -593,9 +593,9 @@ class _EssayAiPageState extends State<EssayAiPage> {
                 const SizedBox(height: 16),
                 Text(
                   t(
-                    'O limite de 3 correções por aluno por dia é compartilhado entre os provedores. Falha dos dois provedores não consome o limite e a redação fica salva. Alterações valem na hora e ficam na auditoria.',
-                    'The limit of 3 corrections per student per day is shared across providers. If both providers fail the limit is not consumed and the essay stays saved. Changes apply immediately and are audited.',
-                    'El límite de 3 correcciones por alumno al día se comparte entre proveedores. Si ambos fallan no se consume el límite y la redacción queda guardada. Los cambios valen al instante y quedan en auditoría.',
+                    'Não há limite diário por aluno: a capacidade é a das franquias gratuitas dos provedores, e o anti-abuso é uma correção por vez com intervalo mínimo (Configurações). Falha dos dois provedores não debita e a redação fica salva. Alterações valem na hora e ficam na auditoria.',
+                    'There is no daily limit per student: capacity is that of the free tiers of the providers, and anti-abuse is one marking at a time with a minimum interval (Settings). If both providers fail nothing is charged and the essay stays saved. Changes apply immediately and are audited.',
+                    'No hay límite diario por alumno: la capacidad es la de las cuotas gratuitas de los proveedores, y el antiabuso es una corrección a la vez con intervalo mínimo (Configuración). Si ambos fallan no se debita y la redacción queda guardada. Los cambios valen al instante y quedan en auditoría.',
                   ),
                   style: Theme.of(context).textTheme.bodySmall,
                 ),
