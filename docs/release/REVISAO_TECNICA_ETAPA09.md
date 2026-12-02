@@ -35,6 +35,6 @@
 - Com os provedores desligados em produção, o revisor Apple não vê paywall bloqueante: ver opções em `docs/store-listings/REVISORES_E_CHECKLISTS.md`.
 
 ## Divergências site existente × fatos (agente do site)
-- Rodapé do site Lucksrei já exibe CNPJ e e-mail de marketing; os rascunhos usam `[PENDENTE-DONO]` para razão social/CNPJ/endereço/suporte até o dono confirmar quais dados valem para o AprovaAura.
+- Rodapé do site Lucksrei já exibe CNPJ e e-mail de marketing; os rascunhos usam `[PENDENTE-DONO]` para razão social/CNPJ/endereço/suporte até o dono confirmar quais dados valem para o AprovAura.
 - Página atual do app é um case study com links reais das lojas; os rascunhos deixam os links como pendentes (publicar só na ativação coordenada).
 - Exclusão: site diz "Perfil → Excluir minha conta"; o app tem o botão vermelho no Perfil (conferir o texto final). Prazo de retenção do site ("nenhum adicional") conflita com registros de acesso (6 meses) e retenção fiscal: usar o texto da minuta.

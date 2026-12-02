@@ -35,7 +35,7 @@ Resultado esperado: classificação baixa (Livre/Everyone/PEGI 3/ClassInd Livre)
 - **Acesso ao app**: "Todas ou algumas funcionalidades restritas" > instruções em 06 (conta de revisão com Premium). Senha só no campo do console.
 
 ## 4. IA gerada / conteúdo gerado (política de IA do Google Play)
-- O app tem uma função de **IA generativa**: correção de redação (nota estimada e comentários), apenas sob solicitação do usuário, 3 por dia, sem chatbot e sem geração de imagem/áudio.
+- O app tem uma função de **IA generativa**: correção de redação (nota estimada e comentários), apenas sob solicitação do usuário, sem limite diário por usuário (sujeita à disponibilidade e a proteções contra abuso), sem chatbot e sem geração de imagem/áudio.
 - Declaração: marcar "o app inclui recursos de IA generativa" se o formulário existir [CONFIRMAR]. Descrição para o campo livre: "Correção de redação por IA: o texto escrito pelo usuário é analisado e devolve nota estimada (0–200 por competência) e comentários. Não é conteúdo para outros usuários; não há conversa livre."
 - Política Play de IA: exige mecanismo para o usuário **sinalizar conteúdo gerado ofensivo/impróprio** dentro do app e uso de relatos para moderação [CONFIRMAR se existe botão "reportar" na tela de correção; se não existir, é uma LACUNA de produto a decidir com o coordenador antes de publicar — saída: Perfil > suporte por e-mail marketing@lucksrei.com é insuficiente se o Play exigir fluxo no app].
 - O texto da redação sai para provedores de IA (04). Aviso na tela de redação/política: [CONFIRMAR existência do aviso no app].

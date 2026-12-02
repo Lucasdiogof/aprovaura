@@ -46,7 +46,7 @@ Nada abaixo foi executado pelos agentes. A ORDEM de execução está em `ADEQUAC
 1. **Resend**: criar/copiar a chave de envio e cadastrar nas secrets da edge `guardian-authorization`: `RESEND_API_KEY`, `GUARDIAN_MAIL_FROM` (remetente de domínio verificado); opcionais `GUARDIAN_PAGE_BASE`, `GUARDIAN_IP_SALT`. Sem elas o pedido devolve 503 (seguro, nada é simulado).
 2. **DMARC/SPF/DKIM** do domínio remetente (`EMAIL_RESPONSAVEL.md`): sem alinhamento o e-mail do responsável cai em spam.
 3. **Groq ZDR**: ativar em console.groq.com > Settings > Data Controls (sem sessão no navegador do agente). Depois resolver `CONDICIONAL-ZDR` nos 3 idiomas da Política. Ver `IA_PROVEDORES_MENORES.md`.
-4. **Cloudflare**: conferir em AI > AI Gateway que nenhum gateway é usado pelo AprovaAura (o código chama a API direta).
+4. **Cloudflare**: conferir em AI > AI Gateway que nenhum gateway é usado pelo AprovAura (o código chama a API direta).
 
 **Decisões**
 5. **IA para menores**: o servidor agora corta aos **18** (`age_policy.ai_guardian_below=18`, configurável) e exige o escopo `ai` do responsável, dado em caixa própria na página `/responsavel`. Falta decidir se a autorização do responsável basta (provedores: "não comprovado"). A IA só é reativada para menores depois disso.

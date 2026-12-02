@@ -1,4 +1,4 @@
-# Política para Famílias do Google Play x AprovaAura (todas as idades)
+# Política para Famílias do Google Play x AprovAura (todas as idades)
 
 > **Atualização 01/12/2026 (1.3.1):** o plano das seções 5 e 6 foi em boa parte executado de outro modo: em vez de faixa (`set_my_age_band`) a 1.3.1 pede **data de nascimento neutra** e usa **autorização do responsável por e-mail** (`ADEQUACAO_MENORES_1_3_1.md`). A recomendação sobre faixas do Play passa a ser **13–15, 16–17 e 18+, sem faixas até 12 e sem 18+ exclusivo** (ver `GOOGLE_PLAY_DECLARACOES.md` §1); "todas as idades" é regra de uso, não de declaração. A produção do Play está **somente no Brasil**. Referências a "faixa etária", "13+" ou "3 dias" nas seções abaixo refletem o estado de planejamento e podem estar superadas.
 
@@ -21,7 +21,7 @@
 - **Gatilho** (F1, F2): qualquer app cujo público-alvo declarado inclua crianças. Marcar "5 ou menos", "6-8" ou "9-12" aciona a política, mesmo sem anúncios e mesmo sendo educacional. Para público até 21 anos, o Google manda verificar se são "crianças" pela lei local (F2). O app **não** precisa participar de programa algum; "Designed for Families" foi incorporado à Política para Famílias (F3 e buscas).
 - **Não existe isenção para "app educacional sem anúncios".** Só fica fora quem declara exclusivamente 13+ (e ainda assim a ficha/visual infantil pode levar o Google a reclassificar: F2 diz que a ficha com visual juvenil sem ser app infantil pode ser rejeitada).
 - **Distinção que a política faz** (F1): "apenas crianças" (SDKs devem ser todos aprovados para serviços infantis; sem AAID; sem localização precisa) x "crianças e públicos mais velhos" (**público misto**). Para o misto, F1/F2 exigem **tela neutra de idade** (ex.: campo de data de nascimento de preenchimento livre, **sem** idade pré-selecionada nem dica de idade mínima); recursos/SDKs não aprovados para crianças só podem ficar **atrás** dessa tela ou sem coletar dados de crianças; dados de "idade desconhecida" recebem o tratamento de criança.
-- **Enquadramento do AprovaAura:** público misto (todas as idades). Marcar só "9-12 em diante" ou "todas" não muda a classe: é misto, com a obrigação da tela neutra se houver SDK/serviço não aprovado para crianças.
+- **Enquadramento do AprovAura:** público misto (todas as idades). Marcar só "9-12 em diante" ou "todas" não muda a classe: é misto, com a obrigação da tela neutra se houver SDK/serviço não aprovado para crianças.
 - **Credibilidade da declaração** (F1/F2): marque só faixas para as quais o app foi realmente projetado; declaração inexata é causa de remoção. "5 ou menos" para um app de ENEM/concursos é a faixa mais difícil de defender (e a que mais atrai revisão manual). A decisão do dono de manter acesso a todas as idades vale para o produto; a **declaração de público-alvo** é do Play e deve descrever o público real. Ver §6.
 - **"Restringir acesso de menores"** só existe com "somente 18+" (F2): descartado pela decisão do dono.
 

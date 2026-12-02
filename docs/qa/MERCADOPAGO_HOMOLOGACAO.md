@@ -9,7 +9,7 @@ Data: 2026-11-24. Sem cobranças, sem Pix, sem pagamento real. Nenhum valor de c
 | Conta recebedora | `LUCKSREI`, id **207507198**, Brasil (MLB), conta pessoal com identificação CPF, cadastro completo, e-mail confirmado, cobrança e venda permitidas |
 | Titularidade | **Lucksrei**: mesmo apelido e mesma conta do app já usado no Payhip; CPF do titular do CNPJ 54.868.173/0001-55 (Lucas Diogo Franca). Confirmação final do vínculo CPF↔CNPJ: dono |
 | Aplicação | `Lucksrei - Payhip`, id **6559240255677467**, criada em 23/10/2026, ativa, `sandbox_mode=false`, `notification_url` vazia, escopos de pagamentos, assinaturas, reembolsos e chargebacks |
-| Decisão | **Reaproveitar** esta aplicação (não criar outra). O nome "Payhip" é só rótulo. Efeito colateral aceito: o segredo de webhook da aplicação é único; o `mp-webhook` rejeita qualquer pagamento que não tenha o token de compra (`external_reference`) de um usuário do AprovaAura |
+| Decisão | **Reaproveitar** esta aplicação (não criar outra). O nome "Payhip" é só rótulo. Efeito colateral aceito: o segredo de webhook da aplicação é único; o `mp-webhook` rejeita qualquer pagamento que não tenha o token de compra (`external_reference`) de um usuário do AprovAura |
 
 ## 2. Credenciais no cofre (sem valores)
 
@@ -102,7 +102,7 @@ cartão mensal/anual reais de teste, Pix de teste (QR, copia e cola, expiração
 
 ## 11. Homologação sandbox real (24–25/11/2026)
 
-Ambiente: aplicação **AprovaAura Sandbox** (id 6563506927463430), vendedor de teste 3869775433, comprador de teste 3870142095 (credenciais só no cofre `mercadopago.aprovaura.sandbox.*`). Janela controlada: segredos instalados, provedor sandbox ligado, testes, e **estado seguro restaurado** (ver 11.4).
+Ambiente: aplicação **AprovAura Sandbox** (id 6563506927463430), vendedor de teste 3869775433, comprador de teste 3870142095 (credenciais só no cofre `mercadopago.aprovaura.sandbox.*`). Janela controlada: segredos instalados, provedor sandbox ligado, testes, e **estado seguro restaurado** (ver 11.4).
 
 ### 11.1 Efetivamente homologado no Mercado Pago real (sandbox)
 | Item | Resultado |
@@ -133,4 +133,4 @@ Pagamentos da conta vendedora de **teste** chegam com `live_mode: true`. O códi
 Provedor `mercadopago` sandbox/produção `enabled=false`; secrets `MP_ACCESS_TOKEN`, `MP_WEBHOOK_SECRET`, `MP_ENV` removidos (restam `MP_COLLECTOR_ID`, `MP_SANDBOX_COLLECTOR_ID=3869775433`, `MP_NOTIFICATION_URL`, `PORTAL_BACK_URL`); usuário efêmero, assinaturas e eventos sandbox apagados (4 linhas de auditoria em `entitlement_events` do usuário apagado permanecem); assinaturas de teste canceladas no MP. Monetização, e-mail obrigatório, provedores comerciais, AUTO_DEPLOY e cron inalterados/desativados. Payhip intocado.
 
 ### 11.5 Pendências do dono
-Credencial de produção real do AprovaAura (conta/app própria ou decisão de reutilizar Lucksrei - Payhip com isolamento por `external_reference`), investigar com o suporte do MP o 401 do Pix/reembolso no sandbox, e teste real de Pix de valor mínimo quando for autorizado.
+Credencial de produção real do AprovAura (conta/app própria ou decisão de reutilizar Lucksrei - Payhip com isolamento por `external_reference`), investigar com o suporte do MP o 401 do Pix/reembolso no sandbox, e teste real de Pix de valor mínimo quando for autorizado.

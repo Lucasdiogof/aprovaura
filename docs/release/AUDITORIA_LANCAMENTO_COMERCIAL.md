@@ -1,6 +1,6 @@
-# Auditoria consolidada do roadmap para o lançamento comercial: AprovaAura
+# Auditoria consolidada do roadmap para o lançamento comercial: AprovAura
 
-> Data-base: 26/11/2026. Escopo: só o app AprovaAura (Android, iOS, Web, portais). Fora de escopo: PDF comercial, anúncios, prospecção de professores.
+> Data-base: 26/11/2026. Escopo: só o app AprovAura (Android, iOS, Web, portais). Fora de escopo: PDF comercial, anúncios, prospecção de professores.
 > Fontes: `docs/qa/PENDENCIAS_DO_DONO.md`, `docs/release/*`, `docs/PREMIUM_PARTNERS.md`, `docs/qa/*_HOMOLOGACAO.md`, `docs/finance/RECONCILIATION.md` e **leitura direta de produção em 26/11** (somente leitura).
 > Nenhum valor de credencial neste arquivo.
 
@@ -10,7 +10,7 @@
 | `commercial_config.enforcement_enabled` | **false** (monetização desligada) |
 | `email_verification_required` / `mailer_autoconfirm` | **false / true** (confirmação de e-mail NÃO obrigatória) |
 | `payment_providers_config` | apple/sandbox **ligado**; apple/produção, google (ambos) e mercadopago (ambos) **desligados** |
-| SMTP do Auth | Resend (`smtp.resend.com`, remetente AprovaAura); senha mínima 8; `site_url` = web do app; limite 15 e-mails/h |
+| SMTP do Auth | Resend (`smtp.resend.com`, remetente AprovAura); senha mínima 8; `site_url` = web do app; limite 15 e-mails/h |
 | Edge Functions | 8 ativas: evaluate-essay v36, delete-account, mp-checkout, mp-webhook, payments-reconcile, payments-apple, payments-google, admin-provision-partner |
 | Dados | 12 usuários, 5 assinaturas de provedor (todas de teste), **0 pagamentos**, 1 admin, **0 professores parceiros** |
 | Correção de redação por IA | provedores `enabled=false`, `ESSAY_AI_PROVIDER=disabled` (suspensa) |
@@ -25,7 +25,7 @@ Legenda: **C** Concluída e homologada · **I** Implementada, não homologada ·
 | Textos PT/EN/ES (84 chaves exaustivas) e estados carregando/sucesso/falha/limite diário | **C** | testes de widget e cubit (166) |
 | Aviso "estimativa de treino, não é a nota oficial; ENEM oficial exige português" nos 3 idiomas | **I** | no código desta entrega; só chega ao aluno em nova versão do app |
 | Painel admin "Correção por IA" | **I** | 4 testes de widget + renders visuais + RPCs com 401/403 em produção; **nunca aberto logado** (a criação de admin de teste em produção foi negada e não foi contornada) |
-| Plano Free da conta Cloudflare e consumo compartilhado (10 mil neurons/dia na conta toda) | **D** | token limitado não lê plano (403). O `studio-worker` do Beard usa Workers AI e pode dividir a mesma cota; teto interno do AprovaAura = 6 mil neurons. Estouro = erro, não cobrança, mas pode derrubar o Plano B |
+| Plano Free da conta Cloudflare e consumo compartilhado (10 mil neurons/dia na conta toda) | **D** | token limitado não lê plano (403). O `studio-worker` do Beard usa Workers AI e pode dividir a mesma cota; teto interno do AprovAura = 6 mil neurons. Estouro = erro, não cobrança, mas pode derrubar o Plano B |
 | Parecer sobre menores + termos Groq (DPA) e Cloudflare | **D + B** | `IA_REDACAO_E_MENORES.md`; app para todas as idades |
 | Ligar provedores no painel e `ESSAY_AI_PROVIDER=multi` | **D** | não bloqueia o lançamento: sem IA o app funciona e a redação fica salva |
 | Redação em outro idioma | **C** (decisão pedagógica) | pontua como prática; a nota diz que o ENEM oficial exige português |
@@ -50,7 +50,7 @@ Legenda: **C** Concluída e homologada · **I** Implementada, não homologada ·
 | Premium / entitlement único entre plataformas, trial 72 h, gate/paywall, versão mínima | **I** | testes Flutter (1215), SQL e QA visual; **nunca ativado** (`enforcement_enabled=false`) |
 | **Apple StoreKit** | **P + D + B** | Sandbox **oficial** homologado: compra, renovação, troca de plano, cancelamento, restauração, notificações V2, isolamento; preço anual R$ 189,90 (R$ 190,00 não existe na Apple). Falta: URL de notificação de **produção**, envio da assinatura com nova versão, nível dos produtos, localização/imagem de revisão do grupo, backup do `.p8`, Small Business Program |
 | **Google Play Billing** | **P + D + B** | compras reais de teste no emulador (mensal, anual, recusa, renovação, cancelamento, expiração, restauração, estorno). Falta: **RTDN/Pub/Sub** (Cloud sem faturamento ativo, sem pagamento adicional autorizado), ativar base plans, 2ª conta de teste, reinstalação limpa. Pode lançar sem RTDN apoiado só em verificação do app + conciliação (decisão do dono) |
-| **Mercado Pago** | **P + D + B** | cartão recorrente mensal/anual, HMAC real, entitlement, idempotência, cancelamento e recusa homologados no sandbox real. **Pix e reembolso: 401 do sandbox, só em mocks/SQL.** Falta: credencial de produção própria do AprovaAura (hoje só a app "Lucksrei - Payhip"), segredo de webhook de produção, teste de Pix real de valor mínimo (autorização do dono), chamado ao MP sobre o 401 |
+| **Mercado Pago** | **P + D + B** | cartão recorrente mensal/anual, HMAC real, entitlement, idempotência, cancelamento e recusa homologados no sandbox real. **Pix e reembolso: 401 do sandbox, só em mocks/SQL.** Falta: credencial de produção própria do AprovAura (hoje só a app "Lucksrei - Payhip"), segredo de webhook de produção, teste de Pix real de valor mínimo (autorização do dono), chamado ao MP sobre o 401 |
 | Checkout hospedado do MP (retorno) | **I** | não exercitado fim a fim |
 
 ## 4. Financeiro e professores
@@ -92,10 +92,10 @@ Legenda: **C** Concluída e homologada · **I** Implementada, não homologada ·
 | Painel de métricas, auditoria, `emergency_disable` | **I** | no ar, sem uso real |
 | CI | **P** | sem GitHub Actions; `verify-local` e testes locais (1215 Flutter) |
 
-## O que falta, objetivamente, para o AprovaAura entrar no ar comercialmente
+## O que falta, objetivamente, para o AprovAura entrar no ar comercialmente
 **Bloqueadores (todos dependem do dono, nenhum é de código):**
 1. **Jurídico:** dados do responsável (CNPJ, razão social, endereço, contato, DPO), revisão de advogado, idade mínima/menores. Sem isso Termos e Privacidade não podem ser publicados.
-2. **Pelo menos um canal de pagamento completo.** Menor caminho: **Mercado Pago na Web** (credencial de produção do AprovaAura + segredo de webhook + Pix real de valor mínimo) ou **Apple** (URL de produção, nova versão com assinaturas enviada à revisão). Google Play exige ativar base plans e decidir sobre RTDN/faturamento Cloud.
+2. **Pelo menos um canal de pagamento completo.** Menor caminho: **Mercado Pago na Web** (credencial de produção do AprovAura + segredo de webhook + Pix real de valor mínimo) ou **Apple** (URL de produção, nova versão com assinaturas enviada à revisão). Google Play exige ativar base plans e decidir sobre RTDN/faturamento Cloud.
 3. **E-mail:** confirmar domínio/chave Resend e ver um e-mail real; só então ligar confirmação obrigatória.
 4. **Lojas:** conta de revisão, classificação etária, Data Safety/App Privacy, screenshots, envio das versões (autorização expressa).
 5. **Relatórios financeiros reais** (um de cada provedor) para validar a conciliação e **criar o cron na ativação**.

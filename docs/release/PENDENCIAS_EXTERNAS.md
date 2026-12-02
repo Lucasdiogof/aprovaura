@@ -1,6 +1,6 @@
-# Pendências externas — inventário definitivo (AprovaAura)
+# Pendências externas — inventário definitivo (AprovAura)
 
-> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA 3/dia, parceiros, login social, e-mail confirmado), para TODAS as idades (decisão definitiva do dono, 01/12: sem restrição 18+, sem CAPTCHA; classificação etária indicativa não é exigência de maioridade) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado" e "IA desligada" estão **abandonadas**, assim como qualquer menção a público exclusivamente adulto/18+ ou a "13+" como piso; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
+> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA sem limite diário, parceiros, login social, e-mail confirmado), para TODAS as idades (decisão definitiva do dono, 01/12: sem restrição 18+, sem CAPTCHA; classificação etária indicativa não é exigência de maioridade) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado" e "IA desligada" estão **abandonadas**, assim como qualquer menção a público exclusivamente adulto/18+ ou a "13+" como piso; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
 
 > Data-base: 24/11/2026. Fontes: `docs/release/FATOS_ETAPA09.md`, `docs/PREMIUM_PARTNERS.md` (§12–§19), `supabase/functions/`, `.github/workflows/deploy.yml`, `wrangler.toml`, `supabase/migrations/`.
 > Marcadores: **[PENDENTE-DONO]** = decisão/dado só do dono; **[INCERTO]** = não confirmado em fonte oficial ou no console; **NÃO CONFIRMADO** = sem acesso ao painel.
@@ -60,8 +60,8 @@ Todos devem ser definidos como **Supabase Secrets** (nunca no repositório, nunc
 | Item | Estado atual | O que falta | Onde configurar | Quem executa | Bloqueia? | Como validar |
 |---|---|---|---|---|---|---|
 | Domínio de envio | `lucksrei.com` já usado pela Lucksrei; "verificado/parcial" segundo notas — NÃO CONFIRMADO | Confirmar no painel que o domínio está `verified` (SPF/DKIM) | resend.com › Domains | Dono | Sim (para ativar confirmação) | Status `verified` no painel; teste de envio |
-| Remetente | Planejado `AprovaAura <no-reply@lucksrei.com>` | Confirmar uso aprovado | Painel Resend + script `-Smtp` | Dono | Sim | E-mail mostra o remetente correto |
-| Credenciais | Chave `resend.unassigned` no cofre, só envio (não lista domínios; 401 em listagem) | Dono confirmar que pode ser usada pelo AprovaAura (ou criar chave dedicada) | Cofre (`vault.ps1 find`/`update`) | Dono | Sim | Envio SMTP autenticado funciona |
+| Remetente | Planejado `AprovAura <no-reply@lucksrei.com>` | Confirmar uso aprovado | Painel Resend + script `-Smtp` | Dono | Sim | E-mail mostra o remetente correto |
+| Credenciais | Chave `resend.unassigned` no cofre, só envio (não lista domínios; 401 em listagem) | Dono confirmar que pode ser usada pelo AprovAura (ou criar chave dedicada) | Cofre (`vault.ps1 find`/`update`) | Dono | Sim | Envio SMTP autenticado funciona |
 | SMTP | Não aplicado no Auth | Ver §1 (SMTP) | Auth | Agente com PAT | Sim | Idem |
 | Templates | Prontos, trilíngues; só autenticação | Aplicar (§1) | Auth | Agente com PAT | Sim | Revisar PT/EN/ES, claro/escuro, clientes de e-mail |
 | Logo hospedada | `web/email/aprovaura-mark.png` referenciado via `{{ .SiteURL }}/email/aprovaura-mark.png`; só existe após deploy da web e se `site_url` do Auth for o domínio da web | Publicar a web e conferir `site_url` | Cloudflare + Auth › URL Configuration | Agente/dono | Não (cai em texto alternativo) | URL da imagem responde 200 |
@@ -91,7 +91,7 @@ Todos devem ser definidos como **Supabase Secrets** (nunca no repositório, nunc
 | Perfil de pagamentos | NÃO CONFIRMADO | Perfil de pagamentos/fiscal | Play Console › Setup | Dono | Sim | Perfil ativo |
 | Produto | Planejado `aprovaura_premium` com base plans `monthly` / `annual` | Criar assinatura e base plans; nome do SKU não pode conter "Free Trial" | Play Console › Monetize › Subscriptions | Dono | Sim | Base plans "Ativos"; `payment_catalog.verified=true` |
 | Preços | Referência R$ 19,90 / R$ 189,90 | Definir BRL (mostrar anual também como total) | Play Console | Dono | Sim | Preço no app = preço da loja |
-| Ofertas/trial | Trial é do app (72 h, sem cartão) | Não criar oferta gratuita de loja; [INCERTO] regras de ofertas — confirmar no console | Play Console | Dono | Não | Texto da assinatura não promete "grátis" |
+| Ofertas/trial | Trial é do app (72 h) | Não criar oferta gratuita de loja; [INCERTO] regras de ofertas — confirmar no console | Play Console | Dono | Não | Texto da assinatura não promete "grátis" |
 | Service account | Não criada | Criar SA com permissão de pedidos/assinaturas + Android Publisher API → `GOOGLE_SA_JSON` | Google Cloud + Play Console › API access | Dono cria; agente cadastra | Sim | `subscriptionsv2.get` retorna 200 com compra de teste |
 | Pub/Sub e RTDN | Não criados | Tópico + assinatura push OIDC → `…/functions/v1/payments-google`; `GOOGLE_PUBSUB_AUDIENCE`, `GOOGLE_PUBSUB_SA_EMAIL`; informar tópico no Play Console | Google Cloud Pub/Sub; Play Console › Monetization setup | Dono | Sim | Notificação de teste vira `payment_events` |
 | Play Billing Library | Versão 7 vencida; usar 8 ou 9 (confirmar versão do `in_app_purchase_android` no QA) | Garantir ≥ 8 no build | `pubspec.lock`/Gradle | Agente (QA) | Sim | Upload aceito sem aviso de biblioteca |
@@ -102,7 +102,7 @@ Todos devem ser definidos como **Supabase Secrets** (nunca no repositório, nunc
 ## 5. Mercado Pago
 | Item | Estado atual | O que falta | Onde configurar | Quem executa | Bloqueia? | Como validar |
 |---|---|---|---|---|---|---|
-| Titularidade das credenciais | No cofre como `unassigned`; NÃO usadas | Dono confirmar que a conta é do AprovaAura e a qual CNPJ/CPF pertence | Cofre (`find`/`update`) | Dono | Sim | Registro com projeto/ambiente definidos |
+| Titularidade das credenciais | No cofre como `unassigned`; NÃO usadas | Dono confirmar que a conta é do AprovAura e a qual CNPJ/CPF pertence | Cofre (`find`/`update`) | Dono | Sim | Registro com projeto/ambiente definidos |
 | Aplicação | Não criada | Criar aplicação (checkout/assinaturas) | mercadopago.com.br/developers | Dono | Sim | Aplicação listada |
 | Ambientes teste/prod | `MP_ENV` e `live_mode` mapeiam ambiente; nenhum liberado | Credenciais de teste e de produção separadas | Developers › Credenciais | Dono | Sim | Webhook de teste → sandbox; produção só após liberar |
 | Access Token / segredo / collector | Nenhum cadastrado | `MP_ACCESS_TOKEN`, `MP_WEBHOOK_SECRET`, `MP_COLLECTOR_ID` (sem ele a função falha fechada) | Supabase Secrets | Agente (valores do cofre) | Sim | `mp-checkout` cria cobrança de teste |

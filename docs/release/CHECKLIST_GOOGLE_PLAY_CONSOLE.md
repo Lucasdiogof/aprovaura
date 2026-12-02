@@ -1,6 +1,6 @@
-# Checklist — Google Play Console (AprovaAura 1.3.0+12)
+# Checklist — Google Play Console (AprovAura 1.3.0+12)
 
-> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA 3/dia, parceiros, login social, e-mail confirmado), para TODAS as idades (decisão definitiva do dono, 01/12: sem restrição 18+, sem CAPTCHA; classificação etária indicativa não é exigência de maioridade) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado" e "IA desligada" estão **abandonadas**, assim como qualquer menção a público exclusivamente adulto/18+ ou a "13+" como piso; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
+> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA sem limite diário, parceiros, login social, e-mail confirmado), para TODAS as idades (decisão definitiva do dono, 01/12: sem restrição 18+, sem CAPTCHA; classificação etária indicativa não é exigência de maioridade) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado" e "IA desligada" estão **abandonadas**, assim como qualquer menção a público exclusivamente adulto/18+ ou a "13+" como piso; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
 
 > Data-base: 30/11/2026. Rascunho de preenchimento; **nada foi enviado ao console**. Marcadores: **[DONO]** ação só do dono; **[VERIFICAR]** não confirmado; **Rua CB-5, nº 77, Residencial Cléa Borges, CEP 74884-702, Goiânia/GO, Brasil**. Nenhuma senha neste arquivo: credenciais de teste vão no campo seguro do console. Textos: TEXTOS_DAS_LOJAS.md. Dados: INFORMACOES_PRIVACIDADE.md. Revisor: INSTRUCOES_REVISORES.md. Rótulos de console mudam; confirmar ao preencher.
 > Fatos (RELEASE_CANDIDATO, 30/11): applicationId `com.lucasdiogof.aprovaura`; `versionName 1.3.0`, `versionCode 12` (pubspec `1.3.0+12`; produção atual = 11/1.2.0); minSdk 24; target/compile 36; Play Billing Library 9.1.0 (via `in_app_purchase_android 0.5.5`) [VERIFICAR no AAB]. Permissões finais: INTERNET, `com.android.vending.BILLING`, ACCESS_NETWORK_STATE, USE_BIOMETRIC/USE_FINGERPRINT (vêm do `flutter_secure_storage`; o app não usa biometria). **Usar o AAB que envia `x-aura-client`** (a cópia das 18:39 não envia; ver RELEASE_CANDIDATO §2).
@@ -15,7 +15,7 @@
 - [ ] Verificação de identidade/telefone/dispositivo do desenvolvedor concluída; se conta pessoal nova, requisito de teste fechado (12+ testadores por 14 dias) [VERIFICAR: depende do tipo e da data de criação da conta].
 
 ## 2. Ficha principal (Store listing)
-- [ ] Nome do app (título): "AprovaAura: ENEM e Vestibular" (≤30). Descrição curta (≤80) e completa (≤4000): TEXTOS_DAS_LOJAS.md (PT padrão; EN e ES como traduções do listing).
+- [ ] Nome do app (título): "AprovAura: ENEM e Vestibular" (≤30). Descrição curta (≤80) e completa (≤4000): TEXTOS_DAS_LOJAS.md (PT padrão; EN e ES como traduções do listing).
 - [ ] Ícone 512×512 PNG (32 bits, ≤1 MB) com a **nova identidade visual aprovada** [DONO fornece arquivo final; não substituir logo aprovada].
 - [ ] Gráfico de destaque (feature graphic) 1024×500 JPEG/PNG sem alfa: **não existe no repo** [PENDENTE].
 - [ ] Capturas de telefone (mín. 2, máx. 8 por idioma): ver ROTEIRO_SCREENSHOTS.md. Tablet 7"/10": opcional, recomendado.
@@ -89,7 +89,7 @@ Base: INFORMACOES_PRIVACIDADE.md §2–§4. Resposta proposta (confirmar com o d
 - [ ] **Assinaturas** (Monetizar › Produtos › Assinaturas): podem ser criadas **depois, sem nova versão** (o AAB 1.3.0 já tem Billing). Na 1.3.0 não ativar; provedor `google` de produção segue `enabled=false`:
   - Produto `aprovaura_premium` (IDs idênticos aos semeados em `supabase/migrations/20261129000100_payment_integrations.sql`; o app lê do servidor).
   - Base plan `monthly`: renovação automática, 1 mês, **R$ 19,90**. Base plan `annual`: renovação automática, 1 ano, **R$ 189,90** (definitivo; console e catálogo conferem) (≈20% menos que 12 × R$ 19,90). Moeda BRL; revisar conversões para outros países ou limitar a Brasil [VERIFICAR distribuição].
-  - **Sem oferta de teste no Play.** O teste de 72 h é do próprio app (servidor), sem cartão, sem cobrança. Não criar SKU/oferta "free trial".
+  - **Sem oferta de teste no Play.** O teste de 72 h é do próprio app (servidor), sem cobrança. Não criar SKU/oferta "free trial".
   - Benefícios (≤ limite do console [VERIFICAR]): questões e simulados, revisão de erros e favoritos, mesma conta no celular e web. **Não listar IA/correção de redação.**
   - Cancelamento: Play Store › Perfil › Pagamentos e assinaturas › Assinaturas. Restaurar compras: botão no paywall e em Minha assinatura (V no código).
   - Período de carência/retenção, RTDN: **sem RTDN** por decisão (conciliação periódica cobre; agendamento ainda inexistente, PRONTIDAO §9-F) [DONO decide].

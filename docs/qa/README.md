@@ -1,4 +1,4 @@
-# QA consolidado — Etapa 10 (AprovaAura)
+# QA consolidado — Etapa 10 (AprovAura)
 
 > Data-base: 24/11/2026. Nada foi ativado, publicado ou cobrado. Credenciais nunca aparecem aqui.
 > Documentos: [RESULTADOS](RESULTADOS.md) · [BUGS_E_CORRECOES](BUGS_E_CORRECOES.md) · [SEGURANCA_E_BANCO](SEGURANCA_E_BANCO.md) · [FINANCEIRO_HOMOLOGACAO](FINANCEIRO_HOMOLOGACAO.md) · [IA_REDACAO_E_MENORES](IA_REDACAO_E_MENORES.md) · [ATIVACAO_E_ROLLBACK](ATIVACAO_E_ROLLBACK.md) · [SUPABASE_AUDITORIA](SUPABASE_AUDITORIA.md) · [IA_OPENAI_AVALIACAO](IA_OPENAI_AVALIACAO.md) · [PENDENCIAS_DO_DONO](PENDENCIAS_DO_DONO.md)
@@ -23,7 +23,7 @@
 | iOS | NÃO VALIDADO | sem Mac/Xcode; `PrivacyInfo.xcprivacy` corrigido por leitura |
 | QA visual (tamanhos, PT/EN/ES, claro/escuro) | PARCIALMENTE VALIDADO | testes de layout/golden existentes passam; sem rodada manual com capturas nesta etapa |
 | Portais admin/professor (backend) | APROVADO no backend | RPCs, permissões, comissão, repasse e importação testados no SQL; telas só por testes de widget |
-| Apple / Google / Mercado Pago (pagamento real) | BLOQUEADO POR DEPENDÊNCIA EXTERNA | sem credenciais do AprovaAura; `unassigned` não usadas |
+| Apple / Google / Mercado Pago (pagamento real) | BLOQUEADO POR DEPENDÊNCIA EXTERNA | sem credenciais do AprovAura; `unassigned` não usadas |
 | E-mail (Resend/SMTP/templates) | BLOQUEADO POR DEPENDÊNCIA EXTERNA | domínio/chave/PAT |
 | Cloudflare/GitHub (AUTO_DEPLOY) | APROVADO (desligado) | nenhuma mudança |
 | Documentos legais / site / lojas | PARCIALMENTE VALIDADO | minutas com `[PENDENTE-DONO]`; nenhuma revisão jurídica ocorreu |

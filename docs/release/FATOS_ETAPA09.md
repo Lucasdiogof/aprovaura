@@ -6,7 +6,7 @@
 > Itens marcados **[PENDENTE-DONO]** ou **[INCERTO]** nunca viram afirmação nos textos finais.
 
 ## 1. Produto e preços
-- App: AprovaAura (Flutter + Supabase). Bundle/app id `com.lucasdiogof.aprovaura` (não alterar).
+- App: AprovAura (Flutter + Supabase). Bundle/app id `com.lucasdiogof.aprovaura` (não alterar).
 - Planos: R$ 19,90/mês; R$ 189,90/ano (~20% de economia vs. 12 × 19,90 = 238,80; 189,90/238,80 = 20,5%).
 - Teste: 72 h após a confirmação efetiva do e-mail, sem cartão, sem cobrança automática. Usuários já existentes NÃO ganham teste novo.
 - Android = Google Play Billing; iOS = StoreKit (App Store); Web = Mercado Pago (cartão recorrente ou Pix avulso com renovação manual).

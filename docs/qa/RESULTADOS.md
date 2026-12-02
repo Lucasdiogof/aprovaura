@@ -46,7 +46,7 @@ Reexecutado depois da correção: admin 320 pt-BR claro (9 telas), admin 390 en 
 ## Lacunas conhecidas
 - Relógio adulterado e `popUntil` com diálogos abertos em dispositivo real: cobertos só por teste unitário/roteador.
 - Último administrador não removível: regra existe em trigger (`app_admins_protect_last`) e foi revisada no código; teste destrutivo exigiria banco descartável com um único admin.
-- Edge Functions com provedores reais (nenhuma credencial do AprovaAura disponível). Auditoria do projeto Supabase: `SUPABASE_AUDITORIA.md`.
+- Edge Functions com provedores reais (nenhuma credencial do AprovAura disponível). Auditoria do projeto Supabase: `SUPABASE_AUDITORIA.md`.
 - iOS não executado.
 
 ## Evidências (sem dados reais; usuários e valores fictícios do banco local)

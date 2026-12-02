@@ -1,10 +1,10 @@
-# Prompt para o Claude no Mac: IPA do AprovaAura 1.3.1+13
+# Prompt para o Claude no Mac: IPA do AprovAura 1.3.1+13
 
 > Copie TODO o bloco abaixo (da linha "Você é o Claude…" até "FIM DO PROMPT") e cole no Claude Code aberto numa pasta vazia do Mac, por exemplo `~/dev`. O texto é autossuficiente. Antes, copie do Windows o arquivo `env.json` de produção (não está no git) para `~/Desktop/env.json` (AirDrop, pendrive ou mensagem para si mesmo). Ele tem a URL do Supabase, a chave publicável e o Google Web Client ID: nada secreto de servidor.
 
 ---
 
-Você é o Claude Code rodando num Mac, com Xcode e Flutter. Sua missão: gerar e homologar o **IPA release assinado do AprovaAura 1.3.1 (build 13)** para a App Store, colocá-lo na Mesa (`~/Desktop/AprovaAura-1.3.1+13/`) e preparar o texto da atualização no App Store Connect. **Quem envia o IPA é o dono, pelo Transporter, arrastando o arquivo. Você NUNCA faz upload** (nada de `altool`, `xcrun notarytool`, `fastlane pilot/deliver`, nem envio pelo Xcode Organizer). Responda sempre em português.
+Você é o Claude Code rodando num Mac, com Xcode e Flutter. Sua missão: gerar e homologar o **IPA release assinado do AprovAura 1.3.1 (build 13)** para a App Store, colocá-lo na Mesa (`~/Desktop/AprovAura-1.3.1+13/`) e preparar o texto da atualização no App Store Connect. **Quem envia o IPA é o dono, pelo Transporter, arrastando o arquivo. Você NUNCA faz upload** (nada de `altool`, `xcrun notarytool`, `fastlane pilot/deliver`, nem envio pelo Xcode Organizer). Responda sempre em português.
 
 ## 0. Regras inegociáveis
 - Não invente nem imprima credenciais. Nunca mostre conteúdo de `env.json`, chaves `.p8`, certificados, senhas, tokens. Se faltar algo, pare e peça ao dono.
@@ -43,7 +43,7 @@ Você é o Claude Code rodando num Mac, com Xcode e Flutter. Sua missão: gerar 
 ## 4. Backend de produção (apenas para testes; não altere)
 - Supabase `cesuqfgrtcitatxvokez` (produção = ambiente de QA). O app envia o cabeçalho `x-aura-client`; o servidor exige Premium (72 h de teste para conta nova, depois assinatura R$ 19,90/mês ou R$ 189,90/ano), com correção de redação por IA limitada a 3 por dia.
 - Contas de teste: crie contas novas com e-mail do próprio dono (plus-address) ou use a conta demo da revisão do App Store Connect (credenciais só o dono tem; peça). **Não use a conta da professora Margarete nem altere a senha de nenhuma conta existente.** Não apague contas que não criou.
-- Produtos StoreKit: `aprovaura_premium_monthly` (R$ 19,90) e `aprovaura_premium_annual` (R$ 189,90), grupo "AprovaAura Premium" (já aprovados na Apple).
+- Produtos StoreKit: `aprovaura_premium_monthly` (R$ 19,90) e `aprovaura_premium_annual` (R$ 189,90), grupo "AprovAura Premium" (já aprovados na Apple).
 
 ## 5. Build e validação do IPA
 1. `bash tool/release/ios_build.sh ~/Desktop/env.json` (ou o `env.json` da raiz). Ele roda `flutter pub get`, `pod install --repo-update` e `flutter build ipa --release --obfuscate --split-debug-info=build/release-symbols-ios --export-options-plist=ios/ExportOptions.plist`. Se falhar por assinatura, diagnostique (certificado, perfil, Team, capability) e relate.
@@ -54,7 +54,7 @@ Você é o Claude Code rodando num Mac, com Xcode e Flutter. Sua missão: gerar 
    - `PrivacyInfo.xcprivacy` presente no app e nos frameworks que o exigem.
    - Strings: `strings` no binário **não** deve conter segredos de servidor (apenas URL do Supabase e chave publicável são esperadas). Confirme ausência de `BILLING_TEST_ENTRY`.
    - Validação Apple local, sem upload: `xcrun altool --validate-app` só se o dono fornecer API key; caso contrário, apenas a validação do próprio Xcode/`flutter build ipa` e a conferência acima.
-3. Copie para `~/Desktop/AprovaAura-1.3.1+13/`: o `.ipa` (nome `AprovaAura-1.3.1+13.ipa`), `SHA256SUMS.txt` (`shasum -a 256`), a pasta `release-symbols-ios/` (necessária para desofuscar crashes) e um `RELATORIO_IOS.md` com versões de Xcode/Flutter/CocoaPods, hash do commit, resultado de cada validação e pendências. Abra a pasta no Finder (`open`), mas **não abra o IPA** nem envie nada.
+3. Copie para `~/Desktop/AprovAura-1.3.1+13/`: o `.ipa` (nome `AprovAura-1.3.1+13.ipa`), `SHA256SUMS.txt` (`shasum -a 256`), a pasta `release-symbols-ios/` (necessária para desofuscar crashes) e um `RELATORIO_IOS.md` com versões de Xcode/Flutter/CocoaPods, hash do commit, resultado de cada validação e pendências. Abra a pasta no Finder (`open`), mas **não abra o IPA** nem envie nada.
 
 ## 6. Testes que só o macOS valida (simulador iPhone + sandbox, sem cobranças reais)
 Use `flutter run --release --dart-define-from-file=env.json` num simulador (iPhone pequeno, p.ex. SE/mini, e um Pro Max; mais um iPad se o app declarar iPad) e, para compras, o ambiente StoreKit de teste (arquivo `.storekit` local com os dois produtos) e/ou sandbox da Apple com um Sandbox Apple ID **do dono** (o dono digita as credenciais; você não as vê). Registre em `RELATORIO_IOS.md` PASSOU/FALHOU/NÃO TESTÁVEL por item:
@@ -74,10 +74,10 @@ Use `flutter run --release --dart-define-from-file=env.json` num simulador (iPho
 Registre bugs encontrados; **não** corrija regras de negócio. Correções mínimas de compilação/assinatura só com aprovação do dono.
 
 ## 7. Capturas reais para a App Store (se a Apple exigir novas)
-Tire capturas no simulador seguindo `docs/release/ROTEIRO_SCREENSHOTS.md` (leia primeiro; use as telas ali listadas): iPhone 6,9" (ex.: 16/17 Pro Max) e 6,5"/6,7" se pedido, iPad 13" se o app o suportar. Use conta de teste, idioma pt-BR (e en-US/es se quiser localizar), sem dados pessoais. Salve em `~/Desktop/AprovaAura-1.3.1+13/capturas/<tamanho>/<idioma>/NN_nome.png`. Capturas do Android ou da Web **não** servem para a Apple.
+Tire capturas no simulador seguindo `docs/release/ROTEIRO_SCREENSHOTS.md` (leia primeiro; use as telas ali listadas): iPhone 6,9" (ex.: 16/17 Pro Max) e 6,5"/6,7" se pedido, iPad 13" se o app o suportar. Use conta de teste, idioma pt-BR (e en-US/es se quiser localizar), sem dados pessoais. Salve em `~/Desktop/AprovAura-1.3.1+13/capturas/<tamanho>/<idioma>/NN_nome.png`. Capturas do Android ou da Web **não** servem para a Apple.
 
 ## 8. App Store Connect (preparar, não enviar; o dono cola/envia)
-Gere em `~/Desktop/AprovaAura-1.3.1+13/TEXTOS_APP_STORE.md` o texto pronto para a **versão 1.3.1** (app id 6817047910; a 1.3.0 está "Pronto para distribuição"), baseado em `docs/release/APPLE_PROXIMA_VERSAO_PRONTO.md` (copiar-colar completo em pt-BR, en-US e es-MX: nome, subtítulo, texto promocional, palavras-chave, descrição) e `docs/release/PROXIMA_VERSAO_METADADOS.md`:
+Gere em `~/Desktop/AprovAura-1.3.1+13/TEXTOS_APP_STORE.md` o texto pronto para a **versão 1.3.1** (app id 6817047910; a 1.3.0 está "Pronto para distribuição"), baseado em `docs/release/APPLE_PROXIMA_VERSAO_PRONTO.md` (copiar-colar completo em pt-BR, en-US e es-MX: nome, subtítulo, texto promocional, palavras-chave, descrição) e `docs/release/PROXIMA_VERSAO_METADADOS.md`:
 - **O que há de novo na 1.3.1**
   - pt-BR: "Melhorias de estabilidade e desempenho. Correção de redação por IA com opção de denunciar correções incorretas. Ajustes no acompanhamento pelo professor."
   - en-US: "Stability and performance improvements. AI essay marking, with a way to report incorrect corrections. Teacher monitoring adjustments."

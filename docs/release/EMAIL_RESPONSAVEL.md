@@ -8,7 +8,7 @@ Data: 01/12/2026 · Branch `feat/1.3.1-email` · Edge `guardian-authorization` �
 
 | Item | Estado |
 |---|---|
-| Auth do Supabase (aura) | SMTP próprio: `smtp.resend.com:465`, usuário `resend`, remetente `AprovaAura <no-reply@lucksrei.com>`, senha configurada (valor não legível pela API). Limite de e-mails do Auth: 15/hora. |
+| Auth do Supabase (aura) | SMTP próprio: `smtp.resend.com:465`, usuário `resend`, remetente `AprovAura <no-reply@lucksrei.com>`, senha configurada (valor não legível pela API). Limite de e-mails do Auth: 15/hora. |
 | Domínio | `lucksrei.com`: DKIM do Resend presente (`resend._domainkey`), subdomínio de retorno `send.lucksrei.com` com MX e SPF do Resend. Logo o domínio está verificado/operante para envio (o Auth já envia por ele). |
 | SPF raiz | `v=spf1 include:_spf.mx.cloudflare.net ~all` (só Cloudflare Email Routing; o Resend usa o subdomínio `send.`, então não precisa mudar). |
 | DMARC | **Ausente** (`_dmarc.lucksrei.com` sem TXT). |
@@ -21,7 +21,7 @@ Data: 01/12/2026 · Branch `feat/1.3.1-email` · Edge `guardian-authorization` �
 2. Salve no cofre (sem colar no chat): `vault.ps1 add --service resend --project aprovaura --environment production --purpose api-key --stdin`.
 3. Supabase > projeto aura > **Edge Functions > Secrets** (ou `supabase secrets set --project-ref cesuqfgrtcitatxvokez`):
    - `RESEND_API_KEY` = a chave do passo 1
-   - `GUARDIAN_MAIL_FROM` = `AprovaAura <no-reply@lucksrei.com>`
+   - `GUARDIAN_MAIL_FROM` = `AprovAura <no-reply@lucksrei.com>`
 4. (Recomendado, não bloqueia) DNS do Cloudflare, registro **TXT**, nome `_dmarc`, valor `v=DMARC1; p=none; rua=mailto:no-reply@lucksrei.com`. `p=none` só monitora e não afeta a entrega dos outros produtos Lucksrei; endureça depois de observar os relatórios.
 5. Publicar a função: `supabase functions deploy guardian-authorization --project-ref cesuqfgrtcitatxvokez` (verify_jwt=false já está no `config.toml`).
 6. Teste controlado: no app, com uma conta de teste, peça autorização informando uma caixa SUA como responsável; confirme a chegada dos e-mails (pedido, decisão, revogação, exclusão) e que o link abre `/responsavel`.
@@ -44,7 +44,7 @@ Código: `supabase/functions/_shared/guardian_mail.ts` (`guardianMail(kind, lang
 | `revoked` | autorização revogada pelo link | gerenciar |
 | `deleted` | conta excluída pelo link | sem link |
 
-Regras: assunto curto (`AprovaAura: ...`), PT/EN/ES, HTML em tabelas com CSS inline e cores claras fixas (cartão com fundo próprio, seguro em modo escuro), versão texto, orientação para ignorar se não reconhecer, links de Privacidade (`aprovaura.lucksrei.com/privacidade`) e Termos (`lucksrei.com/projects/aura/terms/`, único endereço de termos confirmado; a exclusão é feita pelo próprio link do e-mail). Sem senha nem dado acadêmico/financeiro; o token vai no fragmento do link.
+Regras: assunto curto (`AprovAura: ...`), PT/EN/ES, HTML em tabelas com CSS inline e cores claras fixas (cartão com fundo próprio, seguro em modo escuro), versão texto, orientação para ignorar se não reconhecer, links de Privacidade (`aprovaura.lucksrei.com/privacidade`) e Termos (`lucksrei.com/projects/aura/terms/`, único endereço de termos confirmado; a exclusão é feita pelo próprio link do e-mail). Sem senha nem dado acadêmico/financeiro; o token vai no fragmento do link.
 
 Falha do provedor ou ausência de secrets: `sendMail` devolve falso, o pedido é cancelado e a API responde 503 `mail_unavailable` sem detalhe do provedor. E-mails de confirmação (decisão/revogação/exclusão) são melhor esforço e nunca falham a ação.
 

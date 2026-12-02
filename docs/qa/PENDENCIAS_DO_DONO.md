@@ -6,7 +6,7 @@
 
 Cada item: **Estado atual / Falta / Onde / Quem / Bloqueia lançamento? / Como validar.** Detalhe completo por serviço: `docs/release/PENDENCIAS_EXTERNAS.md`. Nenhum valor de credencial aqui.
 
-Auditoria do cofre (Etapa 10C): para o AprovaAura existem apenas `supabase.aprovaura.*` (secret e publishable) e `postgres.aprovaura.production.db-url`. **Não há** no cofre: PAT do Supabase para este projeto, Apple, Google, Cloudflare/GitHub para o AprovaAura. Resend e Mercado Pago estão `unassigned` (não usados até confirmação de titularidade).
+Auditoria do cofre (Etapa 10C): para o AprovAura existem apenas `supabase.aprovaura.*` (secret e publishable) e `postgres.aprovaura.production.db-url`. **Não há** no cofre: PAT do Supabase para este projeto, Apple, Google, Cloudflare/GitHub para o AprovAura. Resend e Mercado Pago estão `unassigned` (não usados até confirmação de titularidade).
 
 ## Ações que realmente dependem do dono (27/11/2026)
 | # | Ação | Onde | Por quê | Custo | Bloqueia? |
@@ -26,9 +26,9 @@ Auditoria do cofre (Etapa 10C): para o AprovaAura existem apenas `supabase.aprov
 |---|---|---|---|---|---|---|---|
 | 1 | PAT do Supabase | **FEITO (24/11)**: no cofre (`supabase.aprovaura.production.pat`), restrito ao projeto `cesuqfgrtcitatxvokez` | nada | cofre | — | Não | lista só o projeto aura; org retorna 403 |
 | 2 | Publicar Edge Functions | **FEITO (24/11)**: 7 publicadas (`evaluate-essay` v18 com interruptor + 6 de pagamento/provisão); falha fechada 19/19 | só os Secrets de cada provedor na ativação (`SUPABASE_AUDITORIA.md` §4) | CLI | Dono (valores) | Não | `tool/qa/edge_smoke.py` |
-| 3 | Resend: confirmar domínio e titularidade da chave `unassigned` | **SMTP e templates aplicados (24/11)**; `lucksrei.com` verificado por envio; chave só de envio. Resta: conferir no painel a titularidade e ver um e-mail renderizado | verificar SPF/DKIM; autorizar chave para o AprovaAura | resend.com; cofre | Dono | Sim | status `verified`; envio de teste |
+| 3 | Resend: confirmar domínio e titularidade da chave `unassigned` | **SMTP e templates aplicados (24/11)**; `lucksrei.com` verificado por envio; chave só de envio. Resta: conferir no painel a titularidade e ver um e-mail renderizado | verificar SPF/DKIM; autorizar chave para o AprovAura | resend.com; cofre | Dono | Sim | status `verified`; envio de teste |
 | 4 | Templates e SMTP no Auth | prontos, não aplicados | `apply_auth_email_config.ps1` com PAT | Auth | Agente | Sim | e-mail PT/EN/ES recebido |
-| 5 | Mercado Pago: homologação sandbox | **cartão recorrente mensal/anual, webhook com HMAC, entitlement e isolamento homologados em sandbox real** (app AprovaAura Sandbox, vendedor/comprador de teste). **Pix e reembolso: 401 do MP no sandbox, só validados em mocks.** Estado seguro restaurado | decidir a conta/app de PRODUÇÃO do AprovaAura (hoje só a app Lucksrei - Payhip); abrir chamado no MP sobre o 401 de Pix/reembolso no sandbox; autorizar Pix real de valor mínimo quando for ativar | mercadopago.com.br/developers | Dono | Sim | `docs/qa/MERCADOPAGO_HOMOLOGACAO.md` §11 |
+| 5 | Mercado Pago: homologação sandbox | **cartão recorrente mensal/anual, webhook com HMAC, entitlement e isolamento homologados em sandbox real** (app AprovAura Sandbox, vendedor/comprador de teste). **Pix e reembolso: 401 do MP no sandbox, só validados em mocks.** Estado seguro restaurado | decidir a conta/app de PRODUÇÃO do AprovAura (hoje só a app Lucksrei - Payhip); abrir chamado no MP sobre o 401 de Pix/reembolso no sandbox; autorizar Pix real de valor mínimo quando for ativar | mercadopago.com.br/developers | Dono | Sim | `docs/qa/MERCADOPAGO_HOMOLOGACAO.md` §11 |
 | 6 | Apple: contratos, bancário/fiscal, produtos, chave IAP | **parcial (25/11)**: contratos/banco/fiscal ativos; grupo + mensal R$ 19,90 e anual **R$ 189,90** (ponto de preço; R$ 190,00 não existe) criados, BR, PT/EN/ES, sem submeter; chave IAP e Secrets feitos; notificação V2 só Sandbox (teste oficial OK); compra/renovação/cancelamento/troca homologadas no Sandbox | backup do `.p8`; nível dos produtos e carência; Small Business Program; localização do grupo, imagem e captura de revisão; primeira assinatura **com nova versão**; relatórios financeiros reais | App Store Connect | Dono | Sim | `docs/qa/APPLE_STOREKIT_HOMOLOGACAO.md` |
 | 7 | Google Play: conta de pagamentos, assinatura `aprovaura_premium`, service account, Pub/Sub | não confirmado | concluir no Play Console | Play Console / GCP | Dono | Sim | compra de teste licenciado gera entitlement |
 | 8 | Documentos legais finais | minutas com `[PENDENTE-DONO]` | CNPJ, razão social, endereço, contato, DPO; **revisão de advogado** | `docs/legal/` | Dono + advogado | Sim | publicar via `publish_legal_version` |
@@ -56,7 +56,7 @@ Registrado em 27/11/2026. Não altera o fluxo de testes atual nem abre sprint. F
 2. **Pergunta no primeiro acesso à Home** (só se ainda não houver indicação registrada): BottomSheet "Você foi indicado por algum professor?"
    - **Sim, fui indicado:** lista pesquisável de professores parceiros ativos; o aluno escolhe quem indicou.
    - **Não fui indicado:** registra que o cadastro não tem indicação e segue normalmente.
-   - Visual simples, bonito e na identidade do AprovaAura.
+   - Visual simples, bonito e na identidade do AprovAura.
 3. **Regras**
    - Perguntar **uma única vez**; nunca se a indicação já veio por link.
    - Escolha do professor grava o vínculo no backend, preservando as regras de indicação, comissões e proteção contra alteração indevida.

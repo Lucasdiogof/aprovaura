@@ -5,7 +5,7 @@
 ## Decisões definitivas do dono (24/11/2026)
 - Não contratar OpenAI nem qualquer serviço de IA pago; não procurar novos provedores pagos.
 - **Gemini mantido como integração existente**, com a chave compartilhada com o ia-audio; **envio de redações SUSPENSO** (`ESSAY_AI_PROVIDER=disabled`) até existir solução compatível com os termos do provedor e com o público adolescente.
-- O AprovaAura **não** vira app exclusivo para 18+: preserva estudantes do ENEM e vestibulandos.
+- O AprovAura **não** vira app exclusivo para 18+: preserva estudantes do ENEM e vestibulandos.
 - IA **somente** para correção de redações; **sem limite diário** (anti-abuso: uma por vez + intervalo mínimo); **sem chatbot ou conversa livre**.
 - Monetização e AUTO_DEPLOY seguem desativados; nenhum custo gerado.
 

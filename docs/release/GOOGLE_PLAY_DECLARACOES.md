@@ -1,4 +1,4 @@
-# Google Play: declarações do Play Console, campo a campo (AprovaAura 1.3.1+13; base 1.3.0+12)
+# Google Play: declarações do Play Console, campo a campo (AprovAura 1.3.1+13; base 1.3.0+12)
 
 > Preparado em 01/12/2026. **Nada foi enviado nem alterado no Play Console** (a API não expõe declarações; o Chrome com o Play Console não estava conectado nesta sessão, então nenhuma tela foi lida). Pacote `com.lucasdiogof.aprovaura`. Rótulos do console mudam: seguir o sentido de cada pergunta e conferir antes de enviar.
 > **Decisão definitiva do dono (01/12):** o app é para TODAS as idades (crianças, adolescentes e adultos); sem 18+; sem CAPTCHA; classificação etária é indicativa e não exige maioridade para cadastro; professores acompanham alunos de todas as idades mediante autorizações aplicáveis.

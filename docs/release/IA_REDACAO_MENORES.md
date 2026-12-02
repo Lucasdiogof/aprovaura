@@ -28,7 +28,7 @@ Alternativas sem custo adicional já implementadas: os três acima (fallback aut
 
 Resumos por leitura automática; parafraseados; reler a fonte antes de citar. Itens sem confirmação estão marcados.
 
-**Groq** (desenvolvedor contrata; usuário final é do AprovaAura)
+**Groq** (desenvolvedor contrata; usuário final é do AprovAura)
 - Services Agreement (https://console.groq.com/docs/legal/services-agreement): cliente precisa ter 18+ (§2). Se a aplicação do cliente é direcionada a menores ou provavelmente acessada por eles, o cliente responde sozinho pelo cumprimento das leis sobre menores e coleta de dados (§6.3(d)). Cliente responde pelos end users (§3.2), obtém consentimentos e avisos (§6.2). Não há proibição expressa de end users menores nem exigência expressa de consentimento parental. Sem treino com Inputs/Outputs, salvo permissão ou instrução do cliente (§4.2).
 - Dados (https://console.groq.com/docs/your-data): inferência não é retida por padrão; logs temporários de até 30 dias para confiabilidade/abuso (opt-out em Data Controls); Zero Data Retention ativável pelo cliente; dados em buckets Google Cloud nos EUA.
 - DPA (https://console.groq.com/docs/legal/customer-data-processing-addendum): SCCs da UE, UK Addendum, Suíça; **sem cláusula específica para o Brasil** [NÃO CONFIRMADO se existe outra]; não menciona crianças.
@@ -39,7 +39,7 @@ Resumos por leitura automática; parafraseados; reler a fonte antes de citar. It
 **Cloudflare Workers AI**
 - Data usage (https://developers.cloudflare.com/workers-ai/platform/data-usage/): não usa Customer Content para treinar modelos; inferência padrão sem recursos com estado não retém entradas/saídas; há retenção só com AI Gateway (logs/cache), R2, KV, Durable Objects etc. (**o projeto chama a API REST direta, sem esses recursos**).
 - Self-Serve Agreement (https://www.cloudflare.com/terms/) e DPA (https://www.cloudflare.com/cloudflare-customer-dpa/): sem regras sobre idade/menores; cliente responde pelo conteúdo e pelos direitos; transferências por DPF, SCCs e CBPR; **sem cláusula específica para o Brasil** [NÃO CONFIRMADO].
-- Llama 3.3 Community License e AUP (https://dev.meta.ai/llama/llama3_3/license, .../use-policy): proíbe exploração de crianças; exige divulgar perigos conhecidos do sistema de IA a usuários; não define idade mínima de end users. Exigência de atribuição "Built with Llama" para o AprovaAura [NÃO CONFIRMADO].
+- Llama 3.3 Community License e AUP (https://dev.meta.ai/llama/llama3_3/license, .../use-policy): proíbe exploração de crianças; exige divulgar perigos conhecidos do sistema de IA a usuários; não define idade mínima de end users. Exigência de atribuição "Built with Llama" para o AprovAura [NÃO CONFIRMADO].
 
 **Google Gemini API, plano gratuito** (https://aistudio.google.com/docs/terms)
 - Unpaid Services: Google pode usar prompts/respostas para melhorar produtos, com revisão humana possível; exige 18+ e **proíbe uso em aplicação direcionada a menores de 18 ou provavelmente usada por eles**. Retenção e transferência [NÃO CONFIRMADO].
@@ -54,7 +54,7 @@ Resumos por leitura automática; parafraseados; reler a fonte antes de citar. It
 - LGPD art. 14 (https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm): tratamento de dados de crianças e adolescentes no melhor interesse; para crianças (<12), consentimento específico e em destaque de um dos pais/responsável. Arts. 33 e 34: transferência internacional só nas hipóteses do art. 33 (país adequado, cláusulas contratuais/padrão, normas corporativas, selos, autorização da ANPD, consentimento específico). Art. 39: operador segue instruções do controlador.
 - Enunciado CD/ANPD nº 1/2023: dados de crianças e adolescentes podem usar as bases dos arts. 7 e 11 se observado o melhor interesse [fonte secundária; texto oficial NÃO CONFIRMADO].
 - Resolução CD/ANPD nº 19/2024: cláusulas-padrão para transferência internacional, prazo de adequação encerrado em 23/08/2025 [fonte secundária; NÃO CONFIRMADO no texto oficial].
-- ECA Digital (Lei 15.211/2025): em vigor desde 17/03/2026 segundo imprensa; exige verificação de idade confiável e mecanismos de supervisão parental [fonte secundária; texto oficial, decreto e aplicabilidade ao AprovaAura NÃO CONFIRMADOS].
+- ECA Digital (Lei 15.211/2025): em vigor desde 17/03/2026 segundo imprensa; exige verificação de idade confiável e mecanismos de supervisão parental [fonte secundária; texto oficial, decreto e aplicabilidade ao AprovAura NÃO CONFIRMADOS].
 
 ## Matriz provedor x exigência x situação x decisão
 

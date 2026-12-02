@@ -3,7 +3,7 @@
 Feita com o PAT do cofre (`supabase.aprovaura.production.pat`), só leitura, exceto o que está marcado como alteração. Nenhum segredo foi gravado em arquivo.
 
 ## 1. PAT
-- Lista **exatamente 1 projeto**: `cesuqfgrtcitatxvokez` (nome `aura`, região sa-east-1, `ACTIVE_HEALTHY`). A consulta à organização retorna **403**: o token é restrito ao AprovaAura.
+- Lista **exatamente 1 projeto**: `cesuqfgrtcitatxvokez` (nome `aura`, região sa-east-1, `ACTIVE_HEALTHY`). A consulta à organização retorna **403**: o token é restrito ao AprovAura.
 - Permite: leitura de projeto, Auth, Storage, Postgrest, Realtime, Secrets (só nomes), Functions, advisors e consulta SQL somente leitura; deploy de Functions (usado nesta rodada).
 - Incidente de higiene: a leitura do endpoint `postgrest` devolveu o campo `jwt_secret` e ele apareceu na saída da ferramenta desta conversa (não foi gravado em arquivo nem enviado a terceiros). Os auxiliares passaram a omitir campos sensíveis. **Decisão do dono:** rotacionar o JWT secret é opcional (invalida chaves legadas `anon`/`service_role` e exige atualizar quem as usa); a política do dono é não revogar tokens do Supabase, então nada foi rotacionado.
 
@@ -19,7 +19,7 @@ Feita com o PAT do cofre (`supabase.aprovaura.production.pat`), só leitura, exc
 | Rotação de refresh token | ligada (reuso 10 s) | ok |
 | JWT | 3600 s | ok |
 | Limite de e-mails | **15/h** (era 2; ver §10) | proporcional ao plano grátis da Resend |
-| SMTP | `smtp.resend.com`, remetente `AprovaAura <no-reply@lucksrei.com>` (alterado em 24/11, ver §10) | chave Resend `unassigned` validada como somente envio |
+| SMTP | `smtp.resend.com`, remetente `AprovAura <no-reply@lucksrei.com>` (alterado em 24/11, ver §10) | chave Resend `unassigned` validada como somente envio |
 | Captcha, hooks | desligados | ok |
 
 Nada de Auth foi alterado.
@@ -155,7 +155,7 @@ Impacto esperado: nenhuma mudança de app/loja; usuários logados há mais de 1 
 ## 10. Resend e e-mails do Auth (24/11)
 **Chave:** `resend.unassigned.production.api-key` — aceita pela API e **restrita a envio** (suficiente para SMTP; não pedi chave completa). Titularidade: é a conta Resend da Lucksrei; o dono autorizou o uso nesta rodada. Domínios: não listáveis com esta chave; provado por envio que **`lucksrei.com` está verificado** e `aprovaura.lucksrei.com` não está autorizado.
 
-**Aplicado (Management API, sem custo):** SMTP Resend, remetente `AprovaAura <no-reply@lucksrei.com>`, `rate_limit_email_sent=15`, OTP 6 dígitos/3600 s, assuntos bilíngues e os dois templates (cadastro e recuperação com a variante de professor). `mailer_autoconfirm` **continua true**. Templates/script: `supabase/templates/`, `supabase/apply_auth_email_config.ps1` (id do cofre corrigido, 15/h).
+**Aplicado (Management API, sem custo):** SMTP Resend, remetente `AprovAura <no-reply@lucksrei.com>`, `rate_limit_email_sent=15`, OTP 6 dígitos/3600 s, assuntos bilíngues e os dois templates (cadastro e recuperação com a variante de professor). `mailer_autoconfirm` **continua true**. Templates/script: `supabase/templates/`, `supabase/apply_auth_email_config.ps1` (id do cofre corrigido, 15/h).
 
 **Limites Resend (grátis):** 100/dia, 3000/mês, 10 req/s; compartilhados com a Lucksrei. Com 15/h o Supabase não passa de 360/dia, mas a Resend corta em 100/dia (envios acima falham sem custo). Para lançar com confirmação obrigatória em escala: plano pago ou chave/cota própria (decisão do dono).
 

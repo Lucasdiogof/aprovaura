@@ -1,8 +1,8 @@
-# Textos das lojas — AprovaAura (versão 1.3.0+12)
+# Textos das lojas — AprovAura (versão 1.3.0+12)
 
 > **HISTÓRICO (revisado em 01/12/2026; não usar como fonte para a 1.3.1):** este rascunho foi escrito quando Premium e IA estavam desligados e o texto principal não citava preço, teste nem IA; os textos reais para colar são os das fontes abaixo. Fonte atual: `docs/release/APPLE_PROXIMA_VERSAO_PRONTO.md` (textos em pt-BR, en-US e es-MX, preços R$ 19,90/R$ 189,90, 72 h, sem "sem cartão", notas de revisão, classificação e App Privacy) e `docs/release/v1.3.0/google-play/01_FICHA_DA_LOJA.md` (ficha) e `docs/release/GOOGLE_PLAY_DECLARACOES.md` (declarações 1.3.1). Mantido apenas como registro.
 
-> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA 3/dia, parceiros, login social, e-mail confirmado), para TODAS as idades (decisão definitiva do dono, 01/12: sem restrição 18+, sem CAPTCHA; classificação etária indicativa não é exigência de maioridade) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado" e "IA desligada" estão **abandonadas**, assim como qualquer menção a público exclusivamente adulto/18+ ou a "13+" como piso; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
+> **SUBSTITUÍDO PARCIALMENTE (01/12/2026):** decisão do dono: a 1.3.0 (1.3.0+12) é COMERCIAL completa (Premium mensal/anual, teste 72 h, redação por IA sem limite diário, parceiros, login social, e-mail confirmado), para TODAS as idades (decisão definitiva do dono, 01/12: sem restrição 18+, sem CAPTCHA; classificação etária indicativa não é exigência de maioridade) e foco Google Play. As passagens abaixo sobre "versão gratuita", "modelo desligado" e "IA desligada" estão **abandonadas**, assim como qualquer menção a público exclusivamente adulto/18+ ou a "13+" como piso; o histórico foi mantido. Fonte atual: `docs/release/v1.3.0/google-play/` (01 a 10).
 
 > Rascunho para colar nos consoles. Nada foi publicado. Contagens calculadas por script (Apple: nome e subtítulo 30; texto promocional 170; palavras-chave 100 bytes UTF-8; descrição 4000. Google: título 30; descrição curta 80; completa 4000; notas 500). [VERIFICAR] se algum limite mudou no console ao colar.
 > Fiel ao produto real: **Premium e IA de redação estão desligados** (`enforcement_enabled=false`). Por isso o texto principal NÃO descreve preço, teste nem assinatura; há um **bloco Premium separado**, para acrescentar somente quando a cobrança for ativada e os produtos estiverem aprovados na loja. Redação/correção por IA **não é mencionada** (função desativada; a tela de redação mostra "indisponível" como estado planejado, não como erro). Sem promessa de aprovação e sem afirmação de afiliação com Inep/MEC/bancas.
@@ -21,7 +21,7 @@
 
 **Nome** (10/30)
 ```text
-AprovaAura
+AprovAura
 ```
 
 **Subtítulo** (29/30)
@@ -41,7 +41,7 @@ enem,vestibular,concurso,simulado,questões,gabarito,estudo,provas,revisão,exam
 
 **Descrição (texto principal, SEM bloco Premium)** (1587/4000)
 ```text
-AprovaAura é um app de estudos com questões para quem se prepara para o ENEM, vestibulares e concursos. Escolha seu objetivo, pratique por matéria e acompanhe sua evolução.
+AprovAura é um app de estudos com questões para quem se prepara para o ENEM, vestibulares e concursos. Escolha seu objetivo, pratique por matéria e acompanhe sua evolução.
 
 O QUE VOCÊ FAZ NO APP
 • Escolha seu objetivo (ENEM, Vestibulares ou Concursos) e veja as matérias e questões desse objetivo
@@ -55,11 +55,11 @@ O QUE VOCÊ FAZ NO APP
 • Mesma conta no celular e na web
 
 PROFESSORES PARCEIROS
-Se um professor parceiro indicou o AprovaAura, você pode informar o código dele no cadastro ou depois, em Minha conta. É opcional e não muda o que você paga. Seus dados de estudo só são vistos pelo professor se você autorizar, quando esse recurso estiver disponível.
+Se um professor parceiro indicou o AprovAura, você pode informar o código dele no cadastro ou depois, em Minha conta. É opcional e não muda o que você paga. Seus dados de estudo só são vistos pelo professor se você autorizar, quando esse recurso estiver disponível.
 
 BOM SABER
 • As questões estão em português; questões em inglês e espanhol estão sendo adicionadas.
-• O AprovaAura é um app independente de estudos. Não é afiliado ao Inep, ao MEC nem a bancas organizadoras e não garante aprovação em provas.
+• O AprovAura é um app independente de estudos. Não é afiliado ao Inep, ao MEC nem a bancas organizadoras e não garante aprovação em provas.
 • Sem anúncios.
 
 LINKS
@@ -70,7 +70,7 @@ Suporte: https://lucksrei.com/projects/aura/support/
 
 **Descrição COM bloco Premium (usar só na ativação)** (2065/4000)
 ```text
-AprovaAura é um app de estudos com questões para quem se prepara para o ENEM, vestibulares e concursos. Escolha seu objetivo, pratique por matéria e acompanhe sua evolução.
+AprovAura é um app de estudos com questões para quem se prepara para o ENEM, vestibulares e concursos. Escolha seu objetivo, pratique por matéria e acompanhe sua evolução.
 
 O QUE VOCÊ FAZ NO APP
 • Escolha seu objetivo (ENEM, Vestibulares ou Concursos) e veja as matérias e questões desse objetivo
@@ -84,11 +84,11 @@ O QUE VOCÊ FAZ NO APP
 • Mesma conta no celular e na web
 
 PROFESSORES PARCEIROS
-Se um professor parceiro indicou o AprovaAura, você pode informar o código dele no cadastro ou depois, em Minha conta. É opcional e não muda o que você paga. Seus dados de estudo só são vistos pelo professor se você autorizar, quando esse recurso estiver disponível.
+Se um professor parceiro indicou o AprovAura, você pode informar o código dele no cadastro ou depois, em Minha conta. É opcional e não muda o que você paga. Seus dados de estudo só são vistos pelo professor se você autorizar, quando esse recurso estiver disponível.
 
 BOM SABER
 • As questões estão em português; questões em inglês e espanhol estão sendo adicionadas.
-• O AprovaAura é um app independente de estudos. Não é afiliado ao Inep, ao MEC nem a bancas organizadoras e não garante aprovação em provas.
+• O AprovAura é um app independente de estudos. Não é afiliado ao Inep, ao MEC nem a bancas organizadoras e não garante aprovação em provas.
 • Sem anúncios.
 
 ASSINATURA PREMIUM (bloco para usar SOMENTE quando a cobrança for ativada)
@@ -112,7 +112,7 @@ Entre com Google ou Apple, senha opcional, recuperação de senha e exclusão de
 
 **Título** (29/30)
 ```text
-AprovaAura: ENEM e Vestibular
+AprovAura: ENEM e Vestibular
 ```
 
 **Descrição curta** (75/80)
@@ -122,7 +122,7 @@ Questões, simulados e revisão de erros para ENEM, vestibulares e concursos.
 
 **Descrição completa (SEM bloco Premium)** (1587/4000)
 ```text
-AprovaAura é um app de estudos com questões para quem se prepara para o ENEM, vestibulares e concursos. Escolha seu objetivo, pratique por matéria e acompanhe sua evolução.
+AprovAura é um app de estudos com questões para quem se prepara para o ENEM, vestibulares e concursos. Escolha seu objetivo, pratique por matéria e acompanhe sua evolução.
 
 O QUE VOCÊ FAZ NO APP
 • Escolha seu objetivo (ENEM, Vestibulares ou Concursos) e veja as matérias e questões desse objetivo
@@ -136,11 +136,11 @@ O QUE VOCÊ FAZ NO APP
 • Mesma conta no celular e na web
 
 PROFESSORES PARCEIROS
-Se um professor parceiro indicou o AprovaAura, você pode informar o código dele no cadastro ou depois, em Minha conta. É opcional e não muda o que você paga. Seus dados de estudo só são vistos pelo professor se você autorizar, quando esse recurso estiver disponível.
+Se um professor parceiro indicou o AprovAura, você pode informar o código dele no cadastro ou depois, em Minha conta. É opcional e não muda o que você paga. Seus dados de estudo só são vistos pelo professor se você autorizar, quando esse recurso estiver disponível.
 
 BOM SABER
 • As questões estão em português; questões em inglês e espanhol estão sendo adicionadas.
-• O AprovaAura é um app independente de estudos. Não é afiliado ao Inep, ao MEC nem a bancas organizadoras e não garante aprovação em provas.
+• O AprovAura é um app independente de estudos. Não é afiliado ao Inep, ao MEC nem a bancas organizadoras e não garante aprovação em provas.
 • Sem anúncios.
 
 LINKS
@@ -151,7 +151,7 @@ Suporte: https://lucksrei.com/projects/aura/support/
 
 **Descrição completa COM bloco Premium (só na ativação)** (2047/4000)
 ```text
-AprovaAura é um app de estudos com questões para quem se prepara para o ENEM, vestibulares e concursos. Escolha seu objetivo, pratique por matéria e acompanhe sua evolução.
+AprovAura é um app de estudos com questões para quem se prepara para o ENEM, vestibulares e concursos. Escolha seu objetivo, pratique por matéria e acompanhe sua evolução.
 
 O QUE VOCÊ FAZ NO APP
 • Escolha seu objetivo (ENEM, Vestibulares ou Concursos) e veja as matérias e questões desse objetivo
@@ -165,11 +165,11 @@ O QUE VOCÊ FAZ NO APP
 • Mesma conta no celular e na web
 
 PROFESSORES PARCEIROS
-Se um professor parceiro indicou o AprovaAura, você pode informar o código dele no cadastro ou depois, em Minha conta. É opcional e não muda o que você paga. Seus dados de estudo só são vistos pelo professor se você autorizar, quando esse recurso estiver disponível.
+Se um professor parceiro indicou o AprovAura, você pode informar o código dele no cadastro ou depois, em Minha conta. É opcional e não muda o que você paga. Seus dados de estudo só são vistos pelo professor se você autorizar, quando esse recurso estiver disponível.
 
 BOM SABER
 • As questões estão em português; questões em inglês e espanhol estão sendo adicionadas.
-• O AprovaAura é um app independente de estudos. Não é afiliado ao Inep, ao MEC nem a bancas organizadoras e não garante aprovação em provas.
+• O AprovAura é um app independente de estudos. Não é afiliado ao Inep, ao MEC nem a bancas organizadoras e não garante aprovação em provas.
 • Sem anúncios.
 
 ASSINATURA PREMIUM (bloco para usar SOMENTE quando a cobrança for ativada)
@@ -197,7 +197,7 @@ Novidades: login com Google ou Apple, senha opcional, recuperação de senha e e
 
 **Nome** (10/30)
 ```text
-AprovaAura
+AprovAura
 ```
 
 **Subtitle** (27/30)
@@ -217,7 +217,7 @@ enem,exam prep,quiz,mock test,study,questions,practice,college entrance,civil se
 
 **Descrição (texto principal, SEM bloco Premium)** (1591/4000)
 ```text
-AprovaAura is a study app with practice questions for people preparing for ENEM, Brazilian college entrance exams (vestibulares) and civil service exams (concursos). Pick your goal, practice by subject and follow your progress.
+AprovAura is a study app with practice questions for people preparing for ENEM, Brazilian college entrance exams (vestibulares) and civil service exams (concursos). Pick your goal, practice by subject and follow your progress.
 
 WHAT YOU CAN DO
 • Choose your goal (ENEM, Vestibulares or Concursos) and see the subjects and questions for that goal
@@ -231,11 +231,11 @@ WHAT YOU CAN DO
 • Same account on phone and web
 
 PARTNER TEACHERS
-If a partner teacher referred you to AprovaAura, you can enter their code when you sign up or later in My account. It is optional and does not change what you pay. A teacher only sees your study data if you allow it, once that feature is available.
+If a partner teacher referred you to AprovAura, you can enter their code when you sign up or later in My account. It is optional and does not change what you pay. A teacher only sees your study data if you allow it, once that feature is available.
 
 GOOD TO KNOW
 • Questions are in Portuguese; English and Spanish questions are being added.
-• AprovaAura is an independent study app. It is not affiliated with Inep, the Brazilian Ministry of Education or exam boards, and does not guarantee exam results.
+• AprovAura is an independent study app. It is not affiliated with Inep, the Brazilian Ministry of Education or exam boards, and does not guarantee exam results.
 • No ads.
 
 LINKS
@@ -246,7 +246,7 @@ Support: https://lucksrei.com/projects/aura/support/
 
 **Descrição COM bloco Premium (usar só na ativação)** (2085/4000)
 ```text
-AprovaAura is a study app with practice questions for people preparing for ENEM, Brazilian college entrance exams (vestibulares) and civil service exams (concursos). Pick your goal, practice by subject and follow your progress.
+AprovAura is a study app with practice questions for people preparing for ENEM, Brazilian college entrance exams (vestibulares) and civil service exams (concursos). Pick your goal, practice by subject and follow your progress.
 
 WHAT YOU CAN DO
 • Choose your goal (ENEM, Vestibulares or Concursos) and see the subjects and questions for that goal
@@ -260,11 +260,11 @@ WHAT YOU CAN DO
 • Same account on phone and web
 
 PARTNER TEACHERS
-If a partner teacher referred you to AprovaAura, you can enter their code when you sign up or later in My account. It is optional and does not change what you pay. A teacher only sees your study data if you allow it, once that feature is available.
+If a partner teacher referred you to AprovAura, you can enter their code when you sign up or later in My account. It is optional and does not change what you pay. A teacher only sees your study data if you allow it, once that feature is available.
 
 GOOD TO KNOW
 • Questions are in Portuguese; English and Spanish questions are being added.
-• AprovaAura is an independent study app. It is not affiliated with Inep, the Brazilian Ministry of Education or exam boards, and does not guarantee exam results.
+• AprovAura is an independent study app. It is not affiliated with Inep, the Brazilian Ministry of Education or exam boards, and does not guarantee exam results.
 • No ads.
 
 PREMIUM SUBSCRIPTION (block to use ONLY when billing is switched on)
@@ -288,7 +288,7 @@ Sign in with Google or Apple, optional password, password recovery and account d
 
 **Título** (26/30)
 ```text
-AprovaAura: ENEM Exam Prep
+AprovAura: ENEM Exam Prep
 ```
 
 **Descrição curta** (76/80)
@@ -298,7 +298,7 @@ Questions, mock exams and mistake review for ENEM and other Brazilian exams.
 
 **Descrição completa (SEM bloco Premium)** (1591/4000)
 ```text
-AprovaAura is a study app with practice questions for people preparing for ENEM, Brazilian college entrance exams (vestibulares) and civil service exams (concursos). Pick your goal, practice by subject and follow your progress.
+AprovAura is a study app with practice questions for people preparing for ENEM, Brazilian college entrance exams (vestibulares) and civil service exams (concursos). Pick your goal, practice by subject and follow your progress.
 
 WHAT YOU CAN DO
 • Choose your goal (ENEM, Vestibulares or Concursos) and see the subjects and questions for that goal
@@ -312,11 +312,11 @@ WHAT YOU CAN DO
 • Same account on phone and web
 
 PARTNER TEACHERS
-If a partner teacher referred you to AprovaAura, you can enter their code when you sign up or later in My account. It is optional and does not change what you pay. A teacher only sees your study data if you allow it, once that feature is available.
+If a partner teacher referred you to AprovAura, you can enter their code when you sign up or later in My account. It is optional and does not change what you pay. A teacher only sees your study data if you allow it, once that feature is available.
 
 GOOD TO KNOW
 • Questions are in Portuguese; English and Spanish questions are being added.
-• AprovaAura is an independent study app. It is not affiliated with Inep, the Brazilian Ministry of Education or exam boards, and does not guarantee exam results.
+• AprovAura is an independent study app. It is not affiliated with Inep, the Brazilian Ministry of Education or exam boards, and does not guarantee exam results.
 • No ads.
 
 LINKS
@@ -327,7 +327,7 @@ Support: https://lucksrei.com/projects/aura/support/
 
 **Descrição completa COM bloco Premium (só na ativação)** (2070/4000)
 ```text
-AprovaAura is a study app with practice questions for people preparing for ENEM, Brazilian college entrance exams (vestibulares) and civil service exams (concursos). Pick your goal, practice by subject and follow your progress.
+AprovAura is a study app with practice questions for people preparing for ENEM, Brazilian college entrance exams (vestibulares) and civil service exams (concursos). Pick your goal, practice by subject and follow your progress.
 
 WHAT YOU CAN DO
 • Choose your goal (ENEM, Vestibulares or Concursos) and see the subjects and questions for that goal
@@ -341,11 +341,11 @@ WHAT YOU CAN DO
 • Same account on phone and web
 
 PARTNER TEACHERS
-If a partner teacher referred you to AprovaAura, you can enter their code when you sign up or later in My account. It is optional and does not change what you pay. A teacher only sees your study data if you allow it, once that feature is available.
+If a partner teacher referred you to AprovAura, you can enter their code when you sign up or later in My account. It is optional and does not change what you pay. A teacher only sees your study data if you allow it, once that feature is available.
 
 GOOD TO KNOW
 • Questions are in Portuguese; English and Spanish questions are being added.
-• AprovaAura is an independent study app. It is not affiliated with Inep, the Brazilian Ministry of Education or exam boards, and does not guarantee exam results.
+• AprovAura is an independent study app. It is not affiliated with Inep, the Brazilian Ministry of Education or exam boards, and does not guarantee exam results.
 • No ads.
 
 PREMIUM SUBSCRIPTION (block to use ONLY when billing is switched on)
@@ -373,7 +373,7 @@ What is new: sign in with Google or Apple, optional password, password recovery 
 
 **Nome** (10/30)
 ```text
-AprovaAura
+AprovAura
 ```
 
 **Subtítulo** (29/30)
@@ -393,7 +393,7 @@ enem,examen,simulacro,preguntas,estudio,preparación,vestibular,concurso,repaso,
 
 **Descrição (texto principal, SEM bloco Premium)** (1705/4000)
 ```text
-AprovaAura es una app de estudio con preguntas para quienes se preparan para el ENEM, los vestibulares (exámenes de ingreso a la universidad en Brasil) y los concursos públicos. Elige tu objetivo, practica por materia y sigue tu progreso.
+AprovAura es una app de estudio con preguntas para quienes se preparan para el ENEM, los vestibulares (exámenes de ingreso a la universidad en Brasil) y los concursos públicos. Elige tu objetivo, practica por materia y sigue tu progreso.
 
 QUÉ PUEDES HACER
 • Elige tu objetivo (ENEM, Vestibulares o Concursos) y ve las materias y preguntas de ese objetivo
@@ -407,11 +407,11 @@ QUÉ PUEDES HACER
 • La misma cuenta en el celular y en la web
 
 PROFESORES ALIADOS
-Si un profesor aliado te recomendó AprovaAura, puedes ingresar su código al registrarte o después, en Mi cuenta. Es opcional y no cambia lo que pagas. Un profesor solo ve tus datos de estudio si tú lo autorizas, cuando esa función esté disponible.
+Si un profesor aliado te recomendó AprovAura, puedes ingresar su código al registrarte o después, en Mi cuenta. Es opcional y no cambia lo que pagas. Un profesor solo ve tus datos de estudio si tú lo autorizas, cuando esa función esté disponible.
 
 BUENO SABER
 • Las preguntas están en portugués; se están agregando preguntas en inglés y español.
-• AprovaAura es una app de estudio independiente. No está afiliada al Inep, al Ministerio de Educación de Brasil ni a las entidades organizadoras de exámenes, y no garantiza resultados en exámenes.
+• AprovAura es una app de estudio independiente. No está afiliada al Inep, al Ministerio de Educación de Brasil ni a las entidades organizadoras de exámenes, y no garantiza resultados en exámenes.
 • Sin anuncios.
 
 ENLACES
@@ -422,7 +422,7 @@ Soporte: https://lucksrei.com/projects/aura/support/
 
 **Descrição COM bloco Premium (usar só na ativação)** (2219/4000)
 ```text
-AprovaAura es una app de estudio con preguntas para quienes se preparan para el ENEM, los vestibulares (exámenes de ingreso a la universidad en Brasil) y los concursos públicos. Elige tu objetivo, practica por materia y sigue tu progreso.
+AprovAura es una app de estudio con preguntas para quienes se preparan para el ENEM, los vestibulares (exámenes de ingreso a la universidad en Brasil) y los concursos públicos. Elige tu objetivo, practica por materia y sigue tu progreso.
 
 QUÉ PUEDES HACER
 • Elige tu objetivo (ENEM, Vestibulares o Concursos) y ve las materias y preguntas de ese objetivo
@@ -436,11 +436,11 @@ QUÉ PUEDES HACER
 • La misma cuenta en el celular y en la web
 
 PROFESORES ALIADOS
-Si un profesor aliado te recomendó AprovaAura, puedes ingresar su código al registrarte o después, en Mi cuenta. Es opcional y no cambia lo que pagas. Un profesor solo ve tus datos de estudio si tú lo autorizas, cuando esa función esté disponible.
+Si un profesor aliado te recomendó AprovAura, puedes ingresar su código al registrarte o después, en Mi cuenta. Es opcional y no cambia lo que pagas. Un profesor solo ve tus datos de estudio si tú lo autorizas, cuando esa función esté disponible.
 
 BUENO SABER
 • Las preguntas están en portugués; se están agregando preguntas en inglés y español.
-• AprovaAura es una app de estudio independiente. No está afiliada al Inep, al Ministerio de Educación de Brasil ni a las entidades organizadoras de exámenes, y no garantiza resultados en exámenes.
+• AprovAura es una app de estudio independiente. No está afiliada al Inep, al Ministerio de Educación de Brasil ni a las entidades organizadoras de exámenes, y no garantiza resultados en exámenes.
 • Sin anuncios.
 
 SUSCRIPCIÓN PREMIUM (bloque para usar SOLO cuando se active el cobro)
@@ -464,7 +464,7 @@ Entra con Google o Apple, contraseña opcional, recuperación de contraseña y e
 
 **Título** (29/30)
 ```text
-AprovaAura: ENEM y Vestibular
+AprovAura: ENEM y Vestibular
 ```
 
 **Descrição curta** (78/80)
@@ -474,7 +474,7 @@ Preguntas, simulacros y repaso de errores para ENEM, vestibulares y concursos.
 
 **Descrição completa (SEM bloco Premium)** (1705/4000)
 ```text
-AprovaAura es una app de estudio con preguntas para quienes se preparan para el ENEM, los vestibulares (exámenes de ingreso a la universidad en Brasil) y los concursos públicos. Elige tu objetivo, practica por materia y sigue tu progreso.
+AprovAura es una app de estudio con preguntas para quienes se preparan para el ENEM, los vestibulares (exámenes de ingreso a la universidad en Brasil) y los concursos públicos. Elige tu objetivo, practica por materia y sigue tu progreso.
 
 QUÉ PUEDES HACER
 • Elige tu objetivo (ENEM, Vestibulares o Concursos) y ve las materias y preguntas de ese objetivo
@@ -488,11 +488,11 @@ QUÉ PUEDES HACER
 • La misma cuenta en el celular y en la web
 
 PROFESORES ALIADOS
-Si un profesor aliado te recomendó AprovaAura, puedes ingresar su código al registrarte o después, en Mi cuenta. Es opcional y no cambia lo que pagas. Un profesor solo ve tus datos de estudio si tú lo autorizas, cuando esa función esté disponible.
+Si un profesor aliado te recomendó AprovAura, puedes ingresar su código al registrarte o después, en Mi cuenta. Es opcional y no cambia lo que pagas. Un profesor solo ve tus datos de estudio si tú lo autorizas, cuando esa función esté disponible.
 
 BUENO SABER
 • Las preguntas están en portugués; se están agregando preguntas en inglés y español.
-• AprovaAura es una app de estudio independiente. No está afiliada al Inep, al Ministerio de Educación de Brasil ni a las entidades organizadoras de exámenes, y no garantiza resultados en exámenes.
+• AprovAura es una app de estudio independiente. No está afiliada al Inep, al Ministerio de Educación de Brasil ni a las entidades organizadoras de exámenes, y no garantiza resultados en exámenes.
 • Sin anuncios.
 
 ENLACES
@@ -503,7 +503,7 @@ Soporte: https://lucksrei.com/projects/aura/support/
 
 **Descrição completa COM bloco Premium (só na ativação)** (2204/4000)
 ```text
-AprovaAura es una app de estudio con preguntas para quienes se preparan para el ENEM, los vestibulares (exámenes de ingreso a la universidad en Brasil) y los concursos públicos. Elige tu objetivo, practica por materia y sigue tu progreso.
+AprovAura es una app de estudio con preguntas para quienes se preparan para el ENEM, los vestibulares (exámenes de ingreso a la universidad en Brasil) y los concursos públicos. Elige tu objetivo, practica por materia y sigue tu progreso.
 
 QUÉ PUEDES HACER
 • Elige tu objetivo (ENEM, Vestibulares o Concursos) y ve las materias y preguntas de ese objetivo
@@ -517,11 +517,11 @@ QUÉ PUEDES HACER
 • La misma cuenta en el celular y en la web
 
 PROFESORES ALIADOS
-Si un profesor aliado te recomendó AprovaAura, puedes ingresar su código al registrarte o después, en Mi cuenta. Es opcional y no cambia lo que pagas. Un profesor solo ve tus datos de estudio si tú lo autorizas, cuando esa función esté disponible.
+Si un profesor aliado te recomendó AprovAura, puedes ingresar su código al registrarte o después, en Mi cuenta. Es opcional y no cambia lo que pagas. Un profesor solo ve tus datos de estudio si tú lo autorizas, cuando esa función esté disponible.
 
 BUENO SABER
 • Las preguntas están en portugués; se están agregando preguntas en inglés y español.
-• AprovaAura es una app de estudio independiente. No está afiliada al Inep, al Ministerio de Educación de Brasil ni a las entidades organizadoras de exámenes, y no garantiza resultados en exámenes.
+• AprovAura es una app de estudio independiente. No está afiliada al Inep, al Ministerio de Educación de Brasil ni a las entidades organizadoras de exámenes, y no garantiza resultados en exámenes.
 • Sin anuncios.
 
 SUSCRIPCIÓN PREMIUM (bloque para usar SOLO cuando se active el cobro)
@@ -551,7 +551,7 @@ Novedades: entra con Google o Apple, contraseña opcional, recuperación de cont
 ### Assinaturas (somente quando ativar)
 | Item | Apple | Google |
 |---|---|---|
-| IDs | `aprovaura_premium_monthly`, `aprovaura_premium_annual` (grupo "AprovaAura Premium") | produto `aprovaura_premium`, base plans `monthly`, `annual` |
+| IDs | `aprovaura_premium_monthly`, `aprovaura_premium_annual` (grupo "AprovAura Premium") | produto `aprovaura_premium`, base plans `monthly`, `annual` |
 | Mensal | R$ 19,90 | R$ 19,90 |
 | Anual | **R$ 189,90** (não existe ponto de R$ 190,00) | R$ 189,90 (API Play, leitura 01/12) |
 | Oferta de teste na loja | **Nenhuma** (o teste de 72 h é do app, calculado no servidor) | **Nenhuma** |

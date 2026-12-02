@@ -1,4 +1,4 @@
-# Roteiro de screenshots — AprovaAura 1.3.0
+# Roteiro de screenshots — AprovAura 1.3.0
 
 > Data-base: 30/11/2026. **Nenhuma imagem foi gerada.** Lista de telas, ordem, tamanhos e regras. Dimensões exigidas mudam: [VERIFICAR] nos consoles na hora. Sem senhas/e-mails reais nas capturas; usar conta demo com dados fictícios.
 

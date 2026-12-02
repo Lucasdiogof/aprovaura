@@ -1,3 +1,5 @@
+> **Para a 1.3.2 (+14):** ver `docs/release/1.3.2/` (notas e prompt do Mac). Este arquivo mantém os textos da ficha, já sem limite diário de redação, sem "3 dias"/"sem cartão" e com a grafia AprovAura.
+
 > **Atualizado em 01/12/2026:** trechos de idade/responsável removidos (ver SIMPLIFICACAO_1_3_1.md). Parental Controls = Não; Age Assurance = Não.
 
 # Apple App Store: próxima versão (1.3.1), pacote copiar-colar (01/12/2026)
@@ -7,7 +9,7 @@
 > Fontes: PROXIMA_VERSAO_METADADOS.md, `docs/store-listings/apple/*`, `v1.3.0/google-play/01_FICHA_DA_LOJA.md`, INFO_ASSINATURAS.md, código e `PrivacyInfo.xcprivacy`. Nada foi enviado ao App Store Connect. Textos validados por script (limites: nome/subtítulo 30, promocional 170, palavras-chave 100 bytes, descrição/novidades 4000). A expressão "sem cartão" (e "no card"/"sin tarjeta") foi removida de promocional e descrição nos 3 idiomas. O teste é descrito como "72 horas" (o publicado dizia "3 dias"; o real é 72 h pós-confirmação de e-mail). [CONFIRMAR] = checar no console.
 
 ## 1. Preços e URLs (todos os idiomas)
-- Mensal `aprovaura_premium_monthly` R$ 19,90; Anual `aprovaura_premium_annual` R$ 189,90 (a Apple não tem R$ 190,00). Grupo AprovaAura Premium já aprovado; nada a alterar.
+- Mensal `aprovaura_premium_monthly` R$ 19,90; Anual `aprovaura_premium_annual` R$ 189,90 (a Apple não tem R$ 190,00). Grupo AprovAura Premium já aprovado; nada a alterar.
 - URL de privacidade: https://lucksrei.com/projects/aura/privacy/ (HTTP 200 em 01/12/2026)
 - **URL das opções de privacidade do usuário** (campo vazio hoje): https://lucksrei.com/projects/aura/data-deletion/ (HTTP 200 verificado em 01/12/2026; título "Account and data deletion").
 - Suporte https://lucksrei.com/projects/aura/support/ (200) · Marketing https://lucksrei.com/projects/aura/ (200) · Termos https://lucksrei.com/projects/aura/terms/ (200; caminho inexistente devolve 404, então o 200 é real) · EULA: padrão da Apple ou Termos próprios (decisão do dono, [CONFIRMAR]).
@@ -18,9 +20,9 @@ Localizações: pt-BR (principal), en-US, es-MX. Categoria: Educação.
 
 ### pt-BR
 
-**Nome** (10/30)
+**Nome** (9/30)
 ```text
-AprovaAura
+AprovAura
 ```
 
 **Subtítulo** (25/30)
@@ -38,16 +40,16 @@ Questões, simulados, revisão de erros e redação com correção por IA para E
 enem,vestibular,simulado,redação,questões,estudo,provas,revisão,erros,exame,matérias,concursos
 ```
 
-**Descrição** (2172/4000)
+**Descrição** (2367/4000)
 ```text
-AprovaAura é o app de estudos para quem se prepara para o ENEM, vestibulares e concursos. Escolha seu objetivo, pratique por matéria e acompanhe sua evolução.
+AprovAura é o app de estudos para quem se prepara para o ENEM, vestibulares e concursos. Escolha seu objetivo, pratique por matéria e acompanhe sua evolução.
 
 O QUE VOCÊ FAZ NO APP
 • Escolha seu objetivo (ENEM, Vestibulares ou Concursos) e veja as matérias e questões desse objetivo
 • Mais de 80 matérias e mais de 10 mil questões de múltipla escolha, com gabarito e explicação
 • Simulados personalizados: escolha matérias, nível e número de questões
 • Revisão de erros e favoritos, para voltar ao que você mais erra
-• Redação com correção por inteligência artificial: nota estimada e comentários por competência (até 3 correções por dia)
+• Redação com correção por inteligência artificial: nota estimada e comentários por competência (sem limite diário)
 • Progresso por objetivo e por matéria, com sequência de dias e pontos de Aura
 • Entre com Apple, Google ou e-mail; recuperação de senha e exclusão de conta no app
 • Temas claro e escuro; português, inglês e espanhol
@@ -59,14 +61,14 @@ ASSINATURA PREMIUM
 • A assinatura renova automaticamente, a menos que seja cancelada ao menos 24 horas antes do fim do período. O pagamento é cobrado na sua conta da Apple. Gerencie ou cancele em Ajustes do iPhone > seu nome > Assinaturas.
 
 PROFESSORES PARCEIROS
-Se um professor parceiro indicou o AprovaAura, informe o código dele no cadastro ou depois, em Minha conta. É opcional e não muda o que você paga.
+Se um professor parceiro indicou o AprovAura, informe o código dele no cadastro ou depois, em Minha conta. É opcional e não muda o que você paga.
 
 SOBRE A CORREÇÃO POR IA
-A nota e os comentários são apoio ao estudo e uma estimativa de treino; não são nota oficial. O texto da redação é enviado a provedores de IA para a correção, sem seus dados de identificação.
+A nota e os comentários são apoio ao estudo e uma estimativa de treino; não são nota oficial. Não há limite diário de correções por usuário, mas o serviço depende de disponibilidade e tem proteções contra abuso (intervalo mínimo entre envios e uma correção por vez). O texto da redação é enviado a provedores de IA (Groq e Cloudflare Workers AI) para a correção, sem seus dados de identificação.
 
 BOM SABER
 • As questões estão em português; questões em inglês e espanhol estão sendo adicionadas.
-• O AprovaAura é um app independente de estudos. Não é afiliado ao Inep, ao MEC nem a bancas organizadoras e não garante aprovação em provas.
+• O AprovAura é um app independente de estudos. Não é afiliado ao Inep, ao MEC nem a bancas organizadoras e não garante aprovação em provas.
 • Sem anúncios e sem rastreamento.
 
 Política de Privacidade: https://lucksrei.com/projects/aura/privacy/
@@ -74,16 +76,16 @@ Termos de Uso: https://lucksrei.com/projects/aura/terms/
 Suporte: https://lucksrei.com/projects/aura/support/
 ```
 
-**Novidades desta versão** (268/4000)
+**Novidades desta versão** (272/4000)
 ```text
-Redação com correção por IA (até 3 por dia), assinatura Premium mensal e anual com 72 horas de teste, login com Apple e Google, exclusão de conta no app, objetivos ENEM, Vestibulares e Concursos, mais matérias e questões, nova identidade visual e temas claro e escuro.
+Redação com correção por IA (sem limite diário), assinatura Premium mensal e anual com 72 horas de teste, login com Apple e Google, exclusão de conta no app, objetivos ENEM, Vestibulares e Concursos, mais matérias e questões, nova identidade visual e temas claro e escuro.
 ```
 
 ### en-US
 
-**Nome** (10/30)
+**Nome** (9/30)
 ```text
-AprovaAura
+AprovAura
 ```
 
 **Subtítulo** (24/30)
@@ -101,16 +103,16 @@ Questions, mock exams, mistake review and AI essay feedback for Brazil's ENEM an
 enem,vestibular,mock exam,essay,questions,study,exam prep,review,mistakes,brazil,practice,AI
 ```
 
-**Descrição** (2157/4000)
+**Descrição** (2351/4000)
 ```text
-AprovaAura is a study app for anyone preparing for Brazil's ENEM, college entrance exams and civil service exams. Pick your goal, practice by subject and track your progress.
+AprovAura is a study app for anyone preparing for Brazil's ENEM, college entrance exams and civil service exams. Pick your goal, practice by subject and track your progress.
 
 WHAT YOU CAN DO
 • Choose your goal (ENEM, Vestibulares or Concursos) and see the subjects and questions for it
 • More than 80 subjects and more than 10,000 multiple-choice questions, with answer keys and explanations
 • Custom mock exams: choose subjects, level and number of questions
 • Mistake review and favorites, to go back to what you miss most
-• Essays with artificial intelligence feedback: estimated score and comments per competency (up to 3 corrections per day)
+• Essays with artificial intelligence feedback: estimated score and comments per competency (no daily limit)
 • Progress by goal and by subject, with day streaks and Aura points
 • Sign in with Apple, Google or email; password recovery and account deletion in the app
 • Light and dark themes; Portuguese, English and Spanish
@@ -122,14 +124,14 @@ PREMIUM SUBSCRIPTION
 • The subscription renews automatically unless canceled at least 24 hours before the end of the period. Payment is charged to your Apple account. Manage or cancel in iPhone Settings > your name > Subscriptions.
 
 PARTNER TEACHERS
-If a partner teacher referred you to AprovaAura, enter their code at sign-up or later in My account. It is optional and does not change what you pay.
+If a partner teacher referred you to AprovAura, enter their code at sign-up or later in My account. It is optional and does not change what you pay.
 
 ABOUT AI FEEDBACK
-The score and comments are study support and a practice estimate, not an official score. Your essay text is sent to AI providers for the correction, without your identifying data.
+The score and comments are study support and a practice estimate, not an official score. There is no daily limit on corrections, but the service depends on availability and has abuse protections (a minimum interval between submissions and one correction at a time). Your essay text is sent to AI providers (Groq and Cloudflare Workers AI) for the correction, without your identifying data.
 
 GOOD TO KNOW
 • Questions are in Portuguese; English and Spanish questions are being added.
-• AprovaAura is an independent study app. It is not affiliated with Inep, the Brazilian Ministry of Education or exam boards, and does not guarantee approval in any exam.
+• AprovAura is an independent study app. It is not affiliated with Inep, the Brazilian Ministry of Education or exam boards, and does not guarantee approval in any exam.
 • No ads and no tracking.
 
 Privacy Policy: https://lucksrei.com/projects/aura/privacy/
@@ -137,16 +139,16 @@ Terms of Use: https://lucksrei.com/projects/aura/terms/
 Support: https://lucksrei.com/projects/aura/support/
 ```
 
-**Novidades desta versão** (276/4000)
+**Novidades desta versão** (275/4000)
 ```text
-AI essay feedback (up to 3 per day), Premium monthly and annual subscription with a 72-hour trial, sign in with Apple and Google, account deletion in the app, ENEM, Vestibulares and Concursos goals, more subjects and questions, a new visual identity and light and dark themes.
+AI essay feedback (no daily limit), Premium monthly and annual subscription with a 72-hour trial, sign in with Apple and Google, account deletion in the app, ENEM, Vestibulares and Concursos goals, more subjects and questions, a new visual identity and light and dark themes.
 ```
 
 ### es-MX
 
-**Nome** (10/30)
+**Nome** (9/30)
 ```text
-AprovaAura
+AprovAura
 ```
 
 **Subtítulo** (28/30)
@@ -164,16 +166,16 @@ Preguntas, simulacros, repaso de errores y redacción con corrección por IA par
 enem,vestibular,simulacro,redacción,preguntas,estudio,examen,repaso,errores,brasil,concursos
 ```
 
-**Descrição** (2331/4000)
+**Descrição** (2525/4000)
 ```text
-AprovaAura es una app de estudio para quienes se preparan para el ENEM, exámenes de ingreso a la universidad y concursos públicos en Brasil. Elige tu objetivo, practica por materia y sigue tu progreso.
+AprovAura es una app de estudio para quienes se preparan para el ENEM, exámenes de ingreso a la universidad y concursos públicos en Brasil. Elige tu objetivo, practica por materia y sigue tu progreso.
 
 QUÉ PUEDES HACER
 • Elige tu objetivo (ENEM, Vestibulares o Concursos) y ve las materias y preguntas de ese objetivo
 • Más de 80 materias y más de 10 mil preguntas de opción múltiple, con clave de respuestas y explicación
 • Simulacros personalizados: elige materias, nivel y número de preguntas
 • Repaso de errores y favoritos, para volver a lo que más fallas
-• Redacción con corrección por inteligencia artificial: nota estimada y comentarios por competencia (hasta 3 correcciones por día)
+• Redacción con corrección por inteligencia artificial: nota estimada y comentarios por competencia (sin límite diario)
 • Progreso por objetivo y por materia, con racha de días y puntos de Aura
 • Entra con Apple, Google o correo; recuperación de contraseña y eliminación de cuenta en la app
 • Temas claro y oscuro; portugués, inglés y español
@@ -185,14 +187,14 @@ SUSCRIPCIÓN PREMIUM
 • La suscripción se renueva automáticamente, salvo que se cancele al menos 24 horas antes del fin del período. El pago se carga a tu cuenta de Apple. Administra o cancela en Ajustes del iPhone > tu nombre > Suscripciones.
 
 PROFESORES ALIADOS
-Si un profesor aliado te recomendó AprovaAura, ingresa su código al registrarte o después, en Mi cuenta. Es opcional y no cambia lo que pagas.
+Si un profesor aliado te recomendó AprovAura, ingresa su código al registrarte o después, en Mi cuenta. Es opcional y no cambia lo que pagas.
 
 SOBRE LA CORRECCIÓN POR IA
-La nota y los comentarios son apoyo al estudio y una estimación de práctica; no son nota oficial. El texto de tu redacción se envía a proveedores de IA para la corrección, sin tus datos de identificación.
+La nota y los comentarios son apoyo al estudio y una estimación de práctica; no son nota oficial. No hay límite diario de correcciones, pero el servicio depende de su disponibilidad y tiene protecciones contra abuso (intervalo mínimo entre envíos y una corrección a la vez). El texto de tu redacción se envía a proveedores de IA (Groq y Cloudflare Workers AI) para la corrección, sin tus datos de identificación.
 
 BUENO SABER
 • Las preguntas están en portugués; se están agregando preguntas en inglés y español.
-• AprovaAura es una app de estudio independiente. No está afiliada al Inep, al Ministerio de Educación de Brasil ni a las entidades organizadoras de exámenes, y no garantiza aprobación en ningún examen.
+• AprovAura es una app de estudio independiente. No está afiliada al Inep, al Ministerio de Educación de Brasil ni a las entidades organizadoras de exámenes, y no garantiza aprobación en ningún examen.
 • Sin anuncios y sin rastreo.
 
 Política de Privacidad: https://lucksrei.com/projects/aura/privacy/
@@ -200,16 +202,16 @@ Términos de Uso: https://lucksrei.com/projects/aura/terms/
 Soporte: https://lucksrei.com/projects/aura/support/
 ```
 
-**Novidades desta versão** (284/4000)
+**Novidades desta versão** (286/4000)
 ```text
-Corrección de redacción con IA (hasta 3 por día), suscripción Premium mensual y anual con 72 horas de prueba, acceso con Apple y Google, eliminación de cuenta en la app, objetivos ENEM, Vestibulares y Concursos, más materias y preguntas, nueva identidad visual y temas claro y oscuro.
+Corrección de redacción con IA (sin límite diario), suscripción Premium mensual y anual con 72 horas de prueba, acceso con Apple y Google, eliminación de cuenta en la app, objetivos ENEM, Vestibulares y Concursos, más materias y preguntas, nueva identidad visual y temas claro y oscuro.
 ```
 
 ## 3. Notas para o App Review (colar em inglês no campo "Notes"; credenciais só no campo seguro)
 ```text
 Demo account: the e-mail and password were sent in the secure "Sign-in required" fields. It is a regular user (no admin), e-mail confirmed, with study history. It stays active during review.
 
-What the app does: study app with practice questions for Brazilian exams (ENEM, college entrance, civil service). Users choose a goal, practice by subject, take custom mock exams, review mistakes and favorites, track progress, and write essays that receive AI feedback (up to 3 per day; the essay text is sent to AI providers without identifying data). UI in Portuguese, English and Spanish; questions are in Portuguese. No ads, no tracking, no analytics or crash-reporting SDKs.
+What the app does: study app with practice questions for Brazilian exams (ENEM, college entrance, civil service). Users choose a goal, practice by subject, take custom mock exams, review mistakes and favorites, track progress, and write essays that receive AI feedback (no daily limit, subject to service availability and abuse protections; the essay text is sent to AI providers without identifying data). UI in Portuguese, English and Spanish; questions are in Portuguese. No ads, no tracking, no analytics or crash-reporting SDKs.
 
 Subscriptions: Premium monthly (aprovaura_premium_monthly) and annual (aprovaura_premium_annual) via In-App Purchase (StoreKit). Where to see them: Profile > My subscription, or the paywall shown when access requires a subscription. Restore Purchases is on the paywall and in My subscription. New accounts get a 72-hour trial of the app itself (server side, after e-mail confirmation); it is not an Apple introductory offer and nothing is charged at its end.
 
