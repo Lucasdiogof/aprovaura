@@ -3,7 +3,7 @@
 ## Work — inventário em produção (02/12/2026)
 
 - Referência inicial: 6.799 de 10.569 questões serváveis com EN e ES completos (64,33%), 3.770 sem os dois idiomas.
-- Checagem atual: **7.270 de 10.569 (68,79%)** com enunciado, alternativas e explicações completos nos dois idiomas. Pendentes: 3.299. Pares duplicados: 0. Traduções parciais: 0. Explicações ausentes em traduções existentes: 0. Incompatibilidades estruturais: 0.
+- Checagem atual: **7.359 de 10.569 (69,63%)** com enunciado, alternativas e explicações completos nos dois idiomas. Pendentes: 3.210. Pares duplicados: 0. Traduções parciais: 0. Explicações ausentes em traduções existentes: 0. Incompatibilidades estruturais: 0.
 - Catálogo: 998 títulos nos dois idiomas, com todas as descrições aplicáveis.
 - Os 38 lotes anteriores da branch contêm 2.523 IDs únicos, todos com EN e ES em produção. O hash do original coincide em 2.460; 63 originais mudaram e exigem cotejo com a tradução que está em produção para identificar atualizações necessárias.
 - L018/L019 da `main`: 64 questões reaproveitadas e 128 linhas inseridas e conferidas. Foram retidas 13 questões por problemas no original, com os motivos nos arquivos de validação. A importação usa hash da origem e insere somente quando ambos os idiomas estão ausentes.
@@ -11,6 +11,7 @@
 - Work 02 publicou e conferiu 136 novas questões (272 linhas) de Gestão de Pessoas, Marketing, Psicologia da Educação, Inglês e Ciência de Dados/IA. Psicologia e Ciência de Dados aproveitaram o inglês de L020. Os 49 exercícios da matéria Inglês preservam o texto do idioma estudado; as explicações EN/ES acompanham os exercícios e as exceções estão registradas por ID.
 - Work 03 publicou e conferiu 180 novas questões (360 linhas) de Didática, Espanhol, Direito do Trabalho, Processo Civil, Direito do Consumidor, Direito Ambiental, Física, Raciocínio Lógico, Ciência de Dados/IA, Banco de Dados, Marketing e Administração Geral. Os lotes foram revisados por um revisor diferente de quem traduziu; os motivos de retenção constam nos manifestos.
 - Work 04 recuperou e publicou 91 questões (182 linhas), com comparação integral pós-importação, de Educação Inclusiva, Pedagogia, Raciocínio Lógico, Banco de Dados, Segurança da Informação, Auditoria e Português. Manifesto `work-04.validation.json` e logs `work-04-01/02.insert.log.json`. Os exercícios de Português mantêm o texto exigido pelo objetivo de gramática ou ortografia; um item de concordância foi retido para revisão do original.
+- Work 05 publicou e conferiu 89 novas questões (178 linhas) de Espanhol, Direitos Humanos, Matemática, Administração Geral e Marketing. O conteúdo avaliado pelo exercício de Espanhol foi preservado no idioma, com explicações EN/ES e exceção por ID. Manifesto `work-05.validation.json` e logs `work-05-01/02.insert.log.json`.
 
 ## Inventário (antes)
 - 10.500 questões; 2.609 com en+es (todas completas, mesmo nº de alternativas, explicação presente); 7.891 sem tradução (~6,2M caracteres pt).
