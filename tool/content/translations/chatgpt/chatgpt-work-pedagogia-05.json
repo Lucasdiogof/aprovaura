@@ -1,0 +1,516 @@
+{
+  "batch_id": "chatgpt-work-pedagogia-05",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Manual complete EN/ES from fresh source export; preserved BNCC codes and original institutional references. Independent review pending.",
+  "count": 12,
+  "translations_count": 24,
+  "questions": [
+    {
+      "question_id": "b6b0bdbe-70b3-1706-2ff6-e3a6089a17d9",
+      "source_hash": "9935732e96c94002be12780c7de69ea2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um professor dispensa a lição de casa de um aluno nas semanas em que ele participa ativamente das aulas, e a participação aumenta. Em Skinner, a retirada da lição de casa, que o aluno considerava aversiva, caracteriza",
+        "options": [
+          "reforço positivo, pois o aluno ganha uma recompensa em troca da participação",
+          "reforço negativo, pois a retirada do aversivo aumenta o comportamento",
+          "extinção, pois a participação deixou de ter qualquer consequência",
+          "punição, pois a retirada de algo desagradável reduz o comportamento"
+        ],
+        "explanation": "No reforço negativo, retirar algo aversivo depois do comportamento aumenta sua frequência, exatamente o que ocorre com a participação. Reforço positivo exigiria acrescentar um estímulo agradável, o que não houve. A punição reduz o comportamento, e na extinção a consequência simplesmente deixa de existir, sem retirada de estímulo aversivo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A teacher excuses a student from homework in weeks when the student participates actively in class, and the student's participation increases. In Skinner's terms, removing homework, which the student found aversive, is",
+          "options": [
+            "positive reinforcement, because the student gets a reward in exchange for participating",
+            "negative reinforcement, because removing the aversive stimulus increases the behavior",
+            "extinction, because participating no longer has any consequence",
+            "punishment, because removing something unpleasant reduces the behavior"
+          ],
+          "explanation": "In negative reinforcement, removing something aversive following a behavior increases the behavior's frequency, which is exactly what happens with participation. Positive reinforcement would require adding a pleasant stimulus, which did not happen. Punishment reduces behavior. In extinction, the consequence simply stops occurring, without the removal of an aversive stimulus."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un profesor exime a un estudiante de hacer la tarea en las semanas en que participa activamente en clase, y su participación aumenta. En términos de Skinner, retirar la tarea, que el estudiante consideraba aversiva, constituye",
+          "options": [
+            "refuerzo positivo, porque el estudiante recibe una recompensa por participar",
+            "refuerzo negativo, porque la retirada del estímulo aversivo aumenta la conducta",
+            "extinción, porque la participación deja de tener consecuencias",
+            "castigo, porque retirar algo desagradable reduce la conducta"
+          ],
+          "explanation": "En el refuerzo negativo, retirar algo aversivo después de una conducta aumenta su frecuencia. Eso es lo que ocurre con la participación. El refuerzo positivo exigiría añadir un estímulo agradable, lo que no sucedió. El castigo reduce la conducta. En la extinción, la consecuencia deja de producirse sin que se retire un estímulo aversivo."
+        }
+      ]
+    },
+    {
+      "question_id": "bd1410c6-9a01-75b6-0b48-71b7b8481ed6",
+      "source_hash": "fa047a6a993e16422d798c23df2285c2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Na BNCC, as habilidades são organizadas por componente curricular, com unidades temáticas e objetos de conhecimento. Quanto à distinção entre habilidade e objeto de conhecimento, é correto afirmar que",
+        "options": [
+          "a habilidade expressa a aprendizagem esperada, e o objeto, o conteúdo",
+          "a habilidade é o conteúdo, e o objeto de conhecimento é o resultado esperado",
+          "a habilidade se refere ao professor, e o objeto de conhecimento, ao aluno",
+          "habilidade e objeto de conhecimento são sinônimos, usados indistintamente"
+        ],
+        "explanation": "Os objetos de conhecimento correspondem a conteúdos, conceitos e processos, enquanto a habilidade descreve o que os alunos devem aprender a fazer com eles. Inverter essa relação, tratá-los como sinônimos ou atribuir habilidade ao professor e objeto ao aluno desconhece a estrutura da BNCC, na qual habilidades são aprendizagens dos estudantes."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the BNCC (Base Nacional Comum Curricular), skills are organized by subject, with thematic units and objects of knowledge. Which statement correctly distinguishes a skill from an object of knowledge?",
+          "options": [
+            "The skill states the expected learning outcome, while the object specifies the content.",
+            "The skill is the content, while the object of knowledge is the expected outcome.",
+            "The skill refers to the teacher, while the object of knowledge refers to the student.",
+            "Skill and object of knowledge are synonyms used interchangeably."
+          ],
+          "explanation": "Objects of knowledge are the content, concepts, and processes. The skill describes what students should learn to do with them. Reversing this relationship, treating the terms as synonyms, or assigning the skill to the teacher and the object to the student misrepresents the BNCC structure, in which skills are outcomes of student learning."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la BNCC (Base Nacional Comum Curricular), las habilidades se organizan por componente curricular, con unidades temáticas y objetos de conocimiento. ¿Qué afirmación distingue correctamente una habilidad de un objeto de conocimiento?",
+          "options": [
+            "La habilidad expresa el aprendizaje esperado y el objeto, el contenido.",
+            "La habilidad es el contenido y el objeto de conocimiento, el resultado esperado.",
+            "La habilidad se refiere al profesor y el objeto de conocimiento, al estudiante.",
+            "Habilidad y objeto de conocimiento son sinónimos que se usan indistintamente."
+          ],
+          "explanation": "Los objetos de conocimiento corresponden a contenidos, conceptos y procesos. La habilidad describe lo que los estudiantes deben aprender a hacer con ellos. Invertir esta relación, tratar ambos términos como sinónimos o atribuir la habilidad al profesor y el objeto al estudiante desconoce la estructura de la BNCC, en la que las habilidades son aprendizajes de los estudiantes."
+        }
+      ]
+    },
+    {
+      "question_id": "958a454d-2134-6bc6-3c20-79d3af3e693f",
+      "source_hash": "e10fb578ea09b9f7c1d8e42704a42eec",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma criança que só conhecia cachorros chama uma vaca de \"cachorro grande\" e, depois, ao perceber diferenças, cria a categoria \"vaca\". Na teoria de Piaget, o ajuste do esquema que permite criar essa nova categoria é denominado",
+        "options": [
+          "assimilação, em que o novo é incorporado sem alterar o esquema",
+          "acomodação, em que o esquema é modificado diante do que não se encaixa",
+          "maturação, em que a mudança decorre apenas do amadurecimento biológico",
+          "equilibração majorante, em que o conflito é evitado"
+        ],
+        "explanation": "Chamar a vaca de cachorro grande é assimilação, pois o objeto novo é encaixado no esquema existente. Quando as diferenças geram desequilíbrio e o esquema se reorganiza com a categoria vaca, ocorre acomodação. Equilibração majorante é o resultado final de reorganizações, não evita conflito, e atribuir a mudança só à maturação ignora a interação com o meio."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A child who had only seen dogs calls a cow a \"big dog,\" then notices differences and creates the category \"cow.\" In Piaget's theory, what is the adjustment of the schema that allows the child to create this new category called?",
+          "options": [
+            "assimilation, in which something new is incorporated without changing the schema",
+            "accommodation, in which the schema changes when something does not fit it",
+            "maturation, in which the change results solely from biological development",
+            "majorant equilibration, in which conflict is avoided"
+          ],
+          "explanation": "Calling a cow a big dog is assimilation because the new object is fitted into an existing schema. When differences cause disequilibrium and the schema is reorganized to include the cow category, accommodation takes place. Majorant equilibration is the outcome of reorganizations and does not avoid conflict. Attributing the change solely to maturation ignores interaction with the environment."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un niño que solo conocía perros llama a una vaca \"perro grande\". Después, al percibir diferencias, crea la categoría \"vaca\". En la teoría de Piaget, ¿cómo se denomina el ajuste del esquema que permite crear esa nueva categoría?",
+          "options": [
+            "asimilación, en la que se incorpora lo nuevo sin modificar el esquema",
+            "acomodación, en la que se modifica el esquema ante lo que no encaja",
+            "maduración, en la que el cambio resulta solo de la maduración biológica",
+            "equilibración mayorante, en la que se evita el conflicto"
+          ],
+          "explanation": "Llamar a la vaca perro grande es asimilación, pues el objeto nuevo se incorpora al esquema existente. Cuando las diferencias generan desequilibrio y el esquema se reorganiza para incluir la categoría vaca, ocurre la acomodación. La equilibración mayorante es el resultado de reorganizaciones y no evita el conflicto. Atribuir el cambio únicamente a la maduración pasa por alto la interacción con el entorno."
+        }
+      ]
+    },
+    {
+      "question_id": "31d7cef2-2489-5999-5f50-23d10d2836d8",
+      "source_hash": "43647058071cd792d5432857666e05e6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "A LDB prevê que os sistemas de ensino assegurarão às unidades escolares públicas de educação básica progressivos graus de autonomia pedagógica e administrativa e de gestão financeira. Essa autonomia, aplicada à elaboração do PPP, significa que a escola",
+        "options": [
+          "pode definir seu projeto próprio, nos limites das normas do sistema",
+          "pode definir seu projeto livremente, sem considerar as normas gerais",
+          "fica impedida de adaptar o currículo e a organização à realidade local",
+          "deve receber o projeto elaborado pronto pela secretaria de educação"
+        ],
+        "explanation": "A autonomia da escola é progressiva e relativa: permite construir seu projeto, respeitadas as normas gerais e as do sistema de ensino. Ignorar as normas gerais extrapola a autonomia, receber o projeto pronto da secretaria a nega, e a impossibilidade de adaptar o currículo desconhece o espaço da parte diversificada."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The LDB (Lei de Diretrizes e Bases da Educação Nacional) requires education systems to give public basic education schools increasing degrees of pedagogical, administrative, and financial management autonomy. When developing its PPP (projeto político-pedagógico), this autonomy means the school",
+          "options": [
+            "may define its own plan within the education system's rules",
+            "may define its plan freely without considering general regulations",
+            "cannot adapt the curriculum or school organization to local circumstances",
+            "must receive a completed plan from the education department"
+          ],
+          "explanation": "School autonomy is gradual and qualified. The school can design its own plan while respecting general rules and those of the education system. Ignoring general rules would exceed that autonomy, and receiving a finished plan from the education department would deny it. Claiming that the school cannot adapt its curriculum overlooks the scope of its locally adaptable portion."
+        },
+        {
+          "locale": "es",
+          "prompt": "La LDB (Lei de Diretrizes e Bases da Educação Nacional) prevé que los sistemas educativos aseguren a las escuelas públicas de educación básica grados progresivos de autonomía pedagógica, administrativa y de gestión financiera. Aplicada a la elaboración del PPP (projeto político-pedagógico), esta autonomía significa que la escuela",
+          "options": [
+            "puede definir su propio proyecto dentro de los límites de las normas del sistema",
+            "puede definir libremente su proyecto sin tener en cuenta las normas generales",
+            "queda impedida de adaptar el currículo y la organización a la realidad local",
+            "debe recibir de la secretaría de educación un proyecto ya elaborado"
+          ],
+          "explanation": "La autonomía de la escuela es gradual y relativa. Permite elaborar su propio proyecto respetando las normas generales y las del sistema educativo. Ignorar las normas generales rebasa los límites de esa autonomía, y recibir de la secretaría un proyecto ya preparado la niega. Afirmar que no se puede adaptar el currículo desconoce el margen que ofrece su parte diversificada."
+        }
+      ]
+    },
+    {
+      "question_id": "f123e560-9d4f-1518-4595-345cd5d0a305",
+      "source_hash": "e81a4875bfb4f94f999efa124cb94375",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A BNCC organiza a Educação Infantil em campos de experiência, e não em componentes curriculares. Considerando essa organização, uma proposta coerente com a BNCC para crianças pequenas é",
+        "options": [
+          "avaliar as crianças por provas escritas aplicadas ao final de cada bimestre",
+          "dividir o horário em aulas isoladas de Matemática, Ciências e História",
+          "antecipar a alfabetização formal com atividades de cópia e memorização",
+          "propor brincadeiras e interações em torno dos campos de experiência"
+        ],
+        "explanation": "Os campos de experiência, como corpo, gestos e movimentos, orientam práticas baseadas em brincadeiras e interações, eixos da etapa. Dividir o horário em aulas de componentes escolares desloca a lógica para o ensino fundamental. Cópia e memorização antecipam a alfabetização formal, e a avaliação da Educação Infantil se faz por observação e registro, não por provas escritas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The BNCC (Base Nacional Comum Curricular) organizes Educação Infantil (early childhood education) into fields of experience instead of separate subjects. Which proposal for young children is consistent with this approach?",
+          "options": [
+            "assess children through written tests at the end of each two-month term",
+            "divide the schedule into separate classes in mathematics, science, and history",
+            "bring formal literacy instruction forward using copying and memorization activities",
+            "offer play activities and interactions centered on the fields of experience"
+          ],
+          "explanation": "Fields of experience such as body, gestures, and movements guide practices based on play and interaction, the foundations of this stage. Dividing the day into separate subjects imports the approach used in Ensino Fundamental. Copying and memorization bring formal literacy instruction forward. In Educação Infantil, assessment takes place through observation and documentation, rather than written tests."
+        },
+        {
+          "locale": "es",
+          "prompt": "La BNCC (Base Nacional Comum Curricular) organiza la Educação Infantil (educación infantil) en campos de experiencia y no en componentes curriculares. ¿Qué propuesta para niños pequeños es coherente con esta organización?",
+          "options": [
+            "evaluar a los niños mediante pruebas escritas al término de cada bimestre",
+            "dividir el horario en clases separadas de Matemáticas, Ciencias e Historia",
+            "adelantar la alfabetización formal con actividades de copia y memorización",
+            "proponer juegos e interacciones en torno a los campos de experiencia"
+          ],
+          "explanation": "Los campos de experiencia, como cuerpo, gestos y movimientos, orientan prácticas basadas en el juego y la interacción, ejes de esta etapa. Dividir el horario en clases por componentes traslada la lógica del Ensino Fundamental. La copia y la memorización adelantan la alfabetización formal. En la Educação Infantil se evalúa mediante la observación y el registro, no con pruebas escritas."
+        }
+      ]
+    },
+    {
+      "question_id": "87a5a445-01dc-b52a-01a0-2d92792d07ac",
+      "source_hash": "8f48a06e9cd30f2ef3609f32e34adbff",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Dermeval Saviani agrupa as tendências pedagógicas em teorias não críticas e críticas. Entre as teorias não críticas, que acreditam ser a escola capaz de, por si só, equalizar a sociedade, estão",
+        "options": [
+          "a pedagogia tradicional, a teoria da escola dualista e o tecnicismo",
+          "a Escola Nova, a teoria da violência simbólica e o tecnicismo",
+          "a pedagogia histórico-crítica, a Escola Nova e a pedagogia tradicional",
+          "a pedagogia tradicional, a Escola Nova e o tecnicismo"
+        ],
+        "explanation": "Na classificação de Saviani, as teorias não críticas compreendem a pedagogia tradicional, a Escola Nova e o tecnicismo, que enxergam a escola como força de equalização social. A escola dualista e a violência simbólica pertencem às teorias crítico-reprodutivistas, que mostram a escola reproduzindo desigualdades. A histórico-crítica é a proposta crítica do próprio autor, não uma teoria não crítica."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Dermeval Saviani groups pedagogical trends into noncritical and critical theories. Which are among the noncritical theories, which hold that schooling can equalize society on its own?",
+          "options": [
+            "traditional pedagogy, dual-school theory, and technicism",
+            "Escola Nova (the New School movement), the theory of symbolic violence, and technicism",
+            "historical-critical pedagogy, Escola Nova, and traditional pedagogy",
+            "traditional pedagogy, Escola Nova, and technicism"
+          ],
+          "explanation": "In Saviani's classification, noncritical theories include traditional pedagogy, Escola Nova, and technicism. They see schools as a force for making society more equal. Dual-school theory and the theory of symbolic violence are critical-reproduction theories, which show schools reproducing inequalities. Historical-critical pedagogy is Saviani's own critical proposal, rather than a noncritical theory."
+        },
+        {
+          "locale": "es",
+          "prompt": "Dermeval Saviani agrupa las corrientes pedagógicas en teorías no críticas y críticas. ¿Cuáles integran las teorías no críticas, que consideran que la escuela puede igualar a la sociedad por sí sola?",
+          "options": [
+            "la pedagogía tradicional, la teoría de la escuela dualista y el tecnicismo",
+            "la Escuela Nueva, la teoría de la violencia simbólica y el tecnicismo",
+            "la pedagogía histórico-crítica, la Escuela Nueva y la pedagogía tradicional",
+            "la pedagogía tradicional, la Escuela Nueva y el tecnicismo"
+          ],
+          "explanation": "En la clasificación de Saviani, las teorías no críticas comprenden la pedagogía tradicional, la Escuela Nueva y el tecnicismo. Conciben la escuela como una fuerza de igualación social. La escuela dualista y la violencia simbólica pertenecen a las teorías crítico-reproductivistas, que muestran que la escuela reproduce desigualdades. La pedagogía histórico-crítica es la propuesta crítica del propio Saviani, no una teoría no crítica."
+        }
+      ]
+    },
+    {
+      "question_id": "568be505-3a03-3207-ea7a-862c50d5d707",
+      "source_hash": "5371da92806bde0d3358d33e15ecc2d4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em uma aula de geometria, o professor apresenta primeiro objetos manipuláveis, depois representações em desenho e, só então, a formalização por símbolos, retomando o tema em níveis crescentes de complexidade nos anos seguintes. Essa organização lembra a proposta de Bruner, que prevê",
+        "options": [
+          "três modos de representação e um currículo em espiral",
+          "mediação exclusiva pela linguagem desde os primeiros anos",
+          "condicionamento por reforço de respostas intermediárias",
+          "estágios fixos de maturação, que impedem o ensino antecipado"
+        ],
+        "explanation": "Bruner descreve três modos de representação, enativo, icônico e simbólico, e defende o currículo em espiral, no qual os temas são retomados com profundidade crescente. Ele rejeita estágios que impedem o ensino antecipado, não se baseia em reforço de respostas e não limita a mediação à linguagem, já que a ação e a imagem são etapas previstas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a geometry lesson, a teacher starts with objects students can handle, then introduces drawings, and only then formalizes the topic using symbols. In later years, the teacher returns to the topic at increasing levels of complexity. This resembles Bruner's proposal, which includes",
+          "options": [
+            "three modes of representation and a spiral curriculum",
+            "mediation exclusively through language from the earliest years",
+            "conditioning by reinforcing intermediate responses",
+            "fixed stages of maturation that prevent topics from being taught earlier"
+          ],
+          "explanation": "Bruner describes three modes of representation: enactive, iconic, and symbolic. He advocates a spiral curriculum in which topics are revisited in greater depth. He rejects stages that rule out earlier instruction, does not rely on response reinforcement, and does not limit mediation to language, since action and images are among the proposed modes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una clase de geometría, el profesor presenta primero objetos que se pueden manipular, después representaciones en dibujos y solo entonces formaliza el tema mediante símbolos. En los años siguientes lo retoma con niveles crecientes de complejidad. Esta organización recuerda la propuesta de Bruner, que contempla",
+          "options": [
+            "tres modos de representación y un currículo en espiral",
+            "mediación exclusiva por medio del lenguaje desde los primeros años",
+            "condicionamiento por refuerzo de respuestas intermedias",
+            "etapas fijas de maduración que impiden enseñar los temas antes"
+          ],
+          "explanation": "Bruner describe tres modos de representación: enactivo, icónico y simbólico. Defiende el currículo en espiral, en el que los temas se retoman con una profundidad creciente. Rechaza las etapas que impiden adelantar la enseñanza, no se basa en el refuerzo de respuestas y no limita la mediación al lenguaje, ya que la acción y la imagen son modos previstos."
+        }
+      ]
+    },
+    {
+      "question_id": "aee633b8-0628-dcd5-d697-94e12ad5449f",
+      "source_hash": "85fa9299fa09717c600b4199a30b81cf",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um professor de ciências, antes de apresentar o conceito de densidade, pergunta aos alunos por que um navio de ferro flutua e retoma o que eles já sabem sobre peso e volume. Na teoria de Ausubel, o professor busca ativar",
+        "options": [
+          "subsunçores, ideias prévias às quais o novo conceito se ancora",
+          "comportamentos modelados, que são aprendidos por observação do adulto",
+          "reforços externos, que consolidam a resposta considerada correta",
+          "estágios de desenvolvimento, que limitam o que pode ser aprendido"
+        ],
+        "explanation": "Para a aprendizagem significativa de Ausubel, o novo conteúdo deve se ligar de modo não arbitrário a ideias já presentes na estrutura cognitiva, os subsunçores. Reforços externos remetem ao behaviorismo, estágios de desenvolvimento a Piaget e modelagem por observação a Bandura. A pergunta inicial serve justamente para ancorar o conceito nos conhecimentos de peso e volume."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Before introducing density, a science teacher asks why an iron ship floats and revisits what students already know about weight and volume. In Ausubel's theory, what is the teacher trying to activate?",
+          "options": [
+            "subsumers, prior ideas to which the new concept can be anchored",
+            "modeled behaviors learned by observing an adult",
+            "external reinforcers that consolidate the response considered correct",
+            "developmental stages that limit what can be learned"
+          ],
+          "explanation": "In Ausubel's meaningful learning, new content must connect in a non-arbitrary way to ideas already present in the learner's cognitive structure, known as subsumers. External reinforcement is associated with behaviorism, developmental stages with Piaget, and modeling through observation with Bandura. The opening question serves to anchor the concept in students' knowledge of weight and volume."
+        },
+        {
+          "locale": "es",
+          "prompt": "Antes de presentar el concepto de densidad, un profesor de Ciencias pregunta por qué flota un barco de hierro y retoma lo que los estudiantes ya saben sobre el peso y el volumen. Según la teoría de Ausubel, ¿qué busca activar el profesor?",
+          "options": [
+            "subsumidores, ideas previas en las que se ancla el concepto nuevo",
+            "conductas modeladas que se aprenden por observación del adulto",
+            "refuerzos externos que consolidan la respuesta que se considera correcta",
+            "etapas del desarrollo que limitan lo que se puede aprender"
+          ],
+          "explanation": "Para el aprendizaje significativo de Ausubel, el nuevo contenido debe vincularse de forma no arbitraria con ideas que ya están presentes en la estructura cognitiva, los subsumidores. Los refuerzos externos remiten al conductismo, las etapas de desarrollo a Piaget y el modelado por observación a Bandura. La pregunta inicial sirve precisamente para anclar el concepto en los conocimientos sobre peso y volumen."
+        }
+      ]
+    },
+    {
+      "question_id": "3e4521ce-919b-ac85-35d9-99c65c8f99e1",
+      "source_hash": "c19b8177fbdbc5899ed2c8d3b0dd34fc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Do ponto de vista da gestão democrática, quem deve participar da construção do PPP?",
+        "options": [
+          "Professores, gestores, funcionários, estudantes e famílias, também no acompanhamento e na avaliação do projeto",
+          "Uma equipe técnica externa contratada, para garantir neutralidade na redação do texto final do documento da escola",
+          "O diretor, que depois informa os demais profissionais da escola sobre o conteúdo do documento já concluído",
+          "O órgão central da rede, cabendo à escola executar aquilo que foi definido pela secretaria de educação"
+        ],
+        "explanation": "A gestão democrática pressupõe participação de toda a comunidade escolar na elaboração, no acompanhamento e na avaliação do PPP, o que dá legitimidade e compromisso às decisões. Elaboração apenas pelo diretor, por consultoria externa ou pelo órgão central reduz a escola a executora e esvazia o caráter coletivo e contextualizado do projeto."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "From the perspective of democratic school governance, who should take part in developing the PPP (projeto político-pedagógico)?",
+          "options": [
+            "Teachers, administrators, staff, students, and families, who also help monitor and evaluate the plan.",
+            "A contracted outside technical team, to ensure neutrality when writing the school's final document.",
+            "The principal, who then informs the rest of the school staff of the completed document's contents.",
+            "The education system's central office, leaving the school to carry out what the education department has decided."
+          ],
+          "explanation": "Democratic school governance calls for the whole school community to help develop, monitor, and evaluate the PPP. This gives decisions legitimacy and fosters commitment to them. Having only the principal, an outside consultant, or the central office develop the plan reduces the school to implementing it and undermines the collective and locally grounded character of the plan."
+        },
+        {
+          "locale": "es",
+          "prompt": "Desde la perspectiva de la gestión democrática, ¿quién debe participar en la elaboración del PPP (projeto político-pedagógico)?",
+          "options": [
+            "Profesores, directivos, personal, estudiantes y familias, también en el seguimiento y la evaluación del proyecto.",
+            "Un equipo técnico externo contratado, para garantizar la neutralidad al redactar el documento final de la escuela.",
+            "El director, que después informa a los demás profesionales de la escuela del contenido del documento terminado.",
+            "El órgano central de la red, y la escuela se encarga de ejecutar lo definido por la secretaría de educación."
+          ],
+          "explanation": "La gestión democrática supone la participación de toda la comunidad escolar en la elaboración, el seguimiento y la evaluación del PPP. Esto da legitimidad a las decisiones y fomenta el compromiso con ellas. Encargar la elaboración solo al director, a una consultoría externa o al órgano central reduce la escuela a ejecutora y debilita el carácter colectivo y contextualizado del proyecto."
+        }
+      ]
+    },
+    {
+      "question_id": "177b3577-84b4-90f0-54f8-c154d675961c",
+      "source_hash": "94b5662b63cd1503afc96fb9130af114",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Howard Gardner propôs a teoria das inteligências múltiplas, segundo a qual as pessoas apresentam diferentes perfis de capacidades, como a linguística, a lógico-matemática e a musical. Uma implicação pedagógica frequentemente associada a essa teoria é",
+        "options": [
+          "aplicar um único teste padronizado que meça a inteligência geral",
+          "diversificar as formas de apresentar conteúdos e de avaliar os alunos",
+          "agrupar os alunos de forma rígida por tipo de inteligência",
+          "evitar atividades artísticas para priorizar a linguagem e a matemática"
+        ],
+        "explanation": "Reconhecer perfis variados leva a diversificar linguagens e instrumentos de ensino e de avaliação. Um único teste de inteligência geral vai contra a pluralidade proposta, o agrupamento rígido por tipo reduz o aluno a um rótulo, e evitar atividades artísticas negaria justamente as inteligências musical, corporal e espacial valorizadas pelo autor."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Howard Gardner proposed the theory of multiple intelligences, according to which people have different profiles of abilities, such as linguistic, logical-mathematical, and musical abilities. Which educational implication is often associated with this theory?",
+          "options": [
+            "Use a single standardized test to measure general intelligence.",
+            "Vary the ways in which material is presented and students are assessed.",
+            "Group students rigidly by type of intelligence.",
+            "Avoid arts activities to prioritize language and mathematics."
+          ],
+          "explanation": "Recognizing varied profiles leads educators to diversify the forms of expression and tools used in teaching and assessment. A single general intelligence test conflicts with the proposed diversity. Rigid grouping by type reduces students to labels. Avoiding arts activities would disregard the musical, bodily, and spatial intelligences Gardner emphasized."
+        },
+        {
+          "locale": "es",
+          "prompt": "Howard Gardner propuso la teoría de las inteligencias múltiples, según la cual las personas presentan distintos perfiles de capacidades, como la lingüística, la lógico-matemática y la musical. ¿Qué implicación pedagógica se asocia con frecuencia a esta teoría?",
+          "options": [
+            "Aplicar una sola prueba estandarizada que mida la inteligencia general.",
+            "Diversificar las formas de presentar los contenidos y de evaluar a los estudiantes.",
+            "Agrupar a los estudiantes de manera rígida por tipo de inteligencia.",
+            "Evitar las actividades artísticas para dar prioridad a la lengua y las matemáticas."
+          ],
+          "explanation": "Reconocer perfiles variados lleva a diversificar los lenguajes y los instrumentos de enseñanza y evaluación. Una sola prueba de inteligencia general contradice la pluralidad que plantea la teoría. Agrupar rígidamente por tipo reduce al estudiante a una etiqueta. Evitar las actividades artísticas desatendería precisamente las inteligencias musical, corporal y espacial que Gardner valora."
+        }
+      ]
+    },
+    {
+      "question_id": "e9719e2e-3cdb-37de-ef03-d8d3928f7b36",
+      "source_hash": "aba7500cb6ab1ed31559bf21dce8be68",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Na teoria de Piaget, qual característica marca o estágio pré-operatório, aproximadamente dos 2 aos 7 anos?",
+        "options": [
+          "Capacidade de formular hipóteses e raciocinar de modo dedutivo sobre situações abstratas, sem apoio de objetos concretos",
+          "Surgimento da função simbólica, com egocentrismo e dificuldade de compreender a conservação de quantidades",
+          "Raciocínio lógico sobre objetos concretos, com reversibilidade, seriação e classificação já dominadas",
+          "Construção do conhecimento por meio de ações sensoriais e motoras, ainda sem representação mental"
+        ],
+        "explanation": "No pré-operatório surge a função simbólica (linguagem, jogo simbólico), mas o pensamento é egocêntrico e a criança não conserva quantidades. O raciocínio hipotético-dedutivo é do estágio formal; a ação sensorial e motora sem representação é do sensório-motor; reversibilidade, seriação e classificação marcam o operatório concreto."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In Piaget's theory, what characterizes the preoperational stage, from approximately ages 2 to 7?",
+          "options": [
+            "The ability to form hypotheses and reason deductively about abstract situations without relying on concrete objects.",
+            "The emergence of symbolic function, with egocentrism and difficulty understanding the conservation of quantities.",
+            "Logical reasoning about concrete objects, with reversibility, seriation, and classification already mastered.",
+            "The construction of knowledge through sensory and motor actions, with no mental representation yet."
+          ],
+          "explanation": "Symbolic function, including language and symbolic play, emerges in the preoperational stage, but thinking is egocentric and the child does not yet conserve quantities. Hypothetical-deductive reasoning belongs to the formal operational stage. Sensory and motor action without representation belongs to the sensorimotor stage. Reversibility, seriation, and classification characterize the concrete operational stage."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la teoría de Piaget, ¿qué característica distingue la etapa preoperatoria, aproximadamente de los 2 a los 7 años?",
+          "options": [
+            "La capacidad de formular hipótesis y razonar de manera deductiva sobre situaciones abstractas sin apoyo de objetos concretos.",
+            "La aparición de la función simbólica, con egocentrismo y dificultad para comprender la conservación de cantidades.",
+            "El razonamiento lógico acerca de objetos concretos, con dominio de la reversibilidad, la seriación y la clasificación.",
+            "La construcción de conocimientos mediante acciones sensoriales y motoras, aún sin representación mental."
+          ],
+          "explanation": "En la etapa preoperatoria surge la función simbólica (lenguaje y juego simbólico), pero el pensamiento es egocéntrico y el niño aún no conserva cantidades. El razonamiento hipotético-deductivo corresponde a la etapa formal. La acción sensorial y motora sin representación corresponde a la sensoriomotora. La reversibilidad, la seriación y la clasificación caracterizan la etapa de las operaciones concretas."
+        }
+      ]
+    },
+    {
+      "question_id": "c037e61a-9264-ce63-ab61-c52e9699e90b",
+      "source_hash": "0440cf24c01272db9924070831cf6215",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "pedagogia",
+      "family": "pedagogia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "No Ensino Fundamental, a BNCC organiza o currículo em áreas do conhecimento. O conjunto que corresponde exatamente a essas áreas é:",
+        "options": [
+          "Linguagens, Matemática, Ciências da Natureza, Ciências Humanas e Educação Física",
+          "Língua Portuguesa, Matemática, História, Geografia, Ciências e Educação Física",
+          "Linguagens, Matemática, Ciências Humanas, Educação Física, Arte e Ensino Religioso",
+          "Linguagens, Matemática, Ciências da Natureza, Ciências Humanas e Ensino Religioso"
+        ],
+        "explanation": "As áreas do Ensino Fundamental na BNCC são Linguagens, Matemática, Ciências da Natureza, Ciências Humanas e Ensino Religioso. Tratar Educação Física como área e omitir o Ensino Religioso erra a lista, pois a Educação Física é componente de Linguagens. Listar disciplinas isoladas confunde área com componente curricular, e deixar Ciências da Natureza de fora e incluir Arte como área também destoa do documento."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In Ensino Fundamental, the BNCC (Base Nacional Comum Curricular) groups the curriculum into areas of knowledge. Which list gives those areas exactly?",
+          "options": [
+            "Languages, Mathematics, Natural Sciences, Human Sciences, and Physical Education",
+            "Portuguese, Mathematics, History, Geography, Science, and Physical Education",
+            "Languages, Mathematics, Human Sciences, Physical Education, Art, and Religious Education",
+            "Languages, Mathematics, Natural Sciences, Human Sciences, and Religious Education"
+          ],
+          "explanation": "The BNCC areas for Ensino Fundamental are Languages, Mathematics, Natural Sciences, Human Sciences, and Religious Education. Listing Physical Education as an area and omitting Religious Education is incorrect because Physical Education is a subject within Languages. Listing individual subjects confuses areas with curriculum subjects. Leaving out Natural Sciences and listing Art as an area also departs from the document."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el Ensino Fundamental, la BNCC (Base Nacional Comum Curricular) organiza el currículo en áreas de conocimiento. ¿Qué lista corresponde exactamente a esas áreas?",
+          "options": [
+            "Lenguajes, Matemáticas, Ciencias de la Naturaleza, Ciencias Humanas y Educación Física",
+            "Lengua Portuguesa, Matemáticas, Historia, Geografía, Ciencias y Educación Física",
+            "Lenguajes, Matemáticas, Ciencias Humanas, Educación Física, Arte y Enseñanza Religiosa",
+            "Lenguajes, Matemáticas, Ciencias de la Naturaleza, Ciencias Humanas y Enseñanza Religiosa"
+          ],
+          "explanation": "Las áreas del Ensino Fundamental en la BNCC son Lenguajes, Matemáticas, Ciencias de la Naturaleza, Ciencias Humanas y Enseñanza Religiosa. Considerar la Educación Física un área y omitir la Enseñanza Religiosa produce una lista incorrecta, pues la Educación Física es un componente de Lenguajes. Enumerar asignaturas por separado confunde área y componente curricular. Omitir Ciencias de la Naturaleza e incluir Arte como área también se aparta del documento."
+        }
+      ]
+    }
+  ],
+  "skipped": []
+}
