@@ -1,6 +1,6 @@
 {
   "batch_id": "chatgpt-work-L020_psicologia-02",
-  "status": "draft_pending_independent_review",
+  "status": "reviewed_for_import",
   "source": "Supabase public.servable_questions",
   "source_project": "cesuqfgrtcitatxvokez",
   "count": 20,
@@ -110,7 +110,7 @@
       "translations": [
         {
           "locale": "en",
-          "prompt": "Ebbinghaus's forgetting curve suggests that, to fix content in memory, the most appropriate strategy is:",
+          "prompt": "Ebbinghaus's forgetting curve suggests that, to retain material in memory, the most appropriate strategy is:",
           "options": [
             "studying everything in a single long session the night before the test",
             "reading it once, very attentively",
@@ -198,7 +198,7 @@
           "options": [
             "The student was distracted during the whole demonstration and did not pay attention to the classmate.",
             "The student remembers the steps, but lacks the coordination to perform them.",
-            "The student remembers and is able to perform it, but sees no use in doing so.",
+            "The student remembers and is able to perform the steps, but sees no use in doing so.",
             "The student watched the demonstration, but cannot remember the steps shown."
           ],
           "explanation": "Retention is the encoding and storage of the observed information; if the student saw but does not remember the steps, there is a retention failure. Remembering without being able to perform indicates a failure in motor reproduction. Being distracted is a failure of attention. Knowing how to do it but having no interest is a failure of motivation. Each situation points to one of the four processes described by the author."
@@ -325,7 +325,7 @@
             "The person perceives no relationship between their action and the results obtained.",
             "The person acts out of interest in and satisfaction with the activity itself.",
             "The person carries out the activity due to group pressure and fear of exclusion.",
-            "The person carries out the activity to obtain grades, prizes, or avoid punishment."
+            "The person carries out the activity to obtain grades or prizes or to avoid punishment."
           ],
           "explanation": "In self-determination theory, intrinsic motivation comes from pleasure in and interest in the activity itself. Acting to obtain grades, prizes, or avoid punishment is extrinsic motivation; giving in to group pressure is external or introjected regulation; not perceiving a relationship between action and result characterizes amotivation."
         },
@@ -614,7 +614,7 @@
       "translations": [
         {
           "locale": "en",
-          "prompt": "In Carol Dweck, by praising a student for \"being very smart\" after a correct answer, the teacher runs the risk of reinforcing:",
+          "prompt": "According to Carol Dweck, by praising a student for \"being very smart\" after a correct answer, the teacher runs the risk of reinforcing:",
           "options": [
             "the fixed mindset, in which performance is seen as proof of an unchangeable ability",
             "attribution to luck, in which success does not depend on the student",

@@ -1,0 +1,386 @@
+{
+  "batch_id": "chatgpt-work-marketing-001",
+  "status": "reviewed_for_import",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Translated in Work from the original, with option order and answer index retained. Independent review pending.",
+  "count": 9,
+  "translations_count": 18,
+  "skipped": [
+    {
+      "question_id": "04cf06c2-7356-6169-fa39-6cf19bbbbbbf",
+      "reason": "O original descreve dupla negação, mas apresenta uma única negação."
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "7c0416e6-c887-824d-076a-3f586e21a3f3",
+      "source_hash": "826b824cb90ac0cfbedf402261f559cb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma fabricante de molhos vende para uma distribuidora regional, que revende a supermercados, que por sua vez vendem aos consumidores finais. Em relação ao número de níveis de canal, esse é um canal de",
+        "options": [
+          "dois níveis, com dois intermediários entre o fabricante e o consumidor",
+          "um nível, com apenas o varejista entre o fabricante e o consumidor final",
+          "nível zero, sem intermediários entre o fabricante e o consumidor final",
+          "três níveis, com atacadista, distribuidor e varejista em sequência até o consumidor"
+        ],
+        "explanation": "Conta-se o número de intermediários: distribuidora e supermercado, dois. Nível zero é a venda direta ao consumidor. Um nível teria só o varejista, e três níveis exigiriam mais um intermediário, que não aparece na cadeia descrita."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A sauce manufacturer sells to a regional distributor, which resells to supermarkets that in turn sell to end consumers. By number of channel levels, this is a channel with",
+          "options": [
+            "two levels, with two intermediaries between the manufacturer and the consumer",
+            "one level, with only the retailer between the manufacturer and the end consumer",
+            "zero levels, with no intermediaries between the manufacturer and the end consumer",
+            "three levels, with a wholesaler, a distributor, and a retailer handling the product in that order before it reaches the consumer"
+          ],
+          "explanation": "Count the intermediaries: there are two, the distributor and the supermarket. A zero-level channel is a direct sale to the consumer. A one-level channel would involve only the retailer, while a three-level channel would require another intermediary that does not appear in the chain described."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un fabricante de salsas vende a una distribuidora regional, que revende a supermercados, los cuales venden a los consumidores finales. Por número de niveles, se trata de un canal de",
+          "options": [
+            "dos niveles, con dos intermediarios entre el fabricante y el consumidor",
+            "un nivel, con el minorista como único intermediario entre el fabricante y el consumidor final",
+            "nivel cero, sin intermediarios entre el fabricante y el consumidor final",
+            "tres niveles, con un mayorista, un distribuidor y un minorista, en ese orden, hasta llegar al consumidor"
+          ],
+          "explanation": "Se cuentan los intermediarios: la distribuidora y el supermercado, dos en total. En el nivel cero, el fabricante vende directamente al consumidor. Un canal de un nivel tendría solo al minorista, y uno de tres niveles exigiría un intermediario más, que no aparece en la cadena descrita."
+        }
+      ]
+    },
+    {
+      "question_id": "7e21ca8b-e012-f079-4143-50b578f19ac0",
+      "source_hash": "0c5f6a3f3a23dae179c33471c585d8e2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma marca consolidada de sabão em pó lança amaciante de roupas usando o mesmo nome e a mesma identidade visual. Em termos de estratégia de marca, trata-se de",
+        "options": [
+          "multimarcas, que lança produtos da mesma categoria com nomes diferentes entre si",
+          "cobranding, que une duas marcas de empresas distintas em uma mesma oferta",
+          "extensão de marca, que aplica um nome conhecido a produtos de categoria nova",
+          "extensão de linha, que adiciona itens da mesma categoria, como sabores ou tamanhos"
+        ],
+        "explanation": "Usar uma marca já conhecida em outra categoria de produto (de sabão em pó para amaciante) é extensão de marca. Extensão de linha acrescenta variações dentro da mesma categoria. Multimarcas usaria nomes distintos, e cobranding exigiria duas marcas diferentes, o que não ocorre."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An established powdered laundry detergent brand launches a fabric softener using the same name and visual identity. In terms of brand strategy, this is an example of",
+          "options": [
+            "multibranding, which launches products in the same category under different names",
+            "cobranding, which combines two brands from different companies in one offering",
+            "brand extension, which uses a familiar name for products in a new category",
+            "line extension, which adds variants such as flavors or sizes within the same category"
+          ],
+          "explanation": "Using a familiar brand in a different product category, from powdered laundry detergent to fabric softener, is a brand extension. A line extension adds variants within the same category. Multibranding would use different names, and cobranding would require two different brands, which is not the case here."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una marca consolidada de detergente en polvo lanza un suavizante para ropa con el mismo nombre y la misma identidad visual. En términos de estrategia de marca, se trata de",
+          "options": [
+            "una estrategia multimarca, que lanza productos de la misma categoría con nombres distintos",
+            "una alianza de marcas (cobranding), que reúne a dos marcas de empresas distintas en una misma oferta",
+            "una extensión de marca, que aplica un nombre conocido a productos de una categoría nueva",
+            "una extensión de línea, que añade productos de la misma categoría, como sabores o tamaños"
+          ],
+          "explanation": "Usar una marca conocida en otra categoría de producto, del detergente en polvo al suavizante, es una extensión de marca. Una extensión de línea añade variantes dentro de la misma categoría. La estrategia multimarca emplearía nombres distintos y una alianza de marcas requeriría dos marcas diferentes, lo que no ocurre aquí."
+        }
+      ]
+    },
+    {
+      "question_id": "08300a0e-f55b-e395-2034-ccda801d5d6a",
+      "source_hash": "1e74ef4ac41b6c23499cefb9ca202c44",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Máquinas que vendem salgados, refrigerantes e itens de higiene em estações de metrô, sem atendente, são um exemplo de",
+        "options": [
+          "loja de departamentos, na forma de grande magazine",
+          "varejo de loja, na forma de loja de conveniência",
+          "atacado de autosserviço, na forma de atacarejo",
+          "varejo sem loja, na forma de venda automática"
+        ],
+        "explanation": "Venda por máquinas (vending) é varejo sem loja, na modalidade de venda automática. Lojas de conveniência têm espaço físico e atendimento ou caixa. O atacarejo combina preços de atacado e varejo em lojas de grande porte. Lojas de departamentos reúnem várias seções sob a mesma administração, e nada disso ocorre nas máquinas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Unattended machines that sell savory snacks, soft drinks, and personal care items in subway stations are an example of",
+          "options": [
+            "a department store in the form of a large general merchandise store",
+            "store retailing in the form of a convenience store",
+            "self-service wholesaling in the form of a cash-and-carry store",
+            "nonstore retailing in the form of vending"
+          ],
+          "explanation": "Selling through machines is a form of nonstore retailing known as vending. Convenience stores have physical premises and an attendant or a checkout. Cash-and-carry combines wholesale and retail pricing in large-format stores. Department stores bring together several departments under one management. None of these features is present in vending machines."
+        },
+        {
+          "locale": "es",
+          "prompt": "Las máquinas que venden bocadillos salados, refrescos y artículos de higiene en estaciones de metro sin atención de personal son un ejemplo de",
+          "options": [
+            "tienda por departamentos, en la modalidad de gran almacén",
+            "venta minorista con local, en la modalidad de tienda de conveniencia",
+            "venta mayorista de autoservicio, en la modalidad mayorista-minorista",
+            "venta minorista sin local, en la modalidad de venta automática"
+          ],
+          "explanation": "La venta mediante máquinas (vending) es una modalidad de venta minorista sin local, llamada venta automática. Las tiendas de conveniencia tienen un espacio físico con atención o caja. El formato mayorista-minorista combina precios mayoristas y minoristas en establecimientos de gran tamaño. Las tiendas por departamentos reúnen varias secciones bajo una misma administración. Nada de esto ocurre en las máquinas."
+        }
+      ]
+    },
+    {
+      "question_id": "e7d93565-cfba-6ac5-3658-547e7e3b2bb5",
+      "source_hash": "8e19db3268021fe91ada52bc85e8de7d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um comerciante quer que a margem de lucro bruto seja de 25% sobre o preço de venda de um item cujo custo é R$ 90,00. O preço que ele deve praticar é",
+        "options": [
+          "R$ 112,50, resultado de 90 multiplicado por 1,25",
+          "R$ 67,50, resultado de 90 multiplicado por 0,75",
+          "R$ 120,00, resultado de 90 dividido por 0,75",
+          "R$ 90,25, resultado de somar 0,25 ao custo"
+        ],
+        "explanation": "Se a margem é de 25% sobre o preço, o custo equivale a 75% do preço: preço = 90 ÷ 0,75 = 120, e o lucro de 30 representa 25% de 120. Aplicar 25% sobre o custo (112,50) é markup, não margem sobre a venda. Somar 0,25 ao custo é erro de escala. Multiplicar por 0,75 faz o preço ficar abaixo do custo, o que gera prejuízo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A retailer wants a gross margin of 25% of the selling price on an item that costs R$ 90.00. What price should the retailer charge?",
+          "options": [
+            "R$ 112.50, found by multiplying 90 by 1.25",
+            "R$ 67.50, found by multiplying 90 by 0.75",
+            "R$ 120.00, found by dividing 90 by 0.75",
+            "R$ 90.25, found by adding 0.25 to the cost"
+          ],
+          "explanation": "If the margin is 25% of the price, the cost represents 75% of the price: price = 90 ÷ 0.75 = 120, and the profit of 30 is 25% of 120. Adding 25% to cost (112.50) gives a markup, rather than a margin on the selling price. Adding 0.25 to the cost uses the wrong scale. Multiplying by 0.75 gives a price below the cost, resulting in a loss."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un comerciante quiere que el margen de ganancia bruta sea del 25% del precio de venta de un artículo cuyo costo es R$ 90,00. ¿Qué precio debe cobrar?",
+          "options": [
+            "R$ 112,50, resultado de multiplicar 90 por 1,25",
+            "R$ 67,50, resultado de multiplicar 90 por 0,75",
+            "R$ 120,00, resultado de dividir 90 por 0,75",
+            "R$ 90,25, resultado de sumar 0,25 al costo"
+          ],
+          "explanation": "Si el margen es del 25% del precio, el costo equivale al 75% del precio: precio = 90 ÷ 0,75 = 120, y la ganancia de 30 representa el 25% de 120. Aplicar el 25% al costo (112,50) es aplicar un recargo, no calcular un margen sobre el precio de venta. Sumar 0,25 al costo es un error de escala. Multiplicar por 0,75 da un precio inferior al costo, lo que genera una pérdida."
+        }
+      ]
+    },
+    {
+      "question_id": "0f37811c-2217-0cfe-1ff9-0c0e5e339f72",
+      "source_hash": "c7ae3b17f18deca39bb668557db9a25e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma rede de pizzarias distribui, por duas semanas, cupons de 30% de desconto válidos apenas às terças-feiras. No composto de comunicação, essa ação é classificada como",
+        "options": [
+          "propaganda, que veicula mensagens pagas e impessoais por meios de comunicação de massa",
+          "venda pessoal, que depende da interação direta entre vendedor e comprador",
+          "relações públicas, que constroem a imagem da empresa com a imprensa e a comunidade",
+          "promoção de vendas, que usa incentivos de curto prazo para estimular a compra"
+        ],
+        "explanation": "Cupons, descontos temporários, amostras e concursos são incentivos de curto prazo típicos da promoção de vendas. Propaganda envolve veiculação paga de mensagem em mídia. Relações públicas cuidam de imagem e relacionamento com públicos. Venda pessoal exige contato direto de um vendedor, o que não ocorre na distribuição de cupons."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "For two weeks, a pizza chain hands out coupons for 30% off that are valid only on Tuesdays. In the marketing communications mix, this activity is classified as",
+          "options": [
+            "advertising, which carries paid, impersonal messages through mass media",
+            "personal selling, which relies on direct interaction between a salesperson and a buyer",
+            "public relations, which helps build the company's image with the press and the community",
+            "sales promotion, which uses short-term incentives to encourage purchases"
+          ],
+          "explanation": "Coupons, temporary discounts, samples, and contests are short-term incentives typical of sales promotion. Advertising involves paying to place messages in the media. Public relations focuses on image and relationships with publics. Personal selling requires direct contact with a salesperson, which does not occur when coupons are handed out."
+        },
+        {
+          "locale": "es",
+          "prompt": "Durante dos semanas, una cadena de pizzerías distribuye cupones del 30% de descuento válidos únicamente los martes. En la mezcla de comunicación de marketing, esta acción se clasifica como",
+          "options": [
+            "publicidad, que difunde mensajes pagados e impersonales a través de medios de comunicación masiva",
+            "venta personal, que depende de la interacción directa entre vendedor y comprador",
+            "relaciones públicas, que construyen la imagen de la empresa ante la prensa y la comunidad",
+            "promoción de ventas, que utiliza incentivos de corto plazo para estimular la compra"
+          ],
+          "explanation": "Los cupones, los descuentos temporales, las muestras y los concursos son incentivos de corto plazo típicos de la promoción de ventas. La publicidad implica pagar por difundir mensajes en los medios. Las relaciones públicas se ocupan de la imagen y de la relación con los públicos. La venta personal exige contacto directo con un vendedor, que no se produce al distribuir cupones."
+        }
+      ]
+    },
+    {
+      "question_id": "be8b6354-de9d-0316-dbed-18e88cc35c1e",
+      "source_hash": "10659eb9ed5d9259e823ff5ccca3a8ed",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Para uma campanha de marca, um anunciante gastou R$ 12.000 em mídia digital e obteve 800.000 impressões. O custo por mil impressões (CPM) é de",
+        "options": [
+          "R$ 0,015, resultado de 12.000 dividido por 800.000 impressões em uma só unidade",
+          "R$ 15,00, resultado de 12.000 dividido por 800 milhares de impressões",
+          "R$ 66,67, resultado de 800.000 dividido por 12.000 impressões por real investido",
+          "R$ 150,00, resultado de 12.000 dividido por 80 dezenas de milhar de impressões"
+        ],
+        "explanation": "O CPM é o custo por mil impressões: 12.000 ÷ (800.000 ÷ 1.000) = 15 reais. Dividir pelo número total de impressões dá o custo por impressão, e não por mil. A razão invertida (impressões por real) é uma medida de alcance por custo, em outra unidade. Dividir por 80 tira a escala errada. O raciocínio exige converter impressões em milhares antes de calcular."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "For a brand campaign, an advertiser spent R$ 12,000 on digital media and received 800,000 impressions. What is the cost per thousand impressions (CPM)?",
+          "options": [
+            "R$ 0.015, found by dividing 12,000 by 800,000 impressions counted individually",
+            "R$ 15.00, found by dividing 12,000 by 800 groups of one thousand impressions",
+            "R$ 66.67, found by dividing 800,000 by 12,000 to get impressions per real spent",
+            "R$ 150.00, found by dividing 12,000 by 80 groups of ten thousand impressions"
+          ],
+          "explanation": "CPM is the cost per thousand impressions: 12,000 ÷ (800,000 ÷ 1,000) = 15 reais. Dividing by the total impressions gives the cost per impression rather than per thousand. The inverse ratio, impressions per real, measures reach per unit of cost and uses a different unit. Dividing by 80 uses the wrong scale. The calculation requires converting impressions to thousands first."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una campaña de marca, un anunciante gastó R$ 12.000 en medios digitales y obtuvo 800.000 impresiones. ¿Cuál es el costo por mil impresiones (CPM)?",
+          "options": [
+            "R$ 0,015, resultado de dividir 12.000 por 800.000 impresiones contadas una por una",
+            "R$ 15,00, resultado de dividir 12.000 por 800 millares de impresiones",
+            "R$ 66,67, resultado de dividir 800.000 por 12.000, para obtener impresiones por real invertido",
+            "R$ 150,00, resultado de dividir 12.000 por 80 decenas de millar de impresiones"
+          ],
+          "explanation": "El CPM es el costo por mil impresiones: 12.000 ÷ (800.000 ÷ 1.000) = 15 reales. Dividir por el número total de impresiones da el costo por impresión y no por mil. La razón inversa (impresiones por real) es una medida de alcance por costo, expresada en otra unidad. Dividir por 80 utiliza la escala equivocada. Antes de calcular, hay que convertir las impresiones en millares."
+        }
+      ]
+    },
+    {
+      "question_id": "7ec84772-0784-90ef-e99b-0789b4a12ced",
+      "source_hash": "fe6e1db5a76e26d02274c54209f40126",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma loja de móveis exibe a poltrona com a etiqueta 'de R$ 1.999,00 por R$ 1.499,90', destacando a economia. Do ponto de vista do comportamento do consumidor, a primeira informação serve como",
+        "options": [
+          "preço de penetração, que será mantido até que a loja conquiste participação",
+          "preço de custo, que revela a margem que a loja tem sobre a mercadoria",
+          "preço de reserva, que é o máximo que o cliente aceitaria pagar pelo produto",
+          "preço de referência (âncora), que faz o valor final parecer vantajoso"
+        ],
+        "explanation": "O valor maior funciona como âncora ou preço de referência: o consumidor julga o preço final em comparação com ele, percebendo ganho. O preço de reserva é interno ao consumidor, e a loja não o conhece. O preço de custo não é divulgado em etiquetas. O de penetração é uma estratégia de lançamento, não uma referência de comparação."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A furniture store displays an armchair with a tag that says “was R$ 1,999.00, now R$ 1,499.90,” highlighting the savings. In terms of consumer behavior, the first amount acts as a",
+          "options": [
+            "penetration price, which will remain in place until the store gains market share",
+            "cost price, which reveals the store's margin on the item",
+            "reservation price, which is the most the customer would agree to pay",
+            "reference price (anchor), which makes the final price look like a good deal"
+          ],
+          "explanation": "The higher amount serves as an anchor or reference price. Consumers judge the final price by comparing it with the anchor and perceive a saving. A reservation price is internal to the buyer and unknown to the store. Cost prices are not disclosed on price tags. Penetration pricing is a launch strategy rather than a reference point for comparisons."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una tienda de muebles exhibe un sillón con una etiqueta que dice «antes R$ 1.999,00, ahora R$ 1.499,90» para destacar el ahorro. Desde el punto de vista del comportamiento del consumidor, el primer importe sirve como",
+          "options": [
+            "precio de penetración, que se mantendrá hasta que la tienda gane cuota de mercado",
+            "precio de costo, que revela el margen que obtiene la tienda sobre el artículo",
+            "precio de reserva, que es lo máximo que el cliente aceptaría pagar por el producto",
+            "precio de referencia (ancla), que hace que el precio final parezca ventajoso"
+          ],
+          "explanation": "El importe más alto funciona como ancla o precio de referencia: el consumidor compara con él el precio final y percibe un ahorro. El precio de reserva es interno al consumidor y la tienda lo desconoce. El precio de costo no se divulga en las etiquetas. El precio de penetración es una estrategia de lanzamiento, no una referencia para comparar."
+        }
+      ]
+    },
+    {
+      "question_id": "a03afde1-82c6-a4fe-2dc7-8ef79f96411a",
+      "source_hash": "a5a69f3460e8c73a00adf00f036bbee8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Para conhecer a opinião sobre uma nova bebida, um pesquisador entrevista as primeiras 200 pessoas que passam em frente a um supermercado em uma tarde de sábado. Esse plano de amostragem é",
+        "options": [
+          "probabilístico por conglomerados, pois a loja representa uma área da cidade sorteada",
+          "não probabilístico por conveniência, o que limita a generalização dos resultados",
+          "probabilístico aleatório simples, pois toda a população tem chance conhecida de seleção",
+          "probabilístico estratificado, pois os entrevistados foram divididos em grupos homogêneos"
+        ],
+        "explanation": "Entrevistar quem está disponível em local e horário específicos é amostragem por conveniência, não probabilística: não se sabe a chance de seleção de cada pessoa, e o resultado não pode ser generalizado com rigor estatístico. As opções probabilísticas exigem sorteio e chance conhecida, o que não ocorreu, mesmo que se fale em grupos ou áreas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "To find out what people think about a new beverage, a researcher interviews the first 200 people to pass a supermarket on a Saturday afternoon. What type of sampling plan is this?",
+          "options": [
+            "probability cluster sampling, because the store represents a randomly selected part of the city",
+            "nonprobability convenience sampling, which limits the ability to generalize the results",
+            "simple random probability sampling, because everyone in the population has a known chance of selection",
+            "stratified probability sampling, because the interviewees were divided into homogeneous groups"
+          ],
+          "explanation": "Interviewing people who are available at a specific time and place is nonprobability convenience sampling. Each person's chance of being selected is unknown, so the results cannot be generalized with statistical rigor. Probability sampling requires random selection and a known selection probability. Neither occurred here, even if groups or areas are mentioned."
+        },
+        {
+          "locale": "es",
+          "prompt": "Para conocer la opinión sobre una bebida nueva, un investigador entrevista a las primeras 200 personas que pasan frente a un supermercado un sábado por la tarde. ¿De qué tipo es este plan de muestreo?",
+          "options": [
+            "probabilístico por conglomerados, porque la tienda representa una zona de la ciudad seleccionada al azar",
+            "no probabilístico por conveniencia, lo que limita la generalización de los resultados",
+            "probabilístico aleatorio simple, porque toda la población tiene una probabilidad conocida de selección",
+            "probabilístico estratificado, porque los entrevistados se dividieron en grupos homogéneos"
+          ],
+          "explanation": "Entrevistar a quienes están disponibles en un lugar y horario específicos es muestreo no probabilístico por conveniencia. No se conoce la probabilidad de selección de cada persona y el resultado no puede generalizarse con rigor estadístico. Las modalidades probabilísticas exigen selección al azar y una probabilidad conocida, lo que no ocurrió, aunque se hable de grupos o zonas."
+        }
+      ]
+    },
+    {
+      "question_id": "3e4a1c43-d201-4375-1329-29fd1c093ade",
+      "source_hash": "9bc86d78fb791e6387d25136deb86e21",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "marketing",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma fábrica de salgadinhos analisa o ambiente de marketing. Entre os fatores listados, o que pertence ao microambiente, e não ao macroambiente, é",
+        "options": [
+          "a nova regra sanitária de rotulagem editada pelo órgão regulador federal",
+          "o aumento da preocupação social com saúde e alimentação equilibrada",
+          "a queda da renda média das famílias na região atendida pela empresa",
+          "o contrato com o fornecedor de milho, que define o prazo de entrega"
+        ],
+        "explanation": "O microambiente reúne agentes próximos que afetam diretamente a capacidade de atender o cliente: fornecedores, intermediários, concorrentes, clientes e públicos. O fornecedor de milho é um deles. A regra sanitária pertence ao ambiente político-legal, a renda média ao econômico e a preocupação com alimentação ao sociocultural; todos são forças amplas e incontroláveis do macroambiente."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A snack factory is analyzing its marketing environment. Among the factors listed, the one that belongs to the microenvironment, and not to the macroenvironment, is",
+          "options": [
+            "the new health labeling rule issued by the federal regulatory agency",
+            "the growing social concern with health and balanced eating",
+            "the drop in average household income in the region served by the company",
+            "the contract with the corn supplier, which sets the delivery deadline"
+          ],
+          "explanation": "The microenvironment comprises close actors that directly affect the ability to serve the customer: suppliers, intermediaries, competitors, customers, and publics. The corn supplier is one of them. The health rule belongs to the political-legal environment, average income to the economic one, and concern with eating to the sociocultural one; all are broad and uncontrollable forces of the macroenvironment."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una fábrica de aperitivos analiza su entorno de marketing. ¿Cuál de los factores enumerados pertenece al microentorno y no al macroentorno?",
+          "options": [
+            "la nueva norma sanitaria de etiquetado emitida por el organismo regulador federal",
+            "el aumento de la preocupación social por la salud y la alimentación equilibrada",
+            "la caída del ingreso promedio de los hogares en la región atendida por la empresa",
+            "el contrato con el proveedor de maíz, que establece el plazo de entrega"
+          ],
+          "explanation": "El microentorno incluye actores cercanos que afectan directamente la capacidad de atender al cliente: proveedores, intermediarios, competidores, clientes y públicos. El proveedor de maíz es uno de ellos. La norma sanitaria corresponde al entorno político-legal, el ingreso promedio al económico y la preocupación por la alimentación al sociocultural. Todos ellos son fuerzas amplias e incontrolables del macroentorno."
+        }
+      ]
+    }
+  ]
+}

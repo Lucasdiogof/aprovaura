@@ -1,0 +1,657 @@
+{
+  "batch_id": "work-ingles-03",
+  "status": "reviewed_for_import",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Exceção pedagógica registrada por ID. Enunciado e alternativas preservados exatamente, explicações traduzidas para EN/ES. Validação de hash, unicidade, posição do gabarito, completude e proporção de tamanho aplicada.",
+  "count": 15,
+  "translations_count": 30,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "90b3e2a2-1f8d-b33d-fde4-23fc1c422084",
+      "source_hash": "fb8229b229e34886607507137d9cc89d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Sinônimos e antônimos",
+      "correct_index": 3,
+      "source": {
+        "prompt": "'She was reluctant to speak in front of the whole class.' In this sentence, 'reluctant' is closest in meaning to",
+        "options": [
+          "able",
+          "eager",
+          "ready",
+          "unwilling"
+        ],
+        "explanation": "'Reluctant' é relutante, sem vontade, portanto próximo de 'unwilling'. «eager» está errada: 'eager' é ansioso, animado, o oposto. «able» está errada: 'able' fala de capacidade, e não de vontade. «ready» está errada: 'ready' é pronto, preparado; alguém pode estar pronto e ainda assim relutante."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'She was reluctant to speak in front of the whole class.' In this sentence, 'reluctant' is closest in meaning to",
+          "options": [
+            "able",
+            "eager",
+            "ready",
+            "unwilling"
+          ],
+          "explanation": "“Reluctant” means hesitant or disinclined, so it is close to “unwilling.” “Eager” is incorrect because it means keen or enthusiastic, the opposite. “Able” refers to ability rather than willingness. “Ready” means prepared, and a person can be ready and still be reluctant."
+        },
+        {
+          "locale": "es",
+          "prompt": "'She was reluctant to speak in front of the whole class.' In this sentence, 'reluctant' is closest in meaning to",
+          "options": [
+            "able",
+            "eager",
+            "ready",
+            "unwilling"
+          ],
+          "explanation": "“Reluctant” significa que alguien se muestra reacio o tiene poca disposición, por eso se aproxima a “unwilling”. “Eager” es incorrecta porque significa entusiasmado o deseoso, lo contrario. “Able” se refiere a la capacidad y no a la voluntad. “Ready” significa preparado, y alguien puede estar preparado y aun así mostrarse reacio."
+        }
+      ]
+    },
+    {
+      "question_id": "2e19a6ff-df60-75d0-9097-8429452093c6",
+      "source_hash": "23b8ae7235cf8e2361bcde3aa6af24ee",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Skimming e scanning",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Skim the text: 'Many people think coffee is bad for health. However, studies show that moderate amounts, around three cups a day, may protect the heart in most adults. Still, pregnant women should drink less.' What is the text mainly about?",
+        "options": [
+          "The best time of day to drink coffee",
+          "Why pregnant women must avoid all drinks",
+          "The possible effects of drinking coffee",
+          "How to make good coffee at home"
+        ],
+        "explanation": "Skimming busca a ideia geral: o texto trata dos efeitos do consumo moderado de café sobre a saúde. «How to make good coffee at home» está errada: não há instrução de preparo. «Why pregnant women must avoid all drinks» está errada: só se recomenda beber menos café na gravidez, e não evitar todas as bebidas. «The best time of day to drink coffee» está errada: horário não é mencionado."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Skim the text: 'Many people think coffee is bad for health. However, studies show that moderate amounts, around three cups a day, may protect the heart in most adults. Still, pregnant women should drink less.' What is the text mainly about?",
+          "options": [
+            "The best time of day to drink coffee",
+            "Why pregnant women must avoid all drinks",
+            "The possible effects of drinking coffee",
+            "How to make good coffee at home"
+          ],
+          "explanation": "Skimming means looking for the main idea. The text is about the health effects of drinking coffee in moderation. “How to make good coffee at home” is incorrect because there are no brewing instructions. “Why pregnant women must avoid all drinks” is incorrect because the only recommendation is to drink less coffee during pregnancy, without suggesting that women avoid all drinks. “The best time of day to drink coffee” is incorrect because no time of day is mentioned."
+        },
+        {
+          "locale": "es",
+          "prompt": "Skim the text: 'Many people think coffee is bad for health. However, studies show that moderate amounts, around three cups a day, may protect the heart in most adults. Still, pregnant women should drink less.' What is the text mainly about?",
+          "options": [
+            "The best time of day to drink coffee",
+            "Why pregnant women must avoid all drinks",
+            "The possible effects of drinking coffee",
+            "How to make good coffee at home"
+          ],
+          "explanation": "El skimming consiste en buscar la idea general. El texto trata de los efectos del consumo moderado de café en la salud. “How to make good coffee at home” es incorrecta porque no hay instrucciones de preparación. “Why pregnant women must avoid all drinks” es incorrecta porque solo se recomienda tomar menos café durante el embarazo y no evitar todas las bebidas. “The best time of day to drink coffee” es incorrecta porque el texto no menciona ninguna hora."
+        }
+      ]
+    },
+    {
+      "question_id": "332193a2-a9b6-47df-590f-03aa4f5c191c",
+      "source_hash": "bb03cfd6f2243c384d001afda09e5a61",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Skimming e scanning",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Library hours: Monday to Friday, 8 a.m. to 8 p.m.; Saturday, 10 a.m. to 4 p.m.; Sunday, closed. Scanning the text, at what time does the library close on Saturday?",
+        "options": [
+          "At 4 p.m.",
+          "At 8 p.m.",
+          "It is closed.",
+          "At 10 a.m."
+        ],
+        "explanation": "Scanning é buscar uma informação específica: o sábado vai das 10 a.m. às 4 p.m., então fecha às 16h. «At 8 p.m» está errada: 8 p.m. é o fechamento de segunda a sexta. «At 10 a.m» está errada: 10 a.m. é a abertura no sábado. «It is closed» está errada: a biblioteca só fica fechada aos domingos."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Library hours: Monday to Friday, 8 a.m. to 8 p.m.; Saturday, 10 a.m. to 4 p.m.; Sunday, closed. Scanning the text, at what time does the library close on Saturday?",
+          "options": [
+            "At 4 p.m.",
+            "At 8 p.m.",
+            "It is closed.",
+            "At 10 a.m."
+          ],
+          "explanation": "Scanning means looking for a specific piece of information. Saturday hours run from 10 a.m. to 4 p.m., so the library closes at 16:00. “At 8 p.m” is incorrect because 8 p.m. is the closing time Monday through Friday. “At 10 a.m” is incorrect because 10 a.m. is the Saturday opening time. “It is closed” is incorrect because the library is only closed on Sundays."
+        },
+        {
+          "locale": "es",
+          "prompt": "Library hours: Monday to Friday, 8 a.m. to 8 p.m.; Saturday, 10 a.m. to 4 p.m.; Sunday, closed. Scanning the text, at what time does the library close on Saturday?",
+          "options": [
+            "At 4 p.m.",
+            "At 8 p.m.",
+            "It is closed.",
+            "At 10 a.m."
+          ],
+          "explanation": "El scanning consiste en buscar un dato específico. Los sábados el horario es de 10 a.m. a 4 p.m., así que la biblioteca cierra a las 16:00. “At 8 p.m” es incorrecta porque las 8 p.m. son la hora de cierre de lunes a viernes. “At 10 a.m” es incorrecta porque las 10 a.m. son la hora de apertura del sábado. “It is closed” es incorrecta porque la biblioteca solo cierra los domingos."
+        }
+      ]
+    },
+    {
+      "question_id": "7641632b-62d3-b531-ddf8-eed9b2379f77",
+      "source_hash": "de5d2a50c9203ca6d6871708123335e8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Skimming e scanning",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Email: 'Subject: Room change. The English class on Thursday will now be in Room 12 instead of Room 4. The start time is the same: 2 p.m. Please tell your classmates.' What has changed?",
+        "options": [
+          "The teacher of the class",
+          "The place of the class",
+          "The day of the class",
+          "The starting time"
+        ],
+        "explanation": "O e-mail informa que a sala passou da 4 para a 12, portanto mudou o local. «The day of the class» está errada: continua na quinta-feira (Thursday). «The starting time» está errada: o horário é o mesmo, 2 p.m. «The teacher of the class» está errada: não se fala em troca de professor. Ler o assunto (subject) e a primeira frase já resolve a questão por skimming."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Email: 'Subject: Room change. The English class on Thursday will now be in Room 12 instead of Room 4. The start time is the same: 2 p.m. Please tell your classmates.' What has changed?",
+          "options": [
+            "The teacher of the class",
+            "The place of the class",
+            "The day of the class",
+            "The starting time"
+          ],
+          "explanation": "The email says the classroom changed from Room 4 to Room 12, so the location changed. “The day of the class” is incorrect because it is still on Thursday. “The starting time” is incorrect because the time stays the same, 2 p.m. “The teacher of the class” is incorrect because no change of teacher is mentioned. Skimming the subject and first sentence is enough to answer the question."
+        },
+        {
+          "locale": "es",
+          "prompt": "Email: 'Subject: Room change. The English class on Thursday will now be in Room 12 instead of Room 4. The start time is the same: 2 p.m. Please tell your classmates.' What has changed?",
+          "options": [
+            "The teacher of the class",
+            "The place of the class",
+            "The day of the class",
+            "The starting time"
+          ],
+          "explanation": "El correo informa que el aula cambió de la 4 a la 12, por lo que cambió el lugar. “The day of the class” es incorrecta porque la clase sigue siendo el jueves (Thursday). “The starting time” es incorrecta porque la hora sigue siendo la misma, 2 p.m. “The teacher of the class” es incorrecta porque no se menciona ningún cambio de docente. Para resolver la pregunta con skimming basta leer el asunto (subject) y la primera frase."
+        }
+      ]
+    },
+    {
+      "question_id": "985af068-2e91-3268-956e-aeba9a2efa78",
+      "source_hash": "d7ef303bf3ed4c8bfb6a0699b4e8e6e2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Skimming e scanning",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A student must find, in a long article, the year when a company was founded. Which reading strategy is the most efficient, and why?",
+        "options": [
+          "Translation of the entire text before reading",
+          "Intensive reading, because every word matters",
+          "Skimming, because it gives the main idea only",
+          "Scanning, because it looks for one specific detail"
+        ],
+        "explanation": "Para achar um dado específico, como um ano, usa-se scanning: percorrer o texto procurando números ou palavras como 'founded'. «Intensive reading, because every word matters» está errada: leitura detalhada é lenta e desnecessária. «Skimming, because it gives the main idea only» está errada: skimming dá a ideia geral, não um dado preciso. «Translation of the entire text before reading» está errada: traduzir tudo desperdiça tempo e não é estratégia de leitura eficiente."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A student must find, in a long article, the year when a company was founded. Which reading strategy is the most efficient, and why?",
+          "options": [
+            "Translation of the entire text before reading",
+            "Intensive reading, because every word matters",
+            "Skimming, because it gives the main idea only",
+            "Scanning, because it looks for one specific detail"
+          ],
+          "explanation": "To find a specific fact such as a year, use scanning. Scan the text for numbers or words such as “founded.” “Intensive reading, because every word matters” is incorrect because detailed reading is slow and unnecessary. “Skimming, because it gives the main idea only” is incorrect because skimming gives you the general idea rather than a particular fact. “Translation of the entire text before reading” is incorrect because translating everything wastes time and is not an efficient reading strategy."
+        },
+        {
+          "locale": "es",
+          "prompt": "A student must find, in a long article, the year when a company was founded. Which reading strategy is the most efficient, and why?",
+          "options": [
+            "Translation of the entire text before reading",
+            "Intensive reading, because every word matters",
+            "Skimming, because it gives the main idea only",
+            "Scanning, because it looks for one specific detail"
+          ],
+          "explanation": "Para encontrar un dato específico, como un año, se usa el scanning. Consiste en recorrer el texto en busca de números o de palabras como “founded”. “Intensive reading, because every word matters” es incorrecta porque la lectura detallada es lenta e innecesaria. “Skimming, because it gives the main idea only” es incorrecta porque el skimming permite captar la idea general y no un dato concreto. “Translation of the entire text before reading” es incorrecta porque traducirlo todo hace perder tiempo y no es una estrategia de lectura eficiente."
+        }
+      ]
+    },
+    {
+      "question_id": "ae46996a-4ceb-86dd-2e3b-38da54b3d1ed",
+      "source_hash": "5ff3e15554e155e2b704a77d5f6f64f0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Skimming e scanning",
+      "correct_index": 2,
+      "source": {
+        "prompt": "'The city's new park opened in 2019. It covers 40 hectares and has 3,000 trees, two lakes and 12 km of walking paths. Visitors can rent bikes at the east gate.' How many kilometers of walking paths does the park have?",
+        "options": [
+          "2",
+          "40",
+          "12",
+          "3,000"
+        ],
+        "explanation": "Ao procurar a medida em quilômetros (km), encontra-se '12 km of walking paths'. «3,000» está errada: 3,000 é o número de árvores. «40» está errada: 40 é a área em hectares. «2» está errada: 2 é o número de lagos. Em scanning, o foco são as palavras-chave (km, paths) e não os números em geral."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'The city's new park opened in 2019. It covers 40 hectares and has 3,000 trees, two lakes and 12 km of walking paths. Visitors can rent bikes at the east gate.' How many kilometers of walking paths does the park have?",
+          "options": [
+            "2",
+            "40",
+            "12",
+            "3,000"
+          ],
+          "explanation": "Looking for the measurement in kilometers (km) leads to “12 km of walking paths.” “3,000” is incorrect because 3,000 is the number of trees. “40” is the area in hectares. “2” is the number of lakes. When scanning, focus on keywords such as “km” and “paths” rather than on numbers in general."
+        },
+        {
+          "locale": "es",
+          "prompt": "'The city's new park opened in 2019. It covers 40 hectares and has 3,000 trees, two lakes and 12 km of walking paths. Visitors can rent bikes at the east gate.' How many kilometers of walking paths does the park have?",
+          "options": [
+            "2",
+            "40",
+            "12",
+            "3,000"
+          ],
+          "explanation": "Al buscar la medida en kilómetros (km), se encuentra “12 km of walking paths”. “3,000” es incorrecta porque 3,000 es el número de árboles. “40” es la superficie en hectáreas. “2” es el número de lagos. En el scanning, la atención se centra en las palabras clave (“km”, “paths”), no en los números en general."
+        }
+      ]
+    },
+    {
+      "question_id": "09a8aa5f-c130-9a8b-79e1-1ff68f10ea87",
+      "source_hash": "4a81acef751c4a1446e5001b4e78cdd9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Textos de opinião e argumentativos",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Read: \"Supporters of the four-day work week say it boosts productivity. That may be true for office jobs, but it ignores nurses, bus drivers and others whose work cannot be compressed.\" The author's position is that the idea",
+        "options": [
+          "does not improve productivity even in office jobs, according to the author",
+          "should be applied only to nurses and bus drivers, whose work is the hardest",
+          "has been tested in offices and rejected by most companies that tried it",
+          "may work for some professions but is not a general solution for all workers"
+        ],
+        "explanation": "O autor concede (\"may be true for office jobs\") e depois restringe (\"but it ignores nurses...\"). A ideia é parcialmente válida, mas não universal. Por que as demais estão erradas: \"does not improve productivity even in office jobs\": o autor admite que a medida pode aumentar a produtividade em escritórios. \"should be applied only to nurses and bus drivers\": enfermeiros e motoristas são citados como quem não pode ter o trabalho comprimido, e não como alvo da medida. \"has been tested in offices and rejected by most companies\": o texto não menciona testes nem empresas que tenham rejeitado a medida."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Read: \"Supporters of the four-day work week say it boosts productivity. That may be true for office jobs, but it ignores nurses, bus drivers and others whose work cannot be compressed.\" The author's position is that the idea",
+          "options": [
+            "does not improve productivity even in office jobs, according to the author",
+            "should be applied only to nurses and bus drivers, whose work is the hardest",
+            "has been tested in offices and rejected by most companies that tried it",
+            "may work for some professions but is not a general solution for all workers"
+          ],
+          "explanation": "The author makes a concession (“may be true for office jobs”) and then limits the claim (“but it ignores nurses...”). The idea holds in some cases but cannot be applied universally. “Does not improve productivity even in office jobs” is incorrect because the author acknowledges that the measure may boost productivity in offices. “Should be applied only to nurses and bus drivers” is incorrect because the author cites nurses and drivers as workers whose work cannot be compressed, rather than as intended beneficiaries. “Has been tested in offices and rejected by most companies” is incorrect because the text mentions no tests or companies that rejected the measure."
+        },
+        {
+          "locale": "es",
+          "prompt": "Read: \"Supporters of the four-day work week say it boosts productivity. That may be true for office jobs, but it ignores nurses, bus drivers and others whose work cannot be compressed.\" The author's position is that the idea",
+          "options": [
+            "does not improve productivity even in office jobs, according to the author",
+            "should be applied only to nurses and bus drivers, whose work is the hardest",
+            "has been tested in offices and rejected by most companies that tried it",
+            "may work for some professions but is not a general solution for all workers"
+          ],
+          "explanation": "El autor hace una concesión (“may be true for office jobs”) y luego limita el alcance de la idea (“but it ignores nurses...”). La idea es parcialmente válida, pero no universal. “Does not improve productivity even in office jobs” es incorrecta porque el autor admite que la medida puede aumentar la productividad en las oficinas. “Should be applied only to nurses and bus drivers” es incorrecta porque se menciona al personal de enfermería y a los conductores como trabajadores cuya jornada no se puede comprimir, sin presentarlos como destinatarios de la medida. “Has been tested in offices and rejected by most companies” es incorrecta porque el texto no menciona pruebas ni empresas que hayan rechazado la medida."
+        }
+      ]
+    },
+    {
+      "question_id": "807daa85-5f76-8c1b-aa2b-b59eca022333",
+      "source_hash": "1c516d59866a27e1b14e282313477ed6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Textos informativos e científicos",
+      "correct_index": 0,
+      "source": {
+        "prompt": "'Tides are caused mainly by the Moon's gravity pulling on the oceans. When the Sun, Earth and Moon are aligned, as in a new or full moon, the tides are especially strong.' Which statement is supported by the text?",
+        "options": [
+          "Tides are stronger when the three bodies are aligned.",
+          "Tides only happen during a full moon.",
+          "Tides are caused by the wind, not by gravity.",
+          "The Sun has no effect on ocean movement at all."
+        ],
+        "explanation": "O texto diz que no alinhamento Sol-Terra-Lua (lua nova ou cheia) as marés ficam especialmente fortes. «Tides are caused by the wind, not by gravity» está errada: a causa principal é a gravidade da Lua. «The Sun has no effect on ocean movement at all» está errada: o Sol participa do alinhamento que reforça as marés. «Tides only happen during a full moon» está errada: as marés ocorrem sempre; na lua cheia e na nova apenas são mais fortes."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Tides are caused mainly by the Moon's gravity pulling on the oceans. When the Sun, Earth and Moon are aligned, as in a new or full moon, the tides are especially strong.' Which statement is supported by the text?",
+          "options": [
+            "Tides are stronger when the three bodies are aligned.",
+            "Tides only happen during a full moon.",
+            "Tides are caused by the wind, not by gravity.",
+            "The Sun has no effect on ocean movement at all."
+          ],
+          "explanation": "The text says that tides are especially strong when the Sun, Earth and Moon align, at a new or full moon. “Tides are caused by the wind, not by gravity” is incorrect because the main cause is the Moon's gravity. “The Sun has no effect on ocean movement at all” is incorrect because the Sun is part of the alignment that strengthens the tides. “Tides only happen during a full moon” is incorrect because tides occur all the time. They are simply stronger at full and new moons."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Tides are caused mainly by the Moon's gravity pulling on the oceans. When the Sun, Earth and Moon are aligned, as in a new or full moon, the tides are especially strong.' Which statement is supported by the text?",
+          "options": [
+            "Tides are stronger when the three bodies are aligned.",
+            "Tides only happen during a full moon.",
+            "Tides are caused by the wind, not by gravity.",
+            "The Sun has no effect on ocean movement at all."
+          ],
+          "explanation": "El texto dice que las mareas son especialmente fuertes cuando se alinean el Sol, la Tierra y la Luna, en luna nueva o llena. “Tides are caused by the wind, not by gravity” es incorrecta porque la causa principal es la gravedad de la Luna. “The Sun has no effect on ocean movement at all” es incorrecta porque el Sol forma parte de la alineación que intensifica las mareas. “Tides only happen during a full moon” es incorrecta porque las mareas se producen siempre. Solo son más fuertes en luna llena y nueva."
+        }
+      ]
+    },
+    {
+      "question_id": "80c6c7d4-4c1b-11ae-791f-b49b429e71fa",
+      "source_hash": "e2b692018e3191f67ff0007c24f063a5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Textos informativos e científicos",
+      "correct_index": 2,
+      "source": {
+        "prompt": "'Teenagers usually need eight to ten hours of sleep each night. Lack of sleep can affect memory, mood and school performance.' According to the text, which is a consequence of sleeping too little?",
+        "options": [
+          "Faster growth in height",
+          "A need for fewer hours of rest",
+          "Problems with memory and mood",
+          "Better results at school"
+        ],
+        "explanation": "O texto cita memória, humor e desempenho escolar como áreas afetadas pela falta de sono. «Faster growth in height» está errada: crescimento não é mencionado. «Better results at school» está errada: o desempenho escolar piora, não melhora. «A need for fewer hours of rest» está errada: o texto diz que adolescentes precisam de oito a dez horas, não de menos."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Teenagers usually need eight to ten hours of sleep each night. Lack of sleep can affect memory, mood and school performance.' According to the text, which is a consequence of sleeping too little?",
+          "options": [
+            "Faster growth in height",
+            "A need for fewer hours of rest",
+            "Problems with memory and mood",
+            "Better results at school"
+          ],
+          "explanation": "The text lists memory, mood and school performance as areas affected by insufficient sleep. “Faster growth in height” is incorrect because growth is not mentioned. “Better results at school” is incorrect because school performance gets worse rather than better. “A need for fewer hours of rest” is incorrect because the text says that teenagers need eight to ten hours, and no fewer."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Teenagers usually need eight to ten hours of sleep each night. Lack of sleep can affect memory, mood and school performance.' According to the text, which is a consequence of sleeping too little?",
+          "options": [
+            "Faster growth in height",
+            "A need for fewer hours of rest",
+            "Problems with memory and mood",
+            "Better results at school"
+          ],
+          "explanation": "El texto menciona la memoria, el estado de ánimo y el rendimiento escolar como aspectos afectados por la falta de sueño. “Faster growth in height” es incorrecta porque no se menciona el crecimiento. “Better results at school” es incorrecta porque el rendimiento escolar empeora en vez de mejorar. “A need for fewer hours of rest” es incorrecta porque el texto indica que los adolescentes necesitan de ocho a diez horas, no menos."
+        }
+      ]
+    },
+    {
+      "question_id": "dc5a093c-5b50-f3c6-011f-9984292eb003",
+      "source_hash": "2b84f2fbce6ba2f8d98fa6d5140b6809",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Textos informativos e científicos",
+      "correct_index": 1,
+      "source": {
+        "prompt": "'Antibiotics are medicines that kill bacteria. They do not work against viruses, so they cannot cure a cold or the flu.' What can we conclude from the text?",
+        "options": [
+          "Viruses are smaller than any bacteria.",
+          "Antibiotics are the wrong treatment for the flu.",
+          "Colds are caused only by bacteria.",
+          "Antibiotics cure all kinds of infections."
+        ],
+        "explanation": "Como antibióticos só atuam contra bactérias e a gripe é causada por vírus, eles não são o tratamento correto. «Antibiotics cure all kinds of infections» está errada: o texto limita seu efeito às bactérias. «Viruses are smaller than any bacteria» está errada: não há comparação de tamanho no texto. «Colds are caused only by bacteria» está errada: resfriado e gripe são citados como casos que antibióticos não curam, logo não são causados por bactérias."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Antibiotics are medicines that kill bacteria. They do not work against viruses, so they cannot cure a cold or the flu.' What can we conclude from the text?",
+          "options": [
+            "Viruses are smaller than any bacteria.",
+            "Antibiotics are the wrong treatment for the flu.",
+            "Colds are caused only by bacteria.",
+            "Antibiotics cure all kinds of infections."
+          ],
+          "explanation": "Antibiotics only work against bacteria and the flu is caused by a virus, so they are not the appropriate treatment. “Antibiotics cure all kinds of infections” is incorrect because the text limits their effect to bacteria. “Viruses are smaller than any bacteria” is incorrect because the text does not compare their sizes. “Colds are caused only by bacteria” is incorrect because the text lists colds and flu as illnesses antibiotics cannot cure, which means they are not caused by bacteria."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Antibiotics are medicines that kill bacteria. They do not work against viruses, so they cannot cure a cold or the flu.' What can we conclude from the text?",
+          "options": [
+            "Viruses are smaller than any bacteria.",
+            "Antibiotics are the wrong treatment for the flu.",
+            "Colds are caused only by bacteria.",
+            "Antibiotics cure all kinds of infections."
+          ],
+          "explanation": "Como los antibióticos solo actúan contra bacterias y la gripe está causada por un virus, no son el tratamiento adecuado. “Antibiotics cure all kinds of infections” es incorrecta porque el texto limita su efecto a las bacterias. “Viruses are smaller than any bacteria” es incorrecta porque el texto no compara sus tamaños. “Colds are caused only by bacteria” es incorrecta porque el texto cita el resfriado y la gripe como enfermedades que los antibióticos no curan, por lo que no están causadas por bacterias."
+        }
+      ]
+    },
+    {
+      "question_id": "ec4e0f52-7b03-16fe-5a04-5d4378d9e48c",
+      "source_hash": "485c2e14e281c7400f55a94f66251d26",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Textos informativos e científicos",
+      "correct_index": 3,
+      "source": {
+        "prompt": "'Plants make their own food through photosynthesis. Using sunlight, they turn water and carbon dioxide into sugar and release oxygen.' Which of these is released by plants during photosynthesis?",
+        "options": [
+          "Sugar",
+          "Carbon dioxide",
+          "Water",
+          "Oxygen"
+        ],
+        "explanation": "O texto diz que as plantas 'release oxygen' durante a fotossíntese. «Sugar» está errada: o açúcar é produzido e usado como alimento pela planta, não liberado. «Water» está errada: a água é um dos ingredientes usados. «Carbon dioxide» está errada: o gás carbônico também é absorvido, não liberado."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Plants make their own food through photosynthesis. Using sunlight, they turn water and carbon dioxide into sugar and release oxygen.' Which of these is released by plants during photosynthesis?",
+          "options": [
+            "Sugar",
+            "Carbon dioxide",
+            "Water",
+            "Oxygen"
+          ],
+          "explanation": "The text says that plants “release oxygen” during photosynthesis. “Sugar” is incorrect because the plant makes sugar and uses it as food instead of releasing it. “Water” is incorrect because water is one of the ingredients used. “Carbon dioxide” is incorrect because carbon dioxide is also absorbed rather than released."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Plants make their own food through photosynthesis. Using sunlight, they turn water and carbon dioxide into sugar and release oxygen.' Which of these is released by plants during photosynthesis?",
+          "options": [
+            "Sugar",
+            "Carbon dioxide",
+            "Water",
+            "Oxygen"
+          ],
+          "explanation": "El texto dice que las plantas “release oxygen”, es decir, liberan oxígeno durante la fotosíntesis. “Sugar” es incorrecta porque el azúcar se produce y la planta lo usa como alimento en lugar de liberarlo. “Water” es incorrecta porque el agua es uno de los ingredientes utilizados. “Carbon dioxide” es incorrecta porque el dióxido de carbono también se absorbe en lugar de liberarse."
+        }
+      ]
+    },
+    {
+      "question_id": "f7845bff-293c-1c25-5305-d718a57909e4",
+      "source_hash": "dbdff119b9c7ec43b1bbb2c2fdc5edc6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Textos informativos e científicos",
+      "correct_index": 1,
+      "source": {
+        "prompt": "'Bees communicate with a special movement called the waggle dance. The direction and length of the dance tell other bees where to find flowers.' What does the waggle dance communicate?",
+        "options": [
+          "The number of bees in the hive",
+          "The place where food can be found",
+          "The danger of rain in the area",
+          "The age of the queen bee"
+        ],
+        "explanation": "O texto diz que direção e duração da dança indicam onde achar flores, isto é, a localização do alimento. «The age of the queen bee» está errada: idade da rainha não é citada. «The danger of rain in the area» está errada: não se fala em chuva. «The number of bees in the hive» está errada: o número de abelhas não é informado. A resposta vem diretamente da última frase."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Bees communicate with a special movement called the waggle dance. The direction and length of the dance tell other bees where to find flowers.' What does the waggle dance communicate?",
+          "options": [
+            "The number of bees in the hive",
+            "The place where food can be found",
+            "The danger of rain in the area",
+            "The age of the queen bee"
+          ],
+          "explanation": "The text says that the direction and duration of the dance tell the bees where to find flowers, which is the location of the food. “The age of the queen bee” is incorrect because the queen's age is not mentioned. “The danger of rain in the area” is incorrect because the text says nothing about rain. “The number of bees in the hive” is incorrect because the text does not give the number of bees. The answer comes directly from the last sentence."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Bees communicate with a special movement called the waggle dance. The direction and length of the dance tell other bees where to find flowers.' What does the waggle dance communicate?",
+          "options": [
+            "The number of bees in the hive",
+            "The place where food can be found",
+            "The danger of rain in the area",
+            "The age of the queen bee"
+          ],
+          "explanation": "El texto dice que la dirección y la duración de la danza indican dónde encontrar flores, es decir, dónde está el alimento. “The age of the queen bee” es incorrecta porque no se menciona la edad de la reina. “The danger of rain in the area” es incorrecta porque no se habla de lluvia. “The number of bees in the hive” es incorrecta porque no se indica el número de abejas. La respuesta se obtiene directamente de la última frase."
+        }
+      ]
+    },
+    {
+      "question_id": "ea14d76d-1c9c-ea28-a301-0a3af54a8eb6",
+      "source_hash": "4f6c40255651bc221cf7f8865db87408",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Trechos literários",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Read: \"The house stood at the end of the lane, its windows dark and its garden grown wild, as if everyone who had loved it had quietly agreed to forget it.\" The mood created by the passage is one of",
+        "options": [
+          "comic exaggeration and playfulness",
+          "festive excitement and anticipation",
+          "abandonment and melancholy",
+          "hostile anger and open conflict"
+        ],
+        "explanation": "Janelas escuras, jardim selvagem e a imagem de que todos \"agreed to forget it\" criam clima de abandono e melancolia. Por que as demais estão erradas: \"festive excitement and anticipation\": Nada no trecho sugere festa; as imagens são de silêncio e esquecimento. \"hostile anger and open conflict\": Não há conflito nem raiva; o tom é contemplativo e triste. \"comic exaggeration and playfulness\": O trecho não usa humor nem exagero cômico; a metáfora do esquecimento é séria."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Read: \"The house stood at the end of the lane, its windows dark and its garden grown wild, as if everyone who had loved it had quietly agreed to forget it.\" The mood created by the passage is one of",
+          "options": [
+            "comic exaggeration and playfulness",
+            "festive excitement and anticipation",
+            "abandonment and melancholy",
+            "hostile anger and open conflict"
+          ],
+          "explanation": "The dark windows, overgrown garden and image of everyone having “agreed to forget it” create a mood of neglect and melancholy. “Festive excitement and anticipation” is incorrect because nothing suggests celebration. The images evoke silence and neglect. “Hostile anger and open conflict” is incorrect because there is no conflict or anger, and the tone is reflective and sad. “Comic exaggeration and playfulness” is incorrect because there is neither humor nor comic exaggeration. The metaphor of forgetting is serious."
+        },
+        {
+          "locale": "es",
+          "prompt": "Read: \"The house stood at the end of the lane, its windows dark and its garden grown wild, as if everyone who had loved it had quietly agreed to forget it.\" The mood created by the passage is one of",
+          "options": [
+            "comic exaggeration and playfulness",
+            "festive excitement and anticipation",
+            "abandonment and melancholy",
+            "hostile anger and open conflict"
+          ],
+          "explanation": "Las ventanas oscuras, el jardín silvestre y la imagen de que todos “agreed to forget it” crean una atmósfera de abandono y melancolía. “Festive excitement and anticipation” es incorrecta porque nada sugiere una celebración. Las imágenes evocan el silencio y el olvido. “Hostile anger and open conflict” es incorrecta porque no hay conflicto ni enojo, y el tono es contemplativo y triste. “Comic exaggeration and playfulness” es incorrecta porque no hay humor ni exageración cómica. La metáfora del olvido tiene un tono serio."
+        }
+      ]
+    },
+    {
+      "question_id": "1081e3e2-e6ca-e845-a5fb-bfa27a9744e9",
+      "source_hash": "ed3bd3c27abac950217a549ac9c73183",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Verbos modais",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Choose the correct option: \"Visitors ____ feed the animals; it is strictly forbidden.\"",
+        "options": [
+          "might not",
+          "don't have to",
+          "needn't to",
+          "must not"
+        ],
+        "explanation": "\"Must not\" exprime proibição, coerente com \"strictly forbidden\". Por que as demais estão erradas: \"don't have to\": \"Don't have to\" significa ausência de obrigação, o que não equivale a proibição. \"needn't to\": \"Needn't to\" é forma incorreta: \"needn't\" não leva \"to\" e indica falta de necessidade. \"might not\": \"Might not\" indica possibilidade, não proibição."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Choose the correct option: \"Visitors ____ feed the animals; it is strictly forbidden.\"",
+          "options": [
+            "might not",
+            "don't have to",
+            "needn't to",
+            "must not"
+          ],
+          "explanation": "“Must not” expresses a prohibition, which fits “strictly forbidden.” “Don't have to” means there is no obligation, a different meaning from prohibition. “Needn't to” is incorrect because “needn't” is used without “to” and indicates a lack of necessity. “Might not” expresses possibility rather than prohibition."
+        },
+        {
+          "locale": "es",
+          "prompt": "Choose the correct option: \"Visitors ____ feed the animals; it is strictly forbidden.\"",
+          "options": [
+            "might not",
+            "don't have to",
+            "needn't to",
+            "must not"
+          ],
+          "explanation": "“Must not” expresa una prohibición y concuerda con “strictly forbidden”. “Don't have to” indica que no hay obligación, lo cual no equivale a una prohibición. “Needn't to” es incorrecta porque “needn't” se usa sin “to” e indica que no hay necesidad. “Might not” indica posibilidad y no prohibición."
+        }
+      ]
+    },
+    {
+      "question_id": "50cd7c9f-0438-9a2b-f997-cc2f0bfa1977",
+      "source_hash": "9ba784808502061126eb8151b466148b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Verbos modais",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Choose the best option to complete the sentence: \"You ______ wear a helmet when riding a motorbike; it is the law.\"",
+        "options": [
+          "may",
+          "would",
+          "must",
+          "might"
+        ],
+        "explanation": "Resposta correta («must»): \"must\" expresses obligation, appropriate for a legal requirement. Por que as demais estão erradas: «might»: \"might\" expresses a weak possibility, not obligation. «may»: \"may\" expresses permission or possibility, which does not fit a legal requirement. «would»: \"would\" is used for hypotheses or polite requests, not obligation."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Choose the best option to complete the sentence: \"You ______ wear a helmet when riding a motorbike; it is the law.\"",
+          "options": [
+            "may",
+            "would",
+            "must",
+            "might"
+          ],
+          "explanation": "The correct answer is “must.” It expresses obligation, which fits a legal requirement. “Might” indicates a weak possibility rather than obligation. “May” expresses permission or possibility, which does not fit a legal requirement. “Would” is used for hypotheses or polite requests and does not express obligation."
+        },
+        {
+          "locale": "es",
+          "prompt": "Choose the best option to complete the sentence: \"You ______ wear a helmet when riding a motorbike; it is the law.\"",
+          "options": [
+            "may",
+            "would",
+            "must",
+            "might"
+          ],
+          "explanation": "La respuesta correcta es “must”. Expresa una obligación, lo que concuerda con un requisito legal. “Might” indica una posibilidad poco probable y no una obligación. “May” expresa permiso o posibilidad, lo que no encaja con un requisito legal. “Would” se emplea en hipótesis o peticiones corteses y no expresa una obligación."
+        }
+      ]
+    }
+  ]
+}

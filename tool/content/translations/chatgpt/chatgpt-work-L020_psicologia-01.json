@@ -1,6 +1,6 @@
 {
   "batch_id": "chatgpt-work-L020_psicologia-01",
-  "status": "draft_pending_independent_review",
+  "status": "reviewed_for_import",
   "source": "Supabase public.servable_questions",
   "source_project": "cesuqfgrtcitatxvokez",
   "count": 20,
@@ -26,7 +26,7 @@
       "translations": [
         {
           "locale": "en",
-          "prompt": "A student was unfairly reprimanded by a Math teacher and, since then, feels anxiety in any science or math class, including Physics and Chemistry. In classical conditioning, the extension of the response to similar situations is:",
+          "prompt": "A student was unfairly reprimanded by a math teacher and has since felt anxious in any math or science class, including physics and chemistry. In classical conditioning, what is the extension of a response to similar situations called?",
           "options": [
             "spontaneous recovery after extinction",
             "generalization of the conditioned stimulus",
@@ -236,7 +236,7 @@
       "translations": [
         {
           "locale": "en",
-          "prompt": "Which concept, linked to Vygotsky's sociointeractionist theory, guides the practice of the teacher proposing activities in pairs or groups with more experienced peers?",
+          "prompt": "Which concept from Vygotsky's social interactionist theory guides a teacher who assigns pair or group work with more experienced peers?",
           "options": [
             "Differential reinforcement, whereby peers act as a constant source of reward.",
             "Discovery learning, whereby the student builds knowledge without external intervention.",
@@ -327,7 +327,7 @@
             "The subject learns by insight, reorganizing perceptions upon understanding the situation.",
             "Knowledge is constructed through assimilation and accommodation in successive stages."
           ],
-          "explanation": "In classical conditioning, the neutral stimulus paired with the unconditioned one becomes conditioned. An increase in behavior due to a consequence is operant (Skinner); insight is Gestalt; assimilation and accommodation are from Piaget."
+          "explanation": "In classical conditioning, pairing a neutral stimulus with an unconditioned stimulus turns the former into a conditioned stimulus. An increase in the frequency of a behavior due to a consequence is operant conditioning (Skinner). Insight is a Gestalt concept, while assimilation and accommodation come from Piaget."
         },
         {
           "locale": "es",
@@ -574,10 +574,10 @@
           "locale": "en",
           "prompt": "Advance organizers, proposed by Ausubel, have the function of:",
           "options": [
-            "Reviewing, at the end of the unit, the content already studied to consolidate it in memory.",
-            "Serving as a cognitive bridge between what the student already knows and the new content to be learned.",
-            "Reinforcing correct responses right after they are emitted, fixing the desired behavior.",
-            "Summarizing the main content in topics that make later reading of the material unnecessary."
+            "Reviewing the material already studied at the end of the unit to consolidate it in memory.",
+            "Serving as a cognitive bridge between what students already know and the new material they are about to learn.",
+            "Reinforcing correct responses as soon as they occur to strengthen the desired behavior.",
+            "Summarizing the main content in bullet points so that further reading is unnecessary."
           ],
           "explanation": "Advance organizers are more general introductory materials, presented before the content, that activate and connect the student's subsumers to the new content, working as a cognitive bridge. They are not a final review (they come before, not after), they are not operant reinforcement of responses, and they do not replace the main content with summaries."
         },
@@ -656,14 +656,14 @@
       "translations": [
         {
           "locale": "en",
-          "prompt": "Self-efficacy, Bandura's concept, refers:",
+          "prompt": "What does Bandura's concept of self-efficacy refer to?",
           "options": [
             "To the amount of reinforcement received from the environment in a given task.",
             "To the person's actual level of intelligence, measured by standardized tests.",
             "To the teacher's assessment of the student's performance at the end of the school year.",
             "To the personal belief in one's own ability to carry out actions to achieve results."
           ],
-          "explanation": "Self-efficacy is a subjective perception of capability and influences task choice, effort, and persistence. It is not equivalent to measured IQ, to the amount of reinforcement, or to the teacher's assessment, although experiences of success and feedback can feed it."
+          "explanation": "Self-efficacy is a subjective perception of one's ability, and it influences task choice, effort, and persistence. It is distinct from measured IQ, the amount of reinforcement, and the teacher's assessment, though successful experiences and feedback can help build it."
         },
         {
           "locale": "es",
@@ -740,7 +740,7 @@
       "translations": [
         {
           "locale": "en",
-          "prompt": "A student realizes, in the activity proposed by the teacher, that the rule he used to solve problems leads to a result different from what is observed in practice. The teacher takes advantage of this contradiction so that he reorganizes what he thought. From the Piagetian perspective on learning, this strategy relies on:",
+          "prompt": "During a classroom activity, a student notices that the rule he used to solve problems gives a result different from what he observed in practice. The teacher uses that contradiction to help him reorganize his thinking. In the Piagetian view of learning, what does this strategy rely on?",
           "options": [
             "positive reinforcement, which increases the frequency of responses considered correct",
             "reflex conditioning, which associates stimuli automatically",

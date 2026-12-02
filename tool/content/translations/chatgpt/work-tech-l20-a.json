@@ -1,6 +1,6 @@
 {
   "batch_id": "work-tech-l20-a",
-  "status": "draft_pending_independent_review",
+  "status": "reviewed_for_import",
   "source": "Supabase public.servable_questions; recovered EN from L020",
   "source_project": "cesuqfgrtcitatxvokez",
   "count": 18,
@@ -435,9 +435,9 @@
       "translations": [
         {
           "locale": "en",
-          "prompt": "To forecast weekly sales, a team applies k-fold cross-validation with random shuffling of the weeks and obtains an excellent error, but the error in production is much higher. The likely problem is that",
+          "prompt": "To forecast weekly sales, a team applies k-fold cross-validation with random shuffling of the weeks and obtains a very low validation error, but the error in production is much higher. The likely problem is that",
           "options": [
-            "shuffling puts future data into training, causing temporal leakage and an optimistic error",
+            "shuffling puts future data into training, causing temporal leakage and an overly optimistic error estimate",
             "the error in production is by nature higher than the validation error, making it irrelevant to compare them",
             "the chosen k was too small, and increasing it by itself eliminates the observed difference",
             "cross-validation is meant for classification and is unsuitable for regression problems"
@@ -446,7 +446,7 @@
         },
         {
           "locale": "es",
-          "prompt": "Para predecir las ventas semanales, un equipo aplica una validación cruzada de k particiones (k-fold) con las semanas mezcladas al azar y obtiene un nivel de error excelente, pero el error en producción es mucho mayor. El problema más probable es que",
+          "prompt": "Para predecir las ventas semanales, un equipo aplica una validación cruzada de k particiones (k-fold) con las semanas mezcladas al azar y obtiene un error de validación muy bajo, pero el error en producción es mucho mayor. El problema más probable es que",
           "options": [
             "la mezcla incorpora datos futuros al entrenamiento y provoca una fuga temporal y una estimación optimista del error",
             "el error en producción es por naturaleza mayor que el de validación y no tiene sentido compararlos",
@@ -744,5 +744,6 @@
         }
       ]
     }
-  ]
+  ],
+  "skipped": []
 }
