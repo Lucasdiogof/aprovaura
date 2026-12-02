@@ -1,0 +1,294 @@
+{
+  "round": "work-06",
+  "project": "cesuqfgrtcitatxvokez",
+  "validated_at": "2026-12-02T17:32:47.440Z",
+  "question_count": 81,
+  "dry": [
+    {
+      "considered": 64,
+      "eligible": 64,
+      "excluded": null
+    },
+    {
+      "considered": 17,
+      "eligible": 17,
+      "excluded": null
+    }
+  ],
+  "batches": [
+    {
+      "batch": "work-tech-bi-a",
+      "source_blob_sha": "cee85e66ff35de7b4147ec254db8bac2251587a7",
+      "review": "Revisão independente do coordenador. Cotejo EN/ES e recálculo dos itens de escore z e distâncias. Uma questão retida por justificativa imprecisa no original.",
+      "observations": [],
+      "held": {
+        "2a6b992c-f845-de89-a050-0001a41ecd0a": "O original atribui a escolha de C1 a comparar apenas uma coordenada. C1 não é o centro mais próximo em x nem em y; em x, C3 coincide com P e, em y, C4 coincide."
+      },
+      "source_skips": [],
+      "adjustments": [],
+      "question_count": 9,
+      "source_hashes": {
+        "08a27100-cd6d-f9d1-227a-542f9da0dbbd": "2aab9345107489af02ab6dc842c81613",
+        "0a0b3926-8145-b4d9-238b-989ab16c75d2": "2efccaad353b97245cc7b2d05bab0368",
+        "15fbb087-8554-f739-8408-6167e335a48e": "1152c88aebdd3b0f9708d7574d925f1c",
+        "205b67d8-0d4f-3a39-d4a7-ce670709bc9b": "f5ab05c6796982a0bb1cad8ac878782b",
+        "2696e49c-3bf1-37c4-b3b1-c40f99267943": "9ec0bfc332e8b682685c377ed990553e",
+        "2abaa975-604d-5c03-0fe6-cc59e7a71689": "b606f5bcd8fa37779c31781894f790fb",
+        "351b1c74-cc12-7d30-a083-b23190bc2e76": "eb903609d2d11b3111c76b0df40099b1",
+        "37d5bddd-9fab-448a-99a1-c6ca0cbc6383": "975876ae57ea4e75f2f5b3b3f863f93f",
+        "388b5523-6240-989b-314e-9561f3322584": "eb3cda05160a08a2b0eda6d9524a779d"
+      }
+    },
+    {
+      "batch": "work-tech-bi-b",
+      "source_blob_sha": "3fa49538323eabd0b15e275a1196e3b0d0f7308e",
+      "review": "Revisão independente do coordenador. Conferiu o uso de lift, distância de Manhattan, normalização, opções e explicações EN/ES.",
+      "observations": [],
+      "held": {},
+      "source_skips": [
+        {
+          "id": "5055e67f-7af3-b0de-9829-f4f9036ad1f9",
+          "reason": "Original afirma que qualquer lift maior que 1 necessariamente indica associação positiva forte, quando indica apenas direção positiva."
+        }
+      ],
+      "adjustments": [],
+      "question_count": 9,
+      "source_hashes": {
+        "3a4149ca-369f-e74e-d985-4860fe8ea363": "63c670a2a0ba44c5127fc6e9213a8985",
+        "42cef658-0fdd-65cf-aae1-10e29dd04b0c": "0c3eb2573566f55e60b38bdca8b19d56",
+        "4baf15a4-0301-6220-bcf5-167f3b3f15e8": "f710c6f64ce54ee7c812f7e9019556b9",
+        "5bfb3fa4-6441-66c5-bbda-cb049183daad": "f3b0ea66626921a1c075783e809c3d0b",
+        "698e1079-d2b8-0447-cbf5-2913384ed877": "e8fd24f36c40d026b43277787d9fe0e4",
+        "7351a491-2144-d6ff-1ff5-bacaa4c5bba7": "79804301ec7e9808b416a973227e1a35",
+        "7d7ee1a2-05c5-1583-bff8-8f9459c9b2cd": "d24368530f1143885bd31c0c1d81b3ff",
+        "83593a99-a04c-3208-cc9a-b03bda8b7dfc": "c5e02a29848845746b66ef882d236667",
+        "892fb3e5-9a81-239f-34d3-b7f27fa66ce4": "f15fec2efa0a301c4562d3cd531cb451"
+      }
+    },
+    {
+      "batch": "work-tech-bi-c",
+      "source_blob_sha": "3c6d593c9f4275085a5e99075c0da261d0033e74",
+      "review": "Revisão independente do coordenador. Conferiu as nove questões, termos de BI e mineração e os cálculos de intervalo interquartil.",
+      "observations": [],
+      "held": {},
+      "source_skips": [],
+      "adjustments": [],
+      "question_count": 9,
+      "source_hashes": {
+        "c34e50df-3a1c-bd70-6bfe-d71d534b7451": "8f3ff0fb77ca0830e98b75e161d46ee6",
+        "cc0e8c73-0726-4116-dce8-188ad20cdb30": "a9f9a7128dfc8e83381ac10f5a921898",
+        "cd291f20-3267-53fb-52fb-cee2dcfad8b1": "b50c407134fd6c02963ae15d2c54cd60",
+        "d0bdcbd4-306c-39d6-6cb9-bb8961d001cf": "eb304b6c56132c31ab1425cac1b2da2f",
+        "d69a4b22-c352-69de-9daa-28624ece48a7": "33d403cd61bc70d8468872331ed22035",
+        "e46f35e0-fc65-ab07-a49a-8408332c5a83": "b76f0ac1416314b76faa8d1cb76800c3",
+        "e4ba779b-b2dd-3b98-eb7b-c5272737ffcf": "7e1c694c6528cbd6914d34f057cd2b85",
+        "f41bf002-bb1d-af15-583b-9c88e42b583b": "5337d78693c1a74760e77adf4dfcbc44",
+        "f5e1d45c-a26c-2dc4-3b1c-c12ccc9c6a1a": "64ce40dcd7fe399d772ef78a9c332f88"
+      }
+    },
+    {
+      "batch": "work-portugues-04",
+      "source_blob_sha": "c834243ae02ebef3618cc46ccc3330e4ab2db75f",
+      "review": "Revisão independente pelo coordenador. Confirmou preservação literal de todas as alternativas e dos trechos cuja regência ou escolha lexical é avaliada, bem como sentido EN/ES.",
+      "observations": [],
+      "held": {},
+      "source_skips": [],
+      "adjustments": [],
+      "question_count": 8,
+      "source_hashes": {
+        "13467df0-4846-fe2d-675a-96e704105213": "fbfc28caa024a6ea9ef97e93bf861a55",
+        "95394134-48ee-91a9-f538-9f5e19dd9d8e": "77f86de29e1ba735b3a4ed22f5a42413",
+        "ab30dde2-1ccf-86ba-db11-f36e65592ab4": "84e6f34b8cef148b19aa139fd18073b9",
+        "d2048503-338c-d291-449f-bec61c273840": "7f7d591d47570393b9cc767d4a760a04",
+        "da76d9ae-36ea-26d5-c81a-b408f834df2f": "4ea0a0e773dae347f848ef1abcd2e8fc",
+        "7a8f14df-5d51-da71-54cc-0190bbfd10f6": "56d5c9679ee23aa6a6e870146e1e25c2",
+        "ce4540d0-269b-4379-1f65-48cc524fb9af": "0185de2a677abb0e228ff51a36e13d03",
+        "e768e62f-c5b9-7640-a996-5c6528a165e7": "4adcb71bd3fd3fe7cc7da72be42962a3"
+      }
+    },
+    {
+      "batch": "work-portugues-05",
+      "source_blob_sha": "3a72f5f7a70903496d5ebd49689da8144038bdd8",
+      "review": "Revisão independente pelo coordenador. Confirmou a preservação das orações exemplificativas, funções sintáticas, termos dos distratores, índices e explicações EN/ES.",
+      "observations": [],
+      "held": {},
+      "source_skips": [
+        {
+          "question_id": "92a71624-e1fa-7fa6-95d5-be00d89cf299",
+          "reason": "A explicação original afirma que o predicativo do sujeito exige verbo de ligação. Há predicativos com verbo de ação, inclusive no item vizinho “A plateia saiu emocionada do teatro”. Revisar a explicação sem alterar o gabarito."
+        }
+      ],
+      "adjustments": [
+        {
+          "question_id": "036b7581-f521-4c66-f252-47fe9f9eaf60",
+          "locale": "en",
+          "field": "explanation",
+          "before": "The first option is incorrect",
+          "after": "The direct-object option is incorrect"
+        }
+      ],
+      "question_count": 6,
+      "source_hashes": {
+        "036b7581-f521-4c66-f252-47fe9f9eaf60": "181dee5b2deb34d854da727376e99da5",
+        "16e7c33b-944f-46c2-4961-30435aec6a0f": "d596d29a14682b5587a4c8bb6bfc3e8d",
+        "1cfbc675-f42e-1e0c-2029-da2b72c8e1f3": "5fe0e4a34fd93564749823639ff03f5a",
+        "5c4bb113-7863-9f41-f53b-a18b9c1c10ca": "c875009226951c82d66b43c295455ee9",
+        "8df2c0e3-06e3-bd27-3d48-2292bd214291": "220fc7a0578b29247b1ab8e1466c7f35",
+        "db1a51bb-79be-306e-f71e-a9296d101a5f": "7e493ffe2d49b50c9c3d1b8dfaaa3c02"
+      }
+    },
+    {
+      "batch": "chatgpt-work-L021_pedagogia-02",
+      "source_blob_sha": "0529b85067b264dbbbffa39905c2aa4f0b47fe74",
+      "review": "Revisão independente por agente de Idiomas. Conferiu referência LDB, percentuais, média ponderada, gabaritos e fidelidade integral em EN/ES.",
+      "observations": [],
+      "held": {},
+      "source_skips": [],
+      "adjustments": [],
+      "question_count": 8,
+      "source_hashes": {
+        "7a8c07f5-277e-d502-3ba2-75752c7467a1": "48dc3765faadf6a3380bdc5b0d7a9556",
+        "917cbef1-74ab-1f12-60b5-0b549c84e601": "b8f2c243235ca8a8f40d895aaff1f6a2",
+        "a3f772e5-20bc-da0b-2ca4-bce8dbda668f": "404ed98e234d59514fb80cf58efee84f",
+        "b095ac52-189d-fabc-8e18-48e68b8e4315": "947d0c72dedafee4bbef5c2c232eb864",
+        "b27a209a-eae6-489e-dd3c-87180ca4f322": "410e0ab1dbea429c0ca6d45bfc8eeff7",
+        "bb5a0c7b-cd7e-904d-b5dc-50ca54403023": "269e81f1c807c43eb6a0e777fc649a34",
+        "c5d525cc-4ea3-acfe-f82d-92e502a23932": "bb767b029a93053cea49b0e368a36fe4",
+        "e9acbfb3-61ae-454d-5b6b-b0c957b25218": "277f99c95ce35efc9de0e9f4a7678805"
+      }
+    },
+    {
+      "batch": "chatgpt-work-marketing-005",
+      "source_blob_sha": "428c7544dfaac530a517a78cb679ec39fc2464dc",
+      "review": "Revisão independente por agente de Educação. Confirmou as 10, inclusive a margem 40→30, razão 40/30 e aumento de 33,3%.",
+      "observations": [],
+      "held": {},
+      "source_skips": [],
+      "adjustments": [],
+      "question_count": 10,
+      "source_hashes": {
+        "6ba57caa-d5ba-19b4-9f33-8957a143133a": "b3e29c52913c9d8a125496a9a7d62170",
+        "471c0063-01f4-c1c4-0717-ce86412660a8": "35392d88d49af730f3a6625f47173da5",
+        "914f6cc5-cc26-3bdb-9399-5f59caf37185": "6fcb3ab74c00ee1727daab4a04e69a91",
+        "43dc6ffa-a445-f493-64fe-dda65cebfa31": "46679ec004bdd4fe4db0eb608582a109",
+        "7355818c-9b18-617d-1a66-8e071c171ac1": "a4d5af8fd401d27d1cb1e13b55324881",
+        "7723a8f1-2382-69fc-c26e-0ed7ef891627": "b25faac737c9680ded76211ccdd5fcac",
+        "7f8ba9fe-919e-8e09-63aa-13ff613b1085": "95bf360e1676707fbbe270c2ebe7cf8b",
+        "cd9aa50f-4335-b560-fe34-7fef92cbf961": "13a8922cb16e76df2938f20fe5fb265e",
+        "5fd27c30-5d15-c1af-04fd-d6ea423e2201": "7c05ed4432efe29376c480c759d2019d",
+        "b87fb6ac-c6b8-7555-0794-2da2beebfdcd": "61760258edddea4b8333920c4cfd3243"
+      }
+    },
+    {
+      "batch": "work-legal-dir_trabalho-manual-02",
+      "source_blob_sha": "533003a4fdd008365c97745047b3d566197fa6b8",
+      "review": "Revisão independente PT/EN/ES de enunciados, opções em ordem, explicações e referências normativas. Verificado cálculo e cronologia quando aplicável. Três pequenos ajustes de fluência ou precisão.",
+      "observations": [
+        "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+        "https://www.planalto.gov.br/ccivil_03/leis/l8213compilado.htm",
+        "https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=10&abrirBase=AD",
+        "83c754e3: gabarito fiel à literalidade do ADCT. O Tema 497 do STF trata da gravidez anterior à dispensa, sem exigir confirmação anterior."
+      ],
+      "held": {},
+      "source_skips": [],
+      "adjustments": [
+        {
+          "question_id": "3331c131-6697-5bea-f299-55610ca9ae67",
+          "locale": "en",
+          "field": "option:0",
+          "before": "Waive inspection",
+          "after": "Dispense with inspection"
+        },
+        {
+          "question_id": "3331c131-6697-5bea-f299-55610ca9ae67",
+          "locale": "en",
+          "field": "explanation",
+          "before": "Waiving inspection",
+          "after": "Dispensing with inspection"
+        },
+        {
+          "question_id": "32bd3558-6d9a-3235-9d46-d047e9c7e31d",
+          "locale": "es",
+          "field": "explanation",
+          "before": "30 días por hasta 5 ausencias, 24 días por entre 6 y 14, 18 días por entre 15 y 23 y 12 días por entre 24 y 32",
+          "after": "30 días si hay hasta 5 ausencias, 24 días si hay de 6 a 14, 18 días si hay de 15 a 23 y 12 días si hay de 24 a 32"
+        },
+        {
+          "question_id": "9e41a937-c321-d3af-0059-897e36066d45",
+          "locale": "es",
+          "field": "explanation",
+          "before": "24 días por entre 6 y 14 (II), 18 días por entre 15 y 23 (III) y 12 días por entre 24 y 32 (IV)",
+          "after": "24 días si hay de 6 a 14 ausencias (II), 18 días si hay de 15 a 23 (III) y 12 días si hay de 24 a 32 (IV)"
+        }
+      ],
+      "question_count": 10,
+      "source_hashes": {
+        "010649cc-2340-68df-3d4e-22a69dfd1c3a": "eedff4be9afd6c7761c65b214187f5b4",
+        "068d98bd-6465-c2b0-a277-97b633a84bfd": "6a8a2ad3b61706277b23f9ce0691f87e",
+        "3331c131-6697-5bea-f299-55610ca9ae67": "8564da62005254dbbe33e0b35389acac",
+        "3d43201c-8b85-5e11-fcab-a697d8159c58": "a9dba74fc6de1e4122fa0e0631216486",
+        "83c754e3-3fff-fe43-a97e-deaccf163c0b": "67b093c48fb66fd81cb90caba4258ee0",
+        "ad5c7553-01f6-9481-0087-8d2cbd33a76f": "8d6fdca17f20675e4f0ae2b4a9225a54",
+        "dfa5b4dc-8cb4-3ded-1513-fc31563d20c6": "5d74c9112fb1a1bd9315f738a16db6fc",
+        "32bd3558-6d9a-3235-9d46-d047e9c7e31d": "4a01cc53ff4d1876218c7aed65d38ed0",
+        "9e41a937-c321-d3af-0059-897e36066d45": "829d47c5fab9328b36181115e9558e2c",
+        "e4e51423-dfab-0d8f-b27a-b22ba96c2d12": "8d5ac104985ec51c6053e1b6ebbcb8f2"
+      }
+    },
+    {
+      "batch": "work-familias-finance",
+      "source_blob_sha": "839d2a60881fcf0f4c21cbb67daf03fcd34796bf",
+      "review": "Revisão independente por agente de Tecnologia. Recalculou todos os gabaritos, conferiu hashes e reteve a divergência em um distrator do original.",
+      "observations": [],
+      "held": {
+        "2f0d88ce-34f3-35d0-2ac0-5b0919d86bc6": "Em juros simples, 20 meses apenas dobram o valor. Para superar o dobro, são 21 meses. O gabarito de juros compostos permanece correto, mas a explicação do distrator requer revisão no original."
+      },
+      "source_skips": [],
+      "adjustments": [
+        {
+          "question_id": "5df38ca2-c0eb-8b76-f9ed-f4269b3e626b",
+          "locale": "es",
+          "field": "option:0",
+          "before": "ao mês",
+          "after": "mensual"
+        },
+        {
+          "question_id": "5df38ca2-c0eb-8b76-f9ed-f4269b3e626b",
+          "locale": "es",
+          "field": "option:1",
+          "before": "ao mês",
+          "after": "mensual"
+        },
+        {
+          "question_id": "5df38ca2-c0eb-8b76-f9ed-f4269b3e626b",
+          "locale": "es",
+          "field": "option:2",
+          "before": "ao mês",
+          "after": "mensual"
+        },
+        {
+          "question_id": "5df38ca2-c0eb-8b76-f9ed-f4269b3e626b",
+          "locale": "es",
+          "field": "option:3",
+          "before": "ao mês",
+          "after": "mensual"
+        }
+      ],
+      "question_count": 12,
+      "source_hashes": {
+        "31c4fceb-f8f4-2568-2175-9d8dd38313aa": "8247b477c7fe9e483187c9db249a977a",
+        "4cf6ba8f-6cad-df80-2517-5488efc9c26d": "bcc55ba6d53fc058d66e75c7a9e43d2b",
+        "57fd4184-c9cd-d2b5-ef47-8da2e7922355": "6aa3c8cc7249301f534226406f853f12",
+        "5df38ca2-c0eb-8b76-f9ed-f4269b3e626b": "5e94fee628501e22138b31e5bfeb1ac9",
+        "6e46fa1c-f819-01bf-0426-65fdae5586f7": "7f0434f05f4ae66ab02233e62f169f51",
+        "941e07b4-0d3c-bbda-d08a-5f47ff92f4ac": "9b174642197c54e3426a8abe704b5f03",
+        "97e1e7c2-1c82-0be2-310e-fd7847c1fc30": "3a566d6ef94443fcdf013f1dd9f13bb3",
+        "a90d953f-828d-1ca5-d52f-844a5921eb3b": "2e3225dcbc34c2b719ab06fb91972601",
+        "bdea6f90-af70-5a1b-0ce5-e733f6d41100": "3bb36a0644387459beed8b90f5a1dd04",
+        "eb7aba6a-e2f4-1085-7a14-2abe913d1940": "23f6948f558c47fc40b7ed1d1cae8332",
+        "edc0c445-f217-1fac-4996-3aa09e92039e": "0d7c3b8d58d7d879ce1ace8041dd669f",
+        "fc26debf-4b38-e979-c351-e8eaec124e17": "4308ab2bfb4d84d442fc8f7d554171d9"
+      }
+    }
+  ]
+}
