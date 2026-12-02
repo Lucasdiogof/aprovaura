@@ -1,0 +1,614 @@
+{
+  "batch_id": "work-espanhol-03",
+  "status": "independently_reviewed",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Exceção pedagógica registrada por ID. Validação de hash, unicidade, posição do gabarito, completude e proporção de tamanho aplicada.",
+  "count": 14,
+  "translations_count": 28,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "3f315bf9-955a-2785-d023-a2c3923a8efd",
+      "source_hash": "40d684e254573df0bcbb04f2dd6d32ca",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Quadrinhos e tirinhas",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Tira. Dueño: '¿Por qué te sientas sobre mi computadora?' Gato: 'Está calentita. Y trabajabas demasiado.' ¿Qué quiere el gato realmente?",
+        "options": [
+          "Contestar un correo",
+          "Calor y atención",
+          "Romper el teclado",
+          "Asustar al dueño"
+        ],
+        "explanation": "O gato diz que o computador está quentinho e que o dono trabalhava demais: quer calor e atenção. «Contestar un correo» está errada: e-mails não são mencionados. «Romper el teclado» está errada: não há intenção destrutiva. «Asustar al dueño» está errada: a resposta é descontraída, não tenta assustar."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Tira. Dueño: '¿Por qué te sientas sobre mi computadora?' Gato: 'Está calentita. Y trabajabas demasiado.' ¿Qué quiere el gato realmente?",
+          "options": [
+            "Contestar un correo",
+            "Calor y atención",
+            "Romper el teclado",
+            "Asustar al dueño"
+          ],
+          "explanation": "The cat says the computer is warm and that its owner had been working too much. It wants warmth and attention. “Contestar un correo” is incorrect because emails are not mentioned. “Romper el teclado” is incorrect because the cat shows no intention of damaging anything. “Asustar al dueño” is incorrect because the cat answers casually and makes no attempt to scare its owner."
+        },
+        {
+          "locale": "es",
+          "prompt": "Tira. Dueño: '¿Por qué te sientas sobre mi computadora?' Gato: 'Está calentita. Y trabajabas demasiado.' ¿Qué quiere el gato realmente?",
+          "options": [
+            "Contestar un correo",
+            "Calor y atención",
+            "Romper el teclado",
+            "Asustar al dueño"
+          ],
+          "explanation": "El gato dice que la computadora está calentita y que su dueño trabajaba demasiado. Busca calor y atención. “Contestar un correo” es incorrecta porque no se mencionan correos electrónicos. “Romper el teclado” es incorrecta porque el gato no pretende dañar nada. “Asustar al dueño” es incorrecta porque responde con tranquilidad y no intenta asustarlo."
+        }
+      ]
+    },
+    {
+      "question_id": "50dfa9d9-9d36-dae3-e2e1-ac652fd7de41",
+      "source_hash": "9777ae84cc47fb635708fe66ca6de1a8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Quadrinhos e tirinhas",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Tira. Cliente: '¿Puedo hablar con una persona real?' Máquina: 'Por supuesto. Espere en línea.' (pausa) Máquina, con voz grave: 'Hola, soy Beto. Definitivamente no soy una máquina.' ¿Cuál es la mejor interpretación?",
+        "options": [
+          "Negar ser máquina revela justamente que lo es.",
+          "La máquina es en realidad una persona oculta.",
+          "El cliente está bromeando con la empresa.",
+          "Beto es un empleado que odia su trabajo."
+        ],
+        "explanation": "O humor está no exagero: a máquina muda a voz e diz 'definitivamente no soy una máquina', o que denuncia que é uma máquina. «Beto es un empleado que odia su trabajo» está errada: não há indício de empregado real. «El cliente está bromeando con la empresa» está errada: o cliente pede algo sério. «La máquina es en realidad una persona oculta» está errada: nada indica que haja uma pessoa escondida; é a própria máquina fingindo."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Tira. Cliente: '¿Puedo hablar con una persona real?' Máquina: 'Por supuesto. Espere en línea.' (pausa) Máquina, con voz grave: 'Hola, soy Beto. Definitivamente no soy una máquina.' ¿Cuál es la mejor interpretación?",
+          "options": [
+            "Negar ser máquina revela justamente que lo es.",
+            "La máquina es en realidad una persona oculta.",
+            "El cliente está bromeando con la empresa.",
+            "Beto es un empleado que odia su trabajo."
+          ],
+          "explanation": "The humor comes from exaggeration. The machine changes its voice and says “definitivamente no soy una máquina,” which gives away that it is a machine. “Beto es un empleado que odia su trabajo” is incorrect because nothing suggests that there is a real employee. “El cliente está bromeando con la empresa” is incorrect because the customer is making a serious request. “La máquina es en realidad una persona oculta” is incorrect because nothing suggests that someone is hiding. The machine itself is pretending."
+        },
+        {
+          "locale": "es",
+          "prompt": "Tira. Cliente: '¿Puedo hablar con una persona real?' Máquina: 'Por supuesto. Espere en línea.' (pausa) Máquina, con voz grave: 'Hola, soy Beto. Definitivamente no soy una máquina.' ¿Cuál es la mejor interpretación?",
+          "options": [
+            "Negar ser máquina revela justamente que lo es.",
+            "La máquina es en realidad una persona oculta.",
+            "El cliente está bromeando con la empresa.",
+            "Beto es un empleado que odia su trabajo."
+          ],
+          "explanation": "El humor surge de la exageración. La máquina cambia de voz y dice “definitivamente no soy una máquina”, con lo que delata que sí es una máquina. “Beto es un empleado que odia su trabajo” es incorrecta porque no hay indicios de que sea un empleado real. “El cliente está bromeando con la empresa” es incorrecta porque el cliente hace una petición seria. “La máquina es en realidad una persona oculta” es incorrecta porque nada indica que haya una persona escondida. Es la propia máquina la que finge."
+        }
+      ]
+    },
+    {
+      "question_id": "6ed4fcd4-6de8-85c4-474c-16aedd8142ff",
+      "source_hash": "0047351aa7675f0db6fb526f56902efc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Quadrinhos e tirinhas",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Tira. Niña: 'Papá, ¿puedo tener una mascota?' Padre: 'Ya tenemos un pez.' Niña: 'Me refiero a una mascota a la que pueda abrazar.' ¿Qué quiere decir la niña en la última viñeta?",
+        "options": [
+          "Que desea un abrazo de su padre",
+          "Que quiere regalar el pez",
+          "Que el pez es demasiado grande",
+          "Que quiere un animal distinto de un pez"
+        ],
+        "explanation": "Ao dizer 'una mascota a la que pueda abrazar', a menina deixa claro que quer um animal diferente do peixe. «Que el pez es demasiado grande» está errada: o tamanho do peixe não é citado. «Que quiere regalar el pez» está errada: ela não propõe doá-lo. «Que desea un abrazo de su padre» está errada: o abraço seria no animal de estimação, não no pai."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Tira. Niña: 'Papá, ¿puedo tener una mascota?' Padre: 'Ya tenemos un pez.' Niña: 'Me refiero a una mascota a la que pueda abrazar.' ¿Qué quiere decir la niña en la última viñeta?",
+          "options": [
+            "Que desea un abrazo de su padre",
+            "Que quiere regalar el pez",
+            "Que el pez es demasiado grande",
+            "Que quiere un animal distinto de un pez"
+          ],
+          "explanation": "By saying “una mascota a la que pueda abrazar,” the girl makes it clear she wants a different pet from the fish. “Que el pez es demasiado grande” is incorrect because the size of the fish is not mentioned. “Que quiere regalar el pez” is incorrect because she does not suggest giving away the fish. “Que desea un abrazo de su padre” is incorrect because she wants to hug the pet, rather than her father."
+        },
+        {
+          "locale": "es",
+          "prompt": "Tira. Niña: 'Papá, ¿puedo tener una mascota?' Padre: 'Ya tenemos un pez.' Niña: 'Me refiero a una mascota a la que pueda abrazar.' ¿Qué quiere decir la niña en la última viñeta?",
+          "options": [
+            "Que desea un abrazo de su padre",
+            "Que quiere regalar el pez",
+            "Que el pez es demasiado grande",
+            "Que quiere un animal distinto de un pez"
+          ],
+          "explanation": "Al decir “una mascota a la que pueda abrazar”, la niña deja claro que quiere un animal distinto del pez. “Que el pez es demasiado grande” es incorrecta porque no se menciona el tamaño del pez. “Que quiere regalar el pez” es incorrecta porque la niña no propone regalarlo. “Que desea un abrazo de su padre” es incorrecta porque quiere abrazar a la mascota, no a su padre."
+        }
+      ]
+    },
+    {
+      "question_id": "e0e4857f-3c45-3fed-a395-9d9d7b4a0da1",
+      "source_hash": "b28835cfa2a89020c236fbef182ce95b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Quadrinhos e tirinhas",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Tira. Pedro: 'Estoy a dieta.' Ana: '¿Y por qué comes una pizza entera?' Pedro: 'Es mi premio por hacer dieta.' ¿De dónde viene el humor de la tira?",
+        "options": [
+          "De la pérdida de peso rápida de Pedro",
+          "Del deseo de Ana de empezar una dieta con él",
+          "De la contradicción entre sus palabras y sus actos",
+          "Del precio bajo de la pizza en la ciudad"
+        ],
+        "explanation": "Pedro afirma estar de dieta, mas come uma pizza inteira e a chama de prêmio: o humor vem dessa contradição irônica entre palavras e atos. «Del deseo de Ana de empezar una dieta con él» está errada: Ana apenas o questiona. «Del precio bajo de la pizza en la ciudad» está errada: o preço da pizza não é citado. «De la pérdida de peso rápida de Pedro» está errada: a tira não mostra emagrecimento algum."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Tira. Pedro: 'Estoy a dieta.' Ana: '¿Y por qué comes una pizza entera?' Pedro: 'Es mi premio por hacer dieta.' ¿De dónde viene el humor de la tira?",
+          "options": [
+            "De la pérdida de peso rápida de Pedro",
+            "Del deseo de Ana de empezar una dieta con él",
+            "De la contradicción entre sus palabras y sus actos",
+            "Del precio bajo de la pizza en la ciudad"
+          ],
+          "explanation": "Pedro says he is on a diet but eats an entire pizza and calls it a reward. The humor comes from the ironic contradiction between his words and actions. “Del deseo de Ana de empezar una dieta con él” is incorrect because Ana only questions him. “Del precio bajo de la pizza en la ciudad” is incorrect because the price of the pizza is not mentioned. “De la pérdida de peso rápida de Pedro” is incorrect because the comic strip does not show him losing weight."
+        },
+        {
+          "locale": "es",
+          "prompt": "Tira. Pedro: 'Estoy a dieta.' Ana: '¿Y por qué comes una pizza entera?' Pedro: 'Es mi premio por hacer dieta.' ¿De dónde viene el humor de la tira?",
+          "options": [
+            "De la pérdida de peso rápida de Pedro",
+            "Del deseo de Ana de empezar una dieta con él",
+            "De la contradicción entre sus palabras y sus actos",
+            "Del precio bajo de la pizza en la ciudad"
+          ],
+          "explanation": "Pedro afirma que está a dieta, pero se come una pizza entera y la llama premio. El humor surge de la contradicción irónica entre lo que dice y lo que hace. “Del deseo de Ana de empezar una dieta con él” es incorrecta porque Ana solo lo cuestiona. “Del precio bajo de la pizza en la ciudad” es incorrecta porque no se menciona el precio de la pizza. “De la pérdida de peso rápida de Pedro” es incorrecta porque la tira no muestra que Pedro haya perdido peso."
+        }
+      ]
+    },
+    {
+      "question_id": "0d2c57fe-a5fc-a900-767f-f1fd8fb27f57",
+      "source_hash": "ac73d11fd6aa9adc12bb24d57a8b9317",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Referência pronominal",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Lea: \"Mi abuela guarda las cartas que le escribió mi abuelo y las relee cuando extraña aquellos años.\" En el texto, \"le\" y \"las\" se refieren, respectivamente, a",
+        "options": [
+          "mi abuela y aquellos años",
+          "mi abuelo y aquellos años",
+          "mi abuelo y las cartas",
+          "mi abuela y las cartas"
+        ],
+        "explanation": "\"Le\" es el destinatario de lo que escribió el abuelo: la abuela. \"Las\" retoma el sustantivo femenino plural \"las cartas\", que ella relee. Por que as demais estão erradas: \"mi abuelo y las cartas\": El abuelo es quien escribió; no es el destinatario \"le\". \"mi abuela y aquellos años\": \"Años\" es masculino plural y no concuerda con \"las\". \"mi abuelo y aquellos años\": Las dos referencias estarían equivocadas: \"le\" no es el abuelo y \"las\" no puede retomar \"años\"."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Lea: \"Mi abuela guarda las cartas que le escribió mi abuelo y las relee cuando extraña aquellos años.\" En el texto, \"le\" y \"las\" se refieren, respectivamente, a",
+          "options": [
+            "mi abuela y aquellos años",
+            "mi abuelo y aquellos años",
+            "mi abuelo y las cartas",
+            "mi abuela y las cartas"
+          ],
+          "explanation": "“Le” identifies the recipient of what the grandfather wrote, the grandmother. “Las” refers back to the feminine plural noun “las cartas,” which she rereads. “Mi abuelo y las cartas” is incorrect because the grandfather wrote the letters and is not the recipient indicated by “le.” “Mi abuela y aquellos años” is incorrect because “años” is masculine plural and does not agree with “las.” “Mi abuelo y aquellos años” gets both references wrong, since “le” does not refer to the grandfather and “las” cannot refer to “años.”"
+        },
+        {
+          "locale": "es",
+          "prompt": "Lea: \"Mi abuela guarda las cartas que le escribió mi abuelo y las relee cuando extraña aquellos años.\" En el texto, \"le\" y \"las\" se refieren, respectivamente, a",
+          "options": [
+            "mi abuela y aquellos años",
+            "mi abuelo y aquellos años",
+            "mi abuelo y las cartas",
+            "mi abuela y las cartas"
+          ],
+          "explanation": "“Le” señala a la destinataria de lo que escribió el abuelo, es decir, a la abuela. “Las” retoma el sustantivo femenino plural “las cartas”, que la abuela relee. “Mi abuelo y las cartas” es incorrecta porque el abuelo es quien escribió, no el destinatario que indica “le”. “Mi abuela y aquellos años” es incorrecta porque “años” es masculino plural y no concuerda con “las”. “Mi abuelo y aquellos años” se equivoca en las dos referencias, pues “le” no alude al abuelo y “las” no puede retomar “años”."
+        }
+      ]
+    },
+    {
+      "question_id": "52cb33ec-c5d5-0bae-f998-5dfa1038555f",
+      "source_hash": "075af0427d3cd4ddf5d7159a3de735dd",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Ser e estar",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Elige la opción correcta: \"La sopa ______ fría; ¿puedes calentarla, por favor?\"",
+        "options": [
+          "fue",
+          "es",
+          "está",
+          "son"
+        ],
+        "explanation": "Resposta correta («está»): \"estar\" expresa un estado o condición transitoria, como la temperatura de la sopa. Por que as demais estão erradas: «es»: \"ser\" expresa características permanentes. «fue»: \"fue\" es pasado de ser/ir y no corresponde al presente de la oración. «son»: \"son\" es plural y la sopa es singular."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Elige la opción correcta: \"La sopa ______ fría; ¿puedes calentarla, por favor?\"",
+          "options": [
+            "fue",
+            "es",
+            "está",
+            "son"
+          ],
+          "explanation": "The correct answer is “está.” “Estar” expresses a temporary state or condition, such as the temperature of the soup. “Es” is incorrect because “ser” expresses permanent characteristics. “Fue” is a past tense form of “ser” or “ir” and does not fit the sentence's present tense. “Son” is incorrect because it is plural and the soup is singular."
+        },
+        {
+          "locale": "es",
+          "prompt": "Elige la opción correcta: \"La sopa ______ fría; ¿puedes calentarla, por favor?\"",
+          "options": [
+            "fue",
+            "es",
+            "está",
+            "son"
+          ],
+          "explanation": "La respuesta correcta es “está”. “Estar” expresa un estado o una condición transitoria, como la temperatura de la sopa. “Es” es incorrecta porque “ser” expresa características permanentes. “Fue” es una forma del pasado de “ser” o “ir” y no corresponde al presente de la oración. “Son” es incorrecta porque es plural y la sopa es singular."
+        }
+      ]
+    },
+    {
+      "question_id": "8ed65675-ec81-9d12-42c4-21261e852871",
+      "source_hash": "fe4f9714cc9c560ade5177422c7ed5f3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Ser e estar",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Complete: \"La reunión ____ en la sala de conferencias y la sopa, que se enfrió mientras esperábamos, ____ fría.\"",
+        "options": [
+          "es / está",
+          "es / es",
+          "está / está",
+          "está / es"
+        ],
+        "explanation": "\"Ser\" se usa para situar un evento (la reunión es en tal lugar); \"estar\" se usa para el estado transitorio de la sopa, que se enfrió. Por qué las demás son incorrectas: \"está / es\": con un evento se usa \"ser\" para indicar el lugar; además, \"es fría\" haría de la frialdad una característica permanente de la sopa. \"es / es\": \"la sopa es fría\" describiría una sopa que por naturaleza es fría, como el gazpacho, y no un estado pasajero. \"está / está\": \"la reunión está en\" no es correcto para situar un evento; eso exige \"ser\"."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Complete: \"La reunión ____ en la sala de conferencias y la sopa, que se enfrió mientras esperábamos, ____ fría.\"",
+          "options": [
+            "es / está",
+            "es / es",
+            "está / está",
+            "está / es"
+          ],
+          "explanation": "“Ser” is used to indicate where an event takes place, as in “la reunión es en tal lugar,” while “estar” describes the temporary state of the soup after it cooled. “Está / es” is incorrect because “ser” locates an event and “es fría” would make coldness a permanent characteristic of the soup. “Es / es” is incorrect because “la sopa es fría” would describe a soup that is naturally cold, such as gazpacho, rather than a temporary state. “Está / está” is incorrect because “la reunión está en” does not properly locate an event, which calls for “ser.”"
+        },
+        {
+          "locale": "es",
+          "prompt": "Complete: \"La reunión ____ en la sala de conferencias y la sopa, que se enfrió mientras esperábamos, ____ fría.\"",
+          "options": [
+            "es / está",
+            "es / es",
+            "está / está",
+            "está / es"
+          ],
+          "explanation": "“Ser” se usa para indicar dónde tiene lugar un evento, como en “la reunión es en tal lugar”. “Estar” expresa el estado transitorio de la sopa, que se enfrió. “Está / es” es incorrecta porque para situar un evento se usa “ser”, y “es fría” presentaría la temperatura como una característica permanente de la sopa. “Es / es” es incorrecta porque “la sopa es fría” describiría una sopa fría por naturaleza, como el gazpacho, en lugar de un estado pasajero. “Está / está” es incorrecta porque “la reunión está en” no sitúa correctamente un evento, para lo cual se exige “ser”."
+        }
+      ]
+    },
+    {
+      "question_id": "20971b2d-e893-cd49-cb78-204d51b36fd3",
+      "source_hash": "31de1dd671cfc629688ecaf331558c27",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Sinônimos e antônimos",
+      "correct_index": 3,
+      "source": {
+        "prompt": "'Los pequeños comercios prosperan en barrios donde la gente prefiere comprar a los dueños locales.' ¿Cuál es el mejor ANTÓNIMO de 'prosperan'?",
+        "options": [
+          "Se expanden",
+          "Abren sus puertas",
+          "Florecen",
+          "Tienen dificultades"
+        ],
+        "explanation": "'Prosperar' é ir bem; seu oposto na frase é 'tener dificultades' (ir mal). «Florecen» está errada: 'florecer' é sinônimo de prosperar. «Se expanden» está errada: 'expandirse' é crescer, ideia próxima de prosperar. «Abren sus puertas» está errada: abrir as portas não é o contrário de prosperar; um comércio pode abrir e depois fracassar."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Los pequeños comercios prosperan en barrios donde la gente prefiere comprar a los dueños locales.' ¿Cuál es el mejor ANTÓNIMO de 'prosperan'?",
+          "options": [
+            "Se expanden",
+            "Abren sus puertas",
+            "Florecen",
+            "Tienen dificultades"
+          ],
+          "explanation": "“Prosperar” means to do well. Its opposite in the sentence is “tener dificultades,” meaning to struggle. “Florecen” is incorrect because “florecer” is a synonym of “prosperar.” “Se expanden” is incorrect because “expandirse” means to grow, which is close to prospering. “Abren sus puertas” is incorrect because opening for business is not the opposite of thriving. A business can open and later fail."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Los pequeños comercios prosperan en barrios donde la gente prefiere comprar a los dueños locales.' ¿Cuál es el mejor ANTÓNIMO de 'prosperan'?",
+          "options": [
+            "Se expanden",
+            "Abren sus puertas",
+            "Florecen",
+            "Tienen dificultades"
+          ],
+          "explanation": "“Prosperar” significa ir bien. Su opuesto en la frase es “tener dificultades”, es decir, ir mal. “Florecen” es incorrecta porque “florecer” es sinónimo de “prosperar”. “Se expanden” es incorrecta porque “expandirse” significa crecer, una idea cercana a prosperar. “Abren sus puertas” es incorrecta porque abrir las puertas no es lo contrario de prosperar. Un negocio puede abrir y fracasar después."
+        }
+      ]
+    },
+    {
+      "question_id": "4e9b0b22-4487-faca-bba4-2edf018bf472",
+      "source_hash": "d8eccc6142fe012fa9813ba8a1754504",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Sinônimos e antônimos",
+      "correct_index": 0,
+      "source": {
+        "prompt": "'Estaba muy contento con el resultado.' Elige la palabra con significado más cercano a 'contento'.",
+        "options": [
+          "Satisfecho",
+          "Enojado",
+          "Cansado",
+          "Triste"
+        ],
+        "explanation": "'Contento' significa alegre, feliz com algo, equivalendo a 'satisfecho'. «Triste» está errada: 'triste' é o antônimo. «Cansado» está errada: 'cansado' fala de fadiga, não de emoção positiva. «Enojado» está errada: 'enojado' é zangado, que contradiz a frase."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Estaba muy contento con el resultado.' Elige la palabra con significado más cercano a 'contento'.",
+          "options": [
+            "Satisfecho",
+            "Enojado",
+            "Cansado",
+            "Triste"
+          ],
+          "explanation": "“Contento” means cheerful or happy about something, which makes it equivalent here to “satisfecho.” “Triste” is incorrect because it is the antonym. “Cansado” is incorrect because it refers to fatigue rather than a positive feeling. “Enojado” means angry, which contradicts the sentence."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Estaba muy contento con el resultado.' Elige la palabra con significado más cercano a 'contento'.",
+          "options": [
+            "Satisfecho",
+            "Enojado",
+            "Cansado",
+            "Triste"
+          ],
+          "explanation": "“Contento” significa alegre o feliz con algo, por lo que aquí equivale a “satisfecho”. “Triste” es incorrecta porque es el antónimo. “Cansado” es incorrecta porque se refiere a la fatiga y no a una emoción positiva. “Enojado” significa irritado, lo que contradice la frase."
+        }
+      ]
+    },
+    {
+      "question_id": "53258e5b-17f9-01b2-f95e-844f6f1e76c8",
+      "source_hash": "b9a41be2f42409f0083e3ee700211635",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Sinônimos e antônimos",
+      "correct_index": 1,
+      "source": {
+        "prompt": "'Vivimos en una casa enorme cerca del lago.' ¿Qué palabra tiene significado más cercano a 'enorme'?",
+        "options": [
+          "Antigua",
+          "Gigantesca",
+          "Diminuta",
+          "Silenciosa"
+        ],
+        "explanation": "'Enorme' e 'gigantesca' indicam tamanho muito grande. «Diminuta» está errada: 'diminuta' é o antônimo, muito pequena. «Antigua» está errada: 'antigua' fala de idade, não de tamanho. «Silenciosa» está errada: 'silenciosa' descreve ausência de ruído e não tem relação com dimensão."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Vivimos en una casa enorme cerca del lago.' ¿Qué palabra tiene significado más cercano a 'enorme'?",
+          "options": [
+            "Antigua",
+            "Gigantesca",
+            "Diminuta",
+            "Silenciosa"
+          ],
+          "explanation": "“Enorme” and “gigantesca” both indicate very large size. “Diminuta” is incorrect because it is the antonym and means very small. “Antigua” is incorrect because it refers to age rather than size. “Silenciosa” describes the absence of noise and has nothing to do with size."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Vivimos en una casa enorme cerca del lago.' ¿Qué palabra tiene significado más cercano a 'enorme'?",
+          "options": [
+            "Antigua",
+            "Gigantesca",
+            "Diminuta",
+            "Silenciosa"
+          ],
+          "explanation": "“Enorme” y “gigantesca” indican un tamaño muy grande. “Diminuta” es incorrecta porque es el antónimo y significa muy pequeña. “Antigua” es incorrecta porque se refiere a la antigüedad, no al tamaño. “Silenciosa” describe la ausencia de ruido y no tiene relación con las dimensiones."
+        }
+      ]
+    },
+    {
+      "question_id": "65ece1e7-a318-1eaa-bee4-b71a82da12a9",
+      "source_hash": "6d42c8e199c2db046f7a9351967187b2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Sinônimos e antônimos",
+      "correct_index": 1,
+      "source": {
+        "prompt": "'En esa región el agua potable es escasa durante el verano.' ¿Cuál es el antónimo de 'escasa' en esta frase?",
+        "options": [
+          "Limitada",
+          "Abundante",
+          "Sucia",
+          "Rara"
+        ],
+        "explanation": "'Escasa' significa que há pouco; o oposto é 'abundante'. «Limitada» está errada: 'limitada' é sinônimo parcial. «Sucia» está errada: 'sucia' trata de limpeza, não de quantidade. «Rara» está errada: 'rara' também é sinônimo de escassa, não antônimo."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'En esa región el agua potable es escasa durante el verano.' ¿Cuál es el antónimo de 'escasa' en esta frase?",
+          "options": [
+            "Limitada",
+            "Abundante",
+            "Sucia",
+            "Rara"
+          ],
+          "explanation": "“Escasa” means there is very little of something. Its opposite is “abundante.” “Limitada” is incorrect because it is a partial synonym. “Sucia” refers to cleanliness rather than amount. “Rara” is also a synonym of “escasa” and is not an antonym."
+        },
+        {
+          "locale": "es",
+          "prompt": "'En esa región el agua potable es escasa durante el verano.' ¿Cuál es el antónimo de 'escasa' en esta frase?",
+          "options": [
+            "Limitada",
+            "Abundante",
+            "Sucia",
+            "Rara"
+          ],
+          "explanation": "“Escasa” significa que hay poca cantidad. Su opuesto es “abundante”. “Limitada” es incorrecta porque es un sinónimo parcial. “Sucia” se refiere a la limpieza, no a la cantidad. “Rara” también es sinónimo de “escasa” y no es su antónimo."
+        }
+      ]
+    },
+    {
+      "question_id": "d06c6217-a8f3-9d8d-e764-a40cfec77d4e",
+      "source_hash": "18697349d72ba89cb43a169ab237d323",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Sinônimos e antônimos",
+      "correct_index": 2,
+      "source": {
+        "prompt": "En la frase 'El museo guarda herramientas antiguas', ¿cuál es el antónimo de 'antiguas'?",
+        "options": [
+          "Raras",
+          "Viejas",
+          "Modernas",
+          "Valiosas"
+        ],
+        "explanation": "O antônimo de 'antiguas' (antigas) é 'modernas'. «Viejas» está errada: 'viejas' é sinônimo aproximado. «Raras» está errada: 'raras' fala de escassez, não de época. «Valiosas» está errada: 'valiosas' trata de valor e uma peça antiga pode ser valiosa, logo não é oposto."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "En la frase 'El museo guarda herramientas antiguas', ¿cuál es el antónimo de 'antiguas'?",
+          "options": [
+            "Raras",
+            "Viejas",
+            "Modernas",
+            "Valiosas"
+          ],
+          "explanation": "The antonym of “antiguas,” meaning old, is “modernas.” “Viejas” is incorrect because it is a near-synonym. “Raras” refers to scarcity rather than age. “Valiosas” refers to value, and an old object can be valuable, so it is not an opposite."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la frase 'El museo guarda herramientas antiguas', ¿cuál es el antónimo de 'antiguas'?",
+          "options": [
+            "Raras",
+            "Viejas",
+            "Modernas",
+            "Valiosas"
+          ],
+          "explanation": "El antónimo de “antiguas” es “modernas”. “Viejas” es incorrecta porque es un sinónimo aproximado. “Raras” alude a la escasez, no a la época. “Valiosas” se refiere al valor, y una pieza antigua también puede ser valiosa, por lo que no es un antónimo."
+        }
+      ]
+    },
+    {
+      "question_id": "1e106e3c-901b-0643-2b27-950533cf6d1d",
+      "source_hash": "7cd479bf9f51f39273d48069b0a289bc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Skimming e scanning",
+      "correct_index": 0,
+      "source": {
+        "prompt": "'El nuevo parque se abrió en 2019. Ocupa 40 hectáreas y cuenta con 3.000 árboles, dos lagos y 12 km de senderos. Se pueden alquilar bicicletas en la puerta este.' ¿Cuántos kilómetros de senderos tiene el parque?",
+        "options": [
+          "12",
+          "3.000",
+          "40",
+          "2"
+        ],
+        "explanation": "Procurando a medida em quilômetros, encontra-se '12 km de senderos'. «3.000» está errada: 3.000 é o número de árvores. «40» está errada: 40 é a área em hectares. «2» está errada: 2 é o número de lagos. Em scanning, use palavras-chave (km, senderos) e não apenas números."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'El nuevo parque se abrió en 2019. Ocupa 40 hectáreas y cuenta con 3.000 árboles, dos lagos y 12 km de senderos. Se pueden alquilar bicicletas en la puerta este.' ¿Cuántos kilómetros de senderos tiene el parque?",
+          "options": [
+            "12",
+            "3.000",
+            "40",
+            "2"
+          ],
+          "explanation": "Looking for a measurement in kilometers leads to “12 km de senderos.” “3.000” is incorrect because 3.000 is the number of trees. “40” refers to the area in hectares. “2” is the number of lakes. When scanning, use keywords such as “km” and “senderos” instead of looking only for numbers."
+        },
+        {
+          "locale": "es",
+          "prompt": "'El nuevo parque se abrió en 2019. Ocupa 40 hectáreas y cuenta con 3.000 árboles, dos lagos y 12 km de senderos. Se pueden alquilar bicicletas en la puerta este.' ¿Cuántos kilómetros de senderos tiene el parque?",
+          "options": [
+            "12",
+            "3.000",
+            "40",
+            "2"
+          ],
+          "explanation": "Al buscar la medida en kilómetros, se encuentra “12 km de senderos”. “3.000” es incorrecta porque 3.000 es el número de árboles. “40” es la superficie en hectáreas. “2” es el número de lagos. En el scanning, busca palabras clave como “km” y “senderos”, no solo cifras."
+        }
+      ]
+    },
+    {
+      "question_id": "3342e7ce-2dd6-e333-e8f8-226a49a23108",
+      "source_hash": "efd31390273eefe36cab7e68c4bc3a9d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "espanhol",
+      "family": "Skimming e scanning",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Un estudiante debe encontrar en un artículo largo el año de fundación de una empresa. ¿Qué estrategia de lectura es la más eficiente y por qué?",
+        "options": [
+          "Lectura detallada, porque cada palabra importa",
+          "Scanning, porque busca un dato concreto",
+          "Skimming, porque da solo la idea general",
+          "Lectura del título, porque resume el artículo"
+        ],
+        "explanation": "Para localizar um dado preciso, como um ano, usa-se scanning: percorrer o texto procurando números ou palavras como 'fundada'. «Lectura detallada, porque cada palabra importa» está errada: leitura detalhada é lenta e desnecessária para um dado isolado. «Skimming, porque da solo la idea general» está errada: skimming dá a ideia geral, não um dado exato. «Lectura del título, porque resume el artículo» está errada: o título raramente traz o ano de fundação, e ler só ele não localiza o dado."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Un estudiante debe encontrar en un artículo largo el año de fundación de una empresa. ¿Qué estrategia de lectura es la más eficiente y por qué?",
+          "options": [
+            "Lectura detallada, porque cada palabra importa",
+            "Scanning, porque busca un dato concreto",
+            "Skimming, porque da solo la idea general",
+            "Lectura del título, porque resume el artículo"
+          ],
+          "explanation": "To find a specific fact such as a year, use scanning. This means looking through the text for numbers or words such as “fundada.” “Lectura detallada, porque cada palabra importa” is incorrect because close reading is slow and unnecessary for an isolated fact. “Skimming, porque da solo la idea general” is incorrect because skimming gives the general idea rather than a specific fact. “Lectura del título, porque resume el artículo” is incorrect because the heading rarely gives the founding year and reading only the heading will not locate that detail."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un estudiante debe encontrar en un artículo largo el año de fundación de una empresa. ¿Qué estrategia de lectura es la más eficiente y por qué?",
+          "options": [
+            "Lectura detallada, porque cada palabra importa",
+            "Scanning, porque busca un dato concreto",
+            "Skimming, porque da solo la idea general",
+            "Lectura del título, porque resume el artículo"
+          ],
+          "explanation": "Para encontrar un dato preciso, como un año, se usa el scanning, que consiste en recorrer el texto en busca de cifras o palabras como “fundada”. “Lectura detallada, porque cada palabra importa” es incorrecta porque leer en detalle es lento e innecesario para encontrar un dato aislado. “Skimming, porque da solo la idea general” es incorrecta porque el skimming permite captar la idea general y no un dato preciso. “Lectura del título, porque resume el artículo” es incorrecta porque el título rara vez indica el año de fundación y leerlo por sí solo no permite localizar ese dato."
+        }
+      ]
+    }
+  ]
+}
