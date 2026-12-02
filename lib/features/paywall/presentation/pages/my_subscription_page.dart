@@ -225,7 +225,10 @@ class _ViewState extends State<_View> {
           ModernAppBar(
             title: t('Minha assinatura', 'My subscription', 'Mi suscripción'),
             showBackButton: true,
-            trailing: const HowItWorksButton(),
+            trailing: Transform.translate(
+              offset: const Offset(8, 0),
+              child: const HowItWorksButton(),
+            ),
             onBack: () =>
                 context.canPop() ? context.pop() : context.go('/home'),
           ),

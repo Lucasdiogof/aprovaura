@@ -164,7 +164,7 @@ class PaywallFrame extends StatelessWidget {
                   child: Row(
                     mainAxisSize: MainAxisSize.min,
                     children: [
-                      if (showInfo) const HowItWorksButton(),
+                      if (showInfo) const HowItWorksButton(compact: true),
                       if (onClose != null)
                         IconButton(
                           tooltip: PortalStrings.watch(context)(
@@ -172,6 +172,7 @@ class PaywallFrame extends StatelessWidget {
                             'Close',
                             'Cerrar',
                           ),
+                          visualDensity: VisualDensity.compact,
                           icon: const Icon(Icons.close),
                           onPressed: onClose,
                         ),

@@ -8,13 +8,17 @@ import 'package:aura/shared/utils/external_link.dart';
 
 /// Botão "i" do paywall e de Minha assinatura: abre o sheet "Como funciona".
 class HowItWorksButton extends StatelessWidget {
-  const HowItWorksButton({super.key});
+  const HowItWorksButton({super.key, this.compact = false});
+
+  /// Ícones mais juntos (ao lado do X do paywall).
+  final bool compact;
 
   @override
   Widget build(BuildContext context) {
     final t = PortalStrings.watch(context);
     return IconButton(
       tooltip: t('Como funciona', 'How it works', 'Cómo funciona'),
+      visualDensity: compact ? VisualDensity.compact : null,
       icon: const Icon(Icons.info_outline_rounded),
       onPressed: () => showHowItWorksSheet(context),
     );
