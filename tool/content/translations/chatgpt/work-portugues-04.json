@@ -1,0 +1,356 @@
+{
+  "batch_id": "work-portugues-04",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Exceção pedagógica registrada por ID. Validação de hash, unicidade, posição do gabarito, completude e proporção de tamanho aplicada.",
+  "count": 8,
+  "translations_count": 16,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "13467df0-4846-fe2d-675a-96e704105213",
+      "source_hash": "fbfc28caa024a6ea9ef97e93bf861a55",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Regência nominal",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Assinale a alternativa em que a regência nominal está de acordo com a norma-padrão.",
+        "options": [
+          "Ele demonstrou grande aversão a discussões sem propósito durante a reunião.",
+          "Sua dedicação com a pesquisa de campo surpreendeu todos os colegas de turma.",
+          "O gerente tem grande respeito de seus funcionários mais antigos na loja.",
+          "Ela sempre foi muito apegada com os primos mais novos desde a infância."
+        ],
+        "explanation": "Resposta correta («Ele demonstrou grande aversão a discussões sem propósito durante a reunião»): O substantivo \"aversão\" rege a preposição \"a\" (também admite \"por\"/\"para com\"): \"aversão a discussões\". Por que as demais estão erradas: «Ela sempre foi muito apegada com os primos mais novos desde a infância»: \"apegado\" rege \"a\": \"apegada aos primos\". «O gerente tem grande respeito de seus funcionários mais antigos na loja»: \"respeito\" rege \"a\", \"por\" ou \"para com\", não \"de\": \"respeito por seus funcionários\". «Sua dedicação com a pesquisa de campo surpreendeu todos os colegas de turma»: \"dedicação\" rege \"a\": \"dedicação à pesquisa\"."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Select the option whose nominal complements follow standard Brazilian Portuguese.",
+          "options": [
+            "Ele demonstrou grande aversão a discussões sem propósito durante a reunião.",
+            "Sua dedicação com a pesquisa de campo surpreendeu todos os colegas de turma.",
+            "O gerente tem grande respeito de seus funcionários mais antigos na loja.",
+            "Ela sempre foi muito apegada com os primos mais novos desde a infância."
+          ],
+          "explanation": "The correct answer is “Ele demonstrou grande aversão a discussões sem propósito durante a reunião.” The noun “aversão” takes the preposition “a,” as in “aversão a discussões,” and can also take “por” or “para com.” “Ela sempre foi muito apegada com os primos mais novos desde a infância” is incorrect because “apegado” takes “a”: “apegada aos primos.” “O gerente tem grande respeito de seus funcionários mais antigos na loja” is incorrect because “respeito” takes “a,” “por,” or “para com,” rather than “de”: “respeito por seus funcionários.” “Sua dedicação com a pesquisa de campo surpreendeu todos os colegas de turma” is incorrect because “dedicação” takes “a”: “dedicação à pesquisa.”"
+        },
+        {
+          "locale": "es",
+          "prompt": "Selecciona la opción en la que el régimen preposicional de los nombres se ajusta a la norma estándar del portugués brasileño.",
+          "options": [
+            "Ele demonstrou grande aversão a discussões sem propósito durante a reunião.",
+            "Sua dedicação com a pesquisa de campo surpreendeu todos os colegas de turma.",
+            "O gerente tem grande respeito de seus funcionários mais antigos na loja.",
+            "Ela sempre foi muito apegada com os primos mais novos desde a infância."
+          ],
+          "explanation": "La respuesta correcta es “Ele demonstrou grande aversão a discussões sem propósito durante a reunião”. El sustantivo “aversão” rige la preposición “a”, como en “aversão a discussões”, y también admite “por” o “para com”. “Ela sempre foi muito apegada com os primos mais novos desde a infância” es incorrecta porque “apegado” rige “a”: “apegada aos primos”. “O gerente tem grande respeito de seus funcionários mais antigos na loja” es incorrecta porque “respeito” se construye con “a”, “por” o “para com”, en lugar de “de”: “respeito por seus funcionários”. “Sua dedicação com a pesquisa de campo surpreendeu todos os colegas de turma” es incorrecta porque “dedicação” rige “a”: “dedicação à pesquisa”."
+        }
+      ]
+    },
+    {
+      "question_id": "95394134-48ee-91a9-f538-9f5e19dd9d8e",
+      "source_hash": "77f86de29e1ba735b3a4ed22f5a42413",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Regência nominal",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Complete: \"Os moradores têm medo ____ enchentes e são favoráveis ____ construção de um dique.\"",
+        "options": [
+          "por; com",
+          "de; à",
+          "a; de",
+          "de; de"
+        ],
+        "explanation": "\"Medo\" se constrói com \"de\", forma mais usual, e \"favorável\" rege \"a\"; antes de \"a construção\" ocorre crase: \"à construção\". Por que as demais estão erradas: \"a; de\": \"favoráveis de\" não é regência de \"favorável\", que pede \"a\". \"por; com\": nenhuma das duas preposições é regida por esses termos. \"de; de\": \"favorável\" não pede \"de\"; a regência correta é com \"a\", o que gera a crase."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Complete the sentence: “Os moradores têm medo ____ enchentes e são favoráveis ____ construção de um dique.”",
+          "options": [
+            "por; com",
+            "de; à",
+            "a; de",
+            "de; de"
+          ],
+          "explanation": "“Medo” is most commonly used with “de,” and “favorável” takes “a.” Before “a construção,” the preposition and the article contract to form “à construção.” “a; de” is incorrect because “favoráveis de” does not use the preposition “a” required by “favorável.” “por; com” is incorrect because neither word takes the proposed preposition here. “de; de” is incorrect because “favorável” does not take “de.” It takes “a,” which results in the contraction."
+        },
+        {
+          "locale": "es",
+          "prompt": "Completa la oración: “Os moradores têm medo ____ enchentes e são favoráveis ____ construção de um dique.”",
+          "options": [
+            "por; com",
+            "de; à",
+            "a; de",
+            "de; de"
+          ],
+          "explanation": "“Medo” se construye habitualmente con “de”, y “favorável” rige “a”. Ante “a construção”, la preposición y el artículo se contraen y dan “à construção”. “a; de” es incorrecta porque “favoráveis de” no usa la preposición “a” que exige “favorável”. “por; com” es incorrecta porque ninguno de los dos términos rige la preposición propuesta en este caso. “de; de” es incorrecta porque “favorável” no rige “de”. Rige “a”, lo que da lugar a la contracción."
+        }
+      ]
+    },
+    {
+      "question_id": "ab30dde2-1ccf-86ba-db11-f36e65592ab4",
+      "source_hash": "84e6f34b8cef148b19aa139fd18073b9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Regência verbal",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Assinale a frase em que a regência dos verbos 'chegar' e 'ir' está de acordo com a norma-padrão.",
+        "options": [
+          "Cheguei no teatro e logo fui na bilheteria.",
+          "Cheguei ao teatro e logo fui na bilheteria.",
+          "Cheguei no teatro e logo fui à bilheteria.",
+          "Cheguei ao teatro e logo fui à bilheteria."
+        ],
+        "explanation": "Verbos de movimento como 'chegar' e 'ir' pedem a preposição 'a' para indicar o destino: 'ao teatro', 'à bilheteria'. A preposição 'em' ('no teatro', 'na bilheteria') é comum na fala, mas não segue a regência da norma-padrão."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Select the sentence in which “chegar” and “ir” take the prepositions required by standard Brazilian Portuguese.",
+          "options": [
+            "Cheguei no teatro e logo fui na bilheteria.",
+            "Cheguei ao teatro e logo fui na bilheteria.",
+            "Cheguei no teatro e logo fui à bilheteria.",
+            "Cheguei ao teatro e logo fui à bilheteria."
+          ],
+          "explanation": "Verbs of motion such as “chegar” and “ir” take the preposition “a” to indicate the destination, as in “ao teatro” and “à bilheteria.” The preposition “em,” as in “no teatro” and “na bilheteria,” is common in speech but does not follow standard usage in those examples."
+        },
+        {
+          "locale": "es",
+          "prompt": "Selecciona la oración en la que los verbos “chegar” e “ir” se construyen con las preposiciones que exige la norma estándar del portugués brasileño.",
+          "options": [
+            "Cheguei no teatro e logo fui na bilheteria.",
+            "Cheguei ao teatro e logo fui na bilheteria.",
+            "Cheguei no teatro e logo fui à bilheteria.",
+            "Cheguei ao teatro e logo fui à bilheteria."
+          ],
+          "explanation": "Los verbos de movimiento como “chegar” e “ir” rigen la preposición “a” para indicar el destino, como en “ao teatro” y “à bilheteria”. La preposición “em”, como en “no teatro” y “na bilheteria”, es común en el habla, pero ese uso no se ajusta a la norma estándar en estos ejemplos."
+        }
+      ]
+    },
+    {
+      "question_id": "d2048503-338c-d291-449f-bec61c273840",
+      "source_hash": "7f7d591d47570393b9cc767d4a760a04",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Regência verbal",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Assinale a frase em que a regência do verbo está de acordo com a norma-padrão.",
+        "options": [
+          "Os moradores aspiram por uma vida mais tranquila.",
+          "Os moradores aspiram de uma vida mais tranquila.",
+          "Os moradores aspiram uma vida mais tranquila.",
+          "Os moradores aspiram a uma vida mais tranquila."
+        ],
+        "explanation": "Com o sentido de desejar, 'aspirar' é transitivo indireto e exige a preposição 'a'. A frase sem preposição usa a regência de 'aspirar' no sentido de respirar; 'por' e 'de' não são as preposições que o verbo pede."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Select the sentence whose verb takes the preposition required by standard Brazilian Portuguese.",
+          "options": [
+            "Os moradores aspiram por uma vida mais tranquila.",
+            "Os moradores aspiram de uma vida mais tranquila.",
+            "Os moradores aspiram uma vida mais tranquila.",
+            "Os moradores aspiram a uma vida mais tranquila."
+          ],
+          "explanation": "In the sense of wanting or aspiring to something, “aspirar” takes an indirect object introduced by “a.” The sentence without a preposition uses the construction for “aspirar” in the sense of breathing in. Neither “por” nor “de” is the preposition required by the verb."
+        },
+        {
+          "locale": "es",
+          "prompt": "Selecciona la oración en la que el régimen verbal se ajusta a la norma estándar del portugués brasileño.",
+          "options": [
+            "Os moradores aspiram por uma vida mais tranquila.",
+            "Os moradores aspiram de uma vida mais tranquila.",
+            "Os moradores aspiram uma vida mais tranquila.",
+            "Os moradores aspiram a uma vida mais tranquila."
+          ],
+          "explanation": "Con el sentido de desear o aspirar a algo, “aspirar” lleva un complemento indirecto introducido por “a”. La oración sin preposición usa la construcción de “aspirar” en el sentido de respirar o inhalar. El verbo no rige “por” ni “de”."
+        }
+      ]
+    },
+    {
+      "question_id": "da76d9ae-36ea-26d5-c81a-b408f834df2f",
+      "source_hash": "4ea0a0e773dae347f848ef1abcd2e8fc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Regência verbal",
+      "correct_index": 0,
+      "source": {
+        "prompt": "De acordo com a norma-padrão, a regência verbal está correta em:",
+        "options": [
+          "Os alunos assistiram ao documentário sobre as geleiras da Patagônia.",
+          "Esqueci-me o guarda-chuva em casa e acabei molhado na volta do trabalho.",
+          "Ela aspirava o cargo de gerente desde os tempos de estágio na empresa.",
+          "Prefiro estudar de manhã do que passar a noite acordado diante dos livros."
+        ],
+        "explanation": "Resposta correta («Os alunos assistiram ao documentário sobre as geleiras da Patagônia»): No sentido de ver, \"assistir\" é transitivo indireto e exige a preposição \"a\": \"assistiram ao documentário\". Por que as demais estão erradas: «Prefiro estudar de manhã do que passar a noite acordado diante dos livros»: \"preferir\" exige \"a\" e não admite \"do que\": \"prefiro estudar de manhã a passar...\". «Ela aspirava o cargo de gerente desde os tempos de estágio na empresa»: \"aspirar\" no sentido de desejar é transitivo indireto: \"aspirava ao cargo\". «Esqueci-me o guarda-chuva em casa e acabei molhado na volta do trabalho»: esquecer pronominal pede \"de\": \"esqueci-me do guarda-chuva\"; sem pronome seria \"esqueci o guarda-chuva\"."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In which sentence does the verb take the complement required by standard Brazilian Portuguese?",
+          "options": [
+            "Os alunos assistiram ao documentário sobre as geleiras da Patagônia.",
+            "Esqueci-me o guarda-chuva em casa e acabei molhado na volta do trabalho.",
+            "Ela aspirava o cargo de gerente desde os tempos de estágio na empresa.",
+            "Prefiro estudar de manhã do que passar a noite acordado diante dos livros."
+          ],
+          "explanation": "The correct answer is “Os alunos assistiram ao documentário sobre as geleiras da Patagônia.” Meaning “to watch,” “assistir” takes an indirect object introduced by the preposition “a,” as in “assistiram ao documentário.” “Prefiro estudar de manhã do que passar a noite acordado diante dos livros” is incorrect because “preferir” takes “a” and does not allow “do que”: “prefiro estudar de manhã a passar...” “Ela aspirava o cargo de gerente desde os tempos de estágio na empresa” is incorrect because “aspirar” in the sense of wanting takes an indirect object: “aspirava ao cargo.” “Esqueci-me o guarda-chuva em casa e acabei molhado na volta do trabalho” is incorrect because the pronominal verb “esquecer-se” takes “de”: “esqueci-me do guarda-chuva.” Without the pronoun, the form would be “esqueci o guarda-chuva.”"
+        },
+        {
+          "locale": "es",
+          "prompt": "¿En qué oración el verbo lleva el complemento que exige la norma estándar del portugués brasileño?",
+          "options": [
+            "Os alunos assistiram ao documentário sobre as geleiras da Patagônia.",
+            "Esqueci-me o guarda-chuva em casa e acabei molhado na volta do trabalho.",
+            "Ela aspirava o cargo de gerente desde os tempos de estágio na empresa.",
+            "Prefiro estudar de manhã do que passar a noite acordado diante dos livros."
+          ],
+          "explanation": "La respuesta correcta es “Os alunos assistiram ao documentário sobre as geleiras da Patagônia”. Con el sentido de “ver”, “assistir” lleva un complemento indirecto introducido por la preposición “a”, como en “assistiram ao documentário”. “Prefiro estudar de manhã do que passar a noite acordado diante dos livros” es incorrecta porque “preferir” exige “a” y no admite “do que”: “prefiro estudar de manhã a passar...”. “Ela aspirava o cargo de gerente desde os tempos de estágio na empresa” es incorrecta porque “aspirar” con el sentido de desear lleva un complemento indirecto: “aspirava ao cargo”. “Esqueci-me o guarda-chuva em casa e acabei molhado na volta do trabalho” es incorrecta porque el verbo pronominal “esquecer-se” rige “de”: “esqueci-me do guarda-chuva”. Sin el pronombre, sería “esqueci o guarda-chuva”."
+        }
+      ]
+    },
+    {
+      "question_id": "7a8f14df-5d51-da71-54cc-0190bbfd10f6",
+      "source_hash": "56d5c9679ee23aa6a6e870146e1e25c2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Semântica",
+      "correct_index": 0,
+      "source": {
+        "prompt": "No trecho 'O orador foi prolixo e cansou a plateia', a palavra 'prolixo' pode ser substituída, sem alteração de sentido, por",
+        "options": [
+          "demasiadamente extenso.",
+          "sucinto e direto.",
+          "eloquente e persuasivo.",
+          "profundo e arguto."
+        ],
+        "explanation": "'Prolixo' qualifica o que se alonga além do necessário, o que explica o cansaço da plateia. 'Sucinto' é seu antônimo; 'profundo e arguto' e 'eloquente e persuasivo' indicam qualidades do discurso que não explicam o cansaço."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In “O orador foi prolixo e cansou a plateia,” which expression can replace “prolixo” without changing the meaning?",
+          "options": [
+            "demasiadamente extenso.",
+            "sucinto e direto.",
+            "eloquente e persuasivo.",
+            "profundo e arguto."
+          ],
+          "explanation": "“Prolixo” describes speech that goes on longer than necessary, which explains why the audience grew tired. “Sucinto” is its antonym. “Profundo e arguto” and “eloquente e persuasivo” describe qualities of speech that do not explain the audience's fatigue."
+        },
+        {
+          "locale": "es",
+          "prompt": "En “O orador foi prolixo e cansou a plateia”, ¿qué expresión puede reemplazar a “prolixo” sin alterar el sentido?",
+          "options": [
+            "demasiadamente extenso.",
+            "sucinto e direto.",
+            "eloquente e persuasivo.",
+            "profundo e arguto."
+          ],
+          "explanation": "“Prolixo” describe un discurso que se extiende más de lo necesario, lo que explica el cansancio del público. “Sucinto” es su antónimo. “Profundo e arguto” y “eloquente e persuasivo” indican cualidades del discurso que no explican el cansancio del público."
+        }
+      ]
+    },
+    {
+      "question_id": "ce4540d0-269b-4379-1f65-48cc524fb9af",
+      "source_hash": "0185de2a677abb0e228ff51a36e13d03",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Semântica",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Complete: \"A polícia combateu o ______ de drogas na região, e a prefeitura reorganizou o ______ de veículos na avenida principal.\"",
+        "options": [
+          "tráfico ... tráfico",
+          "tráfego ... tráfico",
+          "tráfico ... tráfego",
+          "tráfego ... tráfego"
+        ],
+        "explanation": "Resposta correta («tráfico ... tráfego»): \"tráfico\" é comércio ilegal; \"tráfego\" é movimento de veículos ou pessoas. São parônimos, não sinônimos. Por que as demais estão erradas: «tráfego ... tráfico»: inverte os sentidos: o comércio de drogas é tráfico e o fluxo de veículos é tráfego. «tráfico ... tráfico»: a segunda lacuna refere-se ao fluxo de veículos, que é \"tráfego\". «tráfego ... tráfego»: a primeira lacuna refere-se a comércio ilegal, que é \"tráfico\"."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Complete the sentence: “A polícia combateu o ______ de drogas na região, e a prefeitura reorganizou o ______ de veículos na avenida principal.”",
+          "options": [
+            "tráfico ... tráfico",
+            "tráfego ... tráfico",
+            "tráfico ... tráfego",
+            "tráfego ... tráfego"
+          ],
+          "explanation": "The correct answer is “tráfico ... tráfego.” “Tráfico” is illegal trade, while “tráfego” is the movement of vehicles or people. They are paronyms, which are similar in form and have different meanings. “Tráfego ... tráfico” reverses the meanings: the drug trade is “tráfico” and vehicle flow is “tráfego.” “Tráfico ... tráfico” is incorrect because the second blank refers to vehicle flow, which is “tráfego.” “Tráfego ... tráfego” is incorrect because the first blank refers to illegal trade, which is “tráfico.”"
+        },
+        {
+          "locale": "es",
+          "prompt": "Completa la oración: “A polícia combateu o ______ de drogas na região, e a prefeitura reorganizou o ______ de veículos na avenida principal.”",
+          "options": [
+            "tráfico ... tráfico",
+            "tráfego ... tráfico",
+            "tráfico ... tráfego",
+            "tráfego ... tráfego"
+          ],
+          "explanation": "La respuesta correcta es “tráfico ... tráfego”. “Tráfico” es el comercio ilegal, y “tráfego” es el movimiento de vehículos o personas. Son parónimos, de forma parecida y significado distinto. “Tráfego ... tráfico” invierte el sentido de los términos: el comercio de drogas es “tráfico” y la circulación de vehículos es “tráfego”. “Tráfico ... tráfico” es incorrecta porque el segundo espacio alude a la circulación de vehículos, que es “tráfego”. “Tráfego ... tráfego” es incorrecta porque el primer espacio alude al comercio ilegal, que es “tráfico”."
+        }
+      ]
+    },
+    {
+      "question_id": "e768e62f-c5b9-7640-a996-5c6528a165e7",
+      "source_hash": "4adcb71bd3fd3fe7cc7da72be42962a3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Semântica",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Assinale a frase que emprega corretamente os parônimos \"eminente\" e \"iminente\".",
+        "options": [
+          "Um iminente cientista alertou que a erupção do vulcão é eminente.",
+          "Um iminente cientista alertou que a erupção do vulcão é iminente.",
+          "Um eminente cientista alertou que a erupção do vulcão é iminente.",
+          "Um eminente cientista alertou que a erupção do vulcão é eminente."
+        ],
+        "explanation": "\"Eminente\" significa ilustre, elevado, e qualifica o cientista; \"iminente\" significa prestes a acontecer, e qualifica a erupção. Por que as demais estão erradas: \"Um iminente cientista alertou que a erupção do vulcão é eminente.\": A frase troca os dois termos: o cientista seria \"prestes a acontecer\" e a erupção, \"ilustre\". \"Um eminente cientista alertou que a erupção do vulcão é eminente.\": \"Eminente\" aplicado à erupção quer dizer \"ilustre\", mas ela está prestes a ocorrer. \"Um iminente cientista alertou que a erupção do vulcão é iminente.\": \"Iminente cientista\" é uma associação sem sentido: o cientista não está prestes a acontecer."
+      },
+      "pedagogical_exception": "Alternativas preservadas em português porque a forma linguística é o objeto da avaliação. Comando e explicação localizados, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Select the sentence that uses the Portuguese paronyms “eminente” and “iminente” correctly.",
+          "options": [
+            "Um iminente cientista alertou que a erupção do vulcão é eminente.",
+            "Um iminente cientista alertou que a erupção do vulcão é iminente.",
+            "Um eminente cientista alertou que a erupção do vulcão é iminente.",
+            "Um eminente cientista alertou que a erupção do vulcão é eminente."
+          ],
+          "explanation": "“Eminente” means distinguished or eminent and describes the scientist. “Iminente” means about to happen and describes the eruption. “Um iminente cientista alertou que a erupção do vulcão é eminente.” swaps the terms, as if the scientist were about to happen and the eruption were distinguished. “Um eminente cientista alertou que a erupção do vulcão é eminente.” is incorrect because “eminente” would describe the eruption as distinguished, but it is about to happen. “Um iminente cientista alertou que a erupção do vulcão é iminente.” is incorrect because “iminente cientista” makes no sense: a scientist is not about to happen."
+        },
+        {
+          "locale": "es",
+          "prompt": "Selecciona la oración que emplea correctamente los parónimos portugueses “eminente” e “iminente”.",
+          "options": [
+            "Um iminente cientista alertou que a erupção do vulcão é eminente.",
+            "Um iminente cientista alertou que a erupção do vulcão é iminente.",
+            "Um eminente cientista alertou que a erupção do vulcão é iminente.",
+            "Um eminente cientista alertou que a erupção do vulcão é eminente."
+          ],
+          "explanation": "“Eminente” significa ilustre o destacado y describe al científico. “Iminente” significa que algo está a punto de ocurrir y describe la erupción. “Um iminente cientista alertou que a erupção do vulcão é eminente.” invierte los términos, como si el científico estuviera a punto de ocurrir y la erupción fuera ilustre. “Um eminente cientista alertou que a erupção do vulcão é eminente.” es incorrecta porque “eminente” describiría la erupción como ilustre, pero lo que sucede es que está a punto de ocurrir. “Um iminente cientista alertou que a erupção do vulcão é iminente.” es incorrecta porque “iminente cientista” no tiene sentido: un científico no está a punto de ocurrir."
+        }
+      ]
+    }
+  ]
+}
