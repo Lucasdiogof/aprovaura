@@ -46,7 +46,7 @@ void main() {
       expect(find.textContaining('Acesso por 30 dias'), findsOneWidget);
       expect(find.text('00020126PIXCOPIAECOLA'), findsOneWidget);
       expect(find.byType(Image), findsOneWidget);
-      expect(find.textContaining('Aguardando pagamento'), findsOneWidget);
+      expect(find.textContaining('expira em'), findsOneWidget);
       await tester.pumpWidget(const SizedBox()); // cancela os timers
     },
   );
@@ -94,6 +94,8 @@ void main() {
     await tester.tap(find.text('Copiar código Pix'));
     await tester.pump();
     expect(copied, '00020126PIXCOPIAECOLA');
+    expect(find.text('Copiado!'), findsOneWidget);
+    await tester.pump(const Duration(seconds: 3));
     tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
       SystemChannels.platform,
       null,
@@ -157,6 +159,42 @@ void main() {
     expect(find.byType(Image), findsNothing);
     await tester.tap(find.text('Gerar novo Pix'));
     expect(again, isTrue);
+    await tester.pumpWidget(const SizedBox());
+  });
+
+  testWidgets('360dp com fonte grande: sem overflow; carregando usa brilhos', (
+    tester,
+  ) async {
+    tester.view.physicalSize = const Size(360, 640);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    tester.platformDispatcher.textScaleFactorTestValue = 1.6;
+    addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+    await tester.pumpApp(
+      _host(
+        PixPaymentPanel(
+          charge: _charge(plan: PayPlan.annual),
+          planName: 'Premium anual',
+          priceLabel: 'R\$ 189,90',
+          onCheck: () async => 'pending',
+        ),
+      ),
+    );
+    expect(tester.takeException(), isNull);
+    await tester.pumpWidget(const SizedBox());
+    await tester.pumpApp(
+      _host(
+        PixPaymentPanel(
+          charge: _charge(),
+          planName: 'x',
+          priceLabel: 'y',
+          onCheck: () async => 'pending',
+          generating: true,
+        ),
+      ),
+    );
+    expect(find.byType(PixLoadingArea), findsOneWidget);
+    expect(find.byType(Image), findsNothing);
     await tester.pumpWidget(const SizedBox());
   });
 }
