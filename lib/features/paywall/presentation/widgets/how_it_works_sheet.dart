@@ -143,17 +143,17 @@ class HowItWorksSheet extends StatelessWidget {
         '¿Cómo restauro mis compras?',
       ),
       t(
-        'No app, toque em "Restaurar compras" na tela de assinatura, usando a mesma conta da loja da compra. Compras feitas na Web aparecem ao entrar com a mesma conta do Aprovaura.',
-        'In the app, tap "Restore purchases" on the subscription screen, using the same store account as the purchase. Purchases made on the Web show up when you sign in with the same Aprovaura account.',
-        'En la app, toca "Restaurar compras" en la pantalla de suscripción, con la misma cuenta de la tienda de la compra. Las compras hechas en la Web aparecen al entrar con la misma cuenta de Aprovaura.',
+        'No app, toque em "Restaurar compras" na tela de assinatura, usando a mesma conta da loja da compra. Compras feitas na Web aparecem ao entrar com a mesma conta do AprovAura.',
+        'In the app, tap "Restore purchases" on the subscription screen, using the same store account as the purchase. Purchases made on the Web show up when you sign in with the same AprovAura account.',
+        'En la app, toca "Restaurar compras" en la pantalla de suscripción, con la misma cuenta de la tienda de la compra. Las compras hechas en la Web aparecen al entrar con la misma cuenta de AprovAura.',
       ),
     ),
     (
       t('E o reembolso?', 'What about refunds?', '¿Y el reembolso?'),
       t(
-        'Segue as regras de quem cobrou: App Store, Google Play ou Mercado Pago. Solicite pelo canal deles; o Aprovaura não consegue reembolsar pela loja.',
-        'It follows the rules of whoever billed you: App Store, Google Play or Mercado Pago. Request it through their channel; Aprovaura cannot refund on the stores\' behalf.',
-        'Sigue las reglas de quien cobró: App Store, Google Play o Mercado Pago. Solicítalo por su canal; Aprovaura no puede reembolsar por la tienda.',
+        'Segue as regras de quem cobrou: App Store, Google Play ou Mercado Pago. Solicite pelo canal deles; o AprovAura não consegue reembolsar pela loja.',
+        'It follows the rules of whoever billed you: App Store, Google Play or Mercado Pago. Request it through their channel; AprovAura cannot refund on the stores\' behalf.',
+        'Sigue las reglas de quien cobró: App Store, Google Play o Mercado Pago. Solicítalo por su canal; AprovAura no puede reembolsar por la tienda.',
       ),
     ),
     (
@@ -163,9 +163,9 @@ class HowItWorksSheet extends StatelessWidget {
         '¿Y mis datos y privacidad?',
       ),
       t(
-        'Os dados de pagamento ficam com a loja ou o Mercado Pago; o Aprovaura só recebe a confirmação de que o acesso está ativo. Veja a política abaixo para saber como tratamos seus dados.',
-        'Payment data stays with the store or Mercado Pago; Aprovaura only receives confirmation that access is active. See the policy below for how we handle your data.',
-        'Los datos de pago quedan con la tienda o Mercado Pago; Aprovaura solo recibe la confirmación de que el acceso está activo. Consulta la política abajo para saber cómo tratamos tus datos.',
+        'Os dados de pagamento ficam com a loja ou o Mercado Pago; o AprovAura só recebe a confirmação de que o acesso está ativo. Veja a política abaixo para saber como tratamos seus dados.',
+        'Payment data stays with the store or Mercado Pago; AprovAura only receives confirmation that access is active. See the policy below for how we handle your data.',
+        'Los datos de pago quedan con la tienda o Mercado Pago; AprovAura solo recibe la confirmación de que el acceso está activo. Consulta la política abajo para saber cómo tratamos tus datos.',
       ),
     ),
   ];

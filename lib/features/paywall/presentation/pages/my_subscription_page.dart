@@ -184,9 +184,9 @@ class _ViewState extends State<_View> {
       origin(
         t('Período de transição', 'Transition period', 'Período de transición'),
         t(
-          'Acesso temporário para quem já usava o Aprovaura.',
+          'Acesso temporário para quem já usava o AprovAura.',
           'Temporary access for existing users.',
-          'Acceso temporal para quienes ya usaban Aprovaura.',
+          'Acceso temporal para quienes ya usaban AprovAura.',
         ),
       );
     }

@@ -34,9 +34,9 @@ class PartnerStrings {
   );
 
   String get chooseDescription => _t(
-    'Foi um professor que indicou o Aprovaura para você? Escolha-o abaixo. Você pode fazer isso uma vez; trocas depois passam por análise.',
-    'Did a teacher recommend Aprovaura to you? Pick them below. You can do this once; later changes are reviewed.',
-    '¿Un profesor te recomendó Aprovaura? Elígelo abajo. Puedes hacerlo una vez; los cambios posteriores se revisan.',
+    'Foi um professor que indicou o AprovAura para você? Escolha-o abaixo. Você pode fazer isso uma vez; trocas depois passam por análise.',
+    'Did a teacher recommend AprovAura to you? Pick them below. You can do this once; later changes are reviewed.',
+    '¿Un profesor te recomendó AprovAura? Elígelo abajo. Puedes hacerlo una vez; los cambios posteriores se revisan.',
   );
 
   String linkedDescription(String name) => _t(

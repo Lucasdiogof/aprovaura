@@ -34,7 +34,7 @@ class AppLogo extends StatelessWidget {
   static const _markAsset = 'lib/assets/branding/aprovaura_mark.png';
   static const _textLight = 'lib/assets/branding/aprovaura_wordmark_light.png';
   static const _textDark = 'lib/assets/branding/aprovaura_wordmark_dark.png';
-  static const _semanticLabel = 'Aprovaura';
+  static const _semanticLabel = 'AprovAura';
 
   static const _minWordmarkWidth = 160.0;
 

@@ -161,22 +161,22 @@ class _PaywallViewState extends State<_PaywallView> {
     ),
     _Variant.existingUser => (
       t(
-        'Conheça o Aprovaura Premium',
-        'Meet Aprovaura Premium',
-        'Conoce Aprovaura Premium',
+        'Conheça o AprovAura Premium',
+        'Meet AprovAura Premium',
+        'Conoce AprovAura Premium',
       ),
       t(
-        'O Aprovaura agora funciona por assinatura. Seu histórico, seu progresso e suas conquistas continuam preservados e voltam assim que você assinar.',
-        'Aprovaura now works by subscription. Your history, progress and achievements are preserved and come back as soon as you subscribe.',
-        'Aprovaura ahora funciona por suscripción. Tu historial, tu progreso y tus logros siguen preservados y vuelven en cuanto te suscribas.',
+        'O AprovAura agora funciona por assinatura. Seu histórico, seu progresso e suas conquistas continuam preservados e voltam assim que você assinar.',
+        'AprovAura now works by subscription. Your history, progress and achievements are preserved and come back as soon as you subscribe.',
+        'AprovAura ahora funciona por suscripción. Tu historial, tu progreso y tus logros siguen preservados y vuelven en cuanto te suscribas.',
       ),
       AurudoPose.neutral,
     ),
     _Variant.none => (
       t(
-        'Assine o Aprovaura Premium',
-        'Subscribe to Aprovaura Premium',
-        'Suscríbete a Aprovaura Premium',
+        'Assine o AprovAura Premium',
+        'Subscribe to AprovAura Premium',
+        'Suscríbete a AprovAura Premium',
       ),
       t(
         'Questões, simulados, redações e revisão dos seus erros, em todos os seus aparelhos com a mesma conta.',
@@ -469,7 +469,13 @@ class _PaywallViewState extends State<_PaywallView> {
             onClose: () => _close(context),
             showInfo: true,
             children: [
-              PaywallHeading(title: title, body: body),
+              PaywallHeading(
+                title: title,
+                body: body,
+                singleLine:
+                    variant == _Variant.existingUser ||
+                    variant == _Variant.none,
+              ),
               SizedBox(
                 height: variant == _Variant.active
                     ? AppSpacing.xxl
@@ -691,9 +697,9 @@ class _PaywallViewState extends State<_PaywallView> {
                 'Pix único: pagas una vez y obtienes $days días de acceso. No se renueva solo: para continuar, genera un nuevo Pix. El período se suma al que ya tienes.',
               )
             : t(
-                'Cobrança recorrente no cartão pelo Mercado Pago: renova automaticamente até você cancelar, aqui na sua conta. O pagamento acontece no checkout oficial; o Aprovaura não vê os dados do cartão.',
-                'Recurring card billing through Mercado Pago: renews automatically until you cancel, here in your account. Payment happens on the official checkout; Aprovaura never sees your card data.',
-                'Cobro recurrente con tarjeta por Mercado Pago: se renueva automáticamente hasta que canceles, aquí en tu cuenta. El pago ocurre en el checkout oficial; Aprovaura no ve los datos de tu tarjeta.',
+                'Cobrança recorrente no cartão pelo Mercado Pago: renova automaticamente até você cancelar, aqui na sua conta. O pagamento acontece no checkout oficial; o AprovAura não vê os dados do cartão.',
+                'Recurring card billing through Mercado Pago: renews automatically until you cancel, here in your account. Payment happens on the official checkout; AprovAura never sees your card data.',
+                'Cobro recurrente con tarjeta por Mercado Pago: se renueva automáticamente hasta que canceles, aquí en tu cuenta. El pago ocurre en el checkout oficial; AprovAura no ve los datos de tu tarjeta.',
               );
     }
   }

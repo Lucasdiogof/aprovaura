@@ -185,7 +185,12 @@ class AppInfoBottomSheet extends StatelessWidget {
       child: SafeArea(
         top: false,
         child: Padding(
-          padding: const EdgeInsets.fromLTRB(24, 12, 24, 24),
+          padding: EdgeInsets.fromLTRB(
+            24,
+            12,
+            24,
+            secondaryActionLabel == null ? 16 : 4,
+          ),
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [

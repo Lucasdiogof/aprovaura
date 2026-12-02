@@ -259,9 +259,9 @@ Future<void> _restore(GoRouter router, PortalStrings t) async {
         'Suscripción ya vinculada',
       ),
       t(
-        'Esta assinatura já está associada a outra conta Aprovaura. Entre nessa conta ou fale com o suporte.',
-        'This subscription is already linked to another Aprovaura account. Sign in to that account or contact support.',
-        'Esta suscripción ya está asociada a otra cuenta de Aprovaura. Entra en esa cuenta o contacta con soporte.',
+        'Esta assinatura já está associada a outra conta AprovAura. Entre nessa conta ou fale com o suporte.',
+        'This subscription is already linked to another AprovAura account. Sign in to that account or contact support.',
+        'Esta suscripción ya está asociada a otra cuenta de AprovAura. Entra en esa cuenta o contacta con soporte.',
       ),
     ),
     PaymentResult.noConnection => err(

@@ -169,9 +169,9 @@ class _UpdateRequiredPageState extends State<UpdateRequiredPage> {
         _logoutAndShowBlocking(
           context,
           title: t(
-            'Atualize o Aprovaura',
-            'Update Aprovaura',
-            'Actualiza Aprovaura',
+            'Atualize o AprovAura',
+            'Update AprovAura',
+            'Actualiza AprovAura',
           ),
           description: kIsWeb
               ? t(

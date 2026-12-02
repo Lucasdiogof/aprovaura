@@ -33,7 +33,7 @@ enum AppLanguage {
     AppLanguage.spanish => 'es',
   };
 
-  String get appName => 'Aprovaura';
+  String get appName => 'AprovAura';
 
   /// The `p_locale` value every locale-aware RPC expects (see
   /// supabase/i18n_translations_schema.sql). Centralized here so no

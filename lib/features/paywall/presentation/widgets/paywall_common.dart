@@ -188,29 +188,41 @@ class PaywallFrame extends StatelessWidget {
 }
 
 class PaywallHeading extends StatelessWidget {
-  const PaywallHeading({required this.title, required this.body, super.key});
+  const PaywallHeading({
+    required this.title,
+    required this.body,
+    this.singleLine = false,
+    super.key,
+  });
   final String title;
   final String body;
 
+  /// Título numa linha só: reduz a fonte até caber, em vez de quebrar.
+  final bool singleLine;
+
   @override
   Widget build(BuildContext context) {
+    final style = Theme.of(context).textTheme.headlineSmall?.copyWith(
+      fontWeight: FontWeight.w800,
+      color: context.colors.textPrimary,
+    );
     return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         Semantics(
           header: true,
-          child: Text(
-            title,
-            textAlign: TextAlign.center,
-            style: Theme.of(context).textTheme.headlineSmall?.copyWith(
-              fontWeight: FontWeight.w800,
-              color: context.colors.textPrimary,
-            ),
-          ),
+          child: singleLine
+              ? FittedBox(
+                  fit: BoxFit.scaleDown,
+                  alignment: Alignment.centerLeft,
+                  child: Text(title, maxLines: 1, style: style),
+                )
+              : Text(title, textAlign: TextAlign.left, style: style),
         ),
         const SizedBox(height: AppSpacing.sm),
         Text(
           body,
-          textAlign: TextAlign.center,
+          textAlign: TextAlign.left,
           style: TextStyle(
             fontSize: 15,
             height: 1.4,

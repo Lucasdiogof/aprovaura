@@ -567,7 +567,7 @@ class PortalShell extends StatelessWidget {
                   const SizedBox(width: 10),
                   Expanded(
                     child: Text(
-                      'Aprovaura',
+                      'AprovAura',
                       style: TextStyle(
                         fontSize: 18,
                         fontWeight: FontWeight.w800,

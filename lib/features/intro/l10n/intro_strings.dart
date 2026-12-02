@@ -31,9 +31,9 @@ class IntroStrings {
 
   // --- 1 ---
   String get t1Title => _t(
-    'Bem-vindo ao Aprovaura',
-    'Welcome to Aprovaura',
-    'Bienvenido a Aprovaura',
+    'Bem-vindo ao AprovAura',
+    'Welcome to AprovAura',
+    'Bienvenido a AprovAura',
   );
   String get t1Body => _t(
     'Estude, pratique e evolua na sua preparação para provas, com o Aurudo ao seu lado.',

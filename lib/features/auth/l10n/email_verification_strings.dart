@@ -130,9 +130,9 @@ class EmailVerificationStrings {
 
   // --- referral picker on sign-up ---
   String get referralLabel => _t(
-    'Qual professor indicou o Aprovaura para você?',
-    'Which teacher recommended Aprovaura to you?',
-    '¿Qué profesor te recomendó Aprovaura?',
+    'Qual professor indicou o AprovAura para você?',
+    'Which teacher recommended AprovAura to you?',
+    '¿Qué profesor te recomendó AprovAura?',
   );
 
   String get referralLoadFailed => _t(

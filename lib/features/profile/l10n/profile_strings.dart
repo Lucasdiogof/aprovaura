@@ -278,15 +278,15 @@ class ProfileStrings {
   };
 
   String get aboutRowLabel => switch (language) {
-    AppLanguage.portuguese => 'Sobre o Aprovaura',
-    AppLanguage.english => 'About Aprovaura',
-    AppLanguage.spanish => 'Acerca de Aprovaura',
+    AppLanguage.portuguese => 'Sobre o AprovAura',
+    AppLanguage.english => 'About AprovAura',
+    AppLanguage.spanish => 'Acerca de AprovAura',
   };
 
   String get aboutPageTitle => switch (language) {
-    AppLanguage.portuguese => 'Sobre o Aprovaura',
-    AppLanguage.english => 'About Aprovaura',
-    AppLanguage.spanish => 'Acerca de Aprovaura',
+    AppLanguage.portuguese => 'Sobre o AprovAura',
+    AppLanguage.english => 'About AprovAura',
+    AppLanguage.spanish => 'Acerca de AprovAura',
   };
 
   String get aboutAppDescription => switch (language) {
