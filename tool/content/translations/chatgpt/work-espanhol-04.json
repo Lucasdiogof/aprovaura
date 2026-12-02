@@ -3,7 +3,7 @@
   "status": "independently_reviewed",
   "source": "Supabase public.servable_questions",
   "source_project": "cesuqfgrtcitatxvokez",
-  "notes": "Exceção pedagógica registrada por ID. Validação de hash, unicidade, posição do gabarito, completude e proporção de tamanho aplicada.",
+  "notes": "Exceção pedagógica registrada por ID. Validação de hash, unicidade, posição do gabarito, completude e proporção de tamanho aplicada. Independent semantic review of both locales, preservation of every source prompt and option, answer positions, and explanations. Wording edits made where needed.",
   "count": 14,
   "translations_count": 28,
   "skipped": [],
@@ -36,7 +36,7 @@
             "De por qué las embarazadas no beben nada",
             "De los posibles efectos de beber café"
           ],
-          "explanation": "Skimming means looking for the main idea. The text deals with the potential health effects of coffee. “De cómo preparar café en casa” is incorrect because there is no recipe. “De por qué las embarazadas no beben nada” is incorrect because the text recommends only drinking less coffee during pregnancy, without suggesting avoiding all drinks. “De la mejor hora para tomar café” is incorrect because no time of day is mentioned."
+          "explanation": "Skimming means looking for the main idea. The text deals with the potential health effects of coffee. “De cómo preparar café en casa” is incorrect because there is no recipe. “De por qué las embarazadas no beben nada” is incorrect because the text only recommends drinking less coffee during pregnancy. It does not suggest avoiding all drinks. “De la mejor hora para tomar café” is incorrect because no time of day is mentioned."
         },
         {
           "locale": "es",
@@ -423,7 +423,7 @@
             "Una personificación que refuerza la sensación de vacío",
             "Una comparación que exagera el ruido del pueblo"
           ],
-          "explanation": "The streets “speaking to themselves” is personification and reinforces the sense of emptiness after the children leave. “Una comparación que exagera el ruido del pueblo” is incorrect because there is no comparison using “como” and the passage conveys silence rather than noise. “Una definición científica sobre la soledad” is incorrect because the language is figurative rather than a scientific definition. “Una enumeración que muestra mucha actividad” is incorrect because there is no list of items and the atmosphere suggests little activity."
+          "explanation": "The image of the streets “speaking to themselves” is personification and reinforces the sense of emptiness after the children leave. “Una comparación que exagera el ruido del pueblo” is incorrect because there is no comparison using “como” and the passage conveys silence rather than noise. “Una definición científica sobre la soledad” is incorrect because the language is figurative rather than a scientific definition. “Una enumeración que muestra mucha actividad” is incorrect because there is no list of items and the atmosphere suggests little activity."
         },
         {
           "locale": "es",
@@ -466,7 +466,7 @@
             "Que el abuelo era muy hablador",
             "Que no sabía hacer ningún trabajo"
           ],
-          "explanation": "Hands made rough by working the land reveal a life of hard work. The text says they “contaban su historia,” or told his story. “Que el abuelo era muy hablador” is incorrect because the text says the grandfather spoke little. “Que no sabía hacer ningún trabajo” is incorrect because he worked the land. “Que odiaba el trabajo en el campo” is incorrect because there is no sign that he hated fieldwork. The text only shows the toll it took on him."
+          "explanation": "Hands made rough by working the land reveal a life of hard work. The text says they “contaban toda su historia,” or told his whole story. “Que el abuelo era muy hablador” is incorrect because the text says the grandfather spoke little. “Que no sabía hacer ningún trabajo” is incorrect because he worked the land. “Que odiaba el trabajo en el campo” is incorrect because there is no sign that he hated fieldwork. The text only shows the toll it took on him."
         },
         {
           "locale": "es",
@@ -477,7 +477,7 @@
             "Que el abuelo era muy hablador",
             "Que no sabía hacer ningún trabajo"
           ],
-          "explanation": "Las manos ásperas por trabajar la tierra revelan una vida de esfuerzo, y el texto dice que “contaban su historia”. “Que el abuelo era muy hablador” es incorrecta porque el texto dice que hablaba poco. “Que no sabía hacer ningún trabajo” es incorrecta porque trabajaba la tierra. “Que odiaba el trabajo en el campo” es incorrecta porque no hay indicios de que odiara el trabajo en el campo. Solo se muestra el desgaste que le causaba el trabajo."
+          "explanation": "Las manos ásperas por trabajar la tierra revelan una vida de esfuerzo, y el texto dice que “contaban toda su historia”. “Que el abuelo era muy hablador” es incorrecta porque el texto dice que hablaba poco. “Que no sabía hacer ningún trabajo” es incorrecta porque trabajaba la tierra. “Que odiaba el trabajo en el campo” es incorrecta porque no hay indicios de que odiara el trabajo en el campo. Solo se muestra el desgaste que le causaba el trabajo."
         }
       ]
     },
