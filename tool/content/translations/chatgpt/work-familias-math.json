@@ -1,0 +1,768 @@
+{
+  "batch_id": "work-familias-math",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Tradução individual EN/ES de frações, decimais, operações e números reais recuperada após reinício do ambiente. Hash, ordem e resultados matemáticos conferidos. Revisão independente pendente.",
+  "count": 18,
+  "translations_count": 36,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "016a3514-693d-8157-b101-5acbcb4efd0f",
+      "source_hash": "ea8540148102ea912a3789fe9da05a98",
+      "subject": "matematica",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Calcule o valor da expressão 0,48 ÷ 0,06 − 0,2 × 4, resolvendo primeiro multiplicações e divisões, da esquerda para a direita, e depois a subtração.",
+        "options": [
+          "31,2",
+          "7,2",
+          "0",
+          "8,8"
+        ],
+        "explanation": "Primeiro 0,48 ÷ 0,06 = 8 (multiplicando ambos por 100: 48 ÷ 6) e 0,2 × 4 = 0,8; depois 8 − 0,8 = 7,2. O resultado 0 aparece quando se acha 0,48 ÷ 0,06 = 0,8 (erro de casas decimais) e se subtrai 0,8; 31,2 vem de subtrair antes de multiplicar, (8 − 0,2) × 4, violando a prioridade das operações; 8,8 troca a subtração por soma."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Evaluate 0.48 ÷ 0.06 − 0.2 × 4 by performing multiplication and division first, from left to right, and then subtracting.",
+          "options": [
+            "31.2",
+            "7.2",
+            "0",
+            "8.8"
+          ],
+          "explanation": "First, 0.48 ÷ 0.06 = 8 (multiply both by 100: 48 ÷ 6) and 0.2 × 4 = 0.8. Then 8 − 0.8 = 7.2. The result 0 comes from calculating 0.48 ÷ 0.06 as 0.8 (a decimal-place error) and subtracting 0.8; 31.2 comes from subtracting before multiplying, (8 − 0.2) × 4, which violates the order of operations; 8.8 replaces subtraction with addition."
+        },
+        {
+          "locale": "es",
+          "prompt": "Calcula el valor de 0,48 ÷ 0,06 − 0,2 × 4 resolviendo primero las multiplicaciones y divisiones, de izquierda a derecha, y luego la resta.",
+          "options": [
+            "31,2",
+            "7,2",
+            "0",
+            "8,8"
+          ],
+          "explanation": "Primero, 0,48 ÷ 0,06 = 8 (se multiplican ambos valores por 100: 48 ÷ 6) y 0,2 × 4 = 0,8. Luego, 8 − 0,8 = 7,2. El resultado 0 aparece al calcular 0,48 ÷ 0,06 como 0,8 (un error de posición decimal) y restar 0,8; 31,2 resulta de restar antes de multiplicar, (8 − 0,2) × 4, lo que incumple el orden de las operaciones; 8,8 sustituye la resta por una suma."
+        }
+      ]
+    },
+    {
+      "question_id": "18e31f2d-176d-e238-cf5c-9d48dec08398",
+      "source_hash": "ae9782fdfb0d111da0970d65f2f31585",
+      "subject": "matematica",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Entre os números a seguir, qual é irracional?",
+        "options": [
+          "√49",
+          "0,121212... (dízima periódica)",
+          "−5/3",
+          "√12"
+        ],
+        "explanation": "Um número é irracional quando não pode ser escrito como fração de inteiros: sua representação decimal é infinita e não periódica. Raiz quadrada de número natural que não é quadrado perfeito é irracional. Como 3² = 9 e 4² = 16, o número 12 não é quadrado perfeito, então √12 é irracional. Por que as demais estão erradas: √49 é igual a 7, um número natural, portanto racional; 0,121212... (dízima periódica) é uma dízima periódica, geratriz 12/99 = 4/33, logo racional; −5/3 é razão entre inteiros, portanto racional (decimal periódico −1,666...)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which of the following numbers is irrational?",
+          "options": [
+            "√49",
+            "0.121212... (repeating decimal)",
+            "−5/3",
+            "√12"
+          ],
+          "explanation": "A number is irrational when it cannot be written as a fraction of integers. Its decimal representation is infinite and nonrepeating. The square root of a natural number that is not a perfect square is irrational. Since 3² = 9 and 4² = 16, 12 is not a perfect square, so √12 is irrational. The other answers are wrong because √49 equals 7, a natural number and therefore rational; 0.121212... (repeating decimal) is repeating, with the generating fraction 12/99 = 4/33, so it is rational; −5/3 is a ratio of integers and is therefore rational (repeating decimal −1.666...)."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál de los siguientes números es irracional?",
+          "options": [
+            "√49",
+            "0,121212... (decimal periódico)",
+            "−5/3",
+            "√12"
+          ],
+          "explanation": "Un número es irracional cuando no puede escribirse como fracción de números enteros. Su representación decimal es infinita y no periódica. La raíz cuadrada de un número natural que no es un cuadrado perfecto es irracional. Como 3² = 9 y 4² = 16, 12 no es un cuadrado perfecto, así que √12 es irracional. Las demás respuestas son incorrectas porque √49 es igual a 7, un número natural y, por lo tanto, racional; 0,121212... (decimal periódico) tiene como fracción generatriz 12/99 = 4/33, así que es racional; −5/3 es una razón entre números enteros y, por lo tanto, racional (decimal periódico −1,666...)."
+        }
+      ]
+    },
+    {
+      "question_id": "21bf7ca5-608d-8d4b-9191-46eaa5e0d283",
+      "source_hash": "9b9ad9e5f097db27f81f769fb22570b4",
+      "subject": "matematica",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Quatro misturas de tinta têm as seguintes frações de pigmento: 5/8, 7/12, 11/18 e 2/3. Qual delas tem a maior fração de pigmento?",
+        "options": [
+          "7/12",
+          "2/3",
+          "11/18",
+          "5/8"
+        ],
+        "explanation": "Convertendo para decimais (ou usando denominador comum 72), 2/3 ≈ 0,667; 5/8 = 0,625; 11/18 ≈ 0,611; 7/12 ≈ 0,583. A maior é 2/3. A fração 11/18 só parece maior por ter os maiores termos, mas numerador e denominador grandes não dizem nada sobre o valor. A fração 5/8 é a segunda maior e erra quem compara só os denominadores. A fração 7/12 é a menor das quatro e erra quem escolhe pelo numerador mais próximo de um denominador redondo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Four paint mixtures have the following pigment fractions: 5/8, 7/12, 11/18, and 2/3. Which has the largest pigment fraction?",
+          "options": [
+            "7/12",
+            "2/3",
+            "11/18",
+            "5/8"
+          ],
+          "explanation": "Converting to decimals (or using the common denominator 72), 2/3 ≈ 0.667; 5/8 = 0.625; 11/18 ≈ 0.611; 7/12 ≈ 0.583. The largest is 2/3. The fraction 11/18 only appears larger because its terms are the largest, but large numerators and denominators tell us nothing about the value. The fraction 5/8 is second largest, so comparing only denominators gives the wrong answer. The fraction 7/12 is the smallest of the four, and choosing it based on the numerator closest to a round denominator is a mistake."
+        },
+        {
+          "locale": "es",
+          "prompt": "Cuatro mezclas de pintura tienen las siguientes fracciones de pigmento: 5/8, 7/12, 11/18 y 2/3. ¿Cuál tiene la mayor fracción de pigmento?",
+          "options": [
+            "7/12",
+            "2/3",
+            "11/18",
+            "5/8"
+          ],
+          "explanation": "Al convertir a decimales (o usar el denominador común 72), 2/3 ≈ 0,667; 5/8 = 0,625; 11/18 ≈ 0,611; 7/12 ≈ 0,583. La mayor es 2/3. La fracción 11/18 solo parece mayor por tener los términos más grandes, pero un numerador y un denominador grandes no dicen nada sobre el valor. La fracción 5/8 es la segunda mayor y comparar solo los denominadores lleva a un error. La fracción 7/12 es la menor de las cuatro y es un error elegirla por el numerador más cercano a un denominador redondo."
+        }
+      ]
+    },
+    {
+      "question_id": "2657af6c-f34a-158d-7c94-f91fd3ab39a2",
+      "source_hash": "1e825c50e49a87ac2d1148c0c8662389",
+      "subject": "matematica",
+      "correct_index": 2,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Um carro foi abastecido com 30 litros de gasolina a R$ 5,89 o litro. Marcos pagou com uma nota de R$ 200,00. Quanto recebeu de troco?",
+        "options": [
+          "R$ 2,33",
+          "R$ 22,30",
+          "R$ 23,30",
+          "R$ 176,70"
+        ],
+        "explanation": "Gasto: 30 × 5,89 = 176,70 reais. Troco: 200,00 − 176,70 = 23,30 reais. Por que as demais estão erradas: R$ 176,70 é o valor gasto no abastecimento, não o troco; R$ 22,30 erra a multiplicação (obtém 177,70 em vez de 176,70); R$ 2,33 desloca a vírgula uma casa ao subtrair, errando a ordem de grandeza."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A car was filled with 30 liters of gasoline at R$ 5.89 per liter. Marcos paid with a R$ 200.00 bill. How much change did he receive?",
+          "options": [
+            "R$ 2.33",
+            "R$ 22.30",
+            "R$ 23.30",
+            "R$ 176.70"
+          ],
+          "explanation": "Cost: 30 × 5.89 = 176.70 reais. Change: 200.00 − 176.70 = 23.30 reais. The other answers are wrong because R$ 176.70 is the amount spent on fuel, not the change; R$ 22.30 makes a multiplication error (177.70 instead of 176.70); R$ 2.33 shifts the decimal point one place in the subtraction, giving the wrong order of magnitude."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se cargaron 30 litros de gasolina en un automóvil a R$ 5,89 por litro. Marcos pagó con un billete de R$ 200,00. ¿Cuánto recibió de cambio?",
+          "options": [
+            "R$ 2,33",
+            "R$ 22,30",
+            "R$ 23,30",
+            "R$ 176,70"
+          ],
+          "explanation": "Gasto: 30 × 5,89 = 176,70 reales. Cambio: 200,00 − 176,70 = 23,30 reales. Las demás respuestas son incorrectas porque R$ 176,70 es el gasto en combustible, no el cambio; R$ 22,30 comete un error al multiplicar (obtiene 177,70 en vez de 176,70); R$ 2,33 desplaza la coma decimal una posición al restar y da un orden de magnitud incorrecto."
+        }
+      ]
+    },
+    {
+      "question_id": "31c816f9-27a8-598f-f7a8-7a106d2c97d2",
+      "source_hash": "7dde375a8bde8bd2ab95f0680b3801b8",
+      "subject": "matematica",
+      "correct_index": 2,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Uma receita de bolo usa 3/4 de xícara de farinha por unidade. Maria dispõe de 4 xícaras e meia (4,5 xícaras) de farinha. Quantos bolos ela consegue fazer com essa quantidade?",
+        "options": [
+          "8 bolos",
+          "15/4 bolos",
+          "6 bolos",
+          "27/8 bolos"
+        ],
+        "explanation": "O número de bolos é a divisão da farinha disponível pela quantidade por bolo: 4,5 ÷ 3/4 = 9/2 × 4/3 = 36/6 = 6 bolos. O valor 27/8 bolos multiplica 4,5 por 3/4, o que daria a farinha de 3/4 do estoque, não o número de bolos. O valor 15/4 bolos subtrai 3/4 de 4,5, medindo uma sobra de farinha. O valor 8 bolos lê 4 e 1/2 como 6, somando 4 + 2 em vez de 4 + 1/2, e divide esse total por 3/4."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A cake recipe uses 3/4 cup of flour per cake. Maria has four and a half cups (4.5 cups) of flour. How many cakes can she make with that amount?",
+          "options": [
+            "8 cakes",
+            "15/4 cakes",
+            "6 cakes",
+            "27/8 cakes"
+          ],
+          "explanation": "Divide the flour available by the amount required per cake: 4.5 ÷ 3/4 = 9/2 × 4/3 = 36/6 = 6 cakes. The answer 27/8 cakes multiplies 4.5 by 3/4, which gives 3/4 of the flour on hand, not the number of cakes. The answer 15/4 cakes subtracts 3/4 from 4.5, measuring leftover flour. The answer 8 cakes reads 4 and 1/2 as 6, adding 4 + 2 instead of 4 + 1/2, and divides that total by 3/4."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una receta usa 3/4 de taza de harina por pastel. Maria dispone de cuatro tazas y media (4,5 tazas) de harina. ¿Cuántos pasteles puede hacer con esa cantidad?",
+          "options": [
+            "8 pasteles",
+            "15/4 pasteles",
+            "6 pasteles",
+            "27/8 pasteles"
+          ],
+          "explanation": "Se divide la harina disponible entre la cantidad necesaria por pastel: 4,5 ÷ 3/4 = 9/2 × 4/3 = 36/6 = 6 pasteles. El resultado 27/8 pasteles multiplica 4,5 por 3/4, lo que da 3/4 de la harina disponible, no el número de pasteles. El resultado 15/4 pasteles resta 3/4 de 4,5 y mide una cantidad de harina sobrante. El resultado 8 pasteles interpreta 4 y 1/2 como 6, al sumar 4 + 2 en vez de 4 + 1/2, y divide ese total entre 3/4."
+        }
+      ]
+    },
+    {
+      "question_id": "496bfeaa-7be0-0995-bd2c-4f38151d823c",
+      "source_hash": "e0e3b75e86cadbb1f17425cabc96af72",
+      "subject": "matematica",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Um mergulhador está a 12 metros abaixo da superfície, ou seja, na posição −12 m. Ele sobe 7 m, desce 9 m e sobe 4 m. Em que posição, em relação à superfície, ele fica ao final?",
+        "options": [
+          "−1 m",
+          "10 m",
+          "−14 m",
+          "−10 m"
+        ],
+        "explanation": "Somando os deslocamentos inteiros: −12 + 7 = −5; −5 − 9 = −14; −14 + 4 = −10. Ele fica 10 m abaixo da superfície, na posição −10 m. O valor 10 m desconsidera o sinal e coloca o mergulhador acima da água. O valor −14 m inverte o sentido de cada deslocamento (sobe como se fosse descer e vice-versa). O valor −1 m esquece o trecho de descida de 9 m."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A diver is 12 meters below the surface, at position −12 m. The diver rises 7 m, descends 9 m, and rises 4 m. What is the final position relative to the surface?",
+          "options": [
+            "−1 m",
+            "10 m",
+            "−14 m",
+            "−10 m"
+          ],
+          "explanation": "Add the integer displacements: −12 + 7 = −5; −5 − 9 = −14; −14 + 4 = −10. The diver is 10 m below the surface, at position −10 m. The answer 10 m ignores the sign and places the diver above the water. The answer −14 m reverses the direction of each displacement (treating rises as descents and vice versa). The answer −1 m omits the 9 m descent."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un buzo está a 12 metros por debajo de la superficie, es decir, en la posición −12 m. Sube 7 m, baja 9 m y sube 4 m. ¿En qué posición queda al final con respecto a la superficie?",
+          "options": [
+            "−1 m",
+            "10 m",
+            "−14 m",
+            "−10 m"
+          ],
+          "explanation": "Se suman los desplazamientos enteros: −12 + 7 = −5; −5 − 9 = −14; −14 + 4 = −10. El buzo queda 10 m por debajo de la superficie, en la posición −10 m. El valor de 10 m ignora el signo y sitúa al buzo por encima del agua. El valor de −14 m invierte el sentido de cada desplazamiento (trata las subidas como bajadas y viceversa). El valor de −1 m omite el descenso de 9 m."
+        }
+      ]
+    },
+    {
+      "question_id": "49b8ad20-7765-e921-54a5-913ed70c3e0c",
+      "source_hash": "6fdb6d929d895b3977105f9e3837aef8",
+      "subject": "matematica",
+      "correct_index": 0,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Em um jogo de tabuleiro, o placar final de uma equipe é calculado pela expressão (−3) · (−4) − 2 · (−5) + (−18) ÷ 3. Qual é o placar final, em pontos?",
+        "options": [
+          "16 pontos",
+          "−4 pontos",
+          "−8 pontos",
+          "28 pontos"
+        ],
+        "explanation": "Primeiro as multiplicações e a divisão, com a regra de sinais: (−3)·(−4) = +12; −2·(−5) = +10; (−18) ÷ 3 = −6. Somando: 12 + 10 − 6 = 16. O valor −4 pontos sai de tratar −2·(−5) como −10, esquecendo que o produto de dois negativos é positivo. O valor −8 pontos vem de tomar (−3)·(−4) como −12. O valor 28 pontos aparece ao dar sinal positivo à divisão (−18) ÷ 3."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a board game, a team’s final score is calculated with (−3) · (−4) − 2 · (−5) + (−18) ÷ 3. What is the final score, in points?",
+          "options": [
+            "16 points",
+            "−4 points",
+            "−8 points",
+            "28 points"
+          ],
+          "explanation": "First perform the multiplications and division, applying the sign rules: (−3)·(−4) = +12; −2·(−5) = +10; (−18) ÷ 3 = −6. The sum is 12 + 10 − 6 = 16. The answer −4 points treats −2·(−5) as −10, forgetting that the product of two negatives is positive. The answer −8 points treats (−3)·(−4) as −12. The answer 28 points gives the division (−18) ÷ 3 a positive sign."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un juego de mesa, el puntaje final de un equipo se calcula mediante (−3) · (−4) − 2 · (−5) + (−18) ÷ 3. ¿Cuál es el puntaje final, en puntos?",
+          "options": [
+            "16 puntos",
+            "−4 puntos",
+            "−8 puntos",
+            "28 puntos"
+          ],
+          "explanation": "Primero se efectúan las multiplicaciones y la división, aplicando la regla de los signos: (−3)·(−4) = +12; −2·(−5) = +10; (−18) ÷ 3 = −6. Al sumar, 12 + 10 − 6 = 16. El resultado de −4 puntos interpreta −2·(−5) como −10, olvidando que el producto de dos negativos es positivo. El resultado de −8 puntos interpreta (−3)·(−4) como −12. El resultado de 28 puntos da un signo positivo a la división (−18) ÷ 3."
+        }
+      ]
+    },
+    {
+      "question_id": "64422c5e-b6d0-f24f-917d-4c2f9a79e6dd",
+      "source_hash": "c31c990ad69c006cfd7b7c653e2aff5f",
+      "subject": "matematica",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Uma tábua de 4,3 m deve ser cortada em pedaços inteiros de 0,35 m. Quantos pedaços completos podem ser obtidos?",
+        "options": [
+          "122",
+          "14",
+          "13",
+          "12"
+        ],
+        "explanation": "Divide-se 4,3 por 0,35, o que equivale a 430 ÷ 35 ≈ 12,29. Só interessam pedaços completos, então são 12 pedaços (12 × 0,35 = 4,2 m, sobrando 0,10 m). O valor 13 arredonda para cima, mas o 13º pedaço exigiria 4,55 m. O valor 122 divide 43 por 0,35, esquecendo que 4,3 tem uma casa decimal. O valor 14 usa 0,3 no lugar de 0,35, descartando o último algarismo do divisor."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A 4.3 m board is to be cut into whole pieces of 0.35 m each. How many complete pieces can be obtained?",
+          "options": [
+            "122",
+            "14",
+            "13",
+            "12"
+          ],
+          "explanation": "Divide 4.3 by 0.35, which is equivalent to 430 ÷ 35 ≈ 12.29. Only complete pieces count, so there are 12 pieces (12 × 0.35 = 4.2 m, leaving 0.10 m). The answer 13 rounds up, but the 13th piece would require 4.55 m. The answer 122 divides 43 by 0.35, forgetting that 4.3 has one decimal place. The answer 14 uses 0.3 in place of 0.35, dropping the divisor’s final digit."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una tabla de 4,3 m debe cortarse en piezas enteras de 0,35 m. ¿Cuántas piezas completas pueden obtenerse?",
+          "options": [
+            "122",
+            "14",
+            "13",
+            "12"
+          ],
+          "explanation": "Se divide 4,3 entre 0,35, lo que equivale a 430 ÷ 35 ≈ 12,29. Solo cuentan las piezas completas, así que se obtienen 12 piezas (12 × 0,35 = 4,2 m, con 0,10 m de sobra). El valor 13 redondea hacia arriba, pero la 13.ª pieza requeriría 4,55 m. El valor 122 divide 43 entre 0,35 y olvida que 4,3 tiene una cifra decimal. El valor 14 usa 0,3 en vez de 0,35 y descarta la última cifra del divisor."
+        }
+      ]
+    },
+    {
+      "question_id": "74853c3a-e11c-5214-2505-a465aff9a6f1",
+      "source_hash": "aa97b6342418a31f1b90332593021aa1",
+      "subject": "matematica",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Complete: o valor numérico da expressão 100 ÷ 5 × 2 − 3 × (4 − 1)² é ____.",
+        "options": [
+          "−41",
+          "13",
+          "−17",
+          "22"
+        ],
+        "explanation": "Parêntese primeiro: 4 − 1 = 3. Depois a potência: 3² = 9. Divisão e multiplicação da esquerda para a direita: 100 ÷ 5 = 20 e 20 × 2 = 40; em seguida 3 × 9 = 27. Por fim, 40 − 27 = 13. O resultado −17 vem de efetuar 5 × 2 antes de dividir, o que contraria a leitura da esquerda para a direita. O resultado −41 eleva ao quadrado o produto 3 × 3, quando o expoente vale só para o parêntese. O resultado 22 troca (4 − 1)² por 3 × 2 = 6, multiplicando pelo expoente em vez de elevar."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Fill in the blank: the numerical value of 100 ÷ 5 × 2 − 3 × (4 − 1)² is ____.",
+          "options": [
+            "−41",
+            "13",
+            "−17",
+            "22"
+          ],
+          "explanation": "Work inside the parentheses first: 4 − 1 = 3. Then evaluate the power: 3² = 9. Divide and multiply from left to right: 100 ÷ 5 = 20 and 20 × 2 = 40; then 3 × 9 = 27. Finally, 40 − 27 = 13. The result −17 comes from doing 5 × 2 before dividing, contrary to the left-to-right order. The result −41 squares the product 3 × 3, even though the exponent applies only to what is inside the parentheses. The result 22 replaces (4 − 1)² with 3 × 2 = 6, multiplying by the exponent instead of raising to the power."
+        },
+        {
+          "locale": "es",
+          "prompt": "Completa: el valor numérico de la expresión 100 ÷ 5 × 2 − 3 × (4 − 1)² es ____.",
+          "options": [
+            "−41",
+            "13",
+            "−17",
+            "22"
+          ],
+          "explanation": "Primero se resuelve el paréntesis: 4 − 1 = 3. Luego la potencia: 3² = 9. Se divide y multiplica de izquierda a derecha: 100 ÷ 5 = 20 y 20 × 2 = 40; después, 3 × 9 = 27. Por último, 40 − 27 = 13. El resultado −17 proviene de hacer 5 × 2 antes de dividir, en contra del orden de izquierda a derecha. El resultado −41 eleva al cuadrado el producto 3 × 3, aunque el exponente solo se aplica al contenido del paréntesis. El resultado 22 sustituye (4 − 1)² por 3 × 2 = 6 y multiplica por el exponente en vez de elevar a la potencia."
+        }
+      ]
+    },
+    {
+      "question_id": "9bde479d-e766-6804-d571-d36bddee99b8",
+      "source_hash": "309f97edfbe641a291b455b7483ffd6f",
+      "subject": "matematica",
+      "correct_index": 0,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Joana gastou 2/5 do salário com aluguel e, do que restou, gastou 1/4 com transporte. Que fração do salário sobrou depois dessas duas despesas?",
+        "options": [
+          "9/20",
+          "7/20",
+          "13/20",
+          "3/20"
+        ],
+        "explanation": "Após o aluguel restam 1 − 2/5 = 3/5 do salário. O transporte consome 1/4 desse resto: 1/4 × 3/5 = 3/20. Sobra 3/5 − 3/20 = 12/20 − 3/20 = 9/20. A fração 7/20 subtrai 1/4 do salário inteiro, mas o enunciado fala em 1/4 do que restou. A fração 3/20 é só o valor gasto com transporte, não a sobra. A fração 13/20 é a soma das duas frações, ou seja, a parte gasta pela aproximação 2/5 + 1/4."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Joana spent 2/5 of her salary on rent and then spent 1/4 of what was left on transportation. What fraction of her salary remained after those two expenses?",
+          "options": [
+            "9/20",
+            "7/20",
+            "13/20",
+            "3/20"
+          ],
+          "explanation": "After rent, 1 − 2/5 = 3/5 of the salary remains. Transportation takes 1/4 of that remainder: 1/4 × 3/5 = 3/20. That leaves 3/5 − 3/20 = 12/20 − 3/20 = 9/20. The fraction 7/20 subtracts 1/4 of the entire salary, but the question specifies 1/4 of what was left. The fraction 3/20 is only the amount spent on transportation, not the remainder. The fraction 13/20 is the sum of the two fractions, the amount spent under the approximation 2/5 + 1/4."
+        },
+        {
+          "locale": "es",
+          "prompt": "Joana gastó 2/5 de su salario en alquiler y 1/4 de lo que le quedó en transporte. ¿Qué fracción del salario le quedó después de estos dos gastos?",
+          "options": [
+            "9/20",
+            "7/20",
+            "13/20",
+            "3/20"
+          ],
+          "explanation": "Después del alquiler queda 1 − 2/5 = 3/5 del salario. El transporte consume 1/4 de ese resto: 1/4 × 3/5 = 3/20. Queda 3/5 − 3/20 = 12/20 − 3/20 = 9/20. La fracción 7/20 resta 1/4 del salario entero, pero el enunciado dice 1/4 de lo que quedó. La fracción 3/20 es solo lo que gastó en transporte, no lo que le quedó. La fracción 13/20 es la suma de las dos fracciones, es decir, la parte gastada según la aproximación 2/5 + 1/4."
+        }
+      ]
+    },
+    {
+      "question_id": "b51a6408-f937-adf4-8d0f-067e42c0f3c1",
+      "source_hash": "f66acc8de47bf827e451f573cde14982",
+      "subject": "matematica",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Em um livro de 240 páginas, Marta já leu 3/8 do total. Quantas páginas ainda faltam para ela terminar o livro?",
+        "options": [
+          "90 páginas",
+          "150 páginas",
+          "30 páginas",
+          "640 páginas"
+        ],
+        "explanation": "Páginas lidas: 3/8 de 240 = 240 ÷ 8 × 3 = 90. Faltam 240 − 90 = 150 páginas. Outra forma: faltam 5/8 do livro, e 5/8 de 240 = 150. Por que as demais estão erradas: 90 páginas é o número de páginas já lidas, não as que faltam; 640 páginas divide por 3/8 em vez de multiplicar, o que ultrapassa o total do livro; 30 páginas calcula só 1/8 do livro, esquecendo de multiplicar por 3 e de subtrair do total."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Marta has read 3/8 of a 240-page book. How many pages does she still have to read to finish it?",
+          "options": [
+            "90 pages",
+            "150 pages",
+            "30 pages",
+            "640 pages"
+          ],
+          "explanation": "Pages read: 3/8 of 240 = 240 ÷ 8 × 3 = 90. That leaves 240 − 90 = 150 pages. Another method: 5/8 of the book remains, and 5/8 of 240 = 150. The other answers are wrong because 90 pages is the number already read, not the number remaining; 640 pages divides by 3/8 rather than multiplying, giving more pages than the book contains; 30 pages gives only 1/8 of the book, omitting multiplication by 3 and subtraction from the total."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un libro de 240 páginas, Marta ya leyó 3/8 del total. ¿Cuántas páginas le faltan para terminar el libro?",
+          "options": [
+            "90 páginas",
+            "150 páginas",
+            "30 páginas",
+            "640 páginas"
+          ],
+          "explanation": "Páginas leídas: 3/8 de 240 = 240 ÷ 8 × 3 = 90. Faltan 240 − 90 = 150 páginas. Otra forma: faltan 5/8 del libro, y 5/8 de 240 = 150. Las demás respuestas son incorrectas porque 90 páginas es la cantidad ya leída, no la que falta; 640 páginas resulta de dividir entre 3/8 en vez de multiplicar, lo que supera el total de páginas; 30 páginas calcula solo 1/8 del libro, sin multiplicar por 3 ni restar del total."
+        }
+      ]
+    },
+    {
+      "question_id": "b63958da-c480-5b42-4d2e-93095e29eec7",
+      "source_hash": "5b1a1f976bff4c2be617b25ed8858879",
+      "subject": "matematica",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Complete: a dízima periódica 0,2333... pode ser escrita como a fração irredutível ____.",
+        "options": [
+          "233/1000",
+          "23/90",
+          "23/99",
+          "7/30"
+        ],
+        "explanation": "Seja x = 0,2333... Então 100x = 23,333... e 10x = 2,333...; subtraindo, 90x = 21, logo x = 21/90 = 7/30. A fração 23/90 esquece de subtrair a parte não periódica (23 − 2 = 21). A fração 23/99 usa o denominador de dízima periódica simples, mas aqui o período (3) começa depois de um algarismo que não se repete. A fração 233/1000 apenas trunca a dízima em 0,233, ignorando que o 3 se repete indefinidamente."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Fill in the blank: the repeating decimal 0.2333... can be written as the fraction ____ in lowest terms.",
+          "options": [
+            "233/1000",
+            "23/90",
+            "23/99",
+            "7/30"
+          ],
+          "explanation": "Let x = 0.2333... Then 100x = 23.333... and 10x = 2.333... Subtracting gives 90x = 21, so x = 21/90 = 7/30. The fraction 23/90 fails to subtract the nonrepeating part (23 − 2 = 21). The fraction 23/99 uses the denominator for a purely repeating decimal, but here the repeating digit (3) starts after a nonrepeating digit. The fraction 233/1000 simply truncates the decimal at 0.233, ignoring that 3 repeats indefinitely."
+        },
+        {
+          "locale": "es",
+          "prompt": "Completa: el decimal periódico 0,2333... puede escribirse como la fracción irreducible ____.",
+          "options": [
+            "233/1000",
+            "23/90",
+            "23/99",
+            "7/30"
+          ],
+          "explanation": "Sea x = 0,2333... Entonces 100x = 23,333... y 10x = 2,333... Al restar se obtiene 90x = 21, así que x = 21/90 = 7/30. La fracción 23/90 olvida restar la parte no periódica (23 − 2 = 21). La fracción 23/99 usa el denominador de un decimal periódico puro, pero aquí el período (3) comienza después de una cifra que no se repite. La fracción 233/1000 solo trunca el decimal en 0,233, ignorando que el 3 se repite indefinidamente."
+        }
+      ]
+    },
+    {
+      "question_id": "be36709c-3708-1448-b104-b400dd1bb641",
+      "source_hash": "416ebcd37d4f2e42cca23a1ce05673e9",
+      "subject": "matematica",
+      "correct_index": 0,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Ana comprou 3 camisetas de R$ 42,00 cada e 2 bonés de R$ 27,00 cada. Pagou com duas notas de R$ 100,00. Qual foi o troco que ela recebeu?",
+        "options": [
+          "R$ 20,00",
+          "R$ 74,00",
+          "R$ 62,00",
+          "R$ 128,00"
+        ],
+        "explanation": "O gasto total é 3 × 42 + 2 × 27 = 126 + 54 = 180 reais; com 200 reais pagos, o troco é 20 reais. O valor R$ 74,00 considera apenas as camisetas e esquece os bonés. O valor R$ 62,00 trata a compra como 2 pares de (camiseta + boné), ignorando as quantidades reais de cada produto. O valor R$ 128,00 soma o gasto com os bonés ao troco, em vez de somá-lo ao gasto."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Ana bought 3 T-shirts for R$ 42.00 each and 2 caps for R$ 27.00 each. She paid with two R$ 100.00 bills. How much change did she receive?",
+          "options": [
+            "R$ 20.00",
+            "R$ 74.00",
+            "R$ 62.00",
+            "R$ 128.00"
+          ],
+          "explanation": "The total cost is 3 × 42 + 2 × 27 = 126 + 54 = 180 reais. With 200 reais paid, the change is 20 reais. The answer R$ 74.00 counts only the T-shirts and ignores the caps. The answer R$ 62.00 treats the purchase as 2 pairs of (T-shirt + cap), ignoring the actual quantities of each item. The answer R$ 128.00 adds the cost of the caps to the change rather than to the cost."
+        },
+        {
+          "locale": "es",
+          "prompt": "Ana compró 3 camisetas de R$ 42,00 cada una y 2 gorras de R$ 27,00 cada una. Pagó con dos billetes de R$ 100,00. ¿Cuánto recibió de cambio?",
+          "options": [
+            "R$ 20,00",
+            "R$ 74,00",
+            "R$ 62,00",
+            "R$ 128,00"
+          ],
+          "explanation": "El gasto total es 3 × 42 + 2 × 27 = 126 + 54 = 180 reales. Como pagó 200 reales, el cambio es de 20 reales. El valor de R$ 74,00 solo considera las camisetas y omite las gorras. El valor de R$ 62,00 trata la compra como 2 pares de (camiseta + gorra), ignorando las cantidades reales de cada producto. El valor de R$ 128,00 suma el costo de las gorras al cambio en vez de sumarlo al gasto."
+        }
+      ]
+    },
+    {
+      "question_id": "c594efca-8495-0939-8127-b82b98c12cfb",
+      "source_hash": "d67e0cebf81920bdb246f3dc49a73d2b",
+      "subject": "matematica",
+      "correct_index": 2,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Uma torneira enche um tanque sozinha em 6 horas e outra enche o mesmo tanque sozinha em 3 horas. Com as duas abertas ao mesmo tempo, em quantas horas o tanque fica cheio?",
+        "options": [
+          "4,5 horas",
+          "9 horas",
+          "2 horas",
+          "3 horas"
+        ],
+        "explanation": "Em 1 hora as torneiras enchem 1/6 e 1/3 do tanque; juntas, 1/6 + 2/6 = 1/2 por hora. Logo o tanque enche em 2 horas. Por que as demais estão erradas: 4,5 horas faz a média aritmética dos tempos, o que não representa o trabalho conjunto; 9 horas soma os tempos, como se as torneiras trabalhassem uma após a outra; 3 horas subtrai os tempos, sem relação com as taxas de enchimento."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "One faucet fills a tank on its own in 6 hours, and another fills the same tank on its own in 3 hours. If both are open at the same time, how many hours does it take to fill the tank?",
+          "options": [
+            "4.5 hours",
+            "9 hours",
+            "2 hours",
+            "3 hours"
+          ],
+          "explanation": "In 1 hour, the faucets fill 1/6 and 1/3 of the tank. Together they fill 1/6 + 2/6 = 1/2 per hour, so the tank fills in 2 hours. The other answers are wrong because 4.5 hours takes the arithmetic mean of the times, which does not represent the work done together; 9 hours adds the times as if the faucets worked one after the other; 3 hours subtracts the times, which is unrelated to the fill rates."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un grifo llena un tanque por sí solo en 6 horas y otro llena el mismo tanque por sí solo en 3 horas. Si los dos están abiertos al mismo tiempo, ¿en cuántas horas se llena el tanque?",
+          "options": [
+            "4,5 horas",
+            "9 horas",
+            "2 horas",
+            "3 horas"
+          ],
+          "explanation": "En 1 hora los grifos llenan 1/6 y 1/3 del tanque. Juntos llenan 1/6 + 2/6 = 1/2 por hora, así que el tanque se llena en 2 horas. Las demás respuestas son incorrectas porque 4,5 horas aplica la media aritmética de los tiempos, que no representa el trabajo conjunto; 9 horas suma los tiempos como si los grifos funcionaran uno después del otro; 3 horas resta los tiempos, sin relación con las tasas de llenado."
+        }
+      ]
+    },
+    {
+      "question_id": "ccb54bbe-ffe5-ed9e-3ed5-a8c642e2c69a",
+      "source_hash": "2576e3484b477e28f6c0c8547134db32",
+      "subject": "matematica",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Calcule o valor da expressão 48 ÷ 6 + 4 × (7 − 3)².",
+        "options": [
+          "24",
+          "192",
+          "168",
+          "72"
+        ],
+        "explanation": "Ordem de resolução: parênteses, potências, multiplicações e divisões (da esquerda para a direita) e, por fim, somas e subtrações. (7 − 3)² = 16; 48 ÷ 6 = 8; 4 × 16 = 64; 8 + 64 = 72. Por que as demais estão erradas: 192 resulta de somar 8 + 4 antes de multiplicar, resolvendo estritamente da esquerda para a direita; 24 resulta de esquecer de elevar o parêntese ao quadrado; 168 distribui o expoente em 7² − 3², o que não é válido para uma subtração."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Evaluate the expression 48 ÷ 6 + 4 × (7 − 3)².",
+          "options": [
+            "24",
+            "192",
+            "168",
+            "72"
+          ],
+          "explanation": "Evaluate parentheses first, then powers, then multiplication and division (from left to right), and finally addition and subtraction. (7 − 3)² = 16; 48 ÷ 6 = 8; 4 × 16 = 64; 8 + 64 = 72. The other answers are wrong because 192 adds 8 + 4 before multiplying, working strictly from left to right; 24 fails to square the result in parentheses; 168 distributes the exponent as 7² − 3², which is invalid for subtraction."
+        },
+        {
+          "locale": "es",
+          "prompt": "Calcula el valor de la expresión 48 ÷ 6 + 4 × (7 − 3)².",
+          "options": [
+            "24",
+            "192",
+            "168",
+            "72"
+          ],
+          "explanation": "Se resuelven primero los paréntesis, luego las potencias, después las multiplicaciones y divisiones (de izquierda a derecha) y por último las sumas y restas. (7 − 3)² = 16; 48 ÷ 6 = 8; 4 × 16 = 64; 8 + 64 = 72. Las demás respuestas son incorrectas porque 192 suma 8 + 4 antes de multiplicar, al proceder estrictamente de izquierda a derecha; 24 olvida elevar al cuadrado el resultado del paréntesis; 168 distribuye el exponente como 7² − 3², lo que no es válido para una resta."
+        }
+      ]
+    },
+    {
+      "question_id": "cd230187-01dc-28d3-708c-92b1dc1120ed",
+      "source_hash": "015a8d21434d9681f2085a86eabee78a",
+      "subject": "matematica",
+      "correct_index": 0,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Qual das afirmações sobre números reais é verdadeira?",
+        "options": [
+          "A soma de um número racional com um irracional é sempre um número irracional.",
+          "A raiz quadrada de qualquer número natural é um número irracional.",
+          "Todo decimal com infinitas casas decimais é um número irracional.",
+          "O produto de dois números irracionais é sempre um número irracional."
+        ],
+        "explanation": "A soma de um racional r com um irracional s é sempre irracional: se r + s fosse racional q, então s = q − r seria racional, contradição. O produto de dois irracionais pode ser racional, como √2 · √2 = 2, então a afirmação de que ele é sempre irracional falha. Nem toda representação decimal com infinitas casas é de irracional: 0,333... é infinita e vale 1/3. A raiz quadrada de um natural é irracional apenas quando o número não é quadrado perfeito; √9 = 3, por exemplo, é natural."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which statement about real numbers is true?",
+          "options": [
+            "The sum of a rational number and an irrational number is always irrational.",
+            "The square root of any natural number is irrational.",
+            "Any decimal with infinitely many decimal places is irrational.",
+            "The product of two irrational numbers is always irrational."
+          ],
+          "explanation": "The sum of a rational number r and an irrational number s is always irrational. If r + s were rational and equal to q, then s = q − r would be rational, a contradiction. The product of two irrational numbers can be rational, as in √2 · √2 = 2, so the claim that it is always irrational fails. Not every decimal representation with infinitely many decimal places is irrational: 0.333... is infinite and equals 1/3. The square root of a natural number is irrational only when the number is not a perfect square. For example, √9 = 3 is a natural number."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál de las siguientes afirmaciones sobre los números reales es verdadera?",
+          "options": [
+            "La suma de un número racional y uno irracional siempre es un número irracional.",
+            "La raíz cuadrada de cualquier número natural es un número irracional.",
+            "Todo decimal con infinitas cifras decimales es un número irracional.",
+            "El producto de dos números irracionales siempre es un número irracional."
+          ],
+          "explanation": "La suma de un racional r y un irracional s siempre es irracional. Si r + s fuera un racional q, entonces s = q − r sería racional, una contradicción. El producto de dos irracionales puede ser racional, como √2 · √2 = 2, por lo que falla la afirmación de que siempre es irracional. No toda representación decimal con infinitas cifras corresponde a un irracional: 0,333... es infinita y equivale a 1/3. La raíz cuadrada de un número natural es irracional solo cuando ese número no es un cuadrado perfecto. Por ejemplo, √9 = 3 es un número natural."
+        }
+      ]
+    },
+    {
+      "question_id": "ce2702fe-1562-aa3f-c657-fb92b7369f2a",
+      "source_hash": "3a532d2e6ca295b0a8166347cdad833d",
+      "subject": "matematica",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Um técnico anotou o custo de um serviço, em reais, pela expressão 5 + 3 × (12 − 2²) ÷ 4. Seguindo a ordem correta das operações, qual é o valor dessa expressão?",
+        "options": [
+          "80",
+          "11",
+          "29",
+          "16"
+        ],
+        "explanation": "Resolve-se primeiro o parêntese, com potência antes da subtração: 2² = 4 e 12 − 4 = 8. Depois, multiplicação e divisão na ordem em que aparecem: 3 × 8 = 24 e 24 ÷ 4 = 6. Só então a soma: 5 + 6 = 11. O resultado 16 nasce de somar 5 + 3 antes de multiplicar, ignorando que a multiplicação tem prioridade sobre a adição. O resultado 80 vem de calcular (12 − 2)² em vez de 12 − 2². O resultado 29 esquece a divisão por 4 e para em 5 + 24."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A technician recorded the cost of a service, in reais, as 5 + 3 × (12 − 2²) ÷ 4. Using the correct order of operations, what is the value of this expression?",
+          "options": [
+            "80",
+            "11",
+            "29",
+            "16"
+          ],
+          "explanation": "Evaluate the parentheses first, applying the power before subtracting: 2² = 4 and 12 − 4 = 8. Then multiply and divide in the order shown: 3 × 8 = 24 and 24 ÷ 4 = 6. Only then add: 5 + 6 = 11. The result 16 comes from adding 5 + 3 before multiplying, ignoring that multiplication takes precedence over addition. The result 80 comes from evaluating (12 − 2)² in place of 12 − 2². The result 29 omits division by 4 and stops at 5 + 24."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un técnico anotó el costo de un servicio, en reales, mediante la expresión 5 + 3 × (12 − 2²) ÷ 4. ¿Qué valor tiene esta expresión si se sigue el orden correcto de las operaciones?",
+          "options": [
+            "80",
+            "11",
+            "29",
+            "16"
+          ],
+          "explanation": "Se resuelve primero el paréntesis, con la potencia antes de la resta: 2² = 4 y 12 − 4 = 8. Luego se multiplica y divide en el orden en que aparecen las operaciones: 3 × 8 = 24 y 24 ÷ 4 = 6. Solo entonces se suma: 5 + 6 = 11. El resultado 16 surge al sumar 5 + 3 antes de multiplicar, ignorando que la multiplicación tiene prioridad sobre la suma. El resultado 80 proviene de calcular (12 − 2)² en vez de 12 − 2². El resultado 29 omite la división entre 4 y se detiene en 5 + 24."
+        }
+      ]
+    },
+    {
+      "question_id": "fe07fc72-cd58-2573-e98a-cd038f1c6a6c",
+      "source_hash": "0a569df11724d2562e9910c4585ffd18",
+      "subject": "matematica",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Uma conta de energia apresenta consumo de 187 kWh a R$ 0,8765 por kWh. Arredondando o valor ao centavo, com o meio sempre para cima, quanto se paga?",
+        "options": [
+          "R$ 164,56",
+          "R$ 163,91",
+          "R$ 163,90",
+          "R$ 16,39"
+        ],
+        "explanation": "O valor exato é 187 × 0,8765 = 163,9055. Ao arredondar ao centavo, o algarismo seguinte (5) manda arredondar para cima: R$ 163,91. O valor R$ 163,90 trunca o número em vez de arredondar. O valor R$ 164,56 arredonda a tarifa para R$ 0,88 antes de multiplicar, o que distorce o total. O valor R$ 16,39 desloca a vírgula uma casa, trocando a ordem de grandeza."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An electricity bill lists consumption of 187 kWh at R$ 0.8765 per kWh. Rounding to the nearest cent, with halfway values rounded up, how much is payable?",
+          "options": [
+            "R$ 164.56",
+            "R$ 163.91",
+            "R$ 163.90",
+            "R$ 16.39"
+          ],
+          "explanation": "The exact amount is 187 × 0.8765 = 163.9055. When rounding to the nearest cent, the next digit (5) means round up: R$ 163.91. The amount R$ 163.90 truncates rather than rounding. The amount R$ 164.56 rounds the rate to R$ 0.88 before multiplying, which distorts the total. The amount R$ 16.39 shifts the decimal point one place, changing the order of magnitude."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una factura de electricidad registra un consumo de 187 kWh a R$ 0,8765 por kWh. Al redondear al centavo más cercano, con las mitades siempre hacia arriba, ¿cuánto se paga?",
+          "options": [
+            "R$ 164,56",
+            "R$ 163,91",
+            "R$ 163,90",
+            "R$ 16,39"
+          ],
+          "explanation": "El importe exacto es 187 × 0,8765 = 163,9055. Al redondear al centavo más cercano, la cifra siguiente (5) indica que se debe redondear hacia arriba: R$ 163,91. El importe de R$ 163,90 trunca el número en vez de redondearlo. El importe de R$ 164,56 redondea la tarifa a R$ 0,88 antes de multiplicar, lo que distorsiona el total. El importe de R$ 16,39 desplaza la coma decimal una posición y cambia el orden de magnitud."
+        }
+      ]
+    }
+  ]
+}
