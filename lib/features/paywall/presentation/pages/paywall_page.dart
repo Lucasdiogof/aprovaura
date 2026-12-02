@@ -370,34 +370,6 @@ class _PaywallViewState extends State<_PaywallView> {
     }
   }
 
-  // Pix: sheet compacto e reativo ao PaymentsCubit (loader, QR, expirado).
-  void _showPixSheet(BuildContext context, PaymentsCubit cubit) {
-    if (_sheetOpen) return;
-    _sheetOpen = true;
-    WidgetsBinding.instance.addPostFrameCallback((_) async {
-      if (!mounted) return;
-      await showModalBottomSheet<void>(
-        context: context,
-        useRootNavigator: true,
-        isScrollControlled: true,
-        backgroundColor: Colors.transparent,
-        barrierColor: Colors.black.withValues(alpha: 0.35),
-        builder: (_) =>
-            BlocProvider.value(value: cubit, child: const _PixSheet()),
-      );
-      if (!mounted) return;
-      final st = cubit.state;
-      // Sem Pix e sem sucesso (falha ao gerar): volta aos planos, sem fechar a tela.
-      if (st.charge == null) {
-        _sheetOpen = false;
-        _popping = false;
-        setState(() {});
-        return;
-      }
-      _afterSheet(false);
-    });
-  }
-
   // Só fecha a tela (a sessão continua): volta ao que estava ou vai à Home.
   void _close(BuildContext context) =>
       context.canPop() ? context.pop() : context.go('/home');
@@ -491,12 +463,32 @@ class _PaywallViewState extends State<_PaywallView> {
                       !s.pixUnavailable &&
                       _method == 'pix'));
           if (pixFlow) {
-            _showPixSheet(context, context.read<PaymentsCubit>());
+            // Pix é uma tela (QR + código longo): carregando, QR + código ou expirado.
+            final charge = s.charge;
+            final cubit = context.read<PaymentsCubit>();
+            final name = charge?.plan == PayPlan.annual
+                ? t('Premium anual', 'Annual Premium', 'Premium anual')
+                : t('Premium mensal', 'Monthly Premium', 'Premium mensual');
             return PaywallFrame(
-              pose: AurudoPose.thinking,
+              showMark: false,
               showMascot: false,
-              children: const [],
               onClose: () => _close(context),
+              children: [
+                PaywallCard(
+                  child: charge == null
+                      ? const PixLoadingArea()
+                      : PixPaymentPanel(
+                          key: ValueKey(charge.id),
+                          charge: charge,
+                          planName: name,
+                          priceLabel: t.money(charge.amountCents),
+                          onCheck: cubit.checkCharge,
+                          generating: s.phase == PayPhase.purchasing,
+                          onNewCharge: () =>
+                              unawaited(cubit.createCharge(charge.plan, 'pix')),
+                        ),
+                ),
+              ],
             );
           }
           final options = _options(s, t, here);
@@ -1276,72 +1268,4 @@ class _GoToMySubscriptionState extends State<_GoToMySubscription> {
 
   @override
   Widget build(BuildContext context) => const PaywallLoading();
-}
-
-/// Conteúdo do bottom sheet do Pix: carregando, QR + código, ou expirado. Fecha
-/// sozinho quando o Pix some (aprovado/falhou). Mesmo visual do AppInfoBottomSheet.
-class _PixSheet extends StatelessWidget {
-  const _PixSheet();
-
-  @override
-  Widget build(BuildContext context) {
-    final t = PortalStrings.watch(context);
-    return BlocConsumer<PaymentsCubit, PaymentsState>(
-      listenWhen: (a, b) => b.charge == null && b.phase != PayPhase.purchasing,
-      listener: (context, _) => Navigator.of(context).maybePop(),
-      builder: (context, s) {
-        final charge = s.charge;
-        final cubit = context.read<PaymentsCubit>();
-        final Widget body;
-        if (charge == null) {
-          body = const PixLoadingArea();
-        } else {
-          final name = charge.plan == PayPlan.annual
-              ? t('Premium anual', 'Annual Premium', 'Premium anual')
-              : t('Premium mensal', 'Monthly Premium', 'Premium mensual');
-          body = PixPaymentPanel(
-            key: ValueKey(charge.id),
-            charge: charge,
-            planName: name,
-            priceLabel: t.money(charge.amountCents),
-            onCheck: cubit.checkCharge,
-            generating: s.phase == PayPhase.purchasing,
-            onNewCharge: () =>
-                unawaited(cubit.createCharge(charge.plan, 'pix')),
-          );
-        }
-        return Container(
-          width: double.infinity,
-          decoration: BoxDecoration(
-            color: context.colors.surfaceElevated,
-            borderRadius: const BorderRadius.vertical(top: Radius.circular(28)),
-          ),
-          child: SafeArea(
-            top: false,
-            child: SingleChildScrollView(
-              padding: const EdgeInsets.fromLTRB(24, 12, 24, 24),
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Center(
-                    child: Container(
-                      width: 42,
-                      height: 4,
-                      decoration: BoxDecoration(
-                        color: context.colors.border,
-                        borderRadius: BorderRadius.circular(100),
-                      ),
-                    ),
-                  ),
-                  const SizedBox(height: 20),
-                  body,
-                ],
-              ),
-            ),
-          ),
-        );
-      },
-    );
-  }
 }
