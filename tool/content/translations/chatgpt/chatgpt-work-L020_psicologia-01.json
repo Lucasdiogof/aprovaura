@@ -1,0 +1,851 @@
+{
+  "batch_id": "chatgpt-work-L020_psicologia-01",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "count": 20,
+  "translations_count": 40,
+  "questions": [
+    {
+      "question_id": "049f8ad9-40ad-b8ab-77a8-8255b0a772bd",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma aluna foi repreendida injustamente por uma professora de Matemática e, desde então, sente ansiedade diante de qualquer aula de exatas, inclusive Física e Química. No condicionamento clássico, a extensão da resposta a situações semelhantes é a:",
+        "options": [
+          "recuperação espontânea após a extinção",
+          "generalização do estímulo condicionado",
+          "extinção da resposta condicionada",
+          "discriminação entre estímulos"
+        ],
+        "explanation": "Quando a resposta condicionada (ansiedade) surge diante de estímulos semelhantes ao original (outras aulas de exatas), há generalização. A extinção seria o enfraquecimento da resposta quando o estímulo condicionado aparece sem o incondicionado. A discriminação é a resposta apenas ao estímulo original. A recuperação espontânea é o reaparecimento de uma resposta já extinta, que não está descrita no caso."
+      },
+      "source_hash": "edde800fb1b802aa417d8cd2e547d7b9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A student was unfairly reprimanded by a Math teacher and, since then, feels anxiety in any science or math class, including Physics and Chemistry. In classical conditioning, the extension of the response to similar situations is:",
+          "options": [
+            "spontaneous recovery after extinction",
+            "generalization of the conditioned stimulus",
+            "extinction of the conditioned response",
+            "discrimination between stimuli"
+          ],
+          "explanation": "When the conditioned response (anxiety) appears in the presence of stimuli similar to the original (other math and science classes), there is generalization. Extinction would be the weakening of the response when the conditioned stimulus appears without the unconditioned one. Discrimination is responding only to the original stimulus. Spontaneous recovery is the reappearance of an already extinguished response, which is not described in the case."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una estudiante fue reprendida injustamente por una profesora de Matemáticas y, desde entonces, siente ansiedad ante cualquier clase de ciencias exactas, incluidas Física y Química. En el condicionamiento clásico, la extensión de la respuesta a situaciones similares es la",
+          "options": [
+            "recuperación espontánea tras la extinción",
+            "generalización del estímulo condicionado",
+            "extinción de la respuesta condicionada",
+            "discriminación entre estímulos"
+          ],
+          "explanation": "Cuando la respuesta condicionada (ansiedad) aparece ante estímulos similares al original (otras clases de ciencias exactas), se produce generalización. La extinción sería el debilitamiento de la respuesta cuando el estímulo condicionado aparece sin el incondicionado. La discriminación consiste en responder solo al estímulo original. La recuperación espontánea es la reaparición de una respuesta ya extinguida, algo que no se describe en este caso."
+        }
+      ]
+    },
+    {
+      "question_id": "05acf654-32fe-75bc-745a-7e62bef04764",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "No condicionamento operante de Skinner, o reforço positivo é:",
+        "options": [
+          "A retirada de um estímulo aversivo após o comportamento, o que diminui sua probabilidade.",
+          "A associação de um estímulo neutro a um incondicionado, que gera resposta reflexa.",
+          "A apresentação de um estímulo aversivo após o comportamento, o que reduz sua frequência.",
+          "A apresentação de um estímulo agradável após o comportamento, o que aumenta sua frequência."
+        ],
+        "explanation": "No condicionamento operante, o reforço positivo é a apresentação de um estímulo após a resposta, o que aumenta a probabilidade de a resposta ocorrer de novo. A retirada de um aversivo que fortalece a conduta é reforço negativo (e não diminui o comportamento, como diz a opção que fala em retirada de um estímulo aversivo); apresentar um aversivo que reduz a conduta é punição; associar um estímulo neutro a um incondicionado é condicionamento respondente (Pavlov)."
+      },
+      "source_hash": "648049ffb9a23880896434d75682a731",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In Skinner's operant conditioning, positive reinforcement is:",
+          "options": [
+            "The removal of an aversive stimulus after the behavior, which decreases its probability.",
+            "The association of a neutral stimulus with an unconditioned one, which generates a reflex response.",
+            "The presentation of an aversive stimulus after the behavior, which reduces its frequency.",
+            "The presentation of a pleasant stimulus after the behavior, which increases its frequency."
+          ],
+          "explanation": "In operant conditioning, positive reinforcement is the presentation of a stimulus after the response, which increases the probability of the response occurring again. The removal of an aversive stimulus that strengthens the behavior is negative reinforcement (and does not decrease the behavior, as the option about removing an aversive stimulus says); presenting an aversive stimulus that reduces the behavior is punishment; associating a neutral stimulus with an unconditioned one is respondent conditioning (Pavlov)."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el condicionamiento operante de Skinner, el refuerzo positivo es",
+          "options": [
+            "La retirada de un estímulo aversivo tras la conducta, lo que disminuye su probabilidad.",
+            "La asociación de un estímulo neutro con uno incondicionado, lo que genera una respuesta refleja.",
+            "La presentación de un estímulo aversivo tras la conducta, lo que reduce su frecuencia.",
+            "La presentación de un estímulo agradable tras la conducta, lo que aumenta su frecuencia."
+          ],
+          "explanation": "En el condicionamiento operante, el refuerzo positivo consiste en presentar un estímulo después de la respuesta, lo que aumenta la probabilidad de que vuelva a ocurrir. Retirar un estímulo aversivo si eso fortalece la conducta es refuerzo negativo (y no disminuye la conducta, como afirma la opción que menciona esa retirada). Presentar un estímulo aversivo que reduce la conducta es castigo, y asociar un estímulo neutro con uno incondicionado es condicionamiento respondiente (Pavlov)."
+        }
+      ]
+    },
+    {
+      "question_id": "081a61db-15f8-048e-f112-8d5efc6d46ec",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Segundo Maslow, a pirâmide de necessidades, aplicada à escola, sugere que:",
+        "options": [
+          "As necessidades são independentes entre si, de modo que atender uma não afeta as demais.",
+          "Necessidades básicas, como alimentação e segurança, têm prioridade sobre as superiores.",
+          "A motivação do aluno resulta de recompensas externas, como notas e prêmios concedidos.",
+          "A autorrealização deve ser atendida antes das demais necessidades, pois motiva as outras."
+        ],
+        "explanation": "Em Maslow, as necessidades fisiológicas e de segurança têm prioridade sobre estima e autorrealização; um aluno com fome ou sob ameaça terá dificuldade de aprender. A hierarquia não inverte essa ordem (autorrealização não vem antes das demais), não se reduz a recompensas externas e não supõe independência entre os níveis."
+      },
+      "source_hash": "5fe51c1bc616acdaf0fe11631ed9e92c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "According to Maslow, the hierarchy of needs, applied to school, suggests that:",
+          "options": [
+            "Needs are independent of one another, so meeting one does not affect the others.",
+            "Basic needs, such as food and safety, take priority over higher ones.",
+            "Student motivation results from external rewards, such as grades and prizes awarded.",
+            "Self-actualization must be met before the other needs, since it motivates the others."
+          ],
+          "explanation": "In Maslow, physiological and safety needs take priority over esteem and self-actualization; a hungry or threatened student will have difficulty learning. The hierarchy does not reverse this order (self-actualization does not come before the others), is not reduced to external rewards, and does not assume independence between the levels."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según Maslow, la pirámide de necesidades aplicada a la escuela sugiere que",
+          "options": [
+            "Las necesidades son independientes entre sí, de modo que atender una no afecta a las demás.",
+            "Las necesidades básicas, como la alimentación y la seguridad, tienen prioridad sobre las superiores.",
+            "La motivación del estudiante surge de recompensas externas como calificaciones y premios.",
+            "La autorrealización debe atenderse antes que las demás necesidades, pues es la que las motiva."
+          ],
+          "explanation": "Para Maslow, las necesidades fisiológicas y de seguridad tienen prioridad sobre la estima y la autorrealización. Un estudiante que tiene hambre o está amenazado tendrá dificultades para aprender. La jerarquía no invierte ese orden (la autorrealización no va antes que las demás necesidades), no se reduce a recompensas externas y no presupone independencia entre sus niveles."
+        }
+      ]
+    },
+    {
+      "question_id": "121786f9-280a-2353-9e0d-3012c6a6edec",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "A extinção, no modelo operante, ocorre quando:",
+        "options": [
+          "O comportamento surge em situações semelhantes às do treino, mesmo sem reforço nelas.",
+          "O reforço que mantinha o comportamento é suspenso e, com o tempo, sua frequência diminui.",
+          "O reforço passa a ocorrer de modo intermitente, e o comportamento fica mais resistente.",
+          "Uma consequência aversiva passa a seguir o comportamento, que diminui por supressão."
+        ],
+        "explanation": "Extinção é a suspensão do reforço que mantinha a conduta, com queda gradual da frequência (pode haver um surto inicial). Introduzir consequência aversiva é punição, que suprime sob certas condições, mas não é extinção; reforço intermitente torna a resposta mais resistente à extinção; ocorrer em situações semelhantes às do treino é generalização de estímulo."
+      },
+      "source_hash": "44063bdabca61b7ab8de31546e041f95",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Extinction, in the operant model, occurs when:",
+          "options": [
+            "The behavior appears in situations similar to those of training, even without reinforcement in them.",
+            "The reinforcement that maintained the behavior is withdrawn and, over time, its frequency decreases.",
+            "Reinforcement starts to occur intermittently, and the behavior becomes more resistant.",
+            "An aversive consequence starts to follow the behavior, which decreases through suppression."
+          ],
+          "explanation": "Extinction is the withdrawal of the reinforcement that maintained the behavior, with a gradual drop in frequency (there may be an initial burst). Introducing an aversive consequence is punishment, which suppresses under certain conditions, but is not extinction; intermittent reinforcement makes the response more resistant to extinction; occurring in situations similar to those of training is stimulus generalization."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el modelo operante, la extinción ocurre cuando",
+          "options": [
+            "La conducta aparece en situaciones similares a las del entrenamiento, incluso sin refuerzo en ellas.",
+            "Se suspende el refuerzo que mantenía la conducta y, con el tiempo, su frecuencia disminuye.",
+            "El refuerzo pasa a ser intermitente y la conducta se vuelve más resistente.",
+            "Una consecuencia aversiva pasa a seguir a la conducta, que disminuye por supresión."
+          ],
+          "explanation": "La extinción consiste en suspender el refuerzo que mantenía la conducta, tras lo cual su frecuencia baja gradualmente (puede haber un aumento inicial brusco). Introducir una consecuencia aversiva es castigo, que suprime la conducta en ciertas condiciones sin constituir extinción. El refuerzo intermitente hace que la respuesta sea más resistente a la extinción. Si aparece en situaciones similares a las del entrenamiento, se trata de generalización del estímulo."
+        }
+      ]
+    },
+    {
+      "question_id": "14cb2c54-482b-4eb9-0b49-d040cce56a2f",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "De acordo com Csikszentmihalyi, o estado de 'fluxo' (flow) em uma atividade de aprendizagem tende a ocorrer quando:",
+        "options": [
+          "o aluno executa a tarefa movido sobretudo por uma recompensa externa no fim",
+          "o desafio está equilibrado com as habilidades do aluno e há metas claras",
+          "a tarefa é tão fácil que o aluno a executa com muito pouco esforço ou atenção",
+          "a tarefa é tão difícil que supera em muito as habilidades do aluno no momento"
+        ],
+        "explanation": "O fluxo ocorre quando há equilíbrio entre desafio e habilidade, com metas claras e retorno imediato sobre o desempenho; a atenção fica totalmente absorvida. Tarefa fácil demais leva ao tédio. Tarefa muito difícil, à ansiedade. A recompensa externa como motivo principal não caracteriza o fluxo, associado à atividade autotélica, realizada pela própria experiência."
+      },
+      "source_hash": "7d52d2e4297210f7e3b5d564cc29f70d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "According to Csikszentmihalyi, the state of \"flow\" in a learning activity tends to occur when:",
+          "options": [
+            "the student performs the task driven mainly by an external reward at the end",
+            "the challenge is balanced with the student's skills and there are clear goals",
+            "the task is so easy that the student performs it with very little effort or attention",
+            "the task is so difficult that it far exceeds the student's skills at the moment"
+          ],
+          "explanation": "Flow occurs when there is a balance between challenge and skill, with clear goals and immediate feedback on performance; attention becomes fully absorbed. A task that is too easy leads to boredom. A very difficult task, to anxiety. External reward as the main motive does not characterize flow, which is associated with autotelic activity, done for the experience itself."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según Csikszentmihalyi, el estado de \"flujo\" (flow) en una actividad de aprendizaje tiende a ocurrir cuando",
+          "options": [
+            "el estudiante realiza la tarea motivado principalmente por una recompensa externa al final",
+            "el desafío está en equilibrio con las habilidades del estudiante y hay metas claras",
+            "la tarea es tan fácil que el estudiante la realiza con muy poco esfuerzo o atención",
+            "la tarea es tan difícil que supera con creces las habilidades actuales del estudiante"
+          ],
+          "explanation": "El flujo ocurre cuando se equilibran el desafío y la habilidad, con metas claras y retroalimentación inmediata sobre el desempeño. La atención queda totalmente absorbida. Una tarea demasiado fácil genera aburrimiento, y una demasiado difícil, ansiedad. La recompensa externa como motivo principal no caracteriza al flujo, que se asocia a una actividad autotélica realizada por la experiencia misma."
+        }
+      ]
+    },
+    {
+      "question_id": "192a231e-b47b-f43b-f8ab-0525753115e2",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Qual conceito, vinculado à teoria sociointeracionista de Vygotsky, orienta a prática de o professor propor atividades em duplas ou grupos com colegas mais experientes?",
+        "options": [
+          "Reforço diferencial, pela qual os colegas funcionam como fonte constante de recompensa.",
+          "Aprendizagem por descoberta, pela qual o aluno constrói o conhecimento sem intervenção externa.",
+          "Mediação social, pela qual a interação com parceiros mais capazes promove aprendizagens.",
+          "Equilibração, pela qual o aluno resolve sozinho os conflitos cognitivos entre esquemas."
+        ],
+        "explanation": "Para Vygotsky, a interação com parceiros mais capazes funciona como mediação social e promove aprendizagens na zona de desenvolvimento proximal. A equilibração é conceito de Piaget e foca a resolução individual de conflitos cognitivos; a descoberta sem intervenção externa ignora a mediação; e o reforço diferencial é conceito comportamental que não explica o trabalho cooperativo."
+      },
+      "source_hash": "60a4400f37079988bf8990688713b26f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which concept, linked to Vygotsky's sociointeractionist theory, guides the practice of the teacher proposing activities in pairs or groups with more experienced peers?",
+          "options": [
+            "Differential reinforcement, whereby peers act as a constant source of reward.",
+            "Discovery learning, whereby the student builds knowledge without external intervention.",
+            "Social mediation, whereby interaction with more capable partners promotes learning.",
+            "Equilibration, whereby the student resolves cognitive conflicts between schemas alone."
+          ],
+          "explanation": "For Vygotsky, interaction with more capable partners works as social mediation and promotes learning in the zone of proximal development. Equilibration is a Piagetian concept and focuses on the individual resolution of cognitive conflicts; discovery without external intervention ignores mediation; and differential reinforcement is a behavioral concept that does not explain cooperative work."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué concepto, vinculado a la teoría sociointeraccionista de Vygotsky, orienta la práctica de proponer actividades en parejas o grupos con compañeros más experimentados?",
+          "options": [
+            "Refuerzo diferencial, por el que los compañeros actúan como fuente constante de recompensa.",
+            "Aprendizaje por descubrimiento, por el que el estudiante construye conocimiento sin intervención externa.",
+            "Mediación social, por la que interactuar con compañeros más capaces promueve aprendizajes.",
+            "Equilibración, por la que el estudiante resuelve por sí solo los conflictos cognitivos entre esquemas."
+          ],
+          "explanation": "Para Vygotsky, la interacción con compañeros más capaces sirve como mediación social y promueve el aprendizaje en la zona de desarrollo próximo. La equilibración es un concepto de Piaget centrado en la resolución individual de conflictos cognitivos. El descubrimiento sin intervención externa ignora la mediación. El refuerzo diferencial es un concepto conductual que no explica el trabajo cooperativo."
+        }
+      ]
+    },
+    {
+      "question_id": "27426d14-91db-7dd8-9d41-979a0eb14c34",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma aluna interrompe a leitura, percebe que não entendeu um parágrafo e o relê usando outra estratégia. Esse comportamento exemplifica, segundo Flavell:",
+        "options": [
+          "metacognição, que envolve monitorar e regular a própria compreensão",
+          "condicionamento clássico, em que uma resposta é eliciada automaticamente",
+          "reforço negativo, em que um estímulo é retirado para aumentar a resposta",
+          "aprendizagem vicária, em que se copia a conduta de um modelo"
+        ],
+        "explanation": "A metacognição é o conhecimento e o controle que a pessoa tem sobre os próprios processos cognitivos: perceber que não compreendeu e escolher outra estratégia é monitoramento e regulação. O condicionamento clássico é automático, sem tal controle. O reforço negativo envolve a retirada de estímulo aversivo, ausente aqui. A aprendizagem vicária supõe observar um modelo, o que o caso não descreve."
+      },
+      "source_hash": "1e9463c6d6bc55904733283b4378dab8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A student stops reading, realizes she did not understand a paragraph, and rereads it using another strategy. According to Flavell, this behavior exemplifies:",
+          "options": [
+            "metacognition, which involves monitoring and regulating one's own comprehension",
+            "classical conditioning, in which a response is elicited automatically",
+            "negative reinforcement, in which a stimulus is removed to increase the response",
+            "vicarious learning, in which the behavior of a model is copied"
+          ],
+          "explanation": "Metacognition is the knowledge and control a person has over their own cognitive processes: realizing one has not understood and choosing another strategy is monitoring and regulation. Classical conditioning is automatic, without such control. Negative reinforcement involves the removal of an aversive stimulus, absent here. Vicarious learning presupposes observing a model, which the case does not describe."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una estudiante interrumpe la lectura, advierte que no entendió un párrafo y lo vuelve a leer con otra estrategia. Según Flavell, esta conducta ejemplifica",
+          "options": [
+            "la metacognición, que implica supervisar y regular la propia comprensión",
+            "el condicionamiento clásico, en el que se provoca una respuesta de manera automática",
+            "el refuerzo negativo, en el que se retira un estímulo para aumentar la respuesta",
+            "el aprendizaje vicario, en el que se copia la conducta de un modelo"
+          ],
+          "explanation": "La metacognición es el conocimiento y el control que una persona tiene sobre sus propios procesos cognitivos. Darse cuenta de que no entendió y elegir otra estrategia supone supervisar y regular esos procesos. El condicionamiento clásico es automático y carece de ese control. El refuerzo negativo implica retirar un estímulo aversivo, que aquí no existe. El aprendizaje vicario supone observar un modelo, algo que el caso no describe."
+        }
+      ]
+    },
+    {
+      "question_id": "2aa3f631-cf3a-841f-26eb-a81b8e529688",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Pavlov, no condicionamento clássico, mostrou que:",
+        "options": [
+          "Um estímulo neutro pareado a um incondicionado passa a eliciar a resposta.",
+          "Um comportamento aumenta de frequência quando seguido de consequência agradável.",
+          "O sujeito aprende por insight, reorganizando percepções ao compreender a situação.",
+          "O conhecimento é construído por assimilação e acomodação em estágios sucessivos."
+        ],
+        "explanation": "No condicionamento clássico, o estímulo neutro pareado ao incondicionado torna-se condicionado. Aumento de comportamento por consequência é operante (Skinner); insight é Gestalt; assimilação e acomodação são de Piaget."
+      },
+      "source_hash": "dc34f0a7f0b7ead21f2bf8c60548bd82",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Pavlov, in classical conditioning, showed that:",
+          "options": [
+            "A neutral stimulus paired with an unconditioned one comes to elicit the response.",
+            "A behavior increases in frequency when followed by a pleasant consequence.",
+            "The subject learns by insight, reorganizing perceptions upon understanding the situation.",
+            "Knowledge is constructed through assimilation and accommodation in successive stages."
+          ],
+          "explanation": "In classical conditioning, the neutral stimulus paired with the unconditioned one becomes conditioned. An increase in behavior due to a consequence is operant (Skinner); insight is Gestalt; assimilation and accommodation are from Piaget."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el condicionamiento clásico, Pavlov demostró que",
+          "options": [
+            "Un estímulo neutro emparejado con uno incondicionado pasa a provocar la respuesta.",
+            "Una conducta aumenta de frecuencia cuando va seguida de una consecuencia agradable.",
+            "La persona aprende por insight, reorganizando sus percepciones al comprender la situación.",
+            "El conocimiento se construye mediante asimilación y acomodación en etapas sucesivas."
+          ],
+          "explanation": "En el condicionamiento clásico, el estímulo neutro emparejado con el incondicionado se convierte en condicionado. El aumento de una conducta a raíz de una consecuencia es operante (Skinner). El insight pertenece a la Gestalt, y la asimilación y la acomodación son de Piaget."
+        }
+      ]
+    },
+    {
+      "question_id": "334adb85-c865-8ad6-ff48-93929d642a50",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um professor avalia que a turma ainda não domina o conteúdo A, pré-requisito do conteúdo B, e decide retomar A com atividades que conectem os dois. Em termos de Ausubel, essa decisão se justifica porque:",
+        "options": [
+          "a aprendizagem ocorre de modo independente da estrutura cognitiva do aluno",
+          "a motivação do aluno substitui a necessidade de conhecimentos prévios sobre o assunto novo",
+          "o que o aluno já sabe é o fator mais importante para aprender novos conteúdos",
+          "o conteúdo B pode ser aprendido sem relação com A, desde que memorizado"
+        ],
+        "explanation": "Ausubel afirma que o fator isolado mais importante na aprendizagem é aquilo que o aluno já sabe; sem subsunçores adequados (o conteúdo A), o novo conteúdo (B) tende a ser memorizado mecanicamente. A ideia de memorizar sem relacionar leva à aprendizagem mecânica. A independência da estrutura cognitiva contradiz a teoria. A motivação é importante, mas não substitui a base conceitual."
+      },
+      "source_hash": "99627a8b6837d40fde1b9e6b9be090a8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A teacher assesses that the class has not yet mastered content A, a prerequisite for content B, and decides to revisit A with activities that connect the two. In Ausubel's terms, this decision is justified because:",
+          "options": [
+            "learning occurs independently of the student's cognitive structure",
+            "the student's motivation replaces the need for prior knowledge about the new subject",
+            "what the student already knows is the most important factor for learning new content",
+            "content B can be learned without relation to A, as long as it is memorized"
+          ],
+          "explanation": "Ausubel states that the single most important factor in learning is what the student already knows; without adequate subsumers (content A), the new content (B) tends to be memorized mechanically. The idea of memorizing without relating leads to rote learning. Independence from the cognitive structure contradicts the theory. Motivation is important, but does not replace the conceptual base."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un profesor considera que la clase todavía no domina el contenido A, requisito previo del contenido B, y decide retomar A con actividades que conecten ambos. Según Ausubel, esta decisión se justifica porque",
+          "options": [
+            "el aprendizaje se produce independientemente de la estructura cognitiva del estudiante",
+            "la motivación del estudiante sustituye la necesidad de conocimientos previos sobre el tema nuevo",
+            "lo que el estudiante ya sabe es el factor más importante para aprender contenidos nuevos",
+            "el contenido B se puede aprender sin relación con A, siempre que se memorice"
+          ],
+          "explanation": "Ausubel afirma que el factor aislado más importante para aprender es aquello que el estudiante ya sabe. Sin subsumidores adecuados (el contenido A), el nuevo contenido (B) tiende a memorizarse mecánicamente. Memorizar sin establecer relaciones lleva al aprendizaje mecánico. La independencia de la estructura cognitiva contradice la teoría. La motivación es importante, pero no sustituye la base conceptual."
+        }
+      ]
+    },
+    {
+      "question_id": "36089830-d479-51c1-0181-9d93c743a30f",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Ao revisar um tema, uma professora parte de um conceito geral e, em seguida, o detalha em ideias mais específicas, mostrando depois como as ideias se relacionam entre si. Em Ausubel, esses movimentos correspondem, respectivamente, a:",
+        "options": [
+          "assimilação e acomodação, nos termos da equilibração",
+          "reforço contínuo e extinção gradual do comportamento aprendido",
+          "modelagem e encadeamento de respostas por reforço",
+          "diferenciação progressiva e reconciliação integradora"
+        ],
+        "explanation": "Na diferenciação progressiva, parte-se de ideias gerais e inclusivas para as específicas; na reconciliação integradora, exploram-se semelhanças e diferenças entre conceitos, resolvendo contradições aparentes. Reforço contínuo e extinção são termos do condicionamento operante. Assimilação e acomodação pertencem a Piaget. Modelagem e encadeamento são procedimentos de Skinner, sem relação com a organização do conteúdo."
+      },
+      "source_hash": "f9501aafe13063522f1c7f4c0ff3be5e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "When reviewing a topic, a teacher starts from a general concept and then breaks it down into more specific ideas, afterwards showing how the ideas relate to one another. In Ausubel, these moves correspond, respectively, to:",
+          "options": [
+            "assimilation and accommodation, in terms of equilibration",
+            "continuous reinforcement and gradual extinction of the learned behavior",
+            "shaping and chaining of responses through reinforcement",
+            "progressive differentiation and integrative reconciliation"
+          ],
+          "explanation": "In progressive differentiation, one moves from general, inclusive ideas to specific ones; in integrative reconciliation, similarities and differences between concepts are explored, resolving apparent contradictions. Continuous reinforcement and extinction are terms of operant conditioning. Assimilation and accommodation belong to Piaget. Shaping and chaining are Skinner's procedures, unrelated to the organization of content."
+        },
+        {
+          "locale": "es",
+          "prompt": "Al repasar un tema, una profesora parte de un concepto general y luego lo desglosa en ideas más específicas, para mostrar después cómo se relacionan entre sí. En Ausubel, estas acciones corresponden, respectivamente, a",
+          "options": [
+            "la asimilación y la acomodación, en el marco de la equilibración",
+            "el refuerzo continuo y la extinción gradual de la conducta aprendida",
+            "el moldeamiento y el encadenamiento de respuestas por medio del refuerzo",
+            "la diferenciación progresiva y la reconciliación integradora"
+          ],
+          "explanation": "En la diferenciación progresiva se parte de ideas generales e inclusivas y se avanza hacia las específicas. En la reconciliación integradora se exploran las semejanzas y diferencias entre conceptos y se resuelven contradicciones aparentes. El refuerzo continuo y la extinción son términos del condicionamiento operante. La asimilación y la acomodación pertenecen a Piaget. El moldeamiento y el encadenamiento son procedimientos de Skinner sin relación con la organización del contenido."
+        }
+      ]
+    },
+    {
+      "question_id": "36921f4a-916d-8734-a8fc-0c2b434054ad",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Na teoria da autodeterminação, as três necessidades psicológicas básicas cuja satisfação favorece a motivação autônoma são:",
+        "options": [
+          "autonomia, competência e pertencimento",
+          "atenção, retenção e reprodução motora",
+          "segurança, estima e autorrealização",
+          "poder, status e reconhecimento social"
+        ],
+        "explanation": "Deci e Ryan propõem que autonomia, competência e vínculo/pertencimento são necessidades básicas cuja satisfação sustenta a motivação autônoma. Poder, status e reconhecimento lembram motivações sociais de outras teorias. Segurança, estima e autorrealização compõem níveis da hierarquia de Maslow. Atenção, retenção e reprodução são processos da aprendizagem observacional de Bandura."
+      },
+      "source_hash": "f3929b6891b01e769f6686aca800d4e1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In self-determination theory, the three basic psychological needs whose satisfaction fosters autonomous motivation are:",
+          "options": [
+            "autonomy, competence, and relatedness",
+            "attention, retention, and motor reproduction",
+            "safety, esteem, and self-actualization",
+            "power, status, and social recognition"
+          ],
+          "explanation": "Deci and Ryan propose that autonomy, competence, and relatedness/belonging are basic needs whose satisfaction sustains autonomous motivation. Power, status, and recognition are reminiscent of social motivations from other theories. Safety, esteem, and self-actualization make up levels of Maslow's hierarchy. Attention, retention, and reproduction are processes of Bandura's observational learning."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la teoría de la autodeterminación, las tres necesidades psicológicas básicas cuya satisfacción favorece la motivación autónoma son",
+          "options": [
+            "autonomía, competencia y pertenencia",
+            "atención, retención y reproducción motora",
+            "seguridad, estima y autorrealización",
+            "poder, estatus y reconocimiento social"
+          ],
+          "explanation": "Deci y Ryan proponen que la autonomía, la competencia y la vinculación o pertenencia son necesidades básicas cuya satisfacción sustenta la motivación autónoma. El poder, el estatus y el reconocimiento se asemejan a motivos sociales de otras teorías. La seguridad, la estima y la autorrealización forman parte de los niveles de la jerarquía de Maslow. La atención, la retención y la reproducción son procesos del aprendizaje por observación de Bandura."
+        }
+      ]
+    },
+    {
+      "question_id": "4c127a41-3102-ab0e-66dc-6b40ef5b9798",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Para ensinar o conceito de frações, a professora usa primeiro pedaços de papel que as crianças manipulam, depois desenhos de círculos divididos e, por fim, a notação numérica. Essa sequência corresponde, na teoria de Bruner, aos modos de representação:",
+        "options": [
+          "reflexo, hábito e insight",
+          "enativo, icônico e simbólico",
+          "pré-operatório, concreto e formal",
+          "simbólico, icônico e enativo"
+        ],
+        "explanation": "Bruner descreve três modos de representar o conhecimento: enativo (pela ação), icônico (por imagens) e simbólico (por linguagem e notações). A sequência da professora percorre exatamente essa ordem. A ordem inversa não é a que ela usa. Pré-operatório, concreto e formal são períodos de Piaget. Reflexo, hábito e insight não formam uma tríade de Bruner."
+      },
+      "source_hash": "37244ac663c1b53fc05cb6183539dabc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "To teach the concept of fractions, the teacher first uses pieces of paper that the children handle, then drawings of divided circles, and finally numerical notation. In Bruner's theory, this sequence corresponds to the modes of representation:",
+          "options": [
+            "reflex, habit, and insight",
+            "enactive, iconic, and symbolic",
+            "preoperational, concrete, and formal",
+            "symbolic, iconic, and enactive"
+          ],
+          "explanation": "Bruner describes three modes of representing knowledge: enactive (through action), iconic (through images), and symbolic (through language and notations). The teacher's sequence follows exactly this order. The reverse order is not the one she uses. Preoperational, concrete, and formal are Piaget's periods. Reflex, habit, and insight do not form a Bruner triad."
+        },
+        {
+          "locale": "es",
+          "prompt": "Para enseñar el concepto de fracciones, la profesora utiliza primero trozos de papel que los niños manipulan, después dibujos de círculos divididos y, finalmente, la notación numérica. Según la teoría de Bruner, esta secuencia corresponde a los modos de representación",
+          "options": [
+            "reflejo, hábito e insight",
+            "enactivo, icónico y simbólico",
+            "preoperatorio, concreto y formal",
+            "simbólico, icónico y enactivo"
+          ],
+          "explanation": "Bruner describe tres modos de representar el conocimiento: enactivo (por medio de la acción), icónico (mediante imágenes) y simbólico (mediante el lenguaje y las notaciones). La secuencia de la profesora sigue exactamente ese orden. Ella no usa el orden inverso. Preoperatorio, concreto y formal son períodos de Piaget. Reflejo, hábito e insight no constituyen una tríada de Bruner."
+        }
+      ]
+    },
+    {
+      "question_id": "55b43d61-9d8f-fef1-625c-3e5d3a73c6b8",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma professora relata que seus alunos só fazem as tarefas quando prometidos pontos, e que, ao suspender a recompensa, o interesse espontâneo diminuiu. Segundo a literatura sobre motivação, isso ilustra o risco de:",
+        "options": [
+          "o reforço intermitente eliminar o hábito de estudar dos alunos em geral",
+          "a recompensa externa minar a motivação intrínseca quando percebida como controle",
+          "o aluno desenvolver mentalidade de crescimento por causa dos pontos recebidos a cada tarefa",
+          "a motivação intrínseca crescer sempre que há recompensa material oferecida"
+        ],
+        "explanation": "Pesquisas como as da teoria da autodeterminação mostram que recompensas percebidas como controle podem reduzir o interesse intrínseco por uma tarefa, deslocando o motivo para o prêmio. Dizer que a recompensa aumenta sempre a motivação intrínseca contraria esses achados. O reforço intermitente não eliminaria o hábito. A mentalidade de crescimento não é consequência de pontos e se liga ao valor do esforço."
+      },
+      "source_hash": "2f281e906fed45c7652823a91875702b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A teacher reports that her students only do assignments when promised points, and that, when the reward was suspended, spontaneous interest decreased. According to the literature on motivation, this illustrates the risk of:",
+          "options": [
+            "intermittent reinforcement eliminating the students' study habit in general",
+            "external reward undermining intrinsic motivation when perceived as control",
+            "the student developing a growth mindset because of the points received for each task",
+            "intrinsic motivation always growing whenever a material reward is offered"
+          ],
+          "explanation": "Research such as that of self-determination theory shows that rewards perceived as control can reduce intrinsic interest in a task, shifting the motive to the prize. Saying that reward always increases intrinsic motivation contradicts these findings. Intermittent reinforcement would not eliminate the habit. A growth mindset is not a consequence of points and is linked to the value of effort."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una profesora cuenta que sus estudiantes solo hacen las tareas cuando se les prometen puntos y que, al suspender la recompensa, disminuyó el interés espontáneo. Según la literatura sobre motivación, esto ilustra el riesgo de que",
+          "options": [
+            "el refuerzo intermitente elimine el hábito de estudiar del conjunto de los estudiantes",
+            "la recompensa externa debilite la motivación intrínseca cuando se percibe como una forma de control",
+            "el estudiante desarrolle una mentalidad de crecimiento por los puntos recibidos en cada tarea",
+            "la motivación intrínseca aumente cada vez que se ofrece una recompensa material"
+          ],
+          "explanation": "Investigaciones como las de la teoría de la autodeterminación muestran que las recompensas percibidas como una forma de control pueden reducir el interés intrínseco por una tarea y desplazar la motivación hacia el premio. Afirmar que una recompensa siempre aumenta la motivación intrínseca contradice estos hallazgos. El refuerzo intermitente no eliminaría el hábito. La mentalidad de crecimiento no surge de los puntos y se vincula al valor del esfuerzo."
+        }
+      ]
+    },
+    {
+      "question_id": "58fc18ef-2bc0-e508-e8fc-bf26992a246e",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Os organizadores prévios, propostos por Ausubel, têm a função de:",
+        "options": [
+          "Revisar, ao final da unidade, os conteúdos já estudados para consolidá-los na memória.",
+          "Servir de ponte cognitiva entre o que o aluno já sabe e o conteúdo novo a aprender.",
+          "Reforçar respostas corretas logo após sua emissão, fixando o comportamento desejado.",
+          "Resumir o conteúdo principal em tópicos que dispensem a leitura posterior do material."
+        ],
+        "explanation": "Organizadores prévios são materiais introdutórios mais gerais, apresentados antes do conteúdo, que ativam e conectam os subsunçores do aluno ao novo conteúdo, funcionando como ponte cognitiva. Não são revisão final (vêm antes, não depois), não são reforço operante de respostas e não substituem o conteúdo principal por resumos."
+      },
+      "source_hash": "1cd70f223f12e81968b0281f720c1e0f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Advance organizers, proposed by Ausubel, have the function of:",
+          "options": [
+            "Reviewing, at the end of the unit, the content already studied to consolidate it in memory.",
+            "Serving as a cognitive bridge between what the student already knows and the new content to be learned.",
+            "Reinforcing correct responses right after they are emitted, fixing the desired behavior.",
+            "Summarizing the main content in topics that make later reading of the material unnecessary."
+          ],
+          "explanation": "Advance organizers are more general introductory materials, presented before the content, that activate and connect the student's subsumers to the new content, working as a cognitive bridge. They are not a final review (they come before, not after), they are not operant reinforcement of responses, and they do not replace the main content with summaries."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los organizadores previos propuestos por Ausubel tienen la función de",
+          "options": [
+            "Repasar los contenidos ya estudiados al final de la unidad para consolidarlos en la memoria.",
+            "Servir de puente cognitivo entre lo que el estudiante ya sabe y el contenido nuevo por aprender.",
+            "Reforzar las respuestas correctas justo después de que se emitan, afianzando la conducta deseada.",
+            "Resumir el contenido principal en puntos que vuelvan innecesaria la lectura posterior del material."
+          ],
+          "explanation": "Los organizadores previos son materiales introductorios más generales que se presentan antes del contenido y que activan y conectan los subsumidores del estudiante con los contenidos nuevos, actuando como puente cognitivo. No constituyen un repaso final (van antes, no después) ni un refuerzo operante de respuestas, y no sustituyen el contenido principal por resúmenes."
+        }
+      ]
+    },
+    {
+      "question_id": "61221fcd-ff66-915b-7b24-034c375bcf07",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Para a Gestalt, a aprendizagem por insight ocorre quando:",
+        "options": [
+          "O sujeito tenta respostas ao acaso até acertar, fixando a que produz efeito satisfatório.",
+          "O sujeito reorganiza de súbito sua percepção do problema e compreende a solução.",
+          "O sujeito imita um modelo observado e reproduz depois seu comportamento.",
+          "O sujeito associa repetidamente um estímulo neutro a um estímulo incondicionado."
+        ],
+        "explanation": "Insight é a reestruturação súbita do campo perceptual, que revela a relação entre meios e fins e leva à solução (Köhler). Tentar respostas ao acaso e fixar a que satisfaz é ensaio e erro, da tradição de Thorndike; imitar um modelo observado é aprendizagem por observação, de Bandura; associar estímulo neutro a incondicionado é condicionamento respondente, de Pavlov."
+      },
+      "source_hash": "c94bd053ff35edcf846e88a1f831f051",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "For Gestalt, learning by insight occurs when:",
+          "options": [
+            "The subject tries responses at random until getting it right, fixing the one that produces a satisfactory effect.",
+            "The subject suddenly reorganizes their perception of the problem and understands the solution.",
+            "The subject imitates an observed model and later reproduces its behavior.",
+            "The subject repeatedly associates a neutral stimulus with an unconditioned stimulus."
+          ],
+          "explanation": "Insight is the sudden restructuring of the perceptual field, which reveals the relationship between means and ends and leads to the solution (Köhler). Trying responses at random and fixing the one that satisfies is trial and error, from Thorndike's tradition; imitating an observed model is observational learning, from Bandura; associating a neutral stimulus with an unconditioned one is respondent conditioning, from Pavlov."
+        },
+        {
+          "locale": "es",
+          "prompt": "Para la Gestalt, el aprendizaje por insight se produce cuando",
+          "options": [
+            "La persona prueba respuestas al azar hasta acertar y afianza la que produce un efecto satisfactorio.",
+            "La persona reorganiza de repente su percepción del problema y comprende la solución.",
+            "La persona imita un modelo observado y reproduce después su conducta.",
+            "La persona asocia repetidamente un estímulo neutro con uno incondicionado."
+          ],
+          "explanation": "El insight es la reestructuración repentina del campo perceptivo, que revela la relación entre medios y fines y conduce a la solución (Köhler). Probar respuestas al azar y afianzar la que resulta satisfactoria es ensayo y error, de la tradición de Thorndike. Imitar un modelo observado es aprendizaje por observación, de Bandura. Asociar un estímulo neutro con uno incondicionado es condicionamiento respondiente, de Pavlov."
+        }
+      ]
+    },
+    {
+      "question_id": "68d2d726-0b52-2d17-cf3a-eae4fd96efab",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A autoeficácia, conceito de Bandura, refere-se:",
+        "options": [
+          "À quantidade de reforços recebidos do ambiente em determinada tarefa.",
+          "Ao nível real de inteligência da pessoa, medido por testes padronizados.",
+          "À avaliação que o professor faz do desempenho do aluno ao final do ano letivo.",
+          "À crença pessoal na própria capacidade de executar ações para atingir resultados."
+        ],
+        "explanation": "Autoeficácia é percepção subjetiva de capacidade e influencia escolha de tarefas, esforço e persistência. Não equivale a QI medido, a volume de reforços nem à avaliação docente, embora experiências de êxito e feedback possam alimentá-la."
+      },
+      "source_hash": "4e973753947b856ff85380488417e4a6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Self-efficacy, Bandura's concept, refers:",
+          "options": [
+            "To the amount of reinforcement received from the environment in a given task.",
+            "To the person's actual level of intelligence, measured by standardized tests.",
+            "To the teacher's assessment of the student's performance at the end of the school year.",
+            "To the personal belief in one's own ability to carry out actions to achieve results."
+          ],
+          "explanation": "Self-efficacy is a subjective perception of capability and influences task choice, effort, and persistence. It is not equivalent to measured IQ, to the amount of reinforcement, or to the teacher's assessment, although experiences of success and feedback can feed it."
+        },
+        {
+          "locale": "es",
+          "prompt": "La autoeficacia, concepto de Bandura, se refiere",
+          "options": [
+            "A la cantidad de refuerzos recibidos del entorno en una tarea determinada.",
+            "Al nivel real de inteligencia de la persona, medido mediante pruebas estandarizadas.",
+            "A la evaluación que hace el profesor del desempeño del estudiante al final del año escolar.",
+            "A la creencia personal en la propia capacidad para llevar a cabo acciones que permitan lograr resultados."
+          ],
+          "explanation": "La autoeficacia es una percepción subjetiva de la capacidad e influye en la elección de tareas, el esfuerzo y la persistencia. No equivale al CI medido, a la cantidad de refuerzos ni a la evaluación del profesor, aunque las experiencias de éxito y la retroalimentación pueden fortalecerla."
+        }
+      ]
+    },
+    {
+      "question_id": "68ea3977-1fc4-7261-a001-5e54fa6e6542",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em uma turma, um aluno atribui seu êxito na prova à sorte. Na classificação de Weiner (locus, estabilidade e controlabilidade), a sorte é uma causa:",
+        "options": [
+          "externa, estável e controlável",
+          "externa, instável e incontrolável",
+          "interna, instável e controlável",
+          "interna, estável e controlável"
+        ],
+        "explanation": "A sorte é percebida como fora da pessoa (externa), que varia de uma ocasião para outra (instável) e que o aluno não consegue dirigir (incontrolável). Esse padrão enfraquece a motivação para estudar, pois o resultado não depende do esforço. As demais combinações atribuem à sorte propriedades que ela não tem: ser interna, estável ou controlável pelo aluno."
+      },
+      "source_hash": "57b6b193e73c793ba721762fe27a204c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a class, a student attributes his success on the test to luck. In Weiner's classification (locus, stability, and controllability), luck is a cause that is:",
+          "options": [
+            "external, stable, and controllable",
+            "external, unstable, and uncontrollable",
+            "internal, unstable, and controllable",
+            "internal, stable, and controllable"
+          ],
+          "explanation": "Luck is perceived as outside the person (external), varying from one occasion to another (unstable), and something the student cannot direct (uncontrollable). This pattern weakens the motivation to study, since the result does not depend on effort. The other combinations attribute to luck properties it does not have: being internal, stable, or controllable by the student."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una clase, un estudiante atribuye a la suerte su éxito en una prueba. En la clasificación de Weiner (locus, estabilidad y controlabilidad), la suerte es una causa",
+          "options": [
+            "externa, estable y controlable",
+            "externa, inestable e incontrolable",
+            "interna, inestable y controlable",
+            "interna, estable y controlable"
+          ],
+          "explanation": "La suerte se percibe como ajena a la persona (externa), variable de una ocasión a otra (inestable) y fuera del control del estudiante (incontrolable). Este patrón debilita la motivación para estudiar, pues el resultado no depende del esfuerzo. Las demás combinaciones atribuyen a la suerte propiedades que no tiene: ser interna, estable o controlable por el estudiante."
+        }
+      ]
+    },
+    {
+      "question_id": "6eefe629-7813-12fc-f7b4-03cd875c6086",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um aluno percebe, na atividade proposta pela professora, que a regra que usava para resolver problemas leva a um resultado diferente do observado na prática. A professora aproveita essa contradição para que ele reorganize o que pensava. Essa estratégia se apoia, na perspectiva piagetiana de aprendizagem, no:",
+        "options": [
+          "reforço positivo, que aumenta a frequência das respostas consideradas corretas",
+          "condicionamento de reflexos, que associa estímulos de modo automático",
+          "modelo de observação, que baseia a aprendizagem na imitação de colegas",
+          "conflito cognitivo, que gera desequilíbrio e a reorganização dos esquemas"
+        ],
+        "explanation": "Na visão piagetiana, a aprendizagem avança quando o sujeito percebe a insuficiência de seu esquema (conflito cognitivo), o que gera desequilíbrio e busca por nova equilibração. O reforço positivo e o condicionamento de reflexos são conceitos behavioristas, e não exploram a contradição interna do pensamento. O modelo de observação refere-se à imitação, que é central em Bandura e não em Piaget."
+      },
+      "source_hash": "d4136d5befb1123bda4c2857c7871857",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A student realizes, in the activity proposed by the teacher, that the rule he used to solve problems leads to a result different from what is observed in practice. The teacher takes advantage of this contradiction so that he reorganizes what he thought. From the Piagetian perspective on learning, this strategy relies on:",
+          "options": [
+            "positive reinforcement, which increases the frequency of responses considered correct",
+            "reflex conditioning, which associates stimuli automatically",
+            "the observation model, which bases learning on imitating peers",
+            "cognitive conflict, which generates disequilibrium and the reorganization of schemas"
+          ],
+          "explanation": "In the Piagetian view, learning advances when the subject perceives the inadequacy of their schema (cognitive conflict), which generates disequilibrium and a search for new equilibration. Positive reinforcement and reflex conditioning are behaviorist concepts and do not explore the internal contradiction of thought. The observation model refers to imitation, which is central in Bandura, not in Piaget."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una actividad propuesta por su profesora, un estudiante advierte que la regla con la que resolvía los problemas conduce a un resultado distinto del observado en la práctica. La profesora aprovecha la contradicción para que él reorganice lo que pensaba. Desde la perspectiva piagetiana del aprendizaje, esta estrategia se apoya en",
+          "options": [
+            "el refuerzo positivo, que aumenta la frecuencia de las respuestas consideradas correctas",
+            "el condicionamiento de reflejos, que asocia estímulos de manera automática",
+            "el modelo de observación, que basa el aprendizaje en la imitación de los compañeros",
+            "el conflicto cognitivo, que genera desequilibrio y la reorganización de los esquemas"
+          ],
+          "explanation": "Según Piaget, el aprendizaje avanza cuando la persona advierte que sus esquemas no bastan (conflicto cognitivo), lo que genera desequilibrio y la búsqueda de una nueva equilibración. El refuerzo positivo y el condicionamiento de reflejos son conceptos conductistas y no exploran la contradicción interna del pensamiento. El modelo de observación remite a la imitación, que ocupa un lugar central en Bandura y no en Piaget."
+        }
+      ]
+    },
+    {
+      "question_id": "6fc63f2e-00ab-5928-5ef1-115ba851f0b8",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um estudante com mentalidade de crescimento (Dweck) tende a interpretar um erro como:",
+        "options": [
+          "Sinal de que sua capacidade nessa disciplina é limitada e de que insistir tem pouco efeito.",
+          "Resultado de azar na prova, sem relação com o esforço dedicado nem com as estratégias usadas.",
+          "Informação útil sobre o que ajustar nas estratégias de estudo e oportunidade de aprender.",
+          "Falha a ser evitada ou escondida, para não ser comparado desfavoravelmente com os colegas."
+        ],
+        "explanation": "A mentalidade de crescimento (Dweck) vê a inteligência como maleável e o erro como informação para ajustar o estudo. A mentalidade fixa interpreta o erro como prova de capacidade limitada; esconder o erro por medo de comparação ou atribuí-lo ao azar afasta o aluno da análise de suas estratégias e, portanto, da aprendizagem."
+      },
+      "source_hash": "fa05b034d7a19173cc1e93c959666e05",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A student with a growth mindset (Dweck) tends to interpret a mistake as:",
+          "options": [
+            "A sign that their ability in this subject is limited and that persisting has little effect.",
+            "The result of bad luck on the test, unrelated to the effort devoted or the strategies used.",
+            "Useful information about what to adjust in their study strategies and an opportunity to learn.",
+            "A failure to be avoided or hidden, so as not to be compared unfavorably with classmates."
+          ],
+          "explanation": "The growth mindset (Dweck) sees intelligence as malleable and mistakes as information for adjusting one's study. The fixed mindset interprets a mistake as proof of limited ability; hiding the mistake for fear of comparison or attributing it to luck keeps the student away from analyzing their strategies and, therefore, from learning."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un estudiante con mentalidad de crecimiento (Dweck) tiende a interpretar un error como",
+          "options": [
+            "Una señal de que su capacidad en esa asignatura es limitada y de que insistir sirve de poco.",
+            "Un resultado de la mala suerte en la prueba, ajeno al esfuerzo dedicado y a las estrategias usadas.",
+            "Información útil sobre qué ajustar en las estrategias de estudio y una oportunidad para aprender.",
+            "Una falla que conviene evitar u ocultar para que no lo comparen desfavorablemente con sus compañeros."
+          ],
+          "explanation": "La mentalidad de crecimiento (Dweck) considera que la inteligencia es maleable y que los errores proporcionan información para ajustar el estudio. La mentalidad fija interpreta el error como prueba de una capacidad limitada. Ocultar el error por miedo a la comparación o atribuirlo a la mala suerte aleja al estudiante del análisis de sus estrategias y, por lo tanto, del aprendizaje."
+        }
+      ]
+    },
+    {
+      "question_id": "7f7d1448-455a-9c88-8fa8-adeff353d4f7",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um estudante aprende a calcular proporções em aulas de matemática e, em casa, usa o mesmo raciocínio para ajustar uma receita. Esse fenômeno é descrito pela psicologia da aprendizagem como:",
+        "options": [
+          "punição, em que um comportamento diminui por consequência aversiva aplicada",
+          "inibição latente, em que a exposição prévia ao estímulo atrasa o condicionamento posterior",
+          "extinção, em que a resposta aprendida deixa de ocorrer com o passar do tempo",
+          "transferência de aprendizagem, em que o conhecimento é aplicado em contextos novos"
+        ],
+        "explanation": "A transferência ocorre quando o que foi aprendido em um contexto é aplicado a outro, como no caso das proporções usadas na cozinha. A extinção seria o desaparecimento da resposta, o oposto do ocorrido. A punição não se relaciona à situação. A inibição latente trata de atraso no condicionamento após exposição prévia, e não descreve a aplicação de conhecimento em novos contextos."
+      },
+      "source_hash": "2ed3341b484310169ba6d81df909e7b3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A student learns to calculate proportions in math classes and, at home, uses the same reasoning to adjust a recipe. The psychology of learning describes this phenomenon as:",
+          "options": [
+            "punishment, in which a behavior decreases due to an applied aversive consequence",
+            "latent inhibition, in which prior exposure to the stimulus delays later conditioning",
+            "extinction, in which the learned response stops occurring over time",
+            "transfer of learning, in which knowledge is applied in new contexts"
+          ],
+          "explanation": "Transfer occurs when what was learned in one context is applied to another, as in the case of proportions used in the kitchen. Extinction would be the disappearance of the response, the opposite of what happened. Punishment is unrelated to the situation. Latent inhibition deals with a delay in conditioning after prior exposure and does not describe the application of knowledge in new contexts."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un estudiante aprende a calcular proporciones en las clases de Matemáticas y, en casa, usa el mismo razonamiento para ajustar una receta. En psicología del aprendizaje, este fenómeno se denomina",
+          "options": [
+            "castigo, en el que una conducta disminuye como resultado de una consecuencia aversiva",
+            "inhibición latente, en la que la exposición previa al estímulo demora el condicionamiento posterior",
+            "extinción, en la que la respuesta aprendida deja de darse con el tiempo",
+            "transferencia del aprendizaje, en la que se aplican conocimientos en contextos nuevos"
+          ],
+          "explanation": "La transferencia se produce cuando lo aprendido en un contexto se aplica en otro, como ocurre con las proporciones usadas en la cocina. La extinción sería la desaparición de la respuesta, lo opuesto a lo que ocurrió. El castigo no está relacionado con la situación. La inhibición latente se refiere al retraso del condicionamiento tras la exposición previa y no describe el uso de conocimientos en contextos nuevos."
+        }
+      ]
+    }
+  ],
+  "skipped": []
+}

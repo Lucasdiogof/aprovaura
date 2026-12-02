@@ -1,0 +1,748 @@
+{
+  "batch_id": "work-tech-l20-a",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions; recovered EN from L020",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "count": 18,
+  "translations_count": 36,
+  "questions": [
+    {
+      "question_id": "01b04e7e-dafc-5a49-8717-054ac3f4e51b",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "d488cc14f687aa4498da818b91117234",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Qual é a diferença entre um problema de classificação e um de regressão em aprendizado supervisionado?",
+        "options": [
+          "Na classificação a saída é uma categoria discreta; na regressão, um valor numérico contínuo.",
+          "Na regressão a saída é sempre uma probabilidade entre 0 e 1; na classificação, um inteiro.",
+          "A classificação é não supervisionada por agrupar dados; a regressão é supervisionada.",
+          "Na classificação a saída é um valor contínuo; na regressão, uma categoria discreta."
+        ],
+        "explanation": "Prever se um e-mail é spam é classificação (rótulo discreto); prever o preço de um imóvel é regressão (valor contínuo). A opção que troca os tipos de saída está invertida. Classificação também é supervisionada: o agrupamento sem rótulos (clustering) é que é não supervisionado. A saída da regressão não se limita a probabilidades entre 0 e 1; ela pode assumir qualquer valor numérico, como preço ou temperatura."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the difference between a classification problem and a regression problem in supervised learning?",
+          "options": [
+            "In classification the output is a discrete category; in regression, a continuous numerical value.",
+            "In regression the output is always a probability between 0 and 1; in classification, an integer.",
+            "Classification is unsupervised because it groups data; regression is supervised.",
+            "In classification the output is a continuous value; in regression, a discrete category."
+          ],
+          "explanation": "Predicting whether an email is spam is classification (discrete label); predicting the price of a property is regression (continuous value). The option that swaps the output types is reversed. Classification is also supervised: it is grouping without labels (clustering) that is unsupervised. The output of regression is not limited to probabilities between 0 and 1; it can take any numerical value, such as price or temperature."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es la diferencia entre un problema de clasificación y uno de regresión en el aprendizaje supervisado?",
+          "options": [
+            "En la clasificación, la salida es una categoría discreta. En la regresión, es un valor numérico continuo.",
+            "En la regresión, la salida siempre es una probabilidad entre 0 y 1. En la clasificación, es un entero.",
+            "La clasificación es no supervisada porque agrupa datos. La regresión es supervisada.",
+            "En la clasificación, la salida es un valor continuo. En la regresión, es una categoría discreta."
+          ],
+          "explanation": "Predecir si un correo electrónico es spam es clasificación (etiqueta discreta). Predecir el precio de un inmueble es regresión (valor continuo). La opción que intercambia los tipos de salida está invertida. La clasificación también es supervisada: lo no supervisado es el agrupamiento sin etiquetas (clustering). La salida de la regresión puede tomar cualquier valor numérico, como un precio o una temperatura, y no se limita a probabilidades entre 0 y 1."
+        }
+      ]
+    },
+    {
+      "question_id": "04273308-42d6-aab9-0da4-09252325a396",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "ba08f1475bdfcb1da865a3ddd2af30eb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um classificador tem precisão de 0,80 e revocação de 0,50 para a classe de interesse. Qual é o seu F1-score, arredondado em duas casas?",
+        "options": [
+          "0,62",
+          "0,40",
+          "0,65",
+          "0,80"
+        ],
+        "explanation": "O F1 é a média harmônica: 2·P·R/(P+R) = 2·0,80·0,50/1,30 ≈ 0,62. 0,65 resulta da média aritmética, que não penaliza o desequilíbrio entre as métricas. 0,40 é apenas o produto P·R, sem o fator de normalização. 0,80 ignora a revocação e repete só a precisão. A média harmônica fica sempre mais próxima do menor valor."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A classifier has a precision of 0.80 and a recall of 0.50 for the class of interest. What is its F1-score, rounded to two decimal places?",
+          "options": [
+            "0.62",
+            "0.40",
+            "0.65",
+            "0.80"
+          ],
+          "explanation": "F1 is the harmonic mean: 2·P·R/(P+R) = 2·0.80·0.50/1.30 ≈ 0.62. 0.65 results from the arithmetic mean, which does not penalize the imbalance between the metrics. 0.40 is just the product P·R, without the normalization factor. 0.80 ignores recall and just repeats precision. The harmonic mean is always closer to the smaller value."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un clasificador tiene una precisión de 0,80 y una sensibilidad de 0,50 para la clase de interés. ¿Cuál es su puntuación F1, redondeada a dos decimales?",
+          "options": [
+            "0,62",
+            "0,40",
+            "0,65",
+            "0,80"
+          ],
+          "explanation": "F1 es la media armónica: 2·P·R/(P+R) = 2·0,80·0,50/1,30 ≈ 0,62. El 0,65 resulta de la media aritmética, que no penaliza el desequilibrio entre las métricas. El 0,40 es solo el producto P·R, sin el factor de normalización. El 0,80 ignora la sensibilidad y se limita a repetir la precisión. La media armónica queda siempre más cerca del valor menor."
+        }
+      ]
+    },
+    {
+      "question_id": "07e9d967-1ab5-6e8a-59d6-30959376391b",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "85a2f45b52ffc0b630ba8e2f55cd4926",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Na descida do gradiente, um peso vale w = 2, o gradiente da perda em relação a ele é −4 e a taxa de aprendizado é 0,1. Qual é o novo valor de w após uma atualização?",
+        "options": [
+          "1,6",
+          "6,0",
+          "0,4",
+          "2,4"
+        ],
+        "explanation": "A regra é w_novo = w − η × gradiente = 2 − 0,1 × (−4) = 2 + 0,4 = 2,4. O valor 1,6 vem de errar o sinal (2 − 0,4 com gradiente positivo). O valor 6,0 resulta de esquecer a taxa de aprendizado (2 − (−4)). O valor 0,4 é apenas o tamanho do passo, sem somar ao peso atual."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In gradient descent, a weight is w = 2, the gradient of the loss with respect to it is −4, and the learning rate is 0.1. What is the new value of w after one update?",
+          "options": [
+            "1.6",
+            "6.0",
+            "0.4",
+            "2.4"
+          ],
+          "explanation": "The rule is w_new = w − η × gradient = 2 − 0.1 × (−4) = 2 + 0.4 = 2.4. The value 1.6 comes from getting the sign wrong (2 − 0.4 with a positive gradient). The value 6.0 results from forgetting the learning rate (2 − (−4)). The value 0.4 is just the step size, without adding it to the current weight."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el descenso del gradiente, un peso vale w = 2, el gradiente de la pérdida con respecto a él es −4 y la tasa de aprendizaje es 0,1. ¿Cuál es el nuevo valor de w después de una actualización?",
+          "options": [
+            "1,6",
+            "6,0",
+            "0,4",
+            "2,4"
+          ],
+          "explanation": "La regla es w_novo = w − η × gradiente = 2 − 0,1 × (−4) = 2 + 0,4 = 2,4. El 1,6 proviene de equivocarse de signo (2 − 0,4 con un gradiente positivo). El 6,0 resulta de olvidar la tasa de aprendizaje (2 − (−4)). El 0,4 es únicamente el tamaño del paso, sin sumarlo al peso actual."
+        }
+      ]
+    },
+    {
+      "question_id": "1cf2ff4e-4526-9b34-09cc-adc94a85f0b3",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "68aebe94837dc1b61b9b144bb369b3d0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Qual afirmação descreve corretamente o trade-off entre viés (bias) e variância?",
+        "options": [
+          "Modelos simples têm viés alto e variância baixa; os complexos, o oposto.",
+          "Viés e variância deixam de existir quando se usa validação cruzada.",
+          "Modelos muito simples têm alta variância e baixo viés, pois mudam muito a cada amostra.",
+          "O viés e a variância sempre crescem juntos à medida que a complexidade aumenta."
+        ],
+        "explanation": "Modelos simples (underfitting) erram sistematicamente (viés alto) mas variam pouco entre amostras; modelos flexíveis ajustam o treino (viés baixo) e variam muito com a amostra (variância alta). A afirmação que inverte isso está errada. Viés e variância não crescem juntos com a complexidade: costumam se mover em sentidos opostos. A validação cruzada ajuda a estimar o erro, mas não elimina esses componentes."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which statement correctly describes the trade-off between bias and variance?",
+          "options": [
+            "Simple models have high bias and low variance; complex ones, the opposite.",
+            "Bias and variance cease to exist when cross-validation is used.",
+            "Very simple models have high variance and low bias, since they change a lot with each sample.",
+            "Bias and variance always grow together as complexity increases."
+          ],
+          "explanation": "Simple models (underfitting) err systematically (high bias) but vary little between samples; flexible models fit the training data (low bias) and vary a lot with the sample (high variance). The statement that reverses this is wrong. Bias and variance do not grow together with complexity: they usually move in opposite directions. Cross-validation helps estimate the error, but does not eliminate these components."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué afirmación describe correctamente el compromiso entre sesgo (bias) y varianza?",
+          "options": [
+            "Los modelos simples tienen un sesgo alto y una varianza baja. En los modelos complejos sucede lo contrario.",
+            "El sesgo y la varianza dejan de existir cuando se usa validación cruzada.",
+            "Los modelos muy simples tienen una varianza alta y un sesgo bajo, pues cambian mucho con cada muestra.",
+            "El sesgo y la varianza siempre aumentan juntos cuando se incrementa la complejidad."
+          ],
+          "explanation": "Los modelos simples (subajuste) se equivocan sistemáticamente (sesgo alto), pero varían poco entre muestras. Los modelos flexibles se ajustan al conjunto de entrenamiento (sesgo bajo) y varían mucho según la muestra (varianza alta). La afirmación que invierte ambos comportamientos es incorrecta. El sesgo y la varianza suelen moverse en sentidos opuestos a medida que aumenta la complejidad. La validación cruzada ayuda a estimar el error, pero no elimina estos componentes."
+        }
+      ]
+    },
+    {
+      "question_id": "33b6b37f-7bd9-4a73-c6f9-d3494692d3e7",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "fa5915d08cc00077b82889c0e323b124",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em um modelo de regressão, a soma dos quadrados dos resíduos é 20 e a soma total dos quadrados (em relação à média) é 80. Qual é o coeficiente de determinação R²?",
+        "options": [
+          "0,20",
+          "0,25",
+          "0,75",
+          "4,00"
+        ],
+        "explanation": "R² = 1 − SQres/SQtotal = 1 − 20/80 = 0,75: o modelo explica 75% da variação da variável resposta. O valor 0,25 é a razão SQres/SQtotal, a parcela não explicada. O valor 0,20 resulta de dividir 20 por 100, valor que não se relaciona com os dados. O valor 4,00 é SQtotal/SQres, razão invertida que excede o intervalo usual de R²."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a regression model, the residual sum of squares is 20 and the total sum of squares (relative to the mean) is 80. What is the coefficient of determination R²?",
+          "options": [
+            "0.20",
+            "0.25",
+            "0.75",
+            "4.00"
+          ],
+          "explanation": "R² = 1 − SSres/SStotal = 1 − 20/80 = 0.75: the model explains 75% of the variation in the response variable. The value 0.25 is the ratio SSres/SStotal, the unexplained portion. The value 0.20 results from dividing 20 by 100, a value unrelated to the data. The value 4.00 is SStotal/SSres, an inverted ratio that exceeds the usual range of R²."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un modelo de regresión, la suma de cuadrados de los residuos es 20 y la suma total de cuadrados (con respecto a la media) es 80. ¿Cuál es el coeficiente de determinación R²?",
+          "options": [
+            "0,20",
+            "0,25",
+            "0,75",
+            "4,00"
+          ],
+          "explanation": "R² = 1 − SQres/SQtotal = 1 − 20/80 = 0,75. El modelo explica el 75% de la variación de la variable de respuesta. El valor 0,25 es el cociente SQres/SQtotal, es decir, la proporción no explicada. El 0,20 resulta de dividir 20 por 100, un valor que no guarda relación con los datos. El 4,00 es SQtotal/SQres, el cociente invertido que excede el intervalo habitual de R²."
+        }
+      ]
+    },
+    {
+      "question_id": "35a65cf1-7835-91d8-f052-ac3285e7ca11",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "fe17a942c3018f77f8ff200f277cc289",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Na técnica de parada antecipada (early stopping) usada no treinamento de redes neurais, o treinamento é interrompido quando",
+        "options": [
+          "o conjunto de teste final apresenta erro menor do que o conjunto de validação usado",
+          "a perda de validação deixa de melhorar e passa a subir, mesmo com a de treino caindo",
+          "a taxa de aprendizado se torna maior que o valor inicial definido pela equipe de projeto",
+          "a perda no conjunto de treino atinge exatamente zero, o que indicaria ajuste perfeito"
+        ],
+        "explanation": "Early stopping é regularização: monitora-se o erro em validação e interrompe-se quando ele piora, sinal de que o modelo começa a memorizar o treino. Esperar perda zero no treino favorece o sobreajuste. Aumento da taxa de aprendizado não é critério de parada. Usar o teste final para decidir quando parar o contamina como estimativa independente do desempenho."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the early stopping technique used in training neural networks, training is stopped when",
+          "options": [
+            "the final test set shows a lower error than the validation set used",
+            "the validation loss stops improving and starts to rise, even as the training loss falls",
+            "the learning rate becomes greater than the initial value set by the project team",
+            "the loss on the training set reaches exactly zero, which would indicate a perfect fit"
+          ],
+          "explanation": "Early stopping is regularization: the validation error is monitored and training is stopped when it worsens, a sign that the model is starting to memorize the training data. Waiting for zero training loss favors overfitting. An increase in the learning rate is not a stopping criterion. Using the final test set to decide when to stop contaminates it as an independent estimate of performance."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la técnica de parada temprana (early stopping) utilizada para entrenar redes neuronales, el entrenamiento se interrumpe cuando",
+          "options": [
+            "el conjunto de prueba final presenta un error menor que el del conjunto de validación utilizado",
+            "la pérdida de validación deja de mejorar y empieza a subir, aunque la de entrenamiento siga bajando",
+            "la tasa de aprendizaje supera el valor inicial establecido por el equipo del proyecto",
+            "la pérdida en el conjunto de entrenamiento llega exactamente a cero, lo que indicaría un ajuste perfecto"
+          ],
+          "explanation": "La parada temprana es una forma de regularización. Se monitorea el error de validación y se interrumpe el entrenamiento cuando empeora, señal de que el modelo empieza a memorizar los datos de entrenamiento. Esperar a que la pérdida de entrenamiento llegue a cero favorece el sobreajuste. Un aumento de la tasa de aprendizaje no es un criterio de parada. Usar la prueba final para decidir cuándo detenerse compromete su papel como estimación independiente del rendimiento."
+        }
+      ]
+    },
+    {
+      "question_id": "390df155-9474-1e07-8757-9250b852fa35",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "08b2fbe439c9f1556f104fa31c904a7d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Por que se separa um conjunto de teste que não participa do treinamento nem do ajuste de hiperparâmetros?",
+        "options": [
+          "Para estimar o desempenho do modelo em dados inéditos, sem viés.",
+          "Para reduzir o tempo de treinamento do modelo final.",
+          "Para escolher os hiperparâmetros com o menor erro.",
+          "Para aumentar a quantidade de dados disponíveis ao treinamento."
+        ],
+        "explanation": "Se o teste influencia decisões de modelagem, a estimativa fica otimista. Mantê-lo isolado dá uma medida honesta de generalização. Reservar dados reduz, e não aumenta, o treino, e não acelera o treinamento. Escolher hiperparâmetros é papel da validação (ou validação cruzada), justamente para preservar o teste. Assim, o teste serve apenas à avaliação final."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Why is a test set set aside that takes part neither in training nor in hyperparameter tuning?",
+          "options": [
+            "To estimate the model's performance on unseen data, without bias.",
+            "To reduce the training time of the final model.",
+            "To choose the hyperparameters with the lowest error.",
+            "To increase the amount of data available for training."
+          ],
+          "explanation": "If the test set influences modeling decisions, the estimate becomes optimistic. Keeping it isolated gives an honest measure of generalization. Setting data aside reduces, rather than increases, the training data, and does not speed up training. Choosing hyperparameters is the role of validation (or cross-validation), precisely to preserve the test set. Thus, the test set serves only for the final evaluation."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Por qué se reserva un conjunto de prueba que no interviene en el entrenamiento ni en el ajuste de hiperparámetros?",
+          "options": [
+            "Para estimar sin sesgo el rendimiento del modelo en datos nuevos.",
+            "Para reducir el tiempo de entrenamiento del modelo final.",
+            "Para elegir los hiperparámetros con el menor error.",
+            "Para aumentar la cantidad de datos disponibles para el entrenamiento."
+          ],
+          "explanation": "Si la prueba influye en las decisiones de modelado, la estimación queda sesgada al alza. Mantenerla aislada da una medida fiable de la capacidad de generalización. Reservar datos reduce la cantidad de datos de entrenamiento y no acelera el entrenamiento. La elección de hiperparámetros corresponde a la validación (o a la validación cruzada), precisamente para preservar la independencia de la prueba. Así, la prueba solo se usa en la evaluación final."
+        }
+      ]
+    },
+    {
+      "question_id": "4208952f-3741-3849-7d6b-f6ad56b84ea5",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "20f7d1456e273789a0f6f3f9f69f2b8d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "No gradient boosting aplicado a árvores de decisão, o modelo final é construído",
+        "options": [
+          "sem função de perda, pois as árvores apenas memorizam os rótulos do conjunto de treino",
+          "a partir de uma única árvore profunda, sem combinação de modelos ao final do processo",
+          "em paralelo, treinando árvores independentes e calculando a média das suas previsões",
+          "de forma sequencial, com árvores que corrigem os erros residuais do conjunto anterior"
+        ],
+        "explanation": "O boosting ajusta cada novo modelo aos resíduos (ou gradientes da perda) do conjunto atual, somando-os gradualmente. Treinar árvores independentes e tirar a média é bagging. Uma única árvore profunda não é boosting. E o boosting depende de uma função de perda diferenciável, cujo gradiente orienta as árvores seguintes."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In gradient boosting applied to decision trees, the final model is built",
+          "options": [
+            "without a loss function, since the trees merely memorize the labels of the training set",
+            "from a single deep tree, without combining models at the end of the process",
+            "in parallel, training independent trees and averaging their predictions",
+            "sequentially, with trees that correct the residual errors of the previous ensemble"
+          ],
+          "explanation": "Boosting fits each new model to the residuals (or gradients of the loss) of the current ensemble, adding them up gradually. Training independent trees and averaging them is bagging. A single deep tree is not boosting. And boosting depends on a differentiable loss function, whose gradient guides the subsequent trees."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el gradient boosting aplicado a árboles de decisión, el modelo final se construye",
+          "options": [
+            "sin una función de pérdida, dado que los árboles solo memorizan las etiquetas del conjunto de entrenamiento",
+            "a partir de un único árbol profundo, sin combinar modelos al finalizar el proceso",
+            "en paralelo, entrenando árboles independientes y calculando el promedio de sus predicciones",
+            "de forma secuencial, con árboles que corrigen los errores residuales del conjunto anterior"
+          ],
+          "explanation": "El boosting ajusta cada modelo nuevo a los residuos (o a los gradientes de la pérdida) del conjunto actual y los va sumando progresivamente. Entrenar árboles independientes y promediar sus predicciones es bagging. Un solo árbol profundo no es boosting. Además, el boosting depende de una función de pérdida diferenciable cuyo gradiente guía a los árboles siguientes."
+        }
+      ]
+    },
+    {
+      "question_id": "519549d7-af01-8a84-199f-3f94ad54077e",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "37746932897e5a44e414154516ccd800",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em uma triagem de doença grave, o custo de deixar de detectar um doente é muito maior que o de um alarme falso. Qual métrica deve ser priorizada?",
+        "options": [
+          "Precisão, para minimizar falsos positivos acima de tudo.",
+          "Especificidade, para acertar o máximo possível de pessoas saudáveis.",
+          "Revocação (sensibilidade), para minimizar falsos negativos.",
+          "Acurácia, por medir a proporção geral de acertos do modelo."
+        ],
+        "explanation": "Quando o falso negativo é o erro mais caro, busca-se alta revocação (sensibilidade), aceitando mais alarmes falsos. A precisão prioriza evitar falsos positivos, situação oposta. A especificidade foca nos saudáveis corretamente identificados. A acurácia mede acertos globais e pode ser alta mesmo com muitos doentes não detectados, sobretudo em classes desbalanceadas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In screening for a serious disease, the cost of failing to detect a sick person is much greater than that of a false alarm. Which metric should be prioritized?",
+          "options": [
+            "Precision, to minimize false positives above all.",
+            "Specificity, to correctly identify as many healthy people as possible.",
+            "Recall (sensitivity), to minimize false negatives.",
+            "Accuracy, as it measures the model's overall proportion of correct predictions."
+          ],
+          "explanation": "When the false negative is the most costly error, high recall (sensitivity) is sought, accepting more false alarms. Precision prioritizes avoiding false positives, the opposite situation. Specificity focuses on healthy people correctly identified. Accuracy measures overall correct predictions and can be high even with many undetected sick people, especially with imbalanced classes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la detección temprana de una enfermedad grave, el costo de pasar por alto a una persona enferma es mucho mayor que el de una falsa alarma. ¿Qué métrica se debe priorizar?",
+          "options": [
+            "La precisión, para minimizar ante todo los falsos positivos.",
+            "La especificidad, para identificar correctamente al mayor número posible de personas sanas.",
+            "La exhaustividad (sensibilidad), para minimizar los falsos negativos.",
+            "La exactitud, porque mide la proporción general de aciertos del modelo."
+          ],
+          "explanation": "Cuando el falso negativo es el error más costoso, se busca una sensibilidad alta y se aceptan más falsas alarmas. La precisión prioriza evitar falsos positivos, que es la situación opuesta. La especificidad se centra en las personas sanas identificadas correctamente. La exactitud mide los aciertos globales y puede ser alta aun cuando muchas personas enfermas queden sin detectar, sobre todo si las clases están desequilibradas."
+        }
+      ]
+    },
+    {
+      "question_id": "51e610e2-8f2e-afe9-f19f-c235926c1ed5",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "7cb32b9018b1cee1d85a0b6752feafbb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em um problema de detecção de fraude, 1% dos casos são positivos. Um analista aplica oversampling para equilibrar as classes sobre a base inteira e só depois divide em treino e teste. O risco dessa ordem é",
+        "options": [
+          "tornar desnecessária a divisão em treino e teste, já que as classes ficam equilibradas",
+          "impedir que o modelo aprenda a classe majoritária, deixando-a sub-representada",
+          "reduzir a quantidade de casos positivos no treino, o que piora a revocação do modelo",
+          "exemplos duplicados ou sintéticos do mesmo caso irem para treino e teste, inflando as métricas"
+        ],
+        "explanation": "O reequilíbrio deve ser aplicado somente ao conjunto de treino, depois da divisão. Se for feito antes, cópias ou vizinhos sintéticos do mesmo registro aparecem nos dois conjuntos, caracterizando vazamento e métricas otimistas. O oversampling aumenta, e não reduz, os positivos no treino. A classe majoritária segue bem representada, e equilibrar as classes não elimina a necessidade de um teste independente."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a fraud detection problem, 1% of the cases are positive. An analyst applies oversampling to balance the classes over the entire dataset and only then splits it into training and test sets. The risk of this order is",
+          "options": [
+            "making the training/test split unnecessary, since the classes become balanced",
+            "preventing the model from learning the majority class, leaving it underrepresented",
+            "reducing the number of positive cases in training, which worsens the model's recall",
+            "duplicate or synthetic examples of the same case ending up in both training and test, inflating the metrics"
+          ],
+          "explanation": "Rebalancing should be applied only to the training set, after the split. If it is done before, copies or synthetic neighbors of the same record appear in both sets, characterizing leakage and optimistic metrics. Oversampling increases, rather than reduces, the positives in training. The majority class remains well represented, and balancing the classes does not eliminate the need for an independent test set."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un problema de detección de fraudes, el 1% de los casos son positivos. Un analista aplica sobremuestreo a toda la base para equilibrar las clases y solo después separa los datos de entrenamiento y prueba. El riesgo de hacerlo en este orden es",
+          "options": [
+            "que la división en entrenamiento y prueba se vuelva innecesaria, porque las clases quedan equilibradas",
+            "que el modelo no pueda aprender la clase mayoritaria, porque queda subrepresentada",
+            "que disminuya la cantidad de casos positivos en el entrenamiento, lo que empeora la sensibilidad del modelo",
+            "que ejemplos duplicados o sintéticos del mismo caso aparezcan tanto en entrenamiento como en prueba e inflen las métricas"
+          ],
+          "explanation": "El reequilibrio se debe aplicar únicamente al conjunto de entrenamiento, después de la división. Si se aplica antes, aparecen copias o vecinos sintéticos del mismo registro en ambos conjuntos, lo que constituye una fuga de datos y produce métricas optimistas. El sobremuestreo aumenta la presencia de positivos en el entrenamiento. La clase mayoritaria sigue bien representada y equilibrar las clases no elimina la necesidad de una prueba independiente."
+        }
+      ]
+    },
+    {
+      "question_id": "592ed42c-d3af-9690-bf16-ea3acfee95f9",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "24a563c34e7d2b41247b3d78ca5dbb8e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Para prever vendas semanais, uma equipe aplica validação cruzada k-fold com embaralhamento aleatório das semanas e obtém erro excelente, mas o erro em produção é muito maior. O problema provável é que",
+        "options": [
+          "o embaralhamento põe dados futuros no treino, gerando vazamento temporal e erro otimista",
+          "o erro em produção é maior que o da validação por natureza, sendo irrelevante compará-los",
+          "o k escolhido foi pequeno demais, e aumentá-lo elimina por si só a diferença observada",
+          "a validação cruzada serve para classificação e é inadequada para problemas de regressão"
+        ],
+        "explanation": "Em séries temporais, o modelo precisa prever o futuro a partir do passado. Com embaralhamento, semanas posteriores entram no treino de dobras testadas em semanas anteriores, o que infla o desempenho. A solução é dividir cronologicamente (por exemplo, validação com janela deslizante). A validação cruzada é aplicável a regressão. Aumentar k não corrige a mistura temporal, e a diferença grande indica falha de estimativa, não um fato inevitável."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "To forecast weekly sales, a team applies k-fold cross-validation with random shuffling of the weeks and obtains an excellent error, but the error in production is much higher. The likely problem is that",
+          "options": [
+            "shuffling puts future data into training, causing temporal leakage and an optimistic error",
+            "the error in production is by nature higher than the validation error, making it irrelevant to compare them",
+            "the chosen k was too small, and increasing it by itself eliminates the observed difference",
+            "cross-validation is meant for classification and is unsuitable for regression problems"
+          ],
+          "explanation": "In time series, the model must predict the future from the past. With shuffling, later weeks enter the training of folds tested on earlier weeks, which inflates performance. The solution is to split chronologically (for example, sliding-window validation). Cross-validation is applicable to regression. Increasing k does not fix the temporal mixing, and the large difference indicates an estimation failure, not an unavoidable fact."
+        },
+        {
+          "locale": "es",
+          "prompt": "Para predecir las ventas semanales, un equipo aplica una validación cruzada de k particiones (k-fold) con las semanas mezcladas al azar y obtiene un nivel de error excelente, pero el error en producción es mucho mayor. El problema más probable es que",
+          "options": [
+            "la mezcla incorpora datos futuros al entrenamiento y provoca una fuga temporal y una estimación optimista del error",
+            "el error en producción es por naturaleza mayor que el de validación y no tiene sentido compararlos",
+            "el valor de k elegido fue demasiado pequeño y aumentarlo por sí solo elimina la diferencia observada",
+            "la validación cruzada sirve para la clasificación y no es adecuada para problemas de regresión"
+          ],
+          "explanation": "En una serie temporal, el modelo debe predecir el futuro a partir del pasado. Al mezclar las semanas, hay semanas posteriores en el entrenamiento de particiones cuya prueba usa semanas anteriores, lo que infla el rendimiento. La solución es hacer la división cronológicamente (por ejemplo, mediante validación con ventana deslizante). La validación cruzada es aplicable a la regresión. Aumentar k no corrige la mezcla temporal y la gran diferencia indica un fallo de estimación, no un hecho inevitable."
+        }
+      ]
+    },
+    {
+      "question_id": "5acaa700-a39d-12cc-8d1a-bc39ee769e8a",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "3df8d2ae1c694927d6675d1d92a591f8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma árvore de decisão é usada para aprovar crédito e precisa ter suas decisões explicadas ao cliente. Qual característica da árvore favorece esse requisito?",
+        "options": [
+          "Quanto mais profunda a árvore, mais fácil explicar, pois cada folha usa mais testes sobre os atributos",
+          "Por tender a superar as redes neurais em acurácia, ela dispensa justificar as decisões ao cliente",
+          "Por combinar muitas árvores e ponderar seus votos, sua decisão final é mais transparente",
+          "Cada decisão corresponde a um caminho de testes sobre atributos, da raiz à folha, que pode ser lido e explicado"
+        ],
+        "explanation": "Árvores são modelos interpretáveis: cada predição corresponde a uma sequência de testes sobre atributos, do nó raiz até a folha, o que facilita justificar a decisão. Árvores muito profundas tendem a sobreajustar e a ter caminhos longos, reduzindo a interpretabilidade; acurácia não substitui explicação; combinar muitas árvores (como na floresta aleatória) torna o modelo mais opaco."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A decision tree is used to approve credit and its decisions need to be explained to the customer. Which characteristic of the tree favors this requirement?",
+          "options": [
+            "The deeper the tree, the easier it is to explain, since each leaf uses more tests on the attributes",
+            "Because it tends to outperform neural networks in accuracy, it removes the need to justify decisions to the customer",
+            "Because it combines many trees and weighs their votes, its final decision is more transparent",
+            "Each decision corresponds to a path of tests on attributes, from the root to the leaf, which can be read and explained"
+          ],
+          "explanation": "Trees are interpretable models: each prediction corresponds to a sequence of tests on attributes, from the root node to the leaf, which makes it easy to justify the decision. Very deep trees tend to overfit and to have long paths, reducing interpretability; accuracy does not replace explanation; combining many trees (as in a random forest) makes the model more opaque."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se usa un árbol de decisión para aprobar créditos y es necesario explicar sus decisiones al cliente. ¿Qué característica del árbol facilita cumplir este requisito?",
+          "options": [
+            "Cuanto más profundo es el árbol, más fácil es explicarlo, porque cada hoja usa más pruebas sobre los atributos.",
+            "Como tiende a superar a las redes neuronales en exactitud, permite prescindir de la justificación de las decisiones ante el cliente.",
+            "Como combina muchos árboles y pondera sus votos, su decisión final es más transparente.",
+            "Cada decisión corresponde a una ruta de pruebas sobre los atributos, desde la raíz hasta la hoja, que se puede leer y explicar."
+          ],
+          "explanation": "Los árboles son modelos interpretables. Cada predicción corresponde a una secuencia de pruebas sobre atributos, desde el nodo raíz hasta la hoja, lo que facilita justificar la decisión. Los árboles muy profundos tienden a sobreajustarse y a tener rutas largas, lo que reduce la interpretabilidad. La exactitud no sustituye a una explicación. Combinar muchos árboles (como en un bosque aleatorio) vuelve el modelo más opaco."
+        }
+      ]
+    },
+    {
+      "question_id": "5bd50ec8-552e-020d-d847-483ee328140a",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "9336d12d211bf6e17f63758eb28c1ebd",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um classificador, avaliado para a classe positiva, registrou 30 verdadeiros positivos, 10 falsos positivos e 20 falsos negativos. Qual é seu F1-score, arredondado a duas casas?",
+        "options": [
+          "0,75",
+          "0,68",
+          "0,67",
+          "0,60"
+        ],
+        "explanation": "Precisão = 30/(30+10) = 0,75; revocação = 30/(30+20) = 0,60. O F1 é a média harmônica: 2×0,75×0,60/(0,75+0,60) ≈ 0,67. O valor 0,68 (0,675) resulta da média aritmética, que superestima quando as medidas diferem. O valor 0,75 é apenas a precisão e o 0,60 só a revocação."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A classifier, evaluated for the positive class, recorded 30 true positives, 10 false positives, and 20 false negatives. What is its F1-score, rounded to two decimal places?",
+          "options": [
+            "0.75",
+            "0.68",
+            "0.67",
+            "0.60"
+          ],
+          "explanation": "Precision = 30/(30+10) = 0.75; recall = 30/(30+20) = 0.60. F1 is the harmonic mean: 2×0.75×0.60/(0.75+0.60) ≈ 0.67. The value 0.68 (0.675) results from the arithmetic mean, which overestimates when the measures differ. The value 0.75 is just precision and 0.60 only recall."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un clasificador, evaluado para la clase positiva, registró 30 verdaderos positivos, 10 falsos positivos y 20 falsos negativos. ¿Cuál es su puntuación F1, redondeada a dos decimales?",
+          "options": [
+            "0,75",
+            "0,68",
+            "0,67",
+            "0,60"
+          ],
+          "explanation": "Precisión = 30/(30+10) = 0,75. Sensibilidad = 30/(30+20) = 0,60. F1 es la media armónica: 2×0,75×0,60/(0,75+0,60) ≈ 0,67. El 0,68 (0,675) resulta de la media aritmética, que sobreestima el resultado cuando las medidas difieren. El 0,75 es solo la precisión y el 0,60 es solo la sensibilidad."
+        }
+      ]
+    },
+    {
+      "question_id": "5bf665e0-ba57-b477-40cf-54fda273eec1",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "069791dee9307408d83bc67abb64b61d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "O que o algoritmo k-vizinhos mais próximos (k-NN) faz ao classificar uma nova instância?",
+        "options": [
+          "Ajusta uma reta aos dados e usa o coeficiente para classificar.",
+          "Atribui a classe majoritária entre as k instâncias mais próximas.",
+          "Constrói uma rede de neurônios treinada por retropropagação.",
+          "Agrupa os dados sem rótulos e devolve centróides."
+        ],
+        "explanation": "O k-NN é um método baseado em instâncias: não há treinamento explícito; a classe é decidida por voto dos k vizinhos segundo uma medida de distância. Ajustar reta descreve regressão linear. Devolver centróides é k-means (não supervisionado). Retropropagação é típica de redes neurais."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What does the k-nearest neighbors (k-NN) algorithm do when classifying a new instance?",
+          "options": [
+            "It fits a line to the data and uses the coefficient to classify.",
+            "It assigns the majority class among the k nearest instances.",
+            "It builds a network of neurons trained by backpropagation.",
+            "It groups unlabeled data and returns centroids."
+          ],
+          "explanation": "k-NN is an instance-based method: there is no explicit training; the class is decided by a vote of the k neighbors according to a distance measure. Fitting a line describes linear regression. Returning centroids is k-means (unsupervised). Backpropagation is typical of neural networks."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué hace el algoritmo de k vecinos más cercanos (k-NN) al clasificar una instancia nueva?",
+          "options": [
+            "Ajusta una recta a los datos y usa el coeficiente para clasificar.",
+            "Asigna la clase mayoritaria entre las k instancias más cercanas.",
+            "Construye una red de neuronas entrenada por retropropagación.",
+            "Agrupa los datos sin etiquetas y devuelve centroides."
+          ],
+          "explanation": "El k-NN es un método basado en instancias. No hay un entrenamiento explícito y la clase se decide por votación de los k vecinos según una medida de distancia. Ajustar una recta describe una regresión lineal. Devolver centroides corresponde a k-means (no supervisado). La retropropagación es típica de las redes neuronales."
+        }
+      ]
+    },
+    {
+      "question_id": "658aa107-3755-71ed-9fa7-62fc29893130",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "9873f654e339302586608fa641944890",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em redes neurais artificiais, para que serve a função de ativação nos neurônios?",
+        "options": [
+          "Calcular o erro entre a saída da rede e o rótulo esperado.",
+          "Garantir que a rede nunca incorra em sobreajuste.",
+          "Introduzir não linearidade, para aprender relações não lineares.",
+          "Eliminar a necessidade de ajuste dos pesos durante o treinamento."
+        ],
+        "explanation": "Sem função de ativação não linear, várias camadas equivaleriam a uma única transformação linear. Exemplos: ReLU, sigmoide, tanh. O cálculo do erro entre a saída e o rótulo é papel da função de perda, não da ativação. Os pesos continuam sendo ajustados no treino. Nenhuma ativação impede overfitting, que se trata com regularização e mais dados."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In artificial neural networks, what is the purpose of the activation function in the neurons?",
+          "options": [
+            "To compute the error between the network's output and the expected label.",
+            "To ensure that the network never overfits.",
+            "To introduce nonlinearity, in order to learn nonlinear relationships.",
+            "To eliminate the need to adjust the weights during training."
+          ],
+          "explanation": "Without a nonlinear activation function, several layers would be equivalent to a single linear transformation. Examples: ReLU, sigmoid, tanh. Computing the error between the output and the label is the role of the loss function, not the activation. The weights are still adjusted during training. No activation prevents overfitting, which is addressed with regularization and more data."
+        },
+        {
+          "locale": "es",
+          "prompt": "En las redes neuronales artificiales, ¿para qué sirve la función de activación de las neuronas?",
+          "options": [
+            "Para calcular el error entre la salida de la red y la etiqueta esperada.",
+            "Para garantizar que la red nunca incurra en sobreajuste.",
+            "Para introducir no linealidad y así aprender relaciones no lineales.",
+            "Para eliminar la necesidad de ajustar los pesos durante el entrenamiento."
+          ],
+          "explanation": "Sin una función de activación no lineal, varias capas equivaldrían a una única transformación lineal. Son ejemplos ReLU, la sigmoide y tanh. Calcular el error entre la salida y la etiqueta es tarea de la función de pérdida, no de la activación. Los pesos siguen ajustándose durante el entrenamiento. Ninguna función de activación impide el sobreajuste, que se aborda con regularización y más datos."
+        }
+      ]
+    },
+    {
+      "question_id": "6910b2c3-3f47-eee1-3d89-6b62c3a4d5e0",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "9323bccce249e28ca5e9f97f79e799bd",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Durante o treinamento de uma rede neural por descida do gradiente, a perda oscila e, em seguida, cresce a cada iteração. A causa mais provável é",
+        "options": [
+          "uso de validação cruzada, que altera os pesos do modelo ao trocar as partições",
+          "taxa de aprendizado excessivamente baixa, que impede qualquer variação nos pesos entre iterações",
+          "base de dados pequena demais, que faz o modelo convergir rápido para uma solução ótima",
+          "taxa de aprendizado excessivamente alta, que faz os passos ultrapassarem o mínimo da função de perda"
+        ],
+        "explanation": "Com passo grande demais, a atualização salta de um lado a outro do vale da função de perda e pode divergir, fazendo a perda subir. Taxa muito baixa causa convergência lenta, não crescimento da perda. Poucos dados afetam a generalização, não a divergência da otimização. A validação cruzada avalia o modelo em partições e não altera os pesos de um treinamento em andamento."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "During the training of a neural network by gradient descent, the loss oscillates and then grows with each iteration. The most likely cause is",
+          "options": [
+            "the use of cross-validation, which changes the model's weights when switching partitions",
+            "an excessively low learning rate, which prevents any change in the weights between iterations",
+            "a dataset that is too small, which makes the model converge quickly to an optimal solution",
+            "an excessively high learning rate, which makes the steps overshoot the minimum of the loss function"
+          ],
+          "explanation": "With too large a step, the update jumps from one side of the loss function's valley to the other and may diverge, making the loss rise. A very low rate causes slow convergence, not growth of the loss. Little data affects generalization, not the divergence of the optimization. Cross-validation evaluates the model on partitions and does not change the weights of an ongoing training run."
+        },
+        {
+          "locale": "es",
+          "prompt": "Durante el entrenamiento de una red neuronal por descenso del gradiente, la pérdida oscila y luego crece en cada iteración. La causa más probable es",
+          "options": [
+            "el uso de validación cruzada, que modifica los pesos del modelo al cambiar las particiones",
+            "una tasa de aprendizaje demasiado baja, que impide cualquier variación de los pesos entre iteraciones",
+            "una base de datos demasiado pequeña, que hace que el modelo converja rápidamente hacia una solución óptima",
+            "una tasa de aprendizaje demasiado alta, que hace que los pasos rebasen el mínimo de la función de pérdida"
+          ],
+          "explanation": "Con un paso demasiado grande, la actualización salta de un lado a otro del valle de la función de pérdida y puede divergir, lo que hace que la pérdida suba. Una tasa demasiado baja provoca una convergencia lenta, no un aumento de la pérdida. Tener pocos datos afecta la generalización, no la divergencia de la optimización. La validación cruzada evalúa el modelo en particiones y no modifica los pesos durante un entrenamiento en curso."
+        }
+      ]
+    },
+    {
+      "question_id": "6a42596f-50d5-257e-073a-1bca0bddd0ac",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "5795c1791d98413157a988a586262a2c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em um teste com 1100 casos, o modelo obteve VP = 60, FN = 40, FP = 100 e VN = 900. Qual é a especificidade (taxa de verdadeiros negativos)?",
+        "options": [
+          "0,375",
+          "0,87",
+          "0,60",
+          "0,90"
+        ],
+        "explanation": "Especificidade = VN/(VN+FP) = 900/(900+100) = 0,90. O valor 0,60 é a sensibilidade (60/100). O valor 0,375 é a precisão (60/160), que usa FP no denominador com VP. O valor 0,87 é a acurácia aproximada, (60+900)/1100, que mistura as duas classes em um único indicador."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a test with 1100 cases, the model obtained TP = 60, FN = 40, FP = 100, and TN = 900. What is the specificity (true negative rate)?",
+          "options": [
+            "0.375",
+            "0.87",
+            "0.60",
+            "0.90"
+          ],
+          "explanation": "Specificity = TN/(TN+FP) = 900/(900+100) = 0.90. The value 0.60 is the sensitivity (60/100). The value 0.375 is the precision (60/160), which uses FP in the denominator with TP. The value 0.87 is the approximate accuracy, (60+900)/1100, which mixes the two classes in a single indicator."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una prueba con 1100 casos, el modelo obtuvo VP = 60, FN = 40, FP = 100 y VN = 900. ¿Cuál es la especificidad (tasa de verdaderos negativos)?",
+          "options": [
+            "0,375",
+            "0,87",
+            "0,60",
+            "0,90"
+          ],
+          "explanation": "Especificidad = VN/(VN+FP) = 900/(900+100) = 0,90. El 0,60 es la sensibilidad (60/100). El 0,375 es la precisión (60/160), que usa FP en el denominador junto con VP. El 0,87 es la exactitud aproximada, (60+900)/1100, que combina las dos clases en un solo indicador."
+        }
+      ]
+    },
+    {
+      "question_id": "76211f78-ee98-9914-bfb6-1244dbacf5ec",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "51ba1fb68ea3ecdbf8a8ae6a74c6210a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma empresa tem 100 mil imagens, das quais apenas 500 estão rotuladas, e usa os rótulos disponíveis para orientar o aprendizado a partir também das imagens sem rótulo. Essa estratégia é conhecida como aprendizado",
+        "options": [
+          "puramente não supervisionado",
+          "puramente supervisionado",
+          "semissupervisionado",
+          "por reforço"
+        ],
+        "explanation": "O aprendizado semissupervisionado combina poucos exemplos rotulados com muitos não rotulados, aproveitando a estrutura dos dados sem rótulo. O aprendizado por reforço depende de recompensas do ambiente. O puramente supervisionado usaria apenas as 500 imagens rotuladas. O puramente não supervisionado ignoraria os rótulos disponíveis."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company has 100 thousand images, of which only 500 are labeled, and uses the available labels to guide learning from the unlabeled images as well. This strategy is known as",
+          "options": [
+            "purely unsupervised learning",
+            "purely supervised learning",
+            "semi-supervised learning",
+            "reinforcement learning"
+          ],
+          "explanation": "Semi-supervised learning combines a few labeled examples with many unlabeled ones, taking advantage of the structure of the unlabeled data. Reinforcement learning depends on rewards from the environment. Purely supervised learning would use only the 500 labeled images. Purely unsupervised learning would ignore the available labels."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa tiene 100 mil imágenes, de las cuales solo 500 están etiquetadas, y usa las etiquetas disponibles para orientar el aprendizaje también a partir de imágenes sin etiqueta. Esta estrategia se conoce como aprendizaje",
+          "options": [
+            "puramente no supervisado",
+            "puramente supervisado",
+            "semisupervisado",
+            "por refuerzo"
+          ],
+          "explanation": "El aprendizaje semisupervisado combina unos pocos ejemplos etiquetados con muchos sin etiquetar y aprovecha la estructura de los datos sin etiquetas. El aprendizaje por refuerzo depende de las recompensas del entorno. El aprendizaje puramente supervisado usaría solo las 500 imágenes etiquetadas. El aprendizaje puramente no supervisado ignoraría las etiquetas disponibles."
+        }
+      ]
+    }
+  ]
+}

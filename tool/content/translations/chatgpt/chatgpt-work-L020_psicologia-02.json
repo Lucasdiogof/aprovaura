@@ -1,0 +1,851 @@
+{
+  "batch_id": "chatgpt-work-L020_psicologia-02",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "count": 20,
+  "translations_count": 40,
+  "questions": [
+    {
+      "question_id": "8b500e2d-9492-1420-2b34-6c3aef05df82",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um professor retira o direito de a turma ir ao pátio após uma briga, e as brigas diminuem nas semanas seguintes. No vocabulário do condicionamento operante, a medida é:",
+        "options": [
+          "punição negativa, pois a retirada de algo desejável reduz o comportamento",
+          "reforço positivo, pois a adição de um estímulo agradável aumenta o comportamento",
+          "reforço negativo, pois a retirada de algo aumenta a frequência do comportamento",
+          "punição positiva, pois a adição de um estímulo aversivo reduz o comportamento"
+        ],
+        "explanation": "Remover um estímulo desejável (o pátio) com consequente redução da conduta é punição negativa. O reforço negativo também retira algo, mas é algo aversivo e a conduta aumenta. A punição positiva acrescentaria um estímulo aversivo, o que não ocorreu. O reforço positivo acrescentaria algo agradável para aumentar a conduta. O critério é o efeito sobre o comportamento e se o estímulo é adicionado ou retirado."
+      },
+      "source_hash": "806696853304e041541dd8b7939b1818",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A teacher takes away the class's right to go to the playground after a fight, and fights decrease in the following weeks. In the vocabulary of operant conditioning, the measure is:",
+          "options": [
+            "negative punishment, since the removal of something desirable reduces the behavior",
+            "positive reinforcement, since the addition of a pleasant stimulus increases the behavior",
+            "negative reinforcement, since the removal of something increases the frequency of the behavior",
+            "positive punishment, since the addition of an aversive stimulus reduces the behavior"
+          ],
+          "explanation": "Removing a desirable stimulus (the playground) with a consequent reduction in the behavior is negative punishment. Negative reinforcement also removes something, but it is something aversive and the behavior increases. Positive punishment would add an aversive stimulus, which did not occur. Positive reinforcement would add something pleasant to increase the behavior. The criterion is the effect on behavior and whether the stimulus is added or removed."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un profesor retira a la clase el derecho a ir al patio después de una pelea, y las peleas disminuyen en las semanas siguientes. En el condicionamiento operante, esta medida es",
+          "options": [
+            "castigo negativo, porque retirar algo deseable reduce la conducta",
+            "refuerzo positivo, porque añadir un estímulo agradable aumenta la conducta",
+            "refuerzo negativo, porque retirar algo aumenta la frecuencia de la conducta",
+            "castigo positivo, porque añadir un estímulo aversivo reduce la conducta"
+          ],
+          "explanation": "Retirar un estímulo deseable (el acceso al patio) y conseguir que disminuya la conducta es castigo negativo. En el refuerzo negativo también se retira algo, pero es un estímulo aversivo y la conducta aumenta. El castigo positivo añadiría un estímulo aversivo, lo que no ocurrió. El refuerzo positivo añadiría algo agradable para aumentar la conducta. Lo que distingue estos casos es el efecto sobre la conducta y si el estímulo se añade o se retira."
+        }
+      ]
+    },
+    {
+      "question_id": "9431d472-cf81-2d4f-bc4e-51e6f3d0ccff",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Na teoria da autodeterminação, o estado em que o aluno não vê sentido na tarefa, não se sente capaz de realizá-la e não age de forma intencional é chamado de:",
+        "options": [
+          "regulação identificada, em que o aluno reconhece o valor da tarefa",
+          "regulação integrada, em que o valor da tarefa se harmoniza com o eu",
+          "amotivação, em que o aluno não tem intenção de agir diante da tarefa",
+          "motivação intrínseca, em que a tarefa é feita pelo prazer que proporciona"
+        ],
+        "explanation": "A amotivação é a ausência de intenção de agir, ligada à falta de valor percebido ou de sentimento de competência. A motivação intrínseca ocorre quando a atividade é feita pelo prazer e interesse que ela proporciona. A regulação identificada e a integrada são formas de motivação extrínseca mais autônomas, em que o aluno reconhece valor na tarefa, o oposto da situação descrita."
+      },
+      "source_hash": "d1984840607256f713dc0dbe0b102fcc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In self-determination theory, the state in which the student sees no point in the task, does not feel capable of doing it, and does not act intentionally is called:",
+          "options": [
+            "identified regulation, in which the student recognizes the value of the task",
+            "integrated regulation, in which the value of the task is in harmony with the self",
+            "amotivation, in which the student has no intention of acting on the task",
+            "intrinsic motivation, in which the task is done for the pleasure it provides"
+          ],
+          "explanation": "Amotivation is the absence of intention to act, linked to a lack of perceived value or of a sense of competence. Intrinsic motivation occurs when the activity is done for the pleasure and interest it provides. Identified and integrated regulation are more autonomous forms of extrinsic motivation, in which the student recognizes value in the task, the opposite of the situation described."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la teoría de la autodeterminación, ¿cómo se llama el estado en que el estudiante no ve sentido a la tarea, no se siente capaz de realizarla y no actúa de manera intencional?",
+          "options": [
+            "regulación identificada, en la que el estudiante reconoce el valor de la tarea",
+            "regulación integrada, en la que el valor de la tarea armoniza con el yo",
+            "amotivación, en la que el estudiante no tiene intención de actuar ante la tarea",
+            "motivación intrínseca, en la que la tarea se realiza por el placer que produce"
+          ],
+          "explanation": "La amotivación es la ausencia de intención de actuar, ligada a no percibir valor en la tarea o a no sentirse competente. La motivación intrínseca ocurre cuando la actividad se realiza por el placer y el interés que genera. La regulación identificada y la integrada son formas más autónomas de motivación extrínseca en las que el estudiante reconoce un valor en la tarea, lo contrario de la situación descrita."
+        }
+      ]
+    },
+    {
+      "question_id": "998ac815-28be-2c3e-02bf-8f751d2adc12",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "A curva do esquecimento, de Ebbinghaus, sugere que, para fixar um conteúdo na memória, a estratégia mais adequada é:",
+        "options": [
+          "estudar tudo em uma única sessão longa na véspera da prova",
+          "ler uma única vez com muita atenção",
+          "evitar rever o conteúdo, para não confundir a memória",
+          "revisar em intervalos espaçados ao longo do tempo"
+        ],
+        "explanation": "Ebbinghaus mostrou que o esquecimento é rápido logo após o estudo e que revisões espaçadas desaceleram a perda, fortalecendo a retenção. Concentrar tudo em uma sessão na véspera favorece a retenção apenas de curto prazo. Evitar revisão deixa o esquecimento seguir seu curso. Uma única leitura, mesmo atenta, não garante retenção prolongada, pois a perda é intensa nos primeiros dias."
+      },
+      "source_hash": "f5f9366381d2abf2ed3a1dc5cccd6dd3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Ebbinghaus's forgetting curve suggests that, to fix content in memory, the most appropriate strategy is:",
+          "options": [
+            "studying everything in a single long session the night before the test",
+            "reading it once, very attentively",
+            "avoiding reviewing the content, so as not to confuse memory",
+            "reviewing at spaced intervals over time"
+          ],
+          "explanation": "Ebbinghaus showed that forgetting is rapid right after studying and that spaced reviews slow down the loss, strengthening retention. Concentrating everything in one session the night before favors only short-term retention. Avoiding review lets forgetting run its course. A single reading, even an attentive one, does not guarantee long-lasting retention, since the loss is intense in the first few days."
+        },
+        {
+          "locale": "es",
+          "prompt": "La curva del olvido de Ebbinghaus indica que la estrategia más adecuada para fijar un contenido en la memoria es",
+          "options": [
+            "estudiarlo todo en una sola sesión larga la víspera de la prueba",
+            "leerlo una sola vez con mucha atención",
+            "evitar repasar el contenido para no confundir la memoria",
+            "repasarlo a intervalos espaciados a lo largo del tiempo"
+          ],
+          "explanation": "Ebbinghaus mostró que el olvido es rápido justo después de estudiar y que los repasos espaciados ralentizan la pérdida y fortalecen la retención. Concentrar todo en una sesión la víspera favorece únicamente la retención a corto plazo. Evitar el repaso deja que el olvido siga su curso. Una sola lectura, incluso atenta, no garantiza una retención prolongada, pues la pérdida es intensa durante los primeros días."
+        }
+      ]
+    },
+    {
+      "question_id": "9c45b54b-a5be-5672-3633-07e3ed6299c2",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "No experimento clássico de Pavlov, o som da campainha, antes neutro, passou a provocar salivação no cão após ser pareado com o alimento. Nessa situação, a campainha é um:",
+        "options": [
+          "reforço positivo",
+          "estímulo condicionado",
+          "estímulo incondicionado",
+          "estímulo neutro permanente"
+        ],
+        "explanation": "A campainha, originalmente neutra, adquiriu o poder de eliciar salivação por associação com o alimento: tornou-se estímulo condicionado. O estímulo incondicionado é o alimento, que provoca a salivação sem aprendizagem. A noção de reforço positivo pertence ao condicionamento operante. Um estímulo neutro permanente não evocaria salivação, e o caso mostra o contrário."
+      },
+      "source_hash": "6ecb22893efa9778d4e37ac4e6d59c36",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In Pavlov's classic experiment, the sound of the bell, previously neutral, came to cause salivation in the dog after being paired with food. In this situation, the bell is a(n):",
+          "options": [
+            "positive reinforcement",
+            "conditioned stimulus",
+            "unconditioned stimulus",
+            "permanent neutral stimulus"
+          ],
+          "explanation": "The bell, originally neutral, acquired the power to elicit salivation through association with food: it became a conditioned stimulus. The unconditioned stimulus is the food, which causes salivation without learning. The notion of positive reinforcement belongs to operant conditioning. A permanent neutral stimulus would not evoke salivation, and the case shows the opposite."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el experimento clásico de Pavlov, el sonido de la campana, que antes era neutro, empezó a provocar salivación en el perro después de emparejarse con el alimento. En esta situación, la campana es un",
+          "options": [
+            "refuerzo positivo",
+            "estímulo condicionado",
+            "estímulo incondicionado",
+            "estímulo neutro permanente"
+          ],
+          "explanation": "La campana, originalmente neutra, adquirió la capacidad de provocar salivación por asociación con el alimento, con lo que se convirtió en un estímulo condicionado. El estímulo incondicionado es el alimento, que provoca la salivación sin aprendizaje. El refuerzo positivo pertenece al condicionamiento operante. Un estímulo neutro permanente no provocaría salivación, y el caso muestra lo contrario."
+        }
+      ]
+    },
+    {
+      "question_id": "9cee39ad-1da0-bde7-8532-d218a4a7a4ed",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Na aprendizagem por observação de Bandura, para que um aluno reproduza um comportamento visto em um colega, são necessários os processos de atenção, retenção, reprodução motora e motivação. Qual situação ilustra a falha do processo de retenção?",
+        "options": [
+          "O aluno estava distraído durante toda a demonstração e não prestou atenção ao colega.",
+          "O aluno lembra os passos, mas não tem coordenação para executá-los.",
+          "O aluno lembra e consegue executar, mas não vê utilidade em fazê-lo.",
+          "O aluno assistiu à demonstração, mas não consegue lembrar os passos mostrados."
+        ],
+        "explanation": "A retenção é a codificação e o armazenamento da informação observada; se o aluno viu mas não lembra os passos, há falha de retenção. Lembrar sem conseguir executar indica falha na reprodução motora. Estar distraído é falha de atenção. Saber fazer, mas não ter interesse, é falha de motivação. Cada situação aponta um dos quatro processos descritos pelo autor."
+      },
+      "source_hash": "c37ebc253cc006ff8942233b1ee2dfe3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In Bandura's observational learning, for a student to reproduce a behavior seen in a classmate, the processes of attention, retention, motor reproduction, and motivation are necessary. Which situation illustrates a failure of the retention process?",
+          "options": [
+            "The student was distracted during the whole demonstration and did not pay attention to the classmate.",
+            "The student remembers the steps, but lacks the coordination to perform them.",
+            "The student remembers and is able to perform it, but sees no use in doing so.",
+            "The student watched the demonstration, but cannot remember the steps shown."
+          ],
+          "explanation": "Retention is the encoding and storage of the observed information; if the student saw but does not remember the steps, there is a retention failure. Remembering without being able to perform indicates a failure in motor reproduction. Being distracted is a failure of attention. Knowing how to do it but having no interest is a failure of motivation. Each situation points to one of the four processes described by the author."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el aprendizaje por observación de Bandura, para que un estudiante reproduzca una conducta que ha visto en un compañero son necesarios los procesos de atención, retención, reproducción motora y motivación. ¿Qué situación ilustra una falla en el proceso de retención?",
+          "options": [
+            "El estudiante estuvo distraído durante toda la demostración y no prestó atención al compañero.",
+            "El estudiante recuerda los pasos, pero no tiene coordinación para ejecutarlos.",
+            "El estudiante recuerda los pasos y puede ejecutarlos, pero no les ve utilidad.",
+            "El estudiante observó la demostración, pero no logra recordar los pasos mostrados."
+          ],
+          "explanation": "La retención es la codificación y el almacenamiento de la información observada. Si el estudiante vio la demostración pero no recuerda los pasos, falla la retención. Recordar sin poder ejecutar indica una falla en la reproducción motora. Estar distraído es una falla de atención. Saber hacerlo sin tener interés es una falla de motivación. Cada situación corresponde a uno de los cuatro procesos descritos por el autor."
+        }
+      ]
+    },
+    {
+      "question_id": "a038eb79-1ab1-1d8a-ffdd-1d21ec7994ae",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Dois alunos obtiveram nota baixa. Um diz: 'não estudei o suficiente'; outro: 'o professor pegou pesado na prova'. Pela teoria da atribuição, qual o efeito motivacional mais provável?",
+        "options": [
+          "O segundo tende a se esforçar mais, pois assume responsabilidade pessoal pelo resultado.",
+          "O primeiro tende a manter expectativa de melhora, pois atribui o fracasso a causa controlável.",
+          "O primeiro tende a desanimar, pois atribui o fracasso a uma limitação estável de capacidade.",
+          "O segundo tende a manter expectativa de melhora, pois vê o fracasso como causa interna e estável."
+        ],
+        "explanation": "Esforço insuficiente é causa interna, instável e controlável: preserva a expectativa de mudança no próximo desempenho. Atribuir o fracasso do primeiro aluno a limitação estável de capacidade não corresponde à sua fala. A explicação do segundo é externa (dificuldade da prova), o que não o leva a assumir responsabilidade pessoal nem a ver o fracasso como causa interna e estável. A teoria de Weiner afirma que o tipo de atribuição influencia expectativas e comportamento."
+      },
+      "source_hash": "5d373b9a3861a8496db9f1ec7293c66b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Two students got a low grade. One says: \"I didn't study enough\"; the other: \"the teacher made the test too hard.\" According to attribution theory, what is the most likely motivational effect?",
+          "options": [
+            "The second tends to make more effort, since he takes personal responsibility for the result.",
+            "The first tends to maintain an expectation of improvement, since he attributes the failure to a controllable cause.",
+            "The first tends to become discouraged, since he attributes the failure to a stable limitation of ability.",
+            "The second tends to maintain an expectation of improvement, since he sees the failure as an internal and stable cause."
+          ],
+          "explanation": "Insufficient effort is an internal, unstable, and controllable cause: it preserves the expectation of change in the next performance. Attributing the first student's failure to a stable limitation of ability does not correspond to what he said. The second's explanation is external (the difficulty of the test), which does not lead him to take personal responsibility or to see the failure as an internal and stable cause. Weiner's theory states that the type of attribution influences expectations and behavior."
+        },
+        {
+          "locale": "es",
+          "prompt": "Dos estudiantes obtuvieron una calificación baja. Uno dice: \"No estudié lo suficiente\", y el otro dice: \"El profesor puso una prueba muy difícil\". Según la teoría de la atribución, ¿cuál es el efecto más probable sobre la motivación?",
+          "options": [
+            "El segundo tiende a esforzarse más, pues asume la responsabilidad personal por el resultado.",
+            "El primero tiende a mantener su expectativa de mejora, pues atribuye el fracaso a una causa controlable.",
+            "El primero tiende a desanimarse, pues atribuye el fracaso a una limitación estable de su capacidad.",
+            "El segundo tiende a mantener su expectativa de mejora, pues considera que el fracaso se debe a una causa interna y estable."
+          ],
+          "explanation": "Un esfuerzo insuficiente es una causa interna, inestable y controlable, por lo que se mantiene la expectativa de un cambio en el próximo desempeño. Atribuir el fracaso del primer estudiante a una limitación estable de su capacidad no corresponde a lo que dijo. La explicación del segundo es externa (la dificultad de la prueba), lo que no lo lleva a asumir la responsabilidad personal ni a ver el fracaso como resultado de una causa interna y estable. La teoría de Weiner sostiene que el tipo de atribución influye en las expectativas y la conducta."
+        }
+      ]
+    },
+    {
+      "question_id": "a1c8f1ce-0a4c-872b-cf66-8fbf98ae9afc",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Na teoria da autodeterminação, um aluno que estuda para não se sentir culpado diante dos pais, mesmo sem apreciar a matéria, apresenta regulação:",
+        "options": [
+          "introjetada, em que a conduta é movida por culpa, ansiedade ou aprovação",
+          "identificada, em que o aluno reconhece o valor da atividade para seus objetivos",
+          "intrínseca, em que o interesse pela tarefa é a própria recompensa",
+          "integrada, em que o valor da atividade se harmoniza com os demais valores do eu"
+        ],
+        "explanation": "Na regulação introjetada, o aluno age para evitar culpa ou ansiedade ou para obter aprovação: o controle já foi internalizado, mas continua sentido como pressão. A regulação intrínseca vem do prazer na tarefa, ausente aqui. A identificada envolve reconhecer a importância da atividade e é mais autônoma. A integrada é a forma mais autônoma de motivação extrínseca. Nenhuma dessas outras descreve a culpa como motor."
+      },
+      "source_hash": "2be23c79885995b6fb1e7922ba127964",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In self-determination theory, a student who studies so as not to feel guilty before his parents, even without enjoying the subject, shows regulation that is:",
+          "options": [
+            "introjected, in which behavior is driven by guilt, anxiety, or approval",
+            "identified, in which the student recognizes the value of the activity for his goals",
+            "intrinsic, in which interest in the task is the reward itself",
+            "integrated, in which the value of the activity is in harmony with the other values of the self"
+          ],
+          "explanation": "In introjected regulation, the student acts to avoid guilt or anxiety or to gain approval: control has already been internalized, but is still felt as pressure. Intrinsic regulation comes from pleasure in the task, absent here. Identified regulation involves recognizing the importance of the activity and is more autonomous. Integrated regulation is the most autonomous form of extrinsic motivation. None of these others describes guilt as the driver."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la teoría de la autodeterminación, un estudiante que estudia para no sentirse culpable ante sus padres, aunque la materia no le guste, presenta una regulación",
+          "options": [
+            "introyectada, en la que la conducta está motivada por la culpa, la ansiedad o la aprobación",
+            "identificada, en la que el estudiante reconoce el valor de la actividad para sus objetivos",
+            "intrínseca, en la que el interés por la tarea es la recompensa en sí",
+            "integrada, en la que el valor de la actividad armoniza con los demás valores del yo"
+          ],
+          "explanation": "En la regulación introyectada, el estudiante actúa para evitar la culpa o la ansiedad o para obtener aprobación. El control ya se ha interiorizado, pero sigue sintiéndose como presión. La regulación intrínseca nace del placer que da la tarea, ausente aquí. La identificada implica reconocer la importancia de la actividad y es más autónoma. La integrada es la forma más autónoma de motivación extrínseca. Ninguna de las otras explica la culpa como motivo para actuar."
+        }
+      ]
+    },
+    {
+      "question_id": "a5fcb1e5-8e33-6ef1-12fc-13a92922e322",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Na teoria da autodeterminação, a motivação intrínseca é aquela em que:",
+        "options": [
+          "A pessoa não percebe relação entre sua ação e os resultados obtidos.",
+          "A pessoa age pelo interesse e pela satisfação da própria atividade.",
+          "A pessoa realiza a atividade por pressão do grupo e por medo de exclusão.",
+          "A pessoa realiza a atividade para obter notas, prêmios ou evitar punições."
+        ],
+        "explanation": "Na teoria da autodeterminação, a motivação intrínseca vem do prazer e do interesse pela própria atividade. Agir para obter notas, prêmios ou evitar punições é motivação extrínseca; ceder à pressão do grupo é regulação externa ou introjetada; não perceber relação entre ação e resultado caracteriza a amotivação."
+      },
+      "source_hash": "0cb710f8a637931b1fd90e58888dd6d1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In self-determination theory, intrinsic motivation is that in which:",
+          "options": [
+            "The person perceives no relationship between their action and the results obtained.",
+            "The person acts out of interest in and satisfaction with the activity itself.",
+            "The person carries out the activity due to group pressure and fear of exclusion.",
+            "The person carries out the activity to obtain grades, prizes, or avoid punishment."
+          ],
+          "explanation": "In self-determination theory, intrinsic motivation comes from pleasure in and interest in the activity itself. Acting to obtain grades, prizes, or avoid punishment is extrinsic motivation; giving in to group pressure is external or introjected regulation; not perceiving a relationship between action and result characterizes amotivation."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la teoría de la autodeterminación, la motivación intrínseca se da cuando",
+          "options": [
+            "La persona no percibe una relación entre su acción y los resultados obtenidos.",
+            "La persona actúa por el interés y la satisfacción que le produce la propia actividad.",
+            "La persona realiza la actividad por presión del grupo y por miedo a la exclusión.",
+            "La persona realiza la actividad para obtener calificaciones o premios, o para evitar castigos."
+          ],
+          "explanation": "En la teoría de la autodeterminación, la motivación intrínseca surge del placer y el interés por la actividad en sí. Actuar para obtener calificaciones o premios o para evitar castigos es motivación extrínseca. Ceder a la presión del grupo es regulación externa o introyectada. No percibir una relación entre la acción y el resultado caracteriza la amotivación."
+        }
+      ]
+    },
+    {
+      "question_id": "ab31c505-6577-014b-423b-563e10e463b8",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Qual é a característica de uma aprendizagem mecânica, na visão de Ausubel?",
+        "options": [
+          "O conteúdo é memorizado de modo literal, sem ancoragem em conceitos prévios do aluno.",
+          "O conteúdo é ensinado em contexto social significativo, com mediação do professor.",
+          "O conteúdo é relacionado de modo não arbitrário a conceitos prévios que o aluno já possui.",
+          "O conteúdo é descoberto pelo aluno por meio de experimentação orientada pelo professor."
+        ],
+        "explanation": "Na aprendizagem mecânica o conteúdo é memorizado de forma literal e arbitrária, sem ancoragem em subsunçores; tende a ser pouco duradoura e pouco transferível. Relacionar de modo não arbitrário ao que o aluno já sabe define a aprendizagem significativa. Descoberta orientada e contexto social mediado são métodos, não tipos de aprendizagem: um conteúdo descoberto pode ser decorado mecanicamente, e um conteúdo exposto pode ser aprendido de forma significativa."
+      },
+      "source_hash": "06f5f4b0bba90a011d4ea2b8c1579ea8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the characteristic of rote learning, in Ausubel's view?",
+          "options": [
+            "The content is memorized literally, without anchoring in the student's prior concepts.",
+            "The content is taught in a meaningful social context, with the teacher's mediation.",
+            "The content is related in a non-arbitrary way to prior concepts the student already has.",
+            "The content is discovered by the student through experimentation guided by the teacher."
+          ],
+          "explanation": "In rote learning the content is memorized literally and arbitrarily, without anchoring in subsumers; it tends to be short-lived and hardly transferable. Relating it in a non-arbitrary way to what the student already knows defines meaningful learning. Guided discovery and a mediated social context are methods, not types of learning: discovered content can be memorized by rote, and expository content can be learned meaningfully."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué caracteriza al aprendizaje mecánico según Ausubel?",
+          "options": [
+            "El contenido se memoriza literalmente, sin anclarse en conceptos previos del estudiante.",
+            "El contenido se enseña en un contexto social significativo, con la mediación del profesor.",
+            "El contenido se relaciona de manera no arbitraria con conceptos previos que el estudiante ya posee.",
+            "El estudiante descubre el contenido por medio de la experimentación que guía el profesor."
+          ],
+          "explanation": "En el aprendizaje mecánico se memoriza el contenido de forma literal y arbitraria, sin anclarlo en subsumidores. Tiende a ser poco duradero y poco transferible. La relación no arbitraria con lo que el estudiante ya sabe define el aprendizaje significativo. El descubrimiento guiado y el contexto social mediado son métodos, no tipos de aprendizaje. Un contenido descubierto se puede memorizar mecánicamente, y uno expuesto se puede aprender de manera significativa."
+        }
+      ]
+    },
+    {
+      "question_id": "bdaa0813-2224-ee5a-348d-933423bd5872",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma professora apresenta, em uma única aula, muitos conceitos novos, com textos longos, slides carregados e explicações orais simultâneas. Os alunos reclamam de não conseguir acompanhar. De acordo com a teoria da carga cognitiva (Sweller), isso ocorre porque:",
+        "options": [
+          "a memória de longo prazo é limitada e não consegue armazenar conceitos novos",
+          "os alunos não têm motivação suficiente para estudar conteúdos tão extensos",
+          "a atenção só funciona com estímulos visuais, e a fala atrapalha a compreensão dos conteúdos novos",
+          "a memória de trabalho é limitada, e o excesso de informação simultânea a sobrecarrega"
+        ],
+        "explanation": "A teoria da carga cognitiva sustenta que a memória de trabalho processa poucos elementos por vez; o excesso de informação simultânea impede a construção de esquemas na memória de longo prazo. A capacidade da memória de longo prazo é considerada praticamente ilimitada. Atribuir tudo à motivação ignora a limitação cognitiva. A ideia de que só estímulos visuais funcionam não é proposta da teoria."
+      },
+      "source_hash": "4e378a8af59b62ee0c9c5cf65a9a0c34",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A teacher presents, in a single class, many new concepts, with long texts, crowded slides, and simultaneous oral explanations. The students complain that they cannot keep up. According to cognitive load theory (Sweller), this happens because:",
+          "options": [
+            "long-term memory is limited and cannot store new concepts",
+            "the students do not have enough motivation to study such extensive content",
+            "attention only works with visual stimuli, and speech hinders the understanding of new content",
+            "working memory is limited, and the excess of simultaneous information overloads it"
+          ],
+          "explanation": "Cognitive load theory holds that working memory processes few elements at a time; an excess of simultaneous information prevents the construction of schemas in long-term memory. The capacity of long-term memory is considered practically unlimited. Attributing everything to motivation ignores the cognitive limitation. The idea that only visual stimuli work is not a proposition of the theory."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una sola clase, una profesora presenta muchos conceptos nuevos, con textos largos, diapositivas recargadas y explicaciones orales simultáneas. Los estudiantes se quejan de que no pueden seguir la clase. Según la teoría de la carga cognitiva (Sweller), esto ocurre porque",
+          "options": [
+            "la memoria a largo plazo es limitada y no puede almacenar conceptos nuevos",
+            "los estudiantes no tienen suficiente motivación para estudiar contenidos tan extensos",
+            "la atención solo funciona con estímulos visuales, y el habla dificulta la comprensión de los contenidos nuevos",
+            "la memoria de trabajo es limitada y el exceso de información simultánea la sobrecarga"
+          ],
+          "explanation": "La teoría de la carga cognitiva sostiene que la memoria de trabajo procesa pocos elementos a la vez. El exceso de información simultánea impide construir esquemas en la memoria a largo plazo, cuya capacidad se considera prácticamente ilimitada. Atribuirlo todo a la motivación ignora la limitación cognitiva. La teoría no sostiene que solo funcionen los estímulos visuales."
+        }
+      ]
+    },
+    {
+      "question_id": "ce88a935-eb14-5ea2-76ae-1775502bfeed",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em relação à avaliação formativa na perspectiva da psicologia da aprendizagem, o feedback mais eficaz é aquele que:",
+        "options": [
+          "Informa o que foi bem feito e como melhorar, com foco na tarefa e não na pessoa.",
+          "Compara o desempenho do aluno ao da turma, indicando sua posição relativa no grupo.",
+          "Elogia o esforço e a dedicação do aluno de modo geral, valorizando a participação.",
+          "Aponta a nota e os erros cometidos, listando as questões em que o aluno falhou."
+        ],
+        "explanation": "Feedback formativo orienta o aluno quanto a critérios, lacunas e caminhos para melhorar, com foco na tarefa e no processo, o que favorece a autorregulação. Comparar com a turma informa posição relativa, não como avançar; elogio geral não indica o que ajustar; e listar nota e erros sem orientar a correção deixa o aluno sem direção para melhorar."
+      },
+      "source_hash": "cd46bc7ab863eda1816a37026f256e23",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Regarding formative assessment from the perspective of the psychology of learning, the most effective feedback is that which:",
+          "options": [
+            "Says what was done well and how to improve, focusing on the task and not on the person.",
+            "Compares the student's performance with that of the class, indicating their relative position in the group.",
+            "Praises the student's effort and dedication in general, valuing participation.",
+            "Points out the grade and the mistakes made, listing the questions the student got wrong."
+          ],
+          "explanation": "Formative feedback guides the student regarding criteria, gaps, and ways to improve, focusing on the task and the process, which fosters self-regulation. Comparing with the class reports relative position, not how to advance; general praise does not indicate what to adjust; and listing the grade and mistakes without guiding the correction leaves the student with no direction for improvement."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la evaluación formativa, desde la perspectiva de la psicología del aprendizaje, la retroalimentación más eficaz es la que",
+          "options": [
+            "Informa de lo que se hizo bien y de cómo mejorar, centrándose en la tarea y no en la persona.",
+            "Compara el desempeño del estudiante con el de la clase, para indicar su posición relativa en el grupo.",
+            "Elogia de manera general el esfuerzo y la dedicación del estudiante, valorando su participación.",
+            "Indica la calificación y los errores cometidos y enumera las preguntas que el estudiante respondió mal."
+          ],
+          "explanation": "La retroalimentación formativa orienta al estudiante sobre los criterios, las carencias y las vías de mejora. Se centra en la tarea y en el proceso, lo que favorece la autorregulación. Comparar con la clase indica una posición relativa, pero no explica cómo avanzar. Un elogio general no indica qué ajustar. Enumerar la calificación y los errores sin orientar su corrección deja al estudiante sin indicaciones para mejorar."
+        }
+      ]
+    },
+    {
+      "question_id": "cff9fdaa-dab4-7dc0-a85f-6f0e74f7f093",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um professor dá um ponto extra de forma imprevisível, em média a cada quatro tarefas entregues, e os alunos mantêm o hábito de entregar mesmo quando os pontos deixam de ser dados por algum tempo. Isso se explica porque, em Skinner:",
+        "options": [
+          "o reforço contínuo mantém o comportamento por mais tempo depois de suspenso",
+          "a imprevisibilidade do reforço elimina o efeito do condicionamento operante",
+          "o reforço intermitente produz comportamento mais resistente à extinção que o contínuo",
+          "o reforço só funciona quando o aluno sabe exatamente quando e como será recompensado pelo professor"
+        ],
+        "explanation": "Esquemas intermitentes, sobretudo os de razão variável, geram respostas persistentes mesmo depois de o reforço ser suspenso, pois o aprendiz está habituado a não ser reforçado a cada resposta. O reforço contínuo leva a extinção mais rápida quando suspenso. A imprevisibilidade não anula o condicionamento, ao contrário, o fortalece. Saber previamente o momento do reforço não é condição para ele funcionar."
+      },
+      "source_hash": "edd00a49eb9f8b82792a3fe12452b069",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A teacher gives an extra point unpredictably, on average every four assignments handed in, and the students keep the habit of handing them in even when the points stop being given for a while. This is explained because, in Skinner:",
+          "options": [
+            "continuous reinforcement maintains the behavior longer after it is withdrawn",
+            "the unpredictability of reinforcement eliminates the effect of operant conditioning",
+            "intermittent reinforcement produces behavior more resistant to extinction than continuous reinforcement",
+            "reinforcement only works when the student knows exactly when and how the teacher will reward them"
+          ],
+          "explanation": "Intermittent schedules, especially variable-ratio ones, generate persistent responses even after reinforcement is withdrawn, since the learner is used to not being reinforced for every response. Continuous reinforcement leads to faster extinction when withdrawn. Unpredictability does not cancel conditioning; on the contrary, it strengthens it. Knowing the moment of reinforcement in advance is not a condition for it to work."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un profesor da un punto extra de manera imprevisible, en promedio cada cuatro tareas entregadas. Los estudiantes siguen entregando tareas incluso cuando dejan de recibir puntos durante un tiempo. Según Skinner, esto se explica porque",
+          "options": [
+            "el refuerzo continuo mantiene la conducta durante más tiempo después de suspenderse",
+            "la imprevisibilidad del refuerzo elimina el efecto del condicionamiento operante",
+            "el refuerzo intermitente produce conductas más resistentes a la extinción que el refuerzo continuo",
+            "el refuerzo solo funciona cuando el estudiante sabe exactamente cuándo y cómo lo recompensará el profesor"
+          ],
+          "explanation": "Los programas intermitentes, sobre todo los de razón variable, generan respuestas persistentes aun después de suspender el refuerzo, pues el aprendiz está acostumbrado a que no se refuerce cada respuesta. Cuando se suspende el refuerzo continuo, la extinción ocurre con mayor rapidez. La imprevisibilidad no anula el condicionamiento. Al contrario, lo fortalece. Saber de antemano el momento del refuerzo no es condición para que funcione."
+        }
+      ]
+    },
+    {
+      "question_id": "d25fe9e4-cf88-e5a7-59ac-4d9b5044448c",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Sobre o efeito de recompensas extrínsecas percebidas como controladoras, a teoria da autodeterminação aponta que elas podem:",
+        "options": [
+          "Reduzir o interesse intrínseco, pois a causa do comportamento passa a ser percebida na recompensa.",
+          "Não alterar o interesse intrínseco, pois motivação intrínseca e extrínseca operam em sistemas independentes.",
+          "Elevar a competência percebida em qualquer caso, pois todo prêmio informa sobre o desempenho.",
+          "Reforçar a autonomia do aluno, pois a recompensa torna a escolha da tarefa mais livre."
+        ],
+        "explanation": "Recompensas percebidas como controladoras deslocam a causa percebida do comportamento para o prêmio e podem reduzir o interesse espontâneo pela tarefa (efeito de sobrejustificação), por frustrar a necessidade de autonomia. Não tornam a escolha mais livre; motivação intrínseca e extrínseca não são sistemas independentes nesse caso; e só recompensas percebidas como informativas tendem a elevar a competência percebida, não todo prêmio."
+      },
+      "source_hash": "28f93d8ca4f87c90652ab5ef0027e10b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Regarding the effect of extrinsic rewards perceived as controlling, self-determination theory points out that they can:",
+          "options": [
+            "Reduce intrinsic interest, since the cause of the behavior comes to be perceived as lying in the reward.",
+            "Leave intrinsic interest unchanged, since intrinsic and extrinsic motivation operate in independent systems.",
+            "Raise perceived competence in every case, since every prize gives information about performance.",
+            "Strengthen the student's autonomy, since the reward makes the choice of task freer."
+          ],
+          "explanation": "Rewards perceived as controlling shift the perceived cause of the behavior to the prize and can reduce spontaneous interest in the task (overjustification effect), by frustrating the need for autonomy. They do not make the choice freer; intrinsic and extrinsic motivation are not independent systems in this case; and only rewards perceived as informational tend to raise perceived competence, not every prize."
+        },
+        {
+          "locale": "es",
+          "prompt": "Con respecto al efecto de las recompensas extrínsecas percibidas como una forma de control, la teoría de la autodeterminación indica que pueden",
+          "options": [
+            "Reducir el interés intrínseco, pues la recompensa pasa a percibirse como la causa de la conducta.",
+            "Dejar intacto el interés intrínseco, pues la motivación intrínseca y la extrínseca operan en sistemas independientes.",
+            "Elevar la competencia percibida en cualquier caso, pues todo premio informa sobre el desempeño.",
+            "Reforzar la autonomía del estudiante, pues la recompensa hace más libre la elección de la tarea."
+          ],
+          "explanation": "Las recompensas percibidas como una forma de control desplazan la causa percibida de la conducta hacia el premio. Pueden reducir el interés espontáneo por la tarea (efecto de sobrejustificación) al frustrar la necesidad de autonomía. No vuelven más libre la elección. En este caso, la motivación intrínseca y la extrínseca no son sistemas independientes. Solo las recompensas que se perciben como informativas tienden a elevar la competencia percibida, no todos los premios."
+        }
+      ]
+    },
+    {
+      "question_id": "deaeb774-b464-b518-5190-65026f274e4a",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Segundo Bandura, a principal fonte de autoeficácia é:",
+        "options": [
+          "a ausência de situações de dificuldade na trajetória escolar",
+          "as experiências pessoais de êxito em tarefas semelhantes",
+          "o incentivo verbal de terceiros, mesmo sem evidências de desempenho",
+          "a comparação com colegas de desempenho muito superior"
+        ],
+        "explanation": "Para Bandura, as experiências diretas de êxito (domínio) são a fonte mais poderosa de autoeficácia, pois fornecem evidência concreta da própria capacidade. A persuasão verbal contribui, mas é mais frágil. Evitar toda dificuldade impede que o aluno se perceba superando desafios. A comparação com colegas muito superiores tende a diminuir a confiança, e não a fortalecê-la."
+      },
+      "source_hash": "93f11cca8af12e530a9e552c88cc006a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "According to Bandura, the main source of self-efficacy is:",
+          "options": [
+            "the absence of difficult situations in one's school career",
+            "personal experiences of success in similar tasks",
+            "verbal encouragement from others, even without evidence of performance",
+            "comparison with classmates of much higher performance"
+          ],
+          "explanation": "For Bandura, direct experiences of success (mastery) are the most powerful source of self-efficacy, since they provide concrete evidence of one's own ability. Verbal persuasion contributes, but is weaker. Avoiding all difficulty prevents the student from seeing themselves overcoming challenges. Comparison with much higher-performing classmates tends to decrease confidence, not strengthen it."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según Bandura, ¿cuál es la principal fuente de autoeficacia?",
+          "options": [
+            "la ausencia de dificultades en la trayectoria escolar",
+            "las experiencias personales de éxito en tareas similares",
+            "el estímulo verbal de otras personas, incluso sin evidencia del desempeño",
+            "la comparación con compañeros de desempeño muy superior"
+          ],
+          "explanation": "Para Bandura, las experiencias directas de éxito (dominio) son la fuente más poderosa de autoeficacia porque proporcionan evidencia concreta de la propia capacidad. La persuasión verbal contribuye, pero es más frágil. Evitar toda dificultad impide que el estudiante se vea superando desafíos. La comparación con compañeros muy superiores tiende a disminuir la confianza, en lugar de fortalecerla."
+        }
+      ]
+    },
+    {
+      "question_id": "e8cfe02c-8957-5e21-e81f-edc20dcbc07d",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em Carol Dweck, ao elogiar um aluno por 'ser muito inteligente' após um acerto, o professor corre o risco de reforçar:",
+        "options": [
+          "a mentalidade fixa, em que o desempenho é visto como prova de uma capacidade imutável",
+          "a atribuição à sorte, em que o êxito independe do aluno",
+          "a mentalidade de crescimento, em que o esforço e as estratégias são valorizados",
+          "a motivação intrínseca, em que o prazer da tarefa é a recompensa principal"
+        ],
+        "explanation": "Elogiar a inteligência como traço fixo tende a promover a mentalidade fixa: o aluno passa a temer o erro, pois ele poderia revelar falta de capacidade. O elogio ao esforço e às estratégias é o que favorece a mentalidade de crescimento. A motivação intrínseca não é diretamente reforçada por rótulos de talento. A atribuição à sorte seria mais compatível com um elogio como 'você teve sorte'."
+      },
+      "source_hash": "555e29872230b21c5f85329e8c92f264",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In Carol Dweck, by praising a student for \"being very smart\" after a correct answer, the teacher runs the risk of reinforcing:",
+          "options": [
+            "the fixed mindset, in which performance is seen as proof of an unchangeable ability",
+            "attribution to luck, in which success does not depend on the student",
+            "the growth mindset, in which effort and strategies are valued",
+            "intrinsic motivation, in which the pleasure of the task is the main reward"
+          ],
+          "explanation": "Praising intelligence as a fixed trait tends to promote the fixed mindset: the student comes to fear mistakes, since they could reveal a lack of ability. Praise for effort and strategies is what fosters the growth mindset. Intrinsic motivation is not directly reinforced by labels of talent. Attribution to luck would be more compatible with praise such as \"you were lucky.\""
+        },
+        {
+          "locale": "es",
+          "prompt": "Según Carol Dweck, al elogiar a un estudiante por \"ser muy inteligente\" tras un acierto, el profesor corre el riesgo de reforzar",
+          "options": [
+            "la mentalidad fija, en la que el desempeño se ve como prueba de una capacidad inmutable",
+            "la atribución a la suerte, en la que el éxito no depende del estudiante",
+            "la mentalidad de crecimiento, en la que se valoran el esfuerzo y las estrategias",
+            "la motivación intrínseca, en la que el placer de la tarea es la recompensa principal"
+          ],
+          "explanation": "Elogiar la inteligencia como rasgo fijo tiende a fomentar la mentalidad fija. El estudiante empieza a temer los errores porque podrían revelar falta de capacidad. Elogiar el esfuerzo y las estrategias es lo que favorece la mentalidad de crecimiento. Las etiquetas de talento no refuerzan directamente la motivación intrínseca. La atribución a la suerte sería más compatible con un elogio como \"tuviste suerte\"."
+        }
+      ]
+    },
+    {
+      "question_id": "ec08a800-929a-fb9c-b5f9-2d09605c9f66",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Após repetidas experiências de fracasso que não consegue controlar, um aluno passa a nem tentar resolver tarefas que poderia dominar. Esse padrão é descrito na psicologia da aprendizagem como:",
+        "options": [
+          "desamparo aprendido, em que o sujeito passa a crer que seus esforços não alteram os resultados",
+          "reforço intermitente, em que as respostas são reforçadas de forma imprevisível",
+          "autoeficácia elevada, em que o sujeito confia em sua capacidade de enfrentar desafios",
+          "metas de aprendizagem, em que o foco é a compreensão do conteúdo"
+        ],
+        "explanation": "O desamparo aprendido, descrito por Seligman, surge após experiências repetidas de incontrolabilidade: o sujeito generaliza a crença de que nada do que faz altera o resultado e deixa de tentar. A autoeficácia elevada levaria a persistir. O reforço intermitente aumentaria a persistência. Metas de aprendizagem estariam associadas a enfrentar desafios, o contrário do que ocorre no caso."
+      },
+      "source_hash": "eaa6cb5005a7f38437da8c8fd01684c2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "After repeated experiences of failure that he cannot control, a student stops even trying to solve tasks he could master. This pattern is described in the psychology of learning as:",
+          "options": [
+            "learned helplessness, in which the subject comes to believe that their efforts do not change the results",
+            "intermittent reinforcement, in which responses are reinforced unpredictably",
+            "high self-efficacy, in which the subject trusts their ability to face challenges",
+            "learning goals, in which the focus is on understanding the content"
+          ],
+          "explanation": "Learned helplessness, described by Seligman, arises after repeated experiences of uncontrollability: the subject generalizes the belief that nothing they do changes the result and stops trying. High self-efficacy would lead to persistence. Intermittent reinforcement would increase persistence. Learning goals would be associated with facing challenges, the opposite of what happens in the case."
+        },
+        {
+          "locale": "es",
+          "prompt": "Tras repetidas experiencias de fracaso que no puede controlar, un estudiante deja incluso de intentar resolver tareas que podría dominar. En psicología del aprendizaje, este patrón se describe como",
+          "options": [
+            "indefensión aprendida, en la que la persona llega a creer que sus esfuerzos no cambian los resultados",
+            "refuerzo intermitente, en el que las respuestas se refuerzan de forma imprevisible",
+            "autoeficacia elevada, en la que la persona confía en su capacidad para afrontar desafíos",
+            "metas de aprendizaje, en las que el foco está en comprender el contenido"
+          ],
+          "explanation": "La indefensión aprendida, descrita por Seligman, surge tras experiencias repetidas de falta de control. La persona generaliza la creencia de que nada de lo que hace altera el resultado y deja de intentarlo. Una autoeficacia elevada llevaría a persistir. El refuerzo intermitente aumentaría la persistencia. Las metas de aprendizaje estarían ligadas a afrontar desafíos, lo contrario de lo que ocurre en este caso."
+        }
+      ]
+    },
+    {
+      "question_id": "f4106f29-4527-0670-baba-5bf49a727dbb",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Para ensinar uma criança a escrever o próprio nome, a professora elogia primeiro qualquer tentativa de segurar o lápis, depois traços, depois letras e, por fim, o nome completo. Esse procedimento skinneriano chama-se:",
+        "options": [
+          "generalização, que estende uma resposta a estímulos semelhantes",
+          "modelagem, que reforça aproximações sucessivas do comportamento-alvo",
+          "extinção, que suspende o reforço de comportamentos antes aprendidos",
+          "encadeamento reverso, que ensina primeiro o último passo de uma sequência"
+        ],
+        "explanation": "Reforçar etapas cada vez mais próximas do comportamento final é a modelagem (shaping). A extinção consistiria em retirar o reforço de um comportamento já aprendido. A generalização é a extensão de uma resposta a estímulos parecidos, e não o processo de construção gradual da resposta. O encadeamento reverso ensina primeiro o último elo de uma cadeia, o que difere da aproximação sucessiva descrita."
+      },
+      "source_hash": "b19d50a56efbed89b30e2a85075c1ff1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "To teach a child to write her own name, the teacher first praises any attempt to hold the pencil, then strokes, then letters, and finally the full name. This Skinnerian procedure is called:",
+          "options": [
+            "generalization, which extends a response to similar stimuli",
+            "shaping, which reinforces successive approximations of the target behavior",
+            "extinction, which withdraws reinforcement of previously learned behaviors",
+            "backward chaining, which teaches the last step of a sequence first"
+          ],
+          "explanation": "Reinforcing steps increasingly closer to the final behavior is shaping. Extinction would consist of withdrawing reinforcement from an already learned behavior. Generalization is the extension of a response to similar stimuli, not the process of gradually building the response. Backward chaining teaches the last link of a chain first, which differs from the successive approximation described."
+        },
+        {
+          "locale": "es",
+          "prompt": "Para enseñar a un niño a escribir su nombre, una profesora comienza por elogiar cualquier intento de sujetar el lápiz. Luego elogia los trazos, después las letras y, por último, el nombre completo. ¿Cómo se llama este procedimiento de Skinner?",
+          "options": [
+            "generalización, que extiende una respuesta a estímulos similares",
+            "moldeamiento, que refuerza aproximaciones sucesivas a la conducta objetivo",
+            "extinción, que suspende el refuerzo de conductas aprendidas con anterioridad",
+            "encadenamiento hacia atrás, que enseña primero el último paso de una secuencia"
+          ],
+          "explanation": "Reforzar fases que se acercan cada vez más a la conducta final es moldeamiento (shaping). La extinción consistiría en retirar el refuerzo de una conducta ya aprendida. La generalización es la extensión de una respuesta a estímulos similares y no el proceso gradual de construcción de la respuesta. El encadenamiento hacia atrás enseña primero el último eslabón de una cadena, lo que difiere de la aproximación sucesiva descrita."
+        }
+      ]
+    },
+    {
+      "question_id": "f5920919-74a9-dfc0-df40-30426f14a369",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um aluno percebe que a colega que ajudou o grupo foi elogiada e passa a ajudar mais. Na teoria de Bandura, a mudança de comportamento do aluno se deve ao:",
+        "options": [
+          "condicionamento clássico, em que um estímulo neutro foi pareado com um estímulo incondicionado",
+          "reforço vicário, em que a consequência vista no outro muda a conduta do observador",
+          "reforço direto, em que o próprio aluno foi quem recebeu o elogio do professor",
+          "insight, em que o aluno compreendeu de súbito a solução de um problema"
+        ],
+        "explanation": "No reforço vicário, o observador altera seu comportamento ao ver as consequências recebidas por um modelo. O reforço direto exigiria que o próprio aluno fosse elogiado, o que não aconteceu. O condicionamento clássico envolve pareamento de estímulos, ausente no caso. O insight é um conceito da Gestalt relativo à solução súbita de problemas."
+      },
+      "source_hash": "246060dbed0cc5b23fcd94e44a6fb7c9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A student notices that the classmate who helped the group was praised and starts helping more. In Bandura's theory, the change in the student's behavior is due to:",
+          "options": [
+            "classical conditioning, in which a neutral stimulus was paired with an unconditioned stimulus",
+            "vicarious reinforcement, in which the consequence seen in another person changes the observer's behavior",
+            "direct reinforcement, in which the student himself was the one who received the teacher's praise",
+            "insight, in which the student suddenly understood the solution to a problem"
+          ],
+          "explanation": "In vicarious reinforcement, the observer changes their behavior upon seeing the consequences received by a model. Direct reinforcement would require the student himself to be praised, which did not happen. Classical conditioning involves pairing stimuli, absent in the case. Insight is a Gestalt concept related to the sudden solution of problems."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un estudiante observa que una compañera recibió elogios por ayudar al grupo y empieza a ayudar más. Según la teoría de Bandura, el cambio de conducta del estudiante se debe al",
+          "options": [
+            "condicionamiento clásico, en el que se emparejó un estímulo neutro con uno incondicionado",
+            "refuerzo vicario, en el que observar las consecuencias que recibe otra persona cambia la conducta del observador",
+            "refuerzo directo, en el que fue el propio estudiante quien recibió el elogio del profesor",
+            "insight, en el que el estudiante comprendió de repente la solución de un problema"
+          ],
+          "explanation": "En el refuerzo vicario, el observador cambia su conducta al ver las consecuencias que recibe un modelo. El refuerzo directo exigiría que hubieran elogiado al propio estudiante, lo que no ocurrió. El condicionamiento clásico implica emparejar estímulos, algo que no sucede en este caso. El insight es un concepto de la Gestalt referido a la solución repentina de problemas."
+        }
+      ]
+    },
+    {
+      "question_id": "f61baf28-47a6-9dd2-b9a5-9e7404eab9e5",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Bandura destaca que muitas aprendizagens ocorrem pela observação de modelos. Essa abordagem é chamada de:",
+        "options": [
+          "Aprendizagem social (observacional), em que se aprende por modelagem e imitação de outras pessoas.",
+          "Aprendizagem por insight, em que a solução surge pela reorganização súbita do campo perceptual.",
+          "Aprendizagem respondente, em que um estímulo neutro passa a eliciar resposta reflexa.",
+          "Aprendizagem por descoberta, em que o aluno formula e testa hipóteses ao manipular o problema."
+        ],
+        "explanation": "Bandura destaca que muitas aprendizagens ocorrem pela observação de modelos, por modelagem e imitação: é a aprendizagem social ou observacional. Insight é o conceito da Gestalt, de reorganização súbita da percepção; a aprendizagem respondente é o condicionamento de Pavlov; e a aprendizagem por descoberta decorre de o aluno formular e testar hipóteses ao manipular o problema, sem depender da observação de um modelo."
+      },
+      "source_hash": "95d5152706231ebcfa34f6e2c2241e53",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Bandura emphasizes that much learning occurs through observing models. This approach is called:",
+          "options": [
+            "Social (observational) learning, in which one learns through modeling and imitation of other people.",
+            "Learning by insight, in which the solution emerges from the sudden reorganization of the perceptual field.",
+            "Respondent learning, in which a neutral stimulus comes to elicit a reflex response.",
+            "Discovery learning, in which the student formulates and tests hypotheses while manipulating the problem."
+          ],
+          "explanation": "Bandura emphasizes that much learning occurs through observing models, through modeling and imitation: this is social or observational learning. Insight is the Gestalt concept of sudden reorganization of perception; respondent learning is Pavlov's conditioning; and discovery learning results from the student formulating and testing hypotheses while manipulating the problem, without depending on observing a model."
+        },
+        {
+          "locale": "es",
+          "prompt": "Bandura destaca que se aprenden muchas cosas observando modelos. ¿Cómo se llama este enfoque?",
+          "options": [
+            "Aprendizaje social (observacional), en el que se aprende por modelado e imitación de otras personas.",
+            "Aprendizaje por insight, en el que la solución surge de la reorganización repentina del campo perceptivo.",
+            "Aprendizaje respondiente, en el que un estímulo neutro pasa a provocar una respuesta refleja.",
+            "Aprendizaje por descubrimiento, en el que el estudiante formula y pone a prueba hipótesis al trabajar con el problema."
+          ],
+          "explanation": "Bandura destaca que se aprenden muchas cosas observando modelos, por modelado e imitación. Es el aprendizaje social u observacional. El insight es el concepto de la Gestalt que describe la reorganización repentina de la percepción. El aprendizaje respondiente es el condicionamiento de Pavlov. En el aprendizaje por descubrimiento, el estudiante formula y pone a prueba hipótesis al trabajar con el problema, sin depender de la observación de un modelo."
+        }
+      ]
+    },
+    {
+      "question_id": "f9fbbb60-d25c-4b22-5a07-4a26f8409cb3",
+      "subject": "psicologia_educacao",
+      "family": "L020_psicologia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um professor retira a tarefa extra sempre que o aluno entrega o dever no prazo, e a pontualidade aumenta. De acordo com Skinner, trata-se de:",
+        "options": [
+          "Extinção, pois o comportamento deixou de ser seguido de consequência.",
+          "Punição positiva, pois a retirada da tarefa reduz o comportamento.",
+          "Reforço negativo, pois a retirada de algo aversivo aumenta o comportamento.",
+          "Reforço positivo, pois o aluno ganha uma recompensa material."
+        ],
+        "explanation": "Reforço negativo = retirar estímulo aversivo, o que fortalece o comportamento (a pontualidade subiu). Não é punição, que enfraquece; não é reforço positivo, pois nada é acrescentado; e não é extinção, pois há consequência contingente."
+      },
+      "source_hash": "5b1f2dd06d2686624636e368c5fa9fcd",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A teacher removes the extra assignment whenever the student hands in homework on time, and punctuality increases. According to Skinner, this is:",
+          "options": [
+            "Extinction, since the behavior is no longer followed by a consequence.",
+            "Positive punishment, since the removal of the assignment reduces the behavior.",
+            "Negative reinforcement, since the removal of something aversive increases the behavior.",
+            "Positive reinforcement, since the student gains a material reward."
+          ],
+          "explanation": "Negative reinforcement = removing an aversive stimulus, which strengthens the behavior (punctuality went up). It is not punishment, which weakens; it is not positive reinforcement, since nothing is added; and it is not extinction, since there is a contingent consequence."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un profesor retira una tarea extra cada vez que el estudiante entrega el deber a tiempo, y la puntualidad aumenta. Según Skinner, se trata de",
+          "options": [
+            "Extinción, pues la conducta dejó de ir seguida de una consecuencia.",
+            "Castigo positivo, pues retirar la tarea reduce la conducta.",
+            "Refuerzo negativo, pues retirar algo aversivo aumenta la conducta.",
+            "Refuerzo positivo, pues el estudiante recibe una recompensa material."
+          ],
+          "explanation": "El refuerzo negativo consiste en retirar un estímulo aversivo, con lo que se fortalece la conducta (aumentó la puntualidad). No es castigo, porque el castigo debilita la conducta. No es refuerzo positivo, porque no se añade nada. Tampoco es extinción, porque hay una consecuencia contingente."
+        }
+      ]
+    }
+  ],
+  "skipped": []
+}

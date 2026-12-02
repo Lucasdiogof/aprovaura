@@ -1,0 +1,834 @@
+{
+  "batch_id": "work-ingles-02",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Exceção pedagógica registrada por ID. Enunciado e alternativas preservados exatamente, explicações traduzidas para EN/ES. Validação de hash, unicidade, posição do gabarito, completude e proporção de tamanho aplicada.",
+  "count": 19,
+  "translations_count": 38,
+  "skipped": [
+    {
+      "question_id": "276af4bb-c4d9-ad08-54ed-c9bfc00b2a49",
+      "reason": "A explicação original cruza os motivos dos três distratores: abraço do pai, tamanho do peixe e doar o peixe. Revisar em português antes de importar."
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "258344b1-ca07-e1a4-e61b-c3a866a98f8e",
+      "source_hash": "dfc6aa0aad7a19b4f3684a0bd810f41b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Linguagem funcional do dia a dia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Tom: 'How about going to the beach on Saturday?' Lia: 'Sounds great! What time shall we meet?' Which function does Tom's sentence have, and how does Lia react?",
+        "options": [
+          "He makes a suggestion, and she accepts it.",
+          "He asks for permission, and she warns him.",
+          "He makes a suggestion, and she rejects it.",
+          "He gives advice, and she refuses it."
+        ],
+        "explanation": "'How about + -ing' serve para sugerir um programa, e 'Sounds great!' mostra que Lia aceita, tanto que já pergunta o horário. «He gives advice, and she refuses it» está errada: não é conselho e ela não recusa. «He asks for permission, and she warns him» está errada: Tom não pede permissão e Lia não adverte. «He makes a suggestion, and she rejects it» está errada: a sugestão está certa, mas Lia não rejeita; ela aprova com entusiasmo."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Tom: 'How about going to the beach on Saturday?' Lia: 'Sounds great! What time shall we meet?' Which function does Tom's sentence have, and how does Lia react?",
+          "options": [
+            "He makes a suggestion, and she accepts it.",
+            "He asks for permission, and she warns him.",
+            "He makes a suggestion, and she rejects it.",
+            "He gives advice, and she refuses it."
+          ],
+          "explanation": "“How about + -ing” suggests an activity. “Sounds great!” shows that Lia accepts, and she even asks what time they should meet. “He gives advice, and she refuses it” is incorrect because he is not giving advice and she does not refuse. “He asks for permission, and she warns him” is incorrect because Tom does not ask permission and Lia does not warn him. “He makes a suggestion, and she rejects it” correctly identifies the suggestion, but Lia accepts it enthusiastically."
+        },
+        {
+          "locale": "es",
+          "prompt": "Tom: 'How about going to the beach on Saturday?' Lia: 'Sounds great! What time shall we meet?' Which function does Tom's sentence have, and how does Lia react?",
+          "options": [
+            "He makes a suggestion, and she accepts it.",
+            "He asks for permission, and she warns him.",
+            "He makes a suggestion, and she rejects it.",
+            "He gives advice, and she refuses it."
+          ],
+          "explanation": "“How about + -ing” sirve para sugerir una actividad. “Sounds great!” muestra que Lia acepta e incluso pregunta a qué hora se encontrarán. “He gives advice, and she refuses it” es incorrecta porque él no da un consejo y ella no lo rechaza. “He asks for permission, and she warns him” es incorrecta porque Tom no pide permiso y Lia no le advierte de nada. “He makes a suggestion, and she rejects it” acierta al identificar la sugerencia, pero Lia la acepta con entusiasmo."
+        }
+      ]
+    },
+    {
+      "question_id": "2f79866d-da22-643b-dace-629dd42955ed",
+      "source_hash": "d8a1adeaf6982b94c47aabde1fa16312",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Linguagem funcional do dia a dia",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Read the dialogue. A: 'Excuse me, could you tell me where the post office is?' B: 'Sure. Go straight and turn left at the bank.' What is A doing in this dialogue?",
+        "options": [
+          "Asking for directions to a place",
+          "Giving directions to a tourist",
+          "Offering a job at the post office",
+          "Complaining about a bank service"
+        ],
+        "explanation": "A usa 'could you tell me where...?', fórmula educada para pedir informação de localização. «Offering a job at the post office» está errada: ninguém oferece emprego. «Complaining about a bank service» está errada: o banco é só ponto de referência dado por B. «Giving directions to a tourist» está errada: quem dá as direções é B, e não há indicação de que A seja turista ou de que A esteja ensinando o caminho."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Read the dialogue. A: 'Excuse me, could you tell me where the post office is?' B: 'Sure. Go straight and turn left at the bank.' What is A doing in this dialogue?",
+          "options": [
+            "Asking for directions to a place",
+            "Giving directions to a tourist",
+            "Offering a job at the post office",
+            "Complaining about a bank service"
+          ],
+          "explanation": "A uses “could you tell me where...?”, a polite expression for asking where something is. “Offering a job at the post office” is incorrect because no one offers a job. “Complaining about a bank service” is incorrect because the bank is simply a landmark that B mentions. “Giving directions to a tourist” is incorrect because B is the one giving directions and there is nothing to suggest that A is a tourist or that A is explaining how to get there."
+        },
+        {
+          "locale": "es",
+          "prompt": "Read the dialogue. A: 'Excuse me, could you tell me where the post office is?' B: 'Sure. Go straight and turn left at the bank.' What is A doing in this dialogue?",
+          "options": [
+            "Asking for directions to a place",
+            "Giving directions to a tourist",
+            "Offering a job at the post office",
+            "Complaining about a bank service"
+          ],
+          "explanation": "A usa “could you tell me where...?”, una expresión cortés para preguntar dónde queda un lugar. “Offering a job at the post office” es incorrecta porque nadie ofrece un trabajo. “Complaining about a bank service” es incorrecta porque el banco es solo un punto de referencia que menciona B. “Giving directions to a tourist” es incorrecta porque quien da las indicaciones es B y nada indica que A sea turista o que esté explicando cómo llegar."
+        }
+      ]
+    },
+    {
+      "question_id": "871a34de-a7fd-f070-3de4-7e65284c6731",
+      "source_hash": "32f2a335751bf2d3f82cdf5b053cb996",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Linguagem funcional do dia a dia",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Anna says: 'I'm afraid I can't make it to the meeting tomorrow.' In this sentence, 'I'm afraid' is used to",
+        "options": [
+          "express fear of the meeting",
+          "ask a question about the schedule",
+          "give a strong order to the group",
+          "politely say something unwelcome"
+        ],
+        "explanation": "'I'm afraid (that)...' é uma fórmula de polidez para dar uma notícia ruim ou recusar, como 'infelizmente'. «express fear of the meeting» está errada: não expressa medo real. «give a strong order to the group» está errada: não é ordem; a frase é uma recusa suave. «ask a question about the schedule» está errada: não é pergunta, é uma afirmação. Reconhecer funções da linguagem ajuda a não traduzir palavra por palavra."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Anna says: 'I'm afraid I can't make it to the meeting tomorrow.' In this sentence, 'I'm afraid' is used to",
+          "options": [
+            "express fear of the meeting",
+            "ask a question about the schedule",
+            "give a strong order to the group",
+            "politely say something unwelcome"
+          ],
+          "explanation": "“I'm afraid (that)...” is a polite way to give bad news or decline, similar to “unfortunately.” “Express fear of the meeting” is incorrect because it expresses no actual fear. “Give a strong order to the group” is incorrect because the sentence politely declines and gives no order. “Ask a question about the schedule” is incorrect because the speaker makes a statement without asking a question. Recognizing language functions helps you avoid translating word for word."
+        },
+        {
+          "locale": "es",
+          "prompt": "Anna says: 'I'm afraid I can't make it to the meeting tomorrow.' In this sentence, 'I'm afraid' is used to",
+          "options": [
+            "express fear of the meeting",
+            "ask a question about the schedule",
+            "give a strong order to the group",
+            "politely say something unwelcome"
+          ],
+          "explanation": "“I'm afraid (that)...” es una fórmula de cortesía para dar una mala noticia o declinar, similar a “lamentablemente”. “Express fear of the meeting” es incorrecta porque no expresa miedo real. “Give a strong order to the group” es incorrecta porque la frase sirve para declinar con suavidad y no da ninguna orden. “Ask a question about the schedule” es incorrecta porque se trata de una afirmación y no de una pregunta. Reconocer las funciones del lenguaje ayuda a evitar la traducción palabra por palabra."
+        }
+      ]
+    },
+    {
+      "question_id": "33d4ef47-3ba9-beba-bbef-b9b226b811b1",
+      "source_hash": "caff3eb40e5f896b5bf1d43fbaee60f6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Notícias e textos jornalísticos",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Read: \"City officials announced on Monday that the old bridge will close for repairs next month, forcing drivers to use a detour that adds about 15 minutes to the trip.\" The main purpose of the news item is to",
+        "options": [
+          "describe the history of the old bridge and its construction",
+          "inform drivers about a planned closure and its effect on trips",
+          "persuade drivers to stop using cars in the city centre",
+          "criticize officials for ignoring repairs on the old bridge"
+        ],
+        "explanation": "O texto é informativo: relata o anúncio do fechamento, a data e a consequência (15 minutos a mais). Por que as demais estão erradas: \"criticize officials for ignoring repairs on the old bridge\": Não há crítica nem juízo de valor sobre os oficiais; apenas relato. \"persuade drivers to stop using cars in the city centre\": Não se pede que os motoristas deixem de usar carros; apenas se informa o desvio. \"describe the history of the old bridge and its construction\": Nada se diz sobre a história ou a construção da ponte."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Read: \"City officials announced on Monday that the old bridge will close for repairs next month, forcing drivers to use a detour that adds about 15 minutes to the trip.\" The main purpose of the news item is to",
+          "options": [
+            "describe the history of the old bridge and its construction",
+            "inform drivers about a planned closure and its effect on trips",
+            "persuade drivers to stop using cars in the city centre",
+            "criticize officials for ignoring repairs on the old bridge"
+          ],
+          "explanation": "The text is informative. It reports the announcement of the closure, the date and the consequence, which is an extra 15 minutes. “Criticize officials for ignoring repairs on the old bridge” is incorrect because the text simply reports the news and contains no criticism or judgment of the officials. “Persuade drivers to stop using cars in the city centre” is incorrect because the text only tells drivers about the detour and never asks them to stop driving. “Describe the history of the old bridge and its construction” is incorrect because nothing is said about the bridge's history or construction."
+        },
+        {
+          "locale": "es",
+          "prompt": "Read: \"City officials announced on Monday that the old bridge will close for repairs next month, forcing drivers to use a detour that adds about 15 minutes to the trip.\" The main purpose of the news item is to",
+          "options": [
+            "describe the history of the old bridge and its construction",
+            "inform drivers about a planned closure and its effect on trips",
+            "persuade drivers to stop using cars in the city centre",
+            "criticize officials for ignoring repairs on the old bridge"
+          ],
+          "explanation": "El texto es informativo. Comunica el anuncio del cierre, la fecha y su consecuencia, que son 15 minutos adicionales. “Criticize officials for ignoring repairs on the old bridge” es incorrecta porque solo informa y no critica ni emite juicios sobre las autoridades. “Persuade drivers to stop using cars in the city centre” es incorrecta porque solo informa del desvío, sin pedir a los conductores que dejen de usar el automóvil. “Describe the history of the old bridge and its construction” es incorrecta porque no se menciona la historia ni la construcción del puente."
+        }
+      ]
+    },
+    {
+      "question_id": "59a401af-f15e-f86b-6070-11999d8a0e5c",
+      "source_hash": "1463a45d9669cf5b62f149a6cbe547dc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Países de língua inglesa",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Read: 'Most Australians live near the coast. The center of the country, known as the Outback, is very dry and hot, and few people choose to live there.' Why do few people live in the Outback?",
+        "options": [
+          "Because the coast has no cities",
+          "Because it is far from the airports",
+          "Because the climate there is harsh",
+          "Because it is too cold in winter"
+        ],
+        "explanation": "O texto descreve o Outback como 'very dry and hot', ou seja, de clima difícil, o que explica a baixa população. «Because it is too cold in winter» está errada: fala-se de calor e secura, não de frio. «Because it is far from the airports» está errada: aeroportos não são citados. «Because the coast has no cities» está errada: o texto diz que a maioria vive perto do litoral, onde há cidades."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Read: 'Most Australians live near the coast. The center of the country, known as the Outback, is very dry and hot, and few people choose to live there.' Why do few people live in the Outback?",
+          "options": [
+            "Because the coast has no cities",
+            "Because it is far from the airports",
+            "Because the climate there is harsh",
+            "Because it is too cold in winter"
+          ],
+          "explanation": "The text describes the Outback as “very dry and hot.” Its harsh climate explains why it is sparsely populated. “Because it is too cold in winter” is incorrect because the text mentions heat and dryness, rather than cold. “Because it is far from the airports” is incorrect because airports are not mentioned. “Because the coast has no cities” is incorrect because the text says most people live near the coast, where there are cities."
+        },
+        {
+          "locale": "es",
+          "prompt": "Read: 'Most Australians live near the coast. The center of the country, known as the Outback, is very dry and hot, and few people choose to live there.' Why do few people live in the Outback?",
+          "options": [
+            "Because the coast has no cities",
+            "Because it is far from the airports",
+            "Because the climate there is harsh",
+            "Because it is too cold in winter"
+          ],
+          "explanation": "El texto describe el Outback como “very dry and hot”, es decir, con un clima difícil que explica su escasa población. “Because it is too cold in winter” es incorrecta porque se habla de calor y sequedad, no de frío. “Because it is far from the airports” es incorrecta porque no se mencionan aeropuertos. “Because the coast has no cities” es incorrecta porque el texto dice que la mayoría vive cerca de la costa, donde hay ciudades."
+        }
+      ]
+    },
+    {
+      "question_id": "59ea81e4-1795-9e37-6cba-69cf86230b64",
+      "source_hash": "6836f240acf869f4c3a2254b05ed1f13",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Países de língua inglesa",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Read: 'The United Kingdom is made up of four nations: England, Scotland, Wales and Northern Ireland. Its capital is London, which is in England.' Which statement is true according to the text?",
+        "options": [
+          "Wales is a part of England.",
+          "Scotland is the capital of the country.",
+          "The country has three nations only.",
+          "London is located in England."
+        ],
+        "explanation": "O texto afirma que Londres, capital do Reino Unido, fica na Inglaterra. «Scotland is the capital of the country» está errada: a Escócia é uma das quatro nações, não a capital. «Wales is a part of England» está errada: Gales é outra nação, e não parte da Inglaterra. «The country has three nations only» está errada: são quatro nações, não três. Atenção para não confundir país, nação e capital."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Read: 'The United Kingdom is made up of four nations: England, Scotland, Wales and Northern Ireland. Its capital is London, which is in England.' Which statement is true according to the text?",
+          "options": [
+            "Wales is a part of England.",
+            "Scotland is the capital of the country.",
+            "The country has three nations only.",
+            "London is located in England."
+          ],
+          "explanation": "The text states that London, the capital of the United Kingdom, is in England. “Scotland is the capital of the country” is incorrect because Scotland is one of the four nations and is not the capital. “Wales is a part of England” is incorrect because Wales is a separate nation. “The country has three nations only” is incorrect because there are four nations rather than three. Be careful to distinguish the country, the nations and the capital."
+        },
+        {
+          "locale": "es",
+          "prompt": "Read: 'The United Kingdom is made up of four nations: England, Scotland, Wales and Northern Ireland. Its capital is London, which is in England.' Which statement is true according to the text?",
+          "options": [
+            "Wales is a part of England.",
+            "Scotland is the capital of the country.",
+            "The country has three nations only.",
+            "London is located in England."
+          ],
+          "explanation": "El texto afirma que Londres, capital del Reino Unido, está en Inglaterra. “Scotland is the capital of the country” es incorrecta porque Escocia es una de las cuatro naciones y no es la capital. “Wales is a part of England” es incorrecta porque Gales es otra nación y no forma parte de Inglaterra. “The country has three nations only” es incorrecta porque son cuatro naciones, no tres. Procura distinguir el país, las naciones y la capital."
+        }
+      ]
+    },
+    {
+      "question_id": "6a0be798-4ff0-a353-56c7-ff9de408550f",
+      "source_hash": "c8693cdcee3f0878bbe5e76316b4baad",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Países de língua inglesa",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Read: 'People from New Zealand are often called Kiwis, after a small flightless bird that lives only there. The word is also used for the country's national rugby fans.' In the text, 'Kiwis' refers to",
+        "options": [
+          "the name of a national sports league",
+          "a type of fruit grown in the country",
+          "a nickname for New Zealanders",
+          "the flightless birds of Australia"
+        ],
+        "explanation": "'People from New Zealand are often called Kiwis' mostra que é um apelido para os neozelandeses, tirado do pássaro. «a type of fruit grown in the country» está errada: o texto fala da ave, não da fruta. «the flightless birds of Australia» está errada: a ave vive só na Nova Zelândia, não na Austrália. «the name of a national sports league» está errada: o rugby é citado como contexto de uso, mas Kiwis não é nome de liga."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Read: 'People from New Zealand are often called Kiwis, after a small flightless bird that lives only there. The word is also used for the country's national rugby fans.' In the text, 'Kiwis' refers to",
+          "options": [
+            "the name of a national sports league",
+            "a type of fruit grown in the country",
+            "a nickname for New Zealanders",
+            "the flightless birds of Australia"
+          ],
+          "explanation": "“People from New Zealand are often called Kiwis” shows that the term is a nickname for New Zealanders, taken from the name of the bird. “A type of fruit grown in the country” is incorrect because the text refers to a bird rather than a fruit. “The flightless birds of Australia” is incorrect because the bird lives only in New Zealand and not in Australia. “The name of a national sports league” is incorrect because rugby is mentioned as a setting where the name is used, but Kiwis is not the name of a league."
+        },
+        {
+          "locale": "es",
+          "prompt": "Read: 'People from New Zealand are often called Kiwis, after a small flightless bird that lives only there. The word is also used for the country's national rugby fans.' In the text, 'Kiwis' refers to",
+          "options": [
+            "the name of a national sports league",
+            "a type of fruit grown in the country",
+            "a nickname for New Zealanders",
+            "the flightless birds of Australia"
+          ],
+          "explanation": "“People from New Zealand are often called Kiwis” muestra que se trata de un apodo de los neozelandeses tomado del nombre del ave. “A type of fruit grown in the country” es incorrecta porque el texto habla de un ave y no de una fruta. “The flightless birds of Australia” es incorrecta porque el ave vive solo en Nueva Zelanda y no en Australia. “The name of a national sports league” es incorrecta porque el rugby se menciona como contexto de uso del apodo, pero Kiwis no es el nombre de una liga."
+        }
+      ]
+    },
+    {
+      "question_id": "b5a0747f-f9f1-f5f7-c723-7a9405ec6a6a",
+      "source_hash": "7fac3efab89a3610aaae73e14c45dd67",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Países de língua inglesa",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Read: 'Canada has two official languages: English and French. French is spoken mainly in the province of Quebec, while English is more common in the rest of the country.' According to the text, where is French mainly spoken?",
+        "options": [
+          "In the English cities",
+          "In the capital only",
+          "In Quebec",
+          "In all provinces"
+        ],
+        "explanation": "O texto diz que o francês é falado principalmente na província de Quebec. «In all provinces» está errada: o inglês predomina no resto do país, então o francês não é falado igualmente em todas as províncias. «In the capital only» está errada: o texto não menciona a capital. «In the English cities» está errada: as cidades de maioria inglesa são justamente as de fora de Quebec."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Read: 'Canada has two official languages: English and French. French is spoken mainly in the province of Quebec, while English is more common in the rest of the country.' According to the text, where is French mainly spoken?",
+          "options": [
+            "In the English cities",
+            "In the capital only",
+            "In Quebec",
+            "In all provinces"
+          ],
+          "explanation": "The text says that French is spoken mainly in the province of Quebec. “In all provinces” is incorrect because English predominates in the rest of the country, so French is not spoken equally in every province. “In the capital only” is incorrect because the text does not mention the capital. “In the English cities” is incorrect because the cities with an English-speaking majority are the ones outside Quebec."
+        },
+        {
+          "locale": "es",
+          "prompt": "Read: 'Canada has two official languages: English and French. French is spoken mainly in the province of Quebec, while English is more common in the rest of the country.' According to the text, where is French mainly spoken?",
+          "options": [
+            "In the English cities",
+            "In the capital only",
+            "In Quebec",
+            "In all provinces"
+          ],
+          "explanation": "El texto dice que el francés se habla principalmente en la provincia de Quebec. “In all provinces” es incorrecta porque el inglés predomina en el resto del país, así que el francés no se habla por igual en todas las provincias. “In the capital only” es incorrecta porque el texto no menciona la capital. “In the English cities” es incorrecta porque las ciudades de mayoría anglófona son precisamente las que están fuera de Quebec."
+        }
+      ]
+    },
+    {
+      "question_id": "d98f1aae-9e52-3056-1171-b9ef8575ae9a",
+      "source_hash": "047b4b640e936304f1182d1a0b19fe53",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Países de língua inglesa",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Read: 'In South Africa, English is one of eleven official languages, but it is the first language of only a small part of the population. Many people speak English as a second language at work and in government.' What can be inferred from the text?",
+        "options": [
+          "South Africa has eleven languages, but English is banned.",
+          "English is the mother tongue of most South Africans.",
+          "English is the only language used in government offices.",
+          "English is used widely, although few speak it from birth."
+        ],
+        "explanation": "O texto mostra que o inglês é usado no trabalho e no governo (uso amplo), mas é língua materna de poucos: a inferência é a opção «English is used widely, although few speak it from birth». «English is the mother tongue of most South Africans» está errada: contradiz 'only a small part'. «English is the only language used in government offices» está errada: o inglês é uma das onze línguas oficiais, não a única. «South Africa has eleven languages, but English is banned» está errada: não há proibição, ao contrário, ele é oficial."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Read: 'In South Africa, English is one of eleven official languages, but it is the first language of only a small part of the population. Many people speak English as a second language at work and in government.' What can be inferred from the text?",
+          "options": [
+            "South Africa has eleven languages, but English is banned.",
+            "English is the mother tongue of most South Africans.",
+            "English is the only language used in government offices.",
+            "English is used widely, although few speak it from birth."
+          ],
+          "explanation": "The text shows that English is used at work and in government, so its use is widespread, although few speak it as a first language. This supports the inference “English is used widely, although few speak it from birth.” “English is the mother tongue of most South Africans” contradicts “only a small part.” “English is the only language used in government offices” is incorrect because, according to the text, English is one of eleven official languages. “South Africa has eleven languages, but English is banned” is incorrect because English is an official language and is not banned."
+        },
+        {
+          "locale": "es",
+          "prompt": "Read: 'In South Africa, English is one of eleven official languages, but it is the first language of only a small part of the population. Many people speak English as a second language at work and in government.' What can be inferred from the text?",
+          "options": [
+            "South Africa has eleven languages, but English is banned.",
+            "English is the mother tongue of most South Africans.",
+            "English is the only language used in government offices.",
+            "English is used widely, although few speak it from birth."
+          ],
+          "explanation": "El texto muestra que el inglés se usa en el trabajo y en el gobierno, por lo que su uso es amplio, aunque pocas personas lo tienen como lengua materna. De ahí se infiere “English is used widely, although few speak it from birth”. “English is the mother tongue of most South Africans” contradice “only a small part”. “English is the only language used in government offices” es incorrecta porque, según el texto, el inglés es una de las once lenguas oficiales. “South Africa has eleven languages, but English is banned” es incorrecta porque el inglés es lengua oficial y no está prohibido."
+        }
+      ]
+    },
+    {
+      "question_id": "79758a21-cb8f-168f-0f40-5362b37b11eb",
+      "source_hash": "11ce584fec7ea0bc8a31778a0a6a03eb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Phrasal verbs",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Read: \"The outdoor concert was called off because of the storm.\" In this sentence, \"called off\" means",
+        "options": [
+          "cancelled",
+          "postponed",
+          "advertised",
+          "confirmed"
+        ],
+        "explanation": "Resposta correta («cancelled»): \"call off\" means to cancel an event that was planned. Por que as demais estão erradas: «postponed»: \"postponed\" would be \"put off\"; \"call off\" is a definitive cancellation. «confirmed»: \"confirmed\" is the opposite idea of cancelling. «advertised»: \"advertised\" has nothing to do with the phrasal verb."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Read: \"The outdoor concert was called off because of the storm.\" In this sentence, \"called off\" means",
+          "options": [
+            "cancelled",
+            "postponed",
+            "advertised",
+            "confirmed"
+          ],
+          "explanation": "The correct answer is “cancelled.” “Call off” means to cancel a planned event. “Postponed” is incorrect because “put off” would express postponement and “call off” means an outright cancellation. “Confirmed” expresses the opposite of cancelling. “Advertised” has nothing to do with this phrasal verb."
+        },
+        {
+          "locale": "es",
+          "prompt": "Read: \"The outdoor concert was called off because of the storm.\" In this sentence, \"called off\" means",
+          "options": [
+            "cancelled",
+            "postponed",
+            "advertised",
+            "confirmed"
+          ],
+          "explanation": "La respuesta correcta es “cancelled”. “Call off” significa cancelar un evento que estaba previsto. “Postponed” es incorrecta porque para hablar de aplazar se diría “put off”, mientras que “call off” implica una cancelación definitiva. “Confirmed” expresa lo contrario de cancelar. “Advertised” no tiene relación con este verbo compuesto."
+        }
+      ]
+    },
+    {
+      "question_id": "2d4c39cd-a869-715b-4ab1-4e0ae893b90b",
+      "source_hash": "033836f87e7273680fd2ae7ad1c21111",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Quadrinhos e tirinhas",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Comic strip. Owner: 'Why are you sitting on my laptop?' Cat: 'It is warm. And you were working too much.' What is the cat's real reason for sitting there?",
+        "options": [
+          "It is afraid of the owner.",
+          "It wants to answer an email.",
+          "It wants to break the keyboard.",
+          "It likes warmth and wants attention."
+        ],
+        "explanation": "O gato diz que o laptop está quente e que o dono trabalhava demais, ou seja, busca calor e atenção. «It wants to answer an email» está errada: nada fala de e-mail. «It wants to break the keyboard» está errada: não há intenção de quebrar o teclado. «It is afraid of the owner» está errada: o gato responde de modo descontraído, sem sinal de medo."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Comic strip. Owner: 'Why are you sitting on my laptop?' Cat: 'It is warm. And you were working too much.' What is the cat's real reason for sitting there?",
+          "options": [
+            "It is afraid of the owner.",
+            "It wants to answer an email.",
+            "It wants to break the keyboard.",
+            "It likes warmth and wants attention."
+          ],
+          "explanation": "The cat says the laptop is warm and that its owner was working too much, so it wants warmth and attention. “It wants to answer an email” is incorrect because there is no mention of email. “It wants to break the keyboard” is incorrect because the cat does not intend to damage the keyboard. “It is afraid of the owner” is incorrect because the cat answers casually and shows no fear."
+        },
+        {
+          "locale": "es",
+          "prompt": "Comic strip. Owner: 'Why are you sitting on my laptop?' Cat: 'It is warm. And you were working too much.' What is the cat's real reason for sitting there?",
+          "options": [
+            "It is afraid of the owner.",
+            "It wants to answer an email.",
+            "It wants to break the keyboard.",
+            "It likes warmth and wants attention."
+          ],
+          "explanation": "El gato dice que la computadora está caliente y que su dueño trabajaba demasiado, así que busca calor y atención. “It wants to answer an email” es incorrecta porque no se menciona ningún correo electrónico. “It wants to break the keyboard” es incorrecta porque el gato no pretende romper el teclado. “It is afraid of the owner” es incorrecta porque responde con tranquilidad, sin mostrar miedo."
+        }
+      ]
+    },
+    {
+      "question_id": "3545d1ba-35c1-7b04-0cc4-352c5a05c019",
+      "source_hash": "8729b7f6609b19910e50a36cb905593f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Quadrinhos e tirinhas",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Comic strip. Customer: 'Can I please talk to a real person?' Machine: 'Of course. Please hold.' (pause) Machine, in a deep voice: 'Hello, this is Bob. I am definitely not a machine.' Which interpretation is best?",
+        "options": [
+          "The customer is joking to test the company.",
+          "The machine denies being one, which reveals the joke.",
+          "The machine is a human who hates his work.",
+          "Bob is a real employee who dislikes the customer."
+        ],
+        "explanation": "O humor vem do exagero: a máquina muda a voz e diz 'definitely not a machine', o que denuncia justamente que é uma máquina. «The machine is a human who hates his work» está errada: não há indício de que seja pessoa. «Bob is a real employee who dislikes the customer» está errada: Bob não é empregado real, é a máquina fingindo. «The customer is joking to test the company» está errada: o cliente faz um pedido sério, não uma brincadeira."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Comic strip. Customer: 'Can I please talk to a real person?' Machine: 'Of course. Please hold.' (pause) Machine, in a deep voice: 'Hello, this is Bob. I am definitely not a machine.' Which interpretation is best?",
+          "options": [
+            "The customer is joking to test the company.",
+            "The machine denies being one, which reveals the joke.",
+            "The machine is a human who hates his work.",
+            "Bob is a real employee who dislikes the customer."
+          ],
+          "explanation": "The humor comes from exaggeration. The machine changes its voice and says “definitely not a machine,” which gives away that it is a machine. “The machine is a human who hates his work” is incorrect because nothing suggests that it is a person. “Bob is a real employee who dislikes the customer” is incorrect because Bob is the machine pretending to be a real employee. “The customer is joking to test the company” is incorrect because the customer's request is serious."
+        },
+        {
+          "locale": "es",
+          "prompt": "Comic strip. Customer: 'Can I please talk to a real person?' Machine: 'Of course. Please hold.' (pause) Machine, in a deep voice: 'Hello, this is Bob. I am definitely not a machine.' Which interpretation is best?",
+          "options": [
+            "The customer is joking to test the company.",
+            "The machine denies being one, which reveals the joke.",
+            "The machine is a human who hates his work.",
+            "Bob is a real employee who dislikes the customer."
+          ],
+          "explanation": "El humor surge de la exageración. La máquina cambia de voz y dice “definitely not a machine”, lo que precisamente delata que es una máquina. “The machine is a human who hates his work” es incorrecta porque nada indica que sea una persona. “Bob is a real employee who dislikes the customer” es incorrecta porque Bob es la máquina que finge ser un empleado real. “The customer is joking to test the company” es incorrecta porque el cliente hace una petición seria."
+        }
+      ]
+    },
+    {
+      "question_id": "eb6649ae-fac4-62b3-bda6-4d732339729a",
+      "source_hash": "b57e2258c7041b978f6b3715d3bde1be",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Quadrinhos e tirinhas",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Comic strip. Panel 1 - Boy: 'I finished my homework!' Panel 2 - Mom: 'Great! Where is it?' Panel 3 - Boy: 'My dog ate it.' Panel 4 - Mom: 'That is what you said last week.' What makes the strip funny?",
+        "options": [
+          "The boy wins a prize for the homework.",
+          "The dog really eats homework every day.",
+          "The boy uses an old excuse again.",
+          "The mother forgets about the homework."
+        ],
+        "explanation": "A graça está na desculpa repetida: a mãe lembra que o menino disse o mesmo na semana anterior. «The dog really eats homework every day» está errada: o texto não confirma que o cão come a tarefa, é só desculpa. «The mother forgets about the homework» está errada: a mãe lembra bem, tanto que cita a semana passada. «The boy wins a prize for the homework» está errada: não há prêmio, apenas cobrança."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Comic strip. Panel 1 - Boy: 'I finished my homework!' Panel 2 - Mom: 'Great! Where is it?' Panel 3 - Boy: 'My dog ate it.' Panel 4 - Mom: 'That is what you said last week.' What makes the strip funny?",
+          "options": [
+            "The boy wins a prize for the homework.",
+            "The dog really eats homework every day.",
+            "The boy uses an old excuse again.",
+            "The mother forgets about the homework."
+          ],
+          "explanation": "The joke comes from the repeated excuse. The mother remembers that the boy said the same thing the previous week. “The dog really eats homework every day” is incorrect because the text does not confirm that the dog ate the homework. It is just an excuse. “The mother forgets about the homework” is incorrect because she remembers it well enough to mention the previous week. “The boy wins a prize for the homework” is incorrect because there is no prize. The mother is simply asking him to show his work."
+        },
+        {
+          "locale": "es",
+          "prompt": "Comic strip. Panel 1 - Boy: 'I finished my homework!' Panel 2 - Mom: 'Great! Where is it?' Panel 3 - Boy: 'My dog ate it.' Panel 4 - Mom: 'That is what you said last week.' What makes the strip funny?",
+          "options": [
+            "The boy wins a prize for the homework.",
+            "The dog really eats homework every day.",
+            "The boy uses an old excuse again.",
+            "The mother forgets about the homework."
+          ],
+          "explanation": "La gracia está en la excusa repetida. La madre recuerda que el niño dijo lo mismo la semana anterior. “The dog really eats homework every day” es incorrecta porque el texto no confirma que el perro se comiera la tarea. Es solo una excusa. “The mother forgets about the homework” es incorrecta porque ella lo recuerda bien y hasta menciona la semana anterior. “The boy wins a prize for the homework” es incorrecta porque no hay ningún premio. La madre solo le pide que muestre lo que hizo."
+        }
+      ]
+    },
+    {
+      "question_id": "3965d88f-80c4-7249-eda8-f327eca1edb9",
+      "source_hash": "67d411617e606778d5946e56ea08fc40",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Referência pronominal",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Read: \"Prices rose sharply last year, which surprised many families.\" In this sentence, \"which\" refers to",
+        "options": [
+          "the families that were surprised by it",
+          "the fact that prices rose sharply last year",
+          "the noun \"prices\" and nothing else in the sentence",
+          "the year in which the increase happened"
+        ],
+        "explanation": "O pronome relativo \"which\" retoma a oração inteira, isto é, o fato de os preços terem subido. Foi esse fato que surpreendeu as famílias. Por que as demais estão erradas: \"the families that were surprised by it\": As famílias são o objeto de \"surprised\"; não podem ser o sujeito de \"surprised\". \"the noun \"prices\" and nothing else in the sentence\": Se \"which\" retomasse apenas \"prices\", a frase diria que os preços surpreenderam, e não o aumento. \"the year in which the increase happened\": O ano é apenas marca de tempo, e não o que causou a surpresa."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Read: \"Prices rose sharply last year, which surprised many families.\" In this sentence, \"which\" refers to",
+          "options": [
+            "the families that were surprised by it",
+            "the fact that prices rose sharply last year",
+            "the noun \"prices\" and nothing else in the sentence",
+            "the year in which the increase happened"
+          ],
+          "explanation": "The relative pronoun “which” refers to the entire clause, meaning the fact that prices rose. That fact surprised the families. “The families that were surprised by it” is incorrect because the families are the object of “surprised” and cannot be its subject. “The noun ‘prices’ and nothing else in the sentence” is incorrect because, if “which” referred only to “prices,” the sentence would say that the prices themselves surprised the families rather than the increase. “The year in which the increase happened” is incorrect because the year only tells us when it happened and did not cause the surprise."
+        },
+        {
+          "locale": "es",
+          "prompt": "Read: \"Prices rose sharply last year, which surprised many families.\" In this sentence, \"which\" refers to",
+          "options": [
+            "the families that were surprised by it",
+            "the fact that prices rose sharply last year",
+            "the noun \"prices\" and nothing else in the sentence",
+            "the year in which the increase happened"
+          ],
+          "explanation": "El pronombre relativo “which” retoma toda la oración, es decir, el hecho de que los precios subieran. Ese hecho sorprendió a las familias. “The families that were surprised by it” es incorrecta porque las familias son el objeto de “surprised” y no pueden ser su sujeto. “The noun ‘prices’ and nothing else in the sentence” es incorrecta porque, si “which” retomara solo “prices”, la frase diría que sorprendieron los precios en sí y no el aumento. “The year in which the increase happened” es incorrecta porque el año solo sitúa el hecho en el tiempo y no causó la sorpresa."
+        }
+      ]
+    },
+    {
+      "question_id": "fe32b765-db02-cd57-2092-3ba622f908d8",
+      "source_hash": "5fd5bfc0f57d10b041441fe854d3535b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Referência pronominal",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Read: \"The city installed new bike lanes last year. Residents say they have made commuting safer, although some drivers complain about them.\" In \"they have made commuting safer\", the word \"they\" refers to",
+        "options": [
+          "the city",
+          "the new bike lanes",
+          "the residents",
+          "some drivers"
+        ],
+        "explanation": "Resposta correta («the new bike lanes»): the lanes are what made commuting safer; \"them\" at the end also refers to them. Por que as demais estão erradas: «the residents»: \"residents\" is the subject of \"say\"; they do not make commuting safer. «some drivers»: drivers appear in the final clause as complainers. «the city»: \"city\" is singular and would be \"it\"."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Read: \"The city installed new bike lanes last year. Residents say they have made commuting safer, although some drivers complain about them.\" In \"they have made commuting safer\", the word \"they\" refers to",
+          "options": [
+            "the city",
+            "the new bike lanes",
+            "the residents",
+            "some drivers"
+          ],
+          "explanation": "The correct answer is “the new bike lanes.” The lanes are what made commuting safer, and “them” at the end also refers to the lanes. “The residents” is incorrect because “residents” is the subject of “say” and the residents did not make commuting safer. “Some drivers” is incorrect because the drivers appear in the last clause as the people who complain. “The city” is incorrect because “city” is singular and would take “it.”"
+        },
+        {
+          "locale": "es",
+          "prompt": "Read: \"The city installed new bike lanes last year. Residents say they have made commuting safer, although some drivers complain about them.\" In \"they have made commuting safer\", the word \"they\" refers to",
+          "options": [
+            "the city",
+            "the new bike lanes",
+            "the residents",
+            "some drivers"
+          ],
+          "explanation": "La respuesta correcta es “the new bike lanes”. Los carriles son los que hicieron más seguros los desplazamientos habituales, y “them” al final también se refiere a ellos. “The residents” es incorrecta porque “residents” es el sujeto de “say” y los residentes no hicieron más seguros los desplazamientos. “Some drivers” es incorrecta porque los conductores aparecen en la última oración como quienes se quejan. “The city” es incorrecta porque “city” es singular y le correspondería “it”."
+        }
+      ]
+    },
+    {
+      "question_id": "05393a41-05bc-41eb-041c-cc5563a285b4",
+      "source_hash": "cc9b8810959e8389feaba530eb4ec7a5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Sinônimos e antônimos",
+      "correct_index": 1,
+      "source": {
+        "prompt": "'They live in a huge house near the lake.' Which word is closest in meaning to 'huge'?",
+        "options": [
+          "Tall",
+          "Enormous",
+          "Wide",
+          "Tiny"
+        ],
+        "explanation": "'Huge' significa muito grande, o mesmo que 'enormous'. «Tiny» está errada: 'tiny' é o antônimo, muito pequeno. «Tall» está errada: 'tall' fala de altura, e não de tamanho geral. «Wide» está errada: 'wide' indica largura, uma dimensão, e não o tamanho total. Em sinônimos, procure a palavra que cobre o mesmo grau de intensidade."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'They live in a huge house near the lake.' Which word is closest in meaning to 'huge'?",
+          "options": [
+            "Tall",
+            "Enormous",
+            "Wide",
+            "Tiny"
+          ],
+          "explanation": "“Huge” means very large, just like “enormous.” “Tiny” is incorrect because it is an antonym and means very small. “Tall” concerns height rather than overall size. “Wide” refers to width, one dimension rather than overall size. When looking for synonyms, choose the word that matches the degree of intensity."
+        },
+        {
+          "locale": "es",
+          "prompt": "'They live in a huge house near the lake.' Which word is closest in meaning to 'huge'?",
+          "options": [
+            "Tall",
+            "Enormous",
+            "Wide",
+            "Tiny"
+          ],
+          "explanation": "“Huge” significa muy grande, igual que “enormous”. “Tiny” es incorrecta porque es el antónimo y significa muy pequeño. “Tall” se refiere a la altura y no al tamaño general. “Wide” indica anchura, una dimensión, y no el tamaño total. Al buscar sinónimos, elige la palabra que expresa el mismo grado de intensidad."
+        }
+      ]
+    },
+    {
+      "question_id": "1940d456-6267-d59d-7b6e-aa90874888b3",
+      "source_hash": "f7a86996847313a618a50a04ce96fce0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Sinônimos e antônimos",
+      "correct_index": 3,
+      "source": {
+        "prompt": "'Small shops often thrive in neighborhoods where people prefer to buy from local owners.' Which word is the best ANTONYM of 'thrive' in this sentence?",
+        "options": [
+          "Open",
+          "Flourish",
+          "Expand",
+          "Struggle"
+        ],
+        "explanation": "'Thrive' é prosperar; o oposto, na frase, é 'struggle' (ter dificuldades, penar). «Flourish» está errada: 'flourish' é sinônimo de prosperar. «Expand» está errada: 'expand' é crescer, ideia próxima de prosperar. «Open» está errada: 'open' fala em abrir, que não é o contrário de prosperar; uma loja pode abrir e fracassar depois."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Small shops often thrive in neighborhoods where people prefer to buy from local owners.' Which word is the best ANTONYM of 'thrive' in this sentence?",
+          "options": [
+            "Open",
+            "Flourish",
+            "Expand",
+            "Struggle"
+          ],
+          "explanation": "“To thrive” means to prosper. In the sentence, its opposite is “struggle,” meaning to have difficulties or find things hard. “Flourish” is incorrect because it is a synonym of “thrive.” “Expand” means to grow, which is close to prospering. “Open” means to begin trading and is not the opposite of thriving. A shop can open and then fail."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Small shops often thrive in neighborhoods where people prefer to buy from local owners.' Which word is the best ANTONYM of 'thrive' in this sentence?",
+          "options": [
+            "Open",
+            "Flourish",
+            "Expand",
+            "Struggle"
+          ],
+          "explanation": "“Thrive” significa prosperar. En la frase, su opuesto es “struggle”, es decir, tener dificultades o pasarlo mal. “Flourish” es incorrecta porque es sinónimo de prosperar. “Expand” significa crecer, una idea cercana a prosperar. “Open” significa abrir y no es lo contrario de prosperar. Una tienda puede abrir y fracasar después."
+        }
+      ]
+    },
+    {
+      "question_id": "541bddf5-cbb5-66c5-ff12-53f9afc44062",
+      "source_hash": "fc72e4685d4ca3a1038df9c3af150585",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Sinônimos e antônimos",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Choose the word that is the opposite of 'ancient' in the sentence: 'The museum has ancient tools and statues.'",
+        "options": [
+          "Rare",
+          "Modern",
+          "Valuable",
+          "Old"
+        ],
+        "explanation": "'Ancient' quer dizer muito antigo, e seu antônimo é 'modern' (moderno). «Old» está errada: 'old' é sinônimo aproximado. «Rare» está errada: 'rare' significa raro e não tem relação de oposição com a idade. «Valuable» está errada: 'valuable' é valioso, o que uma peça antiga também pode ser."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Choose the word that is the opposite of 'ancient' in the sentence: 'The museum has ancient tools and statues.'",
+          "options": [
+            "Rare",
+            "Modern",
+            "Valuable",
+            "Old"
+          ],
+          "explanation": "“Ancient” means very old and its antonym is “modern.” “Old” is incorrect because it is a near-synonym. “Rare” means uncommon and is not an opposite in terms of age. “Valuable” means worth a great deal, and an ancient object can also be valuable."
+        },
+        {
+          "locale": "es",
+          "prompt": "Choose the word that is the opposite of 'ancient' in the sentence: 'The museum has ancient tools and statues.'",
+          "options": [
+            "Rare",
+            "Modern",
+            "Valuable",
+            "Old"
+          ],
+          "explanation": "“Ancient” significa muy antiguo y su antónimo es “modern”, es decir, moderno. “Old” es incorrecta porque es un sinónimo aproximado. “Rare” significa raro y no expresa una oposición en cuanto a la antigüedad. “Valuable” significa valioso y un objeto antiguo también puede serlo."
+        }
+      ]
+    },
+    {
+      "question_id": "67743fc9-fa1b-726f-657b-3ed2bcdbb00c",
+      "source_hash": "910662c0c07977bdf25cd585f8a9a8a9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Sinônimos e antônimos",
+      "correct_index": 1,
+      "source": {
+        "prompt": "'Clean water was scarce in the village during the dry season.' Which word is the antonym of 'scarce' in this context?",
+        "options": [
+          "Dirty",
+          "Abundant",
+          "Rare",
+          "Limited"
+        ],
+        "explanation": "'Scarce' significa escasso; o antônimo é 'abundant' (abundante). «Limited» está errada: 'limited' é sinônimo parcial de escasso. «Dirty» está errada: 'dirty' fala de sujeira, não de quantidade. «Rare» está errada: 'rare' também é sinônimo de escasso, não oposto. Antônimo e sinônimo exigem atenção ao eixo de significado."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "'Clean water was scarce in the village during the dry season.' Which word is the antonym of 'scarce' in this context?",
+          "options": [
+            "Dirty",
+            "Abundant",
+            "Rare",
+            "Limited"
+          ],
+          "explanation": "“Scarce” means in short supply and its antonym is “abundant.” “Limited” is a partial synonym of “scarce.” “Dirty” refers to cleanliness, not quantity. “Rare” is also a synonym of “scarce,” not its opposite. When deciding between antonyms and synonyms, pay attention to the aspect of meaning being compared."
+        },
+        {
+          "locale": "es",
+          "prompt": "'Clean water was scarce in the village during the dry season.' Which word is the antonym of 'scarce' in this context?",
+          "options": [
+            "Dirty",
+            "Abundant",
+            "Rare",
+            "Limited"
+          ],
+          "explanation": "“Scarce” significa escaso y su antónimo es “abundant”, es decir, abundante. “Limited” es un sinónimo parcial de escaso. “Dirty” se refiere a la suciedad y no a la cantidad. “Rare” también es sinónimo de escaso y no su opuesto. Al decidir entre antónimos y sinónimos, presta atención al aspecto del significado que se está comparando."
+        }
+      ]
+    }
+  ]
+}

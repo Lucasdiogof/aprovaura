@@ -1,0 +1,306 @@
+{
+  "batch_id": "work-legal-dir_proc_civil-familias-01",
+  "status": "prepared_self_reviewed",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Tradução ChatGPT EN/ES com conferência de fonte, estrutura, ordem, gabarito e valores. Revisão linguística independente pendente.",
+  "count": 7,
+  "translations_count": 14,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "14337916-8219-84e5-dfc4-5acf0c3ba527",
+      "source_hash": "f2b23228b8455b440e58f7278175b0d2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_proc_civil",
+      "family": "cpc_contagem_prazo",
+      "correct_index": 2,
+      "source": {
+        "prompt": "No processo civil, a parte foi intimada do despacho em 13/04/2026, uma segunda-feira (dia útil, considerado o dia da publicação). O juiz fixou prazo para manifestação de 15 dias. Considere que não há feriados nem suspensão de prazos, que sábados e domingos não são dias úteis e que o prazo vence em dia útil. Quantos dias corridos, contados da data da publicação, decorrem até o último dia do prazo (inclusive)?",
+        "options": [
+          "23 dias",
+          "42 dias",
+          "21 dias",
+          "22 dias"
+        ],
+        "explanation": "Resolução: CPC, art. 219: contam-se somente os dias úteis; art. 224: exclui-se o dia do começo (a contagem começa no primeiro dia útil seguinte) e inclui-se o do vencimento. O 15º dia útil depois de segunda-feira cai 21 dias corridos após a publicação (três semanas completas). O valor correto é 21 dias. Os demais valores vêm de erros comuns de raciocínio: 22 dias resulta de quem contou um dia útil a mais (incluiu o dia seguinte ao vencimento); 23 dias resulta de quem somou quatro fins de semana (8 dias) em vez de três (6 dias); 42 dias resulta de quem aplicou prazo em dobro (arts. 180, 183 e 186 do CPC), inaplicável ao caso. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a civil case, the party was notified of the order on 13/04/2026, a Monday (a business day treated as the publication date). The judge set a 15-day deadline to submit a response. Assume there are no holidays or suspensions of deadlines, Saturdays and Sundays are not business days, and the deadline falls on a business day. How many calendar days elapse from the publication date up to and including the last day of the time limit?",
+          "options": [
+            "23 days",
+            "42 days",
+            "21 days",
+            "22 days"
+          ],
+          "explanation": "Solution: Under art. 219 of the CPC, only business days count. Art. 224 excludes the starting day (the count begins on the next business day) and includes the due date. The 15th business day after Monday is 21 calendar days after publication (three full weeks). The correct value is 21 days. The other values reflect common reasoning errors: 22 days is the result of someone who counted one extra business day (included the day after the deadline); 23 days is the result of someone who added four weekends (8 days) instead of three (6 days); 42 days is the result of someone who applied a double time limit (arts. 180, 183 and 186 of the CPC), which does not apply here. Checking which rule applies before starting the calculation helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un proceso civil, se notificó a la parte la providencia el 13/04/2026, lunes (día hábil que se considera fecha de publicación). El juez fijó un plazo de 15 días para presentar observaciones. Suponga que no hay feriados ni suspensiones de plazos, que los sábados y domingos no son días hábiles y que el plazo vence en un día hábil. ¿Cuántos días naturales transcurren desde la publicación hasta el último día del plazo, incluido este último?",
+          "options": [
+            "23 días",
+            "42 días",
+            "21 días",
+            "22 días"
+          ],
+          "explanation": "Resolución: El art. 219 del CPC dispone que solo se cuentan los días hábiles. El art. 224 excluye el día inicial (el cómputo comienza el siguiente día hábil) e incluye el día del vencimiento. El 15.º día hábil posterior al lunes cae 21 días naturales después de la publicación (tres semanas completas). El valor correcto es 21 días. Los demás valores proceden de errores de razonamiento frecuentes: 22 días resulta de quien contó un día hábil adicional (incluyó el día siguiente al vencimiento); 23 días resulta de quien sumó cuatro fines de semana (8 días) en lugar de tres (6 días); 42 días resulta de quien aplicó un plazo doble (arts. 180, 183 y 186 del CPC), improcedente en este caso. Comprobar qué regla se aplica antes de hacer el cálculo ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "769fa894-947b-7cd9-dc1e-1b9d81ccb463",
+      "source_hash": "020504ae09539490262f108b695a16fc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_proc_civil",
+      "family": "cpc_contagem_prazo",
+      "correct_index": 1,
+      "source": {
+        "prompt": "No processo civil, a parte foi intimada do despacho em 24/09/2025, uma quarta-feira (dia útil, considerado o dia da publicação). O juiz fixou prazo para apresentar a petição de 10 dias. Considere que não há feriados nem suspensão de prazos, que sábados e domingos não são dias úteis e que o prazo vence em dia útil. Quantos dias corridos, contados da data da publicação, decorrem até o último dia do prazo (inclusive)?",
+        "options": [
+          "12 dias",
+          "14 dias",
+          "10 dias",
+          "13 dias"
+        ],
+        "explanation": "Resolução: CPC, art. 219: contam-se somente os dias úteis; art. 224: exclui-se o dia do começo (a contagem começa no primeiro dia útil seguinte) e inclui-se o do vencimento. O 10º dia útil depois de quarta-feira cai 14 dias corridos após a publicação. O valor correto é 14 dias. Os demais valores vêm de erros comuns de raciocínio: 10 dias resulta de quem contou os dias úteis como se fossem dias corridos; 13 dias resulta de quem incluiu o dia da publicação na contagem; 12 dias resulta de quem contou o sábado como dia útil. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a civil case, the party was notified of the order on 24/09/2025, a Wednesday (a business day treated as the publication date). The judge set a 10-day deadline to file the petition. Assume there are no holidays or suspensions of deadlines, Saturdays and Sundays are not business days, and the deadline falls on a business day. How many calendar days elapse from the publication date up to and including the last day of the time limit?",
+          "options": [
+            "12 days",
+            "14 days",
+            "10 days",
+            "13 days"
+          ],
+          "explanation": "Solution: Under art. 219 of the CPC, only business days count. Art. 224 excludes the starting day (the count begins on the next business day) and includes the due date. The 10th business day after Wednesday is 14 calendar days after publication. The correct value is 14 days. The other values reflect common reasoning errors: 10 days is the result of someone who counted business days as though they were calendar days; 13 days is the result of someone who included the publication date in the count; 12 days is the result of someone who counted Saturday as a business day. Checking which rule applies before starting the calculation helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un proceso civil, se notificó a la parte la providencia el 24/09/2025, miércoles (día hábil que se considera fecha de publicación). El juez fijó un plazo de 10 días para presentar el escrito. Suponga que no hay feriados ni suspensiones de plazos, que los sábados y domingos no son días hábiles y que el plazo vence en un día hábil. ¿Cuántos días naturales transcurren desde la publicación hasta el último día del plazo, incluido este último?",
+          "options": [
+            "12 días",
+            "14 días",
+            "10 días",
+            "13 días"
+          ],
+          "explanation": "Resolución: El art. 219 del CPC dispone que solo se cuentan los días hábiles. El art. 224 excluye el día inicial (el cómputo comienza el siguiente día hábil) e incluye el día del vencimiento. El 10.º día hábil posterior al miércoles cae 14 días naturales después de la publicación. El valor correcto es 14 días. Los demás valores proceden de errores de razonamiento frecuentes: 10 días resulta de quien contó los días hábiles como si fueran días naturales; 13 días resulta de quien incluyó la fecha de publicación en el cómputo; 12 días resulta de quien contó el sábado como día hábil. Comprobar qué regla se aplica antes de hacer el cálculo ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "9b7dab74-45e8-a87c-8bff-a89e874a8fbf",
+      "source_hash": "542033e14ad9efecff147ec9c506c5bc",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_proc_civil",
+      "family": "cpc_contagem_prazo",
+      "correct_index": 2,
+      "source": {
+        "prompt": "No processo civil, o advogado foi intimado da sentença em 17/03/2025, uma segunda-feira (dia útil, considerado o dia da publicação). O juiz fixou prazo para apresentar a petição de 20 dias. Considere que não há feriados nem suspensão de prazos, que sábados e domingos não são dias úteis e que o prazo vence em dia útil. Quantos dias corridos, contados da data da publicação, decorrem até o último dia do prazo (inclusive)?",
+        "options": [
+          "29 dias",
+          "56 dias",
+          "28 dias",
+          "30 dias"
+        ],
+        "explanation": "Resolução: CPC, art. 219: contam-se somente os dias úteis; art. 224: exclui-se o dia do começo (a contagem começa no primeiro dia útil seguinte) e inclui-se o do vencimento. O 20º dia útil depois de segunda-feira cai 28 dias corridos após a publicação (quatro semanas completas). O valor correto é 28 dias. Os demais valores vêm de erros comuns de raciocínio: 29 dias resulta de quem contou um dia útil a mais (incluiu o dia seguinte ao vencimento); 30 dias resulta de quem somou cinco fins de semana (10 dias) em vez de quatro (8 dias); 56 dias resulta de quem aplicou prazo em dobro (arts. 180, 183 e 186 do CPC), inaplicável ao caso. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a civil case, the attorney was notified of the judgment on 17/03/2025, a Monday (a business day treated as the publication date). The judge set a 20-day deadline to file the petition. Assume there are no holidays or suspensions of deadlines, Saturdays and Sundays are not business days, and the deadline falls on a business day. How many calendar days elapse from the publication date up to and including the last day of the time limit?",
+          "options": [
+            "29 days",
+            "56 days",
+            "28 days",
+            "30 days"
+          ],
+          "explanation": "Solution: Under art. 219 of the CPC, only business days count. Art. 224 excludes the starting day (the count begins on the next business day) and includes the due date. The 20th business day after Monday is 28 calendar days after publication (four full weeks). The correct value is 28 days. The other values reflect common reasoning errors: 29 days is the result of someone who counted one extra business day (included the day after the deadline); 30 days is the result of someone who added five weekends (10 days) instead of four (8 days); 56 days is the result of someone who applied a double time limit (arts. 180, 183 and 186 of the CPC), which does not apply here. Checking which rule applies before starting the calculation helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un proceso civil, se notificó al abogado la sentencia el 17/03/2025, lunes (día hábil que se considera fecha de publicación). El juez fijó un plazo de 20 días para presentar el escrito. Suponga que no hay feriados ni suspensiones de plazos, que los sábados y domingos no son días hábiles y que el plazo vence en un día hábil. ¿Cuántos días naturales transcurren desde la publicación hasta el último día del plazo, incluido este último?",
+          "options": [
+            "29 días",
+            "56 días",
+            "28 días",
+            "30 días"
+          ],
+          "explanation": "Resolución: El art. 219 del CPC dispone que solo se cuentan los días hábiles. El art. 224 excluye el día inicial (el cómputo comienza el siguiente día hábil) e incluye el día del vencimiento. El 20.º día hábil posterior al lunes cae 28 días naturales después de la publicación (cuatro semanas completas). El valor correcto es 28 días. Los demás valores proceden de errores de razonamiento frecuentes: 29 días resulta de quien contó un día hábil adicional (incluyó el día siguiente al vencimiento); 30 días resulta de quien sumó cinco fines de semana (10 días) en lugar de cuatro (8 días); 56 días resulta de quien aplicó un plazo doble (arts. 180, 183 y 186 del CPC), improcedente en este caso. Comprobar qué regla se aplica antes de hacer el cálculo ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "a5261614-f733-400c-0452-4c00d6a59127",
+      "source_hash": "d2e7ca15a66cb3b5b2bd7fc2a9702268",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_proc_civil",
+      "family": "cpc_contagem_prazo",
+      "correct_index": 0,
+      "source": {
+        "prompt": "No processo civil, o advogado foi intimado da sentença em 06/11/2025, uma quinta-feira (dia útil, considerado o dia da publicação). O juiz fixou prazo para manifestação de 8 dias. Considere que não há feriados nem suspensão de prazos, que sábados e domingos não são dias úteis e que o prazo vence em dia útil. Quantos dias corridos, contados da data da publicação, decorrem até o último dia do prazo (inclusive)?",
+        "options": [
+          "12 dias",
+          "9 dias",
+          "13 dias",
+          "10 dias"
+        ],
+        "explanation": "Resolução: CPC, art. 219: contam-se somente os dias úteis; art. 224: exclui-se o dia do começo (a contagem começa no primeiro dia útil seguinte) e inclui-se o do vencimento. O 8º dia útil depois de quinta-feira cai 12 dias corridos após a publicação. O valor correto é 12 dias. Os demais valores vêm de erros comuns de raciocínio: 9 dias resulta de quem contou o sábado como dia útil; 10 dias resulta de quem somou apenas 2 dias de fim de semana por semana completa, ignorando o dia da semana inicial; 13 dias resulta de quem contou um dia útil a mais (incluiu o dia seguinte ao vencimento). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a civil case, the attorney was notified of the judgment on 06/11/2025, a Thursday (a business day treated as the publication date). The judge set a 8-day deadline to submit a response. Assume there are no holidays or suspensions of deadlines, Saturdays and Sundays are not business days, and the deadline falls on a business day. How many calendar days elapse from the publication date up to and including the last day of the time limit?",
+          "options": [
+            "12 days",
+            "9 days",
+            "13 days",
+            "10 days"
+          ],
+          "explanation": "Solution: Under art. 219 of the CPC, only business days count. Art. 224 excludes the starting day (the count begins on the next business day) and includes the due date. The 8th business day after Thursday is 12 calendar days after publication. The correct value is 12 days. The other values reflect common reasoning errors: 9 days is the result of someone who counted Saturday as a business day; 10 days is the result of someone who added only 2 weekend days per full week without taking the initial weekday into account; 13 days is the result of someone who counted one extra business day (included the day after the deadline). Checking which rule applies before starting the calculation helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un proceso civil, se notificó al abogado la sentencia el 06/11/2025, jueves (día hábil que se considera fecha de publicación). El juez fijó un plazo de 8 días para presentar observaciones. Suponga que no hay feriados ni suspensiones de plazos, que los sábados y domingos no son días hábiles y que el plazo vence en un día hábil. ¿Cuántos días naturales transcurren desde la publicación hasta el último día del plazo, incluido este último?",
+          "options": [
+            "12 días",
+            "9 días",
+            "13 días",
+            "10 días"
+          ],
+          "explanation": "Resolución: El art. 219 del CPC dispone que solo se cuentan los días hábiles. El art. 224 excluye el día inicial (el cómputo comienza el siguiente día hábil) e incluye el día del vencimiento. El 8.º día hábil posterior al jueves cae 12 días naturales después de la publicación. El valor correcto es 12 días. Los demás valores proceden de errores de razonamiento frecuentes: 9 días resulta de quien contó el sábado como día hábil; 10 días resulta de quien sumó solo 2 días de fin de semana por semana completa, sin tener en cuenta el día de la semana inicial; 13 días resulta de quien contó un día hábil adicional (incluyó el día siguiente al vencimiento). Comprobar qué regla se aplica antes de hacer el cálculo ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "de39a627-08d9-b95d-aabe-edbec80c3204",
+      "source_hash": "c2f21b710a229db8e1b25e2176c1af0b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_proc_civil",
+      "family": "cpc_contagem_prazo",
+      "correct_index": 2,
+      "source": {
+        "prompt": "No processo civil, a decisão foi publicada em 14/10/2026, uma quarta-feira (dia útil, considerado o dia da publicação). O juiz fixou prazo para juntar documentos de 5 dias. Considere que não há feriados nem suspensão de prazos, que sábados e domingos não são dias úteis e que o prazo vence em dia útil. Quantos dias corridos, contados da data da publicação, decorrem até o último dia do prazo (inclusive)?",
+        "options": [
+          "5 dias",
+          "8 dias",
+          "7 dias",
+          "6 dias"
+        ],
+        "explanation": "Resolução: CPC, art. 219: contam-se somente os dias úteis; art. 224: exclui-se o dia do começo (a contagem começa no primeiro dia útil seguinte) e inclui-se o do vencimento. O 5º dia útil depois de quarta-feira cai 7 dias corridos após a publicação. O valor correto é 7 dias. Os demais valores vêm de erros comuns de raciocínio: 6 dias resulta de quem contou o sábado como dia útil; 5 dias resulta de quem contou os dias úteis como se fossem dias corridos; 8 dias resulta de quem contou um dia útil a mais (incluiu o dia seguinte ao vencimento). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a civil case, the decision was published on 14/10/2026, a Wednesday (a business day treated as the publication date). The judge set a 5-day deadline to file documents in the case record. Assume there are no holidays or suspensions of deadlines, Saturdays and Sundays are not business days, and the deadline falls on a business day. How many calendar days elapse from the publication date up to and including the last day of the time limit?",
+          "options": [
+            "5 days",
+            "8 days",
+            "7 days",
+            "6 days"
+          ],
+          "explanation": "Solution: Under art. 219 of the CPC, only business days count. Art. 224 excludes the starting day (the count begins on the next business day) and includes the due date. The 5th business day after Wednesday is 7 calendar days after publication. The correct value is 7 days. The other values reflect common reasoning errors: 6 days is the result of someone who counted Saturday as a business day; 5 days is the result of someone who counted business days as though they were calendar days; 8 days is the result of someone who counted one extra business day (included the day after the deadline). Checking which rule applies before starting the calculation helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un proceso civil, se publicó la resolución el 14/10/2026, miércoles (día hábil que se considera fecha de publicación). El juez fijó un plazo de 5 días para incorporar documentos al expediente. Suponga que no hay feriados ni suspensiones de plazos, que los sábados y domingos no son días hábiles y que el plazo vence en un día hábil. ¿Cuántos días naturales transcurren desde la publicación hasta el último día del plazo, incluido este último?",
+          "options": [
+            "5 días",
+            "8 días",
+            "7 días",
+            "6 días"
+          ],
+          "explanation": "Resolución: El art. 219 del CPC dispone que solo se cuentan los días hábiles. El art. 224 excluye el día inicial (el cómputo comienza el siguiente día hábil) e incluye el día del vencimiento. El 5.º día hábil posterior al miércoles cae 7 días naturales después de la publicación. El valor correcto es 7 días. Los demás valores proceden de errores de razonamiento frecuentes: 6 días resulta de quien contó el sábado como día hábil; 5 días resulta de quien contó los días hábiles como si fueran días naturales; 8 días resulta de quien contó un día hábil adicional (incluyó el día siguiente al vencimiento). Comprobar qué regla se aplica antes de hacer el cálculo ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "ff009c62-1bab-dda8-65db-952aa5b400e2",
+      "source_hash": "a78ce1f58784ed573710ab777644ea6b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_proc_civil",
+      "family": "cpc_contagem_prazo",
+      "correct_index": 3,
+      "source": {
+        "prompt": "No processo civil, a decisão foi publicada em 09/05/2025, uma sexta-feira (dia útil, considerado o dia da publicação). O juiz fixou prazo para manifestação de 30 dias. Considere que não há feriados nem suspensão de prazos, que sábados e domingos não são dias úteis e que o prazo vence em dia útil. Quantos dias corridos, contados da data da publicação, decorrem até o último dia do prazo (inclusive)?",
+        "options": [
+          "30 dias",
+          "45 dias",
+          "35 dias",
+          "42 dias"
+        ],
+        "explanation": "Resolução: CPC, art. 219: contam-se somente os dias úteis; art. 224: exclui-se o dia do começo (a contagem começa no primeiro dia útil seguinte) e inclui-se o do vencimento. O 30º dia útil depois de sexta-feira cai 42 dias corridos após a publicação. O valor correto é 42 dias. Os demais valores vêm de erros comuns de raciocínio: 35 dias resulta de quem contou o sábado como dia útil; 30 dias resulta de quem contou os dias úteis como se fossem dias corridos; 45 dias resulta de quem contou um dia útil a mais (incluiu o dia seguinte ao vencimento). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a civil case, the decision was published on 09/05/2025, a Friday (a business day treated as the publication date). The judge set a 30-day deadline to submit a response. Assume there are no holidays or suspensions of deadlines, Saturdays and Sundays are not business days, and the deadline falls on a business day. How many calendar days elapse from the publication date up to and including the last day of the time limit?",
+          "options": [
+            "30 days",
+            "45 days",
+            "35 days",
+            "42 days"
+          ],
+          "explanation": "Solution: Under art. 219 of the CPC, only business days count. Art. 224 excludes the starting day (the count begins on the next business day) and includes the due date. The 30th business day after Friday is 42 calendar days after publication. The correct value is 42 days. The other values reflect common reasoning errors: 35 days is the result of someone who counted Saturday as a business day; 30 days is the result of someone who counted business days as though they were calendar days; 45 days is the result of someone who counted one extra business day (included the day after the deadline). Checking which rule applies before starting the calculation helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un proceso civil, se publicó la resolución el 09/05/2025, viernes (día hábil que se considera fecha de publicación). El juez fijó un plazo de 30 días para presentar observaciones. Suponga que no hay feriados ni suspensiones de plazos, que los sábados y domingos no son días hábiles y que el plazo vence en un día hábil. ¿Cuántos días naturales transcurren desde la publicación hasta el último día del plazo, incluido este último?",
+          "options": [
+            "30 días",
+            "45 días",
+            "35 días",
+            "42 días"
+          ],
+          "explanation": "Resolución: El art. 219 del CPC dispone que solo se cuentan los días hábiles. El art. 224 excluye el día inicial (el cómputo comienza el siguiente día hábil) e incluye el día del vencimiento. El 30.º día hábil posterior al viernes cae 42 días naturales después de la publicación. El valor correcto es 42 días. Los demás valores proceden de errores de razonamiento frecuentes: 35 días resulta de quien contó el sábado como día hábil; 30 días resulta de quien contó los días hábiles como si fueran días naturales; 45 días resulta de quien contó un día hábil adicional (incluyó el día siguiente al vencimiento). Comprobar qué regla se aplica antes de hacer el cálculo ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "1048726d-2f0a-f6ed-331c-5c6f92161569",
+      "source_hash": "c62edc09f8a98ec4f44758156ca056d4",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_proc_civil",
+      "family": "cpc_contagem_prazo",
+      "correct_index": 2,
+      "source": {
+        "prompt": "No processo civil, a decisão foi publicada em 26/05/2026, uma terça-feira (dia útil). O juiz fixou prazo de 15 dias para apresentar a petição. Considere que não há feriados nem suspensão de prazos, que sábados e domingos não são dias úteis e que o prazo vence em dia útil. Quantos dias corridos, contados da data da publicação, decorrem até o último dia do prazo (inclusive)?",
+        "options": [
+          "17 dias",
+          "20 dias",
+          "21 dias",
+          "23 dias"
+        ],
+        "explanation": "Pelo art. 219 do CPC, contam-se somente os dias úteis; pelo art. 224, exclui-se o dia do começo e inclui-se o do vencimento. A contagem começa na quarta, 27/05, e o 15º dia útil é terça, 16/06/2026, o que dá 21 dias corridos desde a publicação (26/05). As demais opções vêm de erros comuns: 20 dias (15/06) resulta de incluir o dia da publicação como primeiro dia do prazo; 17 dias (12/06) resulta de contar o sábado como dia útil; 23 dias (18/06) corresponde ao 17º dia útil, isto é, avança dois dias úteis além do vencimento correto."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a civil case, the decision was published on 26/05/2026, a Tuesday (a business day). The judge set a 15-day deadline to file the petition. Assume there are no holidays or suspensions of deadlines, Saturdays and Sundays are not business days, and the deadline falls on a business day. How many calendar days elapse from the publication date up to and including the last day of the time limit?",
+          "options": [
+            "17 days",
+            "20 days",
+            "21 days",
+            "23 days"
+          ],
+          "explanation": "Under art. 219 of the CPC, only business days count. Art. 224 excludes the starting day and includes the due date. The count starts on Wednesday, 27/05, and the 15th business day is Tuesday, 16/06/2026. That is 21 calendar days after publication (26/05). The other choices reflect common errors: 20 days (15/06) comes from counting the publication date as the first day of the time limit; 17 days (12/06) comes from treating Saturday as a business day; 23 days (18/06) is the 17th business day, two business days beyond the correct due date."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un proceso civil, el 26/05/2026, martes (día hábil), se publicó la resolución. El juez fijó un plazo de 15 días para presentar el escrito. Suponga que no hay feriados ni suspensiones de plazos, que los sábados y domingos no son días hábiles y que el plazo vence en un día hábil. ¿Cuántos días naturales transcurren desde la publicación hasta el último día del plazo, incluido este último?",
+          "options": [
+            "17 días",
+            "20 días",
+            "21 días",
+            "23 días"
+          ],
+          "explanation": "Según el art. 219 del CPC, solo se computan los días hábiles. El art. 224 excluye el día inicial e incluye el del vencimiento. El cómputo comienza el miércoles 27/05 y el 15.º día hábil es el martes 16/06/2026. Esto equivale a 21 días naturales desde la publicación (26/05). Las demás opciones reflejan errores frecuentes: 20 días (15/06) resulta de incluir la fecha de publicación como primer día del plazo; 17 días (12/06) resulta de contar el sábado como día hábil; 23 días (18/06) corresponde al 17.º día hábil, dos días hábiles después del vencimiento correcto."
+        }
+      ]
+    }
+  ]
+}

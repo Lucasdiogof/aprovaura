@@ -1,0 +1,422 @@
+{
+  "batch_id": "chatgpt-work-gestao-pessoas-001",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Translated in Work from the original, with option order and answer index retained. Independent review pending.",
+  "count": 10,
+  "translations_count": 20,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "9754f2ae-7dca-8a8a-6a4c-69c2b097fd5c",
+      "source_hash": "288e5a06e296498af9a2bf1d787978dd",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Entre as vantagens do recrutamento interno, destaca-se",
+        "options": [
+          "a renovação da cultura organizacional, pela chegada de pessoas com outros valores",
+          "a entrada de ideias novas, pois os candidatos trazem experiência de outras empresas do setor",
+          "a motivação dos empregados, que veem chance de ascensão, e a adaptação mais rápida",
+          "a ampliação do número de candidatos, vindos de todo o mercado de trabalho"
+        ],
+        "explanation": "O recrutamento interno motiva os empregados, que percebem oportunidades de crescimento, e reduz custos e tempo de adaptação, pois os candidatos já conhecem a empresa. Trazer ideias novas, renovar a cultura e ampliar o universo de candidatos são vantagens típicas do recrutamento externo, já que a empresa busca pessoas fora do quadro atual."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which of the following is a key advantage of internal recruitment?",
+          "options": [
+            "refreshing the organizational culture by bringing in people with different values",
+            "introducing new ideas because candidates bring experience from other companies in the industry",
+            "motivating employees by giving them a chance to advance and helping candidates adapt more quickly",
+            "increasing the number of candidates by drawing from the entire labor market"
+          ],
+          "explanation": "Internal recruitment motivates employees by showing them opportunities for advancement. It also reduces costs and adjustment time because the candidates already know the company. New ideas, a renewed culture, and a larger candidate pool are typical advantages of external recruitment because the company looks beyond its current workforce."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál de las siguientes es una ventaja destacada del reclutamiento interno?",
+          "options": [
+            "renovar la cultura organizacional mediante la llegada de personas con otros valores",
+            "incorporar ideas nuevas, ya que los candidatos traen experiencia de otras empresas del sector",
+            "motivar a los empleados al ofrecerles oportunidades de ascenso y facilitar una adaptación más rápida",
+            "ampliar el número de candidatos al buscarlos en todo el mercado laboral"
+          ],
+          "explanation": "El reclutamiento interno motiva a los empleados porque perciben oportunidades de crecimiento. También reduce los costos y el tiempo de adaptación, pues los candidatos ya conocen la empresa. Aportar nuevas ideas, renovar la cultura y ampliar el conjunto de candidatos son ventajas típicas del reclutamiento externo, ya que la empresa busca personas fuera de su plantilla actual."
+        }
+      ]
+    },
+    {
+      "question_id": "bc1f3cd6-05d5-f16e-a91a-e2623c967e53",
+      "source_hash": "9d44cd8252bf9e21a976d7419c6bb323",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Sobre o feedback na avaliação de desempenho, é correto afirmar que ele deve:",
+        "options": [
+          "focar nas características pessoais do avaliado, e não nos comportamentos que geraram o resultado",
+          "ser específico e baseado em fatos observáveis, de modo a orientar a melhoria e o desenvolvimento",
+          "ocorrer uma única vez ao término do ciclo, para que o gestor concentre todas as observações",
+          "limitar-se à nota final obtida, pois detalhes sobre comportamentos podem constranger o avaliado"
+        ],
+        "explanation": "Feedback útil descreve comportamentos e resultados concretos e aponta caminhos de melhoria. Informar apenas a nota não orienta nada. Concentrar tudo em uma data final perde o efeito corretivo, que depende de acompanhamento contínuo. Falar de traços pessoais, e não de comportamentos, gera defensividade e pouco aprendizado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which statement correctly describes how feedback should be given in a performance appraisal?",
+          "options": [
+            "It should focus on personal traits rather than the behaviors that produced the result.",
+            "It should be specific and based on observable facts so that it can guide improvement and development.",
+            "It should occur only once, at the end of the cycle, so the manager can present all the observations at once.",
+            "It should be limited to the final rating because details about behavior could embarrass the employee."
+          ],
+          "explanation": "Useful feedback describes concrete behaviors and outcomes and suggests ways to improve. The rating alone provides no guidance. Saving everything for the end sacrifices the corrective effect, which depends on ongoing follow-up. Discussing personal traits instead of behavior makes people defensive and leads to little learning."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál de las siguientes afirmaciones describe correctamente cómo debe darse la retroalimentación en la evaluación del desempeño?",
+          "options": [
+            "Debe centrarse en las características personales del evaluado y no en las conductas que produjeron el resultado.",
+            "Debe ser específica y basarse en hechos observables para orientar la mejora y el desarrollo.",
+            "Debe darse una sola vez, al final del ciclo, para que el gerente concentre todas sus observaciones.",
+            "Debe limitarse a la calificación final porque los detalles sobre las conductas pueden incomodar al evaluado."
+          ],
+          "explanation": "Una retroalimentación útil describe conductas y resultados concretos e indica cómo mejorar. Comunicar solo la calificación no brinda orientación. Concentrar todo en una fecha al final hace que se pierda el efecto correctivo, que depende del seguimiento continuo. Hablar de rasgos personales en lugar de conductas genera una actitud defensiva y poco aprendizaje."
+        }
+      ]
+    },
+    {
+      "question_id": "ecfe96f6-1199-b061-18aa-678ea471c17f",
+      "source_hash": "92da695756dd0cd5971bebbd4f3c6338",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em comportamento organizacional, a liderança pode ser definida como:",
+        "options": [
+          "o controle rígido sobre as tarefas, com o uso de punições para obter conformidade dos liderados",
+          "a distribuição das tarefas de acordo com a ordem de chegada dos colaboradores na organização",
+          "a ocupação formal de um cargo de chefia, que garante por si só a adesão dos subordinados",
+          "a capacidade de influenciar pessoas e grupos para que se empenhem na realização dos objetivos"
+        ],
+        "explanation": "Liderança está ligada à influência exercida sobre pessoas e grupos em direção a objetivos, não depende apenas do cargo. Ter posição formal de chefia não garante adesão. O controle rígido com punição descreve apenas um estilo de gestão. Distribuir tarefas pela ordem de chegada é um critério administrativo, não uma definição de liderança."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In organizational behavior, leadership can be defined as:",
+          "options": [
+            "strictly controlling tasks and using punishment to make followers comply",
+            "assigning tasks according to the order in which employees arrive at the organization",
+            "formally occupying a management position, which in itself guarantees that subordinates will follow",
+            "being able to influence individuals and groups so that they work toward achieving objectives"
+          ],
+          "explanation": "Leadership involves influencing individuals and groups to work toward objectives and does not depend solely on job title. Holding a formal management position does not guarantee that others will follow. Strict control through punishment describes just one management style. Assigning tasks in order of arrival is an administrative criterion, rather than a definition of leadership."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el comportamiento organizacional, el liderazgo puede definirse como:",
+          "options": [
+            "el control rígido de las tareas mediante castigos para lograr que las personas a cargo obedezcan",
+            "la distribución de tareas según el orden de llegada de los colaboradores a la organización",
+            "la ocupación formal de un cargo directivo, que por sí sola garantiza la adhesión de los subordinados",
+            "la capacidad de influir en personas y grupos para que se esfuercen por alcanzar los objetivos"
+          ],
+          "explanation": "El liderazgo se relaciona con la influencia sobre personas y grupos para alcanzar objetivos y no depende exclusivamente del cargo. Un puesto formal de dirección no garantiza la adhesión. El control rígido con castigos describe solo un estilo de gestión. Distribuir tareas por orden de llegada es un criterio administrativo, no una definición de liderazgo."
+        }
+      ]
+    },
+    {
+      "question_id": "7125d2d7-9e2b-99e4-4b9e-16b8b9c304be",
+      "source_hash": "3b07ce58c2cc50905acdc424707d75fa",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 0,
+      "source": {
+        "prompt": "O planejamento da força de trabalho consiste em:",
+        "options": [
+          "estimar as necessidades futuras de pessoas e compará-las com a oferta existente para orientar contratações e desenvolvimento",
+          "elaborar apenas a escala de férias e de horários, a fim de evitar sobreposições entre as equipes",
+          "contratar o maior número possível de empregados, independentemente da demanda prevista pelas áreas e da oferta interna disponível",
+          "definir os salários de todos os cargos a partir da média praticada pelos concorrentes diretos"
+        ],
+        "explanation": "Planejar a força de trabalho é projetar a demanda futura de pessoas e confrontá-la com a oferta interna, decidindo entre recrutar, treinar ou realocar. Contratar sem referência à demanda gera ociosidade e custo. Escalas de férias e horários são rotina operacional. Definir salários pela média dos concorrentes é política de remuneração, não planejamento de pessoal."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Workforce planning consists of:",
+          "options": [
+            "estimating future staffing needs and comparing them with the existing supply to guide hiring and development",
+            "drawing up only the vacation and work schedules to prevent overlaps between teams",
+            "hiring as many employees as possible, regardless of projected demand from departments and the available internal workforce",
+            "setting salaries for all positions based on the average paid by direct competitors"
+          ],
+          "explanation": "Workforce planning means projecting future staffing needs and comparing them with the internal supply, then deciding whether to recruit, train, or reassign people. Hiring without considering demand creates idle capacity and costs. Vacation and work scheduling are routine operations. Setting pay at the average offered by competitors is a compensation policy rather than workforce planning."
+        },
+        {
+          "locale": "es",
+          "prompt": "La planificación de la fuerza laboral consiste en:",
+          "options": [
+            "estimar las necesidades futuras de personal y compararlas con la oferta existente para orientar la contratación y el desarrollo",
+            "elaborar únicamente los calendarios de vacaciones y horarios para evitar solapamientos entre equipos",
+            "contratar al mayor número posible de empleados, independientemente de la demanda prevista por las áreas y de la oferta interna disponible",
+            "fijar los salarios de todos los puestos a partir del promedio que pagan los competidores directos"
+          ],
+          "explanation": "Planificar la fuerza laboral significa proyectar la demanda futura de personal y contrastarla con la oferta interna para decidir si conviene reclutar, capacitar o reasignar. Contratar sin tener en cuenta la demanda genera capacidad ociosa y costos. Los calendarios de vacaciones y horarios son rutinas operativas. Fijar los salarios con el promedio de los competidores es una política de remuneración, no de planificación de personal."
+        }
+      ]
+    },
+    {
+      "question_id": "67d3d5ae-d4ea-1e07-712b-59a0a14b34f8",
+      "source_hash": "54886a3f2beec0666726a9d24e1a622e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 2,
+      "source": {
+        "prompt": "No modelo de Ulrich para a área de recursos humanos, o papel de agente de mudança está relacionado a:",
+        "options": [
+          "escutar e atender às necessidades e preocupações dos empregados, fortalecendo seu comprometimento",
+          "garantir eficiência dos processos rotineiros, como admissões, folha de pagamento e benefícios, mantendo o custo operacional baixo",
+          "conduzir a transformação e a adaptação da organização, ajudando a cultura e as pessoas a absorverem novas direções",
+          "alinhar as práticas de pessoas à estratégia, atuando junto à alta direção como parceiro no negócio"
+        ],
+        "explanation": "O agente de mudança conduz a transformação e a renovação da organização. A eficiência de processos rotineiros corresponde ao especialista administrativo. Atender às necessidades dos empregados é o papel de defensor dos funcionários. Alinhar práticas à estratégia, junto à alta direção, é o do parceiro estratégico."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In Ulrich's human resources model, the change agent role is concerned with:",
+          "options": [
+            "listening to and addressing employees' needs and concerns to strengthen their commitment",
+            "maintaining efficient routine processes such as onboarding, payroll, and benefits while keeping operating costs low",
+            "leading organizational transformation and adaptation by helping the culture and workforce embrace new directions",
+            "aligning people-management practices with strategy and working with senior management as a business partner"
+          ],
+          "explanation": "The change agent leads organizational transformation and renewal. Efficiency in routine processes is the administrative expert's responsibility. Addressing employees' needs is the employee champion's role. Aligning practices with strategy alongside senior management is the strategic partner's role."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el modelo de recursos humanos de Ulrich, el papel de agente de cambio se relaciona con:",
+          "options": [
+            "escuchar y atender las necesidades e inquietudes de los empleados para fortalecer su compromiso",
+            "asegurar la eficiencia de procesos rutinarios, como las incorporaciones, la nómina y las prestaciones, y mantener bajos los costos operativos",
+            "dirigir la transformación y la adaptación de la organización, ayudando a la cultura y a las personas a asimilar nuevos rumbos",
+            "alinear las prácticas de gestión de personas con la estrategia y colaborar con la alta dirección como socio del negocio"
+          ],
+          "explanation": "El agente de cambio dirige la transformación y la renovación de la organización. La eficiencia de los procesos rutinarios corresponde al experto administrativo. Atender las necesidades de los empleados es la función de su defensor. Alinear las prácticas con la estrategia junto con la alta dirección es la función del socio estratégico."
+        }
+      ]
+    },
+    {
+      "question_id": "20702a5e-c149-768e-178b-220b0bfb38ec",
+      "source_hash": "5f3ed00d0fe812adab3b1f623c79f4d1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em um modelo de gestão por objetivos aplicado à avaliação de desempenho, o ponto central do processo é:",
+        "options": [
+          "registrar apenas os erros cometidos para fundamentar eventuais medidas disciplinares futuras",
+          "descrever traços de personalidade desejáveis e verificar quanto cada pessoa se aproxima deles",
+          "comparar os colaboradores entre si e ordená-los do melhor ao pior em cada critério subjetivo",
+          "pactuar previamente metas mensuráveis entre gestor e colaborador e avaliar o grau de alcance"
+        ],
+        "explanation": "A lógica por objetivos é negociar metas claras e verificáveis e, no fim do ciclo, medir o quanto foram atingidas, com participação do avaliado. Comparar pessoas entre si é outro método. Avaliar traços de personalidade é o oposto de medir resultados. Registrar só erros transforma a avaliação em instrumento punitivo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "When management by objectives is used for performance appraisals, the focus is on:",
+          "options": [
+            "recording only the errors made as grounds for possible disciplinary action in the future",
+            "describing desirable personality traits and finding out how closely each person matches them",
+            "comparing employees with one another and ranking them from best to worst for each subjective criterion",
+            "having the manager and employee agree on measurable goals in advance and evaluating the extent to which they are achieved"
+          ],
+          "explanation": "The underlying idea is to negotiate clear, verifiable goals and, at the end of the cycle, measure how far they were achieved with the employee's participation. Comparing people with one another is a different method. Assessing personality traits is the opposite of measuring results. Recording only mistakes turns appraisal into a punitive tool."
+        },
+        {
+          "locale": "es",
+          "prompt": "Al aplicar la gestión por objetivos a la evaluación del desempeño, el proceso se centra en:",
+          "options": [
+            "registrar únicamente los errores cometidos para fundamentar posibles medidas disciplinarias futuras",
+            "describir rasgos de personalidad deseables y comprobar hasta qué punto cada persona se acerca a ellos",
+            "comparar a los colaboradores entre sí y ordenarlos del mejor al peor en cada criterio subjetivo",
+            "acordar de antemano metas medibles entre el gerente y el colaborador y evaluar su grado de cumplimiento"
+          ],
+          "explanation": "La lógica de la gestión por objetivos consiste en negociar metas claras y verificables y, al final del ciclo, medir en qué medida se alcanzaron, con participación de la persona evaluada. Comparar a las personas entre sí es otro método. Evaluar rasgos de personalidad es lo contrario de medir resultados. Registrar solo errores convierte la evaluación en un instrumento punitivo."
+        }
+      ]
+    },
+    {
+      "question_id": "052f8121-ea31-69f5-f608-bae353a7f93c",
+      "source_hash": "906a34009112a13d899992dc2c058958",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 2,
+      "source": {
+        "prompt": "A etapa de seleção, em essência, é considerada um processo de comparação e decisão, porque envolve:",
+        "options": [
+          "avaliar, ao fim do ano, o resultado alcançado por cada empregado em relação às metas",
+          "atrair o maior número possível de candidatos por meio de diferentes canais de divulgação e de mídia",
+          "confrontar os requisitos do cargo com as características dos candidatos e escolher os mais ajustados",
+          "ensinar ao novo contratado as normas e os procedimentos da empresa nos primeiros dias"
+        ],
+        "explanation": "Seleção é o momento de comparar o que o cargo exige com o que cada candidato oferece e decidir quem será escolhido. Atrair candidatos é recrutamento, que antecede a seleção. Ensinar normas ao novo empregado é integração. Avaliar resultados do ano em relação às metas é avaliação de desempenho, que ocorre após a contratação."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Selection is essentially a process of comparison and decision-making because it involves:",
+          "options": [
+            "assessing at the end of the year what each employee achieved against their goals",
+            "attracting as many applicants as possible through different publicity and media channels",
+            "matching job requirements against the candidates' characteristics and choosing those who fit best",
+            "teaching new hires the company's rules and procedures during their first few days"
+          ],
+          "explanation": "At the selection stage, the employer compares what the job requires with what each candidate offers and decides whom to choose. Attracting applicants is recruitment, which comes before selection. Teaching company rules to new employees is onboarding. Comparing annual results with goals is performance appraisal, which takes place after hiring."
+        },
+        {
+          "locale": "es",
+          "prompt": "La selección se considera, en esencia, un proceso de comparación y decisión porque implica:",
+          "options": [
+            "evaluar al final del año el resultado de cada empleado en relación con las metas",
+            "atraer al mayor número posible de candidatos mediante distintos canales de difusión y medios",
+            "contrastar los requisitos del puesto con las características de los candidatos y elegir a quienes mejor se ajusten",
+            "enseñar al nuevo empleado las normas y los procedimientos de la empresa durante sus primeros días"
+          ],
+          "explanation": "La selección es el momento de comparar lo que exige el puesto con lo que aporta cada candidato y decidir a quién elegir. Atraer candidatos es reclutamiento, que precede a la selección. Enseñar las normas al nuevo empleado es parte de su incorporación. Evaluar los resultados del año en relación con las metas es la evaluación del desempeño, que tiene lugar después de la contratación."
+        }
+      ]
+    },
+    {
+      "question_id": "f4064a2a-72dd-98a6-d541-5025d3f4f24a",
+      "source_hash": "a12987a6457b359bc74f36756e15f0ba",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Na avaliação por escala gráfica de classificação, o avaliador",
+        "options": [
+          "registra em texto livre os fatos marcantes de desempenho observados durante o período",
+          "assinala, para cada fator, o grau que melhor descreve o avaliado em escala predefinida",
+          "escolhe entre pares de frases aquela que mais se aproxima do comportamento do avaliado",
+          "define com o empregado as metas e confere ao final do período se foram atingidas"
+        ],
+        "explanation": "A escala gráfica usa fatores (qualidade, cooperação, iniciativa) com graus predefinidos, que o avaliador marca para cada avaliado. O registro de fatos marcantes é o método dos incidentes críticos. A escolha entre frases descritivas é o método da escolha forçada. A definição conjunta de metas e a conferência dos resultados caracterizam a avaliação por objetivos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "When using a graphic rating scale, the appraiser:",
+          "options": [
+            "writes a free-form account of significant performance events observed during the period",
+            "marks, for each factor, the point on a predefined scale that best describes the employee",
+            "chooses between pairs of statements to find the one that most closely matches the employee's behavior",
+            "sets goals with the employee and checks at the end of the period whether they were achieved"
+          ],
+          "explanation": "A graphic rating scale uses factors such as quality, cooperation, and initiative with predefined rating levels, which the appraiser marks for each employee. Recording significant events is the critical incident method. Choosing among descriptive statements is the forced-choice method. Setting goals together and checking the results is characteristic of appraisal by objectives."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la evaluación mediante escala gráfica de calificación, el evaluador:",
+          "options": [
+            "registra en texto libre los hechos destacados del desempeño observados durante el período",
+            "marca, para cada factor, el grado de una escala predefinida que mejor describe al evaluado",
+            "elige entre pares de frases la que más se aproxima a la conducta del evaluado",
+            "define las metas con el empleado y comprueba al final del período si se alcanzaron"
+          ],
+          "explanation": "La escala gráfica utiliza factores como calidad, cooperación e iniciativa, con grados predefinidos que el evaluador marca para cada empleado. El registro de hechos destacados corresponde al método de incidentes críticos. La selección entre frases descriptivas es el método de elección forzada. Establecer conjuntamente las metas y comprobar los resultados caracteriza a la evaluación por objetivos."
+        }
+      ]
+    },
+    {
+      "question_id": "6de8cd86-4786-223c-31b3-33a91190f584",
+      "source_hash": "e8c7e1d75f515ef0b4ce22f1813c5ef8",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Entre as finalidades da avaliação de desempenho em uma organização, inclui-se:",
+        "options": [
+          "fornecer informações para decisões sobre treinamento, movimentação e reconhecimento de pessoas",
+          "dispensar a comunicação entre gestor e equipe, já que o resultado é transmitido pelo sistema",
+          "garantir que todos os colaboradores recebam o mesmo reconhecimento, independentemente do resultado",
+          "substituir o planejamento estratégico, pois as notas individuais definem as metas da empresa"
+        ],
+        "explanation": "A avaliação gera informação para identificar necessidades de capacitação, subsidiar promoções e reconhecer contribuições. Ela não substitui o planejamento estratégico, que é anterior e mais amplo. Também não elimina a conversa entre gestor e equipe, que é parte do processo. E seu sentido é justamente diferenciar desempenhos, e não igualar o reconhecimento."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "One purpose of performance appraisal in an organization is to:",
+          "options": [
+            "provide information for decisions about training, staff moves, and recognition",
+            "dispense with communication between the manager and the team because the system delivers the result",
+            "ensure all employees receive the same recognition regardless of their results",
+            "replace strategic planning because individual ratings determine the company's goals"
+          ],
+          "explanation": "Performance appraisal produces information for identifying training needs, informing promotions, and recognizing contributions. It does not replace strategic planning, which comes first and has a broader scope. It also does not eliminate discussions between managers and their teams, which are part of the process. Its purpose is precisely to distinguish levels of performance rather than give everyone the same recognition."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una finalidad de la evaluación del desempeño en una organización es:",
+          "options": [
+            "proporcionar información para decidir sobre capacitación, movimientos de personal y reconocimiento",
+            "prescindir de la comunicación entre el gerente y el equipo, ya que el sistema transmite el resultado",
+            "garantizar que todos los colaboradores reciban el mismo reconocimiento, independientemente de sus resultados",
+            "sustituir la planificación estratégica, ya que las calificaciones individuales definen las metas de la empresa"
+          ],
+          "explanation": "La evaluación genera información para identificar necesidades de capacitación, fundamentar ascensos y reconocer aportes. No sustituye la planificación estratégica, que es previa y más amplia. Tampoco elimina el diálogo entre el gerente y el equipo, que forma parte del proceso. Su finalidad es precisamente distinguir niveles de desempeño, no igualar el reconocimiento."
+        }
+      ]
+    },
+    {
+      "question_id": "cd5412fc-d24f-15b1-cfdb-96f8448c0b90",
+      "source_hash": "15f55fb64ff1234cfa497b4bb46a5dad",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 0,
+      "source": {
+        "prompt": "No modelo de Schein sobre cultura organizacional, os pressupostos básicos compartilhados correspondem a:",
+        "options": [
+          "crenças tão assimiladas que são tidas como naturais e raramente percebidas ou questionadas pelos membros",
+          "elementos visíveis como layout, código de vestimenta e rituais, facilmente observados por qualquer visitante da empresa",
+          "declarações formais de missão e valores divulgadas nos documentos e nas campanhas da empresa",
+          "indicadores de desempenho apresentados nos relatórios gerenciais ao final de cada trimestre"
+        ],
+        "explanation": "No nível mais profundo da cultura estão os pressupostos básicos, crenças tidas como evidentes que orientam a ação sem serem questionadas. Elementos visíveis, como layout e rituais, são os artefatos. Missão e valores divulgados são os valores expostos. Indicadores gerenciais são medidas de gestão e não compõem os níveis da cultura."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In Schein's model of organizational culture, shared basic assumptions are:",
+          "options": [
+            "beliefs so deeply internalized that members take them for granted and rarely notice or question them",
+            "visible elements such as office layout, dress codes, and rituals, easily observed by any visitor to the company",
+            "formal statements of mission and values published in company documents and campaigns",
+            "performance indicators presented in management reports at the end of each quarter"
+          ],
+          "explanation": "The deepest level of culture consists of basic assumptions, or beliefs taken for granted that guide action without being questioned. Visible elements such as layout and rituals are artifacts. Public statements of mission and values are espoused values. Management indicators are performance measures and are outside the levels of culture."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el modelo de cultura organizacional de Schein, los supuestos básicos compartidos corresponden a:",
+          "options": [
+            "creencias tan interiorizadas que los miembros las dan por sentadas y rara vez las perciben o cuestionan",
+            "elementos visibles como la distribución de los espacios, el código de vestimenta y los rituales, que cualquier visitante puede observar fácilmente",
+            "declaraciones formales de misión y valores divulgadas en los documentos y las campañas de la empresa",
+            "indicadores de desempeño presentados en informes de gestión al final de cada trimestre"
+          ],
+          "explanation": "En el nivel más profundo de la cultura están los supuestos básicos: creencias que se dan por sentadas y orientan la acción sin cuestionarse. Los elementos visibles, como la distribución del espacio y los rituales, son artefactos. La misión y los valores divulgados son los valores declarados. Los indicadores de gestión son medidas administrativas y no forman parte de los niveles de la cultura."
+        }
+      ]
+    }
+  ]
+}

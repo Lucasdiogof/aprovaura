@@ -1,0 +1,264 @@
+{
+  "batch_id": "work-familias-fisica",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Tradução individual EN/ES de Física. Fórmulas, unidades e alternativas verificadas. Itens de L018/L019 ausentes. Revisão independente pendente.",
+  "count": 6,
+  "translations_count": 12,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "c9a15e40-2e6d-4e8a-8509-265bffcba128",
+      "source_hash": "c5aa35aaddd0fa47a1da0bd69a2227db",
+      "subject": "fisica",
+      "correct_index": 2,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Um resistor ôhmico de resistência 20 ohms é ligado a uma fonte de tensão de 12 V. Qual é a intensidade da corrente elétrica que o atravessa?",
+        "options": [
+          "1,67 A, pois i = R / U = 20 / 12.",
+          "240 A, pois i = U x R = 12 × 20.",
+          "0,6 A, pois i = U / R = 12 / 20.",
+          "7,2 A, pois i = U² / R = 144 / 20."
+        ],
+        "explanation": "Pela primeira lei de Ohm, U = R i, logo i = U / R = 12 / 20 = 0,6 A. A resposta de 1,67 A inverte a razão e divide resistência por tensão. A de 240 A multiplica U por R, produto em V·ohm que não é unidade de corrente. A de 7,2 A usa U² / R, que é a expressão da potência dissipada (em watts), e não da corrente."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An ohmic resistor with a resistance of 20 ohms is connected to a 12 V voltage source. What current flows through it?",
+          "options": [
+            "1.67 A, because i = R / U = 20 / 12.",
+            "240 A, because i = U x R = 12 × 20.",
+            "0.6 A, because i = U / R = 12 / 20.",
+            "7.2 A, because i = U² / R = 144 / 20."
+          ],
+          "explanation": "By Ohm’s first law, U = R i, so i = U / R = 12 / 20 = 0.6 A. The answer of 1.67 A reverses the ratio and divides resistance by voltage. The answer of 240 A multiplies U by R, producing a value in V·ohm, which is not a unit of current. The answer of 7.2 A uses U² / R, the formula for power dissipated (in watts), rather than for current."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se conecta un resistor óhmico de 20 ohmios a una fuente de tensión de 12 V. ¿Qué intensidad de corriente eléctrica lo atraviesa?",
+          "options": [
+            "1,67 A, porque i = R / U = 20 / 12.",
+            "240 A, porque i = U x R = 12 × 20.",
+            "0,6 A, porque i = U / R = 12 / 20.",
+            "7,2 A, porque i = U² / R = 144 / 20."
+          ],
+          "explanation": "Según la primera ley de Ohm, U = R i, de modo que i = U / R = 12 / 20 = 0,6 A. La respuesta de 1,67 A invierte el cociente y divide la resistencia entre la tensión. La de 240 A multiplica U por R, cuyo producto se expresa en V·ohm, que no es una unidad de corriente. La de 7,2 A utiliza U² / R, la expresión de la potencia disipada (en vatios), no de la corriente."
+        }
+      ]
+    },
+    {
+      "question_id": "d62a8728-8d41-927c-e2a0-65863f2808d7",
+      "source_hash": "2bedc92103b061b70c31e2652bcb8d90",
+      "subject": "fisica",
+      "correct_index": 0,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Dois resistores de 6 Ω e 3 Ω são ligados em paralelo. Qual é a resistência equivalente, em ohms?",
+        "options": [
+          "2 Ω",
+          "18 Ω",
+          "9 Ω",
+          "4,50 Ω"
+        ],
+        "explanation": "Resolução: Req = R₁·R₂/(R₁ + R₂) = 6·3/9 = 2 Ω. O valor correto é 2 Ω. Os demais valores vêm de erros comuns de raciocínio: 9 Ω resulta de quem somou as resistências (associação em série); 4,50 Ω resulta de quem calculou a média aritmética das resistências; 18 Ω resulta de quem usou apenas o produto, sem dividir pela soma. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Two resistors of 6 Ω and 3 Ω are connected in parallel. What is the equivalent resistance, in ohms?",
+          "options": [
+            "2 Ω",
+            "18 Ω",
+            "9 Ω",
+            "4.50 Ω"
+          ],
+          "explanation": "Solution: Req = R₁·R₂/(R₁ + R₂) = 6·3/9 = 2 Ω. The correct value is 2 Ω. The other values stem from common reasoning errors: 9 Ω adds the resistances, as in a series connection; 4.50 Ω is their arithmetic mean; 18 Ω uses only the product without dividing by the sum. Identifying the applicable concept before calculating helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Dos resistores de 6 Ω y 3 Ω están conectados en paralelo. ¿Cuál es la resistencia equivalente, en ohmios?",
+          "options": [
+            "2 Ω",
+            "18 Ω",
+            "9 Ω",
+            "4,50 Ω"
+          ],
+          "explanation": "Resolución: Req = R₁·R₂/(R₁ + R₂) = 6·3/9 = 2 Ω. El valor correcto es 2 Ω. Los demás valores se deben a errores comunes de razonamiento: 9 Ω suma las resistencias como en una conexión en serie; 4,50 Ω es su media aritmética; 18 Ω utiliza solo el producto sin dividirlo entre la suma. Identificar qué concepto se aplica antes de calcular ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "da11bf72-f097-84aa-540f-c44c881b8eb2",
+      "source_hash": "b7bb222dbe18e0515f640e4ca3000f2d",
+      "subject": "fisica",
+      "correct_index": 2,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Ao ligar vários aparelhos de alta potência, como chuveiro, forno e secador, em uma mesma tomada por meio de benjamins, a fiação esquenta e o disjuntor desarma. Qual é a explicação física?",
+        "options": [
+          "As resistências se somam, e a corrente total aumenta com o número de aparelhos, o que aquece a fiação do circuito.",
+          "As potências se somam, e a tensão total aumenta com o número de aparelhos, o que supera o limite de tensão dos fios.",
+          "As potências se somam, e como a tensão é constante a corrente total aumenta, elevando o aquecimento por efeito Joule nos fios.",
+          "A corrente se divide igualmente entre os aparelhos, e cada um recebe mais corrente que o necessário, queimando a fiação."
+        ],
+        "explanation": "Em paralelo a tensão é fixa; a potência total P = U·i cresce com cada aparelho e, portanto, a corrente total também, o que aumenta a dissipação i²R nos fios e faz o disjuntor atuar. A tensão da rede não aumenta com a adição de aparelhos. As resistências em paralelo diminuem a resistência equivalente, e não somam. A corrente se divide conforme a resistência de cada aparelho, e não de forma igual."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "When several high-power appliances, such as an electric shower, an oven, and a hair dryer, are plugged into a single outlet using multi-plug adapters, the wiring heats up and the circuit breaker trips. What explains this behavior?",
+          "options": [
+            "The resistances add together, and the total current rises with the number of appliances, heating the circuit wiring.",
+            "The power draws add together, and the total voltage rises with the number of appliances, exceeding the voltage limit of the wires.",
+            "The power draws add together, and because voltage is constant, the total current rises, increasing Joule heating in the wires.",
+            "The current splits evenly between the appliances, and each receives more current than it needs, burning the wiring."
+          ],
+          "explanation": "With a parallel connection, voltage is fixed. The total power P = U·i rises with each appliance, and so does the total current, increasing i²R dissipation in the wiring and causing the breaker to trip. The mains voltage does not rise as appliances are added. Parallel resistances reduce the equivalent resistance instead of adding together. The current divides according to the resistance of each appliance, so the shares need not be equal."
+        },
+        {
+          "locale": "es",
+          "prompt": "Al conectar varios aparatos de alta potencia, como una ducha eléctrica, un horno y un secador de pelo, a una misma toma mediante adaptadores múltiples, el cableado se calienta y se dispara el interruptor automático. ¿Cuál es la explicación física?",
+          "options": [
+            "Las resistencias se suman y la corriente total aumenta con el número de aparatos, lo que calienta el cableado del circuito.",
+            "Las potencias se suman y la tensión total aumenta con el número de aparatos, lo que supera el límite de tensión del cableado.",
+            "Las potencias se suman y, como la tensión es constante, la corriente total aumenta, lo que intensifica el calentamiento por efecto Joule en los cables.",
+            "La corriente se divide por igual entre los aparatos y cada uno recibe más corriente de la necesaria, lo que quema el cableado."
+          ],
+          "explanation": "En paralelo, la tensión es fija. La potencia total P = U·i aumenta con cada aparato y, por tanto, también aumenta la corriente total. Esto incrementa la disipación i²R en los cables y hace que se dispare el interruptor automático. La tensión de la red no aumenta al añadir aparatos. Las resistencias en paralelo disminuyen la resistencia equivalente en vez de sumarse. La corriente se reparte según la resistencia de cada aparato, no por igual."
+        }
+      ]
+    },
+    {
+      "question_id": "f3c7b083-daf9-8a49-901e-2b72f645b554",
+      "source_hash": "336cb346f39352a1f9f3f6ebbbf4c902",
+      "subject": "fisica",
+      "correct_index": 2,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Um resistor de 10 Ω é percorrido por uma corrente de 2 A durante 5 minutos. Qual é a energia dissipada por efeito Joule nesse intervalo, em quilojoules?",
+        "options": [
+          "60,0 kJ",
+          "2,4 kJ",
+          "12,0 kJ",
+          "6,0 kJ"
+        ],
+        "explanation": "A energia dissipada é E = i²·R·t = 4·10·300 = 12 000 J = 12,0 kJ. O valor 6,0 kJ não eleva a corrente ao quadrado. O valor 60,0 kJ multiplica também pelos 5 minutos, contando o tempo duas vezes. O valor 2,4 kJ divide a energia pelos 5 minutos, em vez de multiplicar a potência pelo tempo."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A current of 2 A flows through a 10 Ω resistor for 5 minutes. How much energy is dissipated by Joule heating during that time, in kilojoules?",
+          "options": [
+            "60.0 kJ",
+            "2.4 kJ",
+            "12.0 kJ",
+            "6.0 kJ"
+          ],
+          "explanation": "The energy dissipated is E = i²·R·t = 4·10·300 = 12 000 J = 12.0 kJ. The value 6.0 kJ fails to square the current. The value 60.0 kJ also multiplies by the 5 minutes, counting the time twice. The value 2.4 kJ divides the energy by the 5 minutes instead of multiplying power by time."
+        },
+        {
+          "locale": "es",
+          "prompt": "Por un resistor de 10 Ω circula una corriente de 2 A durante 5 minutos. ¿Cuánta energía se disipa por efecto Joule en ese intervalo, en kilojulios?",
+          "options": [
+            "60,0 kJ",
+            "2,4 kJ",
+            "12,0 kJ",
+            "6,0 kJ"
+          ],
+          "explanation": "La energía disipada es E = i²·R·t = 4·10·300 = 12 000 J = 12,0 kJ. El valor de 6,0 kJ omite elevar la corriente al cuadrado. El valor de 60,0 kJ multiplica también por los 5 minutos, con lo que cuenta el tiempo dos veces. El valor de 2,4 kJ divide la energía entre los 5 minutos en lugar de multiplicar la potencia por el tiempo."
+        }
+      ]
+    },
+    {
+      "question_id": "fabd9c72-403f-1541-ddf8-c631d6dfb847",
+      "source_hash": "014b2d9b452cc203539e6ba7b9052c20",
+      "subject": "fisica",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Um chuveiro elétrico de 5500 W é usado 15 minutos por dia durante 30 dias. Se o preço da energia é R$ 0,80 por kWh, qual é o custo mensal da energia consumida pelo chuveiro, em reais?",
+        "options": [
+          "R$ 132,00",
+          "R$ 33,00",
+          "R$ 1980,00",
+          "R$ 41,25"
+        ],
+        "explanation": "A energia é E = P·Δt = 5,5 kW · 0,25 h · 30 = 41,25 kWh, e o custo é 41,25·0,80 = R$ 33,00. O valor R$ 132,00 supõe 1 h por dia de uso. O valor R$ 1980,00 usa 15 horas por dia, sem converter minutos. O valor R$ 41,25 é o consumo em kWh, sem multiplicar pela tarifa."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A 5500 W electric shower is used for 15 minutes a day for 30 days. If electricity costs R$ 0.80 per kWh, what is the monthly cost of the electricity the shower uses, in reais?",
+          "options": [
+            "R$ 132.00",
+            "R$ 33.00",
+            "R$ 1980.00",
+            "R$ 41.25"
+          ],
+          "explanation": "The energy used is E = P·Δt = 5.5 kW · 0.25 h · 30 = 41.25 kWh, and the cost is 41.25·0.80 = R$ 33.00. The value R$ 132.00 assumes 1 h of use per day. The value R$ 1980.00 uses 15 hours per day without converting minutes. The value R$ 41.25 is the consumption in kWh without multiplication by the electricity rate."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una ducha eléctrica de 5500 W se usa 15 minutos al día durante 30 días. Si la electricidad cuesta R$ 0,80 por kWh, ¿cuál es el costo mensual de la energía que consume la ducha, en reales?",
+          "options": [
+            "R$ 132,00",
+            "R$ 33,00",
+            "R$ 1980,00",
+            "R$ 41,25"
+          ],
+          "explanation": "La energía consumida es E = P·Δt = 5,5 kW · 0,25 h · 30 = 41,25 kWh, y el costo es 41,25·0,80 = R$ 33,00. El valor de R$ 132,00 supone 1 h de uso al día. El valor de R$ 1980,00 utiliza 15 horas al día sin convertir los minutos. El valor de R$ 41,25 es el consumo en kWh sin multiplicar por la tarifa."
+        }
+      ]
+    },
+    {
+      "question_id": "fc0ba11e-0df2-0b70-c913-93f29b6d0fd6",
+      "source_hash": "1ed8f166b23503388939b009e88345c7",
+      "subject": "fisica",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Um chuveiro elétrico de 4400 W é usado 20 minutos por dia durante 30 dias. O preço da energia elétrica é de R$ 0,80 por kWh. Qual o custo mensal da energia consumida apenas por esse chuveiro?",
+        "options": [
+          "R$ 105,60",
+          "R$ 35,20",
+          "R$ 70,40",
+          "R$ 21,12"
+        ],
+        "explanation": "A energia é E = P x t = 4,4 kW x (1/3) h x 30 = 44 kWh, e o custo é 44 × 0,80 = R$ 35,20. O valor R$ 105,60 corresponde a usar 1 hora por dia. O valor R$ 21,12 vem de converter 20 minutos em 0,2 h, em vez de 1/3 h. O valor R$ 70,40 usa 40 minutos por dia, ou seja, duas vezes o tempo informado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A 4400 W electric shower is used for 20 minutes a day for 30 days. Electricity costs R$ 0.80 per kWh. What is the monthly cost of the electricity used by this shower alone?",
+          "options": [
+            "R$ 105.60",
+            "R$ 35.20",
+            "R$ 70.40",
+            "R$ 21.12"
+          ],
+          "explanation": "The energy used is E = P x t = 4.4 kW x (1/3) h x 30 = 44 kWh, and the cost is 44 × 0.80 = R$ 35.20. The value R$ 105.60 corresponds to 1 hour of use per day. The value R$ 21.12 results from converting 20 minutes to 0.2 h instead of 1/3 h. The value R$ 70.40 uses 40 minutes per day, twice the stated time."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una ducha eléctrica de 4400 W se usa 20 minutos al día durante 30 días. La electricidad cuesta R$ 0,80 por kWh. ¿Cuál es el costo mensual de la electricidad que consume únicamente esa ducha?",
+          "options": [
+            "R$ 105,60",
+            "R$ 35,20",
+            "R$ 70,40",
+            "R$ 21,12"
+          ],
+          "explanation": "La energía consumida es E = P x t = 4,4 kW x (1/3) h x 30 = 44 kWh, y el costo es 44 × 0,80 = R$ 35,20. El valor de R$ 105,60 corresponde a un uso de 1 hora al día. El valor de R$ 21,12 resulta de convertir 20 minutos en 0,2 h en lugar de 1/3 h. El valor de R$ 70,40 se obtiene usando 40 minutos al día, el doble del tiempo indicado."
+        }
+      ]
+    }
+  ]
+}

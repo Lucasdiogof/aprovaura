@@ -1,0 +1,422 @@
+{
+  "batch_id": "chatgpt-work-gestao-pessoas-002",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Translated in Work from the original, with option order and answer index retained. Independent review pending.",
+  "count": 10,
+  "translations_count": 20,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "72185d15-4a8b-2590-c3c8-927ad91c06e1",
+      "source_hash": "5555b42c0f7e70fe33d65e0b7bf4f917",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em equipes de trabalho, um nível moderado de conflito sobre a forma de executar tarefas pode ser benéfico quando:",
+        "options": [
+          "impede que a equipe questione as decisões do líder, garantindo rapidez nas deliberações",
+          "se concentra em desavenças pessoais, pois isso fortalece o vínculo emocional do grupo",
+          "leva os membros a evitar qualquer divergência, para que o relacionamento se mantenha estável e o grupo evite desgaste",
+          "estimula a discussão de alternativas e a revisão de ideias, sem se transformar em ataque pessoal"
+        ],
+        "explanation": "O conflito de tarefa, em dose moderada e sem hostilidade pessoal, estimula a análise de alternativas e pode melhorar decisões. Evitar toda divergência empobrece o debate. Conflito centrado em desavenças pessoais costuma prejudicar o relacionamento e o desempenho. Impedir questionamentos ao líder suprime o benefício do debate."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In work teams, a moderate level of conflict over how to carry out tasks can be helpful when it:",
+          "options": [
+            "keeps team members from questioning the leader's decisions so they can make decisions quickly",
+            "focuses on personal disagreements, since that strengthens the group's emotional bonds",
+            "leads members to avoid any disagreement so that relationships stay stable and the group avoids strain",
+            "encourages discussion of alternatives and a fresh look at ideas without turning into personal attacks"
+          ],
+          "explanation": "Moderate task conflict without personal hostility encourages the team to examine alternatives and can improve decisions. Avoiding all disagreement impoverishes debate. Conflict centered on personal differences usually harms relationships and performance. Preventing questions about the leader's decisions removes the benefits of debate."
+        },
+        {
+          "locale": "es",
+          "prompt": "En los equipos de trabajo, un nivel moderado de conflicto sobre cómo ejecutar las tareas puede ser beneficioso cuando:",
+          "options": [
+            "impide que el equipo cuestione las decisiones del líder y garantiza rapidez en las deliberaciones",
+            "se centra en desacuerdos personales, pues eso fortalece el vínculo emocional del grupo",
+            "lleva a los miembros a evitar toda discrepancia para mantener estable la relación y evitar el desgaste del grupo",
+            "fomenta el debate sobre alternativas y la revisión de ideas sin convertirse en un ataque personal"
+          ],
+          "explanation": "Un conflicto moderado sobre las tareas, sin hostilidad personal, estimula el análisis de alternativas y puede mejorar las decisiones. Evitar toda discrepancia empobrece el debate. Los conflictos centrados en diferencias personales suelen perjudicar la relación y el desempeño. Impedir que se cuestione al líder elimina el beneficio del debate."
+        }
+      ]
+    },
+    {
+      "question_id": "288c2e25-c7b3-695b-b041-19bc6726d4e7",
+      "source_hash": "536f9061d9441eb12337f762fde0a557",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em uma avaliação de 360 graus, o empregado é avaliado por",
+        "options": [
+          "várias fontes: chefia, pares, subordinados, o próprio avaliado e, se couber, clientes",
+          "o superior imediato, que consolida a visão da hierarquia sobre o desempenho",
+          "os colegas do mesmo nível, em votação que define a nota final do período",
+          "um comitê externo, que analisa o desempenho sem contato com o dia a dia da equipe"
+        ],
+        "explanation": "A avaliação 360 graus reúne a visão de diferentes públicos que se relacionam com o avaliado: chefia, pares, subordinados, autoavaliação e, às vezes, clientes. Avaliação só pela chefia é a tradicional (descendente). Votação apenas entre pares restringe a visão a uma fonte. Comitê externo sem contato com o cotidiano não reflete o desempenho observado e não é característica do método."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a 360-degree appraisal, the employee is evaluated by",
+          "options": [
+            "multiple sources: managers, peers, subordinates, the employee, and customers when appropriate",
+            "the direct supervisor, who consolidates management's view of performance",
+            "coworkers at the same level in a vote that determines the final rating for the period",
+            "an outside committee that reviews performance without seeing the team's day-to-day work"
+          ],
+          "explanation": "A 360-degree appraisal gathers views from different groups that interact with the employee: management, peers, subordinates, the employee themself, and sometimes customers. Manager-only appraisal is the traditional top-down method. Voting only among peers limits the evaluation to a single source. An outside committee with no day-to-day contact cannot reflect observed performance and is not a feature of this method."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una evaluación de 360 grados, al empleado lo evalúan",
+          "options": [
+            "varias fuentes: jefes, pares, subordinados, el propio empleado y, cuando corresponda, clientes",
+            "su superior inmediato, que consolida la visión jerárquica del desempeño",
+            "los colegas del mismo nivel, mediante una votación que determina la calificación final del período",
+            "un comité externo, que analiza el desempeño sin tener contacto con el trabajo diario del equipo"
+          ],
+          "explanation": "La evaluación de 360 grados reúne la visión de distintos grupos que se relacionan con la persona evaluada: jefatura, pares, subordinados, la propia persona y, a veces, clientes. Evaluar únicamente desde la jefatura es el método tradicional descendente. Votar solo entre pares limita la visión a una única fuente. Un comité externo sin contacto con el trabajo cotidiano no refleja el desempeño observado ni es una característica del método."
+        }
+      ]
+    },
+    {
+      "question_id": "cd57eafa-1903-7948-0bfd-f2bb00e29157",
+      "source_hash": "348c8c7b182708cacc3c2ffd72527fa7",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Na gestão por competências, as competências individuais são usualmente compreendidas como a combinação de:",
+        "options": [
+          "cargo ocupado, posição hierárquica e número de subordinados sob responsabilidade do ocupante",
+          "escolaridade formal, idade e local de moradia, usados como critérios de enquadramento",
+          "conhecimentos, habilidades e atitudes aplicados para entregar resultados no contexto de trabalho",
+          "salário, benefícios e tempo de serviço acumulados pelo empregado ao longo da carreira"
+        ],
+        "explanation": "Competência combina conhecimentos, habilidades e atitudes mobilizados na ação para gerar resultado. Salário e tempo de serviço descrevem a trajetória funcional e não a capacidade de entrega. Escolaridade, idade e local de moradia não são competências, e idade e residência seriam inadequadas como critério. Cargo e hierarquia não definem competência."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In competency-based management, individual competencies are usually understood as a combination of:",
+          "options": [
+            "the job held, rank in the hierarchy, and number of subordinates the employee supervises",
+            "formal education, age, and place of residence, used as placement criteria",
+            "knowledge, skills, and attitudes applied to achieve results in the work setting",
+            "salary, benefits, and length of service accumulated over the employee's career"
+          ],
+          "explanation": "Competency combines the knowledge, skills, and attitudes a person puts into practice to achieve results. Salary and length of service describe an employment history rather than the ability to deliver. Education, age, and residence are not competencies, and age and residence would be unsuitable as criteria. Job title and rank do not define competency."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la gestión por competencias, las competencias individuales suelen entenderse como la combinación de:",
+          "options": [
+            "el puesto ocupado, la posición jerárquica y el número de subordinados a cargo de la persona",
+            "el nivel de estudios formal, la edad y el lugar de residencia, usados como criterios de clasificación",
+            "conocimientos, habilidades y actitudes aplicados para obtener resultados en el contexto laboral",
+            "el salario, las prestaciones y el tiempo de servicio acumulados durante la trayectoria del empleado"
+          ],
+          "explanation": "La competencia combina conocimientos, habilidades y actitudes que se ponen en práctica para lograr resultados. El salario y la antigüedad describen la trayectoria laboral y no la capacidad de obtener resultados. El nivel de estudios, la edad y el lugar de residencia no son competencias, y la edad y la residencia serían criterios inadecuados. El cargo y la jerarquía no definen la competencia."
+        }
+      ]
+    },
+    {
+      "question_id": "270283dd-8c8f-c1e6-a07a-f811cc1099d8",
+      "source_hash": "6510328fb8979fef279a0606d5769584",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Em uma pesquisa de clima organizacional, a medida que mais contribui para que a ação gere credibilidade é",
+        "options": [
+          "divulgar os resultados aos empregados e transformá-los em plano de ação acompanhado",
+          "repetir a pesquisa todo mês, sem tratar os pontos fracos revelados nas anteriores",
+          "manter os resultados restritos à diretoria, para evitar mal-estar entre as equipes",
+          "aplicar o questionário com identificação, para cobrar respostas individuais dos gestores"
+        ],
+        "explanation": "Pesquisa de clima só gera confiança quando os resultados são devolvidos e originam ações acompanhadas; sem retorno, os empregados deixam de participar. A identificação nas respostas reduz a sinceridade. Restringir resultados à diretoria é o oposto da transparência esperada. Repetir a pesquisa sem tratar os problemas aumenta o ceticismo e não melhora o clima."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which measure contributes most to the credibility of an organizational climate survey?",
+          "options": [
+            "sharing the findings with employees and using them to create an action plan that is followed up",
+            "repeating the survey every month without addressing weaknesses revealed by earlier surveys",
+            "keeping the results within senior management to avoid tension between teams",
+            "using a questionnaire that identifies respondents so managers can be held to account for their individual responses"
+          ],
+          "explanation": "A climate survey builds trust only when employees receive the findings and the findings lead to actions that are followed up. Without feedback, employees stop taking part. Identifying respondents makes answers less candid. Restricting results to senior management is the opposite of the expected transparency. Repeating the survey without addressing problems increases skepticism and does not improve the climate."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué medida contribuye más a dar credibilidad a una encuesta de clima organizacional?",
+          "options": [
+            "difundir los resultados entre los empleados y convertirlos en un plan de acción con seguimiento",
+            "repetir la encuesta cada mes sin abordar los puntos débiles detectados en las anteriores",
+            "restringir los resultados a la dirección para evitar malestar entre los equipos",
+            "aplicar el cuestionario identificando a quienes responden para exigir respuestas individuales a los gerentes"
+          ],
+          "explanation": "Una encuesta de clima solo genera confianza cuando se comunican los resultados y estos dan lugar a acciones con seguimiento. Sin devolución, los empleados dejan de participar. Identificar a quienes responden reduce la sinceridad. Restringir los resultados a la dirección es lo contrario de la transparencia esperada. Repetir la encuesta sin atender los problemas aumenta el escepticismo y no mejora el clima."
+        }
+      ]
+    },
+    {
+      "question_id": "5df57a46-9fbf-6140-b0b3-aa1d88e04bdd",
+      "source_hash": "0173188bc755af74a3d30ce1791bc5ff",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 0,
+      "source": {
+        "prompt": "No Balanced Scorecard, a perspectiva de aprendizado e crescimento está relacionada principalmente a:",
+        "options": [
+          "capacidades de pessoas, sistemas e cultura necessárias para sustentar a melhoria e a inovação",
+          "satisfação e retenção dos clientes e a participação da empresa no mercado",
+          "resultados financeiros, como lucratividade e retorno exigidos pelos acionistas",
+          "eficiência dos processos internos que geram valor para os clientes e para o negócio"
+        ],
+        "explanation": "A perspectiva de aprendizado e crescimento trata dos ativos intangíveis, como competências das pessoas, infraestrutura de informação e cultura, que viabilizam as demais perspectivas. Resultados como lucratividade pertencem à perspectiva financeira. Satisfação e retenção de clientes remetem à perspectiva de clientes. Eficiência de processos é o foco da perspectiva de processos internos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the Balanced Scorecard, the learning and growth perspective focuses mainly on:",
+          "options": [
+            "the capabilities of people, systems, and culture needed to sustain improvement and innovation",
+            "customer satisfaction and retention and the company's market share",
+            "financial results such as profitability and the returns required by shareholders",
+            "the efficiency of internal processes that create value for customers and for the business"
+          ],
+          "explanation": "The learning and growth perspective deals with intangible assets such as employee competencies, information infrastructure, and culture, which enable the other perspectives. Results such as profitability belong to the financial perspective. Customer satisfaction and retention relate to the customer perspective. Process efficiency is the focus of the internal process perspective."
+        },
+        {
+          "locale": "es",
+          "prompt": "En el Cuadro de Mando Integral, la perspectiva de aprendizaje y crecimiento se relaciona principalmente con:",
+          "options": [
+            "las capacidades de las personas, los sistemas y la cultura necesarias para sostener la mejora y la innovación",
+            "la satisfacción y la retención de clientes y la cuota de mercado de la empresa",
+            "resultados financieros como la rentabilidad y el rendimiento exigido por los accionistas",
+            "la eficiencia de los procesos internos que generan valor para los clientes y el negocio"
+          ],
+          "explanation": "La perspectiva de aprendizaje y crecimiento se ocupa de activos intangibles, como las competencias de las personas, la infraestructura de información y la cultura, que hacen posibles las demás perspectivas. Los resultados como la rentabilidad corresponden a la perspectiva financiera. La satisfacción y la retención corresponden a la perspectiva de clientes. La eficiencia es el foco de la perspectiva de procesos internos."
+        }
+      ]
+    },
+    {
+      "question_id": "f0527ff6-d318-2b78-e6a3-d59b2f43a5d4",
+      "source_hash": "ab3ff26a211c6d552095ea7839ab2efd",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um planejamento de sucessão em uma organização tem como objetivo principal:",
+        "options": [
+          "elaborar o plano de cargos e salários, definindo faixas de remuneração para cada posição da carreira",
+          "identificar e preparar pessoas para posições-chave, reduzindo riscos de descontinuidade em caso de vacância",
+          "reduzir a rotatividade geral da organização, retendo os empregados de melhor desempenho em todas as áreas",
+          "dar preferência ao recrutamento externo para as chefias, evitando os custos de desenvolver o quadro interno"
+        ],
+        "explanation": "A sucessão mapeia posições críticas e prepara potenciais sucessores, garantindo continuidade. Reduzir a rotatividade geral é um objetivo de retenção, mais amplo e diferente de preparar substitutos para posições críticas. Preferir o mercado para as chefias ignora o talento interno, que o planejamento procura desenvolver. Definir faixas de remuneração é objeto do plano de cargos e salários, que não prepara sucessores."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The main purpose of succession planning in an organization is to:",
+          "options": [
+            "develop a job and salary plan that defines pay ranges for each career position",
+            "identify and prepare people for key positions, reducing the risk of disruption if positions become vacant",
+            "reduce overall turnover by retaining the best performers in all areas",
+            "favor external recruitment for management positions to avoid the costs of developing current staff"
+          ],
+          "explanation": "Succession planning identifies critical positions and prepares potential successors to ensure continuity. Reducing overall turnover is a retention goal, broader than and distinct from preparing replacements for critical roles. Favoring external hires for management positions overlooks the internal talent the plan aims to develop. Setting pay ranges belongs to the job and salary plan, which does not prepare successors."
+        },
+        {
+          "locale": "es",
+          "prompt": "El principal objetivo de la planificación de la sucesión en una organización es:",
+          "options": [
+            "elaborar el plan de puestos y salarios y definir bandas de remuneración para cada posición de la carrera",
+            "identificar y preparar a personas para puestos clave, reduciendo los riesgos de interrupción en caso de vacantes",
+            "reducir la rotación general de la organización reteniendo a los empleados con mejor desempeño en todas las áreas",
+            "dar preferencia al reclutamiento externo en puestos directivos para evitar el costo de desarrollar a la plantilla actual"
+          ],
+          "explanation": "La sucesión identifica puestos críticos y prepara posibles sucesores para garantizar la continuidad. Reducir la rotación general es un objetivo de retención, más amplio y distinto de preparar reemplazos para puestos críticos. Dar prioridad al mercado laboral externo en puestos directivos pasa por alto el talento interno que se busca desarrollar. Definir bandas de remuneración corresponde al plan de puestos y salarios, que no prepara sucesores."
+        }
+      ]
+    },
+    {
+      "question_id": "04d86bc0-2380-48ee-9340-1fc00abdecdf",
+      "source_hash": "f68bb5ef62b136c02e8800a9ba158c8c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Segundo a hierarquia de necessidades de Maslow, a preocupação de um empregado com estabilidade no cargo e com condições seguras de trabalho corresponde à necessidade de:",
+        "options": [
+          "fisiologia, que trata de alimento, descanso e demais condições básicas de sobrevivência",
+          "autorrealização, que trata do pleno desenvolvimento do potencial pessoal e criativo",
+          "estima, que trata de reconhecimento, status e sentimento de valor perante os outros",
+          "segurança, que trata da proteção contra ameaças e da previsibilidade do ambiente"
+        ],
+        "explanation": "Estabilidade e ambiente seguro correspondem ao nível de segurança. As necessidades fisiológicas são as mais básicas, como alimentação e descanso. A estima envolve reconhecimento e status. A autorrealização está no topo e trata do desenvolvimento pleno do potencial. Por isso a preocupação com estabilidade não se encaixa nesses níveis."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In Maslow's hierarchy of needs, an employee's concern about job stability and safe working conditions corresponds to which need?",
+          "options": [
+            "physiological needs, such as food, rest, and other basic conditions for survival",
+            "self-actualization, which involves fully developing one's personal and creative potential",
+            "esteem, which involves recognition, status, and a sense of worth in the eyes of others",
+            "safety, which involves protection from threats and predictability in one's environment"
+          ],
+          "explanation": "Stability and a safe environment correspond to the safety level. Physiological needs are the most basic, such as food and rest. Esteem involves recognition and status. Self-actualization is at the top and involves the full development of one's potential. A concern about stability therefore does not fit those other levels."
+        },
+        {
+          "locale": "es",
+          "prompt": "Según la jerarquía de necesidades de Maslow, ¿a qué necesidad corresponde la preocupación de un empleado por la estabilidad en el puesto y por condiciones de trabajo seguras?",
+          "options": [
+            "necesidades fisiológicas, que abarcan la alimentación, el descanso y otras condiciones básicas de supervivencia",
+            "autorrealización, que consiste en desarrollar plenamente el potencial personal y creativo",
+            "estima, que abarca el reconocimiento, el estatus y la valoración frente a los demás",
+            "seguridad, que implica protección frente a amenazas y previsibilidad del entorno"
+          ],
+          "explanation": "La estabilidad y un entorno seguro corresponden al nivel de seguridad. Las necesidades fisiológicas son las más básicas, como la alimentación y el descanso. La estima implica reconocimiento y estatus. La autorrealización ocupa la cima y consiste en el desarrollo pleno del potencial. Por eso, la preocupación por la estabilidad no encaja en esos otros niveles."
+        }
+      ]
+    },
+    {
+      "question_id": "8883574b-52ca-56d3-5ab8-8c5cb6e3e522",
+      "source_hash": "84b63d7ff7f2186ead2cdfdff189d21a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um novo empregado aprende a operar uma máquina acompanhando um colega experiente, no próprio posto de trabalho, enquanto realiza tarefas reais. Esse método é o treinamento:",
+        "options": [
+          "de desligamento, aplicado a empregados que estão deixando a organização",
+          "a distância assíncrono, realizado exclusivamente por vídeos acessados em horários livres",
+          "em sala de aula, conduzido em local separado, com simulações e exposição teórica",
+          "no trabalho (on the job), que une aprendizagem e prática no ambiente real de atuação"
+        ],
+        "explanation": "No treinamento no trabalho, a pessoa aprende fazendo, no posto real e com orientação de alguém experiente, o que facilita a aplicação prática e costuma custar menos. Não se trata de ensino a distância por vídeos, nem de aula em sala separada do ambiente, nem de ação para quem está saindo, pois o aprendiz está em fase de integração."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A new employee learns to operate a machine by following an experienced coworker at the workstation while carrying out actual tasks. What type of training is this?",
+          "options": [
+            "offboarding training, provided to employees leaving the organization",
+            "asynchronous distance training, delivered exclusively through videos accessed at convenient times",
+            "classroom training, held in a separate location with simulations and theoretical instruction",
+            "on-the-job training, which combines learning and practice in the actual work environment"
+          ],
+          "explanation": "In on-the-job training, the employee learns by doing at the actual workstation under the guidance of an experienced person. This makes it easier to put learning into practice and usually costs less. It is neither distance learning through videos nor classroom instruction away from the work setting, nor is it meant for those who are leaving, as the employee is still being onboarded."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un nuevo empleado aprende a operar una máquina acompañando a un colega con experiencia en el propio puesto mientras ejecuta tareas reales. ¿Qué tipo de capacitación es?",
+          "options": [
+            "de desvinculación, destinada a empleados que están dejando la organización",
+            "a distancia y asincrónica, realizada exclusivamente mediante videos consultados en horarios libres",
+            "en el aula, desarrollada en un lugar separado mediante simulaciones y exposición teórica",
+            "en el puesto de trabajo (on the job), que combina aprendizaje y práctica en el entorno laboral real"
+          ],
+          "explanation": "En la capacitación en el puesto de trabajo, la persona aprende haciendo, en el puesto real y con la orientación de alguien con experiencia. Esto facilita la aplicación práctica y suele costar menos. No es enseñanza a distancia mediante videos ni una clase fuera del entorno laboral. Tampoco se dirige a quienes están dejando la organización, pues el empleado está en proceso de incorporación."
+        }
+      ]
+    },
+    {
+      "question_id": "d8b3c80a-8345-1ce5-d2ff-780edadbc8e7",
+      "source_hash": "6eb9e425b2eaa1aa50a761da871f6823",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Em uma área, quase todos os avaliados receberam nota 3 em uma escala de 1 a 5, embora os resultados reais fossem bastante diferentes entre eles. O padrão sugere:",
+        "options": [
+          "erro de leniência, pelo qual o avaliador concede sistematicamente as notas mais altas possíveis",
+          "efeito halo, pelo qual uma característica positiva eleva as notas em todos os demais critérios",
+          "efeito de contraste, pelo qual cada pessoa é julgada em comparação com o avaliado anterior",
+          "tendência central, pela qual o avaliador evita diferenciar e acomoda todos no meio da escala"
+        ],
+        "explanation": "Concentração das notas no ponto central, apesar de resultados diferentes, caracteriza a tendência central. Halo exigiria contaminação entre critérios de uma pessoa. A leniência produziria notas altas, não médias. O contraste depende da ordem de avaliação, e nada no caso aponta isso. A solução passa por definir descritores claros para cada nível."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In one department, almost everyone received a rating of 3 on a scale of 1 to 5, although actual results varied considerably among employees. The pattern suggests:",
+          "options": [
+            "leniency error, in which the appraiser consistently gives the highest possible ratings",
+            "halo effect, in which a positive characteristic raises ratings across all other criteria",
+            "contrast effect, in which each person is judged in comparison with the employee rated immediately before them",
+            "central tendency, in which the appraiser avoids distinguishing among employees and places everyone near the midpoint"
+          ],
+          "explanation": "Ratings concentrated at the midpoint despite different results are characteristic of central tendency. A halo effect requires an influence to spill across criteria for one person. Leniency would produce high ratings rather than middle ratings. Contrast depends on the order of evaluation, and nothing in the case suggests it. One way to address the problem is to define clear descriptions for each level."
+        },
+        {
+          "locale": "es",
+          "prompt": "En un área, casi todos los evaluados recibieron una calificación de 3 en una escala del 1 al 5, aunque sus resultados reales eran muy diferentes. Ese patrón sugiere:",
+          "options": [
+            "error de indulgencia, por el cual el evaluador otorga sistemáticamente las calificaciones más altas posibles",
+            "efecto halo, por el cual una característica positiva eleva las calificaciones en todos los demás criterios",
+            "efecto de contraste, por el cual se juzga a cada persona en comparación con el evaluado anterior",
+            "tendencia central, por la cual el evaluador evita diferenciar y coloca a todos en el punto medio de la escala"
+          ],
+          "explanation": "La concentración de las calificaciones en el punto medio pese a las diferencias de resultados caracteriza a la tendencia central. El efecto halo exigiría que la puntuación se viera influida de un criterio a otro para la misma persona. La indulgencia produciría calificaciones altas, no medias. El contraste depende del orden de evaluación y nada en el caso lo indica. La solución pasa por definir descripciones claras para cada nivel."
+        }
+      ]
+    },
+    {
+      "question_id": "8967737f-d4dd-a1c6-8c14-e079249b004c",
+      "source_hash": "62c62fa4847662d88b2c70112e0c625b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "gestao_pessoas",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma empresa quer que o desempenho de cada colaborador seja avaliado por chefia, pares, subordinados e clientes internos, além da autoavaliação. Esse modelo é conhecido como:",
+        "options": [
+          "avaliação por resultados, que mede apenas as metas atingidas e dispensa a opinião de outras pessoas",
+          "avaliação por incidentes críticos, que registra somente fatos excepcionais ocorridos no período",
+          "avaliação 360 graus, que reúne percepções de vários públicos que se relacionam com o avaliado",
+          "avaliação de cima para baixo, em que somente o superior imediato emite o julgamento final"
+        ],
+        "explanation": "O desenho descrito, com várias fontes de percepção sobre a mesma pessoa, é o da avaliação 360 graus. A avaliação por resultados olha metas, não múltiplos avaliadores. Incidentes críticos registram fatos marcantes, geralmente pelo gestor. O modelo de cima para baixo concentra o julgamento na chefia, o oposto do que o enunciado descreve."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A company wants each employee's performance to be rated by managers, peers, subordinates, and internal customers, along with a self-appraisal. This model is known as:",
+          "options": [
+            "results-based appraisal, which measures only the goals achieved and does not require input from others",
+            "critical incident appraisal, which records only exceptional events that occurred during the period",
+            "360-degree appraisal, which brings together the views of several groups that interact with the employee",
+            "top-down appraisal, in which only the direct supervisor makes the final judgment"
+          ],
+          "explanation": "The design described, with several sources contributing their views on the same person, is 360-degree appraisal. Results-based appraisal looks at goals and does not rely on multiple appraisers. The critical incident method records notable events, usually by the manager. The top-down approach leaves the judgment to the supervisor, the opposite of what is described."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empresa quiere que el desempeño de cada colaborador sea evaluado por jefes, pares, subordinados y clientes internos, además de incluir una autoevaluación. Este modelo se conoce como:",
+          "options": [
+            "evaluación por resultados, que mide solo las metas alcanzadas y prescinde de la opinión de otras personas",
+            "evaluación por incidentes críticos, que registra únicamente hechos excepcionales ocurridos durante el período",
+            "evaluación de 360 grados, que reúne las percepciones de varios grupos que se relacionan con el evaluado",
+            "evaluación descendente, en la que solo el superior inmediato emite el juicio final"
+          ],
+          "explanation": "El diseño descrito, con varias fuentes que aportan sus percepciones sobre una misma persona, es la evaluación de 360 grados. La evaluación por resultados se centra en las metas y no en varios evaluadores. Los incidentes críticos registran hechos destacados, habitualmente a cargo del gerente. El modelo descendente concentra el juicio en la jefatura, lo contrario de lo que describe el enunciado."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,748 @@
+{
+  "batch_id": "work-tech-l20-b",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions; recovered EN from L020",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "count": 18,
+  "translations_count": 36,
+  "questions": [
+    {
+      "question_id": "843ef58c-eff6-866a-1e4a-c57bf34eef75",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "2619da8fdf65971db1fb1cdf0933fcc3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Qual é o papel da regularização (como L1 ou L2) no treinamento de um modelo?",
+        "options": [
+          "Aumentar a complexidade do modelo até que o erro de treino chegue a zero.",
+          "Normalizar os atributos para a mesma escala antes do treino.",
+          "Penalizar pesos grandes na função de custo para reduzir o sobreajuste.",
+          "Separar dados de treino e teste para estimar o erro em dados inéditos."
+        ],
+        "explanation": "Regularização acrescenta uma penalidade à função de custo (norma dos pesos), restringindo a complexidade; L1 tende a zerar pesos (seleção de atributos) e L2 os encolhe. Levar o erro de treino a zero é sinal de sobreajuste, o oposto do objetivo. Separar treino e teste é uma estratégia de avaliação, não altera a função de custo. Normalizar atributos é pré-processamento e não penaliza pesos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the role of regularization (such as L1 or L2) in training a model?",
+          "options": [
+            "To increase the model's complexity until the training error reaches zero.",
+            "To normalize the attributes to the same scale before training.",
+            "To penalize large weights in the cost function to reduce overfitting.",
+            "To separate training and test data to estimate the error on unseen data."
+          ],
+          "explanation": "Regularization adds a penalty to the cost function (norm of the weights), restricting complexity; L1 tends to zero out weights (feature selection) and L2 shrinks them. Driving the training error to zero is a sign of overfitting, the opposite of the goal. Separating training and test is an evaluation strategy and does not change the cost function. Normalizing attributes is preprocessing and does not penalize weights."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué papel cumple la regularización (como L1 o L2) en el entrenamiento de un modelo?",
+          "options": [
+            "Aumentar la complejidad del modelo hasta que el error de entrenamiento llegue a cero.",
+            "Normalizar los atributos para que tengan la misma escala antes del entrenamiento.",
+            "Penalizar los pesos grandes en la función de costo para reducir el sobreajuste.",
+            "Separar los datos de entrenamiento y prueba para estimar el error en datos nuevos."
+          ],
+          "explanation": "La regularización añade una penalización a la función de costo (la norma de los pesos), restringiendo la complejidad. L1 tiende a llevar pesos a cero (selección de atributos) y L2 los reduce. Llevar el error de entrenamiento a cero es señal de sobreajuste, lo contrario del objetivo. Separar entrenamiento y prueba es una estrategia de evaluación que no modifica la función de costo. Normalizar atributos forma parte del preprocesamiento y no penaliza los pesos."
+        }
+      ]
+    },
+    {
+      "question_id": "947a182f-9fab-0575-3968-7285468e3635",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "b604c4d722e57444931849289089350a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Considere a matriz de confusão de um classificador binário avaliado em 1000 casos: VP=40, FP=10, FN=40, VN=910. Qual é a precisão (precision) do classificador para a classe positiva?",
+        "options": [
+          "0,50",
+          "0,95",
+          "0,99",
+          "0,80"
+        ],
+        "explanation": "Precisão = VP/(VP+FP) = 40/50 = 0,80: entre os casos que o modelo apontou como positivos, 80% eram de fato positivos. 0,50 é a revocação (VP/(VP+FN) = 40/80), que mede quantos positivos reais foram achados. 0,95 é a acurácia ((40+910)/1000), inflada pela classe negativa dominante. 0,99 é a especificidade (910/920), que trata dos negativos."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the confusion matrix of a binary classifier evaluated on 1000 cases: TP=40, FP=10, FN=40, TN=910. What is the classifier's precision for the positive class?",
+          "options": [
+            "0.50",
+            "0.95",
+            "0.99",
+            "0.80"
+          ],
+          "explanation": "Precision = TP/(TP+FP) = 40/50 = 0.80: among the cases the model flagged as positive, 80% were in fact positive. 0.50 is the recall (TP/(TP+FN) = 40/80), which measures how many actual positives were found. 0.95 is the accuracy ((40+910)/1000), inflated by the dominant negative class. 0.99 is the specificity (910/920), which deals with negatives."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera la matriz de confusión de un clasificador binario evaluado en 1000 casos: VP=40, FP=10, FN=40, VN=910. ¿Cuál es la precisión (precision) del clasificador para la clase positiva?",
+          "options": [
+            "0,50",
+            "0,95",
+            "0,99",
+            "0,80"
+          ],
+          "explanation": "Precisión = VP/(VP+FP) = 40/50 = 0,80: de los casos que el modelo marcó como positivos, el 80% eran realmente positivos. El 0,50 es la sensibilidad (VP/(VP+FN) = 40/80), que mide cuántos positivos reales se detectaron. El 0,95 es la exactitud ((40+910)/1000), inflada por el predominio de la clase negativa. El 0,99 es la especificidad (910/920), que se refiere a los negativos."
+        }
+      ]
+    },
+    {
+      "question_id": "9878612c-8fab-1dc8-40af-b2bddc995799",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "d0c5ece1fc24329d680d5ff4cd86594b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "O classificador Naive Bayes recebe esse nome porque, para estimar a probabilidade de uma classe, assume que",
+        "options": [
+          "cada atributo é uma função linear do atributo imediatamente anterior",
+          "os atributos são condicionalmente independentes entre si, dada a classe",
+          "as classes têm o mesmo número de exemplos no conjunto de treino",
+          "todos os atributos têm a mesma distribuição de valores em todas as classes"
+        ],
+        "explanation": "A suposição 'ingênua' é a independência condicional dos atributos dado a classe, que permite multiplicar probabilidades individuais e simplifica o cálculo. Não se supõe distribuição igual entre classes nem balanceamento de exemplos. Também não há relação linear sequencial entre atributos: ao contrário, o modelo trata cada atributo isoladamente dentro da classe."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The Naive Bayes classifier gets its name because, to estimate the probability of a class, it assumes that",
+          "options": [
+            "each attribute is a linear function of the immediately preceding attribute",
+            "the attributes are conditionally independent of each other, given the class",
+            "the classes have the same number of examples in the training set",
+            "all attributes have the same distribution of values in all classes"
+          ],
+          "explanation": "The \"naive\" assumption is the conditional independence of the attributes given the class, which allows multiplying individual probabilities and simplifies the computation. No equal distribution across classes or balancing of examples is assumed. Nor is there a sequential linear relationship between attributes: on the contrary, the model treats each attribute separately within the class."
+        },
+        {
+          "locale": "es",
+          "prompt": "El clasificador Naive Bayes recibe este nombre porque, para estimar la probabilidad de una clase, supone que",
+          "options": [
+            "cada atributo es una función lineal del atributo inmediatamente anterior",
+            "los atributos son condicionalmente independientes entre sí, dada la clase",
+            "las clases tienen el mismo número de ejemplos en el conjunto de entrenamiento",
+            "todos los atributos tienen la misma distribución de valores en todas las clases"
+          ],
+          "explanation": "La suposición \"ingenua\" es la independencia condicional de los atributos dada la clase, que permite multiplicar las probabilidades individuales y simplifica el cálculo. No se supone una distribución idéntica entre clases ni un número equilibrado de ejemplos. Tampoco existe una relación lineal secuencial entre los atributos. Por el contrario, el modelo trata cada atributo por separado dentro de la clase."
+        }
+      ]
+    },
+    {
+      "question_id": "9a3d3d13-f524-a202-64ff-2fafa3105bf1",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "845805c7ff84385526d6732037baadef",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Qual é a diferença básica entre aprendizado supervisionado e não supervisionado?",
+        "options": [
+          "O supervisionado é aplicado a dados em tempo real; o não supervisionado, a dados históricos.",
+          "O supervisionado depende de um especialista que valida cada predição; o outro dispensa validação.",
+          "O supervisionado aprende com exemplos rotulados; o não supervisionado busca padrões em dados sem rótulos.",
+          "O supervisionado usa dados numéricos; o não supervisionado usa dados categóricos."
+        ],
+        "explanation": "No aprendizado supervisionado o modelo é treinado com pares entrada-rótulo (classificação, regressão); no não supervisionado ele busca estrutura em dados sem rótulos, como agrupamento e redução de dimensionalidade. «O supervisionado usa dados numéricos; o não supervisionado usa dados categóricos» está errada: o tipo de dado (numérico ou categórico) não define o paradigma. «O supervisionado depende de um especialista que valida cada predição; o outro dispensa validação» está errada: 'supervisão' refere-se aos rótulos, e não a um especialista validando cada predição. «O supervisionado é aplicado a dados em tempo real; o não supervisionado, a dados históricos» está errada: o paradigma independe de tempo real ou histórico."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the basic difference between supervised and unsupervised learning?",
+          "options": [
+            "Supervised learning is applied to real-time data; unsupervised, to historical data.",
+            "Supervised learning depends on an expert who validates each prediction; the other requires no validation.",
+            "Supervised learning learns from labeled examples; unsupervised learning looks for patterns in unlabeled data.",
+            "Supervised learning uses numerical data; unsupervised learning uses categorical data."
+          ],
+          "explanation": "In supervised learning the model is trained with input-label pairs (classification, regression); in unsupervised learning it looks for structure in unlabeled data, such as clustering and dimensionality reduction. \"Supervised learning uses numerical data; unsupervised learning uses categorical data\" is wrong: the data type (numerical or categorical) does not define the paradigm. \"Supervised learning depends on an expert who validates each prediction; the other requires no validation\" is wrong: \"supervision\" refers to the labels, not to an expert validating each prediction. \"Supervised learning is applied to real-time data; unsupervised, to historical data\" is wrong: the paradigm does not depend on real-time or historical data."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Cuál es la diferencia fundamental entre el aprendizaje supervisado y el no supervisado?",
+          "options": [
+            "El supervisado se aplica a datos en tiempo real y el no supervisado, a datos históricos.",
+            "El supervisado depende de un especialista que valida cada predicción y el otro prescinde de la validación.",
+            "El supervisado aprende con ejemplos etiquetados y el no supervisado busca patrones en datos sin etiquetas.",
+            "El supervisado usa datos numéricos y el no supervisado usa datos categóricos."
+          ],
+          "explanation": "En el aprendizaje supervisado, el modelo se entrena con pares de entrada y etiqueta (clasificación, regresión). En el no supervisado busca estructura en datos sin etiquetas, como en el agrupamiento y la reducción de dimensionalidad. \"El supervisado usa datos numéricos y el no supervisado usa datos categóricos\" es incorrecta: el tipo de dato (numérico o categórico) no define el paradigma. \"El supervisado depende de un especialista que valida cada predicción y el otro prescinde de la validación\" es incorrecta: \"supervisión\" se refiere a las etiquetas, no a un especialista que valida cada predicción. \"El supervisado se aplica a datos en tiempo real y el no supervisado, a datos históricos\" es incorrecta: el paradigma no depende de si los datos son históricos o en tiempo real."
+        }
+      ]
+    },
+    {
+      "question_id": "a3835f4f-6bee-892a-1afe-5c3f51872061",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "63353944c2513037a505dc4ab0b51af0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em classificação binária, um modelo atribui probabilidade 0,25 à classe correta (positiva) de um exemplo. Qual é a perda de entropia cruzada (log loss) desse exemplo, em logaritmo natural, arredondada a três casas?",
+        "options": [
+          "0,250",
+          "1,386",
+          "0,288",
+          "0,750"
+        ],
+        "explanation": "A perda é −ln(p) da classe correta: −ln(0,25) ≈ 1,386, valor alto porque o modelo estava pouco confiante na resposta certa. O valor 0,250 é a própria probabilidade. O valor 0,750 é o erro simples (1 − p). O valor 0,288 é −ln(0,75), ou seja, a perda de quem tivesse atribuído 0,75 à classe correta."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In binary classification, a model assigns a probability of 0.25 to the correct (positive) class of an example. What is the cross-entropy loss (log loss) for this example, using the natural logarithm, rounded to three decimal places?",
+          "options": [
+            "0.250",
+            "1.386",
+            "0.288",
+            "0.750"
+          ],
+          "explanation": "The loss is −ln(p) of the correct class: −ln(0.25) ≈ 1.386, a high value because the model had little confidence in the right answer. The value 0.250 is the probability itself. The value 0.750 is the simple error (1 − p). The value 0.288 is −ln(0.75), that is, the loss for a model that had assigned 0.75 to the correct class."
+        },
+        {
+          "locale": "es",
+          "prompt": "En clasificación binaria, un modelo asigna una probabilidad de 0,25 a la clase correcta (positiva) de un ejemplo. ¿Cuál es la pérdida de entropía cruzada (log loss) de ese ejemplo, en logaritmo natural y redondeada a tres decimales?",
+          "options": [
+            "0,250",
+            "1,386",
+            "0,288",
+            "0,750"
+          ],
+          "explanation": "La pérdida es −ln(p) de la clase correcta: −ln(0,25) ≈ 1,386. Es un valor alto porque el modelo tenía poca confianza en la respuesta correcta. El valor 0,250 es la propia probabilidad. El 0,750 es el error simple (1 − p). El 0,288 es −ln(0,75), es decir, la pérdida que correspondería a asignar 0,75 a la clase correcta."
+        }
+      ]
+    },
+    {
+      "question_id": "a41d19db-8674-636e-3c54-7e05281d7b48",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "e68d5ccbf83645f643d9bed7a9979d60",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um modelo apresenta erro alto tanto no conjunto de treino quanto no de validação, e as duas curvas de erro estão próximas uma da outra. O diagnóstico e a conduta mais adequados são",
+        "options": [
+          "subajuste, sendo indicado aumentar a capacidade do modelo ou melhorar os atributos",
+          "variância alta, sendo indicado coletar mais dados com os mesmos atributos",
+          "vazamento de dados, sendo indicado separar novamente o conjunto de teste",
+          "sobreajuste, sendo indicado reduzir o número de atributos e aumentar a regularização"
+        ],
+        "explanation": "Erro alto em treino e validação, com pouca diferença entre eles, indica subajuste (viés alto): o modelo é simples demais para o padrão. Ajuda aumentar complexidade ou criar atributos mais informativos. No sobreajuste, o erro de treino é baixo e o de validação, alto. Vazamento produziria erro artificialmente baixo. Variância alta também se mostra por lacuna entre as curvas, e mais dados idênticos em atributos não resolvem o subajuste."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A model shows high error on both the training set and the validation set, and the two error curves are close to each other. The most appropriate diagnosis and course of action are",
+          "options": [
+            "underfitting, with increasing the model's capacity or improving the features being indicated",
+            "high variance, with collecting more data with the same features being indicated",
+            "data leakage, with splitting off the test set again being indicated",
+            "overfitting, with reducing the number of features and increasing regularization being indicated"
+          ],
+          "explanation": "High error in training and validation, with little difference between them, indicates underfitting (high bias): the model is too simple for the pattern. Increasing complexity or creating more informative features helps. In overfitting, the training error is low and the validation error high. Leakage would produce an artificially low error. High variance also shows up as a gap between the curves, and more data identical in features does not solve underfitting."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un modelo presenta un error alto tanto en el conjunto de entrenamiento como en el de validación, y las dos curvas de error están muy próximas entre sí. El diagnóstico y la medida más adecuados son",
+          "options": [
+            "subajuste, por lo que conviene aumentar la capacidad del modelo o mejorar los atributos",
+            "varianza alta, por lo que conviene recopilar más datos con los mismos atributos",
+            "fuga de datos, por lo que conviene volver a separar el conjunto de prueba",
+            "sobreajuste, por lo que conviene reducir la cantidad de atributos y aumentar la regularización"
+          ],
+          "explanation": "Un error alto en entrenamiento y validación, con poca diferencia entre ambos, indica subajuste (sesgo alto): el modelo es demasiado simple para captar el patrón. Ayuda aumentar la complejidad o crear atributos más informativos. En el sobreajuste, el error de entrenamiento es bajo y el de validación es alto. Una fuga de datos produciría un error artificialmente bajo. Una varianza alta también se manifiesta en una brecha entre las curvas, y más datos con los mismos atributos no resuelven el subajuste."
+        }
+      ]
+    },
+    {
+      "question_id": "a5145bef-dc7f-c05f-d96e-e5638b4c78b5",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "084a1afc4829f8dc842cc5c72aa98d55",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um robô de armazém aprende a escolher rotas por tentativa e erro: recebe pontos quando entrega rápido e perde pontos ao colidir, sem exemplos prévios de rota correta. Esse paradigma é o aprendizado",
+        "options": [
+          "não supervisionado, em que se busca estrutura sem rótulos",
+          "supervisionado, em que há exemplos com a resposta correta",
+          "por reforço, em que um agente maximiza recompensas",
+          "semissupervisionado, em que há poucos rótulos e muitos dados brutos"
+        ],
+        "explanation": "No aprendizado por reforço, um agente interage com o ambiente e ajusta a política para maximizar recompensas acumuladas. No supervisionado, haveria exemplos rotulados com a resposta correta. No não supervisionado, busca-se estrutura nos dados sem rótulos nem recompensas. No semissupervisionado, combinam-se poucos rótulos e muitos dados sem rótulo, o que não ocorre aqui."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A warehouse robot learns to choose routes by trial and error: it earns points when it delivers quickly and loses points when it collides, with no prior examples of the correct route. This paradigm is",
+          "options": [
+            "unsupervised learning, in which structure is sought without labels",
+            "supervised learning, in which there are examples with the correct answer",
+            "reinforcement learning, in which an agent maximizes rewards",
+            "semi-supervised learning, in which there are few labels and a lot of raw data"
+          ],
+          "explanation": "In reinforcement learning, an agent interacts with the environment and adjusts its policy to maximize cumulative rewards. In supervised learning, there would be labeled examples with the correct answer. In unsupervised learning, structure is sought in data without labels or rewards. In semi-supervised learning, few labels are combined with a lot of unlabeled data, which does not occur here."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un robot de almacén aprende a elegir rutas por ensayo y error: recibe puntos cuando hace entregas rápidas y pierde puntos si choca, sin ejemplos previos de rutas correctas. Este paradigma es el aprendizaje",
+          "options": [
+            "no supervisado, en el que se busca estructura sin etiquetas",
+            "supervisado, en el que hay ejemplos con la respuesta correcta",
+            "por refuerzo, en el que un agente maximiza las recompensas",
+            "semisupervisado, en el que hay pocas etiquetas y muchos datos sin procesar"
+          ],
+          "explanation": "En el aprendizaje por refuerzo, un agente interactúa con el entorno y ajusta su política para maximizar las recompensas acumuladas. En el supervisado habría ejemplos etiquetados con la respuesta correcta. En el no supervisado se busca estructura en los datos sin etiquetas ni recompensas. En el semisupervisado se combinan pocas etiquetas y muchos datos sin etiqueta, lo que no ocurre aquí."
+        }
+      ]
+    },
+    {
+      "question_id": "a9a908cd-f357-d4fb-cd0d-fb923b192002",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "9f2926302040d322e9ad6d4575fd17d9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "O dropout, usado em redes neurais profundas, é uma técnica que",
+        "options": [
+          "normaliza as entradas de cada camada para média zero e variância um durante o treino",
+          "desativa aleatoriamente parte dos neurônios a cada passo de treino, reduzindo o sobreajuste",
+          "remove definitivamente, após o treinamento, as camadas com pior desempenho na validação",
+          "aumenta o conjunto de treino por meio de transformações aplicadas às imagens originais"
+        ],
+        "explanation": "No dropout, neurônios são omitidos aleatoriamente durante o treino, o que impede a rede de depender de combinações específicas e atua como regularização. Remover camadas após o treino seria poda. Gerar novas amostras por transformações é aumento de dados (data augmentation). Normalizar ativações para média zero e variância um é a normalização em lote (batch normalization)."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Dropout, used in deep neural networks, is a technique that",
+          "options": [
+            "normalizes the inputs of each layer to zero mean and unit variance during training",
+            "randomly deactivates part of the neurons at each training step, reducing overfitting",
+            "permanently removes, after training, the layers with the worst validation performance",
+            "enlarges the training set through transformations applied to the original images"
+          ],
+          "explanation": "In dropout, neurons are randomly omitted during training, which prevents the network from depending on specific combinations and acts as regularization. Removing layers after training would be pruning. Generating new samples through transformations is data augmentation. Normalizing activations to zero mean and unit variance is batch normalization."
+        },
+        {
+          "locale": "es",
+          "prompt": "El dropout, utilizado en redes neuronales profundas, es una técnica que",
+          "options": [
+            "normaliza las entradas de cada capa para que tengan media cero y varianza uno durante el entrenamiento",
+            "desactiva al azar parte de las neuronas en cada paso de entrenamiento, reduciendo el sobreajuste",
+            "elimina definitivamente, después del entrenamiento, las capas con peor rendimiento en la validación",
+            "amplía el conjunto de entrenamiento mediante transformaciones aplicadas a las imágenes originales"
+          ],
+          "explanation": "En el dropout se omiten neuronas al azar durante el entrenamiento, lo que impide que la red dependa de combinaciones específicas y actúa como regularización. Eliminar capas después del entrenamiento sería poda. Generar nuevas muestras mediante transformaciones es aumento de datos (data augmentation). Normalizar las activaciones para que tengan media cero y varianza uno es la normalización por lotes (batch normalization)."
+        }
+      ]
+    },
+    {
+      "question_id": "a9cfbb3f-7d4e-f083-daf7-49262ac43d9f",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "8dc30e30f40e9add9d9f515d4923fe6b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Os erros de previsão de um modelo de regressão em quatro observações foram +2, -1, +3 e -2. Qual é o RMSE (raiz do erro quadrático médio), arredondado em duas casas?",
+        "options": [
+          "4,50",
+          "0,50",
+          "2,00",
+          "2,12"
+        ],
+        "explanation": "Elevando ao quadrado: 4, 1, 9, 4; soma 18; média 4,5; raiz ≈ 2,12. 2,00 é o MAE (média dos valores absolutos: 8/4), que não pondera erros grandes. 4,50 é o MSE, esquecendo a raiz. 0,50 é a média dos erros com sinal (2/4), em que erros positivos e negativos se cancelam e escondem a dispersão."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The prediction errors of a regression model on four observations were +2, -1, +3, and -2. What is the RMSE (root mean squared error), rounded to two decimal places?",
+          "options": [
+            "4.50",
+            "0.50",
+            "2.00",
+            "2.12"
+          ],
+          "explanation": "Squaring: 4, 1, 9, 4; sum 18; mean 4.5; root ≈ 2.12. 2.00 is the MAE (mean of absolute values: 8/4), which does not weight large errors. 4.50 is the MSE, forgetting the root. 0.50 is the mean of the signed errors (2/4), in which positive and negative errors cancel out and hide the dispersion."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los errores de predicción de un modelo de regresión en cuatro observaciones fueron +2, -1, +3 y -2. ¿Cuál es el RMSE (raíz del error cuadrático medio), redondeado a dos decimales?",
+          "options": [
+            "4,50",
+            "0,50",
+            "2,00",
+            "2,12"
+          ],
+          "explanation": "Al elevar al cuadrado se obtienen 4, 1, 9 y 4. La suma es 18, la media es 4,5 y su raíz es ≈ 2,12. El 2,00 es el MAE (media de los valores absolutos: 8/4), que no da mayor peso a los errores grandes. El 4,50 es el MSE y omite la raíz. El 0,50 es la media de los errores con signo (2/4), en la que los positivos y negativos se cancelan y ocultan la dispersión."
+        }
+      ]
+    },
+    {
+      "question_id": "ae71b804-cc03-44b9-36be-96ba7c222b7a",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "03be2c20e7f2909572a91601a1cccafe",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Qual é a finalidade do ajuste de hiperparâmetros (por exemplo, a profundidade máxima de uma árvore) em dados de validação?",
+        "options": [
+          "Medir o desempenho final do modelo já definido, de forma definitiva.",
+          "Incluir amostras do conjunto de teste para aumentar a acurácia.",
+          "Substituir a etapa de coleta e limpeza dos dados.",
+          "Escolher a configuração que generaliza melhor, sem usar o teste."
+        ],
+        "explanation": "Hiperparâmetros são definidos antes do treino (não aprendidos dos dados) e escolhidos pelo desempenho em validação ou validação cruzada, preservando o teste para a avaliação final. Incluir amostras do teste contamina a avaliação (vazamento). A medição final cabe ao conjunto de teste, não à validação. Ajuste de hiperparâmetros não substitui a preparação dos dados."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "What is the purpose of hyperparameter tuning (for example, the maximum depth of a tree) on validation data?",
+          "options": [
+            "To measure the final performance of the already defined model, definitively.",
+            "To include samples from the test set to increase accuracy.",
+            "To replace the data collection and cleaning step.",
+            "To choose the configuration that generalizes best, without using the test set."
+          ],
+          "explanation": "Hyperparameters are defined before training (not learned from the data) and chosen by performance on validation or cross-validation, preserving the test set for the final evaluation. Including test samples contaminates the evaluation (leakage). The final measurement belongs to the test set, not to validation. Hyperparameter tuning does not replace data preparation."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Para qué sirve ajustar los hiperparámetros (por ejemplo, la profundidad máxima de un árbol) con datos de validación?",
+          "options": [
+            "Para medir de manera definitiva el rendimiento final del modelo ya definido.",
+            "Para incluir muestras del conjunto de prueba y aumentar la exactitud.",
+            "Para sustituir la etapa de recopilación y limpieza de datos.",
+            "Para elegir la configuración que mejor generaliza sin usar la prueba."
+          ],
+          "explanation": "Los hiperparámetros se definen antes del entrenamiento (el modelo no los aprende de los datos) y se eligen según el rendimiento en validación o validación cruzada, reservando la prueba para la evaluación final. Incluir muestras de prueba contamina la evaluación (fuga de datos). La medición final corresponde al conjunto de prueba, no al de validación. El ajuste de hiperparámetros no sustituye la preparación de los datos."
+        }
+      ]
+    },
+    {
+      "question_id": "b455d7c1-5352-e56b-d48a-1c4000cfc3fc",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "df4fa32d750012b6f1fa515f38d6b16f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma floresta aleatória (random forest) costuma generalizar melhor do que uma única árvore de decisão profunda porque",
+        "options": [
+          "combina muitas árvores treinadas em amostras e atributos distintos, reduzindo a variância",
+          "treina cada árvore sobre as falhas da anterior, ponderando os exemplos mal classificados",
+          "usa uma única árvore podada ao máximo, o que elimina o ruído presente nos dados de treino",
+          "dispensa dados de treino, pois as regras de decisão são definidas manualmente por especialistas"
+        ],
+        "explanation": "A floresta aleatória faz bagging: cada árvore usa amostra bootstrap e subconjunto de atributos, e as previsões são agregadas, o que reduz a variância e o sobreajuste. Treinar sobre os erros da árvore anterior é o princípio do boosting, não da floresta. Podar uma única árvore é outra técnica. Árvores aprendem regras a partir de dados, não por definição manual de especialistas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A random forest usually generalizes better than a single deep decision tree because it",
+          "options": [
+            "combines many trees trained on different samples and attributes, reducing variance",
+            "trains each tree on the failures of the previous one, weighting the misclassified examples",
+            "uses a single tree pruned to the maximum, which eliminates the noise present in the training data",
+            "does not need training data, since the decision rules are defined manually by experts"
+          ],
+          "explanation": "The random forest does bagging: each tree uses a bootstrap sample and a subset of attributes, and the predictions are aggregated, which reduces variance and overfitting. Training on the errors of the previous tree is the principle of boosting, not of the forest. Pruning a single tree is another technique. Trees learn rules from data, not through manual definition by experts."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un bosque aleatorio (random forest) suele generalizar mejor que un solo árbol de decisión profundo porque",
+          "options": [
+            "combina muchos árboles entrenados con muestras y atributos diferentes, reduciendo la varianza",
+            "entrena cada árbol a partir de los errores del anterior, ponderando los ejemplos mal clasificados",
+            "usa un único árbol podado al máximo, lo que elimina el ruido presente en los datos de entrenamiento",
+            "prescinde de los datos de entrenamiento, porque los especialistas definen manualmente las reglas de decisión"
+          ],
+          "explanation": "El bosque aleatorio aplica bagging: cada árbol utiliza una muestra bootstrap y un subconjunto de atributos, y se agregan las predicciones, lo que reduce la varianza y el sobreajuste. Entrenar sobre los errores del árbol anterior es el principio del boosting, no del bosque. Podar un único árbol es otra técnica. Los árboles aprenden reglas a partir de los datos, sin que los especialistas las definan manualmente."
+        }
+      ]
+    },
+    {
+      "question_id": "c1f98787-6a48-a147-f2d0-6be908783f82",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "9d544987c8e8ebcb663c516309d6df60",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um modelo tem 99% de acerto nos dados de treino e 65% em dados novos nunca vistos. Qual fenômeno isso indica?",
+        "options": [
+          "Normalização excessiva, que torna todas as predições idênticas.",
+          "Desbalanceamento de classes no treino, que torna o acerto de teste menor que o de treino.",
+          "Subajuste (underfitting): o modelo é simples demais e erra também no treino.",
+          "Sobreajuste (overfitting): o modelo memorizou o treino e generaliza mal."
+        ],
+        "explanation": "Grande lacuna entre treino (99%) e teste (65%) caracteriza overfitting; remédios: regularização, mais dados, simplificação do modelo, validação cruzada. Underfitting teria desempenho ruim também no treino. Desbalanceamento de classes distorce métricas como a acurácia, mas não explica por si só um modelo que memoriza o treino e falha em dados novos. Normalização não produz predições idênticas por si só."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A model has 99% accuracy on the training data and 65% on new, never-seen data. What phenomenon does this indicate?",
+          "options": [
+            "Excessive normalization, which makes all predictions identical.",
+            "Class imbalance in training, which makes test accuracy lower than training accuracy.",
+            "Underfitting: the model is too simple and also errs on training data.",
+            "Overfitting: the model memorized the training data and generalizes poorly."
+          ],
+          "explanation": "A large gap between training (99%) and test (65%) characterizes overfitting; remedies: regularization, more data, simplifying the model, cross-validation. Underfitting would also show poor performance on training. Class imbalance distorts metrics such as accuracy, but does not by itself explain a model that memorizes the training data and fails on new data. Normalization does not by itself produce identical predictions."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un modelo acierta en el 99% de los datos de entrenamiento y en el 65% de los datos nuevos que nunca ha visto. ¿Qué fenómeno indica esto?",
+          "options": [
+            "Normalización excesiva, que hace que todas las predicciones sean idénticas.",
+            "Desequilibrio de clases en el entrenamiento, que hace que la tasa de aciertos de prueba sea menor que la de entrenamiento.",
+            "Subajuste (underfitting): el modelo es demasiado simple y también falla en el entrenamiento.",
+            "Sobreajuste (overfitting): el modelo memorizó el entrenamiento y generaliza mal."
+          ],
+          "explanation": "Una gran brecha entre entrenamiento (99%) y prueba (65%) caracteriza el sobreajuste. Algunas medidas para abordarlo son la regularización, más datos, la simplificación del modelo y la validación cruzada. Con subajuste, el rendimiento también sería malo en el entrenamiento. El desequilibrio de clases distorsiona métricas como la exactitud, pero no explica por sí solo que un modelo memorice el entrenamiento y falle en datos nuevos. La normalización no produce por sí sola predicciones idénticas."
+        }
+      ]
+    },
+    {
+      "question_id": "c9dfbe8a-7433-6d8e-1d27-5c7ab3affdc7",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "c1e6ca5658c7dd6764b2556874301f7d",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um modelo de reconhecimento facial tem erros muito maiores para determinados grupos demográficos pouco representados no conjunto de treino. Qual é a causa técnica mais provável?",
+        "options": [
+          "Viés de amostragem: a base de treino não representa adequadamente todos os grupos.",
+          "Subajuste global: o modelo tem poucos parâmetros para aprender qualquer grupo.",
+          "Ruído aleatório nos rótulos, que prejudica de forma igual todos os grupos.",
+          "Deriva de conceito: a aparência dos grupos mudou depois da implantação."
+        ],
+        "explanation": "Quando certos grupos têm poucos exemplos, o modelo aprende pior seus padrões e gera erros diferenciais; é viés de representatividade/amostragem, mitigado com dados mais balanceados e avaliação desagregada por grupo. Subajuste prejudicaria todos os grupos, não apenas os pouco representados. Deriva de conceito ocorre ao longo do tempo após a implantação, o que o enunciado não descreve. Ruído aleatório nos rótulos afeta os grupos de modo parecido e não explica a disparidade ligada à representatividade."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A facial recognition model has much larger errors for certain demographic groups that are underrepresented in the training set. What is the most likely technical cause?",
+          "options": [
+            "Sampling bias: the training dataset does not adequately represent all groups.",
+            "Global underfitting: the model has too few parameters to learn any group.",
+            "Random noise in the labels, which harms all groups equally.",
+            "Concept drift: the appearance of the groups changed after deployment."
+          ],
+          "explanation": "When certain groups have few examples, the model learns their patterns less well and generates differential errors; this is representativeness/sampling bias, mitigated with more balanced data and evaluation disaggregated by group. Underfitting would harm all groups, not just the underrepresented ones. Concept drift occurs over time after deployment, which the question does not describe. Random noise in the labels affects the groups similarly and does not explain the disparity linked to representativeness."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un modelo de reconocimiento facial comete muchos más errores en determinados grupos demográficos poco representados en el conjunto de entrenamiento. ¿Cuál es la causa técnica más probable?",
+          "options": [
+            "Sesgo de muestreo: la base de entrenamiento no representa adecuadamente a todos los grupos.",
+            "Subajuste global: el modelo tiene pocos parámetros para aprender los patrones de cualquier grupo.",
+            "Ruido aleatorio en las etiquetas, que perjudica por igual a todos los grupos.",
+            "Deriva de concepto: la apariencia de los grupos cambió después de la implementación."
+          ],
+          "explanation": "Cuando ciertos grupos tienen pocos ejemplos, el modelo aprende peor sus patrones y produce diferencias en las tasas de error. Se trata de un sesgo de representatividad o de muestreo, que se mitiga con datos más equilibrados y una evaluación desglosada por grupo. El subajuste perjudicaría a todos los grupos, no solo a los poco representados. La deriva de concepto ocurre con el tiempo después de la implementación, lo que el enunciado no describe. El ruido aleatorio en las etiquetas afecta a los grupos de forma similar y no explica la disparidad ligada a la representatividad."
+        }
+      ]
+    },
+    {
+      "question_id": "cbb6444c-fdc7-e1a7-7f35-91c8a8506e74",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "a45c7de84d2a0b1bad980a4cd3a30a08",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma equipe tem poucos dados rotulados para reconhecer defeitos em peças, mas dispõe de uma rede treinada com milhões de imagens gerais. A abordagem mais adequada é",
+        "options": [
+          "treinar uma rede profunda do zero apenas com os poucos exemplos rotulados disponíveis",
+          "transfer learning, reaproveitando a rede pré-treinada e ajustando-a (fine-tuning) com as imagens de peças",
+          "descartar a rede pré-treinada, pois modelos treinados com outros dados não servem a novas tarefas",
+          "aplicar k-means às imagens e usar os grupos como se fossem as classes verdadeiras"
+        ],
+        "explanation": "No transfer learning, os pesos aprendidos em tarefa ampla (bordas, texturas) são reaproveitados e refinados com poucos exemplos específicos, reduzindo o risco de sobreajuste. Treinar do zero com poucos dados tende a sobreajustar. Descartar o pré-treinamento ignora conhecimento útil. Usar grupos de k-means como classes verdadeiras mistura estrutura dos dados com rótulos de defeito, que podem não coincidir."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A team has little labeled data to recognize defects in parts, but has a network trained on millions of general images. The most appropriate approach is",
+          "options": [
+            "training a deep network from scratch using only the few labeled examples available",
+            "transfer learning, reusing the pretrained network and adjusting it (fine-tuning) with the images of parts",
+            "discarding the pretrained network, since models trained on other data are of no use for new tasks",
+            "applying k-means to the images and using the clusters as if they were the true classes"
+          ],
+          "explanation": "In transfer learning, the weights learned on a broad task (edges, textures) are reused and refined with a few specific examples, reducing the risk of overfitting. Training from scratch with little data tends to overfit. Discarding the pretraining ignores useful knowledge. Using k-means clusters as true classes mixes the structure of the data with defect labels, which may not coincide."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un equipo tiene pocos datos etiquetados para reconocer defectos en piezas, pero cuenta con una red entrenada con millones de imágenes generales. El enfoque más adecuado es",
+          "options": [
+            "entrenar una red profunda desde cero solo con los pocos ejemplos etiquetados disponibles",
+            "aplicar aprendizaje por transferencia (transfer learning), reutilizando la red preentrenada y ajustándola (fine-tuning) con las imágenes de las piezas",
+            "descartar la red preentrenada, porque los modelos entrenados con otros datos no sirven para tareas nuevas",
+            "aplicar k-means a las imágenes y usar los grupos como si fueran las clases verdaderas"
+          ],
+          "explanation": "En el aprendizaje por transferencia, se reutilizan los pesos aprendidos en una tarea general (bordes, texturas) y se refinan con pocos ejemplos específicos, lo que reduce el riesgo de sobreajuste. Entrenar desde cero con pocos datos tiende a producir sobreajuste. Descartar el preentrenamiento desaprovecha conocimientos útiles. Usar los grupos de k-means como clases verdaderas confunde la estructura de los datos con las etiquetas de defecto, que pueden no coincidir."
+        }
+      ]
+    },
+    {
+      "question_id": "d0613a51-ee15-8e43-cae0-f1c66261f179",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "4c5ea667f10625da2f113bc65237437c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma máquina de vetores de suporte (SVM) para classificação binária procura",
+        "options": [
+          "o hiperplano que passa pelo centro de todos os pontos da base, sem usar rótulos",
+          "o conjunto de regras que maximiza o suporte e a confiança em transações",
+          "a árvore de menor altura capaz de classificar corretamente cada exemplo",
+          "o hiperplano que separa as classes com a maior margem possível"
+        ],
+        "explanation": "O SVM busca o hiperplano de separação com margem máxima em relação aos vetores de suporte, o que tende a melhorar a generalização. Passar pelo centro dos pontos ignora rótulos e não separa classes. Suporte e confiança de regras pertencem à mineração de associação. Árvores de menor altura são outro modelo, de regras hierárquicas, sem conceito de margem."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A support vector machine (SVM) for binary classification seeks",
+          "options": [
+            "the hyperplane that passes through the center of all the points in the dataset, without using labels",
+            "the set of rules that maximizes support and confidence in transactions",
+            "the tree of smallest height capable of correctly classifying each example",
+            "the hyperplane that separates the classes with the largest possible margin"
+          ],
+          "explanation": "The SVM seeks the separating hyperplane with maximum margin relative to the support vectors, which tends to improve generalization. Passing through the center of the points ignores labels and does not separate classes. Rule support and confidence belong to association mining. Trees of smallest height are another model, of hierarchical rules, with no concept of margin."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una máquina de vectores de soporte (SVM) para clasificación binaria busca",
+          "options": [
+            "el hiperplano que pasa por el centro de todos los puntos de la base, sin usar etiquetas",
+            "el conjunto de reglas que maximiza el soporte y la confianza en las transacciones",
+            "el árbol de menor altura capaz de clasificar correctamente cada ejemplo",
+            "el hiperplano que separa las clases con el mayor margen posible"
+          ],
+          "explanation": "La SVM busca el hiperplano separador con margen máximo con respecto a los vectores de soporte, lo que tiende a mejorar la generalización. Pasar por el centro de los puntos ignora las etiquetas y no separa las clases. El soporte y la confianza de las reglas pertenecen a la minería de reglas de asociación. Los árboles de menor altura son otro modelo, de reglas jerárquicas, sin el concepto de margen."
+        }
+      ]
+    },
+    {
+      "question_id": "d0b1f07a-bd6e-edce-9712-a8e6a480cc4c",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "0b3ecb5044619ac92b24e4b9fb90ad16",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Qual situação caracteriza vazamento de dados (data leakage) em um projeto de aprendizado de máquina?",
+        "options": [
+          "Registrar em log os hiperparâmetros escolhidos no experimento.",
+          "Treinar um modelo com mais atributos do que amostras de teste.",
+          "Usar validação cruzada com cinco partes em vez de dez.",
+          "Normalizar com a base inteira antes de separar treino e teste."
+        ],
+        "explanation": "Vazamento ocorre quando informação do conjunto de teste influencia o treino; ajustar a normalização (ou imputação, seleção de atributos) com todos os dados contamina a avaliação. O correto é ajustar só no treino e aplicar ao teste. O número de partes na validação cruzada é escolha de projeto. Ter muitos atributos é risco de overfitting, não vazamento. Logar hiperparâmetros é boa prática de reprodutibilidade."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Which situation characterizes data leakage in a machine learning project?",
+          "options": [
+            "Logging the hyperparameters chosen in the experiment.",
+            "Training a model with more attributes than test samples.",
+            "Using cross-validation with five folds instead of ten.",
+            "Normalizing with the entire dataset before splitting training and test."
+          ],
+          "explanation": "Leakage occurs when information from the test set influences training; fitting the normalization (or imputation, feature selection) on all the data contaminates the evaluation. The correct approach is to fit only on the training data and apply it to the test data. The number of folds in cross-validation is a design choice. Having many attributes is a risk of overfitting, not leakage. Logging hyperparameters is good reproducibility practice."
+        },
+        {
+          "locale": "es",
+          "prompt": "¿Qué situación caracteriza una fuga de datos (data leakage) en un proyecto de aprendizaje automático?",
+          "options": [
+            "Registrar en un log los hiperparámetros elegidos en el experimento.",
+            "Entrenar un modelo con más atributos que muestras de prueba.",
+            "Usar validación cruzada con cinco partes en lugar de diez.",
+            "Normalizar con toda la base antes de separar entrenamiento y prueba."
+          ],
+          "explanation": "Hay una fuga cuando la información del conjunto de prueba influye en el entrenamiento. Ajustar la normalización (o la imputación o la selección de atributos) con todos los datos contamina la evaluación. Lo correcto es ajustar solo con el entrenamiento y aplicar la transformación a la prueba. El número de partes de la validación cruzada es una decisión de diseño. Tener muchos atributos conlleva riesgo de sobreajuste, no de fuga. Registrar los hiperparámetros favorece la reproducibilidad."
+        }
+      ]
+    },
+    {
+      "question_id": "e1ded3e2-440e-5ea2-f929-f50243040230",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "70f6e02dc88026424a90747a7f40a71f",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Em uma base com 1000 pacientes, 20 têm determinada doença. Um modelo prevê 'sem doença' para todos. Qual conclusão é correta sobre o desempenho desse modelo?",
+        "options": [
+          "Acurácia de 98% e especificidade de 0%, já que o modelo erra todos os casos negativos.",
+          "Acurácia de 98% e revocação de 0%, pois nenhum doente é identificado.",
+          "Acurácia de 2% e revocação de 100% para a doença, porque o modelo erra todos os casos positivos.",
+          "Acurácia de 98% e revocação de 98%, porque a taxa de acerto vale para as duas classes."
+        ],
+        "explanation": "Os 980 negativos são acertados, logo a acurácia é 980/1000 = 98%; nenhum dos 20 doentes é detectado, logo a revocação é 0/20 = 0%. É o clássico problema da acurácia em dados desbalanceados: um número alto esconde a falha total na classe de interesse. A opção de 2% com revocação de 100% inverte os conceitos. A de especificidade 0% erra porque os 980 saudáveis foram corretamente classificados (especificidade de 100%). A de revocação de 98% confunde acurácia global com a taxa de acerto da classe positiva."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a dataset of 1000 patients, 20 have a certain disease. A model predicts \"no disease\" for everyone. Which conclusion about this model's performance is correct?",
+          "options": [
+            "Accuracy of 98% and specificity of 0%, since the model gets all negative cases wrong.",
+            "Accuracy of 98% and recall of 0%, since no sick patient is identified.",
+            "Accuracy of 2% and recall of 100% for the disease, because the model gets all positive cases wrong.",
+            "Accuracy of 98% and recall of 98%, because the hit rate applies to both classes."
+          ],
+          "explanation": "The 980 negatives are correct, so accuracy is 980/1000 = 98%; none of the 20 sick patients is detected, so recall is 0/20 = 0%. This is the classic problem of accuracy on imbalanced data: a high number hides total failure on the class of interest. The option with 2% and recall of 100% reverses the concepts. The one with specificity of 0% is wrong because the 980 healthy patients were correctly classified (specificity of 100%). The one with recall of 98% confuses overall accuracy with the hit rate for the positive class."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una base de 1000 pacientes, 20 tienen una determinada enfermedad. Un modelo predice \"sin enfermedad\" para todos. ¿Qué conclusión sobre el rendimiento de ese modelo es correcta?",
+          "options": [
+            "Exactitud del 98% y especificidad del 0%, porque el modelo se equivoca en todos los casos negativos.",
+            "Exactitud del 98% y sensibilidad del 0%, porque no se identifica a ninguna persona enferma.",
+            "Exactitud del 2% y sensibilidad del 100% para la enfermedad, porque el modelo se equivoca en todos los casos positivos.",
+            "Exactitud del 98% y sensibilidad del 98%, porque la tasa de aciertos se aplica a las dos clases."
+          ],
+          "explanation": "Se acierta en los 980 negativos, por lo que la exactitud es 980/1000 = 98%. No se detecta a ninguno de los 20 enfermos, por lo que la sensibilidad es 0/20 = 0%. Es el problema clásico de la exactitud con datos desequilibrados: un valor alto oculta el fallo total en la clase de interés. La opción del 2% con sensibilidad del 100% invierte los conceptos. La de especificidad del 0% es incorrecta porque los 980 sanos se clasificaron correctamente (especificidad del 100%). La de sensibilidad del 98% confunde la exactitud global con la tasa de aciertos de la clase positiva."
+        }
+      ]
+    },
+    {
+      "question_id": "fcf712af-4ae4-4f34-3cae-5a124575113e",
+      "subject": "ciencia_dados_ia",
+      "source_hash": "5186201a0c61741b877d73d247ec8144",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Em validação cruzada k-fold com k=5 aplicada a 1000 amostras, quantas amostras são usadas para treino em cada rodada?",
+        "options": [
+          "250",
+          "1000",
+          "800",
+          "200"
+        ],
+        "explanation": "Os dados são divididos em 5 partes de 200; em cada rodada, uma parte (200) valida e as outras quatro (800) treinam, e o processo se repete até que cada parte seja usada uma vez como validação. 200 é o tamanho da validação. 1000 usaria todos os dados no treino, sem validação independente. 250 seria o tamanho de cada parte com k = 4, e não o treino."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In k-fold cross-validation with k=5 applied to 1000 samples, how many samples are used for training in each round?",
+          "options": [
+            "250",
+            "1000",
+            "800",
+            "200"
+          ],
+          "explanation": "The data is divided into 5 parts of 200; in each round, one part (200) validates and the other four (800) train, and the process repeats until each part has been used once as validation. 200 is the validation size. 1000 would use all the data in training, with no independent validation. 250 would be the size of each part with k = 4, not the training set."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una validación cruzada k-fold con k=5 aplicada a 1000 muestras, ¿cuántas muestras se usan para el entrenamiento en cada ronda?",
+          "options": [
+            "250",
+            "1000",
+            "800",
+            "200"
+          ],
+          "explanation": "Los datos se dividen en 5 partes de 200. En cada ronda, una parte (200) se usa para validar y las otras cuatro (800) para entrenar. El proceso se repite hasta que cada parte se haya usado una vez para validar. 200 es el tamaño del conjunto de validación. Con 1000 se usarían todos los datos para entrenar, sin validación independiente. 250 sería el tamaño de cada parte con k = 4 y no el tamaño del conjunto de entrenamiento."
+        }
+      ]
+    }
+  ]
+}

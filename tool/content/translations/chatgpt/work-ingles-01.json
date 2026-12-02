@@ -1,0 +1,657 @@
+{
+  "batch_id": "work-ingles-01",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Exceção pedagógica registrada por ID. Enunciado e alternativas preservados exatamente, explicações traduzidas para EN/ES. Validação de hash, unicidade, posição do gabarito, completude e proporção de tamanho aplicada.",
+  "count": 15,
+  "translations_count": 30,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "431f1d55-5881-7d8d-dfef-c00dac1b21e2",
+      "source_hash": "33ad477ba3dcfd1b07b76a4ccabd70c1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Anúncios e infográficos",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Infographic text - Water use at home: shower 35%, toilet 28%, laundry 20%, kitchen 10%, other 7%. According to the infographic, which activity uses the most water at home?",
+        "options": [
+          "Doing the laundry",
+          "Taking a shower",
+          "Flushing the toilet",
+          "Cooking in the kitchen"
+        ],
+        "explanation": "A maior porcentagem é a do chuveiro (shower, 35%), então é a atividade que mais consome água. «Doing the laundry» está errada: laundry tem 20%, menos que o chuveiro. «Flushing the toilet» está errada: toilet tem 28%, segundo lugar. «Cooking in the kitchen» está errada: kitchen tem apenas 10%. Em infográficos, compare os números e não se deixe levar pela ordem em que os itens aparecem."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Infographic text - Water use at home: shower 35%, toilet 28%, laundry 20%, kitchen 10%, other 7%. According to the infographic, which activity uses the most water at home?",
+          "options": [
+            "Doing the laundry",
+            "Taking a shower",
+            "Flushing the toilet",
+            "Cooking in the kitchen"
+          ],
+          "explanation": "The highest percentage is for the shower (35%), so showering uses the most water. “Doing the laundry” is incorrect because laundry accounts for 20%, less than showering. “Flushing the toilet” is incorrect because the toilet comes second at 28%. “Cooking in the kitchen” is incorrect because the kitchen accounts for only 10%. When reading infographics, compare the figures instead of relying on the order in which items are listed."
+        },
+        {
+          "locale": "es",
+          "prompt": "Infographic text - Water use at home: shower 35%, toilet 28%, laundry 20%, kitchen 10%, other 7%. According to the infographic, which activity uses the most water at home?",
+          "options": [
+            "Doing the laundry",
+            "Taking a shower",
+            "Flushing the toilet",
+            "Cooking in the kitchen"
+          ],
+          "explanation": "El porcentaje más alto corresponde a la ducha (shower, 35%), así que ducharse es la actividad que más agua consume. “Doing the laundry” es incorrecta porque el lavado de ropa representa el 20%, menos que la ducha. “Flushing the toilet” es incorrecta porque el inodoro ocupa el segundo lugar, con el 28%. “Cooking in the kitchen” es incorrecta porque la cocina representa solo el 10%. En las infografías, compara las cifras y no te guíes por el orden en que aparecen los elementos."
+        }
+      ]
+    },
+    {
+      "question_id": "654dec38-2060-8889-f9ce-f9b74c1f27a0",
+      "source_hash": "f194e98113d100ecadcdc191f3219cbb",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Anúncios e infográficos",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Read the ad: 'Sunrise Bikes - Summer Sale! 30% off all city bikes until July 31. Free helmet with every purchase over $200. Open daily, 9 a.m. to 6 p.m.' According to the ad, how can a customer get a free helmet?",
+        "options": [
+          "By spending more than $200 on a purchase",
+          "By buying any bike after July 31",
+          "By visiting the store before 9 a.m.",
+          "By paying for a city bike in cash"
+        ],
+        "explanation": "O anúncio diz 'free helmet with every purchase over $200', isto é, o capacete é grátis em compras acima de 200 dólares. «By visiting the store before 9 a.m» está errada: 9 a.m. é só o horário de abertura e não dá brinde. «By buying any bike after July 31» está errada: a promoção vale até 31 de julho, não depois. «By paying for a city bike in cash» está errada: o anúncio não menciona forma de pagamento. Em anúncios, procure a condição ligada ao benefício."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Read the ad: 'Sunrise Bikes - Summer Sale! 30% off all city bikes until July 31. Free helmet with every purchase over $200. Open daily, 9 a.m. to 6 p.m.' According to the ad, how can a customer get a free helmet?",
+          "options": [
+            "By spending more than $200 on a purchase",
+            "By buying any bike after July 31",
+            "By visiting the store before 9 a.m.",
+            "By paying for a city bike in cash"
+          ],
+          "explanation": "The ad says “free helmet with every purchase over $200,” so the helmet is free with purchases above 200 dollars. “By visiting the store before 9 a.m” is incorrect because 9 a.m. is simply the opening time and does not qualify anyone for a gift. “By buying any bike after July 31” is incorrect because the offer runs through July 31, not after it. “By paying for a city bike in cash” is incorrect because the ad does not mention a payment method. When reading ads, look for the condition attached to the benefit."
+        },
+        {
+          "locale": "es",
+          "prompt": "Read the ad: 'Sunrise Bikes - Summer Sale! 30% off all city bikes until July 31. Free helmet with every purchase over $200. Open daily, 9 a.m. to 6 p.m.' According to the ad, how can a customer get a free helmet?",
+          "options": [
+            "By spending more than $200 on a purchase",
+            "By buying any bike after July 31",
+            "By visiting the store before 9 a.m.",
+            "By paying for a city bike in cash"
+          ],
+          "explanation": "El anuncio dice “free helmet with every purchase over $200”, es decir, que el casco es gratis en compras superiores a 200 dólares. “By visiting the store before 9 a.m” es incorrecta porque las 9 a.m. son solo la hora de apertura y no dan derecho a un regalo. “By buying any bike after July 31” es incorrecta porque la promoción es válida hasta el 31 de julio, no después. “By paying for a city bike in cash” es incorrecta porque el anuncio no menciona la forma de pago. En los anuncios, busca la condición vinculada al beneficio."
+        }
+      ]
+    },
+    {
+      "question_id": "76b48d83-dfbb-cd38-b1f7-0ee671422613",
+      "source_hash": "db7a367b33e34a68db9c1ad28e3e5ea2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Anúncios e infográficos",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Read the notice: 'Lost dog! Small and brown, answers to Max. Last seen near Green Park on Monday evening. Reward offered. Please call 555-0198.' What is the main purpose of this text?",
+        "options": [
+          "To warn people about a dangerous animal",
+          "To ask for help finding a missing pet",
+          "To advertise a dog for sale in the park",
+          "To invite owners to a dog show on Monday"
+        ],
+        "explanation": "'Lost dog' e 'Reward offered' mostram que o texto pede ajuda para encontrar o animal perdido. «To advertise a dog for sale in the park» está errada: não há venda, e sim recompensa. «To warn people about a dangerous animal» está errada: Max é um cão pequeno que atende pelo nome, não há alerta de perigo. «To invite owners to a dog show on Monday» está errada: Monday é só quando ele foi visto pela última vez, não a data de um evento."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Read the notice: 'Lost dog! Small and brown, answers to Max. Last seen near Green Park on Monday evening. Reward offered. Please call 555-0198.' What is the main purpose of this text?",
+          "options": [
+            "To warn people about a dangerous animal",
+            "To ask for help finding a missing pet",
+            "To advertise a dog for sale in the park",
+            "To invite owners to a dog show on Monday"
+          ],
+          "explanation": "“Lost dog” and “Reward offered” show that the notice asks for help finding a lost animal. “To advertise a dog for sale in the park” is incorrect because a reward is being offered, with no sale involved. “To warn people about a dangerous animal” is incorrect because Max is a small dog that responds to his name and the notice contains no danger warning. “To invite owners to a dog show on Monday” is incorrect because Monday was simply when he was last seen, rather than the date of an event."
+        },
+        {
+          "locale": "es",
+          "prompt": "Read the notice: 'Lost dog! Small and brown, answers to Max. Last seen near Green Park on Monday evening. Reward offered. Please call 555-0198.' What is the main purpose of this text?",
+          "options": [
+            "To warn people about a dangerous animal",
+            "To ask for help finding a missing pet",
+            "To advertise a dog for sale in the park",
+            "To invite owners to a dog show on Monday"
+          ],
+          "explanation": "“Lost dog” y “Reward offered” muestran que el aviso pide ayuda para encontrar a un animal perdido. “To advertise a dog for sale in the park” es incorrecta porque se ofrece una recompensa, sin que haya una venta. “To warn people about a dangerous animal” es incorrecta porque Max es un perro pequeño que responde a su nombre y no se advierte de ningún peligro. “To invite owners to a dog show on Monday” es incorrecta porque el lunes es solo el día en que lo vieron por última vez, no la fecha de un evento."
+        }
+      ]
+    },
+    {
+      "question_id": "b3f632a0-f57b-714c-72f4-f77120a66805",
+      "source_hash": "a9171ee0f81804b56be870e3b513a223",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Anúncios e infográficos",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Infographic text - Recycling facts: Recycling an aluminum can saves about 95% of the energy needed to make a new one. Glass can be recycled again and again without losing quality. Paper fibers can be reused only five to seven times. Which conclusion is best supported by the infographic?",
+        "options": [
+          "Paper is the best material to recycle because it is reusable forever.",
+          "Aluminum recycling saves energy, while paper has a limit on reuse.",
+          "Glass is the only material that never needs new raw production.",
+          "Making a new can uses 95% less energy than recycling an old one."
+        ],
+        "explanation": "O texto afirma que reciclar alumínio economiza cerca de 95% da energia e que a fibra de papel só pode ser reutilizada de cinco a sete vezes; a opção «Aluminum recycling saves energy, while paper has a limit on reuse» une as duas informações. «Paper is the best material to recycle because it is reusable forever» está errada: o papel tem limite de reuso. «Glass is the only material that never needs new raw production» está errada: o texto não diz que o vidro dispensa produção nova, só que mantém a qualidade ao ser reciclado. «Making a new can uses 95% less energy than recycling an old one» está errada: inverte a relação, quem economiza energia é a reciclagem."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Infographic text - Recycling facts: Recycling an aluminum can saves about 95% of the energy needed to make a new one. Glass can be recycled again and again without losing quality. Paper fibers can be reused only five to seven times. Which conclusion is best supported by the infographic?",
+          "options": [
+            "Paper is the best material to recycle because it is reusable forever.",
+            "Aluminum recycling saves energy, while paper has a limit on reuse.",
+            "Glass is the only material that never needs new raw production.",
+            "Making a new can uses 95% less energy than recycling an old one."
+          ],
+          "explanation": "The text says that recycling aluminum saves about 95% of the energy and that paper fiber can only be reused five to seven times. “Aluminum recycling saves energy, while paper has a limit on reuse” combines those two facts. “Paper is the best material to recycle because it is reusable forever” is incorrect because paper has a reuse limit. “Glass is the only material that never needs new raw production” is incorrect because the text only says that glass maintains its quality when recycled. It does not rule out new production. “Making a new can uses 95% less energy than recycling an old one” reverses the relationship. Recycling is what saves energy."
+        },
+        {
+          "locale": "es",
+          "prompt": "Infographic text - Recycling facts: Recycling an aluminum can saves about 95% of the energy needed to make a new one. Glass can be recycled again and again without losing quality. Paper fibers can be reused only five to seven times. Which conclusion is best supported by the infographic?",
+          "options": [
+            "Paper is the best material to recycle because it is reusable forever.",
+            "Aluminum recycling saves energy, while paper has a limit on reuse.",
+            "Glass is the only material that never needs new raw production.",
+            "Making a new can uses 95% less energy than recycling an old one."
+          ],
+          "explanation": "El texto indica que reciclar aluminio ahorra alrededor del 95% de la energía y que la fibra del papel solo se puede reutilizar entre cinco y siete veces. “Aluminum recycling saves energy, while paper has a limit on reuse” reúne esos dos datos. “Paper is the best material to recycle because it is reusable forever” es incorrecta porque el papel tiene un límite de reutilización. “Glass is the only material that never needs new raw production” es incorrecta porque el texto solo dice que el vidrio mantiene su calidad al reciclarse, sin afirmar que se pueda prescindir de la producción nueva. “Making a new can uses 95% less energy than recycling an old one” invierte la relación. El reciclaje es lo que ahorra energía."
+        }
+      ]
+    },
+    {
+      "question_id": "d10a3c79-b771-a68e-1d86-924ceceeaf8d",
+      "source_hash": "7a65968ab261e30ef95afd4fcd06fc7b",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Anúncios e infográficos",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Read the ad: 'Learn Spanish online! Small groups of up to six students. First lesson free. Plans start at $40 a month. No contract: cancel any time.' Which statement is supported by the ad?",
+        "options": [
+          "A student can stop the course whenever he or she wants.",
+          "Students must pay for the first lesson in advance.",
+          "Classes have more than six students in each group.",
+          "The cheapest plan costs forty dollars per year."
+        ],
+        "explanation": "'No contract: cancel any time' significa que o aluno pode parar quando quiser. «Students must pay for the first lesson in advance» está errada: a primeira aula é grátis. «Classes have more than six students in each group» está errada: 'up to six' indica no máximo seis alunos. «The cheapest plan costs forty dollars per year» está errada: o preço é de 40 dólares por mês ('a month'), não por ano. Atenção às expressões de quantidade e de tempo em anúncios."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Read the ad: 'Learn Spanish online! Small groups of up to six students. First lesson free. Plans start at $40 a month. No contract: cancel any time.' Which statement is supported by the ad?",
+          "options": [
+            "A student can stop the course whenever he or she wants.",
+            "Students must pay for the first lesson in advance.",
+            "Classes have more than six students in each group.",
+            "The cheapest plan costs forty dollars per year."
+          ],
+          "explanation": "“No contract: cancel any time” means the student can stop whenever they want. “Students must pay for the first lesson in advance” is incorrect because the first lesson is free. “Classes have more than six students in each group” is incorrect because “up to six” means there are no more than six students. “The cheapest plan costs forty dollars per year” is incorrect because the price is 40 dollars per month (“a month”), rather than per year. Pay attention to expressions of quantity and time in ads."
+        },
+        {
+          "locale": "es",
+          "prompt": "Read the ad: 'Learn Spanish online! Small groups of up to six students. First lesson free. Plans start at $40 a month. No contract: cancel any time.' Which statement is supported by the ad?",
+          "options": [
+            "A student can stop the course whenever he or she wants.",
+            "Students must pay for the first lesson in advance.",
+            "Classes have more than six students in each group.",
+            "The cheapest plan costs forty dollars per year."
+          ],
+          "explanation": "“No contract: cancel any time” significa que el estudiante puede dejar el curso cuando quiera. “Students must pay for the first lesson in advance” es incorrecta porque la primera clase es gratuita. “Classes have more than six students in each group” es incorrecta porque “up to six” indica un máximo de seis estudiantes. “The cheapest plan costs forty dollars per year” es incorrecta porque el precio es de 40 dólares al mes (“a month”) y no al año. Presta atención a las expresiones de cantidad y de tiempo en los anuncios."
+        }
+      ]
+    },
+    {
+      "question_id": "06ea6aa5-ed2b-a796-a4a3-d2e674290e84",
+      "source_hash": "854d356f5d535944f7ceaa26c14c4149",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Cognatos e falsos cognatos",
+      "correct_index": 0,
+      "source": {
+        "prompt": "In \"Tom pretended not to see me\", the verb \"pretended\" is a false cognate of the Portuguese \"pretender\". Here it means",
+        "options": [
+          "acted as if something were true when it was not",
+          "planned to do something in the near future",
+          "demanded something very insistently from other people",
+          "refused to speak to someone because of anger"
+        ],
+        "explanation": "\"Pretend\" significa fingir, e não pretender. Tom agiu como se não visse a pessoa, embora tenha visto. Por que as demais estão erradas: \"planned to do something in the near future\": Planejar fazer algo é o sentido de \"pretender\" em português, o falso amigo; em inglês seria \"intend\". \"demanded something very insistently from other people\": \"Demand\" é a forma inglesa para exigir; \"pretend\" não tem esse significado. \"refused to speak to someone because of anger\": A frase não fala de recusa por raiva, apenas de fingimento."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In \"Tom pretended not to see me\", the verb \"pretended\" is a false cognate of the Portuguese \"pretender\". Here it means",
+          "options": [
+            "acted as if something were true when it was not",
+            "planned to do something in the near future",
+            "demanded something very insistently from other people",
+            "refused to speak to someone because of anger"
+          ],
+          "explanation": "“Pretend” means “fingir,” rather than “pretender” in Portuguese. Tom acted as though he did not see the person even though he had seen them. “Planned to do something in the near future” describes the Portuguese false friend “pretender.” The English verb for that meaning would be “intend.” “Demanded something very insistently from other people” describes “demand,” which corresponds to “exigir” and has a different meaning from “pretend.” “Refused to speak to someone because of anger” is incorrect because the sentence refers to an act of pretense and says nothing about refusing out of anger."
+        },
+        {
+          "locale": "es",
+          "prompt": "In \"Tom pretended not to see me\", the verb \"pretended\" is a false cognate of the Portuguese \"pretender\". Here it means",
+          "options": [
+            "acted as if something were true when it was not",
+            "planned to do something in the near future",
+            "demanded something very insistently from other people",
+            "refused to speak to someone because of anger"
+          ],
+          "explanation": "“Pretend” significa fingir, no “pretender” en portugués. Tom actuó como si no hubiera visto a la persona, aunque sí la había visto. “Planned to do something in the near future” corresponde a “pretender” en portugués, el falso amigo. En inglés, en ese sentido se diría “intend”. “Demanded something very insistently from other people” describe el sentido de “demand”, que equivale a exigir. “Pretend” no tiene ese significado. “Refused to speak to someone because of anger” es incorrecta porque la frase solo habla de fingir y no de negarse por enojo."
+        }
+      ]
+    },
+    {
+      "question_id": "c3d6cb51-1e11-cab6-c9c5-5655c8fe0cae",
+      "source_hash": "968221ee66c06093390d17ab132d2ae3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Cognatos e falsos cognatos",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Read: \"I thought the exam would be easy. Actually, it was quite hard.\" In this text, \"actually\" is closest in meaning to",
+        "options": [
+          "in fact",
+          "currently",
+          "eventually",
+          "recently"
+        ],
+        "explanation": "Resposta correta («in fact»): \"actually\" is a false cognate: it introduces a contrast with reality, meaning \"in fact\". Por que as demais estão erradas: «currently»: \"currently\" corresponds to \"atualmente\"; the false-cognate trap. «recently»: \"recently\" means \"recentemente\", unrelated to \"actually\". «eventually»: \"eventually\" means \"por fim\", another false cognate."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Read: \"I thought the exam would be easy. Actually, it was quite hard.\" In this text, \"actually\" is closest in meaning to",
+          "options": [
+            "in fact",
+            "currently",
+            "eventually",
+            "recently"
+          ],
+          "explanation": "The correct answer is “in fact.” “Actually” is a false cognate. It introduces a contrast with what was expected and means “in fact.” “Currently” corresponds to the Portuguese word “atualmente,” the false-cognate trap. “Recently” means “recentemente” and is unrelated to “actually.” “Eventually” means “por fim” and is another false cognate."
+        },
+        {
+          "locale": "es",
+          "prompt": "Read: \"I thought the exam would be easy. Actually, it was quite hard.\" In this text, \"actually\" is closest in meaning to",
+          "options": [
+            "in fact",
+            "currently",
+            "eventually",
+            "recently"
+          ],
+          "explanation": "La respuesta correcta es “in fact”. “Actually” es un falso cognado. Introduce un contraste con lo que se esperaba y significa “in fact”, es decir, “en realidad”. “Currently” corresponde a “atualmente” en portugués, la trampa del falso cognado. “Recently” significa “recentemente” y no se relaciona con “actually”. “Eventually” significa “por fim” y es otro falso cognado."
+        }
+      ]
+    },
+    {
+      "question_id": "776996a1-fd8f-4ffd-2e1b-45a38d2e56fb",
+      "source_hash": "da681421a3ab60efbc7720ca90d61d78",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Comparativo e superlativo",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Choose the best option to complete: \"This is ______ book I have ever read.\"",
+        "options": [
+          "the more interesting",
+          "as interesting as",
+          "the most interesting",
+          "more interesting than"
+        ],
+        "explanation": "Com 'ever' e um adjetivo longo, exige-se o superlativo 'the most interesting'. A forma 'more interesting than' é um comparativo e pede um segundo termo após 'than', ausente na frase. 'As interesting as' expressa igualdade e também exige um segundo termo. 'The more interesting' é comparativo precedido de artigo, usado só para escolher entre duas opções, e não para indicar o grau máximo entre todos os livros lidos."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Choose the best option to complete: \"This is ______ book I have ever read.\"",
+          "options": [
+            "the more interesting",
+            "as interesting as",
+            "the most interesting",
+            "more interesting than"
+          ],
+          "explanation": "With “ever” and a long adjective, the superlative “the most interesting” is required. “More interesting than” is a comparative and needs a second term after “than,” which the sentence does not have. “As interesting as” expresses equality and also needs a second term. “The more interesting” is a comparative preceded by an article and is only used to choose between two options. It does not indicate the highest degree among all the books the speaker has read."
+        },
+        {
+          "locale": "es",
+          "prompt": "Choose the best option to complete: \"This is ______ book I have ever read.\"",
+          "options": [
+            "the more interesting",
+            "as interesting as",
+            "the most interesting",
+            "more interesting than"
+          ],
+          "explanation": "Con “ever” y un adjetivo largo, se requiere el superlativo “the most interesting”. “More interesting than” es un comparativo que necesita un segundo término después de “than”, ausente en la oración. “As interesting as” expresa igualdad y también necesita un segundo término. “The more interesting” es un comparativo precedido de artículo y se usa solo para elegir entre dos opciones. No indica el grado máximo entre todos los libros que se han leído."
+        }
+      ]
+    },
+    {
+      "question_id": "837446be-8897-f489-8f2c-0292d6bdf9cc",
+      "source_hash": "dde09439050f28f936ba19571ee3bef5",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Comparativo e superlativo",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Choose the correct option: \"The harder you practise, ____ you will become.\"",
+        "options": [
+          "the better",
+          "the best",
+          "more good",
+          "better than"
+        ],
+        "explanation": "A estrutura \"the + comparativo, the + comparativo\" expressa proporção; o comparativo irregular de \"good\" é \"better\". Por que as demais estão erradas: \"the best\": \"The best\" é superlativo, e a estrutura exige comparativo nos dois lados. \"more good\": \"Good\" tem comparativo irregular; \"more good\" não existe. \"better than\": \"Better than\" exige um segundo termo de comparação, que a frase não tem."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Choose the correct option: \"The harder you practise, ____ you will become.\"",
+          "options": [
+            "the better",
+            "the best",
+            "more good",
+            "better than"
+          ],
+          "explanation": "The construction “the + comparative, the + comparative” expresses proportion. The irregular comparative of “good” is “better.” “The best” is a superlative, whereas the construction requires a comparative in both clauses. “More good” is incorrect because “good” has an irregular comparative and does not form it with “more.” “Better than” requires a second term of comparison, which is missing here."
+        },
+        {
+          "locale": "es",
+          "prompt": "Choose the correct option: \"The harder you practise, ____ you will become.\"",
+          "options": [
+            "the better",
+            "the best",
+            "more good",
+            "better than"
+          ],
+          "explanation": "La estructura “the + comparativo, the + comparativo” expresa proporción. El comparativo irregular de “good” es “better”. “The best” es un superlativo y la estructura exige un comparativo en cada una de sus dos partes. “More good” es incorrecta porque “good” tiene un comparativo irregular que no se forma con “more”. “Better than” exige un segundo término de comparación, que falta en la oración."
+        }
+      ]
+    },
+    {
+      "question_id": "fcbfb7af-f76a-80e6-9123-eb4d8fd7b25f",
+      "source_hash": "38aedcef7fd440ce520f4e81ea1a8e81",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Conectores e conjunções",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Choose the best connector: \"She was exhausted after the trip; ____, she finished the report that night.\"",
+        "options": [
+          "therefore",
+          "moreover",
+          "nevertheless",
+          "in other words"
+        ],
+        "explanation": "Estar exausta faria esperar que não terminasse o relatório; o contraste é marcado por \"nevertheless\" (mesmo assim). Por que as demais estão erradas: \"therefore\": \"Therefore\" indica consequência, e terminar o relatório não decorre da exaustão. \"moreover\": \"Moreover\" acrescenta informação de mesma direção, o que não ocorre. \"in other words\": \"In other words\" reformula a ideia anterior, o que a segunda oração não faz."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Choose the best connector: \"She was exhausted after the trip; ____, she finished the report that night.\"",
+          "options": [
+            "therefore",
+            "moreover",
+            "nevertheless",
+            "in other words"
+          ],
+          "explanation": "Her exhaustion would lead you to expect that she would not finish the report. “Nevertheless” marks the contrast and means “even so.” “Therefore” marks a consequence, and finishing the report is not a consequence of exhaustion. “Moreover” adds information that supports the same point, which does not happen here. “In other words” restates the previous idea, which the second clause does not do."
+        },
+        {
+          "locale": "es",
+          "prompt": "Choose the best connector: \"She was exhausted after the trip; ____, she finished the report that night.\"",
+          "options": [
+            "therefore",
+            "moreover",
+            "nevertheless",
+            "in other words"
+          ],
+          "explanation": "El cansancio haría esperar que no terminara el informe. “Nevertheless” marca el contraste y significa “aun así”. “Therefore” indica una consecuencia, y terminar el informe no se deriva del cansancio. “Moreover” añade información que apunta en la misma dirección, algo que aquí no ocurre. “In other words” reformula la idea anterior, y la segunda oración no la reformula."
+        }
+      ]
+    },
+    {
+      "question_id": "8fb098e2-0a69-6970-c4fa-4330f1e1ac9e",
+      "source_hash": "f88391f9328976af3242705cfbbed19a",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Deduzindo sentido pelo contexto",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Read: \"Dr. Lima is so meticulous that she checks every figure three times before sending a report.\" The word \"meticulous\" is closest in meaning to",
+        "options": [
+          "easily annoyed by other people's mistakes",
+          "extremely careful about details",
+          "quickly satisfied with approximate results",
+          "unwilling to share her work with colleagues"
+        ],
+        "explanation": "A frase dá o contexto: ela confere cada número três vezes. Isso indica extremo cuidado com detalhes, o sentido de \"meticulous\". Por que as demais estão erradas: \"quickly satisfied with approximate results\": Conferir três vezes é o oposto de se contentar com resultados aproximados. \"easily annoyed by other people's mistakes\": O texto não fala de irritação com erros de outras pessoas, apenas dos cuidados dela. \"unwilling to share her work with colleagues\": Enviar relatórios mostra que ela os compartilha; nada indica relutância."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Read: \"Dr. Lima is so meticulous that she checks every figure three times before sending a report.\" The word \"meticulous\" is closest in meaning to",
+          "options": [
+            "easily annoyed by other people's mistakes",
+            "extremely careful about details",
+            "quickly satisfied with approximate results",
+            "unwilling to share her work with colleagues"
+          ],
+          "explanation": "The sentence supplies the context. She checks each figure three times, which shows an exceptional attention to detail and illustrates the meaning of “meticulous.” “Quickly satisfied with approximate results” is incorrect because checking three times is the opposite of settling for approximations. “Easily annoyed by other people's mistakes” is incorrect because the text describes her care, with no mention of irritation at others' mistakes. “Unwilling to share her work with colleagues” is incorrect because sending reports shows she shares them and nothing indicates reluctance."
+        },
+        {
+          "locale": "es",
+          "prompt": "Read: \"Dr. Lima is so meticulous that she checks every figure three times before sending a report.\" The word \"meticulous\" is closest in meaning to",
+          "options": [
+            "easily annoyed by other people's mistakes",
+            "extremely careful about details",
+            "quickly satisfied with approximate results",
+            "unwilling to share her work with colleagues"
+          ],
+          "explanation": "La frase da el contexto: ella revisa cada cifra tres veces. Eso indica un cuidado extremo por los detalles, que es el sentido de “meticulous”. “Quickly satisfied with approximate results” es incorrecta porque revisar tres veces es lo contrario de conformarse con aproximaciones. “Easily annoyed by other people's mistakes” es incorrecta porque el texto solo habla del cuidado que pone ella, sin mencionar irritación ante errores ajenos. “Unwilling to share her work with colleagues” es incorrecta porque al enviar informes los comparte y nada indica que se resista a hacerlo."
+        }
+      ]
+    },
+    {
+      "question_id": "51479975-7292-d278-b3b1-dcc9b0614051",
+      "source_hash": "c4c254ef6aa0fdb5dde6128c197f7efe",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Identificando a ideia central",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Read the text. \"Last spring, residents of a small neighbourhood turned an empty lot into a community garden. Neighbours of all ages share the work and the vegetables. Besides providing fresh food, the garden has made people talk more and has reduced the amount of litter on the street.\" What is the main idea of the text?",
+        "options": [
+          "Home-grown vegetables are healthier than those bought in shops.",
+          "Young people are less interested in gardening than older residents.",
+          "Empty lots in cities should be sold so new houses can be built.",
+          "A shared garden brought food and closer relationships to a neighbourhood."
+        ],
+        "explanation": "A ideia central é que o jardim comunitário trouxe alimento e maior convivência à vizinhança, além de menos lixo. A comparação entre hortaliças caseiras e as de loja não aparece no texto. A proposta de vender terrenos vazios contraria o texto, que elogia a transformação do terreno em jardim. A ideia de jovens menos interessados também não consta: o texto diz que vizinhos de todas as idades dividem o trabalho."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Read the text. \"Last spring, residents of a small neighbourhood turned an empty lot into a community garden. Neighbours of all ages share the work and the vegetables. Besides providing fresh food, the garden has made people talk more and has reduced the amount of litter on the street.\" What is the main idea of the text?",
+          "options": [
+            "Home-grown vegetables are healthier than those bought in shops.",
+            "Young people are less interested in gardening than older residents.",
+            "Empty lots in cities should be sold so new houses can be built.",
+            "A shared garden brought food and closer relationships to a neighbourhood."
+          ],
+          "explanation": "The main idea is that the community garden brought food and more social interaction to the neighborhood, while also reducing waste. The text does not compare homegrown vegetables to store-bought ones. The proposal to sell vacant lots goes against the text, which praises turning the lot into a garden. The text does not say younger people are less interested either. It says neighbors of all ages share the work."
+        },
+        {
+          "locale": "es",
+          "prompt": "Read the text. \"Last spring, residents of a small neighbourhood turned an empty lot into a community garden. Neighbours of all ages share the work and the vegetables. Besides providing fresh food, the garden has made people talk more and has reduced the amount of litter on the street.\" What is the main idea of the text?",
+          "options": [
+            "Home-grown vegetables are healthier than those bought in shops.",
+            "Young people are less interested in gardening than older residents.",
+            "Empty lots in cities should be sold so new houses can be built.",
+            "A shared garden brought food and closer relationships to a neighbourhood."
+          ],
+          "explanation": "La idea principal es que el huerto comunitario aportó alimentos y propició más convivencia en el vecindario, además de reducir la basura. El texto no compara las hortalizas cultivadas en casa con las compradas en tiendas. La propuesta de vender terrenos baldíos contradice el texto, que valora la transformación del terreno en huerto. Tampoco afirma que los jóvenes estén menos interesados. Dice que vecinos de todas las edades comparten el trabajo."
+        }
+      ]
+    },
+    {
+      "question_id": "65984788-7b1c-de80-fd5d-a189e3e3f467",
+      "source_hash": "cc1f21c29bd1b8304d2ea04480d1ec68",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Idioms comuns",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Read: \"The company cut corners on safety to finish the building faster.\" In this sentence, \"cut corners\" means",
+        "options": [
+          "to reduce the number of employees assigned to each part of the project",
+          "to save time or money by working less carefully than needed",
+          "to design a building with angles that are more practical for the workers",
+          "to take the shortest road between two construction sites"
+        ],
+        "explanation": "O idiom \"cut corners\" indica economizar tempo ou dinheiro fazendo algo de modo menos cuidadoso, como no caso de segurança negligenciada. O contexto (\"on safety to finish faster\") reforça o sentido negativo. Por que as demais estão erradas: \"to design a building with angles that are more practical for the workers\": Não se trata de arquitetura nem de ângulos; o idiom é figurado. \"to reduce the number of employees assigned to each part of the project\": Reduzir a equipe é outra medida; o idiom fala de qualidade e cuidado, não de número de empregados. \"to take the shortest road between two construction sites\": O sentido literal de caminho curto não se aplica a segurança de obra."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Read: \"The company cut corners on safety to finish the building faster.\" In this sentence, \"cut corners\" means",
+          "options": [
+            "to reduce the number of employees assigned to each part of the project",
+            "to save time or money by working less carefully than needed",
+            "to design a building with angles that are more practical for the workers",
+            "to take the shortest road between two construction sites"
+          ],
+          "explanation": "The idiom “cut corners” means saving time or money by doing something less carefully, as when safety is neglected. The context (“on safety to finish faster”) reinforces the negative meaning. “To design a building with angles that are more practical for the workers” is incorrect because the idiom is figurative and does not refer to architecture or angles. “To reduce the number of employees assigned to each part of the project” is a different action. The idiom concerns quality and care rather than staffing levels. “To take the shortest road between two construction sites” is incorrect because the literal sense of taking a shortcut does not apply to construction safety."
+        },
+        {
+          "locale": "es",
+          "prompt": "Read: \"The company cut corners on safety to finish the building faster.\" In this sentence, \"cut corners\" means",
+          "options": [
+            "to reduce the number of employees assigned to each part of the project",
+            "to save time or money by working less carefully than needed",
+            "to design a building with angles that are more practical for the workers",
+            "to take the shortest road between two construction sites"
+          ],
+          "explanation": "La expresión “cut corners” significa ahorrar tiempo o dinero haciendo algo con menos cuidado, como cuando se descuida la seguridad. El contexto (“on safety to finish faster”) refuerza el sentido negativo. “To design a building with angles that are more practical for the workers” es incorrecta porque la expresión es figurada y no alude a la arquitectura ni a los ángulos. “To reduce the number of employees assigned to each part of the project” representa otra medida. La expresión se refiere a la calidad y al cuidado, no a la cantidad de empleados. “To take the shortest road between two construction sites” es incorrecta porque el sentido literal de tomar un atajo no se aplica a la seguridad en la obra."
+        }
+      ]
+    },
+    {
+      "question_id": "20e8be4c-a645-7f23-9675-56fd3eb83b4b",
+      "source_hash": "455181d2f6529ff6b4916156abf2bbc2",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Linguagem funcional do dia a dia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Sara: 'You'd better take an umbrella. The sky looks dark.' Ben: 'Thanks, but I've already packed one.' Which statement correctly describes the exchange?",
+        "options": [
+          "Sara gives an order, and Ben ignores the weather.",
+          "Sara asks a favor, and Ben offers her an umbrella.",
+          "Sara gives advice, and Ben thanks her, as he is prepared.",
+          "Sara gives advice, and Ben says it is unnecessary."
+        ],
+        "explanation": "'You'd better + verbo' é um conselho forte baseado em uma razão (céu escuro). Ben agradece e diz que já colocou um guarda-chuva na mala, ou seja, está preparado. «Sara gives an order, and Ben ignores the weather» está errada: não é ordem e Ben não ignora o clima. «Sara gives advice, and Ben says it is unnecessary» está errada: ele agradece, não considera desnecessário. «Sara asks a favor, and Ben offers her an umbrella» está errada: Sara não pede favor, e Ben não oferece guarda-chuva a ela."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Sara: 'You'd better take an umbrella. The sky looks dark.' Ben: 'Thanks, but I've already packed one.' Which statement correctly describes the exchange?",
+          "options": [
+            "Sara gives an order, and Ben ignores the weather.",
+            "Sara asks a favor, and Ben offers her an umbrella.",
+            "Sara gives advice, and Ben thanks her, as he is prepared.",
+            "Sara gives advice, and Ben says it is unnecessary."
+          ],
+          "explanation": "“You'd better + verb” gives strong advice for a reason, in this case the dark sky. Ben says thanks and explains that he has already packed an umbrella, so he is prepared. “Sara gives an order, and Ben ignores the weather” is incorrect because Sara is not giving an order and Ben is not ignoring the weather. “Sara gives advice, and Ben says it is unnecessary” is incorrect because he thanks her and does not say the advice is unnecessary. “Sara asks a favor, and Ben offers her an umbrella” is incorrect because Sara does not ask a favor and Ben does not offer her an umbrella."
+        },
+        {
+          "locale": "es",
+          "prompt": "Sara: 'You'd better take an umbrella. The sky looks dark.' Ben: 'Thanks, but I've already packed one.' Which statement correctly describes the exchange?",
+          "options": [
+            "Sara gives an order, and Ben ignores the weather.",
+            "Sara asks a favor, and Ben offers her an umbrella.",
+            "Sara gives advice, and Ben thanks her, as he is prepared.",
+            "Sara gives advice, and Ben says it is unnecessary."
+          ],
+          "explanation": "“You'd better + verbo” expresa un consejo firme basado en una razón, en este caso el cielo oscuro. Ben le da las gracias y dice que ya guardó un paraguas en su equipaje, así que está preparado. “Sara gives an order, and Ben ignores the weather” es incorrecta porque Sara no da una orden y Ben no ignora el clima. “Sara gives advice, and Ben says it is unnecessary” es incorrecta porque él le agradece y no dice que el consejo sea innecesario. “Sara asks a favor, and Ben offers her an umbrella” es incorrecta porque Sara no pide un favor y Ben no le ofrece un paraguas."
+        }
+      ]
+    },
+    {
+      "question_id": "24db8a91-364d-d67d-84cb-70cff5e8a7bb",
+      "source_hash": "a15a1f7dd183e33c1a25327d84299253",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "ingles",
+      "family": "Linguagem funcional do dia a dia",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Mark asks: 'Would you mind opening the window?' Which answer means that the other person agrees to do it?",
+        "options": [
+          "'Yes, I do. It is too hot here.'",
+          "'Of course not. I mind it.'",
+          "'Not at all. I'll do it now.'",
+          "'Yes, I would. Please close it.'"
+        ],
+        "explanation": "'Would you mind...?' pergunta se a pessoa se importa; por isso aceitar é responder 'Not at all', que significa 'não me importo'. «'Yes, I do. It is too hot here.'» está errada: 'Yes, I do' indica que se importa. «'Yes, I would. Please close it.'» está errada: 'Yes, I would' também é recusa, e a pessoa ainda pede para fechar. «'Of course not. I mind it.'» está errada: 'Of course not' seria aceitável, mas 'I mind it' contradiz o início da frase."
+      },
+      "pedagogical_exception": "Enunciado e alternativas mantidos no idioma do exercício para preservar a avaliação de compreensão e uso. Explicação localizada integralmente, com exemplos e termos citados preservados.",
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Mark asks: 'Would you mind opening the window?' Which answer means that the other person agrees to do it?",
+          "options": [
+            "'Yes, I do. It is too hot here.'",
+            "'Of course not. I mind it.'",
+            "'Not at all. I'll do it now.'",
+            "'Yes, I would. Please close it.'"
+          ],
+          "explanation": "“Would you mind...?” asks whether the person would mind doing something. The response “Not at all” accepts by saying “I don't mind.” “Yes, I do. It is too hot here.” is incorrect because “Yes, I do” indicates that the person minds. “Yes, I would. Please close it.” is also a refusal, and the person even asks to close the window. “Of course not. I mind it.” is incorrect because “Of course not” would accept, but “I mind it” contradicts the beginning of the reply."
+        },
+        {
+          "locale": "es",
+          "prompt": "Mark asks: 'Would you mind opening the window?' Which answer means that the other person agrees to do it?",
+          "options": [
+            "'Yes, I do. It is too hot here.'",
+            "'Of course not. I mind it.'",
+            "'Not at all. I'll do it now.'",
+            "'Yes, I would. Please close it.'"
+          ],
+          "explanation": "“Would you mind...?” pregunta si algo le molestaría a la persona. La respuesta “Not at all” acepta porque significa “no me molesta”. “Yes, I do. It is too hot here.” es incorrecta porque “Yes, I do” indica que sí le molesta. “Yes, I would. Please close it.” también es un rechazo y la persona hasta pide que cierren la ventana. “Of course not. I mind it.” es incorrecta porque “Of course not” indicaría aceptación, pero “I mind it” contradice lo que dice al comienzo."
+        }
+      ]
+    }
+  ]
+}

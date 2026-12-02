@@ -1,0 +1,390 @@
+{
+  "batch_id": "work-familias-modelos",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Nove questões de raciocínio lógico com gabaritos recalculados. Itens de L018/L019 ausentes. Revisão independente pendente.",
+  "count": 9,
+  "translations_count": 18,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "1937d248-3208-301f-f0a5-9de169ecbbe2",
+      "source_hash": "f37f495acc756ae77fd251ad6be60a6e",
+      "subject": "raciocinio_logico",
+      "correct_index": 0,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "culprit_statement_counts",
+      "source": {
+        "prompt": "Uma janela do laboratório foi quebrada, e o autor é um dos quatro funcionários: Ana, Bruno, Carla ou Diego. Cada um faz uma declaração sobre o autor: Ana diz: \"Foi Diego\"; Bruno diz: \"Fui eu\"; Carla diz: \"Foi Diego\"; Diego diz: \"Foi Carla\". Sabe-se que exatamente duas das quatro declarações são verdadeiras. Quem é o autor?",
+        "options": [
+          "Diego",
+          "Bruno",
+          "Ana",
+          "Carla"
+        ],
+        "explanation": "Resolução: Para cada suspeito, conta-se quantas declarações seriam verdadeiras se ele fosse o autor: se Ana fosse a autora, nenhuma declaração seria verdadeira; se Bruno fosse o autor, seria verdadeira 1 declaração; se Carla fosse a autora, seria verdadeira 1 declaração; se Diego fosse o autor, seriam verdadeiras 2 declarações. O enunciado exige 2 declarações verdadeiras; só Diego satisfaz essa condição, logo Diego é o autor. O valor correto é Diego. Os demais valores vêm de erros comuns de raciocínio: Ana resulta de quem concluiu que nenhuma fala acusa Ana, nem a dela própria, e mesmo assim a escolheu; Bruno resulta de quem contou como verdadeira uma fala que não aponta Bruno, mas só 1 declaração o acusa; Carla resulta de quem contou como verdadeira uma fala que não aponta Carla, mas só 1 declaração a acusa. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A laboratory window was broken, and one of four employees is responsible: Ana, Bruno, Carla, or Diego. Each makes a statement about who did it: Ana says: \"It was Diego\"; Bruno says: \"It was me\"; Carla says: \"It was Diego\"; Diego says: \"It was Carla\". Exactly two of the four statements are true. Who did it?",
+          "options": [
+            "Diego",
+            "Bruno",
+            "Ana",
+            "Carla"
+          ],
+          "explanation": "Solution: For each suspect, count how many statements would be true if that person did it: if Ana did it, no statements would be true; if Bruno did it, 1 statement would be true; if Carla did it, 1 statement would be true; if Diego did it, 2 statements would be true. The question requires 2 true statements. Only Diego meets that condition, so Diego did it. The correct answer is Diego. The other answers stem from common reasoning errors: choosing Ana means choosing that person even after finding that no statement, including their own, accuses them; choosing Bruno means counting a statement that does not point to Bruno as true, even though only 1 statement accuses them; choosing Carla means counting a statement that does not point to Carla as true, even though only 1 statement accuses them. Identifying the applicable concept before proceeding helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se rompió una ventana del laboratorio, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Foi Diego\"; Bruno dice: \"Fui yo\"; Carla dice: \"Foi Diego\"; Diego dice: \"Foi Carla\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
+          "options": [
+            "Diego",
+            "Bruno",
+            "Ana",
+            "Carla"
+          ],
+          "explanation": "Resolución: Para cada sospechoso, se cuenta cuántas declaraciones serían verdaderas si esa persona lo hubiera hecho: si lo hizo Ana, ninguna declaración sería verdadera; si lo hizo Bruno, 1 declaración sería verdadera; si lo hizo Carla, 1 declaración sería verdadera; si lo hizo Diego, 2 declaraciones serían verdaderas. El enunciado exige 2 declaraciones verdaderas. Solo Diego cumple esa condición, así que Diego lo hizo. La respuesta correcta es Diego. Las demás respuestas se deben a errores comunes de razonamiento: elegir a Ana supone escoger a esa persona aun después de comprobar que ninguna declaración, ni siquiera la suya, la acusa; elegir a Bruno supone contar como verdadera una declaración que no señala a Bruno, a quien solo acusa 1 declaración; elegir a Carla supone contar como verdadera una declaración que no señala a Carla, a quien solo acusa 1 declaración. Identificar qué concepto se aplica antes de proceder ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "37f18908-d76f-9040-35b7-437b2eed289b",
+      "source_hash": "49171aed08756dd6c930b7fddc86141c",
+      "subject": "raciocinio_logico",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "culprit_statement_counts",
+      "source": {
+        "prompt": "Um bolo desapareceu da copa do escritório, e o autor é um dos quatro funcionários: Ana, Bruno, Carla ou Diego. Cada um faz uma declaração sobre o autor: Ana diz: \"Fui eu\"; Bruno diz: \"Foi Carla\"; Carla diz: \"Foi Bruno\"; Diego diz: \"Foi Ana\". Sabe-se que exatamente duas das quatro declarações são verdadeiras. Quem é o autor?",
+        "options": [
+          "Diego",
+          "Ana",
+          "Bruno",
+          "Carla"
+        ],
+        "explanation": "Resolução: Para cada suspeito, conta-se quantas declarações seriam verdadeiras se ele fosse o autor: se Ana fosse a autora, seriam verdadeiras 2 declarações; se Bruno fosse o autor, seria verdadeira 1 declaração; se Carla fosse a autora, seria verdadeira 1 declaração; se Diego fosse o autor, nenhuma declaração seria verdadeira. O enunciado exige 2 declarações verdadeiras; só Ana satisfaz essa condição, logo Ana é a autora. O valor correto é Ana. Os demais valores vêm de erros comuns de raciocínio: Bruno resulta de quem contou como verdadeira uma fala que não aponta Bruno, mas só 1 declaração o acusa; Carla resulta de quem contou como verdadeira uma fala que não aponta Carla, mas só 1 declaração a acusa; Diego resulta de quem concluiu que nenhuma fala acusa Diego, nem a dele própria, e mesmo assim o escolheu. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A cake disappeared from the office break room, and one of four employees is responsible: Ana, Bruno, Carla, or Diego. Each makes a statement about who did it: Ana says: \"It was me\"; Bruno says: \"It was Carla\"; Carla says: \"It was Bruno\"; Diego says: \"It was Ana\". Exactly two of the four statements are true. Who did it?",
+          "options": [
+            "Diego",
+            "Ana",
+            "Bruno",
+            "Carla"
+          ],
+          "explanation": "Solution: For each suspect, count how many statements would be true if that person did it: if Ana did it, 2 statements would be true; if Bruno did it, 1 statement would be true; if Carla did it, 1 statement would be true; if Diego did it, no statements would be true. The question requires 2 true statements. Only Ana meets that condition, so Ana did it. The correct answer is Ana. The other answers stem from common reasoning errors: choosing Bruno means counting a statement that does not point to Bruno as true, even though only 1 statement accuses them; choosing Carla means counting a statement that does not point to Carla as true, even though only 1 statement accuses them; choosing Diego means choosing that person even after finding that no statement, including their own, accuses them. Identifying the applicable concept before proceeding helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Desapareció un pastel de la sala de descanso de la oficina, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Fui yo\"; Bruno dice: \"Foi Carla\"; Carla dice: \"Foi Bruno\"; Diego dice: \"Foi Ana\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
+          "options": [
+            "Diego",
+            "Ana",
+            "Bruno",
+            "Carla"
+          ],
+          "explanation": "Resolución: Para cada sospechoso, se cuenta cuántas declaraciones serían verdaderas si esa persona lo hubiera hecho: si lo hizo Ana, 2 declaraciones serían verdaderas; si lo hizo Bruno, 1 declaración sería verdadera; si lo hizo Carla, 1 declaración sería verdadera; si lo hizo Diego, ninguna declaración sería verdadera. El enunciado exige 2 declaraciones verdaderas. Solo Ana cumple esa condición, así que Ana lo hizo. La respuesta correcta es Ana. Las demás respuestas se deben a errores comunes de razonamiento: elegir a Bruno supone contar como verdadera una declaración que no señala a Bruno, a quien solo acusa 1 declaración; elegir a Carla supone contar como verdadera una declaración que no señala a Carla, a quien solo acusa 1 declaración; elegir a Diego supone escoger a esa persona aun después de comprobar que ninguna declaración, ni siquiera la suya, la acusa. Identificar qué concepto se aplica antes de proceder ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "444486c5-4d80-3ce3-996f-54696ee14b59",
+      "source_hash": "d15670542f032817f7b4408632039158",
+      "subject": "raciocinio_logico",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "culprit_statement_counts",
+      "source": {
+        "prompt": "Um arquivo sigiloso foi apagado do servidor da empresa, e o autor é um dos quatro funcionários: Ana, Bruno, Carla ou Diego. Cada um faz uma declaração sobre o autor: Ana diz: \"Foi Carla\"; Bruno diz: \"Fui eu\"; Carla diz: \"Foi Diego\"; Diego diz: \"Foi Bruno\". Sabe-se que exatamente duas das quatro declarações são verdadeiras. Quem é o autor?",
+        "options": [
+          "Carla",
+          "Bruno",
+          "Ana",
+          "Diego"
+        ],
+        "explanation": "Resolução: Para cada suspeito, conta-se quantas declarações seriam verdadeiras se ele fosse o autor: se Ana fosse a autora, nenhuma declaração seria verdadeira; se Bruno fosse o autor, seriam verdadeiras 2 declarações; se Carla fosse a autora, seria verdadeira 1 declaração; se Diego fosse o autor, seria verdadeira 1 declaração. O enunciado exige 2 declarações verdadeiras; só Bruno satisfaz essa condição, logo Bruno é o autor. O valor correto é Bruno. Os demais valores vêm de erros comuns de raciocínio: Ana resulta de quem concluiu que nenhuma fala acusa Ana, nem a dela própria, e mesmo assim a escolheu; Carla resulta de quem contou como verdadeira uma fala que não aponta Carla, mas só 1 declaração a acusa; Diego resulta de quem contou como verdadeira uma fala que não aponta Diego, mas só 1 declaração o acusa. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A confidential file was deleted from the company's server, and one of four employees is responsible: Ana, Bruno, Carla, or Diego. Each makes a statement about who did it: Ana says: \"It was Carla\"; Bruno says: \"It was me\"; Carla says: \"It was Diego\"; Diego says: \"It was Bruno\". Exactly two of the four statements are true. Who did it?",
+          "options": [
+            "Carla",
+            "Bruno",
+            "Ana",
+            "Diego"
+          ],
+          "explanation": "Solution: For each suspect, count how many statements would be true if that person did it: if Ana did it, no statements would be true; if Bruno did it, 2 statements would be true; if Carla did it, 1 statement would be true; if Diego did it, 1 statement would be true. The question requires 2 true statements. Only Bruno meets that condition, so Bruno did it. The correct answer is Bruno. The other answers stem from common reasoning errors: choosing Ana means choosing that person even after finding that no statement, including their own, accuses them; choosing Carla means counting a statement that does not point to Carla as true, even though only 1 statement accuses them; choosing Diego means counting a statement that does not point to Diego as true, even though only 1 statement accuses them. Identifying the applicable concept before proceeding helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se borró un archivo confidencial del servidor de la empresa, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Foi Carla\"; Bruno dice: \"Fui yo\"; Carla dice: \"Foi Diego\"; Diego dice: \"Foi Bruno\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
+          "options": [
+            "Carla",
+            "Bruno",
+            "Ana",
+            "Diego"
+          ],
+          "explanation": "Resolución: Para cada sospechoso, se cuenta cuántas declaraciones serían verdaderas si esa persona lo hubiera hecho: si lo hizo Ana, ninguna declaración sería verdadera; si lo hizo Bruno, 2 declaraciones serían verdaderas; si lo hizo Carla, 1 declaración sería verdadera; si lo hizo Diego, 1 declaración sería verdadera. El enunciado exige 2 declaraciones verdaderas. Solo Bruno cumple esa condición, así que Bruno lo hizo. La respuesta correcta es Bruno. Las demás respuestas se deben a errores comunes de razonamiento: elegir a Ana supone escoger a esa persona aun después de comprobar que ninguna declaración, ni siquiera la suya, la acusa; elegir a Carla supone contar como verdadera una declaración que no señala a Carla, a quien solo acusa 1 declaración; elegir a Diego supone contar como verdadera una declaración que no señala a Diego, a quien solo acusa 1 declaración. Identificar qué concepto se aplica antes de proceder ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "718fa51b-159b-51a4-c995-f6bcdbe1f9ad",
+      "source_hash": "fe495e22b22b9e232d648e73f89bc347",
+      "subject": "raciocinio_logico",
+      "correct_index": 0,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "culprit_statement_counts",
+      "source": {
+        "prompt": "Uma janela do laboratório foi quebrada, e o autor é um dos quatro funcionários: Ana, Bruno, Carla ou Diego. Cada um faz uma declaração sobre o autor: Ana diz: \"Foi Bruno\"; Bruno diz: \"Foi Ana\"; Carla diz: \"Foi Diego\"; Diego diz: \"Fui eu\". Sabe-se que exatamente duas das quatro declarações são verdadeiras. Quem é o autor?",
+        "options": [
+          "Diego",
+          "Bruno",
+          "Ana",
+          "Carla"
+        ],
+        "explanation": "Resolução: Para cada suspeito, conta-se quantas declarações seriam verdadeiras se ele fosse o autor: se Ana fosse a autora, seria verdadeira 1 declaração; se Bruno fosse o autor, seria verdadeira 1 declaração; se Carla fosse a autora, nenhuma declaração seria verdadeira; se Diego fosse o autor, seriam verdadeiras 2 declarações. O enunciado exige 2 declarações verdadeiras; só Diego satisfaz essa condição, logo Diego é o autor. O valor correto é Diego. Os demais valores vêm de erros comuns de raciocínio: Ana resulta de quem contou como verdadeira uma fala que não aponta Ana, mas só 1 declaração a acusa; Bruno resulta de quem contou como verdadeira uma fala que não aponta Bruno, mas só 1 declaração o acusa; Carla resulta de quem concluiu que nenhuma fala acusa Carla, nem a dela própria, e mesmo assim a escolheu. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A laboratory window was broken, and one of four employees is responsible: Ana, Bruno, Carla, or Diego. Each makes a statement about who did it: Ana says: \"It was Bruno\"; Bruno says: \"It was Ana\"; Carla says: \"It was Diego\"; Diego says: \"It was me\". Exactly two of the four statements are true. Who did it?",
+          "options": [
+            "Diego",
+            "Bruno",
+            "Ana",
+            "Carla"
+          ],
+          "explanation": "Solution: For each suspect, count how many statements would be true if that person did it: if Ana did it, 1 statement would be true; if Bruno did it, 1 statement would be true; if Carla did it, no statements would be true; if Diego did it, 2 statements would be true. The question requires 2 true statements. Only Diego meets that condition, so Diego did it. The correct answer is Diego. The other answers stem from common reasoning errors: choosing Ana means counting a statement that does not point to Ana as true, even though only 1 statement accuses them; choosing Bruno means counting a statement that does not point to Bruno as true, even though only 1 statement accuses them; choosing Carla means choosing that person even after finding that no statement, including their own, accuses them. Identifying the applicable concept before proceeding helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se rompió una ventana del laboratorio, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Foi Bruno\"; Bruno dice: \"Foi Ana\"; Carla dice: \"Foi Diego\"; Diego dice: \"Fui yo\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
+          "options": [
+            "Diego",
+            "Bruno",
+            "Ana",
+            "Carla"
+          ],
+          "explanation": "Resolución: Para cada sospechoso, se cuenta cuántas declaraciones serían verdaderas si esa persona lo hubiera hecho: si lo hizo Ana, 1 declaración sería verdadera; si lo hizo Bruno, 1 declaración sería verdadera; si lo hizo Carla, ninguna declaración sería verdadera; si lo hizo Diego, 2 declaraciones serían verdaderas. El enunciado exige 2 declaraciones verdaderas. Solo Diego cumple esa condición, así que Diego lo hizo. La respuesta correcta es Diego. Las demás respuestas se deben a errores comunes de razonamiento: elegir a Ana supone contar como verdadera una declaración que no señala a Ana, a quien solo acusa 1 declaración; elegir a Bruno supone contar como verdadera una declaración que no señala a Bruno, a quien solo acusa 1 declaración; elegir a Carla supone escoger a esa persona aun después de comprobar que ninguna declaración, ni siquiera la suya, la acusa. Identificar qué concepto se aplica antes de proceder ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "86eae7df-e6b9-1369-4854-022fc315f08c",
+      "source_hash": "5f759e11f11cb0480659564b0fc56592",
+      "subject": "raciocinio_logico",
+      "correct_index": 0,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "culprit_statement_counts",
+      "source": {
+        "prompt": "Um bolo desapareceu da copa do escritório, e o autor é um dos quatro funcionários: Ana, Bruno, Carla ou Diego. Cada um faz uma declaração sobre o autor: Ana diz: \"Foi Bruno\"; Bruno diz: \"Fui eu\"; Carla diz: \"Fui eu\"; Diego diz: \"Fui eu\". Sabe-se que exatamente duas das quatro declarações são verdadeiras. Quem é o autor?",
+        "options": [
+          "Bruno",
+          "Carla",
+          "Ana",
+          "Diego"
+        ],
+        "explanation": "Resolução: Para cada suspeito, conta-se quantas declarações seriam verdadeiras se ele fosse o autor: se Ana fosse a autora, nenhuma declaração seria verdadeira; se Bruno fosse o autor, seriam verdadeiras 2 declarações; se Carla fosse a autora, seria verdadeira 1 declaração; se Diego fosse o autor, seria verdadeira 1 declaração. O enunciado exige 2 declarações verdadeiras; só Bruno satisfaz essa condição, logo Bruno é o autor. O valor correto é Bruno. Os demais valores vêm de erros comuns de raciocínio: Ana resulta de quem concluiu que nenhuma fala acusa Ana, nem a dela própria, e mesmo assim a escolheu; Carla resulta de quem contou como verdadeira uma fala que não aponta Carla, mas só 1 declaração a acusa; Diego resulta de quem contou como verdadeira uma fala que não aponta Diego, mas só 1 declaração o acusa. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A cake disappeared from the office break room, and one of four employees is responsible: Ana, Bruno, Carla, or Diego. Each makes a statement about who did it: Ana says: \"It was Bruno\"; Bruno says: \"It was me\"; Carla says: \"It was me\"; Diego says: \"It was me\". Exactly two of the four statements are true. Who did it?",
+          "options": [
+            "Bruno",
+            "Carla",
+            "Ana",
+            "Diego"
+          ],
+          "explanation": "Solution: For each suspect, count how many statements would be true if that person did it: if Ana did it, no statements would be true; if Bruno did it, 2 statements would be true; if Carla did it, 1 statement would be true; if Diego did it, 1 statement would be true. The question requires 2 true statements. Only Bruno meets that condition, so Bruno did it. The correct answer is Bruno. The other answers stem from common reasoning errors: choosing Ana means choosing that person even after finding that no statement, including their own, accuses them; choosing Carla means counting a statement that does not point to Carla as true, even though only 1 statement accuses them; choosing Diego means counting a statement that does not point to Diego as true, even though only 1 statement accuses them. Identifying the applicable concept before proceeding helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Desapareció un pastel de la sala de descanso de la oficina, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Foi Bruno\"; Bruno dice: \"Fui yo\"; Carla dice: \"Fui yo\"; Diego dice: \"Fui yo\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
+          "options": [
+            "Bruno",
+            "Carla",
+            "Ana",
+            "Diego"
+          ],
+          "explanation": "Resolución: Para cada sospechoso, se cuenta cuántas declaraciones serían verdaderas si esa persona lo hubiera hecho: si lo hizo Ana, ninguna declaración sería verdadera; si lo hizo Bruno, 2 declaraciones serían verdaderas; si lo hizo Carla, 1 declaración sería verdadera; si lo hizo Diego, 1 declaración sería verdadera. El enunciado exige 2 declaraciones verdaderas. Solo Bruno cumple esa condición, así que Bruno lo hizo. La respuesta correcta es Bruno. Las demás respuestas se deben a errores comunes de razonamiento: elegir a Ana supone escoger a esa persona aun después de comprobar que ninguna declaración, ni siquiera la suya, la acusa; elegir a Carla supone contar como verdadera una declaración que no señala a Carla, a quien solo acusa 1 declaración; elegir a Diego supone contar como verdadera una declaración que no señala a Diego, a quien solo acusa 1 declaración. Identificar qué concepto se aplica antes de proceder ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "fdca9601-46dc-ebc7-a744-2a04a3f96567",
+      "source_hash": "41783815afef7817942d2d3a073a5394",
+      "subject": "raciocinio_logico",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "culprit_statement_counts",
+      "source": {
+        "prompt": "Um arquivo sigiloso foi apagado do servidor da empresa, e o autor é um dos quatro funcionários: Ana, Bruno, Carla ou Diego. Cada um faz uma declaração sobre o autor: Ana diz: \"Foi Bruno\"; Bruno diz: \"Foi Carla\"; Carla diz: \"Foi Ana\"; Diego diz: \"Foi Ana\". Sabe-se que exatamente duas das quatro declarações são verdadeiras. Quem é o autor?",
+        "options": [
+          "Carla",
+          "Ana",
+          "Diego",
+          "Bruno"
+        ],
+        "explanation": "Resolução: Para cada suspeito, conta-se quantas declarações seriam verdadeiras se ele fosse o autor: se Ana fosse a autora, seriam verdadeiras 2 declarações; se Bruno fosse o autor, seria verdadeira 1 declaração; se Carla fosse a autora, seria verdadeira 1 declaração; se Diego fosse o autor, nenhuma declaração seria verdadeira. O enunciado exige 2 declarações verdadeiras; só Ana satisfaz essa condição, logo Ana é a autora. O valor correto é Ana. Os demais valores vêm de erros comuns de raciocínio: Bruno resulta de quem contou como verdadeira uma fala que não aponta Bruno, mas só 1 declaração o acusa; Carla resulta de quem contou como verdadeira uma fala que não aponta Carla, mas só 1 declaração a acusa; Diego resulta de quem concluiu que nenhuma fala acusa Diego, nem a dele própria, e mesmo assim o escolheu. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A confidential file was deleted from the company's server, and one of four employees is responsible: Ana, Bruno, Carla, or Diego. Each makes a statement about who did it: Ana says: \"It was Bruno\"; Bruno says: \"It was Carla\"; Carla says: \"It was Ana\"; Diego says: \"It was Ana\". Exactly two of the four statements are true. Who did it?",
+          "options": [
+            "Carla",
+            "Ana",
+            "Diego",
+            "Bruno"
+          ],
+          "explanation": "Solution: For each suspect, count how many statements would be true if that person did it: if Ana did it, 2 statements would be true; if Bruno did it, 1 statement would be true; if Carla did it, 1 statement would be true; if Diego did it, no statements would be true. The question requires 2 true statements. Only Ana meets that condition, so Ana did it. The correct answer is Ana. The other answers stem from common reasoning errors: choosing Bruno means counting a statement that does not point to Bruno as true, even though only 1 statement accuses them; choosing Carla means counting a statement that does not point to Carla as true, even though only 1 statement accuses them; choosing Diego means choosing that person even after finding that no statement, including their own, accuses them. Identifying the applicable concept before proceeding helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se borró un archivo confidencial del servidor de la empresa, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Foi Bruno\"; Bruno dice: \"Foi Carla\"; Carla dice: \"Foi Ana\"; Diego dice: \"Foi Ana\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
+          "options": [
+            "Carla",
+            "Ana",
+            "Diego",
+            "Bruno"
+          ],
+          "explanation": "Resolución: Para cada sospechoso, se cuenta cuántas declaraciones serían verdaderas si esa persona lo hubiera hecho: si lo hizo Ana, 2 declaraciones serían verdaderas; si lo hizo Bruno, 1 declaración sería verdadera; si lo hizo Carla, 1 declaración sería verdadera; si lo hizo Diego, ninguna declaración sería verdadera. El enunciado exige 2 declaraciones verdaderas. Solo Ana cumple esa condición, así que Ana lo hizo. La respuesta correcta es Ana. Las demás respuestas se deben a errores comunes de razonamiento: elegir a Bruno supone contar como verdadera una declaración que no señala a Bruno, a quien solo acusa 1 declaración; elegir a Carla supone contar como verdadera una declaración que no señala a Carla, a quien solo acusa 1 declaración; elegir a Diego supone escoger a esa persona aun después de comprobar que ninguna declaración, ni siquiera la suya, la acusa. Identificar qué concepto se aplica antes de proceder ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "a4e11c54-bc7f-84f1-8ead-5902db65fa21",
+      "source_hash": "ded36791029e9c19ad63477bf7733dbb",
+      "subject": "raciocinio_logico",
+      "correct_index": 2,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "culprit_statement_counts",
+      "source": {
+        "prompt": "Um bolo desapareceu da copa do escritório, e o autor é um dos quatro funcionários: Ana, Bruno, Carla ou Diego. Cada um faz uma declaração sobre o autor: Ana diz: \"Foi Carla\"; Bruno diz: \"Foi Diego\"; Carla diz: \"Foi Diego\"; Diego diz: \"Foi Bruno\". Sabe-se que exatamente duas das quatro declarações são verdadeiras. Quem é o autor?",
+        "options": [
+          "Carla",
+          "Ana",
+          "Diego",
+          "Bruno"
+        ],
+        "explanation": "Resolução: Para cada suspeito, conta-se quantas declarações seriam verdadeiras se ele fosse o autor: se Ana fosse a autora, nenhuma declaração seria verdadeira; se Bruno fosse o autor, seria verdadeira 1 declaração; se Carla fosse a autora, seria verdadeira 1 declaração; se Diego fosse o autor, seriam verdadeiras 2 declarações. O enunciado exige 2 declarações verdadeiras; só Diego satisfaz essa condição, logo Diego é o autor. O valor correto é Diego. Os demais valores vêm de erros comuns de raciocínio: Ana resulta de quem concluiu que nenhuma fala acusa Ana, nem a dela própria, e mesmo assim a escolheu; Bruno resulta de quem contou como verdadeira uma fala que não aponta Bruno, mas só 1 declaração o acusa; Carla resulta de quem contou como verdadeira uma fala que não aponta Carla, mas só 1 declaração a acusa. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A cake disappeared from the office break room, and one of four employees is responsible: Ana, Bruno, Carla, or Diego. Each makes a statement about who did it: Ana says: \"It was Carla\"; Bruno says: \"It was Diego\"; Carla says: \"It was Diego\"; Diego says: \"It was Bruno\". Exactly two of the four statements are true. Who did it?",
+          "options": [
+            "Carla",
+            "Ana",
+            "Diego",
+            "Bruno"
+          ],
+          "explanation": "Solution: For each suspect, count how many statements would be true if that person did it: if Ana did it, no statements would be true; if Bruno did it, 1 statement would be true; if Carla did it, 1 statement would be true; if Diego did it, 2 statements would be true. The question requires 2 true statements. Only Diego meets that condition, so Diego did it. The correct answer is Diego. The other answers stem from common reasoning errors: choosing Ana means choosing that person even after finding that no statement, including their own, accuses them; choosing Bruno means counting a statement that does not point to Bruno as true, even though only 1 statement accuses them; choosing Carla means counting a statement that does not point to Carla as true, even though only 1 statement accuses them. Identifying the applicable concept before proceeding helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Desapareció un pastel de la sala de descanso de la oficina, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Foi Carla\"; Bruno dice: \"Foi Diego\"; Carla dice: \"Foi Diego\"; Diego dice: \"Foi Bruno\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
+          "options": [
+            "Carla",
+            "Ana",
+            "Diego",
+            "Bruno"
+          ],
+          "explanation": "Resolución: Para cada sospechoso, se cuenta cuántas declaraciones serían verdaderas si esa persona lo hubiera hecho: si lo hizo Ana, ninguna declaración sería verdadera; si lo hizo Bruno, 1 declaración sería verdadera; si lo hizo Carla, 1 declaración sería verdadera; si lo hizo Diego, 2 declaraciones serían verdaderas. El enunciado exige 2 declaraciones verdaderas. Solo Diego cumple esa condición, así que Diego lo hizo. La respuesta correcta es Diego. Las demás respuestas se deben a errores comunes de razonamiento: elegir a Ana supone escoger a esa persona aun después de comprobar que ninguna declaración, ni siquiera la suya, la acusa; elegir a Bruno supone contar como verdadera una declaración que no señala a Bruno, a quien solo acusa 1 declaración; elegir a Carla supone contar como verdadera una declaración que no señala a Carla, a quien solo acusa 1 declaración. Identificar qué concepto se aplica antes de proceder ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "b65db1d1-8e3a-09f2-68e7-70d4110bb5cd",
+      "source_hash": "7bb7693b94c72b33170b609cd502f6ef",
+      "subject": "raciocinio_logico",
+      "correct_index": 2,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "culprit_statement_counts",
+      "source": {
+        "prompt": "Uma janela do laboratório foi quebrada, e o autor é um dos quatro funcionários: Ana, Bruno, Carla ou Diego. Cada um faz uma declaração sobre o autor: Ana diz: \"Fui eu\"; Bruno diz: \"Foi Diego\"; Carla diz: \"Foi Ana\"; Diego diz: \"Foi Bruno\". Sabe-se que exatamente duas das quatro declarações são verdadeiras. Quem é o autor?",
+        "options": [
+          "Diego",
+          "Bruno",
+          "Ana",
+          "Carla"
+        ],
+        "explanation": "Resolução: Para cada suspeito, conta-se quantas declarações seriam verdadeiras se ele fosse o autor: se Ana fosse a autora, seriam verdadeiras 2 declarações; se Bruno fosse o autor, seria verdadeira 1 declaração; se Carla fosse a autora, nenhuma declaração seria verdadeira; se Diego fosse o autor, seria verdadeira 1 declaração. O enunciado exige 2 declarações verdadeiras; só Ana satisfaz essa condição, logo Ana é a autora. O valor correto é Ana. Os demais valores vêm de erros comuns de raciocínio: Bruno resulta de quem contou como verdadeira uma fala que não aponta Bruno, mas só 1 declaração o acusa; Carla resulta de quem concluiu que nenhuma fala acusa Carla, nem a dela própria, e mesmo assim a escolheu; Diego resulta de quem contou como verdadeira uma fala que não aponta Diego, mas só 1 declaração o acusa. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A laboratory window was broken, and one of four employees is responsible: Ana, Bruno, Carla, or Diego. Each makes a statement about who did it: Ana says: \"It was me\"; Bruno says: \"It was Diego\"; Carla says: \"It was Ana\"; Diego says: \"It was Bruno\". Exactly two of the four statements are true. Who did it?",
+          "options": [
+            "Diego",
+            "Bruno",
+            "Ana",
+            "Carla"
+          ],
+          "explanation": "Solution: For each suspect, count how many statements would be true if that person did it: if Ana did it, 2 statements would be true; if Bruno did it, 1 statement would be true; if Carla did it, no statements would be true; if Diego did it, 1 statement would be true. The question requires 2 true statements. Only Ana meets that condition, so Ana did it. The correct answer is Ana. The other answers stem from common reasoning errors: choosing Bruno means counting a statement that does not point to Bruno as true, even though only 1 statement accuses them; choosing Carla means choosing that person even after finding that no statement, including their own, accuses them; choosing Diego means counting a statement that does not point to Diego as true, even though only 1 statement accuses them. Identifying the applicable concept before proceeding helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se rompió una ventana del laboratorio, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Fui yo\"; Bruno dice: \"Foi Diego\"; Carla dice: \"Foi Ana\"; Diego dice: \"Foi Bruno\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
+          "options": [
+            "Diego",
+            "Bruno",
+            "Ana",
+            "Carla"
+          ],
+          "explanation": "Resolución: Para cada sospechoso, se cuenta cuántas declaraciones serían verdaderas si esa persona lo hubiera hecho: si lo hizo Ana, 2 declaraciones serían verdaderas; si lo hizo Bruno, 1 declaración sería verdadera; si lo hizo Carla, ninguna declaración sería verdadera; si lo hizo Diego, 1 declaración sería verdadera. El enunciado exige 2 declaraciones verdaderas. Solo Ana cumple esa condición, así que Ana lo hizo. La respuesta correcta es Ana. Las demás respuestas se deben a errores comunes de razonamiento: elegir a Bruno supone contar como verdadera una declaración que no señala a Bruno, a quien solo acusa 1 declaración; elegir a Carla supone escoger a esa persona aun después de comprobar que ninguna declaración, ni siquiera la suya, la acusa; elegir a Diego supone contar como verdadera una declaración que no señala a Diego, a quien solo acusa 1 declaración. Identificar qué concepto se aplica antes de proceder ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "edbfc560-58cf-b11b-cc32-00ba21b5ce5b",
+      "source_hash": "256c28ed4dd940807d1da3f6cbc67f4e",
+      "subject": "raciocinio_logico",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "culprit_statement_counts",
+      "source": {
+        "prompt": "Um arquivo sigiloso foi apagado do servidor da empresa, e o autor é um dos quatro funcionários: Ana, Bruno, Carla ou Diego. Cada um faz uma declaração sobre o autor: Ana diz: \"Fui eu\"; Bruno diz: \"Foi Diego\"; Carla diz: \"Fui eu\"; Diego diz: \"Foi Carla\". Sabe-se que exatamente duas das quatro declarações são verdadeiras. Quem é o autor?",
+        "options": [
+          "Bruno",
+          "Carla",
+          "Diego",
+          "Ana"
+        ],
+        "explanation": "Resolução: Para cada suspeito, conta-se quantas declarações seriam verdadeiras se ele fosse o autor: se Ana fosse a autora, seria verdadeira 1 declaração; se Bruno fosse o autor, nenhuma declaração seria verdadeira; se Carla fosse a autora, seriam verdadeiras 2 declarações; se Diego fosse o autor, seria verdadeira 1 declaração. O enunciado exige 2 declarações verdadeiras; só Carla satisfaz essa condição, logo Carla é a autora. O valor correto é Carla. Os demais valores vêm de erros comuns de raciocínio: Ana resulta de quem contou como verdadeira uma fala que não aponta Ana, mas só 1 declaração a acusa; Bruno resulta de quem concluiu que nenhuma fala acusa Bruno, nem a dele própria, e mesmo assim o escolheu; Diego resulta de quem contou como verdadeira uma fala que não aponta Diego, mas só 1 declaração o acusa. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A confidential file was deleted from the company's server, and one of four employees is responsible: Ana, Bruno, Carla, or Diego. Each makes a statement about who did it: Ana says: \"It was me\"; Bruno says: \"It was Diego\"; Carla says: \"It was me\"; Diego says: \"It was Carla\". Exactly two of the four statements are true. Who did it?",
+          "options": [
+            "Bruno",
+            "Carla",
+            "Diego",
+            "Ana"
+          ],
+          "explanation": "Solution: For each suspect, count how many statements would be true if that person did it: if Ana did it, 1 statement would be true; if Bruno did it, no statements would be true; if Carla did it, 2 statements would be true; if Diego did it, 1 statement would be true. The question requires 2 true statements. Only Carla meets that condition, so Carla did it. The correct answer is Carla. The other answers stem from common reasoning errors: choosing Ana means counting a statement that does not point to Ana as true, even though only 1 statement accuses them; choosing Bruno means choosing that person even after finding that no statement, including their own, accuses them; choosing Diego means counting a statement that does not point to Diego as true, even though only 1 statement accuses them. Identifying the applicable concept before proceeding helps avoid these errors."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se borró un archivo confidencial del servidor de la empresa, y la persona responsable es uno de estos cuatro empleados: Ana, Bruno, Carla o Diego. Cada uno hace una declaración sobre quién lo hizo: Ana dice: \"Fui yo\"; Bruno dice: \"Foi Diego\"; Carla dice: \"Fui yo\"; Diego dice: \"Foi Carla\". Se sabe que exactamente dos de las cuatro declaraciones son verdaderas. ¿Quién lo hizo?",
+          "options": [
+            "Bruno",
+            "Carla",
+            "Diego",
+            "Ana"
+          ],
+          "explanation": "Resolución: Para cada sospechoso, se cuenta cuántas declaraciones serían verdaderas si esa persona lo hubiera hecho: si lo hizo Ana, 1 declaración sería verdadera; si lo hizo Bruno, ninguna declaración sería verdadera; si lo hizo Carla, 2 declaraciones serían verdaderas; si lo hizo Diego, 1 declaración sería verdadera. El enunciado exige 2 declaraciones verdaderas. Solo Carla cumple esa condición, así que Carla lo hizo. La respuesta correcta es Carla. Las demás respuestas se deben a errores comunes de razonamiento: elegir a Ana supone contar como verdadera una declaración que no señala a Ana, a quien solo acusa 1 declaración; elegir a Bruno supone escoger a esa persona aun después de comprobar que ninguna declaración, ni siquiera la suya, la acusa; elegir a Diego supone contar como verdadera una declaración que no señala a Diego, a quien solo acusa 1 declaración. Identificar qué concepto se aplica antes de proceder ayuda a evitar estos errores."
+        }
+      ]
+    }
+  ]
+}

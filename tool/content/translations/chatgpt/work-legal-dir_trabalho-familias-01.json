@@ -1,0 +1,600 @@
+{
+  "batch_id": "work-legal-dir_trabalho-familias-01",
+  "status": "prepared_self_reviewed",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Tradução ChatGPT EN/ES com conferência de fonte, estrutura, ordem, gabarito e valores. Revisão linguística independente pendente.",
+  "count": 14,
+  "translations_count": 28,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "184430ba-9005-f71d-31f4-6948e1c8a3f8",
+      "source_hash": "e00ac6777ae6c3f29a791411d1e7bd69",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "clt_ferias",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma costureira completou 12 meses de contrato, com 18 faltas injustificadas ao serviço no período aquisitivo (sem ausências justificadas ou abonadas), salário fixo de R$ 2.400 e nenhuma verba variável. Segundo a CLT, a quantos dias corridos de férias tem direito?",
+        "options": [
+          "27 dias",
+          "36 dias",
+          "30 dias",
+          "18 dias"
+        ],
+        "explanation": "Resolução: CLT, art. 130 (computam-se só as faltas injustificadas, art. 131): com 18 falta(s) injustificada(s), 18 dias corridos de férias. O valor correto é 18 dias. Os demais valores vêm de erros comuns de raciocínio: 36 dias resulta de quem somou as faltas aos dias de férias; 30 dias resulta de quem ignorou as faltas e manteve os 30 dias; 27 dias resulta de quem acrescentou 50% aos dias de férias. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A seamstress completed 12 months under an employment contract, with 18 unexcused absences during the qualifying period (no excused or otherwise waived absences), a fixed salary of R$ 2,400, and no variable pay. Under the CLT, how many calendar days of vacation is the employee entitled to?",
+          "options": [
+            "27 days",
+            "36 days",
+            "30 days",
+            "18 days"
+          ],
+          "explanation": "Solution: Under art. 130 of the CLT (only unexcused absences count, as per art. 131), 18 unexcused absences give an entitlement of 18 calendar days of vacation. The correct value is 18 days. The other values reflect common reasoning errors: 36 days is the result of someone who added the absences to the vacation days; 30 days is the result of someone who ignored the absences and kept the 30 days; 27 days is the result of someone who added 50% to the vacation days. Checking which rule applies before starting the calculation helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una costurera cumplió 12 meses de contrato, con 18 ausencias injustificadas durante el período de devengo (sin ausencias justificadas ni dispensadas), un salario fijo de R$ 2.400 y sin remuneración variable. Según la CLT, ¿a cuántos días naturales de vacaciones tiene derecho?",
+          "options": [
+            "27 días",
+            "36 días",
+            "30 días",
+            "18 días"
+          ],
+          "explanation": "Resolución: Según el art. 130 de la CLT (solo se computan las ausencias injustificadas, conforme al art. 131), 18 ausencias injustificadas dan derecho a 18 días naturales de vacaciones. El valor correcto es 18 días. Los demás valores proceden de errores de razonamiento frecuentes: 36 días resulta de quien sumó las ausencias a los días de vacaciones; 30 días resulta de quien ignoró las ausencias y mantuvo los 30 días; 27 días resulta de quien aumentó en un 50% los días de vacaciones. Comprobar qué regla se aplica antes de hacer el cálculo ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "3fca24b6-8e50-2649-0f56-f460cc0b3dc3",
+      "source_hash": "5b27ef23283ec02628d5629ef54d91d3",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "clt_ferias",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma empregada completou 12 meses de contrato, com 16 faltas injustificadas ao serviço no período aquisitivo (sem ausências justificadas ou abonadas), salário fixo de R$ 3.300 e nenhuma verba variável. Segundo a CLT, a quantos dias corridos de férias tem direito?",
+        "options": [
+          "2 dias",
+          "12 dias",
+          "27 dias",
+          "18 dias"
+        ],
+        "explanation": "Resolução: CLT, art. 130 (computam-se só as faltas injustificadas, art. 131): com 16 falta(s) injustificada(s), 18 dias corridos de férias. O valor correto é 18 dias. Os demais valores vêm de erros comuns de raciocínio: 2 dias resulta de quem descontou as faltas dos dias de férias (vedado pelo art. 130, §1º); 12 dias resulta de quem aplicou a faixa mínima de 12 dias; 27 dias resulta de quem acrescentou 50% aos dias de férias. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An employee completed 12 months under an employment contract, with 16 unexcused absences during the qualifying period (no excused or otherwise waived absences), a fixed salary of R$ 3,300, and no variable pay. Under the CLT, how many calendar days of vacation is the employee entitled to?",
+          "options": [
+            "2 days",
+            "12 days",
+            "27 days",
+            "18 days"
+          ],
+          "explanation": "Solution: Under art. 130 of the CLT (only unexcused absences count, as per art. 131), 16 unexcused absences give an entitlement of 18 calendar days of vacation. The correct value is 18 days. The other values reflect common reasoning errors: 2 days is the result of someone who deducted the absences from the vacation days, which art. 130, §1, prohibits; 12 days is the result of someone who applied the minimum bracket of 12 days; 27 days is the result of someone who added 50% to the vacation days. Checking which rule applies before starting the calculation helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empleada cumplió 12 meses de contrato, con 16 ausencias injustificadas durante el período de devengo (sin ausencias justificadas ni dispensadas), un salario fijo de R$ 3.300 y sin remuneración variable. Según la CLT, ¿a cuántos días naturales de vacaciones tiene derecho?",
+          "options": [
+            "2 días",
+            "12 días",
+            "27 días",
+            "18 días"
+          ],
+          "explanation": "Resolución: Según el art. 130 de la CLT (solo se computan las ausencias injustificadas, conforme al art. 131), 16 ausencias injustificadas dan derecho a 18 días naturales de vacaciones. El valor correcto es 18 días. Los demás valores proceden de errores de razonamiento frecuentes: 2 días resulta de quien descontó las ausencias de los días de vacaciones, lo que prohíbe el art. 130, §1; 12 días resulta de quien aplicó el tramo mínimo de 12 días; 27 días resulta de quien aumentó en un 50% los días de vacaciones. Comprobar qué regla se aplica antes de hacer el cálculo ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "6a21dfa5-7d65-270f-61a6-16919d67e1ca",
+      "source_hash": "67efb2f09a962ab859eab8417666c3af",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "clt_ferias",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um operador de máquinas completou 12 meses de contrato, com 9 faltas injustificadas ao serviço no período aquisitivo (sem ausências justificadas ou abonadas), salário fixo de R$ 2.400 e nenhuma verba variável. Se converter em abono pecuniário o máximo permitido de suas férias, quantos dias de férias deverá efetivamente gozar?",
+        "options": [
+          "12 dias",
+          "16 dias",
+          "30 dias",
+          "20 dias"
+        ],
+        "explanation": "Resolução: CLT, art. 130 (computam-se só as faltas injustificadas, art. 131): com 9 falta(s) injustificada(s), 24 dias corridos de férias. CLT, art. 143: pode converter 1/3 em abono = 8 dias; gozo = 24 − 8 = 16. O valor correto é 16 dias. Os demais valores vêm de erros comuns de raciocínio: 12 dias resulta de quem converteu metade (e não 1/3) dos dias em abono; 30 dias resulta de quem ignorou a redução por faltas e não converteu abono (30 dias); 20 dias resulta de quem ignorou a redução por faltas (partiu de 30 dias e descontou o abono de 10). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A machine operator completed 12 months under an employment contract, with 9 unexcused absences during the qualifying period (no excused or otherwise waived absences), a fixed salary of R$ 2,400, and no variable pay. If the employee cashes out the maximum portion of vacation allowed, how many vacation days must the employee actually take?",
+          "options": [
+            "12 days",
+            "16 days",
+            "30 days",
+            "20 days"
+          ],
+          "explanation": "Solution: Under art. 130 of the CLT (only unexcused absences count, as per art. 131), 9 unexcused absences give an entitlement of 24 calendar days of vacation. Under art. 143 of the CLT, the employee may cash out 1/3 = 8 days. Vacation actually taken = 24 − 8 = 16. The correct value is 16 days. The other values reflect common reasoning errors: 12 days is the result of someone who cashed out half of the days instead of 1/3; 30 days is the result of someone who ignored the reduction for absences and did not cash out any days (30 days); 20 days is the result of someone who ignored the reduction for absences (started with 30 days and deducted the 10 cashed-out days). Checking which rule applies before starting the calculation helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un operador de máquinas cumplió 12 meses de contrato, con 9 ausencias injustificadas durante el período de devengo (sin ausencias justificadas ni dispensadas), un salario fijo de R$ 2.400 y sin remuneración variable. Si convierte en compensación económica la parte máxima permitida de sus vacaciones, ¿cuántos días deberá disfrutar efectivamente?",
+          "options": [
+            "12 días",
+            "16 días",
+            "30 días",
+            "20 días"
+          ],
+          "explanation": "Resolución: Según el art. 130 de la CLT (solo se computan las ausencias injustificadas, conforme al art. 131), 9 ausencias injustificadas dan derecho a 24 días naturales de vacaciones. Según el art. 143 de la CLT, puede convertir 1/3 en compensación económica = 8 días. Días de descanso = 24 − 8 = 16. El valor correcto es 16 días. Los demás valores proceden de errores de razonamiento frecuentes: 12 días resulta de quien convirtió la mitad de los días en compensación en lugar de 1/3; 30 días resulta de quien ignoró la reducción por ausencias y no convirtió ningún día en compensación (30 días); 20 días resulta de quien ignoró la reducción por ausencias (partió de 30 días y descontó los 10 días convertidos en compensación). Comprobar qué regla se aplica antes de hacer el cálculo ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "bceb540a-a364-a0bb-a283-a3c3957cef71",
+      "source_hash": "4e626805f4c3def76a05bc06885b21e9",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "clt_ferias",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um operador de máquinas completou 12 meses de contrato, com 12 faltas injustificadas ao serviço no período aquisitivo (sem ausências justificadas ou abonadas), salário fixo de R$ 5.400 e nenhuma verba variável. Segundo a CLT, a quantos dias corridos de férias tem direito?",
+        "options": [
+          "30 dias",
+          "24 dias",
+          "16 dias",
+          "18 dias"
+        ],
+        "explanation": "Resolução: CLT, art. 130 (computam-se só as faltas injustificadas, art. 131): com 12 falta(s) injustificada(s), 24 dias corridos de férias. O valor correto é 24 dias. Os demais valores vêm de erros comuns de raciocínio: 18 dias resulta de quem enquadrou na faixa imediatamente inferior (mais faltas) do art. 130; 16 dias resulta de quem subtraiu 1/3 de abono pecuniário dos dias de férias, que a pergunta não menciona; 30 dias resulta de quem ignorou as faltas e manteve os 30 dias. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A machine operator completed 12 months under an employment contract, with 12 unexcused absences during the qualifying period (no excused or otherwise waived absences), a fixed salary of R$ 5,400, and no variable pay. Under the CLT, how many calendar days of vacation is the employee entitled to?",
+          "options": [
+            "30 days",
+            "24 days",
+            "16 days",
+            "18 days"
+          ],
+          "explanation": "Solution: Under art. 130 of the CLT (only unexcused absences count, as per art. 131), 12 unexcused absences give an entitlement of 24 calendar days of vacation. The correct value is 24 days. The other values reflect common reasoning errors: 18 days is the result of someone who used the next lower entitlement bracket under art. 130, for more absences; 16 days is the result of someone who deducted a 1/3 cash-out from the vacation days, which the question does not mention; 30 days is the result of someone who ignored the absences and kept the 30 days. Checking which rule applies before starting the calculation helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un operador de máquinas cumplió 12 meses de contrato, con 12 ausencias injustificadas durante el período de devengo (sin ausencias justificadas ni dispensadas), un salario fijo de R$ 5.400 y sin remuneración variable. Según la CLT, ¿a cuántos días naturales de vacaciones tiene derecho?",
+          "options": [
+            "30 días",
+            "24 días",
+            "16 días",
+            "18 días"
+          ],
+          "explanation": "Resolución: Según el art. 130 de la CLT (solo se computan las ausencias injustificadas, conforme al art. 131), 12 ausencias injustificadas dan derecho a 24 días naturales de vacaciones. El valor correcto es 24 días. Los demás valores proceden de errores de razonamiento frecuentes: 18 días resulta de quien aplicó el tramo inmediatamente inferior del art. 130, correspondiente a más ausencias; 16 días resulta de quien descontó de las vacaciones un abono equivalente a 1/3 que la pregunta no menciona; 30 días resulta de quien ignoró las ausencias y mantuvo los 30 días. Comprobar qué regla se aplica antes de hacer el cálculo ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "ce4a8e2a-3920-019d-a185-3c4a44f626b5",
+      "source_hash": "d3c47a23f5dad4d38e36bf9b0ea74194",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "clt_ferias",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um empregado completou 12 meses de contrato, com 3 faltas injustificadas ao serviço no período aquisitivo (sem ausências justificadas ou abonadas), salário fixo de R$ 3.000 e nenhuma verba variável. Qual é o valor da remuneração das férias, incluindo o acréscimo constitucional (sem abono pecuniário)?",
+        "options": [
+          "R$ 3.200,00",
+          "R$ 1.000,00",
+          "R$ 4.000,00",
+          "R$ 5.333,33"
+        ],
+        "explanation": "Resolução: CLT, art. 130 (computam-se só as faltas injustificadas, art. 131): com 3 falta(s) injustificada(s), 30 dias corridos de férias. Remuneração = 3.000/30·30 = 3.000,00; CF, art. 7º, XVII: acréscimo de 1/3 → ·4/3 = R$ 4.000,00. O valor correto é R$ 4.000,00. Os demais valores vêm de erros comuns de raciocínio: R$ 3.200,00 resulta de quem enquadrou na faixa imediatamente inferior de faltas (menos dias); R$ 1.000,00 resulta de quem pagou somente o terço constitucional; R$ 5.333,33 resulta de quem calculou o terço duas vezes (sobre a remuneração já acrescida). Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An employee completed 12 months under an employment contract, with 3 unexcused absences during the qualifying period (no excused or otherwise waived absences), a fixed salary of R$ 3,000, and no variable pay. How much is payable for vacation, including the constitutionally mandated supplement (with no cash-out)?",
+          "options": [
+            "R$ 3,200.00",
+            "R$ 1,000.00",
+            "R$ 4,000.00",
+            "R$ 5,333.33"
+          ],
+          "explanation": "Solution: Under art. 130 of the CLT (only unexcused absences count, as per art. 131), 3 unexcused absences give an entitlement of 30 calendar days of vacation. Pay = 3,000/30·30 = 3,000.00. Under art. 7, XVII, of the Federal Constitution, add 1/3 → ·4/3 = R$ 4,000.00. The correct value is R$ 4,000.00. The other values reflect common reasoning errors: R$ 3,200.00 is the result of someone who used the next lower vacation bracket, which gives fewer days; R$ 1,000.00 is the result of someone who paid only the constitutionally mandated one-third supplement; R$ 5,333.33 is the result of someone who calculated the one-third supplement twice (the second time on the amount already increased). Checking which rule applies before starting the calculation helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un empleado cumplió 12 meses de contrato, con 3 ausencias injustificadas durante el período de devengo (sin ausencias justificadas ni dispensadas), un salario fijo de R$ 3.000 y sin remuneración variable. ¿Cuál es el importe de la remuneración de las vacaciones, incluido el incremento constitucional (sin compensación económica por días de descanso)?",
+          "options": [
+            "R$ 3.200,00",
+            "R$ 1.000,00",
+            "R$ 4.000,00",
+            "R$ 5.333,33"
+          ],
+          "explanation": "Resolución: Según el art. 130 de la CLT (solo se computan las ausencias injustificadas, conforme al art. 131), 3 ausencias injustificadas dan derecho a 30 días naturales de vacaciones. Remuneración = 3.000/30·30 = 3.000,00. Constitución Federal, art. 7, XVII: se añade 1/3 → ·4/3 = R$ 4.000,00. El valor correcto es R$ 4.000,00. Los demás valores proceden de errores de razonamiento frecuentes: R$ 3.200,00 resulta de quien aplicó el tramo inmediatamente inferior de vacaciones, que da menos días; R$ 1.000,00 resulta de quien pagó únicamente el tercio adicional previsto en la Constitución; R$ 5.333,33 resulta de quien calculó el tercio adicional dos veces (la segunda sobre la remuneración ya incrementada). Comprobar qué regla se aplica antes de hacer el cálculo ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "d97fc905-e121-f83c-85eb-924da454e63a",
+      "source_hash": "ccfab3805bfea204f710d54820707d22",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "clt_ferias",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Um operador de máquinas completou 12 meses de contrato, com 13 faltas injustificadas ao serviço no período aquisitivo (sem ausências justificadas ou abonadas), salário fixo de R$ 6.300 e nenhuma verba variável. Qual é o valor da remuneração das férias, incluindo o acréscimo constitucional (sem abono pecuniário)?",
+        "options": [
+          "R$ 6.720,00",
+          "R$ 8.400,00",
+          "R$ 3.080,00",
+          "R$ 1.680,00"
+        ],
+        "explanation": "Resolução: CLT, art. 130 (computam-se só as faltas injustificadas, art. 131): com 13 falta(s) injustificada(s), 24 dias corridos de férias. Remuneração = 6.300/30·24 = 5.040,00; CF, art. 7º, XVII: acréscimo de 1/3 → ·4/3 = R$ 6.720,00. O valor correto é R$ 6.720,00. Os demais valores vêm de erros comuns de raciocínio: R$ 1.680,00 resulta de quem pagou somente o terço constitucional; R$ 3.080,00 resulta de quem descontou as faltas dos dias de férias (vedado pelo art. 130, §1º); R$ 8.400,00 resulta de quem usou 30 dias de férias sem reduzir pelas faltas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A machine operator completed 12 months under an employment contract, with 13 unexcused absences during the qualifying period (no excused or otherwise waived absences), a fixed salary of R$ 6,300, and no variable pay. How much is payable for vacation, including the constitutionally mandated supplement (with no cash-out)?",
+          "options": [
+            "R$ 6,720.00",
+            "R$ 8,400.00",
+            "R$ 3,080.00",
+            "R$ 1,680.00"
+          ],
+          "explanation": "Solution: Under art. 130 of the CLT (only unexcused absences count, as per art. 131), 13 unexcused absences give an entitlement of 24 calendar days of vacation. Pay = 6,300/30·24 = 5,040.00. Under art. 7, XVII, of the Federal Constitution, add 1/3 → ·4/3 = R$ 6,720.00. The correct value is R$ 6,720.00. The other values reflect common reasoning errors: R$ 1,680.00 is the result of someone who paid only the constitutionally mandated one-third supplement; R$ 3,080.00 is the result of someone who deducted the absences from the vacation days, which art. 130, §1, prohibits; R$ 8,400.00 is the result of someone who used 30 vacation days without reducing the entitlement for absences. Checking which rule applies before starting the calculation helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un operador de máquinas cumplió 12 meses de contrato, con 13 ausencias injustificadas durante el período de devengo (sin ausencias justificadas ni dispensadas), un salario fijo de R$ 6.300 y sin remuneración variable. ¿Cuál es el importe de la remuneración de las vacaciones, incluido el incremento constitucional (sin compensación económica por días de descanso)?",
+          "options": [
+            "R$ 6.720,00",
+            "R$ 8.400,00",
+            "R$ 3.080,00",
+            "R$ 1.680,00"
+          ],
+          "explanation": "Resolución: Según el art. 130 de la CLT (solo se computan las ausencias injustificadas, conforme al art. 131), 13 ausencias injustificadas dan derecho a 24 días naturales de vacaciones. Remuneración = 6.300/30·24 = 5.040,00. Constitución Federal, art. 7, XVII: se añade 1/3 → ·4/3 = R$ 6.720,00. El valor correcto es R$ 6.720,00. Los demás valores proceden de errores de razonamiento frecuentes: R$ 1.680,00 resulta de quien pagó únicamente el tercio adicional previsto en la Constitución; R$ 3.080,00 resulta de quien descontó las ausencias de los días de vacaciones, lo que prohíbe el art. 130, §1; R$ 8.400,00 resulta de quien tomó 30 días de vacaciones sin aplicar la reducción por ausencias. Comprobar qué regla se aplica antes de hacer el cálculo ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "de37d674-e628-eb6b-fd8c-9a01f724ba88",
+      "source_hash": "27b117768790b31158ba0c30f01c0950",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "clt_ferias",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma costureira completou 12 meses de contrato, com 2 faltas injustificadas ao serviço no período aquisitivo (sem ausências justificadas ou abonadas), salário fixo de R$ 6.900 e nenhuma verba variável. Qual é o valor da remuneração das férias, incluindo o acréscimo constitucional (sem abono pecuniário)?",
+        "options": [
+          "R$ 10.350,00",
+          "R$ 2.300,00",
+          "R$ 9.200,00",
+          "R$ 6.900,00"
+        ],
+        "explanation": "Resolução: CLT, art. 130 (computam-se só as faltas injustificadas, art. 131): com 2 falta(s) injustificada(s), 30 dias corridos de férias. Remuneração = 6.900/30·30 = 6.900,00; CF, art. 7º, XVII: acréscimo de 1/3 → ·4/3 = R$ 9.200,00. O valor correto é R$ 9.200,00. Os demais valores vêm de erros comuns de raciocínio: R$ 6.900,00 resulta de quem esqueceu o acréscimo de 1/3 constitucional; R$ 2.300,00 resulta de quem pagou somente o terço constitucional; R$ 10.350,00 resulta de quem aplicou 50% de acréscimo em vez de 1/3. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A seamstress completed 12 months under an employment contract, with 2 unexcused absences during the qualifying period (no excused or otherwise waived absences), a fixed salary of R$ 6,900, and no variable pay. How much is payable for vacation, including the constitutionally mandated supplement (with no cash-out)?",
+          "options": [
+            "R$ 10,350.00",
+            "R$ 2,300.00",
+            "R$ 9,200.00",
+            "R$ 6,900.00"
+          ],
+          "explanation": "Solution: Under art. 130 of the CLT (only unexcused absences count, as per art. 131), 2 unexcused absences give an entitlement of 30 calendar days of vacation. Pay = 6,900/30·30 = 6,900.00. Under art. 7, XVII, of the Federal Constitution, add 1/3 → ·4/3 = R$ 9,200.00. The correct value is R$ 9,200.00. The other values reflect common reasoning errors: R$ 6,900.00 is the result of someone who forgot the constitutionally mandated 1/3 supplement; R$ 2,300.00 is the result of someone who paid only the constitutionally mandated one-third supplement; R$ 10,350.00 is the result of someone who applied a 50% increase instead of 1/3. Checking which rule applies before starting the calculation helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una costurera cumplió 12 meses de contrato, con 2 ausencias injustificadas durante el período de devengo (sin ausencias justificadas ni dispensadas), un salario fijo de R$ 6.900 y sin remuneración variable. ¿Cuál es el importe de la remuneración de las vacaciones, incluido el incremento constitucional (sin compensación económica por días de descanso)?",
+          "options": [
+            "R$ 10.350,00",
+            "R$ 2.300,00",
+            "R$ 9.200,00",
+            "R$ 6.900,00"
+          ],
+          "explanation": "Resolución: Según el art. 130 de la CLT (solo se computan las ausencias injustificadas, conforme al art. 131), 2 ausencias injustificadas dan derecho a 30 días naturales de vacaciones. Remuneración = 6.900/30·30 = 6.900,00. Constitución Federal, art. 7, XVII: se añade 1/3 → ·4/3 = R$ 9.200,00. El valor correcto es R$ 9.200,00. Los demás valores proceden de errores de razonamiento frecuentes: R$ 6.900,00 resulta de quien olvidó el incremento constitucional de 1/3; R$ 2.300,00 resulta de quien pagó únicamente el tercio adicional previsto en la Constitución; R$ 10.350,00 resulta de quien aplicó un incremento del 50% en lugar de 1/3. Comprobar qué regla se aplica antes de hacer el cálculo ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "e9205a1f-cfb5-a530-b6ac-44d28a1ab659",
+      "source_hash": "b068f437942d47e709ad14b1c9ee9d64",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "clt_ferias",
+      "correct_index": 0,
+      "source": {
+        "prompt": "Uma costureira completou 12 meses de contrato, com 13 faltas injustificadas ao serviço no período aquisitivo (sem ausências justificadas ou abonadas), salário fixo de R$ 6.300 e nenhuma verba variável. Se converter em abono pecuniário o máximo permitido de suas férias, quantos dias de férias deverá efetivamente gozar?",
+        "options": [
+          "16 dias",
+          "12 dias",
+          "8 dias",
+          "24 dias"
+        ],
+        "explanation": "Resolução: CLT, art. 130 (computam-se só as faltas injustificadas, art. 131): com 13 falta(s) injustificada(s), 24 dias corridos de férias. CLT, art. 143: pode converter 1/3 em abono = 8 dias; gozo = 24 − 8 = 16. O valor correto é 16 dias. Os demais valores vêm de erros comuns de raciocínio: 12 dias resulta de quem converteu metade (e não 1/3) dos dias em abono; 8 dias resulta de quem informou os dias convertidos em abono em vez dos dias a gozar; 24 dias resulta de quem não descontou do gozo o terço convertido em abono. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A seamstress completed 12 months under an employment contract, with 13 unexcused absences during the qualifying period (no excused or otherwise waived absences), a fixed salary of R$ 6,300, and no variable pay. If the employee cashes out the maximum portion of vacation allowed, how many vacation days must the employee actually take?",
+          "options": [
+            "16 days",
+            "12 days",
+            "8 days",
+            "24 days"
+          ],
+          "explanation": "Solution: Under art. 130 of the CLT (only unexcused absences count, as per art. 131), 13 unexcused absences give an entitlement of 24 calendar days of vacation. Under art. 143 of the CLT, the employee may cash out 1/3 = 8 days. Vacation actually taken = 24 − 8 = 16. The correct value is 16 days. The other values reflect common reasoning errors: 12 days is the result of someone who cashed out half of the days instead of 1/3; 8 days is the result of someone who reported the days cashed out instead of the days actually taken; 24 days is the result of someone who did not deduct the cashed-out third from the days actually taken. Checking which rule applies before starting the calculation helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una costurera cumplió 12 meses de contrato, con 13 ausencias injustificadas durante el período de devengo (sin ausencias justificadas ni dispensadas), un salario fijo de R$ 6.300 y sin remuneración variable. Si convierte en compensación económica la parte máxima permitida de sus vacaciones, ¿cuántos días deberá disfrutar efectivamente?",
+          "options": [
+            "16 días",
+            "12 días",
+            "8 días",
+            "24 días"
+          ],
+          "explanation": "Resolución: Según el art. 130 de la CLT (solo se computan las ausencias injustificadas, conforme al art. 131), 13 ausencias injustificadas dan derecho a 24 días naturales de vacaciones. Según el art. 143 de la CLT, puede convertir 1/3 en compensación económica = 8 días. Días de descanso = 24 − 8 = 16. El valor correcto es 16 días. Los demás valores proceden de errores de razonamiento frecuentes: 12 días resulta de quien convirtió la mitad de los días en compensación en lugar de 1/3; 8 días resulta de quien indicó los días convertidos en compensación en lugar de los días que se debían disfrutar; 24 días resulta de quien no descontó del descanso el tercio convertido en compensación. Comprobar qué regla se aplica antes de hacer el cálculo ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "ee5017bc-f300-51c5-82ab-ceb1c7a82d25",
+      "source_hash": "5be2a05a2f10d09b66e3a7f7601c54ca",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "clt_ferias",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma empregada completou 12 meses de contrato, com 4 faltas injustificadas ao serviço no período aquisitivo (sem ausências justificadas ou abonadas), salário fixo de R$ 2.700 e nenhuma verba variável. Se converter em abono pecuniário o máximo permitido de suas férias, quantos dias de férias deverá efetivamente gozar?",
+        "options": [
+          "30 dias",
+          "40 dias",
+          "15 dias",
+          "20 dias"
+        ],
+        "explanation": "Resolução: CLT, art. 130 (computam-se só as faltas injustificadas, art. 131): com 4 falta(s) injustificada(s), 30 dias corridos de férias. CLT, art. 143: pode converter 1/3 em abono = 10 dias; gozo = 30 − 10 = 20. O valor correto é 20 dias. Os demais valores vêm de erros comuns de raciocínio: 15 dias resulta de quem converteu metade (e não 1/3) dos dias em abono; 40 dias resulta de quem somou o abono aos dias de férias em vez de descontá-lo; 30 dias resulta de quem não descontou do gozo o terço convertido em abono. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An employee completed 12 months under an employment contract, with 4 unexcused absences during the qualifying period (no excused or otherwise waived absences), a fixed salary of R$ 2,700, and no variable pay. If the employee cashes out the maximum portion of vacation allowed, how many vacation days must the employee actually take?",
+          "options": [
+            "30 days",
+            "40 days",
+            "15 days",
+            "20 days"
+          ],
+          "explanation": "Solution: Under art. 130 of the CLT (only unexcused absences count, as per art. 131), 4 unexcused absences give an entitlement of 30 calendar days of vacation. Under art. 143 of the CLT, the employee may cash out 1/3 = 10 days. Vacation actually taken = 30 − 10 = 20. The correct value is 20 days. The other values reflect common reasoning errors: 15 days is the result of someone who cashed out half of the days instead of 1/3; 40 days is the result of someone who added the cashed-out days to the vacation entitlement instead of deducting them; 30 days is the result of someone who did not deduct the cashed-out third from the days actually taken. Checking which rule applies before starting the calculation helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empleada cumplió 12 meses de contrato, con 4 ausencias injustificadas durante el período de devengo (sin ausencias justificadas ni dispensadas), un salario fijo de R$ 2.700 y sin remuneración variable. Si convierte en compensación económica la parte máxima permitida de sus vacaciones, ¿cuántos días deberá disfrutar efectivamente?",
+          "options": [
+            "30 días",
+            "40 días",
+            "15 días",
+            "20 días"
+          ],
+          "explanation": "Resolución: Según el art. 130 de la CLT (solo se computan las ausencias injustificadas, conforme al art. 131), 4 ausencias injustificadas dan derecho a 30 días naturales de vacaciones. Según el art. 143 de la CLT, puede convertir 1/3 en compensación económica = 10 días. Días de descanso = 30 − 10 = 20. El valor correcto es 20 días. Los demás valores proceden de errores de razonamiento frecuentes: 15 días resulta de quien convirtió la mitad de los días en compensación en lugar de 1/3; 40 días resulta de quien sumó los días convertidos en compensación en lugar de descontarlos de las vacaciones; 30 días resulta de quien no descontó del descanso el tercio convertido en compensación. Comprobar qué regla se aplica antes de hacer el cálculo ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "f048a523-6812-4cf9-f363-c830731c57c4",
+      "source_hash": "f3aa3bdeab1e8cd93316aa17c5d69541",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "clt_ferias",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Uma empregada completou 12 meses de contrato, com 32 faltas injustificadas ao serviço no período aquisitivo (sem ausências justificadas ou abonadas), salário fixo de R$ 5.700 e nenhuma verba variável. Qual é o valor da remuneração das férias, incluindo o acréscimo constitucional (sem abono pecuniário)?",
+        "options": [
+          "R$ 4.053,33",
+          "R$ 7.600,00",
+          "R$ 3.040,00",
+          "R$ 4.560,00"
+        ],
+        "explanation": "Resolução: CLT, art. 130 (computam-se só as faltas injustificadas, art. 131): com 32 falta(s) injustificada(s), 12 dias corridos de férias. Remuneração = 5.700/30·12 = 2.280,00; CF, art. 7º, XVII: acréscimo de 1/3 → ·4/3 = R$ 3.040,00. O valor correto é R$ 3.040,00. Os demais valores vêm de erros comuns de raciocínio: R$ 4.560,00 resulta de quem pagou as férias em dobro; R$ 4.053,33 resulta de quem calculou o terço duas vezes (sobre a remuneração já acrescida); R$ 7.600,00 resulta de quem usou 30 dias de férias sem reduzir pelas faltas. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An employee completed 12 months under an employment contract, with 32 unexcused absences during the qualifying period (no excused or otherwise waived absences), a fixed salary of R$ 5,700, and no variable pay. How much is payable for vacation, including the constitutionally mandated supplement (with no cash-out)?",
+          "options": [
+            "R$ 4,053.33",
+            "R$ 7,600.00",
+            "R$ 3,040.00",
+            "R$ 4,560.00"
+          ],
+          "explanation": "Solution: Under art. 130 of the CLT (only unexcused absences count, as per art. 131), 32 unexcused absences give an entitlement of 12 calendar days of vacation. Pay = 5,700/30·12 = 2,280.00. Under art. 7, XVII, of the Federal Constitution, add 1/3 → ·4/3 = R$ 3,040.00. The correct value is R$ 3,040.00. The other values reflect common reasoning errors: R$ 4,560.00 is the result of someone who paid double the vacation pay; R$ 4,053.33 is the result of someone who calculated the one-third supplement twice (the second time on the amount already increased); R$ 7,600.00 is the result of someone who used 30 vacation days without reducing the entitlement for absences. Checking which rule applies before starting the calculation helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una empleada cumplió 12 meses de contrato, con 32 ausencias injustificadas durante el período de devengo (sin ausencias justificadas ni dispensadas), un salario fijo de R$ 5.700 y sin remuneración variable. ¿Cuál es el importe de la remuneración de las vacaciones, incluido el incremento constitucional (sin compensación económica por días de descanso)?",
+          "options": [
+            "R$ 4.053,33",
+            "R$ 7.600,00",
+            "R$ 3.040,00",
+            "R$ 4.560,00"
+          ],
+          "explanation": "Resolución: Según el art. 130 de la CLT (solo se computan las ausencias injustificadas, conforme al art. 131), 32 ausencias injustificadas dan derecho a 12 días naturales de vacaciones. Remuneración = 5.700/30·12 = 2.280,00. Constitución Federal, art. 7, XVII: se añade 1/3 → ·4/3 = R$ 3.040,00. El valor correcto es R$ 3.040,00. Los demás valores proceden de errores de razonamiento frecuentes: R$ 4.560,00 resulta de quien pagó el doble de la remuneración de las vacaciones; R$ 4.053,33 resulta de quien calculó el tercio adicional dos veces (la segunda sobre la remuneración ya incrementada); R$ 7.600,00 resulta de quien tomó 30 días de vacaciones sin aplicar la reducción por ausencias. Comprobar qué regla se aplica antes de hacer el cálculo ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "49f4019f-a77b-5082-cc8d-863947eeacee",
+      "source_hash": "fadbcb2fa382b2d66be40b0891da671e",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "clt_horas_extras",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um motorista recebe salário mensal de R$ 4.180, para jornada contratual de 220 horas por mês. Em determinado mês, prestou 27 horas extras diurnas, com o adicional no mínimo legal (a hora normal é o salário dividido por 220). Qual é o valor devido pelas horas extras?",
+        "options": [
+          "R$ 256,50",
+          "R$ 615,60",
+          "R$ 513,00",
+          "R$ 769,50"
+        ],
+        "explanation": "Resolução: CLT, art. 59, §1º: hora extra com acréscimo de, no mínimo, 50%. Hora normal = 4.180/220 = R$ 19,00; hora extra = 19,00·1,5 = 28,50; total = 27·28,50 = R$ 769,50. O valor correto é R$ 769,50. Os demais valores vêm de erros comuns de raciocínio: R$ 615,60 resulta de quem aplicou 20% (adicional noturno) à hora extra; R$ 513,00 resulta de quem pagou as horas extras sem adicional; R$ 256,50 resulta de quem pagou apenas o adicional de 50%, sem a hora normal. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A driver earns a monthly salary of R$ 4,180 under a contract for 220 hours per month. In a given month, the employee worked 27 daytime overtime hours at the minimum statutory premium (the regular hourly rate is the salary divided by 220). How much is owed for the overtime?",
+          "options": [
+            "R$ 256.50",
+            "R$ 615.60",
+            "R$ 513.00",
+            "R$ 769.50"
+          ],
+          "explanation": "Solution: Under art. 59, §1, of the CLT, the overtime premium is at least 50%. Regular hourly rate = 4,180/220 = R$ 19.00; overtime rate = 19.00·1.5 = 28.50; total = 27·28.50 = R$ 769.50. The correct value is R$ 769.50. The other values reflect common reasoning errors: R$ 615.60 is the result of someone who applied a 20% night-work premium to the overtime; R$ 513.00 is the result of someone who paid the overtime hours with no premium; R$ 256.50 is the result of someone who paid only the 50% premium, without the base hourly pay. Checking which rule applies before starting the calculation helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un conductor gana un salario mensual de R$ 4.180 por una jornada contractual de 220 horas al mes. En un mes determinado trabajó 27 horas extras diurnas, con el recargo mínimo legal (la tarifa por hora ordinaria es el salario dividido entre 220). ¿Cuánto se debe pagar por las horas extras?",
+          "options": [
+            "R$ 256,50",
+            "R$ 615,60",
+            "R$ 513,00",
+            "R$ 769,50"
+          ],
+          "explanation": "Resolución: Según el art. 59, §1, de la CLT, las horas extras llevan un recargo de al menos el 50%. Tarifa por hora ordinaria = 4.180/220 = R$ 19,00; tarifa por hora extra = 19,00·1,5 = 28,50; total = 27·28,50 = R$ 769,50. El valor correcto es R$ 769,50. Los demás valores proceden de errores de razonamiento frecuentes: R$ 615,60 resulta de quien aplicó el recargo nocturno del 20% a las horas extras; R$ 513,00 resulta de quien pagó las horas extras sin recargo; R$ 256,50 resulta de quien pagó únicamente el recargo del 50%, sin incluir el pago de la hora ordinaria. Comprobar qué regla se aplica antes de hacer el cálculo ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "4d1f2d9e-67b7-6e7d-362d-3bcfb74231e7",
+      "source_hash": "36f382256383ec2e5836380a33c6c304",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "clt_horas_extras",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma recepcionista recebe salário mensal de R$ 7.700, para jornada contratual de 220 horas por mês. Em determinado mês, prestou 16 horas extras diurnas, com o adicional no mínimo legal (a hora normal é o salário dividido por 220). Qual é o valor devido pelas horas extras?",
+        "options": [
+          "R$ 924,00",
+          "R$ 840,00",
+          "R$ 560,00",
+          "R$ 280,00"
+        ],
+        "explanation": "Resolução: CLT, art. 59, §1º: hora extra com acréscimo de, no mínimo, 50%. Hora normal = 7.700/220 = R$ 35,00; hora extra = 35,00·1,5 = 52,50; total = 16·52,50 = R$ 840,00. O valor correto é R$ 840,00. Os demais valores vêm de erros comuns de raciocínio: R$ 280,00 resulta de quem pagou apenas o adicional de 50%, sem a hora normal; R$ 560,00 resulta de quem pagou as horas extras sem adicional; R$ 924,00 resulta de quem dividiu o salário por 200, e não por 220, para achar a hora normal. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A receptionist earns a monthly salary of R$ 7,700 under a contract for 220 hours per month. In a given month, the employee worked 16 daytime overtime hours at the minimum statutory premium (the regular hourly rate is the salary divided by 220). How much is owed for the overtime?",
+          "options": [
+            "R$ 924.00",
+            "R$ 840.00",
+            "R$ 560.00",
+            "R$ 280.00"
+          ],
+          "explanation": "Solution: Under art. 59, §1, of the CLT, the overtime premium is at least 50%. Regular hourly rate = 7,700/220 = R$ 35.00; overtime rate = 35.00·1.5 = 52.50; total = 16·52.50 = R$ 840.00. The correct value is R$ 840.00. The other values reflect common reasoning errors: R$ 280.00 is the result of someone who paid only the 50% premium, without the base hourly pay; R$ 560.00 is the result of someone who paid the overtime hours with no premium; R$ 924.00 is the result of someone who divided the salary by 200 rather than 220 to find the regular hourly rate. Checking which rule applies before starting the calculation helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una recepcionista gana un salario mensual de R$ 7.700 por una jornada contractual de 220 horas al mes. En un mes determinado trabajó 16 horas extras diurnas, con el recargo mínimo legal (la tarifa por hora ordinaria es el salario dividido entre 220). ¿Cuánto se debe pagar por las horas extras?",
+          "options": [
+            "R$ 924,00",
+            "R$ 840,00",
+            "R$ 560,00",
+            "R$ 280,00"
+          ],
+          "explanation": "Resolución: Según el art. 59, §1, de la CLT, las horas extras llevan un recargo de al menos el 50%. Tarifa por hora ordinaria = 7.700/220 = R$ 35,00; tarifa por hora extra = 35,00·1,5 = 52,50; total = 16·52,50 = R$ 840,00. El valor correcto es R$ 840,00. Los demás valores proceden de errores de razonamiento frecuentes: R$ 280,00 resulta de quien pagó únicamente el recargo del 50%, sin incluir el pago de la hora ordinaria; R$ 560,00 resulta de quien pagó las horas extras sin recargo; R$ 924,00 resulta de quien dividió el salario entre 200 y no entre 220 para calcular la tarifa por hora ordinaria. Comprobar qué regla se aplica antes de hacer el cálculo ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "7db7d7a8-66c1-a24b-cc35-94177d865fcf",
+      "source_hash": "bc21d991f692d5b965a87a1395ad3002",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "clt_horas_extras",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Uma operadora de caixa recebe salário mensal de R$ 6.820, para jornada contratual de 220 horas por mês. Em determinado mês, prestou 19 horas extras diurnas, com o adicional no mínimo legal (a hora normal é o salário dividido por 220). Qual é o valor devido pelas horas extras?",
+        "options": [
+          "R$ 294,50",
+          "R$ 589,00",
+          "R$ 706,80",
+          "R$ 883,50"
+        ],
+        "explanation": "Resolução: CLT, art. 59, §1º: hora extra com acréscimo de, no mínimo, 50%. Hora normal = 6.820/220 = R$ 31,00; hora extra = 31,00·1,5 = 46,50; total = 19·46,50 = R$ 883,50. O valor correto é R$ 883,50. Os demais valores vêm de erros comuns de raciocínio: R$ 706,80 resulta de quem aplicou 20% (adicional noturno) à hora extra; R$ 589,00 resulta de quem pagou as horas extras sem adicional; R$ 294,50 resulta de quem pagou apenas o adicional de 50%, sem a hora normal. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A cashier earns a monthly salary of R$ 6,820 under a contract for 220 hours per month. In a given month, the employee worked 19 daytime overtime hours at the minimum statutory premium (the regular hourly rate is the salary divided by 220). How much is owed for the overtime?",
+          "options": [
+            "R$ 294.50",
+            "R$ 589.00",
+            "R$ 706.80",
+            "R$ 883.50"
+          ],
+          "explanation": "Solution: Under art. 59, §1, of the CLT, the overtime premium is at least 50%. Regular hourly rate = 6,820/220 = R$ 31.00; overtime rate = 31.00·1.5 = 46.50; total = 19·46.50 = R$ 883.50. The correct value is R$ 883.50. The other values reflect common reasoning errors: R$ 706.80 is the result of someone who applied a 20% night-work premium to the overtime; R$ 589.00 is the result of someone who paid the overtime hours with no premium; R$ 294.50 is the result of someone who paid only the 50% premium, without the base hourly pay. Checking which rule applies before starting the calculation helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una cajera gana un salario mensual de R$ 6.820 por una jornada contractual de 220 horas al mes. En un mes determinado trabajó 19 horas extras diurnas, con el recargo mínimo legal (la tarifa por hora ordinaria es el salario dividido entre 220). ¿Cuánto se debe pagar por las horas extras?",
+          "options": [
+            "R$ 294,50",
+            "R$ 589,00",
+            "R$ 706,80",
+            "R$ 883,50"
+          ],
+          "explanation": "Resolución: Según el art. 59, §1, de la CLT, las horas extras llevan un recargo de al menos el 50%. Tarifa por hora ordinaria = 6.820/220 = R$ 31,00; tarifa por hora extra = 31,00·1,5 = 46,50; total = 19·46,50 = R$ 883,50. El valor correcto es R$ 883,50. Los demás valores proceden de errores de razonamiento frecuentes: R$ 706,80 resulta de quien aplicó el recargo nocturno del 20% a las horas extras; R$ 589,00 resulta de quien pagó las horas extras sin recargo; R$ 294,50 resulta de quien pagó únicamente el recargo del 50%, sin incluir el pago de la hora ordinaria. Comprobar qué regla se aplica antes de hacer el cálculo ayuda a evitar estos errores."
+        }
+      ]
+    },
+    {
+      "question_id": "9904e983-855c-7036-0ff0-6bd120f4fdbf",
+      "source_hash": "53d35877c05967fe1e8ae770e6d479d0",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "dir_trabalho",
+      "family": "clt_horas_extras",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Um vigilante recebe salário mensal de R$ 3.300, para jornada contratual de 220 horas por mês. Em determinado mês, prestou 30 horas extras diurnas, com o adicional no mínimo legal (a hora normal é o salário dividido por 220). Qual é o valor devido pelas horas extras?",
+        "options": [
+          "R$ 225,00",
+          "R$ 450,00",
+          "R$ 675,00",
+          "R$ 900,00"
+        ],
+        "explanation": "Resolução: CLT, art. 59, §1º: hora extra com acréscimo de, no mínimo, 50%. Hora normal = 3.300/220 = R$ 15,00; hora extra = 15,00·1,5 = 22,50; total = 30·22,50 = R$ 675,00. O valor correto é R$ 675,00. Os demais valores vêm de erros comuns de raciocínio: R$ 225,00 resulta de quem pagou apenas o adicional de 50%, sem a hora normal; R$ 450,00 resulta de quem pagou as horas extras sem adicional; R$ 900,00 resulta de quem dobrou o valor da hora normal. Conferir qual conceito se aplica ao enunciado antes de operar evita esses desvios."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "A security guard earns a monthly salary of R$ 3,300 under a contract for 220 hours per month. In a given month, the employee worked 30 daytime overtime hours at the minimum statutory premium (the regular hourly rate is the salary divided by 220). How much is owed for the overtime?",
+          "options": [
+            "R$ 225.00",
+            "R$ 450.00",
+            "R$ 675.00",
+            "R$ 900.00"
+          ],
+          "explanation": "Solution: Under art. 59, §1, of the CLT, the overtime premium is at least 50%. Regular hourly rate = 3,300/220 = R$ 15.00; overtime rate = 15.00·1.5 = 22.50; total = 30·22.50 = R$ 675.00. The correct value is R$ 675.00. The other values reflect common reasoning errors: R$ 225.00 is the result of someone who paid only the 50% premium, without the base hourly pay; R$ 450.00 is the result of someone who paid the overtime hours with no premium; R$ 900.00 is the result of someone who doubled the regular hourly rate. Checking which rule applies before starting the calculation helps avoid these mistakes."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un vigilante gana un salario mensual de R$ 3.300 por una jornada contractual de 220 horas al mes. En un mes determinado trabajó 30 horas extras diurnas, con el recargo mínimo legal (la tarifa por hora ordinaria es el salario dividido entre 220). ¿Cuánto se debe pagar por las horas extras?",
+          "options": [
+            "R$ 225,00",
+            "R$ 450,00",
+            "R$ 675,00",
+            "R$ 900,00"
+          ],
+          "explanation": "Resolución: Según el art. 59, §1, de la CLT, las horas extras llevan un recargo de al menos el 50%. Tarifa por hora ordinaria = 3.300/220 = R$ 15,00; tarifa por hora extra = 15,00·1,5 = 22,50; total = 30·22,50 = R$ 675,00. El valor correcto es R$ 675,00. Los demás valores proceden de errores de razonamiento frecuentes: R$ 225,00 resulta de quien pagó únicamente el recargo del 50%, sin incluir el pago de la hora ordinaria; R$ 450,00 resulta de quien pagó las horas extras sin recargo; R$ 900,00 resulta de quien duplicó la tarifa por hora ordinaria. Comprobar qué regla se aplica antes de hacer el cálculo ayuda a evitar estos errores."
+        }
+      ]
+    }
+  ]
+}
