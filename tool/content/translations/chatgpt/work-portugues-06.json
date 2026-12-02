@@ -1,0 +1,348 @@
+{
+  "batch_id": "work-portugues-06",
+  "status": "draft_pending_independent_review",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Exceção pedagógica registrada por ID. Validação de hash, unicidade, posição do gabarito, completude e proporção de tamanho aplicada.",
+  "count": 8,
+  "translations_count": 16,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "08cfa51b-b0b8-1656-2f11-dca43961ecbf",
+      "source_hash": "4b31294d4aaefc356665f7b1fd496c61",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Tema e assunto",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Celulares e computadores antigos costumam ser descartados no lixo comum, onde seus metais pesados contaminam o solo e a água. Por isso, o texto defende que fabricantes e comerciantes recebam os aparelhos usados e os encaminhem para reciclagem. Qual é o tema do texto?",
+        "options": [
+          "A história da invenção dos computadores e dos celulares.",
+          "Os metais pesados como componentes da tabela periódica.",
+          "A importância de reciclar os aparelhos eletrônicos descartados.",
+          "A venda de aparelhos eletrônicos novos em lojas de departamento."
+        ],
+        "explanation": "O texto trata do descarte inadequado de eletrônicos e da defesa de sua reciclagem: esse é o tema, isto é, o recorte do assunto lixo eletrônico. A opção «A história da invenção dos computadores e dos celulares» foge do texto, que não conta história alguma. A opção «A venda de aparelhos eletrônicos novos em lojas de departamento» confunde com comércio, citado só como agente da coleta. A opção «Os metais pesados como componentes da tabela periódica» toma um detalhe (metais pesados) como se fosse o foco."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Old cell phones and computers are often thrown away with ordinary trash, where their heavy metals contaminate soil and water. For that reason, the text argues that manufacturers and retailers should take back used devices and send them for recycling. What is the central theme of the text?",
+          "options": [
+            "The history of the invention of computers and cell phones.",
+            "Heavy metals as elements of the periodic table.",
+            "The importance of recycling discarded electronic devices.",
+            "The sale of new electronic devices in department stores."
+          ],
+          "explanation": "The passage discusses the improper disposal of electronic devices and makes the case for recycling them. That is its central theme, or the specific angle on the broader topic of electronic waste. “The history of the invention of computers and cell phones” is unrelated because the passage does not discuss that history. “The sale of new electronic devices in department stores” confuses the topic with retail, which is mentioned only in connection with collection. “Heavy metals as elements of the periodic table” treats the detail about heavy metals as if it were the main focus."
+        },
+        {
+          "locale": "es",
+          "prompt": "Los celulares y las computadoras viejas se suelen desechar con la basura común, donde sus metales pesados contaminan el suelo y el agua. Por eso, el texto propone que los fabricantes y comercios reciban los aparatos usados y los envíen a reciclar. ¿Cuál es el tema del texto?",
+          "options": [
+            "La historia de la invención de las computadoras y los celulares.",
+            "Los metales pesados como elementos de la tabla periódica.",
+            "La importancia de reciclar los aparatos electrónicos desechados.",
+            "La venta de aparatos electrónicos nuevos en tiendas departamentales."
+          ],
+          "explanation": "El texto trata del desecho inadecuado de aparatos electrónicos y defiende su reciclaje. Ese es el tema, es decir, el aspecto específico del asunto general de los residuos electrónicos. “La historia de la invención de las computadoras y los celulares” se aparta del texto, que no cuenta esa historia. “La venta de aparatos electrónicos nuevos en tiendas departamentales” confunde el tema con el comercio, que solo se menciona por su función en la recolección. “Los metales pesados como elementos de la tabla periódica” toma el detalle de los metales pesados como si fuera el foco principal."
+        }
+      ]
+    },
+    {
+      "question_id": "13fc1e26-8f8c-fc12-64f4-0ad5f5345191",
+      "source_hash": "59825d33b6ee6e34e700feef6222fd79",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Tema e assunto",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Na crônica, o narrador passa diante da casa onde cresceu, sente o cheiro do bolo da avó e lembra das tardes de brincadeira na calçada. Ao final, percebe que a rua mudou, mas a lembrança permanece intacta. Qual é o tema central da crônica?",
+        "options": [
+          "A importância de construir novas casas nos bairros antigos.",
+          "A violência urbana e a falta de segurança nas ruas do bairro.",
+          "A dificuldade de preparar bolos tradicionais em casas modernas.",
+          "A saudade da infância despertada por lugares e sensações."
+        ],
+        "explanation": "Casa, cheiro de bolo, brincadeiras e a lembrança que permanece formam o tema: saudade da infância. A opção «A dificuldade de preparar bolos tradicionais em casas modernas» toma o bolo, apenas um estímulo da memória, como foco. A opção «A violência urbana e a falta de segurança nas ruas do bairro» introduz violência urbana, ausente do texto. A opção «A importância de construir novas casas nos bairros antigos» inventa uma defesa de construção de casas, tema que não aparece; o narrador apenas nota que a rua mudou."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the short narrative, the narrator walks past the house where they grew up, catches the scent of their grandmother's cake, and recalls afternoons spent playing on the sidewalk. In the end, the narrator realizes that the street has changed but the memory remains intact. What is the central theme of the narrative?",
+          "options": [
+            "The importance of building new homes in old neighborhoods.",
+            "Urban violence and a lack of safety on neighborhood streets.",
+            "The difficulty of making traditional cakes in modern homes.",
+            "Longing for childhood brought back by places and sensations."
+          ],
+          "explanation": "The house, the scent of cake, the games, and the lasting memory form the theme of longing for childhood. “The difficulty of making traditional cakes in modern homes” takes the cake as the focus, even though it merely triggers the memory. “Urban violence and a lack of safety on neighborhood streets” introduces urban violence, which is absent. “The importance of building new homes in old neighborhoods” invents a case for building houses. The narrator simply notices that the street has changed."
+        },
+        {
+          "locale": "es",
+          "prompt": "En la crónica, el narrador pasa frente a la casa donde creció, percibe el olor del pastel de su abuela y recuerda las tardes de juegos en la acera. Al final, se da cuenta de que la calle cambió, pero el recuerdo permanece intacto. ¿Cuál es el tema central de la crónica?",
+          "options": [
+            "La importancia de construir casas nuevas en barrios antiguos.",
+            "La violencia urbana y la falta de seguridad en las calles del barrio.",
+            "La dificultad de preparar pasteles tradicionales en casas modernas.",
+            "La nostalgia por la infancia que despiertan los lugares y las sensaciones."
+          ],
+          "explanation": "La casa, el olor del pastel, los juegos y el recuerdo que perdura conforman el tema de la nostalgia por la infancia. “La dificultad de preparar pasteles tradicionales en casas modernas” toma el pastel como foco, aunque solo es un estímulo para el recuerdo. “La violencia urbana y la falta de seguridad en las calles del barrio” introduce la violencia urbana, que no aparece en el texto. “La importancia de construir casas nuevas en barrios antiguos” inventa una defensa de la construcción de viviendas. El narrador solo observa que la calle ha cambiado."
+        }
+      ]
+    },
+    {
+      "question_id": "20b776e8-fb91-e349-0fa9-d40390563fca",
+      "source_hash": "f304cf9f586d819551140ee9d8d7adfd",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Tema e assunto",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Um artigo sobre redes sociais mostra que adolescentes que passam mais de cinco horas por dia conectados relatam mais ansiedade e menos horas de sono. O autor sugere que escolas e famílias conversem sobre limites de uso. Sendo as redes sociais o assunto geral do texto, qual alternativa apresenta o seu tema, isto é, o recorte específico?",
+        "options": [
+          "A história das redes sociais desde o seu surgimento na internet.",
+          "O uso excessivo de redes sociais e seus efeitos na saúde dos adolescentes.",
+          "A criação de aplicativos de mensagens para o público adolescente.",
+          "As redes sociais como ferramenta de venda para pequenas empresas."
+        ],
+        "explanation": "O assunto é amplo (redes sociais); o tema é o recorte tratado: efeitos do uso excessivo na saúde de adolescentes, como ansiedade e sono. As opções sobre venda para pequenas empresas, criação de aplicativos de mensagens e história das redes sociais continuam no assunto geral, mas tratam de aspectos que o texto não aborda: negócios, criação de aplicativos e história. Elas confundem pertencer ao mesmo assunto com ser o tema do texto."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An article about social media shows that teenagers who spend more than five hours a day online report more anxiety and fewer hours of sleep. The author suggests that schools and families discuss limits on use. Given that social media is the article's general topic, which option identifies its theme, or specific focus?",
+          "options": [
+            "The history of social media since it first appeared on the internet.",
+            "Excessive social media use and its effects on teenagers' health.",
+            "The creation of messaging apps for teenage users.",
+            "Social media as a sales tool for small businesses."
+          ],
+          "explanation": "Social media is the broad topic. The theme is the particular aspect covered: the effects of excessive use on teenagers' health, including anxiety and sleep. The options about sales for small businesses, creating messaging apps, and the history of social media still belong to the general topic, but deal with aspects the text does not address: business, application development, and history. They confuse sharing a topic with identifying the theme of this particular text."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un artículo sobre las redes sociales muestra que los adolescentes que pasan más de cinco horas al día conectados informan de más ansiedad y menos horas de sueño. El autor sugiere que las escuelas y las familias conversen sobre los límites de uso. Si las redes sociales son el asunto general del texto, ¿qué opción presenta el tema, es decir, el aspecto específico que aborda?",
+          "options": [
+            "La historia de las redes sociales desde su aparición en internet.",
+            "El uso excesivo de redes sociales y sus efectos en la salud de los adolescentes.",
+            "La creación de aplicaciones de mensajería para el público adolescente.",
+            "Las redes sociales como herramienta de ventas para las pequeñas empresas."
+          ],
+          "explanation": "Las redes sociales son el asunto amplio. El tema es el aspecto particular tratado: los efectos del uso excesivo en la salud de los adolescentes, como la ansiedad y el sueño. Las opciones sobre ventas para pequeñas empresas, creación de aplicaciones de mensajería e historia de las redes sociales siguen dentro del asunto general, pero tratan aspectos que el texto no aborda: negocios, creación de aplicaciones e historia. Confunden pertenecer al mismo asunto con ser el tema del texto."
+        }
+      ]
+    },
+    {
+      "question_id": "57e737ad-f8bd-934b-6b62-a18d08ac7bfd",
+      "source_hash": "3e7bc82518fa7fa43b540c325b9a6695",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Tema e assunto",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Uma crônica relata que, ao reencontrar a casa de infância, o autor percebeu que o quintal, antes imenso, cabia em poucos passos. Concluiu que as lembranças crescem enquanto os lugares permanecem do mesmo tamanho. O tema da crônica é",
+        "options": [
+          "a necessidade de reformar imóveis herdados da família.",
+          "a distância entre a memória e a realidade revista.",
+          "a decadência das casas antigas nas cidades pequenas.",
+          "o desejo de comprar uma casa com quintal amplo."
+        ],
+        "explanation": "O núcleo está na conclusão do autor: a memória amplia o que a realidade mostra menor. Isso define o tema. Decadência de casas, reforma e desejo de comprar imóvel não aparecem no texto, que usa o quintal apenas como exemplo da distância entre lembrança e realidade."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In a short narrative, an author returns to their childhood home and realizes that the yard, which once seemed immense, is only a few steps across. The author concludes that memories grow while places stay the same size. The theme of the narrative is",
+          "options": [
+            "the need to renovate property inherited from family.",
+            "the gap between memory and reality revisited.",
+            "the decay of old houses in small towns.",
+            "the desire to buy a house with a large yard."
+          ],
+          "explanation": "The core of the narrative lies in the author's conclusion: memory enlarges what turns out to be smaller in reality. That defines the theme. The decay of houses, renovations, and the desire to buy property do not appear in the text. The yard is simply an example of the gap between memory and reality."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una crónica relata que, al regresar a la casa de su infancia, el autor se dio cuenta de que el patio, antes inmenso, cabía en unos pocos pasos. Concluyó que los recuerdos crecen mientras los lugares conservan su tamaño. El tema de la crónica es",
+          "options": [
+            "la necesidad de reformar las viviendas heredadas de la familia.",
+            "la distancia entre el recuerdo y la realidad que se vuelve a ver.",
+            "el deterioro de las casas antiguas en los pueblos pequeños.",
+            "el deseo de comprar una casa con un patio amplio."
+          ],
+          "explanation": "El núcleo del texto está en la conclusión del autor: la memoria agranda lo que la realidad revela como más pequeño. Eso define el tema. El deterioro de las casas, las reformas y el deseo de comprar una vivienda no aparecen en el texto. El patio solo ilustra la distancia entre el recuerdo y la realidad."
+        }
+      ]
+    },
+    {
+      "question_id": "6a4a2e78-2816-5e50-d7ae-3267bffc500e",
+      "source_hash": "323a288c8c554ebeea578af279eb486c",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Tema e assunto",
+      "correct_index": 2,
+      "source": {
+        "prompt": "Pesquisa recente indica que jovens leem mais em telas do que em papel, mas dedicam menos tempo a textos longos. Entre os títulos abaixo, o que melhor sintetiza o tema do trecho é",
+        "options": [
+          "Jovens deixaram de ler porque abandonaram os livros.",
+          "Textos longos: por que as editoras reduziram as tiragens.",
+          "Leitura em telas: mais frequente, porém mais curta.",
+          "Papel versus tela: qual material resiste mais ao tempo."
+        ],
+        "explanation": "O trecho opõe frequência (mais leitura em telas) e duração (textos curtos), e o título 'Leitura em telas: mais frequente, porém mais curta' traduz isso. 'Jovens deixaram de ler porque abandonaram os livros' contraria o texto, que diz que os jovens leem; os outros dois falam de tiragens e de durabilidade do suporte, assuntos que o texto não aborda."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Recent research indicates that young people read more on screens than on paper but spend less time on long texts. Which of the following titles best summarizes the theme of the passage?",
+          "options": [
+            "Young people stopped reading because they gave up books.",
+            "Long texts: why publishers reduced their print runs.",
+            "Screen reading: more frequent but shorter.",
+            "Paper versus screens: which medium stands the test of time better?"
+          ],
+          "explanation": "The passage contrasts frequency, with more reading on screens, and duration, with shorter texts. “Screen reading: more frequent but shorter” captures that contrast. “Young people stopped reading because they gave up books” contradicts the passage, which says that young people do read. The other two titles discuss print runs and the durability of the medium, neither of which the passage addresses."
+        },
+        {
+          "locale": "es",
+          "prompt": "Una investigación reciente indica que los jóvenes leen más en pantallas que en papel, pero dedican menos tiempo a los textos largos. ¿Cuál de los siguientes títulos sintetiza mejor el tema del fragmento?",
+          "options": [
+            "Los jóvenes dejaron de leer porque abandonaron los libros.",
+            "Textos largos: por qué las editoriales redujeron las tiradas.",
+            "La lectura en pantallas: más frecuente, pero más breve.",
+            "Papel frente a pantalla: qué soporte resiste mejor el paso del tiempo."
+          ],
+          "explanation": "El fragmento contrapone la frecuencia, con más lectura en pantallas, y la duración, con textos más breves. “La lectura en pantallas: más frecuente, pero más breve” refleja ese contraste. “Los jóvenes dejaron de leer porque abandonaron los libros” contradice el texto, que dice que los jóvenes sí leen. Los otros dos títulos hablan de tiradas y de la durabilidad del soporte, asuntos que el texto no aborda."
+        }
+      ]
+    },
+    {
+      "question_id": "d510c02f-68ec-262a-e558-dafe6d63ef98",
+      "source_hash": "644080f2c32339464386f4664b42efd1",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Tema e assunto",
+      "correct_index": 3,
+      "source": {
+        "prompt": "Um artigo defende que celulares sejam proibidos durante as aulas, pois a presença do aparelho sobre a mesa diminui a atenção, mesmo quando ele está desligado. Considerando a distinção entre assunto e tema, é correto afirmar que",
+        "options": [
+          "o assunto é a proibição do celular, e o tema é a tecnologia no cotidiano.",
+          "o assunto é a atenção dos alunos, e o tema é o uso de aparelhos eletrônicos.",
+          "o assunto é a desatenção em geral, e o tema é a rotina das escolas.",
+          "o assunto é o celular na escola, e o tema é a proibição em sala como defesa da atenção."
+        ],
+        "explanation": "O assunto é o campo amplo de que o texto trata (celular na escola); o tema é o recorte com posicionamento: proibir em sala para proteger a atenção. As demais opções trocam os níveis ou ampliam demais: atenção e rotina escolar são aspectos soltos, e 'tecnologia no cotidiano' é abrangente demais para o recorte feito."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An article argues that cell phones should be banned during lessons because having a phone on the desk reduces attention even when it is turned off. Considering the distinction between a general topic and a specific theme, which statement is correct?",
+          "options": [
+            "The topic is banning cell phones, and the theme is technology in everyday life.",
+            "The topic is students' attention, and the theme is the use of electronic devices.",
+            "The topic is inattention in general, and the theme is school routines.",
+            "The topic is cell phones at school, and the theme is banning them in class to protect students' attention."
+          ],
+          "explanation": "The topic is the broad area that the passage addresses: cell phones at school. The theme is its specific focus and position: banning phones in class to protect students' attention. The other options confuse these levels or broaden them too much. Attention and school routines are separate aspects, and “technology in everyday life” is too broad for the focus of the passage."
+        },
+        {
+          "locale": "es",
+          "prompt": "Un artículo defiende que se prohíban los celulares durante las clases, porque la presencia del aparato sobre el escritorio reduce la atención incluso cuando está apagado. Si se distingue entre asunto y tema, ¿qué afirmación es correcta?",
+          "options": [
+            "El asunto es la prohibición de los celulares y el tema es la tecnología en la vida cotidiana.",
+            "El asunto es la atención de los estudiantes y el tema es el uso de aparatos electrónicos.",
+            "El asunto es la falta de atención en general y el tema es la rutina escolar.",
+            "El asunto son los celulares en la escuela y el tema es su prohibición en clase para proteger la atención."
+          ],
+          "explanation": "El asunto es el ámbito amplio del que trata el texto: los celulares en la escuela. El tema es el aspecto específico sobre el que se adopta una postura: prohibirlos en clase para proteger la atención. Las demás opciones confunden estos niveles o amplían demasiado el enfoque. La atención y la rutina escolar son aspectos aislados, y “la tecnología en la vida cotidiana” es demasiado amplio para el enfoque del texto."
+        }
+      ]
+    },
+    {
+      "question_id": "e07cd85c-bde5-cecd-1887-bf135188c697",
+      "source_hash": "a7c10a85a1eb6ddc058fecf3f14f66cd",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Tema e assunto",
+      "correct_index": 1,
+      "source": {
+        "prompt": "Quatro títulos foram propostos para um texto cujo assunto geral é a água. O texto mostra que, nas residências, uma torneira pingando e o banho demorado desperdiçam centenas de litros por mês, e propõe pequenos hábitos de economia. Qual título expressa o tema do texto, e não apenas o seu assunto geral?",
+        "options": [
+          "Os rios e os oceanos do mundo",
+          "Como economizar água dentro de casa",
+          "A água no planeta Terra",
+          "O ciclo da água na natureza"
+        ],
+        "explanation": "O assunto é água, ampla demais; o tema é o desperdício doméstico e a economia, que o título «Como economizar água dentro de casa» expressa. A opção «A água no planeta Terra» é o assunto genérico. As opções sobre rios e oceanos e sobre o ciclo da água tratam de aspectos geográficos e naturais da água, que o texto não aborda. Elas servem a qualquer texto sobre água, por isso não representam o recorte específico."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Four titles have been proposed for a text whose general topic is water. The text shows that, in homes, a dripping faucet and long showers waste hundreds of liters each month, and proposes small changes in habits to save water. Which title captures the specific theme of the text rather than its general topic alone?",
+          "options": [
+            "The world's rivers and oceans",
+            "How to save water at home",
+            "Water on planet Earth",
+            "The water cycle in nature"
+          ],
+          "explanation": "The topic is water, which is too broad. The theme is wasting and saving water at home, as captured by “How to save water at home.” “Water on planet Earth” expresses the general topic. The options about rivers and oceans and the water cycle describe geographical and natural aspects of water that the text does not address. They could fit any text about water, so they do not capture this text's specific focus."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se proponen cuatro títulos para un texto cuyo asunto general es el agua. El texto muestra que, en los hogares, un grifo que gotea y las duchas largas desperdician cientos de litros al mes, y propone pequeños cambios de hábitos para ahorrar agua. ¿Qué título expresa el tema específico del texto, más allá de su asunto general?",
+          "options": [
+            "Los ríos y océanos del mundo",
+            "Cómo ahorrar agua en casa",
+            "El agua en el planeta Tierra",
+            "El ciclo del agua en la naturaleza"
+          ],
+          "explanation": "El asunto es el agua, que es demasiado amplio. El tema es el desperdicio y el ahorro de agua en el hogar, expresado en “Cómo ahorrar agua en casa”. “El agua en el planeta Tierra” presenta el asunto genérico. Las opciones sobre ríos y océanos y el ciclo del agua tratan aspectos geográficos y naturales del agua que el texto no aborda. Podrían servir para cualquier texto sobre el agua, por lo que no representan su enfoque específico."
+        }
+      ]
+    },
+    {
+      "question_id": "f5a09c99-bb58-10e0-4314-e2b677289d74",
+      "source_hash": "af28241526e6f50033d31742d5a1cbe6",
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "subject": "portugues",
+      "family": "Tema e assunto",
+      "correct_index": 3,
+      "source": {
+        "prompt": "No fim da tarde, a rua se esvazia. Os portões fecham, as luzes das janelas acendem uma a uma, e o vendedor de pipoca empurra o carrinho de volta para casa, assobiando uma canção que ninguém mais sabe de quem é. O tema predominante do texto é",
+        "options": [
+          "o perigo das ruas desertas durante o período noturno.",
+          "a importância da iluminação pública para a segurança.",
+          "a crise financeira enfrentada pelos vendedores ambulantes da região.",
+          "o recolhimento tranquilo do dia, com ar de rotina e memória."
+        ],
+        "explanation": "O texto descreve o fim do dia por imagens calmas (portões, luzes, assobio), sugerindo rotina e lembrança. Não há menção a dificuldades financeiras, perigo ou iluminação pública: essas leituras projetam no texto assuntos que ele não apresenta."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In the late afternoon, the street empties. Gates close, lights come on in the windows one by one, and the popcorn seller pushes the cart home, whistling a tune whose composer no one remembers anymore. What is the predominant theme of the passage?",
+          "options": [
+            "The danger of deserted streets at night.",
+            "The importance of street lighting for safety.",
+            "The financial crisis facing local street vendors.",
+            "The quiet winding down of the day, evoking routine and memory."
+          ],
+          "explanation": "The passage describes the end of the day through quiet images of gates, lights, and whistling, which suggest routine and memory. It makes no mention of financial hardship, danger, or street lighting. Those readings project topics onto the passage that it does not present."
+        },
+        {
+          "locale": "es",
+          "prompt": "Al final de la tarde, la calle se vacía. Los portones se cierran, las luces se encienden una a una en las ventanas y el vendedor de palomitas empuja su carrito de vuelta a casa, silbando una canción cuya autoría ya nadie recuerda. ¿Cuál es el tema predominante del texto?",
+          "options": [
+            "El peligro de las calles desiertas durante la noche.",
+            "La importancia del alumbrado público para la seguridad.",
+            "La crisis económica de los vendedores ambulantes de la zona.",
+            "El final tranquilo del día, que evoca la rutina y los recuerdos."
+          ],
+          "explanation": "El texto describe el final del día con imágenes tranquilas de portones, luces y silbidos, que evocan la rutina y el recuerdo. No se mencionan dificultades económicas, peligro ni alumbrado público. Esas interpretaciones proyectan sobre el texto asuntos que este no presenta."
+        }
+      ]
+    }
+  ]
+}
