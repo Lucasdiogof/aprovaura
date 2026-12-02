@@ -1,0 +1,432 @@
+{
+  "batch_id": "work-familias-logica-02",
+  "status": "independently_reviewed",
+  "source": "Supabase public.servable_questions",
+  "source_project": "cesuqfgrtcitatxvokez",
+  "notes": "Segunda rodada de Raciocínio Lógico. Recuperada do histórico do Work após reinício do ambiente. Tradução integral e revisão independente aprovadas. Retidas 1efa77ba e 4b7cbbf4 por problemas no original.",
+  "count": 10,
+  "translations_count": 20,
+  "skipped": [],
+  "questions": [
+    {
+      "question_id": "0816bec4-ee04-9430-dd1b-b6879e7683ae",
+      "source_hash": "fe704b22a516ab9efede094d3e29d84e",
+      "subject": "raciocinio_logico",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Premissas: (1) Nenhum analista é distraído. (2) Alguns distraídos são tímidos. Qual conclusão é logicamente garantida por essas premissas?",
+        "options": [
+          "Todo tímido é distraído.",
+          "Alguns tímidos não são analistas.",
+          "Alguns analistas são tímidos.",
+          "Nenhum tímido é analista."
+        ],
+        "explanation": "Existe ao menos um indivíduo distraído e tímido. Como nenhum analista é distraído, esse indivíduo não é analista, logo há tímido que não é analista. Por que as demais não são garantidas: \"alguns analistas são tímidos\" não segue, pois analistas podem ser todos não tímidos; \"todo tímido é distraído\" extrapola, já que as premissas só falam de alguns distraídos tímidos; \"nenhum tímido é analista\" também extrapola, pois pode haver tímidos não distraídos que sejam analistas."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Premises: (1) No analysts are absent-minded. (2) Some absent-minded people are shy. Which conclusion is logically guaranteed by these premises?",
+          "options": [
+            "Every shy person is absent-minded.",
+            "Some shy people are not analysts.",
+            "Some analysts are shy.",
+            "No shy person is an analyst."
+          ],
+          "explanation": "There is at least one person who is both absent-minded and shy. Since no analyst is absent-minded, that person is not an analyst, so there is a shy person who is not an analyst. The other answers are not guaranteed: \"some analysts are shy\" does not follow because all analysts might be non-shy; \"every shy person is absent-minded\" goes too far because the premises refer only to some absent-minded people who are shy; \"no shy person is an analyst\" also goes too far, since shy people who are not absent-minded could be analysts."
+        },
+        {
+          "locale": "es",
+          "prompt": "Premisas: (1) Ningún analista es distraído. (2) Algunas personas distraídas son tímidas. ¿Qué conclusión está garantizada lógicamente por estas premisas?",
+          "options": [
+            "Toda persona tímida es distraída.",
+            "Algunas personas tímidas no son analistas.",
+            "Algunos analistas son tímidos.",
+            "Ninguna persona tímida es analista."
+          ],
+          "explanation": "Existe al menos una persona distraída y tímida. Como ningún analista es distraído, esa persona no es analista. Por tanto, hay una persona tímida que no es analista. Las demás respuestas no están garantizadas: \"algunos analistas son tímidos\" no se deduce, pues puede que ninguno sea tímido; \"toda persona tímida es distraída\" va más allá de las premisas, que solo hablan de algunas personas distraídas que son tímidas; \"ninguna persona tímida es analista\" también va más allá, pues puede haber personas tímidas no distraídas que sean analistas."
+        }
+      ]
+    },
+    {
+      "question_id": "0ee8648b-1b44-a2ad-cfc2-289bf6f1aba8",
+      "source_hash": "b980e561b38a60bff3b52d4d53d320d6",
+      "subject": "raciocinio_logico",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Premissas: (1) Se Rita viaja, então Rita descansa. (2) Se Rita descansa, então Rita rende no trabalho. (3) Rita não rende no trabalho. Qual conclusão decorre necessariamente das premissas?",
+        "options": [
+          "Rita viajou, mas não descansou.",
+          "Rita não viajou.",
+          "Rita descansou, mas não viajou.",
+          "Rita viajou e também descansou."
+        ],
+        "explanation": "Pela premissa 3, Rita não rende; pela contrapositiva da 2, se não rende então não descansa; pela contrapositiva da 1, se não descansa então não viaja. Logo, Rita não viajou (e também não descansou). Por que as demais estão erradas: \"viajou, mas não descansou\" contradiz a premissa 1, pois viajar implica descansar; \"descansou, mas não viajou\" contradiz a cadeia, já que descansar implicaria render no trabalho; \"viajou e também descansou\" contradiz a premissa 3 por levar a render no trabalho."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Premises: (1) If Rita travels, then Rita gets some rest. (2) If Rita gets some rest, then Rita is productive at work. (3) Rita is not productive at work. Which conclusion necessarily follows from the premises?",
+          "options": [
+            "Rita traveled, but she did not get any rest.",
+            "Rita did not travel.",
+            "Rita got some rest, but she did not travel.",
+            "Rita traveled and also got some rest."
+          ],
+          "explanation": "Premise 3 says Rita is not productive. By the contrapositive of premise 2, if she is not productive, she does not get any rest. By the contrapositive of premise 1, if she does not get any rest, she does not travel. Therefore Rita did not travel (and did not get any rest either). The other answers are wrong because \"traveled, but did not get any rest\" contradicts premise 1, since traveling implies getting some rest; \"got some rest, but did not travel\" contradicts the chain of reasoning, since resting would imply being productive at work; \"traveled and also got some rest\" contradicts premise 3 because it would imply that she was productive at work."
+        },
+        {
+          "locale": "es",
+          "prompt": "Premisas: (1) Si Rita viaja, entonces Rita descansa. (2) Si Rita descansa, entonces Rita rinde en el trabajo. (3) Rita no rinde en el trabajo. ¿Qué conclusión se deduce necesariamente de las premisas?",
+          "options": [
+            "Rita viajó, pero no descansó.",
+            "Rita no viajó.",
+            "Rita descansó, pero no viajó.",
+            "Rita viajó y también descansó."
+          ],
+          "explanation": "Por la premisa 3, Rita no rinde. Por la contrapositiva de la premisa 2, si no rinde, entonces no descansa. Por la contrapositiva de la premisa 1, si no descansa, entonces no viaja. Por lo tanto, Rita no viajó (y tampoco descansó). Las demás respuestas son incorrectas porque \"viajó, pero no descansó\" contradice la premisa 1, ya que viajar implica descansar; \"descansó, pero no viajó\" contradice la cadena de razonamiento, pues descansar implicaría rendir en el trabajo; \"viajó y también descansó\" contradice la premisa 3, porque implicaría rendir en el trabajo."
+        }
+      ]
+    },
+    {
+      "question_id": "12986a76-c748-d9c3-5deb-88a2a5ca6657",
+      "source_hash": "1874d287afab92a86680c424abb49a39",
+      "subject": "raciocinio_logico",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Numa ilha, cavaleiros sempre dizem a verdade e mentirosos sempre mentem. A diz: \"B é mentiroso.\" B diz: \"A e C são do mesmo tipo.\" C diz: \"B é cavaleiro.\" Quem é quem?",
+        "options": [
+          "B é cavaleiro; A e C são mentirosos.",
+          "A e C são cavaleiros; B é mentiroso.",
+          "A, B e C são todos mentirosos.",
+          "A é cavaleiro; B e C são mentirosos."
+        ],
+        "explanation": "A e B têm tipos opostos, pois A afirma que B é mentiroso; C concorda com o tipo de B, pois afirma que B é cavaleiro. Logo A e C têm tipos opostos, e B, que diz que são iguais, mente: B é mentiroso, A cavaleiro, C mentiroso. Por que as demais estão erradas: \"A e C cavaleiros; B mentiroso\" torna verdadeira a fala de B (A e C iguais), mas B mentiroso deveria mentir; \"B cavaleiro; A e C mentirosos\" é coerente para A (mentiroso que diz algo falso) e para B, mas C, mentiroso, diria algo verdadeiro ao afirmar que B é cavaleiro, contradição; \"A, B e C todos mentirosos\" faz a fala de A ser falsa, ou seja, B seria cavaleiro, contradição."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "On an island, knights always tell the truth and liars always lie. A says, \"B is a liar.\" B says, \"A and C are of the same type.\" C says, \"B is a knight.\" Who is who?",
+          "options": [
+            "B is a knight; A and C are liars.",
+            "A and C are knights; B is a liar.",
+            "A, B, and C are all liars.",
+            "A is a knight; B and C are liars."
+          ],
+          "explanation": "A and B are opposite types because A says B is a liar. C is the same type as B because C says B is a knight. Therefore A and C are opposite types, and B, who claims they are the same, is lying: B is a liar, A is a knight, and C is a liar. The other answers are wrong: \"A and C are knights; B is a liar\" makes B’s statement true (A and C are the same), but B is supposed to lie; \"B is a knight; A and C are liars\" is consistent for A (a liar making a false statement) and B, but C, a liar, would tell the truth by stating that B is a knight, a contradiction; \"A, B, and C are all liars\" requires A’s statement to be false, meaning B would be a knight, a contradiction."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una isla, los caballeros siempre dicen la verdad y los mentirosos siempre mienten. A dice: \"B es mentiroso\". B dice: \"A y C son del mismo tipo\". C dice: \"B es caballero\". ¿Quién es quién?",
+          "options": [
+            "B es caballero; A y C son mentirosos.",
+            "A y C son caballeros; B es mentiroso.",
+            "A, B y C son todos mentirosos.",
+            "A es caballero; B y C son mentirosos."
+          ],
+          "explanation": "A y B son de tipos opuestos porque A afirma que B es mentiroso. C es del mismo tipo que B porque afirma que B es caballero. Por lo tanto, A y C son de tipos opuestos, y B, que dice que son iguales, miente: B es mentiroso, A es caballero y C es mentiroso. Las demás respuestas son incorrectas: \"A y C son caballeros; B es mentiroso\" hace verdadera la afirmación de B (A y C son iguales), pero B debería mentir; \"B es caballero; A y C son mentirosos\" es coherente para A (un mentiroso que afirma algo falso) y para B, pero C, que es mentiroso, diría la verdad al afirmar que B es caballero, una contradicción; \"A, B y C son todos mentirosos\" exige que la afirmación de A sea falsa, por lo que B sería caballero, una contradicción."
+        }
+      ]
+    },
+    {
+      "question_id": "54962193-b265-2004-17ec-bfcb9b76e4ce",
+      "source_hash": "87ddd5eb99be26aa7ec12a4b11f0f97d",
+      "subject": "raciocinio_logico",
+      "correct_index": 0,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Três pessoas, Ana, Bruno e Carla, são suspeitas de ter quebrado um vaso, e apenas uma o fez. Ana diz: \"Foi a Carla.\" Bruno diz: \"Não fui eu.\" Carla diz: \"A Ana mente.\" Sabendo que exatamente uma das três afirmações é verdadeira, quem quebrou o vaso?",
+        "options": [
+          "Bruno",
+          "Carla",
+          "Ana",
+          "Não é possível determinar"
+        ],
+        "explanation": "Testando cada culpado: se fosse Ana, Bruno e Carla diriam a verdade (2 verdadeiras); se fosse Carla, Ana e Bruno diriam (2); se for Bruno, só a de Carla é verdadeira. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: Ana geraria duas afirmações verdadeiras (Bruno e Carla); Carla geraria duas verdadeiras (Ana e Bruno); Não é possível determinar há solução única, portanto é possível determinar."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Three people, Ana, Bruno, and Carla, are suspected of breaking a vase, and only one of them did it. Ana says, \"It was Carla.\" Bruno says, \"It wasn’t me.\" Carla says, \"Ana is lying.\" Exactly one of the three statements is true. Who broke the vase?",
+          "options": [
+            "Bruno",
+            "Carla",
+            "Ana",
+            "It cannot be determined"
+          ],
+          "explanation": "Test each possible culprit. If it were Ana, Bruno and Carla would tell the truth (2 true statements). If it were Carla, Ana and Bruno would tell the truth (2). If it is Bruno, only Carla’s statement is true. Always check the unit and how the question is interpreted before choosing. The other answers are wrong because Ana yields two true statements (Bruno and Carla); Carla yields two true statements (Ana and Bruno); and “it cannot be determined” is ruled out by the unique solution."
+        },
+        {
+          "locale": "es",
+          "prompt": "Tres personas, Ana, Bruno y Carla, son sospechosas de haber roto un jarrón y solo una lo hizo. Ana dice: \"Fue Carla\". Bruno dice: \"No fui yo\". Carla dice: \"Ana miente\". Si exactamente una de las tres afirmaciones es verdadera, ¿quién rompió el jarrón?",
+          "options": [
+            "Bruno",
+            "Carla",
+            "Ana",
+            "No puede determinarse"
+          ],
+          "explanation": "Al evaluar a cada posible culpable, si fuera Ana, Bruno y Carla dirían la verdad (2 afirmaciones verdaderas); si fuera Carla, Ana y Bruno dirían la verdad (2); si es Bruno, solo la afirmación de Carla es verdadera. Comprueba siempre la unidad y la interpretación del enunciado antes de elegir. Las demás respuestas son incorrectas porque Ana daría lugar a dos afirmaciones verdaderas (Bruno y Carla); Carla daría lugar a dos (Ana y Bruno); y \"no puede determinarse\" queda descartada porque hay una solución única."
+        }
+      ]
+    },
+    {
+      "question_id": "8bad34d8-0787-f543-7200-173cea78ccac",
+      "source_hash": "bf0698ab6f895ba3496c96295036959c",
+      "subject": "raciocinio_logico",
+      "correct_index": 0,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Numa ilha, cada habitante ou sempre diz a verdade ou sempre mente. A diz: \"B é mentiroso.\" B diz: \"C é mentiroso.\" C diz: \"A e B são mentirosos.\" Quantos desses três habitantes são mentirosos?",
+        "options": [
+          "2",
+          "3",
+          "1",
+          "0"
+        ],
+        "explanation": "Se A fosse sincero, B seria mentiroso e C sincero, mas C diria uma falsidade. Logo A mente, B é sincero e C mente: 2 mentirosos. Confira sempre a unidade e a interpretação do enunciado antes de escolher. Por que as demais estão erradas: 0 é impossível, pois C se contradiria; 1 aceita A sincero, o que gera contradição; 3 exige que todos mintam, mas então B diria a verdade."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "On an island, each inhabitant either always tells the truth or always lies. A says, \"B is a liar.\" B says, \"C is a liar.\" C says, \"A and B are liars.\" How many of these three inhabitants are liars?",
+          "options": [
+            "2",
+            "3",
+            "1",
+            "0"
+          ],
+          "explanation": "If A told the truth, B would be a liar and C would be truthful, but C would then make a false statement. Therefore A lies, B tells the truth, and C lies, making 2 liars. Always check the unit and how the question is interpreted before choosing. The other answers are wrong because 0 is impossible, since C would contradict themself; 1 accepts A as truthful, which leads to a contradiction; 3 requires everyone to lie, but B would then tell the truth."
+        },
+        {
+          "locale": "es",
+          "prompt": "En una isla, cada habitante siempre dice la verdad o siempre miente. A dice: \"B es mentiroso\". B dice: \"C es mentiroso\". C dice: \"A y B son mentirosos\". ¿Cuántos de esos tres habitantes son mentirosos?",
+          "options": [
+            "2",
+            "3",
+            "1",
+            "0"
+          ],
+          "explanation": "Si A dijera la verdad, B mentiría y C diría la verdad, pero entonces la afirmación de C sería falsa. Por lo tanto, A miente, B dice la verdad y C miente: hay 2 mentirosos. Comprueba siempre la unidad y la interpretación del enunciado antes de elegir. Las demás respuestas son incorrectas porque 0 es imposible, ya que C se contradiría; 1 acepta que A dice la verdad, lo que lleva a una contradicción; 3 exige que todos mientan, pero entonces B diría la verdad."
+        }
+      ]
+    },
+    {
+      "question_id": "8e931106-c4d5-ecde-d4d0-9a56e7305b0a",
+      "source_hash": "48c1add7efe9427116320a536a9cead9",
+      "subject": "raciocinio_logico",
+      "correct_index": 3,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Ana, Bia e Caio são irmãos e um deles quebrou um vaso. Ana diz: \"Bia quebrou o vaso.\" Bia diz: \"Eu não quebrei o vaso.\" Caio diz: \"Ana está mentindo.\" Sabendo que exatamente uma das três declarações é verdadeira, quem quebrou o vaso?",
+        "options": [
+          "Ana quebrou o vaso.",
+          "Os dados não permitem identificar o culpado.",
+          "Caio quebrou o vaso.",
+          "Bia quebrou o vaso."
+        ],
+        "explanation": "Testando cada hipótese: se Bia é a culpada, Ana diz a verdade, Bia mente e Caio mente (Ana não está mentindo), logo só uma é verdadeira, o que satisfaz o enunciado. Por que as demais estão erradas: se Ana fosse a culpada, Bia diria a verdade e Caio também (Ana mente), dando duas verdadeiras; se Caio fosse o culpado, Bia e Caio diriam verdades, de novo duas; como só uma hipótese é consistente, os dados permitem sim identificar o culpado."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Ana, Bia, and Caio are siblings, and one of them broke a vase. Ana says, \"Bia broke the vase.\" Bia says, \"I didn’t break the vase.\" Caio says, \"Ana is lying.\" Exactly one of the three statements is true. Who broke the vase?",
+          "options": [
+            "Ana broke the vase.",
+            "The information does not identify the culprit.",
+            "Caio broke the vase.",
+            "Bia broke the vase."
+          ],
+          "explanation": "Testing each possibility shows that if Bia is the culprit, Ana tells the truth, Bia lies, and Caio lies (Ana is not lying). Only one statement is true, as required. The other answers are wrong because if Ana broke the vase, Bia and Caio would both tell the truth (Ana lies), giving two true statements. If Caio broke the vase, Bia and Caio would again both tell the truth. Only one possibility is consistent, so the information does identify the culprit."
+        },
+        {
+          "locale": "es",
+          "prompt": "Ana, Bia y Caio son hermanos y uno de ellos rompió un jarrón. Ana dice: \"Bia rompió el jarrón\". Bia dice: \"Yo no rompí el jarrón\". Caio dice: \"Ana está mintiendo\". Si exactamente una de las tres declaraciones es verdadera, ¿quién rompió el jarrón?",
+          "options": [
+            "Ana rompió el jarrón.",
+            "Los datos no permiten identificar al culpable.",
+            "Caio rompió el jarrón.",
+            "Bia rompió el jarrón."
+          ],
+          "explanation": "Al evaluar cada hipótesis, si Bia es la culpable, Ana dice la verdad, Bia miente y Caio miente (Ana no está mintiendo). Solo una declaración es verdadera, como exige el enunciado. Las demás respuestas son incorrectas porque si Ana fuera la culpable, Bia y Caio dirían la verdad (Ana miente), de modo que habría dos declaraciones verdaderas. Si Caio fuera el culpable, Bia y Caio volverían a decir la verdad. Como solo una hipótesis es coherente, los datos sí permiten identificar al culpable."
+        }
+      ]
+    },
+    {
+      "question_id": "9b5a3adc-72c9-513d-39c1-3a279a34249a",
+      "source_hash": "287880ac71fe79af00987795a0efa925",
+      "subject": "raciocinio_logico",
+      "correct_index": 0,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Em lógica, uma proposição é uma sentença declarativa à qual se pode atribuir, sem ambiguidade, o valor verdadeiro ou o valor falso. Entre as sentenças a seguir, qual é uma proposição?",
+        "options": [
+          "A raiz quadrada de 81 é igual a 9.",
+          "Calcule a raiz quadrada de 81 sem calculadora.",
+          "Qual é a raiz quadrada de 81 neste exercício?",
+          "A raiz quadrada de x é igual a 9."
+        ],
+        "explanation": "Proposição é sentença declarativa com valor lógico definido. \"A raiz quadrada de 81 é igual a 9\" afirma algo que é verdadeiro, logo é proposição. Por que as demais não são: a pergunta sobre a raiz quadrada de 81 é interrogativa e não afirma nada; \"Calcule a raiz quadrada de 81\" é imperativa, é uma ordem e não admite V ou F; \"A raiz quadrada de x é igual a 9\" é sentença aberta, pois o valor de x não foi fixado e o resultado depende dele."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "In logic, a proposition is a declarative sentence that can unambiguously be assigned a truth value of true or false. Which of the following sentences is a proposition?",
+          "options": [
+            "The square root of 81 is 9.",
+            "Calculate the square root of 81 without a calculator.",
+            "What is the square root of 81 in this exercise?",
+            "The square root of x is 9."
+          ],
+          "explanation": "A proposition is a declarative sentence with a definite truth value. \"The square root of 81 is 9\" states something true, so it is a proposition. The other sentences are not propositions: asking about the square root of 81 is a question and asserts nothing; \"Calculate the square root of 81\" is an imperative, a command that cannot be T or F; \"The square root of x is 9\" is an open sentence because x has not been fixed and the result depends on its value."
+        },
+        {
+          "locale": "es",
+          "prompt": "En lógica, una proposición es una oración declarativa a la que se puede asignar sin ambigüedad un valor de verdad verdadero o falso. ¿Cuál de las siguientes oraciones es una proposición?",
+          "options": [
+            "La raíz cuadrada de 81 es igual a 9.",
+            "Calcula la raíz cuadrada de 81 sin calculadora.",
+            "¿Cuál es la raíz cuadrada de 81 en este ejercicio?",
+            "La raíz cuadrada de x es igual a 9."
+          ],
+          "explanation": "Una proposición es una oración declarativa con un valor de verdad definido. \"La raíz cuadrada de 81 es igual a 9\" afirma algo verdadero, por lo que es una proposición. Las demás no lo son: la pregunta sobre la raíz cuadrada de 81 es interrogativa y no afirma nada; \"Calcula la raíz cuadrada de 81\" es imperativa, una orden que no admite V o F; \"La raíz cuadrada de x es igual a 9\" es una oración abierta, porque no se ha fijado el valor de x y el resultado depende de él."
+        }
+      ]
+    },
+    {
+      "question_id": "a20ce53f-accc-f6f1-f893-d6b56d1bba9f",
+      "source_hash": "22a0ec80e2fccbae9007b14fa4b01cd0",
+      "subject": "raciocinio_logico",
+      "correct_index": 2,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Considere a proposição composta \"Se Marta estuda, então Marta é aprovada\". Em qual situação essa condicional é falsa?",
+        "options": [
+          "Marta estuda e Marta é aprovada.",
+          "Marta não estuda e Marta é aprovada.",
+          "Marta estuda e Marta não é aprovada.",
+          "Marta não estuda e Marta não é aprovada."
+        ],
+        "explanation": "A condicional p→q só é falsa quando o antecedente é verdadeiro e o consequente é falso: Marta estuda (V) e não é aprovada (F). Por que as outras estão erradas: \"não estuda e é aprovada\" deixa o antecedente falso, e condicional com antecedente falso é verdadeira; \"não estuda e não é aprovada\" também tem antecedente falso, logo a condicional é verdadeira; \"estuda e é aprovada\" tem antecedente e consequente verdadeiros, o que torna a condicional verdadeira."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "Consider the compound proposition \"If Marta studies, then Marta passes.\" In which situation is this conditional false?",
+          "options": [
+            "Marta studies and Marta passes.",
+            "Marta does not study and Marta passes.",
+            "Marta studies and Marta does not pass.",
+            "Marta does not study and Marta does not pass."
+          ],
+          "explanation": "A conditional p→q is false only when the antecedent is true and the consequent is false: Marta studies (T) and does not pass (F). The other answers are wrong because \"does not study and passes\" makes the antecedent false, and a conditional with a false antecedent is true; \"does not study and does not pass\" also has a false antecedent, so the conditional is true; \"studies and passes\" has a true antecedent and a true consequent, making the conditional true."
+        },
+        {
+          "locale": "es",
+          "prompt": "Considera la proposición compuesta \"Si Marta estudia, entonces Marta aprueba\". ¿En qué situación es falsa esta condicional?",
+          "options": [
+            "Marta estudia y Marta aprueba.",
+            "Marta no estudia y Marta aprueba.",
+            "Marta estudia y Marta no aprueba.",
+            "Marta no estudia y Marta no aprueba."
+          ],
+          "explanation": "La condicional p→q solo es falsa cuando el antecedente es verdadero y el consecuente es falso: Marta estudia (V) y no aprueba (F). Las demás respuestas son incorrectas porque \"no estudia y aprueba\" hace que el antecedente sea falso, y una condicional con antecedente falso es verdadera; \"no estudia y no aprueba\" también tiene un antecedente falso, por lo que la condicional es verdadera; \"estudia y aprueba\" tiene antecedente y consecuente verdaderos, lo que hace que la condicional sea verdadera."
+        }
+      ]
+    },
+    {
+      "question_id": "d70ffe83-e2ff-cde4-f691-4a8d14d03d5c",
+      "source_hash": "262574a4addc68098754b54b3c9e75f5",
+      "subject": "raciocinio_logico",
+      "correct_index": 1,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Sabe-se que a proposição \"João é médico se e somente se Pedro é engenheiro\" é verdadeira e que a proposição \"Pedro é engenheiro\" é falsa. Com base apenas nisso, qual das afirmações é verdadeira?",
+        "options": [
+          "João é médico ou Pedro é engenheiro.",
+          "João não é médico.",
+          "João é médico e Pedro não é engenheiro.",
+          "Se João não é médico, então Pedro é engenheiro."
+        ],
+        "explanation": "O bicondicional é verdadeiro quando os dois lados têm o mesmo valor. Como \"Pedro é engenheiro\" é falsa, \"João é médico\" também é falsa, ou seja, João não é médico. Por que as demais estão erradas: \"João é médico e Pedro não é engenheiro\" exige que João seja médico, o que é falso; \"João é médico ou Pedro é engenheiro\" é disjunção de duas falsas, logo falsa; \"Se João não é médico, então Pedro é engenheiro\" tem antecedente verdadeiro e consequente falso, portanto é falsa."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "The proposition \"João is a doctor if and only if Pedro is an engineer\" is true, and the proposition \"Pedro is an engineer\" is false. Based on this information alone, which statement is true?",
+          "options": [
+            "João is a doctor or Pedro is an engineer.",
+            "João is not a doctor.",
+            "João is a doctor and Pedro is not an engineer.",
+            "If João is not a doctor, then Pedro is an engineer."
+          ],
+          "explanation": "The biconditional is true when both sides have the same truth value. Since \"Pedro is an engineer\" is false, \"João is a doctor\" is false as well, so João is not a doctor. The other answers are wrong because \"João is a doctor and Pedro is not an engineer\" requires João to be a doctor, which is false; \"João is a doctor or Pedro is an engineer\" is a disjunction of two false statements, so it is false; \"If João is not a doctor, then Pedro is an engineer\" has a true antecedent and a false consequent, so it is false."
+        },
+        {
+          "locale": "es",
+          "prompt": "Se sabe que la proposición \"João es médico si y solo si Pedro es ingeniero\" es verdadera y que \"Pedro es ingeniero\" es falsa. Basándose únicamente en esto, ¿qué afirmación es verdadera?",
+          "options": [
+            "João es médico o Pedro es ingeniero.",
+            "João no es médico.",
+            "João es médico y Pedro no es ingeniero.",
+            "Si João no es médico, entonces Pedro es ingeniero."
+          ],
+          "explanation": "La bicondicional es verdadera cuando ambos lados tienen el mismo valor de verdad. Como \"Pedro es ingeniero\" es falsa, \"João es médico\" también es falsa, es decir, João no es médico. Las demás respuestas son incorrectas porque \"João es médico y Pedro no es ingeniero\" exige que João sea médico, lo cual es falso; \"João es médico o Pedro es ingeniero\" es una disyunción de dos afirmaciones falsas, por lo que es falsa; \"Si João no es médico, entonces Pedro es ingeniero\" tiene un antecedente verdadero y un consecuente falso, por lo que es falsa."
+        }
+      ]
+    },
+    {
+      "question_id": "e31072cf-edd8-a18d-70fe-97fb52e69b63",
+      "source_hash": "e34d4630e275019be64df874c1ab8edb",
+      "subject": "raciocinio_logico",
+      "correct_index": 2,
+      "source_hash_method": "md5(jsonb_build_array(prompt,options,correct_index,explanation)::text)",
+      "family": "individual",
+      "source": {
+        "prompt": "Um argumento é válido quando suas premissas verdadeiras garantem a verdade da conclusão. Qual dos argumentos abaixo é válido?",
+        "options": [
+          "Se o sistema falha, o alarme toca. O sistema não falhou. Logo, o alarme não tocou.",
+          "Se o sistema falha, o alarme toca. O alarme tocou. Logo, o sistema falhou.",
+          "Se o sistema falha, o alarme toca. O sistema falhou. Logo, o alarme tocou.",
+          "Se o sistema falha, o alarme toca. Se o alarme toca, o técnico é chamado. Logo, se o técnico é chamado, o sistema falhou."
+        ],
+        "explanation": "Válido é o argumento \"Se o sistema falha, o alarme toca. O sistema falhou. Logo, o alarme tocou\": é modus ponens (afirma o antecedente e conclui o consequente), forma que nunca leva de premissas verdadeiras a conclusão falsa. Por que os demais são inválidos: \"O alarme tocou. Logo, o sistema falhou\" afirma o consequente, e o alarme pode ter outra causa; \"O sistema não falhou. Logo, o alarme não tocou\" nega o antecedente, falácia análoga; o argumento com \"se o alarme toca, o técnico é chamado\" inverte o silogismo hipotético, pois as premissas levam a \"se o sistema falha, o técnico é chamado\" e não à recíproca \"se o técnico é chamado, o sistema falhou\"."
+      },
+      "translations": [
+        {
+          "locale": "en",
+          "prompt": "An argument is valid when the truth of its premises guarantees the truth of its conclusion. Which of the following arguments is valid?",
+          "options": [
+            "If the system fails, the alarm sounds. The system did not fail. Therefore, the alarm did not sound.",
+            "If the system fails, the alarm sounds. The alarm sounded. Therefore, the system failed.",
+            "If the system fails, the alarm sounds. The system failed. Therefore, the alarm sounded.",
+            "If the system fails, the alarm sounds. If the alarm sounds, the technician is called. Therefore, if the technician is called, the system failed."
+          ],
+          "explanation": "The valid argument is \"If the system fails, the alarm sounds. The system failed. Therefore, the alarm sounded.\" This is modus ponens (affirm the antecedent and infer the consequent), a form that never leads from true premises to a false conclusion. The other arguments are invalid: \"The alarm sounded. Therefore, the system failed\" affirms the consequent, and the alarm might have another cause; \"The system did not fail. Therefore, the alarm did not sound\" denies the antecedent, a similar fallacy; the argument with \"if the alarm sounds, the technician is called\" reverses the hypothetical syllogism, since the premises yield \"if the system fails, the technician is called,\" not its converse, \"if the technician is called, the system failed.\""
+        },
+        {
+          "locale": "es",
+          "prompt": "Un argumento es válido cuando la verdad de sus premisas garantiza la verdad de su conclusión. ¿Cuál de los siguientes argumentos es válido?",
+          "options": [
+            "Si el sistema falla, suena la alarma. El sistema no falló. Por lo tanto, la alarma no sonó.",
+            "Si el sistema falla, suena la alarma. La alarma sonó. Por lo tanto, el sistema falló.",
+            "Si el sistema falla, suena la alarma. El sistema falló. Por lo tanto, la alarma sonó.",
+            "Si el sistema falla, suena la alarma. Si suena la alarma, se llama al técnico. Por lo tanto, si se llama al técnico, el sistema falló."
+          ],
+          "explanation": "El argumento válido es \"Si el sistema falla, suena la alarma. El sistema falló. Por lo tanto, la alarma sonó\". Es un modus ponens (afirma el antecedente y deduce el consecuente), una forma que nunca lleva de premisas verdaderas a una conclusión falsa. Los demás argumentos son inválidos: \"La alarma sonó. Por lo tanto, el sistema falló\" afirma el consecuente, y la alarma puede tener otra causa; \"El sistema no falló. Por lo tanto, la alarma no sonó\" niega el antecedente, una falacia análoga; el argumento con \"si suena la alarma, se llama al técnico\" invierte el silogismo hipotético, pues las premisas llevan a \"si el sistema falla, se llama al técnico\", no a su recíproca, \"si se llama al técnico, el sistema falló\"."
+        }
+      ]
+    }
+  ]
+}
