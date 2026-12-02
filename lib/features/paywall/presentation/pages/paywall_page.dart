@@ -18,6 +18,7 @@ import 'package:aura/features/portal/l10n/portal_strings.dart';
 import 'package:aura/shared/utils/external_link.dart';
 import 'package:aura/features/aurudo_reaction/presentation/aura_particles.dart';
 import 'package:aura/shared/widgets/aura_glow_button.dart';
+import 'package:aura/shared/widgets/modern_app_bar.dart';
 import 'package:aura/shared/widgets/aura/aurudo_illustration.dart';
 
 /// Tela de assinatura Premium. Obrigatória quando o acesso está bloqueado
@@ -341,26 +342,52 @@ class _PaywallViewState extends State<_PaywallView> {
             final name = charge?.plan == PayPlan.annual
                 ? t('Premium anual', 'Annual Premium', 'Premium anual')
                 : t('Premium mensal', 'Monthly Premium', 'Premium mensual');
-            return PaywallFrame(
-              showMark: false,
-              showMascot: false,
-              onClose: () => _close(context),
-              children: [
-                PaywallCard(
-                  child: charge == null
-                      ? const PixLoadingArea()
-                      : PixPaymentPanel(
-                          key: ValueKey(charge.id),
-                          charge: charge,
-                          planName: name,
-                          priceLabel: t.money(charge.amountCents),
-                          onCheck: cubit.checkCharge,
-                          generating: s.phase == PayPhase.purchasing,
-                          onNewCharge: () =>
-                              unawaited(cubit.createCharge(charge.plan, 'pix')),
+            // Tela comum do app: barra com título e voltar, conteúdo no padrão das demais páginas.
+            return Scaffold(
+              backgroundColor: context.colors.background,
+              body: Column(
+                children: [
+                  ModernAppBar(
+                    title: t(
+                      'Pagamento via Pix',
+                      'Pay with Pix',
+                      'Pago con Pix',
+                    ),
+                    showBackButton: true,
+                    onBack: () => _close(context),
+                  ),
+                  Expanded(
+                    child: Center(
+                      child: ConstrainedBox(
+                        constraints: const BoxConstraints(maxWidth: 640),
+                        child: ListView(
+                          padding: const EdgeInsets.all(
+                            AppSpacing.pageHorizontal,
+                          ),
+                          children: [
+                            charge == null
+                                ? const Padding(
+                                    padding: EdgeInsets.only(top: 140),
+                                    child: PixLoadingArea(),
+                                  )
+                                : PixPaymentPanel(
+                                    key: ValueKey(charge.id),
+                                    charge: charge,
+                                    planName: name,
+                                    priceLabel: t.money(charge.amountCents),
+                                    onCheck: cubit.checkCharge,
+                                    generating: s.phase == PayPhase.purchasing,
+                                    onNewCharge: () => unawaited(
+                                      cubit.createCharge(charge.plan, 'pix'),
+                                    ),
+                                  ),
+                          ],
                         ),
-                ),
-              ],
+                      ),
+                    ),
+                  ),
+                ],
+              ),
             );
           }
           final options = _options(s, t, here);
