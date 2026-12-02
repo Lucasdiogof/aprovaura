@@ -1,4 +1,4 @@
-# Exigências, recomendações e decisões jurídicas do AprovaAura (27/11/2026)
+# Exigências, recomendações e decisões jurídicas do AprovAura (27/11/2026)
 
 > Organização do que já se sabe. **Não é parecer jurídico.** Dados cadastrais só os já públicos nos documentos; nada foi inventado. Fontes: `docs/release/FATOS_ETAPA09.md`, `docs/legal/README.md`, leitura da Resolução CD/ANPD 2/2022 em portal de terceiros (conferir no DOU/ANPD antes de decidir).
 

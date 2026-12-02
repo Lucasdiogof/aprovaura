@@ -1,10 +1,10 @@
-# Política de Privacidad — AprovaAura
+# Política de Privacidad — AprovAura
 
 Versión 2027-01-15.
 
 > (Traducción del texto en portugués de Brasil. En caso de divergencia, prevalece el texto pt-BR.)
 
-Esta Política explica qué datos trata AprovaAura, para qué, con quién los compartimos y cuáles son tus derechos (Ley General de Protección de Datos de Brasil — LGPD). Sustituye a la política del 01/12/2026 (versión 2026-12-01). Qué cambió: fecha de nacimiento y autorización del responsable para menores (puntos 2 y 10), reglas de edad para la corrección por IA y para la compartición con un profesor (puntos 5 y 9), denuncias dentro de la app y nuevos plazos de conservación (punto 7).
+Esta Política explica qué datos trata AprovAura, para qué, con quién los compartimos y cuáles son tus derechos (Ley General de Protección de Datos de Brasil — LGPD). Sustituye a la política del 01/12/2026 (versión 2026-12-01). Qué cambió: fecha de nacimiento y autorización del responsable para menores (puntos 2 y 10), reglas de edad para la corrección por IA y para la compartición con un profesor (puntos 5 y 9), denuncias dentro de la app y nuevos plazos de conservación (punto 7).
 
 ## 1. Responsable y contacto
 
@@ -36,7 +36,7 @@ Canal de privacidad y soporte: marketing@lucksrei.com · https://lucksrei.com/pr
 - Para cuentas nuevas creadas con estos proveedores pedimos **nombre y nombre de usuario** (puedes editar lo que sugiera el proveedor) y la **aceptación de los Términos y de esta Política**.
 - **No hay una pantalla para conectar o desconectar proveedores.** Si entras con Google o Apple usando el mismo correo de una cuenta que ya existe y cuyo correo ya fue comprobado, el acceso se asocia a esa cuenta; con un correo distinto (por ejemplo, "Ocultar mi correo"), se crea una cuenta nueva.
 - Puedes **crear o cambiar una contraseña** en Perfil → Mi cuenta → Seguridad y recuperarla desde la pantalla de acceso. Las contraseñas **no se guardan en texto plano**: las credenciales las gestiona el servicio de autenticación (Supabase).
-- **Cómo dejar de usar el proveedor:** puedes quitar el acceso de AprovaAura en la configuración de tu cuenta de Google o Apple (Apple: Ajustes → tu nombre → Iniciar sesión con Apple). Esto impide nuevos accesos por ese proveedor, pero **no elimina** tu cuenta ni tus datos aquí; si no tienes contraseña, crea una antes para seguir entrando. Para borrarlo todo, elimina la cuenta (punto 8): los datos de acceso con el proveedor se borran y, en el caso de Apple, el token se revoca.
+- **Cómo dejar de usar el proveedor:** puedes quitar el acceso de AprovAura en la configuración de tu cuenta de Google o Apple (Apple: Ajustes → tu nombre → Iniciar sesión con Apple). Esto impide nuevos accesos por ese proveedor, pero **no elimina** tu cuenta ni tus datos aquí; si no tienes contraseña, crea una antes para seguir entrando. Para borrarlo todo, elimina la cuenta (punto 8): los datos de acceso con el proveedor se borran y, en el caso de Apple, el token se revoca.
 - Guardamos, cifrado, el **token de renovación de Apple**, solo para poder **revocarlo cuando elimines la cuenta** (punto 8).
 - **Prueba gratuita sin repetición**: para evitar que la misma prueba se use varias veces, guardamos un **código irreversible (hash con sal) del identificador del proveedor**, sin correo y sin vínculo con tu cuenta.
 - **Confirmación y recuperación de cuenta**: te enviamos por correo un código de confirmación y, si lo pides, un código o enlace para restablecer la contraseña.
@@ -122,7 +122,7 @@ Son cosas **separadas**:
 
 ## 10. Niños y adolescentes
 
-AprovaAura puede ser usado por **personas de todas las edades**, incluidos niños y adolescentes. **No somos un servicio dirigido a niños** y no estamos en las categorías infantiles de las tiendas; la clasificación por edades de una tienda informa el contenido y **no es un límite de edad** para usar la app. Tratamos los datos de niños y adolescentes **en su interés superior**, conforme al art. 14 de la LGPD, y observamos el ECA Digital (Ley n.º 15.211/2025) y las orientaciones de la ANPD, en especial el Enunciado CD/ANPD n.º 1/2023.
+AprovAura puede ser usado por **personas de todas las edades**, incluidos niños y adolescentes. **No somos un servicio dirigido a niños** y no estamos en las categorías infantiles de las tiendas; la clasificación por edades de una tienda informa el contenido y **no es un límite de edad** para usar la app. Tratamos los datos de niños y adolescentes **en su interés superior**, conforme al art. 14 de la LGPD, y observamos el ECA Digital (Ley n.º 15.211/2025) y las orientaciones de la ANPD, en especial el Enunciado CD/ANPD n.º 1/2023.
 
 ### 10.1 Fecha de nacimiento
 
@@ -163,7 +163,7 @@ Hoy **no usamos** las señales de edad que ofrecen las tiendas (Play Age Signals
 
 ### 10.8 Territorio y COPPA
 
-AprovaAura está dirigido al público brasileño (ENEM, exámenes de ingreso y concursos) y, en Google Play, está disponible **solo en Brasil** (verificado en Play Console el 01/12/2026). [CONDICIONAL-TERRITORIO: verificar en App Store Connect > Disponibilidad los países de la App Store y ajustar esta frase; si hay distribución en Estados Unidos, describir el tratamiento de COPPA.] No nos dirigimos a niños de otros países. Si algún día el servicio se ofrece en Estados Unidos o en la Unión Europea, actualizaremos esta Política antes y, mientras no haya un método adecuado de consentimiento parental, la compartición con un profesor quedará bloqueada para menores de 13 años fuera de Brasil.
+AprovAura está dirigido al público brasileño (ENEM, exámenes de ingreso y concursos) y, en Google Play, está disponible **solo en Brasil** (verificado en Play Console el 01/12/2026). [CONDICIONAL-TERRITORIO: verificar en App Store Connect > Disponibilidad los países de la App Store y ajustar esta frase; si hay distribución en Estados Unidos, describir el tratamiento de COPPA.] No nos dirigimos a niños de otros países. Si algún día el servicio se ofrece en Estados Unidos o en la Unión Europea, actualizaremos esta Política antes y, mientras no haya un método adecuado de consentimiento parental, la compartición con un profesor quedará bloqueada para menores de 13 años fuera de Brasil.
 
 ### 10.9 Otros compromisos
 

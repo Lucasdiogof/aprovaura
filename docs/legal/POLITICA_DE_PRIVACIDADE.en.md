@@ -1,10 +1,10 @@
-# Privacy Policy — AprovaAura
+# Privacy Policy — AprovAura
 
 Version 2027-01-15.
 
 > (Translation of the Brazilian Portuguese text. In case of divergence, the pt-BR text prevails.)
 
-This Policy explains what data AprovaAura processes, why, with whom we share it and what your rights are (Brazil's General Data Protection Law — LGPD). It replaces the 01/12/2026 policy (version 2026-12-01). What changed: date of birth and guardian authorization for minors (items 2 and 10), age rules for AI feedback and for sharing with a teacher (items 5 and 9), reports inside the app and new retention periods (item 7).
+This Policy explains what data AprovAura processes, why, with whom we share it and what your rights are (Brazil's General Data Protection Law — LGPD). It replaces the 01/12/2026 policy (version 2026-12-01). What changed: date of birth and guardian authorization for minors (items 2 and 10), age rules for AI feedback and for sharing with a teacher (items 5 and 9), reports inside the app and new retention periods (item 7).
 
 ## 1. Controller and contact
 
@@ -36,7 +36,7 @@ Privacy and support channel: marketing@lucksrei.com · https://lucksrei.com/proj
 - For new accounts created through these providers we ask for a **name and username** (you can edit what the provider suggests) and for your **acceptance of the Terms and this Policy**.
 - **There is no screen to connect or disconnect providers.** If you sign in with Google or Apple using the same e-mail as an existing account whose e-mail has already been verified, the sign-in is linked to that account; with a different e-mail (for example, "Hide My Email"), a new account is created.
 - You can **create or change a password** in Profile → My account → Security and recover it from the sign-in screen. Passwords are **not stored in plain text**: credentials are managed by the authentication service (Supabase).
-- **How to stop using a provider:** you can remove AprovaAura's access in your Google or Apple account settings (Apple: Settings → your name → Sign in with Apple). This blocks new sign-ins through that provider but **does not delete** your account or data here; if you have no password, create one first to keep signing in. To erase everything, delete the account (item 8): the provider sign-in data is erased and, for Apple, the token is revoked.
+- **How to stop using a provider:** you can remove AprovAura's access in your Google or Apple account settings (Apple: Settings → your name → Sign in with Apple). This blocks new sign-ins through that provider but **does not delete** your account or data here; if you have no password, create one first to keep signing in. To erase everything, delete the account (item 8): the provider sign-in data is erased and, for Apple, the token is revoked.
 - We store, encrypted, the **Apple refresh token**, only so we can **revoke it when you delete your account** (item 8).
 - **Free trial used once**: to prevent the same trial from being reused, we keep an **irreversible code (salted hash) of the provider identifier**, with no e-mail and no link to your account.
 - **E-mail confirmation and account recovery**: we e-mail you a confirmation code and, if you ask, a code or link to reset your password.
@@ -122,7 +122,7 @@ These are **two separate things**:
 
 ## 10. Children and teenagers
 
-AprovaAura can be used by **people of all ages**, including children and teenagers. **We are not a service directed at children** and we are not in the stores' kids categories; a store's age rating describes content and is **not an age limit** for using the app. We process children's and teenagers' data **in their best interest**, as required by LGPD art. 14, and follow the Digital ECA (Law No. 15,211/2025) and ANPD guidance, in particular ANPD Statement CD/ANPD No. 1/2023.
+AprovAura can be used by **people of all ages**, including children and teenagers. **We are not a service directed at children** and we are not in the stores' kids categories; a store's age rating describes content and is **not an age limit** for using the app. We process children's and teenagers' data **in their best interest**, as required by LGPD art. 14, and follow the Digital ECA (Law No. 15,211/2025) and ANPD guidance, in particular ANPD Statement CD/ANPD No. 1/2023.
 
 ### 10.1 Date of birth
 
@@ -163,7 +163,7 @@ Today we **do not use** the age signals provided by the stores (Play Age Signals
 
 ### 10.8 Territory and COPPA
 
-AprovaAura is aimed at the Brazilian public (ENEM, entrance exams and civil service exams) and, on Google Play, is available **only in Brazil** (checked in the Play Console on 2026-12-01). [CONDICIONAL-TERRITORIO: check in App Store Connect > Availability which countries the App Store covers and adjust this sentence; if there is distribution in the United States, describe how COPPA is handled.] We do not target children in other countries. If the service is ever offered in the United States or the European Union, we will update this Policy first and, until there is a suitable parental-consent method, sharing with a teacher will stay blocked for people under 13 outside Brazil.
+AprovAura is aimed at the Brazilian public (ENEM, entrance exams and civil service exams) and, on Google Play, is available **only in Brazil** (checked in the Play Console on 2026-12-01). [CONDICIONAL-TERRITORIO: check in App Store Connect > Availability which countries the App Store covers and adjust this sentence; if there is distribution in the United States, describe how COPPA is handled.] We do not target children in other countries. If the service is ever offered in the United States or the European Union, we will update this Policy first and, until there is a suitable parental-consent method, sharing with a teacher will stay blocked for people under 13 outside Brazil.
 
 ### 10.9 Other commitments
 

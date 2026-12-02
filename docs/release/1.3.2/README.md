@@ -38,7 +38,7 @@ Os "Novidades" da 1.3.1 no mesmo arquivo Apple (272, 275 e 286 caracteres) foram
 - "3/dia" em docs técnicos de QA/custos (`docs/qa/IA_*`): registram o limite que existia na homologação e o cálculo de custo da época.
 - "3 dias" do estorno automático do Google para compras não confirmadas (`03_ASSINATURAS_E_PLANOS.md`): regra do Google, sem relação com o teste.
 - "sem cartão" em `MATRIZ_DADOS_PRIVACIDADE.md`/`CHECKLIST_GOOGLE_PLAY_CONSOLE.md` (histórico de compras "sem cartão") e nas análises de famílias: significa que o app não guarda dados de cartão (correto e desejável).
-- `docs/legal/**` (políticas e termos publicados) e `docs/release/email_previews/*.html` não foram alterados: mudança de texto legal exige nova versão publicada e aceite, e os e-mails vêm do código. Ainda contêm a grafia "AprovaAura".
+- `docs/legal/**` (políticas e termos publicados) e `docs/release/email_previews/*.html` não foram alterados: mudança de texto legal exige nova versão publicada e aceite, e os e-mails vêm do código. Ainda contêm a grafia "AprovAura".
 - Nomes técnicos (`aprovaura_premium_monthly`, `aprovaura_premium_annual`, bundle id `com.lucasdiogof.aprovaura`) continuam em minúsculas.
 
 ## Pendências só do dono (consoles)

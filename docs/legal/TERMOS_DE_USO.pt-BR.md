@@ -1,16 +1,16 @@
-# Termos de Uso — AprovaAura
+# Termos de Uso — AprovAura
 
 Versão 2027-01-15.
 
 ## 1. Quem somos
 
-O AprovaAura ("Serviço") é oferecido por Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, com sede em Rua CB-5, nº 77, Residencial Cléa Borges, CEP 74884-702, Goiânia, Goiás, Brasil ("nós"). Atendimento: marketing@lucksrei.com e https://lucksrei.com/projects/aura/support/.
+O AprovAura ("Serviço") é oferecido por Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, com sede em Rua CB-5, nº 77, Residencial Cléa Borges, CEP 74884-702, Goiânia, Goiás, Brasil ("nós"). Atendimento: marketing@lucksrei.com e https://lucksrei.com/projects/aura/support/.
 
 Ao criar uma conta ou usar o Serviço, você declara ter lido estes Termos e a Política de Privacidade (https://lucksrei.com/projects/aura/privacy/). O Serviço pode ser usado por **pessoas de todas as idades**. Crianças e adolescentes devem usá-lo com ciência de pais ou responsável legal; para menores de 16 anos o uso depende de **autorização do responsável**, e para menores de 18 anos o compartilhamento com professor e a correção por IA também dependem dela (item 3.1; limites atuais, configuráveis). A contratação de planos pagos deve ser feita por maior de 18 anos ou por responsável legal, ou com sua autorização. Veja a Política de Privacidade, item 10.
 
 ## 2. Finalidade educacional
 
-O AprovaAura é uma ferramenta de estudo (questões, simulados, acompanhamento de progresso e redação, com correção por IA) para ENEM, vestibulares e concursos. **Não prometemos aprovação, nota ou classificação** em nenhum exame. Os resultados dependem do seu esforço e de fatores fora do nosso controle.
+O AprovAura é uma ferramenta de estudo (questões, simulados, acompanhamento de progresso e redação, com correção por IA) para ENEM, vestibulares e concursos. **Não prometemos aprovação, nota ou classificação** em nenhum exame. Os resultados dependem do seu esforço e de fatores fora do nosso controle.
 
 ## 3. Conta e confirmação de e-mail
 
@@ -36,7 +36,7 @@ O AprovaAura é uma ferramenta de estudo (questões, simulados, acompanhamento d
 
 ## 5. Planos e preços
 
-O AprovaAura Premium é oferecido nos planos abaixo; o acesso completo, incluindo a correção de redação por IA, depende de assinatura ativa ou do teste do item 4. Preços de referência (Brasil):
+O AprovAura Premium é oferecido nos planos abaixo; o acesso completo, incluindo a correção de redação por IA, depende de assinatura ativa ou do teste do item 4. Preços de referência (Brasil):
 
 | Plano | Preço |
 |---|---|

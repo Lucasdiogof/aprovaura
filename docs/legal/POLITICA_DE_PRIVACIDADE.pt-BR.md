@@ -1,8 +1,8 @@
-# Política de Privacidade — AprovaAura
+# Política de Privacidade — AprovAura
 
 Versão 2027-01-15.
 
-Esta Política explica quais dados o AprovaAura trata, para quê, com quem os compartilhamos e quais são seus direitos (Lei Geral de Proteção de Dados — LGPD). Substitui a política de 01/12/2026 (versão 2026-12-01). O que mudou: data de nascimento e autorização do responsável para menores (itens 2 e 10), regras de idade para a correção por IA e para o compartilhamento com professor (itens 5 e 9), denúncias dentro do app e novos prazos de retenção (item 7).
+Esta Política explica quais dados o AprovAura trata, para quê, com quem os compartilhamos e quais são seus direitos (Lei Geral de Proteção de Dados — LGPD). Substitui a política de 01/12/2026 (versão 2026-12-01). O que mudou: data de nascimento e autorização do responsável para menores (itens 2 e 10), regras de idade para a correção por IA e para o compartilhamento com professor (itens 5 e 9), denúncias dentro do app e novos prazos de retenção (item 7).
 
 ## 1. Controlador e contato
 
@@ -34,7 +34,7 @@ Canal de privacidade e suporte: marketing@lucksrei.com · https://lucksrei.com/p
 - Para novas contas por esses provedores, pedimos **nome e nome de usuário** (você pode editar o que o provedor sugerir) e o **aceite dos Termos e desta Política**.
 - **Não há tela para conectar ou desconectar provedores.** Se você entrar com Google ou Apple usando o mesmo e-mail de uma conta que já existe e cujo e-mail já foi comprovado, o login é associado a essa conta; com um e-mail diferente (por exemplo, "Ocultar meu e-mail"), é criada uma conta nova.
 - Você pode **criar ou alterar uma senha** em Perfil → Minha conta → Segurança e recuperá-la pela tela de login. Senhas **não são armazenadas em texto puro**: as credenciais são gerenciadas pelo serviço de autenticação (Supabase).
-- **Como deixar de usar o provedor:** você pode remover o acesso do AprovaAura nas configurações da sua conta Google ou Apple (Apple: Ajustes → seu nome → Iniciar sessão com a Apple). Isso impede novos logins por esse provedor, mas **não apaga** sua conta nem seus dados aqui; se não tiver senha, crie uma antes para continuar entrando. Para apagar tudo, exclua a conta (item 8): os dados de login com o provedor são apagados e, no caso da Apple, o token é revogado.
+- **Como deixar de usar o provedor:** você pode remover o acesso do AprovAura nas configurações da sua conta Google ou Apple (Apple: Ajustes → seu nome → Iniciar sessão com a Apple). Isso impede novos logins por esse provedor, mas **não apaga** sua conta nem seus dados aqui; se não tiver senha, crie uma antes para continuar entrando. Para apagar tudo, exclua a conta (item 8): os dados de login com o provedor são apagados e, no caso da Apple, o token é revogado.
 - Guardamos, cifrado, o **token de renovação da Apple**, somente para poder **revogá-lo quando você excluir a conta** (item 8).
 - **Teste gratuito sem repetição**: para impedir que o mesmo teste seja usado várias vezes, guardamos um **código irreversível (hash salgado) do identificador do provedor**, sem e-mail e sem vínculo com a sua conta.
 - **Confirmação e recuperação de conta**: enviamos por e-mail um código de confirmação e, se você pedir, um código ou link para redefinir a senha.
@@ -120,7 +120,7 @@ São coisas **separadas**:
 
 ## 10. Crianças e adolescentes
 
-O AprovaAura pode ser usado por **pessoas de todas as idades**, inclusive crianças e adolescentes. **Não somos um serviço dirigido a crianças** e não estamos na categoria infantil das lojas; a classificação indicativa de uma loja informa o conteúdo e **não é um limite de idade** para usar o app. Tratamos os dados de crianças e adolescentes **em seu melhor interesse**, conforme o art. 14 da LGPD, e observamos o ECA Digital (Lei nº 15.211/2025) e as orientações da ANPD, em especial o Enunciado CD/ANPD nº 1/2023.
+O AprovAura pode ser usado por **pessoas de todas as idades**, inclusive crianças e adolescentes. **Não somos um serviço dirigido a crianças** e não estamos na categoria infantil das lojas; a classificação indicativa de uma loja informa o conteúdo e **não é um limite de idade** para usar o app. Tratamos os dados de crianças e adolescentes **em seu melhor interesse**, conforme o art. 14 da LGPD, e observamos o ECA Digital (Lei nº 15.211/2025) e as orientações da ANPD, em especial o Enunciado CD/ANPD nº 1/2023.
 
 ### 10.1 Data de nascimento
 
@@ -161,7 +161,7 @@ Hoje **não usamos** os sinais de idade fornecidos pelas lojas (Play Age Signals
 
 ### 10.8 Território e COPPA
 
-O AprovaAura é dirigido ao público brasileiro (ENEM, vestibulares e concursos) e, na Google Play, está disponível **somente no Brasil** (conferido no Play Console em 01/12/2026). [CONDICIONAL-TERRITORIO: conferir em App Store Connect > Disponibilidade os países da App Store e ajustar esta frase; se houver distribuição nos EUA, descrever o tratamento da COPPA.] Não nos dirigimos a crianças de outros países. Se um dia o serviço for oferecido nos Estados Unidos ou na União Europeia, atualizaremos esta Política antes e, enquanto não houver método de consentimento parental adequado, o compartilhamento com professor ficará bloqueado para menores de 13 anos fora do Brasil.
+O AprovAura é dirigido ao público brasileiro (ENEM, vestibulares e concursos) e, na Google Play, está disponível **somente no Brasil** (conferido no Play Console em 01/12/2026). [CONDICIONAL-TERRITORIO: conferir em App Store Connect > Disponibilidade os países da App Store e ajustar esta frase; se houver distribuição nos EUA, descrever o tratamento da COPPA.] Não nos dirigimos a crianças de outros países. Se um dia o serviço for oferecido nos Estados Unidos ou na União Europeia, atualizaremos esta Política antes e, enquanto não houver método de consentimento parental adequado, o compartilhamento com professor ficará bloqueado para menores de 13 anos fora do Brasil.
 
 ### 10.9 Outros compromissos
 

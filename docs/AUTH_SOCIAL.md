@@ -73,7 +73,7 @@ Ids do projeto: bundle/pacote `com.lucasdiogof.aprovaura`; web `https://aprovaur
    3. Keys > `+` > Sign in with Apple (App ID acima). Baixe o `.p8`; anote **Key ID** e **Team ID**. Fora do Git, no cofre.
    4. Gere o client secret (JWT ES256 do `.p8`; iss=Team ID, sub=Services ID, aud=`https://appleid.apple.com`, kid=Key ID, validade ≤ 6 meses). **Renovação: a cada ≤ 6 meses** (agende lembrete em 5 meses); colar o novo JWT em Supabase > Providers > Apple. Esquecer = login Apple do Android/Web para de funcionar (o nativo iOS e a revogação não dependem dele: a função gera o próprio JWT a cada chamada).
 2. **Google Cloud Console** — https://console.cloud.google.com/apis/credentials (projeto já existente do app, senão um único)
-   1. Google Auth Platform: nome "AprovaAura", suporte, domínio `lucksrei.com`, privacidade/termos; escopos `openid email profile`; publicar em Produção.
+   1. Google Auth Platform: nome "AprovAura", suporte, domínio `lucksrei.com`, privacidade/termos; escopos `openid email profile`; publicar em Produção.
    2. Cliente OAuth **Web**: redirecionamento `https://<ref>.supabase.co/auth/v1/callback` → anote Client ID/Secret.
    3. Cliente OAuth **Android**: pacote + **SHA-1 da chave de upload e da chave de assinatura do Play** (Play Console > Integridade do app).
 3. **Supabase** — Dashboard > Authentication (use primeiro o projeto de **QA**)
@@ -130,7 +130,7 @@ Projeto Google Cloud "Aura" (`gen-lang-client-0711282501`, nº `288750586812`). 
 
 | Cliente | Client ID (prefixo) | SHA-1 |
 |---|---|---|
-| Web "AprovaAura Web" | `288750586812-3o9411b5…` | — (origem `https://aprovaura.lucksrei.com`; callback do Supabase) |
+| Web "AprovAura Web" | `288750586812-3o9411b5…` | — (origem `https://aprovaura.lucksrei.com`; callback do Supabase) |
 | Android debug | `…-mjqdnhu3…` | `C7:72:6A:25:BD:9B:EB:4F:7C:4D:F2:A3:08:90:D0:34:C2:B3:17:50` |
 | Android upload | `…-aek42uo3…` | `D7:E8:E8:66:58:F9:3C:3A:80:28:3F:4C:EB:52:3F:C5:C1:03:D3:36` |
 | Android Play (atual) | `…-bfntisim…` | `30:79:53:64:4A:CA:47:9B:2E:BC:57:92:05:13:21:C0:C9:A0:65:5D` |

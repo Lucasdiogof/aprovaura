@@ -1,4 +1,4 @@
-# Terms of Use — AprovaAura
+# Terms of Use — AprovAura
 
 Version 2027-01-15.
 
@@ -6,13 +6,13 @@ Version 2027-01-15.
 
 ## 1. Who we are
 
-AprovaAura (the "Service") is offered by Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, located at Rua CB-5, No. 77, Residencial Cléa Borges, ZIP 74884-702, Goiânia, Goiás, Brazil ("we"). Support: marketing@lucksrei.com and https://lucksrei.com/projects/aura/support/.
+AprovAura (the "Service") is offered by Lucas Diogo Franca (marca Lucksrei), CNPJ 54.868.173/0001-55, located at Rua CB-5, No. 77, Residencial Cléa Borges, ZIP 74884-702, Goiânia, Goiás, Brazil ("we"). Support: marketing@lucksrei.com and https://lucksrei.com/projects/aura/support/.
 
 By creating an account or using the Service, you state that you have read these Terms and the Privacy Policy (https://lucksrei.com/projects/aura/privacy/). The Service can be used by **people of all ages**. Children and teenagers should use it with the knowledge of a parent or legal guardian; for people under 16, use depends on the **guardian's authorization**, and for people under 18, sharing with a teacher and AI feedback also depend on it (item 3.1; current limits, configurable). Paid plans must be bought by someone aged 18 or over, or by a legal guardian, or with their authorization. See the Privacy Policy, section 10.
 
 ## 2. Educational purpose
 
-AprovaAura is a study tool (questions, mock exams, progress tracking and essay writing, with AI feedback) for ENEM, university entrance exams and public-service exams. **We do not promise approval, any score or any ranking** in any exam. Results depend on your effort and on factors beyond our control.
+AprovAura is a study tool (questions, mock exams, progress tracking and essay writing, with AI feedback) for ENEM, university entrance exams and public-service exams. **We do not promise approval, any score or any ranking** in any exam. Results depend on your effort and on factors beyond our control.
 
 ## 3. Account and e-mail confirmation
 
@@ -38,7 +38,7 @@ AprovaAura is a study tool (questions, mock exams, progress tracking and essay w
 
 ## 5. Plans and prices
 
-AprovaAura Premium is offered in the plans below; full access, including AI essay feedback, requires an active subscription or the trial in section 4. Reference prices (Brazil):
+AprovAura Premium is offered in the plans below; full access, including AI essay feedback, requires an active subscription or the trial in section 4. Reference prices (Brazil):
 
 | Plan | Price |
 |---|---|
