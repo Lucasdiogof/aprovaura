@@ -3,7 +3,7 @@
   "status": "independently_reviewed",
   "source": "Supabase public.servable_questions",
   "source_project": "cesuqfgrtcitatxvokez",
-  "notes": "Exceção pedagógica registrada por ID. Validação de hash, unicidade, posição do gabarito, completude e proporção de tamanho aplicada.",
+  "notes": "Exceção pedagógica registrada por ID. Validação de hash, unicidade, posição do gabarito, completude e proporção de tamanho aplicada. Independent semantic review of both locales, preservation of every source prompt and option, answer positions, and explanations. Wording edits made where needed.",
   "count": 14,
   "translations_count": 28,
   "skipped": [],
@@ -552,7 +552,7 @@
             "40",
             "2"
           ],
-          "explanation": "Looking for a measurement in kilometers leads to “12 km de senderos.” “3.000” is incorrect because 3.000 is the number of trees. “40” refers to the area in hectares. “2” is the number of lakes. When scanning, use keywords such as “km” and “senderos” instead of looking only for numbers."
+          "explanation": "Looking for a measurement in kilometers leads to “12 km de senderos.” “3.000” is incorrect because 3,000 is the number of trees. “40” refers to the area in hectares. “2” is the number of lakes. When scanning, use keywords such as “km” and “senderos” instead of looking only for numbers."
         },
         {
           "locale": "es",
