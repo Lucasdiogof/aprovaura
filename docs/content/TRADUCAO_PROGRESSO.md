@@ -3,12 +3,12 @@
 ## Work — inventário em produção (02/12/2026)
 
 - Referência inicial: 6.799 de 10.569 questões serváveis com EN e ES completos (64,33%), 3.770 sem os dois idiomas.
-- Checagem atual: **6.863 de 10.569 (64,94%)** com enunciado, alternativas e explicações completos nos dois idiomas. Pendentes: 3.706. Zero pares duplicados, traduções parciais ou explicações ausentes em traduções existentes.
+- Checagem atual: **6.999 de 10.569 (66,22%)** com enunciado, alternativas e explicações completos nos dois idiomas. Pendentes: 3.570. Pares duplicados: 0. Traduções parciais: 0. Explicações ausentes em traduções existentes: 0. Incompatibilidades estruturais: 0.
 - Catálogo: 998 títulos nos dois idiomas, com todas as descrições aplicáveis.
 - Os 38 lotes anteriores da branch contêm 2.523 IDs únicos, todos com EN e ES em produção. O hash do original coincide em 2.460; 63 originais mudaram e exigem cotejo com a tradução que está em produção para identificar atualizações necessárias.
 - L018/L019 da `main`: 64 questões reaproveitadas e 128 linhas inseridas e conferidas. Foram retidas 13 questões por problemas no original, com os motivos nos arquivos de validação. A importação usa hash da origem e insere somente quando ambos os idiomas estão ausentes.
 - Evidência por matéria, logs de validação e manifestos de importação em `tool/content/translations/audit/`. Os manifestos registam os pares efetivamente inseridos e a assinatura do conteúdo para reversão condicional.
-
+- Work 02 publicou e conferiu 136 novas questões (272 linhas) de Gestão de Pessoas, Marketing, Psicologia da Educação, Inglês e Ciência de Dados/IA. Psicologia e Ciência de Dados aproveitaram o inglês de L020. Os 49 exercícios da matéria Inglês preservam o texto do idioma estudado; as explicações EN/ES acompanham os exercícios e as exceções estão registradas por ID.
 
 ## Inventário (antes)
 - 10.500 questões; 2.609 com en+es (todas completas, mesmo nº de alternativas, explicação presente); 7.891 sem tradução (~6,2M caracteres pt).
