@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:aura/features/paywall/presentation/widgets/how_it_works_sheet.dart';
+import 'package:aura/shared/widgets/app_info_bottom_sheet.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:aura/core/di/injection_container.dart';
@@ -428,38 +429,28 @@ class _ViewState extends State<_View> {
     PaymentsCubit pay,
     PortalStrings t,
   ) async {
-    final ok = await showDialog<bool>(
-      context: context,
-      builder: (ctx) => AlertDialog(
-        title: Text(
-          t(
-            'Cancelar renovação?',
-            'Cancel renewal?',
-            '¿Cancelar la renovación?',
-          ),
-        ),
-        content: Text(
-          t(
-            'Você mantém o acesso até o fim do período já pago e não será cobrado(a) de novo.',
-            'You keep access until the end of the period already paid and will not be charged again.',
-            'Mantienes el acceso hasta el fin del período ya pagado y no se te cobrará de nuevo.',
-          ),
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(ctx, false),
-            child: Text(t('Voltar', 'Back', 'Volver')),
-          ),
-          TextButton(
-            onPressed: () => Navigator.pop(ctx, true),
-            child: Text(
-              t('Cancelar renovação', 'Cancel renewal', 'Cancelar renovación'),
-            ),
-          ),
-        ],
+    var ok = false;
+    await AppInfoBottomSheet.showInfo(
+      context,
+      title: t(
+        'Cancelar renovação?',
+        'Cancel renewal?',
+        '¿Cancelar la renovación?',
       ),
+      description: t(
+        'Você mantém o acesso até o fim do período já pago e não será cobrado(a) de novo.',
+        'You keep access until the end of the period already paid and will not be charged again.',
+        'Mantienes el acceso hasta el fin del período ya pagado y no se te cobrará de nuevo.',
+      ),
+      primaryActionLabel: t(
+        'Cancelar renovação',
+        'Cancel renewal',
+        'Cancelar renovación',
+      ),
+      onPrimaryAction: () => ok = true,
+      secondaryActionLabel: t('Voltar', 'Back', 'Volver'),
     );
-    if (ok == true) await pay.cancelCard();
+    if (ok) await pay.cancelCard();
   }
 }
 
