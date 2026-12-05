@@ -11,6 +11,34 @@ class PracticeStrings {
     AppLanguage.spanish => 'Practicar',
   };
 
+  String get allAreas => switch (language) {
+    AppLanguage.portuguese => 'Todas',
+    AppLanguage.english => 'All',
+    AppLanguage.spanish => 'Todas',
+  };
+
+  String get otherAreas => switch (language) {
+    AppLanguage.portuguese => 'Outras',
+    AppLanguage.english => 'Other',
+    AppLanguage.spanish => 'Otras',
+  };
+
+  /// "1 questão" / "1.735 questions": milhar separado conforme o idioma.
+  String questionCount(int n) {
+    final sep = language == AppLanguage.english ? ',' : '.';
+    final digits = n.toString();
+    final grouped = digits.replaceAllMapped(
+      RegExp(r'\B(?=(\d{3})+(?!\d))'),
+      (_) => sep,
+    );
+    final word = switch (language) {
+      AppLanguage.portuguese => n == 1 ? 'questão' : 'questões',
+      AppLanguage.english => n == 1 ? 'question' : 'questions',
+      AppLanguage.spanish => n == 1 ? 'pregunta' : 'preguntas',
+    };
+    return '$grouped $word';
+  }
+
   String get categoryComingSoon => switch (language) {
     AppLanguage.portuguese =>
       'As matérias deste objetivo chegam em breve. Enquanto isso, '

@@ -67,12 +67,21 @@ void main() {
       // The grid builds lazily, so this checks both ends of it instead of
       // counting tiles that were never built.
       expect(
-        find.text(Subject.values.first.label(AppLanguage.portuguese)),
+        find.descendant(
+          of: find.byType(SubjectCard),
+          matching: find.text(
+            Subject.values.first.label(AppLanguage.portuguese),
+          ),
+        ),
         findsOneWidget,
       );
       expect(find.byType(SubjectCard), findsWidgets);
 
-      await tester.scrollUntilVisible(find.text('Redação'), 300);
+      await tester.scrollUntilVisible(
+        find.text('Redação'),
+        300,
+        scrollable: find.byType(Scrollable).first,
+      );
       expect(find.text('Redação'), findsOneWidget);
     });
 
@@ -80,7 +89,11 @@ void main() {
       await tester.pumpApp(const PracticePage());
       await tester.pumpAndSettle();
 
-      await tester.scrollUntilVisible(find.text('Redação'), 300);
+      await tester.scrollUntilVisible(
+        find.text('Redação'),
+        300,
+        scrollable: find.byType(Scrollable).first,
+      );
       await tester.ensureVisible(find.text('Redação'));
       await tester.pumpAndSettle();
       await tester.tap(find.text('Redação'));
@@ -100,14 +113,14 @@ void main() {
   });
 
   group('objetivos (ENEM / Vestibulares / Concursos)', () {
-    testWidgets('three fixed tabs, no Todas', (tester) async {
+    testWidgets('three fixed tabs and the Todas area filter', (tester) async {
       await tester.pumpApp(const PracticePage());
       await tester.pumpAndSettle();
 
       expect(find.text('ENEM'), findsOneWidget);
       expect(find.text('Vestibulares'), findsOneWidget);
       expect(find.text('Concursos'), findsOneWidget);
-      expect(find.text('Todas'), findsNothing);
+      expect(find.text('Todas'), findsOneWidget);
     });
 
     testWidgets('a category without subjects says em breve, never borrows '

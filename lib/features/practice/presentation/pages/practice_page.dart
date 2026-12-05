@@ -13,6 +13,7 @@ import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/features/catalog/presentation/pages/catalog_list_page.dart';
 import 'package:aura/features/content_category/data/subject_catalog_repository.dart';
 import 'package:aura/features/content_category/domain/content_category.dart';
+import 'package:aura/features/content_category/domain/subject_area.dart';
 import 'package:aura/features/content_category/presentation/cubit/content_category_cubit.dart';
 import 'package:aura/features/content_category/presentation/widgets/content_category_tab_bar.dart';
 import 'package:aura/features/essay/presentation/pages/essay_themes_page.dart';
@@ -37,6 +38,7 @@ class _PracticePageState extends State<PracticePage> {
   final _categoryCubit = sl<ContentCategoryCubit>();
   StreamSubscription<ContentCategory>? _categorySub;
   List<String>? _subjectKeys;
+  String? _area; // filtro de área salvo do objetivo atual (null = todas)
   int _requestId = 0;
 
   @override
@@ -55,23 +57,51 @@ class _PracticePageState extends State<PracticePage> {
 
   Future<void> _loadSubjects(ContentCategory category) async {
     final id = ++_requestId;
+    _area = _categoryCubit.savedArea(category);
     if (_subjectKeys != null) setState(() => _subjectKeys = null);
     final keys = await sl<SubjectCatalogRepository>().subjectKeys(category);
     if (!mounted || id != _requestId) return;
     setState(() => _subjectKeys = keys);
   }
 
-  String? _caption(String key, AppLanguage language) {
-    if (key == 'redacao') return null;
+  String? _caption(String key, PracticeStrings t) {
+    if (key == Subject.redacao.key) return null;
     final n = sl<SubjectCatalogRepository>().countOf(_categoryCubit.state, key);
-    if (n == null || n == 0) return null;
-    final word = switch (language) {
-      AppLanguage.portuguese => 'questões',
-      AppLanguage.english => 'questions',
-      AppLanguage.spanish => 'preguntas',
-    };
-    return '$n $word';
+    return n == null || n <= 0 ? null : t.questionCount(n);
   }
+
+  void _selectArea(ContentCategory category, String? area) {
+    setState(() => _area = area);
+    _categoryCubit.saveArea(category, area);
+  }
+
+  // Áreas com matérias neste objetivo (+ "Outras" se algo ficou sem grupo).
+  List<(String, String)> _areaChips(
+    ContentCategory category,
+    List<String> keys,
+    AppLanguage language,
+    PracticeStrings t,
+  ) => [
+    for (final a in SubjectArea.of(category))
+      if (keys.any(a.subjects.contains)) (a.id, a.label(language)),
+    if (SubjectArea.filter(category, keys, SubjectArea.otherId).isNotEmpty)
+      (SubjectArea.otherId, t.otherAreas),
+  ];
+
+  // Redação também é um card da grade; tocar abre a tela de redação.
+  Widget _card(
+    BuildContext context,
+    SubjectLike subject,
+    AppLanguage language,
+    PracticeStrings t,
+  ) => SubjectCard(
+    key: ValueKey(subject.key),
+    subject: subject,
+    language: language,
+    glow: true,
+    caption: _caption(subject.key, t),
+    onTap: () => _openSubject(context, subject, language),
+  );
 
   void _openSubject(
     BuildContext context,
@@ -105,9 +135,18 @@ class _PracticePageState extends State<PracticePage> {
     final t = PracticeStrings(language);
     final homeStrings = HomeStrings(language);
     final keys = _subjectKeys;
+    final category = _categoryCubit.state;
+    final chips = keys == null
+        ? const <(String, String)>[]
+        : _areaChips(category, keys, language, t);
+    // Filtro salvo que não existe mais neste objetivo: mostra tudo.
+    final area = chips.any((c) => c.$1 == _area) ? _area : null;
     final orderedSubjects = keys == null
         ? const <SubjectLike>[]
-        : [for (final key in keys) subjectFromKey(key)];
+        : [
+            for (final key in SubjectArea.filter(category, keys, area))
+              subjectFromKey(key),
+          ];
     return Scaffold(
       backgroundColor: context.colors.background,
       body: SafeArea(
@@ -151,6 +190,15 @@ class _PracticePageState extends State<PracticePage> {
                     ),
                   ),
                 ),
+                if (chips.length > 1)
+                  SliverToBoxAdapter(
+                    child: _AreaChips(
+                      chips: chips,
+                      selected: area,
+                      allLabel: t.allAreas,
+                      onSelected: (id) => _selectArea(category, id),
+                    ),
+                  ),
                 if (keys == null)
                   const SliverFillRemaining(
                     hasScrollBody: false,
@@ -176,38 +224,160 @@ class _PracticePageState extends State<PracticePage> {
                 else
                   SliverPadding(
                     padding: const EdgeInsets.fromLTRB(side, 0, side, 24),
-                    sliver: SliverGrid(
-                      gridDelegate: SliverGridDelegateWithMaxCrossAxisExtent(
-                        // Large system fonts: one column, and a card tall enough
-                        // for the scaled text (the fixed part is icon + padding;
-                        // the scaled part is worst case: 2 label lines + 4 description lines).
-                        maxCrossAxisExtent: textScale > 1.15 ? 600 : 280,
-                        mainAxisSpacing: 12,
-                        crossAxisSpacing: 12,
-                        mainAxisExtent: 100 + 104 * textScale,
-                      ),
-                      delegate: SliverChildBuilderDelegate(
-                        // Redação is one of the subjects (always last); tapping
-                        // it opens the essay screen.
-                        (context, index) {
-                          final subject = orderedSubjects[index];
-                          return SubjectCard(
-                            key: ValueKey(subject.key),
-                            subject: subject,
-                            language: language,
-                            glow: true,
-                            caption: _caption(subject.key, language),
-                            onTap: () =>
-                                _openSubject(context, subject, language),
-                          );
-                        },
-                        childCount: orderedSubjects.length,
-                      ),
+                    // Altura pelo conteúdo: cada linha tem a altura do maior
+                    // card dela (sem espaço sobrando), e fonte grande vira
+                    // coluna única.
+                    sliver: Builder(
+                      builder: (context) {
+                        const gap = 12.0;
+                        final maxExtent = textScale > 1.15 ? 600.0 : 280.0;
+                        final columns =
+                            ((box.maxWidth - 2 * side) / (maxExtent + gap))
+                                .ceil()
+                                .clamp(1, 12);
+                        final rows = (orderedSubjects.length / columns).ceil();
+                        return SliverList.builder(
+                          itemCount: rows,
+                          itemBuilder: (context, row) => Padding(
+                            padding: const EdgeInsets.only(bottom: gap),
+                            child: IntrinsicHeight(
+                              child: Row(
+                                crossAxisAlignment: CrossAxisAlignment.stretch,
+                                children: [
+                                  for (var c = 0; c < columns; c++) ...[
+                                    if (c > 0) const SizedBox(width: gap),
+                                    Expanded(
+                                      child:
+                                          row * columns + c <
+                                              orderedSubjects.length
+                                          ? _card(
+                                              context,
+                                              orderedSubjects[row * columns +
+                                                  c],
+                                              language,
+                                              t,
+                                            )
+                                          : const SizedBox.shrink(),
+                                    ),
+                                  ],
+                                ],
+                              ),
+                            ),
+                          ),
+                        );
+                      },
                     ),
                   ),
               ],
             );
           },
+        ),
+      ),
+    );
+  }
+}
+
+/// Filtros de área: "Todas" + áreas do objetivo, numa linha rolável.
+class _AreaChips extends StatefulWidget {
+  const _AreaChips({
+    required this.chips,
+    required this.selected,
+    required this.allLabel,
+    required this.onSelected,
+  });
+
+  final List<(String, String)> chips;
+  final String? selected;
+  final String allLabel;
+  final ValueChanged<String?> onSelected;
+
+  @override
+  State<_AreaChips> createState() => _AreaChipsState();
+}
+
+class _AreaChipsState extends State<_AreaChips> {
+  final _selectedKey = GlobalKey();
+
+  @override
+  void initState() {
+    super.initState();
+    _reveal();
+  }
+
+  @override
+  void didUpdateWidget(_AreaChips old) {
+    super.didUpdateWidget(old);
+    if (old.selected != widget.selected) _reveal();
+  }
+
+  // Filtro salvo pode estar fora da vista: rola até ele.
+  void _reveal() => WidgetsBinding.instance.addPostFrameCallback((_) {
+    final c = _selectedKey.currentContext;
+    if (c != null && c.mounted) {
+      Scrollable.ensureVisible(
+        c,
+        alignment: 0.5,
+        duration: const Duration(milliseconds: 250),
+      );
+    }
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = context.colors;
+    final chips = widget.chips;
+    final selected = widget.selected;
+    Widget chip(String label, bool on, VoidCallback onTap) => Semantics(
+      key: on ? _selectedKey : null,
+      button: true,
+      selected: on,
+      child: Material(
+        color: on
+            ? colors.auraViolet.withValues(alpha: 0.22)
+            : Colors.transparent,
+        shape: StadiumBorder(
+          side: BorderSide(color: on ? colors.auraViolet : colors.border),
+        ),
+        child: InkWell(
+          customBorder: const StadiumBorder(),
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+            child: Text(
+              label,
+              style: TextStyle(
+                color: on ? colors.textPrimary : colors.textSecondary,
+                fontWeight: on ? FontWeight.w700 : FontWeight.w500,
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+    // Row dentro de scroll (e não ListView): todos os chips existem, então o
+    // salvo sempre pode ser rolado para a vista.
+    return SizedBox(
+      height: 56,
+      child: SingleChildScrollView(
+        scrollDirection: Axis.horizontal,
+        padding: const EdgeInsets.fromLTRB(
+          AppSpacing.pageHorizontal,
+          0,
+          AppSpacing.pageHorizontal,
+          12,
+        ),
+        child: Row(
+          children: [
+            chip(
+              widget.allLabel,
+              selected == null,
+              () => widget.onSelected(null),
+            ),
+            for (final (id, label) in chips) ...[
+              const SizedBox(width: 8),
+              chip(label, selected == id, () => widget.onSelected(id)),
+            ],
+          ],
         ),
       ),
     );

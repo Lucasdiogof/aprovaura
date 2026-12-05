@@ -21,6 +21,24 @@ class ContentCategoryCubit extends Cubit<ContentCategory> {
   /// Re-reads the saved choice (the signed-in user may have changed).
   void reload() => emit(_read(_prefs, _userId()));
 
+  static String _areaKey(String? userId, ContentCategory c) =>
+      'practice_area.${userId ?? 'anon'}.${c.dbValue}';
+
+  /// Filtro de área salvo da tela Praticar para [category] (null = todas).
+  String? savedArea(ContentCategory category) =>
+      _prefs.getString(_areaKey(_userId(), category));
+
+  Future<void> saveArea(ContentCategory category, String? area) async {
+    try {
+      final key = _areaKey(_userId(), category);
+      if (area == null) {
+        await _prefs.remove(key);
+      } else {
+        await _prefs.setString(key, area);
+      }
+    } catch (_) {}
+  }
+
   Future<void> select(ContentCategory category) async {
     if (category == state) return;
     emit(category);

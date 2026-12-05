@@ -25,7 +25,7 @@ class SubjectTile extends StatelessWidget {
   final String label;
   final String description;
 
-  /// Small bold line under the description (e.g. the question count).
+  /// Discreet line at the bottom of the card (e.g. the question count).
   final String? caption;
   final VoidCallback onTap;
 
@@ -59,61 +59,69 @@ class SubjectTile extends StatelessWidget {
                   ]
                 : null,
           ),
-          child: Stack(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
+              Row(
                 children: [
-                  Row(
-                    children: [
-                      Container(
-                        width: 36,
-                        height: 36,
-                        alignment: Alignment.center,
-                        decoration: BoxDecoration(
-                          color: accentColor.withValues(alpha: 0.11),
-                          borderRadius: BorderRadius.circular(AppRadius.sm),
-                        ),
-                        child: Icon(icon, color: accentColor, size: 19),
-                      ),
-                      const Spacer(),
-                      Icon(
-                        Icons.chevron_right_rounded,
-                        color: colors.textSecondary.withValues(alpha: 0.7),
-                        size: 18,
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: AppSpacing.xs + 2),
-                  Text(
-                    label,
-                    style: TextStyle(
-                      fontWeight: FontWeight.w700,
-                      color: colors.textPrimary,
+                  Container(
+                    width: 36,
+                    height: 36,
+                    alignment: Alignment.center,
+                    decoration: BoxDecoration(
+                      color: accentColor.withValues(alpha: 0.11),
+                      borderRadius: BorderRadius.circular(AppRadius.sm),
                     ),
+                    child: Icon(icon, color: accentColor, size: 19),
                   ),
-                  const SizedBox(height: 2),
-                  Text(
-                    description,
-                    maxLines: 4,
-                    overflow: TextOverflow.ellipsis,
-                    style: TextStyle(fontSize: 12, color: colors.textSecondary),
+                  const Spacer(),
+                  Icon(
+                    Icons.chevron_right_rounded,
+                    color: colors.textSecondary.withValues(alpha: 0.7),
+                    size: 18,
                   ),
-                  if (caption case final caption?) ...[
-                    const SizedBox(height: 6),
-                    Text(
-                      caption,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: TextStyle(
-                        fontSize: 11.5,
-                        fontWeight: FontWeight.w700,
-                        color: colors.auraViolet,
-                      ),
-                    ),
-                  ],
                 ],
               ),
+              const SizedBox(height: AppSpacing.xs + 2),
+              Text(
+                label,
+                style: TextStyle(
+                  fontWeight: FontWeight.w700,
+                  color: colors.textPrimary,
+                ),
+              ),
+              const SizedBox(height: 2),
+              Text(
+                description,
+                maxLines: 4,
+                overflow: TextOverflow.ellipsis,
+                style: TextStyle(fontSize: 12, color: colors.textSecondary),
+              ),
+              if (caption case final caption?)
+                // Contador ancorado ao pé do card: cards da mesma linha
+                // ficam com a mesma altura e o número alinhado.
+                Expanded(
+                  child: Align(
+                    alignment: Alignment.bottomLeft,
+                    child: Padding(
+                      padding: const EdgeInsets.only(top: 6),
+                      child: Text(
+                        caption,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(
+                          fontSize: 11.5,
+                          fontWeight: FontWeight.w600,
+                          color: Color.lerp(
+                            accentColor,
+                            colors.textPrimary,
+                            0.35,
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
             ],
           ),
         ),
