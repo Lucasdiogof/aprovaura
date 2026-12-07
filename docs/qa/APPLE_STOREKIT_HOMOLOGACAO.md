@@ -1,6 +1,6 @@
 # Apple StoreKit: homologação (Serviço 7)
 
-Estado em 25/11/2026. Nenhum valor secreto neste documento. **Regra:** só está "homologado no Sandbox oficial" o que foi exercido contra a Apple de verdade (App Store Server API, notificações V2 entregues pela Apple, compra no iPhone). Testes com transações fabricadas ou mudança manual no banco estão rotulados **SIMULADO**.
+Homologação conduzida em 25/11/2026 e revalidada em 07/12/2026. Nenhum valor secreto neste documento. **Regra:** só está "homologado no Sandbox oficial" o que foi exercido contra a Apple de verdade (App Store Server API, notificações V2 entregues pela Apple, compra no iPhone). Testes com transações fabricadas ou mudança manual no banco estão rotulados **SIMULADO**.
 
 ## 1. Ambiente Mac
 - macOS 27.2.1 (arm64), Xcode 27.2 (27B52), CocoaPods 1.16.2, Deno 2.9.8 (instalado via Homebrew só para os testes das Edge Functions).
@@ -20,7 +20,7 @@ Estado em 25/11/2026. Nenhum valor secreto neste documento. **Regra:** só está
 | Anual | `aprovaura_premium_annual` | 6839259012 | 1 ano | **R$ 189,90** |
 
 - Disponibilidade: só Brasil. Localizações: pt-BR, en-US, es-ES. Não submetidas para revisão (a primeira assinatura precisa acompanhar uma nova versão do app).
-- **Pontos de preço:** a Apple não tem R$ 190,00. "Ver preços adicionais" lista R$ 189,00, 189,90 e 190,90; o dono escolheu **R$ 189,90** (só Apple). Google Play e Mercado Pago seguem em R$ 190,00 (catálogo conferido depois: só a linha Apple anual mudou, migration `20261206000100_apple_annual_price.sql`).
+- **Pontos de preço:** a Apple não tem R$ 190,00. "Ver preços adicionais" lista R$ 189,00, 189,90 e 190,90; o dono escolheu **R$ 189,90** (só Apple). Na homologação (25/11) só a linha Apple anual mudou (migration `20261206000100_apple_annual_price.sql`); depois, em 01/12, o dono adotou **R$ 189,90 como preço único** e o catálogo ficou 18990 nos três provedores (conferido em 07/12).
 - O app mostra o preço localizado do StoreKit (`ProductDetails.price`), nunca valor fixo: no iPhone com Sandbox brasileiro apareceu R$ 189,90/ano e R$ 19,90/mês com "economize 20%"; no simulador (loja dos EUA) apareceu $29,99/$2,99.
 
 ## 3. App Store Server API, chave e Secrets (projeto `cesuqfgrtcitatxvokez`)
@@ -57,12 +57,16 @@ Estado em 25/11/2026. Nenhum valor secreto neste documento. **Regra:** só está
 | JWS adulterado / sem login | 400 / 401 |
 | Conciliação de notificação perdida | banco marcado manualmente como expirado (**simulação da perda**); `refresh` com a resposta oficial da Apple reativou assinatura e entitlement |
 
+### Evidência oficial adicional: conta de revisão da Apple (observada, não conduzida por nós)
+Em 01/12 14:20 UTC a conta `appleteste@teste.com` (marcada em `payment_test_users` como "Apple App Review: sandbox StoreKit 1.3.0") comprou o **anual** no Sandbox. O banco recebeu, pelas notificações V2 automáticas da Apple e sem intervenção manual: `subscribed`, 12 × `did_renew` (a cada ~12 h), cancelamento (entitlement `canceled` em 07/12 02:22) e `expired` em 07/12 14:22:17, com entitlement final `expired`. Todos `processed`; **0 pagamentos e 0 comissões**. É evidência real de ciclo completo (compra → renovações → cancelamento → expiração) vinda do fluxo de revisão da App Store.
+
 ### SIMULADO (não é homologação oficial)
 - Mapeamento de eventos Apple em `apple_events_test.ts` (8 testes): ativa, renovação com bruto de 19,90/189,90, cancelamento, expiração, carência, reembolso, revogação, outro app/produto/moeda, produção vs sandbox.
 - A conciliação agendada `payments-reconcile` usa o mesmo helper (`appleOfficialEvent`), mas **não foi executada** (exige `CRON_SECRET`); o `refresh` do usuário exerce a mesma rotina.
 
 ### Ainda não exercido / limitações da Apple
-- Expiração: **OK (verificado em 27/11)**: a Apple entregou o evento `expired` em 25/11 17:45 UTC e o banco ficou `expired`. Restauração depois de expirar: ainda não exercida.
+- Expiração: **OK (Sandbox oficial)**. A assinatura da homologação venceu em 25/11 17:45:32 UTC; a Apple entregou o `expired` automático (processado às 17:45:52) e, em 07/12, a App Store Server API ainda a mostra `status 2` com `expirationIntent 1` (cancelada pelo usuário). O usuário de teste e a linha do banco dessa assinatura foram removidos depois (fora desta sessão), então o estado do entitlement dela não pôde ser relido em 07/12.
+- **Restauração depois de expirar: OK com ressalva de como foi montada (07/12).** Usuário descartável com o mesmo `appAccountToken` guardado pela Apple e linha do banco forçada para `active` (**simulação** da notificação `expired` perdida); `refresh` (Restaurar compras) consultou a App Store Server API (**oficial**) e deixou `expired`, `auto_renew=false`, vencimento oficial 25/11 17:45:32, entitlement `expired`, 0 pagamentos. Usuário e linhas descartáveis removidos. Uma primeira tentativa, com token diferente, foi corretamente barrada como `account_conflict` (a proteção contra apropriação de assinatura funcionou); era erro do meu roteiro, não do produto.
 - **Reembolso e revogação:** o Sandbox oficial não tem como gerar; ficam só SIMULADOS. Em produção dependem de `REFUND`/`REVOKE` reais.
 - **Carência e falha de pagamento (billing retry):** o Sandbox não força falha de cobrança; além disso o período de tolerância não está configurado no ASC (decisão comercial). Só simulado.
 - **Compra cancelada / interrompida / pendente (Ask to Buy):** não executadas no iPhone.
@@ -76,7 +80,7 @@ Estado em 25/11/2026. Nenhum valor secreto neste documento. **Regra:** só está
 4. **Paywall:** X não fechava (ficava sob o conteúdo rolável); loader único até carregar; sem Sair/Excluir conta na visita voluntária; botão de assinar fixo no rodapé; sem mascote; selo "Melhor valor" em uma linha; compra mostra só o botão em loading (a tela "Confirmando seu pagamento" aparecia antes de pagar); "Premium ativado" sem mascote, com brilhos e borda animada; assinante abre **Minha assinatura** (a tela "Premium ativo" foi removida); Minha assinatura com "Gerenciar assinatura" fixo no rodapé.
 
 ## 7. Homologação restrita a testadores
-Entrada de teste: `--dart-define=BILLING_TEST_ENTRY=true` (só builds de teste; build de loja não define) **e** autorização do servidor: `payment_providers_config(apple, sandbox)` ligado **e** usuário em `payment_test_users`. Qualquer outro usuário não vê o checkout nem obtém token de compra. Monetização global (`enforcement_enabled`), e-mail obrigatório, cron comercial e `AUTO_DEPLOY` permaneceram desligados.
+Entrada de teste: `--dart-define=BILLING_TEST_ENTRY=true` (só builds de teste; build de loja não define) **e** autorização do servidor: `payment_providers_config(apple, sandbox)` ligado **e** usuário em `payment_test_users`. Qualquer outro usuário não vê o checkout nem obtém token de compra. Durante a homologação (até 25/11) monetização global (`enforcement_enabled`), e-mail obrigatório, cron comercial e `AUTO_DEPLOY` permaneceram desligados; isso mudou em 01/12 (ver §9).
 
 ## 8. Pendências comerciais (dono)
 - Backup do `.p8`; R$ 189,90 definido como preço único (catálogo e textos já atualizados em 01/12).
@@ -85,5 +89,9 @@ Entrada de teste: `--dart-define=BILLING_TEST_ENTRY=true` (só builds de teste; 
 - Relatórios financeiros da Apple (Sales and Trends / Payments and Financial Reports): conciliação comercial só com relatório real; **comissões continuam pendentes** até lá. Taxas/impostos não foram inventados.
 - URL de produção das notificações V2 só na ativação; cron comercial só com autorização.
 
-## 9. Estado seguro final
-Ver seção ao fim da homologação (a atualizar quando os testes terminarem): provedor Apple de volta a desligado, usuários de teste removidos da allowlist e do app, assinatura de teste cancelada.
+## 9. Estado final
+**O estado "seguro" planejado (provedores desligados) não foi restaurado de propósito:** em 01/12 o dono ativou o modelo comercial (`commercial_config`: `enforcement_enabled=true`, `launch_marker` 01/12 12:39, `email_verification_required=true`, `emergency_disable=false`; provedores `apple`/`google`/`mercadopago` em **produção ligados**, `apple` sandbox ligado, `google`/`mercadopago` sandbox desligados) e já há usuário real em teste gratuito. Desligar agora afetaria usuários reais; isso é decisão do dono.
+- Meus usuários de teste (`…ios-test@`, `…ios-test2@`) não existem mais no Auth; a allowlist `payment_test_users` hoje tem só a conta do dono (Google) e a conta de revisão da Apple. O usuário descartável do teste de restauração foi apagado.
+- Assinatura de teste da homologação: cancelada e expirada (Apple e banco).
+- Nenhuma cobrança real; 0 linhas em `payments` Apple e em `commission_ledger`. Nenhuma versão foi publicada ou enviada por este serviço.
+- Credenciais: o `.p8` e os arquivos de teste ficam em `~/.aprovaaura-secrets/` (fora do repositório).
