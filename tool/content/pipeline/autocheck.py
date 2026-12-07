@@ -19,14 +19,14 @@ def palavras(s): return set(re.findall(r"\w{3,}", s.lower()))
 
 def checar(q):
     a = q.get("alternativas") or []; g = q.get("gabarito"); f = []
-    if len(a) != 4 or not isinstance(g, int) or not 0 <= g < len(a): return ["estrutura: 4 alternativas e gabarito 0-3"]
+    if len(a) not in (4, 5) or not isinstance(g, int) or not 0 <= g < len(a): return ["estrutura: 4 ou 5 alternativas e gabarito dentro do intervalo (0-3 com 4; 0-4 com 5)"]
     L = [len(x) for x in a]; certa = L[g]; outras = [x for i, x in enumerate(L) if i != g]
     if certa >= 1.15 * max(outras): f.append("tamanho: a correta é a mais longa por margem (encurte-a ou detalhe os distratores no mesmo nível)")
-    if certa <= 0.75 * (sum(outras) / 3): f.append("tamanho: a correta é bem mais curta que os distratores (viés inverso: não infle distrator com 'explicação do erro')")
+    if certa <= 0.75 * (sum(outras) / len(outras)): f.append("tamanho: a correta é bem mais curta que os distratores (viés inverso: não infle distrator com 'explicação do erro')")
     ab = [i for i, x in enumerate(a) if i != g and ABS.search(x)]
     if len(ab) >= 2 and not ABS.search(a[g]): f.append(f"distratores_absolutos: {len(ab)} distratores usam sempre/nunca/apenas...; a correta não (entrega o gabarito)")
-    for i in range(4):
-        for j in range(i + 1, 4):
+    for i in range(len(a)):
+        for j in range(i + 1, len(a)):
             A, B = palavras(a[i]), palavras(a[j])
             # alternativas curtas/numéricas diferem só pelo valor: não são duplicata
             if len(A) >= 4 and len(B) >= 4 and len(A & B) / len(A | B) >= 0.8: f.append(f"quase_duplicada: alternativas {i} e {j} dizem quase o mesmo")

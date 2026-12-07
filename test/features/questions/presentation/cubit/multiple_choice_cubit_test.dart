@@ -154,6 +154,93 @@ void main() {
       }
     });
 
+    test('five-option questions keep all five options and the right answer '
+        'after shuffling, for answers A, D and E', () async {
+      const five = [
+        Question(
+          id: 'f0',
+          prompt: 'p',
+          options: ['a', 'b', 'c', 'd', 'e'],
+          correctIndex: 0,
+        ),
+        Question(
+          id: 'f3',
+          prompt: 'p',
+          options: ['a', 'b', 'c', 'd', 'e'],
+          correctIndex: 3,
+        ),
+        Question(
+          id: 'f4',
+          prompt: 'p',
+          options: ['a', 'b', 'c', 'd', 'e'],
+          correctIndex: 4,
+        ),
+        questionA,
+      ];
+      when(
+        () => questionRepository.getQuestions(
+          any(),
+          difficulty: any(named: 'difficulty'),
+        ),
+      ).thenAnswer((_) async => const Success(five));
+      for (var run = 0; run < 30; run++) {
+        final cubit = buildCubit();
+        await pumpEventQueue();
+        final state = cubit.state as MultipleChoicePlaying;
+        for (final q in state.questions) {
+          final original = five.firstWhere((o) => o.id == q.id);
+          expect(q.options, hasLength(original.options.length));
+          expect(q.options.toSet(), original.options.toSet());
+          expect(
+            q.options[q.correctIndex],
+            original.options[original.correctIndex],
+          );
+        }
+        await cubit.close();
+      }
+    });
+
+    test('picking a wrong fifth option is graded incorrect, picking the '
+        'right fifth option is graded correct', () async {
+      const q = Question(
+        id: 'e1',
+        prompt: 'p',
+        options: ['a', 'b', 'c', 'd', 'e'],
+        correctIndex: 4,
+      );
+      when(
+        () => questionRepository.getQuestions(
+          any(),
+          difficulty: any(named: 'difficulty'),
+        ),
+      ).thenAnswer((_) async => const Success([q]));
+      final cubit = buildCubit();
+      await pumpEventQueue();
+      final shown = (cubit.state as MultipleChoicePlaying).currentQuestion;
+      final eIndex = shown.options.indexOf('e');
+      final wrong = shown.options.indexOf('a');
+
+      await cubit.selectOption(wrong);
+      verify(
+        () => progressRepository.registerQuestionAnswered(
+          questionId: 'e1',
+          isCorrect: false,
+        ),
+      ).called(1);
+
+      final second = buildCubit();
+      await pumpEventQueue();
+      final shown2 = (second.state as MultipleChoicePlaying).currentQuestion;
+      await second.selectOption(shown2.options.indexOf('e'));
+      verify(
+        () => progressRepository.registerQuestionAnswered(
+          questionId: 'e1',
+          isCorrect: true,
+        ),
+      ).called(1);
+      expect(eIndex, shown.correctIndex);
+    });
+
     test('loads favorite question ids when trackProgress is true', () async {
       when(
         () => questionRepository.getQuestions(

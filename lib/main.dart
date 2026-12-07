@@ -26,6 +26,10 @@ import 'package:aura/features/xp/presentation/cubit/xp_cubit.dart';
 /// Sent on every REST call; see migration 20261226000100_legacy_client_policy.
 const auraClientHeader = 'x-aura-client';
 
+/// Declares the largest number of options per question this build can show.
+/// The server only serves 5-option questions to clients that send it (migration 20270107000100).
+const auraOptionsMaxHeader = 'x-aura-options-max';
+
 void main() async {
   // URLs sem '#': o portal precisa responder em /partners (acesso direto e F5).
   // Links antigos '#/rota' continuam funcionando (ver _initialLocation).
@@ -47,6 +51,7 @@ void main() async {
   );
   // Identifies this build as paywall-aware to app_pre_request (versions before 1.3.0 never send it).
   Supabase.instance.client.rest.headers[auraClientHeader] = '1';
+  Supabase.instance.client.rest.headers[auraOptionsMaxHeader] = '5';
 
   // Registered eagerly (not a factory): the reaction ledger and other
   // callers need it synchronously, and getInstance() is only genuinely

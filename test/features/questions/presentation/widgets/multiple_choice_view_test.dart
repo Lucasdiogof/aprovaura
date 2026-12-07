@@ -182,6 +182,48 @@ void main() {
       await tester.pumpAndSettle();
     }
 
+    testWidgets('a five-option question shows letters A-E, grades the fifth '
+        'option and fits 360px with long texts', (tester) async {
+      final long = 'Alternativa muito longa ' * 8;
+      final five = Question(
+        id: 'q5',
+        prompt: 'Cinco alternativas? ${'texto ' * 40}',
+        options: ['${long}A', '${long}B', '${long}C', '${long}D', '${long}E'],
+        correctIndex: 4,
+      );
+      when(
+        () => questionRepository.getQuestions(
+          any(),
+          difficulty: any(named: 'difficulty'),
+        ),
+      ).thenAnswer((_) async => Success([five]));
+      tester.view.physicalSize = const Size(360, 640);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+
+      await pumpQuiz(tester);
+      await tester.pump();
+
+      for (final letter in ['A', 'B', 'C', 'D', 'E']) {
+        expect(find.text(letter), findsOneWidget);
+      }
+      expect(find.text('F'), findsNothing);
+      expect(tester.takeException(), isNull);
+
+      await tester.ensureVisible(find.text('${long}E'));
+      await tester.pump();
+      await tester.tap(find.text('${long}E'));
+      await tester.pump();
+      await tester.pump();
+      expect(tester.takeException(), isNull);
+      verify(
+        () => progressRepository.registerQuestionAnswered(
+          questionId: 'q5',
+          isCorrect: true,
+        ),
+      ).called(1);
+    });
+
     testWidgets('10/10 (all correct) plays perfectFarmAura', (tester) async {
       await pumpQuiz(tester);
       await answerAll(tester, correct: [true, true]);

@@ -41,7 +41,7 @@ for q in qs:
     s = subj[n["subject"]]; s["questions"] += 1; s[q["difficulty"]] = s.get(q["difficulty"], 0) + 1
     qnode[q["catalog_node_id"]] += 1
     opts = q["options"] or []
-    if len(opts) != 4: issues["n_alternativas_!=4"].append(q["id"])
+    if len(opts) not in (4, 5): issues["n_alternativas_fora_de_4_5"].append(q["id"])
     if not (0 <= q["correct_index"] < len(opts)): issues["gabarito_fora_do_intervalo"].append(q["id"])
     if len({norm(o) for o in opts}) != len(opts): issues["alternativas_duplicadas"].append(q["id"])
     if not q["explanation"] or len(q["explanation"].strip()) < 20: issues["sem_explicacao"].append(q["id"])
