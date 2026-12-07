@@ -67,7 +67,7 @@ update commercial_config set legacy_grace_until = null;
 -- 2. Camada de dados independe do hook ---------------------------------------------------------------------------------
 select t_ok(t_rows(:A, 'questions') = 2, 'RLS: assinante le as 2 questoes');
 select t_ok(t_rows(:F, 'questions') = 0, 'RLS: sem acesso le 0 questoes (sem passar pelo hook)');
-select t_ok(t_rows(null, 'questions') = 0, 'RLS: anonimo le 0 questoes');
+select t_ok(t_rows(null, 'questions') = -1, 'RLS: anonimo sem privilegio na tabela de questoes');
 select t_ok(not exists (select 1 from pg_policies where schemaname = 'public' and cmd = 'SELECT' and qual = 'true'
   and tablename in ('questions','question_translations','question_categories','dossiers','dossier_translations','dossier_questions',
                     'dossier_question_translations','essay_themes','essay_theme_translations')), 'nenhuma policy SELECT true nas tabelas de conteudo premium');

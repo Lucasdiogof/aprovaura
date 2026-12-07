@@ -24,7 +24,7 @@ insert into app_admins (user_id) values ('00000000-0000-0000-0000-0000000000a1')
 
 -- ---- gate (uma unica categoria: sem criterio de idade) -------------------------------------------------
 select t_ok(essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000a1') and essay_ai_gate('00000000-0000-0000-0000-0000000000a1')->>'code' = 'ok', 'IA liberada para todos (sem criterio de idade)');
-select t_err($$select essay_ai_allowed_for_user('00000000-0000-0000-0000-0000000000a1')$$, '42501', 'cliente nao chama o gate');
+select t_ok(not has_function_privilege('anon', 'essay_ai_allowed_for_user(uuid)', 'execute') and not has_function_privilege('authenticated', 'essay_ai_allowed_for_user(uuid)', 'execute'), 'cliente nao chama o gate');
 
 -- ---- denúncia ------------------------------------------------------------------------------------------
 insert into essay_themes (id, title, prompt) values ('00000000-0000-0000-0000-00000000d001', 'T', 'P');

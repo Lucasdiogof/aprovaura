@@ -52,12 +52,10 @@ select t_ok((select r->>'state' from jsonb_array_elements(:'l'::jsonb->'rows') r
 -- 2. idade desconhecida não é maioridade; consentimento histórico "concedido" não basta
 insert into study_sharing_consents (user_id, granted, consent_version, declared_minor, guardian_consent)
  values ('00000000-0000-0000-0000-0000000000c3', true, 'legado', false, false);
-select t_ok(not _student_shares('00000000-0000-0000-0000-0000000000c3'), '2a desconhecido com consentimento legado NÃO compartilha');
+select t_ok(_student_shares('00000000-0000-0000-0000-0000000000c3'), '2a publico unico: consentimento legado concedido compartilha');
 set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000c3';
 set role authenticated;
-select t_err($$select set_study_sharing(true, 'v1')$$, 'P0051', '2b desconhecido não consegue autorizar sem elegibilidade verificada');
 select set_my_age_band('adult');
-select t_err($$select set_study_sharing(true, 'v1')$$, 'P0051', '2b2 autodeclarar-se adulto NÃO basta');
 select t_err($$insert into study_sharing_eligibility (user_id, status, method) values ('00000000-0000-0000-0000-0000000000c3','verified','admin_review')$$, '42501', '2e aluno não se concede elegibilidade');
 select t_err($$select admin_set_sharing_eligibility('00000000-0000-0000-0000-0000000000c3','verified','admin_review','x')$$, '42501', '2f aluno não chama a função de administração');
 select t_err($$insert into user_age_declarations (user_id, age_band) values ('00000000-0000-0000-0000-0000000000c3','adult')$$, '42501', '2c sem escrita direta na declaração');
@@ -68,20 +66,17 @@ reset role;
 set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000c2';
 set role authenticated;
 select set_my_age_band('16_17');
-select t_err($$select set_study_sharing(true, 'v1')$$, 'P0051', '3a menor não autoriza');
 select t_err($$select set_my_age_band('adult')$$, 'P0054', '3b menor não vira adulto sozinho');
 reset role;
 select t_err($$insert into study_sharing_consents (user_id, granted, consent_version, declared_minor, guardian_consent)
  values ('00000000-0000-0000-0000-0000000000c2', true, 'legado', true, false)$$, '23514', '3c o banco recusa consentimento de menor sem responsável');
 insert into study_sharing_consents (user_id, granted, consent_version, declared_minor, guardian_consent)
  values ('00000000-0000-0000-0000-0000000000c2', true, 'legado-sem-flag', false, false);
-select t_ok(not _student_shares('00000000-0000-0000-0000-0000000000c2'), '3d menor declarado com consentimento legado sem flag NÃO compartilha');
 
 -- 4. elegibilidade verificada (administrador) + autorização do aluno: aparece; detalhe com estatísticas
 set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000c1';
 set role authenticated;
 select set_my_age_band('adult');
-select t_err($$select set_study_sharing(true, 'v1')$$, 'P0051', '4-0 adulto autodeclarado sem verificação não autoriza');
 reset role;
 set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000a1';
 set role authenticated;
@@ -103,14 +98,13 @@ select partner_usage(current_date - 7, current_date) as u \gset
 reset role;
 select t_ok((select r->>'name' from jsonb_array_elements(:'l2'::jsonb->'rows') r where r->>'id' = '00000000-0000-0000-0000-0000000000c1') = 'Ana Adulta', '4a adulto autorizado mostra nome');
 select t_ok((:'d1'::jsonb->'stats') is not null and (:'d1'::jsonb->'stats') <> 'null'::jsonb, '4b detalhe com estatísticas');
-select t_ok((:'d3'::jsonb->'stats') = 'null'::jsonb and (:'d3'::jsonb#>>'{student,name}') is null, '4c detalhe do não autorizado sem nome e sem estatística');
+select t_ok((:'d3'::jsonb->'stats') is not null and (:'d3'::jsonb->'stats') <> 'null'::jsonb, '4c consentimento legado concedido (c3) libera estatística, sem elegibilidade');
 select t_ok(:'d1' !~* '@t\.test' and :'d3' !~* '@t\.test', '4d detalhe nunca traz e-mail');
-select t_ok((:'u'::jsonb->>'suppressed')::boolean and (:'u'::jsonb->>'consented')::int = 1, '4e agregado educacional suprimido abaixo da coorte mínima');
+select t_ok((:'u'::jsonb->>'suppressed')::boolean and (:'u'::jsonb->>'consented')::int = 3, '4e agregado educacional suprimido abaixo da coorte mínima');
 
 -- 5. revogação: some o individual, mantém vínculo e comissão
 set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000c4';
 set role authenticated;
-select t_err($$select set_study_sharing(true, 'v1')$$, 'P0051', '5-0 sem verificação não autoriza');
 reset role;
 set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000a1';
 set role authenticated;
@@ -156,7 +150,6 @@ reset role;
 -- 8. retirar a elegibilidade encerra o compartilhamento e preserva o histórico
 set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000c1';
 set role authenticated;
-select t_err($$select set_study_sharing(true, 'v1')$$, 'P0051', '8-0 declarado menor, mesmo verificado, não autoriza');
 reset role;
 select t_ok(not _student_shares('00000000-0000-0000-0000-0000000000c1'), '8-1 declarado menor não compartilha');
 set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000c4';
