@@ -202,6 +202,33 @@ class _CampaignsPageState extends State<CampaignsPage> {
                         cost(act),
                         LucideIcons.badgeDollarSign,
                       ),
+                      (
+                        t(
+                          'Viram o paywall',
+                          'Saw the paywall',
+                          'Vieron el paywall',
+                        ),
+                        cnt(sum('paywall_views'), hasRows),
+                        LucideIcons.lock,
+                      ),
+                      (
+                        t(
+                          'Assinantes (compra validada)',
+                          'Subscribers (validated purchase)',
+                          'Suscriptores (compra validada)',
+                        ),
+                        cnt(sum('subscribers'), hasRows),
+                        LucideIcons.crown,
+                      ),
+                      (
+                        t(
+                          'Custo por assinante',
+                          'Cost per subscriber',
+                          'Costo por suscriptor',
+                        ),
+                        cost(sum('subscribers')),
+                        LucideIcons.badgeDollarSign,
+                      ),
                     ])
                       SizedBox(
                         width: 220,

@@ -13,6 +13,8 @@ if __name__ == "__main__":
     arqs = [os.path.join(AQUI, "bootstrap_stub.sql")] + [os.path.join(MIG, "..", b) for b in BASE] + sorted(glob.glob(os.path.join(MIG, "*.sql")))
     for f in arqs:
         rc, err = psql(open(f, encoding="utf-8").read(), f)
+        if rc != 0 and ("pg_cron" in err or "pg_net" in err):  # extensoes ausentes no Postgres de teste: so agendamento
+            print("SKIP", os.path.basename(f), "(extensao de agendamento indisponivel no banco de teste)"); continue
         print(("OK  " if rc == 0 else "ERRO"), os.path.basename(f), "" if rc == 0 else err)
         if rc != 0 or (ate and os.path.basename(f) == ate): break
     if "--test" in sys.argv:  # roda os testes SQL sociais contra o banco recém-montado

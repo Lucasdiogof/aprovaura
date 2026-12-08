@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
+import 'package:aura/core/attribution/campaign_attribution.dart';
 import 'package:in_app_purchase_android/in_app_purchase_android.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:aura/core/error/failures.dart';
@@ -143,6 +144,9 @@ class PaymentsRepositoryImpl implements PaymentsRepository {
         case PurchaseStatus.purchased:
         case PurchaseStatus.restored:
           final ok = await _validate(p);
+          if (ok == StoreOutcome.validated) {
+            unawaited(campaignAttribution?.event('subscribed'));
+          }
           if (ok == StoreOutcome.validated && p.pendingCompletePurchase) {
             // Só encerra a transação na loja DEPOIS que o servidor validou e gravou.
             await InAppPurchase.instance.completePurchase(p);

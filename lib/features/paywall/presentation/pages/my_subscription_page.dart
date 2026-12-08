@@ -356,8 +356,7 @@ class _ViewState extends State<_View> {
                             ? null
                             : () => unawaited(_restore(context, pay, t)),
                         style: TextButton.styleFrom(
-                          disabledForegroundColor:
-                              context.colors.textSecondary,
+                          disabledForegroundColor: context.colors.textSecondary,
                         ),
                         child: _busy == 'restore'
                             ? LoadingLabel(
@@ -628,9 +627,7 @@ class _SubscriptionCard extends StatelessWidget {
                 disabledForegroundColor: context.colors.textSecondary,
               ),
               child: cancelling
-                  ? LoadingLabel(
-                      t('Cancelando…', 'Cancelling…', 'Cancelando…'),
-                    )
+                  ? LoadingLabel(t('Cancelando…', 'Cancelling…', 'Cancelando…'))
                   : Text(
                       t(
                         'Cancelar renovação',

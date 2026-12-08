@@ -130,5 +130,15 @@ select t_ok(t_gate('/rpc/record_campaign_event') = '', 'gate: event passa');
 select t_ok(t_gate('/rpc/record_campaign_active') = '', 'gate: active passa');
 select t_ok(t_gate('/rpc/get_catalog_questions') <> '', 'gate: conteudo segue barrado para anonimo (esqueleto local nao tem colunas legacy; em producao e PT402)');
 select t_ok(t_gate('/rpc/admin_campaign_report') = '', 'gate: admin_* segue passando (barra a propria RPC)');
+-- marcos comerciais (20270108000400): anonimos, idempotentes, so com instalacao
+select record_campaign_event('11111111-1111-1111-1111-111111111111', 'paywall_view');
+select record_campaign_event('11111111-1111-1111-1111-111111111111', 'paywall_view');
+select record_campaign_event('11111111-1111-1111-1111-111111111111', 'subscribed');
+select record_campaign_event('99999999-9999-9999-9999-999999999999', 'subscribed');
+select record_campaign_event('11111111-1111-1111-1111-111111111111', 'refund_hack');
+select t_ok(t_cnt($q$select count(*) from campaign_events where event = 'paywall_view'$q$) = 1, 'paywall_view idempotente');
+select t_ok(t_cnt($q$select count(*) from campaign_events where event = 'subscribed'$q$) = 1, 'subscribed so com instalacao');
+select t_ok(t_cnt($q$select count(*) from campaign_events where event not in ('signup','first_question','ten_questions','first_session','paywall_view','subscribed','d1','d7','d30')$q$) = 0, 'evento desconhecido ignorado');
+select t_ok(t_cnt($q$select coalesce(sum(subscribers),0) from campaign_report$q$) = 1, 'campaign_report conta assinantes');
 update commercial_config set enforcement_enabled = false;
 do $$ begin raise notice 'PASSARAM'; end $$;

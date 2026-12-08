@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:aura/core/attribution/campaign_attribution.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -69,6 +70,12 @@ class _PaywallViewState extends State<_PaywallView> {
   String _method = 'card';
   bool _wasBlocked = false;
   bool _unlocked = false;
+
+  @override
+  void initState() {
+    super.initState();
+    unawaited(campaignAttribution?.event('paywall_view'));
+  }
 
   List<_PlanOption> _options(
     PaymentsState s,
@@ -640,8 +647,7 @@ class _PaywallViewState extends State<_PaywallView> {
                                 unawaited(cubit.restore());
                               },
                         style: TextButton.styleFrom(
-                          disabledForegroundColor:
-                              context.colors.textSecondary,
+                          disabledForegroundColor: context.colors.textSecondary,
                         ),
                         child: busy && _action == 'restore'
                             ? LoadingLabel(

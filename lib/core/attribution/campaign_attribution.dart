@@ -39,6 +39,8 @@ class CampaignAttribution {
     'first_question',
     'ten_questions',
     'first_session',
+    'paywall_view',
+    'subscribed',
   };
 
   final SharedPreferences _prefs;
