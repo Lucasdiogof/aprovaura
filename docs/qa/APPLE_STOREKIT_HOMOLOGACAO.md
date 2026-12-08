@@ -73,6 +73,9 @@ Em 01/12 14:20 UTC a conta `appleteste@teste.com` (marcada em `payment_test_user
 - Notificações antigas atrasadas ou fora de ordem: a barreira `last_event_at` existe e há o bug abaixo; ordem real da Apple não foi forçada.
 - Reinstalação e novo dispositivo com Apple real, mesmo usuário em Android/Web: não executados.
 
+### Verificação visual no iPhone (07/12/2026)
+Feita **pelo dono** no iPhone físico (iPhone 15 Pro, iOS 26.6.2) e **relatada por ele como "tudo certo"**; o agente não consegue ver a tela do aparelho, então não houve captura nem observação direta. Roteiro pedido: tema **claro** e idiomas **PT-BR / EN / ES** em Início, Praticar, Perfil e Minha assinatura/paywall, conferindo selo "Melhor valor" em uma linha, botão de assinar fixo no rodapé, textos sem corte e contraste. No simulador a conferência não foi concluída (o app ficou na tela de login após o login aceito no servidor, causa não investigada; a digitação no simulador também é instável). Não cobertos: VoiceOver, fonte aumentada, redução de movimento e comportamento offline.
+
 ## 6. Problemas encontrados e corrigidos
 1. **Texto do onboarding** citava "correção assistida por IA" com a IA suspensa: agora fala em treinar com as competências do ENEM (PT/EN/ES).
 2. **Restaurar compras no iOS** não relia o estado oficial (assinatura expirada/revogada não voltava): nova ação `refresh` em `payments-apple`; `payments-reconcile` e o app usam o mesmo caminho.
