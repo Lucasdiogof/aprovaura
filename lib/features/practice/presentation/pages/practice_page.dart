@@ -64,12 +64,6 @@ class _PracticePageState extends State<PracticePage> {
     setState(() => _subjectKeys = keys);
   }
 
-  String? _caption(String key, PracticeStrings t) {
-    if (key == Subject.redacao.key) return null;
-    final n = sl<SubjectCatalogRepository>().countOf(_categoryCubit.state, key);
-    return n == null || n <= 0 ? null : t.questionCount(n);
-  }
-
   void _selectArea(ContentCategory category, String? area) {
     setState(() => _area = area);
     _categoryCubit.saveArea(category, area);
@@ -99,7 +93,6 @@ class _PracticePageState extends State<PracticePage> {
     subject: subject,
     language: language,
     glow: true,
-    caption: _caption(subject.key, t),
     onTap: () => _openSubject(context, subject, language),
   );
 
