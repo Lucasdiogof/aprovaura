@@ -1,3 +1,5 @@
+import 'dart:async';
+import 'package:aura/core/attribution/campaign_attribution.dart';
 import 'package:aura/core/cache/offline_cache.dart';
 import 'package:aura/core/sync/pending_sync_queue.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
@@ -105,6 +107,7 @@ class AuthRepositoryImpl implements AuthRepository {
       );
       final user = response.user;
       if (user == null) return Error(AuthFailure());
+      unawaited(campaignAttribution?.event('signup'));
       if (response.session == null) {
         await _pending.save(
           PendingSignup(
@@ -420,6 +423,7 @@ class AuthRepositoryImpl implements AuthRepository {
           'p_language': _langCode,
         },
       );
+      unawaited(campaignAttribution?.event('signup'));
       return const Success(null);
     } on PostgrestException catch (e) {
       if (e.code == '23505') return Error(UsernameTakenFailure());

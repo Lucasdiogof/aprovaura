@@ -1,3 +1,6 @@
+import 'dart:async';
+
+import 'package:aura/core/attribution/campaign_attribution.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:aura/core/network/connection_monitor.dart';
 import 'package:aura/core/network/request_guard.dart';
@@ -39,6 +42,8 @@ class StreakRepositoryImpl implements StreakRepository {
 
     if (!_monitor.isOnline) return queue();
     final result = await _callAndParse('register_activity_completion');
+    if (result is Success<Streak>)
+      unawaited(campaignAttribution?.event('first_session'));
     if (result case Error(:final failure) when isConnectionFailure(failure)) {
       return queue();
     }

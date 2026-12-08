@@ -1,4 +1,7 @@
+import 'dart:async';
+
 import 'package:supabase_flutter/supabase_flutter.dart';
+import 'package:aura/core/attribution/campaign_attribution.dart';
 import 'package:aura/core/cache/offline_cache.dart';
 import 'package:aura/core/network/connection_monitor.dart';
 import 'package:aura/core/sync/pending_sync_queue.dart';
@@ -127,6 +130,7 @@ class ProgressRepositoryImpl implements ProgressRepository {
     required String questionId,
     required bool isCorrect,
   }) async {
+    unawaited(campaignAttribution?.questionAnswered());
     Future<Result<void>> queue() async {
       await _queue.enqueue(
         PendingAction(

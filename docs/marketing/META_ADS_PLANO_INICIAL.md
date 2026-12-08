@@ -5,7 +5,7 @@ Sem campanha ativa, sem gasto, sem forma de pagamento. Sem credenciais neste arq
 ## 1. Ativos (portfólio Lucksrei, 4371966796448884; verificação da empresa concluída)
 | Ativo | ID | Estado |
 |---|---|---|
-| Página AprovAura | 1542250848964314 (perfil web 61597574000051) | logo, capa, e-mail, site e categoria configurados. Bio ainda diz "concursos e provas": trocar por ENEM/vestibulares. Botão de ação: a experiência nova de Páginas não ofereceu o campo; fazer pelo Business Suite se aparecer |
+| Página AprovAura | 1542250848964314 (perfil web 61597574000051) | logo, capa, e-mail, site e categoria configurados. Bio atualizada: "Estude para o ENEM, vestibulares e concursos. Milhares de questões comentadas. Pratique gratuitamente pelo celular." Botão de ação: a experiência nova de Páginas não ofereceu o campo; pendente |
 | Conta de anúncios "AprovAura — Ads" | 1023190433543878 | BRL, America/Sao_Paulo, sem pagamento |
 | App Meta for Developers "AprovAura" | ver §2 | criação pendente de aceite dos Termos da Plataforma pelo dono |
 | Página Lucksrei | 1425874460601205 | no portfólio Lucksrei; não alterada |
@@ -24,6 +24,8 @@ Fluxo "Criar app" preenchido: nome AprovAura, e-mail aprovaura@lucksrei.com, cas
 - Matérias distintas com questões serváveis: **82** (maiores: física, matemática, biologia, geografia, química).
 - O consolidado de 30/11 (10.578) está desatualizado.
 
+> **Decisão do dono (07/12): mensuração própria agregada, sem SDK.** Implementada; ver `MENSURACAO_CAMPANHAS.md`. Posicionamento: ENEM, vestibulares e concursos.
+
 ## 4. SDK/eventos da Meta: impedimentos e decisão
 O código não tem nenhum SDK de analytics. Não implementei o Meta App Events SDK, porque:
 1. **A Política de Privacidade vigente diz** que o app não faz perfilamento nem publicidade comportamental e que não há anúncios. Enviar eventos por usuário à Meta para otimizar anúncios contradiz isso; exigiria nova política (PT/EN/ES), Data Safety, App Privacy, Privacy Manifest e aprovação jurídica.
@@ -38,11 +40,11 @@ O código não tem nenhum SDK de analytics. Não implementei o Meta App Events S
 - Se o dono e o jurídico aprovarem o SDK depois: ativar só `first_open`, `sign_up_completed`, `first_question_answered`, `ten_questions_answered`, `first_study_session_completed`, sem parâmetros; coleta automática, ID de publicidade e ATT desligados por padrão; só com consentimento e fora de contas de menores (exige sinal de idade).
 
 ## 5. Campanha inicial (rascunho a criar após existir o app Meta)
-- Objetivo: promoção de app (instalações), Android, Brasil, português, 18 a 65+, Advantage+ posicionamentos.
+- Objetivo: tráfego para a Google Play com `referrer` próprio (promoção de app exige SDK/MMP para otimizar instalações), Android, Brasil, português, 18 a 65+, Advantage+ posicionamentos.
 - Orçamento sugerido: R$ 20/dia (mínimo da conta R$ 5,62/dia por conjunto). Cenários de análise: R$ 10, 20, 30, 50 por dia; sem projeção de resultado.
 - 1 campanha, 1 conjunto, 4 anúncios (criativos abaixo). Ficar PAUSADA/rascunho.
 - Indicadores: CPM, CTR, CPC, custo por instalação; custo por cadastro/usuário ativado/retenção/questões respondidas calculados em nossa base (agregado).
-- Observação: o app hoje é posicionado como ENEM e vestibulares; o acervo também tem matérias de concursos (ex.: administração pública, informática, contabilidade), mas a ficha das lojas não os promete. Os textos usam "ENEM, vestibulares e provas".
+- Observação: o app hoje é posicionado como ENEM e vestibulares; o acervo também tem matérias de concursos (ex.: administração pública, informática, contabilidade), mas a ficha das lojas não os promete. Posicionamento aprovado: ENEM, vestibulares e concursos; revisar o criativo 3 (hoje "ENEM e vestibulares").
 
 ## 6. Criativos (imagens em `docs/marketing/meta-ads/criativos/`, 1080x1350, screenshots reais)
 1. "+15 mil questões para praticar" — Escolha a matéria e comece agora.

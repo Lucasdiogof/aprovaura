@@ -1,9 +1,12 @@
+import 'dart:async';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter_web_plugins/url_strategy.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:aura/app.dart';
+import 'package:aura/core/attribution/campaign_attribution.dart';
 import 'package:aura/core/auth/secure_session_storage.dart';
 import 'package:aura/core/config/env_config.dart';
 import 'package:aura/core/di/injection_container.dart';
@@ -69,6 +72,11 @@ void main() async {
       RegExp(r'^[A-Za-z0-9]{4,12}$').hasMatch(ref)) {
     await sl<SharedPreferences>().setString(kReferralKey, ref.toUpperCase());
   }
+
+  sl.registerSingleton<CampaignAttribution>(
+    CampaignAttribution(sl<SharedPreferences>()),
+  );
+  unawaited(sl<CampaignAttribution>().start());
 
   sl.registerLazySingleton<ThemeCubit>(ThemeCubit.new);
   sl.registerLazySingleton<LocaleCubit>(LocaleCubit.new);
