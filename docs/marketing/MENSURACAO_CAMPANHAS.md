@@ -42,4 +42,6 @@ Usar campanha de teste própria (ex.: `apvtest`, label "TESTE - remover") e toke
 - Registrar campanha (service_role, só com autorização): `insert into campaign_registry (campaign,label,daily_cap) values ('apv01','Tráfego Play jan/2027',3000);`
 - Investimento/impressões/cliques por criativo e dia: pelo portal (`/partners/campaigns`) ou `insert into campaign_metrics ... on conflict (campaign,creative,day) do update ...`.
 - Ler: `select * from campaign_costs; select * from campaign_report;`
-- As migrations 20270108000100 e 20270108000200 NÃO foram aplicadas em produção (autorização pendente do ambiente); a medição só funciona após o app novo ser publicado pelo dono.
+- Em 08/12/2026: migrations 20270108000100 e 20270108000200 **aplicadas em produção** (projeto cesuqfgrtcitatxvokez, ensaio com ROLLBACK antes) e campanha `apv01` registrada (teto 3000/dia); testes de produção feitos com `apvtest` e removidos. A medição só funciona após o app 1.4.0 chegar à Play.
+- Retenção: limpeza oportunista ativa; `20270108000300_campaign_retention_cron.sql` (pg_cron diário) preparada, NÃO aplicada.
+- **Alimentação do painel:** instalações, cadastros, ativos e retenção são **automáticos** (vêm do app). Investimento, impressões e cliques são **manuais**: lançados na página Campanhas do portal (por criativo e dia, a partir do Gerenciador de Anúncios). Não há integração automática com a API da Meta (exigiria app/token Meta e foi evitada). Sem lançamento, o painel mostra "—", não zero.

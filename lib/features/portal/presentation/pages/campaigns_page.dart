@@ -109,6 +109,11 @@ class _CampaignsPageState extends State<CampaignsPage> {
             final sign = sum('signups');
             final act = sum('active_students');
             String cost(num v) => v <= 0 ? '—' : _brl(spend / v);
+            // Sem lançamento da Meta (tudo zero) ou sem linhas, mostra "—": ausência de dado não é desempenho zero.
+            final hasMetrics =
+                spend > 0 || sum('impressions') > 0 || sum('clicks') > 0;
+            final hasRows = rows.isNotEmpty;
+            String cnt(num v, bool ok) => ok ? t.number(v) : '—';
             return Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
@@ -119,17 +124,17 @@ class _CampaignsPageState extends State<CampaignsPage> {
                     for (final c in [
                       (
                         t('Investimento', 'Spend', 'Inversión'),
-                        _brl(spend),
+                        hasMetrics ? _brl(spend) : '—',
                         LucideIcons.wallet,
                       ),
                       (
                         t('Impressões', 'Impressions', 'Impresiones'),
-                        t.number(sum('impressions')),
+                        cnt(sum('impressions'), hasMetrics),
                         LucideIcons.eye,
                       ),
                       (
                         t('Cliques', 'Clicks', 'Clics'),
-                        t.number(sum('clicks')),
+                        cnt(sum('clicks'), hasMetrics),
                         LucideIcons.mousePointerClick,
                       ),
                       (
@@ -138,12 +143,12 @@ class _CampaignsPageState extends State<CampaignsPage> {
                           'Attributed installs',
                           'Instalaciones atribuidas',
                         ),
-                        t.number(inst),
+                        cnt(inst, hasRows),
                         LucideIcons.download,
                       ),
                       (
                         t('Cadastros', 'Sign-ups', 'Registros'),
-                        t.number(sign),
+                        cnt(sign, hasRows),
                         LucideIcons.userPlus,
                       ),
                       (
@@ -152,7 +157,7 @@ class _CampaignsPageState extends State<CampaignsPage> {
                           'Active students',
                           'Estudiantes activos',
                         ),
-                        t.number(act),
+                        cnt(act, hasRows),
                         LucideIcons.graduationCap,
                       ),
                       (
@@ -263,9 +268,30 @@ class _CampaignsPageState extends State<CampaignsPage> {
                                     fontWeight: FontWeight.w700,
                                   ),
                                 ),
-                                Text(_brl(r['spend_brl'])),
-                                Text(t.number(_n(r['impressions']))),
-                                Text(t.number(_n(r['clicks']))),
+                                Text(
+                                  _n(r['spend_brl']) +
+                                              _n(r['impressions']) +
+                                              _n(r['clicks']) >
+                                          0
+                                      ? _brl(r['spend_brl'])
+                                      : '—',
+                                ),
+                                Text(
+                                  _n(r['spend_brl']) +
+                                              _n(r['impressions']) +
+                                              _n(r['clicks']) >
+                                          0
+                                      ? t.number(_n(r['impressions']))
+                                      : '—',
+                                ),
+                                Text(
+                                  _n(r['spend_brl']) +
+                                              _n(r['impressions']) +
+                                              _n(r['clicks']) >
+                                          0
+                                      ? t.number(_n(r['clicks']))
+                                      : '—',
+                                ),
                                 Text(t.number(_n(r['installs']))),
                                 Text(t.number(_n(r['signups']))),
                                 Text(t.number(_n(r['active_students']))),
