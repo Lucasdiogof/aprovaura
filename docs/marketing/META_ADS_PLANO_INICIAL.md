@@ -60,3 +60,11 @@ Capa da página: `docs/marketing/meta-ads/aprovaura_capa_1640x624.png`.
 3. Decidir: medição agregada (recomendada) ou SDK (exige jurídico e atualização da política).
 4. Aprovar a nova versão do app com o Play Install Referrer agregado (se escolhida).
 5. Trocar a bio da página (ENEM/vestibulares) e conferir o botão de ação.
+
+## 8. Rascunho criado no Ads Manager (08/12/2026) — NADA ATIVO
+- Campanha `120253727845810130` "AprovAura | Tráfego Play | apv01": objetivo Tráfego, orçamento diário R$ 20 (CBO), rascunho.
+- Conjunto `120253727846240130` "as01": Brasil, 18+, Android, Advantage+ público e posicionamentos, otimização por cliques no link. Sem datas: definir 7 dias ao agendar.
+- Anúncios: **ainda não criados**. O envio de imagens por URL de upload não está liberado para este app (erro "ferramenta em liberação gradual") e a ferramenta por URL pública exige hospedar as imagens fora do repositório privado. Caminho: enviar as 4 imagens pela interface do Gerenciador de Anúncios (ou autorizar hospedagem pública temporária) e criar 4 anúncios.
+- Objetivo "Promoção de app" com otimização por instalação não foi usado: depende de SDK/MMP e do app Meta, ainda inexistente.
+- Destino de cada anúncio (link da Play com referrer): `https://play.google.com/store/apps/details?id=com.lucasdiogof.aprovaura&referrer=utm_source%3Dmeta%26utm_medium%3Dpaid%26utm_campaign%3Dapv01%26utm_content%3Das01%26utm_term%3Dcr01` (cr01..cr04 para os 4 criativos). Não usar `url_tags` com outros parâmetros.
+- Antes de ativar: registrar `apv01` em `campaign_registry` (produção), aplicar a migration, publicar o app novo e revisar o criativo 3 (incluir concursos).
