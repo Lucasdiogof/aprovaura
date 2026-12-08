@@ -49,7 +49,7 @@ Presentes: `SUPABASE_*` (padrão), `GEMINI_API_KEY`, `GEMINI_MODEL`. **Ausentes*
 - Não testado (depende de credenciais): fluxo feliz de qualquer provedor, `evaluate-essay` autenticado (o interruptor tem teste unitário), `admin-provision-partner` com admin real.
 
 ## 6. Agendar a conciliação sem custo
-Viável: `pg_cron` + `pg_net` são extensões incluídas em todos os planos, o projeto não tem add-ons pagos e 1 chamada a cada 12 h é desprezível frente à cota de invocações. **Não ativado agora**: 0 assinaturas, provedores desligados e `CRON_SECRET` ausente (a função devolveria 401). Procedimento para a ativação:
+Viável: `pg_cron` + `pg_net` são extensões incluídas em todos os planos, o projeto não tem add-ons pagos e 1 chamada a cada 12 h é desprezível frente à cota de invocações. **ATIVADO em 08/12/2026** (o modelo comercial estava no ar desde 01/12 sem agendamento): `pg_cron` e `pg_net` instalados, `CRON_SECRET` **rotacionado** (valor novo na função e no Vault `cron_secret`; cópia local em `~/.aprovaaura-secrets/`), job `payments-reconcile` a cada **6 h** (`17 */6 * * *`; a função só reconfere cada assinatura a cada 12 h). Teste real pelo caminho do agendador: HTTP 200, 5 assinaturas conferidas, 0 falhas; sem segredo, 401. Migration `20261208000100_schedule_payments_reconcile.sql` (sem o valor do segredo) e rollback em `supabase/rollbacks/`. Procedimento original, para referência:
 1. Gerar um segredo aleatório; guardar no cofre local, em `supabase secrets set CRON_SECRET=…` e em `vault.create_secret(…, 'cron_secret')` (mesmo valor).
 2. `create extension pg_cron; create extension pg_net;`
 3. Agendar:

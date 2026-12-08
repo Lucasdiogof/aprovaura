@@ -74,7 +74,7 @@ Em 01/12 14:20 UTC a conta `appleteste@teste.com` (marcada em `payment_test_user
 - Reinstalação e novo dispositivo com Apple real, mesmo usuário em Android/Web: não executados.
 
 ### Verificação visual no iPhone (07/12/2026)
-Feita **pelo dono** no iPhone físico (iPhone 15 Pro, iOS 26.6.2) e **relatada por ele como "tudo certo"**; o agente não consegue ver a tela do aparelho, então não houve captura nem observação direta. Roteiro pedido: tema **claro** e idiomas **PT-BR / EN / ES** em Início, Praticar, Perfil e Minha assinatura/paywall, conferindo selo "Melhor valor" em uma linha, botão de assinar fixo no rodapé, textos sem corte e contraste. No simulador a conferência não foi concluída (o app ficou na tela de login após o login aceito no servidor, causa não investigada; a digitação no simulador também é instável). Não cobertos: VoiceOver, fonte aumentada, redução de movimento e comportamento offline.
+Feita **pelo dono** no iPhone físico (iPhone 15 Pro, iOS 26.6.2) e **relatada por ele como "tudo certo"**; o agente não consegue ver a tela do aparelho, então não houve captura nem observação direta. Roteiro pedido: tema **claro** e idiomas **PT-BR / EN / ES** em Início, Praticar, Perfil e Minha assinatura/paywall, conferindo selo "Melhor valor" em uma linha, botão de assinar fixo no rodapé, textos sem corte e contraste. No simulador a conferência não foi concluída (o app ficou na tela de login após o login aceito no servidor, causa não investigada; a digitação no simulador também é instável). Acessibilidade: cobertura **automática** (teste de widget, sem aparelho) do paywall: rótulos e área de toque iOS 44×44 no X e no botão de assinar, fonte em 200% sem estourar e animação do botão parando com "reduzir movimento" (`paywall_a11y_test.dart`). **Não cobertos:** VoiceOver real no iPhone (ordem e fala) e comportamento offline.
 
 ## 6. Problemas encontrados e corrigidos
 1. **Texto do onboarding** citava "correção assistida por IA" com a IA suspensa: agora fala em treinar com as competências do ENEM (PT/EN/ES).
@@ -90,7 +90,7 @@ Entrada de teste: `--dart-define=BILLING_TEST_ENTRY=true` (só builds de teste; 
 - Nível dos produtos no grupo (troca imediata vs na renovação), período de tolerância, Small Business Program (comissão efetiva depende das condições da conta; não assumir 15%).
 - Primeira assinatura precisa ir **com uma nova versão** enviada para revisão; localização do grupo, imagem e captura de tela de revisão ainda não preenchidas.
 - Relatórios financeiros da Apple (Sales and Trends / Payments and Financial Reports): conciliação comercial só com relatório real; **comissões continuam pendentes** até lá. Taxas/impostos não foram inventados.
-- URL de produção das notificações V2 só na ativação; cron comercial só com autorização.
+- URL de produção das notificações V2: **configurada e entregando** (teste oficial de produção `SUCCESS` em 07/12). Conciliação periódica: **agendada em 08/12** (a cada 6 h; ver `SUPABASE_AUDITORIA.md` §6).
 
 ## 9. Estado final
 **O estado "seguro" planejado (provedores desligados) não foi restaurado de propósito:** em 01/12 o dono ativou o modelo comercial (`commercial_config`: `enforcement_enabled=true`, `launch_marker` 01/12 12:39, `email_verification_required=true`, `emergency_disable=false`; provedores `apple`/`google`/`mercadopago` em **produção ligados**, `apple` sandbox ligado, `google`/`mercadopago` sandbox desligados) e já há usuário real em teste gratuito. Desligar agora afetaria usuários reais; isso é decisão do dono.
