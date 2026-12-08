@@ -68,10 +68,67 @@ select t_ok(t_cnt('select count(*) from campaign_events where token = ''22222222
 select t_ok(t_cnt('select count(*) from information_schema.columns where table_name in (''campaign_installs'',''campaign_events'') and column_name in (''user_id'',''email'',''id'')') = 0, 'sem user_id/e-mail nas tabelas de atribuicao');
 
 -- relatorio e custos (service_role)
-insert into campaign_spend (campaign, day, amount_brl) values ('apv01', current_date, 60.00);
+insert into campaign_metrics (campaign, creative, day, spend_brl, impressions, clicks) values
+  ('apv01', 'cr01', current_date, 40.00, 1000, 50), ('apv01', 'cr02', current_date, 20.00, 500, 20);
 select t_ok((select installs from campaign_costs where campaign = 'apv01') = 3, 'custos: instalacoes');
 select t_ok((select cost_per_install from campaign_costs where campaign = 'apv01') = 20.00, 'custo por instalacao = 60/3');
 select t_ok((select cost_per_signup from campaign_costs where campaign = 'apv01') = 60.00, 'custo por cadastro = 60/1');
 select t_ok((select cost_per_active_student from campaign_costs where campaign = 'apv01') = 60.00, 'custo por estudante ativo = 60/1');
 set role service_role; select t_ok(t_cnt('select count(*) from campaign_report') >= 1, 'service_role le o relatorio'); reset role;
+
+-- retencao do token: instalacao com mais de 180 dias e removida (limpeza oportunista) e leva os eventos junto
+insert into campaign_installs (token, campaign, adset, creative, install_day) values ('aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', 'apv01', 'as01', 'cr01', current_date - 200);
+insert into campaign_events (token, event, day) values ('aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa', 'signup', current_date - 200);
+set role anon;
+select record_campaign_install('bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb', 'apv01', 'as01', 'cr01') from generate_series(1, 600);
+reset role;
+select t_ok(t_cnt('select count(*) from campaign_installs where token = ''aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa''') = 0, 'retencao: instalacao > 180 dias removida');
+select t_ok(t_cnt('select count(*) from campaign_events where token = ''aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa''') = 0, 'retencao: eventos removidos junto');
+
+-- painel do administrador: so admin; anonimo e usuario comum nao
+insert into auth.users (id, email, email_confirmed_at) values
+  ('00000000-0000-0000-0000-0000000000a1', 'adm@t.test', now()), ('00000000-0000-0000-0000-0000000000a2', 'user@t.test', now()) on conflict do nothing;
+insert into email_verifications (user_id, verified_at, method) values ('00000000-0000-0000-0000-0000000000a1', now(), 'otp') on conflict do nothing;
+insert into app_admins (user_id, note) values ('00000000-0000-0000-0000-0000000000a1', 'teste') on conflict do nothing;
+create or replace function t_as(p_uid uuid, p_sql text) returns text language plpgsql as $$
+declare r text;
+begin
+  perform set_config('request.jwt.claim.sub', coalesce(p_uid::text, ''), true);
+  if p_uid is null then set local role anon; else set local role authenticated; end if;
+  begin execute p_sql into r; reset role; return coalesce(r, 'ok');
+  exception when others then reset role; return sqlstate; end;
+end $$;
+select t_ok(t_as(null, 'select admin_campaign_report()::text') = '42501', 'anonimo nao le o painel (sem privilegio)');
+select t_ok(t_as('00000000-0000-0000-0000-0000000000a2', 'select admin_campaign_report()::text') = '42501', 'usuario comum nao le o painel');
+select t_ok(t_as('00000000-0000-0000-0000-0000000000a2', 'select admin_save_campaign_metrics(''apv01'',''cr01'',current_date,1,1,1)::text') = '42501', 'usuario comum nao grava metricas');
+select t_ok((t_as('00000000-0000-0000-0000-0000000000a1', 'select admin_campaign_report()::text'))::jsonb is not null, 'admin le o painel');
+select t_ok(t_as('00000000-0000-0000-0000-0000000000a1', 'select admin_save_campaign_metrics(''apv01'',''cr01'',current_date,45.00,1100,55)::text') in ('', 'ok'), 'admin grava metricas (upsert)');
+select set_config('request.jwt.claim.sub', '00000000-0000-0000-0000-0000000000a1', false);
+select t_ok((select (j->'creatives'->0->>'spend_brl')::numeric from (select admin_campaign_report() j) x) = 45.00, 'upsert atualizou o investimento do criativo');
+select set_config('request.jwt.claim.sub', '', false);
+select t_ok(t_as('00000000-0000-0000-0000-0000000000a1', 'select admin_save_campaign_metrics(''naoexiste'',''cr01'',current_date,1,1,1)::text') = 'P0013', 'campanha nao registrada e recusada');
+
+do $$ begin
+  if to_regprocedure('public.social_signup_pending(uuid)') is null then
+    create function public.social_signup_pending(uuid) returns boolean language sql as 'select false';
+  end if;
+  if to_regprocedure('public._age_blocked(uuid)') is null then
+    create function public._age_blocked(uuid) returns text language sql as 'select null::text';
+  end if;
+end $$;
+-- gate comercial: com a cobranca ligada, o anonimo passa nas 3 RPCs e continua barrado no resto
+update commercial_config set enforcement_enabled = true, launch_marker = now() - interval '1 day', legacy_grace_until = null;
+create or replace function t_gate(p_path text) returns text language plpgsql as $$
+begin
+  perform set_config('request.jwt.claim.sub', '', true); perform set_config('request.path', p_path, true);
+  set local role anon;
+  begin perform public.app_pre_request(); reset role; return '';
+  exception when others then reset role; return sqlstate; end;
+end $$;
+select t_ok(t_gate('/rpc/record_campaign_install') = '', 'gate: install passa para anonimo com cobranca ligada');
+select t_ok(t_gate('/rpc/record_campaign_event') = '', 'gate: event passa');
+select t_ok(t_gate('/rpc/record_campaign_active') = '', 'gate: active passa');
+select t_ok(t_gate('/rpc/get_catalog_questions') <> '', 'gate: conteudo segue barrado para anonimo (esqueleto local nao tem colunas legacy; em producao e PT402)');
+select t_ok(t_gate('/rpc/admin_campaign_report') = '', 'gate: admin_* segue passando (barra a propria RPC)');
+update commercial_config set enforcement_enabled = false;
 do $$ begin raise notice 'PASSARAM'; end $$;
