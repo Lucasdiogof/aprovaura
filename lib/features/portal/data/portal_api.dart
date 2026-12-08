@@ -276,6 +276,26 @@ class PortalApi {
     'admin_audit_actions',
   )).map((e) => '$e').toList();
 
+  /// Mensuração agregada de campanhas pagas (sem dado de pessoa). Só administrador (valida no banco).
+  Future<Map<String, dynamic>> campaignReport() =>
+      _map('admin_campaign_report');
+
+  Future<void> saveCampaignMetrics({
+    required String campaign,
+    required String creative,
+    required DateTime day,
+    required double spend,
+    required int impressions,
+    required int clicks,
+  }) => _rpc<dynamic>('admin_save_campaign_metrics', {
+    'p_campaign': campaign,
+    'p_creative': creative,
+    'p_day': _d(day),
+    'p_spend': spend,
+    'p_impressions': impressions,
+    'p_clicks': clicks,
+  });
+
   Future<Map<String, dynamic>> auditNeighbors(int id) =>
       _map('admin_audit_neighbors', {'p_id': id});
 

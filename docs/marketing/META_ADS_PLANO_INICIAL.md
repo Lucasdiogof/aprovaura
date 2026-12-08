@@ -7,7 +7,7 @@ Sem campanha ativa, sem gasto, sem forma de pagamento. Sem credenciais neste arq
 |---|---|---|
 | Página AprovAura | 1542250848964314 (perfil web 61597574000051) | logo, capa, e-mail, site e categoria configurados. Bio atualizada: "Estude para o ENEM, vestibulares e concursos. Milhares de questões comentadas. Pratique gratuitamente pelo celular." Botão de ação: a experiência nova de Páginas não ofereceu o campo; pendente |
 | Conta de anúncios "AprovAura — Ads" | 1023190433543878 | BRL, America/Sao_Paulo, sem pagamento |
-| App Meta for Developers "AprovAura" | ver §2 | criação pendente de aceite dos Termos da Plataforma pelo dono |
+| App Meta for Developers "AprovAura" | não criado | dispensável (ver §2) |
 | Página Lucksrei | 1425874460601205 | no portfólio Lucksrei; não alterada |
 | Beard System / La Pelve (apps) | existentes | intactos |
 | Dataset do Beard | 1159174163259187 | não usar no AprovAura |
@@ -15,8 +15,8 @@ Sem campanha ativa, sem gasto, sem forma de pagamento. Sem credenciais neste arq
 Identificadores do app: Android e iOS `com.lucasdiogof.aprovaura`; App Store ID 6817047910; Play `https://play.google.com/store/apps/details?id=com.lucasdiogof.aprovaura`; App Store `https://apps.apple.com/br/app/aprovaura/id6817047910`.
 Site: `https://lucksrei.com/projects/aura/`; privacidade `/privacy/`; termos `/terms/`; exclusão de dados `/data-deletion/` (mesmo domínio).
 
-## 2. Meta for Developers
-Fluxo "Criar app" preenchido: nome AprovAura, e-mail aprovaura@lucksrei.com, caso de uso "anúncios de apps com o Gerenciador de Anúncios", portfólio Lucksrei. Parou no botão final, que aceita os Termos da Plataforma e as Políticas do Desenvolvedor (decisão do dono). Depois: Configurações > Básico (política de privacidade, termos, exclusão de dados, categoria Educação), adicionar plataformas Android e iOS com os IDs acima, vincular à conta de anúncios 1023190433543878. Não usar Login do Facebook.
+## 2. Meta for Developers — NÃO necessário
+Campanha de Tráfego para link da Play, sem SDK, sem Login do Facebook e sem eventos individuais, não depende de app no Meta for Developers (só de Página e conta de anúncios). O app não foi criado e os Termos da Plataforma não foram aceitos. Reavaliar só se um dia for usado SDK/Promoção de app.
 
 ## 3. Medição: números reais (Supabase de produção, leitura, 07/12/2026)
 - Questões serváveis: **15.670** (de 15.763 no total).
@@ -61,10 +61,10 @@ Capa da página: `docs/marketing/meta-ads/aprovaura_capa_1640x624.png`.
 4. Aprovar a nova versão do app com o Play Install Referrer agregado (se escolhida).
 5. Trocar a bio da página (ENEM/vestibulares) e conferir o botão de ação.
 
-## 8. Rascunho criado no Ads Manager (08/12/2026) — NADA ATIVO
-- Campanha `120253727845810130` "AprovAura | Tráfego Play | apv01": objetivo Tráfego, orçamento diário R$ 20 (CBO), rascunho.
-- Conjunto `120253727846240130` "as01": Brasil, 18+, Android, Advantage+ público e posicionamentos, otimização por cliques no link. Sem datas: definir 7 dias ao agendar.
-- Anúncios: **ainda não criados**. O envio de imagens por URL de upload não está liberado para este app (erro "ferramenta em liberação gradual") e a ferramenta por URL pública exige hospedar as imagens fora do repositório privado. Caminho: enviar as 4 imagens pela interface do Gerenciador de Anúncios (ou autorizar hospedagem pública temporária) e criar 4 anúncios.
-- Objetivo "Promoção de app" com otimização por instalação não foi usado: depende de SDK/MMP e do app Meta, ainda inexistente.
-- Destino de cada anúncio (link da Play com referrer): `https://play.google.com/store/apps/details?id=com.lucasdiogof.aprovaura&referrer=utm_source%3Dmeta%26utm_medium%3Dpaid%26utm_campaign%3Dapv01%26utm_content%3Das01%26utm_term%3Dcr01` (cr01..cr04 para os 4 criativos). Não usar `url_tags` com outros parâmetros.
-- Antes de ativar: registrar `apv01` em `campaign_registry` (produção), aplicar a migration, publicar o app novo e revisar o criativo 3 (incluir concursos).
+## 8. Rascunho no Ads Manager (atualizado 08/12/2026) — NADA ATIVO
+- Campanha `120253727845810130` "AprovAura | Tráfego Play | apv01": Tráfego, orçamento diário R$ 20 (CBO), rascunho, sem spend_cap.
+- Conjunto `120253727846240130` "as01": Brasil, 18+, Android, otimização por cliques no link. Sem datas.
+- Criativos / anúncios (um por arte, mesmo conjunto): cr01 `1155328270305665` / `120253728099780130`; cr02 `29016832821351772` / `120253728100860130`; cr03 `29719505027665914` / `120253728101920130` (inclui concursos públicos); cr04 `1540428547927497` / `120253728102630130`. Artes hospedadas só como arquivos publicitários em `https://lucksrei.com/ads/aprovaura/` (repositório privado continua privado). Destaque: AprovAura gratuito no momento.
+- Destino: `https://play.google.com/store/apps/details?id=com.lucasdiogof.aprovaura&referrer=utm_source%3Dmeta%26utm_medium%3Dpaid%26utm_campaign%3Dapv01%26utm_content%3Das01%26utm_term%3Dcr0N` (N = 1..4). Sem `url_tags`.
+- **Limite do teste (R$ 140 = 7 dias x R$ 20):** o limite de gasto da campanha (spend_cap) exige mínimo de R$ 300 nesta conta, então não serve para R$ 140. Opções ao ativar: (a) manter orçamento diário R$ 20 e definir data de término do conjunto 7 dias após o início (teto efetivo ~R$ 140, a Meta pode variar o diário em até ~25%); (b) orçamento vitalício de R$ 140 com início/fim de 7 dias (teto firme). Recomendado (b) ao agendar; escolha e data de início são do dono.
+- Antes de ativar: aplicar as migrations 20270108000100/200 e registrar `apv01` em produção, publicar o app novo na Play, forma de pagamento, e conferir o botão da Página.

@@ -14,23 +14,32 @@ Por campanha / conjunto / criativo (identificadores genéricos): instalações a
 
 Código: `lib/core/attribution/campaign_attribution.dart`; banco: `supabase/migrations/20270108000100_campaign_attribution.sql`; testes: `test/core/attribution/`, `supabase/tests/local/test_campaign_attribution.sql`.
 
-## Segurança e abuso
-- Tabelas fechadas (RLS + revogação); só 3 RPCs `SECURITY DEFINER` (`search_path=''`) abertas a anon.
-- Campanha precisa estar em `campaign_registry` e ativa; teto diário de instalações (`daily_cap`); chaves primárias tornam tudo idempotente (sem contadores duplicados).
-- Relatórios `campaign_report` / `campaign_costs`: somente service_role.
-- Nota: se a imposição comercial / verificação de e-mail do `app_pre_request` for ativada, incluir `/rpc/record_campaign_install`, `/rpc/record_campaign_event` e `/rpc/record_campaign_active` na lista permitida.
+## Segurança e abuso (revisada em 08/12/2026)
+- Tabelas fechadas (RLS + revogação); só 3 RPCs `SECURITY DEFINER` (`search_path=''`) abertas a anon. Sem leitura nem escrita direta.
+- Campanha precisa estar em `campaign_registry` e ativa; teto diário de instalações (`daily_cap`); chaves primárias tornam tudo idempotente.
+- Relatórios `campaign_report` / `campaign_costs`: somente service_role. Painel: RPCs `admin_campaign_report` e `admin_save_campaign_metrics` (só `require_admin()`, com `audit_event`), tela em `/partners/campaigns` do portal.
+- Gate comercial: produção tem `app_pre_request` com cobrança e verificação de e-mail ligadas; a migration `20270108000200_campaign_attribution_gate.sql` libera as 3 RPCs para anon (testada localmente; o resto segue barrado).
+- Desempenho/custo: índices por (campaign, install_day) e install_day; contagem do teto diário por índice; limpeza oportunista (2% das chamadas) apaga instalações com mais de 180 dias (eventos saem em cascata). Volume previsto (centenas/dia) é desprezível; sem custo extra.
+- **Token = dado pseudônimo, não anônimo.** Finalidade única: medir campanha de forma agregada; retenção 180 dias; sem ligação a user_id/e-mail; sem perfilamento.
+
+## Registros de teste
+Usar campanha de teste própria (ex.: `apvtest`, label "TESTE - remover") e tokens com prefixo identificável; remover depois com `delete from campaign_installs where campaign='apvtest'` (eventos em cascata), `delete from campaign_metrics where campaign='apvtest'` e `delete from campaign_registry where campaign='apvtest'`. Nunca usar `apv01` para testes.
+
+## Data Safety / política (proposta, não aplicada)
+- Play Data Safety: declarar "Interações com o app" e "Outros IDs/IDs do dispositivo ou outros" (token aleatório por instalação), finalidade "Análise", não compartilhado com terceiros, coleta não opcional apenas para quem chegou por anúncio.
+- Política de privacidade: parágrafo informando medição agregada de campanhas pelo Play Install Referrer, token aleatório por instalação, retenção de 180 dias, sem vínculo com a conta. Texto para revisão do dono antes de publicar.
+- Teste ponta a ponta do Install Referrer real exige faixa de teste da Play (o link `referrer=` só é entregue pela loja); cobertos em teste unitário: parâmetros do link, orgânico, reinstalação, falhas de rede/leitura, fila offline.
 
 ## Limites (leitura honesta dos números)
 - Só Android com Play Install Referrer; iOS não é atribuído.
-- Anon pode ser inflado por quem conhecer a chave pública e uma campanha registrada; mitigado por registro/teto, não eliminado (Play Integrity seria o reforço).
-- Dedup por token por instalação: reinstalar gera nova instalação; a Play só entrega referrer em instalações vindas do clique.
-- Retenção é "aberto exatamente no dia N", não "ativo até o dia N"; subestima.
-- Quem controla banco e logs de rede poderia correlacionar por proximidade de tempo; por isso a origem não fica ligada à conta por desenho, mas não é anonimização absoluta.
-- O token é um identificador pseudônimo por instalação: o dono/jurídico deve avaliar Data Safety (Play) e a política. Documentos legais não foram alterados.
-- A Meta otimiza por cliques/tráfego, não por eventos do app; custo por cadastro/ativo é calculado aqui.
+- Anon pode ser inflado por quem conhecer a chave pública e uma campanha registrada; mitigado por registro/teto, não eliminado.
+- Reinstalar gera nova instalação; a Play só entrega referrer em instalações vindas do clique.
+- Retenção é "aberto exatamente no dia N"; subestima.
+- Quem controla banco e logs de rede poderia correlacionar por proximidade de tempo.
+- A Meta otimiza por cliques/tráfego, não por eventos do app; custos por cadastro/ativo são calculados aqui.
 
 ## Operação
 - Registrar campanha (service_role, só com autorização): `insert into campaign_registry (campaign,label,daily_cap) values ('apv01','Tráfego Play jan/2027',3000);`
-- Gasto diário: `insert into campaign_spend (campaign,day,amount_brl) values ('apv01','2027-01-10',20.00) on conflict (campaign,day) do update set amount_brl=excluded.amount_brl;`
+- Investimento/impressões/cliques por criativo e dia: pelo portal (`/partners/campaigns`) ou `insert into campaign_metrics ... on conflict (campaign,creative,day) do update ...`.
 - Ler: `select * from campaign_costs; select * from campaign_report;`
-- A migration NÃO foi aplicada em produção; e a medição só funciona após o app novo ser publicado pelo dono.
+- As migrations 20270108000100 e 20270108000200 NÃO foram aplicadas em produção (autorização pendente do ambiente); a medição só funciona após o app novo ser publicado pelo dono.

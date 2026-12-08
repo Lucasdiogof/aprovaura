@@ -9,7 +9,7 @@ void main() {
   late bool online;
   late DateTime clock;
 
-  Future<CampaignAttribution> build(String? referrer) async {
+  Future<CampaignAttribution> build(String? referrer, {int seed = 1}) async {
     SharedPreferences.setMockInitialValues({});
     final prefs = await SharedPreferences.getInstance();
     calls = [];
@@ -24,7 +24,7 @@ void main() {
         return true;
       },
       now: () => clock,
-      random: Random(1),
+      random: Random(seed),
     );
   }
 
@@ -147,5 +147,60 @@ void main() {
       calls.map((c) => c.$1),
       containsAll(['record_campaign_install', 'record_campaign_event']),
     );
+  });
+
+  test(
+    'o link real do anúncio preserva os parâmetros até o Install Referrer',
+    () async {
+      const link =
+          'https://play.google.com/store/apps/details?id=com.lucasdiogof.aprovaura&referrer=utm_source%3Dmeta%26utm_medium%3Dpaid%26utm_campaign%3Dapv01%26utm_content%3Das01%26utm_term%3Dcr03';
+      // A Play entrega ao app o valor decodificado de `referrer`.
+      final referrer = Uri.parse(link).queryParameters['referrer'];
+      expect(referrer, meta.replaceAll('cr01', 'cr03'));
+      final a = await build(referrer);
+      await a.start();
+      expect(calls.first.$2['p_campaign'], 'apv01');
+      expect(calls.first.$2['p_creative'], 'cr03');
+    },
+  );
+
+  test(
+    'reinstalação gera novo token e é contada como nova instalação',
+    () async {
+      final a = await build(meta);
+      await a.start();
+      final first = calls.first.$2['p_token'];
+      final b = await build(
+        meta,
+        seed: 2,
+      ); // aparelho limpo: SharedPreferences zeradas
+      await b.start();
+      expect(calls.first.$2['p_token'], isNot(first));
+    },
+  );
+
+  test('falha do remetente nunca derruba o app', () async {
+    SharedPreferences.setMockInitialValues({});
+    final prefs = await SharedPreferences.getInstance();
+    final a = CampaignAttribution(
+      prefs,
+      referrerReader: () async => meta,
+      sender: (_, _) async => throw StateError('rede'),
+    );
+    await a.start();
+    await a.event('signup');
+    await a.questionAnswered();
+  });
+
+  test('leitura do referrer que falha deixa o app orgânico', () async {
+    SharedPreferences.setMockInitialValues({});
+    final prefs = await SharedPreferences.getInstance();
+    final a = CampaignAttribution(
+      prefs,
+      referrerReader: () async => throw StateError('play indisponível'),
+      sender: (_, _) async => true,
+    );
+    await a.start();
+    expect(a.isAttributed, isFalse);
   });
 }
