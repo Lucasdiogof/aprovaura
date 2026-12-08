@@ -7,7 +7,9 @@ Estado: **preparação**. Nada ativo, nenhum gasto, nenhuma forma de pagamento a
 - Público A — ENEM/vestibulares, **18–24**. Público B — concursos, **25–45**. Idade mínima rígida (18 e 25) garante que nenhum anúncio pago é direcionado a menores. O máximo é só sugestão sob Advantage+ Audience (Meta); desligar exige API com justificativa e foi deixado como opção, não feito.
 - Funil: anúncio → Play → instalação → cadastro → ativação (1ª questão / 10 questões / 1ª sessão) → trial de 72 h automático, sem cartão → paywall → assinatura (Play Billing) → renovação.
 
-## 2. Orçamento (teto absoluto R$ 500)
+## 2. Orçamento (AprovAura = R$ 350 do teto global de R$ 500, rateio 70/10/10/10 definido em 08/12)
+> Substitui a tabela abaixo (que usava R$ 500 só para o AprovAura): **R$ 210 validação (Meta, rascunho 52597199475100: as01 16–24 A+A off, as02 25–45) + R$ 70 otimização + R$ 70 reserva (só com autorização expressa)**. Destino dos anúncios: Google Play / App Store / versão web (sem Hotmart nem marketplaces). Tabela original mantida só como histórico.
+
 | Bloco | Valor | Regra |
 |---|---|---|
 | Fase 1 (8 dias) | R$ 300 | A ENEM R$ 160 (~R$ 20/dia) · B Concursos R$ 140 (~R$ 17,50/dia) |
@@ -56,7 +58,7 @@ Biblioteca de Anúncios da Meta não foi consultada nesta rodada. Pendente, sem 
 Sem posts criados. Sugestão: 3 posts/semana na página (questão do dia com explicação), sem promessa de aprovação.
 
 ## 12. Checklist de lançamento (tudo exige ação do dono)
-1. Autorizar e aplicar migrations `0300` (limpeza 180 dias) e `0400` (marcos de funil) em produção.
+1. ~~Migrations `0300` e `0400`~~ **aplicadas em produção em 08/12/2026** (ensaio com ROLLBACK; validados constraint de eventos, views, cron `campaign-retention`, RPC; aditivas e compatíveis com o app atual).
 2. Rebuild do AAB 1.4.0+15 com os marcos e publicar em teste interno/produção; confirmar o referrer no Play Console.
 3. Aprovar textos de privacidade/Data Safety (`PRIVACIDADE_MENSURACAO_CAMPANHAS_1_4_0.md`).
 4. Subir as artes r1 nos anúncios (ver §13) e trocar os textos antigos.
