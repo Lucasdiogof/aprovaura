@@ -79,6 +79,23 @@ ocultas não animam (`ActiveTabStack`). Telas empilhadas sobre o shell não
 foram medidas isoladamente. As animações da Início enquanto ela está na
 frente são intencionais e não foram alteradas.
 
+## 2.2.1 Abertura de matérias (Praticar → lista de tópicos)
+
+`integration_test/perf/subject_open_perf_test.dart` (`PERF_NAME=subject_open`),
+Concursos, 6 matérias, latência simulada de 250 ms por requisição:
+
+| Visita | Tempo até o 1º tópico | O que acontece |
+|---|---|---|
+| Primeira (nada salvo) | 537–551 ms | 2 requisições em sequência (`catalog_children`, depois `catalog_node_progress_by_category`): ≈ 500 ms de rede simulada + ~40 ms do app |
+| Retorno (cópia salva) | 50–53 ms | mostra a cópia salva na hora e revalida em segundo plano |
+| Praticar (abertura fria) | 308 ms | 3 RPCs de matérias em paralelo + atividade |
+
+Uma matéria (índice 4) abre página própria, sem lista de tópicos: o 15 s do JSON
+é o limite de espera do teste, não tempo de abertura. Uma visita de retorno
+(índice 3) levou 873 ms; não repeti nem expliquei. A 1ª visita depende de duas
+idas ao servidor em série porque o progresso precisa dos ids dos tópicos; juntar
+as duas exigiria mudar o RPC (não feito, sem medição do servidor real).
+
 ## 2.3 Dados antigos e limite de cache
 
 Baralhos gravados por versões anteriores (sem índice) são aparados na primeira

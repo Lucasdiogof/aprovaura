@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:bloc_test/bloc_test.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
@@ -46,6 +48,37 @@ void main() {
       errorReviewRepository,
       favoritesRepository,
       mockExamRepository,
+    );
+
+    test(
+      'a refresh during a load runs once more, with fresh numbers',
+      () async {
+        var answered = 0;
+        final gate = Completer<void>();
+        when(() => dailyGoalRepository.getTodayAnsweredCount()).thenAnswer((
+          _,
+        ) async {
+          final value = answered; // fetched before the answer is saved
+          if (!gate.isCompleted) await gate.future;
+          return Success(value);
+        });
+        when(
+          () => errorReviewRepository.listPendingTopics(),
+        ).thenAnswer((_) async => const Success([]));
+        when(
+          () => favoritesRepository.listFavoriteTopics(),
+        ).thenAnswer((_) async => const Success([]));
+
+        final cubit = build();
+        final first = cubit.load();
+        answered = 5; // the person answered while the first load was in flight
+        final second = cubit.refresh();
+        gate.complete();
+        await Future.wait([first, second]);
+
+        expect((cubit.state as HomeSummaryLoaded).dailyGoal.answered, 5);
+        await cubit.close();
+      },
     );
 
     test('starts in $HomeSummaryLoading', () {

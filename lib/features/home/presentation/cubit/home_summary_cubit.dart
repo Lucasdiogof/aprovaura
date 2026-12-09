@@ -25,11 +25,30 @@ class HomeSummaryCubit extends Cubit<HomeSummaryState> {
   final MockExamRepository _mockExamRepository;
 
   Future<void>? _inflight;
+  bool _again = false;
 
-  /// Calls that arrive while one is running share it: several pops in a
-  /// row no longer stack four requests each.
-  Future<void> load() =>
-      _inflight ??= _load().whenComplete(() => _inflight = null);
+  /// Calls that arrive while one is running share it, but a call made after
+  /// the running one started (an answer was just saved) asks for one more
+  /// round when it ends: it never settles for numbers fetched before.
+  Future<void> load() {
+    final running = _inflight;
+    if (running != null) {
+      _again = true;
+      return running;
+    }
+    return _inflight = _run();
+  }
+
+  Future<void> _run() async {
+    try {
+      do {
+        _again = false;
+        await _load();
+      } while (_again);
+    } finally {
+      _inflight = null;
+    }
+  }
 
   Future<void> _load() async {
     final (
