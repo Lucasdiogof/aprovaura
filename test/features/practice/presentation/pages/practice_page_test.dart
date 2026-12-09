@@ -14,6 +14,7 @@ import 'package:aura/features/essay/presentation/pages/essay_themes_page.dart';
 import 'package:aura/features/practice/presentation/pages/practice_page.dart';
 import 'package:aura/features/subjects/domain/entities/subject.dart';
 import 'package:aura/features/subjects/presentation/widgets/subject_card.dart';
+import 'package:aura/shared/widgets/aura/aura_animated_border.dart';
 
 import '../../../../helpers/pump_app.dart';
 
@@ -28,6 +29,13 @@ class _FakeSubjectCatalog implements SubjectCatalogRepository {
   @override
   Future<List<String>> subjectKeys(ContentCategory category) async =>
       byCategory[category] ?? const [];
+
+  @override
+  List<String>? peekSubjectKeys(ContentCategory category) => null;
+
+  @override
+  Future<List<String>> refreshSubjectKeys(ContentCategory category) =>
+      subjectKeys(category);
 
   @override
   int? countOf(ContentCategory category, String subject) => 7;
@@ -95,7 +103,9 @@ void main() {
         scrollable: find.byType(Scrollable).first,
       );
       await tester.ensureVisible(find.text('Redação'));
-      await tester.pumpAndSettle();
+      // The section under the chips now wears the running light, which
+      // never settles: pump a fixed time instead.
+      await tester.pump(const Duration(milliseconds: 400));
       await tester.tap(find.text('Redação'));
       await tester.pumpAndSettle();
 
@@ -165,7 +175,7 @@ void main() {
     testWidgets('Redação closes the grid; the rest follows the catalog order', (
       tester,
     ) async {
-      // Tall enough that the whole (lazily built) grid is on screen at once.
+      // Tall enough that the whole list is on screen at once.
       tester.view.physicalSize = const Size(390, 3200);
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.reset);
@@ -182,7 +192,8 @@ void main() {
           .widgetList<SubjectCard>(find.byType(SubjectCard))
           .map((c) => c.subject.key)
           .toList();
-      expect(order, ['matematica', 'quimica', 'redacao']);
+      // Grouped by area (Linguagens, Natureza, Matemática); order kept inside.
+      expect(order, ['redacao', 'quimica', 'matematica']);
     });
 
     testWidgets('the Redação tile opens the essay themes', (tester) async {
@@ -195,5 +206,98 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.byType(EssayThemesPage), findsOneWidget);
     });
+  });
+
+  group('seções por área', () {
+    int litSections(WidgetTester tester) => tester
+        .widgetList<AuraAnimatedBorder>(find.byType(AuraAnimatedBorder))
+        .where((b) => b.active)
+        .length;
+
+    testWidgets('titles follow the filter chips; none lit at the top', (
+      tester,
+    ) async {
+      tester.view.physicalSize = const Size(390, 800);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      await tester.pumpApp(const PracticePage());
+      await tester.pumpAndSettle();
+
+      // Each area is a chip and a title; "Todas" is only a chip.
+      expect(find.text('Linguagens'), findsNWidgets(2));
+      expect(find.text('Natureza'), findsNWidgets(2));
+      expect(litSections(tester), 0);
+    });
+
+    testWidgets('a chip scrolls to its section and lights only that one; '
+        'Todas goes back and puts the light out', (tester) async {
+      tester.view.physicalSize = const Size(390, 800);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      await tester.pumpApp(const PracticePage());
+      await tester.pumpAndSettle();
+      final scrollable = tester.state<ScrollableState>(
+        find.byType(Scrollable).first,
+      );
+
+      // The chip row is wider than the phone: bring the last chip in.
+      await tester.drag(
+        find.byType(SingleChildScrollView).first,
+        const Offset(-400, 0),
+      );
+      await tester.pump();
+      await tester.tap(find.widgetWithText(InkWell, 'Matemática').first);
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 700));
+      expect(scrollable.position.pixels, greaterThan(0));
+      expect(litSections(tester), 1);
+      expect(
+        sl<ContentCategoryCubit>().savedArea(ContentCategory.enem),
+        'matematica',
+      );
+
+      await tester.drag(
+        find.byType(SingleChildScrollView).first,
+        const Offset(600, 0),
+      );
+      await tester.pump();
+      await tester.tap(find.widgetWithText(InkWell, 'Todas'));
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 700));
+      await tester.pump(const Duration(milliseconds: 400));
+      expect(scrollable.position.pixels, 0);
+      expect(litSections(tester), 0);
+    });
+
+    testWidgets('manual scrolling moves the highlight', (tester) async {
+      tester.view.physicalSize = const Size(390, 800);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      await tester.pumpApp(const PracticePage());
+      await tester.pumpAndSettle();
+
+      await tester.drag(find.byType(CustomScrollView), const Offset(0, -5000));
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 600));
+      expect(litSections(tester), 1);
+      expect(
+        sl<ContentCategoryCubit>().savedArea(ContentCategory.enem),
+        'matematica',
+      );
+    });
+  });
+
+  testWidgets('50 open/close cycles leave nothing running', (tester) async {
+    tester.view.physicalSize = const Size(390, 800);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    for (var i = 0; i < 50; i++) {
+      await tester.pumpApp(const PracticePage());
+      await tester.pump(const Duration(milliseconds: 50));
+      await tester.pumpApp(const SizedBox.shrink());
+    }
+    await tester.pumpAndSettle();
+    expect(tester.hasRunningAnimations, isFalse);
+    expect(tester.takeException(), isNull);
   });
 }

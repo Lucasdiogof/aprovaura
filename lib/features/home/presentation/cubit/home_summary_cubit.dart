@@ -24,7 +24,14 @@ class HomeSummaryCubit extends Cubit<HomeSummaryState> {
   final FavoritesRepository _favoritesRepository;
   final MockExamRepository _mockExamRepository;
 
-  Future<void> load() async {
+  Future<void>? _inflight;
+
+  /// Calls that arrive while one is running share it: several pops in a
+  /// row no longer stack four requests each.
+  Future<void> load() =>
+      _inflight ??= _load().whenComplete(() => _inflight = null);
+
+  Future<void> _load() async {
     final (
       dailyGoalResult,
       pendingResult,

@@ -8,6 +8,15 @@ import 'package:aura/features/subjects/domain/entities/subject.dart';
 abstract class SubjectCatalogRepository {
   Future<List<String>> subjectKeys(ContentCategory category);
 
+  /// Last ordered answer of [subjectKeys] held in memory, so a screen can open
+  /// with it while [refreshSubjectKeys] runs. Null until the first answer.
+  List<String>? peekSubjectKeys(ContentCategory category) => null;
+
+  /// Like [subjectKeys] but asks the server again for [category] (the other
+  /// objectives only feed the "spread" ranking and keep their own TTL).
+  Future<List<String>> refreshSubjectKeys(ContentCategory category) =>
+      subjectKeys(category);
+
   /// Unique questions of [subject] in [category], once loaded; null if unknown.
   int? countOf(ContentCategory category, String subject) => null;
 }
@@ -18,6 +27,36 @@ class SubjectCatalogRepositoryImpl implements SubjectCatalogRepository {
   final SupabaseClient _client;
   final OfflineCache _cache;
   final _counts = <ContentCategory, Map<String, int>>{};
+
+  /// Server answers (raw order) and when they arrived; ordered results and
+  /// calls already in flight, so identical requests share one round trip.
+  final _raw = <ContentCategory, List<String>>{};
+  final _rawAt = <ContentCategory, DateTime>{};
+  final _ordered = <ContentCategory, ({List<String> keys, DateTime at})>{};
+  final _inflight = <ContentCategory, Future<List<String>>>{};
+
+  /// A memoised answer younger than this is served without any request;
+  /// the data only changes when questions are published or the person
+  /// answers, and the screen revalidates in the background anyway.
+  static const _ttl = Duration(minutes: 2);
+  static const _otherTtl = Duration(minutes: 10);
+
+  String? _memoUser;
+
+  /// The order depends on what the signed-in person answered: another
+  /// account (or a sign-out) never sees the previous one's memo.
+  void _guardUser() {
+    final id = _client.auth.currentUser?.id;
+    if (id == _memoUser) return;
+    _memoUser = id;
+    _ordered.clear();
+  }
+
+  @override
+  List<String>? peekSubjectKeys(ContentCategory category) {
+    _guardUser();
+    return _ordered[category]?.keys;
+  }
 
   @override
   int? countOf(ContentCategory category, String subject) =>
@@ -53,7 +92,17 @@ class SubjectCatalogRepositoryImpl implements SubjectCatalogRepository {
 
   /// What [category] offers: server answer (also cached), else the cache, else
   /// null. Updates [_counts] only from the server.
-  Future<List<String>?> _load(ContentCategory category) async {
+  Future<List<String>?> _load(
+    ContentCategory category, {
+    bool force = false,
+  }) async {
+    final at = _rawAt[category];
+    if (!force &&
+        at != null &&
+        DateTime.now().difference(at) < _otherTtl &&
+        _raw[category] != null) {
+      return _raw[category];
+    }
     try {
       final rows = await _client
           .rpc<List<dynamic>>(
@@ -68,6 +117,8 @@ class SubjectCatalogRepositoryImpl implements SubjectCatalogRepository {
           (row as Map)['subject'] as String:
               ((row['question_count'] ?? row['count'] ?? 0) as num).toInt(),
       };
+      _raw[category] = keys;
+      _rawAt[category] = DateTime.now();
       await _cache.write(_key(category), keys);
       return keys;
     } catch (_) {
@@ -142,9 +193,36 @@ class SubjectCatalogRepositoryImpl implements SubjectCatalogRepository {
   }
 
   @override
-  Future<List<String>> subjectKeys(ContentCategory category) async {
+  Future<List<String>> subjectKeys(ContentCategory category) {
+    _guardUser();
+    final memo = _ordered[category];
+    if (memo != null && DateTime.now().difference(memo.at) < _ttl) {
+      return Future.value(memo.keys);
+    }
+    return _fetch(category, force: false);
+  }
+
+  @override
+  Future<List<String>> refreshSubjectKeys(ContentCategory category) {
+    _guardUser();
+    return _fetch(category, force: true);
+  }
+
+  Future<List<String>> _fetch(ContentCategory category, {required bool force}) {
+    final pending = _inflight[category];
+    if (pending != null) return pending;
+    final run = _compute(category, force: force);
+    _inflight[category] = run;
+    return run.whenComplete(() => _inflight.remove(category));
+  }
+
+  Future<List<String>> _compute(
+    ContentCategory category, {
+    required bool force,
+  }) async {
     final results = await Future.wait([
-      for (final c in ContentCategory.values) _load(c),
+      for (final c in ContentCategory.values)
+        _load(c, force: force && c == category),
       _activity(category),
     ]);
     for (final (i, c) in ContentCategory.values.indexed) {
@@ -153,7 +231,7 @@ class SubjectCatalogRepositoryImpl implements SubjectCatalogRepository {
     }
     final keys = results[ContentCategory.values.indexOf(category)];
     if (keys == null) return fallback(category);
-    return prioritize(
+    final result = prioritize(
       ordered(category, keys as List<String>),
       counts: _counts[category] ?? const {},
       spread: {
@@ -162,6 +240,8 @@ class SubjectCatalogRepositoryImpl implements SubjectCatalogRepository {
       },
       activity: results.last as Map<String, SubjectActivity>,
     );
+    _ordered[category] = (keys: result, at: DateTime.now());
+    return result;
   }
 }
 

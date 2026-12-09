@@ -47,6 +47,7 @@ class _StreakFlameState extends State<StreakFlame>
     super.didChangeDependencies();
     _canRun =
         TickerMode.valuesOf(context).enabled &&
+        Visibility.of(context) &&
         !MediaQuery.disableAnimationsOf(context);
     _sync();
   }

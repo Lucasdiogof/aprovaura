@@ -175,7 +175,7 @@ class ProgressRepositoryImpl implements ProgressRepository {
         'get_profile_stats',
         {},
         _categorySource(),
-      );
+      ).withRequestTimeout();
       final row = rows.cast<Map<String, dynamic>>().first;
       return Success(
         ProfileStats(
