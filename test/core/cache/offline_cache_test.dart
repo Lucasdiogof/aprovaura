@@ -24,7 +24,7 @@ void main() {
     () async {
       final key = cache.publicKey('catalog.pt.x');
       final ok = await cache.rowsWithFallback(key, () async => row);
-      expect(ok, isA<Success>());
+      expect(ok, isA<Success<List<Map<String, dynamic>>>>());
 
       final offline = await cache.rowsWithFallback(
         key,
@@ -36,7 +36,7 @@ void main() {
         key,
         () async => throw StateError('server said no'),
       );
-      expect(refused, isA<Error>());
+      expect(refused, isA<Error<List<Map<String, dynamic>>>>());
     },
   );
 
