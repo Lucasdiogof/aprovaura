@@ -1,0 +1,282 @@
+[
+ {
+  "id": "1a92f206-8e04-7060-0bc8-a2bb96111e55",
+  "subject": "dir_tributario",
+  "prompt": "Uma lei municipal do Município Alfa concedia isenção do IPTU a determinado segmento econômico. Contudo, em razão de dificuldades financeiras municipais, tal isenção foi revogada por nova lei, publicada em 20/2/2024, que estabelecia a produção de seus efeitos a partir de 1º/6/2024. A sociedade empresária ABC Ltda., que deixaria de ser beneficiada, questionou você, como advogado(a), para saber se tal lei revogadora não feriria as garantias tributárias constitucionais desse segmento. Diante desse cenário, assinale a opção que apresenta, corretamente, sua orientação.",
+  "options": [
+   "Seria necessária a alteração na Lei Orgânica do Município para revogar a isenção que favorecia a sociedade ABC Ltda.",
+   "Por configurar cláusula pétrea, a isenção que favorecia a sociedade ABC Ltda. não poderia ser revogada, nem mesmo por emenda constitucional.",
+   "A isenção que favorecia a sociedade ABC Ltda. poderia ser revogada, mas os efeitos da lei revogadora somente poderiam ser produzidos a partir de 1º/1/2025.",
+   "A isenção que favorecia a sociedade ABC Ltda. não poderia ser revogada por mera lei municipal, mas apenas por Emenda Constitucional, por ser prevista como garantia tributária constitucional."
+  ],
+  "correct_index": 2,
+  "explanation": "O art. 104, III, do CTN dispõe que normas referentes a impostos sobre patrimônio ou renda que extingam ou reduzam isenções entram em vigor no primeiro dia do exercício seguinte, ressalvadas as hipóteses legais. A revogação da isenção do IPTU deve observar a anterioridade anual prevista no art. 150, III, b, da Constituição.",
+  "pt_hash": "77bbb7379cd0f00a"
+ },
+ {
+  "id": "1f121e57-50c3-269d-8bbc-9d4f09333b21",
+  "subject": "dir_tributario",
+  "prompt": "O Estado Alfa notificou João em 05/05/2022 para, no prazo legal de 30 dias, pagar ou impugnar sua dívida de IPVA referente aos anos de 2020 e 2021. Este, por sua vez, quedou-se inerte e deixou transcorrer o referido prazo sem nada fazer. Logo em seguida, em 15/06/2022, a Secretaria de Fazenda do Estado Alfa, nos termos da legislação, encaminhou a Certidão de Dívida Ativa (CDA) devidamente inscrita em seus registros para o Cartório de Protesto de Títulos local, que expediu intimação ao devedor para pagamento da obrigação tributária, com os acréscimos legais e emolumentos cartorários. João, preocupado com as repercussões decorrentes do protesto extrajudicial da CDA em seu nome, sobretudo em relação aos órgãos de proteção ao crédito, como o Serasa e o Serviço de Proteção ao Crédito – SPC, consulta você, como advogado(a). Diante desse cenário, assinale a afirmativa correta.",
+  "options": [
+   "Tal protesto viola o sigilo fiscal do contribuinte e cria um dano ao seu nome, honra e imagem.",
+   "Por não se tratar de um ato de natureza tributária, tal protesto será admissível apenas para a cobrança da dívida não tributária.",
+   "Ao possuir previsão legal expressa, não se consubstanciando em uma sanção ilegítima, o ato de protesto é válido.",
+   "Embora se admita tal protesto, não se autoriza a inserção do nome de João nos cadastros de órgãos de proteção ao crédito."
+  ],
+  "correct_index": 2,
+  "explanation": "O art. 1º, parágrafo único, da Lei 9.492/1997 inclui as certidões de dívida ativa entre os títulos sujeitos a protesto. O STF reconheceu a constitucionalidade do protesto de CDA na ADI 5135, por não constituir sanção política ilegítima.",
+  "pt_hash": "b4431437622c5808"
+ },
+ {
+  "id": "23783f4b-885a-47e6-494f-a1cb7b75ab08",
+  "subject": "dir_tributario",
+  "prompt": "João e José decidem constituir uma sociedade empresária, denominada Informática ABC Ltda., especializada na prestação de serviços na área de informática. João integralizou 50% do capital social da sociedade com dinheiro, e José integralizou os seus 50% com um imóvel de sua propriedade localizado no Município Alfa, a ser utilizado como sede da empresa. Dois anos depois do início das atividades da sociedade empresária, José recebe uma notificação da Secretaria de Fazenda do Município Alfa, por falta de pagamento do Imposto sobre a Transmissão de Bens Imóveis (ITBI), devido no ato da integralização do capital social da empresa, por ser ele, segundo a legislação local, o contribuinte deste imposto. Diante desse cenário, assinale a afirmativa correta.",
+  "options": [
+   "José é responsável solidário pelo recolhimento do ITBI incidente sobre essa transmissão.",
+   "As empresas do setor de informática, por expressa disposição de lei complementar nacional, estão isentas do pagamento de ITBI.",
+   "É devida a cobrança do ITBI, uma vez que houve a transmissão da propriedade do imóvel de José para a empresa Informática ABC Ltda. no ato da integralização do capital social.",
+   "O ITBI não incide sobre a transmissão de bens incorporados ao patrimônio de Informática ABC Ltda., em realização de capital."
+  ],
+  "correct_index": 3,
+  "explanation": "O art. 156, § 2º, I, da Constituição prevê imunidade do ITBI sobre bens incorporados ao patrimônio de pessoa jurídica em realização de capital, observados os limites constitucionais. O imóvel é integralizado como capital de empresa de informática, sem indicação de atividade imobiliária preponderante nem valor excedente ao capital integralizado.",
+  "pt_hash": "5708e4be3dd12ce7"
+ },
+ {
+  "id": "25b5310d-8f21-47db-2eec-2c7e2369db27",
+  "subject": "dir_tributario",
+  "prompt": "Projeto de lei ordinária municipal deseja criar tributo para custear a prestação do serviço público de iluminação das vias e logradouros públicos do Município Alfa. O projeto prevê também que o tributo será cobrado na fatura de consumo de energia elétrica. Diante deste cenário, o tributo a ser criado poderá ser",
+  "options": [
+   "a taxa de iluminação pública, mas sua arrecadação não pode ser feita na fatura de consumo de energia elétrica.",
+   "a contribuição de iluminação pública e sua arrecadação pode ser feita na fatura de consumo de energia elétrica.",
+   "a taxa de iluminação pública e sua arrecadação pode ser feita na fatura de consumo de energia elétrica.",
+   "a contribuição de iluminação pública, mas sua arrecadação não pode ser feita na fatura de consumo de energia elétrica."
+  ],
+  "correct_index": 1,
+  "explanation": "O art. 149-A da Constituição, na redação vigente na data da prova, autoriza Municípios e Distrito Federal a instituir contribuição para custeio do serviço de iluminação pública. O parágrafo único permite sua cobrança na fatura de consumo de energia elétrica. A iluminação pública não pode ser remunerada mediante taxa, conforme Súmula Vinculante 41.",
+  "pt_hash": "43c56c0af4e9e8f6"
+ },
+ {
+  "id": "2ae742e3-d974-e2b9-65b3-aa63d34c136a",
+  "subject": "dir_tributario",
+  "prompt": "A entidade religiosa ABC requereu o reconhecimento da imunidade de IPTU do imóvel em que realizava seus cultos, bem como do edifício ao lado, que servia de moradia para seus ministros religiosos e suas famílias. O Município Alfa negou parcialmente tal reconhecimento, afirmando que, embora ambos os imóveis fossem registrados em nome da entidade religiosa ABC, possuíam matrículas distintas no Registro de Imóveis. Desta forma, reconheceu que apenas o imóvel em que realizava seus cultos seria contemplado com a imunidade tributária reconhecida pela Constituição Federal. Surpreendida, a entidade religiosa ABC procurou você, como advogado(a), para questionar essa decisão. Assinale a opção que apresenta, corretamente, sua orientação para o caso.",
+  "options": [
+   "A entidade deve escolher sobre qual imóvel deve recair a imunidade do IPTU, uma vez que os imóveis têm matrículas distintas.",
+   "O imóvel que tem como função precípua a realização dos cultos fará jus à imunidade do IPTU, já que os imóveis apresentam duplicidade de matrículas.",
+   "A imunidade tributária religiosa do IPTU beneficia o imóvel em que se realiza o culto e todos os imóveis afetados à sua finalidade essencial, ainda que os imóveis tenham matrículas distintas.",
+   "Para que os imóveis pudessem gozar da imunidade tributária religiosa do IPTU, seria necessário que suas matrículas fossem unificadas."
+  ],
+  "correct_index": 2,
+  "explanation": "O art. 150, VI, b, e § 4º, da Constituição protege patrimônio, renda e serviços relacionados às finalidades essenciais das entidades religiosas. A existência de matrículas distintas não afasta a imunidade quando demonstrada a vinculação dos imóveis a essas finalidades.",
+  "pt_hash": "562002b5afe0b265"
+ },
+ {
+  "id": "2ed1b534-625f-0bea-a0f2-5ace323c9dd1",
+  "subject": "dir_tributario",
+  "prompt": "No ano de 2022, os sindicatos de enfermeiros e de médicos do Estado Alfa firmaram convenção coletiva de trabalho (CCT) com os hospitais daquele estado para que a remuneração paga pelo trabalho realizado nos plantões em final de semana passasse a ter a nomenclatura de “indenização de plantões”. Assim, não seria mais necessária a retenção na fonte do respectivo Imposto sobre a Renda de Pessoa Física (IRPF) quanto a esta parcela, aumentando, como consequência, o valor líquido de salário que os médicos e enfermeiros receberiam mensalmente. O médico João, que sempre cumpriu corretamente suas obrigações tributárias, preocupado com o decidido naquela CCT, procura o seu advogado para emitir um parecer sobre aquela situação. Diante desse cenário, à luz do Código Tributário Nacional, assinale a afirmativa correta.",
+  "options": [
+   "Em razão da natureza indenizatória que esta verba passou a ter, o IRPF não incide sobre tal parcela.",
+   "Embora não tenha caráter indenizatório, sobre tal parcela não haverá incidência de IRPF por se tratar de uma decisão tomada em convenção coletiva de trabalho (CCT).",
+   "Uma vez que se trata de classificação de verbas estabelecida por convenção coletiva de trabalho (CCT), que tem força de lei, haverá hipótese de isenção tributária de IRPF, a qual não se confunde com a não incidência.",
+   "Deverá ser retido na fonte o IRPF sobre as verbas com a nova denominação “indenização de plantões”, pois a incidência do imposto sobre a renda independe da denominação do rendimento."
+  ],
+  "correct_index": 3,
+  "explanation": "O art. 43, § 1º, do CTN dispõe que a incidência do imposto sobre a renda independe da denominação da receita ou do rendimento. A remuneração por plantões não perde sua natureza remuneratória pela simples mudança de nome em convenção coletiva, permanecendo sujeita ao imposto nos termos legais.",
+  "pt_hash": "3407940dad84689e"
+ },
+ {
+  "id": "32712234-1095-13fc-d97a-40ba0de1f869",
+  "subject": "dir_tributario",
+  "prompt": "Pequenos produtores rurais do interior do Estado Alfa vendem sua produção de leite para uma indústria de laticínios localizada no Município Beta, no mesmo Estado. Por determinação em lei do Estado Alfa, fica atribuída a tal indústria a responsabilidade tributária pelo pagamento do ICMS vinculado ao fato gerador da etapa de circulação da mercadoria dos pequenos produtores rurais para a indústria (excluindo-se a responsabilidade dos contribuintes produtores rurais). Diante desse cenário, assinale a afirmativa correta.",
+  "options": [
+   "A indústria é substituta tributária no âmbito de uma substituição tributária regressiva (substituição “para trás”).",
+   "A indústria é substituta tributária no âmbito de uma substituição tributária progressiva (substituição “para frente”).",
+   "A indústria realiza um fato gerador presumido.",
+   "A indústria realiza um fato gerador fictício."
+  ],
+  "correct_index": 0,
+  "explanation": "O art. 6º da LC 87/1996 permite atribuir a contribuinte a responsabilidade por pagamento do ICMS de operações antecedentes, concomitantes ou subsequentes. Quando a indústria responde pelo tributo da etapa anterior, já realizada pelos produtores, caracteriza-se substituição tributária regressiva, também denominada para trás.",
+  "pt_hash": "584da32d318e6325"
+ },
+ {
+  "id": "3782a9b4-9c81-1319-f013-7fe4dfd2ffaa",
+  "subject": "dir_tributario",
+  "prompt": "A sociedade empresária Books & Books Ltda., verificando a queda na receita de venda de livros impressos e o fechamento de inúmeras outras livrarias locais, decide alterar seu negócio para importação e comercialização no mercado interno de livros eletrônicos acompanhados dos respectivos aparelhos exclusivamente leitores. Diante desse cenário, assinale a afirmativa correta.",
+  "options": [
+   "A importação de tais livros eletrônicos e seus respectivos aparelhos leitores por Books & Books Ltda. fica imune da incidência do Imposto de Importação.",
+   "A comercialização no mercado interno de tais livros eletrônicos por Books & Books Ltda. é imune da incidência de Imposto sobre Circulação de Mercadorias, mas não é imune da incidência deste tributo estadual na comercialização de seus respectivos aparelhos leitores.",
+   "Embora tais livros eletrônicos e seus respectivos aparelhos leitores importados e comercializados no mercado interno por Books & Books Ltda. sejam equiparados a livros, o Imposto de Importação e o Imposto sobre Circulação de Mercadorias, por serem tributos indiretos, não podem ser alcançados por essa imunidade.",
+   "Os livros eletrônicos e seus respectivos aparelhos leitores importados e comercializados por Books & Books Ltda. não podem ser equiparados a livros, razão pela qual não incide qualquer imunidade sobre a importação ou a comercialização deles no mercado interno."
+  ],
+  "correct_index": 0,
+  "explanation": "O art. 150, VI, d, da Constituição estabelece imunidade de impostos sobre livros, jornais, periódicos e papel destinado à impressão. A Súmula Vinculante 57 do STF estende a imunidade à importação e comercialização de livros eletrônicos e de suportes exclusivamente destinados à sua leitura, inclusive quando possuam funcionalidades acessórias.",
+  "pt_hash": "0c736436e7d7d85b"
+ },
+ {
+  "id": "384ea4e2-affb-e9a3-6372-c738d45299c0",
+  "subject": "dir_tributario",
+  "prompt": "O Município Alfa, por lei ordinária municipal, criou a Taxa de Fiscalização de Cemitérios, relativa ao custeio das atividades de fiscalização das instalações e atividades das concessionárias de cemitérios em território municipal, tendo tais concessionárias como contribuintes. A lei criadora estabeleceu que a data de pagamento dessa taxa seria fixada em decreto do Prefeito Municipal. O Decreto Municipal XX/2023 fixou a data de pagamento em 15 dias após o recebimento da notificação para pagamento. Diante desse cenário, assinale a afirmativa correta.",
+  "options": [
+   "Somente lei municipal, e não mero decreto, poderia fixar o prazo de pagamento da referida taxa.",
+   "O Decreto Municipal XX/2023 não poderia fixar a data de pagamento dessa taxa em 15 dias, por contrariar o prazo de 30 dias previsto no Código Tributário Nacional (CTN).",
+   "Como a fiscalização de cemitérios configura uma taxa de polícia, e não uma taxa de serviço público específico e divisível, tal taxa não poderia ser instituída pelo Município Alfa.",
+   "Ainda que não houvesse previsão na lei instituidora do tributo de que seria um decreto a fixar a data de pagamento dessa taxa, o Decreto Municipal XX/2023 seria ato normativo apto a fazê-lo."
+  ],
+  "correct_index": 3,
+  "explanation": "O prazo de recolhimento de tributo não se inclui entre os elementos submetidos à reserva de lei do art. 97 do CTN. O art. 160 prevê prazo supletivo de trinta dias quando a legislação tributária não fixa o vencimento. Assim, ato regulamentar pode disciplinar a data do pagamento.",
+  "pt_hash": "13a682c8ab939db0"
+ },
+ {
+  "id": "3f12d823-94c8-0698-5c2e-3c826d4cbede",
+  "subject": "dir_tributario",
+  "prompt": "Um deputado estadual desejava conceder benefício fiscal na modalidade de crédito presumido de ICMS em favor de bares e restaurantes situados no Estado Alfa, de modo a fomentar esse setor comercial. Por isso, propôs projeto de lei com esse fim, o qual foi aprovado por maioria simples na Assembleia Legislativa e sancionado pelo governador. Acerca desse cenário, assinale a afirmativa correta.",
+  "options": [
+   "Tal projeto de lei deveria ter sido aprovado por maioria absoluta, e não por maioria simples, na Assembleia Legislativa.",
+   "A iniciativa desse projeto de lei era privativa do governador.",
+   "A concessão de tal benefício fiscal na modalidade de crédito presumido dependeria de prévia autorização, por meio de convênio celebrado no âmbito do Conselho Nacional de Política Fazendária.",
+   "O governador poderia ter concedido tal benefício fiscal na modalidade de crédito presumido por decreto, não sendo necessária a aprovação de lei estadual nesse sentido."
+  ],
+  "correct_index": 2,
+  "explanation": "O art. 155, § 2º, XII, g, da Constituição remete à lei complementar a disciplina da concessão e revogação de benefícios fiscais de ICMS mediante deliberação dos Estados e do Distrito Federal. A Lei Complementar 24/1975 prevê a celebração de convênios para benefícios como crédito presumido.",
+  "pt_hash": "62d2ca5899aeefa9"
+ },
+ {
+  "id": "51ad07f1-e381-ef45-da7b-dbb3bc208255",
+  "subject": "dir_tributario",
+  "prompt": "João e José constituíram uma sociedade empresária por quotas de responsabilidade limitada com capital social de R$ 50.000,00, sem optarem pelo regime tributário do Simples Nacional, para formalmente exercerem a atividade de comércio varejista de fogos de artifício (considerada atividade de alto risco e periculosidade), sendo ambos residentes e domiciliados no Distrito Federal, mesmo local onde será instalado seu estabelecimento. Surpreendidos com a exigência do pagamento de uma Taxa de Licenciamento e Alvará calculada em função do capital social da sociedade empresária, indagam a você, como advogado(a), se a referida taxa é realmente devida. Diante deste cenário, a referida taxa, tal como prevista,",
+  "options": [
+   "não é devida, pois o Distrito Federal não possui competência tributária para a sua cobrança.",
+   "não é devida, pois não poderia ser calculada em função do capital social da empresa.",
+   "é devida, por ter como fato gerador o exercício regular do poder de polícia distrital sobre atividades econômicas exercidas em seu território, especialmente as de alto risco e periculosidade.",
+   "é devida, por ter como fato gerador a utilização efetiva de serviço público, específico e divisível, prestado ao contribuinte."
+  ],
+  "correct_index": 1,
+  "explanation": "O art. 77, parágrafo único, do CTN veda taxa calculada em função do capital das empresas. Embora o exercício do poder de polícia possa justificar a instituição de taxa, a base de cálculo descrita é incompatível com a norma tributária.",
+  "pt_hash": "4f9e8c7ff013c993"
+ },
+ {
+  "id": "58179ad1-4e0a-e991-9811-fa5e14fde0ea",
+  "subject": "dir_tributario",
+  "prompt": "Educando 100%, associação civil sem fins lucrativos, portadora de Certificado de Entidade Beneficente de Assistência Social (CEBAS), contratou a Construtora ABC Ltda. a fim de que esta realizasse a construção de um novo edifício para a entidade beneficente. Sobre o serviço de realização de obras incide o Imposto sobre Serviços (ISS), e a lei local, instituidora do tributo, estabeleceu que é obrigação da tomadora do serviço a retenção do ISS devido. Contudo, Educando 100% não reteve o ISS devido sobre a obra. A construtora prestadora do serviço também não efetuou o pagamento do ISS devido. Sobre a pretensão do Fisco de fazer a cobrança da dívida tributária, assinale a afirmativa correta.",
+  "options": [
+   "A imunidade de Educando 100% impede que incida o ISS nessa prestação de serviços de obras.",
+   "Como responsável tributária pela retenção do ISS devido, Educando 100% pode ser cobrada pelo Fisco municipal.",
+   "Educando 100%, na condição de contribuinte, pode ser cobrada pelo Fisco municipal quanto a tais débitos de ISS.",
+   "Educando 100% é uma entidade imune, de modo que não se aplica a ela a lei local que estabelece a obrigação de o tomador do serviço reter o ISS."
+  ],
+  "correct_index": 1,
+  "explanation": "A imunidade tributária da entidade beneficiária não afasta a responsabilidade pela retenção de tributos devidos por terceiros, conforme art. 9º, § 1º, do CTN. A LC 116/2003, art. 6º, disciplina a atribuição de responsabilidade pelo ISS a terceiro vinculado ao fato gerador.",
+  "pt_hash": "26f8e6e84983c46e"
+ },
+ {
+  "id": "589d8014-580d-0810-c7da-11069da9a65f",
+  "subject": "dir_tributario",
+  "prompt": "O Estado Alfa acabou de implantar um novo sistema on-line para o lançamento do Imposto sobre a Transmissão Causa Mortis e Doação – ITCMD, veiculando também em lei estadual o modo como o preenchimento da declaração deve ser feito e entregue pelo sujeito passivo tributário por meio da Internet. Segundo essa lei, caberia ao sujeito passivo preencher a declaração, indicando os fatos geradores, as bases de cálculo e as alíquotas aplicáveis, resultando, ao final, no valor a ser pago, devendo também o sujeito passivo gerar a guia de pagamento pela internet e pagá-la. O Fisco estadual teria prazo decadencial para analisar a declaração entregue e o respectivo pagamento por parte do sujeito passivo. Assinale a opção que indica, corretamente, a modalidade de lançamento do ITCMD nesse Estado.",
+  "options": [
+   "Lançamento por declaração.",
+   "Lançamento por arbitramento.",
+   "Lançamento por homologação.",
+   "Lançamento de ofício."
+  ],
+  "correct_index": 2,
+  "explanation": "No lançamento por homologação, o sujeito passivo antecipa o pagamento sem prévio exame da autoridade administrativa. O Fisco posteriormente homologa a atividade, conforme art. 150 do CTN. Essa é a sistemática descrita para o ITCMD estadual.",
+  "pt_hash": "af3e64973f5a91bb"
+ },
+ {
+  "id": "5be9be9d-067a-d4dd-828a-3b2794507247",
+  "subject": "dir_tributario",
+  "prompt": "João da Silva recebeu vultosa importância da sociedade empresária em que trabalhava, a título de indenização por danos morais, por ter sido exposto meses antes, em público, diante de seus colegas, a uma situação vexatória. No momento do pagamento do valor da indenização, a sociedade empresária reteve na fonte o Imposto sobre a Renda que entendeu devido, recolhendo-o em DARF no mesmo ato. João, inconformado com a retenção, impugnou administrativamente a cobrança, mas a decisão de primeira instância administrativa denegou a restituição do imposto. João então consultou você, como advogado(a), pretendendo reaver o imposto que entende ser indevido. Diante desse cenário, assinale a afirmativa correta.",
+  "options": [
+   "Foi correta a retenção do Imposto de Renda sobre aquela verba indenizatória, por se tratar de fato ocorrido em relação de emprego, equiparando-a a verba salarial.",
+   "Caso queira promover ação anulatória contra a decisão administrativa que denegou a restituição do Imposto sobre a Renda, João terá um prazo máximo de dois anos para fazê-lo.",
+   "João somente poderá requerer judicialmente a restituição do valor de Imposto sobre a Renda retido indevidamente, por ter natureza indenizatória, após esgotar a via administrativa tributária em todas as instâncias.",
+   "Tendo sido negado em primeira instância administrativa o seu pedido de restituição do Imposto sobre a Renda que entende indevidamente retido, João somente poderá recorrer à segunda instância administrativa após realizar depósito prévio."
+  ],
+  "correct_index": 1,
+  "explanation": "O art. 169 do CTN fixa prazo de dois anos para ação anulatória da decisão administrativa que denegar restituição. A Súmula 498 do STJ estabelece que não incide imposto de renda sobre indenização por danos morais. O acesso ao Judiciário não exige esgotamento administrativo.",
+  "pt_hash": "96d9dfd8a732050d"
+ },
+ {
+  "id": "5bf292d7-7337-96cf-cb90-c595f78d32ff",
+  "subject": "dir_tributario",
+  "prompt": "Um carregamento de computadores foi abandonado no porto pelo importador, que não chegou a realizar o desembaraço aduaneiro dentro do prazo previsto na legislação tributária. Por isso, a autoridade tributária, após o devido processo legal, aplicou a pena de perdimento e realizou leilão para alienação dos computadores. Diante dessa situação, a base de cálculo do imposto sobre a importação incidente na hipótese será o valor",
+  "options": [
+   "de mercado dos bens.",
+   "da arrematação.",
+   "arbitrado pela autoridade tributária.",
+   "estimado dos bens, deduzindo-se os custos com armazenagem e as comissões do leiloeiro público."
+  ],
+  "correct_index": 1,
+  "explanation": "O art. 20, III, do CTN determina que, tratando-se de produto apreendido ou abandonado levado a leilão, a base de cálculo do imposto de importação é o preço da arrematação.",
+  "pt_hash": "c541fad3124e6577"
+ },
+ {
+  "id": "611bf055-be29-1a4b-a49f-99606cf4db77",
+  "subject": "dir_tributario",
+  "prompt": "No Estado Alfa, a lei estadual do Imposto sobre a Transmissão Causa Mortis e Doações (ITCMD) determina que o lançamento deste tributo se faz por homologação via Internet. Por isso, dentro do prazo previsto em lei para comunicar o óbito à Secretaria Estadual de Fazenda, Júlia, filha e única herdeira de Maria, apresentou ao Fisco estadual a declaração correta de todos os bens que recebera a título de transmissão causa mortis de sua mãe, sendo o tributo integralmente devido ao Estado Alfa. O sistema on-line da Secretaria de Fazenda Estadual gerou a guia de pagamento do ITCMD, com vencimento em 07/03/2024. Contudo, o pagamento dessa guia não foi efetuado. Diante deste inadimplemento, assinale a opção que indica a partir de quando é contado o prazo prescricional para cobrança deste tributo.",
+  "options": [
+   "Da data do óbito da mãe de Júlia, seu fato gerador.",
+   "Do dia seguinte ao vencimento previsto na guia de pagamento.",
+   "Do primeiro dia do exercício seguinte àquele do óbito da autora da herança.",
+   "Da data em que Júlia entrega a declaração ao Fisco estadual, seu fato gerador."
+  ],
+  "correct_index": 1,
+  "explanation": "Na declaração de débito tributário pelo contribuinte, a constituição do crédito independe de lançamento adicional, conforme Súmula 436 do STJ. Quando a declaração antecede o vencimento, o prazo prescricional para cobrança se inicia no dia seguinte ao vencimento, respeitadas as causas legais de suspensão e interrupção.",
+  "pt_hash": "3ce7c84d0f253f87"
+ },
+ {
+  "id": "631e17f1-41eb-815c-d29e-29a9d9447552",
+  "subject": "dir_tributario",
+  "prompt": "A sociedade empresária ABC Ltda. teve um auto de infração lavrado contra si pelo Fisco federal, em junho de 2021, lançando de ofício valores de tributo federal não declarados, nem pagos, referentes a fatos geradores ocorridos em junho de 2017. A sociedade empresária impugnou o auto dentro do prazo, apontando a existência de vício formal, o que foi reconhecido pelo Fisco federal, que anulou tal lançamento em junho de 2022. Diante desse cenário e à luz do texto expresso do Código Tributário Nacional, assinale a afirmativa correta.",
+  "options": [
+   "O Fisco poderá efetuar novo lançamento, contando-se o prazo decadencial de 5 anos da data em que se tornou definitiva a decisão que anulou, por vício formal, o lançamento anteriormente efetuado.",
+   "O Fisco poderá efetuar novo lançamento, contando-se o prazo decadencial de 5 anos a partir de 1º/1/2023, primeiro dia do exercício seguinte àquele em que o novo lançamento poderia ter sido efetuado.",
+   "O Fisco não poderá efetuar novo lançamento, pois o prazo decadencial de 5 anos se consumou em 1º/1/2023, 5 anos após o primeiro dia do exercício seguinte àquele em que o lançamento original poderia ter sido efetuado.",
+   "O Fisco não poderá efetuar novo lançamento, pois o prazo decadencial de 5 anos se consumou em junho de 2022, 5 anos após a ocorrência dos fatos geradores objetos do lançamento original que foi anulado."
+  ],
+  "correct_index": 0,
+  "explanation": "O art. 173, II, do CTN prevê prazo decadencial de cinco anos contado da data em que se tornar definitiva a decisão que anular, por vício formal, lançamento anteriormente efetuado.",
+  "pt_hash": "eb3f3151a5df3498"
+ },
+ {
+  "id": "65836a49-ac05-1c9b-f67a-a7784695acc5",
+  "subject": "dir_tributario",
+  "prompt": "Uma sociedade empresária do setor petrolífero adquiriu uma Unidade Flutuante de Produção, Armazenamento e Transferência de Petróleo, a fim de produzir petróleo nas águas territoriais brasileiras. Esta Unidade tem capacidade de se locomover pelas águas por meio de motores próprios, razão pela qual o Estado Alfa, onde fica o domicílio da sociedade empresária, publicou, em 10/02/2024, lei estadual ordinária estabelecendo que a propriedade de tais Unidades configura fato gerador de IPVA. Diante desse cenário, assinale a afirmativa correta.",
+  "options": [
+   "Embora se trate de veículo automotor, a Constituição Federal proíbe a incidência de IPVA sobre quaisquer veículos aquáticos.",
+   "O IPVA não pode incidir sobre veículo que é utilizado nas águas territoriais brasileiras, mas apenas se fosse utilizado em terra.",
+   "Somente por lei complementar se poderia delimitar a incidência de IPVA sobre este tipo de Unidade.",
+   "Apesar de poder ser classificada como veículo automotor, o IPVA não incidirá por exceção constitucional."
+  ],
+  "correct_index": 3,
+  "explanation": "O art. 155, § 6º, III, da Constituição, na redação da EC 132/2023, prevê incidência do IPVA sobre veículos terrestres, aquáticos e aéreos, com exceções específicas. A alínea c exclui plataformas capazes de locomoção por meios próprios destinadas à exploração de atividades econômicas em águas territoriais e na zona econômica exclusiva, nos termos constitucionais.",
+  "pt_hash": "61f2841e5cd664cc"
+ },
+ {
+  "id": "6a6de5f9-6ea5-bbb8-d71b-1535b89051ea",
+  "subject": "dir_tributario",
+  "prompt": "O Município Alfa pretende firmar convênio com a União para fiscalizar e arrecadar diretamente o Imposto sobre a Propriedade Territorial Rural (ITR) dos imóveis rurais situados em seu território. Acerca dessa pretensão municipal, assinale a afirmativa correta.",
+  "options": [
+   "Tal convênio, caso firmado, configura um exemplo de transferência de competência tributária plena da União para o Município.",
+   "Caso firme tal convênio, o Município Alfa terá direito a ficar com 100% do ITR arrecadado referente aos imóveis rurais situados em seu território.",
+   "Tal convênio é legalmente vedado por configurar delegação de capacidade tributária ativa.",
+   "O Município Alfa pode receber delegação para arrecadar o tributo, mas sua fiscalização é privativa de agentes da Administração Tributária Federal."
+  ],
+  "correct_index": 1,
+  "explanation": "O art. 153, § 4º, III, da Constituição permite que Municípios optem por fiscalizar e cobrar o ITR, na forma da lei, sem redução do imposto ou renúncia fiscal. O art. 158, II, assegura a totalidade da arrecadação dos imóveis situados no Município optante. Não há transferência da competência legislativa tributária.",
+  "pt_hash": "57806cb527439502"
+ },
+ {
+  "id": "6dc7441d-4122-4bdf-17b0-7e627da1a48b",
+  "subject": "dir_tributario",
+  "prompt": "Maria recebeu de seu tio, em 2019, a posse de um automóvel de alto valor para facilitar seu transporte até a faculdade. Em 2020, seu tio resolveu realizar, em favor de Maria, a doação do automóvel, sob condição suspensiva, por escritura pública. O evento previsto na condição era o de que Maria se formasse na faculdade até o fim do ano de 2021. Contudo, ela abandona a faculdade, escoando o ano de 2021 sem que se formasse. Diante desse cenário, à luz do CTN, o Imposto sobre a Transmissão Causa Mortis e Doação (ITCMD)",
+  "options": [
+   "é devido na data de efetiva transferência da posse do automóvel.",
+   "é devido na data de efetiva lavratura da escritura pública de doação.",
+   "não é devido, por se tratar de doação de bem móvel.",
+   "não é devido, pois a doação não se tornou perfeita e acabada em virtude da ausência do implemento do evento previsto na condição."
+  ],
+  "correct_index": 3,
+  "explanation": "O art. 117, I, do CTN considera perfeito e acabado o negócio jurídico sujeito a condição suspensiva a partir de seu implemento. Como Maria não se formou no prazo estipulado, não se aperfeiçoou a doação condicionada e não ocorreu o fato gerador narrado.",
+  "pt_hash": "92b8419457d3298e"
+ }
+]
