@@ -46,22 +46,16 @@ void main() {
     return api;
   }
 
-  testWidgets(
-    'sem valor padrão: vazio, negativo e acima do bruto não chamam o RPC',
-    (tester) async {
-      final api = await open(tester);
-      expect(
-        tester.widget<TextField>(find.byType(TextField)).controller!.text,
-        '',
-      );
-      for (final v in ['', '-1', '30,00']) {
-        await tester.enterText(find.byType(TextField), v);
-        await tester.tap(find.text('Continuar'));
-        await tester.pump();
-      }
-      expect(api.calls, isEmpty);
-    },
-  );
+  testWidgets('sem valor padrão: vazio, negativo e acima do bruto não chamam o RPC', (tester) async {
+    final api = await open(tester);
+    expect(tester.widget<TextField>(find.byType(TextField)).controller!.text, '');
+    for (final v in ['', '-1', '30,00']) {
+      await tester.enterText(find.byType(TextField), v);
+      await tester.tap(find.text('Continuar'));
+      await tester.pump();
+    }
+    expect(api.calls, isEmpty);
+  });
 
   testWidgets('valor válido pede confirmação e envia centavos', (tester) async {
     final api = await open(tester);
