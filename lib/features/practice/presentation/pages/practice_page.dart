@@ -60,6 +60,12 @@ class _PracticePageState extends State<PracticePage> {
   int _scrollToken = 0;
   bool _jumping = false;
 
+  // True while the list is moving: the running light rests meanwhile (the
+  // thin outline still marks the section), since painting its blur on every
+  // scrolled frame was the one thing that made scrolling heavier.
+  final _scrolling = ValueNotifier<bool>(false);
+  Timer? _restTimer;
+
   @override
   void initState() {
     super.initState();
@@ -72,6 +78,8 @@ class _PracticePageState extends State<PracticePage> {
   @override
   void dispose() {
     _categorySub?.cancel();
+    _restTimer?.cancel();
+    _scrolling.dispose();
     _scroll.dispose();
     super.dispose();
   }
@@ -87,6 +95,21 @@ class _PracticePageState extends State<PracticePage> {
     final keys = await repo.subjectKeys(category);
     if (!mounted || id != _requestId) return;
     if (!listEquals(keys, _subjectKeys)) setState(() => _subjectKeys = keys);
+  }
+
+  bool _onScrollNotification(ScrollNotification n) {
+    if (n.depth != 0 || n.metrics.axis != Axis.vertical) return false;
+    if (n is ScrollEndNotification) {
+      _restTimer?.cancel();
+      _restTimer = Timer(
+        const Duration(milliseconds: 250),
+        () => _scrolling.value = false,
+      );
+    } else if (n is ScrollStartNotification || n is ScrollUpdateNotification) {
+      _restTimer?.cancel();
+      _scrolling.value = true;
+    }
+    return false;
   }
 
   GlobalKey _keyOf(String id) => _sectionKeys.putIfAbsent(id, GlobalKey.new);
@@ -285,103 +308,108 @@ class _PracticePageState extends State<PracticePage> {
             // Mesma margem lateral do Início e do Perfil: a tela ocupa a largura toda.
             const side = AppSpacing.pageHorizontal;
             final gridWidth = box.maxWidth - 2 * side;
-            return CustomScrollView(
-              controller: _scroll,
-              slivers: [
-                SliverPadding(
-                  padding: const EdgeInsets.fromLTRB(side, 24, side, 0),
-                  sliver: SliverToBoxAdapter(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          t.pageTitle,
-                          style: Theme.of(context).textTheme.headlineSmall
-                              ?.copyWith(
-                                fontWeight: FontWeight.w700,
-                                color: colors.textPrimary,
-                              ),
-                        ),
-                        const SizedBox(height: 4),
-                        Text(
-                          homeStrings.chooseSubjectHeading,
-                          style: TextStyle(color: colors.textSecondary),
-                        ),
-                        const SizedBox(height: 16),
-                        BlocBuilder<ContentCategoryCubit, ContentCategory>(
-                          bloc: _categoryCubit,
-                          builder: (context, category) => ContentCategoryTabBar(
-                            selected: category,
-                            language: language,
-                            onChanged: _categoryCubit.select,
-                          ),
-                        ),
-                        const SizedBox(height: 12),
-                      ],
-                    ),
-                  ),
-                ),
-                if (sections.length > 1)
-                  SliverPersistentHeader(
-                    pinned: true,
-                    delegate: _ChipsHeader(
-                      height: _chipsHeight,
-                      color: colors.background,
-                      child: _AreaChips(
-                        chips: [for (final s in sections) (s.id, s.label)],
-                        selected: area,
-                        allLabel: t.allAreas,
-                        onSelected: _goTo,
-                      ),
-                    ),
-                  ),
-                if (keys == null)
-                  const SliverFillRemaining(
-                    hasScrollBody: false,
-                    child: Center(child: AppAuraLoader.medium()),
-                  )
-                else if (sections.isEmpty)
-                  SliverFillRemaining(
-                    hasScrollBody: false,
-                    child: Padding(
-                      padding: const EdgeInsets.all(32),
-                      child: Center(
-                        child: Text(
-                          t.categoryComingSoon,
-                          textAlign: TextAlign.center,
-                          style: TextStyle(
-                            color: colors.textSecondary,
-                            height: 1.4,
-                          ),
-                        ),
-                      ),
-                    ),
-                  )
-                else
+            return NotificationListener<ScrollNotification>(
+              onNotification: _onScrollNotification,
+              child: CustomScrollView(
+                controller: _scroll,
+                slivers: [
                   SliverPadding(
-                    padding: EdgeInsets.fromLTRB(
-                      side - _sectionMargin,
-                      sections.length > 1 ? 0 : 8,
-                      side - _sectionMargin,
-                      24,
-                    ),
+                    padding: const EdgeInsets.fromLTRB(side, 24, side, 0),
                     sliver: SliverToBoxAdapter(
                       child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          for (final s in sections)
-                            _AreaSection(
-                              key: _keyOf(s.id),
-                              title: s.label,
-                              selected: s.id == area,
-                              radius: _sectionRadius,
-                              padding: _sectionPad,
-                              child: _grid(context, s, language, gridWidth),
-                            ),
+                          Text(
+                            t.pageTitle,
+                            style: Theme.of(context).textTheme.headlineSmall
+                                ?.copyWith(
+                                  fontWeight: FontWeight.w700,
+                                  color: colors.textPrimary,
+                                ),
+                          ),
+                          const SizedBox(height: 4),
+                          Text(
+                            homeStrings.chooseSubjectHeading,
+                            style: TextStyle(color: colors.textSecondary),
+                          ),
+                          const SizedBox(height: 16),
+                          BlocBuilder<ContentCategoryCubit, ContentCategory>(
+                            bloc: _categoryCubit,
+                            builder: (context, category) =>
+                                ContentCategoryTabBar(
+                                  selected: category,
+                                  language: language,
+                                  onChanged: _categoryCubit.select,
+                                ),
+                          ),
+                          const SizedBox(height: 12),
                         ],
                       ),
                     ),
                   ),
-              ],
+                  if (sections.length > 1)
+                    SliverPersistentHeader(
+                      pinned: true,
+                      delegate: _ChipsHeader(
+                        height: _chipsHeight,
+                        color: colors.background,
+                        child: _AreaChips(
+                          chips: [for (final s in sections) (s.id, s.label)],
+                          selected: area,
+                          allLabel: t.allAreas,
+                          onSelected: _goTo,
+                        ),
+                      ),
+                    ),
+                  if (keys == null)
+                    const SliverFillRemaining(
+                      hasScrollBody: false,
+                      child: Center(child: AppAuraLoader.medium()),
+                    )
+                  else if (sections.isEmpty)
+                    SliverFillRemaining(
+                      hasScrollBody: false,
+                      child: Padding(
+                        padding: const EdgeInsets.all(32),
+                        child: Center(
+                          child: Text(
+                            t.categoryComingSoon,
+                            textAlign: TextAlign.center,
+                            style: TextStyle(
+                              color: colors.textSecondary,
+                              height: 1.4,
+                            ),
+                          ),
+                        ),
+                      ),
+                    )
+                  else
+                    SliverPadding(
+                      padding: EdgeInsets.fromLTRB(
+                        side - _sectionMargin,
+                        sections.length > 1 ? 0 : 8,
+                        side - _sectionMargin,
+                        24,
+                      ),
+                      sliver: SliverToBoxAdapter(
+                        child: Column(
+                          children: [
+                            for (final s in sections)
+                              _AreaSection(
+                                key: _keyOf(s.id),
+                                title: s.label,
+                                selected: s.id == area,
+                                scrolling: _scrolling,
+                                radius: _sectionRadius,
+                                padding: _sectionPad,
+                                child: _grid(context, s, language, gridWidth),
+                              ),
+                          ],
+                        ),
+                      ),
+                    ),
+                ],
+              ),
             );
           },
         ),
@@ -397,6 +425,7 @@ class _AreaSection extends StatelessWidget {
   const _AreaSection({
     required this.title,
     required this.selected,
+    required this.scrolling,
     required this.radius,
     required this.padding,
     required this.child,
@@ -405,6 +434,7 @@ class _AreaSection extends StatelessWidget {
 
   final String title;
   final bool selected;
+  final ValueListenable<bool> scrolling;
   final double radius;
   final double padding;
   final Widget child;
@@ -415,9 +445,13 @@ class _AreaSection extends StatelessWidget {
     final still = MediaQuery.disableAnimationsOf(context);
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 6),
-      child: AuraAnimatedBorder(
-        active: selected,
-        borderRadius: radius,
+      child: ValueListenableBuilder<bool>(
+        valueListenable: scrolling,
+        builder: (context, moving, child) => AuraAnimatedBorder(
+          active: selected && !moving,
+          borderRadius: radius,
+          child: child!,
+        ),
         child: AnimatedContainer(
           duration: still ? Duration.zero : const Duration(milliseconds: 250),
           padding: EdgeInsets.all(padding),

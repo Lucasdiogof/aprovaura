@@ -250,6 +250,8 @@ void main() {
       await tester.pump();
       await tester.pump(const Duration(milliseconds: 700));
       expect(scrollable.position.pixels, greaterThan(0));
+      // The light rests while moving and comes back once scrolling stops.
+      await tester.pump(const Duration(milliseconds: 400));
       expect(litSections(tester), 1);
       expect(
         sl<ContentCategoryCubit>().savedArea(ContentCategory.enem),
@@ -279,6 +281,7 @@ void main() {
       await tester.drag(find.byType(CustomScrollView), const Offset(0, -5000));
       await tester.pump();
       await tester.pump(const Duration(milliseconds: 600));
+      await tester.pump(const Duration(milliseconds: 400));
       expect(litSections(tester), 1);
       expect(
         sl<ContentCategoryCubit>().savedArea(ContentCategory.enem),
