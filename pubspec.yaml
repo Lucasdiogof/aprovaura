@@ -77,6 +77,9 @@ dev_dependencies:
   flutter_launcher_icons: ^0.14.3
   bloc_test: ^10.0.0
   mocktail: ^1.0.4
+  # Só para os harnesses de performance (integration_test/perf); não entra no build.
+  integration_test:
+    sdk: flutter
 
 # Launcher icons (so o icone de instalacao) vem de tool/gen_app_icon.py: o "A"
 # oficial sobre degrade escuro sutil, sem cantos (cada SO aplica a mascara).

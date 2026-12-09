@@ -13,6 +13,7 @@ import 'package:aura/features/practice/presentation/pages/practice_page.dart';
 import 'package:aura/features/profile/domain/repositories/profile_repository.dart';
 import 'package:aura/features/profile/presentation/cubit/profile_cubit.dart';
 import 'package:aura/features/profile/presentation/pages/profile_page.dart';
+import 'package:aura/shared/widgets/active_tab_stack.dart';
 import 'package:aura/features/streak/presentation/cubit/streak_cubit.dart';
 import 'package:aura/features/xp/presentation/cubit/xp_cubit.dart';
 import 'package:aura/shared/widgets/aura_bottom_nav_bar.dart';
@@ -73,7 +74,7 @@ class _HomeShellPageState extends State<HomeShellPage> with RouteAware {
         builder: (context, shellState) {
           const pages = [HomePage(), PracticePage(), ProfilePage()];
           return Scaffold(
-            body: IndexedStack(index: shellState.index, children: pages),
+            body: ActiveTabStack(index: shellState.index, children: pages),
             bottomNavigationBar: AuraBottomNavBar(
               currentIndex: shellState.index,
               onTap: _shellCubit.navigateToTab,
