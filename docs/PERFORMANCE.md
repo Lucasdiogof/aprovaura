@@ -29,8 +29,30 @@ limites adotados, como reproduzir as medições e o que ficou de fora.
 | `HomeSummaryCubit.load()` | chamadas simultâneas compartilham a mesma execução. |
 | Abas do shell (`ActiveTabStack`) | `IndexedStack` + `TickerMode`: abas ocultas não animam (loaders, chama, brilho). |
 
-Serialização JSON roda na thread principal; só vai para isolate se a medição
-(`storage_scale_test`, bloco F) mostrar bloqueio perceptível.
+Serialização JSON fica na thread principal. Medido no emulador (profile):
+baralho de 1.000 questões (1,2 M caracteres) = 4 ms para codificar e 3 ms para
+decodificar; 6.000 questões (7,5 M) = 26 ms / 16 ms; nenhum bloqueio de UI
+medido. Via `Isolate.run` ficou **mais lento** (7–49 ms) e bloqueou a UI até
+33 ms só copiando a mensagem. Decisão: sem isolates.
+
+## 2.1 Medições (emulador, profile, backend falso com 250 ms de latência)
+
+| Cenário | Resultado |
+|---|---|
+| Abertura fria de Praticar (cache miss) | 313 ms (≈ latência simulada: 3 RPCs de matérias em paralelo + atividade) |
+| Troca de objetivo, 1ª visita (matérias já conhecidas) | 0,1–0,7 ms (ordem provisória por `peekSubjectKeys`) |
+| Troca de objetivo, repetida (cache hit) | p50 0,23 ms, p99 9,5 ms; 0 requisições novas de matérias |
+| Reabrir a tela 50× (cache hit) | p50 0,1 ms, máx 0,44 ms; **0 requisições**; RSS 272→272 MB |
+| Revalidação em segundo plano | 1 RPC (`my_subject_activity`), sem bloquear a tela |
+| Rolagem (550 quadros, Concursos) | build p99 3,9 ms; raster p50 2,4 ms / p99 16,8 ms; 12 quadros > 16 ms, 0 > 33 ms |
+| Cache de baralhos, 100 baralhos de 400 questões | sem limite: 100 baralhos / 49,9 M caracteres, RSS 264→342 MB; com limites: 6 baralhos / 3,0 M caracteres, RSS →252 MB |
+| Banco de 15 mil / 50 mil / 100 mil questões | abertura de matérias 251–253 ms, tópicos 251–252 ms, maior tópico 254–273 ms; UI bloqueada ≤ 10 ms; RSS estável (236–252 MB) |
+
+Limitações: o emulador usa GL por software (raster exagerado), a latência é
+simulada e o servidor real não foi medido (planos de execução não avaliados). O
+alinhamento por seção está no bloco E do JSON: toda seção com espaço para rolar
+para no mesmo y (113 px, logo abaixo do cabeçalho fixo); as últimas seções
+param no fim da lista, o que é esperado.
 
 ## 3. Painel administrativo
 

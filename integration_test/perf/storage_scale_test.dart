@@ -13,6 +13,14 @@ import 'package:aura/features/questions/domain/repositories/question_repository.
 
 import 'perf_support.dart';
 
+// Isolate closures must not capture the test context (it holds the binding),
+// so the isolate work lives in top-level functions with a clean scope.
+Future<String> _encodeInIsolate(List<Map<String, dynamic>> rows) =>
+    Isolate.run(() => jsonEncode(rows));
+
+Future<void> _decodeInIsolate(String text) =>
+    Isolate.run(() => jsonDecode(text)).then((_) {});
+
 /// Serialization on the UI thread (F), the byte cap of the deck cache (G) and
 /// a growing bank: 15k / 50k / 100k questions (H).
 /// Run: see docs/PERFORMANCE.md (`PERF_NAME=storage`).
@@ -47,11 +55,9 @@ void main() {
       final enc = await measure(() async => encoded = jsonEncode(rows));
       final dec = await measure(() async => jsonDecode(encoded));
       final encIso = await measure(
-        () async => encoded = await Isolate.run(() => jsonEncode(rows)),
+        () async => encoded = await _encodeInIsolate(rows),
       );
-      final decIso = await measure(
-        () async => Isolate.run(() => jsonDecode(encoded)).then((_) {}),
-      );
+      final decIso = await measure(() => _decodeInIsolate(encoded));
       f['$n questions'] = {
         'chars': encoded.length,
         'encode_main': enc,
