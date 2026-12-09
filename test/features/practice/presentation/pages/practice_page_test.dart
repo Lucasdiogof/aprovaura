@@ -284,9 +284,10 @@ void main() {
       await tester.pump(const Duration(milliseconds: 600));
       await tester.pump(const Duration(milliseconds: 400));
       expect(litSections(tester), 1);
+      // Scrolling highlights but never counts as "using" a filter.
       expect(
         sl<ContentCategoryCubit>().savedArea(ContentCategory.enem),
-        'matematica',
+        isNull,
       );
     });
   });
@@ -331,5 +332,39 @@ void main() {
     // line's own top: the title sits just under the chips, no gap.
     final title = tester.getTopLeft(find.text('Tecnologia da informação').last);
     expect(title.dy, inInclusiveRange(85, 95));
+  });
+
+  testWidgets('always opens on Todas at the top; the last used filter is the '
+      'first chip after it', (tester) async {
+    tester.view.physicalSize = const Size(390, 800);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    await sl<ContentCategoryCubit>().saveArea(
+      ContentCategory.enem,
+      'matematica',
+    );
+
+    await tester.pumpApp(const PracticePage());
+    await tester.pumpAndSettle();
+
+    final scrollable = tester.state<ScrollableState>(
+      find.byType(Scrollable).first,
+    );
+    expect(scrollable.position.pixels, 0);
+    expect(
+      tester
+          .widgetList<AuraAnimatedBorder>(find.byType(AuraAnimatedBorder))
+          .where((b) => b.active),
+      isEmpty,
+    );
+    // Chips in order: Todas, the saved one, then the rest as before.
+    final todas = tester.getTopLeft(find.widgetWithText(InkWell, 'Todas')).dx;
+    final saved = tester
+        .getTopLeft(find.widgetWithText(InkWell, 'Matemática').first)
+        .dx;
+    final first = tester
+        .getTopLeft(find.widgetWithText(InkWell, 'Linguagens'))
+        .dx;
+    expect(todas < saved && saved < first, isTrue);
   });
 }

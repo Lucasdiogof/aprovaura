@@ -55,7 +55,9 @@ class _PracticePageState extends State<PracticePage> {
   StreamSubscription<ContentCategory>? _categorySub;
   List<String>? _subjectKeys;
   String? _area; // seção em destaque (null = todas, sem destaque)
-  bool _restoreArea = false;
+  // Último filtro tocado (salvo): vem logo depois de "Todas" nos chips. Fixo
+  // durante a visita, para os chips não se reordenarem enquanto se rola.
+  String? _firstChip;
   int _requestId = 0;
   int _scrollToken = 0;
   bool _jumping = false;
@@ -88,8 +90,9 @@ class _PracticePageState extends State<PracticePage> {
     final id = ++_requestId;
     final repo = sl<SubjectCatalogRepository>();
     final cached = repo.peekSubjectKeys(category);
-    _area = _categoryCubit.savedArea(category);
-    _restoreArea = _area != null;
+    // A tela sempre abre em "Todas", no topo, sem destaque.
+    _area = null;
+    _firstChip = _categoryCubit.savedArea(category);
     if (_scroll.hasClients) _scroll.jumpTo(0);
     if (!identical(cached, _subjectKeys)) setState(() => _subjectKeys = cached);
     final keys = await repo.subjectKeys(category);
@@ -146,11 +149,12 @@ class _PracticePageState extends State<PracticePage> {
     if (p.maxScrollExtent > 0 && p.pixels >= p.maxScrollExtent - 2) {
       current = _sectionsNow.last.id;
     }
-    _setArea(current);
+    _setArea(current, save: false);
   }
 
   Future<void> _goTo(String? id) async {
-    _setArea(id);
+    // "Todas" não apaga o último filtro usado.
+    _setArea(id, save: id != null);
     if (!_scroll.hasClients) return;
     final top = id == null ? 0.0 : _sectionTop(id);
     if (top == null) return;
@@ -287,16 +291,6 @@ class _PracticePageState extends State<PracticePage> {
     _sectionsNow = sections;
     // Destaque salvo que não existe mais neste objetivo: sem destaque.
     final area = sections.any((s) => s.id == _area) ? _area : null;
-    if (_restoreArea && keys != null) {
-      _restoreArea = false;
-      if (area != null) {
-        WidgetsBinding.instance.addPostFrameCallback((_) {
-          final top = _sectionTop(area);
-          if (!mounted || top == null || !_scroll.hasClients) return;
-          _scroll.jumpTo(top.clamp(0.0, _scroll.position.maxScrollExtent));
-        });
-      }
-    }
     final colors = context.colors;
     return Scaffold(
       backgroundColor: colors.background,
@@ -352,7 +346,13 @@ class _PracticePageState extends State<PracticePage> {
                         height: _chipsHeight,
                         color: colors.background,
                         child: _AreaChips(
-                          chips: [for (final s in sections) (s.id, s.label)],
+                          chips: [
+                            for (final s in [
+                              ...sections.where((s) => s.id == _firstChip),
+                              ...sections.where((s) => s.id != _firstChip),
+                            ])
+                              (s.id, s.label),
+                          ],
                           selected: area,
                           allLabel: t.allAreas,
                           onSelected: _goTo,
