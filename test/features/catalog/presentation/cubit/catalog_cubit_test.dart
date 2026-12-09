@@ -187,31 +187,43 @@ void main() {
     });
 
     group('refresh', () {
-      test('reloads in place, reflecting freshly fetched data', () async {
-        var call = 0;
+      test('asks only for fresh progress, keeping the loaded nodes', () async {
         when(
           () => catalogRepository.getChildren(
             subject: any(named: 'subject'),
             parentId: any(named: 'parentId'),
             difficulty: any(named: 'difficulty'),
           ),
-        ).thenAnswer((_) async {
-          call++;
-          return Success(call == 1 ? nodes : const <CatalogNode>[]);
-        });
+        ).thenAnswer((_) async => Success(nodes));
+        var call = 0;
         when(
           () => progressRepository.getBatchProgress(
             any(),
             difficulty: any(named: 'difficulty'),
           ),
-        ).thenAnswer((_) async => const Success(progress));
+        ).thenAnswer((_) async {
+          call++;
+          return Success(
+            call == 1 ? progress : const <String, TopicProgress>{},
+          );
+        });
         final cubit = buildCubit();
         await pumpEventQueue();
         expect(cubit.state, const CatalogLoaded(nodes, progress));
 
         await cubit.refresh();
 
-        expect(cubit.state, const CatalogLoaded(<CatalogNode>[], progress));
+        expect(
+          cubit.state,
+          CatalogLoaded(nodes, const <String, TopicProgress>{}),
+        );
+        verify(
+          () => catalogRepository.getChildren(
+            subject: any(named: 'subject'),
+            parentId: any(named: 'parentId'),
+            difficulty: any(named: 'difficulty'),
+          ),
+        ).called(1);
       });
     });
     group('offline', () {

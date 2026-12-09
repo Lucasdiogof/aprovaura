@@ -65,7 +65,30 @@ class CatalogCubit extends Cubit<CatalogState> {
   // Reloads in place, without the CatalogLoading flash — used when returning
   // to this screen from a finished activity, so the progress bars update
   // without the list disappearing for a moment.
-  Future<void> refresh() => _fetch(showLoading: false);
+  //
+  // A list that loaded fine online keeps its nodes (the structure does not
+  // change while someone studies); only the progress is asked again.
+  Future<void> refresh() {
+    final current = state;
+    if (current is CatalogLoaded &&
+        current.offlineMessage == null &&
+        current.nodes.isNotEmpty) {
+      return _refreshProgress(current);
+    }
+    return _fetch(showLoading: false);
+  }
+
+  Future<void> _refreshProgress(CatalogLoaded current) async {
+    final requestId = ++_requestId;
+    final result = await _progressRepository.getBatchProgress(
+      current.nodes.map((node) => node.id).toList(growable: false),
+      difficulty: difficulty,
+    );
+    if (isClosed || requestId != _requestId) return;
+    if (result case Success(:final data)) {
+      emit(CatalogLoaded(current.nodes, data));
+    }
+  }
 
   Future<void> _fetch({required bool showLoading}) async {
     final requestId = ++_requestId;

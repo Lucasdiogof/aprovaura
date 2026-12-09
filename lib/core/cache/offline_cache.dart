@@ -49,6 +49,33 @@ class OfflineCache {
     }
   }
 
+  static const String _indexPrefix = 'offline.v$version.idx.';
+
+  /// [write] for entries that pile up (one per topic opened): keeps only the
+  /// [max] most recently written keys under [prefix] and removes the rest, so
+  /// the preferences file does not grow with every topic the person opens.
+  Future<void> writeBounded(
+    String fullKey,
+    Object value, {
+    required String prefix,
+    int max = 40,
+  }) async {
+    await write(fullKey, value);
+    try {
+      final indexKey = '$_indexPrefix$prefix';
+      final order = [
+        ...(_prefs.getStringList(indexKey) ?? keysWithPrefix(prefix)).where(
+          (k) => k != fullKey,
+        ),
+        fullKey,
+      ];
+      while (order.length > max) {
+        await _prefs.remove(order.removeAt(0));
+      }
+      await _prefs.setStringList(indexKey, order);
+    } catch (_) {}
+  }
+
   /// Removes every personal entry (all accounts). Public content stays.
   Future<void> clearUserData() async {
     for (final key in _prefs.getKeys().toList()) {

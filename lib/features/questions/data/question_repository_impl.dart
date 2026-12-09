@@ -30,6 +30,9 @@ class QuestionRepositoryImpl implements QuestionRepository {
   // Question text is public content (the same for every account), cached
   // per language, topic and difficulty. Answers/progress are never cached
   // here.
+  /// Decks kept for offline use; the least recently opened go first.
+  static const maxCachedDecks = 40;
+
   String _cacheKey(
     String nodeId,
     QuestionDifficulty? difficulty,
@@ -66,7 +69,12 @@ class QuestionRepositoryImpl implements QuestionRepository {
           .map(_fromJson)
           .toList(growable: false);
       if (rows.isNotEmpty) {
-        await _cache.write(_cacheKey(catalogNodeId, difficulty), rows);
+        await _cache.writeBounded(
+          _cacheKey(catalogNodeId, difficulty),
+          rows,
+          prefix: _cache.publicKey('questions.'),
+          max: maxCachedDecks,
+        );
       }
       return Success(questions);
     } catch (error) {

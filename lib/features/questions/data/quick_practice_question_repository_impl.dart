@@ -60,8 +60,12 @@ class QuickPracticeQuestionRepositoryImpl implements QuestionRepository {
     final byId = <String, Question>{};
     // Only decks saved for the objective being studied.
     final suffix = '.${_categorySource()?.dbValue ?? 'all'}';
-    for (final key
-        in _cache.keysWithPrefix(prefix).where((k) => k.endsWith(suffix))) {
+    // A handful of random decks is plenty for 10 questions and avoids
+    // decoding every saved deck on the UI thread.
+    final keys =
+        _cache.keysWithPrefix(prefix).where((k) => k.endsWith(suffix)).toList()
+          ..shuffle();
+    for (final key in keys.take(6)) {
       final raw = _cache.read(key);
       if (raw is! List) continue;
       for (final row in raw) {
