@@ -55,8 +55,27 @@ class SubjectCatalogRepositoryImpl implements SubjectCatalogRepository {
   @override
   List<String>? peekSubjectKeys(ContentCategory category) {
     _guardUser();
-    return _ordered[category]?.keys;
+    final memo = _ordered[category];
+    if (memo != null) return memo.keys;
+    // Objective never opened in this session, but its subjects are known
+    // (they were fetched to rank the others): show them now, without the
+    // person's activity ordering, which arrives right after.
+    final raw = _raw[category];
+    return raw == null ? null : _rank(category, raw, const {});
   }
+
+  List<String> _rank(
+    ContentCategory category,
+    List<String> keys,
+    Map<String, SubjectActivity> activity,
+  ) => prioritize(
+    ordered(category, keys),
+    counts: _counts[category] ?? const {},
+    spread: {
+      for (final k in keys) k: _known.values.where((s) => s.contains(k)).length,
+    },
+    activity: activity,
+  );
 
   @override
   int? countOf(ContentCategory category, String subject) =>
@@ -231,14 +250,10 @@ class SubjectCatalogRepositoryImpl implements SubjectCatalogRepository {
     }
     final keys = results[ContentCategory.values.indexOf(category)];
     if (keys == null) return fallback(category);
-    final result = prioritize(
-      ordered(category, keys as List<String>),
-      counts: _counts[category] ?? const {},
-      spread: {
-        for (final k in keys)
-          k: _known.values.where((s) => s.contains(k)).length,
-      },
-      activity: results.last as Map<String, SubjectActivity>,
+    final result = _rank(
+      category,
+      keys as List<String>,
+      results.last as Map<String, SubjectActivity>,
     );
     _ordered[category] = (keys: result, at: DateTime.now());
     return result;

@@ -52,13 +52,16 @@ class OfflineCache {
   static const String _indexPrefix = 'offline.v$version.idx.';
 
   /// [write] for entries that pile up (one per topic opened): keeps only the
-  /// [max] most recently written keys under [prefix] and removes the rest, so
-  /// the preferences file does not grow with every topic the person opens.
+  /// [max] most recently written keys under [prefix], and no more than
+  /// [maxChars] characters in total (a deck of 3,000 questions weighs far more
+  /// than one of 30), removing the oldest first. The entry just written is
+  /// never evicted, so a single huge deck still works for its own topic.
   Future<void> writeBounded(
     String fullKey,
     Object value, {
     required String prefix,
     int max = 40,
+    int maxChars = 3000000,
   }) async {
     await write(fullKey, value);
     try {
@@ -69,8 +72,14 @@ class OfflineCache {
         ),
         fullKey,
       ];
-      while (order.length > max) {
-        await _prefs.remove(order.removeAt(0));
+      var chars = 0;
+      for (final k in order) {
+        chars += _prefs.getString(k)?.length ?? 0;
+      }
+      while (order.length > 1 && (order.length > max || chars > maxChars)) {
+        final oldest = order.removeAt(0);
+        chars -= _prefs.getString(oldest)?.length ?? 0;
+        await _prefs.remove(oldest);
       }
       await _prefs.setStringList(indexKey, order);
     } catch (_) {}

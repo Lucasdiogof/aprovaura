@@ -6,6 +6,7 @@ import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/core/error/result.dart';
 import 'package:aura/features/content_category/data/subject_catalog_repository.dart';
 import 'package:aura/features/content_category/domain/content_category.dart';
+import 'package:aura/features/content_category/domain/subject_area.dart';
 import 'package:aura/features/content_category/presentation/cubit/content_category_cubit.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:aura/features/essay/domain/entities/essay_theme_summary.dart';
@@ -302,5 +303,33 @@ void main() {
     await tester.pumpAndSettle();
     expect(tester.hasRunningAnimations, isFalse);
     expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('a mid-list section stops right under the pinned chips', (
+    tester,
+  ) async {
+    tester.view.physicalSize = const Size(390, 800);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    await sl<ContentCategoryCubit>().select(ContentCategory.concurso);
+    catalog.byCategory[ContentCategory.concurso] = [
+      for (final a in SubjectArea.of(ContentCategory.concurso)) ...a.subjects,
+    ];
+    await tester.pumpApp(const PracticePage());
+    await tester.pumpAndSettle();
+
+    tester
+        .widget<InkWell>(
+          find.widgetWithText(InkWell, 'Tecnologia da informação').first,
+        )
+        .onTap!();
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 700));
+    await tester.pump(const Duration(milliseconds: 600));
+
+    // Chip row (70) + section margin (6) + padding (12) + outline (1) + a
+    // line's own top: the title sits just under the chips, no gap.
+    final title = tester.getTopLeft(find.text('Tecnologia da informação').last);
+    expect(title.dy, inInclusiveRange(85, 95));
   });
 }

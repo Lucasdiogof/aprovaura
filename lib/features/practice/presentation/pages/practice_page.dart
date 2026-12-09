@@ -41,7 +41,7 @@ class PracticePage extends StatefulWidget {
 
 class _PracticePageState extends State<PracticePage> {
   // Height of the pinned chip row; sections stop right under it.
-  static const _chipsHeight = 60.0;
+  static const _chipsHeight = 70.0;
   static const _sectionMargin = 12.0;
   static const _sectionPad = 12.0;
   static const _sectionRadius = 24.0;
@@ -135,7 +135,9 @@ class _PracticePageState extends State<PracticePage> {
   void _syncAreaWithScroll() {
     if (_jumping || !_scroll.hasClients || _sectionsNow.length < 2) return;
     final p = _scroll.position;
-    final line = p.pixels + _chipsHeight + 16;
+    // getOffsetToReveal already counts the pinned chip row: a section is
+    // "current" once its top is within reach of the chips' bottom edge.
+    final line = p.pixels + 24;
     String? current;
     for (final s in _sectionsNow) {
       final top = _sectionTop(s.id);
@@ -153,9 +155,7 @@ class _PracticePageState extends State<PracticePage> {
     final top = id == null ? 0.0 : _sectionTop(id);
     if (top == null) return;
     final p = _scroll.position;
-    final target = id == null
-        ? 0.0
-        : (top - _chipsHeight).clamp(0.0, p.maxScrollExtent);
+    final target = id == null ? 0.0 : top.clamp(0.0, p.maxScrollExtent);
     final token = ++_scrollToken;
     if (MediaQuery.disableAnimationsOf(context)) {
       _scroll.jumpTo(target);
@@ -293,9 +293,7 @@ class _PracticePageState extends State<PracticePage> {
         WidgetsBinding.instance.addPostFrameCallback((_) {
           final top = _sectionTop(area);
           if (!mounted || top == null || !_scroll.hasClients) return;
-          _scroll.jumpTo(
-            (top - _chipsHeight).clamp(0.0, _scroll.position.maxScrollExtent),
-          );
+          _scroll.jumpTo(top.clamp(0.0, _scroll.position.maxScrollExtent));
         });
       }
     }
@@ -618,9 +616,9 @@ class _AreaChipsState extends State<_AreaChips> {
       scrollDirection: Axis.horizontal,
       padding: const EdgeInsets.fromLTRB(
         AppSpacing.pageHorizontal,
-        8,
+        14,
         AppSpacing.pageHorizontal,
-        8,
+        12,
       ),
       child: Row(
         children: [
