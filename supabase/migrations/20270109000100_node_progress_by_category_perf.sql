@@ -1,11 +1,12 @@
 -- Progresso das materias/topicos: catalog_node_progress_by_category estourava o statement timeout (~8 s) em ENEM, Vestibulares e
 -- Concursos, e o app ficava sem barra de progresso. Causa: question_in_category() avaliada por linha (subconsultas correlacionadas,
--- sob RLS). Mesma regra, em conjunto: pertence a categoria OU (enem/vestibular e sem nenhuma categoria). Mesma assinatura e retorno.
+-- sob RLS). Mesma regra, em conjunto: pertence a categoria OU (enem/vestibular e sem nenhuma categoria). Mesma assinatura, retorno, SECURITY INVOKER, search_path e permissoes (create or replace preserva as ACLs).
 create or replace function catalog_node_progress_by_category(
   p_node_ids uuid[], p_difficulty text default null, p_category text default null
 )
 returns table (node_id uuid, total integer, completed integer)
 language sql stable
+set search_path = public, pg_temp
 as $$
   with recursive descendants as (
     select n.id, n.id as branch_root from catalog_nodes n where n.id = any(p_node_ids)
