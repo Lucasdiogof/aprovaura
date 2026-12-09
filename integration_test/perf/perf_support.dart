@@ -33,6 +33,9 @@ class FakeBackend extends http.BaseClient {
   /// Questions returned by `get_catalog_questions` for one topic.
   final int deckSize;
 
+  /// Lets a test answer RPCs itself (stateful scenarios); null = default data.
+  Object? Function(String name, Map<String, dynamic> params)? hook;
+
   final calls = <String, int>{};
   int bytesServed = 0;
 
@@ -47,8 +50,12 @@ class FakeBackend extends http.BaseClient {
     final name = request.url.pathSegments.last;
     if (isRpc) calls[name] = (calls[name] ?? 0) + 1;
     await Future<void>.delayed(isRpc ? latency : Duration.zero);
-    final params = request is http.Request && request.body.isNotEmpty
-        ? (jsonDecode(request.body) as Map<String, dynamic>)
+    // A call without parameters sends the body `null`.
+    final decoded = request is http.Request && request.body.isNotEmpty
+        ? jsonDecode(request.body)
+        : null;
+    final params = decoded is Map<String, dynamic>
+        ? decoded
         : <String, dynamic>{};
     final body = isRpc ? jsonEncode(_answer(name, params)) : '[]';
     bytesServed += body.length;
@@ -61,6 +68,11 @@ class FakeBackend extends http.BaseClient {
   }
 
   Object? _answer(String name, Map<String, dynamic> p) {
+    final h = hook;
+    if (h != null) {
+      final r = h(name, p);
+      if (r != null) return r;
+    }
     final cat =
         ContentCategory.fromDb(p['p_category'] as String?) ??
         ContentCategory.enem;

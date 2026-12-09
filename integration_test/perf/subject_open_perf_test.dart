@@ -57,8 +57,9 @@ void main() {
         await tester.pump();
         await untilFound(tester, tiles);
         visit.add(sw.elapsedMicroseconds / 1000);
-        if (identical(visit, first))
+        if (identical(visit, first)) {
           calls['subject_$i'] = backend.snapshotCalls();
+        }
         await tester.pump(const Duration(milliseconds: 600));
         final nav = tester.state<NavigatorState>(find.byType(Navigator).first);
         nav.pop();
