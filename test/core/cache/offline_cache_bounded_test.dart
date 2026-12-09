@@ -50,4 +50,27 @@ void main() {
     );
     expect(cache.keysWithPrefix(prefix), ['${prefix}huge']);
   });
+
+  test('decks saved before the limits existed are trimmed on the next '
+      'write, and logout keeps the public ones', () async {
+    SharedPreferences.setMockInitialValues({});
+    final prefs = await SharedPreferences.getInstance();
+    final cache = OfflineCache(prefs);
+    final prefix = cache.publicKey('questions.');
+    final big = List.filled(60000, 'x').join(); // ~60k chars per deck
+    // Legacy state: 100 decks written with plain write(), no index key.
+    for (var i = 0; i < 100; i++) {
+      await cache.write('${prefix}old$i', big);
+    }
+    await cache.writeBounded('${prefix}new', big, prefix: prefix);
+
+    final kept = cache.keysWithPrefix(prefix);
+    expect(kept, contains('${prefix}new'));
+    expect(kept.length, lessThanOrEqualTo(40));
+    final chars = kept.fold<int>(0, (n, k) => n + prefs.getString(k)!.length);
+    expect(chars, lessThanOrEqualTo(3000000));
+
+    await cache.clearUserData();
+    expect(cache.keysWithPrefix(prefix), isNotEmpty);
+  });
 }

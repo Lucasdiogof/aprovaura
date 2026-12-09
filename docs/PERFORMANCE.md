@@ -54,6 +54,41 @@ alinhamento por seção está no bloco E do JSON: toda seção com espaço para 
 para no mesmo y (113 px, logo abaixo do cabeçalho fixo); as últimas seções
 param no fim da lista, o que é esperado.
 
+## 2.2 Navegação alternada (100 ciclos) e telas ocultas
+
+`integration_test/perf/navigation_perf_test.dart` (`PERF_NAME=navigation`): o
+shell real (Início/Praticar/Perfil) com 100 navegações alternando abas e telas
+empilhadas (Favoritos, Revisão de erros, Tópicos de uma matéria).
+
+| Medida | Resultado |
+|---|---|
+| Memória (RSS) | 262 → 274 MB nos primeiros 10 ciclos (aquecimento), depois estável em 278–282 MB até o ciclo 100 |
+| Requisições em 100 ciclos | Favoritos 20, Erros 40 (2 por abertura), Tópicos 20 + 20 de progresso: cada abertura refaz seus dados, sem acúmulo nem repetição extra |
+| Quadros | p50 de build 0,5 ms; p99 2,2 ms. Raster p50 16 ms por causa do GL por software do emulador |
+
+Custo parado por aba (3 s sem interação):
+
+| Aba visível | Quadros desenhados |
+|---|---|
+| Início | 199 (animação contínua por desenho: chama da sequência e brilho da meta diária; isolados por `RepaintBoundary`) |
+| Praticar | 3 |
+| Perfil | 6 |
+
+Quando Praticar ou Perfil estão na frente, os quadros da Início somem: abas
+ocultas não animam (`ActiveTabStack`). Telas empilhadas sobre o shell não
+foram medidas isoladamente. As animações da Início enquanto ela está na
+frente são intencionais e não foram alteradas.
+
+## 2.3 Dados antigos e limite de cache
+
+Baralhos gravados por versões anteriores (sem índice) são aparados na primeira
+gravação depois da atualização: o índice é reconstruído a partir das chaves
+existentes e o corte por quantidade e por tamanho vale na hora (teste
+`offline_cache_bounded_test.dart`). Sair da conta apaga só os dados pessoais;
+o conteúdo público fica. Cobertos por teste: fallback offline, erro real não
+escondido, resposta vazia não sobrescreve, chave por idioma, isolamento por
+conta.
+
 ## 3. Painel administrativo
 
 `DashboardPage` agora rola sozinho se for montado com altura limitada.

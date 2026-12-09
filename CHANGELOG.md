@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file.
 
 ## [Unreleased]
 
+### Changed (Praticar: matérias em seções, performance)
+- Practice lists subjects in sections by area (the same classification as the filters). Filter chips are pinned at the top and scroll to their section; scrolling by hand highlights the section in view, which reuses the profile level-card glow (it rests while scrolling). The screen always opens on "Todas"; the last used filter comes right after it.
+- Subject catalog kept in memory per account (2 min / 10 min TTL, shared in-flight requests): reopening Practice makes no request. Question-deck cache capped at 40 decks and 3,000,000 characters, which also trims decks saved by earlier versions on the next write. Catalog refresh asks only for progress. Hidden shell tabs no longer run animations.
+- Admin overview: fixed overflows on narrow windows and large text; the page scrolls by itself under a bounded height.
+- Performance harnesses under `integration_test/perf` (dev only) and `docs/PERFORMANCE.md`. No migration, price, paywall or question-bank change.
+
 ### Docs
 - `docs/release/HOMOLOGACAO_FINAL_2026-11-27.md` and `docs/legal/EXIGENCIAS_E_DECISOES.md`: final homologation results and organised legal requirements.
 - New local-only test suites: `tool/db/partner_program_tests.py`, `google_reconcile_tests.py`, `email_activation_tests.py`; `empty_db_check.sh` stub fixed.
