@@ -130,15 +130,67 @@ flutter drive --profile --driver=test_driver/perf_driver.dart --target=integrati
 Saída: `build/perf/<label>_<name>.json`. O emulador usa GL por software: os
 tempos de raster são exagerados; compare só entre execuções.
 
-## 5. Banco de dados (nada aplicado)
+## 5. Banco de dados e teste com servidor real (1.5.0)
 
-- `get_mock_exam_availability` já foi reescrita em conjunto
-  (`20270108000500`).
-- `list_pending_error_topics`, `list_favorite_topics` e `get_profile_stats`
-  chamam `question_in_category()` por linha, mas só sobre as linhas **do
-  usuário** (erros/favoritos dele), e a chave primária
-  `question_categories (question_id, category)` cobre o `exists`. Reescrever em
-  conjunto exigiria varrer a categoria inteira — provavelmente pior. Sem
-  evidência de ganho, **nenhuma migration foi criada**. Para decidir com dados
-  reais, rodar `EXPLAIN (ANALYZE, BUFFERS)` dessas funções no banco de homologação.
-- O banco do Aura não foi acessado nesta etapa.
+Conta QA de produção `qa-release150@qa.invalid` (credenciais só no cofre local;
+e-mail atestado pelo dono e cortesia de 72 h concedida pelo painel admin). O
+teste `integration_test/real/real_server_test.dart` roda as telas reais no
+emulador contra o servidor real, registra cada requisição com seu tempo e
+confere Home, Perfil, tópico, erros e favoritos contra a contagem do servidor.
+A sessão (só um refresh token) é enviada a `/data/local/tmp/qa_session.json` e
+removida ao final. **Escreve progresso real nessa conta.**
+
+### 5.1 Achado: `catalog_node_progress_by_category`
+
+O progresso das matérias/tópicos estourava o `statement timeout` do banco
+(código 57014) em ENEM, Vestibulares e Concursos: `question_in_category()` era
+avaliada por questão, sob RLS, sobre ~15,7 mil questões. O app (timeout de 12 s)
+abria a lista de tópicos e a barra de progresso só aparecia depois de ~8 s ou
+nunca. Corrigido por `20270109000100_node_progress_by_category_perf.sql` (mesmo
+padrão de `20270108000500`): a regra vira conjunto (`pertence à categoria` OU
+`enem/vestibular e sem nenhuma categoria`), com a mesma assinatura, retorno,
+`SECURITY INVOKER`, `search_path` e permissões. Rollback exato (definição
+capturada de produção): `supabase/rollbacks/20270109000100_..._perf.down.sql`.
+
+Verificação antes de aplicar (transação com ROLLBACK, papel `authenticated` com
+`auth.uid()` da conta QA, progresso sintético, 300 questões sem categoria
+criadas só dentro da transação): **38 comparações antigo × novo, 0 divergências**
+(matéria de 7 a 1.735 questões, categorias enem/vestibular/concurso/nula/
+inexistente, 3 dificuldades). Questões em mais de uma categoria (5.123) não
+duplicam contagem (semi-join). Usuário logado sem acesso: 0 questões e total 0.
+
+| Chamada (conta QA, via REST) | Antes | Depois |
+|---|---|---|
+| `catalog_node_progress_by_category` (matéria) | 8,1–9,7 s (timeout 57014) | 120–250 ms |
+| mesma, direto no banco, matéria pequena/grande | 4–64 s | 0,04–1,1 s |
+| `catalog_node_progress` (simples) | 4,2 s (com minhas consultas lentas rodando) | 100–160 ms |
+| primeira visita a uma matéria no app | ~8,2 s | ~0,22 s (lista) + 0,19–0,22 s (progresso) |
+| revisita da matéria (cache) | 30 ms | 30–50 ms |
+
+Demais RPCs, após a correção (ms, 3 medições): `get_catalog_questions` 107–191
+(57 questões de 4 e 5 alternativas: 117–143), `catalog_children_with_difficulty`
+131–138, `get_mock_exam_availability` 166–291 (3 objetivos),
+`list_favorite_topics` 97–128, `list_pending_error_topics` 91–131,
+`get_profile_stats` 98–108, `get_daily_question_count` 106–121,
+`get_active_mock_exam` 105–138. Nenhuma passou de 300 ms.
+
+### 5.2 Validação funcional no servidor real
+
+- 10 respostas escolhidas de propósito (5 certas, 5 erradas, 4 alternativas):
+  servidor = 10 respondidas, 5 certas; Home = meta 10, 5 erros pendentes;
+  tela de erros "5 questions to review"; 1 questão favoritada aparece na
+  Home e na tela de favoritos.
+- Segunda passada acertando tudo: servidor 10/10 certas, 0 tópicos com erro;
+  Home 0 erros; tela de erros vazia; **barra do tópico 45% → 91%** ao voltar
+  (a lista refaz o progresso no `didPopNext`).
+- Cache: revisita 30–50 ms. Cliente novo recebe questões de 4 e 5 alternativas
+  (57); cliente 1.3–1.4 e antigo recebem só as de 4 (20). Sem login: 402.
+- Atualidades (`Current events`) abre sem lista de tópicos (tela própria).
+- `get_my_partner`/`search_active_partners`: 9 chamadas cada numa sessão —
+  baratas (≈180 ms), não alteradas.
+
+### 5.3 Fora do escopo desta etapa
+
+`list_pending_error_topics`, `list_favorite_topics` e `get_profile_stats` seguem
+com `question_in_category()` por linha, mas só nas linhas do usuário; medidas
+em ~100–130 ms, sem evidência de ganho: nenhuma migration adicional.

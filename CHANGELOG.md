@@ -11,7 +11,8 @@ All notable changes to this project are documented in this file.
 - Subject catalog kept in memory per account (2 min / 10 min TTL, shared in-flight requests): reopening Practice makes no request. Question-deck cache capped at 40 decks and 3,000,000 characters, which also trims decks saved by earlier versions on the next write. Catalog refresh asks only for progress. Hidden shell tabs no longer run animations.
 - Admin overview: fixed overflows on narrow windows and large text; the page scrolls by itself under a bounded height.
 - Home: when the daily-goal count fails (offline, server error) the goal card is hidden instead of showing "0 answered today"; it comes back on the next successful refresh. Hotfix: a Home refresh during a running load now fetches fresh numbers.
-- Performance harnesses under `integration_test/perf` (dev only) and `docs/PERFORMANCE.md`. No migration, price, paywall or question-bank change.
+- Database: `catalog_node_progress_by_category` rewritten set-based (migration `20270109000100`, rollback in `supabase/rollbacks`): subject/topic progress no longer times out for ENEM, Vestibulares and Concursos (8-10 s error -> ~0.15 s). Same rule, signature, permissions and RLS; verified equivalent on 38 comparisons. Premium access unchanged.
+- Performance harnesses under `integration_test/perf` and a real-server test under `integration_test/real` (dev only) and `docs/PERFORMANCE.md`. No price, paywall or question-bank change.
 
 ### Docs
 - `docs/release/HOMOLOGACAO_FINAL_2026-11-27.md` and `docs/legal/EXIGENCIAS_E_DECISOES.md`: final homologation results and organised legal requirements.
