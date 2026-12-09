@@ -4,7 +4,7 @@ All notable changes to this project are documented in this file.
 
 ## [Unreleased]
 
-## [1.5.0+18] - 2026-12-09
+## [1.5.1+18] - 2026-12-09
 
 ### Changed (question screen)
 - More compact question screen: smaller title, prompt, options and explanation fonts; tighter option cards with the text starting beside the letter; no check/cross icon on options during practice (colour only; mock exam and review keep it); report/favourite icons closer together and further right; less space around the progress block; back arrow further left. Version bump only (no database change).
