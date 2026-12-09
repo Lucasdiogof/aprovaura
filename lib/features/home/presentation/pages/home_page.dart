@@ -56,7 +56,9 @@ class _HomePageState extends State<HomePage> {
     };
     final summaryState = context.watch<HomeSummaryCubit>().state;
     // Null while loading: the goal card waits for the real state before
-    // animating anything.
+    // animating anything. Loaded without a goal = the count failed: no card.
+    final goalFailed =
+        summaryState is HomeSummaryLoaded && summaryState.dailyGoal == null;
     final dailyGoal = switch (summaryState) {
       HomeSummaryLoaded(:final dailyGoal) => dailyGoal,
       _ => null,
@@ -98,8 +100,10 @@ class _HomePageState extends State<HomePage> {
                       },
                     ),
                     const SizedBox(height: AppSpacing.lg),
-                    DailyGoalCard(strings: t, goal: dailyGoal),
-                    const SizedBox(height: AppSpacing.sm),
+                    if (!goalFailed) ...[
+                      DailyGoalCard(strings: t, goal: dailyGoal),
+                      const SizedBox(height: AppSpacing.sm),
+                    ],
                     StreakCard(
                       strings: t,
                       streakDays: streakDays,

@@ -1,4 +1,3 @@
-import 'package:aura/core/error/result.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -197,7 +196,7 @@ void main() {
     nav.pop();
     await settle(1200);
     final home = sl<HomeSummaryCubit>().state as HomeSummaryLoaded;
-    expect(home.dailyGoal.answered, 4, reason: 'daily goal after answering');
+    expect(home.dailyGoal!.answered, 4, reason: 'daily goal after answering');
     expect(home.pendingErrorsCount, 2, reason: 'two wrong answers pending');
   });
 }

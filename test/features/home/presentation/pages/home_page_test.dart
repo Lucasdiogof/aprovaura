@@ -4,6 +4,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:aura/core/di/injection_container.dart';
+import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/error/result.dart';
 import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
@@ -191,6 +192,26 @@ void main() {
 
       expect(find.textContaining('14'), findsWidgets);
     });
+  });
+
+  testWidgets('the goal card is hidden, not 0, when the count fails', (
+    tester,
+  ) async {
+    when(
+      () => dailyGoalRepository.getTodayAnsweredCount(),
+    ).thenAnswer((_) async => Error(ServerFailure('boom')));
+    await pumpHome(tester);
+    await settleBaseline(tester);
+
+    expect(find.text('Meta de hoje'), findsNothing);
+    expect(find.textContaining('0 de'), findsNothing);
+
+    when(
+      () => dailyGoalRepository.getTodayAnsweredCount(),
+    ).thenAnswer((_) async => const Success(3));
+    await summaryCubit.load();
+    await settle(tester);
+    expect(find.text('Meta de hoje'), findsWidgets);
   });
 
   testWidgets('Home never puts Aurudo over the screen, even for a goal '

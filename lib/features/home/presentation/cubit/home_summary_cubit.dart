@@ -66,7 +66,7 @@ class HomeSummaryCubit extends Cubit<HomeSummaryState> {
 
     final answeredToday = switch (dailyGoalResult) {
       Success(:final data) => data,
-      Error() => 0,
+      Error() => null,
     };
     final pendingErrorsCount = switch (pendingResult) {
       Success(:final data) => data.fold(
@@ -85,7 +85,9 @@ class HomeSummaryCubit extends Cubit<HomeSummaryState> {
 
     emit(
       HomeSummaryLoaded(
-        dailyGoal: DailyGoal(answered: answeredToday),
+        dailyGoal: answeredToday == null
+            ? null
+            : DailyGoal(answered: answeredToday),
         pendingErrorsCount: pendingErrorsCount,
         favoritesCount: favoritesCount,
         activeMockExam: switch (activeMockExamResult) {

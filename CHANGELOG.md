@@ -8,6 +8,7 @@ All notable changes to this project are documented in this file.
 - Practice lists subjects in sections by area (the same classification as the filters). Filter chips are pinned at the top and scroll to their section; scrolling by hand highlights the section in view, which reuses the profile level-card glow (it rests while scrolling). The screen always opens on "Todas"; the last used filter comes right after it.
 - Subject catalog kept in memory per account (2 min / 10 min TTL, shared in-flight requests): reopening Practice makes no request. Question-deck cache capped at 40 decks and 3,000,000 characters, which also trims decks saved by earlier versions on the next write. Catalog refresh asks only for progress. Hidden shell tabs no longer run animations.
 - Admin overview: fixed overflows on narrow windows and large text; the page scrolls by itself under a bounded height.
+- Home: when the daily-goal count fails (offline, server error) the goal card is hidden instead of showing "0 answered today"; it comes back on the next successful refresh. Hotfix: a Home refresh during a running load now fetches fresh numbers.
 - Performance harnesses under `integration_test/perf` (dev only) and `docs/PERFORMANCE.md`. No migration, price, paywall or question-bank change.
 
 ### Docs

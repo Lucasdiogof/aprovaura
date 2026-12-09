@@ -76,7 +76,7 @@ void main() {
         gate.complete();
         await Future.wait([first, second]);
 
-        expect((cubit.state as HomeSummaryLoaded).dailyGoal.answered, 5);
+        expect((cubit.state as HomeSummaryLoaded).dailyGoal!.answered, 5);
         await cubit.close();
       },
     );
@@ -139,7 +139,7 @@ void main() {
     );
 
     blocTest<HomeSummaryCubit, HomeSummaryState>(
-      'falls back to 0 answered and null counts when a call fails',
+      'a failed call leaves its number null (goal card hidden), never 0',
       build: () {
         when(
           () => dailyGoalRepository.getTodayAnsweredCount(),
@@ -153,13 +153,7 @@ void main() {
         return build();
       },
       act: (cubit) => cubit.load(),
-      expect: () => [
-        const HomeSummaryLoaded(
-          dailyGoal: DailyGoal(answered: 0),
-          pendingErrorsCount: null,
-          favoritesCount: null,
-        ),
-      ],
+      expect: () => [const HomeSummaryLoaded()],
     );
 
     blocTest<HomeSummaryCubit, HomeSummaryState>(

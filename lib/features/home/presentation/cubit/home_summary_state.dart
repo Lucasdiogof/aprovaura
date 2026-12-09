@@ -15,13 +15,15 @@ class HomeSummaryLoading extends HomeSummaryState {
 
 class HomeSummaryLoaded extends HomeSummaryState {
   const HomeSummaryLoaded({
-    required this.dailyGoal,
+    this.dailyGoal,
     this.pendingErrorsCount,
     this.favoritesCount,
     this.activeMockExam,
   });
 
-  final DailyGoal dailyGoal;
+  // Null means the count failed to load: the goal card is hidden rather
+  // than showing a made-up 0 answered today.
+  final DailyGoal? dailyGoal;
   // Null means that particular count failed to load -- shown as a plain
   // shortcut with no number rather than a misleading 0.
   final int? pendingErrorsCount;
