@@ -695,7 +695,7 @@ class PortalShell extends StatelessWidget {
     final themeMode = context.watch<ThemeCubit>().state;
     final language = context.watch<LocaleCubit>().state;
     final header = Container(
-      height: 56,
+      constraints: const BoxConstraints(minHeight: 56),
       padding: const EdgeInsets.symmetric(horizontal: 12),
       decoration: BoxDecoration(
         color: c.surface,
@@ -711,35 +711,55 @@ class PortalShell extends StatelessWidget {
                 onPressed: () => Scaffold.of(ctx).openDrawer(),
               ),
             ),
-          const Spacer(),
-          DropdownButtonHideUnderline(
-            child: DropdownButton<AppLanguage>(
-              value: language,
-              isDense: true,
-              items: [
-                for (final l in AppLanguage.values)
-                  DropdownMenuItem(value: l, child: Text(l.label)),
-              ],
-              onChanged: (l) {
-                if (l != null) context.read<LocaleCubit>().setLanguage(l);
-              },
+          // Sobra de espaço vazia à esquerda; em telas estreitas o grupo
+          // encolhe em vez de estourar a barra.
+          Expanded(
+            child: Align(
+              alignment: Alignment.centerRight,
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                alignment: Alignment.centerRight,
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    DropdownButtonHideUnderline(
+                      child: DropdownButton<AppLanguage>(
+                        value: language,
+                        isDense: true,
+                        items: [
+                          for (final l in AppLanguage.values)
+                            DropdownMenuItem(value: l, child: Text(l.label)),
+                        ],
+                        onChanged: (l) {
+                          if (l != null)
+                            context.read<LocaleCubit>().setLanguage(l);
+                        },
+                      ),
+                    ),
+                    IconButton(
+                      tooltip: t(
+                        'Alternar tema',
+                        'Toggle theme',
+                        'Cambiar tema',
+                      ),
+                      icon: Icon(
+                        Theme.of(context).brightness == Brightness.dark
+                            ? LucideIcons.sun
+                            : LucideIcons.moon,
+                      ),
+                      onPressed: () => context.read<ThemeCubit>().setMode(
+                        Theme.of(context).brightness == Brightness.dark
+                            ? ThemeMode.light
+                            : ThemeMode.dark,
+                      ),
+                    ),
+                    if (themeMode == ThemeMode.system) const SizedBox.shrink(),
+                    AccountMenu(admin: admin, signOut: signOut),
+                  ],
+                ),
+              ),
             ),
           ),
-          IconButton(
-            tooltip: t('Alternar tema', 'Toggle theme', 'Cambiar tema'),
-            icon: Icon(
-              Theme.of(context).brightness == Brightness.dark
-                  ? LucideIcons.sun
-                  : LucideIcons.moon,
-            ),
-            onPressed: () => context.read<ThemeCubit>().setMode(
-              Theme.of(context).brightness == Brightness.dark
-                  ? ThemeMode.light
-                  : ThemeMode.dark,
-            ),
-          ),
-          if (themeMode == ThemeMode.system) const SizedBox.shrink(),
-          AccountMenu(admin: admin, signOut: signOut),
         ],
       ),
     );

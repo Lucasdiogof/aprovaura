@@ -981,7 +981,10 @@ class Select<T> extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = context.colors;
     // Em tela estreita o item mais largo estourava a linha: ocupa o espaço disponível e trunca.
-    final narrow = MediaQuery.sizeOf(context).width < 480;
+    // Texto grande também conta: o rótulo cresce e a linha estoura.
+    final narrow =
+        MediaQuery.sizeOf(context).width < 480 ||
+        MediaQuery.textScalerOf(context).scale(1) > 1.3;
     final dropdown = DropdownButtonHideUnderline(
       child: DropdownButton<T>(
         value: value,
@@ -1425,9 +1428,11 @@ class DistributionBar extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(width: 6),
-                  Text(
-                    '${e.label} · ${t.number(e.value)}',
-                    style: TextStyle(fontSize: 12.5, color: c.textSecondary),
+                  Flexible(
+                    child: Text(
+                      '${e.label} · ${t.number(e.value)}',
+                      style: TextStyle(fontSize: 12.5, color: c.textSecondary),
+                    ),
                   ),
                 ],
               ),
@@ -1608,13 +1613,17 @@ class BarChart extends StatelessWidget {
         Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
-            Text(
-              labels.isEmpty ? '' : labels.first,
-              style: TextStyle(fontSize: 10, color: c.muted),
+            Flexible(
+              child: Text(
+                labels.isEmpty ? '' : labels.first,
+                style: TextStyle(fontSize: 10, color: c.muted),
+              ),
             ),
-            Text(
-              labels.isEmpty ? '' : labels.last,
-              style: TextStyle(fontSize: 10, color: c.muted),
+            Flexible(
+              child: Text(
+                labels.isEmpty ? '' : labels.last,
+                style: TextStyle(fontSize: 10, color: c.muted),
+              ),
             ),
           ],
         ),

@@ -17,7 +17,7 @@ class _DashboardPageState extends State<DashboardPage> with PeriodState {
     final t = PortalStrings.watch(context);
     final range = this.range;
     final api = context.read<PortalApi>();
-    return Column(
+    final content = Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         PageHeader(
@@ -31,6 +31,13 @@ class _DashboardPageState extends State<DashboardPage> with PeriodState {
           builder: (context, d, reload) => _Body(data: d),
         ),
       ],
+    );
+    // O shell rola a página (altura livre). Se algum dia ela for montada com
+    // altura limitada, rola por conta própria em vez de estourar a coluna.
+    return LayoutBuilder(
+      builder: (context, box) => box.hasBoundedHeight
+          ? SingleChildScrollView(child: content)
+          : content,
     );
   }
 }
