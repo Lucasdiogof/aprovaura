@@ -12,6 +12,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:aura/core/config/env_config.dart';
 import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/core/error/result.dart';
+import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/loading/app_blocking_loading_cubit.dart';
 import 'package:aura/core/router/app_route_observer.dart';
@@ -236,6 +237,45 @@ void main() {
       await settle(500);
     }
     out['subjects'] = subjects;
+
+    const shots = bool.fromEnvironment('SHOTS');
+    if (shots) {
+      // The host grabs frames with adb screencap while each scene holds still.
+      Future<void> shot(String name) async => settle(5500);
+
+      await sl<LocaleCubit>().setLanguage(AppLanguage.portuguese);
+      await settle(1500);
+      Future<void> toTop() async {
+        await tester.tap(find.text('Todas').first, warnIfMissed: false);
+        await settle(900);
+        for (var i = 0; i < 4; i++) {
+          await tester.drag(
+            find.byType(Scrollable).first,
+            const Offset(0, 1500),
+          );
+          await settle(300);
+        }
+      }
+
+      await sl<ContentCategoryCubit>().select(ContentCategory.enem);
+      await settle(1500);
+      await toTop();
+      await shot('praticar_enem_topo');
+      await tester.drag(find.byType(Scrollable).first, const Offset(0, -800));
+      await shot('praticar_enem_meio');
+      await sl<ContentCategoryCubit>().select(ContentCategory.concurso);
+      await settle(1500);
+      await toTop();
+      await shot('praticar_concurso_topo');
+      await tester.drag(find.byType(Scrollable).first, const Offset(0, -1100));
+      await shot('praticar_concurso_meio');
+      await sl<ContentCategoryCubit>().select(ContentCategory.vestibular);
+      await settle(1500);
+      await toTop();
+      await shot('praticar_vestibular_topo');
+      binding.reportData = out;
+      return;
+    }
 
     // Time until the by-category progress answers after opening each subject.
     Future<int> progressMs(int since) async {

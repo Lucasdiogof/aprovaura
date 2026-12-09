@@ -23,7 +23,7 @@ class ModernAppBar extends StatelessWidget {
     return SafeArea(
       bottom: false,
       child: Container(
-        padding: const EdgeInsets.fromLTRB(24, 14, 20, 14),
+        padding: const EdgeInsets.fromLTRB(16, 14, 20, 14),
         decoration: BoxDecoration(
           color: context.colors.background,
           boxShadow: [
@@ -58,7 +58,7 @@ class ModernAppBar extends StatelessWidget {
                   color: context.colors.primary,
                 ),
               ),
-              const SizedBox(width: 4),
+              const SizedBox(width: 12),
             ],
             Expanded(
               child: Column(
@@ -86,10 +86,14 @@ class ModernAppBar extends StatelessWidget {
   }
 
   Widget _buildTitle(BuildContext context) {
+    // Títulos longos (nomes de tópico) encolhem para não tomar 3 linhas do topo.
+    final size = title.length > 32 ? 19.5 : 23.5;
     final text = Text(
       title,
+      maxLines: 2,
+      overflow: TextOverflow.ellipsis,
       style: TextStyle(
-        fontSize: 24,
+        fontSize: size,
         height: 1.1,
         fontWeight: FontWeight.w700,
         color: context.colors.textPrimary,
@@ -98,9 +102,9 @@ class ModernAppBar extends StatelessWidget {
     if (!showBackButton || subtitle == null) {
       return text;
     }
-    // Linha do título = 24 * 1.1; a seta ocupa 32: centraliza a linha na seta.
+    // Linha do título = size * 1.1; a seta ocupa 32: centraliza a linha na seta.
     return Padding(
-      padding: const EdgeInsets.only(top: (_backSize - 24 * 1.1) / 2),
+      padding: EdgeInsets.only(top: (_backSize - size * 1.1) / 2),
       child: text,
     );
   }

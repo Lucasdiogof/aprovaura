@@ -19,12 +19,16 @@ class QuizAnswerOption extends StatelessWidget {
     required this.status,
     required this.onTap,
     super.key,
+    this.showStatusIcon = true,
   });
 
   final String letter;
   final String text;
   final QuizOptionStatus status;
   final VoidCallback? onTap;
+
+  /// Certo/errado também com ícone (revisão); a prática usa só a cor.
+  final bool showStatusIcon;
 
   @override
   Widget build(BuildContext context) {
@@ -50,8 +54,9 @@ class QuizAnswerOption extends StatelessWidget {
           borderRadius: BorderRadius.circular(18),
           onTap: onTap,
           child: Container(
-            constraints: const BoxConstraints(minHeight: 76),
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+            alignment: Alignment.center,
+            constraints: const BoxConstraints(minHeight: 50),
+            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(18),
               border: Border.all(
@@ -67,6 +72,8 @@ class QuizAnswerOption extends StatelessWidget {
               ],
             ),
             child: Row(
+              // A letra fica na altura da 1ª linha do texto.
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 _LetterBadge(
                   letter: letter,
@@ -74,21 +81,29 @@ class QuizAnswerOption extends StatelessWidget {
                   filled: status == QuizOptionStatus.neutral,
                   solid: status == QuizOptionStatus.selected,
                 ),
-                const SizedBox(width: 14),
+                const SizedBox(width: 10),
                 Expanded(
-                  child: Text(
-                    text,
-                    style: TextStyle(
-                      fontSize: 16,
-                      fontWeight: FontWeight.w500,
-                      color: colors.textPrimary,
+                  child: Padding(
+                    padding: const EdgeInsets.only(top: 4),
+                    child: Text(
+                      text,
+                      style: TextStyle(
+                        fontSize: 15.5,
+                        height: 1.35,
+                        fontWeight: FontWeight.w500,
+                        color: colors.textPrimary,
+                      ),
                     ),
                   ),
                 ),
-                if (status == QuizOptionStatus.correct)
-                  Icon(Icons.check_circle, color: colors.success, size: 26)
-                else if (status == QuizOptionStatus.incorrect)
+                if (showStatusIcon && status == QuizOptionStatus.correct) ...[
+                  const SizedBox(width: 10),
+                  Icon(Icons.check_circle, color: colors.success, size: 26),
+                ] else if (showStatusIcon &&
+                    status == QuizOptionStatus.incorrect) ...[
+                  const SizedBox(width: 10),
                   Icon(Icons.cancel, color: colors.error, size: 26),
+                ],
               ],
             ),
           ),
@@ -114,8 +129,8 @@ class _LetterBadge extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      width: 36,
-      height: 36,
+      width: 30,
+      height: 30,
       alignment: Alignment.center,
       decoration: BoxDecoration(
         shape: BoxShape.circle,
@@ -131,7 +146,7 @@ class _LetterBadge extends StatelessWidget {
         style: TextStyle(
           color: solid ? context.colors.onPrimary : color,
           fontWeight: FontWeight.w700,
-          fontSize: 15,
+          fontSize: 14,
         ),
       ),
     );

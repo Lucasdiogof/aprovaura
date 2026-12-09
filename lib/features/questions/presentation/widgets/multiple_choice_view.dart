@@ -229,7 +229,7 @@ class _QuestionView extends StatelessWidget {
     return Column(
       children: [
         Padding(
-          padding: const EdgeInsets.fromLTRB(24, 20, 24, 0),
+          padding: const EdgeInsets.fromLTRB(24, 0, 12, 0),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -257,6 +257,12 @@ class _QuestionView extends StatelessWidget {
                   ),
                   IconButton(
                     onPressed: () => _confirmReport(context),
+                    visualDensity: VisualDensity.compact,
+                    padding: EdgeInsets.zero,
+                    constraints: const BoxConstraints.tightFor(
+                      width: 36,
+                      height: 36,
+                    ),
                     icon: Icon(
                       Icons.flag_outlined,
                       color: context.colors.textSecondary,
@@ -266,6 +272,12 @@ class _QuestionView extends StatelessWidget {
                     IconButton(
                       onPressed: () =>
                           context.read<MultipleChoiceCubit>().toggleFavorite(),
+                      visualDensity: VisualDensity.compact,
+                      padding: EdgeInsets.zero,
+                      constraints: const BoxConstraints.tightFor(
+                        width: 36,
+                        height: 36,
+                      ),
                       icon: Icon(
                         state.isCurrentFavorited
                             ? Icons.bookmark_rounded
@@ -282,25 +294,26 @@ class _QuestionView extends StatelessWidget {
         ),
         Expanded(
           child: SingleChildScrollView(
-            padding: const EdgeInsets.fromLTRB(24, 28, 24, 24),
+            padding: const EdgeInsets.fromLTRB(24, 14, 24, 24),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
                   question.prompt,
                   style: TextStyle(
-                    fontSize: 22,
+                    fontSize: 18.5,
                     fontWeight: FontWeight.w700,
-                    height: 1.25,
+                    height: 1.3,
                     color: context.colors.textPrimary,
                   ),
                 ),
-                const SizedBox(height: 28),
+                const SizedBox(height: 16),
                 for (var i = 0; i < question.options.length; i++) ...[
                   QuizAnswerOption(
                     letter: _letters[i],
                     text: question.options[i],
                     status: _statusFor(i),
+                    showStatusIcon: false,
                     onTap: state.hasAnswered
                         ? null
                         : () => context
