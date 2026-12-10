@@ -221,9 +221,12 @@ class _PracticePageState extends State<PracticePage> {
       return;
     }
     if (subject.key == Subject.redacao.key) {
-      Navigator.of(
-        context,
-      ).push(MaterialPageRoute<void>(builder: (_) => const EssayThemesPage()));
+      Navigator.of(context).push(
+        MaterialPageRoute<void>(
+          settings: const RouteSettings(name: essayThemesRouteName),
+          builder: (_) => const EssayThemesPage(),
+        ),
+      );
       return;
     }
     Navigator.of(context).push(

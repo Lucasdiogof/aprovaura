@@ -449,6 +449,7 @@ class _FinishedViewState extends State<_FinishedView> {
               strings: strings,
               type: reaction.type,
               tier: tier,
+              percent: (fraction * 100).round(),
               totalCount: widget.totalCount,
               isCorrectionMode: widget.isCorrectionMode,
             ),
@@ -483,6 +484,7 @@ class _FinishedHeadline extends StatelessWidget {
     required this.strings,
     required this.type,
     required this.tier,
+    required this.percent,
     required this.totalCount,
     required this.isCorrectionMode,
   });
@@ -490,6 +492,7 @@ class _FinishedHeadline extends StatelessWidget {
   final MultipleChoiceStrings strings;
   final AurudoReactionType type;
   final QuizResultTier tier;
+  final int percent;
   final int totalCount;
   final bool isCorrectionMode;
 
@@ -503,7 +506,7 @@ class _FinishedHeadline extends StatelessWidget {
           Text(
             isCorrectionMode
                 ? strings.correctionTitle
-                : strings.reactionHeadline(type, tier),
+                : strings.reactionHeadline(type, tier, percent: percent),
             textAlign: TextAlign.center,
             style: TextStyle(
               fontWeight: FontWeight.w800,
@@ -515,7 +518,7 @@ class _FinishedHeadline extends StatelessWidget {
           Text(
             isCorrectionMode
                 ? strings.correctionSubtitle(totalCount)
-                : strings.finishedSubtitle(tier),
+                : strings.resultSubtitle(percent),
             textAlign: TextAlign.center,
             style: TextStyle(color: context.colors.textSecondary),
           ),

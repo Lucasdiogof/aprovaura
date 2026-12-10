@@ -22,6 +22,8 @@ import 'package:aura/features/essay/presentation/cubit/essay_submission_state.da
 import 'package:aura/features/essay/domain/entities/essay_theme.dart';
 import 'package:aura/features/essay/presentation/pages/essay_editor_page.dart';
 import 'package:aura/features/essay/presentation/widgets/essay_attempt_status_label.dart';
+import 'package:aura/features/essay/presentation/pages/essay_themes_page.dart'
+    show essayThemesRouteName;
 import 'package:aura/features/essay/presentation/widgets/essay_report_correction.dart';
 import 'package:aura/features/essay/presentation/widgets/essay_result_view.dart';
 import 'package:aura/shared/widgets/app_info_bottom_sheet.dart';
@@ -36,9 +38,17 @@ import 'package:aura/shared/widgets/modern_app_bar.dart';
 /// While an attempt is still waiting there are no empty competency blocks
 /// to look at -- the full result screen belongs to the evaluation phase.
 class EssaySubmissionPage extends StatefulWidget {
-  const EssaySubmissionPage({required this.submissionId, super.key});
+  const EssaySubmissionPage({
+    required this.submissionId,
+    this.closesFlow = false,
+    super.key,
+  });
 
   final String submissionId;
+
+  /// Right after sending: "back" leaves the whole essay flow and lands on the
+  /// list of essays, instead of retracing screen by screen.
+  final bool closesFlow;
 
   @override
   State<EssaySubmissionPage> createState() => _EssaySubmissionPageState();
@@ -51,17 +61,31 @@ class _EssaySubmissionPageState extends State<EssaySubmissionPage> {
     return BlocProvider(
       create: (_) =>
           EssaySubmissionCubit(sl<EssayRepository>(), widget.submissionId),
-      child: Scaffold(
-        backgroundColor: context.colors.background,
-        body: Column(
-          children: [
-            ModernAppBar(title: t.subjectLabel, showBackButton: true),
-            Expanded(child: _body(t)),
-          ],
+      child: PopScope(
+        canPop: !widget.closesFlow,
+        onPopInvokedWithResult: (didPop, _) {
+          if (!didPop) _leaveFlow(context);
+        },
+        child: Scaffold(
+          backgroundColor: context.colors.background,
+          body: Column(
+            children: [
+              ModernAppBar(
+                title: t.subjectLabel,
+                showBackButton: true,
+                onBack: widget.closesFlow ? () => _leaveFlow(context) : null,
+              ),
+              Expanded(child: _body(t)),
+            ],
+          ),
         ),
       ),
     );
   }
+
+  void _leaveFlow(BuildContext context) => Navigator.of(
+    context,
+  ).popUntil((r) => r.settings.name == essayThemesRouteName || r.isFirst);
 
   Widget _body(EssayStrings t) =>
       BlocBuilder<EssaySubmissionCubit, EssaySubmissionState>(
@@ -81,6 +105,7 @@ class _EssaySubmissionPageState extends State<EssaySubmissionPage> {
               isRequesting: isRequesting,
               failure: failure,
               gaveUpWaiting: context.read<EssaySubmissionCubit>().gaveUpWaiting,
+              closesFlow: widget.closesFlow,
             ),
         },
       );
@@ -93,6 +118,7 @@ class _SubmissionView extends StatefulWidget {
     required this.isRequesting,
     required this.failure,
     required this.gaveUpWaiting,
+    required this.closesFlow,
   });
 
   final EssaySubmission submission;
@@ -100,6 +126,7 @@ class _SubmissionView extends StatefulWidget {
   final bool isRequesting;
   final EssayEvaluationFailure? failure;
   final bool gaveUpWaiting;
+  final bool closesFlow;
 
   /// "Deixa comigo" is still up. A correction that lands meanwhile does
   /// not start a second scene on top of it -- it opens in its final state.
@@ -351,7 +378,18 @@ class _SubmissionViewState extends State<_SubmissionView> {
               strings: strings,
             ),
             const SizedBox(height: AppSpacing.md),
-            _WriteAnotherButton(themeId: submission.themeId, strings: strings),
+            if (widget.closesFlow)
+              AppButton(
+                label: strings.backButton,
+                onPressed: () => Navigator.of(context).popUntil(
+                  (r) => r.settings.name == essayThemesRouteName || r.isFirst,
+                ),
+              )
+            else
+              _WriteAnotherButton(
+                themeId: submission.themeId,
+                strings: strings,
+              ),
           ],
         ],
       ],

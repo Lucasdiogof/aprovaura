@@ -19,6 +19,9 @@ import 'package:aura/shared/widgets/modern_app_bar.dart';
 /// The list of writing prompts. Themes come from the database -- nothing
 /// here is hardcoded, and the order is the server's, so the list never
 /// reshuffles between openings.
+/// Route name of the essays list: the flow pops back to it after sending.
+const essayThemesRouteName = 'essay-themes';
+
 class EssayThemesPage extends StatelessWidget {
   const EssayThemesPage({super.key});
 

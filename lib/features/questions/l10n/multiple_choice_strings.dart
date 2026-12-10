@@ -102,29 +102,108 @@ class MultipleChoiceStrings {
     },
   };
 
+  // Finer than the four tiers: the message follows the actual percentage,
+  // so 20%, 60% and 90% do not all read as "keep practicing" / "well done".
+  int _band(int percent) => percent <= 0
+      ? 0
+      : percent < 30
+      ? 1
+      : percent < 50
+      ? 2
+      : percent < 70
+      ? 3
+      : percent < 90
+      ? 4
+      : percent < 100
+      ? 5
+      : 6;
+
+  String resultTitle(int percent) => switch (language) {
+    AppLanguage.portuguese => const [
+      'Vamos tentar de novo?',
+      'Ainda dá para evoluir',
+      'Você está no caminho',
+      'Bom progresso!',
+      'Mandou bem!',
+      'Quase perfeito!',
+      'Perfeito!',
+    ][_band(percent)],
+    AppLanguage.english => const [
+      "Let's try again?",
+      'Room to grow',
+      "You're getting there",
+      'Good progress!',
+      'Nice work!',
+      'Almost perfect!',
+      'Perfect!',
+    ][_band(percent)],
+    AppLanguage.spanish => const [
+      '¿Intentamos de nuevo?',
+      'Aún puedes mejorar',
+      'Vas en camino',
+      '¡Buen progreso!',
+      '¡Bien hecho!',
+      '¡Casi perfecto!',
+      '¡Perfecto!',
+    ][_band(percent)],
+  };
+
+  String resultSubtitle(int percent) => switch (language) {
+    AppLanguage.portuguese => [
+      'Essa atividade pegou pesado. Revise o conteúdo e tente novamente.',
+      'Você acertou $percent%. Revise os erros e refaça: a evolução vem rápido.',
+      'Você acertou $percent%. Estude os erros e você passa dessa faixa.',
+      'Você acertou $percent%, mais da metade. Falta pouco para engrenar.',
+      'Você acertou $percent%! Resultado sólido, continue assim.',
+      'Você acertou $percent%. Falta só um passo para a perfeição.',
+      'Você acertou tudo! Atividade concluída com excelência.',
+    ][_band(percent)],
+    AppLanguage.english => [
+      'That one was tough. Review the content and try again.',
+      'You got $percent%. Review the mistakes and retry: progress comes fast.',
+      'You got $percent%. Study the mistakes and you will clear this level.',
+      'You got $percent%, over half. Just a little more to get going.',
+      'You got $percent%! A solid result, keep it up.',
+      'You got $percent%. Only one step from perfect.',
+      'You got everything right! Completed with excellence.',
+    ][_band(percent)],
+    AppLanguage.spanish => [
+      'Esta actividad fue difícil. Repasa el contenido e intenta de nuevo.',
+      'Acertaste $percent%. Repasa los errores y repite: el progreso llega rápido.',
+      'Acertaste $percent%. Estudia los errores y superarás este nivel.',
+      'Acertaste $percent%, más de la mitad. Falta poco para despegar.',
+      '¡Acertaste $percent%! Un resultado sólido, sigue así.',
+      'Acertaste $percent%. Solo un paso para la perfección.',
+      '¡Acertaste todo! Actividad completada con excelencia.',
+    ][_band(percent)],
+  };
+
   // The reaction resolver may pick a secondary achievement (level up,
   // streak, daily goal) as the MAIN reaction instead of the plain tier --
   // those get their own short headline; every other reaction reuses
   // finishedTitle(tier), the same copy the result screen always had.
-  String reactionHeadline(AurudoReactionType type, QuizResultTier tier) =>
-      switch (type) {
-        AurudoReactionType.levelUp => switch (language) {
-          AppLanguage.portuguese => 'Subiu de nível!',
-          AppLanguage.english => 'Level up!',
-          AppLanguage.spanish => '¡Subiste de nivel!',
-        },
-        AurudoReactionType.streakMilestone => switch (language) {
-          AppLanguage.portuguese => 'Sequência em dia!',
-          AppLanguage.english => 'Streak going strong!',
-          AppLanguage.spanish => '¡Racha en marcha!',
-        },
-        AurudoReactionType.dailyGoalComplete => switch (language) {
-          AppLanguage.portuguese => 'Meta batida!',
-          AppLanguage.english => 'Goal reached!',
-          AppLanguage.spanish => '¡Meta alcanzada!',
-        },
-        _ => finishedTitle(tier),
-      };
+  String reactionHeadline(
+    AurudoReactionType type,
+    QuizResultTier tier, {
+    int? percent,
+  }) => switch (type) {
+    AurudoReactionType.levelUp => switch (language) {
+      AppLanguage.portuguese => 'Subiu de nível!',
+      AppLanguage.english => 'Level up!',
+      AppLanguage.spanish => '¡Subiste de nivel!',
+    },
+    AurudoReactionType.streakMilestone => switch (language) {
+      AppLanguage.portuguese => 'Sequência em dia!',
+      AppLanguage.english => 'Streak going strong!',
+      AppLanguage.spanish => '¡Racha en marcha!',
+    },
+    AurudoReactionType.dailyGoalComplete => switch (language) {
+      AppLanguage.portuguese => 'Meta batida!',
+      AppLanguage.english => 'Goal reached!',
+      AppLanguage.spanish => '¡Meta alcanzada!',
+    },
+    _ => percent == null ? finishedTitle(tier) : resultTitle(percent),
+  };
 
   String levelUpBadge(int level) => switch (language) {
     AppLanguage.portuguese => 'Nível $level',

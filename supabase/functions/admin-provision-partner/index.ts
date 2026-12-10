@@ -42,8 +42,8 @@ Deno.serve(async (req) => {
   if (!/^[^@\s]{1,64}@[^@\s]+\.[^@\s]+$/.test(email) || email.length > 254) return json(req, 400, { error: 'invalid_email' });
   if (name.length < 2 || name.length > 80) return json(req, 400, { error: 'invalid_name' });
 
-  // Nome de usuário (mesma regra do app: 3 a 20 de A-Z a-z 0-9 . _). Só vale para conta NOVA;
-  // numa conta existente o usuário mantém o dele. O professor pode trocá-lo depois em "Minha conta".
+  // Nome de usuário (mesma regra do app: 3 a 20 de A-Z a-z 0-9 . _). Em conta existente só preenche se estiver vazio;
+  // senão o usuário mantém o dele. O professor pode trocá-lo depois em "Minha conta".
   const username = String(b.username ?? '').trim();
   if (username && !/^[A-Za-z0-9._]{3,20}$/.test(username)) return json(req, 400, { error: 'invalid_username' });
 
@@ -72,6 +72,19 @@ Deno.serve(async (req) => {
       userId = r.data.user.id; created = true;
       await svc.from('profiles').upsert({ id: userId, name }, { onConflict: 'id', ignoreDuplicates: true });
     }
+  }
+
+  // Conta que já existia (ex.: criada antes no painel do Supabase): preenche só o que está VAZIO no perfil
+  // (nome e, se livre, usuário). Nunca sobrescreve o que a pessoa já tem.
+  if (!created && userId) {
+    const cur = await svc.from('profiles').select('name, username').eq('id', userId).maybeSingle();
+    const patch: Record<string, string> = {};
+    if (!String(cur.data?.name ?? '').trim()) patch.name = name;
+    if (!String(cur.data?.username ?? '').trim() && username) {
+      const free = await svc.rpc('is_username_available', { p_username: username });
+      if (free.data === true) patch.username = username;
+    }
+    if (Object.keys(patch).length) await svc.from('profiles').upsert({ id: userId, ...patch }, { onConflict: 'id' });
   }
 
   // Método de recebimento (opcional): só chaves conhecidas, só texto; a validação de verdade é do banco (_apply_payout).

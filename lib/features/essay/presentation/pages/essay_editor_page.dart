@@ -136,7 +136,8 @@ class _EssayEditorViewState extends State<_EssayEditorView> {
         // an editor holding its text would be a lie.
         await Navigator.of(context).pushReplacement(
           MaterialPageRoute<void>(
-            builder: (_) => EssaySubmissionPage(submissionId: attempt.id),
+            builder: (_) =>
+                EssaySubmissionPage(submissionId: attempt.id, closesFlow: true),
           ),
         );
       case EssaySubmitOutcome.saveFailed:
@@ -178,6 +179,19 @@ class _EssayEditorViewState extends State<_EssayEditorView> {
         choice == EssayUnsavedChoice.saved;
   }
 
+  double _titleBarHeight(BuildContext context) {
+    final width = MediaQuery.sizeOf(context).width - 230;
+    final painter = TextPainter(
+      text: TextSpan(
+        text: widget.theme.title,
+        style: const TextStyle(fontSize: 16, height: 1.25),
+      ),
+      textDirection: TextDirection.ltr,
+      textScaler: MediaQuery.textScalerOf(context),
+    )..layout(maxWidth: width.clamp(120.0, 2000.0));
+    return (painter.height + 28).clamp(64.0, 240.0);
+  }
+
   @override
   Widget build(BuildContext context) {
     final t = EssayStrings(context.watch<LocaleCubit>().state);
@@ -200,15 +214,12 @@ class _EssayEditorViewState extends State<_EssayEditorView> {
           child: Scaffold(
             backgroundColor: colors.background,
             appBar: AppBar(
-              // Tall enough for the title to wrap up to 3 lines instead of
-              // being cut short with "..." -- a real essay theme title is
-              // often a full sentence, and truncating it here was the only
-              // place in the app it was ever shown in full.
-              toolbarHeight: 88,
+              // The theme is a full sentence: show all of it, growing the bar
+              // to the lines it needs (width left after back, "Ver proposta"
+              // and the menu).
+              toolbarHeight: _titleBarHeight(context),
               title: Text(
                 widget.theme.title,
-                maxLines: 3,
-                overflow: TextOverflow.ellipsis,
                 style: const TextStyle(fontSize: 16, height: 1.25),
               ),
               // No custom leading: the default back button already goes

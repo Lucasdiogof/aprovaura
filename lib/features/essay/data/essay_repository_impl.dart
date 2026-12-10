@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:aura/core/error/failures.dart';
 import 'package:aura/core/error/result.dart';
@@ -9,6 +10,34 @@ import 'package:aura/features/essay/domain/entities/essay_evaluation.dart';
 import 'package:aura/features/essay/domain/entities/essay_theme.dart';
 import 'package:aura/features/essay/domain/entities/essay_theme_summary.dart';
 import 'package:aura/features/essay/domain/repositories/essay_repository.dart';
+
+/// Makes any typed or pasted text storable in Postgres text / JSON: drops NUL
+/// and other control characters (keeping line breaks and tabs) and unpaired
+/// UTF-16 surrogates. Visible characters are never touched.
+String sanitizeEssayText(String input) {
+  final out = StringBuffer();
+  final units = input.codeUnits;
+  for (var i = 0; i < units.length; i++) {
+    final u = units[i];
+    if (u == 0x09 || u == 0x0A || u == 0x0D) {
+      out.writeCharCode(u);
+    } else if (u < 0x20 || (u >= 0x7F && u <= 0x9F)) {
+      continue;
+    } else if (u >= 0xD800 && u <= 0xDBFF) {
+      if (i + 1 < units.length &&
+          units[i + 1] >= 0xDC00 &&
+          units[i + 1] <= 0xDFFF) {
+        out.writeCharCode(u);
+        out.writeCharCode(units[++i]);
+      }
+    } else if (u >= 0xDC00 && u <= 0xDFFF) {
+      continue;
+    } else {
+      out.writeCharCode(u);
+    }
+  }
+  return out.toString();
+}
 
 class EssayRepositoryImpl implements EssayRepository {
   EssayRepositoryImpl(this._client, this._localeCubit);
@@ -82,15 +111,39 @@ class EssayRepositoryImpl implements EssayRepository {
 
   @override
   Future<Result<DateTime?>> saveDraft(String themeId, String body) async {
-    try {
+    Future<Result<DateTime?>> call() async {
       final updatedAt = await _client.rpc<String?>(
         'save_essay_draft',
-        params: {'p_theme_id': themeId, 'p_body': body},
+        // Anything can be typed or pasted; Postgres text cannot hold NUL etc.
+        params: {
+          'p_theme_id': themeId,
+          'p_body': body.replaceAll('\u0000', ''),
+        },
       );
       return Success(updatedAt == null ? null : DateTime.parse(updatedAt));
-    } on PostgrestException {
+    }
+
+    try {
+      try {
+        return await call();
+      } on PostgrestException catch (e) {
+        // Expired token: the rpc runs as anon and the function refuses it.
+        // Renew the session once and try again before giving up.
+        final expired =
+            e.code == 'PGRST301' ||
+            e.message.contains('JWT') ||
+            e.message.contains('not authenticated');
+        if (!expired) rethrow;
+        await _client.auth.refreshSession();
+        return await call();
+      }
+    } on PostgrestException catch (e) {
+      debugPrint(
+        '[essay-save] Postgrest code=${e.code} msg=${e.message} details=${e.details}',
+      );
       return Error(ServerFailure());
-    } catch (_) {
+    } catch (e, st) {
+      debugPrint('[essay-save] ${e.runtimeType}: $e $st');
       return Error(UnexpectedFailure());
     }
   }
