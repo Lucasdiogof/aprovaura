@@ -179,11 +179,13 @@ def cmd_ingest_review(lote):
         for r in read_jsonl(f):
             q = qs.get(r["id"])
             if not q or q["estado"] != "em_revisao" or not q.get("resolucao_ok"): continue
-            q["revisao"] = {k: r.get(k) for k in ("parecer", "qualidade_explicacao", "distratores", "fonte_verificada", "fonte_nota", "motivos")}
+            q["revisao"] = {k: r.get(k) for k in ("parecer", "qualidade_explicacao", "distratores", "fonte_verificada", "fonte_nota", "motivos", "enunciado_completo")}
             p = r.get("parecer"); mot = r.get("motivos") or []
             if p != "aprovado": rejeitar(q, "revisao_pedagogica", [f"{p}:" + "; ".join(mot)[:200]]); cont["rejeitada"] += 1; continue
             if (r.get("qualidade_explicacao") or 0) < 3 or r.get("distratores") == "fracos":
                 rejeitar(q, "revisao_pedagogica", "explicacao_ou_distratores_abaixo_do_minimo"); cont["rejeitada"] += 1; continue
+            if any(a.startswith("enunciado_curto:") for a in q.get("avisos", [])) and r.get("enunciado_completo") is not True:
+                rejeitar(q, "revisao_pedagogica", "enunciado_curto_sem_confirmacao_de_completude"); cont["rejeitada"] += 1; continue
             normativa = q["materia"] in qc.NORMATIVAS
             web_ok = any(x.get("fonte_verificada") is True for x in rf.get(q["id"], []))
             if web_ok and r.get("fonte_verificada") is not True: q["revisao"]["fonte_verificada"] = True; q["revisao"]["fonte_nota"] = "[verificação web posterior] " + str((rf[q["id"]][-1].get("nota") or ""))[:200]
@@ -216,6 +218,7 @@ def cmd_export_sql(lote):
     import embaralhar  # visão exportada: alternativas embaralhadas por código (ver embaralhar.py); o estado do pipeline não muda
     for q in sorted((embaralhar.aplicar(x) for x in qs), key=lambda x: x["id"]):
         prov = {"origin": q["origem"], "refs": q.get("referencias", []), "ordem_original": q.get("ordem_original"), "embaralhada": q.get("embaralhada", False)}
+        if q["origem"] == "licenciada_aberta": prov.update(q["fonte_licenciada"])  # proveniência exigida pela constraint de staging
         out.append("insert into content_question_staging (batch_id, source_key, subject, topic_key, categories, locale, prompt, options, correct_index, explanation, difficulty, provenance, validation_state, reference_date, expires_at) "
                    f"select b.id, {sql_str(q['id'])}, {sql_str(q['materia'])}, {sql_str(q['topico'])}, {sql_arr(q['categorias'])}, {sql_str(q.get('idioma', 'pt-BR'))}, {sql_str(q['enunciado'])}, {sql_arr(q['alternativas'])}, {q['gabarito']}, {sql_str(q['explicacao'])}, {sql_str(q['dificuldade'])}, {sql_str(json.dumps(prov, ensure_ascii=False))}::jsonb, 'publicavel', "
                    f"{sql_str(q['data_referencia']) + '::date' if q.get('data_referencia') else 'null'}, {sql_str(q['expira_em']) + '::date' if q.get('expira_em') else 'null'} from content_batches b where b.code = {sql_str(lote)} on conflict (batch_id, source_key) do nothing;")
