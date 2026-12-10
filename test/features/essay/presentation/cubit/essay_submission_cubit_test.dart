@@ -110,9 +110,7 @@ void main() {
       stubStatuses([_submission(EssaySubmissionStatus.submitted)]);
       when(() => repository.requestEvaluation('s1')).thenAnswer(
         (_) async => const Error(
-          EssayEvaluationFailureWrapper(
-            EssayEvaluationFailure.tooFrequent,
-          ),
+          EssayEvaluationFailureWrapper(EssayEvaluationFailure.tooFrequent),
         ),
       );
 

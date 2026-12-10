@@ -125,9 +125,7 @@ void main() {
       stub(EssaySubmissionStatus.submitted);
       when(() => repository.requestEvaluation('s1')).thenAnswer(
         (_) async => const Error(
-          EssayEvaluationFailureWrapper(
-            EssayEvaluationFailure.tooFrequent,
-          ),
+          EssayEvaluationFailureWrapper(EssayEvaluationFailure.tooFrequent),
         ),
       );
       await tester.pumpApp(const EssaySubmissionPage(submissionId: 's1'));
@@ -137,10 +135,7 @@ void main() {
       await tester.pump();
       await tester.pump();
 
-      expect(
-        find.textContaining('Aguarde alguns instantes'),
-        findsOneWidget,
-      );
+      expect(find.textContaining('Aguarde alguns instantes'), findsOneWidget);
       // Nothing about quotas, providers or API keys reaches the screen.
       expect(find.textContaining('Gemini'), findsNothing);
       expect(find.text('Tentar corrigir de novo'), findsOneWidget);
