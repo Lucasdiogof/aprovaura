@@ -191,41 +191,20 @@ void main() {
     const doc = PendingLegal(kind: 'terms', version: '2027-01-01');
 
     test(
-      'servidor exige reaceite: gate legalRequired, antes do paywall; aceitar libera',
+      'documento pendente não barra mais o app (tela de aceite removida)',
       () async {
         final repo = _Repo(const Success(_blocked))..legal = [doc];
         final c = AccessCubit(repo, version: '1.1.0');
         await c.refresh(force: true);
-        expect(c.gate, AccessGate.legalRequired);
-        expect(await c.acceptLegal(), isTrue);
         expect(c.gate, AccessGate.paywall);
+        final open = AccessCubit(
+          _Repo(const Success(_allowed))..legal = [doc],
+          version: '1.1.0',
+        );
+        await open.refresh(force: true);
+        expect(open.gate, AccessGate.open);
       },
     );
-
-    test(
-      'falha ao consultar (null) NUNCA bloqueia e mantém o que já se sabia',
-      () async {
-        final repo = _Repo(const Success(_allowed))..legal = null;
-        final c = AccessCubit(repo, version: '1.1.0');
-        await c.refresh(force: true);
-        expect(c.gate, AccessGate.open);
-        repo.legal = [doc];
-        await c.refresh(force: true);
-        repo.legal = null;
-        await c.refresh(force: true);
-        expect(c.gate, AccessGate.legalRequired);
-      },
-    );
-
-    test('aceite que falha mantém a tela de aceite', () async {
-      final repo = _Repo(const Success(_allowed))
-        ..legal = [doc]
-        ..acceptOk = false;
-      final c = AccessCubit(repo, version: '1.1.0');
-      await c.refresh(force: true);
-      expect(await c.acceptLegal(), isFalse);
-      expect(c.gate, AccessGate.legalRequired);
-    });
 
     test('exigir conexão tem precedência e não consulta documentos', () async {
       final repo = _Repo(const Success(AccessStatus.connectionRequired))

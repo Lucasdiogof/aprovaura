@@ -219,11 +219,22 @@ void registerSupabaseDependencies() {
 void wireAccessSupport() {
   final cubit = sl<AccessCubit>();
   onPremiumRequired = () => unawaited(cubit.refresh(force: true));
-  // E-mail sem prova: sai da conta e o login retoma pelo código de 6 dígitos.
-  onEmailUnverified = () => unawaited(() async {
-    await sl<AuthRepository>().signOut();
-    appRouter.go('/login');
-  }());
+  // E-mail sem prova: sai da conta e leva à confirmação por código de 6 dígitos.
+  // Várias requisições podem falhar com 403 ao mesmo tempo: só a primeira age.
+  var leavingForEmailProof = false;
+  onEmailUnverified = () {
+    if (leavingForEmailProof) return;
+    leavingForEmailProof = true;
+    final email = sl<SupabaseClient>().auth.currentUser?.email;
+    unawaited(() async {
+      await sl<AuthRepository>().signOut();
+      appRouter.go(
+        email == null ? '/login' : '/confirmar-email',
+        extra: email == null ? null : (email, false),
+      );
+      leavingForEmailProof = false;
+    }());
+  };
   sl<ConnectionMonitor>().onReconnect(() => cubit.refresh(force: true));
   // Atividade feita dentro de uma autorização válida e adiada pelo 402 (fila
   // intacta) é enviada assim que o acesso reabre — nunca antes, nunca perdida.

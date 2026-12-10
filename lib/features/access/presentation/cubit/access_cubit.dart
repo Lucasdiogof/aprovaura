@@ -200,7 +200,6 @@ class AccessCubit extends Cubit<AccessState> {
     if (updateRequired) return AccessGate.updateRequired;
     if (state.status.needsConnection) return AccessGate.connectionRequired;
     if (state.signupPending) return AccessGate.signupRequired;
-    if (state.legalPending.isNotEmpty) return AccessGate.legalRequired;
     if (state.status.isBlocked) return AccessGate.paywall;
     return AccessGate.open;
   }
