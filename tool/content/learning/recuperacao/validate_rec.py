@@ -21,7 +21,9 @@ sys.path.insert(0, L)
 from build_theory_seed import plain_words  # noqa: E402
 from import_theory import META  # noqa: E402
 
-ACOES = {"fundir", "descartar", "reclassificar", "mapear", "receber_fusao", "recuperar"}
+ACOES = {"fundir", "descartar", "reclassificar", "mapear", "receber_fusao", "recuperar", "nova"}  # nova = ficha inedita (lote aditivo)
+NOVA_ARQ = {}  # source_id de ficha nova -> arquivos que a declaram (unicidade)
+SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 APOSENTA = {"fundir", "descartar"}
 ESTADOS = {"rascunho", "revisada_ia", "revisao_humana_pendente"}  # 'aprovada' so por humano, fora deste pipeline
 ETAPAS = {"ia_rodada_1", "ia_rodada_2", "humana"}
@@ -62,8 +64,13 @@ def load_lote(d):
         if f and f.get("body_md_arquivo"):
             mp = os.path.join(d, f["body_md_arquivo"])
             r["_body"] = open(mp, encoding="utf-8").read() if os.path.exists(mp) else None
+        if r.get("acao") == "nova": NOVA_ARQ.setdefault(r.get("source_id"), []).append(r["_arquivo"])
         out[r.get("source_id")] = r
     return out
+
+
+def catalogo():
+    return {n["id"]: n for n in rd(os.path.join(L, "out", "catalog_nodes_cache.json"))}
 
 
 def math_spans(md):
@@ -109,13 +116,20 @@ def jacc(a, b):
 def check(recs, seed):
     """recs: {sid: rec} (todos os lotes); seed: {sid: registro} (base). Devolve (erros, avisos)."""
     E, W = [], []
+    cat = catalogo(); slugs_novos = {}
+    slugs_seed = {x.get("slug"): s_ for s_, x in seed.items()}
     for sid, r in recs.items():
         p = f"{r.get('_arquivo', sid)}"
         for k in ("schema", "lote", "source_id", "acao", "motivo", "procedencia", "revisao", "log"):
             if r.get(k) in (None, "", []): E.append(f"{p}: falta {k}")
         if r.get("schema") != "rec/1": E.append(f"{p}: schema deve ser rec/1")
         if r.get("acao") not in ACOES: E.append(f"{p}: acao invalida {r.get('acao')}")
-        if sid not in seed: E.append(f"{p}: source_id fora do seed")
+        nova = r.get("acao") == "nova"
+        if nova:
+            if sid in seed: E.append(f"{p}: ficha nova reutiliza source_id existente {sid}")
+            if len(set(NOVA_ARQ.get(sid, []))) > 1: E.append(f"{p}: source_id novo declarado em mais de um arquivo {NOVA_ARQ[sid]}")
+            if r.get("lote") in ("R0", "R1", "R2", "R3", "R4", "R5"): E.append(f"{p}: ficha nova deve usar lote proprio (R6, R7, ...), nao {r.get('lote')}")
+        elif sid not in seed: E.append(f"{p}: source_id fora do seed")
         rv, pr = r.get("revisao") or {}, r.get("procedencia") or {}
         if rv.get("humana") is not False and rv.get("humana_por") is None:
             E.append(f"{p}: revisao.humana so pode ser true com humana_por/humana_em preenchidos por pessoa")
@@ -125,6 +139,19 @@ def check(recs, seed):
             if not DATA.match(str(ev.get("data", ""))) or ev.get("etapa") not in ETAPAS or not ev.get("evento"):
                 E.append(f"{p}: evento de log incompleto {ev}")
         a, alvo = r.get("acao"), r.get("alvo")
+        if nova:
+            f0 = r.get("ficha") or {}
+            for k in ("slug", "subject", "title", "kind", "level", "categories", "catalog_node_id"):
+                if not f0.get(k): E.append(f"{p}: ficha nova sem {k}")
+            if f0.get("slug") and not SLUG.match(f0["slug"]): E.append(f"{p}: slug invalido {f0['slug']!r}")
+            if f0.get("slug") in slugs_seed: E.append(f"{p}: slug duplicado com {slugs_seed[f0['slug']]}")
+            elif f0.get("slug"):
+                if f0["slug"] in slugs_novos and slugs_novos[f0["slug"]] != sid: E.append(f"{p}: slug duplicado com ficha nova {slugs_novos[f0['slug']]}")
+                slugs_novos[f0["slug"]] = sid
+            nd = cat.get(f0.get("catalog_node_id"))
+            if f0.get("catalog_node_id") and not nd: E.append(f"{p}: catalog_node_id inexistente no catalogo")
+            elif nd and nd["subject"] != f0.get("subject"): E.append(f"{p}: materia {f0.get('subject')} difere da do no ({nd['subject']})")
+            if set(f0.get("categories") or []) - {"enem", "vestibular", "concurso"}: E.append(f"{p}: categories invalidas {f0.get('categories')}")
         if a in APOSENTA:
             if r.get("ficha"): E.append(f"{p}: ficha aposentada nao deve trazer conteudo")
             if rv.get("estado") != "aposentada": E.append(f"{p}: revisao.estado deve ser 'aposentada'")

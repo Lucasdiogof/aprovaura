@@ -24,7 +24,7 @@ sys.path.insert(0, L)
 sys.path.insert(0, HERE)
 from build_theory_seed import plain_words  # noqa: E402
 from import_theory import validate  # noqa: E402
-from validate_rec import APOSENTA, base_seed, check, load_lote  # noqa: E402
+from validate_rec import APOSENTA, NOVA_ARQ, base_seed, catalogo, check, load_lote  # noqa: E402
 
 OUT = os.path.join(L, "out", "theory_seed_recuperado.json")
 OUT_AP = os.path.join(L, "out", "rec_aposentadas.json")
@@ -60,13 +60,27 @@ def aplicar(base, r):
     return x
 
 
-def build():
+def base_nova(r, cat):
+    """Registro-base de uma ficha inedita (mesmos campos do seed); aplicar() sobrepoe titulo, corpo e referencias."""
+    f = r["ficha"]; nd = cat[f["catalog_node_id"]]
+    return {"source_id": r["source_id"], "slug": f["slug"], "subject": f["subject"], "kind": f["kind"], "level": f["level"],
+            "level_assumed": False, "title": f["title"], "body_md": "", "locale": "pt-BR", "categories": f["categories"], "references": [],
+            "reference_date": None, "reference_date_assumed": False, "expires_at": f.get("expires_at"), "expiry_policy": f.get("expiry_policy"),
+            "read_minutes": 1, "word_count": 0, "catalog_node_id": f["catalog_node_id"], "node_title": f.get("node_title") or nd["title"],
+            "node_kind": "folha", "node_is_root": nd.get("parent_id") is None, "node_children": 0, "node_match": "ficha nova (lote aditivo)",
+            "topic_key": f.get("topic_key"), "lote": r["lote"], "published": False, "review_state": "rascunho",
+            "requires_human_review": True, "publishability": "revisao_humana_pendente", "publishability_reasons": [], "review": {}}
+
+
+def build(extra_dirs=()):
     seed = base_seed()
+    NOVA_ARQ.clear()
     recs = {}
     # R5 (estrutura) primeiro: as rodadas seguintes partem da versão do R5 e prevalecem
     for d in sorted(os.listdir(HERE), key=lambda x: (x != "R5", x)):
         if d.startswith("R") and os.path.isdir(os.path.join(HERE, d)):
             recs.update(load_lote(os.path.join(HERE, d)))
+    for d in extra_dirs: recs.update(load_lote(d))
     E, W = check(recs, seed)
     if E:
         print(f"validate_rec: {len(E)} erros; nada foi escrito")
@@ -77,7 +91,11 @@ def build():
     fora = {a["source_id"] for a in apos}
     order = [x["source_id"] for x in json.load(open(os.path.join(L, "out", "theory_seed.json"), encoding="utf-8"))]
     items = [aplicar(seed[s], recs[s]) if s in recs and recs[s].get("ficha") else seed[s] for s in order if s not in fora]
-    assert len(items) == len(order) - len(fora) and len({x["source_id"] for x in items}) == len(items)
+    cat = catalogo()
+    novas = sorted(s_ for s_, r in recs.items() if r["acao"] == "nova")
+    items += [aplicar(base_nova(recs[s_], cat), recs[s_]) for s_ in novas]
+    assert len(items) == len(order) - len(fora) + len(novas) and len({x["source_id"] for x in items}) == len(items)
+    assert len({x["slug"] for x in items}) == len(items), "slug duplicado no seed recuperado"
     assert not any(x.get("review_state") == "aprovada" or x.get("published") for x in items)
     errs = validate(items, False)
     return items, apos, E, W, errs, recs

@@ -39,6 +39,7 @@ Ver `modelos/modelo_trilha.json`: `slug`, `title`, `description`, `objectives[]`
 ## 7. Comandos (a partir de `tool/content/learning`)
 ```powershell
 python recuperacao/validate_rec.py            # valida todos os lotes (R5 carrega primeiro; lotes seguintes prevalecem)
+python recuperacao/test_nova_ficha.py         # teste do lote aditivo (ficha inédita)
 python recuperacao/build_recovered_seed.py    # gera out/theory_seed_recuperado.json + rec_aposentadas.json (idempotente)
 python trails/inventario.py; python trails/build.py; python trails/validate.py   # trilhas (religa aposentadas)
 python import_theory.py [--input <seed.json>]   # validação (padrão: seed recuperado)
@@ -49,11 +50,14 @@ python report_retencao.py; python report_cobertura.py; python expansao/painel.py
 ```
 `apply_to_db.py --apply` **falha (exit 3)** se uma trilha cita ficha inexistente; `--allow-missing-refs` só registra. Use `127.0.0.1` (não `localhost`) no Docker/Windows.
 
-## 8. Novo lote sem sobrescrever
-1. Crie `recuperacao/<lote>/<source_id>.json` (um arquivo por ficha; nunca edite o seed gerado à mão). Pastas `R*` são carregadas com **R5 primeiro** e as demais em ordem alfabética; o último a definir um `source_id` prevalece, então use um lote novo (`R6`, …) só para fichas que devem sobrepor as anteriores.
-2. Fichas **novas**: `source_id` inédito (prefixo do lote), `slug` único, nó real; adicione-as ao catálogo editorial/spec de trilhas se entrarem em etapas.
-3. `validate_rec.py` → `build_recovered_seed.py` → `import_theory.py` (0 erros) → relatórios.
-4. Nunca reutilize `source_id`; para descartar, use ação `fundir`/`descartar` com alvo (vai para `rec_aposentadas.json`).
+## 8. Lotes: recuperar fichas existentes e adicionar fichas inéditas (testado)
+Cada ficha é um par `recuperacao/<lote>/<source_id>.json` (formato `rec/1`) + `<source_id>.md` (corpo). **Nunca edite o seed gerado nem `theory_seed.json`**; o `build_recovered_seed.py` produz `out/theory_seed_recuperado.json` a partir do inventário original + lotes.
+- Ordem de carga: **R5 primeiro**, depois as demais pastas `R*` em ordem alfabética (R0…R4, R6, R7, …). Para o mesmo `source_id`, o último prevalece (precedência existente preservada).
+- **Recuperar ficha existente** (`acao`: `recuperar|reclassificar|mapear|receber_fusao|fundir|descartar`): o `source_id` precisa existir no inventário original.
+- **Ficha inédita** (`acao: "nova"`): use uma pasta de lote **nova** (`R6`, `R7`, …; `R0`–`R5` são reservados). Campos obrigatórios em `ficha`: `slug` (minúsculas e hífens, único em todo o seed e entre as novas), `subject`, `title`, `kind`, `level`, `categories` (`enem|vestibular|concurso`), `catalog_node_id` (id real em `out/catalog_nodes_cache.json`, e a `subject` tem de ser a do nó), `body_md_arquivo`, `references[]` com `verificacao` (`data`, `situacao`) além do restante de `rec/1` (`procedencia`, `revisao`, `log`; estado máximo `revisao_humana_pendente`, nunca `aprovada`). O `source_id` tem de ser inédito (use prefixo do lote, ex. `N6-matematica-0001`) e declarado em um único arquivo. O build acrescenta as novas ao final do seed (ordenadas por `source_id`), com `published=false` e `requires_human_review=true`; o inventário original não é alterado.
+- Validações automáticas (`validate_rec.py`): unicidade de `source_id` e de `slug`, vínculo com o nó e a matéria, categorias, referências verificáveis, Markdown/LaTeX balanceado, termos suspeitos, similaridade, estados editoriais.
+- Procedimento: criar os arquivos → `python recuperacao/validate_rec.py` (0 erros) → `python recuperacao/build_recovered_seed.py` → `python import_theory.py` → `trails/build.py` (se a ficha entrar em etapa, cite o `source_id` em `sheet_source_ids`) → relatórios.
+- Teste automatizado do fluxo: `python recuperacao/test_nova_ficha.py` (ficha inédita aparece no seed gerado; 8 recusas; idempotência; inventário intacto). Teste do importador em banco descartável: `test_apply_to_db.py` (exige `LEARN_DB_URL` local, ver docstring).
 
 ## 9. Traduções EN/ES (depois do original consolidado)
 Preencha `translations.en|es` com `title` e `body_md` completos; mesmas seções e mesmo LaTeX; legislação brasileira identificada como brasileira (nome oficial em PT entre parênteses); EN: decimal com ponto (conferir valores), ES: vírgula (D5). Validar: `import_theory.py` (HTML, `$`, meta-texto) e conferir `trad()` do `painel.py` (só conta ficha com título **e** corpo). Trilhas: traduzir título, descrição, objetivos e cada etapa.

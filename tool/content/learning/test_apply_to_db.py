@@ -19,8 +19,20 @@ assert urlparse(URL).hostname in ("localhost", "127.0.0.1"), "so banco local des
 U = "7e000000-0000-0000-0000-000000000001"
 
 
+def _tracks_com_ref_ausente():
+    """Copia das trilhas com uma referencia a ficha inexistente (o seed atual religa tudo e ficaria sem ausentes)."""
+    import json, tempfile
+    d = json.load(open(os.path.join(HERE, "trails", "out", "tracks_seed.json"), encoding="utf-8"))
+    d["tracks"][0]["steps"][0].setdefault("sheet_source_ids", []).append("INEXISTENTE-TESTE-999")
+    f = os.path.join(tempfile.mkdtemp(), "tracks.json"); json.dump(d, open(f, "w", encoding="utf-8"), ensure_ascii=False)
+    return f
+
+
+TRACKS = _tracks_com_ref_ausente()
+
+
 def run(*args, rc=0):
-    r = subprocess.run([sys.executable, os.path.join(HERE, "apply_to_db.py"), *args], capture_output=True, text=True, encoding="utf-8")
+    r = subprocess.run([sys.executable, os.path.join(HERE, "apply_to_db.py"), "--tracks", TRACKS, *args], capture_output=True, text=True, encoding="utf-8")
     assert r.returncode == rc, r.stdout + r.stderr
     assert URL not in r.stdout + r.stderr, "URL vazou na saida"
     return r.stdout
@@ -47,14 +59,14 @@ with psycopg.connect(URL, autocommit=True) as c:
     n_sheets, n_pub, n_tracks, n_tpub = c.execute(
         "select (select count(*) from theory_sheets where source_id not like 'PERF%'), (select count(*) from theory_sheets where source_id not like 'PERF%' and published),"
         " (select count(*) from learning_tracks where slug not like 'perf%'), (select count(*) from learning_tracks where slug not like 'perf%' and published)").fetchone()
-    assert (n_sheets, n_pub, n_tracks, n_tpub) == (70, 0, 14, 0), (n_sheets, n_pub, n_tracks, n_tpub)
+    assert (n_sheets, n_pub, n_tracks, n_tpub) == (223, 0, 14, 0), (n_sheets, n_pub, n_tracks, n_tpub)
     assert c.execute("select count(*) from theory_sheets where source_id not like 'PERF%' and refs @> '[{}]' and jsonb_array_length(refs) > 0"
-                     " and not exists (select 1 from jsonb_array_elements(refs) r where r ? 'fonte' or r ? 'citacao')").fetchone()[0] == 70, "refs mapeadas"
+                     " and not exists (select 1 from jsonb_array_elements(refs) r where r ? 'fonte' or r ? 'citacao')").fetchone()[0] == 223, "refs mapeadas"
     # admin aprova e publica as fichas de 1 trilha completa (D3) e a trilha; aluno le, favorita, abre e conclui marco
     tid = c.execute("select t.id from learning_tracks t where t.slug not like 'perf%' and exists (select 1 from learning_track_steps s where s.track_id = t.id"
                     " and s.kind = 'mixed') and not exists (select 1 from learning_track_steps s where s.track_id = t.id and s.kind = 'mixed'"
                     " and not exists (select 1 from learning_track_step_sheets ss where ss.step_id = s.id)) order by t.slug limit 1").fetchone()[0]
-    c.execute("update theory_sheets set review_state = 'aprovada', published = true where id in (select ss.sheet_id from learning_track_step_sheets ss"
+    c.execute("update theory_sheets set review_state = 'aprovada', requires_human_review = false, published = true where id in (select ss.sheet_id from learning_track_step_sheets ss"
               " join learning_track_steps s on s.id = ss.step_id where s.track_id = %s)", (tid,))
     sid, step = c.execute("select ss.sheet_id, s.id from learning_track_steps s join learning_track_step_sheets ss on ss.step_id = s.id"
                           " where s.track_id = %s order by s.position limit 1", (tid,)).fetchone()
@@ -80,5 +92,5 @@ with psycopg.connect(URL, autocommit=True) as c:
                      " + (select count(*) from user_track_step_progress where user_id = %s and theory_done_at is not null)", (U, U, U, U)).fetchone()[0] == 4, "progresso perdido"
     assert c.execute("select published from theory_sheets where id = %s", (sid,)).fetchone()[0], "reimportar despublicou"
     assert c.execute("select published and status = 'publicada' from learning_tracks where id = %s", (tid,)).fetchone()[0], "reimportar mexeu no status da trilha"
-    print(f"OK: 70 fichas e 14 trilhas nao publicadas; dry-run nao grava; --apply com referencia ausente recusado (exit 3); reimportacao idempotente"
+    print(f"OK: 223 fichas e 14 trilhas nao publicadas; dry-run nao grava; --apply com referencia ausente recusado (exit 3); reimportacao idempotente"
           f" sem regravar linhas ({len(s1[1])} etapas, {s1[2]} vinculos), trilha publicada completa (D3) e progresso preservados")
