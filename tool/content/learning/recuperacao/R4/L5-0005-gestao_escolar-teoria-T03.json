@@ -1,0 +1,120 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-gestao_escolar-teoria-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão (conteúdo e referências), atendimento aos itens verificar_fonte e expansão até a estrutura mínima",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-gestao_escolar-teoria-T03.md",
+  "references": [
+   {
+    "source": "Constituição Federal de 1988 (texto compilado, Planalto)",
+    "citation": "CF/88, art. 212, caput e § 5º; art. 212-A, I a V e XI",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "conferidos no texto compilado: art. 212 caput (18%/25%) e § 5º (salário-educação, redação EC 53/2006); art. 212-A XI (70%, excluída alínea c do V; 15% de capital da alínea b)."
+    }
+   },
+   {
+    "source": "Emenda Constitucional 108, de 26 de agosto de 2020",
+    "citation": "art. 1º (art. 212-A, I a V, XI); art. 2º (ADCT, art. 60: cronograma 12-15-17-19-21-23%); art. 4º (efeitos financeiros a partir de 1º/1/2021)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc108.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc108.htm"
+     ],
+     "nota": "conferido no Planalto: complementação mínima de 23% (10 VAAF; 10,5 VAAT; 2,5 VAAR) e cronograma anual a partir de 2021."
+    }
+   },
+   {
+    "source": "Emenda Constitucional 135, de 20 de dezembro de 2024",
+    "citation": "art. 212-A, XIV (2025: até 10% de cada modalidade da complementação para fomento de tempo integral) e XV (a partir de 2026: mínimo de 4% dos fundos para matrículas em tempo integral)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc135.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc135.htm"
+     ],
+     "nota": "redação dos incisos XIV e XV conferida no Planalto."
+    }
+   },
+   {
+    "source": "Lei 14.113/2020 (Fundeb), texto compilado",
+    "citation": "arts. 1º, 3º, 4º (§ 3º), 5º, 26, 27 e 41",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14113.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14113.htm"
+     ],
+     "nota": "conferidos no Planalto: art. 3º (20%; inciso X incluído pela LC 227/2026 - IBS), art. 5º (23%: 10/10,5/2,5), art. 26 (70%, excluído VAAR), art. 27 (15% VAAT capital), art. 41 (cronograma 12% a 23%). Data exata da lei não conferida (só o número/ano)."
+    }
+   },
+   {
+    "source": "LDB (Lei 9.394/1996), texto compilado",
+    "citation": "arts. 69 (caput), 70 (I a IX) e 71 (I a VI)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9394.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l9394.htm"
+     ],
+     "nota": "conferidos no Planalto; art. 70, IX incluído pela Lei 14.560/2023; versão do art. 70, VI dada pela MP 1.303/2025 aparece com vigência encerrada."
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L5-0005-gestao_escolar-teoria-T03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "verificar_fonte atendido: complementação da União (CF art. 212-A, V; Lei 14.113 art. 5º) e cronograma (ADCT art. 60 pela EC 108; Lei 14.113 art. 41): 23% atingidos em 2026",
+   "70% para remuneração esclarecido: exclui a parcela VAAR (art. 212-A, XI; Lei 14.113 art. 26); 15% do VAAT para capital (art. 27)",
+   "acrescentados salário-educação (CF art. 212, § 5º), LDB art. 69 e lista completa dos arts. 70 e 71 (inclusive art. 70, IX da Lei 14.560/2023)",
+   "acrescentada EC 135/2024 (art. 212-A, XIV e XV: tempo integral)",
+   "referência à Meta 20 do PNE 2014 removida (PNE de 2014 vigorou até 31/12/2025; PNE atual, Lei 15.388/2026, não teve a meta de financiamento lida)",
+   "novas seções: Exemplo resolvido com contas conferidas (25% de R$ 400 mi = R$ 100 mi; 70% de R$ 84 mi = R$ 58,8 mi), Erros comuns, Em resumo"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G5 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana — perfil: jurídico (legislação educacional, vigência)",
+   "revisão humana — perfil: financiamento educacional (Fundeb, MDE)",
+   "efeitos da LC 227/2026 (IBS na cesta do Fundeb) não tratados no texto",
+   "meta de financiamento do PNE 2026 (Objetivo 17, Lei 15.388/2026) não lida; avaliar se deve entrar",
+   "revisão IA (rodada 2) não equivale a revisão humana; estado máximo revisao_humana_pendente"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "verificar_fonte respondido com artigos exatos; normas conferidas no Planalto; ficha expandida com exemplo numérico. revisão IA (rodada 2) não equivale a revisão humana; estado máximo revisao_humana_pendente."
+  }
+ ]
+}

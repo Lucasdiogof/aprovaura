@@ -1,0 +1,35 @@
+{
+ "schema": "rec/1",
+ "lote": "R5",
+ "source_id": "L2-gestao_lic-teo-03",
+ "acao": "descartar",
+ "alvo": "L6-0006-gestao_projetos-teoria-T02",
+ "secao_destino": "Exemplos resolvidos",
+ "motivo": "caminho crítico e EVM já cobertos pela T02 (seed final, 475 palavras); só referência de banca",
+ "aproveitado": "exemplo A-E (17 dias, folga 3), fórmula PERT",
+ "descartado": "definições de EVM (duplicadas)",
+ "ficha": null,
+ "procedencia": {
+  "origem": "L2-gestao_lic-teo-03",
+  "fundidas": [],
+  "mudancas": [
+   "aposentada; conteúdo útil levado a L6-0006-gestao_projetos-teoria-T02"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessao de recuperacao R5"
+ },
+ "revisao": {
+  "estado": "aposentada",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": []
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "descartar: caminho crítico e EVM já cobertos pela T02 (seed final, 475 palavras); só referência de banca"
+  }
+ ]
+}

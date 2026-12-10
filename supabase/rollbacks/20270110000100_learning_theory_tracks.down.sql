@@ -8,6 +8,8 @@
 -- ser apagado). Transacao unica: ou arquiva tudo ou nada.
 begin;
 drop function if exists admin_set_theory_review(uuid[], text, text, boolean);
+drop function if exists admin_set_learning_track_status(uuid, text, text);
+drop function if exists app_private.assert_learning_track_complete(uuid);
 drop function if exists content_upsert_learning_track(text, text, text, text[], text, text, boolean, int, jsonb, int, int, jsonb, jsonb);
 drop function if exists content_upsert_theory_sheet(text, text, uuid, text, text, text, text, jsonb, int, int, text, date, date, text, boolean, boolean, text[], jsonb, text);
 drop function if exists record_track_step_progress(uuid, text, text, text);

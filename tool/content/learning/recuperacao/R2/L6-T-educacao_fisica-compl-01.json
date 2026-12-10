@@ -1,0 +1,87 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L6-T-educacao_fisica-compl-01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2: completar referências (registro sem nenhuma) e estrutura exigida (3 erros comuns, dica de prova); conferir origem do hip hop e do breaking",
+ "ficha": {
+  "body_md_arquivo": "L6-T-educacao_fisica-compl-01.md",
+  "references": [
+   {
+    "source": "JACKSON, Ashawnta. The Rec Room Party Where Hip-Hop Was Born. JSTOR Daily, 11 ago. 2020 (atualizado em 3 dez. 2025)",
+    "citation": "Festa de 11/08/1973 em 1520 Sedgwick Avenue, Bronx; DJ Kool Herc isola e repete os breaks de discos de funk e soul (breakbeat)",
+    "url": "https://daily.jstor.org/the-rec-room-party-where-hip-hop-was-born",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://daily.jstor.org/the-rec-room-party-where-hip-hop-was-born"
+     ],
+     "nota": "página lida: data, local, Kool Herc e técnica do breakbeat conferidos; o texto não trata de breaking nem dos quatro elementos"
+    }
+   },
+   {
+    "source": "Comitê Olímpico Internacional, Olympics.com: What is Breaking? e From Bronx house party to Prince Charles: The evolution and unifying power of breaking",
+    "citation": "Breaking surge no South Bronx nos anos 1970; b-boy/b-girl vem de break (dança nos breaks instrumentais); Paris 2024 com eventos masculino e feminino em batalhas individuais",
+    "url": "https://olympics.com/en/sports/breaking",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://olympics.com/en/sports/breaking",
+      "https://olympics.com/en/news/breaking-dance-evolution-hip-hop-new-york-olympic-games-paris"
+     ],
+     "nota": "trechos conferidos nos resultados de busca; as páginas não responderam ao fetch (timeout) nesta data"
+    }
+   },
+   {
+    "source": "NPR, 50 years ago, teenagers partied in the Bronx and gave rise to hip-hop (11 jul. 2023)",
+    "citation": "Marco de 1973 no Bronx e ressalva de historiadores de que práticas semelhantes ocorriam em outras festas",
+    "url": "https://www.npr.org/2023/07/11/1186407223/50-years-ago-teenagers-partied-in-the-bronx-and-gave-rise-to-hip-hop",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.npr.org/2023/07/11/1186407223/50-years-ago-teenagers-partied-in-the-bronx-and-gave-rise-to-hip-hop"
+     ],
+     "nota": "fonte jornalística secundária; ressalva de Jay Quan vista em resultado de busca; página não abriu (timeout)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-educacao_fisica-compl-01",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "origem do hip hop precisada: Bronx, anos 1970, marco simbólico de agosto de 1973 (Kool Herc, breaks), com ressalva historiográfica",
+   "breaking: nome b-boy/b-girl, elementos técnicos e estreia olímpica em Paris 2024",
+   "terceiro exemplo resolvido (batalha não é briga) e erros comuns ampliados de 2 para 4 no formato erro, atração, correção",
+   "seção 'Dica de prova' nova; 3 referências com verificação"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Linguagens/Educação Física, danças)",
+   "quatro elementos do hip hop sem fonte institucional lida por inteiro (apenas consenso didático)",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "referências buscadas e conferidas por web; corpo ampliado; sem erro factual grave no texto anterior (hip hop anos 1970 confirmado)"
+  }
+ ]
+}

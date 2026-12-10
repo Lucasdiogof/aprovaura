@@ -2,13 +2,18 @@
 """Importa fichas (out/theory_seed_final.json) e trilhas (trails/out/tracks_seed.json) via RPCs de servico
 content_upsert_theory_sheet / content_upsert_learning_track.
 
-  LEARN_DB_URL=postgresql://... python apply_to_db.py [--apply] [--sheets X.json] [--tracks Y.json]
+  LEARN_DB_URL=postgresql://... python apply_to_db.py [--apply] [--allow-missing-refs] [--sheets X.json] [--tracks Y.json]
+  python apply_to_db.py --report   (so gera docs/learning/DEPENDENCIAS_TRILHAS.md + out/dependencias_trilhas.json; com
+                                    LEARN_DB_URL le o estado das fichas no banco, somente leitura)
 
 - DRY-RUN por padrao: sem LEARN_DB_URL so valida os arquivos; com LEARN_DB_URL executa tudo numa transacao e faz ROLLBACK
   (valida contra o banco real: nos, checks, pre-requisitos). --apply faz COMMIT.
 - Nunca publica: p_published vai sempre nulo (registro novo = false; existente mantem o que o admin decidiu).
   review_state/requires_human_review/status so sao enviados para registros NOVOS (reimportar nao rebaixa revisao humana).
 - Idempotente: fichas por source_id, trilhas por slug, etapas por posicao (ids estaveis: progresso dos alunos preservado).
+- Dependencias trilha->etapa->ficha: toda ficha referenciada por etapa precisa existir (no banco ou no seed importado).
+  Referencia ausente (ficha retida fora do seed final, ou source_id desconhecido) e listada uma a uma; com --apply FALHA
+  (exit 3, nada gravado), salvo --allow-missing-refs (grava e so registra: a etapa fica sem a ficha ate reimportar).
 - A URL do banco nunca e impressa. Use banco descartavel/homologacao; producao so com aprovacao do dono.
 """
 import json
@@ -30,11 +35,96 @@ def load(path):
     return json.load(open(path, encoding="utf-8"))
 
 
+ROOT = os.path.normpath(os.path.join(HERE, "..", "..", ".."))
+REPORT_MD = os.path.join(ROOT, "docs", "learning", "DEPENDENCIAS_TRILHAS.md")
+REPORT_JSON = os.path.join(HERE, "out", "dependencias_trilhas.json")
+
+
+def dependency_report(tracks, sheets, full, db):
+    """trilha -> etapa -> ficha com presenca e estado. db: {source_id: (slug, review_state, published)} (pode ser vazio).
+    Estado: 'publicada' (published; review_state ao lado), review_state do banco/seed, 'retida' (no inventario
+    out/theory_seed.json mas fora do seed importado e do banco) ou 'inexistente' (source_id desconhecido).
+    D3: etapa de topico (kind 'mixed') precisa de >= 1 ficha aprovada E publicada."""
+    seed = {s["source_id"]: s for s in sheets}
+    inv = {s["source_id"]: s for s in full}
+    out = []
+    for t in tracks:
+        steps = []
+        for st in t["steps"]:
+            refs_ = []
+            for sid in st.get("sheet_source_ids", []):
+                if sid in db:
+                    slug, rs, pub = db[sid]
+                    r = {"source_id": sid, "slug": slug, "present": True, "origin": "banco", "review_state": rs, "published": pub}
+                elif sid in seed:
+                    r = {"source_id": sid, "slug": seed[sid]["slug"], "present": True, "origin": "seed",
+                         "review_state": seed[sid]["review_state"], "published": False}
+                elif sid in inv:
+                    r = {"source_id": sid, "slug": inv[sid]["slug"], "present": False, "origin": "inventario",
+                         "review_state": inv[sid].get("review_state"), "published": False}
+                else:
+                    r = {"source_id": sid, "slug": None, "present": False, "origin": None, "review_state": None, "published": False}
+                r["state"] = ("publicada" if r["published"] else r["review_state"]) if r["present"] else ("retida" if r["origin"] else "inexistente")
+                refs_.append(r)
+            d3 = st["kind"] != "mixed" or any(r["published"] and r["review_state"] == "aprovada" for r in refs_)
+            steps.append({"position": st["position"], "kind": st["kind"], "title": st["title"], "d3_ok": d3, "sheets": refs_})
+        out.append({"slug": t["slug"], "title": t["title"], "category": t.get("category"), "d3_ok": bool(steps) and all(s["d3_ok"] for s in steps),
+                    "missing_refs": sum(not r["present"] for s in steps for r in s["sheets"]), "steps": steps})
+    return out
+
+
+def missing_refs(report):
+    return [(t["slug"], s["position"], r) for t in report for s in t["steps"] for r in s["sheets"] if not r["present"]]
+
+
+def write_report(report, source):
+    os.makedirs(os.path.dirname(REPORT_JSON), exist_ok=True)
+    with open(REPORT_JSON, "w", encoding="utf-8", newline="\n") as f:
+        json.dump({"source": source, "tracks": report}, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    refs_all = [r for t in report for s in t["steps"] for r in s["sheets"]]
+    by_state = {}
+    for r in refs_all:
+        by_state[r["state"]] = by_state.get(r["state"], 0) + 1
+    mixed = [s for t in report for s in t["steps"] if s["kind"] == "mixed"]
+    lines = ["# Dependências trilha → etapa → ficha", "",
+             "> Gerado por `python tool/content/learning/apply_to_db.py --report` (não editar à mão). Fonte do estado: " + source + ".", "",
+             "Estados: `publicada` (no banco e visível; revisão entre parênteses), `rascunho`/`revisada_ia`/`revisao_humana_pendente`/`aprovada` "
+             "(presente, não publicada), `retida` (está no inventário `out/theory_seed.json`, mas fora do seed importado e do banco: a etapa "
+             "fica **sem** essa ficha), `inexistente` (source_id desconhecido). D3 = toda etapa de tópico (`kind = mixed`) com ≥ 1 ficha "
+             "`aprovada` **e** publicada; só assim a trilha pode ser publicada (o banco recusa com PT409 `track_incomplete`).", "",
+             f"- Trilhas: {len(report)}; publicáveis pela D3: {sum(t['d3_ok'] for t in report)}",
+             f"- Etapas de tópico (mixed): {len(mixed)}; com teoria aprovada e publicada: {sum(s['d3_ok'] for s in mixed)}",
+             f"- Referências etapa→ficha: {len(refs_all)}; ausentes: {sum(not r['present'] for r in refs_all)}; por estado: "
+             + ", ".join(f"{k} {v}" for k, v in sorted(by_state.items())), "",
+             "| Trilha | D3 | Etapas mixed sem teoria aprovada publicada | Referências ausentes |", "|---|---|---|---|"]
+    for t in report:
+        miss = [str(s["position"]) for s in t["steps"] if not s["d3_ok"]]
+        lines.append(f"| `{t['slug']}` | {'ok' if t['d3_ok'] else 'incompleta'} | {', '.join(miss) or '—'} | {t['missing_refs']} |")
+    for t in report:
+        lines += ["", f"## `{t['slug']}` — {t['title']}", "", "| Etapa | Tipo | D3 | Ficha (source_id) | Estado |", "|---|---|---|---|---|"]
+        for s in t["steps"]:
+            rows = [(f"`{r['source_id']}`" + ("" if r["present"] else " **AUSENTE**"),
+                     r["state"] + (f" ({r['review_state']})" if r["state"] == "publicada" else "")) for r in s["sheets"]] or [("—", "—")]
+            for i, (cell, stt) in enumerate(rows):
+                first = i == 0
+                head = f"{s['position']}. {s['title']}" if first else ""
+                lines.append(f"| {head} | {s['kind'] if first else ''} | {('ok' if s['d3_ok'] else 'falta') if first else ''} | {cell} | {stt} |")
+    with open(REPORT_MD, "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(lines) + "\n")
+
+
+def db_states(cur, ids):
+    return {r[0]: (r[1], r[2], r[3]) for r in cur.execute(
+        "select source_id, slug, review_state, published from theory_sheets where source_id = any(%s)", (list(ids),))}
+
+
 def main():
     a = sys.argv[1:]
     sheets_path = a[a.index("--sheets") + 1] if "--sheets" in a else os.path.join(HERE, "out", "theory_seed_final.json")
     tracks_path = a[a.index("--tracks") + 1] if "--tracks" in a else os.path.join(HERE, "trails", "out", "tracks_seed.json")
     apply = "--apply" in a
+    allow_missing = "--allow-missing-refs" in a
     sheets = load(sheets_path)
     tracks = load(tracks_path)["tracks"]
 
@@ -43,9 +133,27 @@ def main():
     # slug por source_id: seed final + seed completo (ficha que ainda nao entrou liga sozinha numa reimportacao futura)
     slug_of = {s["source_id"]: s["slug"] for s in sheets}
     full = os.path.join(HERE, "out", "theory_seed.json")
-    if os.path.exists(full):
-        for s in load(full):
-            slug_of.setdefault(s["source_id"], s["slug"])
+    full = load(full) if os.path.exists(full) else []
+    for s in full:
+        slug_of.setdefault(s["source_id"], s["slug"])
+    ref_ids = {i for t in tracks for st in t["steps"] for i in st.get("sheet_source_ids", [])}
+    url = os.environ.get("LEARN_DB_URL")
+    if "--report" in a:
+        db, source = {}, "seed (`out/theory_seed_final.json` + inventário `out/theory_seed.json`), sem banco"
+        if url:
+            import psycopg  # noqa: PLC0415
+            try:
+                with psycopg.connect(url, autocommit=True) as conn:
+                    conn.execute("set default_transaction_read_only = on")
+                    db, source = db_states(conn.cursor(), ref_ids), "banco (somente leitura) + seed"
+            except psycopg.OperationalError as e:
+                print("falha ao conectar no banco:", type(e).__name__)
+                return 2
+        rep = dependency_report(tracks, sheets, full, db)
+        write_report(rep, source)
+        print(f"relatorio: {os.path.relpath(REPORT_MD, ROOT)} e {os.path.relpath(REPORT_JSON, ROOT)}; trilhas D3 ok "
+              f"{sum(t['d3_ok'] for t in rep)}/{len(rep)}; referencias ausentes {len(missing_refs(rep))}")
+        return 0
     imported = {s["source_id"] for s in sheets}
     unlinked = sorted({i for t in tracks for st in t["steps"] for i in st.get("sheet_source_ids", []) if i not in imported})
     for t in tracks:
@@ -54,12 +162,13 @@ def main():
     print(f"fichas: {len(sheets)} ({len({s['subject'] for s in sheets})} materias); trilhas: {len(tracks)}; "
           f"etapas: {sum(len(t['steps']) for t in tracks)}; vinculos ficha->etapa sem ficha importada: {len(unlinked)}")
     print(f"erros de validacao: {len(errs)}")
+    print(f"referencias etapa->ficha: {sum(len(st.get('sheet_source_ids', [])) for t in tracks for st in t['steps'])} "
+          f"({len(ref_ids)} fichas distintas); ausentes do seed importado: {len(unlinked)} (detalhe: apply_to_db.py --report)")
     for e in errs[:30]:
         print("  -", e)
     if errs:
         return 1
 
-    url = os.environ.get("LEARN_DB_URL")
     if not url:
         print("DRY-RUN sem banco (defina LEARN_DB_URL para validar contra o banco). Nada foi gravado.")
         return 0
@@ -73,6 +182,17 @@ def main():
         return 2
     with conn:
         cur = conn.cursor()
+        missing = missing_refs(dependency_report(tracks, sheets, full, db_states(cur, ref_ids)))
+        if missing:
+            print(f"REFERENCIAS A FICHAS AUSENTES: {len(missing)} (a etapa ficaria sem a ficha; nao sao ignoradas em silencio)")
+            for slug, pos, r in missing:
+                print(f"  - trilha {slug} etapa {pos}: {r['source_id']} ({r['state']})")
+            if apply and not allow_missing:
+                conn.rollback()
+                print("RECUSADO: --apply com referencias ausentes. Importe as fichas ou rode com --allow-missing-refs. Nada foi gravado.")
+                return 3
+            print("--allow-missing-refs: seguindo; as referencias acima ficam registradas como ausentes." if allow_missing
+                  else "DRY-RUN: com --apply isto falharia (exit 3) sem --allow-missing-refs.")
         old_sheets = {r[0] for r in cur.execute("select source_id from theory_sheets where source_id = any(%s)", ([s["source_id"] for s in sheets],))}
         old_tracks = {r[0] for r in cur.execute("select slug from learning_tracks where slug = any(%s)", ([t["slug"] for t in tracks],))}
         # fichas ja no banco mas fora do seed continuam ligaveis (a etapa nao perde a ficha so porque ela saiu do seed final)

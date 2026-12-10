@@ -1,0 +1,100 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-didatica-teoria-T01",
+ "acao": "receber_fusao",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão IA independente (conteúdo + referências) sobre a versão fundida do R5, preparando para revisor humano",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-didatica-teoria-T01.md",
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma",
+  "references": [
+   {
+    "source": "BRASIL. Lei nº 9.394, de 20 de dezembro de 1996 (LDB)",
+    "citation": "Lei 9.394/1996, art. 12, I; art. 13, I e II; art. 24, V, a",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9394.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l9394.htm"
+     ],
+     "nota": "redação dos dispositivos conferida no Planalto em 2026-12-10; nenhum dos dispositivos citados traz nota de alteração; art. 24 aplica-se à educação básica (fundamental e médio)"
+    }
+   },
+   {
+    "source": "ANDERSON, L. W.; KRATHWOHL, D. R. (orgs.)",
+    "citation": "A taxonomy for learning, teaching, and assessing: a revision of Bloom's taxonomy of educational objectives. Complete ed. New York: Longman, 2001",
+    "isbn": "9780321084057",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://libcat.library.tamu.edu/Record/in00004513573/Versions",
+      "https://nsee.memberclicks.net/assets/docs/KnowledgeCenter/EnsuringQuality/BooksReports/146.%20a%20taxonomy%20for%20learning.pdf"
+     ],
+     "nota": "autores, título, editora e ano confirmados por catálogo universitário (via busca; página do registro recusou acesso direto, HTTP 403); ISBN da edição completa (capa dura); a edição resumida tem ISBN 9780801319037; páginas não conferidas"
+    }
+   },
+   {
+    "source": "LIBÂNEO, J. C. Didática. 2. ed. São Paulo: Cortez",
+    "citation": "Capítulos sobre objetivos, conteúdos, métodos e planejamento de ensino",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.martinsfontespaulista.com.br/didatica-713647/p"
+     ],
+     "nota": "situação herdada da rodada 1: obra e editora confirmadas; ISBN e ano da edição divergem entre catálogos; capítulos não conferidos; não reaberta nesta rodada"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-didatica-teoria-T01",
+  "base": "recuperacao/R5/L6-0006-didatica-teoria-T01 (R5, ia_rodada_1)",
+  "fundidas": [
+   "L6-T-didatica-compl-01",
+   "L6-T-didatica-compl-03"
+  ],
+  "mudancas": [
+   "LDB arts. 12, I; 13, I e II; 24, V, a conferidos no Planalto (redação vigente, sem nota de alteração); referência LDB com fonte oficial completa",
+   "corpo: escopo do art. 24 (educação básica) explicitado; níveis de planejamento encadeados",
+   "Bloom revista: inversão avaliar/criar e dimensão do conhecimento (factual, conceitual, procedimental, metacognitivo) acrescentadas",
+   "conteúdos conceituais/procedimentais/atitudinais e rubrica definidos na primeira menção",
+   "exemplo resolvido reescrito com raciocínio explícito e ajuste proposto",
+   "erros comuns: objetivo x atividade com exemplo; Bloom como sequência rígida",
+   "Anderson e Krathwohl (2001) verificada com ISBN; expires_at/expiry_policy norma"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G5 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana — perfil: educação/pedagogia",
+   "revisão humana — perfil: jurídico (vigência LDB)",
+   "Libâneo: fixar edição/ISBN e capítulos",
+   "revisão IA (rodadas 1 e 2) não equivale a revisão humana; aprovação só pelo fluxo humano"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "fusão e correção; referências verificadas por web quando possível; volta para revisão humana"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão IA independente de conteúdo e referências (web); correções aplicadas; segue para revisão humana (revisão IA não equivale a humana)"
+  }
+ ]
+}

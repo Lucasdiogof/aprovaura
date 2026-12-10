@@ -1,0 +1,96 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-didatica-teoria-T02",
+ "acao": "receber_fusao",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão IA independente (conteúdo + referências) sobre a versão fundida do R5, preparando para revisor humano",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-didatica-teoria-T02.md",
+  "references": [
+   {
+    "source": "LIBÂNEO, J. C. Didática. 2. ed. São Paulo: Cortez",
+    "citation": "Capítulos sobre objetivos, conteúdos, métodos e planejamento de ensino",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.martinsfontespaulista.com.br/didatica-713647/p"
+     ],
+     "nota": "situação herdada da rodada 1: obra e editora confirmadas; ISBN e ano da edição divergem entre catálogos; capítulos não conferidos; não reaberta nesta rodada"
+    }
+   },
+   {
+    "source": "BACICH, L.; MORAN, J. (orgs.)",
+    "citation": "Metodologias ativas para uma educação inovadora: uma abordagem teórico-prática. Porto Alegre: Penso, 2018",
+    "isbn": "9788584291168",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://minhabiblioteca.com.br/catalogo/livro/79078/metodologias-ativas-para-uma-educa-o-inovadora/"
+     ],
+     "nota": "organizadores, título, editora e ano confirmados; ISBN impresso 978-85-8429-116-8 (catálogo também lista ISBN digital 9788584291151); capítulos não conferidos"
+    }
+   },
+   {
+    "source": "DUNLOSKY, J.; RAWSON, K. A.; MARSH, E. J.; NATHAN, M. J.; WILLINGHAM, D. T.",
+    "citation": "Improving students' learning with effective learning techniques. Psychological Science in the Public Interest, v. 14, n. 1, p. 4-58, 2013",
+    "url": "https://doi.org/10.1177/1529100612453266",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.pubmed.gov/26173288/",
+      "https://scholars.duke.edu/publication/954654"
+     ],
+     "nota": "sustenta a afirmação de que prática distribuída e prática de recuperação tiveram a maior utilidade entre dez técnicas revisadas; DOI confirmado por PubMed"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-didatica-teoria-T02",
+  "base": "recuperacao/R5/L6-0006-didatica-teoria-T02 (R5, ia_rodada_1)",
+  "fundidas": [
+   "L6-T-didatica-compl-02",
+   "L6-T-didatica-compl-05"
+  ],
+  "mudancas": [
+   "flag meta_texto conferida: ausente no corpo e nas referências",
+   "referência BNCC removida: citava área de Linguagens (Arte e Educação Física), sem relação com o nó; substituída por Bacich e Moran (2018) e Dunlosky et al. (2013), verificadas",
+   "afirmação sobre fixação de conteúdo precisada: prática distribuída e prática de recuperação, com base em Dunlosky et al. (2013)",
+   "técnicas ativas definidas na primeira menção (estudo de caso, problemas, projetos, sala invertida)",
+   "exemplos resolvidos com raciocínio explícito antes da escolha",
+   "erro comum novo: reler e grifar como técnica suficiente"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G5 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana — perfil: educação/pedagogia",
+   "Libâneo: fixar edição/ISBN e capítulos",
+   "revisão IA (rodadas 1 e 2) não equivale a revisão humana; aprovação só pelo fluxo humano"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "fusão e correção; referências verificadas por web quando possível; volta para revisão humana"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão IA independente de conteúdo e referências (web); correções aplicadas; segue para revisão humana (revisão IA não equivale a humana)"
+  }
+ ]
+}

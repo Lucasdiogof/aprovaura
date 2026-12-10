@@ -1,0 +1,120 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-educacao_financeira-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão IA (conteúdo + bibliografia) e resolução de formula_texto_plano e verificar_fonte_1",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-educacao_financeira-teoria-T02.md",
+  "references": [
+   {
+    "source": "Banco Central do Brasil. Caderno de Educação Financeira: gestão de finanças pessoais. 2. ed. revisada. Brasília: BCB, 2026",
+    "citation": "Módulo 3: Uso do crédito e administração das dívidas (3.1 a 3.5)",
+    "url": "https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf",
+      "https://www.bcb.gov.br/pre/pef/port/caderno_cidadania_financeira.pdf"
+     ],
+     "nota": "PDF baixado e lido: folha de rosto 'Versão 2026 - 2ª edição revisada' (1ª ed. 2013) e sumário com o módulo citado; o endereço antigo /pre/pef/port/ agora só redireciona para este"
+    }
+   },
+   {
+    "source": "Brasil. Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor), texto compilado",
+    "citation": "Arts. 6º, III (informação adequada e clara), e 52, I a V, §§ 1º e 2º (informação prévia no crédito; multa de mora de até 2%; liquidação antecipada); arts. 54-A, § 1º, e 104-A (superendividamento e repactuação, incluídos pela Lei 14.181/2021)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+     ],
+     "nota": "artigos lidos no texto compilado; resolve verificar_fonte_1 (CDC arts. 6º III e 52)"
+    }
+   },
+   {
+    "source": "Conselho Monetário Nacional. Resolução CMN nº 4.881, de 23 de dezembro de 2020",
+    "citation": "Arts. 1º a 4º e 7º: definição e cálculo do CET (taxa percentual anual) e informação prévia com demonstrativo",
+    "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/especialnor/Resolu%C3%A7%C3%A3o4881.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.bcb.gov.br/content/estabilidadefinanceira/especialnor/Resolu%C3%A7%C3%A3o4881.pdf",
+      "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/48005/Res_3517_v4_P.pdf"
+     ],
+     "nota": "texto oficial lido (arts. 1º-7º); revogou a Res. 3.517/2007 a partir de 1º/2/2021; nenhuma revogação posterior encontrada por busca em 2026-12-10"
+    }
+   },
+   {
+    "source": "Brasil. Lei nº 14.181, de 1º de julho de 2021 (Lei do Superendividamento)",
+    "citation": "Inclui no CDC os arts. 54-A a 54-G (prevenção do superendividamento) e 104-A a 104-C (repactuação de dívidas)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14181.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14181.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+     ],
+     "nota": "data, ementa e artigos acrescidos conferidos no Planalto"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L6-0006-educacao_financeira-teoria-T02",
+  "base": "recuperacao/R5/L6-0006-educacao_financeira-teoria-T02.md (theory_seed_recuperado.json, R5)",
+  "fundidas": [
+   "L1-teo-006"
+  ],
+  "mudancas": [
+   "rodada 2: conteúdo da R5 (já fundido com L1-teo-006) revisado e ampliado de 434 para 666 palavras",
+   "nova seção 'Parcelas fixas (sistema Price)' com fórmula em LaTeX e exemplo (R\\$ 5.000, 3% a.m., 12x: 502,31; juros 1.027,72)",
+   "CET fundamentado na Resolução CMN 4.881/2020 (taxa anual, informação prévia com demonstrativo)",
+   "verificar_fonte_1 resolvido: CDC art. 6º, III e art. 52 conferidos no Planalto; acrescentados § 1º (multa 2%) e § 2º (quitação antecipada)",
+   "nova seção de superendividamento (Lei 14.181/2021: art. 54-A § 1º, art. 104-A)",
+   "erro comum 2 ganhou a conta em LaTeX (79,6%); exemplo 2 corrigido para 12 meses em reais (1.795,86)",
+   "todas as contas recalculadas em Python"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: administracao/contabilidade/economia; trechos de CDC e CMN com apoio jurídico)",
+   "reconferir vigência da Resolução CMN 4.881/2020 no portal normativos.bcb.gov.br no vencimento",
+   "revisão IA não equivale a revisão humana; ficha não pode ser publicada como aprovada sem revisor"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "R4: base = recuperacao/R5 (fusão com L1-teo-006 preservada; fundidas copiadas do JSON do R5)"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "R4: contas conferidas com Python; nenhuma fórmula em texto plano restante"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "R4: verificar_fonte_1 resolvido por WebFetch no Planalto; CET passou a citar a Res. CMN 4.881/2020 (a 3.517/2007 está revogada)"
+  }
+ ]
+}

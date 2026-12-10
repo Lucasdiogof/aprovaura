@@ -1,0 +1,118 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-saude_publica_sus-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão IA; ficha curta (220 palavras) só com vigilâncias; verificar_fonte do art. 6º atendido e atenção básica (PNAB) acrescentada por pertencer ao nó",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-saude_publica_sus-teoria-T02.md",
+  "references": [
+   {
+    "source": "Lei 8.080/1990 (Lei Orgânica da Saúde)",
+    "citation": "Art. 6º, I (alíneas a-f) e §§1º a 3º",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm"
+     ],
+     "nota": "Texto compilado conferido em 2026-12-10. §1º (vigilância sanitária, incisos I e II), §2º (epidemiológica) e §3º (saúde do trabalhador, incisos I-VIII) sem alteração. Art. 6º, I: alínea c com nota da Lei 14.572/2023; alínea e (saúde bucal) incluída pela Lei 14.572/2023; alínea f (Ceis) incluída pela Lei 15.471/2026 — não citada no corpo."
+    }
+   },
+   {
+    "source": "Constituição Federal de 1988",
+    "citation": "Art. 200, II",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "Texto compilado no Planalto conferido em 2026-12-10; art. 200, II sem alteração."
+    }
+   },
+   {
+    "source": "Portaria GM/MS 2.436/2017 (Política Nacional de Atenção Básica)",
+    "citation": "Arts. 1º, parágrafo único; 2º, caput e §1º; 3º; 4º",
+    "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prt2436_22_09_2017.html",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prt2436_22_09_2017.html"
+     ],
+     "nota": "Página BVS abre (texto não substitui o DOU). Conferidos: art. 1º p.u. (AB e APS equivalentes), art. 2º (definição; §1º porta de entrada e coordenação), art. 3º (princípios e diretrizes), art. 4º (Saúde da Família prioritária), art. 12 (revoga Portaria 2.488/2011). Anexo lido só parcialmente."
+    }
+   },
+   {
+    "source": "Portaria de Consolidação GM/MS nº 2/2017",
+    "citation": "Art. 6º, I (PNAB na forma do Anexo XXII); art. 9º, LIV (revoga formalmente a Portaria 2.436/2017, consolidada)",
+    "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0002_03_10_2017.html",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0002_03_10_2017.html"
+     ],
+     "nota": "Página BVS abre; art. 6º, I remete ao Anexo XXII. Busca web (2026-12-10) não achou nova PNAB publicada; notícia do CNS de 31/07/2026 (atualizada 26/10/2026) descreve nova PNAB em construção, sem portaria. Alteração conhecida: Portaria GM/MS 242/2023 alterou o Anexo 1 do Anexo XXII (fonte secundária). Evidência da notícia: https://www.gov.br/conselho-nacional-de-saude/pt-br/assuntos/noticias/eleicoes-2026/seminario-debate-politica-nacional-de-atencao-basica-a-saude"
+    }
+   },
+   {
+    "source": "Decreto 7.508/2011",
+    "citation": "Art. 11 (acesso ordenado pela atenção primária)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm"
+     ],
+     "nota": "Conferido no Planalto em 2026-12-10, sem alteração."
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L5-0005-saude_publica_sus-teoria-T02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "definições do art. 6º, §§1º-3º, reconferidas e parafraseadas (versão anterior resumia o §3º sem seus incisos e omitia o controle de bens e serviços do §1º)",
+   "seção de atenção básica/PNAB adicionada (o nó é 'Atenção básica e vigilância em saúde' e a ficha não tratava de atenção básica)",
+   "vigência da PNAB 2017 e consolidação no Anexo XXII da PRC nº 2/2017 registradas; checada ausência de nova PNAB até 12/2026",
+   "Exemplo resolvido (surto alimentar com casos ligados ao trabalho), Erros comuns e Em resumo adicionados",
+   "alínea e (saúde bucal, Lei 14.572/2023) mencionada"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G5 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana — perfil: jurídico (direito sanitário, vigência) + saúde coletiva",
+   "revisão IA não equivale a revisão humana: nenhuma aprovação registrada",
+   "revisor deve reconferir no DOU/MS se houve nova PNAB ou alteração do Anexo XXII da PRC nº 2/2017 após 2026-12-10 (há atualização em debate no CNS)",
+   "texto do Anexo da Portaria 2.436/2017 conferido só parcialmente (tipos de equipe não citados no corpo; Nasf-AB foi depois substituído por eMulti — não abordado)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão IA rodada 2: corpo reescrito (975 palavras), normas reconferidas por webfetch/websearch; estado revisao_humana_pendente (revisão IA não substitui a humana)"
+  }
+ ]
+}

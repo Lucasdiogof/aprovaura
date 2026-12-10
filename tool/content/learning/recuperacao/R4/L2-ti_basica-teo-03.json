@@ -1,0 +1,77 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L2-ti_basica-teo-03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "paridade de revisão (IA rodada 2 + bibliografia com web); aplicada a regra X1 do plano: o mesmo tema na legislação específica (L5-0005-legislacao_especifica-teoria-T03) fica com bases legais e direitos; esta versão foca papéis, segurança e incidentes",
+ "ficha": {
+  "body_md_arquivo": "L2-ti_basica-teo-03.md",
+  "title": "LGPD aplicada à TI: papéis, segurança e incidentes",
+  "references": [
+   {
+    "source": "BRASIL. Lei nº 13.709, de 14 de agosto de 2018 (LGPD), texto compilado",
+    "citation": "art. 5º, I, II, III, V a VIII e X; art. 12; art. 18; art. 41; arts. 46 a 50; art. 48, caput e §§ 1º e 2º",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "redação vigente conferida no Planalto; a página registra alterações das Leis 13.853/2019, 14.460/2022 e 15.352/2026 (natureza da ANPD), sem mudança nos arts. 46 a 50"
+    }
+   },
+   {
+    "source": "BRASIL. ANPD. Resolução CD/ANPD nº 15, de 24 de abril de 2024 (Regulamento de Comunicação de Incidente de Segurança)",
+    "citation": "prazo de três dias úteis para comunicar ANPD e titulares; prazo em dobro para agentes de pequeno porte",
+    "url": "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis/comunicacao-de-incidentes-de-seguranca",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "existência, data e prazo confirmados por página da ANPD e repositório do Ministério da Justiça em resultados de busca; texto integral não lido (DOU indisponível na leitura automática)",
+     "evidencia": [
+      "https://bibliotecadigital.mj.gov.br/handle/1/12879"
+     ]
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L2-ti_basica-teo-03",
+  "base": "theory_seed.json",
+  "fundidas": [],
+  "mudancas": [
+   "título ajustado ao recorte de TI (regra X1): 'LGPD aplicada à TI: papéis, segurança e incidentes'",
+   "seções novas: segurança e boas práticas (arts. 46 a 50), comunicação de incidente com o conteúdo mínimo do art. 48 §1º e o prazo da Resolução CD/ANPD nº 15/2024",
+   "dado anonimizado (art. 12) e exemplos de dado pessoal em TI (IP, biometria); direitos do titular reduzidos a uma linha com o impacto em sistemas",
+   "exemplo resolvido (notebook perdido de clínica), erros comuns e 'Em resumo'",
+   "nova referência (Resolução CD/ANPD nº 15/2024)"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), grupo G3 da recuperacao (TI, Exatas, Naturezas)",
+  "perfil_revisor": "jurídico (LGPD) + TI"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana: vigência da LGPD e texto integral da Resolução CD/ANPD nº 15/2024",
+   "conferir com o revisor se o novo título e o recorte X1 atendem às trilhas que usam esta unidade",
+   "a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "correção/reescrita pelo agente do grupo G3; referências verificadas por web quando possível"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão independente por outra instância de agente (contas recalculadas em Python, LaTeX, pontos normativos); ajustes aplicados"
+  }
+ ]
+}

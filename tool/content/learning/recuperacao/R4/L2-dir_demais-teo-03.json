@@ -1,0 +1,76 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L2-dir_demais-teo-03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo (CPC arts. 180, 183, 186, 212-224, 229, 231, 1.003), correção do exemplo (art. 224, § 2º), estrutura mínima e referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L2-dir_demais-teo-03.md",
+  "references": [
+   {
+    "source": "Código de Processo Civil (Lei 13.105/2015)",
+    "citation": "arts. 180; 183, caput e §§ 1º e 2º; 186, caput e § 4º; 212; 216; 219; 220; 224, caput e §§ 1º a 3º; 229, caput e §§ 1º e 2º; 231, IX (Lei 14.195/2021)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": ["https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"],
+     "nota": "trecho 100000-200000 do texto compilado lido: arts. 180 a 231 conferidos, inclusive art. 231, IX, incluído pela Lei 14.195/2021"
+    }
+   },
+   {
+    "source": "Código de Processo Civil (Lei 13.105/2015)",
+    "citation": "art. 1.003, § 5º",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "nao_verificada",
+     "metodo": "webfetch",
+     "evidencia": ["https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"],
+     "nota": "o leitor web não alcançou o art. 1.003 nas páginas do Planalto (conversão truncada); prazo de 15 dias para recursos, salvo embargos de declaração, não lido na fonte nesta sessão"
+    }
+   },
+   {
+    "source": "Lei 14.939/2024 (altera o art. 1.003, § 6º, do CPC)",
+    "citation": "art. 1º",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14939.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": ["https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14939.htm"],
+     "nota": "nova redação do § 6º (correção do vício ou desconsideração se a informação constar do processo eletrônico) conferida"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L2-dir_demais-teo-03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "exemplo corrigido: considerava a publicação sem o art. 224, § 2º (data da publicação = primeiro dia útil após a disponibilização no DJe)",
+   "incluídos arts. 212, 216, 220 (suspensão de 20/12 a 20/1), 231 (dia do começo, com inciso IX da Lei 14.195/2021), prazos em dobro de MP, Fazenda e Defensoria (arts. 180, 183, 186) e art. 1.003, §§ 5º e 6º (Lei 14.939/2024)",
+   "seções 'Exemplos resolvidos' (4 casos) e 'Em resumo' criadas; 'Erros comuns' ampliada para 7 itens"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, processo civil): conferir vigência e redação dos dispositivos citados",
+   "conferir na fonte oficial o art. 1.003, § 5º (não lido nesta sessão)",
+   "conferir se a dobra para a Fazenda no exemplo 2 deve mencionar a contagem do art. 231 para intimação eletrônica"
+  ]
+ },
+ "log": [
+  {"data": "2026-12-10", "etapa": "ia_rodada_2", "evento": "CPC arts. 180-231 e Lei 14.939/2024 conferidos no Planalto; art. 1.003, § 5º não alcançado pelo leitor web"},
+  {"data": "2026-12-10", "etapa": "ia_rodada_2", "evento": "exemplo de contagem corrigido (art. 224, § 2º) e ficha completada"}
+ ]
+}

@@ -44,6 +44,14 @@ Lotes de `RECUPERACAO_190.md` (R0 = seed final). 'publicavel' = estado atual no 
 | R4 | 87 | 0 | 0% | 0 | 0% | juridico 68; administracao/contabilidade/economia 8; linguagens 6 |
 | R5 | 39 | 0 | 0% | 0 | 0% | administracao/contabilidade/economia 18; juridico 7; linguagens 6 |
 
+## Recuperacao executada (resultado por lote)
+
+Lido das colunas `resultado_*` de `lotes/R*.csv`. 'aposentada' = conteudo levado a outra ficha ou descartado; as demais voltam como `revisao_humana_pendente` (nenhuma revisada por humano).
+
+| lote | fichas | acoes executadas | estado resultante | alvos distintos |
+|---|---|---|---|---|
+| R5 | 39 | descartar 3; fundir 33; mapear 2; reclassificar 1 | aposentada 36; revisao_humana_pendente 3 | 27 |
+
 ## Cobertura por materia
 
 Ordenado por score (questoes x % de lacuna). `unid. lacuna/fichas novas` vem de `unidades_editoriais.csv` (fusao de folhas pequenas no pai).

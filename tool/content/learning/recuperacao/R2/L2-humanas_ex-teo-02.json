@@ -1,0 +1,91 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L2-humanas_ex-teo-02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2: referência única era a página genérica do ENEM (não sustenta o conteúdo); trocar por IBGE/MMA, incluir o Sistema Costeiro-Marinho e ampliar para estrutura completa com exemplo resolvido",
+ "ficha": {
+  "body_md_arquivo": "L2-humanas_ex-teo-02.md",
+  "title": "Biomas do Brasil: os seis biomas continentais e o Sistema Costeiro-Marinho",
+  "references": [
+   {
+    "source": "IBGE, Agência de Notícias: Mapa vinte vezes mais detalhado mostra biomas e Sistema Costeiro-Marinho (30/10/2019)",
+    "citation": "mapa Biomas e Sistema Costeiro-Marinho do Brasil, escala 1:250.000, cerca de 20 vezes mais detalhado que o de 2004; participação de cada bioma no território (Amazônia 49,5%, Cerrado 23,3%, Mata Atlântica 13%, Caatinga 10,1%, Pampa 2,3%, Pantanal 1,8%)",
+    "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/25802-mapa-vinte-vezes-mais-detalhado-mostra-biomas-e-sistema-costeiro-marinho.html",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://agenciadenoticias.ibge.gov.br/agencia-noticias/25802-mapa-vinte-vezes-mais-detalhado-mostra-biomas-e-sistema-costeiro-marinho.html",
+      "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/25798-ibge-lanca-mapa-inedito-de-biomas-e-sistema-costeiro-marinho.html"
+     ],
+     "nota": "percentuais, escala, data de lançamento e comparação com 2004 conferidos nos trechos da Agência IBGE exibidos na busca; WebFetch direto retornou 403. Em 2024 o IBGE ampliou o limite leste do Sistema Costeiro-Marinho (Amazônia Azul): por isso o corpo não cita área do sistema"
+    }
+   },
+   {
+    "source": "IBGE, Biomas e Sistema Costeiro-Marinho do Brasil: compatível com a escala 1:250.000. Rio de Janeiro: IBGE, 2019",
+    "citation": "seis biomas continentais e o Sistema Costeiro-Marinho; Amazônia e Mata Atlântica predominantemente florestais, Cerrado, Caatinga, Pampa e Pantanal de natureza campestre/savânica; Pantanal com influência dos biomas vizinhos",
+    "url": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv101676.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://biblioteca.ibge.gov.br/visualizacao/livros/liv101676.pdf"
+     ],
+     "nota": "publicação localizada na Biblioteca do IBGE e trechos vistos na busca; PDF não aberto por inteiro; título e ano conforme a busca, série editorial não conferida"
+    }
+   },
+   {
+    "source": "Ministério do Meio Ambiente e Mudança do Clima, Plano de Ação para Prevenção e Controle do Desmatamento e das Queimadas na Caatinga (PPCaatinga)",
+    "citation": "Caatinga como bioma do Semiárido, com chuvas irregulares e áreas suscetíveis à desertificação",
+    "url": "https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas-e-ordenamento-ambiental-territorial/controle-do-desmatamento-1/ppcaatinga_port.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas-e-ordenamento-ambiental-territorial/controle-do-desmatamento-1/ppcaatinga_port.pdf"
+     ],
+     "nota": "documento oficial localizado; a página institucional de biomas do MMA exige autenticação; afirmações sobre a Caatinga conferidas em documentos do MMA via busca, PDF não lido por inteiro"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L2-humanas_ex-teo-02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "Sistema Costeiro-Marinho incluído (mapa IBGE 2019, escala 1:250.000), sem contá-lo como sétimo bioma",
+   "tabela com a participação de cada bioma no território (IBGE 2019)",
+   "definição de bioma ajustada ao conceito do IBGE (vegetação contígua, condições geoclimáticas e história comum)",
+   "'solos pobres' na Amazônia atenuado para 'boa parte dos solos'",
+   "seções novas: Exemplo resolvido, Como cai na prova, Em resumo; erros comuns ampliados para 4",
+   "referência genérica do ENEM substituída por IBGE (2) e MMA (1)"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Geografia)",
+   "abrir o PDF do IBGE (liv101676) para conferir série e definição literal de bioma",
+   "IBGE revisou limites Mata Atlântica/Cerrado em 2025: conferir se os percentuais de 2019 mudaram",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "referências trocadas por IBGE e MMA conferidos por busca; corpo ampliado para estrutura completa"
+  }
+ ]
+}

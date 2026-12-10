@@ -1,0 +1,71 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-direitos_humanos-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo (ECA com alterações de 2016, 2025 e 2026), estrutura mínima, referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-direitos_humanos-teoria-T02.md",
+  "references": [
+   {
+    "source": "Constituição Federal de 1988 / EC 65/2010",
+    "citation": "art. 227, caput (redação da EC 65/2010)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc65.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc65.htm"
+     ],
+     "nota": "nova redação do art. 227, caput, lida no texto da EC 65/2010 (13/7/2010); página compilada da CF truncou antes do art. 227"
+    }
+   },
+   {
+    "source": "ECA (Lei 8.069/1990, compilada)",
+    "citation": "arts. 1º, 2º, 3º (e parágrafo único), 4º (caput e §1º), 5º, 17 e 18",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm"
+     ],
+     "nota": "redação vigente conferida: art. 3º, p.ú. (Lei 13.257/2016); art. 4º caput (Lei 15.512/2026) e §1º, alíneas a-d (Lei 15.240/2025)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-direitos_humanos-teoria-T02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "art. 227: incluído o 'jovem' e a redação da EC 65/2010",
+   "art. 4º: 'garantia de prioridade' citada como §1º (Lei 15.240/2025), com alíneas a-d",
+   "art. 3º, parágrafo único (Lei 13.257/2016) acrescentado",
+   "incluídos 'Exemplos resolvidos' (3), 'Erros comuns' (5) e 'Em resumo'"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direitos humanos): conferir vigência e redação dos dispositivos citados",
+   "ECA art. 4º: confirmar a redação do caput dada pela Lei 15.512/2026 (inclui 'natureza') e os novos §§2º e 3º (Lei 15.240/2025); a ficha cita o caput sem listar todos os bens"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "conferência no Planalto (ECA compilado e EC 65/2010); estrutura completada"
+  }
+ ]
+}

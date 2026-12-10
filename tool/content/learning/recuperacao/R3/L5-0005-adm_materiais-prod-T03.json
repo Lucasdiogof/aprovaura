@@ -1,0 +1,89 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L5-0005-adm_materiais-prod-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "esqueleto curto reescrito como ficha completa do nó (rascunho usado como roteiro), com LaTeX e exemplos com cálculo conferido",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-adm_materiais-prod-T03.md",
+  "references": [
+   {
+    "source": "BRASIL. Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos)",
+    "citation": "art. 40, caput e inciso V, b (planejamento de compras e parcelamento); art. 140, II, a e b (recebimento provisório e definitivo de compras)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+     ],
+     "nota": "texto compilado do Planalto conferido em 2026-12-10"
+    }
+   },
+   {
+    "source": "BRASIL. Lei nº 4.320, de 17 de março de 1964",
+    "citation": "art. 15, § 2º (material permanente); arts. 94 e 96 (registros analíticos e inventário de bens)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+     ],
+     "nota": "texto compilado do Planalto conferido em 2026-12-10; dispositivos sem alteração posterior"
+    }
+   },
+   {
+    "source": "DIAS, Marco Aurélio P. Administração de materiais: princípios, conceitos e gestão. 7. ed. Barueri: Atlas, 2023",
+    "citation": "compras, recebimento e administração patrimonial; depreciação",
+    "isbn": "9786559774784",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://minhabiblioteca.com.br/catalogo/livro/98746/administra-o-de-materiais"
+     ],
+     "nota": "edição, ano, editora e ISBN impresso conferidos no catálogo Minha Biblioteca; capítulos indicados por assunto, sem número de página"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L5-0005-adm_materiais-prod-T03",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "reescrita como ficha completa a partir do rascunho de 68 palavras",
+   "frase vaga sobre 'norma de cada ente' substituída por dispositivos conferidos da Lei 14.133/2021 (arts. 40 e 140) e da Lei 4.320/1964 (arts. 15, 94 e 96)",
+   "quota de depreciação linear em LaTeX (antes texto plano)",
+   "2 exemplos com cálculo conferido (custo total de propostas; depreciação linear)",
+   "conteúdo normativo: expires_at 2027-12-10, expiry_policy norma"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R3"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/logística + jurídico (licitações))",
+   "revisão por agente não equivale a revisão humana; estado máximo atingível aqui é o atual",
+   "vigência dos dispositivos citados até expires_at (2027-12-10)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "recuperação R3 pelo agente G1: conteúdo revisado e reescrito; referências conferidas por WebFetch/WebSearch; contas dos exemplos conferidas em Python; estado revisao_humana_pendente"
+  }
+ ]
+}

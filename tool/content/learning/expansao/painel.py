@@ -107,6 +107,16 @@ def main():
         out += ["\n## Lotes de recuperacao (andamento)\n",
                 "Lotes de `RECUPERACAO_190.md` (R0 = seed final). 'publicavel' = estado atual no inventario; o lote so fecha com aprovacao humana.\n",
                 table(["lote", "fichas", "publicaveis", "%", "aprovadas humano", "%", "perfis de revisao (top 3)"], rows)]
+        # colunas resultado_* sao gravadas pelo pipeline de recuperacao (docs/learning/expansao/PIPELINE_RECUPERACAO.md)
+        exec_ = {k: rs for k, rs in lotes.items() if rs and "resultado_acao" in rs[0]}
+        if exec_:
+            out += ["\n## Recuperacao executada (resultado por lote)\n",
+                    "Lido das colunas `resultado_*` de `lotes/R*.csv`. 'aposentada' = conteudo levado a outra ficha ou descartado; "
+                    "as demais voltam como `revisao_humana_pendente` (nenhuma revisada por humano).\n",
+                    table(["lote", "fichas", "acoes executadas", "estado resultante", "alvos distintos"],
+                          [[k, len(rs), "; ".join(f"{a} {b}" for a, b in sorted(Counter(r["resultado_acao"].split(" (")[0] for r in rs).items())),
+                            "; ".join(f"{a} {b}" for a, b in sorted(Counter(r["resultado_estado"] for r in rs).items())),
+                            len({r["resultado_alvo"] for r in rs if r["resultado_alvo"]})] for k, rs in exec_.items()])]
 
     U = defaultdict(Counter)
     for r in uni:

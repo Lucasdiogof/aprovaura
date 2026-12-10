@@ -1,0 +1,101 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-dir_internacional_publico-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência dos dispositivos (Montevidéu arts. 1 e 3; Carta da ONU arts. 2 e 103; Estatuto da CIJ art. 34; Convenção Americana arts. 44 e 61; Estatuto de Roma art. 25), correção do acesso do indivíduo à Corte IDH, estrutura mínima e URLs oficiais (flag ref_sem_url)",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-dir_internacional_publico-teoria-T02.md",
+  "references": [
+   {
+    "source": "Convenção de Montevidéu sobre Direitos e Deveres dos Estados (1933)",
+    "citation": "arts. 1º e 3º",
+    "url": "https://www.oas.org/juridico/english/treaties/a-40.html",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": ["https://www.oas.org/juridico/english/treaties/a-40.html"],
+     "nota": "página da OEA confirma o título da Convenção, mas o texto está em imagens digitalizadas e os arts. 1º e 3º não puderam ser lidos"
+    }
+   },
+   {
+    "source": "Carta das Nações Unidas e Estatuto da CIJ, promulgados pelo Decreto 19.841/1945",
+    "citation": "Carta, arts. 2, §§ 1º e 4º, e 103; Estatuto da CIJ, art. 34, § 1º",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto/1930-1949/d19841.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": ["https://www.planalto.gov.br/ccivil_03/decreto/1930-1949/d19841.htm"],
+     "nota": "arts. 2, § 1º (igualdade dos membros), 2, § 4º, 103 e art. 34, § 1º do Estatuto conferidos"
+    }
+   },
+   {
+    "source": "CIJ, parecer consultivo Reparation for Injuries Suffered in the Service of the United Nations",
+    "citation": "11 de abril de 1949",
+    "url": "https://www.icj-cij.org/case/4",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": ["https://www.icj-cij.org/case/4"],
+     "nota": "data e conclusão (ampla personalidade internacional da ONU; legitimidade para reclamação de reparação) conferidas na página do caso"
+    }
+   },
+   {
+    "source": "Convenção Americana sobre Direitos Humanos, promulgada pelo Decreto 678/1992",
+    "citation": "arts. 44 e 61, 1",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": ["https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm"],
+     "nota": "petição individual à Comissão (art. 44) e legitimidade restrita a Estados-partes e Comissão perante a Corte (art. 61, 1) conferidas"
+    }
+   },
+   {
+    "source": "Estatuto de Roma do Tribunal Penal Internacional, promulgado pelo Decreto 4.388/2002",
+    "citation": "art. 25, §§ 1º e 2º",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto/2002/d4388.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": ["https://www.planalto.gov.br/ccivil_03/decreto/2002/d4388.htm"],
+     "nota": "competência sobre pessoas físicas e responsabilidade criminal individual conferidas"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-dir_internacional_publico-teoria-T02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "corrigida a ideia de 'acesso do indivíduo à Corte IDH': o indivíduo peticiona à Comissão (art. 44) e só Estados-partes e Comissão submetem casos à Corte (art. 61, 1)",
+   "art. 2, § 1º da Carta descrito conforme o texto promulgado (igualdade de todos os membros)",
+   "data do parecer de 1949 (11/4/1949) incluída; referências com URLs oficiais (Planalto, CIJ, OEA)",
+   "estrutura mínima criada: 'Ideia central', 'Exemplos resolvidos' (5), 'Erros comuns' (6) e 'Em resumo'"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito internacional público): conferir vigência e redação dos dispositivos citados",
+   "conferir o texto dos arts. 1º e 3º da Convenção de Montevidéu em fonte legível (verificação parcial)",
+   "verificar se o Brasil é parte da Convenção de Montevidéu de 1933 antes de qualquer afirmação sobre vinculação brasileira (a ficha a usa só como referência doutrinária dos requisitos do Estado)"
+  ]
+ },
+ "log": [
+  {"data": "2026-12-10", "etapa": "ia_rodada_2", "evento": "Carta/Estatuto CIJ, Convenção Americana, Estatuto de Roma e parecer de 1949 conferidos em fontes oficiais; Montevidéu parcial"},
+  {"data": "2026-12-10", "etapa": "ia_rodada_2", "evento": "corrigido o acesso do indivíduo à Corte IDH; ficha completada"}
+ ]
+}

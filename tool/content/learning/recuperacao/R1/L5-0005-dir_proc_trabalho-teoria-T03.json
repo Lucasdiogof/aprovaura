@@ -1,0 +1,80 @@
+{
+ "schema": "rec/1",
+ "lote": "R1",
+ "source_id": "L5-0005-dir_proc_trabalho-teoria-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "aplicação do parecer (art. 880 desatualizado), estrutura mínima completa e referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-dir_proc_trabalho-teoria-T03.md",
+  "references": [
+   {
+    "source": "CLT (Decreto-Lei 5.452/1943)",
+    "citation": "CLT, arts. 642-A, 855-A, 878, 880, 882, 883-A, 884 (caput, §§1º e 6º), 889 e 897, a",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+      "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13467.htm",
+      "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11457.htm"
+     ],
+     "nota": "art. 642-A lido na CLT compilada; arts. 855-A, 878, 882, 883-A e 884 §6º lidos na Lei 13.467/2017; art. 880 lido na Lei 11.457/2007 (art. 42). Arts. 884 caput e §1º, 889 e 897, a: só fonte secundária (a página compilada da CLT no Planalto é truncada pela ferramenta de leitura a partir do art. 682; dispositivos posteriores foram conferidos pelas leis que lhes deram redação)"
+    }
+   },
+   {
+    "source": "Lei 6.830/1980 (Lei de Execução Fiscal)",
+    "citation": "Lei 6.830/1980, aplicação subsidiária à execução trabalhista (CLT, art. 889); art. 9º",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6830.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l6830.htm"
+     ],
+     "nota": "URL corrigida (antes apontava para a CLT); ementa e data (22/9/1980) conferidas"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-dir_proc_trabalho-teoria-T03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "art. 880: removido 'nomear bens à penhora'; redação vigente (Lei 11.457/2007): pagar em 48 horas ou garantir a execução, sob pena de penhora",
+   "art. 882 (Lei 13.467/2017) incluído: depósito, seguro-garantia judicial ou nomeação de bens, observada a ordem do art. 835 do CPC",
+   "art. 883-A: acrescido o prazo de 45 dias sem garantia para protesto, cadastros e BNDT",
+   "art. 884 §6º e art. 855-A §1º, II acrescidos; art. 642-A descrito como CNDT (antes: só 'inscrição no BNDT')",
+   "2ª referência: URL corrigida da CLT para a Lei 6.830/1980",
+   "seções 'Exemplos resolvidos' (4), 'Erros comuns' (6) e 'Em resumo' criadas"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito processual do trabalho): conferir vigência e redação dos dispositivos citados",
+   "confirmar na CLT compilada a redação vigente dos arts. 884 caput e §1º, 889 e 897, a (conferidos só por fonte secundária)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "parecer aplicado (art. 880) e estrutura completada"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "referências conferidas no Planalto (CLT, Lei 13.467/2017, Lei 11.457/2007, Lei 6.830/1980)"
+  }
+ ]
+}

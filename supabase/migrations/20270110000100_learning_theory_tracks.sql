@@ -784,6 +784,28 @@ end $$;
 -- ---------------------------------------------------------------------------------------------------------------------
 -- 8. Servico (importacao idempotente por source_id/slug; so service_role) e admin
 -- ---------------------------------------------------------------------------------------------------------------------
+-- Regra D3 (publicar so trilha completa). "Etapa de topico" = kind 'mixed' (teoria + pratica de um topico); practice/review/
+-- assessment/mock nao exigem ficha. Cada etapa de topico precisa de >= 1 ficha vinculada com review_state 'aprovada' E published.
+-- Trilha sem etapas tambem e incompleta. Erro: PT409 track_incomplete, detail 'slug=..;missing_theory_positions=1,4' ou 'slug=..;steps=0'.
+-- Limite conhecido: despublicar uma ficha depois (admin_set_theory_review) nao despublica a trilha; a etapa so perde a teoria visivel.
+create or replace function app_private.assert_learning_track_complete(p_track_id uuid)
+returns void language plpgsql stable set search_path = public, pg_temp as $$
+declare v_slug text; v_missing text;
+begin
+  select slug into v_slug from learning_tracks where id = p_track_id;
+  if not exists (select 1 from learning_track_steps where track_id = p_track_id) then
+    raise sqlstate 'PT409' using message = 'track_incomplete', detail = format('slug=%s;steps=0', v_slug);
+  end if;
+  select string_agg(s.position::text, ',' order by s.position) into v_missing from learning_track_steps s
+   where s.track_id = p_track_id and s.kind = 'mixed' and not exists (
+     select 1 from learning_track_step_sheets ss join theory_sheets t on t.id = ss.sheet_id
+      where ss.step_id = s.id and t.published and t.review_state = 'aprovada');
+  if v_missing is not null then
+    raise sqlstate 'PT409' using message = 'track_incomplete', detail = format('slug=%s;missing_theory_positions=%s', v_slug, v_missing);
+  end if;
+end $$;
+revoke all on function app_private.assert_learning_track_complete(uuid) from public, anon, authenticated;
+
 -- p_review_state/p_requires_human_review/p_published nulos = manter o valor atual (novo registro: rascunho/false/false), para que
 -- reimportar nunca despublique nem publique sozinho. p_categories nulo = nao mexe; '{}' = limpa. p_translations:
 -- {"en":{"title":..,"body_md":..},"es":{...}}. Retorna o id da ficha.
@@ -819,7 +841,20 @@ begin
     published = coalesce(p_published, theory_sheets.published),
     batch_id = coalesce(v_batch, theory_sheets.batch_id),
     content_version = theory_sheets.content_version + case when theory_sheets.body_md is distinct from excluded.body_md then 1 else 0 end
+  -- reimportacao identica nao grava (updated_at e content_version ficam como estao)
+  where (theory_sheets.slug, theory_sheets.catalog_node_id, theory_sheets.subject, theory_sheets.kind, theory_sheets.level,
+         theory_sheets.title, theory_sheets.body_md, theory_sheets.refs, theory_sheets.read_minutes, theory_sheets.order_index,
+         theory_sheets.origin, theory_sheets.reference_date, theory_sheets.expires_at, theory_sheets.review_state,
+         theory_sheets.requires_human_review, theory_sheets.published, theory_sheets.batch_id)
+    is distinct from (excluded.slug, excluded.catalog_node_id, excluded.subject, excluded.kind, excluded.level,
+         excluded.title, excluded.body_md, excluded.refs, excluded.read_minutes, excluded.order_index,
+         excluded.origin, excluded.reference_date, excluded.expires_at, coalesce(p_review_state, theory_sheets.review_state),
+         coalesce(p_requires_human_review, theory_sheets.requires_human_review), coalesce(p_published, theory_sheets.published),
+         coalesce(v_batch, theory_sheets.batch_id))
   returning id, content_version into v_id, v_ver;
+  if v_id is null then
+    select id, content_version into v_id, v_ver from theory_sheets where source_id = p_source_id;
+  end if;
 
   if p_categories is not null then
     delete from theory_sheet_categories where sheet_id = v_id and category <> all (p_categories);
@@ -830,7 +865,9 @@ begin
     for k, v in select * from jsonb_each(p_translations) loop
       insert into theory_sheet_translations (sheet_id, locale, title, body_md, source_version)
       values (v_id, k, v->>'title', v->>'body_md', v_ver)
-      on conflict (sheet_id, locale) do update set title = excluded.title, body_md = excluded.body_md, source_version = excluded.source_version;
+      on conflict (sheet_id, locale) do update set title = excluded.title, body_md = excluded.body_md, source_version = excluded.source_version
+        where (theory_sheet_translations.title, theory_sheet_translations.body_md, theory_sheet_translations.source_version)
+          is distinct from (excluded.title, excluded.body_md, excluded.source_version);
     end loop;
   end if;
   return v_id;
@@ -841,8 +878,10 @@ end $$;
 --   node_ids[], sheet_slugs[], translations:{en:{title,objective}}}]. p_steps vazio = nao mexe nas etapas; com itens, etapas
 -- cujas posicoes sumiram sao removidas (e o marco delas junto; matricula sem etapa pendente restante passa a concluida;
 -- completed_at ja gravado nunca e apagado). Posicoes novas = etapas novas (ids novos); posicoes mantidas = mesmos ids e
--- progresso intacto. Trilha concluida que ganha etapas: continua completed, pending_new_steps > 0 e volta ao "continuar". Slugs de ficha inexistentes sao ignorados (fichas "podem
--- faltar"; reimportar depois liga). Pre-requisito deve apontar para posicao anterior existente. Nulos = manter valor atual.
+-- progresso intacto. Trilha concluida que ganha etapas: continua completed, pending_new_steps > 0 e volta ao "continuar". Slugs de ficha inexistentes nao
+-- geram vinculo (o importador apply_to_db.py recusa isso por padrao e relata em DEPENDENCIAS_TRILHAS.md). Pre-requisito deve apontar para posicao
+-- anterior existente. Nulos = manter valor atual. Reimportacao identica nao grava nada (updated_at intacto). Se a trilha termina publicada,
+-- vale a regra D3 (assert_learning_track_complete): PT409 track_incomplete e nada da chamada fica gravado.
 create or replace function content_upsert_learning_track(
   p_slug text, p_title text, p_description text default null, p_subjects text[] default '{}', p_category text default null,
   p_status text default null, p_published boolean default null, p_est_minutes int default null, p_objectives jsonb default null,
@@ -850,7 +889,7 @@ create or replace function content_upsert_learning_track(
 ) returns uuid
 language plpgsql security definer set search_path = public, pg_temp as $$
 declare
-  v_id uuid; e jsonb; k text; v jsonb; v_sid uuid; v_pos int; v_positions int[]; v_pre int[]; v_sheet uuid; i int;
+  v_id uuid; e jsonb; k text; v jsonb; v_sid uuid; v_pos int; v_positions int[]; v_pre int[];
 begin
   if p_steps is not null and jsonb_typeof(p_steps) <> 'array' then raise sqlstate 'PT422' using message = 'invalid_steps', detail = 'steps must be a json array'; end if;
   insert into learning_tracks (slug, title, description, subjects, category, status, published, est_minutes, objectives, version, order_index)
@@ -861,13 +900,23 @@ begin
     est_minutes = excluded.est_minutes, order_index = excluded.order_index,
     status = coalesce(p_status, learning_tracks.status), published = coalesce(p_published, learning_tracks.published),
     objectives = coalesce(p_objectives, learning_tracks.objectives), version = coalesce(p_version, learning_tracks.version)
+  where (learning_tracks.title, learning_tracks.description, learning_tracks.subjects, learning_tracks.category, learning_tracks.est_minutes,
+         learning_tracks.order_index, learning_tracks.status, learning_tracks.published, learning_tracks.objectives, learning_tracks.version)
+    is distinct from (excluded.title, excluded.description, excluded.subjects, excluded.category, excluded.est_minutes,
+         excluded.order_index, coalesce(p_status, learning_tracks.status), coalesce(p_published, learning_tracks.published),
+         coalesce(p_objectives, learning_tracks.objectives), coalesce(p_version, learning_tracks.version))
   returning id into v_id;
+  if v_id is null then
+    select id into v_id from learning_tracks where slug = p_slug;
+  end if;
 
   if p_translations is not null then
     for k, v in select * from jsonb_each(p_translations) loop
       insert into learning_track_translations (track_id, locale, title, description, objectives)
       values (v_id, k, v->>'title', v->>'description', v->'objectives')
-      on conflict (track_id, locale) do update set title = excluded.title, description = excluded.description, objectives = excluded.objectives;
+      on conflict (track_id, locale) do update set title = excluded.title, description = excluded.description, objectives = excluded.objectives
+        where (learning_track_translations.title, learning_track_translations.description, learning_track_translations.objectives)
+          is distinct from (excluded.title, excluded.description, excluded.objectives);
     end loop;
   end if;
 
@@ -887,28 +936,39 @@ begin
         kind = excluded.kind, title = excluded.title, objective = excluded.objective, practice_target = excluded.practice_target,
         practice_difficulty = excluded.practice_difficulty, est_minutes = excluded.est_minutes, config = excluded.config,
         prerequisite_positions = excluded.prerequisite_positions
+      where (learning_track_steps.kind, learning_track_steps.title, learning_track_steps.objective, learning_track_steps.practice_target,
+             learning_track_steps.practice_difficulty, learning_track_steps.est_minutes, learning_track_steps.config,
+             learning_track_steps.prerequisite_positions)
+        is distinct from (excluded.kind, excluded.title, excluded.objective, excluded.practice_target, excluded.practice_difficulty,
+             excluded.est_minutes, excluded.config, excluded.prerequisite_positions)
       returning id into v_sid;
+      if v_sid is null then
+        select id into v_sid from learning_track_steps where track_id = v_id and position = v_pos;
+      end if;
 
       delete from learning_track_step_nodes where step_id = v_sid
         and catalog_node_id::text <> all (coalesce(array(select jsonb_array_elements_text(e->'node_ids')), '{}'));
       insert into learning_track_step_nodes (step_id, catalog_node_id)
         select v_sid, n::uuid from jsonb_array_elements_text(coalesce(e->'node_ids', '[]'::jsonb)) n on conflict do nothing;
 
-      delete from learning_track_step_sheets where step_id = v_sid;
-      i := 0;
-      for k in select jsonb_array_elements_text(coalesce(e->'sheet_slugs', '[]'::jsonb)) loop
-        select id into v_sheet from theory_sheets where slug = k;
-        if found then
-          i := i + 1;
-          insert into learning_track_step_sheets (step_id, sheet_id, position) values (v_sid, v_sheet, i) on conflict do nothing;
-        end if;
-      end loop;
+      -- vinculos por diferenca (nada e regravado se a lista nao mudou); posicao = ordem entre as fichas existentes
+      delete from learning_track_step_sheets ss where ss.step_id = v_sid and not exists (
+        select 1 from jsonb_array_elements_text(coalesce(e->'sheet_slugs', '[]'::jsonb)) j (slug)
+          join theory_sheets t on t.slug = j.slug where t.id = ss.sheet_id);
+      insert into learning_track_step_sheets (step_id, sheet_id, position)
+      select v_sid, x.id, row_number() over (order by x.o) from (
+        select distinct on (t.id) t.id, j.o from jsonb_array_elements_text(coalesce(e->'sheet_slugs', '[]'::jsonb)) with ordinality j (slug, o)
+          join theory_sheets t on t.slug = j.slug order by t.id, j.o) x
+      on conflict (step_id, sheet_id) do update set position = excluded.position
+        where learning_track_step_sheets.position is distinct from excluded.position;
 
       if e->'translations' is not null then
         for k, v in select * from jsonb_each(e->'translations') loop
           insert into learning_track_step_translations (step_id, locale, title, objective)
           values (v_sid, k, v->>'title', v->>'objective')
-          on conflict (step_id, locale) do update set title = excluded.title, objective = excluded.objective;
+          on conflict (step_id, locale) do update set title = excluded.title, objective = excluded.objective
+            where (learning_track_step_translations.title, learning_track_step_translations.objective)
+              is distinct from (excluded.title, excluded.objective);
         end loop;
       end if;
     end loop;
@@ -919,6 +979,10 @@ begin
      where e.track_id = v_id and e.completed_at is null
        and not exists (select 1 from learning_track_steps s where s.track_id = v_id and not exists (
              select 1 from user_track_step_progress p where p.user_id = e.user_id and p.step_id = s.id and p.completed_at is not null));
+  end if;
+  -- D3: trilha publicada (nova, publicada agora ou reimportada) so fica se completa; senao a chamada inteira e desfeita
+  if (select published from learning_tracks where id = v_id) then
+    perform app_private.assert_learning_track_complete(v_id);
   end if;
   return v_id;
 end $$;
@@ -957,6 +1021,28 @@ begin
   return v_n;
 end $$;
 
+-- Status da trilha (admin). Caminho oficial de publicacao: 'publicada' => published true, so se a trilha passa na regra D3
+-- (PT409 track_incomplete); qualquer outro status despublica. Mesmo status = no-op (retorna 0, sem auditoria nem updated_at).
+create or replace function admin_set_learning_track_status(p_track_id uuid, p_status text, p_note text default null)
+returns integer language plpgsql security definer set search_path = public, pg_temp as $$
+declare r learning_tracks; v_pub boolean;
+begin
+  perform require_admin();
+  if p_status is null or p_status not in ('rascunho', 'revisada_ia', 'publicada', 'aposentada') then
+    raise sqlstate 'PT422' using message = 'invalid_status', detail = format('status=%s;allowed=rascunho,revisada_ia,publicada,aposentada', p_status);
+  end if;
+  select * into r from learning_tracks where id = p_track_id for update;
+  if not found then raise sqlstate 'PT409' using message = 'track_unavailable'; end if;
+  v_pub := p_status = 'publicada';
+  if v_pub then perform app_private.assert_learning_track_complete(r.id); end if;
+  if r.status = p_status and r.published = v_pub then return 0; end if;
+  update learning_tracks set status = p_status, published = v_pub where id = r.id;
+  perform audit_event('track.status.' || p_status, 'learning_track', r.id::text,
+    jsonb_build_object('status', r.status, 'published', r.published), jsonb_build_object('status', p_status, 'published', v_pub),
+    nullif(btrim(p_note), ''));
+  return 1;
+end $$;
+
 -- ---------------------------------------------------------------------------------------------------------------------
 -- 9. Permissoes
 -- ---------------------------------------------------------------------------------------------------------------------
@@ -965,6 +1051,6 @@ select app_grant_functions(array['list_theory_sheets', 'get_theory_sheet', 'list
   'record_track_step_progress'],
   array['authenticated', 'service_role']);
 select app_grant_functions(array['content_upsert_theory_sheet', 'content_upsert_learning_track'], array['service_role']);
-select app_grant_functions(array['admin_set_theory_review'], array['authenticated']);
+select app_grant_functions(array['admin_set_theory_review', 'admin_set_learning_track_status'], array['authenticated']);
 
 notify pgrst, 'reload schema';

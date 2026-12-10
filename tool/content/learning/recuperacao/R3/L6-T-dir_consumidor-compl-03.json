@@ -1,0 +1,77 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L6-T-dir_consumidor-compl-03",
+ "acao": "reclassificar",
+ "alvo": null,
+ "motivo": "resumo curto sem referência promovido a ficha completa do nó 'Práticas comerciais e publicidade' (não havia ficha no nó)",
+ "ficha": {
+  "body_md_arquivo": "L6-T-dir_consumidor-compl-03.md",
+  "kind": "ficha",
+  "title": "Práticas comerciais e publicidade: oferta, publicidade enganosa e abusiva, cadastros",
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma",
+  "references": [
+   {
+    "source": "Código de Defesa do Consumidor (Lei 8.078/1990)",
+    "citation": "CDC arts. 30, 31, 35, 36 e parágrafo único, 37, §§1º a 3º, 38, 39, III, IV e parágrafo único, e 43, caput e §§1º, 2º, 3º e 5º",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+     ],
+     "nota": "redação vigente dos dispositivos lida no texto compilado do Planalto"
+    }
+   },
+   {
+    "source": "STJ",
+    "citation": "Súmula 359 (notificação prévia da inscrição cabe ao órgão mantenedor do cadastro de proteção ao crédito)",
+    "url": "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?sumula=359",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://scon.stj.jus.br/SCON/sumstj/doc.jsp?b=SUMU&sumula=359"
+     ],
+     "nota": "enunciado confirmado em resultado de busca que reproduz a página oficial do STJ; a página não foi aberta diretamente (scon bloqueia acesso automatizado)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-dir_consumidor-compl-03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "kind resumo -> ficha; corpo reescrito como ficha completa (ideia central, regras, 3 exemplos resolvidos, 7 erros comuns, resumo)",
+   "oferta: arts. 30, 31 e 35 (vinculação e opções do consumidor)",
+   "publicidade: arts. 36 a 38 (identificação, enganosa inclusive por omissão, abusiva com rol exemplificativo, ônus da prova legal do patrocinador)",
+   "práticas abusivas: art. 39, III e IV e parágrafo único (amostra grátis); venda casada e vantagem excessiva ficam na ficha de proteção contratual para não duplicar",
+   "cadastros: art. 43 e Súmula 359 do STJ; art. 42 (cobrança) não repetido, já tratado na ficha de proteção contratual",
+   "rascunho dizia 'em regra' o ônus da prova é do patrocinador: corrigido, o art. 38 não traz exceção"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito do consumidor): conferir vigência e redação dos dispositivos citados",
+   "conferir enunciado oficial da Súmula 359 do STJ e eventual jurisprudência recente sobre forma da notificação (art. 43, §2º)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "resumo promovido a ficha completa do nó; CDC conferido no Planalto; volta para revisão humana"
+  }
+ ]
+}

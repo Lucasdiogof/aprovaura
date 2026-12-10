@@ -1,0 +1,95 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L6-T-artes-compl-01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2: completar referências e estrutura (exemplos, erros comuns, dica de prova)",
+ "ficha": {
+  "body_md_arquivo": "L6-T-artes-compl-01.md",
+  "references": [
+   {
+    "source": "Musée Marmottan Monet, catálogo do acervo",
+    "citation": "Claude Monet, Impression, soleil levant: datada de 1872; exposta em 1874 no antigo ateliê de Nadar; crítica de Louis Leroy no Le Charivari (25 abr. 1874) e origem do nome",
+    "url": "https://marmottan.fr/en/notice/4014",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página aberta: data 1872 (assinada e datada '72'), primeira exposição de 1874 no ateliê de Nadar, artigo de Leroy em 25/04/1874 e uso positivo do termo por Castagnary"
+    }
+   },
+   {
+    "source": "Tate, Art Terms: Impressionism",
+    "citation": "Primeira exposição do grupo (Paris, 1874), nome derivado de Impression, Sunrise, pintura ao ar livre, pincelada rápida e fragmentada, efeitos passageiros da luz",
+    "url": "https://www.tate.org.uk/art/art-terms/i/impressionism",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página aberta; não dá o ano da tela nem cita Leroy (sustentados pela referência do Marmottan)"
+    }
+   },
+   {
+    "source": "Musée d'Orsay, catálogo das coleções",
+    "citation": "Série de Monet sobre a catedral de Rouen (telas de 1892-1893 com diferentes efeitos de luz: manhã, pleno sol, tempo cinzento)",
+    "url": "https://www.musee-orsay.fr/fr/oeuvres/1289",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.musee-orsay.fr/fr/oeuvres/1289",
+      "https://www.musee-orsay.fr/fr/oeuvres/1288"
+     ],
+     "nota": "notícias das obras localizadas na busca (oeuvres 1285-1289) com datas 1892/1893; páginas não abertas individualmente"
+    }
+   },
+   {
+    "source": "GOMBRICH, E. H. A História da Arte. 16. ed. Rio de Janeiro: LTC",
+    "citation": "Capítulo sobre o Impressionismo (Manet, Monet, pintura ao ar livre)",
+    "isbn": "978-85-216-1185-1",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.buscape.com.br/livros/a-historia-da-arte-16-ed-2000-gombrich-ernst-hans-9788521611851"
+     ],
+     "nota": "ISBN e editora confirmados em catálogo na rodada anterior; ano da edição diverge entre catálogos (2000/2025); capítulos não conferidos"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-artes-compl-01",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "referências de museu (Marmottan, Tate, Orsay) e didática (Gombrich) adicionadas",
+   "origem do nome detalhada: exposição de 1874 no ateliê de Nadar, crítica de Louis Leroy no Le Charivari",
+   "exemplo resolvido 3 (mistura ótica) e erros comuns ampliados para 4 no formato erro → por que atrai → correção",
+   "Pós-Impressionismo: retirada a generalização de que os três 'expuseram com o grupo' (Van Gogh não expôs nas mostras impressionistas)",
+   "seção 'Estratégia' renomeada para 'Dica de prova'"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Linguagens/Artes visuais)",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "revisão de conteúdo e referências verificadas pela web; revisada"
+  }
+ ]
+}

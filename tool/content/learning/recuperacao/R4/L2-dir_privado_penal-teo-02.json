@@ -1,0 +1,91 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L2-dir_privado_penal-teo-02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo (CPP arts. 282, 302, 310, 311-316, 319; Lei 7.960/1989), cobertura do nó (prisões e medidas cautelares), estrutura mínima e referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L2-dir_privado_penal-teo-02.md",
+  "title": "Prisões e medidas cautelares: flagrante, temporária e preventiva",
+  "references": [
+   {
+    "source": "Código de Processo Penal (Decreto-Lei 3.689/1941)",
+    "citation": "arts. 282, §§ 2º, 3º, 4º e 6º; 302; 310; 311; 312, caput e § 2º; 313, I a III e §§ 1º e 2º; 315, § 2º; 316, caput e parágrafo único; 319",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": ["https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"],
+     "nota": "texto compilado lido (offsets 100000-300000): arts. 282, 311, 312, 315 e 316 com redação da Lei 13.964/2019; art. 319 pela Lei 12.403/2011; art. 313 recebeu incisos V (Lei 15.358/2026) e VI (Lei 15.487/2026); art. 310, caput, com redação da Lei 15.358/2026"
+    }
+   },
+   {
+    "source": "Lei 7.960/1989 (prisão temporária)",
+    "citation": "arts. 1º e 2º, caput",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7960.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": ["https://www.planalto.gov.br/ccivil_03/leis/l7960.htm"],
+     "nota": "cabimento (art. 1º), decretação por representação/requerimento e prazo de 5 + 5 dias (art. 2º) conferidos"
+    }
+   },
+   {
+    "source": "Lei 8.072/1990 (crimes hediondos)",
+    "citation": "art. 2º, § 4º",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": ["https://www.planalto.gov.br/ccivil_03/leis/l8072.htm"],
+     "nota": "prazo de 30 dias prorrogável por igual período (incluído pela Lei 11.464/2007)"
+    }
+   },
+   {
+    "source": "STF, ADIs 6.581 e 6.582 (art. 316, parágrafo único, do CPP)",
+    "citation": "Plenário, sessão virtual encerrada em 8/3/2022",
+    "url": "https://legis.senado.leg.br/norma/35565743",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": ["https://legis.senado.leg.br/norma/35565743", "https://legis.senado.leg.br/norma/35565818", "https://noticias.stf.jus.br/?p=55216"],
+     "nota": "tese (inobservância do prazo de 90 dias não implica revogação automática) confirmada só por resultados de busca; notícia do STF retornou 403"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L2-dir_privado_penal-teo-02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "título ampliado para refletir o nó (prisões e medidas cautelares)",
+   "incluídos art. 282 (§§ 2º, 3º, 4º), flagrante (arts. 302 e 310), temporária (Lei 7.960/1989 e Lei 8.072/1990), art. 313 §§ 1º e 2º, art. 315 § 2º, art. 316 (revisão a cada 90 dias) e art. 319",
+   "art. 311 confirmado: decretação apenas a requerimento/representação (Lei 13.964/2019)",
+   "seções 'Exemplos resolvidos' (4 casos) e 'Em resumo' criadas; 'Erros comuns' ampliada"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, processo penal): conferir vigência e redação dos dispositivos citados",
+   "o Planalto mostra alterações de 2026 no CPP (art. 313, V, pela Lei 15.358/2026; art. 313, VI, pela Lei 15.487/2026; art. 310, caput, pela Lei 15.358/2026, com audiência de custódia por videoconferência): confirmar no texto das leis e decidir se os novos incisos entram na ficha (hoje citados só como 'entre outras')",
+   "confirmar no site do STF a tese das ADIs 6.581/6.582 (fonte secundária)",
+   "temporária: avaliar menção aos requisitos fixados pelo STF nas ADIs 3.360 e 4.109 (não incluída por falta de verificação)"
+  ]
+ },
+ "log": [
+  {"data": "2026-12-10", "etapa": "ia_rodada_2", "evento": "CPP, Lei 7.960/1989 e Lei 8.072/1990 conferidos no Planalto; ficha ampliada para cobrir o nó"},
+  {"data": "2026-12-10", "etapa": "ia_rodada_2", "evento": "detectadas alterações de 2026 no CPP (arts. 310 e 313) e registradas como pendência"}
+ ]
+}

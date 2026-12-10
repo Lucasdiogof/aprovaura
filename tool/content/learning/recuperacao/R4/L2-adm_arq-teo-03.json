@@ -1,0 +1,78 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L2-adm_arq-teo-03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão IA (conteúdo e bibliografia), resolvendo verificações de fonte e preparando para revisor humano jurídico",
+ "ficha": {
+  "body_md_arquivo": "L2-adm_arq-teo-03.md",
+  "references": [
+   {
+    "source": "Planalto",
+    "citation": "Decreto 1.171/1994 (Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal), Anexo, itens II, III, VI, VII, VIII, XIV (alíneas a, c, g, i, m), XV (alínea a), XVI, XXII e XXIV",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "itens XVII, XIX, XX, XXI, XXIII e XXV revogados pelo Decreto 6.029/2007"
+    }
+   },
+   {
+    "source": "Planalto",
+    "citation": "Decreto 6.029/2007 (Sistema de Gestão da Ética do Poder Executivo Federal), arts. 1º a 5º, 10 a 12 e 25",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6029.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   },
+   {
+    "source": "Planalto",
+    "citation": "Lei 8.112/1990, art. 127 (penalidades disciplinares)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L2-adm_arq-teo-03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "itens do Anexo conferidos no texto do Planalto (atende ao ia_verificar)",
+   "item VII corrigido: exceções à publicidade (segurança nacional, investigações, interesse superior) em processo declarado sigiloso",
+   "revogações do Decreto 6.029/2007 (itens XVII, XIX, XX, XXI, XXIII, XXV) registradas; Sistema de Gestão da Ética, CEP e comissões setoriais descritos",
+   "deveres do item XIV e conceito amplo de servidor (item XXIV) acrescentados",
+   "Lei 8.112/1990, art. 127 citada para separar pena ética de penalidade disciplinar",
+   "seções 'Exemplo resolvido', 'Erros comuns' e 'Em resumo' novas; 'Dica de prova' virou 'Como cai na prova'"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: jurídico); revisão por IA não equivale a revisão humana",
+   "conferir resoluções da Comissão de Ética Pública que detalham o rito (ex.: Resolução CEP nº 10/2008, apenas referida na página do Decreto 6.029/2007)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão independente do conteúdo e da bibliografia; normas conferidas no Planalto/gov.br por webfetch; conteúdo ampliado e corrigido; volta para revisão humana"
+  }
+ ]
+}

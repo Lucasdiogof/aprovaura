@@ -1,0 +1,71 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-educacao_inclusiva-teoria-T01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: revisão de IA rodada 2 (conteúdo + referências) e verificação bibliográfica; ficha curta (192 palavras) sem estrutura mínima",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-educacao_inclusiva-teoria-T01.md",
+  "references": [
+   {
+    "source": "Lei Brasileira de Inclusão (Lei 13.146/2015)",
+    "citation": "arts. 2º, caput e §1º; 4º, caput e §1º; 27, caput e parágrafo único; 28, I, II, III, IV, V, X, XVII e §1º",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm"
+     ],
+     "nota": "Conferidos no Planalto em 2026-12-10. Art. 2º §1º marcado '(Vigência)' com remissão ao Decreto 11.063/2022; §3º do art. 2º incluído pela Lei 14.724/2023 (não usado). Art. 28 §1º: aplica às privadas os incisos I, II, III, V, VII a XVIII (não o IV), vedada cobrança adicional. Lei 15.249/2025 incluiu art. 3º XV e art. 28 XIX (não usados). Sem alteração nos dispositivos citados."
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L5-0005-educacao_inclusiva-teoria-T01",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "reescrita e expansão com estrutura mínima (192 → 812 palavras)",
+   "acrescentados: elementos do conceito do art. 2º, avaliação biopsicossocial (art. 2º §1º), art. 4º §1º com 'tecnologias assistivas', art. 27 parágrafo único, incisos do art. 28, alcance exato do §1º (inclui matrículas)",
+   "exemplo resolvido (escola privada, baixa visão) e erros comuns; diferenciação LBI x LDB para não sobrepor à T02"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G5"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana — perfil: jurídico (legislação educacional, vigência) + educação especial",
+   "ia_rodada_2 por outro agente, se exigida pelo pipeline",
+   "conferir se o art. 2º §1º (avaliação biopsicossocial) já tem regulamentação aplicável em vigor (Decreto 11.063/2022 citado na página) — a ficha só descreve o que a lei prevê",
+   "ADI 5357 (STF, escolas privadas e LBI) não citada por não ter sido conferida; revisor pode incluir",
+   "Revisão por agente de IA não equivale a revisão humana; ficha permanece pendente de revisão humana."
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão rodada 2: conteúdo correto quanto aos artigos citados; ficha expandida até a estrutura mínima"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "verificação bibliográfica: LBI arts. 2º, 4º, 27 e 28 conferidos no Planalto (webfetch)"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "estado revisao_humana_pendente; revisão por IA não equivale a revisão humana"
+  }
+ ]
+}

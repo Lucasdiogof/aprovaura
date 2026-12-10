@@ -1,0 +1,70 @@
+{
+ "schema": "rec/1",
+ "lote": "R5",
+ "source_id": "L6-0006-artes-teoria-T02",
+ "acao": "receber_fusao",
+ "alvo": null,
+ "motivo": "ficha-mãe do nó: recebe as seções das fichas curtas fundidas e é corrigida (estrutura mínima, LaTeX, referências)",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-artes-teoria-T02.md",
+  "references": [
+   {
+    "source": "GOMBRICH, E. H. A História da Arte. 16. ed. Rio de Janeiro: LTC",
+    "citation": "Capítulos sobre o Renascimento na Itália (perspectiva, Brunelleschi, Alberti, Leonardo, Michelangelo, Rafael)",
+    "isbn": "978-85-216-1185-1",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.buscape.com.br/livros/a-historia-da-arte-16-ed-2000-gombrich-ernst-hans-9788521611851"
+     ],
+     "nota": "ISBN e editora confirmados em catálogo; ano da edição diverge entre catálogos (2000/2025); capítulos não conferidos"
+    }
+   },
+   {
+    "source": "MEC, Base Nacional Comum Curricular",
+    "citation": "BNCC, Ensino Médio, área de Linguagens (Arte e Educação Física): referência curricular geral",
+    "url": "https://basenacionalcomum.mec.gov.br/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "nao_verificada",
+     "metodo": "nenhum",
+     "nota": "referência curricular geral; não sustenta datas nem classificações específicas"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-artes-teoria-T02",
+  "base": "theory_seed.json",
+  "fundidas": [
+   "L6-T-artes-compl-03"
+  ],
+  "mudancas": [
+   "meta-texto 'REVISÃO HUMANA NECESSÁRIA' removido da referência",
+   "referência de história da arte (Gombrich) adicionada",
+   "'Exemplo resolvido', 'Erros comuns' e 'Em resumo' novos",
+   "mecenato e Brunelleschi arquiteto"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessao de recuperacao R5"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "ia_rodada_2 (paridade de revisão) no lote do alvo",
+   "revisão humana do conteúdo fundido"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "fusão e correção; referências verificadas por web quando possível; volta para revisão humana"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-legislacao_especifica-teoria-T01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão (conteúdo + referências); ficha curta (148 palavras) expandida até a estrutura mínima e preparada para revisor jurídico",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-legislacao_especifica-teoria-T01.md",
+  "references": [
+   {
+    "source": "Planalto — Lei 8.112/1990 (texto compilado)",
+    "citation": "Lei 8.112/1990, arts. 127, 128, 129, 130 §§1º-2º, 132, 141, 142 (I-III, §§1º-4º), 143, 145, 146, 152 e 167",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm"
+     ],
+     "nota": "URL abre (texto compilado). Conferidos no texto vigente: 127 (seis penas; nota 'Vide ADPF 418' na cassação), 128 e parágrafo único (Lei 9.527/1997), 129, 130 caput e §§1º-2º, 132 I-XIII, 141 I-IV, 142 I-III e §§1º-4º, 143 caput, 145, 146, 152 caput, 167 caput. Nenhuma alteração posterior a 2018 nesses artigos no compilado. Arts. 134 e 135 (hipóteses de cassação e destituição, resumidas na tabela) não foram abertos especificamente."
+    }
+   },
+   {
+    "source": "STJ — Súmula 635 (Primeira Seção)",
+    "citation": "Súmula 635/STJ, Primeira Seção, aprovada em 12/06/2019, DJe 17/06/2019: termo inicial da prescrição do art. 142 da Lei 8.112/1990 (conhecimento pela autoridade competente) e retomada integral após 140 dias da interrupção",
+    "url": "https://arquivocidadao.stj.jus.br/index.php/sumula-635?sf_culture=pt_BR",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://arquivocidadao.stj.jus.br/index.php/sumula-635?sf_culture=pt_BR",
+      "https://repositorio.cgu.gov.br/bitstream/1/33849/5/S%c3%bamula%20635.pdf"
+     ],
+     "nota": "teor (termo inicial, interrupção, 140 dias) e data confirmados só por resultados de busca e fontes secundárias; SCON do STJ respondeu 403 e o PDF da revista do STJ veio ilegível; enunciado integral não conferido na fonte oficial"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L5-0005-legislacao_especifica-teoria-T01",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "palavras: 148 -> 967",
+   "reescrita e expansão de 148 palavras para estrutura completa (Ideia central, penalidades, competência, apuração, prescrição, Exemplo resolvido, Erros comuns, Em resumo)",
+   "tabelas de penalidades e prazos prescricionais; arts. 129, 130 §§1º-2º, 132, 141, 145, 146, 152 e 167 incluídos",
+   "precisado o termo inicial (conhecimento pela autoridade competente) e o limite de 140 dias da interrupção com base na Súmula 635/STJ",
+   "incluídos §2º (infração também crime: prazos da lei penal) e §4º do art. 142",
+   "exemplo resolvido com contagem de prazo prescricional",
+   "referência do STJ acrescentada; URL do Planalto conferida"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G5 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana — perfil: jurídico (direito administrativo / proteção de dados, vigência)",
+   "conferir o enunciado integral da Súmula 635/STJ na fonte oficial (SCON bloqueou acesso automatizado)",
+   "arts. 134 e 135 da Lei 8.112 (cassação/destituição) não abertos especificamente; descrição sintética na tabela",
+   "revisor pode avaliar se convém mencionar a ADPF 418 (constitucionalidade da cassação de aposentadoria), indicada só como nota no compilado",
+   "revisão por agente de IA (rodada 2) não equivale a revisão humana; estado máximo revisao_humana_pendente"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão de conteúdo e referências; normas conferidas no Planalto por webfetch; ficha reescrita/expandida; revisão por agente de IA (rodada 2) não equivale a revisão humana; estado máximo revisao_humana_pendente"
+  }
+ ]
+}

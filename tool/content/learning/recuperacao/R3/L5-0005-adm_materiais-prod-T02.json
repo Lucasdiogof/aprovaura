@@ -1,0 +1,72 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L5-0005-adm_materiais-prod-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "esqueleto curto reescrito como ficha completa do nó (rascunho usado como roteiro), com LaTeX e exemplos com cálculo conferido",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-adm_materiais-prod-T02.md",
+  "references": [
+   {
+    "source": "DIAS, Marco Aurélio P. Administração de materiais: princípios, conceitos e gestão. 7. ed. Barueri: Atlas, 2023",
+    "citation": "dimensionamento e controle de estoques: lote econômico, ponto de pedido, estoque de segurança, sistemas de reposição",
+    "isbn": "9786559774784",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://minhabiblioteca.com.br/catalogo/livro/98746/administra-o-de-materiais"
+     ],
+     "nota": "edição, ano, editora e ISBN impresso conferidos no catálogo Minha Biblioteca; capítulos indicados por assunto, sem número de página"
+    }
+   },
+   {
+    "source": "BALLOU, Ronald H. Gerenciamento da cadeia de suprimentos/logística empresarial. 5. ed. Porto Alegre: Bookman, 2006",
+    "citation": "modelo do lote econômico, ponto de pedido e estoque de segurança com nível de serviço",
+    "isbn": "9788560031467",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://minhabiblioteca.com.br/catalogo/livro/73180/gerenciamento-da-cadeia-de-suprimentos"
+     ],
+     "nota": "edição, ano, editora e ISBN conferidos no catálogo Minha Biblioteca (ISBN impresso 9788560031467; digital 9788536305912)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-adm_materiais-prod-T02",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "reescrita como ficha completa a partir do rascunho de 71 palavras",
+   "LEC, custo total, ponto de pedido, estoque de segurança e estoque médio convertidos para LaTeX (antes texto plano)",
+   "hipóteses do modelo, desconto por quantidade e sistemas de reposição (contínua, periódica, duas gavetas)",
+   "2 exemplos com cálculo conferido (LEC 600, PP 300, ES 39,6 -> 40, PP 220)",
+   "referência só de banca substituída por manuais didáticos com ISBN"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R3"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/logística)",
+   "revisão por agente não equivale a revisão humana; estado máximo atingível aqui é o atual"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "recuperação R3 pelo agente G1: conteúdo revisado e reescrito; referências conferidas por WebFetch/WebSearch; contas dos exemplos conferidas em Python; estado revisada_ia"
+  }
+ ]
+}

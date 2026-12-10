@@ -1,0 +1,35 @@
+{
+ "schema": "rec/1",
+ "lote": "R5",
+ "source_id": "L6-T-governanca_controle-compl-04",
+ "acao": "descartar",
+ "alvo": "L6-0006-governanca_controle-teoria-T01",
+ "secao_destino": "(nenhuma)",
+ "motivo": "planejada como 'Em resumo' da T01, mas trata das três linhas (conteúdo da governanca_controle-T02, onde já está integralmente); fundir na T01 criaria seção fora do tema",
+ "aproveitado": "nada (conteúdo já presente na governanca_controle-T02)",
+ "descartado": "todo o texto, por duplicidade",
+ "ficha": null,
+ "procedencia": {
+  "origem": "L6-T-governanca_controle-compl-04",
+  "fundidas": [],
+  "mudancas": [
+   "aposentada sem aproveitamento (duplicata)"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessao de recuperacao R5"
+ },
+ "revisao": {
+  "estado": "aposentada",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": []
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "descartar: planejada como 'Em resumo' da T01, mas trata das três linhas (conteúdo da governanca_controle-T02, onde já está integralmente); fundir na T01 criaria seção fora do tema"
+  }
+ ]
+}

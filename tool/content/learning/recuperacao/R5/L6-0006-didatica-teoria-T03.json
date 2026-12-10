@@ -1,0 +1,75 @@
+{
+ "schema": "rec/1",
+ "lote": "R5",
+ "source_id": "L6-0006-didatica-teoria-T03",
+ "acao": "receber_fusao",
+ "alvo": null,
+ "motivo": "ficha-mãe do nó: recebe as seções das fichas curtas fundidas e é corrigida (estrutura mínima, LaTeX, referências)",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-didatica-teoria-T03.md",
+  "references": [
+   {
+    "source": "VIGOTSKI, L. S. A formação social da mente. São Paulo: Martins Fontes",
+    "citation": "Conceito de zona de desenvolvimento proximal",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "nao_verificada",
+     "metodo": "nenhum",
+     "nota": "obra clássica; edição e capítulo não conferidos nesta rodada"
+    }
+   },
+   {
+    "source": "FREIRE, P. Pedagogia da Autonomia: saberes necessários à prática educativa. São Paulo: Paz e Terra, 1996",
+    "citation": "Ensinar não é transferir conhecimento",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "nao_verificada",
+     "metodo": "nenhum",
+     "nota": "obra clássica; edição não conferida nesta rodada"
+    }
+   },
+   {
+    "source": "FREIRE, P. Pedagogia do Oprimido. Rio de Janeiro: Paz e Terra",
+    "citation": "Crítica à educação bancária (cap. 2)",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "nao_verificada",
+     "metodo": "nenhum",
+     "nota": "obra clássica; edição não conferida nesta rodada"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-didatica-teoria-T03",
+  "base": "theory_seed.json",
+  "fundidas": [
+   "L6-T-didatica-compl-04",
+   "L6-T-didatica-compl-06"
+  ],
+  "mudancas": [
+   "meta-texto removido das referências",
+   "Piaget e educação bancária (Freire) adicionados",
+   "'Exemplo resolvido' com frações e 'Em resumo' novos"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessao de recuperacao R5"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "ia_rodada_2 (paridade de revisão) no lote do alvo",
+   "revisão humana do conteúdo fundido"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "fusão e correção; referências verificadas por web quando possível; volta para revisão humana"
+  }
+ ]
+}

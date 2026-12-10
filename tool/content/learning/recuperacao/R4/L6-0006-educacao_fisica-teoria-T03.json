@@ -1,0 +1,77 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-educacao_fisica-teoria-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão; regras conferidas nas Official Volleyball Rules 2025-2028 da FIVB (líbero, ponto por jogada, sets, bloqueio, rodízio, nova regra de posição no saque); meta-texto removido da referência; estrutura completada",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-educacao_fisica-teoria-T03.md",
+  "references": [
+   {
+    "source": "FIVB. Official Volleyball Rules 2025-2028. Aprovadas pelo 39º Congresso Mundial da FIVB (2024); publicadas em 2025",
+    "citation": "Regras 6.1.3 (ponto por jogada), 6.2 e 6.3 (sets a 25, quinto set a 15, dois pontos de vantagem, vence quem ganha três sets), 7.4 e 7.4.1 (posições 1 a 6; equipe que recebe em ordem de rodízio, equipe que saca livre no saque), 7.6.2 (rodízio horário), 9.1 e 9.1.1 (três toques, toques consecutivos), 14.4 (bloqueio não conta como toque), 19.2-19.3 (líbero)",
+    "url": "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": ["https://www.fivb.com/volleyball/the-game/official-volleyball-rules/", "https://www.fivb.com/wp-content/uploads/2025/01/FIVB-Volleyball_Rules2025_2028-EN-v05.pdf"],
+     "nota": "PDF oficial (89 p.) baixado da página de regras da FIVB e lido; regra 7.4 com a mudança de 2025 conferida"
+    }
+   },
+   {
+    "source": "FIVB. Volleyball Rules modification 2025-2028 (quadro comparativo 2021-2024 x 2025-2028, versão 20250206), distribuído pela Volleyball Association of Hong Kong, China",
+    "citation": "Mudança da regra 7.4: a equipe que saca pode ocupar qualquer posição no momento do saque; 7.4.4 ajustada",
+    "url": "https://vbahk.org.hk/items/media/Refereeing/202528_Volleyball_Rules/VB/fivbvolleyball_rulesmodification20252028.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": ["https://vbahk.org.hk/items/media/Refereeing/202528_Volleyball_Rules/VB/fivbvolleyball_rulesmodification20252028.pdf"],
+     "nota": "PDF baixado e lido; confirma a comparação de redação com o texto oficial acima"
+    }
+   },
+   {
+    "source": "FIVB. Volleyball Glossary (página The Game)",
+    "citation": "Ratificação do sistema de ponto por jogada (rally point) no Congresso Mundial da FIVB de outubro de 1998",
+    "url": "https://www.fivb.com/volleyball/the-game/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": ["https://www.fivb.com/volleyball/the-game/"],
+     "nota": "página lida; a mesma página dá 1996 para o líbero, enquanto a página Basic Rules da FIVB dá 1998: o corpo não cita ano do líbero"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-educacao_fisica-teoria-T03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "meta-texto 'REVISÃO HUMANA NECESSÁRIA' e BNCC genérica removidos; regras oficiais FIVB como referência",
+   "regra de 2025 adotada: só a equipe que recebe precisa estar em ordem de rodízio no saque (7.4)",
+   "líbero: precisado 'não ataca acima da rede' (bola inteiramente acima do bordo superior), levantamento de toque na zona de frente, trocas fora da contagem de substituições",
+   "data da pontuação: 'fim dos anos 1990' precisado para ratificação pela FIVB em 1998",
+   "posições numeradas, exemplo resolvido, erros no formato erro/atração/correção, Como cai na prova e Em resumo novos"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Educação Física, esportes coletivos / arbitragem de voleibol)",
+   "regras de teste FIVB para 2026 (posição da equipe que recebe) não incorporadas: são experimentais",
+   "proposta de fusão da L6-T-educacao_fisica-compl-06 (mesmo nó) neste texto, não executada"
+  ]
+ },
+ "log": [
+  {"data": "2026-12-10", "etapa": "ia_rodada_2", "evento": "regras FIVB 2025-2028 lidas no PDF oficial; regra de 2025 sobre posição no saque adotada; volta para revisão humana"}
+ ]
+}

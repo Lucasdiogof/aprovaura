@@ -1,9 +1,9 @@
 {
  "rpc": "get_learning_availability",
  "as": "aluno_1",
- "content_type": "application/json; charset=utf-8",
- "note": "escrito à mão (sem banco): nada publicado",
+ "note": "PostgREST 14.18 real; nada publicado",
  "params": {},
  "status": 200,
- "raw": "{\"theory_subjects\": [], \"track_subjects\": [], \"has_theory\": false, \"has_tracks\": false}"
+ "content_type": "application/json; charset=utf-8",
+ "raw": "{\"has_theory\": false, \"has_tracks\": false, \"track_subjects\": [], \"theory_subjects\": []}"
 }

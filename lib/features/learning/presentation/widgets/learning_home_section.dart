@@ -56,7 +56,7 @@ class _Body extends StatelessWidget {
     final t = LearningStrings(language);
     final colors = context.colors;
     final hasTracks = context.select(
-      (LearningAvailabilityCubit c) => c.state.hasTracks,
+      (LearningAvailabilityCubit c) => c.state?.hasTracks ?? false,
     );
     return BlocBuilder<ContinueLearningCubit, ContinueLearningState>(
       builder: (context, state) {

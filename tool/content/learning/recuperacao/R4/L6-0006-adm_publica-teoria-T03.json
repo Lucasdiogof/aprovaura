@@ -1,0 +1,90 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-adm_publica-teoria-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão IA (conteúdo e bibliografia), resolvendo verificações de fonte e preparando para revisor humano jurídico",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-adm_publica-teoria-T03.md",
+  "references": [
+   {
+    "source": "Constituição Federal de 1988 (compilada)",
+    "citation": "CF/88, arts. 5º, XXXIII, 37, caput, 70, 71 e 74, §§1º e 2º",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "texto compilado lido em 2026-12-10"
+    }
+   },
+   {
+    "source": "Planalto",
+    "citation": "Lei 12.527/2011 (Lei de Acesso à Informação), arts. 3º, I, 8º, 10, §3º, 11, 15 e 24, §1º",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   },
+   {
+    "source": "Planalto",
+    "citation": "Lei 13.460/2017 (direitos do usuário de serviços públicos), caps. IV (ouvidorias, arts. 13 a 17) e V (conselhos de usuários, arts. 18 a 22); art. 16",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   },
+   {
+    "source": "Planalto",
+    "citation": "Lei 14.129/2021 (Governo Digital), arts. 1º e 2º",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14129.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L6-0006-adm_publica-teoria-T03",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [
+   "L6-T-adm_publica-compl-02"
+  ],
+  "mudancas": [
+   "CF arts. 5º XXXIII, 37, 70, 71 e 74 conferidos no texto compilado (antes 'nao_verificada' e 'de memória')",
+   "nova seção 'Controle institucional na Constituição' (arts. 70, 71, 74 §1º)",
+   "LAI: prazos (art. 11), recurso (art. 15), vedação de exigir motivação (art. 10 §3º) e prazos de sigilo (art. 24 §1º)",
+   "Lei 13.460/2017: capítulos e prazo da ouvidoria (art. 16) precisados",
+   "seção 'Governo digital' retirada: o tema tem nó próprio (ficha promovida L6-T-adm_publica-compl-04 no R3)",
+   "exemplo 3 refeito com prazo da LAI; 'Como cai na prova' novo; expires_at"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: jurídico); revisão por IA não equivale a revisão humana",
+   "conferir a referência acadêmica para a tipologia vertical/horizontal de accountability (não citada nesta rodada)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão independente do conteúdo e da bibliografia; normas conferidas no Planalto/gov.br por webfetch; conteúdo ampliado e corrigido; volta para revisão humana"
+  }
+ ]
+}

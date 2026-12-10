@@ -1,0 +1,99 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-gestao_projetos-teoria-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão IA (nunca passou) sobre a versão fundida do R5 e resolução do verificar_fonte (Guia do Scrum)",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-gestao_projetos-teoria-T03.md",
+  "references": [
+   {
+    "source": "SCHWABER, K.; SUTHERLAND, J. The Scrum Guide. Versão de novembro de 2020",
+    "citation": "Responsabilidades, eventos e tempos máximos, artefatos e compromissos, cancelamento da Sprint",
+    "url": "https://scrumguides.org/scrum-guide.html",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://scrumguides.org/scrum-guide.html"
+     ],
+     "nota": "conferidos: Sprint de até um mês, tempos máximos dos eventos, time de 10 ou menos, Sprint Backlog pelos Developers, cancelamento só pelo Product Owner"
+    }
+   },
+   {
+    "source": "Manifesto para Desenvolvimento Ágil de Software (2001)",
+    "citation": "Valores do Manifesto Ágil (versão em português)",
+    "url": "https://agilemanifesto.org/iso/ptbr/manifesto.html",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://agilemanifesto.org/iso/ptbr/manifesto.html"
+     ],
+     "nota": "HTTP 200 nesta data"
+    }
+   },
+   {
+    "source": "PROJECT MANAGEMENT INSTITUTE; AGILE ALLIANCE. Guia de Prática Ágil (Agile Practice Guide, edição em português). Newtown Square: PMI, 2017",
+    "citation": "Contínuo de ciclos de vida (preditivo, iterativo, incremental, ágil) e abordagens híbridas; Kanban",
+    "url": "https://www.pmi.org/shop/p-/book/agile-practice-guide-(brazilian-portuguese)/00101603401",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.pmi.org/shop/p-/book/agile-practice-guide-(brazilian-portuguese)/00101603401"
+     ],
+     "nota": "existência da edição em português conferida no catálogo do PMI por busca; capítulos não lidos"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-gestao_projetos-teoria-T03",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [
+   "L6-T-gestao_projetos-compl-03"
+  ],
+  "mudancas": [
+   "verificar_fonte resolvido: Guia do Scrum de novembro de 2020 lido (webfetch)",
+   "acrescentados: tempos máximos dos eventos, time único de até cerca de 10 pessoas, 'responsabilidades' em vez de 'papéis', Sprint Backlog pelos Desenvolvedores, cancelamento só pelo Product Owner",
+   "velocidade marcada como prática complementar (não consta do Guia)",
+   "exemplo 5 (cancelamento da Sprint) e erro comum sobre cancelamento",
+   "Guia de Prática Ágil do PMI (parcial) para híbridos/Kanban"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/contabilidade/economia)",
+   "revisão de IA (rodada 2) não equivale a revisão humana",
+   "Guia de Prática Ágil: só existência conferida; Kanban sem referência primária própria (Kanban Guide não consultado)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2 (G1 R4); base = recuperacao/R5; fundidas copiadas do R5"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "verificar_fonte_1 (Guia do Scrum, versão) resolvido: versão de novembro de 2020 conferida por webfetch"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "nenhum erro conceitual na versão do R5; ampliada com timeboxes e regras de 2020"
+  }
+ ]
+}

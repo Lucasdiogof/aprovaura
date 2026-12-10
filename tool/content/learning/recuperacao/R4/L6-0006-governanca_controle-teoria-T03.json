@@ -1,0 +1,102 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-governanca_controle-teoria-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão IA (nunca passou) sobre a versão fundida do R5 e resolução dos verificar_fonte (Lei 12.846, decreto regulamentador)",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-governanca_controle-teoria-T03.md",
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma",
+  "references": [
+   {
+    "source": "Planalto",
+    "citation": "Lei nº 12.846, de 1º de agosto de 2013 (Lei Anticorrupção), arts. 1º, 2º, 3º, 5º, 6º (I, II e §4º), 7º, VIII, 16, 19 e 25",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm"
+     ],
+     "nota": "dispositivos lidos; MP 703/2015 perdeu vigência, valendo a redação original dos arts. 16 e 25"
+    }
+   },
+   {
+    "source": "Planalto",
+    "citation": "Decreto nº 11.129, de 11 de julho de 2022 (regulamenta a Lei 12.846/2013), arts. 23, V, 56, 57, 70 e 71",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/D11129.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/D11129.htm"
+     ],
+     "nota": "art. 57 com 15 incisos; art. 70 revoga o Decreto 8.420/2015; vigência em 18/7/2022 (art. 71)"
+    }
+   },
+   {
+    "source": "Controladoria-Geral da União",
+    "citation": "Programa de Integridade: diretrizes para empresas privadas",
+    "url": "https://www.gov.br/cgu/pt-br/centrais-de-conteudo/publicacoes/integridade/arquivos/programa-de-integridade-diretrizes-para-empresas-privadas.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "http_status",
+     "evidencia": [
+      "https://www.gov.br/cgu/pt-br/centrais-de-conteudo/publicacoes/integridade/arquivos/programa-de-integridade-diretrizes-para-empresas-privadas.pdf"
+     ],
+     "nota": "HTTP 200; edição e conteúdo não lidos; guia anterior ao Decreto 11.129/2022 (situação rebaixada de verificada para parcial)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-governanca_controle-teoria-T03",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [
+   "L6-T-governanca_controle-compl-05"
+  ],
+  "mudancas": [
+   "verificar_fonte resolvidos: Lei 12.846 e Decreto 11.129 relidos no Planalto",
+   "acrescentados: tributos excluídos da base da multa, faixa de R$ 6 mil a R$ 60 milhões (art. 6º §4º), prescrição (art. 25), 15 parâmetros do art. 57, redução de até 5% da base (art. 23, V), vigência do decreto",
+   "exemplo resolvido com cálculo da faixa da multa e da redução por leniência (conferido com Python)",
+   "erro comum 7 (leniência não dispensa reparação)",
+   "guia da CGU rebaixado para parcial (só HTTP 200)"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: jurídico)",
+   "revisão de IA (rodada 2) não equivale a revisão humana",
+   "guia da CGU: confirmar edição posterior a 2022, se houver",
+   "vigência: renovar conferência até 2027-12-10"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2 (G1 R4); base = recuperacao/R5; fundidas copiadas do R5"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "verificar_fonte_2 resolvido: arts. 6, 16, 19 e 25 da lei e arts. 23, 56, 57 e 70 do decreto lidos no Planalto"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "nenhum erro na versão do R5; ampliada com §4º do art. 6º, prescrição e redução da base pelo programa de integridade"
+  }
+ ]
+}

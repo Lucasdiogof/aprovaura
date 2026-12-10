@@ -1,0 +1,81 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L6-T-literatura-compl-01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2: completar referências (escansão do verso de Camões conferida em edição de domínio público) e estrutura de exemplo resolvido",
+ "ficha": {
+  "body_md_arquivo": "L6-T-literatura-compl-01.md",
+  "references": [
+   {
+    "source": "CAMÕES, Luís de. Obras completas de Luis de Camões, tomo II (Clássicos portugueses). Lisboa, 1843. Project Gutenberg, ebook 31509",
+    "citation": "Soneto LXXXI, verso inicial 'Amor he hum fogo que arde sem se ver' (texto em domínio público usado no exemplo 1)",
+    "url": "https://www.gutenberg.org/ebooks/31509",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.gutenberg.org/cache/epub/31509/pg31509.txt"
+     ],
+     "nota": "texto baixado do Gutenberg nesta data; o soneto aparece como LXXXI com 'hum' (= um). A forma sem 'um' circula em edições escolares; o corpo registra as duas variantes e mostra que ambas dão decassílabo heroico (tônicas na 6ª e 10ª)"
+    }
+   },
+   {
+    "source": "GOLDSTEIN, Norma. Versos, sons, ritmos. São Paulo: Ática (série Princípios)",
+    "citation": "Manual didático de versificação: contagem de sílabas poéticas, elisão, medidas e acentuação do decassílabo",
+    "url": "https://repositorio.usp.br/item/001379111",
+    "isbn": "85-08-02394-4",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "obra e ISBN da edição de 2000 confirmados no catálogo do Repositório USP; capítulo/página não conferidos"
+    }
+   },
+   {
+    "source": "SANTOS, Alckmar Luiz dos. Compilações e repetições no Tratado de versificação de Olavo Bilac e Guimarães Passos. Revista Brasileira de Literatura Comparada, 2024",
+    "citation": "Estudo sobre o Tratado de versificação (Bilac e Guimarães Passos, c. 1905), manual clássico de metrificação em língua portuguesa",
+    "url": "https://doaj.org/article/05ba059ec4e04c51a8fccd0dc22dd627",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "artigo localizado (DOAJ/Abralic, DOI 10.1590/2596-304x20242651e20240861); o Tratado original não foi encontrado digitalizado em acervo público, por isso citado por meio do estudo"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-literatura-compl-01",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "escansão revista: verso dado na forma da edição de 1843 ('Amor é um fogo...') com elisão é‿um, e a variante escolar sem 'um'; ambas = 10 sílabas, tônicas 2-4-6-10, heroico",
+   "exemplo 2 autoral (redondilha maior) e exemplo 3 (soneto) com raciocínio",
+   "erros comuns ampliados para 3 com erro → por que atrai → correção; 'Estratégia' virou 'Dica de prova'",
+   "referências novas (antes sem referência)"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Linguagens/Literatura — versificação)",
+   "conferir capítulo/página do manual de Goldstein na edição física",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "escansão conferida em edição de domínio público; estrutura completada; referências verificadas por web"
+  }
+ ]
+}

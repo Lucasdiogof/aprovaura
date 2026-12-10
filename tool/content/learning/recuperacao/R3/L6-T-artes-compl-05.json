@@ -1,0 +1,94 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L6-T-artes-compl-05",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R3: promover a lista curta de erros comuns a texto completo do nó Barroco (artes visuais)",
+ "ficha": {
+  "body_md_arquivo": "L6-T-artes-compl-05.md",
+  "title": "Barroco nas artes visuais: contraste, movimento e emoção",
+  "kind": "ficha",
+  "references": [
+   {
+    "source": "Tate, Art Terms: Baroque",
+    "citation": "Estilo dominante no século XVII, auge em Roma c. 1630-1680, associação com a Contrarreforma; Bernini e Rubens; também retratos, naturezas-mortas e temas mitológicos",
+    "url": "https://www.tate.org.uk/art/art-terms/b/baroque",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página aberta"
+    }
+   },
+   {
+    "source": "The National Gallery (Londres), Michelangelo Merisi da Caravaggio",
+    "citation": "Caravaggio (1571-1610): iluminação dramática, modelos do povo, influência em toda a Europa",
+    "url": "https://www.nationalgallery.org.uk/artists/michelangelo-merisi-da-caravaggio",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página aberta"
+    }
+   },
+   {
+    "source": "UNESCO World Heritage Centre, Sanctuary of Bom Jesus do Congonhas",
+    "citation": "Profetas em pedra-sabão de Aleijadinho no adro do santuário; decoração interna em estilo Rococó; inscrição em 1985",
+    "url": "https://whc.unesco.org/en/list/334/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "página oficial bloqueou o acesso automatizado (403); dados conferidos por trechos da própria página e de fontes secundárias na busca"
+    }
+   },
+   {
+    "source": "GOMBRICH, E. H. A História da Arte. 16. ed. Rio de Janeiro: LTC",
+    "citation": "Capítulos sobre o século XVII na Itália, Flandres e Holanda (Caravaggio, Bernini, Rubens)",
+    "isbn": "978-85-216-1185-1",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.buscape.com.br/livros/a-historia-da-arte-16-ed-2000-gombrich-ernst-hans-9788521611851"
+     ],
+     "nota": "ISBN e editora confirmados em catálogo na rodada anterior; ano da edição diverge entre catálogos (2000/2025); capítulos não conferidos"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-artes-compl-05",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "promovida de erros comuns a texto completo: ideia central, características, nomes da Europa, Barroco mineiro, exemplo resolvido, 5 erros comuns, como cai na prova, em resumo",
+   "nuance Barroco/Rococó em Minas Gerais adicionada",
+   "obras e locais de Aleijadinho (Congonhas) e Ataíde (forro de São Francisco de Assis, Ouro Preto)",
+   "erro sobre confusão com o Barroco literário para separar do nó de Literatura",
+   "título novo"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Linguagens/Artes visuais, história da arte colonial brasileira)",
+   "fonte do IPHAN sobre Aleijadinho e Ataíde não localizada; datas dos profetas (c. 1800-1805) deixadas fora do texto",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "revisão de conteúdo e referências verificadas pela web; revisada"
+  }
+ ]
+}

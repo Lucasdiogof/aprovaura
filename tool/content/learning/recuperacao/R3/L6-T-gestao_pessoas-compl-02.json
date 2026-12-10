@@ -1,0 +1,85 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L6-T-gestao_pessoas-compl-02",
+ "acao": "reclassificar",
+ "alvo": null,
+ "motivo": "nó 'Recrutamento e seleção' sem ficha-mãe: complemento curto (111 palavras, exemplo_resolvido) promovido a ficha completa do nó",
+ "ficha": {
+  "body_md_arquivo": "L6-T-gestao_pessoas-compl-02.md",
+  "kind": "ficha",
+  "title": "Recrutamento e seleção: fontes, técnicas e critérios de escolha",
+  "references": [
+   {
+    "source": "CHIAVENATO, I.; CHIAVENATO, L.; BAZZOLA, C. Gestão de pessoas: o novo papel da gestão do talento humano. 6. ed. Barueri: Atlas (GEN), 2025",
+    "citation": "Recrutamento e seleção de pessoas",
+    "isbn": "9786559777501",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.martinsfontespaulista.com.br/gestao-de-pessoas---o-novo-papel-da-gestao-do-talento-humano-1153947/p"
+     ],
+     "nota": "edição (6. ed., 2025), editora e ISBN conferidos em catálogo de livraria; capítulo e paginação não conferidos"
+    }
+   },
+   {
+    "source": "DUTRA, J. S. Gestão de pessoas: modelo, processos, tendências e perspectivas. 2. ed. São Paulo: Atlas (GEN), 2016",
+    "citation": "Captação e internalização de pessoas",
+    "isbn": "9788597003659",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.martinsfontespaulista.com.br/gestao-de-pessoas---modelo--processos--tendencias-e-perspectivas-775741/p",
+      "https://www6g.senado.gov.br/institucional/biblioteca/arquivo-sumario-publicacao/A/10823"
+     ],
+     "nota": "edição (2. ed., 2016) e ISBN conferidos em catálogo de livraria; sumário no acervo do Senado; capítulo não conferido"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-gestao_pessoas-compl-02",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "kind exemplo_resolvido → ficha; título ampliado ao nó",
+   "reescrita completa: definições, recrutamento interno/externo/misto, fontes, seleção como comparação, técnicas, validade e confiabilidade, linha e staff",
+   "os dois exemplos do rascunho reescritos e um terceiro (simulação × entrevista) acrescentado",
+   "erros comuns ampliados de 2 para 5; referências didáticas com ISBN (antes nenhuma)"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R3"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/contabilidade/economia); o estado revisada_ia não equivale a revisão humana",
+   "ia_rodada_2 (revisão independente)",
+   "Chiavenato e Dutra conferidos como obra/edição/ISBN, não por capítulo"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "rascunho usado só como roteiro; reescrita como ficha completa do nó"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "acao reclassificar por mudança de kind e título"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "referências verificadas por web (catálogos de livraria e biblioteca)"
+  }
+ ]
+}

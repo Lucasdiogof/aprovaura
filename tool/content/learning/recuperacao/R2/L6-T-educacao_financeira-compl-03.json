@@ -1,0 +1,77 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L6-T-educacao_financeira-compl-03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2: completar referências verificáveis, LaTeX e enxugar para a faixa do tipo resumo",
+ "ficha": {
+  "body_md_arquivo": "L6-T-educacao_financeira-compl-03.md",
+  "references": [
+   {
+    "source": "Banco Central do Brasil. Caderno de Educação Financeira: gestão de finanças pessoais. 2. ed. revisada. Brasília: BCB, 2026",
+    "citation": "Módulo 6 (6.2 Proteção e prevenção de riscos; 6.3 Como funcionam os seguros; 6.4 Cuidados na contratação de seguros; 6.7 Opções financeiras para a aposentadoria)",
+    "url": "https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.bcb.gov.br/content/cidadaniafinanceira/documentos_cidadania/Cuidando_do_seu_dinheiro_Gestao_de_Financas_Pessoais/caderno_cidadania_financeira.pdf",
+      "https://www.bcb.gov.br/pre/pef/port/caderno_cidadania_financeira.pdf"
+     ],
+     "nota": "PDF baixado e lido: folha de rosto 'Versão 2026 - 2ª edição revisada' (1ª ed. 2013) e sumário com o módulo citado; o endereço antigo /pre/pef/port/ agora só redireciona para este"
+    }
+   },
+   {
+    "source": "Superintendência de Seguros Privados (SUSEP). Portal Meu Futuro Seguro",
+    "citation": "PGBL & VGBL: natureza (PGBL previdência complementar aberta; VGBL seguro de pessoas), tributação no resgate e ausência de rentabilidade mínima garantida na acumulação",
+    "url": "https://www.gov.br/susep/pt-br/assuntos/meu-futuro-seguro/seguros-previdencia-e-capitalizacao/providencia-complementar-aberta/pgbl-vgbl",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.gov.br/susep/pt-br/assuntos/meu-futuro-seguro/seguros-previdencia-e-capitalizacao/providencia-complementar-aberta/pgbl-vgbl"
+     ],
+     "nota": "página oficial lida (publicada 15/09/2022, modificada 22/09/2022); valores de dedução não reproduzidos na ficha por serem voláteis"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-educacao_financeira-compl-03",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "contas de custo esperado convertidas para LaTeX (antes '0.03 x 20.000' em texto plano) e recalculadas (600; 1.260)",
+   "fórmula de valor futuro de aportes retirada (já está no exemplo resolvido compl-02) para caber na faixa de 'resumo'",
+   "acréscimo: PGBL/VGBL diferem sobretudo na tributação e não garantem rentabilidade na acumulação (SUSEP), sem valores",
+   "'Estratégia' e 'Progressão e temas relacionados' removidas; tabela enxugada; 'Em resumo' novo; 669 -> abaixo de 500 palavras"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R2"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: finanças)",
+   "revisão IA não equivale a revisão humana; ficha não pode ser publicada como aprovada sem revisor"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "R2: LaTeX e contas conferidas; referências BCB e SUSEP"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "decisão: kind resumo mantido; texto reduzido para a faixa 80-500"
+  }
+ ]
+}

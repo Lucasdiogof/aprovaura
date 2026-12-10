@@ -1,0 +1,99 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-T-dir_ambiental-compl-05",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo contra a lei vigente, estrutura mínima completada, referências verificadas pela web; resolvido verificar_fonte_1 (art. 17, § 3º após a ADI 4.757) e compatibilidade com a Lei 15.190/2025",
+ "ficha": {
+  "body_md_arquivo": "L6-T-dir_ambiental-compl-05.md",
+  "references": [
+   {
+    "source": "Política Nacional do Meio Ambiente (Lei 6.938/1981)",
+    "citation": "Lei 6.938/1981, art. 10, caput; art. 14, § 1º",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6938compilada.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l6938compilada.htm"
+     ],
+     "nota": "lidos na versão compilada"
+    }
+   },
+   {
+    "source": "Lei Complementar 140/2011",
+    "citation": "LC 140/2011, arts. 7º, XIV, 'e'; 9º, XIV; 13, caput e § 1º; 14, § 3º; 15; 17, caput e § 3º",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm"
+     ],
+     "nota": "lidos no Planalto"
+    }
+   },
+   {
+    "source": "STF, ADI 4.757/DF, Pleno, rel. Min. Rosa Weber, j. 12/12/2022",
+    "citation": "interpretação conforme à LC 140/2011, arts. 14, § 4º, e 17, § 3º",
+    "url": "https://legis.senado.leg.br/norma/36605838",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://legis.senado.leg.br/norma/36605838"
+     ],
+     "nota": "procedência parcial com interpretação conforme confirmada por ementa em fonte secundária; texto do acórdão no STF não lido (403)"
+    }
+   },
+   {
+    "source": "Lei 15.190/2025 (Lei Geral do Licenciamento Ambiental)",
+    "citation": "Lei 15.190/2025, art. 47, § 3º",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15190.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15190.htm"
+     ],
+     "nota": "lido no Planalto: decurso do prazo não implica emissão tácita; competência supletiva a pedido do empreendedor"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-dir_ambiental-compl-05",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "acrescentada a Lei 15.190/2025, art. 47, § 3º (sem licença tácita)",
+   "acrescentada a ADI 4.757 no ponto dos autos de infração",
+   "alínea 'e' do art. 7º, XIV indicada",
+   "estrutura ajustada: 'Exemplo resolvido', 'Erros comuns', 'Dica de prova'"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito ambiental): conferir vigência e redação dos dispositivos citados",
+   "conferir no acórdão da ADI 4.757 a fórmula exata da interpretação conforme do art. 17, § 3º"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "conferência artigo a artigo pela web (Planalto); estrutura completada; volta para revisão humana"
+  }
+ ]
+}

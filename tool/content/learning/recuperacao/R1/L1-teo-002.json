@@ -1,0 +1,73 @@
+{
+ "schema": "rec/1",
+ "lote": "R1",
+ "source_id": "L1-teo-002",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "aplicar o parecer IA 'ajustar' (precedência de conectivos não universal) e trocar a referência só de banca por fontes didáticas",
+ "ficha": {
+  "body_md_arquivo": "L1-teo-002.md",
+  "references": [
+   {
+    "source": "ROSEN, K. H. Discrete Mathematics and Its Applications. 8th ed. New York: McGraw-Hill, 2019",
+    "citation": "cap. 1, seção 1.1 (lógica proposicional: conectivos, condicional, contrapositiva, recíproca e tabela de precedência dos operadores)",
+    "url": "https://www.mheducation.com/highered/product/9781259676512.html",
+    "isbn": "978-1-259-67651-2",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "obra, edição e ISBN conferidos no catálogo da editora; a ordem de precedência do livro (negação, conjunção, disjunção, condicional, bicondicional) só foi conferida por material de curso baseado nele"
+    }
+   },
+   {
+    "source": "MAGNUS, P. D.; BUTTON, T.; THOMAS-BOLDUC, A.; ZACH, R. forall x: Calgary. An Introduction to Formal Logic. Open Logic Project (CC BY 4.0)",
+    "citation": "partes sobre a linguagem da lógica de verdade funcional (conectivos) e tabelas-verdade",
+    "url": "https://forallx.openlogicproject.org/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página da obra e licença CC BY 4.0 conferidas; obra só citada, nenhum texto reaproveitado"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L1-teo-002",
+  "base": "theory_seed.json",
+  "fundidas": [],
+  "mudancas": [
+   "erro comum 5 reescrito: negação primeiro; entre conjunção e disjunção não há precedência universal, recomendar parênteses (parecer IA)",
+   "seção nova 'Precedência e parênteses' explicando as convenções",
+   "conectivos e equivalências em LaTeX (antes símbolos Unicode em texto plano)",
+   "'Ideia central', 'Exemplo resolvido' (6 itens com conferência) e 'Em resumo' novos; condição necessária/suficiente; princípios da não contradição e do terceiro excluído",
+   "referência só de banca (página do Cebraspe) removida e trocada por Rosen e forall x"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), grupo G3 da recuperacao (TI, Exatas, Naturezas)",
+  "perfil_revisor": "exatas"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil exatas/raciocínio lógico): conferir a tabela de precedência no exemplar do Rosen",
+   "a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "correção/reescrita pelo agente do grupo G3; referências verificadas por web quando possível"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão independente por outra instância de agente (contas recalculadas em Python, LaTeX, pontos normativos); ajustes aplicados"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L6-T-sociologia-compl-05",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R3: promover o complemento curto de erros comuns a texto completo do nó Socialização e instituições, com referências",
+ "ficha": {
+  "body_md_arquivo": "L6-T-sociologia-compl-05.md",
+  "title": "Socialização e instituições: como aprendemos a viver em sociedade",
+  "kind": "ficha",
+  "references": [
+   {
+    "source": "Berger, Peter L.; Luckmann, Thomas. The Social Construction of Reality: A Treatise in the Sociology of Knowledge. Garden City, NY: Doubleday, 1966 (trad. bras.: A construção social da realidade)",
+    "citation": "parte III, 'Society as Subjective Reality', seção 'Internalization of Reality': socialização primária e socialização secundária",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "ano 1966 e localização das seções Primary/Secondary Socialization no sumário conferidos por busca; definições conferidas só em resumos secundários; editora e páginas da edição brasileira não conferidas"
+    }
+   },
+   {
+    "source": "Durkheim, Émile. Éducation et sociologie. Paris: Félix Alcan, 1922 (introd. Paul Fauconnet; Project Gutenberg, ebook 55501)",
+    "citation": "cap. I, 'L'éducation, sa nature et son rôle': a educação como socialização metódica da jovem geração",
+    "url": "https://www.gutenberg.org/ebooks/55501",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.gutenberg.org/ebooks/55501",
+      "https://fr.wikisource.org/wiki/%C3%89ducation_et_sociologie/Texte_entier",
+      "https://webarchive.unesco.org/web/20191121002118/http://www.ibe.unesco.org/sites/default/files/durkheif.pdf"
+     ],
+     "nota": "edição de 1922 (póstuma, Alcan, introd. Fauconnet) e a fórmula 'socialisation méthodique de la jeune génération' (p. 51) conferidas na busca e no ensaio da UNESCO/IBE; texto integral em domínio público"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-sociologia-compl-05",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "kind erros_comuns → ficha; texto reescrito como explicação completa do nó",
+   "distinção primária/secundária atribuída a Berger e Luckmann (1966), com a definição de secundária como entrada em novos setores da sociedade",
+   "seções novas: agentes de socialização (com Durkheim, 1922), instituições e controle social (sanções formais e informais)",
+   "exemplo resolvido autoral, Como cai na prova e Em resumo",
+   "2 referências (1 verificada, 1 parcial)"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Sociologia)",
+   "conferir capítulo e páginas de Berger e Luckmann numa edição (original 1966 ou tradução Vozes) com ISBN",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "promovida a texto completo do nó; atribuições conferidas por web"
+  }
+ ]
+}

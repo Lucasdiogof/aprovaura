@@ -44,4 +44,12 @@ abstract class LearningRepository {
   /// Matérias com Teoria/Trilhas publicadas no objetivo atual. Sem rede usa
   /// a última cópia da conta; sem cópia, falha (a UI esconde as seções).
   Future<Result<LearningAvailability>> availability();
+
+  /// Escopo da disponibilidade (conta + objetivo): muda ao trocar de conta,
+  /// sair ou trocar de objetivo, e separa as respostas guardadas em memória.
+  String? availabilityScope() => null;
+
+  /// Última disponibilidade salva para a conta/objetivo atuais, lida sem rede
+  /// e de forma síncrona (primeiro frame); null quando não há cópia.
+  LearningAvailability? cachedAvailability() => null;
 }

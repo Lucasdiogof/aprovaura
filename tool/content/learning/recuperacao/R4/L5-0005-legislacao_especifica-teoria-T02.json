@@ -1,0 +1,65 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-legislacao_especifica-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão (conteúdo + referências); ficha curta (127 palavras) expandida até a estrutura mínima e preparada para revisor jurídico",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-legislacao_especifica-teoria-T02.md",
+  "references": [
+   {
+    "source": "Planalto — Lei 12.527/2011 (Lei de Acesso à Informação)",
+    "citation": "Lei 12.527/2011, arts. 8º, 10 caput e §3º, 11 caput e §§1º-2º, 12 (red. Lei 14.129/2021), 15 e parágrafo único, 16, 23, 24 §1º e 31 §1º I",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+     ],
+     "nota": "URL abre. Conferidos: 8º caput; 10 caput e §3º; 11 caput, §1º (20 dias) e §2º (+10 com justificativa); 12 com redação da Lei 14.129/2021 (gratuidade, cobrança só da reprodução); 15 (10 dias; superior decide em 5); 16 (CGU, 5 dias, após apreciação por autoridade superior); 23 (hipóteses de classificação); 24 §1º (25/15/5 anos da produção); 31 §1º I (até 100 anos da produção). Sem alterações nesses dispositivos além do art. 12. Registrado no compilado: arts. 8º-A e 8º-B incluídos pela Lei 15.141/2025 (não tratados na ficha)."
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L5-0005-legislacao_especifica-teoria-T02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "palavras: 127 -> 859",
+   "reescrita e expansão de 127 palavras para estrutura completa (Ideia central, transparência ativa/passiva, pedido, prazos, classificação e informação pessoal, Exemplo resolvido, Erros comuns, Em resumo)",
+   "corrigida a formulação do art. 10 §3º: a vedação é de exigir os motivos do pedido de informação de interesse público",
+   "precisado que o prazo de 100 anos (art. 31 §1º I) é 'até' 100 anos e não é grau de classificação",
+   "incluídos art. 15 parágrafo único (5 dias), art. 16 (CGU), art. 12 (gratuidade, red. Lei 14.129/2021) e art. 23",
+   "exemplo resolvido: pedido, prorrogação, negativa e recurso com contagem de prazos",
+   "referência com URL oficial e artigos conferidos"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G5 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana — perfil: jurídico (direito administrativo / proteção de dados, vigência)",
+   "Decreto 7.724/2012 (contagem de prazos e regulamentação federal) não citado nem conferido; revisor pode avaliar se a contagem do exemplo (prazos corridos, exclusão do dia inicial) deve ser explicitada",
+   "arts. 8º-A e 8º-B (Lei 15.141/2025) não incorporados; avaliar relevância para a matéria",
+   "conteúdo de LAI também aparece, sob o ângulo de accountability, em ficha de Administração Pública (R5); sem duplicação textual, mas o revisor pode conferir sobreposição temática",
+   "revisão por agente de IA (rodada 2) não equivale a revisão humana; estado máximo revisao_humana_pendente"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão de conteúdo e referências; normas conferidas no Planalto por webfetch; ficha reescrita/expandida; revisão por agente de IA (rodada 2) não equivale a revisão humana; estado máximo revisao_humana_pendente"
+  }
+ ]
+}

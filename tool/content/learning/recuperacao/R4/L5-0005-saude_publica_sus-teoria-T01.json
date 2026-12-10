@@ -1,0 +1,105 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-saude_publica_sus-teoria-T01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão IA; ficha curta (280 palavras) sem exemplo resolvido nem resumo; expandida até a estrutura mínima e normas reconferidas no Planalto",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-saude_publica_sus-teoria-T01.md",
+  "references": [
+   {
+    "source": "Constituição Federal de 1988",
+    "citation": "Arts. 196 a 200 (art. 198, §2º, I com redação da EC 86/2015; incisos II e III com redação da EC 132/2023)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "Texto compilado no Planalto (trecho dos arts. 195-201) conferido em 2026-12-10: arts. 196, 197, 198 (caput, I-III, §§1º-3º), 199 caput e 200 I-VIII. Art. 198 §2º I: 15% da RCL (EC 86/2015); §2º II e III: redação EC 132/2023 (inclui art. 156-A). Art. 200 V: redação EC 85/2015. O §1º do art. 199 (participação complementar) não foi lido no trecho retornado."
+    }
+   },
+   {
+    "source": "Lei 8.080/1990 (Lei Orgânica da Saúde)",
+    "citation": "Arts. 7º (incisos I-XVI e parágrafo único), 8º e 9º",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm"
+     ],
+     "nota": "Texto compilado conferido em 2026-12-10. Art. 7º: inciso XIV com redação da Lei 13.427/2017; parágrafo único incluído pela Lei 14.847/2024; inciso XV incluído pela Lei 14.679/2023; inciso XVI (atendimento humanizado) incluído pela Lei 15.126/2025. Art. 8º (regionalização/hierarquização) e art. 9º (direção única por esfera) sem alteração."
+    }
+   },
+   {
+    "source": "Decreto 7.508/2011",
+    "citation": "Arts. 2º, I e VI; 4º; 5º",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm"
+     ],
+     "nota": "Texto no Planalto conferido em 2026-12-10; arts. 2º, 4º, 5º, 9º e 11 sem nota de alteração (única alteração vista: art. 26, parágrafo único, pelo Decreto 11.161/2022)."
+    }
+   },
+   {
+    "source": "Portaria GM/MS 2.436/2017 (PNAB)",
+    "citation": "Art. 3º (equidade entre os princípios da atenção básica)",
+    "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prt2436_22_09_2017.html",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prt2436_22_09_2017.html"
+     ],
+     "nota": "Página BVS abre; art. 3º lista universalidade, equidade e integralidade. Usada só para mostrar que 'equidade' aparece em norma posterior à Lei 8.080."
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L5-0005-saude_publica_sus-teoria-T01",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "estrutura mínima: Ideia central, Exemplo resolvido (caso de restrição por renda e encaminhamento regulado) e Em resumo adicionados",
+   "arts. 197, 199 e 200 da CF incluídos",
+   "art. 7º atualizado com incisos XIV (Lei 13.427/2017), XV (Lei 14.679/2023), XVI (Lei 15.126/2025) e parágrafo único (Lei 14.847/2024); versão anterior listava só parte dos incisos",
+   "quadro doutrinários x organizativos, com aviso de que a divisão é doutrinária",
+   "Decreto 7.508/2011 (região de saúde, conteúdo mínimo, RAS) acrescentado",
+   "art. 8º acrescentado; reference_date/expires_at renovados"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G5 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana — perfil: jurídico (direito sanitário, vigência) + saúde coletiva",
+   "revisão IA não equivale a revisão humana: nenhuma aprovação registrada",
+   "confirmar a classificação doutrinária (doutrinários x organizativos) segundo a bibliografia de saúde coletiva adotada pelas bancas",
+   "CF art. 199, §1º (participação complementar) citado de memória; não lido no trecho retornado pela consulta web"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão IA rodada 2: corpo reescrito (994 palavras), normas reconferidas por webfetch/websearch; estado revisao_humana_pendente (revisão IA não substitui a humana)"
+  }
+ ]
+}

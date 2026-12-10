@@ -1,0 +1,90 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L2-dir_publico-teo-03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo, estrutura mínima (exemplos, erros, resumo), referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L2-dir_publico-teo-03.md",
+  "references": [
+   {
+    "source": "Constituição Federal de 1988 (texto compilado)",
+    "citation": "art. 37, caput (EC 19/1998), §§ 1º e 4º",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "caput com redação da EC 19/1998; § 1º e § 4º conferidos"
+    }
+   },
+   {
+    "source": "Lei 9.784/1999 (processo administrativo federal)",
+    "citation": "art. 2º, caput e parágrafo único, I a XIII",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+     ],
+     "nota": "rol do caput e incisos I, III, V, VI, VII, XI e XIII conferidos"
+    }
+   },
+   {
+    "source": "Lei 8.429/1992 (improbidade), com redação da Lei 14.230/2021",
+    "citation": "art. 1º, §§ 1º a 3º; art. 11, caput",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+     ],
+     "nota": "dolo como requisito e nova redação do art. 11 incluídos pela Lei 14.230/2021"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L2-dir_publico-teo-03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "acrescentado que eficiência foi o único princípio incluído pela EC 19/1998",
+   "observado que impessoalidade e publicidade não constam nominalmente do caput do art. 2º da Lei 9.784",
+   "seção sobre improbidade após a Lei 14.230/2021 (dolo; art. 11 com condutas tipificadas)",
+   "exemplos de 1 para 3; erros de 3 para 6; 'Em resumo' criado"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito administrativo): conferir vigência e redação dos dispositivos citados",
+   "avaliar se o caráter taxativo do art. 11 da Lei 8.429 (após Lei 14.230) merece menção à jurisprudência do STF"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "conferência do art. 37 e do art. 2º da Lei 9.784 no Planalto: sem divergência"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "incluída a exigência de dolo da Lei 14.230/2021; estrutura completada"
+  }
+ ]
+}

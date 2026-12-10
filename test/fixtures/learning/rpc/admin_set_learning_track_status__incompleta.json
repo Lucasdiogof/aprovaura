@@ -1,0 +1,12 @@
+{
+ "rpc": "admin_set_learning_track_status",
+ "as": "admin",
+ "note": "PostgREST 14.18 real; regra D3: etapas de topico sem ficha aprovada publicada",
+ "params": {
+  "p_track_id": "f167f623-b6c1-46c0-bdde-84bbfeefcdc3",
+  "p_status": "publicada"
+ },
+ "status": 409,
+ "content_type": "application/json; charset=utf-8",
+ "raw": "{\"code\":\"PT409\",\"details\":\"slug=educacao-financeira-pessoal;missing_theory_positions=1,2,3,4,6,7\",\"hint\":null,\"message\":\"track_incomplete\"}"
+}

@@ -1,0 +1,120 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L2-dir_demais-teo-01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: atualização pela LC 236/2026, conferência artigo a artigo, estrutura mínima, referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L2-dir_demais-teo-01.md",
+  "references": [
+   {
+    "source": "Código Tributário Nacional (Lei 5.172/1966)",
+    "citation": "CTN, art. 151, I a X e §§1º e 2º",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+     ],
+     "nota": "incisos III e V com redação da LC 236/2026; VI da LC 104/2001; VII a X e §§1º a 3º da LC 236/2026"
+    }
+   },
+   {
+    "source": "Código Tributário Nacional (Lei 5.172/1966)",
+    "citation": "CTN, art. 156",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp236.htm"
+     ],
+     "nota": "incisos I a XI lidos na compilação; XII e XIII (LC 236/2026) lidos na própria LC"
+    }
+   },
+   {
+    "source": "Código Tributário Nacional (Lei 5.172/1966)",
+    "citation": "CTN, art. 173, I e II",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+     ],
+     "nota": "sem alteração pela LC 236/2026"
+    }
+   },
+   {
+    "source": "Código Tributário Nacional (Lei 5.172/1966)",
+    "citation": "CTN, art. 174, caput e §§1º (I a IV) e 3º",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+     ],
+     "nota": "parágrafo único renumerado como §1º pela LC 236/2026, com incisos I a IX; I com redação da LC 118/2005; §§2º e 4º vetados"
+    }
+   },
+   {
+    "source": "Lei Complementar 236/2026",
+    "citation": "LC 236/2026 (alterações nos arts. 151, 156 e 174 do CTN)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp236.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp236.htm"
+     ],
+     "nota": "LC de 4/9/2026, vigência na publicação (art. 3º)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L2-dir_demais-teo-01",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "art. 151 atualizado pela LC 236/2026: incisos III e V reescritos, VII a X e §2º acrescidos; 'parágrafo único' corrigido para §1º",
+   "art. 156: novas hipóteses XII e XIII (LC 236/2026) mencionadas",
+   "art. 173, II acrescido; art. 174 com causas de interrupção (§1º, LC 118/2005 e LC 236/2026) e §3º",
+   "seções 'Exemplos resolvidos' (4), 'Erros comuns' (6) e 'Em resumo' criadas"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito tributário): conferir vigência e redação dos dispositivos citados",
+   "a página da LC 236/2026 marca o caput do art. 174, §1º, como vetado enquanto a compilação o mostra com incisos I a IX: conferir no DOU de 4/9/2026 a estrutura exata",
+   "avaliar acrescentar Súmulas 436 e 555 do STJ e Súmula Vinculante 8 (não citadas nem conferidas nesta sessão) e as alterações do art. 150, §§5º e 6º, pela LC 236/2026"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "conferência dos arts. 151, 156, 173 e 174 no CTN compilado e na LC 236/2026"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "estrutura mínima completada"
+  }
+ ]
+}

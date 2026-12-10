@@ -1,3 +1,5 @@
+import 'package:equatable/equatable.dart';
+
 /// Tipo de etapa. Valores iguais a `learning_track_steps.kind`.
 enum StepKind {
   theory,
@@ -168,7 +170,7 @@ class ContinueLearning {
 
 /// Onde há Teoria e Trilhas publicadas para o objetivo atual
 /// (`get_learning_availability`). [none] = esconder tudo.
-class LearningAvailability {
+class LearningAvailability extends Equatable {
   const LearningAvailability({
     this.theorySubjects = const [],
     this.trackSubjects = const [],
@@ -182,4 +184,12 @@ class LearningAvailability {
   final List<String> trackSubjects;
   final bool hasTheory;
   final bool hasTracks;
+
+  @override
+  List<Object?> get props => [
+    theorySubjects,
+    trackSubjects,
+    hasTheory,
+    hasTracks,
+  ];
 }

@@ -6,6 +6,7 @@ select t_ok(to_regprocedure('get_continue_learning(text,text)') is null and to_r
   and to_regprocedure('content_upsert_theory_sheet(text,text,uuid,text,text,text,text,jsonb,int,int,text,date,date,text,boolean,boolean,text[],jsonb,text)') is null
   and to_regprocedure('app_private.learning_steps(uuid,text,text,uuid)') is null and to_regprocedure('get_learning_availability(text)') is null
   and to_regprocedure('app_private.track_completion(uuid[])') is null
+  and to_regprocedure('admin_set_learning_track_status(uuid,text,text)') is null and to_regprocedure('app_private.assert_learning_track_complete(uuid)') is null
   and not exists (select 1 from pg_proc where proname in ('get_learning_availability', 'track_completion', 'list_learning_tracks', 'record_track_step_progress')),
   'down: RPCs e auxiliares removidas (inclui get_learning_availability e track_completion)');
 select (select count(*) from learning_archive.theory_sheets) || '/' || (select count(*) from learning_archive.theory_sheet_categories) || '/' || (select count(*) from learning_archive.theory_sheet_translations)

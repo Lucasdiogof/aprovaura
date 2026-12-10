@@ -1,0 +1,105 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L2-dir_demais-teo-02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo, atualização pela EC 141/2026, estrutura mínima, referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L2-dir_demais-teo-02.md",
+  "references": [
+   {
+    "source": "CLT (Decreto-Lei 5.452/1943)",
+    "citation": "CLT, arts. 58, 59 (caput e §1º), 59-A, 66, 67, 71 (caput e §§1º, 2º e 4º), 130 e 134 (§§1º e 3º)",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+     ],
+     "nota": "redação vigente lida na CLT compilada (offset 0), com as notas da Lei 13.467/2017"
+    }
+   },
+   {
+    "source": "CLT (Decreto-Lei 5.452/1943)",
+    "citation": "CLT, arts. 611-A, III, e 611-B, parágrafo único (incluídos pela Lei 13.467/2017)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13467.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13467.htm"
+     ],
+     "nota": "lidos na Lei 13.467/2017; a página compilada da CLT não exibiu o trecho na ferramenta"
+    }
+   },
+   {
+    "source": "Constituição Federal de 1988 (compilada)",
+    "citation": "art. 7º, XIII, XV e XVI, CF/88",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "inciso XIII com redação da EC 141/2026 (8 horas diárias e 40 semanais); XV sujeito à vigência da EC 141/2026"
+    }
+   },
+   {
+    "source": "Emenda Constitucional 141/2026",
+    "citation": "EC 141/2026, arts. 1º, 2º, 6º e 10",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm"
+     ],
+     "nota": "EC de 16/10/2026: 40 horas semanais, dois dias de repouso, transição de 42 horas (art. 6º) e vigência do inciso XV em dois meses (art. 10, I)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L2-dir_demais-teo-02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "CF art. 7º, XIII: 44 → 40 horas semanais (EC 141/2026), com transição de 42 horas; art. 7º, XV: dois dias de repouso",
+   "art. 130 corrigido para as faixas exatas de faltas (até 5; 6-14; 15-23; 24-32)",
+   "acrescidos arts. 58, 59, 59-A, 66, 67, 71 §4º (natureza indenizatória), 134 §3º e 611-B parágrafo único",
+   "seções 'Exemplos resolvidos' (4), 'Erros comuns' (6) e 'Em resumo' criadas"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito do trabalho): conferir vigência e redação dos dispositivos citados",
+   "verificar como a doutrina e o TST estão aplicando a transição da EC 141/2026 (marco de 42 horas e de 40 horas) e o impacto no art. 67 da CLT e no regime 12x36",
+   "decidir se a ficha deve citar o art. 8º da EC 141/2026 (exclusão de empregados com diploma superior e salário alto do controle de jornada)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "conferência artigo a artigo na CLT e na CF compiladas"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "atualização pela EC 141/2026 e estrutura mínima completada"
+  }
+ ]
+}

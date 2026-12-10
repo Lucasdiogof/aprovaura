@@ -1,0 +1,58 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-dir_ambiental-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo contra a lei vigente, estrutura mínima completada, referências verificadas pela web",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-dir_ambiental-teoria-T02.md",
+  "references": [
+   {
+    "source": "Política Nacional do Meio Ambiente (Lei 6.938/1981)",
+    "citation": "Lei 6.938/1981, arts. 2º, caput e I; 3º, I, III, IV e V; 4º, I e VII; 5º, parágrafo único; 6º, caput e I a VI; 9º, I, III, IV e IX",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6938compilada.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l6938compilada.htm"
+     ],
+     "nota": "todos os dispositivos lidos na versão compilada; art. 6º, I com redação da Lei 15.190/2025; II e III Lei 8.028/1990; IV Lei 12.856/2013; V e VI Lei 7.804/1989"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-dir_ambiental-teoria-T02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "art. 2º, caput: completada a finalidade (segurança nacional e dignidade da vida humana)",
+   "art. 3º, III: listadas todas as hipóteses de poluição (inclui padrões ambientais)",
+   "art. 4º, VII: acrescentada a contribuição do usuário",
+   "art. 6º: incluída a estrutura do Sisnama (I a VI) e a nova redação do inciso I pela Lei 15.190/2025",
+   "novas seções 'Exemplos resolvidos' (3) e 'Em resumo'; erros comuns ampliados para 5"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito ambiental): conferir vigência e redação dos dispositivos citados",
+   "art. 6º, III: o texto compilado ainda nomeia a 'Secretaria do Meio Ambiente da Presidência da República'; a ficha usa formulação genérica, avaliar se basta"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "conferência artigo a artigo pela web (Planalto); estrutura completada; volta para revisão humana"
+  }
+ ]
+}

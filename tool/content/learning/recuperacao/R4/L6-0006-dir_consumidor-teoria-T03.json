@@ -1,0 +1,89 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-dir_consumidor-teoria-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo contra a lei vigente, estrutura mínima, referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-dir_consumidor-teoria-T03.md",
+  "references": [
+   {
+    "source": "Código de Defesa do Consumidor (Lei 8.078/1990)",
+    "citation": "CDC arts. 39, I e V; 42, caput e parágrafo único; 46; 47; 49; 51, I, IV, XV e §2º; 54, §§3º e 4º (redação da Lei 11.785/2008)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+     ],
+     "nota": "redação vigente relida nesta rodada; §3º do art. 54 com redação da Lei 11.785/2008"
+    }
+   },
+   {
+    "source": "STJ",
+    "citation": "Tema 929 dos recursos repetitivos, Corte Especial, REsp 1.963.770/CE (rel. Min. Humberto Martins), julgamento 15/09/2026, acórdão publicado em 03/11/2026 (hipóteses de repetição em dobro do art. 42, parágrafo único, do CDC)",
+    "url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=929&cod_tema_final=929",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=929&cod_tema_final=929",
+      "https://www.migalhas.com.br/quentes/464721/stj-devolucao-em-dobro-por-cobranca-"
+     ],
+     "nota": "situação 'acórdão publicado' e tese (i), (i.a), (i.b) e (i.c) lidas na página oficial de repetitivos do STJ; a página não menciona modulação de efeitos"
+    }
+   },
+   {
+    "source": "STJ",
+    "citation": "EAREsp 676.608/RS, Corte Especial, rel. Min. Og Fernandes, j. 21/10/2020, DJe 30/03/2021 (repetição em dobro independe de má-fé)",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.conjur.com.br/2020-out-21/devolucao-dobro-cobranca-indevida-nao-exige-ma-fe-stj",
+      "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=929&cod_tema_final=929"
+     ],
+     "nota": "a página oficial do Tema 929 lista o EAREsp 676.608/RS como paradigma de jurisprudência reafirmada (21/10/2020); ementa oficial e modulação de efeitos não lidas (scon devolveu 403)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-dir_consumidor-teoria-T03",
+  "base": "recuperacao/R5 (theory_seed_recuperado.json)",
+  "fundidas": [
+   "L6-T-dir_consumidor-compl-04"
+  ],
+  "mudancas": [
+   "art. 42, caput: 'devedor' corrigido para 'consumidor inadimplente', conforme a lei",
+   "STJ atualizado: Tema 929 (REsp 1.963.770/CE, acórdão de 03/11/2026) fixou tese sobre boa-fé objetiva, ônus do fornecedor e engano justificável",
+   "modulação do EAREsp 676.608/RS (marco de 30/03/2021) não afirmada: fontes secundárias divergem e a página oficial do tema não a menciona",
+   "erro comum novo: exigir prova de má-fé para a devolução em dobro"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito do consumidor): conferir vigência e redação dos dispositivos citados",
+   "confirmar no inteiro teor do Tema 929 se houve ou não modulação temporal (marco de 30/03/2021 do EAREsp 676.608/RS) e o trânsito em julgado",
+   "revisão humana do conteúdo fundido (compl-04)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2: CDC conferido; Tema 929 do STJ lido na página oficial e incorporado; modulação deixada como pendência"
+  }
+ ]
+}

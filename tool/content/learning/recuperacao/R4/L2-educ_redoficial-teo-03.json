@@ -1,0 +1,74 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L2-educ_redoficial-teo-03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão IA (conteúdo + referências); resolvido o verificar_fonte com o Manual 3ª ed. e incluída a regra do Decreto 9.758/2019",
+ "ficha": {
+  "body_md_arquivo": "L2-educ_redoficial-teo-03.md",
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma",
+  "references": [
+   {
+    "source": "BRASIL. Presidência da República. Manual de redação da Presidência da República. 3. ed. rev., atual. e ampl. Brasília: Presidência da República, 2018",
+    "citation": "Seção 4.1.1 (concordância com pronomes de tratamento, p. 24-25), 4.4 (vocativo; abolição de Digníssimo e Ilustríssimo; uso de 'doutor', p. 26-27) e 5.1.7 (fechos Respeitosamente/Atenciosamente, p. 31)",
+    "url": "https://www4.planalto.gov.br/centrodeestudos/assuntos/manual-de-redacao-da-presidencia-da-republica",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://files.ufgd.edu.br/arquivos/arquivos/78/PROTOCOLO/Normas Internas/Manual de Redação da Presidência da República - 3ª edição, revista, atualizada e ampliada.pdf"
+     ],
+     "nota": "PDF da 3ª edição aberto e texto extraído nesta data (cópia hospedada pela UFGD, idêntica à oficial pela folha de rosto); a página oficial no Planalto (www4.planalto.gov.br/centrodeestudos) não abriu o PDF diretamente"
+    }
+   },
+   {
+    "source": "BRASIL. Decreto nº 9.758, de 11 de abril de 2019. Dispõe sobre a forma de tratamento e de endereçamento nas comunicações com agentes públicos da administração pública federal",
+    "citation": "Art. 2º (pronome único 'senhor'), art. 3º (formas vedadas; §2º proíbe negar ato por erro de tratamento), art. 4º (endereçamento), exceções e art. 5º (vigência em 1º/5/2019)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9758.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://legis.senado.leg.br/norma/30901864"
+     ],
+     "nota": "texto compilado no Planalto aberto nesta data, sem notas de alteração ou revogação; Senado (Legis) também sem registro de revogação. Vigência atual a ser confirmada por revisor jurídico"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L2-educ_redoficial-teo-03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "incluída a regra do Decreto nº 9.758/2019 (pronome 'senhor' com agentes públicos federais) e suas exceções; erro de conteúdo: o texto anterior tratava o Manual de 2018 como regra única, sem o decreto posterior",
+   "vocativo (Excelentíssimo só para chefes de Poder) e diferença Vossa/Sua acrescentados",
+   "'Doutor': ajustado ao texto do Manual (evitar uso indiscriminado) e ao decreto (vedado com agentes federais)",
+   "exemplo resolvido, erros comuns e resumo novos",
+   "expires_at 2027-12-10 (norma)"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana jurídica (vigência do Decreto nº 9.758/2019 e eventuais normas posteriores)",
+   "revisão humana (perfil: Redação oficial)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2: verificar_fonte resolvido com o Manual 3ª ed. (seções e páginas) e o Decreto 9.758/2019 conferido no Planalto"
+  }
+ ]
+}

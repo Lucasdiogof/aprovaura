@@ -591,8 +591,20 @@ void main() {
       expect(f.code, 'practice_not_reached');
       expect(f.intField('answered'), 3);
       expect(f.intField('required'), 10);
-      expect(f.intField('available'), 12);
+      // com p_category enem a prática conta só enem + legado (10), não as 12
+      expect(f.intField('available'), 10);
     });
+  });
+
+  test('admin: publicar trilha incompleta = PT409 track_incomplete', () {
+    final f = _Fixture.load('admin_set_learning_track_status__incompleta');
+    expect(f.status, 409);
+    expect(f.map['code'], 'PT409');
+    expect(f.map['message'], 'track_incomplete');
+    expect(
+      f.map['details'],
+      startsWith('slug=educacao-financeira-pessoal;missing_theory_positions='),
+    );
   });
 
   group('escritas void (HTTP 204, corpo vazio)', () {
@@ -766,6 +778,12 @@ void main() {
 
     test('sem acesso: PT402 vira PremiumRequiredFailure', () async {
       final f = await serve('get_learning_availability__sem_acesso');
+      // o gate real (db-pre-request) manda details em JSON e hint
+      expect(f.map['code'], 'PT402');
+      expect(
+        jsonDecode(f.map['details'] as String),
+        containsPair('code', 'premium_required'),
+      );
       final r = await repo.availability();
       sentExactly(f);
       expect((r as Error).failure, isA<PremiumRequiredFailure>());

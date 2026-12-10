@@ -1,0 +1,59 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L2-dir_privado_penal-teo-03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo contra a lei vigente, estrutura mínima, referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L2-dir_privado_penal-teo-03.md",
+  "references": [
+   {
+    "source": "Código Civil (Lei 10.406/2002)",
+    "citation": "CC arts. 3º; 189 a 193; 194 (revogado); 197 a 200; 202; 205; 206, §§1º a 5º; 206-A; 207 a 211",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+     ],
+     "nota": "redação vigente lida no compilado; art. 3º com redação da Lei 13.146/2015; art. 194 revogado pela Lei 11.280/2006; art. 206-A com nota da Lei 14.382/2022; art. 206, §1º, II, revogado pela Lei 15.040/2024 (não citado)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L2-dir_privado_penal-teo-03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "art. 207: afirmação de que as causas de impedimento/suspensão 'não se aplicam à decadência' completada com a exceção do art. 208 (aplica-se o art. 198, I: decadência não corre contra absolutamente incapaz)",
+   "art. 3º: absolutamente incapazes hoje são só os menores de 16 anos (Lei 13.146/2015)",
+   "acrescentados arts. 190, 191, 192, 197 (todos os incisos), 198, II e III, 199, 200, 202 (interrupção uma única vez), 206 (prazos especiais, incluindo reparação civil em três anos) e 206-A",
+   "registrada a revogação do art. 194 (Lei 11.280/2006)",
+   "estrutura mínima: exemplos resolvidos (3), erros comuns (7) e resumo novos; 'erros comuns' antigo era roteiro, não erros"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito civil): conferir vigência e redação dos dispositivos citados",
+   "art. 206, §6º (prazo de 20 anos incluído por lei recente para reparação civil de crianças e adolescentes vítimas de crimes contra a dignidade sexual) não foi incluído no corpo: conferir lei de origem e se deve entrar",
+   "art. 206-A: confirmar se a redação vigente é da Lei 14.195/2021 ou da Lei 14.382/2022"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2: CC conferido no Planalto; erro sobre decadência x art. 208 corrigido; estrutura completada"
+  }
+ ]
+}

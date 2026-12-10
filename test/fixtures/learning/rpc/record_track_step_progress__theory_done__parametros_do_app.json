@@ -1,12 +1,12 @@
 {
  "rpc": "record_track_step_progress",
  "as": "aluno_1",
- "note": "exatamente o que o app enviava (sem p_locale/p_category)",
+ "note": "PostgREST 14.18 real; exatamente o que o app enviava (sem p_locale/p_category)",
  "params": {
-  "p_step_id": "9ac05ab0-a4f6-408b-a9ca-4804bd0025b5",
+  "p_step_id": "380f040a-3859-4a7f-a095-5e75012a3cab",
   "p_event": "theory_done"
  },
  "status": 200,
  "content_type": "application/json; charset=utf-8",
- "raw": "{\"id\": \"9ac05ab0-a4f6-408b-a9ca-4804bd0025b5\", \"kind\": \"mixed\", \"state\": \"in_progress\", \"title\": \"Orçamento e planejamento: teoria e prática\", \"node_ids\": [\"45ff86f7-78cc-8aa7-51b0-186ada603022\"], \"position\": 1, \"unlocked\": true, \"objective\": \"Ler a teoria de Orçamento e planejamento e resolver questões para fixar.\", \"est_minutes\": 23, \"sheet_slugs\": [\"educacao-financeira-orcamento-pessoal-receitas-despesas-e-saldo\"], \"theory_done\": true, \"practice_target\": 10, \"practice_answered\": 3, \"practice_available\": 12}"
+ "raw": "{\"id\": \"380f040a-3859-4a7f-a095-5e75012a3cab\", \"kind\": \"mixed\", \"state\": \"in_progress\", \"title\": \"Orçamento e planejamento: teoria e prática\", \"node_ids\": [\"45ff86f7-78cc-8aa7-51b0-186ada603022\"], \"position\": 1, \"unlocked\": true, \"objective\": \"Ler a teoria de Orçamento e planejamento e resolver questões para fixar.\", \"est_minutes\": 23, \"sheet_slugs\": [\"educacao-financeira-orcamento-pessoal-receitas-despesas-e-saldo\"], \"theory_done\": true, \"practice_target\": 10, \"practice_answered\": 3, \"practice_available\": 12}"
 }

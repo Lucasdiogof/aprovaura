@@ -91,4 +91,22 @@ void main() {
     expect(find.text('Continue estudando'), findsOneWidget);
     expect(find.text('Ver trilhas'), findsNothing);
   });
+
+  testWidgets('fonte 2.0: título da trilha ganha linhas em vez de cortar', (
+    t,
+  ) async {
+    serve(data: _continue, hasTracks: true);
+    await t.pumpApp(
+      Builder(
+        builder: (context) => MediaQuery(
+          data: MediaQuery.of(
+            context,
+          ).copyWith(textScaler: const TextScaler.linear(2)),
+          child: const Scaffold(body: LearningHomeSection()),
+        ),
+      ),
+    );
+    await t.pumpAndSettle();
+    expect(t.widget<Text>(find.text('Trilha T')).maxLines, 4);
+  });
 }

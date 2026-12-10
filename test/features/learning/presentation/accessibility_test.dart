@@ -544,12 +544,21 @@ void main() {
               matching: find.byType(InkWell),
             );
             expect(t.getSize(tab).height, greaterThanOrEqualTo(48));
-            // Rótulo inteiro, sem reticências.
+            // Rótulo inteiro, sem reticências e sem partir a palavra: numa
+            // linha só, encolhido apenas se não couber.
             final text = t.widget<Text>(
               find.descendant(of: tab, matching: find.byType(Text)),
             );
             expect(text.overflow, isNot(TextOverflow.ellipsis));
-            expect(text.maxLines, isNull);
+            expect(text.maxLines, 1);
+            expect(
+              t
+                  .widget<FittedBox>(
+                    find.descendant(of: tab, matching: find.byType(FittedBox)),
+                  )
+                  .fit,
+              BoxFit.scaleDown,
+            );
           }
           await check(
             TheorySheetList(

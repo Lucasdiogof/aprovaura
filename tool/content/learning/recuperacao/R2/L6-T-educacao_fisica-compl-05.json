@@ -1,0 +1,102 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L6-T-educacao_fisica-compl-05",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2: completar referências (registro sem nenhuma) com fontes oficiais e posicionamentos com DOI; padronizar erros no formato erro, atração, correção; sem prescrição individual",
+ "ficha": {
+  "body_md_arquivo": "L6-T-educacao_fisica-compl-05.md",
+  "references": [
+   {
+    "source": "BRASIL. Ministério da Saúde. Guia de Atividade Física para a População Brasileira. Brasília: Ministério da Saúde, 2021. ISBN 978-85-334-2885-0",
+    "citation": "Orientação de beber água antes, durante e após a atividade física e de alimentação adequada (remete ao Guia Alimentar); intensidade leve, moderada e vigorosa",
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+    "isbn": "978-85-334-2885-0",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf"
+     ],
+     "nota": "PDF oficial baixado e lido (52 p.); ISBN e trecho sobre hidratação conferidos"
+    }
+   },
+   {
+    "source": "BRASIL. Ministério da Saúde. Guia Alimentar para a População Brasileira. 2. ed. Brasília: Ministério da Saúde, 2014. ISBN 978-85-334-2176-9",
+    "citation": "Base da alimentação em alimentos in natura ou minimamente processados",
+    "url": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf",
+    "isbn": "978-85-334-2176-9",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf"
+     ],
+     "nota": "edição, ano, ISBN e URL oficial conferidos por busca; PDF não aberto nesta data"
+    }
+   },
+   {
+    "source": "SAWKA, M. N. et al. American College of Sports Medicine position stand: Exercise and fluid replacement. Medicine & Science in Sports & Exercise, v. 39, n. 2, p. 377-390, 2007. DOI 10.1249/mss.0b013e31802ca597",
+    "citation": "Reposição de líquidos individualizada; evitar desidratação excessiva e também beber além das perdas pelo suor (risco de hiponatremia); bebidas com eletrólitos e carboidrato em esforços prolongados",
+    "url": "https://doi.org/10.1249/mss.0b013e31802ca597",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://pubmed.ncbi.nlm.nih.gov/17277604/"
+     ],
+     "nota": "registro PubMed (PMID 17277604), autores, volume e DOI conferidos por busca; resumo e trecho sobre hiponatremia vistos em resultados de busca; página do PubMed bloqueou o fetch"
+    }
+   },
+   {
+    "source": "Dietitians of Canada, Academy of Nutrition and Dietetics e American College of Sports Medicine. Nutrition and Athletic Performance (posicionamento conjunto), 2016; publicação simultânea em Medicine & Science in Sports & Exercise, DOI 10.1249/MSS.0000000000000852",
+    "citation": "Estratégias nutricionais (tipo, quantidade e momento de alimentos, líquidos e suplementos) melhoram desempenho e recuperação; plano individual com nutricionista",
+    "url": "https://www.dietitians.ca/DietitiansOfCanada/media/Documents/Resources/noap-position-paper.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.dietitians.ca/DietitiansOfCanada/media/Documents/Resources/noap-position-paper.pdf",
+      "https://pubmed.ncbi.nlm.nih.gov/26917108/"
+     ],
+     "nota": "PDF institucional aberto: título, entidades, ano, publicação simultânea e resumo (encaminhamento a nutricionista) conferidos; DOI da versão MSS visto só em busca; seções sobre carboidrato/proteína não lidas"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-educacao_fisica-compl-05",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "erros reescritos no formato erro, por que atrai, correção; de 5 para 7 (novos: excesso de água/hiponatremia e suplemento substitui comida)",
+   "contexto com a orientação oficial do Guia de Atividade Física (beber água antes, durante e após)",
+   "seção 'Estratégia' convertida em 'Dica de prova'; 4 referências com verificação; sem prescrição de quantidades"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: nutrição esportiva / Educação Física; tema de saúde)",
+   "conferir no posicionamento conjunto de 2016 as seções de carboidrato, proteína e suplementos (só resumo lido)",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "referências oficiais e com DOI buscadas; corpo reescrito sem prescrição individual"
+  }
+ ]
+}

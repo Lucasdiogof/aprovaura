@@ -18,6 +18,9 @@ import 'package:aura/core/theme/app_theme.dart';
 import 'package:aura/features/learning/domain/entities/learning_track.dart';
 import 'package:aura/features/learning/domain/entities/theory_sheet.dart';
 import 'package:aura/features/learning/domain/repositories/learning_repository.dart';
+import 'package:aura/features/learning/presentation/cubit/learning_availability_cubit.dart';
+import 'package:aura/features/learning/presentation/widgets/learning_home_section.dart';
+import 'package:aura/features/learning/presentation/widgets/subject_sections.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:aura/features/progress/domain/entities/topic_progress.dart';
@@ -191,9 +194,16 @@ void _learningTabsTests() {
     late CatalogRepository catalog;
     late ProgressRepository progress;
     late LearningRepository learning;
+    var clock = DateTime(2026);
+    var scope = 'u1|enem';
+
+    tearDown(() => LearningAvailabilityStore.now = DateTime.now);
 
     setUp(() async {
       await sl.reset();
+      clock = DateTime(2026);
+      scope = 'u1|enem';
+      LearningAvailabilityStore.now = () => clock;
       SharedPreferences.setMockInitialValues({});
       catalog = _MockCatalogRepository();
       progress = _MockProgressRepository();
@@ -244,6 +254,8 @@ void _learningTabsTests() {
           subject: any(named: 'subject'),
         ),
       ).thenAnswer((_) async => null);
+      when(() => learning.availabilityScope()).thenAnswer((_) => scope);
+      when(() => learning.cachedAvailability()).thenReturn(null);
     });
 
     void available({
@@ -260,7 +272,7 @@ void _learningTabsTests() {
       ),
     );
 
-    Future<void> pumpPage(WidgetTester tester) async {
+    Future<void> pumpPage(WidgetTester tester, {bool settle = true}) async {
       await tester.pumpWidget(
         BlocProvider<LocaleCubit>(
           create: (_) => _PtLocale(),
@@ -274,10 +286,220 @@ void _learningTabsTests() {
           ),
         ),
       );
-      await tester.pumpAndSettle();
+      if (settle) await tester.pumpAndSettle();
     }
 
     final geo = Subject.geografia.key;
+    final withTheory = LearningAvailability(
+      theorySubjects: [geo],
+      hasTheory: true,
+    );
+
+    Finder content() => find.text('Estados');
+    Finder tabs() => find.byType(SubjectSectionTabs);
+
+    /// Posição final do conteúdo (e da barra) com a resposta já conhecida.
+    Future<(Offset, Rect?)> reference(
+      WidgetTester tester,
+      LearningAvailability? known,
+    ) async {
+      scope = 'referencia';
+      when(() => learning.cachedAvailability()).thenReturn(known);
+      when(() => learning.availability()).thenAnswer(
+        (_) async => known == null ? Error(NetworkFailure()) : Success(known),
+      );
+      await pumpPage(tester);
+      final rect = tester.getRect(tabs());
+      final bar = rect.height == 0 ? null : rect;
+      final top = tester.getTopLeft(content());
+      await tester.pumpWidget(const SizedBox());
+      return (top, bar);
+    }
+
+    /// Primeiro acesso (sem cópia): abre a página com a consulta pendente,
+    /// deixa o catálogo carregar e só então responde.
+    Future<Rect?> firstVisit(
+      WidgetTester tester,
+      Completer<Result<LearningAvailability>> pending,
+    ) async {
+      scope = 'primeiro-acesso';
+      when(() => learning.cachedAvailability()).thenReturn(null);
+      when(() => learning.availability()).thenAnswer((_) => pending.future);
+      await pumpPage(tester, settle: false);
+      await tester.pump();
+      await tester.pump();
+      // Barra reservada; o conteúdo espera para nascer na posição final.
+      expect(tester.widget<SubjectSectionTabs>(tabs()).placeholder, isTrue);
+      expect(find.text('Teoria').hitTestable(), findsNothing);
+      expect(content(), findsNothing);
+      return tester.getRect(tabs());
+    }
+
+    group('sem deslocamento de layout', () {
+      testWidgets('cópia salva: abas no 1º frame e nada se move', (
+        tester,
+      ) async {
+        when(() => learning.cachedAvailability()).thenReturn(withTheory);
+        final pending = Completer<Result<LearningAvailability>>();
+        when(() => learning.availability()).thenAnswer((_) => pending.future);
+        await pumpPage(tester, settle: false);
+        expect(find.text('Teoria'), findsOneWidget);
+        await tester.pump();
+        await tester.pump();
+        final before = tester.getTopLeft(content());
+        final barBefore = tester.getRect(tabs());
+        pending.complete(Success(withTheory));
+        await tester.pumpAndSettle();
+        expect(tester.getTopLeft(content()), before);
+        expect(tester.getRect(tabs()), barBefore);
+      });
+
+      testWidgets('sem cópia → com abas: barra reservada vira a real', (
+        tester,
+      ) async {
+        final (finalTop, finalBar) = await reference(tester, withTheory);
+        final pending = Completer<Result<LearningAvailability>>();
+        final placeholder = await firstVisit(tester, pending);
+        expect(placeholder, finalBar);
+        pending.complete(Success(withTheory));
+        await tester.pumpAndSettle();
+        expect(find.text('Teoria'), findsOneWidget);
+        expect(tester.getRect(tabs()), placeholder);
+        expect(tester.getTopLeft(content()), finalTop);
+      });
+
+      testWidgets('sem cópia → só Questões: conteúdo nasce no lugar', (
+        tester,
+      ) async {
+        final (finalTop, finalBar) = await reference(
+          tester,
+          LearningAvailability.none,
+        );
+        expect(finalBar, isNull);
+        final pending = Completer<Result<LearningAvailability>>();
+        await firstVisit(tester, pending);
+        pending.complete(const Success(LearningAvailability.none));
+        await tester.pumpAndSettle();
+        expect(find.text('Questões'), findsNothing);
+        expect(tester.getTopLeft(content()), finalTop);
+      });
+
+      testWidgets('sem cópia → falha: esconde, conteúdo nasce no lugar', (
+        tester,
+      ) async {
+        final (finalTop, _) = await reference(tester, null);
+        final pending = Completer<Result<LearningAvailability>>();
+        await firstVisit(tester, pending);
+        pending.complete(Error(NetworkFailure()));
+        await tester.pumpAndSettle();
+        expect(find.text('Teoria'), findsNothing);
+        expect(tester.getTopLeft(content()), finalTop);
+      });
+    });
+
+    testWidgets('fonte 2.0 no celular: esqueleto, 3 e 2 abas na mesma '
+        'altura; rótulo nunca parte a palavra', (tester) async {
+      tester.view
+        ..physicalSize = const Size(390 * 3, 844 * 3)
+        ..devicePixelRatio = 3;
+      addTearDown(tester.view.reset);
+      Future<double> height({
+        bool placeholder = false,
+        List<SubjectSection> sections = SubjectSection.values,
+        SubjectSection selected = SubjectSection.questions,
+      }) async {
+        await tester.pumpWidget(
+          BlocProvider<LocaleCubit>(
+            create: (_) => _PtLocale(),
+            child: MaterialApp(
+              theme: AppTheme.light,
+              home: MediaQuery(
+                data: const MediaQueryData(
+                  size: Size(390, 844),
+                  textScaler: TextScaler.linear(2),
+                ),
+                child: Scaffold(
+                  body: Column(
+                    children: [
+                      SubjectSectionTabs(
+                        selected: selected,
+                        sections: sections,
+                        placeholder: placeholder,
+                        accentColor: Colors.teal,
+                        onChanged: (_) {},
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+          ),
+        );
+        for (final text in tester.widgetList<Text>(
+          find.descendant(of: tabs(), matching: find.byType(Text)),
+        )) {
+          expect(text.maxLines, 1);
+        }
+        return tester.getSize(tabs()).height;
+      }
+
+      final skeleton = await height(placeholder: true);
+      expect(await height(), skeleton);
+      expect(await height(selected: SubjectSection.theory), skeleton);
+      expect(
+        await height(
+          sections: const [SubjectSection.questions, SubjectSection.theory],
+          selected: SubjectSection.theory,
+        ),
+        skeleton,
+      );
+    });
+
+    testWidgets('uma consulta compartilhada: matéria, tópico (botão de '
+        'teoria), voltar várias vezes e Home', (tester) async {
+      available(theory: [geo]);
+      when(
+        () => learning.continueLearning(),
+      ).thenAnswer((_) async => const Success(null));
+      await pumpPage(tester);
+      final nav = tester.state<NavigatorState>(find.byType(Navigator));
+      for (var i = 0; i < 3; i++) {
+        await tester.tap(content());
+        await tester.pumpAndSettle();
+        expect(find.byType(TopicTheoryButton), findsOneWidget);
+        nav.pop();
+        await tester.pumpAndSettle();
+        clock = clock.add(const Duration(seconds: 5));
+      }
+      unawaited(
+        nav.push(
+          MaterialPageRoute<void>(
+            builder: (_) => const Scaffold(body: LearningHomeSection()),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      verify(() => learning.availability()).called(1);
+
+      // Passado o intervalo, voltar revalida (uma vez).
+      clock = clock.add(LearningAvailabilityStore.minInterval);
+      nav.pop();
+      await tester.pumpAndSettle();
+      verify(() => learning.availability()).called(1);
+    });
+
+    testWidgets('outra conta não herda a resposta da anterior', (tester) async {
+      available(theory: [geo]);
+      await pumpPage(tester);
+      expect(find.text('Teoria'), findsOneWidget);
+      await tester.pumpWidget(const SizedBox());
+
+      scope = 'u2|enem';
+      available();
+      await pumpPage(tester);
+      expect(find.text('Teoria'), findsNothing);
+      verify(() => learning.availability()).called(2);
+    });
 
     testWidgets('só Questões: não renderiza a barra de abas', (tester) async {
       available(theory: ['biologia'], tracks: ['biologia']);
@@ -314,6 +536,7 @@ void _learningTabsTests() {
 
       // Enquanto o aluno estava em outra tela, a teoria foi despublicada.
       available();
+      clock = clock.add(LearningAvailabilityStore.minInterval);
       final nav = tester.state<NavigatorState>(find.byType(Navigator));
       unawaited(
         nav.push(MaterialPageRoute<void>(builder: (_) => const SizedBox())),

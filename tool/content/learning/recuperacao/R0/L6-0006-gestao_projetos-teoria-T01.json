@@ -1,0 +1,102 @@
+{
+ "schema": "rec/1",
+ "lote": "R0",
+ "source_id": "L6-0006-gestao_projetos-teoria-T01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "reaberta pelo R5 (recebeu fusão): rodada 2 de revisão IA do conteúdo fundido e da bibliografia",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-gestao_projetos-teoria-T01.md",
+  "references": [
+   {
+    "source": "PROJECT MANAGEMENT INSTITUTE. Um Guia do Conhecimento em Gerenciamento de Projetos (Guia PMBOK). 6. ed. Newtown Square: PMI, 2017",
+    "citation": "Cap. 1-2 (projeto, programa, portfólio, ciclo de vida) e cap. 13 (partes interessadas); grupos de processos",
+    "isbn": "978-1-62825-192-0",
+    "url": "https://www.pmi.org/shop/p-/book/a-guide-to-the-project-management-body-of-knowledge-(pmbok-guide)-—-sixth-edition-and-agile-practice-guide-(brazilian-portuguese)/00101604400",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.pmi.org/shop/p-/book/a-guide-to-the-project-management-body-of-knowledge-(pmbok-guide)-—-sixth-edition-and-agile-practice-guide-(brazilian-portuguese)/00101604400",
+      "https://edisciplinas.usp.br/mod/resource/view.php?id=5006329"
+     ],
+     "nota": "ISBN da edição em português conferido em ficha catalográfica (USP) e catálogo do PMI; capítulos não lidos página a página; há 7. ed. (2021) e 8. ed. (2025)"
+    }
+   },
+   {
+    "source": "ISO 21502:2020",
+    "citation": "Project, programme and portfolio management: guidance on project management (1. ed., dez. 2020)",
+    "url": "https://www.iso.org/standard/74947.html",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "rodada_refs_2026-12-10 (review/refs_out_gestao.json)",
+     "evidencia": [
+      "https://www.iso.org/standard/74947.html",
+      "https://blog.ansi.org/ansi/iso-21502-2020-project-management-guidance/"
+     ],
+     "nota": "página da ISO devolveu 403 nesta sessão; existência e edição confirmadas na rodada de referências do mesmo dia"
+    }
+   },
+   {
+    "source": "PROJECT MANAGEMENT INSTITUTE. A Guide to the Project Management Body of Knowledge (PMBOK Guide). 8. ed. Newtown Square: PMI, 2025",
+    "citation": "Estrutura atual do guia: princípios e domínios de desempenho (contexto da mudança em relação à 6. ed.)",
+    "url": "https://www.pmi.org/standards/pmbok",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.pmi.org/standards/pmbok"
+     ],
+     "nota": "páginas do PMI respondem 403 à leitura automatizada; data (nov. 2025) e estrutura (6 princípios, 7 domínios) conferidas por busca; checagem humana pendente"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-gestao_projetos-teoria-T01",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [
+   "L6-T-gestao_projetos-compl-05"
+  ],
+  "mudancas": [
+   "revisão IA r2: conteúdo conferido; sem erro conceitual novo",
+   "acrescentados: 'temporário não é curto', 'se perceber afetadas', níveis de engajamento, registro das partes interessadas atualizado",
+   "nota sobre 7. e 8. edições do PMBOK (princípios e domínios) x grupos de processos da 6. ed.",
+   "'Erros comuns' com por que atrai/como corrigir; seção 'Como cai na prova'",
+   "PMBOK 6 com ISBN 978-1-62825-192-0 e URL; PMBOK 8 (parcial)"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R0"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/contabilidade/economia)",
+   "revisão de IA (rodada 2) não equivale a revisão humana",
+   "PMBOK 8. ed.: estrutura conferida só por busca (site do PMI bloqueia leitura automatizada)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2 (G1 R0) sobre a versão fundida do R5; procedencia.fundidas copiada do R5"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "referências: PMBOK 6 verificado por catálogo (ISBN); ISO 21502 mantida; PMBOK 8 acrescentado como parcial"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "estado mantido em revisao_humana_pendente"
+  }
+ ]
+}

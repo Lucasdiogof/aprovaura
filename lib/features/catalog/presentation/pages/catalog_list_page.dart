@@ -102,13 +102,18 @@ class _CatalogListPageState extends State<CatalogListPage> with RouteAware {
   Widget build(BuildContext context) {
     final availability = _availability;
     if (availability == null) return _page(const [SubjectSection.questions]);
-    return BlocBuilder<LearningAvailabilityCubit, LearningAvailability>(
+    return BlocBuilder<LearningAvailabilityCubit, LearningAvailability?>(
       bloc: availability,
-      builder: (_, a) => _page(subjectSectionsFor(a, widget.subject.key)),
+      // Sem resposta nem cópia salva: reserva a barra e segura o conteúdo,
+      // que só aparece já na posição final (sem salto quando as abas chegam
+      // ou quando a matéria fica só com Questões).
+      builder: (_, a) => a == null
+          ? _page(SubjectSection.values, pending: true)
+          : _page(subjectSectionsFor(a, widget.subject.key)),
     );
   }
 
-  Widget _page(List<SubjectSection> sections) {
+  Widget _page(List<SubjectSection> sections, {bool pending = false}) {
     // A aba selecionada sumiu (servidor despublicou): volta para Questões.
     if (!sections.contains(_section)) _section = SubjectSection.questions;
     return BlocProvider.value(
@@ -132,10 +137,13 @@ class _CatalogListPageState extends State<CatalogListPage> with RouteAware {
               SubjectSectionTabs(
                 selected: _section,
                 sections: sections,
+                placeholder: pending,
                 accentColor: widget.subject.accentColor,
                 onChanged: (s) => setState(() => _section = s),
               ),
-            if (widget.parentId == null && _section == SubjectSection.questions)
+            if (widget.parentId == null &&
+                !pending &&
+                _section == SubjectSection.questions)
               BlocBuilder<CatalogCubit, CatalogState>(
                 builder: (context, _) => Padding(
                   padding: const EdgeInsets.only(top: 4, bottom: 8),
@@ -148,9 +156,10 @@ class _CatalogListPageState extends State<CatalogListPage> with RouteAware {
                 ),
               ),
             Expanded(
-              child:
-                  widget.parentId == null &&
-                      _section != SubjectSection.questions
+              child: pending
+                  ? const Center(child: AppAuraLoader.medium())
+                  : widget.parentId == null &&
+                        _section != SubjectSection.questions
                   ? (_section == SubjectSection.theory
                         ? SubjectTheoryTab(subject: widget.subject.key)
                         : TrailsTab(subject: widget.subject.key))

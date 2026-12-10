@@ -1,0 +1,79 @@
+{
+ "schema": "rec/1",
+ "lote": "R0",
+ "source_id": "L6-0006-gestao_pessoas-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R0 reaberto pelo R5 (alvo de fusão): rodada 2 de revisão IA do conteúdo fundido e bibliografia com URL/ISBN",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-gestao_pessoas-teoria-T02.md",
+  "references": [
+   {
+    "source": "KIRKPATRICK, D. L.; KIRKPATRICK, J. D. Evaluating Training Programs: The Four Levels. 3. ed. San Francisco: Berrett-Koehler, 2006",
+    "citation": "Os quatro níveis de avaliação de treinamento (reação, aprendizagem, comportamento, resultados)",
+    "isbn": "9781576753484",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://search.worldcat.org/title/318612381",
+      "https://lib.ecu.edu/catalog-preview/catalog/1072368"
+     ],
+     "nota": "ISBN, edição, editora e ano conferidos em catálogos; o modelo dos quatro níveis é o objeto da obra"
+    }
+   },
+   {
+    "source": "CHIAVENATO, I.; CHIAVENATO, L.; BAZZOLA, C. Gestão de pessoas: o novo papel da gestão do talento humano. 6. ed. Barueri: Atlas (GEN), 2025",
+    "citation": "Treinamento e desenvolvimento de pessoas: diagnóstico de necessidades, programação, execução e avaliação",
+    "isbn": "9786559777501",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.martinsfontespaulista.com.br/gestao-de-pessoas---o-novo-papel-da-gestao-do-talento-humano-1153947/p"
+     ],
+     "nota": "edição (6. ed., 2025), editora e ISBN conferidos em catálogo de livraria; capítulo e paginação não conferidos"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-gestao_pessoas-teoria-T02",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [
+   "L6-T-gestao_pessoas-compl-03"
+  ],
+  "mudancas": [
+   "seções novas 'Indicadores de necessidade' (a priori e a posteriori) e 'Métodos de treinamento' (no cargo, fora do cargo, desenvolvimento)",
+   "noção de educação ao lado de treinamento e desenvolvimento na 'Ideia central'",
+   "'Erros comuns' no formato erro / por que atrai / correção; 'Como cai na prova' nova",
+   "Kirkpatrick com evidência de catálogo; Chiavenato com edição e ISBN"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R0"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/contabilidade/economia), com checklist de ficha; a revisão IA (rodadas 1 e 2) não equivale a revisão humana",
+   "Chiavenato conferido como obra/edição/ISBN, não por capítulo (parcial)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2 independente sobre a versão fundida do R5 (recuperacao/R5): conteúdo revisado e enriquecido até a faixa de ficha intermediária"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "bibliografia refeita com ISBN/URL conferidos por web (pedido do R0: URL/ISBN nas referências); fundidas do R5 copiadas sem alteração"
+  }
+ ]
+}

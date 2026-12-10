@@ -18,7 +18,7 @@ Testes: `test/features/learning/presentation/accessibility_test.dart`
 | 7 | Progresso de leitura não verboso | Corrigido | rótulo em passos de 10%, sem `value` da barra; teste "progresso de leitura…" |
 | 8 | Marcar estudada / favoritar / concluir teoria anunciados | Corrigido | `SemanticsService.sendAnnouncement`; testes com `takeAnnouncements` |
 | 9 | Fonte 1.0/1.5/2.0/3.0 em 360 px e 800 px, sem overflow | Corrigido | matriz de 8 testes cobrindo abas, lista, leitor (com tabela e fórmulas), trilhas, detalhe, folha da etapa e Home |
-| 10 | Abas crescem/quebram linha, alvo >= 48 dp | Corrigido | mesmo teste (altura >= 48, sem `maxLines`/reticências) |
+| 10 | Abas: rótulo inteiro numa linha (encolhe só o necessário), alvo >= 48 dp | Corrigido (11/12) | mesmo teste (altura >= 48, `maxLines: 1` + `FittedBox.scaleDown`, sem reticências); captura 33 |
 | 11 | Tabelas e fórmulas largas rolam | Corrigido | teste "fonte 2.0: tabela rola na horizontal" |
 | 12 | Ordem de Tab lógica, Enter/Espaço ativam | OK / corrigido | testes "abas: Tab foca…" e "lista de trilhas: ordem de Tab…" |
 | 13 | Setas esquerda/direita nas abas | Implementado | teste "abas: Tab foca…" |
@@ -34,15 +34,24 @@ Testes: `test/features/learning/presentation/accessibility_test.dart`
   descarta o toque do `InkWell` filho; abas, cartão de ficha e cartão "Explorar
   trilhas" da Home não eram ativáveis por TalkBack/VoiceOver. Agora passam
   `onTap` ao `Semantics` (cartões de trilha/etapa já passavam).
-- **Abas** (`SubjectSectionTabs`, API pública mantida): rótulo quebra linha em
-  vez de reticências, altura mínima 48 dp, todas na mesma altura
-  (`IntrinsicHeight`); setas ←/→ selecionam a vizinha e levam o foco; borda de
+- **Abas** (`SubjectSectionTabs`, API pública mantida): rótulo numa linha,
+  encolhido só o necessário (`FittedBox.scaleDown`) — antes quebrava a palavra
+  no meio com fonte 2.0 ("Questõ/es", captura 32); altura mínima 48 dp, todas na
+  mesma altura (`IntrinsicHeight`), borda de 1,5 px sempre presente
+  (transparente fora da selecionada) para a altura não mudar ao trocar de aba;
+  setas ←/→ selecionam a vizinha e levam o foco; borda de
   1,5 px `textSecondary` na selecionada (o fundo tingido sozinho dá 1,3:1).
 - **Foco visível**: novo `presentation/widgets/learning_focus_ring.dart`
   (contorno 2 px `primary`, só no modo teclado) em abas, cartões de ficha,
   trilha, próxima atividade, etapas, ações da folha da etapa e Home. O
   `DecoratedBox` fica sempre na árvore: trocá-lo ao focar recriava o `InkWell`
   e o foco se perdia (achado durante os testes).
+- **Abas reservadas** (11/12): no primeiro acesso sem cópia salva, a barra
+  aparece como esqueleto da mesma altura (sem rótulos, `ExcludeSemantics`,
+  `IgnorePointer`, `ExcludeFocus`): leitor de tela e Tab não param nela.
+- **Home, fonte 2.0** (11/12): título da trilha "continuar" passa de 2 para 4
+  linhas antes das reticências (antes cortava "Matemática financiera para
+  con…"); "Ver trilhas" alinhado à direita (estava centralizado na metade).
 - **Fórmulas**: `TheoryStrings.formula` lê o TeX como texto (frações, raízes,
   potências, índices, operadores e comandos comuns, pt/en/es).
 - **Fórmulas com fonte ampliada**: o `Math` já aplica a escala do sistema e o

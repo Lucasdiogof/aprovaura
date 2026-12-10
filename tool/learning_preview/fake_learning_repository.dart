@@ -238,6 +238,8 @@ class FakeLearningRepository implements LearningRepository {
     await _delay();
     if (offline) return Error(NetworkFailure());
     if (serverError) return Error(ServerFailure());
+    final rule = ruleFailure;
+    if (rule != null) return Error(rule);
     for (final slug in _steps.keys) {
       final list = _steps[slug]!;
       final i = list.indexWhere((s) => s.id == stepId);
@@ -279,6 +281,21 @@ class FakeLearningRepository implements LearningRepository {
     await _delay();
     if (offline) return Error(NetworkFailure());
     if (serverError) return Error(ServerFailure());
+    if (newSteps > 0) {
+      final t = kTrackFixtures.first;
+      final steps = _steps[t['slug']! as String]!;
+      return Success(
+        ContinueLearning(
+          trackSlug: t['slug']! as String,
+          trackTitle: _trackText(t)['title']! as String,
+          stepTitle: _localized(t, steps.last).title,
+          completedSteps: steps.length,
+          stepCount: steps.length + newSteps,
+          completed: true,
+          pendingNewSteps: newSteps,
+        ),
+      );
+    }
     if (!emptyHome) {
       final track = _continueTrack();
       if (track != null) return Success(track);
@@ -300,11 +317,45 @@ class FakeLearningRepository implements LearningRepository {
     return const Success(null);
   }
 
+  /// Trilha concluída que ganhou [newSteps] etapas (Home "N etapas novas").
+  int newSteps = 0;
+
+  /// Recusa do servidor ao marcar etapa (`step_locked`, `theory_not_read`,
+  /// `practice_not_reached`).
+  String? ruleCode;
+
+  LearningRuleFailure? get ruleFailure => switch (ruleCode) {
+    null => null,
+    final code => LearningRuleFailure(
+      code,
+      details: switch (code) {
+        'step_locked' => 'missing_positions=1,2',
+        'practice_not_reached' =>
+          'answered=3;required=10;target=10;available=12',
+        _ => null,
+      },
+    ),
+  };
+
+  /// Há cópia salva da disponibilidade (abas no primeiro frame).
+  bool savedAvailability = false;
+
+  @override
+  String? availabilityScope() => 'preview';
+
+  @override
+  LearningAvailability? cachedAvailability() =>
+      savedAvailability ? _availability() : null;
+
   @override
   Future<Result<LearningAvailability>> availability() async {
     await _delay();
     if (offline) return Error(NetworkFailure());
     if (serverError) return Error(ServerFailure());
+    return Success(_availability());
+  }
+
+  LearningAvailability _availability() {
     final theory = noContent || noTheory
         ? <String>[]
         : ({for (final s in kSheetFixtures) s['subject']! as String}.toList()
@@ -315,13 +366,11 @@ class FakeLearningRepository implements LearningRepository {
             for (final t in kTrackFixtures)
               ...(t['subjects']! as List).cast<String>(),
           }.toList()..sort());
-    return Success(
-      LearningAvailability(
-        theorySubjects: theory,
-        trackSubjects: tracks,
-        hasTheory: theory.isNotEmpty,
-        hasTracks: !(noContent || noTracks) && kTrackFixtures.isNotEmpty,
-      ),
+    return LearningAvailability(
+      theorySubjects: theory,
+      trackSubjects: tracks,
+      hasTheory: theory.isNotEmpty,
+      hasTracks: !(noContent || noTracks) && kTrackFixtures.isNotEmpty,
     );
   }
 

@@ -40,6 +40,8 @@ class TrailsHomeSection extends StatelessWidget {
             if (d.pendingNewSteps > 0) t.newSteps(d.pendingNewSteps),
           ].join(' · ');
     final title = isSheet ? d.stepTitle : d.trackTitle;
+    // Fonte grande: mais linhas antes das reticências, senão o título some.
+    final lines = MediaQuery.textScalerOf(context).scale(10) > 13 ? 4 : 2;
     final subtitle = isSheet ? d.trackTitle : d.stepTitle;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -61,9 +63,12 @@ class TrailsHomeSection extends StatelessWidget {
             // Flexible: com fonte 3.0 o botão não cabe ao lado do título.
             if (onSeeAll != null)
               Flexible(
-                child: TextButton(
-                  onPressed: onSeeAll,
-                  child: Text(t.homeSeeAll, textAlign: TextAlign.end),
+                child: Align(
+                  alignment: AlignmentDirectional.centerEnd,
+                  child: TextButton(
+                    onPressed: onSeeAll,
+                    child: Text(t.homeSeeAll, textAlign: TextAlign.end),
+                  ),
                 ),
               ),
           ],
@@ -93,7 +98,7 @@ class TrailsHomeSection extends StatelessWidget {
                           children: [
                             Text(
                               title,
-                              maxLines: 2,
+                              maxLines: lines,
                               overflow: TextOverflow.ellipsis,
                               style: TextStyle(
                                 fontWeight: FontWeight.w700,
@@ -103,7 +108,7 @@ class TrailsHomeSection extends StatelessWidget {
                             const SizedBox(height: AppSpacing.xs),
                             Text(
                               subtitle,
-                              maxLines: 2,
+                              maxLines: lines,
                               overflow: TextOverflow.ellipsis,
                               style: TextStyle(color: colors.textSecondary),
                             ),

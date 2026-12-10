@@ -102,7 +102,7 @@ select t_ok(:'t1' = :'t1b' and (select array_agg(id order by position)::text fro
 select t_ok(t_errm($$select content_upsert_learning_track('bad','t', p_steps => '[{"position":1,"title":"a","prerequisite_positions":[1]}]'::jsonb)$$) = 'PT422|invalid_prerequisite|position=1;prerequisites={1}', 'pre-requisito deve apontar para posicao anterior (PT422)');
 select content_upsert_learning_track('trilha-rascunho', 'Rascunho', p_steps => jsonb_build_array(jsonb_build_object('position', 1, 'title', 'e', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a001')))) as t2 \gset
 select content_upsert_learning_track('trilha-enem', 'Trilha ENEM', null, array['testmat'], 'enem', 'publicada', true, 30, null, 1, 2,
-  null, jsonb_build_array(jsonb_build_object('position', 1, 'title', 'e', 'practice_target', 2, 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a001')))) as t3 \gset
+  null, jsonb_build_array(jsonb_build_object('position', 1, 'kind', 'practice', 'title', 'e', 'practice_target', 2, 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a001')))) as t3 \gset
 select t_ok(t_err($$select content_upsert_learning_track('bad2','t', p_status=>'rascunho', p_published=>true)$$) = '23514', 'trilha em rascunho nao pode ser publicada (check)');
 select step_id_1 from (select id as step_id_1 from learning_track_steps where track_id = :'t1' and position = 1) x \gset
 select id as step2 from learning_track_steps where track_id = :'t1' and position = 2 \gset
@@ -327,8 +327,8 @@ select t_ok((select completed and completed_steps = 3 and step_count = 3 and pen
 -- matricula NAO concluida que perde a unica etapa pendente passa a concluida
 select t_as(null, 'service_role');
 select content_upsert_learning_track('trilha-reducao', 'Reducao', null, array['redmat'], 'concurso', 'publicada', true, null, null, null, 9, null, jsonb_build_array(
-  jsonb_build_object('position', 1, 'title', 'R1', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a003')),
-  jsonb_build_object('position', 2, 'title', 'R2', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a003')))) as tr \gset
+  jsonb_build_object('position', 1, 'kind', 'practice', 'title', 'R1', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a003')),
+  jsonb_build_object('position', 2, 'kind', 'practice', 'title', 'R2', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a003')))) as tr \gset
 select id as rstep1 from learning_track_steps where track_id = :'tr' and position = 1 \gset
 select t_as('1e000000-0000-0000-0000-000000000001', 'authenticated');
 select record_track_step_progress(:'rstep1'::uuid, 'practice_done');
@@ -336,7 +336,7 @@ select t_ok((select not completed and completed_steps = 1 and step_count = 2 and
   and get_continue_learning()->>'track_slug' = 'trilha-reducao' and not (get_continue_learning()->>'completed')::boolean, 'trilha em andamento: 1/2, no continuar');
 select t_as(null, 'service_role');
 select content_upsert_learning_track('trilha-reducao', 'Reducao', null, array['redmat'], 'concurso', null, null, null, null, null, 9, null, jsonb_build_array(
-  jsonb_build_object('position', 1, 'title', 'R1', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a003'))));
+  jsonb_build_object('position', 1, 'kind', 'practice', 'title', 'R1', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a003'))));
 select t_as('1e000000-0000-0000-0000-000000000001', 'authenticated');
 select t_ok((select completed and completed_steps = 1 and step_count = 1 and pending_new_steps = 0 from list_learning_tracks() where slug = 'trilha-reducao')
   and (select completed_at is not null from user_track_enrollments where track_id = :'tr') and get_continue_learning() is null,
@@ -475,6 +475,115 @@ select t_ok(t_err(format('select mark_theory_read(%L)', :'s1')) = '42501' and t_
   and t_err(format('select touch_theory_sheet(%L)', :'s1')) = '42501' and t_err('select get_learning_availability()') = '42501', 'anon sem EXECUTE nas escritas nem em get_learning_availability');
 reset role;
 
+-- D3: so publica trilha completa (admin_set_learning_track_status e content_upsert_learning_track) ---------------------
+insert into catalog_nodes (id, subject, parent_id, title) values ('1e000000-0000-0000-0000-00000000a0d3', 'd3mat', null, 'D3');
+select t_as(null, 'service_role');
+select content_upsert_theory_sheet('D3A', 'd3-aprovada', '1e000000-0000-0000-0000-00000000a0d3', 'A', 'corpo', p_review_state => 'aprovada', p_published => true) as d3a \gset
+select content_upsert_theory_sheet('D3B', 'd3-ia', '1e000000-0000-0000-0000-00000000a0d3', 'B', 'corpo', p_review_state => 'revisada_ia', p_published => true) as d3b \gset
+select content_upsert_theory_sheet('D3C', 'd3-aprovada-oculta', '1e000000-0000-0000-0000-00000000a0d3', 'C', 'corpo', p_review_state => 'aprovada') as d3c \gset
+select content_upsert_learning_track('d3-trilha', 'D3', null, array['d3mat'], null, 'revisada_ia', null, null, null, null, 20, null, jsonb_build_array(
+  jsonb_build_object('position', 1, 'kind', 'mixed', 'title', 'ok', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a0d3'), 'sheet_slugs', jsonb_build_array('d3-ia', 'd3-aprovada')),
+  jsonb_build_object('position', 2, 'kind', 'mixed', 'title', 'so revisada_ia', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a0d3'), 'sheet_slugs', jsonb_build_array('d3-ia')),
+  jsonb_build_object('position', 3, 'kind', 'practice', 'title', 'pratica sem ficha', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a0d3')),
+  jsonb_build_object('position', 4, 'kind', 'mixed', 'title', 'aprovada nao publicada', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a0d3'), 'sheet_slugs', jsonb_build_array('d3-aprovada-oculta', 'nao-existe')),
+  jsonb_build_object('position', 5, 'kind', 'mixed', 'title', 'sem ficha', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a0d3')))) as d3t \gset
+select t_ok(t_errm($$select content_upsert_learning_track('d3-trilha', 'D3', null, array['d3mat'], null, 'publicada', true, null, null, null, 20)$$)
+  = 'PT409|track_incomplete|slug=d3-trilha;missing_theory_positions=2,4,5', 'servico: publicar trilha incompleta recusado (PT409, etapas mixed sem ficha aprovada publicada)');
+select t_ok(t_errm($$select content_upsert_learning_track('d3-vazia', 'V', p_status => 'publicada', p_published => true)$$) = 'PT409|track_incomplete|slug=d3-vazia;steps=0'
+  and not exists (select 1 from learning_tracks where slug = 'd3-vazia'), 'servico: trilha sem etapas nao publica e nada fica gravado');
+select t_as('1e000000-0000-0000-0000-000000000001', 'authenticated');
+select t_ok(t_err(format('select admin_set_learning_track_status(%L, %L)', :'d3t', 'publicada')) = '42501', 'nao-admin nao muda status de trilha');
+select t_as('1e000000-0000-0000-0000-000000000009', 'authenticated');
+select t_ok(t_errm(format('select admin_set_learning_track_status(%L, %L)', :'d3t', 'publicada')) = 'PT409|track_incomplete|slug=d3-trilha;missing_theory_positions=2,4,5',
+  'admin: publicar trilha incompleta recusado (PT409, details com as etapas)');
+select t_ok(t_errm(format('select admin_set_learning_track_status(%L, %L)', :'d3t', 'xx')) = 'PT422|invalid_status|status=xx;allowed=rascunho,revisada_ia,publicada,aposentada'
+  and t_errm(format('select admin_set_learning_track_status(%L, %L)', '00000000-0000-0000-0000-000000000000', 'rascunho')) = 'PT409|track_unavailable|', 'admin: status invalido (PT422) e trilha inexistente (PT409)');
+select admin_set_theory_review(array[:'d3b'::uuid, :'d3c'::uuid], 'aprovada', 'ok', true);
+reset role;
+select t_ok((select not published and status = 'revisada_ia' from learning_tracks where id = :'d3t'), 'admin: recusa nao alterou a trilha');
+insert into learning_track_step_sheets (step_id, sheet_id) select id, :'d3a' from learning_track_steps where track_id = :'d3t' and position = 5;
+select t_as('1e000000-0000-0000-0000-000000000009', 'authenticated');
+select t_ok(admin_set_learning_track_status(:'d3t', 'publicada', 'completa') = 1 and admin_set_learning_track_status(:'d3t', 'publicada') = 0,
+  'admin: trilha completa publica; repetir e no-op');
+reset role;
+select t_ok((select published and status = 'publicada' from learning_tracks where id = :'d3t')
+  and exists (select 1 from admin_audit_log where action = 'track.status.publicada' and target_id = :'d3t'), 'admin: trilha publicada e mudanca auditada');
+select t_as(null, 'service_role');
+select t_ok(t_errm($$select content_upsert_learning_track('d3-trilha', 'D3', null, array['d3mat'], null, null, null, null, null, null, 20, null, jsonb_build_array(
+  jsonb_build_object('position', 1, 'kind', 'mixed', 'title', 'ok', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a0d3'))))$$)
+  = 'PT409|track_incomplete|slug=d3-trilha;missing_theory_positions=1', 'reimportar trilha publicada tirando a teoria: PT409');
+reset role;
+select t_ok((select count(*) from learning_track_steps where track_id = :'d3t') = 5 and (select count(*) from learning_track_step_sheets x
+  join learning_track_steps s on s.id = x.step_id where s.track_id = :'d3t') = 5, 'reimportacao recusada nao mudou etapas nem vinculos');
+select t_as('1e000000-0000-0000-0000-000000000009', 'authenticated');
+select t_ok(admin_set_learning_track_status(:'d3t', 'aposentada') = 1, 'admin: aposentar (sem checar D3)');
+reset role;
+select t_ok((select not published and status = 'aposentada' from learning_tracks where id = :'d3t'), 'admin: aposentar despublica');
+
+-- updated_at: reimportacao identica nao grava; alteracao real grava (progresso preservado) ------------------------
+insert into user_theory_progress (user_id, sheet_id, read_at, read_progress) values ('1e000000-0000-0000-0000-000000000002', :'d3a', now(), 1);
+select t_as(null, 'service_role');
+select content_upsert_theory_sheet('D3A', 'd3-aprovada', '1e000000-0000-0000-0000-00000000a0d3', 'A', 'corpo', p_categories => array['enem'],
+  p_translations => '{"en":{"title":"A en","body_md":"body"}}');
+select content_upsert_learning_track('d3-trilha', 'D3', null, array['d3mat'], null, null, null, null, null, null, 20, '{"en":{"title":"D3 en"}}', jsonb_build_array(
+  jsonb_build_object('position', 1, 'kind', 'mixed', 'title', 'ok', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a0d3'), 'sheet_slugs', jsonb_build_array('d3-ia', 'd3-aprovada'),
+    'translations', '{"en":{"title":"ok en"}}'::jsonb),
+  jsonb_build_object('position', 2, 'kind', 'mixed', 'title', 'so revisada_ia', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a0d3'), 'sheet_slugs', jsonb_build_array('d3-ia')),
+  jsonb_build_object('position', 3, 'kind', 'practice', 'title', 'pratica sem ficha', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a0d3')),
+  jsonb_build_object('position', 4, 'kind', 'mixed', 'title', 'aprovada nao publicada', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a0d3'), 'sheet_slugs', jsonb_build_array('d3-aprovada-oculta', 'nao-existe')),
+  jsonb_build_object('position', 5, 'kind', 'mixed', 'title', 'sem ficha', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a0d3'))));
+reset role;
+-- 1a importacao com traducao/categoria grava (mudou); a 2a, identica, nao pode gravar nada
+create temp table t_snap as select
+  (select updated_at from theory_sheets where source_id = 'D3A') as sheet_upd, (select updated_at from learning_tracks where id = :'d3t') as track_upd,
+  (select row(t.*)::text from theory_sheets t where source_id = 'D3A') as sheet,
+  (select string_agg(row(x.*)::text, '|' order by locale) from theory_sheet_translations x where sheet_id = :'d3a') as sheet_tr,
+  (select string_agg(row(x.*)::text, '|' order by category) from theory_sheet_categories x where sheet_id = :'d3a') as sheet_cat,
+  (select row(t.*)::text from learning_tracks t where id = :'d3t') as track,
+  (select string_agg(row(s.*)::text, '|' order by position) from learning_track_steps s where track_id = :'d3t') as steps,
+  (select string_agg(row(x.*)::text || x.xmin::text, '|' order by s.position, x.sheet_id) from learning_track_step_sheets x join learning_track_steps s on s.id = x.step_id where s.track_id = :'d3t') as step_sheets,
+  (select string_agg(row(x.*)::text || x.xmin::text, '|' order by s.position, x.locale) from learning_track_step_translations x join learning_track_steps s on s.id = x.step_id where s.track_id = :'d3t') as step_tr,
+  (select string_agg(row(x.*)::text || x.xmin::text, '|' order by locale) from learning_track_translations x where track_id = :'d3t') as track_tr,
+  (select string_agg(x.xmin::text, '|' order by locale) from theory_sheet_translations x where sheet_id = :'d3a') as sheet_tr_xmin,
+  (select xmin::text from theory_sheets where source_id = 'D3A') || '/' || (select xmin::text from learning_tracks where id = :'d3t')
+    || '/' || (select string_agg(s.xmin::text, ',' order by position) from learning_track_steps s where track_id = :'d3t') as xmins;
+select t_as(null, 'service_role');
+select content_upsert_theory_sheet('D3A', 'd3-aprovada', '1e000000-0000-0000-0000-00000000a0d3', 'A', 'corpo', p_categories => array['enem'],
+  p_translations => '{"en":{"title":"A en","body_md":"body"}}');
+select content_upsert_learning_track('d3-trilha', 'D3', null, array['d3mat'], null, null, null, null, null, null, 20, '{"en":{"title":"D3 en"}}', jsonb_build_array(
+  jsonb_build_object('position', 1, 'kind', 'mixed', 'title', 'ok', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a0d3'), 'sheet_slugs', jsonb_build_array('d3-ia', 'd3-aprovada'),
+    'translations', '{"en":{"title":"ok en"}}'::jsonb),
+  jsonb_build_object('position', 2, 'kind', 'mixed', 'title', 'so revisada_ia', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a0d3'), 'sheet_slugs', jsonb_build_array('d3-ia')),
+  jsonb_build_object('position', 3, 'kind', 'practice', 'title', 'pratica sem ficha', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a0d3')),
+  jsonb_build_object('position', 4, 'kind', 'mixed', 'title', 'aprovada nao publicada', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a0d3'), 'sheet_slugs', jsonb_build_array('d3-aprovada-oculta', 'nao-existe')),
+  jsonb_build_object('position', 5, 'kind', 'mixed', 'title', 'sem ficha', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a0d3'))));
+reset role;
+select t_ok((select sheet = (select row(t.*)::text from theory_sheets t where source_id = 'D3A') and track = (select row(t.*)::text from learning_tracks t where id = :'d3t') from t_snap)
+  and (select content_version = 1 from theory_sheets where source_id = 'D3A'), 'reimportacao identica: updated_at e content_version da ficha e da trilha nao avancam');
+select t_ok((select xmins = (select xmin::text from theory_sheets where source_id = 'D3A') || '/' || (select xmin::text from learning_tracks where id = :'d3t')
+    || '/' || (select string_agg(s.xmin::text, ',' order by position) from learning_track_steps s where track_id = :'d3t')
+  and sheet_tr_xmin = (select string_agg(x.xmin::text, '|' order by locale) from theory_sheet_translations x where sheet_id = :'d3a')
+  and step_sheets = (select string_agg(row(x.*)::text || x.xmin::text, '|' order by s.position, x.sheet_id) from learning_track_step_sheets x join learning_track_steps s on s.id = x.step_id where s.track_id = :'d3t')
+  and step_tr = (select string_agg(row(x.*)::text || x.xmin::text, '|' order by s.position, x.locale) from learning_track_step_translations x join learning_track_steps s on s.id = x.step_id where s.track_id = :'d3t')
+  and track_tr = (select string_agg(row(x.*)::text || x.xmin::text, '|' order by locale) from learning_track_translations x where track_id = :'d3t')
+  and sheet_cat = (select string_agg(row(x.*)::text, '|' order by category) from theory_sheet_categories x where sheet_id = :'d3a') from t_snap),
+  'reimportacao identica: nenhuma linha regravada (xmin igual em ficha, traducoes, trilha, etapas, vinculos)');
+select t_as(null, 'service_role');
+select content_upsert_theory_sheet('D3A', 'd3-aprovada', '1e000000-0000-0000-0000-00000000a0d3', 'A', 'corpo v2', p_categories => array['enem'],
+  p_translations => '{"en":{"title":"A en","body_md":"body"}}');
+select content_upsert_learning_track('d3-trilha', 'D3 v2', null, array['d3mat'], null, null, null, null, null, null, 20, '{"en":{"title":"D3 en"}}', jsonb_build_array(
+  jsonb_build_object('position', 1, 'kind', 'mixed', 'title', 'ok', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a0d3'), 'sheet_slugs', jsonb_build_array('d3-aprovada', 'd3-ia'),
+    'translations', '{"en":{"title":"ok en"}}'::jsonb)));
+reset role;
+select t_ok((select updated_at > (select sheet_upd from t_snap) and content_version = 2 from theory_sheets where source_id = 'D3A')
+  and (select updated_at > (select track_upd from t_snap) and title = 'D3 v2' from learning_tracks where id = :'d3t')
+  and (select source_version = 2 from theory_sheet_translations where sheet_id = :'d3a' and locale = 'en')
+  and (select array_agg(t.slug order by x.position)::text from learning_track_step_sheets x join theory_sheets t on t.id = x.sheet_id
+        join learning_track_steps s on s.id = x.step_id where s.track_id = :'d3t' and s.position = 1) = '{d3-aprovada,d3-ia}',
+  'alteracao real: updated_at avanca, content_version sobe, traducao acompanha, ordem dos vinculos atualizada');
+select t_ok((select read_at is not null and read_progress = 1 from user_theory_progress where user_id = '1e000000-0000-0000-0000-000000000002' and sheet_id = :'d3a'),
+  'progresso do aluno preservado nas reimportacoes');
+
 -- Auditoria de catalogo (RLS, policies, grants, definer) ------------------------------------------------------------
 create temp table t_tabs(t) as select unnest(array['theory_sheets', 'theory_sheet_categories', 'theory_sheet_translations', 'learning_tracks',
   'learning_track_translations', 'learning_track_steps', 'learning_track_step_nodes', 'learning_track_step_sheets',
@@ -482,9 +591,10 @@ create temp table t_tabs(t) as select unnest(array['theory_sheets', 'theory_shee
 create temp table t_fns(f) as select p.oid::regprocedure from pg_proc p where (p.pronamespace = 'public'::regnamespace and p.proname in (
   'list_theory_sheets', 'get_theory_sheet', 'list_learning_tracks', 'get_learning_track', 'get_continue_learning', 'get_learning_availability', 'start_learning_track',
   'mark_theory_read', 'touch_theory_sheet', 'set_theory_favorite', 'record_track_step_progress', 'content_upsert_theory_sheet',
-  'content_upsert_learning_track', 'admin_set_theory_review'))
-  or (p.pronamespace = 'app_private'::regnamespace and p.proname in ('catalog_subtree', 'learning_step_practice', 'learning_steps', 'touch_enrollments_for_sheet', 'track_completion'));
-select t_ok((select count(*) from t_tabs) = 13 and (select count(*) from t_fns) = 19, 'auditoria cobre 13 tabelas e 19 funcoes');
+  'content_upsert_learning_track', 'admin_set_theory_review', 'admin_set_learning_track_status'))
+  or (p.pronamespace = 'app_private'::regnamespace and p.proname in ('catalog_subtree', 'learning_step_practice', 'learning_steps', 'touch_enrollments_for_sheet', 'track_completion',
+    'assert_learning_track_complete'));
+select t_ok((select count(*) from t_tabs) = 13 and (select count(*) from t_fns) = 21, 'auditoria cobre 13 tabelas e 21 funcoes');
 select t_ok(not exists (select 1 from t_tabs join pg_class c on c.oid = ('public.' || t)::regclass where not c.relrowsecurity), 'RLS habilitada nas 13 tabelas');
 select t_ok(not exists (select 1 from pg_policies p join t_tabs on t = p.tablename where p.schemaname = 'public' and (p.cmd <> 'SELECT' or p.roles <> '{authenticated}'))
   and (select count(distinct tablename) from pg_policies p join t_tabs on t = p.tablename where p.schemaname = 'public') = 13,
@@ -494,15 +604,16 @@ select t_ok(not exists (select 1 from t_tabs, unnest(array['SELECT', 'INSERT', '
 select t_ok(not exists (select 1 from t_tabs, unnest(array['INSERT', 'UPDATE', 'DELETE', 'TRUNCATE', 'REFERENCES', 'TRIGGER']) pr
   where has_table_privilege('authenticated', 'public.' || t, pr)) and not exists (select 1 from t_tabs where not has_table_privilege('authenticated', 'public.' || t, 'SELECT')),
   'authenticated so SELECT nas 13 tabelas');
-select t_ok(not exists (select 1 from t_fns where has_function_privilege('anon', f, 'EXECUTE')), 'anon sem EXECUTE em todas as 19 funcoes');
-select t_ok(not exists (select 1 from t_fns where has_function_privilege('authenticated', f, 'EXECUTE') and f::text ~ '^(content_upsert_|app_private\.touch_enrollments)'),
+select t_ok(not exists (select 1 from t_fns where has_function_privilege('anon', f, 'EXECUTE')), 'anon sem EXECUTE em todas as 21 funcoes');
+select t_ok(not exists (select 1 from t_fns where has_function_privilege('authenticated', f, 'EXECUTE') and f::text ~ '^(content_upsert_|app_private\.touch_enrollments|app_private\.assert_learning_track_complete)'),
   'authenticated sem EXECUTE nas funcoes de servico/importacao');
 select t_ok(not exists (select 1 from t_fns join pg_proc p on p.oid = f where p.prosecdef and not exists (
   select 1 from unnest(p.proconfig) c where c like 'search_path=%' and c not like '%$user%')), 'todo SECURITY DEFINER com search_path fixo');
 select t_ok(not exists (select 1 from t_fns join pg_proc p on p.oid = f where not exists (select 1 from unnest(p.proconfig) c where c like 'search_path=%')),
   'toda funcao da feature com search_path fixo (inclusive invoker)');
 select t_ok((select array_agg(p.proname::text order by p.proname) from t_fns join pg_proc p on p.oid = f where p.prosecdef)
-  = array['admin_set_theory_review', 'content_upsert_learning_track', 'content_upsert_theory_sheet', 'mark_theory_read', 'record_track_step_progress',
+  = array['admin_set_learning_track_status', 'admin_set_theory_review', 'content_upsert_learning_track', 'content_upsert_theory_sheet', 'mark_theory_read', 'record_track_step_progress',
           'set_theory_favorite', 'start_learning_track', 'touch_theory_sheet'], 'definer so nas escritas; leituras sao invoker (RLS vale)');
-select t_ok((select prosrc ~ 'require_admin\(\)' from pg_proc where proname = 'admin_set_theory_review'), 'admin_set_theory_review chama require_admin()');
+select t_ok((select bool_and(prosrc ~ 'require_admin\(\)') from pg_proc where proname in ('admin_set_theory_review', 'admin_set_learning_track_status')),
+  'admin_set_theory_review e admin_set_learning_track_status chamam require_admin()');
 do $$ begin raise notice 'TESTES DE TEORIA E TRILHAS PASSARAM'; end $$;

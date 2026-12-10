@@ -1,14 +1,14 @@
 {
  "rpc": "record_track_step_progress",
  "as": "aluno_1",
- "note": "10/10 enem+legado respondidas: etapa concluida",
+ "note": "PostgREST 14.18 real; 10/10 enem+legado respondidas: etapa concluida",
  "params": {
-  "p_step_id": "9ac05ab0-a4f6-408b-a9ca-4804bd0025b5",
+  "p_step_id": "380f040a-3859-4a7f-a095-5e75012a3cab",
   "p_event": "practice_done",
   "p_locale": "es",
   "p_category": "enem"
  },
  "status": 200,
  "content_type": "application/json; charset=utf-8",
- "raw": "{\"id\": \"9ac05ab0-a4f6-408b-a9ca-4804bd0025b5\", \"kind\": \"mixed\", \"state\": \"completed\", \"title\": \"Presupuesto y planificación: teoría y práctica\", \"node_ids\": [\"45ff86f7-78cc-8aa7-51b0-186ada603022\"], \"position\": 1, \"unlocked\": true, \"objective\": \"Lee la teoría sobre Presupuesto y planificación y resuelve preguntas para afianzarla.\", \"est_minutes\": 23, \"sheet_slugs\": [\"educacao-financeira-orcamento-pessoal-receitas-despesas-e-saldo\"], \"theory_done\": true, \"practice_target\": 10, \"practice_answered\": 10, \"practice_available\": 10}"
+ "raw": "{\"id\": \"380f040a-3859-4a7f-a095-5e75012a3cab\", \"kind\": \"mixed\", \"state\": \"completed\", \"title\": \"Presupuesto y planificación: teoría y práctica\", \"node_ids\": [\"45ff86f7-78cc-8aa7-51b0-186ada603022\"], \"position\": 1, \"unlocked\": true, \"objective\": \"Lee la teoría sobre Presupuesto y planificación y resuelve preguntas para afianzarla.\", \"est_minutes\": 23, \"sheet_slugs\": [\"educacao-financeira-orcamento-pessoal-receitas-despesas-e-saldo\"], \"theory_done\": true, \"practice_target\": 10, \"practice_answered\": 10, \"practice_available\": 10}"
 }

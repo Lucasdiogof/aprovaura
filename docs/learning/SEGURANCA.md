@@ -1,6 +1,6 @@
 # Segurança — Teoria e Trilhas (RLS, entitlements, isolamento)
 
-Auditoria da migration `20270110000100_learning_theory_tracks.sql` (13 tabelas, 19 funções). Verificado em Postgres 17 descartável (Docker), com `supabase/tests/local/test_learning_theory_tracks.sql` (asserções automáticas, rodam no `run_all_tests.py`) e `test_learning_rollback.sql`. **Nada foi aplicado em produção.**
+Auditoria da migration `20270110000100_learning_theory_tracks.sql` (13 tabelas, 21 funções). Verificado em Postgres 17 descartável (Docker), com `supabase/tests/local/test_learning_theory_tracks.sql` (asserções automáticas, rodam no `run_all_tests.py`) e `test_learning_rollback.sql`. **Nada foi aplicado em produção.**
 
 Limite do ambiente: o esqueleto de teste (`bootstrap_stub.sql`) simula `auth.uid()`/papéis do Supabase, mas não é o GoTrue/PostgREST reais; os default privileges do Supabase são reproduzidos à mão nos testes (`grant usage on schema public` e `select` para `authenticated`).
 
@@ -12,7 +12,7 @@ Limite do ambiente: o esqueleto de teste (`bootstrap_stub.sql`) simula `auth.uid
 | 2 | Nenhuma policy de escrita para clientes | OK | catálogo: exatamente 1 policy por tabela, `cmd = SELECT`, `roles = {authenticated}` |
 | 3 | `authenticated` sem INSERT/UPDATE/DELETE/TRUNCATE direto | OK | `has_table_privilege` nas 13 tabelas + tentativas reais (insert/update/delete em progresso, favoritos, matrícula, marcos, fichas, trilhas, etapas → `42501`) |
 | 4 | `anon` sem acesso a tabelas | OK | `has_table_privilege` (7 privilégios × 13 tabelas) + `select` real → `42501` |
-| 5 | `anon` sem EXECUTE em nenhuma função | OK | `has_function_privilege` nas 19 funções + chamadas reais (`list_theory_sheets`, `get_learning_track`, `get_continue_learning`, `get_learning_availability`, `mark_theory_read`, `touch_theory_sheet`, `record_track_step_progress` → `42501`) |
+| 5 | `anon` sem EXECUTE em nenhuma função | OK | `has_function_privilege` nas 21 funções + chamadas reais (`list_theory_sheets`, `get_learning_track`, `get_continue_learning`, `get_learning_availability`, `mark_theory_read`, `touch_theory_sheet`, `record_track_step_progress` → `42501`) |
 | 6 | Funções de serviço inacessíveis a `authenticated` | OK | `content_upsert_theory_sheet`, `content_upsert_learning_track` e `app_private.touch_enrollments_for_sheet` → sem EXECUTE (catálogo + chamada real `42501`); só `service_role` |
 | 7 | Admin exige `require_admin()` | OK | `admin_set_theory_review` chama `require_admin()` (catálogo); não-admin → `42501`; admin aposenta/aprova e grava `admin_audit_log` (2 entradas) |
 | 8 | SECURITY DEFINER com `search_path` fixo | OK | as 8 definer (`start_learning_track`, `mark_theory_read`, `touch_theory_sheet`, `set_theory_favorite`, `record_track_step_progress`, `content_upsert_*`, `admin_set_theory_review`) têm `search_path=public, pg_temp`; as 11 invoker (inclui `get_learning_availability` e `app_private.track_completion`) também têm `search_path` fixo |
@@ -28,6 +28,7 @@ Limite do ambiente: o esqueleto de teste (`bootstrap_stub.sql`) simula `auth.uid
 | 18 | Cliente não forja contagem de prática | OK | `practice_done` recalcula no servidor; recusa com 2 de 3 respondidas |
 | 19 | Exclusão de conta | OK | FKs `on delete cascade` para `auth.users` nas 4 tabelas de usuário (também no arquivo do rollback) |
 | 20 | Rollback não expõe dados | OK | `learning_archive` sem USAGE para `anon`/`authenticated`; aluno → `42501` |
+| 21 | Publicação de trilha só pelo admin e só completa (D3) | OK | `admin_set_learning_track_status` é definer com `require_admin()` (não-admin → `42501`; HTTP 403 no PostgREST 14.18), auditada em `admin_audit_log`; `publicada` exige D3 (PT409 `track_incomplete`, nada gravado), também no `content_upsert_learning_track` (só `service_role`); `app_private.assert_learning_track_complete` sem EXECUTE para `public`/`anon`/`authenticated` |
 
 ## Observações de desenho (sem ação necessária)
 - As escritas definer leem tabelas como dono (sem RLS). Por isso cada uma valida explicitamente: `auth.uid()` não nulo, `content_access_ok()`, `published` da ficha/trilha, e lê respostas só de `auth.uid()`. `servable_questions` continua aplicando o gate e as exclusões dentro da definer (depende do papel da sessão, que não muda).

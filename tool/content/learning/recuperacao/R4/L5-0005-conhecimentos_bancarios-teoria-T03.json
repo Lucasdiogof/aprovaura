@@ -1,0 +1,124 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-conhecimentos_bancarios-teoria-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão (conteúdo + bibliografia), resolução dos verificar_fonte e preparação para revisor humano",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-conhecimentos_bancarios-teoria-T03.md",
+  "references": [
+   {
+    "source": "BRASIL. Lei nº 9.613, de 3 de março de 1998 (texto compilado, com alterações da Lei 12.683/2012)",
+    "citation": "arts. 1º, 9º, 10 (I a III e § 2º), 11 (I, II e § 2º), 12 e 14",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9613.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l9613.htm"
+     ],
+     "nota": "texto compilado do Planalto conferido em 2026-12-10"
+    }
+   },
+   {
+    "source": "BRASIL. Lei nº 13.974, de 7 de janeiro de 2020",
+    "citation": "arts. 1º a 4º (reestruturação do Coaf; vinculação administrativa ao BCB)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l13974.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l13974.htm"
+     ],
+     "nota": "texto do Planalto conferido; MP de 2023 que transferia o Coaf consta com vigência encerrada"
+    }
+   },
+   {
+    "source": "BANCO CENTRAL DO BRASIL. Circular nº 3.978, de 23 de janeiro de 2020 (versão consolidada)",
+    "citation": "arts. 10, 27, 43, 48, 49 e 67 (avaliação interna de risco, PEP, prazo de análise, comunicações ao Coaf, guarda por dez anos)",
+    "url": "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50905/Circ_3978_v6_L.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://normativos.bcb.gov.br/Lists/Normativos/Attachments/50905/Circ_3978_v6_L.pdf"
+     ],
+     "nota": "versão consolidada v6 (gerada em 2026-09-30) lida; alterações até a Resolução BCB 591/2026; vigente"
+    }
+   },
+   {
+    "source": "BRASIL. Lei Complementar nº 105, de 10 de janeiro de 2001",
+    "citation": "art. 1º, caput e § 3º, IV (sigilo e comunicação de ilícitos às autoridades)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp105.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp105.htm"
+     ],
+     "nota": "texto compilado do Planalto conferido em 2026-12-10"
+    }
+   },
+   {
+    "source": "BANCO CENTRAL DO BRASIL. A atuação do Banco Central na prevenção à lavagem de dinheiro e ao financiamento ao terrorismo. Estudo Especial nº 93/2020",
+    "citation": "papel do BCB no sistema de PLD/FT",
+    "url": "https://www.bcb.gov.br/conteudo/relatorioinflacao/EstudosEspeciais/EE093_A_atuacao_do_Banco_Central_na_prevencao_a_lavagem_de_dinheiro_e_ao_financiamento_ao_terrorismo.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.bcb.gov.br/conteudo/relatorioinflacao/EstudosEspeciais/EE093_A_atuacao_do_Banco_Central_na_prevencao_a_lavagem_de_dinheiro_e_ao_financiamento_ao_terrorismo.pdf"
+     ],
+     "nota": "título e número conferidos no PDF oficial; fases da lavagem são modelo doutrinário e não constam deste estudo"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L5-0005-conhecimentos_bancarios-teoria-T03",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "vedação de dar ciência atualizada para a redação da Lei 12.683/2012 (qualquer pessoa, não só o cliente)",
+   "Coaf: reestruturação pela Lei 13.974/2020 (vinculação administrativa ao BCB) acrescentada",
+   "Circular BCB 3.978/2020 consolidada (até Res. BCB 591/2026): risco, PEP, 45 dias, dia útil seguinte, R$ 50 mil, câmbio US$ 10 mil desde 1º/10/2026, guarda 10 anos",
+   "prazo de guarda: lei (5 anos mínimo) x Circular (10 anos) explicitado",
+   "sanções do art. 12 e pena do art. 1º acrescentadas; exemplo resolvido, erros comuns e resumo novos",
+   "título do seed mantido (PLD/FT no sistema bancário); o nó também cobre ética bancária, tratada em seção própria"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: jurídico (direito penal econômico/PLD))",
+   "revisão por agente não equivale a revisão humana; estado máximo atingível aqui é o atual",
+   "vigência dos dispositivos citados até expires_at (2027-12-10)",
+   "acompanhar novas alterações da Circular BCB 3.978/2020 (última vista: Res. BCB 591/2026)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "recuperação R4 pelo agente G1: conteúdo revisado e reescrito; referências conferidas por WebFetch/WebSearch; contas dos exemplos conferidas em Python; estado revisao_humana_pendente"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "verificar_fonte resolvidos: 'comunicação de boa-fé não gera responsabilidade (art. 11, parágrafo a identificar)': resolvido, Lei 9.613/1998, art. 11, § 2º | 'sigilo bancário com exceção para comunicação ao COAF (LC 105/2001)': resolvido, art. 1º, § 3º, IV (comunicação de ilícitos às autoridades); o Coaf aparece no art. 2º, § 6º | ia_verificar 'vedação de dar ciência ao cliente': atualizado para a redação de 2012 ('a qualquer pessoa, inclusive àquela à qual se refira a informação')"
+  }
+ ]
+}

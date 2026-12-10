@@ -1,0 +1,92 @@
+{
+ "schema": "rec/1",
+ "lote": "R5",
+ "source_id": "L6-0006-governanca_controle-teoria-T02",
+ "acao": "receber_fusao",
+ "alvo": null,
+ "motivo": "ficha-mãe do nó: recebe as seções das fichas curtas fundidas e é corrigida (estrutura mínima, LaTeX, referências)",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-governanca_controle-teoria-T02.md",
+  "references": [
+   {
+    "source": "Tribunal de Contas da União",
+    "citation": "Referencial Básico de Gestão de Riscos. Brasília: TCU, 2018",
+    "url": "https://portal.tcu.gov.br/data/files/21/96/61/6E/05A1F6107AD96FE6F18818A8/Referencial_basico_gestao_riscos.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "nota": "documento oficial localizado (HTTP 200); respostas a riscos e conceitos não conferidos página a página"
+    }
+   },
+   {
+    "source": "The Institute of Internal Auditors (IIA)",
+    "citation": "The IIA's Three Lines Model: an update of the Three Lines of Defense (set. 2020)",
+    "url": "https://www.theiia.org/en/content/position-papers/2020/the-iias-three-lines-model-an-update-of-the-three-lines-of-defense/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "publicação de 08/09/2020; a página indica que foi substituída por nova declaração de posição do IIA (conferir na revisão)"
+    }
+   },
+   {
+    "source": "Planalto",
+    "citation": "Decreto 9.203/2017 (governança pública federal), art. 17",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9203.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   },
+   {
+    "source": "Lei de Licitações e Contratos (Lei 14.133/2021)",
+    "citation": "Lei 14.133/2021, art. 169, I, II, III e §1º",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/L14133.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L6-0006-governanca_controle-teoria-T02",
+  "base": "theory_seed.json",
+  "fundidas": [
+   "L2-gestao_lic-teo-02",
+   "L6-T-governanca_controle-compl-01"
+  ],
+  "mudancas": [
+   "seção art. 169 da Lei 14.133/2021 (da L2-gestao_lic-teo-02) com contraste IIA x lei",
+   "respostas a riscos definidas",
+   "Decreto 9.203/2017 art. 17",
+   "'Exemplos resolvidos' (4) e 'Em resumo' novos",
+   "IIA 2020 (Three Lines Model)"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessao de recuperacao R5"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "ia_rodada_2 (paridade de revisão) no lote do alvo",
+   "revisão jurídica humana (conteúdo normativo)",
+   "revisão humana do conteúdo fundido"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "fusão e correção; referências verificadas por web quando possível; volta para revisão humana"
+  }
+ ]
+}

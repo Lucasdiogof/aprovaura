@@ -1,0 +1,88 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L6-T-economia-compl-02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2: completar referências didáticas verificáveis, converter fórmulas para LaTeX, conferir contas e revisar o conteúdo",
+ "ficha": {
+  "body_md_arquivo": "L6-T-economia-compl-02.md",
+  "references": [
+   {
+    "source": "BANCO CENTRAL DO BRASIL. Estatísticas do Setor Externo: Adoção da 6ª Edição do Manual de Balanço de Pagamentos e Posição Internacional de Investimento (BPM6). Nota metodológica. Brasília: BCB, nov. 2014",
+    "citation": "Estrutura do balanço de pagamentos (bens e serviços, renda primária, renda secundária, conta capital, conta financeira) e identidade com erros e omissões",
+    "url": "https://www.bcb.gov.br/ftp/infecon/nm1bpm6p.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.bcb.gov.br/ftp/infecon/nm1bpm6p.pdf"
+     ],
+     "nota": "PDF baixado e lido: título, data, contas do BP e quadro de identidade (seção 3)"
+    }
+   },
+   {
+    "source": "VASCONCELLOS, Marco Antonio Sandoval de; BRAGA, Marcio Bobik. Economia micro e macro: teoria, exercícios e casos. 7. ed. São Paulo: Atlas, 2023",
+    "citation": "Parte de macroeconomia: setor externo, balanço de pagamentos e taxa de câmbio",
+    "isbn": "978-65-5977-496-8",
+    "url": "https://minhabiblioteca.com.br/catalogo/livro/99003/economia-micro-e-macro",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://minhabiblioteca.com.br/catalogo/livro/99003/economia-micro-e-macro"
+     ],
+     "nota": "autores, edição (7.), ano (2023), editora e ISBN impresso lidos no catálogo; o catálogo não lista capítulos, citados aqui por tema"
+    }
+   },
+   {
+    "source": "MANKIW, N. Gregory. Introdução à economia. São Paulo: Cengage Learning, 2019",
+    "citation": "Capítulos de macroeconomia aberta: conceitos básicos, taxa de câmbio nominal e real, paridade do poder de compra",
+    "isbn": "978-85-221-2791-7",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.skoob.com.br/book/862450",
+      "https://www.martinsfontespaulista.com.br/introducao-a-economia-861814/p"
+     ],
+     "nota": "obra, editora, ano (2019), 720 p. e ISBN conferidos por busca em catálogo de leitores (página bloqueada ao fetch); edição norte-americana traduzida não confirmada; pendente conferência humana da folha de rosto"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-economia-compl-02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "referências acrescentadas (nota metodológica BPM6 do BCB, Vasconcellos/Braga, Mankiw)",
+   "fórmulas de câmbio real, PPC e transações correntes em LaTeX (antes texto plano)",
+   "identidade do balanço ajustada à convenção do BPM6 adotada pelo BCB (conta financeira = transações correntes + conta capital, a menos de erros e omissões)",
+   "'Ideia central' e 'Em resumo' novos; 'Comparações', 'Estratégia' e 'Progressão' removidas"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R2"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/contabilidade/economia)",
+   "revisão IA não equivale a revisão humana",
+   "referência marcada 'parcial': checar folha de rosto/edição em exemplar físico ou catálogo da editora"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "contas conferidas em Python (1.000.000/1.100.000; 200.000/220.000; queda de 9,09%; q = 5,10; PPC 5,39; TC = -15); palavras 598 -> 576; estado revisada_ia"
+  }
+ ]
+}

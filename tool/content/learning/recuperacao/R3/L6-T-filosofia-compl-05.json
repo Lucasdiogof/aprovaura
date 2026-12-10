@@ -1,0 +1,116 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L6-T-filosofia-compl-05",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R3: promover o complemento curto de erros comuns a texto completo do nó Filosofia medieval (Agostinho, Anselmo, Tomás e as cinco vias, filosofia árabe e judaica), com referências",
+ "ficha": {
+  "body_md_arquivo": "L6-T-filosofia-compl-05.md",
+  "title": "Filosofia medieval: fé e razão de Agostinho a Tomás de Aquino",
+  "kind": "ficha",
+  "references": [
+   {
+    "source": "Tomás de Aquino, Suma teológica, parte I, questão 2, artigos 1 e 3 (trad. inglesa dos Padres da Província Dominicana Inglesa, 2. ed., 1920; New Advent)",
+    "citation": "art. 1: 'Deus existe' evidente em si, mas não para nós, e resposta ao argumento de 'aquilo do qual nada maior pode ser pensado'; art. 3: as cinco vias",
+    "url": "https://www.newadvent.org/summa/1002.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.newadvent.org/summa/1002.htm"
+     ],
+     "nota": "texto primário em domínio público; as cinco vias e a resposta à objeção 2 do art. 1 conferidas"
+    }
+   },
+   {
+    "source": "Stanford Encyclopedia of Philosophy, verbete 'Ontological Arguments'",
+    "citation": "argumento de Anselmo no Proslógio (1078) e a objeção da ilha perfeita de Gaunilo",
+    "url": "https://plato.stanford.edu/entries/ontological-arguments/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://plato.stanford.edu/entries/ontological-arguments/"
+     ],
+     "nota": "data do Proslógio, formulação e objeção de Gaunilo conferidas"
+    }
+   },
+   {
+    "source": "Stanford Encyclopedia of Philosophy, verbete 'Saint Augustine'",
+    "citation": "datas (354-430), bispo de Hipona, influência neoplatônica (Plotino), mal como privação contra o maniqueísmo, iluminação, datas das Confissões e de A cidade de Deus",
+    "url": "https://plato.stanford.edu/entries/augustine/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://plato.stanford.edu/entries/augustine/"
+     ],
+     "nota": "o verbete dá Confissões c. 396-400; o corpo usa c. 397-400, dentro dessa faixa"
+    }
+   },
+   {
+    "source": "Stanford Encyclopedia of Philosophy, verbete 'Thomas Aquinas'",
+    "citation": "datas (c. 1225-1274), releitura de Aristóteles, fé e razão sem contradição, uso de Avicena e rejeição do intelecto único de Averróis ('o Comentador')",
+    "url": "https://plato.stanford.edu/entries/aquinas/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://plato.stanford.edu/entries/aquinas/"
+     ],
+     "nota": "pontos citados conferidos"
+    }
+   },
+   {
+    "source": "Seeskin, Kenneth. Maimonides. Stanford Encyclopedia of Philosophy",
+    "citation": "Maimônides (1138-1204), Guia dos perplexos, aristotelismo e leitura da Torá",
+    "url": "https://plato.stanford.edu/entries/maimonides/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://plato.stanford.edu/entries/maimonides/"
+     ],
+     "nota": "papel na conciliação entre filosofia e Escritura conferido"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-filosofia-compl-05",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "kind erros_comuns → ficha; texto reescrito como explicação completa do nó",
+   "seções novas: Agostinho, Anselmo e o argumento ontológico (com Gaunilo), Tomás e as cinco vias (listadas), filosofia árabe e judaica",
+   "posição de Tomás sobre o argumento de Anselmo precisada pela Suma, I, q. 2, a. 1",
+   "exemplo resolvido autoral, Como cai na prova e Em resumo",
+   "5 referências verificadas (1 primária)"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Filosofia)",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "promovida a texto completo do nó; fatos e datas conferidos na SEP e na Suma teológica"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-T-dir_ambiental-compl-02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo contra a lei vigente, estrutura mínima completada, referências verificadas pela web; resolvido verificar_fonte_1 (numeração dos arts. 11, 21 e 22)",
+ "ficha": {
+  "body_md_arquivo": "L6-T-dir_ambiental-compl-02.md",
+  "references": [
+   {
+    "source": "Constituição Federal de 1988 (compilada)",
+    "citation": "CF/1988, art. 225, § 1º, III",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "página compilada do Planalto lida em vários trechos, mas a conversão truncou no art. 222; redação do art. 225 conferida só pelo conhecimento consolidado, não na fonte nesta sessão"
+    }
+   },
+   {
+    "source": "Lei 9.985/2000 (SNUC)",
+    "citation": "Lei 9.985/2000, arts. 8º; 11, §§ 1º e 4º; 21, caput, §§ 1º e 2º; 22, §§ 5º e 7º; 25",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9985.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l9985.htm"
+     ],
+     "nota": "lidos no Planalto; art. 21, § 1º (termo de compromisso averbado) conferido apenas por paráfrase da página"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-dir_ambiental-compl-02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "numeração conferida: art. 11, § 4º; art. 21, § 2º; art. 22, §§ 5º e 7º",
+   "acrescentado art. 21, § 1º (termo de compromisso e averbação)",
+   "estrutura ajustada: 'Exemplo resolvido', 'Erros comuns', 'Dica de prova'; caso reescrito com perguntas (a)-(c)"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito ambiental): conferir vigência e redação dos dispositivos citados"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "conferência artigo a artigo pela web (Planalto); estrutura completada; volta para revisão humana"
+  }
+ ]
+}

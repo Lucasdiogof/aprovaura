@@ -337,9 +337,27 @@ class LearningRepositoryImpl implements LearningRepository {
         : null,
   );
 
+  String get _availabilityKey => 'learning.availability.$_category';
+
+  @override
+  String? availabilityScope() => '${_uid ?? '-'}|$_category';
+
+  @override
+  LearningAvailability? cachedAvailability() {
+    final uid = _uid;
+    if (uid == null) return null;
+    final raw = _cache.read(_cache.userKey(uid, _availabilityKey));
+    if (raw is! Map) return null;
+    try {
+      return availabilityFromJson(Map<String, dynamic>.from(raw));
+    } catch (_) {
+      return null;
+    }
+  }
+
   @override
   Future<Result<LearningAvailability>> availability() => _userRead(
-    'learning.availability.$_category',
+    _availabilityKey,
     'learning.availability.',
     // Sem p_locale: a RPC só recebe p_category.
     () => categoryRpcOf<Object?>(

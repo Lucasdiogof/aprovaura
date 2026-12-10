@@ -1,0 +1,79 @@
+{
+ "schema": "rec/1",
+ "lote": "R1",
+ "source_id": "L5-0005-computacao_nuvem-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "aplicar o parecer IA (tópico x conteúdo): o nó é 'Modelos de serviço e implantação'; a ficha fica separada da L1-teo-005 (decisão do R1) com recorte explícito de implantação e relação com os modelos de serviço",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-computacao_nuvem-teoria-T02.md",
+  "categories": [
+   "concurso"
+  ],
+  "references": [
+   {
+    "source": "MELL, P.; GRANCE, T. NIST SP 800-145: The NIST Definition of Cloud Computing. Gaithersburg: NIST, 2011. DOI 10.6028/NIST.SP.800-145",
+    "citation": "seção 2, Deployment Models: nuvem privada, comunitária, pública e híbrida",
+    "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página oficial, autores, data e DOI conferidos; as quatro definições foram lidas no PDF oficial e parafraseadas",
+     "evidencia": [
+      "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf"
+     ]
+    }
+   },
+   {
+    "source": "LIU, F. et al. NIST SP 500-292: NIST Cloud Computing Reference Architecture. Gaithersburg: NIST, 2011. DOI 10.6028/NIST.SP.500-292",
+    "citation": "arquitetura de referência que relaciona modelos de serviço e de implantação",
+    "url": "https://www.nist.gov/publications/nist-cloud-computing-reference-architecture",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "nota": "página oficial, autores, data e DOI conferidos; conteúdo não lido"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-computacao_nuvem-teoria-T02",
+  "base": "theory_seed.json",
+  "fundidas": [],
+  "mudancas": [
+   "'Ideia central' separa os dois eixos (serviço x implantação), respondendo ao parecer sobre o tópico",
+   "definições conferidas no PDF do NIST SP 800-145 (inclui 'para uso aberto ao público' e cloud bursting)",
+   "tabela de combinação serviço x implantação e critérios de escolha",
+   "exemplo resolvido com 4 situações (inclui caso que não é híbrida), erros comuns com correção e 'Em resumo'",
+   "referência sem URL ganhou URL/DOI; nova referência NIST SP 500-292; categoria 'concurso' preenchida (estava vazia)"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), grupo G3 da recuperacao (TI, Exatas, Naturezas)",
+  "perfil_revisor": "ti"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil TI)",
+   "conferir sobreposição com L1-teo-005, que também lista os modelos de implantação (ver _propostas.md do R1)",
+   "a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "correção/reescrita pelo agente do grupo G3; referências verificadas por web quando possível"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão independente por outra instância de agente (contas recalculadas em Python, LaTeX, pontos normativos); ajustes aplicados"
+  }
+ ]
+}

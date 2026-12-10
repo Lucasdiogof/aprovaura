@@ -1,0 +1,78 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-dir_proc_trabalho-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo, estrutura mínima, referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-dir_proc_trabalho-teoria-T02.md",
+  "references": [
+   {
+    "source": "CLT (Decreto-Lei 5.452/1943)",
+    "citation": "CLT, arts. 843 (caput e §§1º a 3º), 844 (caput e §§1º a 5º), 846, 847 (caput e parágrafo único) e 850",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13467.htm"
+     ],
+     "nota": "arts. 843 §3º, 844 §§1º a 5º e 847 parágrafo único lidos na Lei 13.467/2017; arts. 843 caput, §§1º e 2º, 844 caput, 846, 847 caput e 850 não lidos em fonte oficial (a página compilada da CLT no Planalto é truncada pela ferramenta de leitura a partir do art. 682; dispositivos posteriores foram conferidos pelas leis que lhes deram redação)"
+    }
+   },
+   {
+    "source": "STF, ADI 5.766",
+    "citation": "ADI 5.766, Plenário (julgamento concluído em out./2021): validade do art. 844, §2º, da CLT",
+    "url": "https://noticias.stf.jus.br/?p=54429",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://noticias.stf.jus.br/?p=54429",
+      "https://portal.trt3.jus.br/internet/jurisprudencia/repercussao-geral-e-controle-concentrado-adi-adc-e-adpf-stf/downloads/Acordao_de_merito_ADI_5766___3.5.2022.pdf"
+     ],
+     "nota": "resultado confirmado por resultados de busca (STF e TRT3); acórdão não lido; fontes divergem entre 20 e 21/10/2021 para a conclusão do julgamento"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-dir_proc_trabalho-teoria-T02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "art. 843 §§1º a 3º (preposto não empregado) acrescidos",
+   "art. 844 §2º corrigido: custas 'ainda que beneficiário da justiça gratuita'; §§1º e 5º acrescidos; §4º com a 4ª hipótese (alegações inverossímeis ou contraditórias)",
+   "art. 847 parágrafo único (defesa escrita pelo PJe até a audiência) e art. 850 (razões finais em 10 minutos) acrescidos",
+   "seções 'Exemplos resolvidos' (4), 'Erros comuns' (6) e 'Em resumo' criadas"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito processual do trabalho): conferir vigência e redação dos dispositivos citados",
+   "confirmar na CLT compilada a redação vigente dos arts. 843 caput, §§1º e 2º, 844 caput, 846, 847 caput e 850",
+   "conferir no acórdão da ADI 5.766 a data e o alcance (alegada condição de intimação prévia) quanto ao art. 844, §2º"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "conferência artigo a artigo e estrutura mínima completada"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "referências conferidas pela Lei 13.467/2017 e busca sobre a ADI 5.766"
+  }
+ ]
+}

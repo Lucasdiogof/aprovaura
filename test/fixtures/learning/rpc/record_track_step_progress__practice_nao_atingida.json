@@ -1,14 +1,14 @@
 {
  "rpc": "record_track_step_progress",
  "as": "aluno_1",
- "note": "escrito à mão (sem banco): prática abaixo da meta",
+ "note": "PostgREST 14.18 real; pratica abaixo da meta (3 de 10 enem+legado)",
  "params": {
-  "p_step_id": "9ac05ab0-a4f6-408b-a9ca-4804bd0025b5",
+  "p_step_id": "380f040a-3859-4a7f-a095-5e75012a3cab",
   "p_event": "practice_done",
   "p_locale": "en",
   "p_category": "enem"
  },
  "status": 422,
  "content_type": "application/json; charset=utf-8",
- "raw": "{\"code\":\"PT422\",\"details\":\"answered=3;required=10;target=10;available=12\",\"hint\":null,\"message\":\"practice_not_reached\"}"
+ "raw": "{\"code\":\"PT422\",\"details\":\"answered=3;required=10;target=10;available=10\",\"hint\":null,\"message\":\"practice_not_reached\"}"
 }

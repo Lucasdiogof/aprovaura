@@ -1,0 +1,92 @@
+{
+ "schema": "rec/1",
+ "lote": "R0",
+ "source_id": "L6-0006-gestao_projetos-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "reaberta pelo R5 (recebeu 4 fusões): rodada 2 de revisão IA, contas CPM/EVM/PERT reconferidas com Python e bibliografia",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-gestao_projetos-teoria-T02.md",
+  "references": [
+   {
+    "source": "PROJECT MANAGEMENT INSTITUTE. Um Guia do Conhecimento em Gerenciamento de Projetos (Guia PMBOK). 6. ed. Newtown Square: PMI, 2017",
+    "citation": "Cap. 5 (escopo, EAP), cap. 6 (cronograma, CPM, três pontos) e cap. 7 (custos, valor agregado)",
+    "isbn": "978-1-62825-192-0",
+    "url": "https://www.pmi.org/shop/p-/book/a-guide-to-the-project-management-body-of-knowledge-(pmbok-guide)-—-sixth-edition-and-agile-practice-guide-(brazilian-portuguese)/00101604400",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.pmi.org/shop/p-/book/a-guide-to-the-project-management-body-of-knowledge-(pmbok-guide)-—-sixth-edition-and-agile-practice-guide-(brazilian-portuguese)/00101604400",
+      "https://edisciplinas.usp.br/mod/resource/view.php?id=5006329"
+     ],
+     "nota": "ISBN da edição em português conferido em ficha catalográfica (USP) e catálogo do PMI; capítulos não lidos página a página; há 7. ed. (2021) e 8. ed. (2025)"
+    }
+   },
+   {
+    "source": "PROJECT MANAGEMENT INSTITUTE. Practice Standard for Earned Value Management. 2. ed. Newtown Square: PMI, 2011",
+    "citation": "Medidas e índices de valor agregado (PV, EV, AC, CPI, SPI, EAC)",
+    "isbn": "978-1-935589-35-8",
+    "url": "https://webstore.ansi.org/Standards/PMI/PMIPSFEVM2011",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.safaribooksonline.com/library/view/practice-standard-for/9781935589891/copy.xhtml",
+      "https://webstore.ansi.org/Standards/PMI/PMIPSFEVM2011"
+     ],
+     "nota": "ISBN do impresso conferido nos dados de catalogação (Library of Congress); o PMI publicou depois The Standard for Earned Value Management (sucessor)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-gestao_projetos-teoria-T02",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [
+   "L2-gestao_lic-teo-03",
+   "L6-T-gestao_projetos-compl-01",
+   "L6-T-gestao_projetos-compl-02",
+   "L6-T-gestao_projetos-compl-06"
+  ],
+  "mudancas": [
+   "contas reconferidas com Python: CPM (ida/volta, folga de C = 3, prazo 17), EVM (CV -6, SV -10, CPI 0,83, SPI 0,75, EAC 120, ETC 84, VAC -20), EVM adiantado (CPI 1,09, SPI 1,20), PERT (tE 7, sigma 1,67)",
+   "exemplo CPM passou a mostrar a ida e a volta; EVM em R$ mil com ETC, VAC e EAC atípico",
+   "fórmulas novas: sigma PERT, folga LS-ES, EAC atípico; '% concluído' em \\text{}",
+   "linha de base do escopo; 'Erros comuns' com por que atrai",
+   "Practice Standard EVM com ISBN; PMBOK 6 com ISBN"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R0"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/contabilidade/economia)",
+   "revisão de IA (rodada 2) não equivale a revisão humana",
+   "decidir se a referência de EVM passa para The Standard for Earned Value Management (PMI), sucessor do Practice Standard"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2 (G1 R0) sobre a versão fundida do R5; procedencia.fundidas copiada do R5"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "todas as contas refeitas em Python: nenhum erro encontrado nos números do R5; acrescentados valores derivados (ETC, VAC, sigma)"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "estado mantido em revisao_humana_pendente"
+  }
+ ]
+}

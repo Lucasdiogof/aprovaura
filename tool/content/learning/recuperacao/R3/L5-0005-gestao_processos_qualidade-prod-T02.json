@@ -1,0 +1,114 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L5-0005-gestao_processos_qualidade-prod-T02",
+ "acao": "reclassificar",
+ "alvo": null,
+ "motivo": "esqueleto de 47 palavras reescrito como ficha completa do nó 'Ferramentas da qualidade (PDCA, Pareto, Ishikawa)'",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-gestao_processos_qualidade-prod-T02.md",
+  "title": "Ferramentas da qualidade: PDCA, Pareto e Ishikawa",
+  "references": [
+   {
+    "source": "CAMPOS, V. F. TQC: controle da qualidade total (no estilo japonês). 9. ed. Belo Horizonte: Falconi, 2014",
+    "citation": "Ciclo PDCA, SDCA (manutenção) e método de solução de problemas",
+    "isbn": "9788598254685",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://biblioteca.ifap.edu.br/bib/2679"
+     ],
+     "nota": "edição, editora, ano e ISBN conferidos em catálogo de biblioteca (IFAP); capítulo não conferido"
+    }
+   },
+   {
+    "source": "ISHIKAWA, K. Guide to Quality Control. Tokyo: Asian Productivity Organization",
+    "citation": "Ferramentas básicas da qualidade: folha de verificação, Pareto, diagrama de causa e efeito, histograma, dispersão, gráficos de controle",
+    "isbn": "9789283310358",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://ci.nii.ac.jp/ncid/BA22388068",
+      "https://openlibrary.org/isbn/9283310365"
+     ],
+     "nota": "obra e ISBN conferidos em catálogos; o ano varia entre reimpressões (1982-1986), por isso não indicado; as ferramentas são o objeto da obra"
+    }
+   },
+   {
+    "source": "DEMING, W. E. Out of the Crisis. Cambridge: MIT Press, 2000 (publicado originalmente em 1982 pelo MIT-CAES)",
+    "citation": "Ciclo de Shewhart (PDCA/PDSA) e princípios de gestão para a qualidade",
+    "isbn": "9780262541152",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://search.worldcat.org/title/Out-of-the-crisis/oclc/1227489310",
+      "https://ideas.repec.org/b/mtp/titles/0262541157.html"
+     ],
+     "nota": "ISBN e edição conferidos em catálogos; trecho sobre o ciclo não conferido"
+    }
+   },
+   {
+    "source": "DEFEO, J. A. (ed.). Juran's Quality Handbook: The Complete Guide to Performance Excellence. 7. ed. New York: McGraw-Hill Education, 2016",
+    "citation": "Melhoria da qualidade, princípio de Pareto (poucos vitais, muitos triviais) e medição de desempenho",
+    "isbn": "9781259643613",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.asq.org/quality-press/display-item?item=P1620",
+      "https://libcat.library.tamu.edu/Record/in00005503986/Description"
+     ],
+     "nota": "edição e ISBN conferidos em catálogos (algumas fichas datam de 2017); capítulos não conferidos"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-gestao_processos_qualidade-prod-T02",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "título alinhado ao nó",
+   "reescrita completa: PDCA/SDCA, Pareto com fórmula em LaTeX, Ishikawa (6M) e 5 porquês, demais ferramentas e 5W2H",
+   "dois exemplos resolvidos com cálculo (tabela de Pareto 42/65/80/88/95/100% e verificação do PDCA: queda de 27% no total e de cerca de 64% no atraso), contas conferidas em Python",
+   "referência de banca removida; Campos, Ishikawa, Deming e Juran com ISBN"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R3"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/contabilidade/economia); o estado revisada_ia não equivale a revisão humana",
+   "ia_rodada_2 (revisão independente)",
+   "Campos, Deming e Juran conferidos por edição/ISBN, não por capítulo (parcial)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "rascunho usado como roteiro"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "contas do Pareto e da verificação conferidas com Python"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "acao reclassificar por mudança de título"
+  }
+ ]
+}

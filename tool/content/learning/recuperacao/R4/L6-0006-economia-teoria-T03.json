@@ -1,0 +1,134 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-economia-teoria-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão IA (conteúdo + bibliografia) preparando para revisão humana; resolver item de verificação CMN/Copom",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-economia-teoria-T03.md",
+  "references": [
+   {
+    "source": "BRASIL. Lei Complementar nº 179, de 24 de fevereiro de 2021 (autonomia do Banco Central)",
+    "citation": "Art. 1º (objetivo fundamental e objetivos acessórios) e art. 4º (mandatos de quatro anos não coincidentes)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm"
+     ],
+     "nota": "texto lido em 2026-12-10"
+    }
+   },
+   {
+    "source": "BRASIL. Decreto nº 12.079, de 26 de junho de 2024",
+    "citation": "Arts. 1º a 6º: meta para a inflação fixada pelo CMN, apuração em 12 meses calculada mês a mês, descumprimento por seis meses consecutivos fora do intervalo, nota no Relatório de Política Monetária e carta aberta; art. 8º revoga o Decreto nº 3.088/1999 a partir de 1º/1/2025",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12079.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12079.htm"
+     ],
+     "nota": "texto compilado no Planalto lido em 2026-12-10; vigente"
+    }
+   },
+   {
+    "source": "CONSELHO MONETÁRIO NACIONAL. Resolução CMN nº 5.141, de 26 de junho de 2024",
+    "citation": "Arts. 1º e 2º: IPCA como índice; meta de 3,00% para a variação em 12 meses, calculada mensalmente, com tolerância de 1,50 p.p., a partir de 1º/1/2025",
+    "url": "https://www.bcb.gov.br/content/about/legislation_norms_docs/CMN-Resolution-5141-June-26-2024.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.bcb.gov.br/content/about/legislation_norms_docs/CMN-Resolution-5141-June-26-2024.pdf"
+     ],
+     "nota": "lida a tradução oficial em inglês publicada pelo BCB; texto em português no DOU de 27/6/2024 não aberto"
+    }
+   },
+   {
+    "source": "BANCO CENTRAL DO BRASIL. Copom: definição e histórico",
+    "citation": "Competência do Copom para definir a meta da taxa Selic; composição (presidente e diretores do BCB); calendário anual de reuniões",
+    "url": "https://www.bcb.gov.br/htms/copom_normas/a-hist.asp?frame=1",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.bcb.gov.br/htms/copom_normas/a-hist.asp?frame=1"
+     ],
+     "nota": "página institucional lida; ainda cita o antigo Relatório de Inflação (hoje Relatório de Política Monetária, nome adotado no Decreto nº 12.079/2024)"
+    }
+   },
+   {
+    "source": "BRASIL. Lei Complementar nº 200, de 30 de agosto de 2023 (regime fiscal sustentável)",
+    "citation": "Arts. 2º a 5º e 11: meta de resultado primário com banda de 0,25 p.p. do PIB; crescimento real do limite de despesa de 70% (50% se descumprida a meta) do crescimento real da receita, entre 0,6% e 2,5% ao ano",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm"
+     ],
+     "nota": "texto compilado lido em 2026-12-10; a página mostra alteração posterior (§ 5º do art. 5º incluído pela LC nº 239/2026), não detalhada na ficha"
+    }
+   },
+   {
+    "source": "VASCONCELLOS, Marco Antonio Sandoval de; BRAGA, Marcio Bobik. Economia micro e macro: teoria, exercícios e casos. 7. ed. São Paulo: Atlas, 2023",
+    "citation": "Parte de macroeconomia: política monetária, política fiscal e mecanismos de transmissão",
+    "isbn": "978-65-5977-496-8",
+    "url": "https://minhabiblioteca.com.br/catalogo/livro/99003/economia-micro-e-macro",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://minhabiblioteca.com.br/catalogo/livro/99003/economia-micro-e-macro"
+     ],
+     "nota": "autores, edição (7.), ano (2023), editora e ISBN impresso lidos no catálogo; o catálogo não lista capítulos, citados aqui por tema"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L6-0006-economia-teoria-T03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "referência genérica do BCB (com meta-texto 'conferir ... antes de aprovar') substituída por LC 179/2021, Decreto 12.079/2024, Resolução CMN 5.141/2024, página do Copom, LC 200/2023 e Vasconcellos/Braga",
+   "item ia_verificar resolvido: CMN fixa a meta (Decreto 12.079/2024, art. 2º); Copom define a meta da Selic (BCB)",
+   "regime de metas atualizado para a meta contínua (desde 2025) e regra de descumprimento (seis meses consecutivos, nota e carta aberta)",
+   "objetivos legais do BCB conforme LC 179/2021",
+   "seção nova de política fiscal com resultado primário/nominal e regra da LC 200/2023",
+   "exemplos resolvidos novos (juro real, verificação da meta contínua, limite de despesa) com contas conferidas",
+   "erros comuns ampliados; 'Em resumo' novo"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/contabilidade/economia)",
+   "revisão IA não equivale a revisão humana",
+   "checar na data da revisão a vigência de Decreto 12.079/2024, Resolução CMN 5.141/2024 e LC 200/2023 (a LC 200 já tem alteração de 2026)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2 independente: conteúdo antigo correto mas incompleto (sem exemplos, sem lado fiscal, sem meta contínua); fatos institucionais conferidos no Planalto e no BCB; contas conferidas em Python (9,52%; 2,1%/2,5%/0,6%/1,5%); palavras 298 -> 931; estado revisao_humana_pendente"
+  }
+ ]
+}

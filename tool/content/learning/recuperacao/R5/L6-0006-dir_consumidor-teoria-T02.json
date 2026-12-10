@@ -1,0 +1,57 @@
+{
+ "schema": "rec/1",
+ "lote": "R5",
+ "source_id": "L6-0006-dir_consumidor-teoria-T02",
+ "acao": "receber_fusao",
+ "alvo": null,
+ "motivo": "ficha-mãe do nó: recebe as seções das fichas curtas fundidas e é corrigida (estrutura mínima, LaTeX, referências)",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-dir_consumidor-teoria-T02.md",
+  "references": [
+   {
+    "source": "Código de Defesa do Consumidor (Lei 8.078/1990)",
+    "citation": "CDC arts. 12, caput e §3º; 13; 14, caput, §§3º e 4º; 17; 18, caput e §1º; 26, I, II e §1º; 27",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-dir_consumidor-teoria-T02",
+  "base": "theory_seed.json",
+  "fundidas": [
+   "L6-T-dir_consumidor-compl-02",
+   "L6-T-dir_consumidor-compl-06"
+  ],
+  "mudancas": [
+   "arts. 13, 14 §4º, 17 e excludentes (12 §3º, 14 §3º) adicionados",
+   "contraste vício (solidariedade) x fato (comerciante só no art. 13)",
+   "'Exemplos resolvidos' (3) e 'Em resumo' novos",
+   "trecho 'fora do escopo' removido"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessao de recuperacao R5"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "ia_rodada_2 (paridade de revisão) no lote do alvo",
+   "revisão jurídica humana (conteúdo normativo)",
+   "revisão humana do conteúdo fundido"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "fusão e correção; referências verificadas por web quando possível; volta para revisão humana"
+  }
+ ]
+}

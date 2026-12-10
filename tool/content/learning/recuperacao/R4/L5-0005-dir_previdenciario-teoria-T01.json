@@ -1,0 +1,61 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-dir_previdenciario-teoria-T01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo, estrutura mínima, referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-dir_previdenciario-teoria-T01.md",
+  "references": [
+   {
+    "source": "Constituição Federal de 1988 (compilada)",
+    "citation": "CF/88, art. 194, caput e parágrafo único, I a VII; art. 201, caput",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm"
+     ],
+     "nota": "art. 194 lido na CF compilada (offset 400000): VI com redação da EC 103/2019, VII da EC 20/1998; art. 201 caput com redação da EC 103/2019"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-dir_previdenciario-teoria-T01",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "art. 194, VI: acrescida a parte da EC 103/2019 (rubricas contábeis por área, preservado o caráter contributivo)",
+   "art. 201 caput atualizado ('Regime Geral de Previdência Social', equilíbrio financeiro e atuarial)",
+   "seções 'Exemplos resolvidos' (4), 'Erros comuns' (6) e 'Em resumo' criadas"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito previdenciário): conferir vigência e redação dos dispositivos citados"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "conferência do art. 194 e do art. 201 na CF compilada"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "estrutura mínima completada"
+  }
+ ]
+}

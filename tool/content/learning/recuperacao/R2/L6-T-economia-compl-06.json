@@ -1,0 +1,75 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L6-T-economia-compl-06",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2: completar referências didáticas verificáveis, converter fórmulas para LaTeX, conferir contas e revisar o conteúdo",
+ "ficha": {
+  "body_md_arquivo": "L6-T-economia-compl-06.md",
+  "references": [
+   {
+    "source": "VASCONCELLOS, Marco Antonio Sandoval de; BRAGA, Marcio Bobik. Economia micro e macro: teoria, exercícios e casos. 7. ed. São Paulo: Atlas, 2023",
+    "citation": "Introdução à economia: problemas econômicos fundamentais, fluxo circular de renda, economia positiva e normativa, micro e macroeconomia",
+    "isbn": "978-65-5977-496-8",
+    "url": "https://minhabiblioteca.com.br/catalogo/livro/99003/economia-micro-e-macro",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://minhabiblioteca.com.br/catalogo/livro/99003/economia-micro-e-macro"
+     ],
+     "nota": "autores, edição (7.), ano (2023), editora e ISBN impresso lidos no catálogo; o catálogo não lista capítulos, citados aqui por tema"
+    }
+   },
+   {
+    "source": "MANKIW, N. Gregory. Introdução à economia. São Paulo: Cengage Learning, 2019",
+    "citation": "Capítulos iniciais: princípios de economia, fluxo circular, afirmações positivas e normativas, micro e macroeconomia",
+    "isbn": "978-85-221-2791-7",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.skoob.com.br/book/862450",
+      "https://www.martinsfontespaulista.com.br/introducao-a-economia-861814/p"
+     ],
+     "nota": "obra, editora, ano (2019), 720 p. e ISBN conferidos por busca em catálogo de leitores (página bloqueada ao fetch); edição norte-americana traduzida não confirmada; pendente conferência humana da folha de rosto"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-economia-compl-06",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "referências didáticas acrescentadas (antes sem referência)",
+   "erros reescritos com 'por que atrai' e correção; exemplos com números próprios (propostas 6.000/5.500/4.000; custo implícito de aplicação) para não repetir o exemplo de custo econômico do complemento de exemplos resolvidos",
+   "identidade S = I em LaTeX",
+   "'Ideia central', 'Exemplo resolvido' e 'Em resumo' novos; 'Comparações', 'Estratégia' e 'Progressão' removidas"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R2"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/contabilidade/economia)",
+   "revisão IA não equivale a revisão humana",
+   "referência marcada 'parcial': checar folha de rosto/edição em exemplar físico ou catálogo da editora",
+   "nó 'Conceitos básicos, escassez e fluxo circular' não tem ficha do tipo 'ficha'; proposta de promoção registrada no relatório do G1"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "contas conferidas (CO = 5.500; custo implícito 5.000; S = I = 200); não é duplicata de compl-01 (tipos e focos diferentes); palavras 460 -> 566; estado revisada_ia"
+  }
+ ]
+}

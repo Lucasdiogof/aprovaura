@@ -1,0 +1,145 @@
+{
+ "schema": "rec/1",
+ "lote": "R1",
+ "source_id": "L6-T-direitos_humanos-compl-06",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "aplicação do parecer de revisão (meta-texto, ids internos, erro repetido, erro-espantalho) + verificação das referências",
+ "ficha": {
+  "body_md_arquivo": "L6-T-direitos_humanos-compl-06.md",
+  "references": [
+   {
+    "source": "Constituição Federal de 1988 (compilada)",
+    "citation": "art. 5º, §§2º, 3º e 4º (§§3º e 4º incluídos pela EC 45/2004)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "redação vigente dos §§2º-4º do art. 5º e origem na EC 45/2004 conferidas"
+    }
+   },
+   {
+    "source": "Convenção Americana sobre Direitos Humanos (Decreto 678/1992)",
+    "citation": "art. 7.7 (prisão por dívida)",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm"
+     ],
+     "nota": "texto da Convenção anexo ao decreto lido; dispositivos citados conferidos; data 6/11/1992 e declaração interpretativa (art. 2º) confirmadas"
+    }
+   },
+   {
+    "source": "Decreto 6.949/2009 (Convenção sobre os Direitos das Pessoas com Deficiência)",
+    "citation": "preâmbulo: DL 186/2008, procedimento do art. 5º, §3º",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6949.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6949.htm"
+     ],
+     "nota": "data 25/8/2009, DL 186/2008 e rito do §3º confirmados"
+    }
+   },
+   {
+    "source": "Decreto 9.522/2018 (Tratado de Marraqueche)",
+    "citation": "preâmbulo: DL 261/2015, procedimento do art. 5º, §3º",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9522.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9522.htm"
+     ],
+     "nota": "data 8/10/2018, DL 261/2015 e rito do §3º confirmados"
+    }
+   },
+   {
+    "source": "Decreto 10.932/2022 (Convenção Interamericana contra o Racismo)",
+    "citation": "preâmbulo: DL 1/2021, procedimento do art. 5º, §3º",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d10932.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d10932.htm"
+     ],
+     "nota": "data 10/1/2022, DL 1/2021 e rito do §3º confirmados"
+    }
+   },
+   {
+    "source": "STF, Súmula Vinculante 25 e RE 466.343 (Pleno, rel. Min. Cezar Peluso, j. 3/12/2008, Tema 60)",
+    "citation": "SV 25; tese da supralegalidade",
+    "url": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1268",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1268",
+      "https://www.migalhas.com.br/depeso/80911/a-tese-da-supralegalidade-dos-tratados-de-direitos-humanos"
+     ],
+     "nota": "portal do STF retornou 403; enunciado da SV 25 e dados do RE 466.343 confirmados por busca; tese da supralegalidade confirmada só por fontes secundárias"
+    }
+   },
+   {
+    "source": "Pacto Internacional sobre Direitos Civis e Políticos (Decreto 592/1992)",
+    "citation": "referência à data de promulgação (6/7/1992)",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto/1990-1994/d0592.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/decreto/1990-1994/d0592.htm"
+     ],
+     "nota": "data 6/7/1992 e dispositivos citados conferidos no texto anexo"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-direitos_humanos-compl-06",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "removida a seção de conexões com identificadores internos e a linha de progressão (meta-texto)",
+   "erro 7 (repetia o erro 1) substituído pelo erro sobre o §4º (Tribunal Penal Internacional)",
+   "erro 2 (afirmação-espantalho sobre ratificação da CADH) substituído pela tese da supralegalidade (RE 466.343, SV 25)",
+   "novos erros: CADH/PIDCP não equivalem a emenda; exemplos de tratados aprovados pelo rito do §3º (Decretos 6.949/2009, 9.522/2018, 10.932/2022)",
+   "removidos do corpo arts. 1º, 4º II e 6º (cobertos por outras fichas) para focar em incorporação e hierarquia",
+   "URLs genéricas (DUDH em inglês) trocadas por fontes oficiais de cada decreto"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direitos humanos): conferir vigência e redação dos dispositivos citados",
+   "conferir no acórdão do RE 466.343 a tese da supralegalidade (portal do STF inacessível nesta sessão)",
+   "conferir CADH art. 7.7 (não transcrito na leitura do Decreto 678/1992)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "parecer aplicado; referências conferidas no Planalto; STF via fonte secundária"
+  }
+ ]
+}

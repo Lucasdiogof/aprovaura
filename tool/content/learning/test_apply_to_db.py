@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Teste do apply_to_db.py contra Postgres DESCARTAVEL local (recusa host que nao seja localhost/127.0.0.1).
 Pre-requisito: banco montado por supabase/tests/local/run_migrations.py com catalog_nodes do cache
-(perf_learning_seed.py --seed faz isso). Uso: LEARN_DB_URL=postgresql://postgres:pg@localhost:54412/postgres python test_apply_to_db.py
-Verifica: dry-run nao grava; --apply grava tudo nao publicado; reimportar e idempotente (mesmos ids de ficha/trilha/etapa,
-nada publicado/despublicado) e preserva o progresso dos alunos."""
+(perf_learning_seed.py --seed faz isso). Uso: LEARN_DB_URL=postgresql://postgres:pg@127.0.0.1:54412/postgres python test_apply_to_db.py
+Verifica: dry-run nao grava; --apply com referencia a ficha ausente FALHA (exit 3, nada gravado) e so passa com
+--allow-missing-refs; --apply grava tudo nao publicado; reimportar e idempotente (mesmos ids de ficha/trilha/etapa, nada
+publicado/despublicado, nenhuma linha regravada: updated_at/xmin iguais) e preserva o progresso dos alunos, inclusive com a
+trilha publicada (completa pela regra D3)."""
 import os
 import subprocess
 import sys
@@ -17,9 +19,9 @@ assert urlparse(URL).hostname in ("localhost", "127.0.0.1"), "so banco local des
 U = "7e000000-0000-0000-0000-000000000001"
 
 
-def run(*args):
+def run(*args, rc=0):
     r = subprocess.run([sys.executable, os.path.join(HERE, "apply_to_db.py"), *args], capture_output=True, text=True, encoding="utf-8")
-    assert r.returncode == 0, r.stdout + r.stderr
+    assert r.returncode == rc, r.stdout + r.stderr
     assert URL not in r.stdout + r.stderr, "URL vazou na saida"
     return r.stdout
 
@@ -37,17 +39,25 @@ with psycopg.connect(URL, autocommit=True) as c:
     out = run()
     assert "rollback" in out, out
     assert c.execute("select count(*) from theory_sheets where source_id not like 'PERF%'").fetchone()[0] == before, "dry-run gravou"
-    print(run("--apply").strip().splitlines()[-2])
+    assert "REFERENCIAS A FICHAS AUSENTES" in out and "falharia (exit 3)" in out, out
+    out = run("--apply", rc=3)
+    assert "RECUSADO" in out and " - trilha " in out, out
+    assert c.execute("select count(*) from theory_sheets where source_id not like 'PERF%'").fetchone()[0] == before, "--apply recusado gravou"
+    print(run("--apply", "--allow-missing-refs").strip().splitlines()[-2])
     n_sheets, n_pub, n_tracks, n_tpub = c.execute(
         "select (select count(*) from theory_sheets where source_id not like 'PERF%'), (select count(*) from theory_sheets where source_id not like 'PERF%' and published),"
         " (select count(*) from learning_tracks where slug not like 'perf%'), (select count(*) from learning_tracks where slug not like 'perf%' and published)").fetchone()
     assert (n_sheets, n_pub, n_tracks, n_tpub) == (70, 0, 14, 0), (n_sheets, n_pub, n_tracks, n_tpub)
     assert c.execute("select count(*) from theory_sheets where source_id not like 'PERF%' and refs @> '[{}]' and jsonb_array_length(refs) > 0"
                      " and not exists (select 1 from jsonb_array_elements(refs) r where r ? 'fonte' or r ? 'citacao')").fetchone()[0] == 70, "refs mapeadas"
-    # admin publica 1 ficha e 1 trilha; aluno le, favorita, abre e conclui marco
-    sid, slug = c.execute("select s.id, s.slug from theory_sheets s join learning_track_step_sheets ss on ss.sheet_id = s.id limit 1").fetchone()
-    tid, step = c.execute("select s.track_id, s.id from learning_track_steps s join learning_track_step_sheets ss on ss.step_id = s.id where ss.sheet_id = %s limit 1", (sid,)).fetchone()
-    c.execute("update theory_sheets set published = true where id = %s", (sid,))
+    # admin aprova e publica as fichas de 1 trilha completa (D3) e a trilha; aluno le, favorita, abre e conclui marco
+    tid = c.execute("select t.id from learning_tracks t where t.slug not like 'perf%' and exists (select 1 from learning_track_steps s where s.track_id = t.id"
+                    " and s.kind = 'mixed') and not exists (select 1 from learning_track_steps s where s.track_id = t.id and s.kind = 'mixed'"
+                    " and not exists (select 1 from learning_track_step_sheets ss where ss.step_id = s.id)) order by t.slug limit 1").fetchone()[0]
+    c.execute("update theory_sheets set review_state = 'aprovada', published = true where id in (select ss.sheet_id from learning_track_step_sheets ss"
+              " join learning_track_steps s on s.id = ss.step_id where s.track_id = %s)", (tid,))
+    sid, step = c.execute("select ss.sheet_id, s.id from learning_track_steps s join learning_track_step_sheets ss on ss.step_id = s.id"
+                          " where s.track_id = %s order by s.position limit 1", (tid,)).fetchone()
     c.execute("update learning_tracks set status = 'publicada', published = true where id = %s", (tid,))
     c.execute("insert into auth.users (id, email, email_confirmed_at) values (%s, 'imp@t.test', now()) on conflict do nothing", (U,))
     c.execute("insert into user_theory_progress (user_id, sheet_id, read_at, read_progress) values (%s, %s, now(), 1) on conflict do nothing", (U, sid))
@@ -56,12 +66,19 @@ with psycopg.connect(URL, autocommit=True) as c:
     c.execute("insert into user_track_step_progress (user_id, step_id, theory_done_at) values (%s, %s, now()) on conflict do nothing", (U, step))
     assert c.execute("select max(content_version) from theory_sheets where source_id not like %s", ("PERF%",)).fetchone()[0] == 1, "reimportacao sem mudanca de corpo nao pode subir content_version"
     s1 = snap(c)
-    run("--apply")
+    rows = ("select string_agg(x::text, '|' order by x::text) from (select xmin, updated_at, content_version from theory_sheets union all"
+            " select xmin, updated_at, version from learning_tracks union all select xmin, null, position from learning_track_steps union all"
+            " select xmin, null, position from learning_track_step_sheets union all select xmin, null, 0 from theory_sheet_translations union all"
+            " select xmin, null, 0 from learning_track_step_translations union all select xmin, null, 0 from learning_track_translations) x")
+    w1 = c.execute(rows).fetchone()[0]
+    run("--apply", "--allow-missing-refs")
     s2 = snap(c)
     assert s1 == s2, "reimportacao mudou ids, vinculos ou publicacao"
+    assert c.execute(rows).fetchone()[0] == w1, "reimportacao identica regravou linhas (updated_at/content_version/xmin mudaram)"
     assert c.execute("select (select count(*) from user_theory_progress where user_id = %s and read_at is not null)"
                      " + (select count(*) from user_theory_favorites where user_id = %s) + (select count(*) from user_track_enrollments where user_id = %s)"
                      " + (select count(*) from user_track_step_progress where user_id = %s and theory_done_at is not null)", (U, U, U, U)).fetchone()[0] == 4, "progresso perdido"
     assert c.execute("select published from theory_sheets where id = %s", (sid,)).fetchone()[0], "reimportar despublicou"
     assert c.execute("select published and status = 'publicada' from learning_tracks where id = %s", (tid,)).fetchone()[0], "reimportar mexeu no status da trilha"
-    print(f"OK: 70 fichas e 14 trilhas nao publicadas; dry-run nao grava; reimportacao idempotente ({len(s1[1])} etapas, {s1[2]} vinculos) e progresso preservado")
+    print(f"OK: 70 fichas e 14 trilhas nao publicadas; dry-run nao grava; --apply com referencia ausente recusado (exit 3); reimportacao idempotente"
+          f" sem regravar linhas ({len(s1[1])} etapas, {s1[2]} vinculos), trilha publicada completa (D3) e progresso preservados")

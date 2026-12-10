@@ -1,0 +1,106 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L5-0005-dir_eleitoral-prod-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rascunho curto reescrito como ficha completa do nó; dispositivos conferidos na fonte oficial",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-dir_eleitoral-prod-T02.md",
+  "references": [
+   {
+    "source": "Constituição Federal de 1988 (texto compilado)",
+    "citation": "art. 14, §§ 3º a 10",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "§ 5º com redação da EC 16/1997; § 9º com redação da ECR 4/1994; § 11 não relido nesta sessão"
+    }
+   },
+   {
+    "source": "Lei Complementar 64/1990 (Lei das Inelegibilidades)",
+    "citation": "art. 1º, I, d, e, g, j; § 8º",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp64.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp64.htm"
+     ],
+     "nota": "alíneas conferidas com as redações da LC 135/2010 e da LC 219/2025; página reúne versões sobrepostas"
+    }
+   },
+   {
+    "source": "Lei Complementar 135/2010",
+    "citation": "altera a LC 64/1990 (decisão colegiada; prazo de 8 anos)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp135.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp135.htm"
+     ],
+     "nota": "ementa e data (4/6/2010) conferidas"
+    }
+   },
+   {
+    "source": "Lei Complementar 219/2025",
+    "citation": "altera a contagem dos prazos de inelegibilidade da LC 64/1990",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp219.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp219.htm",
+      "https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-219-29-setembro-2025-798041-veto-176561-pl.html"
+     ],
+     "nota": "existência, data (29/9/2025) e efeitos vistos via busca e pelo texto da LC 64; a página da LC 219 não foi lida diretamente"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-dir_eleitoral-prod-T02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "rascunho reescrito como ficha completa; tabela de idades mínimas",
+   "acrescentados §§ 4º, 8º, 9º e 11; alíneas d, e, g, j da LC 64",
+   "LC 219/2025 tratada de forma conservadora (mudança de termo inicial e teto de 12 anos), sem detalhar alínea por alínea",
+   "exemplos resolvidos (3), erros comuns (7) e resumo"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito eleitoral): conferir vigência e redação dos dispositivos citados",
+   "LC 219/2025: conferir alínea por alínea o novo termo inicial da contagem e o art. 26-E (aplicação a casos pretéritos); há ADI no STF (segundo fonte secundária, ADI 7.881) sem resultado conhecido",
+   "conferir § 11 do art. 14 (segredo de justiça na AIME)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "CF art. 14 e LC 64/1990 conferidos no Planalto; LC 219/2025 identificada"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "ficha completa escrita a partir do rascunho"
+  }
+ ]
+}

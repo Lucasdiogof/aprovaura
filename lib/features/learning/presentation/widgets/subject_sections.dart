@@ -9,6 +9,7 @@ import 'package:aura/core/theme/app_colors.dart';
 import 'package:aura/features/learning/domain/entities/learning_track.dart';
 import 'package:aura/features/learning/domain/repositories/learning_repository.dart';
 import 'package:aura/features/learning/l10n/learning_strings.dart';
+import 'package:aura/features/learning/presentation/cubit/learning_availability_cubit.dart';
 import 'package:aura/features/learning/presentation/cubit/theory_list_cubit.dart';
 import 'package:aura/features/learning/presentation/learning_navigation.dart';
 import 'package:aura/features/learning/presentation/theory/widgets/theory_list_view.dart';
@@ -29,15 +30,20 @@ List<SubjectSection> subjectSectionsFor(
 ];
 
 /// Abas compactas Questões | Teoria | Trilhas da matéria (sem chips). Com
-/// uma aba só, não renderiza nada.
+/// uma aba só, não renderiza nada. Com [placeholder], desenha só o contorno
+/// vazio na mesma altura (reserva o espaço enquanto a disponibilidade chega).
 class SubjectSectionTabs extends StatelessWidget {
   const SubjectSectionTabs({
     required this.selected,
     required this.onChanged,
     required this.accentColor,
     this.sections = SubjectSection.values,
+    this.placeholder = false,
     super.key,
   });
+
+  /// Barra-esqueleto, sem rótulos, toque nem semântica.
+  final bool placeholder;
 
   final SubjectSection selected;
   final ValueChanged<SubjectSection> onChanged;
@@ -48,7 +54,7 @@ class SubjectSectionTabs extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    if (sections.length < 2) return const SizedBox.shrink();
+    if (!placeholder && sections.length < 2) return const SizedBox.shrink();
     final t = LearningStrings(context.watch<LocaleCubit>().state);
     final colors = context.colors;
     final labels = {
@@ -56,7 +62,7 @@ class SubjectSectionTabs extends StatelessWidget {
       SubjectSection.theory: t.tabTheory,
       SubjectSection.trails: t.tabTrails,
     };
-    return Center(
+    final bar = Center(
       child: ConstrainedBox(
         constraints: const BoxConstraints(maxWidth: 640),
         child: Padding(
@@ -68,8 +74,7 @@ class SubjectSectionTabs extends StatelessWidget {
               borderRadius: BorderRadius.circular(12),
               border: Border.all(color: colors.border),
             ),
-            // Fonte grande: o rótulo quebra linha e a aba cresce (todas na
-            // mesma altura), em vez de cortar com reticências.
+            // Todas as abas na mesma altura, mesmo com fonte grande.
             child: IntrinsicHeight(
               child: Row(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -113,6 +118,11 @@ class SubjectSectionTabs extends StatelessWidget {
         ),
       ),
     );
+    if (!placeholder) return bar;
+    // Mesmos rótulos, invisíveis: a altura acompanha a fonte do usuário.
+    return ExcludeSemantics(
+      child: IgnorePointer(child: ExcludeFocus(child: bar)),
+    );
   }
 
   /// Setas esquerda/direita: seleciona a aba vizinha e leva o foco junto.
@@ -123,29 +133,46 @@ class SubjectSectionTabs extends StatelessWidget {
     forward ? focus?.nextFocus() : focus?.previousFocus();
   }
 
-  Widget _tab(SubjectSection s, String label, AppColors colors) => Container(
-    constraints: const BoxConstraints(minHeight: 48),
-    alignment: Alignment.center,
-    padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 6),
-    // O fundo tingido sozinho fica ~1.3:1 contra a superfície; a borda
-    // (textSecondary, >= 7:1) marca a aba selecionada sem depender da cor.
-    decoration: BoxDecoration(
-      color: s == selected ? accentColor.withValues(alpha: 0.16) : null,
-      borderRadius: BorderRadius.circular(9),
-      border: s == selected
-          ? Border.all(color: colors.textSecondary, width: 1.5)
-          : null,
-    ),
-    child: Text(
-      label,
-      textAlign: TextAlign.center,
-      style: TextStyle(
-        fontSize: 14,
-        fontWeight: s == selected ? FontWeight.w700 : FontWeight.w500,
-        color: s == selected ? colors.textPrimary : colors.textSecondary,
+  Widget _tab(SubjectSection s, String label, AppColors colors) {
+    final on = s == selected && !placeholder;
+    return Container(
+      constraints: const BoxConstraints(minHeight: 48),
+      alignment: Alignment.center,
+      padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 6),
+      // O fundo tingido sozinho fica ~1.3:1 contra a superfície; a borda
+      // (textSecondary, >= 7:1) marca a aba selecionada sem depender da cor.
+      decoration: BoxDecoration(
+        color: on ? accentColor.withValues(alpha: 0.16) : null,
+        borderRadius: BorderRadius.circular(9),
+        // Borda sempre presente (transparente fora da selecionada): ela
+        // ocupa espaço, e assim trocar de aba ou sair do esqueleto não muda a
+        // altura da barra com fonte grande.
+        border: Border.all(
+          color: on ? colors.textSecondary : Colors.transparent,
+          width: 1.5,
+        ),
       ),
-    ),
-  );
+      // Rótulos de uma palavra: com fonte grande encolhem só o necessário
+      // para caber, em vez de partir a palavra ("Questõ/es").
+      child: FittedBox(
+        fit: BoxFit.scaleDown,
+        child: Text(
+          label,
+          maxLines: 1,
+          textAlign: TextAlign.center,
+          style: TextStyle(
+            fontSize: 14,
+            fontWeight: s == selected ? FontWeight.w700 : FontWeight.w500,
+            color: placeholder
+                ? Colors.transparent
+                : on
+                ? colors.textPrimary
+                : colors.textSecondary,
+          ),
+        ),
+      ),
+    );
+  }
 }
 
 /// Corpo da aba Teoria: fichas da matéria agrupadas por tópico.
@@ -204,7 +231,7 @@ class _TopicTheoryButtonState extends State<TopicTheoryButton> {
   Future<bool> _check() async {
     if (!sl.isRegistered<LearningRepository>()) return false;
     final repo = sl<LearningRepository>();
-    final available = await repo.availability();
+    final available = await LearningAvailabilityStore.of(repo).fetch();
     if (available is! Success<LearningAvailability> ||
         !available.data.theorySubjects.contains(widget.subject)) {
       return false;

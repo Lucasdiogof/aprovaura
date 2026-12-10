@@ -1,0 +1,79 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L5-0005-arquitetura_computadores-prod-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "esqueleto de 66 palavras reescrito como unidade completa do nó 'CPU, pipeline e hierarquia de memória', usando o texto anterior só como roteiro",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-arquitetura_computadores-prod-T02.md",
+  "categories": [
+   "concurso"
+  ],
+  "references": [
+   {
+    "source": "PATTERSON, D. A.; HENNESSY, J. L. Computer Organization and Design RISC-V Edition: the hardware/software interface. 2nd ed. Morgan Kaufmann/Elsevier, 2020",
+    "citation": "cap. 1 (desempenho, equação do tempo de CPU, Lei de Amdahl), cap. 4 (pipeline e conflitos), cap. 5 (hierarquia de memória, cache, RAID)",
+    "url": "https://shop.elsevier.com/books/computer-organization-and-design/patterson/978-0-12-820331-6",
+    "isbn": "978-0-12-820331-6",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "obra, edição e ISBN conferidos no catálogo da Elsevier; conteúdo por capítulo não conferido online"
+    }
+   },
+   {
+    "source": "PATTERSON, D. A.; HENNESSY, J. L. Organização e Projeto de Computadores: a interface hardware/software. 5. ed. Rio de Janeiro: Elsevier, 2017",
+    "citation": "capítulos sobre desempenho, processador com pipeline e hierarquia de memória",
+    "isbn": "978-85-352-8793-6",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "catalogo (rodada_refs_2026-12-10)",
+     "nota": "obra, edição e ISBN conferidos em catálogo da editora; capítulos não conferidos página a página",
+     "evidencia": [
+      "https://shop.elsevier.com/books/organizacao-e-projeto-de-computadores/patterson/978-85-352-8793-6"
+     ]
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-arquitetura_computadores-prod-T02",
+  "base": "theory_seed.json",
+  "fundidas": [],
+  "mudancas": [
+   "reescrita completa (66 → ~900 palavras): equação do tempo de CPU, Lei de Amdahl, pipeline e conflitos, hierarquia de memória, AMAT e divisão do endereço",
+   "fórmulas em LaTeX (antes texto plano: 'instruções × CPI / frequência', '1/((1-f)+f/s)', 'k+n-1')",
+   "4 exemplos resolvidos conferidos em Python (1,0 s x 0,96 s; Amdahl 2,5 e teto 5; 104 ciclos e ganho 4,8; AMAT 6 ns e 17/9/6 bits)",
+   "referência só de banca (Cebraspe) trocada por Patterson e Hennessy (edições em inglês e português)",
+   "categoria 'concurso' preenchida"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), grupo G3 da recuperacao (TI, Exatas, Naturezas)",
+  "perfil_revisor": "ti"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil TI)",
+   "a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "correção/reescrita pelo agente do grupo G3; referências verificadas por web quando possível"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão independente por outra instância de agente (contas recalculadas em Python, LaTeX, pontos normativos); ajustes aplicados"
+  }
+ ]
+}

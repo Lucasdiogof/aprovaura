@@ -1,0 +1,93 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L5-0005-contabilidade_custos-prod-T01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "esqueleto de 81 palavras reescrito como ficha completa do nó Classificação e terminologia de custos",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-contabilidade_custos-prod-T01.md",
+  "references": [
+   {
+    "source": "Livro didático (GEN Atlas)",
+    "citation": "MARTINS, Eliseu. Contabilidade de Custos. 12. ed. São Paulo: GEN Atlas, 2025. 584 p.",
+    "isbn": "9786559776542",
+    "url": "https://www.martinsfontespaulista.com.br/contabilidade-de-custos-1126727/p",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.martinsfontespaulista.com.br/contabilidade-de-custos-1126727/p"
+     ],
+     "nota": "edição, ano, editora e ISBN conferidos em catálogo de livraria; capítulos não lidos (obra protegida)"
+    }
+   },
+   {
+    "source": "Livro didático (Atlas)",
+    "citation": "MARTINS, Eliseu. Contabilidade de Custos. 11. ed. São Paulo: Atlas, 2018.",
+    "isbn": "9788597017816",
+    "url": "https://openlibrary.org/books/OL35665452M",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://openlibrary.org/books/OL35665452M",
+      "https://www.martinsfontespaulista.com.br/contabilidade-de-custos-847343/p"
+     ],
+     "nota": "ISBN 9788597017816 conferido no Open Library e no catálogo da livraria (11ª ed., 2018); edição anterior à 12ª"
+    }
+   },
+   {
+    "source": "Comitê de Pronunciamentos Contábeis (CPC)",
+    "citation": "Pronunciamento Técnico CPC 16 (R1) — Estoques (correlação IAS 2; aprovado pela CVM e pelo CFC como NBC TG 16 (R1)): custos de transformação, alocação dos custos fixos indiretos pela capacidade normal e ociosidade no resultado",
+    "url": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=47",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=47"
+     ],
+     "nota": "página oficial do pronunciamento conferida (CPC 16 (R1), Deliberação CVM 575/09, NBC TG 16 (R1)); o texto dos itens sobre capacidade normal foi conferido só por busca em fontes secundárias, não no PDF oficial"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-contabilidade_custos-prod-T01",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "reescrita completa usando o texto anterior só como roteiro",
+   "terminologia gasto/investimento/custo/despesa/perda/desembolso",
+   "direto x indireto e fixo x variável com faixa relevante e comportamento unitário",
+   "agregados em LaTeX",
+   "2 exemplos numéricos conferidos em Python",
+   "erros comuns, como cai e resumo",
+   "referência de banca substituída por Martins (12ª e 11ª ed.) e CPC 16 (R1)",
+   "palavras 81 -> 954"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R3"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: contábil-auditoria)",
+   "conferir na 12ª ed. de Martins se a terminologia (gasto, custo, despesa, perda) segue igual",
+   "revisão feita por agente IA; não equivale a revisão humana"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "reescrita como ficha completa do nó; referências verificadas por webfetch em fontes oficiais/catálogos; contas conferidas em Python; estado revisada_ia"
+  }
+ ]
+}

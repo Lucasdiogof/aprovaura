@@ -1,0 +1,75 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-governanca_ti-teoria-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "paridade de revisão (IA rodada 2 + bibliografia com web) e resposta aos 2 verificar_fonte (vigência da IN SGD/ME 94/2022; fases, documentos e vedações)",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-governanca_ti-teoria-T03.md",
+  "categories": [
+   "concurso"
+  ],
+  "references": [
+   {
+    "source": "BRASIL. Secretaria de Governo Digital. Instrução Normativa SGD/ME nº 94, de 23 de dezembro de 2022",
+    "citation": "arts. 2º (DFD, equipes), 5º, VIII, IX e XIII (vedações), 8º (fases e riscos), 9º (planejamento), 13 (especificações restritivas), 29 (gestor e fiscais), 44 (revoga a IN SGD/ME nº 1/2019) e 45 (vigência em 1º/2/2023; transição)",
+    "url": "https://www.gov.br/governodigital/pt-br/contratacoes-de-tic/legislacao/processo-de-contratacao-de-solucoes-de-tic-regido-pela-lei-ndeg-14-133-de-2021",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "texto conferido na página oficial da SGD; nenhuma alteração posterior listada na página"
+    }
+   },
+   {
+    "source": "BRASIL. Lei nº 14.133, de 1º de abril de 2021 (Lei de Licitações e Contratos Administrativos), texto compilado",
+    "citation": "art. 6º, XIII, XXIII, XXV e XLI; art. 12, VII; art. 41, I",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "redação vigente conferida no Planalto"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-governanca_ti-teoria-T03",
+  "base": "theory_seed.json",
+  "fundidas": [],
+  "mudancas": [
+   "CORREÇÃO: 'Documento de Oficialização da Demanda (DOD)' trocado por 'Documento de Formalização da Demanda (DFD)', nome da IN 94 (DOD era o da IN 1/2019)",
+   "CORREÇÃO: 'vedação de indicar marca' reescrita: indicação é excepcional e justificada (Lei 14.133, art. 41, I)",
+   "'Projeto Básico' situado: na Lei 14.133 é documento de obras e serviços de engenharia; em TIC usa-se o TR",
+   "verificar_fonte respondidos: vigência (1º/2/2023), revogação da IN 1/2019 com transição, artigos das vedações (5º, VIII, IX, XIII)",
+   "estrutura mínima: exemplo resolvido (SaaS de agendamento), erros comuns e 'Em resumo'; categoria 'concurso' preenchida"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), grupo G3 da recuperacao (TI, Exatas, Naturezas)",
+  "perfil_revisor": "jurídico (licitações) + TI"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana: conferir vigência da IN SGD/ME 94/2022 e eventuais alterações no DOU na data da revisão",
+   "a revisão por IA (rodadas 1 e 2) não equivale a revisão humana; nada foi aprovado"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "correção/reescrita pelo agente do grupo G3; referências verificadas por web quando possível"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão independente por outra instância de agente (contas recalculadas em Python, LaTeX, pontos normativos); ajustes aplicados"
+  }
+ ]
+}

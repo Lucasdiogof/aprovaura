@@ -1,0 +1,68 @@
+{
+ "schema": "rec/1",
+ "lote": "R5",
+ "source_id": "L6-0006-educacao_financeira-teoria-T02",
+ "acao": "receber_fusao",
+ "alvo": null,
+ "motivo": "ficha-mãe do nó: recebe as seções das fichas curtas fundidas e é corrigida (estrutura mínima, LaTeX, referências)",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-educacao_financeira-teoria-T02.md",
+  "references": [
+   {
+    "source": "Banco Central do Brasil",
+    "citation": "Caderno de Educação Financeira: Gestão de Finanças Pessoais. Brasília: BCB, 2013 (crédito, juros e endividamento)",
+    "url": "https://www.bcb.gov.br/pre/pef/port/caderno_cidadania_financeira.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "nota": "documento oficial localizado (HTTP 200); seções não lidas"
+    }
+   },
+   {
+    "source": "Código de Defesa do Consumidor (Lei 8.078/1990)",
+    "citation": "CDC art. 52, I a V (informação prévia no crédito ao consumidor)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L6-0006-educacao_financeira-teoria-T02",
+  "base": "theory_seed.json",
+  "fundidas": [
+   "L1-teo-006"
+  ],
+  "mudancas": [
+   "cálculos da L1-teo-006 (1,157625; 1,796) e comparação de ofertas incorporados",
+   "fórmulas em LaTeX",
+   "CDC art. 52 (informação no crédito) atendendo ao verificar_fonte",
+   "'Exemplos resolvidos', 'Erros comuns' e 'Em resumo' novos"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessao de recuperacao R5"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "ia_rodada_2 (paridade de revisão) no lote do alvo",
+   "revisão humana do conteúdo fundido"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "fusão e correção; referências verificadas por web quando possível; volta para revisão humana"
+  }
+ ]
+}

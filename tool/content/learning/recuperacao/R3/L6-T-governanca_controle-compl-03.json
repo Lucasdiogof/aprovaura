@@ -1,0 +1,87 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L6-T-governanca_controle-compl-03",
+ "acao": "reclassificar",
+ "alvo": null,
+ "motivo": "nó 'Governança pública' sem ficha-mãe: o resumo é promovido a ficha completa do nó (kind ficha, novo título) e absorve a compl-06 (erros comuns)",
+ "ficha": {
+  "body_md_arquivo": "L6-T-governanca_controle-compl-03.md",
+  "kind": "ficha",
+  "title": "Governança pública: conceito, princípios, mecanismos e diferença para gestão",
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma",
+  "references": [
+   {
+    "source": "Planalto",
+    "citation": "Decreto nº 9.203, de 22 de novembro de 2017 (política de governança da administração pública federal), arts. 2º, 3º, 4º e 5º",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9203.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/d9203.htm"
+     ],
+     "nota": "texto compilado lido; dispositivos citados sem nota de alteração (o Decreto 9.901/2019 alterou outros artigos); decreto vigente"
+    }
+   },
+   {
+    "source": "TRIBUNAL DE CONTAS DA UNIÃO. Referencial Básico de Governança Organizacional para organizações públicas e outros entes jurisdicionados ao TCU. 3. ed. Brasília: TCU, 2020",
+    "citation": "Aprovado pela Portaria-TCU nº 170, de 12/11/2020 (BTCU Especial, ano 39, n. 30, 13/11/2020): conceito, governança x gestão, mecanismos e instâncias",
+    "url": "https://btcu.apps.tcu.gov.br/api/obterDocumentoPdf/66327976",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://btcu.apps.tcu.gov.br/api/obterDocumentoPdf/66327976",
+      "https://portal.tcu.gov.br/imprensa/noticias/tcu-publica-a-3-edicao-do-referencial-basico-de-governanca-organizacional.htm"
+     ],
+     "nota": "PDF oficial baixado e lido nos trechos usados (portaria, conceito, governança direcionadora x gestão realizadora, instâncias)"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-governanca_controle-compl-03",
+  "base": "theory_seed.json",
+  "fundidas": [
+   "L6-T-governanca_controle-compl-06"
+  ],
+  "mudancas": [
+   "reescrita como ficha completa (resumo de 85 palavras usado só como roteiro)",
+   "conceito e valor público pelo Decreto 9.203/2017; princípios do art. 3º; mecanismos do art. 5º",
+   "correção: 'equidade' saiu do rol de princípios públicos (é do IBGC); lista do decreto conferida",
+   "governança direcionadora x gestão realizadora e quatro tipos de instância (TCU 3. ed.)",
+   "'Erros comuns' recebe os 5 itens da compl-06 + 1 novo; exemplo resolvido novo",
+   "referências primárias (Planalto, TCU) no lugar de nenhuma"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R3"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: jurídico)",
+   "revisão humana (perfil: adm/contabilidade/economia)",
+   "revisão de IA não equivale a revisão humana",
+   "ia_rodada_2 pendente"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "R3: compl-03 promovida a ficha do nó (reclassificar resumo → ficha); compl-06 fundida em 'Erros comuns'"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "conteúdo normativo (Decreto 9.203/2017) → expires_at e estado revisao_humana_pendente"
+  }
+ ]
+}

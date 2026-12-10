@@ -1,0 +1,96 @@
+{
+ "schema": "rec/1",
+ "lote": "R5",
+ "source_id": "L6-0006-adm_publica-teoria-T03",
+ "acao": "receber_fusao",
+ "alvo": null,
+ "motivo": "ficha-mãe do nó: recebe as seções das fichas curtas fundidas e é corrigida (estrutura mínima, LaTeX, referências)",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-adm_publica-teoria-T03.md",
+  "references": [
+   {
+    "source": "Constituição Federal de 1988 (compilada)",
+    "citation": "CF/88, art. 37, caput (eficiência incluída pela EC 19/1998), §3º e §8º",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "nao_verificada",
+     "metodo": "nenhum",
+     "nota": "texto compilado não reaberto nesta rodada; URL oficial; conferir na paridade IA r2 (R4)"
+    }
+   },
+   {
+    "source": "Planalto",
+    "citation": "Lei 12.527/2011 (Lei de Acesso à Informação), arts. 3º, I, 8º e 10",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   },
+   {
+    "source": "Planalto",
+    "citation": "Lei 13.460/2017 (direitos do usuário de serviços públicos), caps. IV e V",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   },
+   {
+    "source": "Constituição Federal de 1988 (compilada)",
+    "citation": "CF/88, arts. 70, 71 e 74, §§1º e 2º",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "nao_verificada",
+     "metodo": "nenhum",
+     "nota": "texto compilado não reaberto nesta rodada; incisos citados no corpo conferidos de memória; paridade IA r2 (R4)"
+    }
+   },
+   {
+    "source": "Planalto",
+    "citation": "Lei 14.129/2021 (Governo Digital), ementa",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14129.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-adm_publica-teoria-T03",
+  "base": "theory_seed.json",
+  "fundidas": [
+   "L6-T-adm_publica-compl-02"
+  ],
+  "mudancas": [
+   "'Exemplo resolvido' (3 situações) e 'Em resumo' novos",
+   "artigos da LAI (3º I, 8º, 10) citados",
+   "URLs Planalto adicionadas"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessao de recuperacao R5"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "ia_rodada_2 (paridade de revisão) no lote do alvo",
+   "revisão humana do conteúdo fundido"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "fusão e correção; referências verificadas por web quando possível; volta para revisão humana"
+  }
+ ]
+}

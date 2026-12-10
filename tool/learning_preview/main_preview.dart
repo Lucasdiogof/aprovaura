@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart' hide StepState;
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:aura/core/di/injection_container.dart';
 import 'package:aura/core/error/result.dart';
+import 'package:aura/features/learning/l10n/trails_strings.dart';
 import 'package:aura/core/l10n/app_language.dart';
 import 'package:aura/core/l10n/locale_cubit.dart';
 import 'package:aura/core/network/connection_monitor.dart';
@@ -44,7 +45,10 @@ void main() {
 
 /// Parametros de URL para capturas reprodutiveis: lang, theme, offline,
 /// error, empty, slow, homeempty, notheory, notrails (materia sem teoria /
-/// sem trilhas publicadas), `opened=<slug de ficha aberta e nao lida>`.
+/// sem trilhas publicadas), saved (há cópia salva da disponibilidade),
+/// `newsteps=N` (trilha concluída com N etapas novas), `rule=<código>`
+/// (recusa ao marcar etapa), `scale=2` (fonte do sistema),
+/// `opened=<slug de ficha aberta e nao lida>`.
 Map<String, String> get _q => Uri.base.queryParameters;
 
 void _applyQuery(FakeLearningRepository repo) {
@@ -65,7 +69,10 @@ void _applyQuery(FakeLearningRepository repo) {
     ..slow = q.containsKey('slow')
     ..emptyHome = q.containsKey('homeempty')
     ..noTheory = q.containsKey('notheory')
-    ..noTracks = q.containsKey('notrails');
+    ..noTracks = q.containsKey('notrails')
+    ..savedAvailability = q.containsKey('saved')
+    ..newSteps = int.tryParse(q['newsteps'] ?? '') ?? 0
+    ..ruleCode = q['rule'];
   final opened = q['opened'];
   if (opened != null) {
     final f = kSheetFixtures.firstWhere((x) => x['slug'] == opened);
@@ -98,6 +105,16 @@ class PreviewApp extends StatelessWidget {
               Locale('en'),
               Locale('es'),
             ],
+            builder: (context, child) {
+              final scale = double.tryParse(_q['scale'] ?? '');
+              if (scale == null) return child!;
+              return MediaQuery(
+                data: MediaQuery.of(
+                  context,
+                ).copyWith(textScaler: TextScaler.linear(scale)),
+                child: child!,
+              );
+            },
             home: const _IndexPage(),
           ),
         ),
@@ -209,6 +226,12 @@ class _IndexPageState extends State<_IndexPage> {
       onOpenSheet: (s) => _openSheet(context, s),
       onPractice: (_, _) =>
           _note(context, 'Praticar: abriria a sessao de questoes'),
+      failureText: () {
+        final rule = _repo.ruleFailure;
+        return rule == null
+            ? null
+            : TrailsStrings(sl<LocaleCubit>().state).ruleError(rule);
+      },
       onRecord: (id, event) async {
         final res = await _repo.recordStepProgress(id, event: event);
         return res is Success<TrackStep> ? res.data : null;
@@ -452,13 +475,15 @@ class _SubjectPreviewState extends State<_SubjectPreview> {
 
   @override
   Widget build(BuildContext context) {
-    return BlocBuilder<LearningAvailabilityCubit, LearningAvailability>(
+    return BlocBuilder<LearningAvailabilityCubit, LearningAvailability?>(
       bloc: _availability,
-      builder: (context, a) => _body(subjectSectionsFor(a, widget.subject)),
+      builder: (context, a) => a == null
+          ? _body(SubjectSection.values, pending: true)
+          : _body(subjectSectionsFor(a, widget.subject)),
     );
   }
 
-  Widget _body(List<SubjectSection> sections) {
+  Widget _body(List<SubjectSection> sections, {bool pending = false}) {
     final colors = context.colors;
     if (!sections.contains(_section)) _section = SubjectSection.questions;
     return Scaffold(
@@ -469,11 +494,15 @@ class _SubjectPreviewState extends State<_SubjectPreview> {
           SubjectSectionTabs(
             selected: _section,
             sections: sections,
+            placeholder: pending,
             accentColor: colors.primary,
             onChanged: (s) => setState(() => _section = s),
           ),
           Expanded(
             child: switch (_section) {
+              _ when pending => const Center(
+                child: CircularProgressIndicator(),
+              ),
               SubjectSection.questions => Center(
                 child: Text(
                   '(lista de questoes fora do preview)',

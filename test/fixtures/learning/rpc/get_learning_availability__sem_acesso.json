@@ -1,11 +1,11 @@
 {
  "rpc": "get_learning_availability",
- "as": "aluno_1",
- "content_type": "application/json; charset=utf-8",
- "note": "escrito à mão (sem banco): sem acesso, gate do PostgREST",
+ "as": "aluno_sem_acesso",
+ "note": "PostgREST 14.18 real; conta antiga sem Premium com o modelo comercial ligado: gate do PostgREST (db-pre-request)",
  "params": {
   "p_category": "concurso"
  },
  "status": 402,
- "raw": "{\"code\":\"PT402\",\"details\":null,\"hint\":null,\"message\":\"premium_required\"}"
+ "content_type": "application/json; charset=utf-8",
+ "raw": "{\"code\":\"PT402\",\"details\":\"{\\\"code\\\":\\\"premium_required\\\",\\\"action\\\":\\\"update_or_subscribe\\\",\\\"min_client\\\":\\\"1.3.0\\\",\\\"update_url\\\":{\\\"android\\\":\\\"https://play.google.com/store/apps/details?id=com.lucasdiogof.aprovaura\\\",\\\"ios\\\":\\\"https://apps.apple.com/br/app/aprovaura/id6817047910\\\"}}\",\"hint\":\"Premium required. Update the Aprovaura app to the latest version to subscribe or restore your purchase.\",\"message\":\"premium_required\"}"
 }

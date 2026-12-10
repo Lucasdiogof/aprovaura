@@ -1,0 +1,91 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-dir_previdenciario-teoria-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: atualização pela EC 132/2023 (CBS e transição), conferência artigo a artigo, estrutura mínima, referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-dir_previdenciario-teoria-T03.md",
+  "references": [
+   {
+    "source": "Constituição Federal de 1988 (compilada)",
+    "citation": "CF/88, art. 195, caput, I a V e §§4º a 7º, 15 e 16; art. 165, §5º; art. 150, III, b",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "art. 195 lido na CF compilada (offset 400000) com notas das EC 20/1998, 42/2003, 103/2019 e 132/2023; arts. 150 e 165 lidos no offset 300000"
+    }
+   },
+   {
+    "source": "Emenda Constitucional 132/2023",
+    "citation": "EC 132/2023, art. 1º (art. 195, V e §§15 a 19) e art. 2º (ADCT, arts. 125 e 126, II)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm"
+     ],
+     "nota": "CBS no inciso V; teste de 0,9% em 2026 (ADCT art. 125); extinção do art. 195, I, b, e IV e do PIS a partir de 2027 (ADCT art. 126, II)"
+    }
+   },
+   {
+    "source": "Emenda Constitucional 103/2019",
+    "citation": "EC 103/2019 (art. 195, II, e §§9º, 13 e 14)",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc103.htm"
+     ],
+     "nota": "inciso II: alíquotas progressivas e não incidência sobre aposentadoria e pensão do RGPS"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-dir_previdenciario-teoria-T03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "art. 195, V (CBS, EC 132/2023), §§15 e 16 e transição do ADCT (arts. 125 e 126, II) acrescidos",
+   "art. 195, II atualizado pela EC 103/2019 (progressividade; não incidência sobre benefícios do RGPS)",
+   "§7º: afirmação de imunidade reescrita sem atribuir tese a tribunal (jurisprudência não identificada com número)",
+   "seções 'Exemplos resolvidos' (4), 'Erros comuns' (6) e 'Em resumo' criadas"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito previdenciário): conferir vigência e redação dos dispositivos citados",
+   "avaliar a inclusão do precedente do STF sobre a natureza de imunidade do art. 195, §7º, e a exigência de lei complementar (provável Tema 32 da repercussão geral, não conferido nesta sessão)",
+   "acompanhar se a lei complementar da CBS confirmou a extinção de PIS/Cofins em 2027 sem alteração do cronograma"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "conferência do art. 195 na CF compilada e nas EC 103/2019 e 132/2023"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "estrutura mínima completada"
+  }
+ ]
+}

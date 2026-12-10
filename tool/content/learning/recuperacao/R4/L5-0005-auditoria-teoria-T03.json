@@ -1,0 +1,136 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L5-0005-auditoria-teoria-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão IA: conteúdo e bibliografia (NBC TA 700, 701, 705, 706 e 570); remove frase vaga apontada pelo parecer",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-auditoria-teoria-T03.md",
+  "references": [
+   {
+    "source": "Conselho Federal de Contabilidade (CFC)",
+    "citation": "NBC TA 700 — Formação da Opinião e Emissão do Relatório do Auditor Independente (DOU 04/07/2016), itens 28 e 30",
+    "url": "https://cfc.org.br/wp-content/uploads/2026/06/NBCTA700.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://cfc.org.br/wp-content/uploads/2026/06/NBCTA700.pdf",
+      "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/"
+     ],
+     "nota": "texto oficial lido: seção Base para opinião logo após a Opinião (item 28) e PAA obrigatórios para entidades listadas (item 30)"
+    }
+   },
+   {
+    "source": "Conselho Federal de Contabilidade (CFC)",
+    "citation": "NBC TA 705 — Modificações na Opinião do Auditor Independente (DOU 04/07/2016), itens 5 e 7 a 10",
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA705.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA705.pdf",
+      "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/"
+     ],
+     "nota": "texto oficial lido: definição de generalizado e critérios de ressalva, adversa e abstenção; norma em vigor segundo o sistema do CFC"
+    }
+   },
+   {
+    "source": "Conselho Federal de Contabilidade (CFC)",
+    "citation": "NBC TA 706 — Parágrafos de Ênfase e Parágrafos de Outros Assuntos (DOU 04/07/2016), itens 7 a 10",
+    "url": "https://cfc.org.br/wp-content/uploads/2026/06/NBC-TA-706.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://cfc.org.br/wp-content/uploads/2026/06/NBC-TA-706.pdf",
+      "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/"
+     ],
+     "nota": "texto oficial lido"
+    }
+   },
+   {
+    "source": "Conselho Federal de Contabilidade (CFC)",
+    "citation": "NBC TA 701 — Comunicação dos Principais Assuntos de Auditoria no Relatório do Auditor Independente (DOU 04/07/2016)",
+    "url": "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2016/NBCTA701",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www2.cfc.org.br/sisweb/sre/detalhes_sre.aspx?Codigo=2016/NBCTA701",
+      "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/"
+     ],
+     "nota": "norma conferida na lista oficial do CFC; a obrigatoriedade para listadas foi conferida no item 30 da NBC TA 700; texto da 701 não lido"
+    }
+   },
+   {
+    "source": "Conselho Federal de Contabilidade (CFC)",
+    "citation": "NBC TA 570 (R1) — Continuidade Operacional (DOU 25/09/2026), itens 34 a 38 e vigência",
+    "url": "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA570(R1).pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www1.cfc.org.br/sisweb/SRE/docs/NBCTA570(R1).pdf",
+      "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-ta-de-auditoria-independente/"
+     ],
+     "nota": "texto oficial lido: seção 'Continuidade operacional' obrigatória e aplicação a períodos iniciados em ou após 1º/01/2027; para períodos anteriores vale a NBC TA 570 anterior (não lida nesta rodada)"
+    }
+   },
+   {
+    "source": "Tribunal de Contas da União (TCU)",
+    "citation": "Normas de Auditoria do Tribunal de Contas da União (NAT): estrutura de achados (critério, condição, causa e efeito)",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "nao_verificada",
+     "metodo": "webfetch",
+     "evidencia": [],
+     "nota": "endereço testado retornou 404 e a busca web esgotou nesta rodada; edição e itens pendentes de conferência humana"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L5-0005-auditoria-teoria-T03",
+  "base": "theory_seed_recuperado.json (R5)",
+  "fundidas": [],
+  "mudancas": [
+   "removida a frase final com pedido de conferência (problema do parecer IA)",
+   "quadro natureza x generalização e definição de generalizado (NBC TA 705)",
+   "abstenção por múltiplas incertezas",
+   "continuidade: uso inapropriado leva a adversa; nova NBC TA 570 (R1), DOU 25/09/2026, com seção obrigatória para períodos iniciados a partir de 01/01/2027",
+   "exemplo resolvido com 4 casos; seções Estrutura do relatório e Em resumo criadas",
+   "referências genéricas substituídas por NBC TA oficiais",
+   "palavras 266 -> 903"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: contábil-auditoria)",
+   "NBC TA 570 vigente até 2026 (redação anterior à R1) não lida; conferir se a NBC TA 700/701/705/706 sofreram alterações de conformidade junto com a 570 (R1)",
+   "referência do TCU (NAT) não verificada: conferir edição e itens sobre achados",
+   "revisão feita por agente IA; não equivale a revisão humana"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "rodada 2 de revisão IA independente do conteúdo e da bibliografia; referências verificadas por webfetch em fontes oficiais/catálogos; contas conferidas em Python; estado revisao_humana_pendente"
+  }
+ ]
+}

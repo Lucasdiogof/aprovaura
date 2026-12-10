@@ -1,0 +1,73 @@
+{
+ "schema": "rec/1",
+ "lote": "R2",
+ "source_id": "L6-T-economia-compl-04",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R2: completar referências didáticas verificáveis, converter fórmulas para LaTeX, conferir contas e revisar o conteúdo",
+ "ficha": {
+  "body_md_arquivo": "L6-T-economia-compl-04.md",
+  "references": [
+   {
+    "source": "PINDYCK, Robert S.; RUBINFELD, Daniel L. Microeconomia. 8. ed. São Paulo: Pearson Education do Brasil, 2013",
+    "citation": "Cap. 10, Poder de mercado: monopólio e monopsônio; cap. 12, Competição monopolística e oligopólio; cap. 18, Externalidades e bens públicos (numeração conforme a 8. ed. original)",
+    "isbn": "978-85-430-0028-2",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://edisciplinas.usp.br/pluginfile.php/6537636/mod_resource/content/1/Pindyck%20e%20Rubinfeld_cap1%20e%202.pdf",
+      "https://www.touchelivros.com.br/microeconomia-8/"
+     ],
+     "nota": "edição, editora e ano conferidos na folha de rosto reproduzida em material da USP; ISBN pelo catálogo de livraria (a ficha catalográfica da mesma cópia traz também 978-85-430-1378-7, provável reimpressão); capítulos citados pelo título"
+    }
+   },
+   {
+    "source": "VASCONCELLOS, Marco Antonio Sandoval de; BRAGA, Marcio Bobik. Economia micro e macro: teoria, exercícios e casos. 7. ed. São Paulo: Atlas, 2023",
+    "citation": "Parte de microeconomia: estruturas de mercado e falhas de mercado",
+    "isbn": "978-65-5977-496-8",
+    "url": "https://minhabiblioteca.com.br/catalogo/livro/99003/economia-micro-e-macro",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://minhabiblioteca.com.br/catalogo/livro/99003/economia-micro-e-macro"
+     ],
+     "nota": "autores, edição (7.), ano (2023), editora e ISBN impresso lidos no catálogo; o catálogo não lista capítulos, citados aqui por tema"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-economia-compl-04",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "referências acrescentadas (Pindyck/Rubinfeld 8. ed., Vasconcellos/Braga 7. ed.)",
+   "fórmulas (RMg, elasticidade, Lerner, peso morto, HHI) em LaTeX",
+   "classificação 'alta concentração' do HHI trocada por 'valor alto na escala', sem limiar regulatório não verificado",
+   "'Ideia central' e 'Em resumo' novos; 'Comparações' incorporada aos erros; 'Estratégia' e 'Progressão' removidas"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), recuperacao G1 R2"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: adm/contabilidade/economia)",
+   "revisão IA não equivale a revisão humana"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "contas conferidas em Python (Q=20, P=60, lucro 500, Qc=40, peso morto 400, |E|=1,5, Lerner 0,667, HHI 3.000); palavras 404 -> 352; estado revisada_ia"
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-T-dir_ambiental-compl-01",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo contra a lei vigente, estrutura mínima completada, referências verificadas pela web; resolvido verificar_fonte_3 (ADI 3.378, art. 36, § 3º, numeração dos arts. 21, 22, 25 e 27)",
+ "ficha": {
+  "body_md_arquivo": "L6-T-dir_ambiental-compl-01.md",
+  "references": [
+   {
+    "source": "Constituição Federal de 1988 (compilada)",
+    "citation": "CF/1988, art. 225, § 1º, III",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "página compilada do Planalto lida em vários trechos, mas a conversão truncou no art. 222; redação do art. 225 conferida só pelo conhecimento consolidado, não na fonte nesta sessão"
+    }
+   },
+   {
+    "source": "Lei 9.985/2000 (SNUC)",
+    "citation": "Lei 9.985/2000, arts. 2º, I; 3º; 8º; 11, § 4º; 12; 13; 14; 21; 22, §§ 2º, 4º a 7º; 25; 27, §§ 1º e 3º; 36, caput e §§ 1º, 3º e 4º",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9985.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l9985.htm"
+     ],
+     "nota": "lidos no Planalto; § 1º do art. 36 mantém o texto do piso com nota 'Vide ADIN 3.378'; § 3º com redação da Lei 15.190/2025; § 4º incluído pela Lei 13.668/2018"
+    }
+   },
+   {
+    "source": "STF, ADI 3.378/DF, Pleno, rel. Min. Carlos Ayres Britto, j. 09/04/2008",
+    "citation": "inconstitucionalidade do piso de 0,5% do art. 36, § 1º, da Lei 9.985/2000",
+    "url": "https://noticias.stf.jus.br/?p=16142",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://noticias.stf.jus.br/?p=16142"
+     ],
+     "nota": "resultado e data confirmados por fonte secundária e nota 'Vide ADIN 3.378' no texto da lei; acórdão não lido (portal STF retornou 403); alcance exato da expressão declarada inconstitucional a conferir no acórdão"
+    }
+   },
+   {
+    "source": "Lei 15.190/2025 (Lei Geral do Licenciamento Ambiental)",
+    "citation": "Lei 15.190/2025, art. 61 (nova redação do art. 36, § 3º, da Lei 9.985/2000)",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15190.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15190.htm"
+     ],
+     "nota": "ementa e art. 61 lidos no Planalto"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-dir_ambiental-compl-01",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "art. 36, § 1º: registrado que o piso de 0,5% foi declarado inconstitucional (ADI 3.378)",
+   "art. 36, § 3º: atualizado para a redação da Lei 15.190/2025 (sem exigência de autorização do gestor)",
+   "art. 36, § 4º (Lei 13.668/2018) acrescentado",
+   "art. 22, § 6º (ampliação) acrescentado; seção 'Progressão' e temas relacionados duplicados removidos",
+   "texto reduzido para a faixa de resumo (<500 palavras)"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito ambiental): conferir vigência e redação dos dispositivos citados",
+   "confirmar a data de vigência da nova redação do art. 36, § 3º (dispositivo promulgado após derrubada de veto, DOU 8/12/2025?)",
+   "existem ADIs contra a Lei 15.190/2025 (noticiadas: 7913, 7916, 7919); acompanhar eventual cautelar"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "conferência artigo a artigo pela web (Planalto); estrutura completada; volta para revisão humana"
+  }
+ ]
+}

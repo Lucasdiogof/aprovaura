@@ -1,0 +1,137 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L2-dir_publico-teo-02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "rodada 2 de revisão: conferência artigo a artigo, estrutura mínima (exemplos, erros, resumo), referências verificadas",
+ "ficha": {
+  "body_md_arquivo": "L2-dir_publico-teo-02.md",
+  "references": [
+   {
+    "source": "Constituição Federal de 1988 (texto compilado)",
+    "citation": "arts. 52, X; 97; 102, I, a, §§ 1º e 2º; 103, I a IX",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+     ],
+     "nota": "art. 97 e 52, X sem emenda; 102, § 2º e 103 caput com redação da EC 45/2004; legitimados conferidos"
+    }
+   },
+   {
+    "source": "Lei 9.868/1999 (ADI, ADC e ADO)",
+    "citation": "arts. 2º, 12-A, 27 e 28, parágrafo único",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9868.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l9868.htm"
+     ],
+     "nota": "modulação por dois terços; eficácia contra todos e efeito vinculante, inclusive interpretação conforme"
+    }
+   },
+   {
+    "source": "Lei 9.882/1999 (ADPF)",
+    "citation": "arts. 1º, parágrafo único, I; 4º, § 1º; 10, § 3º; 11",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9882.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.planalto.gov.br/ccivil_03/leis/l9882.htm"
+     ],
+     "nota": "cabimento contra lei municipal e anterior à CF; subsidiariedade; modulação por dois terços"
+    }
+   },
+   {
+    "source": "STF, Súmula Vinculante 10",
+    "citation": "SV 10 (reserva de plenário; aprovada em 18/6/2008)",
+    "url": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1216",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://noticias.stf.jus.br/?p=16852",
+      "https://www.migalhas.com.br/quentes/62986/supremo-aprova-10--sumula-vinculante"
+     ],
+     "nota": "portal do STF retornou 403 ao WebFetch; enunciado conferido em fonte secundária e na notícia do STF; URL do portal veio do resultado de busca"
+    }
+   },
+   {
+    "source": "STF, ADIs 3.406/RJ e 3.470/RJ (Plenário, rel. Min. Rosa Weber, j. 29/11/2017)",
+    "citation": "declaração incidental de inconstitucionalidade do art. 2º da Lei 9.055/1995 com efeito vinculante e erga omnes",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-reafirma-inconstitucionalidade-de-dispositivo-que-permitia-extracao-de-amianto-crisotila/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://noticias.stf.jus.br/postsnoticias/stf-reafirma-inconstitucionalidade-de-dispositivo-que-permitia-extracao-de-amianto-crisotila/",
+      "https://www.conjur.com.br/2017-dez-01/amianto-stf-criou-forma-controle-constitucionalidade/"
+     ],
+     "nota": "acórdão não lido; resultado conferido em notícia do STF e imprensa jurídica"
+    }
+   },
+   {
+    "source": "STF, Rcl 4.335/AC (Plenário, rel. Min. Gilmar Mendes, j. 2014)",
+    "citation": "tese da mutação constitucional do art. 52, X",
+    "url": "https://www12.senado.leg.br/ril/edicoes/52/207/ril_v52_n207_p213",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www12.senado.leg.br/ril/edicoes/52/207/ril_v52_n207_p213",
+      "https://www12.senado.leg.br/ril/edicoes/52/207/ril_v52_n207_p105"
+     ],
+     "nota": "só fonte secundária (Revista de Informação Legislativa); que a tese não prevaleceu como fundamento da maioria vem de doutrina"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L2-dir_publico-teo-02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "seção 'A tese da abstrativização' criada (Rcl 4.335; ADIs 3.406 e 3.470, 29/11/2017), apresentada como tese controvertida",
+   "SV 10, ADO, ADPF (subsidiariedade, lei municipal e pré-constitucional) e modulação por dois terços acrescentados",
+   "ADC restrita a norma federal; efeito vinculante não atinge a função legislativa",
+   "'Exemplos resolvidos' (3) e 'Em resumo' criados; erros comuns de 3 para 7"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente (Claude), recuperação G2 Direito"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão jurídica humana (perfil: jurídico, direito constitucional): conferir vigência e redação dos dispositivos citados",
+   "confirmar no acórdão da Rcl 4.335 que a mutação do art. 52, X não foi o fundamento majoritário",
+   "confirmar no acórdão das ADIs 3.406/3.470 o alcance da tese (adesão à abstrativização ou não)",
+   "conferir enunciado da SV 10 no portal do STF (403 ao acesso automatizado)"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "conferência de CF 52 X, 97, 102, 103 e Leis 9.868/9.882 no Planalto: sem divergência no texto antigo"
+  },
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "acrescida a tese da abstrativização como controvérsia; estrutura completada"
+  }
+ ]
+}

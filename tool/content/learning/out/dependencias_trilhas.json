@@ -1,0 +1,2510 @@
+{
+ "source": "seed (`out/theory_seed_final.json` + inventário `out/theory_seed.json`), sem banco",
+ "tracks": [
+  {
+   "slug": "matematica-fundamentos",
+   "title": "Matemática: fundamentos para o ENEM",
+   "category": "enem",
+   "d3_ok": false,
+   "missing_refs": 0,
+   "steps": [
+    {
+     "position": 1,
+     "kind": "practice",
+     "title": "Números (naturais, inteiros, racionais, irracionais, reais): prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 2,
+     "kind": "practice",
+     "title": "Operações básicas e ordem das operações: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 3,
+     "kind": "practice",
+     "title": "Frações: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 4,
+     "kind": "practice",
+     "title": "Números decimais: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 5,
+     "kind": "review",
+     "title": "Revisão: etapas 1 a 4",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 6,
+     "kind": "practice",
+     "title": "Potenciação e radiciação: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 7,
+     "kind": "practice",
+     "title": "Divisibilidade: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 8,
+     "kind": "practice",
+     "title": "Razão, proporção e porcentagem: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 9,
+     "kind": "practice",
+     "title": "Expressões algébricas: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 10,
+     "kind": "review",
+     "title": "Revisão: etapas 6 a 9",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 11,
+     "kind": "practice",
+     "title": "Produtos notáveis: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 12,
+     "kind": "practice",
+     "title": "Equações: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 13,
+     "kind": "practice",
+     "title": "Inequações: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 14,
+     "kind": "mixed",
+     "title": "Funções: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L2-exatas_hum_ex-teo-01",
+       "slug": "matematica-funcao-quadratica-parabola-raizes-e-vertice",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 15,
+     "kind": "review",
+     "title": "Revisão: etapas 11 a 14",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 16,
+     "kind": "assessment",
+     "title": "Avaliação final",
+     "d3_ok": true,
+     "sheets": []
+    }
+   ]
+  },
+  {
+   "slug": "matematica-financeira",
+   "title": "Matemática financeira para concursos",
+   "category": "concurso",
+   "d3_ok": false,
+   "missing_refs": 0,
+   "steps": [
+    {
+     "position": 1,
+     "kind": "practice",
+     "title": "Porcentagem e variação: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 2,
+     "kind": "practice",
+     "title": "Juros simples: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 3,
+     "kind": "mixed",
+     "title": "Juros compostos: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L1-teo-001",
+       "slug": "matematica-financeira-juros-compostos-o-juro-que-rende-juro",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 4,
+     "kind": "practice",
+     "title": "Descontos simples e compostos: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 5,
+     "kind": "review",
+     "title": "Revisão: etapas 1 a 4",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 6,
+     "kind": "mixed",
+     "title": "Taxas equivalentes, nominais e efetivas: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L2-exatas_concurso-teo-03",
+       "slug": "matematica-financeira-taxas-equivalentes-nominais-e-reais",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 7,
+     "kind": "practice",
+     "title": "Séries de pagamentos: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 8,
+     "kind": "practice",
+     "title": "Sistemas de amortização (SAC, Price): prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 9,
+     "kind": "review",
+     "title": "Revisão: etapas 6 a 8",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 10,
+     "kind": "assessment",
+     "title": "Avaliação final",
+     "d3_ok": true,
+     "sheets": []
+    }
+   ]
+  },
+  {
+   "slug": "direito-administrativo-fundamentos",
+   "title": "Direito Administrativo: fundamentos para concursos",
+   "category": "concurso",
+   "d3_ok": true,
+   "missing_refs": 0,
+   "steps": [
+    {
+     "position": 1,
+     "kind": "practice",
+     "title": "Organização administrativa (direta e indireta): prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 2,
+     "kind": "practice",
+     "title": "Atos administrativos: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 3,
+     "kind": "practice",
+     "title": "Serviços públicos e concessões: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 4,
+     "kind": "practice",
+     "title": "Agentes públicos e Lei 8.112/90: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 5,
+     "kind": "review",
+     "title": "Revisão: etapas 1 a 4",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 6,
+     "kind": "practice",
+     "title": "Improbidade administrativa: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 7,
+     "kind": "practice",
+     "title": "Processo administrativo federal (Lei 9.784/99): prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 8,
+     "kind": "practice",
+     "title": "Controle da Administração: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 9,
+     "kind": "review",
+     "title": "Revisão: etapas 6 a 8",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 10,
+     "kind": "assessment",
+     "title": "Avaliação final",
+     "d3_ok": true,
+     "sheets": []
+    }
+   ]
+  },
+  {
+   "slug": "direito-constitucional-fundamentos",
+   "title": "Direito Constitucional: fundamentos para concursos",
+   "category": "concurso",
+   "d3_ok": false,
+   "missing_refs": 1,
+   "steps": [
+    {
+     "position": 1,
+     "kind": "practice",
+     "title": "Direitos e garantias fundamentais (art. 5º): prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 2,
+     "kind": "practice",
+     "title": "Organização político-administrativa: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 3,
+     "kind": "practice",
+     "title": "Poder Legislativo e processo legislativo: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 4,
+     "kind": "mixed",
+     "title": "Controle de constitucionalidade: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L2-dir_publico-teo-02",
+       "slug": "dir-constitucional-controle-de-constitucionalidade-difuso-e-concentrado",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 5,
+     "kind": "review",
+     "title": "Revisão: etapas 1 a 4",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 6,
+     "kind": "assessment",
+     "title": "Avaliação final",
+     "d3_ok": true,
+     "sheets": []
+    }
+   ]
+  },
+  {
+   "slug": "ti-seguranca-redes-dados",
+   "title": "TI para concursos: segurança, redes e dados",
+   "category": "concurso",
+   "d3_ok": false,
+   "missing_refs": 1,
+   "steps": [
+    {
+     "position": 1,
+     "kind": "practice",
+     "title": "Confidencialidade, integridade e disponibilidade: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 2,
+     "kind": "practice",
+     "title": "Ameaças, ataques e malware: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 3,
+     "kind": "practice",
+     "title": "Controles de acesso e autenticação: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 4,
+     "kind": "mixed",
+     "title": "Criptografia, hash e certificação digital: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L2-ti_basica-teo-02",
+       "slug": "seguranca-informacao-criptografia-hash-e-assinatura-digital",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 5,
+     "kind": "review",
+     "title": "Revisão: etapas 1 a 4",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 6,
+     "kind": "practice",
+     "title": "Gestão de riscos e incidentes: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 7,
+     "kind": "mixed",
+     "title": "LGPD: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L2-ti_basica-teo-03",
+       "slug": "seguranca-informacao-lgpd-conceitos-papeis-e-direitos-do-titular",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 8,
+     "kind": "mixed",
+     "title": "Endereçamento IP e sub-redes: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L2-ti_tecnica-teo-02",
+       "slug": "redes-enderecamento-ipv4-e-sub-redes",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 9,
+     "kind": "practice",
+     "title": "Roteamento e comutação: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 10,
+     "kind": "review",
+     "title": "Revisão: etapas 6 a 9",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 11,
+     "kind": "practice",
+     "title": "SQL: consultas e junções: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 12,
+     "kind": "practice",
+     "title": "Normalização: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 13,
+     "kind": "review",
+     "title": "Revisão: etapas 11 a 12",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 14,
+     "kind": "assessment",
+     "title": "Avaliação final",
+     "d3_ok": true,
+     "sheets": []
+    }
+   ]
+  },
+  {
+   "slug": "educacao-fundamentos-pedagogicos",
+   "title": "Educação: fundamentos para concursos de professor",
+   "category": "concurso",
+   "d3_ok": false,
+   "missing_refs": 12,
+   "steps": [
+    {
+     "position": 1,
+     "kind": "practice",
+     "title": "Fundamentos históricos e filosóficos da educação: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 2,
+     "kind": "mixed",
+     "title": "Teorias da aprendizagem: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L2-educ_redoficial-teo-01",
+       "slug": "pedagogia-teorias-da-aprendizagem-piaget-vygotsky-skinner-e-ausubel",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 3,
+     "kind": "mixed",
+     "title": "Desenvolvimento humano: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L5-0005-psicologia_educacao-teoria-T01",
+       "slug": "psicologia-educacao-piaget-estagios-do-desenvolvimento-cognitivo",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      },
+      {
+       "source_id": "L5-0005-psicologia_educacao-teoria-T02",
+       "slug": "psicologia-educacao-vygotsky-mediacao-zdp-e-desenvolvimento",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 4,
+     "kind": "mixed",
+     "title": "Aprendizagem e motivação: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L5-0005-psicologia_educacao-teoria-T03",
+       "slug": "psicologia-educacao-teorias-da-aprendizagem-behaviorismo-ausubel-e-motivacao",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 5,
+     "kind": "review",
+     "title": "Revisão: etapas 1 a 4",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 6,
+     "kind": "mixed",
+     "title": "Planejamento de ensino: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-didatica-teoria-T01",
+       "slug": "didatica-planejamento-de-ensino-objetivos-conteudos-metodologia-e-avaliacao-alinhados",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-didatica-compl-01",
+       "slug": "didatica-alinhando-objetivo-conteudo-metodo-e-avaliacao",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-didatica-compl-03",
+       "slug": "didatica-avaliacao-da-aprendizagem-resumo",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 7,
+     "kind": "mixed",
+     "title": "Métodos e estratégias: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-didatica-teoria-T02",
+       "slug": "didatica-metodos-e-estrategias-de-ensino-como-escolher-e-combinar",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-didatica-compl-02",
+       "slug": "didatica-escolhendo-a-estrategia-pelo-objetivo",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-didatica-compl-05",
+       "slug": "didatica-erros-comuns-metodos-e-estrategias-de-ensino",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 8,
+     "kind": "mixed",
+     "title": "Mediação e relação professor-aluno: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-didatica-teoria-T03",
+       "slug": "didatica-mediacao-pedagogica-e-relacao-professor-aluno",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-didatica-compl-04",
+       "slug": "didatica-mediacao-pedagogica-resumo",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-didatica-compl-06",
+       "slug": "didatica-erros-comuns-mediacao-e-relacao-professor-aluno",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 9,
+     "kind": "practice",
+     "title": "Avaliação da aprendizagem: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 10,
+     "kind": "review",
+     "title": "Revisão: etapas 6 a 9",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 11,
+     "kind": "practice",
+     "title": "Currículo e BNCC: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 12,
+     "kind": "practice",
+     "title": "Projeto político-pedagógico: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 13,
+     "kind": "practice",
+     "title": "LDB: organização da educação nacional: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 14,
+     "kind": "mixed",
+     "title": "Educação na Constituição: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L2-educ_redoficial-teo-02",
+       "slug": "legislacao-educacional-a-educacao-na-constituicao-deveres-vinculacao-de-receitas-e",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 15,
+     "kind": "review",
+     "title": "Revisão: etapas 11 a 14",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 16,
+     "kind": "practice",
+     "title": "ECA e direito à educação: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 17,
+     "kind": "mixed",
+     "title": "Gestão democrática: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L5-0005-gestao_escolar-teoria-T01",
+       "slug": "gestao-escolar-gestao-democratica-do-ensino-publico-base-legal-e-instrumentos",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L5-0005-gestao_escolar-teoria-T02",
+       "slug": "gestao-escolar-projeto-politico-pedagogico-e-a-incumbencia-dos-estabelecimentos-de-ensino",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 18,
+     "kind": "review",
+     "title": "Revisão: etapas 16 a 17",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 19,
+     "kind": "assessment",
+     "title": "Avaliação final",
+     "d3_ok": true,
+     "sheets": []
+    }
+   ]
+  },
+  {
+   "slug": "saude-sus-fundamentos",
+   "title": "Saúde pública: fundamentos do SUS",
+   "category": "concurso",
+   "d3_ok": false,
+   "missing_refs": 3,
+   "steps": [
+    {
+     "position": 1,
+     "kind": "mixed",
+     "title": "Princípios e organização do SUS: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L5-0005-saude_publica_sus-teoria-T01",
+       "slug": "saude-publica-sus-principios-e-diretrizes-do-sus-universalidade-integralidade-equidade-e",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 2,
+     "kind": "mixed",
+     "title": "Atenção básica e vigilância em saúde: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L5-0005-saude_publica_sus-teoria-T02",
+       "slug": "saude-publica-sus-vigilancia-sanitaria-vigilancia-epidemiologica-e-saude-do-trabalhador",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 3,
+     "kind": "mixed",
+     "title": "Financiamento e controle social: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L5-0005-saude_publica_sus-teoria-T03",
+       "slug": "saude-publica-sus-controle-social-e-financiamento-do-sus-lei-8-142-90-e-lc-141-2012",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 4,
+     "kind": "review",
+     "title": "Revisão: etapas 1 a 3",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 5,
+     "kind": "assessment",
+     "title": "Avaliação final",
+     "d3_ok": true,
+     "sheets": []
+    }
+   ]
+  },
+  {
+   "slug": "administracao-publica-governanca",
+   "title": "Administração pública e governança",
+   "category": "concurso",
+   "d3_ok": false,
+   "missing_refs": 18,
+   "steps": [
+    {
+     "position": 1,
+     "kind": "mixed",
+     "title": "Modelos: patrimonialista, burocrático, gerencial: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-adm_publica-teoria-T01",
+       "slug": "adm-publica-patrimonialismo-burocracia-e-gerencialismo-como-distinguir-os-modelos",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-adm_publica-compl-01",
+       "slug": "adm-publica-reconhecendo-o-modelo-de-gestao-pelo-traco-dominante",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-adm_publica-compl-05",
+       "slug": "adm-publica-erros-comuns-modelos-de-administracao-publica",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 2,
+     "kind": "mixed",
+     "title": "Reforma gerencial e agências: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-adm_publica-teoria-T02",
+       "slug": "adm-publica-reforma-gerencial-de-1995-plano-diretor-ec-19-1998-e-novas-formas-de-gestao",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-adm_publica-compl-03",
+       "slug": "adm-publica-reforma-gerencial-resumo",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-adm_publica-compl-06",
+       "slug": "adm-publica-erros-comuns-reforma-gerencial-e-agencias",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 3,
+     "kind": "mixed",
+     "title": "Governo digital e transparência: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-adm_publica-compl-04",
+       "slug": "adm-publica-governo-digital-e-transparencia-resumo",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 4,
+     "kind": "mixed",
+     "title": "Accountability e controle social: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-adm_publica-teoria-T03",
+       "slug": "adm-publica-accountability-e-controle-social-na-administracao-publica",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-adm_publica-compl-02",
+       "slug": "adm-publica-accountability-vertical-e-horizontal",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 5,
+     "kind": "review",
+     "title": "Revisão: etapas 1 a 4",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 6,
+     "kind": "mixed",
+     "title": "Governança pública: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-governanca_controle-compl-03",
+       "slug": "governanca-controle-governanca-publica-resumo-conceitual",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-governanca_controle-compl-06",
+       "slug": "governanca-controle-erros-comuns-governanca-e-controle",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 7,
+     "kind": "mixed",
+     "title": "Gestão de riscos: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L2-gestao_lic-teo-02",
+       "slug": "governanca-controle-linhas-de-defesa-e-respostas-aos-riscos",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-0006-governanca_controle-teoria-T02",
+       "slug": "governanca-controle-gestao-de-riscos-no-setor-publico-processo-apetite-a-risco-e-modelo",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-governanca_controle-compl-01",
+       "slug": "governanca-controle-tratamento-de-riscos-escolher-a-resposta-adequada",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 8,
+     "kind": "mixed",
+     "title": "Controle interno e externo: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-governanca_controle-teoria-T01",
+       "slug": "governanca-controle-controle-externo-e-controle-interno-na-constituicao-quem-fiscaliza-e",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-governanca_controle-compl-02",
+       "slug": "governanca-controle-classificar-um-controle-interno-externo-ou-social",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      },
+      {
+       "source_id": "L6-T-governanca_controle-compl-04",
+       "slug": "governanca-controle-tres-linhas-de-defesa-resumo",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 9,
+     "kind": "mixed",
+     "title": "Integridade e compliance: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-governanca_controle-teoria-T03",
+       "slug": "governanca-controle-lei-anticorrupcao-e-programa-de-integridade-responsabilizacao-da",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-governanca_controle-compl-05",
+       "slug": "governanca-controle-erros-comuns-integridade-e-compliance",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 10,
+     "kind": "review",
+     "title": "Revisão: etapas 6 a 9",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 11,
+     "kind": "assessment",
+     "title": "Avaliação final",
+     "d3_ok": true,
+     "sheets": []
+    }
+   ]
+  },
+  {
+   "slug": "gestao-projetos-e-pessoas",
+   "title": "Gestão de projetos e de pessoas",
+   "category": "concurso",
+   "d3_ok": false,
+   "missing_refs": 14,
+   "steps": [
+    {
+     "position": 1,
+     "kind": "mixed",
+     "title": "Ciclo de vida e partes interessadas: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-gestao_projetos-teoria-T01",
+       "slug": "gestao-projetos-ciclo-de-vida-do-projeto-e-partes-interessadas",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      },
+      {
+       "source_id": "L6-T-gestao_projetos-compl-05",
+       "slug": "gestao-projetos-erros-comuns-ciclo-de-vida-e-partes-interessadas",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 2,
+     "kind": "mixed",
+     "title": "Escopo, prazo e custo (EAP, cronograma, EVM): teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L2-gestao_lic-teo-03",
+       "slug": "gestao-projetos-caminho-critico-e-gerenciamento-do-valor-agregado",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-0006-gestao_projetos-teoria-T02",
+       "slug": "gestao-projetos-escopo-prazo-e-custo-eap-caminho-critico-e-valor-agregado-evm",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      },
+      {
+       "source_id": "L6-T-gestao_projetos-compl-01",
+       "slug": "gestao-projetos-evm-calculando-cpi-spi-e-interpretando",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-gestao_projetos-compl-02",
+       "slug": "gestao-projetos-caminho-critico-duracao-e-folga",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-gestao_projetos-compl-06",
+       "slug": "gestao-projetos-erros-comuns-escopo-eap-e-cronograma",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 3,
+     "kind": "mixed",
+     "title": "Riscos e qualidade: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-gestao_projetos-compl-04",
+       "slug": "gestao-projetos-riscos-de-projeto-resumo",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 4,
+     "kind": "mixed",
+     "title": "Métodos ágeis e híbridos: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-gestao_projetos-teoria-T03",
+       "slug": "gestao-projetos-metodos-ageis-e-abordagens-hibridas",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-gestao_projetos-compl-03",
+       "slug": "gestao-projetos-metodos-ageis-e-scrum-resumo",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 5,
+     "kind": "review",
+     "title": "Revisão: etapas 1 a 4",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 6,
+     "kind": "mixed",
+     "title": "Gestão estratégica de pessoas: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-gestao_pessoas-compl-05",
+       "slug": "gestao-pessoas-erros-comuns-gestao-estrategica-de-pessoas",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 7,
+     "kind": "mixed",
+     "title": "Recrutamento e seleção: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-gestao_pessoas-compl-02",
+       "slug": "gestao-pessoas-recrutamento-interno-ou-externo-qual-escolher",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 8,
+     "kind": "mixed",
+     "title": "Treinamento e desenvolvimento: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-gestao_pessoas-teoria-T02",
+       "slug": "gestao-pessoas-treinamento-e-desenvolvimento-ciclo-do-treinamento-e-niveis-de-avaliacao",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      },
+      {
+       "source_id": "L6-T-gestao_pessoas-compl-03",
+       "slug": "gestao-pessoas-treinamento-e-desenvolvimento-resumo",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 9,
+     "kind": "mixed",
+     "title": "Avaliação de desempenho: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-gestao_pessoas-teoria-T01",
+       "slug": "gestao-pessoas-avaliacao-de-desempenho-avaliacao-360-graus-e-erros-classicos-do-avaliador",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      },
+      {
+       "source_id": "L6-T-gestao_pessoas-compl-01",
+       "slug": "gestao-pessoas-identificando-erros-do-avaliador-na-avaliacao-de-desempenho",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-gestao_pessoas-compl-06",
+       "slug": "gestao-pessoas-erros-comuns-avaliacao-de-desempenho",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 10,
+     "kind": "review",
+     "title": "Revisão: etapas 6 a 9",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 11,
+     "kind": "mixed",
+     "title": "Comportamento organizacional e clima: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-gestao_pessoas-teoria-T03",
+       "slug": "gestao-pessoas-motivacao-teoria-da-hierarquia-de-necessidades-maslow-e-teoria-dos-dois",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      },
+      {
+       "source_id": "L6-T-gestao_pessoas-compl-04",
+       "slug": "gestao-pessoas-clima-e-cultura-organizacional-resumo",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 12,
+     "kind": "assessment",
+     "title": "Avaliação final",
+     "d3_ok": true,
+     "sheets": []
+    }
+   ]
+  },
+  {
+   "slug": "economia-fundamentos",
+   "title": "Economia: fundamentos",
+   "category": "concurso",
+   "d3_ok": false,
+   "missing_refs": 7,
+   "steps": [
+    {
+     "position": 1,
+     "kind": "mixed",
+     "title": "Conceitos básicos, escassez e fluxo circular: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-economia-compl-01",
+       "slug": "economia-custo-de-oportunidade-e-fronteira-de-possibilidades-de-producao-resolucao-passo",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-economia-compl-06",
+       "slug": "economia-erros-comuns-em-conceitos-basicos-escassez-custo-de-oportunidade-e-fluxo-circular",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 2,
+     "kind": "mixed",
+     "title": "Oferta, demanda e elasticidade: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L2-estat_econ-teo-03",
+       "slug": "economia-oferta-demanda-e-elasticidade-como-o-preco-se-forma",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-0006-economia-teoria-T01",
+       "slug": "economia-elasticidade-preco-da-demanda-o-que-mede-e-como-ler-a-receita-total",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 3,
+     "kind": "mixed",
+     "title": "Teoria do consumidor e da firma: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-economia-compl-05",
+       "slug": "economia-erros-comuns-em-teoria-do-consumidor-e-da-firma-custos-produto-marginal",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 4,
+     "kind": "mixed",
+     "title": "Estruturas e falhas de mercado: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-economia-compl-04",
+       "slug": "economia-resumo-concorrencia-perfeita-monopolio-oligopolio-e-falhas-de-mercado-com-calculo",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 5,
+     "kind": "review",
+     "title": "Revisão: etapas 1 a 4",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 6,
+     "kind": "mixed",
+     "title": "Contas nacionais, PIB e inflação: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-economia-teoria-T02",
+       "slug": "economia-pib-nominal-pib-real-e-deflator-separando-preco-de-quantidade",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 7,
+     "kind": "mixed",
+     "title": "Política monetária e fiscal: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-economia-teoria-T03",
+       "slug": "economia-como-a-taxa-basica-de-juros-atua-sobre-a-inflacao-o-canal-da-politica-monetaria",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 8,
+     "kind": "mixed",
+     "title": "Setor externo e câmbio: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-economia-compl-02",
+       "slug": "economia-taxa-de-cambio-cambio-real-e-saldo-em-transacoes-correntes-calculos-comentados",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 9,
+     "kind": "review",
+     "title": "Revisão: etapas 6 a 8",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 10,
+     "kind": "assessment",
+     "title": "Avaliação final",
+     "d3_ok": true,
+     "sheets": []
+    }
+   ]
+  },
+  {
+   "slug": "educacao-financeira-pessoal",
+   "title": "Educação financeira pessoal",
+   "category": null,
+   "d3_ok": false,
+   "missing_refs": 8,
+   "steps": [
+    {
+     "position": 1,
+     "kind": "mixed",
+     "title": "Orçamento e planejamento: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-educacao_financeira-teoria-T01",
+       "slug": "educacao-financeira-orcamento-pessoal-receitas-despesas-e-saldo",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 2,
+     "kind": "mixed",
+     "title": "Inflação e poder de compra: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-educacao_financeira-teoria-T03",
+       "slug": "educacao-financeira-inflacao-indices-de-precos-e-poder-de-compra",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 3,
+     "kind": "mixed",
+     "title": "Consumo consciente e fraudes: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-educacao_financeira-compl-04",
+       "slug": "educacao-financeira-consumo-consciente-e-fraudes-decidir-com-numeros-e-reconhecer-golpes",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-educacao_financeira-compl-06",
+       "slug": "educacao-financeira-erros-comuns-em-consumo-e-fraudes-por-que-atraem-e-como-corrigir",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 4,
+     "kind": "mixed",
+     "title": "Crédito, juros e endividamento: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L1-teo-006",
+       "slug": "educacao-financeira-credito-e-juros-como-entender-o-custo-de-uma-divida",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-0006-educacao_financeira-teoria-T02",
+       "slug": "educacao-financeira-credito-juros-e-custo-efetivo-de-uma-divida",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 5,
+     "kind": "review",
+     "title": "Revisão: etapas 1 a 4",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 6,
+     "kind": "mixed",
+     "title": "Poupança e investimentos: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-educacao_financeira-compl-01",
+       "slug": "educacao-financeira-juros-compostos-taxa-real-e-comparacao-de-aplicacoes-exemplo-passo-a",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-educacao_financeira-compl-05",
+       "slug": "educacao-financeira-erros-comuns-em-poupanca-e-investimentos-por-que-atraem-e-como",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 7,
+     "kind": "mixed",
+     "title": "Previdência e seguros: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-educacao_financeira-compl-02",
+       "slug": "educacao-financeira-poupar-para-a-aposentadoria-o-custo-de-comecar-tarde-valor-futuro-de",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-educacao_financeira-compl-03",
+       "slug": "educacao-financeira-seguros-e-previdencia-o-que-cada-instrumento-faz-termos-chave-e-como",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 8,
+     "kind": "review",
+     "title": "Revisão: etapas 6 a 7",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 9,
+     "kind": "assessment",
+     "title": "Avaliação final",
+     "d3_ok": true,
+     "sheets": []
+    }
+   ]
+  },
+  {
+   "slug": "filosofia-enem",
+   "title": "Filosofia para o ENEM",
+   "category": "enem",
+   "d3_ok": false,
+   "missing_refs": 3,
+   "steps": [
+    {
+     "position": 1,
+     "kind": "mixed",
+     "title": "Mito e logos: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-filosofia-compl-06",
+       "slug": "filosofia-mito-e-logos-erros-comuns-do-estudante",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 2,
+     "kind": "practice",
+     "title": "Pré-socráticos: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 3,
+     "kind": "practice",
+     "title": "Sócrates e os sofistas: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 4,
+     "kind": "mixed",
+     "title": "Platão: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-filosofia-teoria-T01",
+       "slug": "filosofia-platao-mundo-sensivel-mundo-inteligivel-e-a-alegoria-da-caverna",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      },
+      {
+       "source_id": "L6-T-filosofia-compl-01",
+       "slug": "filosofia-platao-alegoria-da-caverna-e-teoria-das-ideias-passo-a-passo",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 5,
+     "kind": "review",
+     "title": "Revisão: etapas 1 a 4",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 6,
+     "kind": "practice",
+     "title": "Aristóteles: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 7,
+     "kind": "mixed",
+     "title": "Escolas helenísticas: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-filosofia-compl-03",
+       "slug": "filosofia-escolas-helenisticas-epicurismo-estoicismo-ceticismo",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 8,
+     "kind": "mixed",
+     "title": "Filosofia medieval: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-filosofia-compl-05",
+       "slug": "filosofia-filosofia-medieval-erros-comuns-do-estudante",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 9,
+     "kind": "practice",
+     "title": "Racionalismo: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 10,
+     "kind": "review",
+     "title": "Revisão: etapas 6 a 9",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 11,
+     "kind": "practice",
+     "title": "Empirismo: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 12,
+     "kind": "mixed",
+     "title": "Kant e o Iluminismo: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-filosofia-teoria-T02",
+       "slug": "filosofia-kant-o-que-e-esclarecimento-e-a-autonomia-da-razao",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 13,
+     "kind": "mixed",
+     "title": "Contratualistas: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-filosofia-teoria-T03",
+       "slug": "filosofia-contratualismo-hobbes-locke-e-rousseau",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 14,
+     "kind": "mixed",
+     "title": "Nietzsche: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-filosofia-compl-02",
+       "slug": "filosofia-nietzsche-apolineo-dionisiaco-e-transvaloracao-dos-valores",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 15,
+     "kind": "review",
+     "title": "Revisão: etapas 11 a 14",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 16,
+     "kind": "mixed",
+     "title": "Existencialismo: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-filosofia-compl-04",
+       "slug": "filosofia-existencialismo-liberdade-angustia-e-responsabilidade",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 17,
+     "kind": "practice",
+     "title": "Escola de Frankfurt: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 18,
+     "kind": "review",
+     "title": "Revisão: etapas 16 a 17",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 19,
+     "kind": "assessment",
+     "title": "Avaliação final",
+     "d3_ok": true,
+     "sheets": []
+    }
+   ]
+  },
+  {
+   "slug": "sociologia-enem",
+   "title": "Sociologia para o ENEM",
+   "category": "enem",
+   "d3_ok": false,
+   "missing_refs": 4,
+   "steps": [
+    {
+     "position": 1,
+     "kind": "practice",
+     "title": "Senso comum e imaginação sociológica: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 2,
+     "kind": "mixed",
+     "title": "Surgimento da sociologia: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-sociologia-compl-04",
+       "slug": "sociologia-surgimento-da-sociologia-contexto-e-fundadores",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 3,
+     "kind": "mixed",
+     "title": "Émile Durkheim: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-sociologia-teoria-T01",
+       "slug": "sociologia-durkheim-fato-social-solidariedade-mecanica-e-organica-anomia",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 4,
+     "kind": "mixed",
+     "title": "Max Weber: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-sociologia-teoria-T02",
+       "slug": "sociologia-weber-acao-social-tipos-ideais-dominacao-legitima-e-racionalizacao",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      },
+      {
+       "source_id": "L6-T-sociologia-compl-01",
+       "slug": "sociologia-max-weber-acao-social-e-tipos-de-dominacao-passo-a-passo",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 5,
+     "kind": "review",
+     "title": "Revisão: etapas 1 a 4",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 6,
+     "kind": "mixed",
+     "title": "Karl Marx: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-sociologia-teoria-T03",
+       "slug": "sociologia-marx-materialismo-historico-classes-mais-valia-e-alienacao",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      },
+      {
+       "source_id": "L6-T-sociologia-compl-03",
+       "slug": "sociologia-karl-marx-conceitos-essenciais",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 7,
+     "kind": "mixed",
+     "title": "Socialização e instituições: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-sociologia-compl-05",
+       "slug": "sociologia-socializacao-e-instituicoes-erros-comuns-do-estudante",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 8,
+     "kind": "practice",
+     "title": "Cultura e etnocentrismo: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 9,
+     "kind": "practice",
+     "title": "Trabalho e modos de produção: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 10,
+     "kind": "review",
+     "title": "Revisão: etapas 6 a 9",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 11,
+     "kind": "mixed",
+     "title": "Taylorismo, fordismo e toyotismo: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-sociologia-compl-02",
+       "slug": "sociologia-taylorismo-fordismo-e-toyotismo-identificando-modelos",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 12,
+     "kind": "practice",
+     "title": "Classes e estratificação: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 13,
+     "kind": "mixed",
+     "title": "Gênero e desigualdade: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-T-sociologia-compl-06",
+       "slug": "sociologia-genero-e-desigualdade-erros-comuns-do-estudante",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 14,
+     "kind": "practice",
+     "title": "Desigualdade racial: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 15,
+     "kind": "review",
+     "title": "Revisão: etapas 11 a 14",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 16,
+     "kind": "practice",
+     "title": "Cidadania e direitos: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 17,
+     "kind": "practice",
+     "title": "Movimentos sociais: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 18,
+     "kind": "practice",
+     "title": "Globalização: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 19,
+     "kind": "review",
+     "title": "Revisão: etapas 16 a 18",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 20,
+     "kind": "assessment",
+     "title": "Avaliação final",
+     "d3_ok": true,
+     "sheets": []
+    }
+   ]
+  },
+  {
+   "slug": "concursos-administrativos-geral",
+   "title": "Preparação geral para concursos administrativos",
+   "category": "concurso",
+   "d3_ok": false,
+   "missing_refs": 5,
+   "steps": [
+    {
+     "position": 1,
+     "kind": "practice",
+     "title": "Interpretação de texto: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 2,
+     "kind": "mixed",
+     "title": "Concordância verbal: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L2-linguagens_ex-teo-01",
+       "slug": "portugues-concordancia-verbal-o-verbo-acompanha-o-sujeito",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 3,
+     "kind": "practice",
+     "title": "Crase: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 4,
+     "kind": "mixed",
+     "title": "Tabelas-verdade e equivalências: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L2-exatas_concurso-teo-01",
+       "slug": "raciocinio-logico-tabelas-verdade-e-equivalencias-logicas",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 5,
+     "kind": "practice",
+     "title": "Sequências e padrões: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 6,
+     "kind": "review",
+     "title": "Revisão: etapas 1 a 5",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 7,
+     "kind": "practice",
+     "title": "Porcentagem e variação: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 8,
+     "kind": "mixed",
+     "title": "Juros compostos: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L1-teo-001",
+       "slug": "matematica-financeira-juros-compostos-o-juro-que-rende-juro",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 9,
+     "kind": "mixed",
+     "title": "Planilhas eletrônicas e fórmulas: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L2-ti_basica-teo-01",
+       "slug": "informatica-planilhas-referencias-e-funcoes-essenciais",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 10,
+     "kind": "practice",
+     "title": "Direitos e garantias fundamentais (art. 5º): prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 11,
+     "kind": "practice",
+     "title": "Organização administrativa (direta e indireta): prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 12,
+     "kind": "review",
+     "title": "Revisão: etapas 7 a 11",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 13,
+     "kind": "practice",
+     "title": "Atos administrativos: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 14,
+     "kind": "practice",
+     "title": "Agentes públicos e Lei 8.112/90: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 15,
+     "kind": "mixed",
+     "title": "Teorias da administração: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L2-adm_arq-teo-01",
+       "slug": "adm-geral-teorias-da-administracao-do-trabalho-a-burocracia",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
+       "published": false,
+       "state": "revisada_ia"
+      }
+     ]
+    },
+    {
+     "position": 16,
+     "kind": "mixed",
+     "title": "Modelos: patrimonialista, burocrático, gerencial: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L6-0006-adm_publica-teoria-T01",
+       "slug": "adm-publica-patrimonialismo-burocracia-e-gerencialismo-como-distinguir-os-modelos",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-adm_publica-compl-01",
+       "slug": "adm-publica-reconhecendo-o-modelo-de-gestao-pelo-traco-dominante",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      },
+      {
+       "source_id": "L6-T-adm_publica-compl-05",
+       "slug": "adm-publica-erros-comuns-modelos-de-administracao-publica",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "rascunho",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 17,
+     "kind": "practice",
+     "title": "Modalidades e critérios de julgamento: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 18,
+     "kind": "review",
+     "title": "Revisão: etapas 13 a 17",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 19,
+     "kind": "practice",
+     "title": "Fases do processo licitatório: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 20,
+     "kind": "practice",
+     "title": "Contratos administrativos: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 21,
+     "kind": "practice",
+     "title": "PPA, LDO e LOA: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 22,
+     "kind": "mixed",
+     "title": "Créditos adicionais: teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L2-contab_afo-teo-03",
+       "slug": "afo-creditos-adicionais-especies-e-fontes-de-recursos",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 23,
+     "kind": "mixed",
+     "title": "Código de Ética (Decreto 1.171/94): teoria e prática",
+     "d3_ok": false,
+     "sheets": [
+      {
+       "source_id": "L2-adm_arq-teo-03",
+       "slug": "etica-servico-publico-codigo-de-etica-do-servidor-decreto-1-171-1994-ideias-chave",
+       "present": false,
+       "origin": "inventario",
+       "review_state": "revisao_humana_pendente",
+       "published": false,
+       "state": "retida"
+      }
+     ]
+    },
+    {
+     "position": 24,
+     "kind": "review",
+     "title": "Revisão: etapas 19 a 23",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 25,
+     "kind": "practice",
+     "title": "Conceitos e princípios arquivísticos: prática",
+     "d3_ok": true,
+     "sheets": []
+    },
+    {
+     "position": 26,
+     "kind": "assessment",
+     "title": "Avaliação final",
+     "d3_ok": true,
+     "sheets": []
+    }
+   ]
+  }
+ ]
+}

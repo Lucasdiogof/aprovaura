@@ -1,0 +1,79 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L5-0005-redacao-prod-T03",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R3: promover texto de 70 palavras a texto completo do nó Argumentação (tipos de argumento e falácias)",
+ "ficha": {
+  "body_md_arquivo": "L5-0005-redacao-prod-T03.md",
+  "title": "Argumentação: tipos de argumento e falácias",
+  "references": [
+   {
+    "source": "BRASIL. Inep. A redação do Enem 2026: cartilha do(a) participante. Brasília: Inep, 2026",
+    "citation": "Competência III (selecionar, relacionar, organizar e interpretar informações, fatos, opiniões e argumentos em defesa de um ponto de vista; projeto de texto)",
+    "url": "https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_basica/cartilha_enem_2026.pdf",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/enem/enem-2026-cartilha-da-redacao-esta-disponivel"
+     ],
+     "nota": "PDF oficial localizado no download.inep.gov.br e notícia do Inep de 18/09/2026; descrição da competência III conferida nos trechos indexados; texto não copiado"
+    }
+   },
+   {
+    "source": "HANSEN, Hans. Fallacies. In: ZALTA, E. N. (ed.). Stanford Encyclopedia of Philosophy. Revisão de 30 ago. 2024",
+    "citation": "Falácias tradicionais: ad hominem, ad populum, ladeira escorregadia, falsa causa, generalização apressada",
+    "url": "https://plato.stanford.edu/entries/fallacies/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "verbete aberto nesta data; o falso dilema não é tratado no verbete e se apoia em Weston"
+    }
+   },
+   {
+    "source": "WESTON, Anthony. A construção do argumento. São Paulo: WMF Martins Fontes, 2009",
+    "citation": "Regras para argumentos por exemplos, analogia, autoridade e causa; capítulo sobre falácias (incl. falso dilema)",
+    "isbn": "978-85-7827-090-2",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "nota": "ISBN confirmado em listagem catalográfica; capítulos não conferidos"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L5-0005-redacao-prod-T03",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "texto reescrito e ampliado: tipos de argumento, sete falácias, exemplo resolvido com reescrita, erros comuns, como cai e resumo",
+   "ligação com a competência 3 do ENEM 2026 (sem copiar a cartilha)",
+   "referência de banca (CEBRASPE) substituída por fontes oficiais e acadêmicas"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Linguagens/Redação)",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "promovida a texto completo do nó; referências verificadas por web"
+  }
+ ]
+}

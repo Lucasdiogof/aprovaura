@@ -1,0 +1,102 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L2-adm_arq-teo-02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão IA (conteúdo e bibliografia), resolvendo verificações de fonte e preparando para revisor humano jurídico",
+ "ficha": {
+  "body_md_arquivo": "L2-adm_arq-teo-02.md",
+  "references": [
+   {
+    "source": "Planalto",
+    "citation": "Lei 8.159/1991 (Política Nacional de Arquivos), arts. 1º, 3º, 8º, §§1º a 3º, 9º, 10, 25 e 26; arts. 22 a 24 revogados pela Lei 12.527/2011",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8159.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   },
+   {
+    "source": "Constituição Federal de 1988 (compilada)",
+    "citation": "CF/88, art. 216, §2º",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   },
+   {
+    "source": "Planalto",
+    "citation": "Decreto 4.073/2002 (regulamenta a Lei 8.159/1991: CONARQ, SINAR), texto compilado com alterações e revogações dos Decretos 10.148/2019 e 12.599/2025",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto/2002/d4073.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "vigente com revogações parciais (art. 18 e outros pelo Decreto 10.148/2019; art. 2º-A e incisos pelo Decreto 12.599/2025)"
+    }
+   },
+   {
+    "source": "Conselho Nacional de Arquivos (CONARQ)",
+    "citation": "Resolução CONARQ nº 40, de 9 de dezembro de 2014, com redação dada pela Resolução nº 44/2020, arts. 1º a 4º (eliminação de documentos no SINAR)",
+    "url": "https://www.gov.br/conarq/pt-br/legislacao-arquivistica/resolucoes-do-conarq/resolucao-no-40-de-9-de-dezembro-de-2014-alterada",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   },
+   {
+    "source": "Arquivo Nacional",
+    "citation": "ARQUIVO NACIONAL. Dicionário brasileiro de terminologia arquivística. Rio de Janeiro: Arquivo Nacional, 2005. 232 p. (Publicações Técnicas)",
+    "isbn": "85-7009-075-7",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.gov.br/arquivonacional/pt-br/servicos/gestao-de-documentos/orientacao-tecnica-1/publicacoes-tecnicas-de-referencia/copy_of_dicionrio_de_terminologia_arquivistica.pdf"
+     ],
+     "nota": "ISBN, ano e editora conferidos por busca (registro de catálogo); o PDF oficial pediu autenticação; número da série diverge entre fontes (41 ou 51): pendência de conferência humana"
+    }
+   }
+  ],
+  "expires_at": "2027-12-10",
+  "expiry_policy": "norma"
+ },
+ "procedencia": {
+  "origem": "L2-adm_arq-teo-02",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "arts. da Lei 8.159/1991 conferidos no texto do Planalto (atende ao ia_verificar)",
+   "CF art. 216 §2º acrescentado",
+   "Decreto 4.073/2002: vigência conferida (vigente, parcialmente revogado pelos Decretos 10.148/2019 e 12.599/2025)",
+   "eliminação: rito da Resolução CONARQ 40/2014 (redação da Res. 44/2020)",
+   "revogação dos arts. 22 a 24 da Lei 8.159 pela LAI registrada",
+   "transferência x recolhimento explicitados; seções 'Exemplo resolvido' (2 exemplos com prazos), 'Erros comuns' e 'Em resumo' novas"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), recuperacao G1 R4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: jurídico); revisão por IA não equivale a revisão humana",
+   "conferir se o Decreto 10.148/2019 (SIGA) trouxe regra própria sobre comissões de avaliação no Executivo federal, após a revogação do art. 18 do Decreto 4.073/2002"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão independente do conteúdo e da bibliografia; normas conferidas no Planalto/gov.br por webfetch; conteúdo ampliado e corrigido; volta para revisão humana"
+  }
+ ]
+}

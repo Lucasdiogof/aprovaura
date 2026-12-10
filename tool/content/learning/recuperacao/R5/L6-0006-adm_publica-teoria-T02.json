@@ -1,0 +1,89 @@
+{
+ "schema": "rec/1",
+ "lote": "R5",
+ "source_id": "L6-0006-adm_publica-teoria-T02",
+ "acao": "receber_fusao",
+ "alvo": null,
+ "motivo": "ficha-mãe do nó: recebe as seções das fichas curtas fundidas e é corrigida (estrutura mínima, LaTeX, referências)",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-adm_publica-teoria-T02.md",
+  "references": [
+   {
+    "source": "Constituição Federal de 1988 (compilada)",
+    "citation": "CF/88, art. 37, caput (eficiência incluída pela EC 19/1998), §3º e §8º",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "nao_verificada",
+     "metodo": "nenhum",
+     "nota": "texto compilado não reaberto nesta rodada; URL oficial; conferir na paridade IA r2 (R4)"
+    }
+   },
+   {
+    "source": "Planalto",
+    "citation": "Lei 9.637/1998 (Organizações Sociais), arts. 1º e 5º",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9637.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   },
+   {
+    "source": "Planalto",
+    "citation": "Lei 9.790/1999 (OSCIP), art. 9º (termo de parceria)",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9790.htm",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch"
+    }
+   },
+   {
+    "source": "Presidência da República, Câmara da Reforma do Estado",
+    "citation": "Plano Diretor da Reforma do Aparelho do Estado. Brasília, nov. 1995 (setores do Estado; formas de administração pública)",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://edisciplinas.usp.br/mod/resource/view.php?id=2200411"
+     ],
+     "nota": "existência e data confirmadas (cópia em repositório da USP); sem cópia em site oficial localizada; seções não conferidas"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-adm_publica-teoria-T02",
+  "base": "theory_seed.json",
+  "fundidas": [
+   "L6-T-adm_publica-compl-03",
+   "L6-T-adm_publica-compl-06"
+  ],
+  "mudancas": [
+   "seções 'Exemplo resolvido' (OS x OSCIP x publicização), 'Erros comuns' e 'Em resumo' novas",
+   "publicização explicada",
+   "URLs Planalto nas leis 9.637 e 9.790"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessao de recuperacao R5"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "ia_rodada_2 (paridade de revisão) no lote do alvo",
+   "revisão humana do conteúdo fundido"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "fusão e correção; referências verificadas por web quando possível; volta para revisão humana"
+  }
+ ]
+}

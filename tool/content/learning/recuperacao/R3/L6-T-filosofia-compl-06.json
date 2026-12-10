@@ -1,0 +1,84 @@
+{
+ "schema": "rec/1",
+ "lote": "R3",
+ "source_id": "L6-T-filosofia-compl-06",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R3: promover o complemento curto de erros comuns a texto completo do nó Mito e logos, com referências",
+ "ficha": {
+  "body_md_arquivo": "L6-T-filosofia-compl-06.md",
+  "title": "Mito e logos: o nascimento da filosofia na Grécia",
+  "kind": "ficha",
+  "references": [
+   {
+    "source": "Stanford Encyclopedia of Philosophy, verbete 'Presocratic Philosophy'",
+    "citation": "Tales (água, Mileto, início do séc. VI a.C.), Anaximandro (ápeiron), Anaxímenes (ar); 'todas as coisas estão cheias de deuses' via Aristóteles; crítica de Xenófanes aos deuses antropomórficos; linguagem quase poética de Anaximandro; a separação entre mitólogos e investigadores da natureza como construção de Aristóteles",
+    "url": "https://plato.stanford.edu/entries/presocratics/",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://plato.stanford.edu/entries/presocratics/"
+     ],
+     "nota": "todos os pontos citados conferidos no verbete"
+    }
+   },
+   {
+    "source": "Hesíodo, Teogonia, em: Hesiod, the Homeric Hymns, and Homerica, trad. Hugh G. Evelyn-White (Project Gutenberg, ebook 348)",
+    "citation": "exemplo de narrativa mítica: genealogia dos deuses e origem do cosmo",
+    "url": "https://www.gutenberg.org/ebooks/348",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://www.gutenberg.org/ebooks/348"
+     ],
+     "nota": "volume confirmado com a Teogonia e Os trabalhos e os dias; texto em domínio público"
+    }
+   },
+   {
+    "source": "Vernant, Jean-Pierre. Les origines de la pensée grecque. Paris: PUF, 1962 (trad. bras.: As origens do pensamento grego)",
+    "citation": "crítica ao 'milagre grego' e relação entre o surgimento da filosofia e a pólis",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "nenhum",
+     "nota": "obra clássica sobre o tema; edição, ISBN e trecho não conferidos em catálogo nesta data"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-T-filosofia-compl-06",
+  "base": "theory_seed_recuperado.json",
+  "fundidas": [],
+  "mudancas": [
+   "kind erros_comuns → ficha; texto reescrito como explicação completa do nó",
+   "seções novas: função do mito (Homero, Hesíodo), primeiros filósofos de Mileto (com Anaxímenes), passagem gradual (Tales e os deuses, Xenófanes, Platão, Vernant)",
+   "exemplo resolvido autoral, Como cai na prova e Em resumo",
+   "3 referências (2 verificadas, 1 parcial)"
+  ],
+  "etapa": "ia_rodada_1",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisada_ia",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Filosofia)",
+   "conferir edição brasileira de Vernant (editora, ano, ISBN) em catálogo",
+   "ia_rodada_2 independente (outra instância) ainda não feita: estado revisada_ia reflete só a autoria/correção da rodada 1 e o parecer IA anterior"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_1",
+   "evento": "promovida a texto completo do nó; fatos conferidos na SEP e no Project Gutenberg"
+  }
+ ]
+}

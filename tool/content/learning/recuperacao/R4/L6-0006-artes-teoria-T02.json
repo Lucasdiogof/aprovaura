@@ -1,0 +1,97 @@
+{
+ "schema": "rec/1",
+ "lote": "R4",
+ "source_id": "L6-0006-artes-teoria-T02",
+ "acao": "recuperar",
+ "alvo": null,
+ "motivo": "R4: rodada 2 de revisão (conteúdo e referências); atribuição da perspectiva a Brunelleschi e Alberti conferida",
+ "ficha": {
+  "body_md_arquivo": "L6-0006-artes-teoria-T02.md",
+  "references": [
+   {
+    "source": "SINISGALLI, Rocco (ed. e trad.). Leon Battista Alberti: On Painting. A New Translation and Critical Edition. Cambridge: Cambridge University Press",
+    "citation": "Introdução: De pictura escrito em 1435-1436 em versões toscana e latina; prólogo toscano dirigido a Brunelleschi; painéis de perspectiva de Brunelleschi e o método de Alberti",
+    "url": "https://assets.cambridge.org/97811070/00629/excerpt/9781107000629_excerpt.htm",
+    "isbn": "978-1-107-00062-9",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "evidencia": [
+      "https://assets.cambridge.org/97811070/00629/excerpt/9781107000629_excerpt.htm"
+     ],
+     "nota": "excerto oficial da editora aberto (ISBN no endereço do excerto); ano da edição não conferido"
+    }
+   },
+   {
+    "source": "Musei Vaticani, Volta della Cappella Sistina",
+    "citation": "Teto da Capela Sistina por Michelangelo, encomenda de Júlio II, contrato de 8 maio 1508 e conclusão em 31 out. 1512",
+    "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta.html",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página aberta"
+    }
+   },
+   {
+    "source": "Musei Vaticani, Stanza della Segnatura: Scuola di Atene",
+    "citation": "A Escola de Atenas, de Rafael: filósofos antigos com Platão e Aristóteles ao centro, cenário arquitetônico inspirado em Bramante",
+    "url": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "verificada",
+     "metodo": "webfetch",
+     "nota": "página aberta; a página não dá a data do afresco, por isso o texto não a cita"
+    }
+   },
+   {
+    "source": "GOMBRICH, E. H. A História da Arte. 16. ed. Rio de Janeiro: LTC",
+    "citation": "Capítulos sobre o Renascimento na Itália (perspectiva, Brunelleschi, Alberti, Leonardo, Michelangelo, Rafael)",
+    "isbn": "978-85-216-1185-1",
+    "verificacao": {
+     "data": "2026-12-10",
+     "situacao": "parcial",
+     "metodo": "websearch",
+     "evidencia": [
+      "https://www.buscape.com.br/livros/a-historia-da-arte-16-ed-2000-gombrich-ernst-hans-9788521611851"
+     ],
+     "nota": "ISBN e editora confirmados em catálogo na rodada anterior; ano da edição diverge entre catálogos (2000/2025); capítulos não conferidos"
+    }
+   }
+  ]
+ },
+ "procedencia": {
+  "origem": "L6-0006-artes-teoria-T02",
+  "base": "recuperacao/R5 (theory_seed_recuperado.json)",
+  "fundidas": [
+   "L6-T-artes-compl-03"
+  ],
+  "mudancas": [
+   "Alberti: 'anos 1430' precisado para 1435-1436, com versões latina e toscana e dedicatória a Brunelleschi (Sinisgalli/Cambridge)",
+   "Brunelleschi: experiências descritas como dois painéis demonstrativos",
+   "Capela Sistina datada (1508-1512, encomenda de Júlio II) e Escola de Atenas descrita (Musei Vaticani)",
+   "referência genérica da BNCC removida; mecenato definido",
+   "erros comuns no formato erro → por que atrai → correção (5); 'Como cai na prova' adicionada"
+  ],
+  "etapa": "ia_rodada_2",
+  "autor": "agente IA (Claude), sessão de recuperação G4"
+ },
+ "revisao": {
+  "estado": "revisao_humana_pendente",
+  "humana": false,
+  "humana_por": null,
+  "humana_em": null,
+  "pendencias": [
+   "revisão humana (perfil: Linguagens/Artes visuais, história da arte)",
+   "data aproximada dos painéis de Brunelleschi (início do século XV) sem fonte específica com ano"
+  ]
+ },
+ "log": [
+  {
+   "data": "2026-12-10",
+   "etapa": "ia_rodada_2",
+   "evento": "revisão de conteúdo e referências verificadas pela web; volta para revisão humana"
+  }
+ ]
+}

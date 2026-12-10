@@ -523,30 +523,138 @@ void main() {
   });
 
   group('LearningAvailabilityCubit', () {
-    test('sucesso expõe as matérias; falha esconde tudo', () async {
-      when(() => repo.availability()).thenAnswer(
-        (_) async => const Success(
-          LearningAvailability(
-            theorySubjects: ['matematica'],
-            trackSubjects: ['biologia'],
-            hasTheory: true,
-            hasTracks: true,
-          ),
-        ),
-      );
+    const geo = LearningAvailability(
+      theorySubjects: ['matematica'],
+      trackSubjects: ['biologia'],
+      hasTheory: true,
+      hasTracks: true,
+    );
+    var clock = DateTime(2026);
+    setUp(() {
+      clock = DateTime(2026);
+      LearningAvailabilityStore.now = () => clock;
+    });
+    tearDown(() => LearningAvailabilityStore.now = DateTime.now);
+
+    test('sem cópia começa null; sucesso expõe; falha mantém o que '
+        'já estava na tela', () async {
+      when(
+        () => repo.availability(),
+      ).thenAnswer((_) async => const Success(geo));
       final c = LearningAvailabilityCubit(repo);
-      expect(c.state.hasTracks, isFalse);
+      expect(c.state, isNull);
       await settle();
-      expect(c.state.theorySubjects, ['matematica']);
-      expect(c.state.hasTracks, isTrue);
+      expect(c.state, geo);
 
       when(
         () => repo.availability(),
       ).thenAnswer((_) async => Error(NetworkFailure()));
+      clock = clock.add(LearningAvailabilityStore.minInterval);
       await c.load();
-      expect(c.state, same(LearningAvailability.none));
+      expect(c.state, geo);
       await c.close();
     });
+
+    test('falha sem nada conhecido esconde tudo', () async {
+      when(
+        () => repo.availability(),
+      ).thenAnswer((_) async => Error(NetworkFailure()));
+      final c = LearningAvailabilityCubit(repo);
+      await settle();
+      expect(c.state, LearningAvailability.none);
+      await c.close();
+    });
+
+    test('cópia salva já é o estado inicial (síncrono)', () async {
+      when(() => repo.cachedAvailability()).thenReturn(geo);
+      final pending = Completer<Result<LearningAvailability>>();
+      when(() => repo.availability()).thenAnswer((_) => pending.future);
+      final c = LearningAvailabilityCubit(repo);
+      expect(c.state, geo);
+      pending.complete(const Success(LearningAvailability.none));
+      await settle();
+      expect(c.state, LearningAvailability.none);
+      await c.close();
+    });
+
+    test('demora além do limite: some (none) e não segura a tela', () async {
+      final pending = Completer<Result<LearningAvailability>>();
+      when(() => repo.availability()).thenAnswer((_) => pending.future);
+      final c = LearningAvailabilityCubit(
+        repo,
+        waitLimit: const Duration(milliseconds: 20),
+      );
+      expect(c.state, isNull);
+      await Future<void>.delayed(const Duration(milliseconds: 40));
+      expect(c.state, LearningAvailability.none);
+      pending.complete(const Success(geo));
+      await settle();
+      expect(c.state, geo);
+      await c.close();
+    });
+
+    test('várias telas ao mesmo tempo: uma só consulta', () async {
+      final pending = Completer<Result<LearningAvailability>>();
+      when(() => repo.availability()).thenAnswer((_) => pending.future);
+      final cubits = [
+        for (var i = 0; i < 3; i++) LearningAvailabilityCubit(repo),
+      ];
+      final store = LearningAvailabilityStore.of(repo);
+      final extra = store.fetch();
+      pending.complete(const Success(geo));
+      await settle();
+      expect(await extra, isA<Success<LearningAvailability>>());
+      for (final c in cubits) {
+        expect(c.state, geo);
+        await c.close();
+      }
+      verify(() => repo.availability()).called(1);
+    });
+
+    test('voltar à tela revalida no máximo 1x por intervalo', () async {
+      when(
+        () => repo.availability(),
+      ).thenAnswer((_) async => const Success(geo));
+      final c = LearningAvailabilityCubit(repo);
+      await settle();
+      for (var i = 0; i < 5; i++) {
+        clock = clock.add(const Duration(seconds: 5));
+        await c.load();
+      }
+      verify(() => repo.availability()).called(1);
+      clock = clock.add(LearningAvailabilityStore.minInterval);
+      await c.load();
+      verify(() => repo.availability()).called(1);
+      await c.close();
+    });
+
+    test(
+      'trocar de conta/objetivo (ou sair) não reaproveita a resposta',
+      () async {
+        var scope = 'u1|enem';
+        when(() => repo.availabilityScope()).thenAnswer((_) => scope);
+        when(
+          () => repo.availability(),
+        ).thenAnswer((_) async => const Success(geo));
+        final store = LearningAvailabilityStore.of(repo);
+        await store.fetch();
+        expect(store.peek(), geo);
+        scope = 'u2|enem';
+        expect(store.peek(), isNull);
+        when(
+          () => repo.availability(),
+        ).thenAnswer((_) async => const Success(LearningAvailability.none));
+        await store.fetch();
+        expect(store.peek(), LearningAvailability.none);
+        scope = '-|enem';
+        expect(store.peek(), isNull);
+        scope = 'u1|concursos';
+        expect(store.peek(), isNull);
+        scope = 'u1|enem';
+        expect(store.peek(), geo);
+        verify(() => repo.availability()).called(2);
+      },
+    );
   });
 
   group('mensagens de recusa do servidor', () {
