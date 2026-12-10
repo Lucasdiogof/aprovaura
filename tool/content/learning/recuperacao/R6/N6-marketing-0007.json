@@ -1,0 +1,54 @@
+{
+  "schema": "rec/1",
+  "lote": "R6",
+  "source_id": "N6-marketing-0007",
+  "acao": "nova",
+  "motivo": "Expansão de cobertura curricular por tópico.",
+  "ficha": {
+    "slug": "marketing-comunicacao-integrada-promocao",
+    "subject": "marketing",
+    "title": "Comunicação integrada de marketing e composto promocional",
+    "kind": "ficha",
+    "level": "intermediario",
+    "categories": [
+      "concurso"
+    ],
+    "catalog_node_id": "6aa7c511-0fc0-7add-eb5a-0413ba77a49b",
+    "body_md_arquivo": "N6-marketing-0007.md",
+    "references": [
+      {
+        "source": "OpenStax",
+        "citation": "Principles of Marketing, seção 13.1 — The Promotion Mix and Its Elements.",
+        "url": "https://openstax.org/books/principles-marketing/pages/13-1-the-promotion-mix-and-its-elements",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "parcial",
+          "metodo": "Consulta direta dos trechos pertinentes; redação e exemplo próprios.",
+          "nota": "Conferidos os elementos do composto promocional e a integração de mensagens."
+        }
+      }
+    ]
+  },
+  "procedencia": {
+    "origem": "nova",
+    "fundidas": [],
+    "etapa": "ia_rodada_1",
+    "autor": "ChatGPT"
+  },
+  "revisao": {
+    "estado": "rascunho",
+    "humana": false,
+    "humana_por": null,
+    "humana_em": null,
+    "pendencias": [
+      "Executar validação editorial completa e revisão independente de conteúdo, vínculo curricular, referências e originalidade; revisão humana antes da publicação."
+    ]
+  },
+  "log": [
+    {
+      "data": "2026-12-10",
+      "etapa": "ia_rodada_1",
+      "evento": "Redação didática original e consulta direta de referências institucionais."
+    }
+  ]
+}
