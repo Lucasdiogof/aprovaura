@@ -50,3 +50,11 @@ O `pack.py` lê o idle de `_frames/idle_base/` e a inclinação de `_frames/idle
 Os WebP de `lib/assets/mascot/aurudo2/` (cerca de 41 MB) também não são versionados. Sem eles, o lab abre normalmente, mas a coluna C mostra "clipe indisponível" até rodar o `pack.py`.
 
 `tool/aurudo2/_frames/` são renders intermediários e não devem ser commitados.
+
+## Fase 2: proposta D (Aurudo 3D articulado)
+
+Documento: [05-PROPOSTA_D_AURUDO_ARTICULADO.md](05-PROPOSTA_D_AURUDO_ARTICULADO.md). Os WebP de `lib/assets/mascot/aurudo2_d/` (~16 MB) também não são versionados: gere com os passos da seção 11 (Blender 5.3 + ffmpeg). Sem eles, a coluna D do lab mostra "clipe indisponível".
+
+## D2: fidelidade visual
+
+Documento: [06-D2_FIDELIDADE_VISUAL.md](06-D2_FIDELIDADE_VISUAL.md). Gerar: `blender -b --python tool/aurudo2/d/aurudo_model_d2.py -- aurudo_d2.blend logo.png` (dentro de `tool/aurudo2/d`), depois `MODEL=aurudo_d2 sh render_all.sh` e `python -I tool/aurudo2/d/pack_d.py --model d2`.

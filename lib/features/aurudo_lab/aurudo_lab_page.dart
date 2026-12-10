@@ -10,8 +10,8 @@ import 'package:aura/features/aurudo_reaction/presentation/aurudo_farm_hands_ani
 import 'package:aura/features/aurudo_reaction/presentation/aurudo_mascot_view.dart';
 import 'package:aura/shared/widgets/aura/aurudo_illustration.dart';
 
-/// Laboratório interno do Aurudo 2.0: compara o motor atual (A) com os clipes
-/// pré-renderizados do rig V3 (C) e mostra a demo integrada de onboarding.
+/// Laboratório interno do Aurudo 2.0: compara o motor atual (A), os clipes do
+/// rig V3 (C) e o Aurudo 3D articulado (D), e mostra a demo de interação.
 class AurudoLabPage extends StatelessWidget {
   const AurudoLabPage({super.key});
 
@@ -24,7 +24,7 @@ class AurudoLabPage extends StatelessWidget {
           title: const Text('Aurudo Lab'),
           bottom: const TabBar(
             tabs: [
-              Tab(text: 'Comparar A × C'),
+              Tab(text: 'Comparar A × C × D'),
               Tab(text: 'Entrada e interação'),
             ],
           ),
@@ -38,13 +38,14 @@ class AurudoLabPage extends StatelessWidget {
   }
 }
 
-enum _Action { idle, greet, correct, wrong, farm, farmStop, sequence }
+enum _Action { idle, greet, correct, special, wrong, farm, farmStop, sequence }
 
 extension on _Action {
   String get label => switch (this) {
     _Action.idle => 'Idle',
     _Action.greet => 'Aparição + aceno',
     _Action.correct => 'Acertou',
+    _Action.special => 'Conquista especial',
     _Action.wrong => 'Errou (acolhe)',
     _Action.farm => 'Farmar aura',
     _Action.farmStop => 'Parar farm',
@@ -64,6 +65,11 @@ class _CompareTab extends StatefulWidget {
 class _CompareTabState extends State<_CompareTab> {
   final _c = AurudoClipController();
   final _stats = AurudoPlayerStats();
+  final _d = AurudoClipController(
+    restClip: AurudoDClip.idle,
+    idleVariations: const [],
+  );
+  final _dStats = AurudoPlayerStats();
   final _fps = _FpsMeter();
   _Action _action = _Action.idle;
   int _replay = 0;
@@ -77,6 +83,7 @@ class _CompareTabState extends State<_CompareTab> {
   void initState() {
     super.initState();
     unawaited(precacheAurudoClips());
+    unawaited(precacheAurudoClips(AurudoDClip.all));
     _fps.start();
     _ui = Timer.periodic(const Duration(milliseconds: 500), (_) {
       if (mounted) setState(() {});
@@ -89,6 +96,7 @@ class _CompareTabState extends State<_CompareTab> {
     _fps.stop();
     timeDilation = 1;
     _c.dispose();
+    _d.dispose();
     super.dispose();
   }
 
@@ -100,16 +108,25 @@ class _CompareTabState extends State<_CompareTab> {
     switch (a) {
       case _Action.idle:
         _c.play(AurudoClip.idle);
+        _d.play(AurudoDClip.idle);
       case _Action.greet:
         _c.play(AurudoClip.greet);
+        _d.play(AurudoDClip.entrance);
       case _Action.correct:
         _c.play(AurudoClip.correct);
+        _d.play(AurudoDClip.celebrate);
+      case _Action.special:
+        _c.play(AurudoClip.correct);
+        _d.play(AurudoDClip.celebrateBig);
       case _Action.wrong:
         _c.play(AurudoClip.wrong);
+        _d.play(AurudoDClip.comfort);
       case _Action.farm:
         _c.play(AurudoClip.farmIn, then: [AurudoClip.farmLoop]);
+        _d.play(AurudoDClip.farmIn, then: [AurudoDClip.farmLoop]);
       case _Action.farmStop:
         _c.play(AurudoClip.farmOut);
+        _d.play(AurudoDClip.farmOut);
       case _Action.sequence:
         _c.play(
           AurudoClip.greet,
@@ -118,6 +135,16 @@ class _CompareTabState extends State<_CompareTab> {
             AurudoClip.wrong,
             AurudoClip.farmIn,
             AurudoClip.farmLoop,
+          ],
+        );
+        _d.play(
+          AurudoDClip.entrance,
+          then: [
+            AurudoDClip.celebrate,
+            AurudoDClip.comfort,
+            AurudoDClip.celebrateBig,
+            AurudoDClip.farmIn,
+            AurudoDClip.farmLoop,
           ],
         );
     }
@@ -131,7 +158,7 @@ class _CompareTabState extends State<_CompareTab> {
         pose: AurudoPose.neutral,
         size: _size,
       ),
-      _Action.correct => AurudoMascotView(
+      _Action.correct || _Action.special => AurudoMascotView(
         key: key,
         type: AurudoReactionType.great,
         size: _size,
@@ -198,8 +225,11 @@ class _CompareTabState extends State<_CompareTab> {
         'UI ${_fps.fps.toStringAsFixed(0)} fps · build ${_fps.buildMs.toStringAsFixed(1)} ms · '
         'raster ${_fps.rasterMs.toStringAsFixed(1)} ms\n'
         'C: ${_stats.clip} · espera ${_stats.avgDecodeMs.toStringAsFixed(2)} ms/quadro · '
-        'quadros ${_stats.framesShown} · pulados ${_stats.framesSkipped}'
-        '${_stats.lastError.isEmpty ? '' : '\nerro: ${_stats.lastError}'}';
+        'quadros ${_stats.framesShown} · pulados ${_stats.framesSkipped}\n'
+        'D: ${_dStats.clip} · espera ${_dStats.avgDecodeMs.toStringAsFixed(2)} ms/quadro · '
+        'quadros ${_dStats.framesShown} · pulados ${_dStats.framesSkipped}'
+        '${_stats.lastError.isEmpty ? '' : '\nerro C: ${_stats.lastError}'}'
+        '${_dStats.lastError.isEmpty ? '' : '\nerro D: ${_dStats.lastError}'}';
     return Column(
       children: [
         Expanded(
@@ -214,6 +244,11 @@ class _CompareTabState extends State<_CompareTab> {
                 'C · rig V3 pré-renderizado',
                 'WebP alfa 60 fps, fila + fade 100 ms',
                 AurudoClipPlayer(controller: _c, size: _size, stats: _stats),
+              ),
+              _panel(
+                'D · Aurudo 3D articulado',
+                'Blender, rig completo, 60 fps',
+                AurudoClipPlayer(controller: _d, size: _size, stats: _dStats),
               ),
             ],
           ),
@@ -246,6 +281,7 @@ class _CompareTabState extends State<_CompareTab> {
                       onPressed: () {
                         setState(() => _paused = !_paused);
                         _c.setPaused(_paused);
+                        _d.setPaused(_paused);
                       },
                     ),
                     IconButton(
@@ -256,7 +292,10 @@ class _CompareTabState extends State<_CompareTab> {
                     const Text('Loop'),
                     Switch(
                       value: _c.repeat,
-                      onChanged: (v) => setState(() => _c.repeat = v),
+                      onChanged: (v) => setState(() {
+                        _c.repeat = v;
+                        _d.repeat = v;
+                      }),
                     ),
                     const Spacer(),
                     SegmentedButton<_Bg>(

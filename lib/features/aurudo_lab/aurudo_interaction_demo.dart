@@ -89,8 +89,16 @@ class _AurudoInteractionDemoState extends State<AurudoInteractionDemo>
     with SingleTickerProviderStateMixin {
   static const _ink = Color(0xFF2E1065);
 
-  final _c = AurudoClipController();
+  final _cc = AurudoClipController();
+  final _dc = AurudoClipController(
+    restClip: AurudoDClip.idle,
+    idleVariations: const [],
+  );
   final _stats = AurudoPlayerStats();
+
+  /// Proposta D: o próprio clipe faz a entrada (caminha até o lugar).
+  bool _useD = false;
+  AurudoClipController get _c => _useD ? _dc : _cc;
   late final AnimationController _enter = AnimationController(
     vsync: this,
     duration: const Duration(milliseconds: 750),
@@ -103,13 +111,15 @@ class _AurudoInteractionDemoState extends State<AurudoInteractionDemo>
   void initState() {
     super.initState();
     unawaited(precacheAurudoClips());
+    unawaited(precacheAurudoClips(AurudoDClip.all));
     _appear(AurudoEntrance.below);
   }
 
   @override
   void dispose() {
     _enter.dispose();
-    _c.dispose();
+    _cc.dispose();
+    _dc.dispose();
     super.dispose();
   }
 
@@ -118,6 +128,11 @@ class _AurudoInteractionDemoState extends State<AurudoInteractionDemo>
       _kind = kind;
       _picked = null;
     });
+    if (_useD) {
+      _enter.value = 1;
+      _c.play(AurudoDClip.entrance);
+      return;
+    }
     _enter.forward(from: 0);
     // O aceno começa enquanto ainda assenta: a ação se sobrepõe à entrada.
     _c.play(AurudoClip.greet);
@@ -125,6 +140,20 @@ class _AurudoInteractionDemoState extends State<AurudoInteractionDemo>
 
   void _answer(int i) {
     setState(() => _picked = i);
+    if (_useD) {
+      _streak = i == 2 ? _streak + 1 : 0;
+      if (i != 2) {
+        _c.play(AurudoDClip.comfort);
+      } else if (_streak >= 3) {
+        _c.play(
+          AurudoDClip.celebrateBig,
+          then: [AurudoDClip.farmIn, AurudoDClip.farmLoop],
+        );
+      } else {
+        _c.play(AurudoDClip.celebrate);
+      }
+      return;
+    }
     if (i == 2) {
       _streak++;
       _c.play(
@@ -144,6 +173,7 @@ class _AurudoInteractionDemoState extends State<AurudoInteractionDemo>
         animation: _enter,
         kind: _kind,
         child: AurudoClipPlayer(
+          key: ValueKey(_useD),
           controller: _c,
           stats: _stats,
           size: box.maxHeight.clamp(120.0, 260.0),
@@ -170,7 +200,22 @@ class _AurudoInteractionDemoState extends State<AurudoInteractionDemo>
                   (AurudoEntrance.side, 'Entra pela lateral'),
                   (AurudoEntrance.surprise, 'Surge de surpresa'),
                 ])
-                  ActionChip(label: Text(label), onPressed: () => _appear(k)),
+                  if (!_useD || k == AurudoEntrance.below)
+                    ActionChip(
+                      label: Text(_useD ? 'Entra caminhando' : label),
+                      onPressed: () => _appear(k),
+                    ),
+                FilterChip(
+                  label: const Text('Proposta D'),
+                  selected: _useD,
+                  onSelected: (v) {
+                    setState(() {
+                      _useD = v;
+                      _streak = 0;
+                    });
+                    _appear(_kind);
+                  },
+                ),
               ],
             ),
           ),

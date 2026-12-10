@@ -11,12 +11,24 @@ import 'package:material_ui/material_ui.dart';
 /// Todos os clipes começam e terminam na mesma pose de repouso; por isso um
 /// fade curto basta para emendar qualquer um em qualquer outro.
 class AurudoClip {
-  const AurudoClip(this.name, {this.loop = false});
+  const AurudoClip(
+    this.name, {
+    this.loop = false,
+    this.set = 'aurudo2',
+    this.rest = const Rect.fromLTRB(0.032, 0.135, 0.948, 0.985),
+  });
 
   final String name;
   final bool loop;
 
-  String get asset => 'lib/assets/mascot/aurudo2/$name.webp';
+  /// Pasta em lib/assets/mascot/ (aurudo2 = proposta C, aurudo2_d = proposta D).
+  final String set;
+
+  /// Contorno da pose de repouso no quadro (frações), medido no pack; o widget
+  /// enquadra essa pose e o salto ou os braços erguidos podem sair da caixa.
+  final Rect rest;
+
+  String get asset => 'lib/assets/mascot/$set/$name.webp';
 
   static const idle = AurudoClip('idle', loop: true);
   static const idleLook = AurudoClip('idle_look');
@@ -44,13 +56,56 @@ class AurudoClip {
   ];
 }
 
+/// Clipes da proposta D: Aurudo 3D articulado (Blender), renderizado a 60 fps.
+///
+/// O idle já varia sozinho (respiração, peso, olhar, piscadas) em 6 s de loop.
+class AurudoDClip {
+  static const _set = 'aurudo2_d';
+  static const _rest = Rect.fromLTRB(0.236, 0.261, 0.778, 0.808);
+
+  static const idle = AurudoClip('idle', loop: true, set: _set, rest: _rest);
+  static const entrance = AurudoClip('entrance', set: _set, rest: _rest);
+  static const celebrate = AurudoClip('celebrate', set: _set, rest: _rest);
+  static const celebrateBig = AurudoClip(
+    'celebrate_big',
+    set: _set,
+    rest: _rest,
+  );
+  static const comfort = AurudoClip('comfort', set: _set, rest: _rest);
+  static const farmIn = AurudoClip('farm_in', set: _set, rest: _rest);
+  static const farmLoop = AurudoClip(
+    'farm_loop',
+    loop: true,
+    set: _set,
+    rest: _rest,
+  );
+  static const farmOut = AurudoClip('farm_out', set: _set, rest: _rest);
+
+  static const all = [
+    idle,
+    entrance,
+    celebrate,
+    celebrateBig,
+    comfort,
+    farmIn,
+    farmLoop,
+    farmOut,
+  ];
+}
+
 /// Comandos para um [AurudoClipPlayer]: fila de clipes, velocidade, pausa e cues.
 ///
 /// Quando a fila acaba e o último clipe não é loop, volta para [restClip].
 class AurudoClipController extends ChangeNotifier {
-  AurudoClipController({this.restClip = AurudoClip.idle});
+  AurudoClipController({
+    this.restClip = AurudoClip.idle,
+    this.idleVariations = AurudoClip.idleVariations,
+  });
 
   final AurudoClip restClip;
+
+  /// Sorteadas entre loops de [restClip]; vazia para um idle que já varia sozinho.
+  final List<AurudoClip> idleVariations;
   final List<_Request> _queue = [];
   double speed = 1;
   bool paused = false;
@@ -237,7 +292,7 @@ class _AurudoClipPlayerState extends State<AurudoClipPlayer>
       old?.dispose();
     }
     // Interromper uma variação do idle (cabeça fora do repouso) pede um fade um pouco maior.
-    final interrupting = AurudoClip.idleVariations.contains(_req?.clip);
+    final interrupting = widget.controller.idleVariations.contains(_req?.clip);
     _fadeDuration = interrupting && !_reachedEnd
         ? const Duration(milliseconds: 180)
         : widget.controller.crossfade;
@@ -291,10 +346,11 @@ class _AurudoClipPlayerState extends State<AurudoClipPlayer>
           return;
         }
         if (req.clip == c.restClip &&
+            c.idleVariations.isNotEmpty &&
             ++_restLoops >= 2 &&
             _rng.nextDouble() < 0.5) {
           _restLoops = 0;
-          const v = AurudoClip.idleVariations;
+          final v = c.idleVariations;
           unawaited(_start(_Request(v[_rng.nextInt(v.length)], const {})));
           return;
         }
@@ -390,20 +446,25 @@ class _AurudoClipPlayerState extends State<AurudoClipPlayer>
   Widget build(BuildContext context) {
     return SizedBox.square(
       dimension: widget.size,
-      child: CustomPaint(painter: _FramePainter(_image, _fadeFrom, _fade)),
+      child: CustomPaint(
+        painter: _FramePainter(
+          _image,
+          _fadeFrom,
+          _fade,
+          _req?.clip.rest ?? widget.controller.restClip.rest,
+        ),
+      ),
     );
   }
 }
 
 class _FramePainter extends CustomPainter {
-  _FramePainter(this.image, this.fadeFrom, this.fade);
+  _FramePainter(this.image, this.fadeFrom, this.fade, this._rest);
 
   final ui.Image? image;
   final ui.Image? fadeFrom;
   final double fade;
-
-  /// Contorno da pose de repouso no quadro (frações), medido no pack.
-  static const _rest = Rect.fromLTRB(0.032, 0.135, 0.948, 0.985);
+  final Rect _rest;
 
   void _draw(Canvas canvas, Size size, ui.Image img, double opacity) {
     final w = img.width.toDouble(), h = img.height.toDouble();
@@ -445,5 +506,8 @@ class _FramePainter extends CustomPainter {
 
   @override
   bool shouldRepaint(_FramePainter old) =>
-      old.image != image || old.fadeFrom != fadeFrom || old.fade != fade;
+      old.image != image ||
+      old.fadeFrom != fadeFrom ||
+      old.fade != fade ||
+      old._rest != _rest;
 }
