@@ -1,0 +1,54 @@
+{
+  "schema": "rec/1",
+  "lote": "R6",
+  "source_id": "N6-marketing-0001",
+  "acao": "nova",
+  "motivo": "Cobertura de matéria sem teoria no inventário recuperado.",
+  "ficha": {
+    "slug": "marketing-segmentacao-publico-alvo-posicionamento",
+    "subject": "marketing",
+    "title": "Segmentação, público-alvo e posicionamento",
+    "kind": "ficha",
+    "level": "intermediario",
+    "categories": [
+      "concurso"
+    ],
+    "catalog_node_id": "e30a95d6-8c60-ded6-d0a6-bb9e1b9bf3c0",
+    "body_md_arquivo": "N6-marketing-0001.md",
+    "references": [
+      {
+        "source": "U.S. Small Business Administration",
+        "citation": "Plan your business — Market research and competitive analysis; Customer segments; Value proposition.",
+        "url": "https://www.sba.gov/counseling/plan-your-business/",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "verificada",
+          "metodo": "Leitura das seções pertinentes",
+          "nota": "Confere análise de mercado, segmentação de clientes e proposta de valor; a explicação do modelo STP e o exemplo são redação didática própria."
+        }
+      }
+    ]
+  },
+  "procedencia": {
+    "origem": "nova",
+    "fundidas": [],
+    "etapa": "ia_rodada_1",
+    "autor": "ChatGPT"
+  },
+  "revisao": {
+    "estado": "rascunho",
+    "humana": false,
+    "humana_por": null,
+    "humana_em": null,
+    "pendencias": [
+      "Revisão independente e humana; executar validação e build editorial."
+    ]
+  },
+  "log": [
+    {
+      "data": "2026-12-10",
+      "etapa": "ia_rodada_1",
+      "evento": "Conteúdo original e consulta bibliográfica institucional."
+    }
+  ]
+}
