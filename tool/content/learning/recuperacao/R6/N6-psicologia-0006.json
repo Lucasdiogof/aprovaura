@@ -1,0 +1,54 @@
+{
+  "schema": "rec/1",
+  "lote": "R6",
+  "source_id": "N6-psicologia-0006",
+  "acao": "nova",
+  "motivo": "Expansão de cobertura curricular.",
+  "ficha": {
+    "slug": "psicologia-biopsicologia-neuronios-sinapses",
+    "subject": "psicologia",
+    "title": "Neurônios, glia e comunicação sináptica",
+    "kind": "ficha",
+    "level": "intermediario",
+    "categories": [
+      "concurso"
+    ],
+    "catalog_node_id": "247aa6ef-133c-be78-8d93-38439b3644d0",
+    "body_md_arquivo": "N6-psicologia-0006.md",
+    "references": [
+      {
+        "source": "OpenStax",
+        "citation": "Psychology 2e, seção 3.2 — Cells of the Nervous System.",
+        "url": "https://openstax.org/books/psychology-2e/pages/3-2-cells-of-the-nervous-system",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "parcial",
+          "metodo": "Consulta direta de seção pertinente; sem transcrição.",
+          "nota": "Consulta direta sobre estrutura neuronal, mielina e comunicação entre células. Exemplo e explicação elaborados de forma independente."
+        }
+      }
+    ]
+  },
+  "procedencia": {
+    "origem": "nova",
+    "fundidas": [],
+    "etapa": "ia_rodada_1",
+    "autor": "ChatGPT"
+  },
+  "revisao": {
+    "estado": "rascunho",
+    "humana": false,
+    "humana_por": null,
+    "humana_em": null,
+    "pendencias": [
+      "Validação editorial completa; revisão independente de conteúdo, vínculo e referências; verificar licenciamento e obter revisão humana antes da publicação."
+    ]
+  },
+  "log": [
+    {
+      "data": "2026-12-10",
+      "etapa": "ia_rodada_1",
+      "evento": "Redação original, exemplo próprio e consulta bibliográfica."
+    }
+  ]
+}
