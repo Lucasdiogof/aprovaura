@@ -1,0 +1,65 @@
+# Importação de fichas e trilhas (ensaio em Postgres descartável)
+
+Ensaio feito em 10/12 com a migration atual `20270110000100_learning_theory_tracks.sql` (PT409/PT422, `track_completion`, `get_learning_availability`),
+container exclusivo `pgtest_import3` (postgres:17-alpine, porta 54413, removido ao fim), 998 `catalog_nodes` do cache. Nada remoto foi tocado.
+
+## Comandos
+
+```
+cd supabase/tests/local
+docker run -d --name pgtest_import3 -e POSTGRES_PASSWORD=pg -p 54413:5432 postgres:17-alpine
+PGTEST_CONTAINER=pgtest_import3 python run_migrations.py          # esqueleto + todas as migrations (93 OK)
+# catalog_nodes: INSERT dos 998 nos de tool/content/learning/out/catalog_nodes_cache.json (o mesmo que perf_learning_seed.py --seed usa)
+cd ../../../tool/content/learning
+export LEARN_DB_URL=postgresql://postgres:pg@localhost:54413/postgres   # so localhost; a URL nunca e impressa
+python import_theory.py --input out/theory_seed_final.json        # validacao do seed, sem banco
+python apply_to_db.py                                              # dry-run contra o banco (executa tudo e faz ROLLBACK)
+python apply_to_db.py --apply                                      # COMMIT
+LEARN_DB_URL=... python test_apply_to_db.py                        # teste automatizado (banco recem-montado)
+docker rm -f pgtest_import3
+```
+
+Entradas: `out/theory_seed_final.json` (fichas) e `trails/out/tracks_seed.json` (trilhas); `--sheets X.json` / `--tracks Y.json` substituem.
+
+## Resultados
+
+| Verificação | Resultado |
+|---|---|
+| `import_theory.py` no seed final | 70 fichas, 36 matérias, 122 min de leitura, 0 erros |
+| Dry-run no banco | 70 fichas novas, 14 trilhas novas, 187 etapas; rollback (nada gravado) |
+| `--apply` | 70 fichas, 14 trilhas, 187 etapas, 35 vínculos etapa-ficha, 409 etapa-nó, 374 traduções de etapa, 28 de trilha, 49 categorias |
+| Estado após importar | 0 fichas publicadas, todas `revisada_ia`, `requires_human_review=false`, `content_version=1`; 14 trilhas `rascunho`, 0 publicadas; nenhuma `aprovada` |
+| Reaplicar 2x | contagens e hashes (ids de ficha, conteúdo, etapas, vínculos, nós) idênticos; sem duplicatas |
+
+Observação de idempotência: o upsert sempre grava, então `updated_at` (fichas e trilhas) avança a cada reimportação mesmo sem mudança de conteúdo.
+`content_version` só sobe quando o `body_md` muda (inclusive ao reverter o texto: 1 -> 2 -> 3). Não afeta ids nem progresso.
+
+## Preservação de progresso (usuário de teste)
+
+Usuário com ficha lida, favorito, matrícula, etapa com teoria concluída e outra etapa concluída, em trilha e fichas publicadas pelo "admin":
+- Reimportar o mesmo seed: progresso (leitura, favoritos, matrícula, etapas) e `get_learning_track` idênticos; publicação e status mantidos.
+- Reimportar com uma ficha alterada e outra removida do seed: a alterada sobe `content_version` (1 -> 2) e mantém o progresso do aluno
+  (a linha de progresso continua com `content_version=1`; o app/RPC não a invalida); a removida **permanece no banco, publicada, ligada à etapa e com progresso**.
+- `review_state`, `requires_human_review`, `published` e `status` da trilha só são enviados em registro novo: `aprovada`/publicada definida pelo admin sobrevive à reimportação (verificado).
+
+## Fichas removidas do seed
+
+O importador **nunca apaga nem despublica**. Fichas/trilhas fora do seed são apenas listadas ao fim da execução ("fora do seed ..."); para tirar do ar
+use o admin (`admin_set_theory_review(ids, 'rascunho')` despublica; trilha: `status='aposentada'`/`published=false`). Apagar só sem progresso/favoritos
+(as FKs de progresso são `on delete cascade`, então um `delete` manual apagaria o progresso dos alunos).
+
+## Trilha que cita ficha fora do seed final
+
+O seed de trilhas cita 107 fichas distintas: 34 estão no seed final (35 vínculos), 73 só no seed completo (`out/theory_seed.json`, 260 fichas) e 0 em lugar nenhum.
+- Slug da ficha ausente do banco: ignorado em silêncio pela RPC (sem erro nem aviso do banco). O resumo do importador mostra o total de "vínculos sem ficha importada" (73).
+- Resultado coerente: a etapa fica sem teoria (`sheet_slugs=[]`, `sheets_total=0`) e a teoria é dispensada e só a prática conta; `get_learning_track` não quebra, o progresso do usuário
+  na etapa é preservado (testado com `INEXISTENTE-999`). Cada reimportação refaz os vínculos da etapa, então importar a ficha depois a liga sozinha.
+- Correção feita: ficha que já está no banco mas saiu do seed final (e do seed completo) não perde mais o vínculo; o importador resolve `source_id -> slug` também pelo banco.
+- Etapa sem fichas publicadas (ou sem ficha vinculada): `record_track_step_progress('theory_done')` passa sem leitura (exige ler só as publicadas); decidir se as 73 fichas pendentes entram antes de publicar as trilhas.
+
+## Riscos
+
+- Rodar no banco real só com aprovação do dono; fazer dry-run antes (`LEARN_DB_URL` de produção nunca neste ensaio).
+- Alterar `body_md` de ficha publicada sobe a versão e muda o texto na hora, sem nova revisão.
+- `updated_at` não indica mudança real de conteúdo.
+- Remoção de posição de etapa no seed apaga a etapa e seu progresso (marco de matrícula já gravado é preservado); reordenar posições troca o significado dos ids.

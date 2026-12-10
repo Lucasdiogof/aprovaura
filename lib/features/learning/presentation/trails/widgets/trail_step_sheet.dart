@@ -1,0 +1,305 @@
+import 'dart:async';
+
+import 'package:flutter/semantics.dart';
+import 'package:material_ui/material_ui.dart' hide StepState;
+import 'package:aura/core/l10n/app_language.dart';
+import 'package:aura/core/theme/app_colors.dart';
+import 'package:aura/core/theme/app_spacing.dart';
+import 'package:aura/features/learning/domain/entities/learning_track.dart';
+import 'package:aura/features/learning/l10n/trails_strings.dart';
+import 'package:aura/features/learning/presentation/trails/widgets/trail_detail_view.dart';
+import 'package:aura/features/learning/presentation/widgets/learning_focus_ring.dart';
+import 'package:aura/shared/widgets/app_button.dart';
+import 'package:aura/shared/widgets/app_sheet_frame.dart';
+
+/// Registra um marco ('theory_done' | 'practice_done'); devolve a etapa
+/// atualizada ou null se falhou.
+typedef RecordStepEvent =
+    Future<TrackStep?> Function(String stepId, String event);
+
+Future<void> showTrailStepSheet(
+  BuildContext context, {
+  required TrackStep step,
+  required AppLanguage language,
+  required ValueChanged<String> onOpenSheet,
+  required void Function(List<String> nodeIds, String stepId) onPractice,
+  required RecordStepEvent onRecord,
+  String? Function()? failureText,
+}) {
+  return AppSheetFrame.show(
+    context,
+    (_) => TrailStepSheetContent(
+      step: step,
+      language: language,
+      onOpenSheet: onOpenSheet,
+      onPractice: onPractice,
+      onRecord: onRecord,
+      failureText: failureText,
+    ),
+  );
+}
+
+class TrailStepSheetContent extends StatefulWidget {
+  const TrailStepSheetContent({
+    required this.step,
+    required this.language,
+    required this.onOpenSheet,
+    required this.onPractice,
+    required this.onRecord,
+    this.failureText,
+    super.key,
+  });
+
+  final TrackStep step;
+  final AppLanguage language;
+  final ValueChanged<String> onOpenSheet;
+  final void Function(List<String> nodeIds, String stepId) onPractice;
+  final RecordStepEvent onRecord;
+
+  /// Texto da recusa quando [onRecord] falha; null = mensagem genérica.
+  final String? Function()? failureText;
+
+  @override
+  State<TrailStepSheetContent> createState() => _TrailStepSheetContentState();
+}
+
+class _TrailStepSheetContentState extends State<TrailStepSheetContent> {
+  late TrackStep _step = widget.step;
+  bool _busy = false;
+  String? _error;
+
+  Future<void> _mark(String event) async {
+    setState(() {
+      _busy = true;
+      _error = null;
+    });
+    final updated = await widget.onRecord(_step.id, event);
+    if (!mounted) return;
+    setState(() {
+      _busy = false;
+      _error = updated == null
+          ? widget.failureText?.call() ??
+                TrailsStrings(widget.language).actionFailed
+          : null;
+      if (updated != null) _step = updated;
+    });
+    // O botão de marcar some quando dá certo: anuncia o novo estado.
+    if (updated != null) {
+      final t = TrailsStrings(widget.language);
+      unawaited(
+        SemanticsService.sendAnnouncement(
+          View.of(context),
+          event == 'theory_done'
+              ? t.theoryDone
+              : '${t.practiceDone}. ${t.stepNumber(updated.position)}: '
+                    '${t.stateLabel(updated.state)}',
+          Directionality.of(context),
+        ),
+      );
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final t = TrailsStrings(widget.language);
+    final colors = context.colors;
+    final s = _step;
+    final locked = s.state == StepState.locked;
+    final label = Theme.of(context).textTheme.titleSmall?.copyWith(
+      fontWeight: FontWeight.w700,
+      color: colors.textPrimary,
+    );
+
+    final children = <Widget>[
+      Row(
+        children: [
+          Icon(stepKindIcon(s.kind), color: colors.primary),
+          const SizedBox(width: AppSpacing.sm),
+          Expanded(
+            child: Text(
+              '${t.stepNumber(s.position)} · ${t.kindLabel(s.kind)}',
+              style: TextStyle(color: colors.textSecondary),
+            ),
+          ),
+        ],
+      ),
+      const SizedBox(height: AppSpacing.sm),
+      Semantics(
+        header: true,
+        child: Text(
+          s.title,
+          style: Theme.of(context).textTheme.titleLarge?.copyWith(
+            fontWeight: FontWeight.w800,
+            color: colors.textPrimary,
+          ),
+        ),
+      ),
+      if (s.objective != null && s.objective!.isNotEmpty) ...[
+        const SizedBox(height: AppSpacing.xs),
+        Text(s.objective!, style: TextStyle(color: colors.textSecondary)),
+      ],
+      if (locked) ...[
+        const SizedBox(height: AppSpacing.lg),
+        TrailStatusLine(
+          icon: Icons.lock_outline,
+          iconColor: colors.warning,
+          text: t.lockedNotice,
+        ),
+      ] else ...[
+        if (s.hasTheory) ...[
+          const SizedBox(height: AppSpacing.xl),
+          Semantics(header: true, child: Text(t.theorySection, style: label)),
+          const SizedBox(height: AppSpacing.sm),
+          for (var i = 0; i < s.sheetSlugs.length; i++)
+            Padding(
+              padding: const EdgeInsets.only(bottom: AppSpacing.sm),
+              child: _SheetAction(
+                icon: Icons.menu_book_outlined,
+                label: t.readSheet(i, s.sheetSlugs.length),
+                onTap: () => widget.onOpenSheet(s.sheetSlugs[i]),
+              ),
+            ),
+          if (s.theoryDone)
+            TrailStatusLine(
+              icon: Icons.check_circle,
+              iconColor: colors.success,
+              text: t.theoryDone,
+            )
+          else
+            _SheetAction(
+              icon: Icons.task_alt,
+              label: t.markTheoryDone,
+              onTap: _busy ? null : () => _mark('theory_done'),
+            ),
+        ] else if (s.kind == StepKind.theory) ...[
+          const SizedBox(height: AppSpacing.lg),
+          Text(t.noSheets, style: TextStyle(color: colors.textSecondary)),
+        ],
+        if (s.hasPractice) ...[
+          const SizedBox(height: AppSpacing.xl),
+          Semantics(header: true, child: Text(t.practiceSection, style: label)),
+          const SizedBox(height: AppSpacing.sm),
+          if (s.practiceUnavailable)
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Icon(Icons.info_outline, size: 20, color: colors.warning),
+                const SizedBox(width: AppSpacing.sm),
+                Expanded(child: Text(t.noQuestions)),
+              ],
+            )
+          else ...[
+            Text(
+              t.answered(
+                s.practiceAnswered,
+                s.practiceAvailable < s.practiceTarget
+                    ? s.practiceAvailable
+                    : s.practiceTarget,
+              ),
+              style: TextStyle(color: colors.textPrimary),
+            ),
+            if (s.practiceAvailable < s.practiceTarget) ...[
+              const SizedBox(height: AppSpacing.xs),
+              Text(
+                t.fewQuestions(s.practiceAvailable, s.practiceTarget),
+                style: TextStyle(color: colors.textSecondary),
+              ),
+            ],
+            const SizedBox(height: AppSpacing.md),
+            AppButton(
+              label: _practiceDone(s) ? t.practiceAgain : t.practice,
+              onPressed: () => widget.onPractice(s.nodeIds, s.id),
+            ),
+            if (_practiceDone(s) && s.state != StepState.completed) ...[
+              const SizedBox(height: AppSpacing.sm),
+              _SheetAction(
+                icon: Icons.task_alt,
+                label: t.practiceDone,
+                onTap: _busy ? null : () => _mark('practice_done'),
+              ),
+            ],
+          ],
+        ],
+      ],
+      if (_busy) ...[
+        const SizedBox(height: AppSpacing.md),
+        const LinearProgressIndicator(),
+      ],
+      if (_error != null) ...[
+        const SizedBox(height: AppSpacing.md),
+        Semantics(
+          liveRegion: true,
+          child: Text(_error!, style: TextStyle(color: colors.error)),
+        ),
+      ],
+    ];
+
+    return SingleChildScrollView(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: children,
+      ),
+    );
+  }
+
+  bool _practiceDone(TrackStep s) =>
+      s.practiceAvailable > 0 &&
+      s.practiceAnswered >=
+          (s.practiceAvailable < s.practiceTarget
+              ? s.practiceAvailable
+              : s.practiceTarget);
+}
+
+class _SheetAction extends StatelessWidget {
+  const _SheetAction({required this.icon, required this.label, this.onTap});
+
+  final IconData icon;
+  final String label;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = context.colors;
+    return Semantics(
+      button: true,
+      excludeSemantics: true,
+      label: label,
+      enabled: onTap != null,
+      onTap: onTap,
+      child: LearningFocusRing(
+        child: Material(
+          color: colors.surface,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(AppRadius.md),
+            side: BorderSide(color: colors.border),
+          ),
+          child: InkWell(
+            borderRadius: BorderRadius.circular(AppRadius.md),
+            onTap: onTap,
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(minHeight: 48),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: AppSpacing.lg,
+                  vertical: AppSpacing.sm,
+                ),
+                child: Row(
+                  children: [
+                    Icon(icon, size: 20, color: colors.primary),
+                    const SizedBox(width: AppSpacing.md),
+                    Expanded(
+                      child: Text(
+                        label,
+                        style: TextStyle(color: colors.textPrimary),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}

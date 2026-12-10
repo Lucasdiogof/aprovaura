@@ -14,6 +14,12 @@ import 'package:aura/features/catalog/presentation/mapped_activities.dart';
 import 'package:aura/features/catalog/presentation/widgets/catalog_leaf_tile.dart';
 import 'package:aura/features/catalog/presentation/widgets/catalog_node_tile.dart';
 import 'package:aura/features/catalog/presentation/widgets/difficulty_selector.dart';
+import 'package:aura/features/learning/domain/entities/learning_track.dart'
+    show LearningAvailability;
+import 'package:aura/features/learning/domain/repositories/learning_repository.dart';
+import 'package:aura/features/learning/presentation/cubit/learning_availability_cubit.dart';
+import 'package:aura/features/learning/presentation/trails/pages/trails_pages.dart';
+import 'package:aura/features/learning/presentation/widgets/subject_sections.dart';
 import 'package:aura/features/progress/domain/repositories/progress_repository.dart';
 import 'package:aura/features/questions/domain/entities/question_difficulty.dart';
 import 'package:aura/features/questions/presentation/widgets/multiple_choice_view.dart';
@@ -50,6 +56,8 @@ class CatalogListPage extends StatefulWidget {
 }
 
 class _CatalogListPageState extends State<CatalogListPage> with RouteAware {
+  SubjectSection _section = SubjectSection.questions;
+
   late final _cubit = CatalogCubit(
     sl<CatalogRepository>(),
     sl<ProgressRepository>(),
@@ -58,6 +66,12 @@ class _CatalogListPageState extends State<CatalogListPage> with RouteAware {
     difficulty: widget.difficulty,
     monitor: sl<ConnectionMonitor>(),
   );
+
+  /// Só na raiz da matéria: decide quais abas existem.
+  late final _availability =
+      widget.parentId == null && sl.isRegistered<LearningRepository>()
+      ? LearningAvailabilityCubit(sl<LearningRepository>())
+      : null;
 
   @override
   void didChangeDependencies() {
@@ -70,6 +84,7 @@ class _CatalogListPageState extends State<CatalogListPage> with RouteAware {
   void dispose() {
     appRouteObserver.unsubscribe(this);
     _cubit.close();
+    _availability?.close();
     super.dispose();
   }
 
@@ -77,10 +92,25 @@ class _CatalogListPageState extends State<CatalogListPage> with RouteAware {
   // sub-topic list) is popped back to this one — refreshes the progress
   // bars without a CatalogLoading flash.
   @override
-  void didPopNext() => _cubit.refresh();
+  void didPopNext() {
+    _cubit.refresh();
+    // Conteúdo pode ter sido publicado/despublicado enquanto estava fora.
+    _availability?.load();
+  }
 
   @override
   Widget build(BuildContext context) {
+    final availability = _availability;
+    if (availability == null) return _page(const [SubjectSection.questions]);
+    return BlocBuilder<LearningAvailabilityCubit, LearningAvailability>(
+      bloc: availability,
+      builder: (_, a) => _page(subjectSectionsFor(a, widget.subject.key)),
+    );
+  }
+
+  Widget _page(List<SubjectSection> sections) {
+    // A aba selecionada sumiu (servidor despublicou): volta para Questões.
+    if (!sections.contains(_section)) _section = SubjectSection.questions;
     return BlocProvider.value(
       value: _cubit,
       child: Scaffold(
@@ -91,8 +121,21 @@ class _CatalogListPageState extends State<CatalogListPage> with RouteAware {
               title: widget.title,
               subtitle: widget.subtitle,
               showBackButton: true,
+              trailing: widget.parentId == null
+                  ? null
+                  : TopicTheoryButton(
+                      catalogNodeId: widget.parentId!,
+                      subject: widget.subject.key,
+                    ),
             ),
             if (widget.parentId == null)
+              SubjectSectionTabs(
+                selected: _section,
+                sections: sections,
+                accentColor: widget.subject.accentColor,
+                onChanged: (s) => setState(() => _section = s),
+              ),
+            if (widget.parentId == null && _section == SubjectSection.questions)
               BlocBuilder<CatalogCubit, CatalogState>(
                 builder: (context, _) => Padding(
                   padding: const EdgeInsets.only(top: 4, bottom: 8),
@@ -105,75 +148,90 @@ class _CatalogListPageState extends State<CatalogListPage> with RouteAware {
                 ),
               ),
             Expanded(
-              child: BlocBuilder<CatalogCubit, CatalogState>(
-                builder: (context, state) => switch (state) {
-                  CatalogLoading() => const Center(
-                    child: AppAuraLoader.medium(),
-                  ),
-                  CatalogError(:final message, :final isConnection) =>
-                    _ErrorView(message: message, isConnection: isConnection),
-                  CatalogLoaded(nodes: final nodes) when nodes.isEmpty =>
-                    widget.parentId == null
-                        ? (context.read<CatalogCubit>().difficulty == null
-                              ? const _ComingSoonView()
-                              : const _DifficultyEmptyView())
-                        : MultipleChoiceView(
-                            catalogNodeId: widget.parentId!,
-                            difficulty: context.read<CatalogCubit>().difficulty,
-                            onEmpty: (_) => const _ComingSoonView(),
+              child:
+                  widget.parentId == null &&
+                      _section != SubjectSection.questions
+                  ? (_section == SubjectSection.theory
+                        ? SubjectTheoryTab(subject: widget.subject.key)
+                        : TrailsTab(subject: widget.subject.key))
+                  : BlocBuilder<CatalogCubit, CatalogState>(
+                      builder: (context, state) => switch (state) {
+                        CatalogLoading() => const Center(
+                          child: AppAuraLoader.medium(),
+                        ),
+                        CatalogError(:final message, :final isConnection) =>
+                          _ErrorView(
+                            message: message,
+                            isConnection: isConnection,
                           ),
-                  CatalogLoaded(
-                    :final nodes,
-                    :final progressByNodeId,
-                    :final offlineMessage,
-                  ) =>
-                    ListView.separated(
-                      padding: const EdgeInsets.all(24),
-                      itemCount:
-                          nodes.length + (offlineMessage == null ? 0 : 1),
-                      separatorBuilder: (_, _) => const SizedBox(height: 12),
-                      itemBuilder: (context, rawIndex) {
-                        if (offlineMessage != null && rawIndex == 0) {
-                          return _SavedContentBanner(message: offlineMessage);
-                        }
-                        final index = offlineMessage == null
-                            ? rawIndex
-                            : rawIndex - 1;
-                        final node = nodes[index];
-                        final activityBuilder = mappedActivities[node.id];
-                        void onTap() => Navigator.of(context).push(
-                          MaterialPageRoute<void>(
-                            builder: activityBuilder != null
-                                ? (context) => activityBuilder(context, node.id)
-                                : (_) => CatalogListPage(
-                                    subject: widget.subject,
-                                    title: node.title,
-                                    subtitle: node.description,
-                                    parentId: node.id,
-                                    difficulty: context
-                                        .read<CatalogCubit>()
-                                        .difficulty,
-                                    depth: widget.depth + 1,
-                                  ),
-                          ),
-                        );
-                        return widget.depth == 0
-                            ? CatalogNodeTile(
-                                node: node,
-                                subject: widget.subject,
-                                progress: progressByNodeId[node.id],
-                                onTap: onTap,
-                              )
-                            : CatalogLeafTile(
-                                node: node,
-                                subject: widget.subject,
-                                progress: progressByNodeId[node.id],
-                                onTap: onTap,
+                        CatalogLoaded(nodes: final nodes) when nodes.isEmpty =>
+                          widget.parentId == null
+                              ? (context.read<CatalogCubit>().difficulty == null
+                                    ? const _ComingSoonView()
+                                    : const _DifficultyEmptyView())
+                              : MultipleChoiceView(
+                                  catalogNodeId: widget.parentId!,
+                                  difficulty: context
+                                      .read<CatalogCubit>()
+                                      .difficulty,
+                                  onEmpty: (_) => const _ComingSoonView(),
+                                ),
+                        CatalogLoaded(
+                          :final nodes,
+                          :final progressByNodeId,
+                          :final offlineMessage,
+                        ) =>
+                          ListView.separated(
+                            padding: const EdgeInsets.all(24),
+                            itemCount:
+                                nodes.length + (offlineMessage == null ? 0 : 1),
+                            separatorBuilder: (_, _) =>
+                                const SizedBox(height: 12),
+                            itemBuilder: (context, rawIndex) {
+                              if (offlineMessage != null && rawIndex == 0) {
+                                return _SavedContentBanner(
+                                  message: offlineMessage,
+                                );
+                              }
+                              final index = offlineMessage == null
+                                  ? rawIndex
+                                  : rawIndex - 1;
+                              final node = nodes[index];
+                              final activityBuilder = mappedActivities[node.id];
+                              void onTap() => Navigator.of(context).push(
+                                MaterialPageRoute<void>(
+                                  builder: activityBuilder != null
+                                      ? (context) =>
+                                            activityBuilder(context, node.id)
+                                      : (_) => CatalogListPage(
+                                          subject: widget.subject,
+                                          title: node.title,
+                                          subtitle: node.description,
+                                          parentId: node.id,
+                                          difficulty: context
+                                              .read<CatalogCubit>()
+                                              .difficulty,
+                                          depth: widget.depth + 1,
+                                        ),
+                                ),
                               );
+                              return widget.depth == 0
+                                  ? CatalogNodeTile(
+                                      node: node,
+                                      subject: widget.subject,
+                                      progress: progressByNodeId[node.id],
+                                      onTap: onTap,
+                                    )
+                                  : CatalogLeafTile(
+                                      node: node,
+                                      subject: widget.subject,
+                                      progress: progressByNodeId[node.id],
+                                      onTap: onTap,
+                                    );
+                            },
+                          ),
                       },
                     ),
-                },
-              ),
             ),
           ],
         ),

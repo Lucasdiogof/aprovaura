@@ -39,6 +39,10 @@ Failure _classify(Object error) {
     return switch (error.code) {
       'PT402' => PremiumRequiredFailure(),
       'PT403' => EmailUnverifiedFailure(),
+      'PT409' || 'PT422' => LearningRuleFailure(
+        error.message,
+        details: error.details?.toString(),
+      ),
       _ => ServerFailure(),
     };
   }

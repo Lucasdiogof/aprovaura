@@ -1,0 +1,15 @@
+{
+ "rpc": "list_theory_sheets",
+ "as": "aluno_1",
+ "note": "",
+ "params": {
+  "p_catalog_node_id": null,
+  "p_subject": "educacao_financeira",
+  "p_kind": "ficha",
+  "p_locale": "en",
+  "p_category": "enem"
+ },
+ "status": 200,
+ "content_type": "application/json; charset=utf-8",
+ "raw": "[{\"id\":\"39f34264-c716-40c7-a4df-fa9312fd8769\",\"slug\":\"educacao-financeira-orcamento-pessoal-receitas-despesas-e-saldo\",\"title\":\"Personal budget: income, expenses and balance\",\"kind\":\"ficha\",\"level\":\"intermediario\",\"read_minutes\":2,\"catalog_node_id\":\"45ff86f7-78cc-8aa7-51b0-186ada603022\",\"subject\":\"educacao_financeira\",\"order_index\":1,\"is_read\":true,\"is_favorite\":true,\"node_title\":\"Personal budget\"}, \n {\"id\":\"82297246-27cf-437c-a590-a195d51edbeb\",\"slug\":\"educacao-financeira-inflacao-indices-de-precos-e-poder-de-compra\",\"title\":\"Inflação, índices de preços e poder de compra\",\"kind\":\"ficha\",\"level\":\"intermediario\",\"read_minutes\":2,\"catalog_node_id\":\"6b914930-9e9a-945d-8d46-9700968cf1a3\",\"subject\":\"educacao_financeira\",\"order_index\":2,\"is_read\":false,\"is_favorite\":false,\"node_title\":\"Inflação e poder de compra\"}]"
+}

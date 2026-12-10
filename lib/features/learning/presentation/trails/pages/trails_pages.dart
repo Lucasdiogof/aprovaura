@@ -1,0 +1,204 @@
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart' hide StepState;
+import 'package:aura/core/di/injection_container.dart';
+import 'package:aura/core/l10n/locale_cubit.dart';
+import 'package:aura/core/network/connection_monitor.dart';
+import 'package:aura/core/theme/app_colors.dart';
+import 'package:aura/features/learning/domain/entities/learning_track.dart';
+import 'package:aura/features/learning/domain/repositories/learning_repository.dart';
+import 'package:aura/features/learning/l10n/trails_strings.dart';
+import 'package:aura/features/learning/presentation/cubit/track_detail_cubit.dart';
+import 'package:aura/features/learning/presentation/cubit/track_list_cubit.dart';
+import 'package:aura/features/learning/presentation/trails/widgets/trail_detail_view.dart';
+import 'package:aura/features/learning/presentation/trails/widgets/trail_step_sheet.dart';
+import 'package:aura/features/learning/presentation/trails/widgets/trails_list_view.dart';
+import 'package:aura/shared/widgets/app_aura_loader.dart';
+import 'package:aura/shared/widgets/app_button.dart';
+import 'package:aura/shared/widgets/modern_app_bar.dart';
+
+/// Lista de trilhas sem moldura: serve de aba "Trilhas" da matéria
+/// ([subject] preenchido) ou de corpo da tela geral.
+class TrailsTab extends StatelessWidget {
+  const TrailsTab({this.subject, super.key});
+
+  final String? subject;
+
+  @override
+  Widget build(BuildContext context) {
+    return BlocProvider(
+      create: (_) => TrackListCubit(
+        sl<LearningRepository>(),
+        subject: subject,
+        monitor: sl<ConnectionMonitor>(),
+      ),
+      child: const _TrailsTabBody(),
+    );
+  }
+}
+
+class _TrailsTabBody extends StatelessWidget {
+  const _TrailsTabBody();
+
+  @override
+  Widget build(BuildContext context) {
+    final language = context.watch<LocaleCubit>().state;
+    final cubit = context.read<TrackListCubit>();
+    return BlocBuilder<TrackListCubit, TrackListState>(
+      builder: (context, state) => TrailsListView(
+        language: language,
+        isLoading: state is TrackListLoading,
+        hasError: state is TrackListError,
+        isOffline: state is TrackListLoaded && state.offlineReason != null,
+        tracks: state is TrackListLoaded ? state.tracks : null,
+        onRetry: cubit.load,
+        onOpen: (t) async {
+          await Navigator.of(context).push<void>(
+            MaterialPageRoute(
+              settings: RouteSettings(name: 'trail/${t.slug}'),
+              builder: (_) => TrailDetailPage(slug: t.slug),
+            ),
+          );
+          if (!cubit.isClosed) await cubit.refresh();
+        },
+      ),
+    );
+  }
+}
+
+/// Tela geral de trilhas (todas as matérias), aberta pela Home.
+class TrailsListPage extends StatelessWidget {
+  const TrailsListPage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = TrailsStrings(context.watch<LocaleCubit>().state);
+    return Scaffold(
+      backgroundColor: context.colors.background,
+      body: Column(
+        children: [
+          ModernAppBar(title: t.listTitle, showBackButton: true),
+          const Expanded(child: TrailsTab()),
+        ],
+      ),
+    );
+  }
+}
+
+typedef OpenSheet = void Function(BuildContext context, String slug);
+typedef StartPractice =
+    void Function(BuildContext context, List<String> nodeIds, String stepId);
+
+/// Detalhe de uma trilha. Abrir ficha e iniciar prática ficam por conta de
+/// quem integra (leitor de teoria e sessão de questões).
+class TrailDetailPage extends StatelessWidget {
+  const TrailDetailPage({
+    required this.slug,
+    super.key,
+    this.onOpenSheet,
+    this.onPractice,
+  });
+
+  final String slug;
+  final OpenSheet? onOpenSheet;
+  final StartPractice? onPractice;
+
+  @override
+  Widget build(BuildContext context) {
+    return BlocProvider(
+      create: (_) => TrackDetailCubit(sl<LearningRepository>(), slug: slug),
+      child: _DetailBody(onOpenSheet: onOpenSheet, onPractice: onPractice),
+    );
+  }
+}
+
+class _DetailBody extends StatelessWidget {
+  const _DetailBody({this.onOpenSheet, this.onPractice});
+
+  final OpenSheet? onOpenSheet;
+  final StartPractice? onPractice;
+
+  void _openStep(BuildContext context, TrackStep step) {
+    final cubit = context.read<TrackDetailCubit>();
+    final language = context.read<LocaleCubit>().state;
+    showTrailStepSheet(
+      context,
+      step: step,
+      language: language,
+      onOpenSheet: (s) => onOpenSheet?.call(context, s),
+      onPractice: (nodes, id) => onPractice?.call(context, nodes, id),
+      failureText: () {
+        final s = cubit.state;
+        return s is TrackDetailLoaded && s.ruleError != null
+            ? TrailsStrings(language).ruleError(s.ruleError!)
+            : null;
+      },
+      onRecord: (id, event) async {
+        await cubit.recordProgress(id, event);
+        final s = cubit.state;
+        if (s is! TrackDetailLoaded ||
+            s.actionError != null ||
+            s.ruleError != null) {
+          return null;
+        }
+        for (final x in s.detail.steps) {
+          if (x.id == id) return x;
+        }
+        return null;
+      },
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final language = context.watch<LocaleCubit>().state;
+    final t = TrailsStrings(language);
+    return Scaffold(
+      backgroundColor: context.colors.background,
+      body: Column(
+        children: [
+          ModernAppBar(title: t.listTitle, showBackButton: true),
+          Expanded(
+            child: BlocBuilder<TrackDetailCubit, TrackDetailState>(
+              builder: (context, state) => switch (state) {
+                TrackDetailLoading() => const Center(
+                  child: AppAuraLoader.medium(),
+                ),
+                TrackDetailError() => Center(
+                  child: Padding(
+                    padding: const EdgeInsets.all(24),
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Text(t.errorTitle, textAlign: TextAlign.center),
+                        const SizedBox(height: 16),
+                        AppButton(
+                          label: t.retry,
+                          onPressed: context.read<TrackDetailCubit>().load,
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+                TrackDetailLoaded() => TrailDetailView(
+                  detail: state.detail,
+                  language: language,
+                  busy: state.busy,
+                  onPrimary: () {
+                    final cubit = context.read<TrackDetailCubit>();
+                    final d = state.detail;
+                    if (!d.summary.enrolled && d.summary.completedSteps == 0) {
+                      cubit.start();
+                    }
+                    final next = d.nextStep;
+                    if (next != null) _openStep(context, next);
+                  },
+                  onStepTap: (s) => _openStep(context, s),
+                ),
+              },
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}

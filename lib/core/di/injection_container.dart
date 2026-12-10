@@ -32,6 +32,8 @@ import 'package:aura/features/auth/data/auth_repository_impl.dart';
 import 'package:aura/features/auth/domain/repositories/auth_repository.dart';
 import 'package:aura/features/auth/presentation/cubit/auth_cubit.dart';
 import 'package:aura/features/catalog/data/catalog_repository_impl.dart';
+import 'package:aura/features/learning/data/learning_repository_impl.dart';
+import 'package:aura/features/learning/domain/repositories/learning_repository.dart';
 import 'package:aura/features/content_category/data/subject_catalog_repository.dart';
 import 'package:aura/features/content_category/domain/content_category.dart';
 import 'package:aura/features/content_category/presentation/cubit/content_category_cubit.dart';
@@ -91,6 +93,14 @@ void registerSupabaseDependencies() {
   );
   sl.registerLazySingleton<CatalogRepository>(
     () => CatalogRepositoryImpl(
+      sl(),
+      sl<LocaleCubit>(),
+      sl<OfflineCache>(),
+      categorySource: _currentCategory,
+    ),
+  );
+  sl.registerLazySingleton<LearningRepository>(
+    () => LearningRepositoryImpl(
       sl(),
       sl<LocaleCubit>(),
       sl<OfflineCache>(),

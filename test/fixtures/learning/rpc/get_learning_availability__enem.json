@@ -1,0 +1,11 @@
+{
+ "rpc": "get_learning_availability",
+ "as": "aluno_1",
+ "content_type": "application/json; charset=utf-8",
+ "note": "escrito à mão (sem banco): com dados",
+ "params": {
+  "p_category": "enem"
+ },
+ "status": 200,
+ "raw": "{\"theory_subjects\": [\"educacao_financeira\", \"filosofia\", \"matematica\"], \"track_subjects\": [\"educacao_financeira\", \"filosofia\"], \"has_theory\": true, \"has_tracks\": true}"
+}

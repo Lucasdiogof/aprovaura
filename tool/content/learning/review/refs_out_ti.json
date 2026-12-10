@@ -1,0 +1,666 @@
+[
+ {
+  "source_id": "L1-teo-008",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "PATTERSON, D. A.; HENNESSY, J. L. Organização e Projeto de Computadores: a interface hardware/software",
+    "citation": "Capítulo sobre aritmética computacional: representação binária, hexadecimal, complemento de dois e overflow.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://shop.elsevier.com/books/organizacao-e-projeto-de-computadores/patterson/978-85-352-8793-6"
+    ],
+    "correcao": null,
+    "obs": "Livro existe: 5a ed., Elsevier, 2017, ISBN 978-85-352-8793-6. Capitulo especifico nao verificado; recomenda-se citar a edicao."
+   },
+   {
+    "source": "TANENBAUM, A. S.; AUSTIN, T. Organização Estruturada de Computadores",
+    "citation": "Apêndice/capítulo de sistemas de numeração: binário, octal, hexadecimal e complemento de dois.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://www.pearson.com/store/en-ca/p/structured-computer-organization/P200000003183"
+    ],
+    "correcao": {
+     "source": "TANENBAUM, A. S.; AUSTIN, T. Structured Computer Organization, 6th ed. Pearson, 2013 (ed. pt: Organização Estruturada de Computadores)",
+     "citation": "Secoes 2.2.1 (Bits) e 5.2.1 (Numeric Data Types); existencia de apendice de numeracao nao confirmada.",
+     "url": "https://www.pearson.com/store/en-ca/p/structured-computer-organization/P200000003183"
+    },
+    "obs": "Obra existe (6a ed. 2013); o 'apendice de sistemas de numeracao' nao foi confirmado, so os apendices ARM (C). Ed. pt nao localizada."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L2-ti_tecnica-teo-01",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "SILBERSCHATZ, A.; KORTH, H. F.; SUDARSHAN, S. Sistema de Banco de Dados",
+    "citation": "Capítulos de transações: propriedades ACID, isolamento, controle de concorrência e deadlock.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://library.bracu.ac.bd/vufind/Record/40320/Versions?print=1"
+    ],
+    "correcao": {
+     "source": "SILBERSCHATZ, A.; KORTH, H. F.; SUDARSHAN, S. Database System Concepts, 6th ed. McGraw-Hill, 2010 (pt: Sistema de Banco de Dados, Elsevier)",
+     "citation": "Capitulos de gerenciamento de transacoes (ACID, serializabilidade, concorrencia); numeracao varia por edicao.",
+     "url": null
+    },
+    "obs": "Obra/6a ed. confirmadas em catalogo; edicao pt/Elsevier e numeros de capitulo nao confirmados."
+   },
+   {
+    "source": "PostgreSQL Documentation: Transaction Isolation",
+    "citation": "Níveis de isolamento e anomalias (leitura suja, não repetível, fantasma).",
+    "url_original": "https://www.postgresql.org/docs/current/transaction-iso.html",
+    "url_final": "https://www.postgresql.org/docs/current/transaction-iso.html",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.postgresql.org/docs/current/transaction-iso.html"
+    ],
+    "correcao": null,
+    "obs": "Pagina '13.2 Transaction Isolation' cobre niveis e fenomenos (dirty read, nonrepeatable, phantom, serialization anomaly)."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L5-0005-ciencia_dados_ia-teoria-T01",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Chapman, P. et al. CRISP-DM 1.0: Step-by-step data mining guide (2000)",
+    "citation": "Define as seis fases do CRISP-DM: entendimento do negócio, dos dados, preparação, modelagem, avaliação e implantação.",
+    "url_original": null,
+    "url_final": "https://www.crisp-dm.eu/ (nao consultado)",
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://s2.smu.edu/tfomby/eco5385_eco6380/data/SPSS/CRISPWP-0800%20Data%20Mining%20Standards.pdf",
+     "https://en.wikipedia.org/wiki/Cross-industry_standard_process_for_data_mining"
+    ],
+    "correcao": null,
+    "obs": "CRISP-DM 1.0, consorcio (Chapman, Clinton, Kerber, Khabaza, Reinartz, Shearer, Wirth), ago/2000; 6 fases confirmadas. Sugestao: listar todos os autores e URL do PDF."
+   },
+   {
+    "source": "Fayyad, U.; Piatetsky-Shapiro, G.; Smyth, P. From Data Mining to Knowledge Discovery in Databases. AI Magazine, 1996",
+    "citation": "Apresenta o KDD como processo e a mineração como uma de suas etapas.",
+    "url_original": null,
+    "url_final": "https://ojs.aaai.org//index.php/aimagazine/article/view/1230",
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://ojs.aaai.org//index.php/aimagazine/article/view/1230",
+     "https://www.doi.org/10.1609/AIMAG.V17I3.1230"
+    ],
+    "correcao": null,
+    "obs": "AI Magazine 17(3):37-54, 1996, DOI 10.1609/aimag.v17i3.1230; mineracao como etapa do KDD."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L5-0005-ciencia_dados_ia-teoria-T02",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "scikit-learn. User Guide: Model evaluation (metrics.precision_score, recall_score, f1_score)",
+    "citation": "Definições de precisão, recall e F1 a partir da matriz de confusão.",
+    "url_original": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "url_final": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://scikit-learn.org/stable/modules/model_evaluation.html"
+    ],
+    "correcao": null,
+    "obs": "Secao 3.4.4.9 define precision, recall e F1 via tp/fp/fn."
+   },
+   {
+    "source": "Goodfellow, I.; Bengio, Y.; Courville, A. Deep Learning. MIT Press, 2016, cap. 5 (Machine Learning Basics)",
+    "citation": "Paradigmas de aprendizado, capacidade, sobreajuste e subajuste.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://cedar.buffalo.edu/~srihari/CSE676/5.2%20MLBasics-Capacity.pdf"
+    ],
+    "correcao": null,
+    "obs": "Deep Learning (MIT Press, 2016), cap.5 Machine Learning Basics cobre capacidade/sub/sobreajuste (confirmado por material de curso que o segue; livro em deeplearningbook.org)."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L1-teo-005",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "NIST SP 800-145, The NIST Definition of Cloud Computing (2011)",
+    "citation": "Cinco características essenciais, três modelos de serviço (SaaS, PaaS, IaaS) e quatro modelos de implantação (privada, comunitária, pública, híbrida).",
+    "url_original": "https://csrc.nist.gov/pubs/sp/800/145/final",
+    "url_final": "https://csrc.nist.gov/pubs/sp/800/145/final",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://csrc.nist.gov/pubs/sp/800/145/final"
+    ],
+    "correcao": null,
+    "obs": "SP 800-145 final (set/2011, Mell e Grance); abstract confirma 5 caracteristicas, 3 modelos de servico, 4 de implantacao."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L5-0005-computacao_nuvem-teoria-T01",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "NIST SP 800-145, The NIST Definition of Cloud Computing (2011)",
+    "citation": "Define 5 características essenciais, 3 modelos de serviço (SaaS, PaaS, IaaS) e 4 modelos de implantação.",
+    "url_original": null,
+    "url_final": "https://csrc.nist.gov/pubs/sp/800/145/final",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://csrc.nist.gov/pubs/sp/800/145/final"
+    ],
+    "correcao": null,
+    "obs": "SP 800-145 final (set/2011, Mell e Grance); abstract confirma 5 caracteristicas, 3 modelos de servico, 4 de implantacao."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L5-0005-computacao_nuvem-teoria-T03",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "NIST SP 800-190, Application Container Security Guide (2017)",
+    "citation": "Contêineres como virtualização em nível de sistema operacional, em contraste com VMs.",
+    "url_original": "https://csrc.nist.gov/pubs/sp/800/190/final",
+    "url_final": "https://csrc.nist.gov/pubs/sp/800/190/final",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://csrc.nist.gov/pubs/sp/800/190/final"
+    ],
+    "correcao": null,
+    "obs": "SP 800-190 final (set/2017): containers = virtualizacao em nivel de SO. Contraste explicito com VMs nao aparece no abstract (corpo nao lido)."
+   },
+   {
+    "source": "TANENBAUM, A. S.; BOS, H. Sistemas Operacionais Modernos",
+    "citation": "Seção de virtualização: hipervisores tipo 1 e 2.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "nao_verificavel",
+    "evidencia": [
+     "https://www.pearson.com/en-us/subject-catalog/p/modern-operating-systems/P200000003311/9780133591620"
+    ],
+    "correcao": null,
+    "obs": "Obra existe (4a ed., Pearson, 2015; ed. pt nao localizada), mas a secao de virtualizacao/hipervisores tipo 1 e 2 nao foi confirmada."
+   },
+   {
+    "source": "NIST SP 800-145, The NIST Definition of Cloud Computing (2011)",
+    "citation": "Cinco características essenciais, três modelos de serviço (SaaS, PaaS, IaaS) e quatro modelos de implantação (privada, comunitária, pública, híbrida).",
+    "url_original": "https://csrc.nist.gov/pubs/sp/800/145/final",
+    "url_final": "https://csrc.nist.gov/pubs/sp/800/145/final",
+    "http_status": 200,
+    "veredito": "remover",
+    "evidencia": [
+     "https://csrc.nist.gov/pubs/sp/800/145/final"
+    ],
+    "correcao": null,
+    "obs": "SP 800-145 nao trata de hipervisores nem conteineres; nao sustenta o titulo (e duplicata das fichas de modelos de servico)."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L5-0005-engenharia_software-teoria-T03",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "SWEBOK Guide (IEEE Computer Society)",
+    "citation": "Área de conhecimento Software Requirements",
+    "url_original": null,
+    "url_final": null,
+    "http_status": "bloqueada",
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.computer.org/education/bodies-of-knowledge/software-engineering",
+     "https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics"
+    ],
+    "correcao": null,
+    "obs": "Pagina bloqueada (403) ao fetch; busca confirma SWEBOK Guide v4.0 (out/2024, v4.0a) com KAs Software Requirements (cap.1) e Software Testing (cap.5). Sugestao: citar versao 4.0 e URL."
+   },
+   {
+    "source": "ISO/IEC/IEEE 29148 (Requirements Engineering)",
+    "citation": "Características de bons requisitos e processos",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.iso.org/standard/72089.html",
+     "https://webstore.iec.ch/publication/64315"
+    ],
+    "correcao": null,
+    "obs": "ISO/IEC/IEEE 29148:2018 (ed.2, nov/2018), confirmada em 2024, vigente; revisao (DIS) em andamento."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L5-0005-engenharia_software-teoria-T02",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "ISO/IEC/IEEE 29119 (Software Testing)",
+    "citation": "Terminologia e processos de teste de software",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.iso.org/standard/81291.html",
+     "https://ieeexplore.ieee.org/document/9698145"
+    ],
+    "correcao": null,
+    "obs": "ISO/IEC/IEEE 29119-1:2022 (conceitos e vocabulario) vigente; serie 29119 partes 2-5 cobre processos, documentacao, tecnicas."
+   },
+   {
+    "source": "SWEBOK Guide (IEEE Computer Society)",
+    "citation": "Área de conhecimento Software Testing: níveis e técnicas",
+    "url_original": null,
+    "url_final": null,
+    "http_status": "bloqueada",
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.computer.org/education/bodies-of-knowledge/software-engineering",
+     "https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics"
+    ],
+    "correcao": null,
+    "obs": "Pagina bloqueada (403) ao fetch; busca confirma SWEBOK Guide v4.0 (out/2024, v4.0a) com KAs Software Requirements (cap.1) e Software Testing (cap.5). Sugestao: citar versao 4.0 e URL."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L5-0005-engenharia_software-teoria-T01",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "The Scrum Guide (Schwaber e Sutherland, nov. 2020), licença CC BY-SA 4.0",
+    "citation": "Time Scrum, eventos e artefatos com seus compromissos; texto resumido/adaptado com atribuição.",
+    "url_original": "https://scrumguides.org/scrum-guide.html",
+    "url_final": "https://scrumguides.org/scrum-guide.html",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://scrumguides.org/scrum-guide.html"
+    ],
+    "correcao": null,
+    "obs": "Scrum Guide nov/2020, Schwaber e Sutherland, CC BY-SA; cobre time, eventos, artefatos e compromissos."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L6-T-governanca_controle-compl-02",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Constituição Federal de 1988",
+    "citation": "Arts. 31, § 3º; 70; 71; 74.",
+    "url_original": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    ],
+    "correcao": null,
+    "obs": "Art. 31 par.3 (contas municipais a disposicao do contribuinte), 70, 71 (TCU) e 74 (controle interno) conferidos no texto compilado."
+   },
+   {
+    "source": "Lei 12.527/2011 (Lei de Acesso à Informação)",
+    "citation": "Transparência como base do controle social.",
+    "url_original": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+    ],
+    "correcao": null,
+    "obs": "Lei 12.527/2011 vigente; art. 3, V cita controle social. Alteracoes posteriores (Leis 14.129/2021, 14.345/2022, 15.141/2025) nao afetam o art. 3."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L2-ti_basica-teo-01",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Microsoft Support (pt-BR): funções do Excel (SOMA, MÉDIA, SE, SOMASE, CONT.SE, CONT.NÚM)",
+    "citation": "Sintaxe e comportamento das funções e dos tipos de referência (relativa, absoluta, mista).",
+    "url_original": null,
+    "url_final": "https://support.microsoft.com/pt-br/Excel/functions/sumif-function",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://support.microsoft.com/pt-br/Excel/functions/sumif-function",
+     "https://support.microsoft.com/pt-PT/Excel/excel-functions-alphabetical"
+    ],
+    "correcao": {
+     "source": "Microsoft Support (pt-BR). Função SOMASE; lista de funções do Excel",
+     "citation": "Sintaxe SOMASE(intervalo; critérios; [intervalo_soma]); demais funções na lista alfabética de funções.",
+     "url": "https://support.microsoft.com/pt-br/Excel/functions/sumif-function"
+    },
+    "obs": "Citacao original sem URL (generica). Pagina oficial verificada so para SOMASE; paginas de CONT.SE/MEDIA/SE nao verificadas individualmente."
+   },
+   {
+    "source": "LibreOffice Calc Guide (The Document Foundation)",
+    "citation": "Funções e referências equivalentes em planilhas livres.",
+    "url_original": null,
+    "url_final": "https://help.libreoffice.org/latest/en-US/text/scalc/guide/relativ_absolut_ref.html",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://help.libreoffice.org/latest/en-US/text/scalc/guide/relativ_absolut_ref.html"
+    ],
+    "correcao": {
+     "source": "LibreOffice Help (The Document Foundation): Addresses and References, Absolute and Relative",
+     "citation": "Referencias relativas, absolutas e mistas no Calc.",
+     "url": "https://help.libreoffice.org/latest/en-US/text/scalc/guide/relativ_absolut_ref.html"
+    },
+    "obs": "'Calc Guide' generico sem URL; substituido por pagina verificada (cobre referencias, nao funcoes)."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L2-ti_tecnica-teo-03",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "CORMEN, T. H. et al. Algoritmos: teoria e prática (Introduction to Algorithms)",
+    "citation": "Cap. 3 (crescimento de funções, O, Ω, Θ) e capítulos de ordenação e recorrências.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://cin.ufpe.br/~brgccf/archive/Algoritmos_-_Teoria_e_Pratica.pdf"
+    ],
+    "correcao": null,
+    "obs": "Ed. pt Elsevier 2002 (trad. 2a ed. americana): cap.3 'Crescimento de funcoes' (3.1 Notacao assintotica). Numeracao difere na 3a ed.; citar edicao."
+   },
+   {
+    "source": "SEDGEWICK, R.; WAYNE, K. Algorithms, 4th ed.",
+    "citation": "Análise de algoritmos e classes de crescimento.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.cs.princeton.edu/courses/archive/fall19/cos226/lectures/14AnalysisOfAlgorithms.pdf"
+    ],
+    "correcao": null,
+    "obs": "Algorithms 4th ed., sec.1.4 Analysis of Algorithms (ordem de crescimento); confirmado via material de curso que o segue (livro nao acessado)."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L2-ti_tecnica-teo-02",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "RFC 791, Internet Protocol",
+    "citation": "Formato do endereço e do datagrama IPv4.",
+    "url_original": "https://www.rfc-editor.org/rfc/rfc791",
+    "url_final": "https://www.rfc-editor.org/rfc/rfc791",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.rfc-editor.org/rfc/rfc791"
+    ],
+    "correcao": null,
+    "obs": "STD 5, set/1981; atualizada por RFCs 1349, 2474, 6864; enderecos de 32 bits."
+   },
+   {
+    "source": "RFC 1918, Address Allocation for Private Internets",
+    "citation": "Blocos 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16.",
+    "url_original": "https://www.rfc-editor.org/rfc/rfc1918",
+    "url_final": "https://www.rfc-editor.org/rfc/rfc1918",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.rfc-editor.org/rfc/rfc1918"
+    ],
+    "correcao": null,
+    "obs": "BCP 5, fev/1996; blocos 10/8, 172.16/12, 192.168/16; atualizada por RFC 6761."
+   },
+   {
+    "source": "RFC 4632, CIDR",
+    "citation": "Notação de prefixo e agregação; roteamento por prefixo mais longo.",
+    "url_original": "https://www.rfc-editor.org/rfc/rfc4632",
+    "url_final": "https://www.rfc-editor.org/rfc/rfc4632",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.rfc-editor.org/rfc/rfc4632"
+    ],
+    "correcao": null,
+    "obs": "BCP 122, ago/2006; notacao de prefixo, agregacao, longest match."
+   },
+   {
+    "source": "RFC 3021, /31 em enlaces ponto a ponto",
+    "citation": "Uso de prefixos /31.",
+    "url_original": "https://www.rfc-editor.org/rfc/rfc3021",
+    "url_final": "https://www.rfc-editor.org/rfc/rfc3021",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.rfc-editor.org/rfc/rfc3021"
+    ],
+    "correcao": null,
+    "obs": "Proposed Standard, dez/2000; prefixos /31 em enlaces ponto a ponto."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L2-ti_basica-teo-02",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "NIST FIPS 197, Advanced Encryption Standard (AES)",
+    "citation": "AES: bloco de 128 bits, chaves de 128/192/256.",
+    "url_original": "https://csrc.nist.gov/pubs/fips/197/final",
+    "url_final": "https://csrc.nist.gov/pubs/fips/197/final",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://csrc.nist.gov/pubs/fips/197/final"
+    ],
+    "correcao": null,
+    "obs": "FIPS 197 (2001), vigente na versao 197-upd1 (mai/2023, sem mudanca tecnica); bloco 128, chaves 128/192/256."
+   },
+   {
+    "source": "NIST FIPS 180-4, Secure Hash Standard",
+    "citation": "SHA-1 e família SHA-2.",
+    "url_original": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final",
+    "url_final": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://csrc.nist.gov/pubs/fips/180-4/upd1/final"
+    ],
+    "correcao": null,
+    "obs": "FIPS 180-4 (ago/2015) final; nota de 2023 diz que o NIST decidiu revisa-lo (180-5 nao confirmada). Conteudo completo nao lido na pagina."
+   },
+   {
+    "source": "NIST FIPS 186-5, Digital Signature Standard",
+    "citation": "RSA, ECDSA e EdDSA em assinaturas.",
+    "url_original": "https://csrc.nist.gov/pubs/fips/186-5/final",
+    "url_final": "https://csrc.nist.gov/pubs/fips/186-5/final",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://csrc.nist.gov/pubs/fips/186-5/final"
+    ],
+    "correcao": null,
+    "obs": "FIPS 186-5 (fev/2023) final, substitui 186-4. Pagina nao nomeia RSA/ECDSA/EdDSA; cobertura dos tres nao confirmada aqui."
+   },
+   {
+    "source": "Medida Provisória 2.200-2/2001",
+    "citation": "Institui a ICP-Brasil.",
+    "url_original": "https://www.planalto.gov.br/ccivil_03/mpv/antigas_2001/2200-2.htm",
+    "url_final": "https://www.planalto.gov.br/ccivil_03/mpv/antigas_2001/2200-2.htm",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.planalto.gov.br/ccivil_03/mpv/antigas_2001/2200-2.htm"
+    ],
+    "correcao": null,
+    "obs": "MP 2.200-2 de 24/8/2001 vigente (art.1 institui ICP-Brasil); art.7 alterado pela Lei 14.063/2020."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L5-0005-sistemas_operacionais-teoria-T01",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "TANENBAUM, A. S.; BOS, H. Sistemas Operacionais Modernos",
+    "citation": "capítulo sobre processos e threads (conceitos gerais)",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.pearson.com/en-us/subject-catalog/p/modern-operating-systems/P200000003311/9780133591620"
+    ],
+    "correcao": null,
+    "obs": "4a ed. (Pearson, 2015): cap.2 Processes and Threads confirmado; ed. pt nao localizada."
+   },
+   {
+    "source": "SILBERSCHATZ, A.; GALVIN, P. B.; GAGNE, G. Fundamentos de Sistemas Operacionais",
+    "citation": "capítulos de processos, threads e deadlocks",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://minhabiblioteca.com.br/catalogo/livro/72450/fundamentos-de-sistemas-operacionais"
+    ],
+    "correcao": null,
+    "obs": "9a ed. LTC 2015 (Minha Biblioteca); capitulos especificos nao confirmados."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L5-0005-sistemas_operacionais-teoria-T02",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "TANENBAUM, A. S.; BOS, H. Sistemas Operacionais Modernos",
+    "citation": "capítulos de escalonamento e gerenciamento de memória",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.pearson.com/en-us/subject-catalog/p/modern-operating-systems/P200000003311/9780133591620"
+    ],
+    "correcao": null,
+    "obs": "Cap.3 Memory Management confirmado; escalonamento nao verificado capitulo a capitulo."
+   },
+   {
+    "source": "SILBERSCHATZ, A.; GALVIN, P. B.; GAGNE, G. Fundamentos de Sistemas Operacionais",
+    "citation": "capítulos de escalonamento de CPU, memória principal e memória virtual",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://minhabiblioteca.com.br/catalogo/livro/72450/fundamentos-de-sistemas-operacionais"
+    ],
+    "correcao": null,
+    "obs": "9a ed. LTC 2015; topicos nao verificados capitulo a capitulo."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L5-0005-sistemas_operacionais-teoria-T03",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "The Open Group. POSIX.1-2017 (IEEE Std 1003.1)",
+    "citation": "Utilitários (chmod, ln, ls, kill, ps) e permissões de arquivo.",
+    "url_original": "https://pubs.opengroup.org/onlinepubs/9699919799/",
+    "url_final": "https://pubs.opengroup.org/onlinepubs/9699919799/",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://pubs.opengroup.org/onlinepubs/9699919799/utilities/chmod.html",
+     "https://pubs.opengroup.org/onlinepubs/9699919799/utilities/ps.html",
+     "https://pubs.opengroup.org/onlinepubs/9699919799/utilities/umask.html"
+    ],
+    "correcao": null,
+    "obs": "Issue 7, 2018 edition = POSIX.1-2017 (1003.1-2017); chmod, ps, umask conferidos. ln, ls, kill nao abertos individualmente."
+   },
+   {
+    "source": "GNU Coreutils Manual",
+    "citation": "chmod, chown, ln, ls, umask.",
+    "url_original": "https://www.gnu.org/software/coreutils/manual/",
+    "url_final": "https://www.gnu.org/software/coreutils/manual/html_node/chmod-invocation.html",
+    "http_status": null,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://www.gnu.org/software/coreutils/manual/html_node/chmod-invocation.html",
+     "https://www.gnu.org/software/coreutils/manual/coreutils.html"
+    ],
+    "correcao": {
+     "source": "GNU Coreutils Manual",
+     "citation": "chmod, chown, ln, ls (umask nao e documentado no Coreutils; ver POSIX umask).",
+     "url": "https://www.gnu.org/software/coreutils/manual/html_node/chmod-invocation.html"
+    },
+    "obs": "Fetch direto falhou (ECONNRESET/timeout); evidencia via busca. umask e builtin de shell/POSIX, sem secao no Coreutils."
+   },
+   {
+    "source": "Filesystem Hierarchy Standard 3.0 (Linux Foundation)",
+    "citation": "Estrutura de diretórios.",
+    "url_original": "https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html",
+    "url_final": "https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html",
+    "http_status": "bloqueada",
+    "veredito": "ok",
+    "evidencia": [
+     "https://refspecs.linuxfoundation.org/fhs",
+     "https://www.debian.org/doc/packaging-manuals/fhs/fhs-3.0.html"
+    ],
+    "correcao": null,
+    "obs": "URL bloqueada (Anubis) ao fetch; busca confirma FHS 3.0 final (jun/2015) no refspecs e espelho Debian."
+   }
+  ],
+  "obs": ""
+ }
+]

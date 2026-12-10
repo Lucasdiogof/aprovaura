@@ -1,0 +1,13 @@
+{
+ "rpc": "record_track_step_progress",
+ "as": "aluno_1",
+ "note": "escrito à mão (sem banco): etapa 3 bloqueada (pré-requisitos 1 e 2)",
+ "params": {
+  "p_step_id": "5765d692-2de1-4661-ae5b-6e553ffd028f",
+  "p_event": "theory_done",
+  "p_locale": "pt-BR"
+ },
+ "status": 409,
+ "content_type": "application/json; charset=utf-8",
+ "raw": "{\"code\":\"PT409\",\"details\":\"missing_positions=1,2\",\"hint\":null,\"message\":\"step_locked\"}"
+}

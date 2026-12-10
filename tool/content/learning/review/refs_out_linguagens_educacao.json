@@ -1,0 +1,590 @@
+[
+ {
+  "source_id": "L2-linguagens_ex-teo-03",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Programas/lista de leituras de vestibulares próprios (Fuvest, Unicamp, Unesp, UERJ, UFRGS, UFG)",
+    "citation": "Ser e estar consta nos programas...",
+    "url_original": "https://www.fuvest.br",
+    "url_final": null,
+    "http_status": null,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://www.rae.es/gtg/oración-copulativa",
+     "https://repozitorij.ffzg.unizg.hr/islandora/object/ffzg%3A990/datastream/PDF/view"
+    ],
+    "correcao": {
+     "source": "REAL ACADEMIA ESPAÑOLA; ASOCIACIÓN DE ACADEMIAS DE LA LENGUA ESPAÑOLA. Nueva gramática de la lengua española. Madrid: Espasa, 2009-2011 (oraciones copulativas; ser y estar).",
+     "citation": "Tratamento de ser e estar como verbos copulativos e da escolha entre eles.",
+     "url": "https://www.rae.es/gtg/oración-copulativa"
+    },
+    "obs": "WebFetch https://www.fuvest.br falhou (erro de certificado: unable to verify the first certificate) = bloqueada/erro. Alem disso e home generica de banca, nao sustenta o conteudo. Substituir pela NGLE/RAE."
+   }
+  ],
+  "obs": "Publicavel com a correcao. Correcao RAE verificada por WebSearch (URL rae.es/gtg/oración-copulativa retornada pela busca; WebFetch direto a rae.es devolve 403, nao lido integralmente). Revisar texto da ficha contra NGLE."
+ },
+ {
+  "source_id": "L2-linguagens_ex-teo-02",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Conteúdos programáticos de bancas (CEBRASPE, FGV, FCC, VUNESP, CESGRANRIO etc.)",
+    "citation": "Tempos verbais constam nos programas...",
+    "url_original": "https://www.cebraspe.org.br/concursos",
+    "url_final": "http://www.cebraspe.org.br/concursos/",
+    "http_status": 301,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple",
+     "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect",
+     "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-perfect"
+    ],
+    "correcao": {
+     "source": "BRITISH COUNCIL. LearnEnglish: English grammar reference — Past simple, Present perfect, Past perfect.",
+     "citation": "Uso de past simple (tempo finalizado), present perfect (ligacao com o presente) e past perfect (anterior a outro passado).",
+     "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-perfect"
+    },
+    "obs": "WebFetch /concursos retornou 301 para /concursos/ e a pagina so tem banner institucional ('O melhor em avaliacao de pessoas'); a home e portal institucional/listagem de concursos. Referencia generica (pagina inicial de orgao/banca) nao sustenta o conteudo; ver correcao. Correcao: British Council (paginas retornadas por WebSearch; URLs adivinhadas de outra estrutura deram 404, usar as da correcao). Confere: past simple=tempo finalizado; present perfect=ligacao ao presente; past perfect=anterior a outro passado."
+   }
+  ],
+  "obs": "Publicavel com a correcao."
+ },
+ {
+  "source_id": "L6-0006-literatura-teoria-T01",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "INEP — Matriz de Referência do ENEM",
+    "citation": "Linguagens, Códigos e suas Tecnologias: uso apenas como estrutura de temas; texto autoral.",
+    "url_original": null,
+    "url_final": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf"
+    ],
+    "correcao": null,
+    "obs": "Documento oficial existe (PDF 200); WebFetch nao extraiu o texto da matriz (PDF binario), existencia do documento e da area Linguagens confirmada por WebSearch. Sem URL na citacao original: sugere-se acrescentar a URL do INEP. Uso declarado como 'estrutura de temas' e adequado."
+   },
+   {
+    "source": "Programas e listas de leitura de vestibulares (Fuvest, Unicamp, Unesp, UFG)",
+    "citation": "Uso apenas como estrutura de temas.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "remover",
+    "evidencia": [],
+    "correcao": null,
+    "obs": "Sem URL nem documento especifico; nao verificavel nem sustenta conteudo. Remover (nao afeta ficha_ok)."
+   },
+   {
+    "source": "BECHARA, Evanildo. Moderna gramática portuguesa. Rio de Janeiro: Nova Fronteira.",
+    "citation": "Figuras de linguagem.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://bibliotecadigital.tse.jus.br/bitstreams/1c8910f2-81ed-497c-bfac-f7f28f31ee0e/download",
+     "https://en.wikipedia.org/wiki/Evanildo_Bechara"
+    ],
+    "correcao": {
+     "source": "BECHARA, Evanildo. Moderna gramática portuguesa. 40. ed. Rio de Janeiro: Nova Fronteira; Lucerna, 2024.",
+     "citation": "Gramática normativa de referência (tópicos: estilística/figuras e sintaxe de concordância).",
+     "url": null
+    },
+    "obs": "Obra e editora existem (WebSearch); edição e ano ausentes na citação original (40a ed. citada em fontes secundarias; ano conflita entre fontes, conferir ficha catalografica). Capitulo especifico nao confirmado por texto; obra e gramatica geral que cobre o topico."
+   }
+  ],
+  "obs": "ok via INEP (estrutura) + Bechara corrigido. Sem citar edicao, Bechara permanece fraco; capitulo de figuras nao confirmado."
+ },
+ {
+  "source_id": "L6-0006-literatura-teoria-T02",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "INEP — Matriz de Referência do ENEM",
+    "citation": "Linguagens, Códigos e suas Tecnologias: uso apenas como estrutura de temas; texto autoral.",
+    "url_original": null,
+    "url_final": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf"
+    ],
+    "correcao": null,
+    "obs": "Documento oficial existe (PDF 200); WebFetch nao extraiu o texto da matriz (PDF binario), existencia do documento e da area Linguagens confirmada por WebSearch. Sem URL na citacao original: sugere-se acrescentar a URL do INEP. Uso declarado como 'estrutura de temas' e adequado."
+   },
+   {
+    "source": "Programas e listas de leitura de vestibulares (Fuvest, Unicamp, Unesp, UFG)",
+    "citation": "Uso apenas como estrutura de temas.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "remover",
+    "evidencia": [],
+    "correcao": null,
+    "obs": "Sem URL nem documento especifico; nao verificavel nem sustenta conteudo. Remover (nao afeta ficha_ok)."
+   },
+   {
+    "source": "BOSI, Alfredo. História concisa da literatura brasileira. São Paulo: Cultrix.",
+    "citation": "Panorama dos períodos literários brasileiros.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.estantevirtual.com.br/livro/historia-concisa-da-literatura-brasileira-061-3712-000-BK",
+     "https://www.martinsfontespaulista.com.br/historia-concisa-da-literatura-brasileira-70493/p",
+     "https://en.wikipedia.org/wiki/Alfredo_Bosi"
+    ],
+    "correcao": null,
+    "obs": "Secao 'Barroco' confirmada na estrutura do livro (WebSearch). Obra existe (Cultrix, 1a ed. 1970, rev. 1994; 50a ed. 2015 em catalogo). Citacao sem edicao/ano."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L6-0006-literatura-teoria-T03",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "INEP — Matriz de Referência do ENEM",
+    "citation": "Linguagens, Códigos e suas Tecnologias: uso apenas como estrutura de temas; texto autoral.",
+    "url_original": null,
+    "url_final": "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf",
+     "https://download.inep.gov.br/enem/outros_documentos/enem_matriz_de_referencia_v1.pdf"
+    ],
+    "correcao": null,
+    "obs": "Documento oficial existe (PDF 200); WebFetch nao extraiu o texto da matriz (PDF binario), existencia do documento e da area Linguagens confirmada por WebSearch. Sem URL na citacao original: sugere-se acrescentar a URL do INEP. Uso declarado como 'estrutura de temas' e adequado."
+   },
+   {
+    "source": "Programas e listas de leitura de vestibulares (Fuvest, Unicamp, Unesp, UFG)",
+    "citation": "Uso apenas como estrutura de temas.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "remover",
+    "evidencia": [],
+    "correcao": null,
+    "obs": "Sem URL nem documento especifico; nao verificavel nem sustenta conteudo. Remover (nao afeta ficha_ok)."
+   },
+   {
+    "source": "BOSI, Alfredo. História concisa da literatura brasileira. São Paulo: Cultrix.",
+    "citation": "Panorama dos períodos literários brasileiros.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.estantevirtual.com.br/livro/historia-concisa-da-literatura-brasileira-061-3712-000-BK",
+     "https://www.martinsfontespaulista.com.br/historia-concisa-da-literatura-brasileira-70493/p",
+     "https://en.wikipedia.org/wiki/Alfredo_Bosi"
+    ],
+    "correcao": null,
+    "obs": "Parte 'Modernismo' confirmada; tratamento especifico da Semana de 22 nao confirmado por texto. Obra existe (Cultrix, 1a ed. 1970, rev. 1994; 50a ed. 2015 em catalogo). Citacao sem edicao/ano."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L6-T-literatura-compl-04",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "AZEVEDO, Aluísio. O cortiço (1890)",
+    "citation": "Obra citada.",
+    "url_original": null,
+    "url_final": "https://gutenberg.org/ebooks/69187",
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://gutenberg.org/ebooks/69187",
+     "https://en.wikipedia.org/wiki/O_Corti%C3%A7o",
+     "https://tede2.pucsp.br/bitstream/handle/42357/1/TCC%20Barbara%20Pardo.pdf"
+    ],
+    "correcao": null,
+    "obs": "Romance naturalista de 1890 confirmado; obra primaria do tema (determinismo, influencia de Zola). Sugere-se citar a edicao Gutenberg (dominio publico, autor m. 1913)."
+   },
+   {
+    "source": "BOSI, Alfredo. História concisa da literatura brasileira. São Paulo: Cultrix.",
+    "citation": "Panorama dos períodos literários brasileiros.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.estantevirtual.com.br/livro/historia-concisa-da-literatura-brasileira-061-3712-000-BK",
+     "https://www.martinsfontespaulista.com.br/historia-concisa-da-literatura-brasileira-70493/p",
+     "https://en.wikipedia.org/wiki/Alfredo_Bosi"
+    ],
+    "correcao": null,
+    "obs": "Naturalismo provavelmente tratado em 'Realismo' (nao confirmado). Obra existe (Cultrix, 1a ed. 1970, rev. 1994; 50a ed. 2015 em catalogo). Citacao sem edicao/ano."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L6-T-literatura-compl-02",
+  "ficha_ok": false,
+  "referencias": [
+   {
+    "source": "Pessoa, Mensagem (1934)",
+    "citation": "obra do ortônimo",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.wikipedia.org/wiki/Mensagem",
+     "https://www.britannica.com/biography/Fernando-Pessoa",
+     "https://penguinlivros.pt/wp-content/uploads/2025/08/Mensagem_excertosite.pdf"
+    ],
+    "correcao": null,
+    "obs": "Mensagem (1934, unico livro em portugues publicado em vida, sob o nome do ortonimo) confirmado. Mas NAO sustenta a parte 'heteronimos' do titulo."
+   }
+  ],
+  "obs": "Unica referencia nao cobre heteronimos (Caeiro, Reis, Campos). Acrescentar fonte verificada sobre heteronimos (ex.: edicoes criticas/Britannica 'Fernando Pessoa', URL retornada por busca, nao lida integralmente) antes de publicar."
+ },
+ {
+  "source_id": "L2-educ_redoficial-teo-01",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Conteúdos programáticos de bancas (CEBRASPE, FGV, FCC, VUNESP, CESGRANRIO etc.)",
+    "citation": "Tópico de teorias da aprendizagem consta nos programas...",
+    "url_original": "https://www.cebraspe.org.br/concursos",
+    "url_final": "http://www.cebraspe.org.br/concursos/",
+    "http_status": 301,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://www.estantevirtual.com.br/livro/ciencia-e-comportamento-humano-HB2-2290-000-BK",
+     "https://edisciplinas.usp.br/mod/resource/view.php?id=4763055",
+     "https://riull.ull.es/xmlui/bitstream/handle/915/10652/Q_25_%282012%29_02.pdf",
+     "https://cursosextensao.usp.br/pluginfile.php/774976/mod_resource/content/2/Publica%C3%A7%C3%B5es%20Piaget%20no%20Brasil.pdf"
+    ],
+    "correcao": {
+     "source": "Obras primarias: PIAGET, J.; INHELDER, B. A psicologia da criança. São Paulo: Difel, 1968; VYGOTSKY, L. S. A formação social da mente. São Paulo: Martins Fontes, 1994; SKINNER, B. F. Ciência e comportamento humano. São Paulo: Martins Fontes, 2003; AUSUBEL, D. P. Aquisição e retenção de conhecimentos: uma perspectiva cognitiva. Lisboa: Plátano, 2003.",
+     "citation": "Teorias de Piaget, Vygotsky, Skinner e Ausubel.",
+     "url": null
+    },
+    "obs": "WebFetch /concursos retornou 301 para /concursos/ e a pagina so tem banner institucional ('O melhor em avaliacao de pessoas'); a home e portal institucional/listagem de concursos. Referencia generica (pagina inicial de orgao/banca) nao sustenta o conteudo; ver correcao."
+   }
+  ],
+  "obs": "Publicavel com a correcao (obras existem; ver fichas de psicologia)."
+ },
+ {
+  "source_id": "L5-0005-politicas_publicas-teoria-T01",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "SECCHI, Leonardo. Políticas Públicas: conceitos, esquemas de análise, casos práticos. Cengage Learning.",
+    "citation": "Ciclo de políticas públicas em sete fases",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://periodicos.ufpb.br/index.php/rppi/article/view/35985",
+     "https://dialnet.unirioja.es/descarga/articulo/7898044.pdf",
+     "https://issuu.com/cengagebrasil/docs/9788522113538"
+    ],
+    "correcao": {
+     "source": "SECCHI, Leonardo. Políticas públicas: conceitos, esquemas de análise, casos práticos. 2. ed. São Paulo: Cengage Learning, 2013.",
+     "citation": "Ciclo de políticas públicas em sete fases (identificação do problema, agenda, alternativas, decisão, implementação, avaliação, extinção).",
+     "url": "https://periodicos.ufpb.br/index.php/rppi/article/view/35985"
+    },
+    "obs": "Existe e as 7 fases conferem. Edicao 2013 vs 2014 divergem entre fontes; conferir ficha catalografica."
+   },
+   {
+    "source": "KINGDON, John W. Agendas, Alternatives, and Public Policies.",
+    "citation": "Modelo dos múltiplos fluxos e janela de oportunidade",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://en.wikipedia.org/wiki/Multiple_streams_framework",
+     "https://assets.cambridge.org/97810094/94502/excerpt/9781009494502_excerpt.pdf",
+     "https://www.goodreads.com/book/show/77261"
+    ],
+    "correcao": null,
+    "obs": "Obra (1984) e conceitos (3 fluxos, policy window) confirmados em fontes secundarias; sem texto primario. Citacao sem editora/ano: sugerir 'Boston: Little, Brown, 1984' (nao verificado nesta rodada)."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L5-0005-politicas_publicas-teoria-T02",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "BRASIL. Casa Civil da Presidência da República; IPEA. Avaliação de políticas públicas: guia prático de análise ex post.",
+    "citation": "Avaliação ex post, de processo, resultados e impacto",
+    "url_original": null,
+    "url_final": "https://www.gov.br/cultura/pt-br/assuntos/plano-nacional-de-cultura/imagem/arquivos-pdf-documentos/copy2_of_AvaliaodePolticasPblicasGuiaPrticodeAnliseExPost.pdf",
+    "http_status": null,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://edisciplinas.usp.br/mod/resource/view.php?id=5056181",
+     "https://www.gov.br/plataformamaisbrasil/pt-br/ajuda/Apresentacoes/arquivos-e-imagens/painel_8_-_fabiana_rodopoulos_casacivil.pdf",
+     "https://www.gov.br/planejamento/pt-br/assuntos/avaliacao-de-politicas-publicas/conselho-de-monitoramento-e-avaliacao-de-politicas-publicas-cmap/boletins-informativos/como-sao-realizadas-resultados-e-o-papel-do-cmap"
+    ],
+    "correcao": {
+     "source": "BRASIL. Casa Civil da Presidência da República; Ministério da Fazenda; Ministério do Planejamento, Desenvolvimento e Gestão; Ministério da Transparência e CGU. Avaliação de políticas públicas: guia prático de análise ex post. v. 2. Brasília, 2018.",
+     "citation": "Avaliação ex post.",
+     "url": "https://www.gov.br/cultura/pt-br/assuntos/plano-nacional-de-cultura/imagem/arquivos-pdf-documentos/copy2_of_AvaliaodePolticasPblicasGuiaPrticodeAnliseExPost.pdf"
+    },
+    "obs": "Existe (v.2, 2018). Citacao omite volume/ano e co-autores; Ipea consta em registro de catalogo, nao na folha de rosto (dado conflitante). Conteudo detalhado do PDF nao lido."
+   },
+   {
+    "source": "BRASIL. Casa Civil da Presidência da República. Avaliação de políticas públicas: guia prático de análise ex ante.",
+    "citation": "Avaliação ex ante",
+    "url_original": null,
+    "url_final": "https://www.gov.br/casacivil/pt-br/assuntos/downloads/153743_analise-ex-ante_web_novo.pdf",
+    "http_status": null,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://www.gov.br/casacivil/pt-br/assuntos/downloads/153743_analise-ex-ante_web_novo.pdf",
+     "https://repositorio.ipea.gov.br/server/api/core/bitstreams/c44e9573-6a7e-4ef6-b505-6f9cccd7cb3e/content"
+    ],
+    "correcao": {
+     "source": "BRASIL. Casa Civil da Presidência da República; Ipea et al. Avaliação de políticas públicas: guia prático de análise ex ante. v. 1. Brasília: Ipea, 2018. ISBN 978-85-7811-319-3.",
+     "citation": "Avaliação ex ante.",
+     "url": "https://www.gov.br/casacivil/pt-br/assuntos/downloads/153743_analise-ex-ante_web_novo.pdf"
+    },
+    "obs": "Existe (v.1, 2018, 192 p.). Detalhe vem de resultados de busca, PDF nao aberto na integra."
+   }
+  ],
+  "obs": "Observacao: a ficha cita 'monitoramento' no titulo; os guias tratam avaliacao ex ante/ex post, monitoramento nao confirmado nelas. Nenhuma ref cobre monitoramento explicitamente; considerar acrescentar fonte (ex.: CMAP/Planejamento)."
+ },
+ {
+  "source_id": "L5-0005-politicas_publicas-teoria-T03",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "SECCHI, Leonardo. Políticas Públicas: conceitos, esquemas de análise, casos práticos. Cengage Learning.",
+    "citation": "Atores, abordagens estatista e multicêntrica",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://periodicos.ufpb.br/index.php/rppi/article/view/35985",
+     "https://issuu.com/cengagebrasil/docs/9788522113538"
+    ],
+    "correcao": null,
+    "obs": "Obra existe; estrutura em 5 dimensoes (atores/abordagens) so confirmada em resenha; 'estatista e multicentrica' nao lida no texto. Completar edicao (2. ed., 2013)."
+   },
+   {
+    "source": "LIPSKY, Michael. Street-Level Bureaucracy.",
+    "citation": "Burocracia de nível de rua",
+    "url_original": null,
+    "url_final": "https://www.russellsage.org/node/14089",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://www.russellsage.org/node/14089",
+     "https://muse.jhu.edu/book/15024"
+    ],
+    "correcao": {
+     "source": "LIPSKY, Michael. Street-level bureaucracy: dilemmas of the individual in public services. 30th anniversary expanded ed. New York: Russell Sage Foundation, 2010 (1. ed. 1980).",
+     "citation": "Burocracia de nível de rua.",
+     "url": "https://www.russellsage.org/node/14089"
+    },
+    "obs": "Verificado na pagina da editora (WebFetch 200): titulo completo, 1980/2010, ISBN 978-0-87154-544-2."
+   },
+   {
+    "source": "LOWI, Theodore J. Tipologia de políticas públicas (1964; 1972).",
+    "citation": "Políticas distributivas, redistributivas, regulatórias e constitutivas",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://en.wikipedia.org/wiki/Theodore_J._Lowi",
+     "https://eclass.duth.gr/modules/document/file.php/435435/lowi1972%20%281%29.pdf",
+     "https://cambridge.org/core/journals/ps-political-science-and-politics/article/contributions-of-theodore-lowi-to-political-analysis-and-democratic-theory/513A6B4238A4610E0A4FF8D284ACE923"
+    ],
+    "correcao": {
+     "source": "LOWI, Theodore J. American business, public policy, case-studies, and political theory. World Politics, v. 16, n. 4, p. 677-715, 1964; LOWI, T. J. Four systems of policy, politics, and choice. Public Administration Review, v. 32, n. 4, p. 298-310, 1972.",
+     "citation": "Tipologia: distributivas, redistributivas, regulatórias e constitutivas.",
+     "url": null
+    },
+    "obs": "Citacao original e vaga (sem titulos). Tipologia confirmada."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L2-linguagens_ex-teo-01",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Conteúdos programáticos de bancas (CEBRASPE, FGV, FCC, VUNESP, CESGRANRIO etc.)",
+    "citation": "Concordância verbal consta nos programas...",
+    "url_original": "https://www.cebraspe.org.br/concursos",
+    "url_final": "http://www.cebraspe.org.br/concursos/",
+    "http_status": 301,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://bibliotecadigital.tse.jus.br/bitstreams/1c8910f2-81ed-497c-bfac-f7f28f31ee0e/download",
+     "https://en.wikipedia.org/wiki/Evanildo_Bechara"
+    ],
+    "correcao": {
+     "source": "BECHARA, Evanildo. Moderna gramática portuguesa. 40. ed. Rio de Janeiro: Nova Fronteira; Lucerna, 2024.",
+     "citation": "Concordância verbal (sintaxe de concordância).",
+     "url": null
+    },
+    "obs": "WebFetch /concursos retornou 301 para /concursos/ e a pagina so tem banner institucional ('O melhor em avaliacao de pessoas'); a home e portal institucional/listagem de concursos. Referencia generica (pagina inicial de orgao/banca) nao sustenta o conteudo; ver correcao. Correcao: Bechara. Obra e editora existem (WebSearch); edição e ano ausentes na citação original (40a ed. citada em fontes secundarias; ano conflita entre fontes, conferir ficha catalografica). Capitulo especifico nao confirmado por texto; obra e gramatica geral que cobre o topico."
+   }
+  ],
+  "obs": "Publicavel com a correcao, mas capitulo de concordancia do Bechara nao confirmado por texto; recomenda-se conferir o indice da edicao usada."
+ },
+ {
+  "source_id": "L5-0005-psicologia_educacao-teoria-T01",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "PIAGET, J.; INHELDER, B. A psicologia da criança",
+    "citation": "Síntese dos estágios do desenvolvimento cognitivo.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://cursosextensao.usp.br/pluginfile.php/774976/mod_resource/content/2/Publica%C3%A7%C3%B5es%20Piaget%20no%20Brasil.pdf"
+    ],
+    "correcao": {
+     "source": "PIAGET, J.; INHELDER, B. A psicologia da criança. Trad. Octavio M. Cajado. São Paulo: Difel, 1968.",
+     "citation": "Síntese dos estágios do desenvolvimento cognitivo.",
+     "url": null
+    },
+    "obs": "Existe: Difel, Sao Paulo, 1968, trad. Octavio M. Cajado. Citacao sem edicao."
+   },
+   {
+    "source": "PIAGET, J. A construção do real na criança",
+    "citation": "Período sensório-motor e permanência do objeto.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.ufrgs.br/psicoeduc/?p=354",
+     "https://www.unige.ch/piaget/piaget1937CRE_01",
+     "https://revistas.marilia.unesp.br/index.php/scheme/article/view/7660/4867"
+    ],
+    "correcao": null,
+    "obs": "Obra existe (orig. La construction du réel chez l'enfant, 1937); permanencia do objeto confirmada. Editora/edicao brasileira nao confirmada."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L5-0005-psicologia_educacao-teoria-T02",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "VYGOTSKY, L. S. A formação social da mente",
+    "citation": "Internalização e zona de desenvolvimento proximal.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://edisciplinas.usp.br/mod/resource/view.php?id=4763055",
+     "https://www.ufrgs.br/psicoeduc/chasqueweb/vygotsky/interacao-vygotsky.htm"
+    ],
+    "correcao": {
+     "source": "VYGOTSKY, L. S. A formação social da mente. Trad. José Cipolla Neto et al. São Paulo: Martins Fontes, 1994.",
+     "citation": "Internalização e zona de desenvolvimento proximal.",
+     "url": null
+    },
+    "obs": "Existe: Martins Fontes, 1994, trad. J. Cipolla Neto (ref. academica). Citacao sem edicao."
+   },
+   {
+    "source": "VYGOTSKY, L. S. Pensamento e linguagem",
+    "citation": "Relação entre pensamento, fala e fala interior.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://edisciplinas.usp.br/mod/resource/view.php?id=4763056",
+     "https://edisciplinas.usp.br/pluginfile.php/7630412/mod_resource/content/1/pensamentolinguagem.pdf"
+    ],
+    "correcao": {
+     "source": "VYGOTSKI, L. S. A construção do pensamento e da linguagem. Trad. Paulo Bezerra. São Paulo: Martins Fontes, 2001.",
+     "citation": "Relação entre pensamento, fala e fala interior.",
+     "url": null
+    },
+    "obs": "Edicao brasileira 'Pensamento e linguagem' (Martins Fontes) baseada em traducao inglesa resumida foi substituida em 2001 por 'A construcao do pensamento e da linguagem' (trad. Paulo Bezerra), versao integral."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L5-0005-psicologia_educacao-teoria-T03",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "SKINNER, B. F. Ciência e comportamento humano",
+    "citation": "Condicionamento operante, reforço e punição.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://www.estantevirtual.com.br/livro/ciencia-e-comportamento-humano-HB2-2290-000-BK",
+     "https://www.scielo.br/j/pcp/a/RYLJ5RLYYncbcGs5fgkTtSL/"
+    ],
+    "correcao": {
+     "source": "SKINNER, B. F. Ciência e comportamento humano. São Paulo: Martins Fontes, 2003 (orig. 1953).",
+     "citation": "Condicionamento operante, reforço e punição.",
+     "url": null
+    },
+    "obs": "Existe (1953; Martins Fontes, 2003, ISBN 9788533619357 em listagem de sebo). Citacao sem edicao."
+   },
+   {
+    "source": "AUSUBEL, D. P. Aquisição e retenção de conhecimentos: uma perspectiva cognitiva",
+    "citation": "Aprendizagem significativa e subsunçores.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://riull.ull.es/xmlui/bitstream/handle/915/10652/Q_25_%282012%29_02.pdf",
+     "https://core.ac.uk/download/61417944.pdf"
+    ],
+    "correcao": {
+     "source": "AUSUBEL, D. P. Aquisição e retenção de conhecimentos: uma perspectiva cognitiva. Lisboa: Plátano, 2003 (orig. Kluwer, 2000).",
+     "citation": "Aprendizagem significativa e subsunçores.",
+     "url": null
+    },
+    "obs": "Existe: Lisboa, Plátano, 2003 (outra fonte diz 2002), traducao de The acquisition and retention of knowledge (Kluwer, 2000). Edicao portuguesa (Portugal)."
+   },
+   {
+    "source": "RYAN, R. M.; DECI, E. L. Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist, v. 55, n. 1, p. 68-78, 2000.",
+    "citation": "Necessidades psicológicas básicas e motivação intrínseca.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+     "https://apa.org/research-practice/conduct-research/self-determination-theory"
+    ],
+    "correcao": null,
+    "obs": "Citacao exata confirmada (Am Psychol 2000;55(1):68-78, DOI 10.1037/0003-066X.55.1.68; competencia, autonomia, pertencimento). WebFetch do PubMed devolveu so aviso de cookies; confirmacao via WebSearch."
+   }
+  ],
+  "obs": ""
+ }
+]

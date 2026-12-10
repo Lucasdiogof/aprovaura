@@ -1,0 +1,483 @@
+[
+ {
+  "source_id": "L2-humanas_ex-teo-03",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "UNEP Ozone Secretariat — The Montreal Protocol",
+    "citation": "Protocolo de Montreal (1987), eliminacao progressiva de substancias que destroem a camada de ozonio.",
+    "url_original": "https://ozone.unep.org/treaties/montreal-protocol",
+    "url_final": "https://ozone.unep.org/treaties/montreal-protocol",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://ozone.unep.org/treaties/montreal-protocol"
+    ],
+    "correcao": null,
+    "obs": "Pagina confirma assinatura 1987, entrada em vigor 1989, eliminacao progressiva de SDO."
+   },
+   {
+    "source": "UNFCCC — The Paris Agreement",
+    "citation": "Acordo de Paris (2015): meta de temperatura e contribuicoes nacionalmente determinadas.",
+    "url_original": "https://unfccc.int/process-and-meetings/the-paris-agreement",
+    "url_final": "https://unfccc.int/process-and-meetings/the-paris-agreement",
+    "http_status": 200,
+    "veredito": "nao_verificavel",
+    "evidencia": [
+     "https://unfccc.int/process-and-meetings/the-paris-agreement",
+     "https://www.un.org/en/climatechange/all-about-ndcs"
+    ],
+    "correcao": null,
+    "obs": "Pagina UNFCCC responde 200 mas e shell JS (953 bytes) ilegivel para fetch; un.org retornou 403. Existencia do Acordo/NDCs/meta 1,5C confirmada so via WebSearch (unep.org, un.org, WRI). Nao conta como ok."
+   },
+   {
+    "source": "UNFCCC — What is the Kyoto Protocol?",
+    "citation": "Protocolo de Quioto (1997): metas para paises do Anexo I.",
+    "url_original": "https://unfccc.int/kyoto_protocol",
+    "url_final": "https://unfccc.int/kyoto_protocol",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://legal.un.org/avl/ha/kpccc/kpccc.html",
+     "https://unfccc.int/kyoto_protocol"
+    ],
+    "correcao": {
+     "source": "UN Audiovisual Library of International Law - Kyoto Protocol to the UNFCCC",
+     "citation": "Protocolo de Quioto, adotado em 11/12/1997 (COP3); Partes do Anexo I: reducao de pelo menos 5% abaixo dos niveis de 1990 em 2008-2012 (art. 3.1); em vigor desde 16/02/2005.",
+     "url": "https://legal.un.org/avl/ha/kpccc/kpccc.html"
+    },
+    "obs": "URL UNFCCC e shell JS ilegivel; substituida por pagina da ONU lida e conferida."
+   }
+  ],
+  "obs": "Ficha publicavel: Montreal ok + Quioto corrigido verificado. Paris pendente de fonte legivel (sugestao: texto do Acordo em unfccc.int ou treaties.un.org, a conferir manualmente)."
+ },
+ {
+  "source_id": "L6-T-filosofia-compl-02",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Nietzsche, O nascimento da tragédia (1872); Genealogia da moral (1887); A gaia ciência (1882); Assim falou Zaratustra (1883-85)",
+    "citation": "Obras primarias dos conceitos tratados.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://plato.stanford.edu/entries/nietzsche/"
+    ],
+    "correcao": null,
+    "obs": "SEP Nietzsche cita Nascimento da Tragedia (1872), Genealogia da moral, Gaia ciencia, Zaratustra. Datas conferem (Genealogia 1887; Gaia ciencia 1882, 2a ed. 1887; Zaratustra 1883-85)."
+   },
+   {
+    "source": "Stanford Encyclopedia of Philosophy — Friedrich Nietzsche",
+    "citation": "Visao geral academica de apolineo/dionisiaco, genealogia, vontade de potencia e niilismo.",
+    "url_original": "https://plato.stanford.edu/entries/nietzsche/",
+    "url_final": "https://plato.stanford.edu/entries/nietzsche/",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://plato.stanford.edu/entries/nietzsche/",
+     "https://plato.stanford.edu/entries/nietzsche-aesthetics/"
+    ],
+    "correcao": {
+     "source": "Stanford Encyclopedia of Philosophy - Nietzsche's Aesthetics",
+     "citation": "Distincao apolineo/dionisiaco em O nascimento da tragedia (sec. 2.2).",
+     "url": "https://plato.stanford.edu/entries/nietzsche-aesthetics/"
+    },
+    "obs": "Entrada geral Nietzsche NAO menciona apolineo/dionisiaco (0 ocorrencias no HTML); cobre genealogia, niilismo, revaloracao (ok). Manter a geral para transvaloracao e adicionar Aesthetics para apolineo/dionisiaco."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L2-exatas_hum_ex-teo-03",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Stanford Encyclopedia of Philosophy — The Analysis of Knowledge",
+    "citation": "Crenca verdadeira justificada e problema de Gettier (1963).",
+    "url_original": "https://plato.stanford.edu/entries/knowledge-analysis/",
+    "url_final": "https://plato.stanford.edu/entries/knowledge-analysis/",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://plato.stanford.edu/entries/knowledge-analysis/"
+    ],
+    "correcao": null,
+    "obs": "Entrada \"The Analysis of Knowledge\": crenca verdadeira justificada e Gettier 1963 (secs. 1 e 3)."
+   },
+   {
+    "source": "Stanford Encyclopedia of Philosophy — Epistemology",
+    "citation": "Racionalismo, empirismo, ceticismo.",
+    "url_original": "https://plato.stanford.edu/entries/epistemology/",
+    "url_final": "https://plato.stanford.edu/entries/epistemology/",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://plato.stanford.edu/entries/epistemology/"
+    ],
+    "correcao": null,
+    "obs": "Entrada \"Epistemology\": ceticismo (sec. 6), racionalismo/empirismo apenas dentro de a priori (sec. 5.4) - cobertura parcial."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L6-0006-filosofia-teoria-T03",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Hobbes, Leviatã (1651); Locke, Segundo tratado sobre o governo civil (1689); Rousseau, Do contrato social (1762)",
+    "citation": "Obras primarias.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://plato.stanford.edu/entries/hobbes-moral/",
+     "https://plato.stanford.edu/entries/locke-political/",
+     "https://plato.stanford.edu/entries/rousseau/"
+    ],
+    "correcao": null,
+    "obs": "Obras existem e datas batem: Leviata 1651 (SEP Hobbes), Segundo tratado de Locke (SEP Locke; edicao impressa em 1689, datada 1690), Do contrato social 1762 (SEP Rousseau)."
+   },
+   {
+    "source": "Stanford Encyclopedia of Philosophy — Social Contract Theory",
+    "citation": "Visao academica comparada dos contratualistas.",
+    "url_original": "https://plato.stanford.edu/entries/contractarianism-contemporary/",
+    "url_final": "https://plato.stanford.edu/entries/contractarianism-contemporary/",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://plato.stanford.edu/entries/contractarianism-contemporary/"
+    ],
+    "correcao": {
+     "source": "Stanford Encyclopedia of Philosophy - Hobbes's Moral and Political Philosophy; Locke's Political Philosophy; Jean Jacques Rousseau",
+     "citation": "Estado de natureza, consentimento e vontade geral nos tres contratualistas classicos.",
+     "url": "https://plato.stanford.edu/entries/hobbes-moral/ ; https://plato.stanford.edu/entries/locke-political/ ; https://plato.stanford.edu/entries/rousseau/"
+    },
+    "obs": "Entrada citada trata de abordagens CONTEMPORANEAS (Gauthier, Rawls, Scanlon); classicos so como pano de fundo. Trocar pelas tres entradas dedicadas, todas lidas."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L6-T-filosofia-compl-04",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Sartre, O existencialismo é um humanismo (1946); O ser e o nada (1943); Beauvoir, O segundo sexo (1949)",
+    "citation": "Obras primarias.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://plato.stanford.edu/entries/sartre/",
+     "https://plato.stanford.edu/entries/beauvoir/"
+    ],
+    "correcao": null,
+    "obs": "SEP Sartre cita O ser e o nada e O existencialismo e um humanismo; SEP Beauvoir cita O segundo sexo e 1949. Ano 1943/1946 nao conferido linha a linha."
+   },
+   {
+    "source": "Stanford Encyclopedia of Philosophy — Existentialism",
+    "citation": "Visao geral academica.",
+    "url_original": "https://plato.stanford.edu/entries/existentialism/",
+    "url_final": "https://plato.stanford.edu/entries/existentialism/",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://plato.stanford.edu/entries/existentialism/"
+    ],
+    "correcao": null,
+    "obs": "Liberdade, ansiedade (nao \"angustia\" literal), responsabilidade, Sartre."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L6-0006-filosofia-teoria-T01",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Platão, A República, livro VII (514a-521b)",
+    "citation": "Alegoria da caverna.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Rep.+7.514a"
+    ],
+    "correcao": null,
+    "obs": "Perseus confirma 514a como inicio do Livro VII; alegoria da caverna e conhecimento geral da obra (Stephanus 514a-521b)."
+   },
+   {
+    "source": "Stanford Encyclopedia of Philosophy — Plato",
+    "citation": "Teoria das Formas e epistemologia platonica.",
+    "url_original": "https://plato.stanford.edu/entries/plato/",
+    "url_final": "https://plato.stanford.edu/entries/plato/",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://plato.stanford.edu/entries/plato/"
+    ],
+    "correcao": null,
+    "obs": "Cobre Teoria das Formas; NAO menciona a caverna e epistemologia so parcial. Suporta a parte das Formas."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L6-0006-filosofia-teoria-T02",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Kant, Resposta à pergunta: o que é Esclarecimento? (1784)",
+    "citation": "Texto primario; lema Sapere aude, menoridade, uso publico e privado da razao.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://en.wikipedia.org/wiki/Answering_the_Question:_What_Is_Enlightenment%3F"
+    ],
+    "correcao": null,
+    "obs": "Kant 1784, Berlinische Monatsschrift, Sapere aude, menoridade. Fonte secundaria (Wikipedia); distincao uso publico/privado nao aparece na pagina. Recomenda-se edicao/traducao canonica."
+   },
+   {
+    "source": "Stanford Encyclopedia of Philosophy — Immanuel Kant",
+    "citation": "Autonomia e imperativo categorico.",
+    "url_original": "https://plato.stanford.edu/entries/kant/",
+    "url_final": "https://plato.stanford.edu/entries/kant/",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://plato.stanford.edu/entries/kant/"
+    ],
+    "correcao": null,
+    "obs": "Autonomia, Iluminismo, imperativo categorico (sec. 5.4)."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L6-T-filosofia-compl-01",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Platão, A República, livro VII",
+    "citation": "alegoria da caverna",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.perseus.tufts.edu/hopper/text?doc=Plat.+Rep.+7.514a"
+    ],
+    "correcao": null,
+    "obs": "Republica VII contem a alegoria da caverna (514a ss.). Citacao sem edicao/traducao e sem URL; sugere-se acrescentar URL Perseus."
+   }
+  ],
+  "obs": "Unica referencia, generica quanto a edicao."
+ },
+ {
+  "source_id": "L2-humanas_ex-teo-02",
+  "ficha_ok": false,
+  "referencias": [
+   {
+    "source": "IBGE Educa — Biomas brasileiros",
+    "citation": "Seis biomas continentais (classificacao IBGE).",
+    "url_original": "https://educa.ibge.gov.br/jovens/conheca-o-brasil/territorio/18307-biomas-brasileiros.html",
+    "url_final": "https://educa.ibge.gov.br/jovens/conheca-o-brasil/territorio/18307-biomas-brasileiros.html",
+    "http_status": 403,
+    "veredito": "nao_verificavel",
+    "evidencia": [
+     "https://educa.ibge.gov.br/jovens/conheca-o-brasil/territorio/18307-biomas-brasileiros.html",
+     "https://educa.ibge.gov.br/jovens/materias-especiais/21592-os-biomas-brasileiros.html",
+     "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/25798-ibge-lanca-mapa-inedito-de-biomas-e-sistema-costeiro-marinho.html"
+    ],
+    "correcao": null,
+    "obs": "Todos os dominios IBGE retornam 403/bloqueio anti-bot via WebFetch e curl (Incapsula/Cloudflare). WebSearch confirma 6 biomas continentais (Amazonia, Mata Atlantica, Caatinga, Cerrado, Pantanal, Pampa) mas nao clima/solo/vegetacao. PDFs IBGE baixados sao binarios ilegiveis. Revisar manualmente em navegador."
+   }
+  ],
+  "obs": "Unica referencia nao verificada: ficha nao publicavel ate conferencia manual da pagina IBGE ou troca por fonte lida."
+ },
+ {
+  "source_id": "L2-humanas_ex-teo-01",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Boris Fausto, História do Brasil (Edusp)",
+    "citation": "Periodo colonial: acucar, mineracao, administracao.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://repositorio.usp.br/item/001849654",
+     "https://openlibrary.org/books/OL1755822W"
+    ],
+    "correcao": null,
+    "obs": "Historia do Brasil, Edusp, existe (varias edicoes; 14a ed. 2013). Edicao nao especificada na citacao. Abrange periodo colonial."
+   },
+   {
+    "source": "Caio Prado Júnior, Formação do Brasil Contemporâneo (1942)",
+    "citation": "Sentido da colonizacao e pacto colonial.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://www.marxists.org/portugues/junior/1942/mes/90.htm"
+    ],
+    "correcao": null,
+    "obs": "Capitulo \"Sentido da Colonizacao\" de Formacao do Brasil Contemporaneo (1942) lido: acucar, mineracao, exportacao. Nota: pacto colonial aparece como conceito de Novais/Prado; ok como sentido da colonizacao."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L6-0006-sociologia-teoria-T01",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Durkheim, As regras do método sociológico (1895); Da divisão do trabalho social (1893); O suicídio (1897)",
+    "citation": "Obras primarias.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://iep.utm.edu/emile-durkheim/"
+    ],
+    "correcao": null,
+    "obs": "IEP confirma Divisao do trabalho (1893), Regras do metodo (1895), O suicidio (1897)."
+   },
+   {
+    "source": "Stanford Encyclopedia of Philosophy — Émile Durkheim",
+    "citation": "Fato social, solidariedade, anomia.",
+    "url_original": "https://plato.stanford.edu/entries/durkheim/",
+    "url_final": "https://plato.stanford.edu/entries/durkheim/",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://plato.stanford.edu/entries/durkheim/"
+    ],
+    "correcao": {
+     "source": "Internet Encyclopedia of Philosophy - Emile Durkheim (1858-1917)",
+     "citation": "Fato social, solidariedade mecanica e organica, anomia.",
+     "url": "https://iep.utm.edu/emile-durkheim/"
+    },
+    "obs": "SEP /durkheim/ responde 200 mas titulo \"Not Yet Available\": entrada inexistente. Substituida por IEP, lida e conferida."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L6-0006-sociologia-teoria-T02",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Weber, Economia e sociedade (1922); A ética protestante e o espírito do capitalismo (1904-1905); A política como vocação (1919)",
+    "citation": "Obras primarias.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://plato.stanford.edu/entries/weber/"
+    ],
+    "correcao": null,
+    "obs": "SEP Weber cita Economia e sociedade e A etica protestante; \"A politica como vocacao\" nao localizada por grep na entrada - nao verificada, mas obra e datas (1919) sao canonicas; recomenda-se checar."
+   },
+   {
+    "source": "Stanford Encyclopedia of Philosophy — Max Weber",
+    "citation": "Acao social, tipos ideais, dominacao.",
+    "url_original": "https://plato.stanford.edu/entries/weber/",
+    "url_final": "https://plato.stanford.edu/entries/weber/",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://plato.stanford.edu/entries/weber/"
+    ],
+    "correcao": null,
+    "obs": "Verstehen/acao, tipos ideais (5.2), dominacao legitima (6.1), racionalizacao."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L6-T-sociologia-compl-01",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Weber, Economia e sociedade",
+    "citation": "tipos de ação social e de dominação",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://plato.stanford.edu/entries/weber/"
+    ],
+    "correcao": null,
+    "obs": "Economia e sociedade citada na SEP Weber; trata de tipos de acao social e dominacao. Citacao sem edicao/URL."
+   }
+  ],
+  "obs": "Unica referencia, generica quanto a edicao."
+ },
+ {
+  "source_id": "L6-0006-sociologia-teoria-T03",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Marx e Engels, Manifesto Comunista (1848); Marx, O capital, livro I (1867); Manuscritos econômico-filosóficos (1844)",
+    "citation": "Obras primarias.",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://plato.stanford.edu/entries/marx/"
+    ],
+    "correcao": null,
+    "obs": "SEP Marx cita Manifesto Comunista e O capital; Manuscritos de 1844 cobertos no tema alienacao (nao conferido literalmente)."
+   },
+   {
+    "source": "Stanford Encyclopedia of Philosophy — Karl Marx",
+    "citation": "Materialismo historico, alienacao, mais-valia.",
+    "url_original": "https://plato.stanford.edu/entries/marx/",
+    "url_final": "https://plato.stanford.edu/entries/marx/",
+    "http_status": 200,
+    "veredito": "ok",
+    "evidencia": [
+     "https://plato.stanford.edu/entries/marx/"
+    ],
+    "correcao": null,
+    "obs": "Materialismo historico (sec. 2), alienacao (sec. 1), mais-valia (3.2-3.3), classes."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L6-T-sociologia-compl-03",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Marx e Engels, Manifesto Comunista (1848); Marx, O capital",
+    "citation": "obras citadas",
+    "url_original": null,
+    "url_final": null,
+    "http_status": null,
+    "veredito": "ok",
+    "evidencia": [
+     "https://plato.stanford.edu/entries/marx/"
+    ],
+    "correcao": null,
+    "obs": "Manifesto Comunista e O capital citados na SEP Marx. Citacao sem edicao/URL."
+   }
+  ],
+  "obs": "Unica referencia, generica quanto a edicao."
+ }
+]

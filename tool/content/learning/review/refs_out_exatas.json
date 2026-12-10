@@ -1,0 +1,348 @@
+[
+ {
+  "source_id": "L2-natureza_ex-teo-01",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "INEP — Matriz de Referência do ENEM",
+    "citation": "Tópico consta na Matriz de Referência do ENEM (Ciências da Natureza); texto e exemplos criados pelo autor.",
+    "url_original": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+    "url_final": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+     "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf",
+     "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf"
+    ],
+    "correcao": {
+     "source": "INEP — Matriz de Referência do ENEM (documento oficial, 2012), Objetos de conhecimento associados às Matrizes de Referência",
+     "citation": "INEP. Matriz de Referência ENEM. Brasília: MEC/INEP, 2012. Biologia: 'Moléculas, células e tecidos — Divisão celular'; 'Hereditariedade e diversidade da vida'; Ciências da Natureza H13 (mecanismos de transmissão da vida).",
+     "url": "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf"
+    },
+    "obs": "Página-hub do ENEM (200, conteúdo lido): lista editais, orientações e 'Outros documentos', mas não sustenta o tópico da ficha. Genérica. Matriz lista 'Divisão celular' e hereditariedade entre os objetos de conhecimento, mas não detalha cromossomos em mitose/meiose: sustenta a presença do tópico no ENEM, não o conteúdo factual. Matriz (24 págs) lida via pdftotext; vigência para 2026 não confirmada (link oficial v1 retorna só a capa; verificar no edital ENEM 2026)."
+   }
+  ],
+  "obs": "Matriz ENEM comprova que o tópico é cobrado, mas não verifica o conteúdo científico; sugere-se adicionar livro-texto (ex.: OpenStax Biology 2e, não verificado aqui)."
+ },
+ {
+  "source_id": "L1-teo-003",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Conteúdos programáticos de bancas (CEBRASPE, FGV, FCC, VUNESP, CESGRANRIO etc.)",
+    "citation": "Tópico de medidas de tendência central consta na matriz de matemática/estatística do ENEM e em programas de bancas (estrutura de conteúdo); exemplos criados pelo autor.",
+    "url_original": "https://www.cebraspe.org.br/concursos",
+    "url_final": "https://www.cebraspe.org.br/concursos/",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://www.cebraspe.org.br/concursos",
+     "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data"
+    ],
+    "correcao": {
+     "source": "OpenStax — Introductory Statistics 2e, seção 2.5 Measures of the Center of the Data",
+     "citation": "Illowsky, B.; Dean, S. Introductory Statistics 2e. OpenStax, 2023, seção 2.5 (média, mediana, moda).",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data"
+    },
+    "obs": "HTTP 301 -> /concursos/ (200). Página institucional da banca, sem conteúdo programático; genérica. Seção 2.5 lida: cobre média, mediana e moda e quando usar cada uma. Complementar: Matriz ENEM 2012 (Estatística: 'medidas de tendência central (médias, moda e mediana)'; H27) em https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf. Fonte é de livro-texto em inglês; sem fonte de banca verificável."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L2-estat_econ-teo-01",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "OpenStax — Introductory Statistics 2e (medidas de dispersão: variância e desvio padrão)",
+    "citation": "Livro-texto aberto (CC BY) que trata de desvio padrão populacional e amostral; texto e exemplos desta ficha criados pelo autor.",
+    "url_original": "https://openstax.org/details/books/introductory-statistics-2e",
+    "url_final": "https://openstax.org/details/books/introductory-statistics-2e",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://openstax.org/details/books/introductory-statistics-2e",
+     "https://openstax.org/books/introductory-statistics-2e/pages/preface",
+     "https://openstax.org/books/introductory-statistics-2e/pages/2-7-measures-of-the-spread-of-the-data"
+    ],
+    "correcao": {
+     "source": "OpenStax — Introductory Statistics 2e, seção 2.7 Measures of the Spread of the Data",
+     "citation": "Illowsky, B.; Dean, S. Introductory Statistics 2e. OpenStax, 2023 (2e), seção 2.7. Licença CC BY-NC-SA 4.0 (não CC BY).",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-7-measures-of-the-spread-of-the-data"
+    },
+    "obs": "Landing do livro (200): cita livro-texto específico, porém sem seção; licença informada na citação (CC BY) diverge do prefácio (CC BY-NC-SA 4.0). Seção 2.7 lida: define variância e desvio padrão populacional (N) e amostral (n-1). Licença na citação original (CC BY) está errada: o prefácio informa CC BY-NC-SA 4.0 (uso apenas como referência, sem reproduzir texto)."
+   },
+   {
+    "source": "INEP — Matriz de Referência do ENEM",
+    "citation": "Estatística (medidas de dispersão) consta da Matriz de Referência de Matemática do ENEM; texto e exemplos criados pelo autor.",
+    "url_original": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+    "url_final": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+     "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf",
+     "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf"
+    ],
+    "correcao": {
+     "source": "INEP — Matriz de Referência do ENEM (documento oficial, 2012), Objetos de conhecimento associados às Matrizes de Referência",
+     "citation": "INEP. Matriz de Referência ENEM. Brasília: MEC/INEP, 2012. Matemática: 'Conhecimentos de estatística e probabilidade: ... desvios e variância'; H27 (medidas de dispersão).",
+     "url": "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf"
+    },
+    "obs": "Página-hub do ENEM (200, conteúdo lido): lista editais, orientações e 'Outros documentos', mas não sustenta o tópico da ficha. Genérica. Objeto 'desvios e variância' confirmado no texto da matriz. Matriz (24 págs) lida via pdftotext; vigência para 2026 não confirmada (link oficial v1 retorna só a capa; verificar no edital ENEM 2026)."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L2-estat_econ-teo-02",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "OpenStax — Introductory Statistics 2e (probabilidade condicional, independência, tabelas e diagramas de árvore)",
+    "citation": "Livro-texto aberto (CC BY); texto e exemplos desta ficha criados pelo autor.",
+    "url_original": "https://openstax.org/details/books/introductory-statistics-2e",
+    "url_final": "https://openstax.org/details/books/introductory-statistics-2e",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://openstax.org/details/books/introductory-statistics-2e",
+     "https://openstax.org/books/introductory-statistics-2e/pages/preface",
+     "https://openstax.org/books/introductory-statistics-2e/pages/3-5-tree-and-venn-diagrams"
+    ],
+    "correcao": {
+     "source": "OpenStax — Introductory Statistics 2e, seções 3.4 Contingency Tables e 3.5 Tree and Venn Diagrams",
+     "citation": "Illowsky, B.; Dean, S. Introductory Statistics 2e. OpenStax, 2023, seções 3.4 e 3.5. Licença CC BY-NC-SA 4.0.",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-5-tree-and-venn-diagrams"
+    },
+    "obs": "Landing do livro (200): cita livro-texto específico, porém sem seção; licença informada na citação (CC BY) diverge do prefácio (CC BY-NC-SA 4.0). Seções 3.4 e 3.5 lidas: probabilidade condicional por tabelas de contingência e diagramas de árvore; NENHUMA das duas menciona o teorema de Bayes. Também 3.1 define P(A|B). Licença na citação original (CC BY) incorreta."
+   },
+   {
+    "source": "INEP — Matriz de Referência do ENEM",
+    "citation": "Estatística (medidas de dispersão) consta da Matriz de Referência de Matemática do ENEM; texto e exemplos criados pelo autor.",
+    "url_original": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+    "url_final": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+     "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf",
+     "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf"
+    ],
+    "correcao": {
+     "source": "INEP — Matriz de Referência do ENEM (documento oficial, 2012), Objetos de conhecimento associados às Matrizes de Referência",
+     "citation": "INEP. Matriz de Referência ENEM. Brasília: MEC/INEP, 2012. Matemática: 'noções de probabilidade'; H28-H30 (estatística e probabilidade).",
+     "url": "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf"
+    },
+    "obs": "Página-hub do ENEM (200, conteúdo lido): lista editais, orientações e 'Outros documentos', mas não sustenta o tópico da ficha. Genérica. Citação original dizia 'medidas de dispersão' (copiada de outra ficha): texto errado para o tema. Matriz cita 'noções de probabilidade', sem mencionar Bayes. Matriz (24 págs) lida via pdftotext; vigência para 2026 não confirmada (link oficial v1 retorna só a capa; verificar no edital ENEM 2026)."
+   }
+  ],
+  "obs": "Teorema de Bayes (parte do título) sem fonte verificada em manual: Wikipedia confirma enunciado e referência Bayes & Price (1763, Phil. Trans. 53:370-418), mas DOI da Royal Society devolveu 403; secundária apenas. Publicar só com revisão humana do trecho de Bayes."
+ },
+ {
+  "source_id": "L2-natureza_ex-teo-02",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "INEP — Matriz de Referência do ENEM",
+    "citation": "Tópico consta na Matriz de Referência do ENEM (Ciências da Natureza); texto e exemplos criados pelo autor.",
+    "url_original": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+    "url_final": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+     "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf",
+     "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf"
+    ],
+    "correcao": {
+     "source": "INEP — Matriz de Referência do ENEM (documento oficial, 2012), Objetos de conhecimento associados às Matrizes de Referência",
+     "citation": "INEP. Matriz de Referência ENEM. Brasília: MEC/INEP, 2012. Física: 'Energia, trabalho e potência — conceituação de trabalho, energia e potência; energia potencial e cinética; conservação de energia mecânica e dissipação'.",
+     "url": "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf"
+    },
+    "obs": "Página-hub do ENEM (200, conteúdo lido): lista editais, orientações e 'Outros documentos', mas não sustenta o tópico da ficha. Genérica. Texto confirmado no documento. Matriz (24 págs) lida via pdftotext; vigência para 2026 não confirmada (link oficial v1 retorna só a capa; verificar no edital ENEM 2026)."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L2-exatas_hum_ex-teo-01",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "INEP — Matriz de Referência do ENEM",
+    "citation": "Álgebra e funções constam da Matriz de Referência de Matemática do ENEM; conteúdo clássico de vestibulares e concursos; exemplo criado pelo autor.",
+    "url_original": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+    "url_final": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+     "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf",
+     "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf"
+    ],
+    "correcao": {
+     "source": "INEP — Matriz de Referência do ENEM (documento oficial, 2012), Objetos de conhecimento associados às Matrizes de Referência",
+     "citation": "INEP. Matriz de Referência ENEM. Brasília: MEC/INEP, 2012. Matemática: 'Conhecimentos algébricos: gráficos e funções; funções algébricas do 1.º e do 2.º graus'; H19-H21.",
+     "url": "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf"
+    },
+    "obs": "Página-hub do ENEM (200, conteúdo lido): lista editais, orientações e 'Outros documentos', mas não sustenta o tópico da ficha. Genérica. Texto confirmado no documento (parábola/vértice/raízes não detalhados, mas função do 2.º grau consta). Matriz (24 págs) lida via pdftotext; vigência para 2026 não confirmada (link oficial v1 retorna só a capa; verificar no edital ENEM 2026)."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L2-exatas_hum_ex-teo-02",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "INEP — Matriz de Referência do ENEM",
+    "citation": "Probabilidade consta da Matriz de Referência de Matemática do ENEM (estatística e probabilidade); conteúdo clássico de vestibulares e concursos; exemplo criado pelo autor.",
+    "url_original": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+    "url_final": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+     "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf",
+     "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf"
+    ],
+    "correcao": {
+     "source": "INEP — Matriz de Referência do ENEM (documento oficial, 2012), Objetos de conhecimento associados às Matrizes de Referência",
+     "citation": "INEP. Matriz de Referência ENEM. Brasília: MEC/INEP, 2012. Matemática: 'noções de probabilidade'; H28-H30.",
+     "url": "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf"
+    },
+    "obs": "Página-hub do ENEM (200, conteúdo lido): lista editais, orientações e 'Outros documentos', mas não sustenta o tópico da ficha. Genérica. Matriz só cita 'noções de probabilidade'; não cobre Bayes. Referência complementar verificada: OpenStax 3.4/3.5 (probabilidade condicional) em https://openstax.org/books/introductory-statistics-2e/pages/3-5-tree-and-venn-diagrams . Bayes sem fonte primária verificada. Matriz (24 págs) lida via pdftotext; vigência para 2026 não confirmada (link oficial v1 retorna só a capa; verificar no edital ENEM 2026)."
+   }
+  ],
+  "obs": "Mesma lacuna de Bayes que L2-estat_econ-teo-02."
+ },
+ {
+  "source_id": "L1-teo-001",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Conteúdos programáticos de bancas (CEBRASPE, FGV, FCC, VUNESP, CESGRANRIO etc.)",
+    "citation": "Tópico de juros compostos consta nos programas de matemática financeira de bancas de concurso e na matriz de matemática do ENEM (estrutura de conteúdo); exemplos criados pelo autor.",
+    "url_original": "https://www.cebraspe.org.br/concursos",
+    "url_final": "https://www.cebraspe.org.br/concursos/",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://www.cebraspe.org.br/concursos",
+     "https://repositorio.enap.gov.br/bitstream/1/2704/1/Unidade%201%20-%20Taxa%20de%20Juros.pdf"
+    ],
+    "correcao": {
+     "source": "ENAP — Matemática Financeira, Unidade 1: Taxas de Juros (Programa Avaliação Socioeconômica de Projetos)",
+     "citation": "Cavalcanti, A. P. (conteudista, 2013). Matemática Financeira. Brasília: Enap, 2015, Unidade 1 — Taxas de Juros.",
+     "url": "https://repositorio.enap.gov.br/bitstream/1/2704/1/Unidade%201%20-%20Taxa%20de%20Juros.pdf"
+    },
+    "obs": "HTTP 301 -> /concursos/ (200). Página institucional da banca, sem conteúdo programático; genérica. PDF lido via pdftotext: seção 1.2.2 Juros Compostos (juros sobre juros, M=C(1+i)^n), exemplos numéricos. Complementar: Matriz ENEM 2012, Matemática: 'porcentagem e juros'."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L2-exatas_concurso-teo-03",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Conteúdos programáticos de bancas (CEBRASPE, FGV, FCC, VUNESP, CESGRANRIO etc.)",
+    "citation": "Taxas equivalentes, nominais, efetivas e reais constam nos programas de matemática financeira de bancas de concurso e na matriz de matemática do ENEM (estrutura de conteúdo); texto e exemplos criados pelo autor.",
+    "url_original": "https://www.cebraspe.org.br/concursos",
+    "url_final": "https://www.cebraspe.org.br/concursos/",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://www.cebraspe.org.br/concursos",
+     "https://repositorio.enap.gov.br/bitstream/1/2704/1/Unidade%201%20-%20Taxa%20de%20Juros.pdf"
+    ],
+    "correcao": {
+     "source": "ENAP — Matemática Financeira, Unidade 1: Taxas de Juros",
+     "citation": "Cavalcanti, A. P. (conteudista, 2013). Matemática Financeira. Brasília: Enap, 2015, Unidade 1 — Taxas de Juros.",
+     "url": "https://repositorio.enap.gov.br/bitstream/1/2704/1/Unidade%201%20-%20Taxa%20de%20Juros.pdf"
+    },
+    "obs": "HTTP 301 -> /concursos/ (200). Página institucional da banca, sem conteúdo programático; genérica. PDF lido: cobre taxas equivalentes (fórmula e exemplo 4% a.s. = 1,9804% a.t.), proporcionais x equivalentes, TNA e TEA. NÃO trata taxa real/inflação: o item 'reais' do título fica sem fonte verificada (pendência)."
+   }
+  ],
+  "obs": "Item 'taxas reais' sem fonte verificada."
+ },
+ {
+  "source_id": "L2-natureza_ex-teo-03",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "INEP — Matriz de Referência do ENEM",
+    "citation": "Tópico consta na Matriz de Referência do ENEM (Ciências da Natureza); texto e exemplos criados pelo autor.",
+    "url_original": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+    "url_final": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem",
+     "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf",
+     "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf"
+    ],
+    "correcao": {
+     "source": "INEP — Matriz de Referência do ENEM (documento oficial, 2012), Objetos de conhecimento associados às Matrizes de Referência",
+     "citation": "INEP. Matriz de Referência ENEM. Brasília: MEC/INEP, 2012. Química: 'Representação das transformações químicas — aspectos quantitativos, grandezas químicas: massa, volume, mol, massa molar, constante de Avogadro. Cálculos estequiométricos'; H25 (rendimentos).",
+     "url": "https://download.inep.gov.br/educacao_basica/enem/downloads/2012/matriz_referencia_enem.pdf"
+    },
+    "obs": "Página-hub do ENEM (200, conteúdo lido): lista editais, orientações e 'Outros documentos', mas não sustenta o tópico da ficha. Genérica. Texto confirmado no documento. Reagente limitante não aparece literalmente. Matriz (24 págs) lida via pdftotext; vigência para 2026 não confirmada (link oficial v1 retorna só a capa; verificar no edital ENEM 2026)."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L2-exatas_concurso-teo-01",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Conteúdos programáticos de bancas (CEBRASPE, FGV, FCC, VUNESP, CESGRANRIO etc.)",
+    "citation": "Lógica proposicional (tabelas-verdade, conectivos e equivalências) consta nos programas de raciocínio lógico de bancas de concurso (estrutura de temas); texto e exemplos criados pelo autor.",
+    "url_original": "https://www.cebraspe.org.br/concursos",
+    "url_final": "https://www.cebraspe.org.br/concursos/",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://www.cebraspe.org.br/concursos",
+     "https://www.tjsp.jus.br/Download/EJUS/AVAS/Capacitacao/Apostila03RaciocinioLogico.pdf"
+    ],
+    "correcao": {
+     "source": "Tribunal de Justiça de SP (EJUS) — Apostila 3: Raciocínio Lógico",
+     "citation": "TJSP/EJUS. Apostila 3 — Raciocínio Lógico (21 págs.). Capacitação AVAS.",
+     "url": "https://www.tjsp.jus.br/Download/EJUS/AVAS/Capacitacao/Apostila03RaciocinioLogico.pdf"
+    },
+    "obs": "HTTP 301 -> /concursos/ (200). Página institucional da banca, sem conteúdo programático; genérica. PDF lido: proposições, conectivos, tabelas-verdade (2^n linhas), tautologia/contradição/contingência e equivalência por comparação de tabelas (negação de conjunção/disjunção). Apostila sem autoria/ano identificáveis: fonte institucional pública, de qualidade moderada; recomenda-se complementar com SEP https://plato.stanford.edu/entries/logic-classical/ (verificada)."
+   }
+  ],
+  "obs": ""
+ },
+ {
+  "source_id": "L2-exatas_concurso-teo-02",
+  "ficha_ok": true,
+  "referencias": [
+   {
+    "source": "Conteúdos programáticos de bancas (CEBRASPE, FGV, FCC, VUNESP, CESGRANRIO etc.)",
+    "citation": "Validade de argumentos e formas de inferência constam nos programas de raciocínio lógico de bancas de concurso (estrutura de temas); texto e exemplos criados pelo autor.",
+    "url_original": "https://www.cebraspe.org.br/concursos",
+    "url_final": "https://www.cebraspe.org.br/concursos/",
+    "http_status": 200,
+    "veredito": "corrigir",
+    "evidencia": [
+     "https://www.cebraspe.org.br/concursos",
+     "https://plato.stanford.edu/entries/logic-classical/",
+     "https://plato.stanford.edu/entries/fallacies/"
+    ],
+    "correcao": {
+     "source": "Stanford Encyclopedia of Philosophy — Classical Logic (rev. 17/06/2026) e Fallacies (rev. 30/08/2024)",
+     "citation": "Stanford Encyclopedia of Philosophy. 'Classical Logic' (1ª ed. 2000; rev. 2026) e 'Fallacies' (1ª ed. 2015; rev. 2024).",
+     "url": "https://plato.stanford.edu/entries/logic-classical/"
+    },
+    "obs": "HTTP 301 -> /concursos/ (200). Página institucional da banca, sem conteúdo programático; genérica. Classical Logic: validade semântica (seção 4) e modus ponens (seção 3) confirmados. Fallacies: afirmação do consequente e negação do antecedente listadas (seções 2.10, 1). Autor não aparece no texto capturado. Evidência adicional: https://plato.stanford.edu/entries/fallacies/"
+   }
+  ],
+  "obs": ""
+ }
+]

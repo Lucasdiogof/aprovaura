@@ -1,0 +1,11 @@
+{
+ "rpc": "get_learning_availability",
+ "as": "aluno_1",
+ "content_type": "application/json; charset=utf-8",
+ "note": "escrito à mão (sem banco): sem acesso, gate do PostgREST",
+ "params": {
+  "p_category": "concurso"
+ },
+ "status": 402,
+ "raw": "{\"code\":\"PT402\",\"details\":null,\"hint\":null,\"message\":\"premium_required\"}"
+}

@@ -1,0 +1,407 @@
+[
+ {
+  "source_id": "L1-teo-008",
+  "decisao": "corrigir",
+  "problemas": [
+   "Referência genérica (página de concursos da banca) não sustenta o conteúdo técnico; substituída por obras/normas de referência.",
+   "Corpo tecnicamente correto (conversões, complemento de dois, faixa -128..127, overflow 127+1 verificados)."
+  ],
+  "correcao": {
+   "title": "Representação numérica: binário, hexadecimal e complemento de dois",
+   "body_md": "## Sistemas de numeração\n\nComputadores armazenam tudo em **bits** (0 ou 1). Para humanos, usamos também:\n\n- **Binário** (base 2), **octal** (base 8), **decimal** (base 10) e **hexadecimal** (base 16, dígitos 0–9 e A–F).\n\n## Conversões\n\n**Binário para decimal**: some potências de 2 nas posições com bit 1.\n1101₂ = 1·8 + 1·4 + 0·2 + 1·1 = **13**.\n\n**Decimal para binário**: divisões sucessivas por 2, lendo os restos de baixo para cima.\n13 ÷ 2 = 6 resto 1; 6 ÷ 2 = 3 resto 0; 3 ÷ 2 = 1 resto 1; 1 ÷ 2 = 0 resto 1. Resultado: **1101**.\n\n**Binário para hexadecimal**: agrupe os bits de 4 em 4 (da direita para a esquerda). 1111 0101₂ = F5₁₆. Cada dígito hexadecimal representa 4 bits, por isso esse sistema é compacto.\n\n## Capacidade de n bits\n\nCom **n** bits, há 2ⁿ combinações. Em 8 bits, são 256 valores: 0 a 255 sem sinal.\n\n## Números negativos: complemento de dois\n\nPara representar inteiros com sinal, usa-se o **complemento de dois**:\n\n1. escreva o valor positivo em binário (com a largura desejada);\n2. inverta todos os bits;\n3. some 1.\n\nExemplo de −5 em 8 bits: +5 = 00000101; invertido = 11111010; somando 1 = **11111011**.\n\nCom **n** bits em complemento de dois, o intervalo vai de −2ⁿ⁻¹ a 2ⁿ⁻¹ − 1. Em 8 bits: **−128 a 127**. O bit mais à esquerda indica o sinal (1 = negativo).\n\n## Estouro (overflow)\n\nSe uma operação resulta em valor fora do intervalo, ocorre estouro. Por exemplo, em 8 bits com sinal, 127 + 1 resulta em 10000000, que representa −128, e não 128.\n\n## Erros comuns\n\n1. Ler os restos da divisão na ordem errada (de cima para baixo).\n2. Esquecer que o hexadecimal usa A–F (10 a 15).\n3. Agrupar bits de 4 em 4 a partir da esquerda, em vez de a partir da direita.\n4. Esquecer de somar 1 após inverter os bits no complemento de dois.\n5. Dizer que 8 bits com sinal vão de −127 a 127 (vão de −128 a 127).\n\n## Dica de prova\n\nMemorize as potências de 2 até 2¹⁰ (1.024); ajudam em conversões rápidas e em cálculos de capacidade.\n",
+   "references": [
+    {
+     "source": "PATTERSON, D. A.; HENNESSY, J. L. Organização e Projeto de Computadores: a interface hardware/software",
+     "citation": "Capítulo sobre aritmética computacional: representação binária, hexadecimal, complemento de dois e overflow."
+    },
+    {
+     "source": "TANENBAUM, A. S.; AUSTIN, T. Organização Estruturada de Computadores",
+     "citation": "Apêndice/capítulo de sistemas de numeração: binário, octal, hexadecimal e complemento de dois."
+    }
+   ]
+  },
+  "fontes_consultadas": [],
+  "observacoes": " Revisão especializada por IA; não é revisão humana."
+ },
+ {
+  "source_id": "L2-ti_tecnica-teo-01",
+  "decisao": "corrigir",
+  "problemas": [
+   "Referência genérica (página de concursos da banca) não sustenta o conteúdo técnico; substituída por obras/normas de referência.",
+   "Corpo correto (ACID, anomalias, 2PL, deadlock)."
+  ],
+  "correcao": {
+   "title": "Transações e propriedades ACID",
+   "body_md": "## Ideia central\n\nUma **transação** é um conjunto de operações tratado como unidade lógica de trabalho: ou tudo vale, ou nada vale. As propriedades **ACID** descrevem o que o SGBD deve garantir.\n\n## As quatro propriedades\n\n- **Atomicidade**: todas as operações são aplicadas ou nenhuma é (em erro, faz-se *rollback*).\n- **Consistência**: a transação leva o banco de um estado válido a outro estado válido, respeitando restrições de integridade.\n- **Isolamento**: transações concorrentes não enxergam efeitos intermediários umas das outras, como se fossem executadas em série.\n- **Durabilidade**: após o *commit*, os efeitos sobrevivem a falhas (em geral por log em armazenamento estável).\n\n## Exemplo: transferência bancária\n\nDebitar R\\$ 100 da conta A e creditar R\\$ 100 na conta B. Se o sistema cair entre as duas operações, a atomicidade desfaz o débito. Se outra transação ler os saldos no meio do processo, o isolamento impede ver um estado intermediário.\n\n## Anomalias de concorrência\n\n- **Leitura suja**: lê dado de transação ainda não confirmada.\n- **Leitura não repetível**: a mesma linha, lida duas vezes, muda de valor porque outra transação a alterou e confirmou.\n- **Leitura fantasma**: consulta repetida por condição passa a retornar linhas novas.\n\nNíveis de isolamento (READ COMMITTED, REPEATABLE READ, SERIALIZABLE) permitem ou evitam cada anomalia, com custo crescente em concorrência.\n\n## Deadlock\n\nOcorre quando transações formam um ciclo de espera por bloqueios. O SGBD costuma detectar o ciclo e abortar uma vítima. O bloqueio em duas fases garante serializabilidade, mas não impede deadlock.\n\n## Erros comuns\n\n1. Confundir atomicidade (tudo ou nada) com durabilidade (persistência após o commit).\n2. Achar que consistência é só do SGBD: as regras de negócio também contam.\n3. Supor que isolamento total é sempre usado: o padrão costuma ser mais fraco.\n\n## Dica de prova\n\nAssocie cada palavra-chave: tudo ou nada = atomicidade; estado válido = consistência; não enxerga o intermediário = isolamento; sobrevive à falha = durabilidade.\n",
+   "references": [
+    {
+     "source": "SILBERSCHATZ, A.; KORTH, H. F.; SUDARSHAN, S. Sistema de Banco de Dados",
+     "citation": "Capítulos de transações: propriedades ACID, isolamento, controle de concorrência e deadlock."
+    },
+    {
+     "source": "PostgreSQL Documentation: Transaction Isolation",
+     "citation": "Níveis de isolamento e anomalias (leitura suja, não repetível, fantasma).",
+     "url": "https://www.postgresql.org/docs/current/transaction-iso.html"
+    }
+   ]
+  },
+  "fontes_consultadas": [],
+  "observacoes": " Revisão especializada por IA; não é revisão humana."
+ },
+ {
+  "source_id": "L5-0005-ciencia_dados_ia-teoria-T01",
+  "decisao": "corrigir",
+  "problemas": [
+   "Lista de tarefas colapsada em um único parágrafo (marcadores \"- \" inline); reformatada. Conteúdo (6 fases CRISP-DM, KDD, suporte/confiança/lift) correto."
+  ],
+  "correcao": {
+   "title": "Mineração de dados: processo CRISP-DM e tarefas principais",
+   "body_md": "## Ideia central\n\nMineração de dados é a extração de padrões úteis e não triviais a partir de grandes bases. Costuma ser vista como uma etapa do processo de descoberta de conhecimento em bases de dados (KDD), que inclui seleção, limpeza, transformação, mineração e interpretação/avaliação.\n\n## Desenvolvimento\n\nCRISP-DM, modelo de processo muito citado, tem seis fases: (1) entendimento do negócio; (2) entendimento dos dados; (3) preparação dos dados (limpeza, tratamento de valores ausentes, integração, transformação); (4) modelagem; (5) avaliação; (6) implantação. O processo é iterativo: resultados da avaliação podem levar de volta ao entendimento do negócio. A preparação dos dados costuma consumir a maior parte do esforço.\n\nTarefas típicas:\n\n- Classificação (supervisionada): prever uma categoria (ex.: fraude/não fraude).\n- Regressão (supervisionada): prever valor numérico (ex.: preço).\n- Agrupamento/clusterização (não supervisionada): formar grupos por similaridade sem rótulos (ex.: k-means).\n- Regras de associação: relações do tipo 'quem compra A tende a comprar B', medidas por suporte (frequência do conjunto), confiança (P(B|A)) e lift (confiança dividida pela frequência de B; lift > 1 indica associação positiva).\n- Detecção de anomalias/outliers: encontrar registros que fogem do padrão.\n\nBI (Business Intelligence) é mais ligado a relatórios, painéis e consultas OLAP sobre dados consolidados (data warehouse), respondendo a perguntas já formuladas sobre o que aconteceu; a mineração busca padrões e previsões não óbvios.\n\n## Pontos de atenção\n\nPegadinha comum: confundir correlação com causalidade; um padrão encontrado não prova relação causal.\n",
+   "references": [
+    {
+     "source": "Chapman, P. et al. CRISP-DM 1.0: Step-by-step data mining guide (2000)",
+     "citation": "Define as seis fases do CRISP-DM: entendimento do negócio, dos dados, preparação, modelagem, avaliação e implantação."
+    },
+    {
+     "source": "Fayyad, U.; Piatetsky-Shapiro, G.; Smyth, P. From Data Mining to Knowledge Discovery in Databases. AI Magazine, 1996",
+     "citation": "Apresenta o KDD como processo e a mineração como uma de suas etapas."
+    }
+   ]
+  },
+  "fontes_consultadas": [],
+  "observacoes": " Revisão especializada por IA; não é revisão humana."
+ },
+ {
+  "source_id": "L5-0005-ciencia_dados_ia-teoria-T02",
+  "decisao": "corrigir",
+  "problemas": [
+   "Lista de métricas colapsada em um parágrafo; reformatada.",
+   "Rótulo \"Exemplo:\" duplicado sob o título \"Exemplo\".",
+   "Números do exemplo conferidos (acurácia 97%, P 0,80, R 0,67, F1 0,73)."
+  ],
+  "correcao": {
+   "title": "Aprendizado de máquina: paradigmas, sobreajuste e métricas",
+   "body_md": "## Ideia central\n\nParadigmas: aprendizado supervisionado (dados rotulados; classificação e regressão), não supervisionado (sem rótulos; agrupamento, redução de dimensionalidade) e por reforço (agente aprende por recompensas ao interagir com um ambiente). Há ainda o semissupervisionado (poucos rótulos + muitos dados sem rótulo).\n\n## Desenvolvimento\n\nDivisão dos dados: treino (ajusta parâmetros), validação (escolhe hiperparâmetros/modelo) e teste (estimativa final do desempenho, usado uma única vez). Validação cruzada (k-fold) reutiliza os dados em k partições. Vazamento de dados (data leakage) ocorre quando informação do teste ou do futuro entra no treino, inflando o desempenho.\n\nSobreajuste (overfitting): o modelo memoriza o ruído do treino, com desempenho alto no treino e baixo em dados novos (variância alta). Subajuste (underfitting): modelo simples demais, desempenho ruim em ambos (viés alto). Mitigação do sobreajuste: mais dados, regularização, simplificar o modelo, parada antecipada, validação cruzada.\n\nMatriz de confusão (classe positiva): VP, FP, FN, VN.\n\n- Acurácia = (VP+VN)/total.\n- Precisão = VP/(VP+FP): dos que o modelo chamou de positivos, quantos o eram.\n- Recall (sensibilidade) = VP/(VP+FN): dos positivos reais, quantos foram encontrados.\n- F1 = 2·P·R/(P+R), média harmônica.\n- Especificidade = VN/(VN+FP).\n\n## Exemplo\n\nVP=40, FP=10, FN=20, VN=930 → acurácia 97%, precisão 40/50 = 0,80, recall 40/60 ≈ 0,67, F1 ≈ 0,73. Em bases desbalanceadas, a acurácia engana: um modelo que sempre prevê a classe majoritária pode ter acurácia alta e recall zero. Para regressão usam-se erro absoluto médio (MAE), erro quadrático médio (MSE/RMSE) e R².\n\nAlgoritmos comuns: regressão linear/logística, árvores de decisão, florestas aleatórias (ensemble por bagging), k-vizinhos mais próximos, SVM, redes neurais; k-means e hierárquico para agrupamento.\n",
+   "references": [
+    {
+     "source": "scikit-learn. User Guide: Model evaluation (metrics.precision_score, recall_score, f1_score)",
+     "citation": "Definições de precisão, recall e F1 a partir da matriz de confusão.",
+     "url": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+    },
+    {
+     "source": "Goodfellow, I.; Bengio, Y.; Courville, A. Deep Learning. MIT Press, 2016, cap. 5 (Machine Learning Basics)",
+     "citation": "Paradigmas de aprendizado, capacidade, sobreajuste e subajuste."
+    }
+   ]
+  },
+  "fontes_consultadas": [],
+  "observacoes": " Revisão especializada por IA; não é revisão humana."
+ },
+ {
+  "source_id": "L1-teo-005",
+  "decisao": "corrigir",
+  "problemas": [
+   "Referência genérica (índice de publicações do NIST) em vez da SP 800-145; corrigida.",
+   "Sobreposição substancial com L5-0005-computacao_nuvem-teoria-T01 (mesmo node, IaaS/PaaS/SaaS): esta cobre implantação e responsabilidade compartilhada, a T01 cobre as 5 características NIST. Manter ambas, evitando exibi-las como equivalentes."
+  ],
+  "correcao": {
+   "title": "Computação em nuvem: IaaS, PaaS e SaaS",
+   "body_md": "## O que é\n\n**Computação em nuvem** é o fornecimento de recursos de TI (processamento, armazenamento, rede, software) pela internet, sob demanda, com pagamento conforme o uso e capacidade ajustável. Características frequentemente citadas: autosserviço sob demanda, amplo acesso pela rede, agrupamento de recursos, elasticidade rápida e serviço medido.\n\n## Modelos de serviço\n\nA divisão está em **quem gerencia o quê**.\n\n| Modelo | O provedor entrega | O cliente cuida de | Exemplo de uso |\n|---|---|---|---|\n| **IaaS** (infraestrutura) | servidores virtuais, rede, armazenamento | sistema operacional, aplicações, dados | alugar máquinas virtuais |\n| **PaaS** (plataforma) | ambiente para desenvolver e executar aplicações | aplicações e dados | publicar um sistema sem administrar servidores |\n| **SaaS** (software) | aplicação pronta | apenas uso e configuração | e-mail, editor de documentos online |\n\nQuanto mais perto do SaaS, **menos controle e menos responsabilidade operacional** o cliente tem.\n\n## Modelos de implantação\n\n- **Pública**: recursos compartilhados oferecidos por um provedor a vários clientes.\n- **Privada**: infraestrutura dedicada a uma única organização.\n- **Híbrida**: combinação de pública e privada.\n- **Comunitária**: compartilhada por organizações com interesses em comum.\n\n## Exemplo\n\nUm órgão fictício quer um sistema de protocolo. Se contratar máquinas virtuais e instalar tudo, usa IaaS. Se publicar o sistema em um ambiente que já traz banco de dados e runtime, usa PaaS. Se contratar um sistema de protocolo pronto, acessado pelo navegador, usa SaaS.\n\n## Responsabilidade compartilhada\n\nNa maioria dos contratos, o provedor protege a infraestrutura de base, e o cliente protege seus dados, acessos e configurações. Terceirizar a infraestrutura **não** transfere ao cliente a obrigação de proteger seus dados.\n\n## Erros comuns\n\n1. Confundir elasticidade (ajuste automático ao uso) com simples hospedagem.\n2. Achar que SaaS exige o cliente administrar servidores.\n3. Pensar que nuvem pública é \"sem segurança\" ou que privada é sempre mais segura.\n4. Ignorar a responsabilidade do cliente sobre contas e dados.\n\n## Dica de prova\n\nPergunte: \"o que eu ainda preciso administrar?\" Se for o sistema operacional, IaaS; se só a aplicação, PaaS; se nada além do uso, SaaS.\n",
+   "references": [
+    {
+     "source": "NIST SP 800-145, The NIST Definition of Cloud Computing (2011)",
+     "citation": "Cinco características essenciais, três modelos de serviço (SaaS, PaaS, IaaS) e quatro modelos de implantação (privada, comunitária, pública, híbrida).",
+     "url": "https://csrc.nist.gov/pubs/sp/800/145/final"
+    }
+   ]
+  },
+  "fontes_consultadas": [],
+  "observacoes": " Revisão especializada por IA; não é revisão humana."
+ },
+ {
+  "source_id": "L5-0005-computacao_nuvem-teoria-T01",
+  "decisao": "aprovar",
+  "problemas": [
+   "Sem erros técnicos; conforme NIST SP 800-145 (sugestão: acrescentar a URL oficial à referência).",
+   "Sobreposição parcial com L1-teo-005."
+  ],
+  "correcao": null,
+  "fontes_consultadas": [],
+  "observacoes": "Aprovada com ressalva de duplicidade parcial. Revisão especializada por IA; não é revisão humana."
+ },
+ {
+  "source_id": "L5-0005-computacao_nuvem-teoria-T03",
+  "decisao": "corrigir",
+  "problemas": [
+   "A referência (NIST SP 800-145) não sustenta hipervisor/contêineres (a própria citação admite); adicionada NIST SP 800-190 e obra de SO. Corpo correto."
+  ],
+  "correcao": {
+   "title": "Virtualização com hipervisor e contêineres: diferenças",
+   "body_md": "## Ideia central\n\nVirtualização permite dividir recursos físicos em ambientes isolados. É a base da multilocação e do agrupamento de recursos na nuvem.\n\n## Máquinas virtuais (hipervisor)\n\n- O **hipervisor** cria e gerencia máquinas virtuais (VMs), cada uma com seu próprio sistema operacional convidado.\n- **Tipo 1 (bare-metal)**: executa diretamente sobre o hardware (comum em servidores).\n- **Tipo 2 (hospedado)**: executa como aplicação sobre um SO anfitrião (comum em desktops).\n- Isolamento forte e SO próprio por VM; em contrapartida, maior consumo de recursos e inicialização mais lenta.\n\n## Contêineres\n\n- Isolam processos e seus ambientes **compartilhando o kernel** do SO hospedeiro; no Linux, usam recursos do kernel como namespaces (isolamento de visão do sistema) e cgroups (limite de recursos).\n- Empacotam aplicação e dependências em uma imagem portátil; são leves e iniciam rapidamente.\n- Isolamento menos forte que o das VMs, pois o kernel é comum.\n\n## Comparações\n\n- Kernel: cada VM tem o seu; contêineres compartilham o do hospedeiro.\n- Tamanho e inicialização: contêineres tendem a ser menores e mais rápidos.\n- Densidade: cabem mais contêineres que VMs por servidor.\n- Contêineres podem rodar dentro de VMs, combinação comum.\n\n## Orquestração\n\nCom muitos contêineres, usa-se um orquestrador para agendamento, escalonamento, balanceamento e recuperação de falhas.\n\n## Armadilhas de prova\n\n- Contêiner não traz SO completo próprio: usa o kernel do hospedeiro.\n- Imagem é o modelo de leitura; contêiner é a instância em execução.\n",
+   "references": [
+    {
+     "source": "NIST SP 800-190, Application Container Security Guide (2017)",
+     "citation": "Contêineres como virtualização em nível de sistema operacional, em contraste com VMs.",
+     "url": "https://csrc.nist.gov/pubs/sp/800/190/final"
+    },
+    {
+     "source": "TANENBAUM, A. S.; BOS, H. Sistemas Operacionais Modernos",
+     "citation": "Seção de virtualização: hipervisores tipo 1 e 2."
+    },
+    {
+     "source": "NIST SP 800-145, The NIST Definition of Cloud Computing (2011)",
+     "citation": "Cinco características essenciais, três modelos de serviço (SaaS, PaaS, IaaS) e quatro modelos de implantação (privada, comunitária, pública, híbrida).",
+     "url": "https://csrc.nist.gov/pubs/sp/800/145/final"
+    }
+   ]
+  },
+  "fontes_consultadas": [
+   "https://csrc.nist.gov/pubs/sp/800/190/final"
+  ],
+  "observacoes": "A página do NIST consultada confirma título e data (set/2017), mas não detalha namespaces/cgroups; esses fatos vêm da documentação do kernel Linux (man namespaces(7), cgroups(7)). Revisão especializada por IA; não é revisão humana."
+ },
+ {
+  "source_id": "L5-0005-engenharia_software-teoria-T03",
+  "decisao": "aprovar",
+  "problemas": [
+   "Sem problemas relevantes; conteúdo correto e aderente. Ficha curta, mas suficiente."
+  ],
+  "correcao": null,
+  "fontes_consultadas": [],
+  "observacoes": " Revisão especializada por IA; não é revisão humana."
+ },
+ {
+  "source_id": "L5-0005-engenharia_software-teoria-T02",
+  "decisao": "aprovar",
+  "problemas": [
+   "Sem problemas relevantes (valor limite, cobertura, verificação x validação corretos)."
+  ],
+  "correcao": null,
+  "fontes_consultadas": [],
+  "observacoes": " Revisão especializada por IA; não é revisão humana."
+ },
+ {
+  "source_id": "L5-0005-engenharia_software-teoria-T01",
+  "decisao": "corrigir",
+  "problemas": [
+   "Conteúdo correto e conforme Scrum Guide 2020.",
+   "O texto acompanha de perto definições do Guia (licença CC BY-SA 4.0); referência deve registrar a licença/atribuição e URL."
+  ],
+  "correcao": {
+   "title": "Scrum: papéis, eventos e artefatos",
+   "body_md": "## Ideia central\n\nO Scrum é um framework leve para gerar valor por soluções adaptativas, baseado em empirismo (transparência, inspeção e adaptação) e em pensamento lean. Time Scrum: um Scrum Master, um Product Owner e Desenvolvedores, sem hierarquia interna.\n\n## Desenvolvimento\n\nO Product Owner é responsável por maximizar o valor do produto e gerir o Product Backlog; o Scrum Master é responsável pela eficácia do Time Scrum e pela adoção do framework; os Desenvolvedores criam qualquer aspecto de um Incremento utilizável a cada Sprint. Eventos: a Sprint (contêiner de duração fixa de até um mês), o Planejamento da Sprint, a Reunião Diária (Daily Scrum, 15 minutos, para os Desenvolvedores inspecionarem o progresso rumo à Meta da Sprint), a Revisão da Sprint (inspeção do Incremento e adaptação do Product Backlog) e a Retrospectiva da Sprint (melhoria de qualidade e eficácia). Artefatos e seus compromissos: Product Backlog (Meta do Produto), Sprint Backlog (Meta da Sprint) e Incremento (Definição de Pronto).\n\n## Pontos de atenção\n\nAtenção: o Guia atual usa 'Desenvolvedores', não 'Time de Desenvolvimento'; o Scrum Master não é gerente de projeto nem atribui tarefas.\n",
+   "references": [
+    {
+     "source": "The Scrum Guide (Schwaber e Sutherland, nov. 2020), licença CC BY-SA 4.0",
+     "citation": "Time Scrum, eventos e artefatos com seus compromissos; texto resumido/adaptado com atribuição.",
+     "url": "https://scrumguides.org/scrum-guide.html"
+    }
+   ]
+  },
+  "fontes_consultadas": [
+   "https://scrumguides.org/scrum-guide.html"
+  ],
+  "observacoes": "Site mostra o Guia de 2020 como vigente (não confirmou ausência de revisão posterior; reconferir na publicação). Revisão especializada por IA; não é revisão humana."
+ },
+ {
+  "source_id": "L6-T-governanca_controle-compl-02",
+  "decisao": "corrigir",
+  "problemas": [
+   "Título promete interno/externo/social, mas faltava exemplo e base legal do controle social; adicionados (arts. 31 §3º e 74 §2º, Lei 12.527/2011) e exemplo 3.",
+   "Fundamento do controle interno sem o art. 74.",
+   "Fora do escopo de \"governança de TI\" (governança pública); aderente ao node informado."
+  ],
+  "correcao": {
+   "title": "Classificar um controle: interno, externo ou social",
+   "body_md": "## Fundamentos\n\n- **Controle interno**: exercido pela própria administração sobre seus atos, por meio de sistema que cada Poder mantém de forma integrada (CF/88, art. 74).\n- **Controle externo**: exercido por órgão alheio à estrutura controlada. No âmbito federal cabe ao Congresso Nacional, com o auxílio do Tribunal de Contas da União (CF/88, arts. 70 e 71); em estados e municípios, ao Legislativo local com auxílio do Tribunal de Contas competente.\n- **Controle social**: exercido pelo cidadão e pela sociedade. Exemplos constitucionais: qualquer cidadão, partido, associação ou sindicato pode denunciar irregularidades ao TCU (art. 74, § 2º); as contas municipais ficam 60 dias por ano à disposição de qualquer contribuinte (art. 31, § 3º). A transparência (Lei 12.527/2011 e portais de transparência) viabiliza esse controle.\n\n## Exemplo resolvido 1\n\nSituação: a unidade de controle interno de um ministério audita os contratos do próprio ministério.\n**Resolução:** controle interno, pois parte da estrutura do próprio órgão (ou do mesmo Poder).\n\n## Exemplo resolvido 2\n\nSituação: o Tribunal de Contas julga as contas dos administradores de recursos públicos.\n**Resolução:** controle externo, pois o órgão fiscalizador não integra a estrutura do fiscalizado.\n\n## Exemplo resolvido 3\n\nSituação: um cidadão consulta contratos no portal da transparência e denuncia uma irregularidade ao Tribunal de Contas.\n**Resolução:** controle social, exercido por particular, sem ser órgão de Estado; a denúncia provoca o controle externo.\n\n## Erros comuns\n\n1. Achar que o Tribunal de Contas integra o Poder Judiciário: é órgão de auxílio ao Legislativo no controle externo, com autonomia.\n2. Confundir momento do controle (prévio, concomitante, posterior) com tipo (interno/externo/social).\n",
+   "references": [
+    {
+     "source": "Constituição Federal de 1988",
+     "citation": "Arts. 31, § 3º; 70; 71; 74.",
+     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+     "source": "Lei 12.527/2011 (Lei de Acesso à Informação)",
+     "citation": "Transparência como base do controle social.",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+    }
+   ]
+  },
+  "fontes_consultadas": [],
+  "observacoes": "Citações de artigos feitas de memória; conferir texto no Planalto antes de publicar. Revisão especializada por IA; não é revisão humana."
+ },
+ {
+  "source_id": "L2-ti_basica-teo-01",
+  "decisao": "corrigir",
+  "problemas": [
+   "Referência genérica (página de concursos da banca) não sustenta o conteúdo técnico; substituída por obras/normas de referência.",
+   "Conteúdo correto (média 12,8,15,5 = 10; separador \";\" em pt-BR)."
+  ],
+  "correcao": {
+   "title": "Planilhas: referências e funções essenciais",
+   "body_md": "## Ideia central\n\nUma planilha eletrônica organiza dados em **células** (coluna + linha, como B2) e permite calcular com **fórmulas**, que sempre começam com o sinal **=**. Quando um valor muda, todas as fórmulas que dependem dele são recalculadas.\n\n## Referências\n\n- **Relativa** (B2): ao copiar a fórmula, a referência acompanha o deslocamento. Copiar =B2*2 uma linha abaixo gera =B3*2.\n- **Absoluta** (\\$B\\$2): o cifrão trava coluna e linha; a referência não muda na cópia.\n- **Mista** (\\$B2 ou B\\$2): trava só a coluna ou só a linha.\n\nUse a absoluta para um valor fixo (por exemplo, uma taxa guardada em uma célula) usado em muitas linhas.\n\n## Funções mais cobradas\n\n- **SOMA(B2:B5)**: soma o intervalo.\n- **MÉDIA(B2:B5)**: soma dividida pela quantidade de valores. Com 12, 8, 15 e 5, resulta em 10.\n- **MÁXIMO** e **MÍNIMO**: maior e menor valor.\n- **CONT.NÚM**: conta células com números; **CONT.SE** conta as que atendem a um critério.\n- **SE(teste; se verdadeiro; se falso)**: decide entre dois resultados. Exemplo: =SE(A1>=6;\"Aprovado\";\"Reprovado\").\n- **SOMASE(intervalo_critério; critério; intervalo_soma)**: soma só as linhas que atendem ao critério.\n\n## Cuidados\n\n- No português do Brasil, os argumentos costumam ser separados por ponto e vírgula.\n- Intervalos usam dois-pontos (A2:A6).\n- Texto em fórmulas vai entre aspas.\n- Em testes, confira se o limite é inclusivo (>=) ou não (>).\n\n## Resumo\n\nEntenda o que a fórmula calcula e o que acontece quando ela é copiada: referência relativa se desloca, absoluta fica fixa. Conhecer a diferença entre SOMA, SOMASE, CONT.SE e SE resolve a maioria das questões.\n",
+   "references": [
+    {
+     "source": "Microsoft Support (pt-BR): funções do Excel (SOMA, MÉDIA, SE, SOMASE, CONT.SE, CONT.NÚM)",
+     "citation": "Sintaxe e comportamento das funções e dos tipos de referência (relativa, absoluta, mista)."
+    },
+    {
+     "source": "LibreOffice Calc Guide (The Document Foundation)",
+     "citation": "Funções e referências equivalentes em planilhas livres."
+    }
+   ]
+  },
+  "fontes_consultadas": [],
+  "observacoes": "Sem URL específica verificada; citar por título. Revisão especializada por IA; não é revisão humana."
+ },
+ {
+  "source_id": "L2-ti_tecnica-teo-03",
+  "decisao": "corrigir",
+  "problemas": [
+   "Referência genérica (página de concursos da banca) não sustenta o conteúdo técnico; substituída por obras/normas de referência.",
+   "Notações Ω e Θ, frequentes em provas, estavam ausentes; acrescentada nota. Cálculos (5050, classes, melhor/pior caso) corretos."
+  ],
+  "correcao": {
+   "title": "Complexidade de algoritmos",
+   "body_md": "## Ideia central\n\nA complexidade descreve como o custo (tempo ou memória) cresce com o tamanho **n** da entrada. A notação **O** dá um limite superior, desprezando constantes e termos menores.\n\n## Classes mais cobradas\n\n- **O(1)**: constante (acesso por índice em vetor).\n- **O(log n)**: divide o problema a cada passo (busca binária em vetor ordenado).\n- **O(n)**: percorre tudo uma vez (busca linear).\n- **O(n log n)**: ordenações eficientes (merge sort; quicksort em média).\n- **O(n²)**: laços aninhados sobre a entrada (insertion e bubble sort no pior caso).\n- **O(2^n)**: crescimento exponencial (força bruta em subconjuntos).\n\nAlém de O (limite superior), aparecem Ω (limite inferior) e Θ (limite justo: superior e inferior ao mesmo tempo).\n\n## Como analisar um trecho\n\nConte quantas vezes o comando mais interno executa. Exemplo: PARA i DE 1 ATÉ n, PARA j DE i ATÉ n. O corpo roda n + (n-1) + ... + 1 = n(n+1)/2 vezes. Para n = 100, são 5050 execuções. Desprezando constantes e o termo menor, a ordem é **O(n²)**.\n\n## Pior, médio e melhor caso\n\nO quicksort tem caso médio O(n log n), mas pior caso O(n²) com pivôs ruins. O merge sort é O(n log n) em todos os casos, com memória auxiliar O(n). O insertion sort é O(n) no melhor caso (vetor já ordenado) e O(n²) no pior.\n\n## Recursão\n\nA complexidade vem da relação de recorrência: f(n) = f(n-1) + f(n-2) cresce exponencialmente; já dividir ao meio e custo linear por nível dá O(n log n).\n\n## Erros comuns\n\n1. Somar laços aninhados como se fossem sequenciais (n + n em vez de n x n).\n2. Confundir O (limite superior) com tempo exato.\n3. Esquecer que o caso médio pode diferir do pior caso.\n\n## Dica de prova\n\nLaço aninhado dependente da entrada costuma ser O(n²); divisão repetida ao meio costuma trazer log n.\n",
+   "references": [
+    {
+     "source": "CORMEN, T. H. et al. Algoritmos: teoria e prática (Introduction to Algorithms)",
+     "citation": "Cap. 3 (crescimento de funções, O, Ω, Θ) e capítulos de ordenação e recorrências."
+    },
+    {
+     "source": "SEDGEWICK, R.; WAYNE, K. Algorithms, 4th ed.",
+     "citation": "Análise de algoritmos e classes de crescimento."
+    }
+   ]
+  },
+  "fontes_consultadas": [],
+  "observacoes": " Revisão especializada por IA; não é revisão humana."
+ },
+ {
+  "source_id": "L2-ti_tecnica-teo-02",
+  "decisao": "corrigir",
+  "problemas": [
+   "Cálculos verificados (172.16.32.0/21, broadcast 172.16.39.255, 2046 hosts; 16 sub-redes /26).",
+   "Fórmula 2^n-2 sem as exceções /31 e /32; acrescentadas.",
+   "URLs de referência apontavam para a home do RFC Editor; passaram a RFCs específicas (+ RFC 4632 CIDR).",
+   "IPv6 não é coberto (título é IPv4); sugerir ficha própria."
+  ],
+  "correcao": {
+   "title": "Endereçamento IPv4 e sub-redes",
+   "body_md": "## Ideia central\n\nUm endereço IPv4 tem 32 bits, divididos pelo **prefixo** (/n) em parte de rede (n bits) e parte de host (32 - n bits). A máscara é a forma decimal do prefixo: /24 = 255.255.255.0.\n\n## Fórmulas essenciais\n\n- Endereços no bloco: **2^(32 - n)**.\n- Hosts utilizáveis: **2^(32 - n) - 2** (descontam-se rede e broadcast).\n- Rede: todos os bits de host em 0. Broadcast: todos os bits de host em 1.\n- Salto (tamanho do bloco) no octeto interessante: 256 - valor da máscara nesse octeto.\n- Exceções: /31 (enlace ponto a ponto, 2 endereços utilizáveis, RFC 3021) e /32 (um único host).\n\n## Exemplo resolvido\n\nHost 172.16.37.200/21. Máscara 255.255.248.0, salto 8 no terceiro octeto. O valor 37 está no bloco 32 a 39. Rede: 172.16.32.0. Broadcast: 172.16.39.255. Hosts: 172.16.32.1 a 172.16.39.254 (2046 utilizáveis).\n\n## Divisão em sub-redes\n\nPara dividir um bloco em sub-redes iguais, aumente o prefixo. De um /22 podem sair 2^(26 - 22) = 16 sub-redes /26, cada uma com 64 endereços (62 utilizáveis). A numeração segue em passos de 64.\n\n## Endereços privados e especiais\n\nOs blocos privados são 10.0.0.0/8, 172.16.0.0/12 e 192.168.0.0/16 (definidos na RFC 1918). O endereço 127.0.0.0/8 é de loopback.\n\n## Escolha da rota\n\nO roteador usa o **prefixo mais longo** entre as rotas que contêm o destino. A rota padrão 0.0.0.0/0 só vale quando nenhuma outra casa.\n\n## Erros comuns\n\n1. Esquecer de descontar rede e broadcast nos hosts utilizáveis.\n2. Errar o salto, tomando o bloco errado.\n3. Confundir prefixo maior com rede maior: quanto maior o prefixo, menor a rede.\n\n## Dica de prova\n\nCalcule o salto no octeto interessante: ele resolve a maioria das questões em segundos.\n",
+   "references": [
+    {
+     "source": "RFC 791, Internet Protocol",
+     "citation": "Formato do endereço e do datagrama IPv4.",
+     "url": "https://www.rfc-editor.org/rfc/rfc791"
+    },
+    {
+     "source": "RFC 1918, Address Allocation for Private Internets",
+     "citation": "Blocos 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16.",
+     "url": "https://www.rfc-editor.org/rfc/rfc1918"
+    },
+    {
+     "source": "RFC 4632, CIDR",
+     "citation": "Notação de prefixo e agregação; roteamento por prefixo mais longo.",
+     "url": "https://www.rfc-editor.org/rfc/rfc4632"
+    },
+    {
+     "source": "RFC 3021, /31 em enlaces ponto a ponto",
+     "citation": "Uso de prefixos /31.",
+     "url": "https://www.rfc-editor.org/rfc/rfc3021"
+    }
+   ]
+  },
+  "fontes_consultadas": [],
+  "observacoes": " Revisão especializada por IA; não é revisão humana."
+ },
+ {
+  "source_id": "L2-ti_basica-teo-02",
+  "decisao": "corrigir",
+  "problemas": [
+   "Referência genérica (índice de publicações do NIST); substituída por FIPS específicos.",
+   "Faltavam algoritmos e status atual (AES, RSA, SHA-2/3; MD5/SHA-1 e DES obsoletos), resistência a colisões, X.509 e ICP-Brasil, muito cobrados; acrescentados.",
+   "Descrição \"cifrar o hash com a chave privada\" é a simplificação usual de provas; nota pedagógica adicionada. Assinatura não garante sigilo: explicitado."
+  ],
+  "correcao": {
+   "title": "Criptografia, hash e assinatura digital",
+   "body_md": "## Ideia central\n\n**Criptografia** transforma uma informação legível em ilegível (**cifrar**) e permite recuperá-la com a chave correta (**decifrar**). Ela protege principalmente a **confidencialidade**. Já o **hash** e a **assinatura digital** se ligam a integridade, autenticidade e não repúdio.\n\n## Simétrica\n\nUsa a **mesma chave** para cifrar e decifrar. É rápida e adequada a grandes volumes de dados, mas exige que a chave seja compartilhada com segurança entre as partes. Padrão atual: **AES** (blocos de 128 bits; chaves de 128, 192 ou 256 bits; FIPS 197). **DES** (chave de 56 bits) e 3DES são considerados obsoletos.\n\n## Assimétrica\n\nUsa um **par de chaves** relacionadas: a **pública**, que pode ser divulgada, e a **privada**, mantida em segredo. Exemplos: **RSA** (recomenda-se módulo de pelo menos 2048 bits) e criptografia de curvas elípticas (ECDSA, EdDSA). É mais lenta; na prática, usa-se para trocar uma chave simétrica de sessão, que cifra os dados (é assim que o TLS opera).\n\n- **Sigilo**: o remetente cifra com a chave **pública do destinatário**; só a privada dele decifra.\n- **Assinatura**: o remetente usa a **sua chave privada**; qualquer pessoa confere com a pública dele.\n\n## Hash\n\nFunção que gera, a partir de qualquer conteúdo, um **resumo de tamanho fixo**.\n\n- É **unidirecional**: não se recupera o conteúdo a partir do resumo.\n- O mesmo conteúdo sempre gera o mesmo resumo; mudar um único bit altera o resultado (efeito avalanche).\n- Deve ser resistente a **colisões** (achar dois conteúdos com o mesmo resumo). **MD5** e **SHA-1** já tiveram colisões demonstradas e não devem ser usados em assinaturas; usam-se SHA-256/SHA-512 (família SHA-2) ou SHA-3.\n- Serve para verificar **integridade**: hashes diferentes indicam conteúdos diferentes.\n- Hash **não é** criptografia, pois não há chave nem volta.\n\n## Assinatura digital\n\nO remetente calcula o hash do documento e o assina com a **chave privada**. Pedagogicamente, diz-se que o hash é \"cifrado\" com a chave privada. O destinatário verifica com a **chave pública** do remetente, comparando com o hash que calcula do documento recebido. Se coincidem, o documento não foi alterado (integridade) e foi assinado pelo dono da chave (autenticidade e **não repúdio**). A assinatura **não** garante sigilo: o documento continua legível, a menos que também seja cifrado.\n\n## Certificado digital\n\nDocumento eletrônico (padrão X.509) emitido por uma **autoridade certificadora (AC)** que associa uma chave pública a uma identidade, permitindo confiar que a chave pertence a quem diz ser. A AC assina o certificado; a confiança vem da cadeia até uma AC raiz. No Brasil, a **ICP-Brasil** foi instituída pela MP 2.200-2/2001.\n\n## Resumo\n\nSigilo: chave pública do destinatário. Assinatura: chave privada do remetente. Integridade: hash. Chave simétrica: mesma chave nas duas pontas.\n",
+   "references": [
+    {
+     "source": "NIST FIPS 197, Advanced Encryption Standard (AES)",
+     "citation": "AES: bloco de 128 bits, chaves de 128/192/256.",
+     "url": "https://csrc.nist.gov/pubs/fips/197/final"
+    },
+    {
+     "source": "NIST FIPS 180-4, Secure Hash Standard",
+     "citation": "SHA-1 e família SHA-2.",
+     "url": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final"
+    },
+    {
+     "source": "NIST FIPS 186-5, Digital Signature Standard",
+     "citation": "RSA, ECDSA e EdDSA em assinaturas.",
+     "url": "https://csrc.nist.gov/pubs/fips/186-5/final"
+    },
+    {
+     "source": "Medida Provisória 2.200-2/2001",
+     "citation": "Institui a ICP-Brasil.",
+     "url": "https://www.planalto.gov.br/ccivil_03/mpv/antigas_2001/2200-2.htm"
+    }
+   ]
+  },
+  "fontes_consultadas": [],
+  "observacoes": "URLs do NIST/Planalto fornecidas de memória, não abertas; conferir antes de publicar. Revisão especializada por IA; não é revisão humana."
+ },
+ {
+  "source_id": "L5-0005-sistemas_operacionais-teoria-T01",
+  "decisao": "aprovar",
+  "problemas": [
+   "Conteúdo correto (estados, fork/exec, zumbi/órfão, Coffman). Referências sem edição/ano (melhoria opcional); falta mencionar transição Executando para Terminado (menor)."
+  ],
+  "correcao": null,
+  "fontes_consultadas": [],
+  "observacoes": " Revisão especializada por IA; não é revisão humana."
+ },
+ {
+  "source_id": "L5-0005-sistemas_operacionais-teoria-T02",
+  "decisao": "aprovar",
+  "problemas": [
+   "Conteúdo correto e denso; sem problemas relevantes."
+  ],
+  "correcao": null,
+  "fontes_consultadas": [],
+  "observacoes": " Revisão especializada por IA; não é revisão humana."
+ },
+ {
+  "source_id": "L5-0005-sistemas_operacionais-teoria-T03",
+  "decisao": "corrigir",
+  "problemas": [
+   "Sticky bit: omitia que o dono do diretório e o root também removem.",
+   "Referência \"Linux man-pages\" não cobre chmod/ln/ps (são coreutils/procps); ajustada. Exemplos de comando e 754 conferidos."
+  ],
+  "correcao": {
+   "title": "Linux: comandos essenciais e permissões",
+   "body_md": "## Permissões\n\nCada arquivo tem dono, grupo e outros; para cada um: **r** (4), **w** (2), **x** (1). Em `-rwxr-xr--`: tipo (`-` arquivo, `d` diretório, `l` link), dono rwx (7), grupo r-x (5), outros r-- (4) = **754**.\n\n- `chmod 754 arq` ou `chmod u+x,g-w arq`; `chown usuario:grupo arq`; `umask` define permissões removidas na criação.\n- Em **diretórios**: r lista nomes, w permite criar/remover entradas, x permite entrar/acessar (`cd`).\n- Bits especiais: **setuid** e **setgid** (executa com identidade do dono/grupo) e **sticky bit** (em diretório como /tmp, só o dono do arquivo, o dono do diretório ou o root pode removê-lo).\n\n## Comandos comuns\n\n- Navegação/arquivos: `ls -l`, `cd`, `pwd`, `cp`, `mv`, `rm -r`, `mkdir -p`, `touch`, `ln` (hard link) e `ln -s` (link simbólico).\n- Texto: `cat`, `less`, `head`, `tail -f`, `grep`, `wc`, `sort`, `cut`.\n- Processos: `ps aux`, `top`, `kill PID` (envia SIGTERM por padrão), `kill -9` (SIGKILL, não pode ser capturado), `jobs`, `bg`, `fg`.\n- Redirecionamento e pipes: `>` sobrescreve, `>>` acrescenta, `2>` erro padrão, `|` liga a saída de um comando à entrada do próximo. Ex.: `ps aux | grep ssh`.\n- Privilégio: `sudo` executa como outro usuário (normalmente root).\n\n## Estrutura de diretórios (FHS)\n\n`/` raiz; `/etc` configurações; `/home` usuários; `/var` dados variáveis (logs); `/tmp` temporários; `/bin` e `/usr/bin` executáveis; `/dev` dispositivos; `/proc` informações de processos/kernel.\n\n## Erros comuns\n\n- Hard link não atravessa sistemas de arquivos e aponta ao mesmo inode; link simbólico guarda um caminho e quebra se o alvo some.\n- `>` apaga o conteúdo prévio do arquivo.\n",
+   "references": [
+    {
+     "source": "The Open Group. POSIX.1-2017 (IEEE Std 1003.1)",
+     "citation": "Utilitários (chmod, ln, ls, kill, ps) e permissões de arquivo.",
+     "url": "https://pubs.opengroup.org/onlinepubs/9699919799/"
+    },
+    {
+     "source": "GNU Coreutils Manual",
+     "citation": "chmod, chown, ln, ls, umask.",
+     "url": "https://www.gnu.org/software/coreutils/manual/"
+    },
+    {
+     "source": "Filesystem Hierarchy Standard 3.0 (Linux Foundation)",
+     "citation": "Estrutura de diretórios.",
+     "url": "https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html"
+    }
+   ]
+  },
+  "fontes_consultadas": [],
+  "observacoes": " Revisão especializada por IA; não é revisão humana."
+ }
+]

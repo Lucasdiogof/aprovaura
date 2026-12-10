@@ -150,7 +150,6 @@ void main() {
 
     await settle(1500);
 
-    String homeCounts() => (sl<HomeSummaryCubit>().state).toString();
 
     // Practice tab -> first subject -> first topic.
     await tester.tap(find.text('Praticar').last);
@@ -161,12 +160,15 @@ void main() {
     await tester.tap(find.text('Tema 1'));
     await settle(1200);
 
-    // Answer the 4 questions picking option A each time.
+    // Answer the 4 questions picking option A each time. The cubit shuffles
+    // the on-screen order, so find "A" by its text, not by position.
     for (var i = 0; i < 4; i++) {
-      final opt = find.byType(QuizAnswerOption);
-      expect(opt, findsWidgets, reason: 'question ${i + 1} should be shown');
-      await tester.ensureVisible(opt.first);
-      await tester.tap(opt.first);
+      final opt = find.byWidgetPredicate(
+        (w) => w is QuizAnswerOption && w.text == 'A',
+      );
+      expect(opt, findsOneWidget, reason: 'question ${i + 1} should be shown');
+      await tester.ensureVisible(opt);
+      await tester.tap(opt);
       await settle(400);
       // "Próxima" / "Ver resultado"
       final next = find.byType(AppButton);

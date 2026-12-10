@@ -1,0 +1,185 @@
+/// Tipo de etapa. Valores iguais a `learning_track_steps.kind`.
+enum StepKind {
+  theory,
+  practice,
+  mixed,
+  review,
+  assessment,
+  mock;
+
+  static StepKind fromWire(String? v) => switch (v) {
+    'theory' => theory,
+    'practice' => practice,
+    'review' => review,
+    'assessment' => assessment,
+    'mock' => mock,
+    _ => mixed,
+  };
+}
+
+enum StepState { notStarted, inProgress, completed, locked }
+
+class LearningTrackSummary {
+  const LearningTrackSummary({
+    required this.id,
+    required this.slug,
+    required this.title,
+    required this.subjects,
+    required this.stepCount,
+    this.description,
+    this.estimatedMinutes,
+    this.completedSteps = 0,
+    this.enrolled = false,
+    this.completed = false,
+    this.pendingNewSteps = 0,
+    this.category,
+  });
+
+  final String id;
+  final String slug;
+  final String title;
+  final String? description;
+
+  /// Matérias (chaves de `catalog_nodes.subject`) envolvidas.
+  final List<String> subjects;
+  final int stepCount;
+  final int? estimatedMinutes;
+  final int completedSteps;
+  final bool enrolled;
+
+  /// 'enem' | 'vestibular' | 'concurso' | null (geral).
+  final String? category;
+
+  /// Marco do servidor: a matrícula foi concluída um dia (nunca volta a
+  /// false, mesmo que a trilha ganhe etapas depois).
+  final bool completed;
+
+  /// Etapas adicionadas depois da conclusão (0 se não concluída).
+  final int pendingNewSteps;
+
+  bool get inProgress => enrolled && !completed;
+  double get progress => stepCount == 0 ? 0 : completedSteps / stepCount;
+}
+
+class TrackStep {
+  const TrackStep({
+    required this.id,
+    required this.position,
+    required this.kind,
+    required this.title,
+    required this.state,
+    required this.nodeIds,
+    this.objective,
+    this.sheetSlugs = const [],
+    this.theoryDone = false,
+    this.practiceTarget = 0,
+    this.practiceAnswered = 0,
+    this.practiceAvailable = 0,
+    this.estimatedMinutes,
+  });
+
+  final String id;
+  final int position;
+  final StepKind kind;
+  final String title;
+  final String? objective;
+  final StepState state;
+
+  /// Tópicos do catálogo cobertos pela etapa (prática usa questões deles).
+  final List<String> nodeIds;
+  final List<String> sheetSlugs;
+  final bool theoryDone;
+
+  /// Meta de questões; 0 quando a etapa não tem prática.
+  final int practiceTarget;
+  final int practiceAnswered;
+
+  /// Questões serváveis hoje; < [practiceTarget] ⇒ a UI explica, sem quebrar.
+  final int practiceAvailable;
+  final int? estimatedMinutes;
+
+  bool get hasTheory => sheetSlugs.isNotEmpty;
+  bool get hasPractice => practiceTarget > 0;
+  bool get practiceUnavailable => hasPractice && practiceAvailable == 0;
+}
+
+class LearningTrackDetail {
+  const LearningTrackDetail({
+    required this.summary,
+    required this.steps,
+    this.objectives = const [],
+    this.requestedLocaleServed = true,
+  });
+
+  final LearningTrackSummary summary;
+  final List<String> objectives;
+  final List<TrackStep> steps;
+  final bool requestedLocaleServed;
+
+  /// Primeira etapa não concluída e liberada, ou null se terminou.
+  TrackStep? get nextStep {
+    for (final s in steps) {
+      if (s.state != StepState.completed && s.state != StepState.locked) {
+        return s;
+      }
+    }
+    return null;
+  }
+}
+
+/// O que a Home mostra em "Continue estudando". Null ⇒ nada iniciado.
+/// O que o aluno retoma: a trilha em andamento ou uma ficha aberta e não lida.
+enum ContinueKind { track, sheet }
+
+class ContinueLearning {
+  const ContinueLearning({
+    this.kind = ContinueKind.track,
+    this.readProgress = 0,
+    required this.trackSlug,
+    required this.trackTitle,
+    required this.stepTitle,
+    required this.completedSteps,
+    required this.stepCount,
+    this.sheetSlug,
+    this.completed = false,
+    this.pendingNewSteps = 0,
+  });
+
+  final ContinueKind kind;
+
+  /// Só em [ContinueKind.track]: trilha já concluída que ganhou etapas.
+  final bool completed;
+  final int pendingNewSteps;
+
+  /// Só em [ContinueKind.sheet]: quanto da ficha já foi lido (0..1).
+  final double readProgress;
+
+  /// Em [ContinueKind.sheet] vazio; [trackTitle] traz o título do tópico e
+  /// [stepTitle] o da ficha.
+  final String trackSlug;
+  final String trackTitle;
+  final String stepTitle;
+  final int completedSteps;
+  final int stepCount;
+
+  /// Última ficha aberta/pendente, quando a próxima ação é ler.
+  final String? sheetSlug;
+}
+
+/// Onde há Teoria e Trilhas publicadas para o objetivo atual
+/// (`get_learning_availability`). [none] = esconder tudo.
+class LearningAvailability {
+  const LearningAvailability({
+    this.theorySubjects = const [],
+    this.trackSubjects = const [],
+    this.hasTheory = false,
+    this.hasTracks = false,
+  });
+
+  static const none = LearningAvailability();
+
+  final List<String> theorySubjects;
+  final List<String> trackSubjects;
+  final bool hasTheory;
+  final bool hasTracks;
+}

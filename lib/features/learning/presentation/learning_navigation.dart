@@ -1,0 +1,121 @@
+import 'dart:math';
+
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart' hide StepState;
+import 'package:aura/core/di/injection_container.dart';
+import 'package:aura/core/l10n/locale_cubit.dart';
+import 'package:aura/core/router/app_router.dart';
+import 'package:aura/core/theme/app_colors.dart';
+import 'package:aura/features/learning/domain/repositories/learning_repository.dart';
+import 'package:aura/features/learning/l10n/learning_strings.dart';
+import 'package:aura/features/learning/presentation/cubit/theory_reader_cubit.dart';
+import 'package:aura/features/learning/presentation/theory/pages/theory_reader_page.dart';
+import 'package:aura/features/learning/presentation/trails/pages/trails_pages.dart';
+import 'package:aura/features/questions/presentation/widgets/multiple_choice_view.dart';
+import 'package:aura/shared/widgets/modern_app_bar.dart';
+
+/// Ligações entre Teoria, Trilhas e a sessão de questões existente. Usam as
+/// mesmas rotas por `Navigator.push` do resto do estudo.
+class LearningNavigation {
+  const LearningNavigation._();
+
+  /// Abre uma ficha. [replace] troca a rota atual (anterior/próxima) em vez
+  /// de empilhar.
+  static void openSheet(
+    BuildContext context,
+    String slug, {
+    bool replace = false,
+  }) {
+    if (openPaywallIfBlocked(context)) return;
+    final route = MaterialPageRoute<void>(
+      settings: RouteSettings(name: 'theory/$slug'),
+      builder: (_) => BlocProvider(
+        create: (_) => TheoryReaderCubit(sl<LearningRepository>(), slug: slug),
+        child: Builder(
+          builder: (ctx) => TheoryReaderPage(
+            onOpenSheet: (next) => openSheet(ctx, next, replace: true),
+            onPractice: (nodeId) => openPractice(ctx, [nodeId]),
+          ),
+        ),
+      ),
+    );
+    final nav = Navigator.of(context);
+    replace ? nav.pushReplacement(route) : nav.push(route);
+  }
+
+  /// Sessão de questões do(s) tópico(s). Com vários tópicos (revisão e
+  /// avaliação) sorteia um a cada abertura para distribuir as questões.
+  static void openPractice(
+    BuildContext context,
+    List<String> nodeIds, {
+    String? title,
+  }) {
+    if (nodeIds.isEmpty || openPaywallIfBlocked(context)) return;
+    final node = nodeIds[Random().nextInt(nodeIds.length)];
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        settings: RouteSettings(name: 'practice/$node'),
+        builder: (_) => _PracticePage(nodeId: node, title: title),
+      ),
+    );
+  }
+
+  static void openTrail(BuildContext context, String slug) {
+    if (openPaywallIfBlocked(context)) return;
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        settings: RouteSettings(name: 'trail/$slug'),
+        builder: (_) => TrailDetailPage(
+          slug: slug,
+          onOpenSheet: (ctx, s) => openSheet(ctx, s),
+          onPractice: (ctx, nodes, _) => openPractice(ctx, nodes),
+        ),
+      ),
+    );
+  }
+
+  static void openTrailsList(BuildContext context) {
+    if (openPaywallIfBlocked(context)) return;
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        settings: const RouteSettings(name: 'trails'),
+        builder: (_) => const TrailsListPage(),
+      ),
+    );
+  }
+}
+
+class _PracticePage extends StatelessWidget {
+  const _PracticePage({required this.nodeId, this.title});
+
+  final String nodeId;
+  final String? title;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = LearningStrings(context.watch<LocaleCubit>().state);
+    return Scaffold(
+      backgroundColor: context.colors.background,
+      body: Column(
+        children: [
+          ModernAppBar(title: title ?? t.tabQuestions, showBackButton: true),
+          Expanded(
+            child: MultipleChoiceView(
+              catalogNodeId: nodeId,
+              onEmpty: (_) => Center(
+                child: Padding(
+                  padding: const EdgeInsets.all(32),
+                  child: Text(
+                    t.practiceEmpty,
+                    textAlign: TextAlign.center,
+                    style: TextStyle(color: context.colors.textSecondary),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}

@@ -1,0 +1,10 @@
+# Conferência do Supabase remoto (somente leitura) — 10/12/2026
+
+Projeto de produção do AprovAura, consultas `SELECT` via `tool/content/frente5/db.py` (conexão `readonly`, credencial do cofre, nada impresso). Nada foi aplicado.
+
+- **Histórico de migrations:** o projeto aplica migrations com `tool/db/apply_migration.py` e **não mantém** `supabase_migrations.schema_migrations`; não há tabela de histórico a consultar. Conferência por efeito: existem os objetos das migrations recentes (`catalog_node_progress_by_category`, de `20270109000100`; tabelas `campaign_*`, de `20270108*`; `hidden_question_ids`, `content_access_ok`, `app_grant_functions`, `register_activity_completion`, `require_admin`). `servable_questions` = 16.577 linhas (igual à auditoria da Frente 5). Nenhum objeto da feature existe ainda (`theory_sheets`, `learning_tracks`, `user_theory_progress`, `list_theory_sheets`, `get_continue_learning`, `touch_theory_sheet` ausentes). Ordem: `20270110000100` é posterior à última migration existente no repositório (`20270109000100`), sem colisão.
+- **PostgreSQL:** 17.11.
+- **Privilégios (`user_question_progress`):** RLS ligada; `authenticated` e `service_role` têm todos os privilégios de tabela (default privileges do Supabase em `public`), portanto as RPCs de leitura em `SECURITY INVOKER` que leem essa tabela funcionam; a RLS limita cada usuário às próprias linhas. (`anon` também tem os privilégios de tabela pelo default do Supabase, contido pela RLS — padrão do projeto já existente.)
+- **`servable_questions`:** `authenticated` tem `SELECT`; `anon` não tem `SELECT`. Coerente com o desenho (RPCs de leitura só para `authenticated`).
+- **Default privileges:** `postgres`/`supabase_admin` em `public` concedem a `anon`, `authenticated` e `service_role` (padrão Supabase). Por isso a migration da feature precisa revogar explicitamente de `anon` nas tabelas novas, o que ela já faz (testado em `SEGURANCA.md`).
+- **Não conferido:** versão do PostgREST do projeto remoto (só o Postgres foi consultado).

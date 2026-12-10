@@ -151,6 +151,40 @@ class EmailUnverifiedFailure extends Failure {
   };
 }
 
+/// O servidor recusou uma ação de Teoria/Trilhas por regra de negócio
+/// (HTTP 409/422, PT409/PT422). [code] é a `message` estável do servidor
+/// (`step_locked`, `theory_not_read`, `practice_not_reached`, ...) e
+/// [details] vem cru (`k=v;k=v`, listas por vírgula). A tela escolhe o texto.
+class LearningRuleFailure extends Failure {
+  LearningRuleFailure(this.code, {this.details}) : super(_defaultMessage());
+
+  final String code;
+  final String? details;
+
+  Map<String, String> get fields => {
+    for (final part in (details ?? '').split(';'))
+      if (part.contains('='))
+        part.substring(0, part.indexOf('=')).trim(): part
+            .substring(part.indexOf('=') + 1)
+            .trim(),
+  };
+
+  int? intField(String key) => int.tryParse(fields[key] ?? '');
+
+  List<int> intList(String key) => [
+    for (final p in (fields[key] ?? '').split(',')) ?int.tryParse(p.trim()),
+  ];
+
+  static String _defaultMessage() => switch (_currentLanguage()) {
+    AppLanguage.portuguese => 'Não foi possível concluir esta ação.',
+    AppLanguage.english => 'This action could not be completed.',
+    AppLanguage.spanish => 'No se pudo completar esta acción.',
+  };
+
+  @override
+  List<Object?> get props => [code, details];
+}
+
 /// True for failures caused by the connection rather than by the server or
 /// the data — the cases where already-saved content is a valid substitute.
 bool isConnectionFailure(Failure failure) =>
