@@ -136,3 +136,18 @@ Resultado da consulta global ao Supabase após a rodada: **82 de 82 matérias co
 - Traduções: todas as questões novas traduzidas EN/ES (210 nesta rodada, incluindo itens antigos sem tradução das cinco matérias). Questões sem tradução no banco: 100, quase todas `nao_traduzir` (Redação 31, Redação Oficial 27, mais itens de língua portuguesa isolados).
 - Fontes: FGV (Macaé/AEE, Salvador, SEDUC-RS/TO/MT, SEPLAG-MG, SJC, SEEC-RN, Vitória, Canaã dos Carajás), Ifes 2024 (AEE), Vunesp (SEDUC-SP), CEV/UECE, UFES, INEP/PND 2025 (Pedagogia, Ciências Sociais), UFT 18/2026, AOCP/IADES/SMS-Rio (SUS), FCC/FUMARC/IFMT (Política Comparada).
 - Ressalvas: Ifes 2023 AEE (14), FGV Jaboatão 2023 e Fundatec/Fundep/Nucepe sem gabarito definitivo ficaram de fora; Gestão Escolar tem pouco conteúdo de financiamento puro (2 novas); Política Comparada entrou com questões de Estado/regimes/federalismo (sem provas reais de Congresso dos EUA/sistemas eleitorais, já que o CACD é certo/errado); 3 itens de Gestão Escolar do PND (aderência fraca) e as FANS 2025 (sem fonte) ficaram em staging; cadernos de bancos e do Vunesp/SEDUC-SP vêm de espelhos (QConcursos/estudegratis); licenças das bancas sem verificação independente; gabaritos INEP/PND não se declaram "definitivos".
+
+## Frente 5 — Auditoria, regularização e qualidade do conteúdo (10/12/2026)
+Relatório completo em `docs/content/AUDITORIA_QUALIDADE.md`. Resumo: 216 questões do staging promovidas (165 aprovadas + 51 reclassificadas; PND 2025 Pedagogia/Letras/Ciências Sociais, FANS 2025, ALEAM/FGV, UFT 18/2026, IFES, IFSP, ENADE 2025, ENEM 2022, Unoesc); 40 registros rejeitados/duplicados/fora da matriz e 10 ainda aguardando revisão, fonte ou gabarito; 20 das 93 ocultas reativadas com fonte primária (PNE 2026–2036 e 9 de Política Comparada incluídas); 2 duplicatas exatas aposentadas e 1 caractere de controle corrigido; 100 traduções obrigatórias pendentes zeradas (EN/ES para 68 antigas e 216 novas; 56 `nao_traduzir` justificadas); 113 questões INEP já publicadas conferidas com o gabarito oficial (0 divergentes); levantamento de licenças (indeterminadas/restritas listadas para decisão do responsável); Redação: 0 questões aceitas para os 5 tópicos descobertos (lacuna documentada).
+
+| Indicador | Antes | Depois | Pendentes |
+|---|---:|---:|---:|
+| Brutas | 16.436 | 16.652 | — |
+| Serváveis | 16.343 | 16.577 | — |
+| Ocultas | 93 | 75 | 75 |
+| Staging pendente | 266 | 10 | 10 |
+| Traduções obrigatórias pendentes | 100 | 0 | 0 |
+| Tópicos estudáveis vazios | 22 | 22 | 22 (mapas de Geografia) |
+| Duplicatas exatas confirmadas | 2 | 0 | 0 |
+| Problemas estruturais comprovados | 1 | 0 | 0 |
+| Matérias < 100 | 0 | 0 | 0 |
