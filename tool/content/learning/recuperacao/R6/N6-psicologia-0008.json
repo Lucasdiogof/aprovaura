@@ -1,0 +1,65 @@
+{
+  "schema": "rec/1",
+  "lote": "R6",
+  "source_id": "N6-psicologia-0008",
+  "acao": "nova",
+  "motivo": "Expansão de cobertura curricular por tópico.",
+  "ficha": {
+    "slug": "psicologia-estresse-avaliacao-coping",
+    "subject": "psicologia",
+    "title": "Estresse, avaliação cognitiva e estratégias de enfrentamento",
+    "kind": "ficha",
+    "level": "intermediario",
+    "categories": [
+      "concurso"
+    ],
+    "catalog_node_id": "6ba5c209-d96b-7972-689f-9e451033be22",
+    "body_md_arquivo": "N6-psicologia-0008.md",
+    "references": [
+      {
+        "source": "OpenStax",
+        "citation": "Psychology 2e, seção 14.1 — What Is Stress?",
+        "url": "https://openstax.org/books/psychology-2e/pages/14-1-what-is-stress",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "parcial",
+          "metodo": "Consulta direta de trechos pertinentes; redação e cenário próprios.",
+          "nota": "Avaliação cognitiva primária e secundária."
+        }
+      },
+      {
+        "source": "OpenStax",
+        "citation": "Psychology 2e, seção 14.4 — Regulation of Stress.",
+        "url": "https://openstax.org/books/psychology-2e/pages/14-4-regulation-of-stress",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "parcial",
+          "metodo": "Consulta direta de trechos pertinentes; redação e cenário próprios.",
+          "nota": "Enfrentamento centrado no problema e na emoção."
+        }
+      }
+    ]
+  },
+  "procedencia": {
+    "origem": "nova",
+    "fundidas": [],
+    "etapa": "ia_rodada_1",
+    "autor": "ChatGPT"
+  },
+  "revisao": {
+    "estado": "rascunho",
+    "humana": false,
+    "humana_por": null,
+    "humana_em": null,
+    "pendencias": [
+      "Validação editorial integral; revisão independente de conteúdo, vínculo e referências; revisão humana antes da publicação."
+    ]
+  },
+  "log": [
+    {
+      "data": "2026-12-10",
+      "etapa": "ia_rodada_1",
+      "evento": "Redação original com exemplo próprio e consulta bibliográfica direta."
+    }
+  ]
+}
