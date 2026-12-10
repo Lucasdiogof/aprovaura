@@ -1,0 +1,54 @@
+{
+  "schema": "rec/1",
+  "lote": "R6",
+  "source_id": "N6-psicologia-0004",
+  "acao": "nova",
+  "motivo": "Expansão de cobertura de conteúdo teórico.",
+  "ficha": {
+    "slug": "psicologia-sensacao-percepcao-limiares",
+    "subject": "psicologia",
+    "title": "Sensação, percepção e limiares sensoriais",
+    "kind": "ficha",
+    "level": "intermediario",
+    "categories": [
+      "concurso"
+    ],
+    "catalog_node_id": "bd45e952-d550-5559-7f7b-de310915ed53",
+    "body_md_arquivo": "N6-psicologia-0004.md",
+    "references": [
+      {
+        "source": "OpenStax",
+        "citation": "Psychology 2e, seção 5.1 — Sensation versus Perception.",
+        "url": "https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "parcial",
+          "metodo": "Consulta direta de seções pertinentes; explicação e exemplo originais, sem transcrição.",
+          "nota": "Conceitos de sensação, percepção, transdução, limiares e processamento perceptivo."
+        }
+      }
+    ]
+  },
+  "procedencia": {
+    "origem": "nova",
+    "fundidas": [],
+    "etapa": "ia_rodada_1",
+    "autor": "ChatGPT"
+  },
+  "revisao": {
+    "estado": "rascunho",
+    "humana": false,
+    "humana_por": null,
+    "humana_em": null,
+    "pendencias": [
+      "Executar validação editorial integral; revisão independente das referências, conteúdo, classificação e originalidade; revisão humana antes da publicação."
+    ]
+  },
+  "log": [
+    {
+      "data": "2026-12-10",
+      "etapa": "ia_rodada_1",
+      "evento": "Redação didática original e consulta direta às referências."
+    }
+  ]
+}
