@@ -2,6 +2,90 @@
 
 Gerado por `tool/content/learning/expansao/painel.py` a partir dos inventarios (`build_inventory.py`) e dos lotes (`plano_dados.py`). Nao consulta o banco. 'Publicavel' = seed final (revisada por IA + referencias verificadas); nada esta publicado nem aprovado por humano enquanto `aprovada por humano` = 0.
 
+## Estado atual (seed recuperado, `out/theory_seed_recuperado.json`)
+
+223 fichas em 75 matérias (260 originais; 37 aposentadas por fusão). Estados: revisada_ia: 112, revisao_humana_pendente: 111. Aprovadas por humano: 0. Publicadas: 0. Trilhas: 14 (todas em rascunho).
+
+| matéria | fichas | revisada_ia | revisão humana pendente |
+|---|---|---|---|
+| adm_geral | 1 | 1 | 0 |
+| adm_materiais | 3 | 2 | 1 |
+| adm_publica | 4 | 0 | 4 |
+| afo | 1 | 0 | 1 |
+| arquitetura_computadores | 3 | 2 | 1 |
+| arquivologia | 1 | 0 | 1 |
+| artes | 7 | 4 | 3 |
+| atualidades | 1 | 1 | 0 |
+| auditoria | 3 | 0 | 3 |
+| banco_dados | 1 | 1 | 0 |
+| biologia | 1 | 1 | 0 |
+| ciencia_dados_ia | 3 | 2 | 1 |
+| computacao_nuvem | 4 | 4 | 0 |
+| conhecimentos_bancarios | 3 | 0 | 3 |
+| contabilidade_custos | 3 | 2 | 1 |
+| contabilidade_geral | 1 | 1 | 0 |
+| contabilidade_publica | 1 | 0 | 1 |
+| didatica | 3 | 0 | 3 |
+| dir_administrativo | 1 | 0 | 1 |
+| dir_ambiental | 9 | 0 | 9 |
+| dir_civil | 1 | 0 | 1 |
+| dir_constitucional | 2 | 0 | 2 |
+| dir_consumidor | 4 | 0 | 4 |
+| dir_eleitoral | 3 | 0 | 3 |
+| dir_empresarial | 3 | 0 | 3 |
+| dir_internacional_publico | 3 | 0 | 3 |
+| dir_penal | 1 | 0 | 1 |
+| dir_previdenciario | 3 | 0 | 3 |
+| dir_proc_civil | 1 | 0 | 1 |
+| dir_proc_penal | 1 | 0 | 1 |
+| dir_proc_trabalho | 3 | 0 | 3 |
+| dir_trabalho | 1 | 0 | 1 |
+| dir_tributario | 1 | 0 | 1 |
+| direitos_humanos | 9 | 0 | 9 |
+| economia | 10 | 8 | 2 |
+| educacao_financeira | 9 | 6 | 3 |
+| educacao_fisica | 8 | 5 | 3 |
+| educacao_inclusiva | 3 | 0 | 3 |
+| engenharia_software | 3 | 3 | 0 |
+| espanhol | 1 | 1 | 0 |
+| estatistica | 3 | 3 | 0 |
+| etica_servico_publico | 1 | 0 | 1 |
+| filosofia | 10 | 10 | 0 |
+| fisica | 1 | 1 | 0 |
+| geografia | 1 | 1 | 0 |
+| gestao_escolar | 3 | 0 | 3 |
+| gestao_pessoas | 5 | 2 | 3 |
+| gestao_processos_qualidade | 3 | 3 | 0 |
+| gestao_projetos | 4 | 1 | 3 |
+| governanca_controle | 5 | 1 | 4 |
+| governanca_ti | 3 | 0 | 3 |
+| historia | 1 | 1 | 0 |
+| informatica | 2 | 2 | 0 |
+| ingles | 1 | 1 | 0 |
+| legislacao_educacional | 1 | 0 | 1 |
+| legislacao_especifica | 3 | 0 | 3 |
+| licitacoes_contratos | 1 | 0 | 1 |
+| literatura | 8 | 7 | 1 |
+| logica_programacao | 1 | 1 | 0 |
+| logistica | 3 | 3 | 0 |
+| matematica | 2 | 2 | 0 |
+| matematica_financeira | 2 | 2 | 0 |
+| pedagogia | 1 | 1 | 0 |
+| politicas_publicas | 3 | 3 | 0 |
+| portugues | 1 | 1 | 0 |
+| psicologia_educacao | 3 | 3 | 0 |
+| quimica | 1 | 1 | 0 |
+| raciocinio_logico | 3 | 3 | 0 |
+| redacao | 3 | 1 | 2 |
+| redacao_oficial | 1 | 0 | 1 |
+| redes | 1 | 1 | 0 |
+| saude_publica_sus | 3 | 0 | 3 |
+| seguranca_informacao | 2 | 1 | 1 |
+| sistemas_operacionais | 4 | 3 | 1 |
+| sociologia | 9 | 9 | 0 |
+
+As seções abaixo vêm do inventário-base (260 fichas, antes da recuperação) e servem de referência de lacunas.
+
 ## Indicadores
 
 | indicador | valor | meta |

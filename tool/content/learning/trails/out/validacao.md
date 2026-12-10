@@ -10,7 +10,7 @@ Trilhas: 14 - erros: 0. Banco consultado somente com SELECT.
 | direito-constitucional-fundamentos | incompleta_sem_teoria | 6 | 4 | 1 | 3 | 71 | 10 | 104 |
 | ti-seguranca-redes-dados | incompleta_sem_teoria | 14 | 10 | 3 | 7 | 475 | 13 | 246 |
 | educacao-fundamentos-pedagogicos | condicional_revisao_humana | 19 | 14 | 8 | 6 | 630 | 15 | 417 |
-| saude-sus-fundamentos | incompleta_poucas_etapas | 5 | 3 | 3 | 0 | 106 | 25 | 119 |
+| saude-sus-fundamentos | condicional_revisao_humana | 5 | 3 | 3 | 0 | 106 | 25 | 119 |
 | administracao-publica-governanca | candidata | 11 | 8 | 8 | 0 | 231 | 16 | 235 |
 | gestao-projetos-e-pessoas | candidata | 12 | 9 | 9 | 0 | 264 | 15 | 257 |
 | economia-fundamentos | candidata | 10 | 7 | 7 | 0 | 148 | 9 | 211 |

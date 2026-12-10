@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Importa fichas (out/theory_seed_final.json) e trilhas (trails/out/tracks_seed.json) via RPCs de servico
+"""Importa fichas (out/theory_seed_recuperado.json, 223 fichas; nunca o theory_seed_final.json antigo) e trilhas (trails/out/tracks_seed.json) via RPCs de servico
 content_upsert_theory_sheet / content_upsert_learning_track.
 
   LEARN_DB_URL=postgresql://... python apply_to_db.py [--apply] [--allow-missing-refs] [--sheets X.json] [--tracks Y.json]
@@ -121,7 +121,7 @@ def db_states(cur, ids):
 
 def main():
     a = sys.argv[1:]
-    sheets_path = a[a.index("--sheets") + 1] if "--sheets" in a else os.path.join(HERE, "out", "theory_seed_final.json")
+    sheets_path = a[a.index("--sheets") + 1] if "--sheets" in a else os.path.join(HERE, "out", "theory_seed_recuperado.json")
     tracks_path = a[a.index("--tracks") + 1] if "--tracks" in a else os.path.join(HERE, "trails", "out", "tracks_seed.json")
     apply = "--apply" in a
     allow_missing = "--allow-missing-refs" in a
@@ -139,7 +139,7 @@ def main():
     ref_ids = {i for t in tracks for st in t["steps"] for i in st.get("sheet_source_ids", [])}
     url = os.environ.get("LEARN_DB_URL")
     if "--report" in a:
-        db, source = {}, "seed (`out/theory_seed_final.json` + inventário `out/theory_seed.json`), sem banco"
+        db, source = {}, "seed (`out/theory_seed_recuperado.json` + inventário `out/theory_seed.json`), sem banco"
         if url:
             import psycopg  # noqa: PLC0415
             try:

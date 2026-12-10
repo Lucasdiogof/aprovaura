@@ -5,7 +5,19 @@ from trails_meta import META
 from traducoes import TOPICOS
 H = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(H, "out")
 MIN_Q = 9  # "~10": aceita 9 (ex.: Conceitos basicos de Economia); abaixo disso o topico fica de fora
-INV = json.load(open(r"C:\Users\lucas\AppData\Local\Temp\claude\s\518213104957\scratchpad\learning\fichas_inventario.json", encoding="utf-8"))
+INV = json.load(open(os.path.join(OUT, "fichas_inventario.json"), encoding="utf-8"))
+# religa fichas aposentadas pelo R5 ao alvo vigente do seed recuperado; sem correspondencia valida a ficha sai da etapa
+_REC = os.path.join(H, "..", "out")
+APOS = {a["source_id"]: a["alvo"] for a in json.load(open(os.path.join(_REC, "rec_aposentadas.json"), encoding="utf-8"))}
+VIVAS = {f["source_id"] for f in json.load(open(os.path.join(_REC, "theory_seed_recuperado.json"), encoding="utf-8"))}
+def relink(ids):
+    r = []
+    for i in ids:
+        j = i
+        while j in APOS: j = APOS[j]
+        if j in VIVAS and j not in r: r.append(j)
+        elif i not in VIVAS and j not in VIVAS: r.append(i)  # fora do seed recuperado: mantem para o relatorio de dependencias
+    return r
 FICHA = {f["id"]: f for f in INV}
 CAT = json.load(open(os.path.join(OUT, "catalogo_contagens.json"), encoding="utf-8"))
 BYID = {n["id"]: n for n in CAT}
@@ -47,7 +59,7 @@ for sp in SPEC:
             t = (n_title(nodes[0], lg) if kind in ("mixed", "practice") else "")
             tr[lg] = render(lg, title_key, t, a, b)
         steps.append(dict(position=pos, kind=kind, title=tr["pt"][0], objective=tr["pt"][1], node_ids=[x["id"] for x in nodes],
-            sheet_source_ids=list(sh), practice_target=tp, est_minutes=est, prerequisite_positions=[], config=cfg or {},
+            sheet_source_ids=relink(sh), practice_target=tp, est_minutes=est, prerequisite_positions=[], config=cfg or {},
             _tr={lg: dict(title=tr[lg][0], objective=tr[lg][1]) for lg in ("en", "es")}))
         return pos
     def n_title(n, lg):
@@ -76,7 +88,7 @@ for sp in SPEC:
     ntop = len(topic_positions)
     with_sheet = sum(1 for m_ in meta_steps if m_["sheets"]); with_ok = sum(1 for m_ in meta_steps if m_["sheets_ok"])
     pct = with_sheet / ntop; pct_ok = with_ok / ntop
-    readiness = "incompleta_poucas_etapas" if len(steps) < 6 else "candidata" if pct_ok >= .5 else "condicional_revisao_humana" if pct >= .5 else "incompleta_sem_teoria"
+    readiness = "incompleta_poucas_etapas" if len(steps) < 4 else "candidata" if pct_ok >= .5 else "condicional_revisao_humana" if pct >= .5 else "incompleta_sem_teoria"
     subs = sorted({x["subject"] for x in topics}, key=lambda s: [x["subject"] for x in topics].index(s))
     est_total = sum(s["est_minutes"] for s in steps)
     tr = {}

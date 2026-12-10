@@ -55,9 +55,9 @@ def validate(items, publishable_only):
 
 def main():
     a = sys.argv[1:]
-    path = a[a.index("--input") + 1] if "--input" in a else os.path.join(HERE, "out", "theory_seed_publicavel.json")
+    path = a[a.index("--input") + 1] if "--input" in a else os.path.join(HERE, "out", "theory_seed_recuperado.json")
     items = json.load(open(path, encoding="utf-8"))
-    pub_only = os.path.basename(path) == "theory_seed_publicavel.json"
+    pub_only = False
     errs = validate(items, pub_only)
     print(f"{path}: {len(items)} fichas; erros de validacao: {len(errs)}")
     for e in errs[:30]:

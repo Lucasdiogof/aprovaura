@@ -66,7 +66,7 @@ insert into theory_sheets (slug, source_id, catalog_node_id, subject, kind, leve
                            review_state, published)
 select 'perf-ficha-' || g, 'PERF-' || g, n.id, n.subject, 'ficha', 'intermediario', 'Ficha ' || g || ' ' || n.title,
        repeat('Paragrafo de teoria com **negrito** e $x^2$. ', 120), '[{"source":"Ref","citation":"Autor. Obra."}]', 6, g,
-       'revisada_ia', random() < 0.85
+       'aprovada', random() < 0.85
 from generate_series(1, (@SHEETS@ * 0.9)::int) g
 cross join lateral (select id, subject, title from catalog_nodes where g > 0 order by random() limit 1) n;
 insert into theory_sheet_categories (sheet_id, category)
@@ -76,7 +76,7 @@ select id, l, title || ' ' || l, body_md from theory_sheets, unnest(array['en','
 
 -- 15 trilhas x 10 etapas: cada etapa com 1-2 nos raiz (com descendentes) da materia e ate 2 fichas desses nos
 insert into learning_tracks (slug, title, subjects, category, status, published, order_index)
-select 'perf-trilha-' || g, 'Trilha ' || s.subject, array[s.subject], (array['concurso','enem',null])[1 + g % 3], 'revisada_ia', true, g
+select 'perf-trilha-' || g, 'Trilha ' || s.subject, array[s.subject], (array['concurso','enem',null])[1 + g % 3], 'publicada', true, g
 from (select subject, row_number() over (order by count(*) desc) rn from catalog_nodes group by subject) s
 join generate_series(1, 15) g on g = s.rn;
 insert into learning_tracks (slug, title, subjects, status, published) values ('perf-rascunho', 'Rascunho', '{}', 'rascunho', false);
@@ -100,13 +100,13 @@ on conflict do nothing;
 with sem as (select sn.step_id, min(sn.catalog_node_id::text)::uuid node from learning_track_step_nodes sn
              where not exists (select 1 from learning_track_step_sheets ss where ss.step_id = sn.step_id) group by sn.step_id),
 ins as (insert into theory_sheets (slug, source_id, catalog_node_id, subject, title, body_md, review_state, published, read_minutes)
-        select 'perf-etapa-' || sem.step_id, 'PERF-E-' || sem.step_id, sem.node, c.subject, 'Ficha da etapa', repeat('Texto. ', 600), 'revisada_ia', true, 5
+        select 'perf-etapa-' || sem.step_id, 'PERF-E-' || sem.step_id, sem.node, c.subject, 'Ficha da etapa', repeat('Texto. ', 600), 'aprovada', true, 5
         from sem join catalog_nodes c on c.id = sem.node where random() < 0.5 returning id, catalog_node_id, source_id)
 insert into learning_track_step_sheets (step_id, sheet_id, position)
 select replace(ins.source_id, 'PERF-E-', '')::uuid, ins.id, 1 from ins;
 -- completa ate @SHEETS@ fichas publicadas
 insert into theory_sheets (slug, source_id, catalog_node_id, subject, kind, title, body_md, refs, read_minutes, order_index, review_state, published)
-select 'perf-extra-' || g, 'PERF-X-' || g, n.id, n.subject, 'resumo', 'Extra ' || g, repeat('Resumo. ', 400), '[]', 4, 1000 + g, 'revisada_ia', true
+select 'perf-extra-' || g, 'PERF-X-' || g, n.id, n.subject, 'resumo', 'Extra ' || g, repeat('Resumo. ', 400), '[]', 4, 1000 + g, 'aprovada', true
 from generate_series(1, greatest(0, @SHEETS@ - (select count(*) from theory_sheets where published))) g
 cross join lateral (select id, subject from catalog_nodes where g > 0 order by random() limit 1) n;
 

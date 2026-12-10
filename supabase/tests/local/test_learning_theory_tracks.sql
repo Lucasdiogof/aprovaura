@@ -55,12 +55,12 @@ select t_ok(t_err($$select * from list_theory_sheets()$$) = '42501', 'anon sem E
 select t_ok(t_err($$select get_learning_track('x')$$) = '42501', 'anon sem EXECUTE em get_learning_track');
 select t_ok(t_err($$select get_continue_learning()$$) = '42501', 'anon sem EXECUTE em get_continue_learning');
 select t_as(null, 'service_role');
-select content_upsert_theory_sheet('S1', 'ficha-raiz-1', '1e000000-0000-0000-0000-00000000a001', 'Ficha 1', 'corpo 1', p_order_index => 1, p_review_state => 'revisada_ia',
+select content_upsert_theory_sheet('S1', 'ficha-raiz-1', '1e000000-0000-0000-0000-00000000a001', 'Ficha 1', 'corpo 1', p_order_index => 1, p_review_state => 'aprovada',
   p_published => true, p_categories => array['enem'], p_translations => '{"en":{"title":"Sheet 1","body_md":"body 1"}}', p_read_minutes => 5) as s1 \gset
 select content_upsert_theory_sheet('S2', 'ficha-raiz-2', '1e000000-0000-0000-0000-00000000a001', 'Ficha 2', 'corpo 2', p_order_index => 2, p_review_state => 'aprovada', p_published => true) as s2 \gset
-select content_upsert_theory_sheet('S3', 'ficha-filho', '1e000000-0000-0000-0000-00000000a002', 'Ficha 3', 'corpo 3', p_kind => 'resumo', p_review_state => 'revisada_ia', p_published => true) as s3 \gset
+select content_upsert_theory_sheet('S3', 'ficha-filho', '1e000000-0000-0000-0000-00000000a002', 'Ficha 3', 'corpo 3', p_kind => 'resumo', p_review_state => 'aprovada', p_published => true) as s3 \gset
 select content_upsert_theory_sheet('S4', 'ficha-rascunho', '1e000000-0000-0000-0000-00000000a001', 'Rascunho', 'corpo 4', p_order_index => 3) as s4 \gset
-select content_upsert_theory_sheet('S5', 'ficha-aposentada', '1e000000-0000-0000-0000-00000000a001', 'Aposentada', 'corpo 5', p_order_index => 4, p_review_state => 'revisada_ia', p_published => true) as s5 \gset
+select content_upsert_theory_sheet('S5', 'ficha-aposentada', '1e000000-0000-0000-0000-00000000a001', 'Aposentada', 'corpo 5', p_order_index => 4, p_review_state => 'aprovada', p_published => true) as s5 \gset
 select content_upsert_theory_sheet('S6', 'ficha-humana', '1e000000-0000-0000-0000-00000000a001', 'Humana', 'corpo 6', p_order_index => 5, p_review_state => 'revisao_humana_pendente', p_requires_human_review => true) as s6 \gset
 select t_ok(t_err($$select content_upsert_theory_sheet('S7','s7','1e000000-0000-0000-0000-00000000a001','t','b', p_review_state=>'revisao_humana_pendente', p_requires_human_review=>true, p_published=>true)$$) = '23514',
   'publicar ficha que exige revisao humana viola o check');
@@ -68,14 +68,14 @@ select t_ok(t_errm($$select content_upsert_theory_sheet('S8','s8','1e000000-0000
 -- idempotencia: mesmo source_id = mesma linha; republicar sem p_published nao despublica; corpo novo sobe a versao
 select content_upsert_theory_sheet('S1', 'ficha-raiz-1', '1e000000-0000-0000-0000-00000000a001', 'Ficha 1', 'corpo 1', p_order_index => 1, p_read_minutes => 5) as s1b \gset
 select t_ok(:'s1' = :'s1b', 'upsert idempotente: mesmo id');
-select t_ok((select count(*) from theory_sheets where source_id = 'S1') = 1 and (select published and content_version = 1 and review_state = 'revisada_ia' from theory_sheets where source_id = 'S1'),
+select t_ok((select count(*) from theory_sheets where source_id = 'S1') = 1 and (select published and content_version = 1 and review_state = 'aprovada' from theory_sheets where source_id = 'S1'),
   'reimportar nao despublica nem muda estado/versao; categorias preservadas (nulo = manter)');
 select content_upsert_theory_sheet('S1', 'ficha-raiz-1', '1e000000-0000-0000-0000-00000000a001', 'Ficha 1', 'corpo 1 v2', p_order_index => 1, p_read_minutes => 5);
 select t_ok((select content_version from theory_sheets where source_id = 'S1') = 2, 'corpo alterado sobe content_version');
 select content_upsert_theory_sheet('S1', 'ficha-raiz-1', '1e000000-0000-0000-0000-00000000a001', 'Ficha 1', 'corpo 1', p_order_index => 1, p_read_minutes => 5);
 
 -- Trilhas
-select content_upsert_learning_track('trilha-teste', 'Trilha de teste', 'desc', array['testmat'], null, 'revisada_ia', true, null, '["obj 1"]'::jsonb, 1, 1,
+select content_upsert_learning_track('trilha-teste', 'Trilha de teste', 'desc', array['testmat'], null, 'publicada', true, null, '["obj 1"]'::jsonb, 1, 1,
   '{"en":{"title":"Test track","description":"d","objectives":["obj en"]}}',
   jsonb_build_array(
     jsonb_build_object('position', 1, 'kind', 'mixed', 'title', 'Etapa 1', 'practice_target', 3, 'est_minutes', 10,
@@ -344,7 +344,7 @@ select t_ok((select completed and completed_steps = 1 and step_count = 1 and pen
 
 -- get_learning_availability ---------------------------------------------------------------------------------------
 select t_as(null, 'service_role');
-select content_upsert_theory_sheet('S9', 'ficha-outra', '1e000000-0000-0000-0000-00000000a004', 'Outra', 'corpo 9', p_review_state => 'revisada_ia',
+select content_upsert_theory_sheet('S9', 'ficha-outra', '1e000000-0000-0000-0000-00000000a004', 'Outra', 'corpo 9', p_review_state => 'aprovada',
   p_published => true, p_categories => array['concurso']) as s9 \gset
 select t_as('1e000000-0000-0000-0000-000000000001', 'authenticated');
 select t_ok(get_learning_availability() = '{"theory_subjects":["outramat","testmat"],"track_subjects":["redmat","testmat"],"has_theory":true,"has_tracks":true}'::jsonb,
@@ -366,7 +366,7 @@ select t_as('1e000000-0000-0000-0000-000000000001', 'authenticated');
 select t_ok(get_learning_availability() = '{"theory_subjects":[],"track_subjects":[],"has_theory":false,"has_tracks":false}'::jsonb, 'nada publicado: listas vazias e false');
 reset role;
 update theory_sheets set published = true where id in (:'s1', :'s2', :'s3', :'s5');
-update learning_tracks set status = 'revisada_ia', published = true where id in (:'t1', :'t3');
+update learning_tracks set status = 'publicada', published = true where id in (:'t1', :'t3');
 select t_as('1e000000-0000-0000-0000-000000000001', 'authenticated');
 
 -- Isolamento (U2) -------------------------------------------------------------------------------------------------
@@ -479,7 +479,7 @@ reset role;
 insert into catalog_nodes (id, subject, parent_id, title) values ('1e000000-0000-0000-0000-00000000a0d3', 'd3mat', null, 'D3');
 select t_as(null, 'service_role');
 select content_upsert_theory_sheet('D3A', 'd3-aprovada', '1e000000-0000-0000-0000-00000000a0d3', 'A', 'corpo', p_review_state => 'aprovada', p_published => true) as d3a \gset
-select content_upsert_theory_sheet('D3B', 'd3-ia', '1e000000-0000-0000-0000-00000000a0d3', 'B', 'corpo', p_review_state => 'revisada_ia', p_published => true) as d3b \gset
+select content_upsert_theory_sheet('D3B', 'd3-ia', '1e000000-0000-0000-0000-00000000a0d3', 'B', 'corpo', p_review_state => 'revisada_ia', p_published => false) as d3b \gset
 select content_upsert_theory_sheet('D3C', 'd3-aprovada-oculta', '1e000000-0000-0000-0000-00000000a0d3', 'C', 'corpo', p_review_state => 'aprovada') as d3c \gset
 select content_upsert_learning_track('d3-trilha', 'D3', null, array['d3mat'], null, 'revisada_ia', null, null, null, null, 20, null, jsonb_build_array(
   jsonb_build_object('position', 1, 'kind', 'mixed', 'title', 'ok', 'node_ids', jsonb_build_array('1e000000-0000-0000-0000-00000000a0d3'), 'sheet_slugs', jsonb_build_array('d3-ia', 'd3-aprovada')),

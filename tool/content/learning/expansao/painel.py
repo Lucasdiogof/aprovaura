@@ -72,10 +72,19 @@ def main():
     tpub = [s for s, t in tr.items() if t["mixed_sem"] == 0 and t["teoria"] * 2 >= t["topico"] and not t["insuf"]]
     tcomp = [s for s, t in tr.items() if t["teoria"] == t["topico"] and not t["insuf"]]
 
+    recs = json.load(open(os.path.join(L, "out", "theory_seed_recuperado.json"), encoding="utf-8"))
+    tr_ = json.load(open(os.path.join(L, "trails", "out", "tracks_seed.json"), encoding="utf-8"))["tracks"]
+    st_ = Counter(x["review_state"] for x in recs); sub_ = defaultdict(Counter)
+    for x in recs: sub_[x["subject"]][x["review_state"]] += 1
+    atual = ["## Estado atual (seed recuperado, `out/theory_seed_recuperado.json`)\n",
+             f"{len(recs)} fichas em {len(sub_)} matérias (260 originais; {260 - len(recs)} aposentadas por fusão). Estados: " + ", ".join(f"{k}: {v}" for k, v in sorted(st_.items())) + f". Aprovadas por humano: {sum(humano(x) for x in recs)}. Publicadas: 0. Trilhas: {len(tr_)} (todas em rascunho).\n",
+             table(["matéria", "fichas", "revisada_ia", "revisão humana pendente"], [[m, sum(c.values()), c["revisada_ia"], c["revisao_humana_pendente"]] for m, c in sorted(sub_.items())]), "",
+             "As seções abaixo vêm do inventário-base (260 fichas, antes da recuperação) e servem de referência de lacunas.\n"]
     out = [f"# Painel editorial - Teoria e Trilhas (dados do inventario de {data})\n",
            "Gerado por `tool/content/learning/expansao/painel.py` a partir dos inventarios (`build_inventory.py`) e dos lotes "
            "(`plano_dados.py`). Nao consulta o banco. 'Publicavel' = seed final (revisada por IA + referencias verificadas); "
            "nada esta publicado nem aprovado por humano enquanto `aprovada por humano` = 0.\n",
+           *atual,
            "## Indicadores\n",
            table(["indicador", "valor", "meta"], [
                ["materias com alguma ficha", f"{sum(1 for r in mat if int(r['fichas_total']))}/{len(mat)}", "82/82"],

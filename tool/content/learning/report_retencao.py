@@ -1,30 +1,27 @@
-import json, collections
-seed = json.load(open("out/theory_seed.json", encoding="utf-8"))
-final = {s["source_id"] for s in json.load(open("out/theory_seed_final.json", encoding="utf-8"))}
-held = {a: b for a, b in json.load(open("out/retidas_referencias.json", encoding="utf-8"))}
-rev = {}
-import glob
-for f in glob.glob("review/out_*.json"):
-    for r in json.load(open(f, encoding="utf-8")): rev[r["source_id"]] = r
-rows = []
-cnt = collections.Counter()
-for s in seed:
+"""Gera docs/learning/FICHAS_RETENCAO.md: destino de cada uma das 260 fichas originais no seed recuperado (out/theory_seed_recuperado.json).
+Uso: python report_retencao.py (de qualquer pasta)."""
+import json, os, collections
+H = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(H, "out")
+J = lambda p: json.load(open(os.path.join(OUT, p), encoding="utf-8"))
+orig = J("theory_seed.json"); rec = {s["source_id"]: s for s in J("theory_seed_recuperado.json")}
+apos = {a["source_id"]: a for a in J("rec_aposentadas.json")}
+rows = []; cnt = collections.Counter()
+for s in orig:
     sid = s["source_id"]
-    if sid in final: continue
-    st = s["publishability"]
-    reasons = list(s.get("publishability_reasons") or [])
-    if sid in rev and rev[sid]["decisao"] == "reter":
-        st = "retida_na_revisao_ia"; reasons = ["revisão IA: " + "; ".join(rev[sid].get("problemas", [])[:2])]
-    if sid in held:
-        st = "retida_referencias"; reasons = [held[sid]] + reasons
-    cnt[st] += 1
-    rows.append((st, s["subject"], sid, s["title"], "; ".join(reasons) or "-"))
+    if sid in rec:
+        r = rec[sid]; st = r["review_state"]; det = f"no seed recuperado; lote {r.get('lote') or '-'}; revisão humana {'pendente' if r.get('requires_human_review') else 'não exigida (ainda não aprovada)'}"
+    elif sid in apos:
+        a = apos[sid]; st = "aposentada"; det = f"{a['acao']} em `{a['alvo']}` ({a['lote']}): {a['motivo']}"
+    else:
+        st = "fora_do_seed"; det = "sem registro de recuperação"
+    cnt[st] += 1; rows.append((st, s["subject"], sid, s["title"], det))
 rows.sort()
-out = ["# Fichas não publicáveis agora — razão individual", "",
-"Origem do número: o `AUDITORIA_TEORIA.md` (27/11) listava 125 fichas em 65 matérias e está defasado; o inventário atual (`TEORIA_STATUS.md`, normalizado em `out/theory_seed.json`) tem **260 fichas em 75 matérias**. Destas, **70** estão no seed final (`revisada_ia`, referências verificadas, nenhuma `aprovada` por humano); as **%d** restantes estão abaixo, uma a uma. (77 eram elegíveis; 1 foi retida pela revisão por IA e 6 pela verificação bibliográfica.)" % len(rows), "",
-"Resumo: " + ", ".join(f"{k}: {v}" for k, v in cnt.items()), "",
-"| Estado | Matéria | Ficha | Título | Razões |", "|---|---|---|---|---|"]
-for st, sub, sid, t, r in rows:
-    out.append(f"| {st} | {sub} | `{sid}` | {t.replace('|','/')} | {r.replace('|','/')} |")
-open("../../../docs/learning/FICHAS_RETENCAO.md", "w", encoding="utf-8").write("\n".join(out) + "\n")
-print(len(rows), cnt)
+out = ["# Destino das 260 fichas originais (seed recuperado)", "",
+       "Nenhuma ficha está `aprovada` por humano nem publicada: revisão por IA não equivale a revisão humana (D2: só `aprovada` publica). "
+       f"Seed recuperado: **{len(rec)} fichas** em {len({s['subject'] for s in rec.values()})} matérias; {len(apos)} aposentadas por fusão/duplicidade.", "",
+       "Resumo: " + ", ".join(f"{k}: {v}" for k, v in sorted(cnt.items())), "",
+       "| Estado | Matéria | Ficha | Título | Situação |", "|---|---|---|---|---|"]
+for st, sub, sid, t, d in rows:
+    out.append(f"| {st} | {sub} | `{sid}` | {t.replace('|','/')} | {d.replace('|','/')} |")
+open(os.path.join(H, "..", "..", "..", "docs", "learning", "FICHAS_RETENCAO.md"), "w", encoding="utf-8", newline="\n").write("\n".join(out) + "\n")
+print(len(rows), dict(cnt))

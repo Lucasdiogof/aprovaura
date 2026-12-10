@@ -18,8 +18,8 @@ insert into catalog_nodes (id, subject, parent_id, title) values ('2e000000-0000
 select t_as(null, 'service_role');
 select content_upsert_theory_sheet('R1', 'rb-ficha-1', '2e000000-0000-0000-0000-00000000a001', 'Ficha R1', 'corpo', p_review_state => 'aprovada',
   p_published => true, p_categories => array['enem'], p_translations => '{"en":{"title":"R1 en","body_md":"b"}}') as r1 \gset
-select content_upsert_theory_sheet('R2', 'rb-ficha-2', '2e000000-0000-0000-0000-00000000a001', 'Ficha R2', 'corpo', p_review_state => 'revisada_ia', p_published => true) as r2 \gset
-select content_upsert_learning_track('rb-trilha', 'Trilha RB', null, array['rbmat'], null, 'revisada_ia', true, null, null, 1, 1,
+select content_upsert_theory_sheet('R2', 'rb-ficha-2', '2e000000-0000-0000-0000-00000000a001', 'Ficha R2', 'corpo', p_review_state => 'aprovada', p_published => true) as r2 \gset
+select content_upsert_learning_track('rb-trilha', 'Trilha RB', null, array['rbmat'], null, 'publicada', true, null, null, 1, 1,
   '{"en":{"title":"RB en"}}', jsonb_build_array(
     jsonb_build_object('position', 1, 'title', 'E1', 'node_ids', jsonb_build_array('2e000000-0000-0000-0000-00000000a001'),
       'sheet_slugs', jsonb_build_array('rb-ficha-1'), 'translations', '{"en":{"title":"S1 en"}}'::jsonb),

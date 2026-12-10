@@ -1,29 +1,29 @@
 # Dependências trilha → etapa → ficha
 
-> Gerado por `python tool/content/learning/apply_to_db.py --report` (não editar à mão). Fonte do estado: seed (`out/theory_seed_final.json` + inventário `out/theory_seed.json`), sem banco.
+> Gerado por `python tool/content/learning/apply_to_db.py --report` (não editar à mão). Fonte do estado: seed (`out/theory_seed_recuperado.json` + inventário `out/theory_seed.json`), sem banco.
 
 Estados: `publicada` (no banco e visível; revisão entre parênteses), `rascunho`/`revisada_ia`/`revisao_humana_pendente`/`aprovada` (presente, não publicada), `retida` (está no inventário `out/theory_seed.json`, mas fora do seed importado e do banco: a etapa fica **sem** essa ficha), `inexistente` (source_id desconhecido). D3 = toda etapa de tópico (`kind = mixed`) com ≥ 1 ficha `aprovada` **e** publicada; só assim a trilha pode ser publicada (o banco recusa com PT409 `track_incomplete`).
 
 - Trilhas: 14; publicáveis pela D3: 1
 - Etapas de tópico (mixed): 71; com teoria aprovada e publicada: 0
-- Referências etapa→ficha: 111; ausentes: 76; por estado: retida 76, revisada_ia 35
+- Referências etapa→ficha: 82; ausentes: 0; por estado: revisada_ia 50, revisao_humana_pendente 32
 
 | Trilha | D3 | Etapas mixed sem teoria aprovada publicada | Referências ausentes |
 |---|---|---|---|
 | `matematica-fundamentos` | incompleta | 14 | 0 |
 | `matematica-financeira` | incompleta | 3, 6 | 0 |
 | `direito-administrativo-fundamentos` | ok | — | 0 |
-| `direito-constitucional-fundamentos` | incompleta | 4 | 1 |
-| `ti-seguranca-redes-dados` | incompleta | 4, 7, 8 | 1 |
-| `educacao-fundamentos-pedagogicos` | incompleta | 2, 3, 4, 6, 7, 8, 14, 17 | 12 |
-| `saude-sus-fundamentos` | incompleta | 1, 2, 3 | 3 |
-| `administracao-publica-governanca` | incompleta | 1, 2, 3, 4, 6, 7, 8, 9 | 18 |
-| `gestao-projetos-e-pessoas` | incompleta | 1, 2, 3, 4, 6, 7, 8, 9, 11 | 14 |
-| `economia-fundamentos` | incompleta | 1, 2, 3, 4, 6, 7, 8 | 7 |
-| `educacao-financeira-pessoal` | incompleta | 1, 2, 3, 4, 6, 7 | 8 |
-| `filosofia-enem` | incompleta | 1, 4, 7, 8, 12, 13, 14, 16 | 3 |
-| `sociologia-enem` | incompleta | 2, 3, 4, 6, 7, 11, 13 | 4 |
-| `concursos-administrativos-geral` | incompleta | 2, 4, 8, 9, 15, 16, 22, 23 | 5 |
+| `direito-constitucional-fundamentos` | incompleta | 4 | 0 |
+| `ti-seguranca-redes-dados` | incompleta | 4, 7, 8 | 0 |
+| `educacao-fundamentos-pedagogicos` | incompleta | 2, 3, 4, 6, 7, 8, 14, 17 | 0 |
+| `saude-sus-fundamentos` | incompleta | 1, 2, 3 | 0 |
+| `administracao-publica-governanca` | incompleta | 1, 2, 3, 4, 6, 7, 8, 9 | 0 |
+| `gestao-projetos-e-pessoas` | incompleta | 1, 2, 3, 4, 6, 7, 8, 9, 11 | 0 |
+| `economia-fundamentos` | incompleta | 1, 2, 3, 4, 6, 7, 8 | 0 |
+| `educacao-financeira-pessoal` | incompleta | 1, 2, 3, 4, 6, 7 | 0 |
+| `filosofia-enem` | incompleta | 1, 4, 7, 8, 12, 13, 14, 16 | 0 |
+| `sociologia-enem` | incompleta | 2, 3, 4, 6, 7, 11, 13 | 0 |
+| `concursos-administrativos-geral` | incompleta | 2, 4, 8, 9, 15, 16, 22, 23 | 0 |
 
 ## `matematica-fundamentos` — Matemática: fundamentos para o ENEM
 
@@ -83,7 +83,7 @@ Estados: `publicada` (no banco e visível; revisão entre parênteses), `rascunh
 | 1. Direitos e garantias fundamentais (art. 5º): prática | practice | ok | — | — |
 | 2. Organização político-administrativa: prática | practice | ok | — | — |
 | 3. Poder Legislativo e processo legislativo: prática | practice | ok | — | — |
-| 4. Controle de constitucionalidade: teoria e prática | mixed | falta | `L2-dir_publico-teo-02` **AUSENTE** | retida |
+| 4. Controle de constitucionalidade: teoria e prática | mixed | falta | `L2-dir_publico-teo-02` | revisao_humana_pendente |
 | 5. Revisão: etapas 1 a 4 | review | ok | — | — |
 | 6. Avaliação final | assessment | ok | — | — |
 
@@ -97,7 +97,7 @@ Estados: `publicada` (no banco e visível; revisão entre parênteses), `rascunh
 | 4. Criptografia, hash e certificação digital: teoria e prática | mixed | falta | `L2-ti_basica-teo-02` | revisada_ia |
 | 5. Revisão: etapas 1 a 4 | review | ok | — | — |
 | 6. Gestão de riscos e incidentes: prática | practice | ok | — | — |
-| 7. LGPD: teoria e prática | mixed | falta | `L2-ti_basica-teo-03` **AUSENTE** | retida |
+| 7. LGPD: teoria e prática | mixed | falta | `L2-ti_basica-teo-03` | revisao_humana_pendente |
 | 8. Endereçamento IP e sub-redes: teoria e prática | mixed | falta | `L2-ti_tecnica-teo-02` | revisada_ia |
 | 9. Roteamento e comutação: prática | practice | ok | — | — |
 | 10. Revisão: etapas 6 a 9 | review | ok | — | — |
@@ -116,25 +116,19 @@ Estados: `publicada` (no banco e visível; revisão entre parênteses), `rascunh
 |  |  |  | `L5-0005-psicologia_educacao-teoria-T02` | revisada_ia |
 | 4. Aprendizagem e motivação: teoria e prática | mixed | falta | `L5-0005-psicologia_educacao-teoria-T03` | revisada_ia |
 | 5. Revisão: etapas 1 a 4 | review | ok | — | — |
-| 6. Planejamento de ensino: teoria e prática | mixed | falta | `L6-0006-didatica-teoria-T01` **AUSENTE** | retida |
-|  |  |  | `L6-T-didatica-compl-01` **AUSENTE** | retida |
-|  |  |  | `L6-T-didatica-compl-03` **AUSENTE** | retida |
-| 7. Métodos e estratégias: teoria e prática | mixed | falta | `L6-0006-didatica-teoria-T02` **AUSENTE** | retida |
-|  |  |  | `L6-T-didatica-compl-02` **AUSENTE** | retida |
-|  |  |  | `L6-T-didatica-compl-05` **AUSENTE** | retida |
-| 8. Mediação e relação professor-aluno: teoria e prática | mixed | falta | `L6-0006-didatica-teoria-T03` **AUSENTE** | retida |
-|  |  |  | `L6-T-didatica-compl-04` **AUSENTE** | retida |
-|  |  |  | `L6-T-didatica-compl-06` **AUSENTE** | retida |
+| 6. Planejamento de ensino: teoria e prática | mixed | falta | `L6-0006-didatica-teoria-T01` | revisao_humana_pendente |
+| 7. Métodos e estratégias: teoria e prática | mixed | falta | `L6-0006-didatica-teoria-T02` | revisao_humana_pendente |
+| 8. Mediação e relação professor-aluno: teoria e prática | mixed | falta | `L6-0006-didatica-teoria-T03` | revisao_humana_pendente |
 | 9. Avaliação da aprendizagem: prática | practice | ok | — | — |
 | 10. Revisão: etapas 6 a 9 | review | ok | — | — |
 | 11. Currículo e BNCC: prática | practice | ok | — | — |
 | 12. Projeto político-pedagógico: prática | practice | ok | — | — |
 | 13. LDB: organização da educação nacional: prática | practice | ok | — | — |
-| 14. Educação na Constituição: teoria e prática | mixed | falta | `L2-educ_redoficial-teo-02` **AUSENTE** | retida |
+| 14. Educação na Constituição: teoria e prática | mixed | falta | `L2-educ_redoficial-teo-02` | revisao_humana_pendente |
 | 15. Revisão: etapas 11 a 14 | review | ok | — | — |
 | 16. ECA e direito à educação: prática | practice | ok | — | — |
-| 17. Gestão democrática: teoria e prática | mixed | falta | `L5-0005-gestao_escolar-teoria-T01` **AUSENTE** | retida |
-|  |  |  | `L5-0005-gestao_escolar-teoria-T02` **AUSENTE** | retida |
+| 17. Gestão democrática: teoria e prática | mixed | falta | `L5-0005-gestao_escolar-teoria-T01` | revisao_humana_pendente |
+|  |  |  | `L5-0005-gestao_escolar-teoria-T02` | revisao_humana_pendente |
 | 18. Revisão: etapas 16 a 17 | review | ok | — | — |
 | 19. Avaliação final | assessment | ok | — | — |
 
@@ -142,9 +136,9 @@ Estados: `publicada` (no banco e visível; revisão entre parênteses), `rascunh
 
 | Etapa | Tipo | D3 | Ficha (source_id) | Estado |
 |---|---|---|---|---|
-| 1. Princípios e organização do SUS: teoria e prática | mixed | falta | `L5-0005-saude_publica_sus-teoria-T01` **AUSENTE** | retida |
-| 2. Atenção básica e vigilância em saúde: teoria e prática | mixed | falta | `L5-0005-saude_publica_sus-teoria-T02` **AUSENTE** | retida |
-| 3. Financiamento e controle social: teoria e prática | mixed | falta | `L5-0005-saude_publica_sus-teoria-T03` **AUSENTE** | retida |
+| 1. Princípios e organização do SUS: teoria e prática | mixed | falta | `L5-0005-saude_publica_sus-teoria-T01` | revisao_humana_pendente |
+| 2. Atenção básica e vigilância em saúde: teoria e prática | mixed | falta | `L5-0005-saude_publica_sus-teoria-T02` | revisao_humana_pendente |
+| 3. Financiamento e controle social: teoria e prática | mixed | falta | `L5-0005-saude_publica_sus-teoria-T03` | revisao_humana_pendente |
 | 4. Revisão: etapas 1 a 3 | review | ok | — | — |
 | 5. Avaliação final | assessment | ok | — | — |
 
@@ -152,26 +146,16 @@ Estados: `publicada` (no banco e visível; revisão entre parênteses), `rascunh
 
 | Etapa | Tipo | D3 | Ficha (source_id) | Estado |
 |---|---|---|---|---|
-| 1. Modelos: patrimonialista, burocrático, gerencial: teoria e prática | mixed | falta | `L6-0006-adm_publica-teoria-T01` **AUSENTE** | retida |
-|  |  |  | `L6-T-adm_publica-compl-01` **AUSENTE** | retida |
-|  |  |  | `L6-T-adm_publica-compl-05` **AUSENTE** | retida |
-| 2. Reforma gerencial e agências: teoria e prática | mixed | falta | `L6-0006-adm_publica-teoria-T02` **AUSENTE** | retida |
-|  |  |  | `L6-T-adm_publica-compl-03` **AUSENTE** | retida |
-|  |  |  | `L6-T-adm_publica-compl-06` **AUSENTE** | retida |
-| 3. Governo digital e transparência: teoria e prática | mixed | falta | `L6-T-adm_publica-compl-04` **AUSENTE** | retida |
-| 4. Accountability e controle social: teoria e prática | mixed | falta | `L6-0006-adm_publica-teoria-T03` **AUSENTE** | retida |
-|  |  |  | `L6-T-adm_publica-compl-02` **AUSENTE** | retida |
+| 1. Modelos: patrimonialista, burocrático, gerencial: teoria e prática | mixed | falta | `L6-0006-adm_publica-teoria-T01` | revisao_humana_pendente |
+| 2. Reforma gerencial e agências: teoria e prática | mixed | falta | `L6-0006-adm_publica-teoria-T02` | revisao_humana_pendente |
+| 3. Governo digital e transparência: teoria e prática | mixed | falta | `L6-T-adm_publica-compl-04` | revisao_humana_pendente |
+| 4. Accountability e controle social: teoria e prática | mixed | falta | `L6-0006-adm_publica-teoria-T03` | revisao_humana_pendente |
 | 5. Revisão: etapas 1 a 4 | review | ok | — | — |
-| 6. Governança pública: teoria e prática | mixed | falta | `L6-T-governanca_controle-compl-03` **AUSENTE** | retida |
-|  |  |  | `L6-T-governanca_controle-compl-06` **AUSENTE** | retida |
-| 7. Gestão de riscos: teoria e prática | mixed | falta | `L2-gestao_lic-teo-02` **AUSENTE** | retida |
-|  |  |  | `L6-0006-governanca_controle-teoria-T02` **AUSENTE** | retida |
-|  |  |  | `L6-T-governanca_controle-compl-01` **AUSENTE** | retida |
-| 8. Controle interno e externo: teoria e prática | mixed | falta | `L6-0006-governanca_controle-teoria-T01` **AUSENTE** | retida |
+| 6. Governança pública: teoria e prática | mixed | falta | `L6-T-governanca_controle-compl-03` | revisao_humana_pendente |
+| 7. Gestão de riscos: teoria e prática | mixed | falta | `L6-0006-governanca_controle-teoria-T02` | revisao_humana_pendente |
+| 8. Controle interno e externo: teoria e prática | mixed | falta | `L6-0006-governanca_controle-teoria-T01` | revisao_humana_pendente |
 |  |  |  | `L6-T-governanca_controle-compl-02` | revisada_ia |
-|  |  |  | `L6-T-governanca_controle-compl-04` **AUSENTE** | retida |
-| 9. Integridade e compliance: teoria e prática | mixed | falta | `L6-0006-governanca_controle-teoria-T03` **AUSENTE** | retida |
-|  |  |  | `L6-T-governanca_controle-compl-05` **AUSENTE** | retida |
+| 9. Integridade e compliance: teoria e prática | mixed | falta | `L6-0006-governanca_controle-teoria-T03` | revisao_humana_pendente |
 | 10. Revisão: etapas 6 a 9 | review | ok | — | — |
 | 11. Avaliação final | assessment | ok | — | — |
 
@@ -179,43 +163,33 @@ Estados: `publicada` (no banco e visível; revisão entre parênteses), `rascunh
 
 | Etapa | Tipo | D3 | Ficha (source_id) | Estado |
 |---|---|---|---|---|
-| 1. Ciclo de vida e partes interessadas: teoria e prática | mixed | falta | `L6-0006-gestao_projetos-teoria-T01` | revisada_ia |
-|  |  |  | `L6-T-gestao_projetos-compl-05` **AUSENTE** | retida |
-| 2. Escopo, prazo e custo (EAP, cronograma, EVM): teoria e prática | mixed | falta | `L2-gestao_lic-teo-03` **AUSENTE** | retida |
-|  |  |  | `L6-0006-gestao_projetos-teoria-T02` | revisada_ia |
-|  |  |  | `L6-T-gestao_projetos-compl-01` **AUSENTE** | retida |
-|  |  |  | `L6-T-gestao_projetos-compl-02` **AUSENTE** | retida |
-|  |  |  | `L6-T-gestao_projetos-compl-06` **AUSENTE** | retida |
-| 3. Riscos e qualidade: teoria e prática | mixed | falta | `L6-T-gestao_projetos-compl-04` **AUSENTE** | retida |
-| 4. Métodos ágeis e híbridos: teoria e prática | mixed | falta | `L6-0006-gestao_projetos-teoria-T03` **AUSENTE** | retida |
-|  |  |  | `L6-T-gestao_projetos-compl-03` **AUSENTE** | retida |
+| 1. Ciclo de vida e partes interessadas: teoria e prática | mixed | falta | `L6-0006-gestao_projetos-teoria-T01` | revisao_humana_pendente |
+| 2. Escopo, prazo e custo (EAP, cronograma, EVM): teoria e prática | mixed | falta | `L6-0006-gestao_projetos-teoria-T02` | revisao_humana_pendente |
+| 3. Riscos e qualidade: teoria e prática | mixed | falta | `L6-T-gestao_projetos-compl-04` | revisada_ia |
+| 4. Métodos ágeis e híbridos: teoria e prática | mixed | falta | `L6-0006-gestao_projetos-teoria-T03` | revisao_humana_pendente |
 | 5. Revisão: etapas 1 a 4 | review | ok | — | — |
-| 6. Gestão estratégica de pessoas: teoria e prática | mixed | falta | `L6-T-gestao_pessoas-compl-05` **AUSENTE** | retida |
-| 7. Recrutamento e seleção: teoria e prática | mixed | falta | `L6-T-gestao_pessoas-compl-02` **AUSENTE** | retida |
-| 8. Treinamento e desenvolvimento: teoria e prática | mixed | falta | `L6-0006-gestao_pessoas-teoria-T02` | revisada_ia |
-|  |  |  | `L6-T-gestao_pessoas-compl-03` **AUSENTE** | retida |
-| 9. Avaliação de desempenho: teoria e prática | mixed | falta | `L6-0006-gestao_pessoas-teoria-T01` | revisada_ia |
-|  |  |  | `L6-T-gestao_pessoas-compl-01` **AUSENTE** | retida |
-|  |  |  | `L6-T-gestao_pessoas-compl-06` **AUSENTE** | retida |
+| 6. Gestão estratégica de pessoas: teoria e prática | mixed | falta | `L6-T-gestao_pessoas-compl-05` | revisada_ia |
+| 7. Recrutamento e seleção: teoria e prática | mixed | falta | `L6-T-gestao_pessoas-compl-02` | revisada_ia |
+| 8. Treinamento e desenvolvimento: teoria e prática | mixed | falta | `L6-0006-gestao_pessoas-teoria-T02` | revisao_humana_pendente |
+| 9. Avaliação de desempenho: teoria e prática | mixed | falta | `L6-0006-gestao_pessoas-teoria-T01` | revisao_humana_pendente |
 | 10. Revisão: etapas 6 a 9 | review | ok | — | — |
-| 11. Comportamento organizacional e clima: teoria e prática | mixed | falta | `L6-0006-gestao_pessoas-teoria-T03` | revisada_ia |
-|  |  |  | `L6-T-gestao_pessoas-compl-04` **AUSENTE** | retida |
+| 11. Comportamento organizacional e clima: teoria e prática | mixed | falta | `L6-0006-gestao_pessoas-teoria-T03` | revisao_humana_pendente |
 | 12. Avaliação final | assessment | ok | — | — |
 
 ## `economia-fundamentos` — Economia: fundamentos
 
 | Etapa | Tipo | D3 | Ficha (source_id) | Estado |
 |---|---|---|---|---|
-| 1. Conceitos básicos, escassez e fluxo circular: teoria e prática | mixed | falta | `L6-T-economia-compl-01` **AUSENTE** | retida |
-|  |  |  | `L6-T-economia-compl-06` **AUSENTE** | retida |
-| 2. Oferta, demanda e elasticidade: teoria e prática | mixed | falta | `L2-estat_econ-teo-03` **AUSENTE** | retida |
+| 1. Conceitos básicos, escassez e fluxo circular: teoria e prática | mixed | falta | `L6-T-economia-compl-01` | revisada_ia |
+|  |  |  | `L6-T-economia-compl-06` | revisada_ia |
+| 2. Oferta, demanda e elasticidade: teoria e prática | mixed | falta | `L2-estat_econ-teo-03` | revisada_ia |
 |  |  |  | `L6-0006-economia-teoria-T01` | revisada_ia |
-| 3. Teoria do consumidor e da firma: teoria e prática | mixed | falta | `L6-T-economia-compl-05` **AUSENTE** | retida |
-| 4. Estruturas e falhas de mercado: teoria e prática | mixed | falta | `L6-T-economia-compl-04` **AUSENTE** | retida |
+| 3. Teoria do consumidor e da firma: teoria e prática | mixed | falta | `L6-T-economia-compl-05` | revisada_ia |
+| 4. Estruturas e falhas de mercado: teoria e prática | mixed | falta | `L6-T-economia-compl-04` | revisada_ia |
 | 5. Revisão: etapas 1 a 4 | review | ok | — | — |
 | 6. Contas nacionais, PIB e inflação: teoria e prática | mixed | falta | `L6-0006-economia-teoria-T02` | revisada_ia |
-| 7. Política monetária e fiscal: teoria e prática | mixed | falta | `L6-0006-economia-teoria-T03` **AUSENTE** | retida |
-| 8. Setor externo e câmbio: teoria e prática | mixed | falta | `L6-T-economia-compl-02` **AUSENTE** | retida |
+| 7. Política monetária e fiscal: teoria e prática | mixed | falta | `L6-0006-economia-teoria-T03` | revisao_humana_pendente |
+| 8. Setor externo e câmbio: teoria e prática | mixed | falta | `L6-T-economia-compl-02` | revisada_ia |
 | 9. Revisão: etapas 6 a 8 | review | ok | — | — |
 | 10. Avaliação final | assessment | ok | — | — |
 
@@ -225,15 +199,14 @@ Estados: `publicada` (no banco e visível; revisão entre parênteses), `rascunh
 |---|---|---|---|---|
 | 1. Orçamento e planejamento: teoria e prática | mixed | falta | `L6-0006-educacao_financeira-teoria-T01` | revisada_ia |
 | 2. Inflação e poder de compra: teoria e prática | mixed | falta | `L6-0006-educacao_financeira-teoria-T03` | revisada_ia |
-| 3. Consumo consciente e fraudes: teoria e prática | mixed | falta | `L6-T-educacao_financeira-compl-04` **AUSENTE** | retida |
-|  |  |  | `L6-T-educacao_financeira-compl-06` **AUSENTE** | retida |
-| 4. Crédito, juros e endividamento: teoria e prática | mixed | falta | `L1-teo-006` **AUSENTE** | retida |
-|  |  |  | `L6-0006-educacao_financeira-teoria-T02` **AUSENTE** | retida |
+| 3. Consumo consciente e fraudes: teoria e prática | mixed | falta | `L6-T-educacao_financeira-compl-04` | revisao_humana_pendente |
+|  |  |  | `L6-T-educacao_financeira-compl-06` | revisao_humana_pendente |
+| 4. Crédito, juros e endividamento: teoria e prática | mixed | falta | `L6-0006-educacao_financeira-teoria-T02` | revisao_humana_pendente |
 | 5. Revisão: etapas 1 a 4 | review | ok | — | — |
-| 6. Poupança e investimentos: teoria e prática | mixed | falta | `L6-T-educacao_financeira-compl-01` **AUSENTE** | retida |
-|  |  |  | `L6-T-educacao_financeira-compl-05` **AUSENTE** | retida |
-| 7. Previdência e seguros: teoria e prática | mixed | falta | `L6-T-educacao_financeira-compl-02` **AUSENTE** | retida |
-|  |  |  | `L6-T-educacao_financeira-compl-03` **AUSENTE** | retida |
+| 6. Poupança e investimentos: teoria e prática | mixed | falta | `L6-T-educacao_financeira-compl-01` | revisada_ia |
+|  |  |  | `L6-T-educacao_financeira-compl-05` | revisada_ia |
+| 7. Previdência e seguros: teoria e prática | mixed | falta | `L6-T-educacao_financeira-compl-02` | revisada_ia |
+|  |  |  | `L6-T-educacao_financeira-compl-03` | revisada_ia |
 | 8. Revisão: etapas 6 a 7 | review | ok | — | — |
 | 9. Avaliação final | assessment | ok | — | — |
 
@@ -241,15 +214,15 @@ Estados: `publicada` (no banco e visível; revisão entre parênteses), `rascunh
 
 | Etapa | Tipo | D3 | Ficha (source_id) | Estado |
 |---|---|---|---|---|
-| 1. Mito e logos: teoria e prática | mixed | falta | `L6-T-filosofia-compl-06` **AUSENTE** | retida |
+| 1. Mito e logos: teoria e prática | mixed | falta | `L6-T-filosofia-compl-06` | revisada_ia |
 | 2. Pré-socráticos: prática | practice | ok | — | — |
 | 3. Sócrates e os sofistas: prática | practice | ok | — | — |
 | 4. Platão: teoria e prática | mixed | falta | `L6-0006-filosofia-teoria-T01` | revisada_ia |
 |  |  |  | `L6-T-filosofia-compl-01` | revisada_ia |
 | 5. Revisão: etapas 1 a 4 | review | ok | — | — |
 | 6. Aristóteles: prática | practice | ok | — | — |
-| 7. Escolas helenísticas: teoria e prática | mixed | falta | `L6-T-filosofia-compl-03` **AUSENTE** | retida |
-| 8. Filosofia medieval: teoria e prática | mixed | falta | `L6-T-filosofia-compl-05` **AUSENTE** | retida |
+| 7. Escolas helenísticas: teoria e prática | mixed | falta | `L6-T-filosofia-compl-03` | revisada_ia |
+| 8. Filosofia medieval: teoria e prática | mixed | falta | `L6-T-filosofia-compl-05` | revisada_ia |
 | 9. Racionalismo: prática | practice | ok | — | — |
 | 10. Revisão: etapas 6 a 9 | review | ok | — | — |
 | 11. Empirismo: prática | practice | ok | — | — |
@@ -267,20 +240,20 @@ Estados: `publicada` (no banco e visível; revisão entre parênteses), `rascunh
 | Etapa | Tipo | D3 | Ficha (source_id) | Estado |
 |---|---|---|---|---|
 | 1. Senso comum e imaginação sociológica: prática | practice | ok | — | — |
-| 2. Surgimento da sociologia: teoria e prática | mixed | falta | `L6-T-sociologia-compl-04` **AUSENTE** | retida |
+| 2. Surgimento da sociologia: teoria e prática | mixed | falta | `L6-T-sociologia-compl-04` | revisada_ia |
 | 3. Émile Durkheim: teoria e prática | mixed | falta | `L6-0006-sociologia-teoria-T01` | revisada_ia |
 | 4. Max Weber: teoria e prática | mixed | falta | `L6-0006-sociologia-teoria-T02` | revisada_ia |
 |  |  |  | `L6-T-sociologia-compl-01` | revisada_ia |
 | 5. Revisão: etapas 1 a 4 | review | ok | — | — |
 | 6. Karl Marx: teoria e prática | mixed | falta | `L6-0006-sociologia-teoria-T03` | revisada_ia |
 |  |  |  | `L6-T-sociologia-compl-03` | revisada_ia |
-| 7. Socialização e instituições: teoria e prática | mixed | falta | `L6-T-sociologia-compl-05` **AUSENTE** | retida |
+| 7. Socialização e instituições: teoria e prática | mixed | falta | `L6-T-sociologia-compl-05` | revisada_ia |
 | 8. Cultura e etnocentrismo: prática | practice | ok | — | — |
 | 9. Trabalho e modos de produção: prática | practice | ok | — | — |
 | 10. Revisão: etapas 6 a 9 | review | ok | — | — |
-| 11. Taylorismo, fordismo e toyotismo: teoria e prática | mixed | falta | `L6-T-sociologia-compl-02` **AUSENTE** | retida |
+| 11. Taylorismo, fordismo e toyotismo: teoria e prática | mixed | falta | `L6-T-sociologia-compl-02` | revisada_ia |
 | 12. Classes e estratificação: prática | practice | ok | — | — |
-| 13. Gênero e desigualdade: teoria e prática | mixed | falta | `L6-T-sociologia-compl-06` **AUSENTE** | retida |
+| 13. Gênero e desigualdade: teoria e prática | mixed | falta | `L6-T-sociologia-compl-06` | revisada_ia |
 | 14. Desigualdade racial: prática | practice | ok | — | — |
 | 15. Revisão: etapas 11 a 14 | review | ok | — | — |
 | 16. Cidadania e direitos: prática | practice | ok | — | — |
@@ -308,16 +281,14 @@ Estados: `publicada` (no banco e visível; revisão entre parênteses), `rascunh
 | 13. Atos administrativos: prática | practice | ok | — | — |
 | 14. Agentes públicos e Lei 8.112/90: prática | practice | ok | — | — |
 | 15. Teorias da administração: teoria e prática | mixed | falta | `L2-adm_arq-teo-01` | revisada_ia |
-| 16. Modelos: patrimonialista, burocrático, gerencial: teoria e prática | mixed | falta | `L6-0006-adm_publica-teoria-T01` **AUSENTE** | retida |
-|  |  |  | `L6-T-adm_publica-compl-01` **AUSENTE** | retida |
-|  |  |  | `L6-T-adm_publica-compl-05` **AUSENTE** | retida |
+| 16. Modelos: patrimonialista, burocrático, gerencial: teoria e prática | mixed | falta | `L6-0006-adm_publica-teoria-T01` | revisao_humana_pendente |
 | 17. Modalidades e critérios de julgamento: prática | practice | ok | — | — |
 | 18. Revisão: etapas 13 a 17 | review | ok | — | — |
 | 19. Fases do processo licitatório: prática | practice | ok | — | — |
 | 20. Contratos administrativos: prática | practice | ok | — | — |
 | 21. PPA, LDO e LOA: prática | practice | ok | — | — |
-| 22. Créditos adicionais: teoria e prática | mixed | falta | `L2-contab_afo-teo-03` **AUSENTE** | retida |
-| 23. Código de Ética (Decreto 1.171/94): teoria e prática | mixed | falta | `L2-adm_arq-teo-03` **AUSENTE** | retida |
+| 22. Créditos adicionais: teoria e prática | mixed | falta | `L2-contab_afo-teo-03` | revisao_humana_pendente |
+| 23. Código de Ética (Decreto 1.171/94): teoria e prática | mixed | falta | `L2-adm_arq-teo-03` | revisao_humana_pendente |
 | 24. Revisão: etapas 19 a 23 | review | ok | — | — |
 | 25. Conceitos e princípios arquivísticos: prática | practice | ok | — | — |
 | 26. Avaliação final | assessment | ok | — | — |

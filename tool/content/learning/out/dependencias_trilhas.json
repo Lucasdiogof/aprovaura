@@ -1,5 +1,5 @@
 {
- "source": "seed (`out/theory_seed_final.json` + inventário `out/theory_seed.json`), sem banco",
+ "source": "seed (`out/theory_seed_recuperado.json` + inventário `out/theory_seed.json`), sem banco",
  "tracks": [
   {
    "slug": "matematica-fundamentos",
@@ -315,7 +315,7 @@
    "title": "Direito Constitucional: fundamentos para concursos",
    "category": "concurso",
    "d3_ok": false,
-   "missing_refs": 1,
+   "missing_refs": 0,
    "steps": [
     {
      "position": 1,
@@ -347,11 +347,11 @@
       {
        "source_id": "L2-dir_publico-teo-02",
        "slug": "dir-constitucional-controle-de-constitucionalidade-difuso-e-concentrado",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -376,7 +376,7 @@
    "title": "TI para concursos: segurança, redes e dados",
    "category": "concurso",
    "d3_ok": false,
-   "missing_refs": 1,
+   "missing_refs": 0,
    "steps": [
     {
      "position": 1,
@@ -439,11 +439,11 @@
       {
        "source_id": "L2-ti_basica-teo-03",
        "slug": "seguranca-informacao-lgpd-conceitos-papeis-e-direitos-do-titular",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -513,7 +513,7 @@
    "title": "Educação: fundamentos para concursos de professor",
    "category": "concurso",
    "d3_ok": false,
-   "missing_refs": 12,
+   "missing_refs": 0,
    "steps": [
     {
      "position": 1,
@@ -598,29 +598,11 @@
       {
        "source_id": "L6-0006-didatica-teoria-T01",
        "slug": "didatica-planejamento-de-ensino-objetivos-conteudos-metodologia-e-avaliacao-alinhados",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
-      },
-      {
-       "source_id": "L6-T-didatica-compl-01",
-       "slug": "didatica-alinhando-objetivo-conteudo-metodo-e-avaliacao",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
-      },
-      {
-       "source_id": "L6-T-didatica-compl-03",
-       "slug": "didatica-avaliacao-da-aprendizagem-resumo",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -633,29 +615,11 @@
       {
        "source_id": "L6-0006-didatica-teoria-T02",
        "slug": "didatica-metodos-e-estrategias-de-ensino-como-escolher-e-combinar",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
-      },
-      {
-       "source_id": "L6-T-didatica-compl-02",
-       "slug": "didatica-escolhendo-a-estrategia-pelo-objetivo",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
-      },
-      {
-       "source_id": "L6-T-didatica-compl-05",
-       "slug": "didatica-erros-comuns-metodos-e-estrategias-de-ensino",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -668,29 +632,11 @@
       {
        "source_id": "L6-0006-didatica-teoria-T03",
        "slug": "didatica-mediacao-pedagogica-e-relacao-professor-aluno",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
-      },
-      {
-       "source_id": "L6-T-didatica-compl-04",
-       "slug": "didatica-mediacao-pedagogica-resumo",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
-      },
-      {
-       "source_id": "L6-T-didatica-compl-06",
-       "slug": "didatica-erros-comuns-mediacao-e-relacao-professor-aluno",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -738,11 +684,11 @@
       {
        "source_id": "L2-educ_redoficial-teo-02",
        "slug": "legislacao-educacional-a-educacao-na-constituicao-deveres-vinculacao-de-receitas-e",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -769,20 +715,20 @@
       {
        "source_id": "L5-0005-gestao_escolar-teoria-T01",
        "slug": "gestao-escolar-gestao-democratica-do-ensino-publico-base-legal-e-instrumentos",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       },
       {
        "source_id": "L5-0005-gestao_escolar-teoria-T02",
        "slug": "gestao-escolar-projeto-politico-pedagogico-e-a-incumbencia-dos-estabelecimentos-de-ensino",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -807,7 +753,7 @@
    "title": "Saúde pública: fundamentos do SUS",
    "category": "concurso",
    "d3_ok": false,
-   "missing_refs": 3,
+   "missing_refs": 0,
    "steps": [
     {
      "position": 1,
@@ -818,11 +764,11 @@
       {
        "source_id": "L5-0005-saude_publica_sus-teoria-T01",
        "slug": "saude-publica-sus-principios-e-diretrizes-do-sus-universalidade-integralidade-equidade-e",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -835,11 +781,11 @@
       {
        "source_id": "L5-0005-saude_publica_sus-teoria-T02",
        "slug": "saude-publica-sus-vigilancia-sanitaria-vigilancia-epidemiologica-e-saude-do-trabalhador",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -852,11 +798,11 @@
       {
        "source_id": "L5-0005-saude_publica_sus-teoria-T03",
        "slug": "saude-publica-sus-controle-social-e-financiamento-do-sus-lei-8-142-90-e-lc-141-2012",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -881,7 +827,7 @@
    "title": "Administração pública e governança",
    "category": "concurso",
    "d3_ok": false,
-   "missing_refs": 18,
+   "missing_refs": 0,
    "steps": [
     {
      "position": 1,
@@ -892,29 +838,11 @@
       {
        "source_id": "L6-0006-adm_publica-teoria-T01",
        "slug": "adm-publica-patrimonialismo-burocracia-e-gerencialismo-como-distinguir-os-modelos",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
-      },
-      {
-       "source_id": "L6-T-adm_publica-compl-01",
-       "slug": "adm-publica-reconhecendo-o-modelo-de-gestao-pelo-traco-dominante",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
-      },
-      {
-       "source_id": "L6-T-adm_publica-compl-05",
-       "slug": "adm-publica-erros-comuns-modelos-de-administracao-publica",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -927,29 +855,11 @@
       {
        "source_id": "L6-0006-adm_publica-teoria-T02",
        "slug": "adm-publica-reforma-gerencial-de-1995-plano-diretor-ec-19-1998-e-novas-formas-de-gestao",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
-      },
-      {
-       "source_id": "L6-T-adm_publica-compl-03",
-       "slug": "adm-publica-reforma-gerencial-resumo",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "revisao_humana_pendente",
-       "published": false,
-       "state": "retida"
-      },
-      {
-       "source_id": "L6-T-adm_publica-compl-06",
-       "slug": "adm-publica-erros-comuns-reforma-gerencial-e-agencias",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -962,11 +872,11 @@
       {
        "source_id": "L6-T-adm_publica-compl-04",
        "slug": "adm-publica-governo-digital-e-transparencia-resumo",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -979,20 +889,11 @@
       {
        "source_id": "L6-0006-adm_publica-teoria-T03",
        "slug": "adm-publica-accountability-e-controle-social-na-administracao-publica",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
-      },
-      {
-       "source_id": "L6-T-adm_publica-compl-02",
-       "slug": "adm-publica-accountability-vertical-e-horizontal",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -1012,20 +913,11 @@
       {
        "source_id": "L6-T-governanca_controle-compl-03",
        "slug": "governanca-controle-governanca-publica-resumo-conceitual",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
-      },
-      {
-       "source_id": "L6-T-governanca_controle-compl-06",
-       "slug": "governanca-controle-erros-comuns-governanca-e-controle",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -1036,31 +928,13 @@
      "d3_ok": false,
      "sheets": [
       {
-       "source_id": "L2-gestao_lic-teo-02",
-       "slug": "governanca-controle-linhas-de-defesa-e-respostas-aos-riscos",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "revisao_humana_pendente",
-       "published": false,
-       "state": "retida"
-      },
-      {
        "source_id": "L6-0006-governanca_controle-teoria-T02",
        "slug": "governanca-controle-gestao-de-riscos-no-setor-publico-processo-apetite-a-risco-e-modelo",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
-      },
-      {
-       "source_id": "L6-T-governanca_controle-compl-01",
-       "slug": "governanca-controle-tratamento-de-riscos-escolher-a-resposta-adequada",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -1073,11 +947,11 @@
       {
        "source_id": "L6-0006-governanca_controle-teoria-T01",
        "slug": "governanca-controle-controle-externo-e-controle-interno-na-constituicao-quem-fiscaliza-e",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       },
       {
        "source_id": "L6-T-governanca_controle-compl-02",
@@ -1087,15 +961,6 @@
        "review_state": "revisada_ia",
        "published": false,
        "state": "revisada_ia"
-      },
-      {
-       "source_id": "L6-T-governanca_controle-compl-04",
-       "slug": "governanca-controle-tres-linhas-de-defesa-resumo",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
       }
      ]
     },
@@ -1108,20 +973,11 @@
       {
        "source_id": "L6-0006-governanca_controle-teoria-T03",
        "slug": "governanca-controle-lei-anticorrupcao-e-programa-de-integridade-responsabilizacao-da",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
-      },
-      {
-       "source_id": "L6-T-governanca_controle-compl-05",
-       "slug": "governanca-controle-erros-comuns-integridade-e-compliance",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -1146,7 +1002,7 @@
    "title": "Gestão de projetos e de pessoas",
    "category": "concurso",
    "d3_ok": false,
-   "missing_refs": 14,
+   "missing_refs": 0,
    "steps": [
     {
      "position": 1,
@@ -1159,18 +1015,9 @@
        "slug": "gestao-projetos-ciclo-de-vida-do-projeto-e-partes-interessadas",
        "present": true,
        "origin": "seed",
-       "review_state": "revisada_ia",
+       "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "revisada_ia"
-      },
-      {
-       "source_id": "L6-T-gestao_projetos-compl-05",
-       "slug": "gestao-projetos-erros-comuns-ciclo-de-vida-e-partes-interessadas",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -1181,49 +1028,13 @@
      "d3_ok": false,
      "sheets": [
       {
-       "source_id": "L2-gestao_lic-teo-03",
-       "slug": "gestao-projetos-caminho-critico-e-gerenciamento-do-valor-agregado",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "revisada_ia",
-       "published": false,
-       "state": "retida"
-      },
-      {
        "source_id": "L6-0006-gestao_projetos-teoria-T02",
        "slug": "gestao-projetos-escopo-prazo-e-custo-eap-caminho-critico-e-valor-agregado-evm",
        "present": true,
        "origin": "seed",
-       "review_state": "revisada_ia",
+       "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "revisada_ia"
-      },
-      {
-       "source_id": "L6-T-gestao_projetos-compl-01",
-       "slug": "gestao-projetos-evm-calculando-cpi-spi-e-interpretando",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
-      },
-      {
-       "source_id": "L6-T-gestao_projetos-compl-02",
-       "slug": "gestao-projetos-caminho-critico-duracao-e-folga",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
-      },
-      {
-       "source_id": "L6-T-gestao_projetos-compl-06",
-       "slug": "gestao-projetos-erros-comuns-escopo-eap-e-cronograma",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -1236,11 +1047,11 @@
       {
        "source_id": "L6-T-gestao_projetos-compl-04",
        "slug": "gestao-projetos-riscos-de-projeto-resumo",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
        "published": false,
-       "state": "retida"
+       "state": "revisada_ia"
       }
      ]
     },
@@ -1253,20 +1064,11 @@
       {
        "source_id": "L6-0006-gestao_projetos-teoria-T03",
        "slug": "gestao-projetos-metodos-ageis-e-abordagens-hibridas",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
-      },
-      {
-       "source_id": "L6-T-gestao_projetos-compl-03",
-       "slug": "gestao-projetos-metodos-ageis-e-scrum-resumo",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -1286,11 +1088,11 @@
       {
        "source_id": "L6-T-gestao_pessoas-compl-05",
        "slug": "gestao-pessoas-erros-comuns-gestao-estrategica-de-pessoas",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
        "published": false,
-       "state": "retida"
+       "state": "revisada_ia"
       }
      ]
     },
@@ -1303,11 +1105,11 @@
       {
        "source_id": "L6-T-gestao_pessoas-compl-02",
        "slug": "gestao-pessoas-recrutamento-interno-ou-externo-qual-escolher",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
        "published": false,
-       "state": "retida"
+       "state": "revisada_ia"
       }
      ]
     },
@@ -1322,18 +1124,9 @@
        "slug": "gestao-pessoas-treinamento-e-desenvolvimento-ciclo-do-treinamento-e-niveis-de-avaliacao",
        "present": true,
        "origin": "seed",
-       "review_state": "revisada_ia",
+       "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "revisada_ia"
-      },
-      {
-       "source_id": "L6-T-gestao_pessoas-compl-03",
-       "slug": "gestao-pessoas-treinamento-e-desenvolvimento-resumo",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -1348,27 +1141,9 @@
        "slug": "gestao-pessoas-avaliacao-de-desempenho-avaliacao-360-graus-e-erros-classicos-do-avaliador",
        "present": true,
        "origin": "seed",
-       "review_state": "revisada_ia",
+       "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "revisada_ia"
-      },
-      {
-       "source_id": "L6-T-gestao_pessoas-compl-01",
-       "slug": "gestao-pessoas-identificando-erros-do-avaliador-na-avaliacao-de-desempenho",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
-      },
-      {
-       "source_id": "L6-T-gestao_pessoas-compl-06",
-       "slug": "gestao-pessoas-erros-comuns-avaliacao-de-desempenho",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -1390,18 +1165,9 @@
        "slug": "gestao-pessoas-motivacao-teoria-da-hierarquia-de-necessidades-maslow-e-teoria-dos-dois",
        "present": true,
        "origin": "seed",
-       "review_state": "revisada_ia",
+       "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "revisada_ia"
-      },
-      {
-       "source_id": "L6-T-gestao_pessoas-compl-04",
-       "slug": "gestao-pessoas-clima-e-cultura-organizacional-resumo",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -1419,7 +1185,7 @@
    "title": "Economia: fundamentos",
    "category": "concurso",
    "d3_ok": false,
-   "missing_refs": 7,
+   "missing_refs": 0,
    "steps": [
     {
      "position": 1,
@@ -1430,20 +1196,20 @@
       {
        "source_id": "L6-T-economia-compl-01",
        "slug": "economia-custo-de-oportunidade-e-fronteira-de-possibilidades-de-producao-resolucao-passo",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
        "published": false,
-       "state": "retida"
+       "state": "revisada_ia"
       },
       {
        "source_id": "L6-T-economia-compl-06",
        "slug": "economia-erros-comuns-em-conceitos-basicos-escassez-custo-de-oportunidade-e-fluxo-circular",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
        "published": false,
-       "state": "retida"
+       "state": "revisada_ia"
       }
      ]
     },
@@ -1456,11 +1222,11 @@
       {
        "source_id": "L2-estat_econ-teo-03",
        "slug": "economia-oferta-demanda-e-elasticidade-como-o-preco-se-forma",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisada_ia",
        "published": false,
-       "state": "retida"
+       "state": "revisada_ia"
       },
       {
        "source_id": "L6-0006-economia-teoria-T01",
@@ -1482,11 +1248,11 @@
       {
        "source_id": "L6-T-economia-compl-05",
        "slug": "economia-erros-comuns-em-teoria-do-consumidor-e-da-firma-custos-produto-marginal",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
        "published": false,
-       "state": "retida"
+       "state": "revisada_ia"
       }
      ]
     },
@@ -1499,11 +1265,11 @@
       {
        "source_id": "L6-T-economia-compl-04",
        "slug": "economia-resumo-concorrencia-perfeita-monopolio-oligopolio-e-falhas-de-mercado-com-calculo",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
        "published": false,
-       "state": "retida"
+       "state": "revisada_ia"
       }
      ]
     },
@@ -1540,11 +1306,11 @@
       {
        "source_id": "L6-0006-economia-teoria-T03",
        "slug": "economia-como-a-taxa-basica-de-juros-atua-sobre-a-inflacao-o-canal-da-politica-monetaria",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -1557,11 +1323,11 @@
       {
        "source_id": "L6-T-economia-compl-02",
        "slug": "economia-taxa-de-cambio-cambio-real-e-saldo-em-transacoes-correntes-calculos-comentados",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
        "published": false,
-       "state": "retida"
+       "state": "revisada_ia"
       }
      ]
     },
@@ -1586,7 +1352,7 @@
    "title": "Educação financeira pessoal",
    "category": null,
    "d3_ok": false,
-   "missing_refs": 8,
+   "missing_refs": 0,
    "steps": [
     {
      "position": 1,
@@ -1631,20 +1397,20 @@
       {
        "source_id": "L6-T-educacao_financeira-compl-04",
        "slug": "educacao-financeira-consumo-consciente-e-fraudes-decidir-com-numeros-e-reconhecer-golpes",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       },
       {
        "source_id": "L6-T-educacao_financeira-compl-06",
        "slug": "educacao-financeira-erros-comuns-em-consumo-e-fraudes-por-que-atraem-e-como-corrigir",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -1655,22 +1421,13 @@
      "d3_ok": false,
      "sheets": [
       {
-       "source_id": "L1-teo-006",
-       "slug": "educacao-financeira-credito-e-juros-como-entender-o-custo-de-uma-divida",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
-      },
-      {
        "source_id": "L6-0006-educacao_financeira-teoria-T02",
        "slug": "educacao-financeira-credito-juros-e-custo-efetivo-de-uma-divida",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -1690,20 +1447,20 @@
       {
        "source_id": "L6-T-educacao_financeira-compl-01",
        "slug": "educacao-financeira-juros-compostos-taxa-real-e-comparacao-de-aplicacoes-exemplo-passo-a",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
        "published": false,
-       "state": "retida"
+       "state": "revisada_ia"
       },
       {
        "source_id": "L6-T-educacao_financeira-compl-05",
        "slug": "educacao-financeira-erros-comuns-em-poupanca-e-investimentos-por-que-atraem-e-como",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
        "published": false,
-       "state": "retida"
+       "state": "revisada_ia"
       }
      ]
     },
@@ -1716,20 +1473,20 @@
       {
        "source_id": "L6-T-educacao_financeira-compl-02",
        "slug": "educacao-financeira-poupar-para-a-aposentadoria-o-custo-de-comecar-tarde-valor-futuro-de",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
        "published": false,
-       "state": "retida"
+       "state": "revisada_ia"
       },
       {
        "source_id": "L6-T-educacao_financeira-compl-03",
        "slug": "educacao-financeira-seguros-e-previdencia-o-que-cada-instrumento-faz-termos-chave-e-como",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
        "published": false,
-       "state": "retida"
+       "state": "revisada_ia"
       }
      ]
     },
@@ -1754,7 +1511,7 @@
    "title": "Filosofia para o ENEM",
    "category": "enem",
    "d3_ok": false,
-   "missing_refs": 3,
+   "missing_refs": 0,
    "steps": [
     {
      "position": 1,
@@ -1765,11 +1522,11 @@
       {
        "source_id": "L6-T-filosofia-compl-06",
        "slug": "filosofia-mito-e-logos-erros-comuns-do-estudante",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
        "published": false,
-       "state": "retida"
+       "state": "revisada_ia"
       }
      ]
     },
@@ -1836,11 +1593,11 @@
       {
        "source_id": "L6-T-filosofia-compl-03",
        "slug": "filosofia-escolas-helenisticas-epicurismo-estoicismo-ceticismo",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
        "published": false,
-       "state": "retida"
+       "state": "revisada_ia"
       }
      ]
     },
@@ -1853,11 +1610,11 @@
       {
        "source_id": "L6-T-filosofia-compl-05",
        "slug": "filosofia-filosofia-medieval-erros-comuns-do-estudante",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
        "published": false,
-       "state": "retida"
+       "state": "revisada_ia"
       }
      ]
     },
@@ -1985,7 +1742,7 @@
    "title": "Sociologia para o ENEM",
    "category": "enem",
    "d3_ok": false,
-   "missing_refs": 4,
+   "missing_refs": 0,
    "steps": [
     {
      "position": 1,
@@ -2003,11 +1760,11 @@
       {
        "source_id": "L6-T-sociologia-compl-04",
        "slug": "sociologia-surgimento-da-sociologia-contexto-e-fundadores",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
        "published": false,
-       "state": "retida"
+       "state": "revisada_ia"
       }
      ]
     },
@@ -2096,11 +1853,11 @@
       {
        "source_id": "L6-T-sociologia-compl-05",
        "slug": "sociologia-socializacao-e-instituicoes-erros-comuns-do-estudante",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
        "published": false,
-       "state": "retida"
+       "state": "revisada_ia"
       }
      ]
     },
@@ -2134,11 +1891,11 @@
       {
        "source_id": "L6-T-sociologia-compl-02",
        "slug": "sociologia-taylorismo-fordismo-e-toyotismo-identificando-modelos",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
        "published": false,
-       "state": "retida"
+       "state": "revisada_ia"
       }
      ]
     },
@@ -2158,11 +1915,11 @@
       {
        "source_id": "L6-T-sociologia-compl-06",
        "slug": "sociologia-genero-e-desigualdade-erros-comuns-do-estudante",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
+       "present": true,
+       "origin": "seed",
+       "review_state": "revisada_ia",
        "published": false,
-       "state": "retida"
+       "state": "revisada_ia"
       }
      ]
     },
@@ -2222,7 +1979,7 @@
    "title": "Preparação geral para concursos administrativos",
    "category": "concurso",
    "d3_ok": false,
-   "missing_refs": 5,
+   "missing_refs": 0,
    "steps": [
     {
      "position": 1,
@@ -2388,29 +2145,11 @@
       {
        "source_id": "L6-0006-adm_publica-teoria-T01",
        "slug": "adm-publica-patrimonialismo-burocracia-e-gerencialismo-como-distinguir-os-modelos",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
-      },
-      {
-       "source_id": "L6-T-adm_publica-compl-01",
-       "slug": "adm-publica-reconhecendo-o-modelo-de-gestao-pelo-traco-dominante",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
-      },
-      {
-       "source_id": "L6-T-adm_publica-compl-05",
-       "slug": "adm-publica-erros-comuns-modelos-de-administracao-publica",
-       "present": false,
-       "origin": "inventario",
-       "review_state": "rascunho",
-       "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -2458,11 +2197,11 @@
       {
        "source_id": "L2-contab_afo-teo-03",
        "slug": "afo-creditos-adicionais-especies-e-fontes-de-recursos",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },
@@ -2475,11 +2214,11 @@
       {
        "source_id": "L2-adm_arq-teo-03",
        "slug": "etica-servico-publico-codigo-de-etica-do-servidor-decreto-1-171-1994-ideias-chave",
-       "present": false,
-       "origin": "inventario",
+       "present": true,
+       "origin": "seed",
        "review_state": "revisao_humana_pendente",
        "published": false,
-       "state": "retida"
+       "state": "revisao_humana_pendente"
       }
      ]
     },

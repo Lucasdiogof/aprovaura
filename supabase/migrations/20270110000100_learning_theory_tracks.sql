@@ -66,7 +66,7 @@ create table if not exists theory_sheets (
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now(),
   -- defesa em profundidade: nada que exija humano ou esteja em rascunho/revisao/aposentado chega ao aluno
-  constraint theory_sheets_publishable check (not published or (review_state in ('revisada_ia', 'aprovada') and not requires_human_review))
+  constraint theory_sheets_publishable check (not published or (review_state = 'aprovada' and not requires_human_review))
 );
 create index if not exists theory_sheets_node_idx on theory_sheets (catalog_node_id, order_index);
 create index if not exists theory_sheets_subject_idx on theory_sheets (subject, kind, order_index) where published;
@@ -105,7 +105,7 @@ create table if not exists learning_tracks (
   order_index int not null default 0,
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now(),
-  constraint learning_tracks_publishable check (not published or status in ('revisada_ia', 'publicada'))
+  constraint learning_tracks_publishable check (not published or status = 'publicada')
 );
 create index if not exists learning_tracks_list_idx on learning_tracks (order_index, slug) where published;
 
@@ -1004,7 +1004,7 @@ begin
   end if;
   for r in select * from theory_sheets where id = any (p_ids) order by id for update loop
     v_req := case p_state when 'aprovada' then false when 'revisao_humana_pendente' then true else r.requires_human_review end;
-    v_pub := case when p_state not in ('revisada_ia', 'aprovada') or v_req then false else coalesce(p_publish, r.published) end;
+    v_pub := case when p_state <> 'aprovada' or v_req then false else coalesce(p_publish, r.published) end;
     if p_publish is true and not v_pub then
       raise sqlstate 'PT409' using message = 'sheet_not_publishable', detail = format('slug=%s;state=%s;requires_human_review=%s', r.slug, p_state, v_req);
     end if;

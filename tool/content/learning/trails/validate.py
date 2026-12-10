@@ -21,7 +21,7 @@ for t in seed:
     if s in slugs: E(s, "slug duplicado")
     slugs.add(s)
     st = t["steps"]
-    if len(st) < 6 and t["readiness"] != "incompleta_poucas_etapas": E(s, f"menos de 6 etapas ({len(st)})")
+    if len(st) < 4 and t["readiness"] != "incompleta_poucas_etapas": E(s, f"menos de 4 etapas ({len(st)})")  # D4: compacta 4-5
     if [x["position"] for x in st] != list(range(1, len(st) + 1)): E(s, "posicoes nao sequenciais")
     if not t["objectives"] or not t["description"]: E(s, "sem objetivos/descricao")
     for lg in ("en", "es"):
