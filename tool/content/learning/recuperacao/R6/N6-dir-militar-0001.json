@@ -1,0 +1,56 @@
+{
+  "schema": "rec/1",
+  "lote": "R6",
+  "source_id": "N6-dir-militar-0001",
+  "acao": "nova",
+  "motivo": "Cobrir matéria ainda sem conteúdo teórico no inventário recuperado.",
+  "ficha": {
+    "slug": "direito-militar-hierarquia-disciplina",
+    "subject": "dir_militar",
+    "title": "Hierarquia e disciplina nas Forças Armadas",
+    "kind": "ficha",
+    "level": "intermediario",
+    "categories": [
+      "concurso"
+    ],
+    "catalog_node_id": "c30c02f4-425f-83fb-452c-d8593195ad9e",
+    "body_md_arquivo": "N6-dir-militar-0001.md",
+    "expires_at": "2027-12-10",
+    "references": [
+      {
+        "source": "Presidência da República",
+        "citation": "Lei nº 6.880/1980 (Estatuto dos Militares), arts. 14 a 16, texto compilado.",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l6880compilada.htm",
+        "verificacao": {
+          "data": "2026-12-10",
+          "situacao": "verificada",
+          "metodo": "Conferência de trechos pertinentes da página institucional",
+          "nota": "Conferidos os dispositivos sobre hierarquia, disciplina, círculos, postos e graduações."
+        }
+      }
+    ]
+  },
+  "procedencia": {
+    "origem": "nova",
+    "fundidas": [],
+    "etapa": "ia_rodada_1",
+    "autor": "ChatGPT"
+  },
+  "revisao": {
+    "estado": "revisao_humana_pendente",
+    "humana": false,
+    "humana_por": null,
+    "humana_em": null,
+    "pendencias": [
+      "Executar validação editorial integral e revisão independente.",
+      "Revisão jurídica humana e conferência de vigência antes da publicação."
+    ]
+  },
+  "log": [
+    {
+      "data": "2026-12-10",
+      "etapa": "ia_rodada_1",
+      "evento": "Redação original com referências institucionais verificadas."
+    }
+  ]
+}
