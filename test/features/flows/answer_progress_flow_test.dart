@@ -58,7 +58,7 @@ void main() {
                 ...FakeBackend.question(i),
                 'id': '$t|q$i',
                 'prompt': 'Pergunta $i?',
-                'options': ['A', 'B', 'C', 'D', 'E'],
+                'options': ['alfa', 'beta', 'gama', 'delta', 'epsilon'],
                 'catalog_node_id': t,
                 'correct_index': i < 2 ? 0 : 1, // option 0: 2 right, 2 wrong
               },
@@ -150,8 +150,6 @@ void main() {
 
     await settle(1500);
 
-    String homeCounts() => (sl<HomeSummaryCubit>().state).toString();
-
     // Practice tab -> first subject -> first topic.
     await tester.tap(find.text('Praticar').last);
     await settle();
@@ -161,9 +159,11 @@ void main() {
     await tester.tap(find.text('Tema 1'));
     await settle(1200);
 
-    // Answer the 4 questions picking option A each time.
+    // Answer the 4 questions picking the stored first option ('alfa') each
+    // time. The options are shuffled on screen, so it is found by its text,
+    // never by position (the position made the number of wrong answers random).
     for (var i = 0; i < 4; i++) {
-      final opt = find.byType(QuizAnswerOption);
+      final opt = find.widgetWithText(QuizAnswerOption, 'alfa');
       expect(opt, findsWidgets, reason: 'question ${i + 1} should be shown');
       await tester.ensureVisible(opt.first);
       await tester.tap(opt.first);

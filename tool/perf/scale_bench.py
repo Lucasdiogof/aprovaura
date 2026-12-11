@@ -9,7 +9,8 @@ import psycopg
 dsn = os.environ["LOCAL_DB"]
 assert "127.0.0.1" in dsn or "localhost" in dsn, "recuso rodar fora de um banco local"
 conn = psycopg.connect(dsn, autocommit=True)
-REPS = 3
+MAX_REPS = 30
+BUDGET_S = 20  # por consulta
 TIMEOUT_S = 120  # uma medicao acima disso e registrada como estouro (nao e repetida)
 
 
@@ -72,19 +73,31 @@ def heavy_user(n):
 
 
 def timed(sql, params=()):
-    """tempo de execucao no servidor (ms) via EXPLAIN ANALYZE, mediana/p95/max e buffers."""
-    ts = []
+    """Tempo de execucao NO SERVIDOR (ms) via EXPLAIN ANALYZE (sem rede, sem desserializacao no cliente).
+    1a execucao = 'primeira' (cache de buffers possivelmente frio); as demais = aquecido. Repete ate MAX_REPS ou ate gastar
+    BUDGET_S por consulta; com poucas amostras o p95/p99 nao e confiavel e `n` mostra isso."""
+    ts, first = [], None
     conn.execute(f"set statement_timeout = {TIMEOUT_S * 1000}")
+    t0 = time.time()
     try:
-        for _ in range(REPS + 1):
+        while len(ts) < MAX_REPS and (len(ts) < 4 or time.time() - t0 < BUDGET_S):
             plan = conn.execute("explain (analyze, buffers, format json) " + sql, params).fetchone()[0][0]
-            ts.append(plan["Execution Time"])
+            if first is None:
+                first = plan["Execution Time"]
+            else:
+                ts.append(plan["Execution Time"])
+                last = plan
     except psycopg.errors.QueryCanceled:
         conn.execute("set statement_timeout = 0")
-        return {"estourou_apos_s": TIMEOUT_S, "mediana_ms": TIMEOUT_S * 1000.0, "p95_ms": TIMEOUT_S * 1000.0, "max_ms": TIMEOUT_S * 1000.0}
+        return {"estourou_apos_s": TIMEOUT_S, "n": 0, "mediana_ms": TIMEOUT_S * 1000.0, "p95_ms": TIMEOUT_S * 1000.0,
+                "p99_ms": TIMEOUT_S * 1000.0, "max_ms": TIMEOUT_S * 1000.0}
     conn.execute("set statement_timeout = 0")
-    ts = sorted(ts[1:])  # descarta a 1a (frio)
-    return {"mediana_ms": round(statistics.median(ts), 1), "p95_ms": round(ts[int(len(ts) * 0.95) - 1] if len(ts) > 1 else ts[0], 1), "max_ms": round(ts[-1], 1)}
+    ts.sort()
+    q = lambda f: round(ts[min(len(ts) - 1, max(0, int(round(f * len(ts))) - 1))], 1)
+    return {"n": len(ts), "primeira_ms": round(first, 1), "media_ms": round(statistics.mean(ts), 1), "mediana_ms": round(statistics.median(ts), 1),
+            "p95_ms": q(0.95), "p99_ms": q(0.99), "max_ms": round(ts[-1], 1),
+            "buffers_hit": last["Shared Hit Blocks"] if "Shared Hit Blocks" in last else None,
+            "buffers_read": last.get("Shared Read Blocks")}
 
 
 def payload(sql, params=()):
@@ -132,9 +145,11 @@ if __name__ == "__main__":
         n = one("select count(*) from questions")
         uid = heavy_user(min(50000, n // 10))
         divergencias = one("select count(*) from catalog_stats_verify()")
+        orfas = one("select count(*) from question_categories c where not exists (select 1 from questions q where q.id = c.question_id)")
+        assert orfas == 0, f"ambiente invalido: {orfas} linhas orfas em question_categories"
         r = measure(uid)
         r["_meta"] = {"questoes": n, "usuario_respostas": one("select count(*) from user_question_progress where user_id=%s", uid),
-                      "crescimento": info, "divergencias_agregados": divergencias}
+                      "crescimento": info, "divergencias_agregados": divergencias, "orfas_question_categories": orfas}
         res[str(target)] = r
         print(json.dumps({str(target): r}, ensure_ascii=False), flush=True)
     if outp:

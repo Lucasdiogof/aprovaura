@@ -27,7 +27,7 @@ questions / categories / provenance / quality_flags / catalog_nodes
  practice_overview() · catalog_children_overview() · get_catalog_questions_page()
 ```
 
-### Tabelas (migration `20270110000100`)
+### Tabelas (migration `20270111000100`)
 - `catalog_node_question_stats (node_id, category, difficulty, five_options, expires_on, question_count)`: contagem **do próprio nó**; descendentes são somados na leitura (árvore pequena: ≤ 1 mil nós, profundidade 5). `category` = `all` ou a categoria; questão em várias categorias conta uma vez em cada; **sem categoria conta em `enem` e `vestibular`** (regra de compatibilidade). Nunca se somam categorias.
 - `catalog_subject_question_stats`: o mesmo por matéria (alimenta o Praticar).
 - `catalog_stats_meta.version`: sobe a cada recontagem; chave de revalidação do cache do app.
@@ -38,7 +38,7 @@ questions / categories / provenance / quality_flags / catalog_nodes
 Triggers de comando (com tabelas de transição) em `questions`, `question_categories`, `question_provenance`, `question_quality_flags` e `catalog_nodes` apenas **marcam** nós/matérias. Um gatilho de constraint `DEFERRABLE INITIALLY DEFERRED` roda no COMMIT, serializado por `pg_advisory_xact_lock`, e recalcula os nós marcados com a **mesma consulta** usada para verificar (`app_private.catalog_stats_expected`). Importação em lote de 3.000 questões = 1 recontagem. Falha na recontagem **não derruba** a importação: o erro vai a `catalog_stats_meta.last_error`, o nó permanece marcado e a próxima transação (ou `catalog_stats_rebuild_all()`) repara.
 Operação: `select * from catalog_stats_verify()` (service_role; vazio = íntegro) e `select app_private.catalog_stats_rebuild_all()`. `TRUNCATE` não é coberto (rodar o rebuild).
 
-### RPCs (migration `20270110000200`, todas `SECURITY INVOKER`, `auth.uid()` interno, sem `user_id` de entrada)
+### RPCs (migration `20270111000200`, todas `SECURITY INVOKER`, `auth.uid()` interno, sem `user_id` de entrada)
 - `practice_overview()` → `{version, subjects:{enem|vestibular|concurso:[{subject,count}]}, activity:{cat:[{subject,answered,last}]}}`. Substitui 4 requisições.
 - `catalog_children_overview(p_subject, p_parent, p_locale, p_category, p_difficulty)` → filhos + `total` + `completed` + `content_version`. Substitui 2 idas sequenciais. Mesma regra de visibilidade das RPCs antigas (categoria; dificuldade manual do nó ou subárvore com a dificuldade).
 - `get_catalog_questions_page(node, difficulty, locale, category, after_order, after_id, limit=20)` → mesmas colunas de `get_catalog_questions` + `order_index` e `total_count` (dos contadores). Cursor por `(order_index, id)` (há 329 empates de `order_index`); sem OFFSET; índice novo `questions_node_order_id_idx`.
@@ -50,7 +50,7 @@ Operação: `select * from catalog_stats_verify()` (service_role; vazio = ínteg
 - `QuestionRepositoryImpl.getQuestionPage` + `MultipleChoiceCubit`: 1º bloco de 20, **pré-busca** quando restam ≤ 5 (uma requisição por vez), espera se a pessoa chegar antes, tela mostra `N de TOTAL` com o total do servidor, embaralhamento das alternativas por questão mantido, ordem das questões idêntica à anterior. Ao chegar o último bloco, o deck completo é gravado na mesma chave/limite (`writeBounded`, 40 decks) usada offline. Um tópico de 555 questões continua sendo uma sessão de 555.
 
 ## 3. Compatibilidade e segurança
-- Aditivo: nenhuma tabela, view ou RPC existente alterada. Rollbacks em `supabase/rollbacks/20270110000{100,200}_*.down.sql` (testados no banco local: reverter e reaplicar).
+- Aditivo: nenhuma tabela, view ou RPC existente alterada. Rollbacks em `supabase/rollbacks/20270111000{100,200}_*.down.sql` (testados no banco local: reverter e reaplicar).
 - Tabelas de contagem: RLS com `content_access_ok()`; `anon`/`authenticated` só têm SELECT; fila `app_private.catalog_stats_dirty` e funções de manutenção sem EXECUTE para clientes; `catalog_stats_verify` só `service_role`.
 - Cabeçalho de 5 alternativas, cota/entitlement (`content_access_ok`), quarentena, revisão e validade preservados (verificado por `tool/perf/equivalence_check.py`).
 - `practice_overview` não é concedida a `anon` (a atividade depende de `auth.uid()`).
@@ -60,36 +60,54 @@ Operação: `select * from catalog_stats_verify()` (service_role; vazio = ínteg
 - `tool/perf/stats_triggers_check.py`: publicar/excluir/mover, categoria, dificuldade, 5 alternativas, quarentena e reativação, revisão/aposentadoria, validade, troca de matéria, exclusão de nó, lote (1 recontagem), várias instruções por transação, rollback, idempotência do rebuild, 8 sessões concorrentes, falha isolada com recuperação, e acesso negado a `authenticated`.
 - Flutter: testes de repositório (overview, páginas, offline, fallback), cubits (lista+progresso numa chamada, paginação, prefetch único, espera, retentativa, total exato, múltiplo exato de 20) e regressão das telas.
 
-## 5. Resultados (ver `escala_local.json`)
-Tempo de servidor (mediana, ms, Postgres local com o conteúdo real multiplicado; usuário com até 50 mil respostas; contadores sempre com 0 divergências):
+## 5. Resultados (ver `escala_local.json`, `commit_cost_local.json`)
 
-| Questões | Praticar novo (1 chamada) | Filhos+progresso novo (1 chamada) | 1º bloco de 20 (payload) | Deck inteiro do maior tópico antigo (questões / payload) |
-|---|---|---|---|---|
-| 17 mil | 1,2 | 1,8 | 10 (12 KB) | 55 (555 / 378 KB) |
-| 51 mil | 1,1 | 2,1 | 12 (12 KB) | 70 (1.669 / 1,1 MB) |
-| 102 mil | 1,2 | 2,7 | 82* (12 KB) | 103 (3.340 / 2,3 MB) |
-| 204 mil | 1,3 | 3,4 | 15 (12 KB) | 126 (6.682 / 4,6 MB) |
-| 409 mil | 2,3 | 2,5 | 17 (12 KB) | 154 (13.366 / 9,2 MB) |
-| 1,0 mi | 1,2 | 2,2 | 24 (12 KB) | 256 (32.861 / 22,6 MB) |
+> **Erro registrado do benchmark anterior.** A rodada antiga foi feita num banco local contaminado: o `shrink()` do script apagava os clones de `questions` com triggers/FKs desligados, então o `ON DELETE CASCADE` não rodava e sobraram **~2,7 milhões de linhas órfãs em `question_categories`** (mais traduções), além de estatísticas desatualizadas. As colunas "antigo" daquela rodada (1,4 s e 120 s em 17 mil questões) eram artefato e **não devem ser reutilizadas**. O script agora apaga os órfãos explicitamente, roda `VACUUM ANALYZE` entre etapas e **aborta se encontrar órfãos** (`orfas_question_categories` = 0 registrado em cada ponto).
 
-\* ruído isolado (a repetição seguinte no mesmo ponto ficou em 75 e a página após o cursor em 75; demais pontos 10–24 ms) — não investigado.
-Reconstrução completa dos contadores: 0,4 s (51 mil) · 2,4 s (204 mil) · 8,5 s (409 mil e 1 mi). Carga de 1 mi de questões clonadas: 66 s.
+**Rodada definitiva** (Postgres local 32 CPUs, conteúdo real multiplicado, ambiente íntegro: 0 órfãos, 0 divergências de agregados, estatísticas atualizadas; usuário com até 50 mil respostas; tempo de EXECUÇÃO NO SERVIDOR via `EXPLAIN ANALYZE`, sem rede/desserialização/renderização). 30 amostras aquecidas por consulta (1M: 9 no Praticar antigo, 0 no progresso antigo, que estourou 120 s); a 1ª execução (frio) fica no JSON (`primeira_ms`). Com n=30 o p99 é praticamente o máximo. Observação: a escala nominal "20 mil" ficou com 34 mil questões (o multiplicador é o conteúdo real inteiro, 17 mil).
 
-**As RPCs novas ficam planas (1–3 ms) e o payload do bloco é constante (≈12 KB); o deck antigo cresce linearmente (22 MB a 1 mi de questões em um único tópico, cenário extremo por multiplicação).**
+Mediana (p95) em ms:
 
-**Limite desta medição:** as colunas das RPCs *antigas* de Praticar/progresso (obtidas nesta mesma execução) não são confiáveis e **não** são citadas como "antes": no ponto de 17 mil registraram 1,4 s e 120 s (estouro) contra 12–16 ms na medição limpa anterior (`baseline_prod_antes.json`: produção, Praticar ≈ 70 ms/objetivo, progresso ≈ 75 ms), indicando plano instável por estatísticas desatualizadas após cargas em lote no banco local, não o custo real da função. Para o "antes", valem a produção (`baseline_prod_antes.json`) e o histórico do `pg_stat_statements` (progresso antigo: média 14,6 s, máx. 64 s). Comparação antigo × novo em **escala** precisa ser repetida com `ANALYZE` entre as etapas (`scale_bench.py` já faz após a carga, mas não após o `heavy_user` da etapa seguinte).
-Tempos de cliente (≤ 50/100 ms com cache) dependem do aparelho e não foram medidos.
+| Questões | Praticar antigo (3 objetivos não somados; só `enem`) | Praticar novo | Progresso antigo | Filhos+progresso novo | Deck antigo do maior tópico | 1º bloco novo (20) |
+|---|---|---|---|---|---|---|
+| 34 mil | 35,8 (38,6) | 1,2 (1,5) | 38,4 (40,4) | 1,7 (1,9) | 4,6 (5,4) · 761 KB | 3,4 (3,8) · 12 KB |
+| 51 mil | 56,7 (62,2) | 1,2 (1,3) | 57,4 (62,1) | 1,8 (2,1) | 6,2 (7,4) · 1,1 MB | 3,4 (4,2) |
+| 102 mil | 139 (157) | 1,9 (2,6) | 139,5 (185) | 2,1 (2,3) | 12,9 (14,9) · 2,3 MB | 7,2 (8,2) |
+| 204 mil | 309 (403) | 1,2 (1,3) | 392 (455) | 2,5 (2,9) | 28,1 (34,3) · 4,6 MB | 3,4 (4,5) |
+| 409 mil | 571 (671) | 1,6 (1,8) | 653 (752) | 2,0 (2,2) | 75,6 (92,4) · 9,2 MB | 6,5 (7,3) |
+| 1,0 mi | 2.137 (2.389) | 1,1 (1,4) | **>120.000 (estouro)** | 1,6 (1,8) | 159 (165) · 22,6 MB | 11,7 (12,9) |
+
+- Antigo cresce ~linear (Praticar e progresso) e estoura em 1 mi; novo fica em 1–3 ms e o bloco é ≈12 KB constante (11,7 ms a 1 mi, crescendo com o índice, não com o tópico).
+- Filhos antigo (`catalog_children`): 11 → 92 ms (34 mil → 1 mi) contra 1,6–2,5 ms.
+- Sob uma importação de 50 mil questões, leituras do Praticar tiveram pior caso de 8 ms (415 leituras).
+- Manutenção: reconstrução completa dos contadores 0,35 s (51 mil) · 1,3 s (204 mil) · 5,4 s (1 mi). Carga sintética de 1 mi: ~53 s (não é custo de produção).
+- **Custo no COMMIT** (`commit_cost_check.py`): importar 1.000 / 3.000 / 10.000 / 50.000 questões custa +0,04 / +0,04 / +0,07 / +0,35 s (INSERT sem contadores 0,02 / 0,04 / 0,12 / 0,44 s); remover 50.000 = 1,8 s. Concorrência sem erro, deadlock ou linha perdida: 4×3.000 e 8×3.000 em nós distintos (0,27 / 0,39 s), 8×3.000 e 4×10.000 no mesmo conjunto de nós (0,78 / 0,80 s de parede; o advisory lock serializa só a recontagem). Contadores consistentes em todos os casos. A recontagem no COMMIT **não é problemática** nesses volumes; alternativa não necessária.
+- Limites desta medição: tempo de servidor local (não do plano do Supabase), sem rede nem aparelho; dados multiplicados (sem tópicos distintos de milhares de questões além do multiplicado); 4/5 alternativas, quarentena, traduções e categorias sobrepostas vêm do conteúdo real, não de distribuição sintética própria.
+Tempos de cliente (≤ 50/100 ms com cache) dependem do aparelho e **não** foram medidos.
+
+### Recuperação automática dos contadores
+- `catalog_stats_health()` (service_role): versão, último erro, nós/matérias pendentes. `catalog_stats_heal(p_full)` (service_role): `false` reaplica a fila; `true` também compara TODOS os agregados (nós e matérias) com a contagem ao vivo e recontagem os divergentes (0,2 s com 17 mil). Falhas repetidas não geram laço; ao remover a causa, a próxima escrita ou o heal recupera. TRUNCATE de `questions`/categorias/proveniência/quarentena marca todos os nós.
+- Rotina periódica **opcional**, não ativada: `supabase/ops/catalog_stats_heal_cron.sql` (pg_cron; só com autorização). Monitorar `dirty_nodes > 0` persistente ou `last_error` não nulo.
+- Validade que expira com o tempo não exige recontagem (decidida na leitura por `expires_on`).
+
+### Rollbacks (`tool/perf/rollback_check.py`, só local)
+aplicar 1 e 2 → rollback 2 (RPCs novas somem, antigas funcionam: app novo com backend revertido cai no fallback PGRST202/42883) → rollback 1 (0 objetos residuais) → reaplicar 1 e 2 → verify vazio, saúde ok, grants corretos: **tudo OK**.
+
+### Teste instável `answer_progress_flow_test`
+Causa: o teste tocava a *primeira opção na tela*, mas o app embaralha as opções (desde 19/08, commit 39a2b213), então o nº de respostas erradas (esperado 2) variava (2, 3 ou 4). Defeito do teste, anterior a esta frente. Correção: escolher a opção pelo texto da opção armazenada; asserções e timeouts intactos. 6/6 execuções isoladas passam.
 
 ## 6. Implantação (somente com autorização)
-1. Aplicar `20270110000100` (cria tabelas, triggers, faz o backfill e **verifica**): `select * from catalog_stats_verify();` deve ser vazio e `catalog_stats_meta.last_error` nulo.
-2. Aplicar `20270110000200` (RPCs + índice). O índice `questions_node_order_id_idx` é criado sem `CONCURRENTLY` (a tabela tem 17 mil linhas, lock de milissegundos); em volume maior criar antes, fora da migration, com `CREATE INDEX CONCURRENTLY`.
+1. Aplicar `20270111000100` (cria tabelas, triggers, faz o backfill e **verifica**): `select * from catalog_stats_verify();` deve ser vazio e `catalog_stats_meta.last_error` nulo.
+2. Aplicar `20270111000200` (RPCs + índice). O índice `questions_node_order_id_idx` é criado sem `CONCURRENTLY` (a tabela tem 17 mil linhas, lock de milissegundos); em volume maior criar antes, fora da migration, com `CREATE INDEX CONCURRENTLY`.
 3. Publicar o app. 4. Monitorar `pg_stat_statements` das 3 RPCs novas, `catalog_stats_meta.last_error` e `catalog_stats_verify()` periodicamente.
 5. Só depois (e com autorização) considerar descontinuar as RPCs antigas e o índice `questions_catalog_node_idx` (coberto pelo novo).
-**Rollback:** reverter o app não exige nada no banco; para o banco, aplicar `20270110000200.down.sql` e depois `20270110000100.down.sql`.
+**Rollback:** reverter o app não exige nada no banco; para o banco, aplicar `20270111000200.down.sql` e depois `20270111000100.down.sql`.
 
 ## 7. Limites e não verificado
 - Latências de rede/dispositivo real (≤ 50/100 ms com cache) não foram medidas em aparelho; a medição de servidor é do Postgres local (32 CPUs), não do plano do Supabase.
 - Dados sintéticos multiplicam o conteúdo real (mesmos nós/categorias); não modelam novos nós nem tópicos de milhares de questões distintas além do multiplicado.
-- Cache SWR do Praticar usa o TTL já existente; não foi criado um cache por cursor das páginas (o deck completo é salvo ao terminar a leitura).
-- Auditoria de renderização Flutter (IntrinsicHeight/sombras/shaders) e prefetch consciente de conexão/memória: **não executados** nesta etapa.
+- Cache: blocos de 20 persistidos por nó/idioma/categoria/dificuldade/cursor (máx. 150 blocos / 2,5 MB, mais antigo sai primeiro), rede primeiro (nunca serve bloco salvo com o servidor respondendo). O cache de questões é **público** (sem progresso): não vaza progresso entre contas, mas, como o do deck antigo, sobrevive ao logout/perda de Premium e só é lido OFFLINE. Endurecer (limpar `qpages.*` ao perder o acesso) é decisão de produto, não feita.
+- Sessão em andamento não é um snapshot: blocos novos usam cursor `(order_index,id)` e descartam IDs repetidos; questão despublicada/movida durante a sessão pode fazer o total mudar (o fim é onde o servidor parou). Não há versão lógica por sessão.
+- Auditoria Flutter: `IntrinsicHeight` só em 3 pontos pequenos (grade do Praticar com poucas linhas, linha de estatísticas do perfil e do resultado); sem alteração. Não medi FPS/jank em aparelho físico (instruções: `flutter run --profile` + DevTools Performance na tela Praticar e na sessão de 555 questões).
+- Suíte Flutter completa: 1.428 testes passam; `flutter analyze` sem erros nem warnings (51 infos pré-existentes).
 - `CREATE INDEX CONCURRENTLY`/pg_cron não habilitados.
