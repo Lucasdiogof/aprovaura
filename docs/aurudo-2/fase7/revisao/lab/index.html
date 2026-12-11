@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurudo — laboratório de interação (fase 7, experimental)</title>
+<style>
+  :root { --bg:#F4F2FA; --card:#fff; --ink:#1d1830; --mut:#6b6485; --ok:#1fb874; --bad:#e5484d; --xf:120ms; }
+  .dark { --bg:#121020; --card:#1d1934; --ink:#efeaff; --mut:#a59fc2; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.4 system-ui, sans-serif; background:var(--bg); color:var(--ink); transition:background .3s; }
+  header { display:flex; gap:12px; flex-wrap:wrap; align-items:center; padding:12px 16px; border-bottom:1px solid #8882; }
+  header b { margin-right:auto; }
+  select, button { font:inherit; border-radius:10px; border:1px solid #8885; padding:6px 10px; background:var(--card); color:var(--ink); cursor:pointer; }
+  main { max-width:900px; margin:20px auto; padding:0 16px; }
+  /* o Aurudo tem coluna própria: nunca cobre o enunciado, as alternativas ou o botão, e não desloca nada ao trocar */
+  .quiz { display:grid; grid-template-columns:1fr var(--mascot); gap:16px; align-items:end; background:var(--card);
+          border-radius:20px; padding:20px; box-shadow:0 8px 30px #0002; }
+  .q { font-weight:600; font-size:18px; margin:0 0 14px; }
+  .opts { display:grid; gap:10px; }
+  .opts button { text-align:left; padding:12px 14px; }
+  .opts button.ok { border-color:var(--ok); background:color-mix(in srgb, var(--ok) 15%, var(--card)); }
+  .opts button.bad { border-color:var(--bad); background:color-mix(in srgb, var(--bad) 15%, var(--card)); }
+  .next { margin-top:12px; }
+  .stage { position:relative; width:var(--mascot); height:var(--mascot); pointer-events:none; }
+  .stage video { position:absolute; inset:0; width:100%; height:100%; opacity:0; transition:opacity var(--xf) linear; z-index:1; }
+  .stage video.on { opacity:1; }
+  /* efeitos atrás do personagem (z-index menor) e mais largos que ele: partículas saem pelas laterais */
+  .fx { position:absolute; left:-35%; top:-10%; width:170%; height:120%; z-index:0; }
+  .wide { margin-top:20px; background:var(--card); border-radius:20px; height:360px; position:relative; overflow:hidden; box-shadow:0 8px 30px #0002; }
+  /* a entrada lateral nasce na borda do quadro do vídeo: a máscara esconde esse corte (a pose de repouso fica
+     entre 14% e 86% da largura, fora da máscara) */
+  .wide .stage { position:absolute; left:50%; bottom:0; transform:translateX(-50%); --mascot:320px;
+                 mask-image:linear-gradient(90deg, transparent 0, #000 12%, #000 88%, transparent 100%); }
+  .wide p { margin:12px 16px; color:var(--mut); }
+  .ev { display:flex; gap:8px; flex-wrap:wrap; margin:16px 0; }
+  .log { font:12px/1.5 ui-monospace, monospace; color:var(--mut); white-space:pre-wrap; max-height:220px; overflow:auto; }
+  .pass { color:var(--ok); } .fail { color:var(--bad); }
+</style>
+</head>
+<body>
+<header>
+  <b>Aurudo · laboratório fase 7 (experimental, fora do app)</b>
+  <label>Tamanho <select id="size"><option>96</option><option selected>140</option><option>200</option></select></label>
+  <label>Troca <select id="xf"><option value="120">crossfade 120 ms</option><option value="0">corte seco</option><option value="250">crossfade 250 ms</option></select></label>
+  <button id="theme">Tema claro/escuro</button>
+</header>
+<main>
+  <div class="quiz" id="quiz">
+    <div>
+      <p class="q" id="q"></p>
+      <div class="opts" id="opts"></div>
+      <button class="next" id="next">Próxima</button>
+      <div class="log" id="streak"></div>
+    </div>
+    <div class="stage" id="s1"><canvas class="fx"></canvas><video muted playsinline></video><video muted playsinline></video></div>
+  </div>
+  <div class="ev">
+    <button data-ev="aceno">Aceno</button><button data-ev="acerto">Acerto</button><button data-ev="erro">Erro</button>
+    <button data-ev="acolhe">Acolhimento</button><button data-ev="comemora">Comemoração</button>
+    <button data-ev="farm">Farmando aura</button><button data-ev="idle">Idle</button>
+    <button id="stress">Teste: troca rápida ×40</button><button id="broken">Teste: clipe quebrado</button>
+  </div>
+  <div class="wide">
+    <p>Área maior: entradas (lateral e por baixo) terminam exatamente no quadro 0 do idle.
+      <button id="inSide" style="pointer-events:auto">Entrada lateral</button>
+      <button id="inBottom" style="pointer-events:auto">Entrada por baixo</button></p>
+    <div class="stage" id="s2"><canvas class="fx"></canvas><video muted playsinline></video><video muted playsinline></video></div>
+  </div>
+  <div class="log" id="log"></div>
+</main>
+<script>
+const N = '../clipes/', F = '../farm/', V6 = '../../../fase6/revisao/clipes/';
+const CLIPS = {
+  idle: { src: V6 + 'e1-idle.webm', loop: true },
+  aceno: { src: N + 'e2-aceno-expressoes.webm' },
+  acerto: { src: V6 + 'e1-acerto.webm' },
+  erro: { src: V6 + 'e1-erro.webm' },
+  acolhe: { src: N + 'e2-acolhe-compreensivo.webm' },
+  comemora: { src: N + 'e2-comemora-empolgado.webm', fx: 'confete' },
+  entradaLado: { src: N + 'e2-entrada-lateral.webm', cut: true },
+  entradaBaixo: { src: N + 'e2-entrada-por-baixo.webm', cut: true },
+  farmIn: { src: F + 'e1-farm-in.webm', then: 'farmLoop' },
+  farmLoop: { src: F + 'e1-farm-loop.webm', loop: true },
+  farmOut: { src: F + 'e1-farm-out.webm' },
+  quebrado: { src: N + 'nao-existe.webm' },
+};
+const FARM = new Set(['farmIn', 'farmLoop']);
+const $ = (id) => document.getElementById(id);
+const log = (m, cls) => {
+  const d = document.createElement('div');
+  d.textContent = `${(performance.now() / 1000).toFixed(2)}s  ${m}`;
+  if (cls) d.className = cls;
+  $('log').prepend(d);
+};
+
+// Um controlador por palco. Cada play() ganha um número de geração; toda promessa, evento 'ended', timeout ou
+// efeito de uma geração antiga é ignorado. O vídeo novo só aparece depois do primeiro quadro decodificado, então
+// não há quadro preto; falha de carga ou decodificação volta ao idle. Sair do farm passa pelo farm-out (postura
+// muito diferente do repouso: crossfade sozinho mostraria dois corpos). A interface nunca espera nada disto.
+class Mascot {
+  constructor(el) {
+    this.el = el; this.v = [...el.querySelectorAll('video')]; this.cv = el.querySelector('canvas');
+    this.cur = 0; this.gen = 0; this.fxGen = 0; this.key = null; this.errors = 0;
+  }
+  play(key, after) {
+    if (FARM.has(this.key) && !FARM.has(key) && key !== 'farmOut') return this.play('farmOut', key === 'idle' ? null : key);
+    const g = ++this.gen, clip = CLIPS[key], next = this.v[1 - this.cur], prev = this.v[this.cur];
+    next.onended = next.onerror = null;
+    next.pause();
+    next.loop = !!clip.loop;
+    next.src = clip.src;
+    const ready = new Promise((ok, fail) => {
+      const t = setTimeout(() => fail(new Error('timeout de carga')), 3000);
+      next.onerror = () => { clearTimeout(t); fail(new Error('erro de mídia ' + (next.error?.code ?? ''))); };
+      const shown = () => { clearTimeout(t); ok(); };
+      next.play().then(() => (next.requestVideoFrameCallback ? next.requestVideoFrameCallback(shown) : shown()), fail);
+    });
+    ready.then(() => {
+      if (g !== this.gen) return next.pause(); // play() mais novo já assumiu: este fica invisível e parado
+      this.key = key; this.cur = 1 - this.cur;
+      // entrada parte do palco vazio: o clipe anterior some na hora em vez de se misturar com o corpo que chega
+      if (clip.cut) { prev.style.transition = 'none'; requestAnimationFrame(() => requestAnimationFrame(() => (prev.style.transition = ''))); }
+      next.classList.add('on'); prev.classList.remove('on');
+      setTimeout(() => { if (g === this.gen) prev.pause(); }, +$('xf').value + 50);
+      next.onended = () => { if (g === this.gen) this.play(after || clip.then || 'idle'); };
+      this.fx(clip.fx);
+    }, (e) => {
+      if (g !== this.gen) return;
+      this.errors++;
+      log(`falha em ${key}: ${e.message}; volta ao idle`, 'fail');
+      if (key !== 'idle') this.play('idle');
+    });
+  }
+  fx(kind) {
+    const g = ++this.fxGen, cv = this.cv, s = cv.clientWidth * 2, h = cv.clientHeight * 2, x = cv.getContext('2d');
+    cv.width = s; cv.height = h; x.clearRect(0, 0, s, h);
+    if (!kind || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    // nasce nas laterais do personagem, na altura do tronco, e cai para fora: o visor fica livre
+    const ps = Array.from({ length: 40 }, (_, i) => {
+      const side = i % 2 ? 1 : -1;
+      return { x: s / 2 + side * s * (.2 + Math.random() * .06), y: h * .6, vx: side * (Math.random() * .012 + .004) * s,
+        vy: -(Math.random() * .02 + .008) * h, c: ['#7c4dff', '#00d0e0', '#ffcc33', '#ff5fa2'][i % 4], r: Math.random() * 6 + 4 };
+    });
+    const t0 = performance.now();
+    const tick = (t) => {
+      if (g !== this.fxGen) return; // efeito novo ou troca de clipe: este para, nada acumula
+      const k = (t - t0) / 1500;
+      x.clearRect(0, 0, s, h);
+      if (k > 1) return;
+      for (const p of ps) { p.vy += h * .0011; p.x += p.vx; p.y += p.vy; x.globalAlpha = 1 - k; x.fillStyle = p.c; x.fillRect(p.x, p.y, p.r, p.r * .6); }
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+  visible() { return this.v.filter((v) => v.classList.contains('on')).length; }
+}
+const m1 = new Mascot($('s1')), m2 = new Mascot($('s2'));
+
+// Reage só quando importa: 1º acerto, a cada 3 acertos seguidos (comemoração) e após 2 erros seguidos (acolhimento).
+const QS = [
+  ['Qual é a capital da Austrália?', ['Sydney', 'Canberra', 'Melbourne', 'Perth'], 1],
+  ['Quanto é 7 × 8?', ['54', '56', '58', '64'], 1],
+  ['Qual organela produz ATP?', ['Ribossomo', 'Lisossomo', 'Mitocôndria', 'Golgi'], 2],
+];
+let qi = 0, streak = 0, misses = 0, answered = false;
+function question() {
+  const [q, os, right] = QS[qi++ % QS.length];
+  answered = false;
+  $('q').textContent = q;
+  $('opts').innerHTML = '';
+  os.forEach((o, i) => {
+    const b = document.createElement('button');
+    b.textContent = o;
+    b.onclick = () => {
+      if (answered) return;
+      answered = true;
+      const ok = i === right;
+      b.classList.add(ok ? 'ok' : 'bad');
+      if (ok) { streak++; misses = 0; if (streak % 3 === 0) m1.play('comemora'); else if (streak === 1) m1.play('acerto'); }
+      else { streak = 0; if (++misses >= 2) { misses = 0; m1.play('acolhe'); } }
+      $('streak').textContent = streak ? `Sequência: ${streak}` : '';
+    };
+    $('opts').append(b);
+  });
+}
+$('next').onclick = question; // a próxima questão nunca espera a animação
+
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+async function stress() {
+  const keys = ['aceno', 'acerto', 'erro', 'acolhe', 'comemora', 'farm', 'idle'];
+  const e0 = m1.errors;
+  for (let i = 0; i < 40; i++) { const k = keys[Math.random() * keys.length | 0]; m1.play(k === 'farm' ? 'farmIn' : k); await wait(50); }
+  m1.play('idle');
+  await wait(1500);
+  const ok = m1.key === 'idle' && m1.visible() === 1 && m1.errors === e0 && !m1.v.some((v) => !v.classList.contains('on') && !v.paused);
+  log(`troca rápida ×40: atual=${m1.key}, vídeos visíveis=${m1.visible()}, erros=${m1.errors - e0} → ${ok ? 'PASSOU' : 'FALHOU'}`, ok ? 'pass' : 'fail');
+}
+async function broken() {
+  const e0 = m1.errors;
+  m1.play('quebrado');
+  await wait(3500);
+  const ok = m1.errors === e0 + 1 && m1.key === 'idle' && m1.visible() === 1;
+  log(`clipe quebrado: erros=${m1.errors - e0}, atual=${m1.key}, visíveis=${m1.visible()} → ${ok ? 'PASSOU' : 'FALHOU'}`, ok ? 'pass' : 'fail');
+}
+
+function size() { $('quiz').style.setProperty('--mascot', $('size').value + 'px'); }
+$('size').onchange = size;
+$('xf').onchange = () => document.documentElement.style.setProperty('--xf', $('xf').value + 'ms');
+$('theme').onclick = () => document.body.classList.toggle('dark');
+$('stress').onclick = stress;
+$('broken').onclick = broken;
+$('inSide').onclick = () => m2.play('entradaLado');
+$('inBottom').onclick = () => m2.play('entradaBaixo');
+document.querySelectorAll('[data-ev]').forEach((b) => b.onclick = () => m1.play(b.dataset.ev === 'farm' ? 'farmIn' : b.dataset.ev));
+size(); question(); m1.play('aceno'); m2.play('idle');
+</script>
+</body>
+</html>

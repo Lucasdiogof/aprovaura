@@ -16,10 +16,14 @@ class AurudoClip {
     this.loop = false,
     this.set = 'aurudo2',
     this.rest = const Rect.fromLTRB(0.032, 0.135, 0.948, 0.985),
+    this.fps = 60,
   });
 
   final String name;
   final bool loop;
+
+  /// Quadros por segundo do clipe (E2 gerado pelo Wan roda a 24; o resto a 60).
+  final double fps;
 
   /// Pasta em lib/assets/mascot/ (aurudo2 = proposta C, aurudo2_d = proposta D).
   final String set;
@@ -35,10 +39,11 @@ class AurudoClip {
       other is AurudoClip &&
       other.name == name &&
       other.set == set &&
-      other.loop == loop;
+      other.loop == loop &&
+      other.fps == fps;
 
   @override
-  int get hashCode => Object.hash(name, set, loop);
+  int get hashCode => Object.hash(name, set, loop, fps);
 
   static const idle = AurudoClip('idle', loop: true);
   static const idleLook = AurudoClip('idle_look');
@@ -204,9 +209,8 @@ final Map<String, Future<Uint8List>> _bytesCache = {};
 
 /// Carrega os bytes dos clipes antes do primeiro uso (preload).
 Future<void> precacheAurudoClips([List<AurudoClip> clips = AurudoClip.all]) =>
-    Future.wait(
-      clips.map((c) => _bytes(c.asset)),
-    ).then((_) {}, onError: (Object _) {});
+    Future.wait(clips.map((c) => _bytes(c.asset)))
+        .then((_) {}, onError: (Object _) {});
 
 // Guarda os bytes e cria um ImmutableBuffer por reprodução: na web o decodificador
 // do navegador pode desanexar o buffer, então ele não pode ser reaproveitado.
@@ -217,8 +221,6 @@ Future<Uint8List> _bytes(String asset) => _bytesCache.putIfAbsent(
 
 class _AurudoClipPlayerState extends State<AurudoClipPlayer>
     with SingleTickerProviderStateMixin {
-  static const _fps = 60.0;
-
   late final Ticker _ticker = createTicker(_onTick);
   Duration _last = Duration.zero;
 
@@ -361,7 +363,7 @@ class _AurudoClipPlayerState extends State<AurudoClipPlayer>
       if (_elapsed >= cue.key && _firedCues.add(cue.key)) cue.value();
     }
     final count = _codec!.frameCount;
-    var target = (_elapsed * _fps).floor();
+    var target = (_elapsed * req.clip.fps).floor();
     if (target >= count) {
       if (req.clip.loop) {
         final next = c._take();
@@ -378,7 +380,7 @@ class _AurudoClipPlayerState extends State<AurudoClipPlayer>
           unawaited(_start(_Request(v[_rng.nextInt(v.length)], const {})));
           return;
         }
-        _elapsed -= count / _fps;
+        _elapsed -= count / req.clip.fps;
         target -= count;
       } else {
         _reachedEnd = true;

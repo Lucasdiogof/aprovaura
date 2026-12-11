@@ -61,6 +61,9 @@ ACTIONS = {
     'comemora_n2': 'The mascot crouches slightly, then jumps up with joy and punches one closed fist straight up above '
                    'its head in victory while the other arm stays low, lands softly with bent knees, and settles back to '
                    'the relaxed starting pose with both arms down.',
+    'farm_entra': 'Keeping the same smile, the mascot slowly bends both elbows and brings both forearms forward '
+                  'toward the viewer, close to the body, opening both hands with palms facing up, and holds that '
+                  'pose calmly. Static camera, the character moves, not the camera.',
     'entrada_lado': 'The mascot walks into the frame from the right side with small bouncy steps, its body facing the '
                     'viewer three-quarters, arms swinging gently, then stops in the center with a tiny settle and '
                     'stands in the relaxed pose. Static camera, the character moves, not the camera.',

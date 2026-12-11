@@ -84,3 +84,16 @@ Documento: [10-FASE6_ANIMACAO_HIBRIDA.md](10-FASE6_ANIMACAO_HIBRIDA.md).
 - **Interação:** laboratório em `lab/index.html` e demo gravada com `demo_interacao.py`.
 
 Revisão em `fase6/revisao/` (vídeos não versionados; o pacote vai em ZIP). Nada integrado ao app.
+
+## Fase 7: refinamento final e validação
+
+Documento: [11-FASE7_REFINAMENTO_E_VALIDACAO.md](11-FASE7_REFINAMENTO_E_VALIDACAO.md).
+
+- Pose A oficial.
+- Sete expressões feitas com os traços originais (`expressions.py`), aplicadas nos clipes sem recortar de novo (`fase7_rostos.sh`, `reface.py`).
+- Entradas terminam no quadro 0 do idle (`settle.py`).
+- Farm por rig em camadas da produção (`farm_rig.py`, 60 fps).
+- Tabela de formatos (`size_compare.py`).
+- Lab Flutter `lib/main_aurudo_e_lab.dart` (clipes via `pack_e.sh`).
+- Lab HTML com controlador robusto em `fase7/revisao/lab/`.
+- Nada integrado ao app; mobile não testado.

@@ -1,0 +1,10 @@
+Laboratório HTML (docs/aurudo-2/fase7/revisao/lab/index.html), Chromium do painel do app, 2026-12-11:
+  troca rápida ×40 (um play a cada 50 ms, clipes sorteados, inclusive farm): atual=idle, vídeos visíveis=1, erros=0 → PASSOU
+  clipe quebrado (src inexistente): erro de mídia 4 detectado, volta ao idle, visíveis=1 → PASSOU
+  entrada lateral na área grande: termina em idle (m2.key=idle, 1 vídeo visível)
+Laboratório Flutter web (lib/main_aurudo_e_lab.dart, build web, 375x812 e desktop):
+  troca rápida ×24 (a cada 60 ms): terminou em idle, sem erro de carga; nenhum quadro preto observado
+  farm entrar → loop contínuo; farm sair → farm-out → idle
+  "pulados" alto no contador: o painel do navegador estava em segundo plano (ticker estrangulado), não medido em aparelho
+flutter analyze lib/features/aurudo_lab lib/main_aurudo_e_lab.dart lib/main_aurudo_lab.dart: No issues found
+Android/iOS: NÃO testado (emulador pertence a outra sessão e o app de laboratório usa o mesmo applicationId do app instalado).

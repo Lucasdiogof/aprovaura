@@ -35,12 +35,31 @@ def visor(fr):
     c = cv2.convexHull(max(cs, key=cv2.contourArea))  # visor é convexo; o casco fecha entalhes de olhos e reflexos
     m = np.zeros((h, w), np.uint8)
     cv2.drawContours(m, [c], -1, 1, -1)
+    c = _complete(fr, m, c)
+    m[:] = 0
+    cv2.drawContours(m, [c], -1, 1, -1)
     (cx, cy), (ax, ay), ang = cv2.fitEllipse(c)
     if ang > 135:  # fitEllipse devolve ângulo em [0,180) e eixos em qualquer ordem; normaliza para perto de 0
         ang -= 180
     elif ang > 45:
         ax, ay, ang = ay, ax, ang - 90
     return m.astype(bool), np.array([cx, cy, ax, ay, ang], np.float64)
+
+
+def _complete(fr, m, c):
+    """O lado direito do visor tem o reflexo azul, claro demais para "escuro": o casco sai cortado e corta o olho
+    direito. Completa espelhando o visor em torno da boca (o rosto é simétrico), só sobre pixels que não são a
+    casca branca do capacete."""
+    ys, xs = np.nonzero(m)
+    f = features(fr, m.astype(bool))
+    fy, fx = np.nonzero(f & (np.arange(m.shape[0])[:, None] > ys.min() + 0.55 * (ys.max() - ys.min())))
+    if len(fx) < 15:
+        return c
+    mx = fx.mean()
+    cols = np.clip(np.round(2 * mx - np.arange(m.shape[1])).astype(int), 0, m.shape[1] - 1)
+    ext = m[:, cols].astype(bool) & (fr.min(2) < 170)
+    cs, _ = cv2.findContours((m.astype(bool) | ext).astype(np.uint8), cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
+    return cv2.convexHull(max(cs, key=cv2.contourArea))
 
 
 def features(fr, m):
@@ -51,8 +70,29 @@ def features(fr, m):
     return inner & (f.max(2) > 75) & (f[..., 0] > 0.6 * f[..., 2])
 
 
+def strokes(fr, m):
+    """features + a ponta azulada dos traços: o filtro de cor a deixa de fora e o visor rastreado sai cortado à
+    direita (o reflexo azul não conta como escuro), então sobrava um pedaço do olho gerado."""
+    f = features(fr, m)
+    zone = cv2.dilate(m.astype(np.uint8), np.ones((31, 31), np.uint8)).astype(bool)
+    # traços são roxo/branco (R alto); o reflexo da borda é azul/ciano (R baixo) e não pode ligar o olho à casca
+    bright = ((fr[..., 0] > 110) & zone).astype(np.uint8)
+    n, lab, st, _ = cv2.connectedComponentsWithStats(bright)
+    # a casca branca do capacete é grande e encosta na borda da zona; olho/boca gerados são manchas fechadas
+    edge = np.unique(lab[zone & ~cv2.erode(zone.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool)])
+    ok = np.zeros(n, bool)
+    ok[1:] = st[1:, 4] < 0.08 * m.sum()
+    ok[edge] = False
+    near = cv2.dilate(f.astype(np.uint8), np.ones((15, 15), np.uint8)).astype(bool)
+    touch = np.unique(lab[near & (lab > 0)])
+    keep = np.zeros(n, bool)
+    keep[touch] = True
+    tip = (ok & keep)[lab]
+    return f | tip
+
+
 def clean(fr, m):
-    feat = cv2.dilate(features(fr, m).astype(np.uint8), np.ones((9, 9), np.uint8))
+    feat = cv2.dilate(strokes(fr, m).astype(np.uint8), np.ones((9, 9), np.uint8))
     return cv2.inpaint(fr, feat, 7, cv2.INPAINT_TELEA), feat.astype(bool)
 
 
@@ -115,6 +155,8 @@ def main():
     ap.add_argument('--blink', default='')
     ap.add_argument('--fps', type=float, default=24)
     ap.add_argument('--debug')
+    ap.add_argument('--face', help='expressões (camadas RGBA de expressions.py, nas coordenadas de --ref) com o '
+                                   'instante em que entram: feliz.png@0,confiante.png@2.1 (troca em 0,2 s)')
     ap.add_argument('--ref', help="'ultimo' (último quadro bom da geração) ou PNG de um quadro decodificado pelo VAE na mesma pose/enquadramento, quando o 1º quadro não mostra o rosto (entrada)")
     a = ap.parse_args()
     v = np.load(a.src)
@@ -156,15 +198,36 @@ def main():
     emis = np.dstack([v[0].astype(np.float32), alpha * vis[0][0]])
     eyes = f0
     eyes = cv2.dilate(eyes.astype(np.uint8), np.ones((15, 15), np.uint8)).astype(bool) & (np.arange(v.shape[1])[:, None] < ref[1] + 0.12 * ref[3])
+    faces = [(0.0, emis, eyes)]
+    if a.face:
+        # a camada já traz o olho direito inteiro: recorta pelo visor dilatado, não pelo visor rastreado (cortado)
+        vm = cv2.dilate(vis[0][0].astype(np.uint8), np.ones((13, 13), np.uint8)).astype(np.float32)
+        faces = []
+        for item in a.face.split(','):
+            path, t0 = item.rsplit('@', 1)
+            fl = cv2.cvtColor(cv2.imread(path, cv2.IMREAD_UNCHANGED), cv2.COLOR_BGRA2RGBA).astype(np.float32)
+            fe = cv2.dilate((fl[..., 3] > 80).astype(np.uint8), np.ones((15, 15), np.uint8)).astype(bool)
+            fe &= np.arange(v.shape[1])[:, None] < ref[1] + 0.12 * ref[3]
+            faces.append((float(t0), np.dstack([fl[..., :3], fl[..., 3] / 255 * vm]), fe))
+        faces.sort(key=lambda x: x[0])
     out = v.copy()
     for i, fr in enumerate(v):
         m, _ = vis[i]
         if m is None:
             continue
-        cf, _ = clean(fr, m)
-        face = warp_face(emis, eyes, ref, P[i], yaw[i], blink_amount(i / a.fps, times))
+        cf, _ch = clean(fr, m)
+        _ch = _ch.astype(np.uint8)
+        t = (i - (1 if a.ref else 0)) / a.fps
+        b = blink_amount(t, times)
+        k = max(j for j, f in enumerate(faces) if f[0] <= t or j == 0)
+        face = warp_face(faces[k][1], faces[k][2], ref, P[i], yaw[i], b)
+        w = min(1.0, (t - faces[k][0]) / 0.2) if k > 0 else 1.0
+        if w < 1:  # troca de expressão: mistura curta com a anterior
+            face = w * face + (1 - w) * warp_face(faces[k - 1][1], faces[k - 1][2], ref, P[i], yaw[i], b)
         # o reflexo azul na borda do visor fica fora da região escura: o rosto pode passar um pouco por cima dele
         mv = cv2.dilate(m.astype(np.uint8), np.ones((13, 13), np.uint8))
+        if a.face:  # a limpeza agora alcança a ponta do olho direito: a área trocada precisa cobri-la
+            mv = np.maximum(mv, cv2.dilate(_ch, np.ones((3, 3), np.uint8)))
         inner = cv2.GaussianBlur(mv.astype(np.float32), (9, 9), 0)
         al = (face[..., 3] * inner)[..., None]
         res = cf.astype(np.float32) * (1 - al) + face[..., :3] * al
