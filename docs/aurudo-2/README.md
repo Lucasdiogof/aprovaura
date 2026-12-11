@@ -66,3 +66,7 @@ Documento: [07-D3_IMAGE_TO_3D_E_MODELO_MESTRE.md](07-D3_IMAGE_TO_3D_E_MODELO_MES
 ## Fase 4: D4, direção de arte
 
 Documento: [08-D4_DIRECAO_DE_ARTE.md](08-D4_DIRECAO_DE_ARTE.md). Quatro propostas estilizadas sobre a D2 (Soft Cartoon, Toy Premium, Cartoon Expressivo, Original Refinado), comparativos em `d4/` e demo curta em `videos/d4-idle-aceno-60fps.mp4`. Nenhuma versão escolhida ainda.
+
+## Fase 5: animar a arte original (E1, E2, E3)
+
+Documento: [09-FASE5_ARTE_ORIGINAL_E_ANIMACAO.md](09-FASE5_ARTE_ORIGINAL_E_ANIMACAO.md). O E1 é um rig 2.5D com malha deformável sobre o master 1254 (`tool/aurudo2/e/e1_rig.py`, 60 fps nativos). O E2 é image-to-video local com Wan 2.2 TI2V-5B (Apache-2.0), ancorado no 1º e no último quadro (`e2_wan_i2v.py`, 24 fps nativos), com alfa por `e2_matte.py`. Galeria dos originais em `fase5/originais-*.png`; clipes e comparativos em `fase5/revisao/` (não versionados). Nada integrado ao app.
