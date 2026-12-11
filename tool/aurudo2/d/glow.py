@@ -49,7 +49,9 @@ scale.blend_type = 'MULTIPLY'
 scale.clamp_result = False
 scale.inputs['Factor'].default_value = 1.0
 L.new(halo, scale.inputs[6])
-scale.inputs[7].default_value = (0.26, 0.22, 0.38, 1)
+import os  # noqa: E402
+_g = float(os.environ.get('AURUDO_GLOW', sc.get('aurudo_glow', 1)))  # intensidade do halo (a D4 grava a sua no .blend)
+scale.inputs[7].default_value = (0.26 * _g, 0.22 * _g, 0.38 * _g, 1)
 glow = scale.outputs[2]
 
 sep_g = n.new('CompositorNodeSeparateColor')

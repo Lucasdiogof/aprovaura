@@ -62,3 +62,7 @@ Documento: [06-D2_FIDELIDADE_VISUAL.md](06-D2_FIDELIDADE_VISUAL.md). Gerar: `ble
 ## Fase 3: image-to-3D, D3 e modelo mestre
 
 Documento: [07-D3_IMAGE_TO_3D_E_MODELO_MESTRE.md](07-D3_IMAGE_TO_3D_E_MODELO_MESTRE.md). Comparação de vistas: `vistas/original-D-D2-D3.png` (e `-escuro`), malhas da IA em `vistas/malhas-ia.png`, biblioteca de poses em `poses/`. Lab: comparação A × C × D × D2 × D3 e aba "Personagem" (um modelo por vez, grande ou no tamanho do app, fundo claro/escuro). Player H.264 alfa: `tool/aurudo2/player/stacked_player.html`.
+
+## Fase 4: D4, direção de arte
+
+Documento: [08-D4_DIRECAO_DE_ARTE.md](08-D4_DIRECAO_DE_ARTE.md). Quatro propostas estilizadas sobre a D2 (Soft Cartoon, Toy Premium, Cartoon Expressivo, Original Refinado), comparativos em `d4/` e demo curta em `videos/d4-idle-aceno-60fps.mp4`. Nenhuma versão escolhida ainda.
