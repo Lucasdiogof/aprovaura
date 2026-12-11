@@ -4,7 +4,7 @@ import 'dart:ui' show FramePhase, FrameTiming;
 import 'package:flutter/scheduler.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:aura/features/aurudo_lab/aurudo_character_view.dart';
-import 'package:aura/features/aurudo_lab/aurudo_clip_player.dart';
+import 'package:aura/features/aurudo_character/presentation/aurudo_clip_player.dart';
 import 'package:aura/features/aurudo_lab/aurudo_interaction_demo.dart';
 import 'package:aura/features/aurudo_reaction/domain/entities/aurudo_reaction_type.dart';
 import 'package:aura/features/aurudo_reaction/presentation/aurudo_farm_hands_animation.dart';

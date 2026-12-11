@@ -91,8 +91,11 @@ def strokes(fr, m):
     return f | tip
 
 
+CLEAN_GROW = 9  # --grow: arte com brilho mais largo em volta dos traços (farm) pede mais
+
+
 def clean(fr, m):
-    feat = cv2.dilate(strokes(fr, m).astype(np.uint8), np.ones((9, 9), np.uint8))
+    feat = cv2.dilate(strokes(fr, m).astype(np.uint8), np.ones((CLEAN_GROW, CLEAN_GROW), np.uint8))
     return cv2.inpaint(fr, feat, 7, cv2.INPAINT_TELEA), feat.astype(bool)
 
 
@@ -155,10 +158,13 @@ def main():
     ap.add_argument('--blink', default='')
     ap.add_argument('--fps', type=float, default=24)
     ap.add_argument('--debug')
+    ap.add_argument('--grow', type=int, default=9, help='dilatação (px) da limpeza dos traços antigos')
     ap.add_argument('--face', help='expressões (camadas RGBA de expressions.py, nas coordenadas de --ref) com o '
                                    'instante em que entram: feliz.png@0,confiante.png@2.1 (troca em 0,2 s)')
     ap.add_argument('--ref', help="'ultimo' (último quadro bom da geração) ou PNG de um quadro decodificado pelo VAE na mesma pose/enquadramento, quando o 1º quadro não mostra o rosto (entrada)")
     a = ap.parse_args()
+    global CLEAN_GROW
+    CLEAN_GROW = a.grow
     v = np.load(a.src)
     if a.ref:  # entra como quadro 0 só para servir de referência e sai no fim
         # o último quadro passou pelo mesmo VAE que os demais; a arte limpa rastreia o visor diferente (olhos o partem)

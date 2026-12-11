@@ -1,5 +1,5 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:aura/features/aurudo_lab/aurudo_clip_player.dart';
+import 'package:aura/features/aurudo_character/presentation/aurudo_clip_player.dart';
 import 'package:aura/shared/widgets/aura/aurudo_illustration.dart';
 
 /// Um personagem por vez, grande ou no tamanho real do app, para avaliar o modelo.

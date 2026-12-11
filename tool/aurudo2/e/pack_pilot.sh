@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# Fase 8: assets do piloto (lib/assets/mascot/aurudo2_pilot/, não versionados).
+#   <px>/<clipe>.mp4  H.264 com alfa empilhado (cor em cima, máscara embaixo), 360 e 480 px, sem áudio
+#   <clipe>.webp      WebP animado 360 px (fallback e web)
+#   still.webp        quadro 0 do idle, 480 px (último recurso)
+# Fora da máscara a cor vira preto (o RGB lixo dos pixels transparentes custava bitrate); na
+# borda semitransparente a cor fica sem pré-multiplicar, porque o player multiplica pela máscara.
+# Uso: pack_pilot.sh <rascunho_f6> <rascunho_f7> <rascunho_f8>
+set -euo pipefail
+F6="$1"; F7="$2"; F8="$3"
+OUT="$(cd "$(dirname "$0")/../../.." && pwd)/lib/assets/mascot/aurudo2_pilot"
+mkdir -p "$OUT/360" "$OUT/480"
+pack() { name=$1; src=$2; fps=$3
+  for px in 360 480; do
+    ffmpeg -v error -y -framerate "$fps" -i "$src/%04d.png" -filter_complex \
+      "[0:v]scale=$px:$px:flags=area,format=rgba,split=3[c][m][k];[c]format=rgb24,split[rgb][z];[z]lutrgb=r=0:g=0:b=0[black];[k]alphaextract,lut=c0='if(gt(val,0),255,0)',format=rgb24[bin];[black][rgb][bin]maskedmerge[col];[m]alphaextract,format=gray,format=rgb24[mask];[col][mask]vstack,format=yuv420p" \
+      -an -c:v libx264 -profile:v main -crf 23 -preset slow -movflags +faststart "$OUT/$px/$name.mp4"
+  done
+  ffmpeg -v error -y -framerate "$fps" -i "$src/%04d.png" -vf "scale=360:360:flags=area" \
+    -c:v libwebp_anim -lossless 0 -quality 75 -loop 0 -pix_fmt yuva420p "$OUT/$name.webp"
+  echo "$name ok"; }
+pack idle "$F6/e1n_idle" 60
+pack idle_e2 "$F6/rgba_idle" 24
+pack greet "$F7/rgba_e2-aceno-expressoes" 24
+pack correct "$F6/e1n_acerto" 60
+pack comfort "$F8/rgba_acolhe" 24
+pack celebrate "$F7/rgba_e2-comemora-empolgado" 24
+pack farm_in "$F8/farmc/farm-in" 60
+pack farm_loop "$F8/farmc/farm-loop" 60
+pack farm_out "$F8/farmc/farm-out" 60
+pack entrance_side "$F7/rgba_lateral_fim" 24
+pack entrance_bottom "$F7/rgba_baixo_fim" 24
+ffmpeg -v error -y -i "$F6/e1n_idle/0000.png" -vf "scale=480:480:flags=area" -c:v libwebp -quality 85 "$OUT/still.webp"
+printf '*\n!.gitignore\n!360/\n!480/\n' > "$OUT/.gitignore"
+for d in "$OUT/360" "$OUT/480"; do printf '*\n!.gitignore\n' > "$d/.gitignore"; done

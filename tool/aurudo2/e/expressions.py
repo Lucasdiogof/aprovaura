@@ -26,11 +26,13 @@ BASE = os.path.join(HERE, 'refs', 'rosto_base_640.png')
 EXPR = {
     'feliz': {},
     'empolgado': {'olho_e': (1.12, 1.2, 0, -2, -4), 'olho_d': (1.12, 1.2, 0, 2, -4), 'boca': (1.25, 1.7, 0, 0, 2)},
-    'compreensivo': {'olho_e': (0.95, 0.7, -12, 0, 2), 'olho_d': (0.95, 0.7, 12, 0, 2), 'boca': (0.7, 0.6, 0, 0, 0)},
-    'pensativo': {'olho_e': (0.9, 0.55, 0, 7, -5), 'olho_d': (0.95, 0.8, 0, 7, -6), 'boca': (0.6, 0.45, -6, 12, 2)},
+    # fase 8: compreensivo e pensativo se diferenciam do feliz pela inclinação e pela assimetria, que ainda se
+    # leem a 96–140 dp; a curva do sorriso fica mais rasa
+    'compreensivo': {'olho_e': (0.92, 0.6, 18, 2, 4), 'olho_d': (0.92, 0.6, -18, -2, 4), 'boca': (0.85, 0.5, 0, 0, 2)},
+    'pensativo': {'olho_e': (0.95, 0.28, -6, 12, -4), 'olho_d': (0.9, 0.75, 10, 12, -9), 'boca': (0.62, 0.35, -14, 16, 4)},
     'confiante': {'olho_e': (1.0, 0.5, 4, 0, 3), 'olho_d': (1.0, 0.5, -4, 0, 3), 'boca': (0.9, 0.8, -9, 4, 0)},
-    'surpreso': {'olho_e': (0.42, 0.5, 0, 0, -2, 'anel'), 'olho_d': (0.42, 0.5, 0, 0, -2, 'anel'),
-                 'boca': (0.22, 0.5, 0, 0, 3, 'anel')},
+    'surpreso': {'olho_e': (0.46, 0.5, 0, 0, -2, 'anel'), 'olho_d': (0.46, 0.5, 0, 0, -2, 'anel'),
+                 'boca': (0.2, 0.45, 0, 0, 4, 'anel')},
     'piscando': {'olho_d': (0.95, 0.22, 0, 0, 3)},
 }
 
@@ -78,7 +80,8 @@ def build(fr, spec):
             ax = int((xs.max() - xs.min()) * sx / 2)
             cv2.ellipse(ring, (int(cx + dx), int(cy + dy)), (ax, int(ax * sy / sx * 1.1)), 0, 0, 360, 1.0, thick,
                         cv2.LINE_AA)
-            a = cv2.GaussianBlur(cv2.dilate(ring, np.ones((5, 5), np.uint8)), (9, 9), 0)
+            # fase 8: anel nítido (sem a dilatação extra) + brilho suave por fora, como os traços originais
+            a = np.maximum(ring, cv2.GaussianBlur(ring, (0, 0), 3) * 0.6)
             moved = np.dstack([np.broadcast_to(col, (h, w, 3)), a]).astype(np.float32)
         else:
             M = cv2.getRotationMatrix2D((cx, cy), rot, 1.0) @ np.array([[sx, 0, cx * (1 - sx)],
@@ -94,7 +97,8 @@ def build(fr, spec):
 def main():
     out = sys.argv[1]
     os.makedirs(out, exist_ok=True)
-    fr = cv2.cvtColor(cv2.imread(BASE), cv2.COLOR_BGR2RGB)
+    # 2º argumento opcional: outro quadro-base (ex.: o farm, cuja arte tem o rosto em outra escala)
+    fr = cv2.cvtColor(cv2.imread(sys.argv[2] if len(sys.argv) > 2 else BASE), cv2.COLOR_BGR2RGB)
     m, p = visor(fr)
     base, _ = clean(fr, m)  # o mesmo visor limpo que o face_lock usa nos clipes
     tiles = []

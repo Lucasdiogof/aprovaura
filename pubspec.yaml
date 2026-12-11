@@ -64,6 +64,8 @@ dependencies:
   flutter_svg: ^2.5.1
   play_install_referrer: ^0.6.0
   http: ^1.6.0
+  video_player: ^2.14.1
+  flutter_shaders: ^0.1.5
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -108,6 +110,7 @@ flutter:
   # the material Icons class.
   uses-material-design: true
 
+
   assets:
     # Only the in-product marks are bundled; aprovaura_app_icon_1024.png and
     # aprovaura_adaptive_foreground.png are build-time sources for the launcher
@@ -132,6 +135,9 @@ flutter:
     - lib/assets/mascot/aurudo2_d2/
     - lib/assets/mascot/aurudo2_d3/
     - lib/assets/mascot/aurudo2_e/
+    - lib/assets/mascot/aurudo2_pilot/
+    - lib/assets/mascot/aurudo2_pilot/360/
+    - lib/assets/mascot/aurudo2_pilot/480/
     - lib/assets/maps/
 
   # An image asset can refer to one or more resolution-specific "variants", see

@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:math';
 
 import 'package:material_ui/material_ui.dart';
-import 'package:aura/features/aurudo_lab/aurudo_clip_player.dart';
+import 'package:aura/features/aurudo_character/presentation/aurudo_clip_player.dart';
 
 /// Clipes da proposta E (fase 7): E1 a 60 fps, E2 (Wan) a 24 fps, farm por rig em camadas.
 /// WebP gerados por tool/aurudo2/e/pack_e.sh em lib/assets/mascot/aurudo2_e/ (não versionados).

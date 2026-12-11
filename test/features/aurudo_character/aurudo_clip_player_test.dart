@@ -2,7 +2,7 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:aura/features/aurudo_lab/aurudo_clip_player.dart';
+import 'package:aura/features/aurudo_character/presentation/aurudo_clip_player.dart';
 
 void main() {
   // Os WebP não são versionados (gerar com tool/aurudo2/pack.py).

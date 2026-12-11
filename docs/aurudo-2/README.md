@@ -97,3 +97,15 @@ Documento: [11-FASE7_REFINAMENTO_E_VALIDACAO.md](11-FASE7_REFINAMENTO_E_VALIDACA
 - Lab Flutter `lib/main_aurudo_e_lab.dart` (clipes via `pack_e.sh`).
 - Lab HTML com controlador robusto em `fase7/revisao/lab/`.
 - Nada integrado ao app; mobile não testado.
+
+## Fase 8: player definitivo e piloto de interação
+
+[12-FASE8_PLAYER_E_PILOTO.md](12-FASE8_PLAYER_E_PILOTO.md)
+
+- **Player:** H.264 com alfa empilhado no Flutter (`video_player` + `AnimatedSampler`/`toImageSync` + composição `dstIn`, sem cópia para a CPU), com fallback WebP → estática → vazio.
+- **Arquitetura:** `lib/features/aurudo_character/`.
+- **Laboratório Android isolado:** `--android-project-arg aurudoLab=true`.
+- **Cenas:** Recepção, Questões e Conquista.
+- **Auditoria do controller:** com testes.
+- **Refinamentos:** farm e expressões.
+- **Medições:** só em emulador; aparelho real pendente.

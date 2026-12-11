@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
-import 'package:aura/features/aurudo_lab/aurudo_clip_player.dart';
+import 'package:aura/features/aurudo_character/presentation/aurudo_clip_player.dart';
 
 /// Como o Aurudo entra em cena.
 enum AurudoEntrance { below, side, surprise }

@@ -24,7 +24,7 @@ ART_W, ART_H = 822, 800
 SHOULDER, SLEEVE_END, HAND_O = (541, 447), (587, 548), (653.5, 428)
 SQUASH = .64
 LOW = dict(th=4.0, f=.97, lift=4.0, ha=176.0, hs=1.06)
-HIGH = dict(th=7.0, f=.9, lift=50.0, ha=172.0, hs=1.1)
+HIGH = dict(th=7.0, f=.9, lift=62.0, ha=172.0, hs=1.1)  # fase 8: alternância mais alta (era 50)
 PERIOD, RIGHT_OFF, FPS = .9, .45, 60
 AXIS = math.atan2(SLEEVE_END[1] - SHOULDER[1], SLEEVE_END[0] - SHOULDER[0])
 
@@ -42,8 +42,11 @@ def S(x, y):
     return np.diag([x, y, 1.0])
 
 
-def arm_pose(r):
+def arm_pose(r, v=0.0):
+    """r: altura do braço (0..1); v: velocidade normalizada (-1..1). Fase 8: o pulso atrasa um pouco em relação
+    ao antebraço (subindo, os dedos ficam para trás; descendo, sobem), em vez de girar junto com ele."""
     lerp = {k: LOW[k] + (HIGH[k] - LOW[k]) * r for k in LOW}
+    lerp['ha'] += 4.0 * v
     vx, vy = (SLEEVE_END[0] - SHOULDER[0]) * lerp['f'], (SLEEVE_END[1] - SHOULDER[1]) * lerp['f']
     a = math.radians(lerp['th'])
     end = (SHOULDER[0] + math.cos(a) * vx - math.sin(a) * vy, SHOULDER[1] + math.sin(a) * vx + math.cos(a) * vy)
@@ -51,6 +54,12 @@ def arm_pose(r):
     wrist = (end[0] - 4 * r, end[1] - 10 - lerp['lift'])
     hand = T(*wrist) @ R(math.radians(lerp['ha'])) @ S(lerp['hs'], lerp['hs'] * SQUASH) @ T(-HAND_O[0], -HAND_O[1])
     return sleeve, hand
+
+
+def speed(t, right):
+    """Derivada de raise_ normalizada para -1..1."""
+    tt = t - (RIGHT_OFF if right else 0)
+    return 0.0 if tt < 0 else math.sin(2 * math.pi * tt / PERIOD)
 
 
 def raise_(t, right, out=False):
@@ -89,14 +98,14 @@ class Rig:
         return cv2.warpAffine(im, (self.G @ M)[:2], (self.size, self.size), flags=cv2.INTER_LINEAR,
                               borderMode=cv2.BORDER_CONSTANT, borderValue=0)
 
-    def frame(self, rl, rr):
+    def frame(self, rl, rr, vl=0.0, vr=0.0):
         lean = rr - rl
         c = (ART_W / 2, 400)
         whole = T(c[0] + .6 * lean * 4.19, c[1] - 1.6 * max(rl, rr) * 4.19) @ R(math.radians(.9 * lean)) @ T(-c[0], -c[1])
         out = self.warp(self.L[0], whole)
         mirror = T(824, 0) @ S(-1, 1)
-        for right, r in ((False, rl), (True, rr)):
-            sl, hd = arm_pose(r)
+        for right, r, v in ((False, rl, vl), (True, rr, vr)):
+            sl, hd = arm_pose(r, v)
             m = whole if right else whole @ mirror
             parts = [(self.warp(self.L[1], m @ sl), 1)]
             hand = self.warp(self.L[2], m @ hd)
@@ -104,6 +113,9 @@ class Rig:
             # sombra da palma, para cima e para trás (como no app): lê como mão em concha
             sh = self.warp(np.maximum(self.L[2], self.L[3]), m @ hd @ T(0, -24))[..., 3]
             sh = cv2.GaussianBlur(sh, (0, 0), 10 * self.G[0, 0]) * .45
+            # fase 8: sombra de contato embaixo da mão, sobre o moletom: separa as duas palmas em 96–140 dp
+            under = self.warp(np.maximum(self.L[2], self.L[3]), m @ hd @ T(0, 14))[..., 3]
+            sh = np.maximum(sh, cv2.GaussianBlur(under, (0, 0), 5 * self.G[0, 0]) * .38)
             shadow = np.dstack([sh * 0x2E / 255, sh * 0x10 / 255, sh * 0x65 / 255, sh]).astype(np.float32)
             for layer in (parts[0][0], shadow, hand, cuff):
                 out = layer + out * (1 - layer[..., 3:])
@@ -117,18 +129,21 @@ def main():
     base = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'refs', 'neutro_A_660.png')
     rig = Rig(size, base)
     n = round(PERIOD * FPS)
-    clips = {'farm-in': [(raise_(i / FPS, False), raise_(i / FPS, True)) for i in range(n)],
-             'farm-loop': [(raise_(PERIOD + i / FPS, False), raise_(PERIOD + i / FPS, True)) for i in range(n)],
-             'farm-out': [(0.0, raise_(2 * PERIOD + i / FPS, True)) for i in range(n // 2 + 1)]}
+    def pose(t, left_on=True):
+        return (raise_(t, False) if left_on else 0.0, raise_(t, True), speed(t, False) if left_on else 0.0,
+                speed(t, True))
+
+    clips = {'farm-in': [pose(i / FPS) for i in range(n)],
+             'farm-loop': [pose(PERIOD + i / FPS) for i in range(n)],
+             'farm-out': [pose(2 * PERIOD + i / FPS, False) for i in range(n // 2 + 1)]}
     # loop exato: o quadro seguinte ao último é o primeiro
-    nxt = (raise_(2 * PERIOD, False), raise_(2 * PERIOD, True))
-    assert np.allclose(nxt, clips['farm-loop'][0]), nxt
-    assert clips['farm-out'][-1] == (0.0, 0.0) and clips['farm-in'][0] == (0.0, 0.0)
+    assert np.allclose(pose(2 * PERIOD), clips['farm-loop'][0])
+    assert np.allclose(clips['farm-out'][-1][:2], 0) and np.allclose(clips['farm-in'][0][:2], 0)
     for name, poses in clips.items():
         d = os.path.join(out, name)
         os.makedirs(d, exist_ok=True)
-        for i, (rl, rr) in enumerate(poses):
-            Image.fromarray(rig.frame(rl, rr)).save(f'{d}/{i:04d}.png')
+        for i, p in enumerate(poses):
+            Image.fromarray(rig.frame(*p)).save(f'{d}/{i:04d}.png')
     Image.fromarray(rig.frame(0, 0)).save(os.path.join(out, 'farm-baixo.png'))
     print({k: len(v) for k, v in clips.items()})
 

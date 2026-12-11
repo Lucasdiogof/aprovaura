@@ -53,6 +53,15 @@ android {
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName
+        manifestPlaceholders["appLabel"] = "AprovAura"
+        manifestPlaceholders["oauthScheme"] = "com.lucasdiogof.aprovaura"
+        // Laboratório do Aurudo: `--android-project-arg aurudoLab=true` instala ao lado do app
+        // (outro applicationId, outro nome, sem capturar o retorno do login). Sem a flag nada muda.
+        if (project.hasProperty("aurudoLab")) {
+            applicationIdSuffix = ".aurudolab"
+            manifestPlaceholders["appLabel"] = "Aurudo Lab"
+            manifestPlaceholders["oauthScheme"] = "com.lucasdiogof.aprovaura.aurudolab"
+        }
     }
 
     signingConfigs {

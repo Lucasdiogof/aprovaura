@@ -17,7 +17,16 @@ class AurudoClip {
     this.set = 'aurudo2',
     this.rest = const Rect.fromLTRB(0.032, 0.135, 0.948, 0.985),
     this.fps = 60,
+    this.exit,
+    this.cut = false,
   });
+
+  /// Clipe que leva esta pose de volta ao repouso (farm → farm-out). Quem interrompe
+  /// este clipe com outro de fora da mesma família passa por ele antes.
+  final AurudoClip? exit;
+
+  /// Entra com corte seco (entradas partem do palco vazio; um crossfade mostraria dois corpos).
+  final bool cut;
 
   final String name;
   final bool loop;
@@ -33,6 +42,9 @@ class AurudoClip {
   final Rect rest;
 
   String get asset => 'lib/assets/mascot/$set/$name.webp';
+
+  /// H.264 com alfa empilhado (cor em cima, máscara embaixo) na resolução [px].
+  String videoAsset(int px) => 'lib/assets/mascot/$set/$px/$name.mp4';
 
   @override
   bool operator ==(Object other) =>
@@ -122,9 +134,11 @@ class AurudoDClip {
   ];
 }
 
-/// Comandos para um [AurudoClipPlayer]: fila de clipes, velocidade, pausa e cues.
+/// Comandos para os players do Aurudo ([AurudoClipPlayer] em WebP, `AurudoVideoPlayer` em H.264):
+/// fila de clipes, velocidade, pausa e cues. É o estado compartilhado: os players só executam.
 ///
-/// Quando a fila acaba e o último clipe não é loop, volta para [restClip].
+/// Quando a fila acaba e o último clipe não é loop, volta para [restClip]. Interromper um clipe
+/// que tem [AurudoClip.exit] (farm) com um clipe de outra família passa pelo clipe de saída antes.
 class AurudoClipController extends ChangeNotifier {
   AurudoClipController({
     this.restClip = AurudoClip.idle,
@@ -135,7 +149,7 @@ class AurudoClipController extends ChangeNotifier {
 
   /// Sorteadas entre loops de [restClip]; vazia para um idle que já varia sozinho.
   final List<AurudoClip> idleVariations;
-  final List<_Request> _queue = [];
+  final List<AurudoRequest> _queue = [];
   double speed = 1;
   bool paused = false;
 
@@ -143,16 +157,26 @@ class AurudoClipController extends ChangeNotifier {
   bool repeat = false;
   Duration crossfade = const Duration(milliseconds: 100);
 
+  AurudoClip? _current;
+
+  /// Clipe visível agora (informado pelo player quando o primeiro quadro aparece).
+  AurudoClip? get current => _current;
+
   /// Toca [clip] agora, interrompendo o atual; [then] entra na fila depois dele.
   void play(
     AurudoClip clip, {
     List<AurudoClip> then = const [],
     Map<double, VoidCallback> cues = const {},
   }) {
+    final exit = _current?.exit;
+    final leaving = exit != null && clip != exit && clip.exit != exit;
     _queue
       ..clear()
-      ..add(_Request(clip, cues))
-      ..addAll(then.map((c) => _Request(c, const {})));
+      ..addAll([
+        if (leaving) AurudoRequest(exit, const {}),
+        AurudoRequest(clip, cues),
+        ...then.map((c) => AurudoRequest(c, const {})),
+      ]);
     notifyListeners();
   }
 
@@ -166,11 +190,19 @@ class AurudoClipController extends ChangeNotifier {
     notifyListeners();
   }
 
-  _Request? _take() => _queue.isEmpty ? null : _queue.removeAt(0);
+  /// Próximo pedido da fila (uso dos players).
+  AurudoRequest? take() => _queue.isEmpty ? null : _queue.removeAt(0);
+
+  /// O que tocar quando [finished] (não loop) termina (uso dos players).
+  AurudoRequest afterEnd(AurudoRequest finished) =>
+      take() ?? (repeat ? finished : AurudoRequest(restClip, const {}));
+
+  /// O player avisa qual clipe ficou visível (uso dos players).
+  void markShown(AurudoClip clip) => _current = clip;
 }
 
-class _Request {
-  const _Request(this.clip, this.cues);
+class AurudoRequest {
+  const AurudoRequest(this.clip, this.cues);
   final AurudoClip clip;
   final Map<double, VoidCallback> cues;
 }
@@ -181,51 +213,142 @@ class AurudoPlayerStats {
   int framesSkipped = 0;
   int decodeMicros = 0;
   int decodes = 0;
+  int failures = 0;
   String clip = '';
   String lastError = '';
+
+  /// Do pedido ao primeiro quadro visível, por clipe tocado (ms).
+  final List<double> firstFrameMs = [];
 
   double get avgDecodeMs => decodes == 0 ? 0 : decodeMicros / decodes / 1000;
 }
 
+/// Bytes dos clipes WebP com limite de memória (LRU por tamanho). Uma carga que falhou sai do
+/// cache, para a próxima tentativa ler de novo.
+class AurudoBytesCache {
+  AurudoBytesCache({
+    this.maxBytes = 24 << 20,
+    Future<ByteData> Function(String)? load,
+  }) : _load = load ?? rootBundle.load;
+
+  static final shared = AurudoBytesCache();
+
+  final int maxBytes;
+  final Future<ByteData> Function(String) _load;
+  final _entries = <String, Future<Uint8List>>{};
+  final _sizes = <String, int>{};
+
+  int get totalBytes => _sizes.values.fold(0, (a, b) => a + b);
+  int get length => _entries.length;
+
+  Future<Uint8List> get(String asset) {
+    final hit = _entries.remove(asset);
+    if (hit != null) {
+      return _entries[asset] = hit; // vai para o fim: mais recente
+    }
+    late final Future<Uint8List> f;
+    f = _entries[asset] = _load(asset).then(
+      (d) {
+        final bytes = d.buffer.asUint8List(d.offsetInBytes, d.lengthInBytes);
+        if (_entries[asset] == f) {
+          _sizes[asset] = bytes.length;
+          _evict(keep: asset);
+        }
+        return bytes;
+      },
+      onError: (Object e, StackTrace st) {
+        if (_entries[asset] == f) _entries.remove(asset);
+        Error.throwWithStackTrace(e, st);
+      },
+    );
+    return f;
+  }
+
+  void _evict({required String keep}) {
+    while (totalBytes > maxBytes) {
+      final oldest = _entries.keys.firstWhere(
+        (k) => k != keep && _sizes.containsKey(k),
+        orElse: () => keep,
+      );
+      if (oldest == keep) return;
+      _entries.remove(oldest);
+      _sizes.remove(oldest);
+    }
+  }
+
+  void clear() {
+    _entries.clear();
+    _sizes.clear();
+  }
+}
+
+/// Carrega os bytes dos clipes antes do primeiro uso (preload).
+Future<void> precacheAurudoClips([List<AurudoClip> clips = AurudoClip.all]) =>
+    Future.wait(
+      clips.map((c) => AurudoBytesCache.shared.get(c.asset)),
+    ).then((_) {}, onError: (Object _) {});
+
+/// Recursos nativos vivos (laboratório e testes de descarte).
+abstract final class AurudoLiveResources {
+  static int webpSources = 0;
+  static int videoControllers = 0;
+}
+
+/// Codec e o que ele usa: buffer e descriptor vivem exatamente enquanto o codec vive (na web o
+/// decodificador do navegador lê os bytes na primeira decodificação, então não saem antes).
+class _Source {
+  _Source(this.buffer, this.descriptor, this.codec) {
+    AurudoLiveResources.webpSources++;
+  }
+  final ui.ImmutableBuffer buffer;
+  final ui.ImageDescriptor descriptor;
+  final ui.Codec codec;
+  bool _disposed = false;
+
+  void dispose() {
+    if (_disposed) return;
+    _disposed = true;
+    AurudoLiveResources.webpSources--;
+    codec.dispose();
+    descriptor.dispose();
+    buffer.dispose();
+  }
+}
+
 /// Player de clipes com decodificação sequencial (um quadro em memória por vez,
 /// mais o quadro do fade). Respeita [TickerMode] e o "reduzir movimento".
+///
+/// Falha de um clipe volta ao repouso; falha do próprio repouso mostra [fallback]
+/// e avisa [onFailure]: o mascote nunca trava a tela.
 class AurudoClipPlayer extends StatefulWidget {
   const AurudoClipPlayer({
     required this.controller,
     this.size = 200,
     this.stats,
+    this.cache,
+    this.fallback,
+    this.onFailure,
     super.key,
   });
 
   final AurudoClipController controller;
   final double size;
   final AurudoPlayerStats? stats;
+  final AurudoBytesCache? cache;
+  final Widget? fallback;
+  final ValueChanged<Object>? onFailure;
 
   @override
   State<AurudoClipPlayer> createState() => _AurudoClipPlayerState();
 }
-
-final Map<String, Future<Uint8List>> _bytesCache = {};
-
-/// Carrega os bytes dos clipes antes do primeiro uso (preload).
-Future<void> precacheAurudoClips([List<AurudoClip> clips = AurudoClip.all]) =>
-    Future.wait(clips.map((c) => _bytes(c.asset)))
-        .then((_) {}, onError: (Object _) {});
-
-// Guarda os bytes e cria um ImmutableBuffer por reprodução: na web o decodificador
-// do navegador pode desanexar o buffer, então ele não pode ser reaproveitado.
-Future<Uint8List> _bytes(String asset) => _bytesCache.putIfAbsent(
-  asset,
-  () async => (await rootBundle.load(asset)).buffer.asUint8List(),
-);
 
 class _AurudoClipPlayerState extends State<AurudoClipPlayer>
     with SingleTickerProviderStateMixin {
   late final Ticker _ticker = createTicker(_onTick);
   Duration _last = Duration.zero;
 
-  ui.Codec? _codec;
-  _Request? _req;
+  _Source? _src;
+  AurudoRequest? _req;
   int _token = 0;
   double _elapsed = 0;
   int _shown = -1;
@@ -237,6 +360,8 @@ class _AurudoClipPlayerState extends State<AurudoClipPlayer>
   Duration _fadeDuration = const Duration(milliseconds: 100);
   int _starting = 0;
   final Set<double> _firedCues = {};
+  bool _started = false;
+  bool _failed = false;
 
   ui.Image? _image;
   ui.Image? _fadeFrom;
@@ -245,18 +370,24 @@ class _AurudoClipPlayerState extends State<AurudoClipPlayer>
   bool _reduceMotion = false;
 
   AurudoPlayerStats? get _stats => widget.stats;
+  AurudoBytesCache get _cache => widget.cache ?? AurudoBytesCache.shared;
 
   @override
   void initState() {
     super.initState();
     widget.controller.addListener(_onCommand);
-    _start(_Request(widget.controller.restClip, const {}));
   }
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    _reduceMotion = MediaQuery.disableAnimationsOf(context);
+    _reduceMotion = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+    if (_reduceMotion) _ticker.stop();
+    // O primeiro clipe só começa aqui, já sabendo se o movimento está reduzido.
+    if (!_started) {
+      _started = true;
+      _start(AurudoRequest(widget.controller.restClip, const {}));
+    }
   }
 
   @override
@@ -269,44 +400,78 @@ class _AurudoClipPlayerState extends State<AurudoClipPlayer>
   }
 
   void _onCommand() {
-    final next = widget.controller._take();
-    if (next != null) _start(next);
-    if (widget.controller.paused) _last = Duration.zero;
+    final c = widget.controller;
+    if (c.paused) _last = Duration.zero;
+    final next = c.take();
+    if (next == null) return;
+    if (_reduceMotion) {
+      // Movimento reduzido: fica no quadro de repouso, mas a lógica do app que espera cues segue.
+      for (final cue in next.cues.values) {
+        cue();
+      }
+      while (c.take() != null) {}
+      return;
+    }
+    _start(next);
   }
 
-  Future<void> _start(_Request req) async {
+  Future<void> _start(AurudoRequest req) async {
     final token = ++_token;
+    final asked = Stopwatch()..start();
     _starting++;
     try {
       await _swapIn(req, token);
+      if (token == _token && mounted) {
+        _stats?.firstFrameMs.add(asked.elapsedMicroseconds / 1000);
+      }
     } catch (e) {
-      // Os WebP não são versionados: gerar com tool/aurudo2/pack.py (ver docs/aurudo-2/README.md).
-      _stats?.lastError = 'clipe ${req.clip.name} indisponível: $e';
-      if (mounted) setState(() {});
+      if (!mounted) return;
+      _stats
+        ?..lastError = 'clipe ${req.clip.name} indisponível: $e'
+        ..failures += 1;
+      if (token != _token) return; // um pedido mais novo já assumiu
+      final rest = widget.controller.restClip;
+      if (req.clip != rest) {
+        unawaited(_start(AurudoRequest(rest, const {})));
+      } else {
+        setState(() => _failed = true);
+        widget.onFailure?.call(e);
+      }
     } finally {
       _starting--;
     }
   }
 
-  Future<void> _swapIn(_Request req, int token) async {
-    final buffer = await ui.ImmutableBuffer.fromUint8List(
-      await _bytes(req.clip.asset),
-    );
-    final descriptor = await ui.ImageDescriptor.encoded(buffer);
-    // Buffer e descriptor não são descartados aqui: o decodificador da web lê os
-    // bytes só na primeira decodificação.
-    final codec = await descriptor.instantiateCodec();
+  Future<void> _swapIn(AurudoRequest req, int token) async {
+    final bytes = await _cache.get(req.clip.asset);
+    final buffer = await ui.ImmutableBuffer.fromUint8List(bytes);
+    final ui.ImageDescriptor descriptor;
+    try {
+      descriptor = await ui.ImageDescriptor.encoded(buffer);
+    } catch (_) {
+      buffer.dispose();
+      rethrow;
+    }
+    final ui.Codec codec;
+    try {
+      codec = await descriptor.instantiateCodec();
+    } catch (_) {
+      descriptor.dispose();
+      buffer.dispose();
+      rethrow;
+    }
+    final src = _Source(buffer, descriptor, codec);
     // Espera toda decodificação em curso sair (ela confere o token) antes de trocar o codec.
     while (_decode != null) {
       await _decode;
     }
     if (!mounted || token != _token) {
-      codec.dispose();
+      src.dispose();
       return;
     }
-    final old = _codec, ahead = _ahead;
+    final old = _src, ahead = _ahead;
     _ahead = null;
-    _codec = codec;
+    _src = src;
     // O codec antigo só é descartado depois que o quadro pré-decodificado chega.
     if (ahead != null) {
       unawaited(
@@ -319,25 +484,33 @@ class _AurudoClipPlayerState extends State<AurudoClipPlayer>
     }
     // Interromper uma variação do idle (cabeça fora do repouso) pede um fade um pouco maior.
     final interrupting = widget.controller.idleVariations.contains(_req?.clip);
-    _fadeDuration = interrupting && !_reachedEnd
+    _fadeDuration = req.clip.cut
+        ? Duration.zero
+        : interrupting && !_reachedEnd
         ? const Duration(milliseconds: 180)
         : widget.controller.crossfade;
     _reachedEnd = false;
     _req = req;
+    _failed = false;
     if (req.clip != widget.controller.restClip) _restLoops = 0;
     _elapsed = 0;
     _shown = -1;
     _firedCues.clear();
     _stats?.clip = req.clip.name;
-    if (_image != null) {
+    if (_image != null && !req.clip.cut) {
       _fadeFrom?.dispose();
       _fadeFrom = _image!.clone();
       _fade = 0;
     }
     final first = _decode = _advanceTo(0, token);
-    await first;
-    if (_decode == first) _decode = null;
-    if (!mounted || token != _token || _reduceMotion) return;
+    try {
+      await first;
+    } finally {
+      if (_decode == first) _decode = null;
+    }
+    if (!mounted || token != _token) return;
+    widget.controller.markShown(req.clip);
+    if (_reduceMotion) return;
     if (!_ticker.isActive) _ticker.start();
   }
 
@@ -347,7 +520,7 @@ class _AurudoClipPlayerState extends State<AurudoClipPlayer>
         ? 0.0
         : (now - _last).inMicroseconds / 1e6;
     _last = now;
-    if (c.paused || _codec == null || _starting > 0) return;
+    if (c.paused || _src == null || _starting > 0) return;
     _elapsed += dt * c.speed;
     if (_fade < 1) {
       final ms = _fadeDuration.inMicroseconds / 1e3;
@@ -362,11 +535,11 @@ class _AurudoClipPlayerState extends State<AurudoClipPlayer>
     for (final cue in req.cues.entries) {
       if (_elapsed >= cue.key && _firedCues.add(cue.key)) cue.value();
     }
-    final count = _codec!.frameCount;
+    final count = _src!.codec.frameCount;
     var target = (_elapsed * req.clip.fps).floor();
     if (target >= count) {
       if (req.clip.loop) {
-        final next = c._take();
+        final next = c.take();
         if (next != null) {
           unawaited(_start(next));
           return;
@@ -377,16 +550,14 @@ class _AurudoClipPlayerState extends State<AurudoClipPlayer>
             _rng.nextDouble() < 0.5) {
           _restLoops = 0;
           final v = c.idleVariations;
-          unawaited(_start(_Request(v[_rng.nextInt(v.length)], const {})));
+          unawaited(_start(AurudoRequest(v[_rng.nextInt(v.length)], const {})));
           return;
         }
         _elapsed -= count / req.clip.fps;
         target -= count;
       } else {
         _reachedEnd = true;
-        final next =
-            c._take() ?? (c.repeat ? req : _Request(c.restClip, const {}));
-        unawaited(_start(next));
+        unawaited(_start(c.afterEnd(req)));
         return;
       }
     }
@@ -402,49 +573,50 @@ class _AurudoClipPlayerState extends State<AurudoClipPlayer>
   /// Decodifica até o quadro [target] (o codec só anda para a frente; em loop
   /// ele volta ao quadro 0 sozinho). Quadros atrasados são pulados.
   Future<void> _advanceTo(int target, int token) async {
-    final codec = _codec!;
-    {
-      final count = codec.frameCount;
-      var steps = (target - _shown) % count;
-      if (_shown == -1) steps = target + 1;
-      ui.Image? frame;
-      for (var i = 0; i < steps; i++) {
-        if (token != _token || !mounted) {
-          frame?.dispose();
-          return;
-        }
-        final sw = Stopwatch()..start();
-        final pending = _ahead ?? codec.getNextFrame();
-        _ahead = null;
-        final ui.FrameInfo info;
-        try {
-          info = await pending;
-        } catch (e) {
-          _stats?.lastError = '$e';
-          frame?.dispose();
-          return;
-        }
-        if (token != _token) {
-          info.image.dispose();
-          frame?.dispose();
-          return;
-        }
-        _stats
-          ?..decodeMicros += sw.elapsedMicroseconds
-          ..decodes += 1;
+    final codec = _src!.codec;
+    final count = codec.frameCount;
+    var steps = (target - _shown) % count;
+    if (_shown == -1) steps = target + 1;
+    ui.Image? frame;
+    for (var i = 0; i < steps; i++) {
+      if (token != _token || !mounted) {
         frame?.dispose();
-        frame = info.image;
-        if (i < steps - 1) _stats?.framesSkipped += 1;
+        return;
       }
-      if (frame == null || !mounted) return;
-      _shown = target;
-      _stats?.framesShown += 1;
-      setState(() {
-        _image?.dispose();
-        _image = frame;
-      });
-      // Pré-decodifica o próximo quadro enquanto este é exibido.
-      if (token == _token && codec == _codec) _ahead = codec.getNextFrame();
+      final sw = Stopwatch()..start();
+      final pending = _ahead ?? codec.getNextFrame();
+      _ahead = null;
+      final ui.FrameInfo info;
+      try {
+        info = await pending;
+      } catch (e) {
+        frame?.dispose();
+        if (_shown == -1) rethrow; // nem o primeiro quadro saiu: o clipe falhou
+        _stats?.lastError = '$e';
+        return;
+      }
+      if (token != _token || !mounted) {
+        info.image.dispose();
+        frame?.dispose();
+        return;
+      }
+      _stats
+        ?..decodeMicros += sw.elapsedMicroseconds
+        ..decodes += 1;
+      frame?.dispose();
+      frame = info.image;
+      if (i < steps - 1) _stats?.framesSkipped += 1;
+    }
+    if (frame == null || !mounted) return;
+    _shown = target;
+    _stats?.framesShown += 1;
+    setState(() {
+      _image?.dispose();
+      _image = frame;
+    });
+    // Pré-decodifica o próximo quadro enquanto este é exibido.
+    if (token == _token && _src?.codec == codec && !_reduceMotion) {
+      _ahead = codec.getNextFrame();
     }
   }
 
@@ -453,15 +625,16 @@ class _AurudoClipPlayerState extends State<AurudoClipPlayer>
     widget.controller.removeListener(_onCommand);
     _ticker.dispose();
     _token++;
-    final codec = _codec, ahead = _ahead, decode = _decode;
+    final src = _src, ahead = _ahead, decode = _decode;
     _ahead = null;
+    _src = null;
     // Só descarta o codec depois que a decodificação pendente e o quadro pré-decodificado chegam.
     unawaited(
       Future.wait([
         if (decode != null) decode.catchError((Object _) {}),
         if (ahead != null)
           ahead.then((i) => i.image.dispose(), onError: (Object _) {}),
-      ]).whenComplete(() => codec?.dispose()),
+      ]).whenComplete(() => src?.dispose()),
     );
     _image?.dispose();
     _fadeFrom?.dispose();
@@ -470,6 +643,9 @@ class _AurudoClipPlayerState extends State<AurudoClipPlayer>
 
   @override
   Widget build(BuildContext context) {
+    if (_failed && _image == null) {
+      return SizedBox.square(dimension: widget.size, child: widget.fallback);
+    }
     return SizedBox.square(
       dimension: widget.size,
       child: CustomPaint(
