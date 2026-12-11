@@ -42,9 +42,7 @@ class AurudoPilotPage extends StatelessWidget {
   }
 }
 
-AurudoClipController _newController() =>
-    AurudoClipController(restClip: AurudoCatalog.idle, idleVariations: const [])
-      ..crossfade = const Duration(milliseconds: 120);
+AurudoClipController _newController() => AurudoCatalog.newController();
 
 // ---------------------------------------------------------------- Cena A — recepção
 

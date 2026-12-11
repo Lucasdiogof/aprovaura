@@ -1,0 +1,449 @@
+import 'dart:async';
+
+import 'package:flutter/services.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:video_player_platform_interface/video_player_platform_interface.dart';
+import 'package:aura/features/aurudo_character/domain/aurudo_reaction_policy.dart';
+import 'package:aura/features/aurudo_character/presentation/aurudo_catalog.dart';
+import 'package:aura/features/aurudo_character/presentation/aurudo_clip_player.dart';
+import 'package:aura/features/aurudo_character/presentation/aurudo_video_player.dart';
+
+/// Plataforma de vídeo falsa: cada player nasce com um nome de clipe, inicializa sozinho (ou
+/// trava/falha, se o teste pedir) e anda 16 ms de posição a cada leitura enquanto toca.
+class _FakeVideo extends VideoPlayerPlatform {
+  int _next = 0;
+  final created = <int, String>{};
+  final disposed = <int>{};
+  final playing = <int, bool>{};
+  final speed = <int, double>{};
+  final position = <int, Duration>{};
+  final events = <int, StreamController<VideoEvent>>{};
+  final failing = <String>{};
+  final hanging = <String>{};
+
+  int get alive => created.length - disposed.length;
+  int createdOf(String clip) => created.values.where((c) => c == clip).length;
+  int idOf(String clip) =>
+      created.entries.lastWhere((e) => e.value == clip).key;
+
+  static String clipOf(VideoCreationOptions o) =>
+      o.dataSource.asset!.split('/').last.replaceAll('.mp4', '');
+
+  @override
+  Future<void> init() async {}
+
+  @override
+  Future<int?> createWithOptions(VideoCreationOptions options) async {
+    final id = _next++;
+    final clip = clipOf(options);
+    created[id] = clip;
+    position[id] = Duration.zero;
+    // onCancel próprio: sem ele o cancel() devolve um future da zona raiz, que o fake async do
+    // testWidgets não processa (o descarte só aconteceria no fim do teste)
+    final ev = events[id] = StreamController<VideoEvent>(onCancel: () async {});
+    if (failing.contains(clip)) {
+      scheduleMicrotask(
+        () => ev.addError(PlatformException(code: 'x', message: 'falhou')),
+      );
+    } else if (!hanging.contains(clip)) {
+      scheduleMicrotask(
+        () => ev.add(
+          VideoEvent(
+            eventType: VideoEventType.initialized,
+            duration: const Duration(seconds: 1),
+            size: const Size(360, 720),
+          ),
+        ),
+      );
+    }
+    return id;
+  }
+
+  @override
+  Stream<VideoEvent> videoEventsFor(int playerId) => events[playerId]!.stream;
+
+  @override
+  Future<void> dispose(int playerId) async {
+    disposed.add(playerId);
+    await events[playerId]?.close();
+  }
+
+  @override
+  Future<void> play(int playerId) async => playing[playerId] = true;
+
+  @override
+  Future<void> pause(int playerId) async => playing[playerId] = false;
+
+  @override
+  Future<void> setLooping(int playerId, bool looping) async {}
+
+  @override
+  Future<void> setVolume(int playerId, double volume) async {}
+
+  @override
+  Future<void> setMixWithOthers(bool mixWithOthers) async {}
+
+  @override
+  Future<void> setPreventsDisplaySleepDuringVideoPlayback(
+    int playerId,
+    bool preventsDisplaySleep,
+  ) async {}
+
+  @override
+  Future<void> setPlaybackSpeed(int playerId, double s) async =>
+      speed[playerId] = s;
+
+  @override
+  Future<void> seekTo(int playerId, Duration p) async => position[playerId] = p;
+
+  @override
+  Future<Duration> getPosition(int playerId) async {
+    if (playing[playerId] ?? false) {
+      position[playerId] =
+          position[playerId]! + const Duration(milliseconds: 16);
+    }
+    return position[playerId]!;
+  }
+
+  @override
+  Widget buildViewWithOptions(VideoViewOptions options) => const SizedBox();
+
+  void complete(String clip) =>
+      events[idOf(clip)]!.add(VideoEvent(eventType: VideoEventType.completed));
+
+  void breakDown(String clip) => events[idOf(clip)]!.addError(
+    PlatformException(code: 'x', message: 'decoder caiu'),
+  );
+}
+
+void main() {
+  late _FakeVideo fake;
+
+  setUp(() {
+    fake = _FakeVideo();
+    VideoPlayerPlatform.instance = fake;
+    AurudoLiveResources.videoControllers = 0;
+  });
+
+  Widget host(
+    AurudoClipController c, {
+    AurudoPlayerStats? stats,
+    ValueChanged<Object>? onFailure,
+    bool ticker = true,
+    int maxReady = 2,
+  }) => Directionality(
+    textDirection: TextDirection.ltr,
+    child: TickerMode(
+      enabled: ticker,
+      child: AurudoVideoPlayer(
+        controller: c,
+        stats: stats,
+        onFailure: onFailure,
+        maxReady: maxReady,
+      ),
+    ),
+  );
+
+  Future<void> settle(WidgetTester tester, [int frames = 20]) async {
+    for (var i = 0; i < frames; i++) {
+      await tester.pump(const Duration(milliseconds: 16));
+    }
+  }
+
+  Future<void> unmount(WidgetTester tester, AurudoClipController c) async {
+    await tester.pumpWidget(const SizedBox());
+    await settle(tester, 220); // vence o limite de carga de quem ficou travado
+    c.dispose();
+  }
+
+  testWidgets('pausa e retoma o clipe da frente', (tester) async {
+    final c = AurudoCatalog.newController();
+    await tester.pumpWidget(host(c, maxReady: 0));
+    await settle(tester);
+    final idle = fake.idOf('idle');
+    expect(fake.playing[idle], isTrue);
+    c.setPaused(true);
+    await settle(tester, 2);
+    expect(fake.playing[idle], isFalse);
+    c.setPaused(false);
+    await settle(tester, 2);
+    expect(fake.playing[idle], isTrue, reason: 'a fase 8 só pausava');
+    await unmount(tester, c);
+  });
+
+  testWidgets('velocidade e pausa dadas antes da carga valem no clipe novo', (
+    tester,
+  ) async {
+    final c = AurudoCatalog.newController()
+      ..speed = 0.5
+      ..paused = true;
+    await tester.pumpWidget(host(c, maxReady: 0));
+    await settle(tester);
+    final idle = fake.idOf('idle');
+    expect(fake.speed[idle], 0.5);
+    expect(fake.playing[idle], isFalse);
+    await unmount(tester, c);
+  });
+
+  testWidgets('comando dado antes do player existir entra sem passar pelo '
+      'repouso', (tester) async {
+    final c = AurudoCatalog.newController()..play(AurudoCatalog.correct);
+    await tester.pumpWidget(host(c, maxReady: 0));
+    await settle(tester);
+    expect(fake.created.values.first, 'correct');
+    await unmount(tester, c);
+  });
+
+  testWidgets('falha do repouso avisa uma vez e não repete pedidos', (
+    tester,
+  ) async {
+    fake.failing.add('idle');
+    final c = AurudoCatalog.newController();
+    var failures = 0;
+    await tester.pumpWidget(host(c, onFailure: (_) => failures++));
+    await settle(tester, 40);
+    expect(failures, 1);
+    expect(fake.createdOf('idle'), lessThanOrEqualTo(2)); // pedido + preload
+    expect(fake.alive, 0);
+    await unmount(tester, c);
+  });
+
+  testWidgets('erro do decoder no meio do repouso desce um degrau, sem laço', (
+    tester,
+  ) async {
+    final c = AurudoCatalog.newController();
+    var failures = 0;
+    await tester.pumpWidget(host(c, onFailure: (_) => failures++));
+    await settle(tester);
+    fake.breakDown('idle');
+    await settle(tester, 30);
+    expect(failures, 1);
+    expect(fake.createdOf('idle'), 1);
+    await unmount(tester, c);
+  });
+
+  testWidgets('falha de uma reação volta ao repouso sem avisar falha', (
+    tester,
+  ) async {
+    fake.failing.add('correct');
+    final c = AurudoCatalog.newController();
+    var failures = 0;
+    final stats = AurudoPlayerStats();
+    await tester.pumpWidget(
+      host(c, stats: stats, onFailure: (_) => failures++, maxReady: 0),
+    );
+    await settle(tester);
+    AurudoCatalog.play(c, AurudoMove.correct);
+    await settle(tester, 30);
+    expect(failures, 0);
+    expect(stats.failures, 1);
+    expect(c.current, AurudoCatalog.idle);
+    await unmount(tester, c);
+  });
+
+  testWidgets('troca rápida cancela a carga anterior na hora', (tester) async {
+    fake.hanging.addAll(['correct', 'comfort', 'celebrate', 'greet']);
+    final c = AurudoCatalog.newController();
+    final stats = AurudoPlayerStats();
+    await tester.pumpWidget(host(c, stats: stats, maxReady: 0));
+    await settle(tester);
+    for (final m in [
+      AurudoMove.correct,
+      AurudoMove.comfort,
+      AurudoMove.celebrate,
+      AurudoMove.greet,
+    ]) {
+      AurudoCatalog.play(c, m, interrupt: true);
+      await settle(tester, 2);
+    }
+    // repouso na frente + só o último carregando
+    expect(fake.alive, 2);
+    expect(stats.cancelled, 3);
+    expect(AurudoLiveResources.videoControllers, 2);
+    await unmount(tester, c);
+  });
+
+  testWidgets('descartar durante a carga não deixa decoder nem timer', (
+    tester,
+  ) async {
+    fake.hanging.add('idle');
+    final c = AurudoCatalog.newController();
+    await tester.pumpWidget(host(c));
+    await settle(tester, 3);
+    expect(fake.alive, 1);
+    await tester.pumpWidget(const SizedBox());
+    await settle(tester, 3);
+    expect(fake.alive, 0);
+    expect(AurudoLiveResources.videoControllers, 0);
+    c.dispose();
+  });
+
+  testWidgets('preload: o clipe avisado sai do decoder já carregado', (
+    tester,
+  ) async {
+    final c = AurudoCatalog.newController();
+    final stats = AurudoPlayerStats();
+    await tester.pumpWidget(host(c, stats: stats));
+    await settle(tester);
+    AurudoCatalog.prepare(c, AurudoMove.correct);
+    await settle(tester);
+    expect(fake.createdOf('correct'), 1);
+    AurudoCatalog.play(c, AurudoMove.correct);
+    await settle(tester);
+    expect(fake.createdOf('correct'), 1, reason: 'não abriu outro decoder');
+    expect(stats.preloadHits, 1);
+    expect(stats.warmFirstFrameMs, hasLength(1));
+    // volta ao repouso pelo decoder guardado
+    fake.complete('correct');
+    await settle(tester);
+    expect(c.current, AurudoCatalog.idle);
+    expect(fake.createdOf('idle'), 1);
+    await unmount(tester, c);
+  });
+
+  testWidgets('orçamento: nunca mais que frente + fundo + maxReady', (
+    tester,
+  ) async {
+    final c = AurudoCatalog.newController();
+    await tester.pumpWidget(host(c));
+    await settle(tester);
+    var peak = 0;
+    for (final m in [
+      AurudoMove.correct,
+      AurudoMove.comfort,
+      AurudoMove.celebrate,
+      AurudoMove.greet,
+      AurudoMove.farm,
+    ]) {
+      AurudoCatalog.prepare(c, m);
+      await settle(tester, 3);
+      AurudoCatalog.play(c, m, interrupt: true);
+      for (var i = 0; i < 10; i++) {
+        await settle(tester, 1);
+        if (fake.alive > peak) peak = fake.alive;
+      }
+    }
+    expect(peak, lessThanOrEqualTo(4));
+    await unmount(tester, c);
+  });
+
+  testWidgets('fora da tela: pausa e libera os carregados', (tester) async {
+    final c = AurudoCatalog.newController();
+    await tester.pumpWidget(host(c));
+    await settle(tester);
+    AurudoCatalog.prepare(c, AurudoMove.correct);
+    await settle(tester);
+    expect(fake.alive, 2);
+    await tester.pumpWidget(host(c, ticker: false));
+    await settle(tester);
+    expect(fake.alive, 1);
+    expect(fake.playing[fake.idOf('idle')], isFalse);
+    await tester.pumpWidget(host(c));
+    await settle(tester);
+    expect(fake.playing[fake.idOf('idle')], isTrue);
+    expect(fake.alive, 2, reason: 'recarrega o avisado ao voltar');
+    await unmount(tester, c);
+  });
+
+  testWidgets('repouso parado: reação toca e volta a parar no repouso', (
+    tester,
+  ) async {
+    final c = AurudoCatalog.newController()..holdRest = true;
+    await tester.pumpWidget(host(c));
+    await settle(tester);
+    expect(fake.playing[fake.idOf('idle')], isFalse);
+    AurudoCatalog.play(c, AurudoMove.correct);
+    await settle(tester);
+    expect(fake.playing[fake.idOf('correct')], isTrue);
+    fake.complete('correct');
+    await settle(tester);
+    expect(c.current, AurudoCatalog.idle);
+    expect(fake.playing[fake.idOf('idle')], isFalse);
+    await unmount(tester, c);
+  });
+
+  testWidgets('cues que o timer do plugin não viu disparam no fim do clipe', (
+    tester,
+  ) async {
+    final c = AurudoCatalog.newController();
+    await tester.pumpWidget(host(c, maxReady: 0));
+    await settle(tester);
+    var fired = 0;
+    c.play(AurudoCatalog.greet, cues: {0.99: () => fired++});
+    await settle(tester, 3);
+    fake.complete('greet');
+    await settle(tester);
+    expect(fired, 1);
+    await unmount(tester, c);
+  });
+
+  group('controller', () {
+    test('ponto seguro: pedido no meio de uma reação espera o fim', () {
+      final c = AurudoCatalog.newController();
+      c.play(AurudoCatalog.celebrate);
+      expect(c.take()!.clip, AurudoCatalog.celebrate);
+      c.markShown(AurudoCatalog.celebrate);
+      AurudoCatalog.play(c, AurudoMove.correct);
+      expect(c.deferred, isTrue);
+      expect(c.take(), isNull);
+      expect(c.upcoming, AurudoCatalog.correct);
+      AurudoCatalog.play(c, AurudoMove.comfort); // o mais novo substitui
+      expect(
+        c.afterEnd(const AurudoRequest(AurudoCatalog.celebrate, {})).clip,
+        AurudoCatalog.comfort,
+      );
+      expect(c.deferred, isFalse);
+    });
+
+    test('interromper corta na hora; repouso em loop nunca adia', () {
+      final c = AurudoCatalog.newController()..markShown(AurudoCatalog.greet);
+      AurudoCatalog.play(c, AurudoMove.correct, interrupt: true);
+      expect(c.take()!.clip, AurudoCatalog.correct);
+      c.markShown(AurudoCatalog.idle);
+      AurudoCatalog.play(c, AurudoMove.celebrate);
+      expect(c.take()!.clip, AurudoCatalog.celebrate);
+    });
+
+    test('farm em loop sai pelo farm_out mesmo esperando ponto seguro', () {
+      final c = AurudoCatalog.newController()
+        ..markShown(AurudoCatalog.farmLoop);
+      AurudoCatalog.play(c, AurudoMove.correct);
+      expect(c.take()!.clip, AurudoCatalog.farmOut);
+      expect(c.take()!.clip, AurudoCatalog.correct);
+    });
+  });
+
+  group('política de transição', () {
+    Duration t(AurudoClip a, AurudoClip b) =>
+        AurudoCatalog.newController().fadeFor(a, b);
+    test(
+      'entradas e farm cortam; mesma família funde; E1↔E2 é corte suave',
+      () {
+        expect(
+          t(AurudoCatalog.idle, AurudoCatalog.entranceSide),
+          Duration.zero,
+        );
+        expect(t(AurudoCatalog.idle, AurudoCatalog.farmIn), Duration.zero);
+        expect(t(AurudoCatalog.farmOut, AurudoCatalog.idle), Duration.zero);
+        expect(t(AurudoCatalog.farmIn, AurudoCatalog.farmLoop), Duration.zero);
+        expect(
+          t(AurudoCatalog.idle, AurudoCatalog.correct),
+          const Duration(milliseconds: 100),
+        );
+        expect(
+          t(AurudoCatalog.greet, AurudoCatalog.celebrate),
+          const Duration(milliseconds: 100),
+        );
+        expect(
+          t(AurudoCatalog.idle, AurudoCatalog.greet),
+          const Duration(milliseconds: 40),
+        );
+        expect(
+          t(AurudoCatalog.comfort, AurudoCatalog.idle),
+          const Duration(milliseconds: 40),
+        );
+      },
+    );
+  });
+}

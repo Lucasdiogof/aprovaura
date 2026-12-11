@@ -1,6 +1,8 @@
 import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
+import 'package:aura/features/aurudo_character/aurudo2_flag.dart';
+import 'package:aura/features/aurudo_character/presentation/aurudo2_scenes.dart';
 import 'package:aura/features/aurudo_reaction/domain/entities/aurudo_reaction_type.dart';
 import 'package:aura/features/aurudo_reaction/domain/entities/essay_reaction_tier.dart';
 import 'package:aura/features/aurudo_reaction/presentation/aurudo_celebrating_animation.dart';
@@ -162,7 +164,39 @@ class _AurudoMascotViewState extends State<AurudoMascotView> {
   }
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) =>
+      Aurudo2Switch(legacy: _legacy, next: _aurudo2);
+
+  /// Aurudo 2.0 (experimental, só em builds de teste): o mesmo palco e os mesmos efeitos em
+  /// volta, com o personagem animado no lugar das poses.
+  Widget _aurudo2(BuildContext context) {
+    final character = Aurudo2Reaction(
+      type: widget.type,
+      essayTier: widget.essayTier,
+      size: widget.size,
+      instant: _reduced,
+    );
+    return switch (widget.type) {
+      AurudoReactionType.levelUp => AurudoLevelUpEffect(
+        size: widget.size,
+        instant: _reduced,
+        child: character,
+      ),
+      AurudoReactionType.streakMilestone => AurudoStreakEffect(
+        size: widget.size,
+        instant: _reduced,
+        child: character,
+      ),
+      AurudoReactionType.dailyGoalComplete => AurudoDailyGoalEffect(
+        size: widget.size,
+        instant: _reduced,
+        child: character,
+      ),
+      _ => character,
+    };
+  }
+
+  Widget _legacy(BuildContext context) {
     // The signature reaction has its own renderer (all its motion lives
     // there); every other reaction keeps its still pose(s) below.
     if (widget.type == AurudoReactionType.perfectFarmAura) {

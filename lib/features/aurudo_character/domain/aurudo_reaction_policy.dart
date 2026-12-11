@@ -32,6 +32,7 @@ class AurudoReactionPolicy {
   DateTime? _lastSmall;
 
   int get streak => _streak;
+  int get misses => _misses;
 
   AurudoMove? onAnswer({required bool correct, required DateTime now}) {
     _answers++;

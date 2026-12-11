@@ -135,7 +135,8 @@ class AurudoDClip {
 }
 
 /// Comandos para os players do Aurudo ([AurudoClipPlayer] em WebP, `AurudoVideoPlayer` em H.264):
-/// fila de clipes, velocidade, pausa e cues. É o estado compartilhado: os players só executam.
+/// fila de clipes, velocidade, pausa, cues, transições e preload. É o estado compartilhado: os
+/// players só executam. Um controller serve a um player por vez (dois players dividiriam a fila).
 ///
 /// Quando a fila acaba e o último clipe não é loop, volta para [restClip]. Interromper um clipe
 /// que tem [AurudoClip.exit] (farm) com um clipe de outra família passa pelo clipe de saída antes.
@@ -143,6 +144,7 @@ class AurudoClipController extends ChangeNotifier {
   AurudoClipController({
     this.restClip = AurudoClip.idle,
     this.idleVariations = AurudoClip.idleVariations,
+    this.transition,
   });
 
   final AurudoClip restClip;
@@ -157,16 +159,44 @@ class AurudoClipController extends ChangeNotifier {
   bool repeat = false;
   Duration crossfade = const Duration(milliseconds: 100);
 
+  /// Duração da passagem de um clipe para outro (zero = corte); null usa [crossfade] em tudo.
+  final Duration Function(AurudoClip from, AurudoClip to)? transition;
+
+  /// Repouso parado no primeiro quadro (telas de estudo: sem movimento contínuo ao lado do texto
+  /// e sem decodificar à toa). As reações tocam normalmente e voltam a parar no repouso.
+  bool holdRest = false;
+
   AurudoClip? _current;
+  AurudoClip? _hint;
+  bool _deferred = false;
 
   /// Clipe visível agora (informado pelo player quando o primeiro quadro aparece).
   AurudoClip? get current => _current;
 
-  /// Toca [clip] agora, interrompendo o atual; [then] entra na fila depois dele.
+  /// Clipe provável do próximo pedido, que o player deixa carregado (preload).
+  AurudoClip? get hint => _hint;
+
+  /// Próximo clipe da fila, sem tirá-lo (o player pré-carrega).
+  AurudoClip? get upcoming => _queue.isEmpty ? null : _queue.first.clip;
+
+  /// Há um pedido esperando o clipe atual chegar ao fim ([play] com `whenSafe`).
+  bool get deferred => _deferred;
+
+  /// Um clipe que não é loop nem repouso está no meio: cortá-lo mostraria uma pose qualquer.
+  bool get _busy {
+    final c = _current;
+    return c != null && !c.loop && c != restClip;
+  }
+
+  /// Toca [clip], interrompendo o atual; [then] entra na fila depois dele.
+  ///
+  /// Com [whenSafe], se uma reação estiver no meio, o pedido espera ela voltar ao repouso
+  /// (ponto seguro) em vez de cortá-la; um pedido mais novo substitui o que esperava.
   void play(
     AurudoClip clip, {
     List<AurudoClip> then = const [],
     Map<double, VoidCallback> cues = const {},
+    bool whenSafe = false,
   }) {
     final exit = _current?.exit;
     final leaving = exit != null && clip != exit && clip.exit != exit;
@@ -177,6 +207,14 @@ class AurudoClipController extends ChangeNotifier {
         AurudoRequest(clip, cues),
         ...then.map((c) => AurudoRequest(c, const {})),
       ]);
+    _deferred = whenSafe && _busy;
+    notifyListeners();
+  }
+
+  /// Deixa [clip] carregado para a próxima reação (null libera).
+  void prepare(AurudoClip? clip) {
+    if (clip == _hint) return;
+    _hint = clip;
     notifyListeners();
   }
 
@@ -190,12 +228,26 @@ class AurudoClipController extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// Próximo pedido da fila (uso dos players).
-  AurudoRequest? take() => _queue.isEmpty ? null : _queue.removeAt(0);
+  void setHoldRest(bool v) {
+    holdRest = v;
+    notifyListeners();
+  }
+
+  /// Passagem de [from] para [to]: zero é corte (uso dos players).
+  Duration fadeFor(AurudoClip? from, AurudoClip to) {
+    if (from == null || to.cut) return Duration.zero;
+    return transition?.call(from, to) ?? crossfade;
+  }
+
+  /// Próximo pedido da fila (uso dos players); nada enquanto um pedido espera o ponto seguro.
+  AurudoRequest? take() =>
+      _queue.isEmpty || _deferred ? null : _queue.removeAt(0);
 
   /// O que tocar quando [finished] (não loop) termina (uso dos players).
-  AurudoRequest afterEnd(AurudoRequest finished) =>
-      take() ?? (repeat ? finished : AurudoRequest(restClip, const {}));
+  AurudoRequest afterEnd(AurudoRequest finished) {
+    _deferred = false;
+    return take() ?? (repeat ? finished : AurudoRequest(restClip, const {}));
+  }
 
   /// O player avisa qual clipe ficou visível (uso dos players).
   void markShown(AurudoClip clip) => _current = clip;
@@ -209,6 +261,10 @@ class AurudoRequest {
 
 /// Estatísticas do player para o laboratório.
 class AurudoPlayerStats {
+  int requests = 0;
+  int cancelled = 0;
+  int disposed = 0;
+  int preloadHits = 0;
   int framesShown = 0;
   int framesSkipped = 0;
   int decodeMicros = 0;
@@ -219,6 +275,10 @@ class AurudoPlayerStats {
 
   /// Do pedido ao primeiro quadro visível, por clipe tocado (ms).
   final List<double> firstFrameMs = [];
+
+  /// [firstFrameMs] separado: decoder criado no pedido (frio) ou já carregado (preload).
+  final List<double> coldFirstFrameMs = [];
+  final List<double> warmFirstFrameMs = [];
 
   double get avgDecodeMs => decodes == 0 ? 0 : decodeMicros / decodes / 1000;
 }
@@ -488,7 +548,7 @@ class _AurudoClipPlayerState extends State<AurudoClipPlayer>
         ? Duration.zero
         : interrupting && !_reachedEnd
         ? const Duration(milliseconds: 180)
-        : widget.controller.crossfade;
+        : widget.controller.fadeFor(_req?.clip, req.clip);
     _reachedEnd = false;
     _req = req;
     _failed = false;

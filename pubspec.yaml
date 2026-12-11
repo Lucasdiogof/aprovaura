@@ -79,6 +79,8 @@ dev_dependencies:
   flutter_launcher_icons: ^0.14.3
   bloc_test: ^10.0.0
   mocktail: ^1.0.4
+  # Plataforma de vídeo falsa nos testes do player H.264 do Aurudo (já vem com o video_player).
+  video_player_platform_interface: ^6.9.0
   # Só para os harnesses de performance (integration_test/perf); não entra no build.
   integration_test:
     sdk: flutter
@@ -130,11 +132,9 @@ flutter:
     - lib/assets/mascot/studying_tap/
     - lib/assets/mascot/thinking_tap/
     - lib/assets/mascot/frustrated/
-    - lib/assets/mascot/aurudo2/
-    - lib/assets/mascot/aurudo2_d/
-    - lib/assets/mascot/aurudo2_d2/
-    - lib/assets/mascot/aurudo2_d3/
-    - lib/assets/mascot/aurudo2_e/
+    # Aurudo 2.0 (fase 9): só o set do piloto, versionado (MP4 360/480, still, manifesto). Os
+    # sets experimentais (aurudo2, _d, _d2, _d3, _e) não entram no bundle; para rodar os labs
+    # antigos (main_aurudo_lab, main_aurudo_e_lab) recoloque a linha do set aqui, sem commitar.
     - lib/assets/mascot/aurudo2_pilot/
     - lib/assets/mascot/aurudo2_pilot/360/
     - lib/assets/mascot/aurudo2_pilot/480/

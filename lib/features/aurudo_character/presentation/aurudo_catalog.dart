@@ -74,6 +74,35 @@ abstract final class AurudoCatalog {
     entranceBottom, //
   ];
 
+  /// Clipes renderizados pelo rig (E1); os outros vieram do Wan 2.2 (E2). As poses de repouso
+  /// das duas famílias diferem em ~7% dos pixels (cor e sombreado), as do farm em ~18%.
+  static const _rig = {'idle', 'correct', 'farm_in', 'farm_loop', 'farm_out'};
+  static const _farm = {'farm_in', 'farm_loop', 'farm_out'};
+
+  /// Política de transição por par (fase 9, medida nos quadros de repouso a 360 px):
+  /// - entradas: corte (partem do palco vazio);
+  /// - farm ↔ qualquer coisa, e dentro do farm: corte (pose de braços diferente: um fade mostra
+  ///   quatro braços; dentro da família os quadros emendam);
+  /// - mesma família (E1→E1, E2→E2): crossfade de 100 ms;
+  /// - E1 ↔ E2: "corte suave" de 40 ms (o fade de 120 ms da fase 8 deixava o fantasma visível).
+  /// Interromper um clipe no meio é sempre corte (decidido no player).
+  static Duration transition(AurudoClip from, AurudoClip to) {
+    if (to.cut) return Duration.zero;
+    if (_farm.contains(from.name) || _farm.contains(to.name)) {
+      return Duration.zero;
+    }
+    return _rig.contains(from.name) == _rig.contains(to.name)
+        ? const Duration(milliseconds: 100)
+        : const Duration(milliseconds: 40);
+  }
+
+  /// Controller do Aurudo 2.0 com a política de transição do catálogo.
+  static AurudoClipController newController() => AurudoClipController(
+    restClip: idle,
+    idleVariations: const [],
+    transition: transition,
+  );
+
   /// Clipe principal e o que vem depois dele na fila.
   static (AurudoClip, List<AurudoClip>) forMove(AurudoMove move) =>
       switch (move) {
@@ -87,12 +116,20 @@ abstract final class AurudoCatalog {
       };
 
   /// Toca [move] no [controller] (o controller cuida da saída do farm e da volta ao idle).
+  ///
+  /// Por padrão espera a reação em curso voltar ao repouso (ponto seguro); [interrupt] corta na
+  /// hora (o corte é seco: nunca dois corpos).
   static void play(
     AurudoClipController controller,
     AurudoMove move, {
     Map<double, VoidCallback> cues = const {},
+    bool interrupt = false,
   }) {
     final (clip, then) = forMove(move);
-    controller.play(clip, then: then, cues: cues);
+    controller.play(clip, then: then, cues: cues, whenSafe: !interrupt);
   }
+
+  /// Deixa carregada a animação provável de [move] (null libera).
+  static void prepare(AurudoClipController controller, AurudoMove? move) =>
+      controller.prepare(move == null ? null : forMove(move).$1);
 }
